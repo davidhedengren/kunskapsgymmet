@@ -15400,7 +15400,7 @@ window.BANK2 = [
     "typ": "beräkna periodtid ur frekvens, ur text, sökt periodtid",
     "poang": "(2/0/0)",
     "t": "<p>Elnätets frekvens är 50 Hz. Bestäm periodtiden för växelspänningen. Hur många hela perioder hinner spänningen göra på 0,50 s?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Periodtiden är ett delat med frekvensen.</p></li><li><div class=\"facit-matte\">\\[T=\\frac1f=\\frac1{50}=0{,}020\\ \\mathrm s=20\\ \\mathrm{ms}\\]\\[n=ft=50\\cdot0{,}50=25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Periodtiden är \\(20\\ \\mathrm{ms}\\), och på \\(0{,}50\\ \\mathrm s\\) ryms 25 hela perioder.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Periodtiden: \\(T=\\dfrac{1}{f}\\)</p><div class=\"facit-matte\">\\[T=\\frac{1}{50}=0{,}020\\ \\mathrm{s}\\]</div></li><li><p class=\"facit-rubrik\">Antalet perioder: \\(n=ft\\)</p><div class=\"facit-matte\">\\[n=50\\cdot0{,}50=25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Periodtiden är 0,020 s. Spänningen hinner göra 25 hela perioder.</p></div>",
     "familj": "Sinusformad växelspänning och effektivvärde",
     "formaga": [
       "procedur"
@@ -15411,7 +15411,7 @@ window.BANK2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckelTidigare": "vaxelstrom__sinusformad_vaxelstrom",
-    "ledtrad": "<p>Periodtiden är ett delat med frekvensen. Läs av toppvärdet och vinkelfrekvensen ur sinusuttrycket.</p>",
+    "ledtrad": "<p>Hur hör periodtiden ihop med frekvensen? Hur många perioder hinner spänningen göra på en sekund?</p>",
     "familjTidigare": [
       "Sinusformad växelström och effektivvärde"
     ],
@@ -15427,7 +15427,7 @@ window.BANK2 = [
     "typ": "beräkna toppvärde och medeleffekt ur effektivvärde, ur figur, sökt toppvärde och effekt",
     "poang": "(1/2/0)",
     "t": "<p>En sinusformad växelspänning har effektivvärdet 230 V.</p><ol type=\"a\"><li>Bestäm toppvärdet.</li><li>Vilken medeleffekt utvecklas i ett motstånd på 46 Ω?</li></ol><span class=\"fig smal\"><svg viewBox=\"9.808 6.023 233.586 161.036\" width=\"380\" height=\"262\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Växelspänning med effektivvärdet 230 V.\" xmlns=\"http://www.w3.org/2000/svg\"><title>Växelspänning med effektivvärdet 230 V.</title><g transform=\"translate(7,-11)\"><line x1=\"46\" y1=\"92\" x2=\"219.4\" y2=\"92\" stroke=\"#2B2527\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><polygon points=\"228,92 220,95.6 220,88.4\" fill=\"#2B2527\"/><line x1=\"46\" y1=\"154\" x2=\"46\" y2=\"32.6\" stroke=\"#2B2527\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><polygon points=\"46,24 49.6,32 42.4,32\" fill=\"#2B2527\"/><text x=\"226\" y=\"171\" text-anchor=\"end\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9.5\" font-weight=\"400\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">t / ms</text><g transform=\"rotate(-90 16 92)\"><text x=\"16\" y=\"92\" text-anchor=\"middle\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9.5\" font-weight=\"400\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">u / V</text></g><line x1=\"86\" y1=\"92\" x2=\"86\" y2=\"97\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text x=\"86\" y=\"156\" text-anchor=\"middle\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"400\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">10</text><line x1=\"126\" y1=\"92\" x2=\"126\" y2=\"97\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text x=\"126\" y=\"156\" text-anchor=\"middle\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"400\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">20</text><line x1=\"166\" y1=\"92\" x2=\"166\" y2=\"97\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text x=\"166\" y=\"156\" text-anchor=\"middle\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"400\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">30</text><line x1=\"206\" y1=\"92\" x2=\"206\" y2=\"97\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text x=\"206\" y=\"156\" text-anchor=\"middle\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"400\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">40</text><path d=\"M 46 92 L 46.62 89.78 L 47.23 87.56 L 47.85 85.35 L 48.46 83.16 L 49.08 80.99 L 49.69 78.85 L 50.31 76.73 L 50.92 74.65 L 51.54 72.62 L 52.15 70.62 L 52.77 68.68 L 53.38 66.79 L 54 64.96 L 54.62 63.2 L 55.23 61.5 L 55.85 59.87 L 56.46 58.32 L 57.08 56.84 L 57.69 55.45 L 58.31 54.14 L 58.92 52.92 L 59.54 51.8 L 60.15 50.76 L 60.77 49.83 L 61.38 48.99 L 62 48.25 L 62.62 47.62 L 63.23 47.08 L 63.85 46.66 L 64.46 46.34 L 65.08 46.12 L 65.69 46.01 L 66.31 46.01 L 66.92 46.12 L 67.54 46.34 L 68.15 46.66 L 68.77 47.08 L 69.38 47.62 L 70 48.25 L 70.62 48.99 L 71.23 49.83 L 71.85 50.76 L 72.46 51.8 L 73.08 52.92 L 73.69 54.14 L 74.31 55.45 L 74.92 56.84 L 75.54 58.32 L 76.15 59.87 L 76.77 61.5 L 77.38 63.2 L 78 64.96 L 78.62 66.79 L 79.23 68.68 L 79.85 70.62 L 80.46 72.62 L 81.08 74.65 L 81.69 76.73 L 82.31 78.85 L 82.92 80.99 L 83.54 83.16 L 84.15 85.35 L 84.77 87.56 L 85.38 89.78 L 86 92 L 86.62 94.22 L 87.23 96.44 L 87.85 98.65 L 88.46 100.84 L 89.08 103.01 L 89.69 105.15 L 90.31 107.27 L 90.92 109.35 L 91.54 111.38 L 92.15 113.38 L 92.77 115.32 L 93.38 117.21 L 94 119.04 L 94.62 120.8 L 95.23 122.5 L 95.85 124.13 L 96.46 125.68 L 97.08 127.16 L 97.69 128.55 L 98.31 129.86 L 98.92 131.08 L 99.54 132.2 L 100.15 133.24 L 100.77 134.17 L 101.38 135.01 L 102 135.75 L 102.62 136.38 L 103.23 136.92 L 103.85 137.34 L 104.46 137.66 L 105.08 137.88 L 105.69 137.99 L 106.31 137.99 L 106.92 137.88 L 107.54 137.66 L 108.15 137.34 L 108.77 136.92 L 109.38 136.38 L 110 135.75 L 110.62 135.01 L 111.23 134.17 L 111.85 133.24 L 112.46 132.2 L 113.08 131.08 L 113.69 129.86 L 114.31 128.55 L 114.92 127.16 L 115.54 125.68 L 116.15 124.13 L 116.77 122.5 L 117.38 120.8 L 118 119.04 L 118.62 117.21 L 119.23 115.32 L 119.85 113.38 L 120.46 111.38 L 121.08 109.35 L 121.69 107.27 L 122.31 105.15 L 122.92 103.01 L 123.54 100.84 L 124.15 98.65 L 124.77 96.44 L 125.38 94.22 L 126 92 L 126.62 89.78 L 127.23 87.56 L 127.85 85.35 L 128.46 83.16 L 129.08 80.99 L 129.69 78.85 L 130.31 76.73 L 130.92 74.65 L 131.54 72.62 L 132.15 70.62 L 132.77 68.68 L 133.38 66.79 L 134 64.96 L 134.62 63.2 L 135.23 61.5 L 135.85 59.87 L 136.46 58.32 L 137.08 56.84 L 137.69 55.45 L 138.31 54.14 L 138.92 52.92 L 139.54 51.8 L 140.15 50.76 L 140.77 49.83 L 141.38 48.99 L 142 48.25 L 142.62 47.62 L 143.23 47.08 L 143.85 46.66 L 144.46 46.34 L 145.08 46.12 L 145.69 46.01 L 146.31 46.01 L 146.92 46.12 L 147.54 46.34 L 148.15 46.66 L 148.77 47.08 L 149.38 47.62 L 150 48.25 L 150.62 48.99 L 151.23 49.83 L 151.85 50.76 L 152.46 51.8 L 153.08 52.92 L 153.69 54.14 L 154.31 55.45 L 154.92 56.84 L 155.54 58.32 L 156.15 59.87 L 156.77 61.5 L 157.38 63.2 L 158 64.96 L 158.62 66.79 L 159.23 68.68 L 159.85 70.62 L 160.46 72.62 L 161.08 74.65 L 161.69 76.73 L 162.31 78.85 L 162.92 80.99 L 163.54 83.16 L 164.15 85.35 L 164.77 87.56 L 165.38 89.78 L 166 92 L 166.62 94.22 L 167.23 96.44 L 167.85 98.65 L 168.46 100.84 L 169.08 103.01 L 169.69 105.15 L 170.31 107.27 L 170.92 109.35 L 171.54 111.38 L 172.15 113.38 L 172.77 115.32 L 173.38 117.21 L 174 119.04 L 174.62 120.8 L 175.23 122.5 L 175.85 124.13 L 176.46 125.68 L 177.08 127.16 L 177.69 128.55 L 178.31 129.86 L 178.92 131.08 L 179.54 132.2 L 180.15 133.24 L 180.77 134.17 L 181.38 135.01 L 182 135.75 L 182.62 136.38 L 183.23 136.92 L 183.85 137.34 L 184.46 137.66 L 185.08 137.88 L 185.69 137.99 L 186.31 137.99 L 186.92 137.88 L 187.54 137.66 L 188.15 137.34 L 188.77 136.92 L 189.38 136.38 L 190 135.75 L 190.62 135.01 L 191.23 134.17 L 191.85 133.24 L 192.46 132.2 L 193.08 131.08 L 193.69 129.86 L 194.31 128.55 L 194.92 127.16 L 195.54 125.68 L 196.15 124.13 L 196.77 122.5 L 197.38 120.8 L 198 119.04 L 198.62 117.21 L 199.23 115.32 L 199.85 113.38 L 200.46 111.38 L 201.08 109.35 L 201.69 107.27 L 202.31 105.15 L 202.92 103.01 L 203.54 100.84 L 204.15 98.65 L 204.77 96.44 L 205.38 94.22 L 206 92\" fill=\"none\" stroke=\"#2A5D9E\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"46\" y1=\"46\" x2=\"214\" y2=\"46\" stroke=\"#B43123\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"6 4.5\"/><line x1=\"46\" y1=\"59.47\" x2=\"214\" y2=\"59.47\" stroke=\"#5C575E\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"6 4.5\"/></g></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">För en sinusformad spänning är toppvärdet \\(\\sqrt2\\) gånger effektivvärdet.</p></li><li><div class=\"facit-matte\">\\[U_{\\max}=\\sqrt2\\,U_{\\mathrm{eff}}=\\sqrt2\\cdot230=325\\ \\mathrm V\\]</div></li><li><p class=\"facit-metod\">I en ren resistor kan medeleffekten beräknas direkt med effektivvärdet.</p></li><li><div class=\"facit-matte\">\\[P=\\frac{U_{\\mathrm{eff}}^2}{R}=\\frac{230^2}{46}=1{,}15\\cdot10^3\\ \\mathrm W\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Toppvärdet är \\(325\\ \\mathrm V\\) och medeleffekten \\(1{,}15\\ \\mathrm{kW}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Toppvärdet är \\(\\sqrt2\\) gånger effektivvärdet: \\(\\hat u=\\sqrt2\\,U\\)</p><div class=\"facit-matte\">\\[\\hat u=\\sqrt2\\cdot230\\approx325\\ \\mathrm{V}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Toppvärdet är 325 V.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ohms lag med effektivvärden: \\(U=RI\\), lös ut \\(I\\)</p><div class=\"facit-matte\">\\[I=\\frac{230}{46}=5{,}0\\ \\mathrm{A}\\]</div></li><li><p class=\"facit-rubrik\">Medeleffekten: \\(P=UI\\)</p><div class=\"facit-matte\">\\[P=230\\cdot5{,}0=1150\\ \\mathrm{W}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Medeleffekten är cirka 1,2 kW.</p></div></div></div>",
     "familj": "Sinusformad växelspänning och effektivvärde",
     "formaga": [
       "procedur"
@@ -15438,14 +15438,14 @@ window.BANK2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckelTidigare": "vaxelstrom__effektivvarde",
-    "ledtrad": "<p>För en sinusformad spänning är toppvärdet \\(\\sqrt2\\) gånger effektivvärdet.</p>",
+    "ledtrad": "<p>Hur hör toppvärdet ihop med effektivvärdet? Vilket av värdena ger medeleffekten?</p>",
     "spelDelning": "deluppgifter",
     "spelDelar": [
       {
         "etikett": "a",
         "t": "<p>En sinusformad växelspänning har effektivvärdet 230 V.</p><span class=\"fig smal\"><svg aria-label=\"Växelspänning med effektivvärdet 230 V.\" height=\"262\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" viewBox=\"9.808 6.023 233.586 161.036\" width=\"380\" xmlns=\"http://www.w3.org/2000/svg\"><title>Växelspänning med effektivvärdet 230 V.</title><g transform=\"translate(7,-11)\"><line stroke=\"#2B2527\" stroke-linecap=\"round\" stroke-width=\"1.7\" x1=\"46\" x2=\"219.4\" y1=\"92\" y2=\"92\"></line><polygon fill=\"#2B2527\" points=\"228,92 220,95.6 220,88.4\"></polygon><line stroke=\"#2B2527\" stroke-linecap=\"round\" stroke-width=\"1.7\" x1=\"46\" x2=\"46\" y1=\"154\" y2=\"32.6\"></line><polygon fill=\"#2B2527\" points=\"46,24 49.6,32 42.4,32\"></polygon><text fill=\"#5C575E\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9.5\" font-weight=\"400\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-linejoin=\"round\" stroke-width=\"4\" text-anchor=\"end\" x=\"226\" y=\"171\">t / ms</text><g transform=\"rotate(-90 16 92)\"><text fill=\"#5C575E\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9.5\" font-weight=\"400\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-linejoin=\"round\" stroke-width=\"4\" text-anchor=\"middle\" x=\"16\" y=\"92\">u / V</text></g><line stroke=\"#2B2527\" stroke-width=\"1.2\" x1=\"86\" x2=\"86\" y1=\"92\" y2=\"97\"></line><text fill=\"#5C575E\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"400\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-linejoin=\"round\" stroke-width=\"4\" text-anchor=\"middle\" x=\"86\" y=\"156\">10</text><line stroke=\"#2B2527\" stroke-width=\"1.2\" x1=\"126\" x2=\"126\" y1=\"92\" y2=\"97\"></line><text fill=\"#5C575E\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"400\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-linejoin=\"round\" stroke-width=\"4\" text-anchor=\"middle\" x=\"126\" y=\"156\">20</text><line stroke=\"#2B2527\" stroke-width=\"1.2\" x1=\"166\" x2=\"166\" y1=\"92\" y2=\"97\"></line><text fill=\"#5C575E\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"400\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-linejoin=\"round\" stroke-width=\"4\" text-anchor=\"middle\" x=\"166\" y=\"156\">30</text><line stroke=\"#2B2527\" stroke-width=\"1.2\" x1=\"206\" x2=\"206\" y1=\"92\" y2=\"97\"></line><text fill=\"#5C575E\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"400\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-linejoin=\"round\" stroke-width=\"4\" text-anchor=\"middle\" x=\"206\" y=\"156\">40</text><path d=\"M 46 92 L 46.62 89.78 L 47.23 87.56 L 47.85 85.35 L 48.46 83.16 L 49.08 80.99 L 49.69 78.85 L 50.31 76.73 L 50.92 74.65 L 51.54 72.62 L 52.15 70.62 L 52.77 68.68 L 53.38 66.79 L 54 64.96 L 54.62 63.2 L 55.23 61.5 L 55.85 59.87 L 56.46 58.32 L 57.08 56.84 L 57.69 55.45 L 58.31 54.14 L 58.92 52.92 L 59.54 51.8 L 60.15 50.76 L 60.77 49.83 L 61.38 48.99 L 62 48.25 L 62.62 47.62 L 63.23 47.08 L 63.85 46.66 L 64.46 46.34 L 65.08 46.12 L 65.69 46.01 L 66.31 46.01 L 66.92 46.12 L 67.54 46.34 L 68.15 46.66 L 68.77 47.08 L 69.38 47.62 L 70 48.25 L 70.62 48.99 L 71.23 49.83 L 71.85 50.76 L 72.46 51.8 L 73.08 52.92 L 73.69 54.14 L 74.31 55.45 L 74.92 56.84 L 75.54 58.32 L 76.15 59.87 L 76.77 61.5 L 77.38 63.2 L 78 64.96 L 78.62 66.79 L 79.23 68.68 L 79.85 70.62 L 80.46 72.62 L 81.08 74.65 L 81.69 76.73 L 82.31 78.85 L 82.92 80.99 L 83.54 83.16 L 84.15 85.35 L 84.77 87.56 L 85.38 89.78 L 86 92 L 86.62 94.22 L 87.23 96.44 L 87.85 98.65 L 88.46 100.84 L 89.08 103.01 L 89.69 105.15 L 90.31 107.27 L 90.92 109.35 L 91.54 111.38 L 92.15 113.38 L 92.77 115.32 L 93.38 117.21 L 94 119.04 L 94.62 120.8 L 95.23 122.5 L 95.85 124.13 L 96.46 125.68 L 97.08 127.16 L 97.69 128.55 L 98.31 129.86 L 98.92 131.08 L 99.54 132.2 L 100.15 133.24 L 100.77 134.17 L 101.38 135.01 L 102 135.75 L 102.62 136.38 L 103.23 136.92 L 103.85 137.34 L 104.46 137.66 L 105.08 137.88 L 105.69 137.99 L 106.31 137.99 L 106.92 137.88 L 107.54 137.66 L 108.15 137.34 L 108.77 136.92 L 109.38 136.38 L 110 135.75 L 110.62 135.01 L 111.23 134.17 L 111.85 133.24 L 112.46 132.2 L 113.08 131.08 L 113.69 129.86 L 114.31 128.55 L 114.92 127.16 L 115.54 125.68 L 116.15 124.13 L 116.77 122.5 L 117.38 120.8 L 118 119.04 L 118.62 117.21 L 119.23 115.32 L 119.85 113.38 L 120.46 111.38 L 121.08 109.35 L 121.69 107.27 L 122.31 105.15 L 122.92 103.01 L 123.54 100.84 L 124.15 98.65 L 124.77 96.44 L 125.38 94.22 L 126 92 L 126.62 89.78 L 127.23 87.56 L 127.85 85.35 L 128.46 83.16 L 129.08 80.99 L 129.69 78.85 L 130.31 76.73 L 130.92 74.65 L 131.54 72.62 L 132.15 70.62 L 132.77 68.68 L 133.38 66.79 L 134 64.96 L 134.62 63.2 L 135.23 61.5 L 135.85 59.87 L 136.46 58.32 L 137.08 56.84 L 137.69 55.45 L 138.31 54.14 L 138.92 52.92 L 139.54 51.8 L 140.15 50.76 L 140.77 49.83 L 141.38 48.99 L 142 48.25 L 142.62 47.62 L 143.23 47.08 L 143.85 46.66 L 144.46 46.34 L 145.08 46.12 L 145.69 46.01 L 146.31 46.01 L 146.92 46.12 L 147.54 46.34 L 148.15 46.66 L 148.77 47.08 L 149.38 47.62 L 150 48.25 L 150.62 48.99 L 151.23 49.83 L 151.85 50.76 L 152.46 51.8 L 153.08 52.92 L 153.69 54.14 L 154.31 55.45 L 154.92 56.84 L 155.54 58.32 L 156.15 59.87 L 156.77 61.5 L 157.38 63.2 L 158 64.96 L 158.62 66.79 L 159.23 68.68 L 159.85 70.62 L 160.46 72.62 L 161.08 74.65 L 161.69 76.73 L 162.31 78.85 L 162.92 80.99 L 163.54 83.16 L 164.15 85.35 L 164.77 87.56 L 165.38 89.78 L 166 92 L 166.62 94.22 L 167.23 96.44 L 167.85 98.65 L 168.46 100.84 L 169.08 103.01 L 169.69 105.15 L 170.31 107.27 L 170.92 109.35 L 171.54 111.38 L 172.15 113.38 L 172.77 115.32 L 173.38 117.21 L 174 119.04 L 174.62 120.8 L 175.23 122.5 L 175.85 124.13 L 176.46 125.68 L 177.08 127.16 L 177.69 128.55 L 178.31 129.86 L 178.92 131.08 L 179.54 132.2 L 180.15 133.24 L 180.77 134.17 L 181.38 135.01 L 182 135.75 L 182.62 136.38 L 183.23 136.92 L 183.85 137.34 L 184.46 137.66 L 185.08 137.88 L 185.69 137.99 L 186.31 137.99 L 186.92 137.88 L 187.54 137.66 L 188.15 137.34 L 188.77 136.92 L 189.38 136.38 L 190 135.75 L 190.62 135.01 L 191.23 134.17 L 191.85 133.24 L 192.46 132.2 L 193.08 131.08 L 193.69 129.86 L 194.31 128.55 L 194.92 127.16 L 195.54 125.68 L 196.15 124.13 L 196.77 122.5 L 197.38 120.8 L 198 119.04 L 198.62 117.21 L 199.23 115.32 L 199.85 113.38 L 200.46 111.38 L 201.08 109.35 L 201.69 107.27 L 202.31 105.15 L 202.92 103.01 L 203.54 100.84 L 204.15 98.65 L 204.77 96.44 L 205.38 94.22 L 206 92\" fill=\"none\" stroke=\"#2A5D9E\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.4\"></path><line stroke=\"#B43123\" stroke-dasharray=\"6 4.5\" stroke-linecap=\"round\" stroke-width=\"1.4\" x1=\"46\" x2=\"214\" y1=\"46\" y2=\"46\"></line><line stroke=\"#5C575E\" stroke-dasharray=\"6 4.5\" stroke-linecap=\"round\" stroke-width=\"1.4\" x1=\"46\" x2=\"214\" y1=\"59.47\" y2=\"59.47\"></line></g></svg></span><div class=\"spel-en-del\"><p>Bestäm toppvärdet.</p></div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[U_{\\max}=\\sqrt2\\,U_{\\mathrm{eff}}=\\sqrt2\\cdot230=325\\ \\mathrm V\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Toppvärdet är \\(325\\ \\mathrm V\\).</p></div></div>",
-        "ledtrad": "<p>För en sinusformad spänning är toppvärdet \\(\\sqrt2\\) gånger effektivvärdet.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Toppvärdet är \\(\\sqrt2\\) gånger effektivvärdet: \\(\\hat u=\\sqrt2\\,U\\)</p><div class=\"facit-matte\">\\[\\hat u=\\sqrt2\\cdot230\\approx325\\ \\mathrm{V}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Toppvärdet är 325 V.</p></div>",
+        "ledtrad": "<p>Hur hör toppvärdet ihop med effektivvärdet?</p>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 1
@@ -15453,8 +15453,8 @@ window.BANK2 = [
       {
         "etikett": "b",
         "t": "<p>En sinusformad växelspänning har effektivvärdet 230 V.</p><span class=\"fig smal\"><svg aria-label=\"Växelspänning med effektivvärdet 230 V.\" height=\"262\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" viewBox=\"9.808 6.023 233.586 161.036\" width=\"380\" xmlns=\"http://www.w3.org/2000/svg\"><title>Växelspänning med effektivvärdet 230 V.</title><g transform=\"translate(7,-11)\"><line stroke=\"#2B2527\" stroke-linecap=\"round\" stroke-width=\"1.7\" x1=\"46\" x2=\"219.4\" y1=\"92\" y2=\"92\"></line><polygon fill=\"#2B2527\" points=\"228,92 220,95.6 220,88.4\"></polygon><line stroke=\"#2B2527\" stroke-linecap=\"round\" stroke-width=\"1.7\" x1=\"46\" x2=\"46\" y1=\"154\" y2=\"32.6\"></line><polygon fill=\"#2B2527\" points=\"46,24 49.6,32 42.4,32\"></polygon><text fill=\"#5C575E\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9.5\" font-weight=\"400\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-linejoin=\"round\" stroke-width=\"4\" text-anchor=\"end\" x=\"226\" y=\"171\">t / ms</text><g transform=\"rotate(-90 16 92)\"><text fill=\"#5C575E\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9.5\" font-weight=\"400\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-linejoin=\"round\" stroke-width=\"4\" text-anchor=\"middle\" x=\"16\" y=\"92\">u / V</text></g><line stroke=\"#2B2527\" stroke-width=\"1.2\" x1=\"86\" x2=\"86\" y1=\"92\" y2=\"97\"></line><text fill=\"#5C575E\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"400\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-linejoin=\"round\" stroke-width=\"4\" text-anchor=\"middle\" x=\"86\" y=\"156\">10</text><line stroke=\"#2B2527\" stroke-width=\"1.2\" x1=\"126\" x2=\"126\" y1=\"92\" y2=\"97\"></line><text fill=\"#5C575E\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"400\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-linejoin=\"round\" stroke-width=\"4\" text-anchor=\"middle\" x=\"126\" y=\"156\">20</text><line stroke=\"#2B2527\" stroke-width=\"1.2\" x1=\"166\" x2=\"166\" y1=\"92\" y2=\"97\"></line><text fill=\"#5C575E\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"400\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-linejoin=\"round\" stroke-width=\"4\" text-anchor=\"middle\" x=\"166\" y=\"156\">30</text><line stroke=\"#2B2527\" stroke-width=\"1.2\" x1=\"206\" x2=\"206\" y1=\"92\" y2=\"97\"></line><text fill=\"#5C575E\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"400\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-linejoin=\"round\" stroke-width=\"4\" text-anchor=\"middle\" x=\"206\" y=\"156\">40</text><path d=\"M 46 92 L 46.62 89.78 L 47.23 87.56 L 47.85 85.35 L 48.46 83.16 L 49.08 80.99 L 49.69 78.85 L 50.31 76.73 L 50.92 74.65 L 51.54 72.62 L 52.15 70.62 L 52.77 68.68 L 53.38 66.79 L 54 64.96 L 54.62 63.2 L 55.23 61.5 L 55.85 59.87 L 56.46 58.32 L 57.08 56.84 L 57.69 55.45 L 58.31 54.14 L 58.92 52.92 L 59.54 51.8 L 60.15 50.76 L 60.77 49.83 L 61.38 48.99 L 62 48.25 L 62.62 47.62 L 63.23 47.08 L 63.85 46.66 L 64.46 46.34 L 65.08 46.12 L 65.69 46.01 L 66.31 46.01 L 66.92 46.12 L 67.54 46.34 L 68.15 46.66 L 68.77 47.08 L 69.38 47.62 L 70 48.25 L 70.62 48.99 L 71.23 49.83 L 71.85 50.76 L 72.46 51.8 L 73.08 52.92 L 73.69 54.14 L 74.31 55.45 L 74.92 56.84 L 75.54 58.32 L 76.15 59.87 L 76.77 61.5 L 77.38 63.2 L 78 64.96 L 78.62 66.79 L 79.23 68.68 L 79.85 70.62 L 80.46 72.62 L 81.08 74.65 L 81.69 76.73 L 82.31 78.85 L 82.92 80.99 L 83.54 83.16 L 84.15 85.35 L 84.77 87.56 L 85.38 89.78 L 86 92 L 86.62 94.22 L 87.23 96.44 L 87.85 98.65 L 88.46 100.84 L 89.08 103.01 L 89.69 105.15 L 90.31 107.27 L 90.92 109.35 L 91.54 111.38 L 92.15 113.38 L 92.77 115.32 L 93.38 117.21 L 94 119.04 L 94.62 120.8 L 95.23 122.5 L 95.85 124.13 L 96.46 125.68 L 97.08 127.16 L 97.69 128.55 L 98.31 129.86 L 98.92 131.08 L 99.54 132.2 L 100.15 133.24 L 100.77 134.17 L 101.38 135.01 L 102 135.75 L 102.62 136.38 L 103.23 136.92 L 103.85 137.34 L 104.46 137.66 L 105.08 137.88 L 105.69 137.99 L 106.31 137.99 L 106.92 137.88 L 107.54 137.66 L 108.15 137.34 L 108.77 136.92 L 109.38 136.38 L 110 135.75 L 110.62 135.01 L 111.23 134.17 L 111.85 133.24 L 112.46 132.2 L 113.08 131.08 L 113.69 129.86 L 114.31 128.55 L 114.92 127.16 L 115.54 125.68 L 116.15 124.13 L 116.77 122.5 L 117.38 120.8 L 118 119.04 L 118.62 117.21 L 119.23 115.32 L 119.85 113.38 L 120.46 111.38 L 121.08 109.35 L 121.69 107.27 L 122.31 105.15 L 122.92 103.01 L 123.54 100.84 L 124.15 98.65 L 124.77 96.44 L 125.38 94.22 L 126 92 L 126.62 89.78 L 127.23 87.56 L 127.85 85.35 L 128.46 83.16 L 129.08 80.99 L 129.69 78.85 L 130.31 76.73 L 130.92 74.65 L 131.54 72.62 L 132.15 70.62 L 132.77 68.68 L 133.38 66.79 L 134 64.96 L 134.62 63.2 L 135.23 61.5 L 135.85 59.87 L 136.46 58.32 L 137.08 56.84 L 137.69 55.45 L 138.31 54.14 L 138.92 52.92 L 139.54 51.8 L 140.15 50.76 L 140.77 49.83 L 141.38 48.99 L 142 48.25 L 142.62 47.62 L 143.23 47.08 L 143.85 46.66 L 144.46 46.34 L 145.08 46.12 L 145.69 46.01 L 146.31 46.01 L 146.92 46.12 L 147.54 46.34 L 148.15 46.66 L 148.77 47.08 L 149.38 47.62 L 150 48.25 L 150.62 48.99 L 151.23 49.83 L 151.85 50.76 L 152.46 51.8 L 153.08 52.92 L 153.69 54.14 L 154.31 55.45 L 154.92 56.84 L 155.54 58.32 L 156.15 59.87 L 156.77 61.5 L 157.38 63.2 L 158 64.96 L 158.62 66.79 L 159.23 68.68 L 159.85 70.62 L 160.46 72.62 L 161.08 74.65 L 161.69 76.73 L 162.31 78.85 L 162.92 80.99 L 163.54 83.16 L 164.15 85.35 L 164.77 87.56 L 165.38 89.78 L 166 92 L 166.62 94.22 L 167.23 96.44 L 167.85 98.65 L 168.46 100.84 L 169.08 103.01 L 169.69 105.15 L 170.31 107.27 L 170.92 109.35 L 171.54 111.38 L 172.15 113.38 L 172.77 115.32 L 173.38 117.21 L 174 119.04 L 174.62 120.8 L 175.23 122.5 L 175.85 124.13 L 176.46 125.68 L 177.08 127.16 L 177.69 128.55 L 178.31 129.86 L 178.92 131.08 L 179.54 132.2 L 180.15 133.24 L 180.77 134.17 L 181.38 135.01 L 182 135.75 L 182.62 136.38 L 183.23 136.92 L 183.85 137.34 L 184.46 137.66 L 185.08 137.88 L 185.69 137.99 L 186.31 137.99 L 186.92 137.88 L 187.54 137.66 L 188.15 137.34 L 188.77 136.92 L 189.38 136.38 L 190 135.75 L 190.62 135.01 L 191.23 134.17 L 191.85 133.24 L 192.46 132.2 L 193.08 131.08 L 193.69 129.86 L 194.31 128.55 L 194.92 127.16 L 195.54 125.68 L 196.15 124.13 L 196.77 122.5 L 197.38 120.8 L 198 119.04 L 198.62 117.21 L 199.23 115.32 L 199.85 113.38 L 200.46 111.38 L 201.08 109.35 L 201.69 107.27 L 202.31 105.15 L 202.92 103.01 L 203.54 100.84 L 204.15 98.65 L 204.77 96.44 L 205.38 94.22 L 206 92\" fill=\"none\" stroke=\"#2A5D9E\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.4\"></path><line stroke=\"#B43123\" stroke-dasharray=\"6 4.5\" stroke-linecap=\"round\" stroke-width=\"1.4\" x1=\"46\" x2=\"214\" y1=\"46\" y2=\"46\"></line><line stroke=\"#5C575E\" stroke-dasharray=\"6 4.5\" stroke-linecap=\"round\" stroke-width=\"1.4\" x1=\"46\" x2=\"214\" y1=\"59.47\" y2=\"59.47\"></line></g></svg></span><div class=\"spel-en-del\"><p>Vilken medeleffekt utvecklas i ett motstånd på 46 Ω?</p></div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[P=\\frac{U_{\\mathrm{eff}}^2}{R}=\\frac{230^2}{46}=1{,}15\\cdot10^3\\ \\mathrm W\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Medeleffekten är \\(1{,}15\\ \\mathrm{kW}\\).</p></div></div>",
-        "ledtrad": "<p>För en sinusformad spänning är toppvärdet \\(\\sqrt2\\) gånger effektivvärdet.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ohms lag med effektivvärden: \\(U=RI\\), lös ut \\(I\\)</p><div class=\"facit-matte\">\\[I=\\frac{230}{46}=5{,}0\\ \\mathrm{A}\\]</div></li><li><p class=\"facit-rubrik\">Medeleffekten: \\(P=UI\\)</p><div class=\"facit-matte\">\\[P=230\\cdot5{,}0=1150\\ \\mathrm{W}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Medeleffekten är cirka 1,2 kW.</p></div>",
+        "ledtrad": "<p>Hur stor ström driver effektivvärdet genom motståndet?</p>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 2
@@ -15475,7 +15475,7 @@ window.BANK2 = [
     "typ": "tolka en spänningsfunktion och beräkna effektivvärden och energi, ur text, sökt frekvens, ström och energi",
     "poang": "(2/2/0)",
     "t": "<p>En generator ger spänningen \\(u(t)=170\\sin(100\\pi t)\\,\\mathrm V\\) över ett motstånd på \\(34\\,\\Omega\\).</p><ol type=\"a\"><li>Bestäm frekvensen.</li><li>Bestäm spänningens effektivvärde.</li><li>Bestäm strömmens effektivvärde.</li><li>Bestäm den energi som omvandlas till värme under 3,0 minuter.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Jämför \\(u(t)=170\\sin(100\\pi t)\\) med \\(u(t)=U_{\\max}\\sin(\\omega t)\\).</p></li><li><div class=\"facit-matte\">\\[\\omega=100\\pi\\ \\mathrm{rad/s},\\qquad f=\\frac{\\omega}{2\\pi}=50\\ \\mathrm{Hz}\\]\\[U_{\\mathrm{eff}}=\\frac{170}{\\sqrt2}=120{,}2\\ \\mathrm V\\]\\[I_{\\mathrm{eff}}=\\frac{U_{\\mathrm{eff}}}{R}=\\frac{120{,}2}{34}=3{,}54\\ \\mathrm A\\]</div></li><li><div class=\"facit-berakning\"><p>Medeleffekten omvandlas till värme under</p><div class=\"facit-matte\">\\[3{,}0\\ \\mathrm{min}=180\\ \\mathrm s\\].</div></div></li><li><div class=\"facit-matte\">\\[P=\\frac{U_{\\mathrm{eff}}^2}{R}=425\\ \\mathrm W\\]\\[E=Pt=425\\cdot180=7{,}65\\cdot10^4\\ \\mathrm J\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f=50\\ \\mathrm{Hz}\\), \\(U_{\\mathrm{eff}}\\approx120\\ \\mathrm V\\), \\(I_{\\mathrm{eff}}\\approx3{,}5\\ \\mathrm A\\), och energin är cirka \\(76\\ \\mathrm{kJ}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför med \\(u=\\hat u\\sin(\\omega t)\\) och \\(\\omega=2\\pi f\\)</p><p>Talet framför \\(t\\) är \\(\\omega=100\\pi\\).</p><div class=\"facit-matte\">\\[f=\\frac{100\\pi}{2\\pi}=50\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Frekvensen är 50 Hz.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Effektivvärdet: \\(U=\\dfrac{\\hat u}{\\sqrt2}\\)</p><p>Toppvärdet är 170 V.</p><div class=\"facit-matte\">\\[U=\\frac{170}{\\sqrt2}\\approx120\\ \\mathrm{V}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Spänningens effektivvärde är 120 V.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Effektivvärdet: \\(U=\\dfrac{\\hat u}{\\sqrt2}\\)</p><div class=\"facit-matte\">\\[U=\\frac{170}{\\sqrt2}\\approx120{,}2\\ \\mathrm{V}\\]</div></li><li><p class=\"facit-rubrik\">Ohms lag med effektivvärden: \\(U=RI\\), lös ut \\(I\\)</p><div class=\"facit-matte\">\\[I=\\frac{120{,}2}{34}\\approx3{,}5\\ \\mathrm{A}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Strömmens effektivvärde är 3,5 A.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Effektivvärdet: \\(U=\\dfrac{\\hat u}{\\sqrt2}\\)</p><div class=\"facit-matte\">\\[U=\\frac{170}{\\sqrt2}\\approx120{,}2\\ \\mathrm{V}\\]</div></li><li><p class=\"facit-rubrik\">Ohms lag med effektivvärden: \\(U=RI\\), lös ut \\(I\\)</p><div class=\"facit-matte\">\\[I=\\frac{120{,}2}{34}\\approx3{,}535\\ \\mathrm{A}\\]</div></li><li><p class=\"facit-rubrik\">Energin: \\(E=UIt\\)</p><p>Tiden är 3,0 min, alltså 180 s.</p><div class=\"facit-matte\">\\[E=120{,}2\\cdot3{,}535\\cdot180\\approx76500\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Energin är 76 500 J.</p></div></div></div>",
     "familj": "Sinusformad växelspänning och effektivvärde",
     "formaga": [
       "procedur"
@@ -15519,8 +15519,8 @@ window.BANK2 = [
       {
         "etikett": "a",
         "t": "<p>En generator ger spänningen \\(u(t)=170\\sin(100\\pi t)\\,\\mathrm V\\) över ett motstånd på \\(34\\,\\Omega\\).</p><p>Bestäm frekvensen.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Här är</p><div class=\"facit-matte\">\\[\\omega=100\\pi\\,\\mathrm{rad/s}\\].</div></div></li><li><p>Eftersom \\(\\omega=2\\pi f\\) blir \\(f=50\\,\\mathrm{Hz}\\).</p></li></ol></div>",
-        "ledtrad": "<p>Jämför uttrycket i sinusfunktionen med \\(2\\pi ft\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför med \\(u=\\hat u\\sin(\\omega t)\\) och \\(\\omega=2\\pi f\\)</p><p>Talet framför \\(t\\) är \\(\\omega=100\\pi\\).</p><div class=\"facit-matte\">\\[f=\\frac{100\\pi}{2\\pi}=50\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Frekvensen är 50 Hz.</p></div>",
+        "ledtrad": "<p>Vad betyder talet \\(100\\pi\\) i uttrycket? Hur hör det ihop med frekvensen?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1
@@ -15528,8 +15528,8 @@ window.BANK2 = [
       {
         "etikett": "b",
         "t": "<p>En generator ger spänningen \\(u(t)=170\\sin(100\\pi t)\\,\\mathrm V\\) över ett motstånd på \\(34\\,\\Omega\\).</p><p>Bestäm spänningens effektivvärde.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[U_{\\mathrm{eff}}=U_{\\max}/\\sqrt2=170/\\sqrt2\\approx120{,}2\\,\\mathrm V\\].</div></li></ol></div>",
-        "ledtrad": "<p>För en sinusspänning får du effektivvärdet genom att dela toppvärdet med kvadratroten ur två.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Effektivvärdet: \\(U=\\dfrac{\\hat u}{\\sqrt2}\\)</p><p>Toppvärdet är 170 V.</p><div class=\"facit-matte\">\\[U=\\frac{170}{\\sqrt2}\\approx120\\ \\mathrm{V}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Spänningens effektivvärde är 120 V.</p></div>",
+        "ledtrad": "<p>Vad betyder talet 170 i uttrycket? Hur hör effektivvärdet ihop med det?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1
@@ -15537,8 +15537,8 @@ window.BANK2 = [
       {
         "etikett": "c",
         "t": "<p>En generator ger spänningen \\(u(t)=170\\sin(100\\pi t)\\,\\mathrm V\\) över ett motstånd på \\(34\\,\\Omega\\).</p><p>Bestäm strömmens effektivvärde.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Först \\(U_{\\mathrm{eff}}\\approx120{,}2\\,\\mathrm V\\).</p></li><li><div class=\"facit-berakning\"><p>Då</p><div class=\"facit-matte\">\\[I_{\\mathrm{eff}}=U_{\\mathrm{eff}}/R\\approx120{,}2/34=3{,}54\\,\\mathrm A\\].</div></div></li></ol></div>",
-        "ledtrad": "<p>Använd Ohms lag med spänningens effektivvärde.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Effektivvärdet: \\(U=\\dfrac{\\hat u}{\\sqrt2}\\)</p><div class=\"facit-matte\">\\[U=\\frac{170}{\\sqrt2}\\approx120{,}2\\ \\mathrm{V}\\]</div></li><li><p class=\"facit-rubrik\">Ohms lag med effektivvärden: \\(U=RI\\), lös ut \\(I\\)</p><div class=\"facit-matte\">\\[I=\\frac{120{,}2}{34}\\approx3{,}5\\ \\mathrm{A}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Strömmens effektivvärde är 3,5 A.</p></div>",
+        "ledtrad": "<p>Hur stort är spänningens effektivvärde? Vilket samband finns mellan spänning, resistans och ström?</p>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 2
@@ -15546,14 +15546,14 @@ window.BANK2 = [
       {
         "etikett": "d",
         "t": "<p>En generator ger spänningen \\(u(t)=170\\sin(100\\pi t)\\,\\mathrm V\\) över ett motstånd på \\(34\\,\\Omega\\).</p><p>Bestäm den energi som omvandlas till värme under 3,0 minuter.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(P=U_{\\mathrm{eff}}^2/R\\approx425\\,\\mathrm W\\) och \\(t=180\\,\\mathrm s\\).</p></li><li><div class=\"facit-berakning\"><p>Alltså</p><div class=\"facit-matte\">\\[E=Pt\\approx7{,}65\\cdot10^4\\,\\mathrm J\\].</div></div></li></ol></div>",
-        "ledtrad": "<p>Använd \\(P=U_\\mathrm{eff}^2/R\\) och räkna om minuter till sekunder innan du beräknar energin.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Effektivvärdet: \\(U=\\dfrac{\\hat u}{\\sqrt2}\\)</p><div class=\"facit-matte\">\\[U=\\frac{170}{\\sqrt2}\\approx120{,}2\\ \\mathrm{V}\\]</div></li><li><p class=\"facit-rubrik\">Ohms lag med effektivvärden: \\(U=RI\\), lös ut \\(I\\)</p><div class=\"facit-matte\">\\[I=\\frac{120{,}2}{34}\\approx3{,}535\\ \\mathrm{A}\\]</div></li><li><p class=\"facit-rubrik\">Energin: \\(E=UIt\\)</p><p>Tiden är 3,0 min, alltså 180 s.</p><div class=\"facit-matte\">\\[E=120{,}2\\cdot3{,}535\\cdot180\\approx76500\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Energin är 76 500 J.</p></div>",
+        "ledtrad": "<p>Hur stor är medeleffekten? Hur många sekunder är 3,0 minuter?</p>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Jämför \\(u(t)=170\\sin(100\\pi t)\\) med \\(u(t)=U_{\\max}\\sin(\\omega t)\\).</p>",
+    "ledtrad": "<p>Vad betyder talen 170 och \\(100\\pi\\) i uttrycket för spänningen?</p>",
     "familjTidigare": [
       "Sinusformad växelström och effektivvärde"
     ],
@@ -15569,7 +15569,7 @@ window.BANK2 = [
     "typ": "beräkna induktiv reaktans och hur den beror på frekvensen, ur text, sökt reaktans",
     "poang": "(2/0/0)",
     "t": "<p>En spole med induktansen 0,20 H ansluts till växelström med frekvensen 50 Hz. Bestäm den induktiva reaktansen. Hur ändras den om frekvensen fördubblas?</p><span class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 280\" width=\"480\" height=\"280\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Lindad spole med elektriska anslutningar\" style=\"max-width:100%;height:auto\"><title>Lindad spole med elektriska anslutningar</title><rect width=\"480\" height=\"280\" fill=\"white\"/><polyline points=\"131.500,154.000 131.003,153.864 130.511,153.458 130.028,152.784 129.560,151.846 129.111,150.651 128.685,149.204 128.288,147.516 127.922,145.597 127.593,143.458 127.304,141.113 127.058,138.576 126.860,135.863 126.711,132.990 126.615,129.976 126.574,126.838 126.589,123.597 126.664,120.272 126.798,116.883 126.993,113.452 127.250,110.000 127.568,106.548 127.948,103.117 128.389,99.728 128.889,96.403 129.449,93.162 130.065,90.024 130.736,87.010 131.460,84.137 132.233,81.424 133.054,78.887 133.918,76.542 134.822,74.403 135.763,72.484 136.735,70.796 137.736,69.349 138.760,68.154 139.803,67.216 140.861,66.542 141.928,66.136 143.000,66.000\" fill=\"none\" stroke=\"#cfac91\" stroke-width=\"2.3\"/><polyline points=\"120.000,66.000 121.072,66.136 122.139,66.542 123.197,67.216 124.240,68.154 125.264,69.349 126.265,70.796 127.237,72.484 128.178,74.403 129.082,76.542 129.946,78.887 130.767,81.424 131.540,84.137 132.264,87.010 132.935,90.024 133.551,93.162 134.111,96.403 134.611,99.728 135.052,103.117 135.432,106.548 135.750,110.000 136.007,113.452 136.202,116.883 136.336,120.272 136.411,123.597 136.426,126.838 136.385,129.976 136.289,132.990 136.140,135.863 135.942,138.576 135.696,141.113 135.407,143.458 135.078,145.597 134.712,147.516 134.315,149.204 133.889,150.651 133.440,151.846 132.972,152.784 132.489,153.458 131.997,153.864 131.500,154.000\" fill=\"none\" stroke=\"#a95628\" stroke-width=\"3.3\"/><polyline points=\"154.500,154.000 154.003,153.864 153.511,153.458 153.028,152.784 152.560,151.846 152.111,150.651 151.685,149.204 151.288,147.516 150.922,145.597 150.593,143.458 150.304,141.113 150.058,138.576 149.860,135.863 149.711,132.990 149.615,129.976 149.574,126.838 149.589,123.597 149.664,120.272 149.798,116.883 149.993,113.452 150.250,110.000 150.568,106.548 150.948,103.117 151.389,99.728 151.889,96.403 152.449,93.162 153.065,90.024 153.736,87.010 154.460,84.137 155.233,81.424 156.054,78.887 156.918,76.542 157.822,74.403 158.763,72.484 159.735,70.796 160.736,69.349 161.760,68.154 162.803,67.216 163.861,66.542 164.928,66.136 166.000,66.000\" fill=\"none\" stroke=\"#cfac91\" stroke-width=\"2.3\"/><polyline points=\"143.000,66.000 144.072,66.136 145.139,66.542 146.197,67.216 147.240,68.154 148.264,69.349 149.265,70.796 150.237,72.484 151.178,74.403 152.082,76.542 152.946,78.887 153.767,81.424 154.540,84.137 155.264,87.010 155.935,90.024 156.551,93.162 157.111,96.403 157.611,99.728 158.052,103.117 158.432,106.548 158.750,110.000 159.007,113.452 159.202,116.883 159.336,120.272 159.411,123.597 159.426,126.838 159.385,129.976 159.289,132.990 159.140,135.863 158.942,138.576 158.696,141.113 158.407,143.458 158.078,145.597 157.712,147.516 157.315,149.204 156.889,150.651 156.440,151.846 155.972,152.784 155.489,153.458 154.997,153.864 154.500,154.000\" fill=\"none\" stroke=\"#a95628\" stroke-width=\"3.3\"/><polyline points=\"177.500,154.000 177.003,153.864 176.511,153.458 176.028,152.784 175.560,151.846 175.111,150.651 174.685,149.204 174.288,147.516 173.922,145.597 173.593,143.458 173.304,141.113 173.058,138.576 172.860,135.863 172.711,132.990 172.615,129.976 172.574,126.838 172.589,123.597 172.664,120.272 172.798,116.883 172.993,113.452 173.250,110.000 173.568,106.548 173.948,103.117 174.389,99.728 174.889,96.403 175.449,93.162 176.065,90.024 176.736,87.010 177.460,84.137 178.233,81.424 179.054,78.887 179.918,76.542 180.822,74.403 181.763,72.484 182.735,70.796 183.736,69.349 184.760,68.154 185.803,67.216 186.861,66.542 187.928,66.136 189.000,66.000\" fill=\"none\" stroke=\"#cfac91\" stroke-width=\"2.3\"/><polyline points=\"166.000,66.000 167.072,66.136 168.139,66.542 169.197,67.216 170.240,68.154 171.264,69.349 172.265,70.796 173.237,72.484 174.178,74.403 175.082,76.542 175.946,78.887 176.767,81.424 177.540,84.137 178.264,87.010 178.935,90.024 179.551,93.162 180.111,96.403 180.611,99.728 181.052,103.117 181.432,106.548 181.750,110.000 182.007,113.452 182.202,116.883 182.336,120.272 182.411,123.597 182.426,126.838 182.385,129.976 182.289,132.990 182.140,135.863 181.942,138.576 181.696,141.113 181.407,143.458 181.078,145.597 180.712,147.516 180.315,149.204 179.889,150.651 179.440,151.846 178.972,152.784 178.489,153.458 177.997,153.864 177.500,154.000\" fill=\"none\" stroke=\"#a95628\" stroke-width=\"3.3\"/><polyline points=\"200.500,154.000 200.003,153.864 199.511,153.458 199.028,152.784 198.560,151.846 198.111,150.651 197.685,149.204 197.288,147.516 196.922,145.597 196.593,143.458 196.304,141.113 196.058,138.576 195.860,135.863 195.711,132.990 195.615,129.976 195.574,126.838 195.589,123.597 195.664,120.272 195.798,116.883 195.993,113.452 196.250,110.000 196.568,106.548 196.948,103.117 197.389,99.728 197.889,96.403 198.449,93.162 199.065,90.024 199.736,87.010 200.460,84.137 201.233,81.424 202.054,78.887 202.918,76.542 203.822,74.403 204.763,72.484 205.735,70.796 206.736,69.349 207.760,68.154 208.803,67.216 209.861,66.542 210.928,66.136 212.000,66.000\" fill=\"none\" stroke=\"#cfac91\" stroke-width=\"2.3\"/><polyline points=\"189.000,66.000 190.072,66.136 191.139,66.542 192.197,67.216 193.240,68.154 194.264,69.349 195.265,70.796 196.237,72.484 197.178,74.403 198.082,76.542 198.946,78.887 199.767,81.424 200.540,84.137 201.264,87.010 201.935,90.024 202.551,93.162 203.111,96.403 203.611,99.728 204.052,103.117 204.432,106.548 204.750,110.000 205.007,113.452 205.202,116.883 205.336,120.272 205.411,123.597 205.426,126.838 205.385,129.976 205.289,132.990 205.140,135.863 204.942,138.576 204.696,141.113 204.407,143.458 204.078,145.597 203.712,147.516 203.315,149.204 202.889,150.651 202.440,151.846 201.972,152.784 201.489,153.458 200.997,153.864 200.500,154.000\" fill=\"none\" stroke=\"#a95628\" stroke-width=\"3.3\"/><polyline points=\"223.500,154.000 223.003,153.864 222.511,153.458 222.028,152.784 221.560,151.846 221.111,150.651 220.685,149.204 220.288,147.516 219.922,145.597 219.593,143.458 219.304,141.113 219.058,138.576 218.860,135.863 218.711,132.990 218.615,129.976 218.574,126.838 218.589,123.597 218.664,120.272 218.798,116.883 218.993,113.452 219.250,110.000 219.568,106.548 219.948,103.117 220.389,99.728 220.889,96.403 221.449,93.162 222.065,90.024 222.736,87.010 223.460,84.137 224.233,81.424 225.054,78.887 225.918,76.542 226.822,74.403 227.763,72.484 228.735,70.796 229.736,69.349 230.760,68.154 231.803,67.216 232.861,66.542 233.928,66.136 235.000,66.000\" fill=\"none\" stroke=\"#cfac91\" stroke-width=\"2.3\"/><polyline points=\"212.000,66.000 213.072,66.136 214.139,66.542 215.197,67.216 216.240,68.154 217.264,69.349 218.265,70.796 219.237,72.484 220.178,74.403 221.082,76.542 221.946,78.887 222.767,81.424 223.540,84.137 224.264,87.010 224.935,90.024 225.551,93.162 226.111,96.403 226.611,99.728 227.052,103.117 227.432,106.548 227.750,110.000 228.007,113.452 228.202,116.883 228.336,120.272 228.411,123.597 228.426,126.838 228.385,129.976 228.289,132.990 228.140,135.863 227.942,138.576 227.696,141.113 227.407,143.458 227.078,145.597 226.712,147.516 226.315,149.204 225.889,150.651 225.440,151.846 224.972,152.784 224.489,153.458 223.997,153.864 223.500,154.000\" fill=\"none\" stroke=\"#a95628\" stroke-width=\"3.3\"/><polyline points=\"246.500,154.000 246.003,153.864 245.511,153.458 245.028,152.784 244.560,151.846 244.111,150.651 243.685,149.204 243.288,147.516 242.922,145.597 242.593,143.458 242.304,141.113 242.058,138.576 241.860,135.863 241.711,132.990 241.615,129.976 241.574,126.838 241.589,123.597 241.664,120.272 241.798,116.883 241.993,113.452 242.250,110.000 242.568,106.548 242.948,103.117 243.389,99.728 243.889,96.403 244.449,93.162 245.065,90.024 245.736,87.010 246.460,84.137 247.233,81.424 248.054,78.887 248.918,76.542 249.822,74.403 250.763,72.484 251.735,70.796 252.736,69.349 253.760,68.154 254.803,67.216 255.861,66.542 256.928,66.136 258.000,66.000\" fill=\"none\" stroke=\"#cfac91\" stroke-width=\"2.3\"/><polyline points=\"235.000,66.000 236.072,66.136 237.139,66.542 238.197,67.216 239.240,68.154 240.264,69.349 241.265,70.796 242.237,72.484 243.178,74.403 244.082,76.542 244.946,78.887 245.767,81.424 246.540,84.137 247.264,87.010 247.935,90.024 248.551,93.162 249.111,96.403 249.611,99.728 250.052,103.117 250.432,106.548 250.750,110.000 251.007,113.452 251.202,116.883 251.336,120.272 251.411,123.597 251.426,126.838 251.385,129.976 251.289,132.990 251.140,135.863 250.942,138.576 250.696,141.113 250.407,143.458 250.078,145.597 249.712,147.516 249.315,149.204 248.889,150.651 248.440,151.846 247.972,152.784 247.489,153.458 246.997,153.864 246.500,154.000\" fill=\"none\" stroke=\"#a95628\" stroke-width=\"3.3\"/><polyline points=\"269.500,154.000 269.003,153.864 268.511,153.458 268.028,152.784 267.560,151.846 267.111,150.651 266.685,149.204 266.288,147.516 265.922,145.597 265.593,143.458 265.304,141.113 265.058,138.576 264.860,135.863 264.711,132.990 264.615,129.976 264.574,126.838 264.589,123.597 264.664,120.272 264.798,116.883 264.993,113.452 265.250,110.000 265.568,106.548 265.948,103.117 266.389,99.728 266.889,96.403 267.449,93.162 268.065,90.024 268.736,87.010 269.460,84.137 270.233,81.424 271.054,78.887 271.918,76.542 272.822,74.403 273.763,72.484 274.735,70.796 275.736,69.349 276.760,68.154 277.803,67.216 278.861,66.542 279.928,66.136 281.000,66.000\" fill=\"none\" stroke=\"#cfac91\" stroke-width=\"2.3\"/><polyline points=\"258.000,66.000 259.072,66.136 260.139,66.542 261.197,67.216 262.240,68.154 263.264,69.349 264.265,70.796 265.237,72.484 266.178,74.403 267.082,76.542 267.946,78.887 268.767,81.424 269.540,84.137 270.264,87.010 270.935,90.024 271.551,93.162 272.111,96.403 272.611,99.728 273.052,103.117 273.432,106.548 273.750,110.000 274.007,113.452 274.202,116.883 274.336,120.272 274.411,123.597 274.426,126.838 274.385,129.976 274.289,132.990 274.140,135.863 273.942,138.576 273.696,141.113 273.407,143.458 273.078,145.597 272.712,147.516 272.315,149.204 271.889,150.651 271.440,151.846 270.972,152.784 270.489,153.458 269.997,153.864 269.500,154.000\" fill=\"none\" stroke=\"#a95628\" stroke-width=\"3.3\"/><polyline points=\"292.500,154.000 292.003,153.864 291.511,153.458 291.028,152.784 290.560,151.846 290.111,150.651 289.685,149.204 289.288,147.516 288.922,145.597 288.593,143.458 288.304,141.113 288.058,138.576 287.860,135.863 287.711,132.990 287.615,129.976 287.574,126.838 287.589,123.597 287.664,120.272 287.798,116.883 287.993,113.452 288.250,110.000 288.568,106.548 288.948,103.117 289.389,99.728 289.889,96.403 290.449,93.162 291.065,90.024 291.736,87.010 292.460,84.137 293.233,81.424 294.054,78.887 294.918,76.542 295.822,74.403 296.763,72.484 297.735,70.796 298.736,69.349 299.760,68.154 300.803,67.216 301.861,66.542 302.928,66.136 304.000,66.000\" fill=\"none\" stroke=\"#cfac91\" stroke-width=\"2.3\"/><polyline points=\"281.000,66.000 282.072,66.136 283.139,66.542 284.197,67.216 285.240,68.154 286.264,69.349 287.265,70.796 288.237,72.484 289.178,74.403 290.082,76.542 290.946,78.887 291.767,81.424 292.540,84.137 293.264,87.010 293.935,90.024 294.551,93.162 295.111,96.403 295.611,99.728 296.052,103.117 296.432,106.548 296.750,110.000 297.007,113.452 297.202,116.883 297.336,120.272 297.411,123.597 297.426,126.838 297.385,129.976 297.289,132.990 297.140,135.863 296.942,138.576 296.696,141.113 296.407,143.458 296.078,145.597 295.712,147.516 295.315,149.204 294.889,150.651 294.440,151.846 293.972,152.784 293.489,153.458 292.997,153.864 292.500,154.000\" fill=\"none\" stroke=\"#a95628\" stroke-width=\"3.3\"/><polyline points=\"315.500,154.000 315.003,153.864 314.511,153.458 314.028,152.784 313.560,151.846 313.111,150.651 312.685,149.204 312.288,147.516 311.922,145.597 311.593,143.458 311.304,141.113 311.058,138.576 310.860,135.863 310.711,132.990 310.615,129.976 310.574,126.838 310.589,123.597 310.664,120.272 310.798,116.883 310.993,113.452 311.250,110.000 311.568,106.548 311.948,103.117 312.389,99.728 312.889,96.403 313.449,93.162 314.065,90.024 314.736,87.010 315.460,84.137 316.233,81.424 317.054,78.887 317.918,76.542 318.822,74.403 319.763,72.484 320.735,70.796 321.736,69.349 322.760,68.154 323.803,67.216 324.861,66.542 325.928,66.136 327.000,66.000\" fill=\"none\" stroke=\"#cfac91\" stroke-width=\"2.3\"/><polyline points=\"304.000,66.000 305.072,66.136 306.139,66.542 307.197,67.216 308.240,68.154 309.264,69.349 310.265,70.796 311.237,72.484 312.178,74.403 313.082,76.542 313.946,78.887 314.767,81.424 315.540,84.137 316.264,87.010 316.935,90.024 317.551,93.162 318.111,96.403 318.611,99.728 319.052,103.117 319.432,106.548 319.750,110.000 320.007,113.452 320.202,116.883 320.336,120.272 320.411,123.597 320.426,126.838 320.385,129.976 320.289,132.990 320.140,135.863 319.942,138.576 319.696,141.113 319.407,143.458 319.078,145.597 318.712,147.516 318.315,149.204 317.889,150.651 317.440,151.846 316.972,152.784 316.489,153.458 315.997,153.864 315.500,154.000\" fill=\"none\" stroke=\"#a95628\" stroke-width=\"3.3\"/><polyline points=\"338.500,154.000 338.003,153.864 337.511,153.458 337.028,152.784 336.560,151.846 336.111,150.651 335.685,149.204 335.288,147.516 334.922,145.597 334.593,143.458 334.304,141.113 334.058,138.576 333.860,135.863 333.711,132.990 333.615,129.976 333.574,126.838 333.589,123.597 333.664,120.272 333.798,116.883 333.993,113.452 334.250,110.000 334.568,106.548 334.948,103.117 335.389,99.728 335.889,96.403 336.449,93.162 337.065,90.024 337.736,87.010 338.460,84.137 339.233,81.424 340.054,78.887 340.918,76.542 341.822,74.403 342.763,72.484 343.735,70.796 344.736,69.349 345.760,68.154 346.803,67.216 347.861,66.542 348.928,66.136 350.000,66.000\" fill=\"none\" stroke=\"#cfac91\" stroke-width=\"2.3\"/><polyline points=\"327.000,66.000 328.072,66.136 329.139,66.542 330.197,67.216 331.240,68.154 332.264,69.349 333.265,70.796 334.237,72.484 335.178,74.403 336.082,76.542 336.946,78.887 337.767,81.424 338.540,84.137 339.264,87.010 339.935,90.024 340.551,93.162 341.111,96.403 341.611,99.728 342.052,103.117 342.432,106.548 342.750,110.000 343.007,113.452 343.202,116.883 343.336,120.272 343.411,123.597 343.426,126.838 343.385,129.976 343.289,132.990 343.140,135.863 342.942,138.576 342.696,141.113 342.407,143.458 342.078,145.597 341.712,147.516 341.315,149.204 340.889,150.651 340.440,151.846 339.972,152.784 339.489,153.458 338.997,153.864 338.500,154.000\" fill=\"none\" stroke=\"#a95628\" stroke-width=\"3.3\"/><polyline points=\"120.000,66.000 85.000,66.000 85.000,225.000 220.000,225.000\" fill=\"none\" stroke=\"#223047\" stroke-width=\"2\"/><polyline points=\"350.000,66.000 385.000,66.000 385.000,225.000 250.000,225.000\" fill=\"none\" stroke=\"#223047\" stroke-width=\"2\"/><circle cx=\"235\" cy=\"225\" r=\"19\" fill=\"white\" stroke=\"#223047\" stroke-width=\"2\"/><text x=\"235.00\" y=\"232.00\" font-family=\"Arial, sans-serif\" font-size=\"20\" fill=\"#223047\" text-anchor=\"middle\">~</text><text x=\"237.00\" y=\"31.00\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#223047\" text-anchor=\"middle\">L = 0,20 H</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">En ideal spoles induktiva reaktans är proportionell mot frekvensen.</p></li><li><div class=\"facit-matte\">\\[X_L=2\\pi fL=2\\pi\\cdot50\\cdot0{,}20=62{,}8\\ \\Omega\\]</div></li><li><p class=\"facit-metod\">När frekvensen fördubblas fördubblas därför reaktansen.</p></li><li><div class=\"facit-matte\">\\[X_L(100\\ \\mathrm{Hz})=2\\pi\\cdot100\\cdot0{,}20=126\\ \\Omega\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Reaktansen är cirka \\(63\\ \\Omega\\) vid \\(50\\ \\mathrm{Hz}\\) och \\(126\\ \\Omega\\) vid \\(100\\ \\mathrm{Hz}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Spolens reaktans: \\(X_L=2\\pi fL\\)</p><div class=\"facit-matte\">\\[X_L=2\\pi\\cdot50\\cdot0{,}20\\approx63~\\Omega\\]</div></li><li><p class=\"facit-rubrik\">Reaktansen är proportionell mot frekvensen</p><p>Dubbelt så hög frekvens ger dubbelt så stor reaktans.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Reaktansen är 63 Ω. Den fördubblas om frekvensen fördubblas.</p></div>",
     "familj": "Induktiv och kapacitiv reaktans",
     "formaga": [
       "procedur"
@@ -15580,7 +15580,7 @@ window.BANK2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckelTidigare": "vaxelstrom_spole_kondensator__induktiv_reaktans",
-    "ledtrad": "<p>En ideal spoles induktiva reaktans är proportionell mot frekvensen.</p>",
+    "ledtrad": "<p>Hur beror spolens reaktans på frekvensen?</p>",
     "familjTidigare": [
       "Spole, kondensator och resonans i växelström"
     ],
@@ -15597,7 +15597,7 @@ window.BANK2 = [
     "typ": "beräkna kapacitiv reaktans och ström i växelströmskrets, ur text, sökt reaktans och ström",
     "poang": "(1/2/0)",
     "t": "<p>En kondensator på 47 μF ansluts till 230 V, 50 Hz.</p><ol type=\"a\"><li>Bestäm den kapacitiva reaktansen.</li><li>Bestäm strömmens effektivvärde.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Skriv kapacitansen i farad och använd den kapacitiva reaktansen.</p></li><li><div class=\"facit-matte\">\\[C=47\\ \\mu\\mathrm F=47\\cdot10^{-6}\\ \\mathrm F\\]\\[X_C=\\frac1{2\\pi fC}=\\frac1{2\\pi\\cdot50\\cdot47\\cdot10^{-6}}=67{,}7\\ \\Omega\\]</div></li><li><p class=\"facit-metod\">Effektivvärdena följer samma kvot som i Ohms lag.</p></li><li><div class=\"facit-matte\">\\[I_{\\mathrm{eff}}=\\frac{U_{\\mathrm{eff}}}{X_C}=\\frac{230}{67{,}7}=3{,}40\\ \\mathrm A\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(X_C=67{,}7\\ \\Omega\\) och \\(I_{\\mathrm{eff}}=3{,}40\\ \\mathrm A\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kondensatorns reaktans: \\(X_C=\\dfrac{1}{2\\pi fC}\\)</p><div class=\"facit-matte\">\\[X_C=\\frac{1}{2\\pi\\cdot50\\cdot47\\cdot10^{-6}}\\approx67{,}7~\\Omega\\]</div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><p class=\"facit-svar\"><strong>Svar:</strong> Den kapacitiva reaktansen är 67,7 Ω.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ohms lag med reaktansen: \\(U=X_CI\\), lös ut \\(I\\)</p><div class=\"facit-matte\">\\[I=\\frac{230}{67{,}7}\\approx3{,}40\\ \\mathrm{A}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Strömmens effektivvärde är 3,40 A.</p></div></div></div>",
     "familj": "Induktiv och kapacitiv reaktans",
     "formaga": [
       "procedur"
@@ -15627,22 +15627,22 @@ window.BANK2 = [
       "b"
     ],
     "familjNyckelTidigare": "vaxelstrom_spole_kondensator__kapacitiv_reaktans",
-    "ledtrad": "<p>Skriv kapacitansen i farad och använd den kapacitiva reaktansen.</p>",
+    "ledtrad": "<p>Hur beror kondensatorns reaktans på frekvensen och kapacitansen? Vad ger den för ström?</p>",
     "spelDelning": "deluppgifter",
     "spelDelar": [
       {
         "etikett": "a",
         "t": "<p>En kondensator på 47 μF ansluts till 230 V, 50 Hz.</p><div class=\"spel-en-del\"><p>Bestäm den kapacitiva reaktansen.</p></div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[C=47\\ \\mu\\mathrm F=47\\cdot10^{-6}\\ \\mathrm F\\]</div></li><li><div class=\"facit-matte\">\\[X_C=\\frac1{2\\pi fC}=\\frac1{2\\pi\\cdot50\\cdot47\\cdot10^{-6}}=67{,}7\\ \\Omega\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den kapacitiva reaktansen är \\(67{,}7\\ \\Omega\\).</p></div></div>",
-        "ledtrad": "<p>Skriv kapacitansen i farad och använd den kapacitiva reaktansen.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kondensatorns reaktans: \\(X_C=\\dfrac{1}{2\\pi fC}\\)</p><div class=\"facit-matte\">\\[X_C=\\frac{1}{2\\pi\\cdot50\\cdot47\\cdot10^{-6}}\\approx67{,}7~\\Omega\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den kapacitiva reaktansen är 67,7 Ω.</p></div>",
+        "ledtrad": "<p>Hur beror kondensatorns reaktans på frekvensen och kapacitansen?</p>",
         "niva": "C",
         "poang": "0/1/0"
       },
       {
         "etikett": "b",
         "t": "<p>En kondensator på 47 μF ansluts till 230 V, 50 Hz.</p><div class=\"spel-en-del\"><p>Bestäm strömmens effektivvärde.</p></div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[I_{\\mathrm{eff}}=\\frac{U_{\\mathrm{eff}}}{X_C}=\\frac{230}{67{,}7}=3{,}40\\ \\mathrm A\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Strömmens effektivvärde är \\(3{,}40\\ \\mathrm A\\).</p></div></div>",
-        "ledtrad": "<p>Skriv kapacitansen i farad och använd den kapacitiva reaktansen.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kondensatorns reaktans: \\(X_C=\\dfrac{1}{2\\pi fC}\\)</p><div class=\"facit-matte\">\\[X_C=\\frac{1}{2\\pi\\cdot50\\cdot47\\cdot10^{-6}}\\approx67{,}7~\\Omega\\]</div></li><li><p class=\"facit-rubrik\">Ohms lag med reaktansen: \\(U=X_CI\\), lös ut \\(I\\)</p><div class=\"facit-matte\">\\[I=\\frac{230}{67{,}7}\\approx3{,}40\\ \\mathrm{A}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Strömmens effektivvärde är 3,40 A.</p></div>",
+        "ledtrad": "<p>Hur stor är reaktansen? Vilket samband finns mellan spänning, reaktans och ström?</p>",
         "niva": "C",
         "poang": "0/1/0"
       }
@@ -15662,7 +15662,7 @@ window.BANK2 = [
     "typ": "beräkna resonansfrekvens och ström i RLC-krets, ur figur, sökt frekvens och ström",
     "poang": "(1/2/0)",
     "t": "<p>En seriekrets består av R=40 Ω, L=0,18 H och C=75 μF och ansluts till 120 V effektivvärde. Frekvensen kan varieras.</p><ol type=\"a\"><li>Bestäm resonansfrekvensen.</li><li>Bestäm strömmen vid resonans.</li><li>Förklara varför strömmen blir maximal just då.</li></ol><span class=\"fig smal\"><svg viewBox=\"2.360 6.613 231.280 140.930\" width=\"380\" height=\"232\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Seriekrets med R, L och C ansluten till 120 V med variabel frekvens.\" xmlns=\"http://www.w3.org/2000/svg\"><title>Seriekrets med R, L och C ansluten till 120 V med variabel frekvens.</title><g transform=\"translate(-41,1.29)\"><path d=\"M 54 124 L 54 42 L 70 42\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"70\" y=\"35.5\" width=\"40\" height=\"13\" rx=\"2\" fill=\"#EDEEF1\" stroke=\"#2B2527\" stroke-width=\"2.2\"/><text x=\"90\" y=\"27.5\" text-anchor=\"middle\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9.5\" font-weight=\"600\" fill=\"#2B2527\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">R</text><path d=\"M 110 42 L 122 42\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M 122 42 C 123.29 28.05 138.12 28.05 131.91 42 C 129.84 45.91 133.29 45.91 137 42 C 138.29 28.05 153.12 28.05 146.91 42 C 144.84 45.91 148.29 45.91 152 42 C 153.29 28.05 168.12 28.05 161.91 42 C 159.84 45.91 163.29 45.91 167 42 C 168.29 28.05 183.12 28.05 176.91 42 C 174.84 45.91 178.29 45.91 182 42\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"152\" y=\"19.12\" text-anchor=\"middle\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9.5\" font-weight=\"600\" fill=\"#2B2527\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">L</text><path d=\"M 182 42 L 212 42\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"218.5\" y1=\"30\" x2=\"218.5\" y2=\"54\" stroke=\"#2B2527\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"225.5\" y1=\"30\" x2=\"225.5\" y2=\"54\" stroke=\"#2B2527\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><text x=\"222\" y=\"22\" text-anchor=\"middle\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9.5\" font-weight=\"600\" fill=\"#2B2527\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">C</text><path d=\"M 229 42 L 264 42 L 264 124 L 174 124\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M 144 124 L 54 124\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"159\" cy=\"124\" r=\"15\" fill=\"#FFFFFF\" stroke=\"#2B2527\" stroke-width=\"2.2\"/><path d=\"M 151 124 Q 155 116 159 124 T 167 124\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"2\"/></g></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Vid serieresonans är</p><div class=\"facit-matte\">\\[X_L=X_C\\].</div></div></li><li><p class=\"facit-metod\">Då fås resonansfrekvensen</p></li><li><div class=\"facit-matte\">\\[f_0=\\frac1{2\\pi\\sqrt{LC}}=\\frac1{2\\pi\\sqrt{0{,}18\\cdot75\\cdot10^{-6}}}=43{,}3\\ \\mathrm{Hz}\\]</div></li><li><p class=\"facit-metod\">Vid resonans tar spolens och kondensatorns reaktanser ut varandra.</p></li><li><div class=\"facit-berakning\"><p>Impedansen blir då så liten som möjligt:</p><div class=\"facit-matte\">\\[Z=R\\].</div></div></li><li><div class=\"facit-matte\">\\[I_{\\mathrm{eff}}=\\frac{U_{\\mathrm{eff}}}{R}=\\frac{120}{40}=3{,}00\\ \\mathrm A\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Resonansfrekvensen är \\(43{,}3\\ \\mathrm{Hz}\\) och strömmen vid resonans \\(3{,}00\\ \\mathrm A\\). Strömmen är maximal eftersom impedansen då är minimal.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Resonansfrekvensen, där \\(X_L=X_C\\): \\(f=\\dfrac{1}{2\\pi\\sqrt{LC}}\\)</p><div class=\"facit-matte\">\\[f=\\frac{1}{2\\pi\\sqrt{0{,}18\\cdot75\\cdot10^{-6}}}\\approx43{,}3\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Resonansfrekvensen är 43,3 Hz.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vid resonans tar reaktanserna ut varandra</p><p>Bara resistansen begränsar strömmen.</p></li><li><p class=\"facit-rubrik\">Ohms lag: \\(U=RI\\), lös ut \\(I\\)</p><div class=\"facit-matte\">\\[I=\\frac{120}{40}=3{,}0\\ \\mathrm{A}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Strömmen vid resonans är 3,0 A.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vid resonans är impedansen så liten som möjligt</p><p>Spolens och kondensatorns reaktanser är lika stora och tar ut varandra. Då är impedansen lika med resistansen. Vid alla andra frekvenser är impedansen större.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Strömmen är störst vid resonans eftersom impedansen då är minst.</p></div></div></div>",
     "familj": "Resonans i LC-krets",
     "formaga": [
       "procedur",
@@ -15702,30 +15702,30 @@ window.BANK2 = [
       "c"
     ],
     "familjNyckelTidigare": "vaxelstrom_spole_kondensator__resonans_i_lc_eller_rlc_krets",
-    "ledtrad": "<p>Vid serieresonans är \\(X_L=X_C\\). Då fås resonansfrekvensen</p>",
+    "ledtrad": "<p>Vad gäller för de två reaktanserna vid resonans? Vad begränsar strömmen då?</p>",
     "spelDelning": "deluppgifter",
     "spelDelar": [
       {
         "etikett": "a",
         "t": "<p>En seriekrets består av R=40 Ω, L=0,18 H och C=75 μF och ansluts till 120 V effektivvärde. Frekvensen kan varieras.</p><span class=\"fig smal\"><svg aria-label=\"Seriekrets med R, L och C ansluten till 120 V med variabel frekvens.\" height=\"232\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" viewBox=\"2.360 6.613 231.280 140.930\" width=\"380\" xmlns=\"http://www.w3.org/2000/svg\"><title>Seriekrets med R, L och C ansluten till 120 V med variabel frekvens.</title><g transform=\"translate(-41,1.29)\"><path d=\"M 54 124 L 54 42 L 70 42\" fill=\"none\" stroke=\"#2B2527\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"></path><rect fill=\"#EDEEF1\" height=\"13\" rx=\"2\" stroke=\"#2B2527\" stroke-width=\"2.2\" width=\"40\" x=\"70\" y=\"35.5\"></rect><text fill=\"#2B2527\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9.5\" font-weight=\"600\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-linejoin=\"round\" stroke-width=\"4\" text-anchor=\"middle\" x=\"90\" y=\"27.5\">R</text><path d=\"M 110 42 L 122 42\" fill=\"none\" stroke=\"#2B2527\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"></path><path d=\"M 122 42 C 123.29 28.05 138.12 28.05 131.91 42 C 129.84 45.91 133.29 45.91 137 42 C 138.29 28.05 153.12 28.05 146.91 42 C 144.84 45.91 148.29 45.91 152 42 C 153.29 28.05 168.12 28.05 161.91 42 C 159.84 45.91 163.29 45.91 167 42 C 168.29 28.05 183.12 28.05 176.91 42 C 174.84 45.91 178.29 45.91 182 42\" fill=\"none\" stroke=\"#2B2527\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.4\"></path><text fill=\"#2B2527\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9.5\" font-weight=\"600\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-linejoin=\"round\" stroke-width=\"4\" text-anchor=\"middle\" x=\"152\" y=\"19.12\">L</text><path d=\"M 182 42 L 212 42\" fill=\"none\" stroke=\"#2B2527\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"></path><line stroke=\"#2B2527\" stroke-linecap=\"round\" stroke-width=\"2.6\" x1=\"218.5\" x2=\"218.5\" y1=\"30\" y2=\"54\"></line><line stroke=\"#2B2527\" stroke-linecap=\"round\" stroke-width=\"2.6\" x1=\"225.5\" x2=\"225.5\" y1=\"30\" y2=\"54\"></line><text fill=\"#2B2527\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9.5\" font-weight=\"600\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-linejoin=\"round\" stroke-width=\"4\" text-anchor=\"middle\" x=\"222\" y=\"22\">C</text><path d=\"M 229 42 L 264 42 L 264 124 L 174 124\" fill=\"none\" stroke=\"#2B2527\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"></path><path d=\"M 144 124 L 54 124\" fill=\"none\" stroke=\"#2B2527\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"></path><circle cx=\"159\" cy=\"124\" fill=\"#FFFFFF\" r=\"15\" stroke=\"#2B2527\" stroke-width=\"2.2\"></circle><path d=\"M 151 124 Q 155 116 159 124 T 167 124\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"2\"></path></g></svg></span><div class=\"spel-en-del\"><p>Bestäm resonansfrekvensen.</p></div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[f_0=\\frac1{2\\pi\\sqrt{LC}}=\\frac1{2\\pi\\sqrt{0{,}18\\cdot75\\cdot10^{-6}}}=43{,}3\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Resonansfrekvensen är \\(43{,}3\\ \\mathrm{Hz}\\).</p></div></div>",
-        "ledtrad": "<p>Vid serieresonans är \\(X_L=X_C\\). Då fås resonansfrekvensen</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Resonansfrekvensen, där \\(X_L=X_C\\): \\(f=\\dfrac{1}{2\\pi\\sqrt{LC}}\\)</p><div class=\"facit-matte\">\\[f=\\frac{1}{2\\pi\\sqrt{0{,}18\\cdot75\\cdot10^{-6}}}\\approx43{,}3\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Resonansfrekvensen är 43,3 Hz.</p></div>",
+        "ledtrad": "<p>Vad gäller för de två reaktanserna vid resonans?</p>",
         "niva": "C",
         "poang": "0/1/0"
       },
       {
         "etikett": "b",
         "t": "<p>En seriekrets består av R=40 Ω, L=0,18 H och C=75 μF och ansluts till 120 V effektivvärde. Frekvensen kan varieras.</p><span class=\"fig smal\"><svg aria-label=\"Seriekrets med R, L och C ansluten till 120 V med variabel frekvens.\" height=\"232\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" viewBox=\"2.360 6.613 231.280 140.930\" width=\"380\" xmlns=\"http://www.w3.org/2000/svg\"><title>Seriekrets med R, L och C ansluten till 120 V med variabel frekvens.</title><g transform=\"translate(-41,1.29)\"><path d=\"M 54 124 L 54 42 L 70 42\" fill=\"none\" stroke=\"#2B2527\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"></path><rect fill=\"#EDEEF1\" height=\"13\" rx=\"2\" stroke=\"#2B2527\" stroke-width=\"2.2\" width=\"40\" x=\"70\" y=\"35.5\"></rect><text fill=\"#2B2527\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9.5\" font-weight=\"600\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-linejoin=\"round\" stroke-width=\"4\" text-anchor=\"middle\" x=\"90\" y=\"27.5\">R</text><path d=\"M 110 42 L 122 42\" fill=\"none\" stroke=\"#2B2527\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"></path><path d=\"M 122 42 C 123.29 28.05 138.12 28.05 131.91 42 C 129.84 45.91 133.29 45.91 137 42 C 138.29 28.05 153.12 28.05 146.91 42 C 144.84 45.91 148.29 45.91 152 42 C 153.29 28.05 168.12 28.05 161.91 42 C 159.84 45.91 163.29 45.91 167 42 C 168.29 28.05 183.12 28.05 176.91 42 C 174.84 45.91 178.29 45.91 182 42\" fill=\"none\" stroke=\"#2B2527\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.4\"></path><text fill=\"#2B2527\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9.5\" font-weight=\"600\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-linejoin=\"round\" stroke-width=\"4\" text-anchor=\"middle\" x=\"152\" y=\"19.12\">L</text><path d=\"M 182 42 L 212 42\" fill=\"none\" stroke=\"#2B2527\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"></path><line stroke=\"#2B2527\" stroke-linecap=\"round\" stroke-width=\"2.6\" x1=\"218.5\" x2=\"218.5\" y1=\"30\" y2=\"54\"></line><line stroke=\"#2B2527\" stroke-linecap=\"round\" stroke-width=\"2.6\" x1=\"225.5\" x2=\"225.5\" y1=\"30\" y2=\"54\"></line><text fill=\"#2B2527\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9.5\" font-weight=\"600\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-linejoin=\"round\" stroke-width=\"4\" text-anchor=\"middle\" x=\"222\" y=\"22\">C</text><path d=\"M 229 42 L 264 42 L 264 124 L 174 124\" fill=\"none\" stroke=\"#2B2527\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"></path><path d=\"M 144 124 L 54 124\" fill=\"none\" stroke=\"#2B2527\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"></path><circle cx=\"159\" cy=\"124\" fill=\"#FFFFFF\" r=\"15\" stroke=\"#2B2527\" stroke-width=\"2.2\"></circle><path d=\"M 151 124 Q 155 116 159 124 T 167 124\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"2\"></path></g></svg></span><div class=\"spel-en-del\"><p>Bestäm strömmen vid resonans.</p></div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[I_{\\mathrm{eff}}=\\frac{U_{\\mathrm{eff}}}{R}=\\frac{120}{40}=3{,}00\\ \\mathrm A\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Strömmen vid resonans är \\(3{,}00\\ \\mathrm A\\).</p></div></div>",
-        "ledtrad": "<p>Vid serieresonans är \\(X_L=X_C\\). Då fås resonansfrekvensen</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vid resonans tar reaktanserna ut varandra</p><p>Bara resistansen begränsar strömmen.</p></li><li><p class=\"facit-rubrik\">Ohms lag: \\(U=RI\\), lös ut \\(I\\)</p><div class=\"facit-matte\">\\[I=\\frac{120}{40}=3{,}0\\ \\mathrm{A}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Strömmen vid resonans är 3,0 A.</p></div>",
+        "ledtrad": "<p>Vilken del av kretsen begränsar strömmen vid resonans?</p>",
         "niva": "C",
         "poang": "0/1/0"
       },
       {
         "etikett": "c",
         "t": "<p>En seriekrets består av R=40 Ω, L=0,18 H och C=75 μF och ansluts till 120 V effektivvärde. Frekvensen kan varieras.</p><span class=\"fig smal\"><svg aria-label=\"Seriekrets med R, L och C ansluten till 120 V med variabel frekvens.\" height=\"232\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" viewBox=\"2.360 6.613 231.280 140.930\" width=\"380\" xmlns=\"http://www.w3.org/2000/svg\"><title>Seriekrets med R, L och C ansluten till 120 V med variabel frekvens.</title><g transform=\"translate(-41,1.29)\"><path d=\"M 54 124 L 54 42 L 70 42\" fill=\"none\" stroke=\"#2B2527\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"></path><rect fill=\"#EDEEF1\" height=\"13\" rx=\"2\" stroke=\"#2B2527\" stroke-width=\"2.2\" width=\"40\" x=\"70\" y=\"35.5\"></rect><text fill=\"#2B2527\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9.5\" font-weight=\"600\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-linejoin=\"round\" stroke-width=\"4\" text-anchor=\"middle\" x=\"90\" y=\"27.5\">R</text><path d=\"M 110 42 L 122 42\" fill=\"none\" stroke=\"#2B2527\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"></path><path d=\"M 122 42 C 123.29 28.05 138.12 28.05 131.91 42 C 129.84 45.91 133.29 45.91 137 42 C 138.29 28.05 153.12 28.05 146.91 42 C 144.84 45.91 148.29 45.91 152 42 C 153.29 28.05 168.12 28.05 161.91 42 C 159.84 45.91 163.29 45.91 167 42 C 168.29 28.05 183.12 28.05 176.91 42 C 174.84 45.91 178.29 45.91 182 42\" fill=\"none\" stroke=\"#2B2527\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.4\"></path><text fill=\"#2B2527\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9.5\" font-weight=\"600\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-linejoin=\"round\" stroke-width=\"4\" text-anchor=\"middle\" x=\"152\" y=\"19.12\">L</text><path d=\"M 182 42 L 212 42\" fill=\"none\" stroke=\"#2B2527\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"></path><line stroke=\"#2B2527\" stroke-linecap=\"round\" stroke-width=\"2.6\" x1=\"218.5\" x2=\"218.5\" y1=\"30\" y2=\"54\"></line><line stroke=\"#2B2527\" stroke-linecap=\"round\" stroke-width=\"2.6\" x1=\"225.5\" x2=\"225.5\" y1=\"30\" y2=\"54\"></line><text fill=\"#2B2527\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9.5\" font-weight=\"600\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-linejoin=\"round\" stroke-width=\"4\" text-anchor=\"middle\" x=\"222\" y=\"22\">C</text><path d=\"M 229 42 L 264 42 L 264 124 L 174 124\" fill=\"none\" stroke=\"#2B2527\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"></path><path d=\"M 144 124 L 54 124\" fill=\"none\" stroke=\"#2B2527\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"></path><circle cx=\"159\" cy=\"124\" fill=\"#FFFFFF\" r=\"15\" stroke=\"#2B2527\" stroke-width=\"2.2\"></circle><path d=\"M 151 124 Q 155 116 159 124 T 167 124\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"2\"></path></g></svg></span><div class=\"spel-en-del\"><p>Förklara varför strömmen blir maximal vid resonans.</p></div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><p class=\"facit-svar\"><strong>Svar:</strong> Vid resonans är \\(X_L=X_C\\), så deras reaktiva bidrag tar ut varandra. Impedansen blir då som minst, \\(Z=R\\), och strömmen blir maximal.</p></div></div>",
-        "ledtrad": "<p>Vid serieresonans är \\(X_L=X_C\\). Då fås resonansfrekvensen</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vid resonans är impedansen så liten som möjligt</p><p>Spolens och kondensatorns reaktanser är lika stora och tar ut varandra. Då är impedansen lika med resistansen. Vid alla andra frekvenser är impedansen större.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Strömmen är störst vid resonans eftersom impedansen då är minst.</p></div>",
+        "ledtrad": "<p>Vad händer med de två reaktanserna vid resonans? Hur påverkar det kretsens impedans?</p>",
         "niva": "C",
         "poang": "0/1/0"
       }
@@ -15915,7 +15915,7 @@ window.BANK2 = [
     "poang": "(1/2/0)",
     "typ": "beräkna medelvärdet av inducerad spänning ur flödesändring i en generator, ur text, sökt spänning",
     "t": "<p>En enkel cykelgenerator har en spole med 350 varv och arean 3,2 cm². När hjulet snurrar vänder magnetfältet genom spolen riktning varje halvt varv, mellan 0,18 T åt ena hållet och 0,18 T åt andra hållet. Hjulet snurrar 6,0 varv per sekund. Bestäm medelvärdet av den inducerade spänningen under ett halvt varv.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Arean måste först skrivas i kvadratmeter.</p></li><li><p class=\"facit-metod\">Under ett halvt varv går flödet från \\(+BA\\) till \\(-BA\\).</p></li><li><div class=\"facit-matte\">\\[A=3{,}2\\ \\mathrm{cm^2}=3{,}2\\cdot10^{-4}\\ \\mathrm{m^2}\\]\\[|\\Delta\\Phi|=2BA=2\\cdot0{,}18\\cdot3{,}2\\cdot10^{-4}=1{,}152\\cdot10^{-4}\\ \\mathrm{Wb}\\]</div></li><li><p class=\"facit-metod\">Ett halvt varv tar halva periodtiden.</p></li><li><div class=\"facit-matte\">\\[\\Delta t=\\frac{1}{2f}=\\frac{1}{12}=0{,}0833\\ \\mathrm s\\]\\[|\\varepsilon_{\\mathrm{med}}|=N\\frac{|\\Delta\\Phi|}{\\Delta t}=350\\frac{1{,}152\\cdot10^{-4}}{0{,}0833}=0{,}484\\ \\mathrm V\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Medelvärdet av spänningens storlek under ett halvt varv är cirka \\(0{,}48\\ \\mathrm V\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flödesändringen under ett halvt varv: \\(|\\Delta\\Phi|=2BA\\)</p><p>Flödet går från \\(BA\\) åt ena hållet till \\(BA\\) åt andra hållet.</p><div class=\"facit-matte\">\\[|\\Delta\\Phi|=2\\cdot0{,}18\\cdot3{,}2\\cdot10^{-4}=1{,}152\\cdot10^{-4}\\ \\mathrm{Wb}\\]</div></li><li><p class=\"facit-rubrik\">Tiden för ett halvt varv</p><div class=\"facit-matte\">\\[\\Delta t=\\frac{0{,}50}{6{,}0}\\approx0{,}0833\\ \\mathrm{s}\\]</div></li><li><p class=\"facit-rubrik\">Faradays induktionslag: \\(|e|=N\\dfrac{|\\Delta\\Phi|}{\\Delta t}\\)</p><div class=\"facit-matte\">\\[|e|=350\\cdot\\frac{1{,}152\\cdot10^{-4}}{0{,}0833}\\approx0{,}48\\ \\mathrm{V}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Medelvärdet av spänningen är 0,48 V.</p></div>",
     "familj": "Generatorn",
     "formaga": [
       "procedur"
@@ -15928,7 +15928,7 @@ window.BANK2 = [
     "svarFormat": "numeriskt",
     "svarEnhet": "V",
     "familjNyckelTidigare": "induktion__generatorprincipen",
-    "ledtrad": "<p>Arean måste först skrivas i kvadratmeter. Under ett halvt varv går flödet från \\(+BA\\) till \\(-BA\\).</p>",
+    "ledtrad": "<p>Hur stor är flödesändringen när fältet vänder riktning? Hur lång tid tar ett halvt varv?</p>",
     "omrTidigare": [
       "induktion"
     ],
@@ -15948,7 +15948,7 @@ window.BANK2 = [
     "typ": "kombinera elektrisk effekt med uppvärmning av vatten, ur text, sökt ström, resistans och tid",
     "t": "<p>En vattenkokare är märkt 230 V och 2000 W. Bestäm strömmen genom kokaren. Bestäm värmeslingans resistans. Hur lång tid tar det att värma 1,2 liter vatten från 20 °C till 100 °C om 85 % av den tillförda energin går till vattnet?</p>",
     "kgInstruktion": "Vattnets specifika värmekapacitet är 4180 J/(kg·°C).",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Använd apparatens märkspänning och märkeffekt.</p></li><li><div class=\"facit-matte\">\\[I=\\frac PU=\\frac{2000}{230}=8{,}70\\ \\mathrm A\\]\\[R=\\frac{U^2}{P}=\\frac{230^2}{2000}=26{,}5\\ \\Omega\\]</div></li><li><p class=\"facit-metod\">Vattnets massa är cirka \\(1{,}2\\ \\mathrm{kg}\\), och temperaturökningen är \\(80\\ ^\\circ\\mathrm C\\).</p></li><li><div class=\"facit-matte\">\\[Q=mc\\Delta T=1{,}2\\cdot4180\\cdot80=4{,}01\\cdot10^5\\ \\mathrm J\\]\\[0{,}85Pt=Q\\Rightarrow t=\\frac{Q}{0{,}85P}=236\\ \\mathrm s\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Strömmen är \\(8{,}7\\ \\mathrm A\\), resistansen \\(26\\ \\Omega\\), och uppvärmningen tar cirka \\(236\\ \\mathrm s\\), alltså \\(3{,}9\\ \\mathrm{min}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Elektrisk effekt: \\(P=UI\\), lös ut \\(I\\)</p><div class=\"facit-matte\">\\[I=\\frac{2000}{230}\\approx8{,}70\\ \\mathrm{A}\\]</div></li><li><p class=\"facit-rubrik\">Ohms lag: \\(U=RI\\), lös ut \\(R\\)</p><div class=\"facit-matte\">\\[R=\\frac{230}{8{,}70}\\approx26~\\Omega\\]</div></li><li><p class=\"facit-rubrik\">Energin som vattnet behöver: \\(E=cm\\Delta T\\)</p><p>Massan är 1,2 kg och temperaturen ska öka 80 °C.</p><div class=\"facit-matte\">\\[E=4180\\cdot1{,}2\\cdot80\\approx4{,}01\\cdot10^5\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Effekten som går till vattnet</p><div class=\"facit-matte\">\\[0{,}85\\cdot2000=1700\\ \\mathrm{W}\\]</div></li><li><p class=\"facit-rubrik\">Tiden: \\(P=\\dfrac{E}{t}\\), lös ut \\(t\\)</p><div class=\"facit-matte\">\\[t=\\frac{4{,}01\\cdot10^5}{1700}\\approx236\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Strömmen är 8,7 A och resistansen 26 Ω. Uppvärmningen tar 236 s, alltså 3,9 minuter.</p></div>",
     "familj": "Sinusformad växelspänning och effektivvärde",
     "formaga": [
       "procedur"
@@ -15959,7 +15959,7 @@ window.BANK2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckelTidigare": "vaxelstrom__sinusformad_vaxelstrom",
-    "ledtrad": "<p>Använd apparatens märkspänning och märkeffekt. Läs av toppvärdet och vinkelfrekvensen ur sinusuttrycket.</p>",
+    "ledtrad": "<p>Hur hör effekt, spänning och ström ihop? Hur mycket energi behöver vattnet?</p>",
     "familjTidigare": [
       "Sinusformad växelström och effektivvärde"
     ],
@@ -17249,7 +17249,7 @@ window.BANK2 = [
     "poang": "(2/0/0)",
     "typ": "beräkna sekundärspänning och ström i en transformator, ur figur, sökt spänning och ström",
     "t": "<p>En transformator har 800 varv i primärlindningen och 40 varv i sekundärlindningen. Primärlindningen ansluts till 230 V växelspänning. Vilken spänning fås över sekundärlindningen? Om transformatorn antas förlustfri och sekundärströmmen är 3,0 A, hur stor är primärströmmen?</p><span class=\"fig bred\"><svg viewBox=\"3.657 8.297 250.880 136.759\" width=\"620\" height=\"338\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Transformator med primär- och sekundärlindning på en gemensam kärna.\" xmlns=\"http://www.w3.org/2000/svg\"><title>Transformator med primär- och sekundärlindning på en gemensam kärna.</title><g transform=\"translate(-29,-12.81)\"><rect x=\"116\" y=\"44\" width=\"84\" height=\"104\" fill=\"none\" stroke=\"#C9CCD2\" stroke-width=\"7\"/><path d=\"M 107 62 C 96 63.09 126 64.72 118 68.8 C 112 72.06 100 71.52 107 75.6 C 96 76.69 126 78.32 118 82.4 C 112 85.66 100 85.12 107 89.2 C 96 90.29 126 91.92 118 96 C 112 99.26 100 98.72 107 102.8 C 96 103.89 126 105.52 118 109.6 C 112 112.86 100 112.32 107 116.4 C 96 117.49 126 119.12 118 123.2 C 112 126.46 100 125.92 107 130\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M 191 62 C 180 63.81 210 66.53 202 73.33 C 196 78.77 184 77.87 191 84.67 C 180 86.48 210 89.2 202 96 C 196 101.44 184 100.53 191 107.33 C 180 109.15 210 111.87 202 118.67 C 196 124.11 184 123.2 191 130\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M 107 62 L 58 62 L 58 130 L 107 130\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M 209 62 L 258 62 L 258 130 L 209 130\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"58\" cy=\"96\" r=\"14\" fill=\"#FFFFFF\" stroke=\"#2B2527\" stroke-width=\"2.2\"/><path d=\"M 50 96 Q 54 88 58 96 T 66 96\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"2\"/><circle cx=\"258\" cy=\"96\" r=\"14\" fill=\"#FFFFFF\" stroke=\"#2B2527\" stroke-width=\"2.2\"/><text x=\"258\" y=\"100\" text-anchor=\"middle\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"11\" font-weight=\"700\" fill=\"#2B2527\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">V</text><text x=\"94\" y=\"34\" text-anchor=\"middle\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"10.5\" font-weight=\"700\" fill=\"#2B2527\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">N₁</text><text x=\"222\" y=\"34\" text-anchor=\"middle\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"10.5\" font-weight=\"700\" fill=\"#2B2527\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">N₂</text></g></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">I en ideal transformator är spänningskvoten lika med varvtalskvoten.</p></li><li><div class=\"facit-matte\">\\[\\frac{U_2}{U_1}=\\frac{N_2}{N_1}\\Rightarrow U_2=230\\frac{40}{800}=11{,}5\\ \\mathrm V\\]</div></li><li><p class=\"facit-metod\">Förlustfri energiöverföring ger lika effekt på båda sidor.</p></li><li><div class=\"facit-matte\">\\[U_1I_1=U_2I_2\\Rightarrow I_1=\\frac{U_2I_2}{U_1}=\\frac{11{,}5\\cdot3{,}0}{230}=0{,}150\\ \\mathrm A\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sekundärspänningen är \\(11{,}5\\ \\mathrm V\\) och primärströmmen \\(0{,}15\\ \\mathrm A\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Spänningarna förhåller sig som varvtalen: \\(\\dfrac{U_2}{U_1}=\\dfrac{N_2}{N_1}\\)</p><div class=\"facit-matte\">\\[U_2=230\\cdot\\frac{40}{800}=11{,}5\\ \\mathrm{V}\\]</div></li><li><p class=\"facit-rubrik\">Förlustfri transformator, lika stor effekt: \\(U_1I_1=U_2I_2\\), lös ut \\(I_1\\)</p><div class=\"facit-matte\">\\[I_1=\\frac{11{,}5\\cdot3{,}0}{230}=0{,}15\\ \\mathrm{A}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Spänningen över sekundärlindningen är 11,5 V. Primärströmmen är 0,15 A.</p></div>",
     "kap": 3,
     "familj": "Transformatorn och kraftöverföring",
     "formaga": [
@@ -17261,7 +17261,7 @@ window.BANK2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckelTidigare": "vaxelstrom__sinusformad_vaxelstrom",
-    "ledtrad": "<p>I en ideal transformator är spänningskvoten lika med varvtalskvoten.</p>",
+    "ledtrad": "<p>Hur hör spänningarna ihop med antalet varv? Vad är lika stort på båda sidor om transformatorn är förlustfri?</p>",
     "familjTidigare": [
       "Sinusformad växelström och effektivvärde"
     ],
@@ -17276,7 +17276,7 @@ window.BANK2 = [
     "poang": "(1/2/0)",
     "typ": "jämföra effektförluster i en kraftledning vid två spänningsnivåer, ur text, sökt förlust",
     "t": "<p>Ett kraftverk ska överföra effekten 5,0 MW genom en ledning med den totala resistansen 4,0 Ω. Beräkna effektförlusten i ledningen om överföringen sker vid 20 kV. Beräkna förlusten om spänningen i stället är 400 kV. Förklara varför man transformerar upp spänningen före överföring.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Vid given överförd effekt gäller \\(I=P/U\\), och ledningsförlusten är \\(P_{\\mathrm f}=RI^2\\).</p></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">20 kV</span><div class=\"facit-arbete\"><div class=\"facit-matte\">\\[I=\\frac{5{,}0\\cdot10^6}{20\\cdot10^3}=250\\ \\mathrm A\\]\\[P_{\\mathrm f}=4{,}0\\cdot250^2=2{,}5\\cdot10^5\\ \\mathrm W=0{,}25\\ \\mathrm{MW}\\]</div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">400 kV</span><div class=\"facit-arbete\"><div class=\"facit-matte\">\\[I=\\frac{5{,}0\\cdot10^6}{400\\cdot10^3}=12{,}5\\ \\mathrm A\\]\\[P_{\\mathrm f}=4{,}0\\cdot12{,}5^2=625\\ \\mathrm W\\]</div></div></div><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Tjugo gånger högre spänning ger tjugo gånger mindre ström och därmed \\(20^2=400\\) gånger mindre resistiv förlust.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Förlusten är \\(0{,}25\\ \\mathrm{MW}\\) vid \\(20\\ \\mathrm{kV}\\), men bara \\(625\\ \\mathrm W\\) vid \\(400\\ \\mathrm{kV}\\). Därför transformeras spänningen upp före lång överföring.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Överföring vid 20 kV: \\(P=UI\\), lös ut \\(I\\)</p><div class=\"facit-matte\">\\[I=\\frac{5{,}0\\cdot10^6}{20\\cdot10^3}=250\\ \\mathrm{A}\\]</div></li><li><p class=\"facit-rubrik\">Förlusten i ledningen: \\(P_{\\text{förlust}}=RI^2\\)</p><div class=\"facit-matte\">\\[P_{\\text{förlust}}=4{,}0\\cdot250^2=2{,}5\\cdot10^5\\ \\mathrm{W}\\]</div></li><li><p class=\"facit-rubrik\">Överföring vid 400 kV</p><div class=\"facit-matte\">\\[I=\\frac{5{,}0\\cdot10^6}{400\\cdot10^3}=12{,}5\\ \\mathrm{A}\\]</div><div class=\"facit-matte\">\\[P_{\\text{förlust}}=4{,}0\\cdot12{,}5^2=625\\ \\mathrm{W}\\]</div></li><li><p class=\"facit-rubrik\">Jämför</p><p>Spänningen är 20 gånger högre. Strömmen blir då 20 gånger mindre och förlusten \\(20^2=400\\) gånger mindre.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Förlusten är 0,25 MW vid 20 kV och 625 W vid 400 kV. Högre spänning ger mindre ström och därför mycket mindre förluster.</p></div>",
     "kap": 3,
     "familj": "Transformatorn och kraftöverföring",
     "formaga": [
@@ -17289,7 +17289,7 @@ window.BANK2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckelTidigare": "vaxelstrom__sinusformad_vaxelstrom",
-    "ledtrad": "<p>Vid given överförd effekt gäller \\(I=P/U\\), och ledningsförlusten är \\(P_{\\mathrm f}=RI^2\\).</p>",
+    "ledtrad": "<p>Hur stor är strömmen i ledningen vid varje spänning? Hur beror förlusten på strömmen?</p>",
     "familjTidigare": [
       "Sinusformad växelström och effektivvärde"
     ],
@@ -17304,7 +17304,7 @@ window.BANK2 = [
     "poang": "(1/2/0)",
     "typ": "förklara växelspänningens uppkomst i en generator, ur figur, sökt förklaring",
     "t": "<p>En ledarslinga roterar med konstant varvtal i ett homogent magnetfält. Förklara varför den inducerade spänningen växlar tecken två gånger per varv. I vilket läge är spänningen störst, och i vilket läge är den noll?</p><span class=\"fig smal\"><svg viewBox=\"5.480 5.477 260.300 167.046\" width=\"380\" height=\"244\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Ledarslinga som roterar i ett homogent magnetfält.\" xmlns=\"http://www.w3.org/2000/svg\"><title>Ledarslinga som roterar i ett homogent magnetfält.</title><g transform=\"translate(-31,-11)\"><line x1=\"48\" y1=\"44\" x2=\"278.4\" y2=\"44\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"286,44 279,47 279,41\" fill=\"#2A5D9E\"/><line x1=\"48\" y1=\"72\" x2=\"278.4\" y2=\"72\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"286,72 279,75 279,69\" fill=\"#2A5D9E\"/><line x1=\"48\" y1=\"100\" x2=\"278.4\" y2=\"100\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"286,100 279,103 279,97\" fill=\"#2A5D9E\"/><line x1=\"48\" y1=\"128\" x2=\"278.4\" y2=\"128\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"286,128 279,131 279,125\" fill=\"#2A5D9E\"/><line x1=\"48\" y1=\"156\" x2=\"278.4\" y2=\"156\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"286,156 279,159 279,153\" fill=\"#2A5D9E\"/><ellipse cx=\"168\" cy=\"100\" rx=\"30\" ry=\"58\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"3\"/><line x1=\"168\" y1=\"26\" x2=\"168\" y2=\"174\" stroke=\"#5C575E\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><path d=\"M 143.57 34.89 A 26 26 0 0 0 192.43 34.89\" fill=\"none\" stroke=\"#B43123\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"192.77,33.95 193.66,44.38 185.39,41.38\" fill=\"#B43123\"/></g></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">För en slinga som roterar med vinkelhastigheten \\(\\omega\\) kan flödet skrivas</p></li><li><div class=\"facit-matte\">\\[\\Phi=BA\\cos(\\omega t),\\qquad \\varepsilon=-N\\frac{d\\Phi}{dt}=NBA\\omega\\sin(\\omega t)\\]</div></li><li><p class=\"facit-metod\">Sinusfunktionen byter tecken två gånger under ett helt varv.</p></li><li><p class=\"facit-metod\">Spänningens belopp är störst när flödet passerar noll och ändras snabbast, alltså när slingans plan är parallellt med fältet.</p></li><li><p class=\"facit-metod\">Den är noll vid flödets maximi- och minimilägen, när planet är vinkelrätt mot fältet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Spänningen växlar tecken två gånger per varv, är störst när slingans plan är parallellt med fältet och noll när planet är vinkelrätt mot fältet.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Spänningen beror på hur snabbt flödet ändras</p><p>Under ett halvt varv ökar flödet genom slingan, och under nästa halva minskar det. Ökning och minskning ger spänning åt olika håll.</p></li><li><p class=\"facit-rubrik\">Planet parallellt med fältet</p><p>Flödet är noll men ändras som snabbast.</p></li><li><p class=\"facit-rubrik\">Planet vinkelrätt mot fältet</p><p>Flödet är störst. Just då vänder det från att öka till att minska, så det ändras inte.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Flödet omväxlande ökar och minskar, så spänningen växlar tecken två gånger per varv. Den är störst när slingans plan är parallellt med fältet och noll när planet är vinkelrätt mot fältet.</p></div>",
     "kap": 3,
     "familj": "Generatorn",
     "formaga": [
@@ -17317,7 +17317,7 @@ window.BANK2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckelTidigare": "induktion__magnetiskt_flode_och_inducerad_spanning",
-    "ledtrad": "<p>För en slinga som roterar med vinkelhastigheten \\(\\omega\\) kan flödet skrivas</p>",
+    "ledtrad": "<p>Vad händer med flödet genom slingan under ett varv? När ändras det snabbast, och när ändras det inte alls?</p>",
     "omrTidigare": [
       "induktion"
     ],
@@ -17613,7 +17613,7 @@ window.BANK2 = [
     "poang": "(1/2/0)",
     "typ": "beräkna toppvärdet av inducerad spänning i en roterande spole, ur text, sökt spänning",
     "t": "<p>En generator har en spole med 200 varv och arean 40 cm² som roterar 50 varv per sekund i ett magnetfält på 0,25 T. Bestäm toppvärdet. Bestäm effektivvärdet.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Varvtalet ger vinkelhastigheten.</p></li><li><div class=\"facit-matte\">\\[A=40\\ \\mathrm{cm^2}=4{,}0\\cdot10^{-3}\\ \\mathrm{m^2}\\]\\[\\omega=2\\pi f=2\\pi\\cdot50=314\\ \\mathrm{rad/s}\\]\\[\\varepsilon_{\\max}=NBA\\omega=200\\cdot0{,}25\\cdot4{,}0\\cdot10^{-3}\\cdot314=62{,}8\\ \\mathrm V\\]</div></li><li><div class=\"facit-berakning\"><p>För en sinusformad spänning gäller</p><div class=\"facit-matte\">\\[\\varepsilon_{\\mathrm{eff}}=\\varepsilon_{\\max}/\\sqrt2\\].</div></div></li><li><div class=\"facit-matte\">\\[\\varepsilon_{\\mathrm{eff}}=\\frac{62{,}8}{\\sqrt2}=44{,}4\\ \\mathrm V\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Toppvärdet är cirka \\(63\\ \\mathrm V\\) och effektivvärdet cirka \\(44\\ \\mathrm V\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelhastigheten: \\(\\omega=2\\pi f\\)</p><div class=\"facit-matte\">\\[\\omega=2\\pi\\cdot50\\approx314\\ \\mathrm{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Toppvärdet för en roterande spole: \\(\\hat u=NBA\\omega\\)</p><div class=\"facit-matte\">\\[\\hat u=200\\cdot0{,}25\\cdot40\\cdot10^{-4}\\cdot314\\approx62{,}8\\ \\mathrm{V}\\]</div></li><li><p class=\"facit-rubrik\">Effektivvärdet: \\(U=\\dfrac{\\hat u}{\\sqrt2}\\)</p><div class=\"facit-matte\">\\[U=\\frac{62{,}8}{\\sqrt2}\\approx44\\ \\mathrm{V}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Toppvärdet är 63 V och effektivvärdet är 44 V.</p></div>",
     "kap": 3,
     "familj": "Generatorn",
     "formaga": [
@@ -17625,7 +17625,7 @@ window.BANK2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckelTidigare": "induktion__generatorprincipen",
-    "ledtrad": "<p>Börja med magnetflödet \\(\\Phi=BA\\cos\\theta\\). Den inducerade emk:n bestäms av hur snabbt flödet ändras: \\(|\\mathcal E|=N|\\Delta\\Phi/\\Delta t|\\).</p>",
+    "ledtrad": "<p>Hur stor är vinkelhastigheten? Vilka storheter bestämmer toppvärdet?</p>",
     "omrTidigare": [
       "induktion"
     ],
@@ -32164,7 +32164,7 @@ window.BANK2 = [
     "typ": "beräkna effektivvärdet ur toppvärdet för en sinusformad växelspänning, ur text, sökt effektivvärde",
     "poang": "(2/0/0)",
     "t": "<p>En sinusformad växelspänning har toppvärdet 325 V.</p><p>Bestäm spänningens effektivvärde.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">För en sinusformad växelspänning är effektivvärdet toppvärdet delat med roten ur två.</p></li><li><div class=\"facit-matte\">\\[U=\\frac{\\hat U}{\\sqrt2}=\\frac{325}{\\sqrt2}=230\\ \\mathrm V\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Effektivvärdet är \\(230\\ \\mathrm V\\).</p><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\">Det är därför eluttaget kallas 230 V trots att spänningen varierar mellan +325 V och −325 V.</p></li><li><p class=\"facit-not\">Effektivvärdet är den likspänning som skulle ge samma effekt i ett motstånd.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Effektivvärdet: \\(U=\\dfrac{\\hat u}{\\sqrt2}\\)</p><div class=\"facit-matte\">\\[U=\\frac{325}{\\sqrt2}\\approx230\\ \\mathrm{V}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Spänningens effektivvärde är 230 V.</p></div>",
     "familj": "Sinusformad växelspänning och effektivvärde",
     "formaga": [
       "procedur"
@@ -32177,7 +32177,7 @@ window.BANK2 = [
     "svarFormat": "numeriskt",
     "svarEnhet": "V",
     "familjNyckelTidigare": "vaxelstrom__effektivvarde",
-    "ledtrad": "<p>För en sinusformad växelspänning är effektivvärdet toppvärdet delat med roten ur två.</p>",
+    "ledtrad": "<p>Hur hör effektivvärdet ihop med toppvärdet?</p>",
     "familjTidigare": [
       "Sinusformad växelström och effektivvärde"
     ],
@@ -32192,21 +32192,21 @@ window.BANK2 = [
     "niva": "E",
     "typ": "bestäm effektivvärde från toppvärde",
     "poang": "(2/0/0)",
-    "t": "<p>En sinusformad växelspänning har toppvärdet 325 V.</p><p>Bestäm effektivvärdet.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>För en sinusformad spänning gäller</p><div class=\"facit-matte\">\\[U_\\mathrm{eff}=U_{\\max}/\\sqrt2\\].</div></div></li><li><div class=\"facit-matte\">\\[U_\\mathrm{eff}=\\frac{325}{\\sqrt2}=229{,}81\\ \\mathrm V\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Effektivvärdet är cirka \\(229{,}8\\ \\mathrm V\\).</p></div>",
+    "t": "<p>En sinusformad växelspänning har toppvärdet 48 V.</p><p>Bestäm effektivvärdet.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Effektivvärdet: \\(U=\\dfrac{\\hat u}{\\sqrt2}\\)</p><div class=\"facit-matte\">\\[U=\\frac{48}{\\sqrt2}\\approx34\\ \\mathrm{V}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Effektivvärdet är 34 V.</p></div>",
     "familj": "Sinusformad växelspänning och effektivvärde",
     "familjNyckel": "vaxelstrom__sinusformad_vaxelstrom_och_effektivvarde",
     "formaga": [
       "procedur"
     ],
     "svarstyp": "numeriskt",
-    "rättSvar": 229.80970388562793,
-    "tolerans": 0.5,
+    "rättSvar": 33.9411,
+    "tolerans": 0.509117,
     "självrättning": true,
     "svarFormat": "numeriskt",
     "svarEnhet": "V",
     "familjNyckelTidigare": "vaxelstrom__effektivvarde",
-    "ledtrad": "<p>För en sinusformad spänning gäller \\(U_\\mathrm{eff}=U_{\\max}/\\sqrt2\\).</p>",
+    "ledtrad": "<p>Hur hör effektivvärdet ihop med toppvärdet?</p>",
     "familjTidigare": [
       "Sinusformad växelström och effektivvärde"
     ],
@@ -32222,7 +32222,7 @@ window.BANK2 = [
     "typ": "bestäm effektivvärde från toppvärde",
     "poang": "(2/0/0)",
     "t": "<p>En sinusformad växelspänning har toppvärdet 170 V.</p><p>Bestäm effektivvärdet.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>För en sinusformad spänning gäller</p><div class=\"facit-matte\">\\[U_\\mathrm{eff}=U_{\\max}/\\sqrt2\\].</div></div></li><li><div class=\"facit-matte\">\\[U_\\mathrm{eff}=\\frac{170}{\\sqrt2}=120{,}21\\ \\mathrm V\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Effektivvärdet är cirka \\(120{,}2\\ \\mathrm V\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Effektivvärdet: \\(U=\\dfrac{\\hat u}{\\sqrt2}\\)</p><div class=\"facit-matte\">\\[U=\\frac{170}{\\sqrt2}\\approx120\\ \\mathrm{V}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Effektivvärdet är 120 V.</p></div>",
     "familj": "Sinusformad växelspänning och effektivvärde",
     "familjNyckel": "vaxelstrom__sinusformad_vaxelstrom_och_effektivvarde",
     "formaga": [
@@ -32235,7 +32235,7 @@ window.BANK2 = [
     "svarFormat": "numeriskt",
     "svarEnhet": "V",
     "familjNyckelTidigare": "vaxelstrom__effektivvarde",
-    "ledtrad": "<p>För en sinusformad spänning gäller \\(U_\\mathrm{eff}=U_{\\max}/\\sqrt2\\).</p>",
+    "ledtrad": "<p>Hur hör effektivvärdet ihop med toppvärdet?</p>",
     "familjTidigare": [
       "Sinusformad växelström och effektivvärde"
     ],
@@ -32251,7 +32251,7 @@ window.BANK2 = [
     "typ": "bestäm frekvens ur vinkelhastighet",
     "poang": "(2/0/0)",
     "t": "<p>En växelspänning beskrivs av \\(u(t)=80\\sin(120\\pi t)\\) V.</p><p>Bestäm frekvensen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Jämför med</p><div class=\"facit-matte\">\\[u=U_{\\max}\\sin(\\omega t)\\].</div></div></li><li><p class=\"facit-metod\">Här är \\(\\omega=120\\pi\\), och \\(f=\\omega/(2\\pi)\\).</p></li><li><div class=\"facit-matte\">\\[f=\\frac{120\\pi}{2\\pi}=60\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Frekvensen är \\(60\\ \\mathrm{Hz}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför med \\(u=\\hat u\\sin(\\omega t)\\) och \\(\\omega=2\\pi f\\)</p><p>Talet framför \\(t\\) är \\(\\omega=120\\pi\\).</p><div class=\"facit-matte\">\\[f=\\frac{120\\pi}{2\\pi}=60\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Frekvensen är 60 Hz.</p></div>",
     "familj": "Sinusformad växelspänning och effektivvärde",
     "familjNyckel": "vaxelstrom__sinusformad_vaxelstrom_och_effektivvarde",
     "formaga": [
@@ -32264,7 +32264,7 @@ window.BANK2 = [
     "svarFormat": "numeriskt",
     "svarEnhet": "Hz",
     "familjNyckelTidigare": "vaxelstrom__sinusformad_vaxelstrom",
-    "ledtrad": "<p>Jämför med \\(u=U_{\\max}\\sin(\\omega t)\\). Här är \\(\\omega=120\\pi\\), och \\(f=\\omega/(2\\pi)\\).</p>",
+    "ledtrad": "<p>Vad betyder talet \\(120\\pi\\) i uttrycket? Hur hör det ihop med frekvensen?</p>",
     "familjTidigare": [
       "Sinusformad växelström och effektivvärde"
     ],
@@ -32280,7 +32280,7 @@ window.BANK2 = [
     "typ": "bestäm frekvens ur vinkelhastighet",
     "poang": "(2/0/0)",
     "t": "<p>En växelspänning beskrivs av \\(u(t)=80\\sin(200\\pi t)\\) V.</p><p>Bestäm frekvensen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Jämför med</p><div class=\"facit-matte\">\\[u=U_{\\max}\\sin(\\omega t)\\].</div></div></li><li><p class=\"facit-metod\">Här är \\(\\omega=200\\pi\\), och \\(f=\\omega/(2\\pi)\\).</p></li><li><div class=\"facit-matte\">\\[f=\\frac{200\\pi}{2\\pi}=100\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Frekvensen är \\(100\\ \\mathrm{Hz}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför med \\(u=\\hat u\\sin(\\omega t)\\) och \\(\\omega=2\\pi f\\)</p><p>Talet framför \\(t\\) är \\(\\omega=200\\pi\\).</p><div class=\"facit-matte\">\\[f=\\frac{200\\pi}{2\\pi}=100\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Frekvensen är 100 Hz.</p></div>",
     "familj": "Sinusformad växelspänning och effektivvärde",
     "familjNyckel": "vaxelstrom__sinusformad_vaxelstrom_och_effektivvarde",
     "formaga": [
@@ -32293,7 +32293,7 @@ window.BANK2 = [
     "svarFormat": "numeriskt",
     "svarEnhet": "Hz",
     "familjNyckelTidigare": "vaxelstrom__sinusformad_vaxelstrom",
-    "ledtrad": "<p>Jämför med \\(u=U_{\\max}\\sin(\\omega t)\\). Här är \\(\\omega=200\\pi\\), och \\(f=\\omega/(2\\pi)\\).</p>",
+    "ledtrad": "<p>Vad betyder talet \\(200\\pi\\) i uttrycket? Hur hör det ihop med frekvensen?</p>",
     "familjTidigare": [
       "Sinusformad växelström och effektivvärde"
     ],
@@ -32309,7 +32309,7 @@ window.BANK2 = [
     "typ": "beräkna medeleffekt i resistor med effektivvärde",
     "poang": "(1/2/0)",
     "t": "<p>Ett motstånd på 92 Ω ansluts till en växelspänning med effektivvärdet 230 V.</p><p>Bestäm medeleffekten.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>För en ren resistor kan effektivvärdet användas direkt:</p><div class=\"facit-matte\">\\[P=U_\\mathrm{eff}^2/R\\].</div></div></li><li><div class=\"facit-matte\">\\[P=\\frac{230^2}{92}=575{,}0\\ \\mathrm W\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Medeleffekten är \\(575\\ \\mathrm W\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ohms lag med effektivvärden: \\(U=RI\\), lös ut \\(I\\)</p><div class=\"facit-matte\">\\[I=\\frac{230}{92}=2{,}5\\ \\mathrm{A}\\]</div></li><li><p class=\"facit-rubrik\">Medeleffekten: \\(P=UI\\)</p><div class=\"facit-matte\">\\[P=230\\cdot2{,}5=575\\ \\mathrm{W}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Medeleffekten är 575 W.</p></div>",
     "familj": "Sinusformad växelspänning och effektivvärde",
     "familjNyckel": "vaxelstrom__sinusformad_vaxelstrom_och_effektivvarde",
     "formaga": [
@@ -32322,7 +32322,7 @@ window.BANK2 = [
     "svarFormat": "numeriskt",
     "svarEnhet": "W",
     "familjNyckelTidigare": "vaxelstrom__sinusformad_vaxelstrom",
-    "ledtrad": "<p>För en ren resistor kan effektivvärdet användas direkt: \\(P=U_\\mathrm{eff}^2/R\\).</p>",
+    "ledtrad": "<p>Hur stor ström driver effektivvärdet genom motståndet?</p>",
     "familjTidigare": [
       "Sinusformad växelström och effektivvärde"
     ],
@@ -32338,7 +32338,7 @@ window.BANK2 = [
     "typ": "förklara varför en roterande spole i ett magnetfält ger växelspänning, ur text, sökt förklaring",
     "poang": "(2/0/0)",
     "t": "<p>I en generator roterar en spole med konstant varvtal i ett homogent magnetfält.</p><p>Förklara varför spolen ger en växelspänning och inte en likspänning. Ange också i vilket läge spänningen är som störst.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Den inducerade spänningen bestäms av hur snabbt det magnetiska flödet genom spolen ändras.</p></li><li><p>När spolen roterar växlar flödet riktning två gånger per varv: först ökar det, sedan minskar det, och därefter går det åt motsatt håll.</p></li><li><p>Eftersom flödesändringen byter tecken byter också den inducerade spänningen tecken, och resultatet blir en spänning som växlar riktning — alltså växelspänning.</p></li><li><p>Spänningen är störst när flödet ändras snabbast.</p></li><li><p>Det sker när spolens plan är parallellt med fältet, alltså när flödet just passerar noll.</p></li><li><p>När spolens plan är vinkelrätt mot fältet är flödet som störst, men just då ändras det inte alls och spänningen är noll.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Spolen ger växelspänning eftersom flödesändringen byter tecken två gånger per varv. Spänningen är störst när spolens plan är parallellt med fältet.</p><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\">Det är lätt att tro att spänningen är störst när flödet är störst.</p></li><li><p class=\"facit-not\">Men det är <em>ändringen</em> av flödet som inducerar spänning, inte flödet i sig.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Spänningen beror på hur snabbt flödet ändras</p><p>Under ett halvt varv ökar flödet genom spolen, och under nästa halva minskar det. Ökning och minskning ger spänning åt olika håll.</p></li><li><p class=\"facit-rubrik\">Spänningen är störst när flödet ändras snabbast</p><p>Det är när spolens plan är parallellt med fältet. Då är flödet noll. När planet är vinkelrätt mot fältet är flödet störst, men just då ändras det inte.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Flödet omväxlande ökar och minskar, så spänningen byter riktning två gånger per varv. Den är störst när spolens plan är parallellt med fältet.</p></div>",
     "familj": "Generatorn",
     "formaga": [
       "begrepp",
@@ -32350,7 +32350,7 @@ window.BANK2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckelTidigare": "induktion__generatorprincipen",
-    "ledtrad": "<p>Den inducerade spänningen bestäms av hur snabbt det magnetiska flödet genom spolen ändras. När spolen roterar växlar flödet riktning två gånger per varv: först ökar det, sedan minskar det, och därefter går det åt motsatt håll.</p>",
+    "ledtrad": "<p>Vad händer med flödet genom spolen under ett varv? När ändras det snabbast?</p>",
     "omrTidigare": [
       "induktion"
     ],
@@ -33107,7 +33107,7 @@ window.BANK2 = [
     "typ": "beräkna kapacitiv reaktans för en kondensator i en växelströmskrets, ur text, sökt reaktans",
     "poang": "(2/0/0)",
     "t": "<p>En kondensator med kapacitansen 22 μF ansluts till växelström med frekvensen 50 Hz.</p><p>Bestäm den kapacitiva reaktansen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[X_C=\\frac1{2\\pi fC}=\\frac1{2\\pi\\cdot50\\cdot22\\cdot10^{-6}}=145\\ \\mathrm\\Omega\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den kapacitiva reaktansen är \\(145\\ \\mathrm\\Omega\\).</p><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\">Reaktansen minskar när frekvensen ökar.</p></li><li><p class=\"facit-not\">En kondensator släpper alltså igenom höga frekvenser lätt men blockerar låga, och vid likström är reaktansen oändlig.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kondensatorns reaktans: \\(X_C=\\dfrac{1}{2\\pi fC}\\)</p><div class=\"facit-matte\">\\[X_C=\\frac{1}{2\\pi\\cdot50\\cdot22\\cdot10^{-6}}\\approx145~\\Omega\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den kapacitiva reaktansen är 145 Ω.</p></div>",
     "familj": "Induktiv och kapacitiv reaktans",
     "formaga": [
       "procedur"
@@ -33120,7 +33120,7 @@ window.BANK2 = [
     "svarFormat": "numeriskt",
     "svarEnhet": "Ω",
     "familjNyckelTidigare": "vaxelstrom_spole_kondensator__kapacitiv_reaktans",
-    "ledtrad": "<p>Jämför reaktanserna \\(X_L=\\omega L\\) och \\(X_C=1/(\\omega C)\\). Vid resonans är de lika stora.</p>",
+    "ledtrad": "<p>Hur beror kondensatorns reaktans på frekvensen och kapacitansen?</p>",
     "familjTidigare": [
       "Spole, kondensator och resonans i växelström"
     ]
@@ -33136,7 +33136,7 @@ window.BANK2 = [
     "typ": "beräkna resonansfrekvensen för en LC-krets, ur text, sökt frekvens",
     "poang": "(2/0/0)",
     "t": "<p>En LC-krets består av en spole med induktansen 0,25 H och en kondensator på 40 μF.</p><p>Bestäm kretsens resonansfrekvens.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Vid resonans är den induktiva och den kapacitiva reaktansen lika stora.</p></li><li><div class=\"facit-matte\">\\[f_0=\\frac1{2\\pi\\sqrt{LC}}=\\frac1{2\\pi\\sqrt{0{,}25\\cdot40\\cdot10^{-6}}}=50{,}3\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Resonansfrekvensen är \\(50{,}3\\ \\mathrm{Hz}\\).</p><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\">Det är resonansen som gör att en radiomottagare kan välja ut en station.</p></li><li><p class=\"facit-not\">Genom att ändra kapacitansen flyttar man resonansfrekvensen till just den sändare man vill lyssna på.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Resonansfrekvensen, där \\(X_L=X_C\\): \\(f=\\dfrac{1}{2\\pi\\sqrt{LC}}\\)</p><div class=\"facit-matte\">\\[f=\\frac{1}{2\\pi\\sqrt{0{,}25\\cdot40\\cdot10^{-6}}}\\approx50{,}3\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kretsens resonansfrekvens är 50,3 Hz.</p></div>",
     "familj": "Resonans i LC-krets",
     "formaga": [
       "procedur"
@@ -33149,7 +33149,7 @@ window.BANK2 = [
     "svarFormat": "numeriskt",
     "svarEnhet": "Hz",
     "familjNyckelTidigare": "vaxelstrom_spole_kondensator__resonans_i_lc_eller_rlc_krets",
-    "ledtrad": "<p>Vid resonans är den induktiva och den kapacitiva reaktansen lika stora.</p>",
+    "ledtrad": "<p>Vad gäller för de två reaktanserna vid resonans?</p>",
     "familjTidigare": [
       "Spole, kondensator och resonans i växelström"
     ]
@@ -34039,7 +34039,7 @@ window.BANK2 = [
     "typ": "beräkna induktiv reaktans och ström samt undersöka hur de ändras med frekvensen, ur text, sökt reaktans och ström",
     "poang": "(1/2/0)",
     "t": "<p>En spole med induktansen 0,15 H ansluts till en växelspänning med effektivvärdet 230 V och frekvensen 50 Hz. Bortse från spolens resistans.</p><ol type=\"a\"><li>Bestäm den induktiva reaktansen och strömmen genom spolen.</li><li>Frekvensen fördubblas medan spänningen hålls oförändrad. Vad händer med strömmen?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[X_L=2\\pi fL=2\\pi\\cdot50\\cdot0{,}15=47{,}1\\ \\mathrm\\Omega\\]\\[I=\\frac{U}{X_L}=\\frac{230}{47{,}1}=4{,}88\\ \\mathrm A\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Reaktansen är \\(47{,}1\\ \\mathrm\\Omega\\) och strömmen \\(4{,}9\\ \\mathrm A\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Reaktansen är proportionell mot frekvensen, så den fördubblas till \\(94{,}2\\ \\mathrm\\Omega\\).</p></li><li><p>Eftersom spänningen är oförändrad halveras strömmen.</p></li><li><div class=\"facit-matte\">\\[I=\\frac{230}{94{,}2}=2{,}44\\ \\mathrm A\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Strömmen halveras till \\(2{,}4\\ \\mathrm A\\).</p></div></div><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\">Spolen och kondensatorn beter sig tvärtom mot varandra.</p></li><li><p class=\"facit-not\">Spolen bromsar höga frekvenser medan kondensatorn släpper igenom dem, vilket är grunden för att bygga filter.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Spolens reaktans: \\(X_L=2\\pi fL\\)</p><div class=\"facit-matte\">\\[X_L=2\\pi\\cdot50\\cdot0{,}15\\approx47{,}1~\\Omega\\]</div></li><li><p class=\"facit-rubrik\">Ohms lag med reaktansen: \\(U=X_LI\\), lös ut \\(I\\)</p><div class=\"facit-matte\">\\[I=\\frac{230}{47{,}1}\\approx4{,}9\\ \\mathrm{A}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Reaktansen är 47 Ω och strömmen är 4,9 A.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Reaktansen är proportionell mot frekvensen: \\(X_L=2\\pi fL\\)</p><p>Dubbelt så hög frekvens ger dubbelt så stor reaktans.</p></li><li><p class=\"facit-rubrik\">Ohms lag med reaktansen: \\(U=X_LI\\)</p><p>Spänningen är oförändrad. Dubbelt så stor reaktans ger då halva strömmen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Strömmen halveras.</p></div></div></div>",
     "familj": "Induktiv och kapacitiv reaktans",
     "formaga": [
       "procedur",
@@ -34051,14 +34051,14 @@ window.BANK2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckelTidigare": "vaxelstrom_spole_kondensator__induktiv_reaktans",
-    "ledtrad": "<p>Jämför reaktanserna \\(X_L=\\omega L\\) och \\(X_C=1/(\\omega C)\\). Vid resonans är de lika stora.</p>",
+    "ledtrad": "<p>Hur beror spolens reaktans på frekvensen? Vad ger den för ström?</p>",
     "spelDelning": "deluppgifter",
     "spelDelar": [
       {
         "etikett": "a",
         "t": "<p>En spole med induktansen 0,15 H ansluts till en växelspänning med effektivvärdet 230 V och frekvensen 50 Hz. Bortse från spolens resistans.</p><div class=\"spel-en-del\"><p>Bestäm den induktiva reaktansen och strömmen genom spolen.</p></div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[X_L=2\\pi fL=2\\pi\\cdot50\\cdot0{,}15=47{,}1\\ \\mathrm\\Omega\\]\\[I=\\frac{U}{X_L}=\\frac{230}{47{,}1}=4{,}88\\ \\mathrm A\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Reaktansen är \\(47{,}1\\ \\mathrm\\Omega\\) och strömmen \\(4{,}9\\ \\mathrm A\\).</p></div></div>",
-        "ledtrad": "<p>Jämför reaktanserna \\(X_L=\\omega L\\) och \\(X_C=1/(\\omega C)\\). Vid resonans är de lika stora.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Spolens reaktans: \\(X_L=2\\pi fL\\)</p><div class=\"facit-matte\">\\[X_L=2\\pi\\cdot50\\cdot0{,}15\\approx47{,}1~\\Omega\\]</div></li><li><p class=\"facit-rubrik\">Ohms lag med reaktansen: \\(U=X_LI\\), lös ut \\(I\\)</p><div class=\"facit-matte\">\\[I=\\frac{230}{47{,}1}\\approx4{,}9\\ \\mathrm{A}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Reaktansen är 47 Ω och strömmen är 4,9 A.</p></div>",
+        "ledtrad": "<p>Hur beror spolens reaktans på frekvensen? Vilket samband finns mellan spänning, reaktans och ström?</p>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 2
@@ -34066,8 +34066,8 @@ window.BANK2 = [
       {
         "etikett": "b",
         "t": "<p>En spole med induktansen 0,15 H ansluts till en växelspänning med effektivvärdet 230 V och frekvensen 50 Hz. Bortse från spolens resistans.</p><div class=\"spel-en-del\"><p>Frekvensen fördubblas medan spänningen hålls oförändrad. Vad händer med strömmen?</p></div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Reaktansen är proportionell mot frekvensen, så den fördubblas till \\(94{,}2\\ \\mathrm\\Omega\\).</p></li><li><p>Eftersom spänningen är oförändrad halveras strömmen.</p></li><li><div class=\"facit-matte\">\\[I=\\frac{230}{94{,}2}=2{,}44\\ \\mathrm A\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Strömmen halveras till \\(2{,}4\\ \\mathrm A\\).</p></div></div>",
-        "ledtrad": "<p>Jämför reaktanserna \\(X_L=\\omega L\\) och \\(X_C=1/(\\omega C)\\). Vid resonans är de lika stora.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Reaktansen är proportionell mot frekvensen: \\(X_L=2\\pi fL\\)</p><p>Dubbelt så hög frekvens ger dubbelt så stor reaktans.</p></li><li><p class=\"facit-rubrik\">Ohms lag med reaktansen: \\(U=X_LI\\)</p><p>Spänningen är oförändrad. Dubbelt så stor reaktans ger då halva strömmen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Strömmen halveras.</p></div>",
+        "ledtrad": "<p>Vad händer med reaktansen när frekvensen fördubblas?</p>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 2
@@ -34087,21 +34087,21 @@ window.BANK2 = [
     "niva": "E",
     "typ": "beräkna induktiv reaktans",
     "poang": "(2/0/0)",
-    "t": "<p>En ideal spole har induktansen 0,2 H och ansluts till växelström med frekvensen 50 Hz.</p><p>Bestäm den induktiva reaktansen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p><strong>Spole i växelström:</strong> Den induktiva reaktansen är</p><div class=\"facit-matte\">\\[X_L=2\\pi fL\\].</div></div></li><li><p>Högre frekvens eller större induktans ger alltså större reaktans.</p></li></ol><div class=\"facit-v2\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Använd</p><div class=\"facit-matte\">\\[X_L=2\\pi fL\\].</div></div></li><li><div class=\"facit-matte\">\\[X_L=2\\pi\\cdot50\\cdot0{,}2=62{,}83\\ \\Omega\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Reaktansen är cirka \\(62{,}83\\ \\Omega\\).</p></div></div></div>",
+    "t": "<p>En ideal spole har induktansen 0,35 H och ansluts till växelström med frekvensen 50 Hz.</p><p>Bestäm den induktiva reaktansen.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Spolens reaktans: \\(X_L=2\\pi fL\\)</p><div class=\"facit-matte\">\\[X_L=2\\pi\\cdot50\\cdot0{,}35\\approx110~\\Omega\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den induktiva reaktansen är 110 Ω.</p></div>",
     "familj": "Induktiv och kapacitiv reaktans",
     "familjNyckel": "vaxelstrom_spole_kondensator__spole_kondensator_och_resonans_i_vaxelstrom",
     "formaga": [
       "procedur"
     ],
     "svarstyp": "numeriskt",
-    "rättSvar": 62.83185307179587,
-    "tolerans": 0.2,
+    "rättSvar": 109.956,
+    "tolerans": 1.64934,
     "självrättning": true,
     "svarFormat": "numeriskt",
     "svarEnhet": "Ω",
     "familjNyckelTidigare": "vaxelstrom_spole_kondensator__induktiv_reaktans",
-    "ledtrad": "<p>Jämför reaktanserna \\(X_L=\\omega L\\) och \\(X_C=1/(\\omega C)\\). Vid resonans är de lika stora.</p>",
+    "ledtrad": "<p>Hur beror spolens reaktans på frekvensen och induktansen?</p>",
     "familjTidigare": [
       "Spole, kondensator och resonans i växelström"
     ],
@@ -34117,7 +34117,7 @@ window.BANK2 = [
     "typ": "beräkna induktiv reaktans",
     "poang": "(2/0/0)",
     "t": "<p>En ideal spole har induktansen 0,01 H och ansluts till växelström med frekvensen 400 Hz.</p><p>Bestäm den induktiva reaktansen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p><strong>Spole i växelström:</strong> Den induktiva reaktansen är</p><div class=\"facit-matte\">\\[X_L=2\\pi fL\\].</div></div></li><li><p>Högre frekvens eller större induktans ger alltså större reaktans.</p></li></ol><div class=\"facit-v2\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Använd</p><div class=\"facit-matte\">\\[X_L=2\\pi fL\\].</div></div></li><li><div class=\"facit-matte\">\\[X_L=2\\pi\\cdot400\\cdot0{,}01=25{,}13\\ \\Omega\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Reaktansen är cirka \\(25{,}13\\ \\Omega\\).</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Spolens reaktans: \\(X_L=2\\pi fL\\)</p><div class=\"facit-matte\">\\[X_L=2\\pi\\cdot400\\cdot0{,}01\\approx25~\\Omega\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den induktiva reaktansen är 25 Ω.</p></div>",
     "familj": "Induktiv och kapacitiv reaktans",
     "familjNyckel": "vaxelstrom_spole_kondensator__spole_kondensator_och_resonans_i_vaxelstrom",
     "formaga": [
@@ -34130,7 +34130,7 @@ window.BANK2 = [
     "svarFormat": "numeriskt",
     "svarEnhet": "Ω",
     "familjNyckelTidigare": "vaxelstrom_spole_kondensator__induktiv_reaktans",
-    "ledtrad": "<p>Jämför reaktanserna \\(X_L=\\omega L\\) och \\(X_C=1/(\\omega C)\\). Vid resonans är de lika stora.</p>",
+    "ledtrad": "<p>Hur beror spolens reaktans på frekvensen och induktansen?</p>",
     "familjTidigare": [
       "Spole, kondensator och resonans i växelström"
     ],
@@ -34147,7 +34147,7 @@ window.BANK2 = [
     "typ": "beräkna kapacitiv reaktans",
     "poang": "(2/0/0)",
     "t": "<p>En kondensator på 100 μF ansluts till växelström med frekvensen 50 Hz.</p><p>Bestäm den kapacitiva reaktansen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p><strong>Kondensator i växelström:</strong> Den kapacitiva reaktansen är</p><div class=\"facit-matte\">\\[X_C=1/(2\\pi fC)\\].</div></div></li><li><p>Högre frekvens eller större kapacitans ger mindre reaktans.</p></li></ol><div class=\"facit-v2\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Använd</p><div class=\"facit-matte\">\\[X_C=1/(2\\pi fC)\\].</div></div></li><li><div class=\"facit-matte\">\\[X_C=\\frac{1}{2\\pi\\cdot50\\cdot0{,}0001}=31{,}83\\ \\Omega\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Reaktansen är cirka \\(31{,}83\\ \\Omega\\).</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kondensatorns reaktans: \\(X_C=\\dfrac{1}{2\\pi fC}\\)</p><div class=\"facit-matte\">\\[X_C=\\frac{1}{2\\pi\\cdot50\\cdot100\\cdot10^{-6}}\\approx32~\\Omega\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den kapacitiva reaktansen är 32 Ω.</p></div>",
     "familj": "Induktiv och kapacitiv reaktans",
     "familjNyckel": "vaxelstrom_spole_kondensator__spole_kondensator_och_resonans_i_vaxelstrom",
     "formaga": [
@@ -34160,7 +34160,7 @@ window.BANK2 = [
     "svarFormat": "numeriskt",
     "svarEnhet": "Ω",
     "familjNyckelTidigare": "vaxelstrom_spole_kondensator__kapacitiv_reaktans",
-    "ledtrad": "<p>Jämför reaktanserna \\(X_L=\\omega L\\) och \\(X_C=1/(\\omega C)\\). Vid resonans är de lika stora.</p>",
+    "ledtrad": "<p>Hur beror kondensatorns reaktans på frekvensen och kapacitansen?</p>",
     "familjTidigare": [
       "Spole, kondensator och resonans i växelström"
     ]
@@ -34176,7 +34176,7 @@ window.BANK2 = [
     "typ": "beräkna kapacitiv reaktans",
     "poang": "(2/0/0)",
     "t": "<p>En kondensator på 4,7 μF ansluts till växelström med frekvensen 1000 Hz.</p><p>Bestäm den kapacitiva reaktansen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p><strong>Kondensator i växelström:</strong> Den kapacitiva reaktansen är</p><div class=\"facit-matte\">\\[X_C=1/(2\\pi fC)\\].</div></div></li><li><p>Högre frekvens eller större kapacitans ger mindre reaktans.</p></li></ol><div class=\"facit-v2\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Använd</p><div class=\"facit-matte\">\\[X_C=1/(2\\pi fC)\\].</div></div></li><li><div class=\"facit-matte\">\\[X_C=\\frac{1}{2\\pi\\cdot1000\\cdot4{,}7\\cdot10^{-6}}=33{,}86\\ \\Omega\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Reaktansen är cirka \\(33{,}86\\ \\Omega\\).</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kondensatorns reaktans: \\(X_C=\\dfrac{1}{2\\pi fC}\\)</p><div class=\"facit-matte\">\\[X_C=\\frac{1}{2\\pi\\cdot1000\\cdot4{,}7\\cdot10^{-6}}\\approx34~\\Omega\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den kapacitiva reaktansen är 34 Ω.</p></div>",
     "familj": "Induktiv och kapacitiv reaktans",
     "familjNyckel": "vaxelstrom_spole_kondensator__spole_kondensator_och_resonans_i_vaxelstrom",
     "formaga": [
@@ -34189,7 +34189,7 @@ window.BANK2 = [
     "svarFormat": "numeriskt",
     "svarEnhet": "Ω",
     "familjNyckelTidigare": "vaxelstrom_spole_kondensator__kapacitiv_reaktans",
-    "ledtrad": "<p>Jämför reaktanserna \\(X_L=\\omega L\\) och \\(X_C=1/(\\omega C)\\). Vid resonans är de lika stora.</p>",
+    "ledtrad": "<p>Hur beror kondensatorns reaktans på frekvensen och kapacitansen?</p>",
     "familjTidigare": [
       "Spole, kondensator och resonans i växelström"
     ]
@@ -34205,7 +34205,7 @@ window.BANK2 = [
     "typ": "bestäm resonansfrekvens i LC-krets",
     "poang": "(1/2/0)",
     "t": "<p>En ideal LC-krets har L = 0,12 H och C = 22 μF.</p><p>Bestäm resonansfrekvensen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Resonans:</strong> Vid resonans gäller \\(X_L=X_C\\), vilket ger \\(f=1/(2\\pi\\sqrt{LC})\\).</p></li></ol><div class=\"facit-v2\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Resonansfrekvensen är</p><div class=\"facit-matte\">\\[f_0=1/(2\\pi\\sqrt{LC})\\].</div></div></li><li><div class=\"facit-matte\">\\[f_0=\\frac{1}{2\\pi\\sqrt{0{,}12\\cdot22\\cdot10^{-6}}}=97{,}95\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Resonansfrekvensen är cirka \\(97{,}95\\ \\mathrm{Hz}\\).</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Resonansfrekvensen, där \\(X_L=X_C\\): \\(f=\\dfrac{1}{2\\pi\\sqrt{LC}}\\)</p><div class=\"facit-matte\">\\[f=\\frac{1}{2\\pi\\sqrt{0{,}12\\cdot22\\cdot10^{-6}}}\\approx98\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Resonansfrekvensen är 98 Hz.</p></div>",
     "familj": "Resonans i LC-krets",
     "familjNyckel": "vaxelstrom_spole_kondensator__spole_kondensator_och_resonans_i_vaxelstrom",
     "formaga": [
@@ -34218,7 +34218,7 @@ window.BANK2 = [
     "svarFormat": "numeriskt",
     "svarEnhet": "Hz",
     "familjNyckelTidigare": "vaxelstrom_spole_kondensator__resonans_i_lc_eller_rlc_krets",
-    "ledtrad": "<p>Resonansfrekvensen är \\(f_0=1/(2\\pi\\sqrt{LC})\\). Jämför reaktanserna \\(X_L=\\omega L\\) och \\(X_C=1/(\\omega C)\\).</p>",
+    "ledtrad": "<p>Vad gäller för de två reaktanserna vid resonans?</p>",
     "familjTidigare": [
       "Spole, kondensator och resonans i växelström"
     ]
@@ -44106,21 +44106,21 @@ window.BANK2 = [
     "omr": "vaxelstrom_spole_kondensator",
     "niva": "C",
     "poang": "(1/2/0)",
-    "t": "<p>En ideal LC-krets har \\(L=0{,}20\\ \\mathrm H\\) och \\(C=50\\,\\mu\\mathrm F\\). Bestäm resonansfrekvensen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Resonans:</strong> Vid resonans gäller \\(X_L=X_C\\), vilket ger \\(f=1/(2\\pi\\sqrt{LC})\\).</p></li><li><p>\\[f_0=\\frac{1}{2\\pi\\sqrt{LC}}=\\frac{1}{2\\pi\\sqrt{0{,}20\\cdot50\\cdot10^{-6}}}\\approx50{,}3\\ \\mathrm{Hz}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 50 Hz.</p></div></div>",
+    "t": "<p>En ideal LC-krets har \\(L=0{,}20\\ \\mathrm H\\) och \\(C=80\\,\\mu\\mathrm F\\). Bestäm resonansfrekvensen.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Resonansfrekvensen, där \\(X_L=X_C\\): \\(f=\\dfrac{1}{2\\pi\\sqrt{LC}}\\)</p><div class=\"facit-matte\">\\[f=\\frac{1}{2\\pi\\sqrt{0{,}20\\cdot80\\cdot10^{-6}}}\\approx39{,}8\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Resonansfrekvensen är 40 Hz.</p></div>",
     "familj": "Resonans i LC-krets",
     "formaga": [
       "procedur"
     ],
     "familjNyckel": "vaxelstrom_spole_kondensator__spole_kondensator_och_resonans_i_vaxelstrom",
     "svarstyp": "numeriskt",
-    "rättSvar": 50.3,
-    "tolerans": 1,
+    "rättSvar": 39.7887,
+    "tolerans": 0.596831,
     "självrättning": true,
     "svarFormat": "numeriskt",
     "svarEnhet": "Hz",
     "miniräknare": true,
-    "ledtrad": "<p>Jämför reaktanserna \\(X_L=\\omega L\\) och \\(X_C=1/(\\omega C)\\). Vid resonans är de lika stora.</p>",
+    "ledtrad": "<p>Vad gäller för de två reaktanserna vid resonans?</p>",
     "familjTidigare": [
       "Spole, kondensator och resonans i växelström"
     ]
@@ -44132,7 +44132,7 @@ window.BANK2 = [
     "niva": "A",
     "poang": "(0/1/2)",
     "t": "<p>En LC-krets består av en spole med induktansen 2,5 mH och en kondensator.</p><ol type=\"a\"><li>Vilken kapacitans ger resonansfrekvensen 100 kHz?</li><li>Kapacitansen fyrdubblas. Vilken blir resonansfrekvensen?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Resonansfrekvensen är</p><div class=\"facit-matte\">\\[f=\\dfrac{1}{2\\pi\\sqrt{LC}}\\].</div></div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(C=\\dfrac{1}{(2\\pi f)^2L}=\\dfrac{1}{(2\\pi\\cdot10^5)^2\\cdot2{,}5\\cdot10^{-3}}\\approx1{,}01\\cdot10^{-9}\\) F \\(=1{,}01\\) nF.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(f\\) är proportionell mot \\(\\frac{1}{\\sqrt C}\\).</p></li><li><p>Fyra gånger så stor kapacitans ger halva frekvensen: 50 kHz.</p></li></ol></div></div><p class=\"facit-svar\"><strong>Svar:</strong> a) cirka 1,01 nF &nbsp; b) 50 kHz</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Resonansfrekvensen, där \\(X_L=X_C\\): \\(f=\\dfrac{1}{2\\pi\\sqrt{LC}}\\), lös ut \\(C\\)</p><div class=\"facit-matte\">\\[C=\\frac{1}{(2\\pi f)^2L}\\]</div><div class=\"facit-matte\">\\[C=\\frac{1}{(2\\pi\\cdot100\\cdot10^3)^2\\cdot2{,}5\\cdot10^{-3}}\\approx1{,}01\\cdot10^{-9}\\ \\mathrm{F}\\]</div></li><li><p class=\"facit-rubrik\">Fyra gånger så stor kapacitans</p><p>Resonansfrekvensen är omvänt proportionell mot \\(\\sqrt{C}\\), och \\(\\sqrt4=2\\). Frekvensen halveras.</p><div class=\"facit-matte\">\\[f=\\frac{100}{2}=50\\ \\mathrm{kHz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kapacitansen 1,01 nF ger 100 kHz. När den fyrdubblas blir resonansfrekvensen 50 kHz.</p></div>",
     "familj": "Resonans i LC-krets",
     "formaga": [
       "procedur",
@@ -44141,7 +44141,7 @@ window.BANK2 = [
     "miniräknare": true,
     "geogebra": false,
     "självrättning": true,
-    "ledtrad": "<p>Lös ut \\(C\\) ur formeln för resonansfrekvensen. Hur beror \\(f\\) på \\(C\\)?</p>",
+    "ledtrad": "<p>Vad gäller för de två reaktanserna vid resonans? Hur beror resonansfrekvensen på kapacitansen?</p>",
     "spel": false,
     "traningsniva": 4,
     "arbetsinsats": 2,
@@ -47412,7 +47412,7 @@ window.BANK2 = [
     "niva": "C",
     "poang": "(1/2/0)",
     "t": "<p>En resistor utvecklar samma medeleffekt med en sinusformad växelspänning som med 230 V likspänning.</p><p>Bestäm växelspänningens toppvärde.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Likspänningen 230 V motsvarar växelspänningens effektivvärde.</p></li><li><p>För en sinusformad växelspänning gäller</p></li><li><div class=\"facit-matte\">\\[U_\\mathrm{max}=\\sqrt2\\,U_\\mathrm{eff}=\\sqrt2\\cdot230\\approx325\\ \\mathrm V.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka \\(325\\,\\mathrm V\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Effektivvärdet ger samma medeleffekt som en lika stor likspänning</p><p>Växelspänningens effektivvärde är alltså 230 V.</p></li><li><p class=\"facit-rubrik\">Toppvärdet är \\(\\sqrt2\\) gånger effektivvärdet: \\(\\hat u=\\sqrt2\\,U\\)</p><div class=\"facit-matte\">\\[\\hat u=\\sqrt2\\cdot230\\approx325\\ \\mathrm{V}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Växelspänningens toppvärde är 325 V.</p></div>",
     "familj": "Sinusformad växelspänning och effektivvärde",
     "formaga": [
       "procedur"
@@ -47426,7 +47426,7 @@ window.BANK2 = [
     "miniräknare": true,
     "geogebra": false,
     "svarEnhet": "V",
-    "ledtrad": "<p>Läs av toppvärdet och vinkelfrekvensen ur sinusuttrycket. Använd \\(U_{eff}=U_{max}/\\sqrt2\\) och \\(\\omega=2\\pi f\\).</p>",
+    "ledtrad": "<p>Vilket av växelspänningens värden motsvarar likspänningen?</p>",
     "familjTidigare": [
       "Sinusformad växelström och effektivvärde"
     ],
@@ -47439,7 +47439,7 @@ window.BANK2 = [
     "niva": "C",
     "poang": "(1/2/0)",
     "t": "<p>En resistor på 46 Ω ansluts till en sinusformad växelspänning med effektivvärdet 230 V.</p><p>Bestäm strömmens effektivvärde.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">För en ren resistor kan Ohms lag användas direkt med effektivvärden.</p></li><li><div class=\"facit-matte\">\\[I_{eff}=\\frac{U_{eff}}R=\\frac{230}{46}=5{,}0\\ \\mathrm A\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5{,}0\\ \\mathrm A\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ohms lag med effektivvärden: \\(U=RI\\), lös ut \\(I\\)</p><div class=\"facit-matte\">\\[I=\\frac{230}{46}=5{,}0\\ \\mathrm{A}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Strömmens effektivvärde är 5,0 A.</p></div>",
     "familj": "Sinusformad växelspänning och effektivvärde",
     "formaga": [
       "procedur",
@@ -47454,7 +47454,7 @@ window.BANK2 = [
     "miniräknare": true,
     "geogebra": false,
     "svarEnhet": "A",
-    "ledtrad": "<p>För en ren resistor kan Ohms lag användas direkt med effektivvärden.</p>",
+    "ledtrad": "<p>Vilket samband finns mellan spänning, resistans och ström?</p>",
     "familjTidigare": [
       "Sinusformad växelström och effektivvärde"
     ],
@@ -51083,7 +51083,7 @@ window.BANK2 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En ideal transformator har 1200 varv i primärspolen och 120 varv i sekundärspolen. Primärspänningen är 230 V. Bestäm sekundärspänningen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>För en ideal transformator gäller</p><div class=\"facit-matte\">\\[U_s/U_p=N_s/N_p\\].</div></div></li><li><p>\\[U_s=230\\cdot\\frac{120}{1200}=23\\ \\mathrm V.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sekundärspänningen är \\(23\\ \\mathrm V\\). Färre varv på sekundärsidan ger lägre spänning.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Spänningarna förhåller sig som varvtalen: \\(\\dfrac{U_2}{U_1}=\\dfrac{N_2}{N_1}\\)</p><div class=\"facit-matte\">\\[U_2=230\\cdot\\frac{120}{1200}=23\\ \\mathrm{V}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sekundärspänningen är 23 V.</p></div>",
     "familj": "Transformatorn och kraftöverföring",
     "formaga": [
       "procedur"
@@ -51094,7 +51094,7 @@ window.BANK2 = [
     "självrättning": true,
     "miniräknare": true,
     "geogebra": false,
-    "ledtrad": "<p>Jämför spolarnas varvtal med spänningarna: \\(U_s/U_p=N_s/N_p\\).</p>",
+    "ledtrad": "<p>Hur hör spänningarna ihop med antalet varv?</p>",
     "svarFormat": "numeriskt",
     "svarEnhet": "V",
     "familjTidigare": [
@@ -51109,7 +51109,7 @@ window.BANK2 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>En ideal transformator höjer spänningen från 10 kV till 400 kV. Strömmen på lågspänningssidan är 800 A. Bestäm strömmen på högspänningssidan och förklara varför hög spänning används vid överföring.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>I en ideal transformator är effekten lika på båda sidor:</p></li><li><p>\\[U_pI_p=U_sI_s.\\]</p></li><li><p>\\[I_s=\\frac{10\\,000\\cdot800}{400\\,000}=20\\ \\mathrm A.\\]</p></li><li><p>För samma överförda effekt ger högre spänning lägre ström.</p></li><li><p>Ledningsförlusten är \\(P_{förlust}=I^2R\\), så den mindre strömmen minskar värmeförlusterna kraftigt.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ideal transformator, lika stor effekt: \\(U_1I_1=U_2I_2\\), lös ut \\(I_2\\)</p><div class=\"facit-matte\">\\[I_2=\\frac{10\\cdot10^3\\cdot800}{400\\cdot10^3}=20\\ \\mathrm{A}\\]</div></li><li><p class=\"facit-rubrik\">Förlusten i en ledning: \\(P_{\\text{förlust}}=RI^2\\)</p><p>Samma effekt vid högre spänning ger mindre ström. Förlusten beror på strömmen i kvadrat och minskar därför kraftigt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Strömmen på högspänningssidan är 20 A. Hög spänning ger liten ström och därför små förluster i ledningarna.</p></div>",
     "familj": "Transformatorn och kraftöverföring",
     "formaga": [
       "begrepp",
@@ -51121,7 +51121,7 @@ window.BANK2 = [
     "självrättning": false,
     "miniräknare": true,
     "geogebra": false,
-    "ledtrad": "<p>Använd effektbevarande och koppla sedan strömmen till \\(I^2R\\)-förlusterna.</p>",
+    "ledtrad": "<p>Vad är lika stort på båda sidor av en ideal transformator? Hur beror förlusten i en ledning på strömmen?</p>",
     "familjTidigare": [
       "Generatorer och transformatorer"
     ],
@@ -51134,7 +51134,7 @@ window.BANK2 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>En generator ger sinusformad spänning. Beskriv två olika förändringar som ökar spänningens toppvärde och förklara dem med Faradays induktionslag.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Faradays lag ger</p><div class=\"facit-matte\">\\[|\\mathcal E|=N|d\\Phi/dt|\\].</div></div></li><li><p>Toppvärdet kan därför ökas genom exempelvis fler varv \\(N\\), starkare magnetfält, större spolareal eller snabbare rotation.</p></li><li><p>Fler varv gör att samma flödesändring bidrar i fler ledarvarv.</p></li><li><p>Snabbare rotation gör att magnetflödet genom spolen ändras snabbare.</p></li><li><p>Båda ökar därför \\(|d\\Phi/dt|\\) eller faktorn framför den.</p></li><li><p><strong>Viktigt:</strong> Det räcker inte att bara säga ”mer magnetism”; förändringen måste kopplas till magnetiskt flöde och förändringstakt.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faradays induktionslag: \\(|e|=N\\dfrac{|\\Delta\\Phi|}{\\Delta t}\\)</p><p>Spänningen beror på antalet varv och på hur snabbt flödet genom varje varv ändras.</p></li><li><p class=\"facit-rubrik\">Fler varv</p><p>Samma flödesändring ger spänning i fler varv, och spänningarna adderas.</p></li><li><p class=\"facit-rubrik\">Snabbare rotation</p><p>Flödesändringen är lika stor men sker på kortare tid.</p></li><li><p class=\"facit-rubrik\">Andra möjligheter</p><p>Ett starkare magnetfält eller en större spolarea ger större flödesändring.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Toppvärdet ökar till exempel om spolen får fler varv eller roterar snabbare, eftersom båda ger större flödesändring per sekund genom hela spolen.</p></div>",
     "familj": "Generatorn",
     "formaga": [
       "begrepp",
@@ -51146,7 +51146,7 @@ window.BANK2 = [
     "självrättning": false,
     "miniräknare": true,
     "geogebra": false,
-    "ledtrad": "<p>Utgå från \\(|\\mathcal E|=N|d\\Phi/dt|\\) och förändra en faktor i taget.</p>",
+    "ledtrad": "<p>Vilka storheter påverkar hur snabbt flödet genom spolen ändras?</p>",
     "omrTidigare": [
       "induktion"
     ],
@@ -51162,7 +51162,7 @@ window.BANK2 = [
     "typ": "toppvärde i jordens magnetfält",
     "poang": "(1/0/0)",
     "t": "<p>En kvadratisk spole med sidan 20,0 cm och 100 varv roterar kring en vertikal axel med 1 500 varv/min. Jordens horisontella fältkomposant är 20,0 µT. Beräkna toppvärdet av den inducerade spänningen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\omega=\\dfrac{1\\,500}{60}\\cdot2\\pi\\approx157\\) rad/s.</p></li><li><div class=\"facit-matte\">\\[\\hat u=100\\cdot20{,}0\\cdot10^{-6}\\cdot0{,}0400\\cdot157\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}0126\\) V</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelhastigheten: \\(\\omega=2\\pi f\\)</p><p>Spolen roterar 1 500 varv på 60 s.</p><div class=\"facit-matte\">\\[\\omega=2\\pi\\cdot\\frac{1500}{60}\\approx157\\ \\mathrm{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Toppvärdet för en roterande spole: \\(\\hat u=NBA\\omega\\)</p><div class=\"facit-matte\">\\[\\hat u=100\\cdot20{,}0\\cdot10^{-6}\\cdot0{,}200^2\\cdot157\\approx0{,}0126\\ \\mathrm{V}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Toppvärdet är 0,0126 V.</p></div>",
     "id": "3.400",
     "miniräknare": true,
     "geogebra": false,
@@ -51176,7 +51176,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Omvandla varvtalet till vinkelhastighet.</p>",
+    "ledtrad": "<p>Hur stor är vinkelhastigheten? Vilka storheter bestämmer toppvärdet?</p>",
     "traningsniva": 2,
     "svarEnhet": "V",
     "familjNyckel": "vaxelstrom__generatorn"
@@ -51188,7 +51188,7 @@ window.BANK2 = [
     "typ": "toppvärde för platt spole",
     "poang": "(1/0/0)",
     "t": "<p>En platt spole med arean 0,10 m² och 1 000 varv roterar med 60 varv/s i ett magnetfält med flödestätheten 0,20 T. Bestäm toppvärdet av den inducerade spänningen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\omega=2\\pi\\cdot60\\].</div></li><li><div class=\"facit-matte\">\\[\\hat u=1\\,000\\cdot0{,}20\\cdot0{,}10\\cdot2\\pi\\cdot60\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7\\,540\\) V</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelhastigheten: \\(\\omega=2\\pi f\\)</p><div class=\"facit-matte\">\\[\\omega=2\\pi\\cdot60\\approx377\\ \\mathrm{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Toppvärdet för en roterande spole: \\(\\hat u=NBA\\omega\\)</p><div class=\"facit-matte\">\\[\\hat u=1000\\cdot0{,}20\\cdot0{,}10\\cdot377=7540\\ \\mathrm{V}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Toppvärdet är 7 540 V.</p></div>",
     "id": "3.401",
     "miniräknare": true,
     "geogebra": false,
@@ -51202,7 +51202,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>\\(\\omega=2\\pi f\\).</p>",
+    "ledtrad": "<p>Hur stor är vinkelhastigheten? Vilka storheter bestämmer toppvärdet?</p>",
     "traningsniva": 1,
     "svarEnhet": "V",
     "familjNyckel": "vaxelstrom__generatorn"
@@ -51214,7 +51214,7 @@ window.BANK2 = [
     "typ": "spänning vid en viss tid",
     "poang": "(1/2/0)",
     "t": "<p>En rektangulär spole med sidorna 8,0 cm och 20 cm har 500 varv och roterar med 120 varv/min i ett magnetfält med flödestätheten 0,60 T. Vid \\(t=0\\) är \\(u=0\\).</p><ol type=\"a\"><li>Bestäm toppvärdet av spänningen.</li><li>Hur stor är spänningen efter 0,50 s?</li><li>Efter hur lång tid når spänningen första gången 30 V?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\omega=2\\pi\\cdot2{,}0=4\\pi\\) rad/s.</p></li><li><div class=\"facit-matte\">\\[\\hat u=500\\cdot0{,}60\\cdot0{,}016\\cdot4\\pi\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(60\\) V</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\omega t=4\\pi\\cdot0{,}50=2\\pi\\), och \\(\\sin2\\pi=0\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0 V</p><p class=\"facit-svar\"><strong>Svar:</strong> 0 V</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(60\\sin(4\\pi t)=30\\iff4\\pi t=\\arcsin0{,}50\\approx0{,}524\\), så \\(t\\approx\\dfrac{0{,}524}{4\\pi}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}041\\) s</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelhastigheten: \\(\\omega=2\\pi f\\)</p><p>Spolen roterar 120 varv på 60 s, alltså 2,0 varv per sekund.</p><div class=\"facit-matte\">\\[\\omega=2\\pi\\cdot2{,}0\\approx12{,}57\\ \\mathrm{rad/s}\\]</div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Toppvärdet för en roterande spole: \\(\\hat u=NBA\\omega\\)</p><div class=\"facit-matte\">\\[\\hat u=500\\cdot0{,}60\\cdot0{,}080\\cdot0{,}20\\cdot12{,}57\\approx60\\ \\mathrm{V}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Toppvärdet är 60 V.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antalet varv efter 0,50 s</p><div class=\"facit-matte\">\\[2{,}0\\cdot0{,}50=1{,}0\\]</div><p>Spolen har roterat ett helt varv och är tillbaka i samma läge som vid \\(t=0\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Spänningen är 0 V.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Toppvärdet för en roterande spole: \\(\\hat u=NBA\\omega\\)</p><div class=\"facit-matte\">\\[\\hat u=500\\cdot0{,}60\\cdot0{,}080\\cdot0{,}20\\cdot12{,}57\\approx60{,}3\\ \\mathrm{V}\\]</div></li><li><p class=\"facit-rubrik\">Spänningen som funktion av tiden: \\(u=\\hat u\\sin(\\omega t)\\)</p><div class=\"facit-matte\">\\[60{,}3\\sin(12{,}57t)=30\\]</div><div class=\"facit-matte\">\\[\\sin(12{,}57t)\\approx0{,}4975\\]</div><div class=\"facit-matte\">\\[12{,}57t\\approx0{,}5207\\]</div><div class=\"facit-matte\">\\[t=\\frac{0{,}5207}{12{,}57}\\approx0{,}041\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Spänningen når 30 V efter 0,041 s.</p></div></div></div>",
     "id": "3.402",
     "miniräknare": true,
     "geogebra": false,
@@ -51258,8 +51258,8 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "Bestäm toppvärdet av spänningen.",
         "t": "<p>En rektangulär spole med sidorna 8,0 cm och 20 cm har 500 varv och roterar med 120 varv/min i ett magnetfält med flödestätheten 0,60 T. Vid \\(t=0\\) är \\(u=0\\).</p><p>Bestäm toppvärdet av spänningen.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\omega=2\\pi\\cdot2{,}0=4\\pi\\) rad/s.</p></li><li><div class=\"facit-matte\">\\[\\hat u=500\\cdot0{,}60\\cdot0{,}016\\cdot4\\pi\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(60\\) V</p></div>",
-        "ledtrad": "<p>120 varv/min är 2,0 varv/s.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelhastigheten: \\(\\omega=2\\pi f\\)</p><p>Spolen roterar 120 varv på 60 s, alltså 2,0 varv per sekund.</p><div class=\"facit-matte\">\\[\\omega=2\\pi\\cdot2{,}0\\approx12{,}57\\ \\mathrm{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Toppvärdet för en roterande spole: \\(\\hat u=NBA\\omega\\)</p><div class=\"facit-matte\">\\[\\hat u=500\\cdot0{,}60\\cdot0{,}080\\cdot0{,}20\\cdot12{,}57\\approx60\\ \\mathrm{V}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Toppvärdet är 60 V.</p></div>",
+        "ledtrad": "<p>Hur stor är vinkelhastigheten? Vilka storheter bestämmer toppvärdet?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
@@ -51268,8 +51268,8 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "Hur stor är spänningen efter 0,50 s?",
         "t": "<p>En rektangulär spole med sidorna 8,0 cm och 20 cm har 500 varv och roterar med 120 varv/min i ett magnetfält med flödestätheten 0,60 T. Vid \\(t=0\\) är \\(u=0\\).</p>Toppvärdet är 60 V och spolen roterar med 120 varv/min.<p>Hur stor är spänningen efter 0,50 s?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\omega t=4\\pi\\cdot0{,}50=2\\pi\\), och \\(\\sin2\\pi=0\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0 V</p><p class=\"facit-svar\"><strong>Svar:</strong> 0 V</p></div>",
-        "ledtrad": "<p>Hur många varv har spolen roterat?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelhastigheten: \\(\\omega=2\\pi f\\)</p><p>Spolen roterar 120 varv på 60 s, alltså 2,0 varv per sekund.</p><div class=\"facit-matte\">\\[\\omega=2\\pi\\cdot2{,}0\\approx12{,}57\\ \\mathrm{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Antalet varv efter 0,50 s</p><div class=\"facit-matte\">\\[2{,}0\\cdot0{,}50=1{,}0\\]</div><p>Spolen har roterat ett helt varv och är tillbaka i samma läge som vid \\(t=0\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Spänningen är 0 V.</p></div>",
+        "ledtrad": "<p>Hur många varv har spolen roterat efter 0,50 s?</p>",
         "niva": "C",
         "poang": "(0/1/0)",
         "traningsniva": 2
@@ -51278,14 +51278,14 @@ window.BANK2 = [
         "etikett": "c",
         "fraga": "Efter hur lång tid når spänningen första gången 30 V?",
         "t": "<p>En rektangulär spole med sidorna 8,0 cm och 20 cm har 500 varv och roterar med 120 varv/min i ett magnetfält med flödestätheten 0,60 T. Vid \\(t=0\\) är \\(u=0\\).</p>Toppvärdet är 60 V och spolen roterar med 120 varv/min.<p>Efter hur lång tid når spänningen första gången 30 V?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(60\\sin(4\\pi t)=30\\iff4\\pi t=\\arcsin0{,}50\\approx0{,}524\\), så \\(t\\approx\\dfrac{0{,}524}{4\\pi}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}041\\) s</p></div>",
-        "ledtrad": "<p>Lös \\(\\hat u\\sin\\omega t=30\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelhastigheten: \\(\\omega=2\\pi f\\)</p><p>Spolen roterar 120 varv på 60 s, alltså 2,0 varv per sekund.</p><div class=\"facit-matte\">\\[\\omega=2\\pi\\cdot2{,}0\\approx12{,}57\\ \\mathrm{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Toppvärdet för en roterande spole: \\(\\hat u=NBA\\omega\\)</p><div class=\"facit-matte\">\\[\\hat u=500\\cdot0{,}60\\cdot0{,}080\\cdot0{,}20\\cdot12{,}57\\approx60{,}3\\ \\mathrm{V}\\]</div></li><li><p class=\"facit-rubrik\">Spänningen som funktion av tiden: \\(u=\\hat u\\sin(\\omega t)\\)</p><div class=\"facit-matte\">\\[60{,}3\\sin(12{,}57t)=30\\]</div><div class=\"facit-matte\">\\[\\sin(12{,}57t)\\approx0{,}4975\\]</div><div class=\"facit-matte\">\\[12{,}57t\\approx0{,}5207\\]</div><div class=\"facit-matte\">\\[t=\\frac{0{,}5207}{12{,}57}\\approx0{,}041\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Spänningen når 30 V efter 0,041 s.</p></div>",
+        "ledtrad": "<p>Hur beskriver man spänningen som funktion av tiden? Vilken vinkel ger 30 V?</p>",
         "niva": "C",
         "poang": "(0/1/0)",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>\\(u=\\hat u\\sin\\omega t\\).</p>",
+    "ledtrad": "<p>Hur stor är vinkelhastigheten? Hur beskriver man spänningen som funktion av tiden?</p>",
     "traningsniva": 3,
     "familjNyckel": "vaxelstrom__generatorn"
   },
@@ -51296,7 +51296,7 @@ window.BANK2 = [
     "typ": "toppvärde vid högre varvtal",
     "poang": "(1/0/0)",
     "t": "<p>En bilgenerator ger toppvärdet 12,7 V när spolen roterar med 1 100 varv/min. Hur stort blir toppvärdet vid 2 500 varv/min om inget annat ändras?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\hat u\\) är proportionellt mot \\(\\omega\\): \\(12{,}7\\cdot\\dfrac{2\\,500}{1\\,100}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(28{,}9\\) V</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Toppvärdet är proportionellt mot varvtalet: \\(\\hat u=NBA\\omega\\)</p><div class=\"facit-matte\">\\[\\hat u=12{,}7\\cdot\\frac{2500}{1100}\\approx28{,}9\\ \\mathrm{V}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Toppvärdet blir 28,9 V.</p></div>",
     "id": "3.403",
     "miniräknare": true,
     "geogebra": false,
@@ -51310,7 +51310,7 @@ window.BANK2 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Hur beror \\(\\hat u\\) på varvtalet?</p>",
+    "ledtrad": "<p>Hur beror toppvärdet på varvtalet?</p>",
     "traningsniva": 2,
     "svarEnhet": "V",
     "familjNyckel": "vaxelstrom__generatorn"
@@ -51322,7 +51322,7 @@ window.BANK2 = [
     "typ": "toppvärde och effektivvärde",
     "poang": "(2/1/0)",
     "t": "<p>En cirkulär spole med 550 varv och radien 8,0 cm roterar med 120 varv/s i ett magnetfält med flödestätheten 0,55 T.</p><ol type=\"a\"><li>Bestäm toppvärdet av spänningen.</li><li>Bestäm spänningens effektivvärde.</li><li>Hur många varv per sekund ska spolen rotera för att effektivvärdet ska fördubblas?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\hat u=550\\cdot0{,}55\\cdot\\pi\\cdot0{,}080^2\\cdot2\\pi\\cdot120\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4\\,586\\) V</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[U=\\dfrac{\\hat u}{\\sqrt2}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3\\,243\\) V</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>Spänningen är proportionell mot \\(\\omega\\): \\(2\\cdot120\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(240\\) varv/s</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelhastigheten: \\(\\omega=2\\pi f\\)</p><div class=\"facit-matte\">\\[\\omega=2\\pi\\cdot120\\approx754\\ \\mathrm{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Toppvärdet för en roterande spole: \\(\\hat u=NBA\\omega\\)</p><div class=\"facit-matte\">\\[\\hat u=550\\cdot0{,}55\\cdot\\pi\\cdot0{,}080^2\\cdot754\\approx4590\\ \\mathrm{V}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Toppvärdet är 4 590 V.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelhastigheten: \\(\\omega=2\\pi f\\)</p><div class=\"facit-matte\">\\[\\omega=2\\pi\\cdot120\\approx754\\ \\mathrm{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Toppvärdet för en roterande spole: \\(\\hat u=NBA\\omega\\)</p><div class=\"facit-matte\">\\[\\hat u=550\\cdot0{,}55\\cdot\\pi\\cdot0{,}080^2\\cdot754\\approx4590\\ \\mathrm{V}\\]</div></li><li><p class=\"facit-rubrik\">Effektivvärdet: \\(U=\\dfrac{\\hat u}{\\sqrt2}\\)</p><div class=\"facit-matte\">\\[U=\\frac{4590}{\\sqrt2}\\approx3240\\ \\mathrm{V}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Effektivvärdet är 3 240 V.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Spänningen är proportionell mot antalet varv per sekund: \\(\\hat u=NBA\\omega\\)</p><p>Dubbelt så hög spänning kräver dubbelt så snabb rotation.</p><div class=\"facit-matte\">\\[2\\cdot120=240\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Spolen ska rotera 240 varv per sekund.</p></div></div></div>",
     "id": "3.404",
     "miniräknare": true,
     "geogebra": false,
@@ -51366,8 +51366,8 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "Bestäm toppvärdet av spänningen.",
         "t": "<p>En cirkulär spole med 550 varv och radien 8,0 cm roterar med 120 varv/s i ett magnetfält med flödestätheten 0,55 T.</p><p>Bestäm toppvärdet av spänningen.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\hat u=550\\cdot0{,}55\\cdot\\pi\\cdot0{,}080^2\\cdot2\\pi\\cdot120\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4\\,586\\) V</p></div>",
-        "ledtrad": "<p>Arean är \\(\\pi r^2\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelhastigheten: \\(\\omega=2\\pi f\\)</p><div class=\"facit-matte\">\\[\\omega=2\\pi\\cdot120\\approx754\\ \\mathrm{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Toppvärdet för en roterande spole: \\(\\hat u=NBA\\omega\\)</p><div class=\"facit-matte\">\\[\\hat u=550\\cdot0{,}55\\cdot\\pi\\cdot0{,}080^2\\cdot754\\approx4590\\ \\mathrm{V}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Toppvärdet är 4 590 V.</p></div>",
+        "ledtrad": "<p>Hur stor är vinkelhastigheten? Vilka storheter bestämmer toppvärdet?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
@@ -51376,8 +51376,8 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "Bestäm spänningens effektivvärde.",
         "t": "<p>En cirkulär spole med 550 varv och radien 8,0 cm roterar med 120 varv/s i ett magnetfält med flödestätheten 0,55 T.</p>Toppvärdet är 4,59 kV.<p>Bestäm spänningens effektivvärde.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[U=\\dfrac{\\hat u}{\\sqrt2}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3\\,243\\) V</p></div>",
-        "ledtrad": "<p>\\(U=\\dfrac{\\hat u}{\\sqrt2}\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelhastigheten: \\(\\omega=2\\pi f\\)</p><div class=\"facit-matte\">\\[\\omega=2\\pi\\cdot120\\approx754\\ \\mathrm{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Toppvärdet för en roterande spole: \\(\\hat u=NBA\\omega\\)</p><div class=\"facit-matte\">\\[\\hat u=550\\cdot0{,}55\\cdot\\pi\\cdot0{,}080^2\\cdot754\\approx4590\\ \\mathrm{V}\\]</div></li><li><p class=\"facit-rubrik\">Effektivvärdet: \\(U=\\dfrac{\\hat u}{\\sqrt2}\\)</p><div class=\"facit-matte\">\\[U=\\frac{4590}{\\sqrt2}\\approx3240\\ \\mathrm{V}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Effektivvärdet är 3 240 V.</p></div>",
+        "ledtrad": "<p>Hur stort är toppvärdet? Hur hör effektivvärdet ihop med det?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
@@ -51386,14 +51386,14 @@ window.BANK2 = [
         "etikett": "c",
         "fraga": "Hur många varv per sekund ska spolen rotera för att effektivvärdet ska fördubblas?",
         "t": "<p>En cirkulär spole med 550 varv och radien 8,0 cm roterar med 120 varv/s i ett magnetfält med flödestätheten 0,55 T.</p>Spolen roterar med 120 varv/s.<p>Hur många varv per sekund ska spolen rotera för att effektivvärdet ska fördubblas?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Spänningen är proportionell mot \\(\\omega\\): \\(2\\cdot120\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(240\\) varv/s</p></div>",
-        "ledtrad": "<p>Hur beror spänningen på varvtalet?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Spänningen är proportionell mot antalet varv per sekund: \\(\\hat u=NBA\\omega\\)</p><p>Dubbelt så hög spänning kräver dubbelt så snabb rotation.</p><div class=\"facit-matte\">\\[2\\cdot120=240\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Spolen ska rotera 240 varv per sekund.</p></div>",
+        "ledtrad": "<p>Hur beror spänningen på hur snabbt spolen roterar?</p>",
         "niva": "C",
         "poang": "(0/1/0)",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>\\(\\hat u=NBA\\omega\\).</p>",
+    "ledtrad": "<p>Hur stor är vinkelhastigheten? Vilka storheter bestämmer toppvärdet?</p>",
     "traningsniva": 2,
     "familjNyckel": "vaxelstrom__generatorn"
   },
@@ -51404,7 +51404,7 @@ window.BANK2 = [
     "typ": "ström och area ur effektivvärden",
     "poang": "(1/1/0)",
     "t": "<p>En generatorspole med 950 varv roterar med frekvensen 85 Hz i ett magnetfält med flödestätheten 0,030 T. Effektivvärdena av spänning och ström är 150 V och 70,0 A.</p><ol type=\"a\"><li>Vilket toppvärde har strömmen?</li><li>Hur stor tvärsnittsarea har spolen?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\hat\\imath=\\sqrt2\\cdot70{,}0\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(99\\) A</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\hat u=\\sqrt2\\cdot150\\approx212\\) V.</p></li><li><p>\\(A=\\dfrac{\\hat u}{NB\\omega}=\\dfrac{212}{950\\cdot0{,}030\\cdot2\\pi\\cdot85}\\approx0{,}0139\\) m².</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(139\\) cm²</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Toppvärdet är \\(\\sqrt2\\) gånger effektivvärdet: \\(\\hat\\imath=\\sqrt2\\,I\\)</p><div class=\"facit-matte\">\\[\\hat\\imath=\\sqrt2\\cdot70{,}0\\approx99{,}0\\ \\mathrm{A}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Strömmens toppvärde är 99,0 A.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Toppvärdet är \\(\\sqrt2\\) gånger effektivvärdet: \\(\\hat u=\\sqrt2\\,U\\)</p><div class=\"facit-matte\">\\[\\hat u=\\sqrt2\\cdot150\\approx212\\ \\mathrm{V}\\]</div></li><li><p class=\"facit-rubrik\">Vinkelhastigheten: \\(\\omega=2\\pi f\\)</p><div class=\"facit-matte\">\\[\\omega=2\\pi\\cdot85\\approx534\\ \\mathrm{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Toppvärdet för en roterande spole: \\(\\hat u=NBA\\omega\\), lös ut \\(A\\)</p><div class=\"facit-matte\">\\[A=\\frac{212}{950\\cdot0{,}030\\cdot534}\\approx0{,}0139\\ \\mathrm{m^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Spolens tvärsnittsarea är 139 cm².</p></div></div></div>",
     "id": "3.405",
     "miniräknare": true,
     "geogebra": false,
@@ -51442,8 +51442,8 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "Vilket toppvärde har strömmen?",
         "t": "<p>En generatorspole med 950 varv roterar med frekvensen 85 Hz i ett magnetfält med flödestätheten 0,030 T. Effektivvärdena av spänning och ström är 150 V och 70,0 A.</p><p>Vilket toppvärde har strömmen?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\hat\\imath=\\sqrt2\\cdot70{,}0\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(99\\) A</p></div>",
-        "ledtrad": "<p>\\(\\hat\\imath=\\sqrt2\\,I\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Toppvärdet är \\(\\sqrt2\\) gånger effektivvärdet: \\(\\hat\\imath=\\sqrt2\\,I\\)</p><div class=\"facit-matte\">\\[\\hat\\imath=\\sqrt2\\cdot70{,}0\\approx99{,}0\\ \\mathrm{A}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Strömmens toppvärde är 99,0 A.</p></div>",
+        "ledtrad": "<p>Hur hör toppvärdet ihop med effektivvärdet?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
@@ -51452,14 +51452,14 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "Hur stor tvärsnittsarea har spolen?",
         "t": "<p>En generatorspole med 950 varv roterar med frekvensen 85 Hz i ett magnetfält med flödestätheten 0,030 T. Effektivvärdena av spänning och ström är 150 V och 70,0 A.</p><p>Hur stor tvärsnittsarea har spolen?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\hat u=\\sqrt2\\cdot150\\approx212\\) V.</p></li><li><p>\\(A=\\dfrac{\\hat u}{NB\\omega}=\\dfrac{212}{950\\cdot0{,}030\\cdot2\\pi\\cdot85}\\approx0{,}0139\\) m².</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(139\\) cm²</p></div>",
-        "ledtrad": "<p>Bestäm först spänningens toppvärde.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Toppvärdet är \\(\\sqrt2\\) gånger effektivvärdet: \\(\\hat u=\\sqrt2\\,U\\)</p><div class=\"facit-matte\">\\[\\hat u=\\sqrt2\\cdot150\\approx212\\ \\mathrm{V}\\]</div></li><li><p class=\"facit-rubrik\">Vinkelhastigheten: \\(\\omega=2\\pi f\\)</p><div class=\"facit-matte\">\\[\\omega=2\\pi\\cdot85\\approx534\\ \\mathrm{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Toppvärdet för en roterande spole: \\(\\hat u=NBA\\omega\\), lös ut \\(A\\)</p><div class=\"facit-matte\">\\[A=\\frac{212}{950\\cdot0{,}030\\cdot534}\\approx0{,}0139\\ \\mathrm{m^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Spolens tvärsnittsarea är 139 cm².</p></div>",
+        "ledtrad": "<p>Hur stort är spänningens toppvärde? Vilka storheter bestämmer det?</p>",
         "niva": "C",
         "poang": "(0/1/0)",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Toppvärdet är \\(\\sqrt2\\) gånger effektivvärdet.</p>",
+    "ledtrad": "<p>Hur hör toppvärdet ihop med effektivvärdet? Vilka storheter bestämmer spänningens toppvärde?</p>",
     "traningsniva": 3,
     "familjNyckel": "vaxelstrom__generatorn"
   },
@@ -51471,7 +51471,7 @@ window.BANK2 = [
     "poang": "(1/2/2)",
     "t": "<p>En generator har en kvadratisk spole med sidan 6,0 cm och 85 varv koppartråd med diametern 0,59 mm. Spolen roterar i ett magnetfält med flödestätheten 0,65 T och driver en lampa märkt 12,0 V och 25,0 W. Lampan ska få effektivspänningen 12,0 V.</p><ol type=\"a\"><li>Hur många varv per sekund ska spolen rotera om man bortser från spolens resistans?</li><li>Hur många varv per sekund krävs om spolens resistans tas med?</li></ol>",
     "kgInstruktion": "Koppars resistivitet är \\(1{,}7\\cdot10^{-8}\\) Ωm.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\hat u=12{,}0\\sqrt2\\approx17{,}0\\) V.</p></li><li><p>\\(\\omega=\\dfrac{\\hat u}{NBA}=\\dfrac{17{,}0}{85\\cdot0{,}65\\cdot0{,}0036}\\approx85\\) rad/s, så \\(f=\\dfrac{\\omega}{2\\pi}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(14\\) varv/s</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>Strömmen: \\(I=\\dfrac{25{,}0}{12{,}0}\\approx2{,}08\\) A.</p></li><li><p>Trådens längd: \\(85\\cdot4\\cdot0{,}060=20{,}4\\) m, så \\(R=\\dfrac{\\rho l}{A}\\approx1{,}27\\) Ω.</p></li><li><p>Ems (effektivvärde): \\(12{,}0+1{,}27\\cdot2{,}08\\approx14{,}6\\) V.</p></li><li><div class=\"facit-matte\">\\[f=\\dfrac{14{,}6\\sqrt2}{85\\cdot0{,}65\\cdot0{,}0036\\cdot2\\pi}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(17\\) varv/s</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Toppvärdet är \\(\\sqrt2\\) gånger effektivvärdet: \\(\\hat u=\\sqrt2\\,U\\)</p><div class=\"facit-matte\">\\[\\hat u=\\sqrt2\\cdot12{,}0\\approx16{,}97\\ \\mathrm{V}\\]</div></li><li><p class=\"facit-rubrik\">Toppvärdet för en roterande spole: \\(\\hat u=NBA\\omega\\), lös ut \\(\\omega\\)</p><div class=\"facit-matte\">\\[\\omega=\\frac{16{,}97}{85\\cdot0{,}65\\cdot0{,}060^2}\\approx85{,}3\\ \\mathrm{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Vinkelhastigheten: \\(\\omega=2\\pi f\\), lös ut \\(f\\)</p><div class=\"facit-matte\">\\[f=\\frac{85{,}3}{2\\pi}\\approx13{,}6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Spolen ska rotera 14 varv per sekund.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Strömmen genom lampan: \\(P=UI\\), lös ut \\(I\\)</p><div class=\"facit-matte\">\\[I=\\frac{25{,}0}{12{,}0}\\approx2{,}083\\ \\mathrm{A}\\]</div></li><li><p class=\"facit-rubrik\">Trådens längd och tvärsnittsarea</p><div class=\"facit-matte\">\\[l=85\\cdot4\\cdot0{,}060=20{,}4\\ \\mathrm{m}\\]</div><div class=\"facit-matte\">\\[A=\\pi\\cdot(0{,}295\\cdot10^{-3})^2\\approx2{,}734\\cdot10^{-7}\\ \\mathrm{m^2}\\]</div></li><li><p class=\"facit-rubrik\">Spolens resistans: \\(R=\\dfrac{\\rho l}{A}\\)</p><div class=\"facit-matte\">\\[R=\\frac{1{,}7\\cdot10^{-8}\\cdot20{,}4}{2{,}734\\cdot10^{-7}}\\approx1{,}268~\\Omega\\]</div></li><li><p class=\"facit-rubrik\">Den inducerade spänningen ska räcka till både spolen och lampan</p><div class=\"facit-matte\">\\[U=12{,}0+1{,}268\\cdot2{,}083\\approx14{,}64\\ \\mathrm{V}\\]</div><div class=\"facit-matte\">\\[\\hat u=\\sqrt2\\cdot14{,}64\\approx20{,}70\\ \\mathrm{V}\\]</div></li><li><p class=\"facit-rubrik\">Toppvärdet för en roterande spole: \\(\\hat u=NBA\\omega\\), lös ut \\(\\omega\\)</p><div class=\"facit-matte\">\\[\\omega=\\frac{20{,}70}{85\\cdot0{,}65\\cdot0{,}060^2}\\approx104\\ \\mathrm{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Vinkelhastigheten: \\(\\omega=2\\pi f\\), lös ut \\(f\\)</p><div class=\"facit-matte\">\\[f=\\frac{104}{2\\pi}\\approx16{,}6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det krävs 17 varv per sekund.</p></div></div></div>",
     "id": "3.406",
     "miniräknare": true,
     "geogebra": false,
@@ -51504,28 +51504,29 @@ window.BANK2 = [
       "varv/s"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Koppars resistivitet är \\(1{,}7\\cdot10^{-8}\\) Ωm.</p><p>En generator har en kvadratisk spole med sidan 6,0 cm och 85 varv koppartråd med diametern 0,59 mm. Spolen roterar i ett magnetfält med flödestätheten 0,65 T och driver en lampa märkt 12,0 V och 25,0 W. Lampan ska få effektivspänningen 12,0 V.</p>",
+    "spelIntro": "<p>En generator har en kvadratisk spole med sidan 6,0 cm och 85 varv koppartråd med diametern 0,59 mm. Spolen roterar i ett magnetfält med flödestätheten 0,65 T och driver en lampa märkt 12,0 V och 25,0 W. Lampan ska få effektivspänningen 12,0 V.</p>",
     "spelDelar": [{
         "etikett": "a",
         "fraga": "Hur många varv per sekund ska spolen rotera om man bortser från spolens resistans?",
-        "t": "<p>Koppars resistivitet är \\(1{,}7\\cdot10^{-8}\\) Ωm.</p><p>En generator har en kvadratisk spole med sidan 6,0 cm och 85 varv koppartråd med diametern 0,59 mm. Spolen roterar i ett magnetfält med flödestätheten 0,65 T och driver en lampa märkt 12,0 V och 25,0 W. Lampan ska få effektivspänningen 12,0 V.</p><p>Hur många varv per sekund ska spolen rotera om man bortser från spolens resistans?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\hat u=12{,}0\\sqrt2\\approx17{,}0\\) V.</p></li><li><p>\\(\\omega=\\dfrac{\\hat u}{NBA}=\\dfrac{17{,}0}{85\\cdot0{,}65\\cdot0{,}0036}\\approx85\\) rad/s, så \\(f=\\dfrac{\\omega}{2\\pi}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(14\\) varv/s</p></div>",
-        "ledtrad": "<p>Bestäm toppvärdet och sedan \\(\\omega\\).</p>",
+        "t": "<p>En generator har en kvadratisk spole med sidan 6,0 cm och 85 varv koppartråd med diametern 0,59 mm. Spolen roterar i ett magnetfält med flödestätheten 0,65 T och driver en lampa märkt 12,0 V och 25,0 W. Lampan ska få effektivspänningen 12,0 V.</p><p>Hur många varv per sekund ska spolen rotera om man bortser från spolens resistans?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Toppvärdet är \\(\\sqrt2\\) gånger effektivvärdet: \\(\\hat u=\\sqrt2\\,U\\)</p><div class=\"facit-matte\">\\[\\hat u=\\sqrt2\\cdot12{,}0\\approx16{,}97\\ \\mathrm{V}\\]</div></li><li><p class=\"facit-rubrik\">Toppvärdet för en roterande spole: \\(\\hat u=NBA\\omega\\), lös ut \\(\\omega\\)</p><div class=\"facit-matte\">\\[\\omega=\\frac{16{,}97}{85\\cdot0{,}65\\cdot0{,}060^2}\\approx85{,}3\\ \\mathrm{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Vinkelhastigheten: \\(\\omega=2\\pi f\\), lös ut \\(f\\)</p><div class=\"facit-matte\">\\[f=\\frac{85{,}3}{2\\pi}\\approx13{,}6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Spolen ska rotera 14 varv per sekund.</p></div>",
+        "ledtrad": "<p>Vilket toppvärde måste spänningen ha? Vilka storheter bestämmer det?</p>",
         "niva": "C",
         "poang": "(1/1/0)",
         "traningsniva": 3
       },
       {
+        "kgInstruktion": "Koppars resistivitet är \\(1{,}7\\cdot10^{-8}\\) Ωm.",
         "etikett": "b",
         "fraga": "Hur många varv per sekund krävs om spolens resistans tas med?",
-        "t": "<p>Koppars resistivitet är \\(1{,}7\\cdot10^{-8}\\) Ωm.</p><p>En generator har en kvadratisk spole med sidan 6,0 cm och 85 varv koppartråd med diametern 0,59 mm. Spolen roterar i ett magnetfält med flödestätheten 0,65 T och driver en lampa märkt 12,0 V och 25,0 W. Lampan ska få effektivspänningen 12,0 V.</p><p>Hur många varv per sekund krävs om spolens resistans tas med?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Strömmen: \\(I=\\dfrac{25{,}0}{12{,}0}\\approx2{,}08\\) A.</p></li><li><p>Trådens längd: \\(85\\cdot4\\cdot0{,}060=20{,}4\\) m, så \\(R=\\dfrac{\\rho l}{A}\\approx1{,}27\\) Ω.</p></li><li><p>Ems (effektivvärde): \\(12{,}0+1{,}27\\cdot2{,}08\\approx14{,}6\\) V.</p></li><li><div class=\"facit-matte\">\\[f=\\dfrac{14{,}6\\sqrt2}{85\\cdot0{,}65\\cdot0{,}0036\\cdot2\\pi}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(17\\) varv/s</p></div>",
-        "ledtrad": "<p>Spänningsfallet i spolen gör att emsen måste vara större än 12,0 V.</p>",
+        "t": "<p>En generator har en kvadratisk spole med sidan 6,0 cm och 85 varv koppartråd med diametern 0,59 mm. Spolen roterar i ett magnetfält med flödestätheten 0,65 T och driver en lampa märkt 12,0 V och 25,0 W. Lampan ska få effektivspänningen 12,0 V.</p><p>Hur många varv per sekund krävs om spolens resistans tas med?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Strömmen genom lampan: \\(P=UI\\), lös ut \\(I\\)</p><div class=\"facit-matte\">\\[I=\\frac{25{,}0}{12{,}0}\\approx2{,}083\\ \\mathrm{A}\\]</div></li><li><p class=\"facit-rubrik\">Trådens längd och tvärsnittsarea</p><div class=\"facit-matte\">\\[l=85\\cdot4\\cdot0{,}060=20{,}4\\ \\mathrm{m}\\]</div><div class=\"facit-matte\">\\[A=\\pi\\cdot(0{,}295\\cdot10^{-3})^2\\approx2{,}734\\cdot10^{-7}\\ \\mathrm{m^2}\\]</div></li><li><p class=\"facit-rubrik\">Spolens resistans: \\(R=\\dfrac{\\rho l}{A}\\)</p><div class=\"facit-matte\">\\[R=\\frac{1{,}7\\cdot10^{-8}\\cdot20{,}4}{2{,}734\\cdot10^{-7}}\\approx1{,}268~\\Omega\\]</div></li><li><p class=\"facit-rubrik\">Den inducerade spänningen ska räcka till både spolen och lampan</p><div class=\"facit-matte\">\\[U=12{,}0+1{,}268\\cdot2{,}083\\approx14{,}64\\ \\mathrm{V}\\]</div><div class=\"facit-matte\">\\[\\hat u=\\sqrt2\\cdot14{,}64\\approx20{,}70\\ \\mathrm{V}\\]</div></li><li><p class=\"facit-rubrik\">Toppvärdet för en roterande spole: \\(\\hat u=NBA\\omega\\), lös ut \\(\\omega\\)</p><div class=\"facit-matte\">\\[\\omega=\\frac{20{,}70}{85\\cdot0{,}65\\cdot0{,}060^2}\\approx104\\ \\mathrm{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Vinkelhastigheten: \\(\\omega=2\\pi f\\), lös ut \\(f\\)</p><div class=\"facit-matte\">\\[f=\\frac{104}{2\\pi}\\approx16{,}6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det krävs 17 varv per sekund.</p></div>",
+        "ledtrad": "<p>Hur stor ström går genom lampan och spolen? Hur stor resistans har spolens tråd?</p>",
         "niva": "A",
         "poang": "(0/1/2)",
         "traningsniva": 5
       }],
-    "ledtrad": "<p>Effektivvärde och toppvärde skiljer sig med faktorn \\(\\sqrt2\\).</p>",
+    "ledtrad": "<p>Vilket toppvärde måste spänningen ha? Hur mycket spänning går förlorad i spolens egen resistans?</p>",
     "traningsniva": 5,
     "familjNyckel": "vaxelstrom__generatorn"
   },
@@ -51536,7 +51537,7 @@ window.BANK2 = [
     "typ": "spänning och ström i spole",
     "poang": "(4/0/0)",
     "t": "<p>En kvadratisk spole med sidan 2,80 cm och 28 varv roterar i ett magnetfält med flödestätheten 1,25 T. Spolen har resistansen 0,780 Ω och utgör en sluten krets. Den roterar 90° på 0,335 s med konstant vinkelhastighet.</p><ol type=\"a\"><li>Bestäm spänningens toppvärde.</li><li>Beräkna spänningens effektivvärde.</li><li>Bestäm strömmens toppvärde.</li><li>Beräkna strömmens effektivvärde.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\omega=\\dfrac{\\pi/2}{0{,}335}\\approx4{,}69\\) rad/s.</p></li><li><div class=\"facit-matte\">\\[\\hat u=28\\cdot1{,}25\\cdot0{,}0280^2\\cdot4{,}69\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}13\\) V</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[U=\\dfrac{0{,}129}{\\sqrt2}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}091\\) V</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\hat\\imath=\\dfrac{0{,}129}{0{,}780}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}16\\) A</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[I=\\dfrac{0{,}165}{\\sqrt2}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}12\\) A</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelhastigheten: \\(\\omega=\\dfrac{\\Delta v}{\\Delta t}\\)</p><p>Vinkeln 90° är \\(\\dfrac{\\pi}{2}\\) radianer.</p><div class=\"facit-matte\">\\[\\omega=\\frac{\\pi/2}{0{,}335}\\approx4{,}69\\ \\mathrm{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Toppvärdet för en roterande spole: \\(\\hat u=NBA\\omega\\)</p><div class=\"facit-matte\">\\[\\hat u=28\\cdot1{,}25\\cdot0{,}0280^2\\cdot4{,}69\\approx0{,}1287\\ \\mathrm{V}\\]</div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><p class=\"facit-svar\"><strong>Svar:</strong> Spänningens toppvärde är 0,13 V.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Effektivvärdet: \\(U=\\dfrac{\\hat u}{\\sqrt2}\\)</p><div class=\"facit-matte\">\\[U=\\frac{0{,}1287}{\\sqrt2}\\approx0{,}091\\ \\mathrm{V}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Spänningens effektivvärde är 0,091 V.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ohms lag med toppvärden: \\(\\hat u=R\\hat\\imath\\), lös ut \\(\\hat\\imath\\)</p><div class=\"facit-matte\">\\[\\hat\\imath=\\frac{0{,}1287}{0{,}780}\\approx0{,}165\\ \\mathrm{A}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Strömmens toppvärde är 0,165 A.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ohms lag med toppvärden: \\(\\hat u=R\\hat\\imath\\), lös ut \\(\\hat\\imath\\)</p><div class=\"facit-matte\">\\[\\hat\\imath=\\frac{0{,}1287}{0{,}780}\\approx0{,}165\\ \\mathrm{A}\\]</div></li><li><p class=\"facit-rubrik\">Effektivvärdet: \\(I=\\dfrac{\\hat\\imath}{\\sqrt2}\\)</p><div class=\"facit-matte\">\\[I=\\frac{0{,}165}{\\sqrt2}\\approx0{,}117\\ \\mathrm{A}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Strömmens effektivvärde är 0,117 A.</p></div></div></div>",
     "id": "3.407",
     "miniräknare": true,
     "geogebra": false,
@@ -51584,8 +51585,8 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "Bestäm spänningens toppvärde.",
         "t": "<p>En kvadratisk spole med sidan 2,80 cm och 28 varv roterar i ett magnetfält med flödestätheten 1,25 T. Spolen har resistansen 0,780 Ω och utgör en sluten krets. Den roterar 90° på 0,335 s med konstant vinkelhastighet.</p><p>Bestäm spänningens toppvärde.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\omega=\\dfrac{\\pi/2}{0{,}335}\\approx4{,}69\\) rad/s.</p></li><li><div class=\"facit-matte\">\\[\\hat u=28\\cdot1{,}25\\cdot0{,}0280^2\\cdot4{,}69\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}13\\) V</p></div>",
-        "ledtrad": "<p>90° är \\(\\pi/2\\) rad.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelhastigheten: \\(\\omega=\\dfrac{\\Delta v}{\\Delta t}\\)</p><p>Vinkeln 90° är \\(\\dfrac{\\pi}{2}\\) radianer.</p><div class=\"facit-matte\">\\[\\omega=\\frac{\\pi/2}{0{,}335}\\approx4{,}69\\ \\mathrm{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Toppvärdet för en roterande spole: \\(\\hat u=NBA\\omega\\)</p><div class=\"facit-matte\">\\[\\hat u=28\\cdot1{,}25\\cdot0{,}0280^2\\cdot4{,}69\\approx0{,}1287\\ \\mathrm{V}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Spänningens toppvärde är 0,13 V.</p></div>",
+        "ledtrad": "<p>Hur många radianer är 90°? Vilka storheter bestämmer toppvärdet?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
@@ -51594,8 +51595,8 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "Beräkna spänningens effektivvärde.",
         "t": "<p>En kvadratisk spole med sidan 2,80 cm och 28 varv roterar i ett magnetfält med flödestätheten 1,25 T. Spolen har resistansen 0,780 Ω och utgör en sluten krets. Den roterar 90° på 0,335 s med konstant vinkelhastighet.</p>Spänningens toppvärde är 0,129 V.<p>Beräkna spänningens effektivvärde.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[U=\\dfrac{0{,}129}{\\sqrt2}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}091\\) V</p></div>",
-        "ledtrad": "<p>\\(U=\\dfrac{\\hat u}{\\sqrt2}\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelhastigheten: \\(\\omega=\\dfrac{\\Delta v}{\\Delta t}\\)</p><p>Vinkeln 90° är \\(\\dfrac{\\pi}{2}\\) radianer.</p><div class=\"facit-matte\">\\[\\omega=\\frac{\\pi/2}{0{,}335}\\approx4{,}69\\ \\mathrm{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Toppvärdet för en roterande spole: \\(\\hat u=NBA\\omega\\)</p><div class=\"facit-matte\">\\[\\hat u=28\\cdot1{,}25\\cdot0{,}0280^2\\cdot4{,}69\\approx0{,}1287\\ \\mathrm{V}\\]</div></li><li><p class=\"facit-rubrik\">Effektivvärdet: \\(U=\\dfrac{\\hat u}{\\sqrt2}\\)</p><div class=\"facit-matte\">\\[U=\\frac{0{,}1287}{\\sqrt2}\\approx0{,}091\\ \\mathrm{V}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Spänningens effektivvärde är 0,091 V.</p></div>",
+        "ledtrad": "<p>Hur stort är spänningens toppvärde? Hur hör effektivvärdet ihop med det?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
@@ -51604,8 +51605,8 @@ window.BANK2 = [
         "etikett": "c",
         "fraga": "Bestäm strömmens toppvärde.",
         "t": "<p>En kvadratisk spole med sidan 2,80 cm och 28 varv roterar i ett magnetfält med flödestätheten 1,25 T. Spolen har resistansen 0,780 Ω och utgör en sluten krets. Den roterar 90° på 0,335 s med konstant vinkelhastighet.</p>Spänningens toppvärde är 0,129 V.<p>Bestäm strömmens toppvärde.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\hat\\imath=\\dfrac{0{,}129}{0{,}780}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}16\\) A</p></div>",
-        "ledtrad": "<p>Ohms lag.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelhastigheten: \\(\\omega=\\dfrac{\\Delta v}{\\Delta t}\\)</p><p>Vinkeln 90° är \\(\\dfrac{\\pi}{2}\\) radianer.</p><div class=\"facit-matte\">\\[\\omega=\\frac{\\pi/2}{0{,}335}\\approx4{,}69\\ \\mathrm{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Toppvärdet för en roterande spole: \\(\\hat u=NBA\\omega\\)</p><div class=\"facit-matte\">\\[\\hat u=28\\cdot1{,}25\\cdot0{,}0280^2\\cdot4{,}69\\approx0{,}1287\\ \\mathrm{V}\\]</div></li><li><p class=\"facit-rubrik\">Ohms lag med toppvärden: \\(\\hat u=R\\hat\\imath\\), lös ut \\(\\hat\\imath\\)</p><div class=\"facit-matte\">\\[\\hat\\imath=\\frac{0{,}1287}{0{,}780}\\approx0{,}165\\ \\mathrm{A}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Strömmens toppvärde är 0,165 A.</p></div>",
+        "ledtrad": "<p>Hur stort är spänningens toppvärde? Vilket samband finns mellan spänning, resistans och ström?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
@@ -51614,14 +51615,14 @@ window.BANK2 = [
         "etikett": "d",
         "fraga": "Beräkna strömmens effektivvärde.",
         "t": "<p>En kvadratisk spole med sidan 2,80 cm och 28 varv roterar i ett magnetfält med flödestätheten 1,25 T. Spolen har resistansen 0,780 Ω och utgör en sluten krets. Den roterar 90° på 0,335 s med konstant vinkelhastighet.</p>Strömmens toppvärde är 0,165 A.<p>Beräkna strömmens effektivvärde.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[I=\\dfrac{0{,}165}{\\sqrt2}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}12\\) A</p></div>",
-        "ledtrad": "<p>Dela med \\(\\sqrt2\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelhastigheten: \\(\\omega=\\dfrac{\\Delta v}{\\Delta t}\\)</p><p>Vinkeln 90° är \\(\\dfrac{\\pi}{2}\\) radianer.</p><div class=\"facit-matte\">\\[\\omega=\\frac{\\pi/2}{0{,}335}\\approx4{,}69\\ \\mathrm{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Toppvärdet för en roterande spole: \\(\\hat u=NBA\\omega\\)</p><div class=\"facit-matte\">\\[\\hat u=28\\cdot1{,}25\\cdot0{,}0280^2\\cdot4{,}69\\approx0{,}1287\\ \\mathrm{V}\\]</div></li><li><p class=\"facit-rubrik\">Ohms lag med toppvärden: \\(\\hat u=R\\hat\\imath\\), lös ut \\(\\hat\\imath\\)</p><div class=\"facit-matte\">\\[\\hat\\imath=\\frac{0{,}1287}{0{,}780}\\approx0{,}165\\ \\mathrm{A}\\]</div></li><li><p class=\"facit-rubrik\">Effektivvärdet: \\(I=\\dfrac{\\hat\\imath}{\\sqrt2}\\)</p><div class=\"facit-matte\">\\[I=\\frac{0{,}165}{\\sqrt2}\\approx0{,}117\\ \\mathrm{A}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Strömmens effektivvärde är 0,117 A.</p></div>",
+        "ledtrad": "<p>Hur stort är strömmens toppvärde? Hur hör effektivvärdet ihop med det?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
       }
     ],
-    "ledtrad": "<p>Bestäm \\(\\omega\\) ur tiden för ett kvarts varv.</p>",
+    "ledtrad": "<p>Hur stor är vinkelhastigheten när ett kvarts varv tar 0,335 s?</p>",
     "traningsniva": 2,
     "familjNyckel": "vaxelstrom__generatorn"
   },
@@ -51632,7 +51633,7 @@ window.BANK2 = [
     "typ": "flödestäthet ur effektivvärde",
     "poang": "(1/1/0)",
     "t": "<p>En generatorspole med 500 varv och arean 26 cm² roterar med frekvensen 60,0 Hz. Den inducerade spänningens effektivvärde är 120 V. Hur stor är flödestätheten?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\hat u=120\\sqrt2\\approx170\\) V.</p></li><li><div class=\"facit-matte\">\\[B=\\dfrac{\\hat u}{NA\\omega}=\\dfrac{170}{500\\cdot0{,}0026\\cdot2\\pi\\cdot60{,}0}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}35\\) T</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Toppvärdet är \\(\\sqrt2\\) gånger effektivvärdet: \\(\\hat u=\\sqrt2\\,U\\)</p><div class=\"facit-matte\">\\[\\hat u=\\sqrt2\\cdot120\\approx169{,}7\\ \\mathrm{V}\\]</div></li><li><p class=\"facit-rubrik\">Vinkelhastigheten: \\(\\omega=2\\pi f\\)</p><div class=\"facit-matte\">\\[\\omega=2\\pi\\cdot60{,}0\\approx377\\ \\mathrm{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Toppvärdet för en roterande spole: \\(\\hat u=NBA\\omega\\), lös ut \\(B\\)</p><div class=\"facit-matte\">\\[B=\\frac{169{,}7}{500\\cdot26\\cdot10^{-4}\\cdot377}\\approx0{,}35\\ \\mathrm{T}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Flödestätheten är 0,35 T.</p></div>",
     "id": "3.408",
     "miniräknare": true,
     "geogebra": false,
@@ -51646,7 +51647,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Börja med toppvärdet.</p>",
+    "ledtrad": "<p>Hur stort är spänningens toppvärde? Vilka storheter bestämmer det?</p>",
     "traningsniva": 3,
     "svarEnhet": "T",
     "familjNyckel": "vaxelstrom__generatorn"
@@ -51658,7 +51659,7 @@ window.BANK2 = [
     "typ": "cykeldynamo och fart",
     "poang": "(0/2/0)",
     "t": "<p>En cykeldynamos gummihjul roterar 44 gånger så snabbt (i vinkelhastighet) som framhjulet, som har radien 0,33 m. Dynamons spole har 75 varv och arean 26 cm², och magnetfältet är 0,10 T. Toppvärdet av spänningen är 6,0 V. Hur fort cyklar cyklisten?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\omega=\\dfrac{6{,}0}{75\\cdot0{,}10\\cdot0{,}0026}\\approx308\\) rad/s.</p></li><li><p>Hjulets vinkelhastighet: \\(\\dfrac{308}{44}\\approx7{,}0\\) rad/s.</p></li><li><div class=\"facit-matte\">\\[v=\\omega r=7{,}0\\cdot0{,}33\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}3\\) m/s</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Toppvärdet för en roterande spole: \\(\\hat u=NBA\\omega\\), lös ut \\(\\omega\\)</p><div class=\"facit-matte\">\\[\\omega=\\frac{6{,}0}{75\\cdot0{,}10\\cdot26\\cdot10^{-4}}\\approx307{,}7\\ \\mathrm{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Framhjulet roterar 44 gånger långsammare</p><div class=\"facit-matte\">\\[\\omega_{\\text{hjul}}=\\frac{307{,}7}{44}\\approx6{,}99\\ \\mathrm{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Farten: \\(v=\\omega r\\)</p><div class=\"facit-matte\">\\[v=6{,}99\\cdot0{,}33\\approx2{,}3\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cyklisten cyklar med farten 2,3 m/s.</p></div>",
     "id": "3.409",
     "miniräknare": true,
     "geogebra": false,
@@ -51672,7 +51673,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Bestäm dynamons vinkelhastighet först.</p>",
+    "ledtrad": "<p>Hur snabbt roterar dynamons spole? Hur snabbt roterar då framhjulet?</p>",
     "traningsniva": 4,
     "svarEnhet": "m/s",
     "familjNyckel": "vaxelstrom__generatorn"
@@ -51684,7 +51685,7 @@ window.BANK2 = [
     "typ": "kvadratisk spoles sida",
     "poang": "(1/0/0)",
     "t": "<p>En kvadratisk spole med 248 varv roterar med vinkelhastigheten 79,1 rad/s i ett magnetfält med flödestätheten 0,170 T. Toppvärdet av spänningen är 75,0 V. Hur lång är kvadratens sida?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(A=\\dfrac{75{,}0}{248\\cdot0{,}170\\cdot79{,}1}\\approx0{,}0225\\) m², så \\(s=\\sqrt{A}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}150\\) m</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Toppvärdet för en roterande spole: \\(\\hat u=NBA\\omega\\), lös ut \\(A\\)</p><div class=\"facit-matte\">\\[A=\\frac{75{,}0}{248\\cdot0{,}170\\cdot79{,}1}\\approx0{,}02249\\ \\mathrm{m^2}\\]</div></li><li><p class=\"facit-rubrik\">Kvadratens area: \\(A=s^2\\), lös ut \\(s\\)</p><div class=\"facit-matte\">\\[s=\\sqrt{0{,}02249}\\approx0{,}150\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kvadratens sida är 0,150 m.</p></div>",
     "id": "3.410",
     "miniräknare": true,
     "geogebra": false,
@@ -51698,7 +51699,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Lös ut arean och dra roten.</p>",
+    "ledtrad": "<p>Vilka storheter bestämmer toppvärdet? Hur hör kvadratens sida ihop med arean?</p>",
     "traningsniva": 2,
     "svarEnhet": "m",
     "familjNyckel": "vaxelstrom__generatorn"
@@ -51736,7 +51737,7 @@ window.BANK2 = [
     "typ": "generator i jordens magnetfält",
     "poang": "(1/1/0)",
     "t": "<p>Nära sydpolen är jordens magnetfält 69 µT. En spole med arean 2,2 dm² roterar med frekvensen 50,0 Hz i fältet. Hur många varv måste spolen minst ha för att ge en växelspänning med effektivvärdet 230 V?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\hat u=230\\sqrt2\\approx325\\) V.</p></li><li><div class=\"facit-matte\">\\[N=\\dfrac{325}{69\\cdot10^{-6}\\cdot0{,}022\\cdot2\\pi\\cdot50{,}0}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6{,}8\\cdot10^{5}\\) varv</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Toppvärdet är \\(\\sqrt2\\) gånger effektivvärdet: \\(\\hat u=\\sqrt2\\,U\\)</p><div class=\"facit-matte\">\\[\\hat u=\\sqrt2\\cdot230\\approx325\\ \\mathrm{V}\\]</div></li><li><p class=\"facit-rubrik\">Vinkelhastigheten: \\(\\omega=2\\pi f\\)</p><div class=\"facit-matte\">\\[\\omega=2\\pi\\cdot50{,}0\\approx314\\ \\mathrm{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Toppvärdet för en roterande spole: \\(\\hat u=NBA\\omega\\), lös ut \\(N\\)</p><p>Arean 2,2 dm² är 0,022 m².</p><div class=\"facit-matte\">\\[N=\\frac{325}{69\\cdot10^{-6}\\cdot0{,}022\\cdot314}\\approx6{,}8\\cdot10^5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Spolen måste ha minst 6,8·10⁵ varv.</p></div>",
     "id": "3.412",
     "miniräknare": true,
     "geogebra": false,
@@ -51750,7 +51751,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Börja med toppvärdet.</p>",
+    "ledtrad": "<p>Hur stort är spänningens toppvärde? Hur stor är arean i kvadratmeter?</p>",
     "traningsniva": 3,
     "svarEnhet": "varv",
     "familjNyckel": "vaxelstrom__generatorn"
@@ -51762,7 +51763,7 @@ window.BANK2 = [
     "typ": "spolens radie ur effektivvärde",
     "poang": "(1/1/0)",
     "t": "<p>En cirkulär spole med 100 varv roterar med frekvensen 50,0 Hz i ett magnetfält med flödestätheten 0,50 T. Spänningens effektivvärde är 230 V. Hur stor radie har spolen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(A=\\dfrac{230\\sqrt2}{100\\cdot0{,}50\\cdot2\\pi\\cdot50{,}0}\\approx0{,}0207\\) m², så \\(r=\\sqrt{\\dfrac A\\pi}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}081\\) m</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Toppvärdet är \\(\\sqrt2\\) gånger effektivvärdet: \\(\\hat u=\\sqrt2\\,U\\)</p><div class=\"facit-matte\">\\[\\hat u=\\sqrt2\\cdot230\\approx325\\ \\mathrm{V}\\]</div></li><li><p class=\"facit-rubrik\">Vinkelhastigheten: \\(\\omega=2\\pi f\\)</p><div class=\"facit-matte\">\\[\\omega=2\\pi\\cdot50{,}0\\approx314\\ \\mathrm{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Toppvärdet för en roterande spole: \\(\\hat u=NBA\\omega\\), lös ut \\(A\\)</p><div class=\"facit-matte\">\\[A=\\frac{325}{100\\cdot0{,}50\\cdot314}\\approx0{,}0207\\ \\mathrm{m^2}\\]</div></li><li><p class=\"facit-rubrik\">Cirkelns area: \\(A=\\pi r^2\\), lös ut \\(r\\)</p><div class=\"facit-matte\">\\[r=\\sqrt{\\frac{0{,}0207}{\\pi}}\\approx0{,}081\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Spolens radie är 0,081 m.</p></div>",
     "id": "3.413",
     "miniräknare": true,
     "geogebra": false,
@@ -51776,7 +51777,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Bestäm arean och sedan radien.</p>",
+    "ledtrad": "<p>Hur stort är spänningens toppvärde? Vilken area ger det toppvärdet?</p>",
     "traningsniva": 3,
     "svarEnhet": "m",
     "familjNyckel": "vaxelstrom__generatorn"
@@ -51788,7 +51789,7 @@ window.BANK2 = [
     "typ": "dynamo under acceleration",
     "poang": "(0/1/1)",
     "t": "<p>En cykeldynamos gummihjul roterar 38 gånger så snabbt (i vinkelhastighet) som framhjulet, som har radien 0,33 m. Dynamons spole har 125 varv och arean 38,6 cm², och magnetfältet är 0,0900 T. Cyklisten startar från stillastående med accelerationen 0,0550 m/s². Hur stort är spänningens toppvärde efter 5,10 s?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(v=0{,}0550\\cdot5{,}10\\approx0{,}281\\) m/s.</p></li><li><p>Dynamons vinkelhastighet: \\(38\\cdot\\dfrac{0{,}281}{0{,}33}\\approx32{,}3\\) rad/s.</p></li><li><div class=\"facit-matte\">\\[\\hat u=125\\cdot0{,}0900\\cdot0{,}00386\\cdot32{,}3\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}40\\) V</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Farten vid konstant acceleration: \\(v=at\\)</p><div class=\"facit-matte\">\\[v=0{,}0550\\cdot5{,}10=0{,}2805\\ \\mathrm{m/s}\\]</div></li><li><p class=\"facit-rubrik\">Framhjulets vinkelhastighet: \\(v=\\omega r\\), lös ut \\(\\omega\\)</p><div class=\"facit-matte\">\\[\\omega_{\\text{hjul}}=\\frac{0{,}2805}{0{,}33}=0{,}85\\ \\mathrm{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Dynamon roterar 38 gånger så snabbt</p><div class=\"facit-matte\">\\[\\omega=38\\cdot0{,}85=32{,}3\\ \\mathrm{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Toppvärdet för en roterande spole: \\(\\hat u=NBA\\omega\\)</p><div class=\"facit-matte\">\\[\\hat u=125\\cdot0{,}0900\\cdot38{,}6\\cdot10^{-4}\\cdot32{,}3\\approx1{,}40\\ \\mathrm{V}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Spänningens toppvärde är 1,40 V.</p></div>",
     "id": "3.414",
     "miniräknare": true,
     "geogebra": false,
@@ -51802,7 +51803,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Bestäm farten och sedan dynamons vinkelhastighet.</p>",
+    "ledtrad": "<p>Hur fort cyklar cyklisten efter 5,10 s? Hur snabbt roterar då dynamons spole?</p>",
     "traningsniva": 4,
     "svarEnhet": "V",
     "familjNyckel": "vaxelstrom__generatorn"
@@ -58849,7 +58850,7 @@ window.BANK2 = [
   "typ": "känna igen kapacitiv reaktans i graf",
   "t": "<p>Figuren visar reaktansen för en spole och för en kondensator som funktion av frekvensen. Vilken kurva hör till kondensatorn?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 330\" role=\"img\" aria-label=\"Två kurvor som visar reaktansen mot frekvensen. A är en rät linje genom origo. B är en avtagande kurva som är mycket stor för låga frekvenser.\" style=\"width:100%;max-width:440px\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"328\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"48.0\" y1=\"22\" x2=\"48.0\" y2=\"288\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"94.2\" y1=\"22\" x2=\"94.2\" y2=\"288\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"140.5\" y1=\"22\" x2=\"140.5\" y2=\"288\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"186.8\" y1=\"22\" x2=\"186.8\" y2=\"288\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"233.0\" y1=\"22\" x2=\"233.0\" y2=\"288\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"279.2\" y1=\"22\" x2=\"279.2\" y2=\"288\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"325.5\" y1=\"22\" x2=\"325.5\" y2=\"288\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"371.8\" y1=\"22\" x2=\"371.8\" y2=\"288\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"418.0\" y1=\"22\" x2=\"418.0\" y2=\"288\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"288.0\" x2=\"418\" y2=\"288.0\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"243.7\" x2=\"418\" y2=\"243.7\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"199.3\" x2=\"418\" y2=\"199.3\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"155.0\" x2=\"418\" y2=\"155.0\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"110.7\" x2=\"418\" y2=\"110.7\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"66.3\" x2=\"418\" y2=\"66.3\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"22.0\" x2=\"418\" y2=\"22.0\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"288.0\" x2=\"428\" y2=\"288.0\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><polygon points=\"432,288.0 422,283.0 422,293.0\" fill=\"#172b3a\"/><line x1=\"48.0\" y1=\"288\" x2=\"48.0\" y2=\"12\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><polygon points=\"48.0,8 43.0,18 53.0,18\" fill=\"#172b3a\"/><text x=\"430\" y=\"279.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" fill=\"#172b3a\" font-style=\"italic\" text-anchor=\"end\">f (Hz)</text><text x=\"56.0\" y=\"20\" font-family=\"Arial,sans-serif\" font-size=\"15\" fill=\"#172b3a\" font-style=\"italic\">X (Ω)</text><text x=\"140.5\" y=\"305.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">100</text><text x=\"233.0\" y=\"305.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">200</text><text x=\"325.5\" y=\"305.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">300</text><text x=\"418.0\" y=\"305.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">400</text><text x=\"42.0\" y=\"247.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">50</text><text x=\"42.0\" y=\"203.3\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">100</text><text x=\"42.0\" y=\"159.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">150</text><text x=\"42.0\" y=\"114.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">200</text><text x=\"42.0\" y=\"70.3\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">250</text><text x=\"42.0\" y=\"26.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">300</text><text x=\"42.0\" y=\"305.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">0</text><clipPath id=\"kdc3cd237\"><rect x=\"48\" y=\"22\" width=\"370\" height=\"266\"/></clipPath><polyline clip-path=\"url(#kdc3cd237)\" points=\"48.0,288.0 48.9,287.4 49.9,286.9 50.8,286.3 51.7,285.8 52.6,285.2 53.5,284.7 54.5,284.1 55.4,283.5 56.3,283.0 57.2,282.4 58.2,281.9 59.1,281.3 60.0,280.8 61.0,280.2 61.9,279.6 62.8,279.1 63.7,278.5 64.7,278.0 65.6,277.4 66.5,276.9 67.4,276.3 68.3,275.7 69.3,275.2 70.2,274.6 71.1,274.1 72.0,273.5 73.0,273.0 73.9,272.4 74.8,271.8 75.8,271.3 76.7,270.7 77.6,270.2 78.5,269.6 79.5,269.1 80.4,268.5 81.3,267.9 82.2,267.4 83.2,266.8 84.1,266.3 85.0,265.7 85.9,265.2 86.8,264.6 87.8,264.0 88.7,263.5 89.6,262.9 90.6,262.4 91.5,261.8 92.4,261.3 93.3,260.7 94.2,260.1 95.2,259.6 96.1,259.0 97.0,258.5 98.0,257.9 98.9,257.4 99.8,256.8 100.7,256.2 101.7,255.7 102.6,255.1 103.5,254.6 104.4,254.0 105.3,253.5 106.3,252.9 107.2,252.3 108.1,251.8 109.1,251.2 110.0,250.7 110.9,250.1 111.8,249.6 112.8,249.0 113.7,248.4 114.6,247.9 115.5,247.3 116.5,246.8 117.4,246.2 118.3,245.7 119.2,245.1 120.2,244.5 121.1,244.0 122.0,243.4 122.9,242.9 123.8,242.3 124.8,241.8 125.7,241.2 126.6,240.6 127.5,240.1 128.5,239.5 129.4,239.0 130.3,238.4 131.2,237.9 132.2,237.3 133.1,236.7 134.0,236.2 134.9,235.6 135.9,235.1 136.8,234.5 137.7,234.0 138.6,233.4 139.6,232.8 140.5,232.3 141.4,231.7 142.4,231.2 143.3,230.6 144.2,230.1 145.1,229.5 146.1,228.9 147.0,228.4 147.9,227.8 148.8,227.3 149.8,226.7 150.7,226.2 151.6,225.6 152.5,225.0 153.4,224.5 154.4,223.9 155.3,223.4 156.2,222.8 157.1,222.3 158.1,221.7 159.0,221.1 159.9,220.6 160.8,220.0 161.8,219.5 162.7,218.9 163.6,218.4 164.6,217.8 165.5,217.2 166.4,216.7 167.3,216.1 168.2,215.6 169.2,215.0 170.1,214.5 171.0,213.9 171.9,213.3 172.9,212.8 173.8,212.2 174.7,211.7 175.6,211.1 176.6,210.6 177.5,210.0 178.4,209.4 179.3,208.9 180.3,208.3 181.2,207.8 182.1,207.2 183.0,206.7 184.0,206.1 184.9,205.5 185.8,205.0 186.8,204.4 187.7,203.9 188.6,203.3 189.5,202.8 190.5,202.2 191.4,201.6 192.3,201.1 193.2,200.5 194.2,200.0 195.1,199.4 196.0,198.9 196.9,198.3 197.9,197.7 198.8,197.2 199.7,196.6 200.6,196.1 201.5,195.5 202.5,195.0 203.4,194.4 204.3,193.8 205.2,193.3 206.2,192.7 207.1,192.2 208.0,191.6 208.9,191.1 209.9,190.5 210.8,189.9 211.7,189.4 212.7,188.8 213.6,188.3 214.5,187.7 215.4,187.2 216.3,186.6 217.3,186.0 218.2,185.5 219.1,184.9 220.1,184.4 221.0,183.8 221.9,183.3 222.8,182.7 223.8,182.1 224.7,181.6 225.6,181.0 226.5,180.5 227.4,179.9 228.4,179.4 229.3,178.8 230.2,178.2 231.2,177.7 232.1,177.1 233.0,176.6 233.9,176.0 234.8,175.5 235.8,174.9 236.7,174.3 237.6,173.8 238.6,173.2 239.5,172.7 240.4,172.1 241.3,171.6 242.2,171.0 243.2,170.4 244.1,169.9 245.0,169.3 246.0,168.8 246.9,168.2 247.8,167.7 248.7,167.1 249.7,166.6 250.6,166.0 251.5,165.4 252.4,164.9 253.4,164.3 254.3,163.8 255.2,163.2 256.1,162.7 257.0,162.1 258.0,161.5 258.9,161.0 259.8,160.4 260.8,159.9 261.7,159.3 262.6,158.8 263.5,158.2 264.4,157.6 265.4,157.1 266.3,156.5 267.2,156.0 268.1,155.4 269.1,154.9 270.0,154.3 270.9,153.7 271.9,153.2 272.8,152.6 273.7,152.1 274.6,151.5 275.5,151.0 276.5,150.4 277.4,149.8 278.3,149.3 279.2,148.7 280.2,148.2 281.1,147.6 282.0,147.1 283.0,146.5 283.9,145.9 284.8,145.4 285.7,144.8 286.6,144.3 287.6,143.7 288.5,143.2 289.4,142.6 290.4,142.0 291.3,141.5 292.2,140.9 293.1,140.4 294.1,139.8 295.0,139.3 295.9,138.7 296.8,138.1 297.8,137.6 298.7,137.0 299.6,136.5 300.5,135.9 301.5,135.4 302.4,134.8 303.3,134.2 304.2,133.7 305.1,133.1 306.1,132.6 307.0,132.0 307.9,131.5 308.8,130.9 309.8,130.3 310.7,129.8 311.6,129.2 312.6,128.7 313.5,128.1 314.4,127.6 315.3,127.0 316.2,126.4 317.2,125.9 318.1,125.3 319.0,124.8 319.9,124.2 320.9,123.7 321.8,123.1 322.7,122.5 323.6,122.0 324.6,121.4 325.5,120.9 326.4,120.3 327.4,119.8 328.3,119.2 329.2,118.6 330.1,118.1 331.1,117.5 332.0,117.0 332.9,116.4 333.8,115.9 334.8,115.3 335.7,114.7 336.6,114.2 337.5,113.6 338.4,113.1 339.4,112.5 340.3,112.0 341.2,111.4 342.2,110.8 343.1,110.3 344.0,109.7 344.9,109.2 345.9,108.6 346.8,108.1 347.7,107.5 348.6,106.9 349.5,106.4 350.5,105.8 351.4,105.3 352.3,104.7 353.2,104.2 354.2,103.6 355.1,103.0 356.0,102.5 356.9,101.9 357.9,101.4 358.8,100.8 359.7,100.3 360.6,99.7 361.6,99.1 362.5,98.6 363.4,98.0 364.3,97.5 365.3,96.9 366.2,96.4 367.1,95.8 368.1,95.2 369.0,94.7 369.9,94.1 370.8,93.6 371.8,93.0 372.7,92.5 373.6,91.9 374.5,91.3 375.4,90.8 376.4,90.2 377.3,89.7 378.2,89.1 379.2,88.6 380.1,88.0 381.0,87.4 381.9,86.9 382.9,86.3 383.8,85.8 384.7,85.2 385.6,84.7 386.6,84.1 387.5,83.5 388.4,83.0 389.3,82.4 390.2,81.9 391.2,81.3 392.1,80.8 393.0,80.2 394.0,79.6 394.9,79.1 395.8,78.5 396.7,78.0 397.6,77.4 398.6,76.9 399.5,76.3 400.4,75.7 401.3,75.2 402.3,74.6 403.2,74.1 404.1,73.5 405.1,73.0 406.0,72.4 406.9,71.8 407.8,71.3 408.8,70.7 409.7,70.2 410.6,69.6 411.5,69.1 412.4,68.5 413.4,67.9 414.3,67.4 415.2,66.8 416.1,66.3 417.1,65.7 418.0,65.2\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"3\"/><text x=\"353.2\" y=\"75.2\" font-family=\"Arial,sans-serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#2f6fca\">A</text><polyline clip-path=\"url(#kdc3cd237)\" points=\"76.7,-167.2 77.6,-153.0 78.5,-139.6 79.5,-127.1 80.4,-115.2 81.3,-104.0 82.2,-93.4 83.2,-83.4 84.1,-73.8 85.0,-64.8 85.9,-56.2 86.8,-48.0 87.8,-40.2 88.7,-32.7 89.6,-25.6 90.6,-18.8 91.5,-12.2 92.4,-6.0 93.3,0.0 94.2,5.8 95.2,11.3 96.1,16.6 97.0,21.7 98.0,26.7 98.9,31.4 99.8,36.0 100.7,40.4 101.7,44.7 102.6,48.8 103.5,52.8 104.4,56.7 105.3,60.4 106.3,64.0 107.2,67.5 108.1,70.9 109.1,74.2 110.0,77.4 110.9,80.5 111.8,83.5 112.8,86.4 113.7,89.2 114.6,92.0 115.5,94.7 116.5,97.3 117.4,99.8 118.3,102.3 119.2,104.7 120.2,107.1 121.1,109.4 122.0,111.6 122.9,113.8 123.8,115.9 124.8,118.0 125.7,120.0 126.6,122.0 127.5,123.9 128.5,125.8 129.4,127.6 130.3,129.4 131.2,131.2 132.2,132.9 133.1,134.6 134.0,136.3 134.9,137.9 135.9,139.5 136.8,141.0 137.7,142.5 138.6,144.0 139.6,145.5 140.5,146.9 141.4,148.3 142.4,149.6 143.3,151.0 144.2,152.3 145.1,153.6 146.1,154.9 147.0,156.1 147.9,157.3 148.8,158.5 149.8,159.7 150.7,160.9 151.6,162.0 152.5,163.1 153.4,164.2 154.4,165.3 155.3,166.3 156.2,167.4 157.1,168.4 158.1,169.4 159.0,170.4 159.9,171.4 160.8,172.3 161.8,173.3 162.7,174.2 163.6,175.1 164.6,176.0 165.5,176.9 166.4,177.8 167.3,178.6 168.2,179.4 169.2,180.3 170.1,181.1 171.0,181.9 171.9,182.7 172.9,183.5 173.8,184.2 174.7,185.0 175.6,185.7 176.6,186.5 177.5,187.2 178.4,187.9 179.3,188.6 180.3,189.3 181.2,190.0 182.1,190.7 183.0,191.3 184.0,192.0 184.9,192.7 185.8,193.3 186.8,193.9 187.7,194.5 188.6,195.2 189.5,195.8 190.5,196.4 191.4,197.0 192.3,197.5 193.2,198.1 194.2,198.7 195.1,199.2 196.0,199.8 196.9,200.3 197.9,200.9 198.8,201.4 199.7,202.0 200.6,202.5 201.5,203.0 202.5,203.5 203.4,204.0 204.3,204.5 205.2,205.0 206.2,205.5 207.1,206.0 208.0,206.4 208.9,206.9 209.9,207.4 210.8,207.8 211.7,208.3 212.7,208.7 213.6,209.2 214.5,209.6 215.4,210.0 216.3,210.5 217.3,210.9 218.2,211.3 219.1,211.7 220.1,212.1 221.0,212.5 221.9,212.9 222.8,213.3 223.8,213.7 224.7,214.1 225.6,214.5 226.5,214.9 227.4,215.3 228.4,215.6 229.3,216.0 230.2,216.4 231.2,216.7 232.1,217.1 233.0,217.4 233.9,217.8 234.8,218.1 235.8,218.5 236.7,218.8 237.6,219.2 238.6,219.5 239.5,219.8 240.4,220.2 241.3,220.5 242.2,220.8 243.2,221.1 244.1,221.4 245.0,221.7 246.0,222.1 246.9,222.4 247.8,222.7 248.7,223.0 249.7,223.3 250.6,223.6 251.5,223.9 252.4,224.1 253.4,224.4 254.3,224.7 255.2,225.0 256.1,225.3 257.0,225.6 258.0,225.8 258.9,226.1 259.8,226.4 260.8,226.6 261.7,226.9 262.6,227.2 263.5,227.4 264.4,227.7 265.4,228.0 266.3,228.2 267.2,228.5 268.1,228.7 269.1,229.0 270.0,229.2 270.9,229.4 271.9,229.7 272.8,229.9 273.7,230.2 274.6,230.4 275.5,230.6 276.5,230.9 277.4,231.1 278.3,231.3 279.2,231.6 280.2,231.8 281.1,232.0 282.0,232.2 283.0,232.4 283.9,232.7 284.8,232.9 285.7,233.1 286.6,233.3 287.6,233.5 288.5,233.7 289.4,233.9 290.4,234.1 291.3,234.3 292.2,234.5 293.1,234.7 294.1,234.9 295.0,235.1 295.9,235.3 296.8,235.5 297.8,235.7 298.7,235.9 299.6,236.1 300.5,236.3 301.5,236.5 302.4,236.7 303.3,236.9 304.2,237.1 305.1,237.2 306.1,237.4 307.0,237.6 307.9,237.8 308.8,238.0 309.8,238.1 310.7,238.3 311.6,238.5 312.6,238.7 313.5,238.8 314.4,239.0 315.3,239.2 316.2,239.3 317.2,239.5 318.1,239.7 319.0,239.8 319.9,240.0 320.9,240.2 321.8,240.3 322.7,240.5 323.6,240.6 324.6,240.8 325.5,241.0 326.4,241.1 327.4,241.3 328.3,241.4 329.2,241.6 330.1,241.7 331.1,241.9 332.0,242.0 332.9,242.2 333.8,242.3 334.8,242.5 335.7,242.6 336.6,242.8 337.5,242.9 338.4,243.1 339.4,243.2 340.3,243.3 341.2,243.5 342.2,243.6 343.1,243.8 344.0,243.9 344.9,244.0 345.9,244.2 346.8,244.3 347.7,244.4 348.6,244.6 349.5,244.7 350.5,244.8 351.4,245.0 352.3,245.1 353.2,245.2 354.2,245.4 355.1,245.5 356.0,245.6 356.9,245.7 357.9,245.9 358.8,246.0 359.7,246.1 360.6,246.2 361.6,246.4 362.5,246.5 363.4,246.6 364.3,246.7 365.3,246.9 366.2,247.0 367.1,247.1 368.1,247.2 369.0,247.3 369.9,247.4 370.8,247.6 371.8,247.7 372.7,247.8 373.6,247.9 374.5,248.0 375.4,248.1 376.4,248.2 377.3,248.4 378.2,248.5 379.2,248.6 380.1,248.7 381.0,248.8 381.9,248.9 382.9,249.0 383.8,249.1 384.7,249.2 385.6,249.3 386.6,249.4 387.5,249.5 388.4,249.7 389.3,249.8 390.2,249.9 391.2,250.0 392.1,250.1 393.0,250.2 394.0,250.3 394.9,250.4 395.8,250.5 396.7,250.6 397.6,250.7 398.6,250.8 399.5,250.9 400.4,251.0 401.3,251.1 402.3,251.2 403.2,251.3 404.1,251.3 405.1,251.4 406.0,251.5 406.9,251.6 407.8,251.7 408.8,251.8 409.7,251.9 410.6,252.0 411.5,252.1 412.4,252.2 413.4,252.3 414.3,252.4 415.2,252.5 416.1,252.5 417.1,252.6 418.0,252.7\" fill=\"none\" stroke=\"#d9622b\" stroke-width=\"3\"/><text x=\"103.5\" y=\"39.7\" font-family=\"Arial,sans-serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#d9622b\">B</text></svg></span>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2\"><p>\\(X_C=\\dfrac{1}{2\\pi fC}\\) är omvänt proportionell mot frekvensen: den är mycket stor vid låga frekvenser och minskar när \\(f\\) ökar. Det är kurva B.</p><p>Spolens \\(X_L=2\\pi fL\\) är proportionell mot \\(f\\): en rät linje genom origo (A).</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kondensatorns reaktans: \\(X_C=\\dfrac{1}{2\\pi fC}\\)</p><p>Den är mycket stor vid låga frekvenser och minskar när frekvensen ökar.</p></li><li><p class=\"facit-rubrik\">Spolens reaktans: \\(X_L=2\\pi fL\\)</p><p>Den är proportionell mot frekvensen och ger den räta linjen A.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kurva B hör till kondensatorn.</p></div>",
   "familj": "Reaktans och frekvens i grafer och kretsar",
   "formaga": [
     "begrepp"
@@ -58860,7 +58861,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Är reaktansen proportionell eller omvänt proportionell mot f?</p>",
+  "ledtrad": "<p>Är kondensatorns reaktans proportionell eller omvänt proportionell mot frekvensen?</p>",
   "svarstyp": "alternativ",
   "rättSvar": null,
   "tolerans": null,
@@ -58885,7 +58886,7 @@ window.BANK2 = [
   "poang": "(1/0/0)",
   "typ": "där reaktanserna är lika",
   "t": "<p>Spolen i figuren har \\(L=0{,}10\\) H och kondensatorn \\(C=10\\ \\mu\\)F. Vid vilken frekvens är reaktanserna lika stora?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 330\" role=\"img\" aria-label=\"Två kurvor som visar reaktansen mot frekvensen. A är en rät linje genom origo. B är en avtagande kurva som är mycket stor för låga frekvenser.\" style=\"width:100%;max-width:440px\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"328\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"48.0\" y1=\"22\" x2=\"48.0\" y2=\"288\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"94.2\" y1=\"22\" x2=\"94.2\" y2=\"288\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"140.5\" y1=\"22\" x2=\"140.5\" y2=\"288\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"186.8\" y1=\"22\" x2=\"186.8\" y2=\"288\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"233.0\" y1=\"22\" x2=\"233.0\" y2=\"288\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"279.2\" y1=\"22\" x2=\"279.2\" y2=\"288\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"325.5\" y1=\"22\" x2=\"325.5\" y2=\"288\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"371.8\" y1=\"22\" x2=\"371.8\" y2=\"288\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"418.0\" y1=\"22\" x2=\"418.0\" y2=\"288\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"288.0\" x2=\"418\" y2=\"288.0\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"243.7\" x2=\"418\" y2=\"243.7\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"199.3\" x2=\"418\" y2=\"199.3\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"155.0\" x2=\"418\" y2=\"155.0\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"110.7\" x2=\"418\" y2=\"110.7\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"66.3\" x2=\"418\" y2=\"66.3\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"22.0\" x2=\"418\" y2=\"22.0\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"288.0\" x2=\"428\" y2=\"288.0\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><polygon points=\"432,288.0 422,283.0 422,293.0\" fill=\"#172b3a\"/><line x1=\"48.0\" y1=\"288\" x2=\"48.0\" y2=\"12\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><polygon points=\"48.0,8 43.0,18 53.0,18\" fill=\"#172b3a\"/><text x=\"430\" y=\"279.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" fill=\"#172b3a\" font-style=\"italic\" text-anchor=\"end\">f (Hz)</text><text x=\"56.0\" y=\"20\" font-family=\"Arial,sans-serif\" font-size=\"15\" fill=\"#172b3a\" font-style=\"italic\">X (Ω)</text><text x=\"140.5\" y=\"305.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">100</text><text x=\"233.0\" y=\"305.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">200</text><text x=\"325.5\" y=\"305.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">300</text><text x=\"418.0\" y=\"305.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">400</text><text x=\"42.0\" y=\"247.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">50</text><text x=\"42.0\" y=\"203.3\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">100</text><text x=\"42.0\" y=\"159.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">150</text><text x=\"42.0\" y=\"114.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">200</text><text x=\"42.0\" y=\"70.3\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">250</text><text x=\"42.0\" y=\"26.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">300</text><text x=\"42.0\" y=\"305.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">0</text><clipPath id=\"kdc3cd237\"><rect x=\"48\" y=\"22\" width=\"370\" height=\"266\"/></clipPath><polyline clip-path=\"url(#kdc3cd237)\" points=\"48.0,288.0 48.9,287.4 49.9,286.9 50.8,286.3 51.7,285.8 52.6,285.2 53.5,284.7 54.5,284.1 55.4,283.5 56.3,283.0 57.2,282.4 58.2,281.9 59.1,281.3 60.0,280.8 61.0,280.2 61.9,279.6 62.8,279.1 63.7,278.5 64.7,278.0 65.6,277.4 66.5,276.9 67.4,276.3 68.3,275.7 69.3,275.2 70.2,274.6 71.1,274.1 72.0,273.5 73.0,273.0 73.9,272.4 74.8,271.8 75.8,271.3 76.7,270.7 77.6,270.2 78.5,269.6 79.5,269.1 80.4,268.5 81.3,267.9 82.2,267.4 83.2,266.8 84.1,266.3 85.0,265.7 85.9,265.2 86.8,264.6 87.8,264.0 88.7,263.5 89.6,262.9 90.6,262.4 91.5,261.8 92.4,261.3 93.3,260.7 94.2,260.1 95.2,259.6 96.1,259.0 97.0,258.5 98.0,257.9 98.9,257.4 99.8,256.8 100.7,256.2 101.7,255.7 102.6,255.1 103.5,254.6 104.4,254.0 105.3,253.5 106.3,252.9 107.2,252.3 108.1,251.8 109.1,251.2 110.0,250.7 110.9,250.1 111.8,249.6 112.8,249.0 113.7,248.4 114.6,247.9 115.5,247.3 116.5,246.8 117.4,246.2 118.3,245.7 119.2,245.1 120.2,244.5 121.1,244.0 122.0,243.4 122.9,242.9 123.8,242.3 124.8,241.8 125.7,241.2 126.6,240.6 127.5,240.1 128.5,239.5 129.4,239.0 130.3,238.4 131.2,237.9 132.2,237.3 133.1,236.7 134.0,236.2 134.9,235.6 135.9,235.1 136.8,234.5 137.7,234.0 138.6,233.4 139.6,232.8 140.5,232.3 141.4,231.7 142.4,231.2 143.3,230.6 144.2,230.1 145.1,229.5 146.1,228.9 147.0,228.4 147.9,227.8 148.8,227.3 149.8,226.7 150.7,226.2 151.6,225.6 152.5,225.0 153.4,224.5 154.4,223.9 155.3,223.4 156.2,222.8 157.1,222.3 158.1,221.7 159.0,221.1 159.9,220.6 160.8,220.0 161.8,219.5 162.7,218.9 163.6,218.4 164.6,217.8 165.5,217.2 166.4,216.7 167.3,216.1 168.2,215.6 169.2,215.0 170.1,214.5 171.0,213.9 171.9,213.3 172.9,212.8 173.8,212.2 174.7,211.7 175.6,211.1 176.6,210.6 177.5,210.0 178.4,209.4 179.3,208.9 180.3,208.3 181.2,207.8 182.1,207.2 183.0,206.7 184.0,206.1 184.9,205.5 185.8,205.0 186.8,204.4 187.7,203.9 188.6,203.3 189.5,202.8 190.5,202.2 191.4,201.6 192.3,201.1 193.2,200.5 194.2,200.0 195.1,199.4 196.0,198.9 196.9,198.3 197.9,197.7 198.8,197.2 199.7,196.6 200.6,196.1 201.5,195.5 202.5,195.0 203.4,194.4 204.3,193.8 205.2,193.3 206.2,192.7 207.1,192.2 208.0,191.6 208.9,191.1 209.9,190.5 210.8,189.9 211.7,189.4 212.7,188.8 213.6,188.3 214.5,187.7 215.4,187.2 216.3,186.6 217.3,186.0 218.2,185.5 219.1,184.9 220.1,184.4 221.0,183.8 221.9,183.3 222.8,182.7 223.8,182.1 224.7,181.6 225.6,181.0 226.5,180.5 227.4,179.9 228.4,179.4 229.3,178.8 230.2,178.2 231.2,177.7 232.1,177.1 233.0,176.6 233.9,176.0 234.8,175.5 235.8,174.9 236.7,174.3 237.6,173.8 238.6,173.2 239.5,172.7 240.4,172.1 241.3,171.6 242.2,171.0 243.2,170.4 244.1,169.9 245.0,169.3 246.0,168.8 246.9,168.2 247.8,167.7 248.7,167.1 249.7,166.6 250.6,166.0 251.5,165.4 252.4,164.9 253.4,164.3 254.3,163.8 255.2,163.2 256.1,162.7 257.0,162.1 258.0,161.5 258.9,161.0 259.8,160.4 260.8,159.9 261.7,159.3 262.6,158.8 263.5,158.2 264.4,157.6 265.4,157.1 266.3,156.5 267.2,156.0 268.1,155.4 269.1,154.9 270.0,154.3 270.9,153.7 271.9,153.2 272.8,152.6 273.7,152.1 274.6,151.5 275.5,151.0 276.5,150.4 277.4,149.8 278.3,149.3 279.2,148.7 280.2,148.2 281.1,147.6 282.0,147.1 283.0,146.5 283.9,145.9 284.8,145.4 285.7,144.8 286.6,144.3 287.6,143.7 288.5,143.2 289.4,142.6 290.4,142.0 291.3,141.5 292.2,140.9 293.1,140.4 294.1,139.8 295.0,139.3 295.9,138.7 296.8,138.1 297.8,137.6 298.7,137.0 299.6,136.5 300.5,135.9 301.5,135.4 302.4,134.8 303.3,134.2 304.2,133.7 305.1,133.1 306.1,132.6 307.0,132.0 307.9,131.5 308.8,130.9 309.8,130.3 310.7,129.8 311.6,129.2 312.6,128.7 313.5,128.1 314.4,127.6 315.3,127.0 316.2,126.4 317.2,125.9 318.1,125.3 319.0,124.8 319.9,124.2 320.9,123.7 321.8,123.1 322.7,122.5 323.6,122.0 324.6,121.4 325.5,120.9 326.4,120.3 327.4,119.8 328.3,119.2 329.2,118.6 330.1,118.1 331.1,117.5 332.0,117.0 332.9,116.4 333.8,115.9 334.8,115.3 335.7,114.7 336.6,114.2 337.5,113.6 338.4,113.1 339.4,112.5 340.3,112.0 341.2,111.4 342.2,110.8 343.1,110.3 344.0,109.7 344.9,109.2 345.9,108.6 346.8,108.1 347.7,107.5 348.6,106.9 349.5,106.4 350.5,105.8 351.4,105.3 352.3,104.7 353.2,104.2 354.2,103.6 355.1,103.0 356.0,102.5 356.9,101.9 357.9,101.4 358.8,100.8 359.7,100.3 360.6,99.7 361.6,99.1 362.5,98.6 363.4,98.0 364.3,97.5 365.3,96.9 366.2,96.4 367.1,95.8 368.1,95.2 369.0,94.7 369.9,94.1 370.8,93.6 371.8,93.0 372.7,92.5 373.6,91.9 374.5,91.3 375.4,90.8 376.4,90.2 377.3,89.7 378.2,89.1 379.2,88.6 380.1,88.0 381.0,87.4 381.9,86.9 382.9,86.3 383.8,85.8 384.7,85.2 385.6,84.7 386.6,84.1 387.5,83.5 388.4,83.0 389.3,82.4 390.2,81.9 391.2,81.3 392.1,80.8 393.0,80.2 394.0,79.6 394.9,79.1 395.8,78.5 396.7,78.0 397.6,77.4 398.6,76.9 399.5,76.3 400.4,75.7 401.3,75.2 402.3,74.6 403.2,74.1 404.1,73.5 405.1,73.0 406.0,72.4 406.9,71.8 407.8,71.3 408.8,70.7 409.7,70.2 410.6,69.6 411.5,69.1 412.4,68.5 413.4,67.9 414.3,67.4 415.2,66.8 416.1,66.3 417.1,65.7 418.0,65.2\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"3\"/><text x=\"353.2\" y=\"75.2\" font-family=\"Arial,sans-serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#2f6fca\">A</text><polyline clip-path=\"url(#kdc3cd237)\" points=\"76.7,-167.2 77.6,-153.0 78.5,-139.6 79.5,-127.1 80.4,-115.2 81.3,-104.0 82.2,-93.4 83.2,-83.4 84.1,-73.8 85.0,-64.8 85.9,-56.2 86.8,-48.0 87.8,-40.2 88.7,-32.7 89.6,-25.6 90.6,-18.8 91.5,-12.2 92.4,-6.0 93.3,0.0 94.2,5.8 95.2,11.3 96.1,16.6 97.0,21.7 98.0,26.7 98.9,31.4 99.8,36.0 100.7,40.4 101.7,44.7 102.6,48.8 103.5,52.8 104.4,56.7 105.3,60.4 106.3,64.0 107.2,67.5 108.1,70.9 109.1,74.2 110.0,77.4 110.9,80.5 111.8,83.5 112.8,86.4 113.7,89.2 114.6,92.0 115.5,94.7 116.5,97.3 117.4,99.8 118.3,102.3 119.2,104.7 120.2,107.1 121.1,109.4 122.0,111.6 122.9,113.8 123.8,115.9 124.8,118.0 125.7,120.0 126.6,122.0 127.5,123.9 128.5,125.8 129.4,127.6 130.3,129.4 131.2,131.2 132.2,132.9 133.1,134.6 134.0,136.3 134.9,137.9 135.9,139.5 136.8,141.0 137.7,142.5 138.6,144.0 139.6,145.5 140.5,146.9 141.4,148.3 142.4,149.6 143.3,151.0 144.2,152.3 145.1,153.6 146.1,154.9 147.0,156.1 147.9,157.3 148.8,158.5 149.8,159.7 150.7,160.9 151.6,162.0 152.5,163.1 153.4,164.2 154.4,165.3 155.3,166.3 156.2,167.4 157.1,168.4 158.1,169.4 159.0,170.4 159.9,171.4 160.8,172.3 161.8,173.3 162.7,174.2 163.6,175.1 164.6,176.0 165.5,176.9 166.4,177.8 167.3,178.6 168.2,179.4 169.2,180.3 170.1,181.1 171.0,181.9 171.9,182.7 172.9,183.5 173.8,184.2 174.7,185.0 175.6,185.7 176.6,186.5 177.5,187.2 178.4,187.9 179.3,188.6 180.3,189.3 181.2,190.0 182.1,190.7 183.0,191.3 184.0,192.0 184.9,192.7 185.8,193.3 186.8,193.9 187.7,194.5 188.6,195.2 189.5,195.8 190.5,196.4 191.4,197.0 192.3,197.5 193.2,198.1 194.2,198.7 195.1,199.2 196.0,199.8 196.9,200.3 197.9,200.9 198.8,201.4 199.7,202.0 200.6,202.5 201.5,203.0 202.5,203.5 203.4,204.0 204.3,204.5 205.2,205.0 206.2,205.5 207.1,206.0 208.0,206.4 208.9,206.9 209.9,207.4 210.8,207.8 211.7,208.3 212.7,208.7 213.6,209.2 214.5,209.6 215.4,210.0 216.3,210.5 217.3,210.9 218.2,211.3 219.1,211.7 220.1,212.1 221.0,212.5 221.9,212.9 222.8,213.3 223.8,213.7 224.7,214.1 225.6,214.5 226.5,214.9 227.4,215.3 228.4,215.6 229.3,216.0 230.2,216.4 231.2,216.7 232.1,217.1 233.0,217.4 233.9,217.8 234.8,218.1 235.8,218.5 236.7,218.8 237.6,219.2 238.6,219.5 239.5,219.8 240.4,220.2 241.3,220.5 242.2,220.8 243.2,221.1 244.1,221.4 245.0,221.7 246.0,222.1 246.9,222.4 247.8,222.7 248.7,223.0 249.7,223.3 250.6,223.6 251.5,223.9 252.4,224.1 253.4,224.4 254.3,224.7 255.2,225.0 256.1,225.3 257.0,225.6 258.0,225.8 258.9,226.1 259.8,226.4 260.8,226.6 261.7,226.9 262.6,227.2 263.5,227.4 264.4,227.7 265.4,228.0 266.3,228.2 267.2,228.5 268.1,228.7 269.1,229.0 270.0,229.2 270.9,229.4 271.9,229.7 272.8,229.9 273.7,230.2 274.6,230.4 275.5,230.6 276.5,230.9 277.4,231.1 278.3,231.3 279.2,231.6 280.2,231.8 281.1,232.0 282.0,232.2 283.0,232.4 283.9,232.7 284.8,232.9 285.7,233.1 286.6,233.3 287.6,233.5 288.5,233.7 289.4,233.9 290.4,234.1 291.3,234.3 292.2,234.5 293.1,234.7 294.1,234.9 295.0,235.1 295.9,235.3 296.8,235.5 297.8,235.7 298.7,235.9 299.6,236.1 300.5,236.3 301.5,236.5 302.4,236.7 303.3,236.9 304.2,237.1 305.1,237.2 306.1,237.4 307.0,237.6 307.9,237.8 308.8,238.0 309.8,238.1 310.7,238.3 311.6,238.5 312.6,238.7 313.5,238.8 314.4,239.0 315.3,239.2 316.2,239.3 317.2,239.5 318.1,239.7 319.0,239.8 319.9,240.0 320.9,240.2 321.8,240.3 322.7,240.5 323.6,240.6 324.6,240.8 325.5,241.0 326.4,241.1 327.4,241.3 328.3,241.4 329.2,241.6 330.1,241.7 331.1,241.9 332.0,242.0 332.9,242.2 333.8,242.3 334.8,242.5 335.7,242.6 336.6,242.8 337.5,242.9 338.4,243.1 339.4,243.2 340.3,243.3 341.2,243.5 342.2,243.6 343.1,243.8 344.0,243.9 344.9,244.0 345.9,244.2 346.8,244.3 347.7,244.4 348.6,244.6 349.5,244.7 350.5,244.8 351.4,245.0 352.3,245.1 353.2,245.2 354.2,245.4 355.1,245.5 356.0,245.6 356.9,245.7 357.9,245.9 358.8,246.0 359.7,246.1 360.6,246.2 361.6,246.4 362.5,246.5 363.4,246.6 364.3,246.7 365.3,246.9 366.2,247.0 367.1,247.1 368.1,247.2 369.0,247.3 369.9,247.4 370.8,247.6 371.8,247.7 372.7,247.8 373.6,247.9 374.5,248.0 375.4,248.1 376.4,248.2 377.3,248.4 378.2,248.5 379.2,248.6 380.1,248.7 381.0,248.8 381.9,248.9 382.9,249.0 383.8,249.1 384.7,249.2 385.6,249.3 386.6,249.4 387.5,249.5 388.4,249.7 389.3,249.8 390.2,249.9 391.2,250.0 392.1,250.1 393.0,250.2 394.0,250.3 394.9,250.4 395.8,250.5 396.7,250.6 397.6,250.7 398.6,250.8 399.5,250.9 400.4,251.0 401.3,251.1 402.3,251.2 403.2,251.3 404.1,251.3 405.1,251.4 406.0,251.5 406.9,251.6 407.8,251.7 408.8,251.8 409.7,251.9 410.6,252.0 411.5,252.1 412.4,252.2 413.4,252.3 414.3,252.4 415.2,252.5 416.1,252.5 417.1,252.6 418.0,252.7\" fill=\"none\" stroke=\"#d9622b\" stroke-width=\"3\"/><text x=\"103.5\" y=\"39.7\" font-family=\"Arial,sans-serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#d9622b\">B</text></svg></span>",
-  "s": "<div class=\"facit-v2\"><p>\\(2\\pi fL=\\dfrac{1}{2\\pi fC}\\) ger \\(f=\\dfrac{1}{2\\pi\\sqrt{LC}}\\).</p><p>\\(f=\\dfrac{1}{2\\pi\\sqrt{0{,}10\\cdot10\\cdot10^{-6}}}\\approx159\\) Hz. Det är kretsens resonansfrekvens, där kurvorna skär varandra.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lika stora reaktanser: \\(2\\pi fL=\\dfrac{1}{2\\pi fC}\\), lös ut \\(f\\)</p><div class=\"facit-matte\">\\[f=\\frac{1}{2\\pi\\sqrt{LC}}\\]</div><div class=\"facit-matte\">\\[f=\\frac{1}{2\\pi\\sqrt{0{,}10\\cdot10\\cdot10^{-6}}}\\approx159\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Reaktanserna är lika stora vid 159 Hz.</p></div>",
   "familj": "Reaktans och frekvens i grafer och kretsar",
   "formaga": [
     "procedur",
@@ -58897,7 +58898,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 3,
   "arbetsinsats": 2,
-  "ledtrad": "<p>Sätt X_L = X_C och lös ut f.</p>",
+  "ledtrad": "<p>Vad vet du om reaktanserna där kurvorna skär varandra?</p>",
   "svarstyp": "numeriskt",
   "rättSvar": 159,
   "tolerans": 0.5,
@@ -58914,7 +58915,7 @@ window.BANK2 = [
   "typ": "ström genom kondensator vid dubbel frekvens",
   "t": "<p>En kondensator ansluts till en växelspänning med konstant effektivvärde. Frekvensen fördubblas. Hur ändras strömmen?</p>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2\"><p>\\(X_C=\\dfrac{1}{2\\pi fC}\\) halveras när \\(f\\) fördubblas. Med samma spänning ger \\(I=\\dfrac{U}{X_C}\\) dubbelt så stor ström.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Reaktansen är omvänt proportionell mot frekvensen: \\(X_C=\\dfrac{1}{2\\pi fC}\\)</p><p>Dubbelt så hög frekvens ger halva reaktansen.</p></li><li><p class=\"facit-rubrik\">Ohms lag med reaktansen: \\(U=X_CI\\)</p><p>Spänningen är oförändrad. Halva reaktansen ger då dubbelt så stor ström.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Strömmen fördubblas.</p></div>",
   "familj": "Reaktans och frekvens i grafer och kretsar",
   "formaga": [
     "begrepp",
@@ -58926,7 +58927,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 2,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Vad händer med X_C? Använd sedan I = U/X.</p>",
+  "ledtrad": "<p>Vad händer med kondensatorns reaktans när frekvensen fördubblas?</p>",
   "svarstyp": "alternativ",
   "rättSvar": null,
   "tolerans": null,
@@ -58962,7 +58963,7 @@ window.BANK2 = [
   "typ": "kondensator som filter till diskanthögtalare",
   "t": "<p>En diskanthögtalare kopplas i serie med en kondensator. Vilka toner når främst högtalaren?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 200\" role=\"img\" aria-label=\"En förstärkare kopplad i serie med en kondensator C och en diskanthögtalare.\" style=\"width:100%;max-width:400px\"><rect x=\"1\" y=\"1\" width=\"398\" height=\"198\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"30\" y=\"60\" width=\"80\" height=\"80\" rx=\"6\" fill=\"#eef1f4\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"70\" y=\"105\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">förstärkare</text><polyline points=\"110,80 190,80\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2.5\"/><line x1=\"190\" y1=\"62\" x2=\"190\" y2=\"98\" stroke=\"#172b3a\" stroke-width=\"3\"/><line x1=\"202\" y1=\"62\" x2=\"202\" y2=\"98\" stroke=\"#172b3a\" stroke-width=\"3\"/><text x=\"196\" y=\"52\" font-family=\"Arial,sans-serif\" font-size=\"15\" font-style=\"italic\" text-anchor=\"middle\" fill=\"#172b3a\">C</text><polyline points=\"202,80 290,80\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2.5\"/><rect x=\"290\" y=\"70\" width=\"16\" height=\"60\" fill=\"#eef1f4\" stroke=\"#172b3a\" stroke-width=\"2\"/><polygon points=\"306,70 340,46 340,154 306,130\" fill=\"#eef4fb\" stroke=\"#2f6fca\" stroke-width=\"2\"/><text x=\"330\" y=\"176\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">diskant</text><polyline points=\"110,120 290,120\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2.5\"/></svg></span>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2\"><p>Kondensatorns reaktans är stor vid låga frekvenser och liten vid höga. Låga toner (bas) stoppas därför till stor del, medan höga toner passerar.</p><p>Det skyddar den lilla diskanthögtalaren från kraftiga basljud.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kondensatorns reaktans: \\(X_C=\\dfrac{1}{2\\pi fC}\\)</p><p>Reaktansen är stor vid låga frekvenser, så bastonerna dämpas. Vid höga frekvenser är den liten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Främst de höga tonerna når högtalaren.</p></div>",
   "familj": "Reaktans och frekvens i grafer och kretsar",
   "formaga": [
     "begrepp",
@@ -58974,7 +58975,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 2,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Är X_C stor eller liten vid höga frekvenser?</p>",
+  "ledtrad": "<p>Är kondensatorns reaktans stor eller liten vid höga frekvenser?</p>",
   "svarstyp": "alternativ",
   "rättSvar": null,
   "tolerans": null,
@@ -59009,7 +59010,7 @@ window.BANK2 = [
   "poang": "(1/0/0)",
   "typ": "ström genom en spole",
   "t": "<p>En ideal spole med induktansen 0,30 H ansluts till en växelspänning med effektivvärdet 12 V och frekvensen 50 Hz. Beräkna strömmens effektivvärde.</p>",
-  "s": "<div class=\"facit-v2\"><p>\\(X_L=2\\pi\\cdot50\\cdot0{,}30\\approx94{,}2\\ \\Omega\\).</p><p>\\(I=\\dfrac{U}{X_L}=\\dfrac{12}{94{,}2}\\approx0{,}127\\) A, alltså cirka 0,13 A.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Spolens reaktans: \\(X_L=2\\pi fL\\)</p><div class=\"facit-matte\">\\[X_L=2\\pi\\cdot50\\cdot0{,}30\\approx94{,}2~\\Omega\\]</div></li><li><p class=\"facit-rubrik\">Ohms lag med reaktansen: \\(U=X_LI\\), lös ut \\(I\\)</p><div class=\"facit-matte\">\\[I=\\frac{12}{94{,}2}\\approx0{,}127\\ \\mathrm{A}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Strömmens effektivvärde är 0,13 A.</p></div>",
   "familj": "Reaktans och frekvens i grafer och kretsar",
   "formaga": [
     "procedur"
@@ -59020,7 +59021,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 2,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Beräkna reaktansen först och använd sedan I = U/X.</p>",
+  "ledtrad": "<p>Hur stor är spolens reaktans? Vad ger den för ström?</p>",
   "svarstyp": "numeriskt",
   "rättSvar": 0.13,
   "tolerans": 0.005,
@@ -59036,7 +59037,7 @@ window.BANK2 = [
   "poang": "(1/0/0)",
   "typ": "induktans ur mätning",
   "t": "<p>En spole ansluts till en växelspänning med frekvensen 1,0 kHz. Spänningen över spolen är 5,0 V och strömmen 20 mA (effektivvärden). Spolens resistans kan försummas. Bestäm induktansen.</p>",
-  "s": "<div class=\"facit-v2\"><p>\\(X_L=\\dfrac{U}{I}=\\dfrac{5{,}0}{0{,}020}=250\\ \\Omega\\).</p><p>\\(L=\\dfrac{X_L}{2\\pi f}=\\dfrac{250}{2\\pi\\cdot1000}\\approx39{,}8\\) mH, alltså cirka 40 mH.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ohms lag med reaktansen: \\(U=X_LI\\), lös ut \\(X_L\\)</p><div class=\"facit-matte\">\\[X_L=\\frac{5{,}0}{20\\cdot10^{-3}}=250~\\Omega\\]</div></li><li><p class=\"facit-rubrik\">Spolens reaktans: \\(X_L=2\\pi fL\\), lös ut \\(L\\)</p><div class=\"facit-matte\">\\[L=\\frac{250}{2\\pi\\cdot1000}\\approx0{,}0398\\ \\mathrm{H}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Spolens induktans är 40 mH.</p></div>",
   "familj": "Reaktans och frekvens i grafer och kretsar",
   "formaga": [
     "procedur",
@@ -59048,7 +59049,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 3,
   "arbetsinsats": 2,
-  "ledtrad": "<p>Bestäm reaktansen ur mätvärdena och lös sedan ut L.</p>",
+  "ledtrad": "<p>Hur stor är spolens reaktans enligt mätvärdena?</p>",
   "svarstyp": "numeriskt",
   "rättSvar": 40,
   "tolerans": 0.5,
@@ -67547,8 +67548,8 @@ window.BANK2 = [
   "typ": "Från generatorns toppspänning till mekanisk effekt",
   "poang": "(0/2/0)",
   "familj": "Transformatorn och kraftöverföring",
-  "t": "<p>En generator ger sinusformad spänning med toppvärdet 34 V och har verkningsgraden 80 %. Den driver en ideal transformator med 100 varv på primärsidan och 500 på sekundärsidan. Via två kablar med den totala resistansen 8,0 Ω är ett värmeelement på 120 Ω anslutet. Hur stor mekanisk effekt måste tillföras generatorn?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 375\" role=\"img\" aria-label=\"Generator, transformator, två resistiva kablar och värmeelement. Båda kablarnas sammanlagda resistans är 8 ohm.\" style=\"width:100%;max-width:480px\"><rect width=\"480\" height=\"375\" fill=\"white\"/><rect x=\"35\" y=\"20\" width=\"175\" height=\"110\" rx=\"0\" fill=\"white\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"122\" y=\"55\" font-family=\"Arial,sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#243447\">Generator</text><text x=\"122\" y=\"82\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#243447\">toppvärde 34 V</text><path d=\"M122 135L122 151\" fill=\"none\" stroke=\"#2b67a2\" stroke-width=\"3\"/><path d=\"M117.84 143.02L122 151L126.16 143.02\" fill=\"none\" stroke=\"#2b67a2\" stroke-width=\"3\"/><rect x=\"35\" y=\"160\" width=\"175\" height=\"85\" rx=\"0\" fill=\"white\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"122\" y=\"191\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#243447\">Transformator</text><text x=\"122\" y=\"219\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#243447\">100 → 500 varv</text><path d=\"M210 185L275 185\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><path d=\"M210 225L275 225\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><rect x=\"275\" y=\"165\" width=\"75\" height=\"40\" rx=\"0\" fill=\"white\" stroke=\"#243447\" stroke-width=\"2\"/><rect x=\"275\" y=\"215\" width=\"75\" height=\"40\" rx=\"0\" fill=\"white\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"312\" y=\"144\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#243447\">Kablar</text><text x=\"312\" y=\"284\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#243447\">totalt 8,0 Ω</text><path d=\"M350 185L415 185\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><path d=\"M415 185L415 205\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><rect x=\"401\" y=\"205\" width=\"28\" height=\"40\" rx=\"0\" fill=\"white\" stroke=\"#243447\" stroke-width=\"2\"/><path d=\"M415 245L415 265\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><path d=\"M415 265L365 265\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><path d=\"M365 265L365 235\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><path d=\"M365 235L350 235\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"415\" y=\"315\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#243447\">120 Ω</text><text x=\"122\" y=\"110\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#243447\">80 % verkningsgrad</text><text x=\"240\" y=\"355\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#243447\">Transformatorn är ideal.</text></svg></span>",
-  "s": "<div class=\"facit-v2\"><p>För en sinusformad spänning beräknas medeleffekten med effektivvärden. Transformatorn höjer spänningen fem gånger.</p><div class=\"facit-matte\">\\[\\begin{gathered}U_1=\\frac{34}{\\sqrt2}\\approx24{,}04\\ \\text{V}\\\\U_2=\\frac{500}{100}U_1\\approx120{,}21\\ \\text{V}\\end{gathered}\\]</div><p>Båda kablarna och värmeelementet ligger i serie. Generatorn måste leverera även den effekt som förloras i kablarna.</p><div class=\"facit-matte\">\\[\\begin{gathered}R_{\\text{tot}}=120+8{,}0=128\\ \\Omega\\\\I_2=\\frac{120{,}21}{128}\\approx0{,}939\\ \\text{A}\\\\P_{\\text{el}}=I_2^2R_{\\text{tot}}\\approx112{,}89\\ \\text{W}\\end{gathered}\\]</div><p>Den ideala transformatorn förlorar ingen effekt. Generatorns elektriska uteffekt är 80 % av den mekaniska ineffekten.</p><div class=\"facit-matte\">\\[P_{\\text{in}}=\\frac{112{,}89}{0{,}80}\\approx141{,}1\\ \\text{W}.\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 140 W.</p></div>",
+  "t": "<p>En generator ger sinusformad spänning med toppvärdet 34 V och har verkningsgraden 80 %. Den driver en ideal transformator med 100 varv på primärsidan och 500 på sekundärsidan. Via två kablar med den totala resistansen 8,0 Ω är ett värmeelement på 120 Ω anslutet. Hur stor mekanisk effekt måste tillföras generatorn?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 375\" role=\"img\" aria-label=\"Generator, transformator, två resistiva kablar och värmeelement. Båda kablarnas totala resistans är 8 ohm.\" style=\"width:100%;max-width:480px\"><rect width=\"480\" height=\"375\" fill=\"white\"/><rect x=\"35\" y=\"20\" width=\"175\" height=\"110\" rx=\"0\" fill=\"white\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"122\" y=\"55\" font-family=\"Arial,sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#243447\">Generator</text><text x=\"122\" y=\"82\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#243447\">toppvärde 34 V</text><path d=\"M122 135L122 151\" fill=\"none\" stroke=\"#2b67a2\" stroke-width=\"3\"/><path d=\"M117.84 143.02L122 151L126.16 143.02\" fill=\"none\" stroke=\"#2b67a2\" stroke-width=\"3\"/><rect x=\"35\" y=\"160\" width=\"175\" height=\"85\" rx=\"0\" fill=\"white\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"122\" y=\"191\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#243447\">Transformator</text><text x=\"122\" y=\"219\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#243447\">100 → 500 varv</text><path d=\"M210 185L275 185\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><path d=\"M210 225L275 225\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><rect x=\"275\" y=\"165\" width=\"75\" height=\"40\" rx=\"0\" fill=\"white\" stroke=\"#243447\" stroke-width=\"2\"/><rect x=\"275\" y=\"215\" width=\"75\" height=\"40\" rx=\"0\" fill=\"white\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"312\" y=\"144\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#243447\">Kablar</text><text x=\"312\" y=\"284\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#243447\">totalt 8,0 Ω</text><path d=\"M350 185L415 185\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><path d=\"M415 185L415 205\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><rect x=\"401\" y=\"205\" width=\"28\" height=\"40\" rx=\"0\" fill=\"white\" stroke=\"#243447\" stroke-width=\"2\"/><path d=\"M415 245L415 265\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><path d=\"M415 265L365 265\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><path d=\"M365 265L365 235\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><path d=\"M365 235L350 235\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"415\" y=\"315\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#243447\">120 Ω</text><text x=\"122\" y=\"110\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#243447\">80 % verkningsgrad</text><text x=\"240\" y=\"355\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#243447\">Transformatorn är ideal.</text></svg></span>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Effektivvärdet: \\(U=\\dfrac{\\hat u}{\\sqrt2}\\)</p><div class=\"facit-matte\">\\[U_1=\\frac{34}{\\sqrt2}\\approx24{,}04\\ \\mathrm{V}\\]</div></li><li><p class=\"facit-rubrik\">Spänningarna förhåller sig som varvtalen: \\(\\dfrac{U_2}{U_1}=\\dfrac{N_2}{N_1}\\)</p><div class=\"facit-matte\">\\[U_2=24{,}04\\cdot\\frac{500}{100}=120{,}2\\ \\mathrm{V}\\]</div></li><li><p class=\"facit-rubrik\">Ohms lag för kablarna och värmeelementet i serie: \\(U=RI\\), lös ut \\(I\\)</p><div class=\"facit-matte\">\\[I_2=\\frac{120{,}2}{8{,}0+120}\\approx0{,}939\\ \\mathrm{A}\\]</div></li><li><p class=\"facit-rubrik\">Generatorns elektriska effekt: \\(P=UI\\)</p><p>Den ideala transformatorn har inga förluster.</p><div class=\"facit-matte\">\\[P=120{,}2\\cdot0{,}939\\approx112{,}9\\ \\mathrm{W}\\]</div></li><li><p class=\"facit-rubrik\">Verkningsgrad: \\(\\eta=\\dfrac{P_{\\text{ut}}}{P_{\\text{in}}}\\), lös ut \\(P_{\\text{in}}\\)</p><div class=\"facit-matte\">\\[P_{\\text{in}}=\\frac{112{,}9}{0{,}80}\\approx141\\ \\mathrm{W}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den mekaniska effekten måste vara 140 W.</p></div>",
   "formaga": [
     "problemlosning",
     "begrepp"
@@ -67559,7 +67560,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 4,
   "arbetsinsats": 3,
-  "ledtrad": "<p>Skilj toppvärde från effektivvärde. Vilka delar av kretsen förbrukar elektrisk effekt?</p>",
+  "ledtrad": "<p>Vad är spänningens effektivvärde? Vilka delar av kretsen omvandlar elektrisk energi?</p>",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 141.11328124999997,
@@ -68729,7 +68730,7 @@ window.BANK2 = [
   "typ": "ström genom en spole ur reaktansen",
   "poang": "(1/0/0)",
   "t": "<p>En ideal spole har reaktansen 40 Ω vid den frekvens som används. Den ansluts till en växelspänning med effektivvärdet 12 V. Hur stor är strömmens effektivvärde?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Reaktansen fungerar som resistansen i Ohms lag för växelström: \\(I=\\dfrac{U}{X_L}\\).</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[I=\\frac{12}{40}=0{,}30\\ \\mathrm A\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> 0,30 A.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ohms lag med reaktansen: \\(U=X_LI\\), lös ut \\(I\\)</p><div class=\"facit-matte\">\\[I=\\frac{12}{40}=0{,}30\\ \\mathrm{A}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Strömmens effektivvärde är 0,30 A.</p></div>",
   "familj": "Induktiv och kapacitiv reaktans",
   "formaga": [
     "procedur"
@@ -68740,7 +68741,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Använd Ohms lag med reaktansen i stället för resistansen.</p>",
+  "ledtrad": "<p>Vilket samband finns mellan spänning, reaktans och ström?</p>",
   "familjNyckel": "vaxelstrom_spole_kondensator__spole_kondensator_och_resonans_i_vaxelstrom",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
@@ -68757,7 +68758,7 @@ window.BANK2 = [
   "typ": "kondensatorns reaktans när frekvensen fördubblas",
   "poang": "(1/0/0)",
   "t": "<p>En kondensator har reaktansen 200 Ω vid 50 Hz. Hur stor är reaktansen vid 100 Hz?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Den kapacitiva reaktansen \\(X_C=\\dfrac{1}{2\\pi fC}\\) är omvänt proportionell mot frekvensen. Dubbel frekvens ger halva reaktansen.</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[X_C=\\frac{200}{2}=100\\ \\Omega\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> 100 Ω.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Reaktansen är omvänt proportionell mot frekvensen: \\(X_C=\\dfrac{1}{2\\pi fC}\\)</p><p>Dubbelt så hög frekvens ger halva reaktansen.</p><div class=\"facit-matte\">\\[X_C=\\frac{200}{2}=100~\\Omega\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Reaktansen vid 100 Hz är 100 Ω.</p></div>",
   "familj": "Induktiv och kapacitiv reaktans",
   "formaga": [
     "begrepp",
@@ -68769,7 +68770,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Står f i täljaren eller i nämnaren i formeln för \\(X_C\\)?</p>",
+  "ledtrad": "<p>Är kondensatorns reaktans proportionell eller omvänt proportionell mot frekvensen?</p>",
   "familjNyckel": "vaxelstrom_spole_kondensator__spole_kondensator_och_resonans_i_vaxelstrom",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
@@ -68785,7 +68786,7 @@ window.BANK2 = [
   "typ": "spolens reaktans vid tre gånger högre frekvens",
   "poang": "(1/0/0)",
   "t": "<p>En spole har reaktansen 30 Ω vid 50 Hz. Hur stor är reaktansen vid 150 Hz?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Den induktiva reaktansen \\(X_L=2\\pi fL\\) är proportionell mot frekvensen. Tre gånger högre frekvens ger tre gånger större reaktans.</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[X_L=3\\cdot30=90\\ \\Omega\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> 90 Ω.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Reaktansen är proportionell mot frekvensen: \\(X_L=2\\pi fL\\)</p><p>Tre gånger så hög frekvens ger tre gånger så stor reaktans.</p><div class=\"facit-matte\">\\[X_L=3\\cdot30=90~\\Omega\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Reaktansen vid 150 Hz är 90 Ω.</p></div>",
   "familj": "Induktiv och kapacitiv reaktans",
   "formaga": [
     "begrepp",
@@ -68797,7 +68798,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Hur beror \\(X_L=2\\pi fL\\) på frekvensen?</p>",
+  "ledtrad": "<p>Hur beror spolens reaktans på frekvensen?</p>",
   "familjNyckel": "vaxelstrom_spole_kondensator__spole_kondensator_och_resonans_i_vaxelstrom",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
@@ -68813,7 +68814,7 @@ window.BANK2 = [
   "typ": "induktans ur reaktans",
   "poang": "(1/0/0)",
   "t": "<p>En spole har reaktansen 314 Ω när den ansluts till växelspänning med frekvensen 50 Hz. Bestäm spolens induktans.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Lös ut L ur \\(X_L=2\\pi fL\\).</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[L=\\frac{X_L}{2\\pi f}=\\frac{314}{2\\pi\\cdot50}\\approx1{,}0\\ \\mathrm H\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> 1,0 H.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Spolens reaktans: \\(X_L=2\\pi fL\\), lös ut \\(L\\)</p><div class=\"facit-matte\">\\[L=\\frac{314}{2\\pi\\cdot50}\\approx1{,}0\\ \\mathrm{H}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Spolens induktans är 1,0 H.</p></div>",
   "familj": "Induktiv och kapacitiv reaktans",
   "formaga": [
     "procedur"
@@ -68824,7 +68825,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 2,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Lös ut L ur \\(X_L=2\\pi fL\\).</p>",
+  "ledtrad": "<p>Vilka storheter bestämmer spolens reaktans? Vilken av dem är okänd?</p>",
   "familjNyckel": "vaxelstrom_spole_kondensator__spole_kondensator_och_resonans_i_vaxelstrom",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
@@ -68841,7 +68842,7 @@ window.BANK2 = [
   "typ": "kapacitans ur reaktans",
   "poang": "(1/0/0)",
   "t": "<p>Vilken kapacitans ska en kondensator ha för att reaktansen ska bli 100 Ω vid frekvensen 1,0 kHz?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Lös ut C ur \\(X_C=\\dfrac{1}{2\\pi fC}\\).</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[\\begin{gathered}C =\\frac{1}{2\\pi fX_C} =\\frac{1}{2\\pi\\cdot1000\\cdot100}\\ \\mathrm F\\\\\\approx1{,}6\\cdot10^{-6}\\ \\mathrm F =1{,}6\\ \\mathrm{\\mu F}\\end{gathered}\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> 1,6 µF.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kondensatorns reaktans: \\(X_C=\\dfrac{1}{2\\pi fC}\\), lös ut \\(C\\)</p><div class=\"facit-matte\">\\[C=\\frac{1}{2\\pi fX_C}\\]</div><div class=\"facit-matte\">\\[C=\\frac{1}{2\\pi\\cdot1000\\cdot100}\\approx1{,}6\\cdot10^{-6}\\ \\mathrm{F}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kapacitansen ska vara 1,6 µF.</p></div>",
   "familj": "Induktiv och kapacitiv reaktans",
   "formaga": [
     "procedur"
@@ -68852,7 +68853,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 2,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Byt plats på C och \\(X_C\\) i formeln. Glöm inte att 1,0 kHz är 1 000 Hz.</p>",
+  "ledtrad": "<p>Vilka storheter bestämmer kondensatorns reaktans? Vilken av dem är okänd?</p>",
   "familjNyckel": "vaxelstrom_spole_kondensator__spole_kondensator_och_resonans_i_vaxelstrom",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
@@ -68869,7 +68870,7 @@ window.BANK2 = [
   "typ": "kapacitans för en viss resonansfrekvens",
   "poang": "(1/0/0)",
   "t": "<p>En LC-krets har en spole med induktansen 50 mH. Vilken kapacitans behövs för att resonansfrekvensen ska bli 1,0 kHz?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Vid resonans är \\(f=\\dfrac{1}{2\\pi\\sqrt{LC}}\\). Kvadrera och lös ut C.</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[\\begin{gathered}C =\\frac{1}{(2\\pi f)^2L}\\\\=\\frac{1}{(2\\pi\\cdot1000)^2\\cdot0{,}050}\\ \\mathrm F\\\\\\approx5{,}1\\cdot10^{-7}\\ \\mathrm F =0{,}51\\ \\mathrm{\\mu F}\\end{gathered}\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> 0,51 µF.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Resonansfrekvensen, där \\(X_L=X_C\\): \\(f=\\dfrac{1}{2\\pi\\sqrt{LC}}\\), lös ut \\(C\\)</p><div class=\"facit-matte\">\\[C=\\frac{1}{(2\\pi f)^2L}\\]</div><div class=\"facit-matte\">\\[C=\\frac{1}{(2\\pi\\cdot1000)^2\\cdot50\\cdot10^{-3}}\\approx5{,}1\\cdot10^{-7}\\ \\mathrm{F}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det behövs kapacitansen 0,51 µF.</p></div>",
   "familj": "Resonans i LC-krets",
   "formaga": [
     "procedur"
@@ -68880,7 +68881,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 2,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Kvadrera båda leden i formeln för resonansfrekvensen och lös ut C. 50 mH är 0,050 H.</p>",
+  "ledtrad": "<p>Vad gäller för de två reaktanserna vid resonans? Vilken storhet är okänd?</p>",
   "familjNyckel": "vaxelstrom_spole_kondensator__spole_kondensator_och_resonans_i_vaxelstrom",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
@@ -68898,7 +68899,7 @@ window.BANK2 = [
   "poang": "(1/0/0)",
   "t": "<p>Vad gäller i en LC-krets när den är i resonans?</p>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Vid resonansfrekvensen är spolens och kondensatorns reaktanser lika stora, \\(X_L=X_C\\). Det ger \\(2\\pi fL=\\dfrac{1}{2\\pi fC}\\), alltså \\(f=\\dfrac{1}{2\\pi\\sqrt{LC}}\\).</p></div></div><p class=\"facit-svar\"><strong>Svar:</strong> \\(X_L=X_C\\).</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vid resonans är reaktanserna lika stora</p><p>Då tar spolen och kondensatorn ut varandra i kretsen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(X_L=X_C\\).</p></div>",
   "familj": "Resonans i LC-krets",
   "formaga": [
     "begrepp"
@@ -68945,7 +68946,7 @@ window.BANK2 = [
   "poang": "(1/0/0)",
   "t": "<p>En bashögtalare kopplas i serie med en spole. Vilka toner når främst högtalaren?</p>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Spolens reaktans \\(X_L=2\\pi fL\\) är liten vid låga frekvenser och stor vid höga. Spolen släpper alltså igenom låga toner men stoppar höga.</p></div></div><p class=\"facit-svar\"><strong>Svar:</strong> De låga tonerna (basen).</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Spolens reaktans: \\(X_L=2\\pi fL\\)</p><p>Reaktansen är liten vid låga frekvenser och stor vid höga. De höga tonerna dämpas.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Främst de låga tonerna, basen, når högtalaren.</p></div>",
   "familj": "Induktiv och kapacitiv reaktans",
   "formaga": [
     "begrepp",
@@ -68957,7 +68958,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 2,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Är spolens reaktans stor eller liten för låga frekvenser?</p>",
+  "ledtrad": "<p>Är spolens reaktans stor eller liten vid låga frekvenser?</p>",
   "familjNyckel": "vaxelstrom_spole_kondensator__spole_kondensator_och_resonans_i_vaxelstrom",
   "svarstyp": "alternativ",
   "rättSvar": null,

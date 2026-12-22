@@ -36715,7 +36715,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "kvadrat lika med 49",
     "t": "<p>Lös ekvationen \\((2x-1)^2=49\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dra roten ur båda leden; både 7 och −7 i kvadrat är 49</p><div class=\"facit-matte\">\\[2x-1=\\pm7\\]</div></li><li><p class=\"facit-rubrik\">Lös de två förstagradsekvationerna</p><div class=\"facit-matte\">\\[x=4\\quad\\text{eller}\\quad x=-3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=4\\) eller \\(x=-3\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadratrotsmetoden med \\(2x-1\\) som det kvadrerade uttrycket</p><div class=\"facit-matte\">\\[2x-1=\\pm\\sqrt{49}=\\pm7\\]</div></li><li><p class=\"facit-rubrik\">Plusfallet</p><div class=\"facit-matte\">\\[2x-1=7\\]</div><div class=\"facit-matte\">\\[2x=8\\]</div><div class=\"facit-matte\">\\[x=4\\]</div></li><li><p class=\"facit-rubrik\">Minusfallet</p><div class=\"facit-matte\">\\[2x-1=-7\\]</div><div class=\"facit-matte\">\\[2x=-6\\]</div><div class=\"facit-matte\">\\[x=-3\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med \\(x=-3\\)</p><div class=\"facit-matte\">\\[(2\\cdot(-3)-1)^2=(-7)^2=49\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=4\\) eller \\(x=-3\\)</p></div>",
     "familj": "Ekvationer av typen (x + a)² = b",
     "formaga": [
       "procedur"
@@ -36744,7 +36744,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarEtiketter": [
       "lösning",
       "lösning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1130",
@@ -36759,7 +36760,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "0/1/0",
     "typ": "exakt sida ur arean",
     "t": "<p>En kvadrat har sidan \\(x+2\\) cm och arean 50 cm². Bestäm \\(x\\) exakt.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Arean är sidan i kvadrat</p><div class=\"facit-matte\">\\[(x+2)^2=50\\]</div></li><li><p class=\"facit-rubrik\">Dra roten ur; bara den positiva roten ger en sida</p><div class=\"facit-matte\">\\[\\begin{gathered}x+2=\\sqrt{50}=5\\sqrt2\\\\(\\text{sidan är positiv})\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Lös ut x</p><div class=\"facit-matte\">\\[x=5\\sqrt2-2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=5\\sqrt2-2\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadratens area: \\(A=s^2\\)</p><div class=\"facit-matte\">\\[(x+2)^2=50\\]</div></li><li><p class=\"facit-rubrik\">Kvadratrotsmetoden med \\(x+2\\) som det kvadrerade uttrycket</p><div class=\"facit-matte\">\\[x+2=\\pm\\sqrt{50}\\]</div></li><li><p class=\"facit-rubrik\">Sidan \\(x+2\\) är positiv, så bara den positiva roten gäller</p><div class=\"facit-matte\">\\[x+2=\\sqrt{50}\\]</div></li><li><p class=\"facit-rubrik\">Förenkla roten: \\(50=25\\cdot2\\)</p><div class=\"facit-matte\">\\[\\sqrt{50}=\\sqrt{25}\\cdot\\sqrt2=5\\sqrt2\\]</div><div class=\"facit-matte\">\\[x=5\\sqrt2-2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=5\\sqrt2-2\\)</p></div>",
     "familj": "Ekvationer av typen (x + a)² = b",
     "formaga": [
       "procedur"
@@ -36774,7 +36775,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarstyp": "uttryck",
     "svarFormat": "uttryck",
     "rättSvar": "-2+5*sqrt(2)",
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1131",
@@ -36789,7 +36791,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "0/1/0",
     "typ": "radie ur ökad cirkelarea",
     "t": "<p>När radien i en cirkel ökas med 2 cm blir arean \\(100\\pi\\) cm². Hur stor var radien från början?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Teckna den nya arean med radien \\(r+2\\)</p><div class=\"facit-matte\">\\[\\pi(r+2)^2=100\\pi\\]</div></li><li><p class=\"facit-rubrik\">Dela med \\(\\pi\\) och dra roten ur</p><div class=\"facit-matte\">\\[(r+2)^2=100\\Rightarrow r+2=10\\]</div></li><li><p class=\"facit-rubrik\">En radie är positiv, så bara \\(r+2=10\\) är möjligt</p><div class=\"facit-matte\">\\[r=8\\quad(r+2=-10\\ \\text{förkastas})\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 cm</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cirkelns area: \\(A=\\pi r^2\\), med den nya radien \\(r+2\\)</p><div class=\"facit-matte\">\\[\\pi(r+2)^2=100\\pi\\]</div></li><li><p class=\"facit-rubrik\">Dela båda leden med \\(\\pi\\)</p><div class=\"facit-matte\">\\[(r+2)^2=100\\]</div></li><li><p class=\"facit-rubrik\">Kvadratrotsmetoden med \\(r+2\\) som det kvadrerade uttrycket</p><div class=\"facit-matte\">\\[r+2=\\pm10\\]</div><p>En radie är positiv, så \\(r+2=-10\\) är inte möjligt.</p></li><li><p class=\"facit-rubrik\">Lös \\(r+2=10\\)</p><div class=\"facit-matte\">\\[r=8\\]</div><p>Kontroll: \\(\\pi\\cdot10^2=100\\pi\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 cm</p></div>",
     "familj": "Ekvationer av typen (x + a)² = b",
     "formaga": [
       "procedur"
@@ -36805,7 +36807,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarFormat": "numeriskt",
     "rättSvar": 8,
     "tolerans": 0,
-    "svarEnhet": "cm"
+    "svarEnhet": "cm",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1132",
@@ -36821,7 +36824,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "typ": "falltid med decimalsvar",
     "t": "<p>Ett föremål faller sträckan \\(s=4{,}91t^2\\) meter på \\(t\\) sekunder. Hur lång tid tar det att falla 20 m?</p>",
     "kgInstruktion": "Avrunda till två decimaler.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt sträckan till 20 m</p><div class=\"facit-matte\">\\[4{,}91t^2=20\\]</div></li><li><p class=\"facit-rubrik\">Dela med 4,91 och dra roten ur; bara positiv tid är rimlig</p><div class=\"facit-matte\">\\[t^2\\approx4{,}073\\Rightarrow t\\approx2{,}02\\quad(t\\gt 0)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 2,02 s</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt sträckan till 20 m</p><div class=\"facit-matte\">\\[4{,}91t^2=20\\]</div></li><li><p class=\"facit-rubrik\">Dela båda leden med 4,91</p><div class=\"facit-matte\">\\[t^2=\\frac{20}{4{,}91}\\approx4{,}073\\]</div></li><li><p class=\"facit-rubrik\">Kvadratrotsmetoden: bara den positiva roten är en tid</p><div class=\"facit-matte\">\\[t=\\sqrt{4{,}073}\\approx2{,}02\\]</div><p>Den negativa roten, \\(t\\approx-2{,}02\\), är ingen tid efter att föremålet släppts.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det tar ungefär 2,02 s.</p></div>",
     "familj": "Ekvationer av typen x² = a",
     "formaga": [
       "procedur"
@@ -36837,7 +36840,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarFormat": "numeriskt",
     "rättSvar": 2.018246703354378,
     "tolerans": 0.005,
-    "svarEnhet": "s"
+    "svarEnhet": "s",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1133",
@@ -36853,7 +36857,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "typ": "x² i båda leden",
     "t": "<p>Lös ekvationen \\(x^2=2x^2-8\\).</p>",
     "kgInstruktion": "Svara exakt.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samla \\(x^2\\)-termerna i ett led</p><div class=\"facit-matte\">\\[8=x^2\\]</div></li><li><p class=\"facit-rubrik\">Dra roten ur och förenkla \\(\\sqrt8=\\sqrt{4\\cdot2}\\)</p><div class=\"facit-matte\">\\[x=\\pm\\sqrt8=\\pm2\\sqrt2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=\\pm2\\sqrt2\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samla \\(x^2\\)-termerna i ett led: subtrahera \\(x^2\\)</p><div class=\"facit-matte\">\\[0=x^2-8\\]</div><div class=\"facit-matte\">\\[x^2=8\\]</div></li><li><p class=\"facit-rubrik\">Kvadratrotsmetoden: \\(x^2=a\\) ger \\(x=\\pm\\sqrt{a}\\)</p><div class=\"facit-matte\">\\[x=\\pm\\sqrt8\\]</div></li><li><p class=\"facit-rubrik\">Förenkla roten: \\(8=4\\cdot2\\)</p><div class=\"facit-matte\">\\[\\sqrt8=\\sqrt4\\cdot\\sqrt2=2\\sqrt2\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med \\(x^2=8\\)</p><div class=\"facit-matte\">\\[8=2\\cdot8-8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=\\pm2\\sqrt2\\)</p></div>",
     "familj": "Ekvationer av typen x² = a",
     "formaga": [
       "procedur"
@@ -36882,7 +36886,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarEtiketter": [
       "lösning",
       "lösning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1134",
@@ -36897,7 +36902,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "0/1/0",
     "typ": "parameter ur en känd lösning",
     "t": "<p>Ekvationen \\((x-a)^2=16\\) har lösningen \\(x=1\\). Den andra lösningen är större än 1. Bestäm \\(a\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dra roten ur: lösningarna ligger 4 steg på var sin sida om a</p><div class=\"facit-matte\">\\[x=a\\pm4\\]</div></li><li><p class=\"facit-rubrik\">Pröva vilken av lösningarna som kan vara 1 när den andra är större</p><p>Om \\(a-4=1\\) är \\(a=5\\), och den andra lösningen blir 9. Om \\(a+4=1\\) är \\(a=-3\\), och den andra blir \\(-7\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=5\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadratrotsmetoden med \\(x-a\\) som det kvadrerade uttrycket</p><div class=\"facit-matte\">\\[x-a=\\pm4\\]</div><div class=\"facit-matte\">\\[x=a\\pm4\\]</div><p>Lösningarna ligger 4 steg på var sin sida om \\(a\\).</p></li><li><p class=\"facit-rubrik\">Den mindre lösningen \\(a-4\\) är 1</p><p>Den andra lösningen ska vara större, så 1 är den mindre av dem.</p><div class=\"facit-matte\">\\[a-4=1\\]</div><div class=\"facit-matte\">\\[a=5\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: lösningarna med \\(a=5\\)</p><div class=\"facit-matte\">\\[x=5\\pm4\\]</div><p>\\(x=1\\) eller \\(x=9\\), och 9 är större än 1.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=5\\)</p></div>",
     "familj": "Ekvationer av typen (x + a)² = b",
     "formaga": [
       "problemlösning",
@@ -36913,7 +36918,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 5,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1135",
@@ -36927,8 +36933,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "C",
     "poang": "0/1/0",
     "typ": "räntesats ur två års tillväxt",
-    "t": "<p>Ett kapital på 10 000 kr växer till 12 100 kr på två år med samma räntesats \\(r\\) varje år. Då gäller \\(10\\,000(1+r)^2=12\\,100\\). Bestäm räntesatsen i procent.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela båda leden med 10 000</p><div class=\"facit-matte\">\\[(1+r)^2=1{,}21\\]</div></li><li><p class=\"facit-rubrik\">Dra roten ur; förändringsfaktorn är positiv</p><div class=\"facit-matte\">\\[1+r=1{,}1\\quad(1+r\\gt 0)\\]</div></li><li><p class=\"facit-rubrik\">Översätt till procent</p><div class=\"facit-matte\">\\[r=0{,}10=10\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 %</p></div>",
+    "t": "<p>Ett kapital på 10 000 kr växer till 12 100 kr på två år med samma räntesats \\(r\\) varje år. Då gäller \\(10\\,000(1+r)^2=12\\,100\\). Bestäm räntesatsen i procent.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela båda leden med 10 000</p><div class=\"facit-matte\">\\[(1+r)^2=\\frac{12\\,100}{10\\,000}=1{,}21\\]</div></li><li><p class=\"facit-rubrik\">Kvadratrotsmetoden med \\(1+r\\) som det kvadrerade uttrycket</p><div class=\"facit-matte\">\\[1+r=\\pm1{,}1\\]</div><p>Förändringsfaktorn \\(1+r\\) är positiv, så bara \\(1+r=1{,}1\\) gäller.</p></li><li><p class=\"facit-rubrik\">Översätt förändringsfaktorn till procent</p><div class=\"facit-matte\">\\[r=0{,}10=10\\,\\%\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: två år med 10 %</p><div class=\"facit-matte\">\\[10\\,000\\cdot1{,}1^2=12\\,100\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 %</p></div>",
     "familj": "Ekvationer av typen (x + a)² = b",
     "formaga": [
       "procedur"
@@ -36944,7 +36950,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarFormat": "numeriskt",
     "rättSvar": 10,
     "tolerans": 0,
-    "svarEnhet": "%"
+    "svarEnhet": "%",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1136",
@@ -36959,7 +36966,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "dubbelrot",
     "t": "<p>Lös ekvationen \\((x+5)^2=0\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En kvadrat är noll bara när det som kvadreras är noll</p><div class=\"facit-matte\">\\[x+5=0\\]</div></li><li><p class=\"facit-rubrik\">Lös ut x</p><div class=\"facit-matte\">\\[x=-5\\]</div></li><li><p class=\"facit-rubrik\">Bara en lösning: en dubbelrot</p><p>Ekvationen har bara en lösning (en dubbelrot).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-5\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En kvadrat är noll bara när det som kvadreras är noll</p><div class=\"facit-matte\">\\[x+5=0\\]</div><div class=\"facit-matte\">\\[x=-5\\]</div></li><li><p class=\"facit-rubrik\">Plus- och minusfallet sammanfaller: \\(\\pm\\sqrt0=0\\)</p><p>Ekvationen har bara en lösning, en dubbelrot.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-5\\)</p></div>",
     "familj": "Ekvationer av typen (x + a)² = b",
     "formaga": [
       "begrepp"
@@ -36974,7 +36981,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": -5,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1137",
@@ -36990,7 +36998,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "typ": "kateter i likbent rätvinklig triangel",
     "t": "<p>En rätvinklig och likbent triangel har hypotenusan 10 cm. Hur långa är kateterna?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pythagoras sats med två lika långa kateter</p><div class=\"facit-matte\">\\[x^2+x^2=10^2\\]</div></li><li><p class=\"facit-rubrik\">Lös ut x och dra roten ur</p><div class=\"facit-matte\">\\[2x^2=100\\Rightarrow x=\\sqrt{50}\\approx7{,}1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 7,1 cm</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pythagoras sats: \\(a^2+b^2=c^2\\) med två lika långa kateter</p><div class=\"facit-matte\">\\[x^2+x^2=10^2\\]</div><div class=\"facit-matte\">\\[2x^2=100\\]</div></li><li><p class=\"facit-rubrik\">Dela båda leden med 2</p><div class=\"facit-matte\">\\[x^2=50\\]</div></li><li><p class=\"facit-rubrik\">Kvadratrotsmetoden: bara den positiva roten är en längd</p><div class=\"facit-matte\">\\[x=\\sqrt{50}\\approx7{,}1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Varje katet är ungefär 7,1 cm.</p></div>",
     "familj": "Ekvationer av typen x² = a",
     "formaga": [
       "procedur"
@@ -37006,7 +37014,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarFormat": "numeriskt",
     "rättSvar": 7.0710678118654755,
     "tolerans": 0.05,
-    "svarEnhet": "cm"
+    "svarEnhet": "cm",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1138",
@@ -37022,7 +37031,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "typ": "kvadrat av en kvadrat",
     "t": "<p>Lös ekvationen \\((x^2-3)^2=1\\).</p>",
     "kgInstruktion": "Svara exakt.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dra roten ur båda leden; både 1 och −1 i kvadrat är 1</p><div class=\"facit-matte\">\\[x^2-3=\\pm1\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(x^2\\) i båda fallen</p><div class=\"facit-matte\">\\[x^2=4\\quad\\text{eller}\\quad x^2=2\\]</div></li><li><p class=\"facit-rubrik\">Varje fall ger två lösningar</p><div class=\"facit-matte\">\\[x=\\pm2\\quad\\text{eller}\\quad x=\\pm\\sqrt2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=\\pm2\\) och \\(x=\\pm\\sqrt2\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadratrotsmetoden med \\(x^2-3\\) som det kvadrerade uttrycket</p><div class=\"facit-matte\">\\[x^2-3=\\pm1\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(x^2\\) i båda fallen</p><div class=\"facit-matte\">\\[x^2=3+1=4\\]</div><div class=\"facit-matte\">\\[x^2=3-1=2\\]</div></li><li><p class=\"facit-rubrik\">Kvadratrotsmetoden en gång till: varje fall ger två lösningar</p><div class=\"facit-matte\">\\[x=\\pm2\\]</div><div class=\"facit-matte\">\\[x=\\pm\\sqrt2\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med \\(x=\\sqrt2\\)</p><div class=\"facit-matte\">\\[\\left((\\sqrt2)^2-3\\right)^2=(-1)^2=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=\\pm2\\) eller \\(x=\\pm\\sqrt2\\)</p></div>",
     "familj": "Ekvationer av typen (x + a)² = b",
     "formaga": [
       "procedur",
@@ -37060,7 +37069,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "lösning",
       "lösning",
       "lösning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1139",
@@ -66101,7 +66111,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Lös ekvationen \\(x^2=64\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(x^2=a\\) med \\(a\\gt0\\) har två lösningar: \\(x=\\pm\\sqrt a\\)</p><div class=\"facit-matte\">\\[x=\\pm\\sqrt{64}=\\pm8\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><p>\\(8^2=64\\) och \\((-8)^2=64\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-8\\) och \\(x=8\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadratrotsmetoden: \\(x^2=a\\) ger \\(x=\\pm\\sqrt{a}\\)</p><div class=\"facit-matte\">\\[x=\\pm\\sqrt{64}=\\pm8\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: \\(8\\) och \\(-8\\) har båda kvadraten 64</p><div class=\"facit-matte\">\\[8^2=64\\]</div><div class=\"facit-matte\">\\[(-8)^2=64\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-8\\) eller \\(x=8\\).</p></div>",
     "familj": "Ekvationer av typen x² = a",
     "formaga": [
       "procedur"
@@ -66132,7 +66142,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 1,
     "spel": true,
     "ledtrad": "<p>Vilket tal gånger sig självt blir 64? Det finns ett negativt tal också.</p>",
-    "tillagd": "ma2 enkla andragrad 2026-12-08"
+    "tillagd": "ma2 enkla andragrad 2026-12-08",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1487",
@@ -66146,7 +66157,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Lös ekvationen \\(x^2-25=0\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera 25 till båda leden</p><div class=\"facit-matte\">\\[x^2=25\\]</div></li><li><p class=\"facit-rubrik\">\\(x^2=a\\) med \\(a\\gt0\\) har två lösningar: \\(x=\\pm\\sqrt a\\)</p><div class=\"facit-matte\">\\[x=\\pm5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-5\\) och \\(x=5\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Få \\(x^2\\) ensamt: addera 25 till båda leden</p><div class=\"facit-matte\">\\[x^2=25\\]</div></li><li><p class=\"facit-rubrik\">Kvadratrotsmetoden: \\(x^2=a\\) ger \\(x=\\pm\\sqrt{a}\\)</p><div class=\"facit-matte\">\\[x=\\pm\\sqrt{25}=\\pm5\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med \\(x=-5\\)</p><div class=\"facit-matte\">\\[(-5)^2-25=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-5\\) eller \\(x=5\\).</p></div>",
     "familj": "Ekvationer av typen x² = a",
     "formaga": [
       "procedur"
@@ -66177,7 +66188,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 1,
     "spel": true,
     "ledtrad": "<p>Flytta över 25 så att \\(x^2\\) står ensamt. Vilka tal har kvadraten 25?</p>",
-    "tillagd": "ma2 enkla andragrad 2026-12-08"
+    "tillagd": "ma2 enkla andragrad 2026-12-08",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1488",
@@ -66191,7 +66203,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Lös ekvationen \\(3x^2=12\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dividera båda leden med 3</p><div class=\"facit-matte\">\\[x^2=4\\]</div></li><li><p class=\"facit-rubrik\">\\(x^2=a\\) med \\(a\\gt0\\) har två lösningar: \\(x=\\pm\\sqrt a\\)</p><div class=\"facit-matte\">\\[x=\\pm2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-2\\) och \\(x=2\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Få \\(x^2\\) ensamt: dela båda leden med 3</p><div class=\"facit-matte\">\\[x^2=4\\]</div></li><li><p class=\"facit-rubrik\">Kvadratrotsmetoden: \\(x^2=a\\) ger \\(x=\\pm\\sqrt{a}\\)</p><div class=\"facit-matte\">\\[x=\\pm\\sqrt4=\\pm2\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med \\(x=-2\\)</p><div class=\"facit-matte\">\\[3\\cdot(-2)^2=3\\cdot4=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-2\\) eller \\(x=2\\).</p></div>",
     "familj": "Ekvationer av typen x² = a",
     "formaga": [
       "procedur"
@@ -66222,7 +66234,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 1,
     "spel": true,
     "ledtrad": "<p>Få \\(x^2\\) ensamt genom att dividera med talet framför. Glöm inte den negativa lösningen.</p>",
-    "tillagd": "ma2 enkla andragrad 2026-12-08"
+    "tillagd": "ma2 enkla andragrad 2026-12-08",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1489",
@@ -66236,7 +66249,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vilken av ekvationerna saknar reella lösningar?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En kvadrat \\(x^2\\) är aldrig negativ</p><p>Därför kan \\(x^2\\) aldrig bli \\(-9\\).</p></li><li><p class=\"facit-rubrik\">De andra ekvationerna</p><p>\\(x^2=9\\) och \\(x^2-9=0\\) har lösningarna \\(\\pm3\\), och \\((x-9)^2=0\\) har lösningen \\(x=9\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2=-9\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En kvadrat \\(x^2\\) är aldrig negativ</p><p>Därför kan \\(x^2\\) aldrig bli \\(-9\\).</p></li><li><p class=\"facit-rubrik\">De andra ekvationerna har lösningar</p><p>\\(x^2=9\\) och \\(x^2-9=0\\) har lösningarna \\(x=\\pm3\\).</p><p>\\((x-9)^2=0\\) har lösningen \\(x=9\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2=-9\\)</p></div>",
     "familj": "Ekvationer av typen x² = a",
     "formaga": [
       "begrepp"
@@ -66273,7 +66286,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 1,
     "spel": true,
     "ledtrad": "<p>Kan ett tal i kvadrat bli negativt?</p>",
-    "tillagd": "ma2 enkla andragrad 2026-12-08"
+    "tillagd": "ma2 enkla andragrad 2026-12-08",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1490",
@@ -66287,7 +66301,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Lös ekvationen \\(x^2+7=43\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera 7 från båda leden</p><div class=\"facit-matte\">\\[x^2=36\\]</div></li><li><p class=\"facit-rubrik\">\\(x^2=a\\) med \\(a\\gt0\\) har två lösningar: \\(x=\\pm\\sqrt a\\)</p><div class=\"facit-matte\">\\[x=\\pm6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-6\\) och \\(x=6\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Få \\(x^2\\) ensamt: subtrahera 7 från båda leden</p><div class=\"facit-matte\">\\[x^2=43-7=36\\]</div></li><li><p class=\"facit-rubrik\">Kvadratrotsmetoden: \\(x^2=a\\) ger \\(x=\\pm\\sqrt{a}\\)</p><div class=\"facit-matte\">\\[x=\\pm\\sqrt{36}=\\pm6\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med \\(x=6\\)</p><div class=\"facit-matte\">\\[6^2+7=36+7=43\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-6\\) eller \\(x=6\\).</p></div>",
     "familj": "Ekvationer av typen x² = a",
     "formaga": [
       "procedur"
@@ -66318,7 +66332,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 1,
     "spel": true,
     "ledtrad": "<p>Börja med att få \\(x^2\\) ensamt i vänsterledet.</p>",
-    "tillagd": "ma2 enkla andragrad 2026-12-08"
+    "tillagd": "ma2 enkla andragrad 2026-12-08",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1491",
@@ -66332,7 +66347,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Figuren visar grafen till \\(y=x^2\\) och linjen \\(y=9\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 290\" width=\"380\" height=\"290\" role=\"img\" aria-label=\"Grafen till y = x² och den streckade linjen y = 9, som skär parabeln där x = −3 och x = 3\" style=\"max-width:100%;height:auto\"><title>Grafen till y = x² och den streckade linjen y = 9, som skär parabeln där x = −3 och x = 3</title><rect width=\"380\" height=\"290\" fill=\"#fff\"/><line x1=\"66.6\" y1=\"250.0\" x2=\"66.6\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"101.0\" y1=\"250.0\" x2=\"101.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"135.3\" y1=\"250.0\" x2=\"135.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"169.7\" y1=\"250.0\" x2=\"169.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"204.0\" y1=\"250.0\" x2=\"204.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"238.3\" y1=\"250.0\" x2=\"238.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"272.7\" y1=\"250.0\" x2=\"272.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"307.0\" y1=\"250.0\" x2=\"307.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"341.4\" y1=\"250.0\" x2=\"341.4\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"221.0\" x2=\"362.0\" y2=\"221.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"192.0\" x2=\"362.0\" y2=\"192.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"163.0\" x2=\"362.0\" y2=\"163.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"134.0\" x2=\"362.0\" y2=\"134.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"105.0\" x2=\"362.0\" y2=\"105.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"76.0\" x2=\"362.0\" y2=\"76.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"47.0\" x2=\"362.0\" y2=\"47.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"18.0\" x2=\"362.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"221.0\" x2=\"363.0\" y2=\"221.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"372.0,221.0 363.0,225.1 363.0,216.9\" fill=\"#203746\"/><line x1=\"204.0\" y1=\"250.0\" x2=\"204.0\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"204.0,8.0 208.1,17.0 199.9,17.0\" fill=\"#203746\"/><line x1=\"66.6\" y1=\"217.0\" x2=\"66.6\" y2=\"225.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"66.6\" y=\"239.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−4</text><line x1=\"101.0\" y1=\"217.0\" x2=\"101.0\" y2=\"225.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"101.0\" y=\"239.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−3</text><line x1=\"135.3\" y1=\"217.0\" x2=\"135.3\" y2=\"225.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"135.3\" y=\"239.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><line x1=\"169.7\" y1=\"217.0\" x2=\"169.7\" y2=\"225.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"169.7\" y=\"239.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><line x1=\"204.0\" y1=\"217.0\" x2=\"204.0\" y2=\"225.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"238.3\" y1=\"217.0\" x2=\"238.3\" y2=\"225.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"238.3\" y=\"239.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"272.7\" y1=\"217.0\" x2=\"272.7\" y2=\"225.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"272.7\" y=\"239.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"307.0\" y1=\"217.0\" x2=\"307.0\" y2=\"225.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"307.0\" y=\"239.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><line x1=\"341.4\" y1=\"217.0\" x2=\"341.4\" y2=\"225.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"341.4\" y=\"239.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><line x1=\"200.0\" y1=\"221.0\" x2=\"208.0\" y2=\"221.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"200.0\" y1=\"192.0\" x2=\"208.0\" y2=\"192.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"196.0\" y=\"196.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"200.0\" y1=\"163.0\" x2=\"208.0\" y2=\"163.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"196.0\" y=\"167.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><line x1=\"200.0\" y1=\"134.0\" x2=\"208.0\" y2=\"134.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"196.0\" y=\"138.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><line x1=\"200.0\" y1=\"105.0\" x2=\"208.0\" y2=\"105.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"196.0\" y=\"109.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">8</text><line x1=\"200.0\" y1=\"76.0\" x2=\"208.0\" y2=\"76.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"196.0\" y=\"80.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">10</text><line x1=\"200.0\" y1=\"47.0\" x2=\"208.0\" y2=\"47.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"196.0\" y=\"51.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">12</text><line x1=\"200.0\" y1=\"18.0\" x2=\"208.0\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"196.0\" y=\"22.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">14</text><text x=\"370.0\" y=\"212.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"213.0\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><line x1=\"46.0\" y1=\"90.5\" x2=\"362.0\" y2=\"90.5\" stroke=\"#b13b19\" stroke-width=\"1.8\" stroke-dasharray=\"7 5\"/><text x=\"214.3\" y=\"80.4\" fill=\"#b13b19\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">y = 9</text><polyline points=\"76.3,20.5 77.6,24.6 78.9,28.7 80.2,32.7 81.6,36.7 82.9,40.7 84.2,44.6 85.5,48.4 86.8,52.2 88.1,56.0 89.4,59.7 90.8,63.4 92.1,67.1 93.4,70.7 94.7,74.2 96.0,77.7 97.4,81.2 98.7,84.6 100.0,88.0 101.3,91.4 102.6,94.7 103.9,97.9 105.2,101.1 106.6,104.3 107.9,107.5 109.2,110.5 110.5,113.6 111.8,116.6 113.2,119.6 114.5,122.5 115.8,125.4 117.1,128.2 118.4,131.0 119.7,133.7 121.1,136.4 122.4,139.1 123.7,141.7 125.0,144.3 126.3,146.8 127.6,149.3 128.9,151.8 130.3,154.2 131.6,156.5 132.9,158.9 134.2,161.1 135.5,163.4 136.9,165.6 138.2,167.7 139.5,169.8 140.8,171.9 142.1,173.9 143.4,175.9 144.8,177.9 146.1,179.7 147.4,181.6 148.7,183.4 150.0,185.2 151.3,186.9 152.6,188.6 154.0,190.2 155.3,191.8 156.6,193.4 157.9,194.9 159.2,196.4 160.6,197.8 161.9,199.2 163.2,200.5 164.5,201.8 165.8,203.1 167.1,204.3 168.4,205.5 169.8,206.6 171.1,207.7 172.4,208.7 173.7,209.7 175.0,210.7 176.4,211.6 177.7,212.5 179.0,213.3 180.3,214.1 181.6,214.8 182.9,215.5 184.2,216.2 185.6,216.8 186.9,217.4 188.2,217.9 189.5,218.4 190.8,218.9 192.2,219.3 193.5,219.6 194.8,220.0 196.1,220.2 197.4,220.5 198.7,220.7 200.0,220.8 201.4,220.9 202.7,221.0 204.0,221.0 205.3,221.0 206.6,220.9 208.0,220.8 209.3,220.7 210.6,220.5 211.9,220.2 213.2,220.0 214.5,219.6 215.8,219.3 217.2,218.9 218.5,218.4 219.8,217.9 221.1,217.4 222.4,216.8 223.8,216.2 225.1,215.5 226.4,214.8 227.7,214.1 229.0,213.3 230.3,212.5 231.7,211.6 233.0,210.7 234.3,209.7 235.6,208.7 236.9,207.7 238.2,206.6 239.6,205.5 240.9,204.3 242.2,203.1 243.5,201.8 244.8,200.5 246.1,199.2 247.4,197.8 248.8,196.4 250.1,194.9 251.4,193.4 252.7,191.8 254.0,190.2 255.3,188.6 256.7,186.9 258.0,185.2 259.3,183.4 260.6,181.6 261.9,179.7 263.2,177.9 264.6,175.9 265.9,173.9 267.2,171.9 268.5,169.8 269.8,167.7 271.1,165.6 272.5,163.4 273.8,161.1 275.1,158.9 276.4,156.5 277.7,154.2 279.0,151.8 280.4,149.3 281.7,146.8 283.0,144.3 284.3,141.7 285.6,139.1 287.0,136.4 288.3,133.7 289.6,131.0 290.9,128.2 292.2,125.4 293.5,122.5 294.9,119.6 296.2,116.6 297.5,113.6 298.8,110.5 300.1,107.5 301.4,104.3 302.7,101.1 304.1,97.9 305.4,94.7 306.7,91.4 308.0,88.0 309.3,84.6 310.7,81.2 312.0,77.7 313.3,74.2 314.6,70.7 315.9,67.1 317.2,63.4 318.6,59.7 319.9,56.0 321.2,52.2 322.5,48.4 323.8,44.6 325.1,40.7 326.4,36.7 327.8,32.7 329.1,28.7 330.4,24.6 331.7,20.5\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"281.3\" y=\"168.8\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">y = x²</text></svg></span><p>Lös ekvationen \\(x^2=9\\) med hjälp av figuren.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lösningarna är \\(x\\)-värdena där parabeln och linjen \\(y=9\\) skär varandra</p><p>Skärningspunkterna är \\((-3,\\ 9)\\) och \\((3,\\ 9)\\).</p></li><li><p class=\"facit-rubrik\">Kontroll: \\(x=\\pm\\sqrt{9}=\\pm3\\)</p><p>\\(3^2=(-3)^2=9\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-3\\) och \\(x=3\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lösningarna är \\(x\\)-värdena där parabeln och linjen \\(y=9\\) skär varandra</p><p>Skärningspunkterna är \\((-3,\\ 9)\\) och \\((3,\\ 9)\\).</p></li><li><p class=\"facit-rubrik\">Kontroll med kvadratrotsmetoden: \\(x=\\pm\\sqrt{9}=\\pm3\\)</p><div class=\"facit-matte\">\\[3^2=(-3)^2=9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-3\\) eller \\(x=3\\).</p></div>",
     "familj": "Ekvationer av typen x² = a",
     "formaga": [
       "begrepp",
@@ -66364,7 +66379,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 1,
     "spel": true,
     "ledtrad": "<p>Var skär den streckade linjen parabeln? Läs av \\(x\\)-koordinaterna.</p>",
-    "tillagd": "ma2 enkla andragrad 2026-12-08"
+    "tillagd": "ma2 enkla andragrad 2026-12-08",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1492",
@@ -66378,7 +66394,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Lös ekvationen \\((x-1)^2=36\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Om \\(u^2=b\\) är \\(u=\\sqrt b\\) eller \\(u=-\\sqrt b\\)</p><div class=\"facit-matte\">\\[x-1=6\\quad\\text{eller}\\quad x-1=-6\\]</div></li><li><p class=\"facit-rubrik\">Lös båda ekvationerna</p><div class=\"facit-matte\">\\[x=7\\quad\\text{eller}\\quad x=-5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-5\\) och \\(x=7\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadratrotsmetoden med \\(x-1\\) som det kvadrerade uttrycket</p><div class=\"facit-matte\">\\[x-1=\\pm\\sqrt{36}=\\pm6\\]</div></li><li><p class=\"facit-rubrik\">Plusfallet och minusfallet</p><div class=\"facit-matte\">\\[x=1+6=7\\]</div><div class=\"facit-matte\">\\[x=1-6=-5\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med \\(x=-5\\)</p><div class=\"facit-matte\">\\[(-5-1)^2=(-6)^2=36\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-5\\) eller \\(x=7\\).</p></div>",
     "familj": "Ekvationer av typen (x + a)² = b",
     "formaga": [
       "procedur"
@@ -66409,7 +66425,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 1,
     "spel": true,
     "ledtrad": "<p>Vilka tal har kvadraten 36? Parentesen \\(x-1\\) kan vara vilket som helst av dem.</p>",
-    "tillagd": "ma2 enkla andragrad 2026-12-08"
+    "tillagd": "ma2 enkla andragrad 2026-12-08",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1493",
@@ -66423,7 +66440,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Lös ekvationen \\((x+2)^2=1\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Om \\(u^2=b\\) är \\(u=\\sqrt b\\) eller \\(u=-\\sqrt b\\)</p><div class=\"facit-matte\">\\[x+2=1\\quad\\text{eller}\\quad x+2=-1\\]</div></li><li><p class=\"facit-rubrik\">Lös båda ekvationerna</p><div class=\"facit-matte\">\\[x=-1\\quad\\text{eller}\\quad x=-3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-3\\) och \\(x=-1\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadratrotsmetoden med \\(x+2\\) som det kvadrerade uttrycket</p><div class=\"facit-matte\">\\[x+2=\\pm\\sqrt1=\\pm1\\]</div></li><li><p class=\"facit-rubrik\">Plusfallet och minusfallet</p><div class=\"facit-matte\">\\[x=-2+1=-1\\]</div><div class=\"facit-matte\">\\[x=-2-1=-3\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med \\(x=-3\\)</p><div class=\"facit-matte\">\\[(-3+2)^2=(-1)^2=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-3\\) eller \\(x=-1\\).</p></div>",
     "familj": "Ekvationer av typen (x + a)² = b",
     "formaga": [
       "procedur"
@@ -66454,7 +66471,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 1,
     "spel": true,
     "ledtrad": "<p>Parentesen \\(x+2\\) ska ha kvadraten 1. Vilka två värden kan den ha?</p>",
-    "tillagd": "ma2 enkla andragrad 2026-12-08"
+    "tillagd": "ma2 enkla andragrad 2026-12-08",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1494",
@@ -66468,7 +66486,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Lös ekvationen \\((x-4)^2=0\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bara talet 0 har kvadraten 0</p><div class=\"facit-matte\">\\[x-4=0\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(x\\)</p><div class=\"facit-matte\">\\[x=4\\]</div></li><li><p class=\"facit-rubrik\">En enda lösning</p><p>Ekvationen har en dubbelrot. Grafen till \\(y=(x-4)^2\\) nuddar \\(x\\)-axeln där \\(x=4\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=4\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bara talet 0 har kvadraten 0</p><div class=\"facit-matte\">\\[x-4=0\\]</div><div class=\"facit-matte\">\\[x=4\\]</div></li><li><p class=\"facit-rubrik\">En enda lösning: grafen till \\(y=(x-4)^2\\) nuddar \\(x\\)-axeln</p><p>Ekvationen har en dubbelrot. Grafen nuddar \\(x\\)-axeln där \\(x=4\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=4\\)</p></div>",
     "familj": "Ekvationer av typen (x + a)² = b",
     "formaga": [
       "procedur",
@@ -66485,7 +66503,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 1,
     "spel": true,
     "ledtrad": "<p>Vilket tal har kvadraten 0? Då måste parentesen vara det talet.</p>",
-    "tillagd": "ma2 enkla andragrad 2026-12-08"
+    "tillagd": "ma2 enkla andragrad 2026-12-08",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1495",
@@ -66499,7 +66518,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En kvadrat har arean 49 cm². Hur lång är sidan?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 175\" width=\"400\" height=\"175\" role=\"img\" aria-label=\"En kvadrat med sidan x och arean 49 cm²\" style=\"max-width:100%;height:auto\"><title>En kvadrat med sidan x och arean 49 cm²</title><rect width=\"400\" height=\"175\" fill=\"#fff\"/><rect x=\"140.0\" y=\"20.0\" width=\"120.0\" height=\"120.0\" rx=\"0\" fill=\"#e8f1f8\" stroke=\"#203746\" stroke-width=\"2\"/><text x=\"200.0\" y=\"87.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\">49 cm²</text><text x=\"200.0\" y=\"162.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" font-style=\"italic\">x</text><text x=\"272.0\" y=\"85.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"start\" font-style=\"italic\">x</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Arean av en kvadrat: \\(x\\cdot x=x^2\\)</p><div class=\"facit-matte\">\\[x^2=49\\]</div></li><li><p class=\"facit-rubrik\">\\(x^2=a\\) med \\(a\\gt0\\) har två lösningar: \\(x=\\pm\\sqrt a\\)</p><div class=\"facit-matte\">\\[x=\\pm7\\]</div></li><li><p class=\"facit-rubrik\">En sida kan inte vara negativ</p><p>Bara \\(x=7\\) är rimligt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sidan är 7 cm.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadratens area: \\(A=x\\cdot x=x^2\\)</p><div class=\"facit-matte\">\\[x^2=49\\]</div></li><li><p class=\"facit-rubrik\">Kvadratrotsmetoden: \\(x^2=a\\) ger \\(x=\\pm\\sqrt{a}\\)</p><div class=\"facit-matte\">\\[x=\\pm\\sqrt{49}=\\pm7\\]</div></li><li><p class=\"facit-rubrik\">En sida kan inte vara negativ</p><p>Bara \\(x=7\\) är en längd. Kontroll: \\(7\\cdot7=49\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sidan är 7 cm.</p></div>",
     "familj": "Ekvationer av typen x² = a",
     "formaga": [
       "procedur",
@@ -66517,7 +66536,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 1,
     "spel": true,
     "ledtrad": "<p>Ställ upp en ekvation för arean. Vilken av lösningarna kan vara en längd?</p>",
-    "tillagd": "ma2 enkla andragrad 2026-12-08"
+    "tillagd": "ma2 enkla andragrad 2026-12-08",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1496",
@@ -66531,7 +66551,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Lös ekvationen \\(x^2=0{,}25\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(x^2=a\\) med \\(a\\gt0\\) har två lösningar: \\(x=\\pm\\sqrt a\\)</p><div class=\"facit-matte\">\\[x=\\pm\\sqrt{0{,}25}\\]</div></li><li><p class=\"facit-rubrik\">\\(0{,}5\\cdot0{,}5=0{,}25\\)</p><div class=\"facit-matte\">\\[x=\\pm0{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-0{,}5\\) och \\(x=0{,}5\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadratrotsmetoden: \\(x^2=a\\) ger \\(x=\\pm\\sqrt{a}\\)</p><div class=\"facit-matte\">\\[x=\\pm\\sqrt{0{,}25}\\]</div></li><li><p class=\"facit-rubrik\">Skriv 0,25 som bråket \\(\\frac14\\)</p><div class=\"facit-matte\">\\[\\sqrt{\\frac14}=\\frac{\\sqrt1}{\\sqrt4}=\\frac12=0{,}5\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: \\(0{,}5\\cdot0{,}5=0{,}25\\)</p><p>Också \\((-0{,}5)\\cdot(-0{,}5)=0{,}25\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-0{,}5\\) eller \\(x=0{,}5\\).</p></div>",
     "familj": "Ekvationer av typen x² = a",
     "formaga": [
       "procedur"
@@ -66562,7 +66582,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 1,
     "spel": true,
     "ledtrad": "<p>Skriv 0,25 som ett bråk, \\(\\frac14\\). Vilket tal i kvadrat blir \\(\\frac14\\)?</p>",
-    "tillagd": "ma2 enkla andragrad 2026-12-08"
+    "tillagd": "ma2 enkla andragrad 2026-12-08",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1497",
@@ -66576,7 +66597,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Kim löser ekvationen \\((x-3)^2=16\\) så här:</p><div class=\"facit-matte\">\\[x-3=4,\\qquad x=7\\]</div><p>Vad har Kim missat?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Om \\(u^2=b\\) är \\(u=\\sqrt b\\) eller \\(u=-\\sqrt b\\)</p><p>Både \\(4^2\\) och \\((-4)^2\\) är 16, så \\(x-3=4\\) eller \\(x-3=-4\\).</p></li><li><p class=\"facit-rubrik\">Den andra lösningen</p><div class=\"facit-matte\">\\[x-3=-4\\quad\\Rightarrow\\quad x=-1\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><p>\\((-1-3)^2=(-4)^2=16\\). Ekvationen har lösningarna \\(x=-1\\) och \\(x=7\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den negativa roten: \\(x-3=-4\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Om \\(u^2=b\\) är \\(u=\\sqrt b\\) eller \\(u=-\\sqrt b\\)</p><p>Både \\(4^2\\) och \\((-4)^2\\) är 16, så \\(x-3=4\\) eller \\(x-3=-4\\).</p></li><li><p class=\"facit-rubrik\">Kim har missat minusfallet \\(x-3=-4\\)</p><div class=\"facit-matte\">\\[x-3=-4\\]</div><div class=\"facit-matte\">\\[x=-1\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med \\(x=-1\\)</p><div class=\"facit-matte\">\\[(-1-3)^2=(-4)^2=16\\]</div><p>Ekvationen har lösningarna \\(x=-1\\) och \\(x=7\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den negativa roten: \\(x-3=-4\\).</p></div>",
     "familj": "Ekvationer av typen (x + a)² = b",
     "formaga": [
       "resonemang",
@@ -66614,7 +66635,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 1,
     "spel": true,
     "ledtrad": "<p>Vilka tal har kvadraten 16? Kim har bara använt ett av dem.</p>",
-    "tillagd": "ma2 enkla andragrad 2026-12-08"
+    "tillagd": "ma2 enkla andragrad 2026-12-08",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1498",
@@ -66628,7 +66650,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Lös ekvationen \\(2x^2-242=0\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flytta över och dividera med 2</p><div class=\"facit-matte\">\\[\\begin{aligned}&2x^2=242\\\\&x^2=121\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">\\(x^2=a\\) med \\(a\\gt0\\) har två lösningar: \\(x=\\pm\\sqrt a\\)</p><div class=\"facit-matte\">\\[x=\\pm11\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-11\\) och \\(x=11\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Få \\(x^2\\) ensamt: addera 242 och dela med 2</p><div class=\"facit-matte\">\\[2x^2=242\\]</div><div class=\"facit-matte\">\\[x^2=121\\]</div></li><li><p class=\"facit-rubrik\">Kvadratrotsmetoden: \\(x^2=a\\) ger \\(x=\\pm\\sqrt{a}\\)</p><div class=\"facit-matte\">\\[x=\\pm\\sqrt{121}=\\pm11\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med \\(x=11\\)</p><div class=\"facit-matte\">\\[2\\cdot121-242=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-11\\) eller \\(x=11\\).</p></div>",
     "familj": "Ekvationer av typen x² = a",
     "formaga": [
       "procedur"
@@ -66659,7 +66681,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Få \\(x^2\\) ensamt i två steg: flytta konstanten och dividera med koefficienten.</p>",
-    "tillagd": "ma2 enkla andragrad 2026-12-08"
+    "tillagd": "ma2 enkla andragrad 2026-12-08",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1499",
@@ -66673,7 +66696,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Lös ekvationen \\(\\dfrac{x^2}{2}=50\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera båda leden med 2</p><div class=\"facit-matte\">\\[x^2=100\\]</div></li><li><p class=\"facit-rubrik\">\\(x^2=a\\) med \\(a\\gt0\\) har två lösningar: \\(x=\\pm\\sqrt a\\)</p><div class=\"facit-matte\">\\[x=\\pm10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-10\\) och \\(x=10\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Få \\(x^2\\) ensamt: multiplicera båda leden med 2</p><div class=\"facit-matte\">\\[x^2=100\\]</div></li><li><p class=\"facit-rubrik\">Kvadratrotsmetoden: \\(x^2=a\\) ger \\(x=\\pm\\sqrt{a}\\)</p><div class=\"facit-matte\">\\[x=\\pm\\sqrt{100}=\\pm10\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med \\(x=-10\\)</p><div class=\"facit-matte\">\\[\\frac{(-10)^2}{2}=\\frac{100}{2}=50\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-10\\) eller \\(x=10\\).</p></div>",
     "familj": "Ekvationer av typen x² = a",
     "formaga": [
       "procedur"
@@ -66704,7 +66727,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Multiplicera bort nämnaren först så att \\(x^2\\) står ensamt.</p>",
-    "tillagd": "ma2 enkla andragrad 2026-12-08"
+    "tillagd": "ma2 enkla andragrad 2026-12-08",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1500",

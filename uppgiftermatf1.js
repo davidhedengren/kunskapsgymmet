@@ -11827,7 +11827,7 @@ window.BANKMATF1 = [
     "typ": "klassificera aritmetisk och geometrisk talföljd",
     "poang": "3/0/0",
     "t": "<p>Studera följderna.</p><p>A) \\(2,4,6,8,\\ldots\\)<br>B) \\(1,4,9,16,\\ldots\\)<br>C) \\(1,2,4,8,\\ldots\\)<br>D) \\(3,-9,27,-81,\\ldots\\)</p><ol type=\"a\"><li>Vilka är aritmetiska?</li><li>Vilka är geometriska?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>I en geometrisk talföljd multipliceras varje term med samma kvot \\(q\\).</p></li><li><p>Använd därför \\(a_n=a_1q^{n-1}\\) och lös baklänges om den sökta storheten är \\(a_1\\),</p></li><li><p>\\(q\\) eller \\(n\\).</p></li><li><p><strong>Metod:</strong> Undersök om differensen eller kvoten mellan följande termer är konstant.</p></li></ol><ol type=\"a\"><li><strong>A</strong>, med differensen 2.</li><li><strong>C och D</strong>, med kvoterna 2 respektive −3.</li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A är aritmetisk. C och D är geometriska.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I en aritmetisk talföljd är differensen mellan termerna konstant</p><div class=\"facit-matte\">\\[\\text{A:}\\quad4-2=6-4=8-6=2\\]</div><div class=\"facit-matte\">\\[\\text{B:}\\quad4-1=3,\\quad9-4=5\\]</div><p>A har differensen 2. Differensen ändras i B, C och D.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A är aritmetisk.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I en geometrisk talföljd är kvoten mellan termerna konstant</p><div class=\"facit-matte\">\\[\\text{C:}\\quad\\frac21=\\frac42=\\frac84=2\\]</div><div class=\"facit-matte\">\\[\\text{D:}\\quad\\frac{-9}{3}=\\frac{27}{-9}=\\frac{-81}{27}=-3\\]</div><div class=\"facit-matte\">\\[\\text{B:}\\quad\\frac41=4,\\quad\\frac94=2{,}25\\]</div><p>C har kvoten 2 och D har kvoten \\(-3\\). Kvoten ändras i A och B.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> C och D är geometriska.</p></div></div></div>",
     "id": "2.09",
     "miniräknare": true,
     "geogebra": false,
@@ -11839,7 +11839,7 @@ window.BANKMATF1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Kontrollera kvoten mellan två efterföljande termer. Om den är konstant är följden geometrisk.</p>",
+    "ledtrad": "<p>Hur kommer man från en term till nästa i varje följd? Läggs samma tal till, eller multipliceras termen med samma tal?</p>",
     "traningsniva": 1,
     "omrTidigare": [
       "talfoljder_sigma"
@@ -11996,7 +11996,7 @@ window.BANKMATF1 = [
     "typ": "identifiera aritmetisk eller geometrisk",
     "poang": "2/0/0",
     "t": "<p>Avgör om talföljden \\(5,15,45,135,\\ldots\\) är aritmetisk eller geometrisk. Ange i så fall differens eller kvot.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>I en geometrisk talföljd multipliceras varje term med samma kvot \\(q\\).</p></li><li><p>Använd därför \\(a_n=a_1q^{n-1}\\) och lös baklänges om den sökta storheten är \\(a_1\\),</p></li><li><p>\\(q\\) eller \\(n\\).</p></li><li><p>Kvoten mellan två på varandra följande termer är konstant:</p></li><li><p>\\[15/5=45/15=135/45=3.\\]</p></li><li><p>Följden är <strong>geometrisk med kvoten 3</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Geometrisk, med kvoten 3.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I en geometrisk talföljd är kvoten mellan termerna konstant</p><div class=\"facit-matte\">\\[\\frac{15}{5}=\\frac{45}{15}=\\frac{135}{45}=3\\]</div><p>Differenserna är 10, 30 och 90. Talföljden är därför inte aritmetisk.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Geometrisk, med kvoten 3.</p></div>",
     "id": "2.96",
     "miniräknare": true,
     "geogebra": false,
@@ -12008,7 +12008,7 @@ window.BANKMATF1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Kontrollera kvoten mellan två efterföljande termer. Om den är konstant är följden geometrisk.</p>",
+    "ledtrad": "<p>Jämför två termer som följer på varandra. Är det skillnaden eller kvoten mellan dem som är konstant?</p>",
     "traningsniva": 1,
     "omrTidigare": [
       "talfoljder_sigma"
@@ -13008,7 +13008,7 @@ window.BANKMATF1 = [
     "typ": "bestämma term i aritmetisk talföljd",
     "poang": "2/0/0",
     "t": "<p>En aritmetisk talföljd har första termen 4 och differensen 3. Bestäm \\(a_{15}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>För en aritmetisk talföljd gäller</p><div class=\"facit-matte\">\\[a_n=a_1+(n-1)d\\].</div></div></li><li><div class=\"facit-berakning\"><p>Här är</p><div class=\"facit-matte\">\\[a_1=4\\],</div></div></li><li><p>\\(d=3\\) och \\(n=15\\):</p></li><li><p>\\[a_{15}=4+14\\cdot3=46.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 46.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Aritmetisk talföljd: \\(a_n=a_1+(n-1)d\\)</p><div class=\"facit-matte\">\\[a_{15}=4+(15-1)\\cdot3=4+42=46\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 46.</p></div>",
     "id": "2.439",
     "miniräknare": false,
     "geogebra": false,
@@ -13021,7 +13021,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Använd \\(a_n=a_1+(n-1)d\\). Hur många steg är det från \\(a_1\\) till \\(a_{15}\\)?</p>",
+    "ledtrad": "<p>Hur många steg är det från den första termen till den femtonde?</p>",
     "traningsniva": 1,
     "omrTidigare": [
       "aritmetiska_geometriska"
@@ -13033,9 +13033,9 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "identifiera geometriska följder inklusive negativ kvot",
     "poang": "2/0/0",
-    "t": "<p>Vilka av följande talföljder är geometriska?</p><p>1) \\(1,4,16,64,\\ldots\\)</p><p>2) \\(-1,1,-1,1,\\ldots\\)</p><p>3) \\(\\frac12,\\frac13,\\frac29,\\frac4{27},\\ldots\\)</p><p>4) \\(1,\\frac12,\\frac14,\\frac1{16},\\ldots\\)</p><p>Svara med numren i stigande ordning, separerade med kommatecken.</p>",
-    "kgInstruktion": "En minskning skrivs som ett negativt tal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Idé:</strong> En geometrisk talföljd har samma kvot mellan varje par av efterföljande termer.</p></li><li><p>1) har kvoten 4, 2) har kvoten \\(-1\\) och 3) har kvoten \\(\\frac23\\).</p></li><li><p>I följd 4 ändras kvoten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,2,3.</p></div>",
+    "t": "<p>Vilka av följande talföljder är geometriska?</p><p>1) \\(1,4,16,64,\\ldots\\)</p><p>2) \\(-1,1,-1,1,\\ldots\\)</p><p>3) \\(\\frac12,\\frac13,\\frac29,\\frac4{27},\\ldots\\)</p><p>4) \\(1,\\frac12,\\frac14,\\frac1{16},\\ldots\\)</p>",
+    "kgInstruktion": "Svara med numren i stigande ordning med komma emellan.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I en geometrisk talföljd är kvoten mellan termerna konstant</p><table><tbody><tr><th>Talföljd</th><th>Kvoter</th></tr><tr><td>1</td><td>4, 4, 4</td></tr><tr><td>2</td><td>−1, −1, −1</td></tr><tr><td>3</td><td>\\(\\frac23\\), \\(\\frac23\\), \\(\\frac23\\)</td></tr><tr><td>4</td><td>\\(\\frac12\\), \\(\\frac12\\), \\(\\frac14\\)</td></tr></tbody></table><p>Kvoten ändras bara i talföljd 4.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1, 2, 3.</p></div>",
     "id": "2.03",
     "miniräknare": true,
     "geogebra": false,
@@ -13061,7 +13061,7 @@ window.BANKMATF1 = [
     "typ": "bestämma term i geometrisk talföljd",
     "poang": "2/0/0",
     "t": "<p>En geometrisk talföljd har första termen 3 och kvoten 3. Bestäm \\(a_{8}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>För en geometrisk talföljd gäller</p><div class=\"facit-matte\">\\[a_n=a_1q^{n-1}\\].</div></div></li><li><p>\\[a_8=3\\cdot3^7=3^8=6561.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6561.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Geometrisk talföljd: \\(a_n=a_1\\cdot k^{n-1}\\)</p><div class=\"facit-matte\">\\[a_8=3\\cdot3^{8-1}=3\\cdot2\\,187=6\\,561\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 561.</p></div>",
     "id": "2.440",
     "miniräknare": false,
     "geogebra": false,
@@ -13074,7 +13074,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Använd \\(a_n=a_1q^{n-1}\\). Här är \\(a_1=3\\) och \\(q=3\\).</p>",
+    "ledtrad": "<p>Hur många gånger multipliceras den första termen med kvoten för att ge den åttonde?</p>",
     "traningsniva": 1,
     "omrTidigare": [
       "aritmetiska_geometriska"
@@ -13087,7 +13087,7 @@ window.BANKMATF1 = [
     "typ": "explicit formel och geometrisk summa",
     "poang": "2/0/0",
     "t": "<p>Talföljden \\(1,3,9,\\ldots,19683\\) innehåller 10 termer.</p><ol type=\"a\"><li>Ange en formel för den \\(n\\):te termen.</li><li>Beräkna summan av de 10 termerna.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nyckelidé:</strong> Följden är geometrisk eftersom varje term fås genom multiplikation med 3.</p></li><li><p>Det ger både en direkt formel för en term och en formel för summan.</p></li></ol><ol type=\"a\"><li>Första termen är 1 och kvoten är 3, alltså \\[a_n=a_1q^{n-1}=3^{n-1}.\\]</li><li>För de tio första termerna används den geometriska summan \\[S_{10}=\\frac{a_1(q^{10}-1)}{q-1}=\\frac{3^{10}-1}{2}=29\\,524.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(a_n=3^{n-1}\\) och \\(S_{10}=29\\,524\\).</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Geometrisk talföljd: \\(a_n=a_1\\cdot k^{n-1}\\)</p><p>Varje term är 3 gånger så stor som den föregående, så \\(a_1=1\\) och \\(k=3\\).</p><div class=\"facit-matte\">\\[a_n=1\\cdot3^{n-1}=3^{n-1}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_n=3^{n-1}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Geometrisk summa: \\(S_n=\\frac{a_1(k^n-1)}{k-1}\\)</p><p>Här är \\(a_1=1\\), \\(k=3\\) och \\(n=10\\).</p><div class=\"facit-matte\">\\[S_{10}=\\frac{1\\cdot(3^{10}-1)}{3-1}=\\frac{59\\,048}{2}=29\\,524\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 29 524.</p></div></div></div>",
     "id": "2.05",
     "miniräknare": true,
     "geogebra": false,
@@ -13123,19 +13123,19 @@ window.BANKMATF1 = [
       {
         "etikett": "a",
         "t": "<p>Talföljden \\(1,3,9,\\ldots,19683\\) innehåller 10 termer.</p><div class=\"spel-en-del\">Ange en formel för den \\(n\\):te termen.</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nyckelidé:</strong> Följden är geometrisk med första termen \\(a_1=1\\) och kvoten \\(q=3\\).</p></li><li><p>\\[a_n=a_1q^{n-1}=3^{n-1}.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_n=3^{n-1}\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Geometrisk talföljd: \\(a_n=a_1\\cdot k^{n-1}\\)</p><p>Varje term är 3 gånger så stor som den föregående, så \\(a_1=1\\) och \\(k=3\\).</p><div class=\"facit-matte\">\\[a_n=1\\cdot3^{n-1}=3^{n-1}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_n=3^{n-1}\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0"
       },
       {
         "etikett": "b",
         "t": "<p>Talföljden \\(1,3,9,\\ldots,19683\\) innehåller 10 termer.</p><div class=\"spel-en-del\">Beräkna summan av de 10 termerna.</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nyckelidé:</strong> Använd summan av de första \\(n\\) termerna i en geometrisk talföljd.</p></li><li><p>\\[S_{10}=\\frac{1(3^{10}-1)}{3-1}=29\\,524.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 29 524.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Geometrisk summa: \\(S_n=\\frac{a_1(k^n-1)}{k-1}\\)</p><p>Här är \\(a_1=1\\), \\(k=3\\) och \\(n=10\\).</p><div class=\"facit-matte\">\\[S_{10}=\\frac{1\\cdot(3^{10}-1)}{3-1}=\\frac{59\\,048}{2}=29\\,524\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 29 524.</p></div>",
         "niva": "E",
         "poang": "1/0/0"
       }
     ],
-    "ledtrad": "<p>Bestäm först kvoten. Samma kvot används både i formeln för \\(a_n\\) och i summan.</p>",
+    "ledtrad": "<p>Hur kommer man från en term till nästa? Samma kvot används både i formeln för \\(a_n\\) och i summan.</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "aritmetiska_geometriska"
@@ -13149,7 +13149,7 @@ window.BANKMATF1 = [
     "poang": "2/0/0",
     "t": "<p>Varje födelsedag från 1-årsdagen till och med 20-årsdagen sätts 1000 kr in på ett konto. Årsräntan är 5,2 %. Hur mycket finns på kontot direkt efter insättningen på 20-årsdagen? Antag att räntan läggs till en gång per år.</p>",
     "kgInstruktion": "Avrunda till närmaste krona.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Den första insättningen har vuxit i 19 år och den sista i 0 år.</p></li><li><p>Därför blir saldot</p></li><li><p>\\[1000(1+1{,}052+\\cdots+1{,}052^{19})=1000\\frac{1{,}052^{20}-1}{0{,}052}\\approx33773{,}57.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 33 774 kr.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje insättning har vuxit olika länge</p><p>Den sista insättningen har inte vuxit alls. Den första har vuxit i 19 år.</p><div class=\"facit-matte\">\\[1\\,000+1\\,000\\cdot1{,}052+\\ldots+1\\,000\\cdot1{,}052^{19}\\]</div></li><li><p class=\"facit-rubrik\">Geometrisk summa: \\(S_n=\\frac{a_1(k^n-1)}{k-1}\\)</p><p>Här är \\(a_1=1\\,000\\), \\(k=1{,}052\\) och \\(n=20\\).</p><div class=\"facit-matte\">\\[S_{20}=\\frac{1\\,000(1{,}052^{20}-1)}{1{,}052-1}\\approx33\\,774\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 33 774 kr.</p></div>",
     "id": "2.06",
     "miniräknare": true,
     "geogebra": false,
@@ -13163,7 +13163,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Skriv värdet som 20 insättningar som hunnit växa olika många år: från 19 år ned till 0 år.</p>",
+    "ledtrad": "<p>Hur många år har den första insättningen vuxit? Och den sista?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "aritmetiska_geometriska"
@@ -13178,8 +13178,8 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "tillämpa aritmetisk summa i en modell",
     "poang": "2/0/0",
-    "t": "<p>En läktare har 14 rader. Första raden har 12 platser och varje följande rad har 4 fler platser än föregående.</p><p>Hur många platser finns totalt?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Antalet platser bildar en aritmetisk talföljd med</p><div class=\"facit-matte\">\\[a_1=12\\],</div></div></li><li><p>\\(d=4\\) och 14 termer.</p></li><li><p>Sista raden har</p></li><li><p>\\[a_{14}=12+13\\cdot4=64.\\]</p></li><li><p>Därför är det totala antalet platser</p></li><li><p>\\[S_{14}=\\frac{14(12+64)}2=532.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 532 platser.</p></div>",
+    "t": "<p>Emil simtränar. Det första passet simmar han 12 längder, och varje nytt pass simmar han 4 längder mer än passet före.</p><p>Hur många längder simmar han totalt under 14 pass?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm det sista passet med \\(a_n=a_1+(n-1)d\\)</p><div class=\"facit-matte\">\\[a_{14}=12+13\\cdot4=64\\]</div></li><li><p class=\"facit-rubrik\">Aritmetisk summa: \\(S_n=\\frac{n(a_1+a_n)}{2}\\)</p><div class=\"facit-matte\">\\[S_{14}=\\frac{14(12+64)}{2}=532\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 532 längder.</p></div>",
     "id": "2.441",
     "miniräknare": true,
     "geogebra": false,
@@ -13192,7 +13192,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Bestäm först antalet platser på sista raden. Använd sedan summan av en aritmetisk talföljd.</p>",
+    "ledtrad": "<p>Hur många längder simmar han det sista passet? Vilken sorts summa är det totala antalet?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "aritmetiska_geometriska"
@@ -13208,7 +13208,7 @@ window.BANKMATF1 = [
     "typ": "sista termer och aritmetisk summa",
     "poang": "2/0/0",
     "t": "<p>En aritmetisk talföljd har 10 termer. De två första är 4 och 11.</p><ol type=\"a\"><li>Bestäm de två sista termerna.</li><li>Bestäm summan av alla termer.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>I en aritmetisk talföljd är differensen \\(d\\) konstant.</p></li><li><p>Bestäm först första och sista termen och använd sedan \\(S_n=n(a_1+a_n)/2\\), vilket parar ihop lika stora ändsummor.</p></li><li><div class=\"facit-berakning\"><p>Differensen är</p><div class=\"facit-matte\">\\[d=7\\].</div></div></li><li><p>Då är \\(a_9=4+8\\cdot7=60\\) och \\(a_{10}=67\\).</p></li><li><p>Summan blir</p></li><li><p>\\[S_{10}=\\frac{10(4+67)}2=\\mathbf{355}.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) 60 och 67. b) 355.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Aritmetisk talföljd: \\(a_n=a_1+(n-1)d\\)</p><p>Differensen är \\(d=11-4=7\\).</p><div class=\"facit-matte\">\\[a_9=4+8\\cdot7=60\\]</div><div class=\"facit-matte\">\\[a_{10}=60+7=67\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60 och 67.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Aritmetisk summa: \\(S_n=\\frac{n(a_1+a_n)}{2}\\)</p><p>Den sista termen är \\(a_{10}=4+9\\cdot7=67\\).</p><div class=\"facit-matte\">\\[S_{10}=\\frac{10(4+67)}{2}=355\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 355.</p></div></div></div>",
     "id": "2.07",
     "miniräknare": true,
     "geogebra": false,
@@ -13253,7 +13253,7 @@ window.BANKMATF1 = [
       {
         "etikett": "a",
         "t": "<p>En aritmetisk talföljd har 10 termer. De två första är 4 och 11.</p><div class=\"spel-en-del\">Bestäm de två sista termerna.</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p><strong>Nyckelidé:</strong> Differensen är</p><div class=\"facit-matte\">\\[d=11-4=7\\].</div></div></li><li><div class=\"facit-berakning\"><p>Den n:te termen är</p><div class=\"facit-matte\">\\[a_n=4+(n-1)7\\].</div></div></li><li><p>\\[a_9=60,\\qquad a_{10}=67.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60 och 67.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Aritmetisk talföljd: \\(a_n=a_1+(n-1)d\\)</p><p>Differensen är \\(d=11-4=7\\).</p><div class=\"facit-matte\">\\[a_9=4+8\\cdot7=60\\]</div><div class=\"facit-matte\">\\[a_{10}=60+7=67\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60 och 67.</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "svarsstruktur": "ordnad",
@@ -13262,12 +13262,12 @@ window.BANKMATF1 = [
       {
         "etikett": "b",
         "t": "<p>En aritmetisk talföljd har 10 termer. De två första är 4 och 11.</p><div class=\"spel-en-del\">Bestäm summan av alla termer.</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nyckelidé:</strong> För en aritmetisk summa kan första och sista termen paras ihop.</p></li><li><p>Den sista termen är \\(a_{10}=67\\), så</p></li><li><p>\\[S_{10}=\\frac{10(4+67)}2=355.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 355.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Aritmetisk summa: \\(S_n=\\frac{n(a_1+a_n)}{2}\\)</p><p>Den sista termen är \\(a_{10}=4+9\\cdot7=67\\).</p><div class=\"facit-matte\">\\[S_{10}=\\frac{10(4+67)}{2}=355\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 355.</p></div>",
         "niva": "E",
         "poang": "1/0/0"
       }
     ],
-    "ledtrad": "<p>Differensen är 7. Bestäm \\(a_9\\) och \\(a_{10}\\) innan du använder summaformeln.</p>",
+    "ledtrad": "<p>Vad är skillnaden mellan de två första termerna? Vilka termer behöver du för att beräkna summan?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "aritmetiska_geometriska"
@@ -13279,9 +13279,9 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "tillämpa geometrisk talföljd i procentuell modell",
     "poang": "2/0/0",
-    "t": "<p>En storhet är 1500 första året och ökar med 7 % per år.</p><p>Bestäm värdet år 11 enligt den geometriska modellen.</p>",
+    "t": "<p>År 1 finns det 1 500 elbilar i en kommun. Antalet ökar med 7 % per år.</p><p>Hur många elbilar finns det år 11?</p>",
     "kgInstruktion": "Avrunda till heltal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Förändringsfaktorn är</p><div class=\"facit-matte\">\\[q=1{,}07\\].</div></div></li><li><p>Från år 1 till år 11 sker tio förändringar:</p></li><li><p>\\[a_{11}=1500\\cdot1{,}07^{10}\\approx2950{,}73.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 2951.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Geometrisk talföljd: \\(a_n=a_1\\cdot k^{n-1}\\)</p><p>En ökning med 7 % ger \\(k=1{,}07\\).</p><div class=\"facit-matte\">\\[a_{11}=1\\,500\\cdot1{,}07^{11-1}\\approx2\\,951\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 2 951 elbilar.</p></div>",
     "id": "2.442",
     "miniräknare": true,
     "geogebra": false,
@@ -13294,7 +13294,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>En ökning med 7 % ger förändringsfaktorn 1,07. År 11 ligger tio förändringssteg efter år 1.</p>",
+    "ledtrad": "<p>Vilken förändringsfaktor hör till ökningen? Hur många gånger ökar antalet från år 1 till år 11?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "aritmetiska_geometriska"
@@ -13310,7 +13310,7 @@ window.BANKMATF1 = [
     "typ": "rekursiv och explicit formel samt lång summa",
     "poang": "3/0/0",
     "t": "<p>Talföljden är \\(11,18,25,32,39,\\ldots\\).</p><ol type=\"a\"><li>Skriv en rekursiv formel.</li><li>Skriv en explicit formel för \\(a_n\\).</li><li>Beräkna \\(\\sum_{i=1}^{100}a_i\\).</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>I en aritmetisk talföljd ökar eller minskar termerna med samma differens \\(d\\).</p></li><li><p>Använd \\(a_n=a_1+(n-1)d\\); faktorn \\(n-1\\) kommer av att det finns \\(n-1\\) steg från första till \\(n\\):te termen.</p></li></ol><ol type=\"a\"><li><strong>\\(a_1=11,\\ a_{n+1}=a_n+7\\)</strong>.</li><li><strong>\\(a_n=11+7(n-1)=7n+4\\)</strong>.</li><li>\\(a_{100}=704\\), alltså \\(S_{100}=\\frac{100(11+704)}2=\\mathbf{35\\,750}\\).</li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_1=11,\\ a_{n+1}=a_n+7\\); \\(a_n=7n+4\\); summan är 35 750.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En rekursiv formel visar hur man går från en term till nästa</p><p>Differensen är \\(18-11=7\\). Formeln behöver också den första termen.</p><div class=\"facit-matte\">\\[a_1=11,\\quad a_{n+1}=a_n+7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_1=11\\) och \\(a_{n+1}=a_n+7\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Aritmetisk talföljd: \\(a_n=a_1+(n-1)d\\)</p><div class=\"facit-matte\">\\[a_n=11+(n-1)\\cdot7=7n+4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_n=7n+4\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna den sista termen</p><div class=\"facit-matte\">\\[a_{100}=7\\cdot100+4=704\\]</div></li><li><p class=\"facit-rubrik\">Aritmetisk summa: \\(S_n=\\frac{n(a_1+a_n)}{2}\\)</p><div class=\"facit-matte\">\\[S_{100}=\\frac{100(11+704)}{2}=35\\,750\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 35 750.</p></div></div></div>",
     "id": "2.10",
     "miniräknare": true,
     "geogebra": false,
@@ -13323,7 +13323,7 @@ window.BANKMATF1 = [
       "procedur",
       "begrepp"
     ],
-    "ledtrad": "<p>Differensen är konstant. Skriv först rekursionen, därefter \\(a_n=a_1+(n-1)d\\), och använd sedan summaformeln.</p>",
+    "ledtrad": "<p>Hur kommer man från en term till nästa? Hur många steg är det från \\(a_1\\) till \\(a_n\\)?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "aritmetiska_geometriska"
@@ -13336,7 +13336,7 @@ window.BANKMATF1 = [
     "typ": "jämföra två aritmetiska summamodeller",
     "poang": "0/3/0",
     "t": "<p>Två lönemodeller ger årslöner som är aritmetiska talföljder.</p><p>Modell A börjar på 20000 kr och ökar med 1300 kr per år. Modell B börjar på 25000 kr och ökar med 600 kr per år.</p><p>Bestäm det minsta antal hela år \\(n\\) efter vilket den totala lönen enligt A är minst lika stor som enligt B.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Efter \\(n\\) år är de sammanlagda lönerna</p></li><li><p>\\[S_A=\\frac n2\\bigl(2\\cdot20000+(n-1)1300\\bigr)\\]</p></li><li><p>och</p></li><li><p>\\[S_B=\\frac n2\\bigl(2\\cdot25000+(n-1)600\\bigr).\\]</p></li><li><p>Vi söker minsta positiva heltal \\(n\\) som ger \\(S_A\\ge S_B\\).</p></li><li><p>Eftersom \\(n/2&gt;0\\) kan faktorn förkortas:</p></li><li><p>\\[(n-1)700\\ge10000.\\]</p></li><li><p>Alltså \\(n-1\\ge\\frac{100}{7}\\approx14{,}29\\), så minsta heltal är \\(n=16\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 16 år.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Teckna årslönen år \\(n\\)</p><div class=\"facit-matte\">\\[\\text{A:}\\quad20\\,000+1\\,300(n-1)\\]</div><div class=\"facit-matte\">\\[\\text{B:}\\quad25\\,000+600(n-1)\\]</div></li><li><p class=\"facit-rubrik\">Aritmetisk summa: \\(S_n=\\frac{n(a_1+a_n)}{2}\\)</p><div class=\"facit-matte\">\\[S_A=\\frac n2\\left(40\\,000+1\\,300(n-1)\\right)\\]</div><div class=\"facit-matte\">\\[S_B=\\frac n2\\left(50\\,000+600(n-1)\\right)\\]</div></li><li><p class=\"facit-rubrik\">Lös olikheten \\(S_A\\ge S_B\\)</p><p>Dela båda leden med \\(\\frac n2\\), som är positivt.</p><div class=\"facit-matte\">\\[40\\,000+1\\,300(n-1)\\ge50\\,000+600(n-1)\\]</div><div class=\"facit-matte\">\\[700(n-1)\\ge10\\,000\\]</div><div class=\"facit-matte\">\\[n-1\\ge14{,}29\\]</div><p>Det minsta heltalet är \\(n-1=15\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 16 år.</p></div>",
     "id": "2.443",
     "miniräknare": true,
     "geogebra": false,
@@ -13351,7 +13351,7 @@ window.BANKMATF1 = [
       "problemlösning"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Skriv en summaformel för de första \\(n\\) årslönerna i varje modell och jämför summorna.</p>",
+    "ledtrad": "<p>Teckna den totala lönen efter \\(n\\) år i båda modellerna. Vilken faktor finns i båda uttrycken?</p>",
     "traningsniva": 4,
     "omrTidigare": [
       "aritmetiska_geometriska"
@@ -13368,7 +13368,7 @@ window.BANKMATF1 = [
     "poang": "2/0/0",
     "t": "<p>Beräkna summan av en geometrisk talföljd med fem termer, första termen 1 och kvoten \\(\\frac13\\).</p>",
     "kgInstruktion": "Svara exakt.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Den geometriska summan är</p></li><li><p>\\[S_5=\\frac{1-(1/3)^5}{1-1/3}=\\frac{1-1/243}{2/3}=\\frac{121}{81}.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{121}{81}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Geometrisk summa: \\(S_n=\\frac{a_1(k^n-1)}{k-1}\\)</p><p>När \\(k\\lt1\\) är det enklare att byta tecken i både täljaren och nämnaren.</p><div class=\"facit-matte\">\\[S_5=\\frac{1-\\left(\\frac13\\right)^5}{1-\\frac13}=\\frac{\\frac{242}{243}}{\\frac23}\\]</div></li><li><p class=\"facit-rubrik\">Dividera bråken</p><div class=\"facit-matte\">\\[S_5=\\frac{242}{243}\\cdot\\frac32=\\frac{121}{81}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{121}{81}\\).</p></div>",
     "id": "2.11",
     "miniräknare": false,
     "geogebra": false,
@@ -13382,7 +13382,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "bråk",
-    "ledtrad": "<p>Använd summan av en geometrisk talföljd med \\(a_1=1\\), \\(q=\\frac13\\) och fem termer.</p>",
+    "ledtrad": "<p>Vilka värden har \\(a_1\\), \\(k\\) och \\(n\\) i formeln för en geometrisk summa?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "aritmetiska_geometriska"
@@ -13395,7 +13395,7 @@ window.BANKMATF1 = [
     "typ": "bestämma antal termer från sista term",
     "poang": "0/2/0",
     "t": "<p>En läktare har 7 platser på första raden och 3 fler platser på varje följande rad. Sista raden har 124 platser. Hur många platser finns totalt?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>I en aritmetisk talföljd är differensen \\(d\\) konstant.</p></li><li><p>Bestäm först första och sista termen och använd sedan \\(S_n=n(a_1+a_n)/2\\), vilket parar ihop lika stora ändsummor.</p></li><li><p>\\(124=7+3(n-1)\\) ger \\(n=40\\).</p></li><li><p>Summan är</p></li><li><p>\\[S_{40}=\\frac{40(7+124)}2=\\mathbf{2620}.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2620 platser.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm antalet rader med \\(a_n=a_1+(n-1)d\\)</p><div class=\"facit-matte\">\\[124=7+(n-1)\\cdot3\\]</div><div class=\"facit-matte\">\\[n-1=\\frac{117}{3}=39\\]</div><div class=\"facit-matte\">\\[n=40\\]</div></li><li><p class=\"facit-rubrik\">Aritmetisk summa: \\(S_n=\\frac{n(a_1+a_n)}{2}\\)</p><div class=\"facit-matte\">\\[S_{40}=\\frac{40(7+124)}{2}=2\\,620\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 620 platser.</p></div>",
     "id": "2.13",
     "miniräknare": true,
     "geogebra": false,
@@ -13408,7 +13408,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Använd sista raden för att bestämma hur många rader det finns. Därefter kan du beräkna summan.</p>",
+    "ledtrad": "<p>Hur många rader finns det? Använd den sista raden.</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "aritmetiska_geometriska"
@@ -13425,7 +13425,7 @@ window.BANKMATF1 = [
     "poang": "2/0/0",
     "id": "2.68",
     "t": "<p>En aritmetisk talföljd har första termen 5 och differensen 3.</p><p>Bestäm den 20:e termen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>I en aritmetisk talföljd ökar eller minskar termerna med samma differens \\(d\\).</p></li><li><p>Använd \\(a_n=a_1+(n-1)d\\); faktorn \\(n-1\\) kommer av att det finns \\(n-1\\) steg från första till \\(n\\):te termen.</p></li><li><div class=\"facit-berakning\"><p>Formeln för en aritmetisk talföljd är</p><div class=\"facit-matte\">\\[a_n=a_1+(n-1)d\\].</div></div></li><li><div class=\"facit-berakning\"><p>Här är</p><div class=\"facit-matte\">\\[a_1=5\\],</div></div></li><li><p>\\(d=3\\) och \\(n=20\\):</p></li><li><p>\\[a_{20}=5+19\\cdot 3=5+57=62.\\]</p></li></ol><p class=\"facit-svar\"><strong>Den 20:e termen är 62.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Aritmetisk talföljd: \\(a_n=a_1+(n-1)d\\)</p><div class=\"facit-matte\">\\[a_{20}=5+(20-1)\\cdot3=5+57=62\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 62.</p></div>",
     "miniräknare": false,
     "geogebra": false,
     "familj": "Aritmetiska och geometriska talföljder och summor",
@@ -13438,7 +13438,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Använd \\(a_n=a_1+(n-1)d\\) med \\(n=20\\).</p>",
+    "ledtrad": "<p>Hur många steg är det från den första termen till den tjugonde?</p>",
     "traningsniva": 1,
     "omrTidigare": [
       "aritmetiska_geometriska"
@@ -13452,7 +13452,7 @@ window.BANKMATF1 = [
     "poang": "2/0/0",
     "id": "2.69",
     "t": "<p>Beräkna summan</p><p>\\[4+7+10+\\ldots+46.\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Detta är en aritmetisk talföljd med första termen 4, sista termen 46 och differensen 3.</p></li><li><p>Antal termer fås av</p></li><li><p>\\[4+(n-1)\\cdot 3=46\\Rightarrow (n-1)\\cdot 3=42\\Rightarrow n=15.\\]</p></li><li><p>Summan blir</p></li><li><p>\\[S_{15}=\\frac{15(4+46)}{2}=\\frac{15\\cdot 50}{2}=375.\\]</p></li></ol><p class=\"facit-svar\"><strong>Summan är 375.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm antalet termer med \\(a_n=a_1+(n-1)d\\)</p><div class=\"facit-matte\">\\[46=4+(n-1)\\cdot3\\]</div><div class=\"facit-matte\">\\[n-1=\\frac{42}{3}=14\\]</div><div class=\"facit-matte\">\\[n=15\\]</div></li><li><p class=\"facit-rubrik\">Aritmetisk summa: \\(S_n=\\frac{n(a_1+a_n)}{2}\\)</p><div class=\"facit-matte\">\\[S_{15}=\\frac{15(4+46)}{2}=375\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 375.</p></div>",
     "miniräknare": false,
     "geogebra": false,
     "familj": "Aritmetiska och geometriska talföljder och summor",
@@ -13465,7 +13465,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Bestäm hur många termer som finns från 4 till 46 när differensen är 3.</p>",
+    "ledtrad": "<p>Hur många termer finns det från 4 till 46 när differensen är 3?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "aritmetiska_geometriska"
@@ -13478,7 +13478,7 @@ window.BANKMATF1 = [
     "typ": "n:te term",
     "poang": "2/0/0",
     "t": "<p>En aritmetisk talföljd börjar \\(12,17,22,\\ldots\\). Bestäm \\(a_{30}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>I en aritmetisk talföljd ökar eller minskar termerna med samma differens \\(d\\).</p></li><li><p>Använd \\(a_n=a_1+(n-1)d\\); faktorn \\(n-1\\) kommer av att det finns \\(n-1\\) steg från första till \\(n\\):te termen.</p></li><li><p>Här är \\(a_1=12\\) och \\(d=5\\).</p></li><li><p>Då</p></li><li><p>\\[a_{30}=12+29\\cdot5=157.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_{30}=157\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Aritmetisk talföljd: \\(a_n=a_1+(n-1)d\\)</p><p>Differensen är \\(d=17-12=5\\).</p><div class=\"facit-matte\">\\[a_{30}=12+(30-1)\\cdot5=12+145=157\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_{30}=157\\).</p></div>",
     "id": "2.99",
     "miniräknare": false,
     "geogebra": false,
@@ -13492,7 +13492,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Från första till den sökta termen görs \\(n-1\\) steg med samma differens.</p>",
+    "ledtrad": "<p>Bestäm differensen. Hur många steg är det från den första termen till den trettionde?</p>",
     "traningsniva": 1,
     "omrTidigare": [
       "aritmetiska_geometriska"
@@ -13505,7 +13505,7 @@ window.BANKMATF1 = [
     "typ": "summa n termer",
     "poang": "2/0/0",
     "t": "<span class=\"fig\"><svg width=\"450\" height=\"240\" viewBox=\"0 0 460 245\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Läktare där varje rad har två platser mer än raden under\">\n<rect width=\"460\" height=\"245\" fill=\"white\"/>\n<rect x=\"55\" y=\"176\" width=\"118\" height=\"34\" fill=\"#2C62A8\" fill-opacity=\".08\" stroke=\"#444\" stroke-width=\"1.6\"/><text font-size=\"14.05\" x=\"114\" y=\"190\" text-anchor=\"middle\">rad 1</text><text font-size=\"15.09\" x=\"114\" y=\"204\" text-anchor=\"middle\" fill=\"#B23A2E\">18 platser</text><rect x=\"173\" y=\"132\" width=\"118\" height=\"34\" fill=\"#2C62A8\" fill-opacity=\".08\" stroke=\"#444\" stroke-width=\"1.6\"/><text font-size=\"14.05\" x=\"232\" y=\"146\" text-anchor=\"middle\">rad 2</text><text font-size=\"15.09\" x=\"232\" y=\"160\" text-anchor=\"middle\" fill=\"#B23A2E\">20 platser</text><rect x=\"291\" y=\"88\" width=\"118\" height=\"34\" fill=\"#2C62A8\" fill-opacity=\".08\" stroke=\"#444\" stroke-width=\"1.6\"/><text font-size=\"14.05\" x=\"350\" y=\"102\" text-anchor=\"middle\">rad 3</text><text font-size=\"15.09\" x=\"350\" y=\"116\" text-anchor=\"middle\" fill=\"#B23A2E\">22 platser</text>\n<rect x=\"409\" y=\"78\" width=\"42\" height=\"34\" fill=\"none\" stroke=\"#bbb\" stroke-width=\"1.4\" stroke-dasharray=\"4 4\"/>\n<text font-size=\"18.58\" x=\"430\" y=\"100\" text-anchor=\"middle\" fill=\"#777\">…</text>\n<line x1=\"40\" y1=\"212\" x2=\"452\" y2=\"212\" stroke=\"#333\" stroke-width=\"2.5\"/>\n<text font-size=\"16.25\" x=\"40\" y=\"235\">+2 platser för varje ny rad, totalt 12 rader</text>\n</svg></span><p>En läktare har 18 platser på första raden och 2 fler platser på varje ny rad. Hur många platser finns på de första 12 raderna?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>I en aritmetisk talföljd är differensen \\(d\\) konstant.</p></li><li><p>Bestäm först första och sista termen och använd sedan \\(S_n=n(a_1+a_n)/2\\), vilket parar ihop lika stora ändsummor.</p></li><li><div class=\"facit-berakning\"><p>Det är en aritmetisk följd med</p><div class=\"facit-matte\">\\[a_1=18\\],</div></div></li><li><div class=\"facit-matte\">\\[d=2\\].</div></li><li><p>Sista termen är</p></li><li><p>\\[a_{12}=18+11\\cdot2=40.\\]</p></li><li><p>Summan blir</p></li><li><p>\\[S_{12}=\\frac{12(18+40)}2=348.\\]</p></li><li><p><strong>348 platser</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 348 platser.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm rad 12 med \\(a_n=a_1+(n-1)d\\)</p><div class=\"facit-matte\">\\[a_{12}=18+11\\cdot2=40\\]</div></li><li><p class=\"facit-rubrik\">Aritmetisk summa: \\(S_n=\\frac{n(a_1+a_n)}{2}\\)</p><div class=\"facit-matte\">\\[S_{12}=\\frac{12(18+40)}{2}=348\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 348 platser.</p></div>",
     "id": "2.100",
     "miniräknare": true,
     "geogebra": false,
@@ -13518,7 +13518,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Bestäm antalet platser på sista raden och använd sedan summan av första och sista termen.</p>",
+    "ledtrad": "<p>Hur många platser har den tolfte raden? Vilken sorts summa är det totala antalet?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "aritmetiska_geometriska"
@@ -13534,7 +13534,7 @@ window.BANKMATF1 = [
     "typ": "bestäm antal termer från summa",
     "poang": "0/2/0",
     "t": "<p>En aritmetisk talföljd har första termen 7 och differensen 4. Summan av de första \\(n\\) termerna är 462. Bestäm \\(n\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Formeln för summan är</p></li><li><p>\\[S_n=\\frac n2\\bigl(2a_1+(n-1)d\\bigr).\\]</p></li><li><div class=\"facit-berakning\"><p>Med</p><div class=\"facit-matte\">\\[a_1=7\\],</div></div></li><li><p>\\(d=4\\) och \\(S_n=462\\) får vi</p></li><li><p>\\[462=\\frac n2(14+4n-4)=n(2n+5).\\]</p></li><li><p>Alltså</p></li><li><p>\\[2n^2+5n-462=0=(n-14)(2n+33).\\]</p></li><li><p>Antalet termer måste vara positivt, så <strong>\\(n=14\\)</strong>.</p></li></ol></div><p class=\"facit-svar\"><strong>Svar:</strong> \\(n=14\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Uttryck den sista termen med \\(a_n=a_1+(n-1)d\\)</p><div class=\"facit-matte\">\\[a_n=7+(n-1)\\cdot4=4n+3\\]</div></li><li><p class=\"facit-rubrik\">Aritmetisk summa: \\(S_n=\\frac{n(a_1+a_n)}{2}\\)</p><div class=\"facit-matte\">\\[\\frac{n(7+4n+3)}{2}=462\\]</div><div class=\"facit-matte\">\\[n(2n+5)=462\\]</div></li><li><p class=\"facit-rubrik\">Lös andragradsekvationen</p><div class=\"facit-matte\">\\[n^2+2{,}5n-231=0\\]</div><div class=\"facit-matte\">\\[n=-1{,}25\\pm\\sqrt{1{,}25^2+231}=-1{,}25\\pm15{,}25\\]</div><div class=\"facit-matte\">\\[n_1=14\\qquad n_2=-16{,}5\\]</div><p>Antalet termer är ett positivt heltal.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(n=14\\).</p></div>",
     "id": "2.101",
     "miniräknare": true,
     "geogebra": false,
@@ -13549,7 +13549,7 @@ window.BANKMATF1 = [
       "resonemang"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Sätt summaformeln lika med 462. Det ger en andragradsekvation i \\(n\\); bara ett positivt heltal kan vara antal termer.</p>",
+    "ledtrad": "<p>Uttryck den \\(n\\):te termen med hjälp av \\(n\\). Vilken sorts ekvation får du när du sätter in den i summaformeln?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "aritmetiska_geometriska"
@@ -13562,7 +13562,7 @@ window.BANKMATF1 = [
     "typ": "bestäm första term från senare term",
     "poang": "2/0/0",
     "t": "<p>I en aritmetisk talföljd är \\(a_{10}=47\\) och differensen är 5. Bestäm \\(a_1\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nyckelidé:</strong> Från första termen till den tionde görs nio steg med differensen 5.</p></li><li><div class=\"facit-berakning\"><p>Använd därför</p><div class=\"facit-matte\">\\[a_n=a_1+(n-1)d\\].</div></div></li><li><p>\\[47=a_1+9\\cdot5=a_1+45\\]</p></li><li><p>så</p></li><li><p>\\[a_1=2.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Första termen är 2.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Aritmetisk talföljd: \\(a_n=a_1+(n-1)d\\)</p><div class=\"facit-matte\">\\[47=a_1+(10-1)\\cdot5\\]</div><div class=\"facit-matte\">\\[a_1=47-45=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_1=2\\).</p></div>",
     "id": "2.124",
     "miniräknare": true,
     "geogebra": false,
@@ -13577,7 +13577,7 @@ window.BANKMATF1 = [
       "resonemang"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Gå nio steg bakåt från \\(a_{10}\\), eftersom det är nio differenser mellan \\(a_1\\) och \\(a_{10}\\).</p>",
+    "ledtrad": "<p>Hur många steg är det från den första termen till den tionde? Gå lika många steg bakåt.</p>",
     "traningsniva": 1,
     "omrTidigare": [
       "aritmetiska_geometriska"
@@ -13590,7 +13590,7 @@ window.BANKMATF1 = [
     "typ": "två okända från två termer",
     "poang": "0/2/0",
     "t": "<p>I en aritmetisk talföljd är \\(a_5=18\\) och \\(a_{12}=46\\). Bestäm första termen och differensen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>I en aritmetisk talföljd ökar eller minskar termerna med samma differens \\(d\\).</p></li><li><p>Använd \\(a_n=a_1+(n-1)d\\); faktorn \\(n-1\\) kommer av att det finns \\(n-1\\) steg från första till \\(n\\):te termen.</p></li><li><p>\\[a_1+4d=18,\\qquad a_1+11d=46.\\]</p></li><li><div class=\"facit-berakning\"><p>Subtraktion ger</p><div class=\"facit-matte\">\\[7d=28\\Rightarrow d=4\\].</div></div></li><li><div class=\"facit-berakning\"><p>Då</p><div class=\"facit-matte\">\\[a_1=18-16=2\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_1=2\\) och \\(d=4\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från \\(a_5\\) till \\(a_{12}\\) är det 7 steg</p><div class=\"facit-matte\">\\[7d=46-18=28\\]</div><div class=\"facit-matte\">\\[d=4\\]</div></li><li><p class=\"facit-rubrik\">Gå 4 steg bakåt från \\(a_5\\)</p><div class=\"facit-matte\">\\[a_1=18-4\\cdot4=2\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera med \\(a_{12}=a_1+11d\\)</p><p>Fyra steg bakåt från \\(a_5\\) ger \\(a_1=18-4\\cdot4=2\\).</p><div class=\"facit-matte\">\\[2+11\\cdot4=46\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_1=2\\) och \\(d=4\\).</p></div>",
     "id": "2.125",
     "miniräknare": true,
     "geogebra": false,
@@ -13610,7 +13610,7 @@ window.BANKMATF1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Skriv två ekvationer: \\(a_1+4d=18\\) och \\(a_1+11d=46\\). Subtrahera dem.</p>",
+    "ledtrad": "<p>Hur många steg är det från \\(a_5\\) till \\(a_{12}\\)?</p>",
     "traningsniva": 3,
     "svarFormat": [
       "numeriskt",
@@ -13626,7 +13626,7 @@ window.BANKMATF1 = [
       {
         "etikett": "a₁",
         "t": "<p>I en aritmetisk talföljd är \\(a_5=18\\) och \\(a_{12}=46\\).</p><div class=\"spel-en-del\"><strong>Bestäm \\(a_1\\).</strong></div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Från \\(a_5=a_1+4d=18\\) och \\(a_{12}=a_1+11d=46\\) fås \\(7d=28\\), alltså \\(d=4\\).</p></li><li><div class=\"facit-berakning\"><p>Därmed</p><div class=\"facit-matte\">\\[a_1=18-4\\cdot4=2\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_1=2\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från \\(a_5\\) till \\(a_{12}\\) är det 7 steg</p><div class=\"facit-matte\">\\[7d=46-18=28\\]</div><div class=\"facit-matte\">\\[d=4\\]</div></li><li><p class=\"facit-rubrik\">Gå 4 steg bakåt från \\(a_5\\)</p><div class=\"facit-matte\">\\[a_1=18-4\\cdot4=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_1=2\\).</p></div>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 3
@@ -13634,7 +13634,7 @@ window.BANKMATF1 = [
       {
         "etikett": "d",
         "t": "<p>I en aritmetisk talföljd är \\(a_5=18\\) och \\(a_{12}=46\\).</p><div class=\"spel-en-del\"><strong>Bestäm differensen \\(d\\).</strong></div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Subtrahera ekvationerna \\(a_1+4d=18\\) och \\(a_1+11d=46\\): \\(7d=28\\), så \\(d=4\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(d=4\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från \\(a_5\\) till \\(a_{12}\\) är det 7 steg</p><div class=\"facit-matte\">\\[7d=46-18=28\\]</div><div class=\"facit-matte\">\\[d=4\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera med \\(a_{12}=a_1+11d\\)</p><p>Fyra steg bakåt från \\(a_5\\) ger \\(a_1=18-4\\cdot4=2\\).</p><div class=\"facit-matte\">\\[2+11\\cdot4=46\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(d=4\\).</p></div>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 3
@@ -13651,7 +13651,7 @@ window.BANKMATF1 = [
     "typ": "bestäm senare term från två termer",
     "poang": "2/0/0",
     "t": "<p>I en aritmetisk talföljd är \\(a_3=11\\) och \\(a_7=27\\). Bestäm \\(a_{15}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>I en aritmetisk talföljd ökar eller minskar termerna med samma differens \\(d\\).</p></li><li><p>Använd \\(a_n=a_1+(n-1)d\\); faktorn \\(n-1\\) kommer av att det finns \\(n-1\\) steg från första till \\(n\\):te termen.</p></li><li><p>Från \\(a_7-a_3=4d\\) fås \\(16=4d\\Rightarrow d=4\\).</p></li><li><p>Då \\(a_1=11-2\\cdot4=3\\) och</p></li><li><p>\\[a_{15}=3+14\\cdot4=59.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_{15}=59\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från \\(a_3\\) till \\(a_7\\) är det 4 steg</p><div class=\"facit-matte\">\\[4d=27-11=16\\]</div><div class=\"facit-matte\">\\[d=4\\]</div></li><li><p class=\"facit-rubrik\">Gå 8 steg framåt från \\(a_7\\)</p><div class=\"facit-matte\">\\[a_{15}=27+8\\cdot4=59\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_{15}=59\\).</p></div>",
     "id": "2.140",
     "miniräknare": true,
     "geogebra": false,
@@ -13666,7 +13666,7 @@ window.BANKMATF1 = [
       "resonemang"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Bestäm först differensen från de två givna termerna och fortsätt sedan till den sökta termen.</p>",
+    "ledtrad": "<p>Hur många steg är det från \\(a_3\\) till \\(a_7\\)? Hur många är det från \\(a_7\\) till \\(a_{15}\\)?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "aritmetiska_geometriska"
@@ -13711,7 +13711,7 @@ window.BANKMATF1 = [
     "poang": "0/3/0",
     "t": "<p>En substans bryts ned med 22 % varje timme. Tolv lika stora doser ges med en timmes mellanrum. Hur stor ska varje dos vara för att mängden direkt efter den tolfte dosen ska vara 900 mg?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kontrollera först den konstanta kvoten \\(q\\).</p></li><li><p>När flera geometriska termer ska summeras används \\(S_n=a_1(1-q^n)/(1-q)\\); ordna termerna så att första termen och antalet termer blir tydliga.</p></li><li><p>Om dosen är \\(d\\) mg får vi</p></li><li><p>\\[900=d(1+0{,}78+\\cdots+0{,}78^{11})=d\\frac{1-0{,}78^{12}}{1-0{,}78}.\\]</p></li><li><p>Därför <strong>\\(d=900\\frac{0{,}22}{1-0{,}78^{12}}\\approx208{,}6\\text{ mg}\\)</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Varje dos ska vara ungefär 208,6 mg.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Teckna mängden direkt efter den tolfte dosen</p><p>Varje timme finns 78 % kvar. Kalla dosen \\(x\\) mg.</p><div class=\"facit-matte\">\\[x+x\\cdot0{,}78+\\ldots+x\\cdot0{,}78^{11}\\]</div></li><li><p class=\"facit-rubrik\">Geometrisk summa: \\(S_n=\\frac{a_1(k^n-1)}{k-1}\\)</p><p>Här är \\(a_1=x\\), \\(k=0{,}78\\) och \\(n=12\\). Byt tecken i täljaren och nämnaren eftersom \\(k\\lt1\\).</p><div class=\"facit-matte\">\\[\\frac{x(1-0{,}78^{12})}{1-0{,}78}=900\\]</div></li><li><p class=\"facit-rubrik\">Lös ut dosen</p><div class=\"facit-matte\">\\[x=\\frac{900\\cdot0{,}22}{1-0{,}78^{12}}\\approx208{,}6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 208,6 mg.</p></div>",
     "id": "2.18",
     "miniräknare": true,
     "geogebra": false,
@@ -13725,7 +13725,7 @@ window.BANKMATF1 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Låt dosen vara \\(d\\). Skriv mängden efter den tolfte dosen som en geometrisk summa och lös sedan ekvationen för \\(d\\).</p>",
+    "ledtrad": "<p>Hur mycket finns kvar av den första dosen efter elva timmar? Teckna mängden som en geometrisk summa.</p>",
     "traningsniva": 4,
     "omrTidigare": [
       "aritmetiska_geometriska"
@@ -13742,7 +13742,7 @@ window.BANKMATF1 = [
     "poang": "2/0/0",
     "id": "2.70",
     "t": "<p>En geometrisk talföljd har första termen 3 och kvoten 2.</p><p>Bestäm den 8:e termen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>I en geometrisk talföljd multipliceras varje term med samma kvot \\(q\\).</p></li><li><p>Använd därför \\(a_n=a_1q^{n-1}\\) och lös baklänges om den sökta storheten är \\(a_1\\),</p></li><li><p>\\(q\\) eller \\(n\\).</p></li><li><div class=\"facit-berakning\"><p>Formeln är</p><div class=\"facit-matte\">\\[a_n=a_1\\cdot k^{n-1}\\].</div></div></li><li><p>\\[a_8=3\\cdot 2^{7}=3\\cdot 128=384.\\]</p></li></ol><p class=\"facit-svar\"><strong>Den 8:e termen är 384.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Geometrisk talföljd: \\(a_n=a_1\\cdot k^{n-1}\\)</p><div class=\"facit-matte\">\\[a_8=3\\cdot2^{8-1}=3\\cdot128=384\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 384.</p></div>",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Aritmetiska och geometriska talföljder och summor",
@@ -13755,7 +13755,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Använd \\(a_n=a_1q^{n-1}\\).</p>",
+    "ledtrad": "<p>Hur många gånger multipliceras den första termen med kvoten för att ge den åttonde?</p>",
     "traningsniva": 1,
     "omrTidigare": [
       "aritmetiska_geometriska"
@@ -13769,7 +13769,7 @@ window.BANKMATF1 = [
     "poang": "2/0/0",
     "id": "2.71",
     "t": "<p>Beräkna summan av de sex första termerna i den geometriska talföljden</p><p>\\[2,6,18,\\ldots\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kontrollera först den konstanta kvoten \\(q\\).</p></li><li><p>När flera geometriska termer ska summeras används \\(S_n=a_1(1-q^n)/(1-q)\\); ordna termerna så att första termen och antalet termer blir tydliga.</p></li><li><p>Här är första termen \\(a_1=2\\) och kvoten \\(k=3\\).</p></li><li><p>Summan av de sex första termerna blir</p></li><li><p>\\[S_6=\\frac{a_1(k^6-1)}{k-1}=\\frac{2(3^6-1)}{3-1}=3^6-1=729-1=728.\\]</p></li></ol><p class=\"facit-svar\"><strong>Summan är 728.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Geometrisk summa: \\(S_n=\\frac{a_1(k^n-1)}{k-1}\\)</p><p>Här är \\(a_1=2\\), \\(k=\\frac62=3\\) och \\(n=6\\).</p><div class=\"facit-matte\">\\[S_6=\\frac{2(3^6-1)}{3-1}=3^6-1=728\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 728.</p></div>",
     "miniräknare": false,
     "geogebra": false,
     "familj": "Aritmetiska och geometriska talföljder och summor",
@@ -13782,7 +13782,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Identifiera \\(a_1\\), kvoten \\(q\\) och antalet termer innan du använder summaformeln.</p>",
+    "ledtrad": "<p>Vilken kvot har talföljden? Vilka värden har \\(a_1\\), \\(k\\) och \\(n\\)?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "aritmetiska_geometriska"
@@ -13795,7 +13795,7 @@ window.BANKMATF1 = [
     "typ": "n:te term geometrisk",
     "poang": "2/0/0",
     "t": "<p>En geometrisk talföljd börjar \\(160,80,40,\\ldots\\). Bestäm den åttonde termen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>I en geometrisk talföljd multipliceras varje term med samma kvot \\(q\\).</p></li><li><p>Använd därför \\(a_n=a_1q^{n-1}\\) och lös baklänges om den sökta storheten är \\(a_1\\),</p></li><li><p>\\(q\\) eller \\(n\\).</p></li><li><div class=\"facit-berakning\"><p>Första termen är 160 och kvoten</p><div class=\"facit-matte\">\\[q=0{,}5.\\]</div></div></li><li><p>Då</p></li><li><p>\\[a_8=160\\cdot0{,}5^7=1{,}25.\\]</p></li><li><p><strong>\\(a_8=1{,}25\\)</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_8=1{,}25\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Geometrisk talföljd: \\(a_n=a_1\\cdot k^{n-1}\\)</p><p>Kvoten är \\(k=\\frac{80}{160}=0{,}5\\).</p><div class=\"facit-matte\">\\[a_8=160\\cdot0{,}5^{8-1}=1{,}25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_8=1{,}25\\).</p></div>",
     "id": "2.102",
     "miniräknare": true,
     "geogebra": false,
@@ -13809,7 +13809,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Varje term fås genom att multiplicera med samma kvot. Skriv \\(a_n=a_1q^{n-1}\\).</p>",
+    "ledtrad": "<p>Vad ska varje term multipliceras med för att ge nästa?</p>",
     "traningsniva": 1,
     "omrTidigare": [
       "aritmetiska_geometriska"
@@ -13822,7 +13822,7 @@ window.BANKMATF1 = [
     "typ": "geometrisk summa",
     "poang": "2/0/0",
     "t": "<p>Beräkna \\(5+10+20+40+80\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Termerna bildar en geometrisk talföljd med</p><div class=\"facit-matte\">\\[a_1=5\\],</div></div></li><li><p>\\(q=2\\) och fem termer.</p></li><li><p>\\[S_5=5\\frac{2^5-1}{2-1}=5\\cdot31=155.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 155.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Geometrisk summa: \\(S_n=\\frac{a_1(k^n-1)}{k-1}\\)</p><p>Här är \\(a_1=5\\), \\(k=2\\) och \\(n=5\\).</p><div class=\"facit-matte\">\\[S_5=\\frac{5(2^5-1)}{2-1}=5\\cdot31=155\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 155.</p></div>",
     "id": "2.103",
     "miniräknare": false,
     "geogebra": false,
@@ -13835,7 +13835,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Varje term är dubbelt så stor som den föregående. Du kan summera direkt eller använda geometrisk summa.</p>",
+    "ledtrad": "<p>Varje term är dubbelt så stor som den föregående. Vilken sorts summa är det?</p>",
     "traningsniva": 1,
     "omrTidigare": [
       "aritmetiska_geometriska"
@@ -13848,7 +13848,7 @@ window.BANKMATF1 = [
     "typ": "upprepad procentuell minskning",
     "poang": "0/2/0",
     "t": "<span class=\"fig\"><svg width=\"440\" height=\"285\" viewBox=\"0 0 450 290\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Maskinens värde år för år med en streckad linje vid 100 000 kronor\">\n<rect width=\"450\" height=\"290\" fill=\"white\"/>\n<text x=\"42\" y=\"34\" font-size=\"14.77\" fill=\"#777\">Värde (tusen kr)</text>\n<text x=\"425\" y=\"34\" font-size=\"14.2\" fill=\"#B23A2E\" text-anchor=\"end\">streckad linje: 100 000 kr</text>\n<rect x=\"72\" y=\"62.0\" width=\"40\" height=\"176.0\" fill=\"#2C62A8\" fill-opacity=\".16\" stroke=\"#2C62A8\" stroke-width=\"1.5\"/><text x=\"92\" y=\"54.0\" font-size=\"13.63\" text-anchor=\"middle\" fill=\"#333\">240</text><text x=\"92\" y=\"257\" font-size=\"14.77\" text-anchor=\"middle\">0</text><rect x=\"128\" y=\"93.7\" width=\"40\" height=\"144.3\" fill=\"#2C62A8\" fill-opacity=\".16\" stroke=\"#2C62A8\" stroke-width=\"1.5\"/><text x=\"148\" y=\"85.7\" font-size=\"13.63\" text-anchor=\"middle\" fill=\"#333\">197</text><text x=\"148\" y=\"257\" font-size=\"14.77\" text-anchor=\"middle\">1</text><rect x=\"184\" y=\"119.7\" width=\"40\" height=\"118.3\" fill=\"#2C62A8\" fill-opacity=\".16\" stroke=\"#2C62A8\" stroke-width=\"1.5\"/><text x=\"204\" y=\"111.7\" font-size=\"13.63\" text-anchor=\"middle\" fill=\"#333\">161</text><text x=\"204\" y=\"257\" font-size=\"14.77\" text-anchor=\"middle\">2</text><rect x=\"240\" y=\"141.0\" width=\"40\" height=\"97.0\" fill=\"#2C62A8\" fill-opacity=\".16\" stroke=\"#2C62A8\" stroke-width=\"1.5\"/><text x=\"260\" y=\"133.0\" font-size=\"13.63\" text-anchor=\"middle\" fill=\"#333\">132</text><text x=\"260\" y=\"257\" font-size=\"14.77\" text-anchor=\"middle\">3</text><rect x=\"296\" y=\"158.4\" width=\"40\" height=\"79.6\" fill=\"#2C62A8\" fill-opacity=\".16\" stroke=\"#2C62A8\" stroke-width=\"1.5\"/><text x=\"316\" y=\"150.4\" font-size=\"13.63\" text-anchor=\"middle\" fill=\"#333\">109</text><text x=\"316\" y=\"257\" font-size=\"14.77\" text-anchor=\"middle\">4</text><rect x=\"352\" y=\"172.7\" width=\"40\" height=\"65.3\" fill=\"#2C62A8\" fill-opacity=\".16\" stroke=\"#2C62A8\" stroke-width=\"1.5\"/><text x=\"372\" y=\"164.7\" font-size=\"13.63\" text-anchor=\"middle\" fill=\"#333\">89</text><text x=\"372\" y=\"257\" font-size=\"14.77\" text-anchor=\"middle\">5</text>\n<line x1=\"55\" y1=\"238\" x2=\"425\" y2=\"238\" stroke=\"#333\" stroke-width=\"2\"/>\n<line x1=\"55\" y1=\"164.7\" x2=\"425\" y2=\"164.7\" stroke=\"#B23A2E\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"/>\n<text x=\"55\" y=\"278\" font-size=\"14.77\" fill=\"#777\">Antal år</text>\n</svg></span><p>En maskin är värd 240 000 kr. Värdet minskar med 18 % per år. Efter hur många hela år är värdet för första gången under 100 000 kr?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Efter \\(n\\) år är värdet</p></li><li><p>\\[V_n=240000\\cdot0{,}82^n.\\]</p></li><li><p>Vi söker minsta heltal \\(n\\) som uppfyller</p></li><li><p>\\[240000\\cdot0{,}82^n\\lt100000.\\]</p></li><li><p>Logaritmer ger \\(n\\gt4{,}42\\).</p></li><li><p>Minsta hela antal år är därför <strong>5 år</strong>.</p></li></ol></div><p class=\"facit-svar\"><strong>Svar:</strong> Efter 5 år.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Teckna värdet efter \\(n\\) år</p><p>En minskning med 18 % ger förändringsfaktorn 0,82.</p><div class=\"facit-matte\">\\[240\\,000\\cdot0{,}82^n\\lt100\\,000\\]</div><div class=\"facit-matte\">\\[0{,}82^n\\lt\\frac{100\\,000}{240\\,000}\\]</div></li><li><p class=\"facit-rubrik\">Logaritmera båda leden</p><p>\\(\\lg0{,}82\\) är negativt. Olikheten byter därför riktning vid divisionen.</p><div class=\"facit-matte\">\\[n\\gt\\frac{\\lg\\frac{100\\,000}{240\\,000}}{\\lg0{,}82}\\approx4{,}4\\]</div><p>Det minsta heltalet är \\(n=5\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter 5 år.</p></div>",
     "id": "2.104",
     "miniräknare": true,
     "geogebra": true,
@@ -13862,7 +13862,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Skriv först mängden efter \\(n\\) steg som en exponentialmodell. Isolera potensen och ta sedan logaritm.</p>",
+    "ledtrad": "<p>Vilken förändringsfaktor hör till minskningen? Hur löser du en olikhet där \\(n\\) står i exponenten?</p>",
     "traningsniva": 4,
     "omrTidigare": [
       "aritmetiska_geometriska"
@@ -13878,7 +13878,7 @@ window.BANKMATF1 = [
     "typ": "bestäm kvot",
     "poang": "2/0/0",
     "t": "<p>I en geometrisk talföljd är \\(a_1=5\\) och \\(a_4=135\\). Bestäm den positiva kvoten.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p><strong>Nyckelidé:</strong> I en geometrisk talföljd gäller</p><div class=\"facit-matte\">\\[a_n=a_1q^{n-1}\\].</div></div></li><li><p>Mellan \\(a_1\\) och \\(a_4\\) sker alltså tre multiplikationer med kvoten \\(q\\).</p></li><li><p>\\[135=5q^3\\Rightarrow q^3=27.\\]</p></li><li><p>Den positiva kvoten är därför</p></li><li><p>\\[q=3.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(q=3\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Geometrisk talföljd: \\(a_n=a_1\\cdot k^{n-1}\\)</p><div class=\"facit-matte\">\\[135=5\\cdot k^3\\]</div><div class=\"facit-matte\">\\[k^3=\\frac{135}{5}=27\\]</div></li><li><p class=\"facit-rubrik\">Dra kubikroten ur båda leden</p><div class=\"facit-matte\">\\[k=\\sqrt[3]{27}=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3.</p></div>",
     "id": "2.126",
     "miniräknare": true,
     "geogebra": false,
@@ -13892,7 +13892,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>För en geometrisk följd gäller \\(q=a_{n+1}/a_n\\).</p>",
+    "ledtrad": "<p>Hur många gånger multipliceras \\(a_1\\) med kvoten för att ge \\(a_4\\)?</p>",
     "traningsniva": 1,
     "omrTidigare": [
       "aritmetiska_geometriska"
@@ -13905,7 +13905,7 @@ window.BANKMATF1 = [
     "typ": "summa till oändlighet",
     "poang": "0/2/0",
     "t": "<p>En geometrisk serie har första termen 12 och kvoten 0,25. Bestäm summan till oändlighet.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kontrollera först den konstanta kvoten \\(q\\).</p></li><li><p>En oändlig geometrisk serie med \\(|q|\\lt1\\) har summan \\(S=\\dfrac{a_1}{1-q}\\).</p></li><li><p>Här är \\(q=0{,}25\\). Eftersom \\(|q|\\lt1\\) konvergerar serien:</p></li><li><p>\\[S=\\frac{a_1}{1-q}=\\frac{12}{0{,}75}=16.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 16.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">När \\(|k|\\lt1\\) går \\(k^n\\) mot 0</p><div class=\"facit-matte\">\\[S_n=\\frac{a_1(1-k^n)}{1-k}\\to\\frac{a_1}{1-k}\\quad\\text{när}\\quad n\\to\\infty\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(a_1=12\\) och \\(k=0{,}25\\)</p><div class=\"facit-matte\">\\[S=\\frac{12}{1-0{,}25}=\\frac{12}{0{,}75}=16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 16.</p></div>",
     "id": "2.127",
     "miniräknare": false,
     "geogebra": false,
@@ -13919,7 +13919,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>En oändlig geometrisk summa finns när \\(|q|<1\\). Använd \\(S=\\frac{a_1}{1-q}\\).</p>",
+    "ledtrad": "<p>Vad händer med termerna när \\(n\\) växer? Vad gäller då för summan?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "aritmetiska_geometriska"
@@ -13932,7 +13932,7 @@ window.BANKMATF1 = [
     "typ": "bestäm tidigare term",
     "poang": "2/0/0",
     "t": "<p>I en geometrisk talföljd är \\(a_4=54\\) och kvoten är 3. Bestäm \\(a_1\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>I en geometrisk talföljd multipliceras varje term med samma kvot \\(q\\).</p></li><li><p>Använd därför \\(a_n=a_1q^{n-1}\\) och lös baklänges om den sökta storheten är \\(a_1\\),</p></li><li><p>\\(q\\) eller \\(n\\).</p></li><li><p>\\[54=a_1\\cdot3^3=27a_1\\Rightarrow a_1=2.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_1=2\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Geometrisk talföljd: \\(a_n=a_1\\cdot k^{n-1}\\)</p><div class=\"facit-matte\">\\[54=a_1\\cdot3^3\\]</div><div class=\"facit-matte\">\\[a_1=\\frac{54}{27}=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_1=2\\).</p></div>",
     "id": "2.139",
     "miniräknare": true,
     "geogebra": false,
@@ -13946,7 +13946,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Dividera med kvoten för att gå ett steg bakåt i den geometriska följden.</p>",
+    "ledtrad": "<p>Hur många gånger ska du dividera \\(a_4\\) med kvoten för att komma tillbaka till \\(a_1\\)?</p>",
     "traningsniva": 1,
     "omrTidigare": [
       "aritmetiska_geometriska"
@@ -13958,14 +13958,14 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "aritmetisk följd bestäm term",
     "poang": "2/0/0",
-    "t": "<p>En aritmetisk talföljd har \\(a_1=7\\) och differensen \\(d=4\\). Bestäm \\(a_{20}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>I en aritmetisk talföljd ökar eller minskar termerna med samma differens \\(d\\).</p></li><li><p>Använd \\(a_n=a_1+(n-1)d\\); faktorn \\(n-1\\) kommer av att det finns \\(n-1\\) steg från första till \\(n\\):te termen.</p></li><li><div class=\"facit-berakning\"><p>För en aritmetisk följd gäller</p><div class=\"facit-matte\">\\[a_n=a_1+(n-1)d\\].</div></div></li><li><p>\\[a_{20}=7+19\\cdot4=83.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar: 83.</strong></p></div>",
+    "t": "<p>En aritmetisk talföljd har \\(a_1=50\\) och differensen \\(d=-4\\). Bestäm \\(a_{20}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Aritmetisk talföljd: \\(a_n=a_1+(n-1)d\\)</p><div class=\"facit-matte\">\\[a_{20}=50+(20-1)\\cdot(-4)=50-76=-26\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-26\\).</p></div>",
     "id": "2.181",
     "miniräknare": false,
     "geogebra": false,
     "familj": "Aritmetiska och geometriska talföljder och summor",
     "svarstyp": "numeriskt",
-    "rättSvar": 83,
+    "rättSvar": -26,
     "tolerans": null,
     "självrättning": true,
     "formaga": [
@@ -13973,7 +13973,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Använd \\(a_n=a_1+(n-1)d\\).</p>",
+    "ledtrad": "<p>Hur många steg är det från \\(a_1\\) till \\(a_{20}\\)? Blir termerna större eller mindre?</p>",
     "traningsniva": 1,
     "omrTidigare": [
       "aritmetiska_geometriska"
@@ -13986,7 +13986,7 @@ window.BANKMATF1 = [
     "typ": "summa aritmetisk följd",
     "poang": "2/0/0",
     "t": "<p>Beräkna summan av de 30 första termerna i den aritmetiska följden</p><p>\\[5,8,11,14,\\ldots\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>I en aritmetisk talföljd är differensen \\(d\\) konstant.</p></li><li><p>Bestäm först första och sista termen och använd sedan \\(S_n=n(a_1+a_n)/2\\), vilket parar ihop lika stora ändsummor.</p></li><li><div class=\"facit-berakning\"><p>Här är</p><div class=\"facit-matte\">\\[a_1=5\\],</div></div></li><li><p>\\(d=3\\) och</p></li><li><p>\\[a_{30}=5+29\\cdot3=92.\\]</p></li><li><p>Summan blir</p></li><li><p>\\[S_{30}=\\frac{30(5+92)}2=15\\cdot97=1455.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar: 1455.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm den sista termen med \\(a_n=a_1+(n-1)d\\)</p><p>Differensen är \\(d=8-5=3\\).</p><div class=\"facit-matte\">\\[a_{30}=5+29\\cdot3=92\\]</div></li><li><p class=\"facit-rubrik\">Aritmetisk summa: \\(S_n=\\frac{n(a_1+a_n)}{2}\\)</p><div class=\"facit-matte\">\\[S_{30}=\\frac{30(5+92)}{2}=1\\,455\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 455.</p></div>",
     "id": "2.182",
     "miniräknare": true,
     "geogebra": false,
@@ -14000,7 +14000,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Bestäm först sista termen och använd sedan \\(S_n=\\frac{n(a_1+a_n)}2\\).</p>",
+    "ledtrad": "<p>Vilken är den sista termen i summan?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "aritmetiska_geometriska"
@@ -14012,14 +14012,14 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "geometrisk följd bestäm term",
     "poang": "2/0/0",
-    "t": "<p>En geometrisk talföljd har \\(a_1=3\\) och kvoten \\(q=2\\). Bestäm \\(a_8\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>I en geometrisk talföljd multipliceras varje term med samma kvot \\(q\\).</p></li><li><p>Använd därför \\(a_n=a_1q^{n-1}\\) och lös baklänges om den sökta storheten är \\(a_1\\),</p></li><li><p>\\(q\\) eller \\(n\\).</p></li><li><p>\\[a_n=a_1q^{n-1}.\\]</p></li><li><p>\\[a_8=3\\cdot2^7=384.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar: 384.</strong></p></div>",
+    "t": "<p>En geometrisk talföljd har \\(a_1=2\\) och kvoten \\(k=5\\). Bestäm \\(a_6\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Geometrisk talföljd: \\(a_n=a_1\\cdot k^{n-1}\\)</p><div class=\"facit-matte\">\\[a_6=2\\cdot5^{6-1}=2\\cdot3\\,125=6\\,250\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 250.</p></div>",
     "id": "2.183",
     "miniräknare": false,
     "geogebra": false,
     "familj": "Aritmetiska och geometriska talföljder och summor",
     "svarstyp": "numeriskt",
-    "rättSvar": 384,
+    "rättSvar": 6250,
     "tolerans": null,
     "självrättning": true,
     "formaga": [
@@ -14027,7 +14027,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Använd \\(a_n=a_1q^{n-1}\\).</p>",
+    "ledtrad": "<p>Hur många gånger multipliceras \\(a_1\\) med kvoten för att ge \\(a_6\\)?</p>",
     "traningsniva": 1,
     "omrTidigare": [
       "aritmetiska_geometriska"
@@ -14040,7 +14040,7 @@ window.BANKMATF1 = [
     "typ": "ändlig geometrisk summa",
     "poang": "2/0/0",
     "t": "<p>Beräkna</p><p>\\[1+\\frac12+\\frac14+\\cdots+\\frac1{128}.\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Summan är geometrisk med</p><div class=\"facit-matte\">\\[a_1=1\\],</div></div></li><li><p>\\(q=\\frac12\\) och åtta termer:</p></li><li><p>\\[S_8=\\frac{1-(1/2)^8}{1-1/2}=2\\left(1-\\frac1{256}\\right)=\\frac{255}{128}.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{255}{128}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna termerna</p><div class=\"facit-matte\">\\[\\frac{1}{128}=\\left(\\frac12\\right)^7\\]</div><p>Exponenterna går från 0 till 7. Summan har alltså 8 termer.</p></li><li><p class=\"facit-rubrik\">Geometrisk summa: \\(S_n=\\frac{a_1(k^n-1)}{k-1}\\)</p><p>När \\(k\\lt1\\) är det enklare att byta tecken i både täljaren och nämnaren.</p><div class=\"facit-matte\">\\[S_8=\\frac{1-\\left(\\frac12\\right)^8}{1-\\frac12}=2\\left(1-\\frac{1}{256}\\right)=\\frac{255}{128}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{255}{128}\\).</p></div>",
     "id": "2.184",
     "miniräknare": false,
     "geogebra": false,
@@ -14054,7 +14054,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "bråk",
-    "ledtrad": "<p>Det är åtta termer med första term 1 och kvot \\(\\frac12\\).</p>",
+    "ledtrad": "<p>Hur många termer har summan? Skriv nämnarna som potenser av 2.</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "aritmetiska_geometriska"
@@ -14066,8 +14066,8 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "identifiera följdtyp och kvot",
     "poang": "2/0/0",
-    "t": "<p>Följden är \\(160,80,40,20,\\ldots\\).</p><ol type=\"a\"><li>Är följden aritmetisk eller geometrisk?</li><li>Bestäm differensen eller kvoten för följden.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>I en geometrisk talföljd multipliceras varje term med samma kvot \\(q\\).</p></li><li><p>Använd därför \\(a_n=a_1q^{n-1}\\) och lös baklänges om den sökta storheten är \\(a_1\\),</p></li><li><p>\\(q\\) eller \\(n\\).</p></li><li><p>Kvoten mellan efterföljande termer är konstant:</p></li><li><p>\\[\\frac{80}{160}=\\frac{40}{80}=\\frac{20}{40}=\\frac12.\\]</p></li><li><p>Följden är därför <strong>geometrisk med kvoten \\(q=\\frac12\\)</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) Geometrisk. b) Kvoten är \\(q=\\tfrac12\\).</p></div>",
+    "t": "<p>Följden är \\(162,54,18,6,\\ldots\\).</p><ol type=\"a\"><li>Är följden aritmetisk eller geometrisk?</li><li>Bestäm differensen eller kvoten för följden.</li></ol>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I en geometrisk talföljd är kvoten mellan termerna konstant</p><div class=\"facit-matte\">\\[\\frac{54}{162}=\\frac{18}{54}=\\frac{6}{18}=\\frac13\\]</div><p>Differenserna är \\(-108\\), \\(-36\\) och \\(-12\\). Talföljden är därför inte aritmetisk.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Geometrisk.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvoten är en term dividerad med den föregående</p><div class=\"facit-matte\">\\[q=\\frac{54}{162}=\\frac13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(q=\\frac13\\).</p></div></div></div>",
     "id": "2.185",
     "miniräknare": true,
     "geogebra": false,
@@ -14075,7 +14075,7 @@ window.BANKMATF1 = [
     "svarstyp": "flera_delar",
     "rättSvar": [
       "geometrisk",
-      "1/2"
+      "1/3"
     ],
     "tolerans": null,
     "självrättning": [
@@ -14085,7 +14085,7 @@ window.BANKMATF1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Kontrollera först differenserna och sedan kvoterna mellan efterföljande termer.</p>",
+    "ledtrad": "<p>Undersök först skillnaderna och sedan kvoterna mellan termer som följer på varandra.</p>",
     "traningsniva": 1,
     "svarFormat": [
       "kort_text",
@@ -14100,8 +14100,8 @@ window.BANKMATF1 = [
     "spelDelar": [
       {
         "etikett": "typ",
-        "t": "<p>Följden är \\(160,80,40,20,\\ldots\\).</p><p>Är följden aritmetisk eller geometrisk?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kvoten mellan efterföljande termer är konstant, så följden är geometrisk.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Geometrisk.</p></div>",
+        "t": "<p>Följden är \\(162,54,18,6,\\ldots\\).</p><p>Är följden aritmetisk eller geometrisk?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I en geometrisk talföljd är kvoten mellan termerna konstant</p><div class=\"facit-matte\">\\[\\frac{54}{162}=\\frac{18}{54}=\\frac{6}{18}=\\frac13\\]</div><p>Differenserna är \\(-108\\), \\(-36\\) och \\(-12\\). Talföljden är därför inte aritmetisk.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Geometrisk.</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
@@ -14109,8 +14109,8 @@ window.BANKMATF1 = [
       },
       {
         "etikett": "q",
-        "t": "<p>Följden är \\(160,80,40,20,\\ldots\\).</p><p>Följden är geometrisk. Bestäm kvoten \\(q\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[q=80/160=1/2\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(q=\\tfrac12\\).</p></div>",
+        "t": "<p>Följden är \\(162,54,18,6,\\ldots\\).</p><p>Följden är geometrisk. Bestäm kvoten \\(q\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvoten är en term dividerad med den föregående</p><div class=\"facit-matte\">\\[q=\\frac{54}{162}=\\frac13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(q=\\frac13\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
@@ -14120,16 +14120,16 @@ window.BANKMATF1 = [
     "omrTidigare": [
       "aritmetiska_geometriska"
     ],
-    "spelIntro": "<p>Följden är \\(160,80,40,20,\\ldots\\).</p>"
+    "spelIntro": "<p>Följden är \\(162,54,18,6,\\ldots\\).</p>"
   },
   {
     "kap": 2,
     "omr": "talfoljder_tillampningar",
     "niva": "E",
-    "typ": "sittplatser i växande rader",
+    "typ": "sparande med växande belopp",
     "poang": "2/0/0",
-    "t": "<p>En läktare har 25 rader. Första raden har 18 platser och varje ny rad har 2 platser fler än föregående rad.</p><p>Hur många sittplatser finns totalt?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Antalet platser per rad bildar en aritmetisk följd med</p><div class=\"facit-matte\">\\[a_1=18\\],</div></div></li><li><div class=\"facit-matte\">\\[d=2\\].</div></li><li><p>Sista raden har</p></li><li><p>\\[a_{25}=18+24\\cdot2=66.\\]</p></li><li><p>Totalt:</p></li><li><p>\\[S_{25}=\\frac{25(18+66)}2=25\\cdot42=1050.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar: 1050 platser.</strong></p></div></div>",
+    "t": "<p>Nora sparar 18 kr den första dagen. Varje ny dag sparar hon 2 kr mer än dagen före.</p><p>Hur mycket har hon sparat totalt efter 25 dagar?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm dag 25 med \\(a_n=a_1+(n-1)d\\)</p><div class=\"facit-matte\">\\[a_{25}=18+24\\cdot2=66\\]</div></li><li><p class=\"facit-rubrik\">Aritmetisk summa: \\(S_n=\\frac{n(a_1+a_n)}{2}\\)</p><div class=\"facit-matte\">\\[S_{25}=\\frac{25(18+66)}{2}=1\\,050\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 050 kr.</p></div>",
     "id": "2.186",
     "miniräknare": true,
     "geogebra": false,
@@ -14142,7 +14142,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Bestäm platsantalet på rad 25 och använd sedan \\(S_n=\\frac{n(a_1+a_n)}2\\).</p>",
+    "ledtrad": "<p>Hur mycket sparar hon den tjugofemte dagen? Vilken sorts summa är det totala beloppet?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "aritmetiska_geometriska"
@@ -14158,7 +14158,7 @@ window.BANKMATF1 = [
     "typ": "oändlig geometrisk summa i studsmodell",
     "poang": "0/3/0",
     "t": "<p>En boll släpps från 12 m höjd. Efter varje studs når den 70 % av föregående maxhöjd.</p><p>Hur lång sträcka färdas bollen totalt om modellen fortsätter obegränsat?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Först faller bollen 12 m.</p></li><li><p>Därefter går den både upp och ner för varje studshöjd:</p></li><li><p>\\[12+2(12\\cdot0{,}7+12\\cdot0{,}7^2+\\cdots).\\]</p></li><li><p>Den geometriska serien i parentes har första term \\(8{,}4\\) och kvot \\(0{,}7\\):</p></li><li><p>\\[\\frac{8{,}4}{1-0{,}7}=28.\\]</p></li><li><p>Total sträcka:</p></li><li><p>\\[12+2\\cdot28=68.\\]</p></li></ol><p class=\"facit-svar\"><strong>Bollen färdas totalt 68 m.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv sträckan som en summa</p><p>Bollen faller 12 m. Sedan passeras varje studshöjd två gånger, en gång uppåt och en gång nedåt.</p><div class=\"facit-matte\">\\[12+2(12\\cdot0{,}7+12\\cdot0{,}7^2+\\ldots)\\]</div></li><li><p class=\"facit-rubrik\">Oändlig geometrisk summa: \\(S=\\frac{a_1}{1-k}\\) när \\(|k|\\lt1\\)</p><p>Studshöjderna har \\(a_1=12\\cdot0{,}7=8{,}4\\) och \\(k=0{,}7\\).</p><div class=\"facit-matte\">\\[S=\\frac{8{,}4}{1-0{,}7}=28\\]</div></li><li><p class=\"facit-rubrik\">Beräkna hela sträckan</p><div class=\"facit-matte\">\\[12+2\\cdot28=68\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 68 m.</p></div>",
     "id": "2.187",
     "miniräknare": true,
     "geogebra": false,
@@ -14171,7 +14171,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Första fallet är 12 m. Varje studshöjd därefter passeras två gånger: en gång upp och en gång ner.</p>",
+    "ledtrad": "<p>Vilken sträcka passeras bara en gång? Hur många gånger passeras varje studshöjd?</p>",
     "traningsniva": 4,
     "omrTidigare": [
       "aritmetiska_geometriska"
@@ -14188,7 +14188,7 @@ window.BANKMATF1 = [
     "poang": "0/1/2",
     "t": "<p>Vid varje årsskifte sätter Lina in 1 000 kr på ett konto med 4 % årsränta. Hon gör tio insättningar.</p><p>Hur mycket finns på kontot direkt efter den tionde insättningen?</p>",
     "kgInstruktion": "Svara i hela kronor.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Den sista insättningen har inte vuxit alls, den näst sista har vuxit ett år, och så vidare.</p></li><li><p>Den första har vuxit nio år.</p></li><li><p>\\[1\\,000+1\\,000\\cdot1{,}04+\\dots+1\\,000\\cdot1{,}04^9=1\\,000\\cdot\\frac{1{,}04^{10}-1}{1{,}04-1}\\approx12\\,006\\text{ kr}.\\]</p></li><li><p>Hon har satt in 10 000 kr, så räntan har gett cirka 2 006 kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 12 006 kr</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje insättning har vuxit olika länge</p><p>Den sista insättningen har inte vuxit alls. Den första har vuxit i 9 år.</p><div class=\"facit-matte\">\\[1\\,000+1\\,000\\cdot1{,}04+\\ldots+1\\,000\\cdot1{,}04^9\\]</div></li><li><p class=\"facit-rubrik\">Geometrisk summa: \\(S_n=\\frac{a_1(k^n-1)}{k-1}\\)</p><p>Här är \\(a_1=1\\,000\\), \\(k=1{,}04\\) och \\(n=10\\).</p><div class=\"facit-matte\">\\[S_{10}=\\frac{1\\,000(1{,}04^{10}-1)}{1{,}04-1}\\approx12\\,006\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 12 006 kr.</p></div>",
     "familj": "Talföljder i ekonomi, natur och samhälle",
     "formaga": [
       "procedur",
@@ -14197,7 +14197,7 @@ window.BANKMATF1 = [
     "miniräknare": true,
     "geogebra": false,
     "självrättning": true,
-    "ledtrad": "<p>Hur länge har varje insättning vuxit? Summan är en geometrisk summa.</p>",
+    "ledtrad": "<p>Hur många år har den första insättningen vuxit? Och den sista?</p>",
     "spel": true,
     "traningsniva": 4,
     "svarstyp": "numeriskt",
@@ -14214,7 +14214,7 @@ window.BANKMATF1 = [
     "poang": "0/1/2",
     "t": "<p>En patient tar 100 mg av ett läkemedel en gång per dygn. Under ett dygn elimineras 30 % av den mängd som finns i kroppen.</p><p>Hur mycket finns i kroppen direkt efter den sjunde dosen? Vilket värde närmar sig mängden direkt efter en dos i längden?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Direkt efter dos \\(n\\) är mängden en geometrisk summa: den senaste dosen är hel, den förra har minskat med faktorn 0,7, och så vidare:</p></li><li><p>\\[a_n=100(1+0{,}7+0{,}7^2+\\dots+0{,}7^{n-1})=100\\cdot\\frac{1-0{,}7^n}{0{,}3}.\\]</p></li><li><p>\\(a_7=100\\cdot\\frac{1-0{,}7^7}{0{,}3}\\approx305{,}9\\) mg.</p></li><li><p>När \\(n\\to\\infty\\) går \\(0{,}7^n\\to0\\), och mängden närmar sig \\(\\frac{100}{0{,}3}\\approx333{,}3\\) mg.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 305,9 mg efter sjunde dosen och gränsvärdet cirka 333,3 mg</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Teckna mängden direkt efter dos \\(n\\)</p><p>Varje dygn finns 70 % kvar.</p><div class=\"facit-matte\">\\[100+100\\cdot0{,}7+\\ldots+100\\cdot0{,}7^{n-1}\\]</div></li><li><p class=\"facit-rubrik\">Geometrisk summa: \\(S_n=\\frac{a_1(k^n-1)}{k-1}\\)</p><p>Byt tecken i täljaren och nämnaren eftersom \\(k=0{,}7\\) är mindre än 1.</p><div class=\"facit-matte\">\\[S_n=\\frac{100(1-0{,}7^n)}{1-0{,}7}=\\frac{100(1-0{,}7^n)}{0{,}3}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(n=7\\)</p><div class=\"facit-matte\">\\[S_7=\\frac{100(1-0{,}7^7)}{0{,}3}\\approx305{,}9\\]</div></li><li><p class=\"facit-rubrik\">När \\(n\\) växer går \\(0{,}7^n\\) mot 0</p><div class=\"facit-matte\">\\[S_n\\to\\frac{100}{0{,}3}\\approx333{,}3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Direkt efter den sjunde dosen finns cirka 305,9 mg. I längden närmar sig mängden cirka 333,3 mg.</p></div>",
     "familj": "Talföljder i ekonomi, natur och samhälle",
     "formaga": [
       "modellering",
@@ -14223,7 +14223,7 @@ window.BANKMATF1 = [
     "miniräknare": true,
     "geogebra": false,
     "självrättning": true,
-    "ledtrad": "<p>Följ en enskild dos: hur mycket finns kvar av den efter \\(k\\) dygn? Summera alla doser.</p>",
+    "ledtrad": "<p>Följ en enskild dos. Hur mycket av den finns kvar efter ett dygn, två dygn och så vidare?</p>",
     "spel": true,
     "traningsniva": 5,
     "svarstyp": "flera_delar",
@@ -14249,7 +14249,7 @@ window.BANKMATF1 = [
     "typ": "aritmetisk summa i rörelse",
     "poang": "2/0/0",
     "t": "<p>En liten stålkula rullar nedför ett lutande plan. Under den första sekunden rullar den 1,0 cm, och varje följande sekund rullar den 3,0 cm längre än sekunden före. Kulan når slutet av planet efter 12 sekunder.</p><p>Hur långt är det lutande planet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Sträckorna per sekund bildar en aritmetisk talföljd med \\(a_1=1{,}0\\) cm och \\(d=3{,}0\\) cm.</p></li><li><p>Sträckan under sekund 12: \\(a_{12}=1{,}0+11\\cdot3{,}0=34\\) cm.</p></li><li><p>Hela sträckan: \\[S_{12}=\\frac{12(a_1+a_{12})}{2}=\\frac{12(1{,}0+34)}{2}=210\\text{ cm}.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,1 m</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm sträckan under sekund 12 med \\(a_n=a_1+(n-1)d\\)</p><div class=\"facit-matte\">\\[a_{12}=1{,}0+11\\cdot3{,}0=34\\]</div></li><li><p class=\"facit-rubrik\">Aritmetisk summa: \\(S_n=\\frac{n(a_1+a_n)}{2}\\)</p><div class=\"facit-matte\">\\[S_{12}=\\frac{12(1{,}0+34)}{2}=210\\]</div><p>Planet är 210 cm långt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,1 m.</p></div>",
     "id": "2.592",
     "miniräknare": true,
     "geogebra": false,
@@ -14262,7 +14262,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Hela sträckan är summan av sträckorna under de tolv sekunderna. Vilken sorts talföljd bildar de?</p>",
+    "ledtrad": "<p>Hur långt rullar kulan under den tolfte sekunden? Hela sträckan är summan av sträckorna.</p>",
     "traningsniva": 2,
     "svarEnhet": "m"
   },
@@ -14273,7 +14273,7 @@ window.BANKMATF1 = [
     "typ": "aritmetisk talföljd ur två termer",
     "poang": "3/0/0",
     "t": "<p>Platserna i en teatersalong är ordnade i 20 rader. Antalet platser per rad bildar en aritmetisk talföljd. Rad 6 har 23 platser och rad 15 har 50 platser.</p><ol type=\"a\"><li>Hur många platser har första raden?</li><li>Hur många platser har salongen totalt?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><p>Från rad 6 till rad 15 är det 9 steg: \\(9d=50-23=27\\), alltså \\(d=3\\).</p></li><li><div class=\"facit-matte\">\\[a_1=a_6-5d=23-15=8\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 platser</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>Differensen är \\(d=\\dfrac{50-23}{9}=3\\) och första raden har \\(a_1=23-5\\cdot3=8\\) platser.</p></li><li><p>\\(a_{20}=8+19\\cdot3=65\\) och \\[S_{20}=\\frac{20(8+65)}{2}=730.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 730 platser</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från rad 6 till rad 15 är det 9 steg</p><div class=\"facit-matte\">\\[9d=50-23=27\\]</div><div class=\"facit-matte\">\\[d=3\\]</div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gå 5 steg bakåt från rad 6</p><div class=\"facit-matte\">\\[a_1=23-5\\cdot3=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 platser.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm den första och den sista raden</p><div class=\"facit-matte\">\\[a_1=23-5\\cdot3=8\\]</div><div class=\"facit-matte\">\\[a_{20}=8+19\\cdot3=65\\]</div></li><li><p class=\"facit-rubrik\">Aritmetisk summa: \\(S_n=\\frac{n(a_1+a_n)}{2}\\)</p><div class=\"facit-matte\">\\[S_{20}=\\frac{20(8+65)}{2}=730\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 730 platser.</p></div></div></div>",
     "id": "2.593",
     "miniräknare": true,
     "geogebra": false,
@@ -14307,7 +14307,7 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "Hur många platser har första raden?",
         "t": "<p>Platserna i en teatersalong är ordnade i 20 rader. Antalet platser per rad bildar en aritmetisk talföljd. Rad 6 har 23 platser och rad 15 har 50 platser.</p><p>Hur många platser har första raden?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Från rad 6 till rad 15 är det 9 steg: \\(9d=50-23=27\\), alltså \\(d=3\\).</p></li><li><div class=\"facit-matte\">\\[a_1=a_6-5d=23-15=8\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 platser</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från rad 6 till rad 15 är det 9 steg</p><div class=\"facit-matte\">\\[9d=50-23=27\\]</div><div class=\"facit-matte\">\\[d=3\\]</div></li><li><p class=\"facit-rubrik\">Gå 5 steg bakåt från rad 6</p><div class=\"facit-matte\">\\[a_1=23-5\\cdot3=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 platser.</p></div>",
         "ledtrad": "<p>Hur många steg är det mellan rad 6 och rad 15? Det ger differensen.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -14317,14 +14317,14 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "Hur många platser har salongen totalt?",
         "t": "<p>Platserna i en teatersalong är ordnade i 20 rader. Antalet platser per rad bildar en aritmetisk talföljd. Rad 6 har 23 platser och rad 15 har 50 platser.</p><p>Hur många platser har salongen totalt?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Differensen är \\(d=\\dfrac{50-23}{9}=3\\) och första raden har \\(a_1=23-5\\cdot3=8\\) platser.</p></li><li><p>\\(a_{20}=8+19\\cdot3=65\\) och \\[S_{20}=\\frac{20(8+65)}{2}=730.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 730 platser</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från rad 6 till rad 15 är det 9 steg</p><div class=\"facit-matte\">\\[9d=50-23=27\\]</div><div class=\"facit-matte\">\\[d=3\\]</div></li><li><p class=\"facit-rubrik\">Bestäm den första och den sista raden</p><div class=\"facit-matte\">\\[a_1=23-5\\cdot3=8\\]</div><div class=\"facit-matte\">\\[a_{20}=8+19\\cdot3=65\\]</div></li><li><p class=\"facit-rubrik\">Aritmetisk summa: \\(S_n=\\frac{n(a_1+a_n)}{2}\\)</p><div class=\"facit-matte\">\\[S_{20}=\\frac{20(8+65)}{2}=730\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 730 platser.</p></div>",
         "ledtrad": "<p>Bestäm differensen och första radens antal platser. Använd sedan summaformeln.</p>",
         "niva": "E",
         "poang": "2/0/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Bestäm differensen ur de två givna raderna.</p>",
+    "ledtrad": "<p>Hur många steg är det mellan de två givna raderna?</p>",
     "traningsniva": 3
   },
   {
@@ -14334,7 +14334,7 @@ window.BANKMATF1 = [
     "typ": "sparande som aritmetisk summa",
     "poang": "2/2/0",
     "t": "<p>Fiona sparar varje månad i 48 månader. Första månaden sätter hon in 300 kr, och varje följande månad sätter hon in 5 kr mer än månaden före.</p><p>Peder sparar också i 48 månader. Han sätter in \\(a\\) kr första månaden och ökar insättningen med 15 kr varje månad.</p><ol type=\"a\"><li>Hur mycket sätter Fiona in den tolfte månaden?</li><li>Hur mycket har Fiona satt in totalt efter 48 månader?</li><li>Hur stor ska Peders första insättning \\(a\\) vara för att han ska ha satt in lika mycket som Fiona efter 48 månader?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[a_{12}=300+11\\cdot5=355\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 355 kr</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[a_{48}=300+47\\cdot5=535\\].</div></li><li><p>\\[S_{48}=\\frac{48(300+535)}{2}=20\\,040.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 040 kr</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>Fiona sätter in totalt \\(\\dfrac{48(300+535)}{2}=20\\,040\\) kr.</p></li><li><p>Peders sista insättning är \\(a+47\\cdot15=a+705\\), så \\[\\frac{48(a+a+705)}{2}=20\\,040\\iff 24(2a+705)=20\\,040\\iff 2a+705=835.\\]</p></li><li><div class=\"facit-matte\">\\[a=65\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 65 kr</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Aritmetisk talföljd: \\(a_n=a_1+(n-1)d\\)</p><div class=\"facit-matte\">\\[a_{12}=300+11\\cdot5=355\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 355 kr.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm den sista insättningen</p><div class=\"facit-matte\">\\[a_{48}=300+47\\cdot5=535\\]</div></li><li><p class=\"facit-rubrik\">Aritmetisk summa: \\(S_n=\\frac{n(a_1+a_n)}{2}\\)</p><div class=\"facit-matte\">\\[S_{48}=\\frac{48(300+535)}{2}=20\\,040\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 040 kr.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna summan av Fionas insättningar</p><div class=\"facit-matte\">\\[\\frac{48(300+300+47\\cdot5)}{2}=20\\,040\\]</div></li><li><p class=\"facit-rubrik\">Teckna Peders sista insättning</p><div class=\"facit-matte\">\\[a+47\\cdot15=a+705\\]</div></li><li><p class=\"facit-rubrik\">Peder sätter in lika mycket som Fiona</p><div class=\"facit-matte\">\\[\\frac{48(a+a+705)}{2}=20\\,040\\]</div><div class=\"facit-matte\">\\[2a+705=835\\]</div><div class=\"facit-matte\">\\[a=65\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 65 kr.</p></div></div></div>",
     "id": "2.594",
     "miniräknare": true,
     "geogebra": false,
@@ -14377,7 +14377,7 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "Hur mycket sätter Fiona in den tolfte månaden?",
         "t": "<p>Fiona sparar varje månad i 48 månader. Första månaden sätter hon in 300 kr, och varje följande månad sätter hon in 5 kr mer än månaden före.</p><p>Peder sparar också i 48 månader. Han sätter in \\(a\\) kr första månaden och ökar insättningen med 15 kr varje månad.</p><p>Hur mycket sätter Fiona in den tolfte månaden?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[a_{12}=300+11\\cdot5=355\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 355 kr</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Aritmetisk talföljd: \\(a_n=a_1+(n-1)d\\)</p><div class=\"facit-matte\">\\[a_{12}=300+11\\cdot5=355\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 355 kr.</p></div>",
         "ledtrad": "<p>Hur många ökningar på 5 kr har skett fram till månad 12?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -14387,7 +14387,7 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "Hur mycket har Fiona satt in totalt efter 48 månader?",
         "t": "<p>Fiona sparar varje månad i 48 månader. Första månaden sätter hon in 300 kr, och varje följande månad sätter hon in 5 kr mer än månaden före.</p><p>Peder sparar också i 48 månader. Han sätter in \\(a\\) kr första månaden och ökar insättningen med 15 kr varje månad.</p><p>Hur mycket har Fiona satt in totalt efter 48 månader?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[a_{48}=300+47\\cdot5=535\\].</div></li><li><p>\\[S_{48}=\\frac{48(300+535)}{2}=20\\,040.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 040 kr</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm den sista insättningen</p><div class=\"facit-matte\">\\[a_{48}=300+47\\cdot5=535\\]</div></li><li><p class=\"facit-rubrik\">Aritmetisk summa: \\(S_n=\\frac{n(a_1+a_n)}{2}\\)</p><div class=\"facit-matte\">\\[S_{48}=\\frac{48(300+535)}{2}=20\\,040\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 040 kr.</p></div>",
         "ledtrad": "<p>Bestäm den sista insättningen och använd summaformeln.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -14397,14 +14397,14 @@ window.BANKMATF1 = [
         "etikett": "c",
         "fraga": "Hur stor ska Peders första insättning \\(a\\) vara för att han ska ha satt in lika mycket som Fiona efter 48 månader?",
         "t": "<p>Fiona sparar varje månad i 48 månader. Första månaden sätter hon in 300 kr, och varje följande månad sätter hon in 5 kr mer än månaden före.</p><p>Peder sparar också i 48 månader. Han sätter in \\(a\\) kr första månaden och ökar insättningen med 15 kr varje månad.</p><p>Hur stor ska Peders första insättning \\(a\\) vara för att han ska ha satt in lika mycket som Fiona efter 48 månader?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Fiona sätter in totalt \\(\\dfrac{48(300+535)}{2}=20\\,040\\) kr.</p></li><li><p>Peders sista insättning är \\(a+47\\cdot15=a+705\\), så \\[\\frac{48(a+a+705)}{2}=20\\,040\\iff 24(2a+705)=20\\,040\\iff 2a+705=835.\\]</p></li><li><div class=\"facit-matte\">\\[a=65\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 65 kr</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna summan av Fionas insättningar</p><div class=\"facit-matte\">\\[\\frac{48(300+300+47\\cdot5)}{2}=20\\,040\\]</div></li><li><p class=\"facit-rubrik\">Teckna Peders sista insättning</p><div class=\"facit-matte\">\\[a+47\\cdot15=a+705\\]</div></li><li><p class=\"facit-rubrik\">Peder sätter in lika mycket som Fiona</p><div class=\"facit-matte\">\\[\\frac{48(a+a+705)}{2}=20\\,040\\]</div><div class=\"facit-matte\">\\[2a+705=835\\]</div><div class=\"facit-matte\">\\[a=65\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 65 kr.</p></div>",
         "ledtrad": "<p>Räkna ut Fionas totala insättning. Skriv sedan Peders summa uttryckt i \\(a\\) och sätt dem lika.</p>",
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Insättningarna bildar aritmetiska talföljder. Använd formlerna för \\(a_n\\) och \\(S_n\\).</p>",
+    "ledtrad": "<p>Hur mycket ökar insättningen från en månad till nästa? Vilken sorts talföljd är det?</p>",
     "traningsniva": 3
   },
   {
@@ -14414,7 +14414,7 @@ window.BANKMATF1 = [
     "typ": "jämföra två aritmetiska avgiftsmodeller",
     "poang": "2/2/0",
     "t": "<p>Andrew betalar för en pensionsförsäkring varje år. Första året kostar den 800 kr och varje följande år ökar avgiften med 100 kr.</p><p>Madeleine betalar 1 580 kr första året för sin försäkring, och hennes avgift ökar med \\(d\\) kr varje år. Efter 40 år har de båda betalat lika mycket totalt.</p><ol type=\"a\"><li>Hur mycket kostar Andrews försäkring det tionde året?</li><li>Hur mycket har Andrew betalat totalt efter 20 år?</li><li>Bestäm \\(d\\).</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[a_{10}=800+9\\cdot100=1\\,700\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 700 kr</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(a_{20}=800+19\\cdot100=2\\,700\\) och \\(S_{20}=\\dfrac{20(800+2\\,700)}{2}=35\\,000\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 35 000 kr</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Andrew efter 40 år:</p><div class=\"facit-matte\">\\[a_{40}=800+39\\cdot100=4\\,700\\],</div></div></li><li><div class=\"facit-matte\">\\[S_{40}=\\dfrac{40(800+4\\,700)}{2}=110\\,000\\].</div></li><li><div class=\"facit-berakning\"><p>Madeleine:</p><div class=\"facit-matte\">\\[\\dfrac{40(1\\,580+1\\,580+39d)}{2}=20(3\\,160+39d)\\].</div></div></li><li><div class=\"facit-matte\">\\[20(3\\,160+39d)=110\\,000\\iff 3\\,160+39d=5\\,500\\iff d=60\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60 kr</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Aritmetisk talföljd: \\(a_n=a_1+(n-1)d\\)</p><div class=\"facit-matte\">\\[a_{10}=800+9\\cdot100=1\\,700\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 700 kr.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm avgiften år 20</p><div class=\"facit-matte\">\\[a_{20}=800+19\\cdot100=2\\,700\\]</div></li><li><p class=\"facit-rubrik\">Aritmetisk summa: \\(S_n=\\frac{n(a_1+a_n)}{2}\\)</p><div class=\"facit-matte\">\\[S_{20}=\\frac{20(800+2\\,700)}{2}=35\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 35 000 kr.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna Andrews summa efter 40 år</p><div class=\"facit-matte\">\\[a_{40}=800+39\\cdot100=4\\,700\\]</div><div class=\"facit-matte\">\\[S_{40}=\\frac{40(800+4\\,700)}{2}=110\\,000\\]</div></li><li><p class=\"facit-rubrik\">Teckna Madeleines summa</p><p>Hennes avgift år 40 är \\(1\\,580+39d\\) kr.</p><div class=\"facit-matte\">\\[\\frac{40(1\\,580+1\\,580+39d)}{2}=20(3\\,160+39d)\\]</div></li><li><p class=\"facit-rubrik\">Summorna är lika</p><div class=\"facit-matte\">\\[20(3\\,160+39d)=110\\,000\\]</div><div class=\"facit-matte\">\\[39d=5\\,500-3\\,160=2\\,340\\]</div><div class=\"facit-matte\">\\[d=60\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(d=60\\).</p></div></div></div>",
     "id": "2.595",
     "miniräknare": true,
     "geogebra": false,
@@ -14457,7 +14457,7 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "Hur mycket kostar Andrews försäkring det tionde året?",
         "t": "<p>Andrew betalar för en pensionsförsäkring varje år. Första året kostar den 800 kr och varje följande år ökar avgiften med 100 kr.</p><p>Madeleine betalar 1 580 kr första året för sin försäkring, och hennes avgift ökar med \\(d\\) kr varje år. Efter 40 år har de båda betalat lika mycket totalt.</p><p>Hur mycket kostar Andrews försäkring det tionde året?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[a_{10}=800+9\\cdot100=1\\,700\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 700 kr</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Aritmetisk talföljd: \\(a_n=a_1+(n-1)d\\)</p><div class=\"facit-matte\">\\[a_{10}=800+9\\cdot100=1\\,700\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 700 kr.</p></div>",
         "ledtrad": "<p>Hur många ökningar har skett till år 10?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -14467,7 +14467,7 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "Hur mycket har Andrew betalat totalt efter 20 år?",
         "t": "<p>Andrew betalar för en pensionsförsäkring varje år. Första året kostar den 800 kr och varje följande år ökar avgiften med 100 kr.</p><p>Madeleine betalar 1 580 kr första året för sin försäkring, och hennes avgift ökar med \\(d\\) kr varje år. Efter 40 år har de båda betalat lika mycket totalt.</p><p>Hur mycket har Andrew betalat totalt efter 20 år?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(a_{20}=800+19\\cdot100=2\\,700\\) och \\(S_{20}=\\dfrac{20(800+2\\,700)}{2}=35\\,000\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 35 000 kr</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm avgiften år 20</p><div class=\"facit-matte\">\\[a_{20}=800+19\\cdot100=2\\,700\\]</div></li><li><p class=\"facit-rubrik\">Aritmetisk summa: \\(S_n=\\frac{n(a_1+a_n)}{2}\\)</p><div class=\"facit-matte\">\\[S_{20}=\\frac{20(800+2\\,700)}{2}=35\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 35 000 kr.</p></div>",
         "ledtrad": "<p>Bestäm avgiften år 20 och använd summaformeln.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -14477,14 +14477,14 @@ window.BANKMATF1 = [
         "etikett": "c",
         "fraga": "Bestäm \\(d\\).",
         "t": "<p>Andrew betalar för en pensionsförsäkring varje år. Första året kostar den 800 kr och varje följande år ökar avgiften med 100 kr.</p><p>Madeleine betalar 1 580 kr första året för sin försäkring, och hennes avgift ökar med \\(d\\) kr varje år. Efter 40 år har de båda betalat lika mycket totalt.</p><p>Bestäm \\(d\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Andrew efter 40 år:</p><div class=\"facit-matte\">\\[a_{40}=800+39\\cdot100=4\\,700\\],</div></div></li><li><div class=\"facit-matte\">\\[S_{40}=\\dfrac{40(800+4\\,700)}{2}=110\\,000\\].</div></li><li><div class=\"facit-berakning\"><p>Madeleine:</p><div class=\"facit-matte\">\\[\\dfrac{40(1\\,580+1\\,580+39d)}{2}=20(3\\,160+39d)\\].</div></div></li><li><div class=\"facit-matte\">\\[20(3\\,160+39d)=110\\,000\\iff 3\\,160+39d=5\\,500\\iff d=60\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60 kr</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna Andrews summa efter 40 år</p><div class=\"facit-matte\">\\[a_{40}=800+39\\cdot100=4\\,700\\]</div><div class=\"facit-matte\">\\[S_{40}=\\frac{40(800+4\\,700)}{2}=110\\,000\\]</div></li><li><p class=\"facit-rubrik\">Teckna Madeleines summa</p><p>Hennes avgift år 40 är \\(1\\,580+39d\\) kr.</p><div class=\"facit-matte\">\\[\\frac{40(1\\,580+1\\,580+39d)}{2}=20(3\\,160+39d)\\]</div></li><li><p class=\"facit-rubrik\">Summorna är lika</p><div class=\"facit-matte\">\\[20(3\\,160+39d)=110\\,000\\]</div><div class=\"facit-matte\">\\[39d=5\\,500-3\\,160=2\\,340\\]</div><div class=\"facit-matte\">\\[d=60\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(d=60\\).</p></div>",
         "ledtrad": "<p>Räkna ut Andrews summa efter 40 år och ställ upp Madeleines summa uttryckt i \\(d\\).</p>",
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Avgifterna bildar aritmetiska talföljder.</p>",
+    "ledtrad": "<p>Hur mycket ökar avgiften från ett år till nästa? Vilken sorts talföljd är det?</p>",
     "traningsniva": 3
   },
   {
@@ -14494,7 +14494,7 @@ window.BANKMATF1 = [
     "typ": "bestämma antal termer ur summa",
     "poang": "2/2/0",
     "t": "<p>En författare skriver 15 sidor första veckan, 17 sidor andra veckan, 19 sidor tredje veckan och så vidare. Varje vecka skriver hen alltså 2 sidor mer än veckan före.</p><ol type=\"a\"><li>Hur många sidor skriver författaren den tionde veckan?</li><li>Hur många sidor har författaren skrivit totalt efter tio veckor?</li><li>Boken blir klar efter \\(n\\) veckor och har då 480 sidor. Bestäm \\(n\\).</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[a_{10}=15+9\\cdot2=33\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 33 sidor</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(a_{10}=33\\) och \\(S_{10}=\\dfrac{10(15+33)}{2}=240\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 240 sidor</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(a_n=15+2(n-1)=2n+13\\), så \\[S_n=\\frac{n(15+2n+13)}{2}=n(n+14).\\]</p></li><li><div class=\"facit-matte\">\\[n^2+14n-480=0\\iff n=-7\\pm\\sqrt{49+480}=-7\\pm23\\].</div></li><li><div class=\"facit-berakning\"><p>Den positiva lösningen är</p><div class=\"facit-matte\">\\[n=16\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 16 veckor</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Aritmetisk talföljd: \\(a_n=a_1+(n-1)d\\)</p><div class=\"facit-matte\">\\[a_{10}=15+9\\cdot2=33\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 33 sidor.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm antalet sidor vecka 10</p><div class=\"facit-matte\">\\[a_{10}=15+9\\cdot2=33\\]</div></li><li><p class=\"facit-rubrik\">Aritmetisk summa: \\(S_n=\\frac{n(a_1+a_n)}{2}\\)</p><div class=\"facit-matte\">\\[S_{10}=\\frac{10(15+33)}{2}=240\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 240 sidor.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Teckna antalet sidor vecka \\(n\\)</p><div class=\"facit-matte\">\\[a_n=15+(n-1)\\cdot2=2n+13\\]</div></li><li><p class=\"facit-rubrik\">Aritmetisk summa: \\(S_n=\\frac{n(a_1+a_n)}{2}\\)</p><div class=\"facit-matte\">\\[S_n=\\frac{n(15+2n+13)}{2}=n(n+14)\\]</div></li><li><p class=\"facit-rubrik\">Lös ekvationen \\(S_n=480\\)</p><div class=\"facit-matte\">\\[n^2+14n-480=0\\]</div><div class=\"facit-matte\">\\[n=-7\\pm\\sqrt{49+480}=-7\\pm23\\]</div><div class=\"facit-matte\">\\[n_1=16\\qquad n_2=-30\\]</div><p>Antalet veckor är positivt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(n=16\\).</p></div></div></div>",
     "id": "2.596",
     "miniräknare": true,
     "geogebra": false,
@@ -14532,7 +14532,7 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "Hur många sidor skriver författaren den tionde veckan?",
         "t": "<p>En författare skriver 15 sidor första veckan, 17 sidor andra veckan, 19 sidor tredje veckan och så vidare. Varje vecka skriver hen alltså 2 sidor mer än veckan före.</p><p>Hur många sidor skriver författaren den tionde veckan?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[a_{10}=15+9\\cdot2=33\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 33 sidor</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Aritmetisk talföljd: \\(a_n=a_1+(n-1)d\\)</p><div class=\"facit-matte\">\\[a_{10}=15+9\\cdot2=33\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 33 sidor.</p></div>",
         "ledtrad": "<p>Hur många ökningar på 2 sidor har skett till vecka 10?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -14542,7 +14542,7 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "Hur många sidor har författaren skrivit totalt efter tio veckor?",
         "t": "<p>En författare skriver 15 sidor första veckan, 17 sidor andra veckan, 19 sidor tredje veckan och så vidare. Varje vecka skriver hen alltså 2 sidor mer än veckan före.</p><p>Hur många sidor har författaren skrivit totalt efter tio veckor?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(a_{10}=33\\) och \\(S_{10}=\\dfrac{10(15+33)}{2}=240\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 240 sidor</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm antalet sidor vecka 10</p><div class=\"facit-matte\">\\[a_{10}=15+9\\cdot2=33\\]</div></li><li><p class=\"facit-rubrik\">Aritmetisk summa: \\(S_n=\\frac{n(a_1+a_n)}{2}\\)</p><div class=\"facit-matte\">\\[S_{10}=\\frac{10(15+33)}{2}=240\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 240 sidor.</p></div>",
         "ledtrad": "<p>Använd summaformeln för en aritmetisk talföljd.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -14552,14 +14552,14 @@ window.BANKMATF1 = [
         "etikett": "c",
         "fraga": "Boken blir klar efter \\(n\\) veckor och har då 480 sidor. Bestäm \\(n\\).",
         "t": "<p>En författare skriver 15 sidor första veckan, 17 sidor andra veckan, 19 sidor tredje veckan och så vidare. Varje vecka skriver hen alltså 2 sidor mer än veckan före.</p><p>Boken blir klar efter \\(n\\) veckor och har då 480 sidor. Bestäm \\(n\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(a_n=15+2(n-1)=2n+13\\), så \\[S_n=\\frac{n(15+2n+13)}{2}=n(n+14).\\]</p></li><li><div class=\"facit-matte\">\\[n^2+14n-480=0\\iff n=-7\\pm\\sqrt{49+480}=-7\\pm23\\].</div></li><li><div class=\"facit-berakning\"><p>Den positiva lösningen är</p><div class=\"facit-matte\">\\[n=16\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 16 veckor</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Teckna antalet sidor vecka \\(n\\)</p><div class=\"facit-matte\">\\[a_n=15+(n-1)\\cdot2=2n+13\\]</div></li><li><p class=\"facit-rubrik\">Aritmetisk summa: \\(S_n=\\frac{n(a_1+a_n)}{2}\\)</p><div class=\"facit-matte\">\\[S_n=\\frac{n(15+2n+13)}{2}=n(n+14)\\]</div></li><li><p class=\"facit-rubrik\">Lös ekvationen \\(S_n=480\\)</p><div class=\"facit-matte\">\\[n^2+14n-480=0\\]</div><div class=\"facit-matte\">\\[n=-7\\pm\\sqrt{49+480}=-7\\pm23\\]</div><div class=\"facit-matte\">\\[n_1=16\\qquad n_2=-30\\]</div><p>Antalet veckor är positivt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(n=16\\).</p></div>",
         "ledtrad": "<p>Skriv \\(S_n\\) som ett uttryck i \\(n\\) och lös andragradsekvationen \\(S_n=480\\).</p>",
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Sidantalen bildar en aritmetisk talföljd med differensen 2.</p>",
+    "ledtrad": "<p>Vilken sorts talföljd bildar antalet sidor per vecka?</p>",
     "traningsniva": 3
   },
   {
@@ -14569,7 +14569,7 @@ window.BANKMATF1 = [
     "typ": "bestämma term ur sista term och summa",
     "poang": "0/2/0",
     "t": "<p>Hassan tränar inför ett maraton och springer varje dag i 16 dagar. Sträckorna bildar en aritmetisk talföljd. Den sextonde dagen springer han 15 km, och totalt springer han 288 km under de 16 dagarna.</p><p>Hur långt springer Hassan den elfte dagen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[S_{16}=\\dfrac{16(a_1+15)}{2}=288\\iff a_1+15=36\\iff a_1=21\\].</div></li><li><div class=\"facit-matte\">\\[a_{16}=a_1+15d\\Rightarrow 15=21+15d\\Rightarrow d=-0{,}4\\].</div></li><li><div class=\"facit-matte\">\\[a_{11}=21+10\\cdot(-0{,}4)=17\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 17 km</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Aritmetisk summa: \\(S_n=\\frac{n(a_1+a_n)}{2}\\)</p><div class=\"facit-matte\">\\[\\frac{16(a_1+15)}{2}=288\\]</div><div class=\"facit-matte\">\\[a_1+15=36\\]</div><div class=\"facit-matte\">\\[a_1=21\\]</div></li><li><p class=\"facit-rubrik\">Från dag 1 till dag 16 är det 15 steg</p><div class=\"facit-matte\">\\[15=21+15d\\]</div><div class=\"facit-matte\">\\[d=-0{,}4\\]</div></li><li><p class=\"facit-rubrik\">Aritmetisk talföljd: \\(a_n=a_1+(n-1)d\\)</p><div class=\"facit-matte\">\\[a_{11}=21+10\\cdot(-0{,}4)=17\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 17 km.</p></div>",
     "id": "2.597",
     "miniräknare": true,
     "geogebra": false,
@@ -14583,7 +14583,7 @@ window.BANKMATF1 = [
       "problemlösning"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Summaformeln innehåller första och sista termen. Vilken term kan du då bestämma först?</p>",
+    "ledtrad": "<p>Du känner summan och den sista termen. Vilken term kan du då bestämma först?</p>",
     "traningsniva": 3,
     "svarEnhet": "km"
   },
@@ -14594,7 +14594,7 @@ window.BANKMATF1 = [
     "typ": "antal termer ur summa med andragradsekvation",
     "poang": "1/2/0",
     "t": "<p>När Beata fyllde 1 år fick hon 50 kr av sin gudmor. På varje födelsedag därefter fick hon 20 kr mer än året före. Pengarna lades i en spargris, som tömdes på hennes \\(n\\):te födelsedag (efter att den dagens pengar lagts i). Då innehöll spargrisen 7 800 kr.</p><ol type=\"a\"><li>Hur mycket fick Beata på sin tionde födelsedag?</li><li>Bestäm \\(n\\).</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[a_{10}=50+9\\cdot20=230\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 230 kr</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(a_n=50+20(n-1)=20n+30\\) och \\(S_n=\\dfrac{n(50+20n+30)}{2}=n(10n+40)\\).</p></li><li><div class=\"facit-matte\">\\[10n^2+40n=7\\,800\\iff n^2+4n-780=0\\iff n=-2\\pm\\sqrt{4+780}=-2\\pm28\\].</div></li><li><div class=\"facit-matte\">\\[n=26\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(n=26\\)</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Aritmetisk talföljd: \\(a_n=a_1+(n-1)d\\)</p><div class=\"facit-matte\">\\[a_{10}=50+9\\cdot20=230\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 230 kr.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Teckna beloppet på den \\(n\\):te födelsedagen</p><div class=\"facit-matte\">\\[a_n=50+(n-1)\\cdot20=20n+30\\]</div></li><li><p class=\"facit-rubrik\">Aritmetisk summa: \\(S_n=\\frac{n(a_1+a_n)}{2}\\)</p><div class=\"facit-matte\">\\[S_n=\\frac{n(50+20n+30)}{2}=10n^2+40n\\]</div></li><li><p class=\"facit-rubrik\">Lös ekvationen \\(S_n=7\\,800\\)</p><div class=\"facit-matte\">\\[n^2+4n-780=0\\]</div><div class=\"facit-matte\">\\[n=-2\\pm\\sqrt{4+780}=-2\\pm28\\]</div><div class=\"facit-matte\">\\[n_1=26\\qquad n_2=-30\\]</div><p>Antalet födelsedagar är positivt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(n=26\\).</p></div></div></div>",
     "id": "2.598",
     "miniräknare": true,
     "geogebra": false,
@@ -14632,7 +14632,7 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "Hur mycket fick Beata på sin tionde födelsedag?",
         "t": "<p>När Beata fyllde 1 år fick hon 50 kr av sin gudmor. På varje födelsedag därefter fick hon 20 kr mer än året före. Pengarna lades i en spargris, som tömdes på hennes \\(n\\):te födelsedag (efter att den dagens pengar lagts i). Då innehöll spargrisen 7 800 kr.</p><p>Hur mycket fick Beata på sin tionde födelsedag?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[a_{10}=50+9\\cdot20=230\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 230 kr</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Aritmetisk talföljd: \\(a_n=a_1+(n-1)d\\)</p><div class=\"facit-matte\">\\[a_{10}=50+9\\cdot20=230\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 230 kr.</p></div>",
         "ledtrad": "<p>Hur många ökningar har skett till den tionde födelsedagen?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -14642,14 +14642,14 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "Bestäm \\(n\\).",
         "t": "<p>När Beata fyllde 1 år fick hon 50 kr av sin gudmor. På varje födelsedag därefter fick hon 20 kr mer än året före. Pengarna lades i en spargris, som tömdes på hennes \\(n\\):te födelsedag (efter att den dagens pengar lagts i). Då innehöll spargrisen 7 800 kr.</p><p>Bestäm \\(n\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(a_n=50+20(n-1)=20n+30\\) och \\(S_n=\\dfrac{n(50+20n+30)}{2}=n(10n+40)\\).</p></li><li><div class=\"facit-matte\">\\[10n^2+40n=7\\,800\\iff n^2+4n-780=0\\iff n=-2\\pm\\sqrt{4+780}=-2\\pm28\\].</div></li><li><div class=\"facit-matte\">\\[n=26\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(n=26\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Teckna beloppet på den \\(n\\):te födelsedagen</p><div class=\"facit-matte\">\\[a_n=50+(n-1)\\cdot20=20n+30\\]</div></li><li><p class=\"facit-rubrik\">Aritmetisk summa: \\(S_n=\\frac{n(a_1+a_n)}{2}\\)</p><div class=\"facit-matte\">\\[S_n=\\frac{n(50+20n+30)}{2}=10n^2+40n\\]</div></li><li><p class=\"facit-rubrik\">Lös ekvationen \\(S_n=7\\,800\\)</p><div class=\"facit-matte\">\\[n^2+4n-780=0\\]</div><div class=\"facit-matte\">\\[n=-2\\pm\\sqrt{4+780}=-2\\pm28\\]</div><div class=\"facit-matte\">\\[n_1=26\\qquad n_2=-30\\]</div><p>Antalet födelsedagar är positivt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(n=26\\).</p></div>",
         "ledtrad": "<p>Ställ upp \\(S_n=7\\,800\\) och lös andragradsekvationen.</p>",
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Beloppen bildar en aritmetisk talföljd.</p>",
+    "ledtrad": "<p>Vilken sorts talföljd bildar beloppen?</p>",
     "traningsniva": 3
   },
   {
@@ -14659,7 +14659,7 @@ window.BANKMATF1 = [
     "typ": "prognos med aritmetisk ökning",
     "poang": "2/2/0",
     "t": "<p>Ett nytt gym får 26 nya medlemmar den första månaden. Enligt en prognos ökar antalet <em>nya</em> medlemmar med \\(x\\) varje månad: andra månaden kommer \\(26+x\\) nya medlemmar, tredje månaden \\(26+2x\\) och så vidare. Ingen slutar.</p><ol type=\"a\"><li>Låt \\(x=15\\). Hur många nya medlemmar kommer den tolfte månaden?</li><li>Låt \\(x=15\\). Hur många medlemmar har gymmet efter 12 månader?</li><li>Gymmet behöver 1 500 medlemmar efter 12 månader. Hur stort måste \\(x\\) vara?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[a_{12}=26+11\\cdot15=191\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 191</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(a_{12}=26+11\\cdot15=191\\) och \\(S_{12}=\\dfrac{12(26+191)}{2}=1\\,302\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 302</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[S_{12}=\\dfrac{12(26+26+11x)}{2}=6(52+11x)\\].</div></li><li><div class=\"facit-matte\">\\[6(52+11x)=1\\,500\\iff 52+11x=250\\iff x=18\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=18\\)</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Aritmetisk talföljd: \\(a_n=a_1+(n-1)d\\)</p><div class=\"facit-matte\">\\[a_{12}=26+11\\cdot15=191\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 191 nya medlemmar.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm antalet nya medlemmar månad 12</p><div class=\"facit-matte\">\\[a_{12}=26+11\\cdot15=191\\]</div></li><li><p class=\"facit-rubrik\">Aritmetisk summa: \\(S_n=\\frac{n(a_1+a_n)}{2}\\)</p><div class=\"facit-matte\">\\[S_{12}=\\frac{12(26+191)}{2}=1\\,302\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 302 medlemmar.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Teckna antalet nya medlemmar månad 12</p><div class=\"facit-matte\">\\[a_{12}=26+11x\\]</div></li><li><p class=\"facit-rubrik\">Aritmetisk summa: \\(S_n=\\frac{n(a_1+a_n)}{2}\\)</p><div class=\"facit-matte\">\\[S_{12}=\\frac{12(26+26+11x)}{2}=6(52+11x)\\]</div></li><li><p class=\"facit-rubrik\">Lös ekvationen \\(S_{12}=1\\,500\\)</p><div class=\"facit-matte\">\\[6(52+11x)=1\\,500\\]</div><div class=\"facit-matte\">\\[52+11x=250\\]</div><div class=\"facit-matte\">\\[x=18\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=18\\).</p></div></div></div>",
     "id": "2.599",
     "miniräknare": true,
     "geogebra": false,
@@ -14697,7 +14697,7 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "Låt \\(x=15\\). Hur många nya medlemmar kommer den tolfte månaden?",
         "t": "<p>Ett nytt gym får 26 nya medlemmar den första månaden. Enligt en prognos ökar antalet <em>nya</em> medlemmar med \\(x\\) varje månad: andra månaden kommer \\(26+x\\) nya medlemmar, tredje månaden \\(26+2x\\) och så vidare. Ingen slutar.</p><p>Låt \\(x=15\\). Hur många nya medlemmar kommer den tolfte månaden?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[a_{12}=26+11\\cdot15=191\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 191</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Aritmetisk talföljd: \\(a_n=a_1+(n-1)d\\)</p><div class=\"facit-matte\">\\[a_{12}=26+11\\cdot15=191\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 191 nya medlemmar.</p></div>",
         "ledtrad": "<p>Hur många ökningar med \\(x\\) har skett till månad 12?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -14707,7 +14707,7 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "Låt \\(x=15\\). Hur många medlemmar har gymmet efter 12 månader?",
         "t": "<p>Ett nytt gym får 26 nya medlemmar den första månaden. Enligt en prognos ökar antalet <em>nya</em> medlemmar med \\(x\\) varje månad: andra månaden kommer \\(26+x\\) nya medlemmar, tredje månaden \\(26+2x\\) och så vidare. Ingen slutar.</p><p>Låt \\(x=15\\). Hur många medlemmar har gymmet efter 12 månader?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(a_{12}=26+11\\cdot15=191\\) och \\(S_{12}=\\dfrac{12(26+191)}{2}=1\\,302\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 302</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm antalet nya medlemmar månad 12</p><div class=\"facit-matte\">\\[a_{12}=26+11\\cdot15=191\\]</div></li><li><p class=\"facit-rubrik\">Aritmetisk summa: \\(S_n=\\frac{n(a_1+a_n)}{2}\\)</p><div class=\"facit-matte\">\\[S_{12}=\\frac{12(26+191)}{2}=1\\,302\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 302 medlemmar.</p></div>",
         "ledtrad": "<p>Antalet medlemmar är summan av alla nya medlemmar.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -14717,14 +14717,14 @@ window.BANKMATF1 = [
         "etikett": "c",
         "fraga": "Gymmet behöver 1 500 medlemmar efter 12 månader. Hur stort måste \\(x\\) vara?",
         "t": "<p>Ett nytt gym får 26 nya medlemmar den första månaden. Enligt en prognos ökar antalet <em>nya</em> medlemmar med \\(x\\) varje månad: andra månaden kommer \\(26+x\\) nya medlemmar, tredje månaden \\(26+2x\\) och så vidare. Ingen slutar.</p><p>Gymmet behöver 1 500 medlemmar efter 12 månader. Hur stort måste \\(x\\) vara?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[S_{12}=\\dfrac{12(26+26+11x)}{2}=6(52+11x)\\].</div></li><li><div class=\"facit-matte\">\\[6(52+11x)=1\\,500\\iff 52+11x=250\\iff x=18\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=18\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Teckna antalet nya medlemmar månad 12</p><div class=\"facit-matte\">\\[a_{12}=26+11x\\]</div></li><li><p class=\"facit-rubrik\">Aritmetisk summa: \\(S_n=\\frac{n(a_1+a_n)}{2}\\)</p><div class=\"facit-matte\">\\[S_{12}=\\frac{12(26+26+11x)}{2}=6(52+11x)\\]</div></li><li><p class=\"facit-rubrik\">Lös ekvationen \\(S_{12}=1\\,500\\)</p><div class=\"facit-matte\">\\[6(52+11x)=1\\,500\\]</div><div class=\"facit-matte\">\\[52+11x=250\\]</div><div class=\"facit-matte\">\\[x=18\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=18\\).</p></div>",
         "ledtrad": "<p>Skriv summan efter 12 månader uttryckt i \\(x\\).</p>",
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Antalet nya medlemmar per månad bildar en aritmetisk talföljd.</p>",
+    "ledtrad": "<p>Vilken sorts talföljd bildar antalet nya medlemmar per månad?</p>",
     "traningsniva": 3
   },
   {
@@ -14734,7 +14734,7 @@ window.BANKMATF1 = [
     "typ": "antal rader och summa",
     "poang": "3/0/0",
     "t": "<p>Ett sluttande tak har takpannor i horisontella rader. Den översta raden har 28 takpannor, och varje rad nedanför har 4 takpannor fler än raden ovanför. Den nedersta raden har 96 takpannor.</p><ol type=\"a\"><li>Hur många rader har taket?</li><li>Hur många takpannor finns det på taket?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[96=28+(n-1)\\cdot4\\iff n-1=17\\iff n=18\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 18 rader</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Antalet rader:</p><div class=\"facit-matte\">\\[96=28+(n-1)\\cdot4\\Rightarrow n=18\\].</div></div></li><li><div class=\"facit-matte\">\\[S_{18}=\\dfrac{18(28+96)}{2}=1\\,116\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 116 takpannor</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Aritmetisk talföljd: \\(a_n=a_1+(n-1)d\\)</p><div class=\"facit-matte\">\\[96=28+(n-1)\\cdot4\\]</div><div class=\"facit-matte\">\\[n-1=17\\]</div><div class=\"facit-matte\">\\[n=18\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 18 rader.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm antalet rader</p><div class=\"facit-matte\">\\[96=28+(n-1)\\cdot4\\]</div><div class=\"facit-matte\">\\[n=18\\]</div></li><li><p class=\"facit-rubrik\">Aritmetisk summa: \\(S_n=\\frac{n(a_1+a_n)}{2}\\)</p><div class=\"facit-matte\">\\[S_{18}=\\frac{18(28+96)}{2}=1\\,116\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 116 takpannor.</p></div></div></div>",
     "id": "2.601",
     "miniräknare": true,
     "geogebra": false,
@@ -14768,7 +14768,7 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "Hur många rader har taket?",
         "t": "<p>Ett sluttande tak har takpannor i horisontella rader. Den översta raden har 28 takpannor, och varje rad nedanför har 4 takpannor fler än raden ovanför. Den nedersta raden har 96 takpannor.</p><p>Hur många rader har taket?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[96=28+(n-1)\\cdot4\\iff n-1=17\\iff n=18\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 18 rader</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Aritmetisk talföljd: \\(a_n=a_1+(n-1)d\\)</p><div class=\"facit-matte\">\\[96=28+(n-1)\\cdot4\\]</div><div class=\"facit-matte\">\\[n-1=17\\]</div><div class=\"facit-matte\">\\[n=18\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 18 rader.</p></div>",
         "ledtrad": "<p>Använd \\(a_n=a_1+(n-1)d\\) och lös ut \\(n\\).</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -14778,14 +14778,14 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "Hur många takpannor finns det på taket?",
         "t": "<p>Ett sluttande tak har takpannor i horisontella rader. Den översta raden har 28 takpannor, och varje rad nedanför har 4 takpannor fler än raden ovanför. Den nedersta raden har 96 takpannor.</p><p>Hur många takpannor finns det på taket?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Antalet rader:</p><div class=\"facit-matte\">\\[96=28+(n-1)\\cdot4\\Rightarrow n=18\\].</div></div></li><li><div class=\"facit-matte\">\\[S_{18}=\\dfrac{18(28+96)}{2}=1\\,116\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 116 takpannor</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm antalet rader</p><div class=\"facit-matte\">\\[96=28+(n-1)\\cdot4\\]</div><div class=\"facit-matte\">\\[n=18\\]</div></li><li><p class=\"facit-rubrik\">Aritmetisk summa: \\(S_n=\\frac{n(a_1+a_n)}{2}\\)</p><div class=\"facit-matte\">\\[S_{18}=\\frac{18(28+96)}{2}=1\\,116\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 116 takpannor.</p></div>",
         "ledtrad": "<p>Du behöver antalet rader för att använda summaformeln.</p>",
         "niva": "E",
         "poang": "2/0/0",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>Antalet takpannor per rad bildar en aritmetisk talföljd.</p>",
+    "ledtrad": "<p>Hur mycket ökar antalet takpannor per rad? Hur många steg är det till den nedersta raden?</p>",
     "traningsniva": 2
   },
   {
@@ -14795,7 +14795,7 @@ window.BANKMATF1 = [
     "typ": "födelsedagspengar som aritmetisk summa",
     "poang": "2/2/0",
     "t": "<p>William fick pengar av sin farbror på varje födelsedag från och med 13-årsdagen. Första gången fick han 750 kr, och varje följande födelsedag fick han 150 kr mer än året före.</p><ol type=\"a\"><li>Hur mycket fick William när han fyllde 18 år?</li><li>Hur mycket hade William fått totalt när han fyllde 18 år?</li><li>Sista gången William fick pengar var på hans \\(k\\)-årsdag. Han hade då fått 30 000 kr totalt. Bestäm \\(k\\).</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>18-årsdagen är den sjätte gången:</p><div class=\"facit-matte\">\\[a_6=750+5\\cdot150=1\\,500\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 500 kr</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>Sex belopp från 750 kr till \\(750+5\\cdot150=1\\,500\\) kr: \\(S_6=\\dfrac{6(750+1\\,500)}{2}=6\\,750\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 750 kr</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>Efter \\(n\\) gånger: \\(a_n=750+150(n-1)=150n+600\\) och \\(S_n=\\dfrac{n(750+150n+600)}{2}=75n^2+675n\\).</p></li><li><div class=\"facit-matte\">\\[75n^2+675n=30\\,000\\]\\[\\iff n^2+9n-400=0\\]\\[\\iff n=-4{,}5+\\sqrt{20{,}25+400}\\]\\[n=-4{,}5+20{,}5=16\\].</div></li><li><p>Den sextonde gången var på 28-årsdagen, eftersom första gången var 13-årsdagen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=28\\)</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Aritmetisk talföljd: \\(a_n=a_1+(n-1)d\\)</p><p>Den första gången var på 13-årsdagen. 18-årsdagen är därför den sjätte gången.</p><div class=\"facit-matte\">\\[a_6=750+5\\cdot150=1\\,500\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 500 kr.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm det sista beloppet</p><p>Från 13-årsdagen till 18-årsdagen är det sex belopp.</p><div class=\"facit-matte\">\\[a_6=750+5\\cdot150=1\\,500\\]</div></li><li><p class=\"facit-rubrik\">Aritmetisk summa: \\(S_n=\\frac{n(a_1+a_n)}{2}\\)</p><div class=\"facit-matte\">\\[S_6=\\frac{6(750+1\\,500)}{2}=6\\,750\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 750 kr.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Teckna det \\(n\\):te beloppet</p><div class=\"facit-matte\">\\[a_n=750+(n-1)\\cdot150=150n+600\\]</div></li><li><p class=\"facit-rubrik\">Aritmetisk summa: \\(S_n=\\frac{n(a_1+a_n)}{2}\\)</p><div class=\"facit-matte\">\\[S_n=\\frac{n(750+150n+600)}{2}=75n^2+675n\\]</div></li><li><p class=\"facit-rubrik\">Lös ekvationen \\(S_n=30\\,000\\)</p><div class=\"facit-matte\">\\[n^2+9n-400=0\\]</div><div class=\"facit-matte\">\\[n=-4{,}5\\pm\\sqrt{4{,}5^2+400}=-4{,}5\\pm20{,}5\\]</div><div class=\"facit-matte\">\\[n_1=16\\qquad n_2=-25\\]</div><p>Antalet belopp är positivt, så \\(n=16\\).</p></li><li><p class=\"facit-rubrik\">Bestäm åldern</p><p>Den första gången var han 13 år. Den sextonde gången är 15 år senare.</p><div class=\"facit-matte\">\\[k=13+15=28\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=28\\).</p></div></div></div>",
     "id": "2.602",
     "miniräknare": true,
     "geogebra": false,
@@ -14838,7 +14838,7 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "Hur mycket fick William när han fyllde 18 år?",
         "t": "<p>William fick pengar av sin farbror på varje födelsedag från och med 13-årsdagen. Första gången fick han 750 kr, och varje följande födelsedag fick han 150 kr mer än året före.</p><p>Hur mycket fick William när han fyllde 18 år?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>18-årsdagen är den sjätte gången:</p><div class=\"facit-matte\">\\[a_6=750+5\\cdot150=1\\,500\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 500 kr</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Aritmetisk talföljd: \\(a_n=a_1+(n-1)d\\)</p><p>Den första gången var på 13-årsdagen. 18-årsdagen är därför den sjätte gången.</p><div class=\"facit-matte\">\\[a_6=750+5\\cdot150=1\\,500\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 500 kr.</p></div>",
         "ledtrad": "<p>Vilken gång i ordningen är 18-årsdagen?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -14848,7 +14848,7 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "Hur mycket hade William fått totalt när han fyllde 18 år?",
         "t": "<p>William fick pengar av sin farbror på varje födelsedag från och med 13-årsdagen. Första gången fick han 750 kr, och varje följande födelsedag fick han 150 kr mer än året före.</p><p>Hur mycket hade William fått totalt när han fyllde 18 år?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Sex belopp från 750 kr till \\(750+5\\cdot150=1\\,500\\) kr: \\(S_6=\\dfrac{6(750+1\\,500)}{2}=6\\,750\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 750 kr</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm det sista beloppet</p><p>Från 13-årsdagen till 18-årsdagen är det sex belopp.</p><div class=\"facit-matte\">\\[a_6=750+5\\cdot150=1\\,500\\]</div></li><li><p class=\"facit-rubrik\">Aritmetisk summa: \\(S_n=\\frac{n(a_1+a_n)}{2}\\)</p><div class=\"facit-matte\">\\[S_6=\\frac{6(750+1\\,500)}{2}=6\\,750\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 750 kr.</p></div>",
         "ledtrad": "<p>Hur många belopp har han fått, och vilket var det sista?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -14858,14 +14858,14 @@ window.BANKMATF1 = [
         "etikett": "c",
         "fraga": "Sista gången William fick pengar var på hans \\(k\\)-årsdag. Han hade då fått 30 000 kr totalt. Bestäm \\(k\\).",
         "t": "<p>William fick pengar av sin farbror på varje födelsedag från och med 13-årsdagen. Första gången fick han 750 kr, och varje följande födelsedag fick han 150 kr mer än året före.</p><p>Sista gången William fick pengar var på hans \\(k\\)-årsdag. Han hade då fått 30 000 kr totalt. Bestäm \\(k\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Efter \\(n\\) gånger: \\(a_n=750+150(n-1)=150n+600\\) och \\(S_n=\\dfrac{n(750+150n+600)}{2}=75n^2+675n\\).</p></li><li><div class=\"facit-matte\">\\[75n^2+675n=30\\,000\\]\\[\\iff n^2+9n-400=0\\]\\[\\iff n=-4{,}5+\\sqrt{20{,}25+400}\\]\\[n=-4{,}5+20{,}5=16\\].</div></li><li><p>Den sextonde gången var på 28-årsdagen, eftersom första gången var 13-årsdagen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=28\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Teckna det \\(n\\):te beloppet</p><div class=\"facit-matte\">\\[a_n=750+(n-1)\\cdot150=150n+600\\]</div></li><li><p class=\"facit-rubrik\">Aritmetisk summa: \\(S_n=\\frac{n(a_1+a_n)}{2}\\)</p><div class=\"facit-matte\">\\[S_n=\\frac{n(750+150n+600)}{2}=75n^2+675n\\]</div></li><li><p class=\"facit-rubrik\">Lös ekvationen \\(S_n=30\\,000\\)</p><div class=\"facit-matte\">\\[n^2+9n-400=0\\]</div><div class=\"facit-matte\">\\[n=-4{,}5\\pm\\sqrt{4{,}5^2+400}=-4{,}5\\pm20{,}5\\]</div><div class=\"facit-matte\">\\[n_1=16\\qquad n_2=-25\\]</div><p>Antalet belopp är positivt, så \\(n=16\\).</p></li><li><p class=\"facit-rubrik\">Bestäm åldern</p><p>Den första gången var han 13 år. Den sextonde gången är 15 år senare.</p><div class=\"facit-matte\">\\[k=13+15=28\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=28\\).</p></div>",
         "ledtrad": "<p>Bestäm först hur många gånger han fick pengar. Vilken ålder motsvarar det?</p>",
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 4
       }
     ],
-    "ledtrad": "<p>Beloppen bildar en aritmetisk talföljd som börjar vid 13 års ålder.</p>",
+    "ledtrad": "<p>Vilken gång i ordningen får han pengar när han fyller 18 år?</p>",
     "traningsniva": 4
   },
   {
@@ -14875,7 +14875,7 @@ window.BANKMATF1 = [
     "typ": "aritmetisk modell över årtal",
     "poang": "2/2/0",
     "t": "<p>En kommun hade ett bostadsprogram från år 2001 till och med år 2025. Antalet nya bostäder per år bildar en aritmetisk talföljd. År 2012 byggdes 760 bostäder och år 2025 byggdes 240 bostäder.</p><ol type=\"a\"><li>Hur många bostäder byggdes år 2001?</li><li>Hur många bostäder byggdes totalt under perioden 2001–2025?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Låt år 2001 vara</p><div class=\"facit-matte\">\\[n=1\\].</div></div></li><li><p>Då är 2012 \\(n=12\\) och 2025 \\(n=25\\).</p></li><li><p>\\(13d=240-760\\iff d=-40\\), så \\(a_1=a_{12}-11d=760+440=1\\,200\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 200 bostäder</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>Med 2001 som \\(n=1\\): \\(d=\\dfrac{240-760}{25-12}=-40\\) och \\(a_1=760-11\\cdot(-40)=1\\,200\\).</p></li><li><div class=\"facit-matte\">\\[S_{25}=\\dfrac{25(1\\,200+240)}{2}=18\\,000\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 18 000 bostäder</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från år 2012 till år 2025 är det 13 steg</p><div class=\"facit-matte\">\\[13d=240-760=-520\\]</div><div class=\"facit-matte\">\\[d=-40\\]</div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gå 11 steg bakåt från år 2012</p><div class=\"facit-matte\">\\[a_1=760-11\\cdot(-40)=1\\,200\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 200 bostäder.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm antalet bostäder år 2001</p><div class=\"facit-matte\">\\[a_1=760-11\\cdot(-40)=1\\,200\\]</div></li><li><p class=\"facit-rubrik\">Aritmetisk summa: \\(S_n=\\frac{n(a_1+a_n)}{2}\\)</p><p>Perioden 2001–2025 är 25 år.</p><div class=\"facit-matte\">\\[S_{25}=\\frac{25(1\\,200+240)}{2}=18\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 18 000 bostäder.</p></div></div></div>",
     "id": "2.604",
     "miniräknare": true,
     "geogebra": false,
@@ -14909,7 +14909,7 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "Hur många bostäder byggdes år 2001?",
         "t": "<p>En kommun hade ett bostadsprogram från år 2001 till och med år 2025. Antalet nya bostäder per år bildar en aritmetisk talföljd. År 2012 byggdes 760 bostäder och år 2025 byggdes 240 bostäder.</p><p>Hur många bostäder byggdes år 2001?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Låt år 2001 vara</p><div class=\"facit-matte\">\\[n=1\\].</div></div></li><li><p>Då är 2012 \\(n=12\\) och 2025 \\(n=25\\).</p></li><li><p>\\(13d=240-760\\iff d=-40\\), så \\(a_1=a_{12}-11d=760+440=1\\,200\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 200 bostäder</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från år 2012 till år 2025 är det 13 steg</p><div class=\"facit-matte\">\\[13d=240-760=-520\\]</div><div class=\"facit-matte\">\\[d=-40\\]</div></li><li><p class=\"facit-rubrik\">Gå 11 steg bakåt från år 2012</p><div class=\"facit-matte\">\\[a_1=760-11\\cdot(-40)=1\\,200\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 200 bostäder.</p></div>",
         "ledtrad": "<p>Numrera åren så att 2001 är \\(n=1\\). Vilka termnummer har 2012 och 2025?</p>",
         "niva": "E",
         "poang": "1/1/0",
@@ -14919,14 +14919,14 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "Hur många bostäder byggdes totalt under perioden 2001–2025?",
         "t": "<p>En kommun hade ett bostadsprogram från år 2001 till och med år 2025. Antalet nya bostäder per år bildar en aritmetisk talföljd. År 2012 byggdes 760 bostäder och år 2025 byggdes 240 bostäder.</p><p>Hur många bostäder byggdes totalt under perioden 2001–2025?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Med 2001 som \\(n=1\\): \\(d=\\dfrac{240-760}{25-12}=-40\\) och \\(a_1=760-11\\cdot(-40)=1\\,200\\).</p></li><li><div class=\"facit-matte\">\\[S_{25}=\\dfrac{25(1\\,200+240)}{2}=18\\,000\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 18 000 bostäder</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från år 2012 till år 2025 är det 13 steg</p><div class=\"facit-matte\">\\[13d=240-760=-520\\]</div><div class=\"facit-matte\">\\[d=-40\\]</div></li><li><p class=\"facit-rubrik\">Bestäm antalet bostäder år 2001</p><div class=\"facit-matte\">\\[a_1=760-11\\cdot(-40)=1\\,200\\]</div></li><li><p class=\"facit-rubrik\">Aritmetisk summa: \\(S_n=\\frac{n(a_1+a_n)}{2}\\)</p><p>Perioden 2001–2025 är 25 år.</p><div class=\"facit-matte\">\\[S_{25}=\\frac{25(1\\,200+240)}{2}=18\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 18 000 bostäder.</p></div>",
         "ledtrad": "<p>Du behöver första och sista termen samt antalet år.</p>",
         "niva": "C",
         "poang": "1/1/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Låt år 2001 vara term nummer 1.</p>",
+    "ledtrad": "<p>Numrera åren. Hur många steg är det mellan de två år som du känner till?</p>",
     "traningsniva": 3
   },
   {
@@ -14936,7 +14936,7 @@ window.BANKMATF1 = [
     "typ": "jämföra inkomstmodeller",
     "poang": "2/5/0",
     "t": "<p>Johanna säljer jultidningar varje år. Första året tjänar hon 18 000 kr, och sedan ökar inkomsten med 1 800 kr per år. Det \\(N\\):te året tjänar hon 36 000 kr, och därefter tjänar hon 36 000 kr varje år.</p><p>Johan börjar sälja samtidigt. Han tjänar \\(L\\) kr första året och 1 000 kr mer för varje år. Det femtonde året tjänar han 36 000 kr.</p><ol type=\"a\"><li>Bestäm \\(N\\).</li><li>Hur mycket tjänar Johanna totalt under de år då inkomsten ökar, alltså till och med det år hon första gången tjänar 36 000 kr?</li><li>Vilket år tjänar Johanna och Johan lika mycket för första gången?</li><li>Hur stor är skillnaden i total inkomst mellan Johanna och Johan efter 15 år?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[18\\,000+(N-1)\\cdot1\\,800=36\\,000\\iff N-1=10\\iff N=11\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(N=11\\)</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[36\\,000=18\\,000+(N-1)\\cdot1\\,800\\Rightarrow N=11\\].</div></li><li><div class=\"facit-matte\">\\[S_{11}=\\dfrac{11(18\\,000+36\\,000)}{2}=297\\,000\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 297 000 kr</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Johan:</p><div class=\"facit-matte\">\\[L+14\\cdot1\\,000=36\\,000\\Rightarrow L=22\\,000\\].</div></div></li><li><p>År \\(n\\) (före år 11): \\(18\\,000+1\\,800(n-1)=22\\,000+1\\,000(n-1)\\iff 800(n-1)=4\\,000\\iff n=6\\).</p></li><li><p>Båda tjänar 27 000 kr det året.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> år 6</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>Johanna: de första 11 åren \\(\\dfrac{11(18\\,000+36\\,000)}{2}=297\\,000\\) kr, sedan \\(4\\cdot36\\,000=144\\,000\\) kr.</p></li><li><p>Totalt 441 000 kr.</p></li><li><p>Johan: \\(L=36\\,000-14\\cdot1\\,000=22\\,000\\) och \\(S_{15}=\\dfrac{15(22\\,000+36\\,000)}{2}=435\\,000\\) kr.</p></li><li><div class=\"facit-matte\">\\[441\\,000-435\\,000=6\\,000\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 000 kr (Johanna har tjänat mer)</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Aritmetisk talföljd: \\(a_n=a_1+(n-1)d\\)</p><div class=\"facit-matte\">\\[36\\,000=18\\,000+(N-1)\\cdot1\\,800\\]</div><div class=\"facit-matte\">\\[N-1=10\\]</div><div class=\"facit-matte\">\\[N=11\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(N=11\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm hur många år inkomsten ökar</p><div class=\"facit-matte\">\\[36\\,000=18\\,000+(N-1)\\cdot1\\,800\\]</div><div class=\"facit-matte\">\\[N=11\\]</div></li><li><p class=\"facit-rubrik\">Aritmetisk summa: \\(S_n=\\frac{n(a_1+a_n)}{2}\\)</p><div class=\"facit-matte\">\\[S_{11}=\\frac{11(18\\,000+36\\,000)}{2}=297\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 297 000 kr.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm Johans inkomst första året</p><div class=\"facit-matte\">\\[L+14\\cdot1\\,000=36\\,000\\]</div><div class=\"facit-matte\">\\[L=22\\,000\\]</div></li><li><p class=\"facit-rubrik\">Inkomsterna år \\(n\\) är lika</p><div class=\"facit-matte\">\\[18\\,000+1\\,800(n-1)=22\\,000+1\\,000(n-1)\\]</div><div class=\"facit-matte\">\\[800(n-1)=4\\,000\\]</div><div class=\"facit-matte\">\\[n=6\\]</div><p>Johannas inkomst ökar fram till år 11, så uttrycket gäller år 6. Båda tjänar 27 000 kr det året.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> År 6.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela upp Johannas inkomst i två perioder</p><p>Inkomsten ökar de första 11 åren. Därefter är den 36 000 kr i 4 år.</p><div class=\"facit-matte\">\\[\\frac{11(18\\,000+36\\,000)}{2}+4\\cdot36\\,000=441\\,000\\]</div></li><li><p class=\"facit-rubrik\">Beräkna Johans summa</p><div class=\"facit-matte\">\\[L=36\\,000-14\\cdot1\\,000=22\\,000\\]</div><div class=\"facit-matte\">\\[S_{15}=\\frac{15(22\\,000+36\\,000)}{2}=435\\,000\\]</div></li><li><p class=\"facit-rubrik\">Jämför summorna</p><div class=\"facit-matte\">\\[441\\,000-435\\,000=6\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Johanna har tjänat 6 000 kr mer.</p></div></div></div>",
     "id": "2.605",
     "miniräknare": true,
     "geogebra": false,
@@ -14985,7 +14985,7 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "Bestäm \\(N\\).",
         "t": "<p>Johanna säljer jultidningar varje år. Första året tjänar hon 18 000 kr, och sedan ökar inkomsten med 1 800 kr per år. Det \\(N\\):te året tjänar hon 36 000 kr, och därefter tjänar hon 36 000 kr varje år.</p><p>Johan börjar sälja samtidigt. Han tjänar \\(L\\) kr första året och 1 000 kr mer för varje år. Det femtonde året tjänar han 36 000 kr.</p><p>Bestäm \\(N\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[18\\,000+(N-1)\\cdot1\\,800=36\\,000\\iff N-1=10\\iff N=11\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(N=11\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Aritmetisk talföljd: \\(a_n=a_1+(n-1)d\\)</p><div class=\"facit-matte\">\\[36\\,000=18\\,000+(N-1)\\cdot1\\,800\\]</div><div class=\"facit-matte\">\\[N-1=10\\]</div><div class=\"facit-matte\">\\[N=11\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(N=11\\).</p></div>",
         "ledtrad": "<p>Använd \\(a_N=a_1+(N-1)d\\).</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -14995,7 +14995,7 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "Hur mycket tjänar Johanna totalt under de år då inkomsten ökar, alltså till och med det år hon första gången tjänar 36 000 kr?",
         "t": "<p>Johanna säljer jultidningar varje år. Första året tjänar hon 18 000 kr, och sedan ökar inkomsten med 1 800 kr per år. Det \\(N\\):te året tjänar hon 36 000 kr, och därefter tjänar hon 36 000 kr varje år.</p><p>Johan börjar sälja samtidigt. Han tjänar \\(L\\) kr första året och 1 000 kr mer för varje år. Det femtonde året tjänar han 36 000 kr.</p><p>Hur mycket tjänar Johanna totalt under de år då inkomsten ökar, alltså till och med det år hon första gången tjänar 36 000 kr?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[36\\,000=18\\,000+(N-1)\\cdot1\\,800\\Rightarrow N=11\\].</div></li><li><div class=\"facit-matte\">\\[S_{11}=\\dfrac{11(18\\,000+36\\,000)}{2}=297\\,000\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 297 000 kr</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm hur många år inkomsten ökar</p><div class=\"facit-matte\">\\[36\\,000=18\\,000+(N-1)\\cdot1\\,800\\]</div><div class=\"facit-matte\">\\[N=11\\]</div></li><li><p class=\"facit-rubrik\">Aritmetisk summa: \\(S_n=\\frac{n(a_1+a_n)}{2}\\)</p><div class=\"facit-matte\">\\[S_{11}=\\frac{11(18\\,000+36\\,000)}{2}=297\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 297 000 kr.</p></div>",
         "ledtrad": "<p>Hur många år ökar inkomsten? Använd sedan summaformeln.</p>",
         "niva": "E",
         "poang": "1/1/0",
@@ -15005,7 +15005,7 @@ window.BANKMATF1 = [
         "etikett": "c",
         "fraga": "Vilket år tjänar Johanna och Johan lika mycket för första gången?",
         "t": "<p>Johanna säljer jultidningar varje år. Första året tjänar hon 18 000 kr, och sedan ökar inkomsten med 1 800 kr per år. Det \\(N\\):te året tjänar hon 36 000 kr, och därefter tjänar hon 36 000 kr varje år.</p><p>Johan börjar sälja samtidigt. Han tjänar \\(L\\) kr första året och 1 000 kr mer för varje år. Det femtonde året tjänar han 36 000 kr.</p><p>Vilket år tjänar Johanna och Johan lika mycket för första gången?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Johan:</p><div class=\"facit-matte\">\\[L+14\\cdot1\\,000=36\\,000\\Rightarrow L=22\\,000\\].</div></div></li><li><p>År \\(n\\) (före år 11): \\(18\\,000+1\\,800(n-1)=22\\,000+1\\,000(n-1)\\iff 800(n-1)=4\\,000\\iff n=6\\).</p></li><li><p>Båda tjänar 27 000 kr det året.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> år 6</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm Johans inkomst första året</p><div class=\"facit-matte\">\\[L+14\\cdot1\\,000=36\\,000\\]</div><div class=\"facit-matte\">\\[L=22\\,000\\]</div></li><li><p class=\"facit-rubrik\">Inkomsterna år \\(n\\) är lika</p><div class=\"facit-matte\">\\[18\\,000+1\\,800(n-1)=22\\,000+1\\,000(n-1)\\]</div><div class=\"facit-matte\">\\[800(n-1)=4\\,000\\]</div><div class=\"facit-matte\">\\[n=6\\]</div><p>Johannas inkomst ökar fram till år 11, så uttrycket gäller år 6. Båda tjänar 27 000 kr det året.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> År 6.</p></div>",
         "ledtrad": "<p>Bestäm först \\(L\\). Sätt sedan uttrycken för årsinkomsten år \\(n\\) lika.</p>",
         "niva": "C",
         "poang": "0/2/0",
@@ -15015,14 +15015,14 @@ window.BANKMATF1 = [
         "etikett": "d",
         "fraga": "Hur stor är skillnaden i total inkomst mellan Johanna och Johan efter 15 år?",
         "t": "<p>Johanna säljer jultidningar varje år. Första året tjänar hon 18 000 kr, och sedan ökar inkomsten med 1 800 kr per år. Det \\(N\\):te året tjänar hon 36 000 kr, och därefter tjänar hon 36 000 kr varje år.</p><p>Johan börjar sälja samtidigt. Han tjänar \\(L\\) kr första året och 1 000 kr mer för varje år. Det femtonde året tjänar han 36 000 kr.</p><p>Hur stor är skillnaden i total inkomst mellan Johanna och Johan efter 15 år?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Johanna: de första 11 åren \\(\\dfrac{11(18\\,000+36\\,000)}{2}=297\\,000\\) kr, sedan \\(4\\cdot36\\,000=144\\,000\\) kr.</p></li><li><p>Totalt 441 000 kr.</p></li><li><p>Johan: \\(L=36\\,000-14\\cdot1\\,000=22\\,000\\) och \\(S_{15}=\\dfrac{15(22\\,000+36\\,000)}{2}=435\\,000\\) kr.</p></li><li><div class=\"facit-matte\">\\[441\\,000-435\\,000=6\\,000\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 000 kr (Johanna har tjänat mer)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela upp Johannas inkomst i två perioder</p><p>Inkomsten ökar de första 11 åren. Därefter är den 36 000 kr i 4 år.</p><div class=\"facit-matte\">\\[\\frac{11(18\\,000+36\\,000)}{2}+4\\cdot36\\,000=441\\,000\\]</div></li><li><p class=\"facit-rubrik\">Beräkna Johans summa</p><div class=\"facit-matte\">\\[L=36\\,000-14\\cdot1\\,000=22\\,000\\]</div><div class=\"facit-matte\">\\[S_{15}=\\frac{15(22\\,000+36\\,000)}{2}=435\\,000\\]</div></li><li><p class=\"facit-rubrik\">Jämför summorna</p><div class=\"facit-matte\">\\[441\\,000-435\\,000=6\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Johanna har tjänat 6 000 kr mer.</p></div>",
         "ledtrad": "<p>Johannas inkomst ökar bara fram till ett visst år. Dela upp hennes summa i två delar.</p>",
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 4
       }
     ],
-    "ledtrad": "<p>Båda inkomsterna bildar aritmetiska talföljder, men Johannas slutar öka efter ett tag.</p>",
+    "ledtrad": "<p>Dela upp Johannas inkomst i två perioder. Vilken sorts talföljd bildar Johans inkomster?</p>",
     "traningsniva": 4
   },
   {
@@ -15032,7 +15032,7 @@ window.BANKMATF1 = [
     "typ": "mönster med tändstickor",
     "poang": "2/2/0",
     "t": "<span class=\"fig\"><svg width=\"360\" height=\"150\" viewBox=\"0 0 360 150\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Tre figurer av tändstickor formade som hus i rad: ett, två och tre hus.\"><line x1=\"22\" y1=\"112\" x2=\"22\" y2=\"79\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"22\" cy=\"79\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"25\" y1=\"112\" x2=\"55\" y2=\"112\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"55\" cy=\"112\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"25\" y1=\"76\" x2=\"55\" y2=\"76\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"55\" cy=\"76\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"58\" y1=\"112\" x2=\"58\" y2=\"79\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"58\" cy=\"79\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"24\" y1=\"74\" x2=\"39.0\" y2=\"52\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"39.0\" cy=\"52\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"56\" y1=\"74\" x2=\"41.0\" y2=\"52\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"41.0\" cy=\"52\" r=\"3.2\" fill=\"#c0392b\"/><text x=\"40.0\" y=\"138\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">Figur 1</text><line x1=\"104\" y1=\"112\" x2=\"104\" y2=\"79\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"104\" cy=\"79\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"107\" y1=\"112\" x2=\"137\" y2=\"112\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"137\" cy=\"112\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"107\" y1=\"76\" x2=\"137\" y2=\"76\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"137\" cy=\"76\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"140\" y1=\"112\" x2=\"140\" y2=\"79\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"140\" cy=\"79\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"106\" y1=\"74\" x2=\"121.0\" y2=\"52\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"121.0\" cy=\"52\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"138\" y1=\"74\" x2=\"123.0\" y2=\"52\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"123.0\" cy=\"52\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"143\" y1=\"112\" x2=\"173\" y2=\"112\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"173\" cy=\"112\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"143\" y1=\"76\" x2=\"173\" y2=\"76\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"173\" cy=\"76\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"176\" y1=\"112\" x2=\"176\" y2=\"79\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"176\" cy=\"79\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"142\" y1=\"74\" x2=\"157.0\" y2=\"52\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"157.0\" cy=\"52\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"174\" y1=\"74\" x2=\"159.0\" y2=\"52\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"159.0\" cy=\"52\" r=\"3.2\" fill=\"#c0392b\"/><text x=\"140.0\" y=\"138\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">Figur 2</text><line x1=\"222\" y1=\"112\" x2=\"222\" y2=\"79\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"222\" cy=\"79\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"225\" y1=\"112\" x2=\"255\" y2=\"112\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"255\" cy=\"112\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"225\" y1=\"76\" x2=\"255\" y2=\"76\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"255\" cy=\"76\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"258\" y1=\"112\" x2=\"258\" y2=\"79\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"258\" cy=\"79\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"224\" y1=\"74\" x2=\"239.0\" y2=\"52\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"239.0\" cy=\"52\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"256\" y1=\"74\" x2=\"241.0\" y2=\"52\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"241.0\" cy=\"52\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"261\" y1=\"112\" x2=\"291\" y2=\"112\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"291\" cy=\"112\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"261\" y1=\"76\" x2=\"291\" y2=\"76\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"291\" cy=\"76\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"294\" y1=\"112\" x2=\"294\" y2=\"79\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"294\" cy=\"79\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"260\" y1=\"74\" x2=\"275.0\" y2=\"52\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"275.0\" cy=\"52\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"292\" y1=\"74\" x2=\"277.0\" y2=\"52\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"277.0\" cy=\"52\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"297\" y1=\"112\" x2=\"327\" y2=\"112\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"327\" cy=\"112\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"297\" y1=\"76\" x2=\"327\" y2=\"76\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"327\" cy=\"76\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"330\" y1=\"112\" x2=\"330\" y2=\"79\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"330\" cy=\"79\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"296\" y1=\"74\" x2=\"311.0\" y2=\"52\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"311.0\" cy=\"52\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"328\" y1=\"74\" x2=\"313.0\" y2=\"52\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"313.0\" cy=\"52\" r=\"3.2\" fill=\"#c0392b\"/><text x=\"276.0\" y=\"138\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">Figur 3</text></svg></span><p>Olof bygger hus av tändstickor. Figur 1 består av 6 tändstickor, figur 2 av 11 och figur 3 av 16, och så vidare enligt samma mönster.</p><ol type=\"a\"><li>Hur många tändstickor behövs till figur 10?</li><li>Hur många tändstickor går det åt totalt till de tio första figurerna?</li><li>Olof har 1 200 tändstickor och bygger figur 1, figur 2, figur 3 och så vidare så länge tändstickorna räcker till en hel figur. Hur många hela figurer kan han bygga?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Varje nytt hus kräver 5 tändstickor, så</p><div class=\"facit-matte\">\\[a_n=6+5(n-1)=5n+1\\].</div></div></li><li><div class=\"facit-matte\">\\[a_{10}=51\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 51 tändstickor</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(a_{10}=6+9\\cdot5=51\\) och \\(S_{10}=\\dfrac{10(6+51)}{2}=285\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 285 tändstickor</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(a_k=5k+1\\) och \\(S_k=\\dfrac{k(6+5k+1)}{2}=\\dfrac{k(5k+7)}{2}\\).</p></li><li><p>Villkoret \\(S_k\\le1\\,200\\) ger \\(k(5k+7)\\le2\\,400\\).</p></li><li><p>\\(k=21\\): \\(21\\cdot112=2\\,352\\le2\\,400\\).</p></li><li><p>\\(k=22\\): \\(22\\cdot117=2\\,574\\gt2\\,400\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 21 figurer</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Aritmetisk talföljd: \\(a_n=a_1+(n-1)d\\)</p><p>Varje nytt hus kräver 5 tändstickor.</p><div class=\"facit-matte\">\\[a_{10}=6+9\\cdot5=51\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 51 tändstickor.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm antalet tändstickor i figur 10</p><div class=\"facit-matte\">\\[a_{10}=6+9\\cdot5=51\\]</div></li><li><p class=\"facit-rubrik\">Aritmetisk summa: \\(S_n=\\frac{n(a_1+a_n)}{2}\\)</p><div class=\"facit-matte\">\\[S_{10}=\\frac{10(6+51)}{2}=285\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 285 tändstickor.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Teckna antalet tändstickor i figur \\(n\\)</p><div class=\"facit-matte\">\\[a_n=6+(n-1)\\cdot5=5n+1\\]</div></li><li><p class=\"facit-rubrik\">Aritmetisk summa: \\(S_n=\\frac{n(a_1+a_n)}{2}\\)</p><div class=\"facit-matte\">\\[S_n=\\frac{n(6+5n+1)}{2}=\\frac{n(5n+7)}{2}\\]</div></li><li><p class=\"facit-rubrik\">Pröva heltal</p><div class=\"facit-matte\">\\[S_{21}=\\frac{21(5\\cdot21+7)}{2}=1\\,176\\]</div><div class=\"facit-matte\">\\[S_{22}=\\frac{22(5\\cdot22+7)}{2}=1\\,287\\]</div><p>De 1 200 tändstickorna räcker till 21 figurer men inte till 22.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 21 figurer.</p></div></div></div>",
     "id": "2.606",
     "miniräknare": true,
     "geogebra": false,
@@ -15070,7 +15070,7 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "Hur många tändstickor behövs till figur 10?",
         "t": "<span class=\"fig\"><svg width=\"360\" height=\"150\" viewBox=\"0 0 360 150\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Tre figurer av tändstickor formade som hus i rad: ett, två och tre hus.\"><line x1=\"22\" y1=\"112\" x2=\"22\" y2=\"79\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"22\" cy=\"79\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"25\" y1=\"112\" x2=\"55\" y2=\"112\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"55\" cy=\"112\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"25\" y1=\"76\" x2=\"55\" y2=\"76\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"55\" cy=\"76\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"58\" y1=\"112\" x2=\"58\" y2=\"79\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"58\" cy=\"79\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"24\" y1=\"74\" x2=\"39.0\" y2=\"52\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"39.0\" cy=\"52\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"56\" y1=\"74\" x2=\"41.0\" y2=\"52\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"41.0\" cy=\"52\" r=\"3.2\" fill=\"#c0392b\"/><text x=\"40.0\" y=\"138\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">Figur 1</text><line x1=\"104\" y1=\"112\" x2=\"104\" y2=\"79\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"104\" cy=\"79\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"107\" y1=\"112\" x2=\"137\" y2=\"112\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"137\" cy=\"112\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"107\" y1=\"76\" x2=\"137\" y2=\"76\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"137\" cy=\"76\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"140\" y1=\"112\" x2=\"140\" y2=\"79\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"140\" cy=\"79\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"106\" y1=\"74\" x2=\"121.0\" y2=\"52\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"121.0\" cy=\"52\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"138\" y1=\"74\" x2=\"123.0\" y2=\"52\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"123.0\" cy=\"52\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"143\" y1=\"112\" x2=\"173\" y2=\"112\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"173\" cy=\"112\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"143\" y1=\"76\" x2=\"173\" y2=\"76\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"173\" cy=\"76\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"176\" y1=\"112\" x2=\"176\" y2=\"79\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"176\" cy=\"79\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"142\" y1=\"74\" x2=\"157.0\" y2=\"52\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"157.0\" cy=\"52\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"174\" y1=\"74\" x2=\"159.0\" y2=\"52\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"159.0\" cy=\"52\" r=\"3.2\" fill=\"#c0392b\"/><text x=\"140.0\" y=\"138\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">Figur 2</text><line x1=\"222\" y1=\"112\" x2=\"222\" y2=\"79\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"222\" cy=\"79\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"225\" y1=\"112\" x2=\"255\" y2=\"112\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"255\" cy=\"112\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"225\" y1=\"76\" x2=\"255\" y2=\"76\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"255\" cy=\"76\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"258\" y1=\"112\" x2=\"258\" y2=\"79\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"258\" cy=\"79\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"224\" y1=\"74\" x2=\"239.0\" y2=\"52\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"239.0\" cy=\"52\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"256\" y1=\"74\" x2=\"241.0\" y2=\"52\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"241.0\" cy=\"52\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"261\" y1=\"112\" x2=\"291\" y2=\"112\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"291\" cy=\"112\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"261\" y1=\"76\" x2=\"291\" y2=\"76\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"291\" cy=\"76\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"294\" y1=\"112\" x2=\"294\" y2=\"79\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"294\" cy=\"79\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"260\" y1=\"74\" x2=\"275.0\" y2=\"52\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"275.0\" cy=\"52\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"292\" y1=\"74\" x2=\"277.0\" y2=\"52\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"277.0\" cy=\"52\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"297\" y1=\"112\" x2=\"327\" y2=\"112\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"327\" cy=\"112\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"297\" y1=\"76\" x2=\"327\" y2=\"76\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"327\" cy=\"76\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"330\" y1=\"112\" x2=\"330\" y2=\"79\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"330\" cy=\"79\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"296\" y1=\"74\" x2=\"311.0\" y2=\"52\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"311.0\" cy=\"52\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"328\" y1=\"74\" x2=\"313.0\" y2=\"52\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"313.0\" cy=\"52\" r=\"3.2\" fill=\"#c0392b\"/><text x=\"276.0\" y=\"138\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">Figur 3</text></svg></span><p>Olof bygger hus av tändstickor. Figur 1 består av 6 tändstickor, figur 2 av 11 och figur 3 av 16, och så vidare enligt samma mönster.</p><p>Hur många tändstickor behövs till figur 10?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Varje nytt hus kräver 5 tändstickor, så</p><div class=\"facit-matte\">\\[a_n=6+5(n-1)=5n+1\\].</div></div></li><li><div class=\"facit-matte\">\\[a_{10}=51\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 51 tändstickor</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Aritmetisk talföljd: \\(a_n=a_1+(n-1)d\\)</p><p>Varje nytt hus kräver 5 tändstickor.</p><div class=\"facit-matte\">\\[a_{10}=6+9\\cdot5=51\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 51 tändstickor.</p></div>",
         "ledtrad": "<p>Hur många tändstickor tillkommer från en figur till nästa?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -15080,7 +15080,7 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "Hur många tändstickor går det åt totalt till de tio första figurerna?",
         "t": "<span class=\"fig\"><svg width=\"360\" height=\"150\" viewBox=\"0 0 360 150\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Tre figurer av tändstickor formade som hus i rad: ett, två och tre hus.\"><line x1=\"22\" y1=\"112\" x2=\"22\" y2=\"79\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"22\" cy=\"79\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"25\" y1=\"112\" x2=\"55\" y2=\"112\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"55\" cy=\"112\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"25\" y1=\"76\" x2=\"55\" y2=\"76\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"55\" cy=\"76\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"58\" y1=\"112\" x2=\"58\" y2=\"79\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"58\" cy=\"79\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"24\" y1=\"74\" x2=\"39.0\" y2=\"52\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"39.0\" cy=\"52\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"56\" y1=\"74\" x2=\"41.0\" y2=\"52\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"41.0\" cy=\"52\" r=\"3.2\" fill=\"#c0392b\"/><text x=\"40.0\" y=\"138\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">Figur 1</text><line x1=\"104\" y1=\"112\" x2=\"104\" y2=\"79\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"104\" cy=\"79\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"107\" y1=\"112\" x2=\"137\" y2=\"112\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"137\" cy=\"112\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"107\" y1=\"76\" x2=\"137\" y2=\"76\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"137\" cy=\"76\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"140\" y1=\"112\" x2=\"140\" y2=\"79\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"140\" cy=\"79\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"106\" y1=\"74\" x2=\"121.0\" y2=\"52\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"121.0\" cy=\"52\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"138\" y1=\"74\" x2=\"123.0\" y2=\"52\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"123.0\" cy=\"52\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"143\" y1=\"112\" x2=\"173\" y2=\"112\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"173\" cy=\"112\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"143\" y1=\"76\" x2=\"173\" y2=\"76\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"173\" cy=\"76\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"176\" y1=\"112\" x2=\"176\" y2=\"79\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"176\" cy=\"79\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"142\" y1=\"74\" x2=\"157.0\" y2=\"52\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"157.0\" cy=\"52\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"174\" y1=\"74\" x2=\"159.0\" y2=\"52\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"159.0\" cy=\"52\" r=\"3.2\" fill=\"#c0392b\"/><text x=\"140.0\" y=\"138\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">Figur 2</text><line x1=\"222\" y1=\"112\" x2=\"222\" y2=\"79\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"222\" cy=\"79\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"225\" y1=\"112\" x2=\"255\" y2=\"112\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"255\" cy=\"112\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"225\" y1=\"76\" x2=\"255\" y2=\"76\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"255\" cy=\"76\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"258\" y1=\"112\" x2=\"258\" y2=\"79\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"258\" cy=\"79\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"224\" y1=\"74\" x2=\"239.0\" y2=\"52\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"239.0\" cy=\"52\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"256\" y1=\"74\" x2=\"241.0\" y2=\"52\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"241.0\" cy=\"52\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"261\" y1=\"112\" x2=\"291\" y2=\"112\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"291\" cy=\"112\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"261\" y1=\"76\" x2=\"291\" y2=\"76\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"291\" cy=\"76\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"294\" y1=\"112\" x2=\"294\" y2=\"79\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"294\" cy=\"79\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"260\" y1=\"74\" x2=\"275.0\" y2=\"52\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"275.0\" cy=\"52\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"292\" y1=\"74\" x2=\"277.0\" y2=\"52\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"277.0\" cy=\"52\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"297\" y1=\"112\" x2=\"327\" y2=\"112\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"327\" cy=\"112\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"297\" y1=\"76\" x2=\"327\" y2=\"76\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"327\" cy=\"76\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"330\" y1=\"112\" x2=\"330\" y2=\"79\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"330\" cy=\"79\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"296\" y1=\"74\" x2=\"311.0\" y2=\"52\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"311.0\" cy=\"52\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"328\" y1=\"74\" x2=\"313.0\" y2=\"52\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"313.0\" cy=\"52\" r=\"3.2\" fill=\"#c0392b\"/><text x=\"276.0\" y=\"138\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">Figur 3</text></svg></span><p>Olof bygger hus av tändstickor. Figur 1 består av 6 tändstickor, figur 2 av 11 och figur 3 av 16, och så vidare enligt samma mönster.</p><p>Hur många tändstickor går det åt totalt till de tio första figurerna?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(a_{10}=6+9\\cdot5=51\\) och \\(S_{10}=\\dfrac{10(6+51)}{2}=285\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 285 tändstickor</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm antalet tändstickor i figur 10</p><div class=\"facit-matte\">\\[a_{10}=6+9\\cdot5=51\\]</div></li><li><p class=\"facit-rubrik\">Aritmetisk summa: \\(S_n=\\frac{n(a_1+a_n)}{2}\\)</p><div class=\"facit-matte\">\\[S_{10}=\\frac{10(6+51)}{2}=285\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 285 tändstickor.</p></div>",
         "ledtrad": "<p>Använd summaformeln med första och tionde figuren.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -15090,14 +15090,14 @@ window.BANKMATF1 = [
         "etikett": "c",
         "fraga": "Olof har 1 200 tändstickor och bygger figur 1, figur 2, figur 3 och så vidare så länge tändstickorna räcker till en hel figur. Hur många hela figurer kan han bygga?",
         "t": "<span class=\"fig\"><svg width=\"360\" height=\"150\" viewBox=\"0 0 360 150\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Tre figurer av tändstickor formade som hus i rad: ett, två och tre hus.\"><line x1=\"22\" y1=\"112\" x2=\"22\" y2=\"79\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"22\" cy=\"79\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"25\" y1=\"112\" x2=\"55\" y2=\"112\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"55\" cy=\"112\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"25\" y1=\"76\" x2=\"55\" y2=\"76\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"55\" cy=\"76\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"58\" y1=\"112\" x2=\"58\" y2=\"79\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"58\" cy=\"79\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"24\" y1=\"74\" x2=\"39.0\" y2=\"52\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"39.0\" cy=\"52\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"56\" y1=\"74\" x2=\"41.0\" y2=\"52\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"41.0\" cy=\"52\" r=\"3.2\" fill=\"#c0392b\"/><text x=\"40.0\" y=\"138\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">Figur 1</text><line x1=\"104\" y1=\"112\" x2=\"104\" y2=\"79\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"104\" cy=\"79\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"107\" y1=\"112\" x2=\"137\" y2=\"112\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"137\" cy=\"112\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"107\" y1=\"76\" x2=\"137\" y2=\"76\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"137\" cy=\"76\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"140\" y1=\"112\" x2=\"140\" y2=\"79\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"140\" cy=\"79\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"106\" y1=\"74\" x2=\"121.0\" y2=\"52\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"121.0\" cy=\"52\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"138\" y1=\"74\" x2=\"123.0\" y2=\"52\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"123.0\" cy=\"52\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"143\" y1=\"112\" x2=\"173\" y2=\"112\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"173\" cy=\"112\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"143\" y1=\"76\" x2=\"173\" y2=\"76\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"173\" cy=\"76\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"176\" y1=\"112\" x2=\"176\" y2=\"79\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"176\" cy=\"79\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"142\" y1=\"74\" x2=\"157.0\" y2=\"52\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"157.0\" cy=\"52\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"174\" y1=\"74\" x2=\"159.0\" y2=\"52\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"159.0\" cy=\"52\" r=\"3.2\" fill=\"#c0392b\"/><text x=\"140.0\" y=\"138\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">Figur 2</text><line x1=\"222\" y1=\"112\" x2=\"222\" y2=\"79\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"222\" cy=\"79\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"225\" y1=\"112\" x2=\"255\" y2=\"112\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"255\" cy=\"112\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"225\" y1=\"76\" x2=\"255\" y2=\"76\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"255\" cy=\"76\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"258\" y1=\"112\" x2=\"258\" y2=\"79\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"258\" cy=\"79\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"224\" y1=\"74\" x2=\"239.0\" y2=\"52\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"239.0\" cy=\"52\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"256\" y1=\"74\" x2=\"241.0\" y2=\"52\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"241.0\" cy=\"52\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"261\" y1=\"112\" x2=\"291\" y2=\"112\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"291\" cy=\"112\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"261\" y1=\"76\" x2=\"291\" y2=\"76\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"291\" cy=\"76\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"294\" y1=\"112\" x2=\"294\" y2=\"79\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"294\" cy=\"79\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"260\" y1=\"74\" x2=\"275.0\" y2=\"52\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"275.0\" cy=\"52\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"292\" y1=\"74\" x2=\"277.0\" y2=\"52\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"277.0\" cy=\"52\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"297\" y1=\"112\" x2=\"327\" y2=\"112\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"327\" cy=\"112\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"297\" y1=\"76\" x2=\"327\" y2=\"76\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"327\" cy=\"76\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"330\" y1=\"112\" x2=\"330\" y2=\"79\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"330\" cy=\"79\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"296\" y1=\"74\" x2=\"311.0\" y2=\"52\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"311.0\" cy=\"52\" r=\"3.2\" fill=\"#c0392b\"/><line x1=\"328\" y1=\"74\" x2=\"313.0\" y2=\"52\" stroke=\"#c8a165\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"313.0\" cy=\"52\" r=\"3.2\" fill=\"#c0392b\"/><text x=\"276.0\" y=\"138\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">Figur 3</text></svg></span><p>Olof bygger hus av tändstickor. Figur 1 består av 6 tändstickor, figur 2 av 11 och figur 3 av 16, och så vidare enligt samma mönster.</p><p>Olof har 1 200 tändstickor och bygger figur 1, figur 2, figur 3 och så vidare så länge tändstickorna räcker till en hel figur. Hur många hela figurer kan han bygga?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(a_k=5k+1\\) och \\(S_k=\\dfrac{k(6+5k+1)}{2}=\\dfrac{k(5k+7)}{2}\\).</p></li><li><p>Villkoret \\(S_k\\le1\\,200\\) ger \\(k(5k+7)\\le2\\,400\\).</p></li><li><p>\\(k=21\\): \\(21\\cdot112=2\\,352\\le2\\,400\\).</p></li><li><p>\\(k=22\\): \\(22\\cdot117=2\\,574\\gt2\\,400\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 21 figurer</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Teckna antalet tändstickor i figur \\(n\\)</p><div class=\"facit-matte\">\\[a_n=6+(n-1)\\cdot5=5n+1\\]</div></li><li><p class=\"facit-rubrik\">Aritmetisk summa: \\(S_n=\\frac{n(a_1+a_n)}{2}\\)</p><div class=\"facit-matte\">\\[S_n=\\frac{n(6+5n+1)}{2}=\\frac{n(5n+7)}{2}\\]</div></li><li><p class=\"facit-rubrik\">Pröva heltal</p><div class=\"facit-matte\">\\[S_{21}=\\frac{21(5\\cdot21+7)}{2}=1\\,176\\]</div><div class=\"facit-matte\">\\[S_{22}=\\frac{22(5\\cdot22+7)}{2}=1\\,287\\]</div><p>De 1 200 tändstickorna räcker till 21 figurer men inte till 22.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 21 figurer.</p></div>",
         "ledtrad": "<p>Skriv summan av de \\(k\\) första figurerna som ett uttryck i \\(k\\) och kräv att den är högst 1 200.</p>",
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 4
       }
     ],
-    "ledtrad": "<p>Antalet tändstickor per figur bildar en aritmetisk talföljd.</p>",
+    "ledtrad": "<p>Hur många tändstickor tillkommer från en figur till nästa?</p>",
     "traningsniva": 4
   },
   {
@@ -15107,7 +15107,7 @@ window.BANKMATF1 = [
     "typ": "längd av upprullad slang",
     "poang": "2/0/0",
     "t": "<p>En brandslang är tätt upprullad. Det innersta varvet är 60 cm långt, och varje varv utanför är 3,5 cm längre än varvet innanför. Det yttersta varvet är 144 cm.</p><p>Hur lång är slangen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Antal varv:</p><div class=\"facit-matte\">\\[144=60+(n-1)\\cdot3{,}5\\iff n-1=24\\iff n=25\\].</div></div></li><li><p>\\(S_{25}=\\dfrac{25(60+144)}{2}=2\\,550\\) cm.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25,5 m</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm antalet varv med \\(a_n=a_1+(n-1)d\\)</p><div class=\"facit-matte\">\\[144=60+(n-1)\\cdot3{,}5\\]</div><div class=\"facit-matte\">\\[n-1=\\frac{84}{3{,}5}=24\\]</div><div class=\"facit-matte\">\\[n=25\\]</div></li><li><p class=\"facit-rubrik\">Aritmetisk summa: \\(S_n=\\frac{n(a_1+a_n)}{2}\\)</p><div class=\"facit-matte\">\\[S_{25}=\\frac{25(60+144)}{2}=2\\,550\\]</div><p>Slangen är 2 550 cm lång.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25,5 m.</p></div>",
     "id": "2.607",
     "miniräknare": true,
     "geogebra": false,
@@ -15120,7 +15120,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Bestäm först antalet varv.</p>",
+    "ledtrad": "<p>Hur många varv har slangen?</p>",
     "traningsniva": 2,
     "svarEnhet": "m"
   },
@@ -15131,7 +15131,7 @@ window.BANKMATF1 = [
     "typ": "lönetrappa",
     "poang": "1/3/0",
     "t": "<p>En bärodlare använder en lönetrappa under jordgubbssäsongens 40 dagar. Första dagen får man \\(L\\) kr, andra dagen \\(L+d\\) kr, tredje dagen \\(L+2d\\) kr och så vidare. Kalle arbetar alla 40 dagarna. Den sista dagen tjänar han 534 kr, och totalt tjänar han 16 680 kr.</p><ol type=\"a\"><li>Bestäm \\(L\\).</li><li>Hur mycket tjänar Kalle den tjugonde dagen?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[S_{40}=\\dfrac{40(L+534)}{2}=16\\,680\\iff L+534=834\\iff L=300\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 300 kr</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\dfrac{40(L+534)}{2}=16\\,680\\Rightarrow L=300\\].</div></li><li><p>\\(534=300+39d\\Rightarrow d=6\\), så \\(a_{20}=300+19\\cdot6=414\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 414 kr</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Aritmetisk summa: \\(S_n=\\frac{n(a_1+a_n)}{2}\\)</p><div class=\"facit-matte\">\\[\\frac{40(L+534)}{2}=16\\,680\\]</div><div class=\"facit-matte\">\\[L+534=834\\]</div><div class=\"facit-matte\">\\[L=300\\]</div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tolka resultatet</p><p>\\(L\\) är lönen den första dagen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(L=300\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från dag 1 till dag 40 är det 39 steg</p><div class=\"facit-matte\">\\[534=300+39d\\]</div><div class=\"facit-matte\">\\[d=6\\]</div></li><li><p class=\"facit-rubrik\">Aritmetisk talföljd: \\(a_n=a_1+(n-1)d\\)</p><div class=\"facit-matte\">\\[a_{20}=300+19\\cdot6=414\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 414 kr.</p></div></div></div>",
     "id": "2.608",
     "miniräknare": true,
     "geogebra": false,
@@ -15169,7 +15169,7 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "Bestäm \\(L\\).",
         "t": "<p>En bärodlare använder en lönetrappa under jordgubbssäsongens 40 dagar. Första dagen får man \\(L\\) kr, andra dagen \\(L+d\\) kr, tredje dagen \\(L+2d\\) kr och så vidare. Kalle arbetar alla 40 dagarna. Den sista dagen tjänar han 534 kr, och totalt tjänar han 16 680 kr.</p><p>Bestäm \\(L\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[S_{40}=\\dfrac{40(L+534)}{2}=16\\,680\\iff L+534=834\\iff L=300\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 300 kr</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Aritmetisk summa: \\(S_n=\\frac{n(a_1+a_n)}{2}\\)</p><div class=\"facit-matte\">\\[\\frac{40(L+534)}{2}=16\\,680\\]</div><div class=\"facit-matte\">\\[L+534=834\\]</div><div class=\"facit-matte\">\\[L=300\\]</div></li><li><p class=\"facit-rubrik\">Tolka resultatet</p><p>\\(L\\) är lönen den första dagen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(L=300\\).</p></div>",
         "ledtrad": "<p>Summaformeln innehåller första och sista dagens lön.</p>",
         "niva": "E",
         "poang": "1/1/0",
@@ -15179,14 +15179,14 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "Hur mycket tjänar Kalle den tjugonde dagen?",
         "t": "<p>En bärodlare använder en lönetrappa under jordgubbssäsongens 40 dagar. Första dagen får man \\(L\\) kr, andra dagen \\(L+d\\) kr, tredje dagen \\(L+2d\\) kr och så vidare. Kalle arbetar alla 40 dagarna. Den sista dagen tjänar han 534 kr, och totalt tjänar han 16 680 kr.</p><p>Hur mycket tjänar Kalle den tjugonde dagen?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\dfrac{40(L+534)}{2}=16\\,680\\Rightarrow L=300\\].</div></li><li><p>\\(534=300+39d\\Rightarrow d=6\\), så \\(a_{20}=300+19\\cdot6=414\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 414 kr</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Aritmetisk summa: \\(S_n=\\frac{n(a_1+a_n)}{2}\\)</p><div class=\"facit-matte\">\\[\\frac{40(L+534)}{2}=16\\,680\\]</div><div class=\"facit-matte\">\\[L+534=834\\]</div><div class=\"facit-matte\">\\[L=300\\]</div></li><li><p class=\"facit-rubrik\">Från dag 1 till dag 40 är det 39 steg</p><div class=\"facit-matte\">\\[534=300+39d\\]</div><div class=\"facit-matte\">\\[d=6\\]</div></li><li><p class=\"facit-rubrik\">Aritmetisk talföljd: \\(a_n=a_1+(n-1)d\\)</p><div class=\"facit-matte\">\\[a_{20}=300+19\\cdot6=414\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 414 kr.</p></div>",
         "ledtrad": "<p>Bestäm först \\(L\\) och sedan \\(d\\).</p>",
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Dagslönerna bildar en aritmetisk talföljd.</p>",
+    "ledtrad": "<p>Vilken summaformel innehåller den första och den sista dagslönen?</p>",
     "traningsniva": 3
   },
   {
@@ -15196,7 +15196,7 @@ window.BANKMATF1 = [
     "typ": "avbetalning med minskande belopp",
     "poang": "2/1/1",
     "t": "<p>Ingrid betalar tillbaka ett lån med månadsbetalningar som bildar en aritmetisk talföljd: 350 kr första månaden, 340 kr andra månaden, 330 kr tredje månaden och så vidare.</p><ol type=\"a\"><li>Antag att lånet är återbetalt efter 12 månader. Hur stort var lånet?</li><li>Antag i stället att lånet var 6 200 kr. Hur många månader tar det att betala tillbaka det?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(a_{12}=350-11\\cdot10=240\\) och \\(S_{12}=\\dfrac{12(350+240)}{2}=3\\,540\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 540 kr</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(a_n=350-10(n-1)=360-10n\\) och \\(S_n=\\dfrac{n(350+360-10n)}{2}=355n-5n^2\\).</p></li><li><p>\\(355n-5n^2=6\\,200\\iff n^2-71n+1\\,240=0\\iff n=31\\) eller \\(n=40\\).</p></li><li><p>\\(a_{40}=360-400=-40\\lt0\\) är ingen betalning, men \\(a_{31}=50\\gt0\\).</p></li><li><p>Lånet är alltså betalt efter 31 månader.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 31 månader</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm den sista betalningen</p><div class=\"facit-matte\">\\[a_{12}=350+11\\cdot(-10)=240\\]</div></li><li><p class=\"facit-rubrik\">Aritmetisk summa: \\(S_n=\\frac{n(a_1+a_n)}{2}\\)</p><div class=\"facit-matte\">\\[S_{12}=\\frac{12(350+240)}{2}=3\\,540\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 540 kr.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Teckna betalningen månad \\(n\\)</p><div class=\"facit-matte\">\\[a_n=350+(n-1)\\cdot(-10)=360-10n\\]</div></li><li><p class=\"facit-rubrik\">Aritmetisk summa: \\(S_n=\\frac{n(a_1+a_n)}{2}\\)</p><div class=\"facit-matte\">\\[S_n=\\frac{n(350+360-10n)}{2}=355n-5n^2\\]</div></li><li><p class=\"facit-rubrik\">Lös ekvationen \\(S_n=6\\,200\\)</p><div class=\"facit-matte\">\\[n^2-71n+1\\,240=0\\]</div><div class=\"facit-matte\">\\[n=35{,}5\\pm\\sqrt{35{,}5^2-1\\,240}=35{,}5\\pm4{,}5\\]</div><div class=\"facit-matte\">\\[n_1=31\\qquad n_2=40\\]</div></li><li><p class=\"facit-rubrik\">Välj den rimliga lösningen</p><div class=\"facit-matte\">\\[a_{31}=360-10\\cdot31=50\\]</div><div class=\"facit-matte\">\\[a_{40}=360-10\\cdot40=-40\\]</div><p>En betalning kan inte vara negativ. Lånet är därför betalt efter 31 månader.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 31 månader.</p></div></div></div>",
     "id": "2.609",
     "miniräknare": true,
     "geogebra": false,
@@ -15235,7 +15235,7 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "Antag att lånet är återbetalt efter 12 månader. Hur stort var lånet?",
         "t": "<p>Ingrid betalar tillbaka ett lån med månadsbetalningar som bildar en aritmetisk talföljd: 350 kr första månaden, 340 kr andra månaden, 330 kr tredje månaden och så vidare.</p><p>Antag att lånet är återbetalt efter 12 månader. Hur stort var lånet?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(a_{12}=350-11\\cdot10=240\\) och \\(S_{12}=\\dfrac{12(350+240)}{2}=3\\,540\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 540 kr</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm den sista betalningen</p><div class=\"facit-matte\">\\[a_{12}=350+11\\cdot(-10)=240\\]</div></li><li><p class=\"facit-rubrik\">Aritmetisk summa: \\(S_n=\\frac{n(a_1+a_n)}{2}\\)</p><div class=\"facit-matte\">\\[S_{12}=\\frac{12(350+240)}{2}=3\\,540\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 540 kr.</p></div>",
         "ledtrad": "<p>Bestäm sista betalningen och använd summaformeln.</p>",
         "niva": "E",
         "poang": "2/0/0",
@@ -15245,14 +15245,14 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "Antag att lånet var 6 200 kr. Hur många månader tar det att betala tillbaka det?",
         "t": "<p>Ingrid betalar tillbaka ett lån med månadsbetalningar som bildar en aritmetisk talföljd: 350 kr första månaden, 340 kr andra månaden, 330 kr tredje månaden och så vidare.</p><p>Antag att lånet var 6 200 kr. Hur många månader tar det att betala tillbaka det?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(a_n=350-10(n-1)=360-10n\\) och \\(S_n=\\dfrac{n(350+360-10n)}{2}=355n-5n^2\\).</p></li><li><p>\\(355n-5n^2=6\\,200\\iff n^2-71n+1\\,240=0\\iff n=31\\) eller \\(n=40\\).</p></li><li><p>\\(a_{40}=360-400=-40\\lt0\\) är ingen betalning, men \\(a_{31}=50\\gt0\\).</p></li><li><p>Lånet är alltså betalt efter 31 månader.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 31 månader</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Teckna betalningen månad \\(n\\)</p><div class=\"facit-matte\">\\[a_n=350+(n-1)\\cdot(-10)=360-10n\\]</div></li><li><p class=\"facit-rubrik\">Aritmetisk summa: \\(S_n=\\frac{n(a_1+a_n)}{2}\\)</p><div class=\"facit-matte\">\\[S_n=\\frac{n(350+360-10n)}{2}=355n-5n^2\\]</div></li><li><p class=\"facit-rubrik\">Lös ekvationen \\(S_n=6\\,200\\)</p><div class=\"facit-matte\">\\[n^2-71n+1\\,240=0\\]</div><div class=\"facit-matte\">\\[n=35{,}5\\pm\\sqrt{35{,}5^2-1\\,240}=35{,}5\\pm4{,}5\\]</div><div class=\"facit-matte\">\\[n_1=31\\qquad n_2=40\\]</div></li><li><p class=\"facit-rubrik\">Välj den rimliga lösningen</p><div class=\"facit-matte\">\\[a_{31}=360-10\\cdot31=50\\]</div><div class=\"facit-matte\">\\[a_{40}=360-10\\cdot40=-40\\]</div><p>En betalning kan inte vara negativ. Lånet är därför betalt efter 31 månader.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 31 månader.</p></div>",
         "ledtrad": "<p>Ställ upp \\(S_n=6\\,200\\). Ekvationen har två lösningar. Vilken är rimlig?</p>",
         "niva": "A",
         "poang": "0/1/1",
         "traningsniva": 4
       }
     ],
-    "ledtrad": "<p>Betalningarna minskar med 10 kr per månad.</p>",
+    "ledtrad": "<p>Vilken differens har talföljden?</p>",
     "traningsniva": 4
   },
   {
@@ -15262,7 +15262,7 @@ window.BANKMATF1 = [
     "typ": "kostnad per borrsträcka",
     "poang": "1/3/0",
     "t": "<p>Ett företag borrar efter vatten. De första 10 metrarna kostar 50 000 kr att borra. Varje följande tiometerssträcka kostar 12 000 kr mer än sträckan ovanför.</p><ol type=\"a\"><li>Vad kostar det att borra ett 200 m djupt hål?</li><li>Företaget har 150 miljoner kr. Hur djupt kan de borra ett enda hål om de bara borrar hela tiometerssträckor?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>200 m är 20 sträckor:</p><div class=\"facit-matte\">\\[a_{20}=50\\,000+19\\cdot12\\,000=278\\,000\\].</div></div></li><li><div class=\"facit-matte\">\\[S_{20}=\\dfrac{20(50\\,000+278\\,000)}{2}=3\\,280\\,000\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 280 000 kr</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>Efter \\(n\\) sträckor: \\(S_n=\\dfrac{n(100\\,000+12\\,000(n-1))}{2}=6\\,000n^2+44\\,000n\\).</p></li><li><div class=\"facit-matte\">\\[6\\,000n^2+44\\,000n=150\\,000\\,000\\iff 3n^2+22n-75\\,000=0\\iff n\\approx154{,}5\\].</div></li><li><p>Pengarna räcker till 154 hela sträckor, alltså 1 540 m.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 540 m</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm kostnaden för den sista sträckan</p><p>Hålet består av 20 sträckor.</p><div class=\"facit-matte\">\\[a_{20}=50\\,000+19\\cdot12\\,000=278\\,000\\]</div></li><li><p class=\"facit-rubrik\">Aritmetisk summa: \\(S_n=\\frac{n(a_1+a_n)}{2}\\)</p><div class=\"facit-matte\">\\[S_{20}=\\frac{20(50\\,000+278\\,000)}{2}=3\\,280\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 280 000 kr.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Teckna kostnaden för \\(n\\) sträckor</p><div class=\"facit-matte\">\\[a_n=50\\,000+(n-1)\\cdot12\\,000=12\\,000n+38\\,000\\]</div><div class=\"facit-matte\">\\[S_n=\\frac{n(50\\,000+12\\,000n+38\\,000)}{2}=6\\,000n^2+44\\,000n\\]</div></li><li><p class=\"facit-rubrik\">Lös ekvationen \\(S_n=150\\,000\\,000\\)</p><div class=\"facit-matte\">\\[6\\,000n^2+44\\,000n=150\\,000\\,000\\]</div><p>Ett digitalt verktyg ger den positiva lösningen \\(n\\approx154{,}5\\).</p></li><li><p class=\"facit-rubrik\">Avrunda nedåt till hela sträckor</p><p>Pengarna räcker till 154 sträckor.</p><div class=\"facit-matte\">\\[154\\cdot10=1\\,540\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 540 m.</p></div></div></div>",
     "id": "2.610",
     "miniräknare": true,
     "geogebra": false,
@@ -15300,7 +15300,7 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "Vad kostar det att borra ett 200 m djupt hål?",
         "t": "<p>Ett företag borrar efter vatten. De första 10 metrarna kostar 50 000 kr att borra. Varje följande tiometerssträcka kostar 12 000 kr mer än sträckan ovanför.</p><p>Vad kostar det att borra ett 200 m djupt hål?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>200 m är 20 sträckor:</p><div class=\"facit-matte\">\\[a_{20}=50\\,000+19\\cdot12\\,000=278\\,000\\].</div></div></li><li><div class=\"facit-matte\">\\[S_{20}=\\dfrac{20(50\\,000+278\\,000)}{2}=3\\,280\\,000\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 280 000 kr</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm kostnaden för den sista sträckan</p><p>Hålet består av 20 sträckor.</p><div class=\"facit-matte\">\\[a_{20}=50\\,000+19\\cdot12\\,000=278\\,000\\]</div></li><li><p class=\"facit-rubrik\">Aritmetisk summa: \\(S_n=\\frac{n(a_1+a_n)}{2}\\)</p><div class=\"facit-matte\">\\[S_{20}=\\frac{20(50\\,000+278\\,000)}{2}=3\\,280\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 280 000 kr.</p></div>",
         "ledtrad": "<p>Hur många tiometerssträckor är 200 m?</p>",
         "niva": "E",
         "poang": "1/1/0",
@@ -15310,14 +15310,14 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "Företaget har 150 miljoner kr. Hur djupt kan de borra ett enda hål om de bara borrar hela tiometerssträckor?",
         "t": "<p>Ett företag borrar efter vatten. De första 10 metrarna kostar 50 000 kr att borra. Varje följande tiometerssträcka kostar 12 000 kr mer än sträckan ovanför.</p><p>Företaget har 150 miljoner kr. Hur djupt kan de borra ett enda hål om de bara borrar hela tiometerssträckor?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Efter \\(n\\) sträckor: \\(S_n=\\dfrac{n(100\\,000+12\\,000(n-1))}{2}=6\\,000n^2+44\\,000n\\).</p></li><li><div class=\"facit-matte\">\\[6\\,000n^2+44\\,000n=150\\,000\\,000\\iff 3n^2+22n-75\\,000=0\\iff n\\approx154{,}5\\].</div></li><li><p>Pengarna räcker till 154 hela sträckor, alltså 1 540 m.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 540 m</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Teckna kostnaden för \\(n\\) sträckor</p><div class=\"facit-matte\">\\[a_n=50\\,000+(n-1)\\cdot12\\,000=12\\,000n+38\\,000\\]</div><div class=\"facit-matte\">\\[S_n=\\frac{n(50\\,000+12\\,000n+38\\,000)}{2}=6\\,000n^2+44\\,000n\\]</div></li><li><p class=\"facit-rubrik\">Lös ekvationen \\(S_n=150\\,000\\,000\\)</p><div class=\"facit-matte\">\\[6\\,000n^2+44\\,000n=150\\,000\\,000\\]</div><p>Ett digitalt verktyg ger den positiva lösningen \\(n\\approx154{,}5\\).</p></li><li><p class=\"facit-rubrik\">Avrunda nedåt till hela sträckor</p><p>Pengarna räcker till 154 sträckor.</p><div class=\"facit-matte\">\\[154\\cdot10=1\\,540\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 540 m.</p></div>",
         "ledtrad": "<p>Ställ upp summan för \\(n\\) sträckor och lös \\(S_n=150\\,000\\,000\\). Avrunda nedåt.</p>",
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 4
       }
     ],
-    "ledtrad": "<p>Kostnaden per tiometerssträcka bildar en aritmetisk talföljd.</p>",
+    "ledtrad": "<p>Hur många tiometerssträckor är 200 m? Vilken sorts talföljd bildar kostnaderna?</p>",
     "traningsniva": 4
   },
   {
@@ -15327,7 +15327,7 @@ window.BANKMATF1 = [
     "typ": "antal termer ur summa",
     "poang": "0/2/0",
     "t": "<p>I en frågesport får man 500 kr för rätt svar på fråga 1, 1 000 kr för fråga 2, 1 500 kr för fråga 3 och så vidare. Vid första felsvaret är tävlingen slut, men man behåller pengarna. En deltagare vann 150 000 kr.</p><p>Hur många frågor svarade deltagaren rätt på?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[S_n=500(1+2+\\dots+n)=500\\cdot\\dfrac{n(n+1)}{2}=250n(n+1)\\].</div></li><li><div class=\"facit-matte\">\\[250n(n+1)=150\\,000\\iff n(n+1)=600\\iff n=24\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 24 frågor</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Teckna vinsten på fråga \\(n\\)</p><div class=\"facit-matte\">\\[a_n=500n\\]</div></li><li><p class=\"facit-rubrik\">Aritmetisk summa: \\(S_n=\\frac{n(a_1+a_n)}{2}\\)</p><div class=\"facit-matte\">\\[S_n=\\frac{n(500+500n)}{2}=250n(n+1)\\]</div></li><li><p class=\"facit-rubrik\">Lös ekvationen \\(S_n=150\\,000\\)</p><div class=\"facit-matte\">\\[n^2+n-600=0\\]</div><div class=\"facit-matte\">\\[n=-0{,}5\\pm\\sqrt{0{,}25+600}=-0{,}5\\pm24{,}5\\]</div><div class=\"facit-matte\">\\[n_1=24\\qquad n_2=-25\\]</div><p>Antalet frågor är positivt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 24 frågor.</p></div>",
     "id": "2.611",
     "miniräknare": true,
     "geogebra": false,
@@ -15341,7 +15341,7 @@ window.BANKMATF1 = [
       "problemlösning"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Skriv summan av de \\(n\\) första vinsterna som ett uttryck i \\(n\\).</p>",
+    "ledtrad": "<p>Hur stor är vinsten på fråga \\(n\\)? Skriv summan av de \\(n\\) första vinsterna som ett uttryck i \\(n\\).</p>",
     "traningsniva": 3
   },
   {
@@ -15351,7 +15351,7 @@ window.BANKMATF1 = [
     "typ": "avbetalning med okänd minskning",
     "poang": "0/3/1",
     "t": "<p>Eskil har lånat 26 000 kr av en kompis. Första månaden betalar han tillbaka 1 500 kr, andra månaden \\((1\\,500-x)\\) kr, tredje månaden \\((1\\,500-2x)\\) kr och så vidare. Under det första året (12 månader) betalar han totalt 15 360 kr.</p><ol type=\"a\"><li>Bestäm \\(x\\).</li><li>Efter hur många månader är lånet återbetalt?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[S_{12}=\\dfrac{12(1\\,500+1\\,500-11x)}{2}=6(3\\,000-11x)\\].</div></li><li><div class=\"facit-matte\">\\[6(3\\,000-11x)=15\\,360\\iff 3\\,000-11x=2\\,560\\iff x=40\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 40 kr</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>Med \\(x=40\\) blir betalningarna 1 500 kr, 1 460 kr, 1 420 kr, … och \\(S_n=\\dfrac{n(1\\,500+1\\,500-40(n-1))}{2}=20n(76-n)\\).</p></li><li><p>\\(20n(76-n)=26\\,000\\iff n^2-76n+1\\,300=0\\iff n=26\\) eller \\(n=50\\).</p></li><li><p>Månad 50 skulle betalningen bli \\(1\\,500-49\\cdot40\\lt0\\), så \\(n=26\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 26 månader</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Teckna den tolfte betalningen</p><div class=\"facit-matte\">\\[a_{12}=1\\,500-11x\\]</div></li><li><p class=\"facit-rubrik\">Aritmetisk summa: \\(S_n=\\frac{n(a_1+a_n)}{2}\\)</p><div class=\"facit-matte\">\\[\\frac{12(1\\,500+1\\,500-11x)}{2}=15\\,360\\]</div><div class=\"facit-matte\">\\[3\\,000-11x=2\\,560\\]</div><div class=\"facit-matte\">\\[x=40\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=40\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm \\(x\\) med det första årets betalningar</p><div class=\"facit-matte\">\\[\\frac{12(1\\,500+1\\,500-11x)}{2}=15\\,360\\]</div><div class=\"facit-matte\">\\[x=40\\]</div></li><li><p class=\"facit-rubrik\">Teckna betalningen månad \\(n\\)</p><div class=\"facit-matte\">\\[a_n=1\\,500-40(n-1)=1\\,540-40n\\]</div></li><li><p class=\"facit-rubrik\">Aritmetisk summa: \\(S_n=\\frac{n(a_1+a_n)}{2}\\)</p><div class=\"facit-matte\">\\[S_n=\\frac{n(1\\,500+1\\,540-40n)}{2}=1\\,520n-20n^2\\]</div></li><li><p class=\"facit-rubrik\">Lös ekvationen \\(S_n=26\\,000\\)</p><div class=\"facit-matte\">\\[n^2-76n+1\\,300=0\\]</div><div class=\"facit-matte\">\\[n=38\\pm\\sqrt{38^2-1\\,300}=38\\pm12\\]</div><div class=\"facit-matte\">\\[n_1=26\\qquad n_2=50\\]</div></li><li><p class=\"facit-rubrik\">Välj den rimliga lösningen</p><div class=\"facit-matte\">\\[a_{50}=1\\,540-40\\cdot50=-460\\]</div><p>En betalning kan inte vara negativ. Lånet är därför återbetalt efter 26 månader.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 26 månader.</p></div></div></div>",
     "id": "2.612",
     "miniräknare": true,
     "geogebra": false,
@@ -15390,7 +15390,7 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "Bestäm \\(x\\).",
         "t": "<p>Eskil har lånat 26 000 kr av en kompis. Första månaden betalar han tillbaka 1 500 kr, andra månaden \\((1\\,500-x)\\) kr, tredje månaden \\((1\\,500-2x)\\) kr och så vidare. Under det första året (12 månader) betalar han totalt 15 360 kr.</p><p>Bestäm \\(x\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[S_{12}=\\dfrac{12(1\\,500+1\\,500-11x)}{2}=6(3\\,000-11x)\\].</div></li><li><div class=\"facit-matte\">\\[6(3\\,000-11x)=15\\,360\\iff 3\\,000-11x=2\\,560\\iff x=40\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 40 kr</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Teckna den tolfte betalningen</p><div class=\"facit-matte\">\\[a_{12}=1\\,500-11x\\]</div></li><li><p class=\"facit-rubrik\">Aritmetisk summa: \\(S_n=\\frac{n(a_1+a_n)}{2}\\)</p><div class=\"facit-matte\">\\[\\frac{12(1\\,500+1\\,500-11x)}{2}=15\\,360\\]</div><div class=\"facit-matte\">\\[3\\,000-11x=2\\,560\\]</div><div class=\"facit-matte\">\\[x=40\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=40\\).</p></div>",
         "ledtrad": "<p>Vad betalar han den tolfte månaden, uttryckt i \\(x\\)?</p>",
         "niva": "C",
         "poang": "0/2/0",
@@ -15400,14 +15400,14 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "Efter hur många månader är lånet återbetalt?",
         "t": "<p>Eskil har lånat 26 000 kr av en kompis. Första månaden betalar han tillbaka 1 500 kr, andra månaden \\((1\\,500-x)\\) kr, tredje månaden \\((1\\,500-2x)\\) kr och så vidare. Under det första året (12 månader) betalar han totalt 15 360 kr.</p><p>Under det första året minskar betalningen med 40 kr per månad.</p><p>Efter hur många månader är lånet återbetalt?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Med \\(x=40\\) blir betalningarna 1 500 kr, 1 460 kr, 1 420 kr, … och \\(S_n=\\dfrac{n(1\\,500+1\\,500-40(n-1))}{2}=20n(76-n)\\).</p></li><li><p>\\(20n(76-n)=26\\,000\\iff n^2-76n+1\\,300=0\\iff n=26\\) eller \\(n=50\\).</p></li><li><p>Månad 50 skulle betalningen bli \\(1\\,500-49\\cdot40\\lt0\\), så \\(n=26\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 26 månader</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm \\(x\\) med det första årets betalningar</p><div class=\"facit-matte\">\\[\\frac{12(1\\,500+1\\,500-11x)}{2}=15\\,360\\]</div><div class=\"facit-matte\">\\[x=40\\]</div></li><li><p class=\"facit-rubrik\">Teckna betalningen månad \\(n\\)</p><div class=\"facit-matte\">\\[a_n=1\\,500-40(n-1)=1\\,540-40n\\]</div></li><li><p class=\"facit-rubrik\">Aritmetisk summa: \\(S_n=\\frac{n(a_1+a_n)}{2}\\)</p><div class=\"facit-matte\">\\[S_n=\\frac{n(1\\,500+1\\,540-40n)}{2}=1\\,520n-20n^2\\]</div></li><li><p class=\"facit-rubrik\">Lös ekvationen \\(S_n=26\\,000\\)</p><div class=\"facit-matte\">\\[n^2-76n+1\\,300=0\\]</div><div class=\"facit-matte\">\\[n=38\\pm\\sqrt{38^2-1\\,300}=38\\pm12\\]</div><div class=\"facit-matte\">\\[n_1=26\\qquad n_2=50\\]</div></li><li><p class=\"facit-rubrik\">Välj den rimliga lösningen</p><div class=\"facit-matte\">\\[a_{50}=1\\,540-40\\cdot50=-460\\]</div><p>En betalning kan inte vara negativ. Lånet är därför återbetalt efter 26 månader.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 26 månader.</p></div>",
         "ledtrad": "<p>Skriv summan efter \\(n\\) månader och lös \\(S_n=26\\,000\\). Pröva vilken lösning som är rimlig.</p>",
         "niva": "A",
         "poang": "0/1/1",
         "traningsniva": 4
       }
     ],
-    "ledtrad": "<p>Betalningarna bildar en aritmetisk talföljd med differensen \\(-x\\).</p>",
+    "ledtrad": "<p>Vilken differens har talföljden, uttryckt i \\(x\\)?</p>",
     "traningsniva": 4
   },
   {
@@ -15417,7 +15417,7 @@ window.BANKMATF1 = [
     "typ": "två lönestegar med parametrar",
     "poang": "0/2/2",
     "t": "<p>Ett företag har två lönestegar där årslönerna bildar aritmetiska talföljder.</p><p><strong>Modell A:</strong> årslönen första året är \\(X\\) kr och ökar med \\(2Y\\) kr per år.<br><strong>Modell B:</strong> årslönen första året är \\((X+20\\,000)\\) kr och ökar med \\(Y\\) kr per år.</p><p>Efter 9 år har en anställd enligt modell A fått totalt 36 000 kr mer än en anställd enligt modell B.</p><ol type=\"a\"><li>Bestäm \\(Y\\).</li><li>En anställd enligt modell A har årslönen 360 000 kr år 11. Bestäm \\(X\\).</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Modell A:</p><div class=\"facit-matte\">\\[S_9=\\dfrac{9(X+X+16Y)}{2}=9(X+8Y)\\].</div></div></li><li><div class=\"facit-berakning\"><p>Modell B:</p><div class=\"facit-matte\">\\[S_9=\\dfrac{9(2(X+20\\,000)+8Y)}{2}=9(X+20\\,000+4Y)\\].</div></div></li><li><div class=\"facit-matte\">\\[9(X+8Y)-9(X+20\\,000+4Y)=36\\,000\\iff 4Y-20\\,000=4\\,000\\iff Y=6\\,000\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 000 kr</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Årslönen år 11 i modell A:</p><div class=\"facit-matte\">\\[X+10\\cdot2Y=X+20Y\\].</div></div></li><li><p>Med \\(Y=6\\,000\\): \\(X+120\\,000=360\\,000\\iff X=240\\,000\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 240 000 kr</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Teckna lönen år 9</p><div class=\"facit-matte\">\\[\\text{A:}\\quad X+8\\cdot2Y=X+16Y\\]</div><div class=\"facit-matte\">\\[\\text{B:}\\quad X+20\\,000+8Y\\]</div></li><li><p class=\"facit-rubrik\">Aritmetisk summa: \\(S_n=\\frac{n(a_1+a_n)}{2}\\)</p><div class=\"facit-matte\">\\[\\text{A:}\\quad\\frac{9(X+X+16Y)}{2}=9X+72Y\\]</div><div class=\"facit-matte\">\\[\\text{B:}\\quad\\frac{9(X+20\\,000+X+20\\,000+8Y)}{2}=9X+180\\,000+36Y\\]</div></li><li><p class=\"facit-rubrik\">Modell A ger 36 000 kr mer</p><div class=\"facit-matte\">\\[9X+72Y=9X+180\\,000+36Y+36\\,000\\]</div><div class=\"facit-matte\">\\[36Y=216\\,000\\]</div><div class=\"facit-matte\">\\[Y=6\\,000\\]</div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tolka resultatet</p><p>Lönen ökar med \\(Y\\) kr per år i modell B.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(Y=6\\,000\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Teckna lönen år 11 i modell A</p><div class=\"facit-matte\">\\[X+10\\cdot2Y=360\\,000\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(Y=6\\,000\\)</p><div class=\"facit-matte\">\\[X+120\\,000=360\\,000\\]</div><div class=\"facit-matte\">\\[X=240\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(X=240\\,000\\).</p></div></div></div>",
     "id": "2.614",
     "miniräknare": true,
     "geogebra": false,
@@ -15456,7 +15456,7 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "Bestäm \\(Y\\).",
         "t": "<p>Ett företag har två lönestegar där årslönerna bildar aritmetiska talföljder.</p><p><strong>Modell A:</strong> årslönen första året är \\(X\\) kr och ökar med \\(2Y\\) kr per år.<br><strong>Modell B:</strong> årslönen första året är \\((X+20\\,000)\\) kr och ökar med \\(Y\\) kr per år.</p><p>Efter 9 år har en anställd enligt modell A fått totalt 36 000 kr mer än en anställd enligt modell B.</p><p>Bestäm \\(Y\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Modell A:</p><div class=\"facit-matte\">\\[S_9=\\dfrac{9(X+X+16Y)}{2}=9(X+8Y)\\].</div></div></li><li><div class=\"facit-berakning\"><p>Modell B:</p><div class=\"facit-matte\">\\[S_9=\\dfrac{9(2(X+20\\,000)+8Y)}{2}=9(X+20\\,000+4Y)\\].</div></div></li><li><div class=\"facit-matte\">\\[9(X+8Y)-9(X+20\\,000+4Y)=36\\,000\\iff 4Y-20\\,000=4\\,000\\iff Y=6\\,000\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 000 kr</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Teckna lönen år 9</p><div class=\"facit-matte\">\\[\\text{A:}\\quad X+8\\cdot2Y=X+16Y\\]</div><div class=\"facit-matte\">\\[\\text{B:}\\quad X+20\\,000+8Y\\]</div></li><li><p class=\"facit-rubrik\">Aritmetisk summa: \\(S_n=\\frac{n(a_1+a_n)}{2}\\)</p><div class=\"facit-matte\">\\[\\text{A:}\\quad\\frac{9(X+X+16Y)}{2}=9X+72Y\\]</div><div class=\"facit-matte\">\\[\\text{B:}\\quad\\frac{9(X+20\\,000+X+20\\,000+8Y)}{2}=9X+180\\,000+36Y\\]</div></li><li><p class=\"facit-rubrik\">Modell A ger 36 000 kr mer</p><div class=\"facit-matte\">\\[9X+72Y=9X+180\\,000+36Y+36\\,000\\]</div><div class=\"facit-matte\">\\[36Y=216\\,000\\]</div><div class=\"facit-matte\">\\[Y=6\\,000\\]</div></li><li><p class=\"facit-rubrik\">Tolka resultatet</p><p>Lönen ökar med \\(Y\\) kr per år i modell B.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(Y=6\\,000\\).</p></div>",
         "ledtrad": "<p>Skriv båda summorna efter 9 år uttryckta i \\(X\\) och \\(Y\\). Vad händer med \\(X\\) när du tar skillnaden?</p>",
         "niva": "A",
         "poang": "0/1/2",
@@ -15466,14 +15466,14 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "En anställd enligt modell A har årslönen 360 000 kr år 11. Bestäm \\(X\\).",
         "t": "<p>Ett företag har två lönestegar där årslönerna bildar aritmetiska talföljder.</p><p><strong>Modell A:</strong> årslönen första året är \\(X\\) kr och ökar med \\(2Y\\) kr per år.<br><strong>Modell B:</strong> årslönen första året är \\((X+20\\,000)\\) kr och ökar med \\(Y\\) kr per år.</p><p>Efter 9 år har en anställd enligt modell A fått totalt 36 000 kr mer än en anställd enligt modell B.</p><p>Det gäller att \\(Y=6\\,000\\).</p><p>En anställd enligt modell A har årslönen 360 000 kr år 11. Bestäm \\(X\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Årslönen år 11 i modell A:</p><div class=\"facit-matte\">\\[X+10\\cdot2Y=X+20Y\\].</div></div></li><li><p>Med \\(Y=6\\,000\\): \\(X+120\\,000=360\\,000\\iff X=240\\,000\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 240 000 kr</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Teckna lönen år 9</p><div class=\"facit-matte\">\\[\\text{A:}\\quad X+8\\cdot2Y=X+16Y\\]</div><div class=\"facit-matte\">\\[\\text{B:}\\quad X+20\\,000+8Y\\]</div></li><li><p class=\"facit-rubrik\">Aritmetisk summa: \\(S_n=\\frac{n(a_1+a_n)}{2}\\)</p><div class=\"facit-matte\">\\[\\text{A:}\\quad\\frac{9(X+X+16Y)}{2}=9X+72Y\\]</div><div class=\"facit-matte\">\\[\\text{B:}\\quad\\frac{9(X+20\\,000+X+20\\,000+8Y)}{2}=9X+180\\,000+36Y\\]</div></li><li><p class=\"facit-rubrik\">Modell A ger 36 000 kr mer</p><div class=\"facit-matte\">\\[9X+72Y=9X+180\\,000+36Y+36\\,000\\]</div><div class=\"facit-matte\">\\[36Y=216\\,000\\]</div><div class=\"facit-matte\">\\[Y=6\\,000\\]</div></li><li><p class=\"facit-rubrik\">Teckna lönen år 11 i modell A</p><div class=\"facit-matte\">\\[X+10\\cdot2Y=360\\,000\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(Y=6\\,000\\)</p><div class=\"facit-matte\">\\[X+120\\,000=360\\,000\\]</div><div class=\"facit-matte\">\\[X=240\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(X=240\\,000\\).</p></div>",
         "ledtrad": "<p>Hur många ökningar på \\(2Y\\) har skett till år 11?</p>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Använd \\(S_n=\\dfrac{n(a_1+a_n)}{2}\\) för båda modellerna.</p>",
+    "ledtrad": "<p>Teckna lönen år 9 i båda modellerna. Vad händer med \\(X\\) när du jämför summorna?</p>",
     "traningsniva": 4
   },
   {
@@ -15483,7 +15483,7 @@ window.BANKMATF1 = [
     "typ": "ekvationssystem med två summor",
     "poang": "0/1/2",
     "t": "<p>Ett företag har en skuld på 360 000 kr som ska betalas av under 40 månader. Månadsbetalningarna bildar en aritmetisk talföljd. Efter 30 betalningar går företaget i konkurs, och då är en tredjedel av skulden obetald.</p><p>Hur mycket betalade företaget första månaden?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Hela planen:</p><div class=\"facit-matte\">\\[S_{40}=\\dfrac{40(2a+39d)}{2}=360\\,000\\iff 2a+39d=18\\,000\\].</div></div></li><li><div class=\"facit-berakning\"><p>Betalt efter 30 månader är två tredjedelar:</p><div class=\"facit-matte\">\\[S_{30}=\\dfrac{30(2a+29d)}{2}=240\\,000\\iff 2a+29d=16\\,000\\].</div></div></li><li><p>Subtraktion ger \\(10d=2\\,000\\), alltså \\(d=200\\), och \\(2a=18\\,000-7\\,800\\iff a=5\\,100\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 100 kr</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Aritmetisk summa med \\(a_n=a_1+(n-1)d\\): \\(S_n=\\frac{n\\left(2a_1+(n-1)d\\right)}{2}\\)</p></li><li><p class=\"facit-rubrik\">Alla 40 betalningar är 360 000 kr</p><div class=\"facit-matte\">\\[\\frac{40(2a_1+39d)}{2}=360\\,000\\]</div><div class=\"facit-matte\">\\[2a_1+39d=18\\,000\\]</div></li><li><p class=\"facit-rubrik\">Två tredjedelar är betalt efter 30 betalningar</p><div class=\"facit-matte\">\\[\\frac{30(2a_1+29d)}{2}=240\\,000\\]</div><div class=\"facit-matte\">\\[2a_1+29d=16\\,000\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera ekvationerna</p><div class=\"facit-matte\">\\[10d=2\\,000\\]</div><div class=\"facit-matte\">\\[d=200\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(d=200\\)</p><div class=\"facit-matte\">\\[2a_1=18\\,000-39\\cdot200=10\\,200\\]</div><div class=\"facit-matte\">\\[a_1=5\\,100\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 100 kr.</p></div>",
     "id": "2.615",
     "miniräknare": true,
     "geogebra": false,
@@ -15497,7 +15497,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Ställ upp en ekvation för hela planen och en för de 30 första månaderna. Använd \\(S_n=\\dfrac{n(2a_1+(n-1)d)}{2}\\).</p>",
+    "ledtrad": "<p>Hur mycket är betalt efter 30 månader? Ställ upp en ekvation för hela planen och en för de 30 första betalningarna.</p>",
     "traningsniva": 5,
     "svarEnhet": "kr"
   },
@@ -15508,7 +15508,7 @@ window.BANKMATF1 = [
     "typ": "kundtillväxt med förlust",
     "poang": "2/2/0",
     "t": "<p>Ett städföretag har 125 kunder och vill nå 600 kunder. Efter en kampanj räknar man med 10 nya kunder första veckan, 12 nya den andra, 14 nya den tredje och så vidare.</p><ol type=\"a\"><li>Hur många kunder har företaget efter tolv veckor, om ingen kund slutar?</li><li>Antag i stället att företaget samtidigt förlorar 3 kunder varje vecka. Efter hur många veckor har företaget 600 kunder?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(a_{12}=10+11\\cdot2=32\\) och \\(S_{12}=\\dfrac{12(10+32)}{2}=252\\).</p></li><li><div class=\"facit-matte\">\\[125+252=377\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 377 kunder</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Nettoökningen blir 7, 9, 11, … kunder per vecka, med</p><div class=\"facit-matte\">\\[d=2\\].</div></div></li><li><div class=\"facit-matte\">\\[S_n=\\dfrac{n(14+2(n-1))}{2}=n(n+6)\\].</div></li><li><div class=\"facit-matte\">\\[125+n(n+6)\\ge600\\iff n^2+6n-475\\ge0\\].</div></li><li><p>\\(n=19\\) ger precis \\(19\\cdot25=475\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 19 veckor</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm antalet nya kunder vecka 12</p><div class=\"facit-matte\">\\[a_{12}=10+11\\cdot2=32\\]</div></li><li><p class=\"facit-rubrik\">Aritmetisk summa: \\(S_n=\\frac{n(a_1+a_n)}{2}\\)</p><div class=\"facit-matte\">\\[S_{12}=\\frac{12(10+32)}{2}=252\\]</div></li><li><p class=\"facit-rubrik\">Lägg till kunderna från början</p><div class=\"facit-matte\">\\[125+252=377\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 377 kunder.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Teckna nettoökningen vecka \\(n\\)</p><p>Den första veckan är nettoökningen \\(10-3=7\\) kunder.</p><div class=\"facit-matte\">\\[a_n=7+(n-1)\\cdot2=2n+5\\]</div></li><li><p class=\"facit-rubrik\">Aritmetisk summa: \\(S_n=\\frac{n(a_1+a_n)}{2}\\)</p><div class=\"facit-matte\">\\[S_n=\\frac{n(7+2n+5)}{2}=n^2+6n\\]</div></li><li><p class=\"facit-rubrik\">Företaget behöver 475 kunder till</p><div class=\"facit-matte\">\\[n^2+6n=600-125\\]</div><div class=\"facit-matte\">\\[n^2+6n-475=0\\]</div><div class=\"facit-matte\">\\[n=-3\\pm\\sqrt{9+475}=-3\\pm22\\]</div><div class=\"facit-matte\">\\[n_1=19\\qquad n_2=-25\\]</div><p>Antalet veckor är positivt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 19 veckor.</p></div></div></div>",
     "id": "2.616",
     "miniräknare": true,
     "geogebra": false,
@@ -15542,7 +15542,7 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "Hur många kunder har företaget efter tolv veckor, om ingen kund slutar?",
         "t": "<p>Ett städföretag har 125 kunder och vill nå 600 kunder. Efter en kampanj räknar man med 10 nya kunder första veckan, 12 nya den andra, 14 nya den tredje och så vidare.</p><p>Hur många kunder har företaget efter tolv veckor, om ingen kund slutar?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(a_{12}=10+11\\cdot2=32\\) och \\(S_{12}=\\dfrac{12(10+32)}{2}=252\\).</p></li><li><div class=\"facit-matte\">\\[125+252=377\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 377 kunder</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm antalet nya kunder vecka 12</p><div class=\"facit-matte\">\\[a_{12}=10+11\\cdot2=32\\]</div></li><li><p class=\"facit-rubrik\">Aritmetisk summa: \\(S_n=\\frac{n(a_1+a_n)}{2}\\)</p><div class=\"facit-matte\">\\[S_{12}=\\frac{12(10+32)}{2}=252\\]</div></li><li><p class=\"facit-rubrik\">Lägg till kunderna från början</p><div class=\"facit-matte\">\\[125+252=377\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 377 kunder.</p></div>",
         "ledtrad": "<p>Glöm inte de 125 kunder som fanns från början.</p>",
         "niva": "E",
         "poang": "2/0/0",
@@ -15552,25 +15552,25 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "Antag att företaget samtidigt förlorar 3 kunder varje vecka. Efter hur många veckor har företaget 600 kunder?",
         "t": "<p>Ett städföretag har 125 kunder och vill nå 600 kunder. Efter en kampanj räknar man med 10 nya kunder första veckan, 12 nya den andra, 14 nya den tredje och så vidare.</p><p>Antag att företaget samtidigt förlorar 3 kunder varje vecka. Efter hur många veckor har företaget 600 kunder?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Nettoökningen blir 7, 9, 11, … kunder per vecka, med</p><div class=\"facit-matte\">\\[d=2\\].</div></div></li><li><div class=\"facit-matte\">\\[S_n=\\dfrac{n(14+2(n-1))}{2}=n(n+6)\\].</div></li><li><div class=\"facit-matte\">\\[125+n(n+6)\\ge600\\iff n^2+6n-475\\ge0\\].</div></li><li><p>\\(n=19\\) ger precis \\(19\\cdot25=475\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 19 veckor</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Teckna nettoökningen vecka \\(n\\)</p><p>Den första veckan är nettoökningen \\(10-3=7\\) kunder.</p><div class=\"facit-matte\">\\[a_n=7+(n-1)\\cdot2=2n+5\\]</div></li><li><p class=\"facit-rubrik\">Aritmetisk summa: \\(S_n=\\frac{n(a_1+a_n)}{2}\\)</p><div class=\"facit-matte\">\\[S_n=\\frac{n(7+2n+5)}{2}=n^2+6n\\]</div></li><li><p class=\"facit-rubrik\">Företaget behöver 475 kunder till</p><div class=\"facit-matte\">\\[n^2+6n=600-125\\]</div><div class=\"facit-matte\">\\[n^2+6n-475=0\\]</div><div class=\"facit-matte\">\\[n=-3\\pm\\sqrt{9+475}=-3\\pm22\\]</div><div class=\"facit-matte\">\\[n_1=19\\qquad n_2=-25\\]</div><p>Antalet veckor är positivt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 19 veckor.</p></div>",
         "ledtrad": "<p>Vilken blir nettoökningen den första veckan? Den bildar också en aritmetisk talföljd.</p>",
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 4
       }
     ],
-    "ledtrad": "<p>Antalet nya kunder per vecka bildar en aritmetisk talföljd.</p>",
+    "ledtrad": "<p>Vilken sorts talföljd bildar antalet nya kunder per vecka?</p>",
     "traningsniva": 4
   },
   {
     "kap": 2,
     "omr": "talfoljder_tillampningar",
     "niva": "E",
-    "typ": "lön som geometrisk talföljd",
+    "typ": "försäljning som geometrisk talföljd",
     "poang": "2/0/0",
-    "t": "<p>Frans arbetade 30 månader på ett företag. Första månadslönen var 22 000 kr, och varje följande månad ökade lönen med 5,0 %.</p><ol type=\"a\"><li>Hur stor var månadslönen den sista månaden?</li><li>Hur mycket tjänade Frans sammanlagt under de 30 månaderna?</li></ol>",
+    "t": "<p>Frans öppnar en webbutik. Den första månaden säljer han för 22 000 kr. Därefter ökar försäljningen med 5,0 % varje månad.</p><ol type=\"a\"><li>Hur mycket säljer han för den trettionde månaden?</li><li>Hur mycket säljer han för totalt under de 30 första månaderna?</li></ol>",
     "kgInstruktion": "a) Avrunda till hela kronor. b) Avrunda till hela kronor.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[a_{30}=22\\,000\\cdot1{,}05^{29}\\approx90\\,555\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 90 555 kr</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[S_{30}=\\dfrac{22\\,000(1{,}05^{30}-1)}{1{,}05-1}\\approx1\\,461\\,655\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 461 655 kr</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Geometrisk talföljd: \\(a_n=a_1\\cdot k^{n-1}\\)</p><p>En ökning med 5,0 % ger \\(k=1{,}05\\).</p><div class=\"facit-matte\">\\[a_{30}=22\\,000\\cdot1{,}05^{29}\\approx90\\,555\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 90 555 kr.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Geometrisk summa: \\(S_n=\\frac{a_1(k^n-1)}{k-1}\\)</p><p>En ökning med 5,0 % ger \\(k=1{,}05\\).</p><div class=\"facit-matte\">\\[S_{30}=\\frac{22\\,000(1{,}05^{30}-1)}{1{,}05-1}\\approx1\\,461\\,655\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 1 461 655 kr.</p></div></div></div>",
     "id": "2.617",
     "miniräknare": true,
     "geogebra": false,
@@ -15602,13 +15602,13 @@ window.BANKMATF1 = [
       "kr"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Frans arbetade 30 månader på ett företag. Första månadslönen var 22 000 kr, och varje följande månad ökade lönen med 5,0 %.</p>",
+    "spelIntro": "<p>Frans öppnar en webbutik. Den första månaden säljer han för 22 000 kr. Därefter ökar försäljningen med 5,0 % varje månad.</p>",
     "spelDelar": [{
         "etikett": "a",
-        "fraga": "Hur stor var månadslönen den sista månaden?",
-        "t": "<p>Frans arbetade 30 månader på ett företag. Första månadslönen var 22 000 kr, och varje följande månad ökade lönen med 5,0 %.</p><p>Hur stor var månadslönen den sista månaden?</p>",
+        "fraga": "Hur mycket säljer han för den trettionde månaden?",
+        "t": "<p>Frans öppnar en webbutik. Den första månaden säljer han för 22 000 kr. Därefter ökar försäljningen med 5,0 % varje månad.</p><p>Hur mycket säljer han för den trettionde månaden?</p>",
         "kgInstruktion": "Avrunda till hela kronor.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[a_{30}=22\\,000\\cdot1{,}05^{29}\\approx90\\,555\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 90 555 kr</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Geometrisk talföljd: \\(a_n=a_1\\cdot k^{n-1}\\)</p><p>En ökning med 5,0 % ger \\(k=1{,}05\\).</p><div class=\"facit-matte\">\\[a_{30}=22\\,000\\cdot1{,}05^{29}\\approx90\\,555\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 90 555 kr.</p></div>",
         "ledtrad": "<p>Förändringsfaktorn är 1,05. Hur många ökningar har skett till månad 30?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -15616,16 +15616,16 @@ window.BANKMATF1 = [
       },
       {
         "etikett": "b",
-        "fraga": "Hur mycket tjänade Frans sammanlagt under de 30 månaderna?",
-        "t": "<p>Frans arbetade 30 månader på ett företag. Första månadslönen var 22 000 kr, och varje följande månad ökade lönen med 5,0 %.</p><p>Hur mycket tjänade Frans sammanlagt under de 30 månaderna?</p>",
+        "fraga": "Hur mycket säljer han för totalt under de 30 första månaderna?",
+        "t": "<p>Frans öppnar en webbutik. Den första månaden säljer han för 22 000 kr. Därefter ökar försäljningen med 5,0 % varje månad.</p><p>Hur mycket säljer han för totalt under de 30 första månaderna?</p>",
         "kgInstruktion": "Avrunda till hela kronor.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[S_{30}=\\dfrac{22\\,000(1{,}05^{30}-1)}{1{,}05-1}\\approx1\\,461\\,655\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 461 655 kr</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Geometrisk summa: \\(S_n=\\frac{a_1(k^n-1)}{k-1}\\)</p><p>En ökning med 5,0 % ger \\(k=1{,}05\\).</p><div class=\"facit-matte\">\\[S_{30}=\\frac{22\\,000(1{,}05^{30}-1)}{1{,}05-1}\\approx1\\,461\\,655\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 1 461 655 kr.</p></div>",
         "ledtrad": "<p>Använd summaformeln för en geometrisk talföljd.</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
       }],
-    "ledtrad": "<p>Lönerna bildar en geometrisk talföljd med kvoten 1,05.</p>",
+    "ledtrad": "<p>Vilken förändringsfaktor hör till ökningen? Vilken sorts talföljd bildar försäljningen?</p>",
     "traningsniva": 2
   },
   {
@@ -15636,7 +15636,7 @@ window.BANKMATF1 = [
     "poang": "1/2/0",
     "t": "<p>Olga fick 100 kr av sin farfar när hon fyllde 1 år. Varje födelsedag därefter ökade beloppet med 20 % jämfört med året före.</p><ol type=\"a\"><li>Hur mycket fick Olga på sin 10-årsdag?</li><li>På vilken födelsedag fick hon för första gången mer än 10 000 kr? Ange åldern.</li></ol>",
     "kgInstruktion": "a) Avrunda till hela kronor.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[a_{10}=100\\cdot1{,}2^{9}\\approx516\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 516 kr</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>På \\(n\\)-årsdagen får hon \\(100\\cdot1{,}2^{n-1}\\) kr.</p></li><li><div class=\"facit-matte\">\\[1{,}2^{n-1}\\gt100\\iff n-1\\gt\\dfrac{\\lg100}{\\lg1{,}2}\\approx25{,}3\\].</div></li><li><p>Minsta heltal är \\(n-1=26\\), alltså \\(n=27\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 27-årsdagen</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Geometrisk talföljd: \\(a_n=a_1\\cdot k^{n-1}\\)</p><p>En ökning med 20 % ger \\(k=1{,}2\\).</p><div class=\"facit-matte\">\\[a_{10}=100\\cdot1{,}2^9\\approx516\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 516 kr.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Geometrisk talföljd: \\(a_n=a_1\\cdot k^{n-1}\\)</p><p>En ökning med 20 % ger \\(k=1{,}2\\).</p><div class=\"facit-matte\">\\[100\\cdot1{,}2^{n-1}\\gt10\\,000\\]</div><div class=\"facit-matte\">\\[1{,}2^{n-1}\\gt100\\]</div></li><li><p class=\"facit-rubrik\">Logaritmera båda leden</p><div class=\"facit-matte\">\\[n-1\\gt\\frac{\\lg100}{\\lg1{,}2}\\approx25{,}3\\]</div><p>Det minsta heltalet är \\(n-1=26\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> När hon fyllde 27 år.</p></div></div></div>",
     "id": "2.619",
     "miniräknare": true,
     "geogebra": false,
@@ -15674,7 +15674,7 @@ window.BANKMATF1 = [
         "fraga": "Hur mycket fick Olga på sin 10-årsdag?",
         "t": "<p>Olga fick 100 kr av sin farfar när hon fyllde 1 år. Varje födelsedag därefter ökade beloppet med 20 % jämfört med året före.</p><p>Hur mycket fick Olga på sin 10-årsdag?</p>",
         "kgInstruktion": "Avrunda till hela kronor.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[a_{10}=100\\cdot1{,}2^{9}\\approx516\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 516 kr</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Geometrisk talföljd: \\(a_n=a_1\\cdot k^{n-1}\\)</p><p>En ökning med 20 % ger \\(k=1{,}2\\).</p><div class=\"facit-matte\">\\[a_{10}=100\\cdot1{,}2^9\\approx516\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 516 kr.</p></div>",
         "ledtrad": "<p>Hur många ökningar har skett från 1-årsdagen till 10-årsdagen?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -15684,13 +15684,13 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "På vilken födelsedag fick hon för första gången mer än 10 000 kr? Ange åldern.",
         "t": "<p>Olga fick 100 kr av sin farfar när hon fyllde 1 år. Varje födelsedag därefter ökade beloppet med 20 % jämfört med året före.</p><p>På vilken födelsedag fick hon för första gången mer än 10 000 kr? Ange åldern.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>På \\(n\\)-årsdagen får hon \\(100\\cdot1{,}2^{n-1}\\) kr.</p></li><li><div class=\"facit-matte\">\\[1{,}2^{n-1}\\gt100\\iff n-1\\gt\\dfrac{\\lg100}{\\lg1{,}2}\\approx25{,}3\\].</div></li><li><p>Minsta heltal är \\(n-1=26\\), alltså \\(n=27\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 27-årsdagen</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Geometrisk talföljd: \\(a_n=a_1\\cdot k^{n-1}\\)</p><p>En ökning med 20 % ger \\(k=1{,}2\\).</p><div class=\"facit-matte\">\\[100\\cdot1{,}2^{n-1}\\gt10\\,000\\]</div><div class=\"facit-matte\">\\[1{,}2^{n-1}\\gt100\\]</div></li><li><p class=\"facit-rubrik\">Logaritmera båda leden</p><div class=\"facit-matte\">\\[n-1\\gt\\frac{\\lg100}{\\lg1{,}2}\\approx25{,}3\\]</div><p>Det minsta heltalet är \\(n-1=26\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> När hon fyllde 27 år.</p></div>",
         "ledtrad": "<p>Ställ upp en olikhet och lös den med logaritmer.</p>",
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 3
       }],
-    "ledtrad": "<p>Beloppen bildar en geometrisk talföljd.</p>",
+    "ledtrad": "<p>Vilken förändringsfaktor hör till ökningen? Vilken sorts talföljd bildar beloppen?</p>",
     "traningsniva": 3
   },
   {
@@ -15700,7 +15700,7 @@ window.BANKMATF1 = [
     "typ": "två geometriska produktionsmodeller",
     "poang": "3/2/0",
     "t": "<p>Ett företag fasar ut hörlursmodell A och ökar tillverkningen av modell B under 24 månader.</p><p>Första månaden tillverkas 5 000 av modell A, och sedan minskar tillverkningen med 20 % per månad.<br>Första månaden tillverkas 1 000 av modell B, och sedan ökar tillverkningen med 5 % per månad.</p><ol type=\"a\"><li>Hur många av modell A tillverkas den femte månaden?</li><li>Hur många av modell A tillverkas totalt under de 24 månaderna?</li><li>Hur många av modell B tillverkas den sista månaden?</li><li>Vilken månad tillverkas för första gången fler av modell B än av modell A?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[a_5=5\\,000\\cdot0{,}80^4=2\\,048\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 048</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[S_{24}=\\dfrac{5\\,000(1-0{,}80^{24})}{1-0{,}80}\\approx24\\,882\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 24 882</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[a_{24}=1\\,000\\cdot1{,}05^{23}\\approx3\\,072\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 072</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>Villkoret är \\(1\\,000\\cdot1{,}05^{n-1}\\gt5\\,000\\cdot0{,}80^{n-1}\\iff\\left(\\dfrac{1{,}05}{0{,}80}\\right)^{n-1}\\gt5\\).</p></li><li><p>\\(n-1\\gt\\dfrac{\\lg5}{\\lg1{,}3125}\\approx5{,}9\\), alltså \\(n-1=6\\) och \\(n=7\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> månad 7</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Geometrisk talföljd: \\(a_n=a_1\\cdot k^{n-1}\\)</p><p>En minskning med 20 % ger \\(k=0{,}80\\).</p><div class=\"facit-matte\">\\[a_5=5\\,000\\cdot0{,}80^4=2\\,048\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 048 hörlurar.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Geometrisk summa: \\(S_n=\\frac{a_1(k^n-1)}{k-1}\\)</p><p>Byt tecken i täljaren och nämnaren eftersom \\(k=0{,}80\\) är mindre än 1.</p><div class=\"facit-matte\">\\[S_{24}=\\frac{5\\,000(1-0{,}80^{24})}{1-0{,}80}\\approx24\\,882\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 24 882 hörlurar.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Geometrisk talföljd: \\(a_n=a_1\\cdot k^{n-1}\\)</p><p>En ökning med 5 % ger \\(k=1{,}05\\).</p><div class=\"facit-matte\">\\[a_{24}=1\\,000\\cdot1{,}05^{23}\\approx3\\,072\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 3 072 hörlurar.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ställ upp en olikhet för månad \\(n\\)</p><div class=\"facit-matte\">\\[1\\,000\\cdot1{,}05^{n-1}\\gt5\\,000\\cdot0{,}80^{n-1}\\]</div></li><li><p class=\"facit-rubrik\">Samla potenserna</p><div class=\"facit-matte\">\\[\\left(\\frac{1{,}05}{0{,}80}\\right)^{n-1}\\gt5\\]</div></li><li><p class=\"facit-rubrik\">Logaritmera båda leden</p><div class=\"facit-matte\">\\[n-1\\gt\\frac{\\lg5}{\\lg1{,}3125}\\approx5{,}9\\]</div><p>Det minsta heltalet är \\(n-1=6\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Månad 7.</p></div></div></div>",
     "id": "2.620",
     "miniräknare": true,
     "geogebra": false,
@@ -15742,7 +15742,7 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "Hur många av modell A tillverkas den femte månaden?",
         "t": "<p>Ett företag fasar ut hörlursmodell A och ökar tillverkningen av modell B under 24 månader.</p><p>Första månaden tillverkas 5 000 av modell A, och sedan minskar tillverkningen med 20 % per månad.<br>Första månaden tillverkas 1 000 av modell B, och sedan ökar tillverkningen med 5 % per månad.</p><p>Hur många av modell A tillverkas den femte månaden?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[a_5=5\\,000\\cdot0{,}80^4=2\\,048\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 048</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Geometrisk talföljd: \\(a_n=a_1\\cdot k^{n-1}\\)</p><p>En minskning med 20 % ger \\(k=0{,}80\\).</p><div class=\"facit-matte\">\\[a_5=5\\,000\\cdot0{,}80^4=2\\,048\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 048 hörlurar.</p></div>",
         "ledtrad": "<p>Vilken förändringsfaktor motsvarar en minskning med 20 %?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -15752,7 +15752,7 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "Hur många av modell A tillverkas totalt under de 24 månaderna?",
         "t": "<p>Ett företag fasar ut hörlursmodell A och ökar tillverkningen av modell B under 24 månader.</p><p>Första månaden tillverkas 5 000 av modell A, och sedan minskar tillverkningen med 20 % per månad.<br>Första månaden tillverkas 1 000 av modell B, och sedan ökar tillverkningen med 5 % per månad.</p><p>Hur många av modell A tillverkas totalt under de 24 månaderna?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[S_{24}=\\dfrac{5\\,000(1-0{,}80^{24})}{1-0{,}80}\\approx24\\,882\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 24 882</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Geometrisk summa: \\(S_n=\\frac{a_1(k^n-1)}{k-1}\\)</p><p>Byt tecken i täljaren och nämnaren eftersom \\(k=0{,}80\\) är mindre än 1.</p><div class=\"facit-matte\">\\[S_{24}=\\frac{5\\,000(1-0{,}80^{24})}{1-0{,}80}\\approx24\\,882\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 24 882 hörlurar.</p></div>",
         "ledtrad": "<p>Använd summaformeln med kvoten 0,80.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -15762,7 +15762,7 @@ window.BANKMATF1 = [
         "etikett": "c",
         "fraga": "Hur många av modell B tillverkas den sista månaden?",
         "t": "<p>Ett företag fasar ut hörlursmodell A och ökar tillverkningen av modell B under 24 månader.</p><p>Första månaden tillverkas 5 000 av modell A, och sedan minskar tillverkningen med 20 % per månad.<br>Första månaden tillverkas 1 000 av modell B, och sedan ökar tillverkningen med 5 % per månad.</p><p>Hur många av modell B tillverkas den sista månaden?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[a_{24}=1\\,000\\cdot1{,}05^{23}\\approx3\\,072\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 072</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Geometrisk talföljd: \\(a_n=a_1\\cdot k^{n-1}\\)</p><p>En ökning med 5 % ger \\(k=1{,}05\\).</p><div class=\"facit-matte\">\\[a_{24}=1\\,000\\cdot1{,}05^{23}\\approx3\\,072\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 3 072 hörlurar.</p></div>",
         "ledtrad": "<p>Hur många ökningar sker från månad 1 till månad 24?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -15772,14 +15772,14 @@ window.BANKMATF1 = [
         "etikett": "d",
         "fraga": "Vilken månad tillverkas för första gången fler av modell B än av modell A?",
         "t": "<p>Ett företag fasar ut hörlursmodell A och ökar tillverkningen av modell B under 24 månader.</p><p>Första månaden tillverkas 5 000 av modell A, och sedan minskar tillverkningen med 20 % per månad.<br>Första månaden tillverkas 1 000 av modell B, och sedan ökar tillverkningen med 5 % per månad.</p><p>Vilken månad tillverkas för första gången fler av modell B än av modell A?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Villkoret är \\(1\\,000\\cdot1{,}05^{n-1}\\gt5\\,000\\cdot0{,}80^{n-1}\\iff\\left(\\dfrac{1{,}05}{0{,}80}\\right)^{n-1}\\gt5\\).</p></li><li><p>\\(n-1\\gt\\dfrac{\\lg5}{\\lg1{,}3125}\\approx5{,}9\\), alltså \\(n-1=6\\) och \\(n=7\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> månad 7</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ställ upp en olikhet för månad \\(n\\)</p><div class=\"facit-matte\">\\[1\\,000\\cdot1{,}05^{n-1}\\gt5\\,000\\cdot0{,}80^{n-1}\\]</div></li><li><p class=\"facit-rubrik\">Samla potenserna</p><div class=\"facit-matte\">\\[\\left(\\frac{1{,}05}{0{,}80}\\right)^{n-1}\\gt5\\]</div></li><li><p class=\"facit-rubrik\">Logaritmera båda leden</p><div class=\"facit-matte\">\\[n-1\\gt\\frac{\\lg5}{\\lg1{,}3125}\\approx5{,}9\\]</div><p>Det minsta heltalet är \\(n-1=6\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Månad 7.</p></div>",
         "ledtrad": "<p>Ställ upp en olikhet mellan de två månadsproduktionerna och samla potenserna.</p>",
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 4
       }
     ],
-    "ledtrad": "<p>Tillverkningen av varje modell bildar en geometrisk talföljd.</p>",
+    "ledtrad": "<p>Vilka förändringsfaktorer hör till de två modellerna?</p>",
     "traningsniva": 4
   },
   {
@@ -15789,7 +15789,7 @@ window.BANKMATF1 = [
     "typ": "fördubblade vinster",
     "poang": "1/2/0",
     "t": "<p>I en frågesport ger första rätta svaret 100 kr, det andra 200 kr, det tredje 400 kr och så vidare. Vid första felsvaret är tävlingen slut och deltagaren får behålla en tiondel av summan av alla vinster dittills.</p><ol type=\"a\"><li>Bernard svarar rätt på 5 frågor och sedan fel. Hur mycket får han behålla?</li><li>Lisa fick behålla 20 971 510 kr. Hur många frågor svarade hon rätt på?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[100+200+400+800+1\\,600=3\\,100\\].</div></li><li><p>En tiondel är 310.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 310 kr</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>Efter \\(n\\) rätt är summan \\(\\dfrac{100(2^n-1)}{2-1}\\), och hon behåller \\(10(2^n-1)\\).</p></li><li><div class=\"facit-matte\">\\[10(2^n-1)=20\\,971\\,510\\iff 2^n=2\\,097\\,152\\iff n=21\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 21 frågor</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna summan av de fem vinsterna</p><div class=\"facit-matte\">\\[100+200+400+800+1\\,600=3\\,100\\]</div></li><li><p class=\"facit-rubrik\">Beräkna en tiondel</p><div class=\"facit-matte\">\\[\\frac{3\\,100}{10}=310\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 310 kr.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Geometrisk summa: \\(S_n=\\frac{a_1(k^n-1)}{k-1}\\)</p><p>Här är \\(a_1=100\\) och \\(k=2\\).</p><div class=\"facit-matte\">\\[S_n=\\frac{100(2^n-1)}{2-1}=100(2^n-1)\\]</div></li><li><p class=\"facit-rubrik\">En tiondel av summan är 20 971 510 kr</p><div class=\"facit-matte\">\\[10(2^n-1)=20\\,971\\,510\\]</div><div class=\"facit-matte\">\\[2^n=2\\,097\\,152\\]</div></li><li><p class=\"facit-rubrik\">Logaritmera båda leden</p><div class=\"facit-matte\">\\[n=\\frac{\\lg2\\,097\\,152}{\\lg2}=21\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 21 frågor.</p></div></div></div>",
     "id": "2.621",
     "miniräknare": true,
     "geogebra": false,
@@ -15828,7 +15828,7 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "Bernard svarar rätt på 5 frågor och sedan fel. Hur mycket får han behålla?",
         "t": "<p>I en frågesport ger första rätta svaret 100 kr, det andra 200 kr, det tredje 400 kr och så vidare. Vid första felsvaret är tävlingen slut och deltagaren får behålla en tiondel av summan av alla vinster dittills.</p><p>Bernard svarar rätt på 5 frågor och sedan fel. Hur mycket får han behålla?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[100+200+400+800+1\\,600=3\\,100\\].</div></li><li><p>En tiondel är 310.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 310 kr</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna summan av de fem vinsterna</p><div class=\"facit-matte\">\\[100+200+400+800+1\\,600=3\\,100\\]</div></li><li><p class=\"facit-rubrik\">Beräkna en tiondel</p><div class=\"facit-matte\">\\[\\frac{3\\,100}{10}=310\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 310 kr.</p></div>",
         "ledtrad": "<p>Summera vinsterna och ta en tiondel.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -15838,14 +15838,14 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "Lisa fick behålla 20 971 510 kr. Hur många frågor svarade hon rätt på?",
         "t": "<p>I en frågesport ger första rätta svaret 100 kr, det andra 200 kr, det tredje 400 kr och så vidare. Vid första felsvaret är tävlingen slut och deltagaren får behålla en tiondel av summan av alla vinster dittills.</p><p>Lisa fick behålla 20 971 510 kr. Hur många frågor svarade hon rätt på?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Efter \\(n\\) rätt är summan \\(\\dfrac{100(2^n-1)}{2-1}\\), och hon behåller \\(10(2^n-1)\\).</p></li><li><div class=\"facit-matte\">\\[10(2^n-1)=20\\,971\\,510\\iff 2^n=2\\,097\\,152\\iff n=21\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 21 frågor</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Geometrisk summa: \\(S_n=\\frac{a_1(k^n-1)}{k-1}\\)</p><p>Här är \\(a_1=100\\) och \\(k=2\\).</p><div class=\"facit-matte\">\\[S_n=\\frac{100(2^n-1)}{2-1}=100(2^n-1)\\]</div></li><li><p class=\"facit-rubrik\">En tiondel av summan är 20 971 510 kr</p><div class=\"facit-matte\">\\[10(2^n-1)=20\\,971\\,510\\]</div><div class=\"facit-matte\">\\[2^n=2\\,097\\,152\\]</div></li><li><p class=\"facit-rubrik\">Logaritmera båda leden</p><div class=\"facit-matte\">\\[n=\\frac{\\lg2\\,097\\,152}{\\lg2}=21\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 21 frågor.</p></div>",
         "ledtrad": "<p>Skriv summan av de \\(n\\) första vinsterna med summaformeln och glöm inte tiondelen.</p>",
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Vinsterna bildar en geometrisk talföljd med kvoten 2.</p>",
+    "ledtrad": "<p>Vilken sorts talföljd bildar vinsterna? Glöm inte att deltagaren bara får behålla en tiondel.</p>",
     "traningsniva": 3
   },
   {
@@ -15856,7 +15856,7 @@ window.BANKMATF1 = [
     "poang": "2/2/0",
     "t": "<p>En gammal ångbåt förbrukar 5,0 ton kol på första turen över en sjö. På grund av slitage går det åt 2,0 % mer kol för varje ny tur.</p><ol type=\"a\"><li>Hur mycket kol går åt på den tionde turen?</li><li>Hur mycket kol går åt sammanlagt på de tio första turerna?</li><li>Inför säsongen finns 360 ton kol. Hur många hela turer räcker kolet till?</li></ol>",
     "kgInstruktion": "a) Avrunda till tre decimaler. b) Avrunda till tre decimaler.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[a_{10}=5{,}0\\cdot1{,}02^{9}\\approx5{,}975\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,975 ton</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[S_{10}=\\dfrac{5{,}0(1{,}02^{10}-1)}{1{,}02-1}\\approx54{,}749\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 54,749 ton</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\dfrac{5{,}0(1{,}02^{n}-1)}{0{,}02}\\le360\\iff 1{,}02^n\\le2{,}44\\iff n\\le\\dfrac{\\lg2{,}44}{\\lg1{,}02}\\approx45{,}04\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 45 turer</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Geometrisk talföljd: \\(a_n=a_1\\cdot k^{n-1}\\)</p><p>En ökning med 2,0 % ger \\(k=1{,}02\\).</p><div class=\"facit-matte\">\\[a_{10}=5{,}0\\cdot1{,}02^9\\approx5{,}975\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 5,975 ton.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Geometrisk summa: \\(S_n=\\frac{a_1(k^n-1)}{k-1}\\)</p><p>En ökning med 2,0 % ger \\(k=1{,}02\\).</p><div class=\"facit-matte\">\\[S_{10}=\\frac{5{,}0(1{,}02^{10}-1)}{1{,}02-1}\\approx54{,}749\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 54,749 ton.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Geometrisk summa: \\(S_n=\\frac{a_1(k^n-1)}{k-1}\\)</p><p>En ökning med 2,0 % ger \\(k=1{,}02\\).</p><div class=\"facit-matte\">\\[\\frac{5{,}0(1{,}02^n-1)}{0{,}02}\\le360\\]</div><div class=\"facit-matte\">\\[1{,}02^n\\le2{,}44\\]</div></li><li><p class=\"facit-rubrik\">Logaritmera båda leden</p><div class=\"facit-matte\">\\[n\\le\\frac{\\lg2{,}44}{\\lg1{,}02}\\approx45{,}04\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 45 turer.</p></div></div></div>",
     "id": "2.623",
     "miniräknare": true,
     "geogebra": false,
@@ -15899,7 +15899,7 @@ window.BANKMATF1 = [
         "fraga": "Hur mycket kol går åt på den tionde turen?",
         "t": "<p>En gammal ångbåt förbrukar 5,0 ton kol på första turen över en sjö. På grund av slitage går det åt 2,0 % mer kol för varje ny tur.</p><p>Hur mycket kol går åt på den tionde turen?</p>",
         "kgInstruktion": "Avrunda till tre decimaler.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[a_{10}=5{,}0\\cdot1{,}02^{9}\\approx5{,}975\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,975 ton</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Geometrisk talföljd: \\(a_n=a_1\\cdot k^{n-1}\\)</p><p>En ökning med 2,0 % ger \\(k=1{,}02\\).</p><div class=\"facit-matte\">\\[a_{10}=5{,}0\\cdot1{,}02^9\\approx5{,}975\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 5,975 ton.</p></div>",
         "ledtrad": "<p>Hur många ökningar på 2 % har skett till tur 10?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -15910,7 +15910,7 @@ window.BANKMATF1 = [
         "fraga": "Hur mycket kol går åt sammanlagt på de tio första turerna?",
         "t": "<p>En gammal ångbåt förbrukar 5,0 ton kol på första turen över en sjö. På grund av slitage går det åt 2,0 % mer kol för varje ny tur.</p><p>Hur mycket kol går åt sammanlagt på de tio första turerna?</p>",
         "kgInstruktion": "Avrunda till tre decimaler.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[S_{10}=\\dfrac{5{,}0(1{,}02^{10}-1)}{1{,}02-1}\\approx54{,}749\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 54,749 ton</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Geometrisk summa: \\(S_n=\\frac{a_1(k^n-1)}{k-1}\\)</p><p>En ökning med 2,0 % ger \\(k=1{,}02\\).</p><div class=\"facit-matte\">\\[S_{10}=\\frac{5{,}0(1{,}02^{10}-1)}{1{,}02-1}\\approx54{,}749\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 54,749 ton.</p></div>",
         "ledtrad": "<p>Använd summaformeln för en geometrisk talföljd.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -15920,13 +15920,13 @@ window.BANKMATF1 = [
         "etikett": "c",
         "fraga": "Inför säsongen finns 360 ton kol. Hur många hela turer räcker kolet till?",
         "t": "<p>En gammal ångbåt förbrukar 5,0 ton kol på första turen över en sjö. På grund av slitage går det åt 2,0 % mer kol för varje ny tur.</p><p>Inför säsongen finns 360 ton kol. Hur många hela turer räcker kolet till?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\dfrac{5{,}0(1{,}02^{n}-1)}{0{,}02}\\le360\\iff 1{,}02^n\\le2{,}44\\iff n\\le\\dfrac{\\lg2{,}44}{\\lg1{,}02}\\approx45{,}04\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 45 turer</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Geometrisk summa: \\(S_n=\\frac{a_1(k^n-1)}{k-1}\\)</p><p>En ökning med 2,0 % ger \\(k=1{,}02\\).</p><div class=\"facit-matte\">\\[\\frac{5{,}0(1{,}02^n-1)}{0{,}02}\\le360\\]</div><div class=\"facit-matte\">\\[1{,}02^n\\le2{,}44\\]</div></li><li><p class=\"facit-rubrik\">Logaritmera båda leden</p><div class=\"facit-matte\">\\[n\\le\\frac{\\lg2{,}44}{\\lg1{,}02}\\approx45{,}04\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 45 turer.</p></div>",
         "ledtrad": "<p>Sätt summan av de \\(n\\) första turerna lika med 360 och lös med logaritmer.</p>",
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 3
       }],
-    "ledtrad": "<p>Kolförbrukningen per tur bildar en geometrisk talföljd med kvoten 1,02.</p>",
+    "ledtrad": "<p>Vilken förändringsfaktor hör till ökningen? Vilken sorts talföljd bildar förbrukningen?</p>",
     "traningsniva": 3
   },
   {
@@ -15937,7 +15937,7 @@ window.BANKMATF1 = [
     "poang": "2/3/0",
     "t": "<p>Max övar på gamla högskoleprov. Första provet tar honom 200 minuter och det andra 195 minuter. Antag att tiderna bildar en geometrisk talföljd.</p><ol type=\"a\"><li>Hur lång tid tar det sjätte provet?</li><li>Hur lång tid tar de tolv första proven sammanlagt?</li><li>Vilket prov är det första som Max klarar på under 2 timmar?</li></ol>",
     "kgInstruktion": "a) Avrunda till hela minuter. b) Avrunda till hela minuter.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Kvoten är</p><div class=\"facit-matte\">\\[k=\\dfrac{195}{200}=0{,}975\\].</div></div></li><li><div class=\"facit-matte\">\\[a_6=200\\cdot0{,}975^5\\approx176\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 176 minuter</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(k=0{,}975\\) och \\(S_{12}=\\dfrac{200(1-0{,}975^{12})}{1-0{,}975}\\approx2\\,096\\) minuter, knappt 35 timmar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 096 minuter</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[200\\cdot0{,}975^{n-1}\\lt120\\iff0{,}975^{n-1}\\lt0{,}6\\iff n-1\\gt\\dfrac{\\lg0{,}6}{\\lg0{,}975}\\approx20{,}2\\].</div></li><li><p>Alltså \\(n-1=21\\) och \\(n=22\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> prov 22</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvoten är en term dividerad med den föregående</p><div class=\"facit-matte\">\\[k=\\frac{195}{200}=0{,}975\\]</div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Geometrisk talföljd: \\(a_n=a_1\\cdot k^{n-1}\\)</p><div class=\"facit-matte\">\\[a_6=200\\cdot0{,}975^5\\approx176\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 176 minuter.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Geometrisk summa: \\(S_n=\\frac{a_1(k^n-1)}{k-1}\\)</p><p>Byt tecken i täljaren och nämnaren eftersom \\(k\\lt1\\).</p><div class=\"facit-matte\">\\[S_{12}=\\frac{200(1-0{,}975^{12})}{1-0{,}975}\\approx2\\,096\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 2 096 minuter.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ställ upp en olikhet</p><p>2 timmar är 120 minuter.</p><div class=\"facit-matte\">\\[200\\cdot0{,}975^{n-1}\\lt120\\]</div><div class=\"facit-matte\">\\[0{,}975^{n-1}\\lt0{,}6\\]</div></li><li><p class=\"facit-rubrik\">Logaritmera båda leden</p><p>\\(\\lg0{,}975\\) är negativt. Olikheten byter därför riktning vid divisionen.</p><div class=\"facit-matte\">\\[n-1\\gt\\frac{\\lg0{,}6}{\\lg0{,}975}\\approx20{,}2\\]</div><p>Det minsta heltalet är \\(n-1=21\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Prov 22.</p></div></div></div>",
     "id": "2.624",
     "miniräknare": true,
     "geogebra": false,
@@ -15980,7 +15980,7 @@ window.BANKMATF1 = [
         "fraga": "Hur lång tid tar det sjätte provet?",
         "t": "<p>Max övar på gamla högskoleprov. Första provet tar honom 200 minuter och det andra 195 minuter. Antag att tiderna bildar en geometrisk talföljd.</p><p>Hur lång tid tar det sjätte provet?</p>",
         "kgInstruktion": "Avrunda till hela minuter.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Kvoten är</p><div class=\"facit-matte\">\\[k=\\dfrac{195}{200}=0{,}975\\].</div></div></li><li><div class=\"facit-matte\">\\[a_6=200\\cdot0{,}975^5\\approx176\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 176 minuter</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvoten är en term dividerad med den föregående</p><div class=\"facit-matte\">\\[k=\\frac{195}{200}=0{,}975\\]</div></li><li><p class=\"facit-rubrik\">Geometrisk talföljd: \\(a_n=a_1\\cdot k^{n-1}\\)</p><div class=\"facit-matte\">\\[a_6=200\\cdot0{,}975^5\\approx176\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 176 minuter.</p></div>",
         "ledtrad": "<p>Bestäm kvoten ur de två första tiderna.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -15991,7 +15991,7 @@ window.BANKMATF1 = [
         "fraga": "Hur lång tid tar de tolv första proven sammanlagt?",
         "t": "<p>Max övar på gamla högskoleprov. Första provet tar honom 200 minuter och det andra 195 minuter. Antag att tiderna bildar en geometrisk talföljd.</p><p>Hur lång tid tar de tolv första proven sammanlagt?</p>",
         "kgInstruktion": "Avrunda till hela minuter.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(k=0{,}975\\) och \\(S_{12}=\\dfrac{200(1-0{,}975^{12})}{1-0{,}975}\\approx2\\,096\\) minuter, knappt 35 timmar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 096 minuter</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvoten är en term dividerad med den föregående</p><div class=\"facit-matte\">\\[k=\\frac{195}{200}=0{,}975\\]</div></li><li><p class=\"facit-rubrik\">Geometrisk summa: \\(S_n=\\frac{a_1(k^n-1)}{k-1}\\)</p><p>Byt tecken i täljaren och nämnaren eftersom \\(k\\lt1\\).</p><div class=\"facit-matte\">\\[S_{12}=\\frac{200(1-0{,}975^{12})}{1-0{,}975}\\approx2\\,096\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 2 096 minuter.</p></div>",
         "ledtrad": "<p>Bestäm kvoten och använd summaformeln.</p>",
         "niva": "E",
         "poang": "1/1/0",
@@ -16001,13 +16001,13 @@ window.BANKMATF1 = [
         "etikett": "c",
         "fraga": "Vilket prov är det första som Max klarar på under 2 timmar?",
         "t": "<p>Max övar på gamla högskoleprov. Första provet tar honom 200 minuter och det andra 195 minuter. Antag att tiderna bildar en geometrisk talföljd.</p><p>Vilket prov är det första som Max klarar på under 2 timmar?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[200\\cdot0{,}975^{n-1}\\lt120\\iff0{,}975^{n-1}\\lt0{,}6\\iff n-1\\gt\\dfrac{\\lg0{,}6}{\\lg0{,}975}\\approx20{,}2\\].</div></li><li><p>Alltså \\(n-1=21\\) och \\(n=22\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> prov 22</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvoten är en term dividerad med den föregående</p><div class=\"facit-matte\">\\[k=\\frac{195}{200}=0{,}975\\]</div></li><li><p class=\"facit-rubrik\">Ställ upp en olikhet</p><p>2 timmar är 120 minuter.</p><div class=\"facit-matte\">\\[200\\cdot0{,}975^{n-1}\\lt120\\]</div><div class=\"facit-matte\">\\[0{,}975^{n-1}\\lt0{,}6\\]</div></li><li><p class=\"facit-rubrik\">Logaritmera båda leden</p><p>\\(\\lg0{,}975\\) är negativt. Olikheten byter därför riktning vid divisionen.</p><div class=\"facit-matte\">\\[n-1\\gt\\frac{\\lg0{,}6}{\\lg0{,}975}\\approx20{,}2\\]</div><p>Det minsta heltalet är \\(n-1=21\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Prov 22.</p></div>",
         "ledtrad": "<p>2 timmar är 120 minuter. Ställ upp en olikhet och lös den med logaritmer. Tänk på att olikheten byter riktning när du delar med ett negativt tal.</p>",
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 3
       }],
-    "ledtrad": "<p>Tiderna bildar en geometrisk talföljd.</p>",
+    "ledtrad": "<p>Hur bestämmer du kvoten när du känner de två första termerna?</p>",
     "traningsniva": 3
   },
   {
@@ -16017,7 +16017,7 @@ window.BANKMATF1 = [
     "typ": "kvot ur summa av tre termer",
     "poang": "0/2/0",
     "t": "<p>I ett lopp med 33 500 deltagare delas deltagarna in i tre startgrupper. Antalen i grupperna bildar en geometrisk talföljd. Den minsta gruppen, eliten, har 2 000 deltagare.</p><p>Hur många deltagare har den största gruppen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Grupperna har \\(2\\,000\\),</p></li><li><p>\\(2\\,000k\\) och \\(2\\,000k^2\\) deltagare.</p></li><li><div class=\"facit-matte\">\\[2\\,000(1+k+k^2)=33\\,500\\iff k^2+k-15{,}75=0\\iff k=-\\tfrac12\\pm\\sqrt{\\tfrac14+15{,}75}=-\\tfrac12\\pm4\\].</div></li><li><p>Den positiva kvoten är \\(k=3{,}5\\), så största gruppen har \\(2\\,000\\cdot3{,}5^2=24\\,500\\) deltagare.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 24 500 deltagare</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Teckna grupperna med kvoten \\(k\\)</p><p>Grupperna har \\(2\\,000\\), \\(2\\,000k\\) och \\(2\\,000k^2\\) deltagare.</p></li><li><p class=\"facit-rubrik\">Grupperna är tillsammans 33 500</p><div class=\"facit-matte\">\\[2\\,000(1+k+k^2)=33\\,500\\]</div><div class=\"facit-matte\">\\[k^2+k-15{,}75=0\\]</div></li><li><p class=\"facit-rubrik\">Lös andragradsekvationen</p><div class=\"facit-matte\">\\[k=-0{,}5\\pm\\sqrt{0{,}25+15{,}75}=-0{,}5\\pm4\\]</div><div class=\"facit-matte\">\\[k_1=3{,}5\\qquad k_2=-4{,}5\\]</div><p>Kvoten är positiv eftersom antalen är positiva.</p></li><li><p class=\"facit-rubrik\">Beräkna den största gruppen</p><div class=\"facit-matte\">\\[2\\,000\\cdot3{,}5^2=24\\,500\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 24 500 deltagare.</p></div>",
     "id": "2.625",
     "miniräknare": true,
     "geogebra": false,
@@ -16031,7 +16031,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Skriv de tre grupperna med kvoten \\(k\\) och ställ upp en andragradsekvation.</p>",
+    "ledtrad": "<p>Uttryck antalet deltagare i de tre grupperna med kvoten \\(k\\). Vad är de tillsammans?</p>",
     "traningsniva": 4
   },
   {
@@ -16042,7 +16042,7 @@ window.BANKMATF1 = [
     "poang": "1/2/0",
     "t": "<p>En behållare innehåller 250 liter av en vätska. Under varje månad avdunstar 10 % av den volym som fanns i början av månaden.</p><ol type=\"a\"><li>Hur mycket vätska finns i behållaren i slutet av den tolfte månaden?</li><li>I början av varje månad, under tolv månader, fylls en ny behållare med 250 liter av vätskan. Hur mycket vätska finns i de tolv behållarna tillsammans i slutet av den tolfte månaden?</li></ol>",
     "kgInstruktion": "a) Avrunda till en decimal. b) Avrunda till hela liter.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><p>Efter varje månad återstår 90 %: \\(250\\cdot0{,}9^{12}\\approx70{,}6\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 70,6 liter</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>Behållaren som fylldes i månad 12 har \\(250\\cdot0{,}9\\) liter kvar, den från månad 11 har \\(250\\cdot0{,}9^2\\) och så vidare till den första som har \\(250\\cdot0{,}9^{12}\\).</p></li><li><p>\\[S=\\frac{250\\cdot0{,}9(1-0{,}9^{12})}{1-0{,}9}\\approx1\\,615.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 615 liter</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Teckna volymen efter 12 månader</p><p>Varje månad finns 90 % kvar.</p><div class=\"facit-matte\">\\[250\\cdot0{,}9^{12}\\approx70{,}6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 70,6 liter.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vätskan i varje behållare har avdunstat olika länge</p><p>Behållaren från månad 12 har avdunstat i 1 månad. Behållaren från månad 1 har avdunstat i 12 månader.</p><div class=\"facit-matte\">\\[250\\cdot0{,}9+250\\cdot0{,}9^2+\\ldots+250\\cdot0{,}9^{12}\\]</div></li><li><p class=\"facit-rubrik\">Geometrisk summa: \\(S_n=\\frac{a_1(k^n-1)}{k-1}\\)</p><p>Här är \\(a_1=250\\cdot0{,}9=225\\), \\(k=0{,}9\\) och \\(n=12\\). Byt tecken i täljaren och nämnaren eftersom \\(k\\lt1\\).</p><div class=\"facit-matte\">\\[S_{12}=\\frac{225(1-0{,}9^{12})}{1-0{,}9}\\approx1\\,615\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 1 615 liter.</p></div></div></div>",
     "id": "2.627",
     "miniräknare": true,
     "geogebra": false,
@@ -16080,7 +16080,7 @@ window.BANKMATF1 = [
         "fraga": "Hur mycket vätska finns i behållaren i slutet av den tolfte månaden?",
         "t": "<p>En behållare innehåller 250 liter av en vätska. Under varje månad avdunstar 10 % av den volym som fanns i början av månaden.</p><p>Hur mycket vätska finns i behållaren i slutet av den tolfte månaden?</p>",
         "kgInstruktion": "Avrunda till en decimal.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Efter varje månad återstår 90 %: \\(250\\cdot0{,}9^{12}\\approx70{,}6\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 70,6 liter</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Teckna volymen efter 12 månader</p><p>Varje månad finns 90 % kvar.</p><div class=\"facit-matte\">\\[250\\cdot0{,}9^{12}\\approx70{,}6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 70,6 liter.</p></div>",
         "ledtrad": "<p>Vilken förändringsfaktor gäller per månad, och hur många månader har gått?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -16091,13 +16091,13 @@ window.BANKMATF1 = [
         "fraga": "I början av varje månad, under tolv månader, fylls en ny behållare med 250 liter av vätskan. Hur mycket vätska finns i de tolv behållarna tillsammans i slutet av den tolfte månaden?",
         "t": "<p>En behållare innehåller 250 liter av en vätska. Under varje månad avdunstar 10 % av den volym som fanns i början av månaden.</p><p>I början av varje månad, under tolv månader, fylls en ny behållare med 250 liter av vätskan. Hur mycket vätska finns i de tolv behållarna tillsammans i slutet av den tolfte månaden?</p>",
         "kgInstruktion": "Avrunda till hela liter.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Behållaren som fylldes i månad 12 har \\(250\\cdot0{,}9\\) liter kvar, den från månad 11 har \\(250\\cdot0{,}9^2\\) och så vidare till den första som har \\(250\\cdot0{,}9^{12}\\).</p></li><li><p>\\[S=\\frac{250\\cdot0{,}9(1-0{,}9^{12})}{1-0{,}9}\\approx1\\,615.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 615 liter</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vätskan i varje behållare har avdunstat olika länge</p><p>Behållaren från månad 12 har avdunstat i 1 månad. Behållaren från månad 1 har avdunstat i 12 månader.</p><div class=\"facit-matte\">\\[250\\cdot0{,}9+250\\cdot0{,}9^2+\\ldots+250\\cdot0{,}9^{12}\\]</div></li><li><p class=\"facit-rubrik\">Geometrisk summa: \\(S_n=\\frac{a_1(k^n-1)}{k-1}\\)</p><p>Här är \\(a_1=250\\cdot0{,}9=225\\), \\(k=0{,}9\\) och \\(n=12\\). Byt tecken i täljaren och nämnaren eftersom \\(k\\lt1\\).</p><div class=\"facit-matte\">\\[S_{12}=\\frac{225(1-0{,}9^{12})}{1-0{,}9}\\approx1\\,615\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 1 615 liter.</p></div>",
         "ledtrad": "<p>Hur mycket finns kvar i den behållare som fylldes sist? Och i den som fylldes först?</p>",
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 4
       }],
-    "ledtrad": "<p>Volymen minskar med faktorn 0,9 per månad.</p>",
+    "ledtrad": "<p>Hur stor andel av vätskan finns kvar efter en månad?</p>",
     "traningsniva": 4
   },
   {
@@ -16107,7 +16107,7 @@ window.BANKMATF1 = [
     "typ": "antal lager med upprepad procentuell minskning",
     "poang": "0/2/0",
     "t": "<p>En tunn plastfilm på en glasruta absorberar 7,0 % av det ljus som träffar den. Man vill lägga flera lager film så att minst 95 % av ljuset blockeras.</p><p>Hur många lager behövs?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Varje lager släpper igenom 93 % av ljuset som når det.</p></li><li><p>Efter \\(n\\) lager släpps andelen \\(0{,}93^n\\) igenom.</p></li><li><div class=\"facit-matte\">\\[0{,}93^n\\le0{,}05\\iff n\\ge\\dfrac{\\lg0{,}05}{\\lg0{,}93}\\approx41{,}3\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 42 lager</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Teckna andelen ljus som passerar \\(n\\) lager</p><p>Varje lager släpper igenom 93 %. Tillsammans får lagren släppa igenom högst 5 %.</p><div class=\"facit-matte\">\\[0{,}93^n\\le0{,}05\\]</div></li><li><p class=\"facit-rubrik\">Logaritmera båda leden</p><p>\\(\\lg0{,}93\\) är negativt. Olikheten byter därför riktning vid divisionen.</p><div class=\"facit-matte\">\\[n\\ge\\frac{\\lg0{,}05}{\\lg0{,}93}\\approx41{,}3\\]</div><p>Det minsta heltalet är 42.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 42 lager.</p></div>",
     "id": "2.628",
     "miniräknare": true,
     "geogebra": false,
@@ -16121,7 +16121,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Hur stor andel av ljuset släpps igenom av ett lager? Högst 5 % får passera alla lager.</p>",
+    "ledtrad": "<p>Hur stor andel av ljuset släpps igenom av ett lager? Hur stor andel får passera alla lager?</p>",
     "traningsniva": 3
   },
   {
@@ -16131,7 +16131,7 @@ window.BANKMATF1 = [
     "typ": "växande träd som geometrisk summa",
     "poang": "1/5/0",
     "t": "<span class=\"fig\"><svg width=\"410\" height=\"200\" viewBox=\"0 0 410 200\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Ett träd under tre år. År 1: en gren med en blomma. År 2: tre nya grenar med varsin blomma växer ut där blomman satt. År 3: varje blomma har ersatts av tre nya grenar med blommor.\"><line x1=\"60.0\" y1=\"168.0\" x2=\"60.0\" y2=\"106.0\" stroke=\"#7a5230\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"60.0\" cy=\"106.0\" r=\"4\" fill=\"#e0609a\" stroke=\"#fff\" stroke-width=\"1\"/><text x=\"60\" y=\"190\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">År 1</text><line x1=\"190.0\" y1=\"168.0\" x2=\"190.0\" y2=\"106.0\" stroke=\"#7a5230\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"106.0\" x2=\"222.3\" y2=\"77.0\" stroke=\"#7a5230\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"222.3\" cy=\"77.0\" r=\"4\" fill=\"#e0609a\" stroke=\"#fff\" stroke-width=\"1\"/><line x1=\"190.0\" y1=\"106.0\" x2=\"190.0\" y2=\"62.6\" stroke=\"#7a5230\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"190.0\" cy=\"62.6\" r=\"4\" fill=\"#e0609a\" stroke=\"#fff\" stroke-width=\"1\"/><line x1=\"190.0\" y1=\"106.0\" x2=\"157.7\" y2=\"77.0\" stroke=\"#7a5230\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"157.7\" cy=\"77.0\" r=\"4\" fill=\"#e0609a\" stroke=\"#fff\" stroke-width=\"1\"/><text x=\"190\" y=\"190\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">År 2</text><line x1=\"330.0\" y1=\"168.0\" x2=\"330.0\" y2=\"106.0\" stroke=\"#7a5230\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"330.0\" y1=\"106.0\" x2=\"362.3\" y2=\"77.0\" stroke=\"#7a5230\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"362.3\" y1=\"77.0\" x2=\"392.5\" y2=\"80.1\" stroke=\"#7a5230\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"392.5\" cy=\"80.1\" r=\"4\" fill=\"#e0609a\" stroke=\"#fff\" stroke-width=\"1\"/><line x1=\"362.3\" y1=\"77.0\" x2=\"384.8\" y2=\"56.6\" stroke=\"#7a5230\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"384.8\" cy=\"56.6\" r=\"4\" fill=\"#e0609a\" stroke=\"#fff\" stroke-width=\"1\"/><line x1=\"362.3\" y1=\"77.0\" x2=\"362.3\" y2=\"46.6\" stroke=\"#7a5230\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"362.3\" cy=\"46.6\" r=\"4\" fill=\"#e0609a\" stroke=\"#fff\" stroke-width=\"1\"/><line x1=\"330.0\" y1=\"106.0\" x2=\"330.0\" y2=\"62.6\" stroke=\"#7a5230\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"330.0\" y1=\"62.6\" x2=\"352.6\" y2=\"42.3\" stroke=\"#7a5230\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"352.6\" cy=\"42.3\" r=\"4\" fill=\"#e0609a\" stroke=\"#fff\" stroke-width=\"1\"/><line x1=\"330.0\" y1=\"62.6\" x2=\"330.0\" y2=\"32.2\" stroke=\"#7a5230\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"330.0\" cy=\"32.2\" r=\"4\" fill=\"#e0609a\" stroke=\"#fff\" stroke-width=\"1\"/><line x1=\"330.0\" y1=\"62.6\" x2=\"307.4\" y2=\"42.3\" stroke=\"#7a5230\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"307.4\" cy=\"42.3\" r=\"4\" fill=\"#e0609a\" stroke=\"#fff\" stroke-width=\"1\"/><line x1=\"330.0\" y1=\"106.0\" x2=\"297.7\" y2=\"77.0\" stroke=\"#7a5230\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"297.7\" y1=\"77.0\" x2=\"297.7\" y2=\"46.6\" stroke=\"#7a5230\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"297.7\" cy=\"46.6\" r=\"4\" fill=\"#e0609a\" stroke=\"#fff\" stroke-width=\"1\"/><line x1=\"297.7\" y1=\"77.0\" x2=\"275.2\" y2=\"56.6\" stroke=\"#7a5230\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"275.2\" cy=\"56.6\" r=\"4\" fill=\"#e0609a\" stroke=\"#fff\" stroke-width=\"1\"/><line x1=\"297.7\" y1=\"77.0\" x2=\"267.5\" y2=\"80.1\" stroke=\"#7a5230\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"267.5\" cy=\"80.1\" r=\"4\" fill=\"#e0609a\" stroke=\"#fff\" stroke-width=\"1\"/><text x=\"330\" y=\"190\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">År 3</text></svg></span><p>Ett träd växer enligt ett mönster. År 1 har det en enda gren med en blomma i änden. År 2 ersätts blomman av tre nya grenar med varsin blomma, så trädet har fyra grenar. År 3 ersätts varje blomma av tre nya grenar med varsin blomma, och så vidare.</p><ol type=\"a\"><li>Bestäm ett uttryck för antalet blommor \\(a_n\\) år \\(n\\).</li><li>Bestäm ett uttryck för antalet grenar \\(g_n\\) år \\(n\\).</li><li>Ett träd har 1 093 grenar. Hur många blommor har det?</li><li>Ett annat träd har fler än 750 blommor. Vilket är det minsta antal grenar det kan ha?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Antalet blommor tredubblas varje år: 1, 3, 9, … Alltså</p><div class=\"facit-matte\">\\[a_n=3^{n-1}\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_n=3^{n-1}\\)</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>Varje år tillkommer lika många grenar som det finns blommor det året: \\(1+3+9+\\dots+3^{n-1}\\).</p></li><li><p>\\[g_n=\\frac{3^n-1}{3-1}=\\frac{3^n-1}{2}.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(g_n=\\dfrac{3^n-1}{2}\\)</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>Grenarna år \\(n\\) är \\(\\dfrac{3^n-1}{2}\\).</p></li><li><p>\\(\\dfrac{3^n-1}{2}=1\\,093\\iff3^n=2\\,187=3^7\\), så \\(n=7\\).</p></li><li><div class=\"facit-berakning\"><p>Blommorna år 7 är</p><div class=\"facit-matte\">\\[3^6=729\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 729 blommor</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(3^{n-1}\\gt750\\): \\(3^6=729\\) räcker inte men \\(3^7=2\\,187\\) gör det, så \\(n=8\\).</p></li><li><div class=\"facit-berakning\"><p>Grenar:</p><div class=\"facit-matte\">\\[\\dfrac{3^8-1}{2}=3\\,280\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 280 grenar</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Geometrisk talföljd: \\(a_n=a_1\\cdot k^{n-1}\\)</p><p>Varje blomma ersätts av tre nya, så \\(a_1=1\\) och \\(k=3\\).</p><div class=\"facit-matte\">\\[a_n=1\\cdot3^{n-1}=3^{n-1}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_n=3^{n-1}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje år tillkommer lika många grenar som det finns blommor</p><div class=\"facit-matte\">\\[g_n=1+3+9+\\ldots+3^{n-1}\\]</div></li><li><p class=\"facit-rubrik\">Geometrisk summa: \\(S_n=\\frac{a_1(k^n-1)}{k-1}\\)</p><div class=\"facit-matte\">\\[g_n=\\frac{1\\cdot(3^n-1)}{3-1}=\\frac{3^n-1}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(g_n=\\frac{3^n-1}{2}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antalet grenar är en geometrisk summa</p><div class=\"facit-matte\">\\[\\frac{3^n-1}{2}=1\\,093\\]</div><div class=\"facit-matte\">\\[3^n=2\\,187\\]</div><div class=\"facit-matte\">\\[n=\\frac{\\lg2\\,187}{\\lg3}=7\\]</div></li><li><p class=\"facit-rubrik\">Antalet blommor är \\(3^{n-1}\\)</p><div class=\"facit-matte\">\\[3^6=729\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 729 blommor.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm det första året med fler än 750 blommor</p><div class=\"facit-matte\">\\[3^6=729\\]</div><div class=\"facit-matte\">\\[3^7=2\\,187\\]</div><p>Antalet blommor är \\(3^{n-1}\\), så \\(n-1=7\\) och \\(n=8\\).</p></li><li><p class=\"facit-rubrik\">Antalet grenar är en geometrisk summa</p><div class=\"facit-matte\">\\[\\frac{3^8-1}{3-1}=3\\,280\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 280 grenar.</p></div></div></div>",
     "id": "2.629",
     "miniräknare": true,
     "geogebra": false,
@@ -16174,7 +16174,7 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "Bestäm ett uttryck för antalet blommor \\(a_n\\) år \\(n\\).",
         "t": "<span class=\"fig\"><svg width=\"410\" height=\"200\" viewBox=\"0 0 410 200\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Ett träd under tre år. År 1: en gren med en blomma. År 2: tre nya grenar med varsin blomma växer ut där blomman satt. År 3: varje blomma har ersatts av tre nya grenar med blommor.\"><line x1=\"60.0\" y1=\"168.0\" x2=\"60.0\" y2=\"106.0\" stroke=\"#7a5230\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"60.0\" cy=\"106.0\" r=\"4\" fill=\"#e0609a\" stroke=\"#fff\" stroke-width=\"1\"/><text x=\"60\" y=\"190\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">År 1</text><line x1=\"190.0\" y1=\"168.0\" x2=\"190.0\" y2=\"106.0\" stroke=\"#7a5230\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"106.0\" x2=\"222.3\" y2=\"77.0\" stroke=\"#7a5230\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"222.3\" cy=\"77.0\" r=\"4\" fill=\"#e0609a\" stroke=\"#fff\" stroke-width=\"1\"/><line x1=\"190.0\" y1=\"106.0\" x2=\"190.0\" y2=\"62.6\" stroke=\"#7a5230\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"190.0\" cy=\"62.6\" r=\"4\" fill=\"#e0609a\" stroke=\"#fff\" stroke-width=\"1\"/><line x1=\"190.0\" y1=\"106.0\" x2=\"157.7\" y2=\"77.0\" stroke=\"#7a5230\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"157.7\" cy=\"77.0\" r=\"4\" fill=\"#e0609a\" stroke=\"#fff\" stroke-width=\"1\"/><text x=\"190\" y=\"190\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">År 2</text><line x1=\"330.0\" y1=\"168.0\" x2=\"330.0\" y2=\"106.0\" stroke=\"#7a5230\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"330.0\" y1=\"106.0\" x2=\"362.3\" y2=\"77.0\" stroke=\"#7a5230\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"362.3\" y1=\"77.0\" x2=\"392.5\" y2=\"80.1\" stroke=\"#7a5230\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"392.5\" cy=\"80.1\" r=\"4\" fill=\"#e0609a\" stroke=\"#fff\" stroke-width=\"1\"/><line x1=\"362.3\" y1=\"77.0\" x2=\"384.8\" y2=\"56.6\" stroke=\"#7a5230\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"384.8\" cy=\"56.6\" r=\"4\" fill=\"#e0609a\" stroke=\"#fff\" stroke-width=\"1\"/><line x1=\"362.3\" y1=\"77.0\" x2=\"362.3\" y2=\"46.6\" stroke=\"#7a5230\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"362.3\" cy=\"46.6\" r=\"4\" fill=\"#e0609a\" stroke=\"#fff\" stroke-width=\"1\"/><line x1=\"330.0\" y1=\"106.0\" x2=\"330.0\" y2=\"62.6\" stroke=\"#7a5230\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"330.0\" y1=\"62.6\" x2=\"352.6\" y2=\"42.3\" stroke=\"#7a5230\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"352.6\" cy=\"42.3\" r=\"4\" fill=\"#e0609a\" stroke=\"#fff\" stroke-width=\"1\"/><line x1=\"330.0\" y1=\"62.6\" x2=\"330.0\" y2=\"32.2\" stroke=\"#7a5230\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"330.0\" cy=\"32.2\" r=\"4\" fill=\"#e0609a\" stroke=\"#fff\" stroke-width=\"1\"/><line x1=\"330.0\" y1=\"62.6\" x2=\"307.4\" y2=\"42.3\" stroke=\"#7a5230\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"307.4\" cy=\"42.3\" r=\"4\" fill=\"#e0609a\" stroke=\"#fff\" stroke-width=\"1\"/><line x1=\"330.0\" y1=\"106.0\" x2=\"297.7\" y2=\"77.0\" stroke=\"#7a5230\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"297.7\" y1=\"77.0\" x2=\"297.7\" y2=\"46.6\" stroke=\"#7a5230\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"297.7\" cy=\"46.6\" r=\"4\" fill=\"#e0609a\" stroke=\"#fff\" stroke-width=\"1\"/><line x1=\"297.7\" y1=\"77.0\" x2=\"275.2\" y2=\"56.6\" stroke=\"#7a5230\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"275.2\" cy=\"56.6\" r=\"4\" fill=\"#e0609a\" stroke=\"#fff\" stroke-width=\"1\"/><line x1=\"297.7\" y1=\"77.0\" x2=\"267.5\" y2=\"80.1\" stroke=\"#7a5230\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"267.5\" cy=\"80.1\" r=\"4\" fill=\"#e0609a\" stroke=\"#fff\" stroke-width=\"1\"/><text x=\"330\" y=\"190\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">År 3</text></svg></span><p>Ett träd växer enligt ett mönster. År 1 har det en enda gren med en blomma i änden. År 2 ersätts blomman av tre nya grenar med varsin blomma, så trädet har fyra grenar. År 3 ersätts varje blomma av tre nya grenar med varsin blomma, och så vidare.</p><p>Bestäm ett uttryck för antalet blommor \\(a_n\\) år \\(n\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Antalet blommor tredubblas varje år: 1, 3, 9, … Alltså</p><div class=\"facit-matte\">\\[a_n=3^{n-1}\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_n=3^{n-1}\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Geometrisk talföljd: \\(a_n=a_1\\cdot k^{n-1}\\)</p><p>Varje blomma ersätts av tre nya, så \\(a_1=1\\) och \\(k=3\\).</p><div class=\"facit-matte\">\\[a_n=1\\cdot3^{n-1}=3^{n-1}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_n=3^{n-1}\\).</p></div>",
         "ledtrad": "<p>Skriv upp antalet blommor de första åren. Hur förändras det från år till år?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -16184,7 +16184,7 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "Bestäm ett uttryck för antalet grenar \\(g_n\\) år \\(n\\).",
         "t": "<span class=\"fig\"><svg width=\"410\" height=\"200\" viewBox=\"0 0 410 200\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Ett träd under tre år. År 1: en gren med en blomma. År 2: tre nya grenar med varsin blomma växer ut där blomman satt. År 3: varje blomma har ersatts av tre nya grenar med blommor.\"><line x1=\"60.0\" y1=\"168.0\" x2=\"60.0\" y2=\"106.0\" stroke=\"#7a5230\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"60.0\" cy=\"106.0\" r=\"4\" fill=\"#e0609a\" stroke=\"#fff\" stroke-width=\"1\"/><text x=\"60\" y=\"190\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">År 1</text><line x1=\"190.0\" y1=\"168.0\" x2=\"190.0\" y2=\"106.0\" stroke=\"#7a5230\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"106.0\" x2=\"222.3\" y2=\"77.0\" stroke=\"#7a5230\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"222.3\" cy=\"77.0\" r=\"4\" fill=\"#e0609a\" stroke=\"#fff\" stroke-width=\"1\"/><line x1=\"190.0\" y1=\"106.0\" x2=\"190.0\" y2=\"62.6\" stroke=\"#7a5230\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"190.0\" cy=\"62.6\" r=\"4\" fill=\"#e0609a\" stroke=\"#fff\" stroke-width=\"1\"/><line x1=\"190.0\" y1=\"106.0\" x2=\"157.7\" y2=\"77.0\" stroke=\"#7a5230\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"157.7\" cy=\"77.0\" r=\"4\" fill=\"#e0609a\" stroke=\"#fff\" stroke-width=\"1\"/><text x=\"190\" y=\"190\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">År 2</text><line x1=\"330.0\" y1=\"168.0\" x2=\"330.0\" y2=\"106.0\" stroke=\"#7a5230\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"330.0\" y1=\"106.0\" x2=\"362.3\" y2=\"77.0\" stroke=\"#7a5230\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"362.3\" y1=\"77.0\" x2=\"392.5\" y2=\"80.1\" stroke=\"#7a5230\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"392.5\" cy=\"80.1\" r=\"4\" fill=\"#e0609a\" stroke=\"#fff\" stroke-width=\"1\"/><line x1=\"362.3\" y1=\"77.0\" x2=\"384.8\" y2=\"56.6\" stroke=\"#7a5230\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"384.8\" cy=\"56.6\" r=\"4\" fill=\"#e0609a\" stroke=\"#fff\" stroke-width=\"1\"/><line x1=\"362.3\" y1=\"77.0\" x2=\"362.3\" y2=\"46.6\" stroke=\"#7a5230\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"362.3\" cy=\"46.6\" r=\"4\" fill=\"#e0609a\" stroke=\"#fff\" stroke-width=\"1\"/><line x1=\"330.0\" y1=\"106.0\" x2=\"330.0\" y2=\"62.6\" stroke=\"#7a5230\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"330.0\" y1=\"62.6\" x2=\"352.6\" y2=\"42.3\" stroke=\"#7a5230\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"352.6\" cy=\"42.3\" r=\"4\" fill=\"#e0609a\" stroke=\"#fff\" stroke-width=\"1\"/><line x1=\"330.0\" y1=\"62.6\" x2=\"330.0\" y2=\"32.2\" stroke=\"#7a5230\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"330.0\" cy=\"32.2\" r=\"4\" fill=\"#e0609a\" stroke=\"#fff\" stroke-width=\"1\"/><line x1=\"330.0\" y1=\"62.6\" x2=\"307.4\" y2=\"42.3\" stroke=\"#7a5230\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"307.4\" cy=\"42.3\" r=\"4\" fill=\"#e0609a\" stroke=\"#fff\" stroke-width=\"1\"/><line x1=\"330.0\" y1=\"106.0\" x2=\"297.7\" y2=\"77.0\" stroke=\"#7a5230\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"297.7\" y1=\"77.0\" x2=\"297.7\" y2=\"46.6\" stroke=\"#7a5230\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"297.7\" cy=\"46.6\" r=\"4\" fill=\"#e0609a\" stroke=\"#fff\" stroke-width=\"1\"/><line x1=\"297.7\" y1=\"77.0\" x2=\"275.2\" y2=\"56.6\" stroke=\"#7a5230\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"275.2\" cy=\"56.6\" r=\"4\" fill=\"#e0609a\" stroke=\"#fff\" stroke-width=\"1\"/><line x1=\"297.7\" y1=\"77.0\" x2=\"267.5\" y2=\"80.1\" stroke=\"#7a5230\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"267.5\" cy=\"80.1\" r=\"4\" fill=\"#e0609a\" stroke=\"#fff\" stroke-width=\"1\"/><text x=\"330\" y=\"190\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">År 3</text></svg></span><p>Ett träd växer enligt ett mönster. År 1 har det en enda gren med en blomma i änden. År 2 ersätts blomman av tre nya grenar med varsin blomma, så trädet har fyra grenar. År 3 ersätts varje blomma av tre nya grenar med varsin blomma, och så vidare.</p><p>Bestäm ett uttryck för antalet grenar \\(g_n\\) år \\(n\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Varje år tillkommer lika många grenar som det finns blommor det året: \\(1+3+9+\\dots+3^{n-1}\\).</p></li><li><p>\\[g_n=\\frac{3^n-1}{3-1}=\\frac{3^n-1}{2}.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(g_n=\\dfrac{3^n-1}{2}\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje år tillkommer lika många grenar som det finns blommor</p><div class=\"facit-matte\">\\[g_n=1+3+9+\\ldots+3^{n-1}\\]</div></li><li><p class=\"facit-rubrik\">Geometrisk summa: \\(S_n=\\frac{a_1(k^n-1)}{k-1}\\)</p><div class=\"facit-matte\">\\[g_n=\\frac{1\\cdot(3^n-1)}{3-1}=\\frac{3^n-1}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(g_n=\\frac{3^n-1}{2}\\).</p></div>",
         "ledtrad": "<p>Hur många nya grenar tillkommer varje år? Summera.</p>",
         "niva": "C",
         "poang": "0/1/0",
@@ -16194,7 +16194,7 @@ window.BANKMATF1 = [
         "etikett": "c",
         "fraga": "Ett träd har 1 093 grenar. Hur många blommor har det?",
         "t": "<span class=\"fig\"><svg width=\"410\" height=\"200\" viewBox=\"0 0 410 200\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Ett träd under tre år. År 1: en gren med en blomma. År 2: tre nya grenar med varsin blomma växer ut där blomman satt. År 3: varje blomma har ersatts av tre nya grenar med blommor.\"><line x1=\"60.0\" y1=\"168.0\" x2=\"60.0\" y2=\"106.0\" stroke=\"#7a5230\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"60.0\" cy=\"106.0\" r=\"4\" fill=\"#e0609a\" stroke=\"#fff\" stroke-width=\"1\"/><text x=\"60\" y=\"190\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">År 1</text><line x1=\"190.0\" y1=\"168.0\" x2=\"190.0\" y2=\"106.0\" stroke=\"#7a5230\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"106.0\" x2=\"222.3\" y2=\"77.0\" stroke=\"#7a5230\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"222.3\" cy=\"77.0\" r=\"4\" fill=\"#e0609a\" stroke=\"#fff\" stroke-width=\"1\"/><line x1=\"190.0\" y1=\"106.0\" x2=\"190.0\" y2=\"62.6\" stroke=\"#7a5230\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"190.0\" cy=\"62.6\" r=\"4\" fill=\"#e0609a\" stroke=\"#fff\" stroke-width=\"1\"/><line x1=\"190.0\" y1=\"106.0\" x2=\"157.7\" y2=\"77.0\" stroke=\"#7a5230\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"157.7\" cy=\"77.0\" r=\"4\" fill=\"#e0609a\" stroke=\"#fff\" stroke-width=\"1\"/><text x=\"190\" y=\"190\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">År 2</text><line x1=\"330.0\" y1=\"168.0\" x2=\"330.0\" y2=\"106.0\" stroke=\"#7a5230\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"330.0\" y1=\"106.0\" x2=\"362.3\" y2=\"77.0\" stroke=\"#7a5230\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"362.3\" y1=\"77.0\" x2=\"392.5\" y2=\"80.1\" stroke=\"#7a5230\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"392.5\" cy=\"80.1\" r=\"4\" fill=\"#e0609a\" stroke=\"#fff\" stroke-width=\"1\"/><line x1=\"362.3\" y1=\"77.0\" x2=\"384.8\" y2=\"56.6\" stroke=\"#7a5230\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"384.8\" cy=\"56.6\" r=\"4\" fill=\"#e0609a\" stroke=\"#fff\" stroke-width=\"1\"/><line x1=\"362.3\" y1=\"77.0\" x2=\"362.3\" y2=\"46.6\" stroke=\"#7a5230\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"362.3\" cy=\"46.6\" r=\"4\" fill=\"#e0609a\" stroke=\"#fff\" stroke-width=\"1\"/><line x1=\"330.0\" y1=\"106.0\" x2=\"330.0\" y2=\"62.6\" stroke=\"#7a5230\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"330.0\" y1=\"62.6\" x2=\"352.6\" y2=\"42.3\" stroke=\"#7a5230\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"352.6\" cy=\"42.3\" r=\"4\" fill=\"#e0609a\" stroke=\"#fff\" stroke-width=\"1\"/><line x1=\"330.0\" y1=\"62.6\" x2=\"330.0\" y2=\"32.2\" stroke=\"#7a5230\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"330.0\" cy=\"32.2\" r=\"4\" fill=\"#e0609a\" stroke=\"#fff\" stroke-width=\"1\"/><line x1=\"330.0\" y1=\"62.6\" x2=\"307.4\" y2=\"42.3\" stroke=\"#7a5230\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"307.4\" cy=\"42.3\" r=\"4\" fill=\"#e0609a\" stroke=\"#fff\" stroke-width=\"1\"/><line x1=\"330.0\" y1=\"106.0\" x2=\"297.7\" y2=\"77.0\" stroke=\"#7a5230\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"297.7\" y1=\"77.0\" x2=\"297.7\" y2=\"46.6\" stroke=\"#7a5230\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"297.7\" cy=\"46.6\" r=\"4\" fill=\"#e0609a\" stroke=\"#fff\" stroke-width=\"1\"/><line x1=\"297.7\" y1=\"77.0\" x2=\"275.2\" y2=\"56.6\" stroke=\"#7a5230\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"275.2\" cy=\"56.6\" r=\"4\" fill=\"#e0609a\" stroke=\"#fff\" stroke-width=\"1\"/><line x1=\"297.7\" y1=\"77.0\" x2=\"267.5\" y2=\"80.1\" stroke=\"#7a5230\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"267.5\" cy=\"80.1\" r=\"4\" fill=\"#e0609a\" stroke=\"#fff\" stroke-width=\"1\"/><text x=\"330\" y=\"190\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">År 3</text></svg></span><p>Ett träd växer enligt ett mönster. År 1 har det en enda gren med en blomma i änden. År 2 ersätts blomman av tre nya grenar med varsin blomma, så trädet har fyra grenar. År 3 ersätts varje blomma av tre nya grenar med varsin blomma, och så vidare.</p><p>Ett träd har 1 093 grenar. Hur många blommor har det?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Grenarna år \\(n\\) är \\(\\dfrac{3^n-1}{2}\\).</p></li><li><p>\\(\\dfrac{3^n-1}{2}=1\\,093\\iff3^n=2\\,187=3^7\\), så \\(n=7\\).</p></li><li><div class=\"facit-berakning\"><p>Blommorna år 7 är</p><div class=\"facit-matte\">\\[3^6=729\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 729 blommor</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antalet grenar är en geometrisk summa</p><div class=\"facit-matte\">\\[\\frac{3^n-1}{2}=1\\,093\\]</div><div class=\"facit-matte\">\\[3^n=2\\,187\\]</div><div class=\"facit-matte\">\\[n=\\frac{\\lg2\\,187}{\\lg3}=7\\]</div></li><li><p class=\"facit-rubrik\">Antalet blommor är \\(3^{n-1}\\)</p><div class=\"facit-matte\">\\[3^6=729\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 729 blommor.</p></div>",
         "ledtrad": "<p>Bestäm först vilket år trädet har 1 093 grenar.</p>",
         "niva": "C",
         "poang": "0/2/0",
@@ -16204,14 +16204,14 @@ window.BANKMATF1 = [
         "etikett": "d",
         "fraga": "Ett annat träd har fler än 750 blommor. Vilket är det minsta antal grenar det kan ha?",
         "t": "<span class=\"fig\"><svg width=\"410\" height=\"200\" viewBox=\"0 0 410 200\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Ett träd under tre år. År 1: en gren med en blomma. År 2: tre nya grenar med varsin blomma växer ut där blomman satt. År 3: varje blomma har ersatts av tre nya grenar med blommor.\"><line x1=\"60.0\" y1=\"168.0\" x2=\"60.0\" y2=\"106.0\" stroke=\"#7a5230\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"60.0\" cy=\"106.0\" r=\"4\" fill=\"#e0609a\" stroke=\"#fff\" stroke-width=\"1\"/><text x=\"60\" y=\"190\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">År 1</text><line x1=\"190.0\" y1=\"168.0\" x2=\"190.0\" y2=\"106.0\" stroke=\"#7a5230\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"106.0\" x2=\"222.3\" y2=\"77.0\" stroke=\"#7a5230\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"222.3\" cy=\"77.0\" r=\"4\" fill=\"#e0609a\" stroke=\"#fff\" stroke-width=\"1\"/><line x1=\"190.0\" y1=\"106.0\" x2=\"190.0\" y2=\"62.6\" stroke=\"#7a5230\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"190.0\" cy=\"62.6\" r=\"4\" fill=\"#e0609a\" stroke=\"#fff\" stroke-width=\"1\"/><line x1=\"190.0\" y1=\"106.0\" x2=\"157.7\" y2=\"77.0\" stroke=\"#7a5230\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"157.7\" cy=\"77.0\" r=\"4\" fill=\"#e0609a\" stroke=\"#fff\" stroke-width=\"1\"/><text x=\"190\" y=\"190\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">År 2</text><line x1=\"330.0\" y1=\"168.0\" x2=\"330.0\" y2=\"106.0\" stroke=\"#7a5230\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"330.0\" y1=\"106.0\" x2=\"362.3\" y2=\"77.0\" stroke=\"#7a5230\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"362.3\" y1=\"77.0\" x2=\"392.5\" y2=\"80.1\" stroke=\"#7a5230\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"392.5\" cy=\"80.1\" r=\"4\" fill=\"#e0609a\" stroke=\"#fff\" stroke-width=\"1\"/><line x1=\"362.3\" y1=\"77.0\" x2=\"384.8\" y2=\"56.6\" stroke=\"#7a5230\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"384.8\" cy=\"56.6\" r=\"4\" fill=\"#e0609a\" stroke=\"#fff\" stroke-width=\"1\"/><line x1=\"362.3\" y1=\"77.0\" x2=\"362.3\" y2=\"46.6\" stroke=\"#7a5230\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"362.3\" cy=\"46.6\" r=\"4\" fill=\"#e0609a\" stroke=\"#fff\" stroke-width=\"1\"/><line x1=\"330.0\" y1=\"106.0\" x2=\"330.0\" y2=\"62.6\" stroke=\"#7a5230\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"330.0\" y1=\"62.6\" x2=\"352.6\" y2=\"42.3\" stroke=\"#7a5230\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"352.6\" cy=\"42.3\" r=\"4\" fill=\"#e0609a\" stroke=\"#fff\" stroke-width=\"1\"/><line x1=\"330.0\" y1=\"62.6\" x2=\"330.0\" y2=\"32.2\" stroke=\"#7a5230\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"330.0\" cy=\"32.2\" r=\"4\" fill=\"#e0609a\" stroke=\"#fff\" stroke-width=\"1\"/><line x1=\"330.0\" y1=\"62.6\" x2=\"307.4\" y2=\"42.3\" stroke=\"#7a5230\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"307.4\" cy=\"42.3\" r=\"4\" fill=\"#e0609a\" stroke=\"#fff\" stroke-width=\"1\"/><line x1=\"330.0\" y1=\"106.0\" x2=\"297.7\" y2=\"77.0\" stroke=\"#7a5230\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"297.7\" y1=\"77.0\" x2=\"297.7\" y2=\"46.6\" stroke=\"#7a5230\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"297.7\" cy=\"46.6\" r=\"4\" fill=\"#e0609a\" stroke=\"#fff\" stroke-width=\"1\"/><line x1=\"297.7\" y1=\"77.0\" x2=\"275.2\" y2=\"56.6\" stroke=\"#7a5230\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"275.2\" cy=\"56.6\" r=\"4\" fill=\"#e0609a\" stroke=\"#fff\" stroke-width=\"1\"/><line x1=\"297.7\" y1=\"77.0\" x2=\"267.5\" y2=\"80.1\" stroke=\"#7a5230\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"267.5\" cy=\"80.1\" r=\"4\" fill=\"#e0609a\" stroke=\"#fff\" stroke-width=\"1\"/><text x=\"330\" y=\"190\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">År 3</text></svg></span><p>Ett träd växer enligt ett mönster. År 1 har det en enda gren med en blomma i änden. År 2 ersätts blomman av tre nya grenar med varsin blomma, så trädet har fyra grenar. År 3 ersätts varje blomma av tre nya grenar med varsin blomma, och så vidare.</p><p>Ett annat träd har fler än 750 blommor. Vilket är det minsta antal grenar det kan ha?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(3^{n-1}\\gt750\\): \\(3^6=729\\) räcker inte men \\(3^7=2\\,187\\) gör det, så \\(n=8\\).</p></li><li><div class=\"facit-berakning\"><p>Grenar:</p><div class=\"facit-matte\">\\[\\dfrac{3^8-1}{2}=3\\,280\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 280 grenar</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm det första året med fler än 750 blommor</p><div class=\"facit-matte\">\\[3^6=729\\]</div><div class=\"facit-matte\">\\[3^7=2\\,187\\]</div><p>Antalet blommor är \\(3^{n-1}\\), så \\(n-1=7\\) och \\(n=8\\).</p></li><li><p class=\"facit-rubrik\">Antalet grenar är en geometrisk summa</p><div class=\"facit-matte\">\\[\\frac{3^8-1}{3-1}=3\\,280\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 280 grenar.</p></div>",
         "ledtrad": "<p>Vilket är det första året med fler än 750 blommor?</p>",
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 4
       }
     ],
-    "ledtrad": "<p>Antalet blommor bildar en geometrisk talföljd. Antalet grenar är en geometrisk summa.</p>",
+    "ledtrad": "<p>Hur många blommor och hur många nya grenar finns det de första åren? Skriv upp talen.</p>",
     "traningsniva": 4
   },
   {
@@ -16222,7 +16222,7 @@ window.BANKMATF1 = [
     "poang": "1/3/0",
     "t": "<p>Fredrik sätter in 200 kr på ett sparkonto i början av varje månad under 5 år. Månadsräntan är 0,50 % och läggs till i slutet av varje månad.</p><ol type=\"a\"><li>Hur mycket finns på kontot i slutet av den tredje månaden?</li><li>Hur mycket finns på kontot efter 5 år, alltså i slutet av den sextionde månaden?</li></ol>",
     "kgInstruktion": "a) Avrunda till två decimaler. b) Avrunda till hela kronor.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><p>Den första insättningen har vuxit tre månader, den andra två och den tredje en:</p></li><li><p>\\[200\\cdot1{,}005^3+200\\cdot1{,}005^2+200\\cdot1{,}005\\approx606{,}02.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 606,02 kr</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>Summan är \\(200\\cdot1{,}005+200\\cdot1{,}005^2+\\dots+200\\cdot1{,}005^{60}\\), en geometrisk summa med \\(a_1=200\\cdot1{,}005\\),</p></li><li><p>\\(k=1{,}005\\) och 60 termer.</p></li><li><p>\\[S=\\frac{201(1{,}005^{60}-1)}{1{,}005-1}\\approx14\\,024.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 14 024 kr</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje insättning har vuxit olika länge</p><p>Den första insättningen har vuxit i 3 månader, den andra i 2 och den tredje i 1.</p><div class=\"facit-matte\">\\[200\\cdot1{,}005^3+200\\cdot1{,}005^2+200\\cdot1{,}005\\approx606{,}02\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 606,02 kr.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje insättning har vuxit olika länge</p><p>Den sista insättningen har vuxit i 1 månad. Den första har vuxit i 60 månader.</p><div class=\"facit-matte\">\\[200\\cdot1{,}005+200\\cdot1{,}005^2+\\ldots+200\\cdot1{,}005^{60}\\]</div></li><li><p class=\"facit-rubrik\">Geometrisk summa: \\(S_n=\\frac{a_1(k^n-1)}{k-1}\\)</p><p>Här är \\(a_1=200\\cdot1{,}005=201\\), \\(k=1{,}005\\) och \\(n=60\\).</p><div class=\"facit-matte\">\\[S_{60}=\\frac{201(1{,}005^{60}-1)}{1{,}005-1}\\approx14\\,024\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 14 024 kr.</p></div></div></div>",
     "id": "2.630",
     "miniräknare": true,
     "geogebra": false,
@@ -16260,7 +16260,7 @@ window.BANKMATF1 = [
         "fraga": "Hur mycket finns på kontot i slutet av den tredje månaden?",
         "t": "<p>Fredrik sätter in 200 kr på ett sparkonto i början av varje månad under 5 år. Månadsräntan är 0,50 % och läggs till i slutet av varje månad.</p><p>Hur mycket finns på kontot i slutet av den tredje månaden?</p>",
         "kgInstruktion": "Avrunda till två decimaler.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Den första insättningen har vuxit tre månader, den andra två och den tredje en:</p></li><li><p>\\[200\\cdot1{,}005^3+200\\cdot1{,}005^2+200\\cdot1{,}005\\approx606{,}02.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 606,02 kr</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje insättning har vuxit olika länge</p><p>Den första insättningen har vuxit i 3 månader, den andra i 2 och den tredje i 1.</p><div class=\"facit-matte\">\\[200\\cdot1{,}005^3+200\\cdot1{,}005^2+200\\cdot1{,}005\\approx606{,}02\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 606,02 kr.</p></div>",
         "ledtrad": "<p>Hur många månader har varje insättning hunnit växa?</p>",
         "niva": "E",
         "poang": "1/1/0",
@@ -16271,13 +16271,13 @@ window.BANKMATF1 = [
         "fraga": "Hur mycket finns på kontot efter 5 år, alltså i slutet av den sextionde månaden?",
         "t": "<p>Fredrik sätter in 200 kr på ett sparkonto i början av varje månad under 5 år. Månadsräntan är 0,50 % och läggs till i slutet av varje månad.</p><p>Hur mycket finns på kontot efter 5 år, alltså i slutet av den sextionde månaden?</p>",
         "kgInstruktion": "Avrunda till hela kronor.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Summan är \\(200\\cdot1{,}005+200\\cdot1{,}005^2+\\dots+200\\cdot1{,}005^{60}\\), en geometrisk summa med \\(a_1=200\\cdot1{,}005\\),</p></li><li><p>\\(k=1{,}005\\) och 60 termer.</p></li><li><p>\\[S=\\frac{201(1{,}005^{60}-1)}{1{,}005-1}\\approx14\\,024.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 14 024 kr</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje insättning har vuxit olika länge</p><p>Den sista insättningen har vuxit i 1 månad. Den första har vuxit i 60 månader.</p><div class=\"facit-matte\">\\[200\\cdot1{,}005+200\\cdot1{,}005^2+\\ldots+200\\cdot1{,}005^{60}\\]</div></li><li><p class=\"facit-rubrik\">Geometrisk summa: \\(S_n=\\frac{a_1(k^n-1)}{k-1}\\)</p><p>Här är \\(a_1=200\\cdot1{,}005=201\\), \\(k=1{,}005\\) och \\(n=60\\).</p><div class=\"facit-matte\">\\[S_{60}=\\frac{201(1{,}005^{60}-1)}{1{,}005-1}\\approx14\\,024\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 14 024 kr.</p></div>",
         "ledtrad": "<p>Skriv saldot som en summa där varje insättning har vuxit olika många månader.</p>",
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 3
       }],
-    "ledtrad": "<p>Saldot är en geometrisk summa av insättningar som vuxit olika länge.</p>",
+    "ledtrad": "<p>Hur många månader har varje insättning hunnit växa?</p>",
     "traningsniva": 3
   },
   {
@@ -16288,7 +16288,7 @@ window.BANKMATF1 = [
     "poang": "1/3/0",
     "t": "<p>Pia sätter in 12 500 kr i en pensionsfond i början av varje år. Fonden ger 6,0 % avkastning per år, som läggs till i slutet av varje år.</p><ol type=\"a\"><li>Hur mycket finns i fonden direkt efter insättningen i början av det tredje året?</li><li>Hur mycket finns i fonden direkt efter insättningen i början av det 40:e året?</li></ol>",
     "kgInstruktion": "b) Avrunda till hela kronor.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[12\\,500+12\\,500\\cdot1{,}06+12\\,500\\cdot1{,}06^2=39\\,795\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 39 795 kr</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(12\\,500+12\\,500\\cdot1{,}06+\\dots+12\\,500\\cdot1{,}06^{39}\\) har 40 termer:</p></li><li><p>\\[S_{40}=\\frac{12\\,500(1{,}06^{40}-1)}{1{,}06-1}\\approx1\\,934\\,525.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 934 525 kr</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje insättning har vuxit olika länge</p><p>Den sista insättningen har inte vuxit alls. Den första har vuxit i 2 år.</p><div class=\"facit-matte\">\\[12\\,500+12\\,500\\cdot1{,}06+12\\,500\\cdot1{,}06^2=39\\,795\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 39 795 kr.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje insättning har vuxit olika länge</p><p>Den sista insättningen har inte vuxit alls. Den första har vuxit i 39 år.</p><div class=\"facit-matte\">\\[12\\,500+12\\,500\\cdot1{,}06+\\ldots+12\\,500\\cdot1{,}06^{39}\\]</div></li><li><p class=\"facit-rubrik\">Geometrisk summa: \\(S_n=\\frac{a_1(k^n-1)}{k-1}\\)</p><p>Här är \\(a_1=12\\,500\\), \\(k=1{,}06\\) och \\(n=40\\).</p><div class=\"facit-matte\">\\[S_{40}=\\frac{12\\,500(1{,}06^{40}-1)}{1{,}06-1}\\approx1\\,934\\,525\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 1 934 525 kr.</p></div></div></div>",
     "id": "2.631",
     "miniräknare": true,
     "geogebra": false,
@@ -16325,7 +16325,7 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "Hur mycket finns i fonden direkt efter insättningen i början av det tredje året?",
         "t": "<p>Pia sätter in 12 500 kr i en pensionsfond i början av varje år. Fonden ger 6,0 % avkastning per år, som läggs till i slutet av varje år.</p><p>Hur mycket finns i fonden direkt efter insättningen i början av det tredje året?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[12\\,500+12\\,500\\cdot1{,}06+12\\,500\\cdot1{,}06^2=39\\,795\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 39 795 kr</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje insättning har vuxit olika länge</p><p>Den sista insättningen har inte vuxit alls. Den första har vuxit i 2 år.</p><div class=\"facit-matte\">\\[12\\,500+12\\,500\\cdot1{,}06+12\\,500\\cdot1{,}06^2=39\\,795\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 39 795 kr.</p></div>",
         "ledtrad": "<p>Den senaste insättningen har inte vuxit alls. Hur länge har de andra vuxit?</p>",
         "niva": "E",
         "poang": "1/1/0",
@@ -16336,13 +16336,13 @@ window.BANKMATF1 = [
         "fraga": "Hur mycket finns i fonden direkt efter insättningen i början av det 40:e året?",
         "t": "<p>Pia sätter in 12 500 kr i en pensionsfond i början av varje år. Fonden ger 6,0 % avkastning per år, som läggs till i slutet av varje år.</p><p>Hur mycket finns i fonden direkt efter insättningen i början av det 40:e året?</p>",
         "kgInstruktion": "Avrunda till hela kronor.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(12\\,500+12\\,500\\cdot1{,}06+\\dots+12\\,500\\cdot1{,}06^{39}\\) har 40 termer:</p></li><li><p>\\[S_{40}=\\frac{12\\,500(1{,}06^{40}-1)}{1{,}06-1}\\approx1\\,934\\,525.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 934 525 kr</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje insättning har vuxit olika länge</p><p>Den sista insättningen har inte vuxit alls. Den första har vuxit i 39 år.</p><div class=\"facit-matte\">\\[12\\,500+12\\,500\\cdot1{,}06+\\ldots+12\\,500\\cdot1{,}06^{39}\\]</div></li><li><p class=\"facit-rubrik\">Geometrisk summa: \\(S_n=\\frac{a_1(k^n-1)}{k-1}\\)</p><p>Här är \\(a_1=12\\,500\\), \\(k=1{,}06\\) och \\(n=40\\).</p><div class=\"facit-matte\">\\[S_{40}=\\frac{12\\,500(1{,}06^{40}-1)}{1{,}06-1}\\approx1\\,934\\,525\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 1 934 525 kr.</p></div>",
         "ledtrad": "<p>Hur många insättningar har gjorts, och hur länge har den första vuxit?</p>",
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 3
       }],
-    "ledtrad": "<p>Fondvärdet är en geometrisk summa.</p>",
+    "ledtrad": "<p>Hur många år har varje insättning hunnit växa?</p>",
     "traningsniva": 3
   },
   {
@@ -16353,7 +16353,7 @@ window.BANKMATF1 = [
     "poang": "0/2/0",
     "t": "<p>I ett laboratorium testas ett nytt antibiotikum. I början av varje timme placeras en ny odling med 2 000 bakterier och antibiotikum ut. I varje odling minskar antalet bakterier med 4,0 % per timme. Den sista odlingen placeras ut i början av timme 30, så då finns 30 odlingar.</p><p>Hur många bakterier finns det sammanlagt i odlingarna i slutet av timme 30?</p>",
     "kgInstruktion": "Avrunda till hela hundratal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Den senaste odlingen har minskat en timme: \\(2\\,000\\cdot0{,}96\\).</p></li><li><p>Den äldsta har minskat 30 timmar: \\(2\\,000\\cdot0{,}96^{30}\\).</p></li><li><p>\\[S=\\frac{2\\,000\\cdot0{,}96(1-0{,}96^{30})}{1-0{,}96}\\approx33\\,895.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 33 900 bakterier</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje odling har minskat olika länge</p><p>Den senaste odlingen har minskat i 1 timme. Den äldsta har minskat i 30 timmar.</p><div class=\"facit-matte\">\\[2\\,000\\cdot0{,}96+2\\,000\\cdot0{,}96^2+\\ldots+2\\,000\\cdot0{,}96^{30}\\]</div></li><li><p class=\"facit-rubrik\">Geometrisk summa: \\(S_n=\\frac{a_1(k^n-1)}{k-1}\\)</p><p>Här är \\(a_1=2\\,000\\cdot0{,}96=1\\,920\\), \\(k=0{,}96\\) och \\(n=30\\). Byt tecken i täljaren och nämnaren eftersom \\(k\\lt1\\).</p><div class=\"facit-matte\">\\[S_{30}=\\frac{1\\,920(1-0{,}96^{30})}{1-0{,}96}\\approx33\\,895\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 33 900 bakterier.</p></div>",
     "id": "2.632",
     "miniräknare": true,
     "geogebra": false,
@@ -16366,7 +16366,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Hur många timmar har den senaste respektive den äldsta odlingen minskat?</p>",
+    "ledtrad": "<p>Hur många timmar har den senaste odlingen minskat? Och den äldsta?</p>",
     "traningsniva": 4
   },
   {
@@ -16377,7 +16377,7 @@ window.BANKMATF1 = [
     "poang": "1/1/0",
     "t": "<p>Oskar läser av temperaturen kl. 08.00 varje morgon under en vecka. På måndagen är den 2,4 °C, och varje följande dag är den 5,5 % högre än dagen före.</p><ol type=\"a\"><li>Vilken temperatur läser Oskar av på söndagen?</li><li>Bestäm medeltemperaturen för de sju avläsningarna.</li></ol>",
     "kgInstruktion": "a) Avrunda till en decimal. b) Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><p>Söndag är dag 7: \\(2{,}4\\cdot1{,}055^6\\approx3{,}3\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,3 °C</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Summan av de sju temperaturerna:</p><div class=\"facit-matte\">\\[S_7=\\dfrac{2{,}4(1{,}055^7-1)}{1{,}055-1}\\approx19{,}84\\].</div></div></li><li><p>Medelvärde: \\(19{,}84/7\\approx2{,}8\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,8 °C</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Geometrisk talföljd: \\(a_n=a_1\\cdot k^{n-1}\\)</p><p>En ökning med 5,5 % ger \\(k=1{,}055\\). Söndagen är dag 7.</p><div class=\"facit-matte\">\\[a_7=2{,}4\\cdot1{,}055^6\\approx3{,}3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 3,3 °C.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Summera med \\(S_n=\\frac{a_1(k^n-1)}{k-1}\\)</p><p>En ökning med 5,5 % ger \\(k=1{,}055\\).</p><div class=\"facit-matte\">\\[S_7=\\frac{2{,}4(1{,}055^7-1)}{1{,}055-1}\\approx19{,}84\\]</div></li><li><p class=\"facit-rubrik\">Medelvärdet är summan dividerad med antalet</p><div class=\"facit-matte\">\\[\\frac{19{,}84}{7}\\approx2{,}8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 2,8 °C.</p></div></div></div>",
     "id": "2.633",
     "miniräknare": true,
     "geogebra": false,
@@ -16415,7 +16415,7 @@ window.BANKMATF1 = [
         "fraga": "Vilken temperatur läser Oskar av på söndagen?",
         "t": "<p>Oskar läser av temperaturen kl. 08.00 varje morgon under en vecka. På måndagen är den 2,4 °C, och varje följande dag är den 5,5 % högre än dagen före.</p><p>Vilken temperatur läser Oskar av på söndagen?</p>",
         "kgInstruktion": "Avrunda till en decimal.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Söndag är dag 7: \\(2{,}4\\cdot1{,}055^6\\approx3{,}3\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,3 °C</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Geometrisk talföljd: \\(a_n=a_1\\cdot k^{n-1}\\)</p><p>En ökning med 5,5 % ger \\(k=1{,}055\\). Söndagen är dag 7.</p><div class=\"facit-matte\">\\[a_7=2{,}4\\cdot1{,}055^6\\approx3{,}3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 3,3 °C.</p></div>",
         "ledtrad": "<p>Hur många ökningar sker från måndag till söndag?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -16426,13 +16426,13 @@ window.BANKMATF1 = [
         "fraga": "Bestäm medeltemperaturen för de sju avläsningarna.",
         "t": "<p>Oskar läser av temperaturen kl. 08.00 varje morgon under en vecka. På måndagen är den 2,4 °C, och varje följande dag är den 5,5 % högre än dagen före.</p><p>Bestäm medeltemperaturen för de sju avläsningarna.</p>",
         "kgInstruktion": "Avrunda till en decimal.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Summan av de sju temperaturerna:</p><div class=\"facit-matte\">\\[S_7=\\dfrac{2{,}4(1{,}055^7-1)}{1{,}055-1}\\approx19{,}84\\].</div></div></li><li><p>Medelvärde: \\(19{,}84/7\\approx2{,}8\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,8 °C</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Summera med \\(S_n=\\frac{a_1(k^n-1)}{k-1}\\)</p><p>En ökning med 5,5 % ger \\(k=1{,}055\\).</p><div class=\"facit-matte\">\\[S_7=\\frac{2{,}4(1{,}055^7-1)}{1{,}055-1}\\approx19{,}84\\]</div></li><li><p class=\"facit-rubrik\">Medelvärdet är summan dividerad med antalet</p><div class=\"facit-matte\">\\[\\frac{19{,}84}{7}\\approx2{,}8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 2,8 °C.</p></div>",
         "ledtrad": "<p>Medelvärdet är summan delad med antalet dagar.</p>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 3
       }],
-    "ledtrad": "<p>Temperaturerna bildar en geometrisk talföljd.</p>",
+    "ledtrad": "<p>Vilken förändringsfaktor hör till ökningen?</p>",
     "traningsniva": 3
   },
   {
@@ -16443,7 +16443,7 @@ window.BANKMATF1 = [
     "poang": "2/0/0",
     "t": "<p>En lärare har årslönen 375 000 kr det första året. Därefter höjs lönen med 2,3 % varje år.</p><ol type=\"a\"><li>Hur stor är årslönen det femte året?</li><li>Hur mycket tjänar läraren sammanlagt under de fem första åren?</li></ol>",
     "kgInstruktion": "a) Avrunda till hela kronor. b) Avrunda till hela kronor.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[a_5=375\\,000\\cdot1{,}023^4\\approx410\\,709\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 410 709 kr</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[S_5=\\dfrac{375\\,000(1{,}023^5-1)}{1{,}023-1}\\approx1\\,963\\,257\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 963 257 kr</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Geometrisk talföljd: \\(a_n=a_1\\cdot k^{n-1}\\)</p><p>En ökning med 2,3 % ger \\(k=1{,}023\\).</p><div class=\"facit-matte\">\\[a_5=375\\,000\\cdot1{,}023^4\\approx410\\,709\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 410 709 kr.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Geometrisk summa: \\(S_n=\\frac{a_1(k^n-1)}{k-1}\\)</p><p>En ökning med 2,3 % ger \\(k=1{,}023\\).</p><div class=\"facit-matte\">\\[S_5=\\frac{375\\,000(1{,}023^5-1)}{1{,}023-1}\\approx1\\,963\\,257\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 1 963 257 kr.</p></div></div></div>",
     "id": "2.634",
     "miniräknare": true,
     "geogebra": false,
@@ -16481,7 +16481,7 @@ window.BANKMATF1 = [
         "fraga": "Hur stor är årslönen det femte året?",
         "t": "<p>En lärare har årslönen 375 000 kr det första året. Därefter höjs lönen med 2,3 % varje år.</p><p>Hur stor är årslönen det femte året?</p>",
         "kgInstruktion": "Avrunda till hela kronor.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[a_5=375\\,000\\cdot1{,}023^4\\approx410\\,709\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 410 709 kr</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Geometrisk talföljd: \\(a_n=a_1\\cdot k^{n-1}\\)</p><p>En ökning med 2,3 % ger \\(k=1{,}023\\).</p><div class=\"facit-matte\">\\[a_5=375\\,000\\cdot1{,}023^4\\approx410\\,709\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 410 709 kr.</p></div>",
         "ledtrad": "<p>Hur många löneökningar har skett till år 5?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -16492,13 +16492,13 @@ window.BANKMATF1 = [
         "fraga": "Hur mycket tjänar läraren sammanlagt under de fem första åren?",
         "t": "<p>En lärare har årslönen 375 000 kr det första året. Därefter höjs lönen med 2,3 % varje år.</p><p>Hur mycket tjänar läraren sammanlagt under de fem första åren?</p>",
         "kgInstruktion": "Avrunda till hela kronor.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[S_5=\\dfrac{375\\,000(1{,}023^5-1)}{1{,}023-1}\\approx1\\,963\\,257\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 963 257 kr</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Geometrisk summa: \\(S_n=\\frac{a_1(k^n-1)}{k-1}\\)</p><p>En ökning med 2,3 % ger \\(k=1{,}023\\).</p><div class=\"facit-matte\">\\[S_5=\\frac{375\\,000(1{,}023^5-1)}{1{,}023-1}\\approx1\\,963\\,257\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 1 963 257 kr.</p></div>",
         "ledtrad": "<p>Använd summaformeln för en geometrisk talföljd.</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
       }],
-    "ledtrad": "<p>Årslönerna bildar en geometrisk talföljd.</p>",
+    "ledtrad": "<p>Vilken förändringsfaktor hör till ökningen?</p>",
     "traningsniva": 2
   },
   {
@@ -16509,7 +16509,7 @@ window.BANKMATF1 = [
     "poang": "2/2/0",
     "t": "<p>Ett sjuårigt kontrakt ger 2 000 000 kr första året. Man väljer en av tre löneutvecklingar:</p><p>A: en bonus på 100 000 kr varje år, utöver 2 000 000 kr.<br>B: lönen höjs med 4,5 % varje år.<br>C: lönen höjs med 95 000 kr varje år.</p><ol type=\"a\"><li>Hur mycket tjänar man totalt under de sju åren med alternativ B?</li><li>Hur mycket tjänar man totalt under de sju åren med alternativ C?</li><li>Hur mycket mer tjänar man totalt med det bästa alternativet än med det sämsta?</li></ol>",
     "kgInstruktion": "a) Avrunda till hela tusental kronor. c) Avrunda till hela tusental kronor.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[S_7=\\dfrac{2\\,000\\,000(1{,}045^7-1)}{1{,}045-1}\\approx16\\,038\\,000\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 16 038 000 kr</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Lönerna bildar en aritmetisk talföljd från 2 000 000 till</p><div class=\"facit-matte\">\\[2\\,000\\,000+6\\cdot95\\,000=2\\,570\\,000\\].</div></div></li><li><div class=\"facit-matte\">\\[S_7=\\dfrac{7(2\\,000\\,000+2\\,570\\,000)}{2}=15\\,995\\,000\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 995 000 kr</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>A: \\(7\\cdot2\\,100\\,000=14\\,700\\,000\\) kr.</p></li><li><p>B: \\(\\dfrac{2\\,000\\,000(1{,}045^7-1)}{0{,}045}\\approx16\\,038\\,000\\) kr.</p></li><li><p>C: \\(\\dfrac{7(2\\,000\\,000+2\\,570\\,000)}{2}=15\\,995\\,000\\) kr.</p></li><li><p>Bäst är B och sämst A: \\(16\\,038\\,000-14\\,700\\,000\\approx1\\,338\\,000\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 1 338 000 kr</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Geometrisk summa: \\(S_n=\\frac{a_1(k^n-1)}{k-1}\\)</p><p>En ökning med 4,5 % ger \\(k=1{,}045\\).</p><div class=\"facit-matte\">\\[S_7=\\frac{2\\,000\\,000(1{,}045^7-1)}{1{,}045-1}\\approx16\\,038\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 16 038 000 kr.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm lönen år 7 med \\(a_n=a_1+(n-1)d\\)</p><div class=\"facit-matte\">\\[a_7=2\\,000\\,000+6\\cdot95\\,000=2\\,570\\,000\\]</div></li><li><p class=\"facit-rubrik\">Aritmetisk summa: \\(S_n=\\frac{n(a_1+a_n)}{2}\\)</p><div class=\"facit-matte\">\\[S_7=\\frac{7(2\\,000\\,000+2\\,570\\,000)}{2}=15\\,995\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 995 000 kr.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna summan för A</p><div class=\"facit-matte\">\\[7\\cdot2\\,100\\,000=14\\,700\\,000\\]</div></li><li><p class=\"facit-rubrik\">Beräkna summan för B</p><div class=\"facit-matte\">\\[\\frac{2\\,000\\,000(1{,}045^7-1)}{1{,}045-1}\\approx16\\,038\\,000\\]</div></li><li><p class=\"facit-rubrik\">Beräkna summan för C</p><div class=\"facit-matte\">\\[\\frac{7(2\\,000\\,000+2\\,570\\,000)}{2}=15\\,995\\,000\\]</div></li><li><p class=\"facit-rubrik\">Jämför det bästa med det sämsta</p><p>B är bäst och A är sämst.</p><div class=\"facit-matte\">\\[16\\,038\\,000-14\\,700\\,000=1\\,338\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 1 338 000 kr mer.</p></div></div></div>",
     "id": "2.635",
     "miniräknare": true,
     "geogebra": false,
@@ -16552,7 +16552,7 @@ window.BANKMATF1 = [
         "fraga": "Hur mycket tjänar man totalt under de sju åren med alternativ B?",
         "t": "<p>Ett sjuårigt kontrakt ger 2 000 000 kr första året. Man väljer en av tre löneutvecklingar:</p><p>A: en bonus på 100 000 kr varje år, utöver 2 000 000 kr.<br>B: lönen höjs med 4,5 % varje år.<br>C: lönen höjs med 95 000 kr varje år.</p><p>Hur mycket tjänar man totalt under de sju åren med alternativ B?</p>",
         "kgInstruktion": "Avrunda till hela tusental kronor.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[S_7=\\dfrac{2\\,000\\,000(1{,}045^7-1)}{1{,}045-1}\\approx16\\,038\\,000\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 16 038 000 kr</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Geometrisk summa: \\(S_n=\\frac{a_1(k^n-1)}{k-1}\\)</p><p>En ökning med 4,5 % ger \\(k=1{,}045\\).</p><div class=\"facit-matte\">\\[S_7=\\frac{2\\,000\\,000(1{,}045^7-1)}{1{,}045-1}\\approx16\\,038\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 16 038 000 kr.</p></div>",
         "ledtrad": "<p>Lönerna i B bildar en geometrisk talföljd.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -16562,7 +16562,7 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "Hur mycket tjänar man totalt under de sju åren med alternativ C?",
         "t": "<p>Ett sjuårigt kontrakt ger 2 000 000 kr första året. Man väljer en av tre löneutvecklingar:</p><p>A: en bonus på 100 000 kr varje år, utöver 2 000 000 kr.<br>B: lönen höjs med 4,5 % varje år.<br>C: lönen höjs med 95 000 kr varje år.</p><p>Hur mycket tjänar man totalt under de sju åren med alternativ C?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Lönerna bildar en aritmetisk talföljd från 2 000 000 till</p><div class=\"facit-matte\">\\[2\\,000\\,000+6\\cdot95\\,000=2\\,570\\,000\\].</div></div></li><li><div class=\"facit-matte\">\\[S_7=\\dfrac{7(2\\,000\\,000+2\\,570\\,000)}{2}=15\\,995\\,000\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 995 000 kr</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm lönen år 7 med \\(a_n=a_1+(n-1)d\\)</p><div class=\"facit-matte\">\\[a_7=2\\,000\\,000+6\\cdot95\\,000=2\\,570\\,000\\]</div></li><li><p class=\"facit-rubrik\">Aritmetisk summa: \\(S_n=\\frac{n(a_1+a_n)}{2}\\)</p><div class=\"facit-matte\">\\[S_7=\\frac{7(2\\,000\\,000+2\\,570\\,000)}{2}=15\\,995\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 995 000 kr.</p></div>",
         "ledtrad": "<p>Lönerna i C bildar en aritmetisk talföljd.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -16573,13 +16573,13 @@ window.BANKMATF1 = [
         "fraga": "Hur mycket mer tjänar man totalt med det bästa alternativet än med det sämsta?",
         "t": "<p>Ett sjuårigt kontrakt ger 2 000 000 kr första året. Man väljer en av tre löneutvecklingar:</p><p>A: en bonus på 100 000 kr varje år, utöver 2 000 000 kr.<br>B: lönen höjs med 4,5 % varje år.<br>C: lönen höjs med 95 000 kr varje år.</p><p>Hur mycket mer tjänar man totalt med det bästa alternativet än med det sämsta?</p>",
         "kgInstruktion": "Avrunda till hela tusental kronor.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>A: \\(7\\cdot2\\,100\\,000=14\\,700\\,000\\) kr.</p></li><li><p>B: \\(\\dfrac{2\\,000\\,000(1{,}045^7-1)}{0{,}045}\\approx16\\,038\\,000\\) kr.</p></li><li><p>C: \\(\\dfrac{7(2\\,000\\,000+2\\,570\\,000)}{2}=15\\,995\\,000\\) kr.</p></li><li><p>Bäst är B och sämst A: \\(16\\,038\\,000-14\\,700\\,000\\approx1\\,338\\,000\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 1 338 000 kr</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna summan för A</p><div class=\"facit-matte\">\\[7\\cdot2\\,100\\,000=14\\,700\\,000\\]</div></li><li><p class=\"facit-rubrik\">Beräkna summan för B</p><div class=\"facit-matte\">\\[\\frac{2\\,000\\,000(1{,}045^7-1)}{1{,}045-1}\\approx16\\,038\\,000\\]</div></li><li><p class=\"facit-rubrik\">Beräkna summan för C</p><div class=\"facit-matte\">\\[\\frac{7(2\\,000\\,000+2\\,570\\,000)}{2}=15\\,995\\,000\\]</div></li><li><p class=\"facit-rubrik\">Jämför det bästa med det sämsta</p><p>B är bäst och A är sämst.</p><div class=\"facit-matte\">\\[16\\,038\\,000-14\\,700\\,000=1\\,338\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 1 338 000 kr mer.</p></div>",
         "ledtrad": "<p>Räkna ut totalen för alla tre alternativen och jämför.</p>",
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 3
       }],
-    "ledtrad": "<p>Ett alternativ ger en aritmetisk talföljd och ett annat en geometrisk.</p>",
+    "ledtrad": "<p>Ett alternativ ger en aritmetisk talföljd och ett annat en geometrisk. Vilka?</p>",
     "traningsniva": 3
   },
   {
@@ -16590,7 +16590,7 @@ window.BANKMATF1 = [
     "poang": "1/2/0",
     "t": "<p>En boll släpps från höjden 90 cm. Efter varje studs når den \\(\\tfrac23\\) av höjden den föll från.</p><ol type=\"a\"><li>Hur högt når bollen efter den sjätte studsen?</li><li>Hur lång sträcka har bollen rört sig, upp och ned, från släppet tills den slår i marken för sjätte gången?</li></ol>",
     "kgInstruktion": "a) Avrunda till en decimal. b) Avrunda till hela centimeter.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[90\\cdot\\left(\\tfrac23\\right)^6\\approx7{,}9\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7,9 cm</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>Först faller den 90 cm.</p></li><li><p>Mellan studsarna går den upp och ned höjderna \\(60, 40, \\dots, 90\\left(\\tfrac23\\right)^5\\), fem höjder.</p></li><li><p>\\[90+2\\cdot\\frac{60\\left(1-\\left(\\tfrac23\\right)^5\\right)}{1-\\tfrac23}\\approx90+312{,}6\\approx403.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 403 cm</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje studs multiplicerar höjden med \\(\\frac23\\)</p><div class=\"facit-matte\">\\[90\\cdot\\left(\\frac23\\right)^6\\approx7{,}9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 7,9 cm.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv sträckan som en summa</p><p>Bollen faller 90 cm. Mellan den första och den sjätte studsen passeras fem studshöjder, var och en två gånger. Den första är \\(90\\cdot\\frac23=60\\) cm.</p><div class=\"facit-matte\">\\[90+2\\left(60+60\\cdot\\frac23+\\ldots+60\\cdot\\left(\\frac23\\right)^4\\right)\\]</div></li><li><p class=\"facit-rubrik\">Geometrisk summa: \\(S_n=\\frac{a_1(k^n-1)}{k-1}\\)</p><p>Byt tecken i täljaren och nämnaren eftersom \\(k=\\frac23\\) är mindre än 1.</p><div class=\"facit-matte\">\\[S_5=\\frac{60\\left(1-\\left(\\frac23\\right)^5\\right)}{1-\\frac23}\\approx156{,}3\\]</div></li><li><p class=\"facit-rubrik\">Beräkna hela sträckan</p><div class=\"facit-matte\">\\[90+2\\cdot156{,}3\\approx403\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 403 cm.</p></div></div></div>",
     "id": "2.636",
     "miniräknare": true,
     "geogebra": false,
@@ -16629,7 +16629,7 @@ window.BANKMATF1 = [
         "fraga": "Hur högt når bollen efter den sjätte studsen?",
         "t": "<p>En boll släpps från höjden 90 cm. Efter varje studs når den \\(\\tfrac23\\) av höjden den föll från.</p><p>Hur högt når bollen efter den sjätte studsen?</p>",
         "kgInstruktion": "Avrunda till en decimal.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[90\\cdot\\left(\\tfrac23\\right)^6\\approx7{,}9\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7,9 cm</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje studs multiplicerar höjden med \\(\\frac23\\)</p><div class=\"facit-matte\">\\[90\\cdot\\left(\\frac23\\right)^6\\approx7{,}9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 7,9 cm.</p></div>",
         "ledtrad": "<p>Varje studs multiplicerar höjden med \\(\\tfrac23\\).</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -16640,13 +16640,13 @@ window.BANKMATF1 = [
         "fraga": "Hur lång sträcka har bollen rört sig, upp och ned, från släppet tills den slår i marken för sjätte gången?",
         "t": "<p>En boll släpps från höjden 90 cm. Efter varje studs når den \\(\\tfrac23\\) av höjden den föll från.</p><p>Hur lång sträcka har bollen rört sig, upp och ned, från släppet tills den slår i marken för sjätte gången?</p>",
         "kgInstruktion": "Avrunda till hela centimeter.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Först faller den 90 cm.</p></li><li><p>Mellan studsarna går den upp och ned höjderna \\(60, 40, \\dots, 90\\left(\\tfrac23\\right)^5\\), fem höjder.</p></li><li><p>\\[90+2\\cdot\\frac{60\\left(1-\\left(\\tfrac23\\right)^5\\right)}{1-\\tfrac23}\\approx90+312{,}6\\approx403.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 403 cm</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv sträckan som en summa</p><p>Bollen faller 90 cm. Mellan den första och den sjätte studsen passeras fem studshöjder, var och en två gånger. Den första är \\(90\\cdot\\frac23=60\\) cm.</p><div class=\"facit-matte\">\\[90+2\\left(60+60\\cdot\\frac23+\\ldots+60\\cdot\\left(\\frac23\\right)^4\\right)\\]</div></li><li><p class=\"facit-rubrik\">Geometrisk summa: \\(S_n=\\frac{a_1(k^n-1)}{k-1}\\)</p><p>Byt tecken i täljaren och nämnaren eftersom \\(k=\\frac23\\) är mindre än 1.</p><div class=\"facit-matte\">\\[S_5=\\frac{60\\left(1-\\left(\\frac23\\right)^5\\right)}{1-\\frac23}\\approx156{,}3\\]</div></li><li><p class=\"facit-rubrik\">Beräkna hela sträckan</p><div class=\"facit-matte\">\\[90+2\\cdot156{,}3\\approx403\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 403 cm.</p></div>",
         "ledtrad": "<p>Rita upp rörelsen. Vilka höjder passeras två gånger och vilken bara en gång?</p>",
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 4
       }],
-    "ledtrad": "<p>Studshöjderna bildar en geometrisk talföljd.</p>",
+    "ledtrad": "<p>Vilken kvot har studshöjderna? Rita gärna en figur över rörelsen.</p>",
     "traningsniva": 4
   },
   {
@@ -16657,7 +16657,7 @@ window.BANKMATF1 = [
     "poang": "2/0/0",
     "t": "<p>En basketboll släpps från 4,0 m höjd och studsar upp till 3,0 m. Antag att höjden minskar med samma procentsats vid varje studs.</p><p>Hur högt når bollen efter den tionde studsen?</p>",
     "kgInstruktion": "Svara i centimeter.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Kvoten är</p><div class=\"facit-matte\">\\[\\dfrac{3{,}0}{4{,}0}=0{,}75\\].</div></div></li><li><p>Efter tio studsar: \\(4{,}0\\cdot0{,}75^{10}\\approx0{,}225\\) m.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 23 cm</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvoten är studshöjden dividerad med fallhöjden</p><div class=\"facit-matte\">\\[k=\\frac{3{,}0}{4{,}0}=0{,}75\\]</div></li><li><p class=\"facit-rubrik\">Beräkna höjden efter tio studsar</p><p>Räkna i centimeter.</p><div class=\"facit-matte\">\\[400\\cdot0{,}75^{10}\\approx22{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 22,5 cm.</p></div>",
     "id": "2.637",
     "miniräknare": true,
     "geogebra": false,
@@ -16670,7 +16670,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Bestäm förändringsfaktorn för en studs.</p>",
+    "ledtrad": "<p>Vilken förändringsfaktor hör till en studs?</p>",
     "traningsniva": 2,
     "svarEnhet": "cm"
   },
@@ -16681,7 +16681,7 @@ window.BANKMATF1 = [
     "typ": "total sträcka för studsande boll",
     "poang": "1/2/0",
     "t": "<p>En studsboll släpps från 20 m höjd. Vid varje studs når den hälften av höjden den föll från.</p><ol type=\"a\"><li>Hur högt når bollen efter den femte studsen?</li><li>Hur lång sträcka har bollen rört sig totalt när den till slut ligger stilla?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[20\\cdot\\left(\\tfrac12\\right)^5=0{,}625\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,625 m</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>Fallet 20 m, sedan upp och ned höjderna \\(10;\\ 5;\\ 2{,}5;\\ \\dots\\):</p></li><li><p>\\[20+2\\cdot\\frac{10}{1-\\tfrac12}=20+40=60.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60 m</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje studs halverar höjden</p><div class=\"facit-matte\">\\[20\\cdot\\left(\\frac12\\right)^5=0{,}625\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,625 m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv sträckan som en summa</p><p>Bollen faller 20 m. Sedan passeras varje studshöjd två gånger.</p><div class=\"facit-matte\">\\[20+2(10+5+2{,}5+\\ldots)\\]</div></li><li><p class=\"facit-rubrik\">Oändlig geometrisk summa: \\(S=\\frac{a_1}{1-k}\\) när \\(|k|\\lt1\\)</p><div class=\"facit-matte\">\\[S=\\frac{10}{1-\\frac12}=20\\]</div></li><li><p class=\"facit-rubrik\">Beräkna hela sträckan</p><div class=\"facit-matte\">\\[20+2\\cdot20=60\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60 m.</p></div></div></div>",
     "id": "2.638",
     "miniräknare": true,
     "geogebra": false,
@@ -16720,7 +16720,7 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "Hur högt når bollen efter den femte studsen?",
         "t": "<p>En studsboll släpps från 20 m höjd. Vid varje studs når den hälften av höjden den föll från.</p><p>Hur högt når bollen efter den femte studsen?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[20\\cdot\\left(\\tfrac12\\right)^5=0{,}625\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,625 m</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje studs halverar höjden</p><div class=\"facit-matte\">\\[20\\cdot\\left(\\frac12\\right)^5=0{,}625\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,625 m.</p></div>",
         "ledtrad": "<p>Hur många gånger halveras höjden?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -16730,14 +16730,14 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "Hur lång sträcka har bollen rört sig totalt när den till slut ligger stilla?",
         "t": "<p>En studsboll släpps från 20 m höjd. Vid varje studs når den hälften av höjden den föll från.</p><p>Hur lång sträcka har bollen rört sig totalt när den till slut ligger stilla?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Fallet 20 m, sedan upp och ned höjderna \\(10;\\ 5;\\ 2{,}5;\\ \\dots\\):</p></li><li><p>\\[20+2\\cdot\\frac{10}{1-\\tfrac12}=20+40=60.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60 m</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv sträckan som en summa</p><p>Bollen faller 20 m. Sedan passeras varje studshöjd två gånger.</p><div class=\"facit-matte\">\\[20+2(10+5+2{,}5+\\ldots)\\]</div></li><li><p class=\"facit-rubrik\">Oändlig geometrisk summa: \\(S=\\frac{a_1}{1-k}\\) när \\(|k|\\lt1\\)</p><div class=\"facit-matte\">\\[S=\\frac{10}{1-\\frac12}=20\\]</div></li><li><p class=\"facit-rubrik\">Beräkna hela sträckan</p><div class=\"facit-matte\">\\[20+2\\cdot20=60\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60 m.</p></div>",
         "ledtrad": "<p>Höjderna efter studsarna bildar en oändlig geometrisk summa. Varje sådan höjd passeras två gånger.</p>",
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 4
       }
     ],
-    "ledtrad": "<p>Höjderna bildar en geometrisk talföljd med kvoten \\(\\tfrac12\\).</p>",
+    "ledtrad": "<p>Vilken kvot har studshöjderna? Hur många gånger passeras varje studshöjd?</p>",
     "traningsniva": 4
   },
   {
@@ -16747,7 +16747,7 @@ window.BANKMATF1 = [
     "typ": "dumpning med bortförsel",
     "poang": "0/2/1",
     "t": "<p>En fabrik får släppa ut 600 kg fibrer i en å varje morgon. Under dagen för ån bort 60 % av de fibrer som finns vid utsläppsplatsen.</p><ol type=\"a\"><li>Teckna ett förenklat uttryck för mängden fibrer i kg vid utsläppsplatsen på kvällen dag \\(n\\).</li><li>Hur mycket fibrer finns det vid utsläppsplatsen på kvällarna efter lång tid?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><p>Kväll 1: \\(600\\cdot0{,}4\\).</p></li><li><div class=\"facit-berakning\"><p>Kväll 2:</p><div class=\"facit-matte\">\\[(600\\cdot0{,}4+600)\\cdot0{,}4=600\\cdot0{,}4+600\\cdot0{,}4^2\\].</div></div></li><li><p>Kväll \\(n\\): \\(600\\cdot0{,}4+600\\cdot0{,}4^2+\\dots+600\\cdot0{,}4^n\\).</p></li><li><p>\\[s_n=\\frac{240(1-0{,}4^n)}{1-0{,}4}=400(1-0{,}4^n).\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(400(1-0{,}4^n)\\) kg</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>Kväll \\(n\\) finns \\(400(1-0{,}4^n)\\) kg.</p></li><li><p>Eftersom \\(0{,}4^n\\to0\\) närmar sig mängden 400 kg.</p></li><li><p>Man kan också se det som en jämvikt: om kvällsmängden är \\(N\\) så är \\(N=0{,}4(N+600)\\iff N=400\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 400 kg</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Teckna mängden de första kvällarna</p><p>Varje kväll finns 40 % kvar av morgonens mängd.</p><div class=\"facit-matte\">\\[\\text{Kväll 1:}\\quad600\\cdot0{,}4\\]</div><div class=\"facit-matte\">\\[\\text{Kväll 2:}\\quad(600\\cdot0{,}4+600)\\cdot0{,}4=600\\cdot0{,}4+600\\cdot0{,}4^2\\]</div></li><li><p class=\"facit-rubrik\">Mängden kväll \\(n\\) är en geometrisk summa</p><p>Här är \\(a_1=600\\cdot0{,}4=240\\) och \\(k=0{,}4\\).</p><div class=\"facit-matte\">\\[S_n=\\frac{240(1-0{,}4^n)}{1-0{,}4}=400(1-0{,}4^n)\\]</div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kontrollera uttrycket med \\(n=1\\)</p><div class=\"facit-matte\">\\[400(1-0{,}4)=240\\]</div><p>Det stämmer med mängden den första kvällen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(400(1-0{,}4^n)\\) kg.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">När \\(n\\) växer går \\(0{,}4^n\\) mot 0</p><div class=\"facit-matte\">\\[400(1-0{,}4^n)\\to400\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 400 kg.</p></div></div></div>",
     "id": "2.639",
     "miniräknare": true,
     "geogebra": false,
@@ -16786,7 +16786,7 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "Teckna ett förenklat uttryck för mängden fibrer i kg vid utsläppsplatsen på kvällen dag \\(n\\).",
         "t": "<p>En fabrik får släppa ut 600 kg fibrer i en å varje morgon. Under dagen för ån bort 60 % av de fibrer som finns vid utsläppsplatsen.</p><p>Teckna ett förenklat uttryck för mängden fibrer i kg vid utsläppsplatsen på kvällen dag \\(n\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kväll 1: \\(600\\cdot0{,}4\\).</p></li><li><div class=\"facit-berakning\"><p>Kväll 2:</p><div class=\"facit-matte\">\\[(600\\cdot0{,}4+600)\\cdot0{,}4=600\\cdot0{,}4+600\\cdot0{,}4^2\\].</div></div></li><li><p>Kväll \\(n\\): \\(600\\cdot0{,}4+600\\cdot0{,}4^2+\\dots+600\\cdot0{,}4^n\\).</p></li><li><p>\\[s_n=\\frac{240(1-0{,}4^n)}{1-0{,}4}=400(1-0{,}4^n).\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(400(1-0{,}4^n)\\) kg</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Teckna mängden de första kvällarna</p><p>Varje kväll finns 40 % kvar av morgonens mängd.</p><div class=\"facit-matte\">\\[\\text{Kväll 1:}\\quad600\\cdot0{,}4\\]</div><div class=\"facit-matte\">\\[\\text{Kväll 2:}\\quad(600\\cdot0{,}4+600)\\cdot0{,}4=600\\cdot0{,}4+600\\cdot0{,}4^2\\]</div></li><li><p class=\"facit-rubrik\">Mängden kväll \\(n\\) är en geometrisk summa</p><p>Här är \\(a_1=600\\cdot0{,}4=240\\) och \\(k=0{,}4\\).</p><div class=\"facit-matte\">\\[S_n=\\frac{240(1-0{,}4^n)}{1-0{,}4}=400(1-0{,}4^n)\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera uttrycket med \\(n=1\\)</p><div class=\"facit-matte\">\\[400(1-0{,}4)=240\\]</div><p>Det stämmer med mängden den första kvällen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(400(1-0{,}4^n)\\) kg.</p></div>",
         "ledtrad": "<p>Räkna ut mängden de två första kvällarna och se vilket mönster som uppstår. 40 % finns kvar varje kväll.</p>",
         "niva": "A",
         "poang": "0/1/1",
@@ -16796,14 +16796,14 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "Hur mycket fibrer finns det vid utsläppsplatsen på kvällarna efter lång tid?",
         "t": "<p>En fabrik får släppa ut 600 kg fibrer i en å varje morgon. Under dagen för ån bort 60 % av de fibrer som finns vid utsläppsplatsen.</p><p>Hur mycket fibrer finns det vid utsläppsplatsen på kvällarna efter lång tid?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kväll \\(n\\) finns \\(400(1-0{,}4^n)\\) kg.</p></li><li><p>Eftersom \\(0{,}4^n\\to0\\) närmar sig mängden 400 kg.</p></li><li><p>Man kan också se det som en jämvikt: om kvällsmängden är \\(N\\) så är \\(N=0{,}4(N+600)\\iff N=400\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 400 kg</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Teckna mängden de första kvällarna</p><p>Varje kväll finns 40 % kvar av morgonens mängd.</p><div class=\"facit-matte\">\\[\\text{Kväll 1:}\\quad600\\cdot0{,}4\\]</div><div class=\"facit-matte\">\\[\\text{Kväll 2:}\\quad(600\\cdot0{,}4+600)\\cdot0{,}4=600\\cdot0{,}4+600\\cdot0{,}4^2\\]</div></li><li><p class=\"facit-rubrik\">Mängden kväll \\(n\\) är en geometrisk summa</p><p>Här är \\(a_1=600\\cdot0{,}4=240\\) och \\(k=0{,}4\\).</p><div class=\"facit-matte\">\\[S_n=\\frac{240(1-0{,}4^n)}{1-0{,}4}=400(1-0{,}4^n)\\]</div></li><li><p class=\"facit-rubrik\">När \\(n\\) växer går \\(0{,}4^n\\) mot 0</p><div class=\"facit-matte\">\\[400(1-0{,}4^n)\\to400\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 400 kg.</p></div>",
         "ledtrad": "<p>Vad händer med \\(0{,}4^n\\) när \\(n\\) blir stort? Du kan också leta efter en kvällsmängd som inte ändras från dag till dag.</p>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Efter varje dag finns 40 % kvar av det som fanns på morgonen.</p>",
+    "ledtrad": "<p>Hur stor andel av fibrerna finns kvar på kvällen? Räkna ut mängden de två första kvällarna.</p>",
     "traningsniva": 4
   },
   {
@@ -16812,8 +16812,8 @@ window.BANKMATF1 = [
     "niva": "C",
     "typ": "upprepad utspädning",
     "poang": "1/2/0",
-    "t": "<p>En kanna innehåller 5,0 liter vatten. Man häller ut 1,0 liter och fyller på med 1,0 liter glykol. Sedan häller man ut 1,0 liter av blandningen och fyller på 1,0 liter glykol igen, och så vidare.</p><ol type=\"a\"><li>Hur mycket vatten finns kvar efter den tredje påfyllningen?</li><li>Hur mycket vatten finns kvar efter den \\(n\\):te påfyllningen? Svara med ett uttryck i \\(n\\).</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><p>Varje gång försvinner en femtedel av blandningen, så 80 % av vattnet blir kvar.</p></li><li><div class=\"facit-matte\">\\[5{,}0\\cdot0{,}8^3=2{,}56\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,56 liter</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(5\\cdot0{,}8^n\\) liter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5\\cdot0{,}8^n\\) liter</p></li></ol></div>",
+    "t": "<p>En kanna innehåller 5,0 liter vatten. Man häller ut 1,0 liter och fyller på med 1,0 liter glykol. Sedan häller man ut 1,0 liter av blandningen och fyller på 1,0 liter glykol igen, och så vidare.</p><ol type=\"a\"><li>Hur mycket vatten finns kvar efter den tredje påfyllningen?</li><li>Skriv ett uttryck för hur mycket vatten som finns kvar efter den \\(n\\):te påfyllningen.</li></ol>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm förändringsfaktorn</p><p>Varje gång hälls en femtedel av innehållet ut. Då finns 80 % av vattnet kvar.</p><div class=\"facit-matte\">\\[5{,}0\\cdot0{,}8^3=2{,}56\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,56 liter.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm förändringsfaktorn</p><p>Varje gång hälls en femtedel av innehållet ut. Då finns 80 % av vattnet kvar.</p></li><li><p class=\"facit-rubrik\">Multiplicera startmängden med faktorn \\(n\\) gånger</p><div class=\"facit-matte\">\\[5{,}0\\cdot0{,}8\\cdot0{,}8\\cdot\\ldots\\cdot0{,}8=5\\cdot0{,}8^n\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5\\cdot0{,}8^n\\) liter.</p></div></div></div>",
     "id": "2.640",
     "miniräknare": true,
     "geogebra": false,
@@ -16852,7 +16852,7 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "Hur mycket vatten finns kvar efter den tredje påfyllningen?",
         "t": "<p>En kanna innehåller 5,0 liter vatten. Man häller ut 1,0 liter och fyller på med 1,0 liter glykol. Sedan häller man ut 1,0 liter av blandningen och fyller på 1,0 liter glykol igen, och så vidare.</p><p>Hur mycket vatten finns kvar efter den tredje påfyllningen?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Varje gång försvinner en femtedel av blandningen, så 80 % av vattnet blir kvar.</p></li><li><div class=\"facit-matte\">\\[5{,}0\\cdot0{,}8^3=2{,}56\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,56 liter</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm förändringsfaktorn</p><p>Varje gång hälls en femtedel av innehållet ut. Då finns 80 % av vattnet kvar.</p><div class=\"facit-matte\">\\[5{,}0\\cdot0{,}8^3=2{,}56\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,56 liter.</p></div>",
         "ledtrad": "<p>Hur stor andel av vattnet försvinner varje gång en liter hälls ut?</p>",
         "niva": "E",
         "poang": "1/1/0",
@@ -16860,16 +16860,16 @@ window.BANKMATF1 = [
       },
       {
         "etikett": "b",
-        "fraga": "Hur mycket vatten finns kvar efter den \\(n\\):te påfyllningen? Svara med ett uttryck i \\(n\\).",
-        "t": "<p>En kanna innehåller 5,0 liter vatten. Man häller ut 1,0 liter och fyller på med 1,0 liter glykol. Sedan häller man ut 1,0 liter av blandningen och fyller på 1,0 liter glykol igen, och så vidare.</p><p>Hur mycket vatten finns kvar efter den \\(n\\):te påfyllningen? Svara med ett uttryck i \\(n\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(5\\cdot0{,}8^n\\) liter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5\\cdot0{,}8^n\\) liter</p></div>",
+        "fraga": "Skriv ett uttryck för hur mycket vatten som finns kvar efter den \\(n\\):te påfyllningen.",
+        "t": "<p>En kanna innehåller 5,0 liter vatten. Man häller ut 1,0 liter och fyller på med 1,0 liter glykol. Sedan häller man ut 1,0 liter av blandningen och fyller på 1,0 liter glykol igen, och så vidare.</p><p>Skriv ett uttryck för hur mycket vatten som finns kvar efter den \\(n\\):te påfyllningen.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm förändringsfaktorn</p><p>Varje gång hälls en femtedel av innehållet ut. Då finns 80 % av vattnet kvar.</p></li><li><p class=\"facit-rubrik\">Multiplicera startmängden med faktorn \\(n\\) gånger</p><div class=\"facit-matte\">\\[5{,}0\\cdot0{,}8\\cdot0{,}8\\cdot\\ldots\\cdot0{,}8=5\\cdot0{,}8^n\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5\\cdot0{,}8^n\\) liter.</p></div>",
         "ledtrad": "<p>Vilken faktor multipliceras vattenmängden med vid varje omgång?</p>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Vattenmängden minskar med samma faktor varje gång.</p>",
+    "ledtrad": "<p>Hur stor andel av innehållet hälls ut varje gång?</p>",
     "traningsniva": 3
   },
   {
@@ -16879,7 +16879,7 @@ window.BANKMATF1 = [
     "typ": "bestäm antal termer från geometrisk tillväxt",
     "poang": "0/2/0",
     "t": "<p>En geometrisk följd börjar med 5 och har kvoten 1,5. Bestäm det minsta \\(n\\) för vilket \\(a_n>100\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[a_n=5\\cdot1{,}5^{n-1}.\\]</p></li><li><p>Vi söker</p></li><li><p>\\[5\\cdot1{,}5^{n-1}\\gt 100\\Rightarrow1{,}5^{n-1}\\gt 20.\\]</p></li><li><p>Logaritmera:</p></li><li><p>\\[n-1\\gt \\frac{\\ln20}{\\ln1{,}5}\\approx7{,}39.\\]</p></li><li><p>Alltså måste \\(n-1\\ge8\\), alltså <strong>\\(n=9\\)</strong>.</p></li><li><p>Kontroll: \\(a_8\\approx85{,}4\\),</p></li><li><div class=\"facit-matte\">\\[a_9\\approx128{,}1\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(n=9\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Geometrisk talföljd: \\(a_n=a_1\\cdot k^{n-1}\\)</p><div class=\"facit-matte\">\\[a_n=5\\cdot1{,}5^{n-1}\\]</div></li><li><p class=\"facit-rubrik\">Ställ upp olikheten \\(a_n\\gt100\\)</p><div class=\"facit-matte\">\\[5\\cdot1{,}5^{n-1}\\gt100\\]</div><div class=\"facit-matte\">\\[1{,}5^{n-1}\\gt20\\]</div></li><li><p class=\"facit-rubrik\">Logaritmera båda leden</p><div class=\"facit-matte\">\\[n-1\\gt\\frac{\\lg20}{\\lg1{,}5}\\approx7{,}39\\]</div><p>Det minsta heltalet är \\(n-1=8\\).</p></li><li><p class=\"facit-rubrik\">Kontrollera</p><div class=\"facit-matte\">\\[a_8=5\\cdot1{,}5^7\\approx85{,}4\\]</div><div class=\"facit-matte\">\\[a_9=5\\cdot1{,}5^8\\approx128{,}1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(n=9\\).</p></div>",
     "id": "2.188",
     "miniräknare": true,
     "geogebra": true,
@@ -16894,7 +16894,7 @@ window.BANKMATF1 = [
       "resonemang"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Skriv \\(a_n=5\\cdot1{,}5^{n-1}\\) och lös olikheten \\(a_n>100\\) med logaritmer.</p>",
+    "ledtrad": "<p>Skriv ett uttryck för \\(a_n\\). Hur löser du en olikhet där \\(n\\) står i exponenten?</p>",
     "traningsniva": 4,
     "omrTidigare": [
       "aritmetiska_geometriska"
@@ -16908,7 +16908,7 @@ window.BANKMATF1 = [
     "typ": "koppla aritmetisk och geometrisk talföljd",
     "poang": "0/1/2",
     "t": "<p>Tre tal bildar en aritmetisk talföljd med differensen 4. Om det första talet ökas med 2, det andra med 3 och det tredje med 5 bildar de nya talen en geometrisk talföljd.</p><p>Bestäm de ursprungliga talen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Idé:</strong> Låt det första talet vara \\(x\\).</p></li><li><p>Då är de tre ursprungliga talen \\(x,\\ x+4,\\ x+8\\).</p></li><li><p>Efter förändringarna blir talen</p></li><li><p>\\[x+2,\\quad x+7,\\quad x+13.\\]</p></li><li><p>Tre tal \\(u,v,w\\) i geometrisk följd uppfyller \\(v^2=uw\\).</p></li><li><p>Därför</p></li><li><p>\\[(x+7)^2=(x+2)(x+13).\\]</p></li><li><p>Utveckla:</p></li><li><p>\\[x^2+14x+49=x^2+15x+26\\Rightarrow x=23.\\]</p></li><li><p>De ursprungliga talen är alltså <strong>23, 27 och 31</strong>.</p></li><li><div class=\"facit-berakning\"><p><strong>Kontroll:</strong> Efter ökningarna fås 25, 30, 36 och</p><div class=\"facit-matte\">\\[30/25=36/30=1{,}2.\\]</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 23, 27 och 31.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kalla det första talet \\(x\\)</p><p>De ursprungliga talen är \\(x\\), \\(x+4\\) och \\(x+8\\).</p></li><li><p class=\"facit-rubrik\">Teckna de nya talen</p><p>De nya talen är \\(x+2\\), \\(x+7\\) och \\(x+13\\).</p></li><li><p class=\"facit-rubrik\">I en geometrisk talföljd är kvoterna lika</p><div class=\"facit-matte\">\\[\\frac{x+7}{x+2}=\\frac{x+13}{x+7}\\]</div><div class=\"facit-matte\">\\[(x+7)^2=(x+2)(x+13)\\]</div></li><li><p class=\"facit-rubrik\">Lös ekvationen</p><div class=\"facit-matte\">\\[x^2+14x+49=x^2+15x+26\\]</div><div class=\"facit-matte\">\\[x=23\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera de nya talen</p><p>De nya talen är 25, 30 och 36.</p><div class=\"facit-matte\">\\[\\frac{30}{25}=\\frac{36}{30}=1{,}2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 23, 27 och 31.</p></div>",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Aritmetiska och geometriska talföljder och summor",
@@ -16941,7 +16941,7 @@ window.BANKMATF1 = [
       "tredje"
     ],
     "traningsniva": 5,
-    "ledtrad": "<p>Sätt de tre talen till \\(x, x+4, x+8\\). Vad måste gälla för mittentalets kvadrat om tre tal ligger i geometrisk följd?</p>",
+    "ledtrad": "<p>Kalla det första talet \\(x\\). Vad vet du om kvoterna mellan tre tal i en geometrisk talföljd?</p>",
     "omrTidigare": [
       "aritmetiska_geometriska"
     ]
@@ -16953,7 +16953,7 @@ window.BANKMATF1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>I en aritmetisk talföljd är \\(a_3=11\\) och \\(a_{10}=39\\).</p><p>Beräkna summan av de 20 första talen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Från \\(a_3\\) till \\(a_{10}\\) är det 7 steg: \\(7d=39-11=28\\), alltså \\(d=4\\).</p></li><li><div class=\"facit-berakning\"><p>Då är</p><div class=\"facit-matte\">\\[a_1=11-2\\cdot4=3\\].</div></div></li><li><div class=\"facit-matte\">\\[a_{20}=3+19\\cdot4=79\\].</div></li><li><p>Summan:</p></li><li><p>\\[S_{20}=\\frac{20\\,(a_1+a_{20})}{2}=10\\cdot82=820.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 820</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från \\(a_3\\) till \\(a_{10}\\) är det 7 steg</p><div class=\"facit-matte\">\\[7d=39-11=28\\]</div><div class=\"facit-matte\">\\[d=4\\]</div></li><li><p class=\"facit-rubrik\">Bestäm den första och den sista termen</p><div class=\"facit-matte\">\\[a_1=11-2\\cdot4=3\\]</div><div class=\"facit-matte\">\\[a_{20}=3+19\\cdot4=79\\]</div></li><li><p class=\"facit-rubrik\">Aritmetisk summa: \\(S_n=\\frac{n(a_1+a_n)}{2}\\)</p><div class=\"facit-matte\">\\[S_{20}=\\frac{20(3+79)}{2}=820\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 820.</p></div>",
     "familj": "Aritmetiska och geometriska talföljder och summor",
     "formaga": [
       "procedur"
@@ -16961,7 +16961,7 @@ window.BANKMATF1 = [
     "miniräknare": true,
     "geogebra": false,
     "självrättning": true,
-    "ledtrad": "<p>Bestäm differensen \\(d\\) ur de två kända termerna. Använd sedan summaformeln.</p>",
+    "ledtrad": "<p>Hur många steg är det från \\(a_3\\) till \\(a_{10}\\)? Vilka termer behöver du för att beräkna summan?</p>",
     "spel": true,
     "traningsniva": 4,
     "svarstyp": "numeriskt",
@@ -16976,7 +16976,7 @@ window.BANKMATF1 = [
     "typ": "sidlängder som aritmetisk talföljd",
     "poang": "2/1/0",
     "t": "<p>En niohörning har sidor vars längder bildar en aritmetisk talföljd. Den längsta sidan är 6,0 cm och omkretsen är 45 cm.</p><ol type=\"a\"><li>Hur lång är den kortaste sidan?</li><li>Bestäm differensen \\(d\\).</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Omkretsen är summan av de nio sidorna:</p><div class=\"facit-matte\">\\[\\dfrac{9(a_1+6{,}0)}{2}=45\\iff a_1+6{,}0=10\\iff a_1=4{,}0\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,0 cm</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>Kortaste sidan: \\(\\dfrac{9(a_1+6{,}0)}{2}=45\\Rightarrow a_1=4{,}0\\) cm.</p></li><li><div class=\"facit-matte\">\\[a_9=a_1+8d\\Rightarrow 6{,}0=4{,}0+8d\\Rightarrow d=0{,}25\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,25 cm</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Aritmetisk summa: \\(S_n=\\frac{n(a_1+a_n)}{2}\\)</p><p>Omkretsen är summan av de nio sidorna.</p><div class=\"facit-matte\">\\[\\frac{9(a_1+6{,}0)}{2}=45\\]</div><div class=\"facit-matte\">\\[a_1+6{,}0=10\\]</div><div class=\"facit-matte\">\\[a_1=4{,}0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,0 cm.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm den kortaste sidan med den aritmetiska summan</p><div class=\"facit-matte\">\\[\\frac{9(a_1+6{,}0)}{2}=45\\]</div><div class=\"facit-matte\">\\[a_1=4{,}0\\]</div></li><li><p class=\"facit-rubrik\">Mellan den kortaste och den längsta sidan är det 8 steg</p><div class=\"facit-matte\">\\[6{,}0=4{,}0+8d\\]</div><div class=\"facit-matte\">\\[d=\\frac{2{,}0}{8}=0{,}25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,25 cm.</p></div></div></div>",
     "id": "2.600",
     "miniräknare": true,
     "geogebra": false,
@@ -17015,7 +17015,7 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "Hur lång är den kortaste sidan?",
         "t": "<p>En niohörning har sidor vars längder bildar en aritmetisk talföljd. Den längsta sidan är 6,0 cm och omkretsen är 45 cm.</p><p>Hur lång är den kortaste sidan?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Omkretsen är summan av de nio sidorna:</p><div class=\"facit-matte\">\\[\\dfrac{9(a_1+6{,}0)}{2}=45\\iff a_1+6{,}0=10\\iff a_1=4{,}0\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,0 cm</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Aritmetisk summa: \\(S_n=\\frac{n(a_1+a_n)}{2}\\)</p><p>Omkretsen är summan av de nio sidorna.</p><div class=\"facit-matte\">\\[\\frac{9(a_1+6{,}0)}{2}=45\\]</div><div class=\"facit-matte\">\\[a_1+6{,}0=10\\]</div><div class=\"facit-matte\">\\[a_1=4{,}0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,0 cm.</p></div>",
         "ledtrad": "<p>Omkretsen är summan av alla sidor. Summaformeln innehåller kortaste och längsta sidan.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -17025,14 +17025,14 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "Bestäm differensen \\(d\\).",
         "t": "<p>En niohörning har sidor vars längder bildar en aritmetisk talföljd. Den längsta sidan är 6,0 cm och omkretsen är 45 cm.</p><p>Bestäm differensen \\(d\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kortaste sidan: \\(\\dfrac{9(a_1+6{,}0)}{2}=45\\Rightarrow a_1=4{,}0\\) cm.</p></li><li><div class=\"facit-matte\">\\[a_9=a_1+8d\\Rightarrow 6{,}0=4{,}0+8d\\Rightarrow d=0{,}25\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,25 cm</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm den kortaste sidan med den aritmetiska summan</p><div class=\"facit-matte\">\\[\\frac{9(a_1+6{,}0)}{2}=45\\]</div><div class=\"facit-matte\">\\[a_1=4{,}0\\]</div></li><li><p class=\"facit-rubrik\">Mellan den kortaste och den längsta sidan är det 8 steg</p><div class=\"facit-matte\">\\[6{,}0=4{,}0+8d\\]</div><div class=\"facit-matte\">\\[d=\\frac{2{,}0}{8}=0{,}25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,25 cm.</p></div>",
         "ledtrad": "<p>Bestäm först den kortaste sidan med hjälp av omkretsen.</p>",
         "niva": "E",
         "poang": "1/1/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Omkretsen är en aritmetisk summa.</p>",
+    "ledtrad": "<p>Omkretsen är summan av sidorna. Vilken sorts summa är det?</p>",
     "traningsniva": 3
   },
   {
@@ -17042,7 +17042,7 @@ window.BANKMATF1 = [
     "typ": "sidlängder med villkor",
     "poang": "0/3/0",
     "t": "<p>En tiohörning har sidor vars längder bildar en aritmetisk talföljd. Den längsta sidan är dubbelt så lång som den kortaste, och omkretsen är 405 cm.</p><ol type=\"a\"><li>Hur lång är den kortaste sidan?</li><li>Bestäm differensen \\(d\\).</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><p>Kalla kortaste sidan \\(a\\).</p></li><li><p>Då är längsta \\(2a\\) och \\(\\dfrac{10(a+2a)}{2}=15a=405\\), så \\(a=27\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 27 cm</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>Kortaste sidan \\(a\\): \\(\\dfrac{10(a+2a)}{2}=405\\Rightarrow a=27\\).</p></li><li><p>Längsta sidan är 54 cm.</p></li><li><div class=\"facit-matte\">\\[54=27+9d\\Rightarrow d=3\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 cm</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kalla den kortaste sidan \\(a\\)</p><p>Den längsta sidan är \\(2a\\).</p></li><li><p class=\"facit-rubrik\">Aritmetisk summa: \\(S_n=\\frac{n(a_1+a_n)}{2}\\)</p><div class=\"facit-matte\">\\[\\frac{10(a+2a)}{2}=405\\]</div><div class=\"facit-matte\">\\[15a=405\\]</div><div class=\"facit-matte\">\\[a=27\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 27 cm.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm den kortaste och den längsta sidan</p><p>Kalla den kortaste sidan \\(a\\). Den längsta är \\(2a\\).</p><div class=\"facit-matte\">\\[\\frac{10(a+2a)}{2}=405\\]</div><div class=\"facit-matte\">\\[a=27\\qquad 2a=54\\]</div></li><li><p class=\"facit-rubrik\">Mellan den kortaste och den längsta sidan är det 9 steg</p><div class=\"facit-matte\">\\[54=27+9d\\]</div><div class=\"facit-matte\">\\[d=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 cm.</p></div></div></div>",
     "id": "2.603",
     "miniräknare": true,
     "geogebra": false,
@@ -17081,7 +17081,7 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "Hur lång är den kortaste sidan?",
         "t": "<p>En tiohörning har sidor vars längder bildar en aritmetisk talföljd. Den längsta sidan är dubbelt så lång som den kortaste, och omkretsen är 405 cm.</p><p>Hur lång är den kortaste sidan?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kalla kortaste sidan \\(a\\).</p></li><li><p>Då är längsta \\(2a\\) och \\(\\dfrac{10(a+2a)}{2}=15a=405\\), så \\(a=27\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 27 cm</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kalla den kortaste sidan \\(a\\)</p><p>Den längsta sidan är \\(2a\\).</p></li><li><p class=\"facit-rubrik\">Aritmetisk summa: \\(S_n=\\frac{n(a_1+a_n)}{2}\\)</p><div class=\"facit-matte\">\\[\\frac{10(a+2a)}{2}=405\\]</div><div class=\"facit-matte\">\\[15a=405\\]</div><div class=\"facit-matte\">\\[a=27\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 27 cm.</p></div>",
         "ledtrad": "<p>Kalla kortaste sidan \\(a\\). Uttryck omkretsen med summaformeln.</p>",
         "niva": "C",
         "poang": "0/1/0",
@@ -17091,14 +17091,14 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "Bestäm differensen \\(d\\).",
         "t": "<p>En tiohörning har sidor vars längder bildar en aritmetisk talföljd. Den längsta sidan är dubbelt så lång som den kortaste, och omkretsen är 405 cm.</p><p>Bestäm differensen \\(d\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kortaste sidan \\(a\\): \\(\\dfrac{10(a+2a)}{2}=405\\Rightarrow a=27\\).</p></li><li><p>Längsta sidan är 54 cm.</p></li><li><div class=\"facit-matte\">\\[54=27+9d\\Rightarrow d=3\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 cm</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm den kortaste och den längsta sidan</p><p>Kalla den kortaste sidan \\(a\\). Den längsta är \\(2a\\).</p><div class=\"facit-matte\">\\[\\frac{10(a+2a)}{2}=405\\]</div><div class=\"facit-matte\">\\[a=27\\qquad 2a=54\\]</div></li><li><p class=\"facit-rubrik\">Mellan den kortaste och den längsta sidan är det 9 steg</p><div class=\"facit-matte\">\\[54=27+9d\\]</div><div class=\"facit-matte\">\\[d=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 cm.</p></div>",
         "ledtrad": "<p>Bestäm först kortaste och längsta sidan. Mellan dem finns nio steg.</p>",
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Omkretsen är en aritmetisk summa där längsta sidan är \\(2a\\).</p>",
+    "ledtrad": "<p>Uttryck både den längsta sidan och omkretsen med hjälp av den kortaste sidan.</p>",
     "traningsniva": 3
   },
   {
@@ -17108,7 +17108,7 @@ window.BANKMATF1 = [
     "typ": "antal termer ur summa och ändtermer",
     "poang": "0/2/0",
     "t": "<p>En hel cirkulär skiva skärs i \\(n\\) cirkelsektorer. Sektorernas medelpunktsvinklar bildar en aritmetisk talföljd. Den minsta vinkeln är 7,25° och den största 32,75°.</p><p>Bestäm \\(n\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Vinklarna fyller hela varvet:</p><div class=\"facit-matte\">\\[S_n=360°\\].</div></div></li><li><div class=\"facit-matte\">\\[\\dfrac{n(7{,}25+32{,}75)}{2}=20n=360\\iff n=18\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(n=18\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinklarna är tillsammans ett helt varv</p><div class=\"facit-matte\">\\[S_n=360^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Aritmetisk summa: \\(S_n=\\frac{n(a_1+a_n)}{2}\\)</p><div class=\"facit-matte\">\\[\\frac{n(7{,}25+32{,}75)}{2}=360\\]</div><div class=\"facit-matte\">\\[20n=360\\]</div><div class=\"facit-matte\">\\[n=18\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(n=18\\).</p></div>",
     "id": "2.613",
     "miniräknare": true,
     "geogebra": false,
@@ -17132,7 +17132,7 @@ window.BANKMATF1 = [
     "typ": "mellanliggande term i geometrisk talföljd",
     "poang": "1/1/0",
     "t": "<p>Den högsta hastigheten på varje växel i en femväxlad bil bildar en geometrisk talföljd. På första växeln är den 32 km/h och på femte växeln 162 km/h.</p><p>Vilken är den högsta hastigheten på tredje växeln?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[a_5=a_1k^4\\Rightarrow k^4=\\dfrac{162}{32}=5{,}0625\\Rightarrow k=1{,}5\\].</div></li><li><div class=\"facit-matte\">\\[a_3=32\\cdot1{,}5^2=72\\].</div></li><li><div class=\"facit-berakning\"><p>Man kan också se att tredje växeln ligger mitt emellan:</p><div class=\"facit-matte\">\\[a_3=\\sqrt{a_1a_5}=\\sqrt{32\\cdot162}=72\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 72 km/h</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Geometrisk talföljd: \\(a_n=a_1\\cdot k^{n-1}\\)</p><div class=\"facit-matte\">\\[162=32\\cdot k^4\\]</div><div class=\"facit-matte\">\\[k^4=\\frac{162}{32}=5{,}0625\\]</div><div class=\"facit-matte\">\\[k=\\sqrt[4]{5{,}0625}=1{,}5\\]</div><p>Kvoten är positiv eftersom hastigheterna är positiva.</p></li><li><p class=\"facit-rubrik\">Beräkna den tredje termen</p><div class=\"facit-matte\">\\[a_3=32\\cdot1{,}5^2=72\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 72 km/h.</p></div>",
     "id": "2.618",
     "miniräknare": true,
     "geogebra": false,
@@ -17146,7 +17146,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Mellan första och femte växeln sker fyra multiplikationer med kvoten.</p>",
+    "ledtrad": "<p>Hur många gånger multipliceras hastigheten med kvoten mellan den första och den femte växeln?</p>",
     "traningsniva": 3,
     "svarEnhet": "km/h"
   },
@@ -17157,7 +17157,7 @@ window.BANKMATF1 = [
     "typ": "dela upp summa i geometrisk talföljd",
     "poang": "0/2/0",
     "t": "<p>Fyra syskon delar på en vinst på 18 000 kr så att andelarna bildar en geometrisk talföljd. Den största andelen är 8 gånger så stor som den minsta.</p><p>Hur stor är den minsta andelen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Andelarna är \\(a,\\ ak,\\ ak^2,\\ ak^3\\) med \\(ak^3=8a\\), alltså \\(k=2\\).</p></li><li><div class=\"facit-matte\">\\[a(1+2+4+8)=15a=18\\,000\\iff a=1\\,200\\].</div></li><li><p>Andelarna blir 1 200, 2 400, 4 800 och 9 600 kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 200 kr</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kalla den minsta andelen \\(a\\)</p><p>Andelarna är \\(a\\), \\(ak\\), \\(ak^2\\) och \\(ak^3\\).</p></li><li><p class=\"facit-rubrik\">Bestäm kvoten</p><div class=\"facit-matte\">\\[ak^3=8a\\]</div><div class=\"facit-matte\">\\[k^3=8\\]</div><div class=\"facit-matte\">\\[k=2\\]</div></li><li><p class=\"facit-rubrik\">Andelarna är tillsammans 18 000 kr</p><div class=\"facit-matte\">\\[a+2a+4a+8a=18\\,000\\]</div><div class=\"facit-matte\">\\[a=\\frac{18\\,000}{15}=1\\,200\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 200 kr.</p></div>",
     "id": "2.622",
     "miniräknare": true,
     "geogebra": false,
@@ -17183,7 +17183,7 @@ window.BANKMATF1 = [
     "poang": "1/3/1",
     "t": "<span class=\"fig\"><svg width=\"512\" height=\"304\" viewBox=\"0 0 512 304\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Fem cirklar i rad som tangerar varandra, från radie 3 till radie 48. Mittpunkterna ligger på en rät linje. Hela mönstrets bredd är L.\"><defs><marker id=\"pl\" markerWidth=\"8\" markerHeight=\"8\" refX=\"1\" refY=\"4\" orient=\"auto\"><path d=\"M8,0 L0,4 L8,8\" fill=\"none\" stroke=\"currentColor\"/></marker><marker id=\"pr\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8\" fill=\"none\" stroke=\"currentColor\"/></marker></defs><circle cx=\"21.8\" cy=\"137\" r=\"7.8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><circle cx=\"45.2\" cy=\"137\" r=\"15.6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><circle cx=\"92.0\" cy=\"137\" r=\"31.2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><circle cx=\"185.6\" cy=\"137\" r=\"62.4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><circle cx=\"372.8\" cy=\"137\" r=\"124.8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"14\" y1=\"137\" x2=\"497.6\" y2=\"137\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"14\" y1=\"277.8\" x2=\"497.6\" y2=\"277.8\" stroke=\"currentColor\" stroke-width=\"1.2\" marker-start=\"url(#pl)\" marker-end=\"url(#pr)\"/><text x=\"255.8\" y=\"293.8\" text-anchor=\"middle\" font-size=\"14\" font-style=\"italic\" fill=\"currentColor\">L</text><text x=\"21.8\" y=\"121.2\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">r = 3</text><line x1=\"372.8\" y1=\"137\" x2=\"372.8\" y2=\"12.2\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"378.8\" y=\"74.6\" font-size=\"12\" fill=\"currentColor\">r = 48</text></svg></span><p>Figuren visar fem cirklar som tangerar varandra. Mittpunkterna ligger på en rät linje. Radierna bildar en geometrisk talföljd där den minsta cirkeln har radien 3 l.e. och den största 48 l.e.</p><ol type=\"a\"><li>Bestäm kvoten \\(k\\).</li><li>Mönstret byggs ut med fem cirklar till på den största cirkelns sida, så att radierna fortsätter enligt samma talföljd. Hur stor blir mönstrets bredd \\(L\\) då?</li><li>Mönstret byggs ut med fem cirklar till på den största cirkelns sida, så att radierna fortsätter enligt samma talföljd. Bestäm den totala arean av alla tio cirklarna.</li></ol>",
     "kgInstruktion": "c) Svara exakt.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[48=3k^4\\iff k^4=16\\iff k=2\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=2\\)</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>Radierna är \\(3\\cdot2^{n-1}\\) för \\(n=1,\\dots,10\\).</p></li><li><p>Bredden är summan av alla diametrar:</p></li><li><p>\\[L=2\\cdot\\frac{3(2^{10}-1)}{2-1}=6\\cdot1\\,023=6\\,138.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 138 l.e.</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>Areorna är \\(\\pi(3\\cdot2^{n-1})^2=9\\pi\\cdot4^{n-1}\\), en geometrisk talföljd med kvoten 4.</p></li><li><p>\\[A=\\frac{9\\pi(4^{10}-1)}{4-1}=3\\pi\\cdot1\\,048\\,575=3\\,145\\,725\\pi.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3\\,145\\,725\\pi\\) a.e.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Geometrisk talföljd: \\(a_n=a_1\\cdot k^{n-1}\\)</p><div class=\"facit-matte\">\\[48=3\\cdot k^4\\]</div><div class=\"facit-matte\">\\[k^4=16\\]</div><div class=\"facit-matte\">\\[k=2\\]</div><p>Kvoten är positiv eftersom radierna är positiva.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=2\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm diametrarna</p><div class=\"facit-matte\">\\[48=3\\cdot k^4\\quad\\text{ger}\\quad k=2\\]</div><p>Den minsta cirkeln har diametern 6 l.e. Diametrarna bildar också en geometrisk talföljd med kvoten 2.</p></li><li><p class=\"facit-rubrik\">Bredden är summan av de tio diametrarna: \\(S_n=\\frac{a_1(k^n-1)}{k-1}\\)</p><div class=\"facit-matte\">\\[L=\\frac{6(2^{10}-1)}{2-1}=6\\cdot1\\,023=6\\,138\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 138 l.e.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm areornas kvot</p><div class=\"facit-matte\">\\[48=3\\cdot k^4\\quad\\text{ger}\\quad k=2\\]</div><p>När radien fördubblas blir arean \\(2^2=4\\) gånger så stor. Den minsta arean är \\(\\pi\\cdot3^2=9\\pi\\) a.e.</p></li><li><p class=\"facit-rubrik\">Geometrisk summa: \\(S_n=\\frac{a_1(k^n-1)}{k-1}\\)</p><div class=\"facit-matte\">\\[A=\\frac{9\\pi(4^{10}-1)}{4-1}=3\\pi\\cdot1\\,048\\,575=3\\,145\\,725\\pi\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3\\,145\\,725\\pi\\) a.e.</p></div></div></div>",
     "id": "2.626",
     "miniräknare": true,
     "geogebra": false,
@@ -17221,7 +17221,7 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "Bestäm kvoten \\(k\\).",
         "t": "<span class=\"fig\"><svg width=\"512\" height=\"304\" viewBox=\"0 0 512 304\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Fem cirklar i rad som tangerar varandra, från radie 3 till radie 48. Mittpunkterna ligger på en rät linje. Hela mönstrets bredd är L.\"><defs><marker id=\"pl\" markerWidth=\"8\" markerHeight=\"8\" refX=\"1\" refY=\"4\" orient=\"auto\"><path d=\"M8,0 L0,4 L8,8\" fill=\"none\" stroke=\"currentColor\"/></marker><marker id=\"pr\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8\" fill=\"none\" stroke=\"currentColor\"/></marker></defs><circle cx=\"21.8\" cy=\"137\" r=\"7.8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><circle cx=\"45.2\" cy=\"137\" r=\"15.6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><circle cx=\"92.0\" cy=\"137\" r=\"31.2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><circle cx=\"185.6\" cy=\"137\" r=\"62.4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><circle cx=\"372.8\" cy=\"137\" r=\"124.8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"14\" y1=\"137\" x2=\"497.6\" y2=\"137\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"14\" y1=\"277.8\" x2=\"497.6\" y2=\"277.8\" stroke=\"currentColor\" stroke-width=\"1.2\" marker-start=\"url(#pl)\" marker-end=\"url(#pr)\"/><text x=\"255.8\" y=\"293.8\" text-anchor=\"middle\" font-size=\"14\" font-style=\"italic\" fill=\"currentColor\">L</text><text x=\"21.8\" y=\"121.2\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">r = 3</text><line x1=\"372.8\" y1=\"137\" x2=\"372.8\" y2=\"12.2\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"378.8\" y=\"74.6\" font-size=\"12\" fill=\"currentColor\">r = 48</text></svg></span><p>Figuren visar fem cirklar som tangerar varandra. Mittpunkterna ligger på en rät linje. Radierna bildar en geometrisk talföljd där den minsta cirkeln har radien 3 l.e. och den största 48 l.e.</p><p>Bestäm kvoten \\(k\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[48=3k^4\\iff k^4=16\\iff k=2\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=2\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Geometrisk talföljd: \\(a_n=a_1\\cdot k^{n-1}\\)</p><div class=\"facit-matte\">\\[48=3\\cdot k^4\\]</div><div class=\"facit-matte\">\\[k^4=16\\]</div><div class=\"facit-matte\">\\[k=2\\]</div><p>Kvoten är positiv eftersom radierna är positiva.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=2\\).</p></div>",
         "ledtrad": "<p>Hur många multiplikationer med \\(k\\) leder från minsta till största radien?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -17231,7 +17231,7 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "Mönstret byggs ut med fem cirklar till på den största cirkelns sida, så att radierna fortsätter enligt samma talföljd. Hur stor blir mönstrets bredd \\(L\\) då?",
         "t": "<span class=\"fig\"><svg width=\"512\" height=\"304\" viewBox=\"0 0 512 304\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Fem cirklar i rad som tangerar varandra, från radie 3 till radie 48. Mittpunkterna ligger på en rät linje. Hela mönstrets bredd är L.\"><defs><marker id=\"pl\" markerWidth=\"8\" markerHeight=\"8\" refX=\"1\" refY=\"4\" orient=\"auto\"><path d=\"M8,0 L0,4 L8,8\" fill=\"none\" stroke=\"currentColor\"/></marker><marker id=\"pr\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8\" fill=\"none\" stroke=\"currentColor\"/></marker></defs><circle cx=\"21.8\" cy=\"137\" r=\"7.8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><circle cx=\"45.2\" cy=\"137\" r=\"15.6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><circle cx=\"92.0\" cy=\"137\" r=\"31.2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><circle cx=\"185.6\" cy=\"137\" r=\"62.4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><circle cx=\"372.8\" cy=\"137\" r=\"124.8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"14\" y1=\"137\" x2=\"497.6\" y2=\"137\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"14\" y1=\"277.8\" x2=\"497.6\" y2=\"277.8\" stroke=\"currentColor\" stroke-width=\"1.2\" marker-start=\"url(#pl)\" marker-end=\"url(#pr)\"/><text x=\"255.8\" y=\"293.8\" text-anchor=\"middle\" font-size=\"14\" font-style=\"italic\" fill=\"currentColor\">L</text><text x=\"21.8\" y=\"121.2\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">r = 3</text><line x1=\"372.8\" y1=\"137\" x2=\"372.8\" y2=\"12.2\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"378.8\" y=\"74.6\" font-size=\"12\" fill=\"currentColor\">r = 48</text></svg></span><p>Figuren visar fem cirklar som tangerar varandra. Mittpunkterna ligger på en rät linje. Radierna bildar en geometrisk talföljd där den minsta cirkeln har radien 3 l.e. och den största 48 l.e.</p><p>Mönstret byggs ut med fem cirklar till på den största cirkelns sida, så att radierna fortsätter enligt samma talföljd. Hur stor blir mönstrets bredd \\(L\\) då?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Radierna är \\(3\\cdot2^{n-1}\\) för \\(n=1,\\dots,10\\).</p></li><li><p>Bredden är summan av alla diametrar:</p></li><li><p>\\[L=2\\cdot\\frac{3(2^{10}-1)}{2-1}=6\\cdot1\\,023=6\\,138.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 138 l.e.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm diametrarna</p><div class=\"facit-matte\">\\[48=3\\cdot k^4\\quad\\text{ger}\\quad k=2\\]</div><p>Den minsta cirkeln har diametern 6 l.e. Diametrarna bildar också en geometrisk talföljd med kvoten 2.</p></li><li><p class=\"facit-rubrik\">Bredden är summan av de tio diametrarna: \\(S_n=\\frac{a_1(k^n-1)}{k-1}\\)</p><div class=\"facit-matte\">\\[L=\\frac{6(2^{10}-1)}{2-1}=6\\cdot1\\,023=6\\,138\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 138 l.e.</p></div>",
         "ledtrad": "<p>Bredden är summan av alla diametrar. Diametrarna bildar också en geometrisk talföljd.</p>",
         "niva": "C",
         "poang": "0/2/0",
@@ -17242,13 +17242,13 @@ window.BANKMATF1 = [
         "fraga": "Mönstret byggs ut med fem cirklar till på den största cirkelns sida, så att radierna fortsätter enligt samma talföljd. Bestäm den totala arean av alla tio cirklarna.",
         "t": "<span class=\"fig\"><svg width=\"512\" height=\"304\" viewBox=\"0 0 512 304\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Fem cirklar i rad som tangerar varandra, från radie 3 till radie 48. Mittpunkterna ligger på en rät linje. Hela mönstrets bredd är L.\"><defs><marker id=\"pl\" markerWidth=\"8\" markerHeight=\"8\" refX=\"1\" refY=\"4\" orient=\"auto\"><path d=\"M8,0 L0,4 L8,8\" fill=\"none\" stroke=\"currentColor\"/></marker><marker id=\"pr\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8\" fill=\"none\" stroke=\"currentColor\"/></marker></defs><circle cx=\"21.8\" cy=\"137\" r=\"7.8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><circle cx=\"45.2\" cy=\"137\" r=\"15.6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><circle cx=\"92.0\" cy=\"137\" r=\"31.2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><circle cx=\"185.6\" cy=\"137\" r=\"62.4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><circle cx=\"372.8\" cy=\"137\" r=\"124.8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"14\" y1=\"137\" x2=\"497.6\" y2=\"137\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"14\" y1=\"277.8\" x2=\"497.6\" y2=\"277.8\" stroke=\"currentColor\" stroke-width=\"1.2\" marker-start=\"url(#pl)\" marker-end=\"url(#pr)\"/><text x=\"255.8\" y=\"293.8\" text-anchor=\"middle\" font-size=\"14\" font-style=\"italic\" fill=\"currentColor\">L</text><text x=\"21.8\" y=\"121.2\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">r = 3</text><line x1=\"372.8\" y1=\"137\" x2=\"372.8\" y2=\"12.2\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"378.8\" y=\"74.6\" font-size=\"12\" fill=\"currentColor\">r = 48</text></svg></span><p>Figuren visar fem cirklar som tangerar varandra. Mittpunkterna ligger på en rät linje. Radierna bildar en geometrisk talföljd där den minsta cirkeln har radien 3 l.e. och den största 48 l.e.</p><p>Mönstret byggs ut med fem cirklar till på den största cirkelns sida, så att radierna fortsätter enligt samma talföljd. Bestäm den totala arean av alla tio cirklarna.</p>",
         "kgInstruktion": "Svara exakt.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Areorna är \\(\\pi(3\\cdot2^{n-1})^2=9\\pi\\cdot4^{n-1}\\), en geometrisk talföljd med kvoten 4.</p></li><li><p>\\[A=\\frac{9\\pi(4^{10}-1)}{4-1}=3\\pi\\cdot1\\,048\\,575=3\\,145\\,725\\pi.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3\\,145\\,725\\pi\\) a.e.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm areornas kvot</p><div class=\"facit-matte\">\\[48=3\\cdot k^4\\quad\\text{ger}\\quad k=2\\]</div><p>När radien fördubblas blir arean \\(2^2=4\\) gånger så stor. Den minsta arean är \\(\\pi\\cdot3^2=9\\pi\\) a.e.</p></li><li><p class=\"facit-rubrik\">Geometrisk summa: \\(S_n=\\frac{a_1(k^n-1)}{k-1}\\)</p><div class=\"facit-matte\">\\[A=\\frac{9\\pi(4^{10}-1)}{4-1}=3\\pi\\cdot1\\,048\\,575=3\\,145\\,725\\pi\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3\\,145\\,725\\pi\\) a.e.</p></div>",
         "ledtrad": "<p>Vilken kvot får areorna när radierna fördubblas?</p>",
         "niva": "A",
         "poang": "0/1/1",
         "traningsniva": 4
       }],
-    "ledtrad": "<p>Radierna bildar en geometrisk talföljd.</p>",
+    "ledtrad": "<p>Hur många gånger multipliceras den minsta radien med kvoten för att ge den största i figuren?</p>",
     "traningsniva": 4
   },
   {

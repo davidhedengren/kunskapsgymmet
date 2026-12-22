@@ -66241,7 +66241,7 @@ window.BANK2 = [
   "niva": "E",
   "typ": "blotta ögat",
   "poang": "(1/0/0)",
-  "t": "<p>En mörk natt kan du utan kikare se stjärnor med apparent magnitud upp till ungefär +6. Kan du då se en stjärna med apparent magnitud +8?</p>",
+  "t": "<p>Utan kikare kan du en mörk natt se stjärnor med apparent magnitud upp till ungefär +6. Kan du då se en stjärna med apparent magnitud +8?</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Större magnitud betyder svagare ljus</p><p>+8 är svagare än gränsen +6.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej</p></div>",
   "familj": "Apparent och absolut magnitud",
   "formaga": [

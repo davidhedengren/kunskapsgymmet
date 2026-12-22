@@ -54365,7 +54365,7 @@ window.BANK2 = [
     "niva": "C",
     "typ": "brytningsindex ur tidsskillnad i fiber",
     "poang": "(0/2/0)",
-    "t": "<p>Två signaler sänds samtidigt mellan två städer 400,0 km från varandra, den ena genom luft och den andra genom en optisk fiber. Signalen genom luften kommer fram 0,77 ms före den genom fibern. Vilket brytningsindex har fibern?</p>",
+    "t": "<p>Två signaler skickas samtidigt mellan två städer som ligger 400,0 km från varandra. Den ena går genom luft och kommer fram 0,77 ms före den andra, som går genom en optisk fiber. Vilket brytningsindex har fibern? Räkna med att signalerna går lika långt.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tiden genom luften: \\(s=ct\\), lös ut \\(t\\)</p><div class=\"facit-matte\">\\[t_{\\text{luft}}=\\frac{400{,}0\\cdot10^3}{3{,}00\\cdot10^8}\\approx1{,}333\\cdot10^{-3}\\ \\mathrm{s}\\]</div></li><li><p class=\"facit-rubrik\">Tiden genom fibern är 0,77 ms längre</p><div class=\"facit-matte\">\\[t_{\\text{fiber}}=1{,}333\\cdot10^{-3}+0{,}77\\cdot10^{-3}=2{,}103\\cdot10^{-3}\\ \\mathrm{s}\\]</div></li><li><p class=\"facit-rubrik\">Sträckan är densamma, så brytningsindex är kvoten mellan tiderna: \\(n=\\dfrac{c}{v}\\)</p><div class=\"facit-matte\">\\[n=\\frac{2{,}103\\cdot10^{-3}}{1{,}333\\cdot10^{-3}}\\approx1{,}58\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fibern har brytningsindex 1,6.</p></div>",
     "id": "4.376",
     "miniräknare": true,

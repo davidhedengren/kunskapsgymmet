@@ -20590,7 +20590,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "niva": "E",
   "poang": "1/0/0",
   "t": "<p>Två trianglar har de vinklar som är markerade i figuren.</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"430\" height=\"210\" viewBox=\"0 0 430 210\" role=\"img\" aria-label=\"Vänster triangel med vinklarna 45 och 65 grader, höger triangel med 45 och 80 grader\"><rect x=\"1\" y=\"1\" width=\"428\" height=\"208\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"30.0,190.0 180.0,190.0 132.3,87.7\" fill=\"#d9ecf2\" fill-opacity=\".35\" stroke=\"#172b3a\" stroke-width=\"2.2\"/><path d=\"M45.6 174.4 A22 22 0 0 1 52.0 190.0\" fill=\"none\" stroke=\"#c2410c\" stroke-width=\"2\"/><text x=\"67.0\" y=\"179.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">45°</text><path d=\"M158.0 190.0 A22 22 0 0 1 170.7 170.1\" fill=\"none\" stroke=\"#c2410c\" stroke-width=\"2\"/><text x=\"146.3\" y=\"173.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">65°</text><polygon points=\"220.0,190.0 400.0,190.0 373.0,37.0\" fill=\"#d9ecf2\" fill-opacity=\".35\" stroke=\"#172b3a\" stroke-width=\"2.2\"/><path d=\"M235.6 174.4 A22 22 0 0 1 242.0 190.0\" fill=\"none\" stroke=\"#c2410c\" stroke-width=\"2\"/><text x=\"257.0\" y=\"179.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">45°</text><path d=\"M378.0 190.0 A22 22 0 0 1 396.2 168.3\" fill=\"none\" stroke=\"#c2410c\" stroke-width=\"2\"/><text x=\"369.4\" y=\"169.3\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">80°</text></svg></div><p>Avgör om trianglarna är likformiga. Motivera ditt svar.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Den tredje vinkeln blir \\(180^\\circ-45^\\circ-65^\\circ=70^\\circ\\) i den vänstra och \\(180^\\circ-45^\\circ-80^\\circ=55^\\circ\\) i den högra.</p><p>Vinklarna är inte desamma, så trianglarna är inte likformiga.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den vänstra triangeln: \\(180^\\circ-45^\\circ-65^\\circ\\)</p><div class=\"facit-matte\">\\[180^\\circ-45^\\circ-65^\\circ=70^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Den högra triangeln: \\(180^\\circ-45^\\circ-80^\\circ\\)</p><div class=\"facit-matte\">\\[180^\\circ-45^\\circ-80^\\circ=55^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Bara \\(45^\\circ\\) finns i båda</p><p>Trianglarna har olika vinklar och därför olika form.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, vinklarna är inte desamma</p></div>",
   "familj": "Visa att trianglar är likformiga",
   "formaga": [
     "begrepp",
@@ -20627,7 +20627,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "ratt": false,
       "kommentar": "Den tredje vinkeln kan räknas ut."
     }
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "3.687",
@@ -20640,7 +20641,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "niva": "E",
   "poang": "1/0/0",
   "t": "<p>I två trianglar är vinklarna \\(35^\\circ\\) och \\(85^\\circ\\) respektive \\(85^\\circ\\) och \\(60^\\circ\\).</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"430\" height=\"210\" viewBox=\"0 0 430 210\" role=\"img\" aria-label=\"Vänster triangel med vinklarna 35 och 85 grader, höger triangel med 85 och 60 grader\"><rect x=\"1\" y=\"1\" width=\"428\" height=\"208\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"30.0,190.0 180.0,190.0 171.3,91.0\" fill=\"#d9ecf2\" fill-opacity=\".35\" stroke=\"#172b3a\" stroke-width=\"2.2\"/><path d=\"M48.0 177.4 A22 22 0 0 1 52.0 190.0\" fill=\"none\" stroke=\"#c2410c\" stroke-width=\"2\"/><text x=\"83.4\" y=\"178.2\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">35°</text><path d=\"M158.0 190.0 A22 22 0 0 1 178.1 168.1\" fill=\"none\" stroke=\"#c2410c\" stroke-width=\"2\"/><text x=\"150.5\" y=\"168.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">85°</text><polygon points=\"220.0,190.0 400.0,190.0 234.4,25.0\" fill=\"#d9ecf2\" fill-opacity=\".35\" stroke=\"#172b3a\" stroke-width=\"2.2\"/><path d=\"M221.9 168.1 A22 22 0 0 1 242.0 190.0\" fill=\"none\" stroke=\"#c2410c\" stroke-width=\"2\"/><text x=\"249.5\" y=\"168.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">85°</text><path d=\"M378.0 190.0 A22 22 0 0 1 384.4 174.5\" fill=\"none\" stroke=\"#c2410c\" stroke-width=\"2\"/><text x=\"363.0\" y=\"179.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">60°</text></svg></div><p>Avgör om trianglarna är likformiga. Motivera ditt svar.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vänstra triangelns tredje vinkel är \\(180^\\circ-35^\\circ-85^\\circ=60^\\circ\\). Båda trianglarna har alltså vinklarna \\(35^\\circ\\), \\(60^\\circ\\) och \\(85^\\circ\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den vänstra triangelns tredje vinkel: \\(180^\\circ-35^\\circ-85^\\circ\\)</p><div class=\"facit-matte\">\\[180^\\circ-35^\\circ-85^\\circ=60^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Båda har \\(35^\\circ\\), \\(60^\\circ\\) och \\(85^\\circ\\)</p><p>Två par lika vinklar räcker för likformighet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, båda har vinklarna 35°, 60° och 85°</p></div>",
   "familj": "Visa att trianglar är likformiga",
   "formaga": [
     "begrepp",
@@ -20677,7 +20678,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "ratt": false,
       "kommentar": "Lika vinklar räcker."
     }
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "3.688",
@@ -20690,7 +20692,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "niva": "E",
   "poang": "1/0/0",
   "t": "<p>En triangel har sidorna 2, 3 och 4 cm. En annan triangel har sidorna 4, 6 och 8 cm.</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"480\" height=\"250\" viewBox=\"0 0 480 250\" role=\"img\" aria-label=\"Två trianglar med sidorna 2, 3, 4 och 4, 6, 8\"><rect x=\"1\" y=\"1\" width=\"478\" height=\"248\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"67.0,129.0 40.0,210.0 148.0,210.0\" fill=\"#d9ecf2\" fill-opacity=\".35\" stroke=\"#172b3a\" stroke-width=\"2.4\"/><text x=\"38.3\" y=\"169.4\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#216d87\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">2</text><text x=\"94.0\" y=\"197.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#216d87\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">4</text><text x=\"118.8\" y=\"163.2\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#216d87\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">3</text><polygon points=\"252.0,48.0 198.0,210.0 414.0,210.0\" fill=\"#d9ecf2\" fill-opacity=\".35\" stroke=\"#172b3a\" stroke-width=\"2.4\"/><text x=\"209.8\" y=\"128.9\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#216d87\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">4</text><text x=\"306.0\" y=\"197.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#216d87\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">8</text><text x=\"344.3\" y=\"122.7\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#216d87\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">6</text></svg></div><p>Avgör om trianglarna är likformiga. Motivera ditt svar.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\frac42=2,\\quad\\frac63=2,\\quad\\frac84=2\\]</div></li><li><p>Alla motsvarande sidor har samma kvot, så trianglarna är likformiga med längdskalan 2.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvoten för varje sidpar: \\(\\frac42\\), \\(\\frac63\\) och \\(\\frac84\\)</p><div class=\"facit-matte\">\\[\\frac42=2\\]</div><div class=\"facit-matte\">\\[\\frac63=2\\]</div><div class=\"facit-matte\">\\[\\frac84=2\\]</div></li><li><p class=\"facit-rubrik\">Tre par proportionella sidor: längdskalan \\(2\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, alla sidor är dubbelt så långa</p></div>",
   "familj": "Visa att trianglar är likformiga",
   "formaga": [
     "begrepp",
@@ -20727,7 +20729,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "ratt": false,
       "kommentar": "Tre sidor med samma kvot räcker."
     }
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "3.689",
@@ -20740,7 +20743,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "niva": "E",
   "poang": "1/0/0",
   "t": "<p>Ett triangulärt segel har sidorna 3, 4 och 6 m. Ett större segel har sidorna 6, 8 och 10 m.</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"480\" height=\"250\" viewBox=\"0 0 480 250\" role=\"img\" aria-label=\"Två triangulära segel med sidorna 3, 4, 6 och 6, 8, 10 m\"><rect x=\"1\" y=\"1\" width=\"478\" height=\"248\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"67.0,129.0 40.0,210.0 148.0,210.0\" fill=\"#d9ecf2\" fill-opacity=\".35\" stroke=\"#172b3a\" stroke-width=\"2.4\"/><text x=\"38.3\" y=\"169.4\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#216d87\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">3</text><text x=\"94.0\" y=\"197.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#216d87\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">6</text><text x=\"118.8\" y=\"163.2\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#216d87\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">4</text><polygon points=\"252.0,48.0 198.0,210.0 414.0,210.0\" fill=\"#d9ecf2\" fill-opacity=\".35\" stroke=\"#172b3a\" stroke-width=\"2.4\"/><text x=\"209.8\" y=\"128.9\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#216d87\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">6</text><text x=\"306.0\" y=\"197.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#216d87\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">10</text><text x=\"344.3\" y=\"122.7\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#216d87\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">8</text></svg></div><p>Avgör om det stora seglet kan vara en förstoring av det lilla. Motivera ditt svar.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\frac63=2,\\quad\\frac84=2,\\quad\\frac{10}{6}\\approx1{,}67\\]</div></li><li><p>Kvoterna är inte lika, så trianglarna är inte likformiga.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvoten för varje sidpar, kortast med kortast: \\(\\frac63\\), \\(\\frac84\\) och \\(\\frac{10}{6}\\)</p><div class=\"facit-matte\">\\[\\frac63=2\\]</div><div class=\"facit-matte\">\\[\\frac84=2\\]</div><div class=\"facit-matte\">\\[\\frac{10}{6}\\approx1{,}67\\]</div></li><li><p class=\"facit-rubrik\">Den tredje kvoten är inte \\(2\\)</p><p>Sidorna är inte proportionella, så det stora seglet är ingen förstoring av det lilla.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, kvoterna mellan sidorna är inte lika</p></div>",
   "familj": "Visa att trianglar är likformiga",
   "formaga": [
     "begrepp",
@@ -20777,7 +20780,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "ratt": false,
       "kommentar": "Det räcker inte."
     }
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "3.690",
@@ -20790,7 +20794,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "niva": "E",
   "poang": "1/0/0",
   "t": "<p>Sträckorna \\(AE\\) och \\(BD\\) skär varandra i \\(S\\), och \\(AB\\parallel DE\\).</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"230\" viewBox=\"0 0 400 230\" role=\"img\" aria-label=\"Två trianglar som möts i punkten S. AB och DE är parallella\"><rect x=\"1\" y=\"1\" width=\"398\" height=\"228\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"60,40 150,40 200.0,110.0\" fill=\"#d9ecf2\" fill-opacity=\".35\" stroke=\"#172b3a\" stroke-width=\"2.2\"/><polygon points=\"200.0,110.0 260,200 380,200\" fill=\"#d9ecf2\" fill-opacity=\".35\" stroke=\"#172b3a\" stroke-width=\"2.2\"/><line x1=\"60.0\" y1=\"40.0\" x2=\"380.0\" y2=\"200.0\" stroke=\"#172b3a\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"40.0\" x2=\"260.0\" y2=\"200.0\" stroke=\"#172b3a\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><path d=\"M104.3 44.6 L112.0 40.0 L104.3 35.4\" fill=\"none\" stroke=\"#c2410c\" stroke-width=\"2.2\"/><path d=\"M319.3 204.6 L327.0 200.0 L319.3 195.4\" fill=\"none\" stroke=\"#c2410c\" stroke-width=\"2.2\"/><circle cx=\"60.0\" cy=\"40.0\" r=\"3.5\" fill=\"#172b3a\"/><text x=\"48.0\" y=\"36.0\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">A</text><circle cx=\"150.0\" cy=\"40.0\" r=\"3.5\" fill=\"#172b3a\"/><text x=\"162.0\" y=\"36.0\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">B</text><circle cx=\"200.0\" cy=\"110.0\" r=\"3.5\" fill=\"#172b3a\"/><text x=\"222.0\" y=\"104.0\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">S</text><circle cx=\"260.0\" cy=\"200.0\" r=\"3.5\" fill=\"#172b3a\"/><text x=\"248.0\" y=\"216.0\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">D</text><circle cx=\"380.0\" cy=\"200.0\" r=\"3.5\" fill=\"#172b3a\"/><text x=\"392.0\" y=\"216.0\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">E</text><path d=\"M182.1 101.1 A20 20 0 0 1 188.4 93.7\" fill=\"none\" stroke=\"#c2410c\" stroke-width=\"2\"/><path d=\"M217.9 118.9 A20 20 0 0 1 211.1 126.6\" fill=\"none\" stroke=\"#c2410c\" stroke-width=\"2\"/></svg></div><p>Förklara varför vinklarna vid \\(S\\) i de två trianglarna är lika stora.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>De markerade vinklarna vid \\(S\\) ligger mittemot varandra där två linjer skär varandra. Sådana vinklar kallas vertikalvinklar och är alltid lika stora.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> De är vertikalvinklar, och vertikalvinklar är lika stora.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vertikalvinklar vid \\(S\\): \\(\\angle ASB=\\angle DSE\\)</p><p>Vinklarna ligger mittemot varandra där linjerna \\(AE\\) och \\(BD\\) skär varandra. Sådana vinklar är alltid lika stora.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> De är vertikalvinklar</p></div>",
   "familj": "Bevis och tillämpningar med likformighet",
   "formaga": [
     "begrepp",
@@ -20826,36 +20830,38 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "ratt": false,
       "kommentar": "Sidovinklar bildar tillsammans 180° och är oftast olika stora."
     }
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
-    "id": "3.691",
-    "kap": 3,
-    "omr": "bevis_likformighet",
-    "kurs": [
-      "2b",
-      "2c"
-    ],
-    "niva": "E",
-    "poang": "1/0/0",
-    "t": "<p>Trianglarna \\(ABC\\) och \\(DEF\\) är likformiga med \\(A\\leftrightarrow D\\), \\(B\\leftrightarrow E\\) och \\(C\\leftrightarrow F\\). Det gäller att \\(AB=6\\) cm, \\(DE=9\\) cm och \\(AC=8\\) cm.</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 250\" role=\"img\" aria-label=\"Två likformiga trianglar ABC och DEF. AB är 6 centimeter, AC 8 centimeter, DE 9 centimeter och DF är obekant.\" style=\"width:100%;max-width:480px\"><rect x=\"1\" y=\"1\" width=\"478\" height=\"248\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><g fill=\"#d9ecf2\" fill-opacity=\".35\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linejoin=\"round\"><polygon points=\"50,220 140,220 80,103.8105\"/><polygon points=\"220,220 355,220 265,45.7158\"/></g><g font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172b3a\" font-style=\"italic\"><text x=\"32\" y=\"233\">A</text><text x=\"143\" y=\"233\">B</text><text x=\"76\" y=\"94\">C</text><text x=\"202\" y=\"233\">D</text><text x=\"359\" y=\"233\">E</text><text x=\"260\" y=\"36\">F</text></g><g font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#216d87\" font-weight=\"bold\" text-anchor=\"middle\"><text x=\"95\" y=\"213\">6</text><text x=\"48\" y=\"160\">8</text><text x=\"287.5\" y=\"213\">9</text><text x=\"218\" y=\"132\">?</text></g></svg></div><p>Bestäm \\(DF\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Längdskalan är \\(\\tfrac96=1{,}5\\). \\(DF\\) motsvarar \\(AC\\).</p></li><li><div class=\"facit-matte\">\\[DF=1{,}5\\cdot8=12\\ \\text{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 cm.</p></div>",
-    "familj": "Bevis och tillämpningar med likformighet",
-    "formaga": [
-      "procedur"
-    ],
-    "miniräknare": true,
-    "geogebra": false,
-    "självrättning": true,
-    "ledtrad": "<p>Bestäm först längdskalan med \\(AB\\) och \\(DE\\).</p>",
-    "spel": true,
-    "traningsniva": 1,
-    "arbetsinsats": 1,
-    "svarstyp": "numeriskt",
-    "svarFormat": "numeriskt",
-    "rättSvar": 12,
-    "tolerans": 1e-09
-  },
+  "id": "3.691",
+  "kap": 3,
+  "omr": "bevis_likformighet",
+  "kurs": [
+    "2b",
+    "2c"
+  ],
+  "niva": "E",
+  "poang": "1/0/0",
+  "t": "<p>Trianglarna \\(ABC\\) och \\(DEF\\) är likformiga med \\(A\\leftrightarrow D\\), \\(B\\leftrightarrow E\\) och \\(C\\leftrightarrow F\\). Det gäller att \\(AB=6\\) cm, \\(DE=9\\) cm och \\(AC=8\\) cm.</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 250\" role=\"img\" aria-label=\"Två likformiga trianglar ABC och DEF. AB är 6 centimeter, AC 8 centimeter, DE 9 centimeter och DF är obekant.\" style=\"width:100%;max-width:480px\"><rect x=\"1\" y=\"1\" width=\"478\" height=\"248\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><g fill=\"#d9ecf2\" fill-opacity=\".35\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linejoin=\"round\"><polygon points=\"50,220 140,220 80,103.8105\"/><polygon points=\"220,220 355,220 265,45.7158\"/></g><g font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172b3a\" font-style=\"italic\"><text x=\"32\" y=\"233\">A</text><text x=\"143\" y=\"233\">B</text><text x=\"76\" y=\"94\">C</text><text x=\"202\" y=\"233\">D</text><text x=\"359\" y=\"233\">E</text><text x=\"260\" y=\"36\">F</text></g><g font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#216d87\" font-weight=\"bold\" text-anchor=\"middle\"><text x=\"95\" y=\"213\">6</text><text x=\"48\" y=\"160\">8</text><text x=\"287.5\" y=\"213\">9</text><text x=\"218\" y=\"132\">?</text></g></svg></div><p>Bestäm \\(DF\\).</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Längdskalan: \\(\\frac{DE}{AB}=\\frac96\\)</p><div class=\"facit-matte\">\\[\\frac96=1{,}5\\]</div></li><li><p class=\"facit-rubrik\">\\(DF\\) motsvarar \\(AC\\): \\(DF=1{,}5\\cdot AC\\)</p><div class=\"facit-matte\">\\[DF=1{,}5\\cdot8\\]</div><div class=\"facit-matte\">\\[DF=12\\text{ cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 cm</p></div>",
+  "familj": "Bevis och tillämpningar med likformighet",
+  "formaga": [
+    "procedur"
+  ],
+  "miniräknare": true,
+  "geogebra": false,
+  "självrättning": true,
+  "ledtrad": "<p>Bestäm först längdskalan med \\(AB\\) och \\(DE\\).</p>",
+  "spel": true,
+  "traningsniva": 1,
+  "arbetsinsats": 1,
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": 12,
+  "tolerans": 1e-09,
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
+},
 {
   "id": "3.692",
   "kap": 3,
@@ -20867,7 +20873,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "niva": "E",
   "poang": "1/0/0",
   "t": "<p>Trianglarna \\(ABC\\) och \\(PQR\\) är likformiga med \\(A\\leftrightarrow P\\), \\(B\\leftrightarrow Q\\) och \\(C\\leftrightarrow R\\). Vinkeln \\(B\\) är \\(48^\\circ\\).</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"430\" height=\"215\" viewBox=\"0 0 430 215\" role=\"img\" aria-label=\"Två likformiga trianglar där vinkeln B är 48 grader och den motsvarande vinkeln Q är okänd\"><rect x=\"1\" y=\"1\" width=\"428\" height=\"208\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"30.0,190.0 180.0,190.0 136.8,71.4\" fill=\"#d9ecf2\" fill-opacity=\".35\" stroke=\"#172b3a\" stroke-width=\"2.2\"/><path d=\"M44.7 173.7 A22 22 0 0 1 52.0 190.0\" fill=\"none\" stroke=\"#c2410c\" stroke-width=\"2\"/><text x=\"66.5\" y=\"178.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">48°</text><path d=\"M158.0 190.0 A22 22 0 0 1 172.5 169.3\" fill=\"none\" stroke=\"#c2410c\" stroke-width=\"2\"/><text x=\"147.2\" y=\"172.1\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">70°</text><polygon points=\"220.0,190.0 400.0,190.0 348.2,47.6\" fill=\"#d9ecf2\" fill-opacity=\".35\" stroke=\"#172b3a\" stroke-width=\"2.2\"/><path d=\"M234.7 173.7 A22 22 0 0 1 242.0 190.0\" fill=\"none\" stroke=\"#c2410c\" stroke-width=\"2\"/><text x=\"256.5\" y=\"178.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">?</text><path d=\"M378.0 190.0 A22 22 0 0 1 392.5 169.3\" fill=\"none\" stroke=\"#c2410c\" stroke-width=\"2\"/><text x=\"367.2\" y=\"172.1\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">70°</text><text x=\"16\" y=\"207\" font-family=\"Arial,sans-serif\" font-size=\"16\" font-style=\"italic\" text-anchor=\"middle\" fill=\"#172b3a\">B</text><text x=\"183\" y=\"207\" font-family=\"Arial,sans-serif\" font-size=\"16\" font-style=\"italic\" text-anchor=\"middle\" fill=\"#172b3a\">A</text><text x=\"137\" y=\"60\" font-family=\"Arial,sans-serif\" font-size=\"16\" font-style=\"italic\" text-anchor=\"middle\" fill=\"#172b3a\">C</text><text x=\"206\" y=\"207\" font-family=\"Arial,sans-serif\" font-size=\"16\" font-style=\"italic\" text-anchor=\"middle\" fill=\"#172b3a\">Q</text><text x=\"403\" y=\"207\" font-family=\"Arial,sans-serif\" font-size=\"16\" font-style=\"italic\" text-anchor=\"middle\" fill=\"#172b3a\">P</text><text x=\"348\" y=\"36\" font-family=\"Arial,sans-serif\" font-size=\"16\" font-style=\"italic\" text-anchor=\"middle\" fill=\"#172b3a\">R</text></svg></div><p>Bestäm vinkeln \\(Q\\).</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>I likformiga trianglar är motsvarande vinklar lika stora, och \\(Q\\) motsvarar \\(B\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(48^\\circ\\).</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(Q\\) motsvarar \\(B\\): \\(\\angle Q=\\angle B\\)</p><p>I likformiga trianglar är motsvarande vinklar lika stora.</p><div class=\"facit-matte\">\\[\\angle Q=48^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(48^\\circ\\)</p></div>",
   "familj": "Bevis och tillämpningar med likformighet",
   "formaga": [
     "begrepp"
@@ -20882,7 +20888,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 48,
-  "tolerans": 1e-09
+  "tolerans": 1e-09,
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "3.693",
@@ -20895,7 +20902,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "niva": "E",
   "poang": "1/0/0",
   "t": "<p>Två rätvinkliga trianglar har en spetsig vinkel på \\(35^\\circ\\) var.</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"430\" height=\"210\" viewBox=\"0 0 430 210\" role=\"img\" aria-label=\"Två rätvinkliga trianglar som båda har en vinkel på 35 grader\"><rect x=\"1\" y=\"1\" width=\"428\" height=\"208\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"30.0,190.0 180.0,190.0 30.0,85.0\" fill=\"#d9ecf2\" fill-opacity=\".35\" stroke=\"#172b3a\" stroke-width=\"2.2\"/><path d=\"M30.0 168.0 A22 22 0 0 1 52.0 190.0\" fill=\"none\" stroke=\"#c2410c\" stroke-width=\"2\"/><text x=\"58.3\" y=\"166.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">90°</text><path d=\"M158.0 190.0 A22 22 0 0 1 162.0 177.4\" fill=\"none\" stroke=\"#c2410c\" stroke-width=\"2\"/><text x=\"126.6\" y=\"178.2\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">35°</text><polygon points=\"220.0,190.0 400.0,190.0 220.0,64.0\" fill=\"#d9ecf2\" fill-opacity=\".35\" stroke=\"#172b3a\" stroke-width=\"2.2\"/><path d=\"M220.0 168.0 A22 22 0 0 1 242.0 190.0\" fill=\"none\" stroke=\"#c2410c\" stroke-width=\"2\"/><text x=\"248.3\" y=\"166.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">90°</text><path d=\"M378.0 190.0 A22 22 0 0 1 382.0 177.4\" fill=\"none\" stroke=\"#c2410c\" stroke-width=\"2\"/><text x=\"346.6\" y=\"178.2\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">35°</text></svg></div><p>Avgör om trianglarna är likformiga. Motivera ditt svar.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Båda har en rät vinkel och en vinkel på \\(35^\\circ\\). Två par lika vinklar räcker, så trianglarna är likformiga.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två par lika vinklar: \\(90^\\circ\\) och \\(35^\\circ\\)</p><p>Den tredje vinkeln är \\(180^\\circ-90^\\circ-35^\\circ=55^\\circ\\) i båda.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, de har två par lika stora vinklar</p></div>",
   "familj": "Visa att trianglar är likformiga",
   "formaga": [
     "begrepp",
@@ -20931,7 +20938,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "ratt": false,
       "kommentar": "Många rätvinkliga trianglar är likformiga."
     }
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "3.694",
@@ -20973,7 +20981,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "poang": "1/0/0",
   "t": "<p>Trianglarna \\(ABC\\) och \\(XYZ\\) är likformiga med \\(A\\leftrightarrow X\\), \\(B\\leftrightarrow Y\\) och \\(C\\leftrightarrow Z\\).</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"480\" height=\"250\" viewBox=\"0 0 480 250\" role=\"img\" aria-label=\"Två likformiga trianglar ABC och XYZ\"><rect x=\"1\" y=\"1\" width=\"478\" height=\"248\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"70.0,120.0 40.0,210.0 160.0,210.0\" fill=\"#d9ecf2\" fill-opacity=\".35\" stroke=\"#172b3a\" stroke-width=\"2.4\"/><polygon points=\"258.0,66.0 210.0,210.0 402.0,210.0\" fill=\"#d9ecf2\" fill-opacity=\".35\" stroke=\"#172b3a\" stroke-width=\"2.4\"/><text x=\"70\" y=\"107\" font-family=\"Arial,sans-serif\" font-size=\"16\" font-style=\"italic\" text-anchor=\"middle\" fill=\"#172b3a\">A</text><text x=\"28\" y=\"231\" font-family=\"Arial,sans-serif\" font-size=\"16\" font-style=\"italic\" text-anchor=\"middle\" fill=\"#172b3a\">B</text><text x=\"168\" y=\"231\" font-family=\"Arial,sans-serif\" font-size=\"16\" font-style=\"italic\" text-anchor=\"middle\" fill=\"#172b3a\">C</text><text x=\"258\" y=\"54\" font-family=\"Arial,sans-serif\" font-size=\"16\" font-style=\"italic\" text-anchor=\"middle\" fill=\"#172b3a\">X</text><text x=\"197\" y=\"231\" font-family=\"Arial,sans-serif\" font-size=\"16\" font-style=\"italic\" text-anchor=\"middle\" fill=\"#172b3a\">Y</text><text x=\"412\" y=\"231\" font-family=\"Arial,sans-serif\" font-size=\"16\" font-style=\"italic\" text-anchor=\"middle\" fill=\"#172b3a\">Z</text></svg></div><p>Avgör vilken sida i \\(XYZ\\) som motsvarar sidan \\(BC\\).</p>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(B\\) motsvarar \\(Y\\) och \\(C\\) motsvarar \\(Z\\). Sidan \\(BC\\) motsvarar därför \\(YZ\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(YZ\\).</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(B\\leftrightarrow Y\\) och \\(C\\leftrightarrow Z\\) ger \\(BC\\leftrightarrow YZ\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(YZ\\)</p></div>",
   "familj": "Bevis och tillämpningar med likformighet",
   "formaga": [
     "begrepp"
@@ -20981,7 +20989,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "miniräknare": true,
   "geogebra": false,
   "självrättning": true,
-  "ledtrad": "<p>Byt ut varje bokstav mot sin motsvarighet.</p>",
+  "ledtrad": "<p>Byt ut \\(B\\) och \\(C\\) mot hörnen som motsvarar dem.</p>",
   "spel": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
@@ -21008,7 +21016,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "ratt": false,
       "kommentar": "Alla sidor har en motsvarande sida."
     }
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "3.696",
@@ -21021,7 +21030,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "niva": "E",
   "poang": "1/0/0",
   "t": "<p>Två likbenta trianglar har båda toppvinkeln \\(50^\\circ\\).</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"430\" height=\"210\" viewBox=\"0 0 430 210\" role=\"img\" aria-label=\"Två likbenta trianglar som båda har toppvinkeln 50 grader och basvinklarna 65 grader\"><rect x=\"1\" y=\"1\" width=\"428\" height=\"208\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"30.0,190.0 180.0,190.0 105.0,29.2\" fill=\"#d9ecf2\" fill-opacity=\".35\" stroke=\"#172b3a\" stroke-width=\"2.2\"/><path d=\"M39.3 170.1 A22 22 0 0 1 52.0 190.0\" fill=\"none\" stroke=\"#c2410c\" stroke-width=\"2\"/><text x=\"63.7\" y=\"173.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">?</text><path d=\"M158.0 190.0 A22 22 0 0 1 170.7 170.1\" fill=\"none\" stroke=\"#c2410c\" stroke-width=\"2\"/><text x=\"146.3\" y=\"173.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">?</text><polygon points=\"220.0,190.0 400.0,190.0 296.9,25.0\" fill=\"#d9ecf2\" fill-opacity=\".35\" stroke=\"#172b3a\" stroke-width=\"2.2\"/><path d=\"M229.3 170.1 A22 22 0 0 1 242.0 190.0\" fill=\"none\" stroke=\"#c2410c\" stroke-width=\"2\"/><text x=\"253.7\" y=\"173.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">?</text><path d=\"M378.0 190.0 A22 22 0 0 1 388.3 171.3\" fill=\"none\" stroke=\"#c2410c\" stroke-width=\"2\"/><text x=\"365.0\" y=\"175.6\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">?</text></svg></div><p>Avgör om trianglarna är likformiga. Motivera ditt svar.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Basvinklarna är lika stora: \\(\\tfrac{180^\\circ-50^\\circ}{2}=65^\\circ\\) i båda trianglarna. Alla vinklar stämmer överens.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Basvinklarna: \\(\\frac{180^\\circ-50^\\circ}{2}\\)</p><div class=\"facit-matte\">\\[\\frac{180^\\circ-50^\\circ}{2}=65^\\circ\\]</div><p>Basvinklarna i en likbent triangel är lika stora.</p></li><li><p class=\"facit-rubrik\">Båda har \\(50^\\circ\\), \\(65^\\circ\\) och \\(65^\\circ\\)</p><p>Alla vinklar stämmer överens.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, båda har vinklarna 50°, 65° och 65°</p></div>",
   "familj": "Visa att trianglar är likformiga",
   "formaga": [
     "begrepp",
@@ -21058,7 +21067,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "ratt": false,
       "kommentar": "Basvinklarna kan räknas ut."
     }
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "3.697",
@@ -21071,7 +21081,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "niva": "E",
   "poang": "1/0/0",
   "t": "<p>En rätvinklig triangel har kateterna 3 cm och 4 cm och hypotenusan 5 cm. En likformig triangel har kateterna 6 cm och 8 cm.</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"480\" height=\"250\" viewBox=\"0 0 480 250\" role=\"img\" aria-label=\"Två likformiga rätvinkliga trianglar, den lilla med sidorna 3, 4 och 5\"><rect x=\"1\" y=\"1\" width=\"478\" height=\"248\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"70.0,120.0 40.0,210.0 160.0,210.0\" fill=\"#d9ecf2\" fill-opacity=\".35\" stroke=\"#172b3a\" stroke-width=\"2.4\"/><text x=\"39.8\" y=\"164.9\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#216d87\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">3</text><text x=\"100.0\" y=\"197.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#216d87\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">4</text><text x=\"126.3\" y=\"158.7\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#216d87\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">5</text><polygon points=\"270.0,30.0 210.0,210.0 450.0,210.0\" fill=\"#d9ecf2\" fill-opacity=\".35\" stroke=\"#172b3a\" stroke-width=\"2.4\"/><text x=\"224.8\" y=\"119.9\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#216d87\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">6</text><text x=\"330.0\" y=\"197.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#216d87\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">8</text><text x=\"371.3\" y=\"113.7\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#216d87\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">?</text></svg></div><p>Bestäm den stora triangelns hypotenusa.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Längdskalan är \\(\\tfrac63=2\\), så hypotenusan blir dubbelt så lång.</p></li><li><div class=\"facit-matte\">\\[2\\cdot5=10\\ \\text{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 cm.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Längdskalan: \\(\\frac63\\)</p><div class=\"facit-matte\">\\[\\frac63=2\\]</div></li><li><p class=\"facit-rubrik\">Hypotenusan \\(=2\\cdot5\\)</p><div class=\"facit-matte\">\\[2\\cdot5=10\\text{ cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 cm</p></div>",
   "familj": "Bevis och tillämpningar med likformighet",
   "formaga": [
     "procedur"
@@ -21079,14 +21089,15 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "miniräknare": true,
   "geogebra": false,
   "självrättning": true,
-  "ledtrad": "<p>Använd längdskalan.</p>",
+  "ledtrad": "<p>Jämför en katet i den stora triangeln med motsvarande katet i den lilla.</p>",
   "spel": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 10,
-  "tolerans": 1e-09
+  "tolerans": 1e-09,
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.900",
@@ -50210,7 +50221,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "typ": "namnge likformighetsfallet sida–vinkel–sida",
     "t": "<p>I trianglarna \\(ABC\\) och \\(DEF\\) gäller \\(\\frac{AB}{DE}=\\frac{AC}{DF}\\), och vinkeln \\(A\\) är lika stor som vinkeln \\(D\\). Avgör vilket likformighetsfall som visar att trianglarna är likformiga.</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två sidor och vinkeln mellan dem</p><p>Sidorna \\(AB\\) och \\(AC\\) möts i \\(A\\), och sidorna \\(DE\\) och \\(DF\\) möts i \\(D\\). Två sidor i samma förhållande och lika stora mellanliggande vinklar ger fallet sida–vinkel–sida.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sida–vinkel–sida (SVS)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkeln \\(A\\) ligger mellan \\(AB\\) och \\(AC\\)</p><p>Sidorna \\(AB\\) och \\(AC\\) möts i \\(A\\), och \\(DE\\) och \\(DF\\) möts i \\(D\\).</p></li><li><p class=\"facit-rubrik\">\\(\\frac{AB}{DE}=\\frac{AC}{DF}\\) och \\(\\angle A=\\angle D\\): sida–vinkel–sida</p><p>Två sidor i samma förhållande och lika stora vinklar mellan dem.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sida–vinkel–sida (SVS)</p></div>",
     "familj": "Visa att trianglar är likformiga",
     "formaga": [
       "begrepp"
@@ -50246,7 +50257,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
         "ratt": false,
         "kommentar": "SVS-fallet räcker."
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.2083",
@@ -50260,7 +50272,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "höjden mot hypotenusan",
     "t": "<p>Triangeln \\(ABC\\) är rätvinklig vid \\(C\\). Höjden \\(CD\\) delar hypotenusan i \\(AD=4\\) cm och \\(DB=16\\) cm. Trianglarna \\(ADC\\) och \\(CDB\\) är likformiga. Bestäm höjden \\(CD\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 280\" role=\"img\" aria-label=\"Rätvinklig triangel ABC med rät vinkel vid C. Höjden CD är dragen mot hypotenusan AB. AD = 4 cm och DB = 16 cm.\" style=\"width:100%;max-width:400px\"><rect x=\"1\" y=\"1\" width=\"398\" height=\"278\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"48.0,200.8 352.0,200.8 108.8,79.2\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"108.8\" y1=\"79.2\" x2=\"108.8\" y2=\"200.8\" stroke=\"#2f6fca\" stroke-width=\"2.2\"/><polyline points=\"103.0,90.8 114.6,96.6 120.4,85.0\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><polyline points=\"121.8,200.8 121.8,187.8 108.8,187.8\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><text x=\"78.4\" y=\"189.8\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">4 cm</text><text x=\"230.4\" y=\"189.8\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">16 cm</text><text x=\"33.6\" y=\"209.9\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">A</text><text x=\"366.8\" y=\"208.1\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">B</text><text x=\"102.1\" y=\"70.8\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">C</text><text x=\"96.3\" y=\"214.1\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">D</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Motsvarande sidor</p><p>I de likformiga trianglarna \\(ADC\\) och \\(CDB\\) motsvarar \\(AD\\) sidan \\(CD\\), och \\(CD\\) motsvarar \\(DB\\).</p><div class=\"facit-matte\">\\[\\frac{AD}{CD}=\\frac{CD}{DB}\\ \\Rightarrow\\ CD^2=4\\cdot16=64\\]</div></li><li><p class=\"facit-rubrik\">Lös</p><div class=\"facit-matte\">\\[CD=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 cm</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Motsvarande sidor i \\(\\triangle ADC\\) och \\(\\triangle CDB\\): \\(\\frac{AD}{CD}=\\frac{CD}{DB}\\)</p><p>\\(AD\\) motsvarar \\(CD\\), och \\(CD\\) motsvarar \\(DB\\).</p></li><li><p class=\"facit-rubrik\">Multiplicera korsvis: \\(CD^2=AD\\cdot DB\\)</p><div class=\"facit-matte\">\\[CD^2=4\\cdot16\\]</div><div class=\"facit-matte\">\\[CD^2=64\\]</div><div class=\"facit-matte\">\\[CD=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 cm</p></div>",
     "familj": "Bevis och tillämpningar med likformighet",
     "formaga": [
       "procedur",
@@ -50272,12 +50284,13 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "självrättning": true,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Höjden CD finns i båda de små trianglarna. Ställ upp ett förhållande där CD förekommer två gånger.</p>",
+    "ledtrad": "<p>Höjden \\(CD\\) finns i båda de små trianglarna. Ställ upp ett förhållande där \\(CD\\) förekommer två gånger.</p>",
     "svarstyp": "numeriskt",
     "rättSvar": 8,
     "tolerans": 0,
     "svarFormat": "numeriskt",
-    "svarEnhet": "cm"
+    "svarEnhet": "cm",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.2084",
@@ -50291,7 +50304,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "katet ur hypotenusans delar",
     "t": "<p>Triangeln \\(ABC\\) är rätvinklig vid \\(C\\), och \\(CD\\) är höjden mot hypotenusan. \\(AD=5\\) cm och \\(DB=11{,}2\\) cm. Trianglarna \\(ADC\\) och \\(ACB\\) är likformiga. Bestäm kateten \\(AC\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 280\" role=\"img\" aria-label=\"Rätvinklig triangel ABC med rät vinkel vid C och höjden CD mot hypotenusan. AD = 5 cm och DB = 11,2 cm.\" style=\"width:100%;max-width:400px\"><rect x=\"1\" y=\"1\" width=\"398\" height=\"278\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"48.0,210.2 352.0,210.2 141.8,69.8\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"141.8\" y1=\"69.8\" x2=\"141.8\" y2=\"210.2\" stroke=\"#2f6fca\" stroke-width=\"2.2\"/><polyline points=\"134.6,80.6 145.4,87.8 152.6,77.0\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><polyline points=\"154.8,210.2 154.8,197.2 141.8,197.2\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><text x=\"94.9\" y=\"199.2\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">5 cm</text><text x=\"246.9\" y=\"199.2\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">11,2 cm</text><text x=\"33.6\" y=\"219.3\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">A</text><text x=\"366.7\" y=\"218.1\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">B</text><text x=\"137.8\" y=\"60.3\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">C</text><text x=\"132.3\" y=\"226.8\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">D</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hela hypotenusan</p><div class=\"facit-matte\">\\[AB=5+11{,}2=16{,}2\\]</div></li><li><p class=\"facit-rubrik\">Motsvarande sidor</p><p>I \\(ADC\\) och \\(ACB\\) motsvarar \\(AD\\) sidan \\(AC\\), och \\(AC\\) motsvarar \\(AB\\).</p><div class=\"facit-matte\">\\[\\frac{AD}{AC}=\\frac{AC}{AB}\\ \\Rightarrow\\ AC^2=5\\cdot16{,}2=81\\]</div></li><li><p class=\"facit-rubrik\">Lös</p><div class=\"facit-matte\">\\[AC=9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9 cm</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hela hypotenusan \\(AB=5+11{,}2\\)</p><div class=\"facit-matte\">\\[AB=16{,}2\\]</div></li><li><p class=\"facit-rubrik\">Motsvarande sidor i \\(\\triangle ADC\\) och \\(\\triangle ACB\\): \\(\\frac{AD}{AC}=\\frac{AC}{AB}\\)</p><p>\\(AD\\) motsvarar \\(AC\\), och \\(AC\\) motsvarar \\(AB\\).</p></li><li><p class=\"facit-rubrik\">Multiplicera korsvis: \\(AC^2=AD\\cdot AB\\)</p><div class=\"facit-matte\">\\[AC^2=5\\cdot16{,}2\\]</div><div class=\"facit-matte\">\\[AC^2=81\\]</div><div class=\"facit-matte\">\\[AC=9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9 cm</p></div>",
     "familj": "Bevis och tillämpningar med likformighet",
     "formaga": [
       "procedur",
@@ -50303,12 +50316,13 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "självrättning": true,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Båda trianglarna har vinkeln A. Ställ upp ett förhållande där AC förekommer två gånger.</p>",
+    "ledtrad": "<p>Båda trianglarna har vinkeln \\(A\\). Ställ upp ett förhållande där \\(AC\\) förekommer två gånger.</p>",
     "svarstyp": "numeriskt",
     "rättSvar": 9,
     "tolerans": 0,
     "svarFormat": "numeriskt",
-    "svarEnhet": "cm"
+    "svarEnhet": "cm",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.2085",
@@ -50323,7 +50337,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "typ": "hitta likformiga trianglar med gemensam vinkel",
     "t": "<p>Punkten \\(D\\) ligger på sidan \\(AB\\), och vinkeln \\(ACD\\) är lika stor som vinkeln \\(ABC\\). Avgör vilket av påståendena nedan som är korrekt.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 280\" role=\"img\" aria-label=\"Triangel ABC med punkten D på AB och sträckan CD. Vinkeln ACD och vinkeln ABC är lika stora och markerade med v.\" style=\"width:100%;max-width:400px\"><rect x=\"1\" y=\"1\" width=\"398\" height=\"278\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"48.0,231.8 352.0,231.8 133.7,48.2\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"133.7\" y1=\"48.2\" x2=\"183.1\" y2=\"231.8\" stroke=\"#2f6fca\" stroke-width=\"2.2\"/><path d=\"M 116.7 84.4 A 40 40 0 0 0 144.1 86.8\" fill=\"none\" stroke=\"#d9622b\" stroke-width=\"1.8\"/><text x=\"128.9\" y=\"108.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#d9622b\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">v</text><path d=\"M 326.0 210.0 A 34 34 0 0 0 318.0 231.8\" fill=\"none\" stroke=\"#d9622b\" stroke-width=\"1.8\"/><text x=\"306.0\" y=\"220.1\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#d9622b\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">v</text><text x=\"33.8\" y=\"241.8\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">A</text><text x=\"366.5\" y=\"240.7\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">B</text><text x=\"128.9\" y=\"38.9\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">C</text><text x=\"184.4\" y=\"251.8\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">D</text></svg></span>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två par lika stora vinklar</p><p>Trianglarna \\(ACD\\) och \\(ABC\\) har vinkeln \\(A\\) gemensam, och \\(\\angle ACD=\\angle ABC\\). Enligt fallet vinkel–vinkel är de likformiga.</p></li><li><p class=\"facit-rubrik\">Rätt hörn mot rätt hörn</p><p>\\(A\\) motsvarar \\(A\\), \\(C\\) i den lilla triangeln motsvarar \\(B\\), och \\(D\\) motsvarar \\(C\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\triangle ACD\\sim\\triangle ABC\\) med \\(A\\leftrightarrow A,\\ C\\leftrightarrow B,\\ D\\leftrightarrow C\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två par lika vinklar: \\(\\angle A\\) gemensam och \\(\\angle ACD=\\angle ABC\\)</p><p>Trianglarna \\(ACD\\) och \\(ABC\\) är likformiga.</p></li><li><p class=\"facit-rubrik\">Hörnen: \\(A\\leftrightarrow A\\), \\(C\\leftrightarrow B\\), \\(D\\leftrightarrow C\\)</p><p>Den lika stora vinkeln sitter vid \\(C\\) i den lilla triangeln och vid \\(B\\) i den stora. Det tredje hörnet \\(D\\) motsvarar \\(C\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> ACD ∼ ABC med A↔A, C↔B och D↔C.</p></div>",
     "familj": "Visa att trianglar är likformiga",
     "formaga": [
       "begrepp",
@@ -50335,7 +50349,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "självrättning": true,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Vilken vinkel har trianglarna ACD och ABC gemensam?</p>",
+    "ledtrad": "<p>Vilken vinkel har trianglarna \\(ACD\\) och \\(ABC\\) gemensam? Var sitter den andra lika vinkeln?</p>",
     "svarstyp": "alternativ",
     "rättSvar": null,
     "tolerans": null,
@@ -50360,7 +50374,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
         "ratt": false,
         "kommentar": "Likformiga trianglar får ha olika storlek."
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.2086",
@@ -50374,7 +50389,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "längd ur likformighet med gemensam vinkel",
     "t": "<p>Punkten \\(D\\) ligger på sidan \\(AB\\), och vinkeln \\(ACD\\) är lika stor som vinkeln \\(ABC\\). \\(AC=6\\) cm och \\(AB=9\\) cm. Bestäm \\(AD\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 280\" role=\"img\" aria-label=\"Triangel ABC med punkten D på AB och sträckan CD. Vinkeln ACD och vinkeln ABC är lika stora och markerade med v.\" style=\"width:100%;max-width:400px\"><rect x=\"1\" y=\"1\" width=\"398\" height=\"278\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"48.0,231.8 352.0,231.8 133.7,48.2\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"133.7\" y1=\"48.2\" x2=\"183.1\" y2=\"231.8\" stroke=\"#2f6fca\" stroke-width=\"2.2\"/><path d=\"M 116.7 84.4 A 40 40 0 0 0 144.1 86.8\" fill=\"none\" stroke=\"#d9622b\" stroke-width=\"1.8\"/><text x=\"128.9\" y=\"108.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#d9622b\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">v</text><path d=\"M 326.0 210.0 A 34 34 0 0 0 318.0 231.8\" fill=\"none\" stroke=\"#d9622b\" stroke-width=\"1.8\"/><text x=\"306.0\" y=\"220.1\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#d9622b\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">v</text><text x=\"67.3\" y=\"134.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">6 cm</text><text x=\"33.8\" y=\"241.8\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">A</text><text x=\"366.5\" y=\"240.7\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">B</text><text x=\"128.9\" y=\"38.9\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">C</text><text x=\"184.4\" y=\"251.8\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">D</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Likformiga trianglar</p><p>\\(\\triangle ACD\\sim\\triangle ABC\\) (vinkeln \\(A\\) gemensam och \\(\\angle ACD=\\angle ABC\\)), med \\(A\\leftrightarrow A,\\ C\\leftrightarrow B,\\ D\\leftrightarrow C\\).</p></li><li><p class=\"facit-rubrik\">Motsvarande sidor</p><div class=\"facit-matte\">\\[\\frac{AD}{AC}=\\frac{AC}{AB}\\ \\Rightarrow\\ AD=\\frac{6^2}{9}=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 cm</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två par lika vinklar: \\(\\triangle ACD\\sim\\triangle ABC\\)</p><p>Vinkeln \\(A\\) är gemensam och \\(\\angle ACD=\\angle ABC\\). Hörnen: \\(A\\leftrightarrow A\\), \\(C\\leftrightarrow B\\), \\(D\\leftrightarrow C\\).</p></li><li><p class=\"facit-rubrik\">Motsvarande sidor: \\(\\frac{AD}{AC}=\\frac{AC}{AB}\\)</p><div class=\"facit-matte\">\\[\\frac{AD}{6}=\\frac69\\]</div><div class=\"facit-matte\">\\[AD=\\frac{6\\cdot6}{9}\\]</div><div class=\"facit-matte\">\\[AD=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 cm</p></div>",
     "familj": "Bevis och tillämpningar med likformighet",
     "formaga": [
       "procedur",
@@ -50386,12 +50401,13 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "självrättning": true,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Vilka sidor motsvarar varandra? AC finns i båda trianglarna.</p>",
+    "ledtrad": "<p>Vilka sidor motsvarar varandra? \\(AC\\) finns i båda trianglarna.</p>",
     "svarstyp": "numeriskt",
     "rättSvar": 4,
     "tolerans": 0,
     "svarFormat": "numeriskt",
-    "svarEnhet": "cm"
+    "svarEnhet": "cm",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.2087",
@@ -50406,7 +50422,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "typ": "hålkamera",
     "t": "<p>I en hålkamera går ljuset genom ett litet hål och ger en upp-och-nedvänd bild på en skärm. En 1,8 m lång person står 6 m framför hålet. Skärmen sitter 5 cm bakom hålet. Bestäm bildens höjd.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 230\" role=\"img\" aria-label=\"Skiss av en hålkamera, inte skalenlig. En person står 6 m framför ett hål. Ljusstrålar från huvud och fötter korsar varandra i hålet och träffar en skärm 5 cm bakom hålet, där bilden blir upp och ned.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"228\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"40.0\" y1=\"74.2\" x2=\"40.0\" y2=\"155.8\" stroke=\"#2f6fca\" stroke-width=\"4\"/><line x1=\"40.0\" y1=\"74.2\" x2=\"380.0\" y2=\"125.2\" stroke=\"#d9622b\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><line x1=\"40.0\" y1=\"155.8\" x2=\"380.0\" y2=\"104.8\" stroke=\"#d9622b\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><line x1=\"380.0\" y1=\"164.9\" x2=\"380.0\" y2=\"65.1\" stroke=\"#7a8794\" stroke-width=\"3\"/><line x1=\"312.0\" y1=\"164.9\" x2=\"312.0\" y2=\"121.8\" stroke=\"#172b3a\" stroke-width=\"4\"/><line x1=\"312.0\" y1=\"108.2\" x2=\"312.0\" y2=\"65.1\" stroke=\"#172b3a\" stroke-width=\"4\"/><line x1=\"380.0\" y1=\"125.2\" x2=\"380.0\" y2=\"104.8\" stroke=\"#2f6fca\" stroke-width=\"4\"/><text x=\"40.0\" y=\"64.2\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">person</text><text x=\"312.0\" y=\"57.1\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">hål</text><text x=\"380.0\" y=\"57.1\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">skärm</text><text x=\"176.0\" y=\"177.8\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">6 m</text><text x=\"346.0\" y=\"177.8\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">5 cm</text></svg></span><p>(Figuren är inte skalenlig.)</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två likformiga trianglar</p><p>Strålarna från huvud och fötter korsar varandra i hålet. Trianglarna framför och bakom hålet har lika stora vertikalvinklar vid hålet och parallella sidor (personen och bilden), så de är likformiga.</p></li><li><p class=\"facit-rubrik\">Samma förhållande</p><p>Räkna i cm: \\(600\\) cm och \\(5\\) cm.</p><div class=\"facit-matte\">\\[\\frac{h}{180}=\\frac{5}{600}\\ \\Rightarrow\\ h=1{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,5 cm</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vertikalvinklar vid hålet: två likformiga trianglar</p><p>Strålarna från huvud och fötter korsar varandra i hålet. Personen och bilden är parallella, så trianglarna framför och bakom hålet är likformiga.</p></li><li><p class=\"facit-rubrik\">Samma enhet: \\(6\\text{ m}=600\\text{ cm}\\) och \\(1{,}8\\text{ m}=180\\text{ cm}\\)</p></li><li><p class=\"facit-rubrik\">Bildens höjd \\(h\\): \\(\\frac{h}{180}=\\frac{5}{600}\\)</p><div class=\"facit-matte\">\\[h=\\frac{180\\cdot5}{600}\\]</div><div class=\"facit-matte\">\\[h=1{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,5 cm</p></div>",
     "familj": "Bevis och tillämpningar med likformighet",
     "formaga": [
       "procedur"
@@ -50422,7 +50438,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "rättSvar": 1.5,
     "tolerans": 0,
     "svarFormat": "numeriskt",
-    "svarEnhet": "cm"
+    "svarEnhet": "cm",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.2088",
@@ -50435,9 +50452,9 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "typ": "brist i ett likformighetsbevis",
-    "t": "<p>Noah skriver: ”I trianglarna \\(ABC\\) och \\(DEF\\) är \\(\\frac{AB}{DE}=2\\) och \\(\\frac{BC}{EF}=2\\). Alltså är trianglarna likformiga.” Avgör vad som saknas i beviset.</p>",
+    "t": "<p>Noah skriver: ”I trianglarna \\(ABC\\) och \\(DEF\\) är \\(\\frac{AB}{DE}=2\\) och \\(\\frac{BC}{EF}=2\\). Därför är trianglarna likformiga.” Avgör vad som saknas i beviset.</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vad krävs</p><p>Två par sidor i samma förhållande räcker inte. Antingen måste vinklarna \\(B\\) och \\(E\\) mellan sidorna vara lika stora (SVS), eller så måste även \\(\\frac{CA}{FD}=2\\) (SSS).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Att vinkel B = vinkel E, eller att även CA/FD = 2.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två sidpar räcker bara med lika vinkel mellan dem: \\(\\angle B=\\angle E\\)</p><p>Sidorna \\(AB\\) och \\(BC\\) möts i \\(B\\), och \\(DE\\) och \\(EF\\) möts i \\(E\\) (sida–vinkel–sida).</p></li><li><p class=\"facit-rubrik\">Eller alla tre sidpar: \\(\\frac{CA}{FD}=2\\)</p><p>Då gäller sida–sida–sida.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Att vinkel B = vinkel E, eller att även CA/FD = 2.</p></div>",
     "familj": "Visa att trianglar är likformiga",
     "formaga": [
       "resonemang",
@@ -50449,7 +50466,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "självrättning": true,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Vilka fall finns för likformighet? Vilket av dem passar bäst med två par sidor?</p>",
+    "ledtrad": "<p>Vilka likformighetsfall bygger på sidor? Vad behövs utöver två sidpar?</p>",
     "svarstyp": "alternativ",
     "rättSvar": null,
     "tolerans": null,
@@ -50462,7 +50479,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       {
         "txt": "Att vinkel A = vinkel D.",
         "ratt": false,
-        "kommentar": "Vinkeln måste ligga mellan de två sidorna, alltså B och E."
+        "kommentar": "Vinkeln måste ligga mellan de två sidorna, här B och E."
       },
       {
         "txt": "Att vinkel B = vinkel E, eller att även CA/FD = 2.",
@@ -50474,7 +50491,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
         "ratt": false,
         "kommentar": "Det är inget krav för likformighet."
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.2089",
@@ -50488,7 +50506,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "diagonalerna i en parallelltrapets",
     "t": "<p>I fyrhörningen \\(ABCD\\) är \\(AB\\) parallell med \\(DC\\). \\(AB=16\\) cm och \\(DC=10\\) cm. Diagonalerna skär varandra i \\(P\\), och diagonalen \\(AC\\) är 13 cm. Bestäm \\(PC\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 280\" role=\"img\" aria-label=\"Fyrhörning ABCD med AB parallell med DC. AB = 16 cm och DC = 10 cm. Diagonalerna AC och BD skär varandra i P.\" style=\"width:100%;max-width:400px\"><rect x=\"1\" y=\"1\" width=\"398\" height=\"278\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"48.0,205.8 352.0,205.8 257.0,74.2 67.0,74.2\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"48.0\" y1=\"205.8\" x2=\"257.0\" y2=\"74.2\" stroke=\"#2f6fca\" stroke-width=\"2.2\"/><line x1=\"352.0\" y1=\"205.8\" x2=\"67.0\" y2=\"74.2\" stroke=\"#2f6fca\" stroke-width=\"2.2\"/><text x=\"200.0\" y=\"194.8\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">16 cm</text><text x=\"162.0\" y=\"63.2\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">10 cm</text><text x=\"34.7\" y=\"217.8\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">A</text><text x=\"365.9\" y=\"216.4\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">B</text><text x=\"268.6\" y=\"69.7\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">C</text><text x=\"53.9\" y=\"71.9\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">D</text><text x=\"176.6\" y=\"146.8\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">P</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Likformiga trianglar</p><p>Trianglarna \\(APB\\) och \\(CPD\\) har lika stora vertikalvinklar vid \\(P\\), och \\(\\angle PAB=\\angle PCD\\) (alternatvinklar, eftersom \\(AB\\parallel DC\\)). De är alltså likformiga.</p></li><li><p class=\"facit-rubrik\">Längdskala</p><p>\\(\\frac{AP}{PC}=\\frac{AB}{DC}=\\frac{16}{10}\\), så \\(AC\\) delas i förhållandet \\(16:10\\).</p><div class=\"facit-matte\">\\[PC=\\frac{10}{26}\\cdot13=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 cm</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två par lika vinklar: \\(\\triangle APB\\sim\\triangle CPD\\)</p><p>Vertikalvinklarna vid \\(P\\) är lika, och \\(\\angle PAB=\\angle PCD\\) (alternatvinklar, eftersom \\(AB\\parallel DC\\)).</p></li><li><p class=\"facit-rubrik\">Motsvarande sidor: \\(\\frac{AP}{PC}=\\frac{AB}{DC}=\\frac{16}{10}\\)</p><p>\\(AC\\) delas i \\(16+10=26\\) delar, och \\(PC\\) är 10 av dem.</p></li><li><p class=\"facit-rubrik\">\\(PC=\\frac{10}{26}\\cdot13\\)</p><div class=\"facit-matte\">\\[PC=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 cm</p></div>",
     "familj": "Bevis och tillämpningar med likformighet",
     "formaga": [
       "procedur",
@@ -50500,12 +50518,13 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "självrättning": true,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Leta efter två likformiga trianglar med hörnet P. I vilket förhållande delas AC?</p>",
+    "ledtrad": "<p>Leta efter två likformiga trianglar med hörnet \\(P\\). I vilket förhållande delas \\(AC\\)?</p>",
     "svarstyp": "numeriskt",
     "rättSvar": 5,
     "tolerans": 0,
     "svarFormat": "numeriskt",
-    "svarEnhet": "cm"
+    "svarEnhet": "cm",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.2090",
@@ -50519,7 +50538,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "0/1/0",
     "typ": "area av parallelltrapets ur delningsförhållande",
     "t": "<p>I triangeln \\(ABC\\) är \\(DE\\) parallell med \\(BC\\), och \\(AD:DB=2:3\\). Arean av triangeln \\(ADE\\) är 12 cm². Bestäm arean av fyrhörningen \\(DBCE\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 280\" role=\"img\" aria-label=\"Triangel ABC med DE parallell med BC. D ligger på AB och E på AC. Fyrhörningen DBCE är skuggad.\" style=\"width:100%;max-width:400px\"><rect x=\"1\" y=\"1\" width=\"398\" height=\"278\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"126.4,121.6 85.0,232.0 315.0,232.0 218.4,121.6\" fill=\"#2f6fca\" fill-opacity=\"0.2\"/><polygon points=\"154.0,48.0 85.0,232.0 315.0,232.0\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"126.4\" y1=\"121.6\" x2=\"218.4\" y2=\"121.6\" stroke=\"#2f6fca\" stroke-width=\"2.5\"/><text x=\"150.4\" y=\"38.4\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">A</text><text x=\"73.6\" y=\"246.7\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">B</text><text x=\"327.9\" y=\"244.7\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">C</text><text x=\"113.3\" y=\"119.4\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">D</text><text x=\"230.3\" y=\"117.5\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">E</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Längdskala</p><p>\\(\\triangle ADE\\sim\\triangle ABC\\) eftersom \\(DE\\parallel BC\\). \\(AD:AB=2:5\\), så längdskalan från den stora till den lilla triangeln är \\(\\frac25\\).</p></li><li><p class=\"facit-rubrik\">Areaskala</p><div class=\"facit-matte\">\\[\\left(\\frac25\\right)^2=\\frac{4}{25}\\ \\Rightarrow\\ A_{ABC}=12\\cdot\\frac{25}{4}=75\\]</div></li><li><p class=\"facit-rubrik\">Fyrhörningen</p><div class=\"facit-matte\">\\[75-12=63\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 63 cm²</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(AD:DB=2:3\\) ger \\(AD:AB=2:5\\)</p><p>\\(\\triangle ADE\\sim\\triangle ABC\\) eftersom \\(DE\\parallel BC\\). Längdskalan från den stora till den lilla är \\(\\frac25\\).</p></li><li><p class=\"facit-rubrik\">Areaskalan \\(=\\left(\\frac25\\right)^2=\\frac{4}{25}\\)</p><div class=\"facit-matte\">\\[A_{ABC}=12\\cdot\\frac{25}{4}\\]</div><div class=\"facit-matte\">\\[A_{ABC}=75\\]</div></li><li><p class=\"facit-rubrik\">Fyrhörningen \\(DBCE\\): \\(75-12\\)</p><div class=\"facit-matte\">\\[75-12=63\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 63 cm²</p></div>",
     "familj": "Bevis och tillämpningar med likformighet",
     "formaga": [
       "problemlösning",
@@ -50531,12 +50550,13 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "självrättning": true,
     "traningsniva": 3,
     "arbetsinsats": 2,
-    "ledtrad": "<p>AD:DB = 2:3 betyder att AD är 2 delar av AB:s 5 delar. Areaskalan är längdskalan i kvadrat.</p>",
+    "ledtrad": "<p>\\(AD:DB=2:3\\) betyder att \\(AD\\) är 2 av de 5 delarna i \\(AB\\). Areaskalan är längdskalan i kvadrat.</p>",
     "svarstyp": "numeriskt",
     "rättSvar": 63,
     "tolerans": 0,
     "svarFormat": "numeriskt",
-    "svarEnhet": "cm²"
+    "svarEnhet": "cm²",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.2091",
@@ -50551,7 +50571,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "typ": "höjden där två stag korsar varandra",
     "t": "<p>Två lodräta stolpar är 4 m och 6 m höga. Ett stag går från toppen av varje stolpe till foten av den andra. På vilken höjd korsar stagen varandra?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 260\" role=\"img\" aria-label=\"Två lodräta stolpar, 4 m och 6 m höga. Stag går från toppen av varje stolpe till foten av den andra och korsar varandra i P på höjden h.\" style=\"width:100%;max-width:400px\"><rect x=\"1\" y=\"1\" width=\"398\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"90.7\" y1=\"212.0\" x2=\"90.7\" y2=\"102.7\" stroke=\"#172b3a\" stroke-width=\"4\"/><line x1=\"309.3\" y1=\"212.0\" x2=\"309.3\" y2=\"48.0\" stroke=\"#172b3a\" stroke-width=\"4\"/><line x1=\"90.7\" y1=\"102.7\" x2=\"309.3\" y2=\"212.0\" stroke=\"#2f6fca\" stroke-width=\"2\"/><line x1=\"309.3\" y1=\"48.0\" x2=\"90.7\" y2=\"212.0\" stroke=\"#2f6fca\" stroke-width=\"2\"/><line x1=\"178.1\" y1=\"146.4\" x2=\"178.1\" y2=\"212.0\" stroke=\"#d9622b\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><line x1=\"90.7\" y1=\"212.0\" x2=\"309.3\" y2=\"212.0\" stroke=\"#7a8794\" stroke-width=\"2\"/><text x=\"69.6\" y=\"162.3\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">4 m</text><text x=\"330.4\" y=\"135.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">6 m</text><circle cx=\"178.1\" cy=\"146.4\" r=\"3.5\" fill=\"#172b3a\"/><text x=\"178.1\" y=\"134.4\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">P</text><text x=\"186.3\" y=\"179.2\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#d9622b\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">h</text></svg></span>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två par likformiga trianglar</p><p>Kalla avståndet mellan stolparna \\(d\\) och avståndet från den lägre stolpen till punkten under \\(P\\) för \\(a\\). Höjden \\(h\\) och den höga stolpen ger \\(\\frac{h}{6}=\\frac{a}{d}\\). Höjden och den låga stolpen ger \\(\\frac{h}{4}=\\frac{d-a}{d}\\).</p></li><li><p class=\"facit-rubrik\">Addera</p><div class=\"facit-matte\">\\[\\frac h6+\\frac h4=\\frac ad+\\frac{d-a}{d}=1\\ \\Rightarrow\\ \\frac{5h}{12}=1\\ \\Rightarrow\\ h=2{,}4\\]</div></li><li><p class=\"facit-rubrik\">Kommentar</p><p>Höjden beror inte på avståndet mellan stolparna.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,4 m</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndet mellan stolparna \\(d\\), punkten under korsningen \\(a\\) från den låga stolpen</p></li><li><p class=\"facit-rubrik\">Stagen ger två par likformiga trianglar: \\(\\frac h6=\\frac ad\\) och \\(\\frac h4=\\frac{d-a}{d}\\)</p><p>Varje triangel har en stolpe som höjd och delar en vinkel vid marken med en mindre triangel med höjden h.</p></li><li><p class=\"facit-rubrik\">Addera: \\(\\frac h6+\\frac h4=\\frac ad+\\frac{d-a}{d}\\)</p><div class=\"facit-matte\">\\[\\frac h6+\\frac h4=1\\]</div><div class=\"facit-matte\">\\[\\frac{5h}{12}=1\\]</div><div class=\"facit-matte\">\\[h=2{,}4\\]</div></li><li><p class=\"facit-rubrik\">Avståndet \\(d\\) försvann</p><p>Höjden beror inte på avståndet mellan stolparna.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,4 m</p></div>",
     "familj": "Bevis och tillämpningar med likformighet",
     "formaga": [
       "problemlösning",
@@ -50563,12 +50583,13 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "självrättning": true,
     "traningsniva": 3,
     "arbetsinsats": 2,
-    "ledtrad": "<p>Det finns två par likformiga trianglar. Skriv h/6 och h/4 som andelar av avståndet mellan stolparna och addera.</p>",
+    "ledtrad": "<p>Det finns två par likformiga trianglar. Skriv \\(\\frac h6\\) och \\(\\frac h4\\) som andelar av avståndet mellan stolparna och addera.</p>",
     "svarstyp": "numeriskt",
     "rättSvar": 2.4,
     "tolerans": 0,
     "svarFormat": "numeriskt",
-    "svarEnhet": "m"
+    "svarEnhet": "m",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.2092",
@@ -50584,7 +50605,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "t": "<p>Avgör vilka av villkoren nedan som räcker för att trianglarna \\(ABC\\) och \\(DEF\\) ska vara likformiga med \\(A\\leftrightarrow D\\), \\(B\\leftrightarrow E\\) och \\(C\\leftrightarrow F\\).</p>",
     "visaAlternativ": true,
     "kgInstruktion": "Välj alla alternativ som stämmer.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Likformighetsfallen</p><p>Två par lika stora vinklar räcker (VV). Tre par sidor i samma förhållande räcker (SSS). Två par sidor och en vinkel som inte ligger mellan dem räcker inte, och inte heller ett enda par lika långa sidor.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Villkoren VV och SSS.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkel–vinkel: \\(\\angle A=\\angle D\\) och \\(\\angle B=\\angle E\\) räcker</p></li><li><p class=\"facit-rubrik\">Sida–sida–sida: \\(\\frac{AB}{DE}=\\frac{BC}{EF}=\\frac{CA}{FD}\\) räcker</p></li><li><p class=\"facit-rubrik\">\\(\\frac{AB}{DE}=\\frac{BC}{EF}\\) och \\(\\angle C=\\angle F\\) räcker inte</p><p>Vinkeln \\(C\\) ligger inte mellan sidorna \\(AB\\) och \\(BC\\). Det skulle ha behövts \\(\\angle B=\\angle E\\).</p></li><li><p class=\"facit-rubrik\">\\(AB=DE\\) räcker inte</p><p>Ett enda sidpar säger ingenting om formen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Villkoren ∠A = ∠D och ∠B = ∠E (VV) och AB/DE = BC/EF = CA/FD (SSS).</p></div>",
     "familj": "Visa att trianglar är likformiga",
     "formaga": [
       "begrepp",
@@ -50621,7 +50642,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
         "ratt": false,
         "kommentar": "Ett par lika långa sidor säger inget om formen."
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.2093",
@@ -50635,7 +50657,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "vinklar ändras inte vid likformighet",
     "t": "<p>Triangeln \\(DEF\\) är en förstoring av triangeln \\(ABC\\) med längdskalan 1,5, där \\(A\\leftrightarrow D\\). Vinkeln \\(A\\) är \\(40^\\circ\\). Bestäm vinkeln \\(D\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Motsvarande vinklar</p><p>Vid en förstoring blir sidorna längre, men vinklarna är oförändrade. Motsvarande vinklar i likformiga trianglar är lika stora.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(40^\\circ\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinklarna ändras inte vid en förstoring: \\(\\angle D=\\angle A\\)</p><p>Sidorna blir 1,5 gånger längre, men formen är densamma.</p><div class=\"facit-matte\">\\[\\angle D=40^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(40^\\circ\\)</p></div>",
     "familj": "Bevis och tillämpningar med likformighet",
     "formaga": [
       "begrepp"
@@ -50651,7 +50673,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "rättSvar": 40,
     "tolerans": 0,
     "svarFormat": "numeriskt",
-    "svarEnhet": "°"
+    "svarEnhet": "°",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.2094",
@@ -50665,7 +50688,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "motsvarande sida ur två givna sidor",
     "t": "<p>Trianglarna \\(ABC\\) och \\(DEF\\) är likformiga med \\(A\\leftrightarrow D\\), \\(B\\leftrightarrow E\\) och \\(C\\leftrightarrow F\\). \\(AB=4\\) cm, \\(DE=10\\) cm och \\(BC=5{,}2\\) cm. Bestäm \\(EF\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Längdskala</p><div class=\"facit-matte\">\\[\\frac{DE}{AB}=\\frac{10}{4}=2{,}5\\]</div></li><li><p class=\"facit-rubrik\">Motsvarande sida</p><div class=\"facit-matte\">\\[EF=2{,}5\\cdot5{,}2=13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 13 cm</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Längdskalan: \\(\\frac{DE}{AB}=\\frac{10}{4}\\)</p><div class=\"facit-matte\">\\[\\frac{10}{4}=2{,}5\\]</div></li><li><p class=\"facit-rubrik\">\\(EF\\) motsvarar \\(BC\\): \\(EF=2{,}5\\cdot BC\\)</p><div class=\"facit-matte\">\\[EF=2{,}5\\cdot5{,}2\\]</div><div class=\"facit-matte\">\\[EF=13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 13 cm</p></div>",
     "familj": "Bevis och tillämpningar med likformighet",
     "formaga": [
       "procedur",
@@ -50677,12 +50700,13 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "självrättning": true,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Hur många gånger längre är DE än AB?</p>",
+    "ledtrad": "<p>Hur många gånger längre är \\(DE\\) än \\(AB\\)?</p>",
     "svarstyp": "numeriskt",
     "rättSvar": 13,
     "tolerans": 0,
     "svarFormat": "numeriskt",
-    "svarEnhet": "cm"
+    "svarEnhet": "cm",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.2095",
@@ -50696,7 +50720,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "vinkel vid höjden i rätvinklig triangel",
     "t": "<p>Triangeln \\(ABC\\) är rätvinklig vid \\(C\\), och \\(CD\\) är höjden mot \\(AB\\). Vinkeln \\(B\\) är \\(37^\\circ\\). Bestäm vinkeln \\(x=\\angle ACD\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 280\" role=\"img\" aria-label=\"Rätvinklig triangel ABC med rät vinkel vid C och höjden CD mot AB. Vinkeln vid B är 37 grader och vinkeln ACD är x.\" style=\"width:100%;max-width:400px\"><rect x=\"1\" y=\"1\" width=\"398\" height=\"278\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"48.0,213.1 352.0,213.1 158.1,66.9\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"158.1\" y1=\"66.9\" x2=\"158.1\" y2=\"213.1\" stroke=\"#2f6fca\" stroke-width=\"2.2\"/><polyline points=\"150.3,77.3 160.7,85.1 168.5,74.8\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><polyline points=\"171.1,213.1 171.1,200.1 158.1,200.1\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><path d=\"M 318.0 213.1 A 34 34 0 0 1 324.8 192.6\" fill=\"none\" stroke=\"#d9622b\" stroke-width=\"1.8\"/><text x=\"305.5\" y=\"202.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#d9622b\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">37°</text><path d=\"M 137.6 94.1 A 34 34 0 0 0 158.1 100.9\" fill=\"none\" stroke=\"#d9622b\" stroke-width=\"1.8\"/><text x=\"142.6\" y=\"118.4\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#d9622b\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">x</text><text x=\"33.6\" y=\"222.1\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">A</text><text x=\"366.7\" y=\"221.2\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">B</text><text x=\"155.3\" y=\"57.2\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">C</text><text x=\"150.6\" y=\"231.1\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">D</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkeln A</p><div class=\"facit-matte\">\\[\\angle A=90^\\circ-37^\\circ=53^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Triangeln ADC</p><p>Triangeln \\(ADC\\) är rätvinklig vid \\(D\\).</p><div class=\"facit-matte\">\\[x=90^\\circ-53^\\circ=37^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Slutsats</p><p>\\(\\angle ACD=\\angle B\\). Därför är trianglarna \\(ADC\\) och \\(ACB\\) likformiga (VV).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(37^\\circ\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkeln \\(A\\) i \\(\\triangle ABC\\): \\(90^\\circ-37^\\circ\\)</p><div class=\"facit-matte\">\\[\\angle A=53^\\circ\\]</div></li><li><p class=\"facit-rubrik\">\\(\\triangle ADC\\) är rätvinklig vid \\(D\\): \\(x=90^\\circ-\\angle A\\)</p><div class=\"facit-matte\">\\[x=90^\\circ-53^\\circ\\]</div><div class=\"facit-matte\">\\[x=37^\\circ\\]</div><p>\\(\\angle ACD=\\angle B\\), så trianglarna \\(ADC\\) och \\(ACB\\) har två par lika vinklar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(37^\\circ\\)</p></div>",
     "familj": "Bevis och tillämpningar med likformighet",
     "formaga": [
       "procedur",
@@ -50708,12 +50732,13 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "självrättning": true,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Räkna först ut vinkeln A. Använd sedan att triangeln ADC är rätvinklig.</p>",
+    "ledtrad": "<p>Räkna först ut vinkeln \\(A\\). Använd sedan att triangeln \\(ADC\\) är rätvinklig.</p>",
     "svarstyp": "numeriskt",
     "rättSvar": 37,
     "tolerans": 0,
     "svarFormat": "numeriskt",
-    "svarEnhet": "°"
+    "svarEnhet": "°",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.2096",
@@ -54808,7 +54833,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "typ": "arean exakt när höjden delar hypotenusan i 6 och 4",
     "t": "<p>Beräkna arean av den rätvinkliga triangeln \\(ABC\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 260\" role=\"img\" aria-label=\"En rätvinklig triangel ABC med den räta vinkeln vid C. Höjden från C mot AB är streckad och delar AB i delarna 6 och 4.\" style=\"width:100%;max-width:400px\"><rect x=\"1\" y=\"1\" width=\"398\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"48.0,204.5 352.0,204.5 230.4,55.5\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"230.4\" y1=\"55.5\" x2=\"230.4\" y2=\"204.5\" stroke=\"#7a8794\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><polyline points=\"220.3,63.8 228.6,73.8 238.6,65.6\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><polyline points=\"243.4,204.5 243.4,191.5 230.4,191.5\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><text x=\"139.2\" y=\"193.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">6</text><text x=\"291.2\" y=\"193.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">4</text><text x=\"33.4\" y=\"212.7\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">A</text><text x=\"366.5\" y=\"213.4\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">B</text><text x=\"232.4\" y=\"45.7\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">C</text></svg></span>",
     "kgInstruktion": "Svara exakt.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två likformiga deltrianglar</p><p>Höjden \\(h\\) delar triangeln i två trianglar som båda är likformiga med \\(ABC\\), och därmed med varandra.</p><div class=\"facit-matte\">\\[\\frac{h}{6}=\\frac{4}{h}\\ \\Rightarrow\\ h^2=24\\ \\Rightarrow\\ h=2\\sqrt6\\]</div></li><li><p class=\"facit-rubrik\">Arean</p><div class=\"facit-matte\">\\[\\frac{(6+4)\\cdot2\\sqrt6}{2}=10\\sqrt6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(10\\sqrt6\\) a.e.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Höjden \\(h\\) ger två likformiga trianglar: \\(\\frac h6=\\frac4h\\)</p><p>Båda deltrianglarna är likformiga med \\(ABC\\) och därmed med varandra. \\(h\\) ligger mot den lika stora vinkeln i den ena och intill den i den andra.</p></li><li><p class=\"facit-rubrik\">Multiplicera korsvis: \\(h^2=6\\cdot4\\)</p><div class=\"facit-matte\">\\[h^2=24\\]</div><div class=\"facit-matte\">\\[h=\\sqrt{24}=2\\sqrt6\\]</div></li><li><p class=\"facit-rubrik\">Arean: \\(\\frac{\\text{bas}\\cdot\\text{höjd}}{2}\\) med basen \\(6+4\\)</p><div class=\"facit-matte\">\\[\\frac{10\\cdot2\\sqrt6}{2}=10\\sqrt6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(10\\sqrt6\\) a.e.</p></div>",
     "familj": "Bevis och tillämpningar med likformighet",
     "formaga": [
       "problemlösning",
@@ -54820,11 +54845,12 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "självrättning": true,
     "traningsniva": 5,
     "arbetsinsats": 3,
-    "ledtrad": "<p>Kalla höjden h. Vilka två trianglar är likformiga, och vilka sidor motsvarar varandra?</p>",
+    "ledtrad": "<p>Kalla höjden \\(h\\). Vilka två trianglar är likformiga, och vilka sidor motsvarar varandra?</p>",
     "svarstyp": "uttryck",
     "rättSvar": "10*sqrt(6)",
     "tolerans": null,
-    "svarFormat": "uttryck"
+    "svarFormat": "uttryck",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.2172",
@@ -54892,7 +54918,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "typ": "kvoten AB/AQ i en rektangel",
     "t": "<p>Figuren visar rektangeln \\(ABCD\\) och en punkt \\(P\\) på sidan \\(BC\\). När sträckorna \\(DP\\) och \\(AB\\) förlängs skär de varandra i punkten \\(Q\\). \\(BP=a\\) och \\(PC=2a\\). Bestäm \\(\\frac{AB}{AQ}\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 250\" role=\"img\" aria-label=\"Rektangeln ABCD med punkten P på sidan BC. Sträckan DP förlängd möter förlängningen av AB i punkten Q.\" style=\"width:100%;max-width:440px\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"248\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"66.0,202.0 271.3,202.0 271.3,48.0 66.0,48.0\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"66.0\" y1=\"48.0\" x2=\"374.0\" y2=\"202.0\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"271.3\" y1=\"202.0\" x2=\"374.0\" y2=\"202.0\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"52.0\" y=\"212.4\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">A</text><text x=\"281.1\" y=\"218.4\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">B</text><text x=\"278.5\" y=\"39.8\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">C</text><text x=\"53.2\" y=\"45.2\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">D</text><text x=\"288.1\" y=\"152.1\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">P</text><text x=\"388.0\" y=\"212.4\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">Q</text></svg></span>",
     "kgInstruktion": "Svara exakt.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Likformiga trianglar</p><p>Trianglarna \\(PBQ\\) och \\(PCD\\) har lika stora vertikalvinklar vid \\(P\\), och båda har en rät vinkel (vid \\(B\\) respektive \\(C\\)). De är alltså likformiga.</p></li><li><p class=\"facit-rubrik\">Sträckan BQ</p><div class=\"facit-matte\">\\[\\frac{BQ}{CD}=\\frac{BP}{PC}=\\frac{a}{2a}=\\frac12\\ \\Rightarrow\\ BQ=\\frac12AB\\]</div></li><li><p class=\"facit-rubrik\">Kvoten</p><div class=\"facit-matte\">\\[AQ=AB+BQ=\\frac32AB\\ \\Rightarrow\\ \\frac{AB}{AQ}=\\frac23\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac23\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två par lika vinklar: \\(\\triangle PBQ\\sim\\triangle PCD\\)</p><p>Vertikalvinklarna vid \\(P\\) är lika, och båda trianglarna har en rät vinkel, vid \\(B\\) respektive \\(C\\).</p></li><li><p class=\"facit-rubrik\">Motsvarande sidor: \\(\\frac{BQ}{CD}=\\frac{BP}{PC}\\)</p><div class=\"facit-matte\">\\[\\frac{BQ}{CD}=\\frac{a}{2a}=\\frac12\\]</div><p>\\(CD=AB\\) i rektangeln, så \\(BQ=\\frac12AB\\).</p></li><li><p class=\"facit-rubrik\">\\(AQ=AB+BQ\\)</p><div class=\"facit-matte\">\\[AQ=\\frac32AB\\]</div><div class=\"facit-matte\">\\[\\frac{AB}{AQ}=\\frac23\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac23\\)</p></div>",
     "familj": "Bevis och tillämpningar med likformighet",
     "formaga": [
       "problemlösning",
@@ -54904,11 +54930,12 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "självrättning": true,
     "traningsniva": 5,
     "arbetsinsats": 3,
-    "ledtrad": "<p>Leta efter två likformiga trianglar med hörnet P. Hur lång är BQ jämfört med AB?</p>",
+    "ledtrad": "<p>Leta efter två likformiga trianglar med hörnet \\(P\\). Hur lång är \\(BQ\\) jämfört med \\(AB\\)?</p>",
     "svarstyp": "uttryck",
     "rättSvar": "2/3",
     "tolerans": null,
-    "svarFormat": "bråk"
+    "svarFormat": "bråk",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1229",

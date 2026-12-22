@@ -59607,7 +59607,7 @@ window.BANK2 = [
   "niva": "E",
   "poang": "(1/0/0)",
   "typ": "Keplers tredje lag för en röd dvärg",
-  "t": "<p>Keplers tredje lag i solenheter: \\(T^2=\\dfrac{a^3}{M}\\), med \\(T\\) i år, \\(a\\) i AU och \\(M\\) i solmassor.</p><p>En planet kretsar på avståndet 0,25 AU runt en röd dvärg med massan 0,50 solmassor. Bestäm omloppstiden.</p>",
+  "t": "<p>För en planet gäller \\(T^2=\\dfrac{a^3}{M}\\). Här är \\(T\\) omloppstiden i år, \\(a\\) avståndet i AU och \\(M\\) stjärnans massa i solmassor.</p><p>En planet kretsar 0,25 AU från en röd dvärg med massan 0,50 solmassor. Hur lång är planetens omloppstid?</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Keplers tredje lag: \\(T^2=\\dfrac{a^3}{M}\\), lös ut \\(T\\)</p><div class=\"facit-matte\">\\[T=\\sqrt{\\frac{0{,}25^3}{0{,}50}}\\approx0{,}1768~\\text{år}\\]</div></li><li><p class=\"facit-rubrik\">Räkna om till dygn</p><div class=\"facit-matte\">\\[T=0{,}1768\\cdot365\\approx65~\\text{dygn}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Omloppstiden är 65 dygn.</p></div>",
   "familj": "Ljuskurvor och radialhastighet i grafer",
   "formaga": [

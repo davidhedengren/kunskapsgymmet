@@ -172177,7 +172177,7 @@ window.BANK = [
     "niva": "E",
     "typ": "lastbil på färja",
     "poang": "(1/0/0)",
-    "t": "<p>En färja med raka, vertikala sidor och arean 6,00 m × 4,00 m vid vattenytan sjunker 4,00 cm när en lastbil kör på. Bestäm lastbilens massa.</p>",
+    "t": "<p>En rektangulär färja har raka, vertikala sidor. Vid vattenytan är den 6,00 m lång och 4,00 m bred. När en lastbil kör ombord sjunker färjan 4,00 cm djupare i vattnet. Hur stor är lastbilens massa?</p>",
     "kgInstruktion": "Densitet: vatten 1 000 kg/m³.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Extra undanträngd volym: \\(\\Delta V=A\\cdot\\Delta h\\)</p><div class=\"facit-matte\">\\[\\Delta V=6{,}00\\cdot4{,}00\\cdot0{,}0400=0{,}960\\ \\mathrm{m^3}\\]</div></li><li><p class=\"facit-rubrik\">Lastbilen har samma massa som det extra vattnet: \\(m=\\rho\\Delta V\\)</p><div class=\"facit-matte\">\\[m=1000\\cdot0{,}960=960\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(960\\,\\mathrm{kg}\\).</p></div>",
     "id": "6.489",

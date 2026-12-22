@@ -12384,7 +12384,26 @@ function facitSvarsrad(t){
     .map(r=>r[1].replace(/<[^>]+>/g," ").replace(/\\(?:mathrm|text)\s*\{([^{}]*)\}/g," $1 ")
       .replace(/\{,\}/g,",").replace(/\\[(),;]|&nbsp;|[\u00a0\u2009\u202f]/g," ").replace(/[−–]/g,"-")).join(" ");
 }
-/* Riktning eller minskning skriven med ord i stället för med tecken: "3,6 m/s åt vänster" när facit är −3,6 m/s
+/* Svaret är exakt det som står på facits svarsrad, t.ex. "a^8" när rutan ber om exponenten eller "P(X<1)=1/2". */
+function arFacitsSvarsrad(anv,t,idx){
+  const rader=[...String(t?.s||"").matchAll(/<strong>\s*Svar:?\s*<\/strong>([\s\S]*?)<\/p>/g)].map(r=>r[1]);
+  const rad=rader.length===1 && !(Array.isArray(t?.rättSvar) && t.rättSvar.length>1) ? rader[0]
+    : (Array.isArray(t?.rättSvar) && rader.length===t.rättSvar.length ? rader[idx??0] : null);
+  if(rad==null) return false;
+  const norm=x=>{
+    let v=String(x).replace(/<[^>]+>/g," ").replace(/&lt;/g,"<").replace(/&gt;/g,">").replace(/&nbsp;|[\u00a0\u2009\u202f]/g," ")
+      .replace(/\\[()]|\\left|\\right|\\displaystyle|\\[,;:!]|\\q?quad/g," ").replace(/\{,\}/g,",").replace(/\\(?:mathrm|text)\s*\{([^{}]*)\}/g,"$1")
+      .replace(/\\cdot|[*⋅∙×]/g,"·").replace(/\\approx/g,"≈").replace(/\\(?:leq?)(?![a-z])/g,"≤").replace(/\\(?:geq?)(?![a-z])/g,"≥")
+      .replace(/\\lt(?![a-z])/g,"<").replace(/\\gt(?![a-z])/g,">").replace(/\\pi(?![a-z])/g,"π").replace(/[−–]/g,"-");
+    for(let i=0;i<4;i++) v=v.replace(/\\[dt]?frac\s*(\d)\s*(\d)/g,"$1/$2").replace(/\\[dt]?frac\s*\{([^{}]*)\}\s*\{([^{}]*)\}/g,"($1)/($2)").replace(/\\sqrt\s*\{([^{}]*)\}/g,"√($1)");
+    v=v.replace(/\\(sin|cos|tan|ln|lg|log)(?![a-z])/g,"$1").replace(/[{}]/g,m=>m==="{"?"(":")").replace(/\s+/g,"").replace(/(\d)\.(?=\d)/g,"$1,");
+    v=v.replace(/(^|[^a-zåäö)])\((-?[\dπ,]+|[a-z])\)/gi,"$1$2");
+    return v.replace(/^svar:/i,"").replace(/^(?:cirka|ca|≈)/i,"").replace(/[.;,]+$/,"");
+  };
+  const f=norm(rad), a=norm(anv);
+  return a.length>1 && !/\\/.test(f) && a===f;
+}
+/* Riktning, läge eller minskning skriven med ord: "1,1 m/s mot strömmen", "3,6 m/s åt vänster" när facit är −3,6 m/s
    och "8 % minskning" när facit är −8 %. Svarsraden måste själv skriva samma ord vid samma belopp.
    Ger svaret med tecken, annars null. */
 function svarMedRiktning(anv,facit,t){
@@ -12395,7 +12414,7 @@ function svarMedRiktning(anv,facit,t){
   const led=lika(facitSvarsrad(t)).split(/[;()]|[.,](?!\d)/).filter(l=>
     [...l.matchAll(/(^|[^\d,-])(\d[\d ]*(?:,\d+)?)/g)].some(m=>Math.abs(Number(m[2].replace(/ /g,"").replace(",","."))-Math.abs(f))<=0.06*Math.abs(f)));
   if(!led.length) return null;
-  const r=a.match(/^\+?(\d.*?) ((?:åt|till) (?:vänster|höger)|uppåt|nedåt|neråt|framåt|bakåt|(?:uppför|nedför|nerför) backen|(?:under|över) jämviktsläget)$/i);
+  const r=a.match(/^\+?(\d.*?) ((?:åt|till|mot|från|över|under|i|på|innanför|framför|bakom|upp|uppåt|nedåt|neråt|framåt|bakåt|inåt|utåt|uppströms|nedströms|norrut|söderut|österut|västerut|uppför|nedför|nerför|längs)(?: [a-zåäö0-9 ]+)?)$/i);
   if(r) return led.some(l=>l.includes(lika(r[2]))) ? (f<0?"-":"")+r[1] : null;
   if(f>0 || !led.some(l=>/minsk|sjunk|lägre|förlust/.test(l))) return null;
   const s=a.match(/^(?:en )?(?:minsk(?:ning|ar|at)|sjunk(?:er|it)|förlust)(?: med| på)? (?:ca |cirka )?(\d.*)$/i)
@@ -12797,6 +12816,7 @@ function delSvarRatt(anv,facit,enhet,tol,t,idx,format){
       || delSvarRattBas(anv,-Math.abs(facit),enhet,tol,t,idx,"numeriskt");
   }
   if(delSvarRattBas(anv,facit,enhet,tol,t,idx,format)) return true;
+  if(typeof arFacitsSvarsrad==="function" && arFacitsSvarsrad(anv,t,idx)) return true;
   /* "90 kr per timme" när rutans enhet är kr: godtas bara om samma "per timme" står på facits svarsrad. */
   const utanPer=typeof utanPerLed==="function" && (typeof facit==="number" || numerisktSvar(facit)) ? utanPerLed(anv,enhet,t) : null;
   if(utanPer!==null && delSvarRattBas(utanPer,facit,enhet,tol,t,idx,format)) return true;
@@ -12880,7 +12900,8 @@ function fysikVardesiffrorRatt(anv,facit,enhet,t,idx,format){
      (1,426) jämförs svaret på facits precision i stället (2026-10-26). Heltal kan vara
      exakta och behandlas som tidigare. */
   if(!Number.isInteger(facit) && facit!==0){
-    const fd=String(Math.abs(facit)).replace(/e.*$/i,"").replace(".","").replace(/^0+/,"").length;
+    /* 0,20 lagras som 0.2. Räkna alltid minst två siffror, annars godtas 0,23 för 0,20 (2026-12-22). */
+    const fd=Math.max(2,String(Math.abs(facit)).replace(/e.*$/i,"").replace(".","").replace(/^0+/,"").length);
     if(a.digits>fd){
       const v=own&&expected&&!sammaEnhetstext?a.value*own.f/expected.f:a.value;
       const e=Math.floor(Math.log10(Math.abs(facit)||1)),st=10**(e-fd+1);

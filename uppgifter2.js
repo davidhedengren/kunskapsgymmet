@@ -69272,7 +69272,7 @@ window.BANK2 = [
   "niva": "E",
   "typ": "tid mellan plattorna",
   "poang": "(1/0/0)",
-  "t": "<p>En elektron skjuts in mitt emellan två 5,0 cm långa plattor med farten \\(2{,}0\\cdot10^{7}\\) m/s parallellt med plattorna. Fältet är vinkelrätt mot plattorna. Hur lång tid är elektronen mellan plattorna?</p>",
+  "t": "<p>En elektron skjuts in mitt emellan två plattor som är 5,0 cm långa. Den har farten \\(2{,}0\\cdot10^{7}\\) m/s längs plattorna. Det elektriska fältet är vinkelrätt mot dem. Hur lång tid tar det för elektronen att passera plattorna?</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Längs plattorna är hastigheten konstant: \\(t=\\dfrac{s}{v}\\)</p><p>Den elektriska kraften verkar vinkelrätt mot plattorna.</p><div class=\"facit-matte\">\\[t=\\frac{0{,}050}{2{,}0\\cdot10^7}=2{,}5\\cdot10^{-9}\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elektronen är mellan plattorna i 2,5·10⁻⁹ s.</p></div>",
   "familj": "Laddningar som accelereras och böjs av i elektriska fält",
   "formaga": [

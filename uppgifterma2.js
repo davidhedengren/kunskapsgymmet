@@ -3665,7 +3665,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "poang": "1/0/0",
   "typ": "läsa ett antal ur en frekvenstabell",
   "t": "<p>I tabellen visas hur många husdjur eleverna i en klass har.</p><table class=\"data\" style=\"width:100%;max-width:430px;text-align:left\"><thead><tr><th scope=\"col\">Antal husdjur</th><th scope=\"col\">Antal elever</th></tr></thead><tbody><tr><td>0</td><td>5</td></tr><tr><td>1</td><td>9</td></tr><tr><td>2</td><td>4</td></tr><tr><td>3</td><td>2</td></tr></tbody></table><p>Hur många elever har inga husdjur?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av i tabellen</p><p>På raden för 0 husdjur står 5 elever.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 elever</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Raden för 0 husdjur</p><p>På raden för 0 husdjur står 5 elever.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 elever</p></div>",
   "familj": "Avläsa tabeller och diagram",
   "formaga": [
     "begrepp",
@@ -3682,7 +3682,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "svarEnhet": null,
   "traningsniva": 1,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Vilken rad gäller elever utan husdjur?</p>"
+  "ledtrad": "<p>Vilken rad gäller elever utan husdjur?</p>",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "4.308",
@@ -3697,7 +3698,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "poang": "1/0/0",
   "typ": "läsa en stolpe med en tydlig skala",
   "t": "<p>Diagrammet visar hur elever tar sig till skolan.</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"480\" height=\"385\" viewBox=\"0 0 480 385\" role=\"img\" aria-label=\"Antal elever som går, cyklar, åker buss eller åker bil till skolan\"><rect x=\"1\" y=\"1\" width=\"478\" height=\"383\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><text x=\"32.00\" y=\"28.00\" font-family=\"Arial,sans-serif\" font-size=\"19\" text-anchor=\"start\" fill=\"#172b3a\">Antal elever</text><line x1=\"65.00\" y1=\"330.00\" x2=\"445.00\" y2=\"330.00\" stroke=\"#A29EA8\" stroke-width=\"1.2\" /><text x=\"53.00\" y=\"336.00\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"end\" fill=\"#172b3a\">0</text><line x1=\"65.00\" y1=\"302.80\" x2=\"445.00\" y2=\"302.80\" stroke=\"#A29EA8\" stroke-width=\"1.2\" /><text x=\"53.00\" y=\"308.80\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"end\" fill=\"#172b3a\">2</text><line x1=\"65.00\" y1=\"275.60\" x2=\"445.00\" y2=\"275.60\" stroke=\"#A29EA8\" stroke-width=\"1.2\" /><text x=\"53.00\" y=\"281.60\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"end\" fill=\"#172b3a\">4</text><line x1=\"65.00\" y1=\"248.40\" x2=\"445.00\" y2=\"248.40\" stroke=\"#A29EA8\" stroke-width=\"1.2\" /><text x=\"53.00\" y=\"254.40\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"end\" fill=\"#172b3a\">6</text><line x1=\"65.00\" y1=\"221.20\" x2=\"445.00\" y2=\"221.20\" stroke=\"#A29EA8\" stroke-width=\"1.2\" /><text x=\"53.00\" y=\"227.20\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"end\" fill=\"#172b3a\">8</text><line x1=\"65.00\" y1=\"194.00\" x2=\"445.00\" y2=\"194.00\" stroke=\"#A29EA8\" stroke-width=\"1.2\" /><text x=\"53.00\" y=\"200.00\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"end\" fill=\"#172b3a\">10</text><line x1=\"65.00\" y1=\"166.80\" x2=\"445.00\" y2=\"166.80\" stroke=\"#A29EA8\" stroke-width=\"1.2\" /><text x=\"53.00\" y=\"172.80\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"end\" fill=\"#172b3a\">12</text><line x1=\"65.00\" y1=\"139.60\" x2=\"445.00\" y2=\"139.60\" stroke=\"#A29EA8\" stroke-width=\"1.2\" /><text x=\"53.00\" y=\"145.60\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"end\" fill=\"#172b3a\">14</text><line x1=\"65.00\" y1=\"112.40\" x2=\"445.00\" y2=\"112.40\" stroke=\"#A29EA8\" stroke-width=\"1.2\" /><text x=\"53.00\" y=\"118.40\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"end\" fill=\"#172b3a\">16</text><line x1=\"65.00\" y1=\"85.20\" x2=\"445.00\" y2=\"85.20\" stroke=\"#A29EA8\" stroke-width=\"1.2\" /><text x=\"53.00\" y=\"91.20\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"end\" fill=\"#172b3a\">18</text><line x1=\"65.00\" y1=\"58.00\" x2=\"445.00\" y2=\"58.00\" stroke=\"#A29EA8\" stroke-width=\"1.2\" /><text x=\"53.00\" y=\"64.00\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"end\" fill=\"#172b3a\">20</text><line x1=\"65.00\" y1=\"58.00\" x2=\"65.00\" y2=\"334.00\" stroke=\"#34495e\" stroke-width=\"2\" /><line x1=\"65.00\" y1=\"330.00\" x2=\"445.00\" y2=\"330.00\" stroke=\"#34495e\" stroke-width=\"2\" /><rect x=\"82.10\" y=\"221.20\" width=\"60.80\" height=\"108.80\" fill=\"#acd3ee\" stroke=\"#24485f\" stroke-width=\"1.7\" class=\"stat-bar\"/><text x=\"112.50\" y=\"359.00\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#172b3a\">Gång</text><rect x=\"177.10\" y=\"166.80\" width=\"60.80\" height=\"163.20\" fill=\"#acd3ee\" stroke=\"#24485f\" stroke-width=\"1.7\" class=\"stat-bar\"/><text x=\"207.50\" y=\"359.00\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#172b3a\">Cykel</text><rect x=\"272.10\" y=\"85.20\" width=\"60.80\" height=\"244.80\" fill=\"#acd3ee\" stroke=\"#24485f\" stroke-width=\"1.7\" class=\"stat-bar\"/><text x=\"302.50\" y=\"359.00\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#172b3a\">Buss</text><rect x=\"367.10\" y=\"248.40\" width=\"60.80\" height=\"81.60\" fill=\"#acd3ee\" stroke=\"#24485f\" stroke-width=\"1.7\" class=\"stat-bar\"/><text x=\"397.50\" y=\"359.00\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#172b3a\">Bil</text></svg></div><p>Hur många elever åker buss?</p>",
-  "s": "<div class=\"facit-v2\"><p>Stolpen för Buss når till 18 på den vertikala skalan. Varje steg på skalan är 2 elever.</p><p class=\"facit-svar\"><strong>Svar:</strong> 18 elever.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stapeln för buss</p><p>Skalan går i steg om 2 elever, och stapeln för buss når till 18.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 18 elever.</p></div>",
   "familj": "Avläsa tabeller och diagram",
   "formaga": [
     "begrepp",
@@ -3714,7 +3715,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "svarEnhet": null,
   "traningsniva": 1,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Läs rubrikerna och skalorna innan du väljer värden.</p>"
+  "ledtrad": "<p>Läs rubrikerna och skalorna innan du väljer värden.</p>",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "4.309",
@@ -3730,7 +3732,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "typ": "läsa högsta värdet i ett linjediagram",
   "t": "<p>Diagrammet visar antalet besök på ett bibliotek under fem dagar.</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"480\" height=\"310\" viewBox=\"0 0 480 310\" role=\"img\" aria-label=\"Linjediagram: Antal besök, Dag\"><rect x=\"1\" y=\"1\" width=\"478\" height=\"308\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><text x=\"32.00\" y=\"28.00\" font-family=\"Arial,sans-serif\" font-size=\"19\" text-anchor=\"start\" fill=\"#172b3a\">Antal besök</text><line x1=\"65.00\" y1=\"235.00\" x2=\"445.00\" y2=\"235.00\" stroke=\"#dbe3ea\" stroke-width=\"1\" /><text x=\"53.00\" y=\"241.00\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"end\" fill=\"#172b3a\">0</text><line x1=\"65.00\" y1=\"199.60\" x2=\"445.00\" y2=\"199.60\" stroke=\"#dbe3ea\" stroke-width=\"1\" /><text x=\"53.00\" y=\"205.60\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"end\" fill=\"#172b3a\">20</text><line x1=\"65.00\" y1=\"164.20\" x2=\"445.00\" y2=\"164.20\" stroke=\"#dbe3ea\" stroke-width=\"1\" /><text x=\"53.00\" y=\"170.20\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"end\" fill=\"#172b3a\">40</text><line x1=\"65.00\" y1=\"128.80\" x2=\"445.00\" y2=\"128.80\" stroke=\"#dbe3ea\" stroke-width=\"1\" /><text x=\"53.00\" y=\"134.80\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"end\" fill=\"#172b3a\">60</text><line x1=\"65.00\" y1=\"93.40\" x2=\"445.00\" y2=\"93.40\" stroke=\"#dbe3ea\" stroke-width=\"1\" /><text x=\"53.00\" y=\"99.40\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"end\" fill=\"#172b3a\">80</text><line x1=\"65.00\" y1=\"58.00\" x2=\"445.00\" y2=\"58.00\" stroke=\"#dbe3ea\" stroke-width=\"1\" /><text x=\"53.00\" y=\"64.00\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"end\" fill=\"#172b3a\">100</text><line x1=\"65.00\" y1=\"58.00\" x2=\"65.00\" y2=\"235.00\" stroke=\"#34495e\" stroke-width=\"2\" /><line x1=\"65.00\" y1=\"235.00\" x2=\"445.00\" y2=\"235.00\" stroke=\"#34495e\" stroke-width=\"2\" /><text x=\"65.00\" y=\"264.00\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#172b3a\">Mån</text><text x=\"160.00\" y=\"264.00\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#172b3a\">Tis</text><text x=\"255.00\" y=\"264.00\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#172b3a\">Ons</text><text x=\"350.00\" y=\"264.00\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#172b3a\">Tor</text><text x=\"445.00\" y=\"264.00\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#172b3a\">Fre</text><polyline class=\"stat-curve\" points=\"65.00,164.20 160.00,128.80 255.00,146.50 350.00,93.40 445.00,111.10\" fill=\"none\" stroke=\"#126779\" stroke-width=\"3\"/><circle class=\"stat-point\" cx=\"65.00\" cy=\"164.20\" r=\"4.5\" fill=\"#126779\"/><circle class=\"stat-point\" cx=\"160.00\" cy=\"128.80\" r=\"4.5\" fill=\"#126779\"/><circle class=\"stat-point\" cx=\"255.00\" cy=\"146.50\" r=\"4.5\" fill=\"#126779\"/><circle class=\"stat-point\" cx=\"350.00\" cy=\"93.40\" r=\"4.5\" fill=\"#126779\"/><circle class=\"stat-point\" cx=\"445.00\" cy=\"111.10\" r=\"4.5\" fill=\"#126779\"/><text x=\"255.00\" y=\"294.00\" font-family=\"Arial,sans-serif\" font-size=\"19\" text-anchor=\"middle\" fill=\"#172b3a\">Dag</text></svg></div><p>Ange vilken dag biblioteket hade flest besök.</p>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av i diagrammet</p><p>Den högsta punkten ligger vid torsdag, med 80 besök.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Torsdag</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den högsta punkten</p><p>Den högsta punkten ligger vid torsdag, med 80 besök.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Torsdag</p></div>",
   "familj": "Avläsa tabeller och diagram",
   "formaga": [
     "begrepp",
@@ -3768,7 +3770,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "ratt": false,
       "kommentar": "Den högsta punkten ligger vid torsdag, med 80 besök."
     }
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "4.310",
@@ -3894,7 +3897,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "typ": "jämföra andelar i grupper med olika storlek",
   "t": "<p>Diagrammet visar hur elever i två klasser tar sig till skolan. Klass A har 40 elever och klass B har 80 elever.</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"480\" height=\"365\" viewBox=\"0 0 480 365\" role=\"img\" aria-label=\"Klass A: 20 cyklar, 10 åker buss, 10 går. Klass B: 24 cyklar, 40 åker buss, 16 går.\"><rect x=\"1\" y=\"1\" width=\"478\" height=\"363\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><text x=\"30.00\" y=\"28.00\" font-family=\"Arial,sans-serif\" font-size=\"19\" text-anchor=\"start\" fill=\"#172b3a\">Antal elever</text><line x1=\"65.00\" y1=\"275.00\" x2=\"445.00\" y2=\"275.00\" stroke=\"#dbe3ea\" stroke-width=\"1\" /><text x=\"53.00\" y=\"281.00\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"end\" fill=\"#172b3a\">0</text><line x1=\"65.00\" y1=\"220.00\" x2=\"445.00\" y2=\"220.00\" stroke=\"#dbe3ea\" stroke-width=\"1\" /><text x=\"53.00\" y=\"226.00\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"end\" fill=\"#172b3a\">20</text><line x1=\"65.00\" y1=\"165.00\" x2=\"445.00\" y2=\"165.00\" stroke=\"#dbe3ea\" stroke-width=\"1\" /><text x=\"53.00\" y=\"171.00\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"end\" fill=\"#172b3a\">40</text><line x1=\"65.00\" y1=\"110.00\" x2=\"445.00\" y2=\"110.00\" stroke=\"#dbe3ea\" stroke-width=\"1\" /><text x=\"53.00\" y=\"116.00\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"end\" fill=\"#172b3a\">60</text><line x1=\"65.00\" y1=\"55.00\" x2=\"445.00\" y2=\"55.00\" stroke=\"#dbe3ea\" stroke-width=\"1\" /><text x=\"53.00\" y=\"61.00\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"end\" fill=\"#172b3a\">80</text><line x1=\"65.00\" y1=\"55.00\" x2=\"65.00\" y2=\"275.00\" stroke=\"#34495e\" stroke-width=\"2\" /><line x1=\"65.00\" y1=\"275.00\" x2=\"445.00\" y2=\"275.00\" stroke=\"#34495e\" stroke-width=\"2\" /><rect x=\"120.00\" y=\"220.00\" width=\"70.00\" height=\"55.00\" fill=\"#93c7dc\" stroke=\"#24485f\" stroke-width=\"1.7\" class=\"stat-stack\"/><text x=\"155.00\" y=\"253.50\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#172b3a\">20</text><rect x=\"120.00\" y=\"192.50\" width=\"70.00\" height=\"27.50\" fill=\"#eed38f\" stroke=\"#24485f\" stroke-width=\"1.7\" class=\"stat-stack\"/><text x=\"155.00\" y=\"212.25\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#172b3a\">10</text><rect x=\"120.00\" y=\"165.00\" width=\"70.00\" height=\"27.50\" fill=\"#b6d4a4\" stroke=\"#24485f\" stroke-width=\"1.7\" class=\"stat-stack\"/><text x=\"155.00\" y=\"184.75\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#172b3a\">10</text><text x=\"155.00\" y=\"304.00\" font-family=\"Arial,sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#172b3a\">A</text><rect x=\"300.00\" y=\"209.00\" width=\"70.00\" height=\"66.00\" fill=\"#93c7dc\" stroke=\"#24485f\" stroke-width=\"1.7\" class=\"stat-stack\"/><text x=\"335.00\" y=\"248.00\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#172b3a\">24</text><rect x=\"300.00\" y=\"99.00\" width=\"70.00\" height=\"110.00\" fill=\"#eed38f\" stroke=\"#24485f\" stroke-width=\"1.7\" class=\"stat-stack\"/><text x=\"335.00\" y=\"160.00\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#172b3a\">40</text><rect x=\"300.00\" y=\"55.00\" width=\"70.00\" height=\"44.00\" fill=\"#b6d4a4\" stroke=\"#24485f\" stroke-width=\"1.7\" class=\"stat-stack\"/><text x=\"335.00\" y=\"83.00\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#172b3a\">16</text><text x=\"335.00\" y=\"304.00\" font-family=\"Arial,sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#172b3a\">B</text><rect x=\"48.00\" y=\"327.00\" width=\"18.00\" height=\"18.00\" fill=\"#93c7dc\" stroke=\"#24485f\" stroke-width=\"1.7\" /><text x=\"75.00\" y=\"342.00\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"start\" fill=\"#172b3a\">Cykel</text><rect x=\"205.00\" y=\"327.00\" width=\"18.00\" height=\"18.00\" fill=\"#eed38f\" stroke=\"#24485f\" stroke-width=\"1.7\" /><text x=\"232.00\" y=\"342.00\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"start\" fill=\"#172b3a\">Buss</text><rect x=\"344.00\" y=\"327.00\" width=\"18.00\" height=\"18.00\" fill=\"#b6d4a4\" stroke=\"#24485f\" stroke-width=\"1.7\" /><text x=\"371.00\" y=\"342.00\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"start\" fill=\"#172b3a\">Gång</text></svg></div><p>a) Avgör vilken klass som har störst andel elever som cyklar.</p><p>b) Bestäm skillnaden i procentenheter mellan klassernas andelar som cyklar.</p>",
   "kgInstruktion": "Svara A eller B.",
-  "s": "<div class=\"facit-v2\"><p><strong>a)</strong></p><div class=\"facit-v2\"><p>I klass A cyklar 20 av 40 elever: \\(20/40=50\\%\\). I klass B cyklar 24 av 80: \\(24/80=30\\%\\).</p><p class=\"facit-svar\"><strong>Svar:</strong> Klass A har störst andel.</p></div><p><strong>b)</strong></p><div class=\"facit-v2\"><p>Andelarna är \\(20/40=50\\%\\) i A och \\(24/80=30\\%\\) i B. Skillnaden är \\(50-30=20\\) procentenheter.</p><p class=\"facit-svar\"><strong>Svar:</strong> 20 procentenheter.</p></div></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andelen som cyklar i varje klass</p><div class=\"facit-matte\">\\[\\text{A: }\\frac{20}{40}=0{,}50=50\\ \\%\\]</div><div class=\"facit-matte\">\\[\\text{B: }\\frac{24}{80}=0{,}30=30\\ \\%\\]</div><p>Klass B har fler elever som cyklar, men klass A har större andel.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Klass A har störst andel.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andelen som cyklar i varje klass</p><div class=\"facit-matte\">\\[\\text{A: }\\frac{20}{40}=50\\ \\%\\]</div><div class=\"facit-matte\">\\[\\text{B: }\\frac{24}{80}=30\\ \\%\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden i procentenheter: \\(50-30\\)</p><div class=\"facit-matte\">\\[50-30=20\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 procentenheter.</p></div></div></div></div>",
   "familj": "Avläsa tabeller och diagram",
   "formaga": [
     "begrepp",
@@ -3934,7 +3937,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "etikett": "a",
       "fraga": "<p>Avgör vilken klass som har störst andel elever som cyklar.</p>",
       "kgInstruktion": "Svara A eller B.",
-      "s": "<div class=\"facit-v2\"><p>I klass A cyklar 20 av 40 elever: \\(20/40=50\\%\\). I klass B cyklar 24 av 80: \\(24/80=30\\%\\).</p><p class=\"facit-svar\"><strong>Svar:</strong> Klass A har störst andel.</p></div>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andelen som cyklar i varje klass</p><div class=\"facit-matte\">\\[\\text{A: }\\frac{20}{40}=0{,}50=50\\ \\%\\]</div><div class=\"facit-matte\">\\[\\text{B: }\\frac{24}{80}=0{,}30=30\\ \\%\\]</div><p>Klass B har fler elever som cyklar, men klass A har större andel.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Klass A har störst andel.</p></div>",
       "ledtrad": "<p>Jämför andelen i varje klass. Klasserna har olika många elever.</p>",
       "niva": "E",
       "poang": "1/0/0",
@@ -3944,7 +3947,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     {
       "etikett": "b",
       "fraga": "<p>Bestäm skillnaden i procentenheter mellan klassernas andelar som cyklar.</p>",
-      "s": "<div class=\"facit-v2\"><p>Andelarna är \\(20/40=50\\%\\) i A och \\(24/80=30\\%\\) i B. Skillnaden är \\(50-30=20\\) procentenheter.</p><p class=\"facit-svar\"><strong>Svar:</strong> 20 procentenheter.</p></div>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andelen som cyklar i varje klass</p><div class=\"facit-matte\">\\[\\text{A: }\\frac{20}{40}=50\\ \\%\\]</div><div class=\"facit-matte\">\\[\\text{B: }\\frac{24}{80}=30\\ \\%\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden i procentenheter: \\(50-30\\)</p><div class=\"facit-matte\">\\[50-30=20\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 procentenheter.</p></div>",
       "ledtrad": "<p>Beräkna cyklisternas andel i varje klass och dra den mindre andelen från den större.</p>",
       "niva": "E",
       "poang": "1/0/0",
@@ -3956,7 +3959,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "a",
     "b"
   ],
-  "svarsstruktur": "ordnad"
+  "svarsstruktur": "ordnad",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "4.313",
@@ -4003,7 +4007,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "poang": "1/0/0",
   "typ": "summera frekvenser i ett histogram",
   "t": "<p>Histogrammet visar väntetider i hela minuter vid en vårdcentral.</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"480\" height=\"310\" viewBox=\"0 0 480 310\" role=\"img\" aria-label=\"Diagram över antal väntetider för 0–4, 5–9, 10–14, 15–19\"><rect x=\"1\" y=\"1\" width=\"478\" height=\"308\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><text x=\"32.00\" y=\"28.00\" font-family=\"Arial,sans-serif\" font-size=\"19\" text-anchor=\"start\" fill=\"#172b3a\">Antal väntetider</text><line x1=\"65.00\" y1=\"235.00\" x2=\"445.00\" y2=\"235.00\" stroke=\"#dbe3ea\" stroke-width=\"1\" /><text x=\"53.00\" y=\"241.00\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"end\" fill=\"#172b3a\">0</text><line x1=\"65.00\" y1=\"205.50\" x2=\"445.00\" y2=\"205.50\" stroke=\"#dbe3ea\" stroke-width=\"1\" /><text x=\"53.00\" y=\"211.50\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"end\" fill=\"#172b3a\">2</text><line x1=\"65.00\" y1=\"176.00\" x2=\"445.00\" y2=\"176.00\" stroke=\"#dbe3ea\" stroke-width=\"1\" /><text x=\"53.00\" y=\"182.00\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"end\" fill=\"#172b3a\">4</text><line x1=\"65.00\" y1=\"146.50\" x2=\"445.00\" y2=\"146.50\" stroke=\"#dbe3ea\" stroke-width=\"1\" /><text x=\"53.00\" y=\"152.50\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"end\" fill=\"#172b3a\">6</text><line x1=\"65.00\" y1=\"117.00\" x2=\"445.00\" y2=\"117.00\" stroke=\"#dbe3ea\" stroke-width=\"1\" /><text x=\"53.00\" y=\"123.00\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"end\" fill=\"#172b3a\">8</text><line x1=\"65.00\" y1=\"87.50\" x2=\"445.00\" y2=\"87.50\" stroke=\"#dbe3ea\" stroke-width=\"1\" /><text x=\"53.00\" y=\"93.50\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"end\" fill=\"#172b3a\">10</text><line x1=\"65.00\" y1=\"58.00\" x2=\"445.00\" y2=\"58.00\" stroke=\"#dbe3ea\" stroke-width=\"1\" /><text x=\"53.00\" y=\"64.00\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"end\" fill=\"#172b3a\">12</text><line x1=\"65.00\" y1=\"58.00\" x2=\"65.00\" y2=\"239.00\" stroke=\"#34495e\" stroke-width=\"2\" /><line x1=\"65.00\" y1=\"235.00\" x2=\"445.00\" y2=\"235.00\" stroke=\"#34495e\" stroke-width=\"2\" /><rect x=\"65.00\" y=\"146.50\" width=\"95.00\" height=\"88.50\" fill=\"#acd3ee\" stroke=\"#24485f\" stroke-width=\"1.7\" class=\"stat-bar\"/><text x=\"112.50\" y=\"264.00\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#172b3a\">0–4</text><rect x=\"160.00\" y=\"87.50\" width=\"95.00\" height=\"147.50\" fill=\"#acd3ee\" stroke=\"#24485f\" stroke-width=\"1.7\" class=\"stat-bar\"/><text x=\"207.50\" y=\"264.00\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#172b3a\">5–9</text><rect x=\"255.00\" y=\"117.00\" width=\"95.00\" height=\"118.00\" fill=\"#acd3ee\" stroke=\"#24485f\" stroke-width=\"1.7\" class=\"stat-bar\"/><text x=\"302.50\" y=\"264.00\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#172b3a\">10–14</text><rect x=\"350.00\" y=\"176.00\" width=\"95.00\" height=\"59.00\" fill=\"#acd3ee\" stroke=\"#24485f\" stroke-width=\"1.7\" class=\"stat-bar\"/><text x=\"397.50\" y=\"264.00\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#172b3a\">15–19</text><text x=\"255.00\" y=\"294.00\" font-family=\"Arial,sans-serif\" font-size=\"19\" text-anchor=\"middle\" fill=\"#172b3a\">Väntetid (min)</text></svg></div><p>Hur många av väntetiderna är kortare än 10 minuter?</p>",
-  "s": "<div class=\"facit-v2\"><p>Väntetiderna 0–4 och 5–9 minuter är kortare än 10 minuter. Deras antal är 6 respektive 10.</p><p class=\"facit-svar\"><strong>Svar:</strong> 6 + 10 = 16 väntetider.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kortare än 10 minuter: grupperna 0–4 och 5–9</p><p>Staplarna för de två grupperna visar 6 och 10 väntetider.</p></li><li><p class=\"facit-rubrik\">Addera: \\(6+10\\)</p><div class=\"facit-matte\">\\[6+10=16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 16 väntetider.</p></div>",
   "familj": "Avläsa tabeller och diagram",
   "formaga": [
     "begrepp",
@@ -4020,7 +4024,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "svarEnhet": null,
   "traningsniva": 2,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Vilka av intervallen ligger helt under 10 minuter?</p>"
+  "ledtrad": "<p>Vilka av intervallen ligger helt under 10 minuter?</p>",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "4.315",
@@ -4181,7 +4186,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "typ": "granska ett diagram med avklippt skala",
   "t": "<p>Diagrammet visar en butiks försäljning. Butiken säger att försäljningen mer än fördubblades från april till maj.</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"480\" height=\"310\" viewBox=\"0 0 480 310\" role=\"img\" aria-label=\"Diagram över antal sålda cyklar för April, Maj\"><rect x=\"1\" y=\"1\" width=\"478\" height=\"308\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><text x=\"32.00\" y=\"28.00\" font-family=\"Arial,sans-serif\" font-size=\"19\" text-anchor=\"start\" fill=\"#172b3a\">Antal sålda cyklar</text><line x1=\"65.00\" y1=\"235.00\" x2=\"445.00\" y2=\"235.00\" stroke=\"#dbe3ea\" stroke-width=\"1\" /><text x=\"53.00\" y=\"241.00\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"end\" fill=\"#172b3a\">90</text><line x1=\"65.00\" y1=\"190.75\" x2=\"445.00\" y2=\"190.75\" stroke=\"#dbe3ea\" stroke-width=\"1\" /><text x=\"53.00\" y=\"196.75\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"end\" fill=\"#172b3a\">100</text><line x1=\"65.00\" y1=\"146.50\" x2=\"445.00\" y2=\"146.50\" stroke=\"#dbe3ea\" stroke-width=\"1\" /><text x=\"53.00\" y=\"152.50\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"end\" fill=\"#172b3a\">110</text><line x1=\"65.00\" y1=\"102.25\" x2=\"445.00\" y2=\"102.25\" stroke=\"#dbe3ea\" stroke-width=\"1\" /><text x=\"53.00\" y=\"108.25\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"end\" fill=\"#172b3a\">120</text><line x1=\"65.00\" y1=\"58.00\" x2=\"445.00\" y2=\"58.00\" stroke=\"#dbe3ea\" stroke-width=\"1\" /><text x=\"53.00\" y=\"64.00\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"end\" fill=\"#172b3a\">130</text><line x1=\"65.00\" y1=\"58.00\" x2=\"65.00\" y2=\"239.00\" stroke=\"#34495e\" stroke-width=\"2\" /><line x1=\"65.00\" y1=\"235.00\" x2=\"445.00\" y2=\"235.00\" stroke=\"#34495e\" stroke-width=\"2\" /><rect x=\"99.20\" y=\"190.75\" width=\"121.60\" height=\"44.25\" fill=\"#acd3ee\" stroke=\"#24485f\" stroke-width=\"1.7\" class=\"stat-bar\"/><text x=\"160.00\" y=\"264.00\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#172b3a\">April</text><rect x=\"289.20\" y=\"102.25\" width=\"121.60\" height=\"132.75\" fill=\"#acd3ee\" stroke=\"#24485f\" stroke-width=\"1.7\" class=\"stat-bar\"/><text x=\"350.00\" y=\"264.00\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#172b3a\">Maj</text><line x1=\"61.00\" y1=\"242.00\" x2=\"69.00\" y2=\"250.00\" stroke=\"#34495e\" stroke-width=\"2\" /><line x1=\"61.00\" y1=\"250.00\" x2=\"69.00\" y2=\"258.00\" stroke=\"#34495e\" stroke-width=\"2\" /></svg></div><p>Avgör vilken slutsats som är riktig.</p>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2\"><p>Skalan börjar vid 90, så stolparnas synliga höjder kan inte jämföras som hela antalet cyklar. Försäljningen ökade från 100 till 120 cyklar.</p><p>\\[\\frac{120-100}{100}\\cdot100=20\\%.\\]</p><p class=\"facit-svar\"><strong>Svar:</strong> Försäljningen ökade med 20 %, inte till mer än det dubbla.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skalan börjar vid 90, inte vid 0</p><p>Stolparnas synliga höjder kan därför inte jämföras direkt. Läs av värdena: 100 cyklar i april och 120 cyklar i maj.</p></li><li><p class=\"facit-rubrik\">Förändringen i procent: \\(\\dfrac{120-100}{100}\\)</p><div class=\"facit-matte\">\\[\\frac{120-100}{100}=\\frac{20}{100}\\]</div><div class=\"facit-matte\">\\[0{,}20=20\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Butiken har fel: försäljningen ökade med 20 %.</p></div>",
   "familj": "Avläsa tabeller och diagram",
   "formaga": [
     "begrepp"
@@ -4211,14 +4216,15 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     {
       "txt": "Butiken har fel: försäljningen ökade med 40 %.",
       "ratt": false,
-      "kommentar": "Försäljningen ökade från 100 till 120, alltså med 20 %."
+      "kommentar": "Försäljningen ökade från 100 till 120, det vill säga med 20 %."
     },
     {
       "txt": "Butiken har rätt: försäljningen ökade med 200 %.",
       "ratt": false,
       "kommentar": "En ökning med 200 % hade betytt 300 sålda."
     }
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "4.319",
@@ -4267,7 +4273,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "typ": "jämföra gruppvis och sammanlagd andel",
   "t": "<p>Två grupper går ett kort eller ett långt utbildningspass. Varje deltagare går bara ett pass.</p><table class=\"data\" style=\"width:100%;max-width:430px;text-align:left\"><thead><tr><th scope=\"col\">Grupp</th><th scope=\"col\">Pass</th><th scope=\"col\">Deltagare</th><th scope=\"col\">Klara</th></tr></thead><tbody><tr><td>A</td><td>Kort</td><td>10</td><td>9</td></tr><tr><td>A</td><td>Långt</td><td>20</td><td>12</td></tr><tr><td>B</td><td>Kort</td><td>40</td><td>32</td></tr><tr><td>B</td><td>Långt</td><td>2</td><td>1</td></tr></tbody></table><p>A har större andel klara i vart och ett av passen. Avgör om A också har störst andel när båda passen räknas ihop. Motivera ditt svar.</p>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2\"><p>I A blir \\(9+12=21\\) av \\(10+20=30\\) klara: \\(21/30=70\\%\\).</p><p>I B blir \\(32+1=33\\) av \\(40+2=42\\) klara: \\(33/42\\approx78{,}6\\%\\).</p><p>B har större andel deltagare i det korta passet, där fler blir klara i båda grupperna. Antalet deltagare avgör hur grupperna ska vägas samman.</p><p class=\"facit-svar\"><strong>Svar:</strong> Nej, B har störst andel totalt.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grupp A totalt: \\(\\dfrac{9+12}{10+20}\\)</p><div class=\"facit-matte\">\\[\\frac{21}{30}=0{,}70=70\\ \\%\\]</div></li><li><p class=\"facit-rubrik\">Grupp B totalt: \\(\\dfrac{32+1}{40+2}\\)</p><div class=\"facit-matte\">\\[\\frac{33}{42}\\approx0{,}786\\approx79\\ \\%\\]</div></li><li><p class=\"facit-rubrik\">Grupperna har olika många i varje pass</p><p>B har nästan alla deltagare i det korta passet, där fler blir klara. Därför får B större andel totalt, trots att A är bättre i båda passen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, B har cirka 79 % klara totalt, medan A har 70 %.</p></div>",
   "familj": "Avläsa tabeller och diagram",
   "formaga": [
     "begrepp",
@@ -4279,7 +4285,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "spel": true,
   "självrättning": true,
   "svarstyp": "alternativ",
-  "rättSvar": "Nej, B har ungefär 79 % klara totalt, medan A har 70 %.",
+  "rättSvar": "Nej, B har cirka 79 % klara totalt, medan A har 70 %.",
   "tolerans": null,
   "svarFormat": "kort_text",
   "svarEnhet": null,
@@ -4290,10 +4296,10 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     {
       "txt": "Ja, A är högst i varje pass och därför också totalt.",
       "ratt": false,
-      "kommentar": "A har bara 21 av 30 klara, alltså 70 %. B har 33 av 42, ungefär 79 %."
+      "kommentar": "A har bara 21 av 30 klara, det vill säga 70 %. B har 33 av 42, cirka 79 %."
     },
     {
-      "txt": "Nej, B har ungefär 79 % klara totalt, medan A har 70 %.",
+      "txt": "Nej, B har cirka 79 % klara totalt, medan A har 70 %.",
       "ratt": true
     },
     {
@@ -4304,9 +4310,10 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     {
       "txt": "Grupperna har samma andel klara totalt.",
       "ratt": false,
-      "kommentar": "A har 70 % och B ungefär 79 % klara totalt."
+      "kommentar": "A har 70 % och B cirka 79 % klara totalt."
     }
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "4.321",
@@ -18160,7 +18167,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "niva": "E",
   "poang": "1/0/0",
   "t": "<p>Klass 2B röstade om vilken frukt som ska serveras på friluftsdagen. Stapeldiagrammet visar resultatet.</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"440\" height=\"280\" viewBox=\"0 0 440 280\" role=\"img\" aria-label=\"Stapeldiagram: äpple 9, banan 6, päron 3, apelsin 8 röster\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"278\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"56.0\" y1=\"224.0\" x2=\"424.0\" y2=\"224.0\" stroke=\"#e5eaf0\" stroke-width=\"1\"/><text x=\"48.0\" y=\"229.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#5b6773\">0</text><line x1=\"56.0\" y1=\"183.2\" x2=\"424.0\" y2=\"183.2\" stroke=\"#e5eaf0\" stroke-width=\"1\"/><text x=\"48.0\" y=\"188.2\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#5b6773\">2</text><line x1=\"56.0\" y1=\"142.4\" x2=\"424.0\" y2=\"142.4\" stroke=\"#e5eaf0\" stroke-width=\"1\"/><text x=\"48.0\" y=\"147.4\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#5b6773\">4</text><line x1=\"56.0\" y1=\"101.6\" x2=\"424.0\" y2=\"101.6\" stroke=\"#e5eaf0\" stroke-width=\"1\"/><text x=\"48.0\" y=\"106.6\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#5b6773\">6</text><line x1=\"56.0\" y1=\"60.8\" x2=\"424.0\" y2=\"60.8\" stroke=\"#e5eaf0\" stroke-width=\"1\"/><text x=\"48.0\" y=\"65.8\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#5b6773\">8</text><line x1=\"56.0\" y1=\"20.0\" x2=\"424.0\" y2=\"20.0\" stroke=\"#e5eaf0\" stroke-width=\"1\"/><text x=\"48.0\" y=\"25.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#5b6773\">10</text><rect x=\"72.6\" y=\"40.4\" width=\"58.9\" height=\"183.6\" fill=\"#d9ecf2\" stroke=\"#216d87\" stroke-width=\"1.5\"/><text x=\"102.0\" y=\"244.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">äpple</text><rect x=\"164.6\" y=\"101.6\" width=\"58.9\" height=\"122.4\" fill=\"#d9ecf2\" stroke=\"#216d87\" stroke-width=\"1.5\"/><text x=\"194.0\" y=\"244.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">banan</text><rect x=\"256.6\" y=\"162.8\" width=\"58.9\" height=\"61.2\" fill=\"#d9ecf2\" stroke=\"#216d87\" stroke-width=\"1.5\"/><text x=\"286.0\" y=\"244.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">päron</text><rect x=\"348.6\" y=\"60.8\" width=\"58.9\" height=\"163.2\" fill=\"#d9ecf2\" stroke=\"#216d87\" stroke-width=\"1.5\"/><text x=\"378.0\" y=\"244.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">apelsin</text><line x1=\"56.0\" y1=\"224.0\" x2=\"424.0\" y2=\"224.0\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"56.0\" y1=\"224.0\" x2=\"56.0\" y2=\"14.0\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"16\" y=\"122\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" transform=\"rotate(-90 16 122)\">antal röster</text></svg></div><p>Hur många röstade på banan?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av i diagrammet</p><p>Stapeln för banan når upp till 6.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 elever</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stapeln för banan</p><p>Stapeln för banan når upp till 6.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 elever</p></div>",
   "familj": "Avläsa tabeller och diagram",
   "formaga": [
     "procedur"
@@ -18175,7 +18182,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 6,
-  "tolerans": 1e-09
+  "tolerans": 1e-09,
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "4.501",
@@ -18189,7 +18197,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "niva": "E",
   "poang": "1/0/0",
   "t": "<p>Stapeldiagrammet visar hur många böcker som lånades på skolbiblioteket under fyra veckor.</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"440\" height=\"280\" viewBox=\"0 0 440 280\" role=\"img\" aria-label=\"Stapeldiagram: vecka 36 35 lån, vecka 37 50, vecka 38 45, vecka 39 20\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"278\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"56.0\" y1=\"224.0\" x2=\"424.0\" y2=\"224.0\" stroke=\"#e5eaf0\" stroke-width=\"1\"/><text x=\"48.0\" y=\"229.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#5b6773\">0</text><line x1=\"56.0\" y1=\"190.0\" x2=\"424.0\" y2=\"190.0\" stroke=\"#e5eaf0\" stroke-width=\"1\"/><text x=\"48.0\" y=\"195.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#5b6773\">10</text><line x1=\"56.0\" y1=\"156.0\" x2=\"424.0\" y2=\"156.0\" stroke=\"#e5eaf0\" stroke-width=\"1\"/><text x=\"48.0\" y=\"161.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#5b6773\">20</text><line x1=\"56.0\" y1=\"122.0\" x2=\"424.0\" y2=\"122.0\" stroke=\"#e5eaf0\" stroke-width=\"1\"/><text x=\"48.0\" y=\"127.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#5b6773\">30</text><line x1=\"56.0\" y1=\"88.0\" x2=\"424.0\" y2=\"88.0\" stroke=\"#e5eaf0\" stroke-width=\"1\"/><text x=\"48.0\" y=\"93.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#5b6773\">40</text><line x1=\"56.0\" y1=\"54.0\" x2=\"424.0\" y2=\"54.0\" stroke=\"#e5eaf0\" stroke-width=\"1\"/><text x=\"48.0\" y=\"59.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#5b6773\">50</text><line x1=\"56.0\" y1=\"20.0\" x2=\"424.0\" y2=\"20.0\" stroke=\"#e5eaf0\" stroke-width=\"1\"/><text x=\"48.0\" y=\"25.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#5b6773\">60</text><rect x=\"72.6\" y=\"105.0\" width=\"58.9\" height=\"119.0\" fill=\"#d9ecf2\" stroke=\"#216d87\" stroke-width=\"1.5\"/><text x=\"102.0\" y=\"244.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">v. 36</text><rect x=\"164.6\" y=\"54.0\" width=\"58.9\" height=\"170.0\" fill=\"#d9ecf2\" stroke=\"#216d87\" stroke-width=\"1.5\"/><text x=\"194.0\" y=\"244.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">v. 37</text><rect x=\"256.6\" y=\"71.0\" width=\"58.9\" height=\"153.0\" fill=\"#d9ecf2\" stroke=\"#216d87\" stroke-width=\"1.5\"/><text x=\"286.0\" y=\"244.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">v. 38</text><rect x=\"348.6\" y=\"156.0\" width=\"58.9\" height=\"68.0\" fill=\"#d9ecf2\" stroke=\"#216d87\" stroke-width=\"1.5\"/><text x=\"378.0\" y=\"244.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">v. 39</text><line x1=\"56.0\" y1=\"224.0\" x2=\"424.0\" y2=\"224.0\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"56.0\" y1=\"224.0\" x2=\"56.0\" y2=\"14.0\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"16\" y=\"122\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" transform=\"rotate(-90 16 122)\">antal lån</text></svg></div><p>Hur många fler böcker lånades vecka 37 än vecka 39?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av staplarna och ta skillnaden</p><div class=\"facit-matte\">\\[50-20=30\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 30 böcker</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vecka 37 minus vecka 39: \\(50-20\\)</p><div class=\"facit-matte\">\\[50-20=30\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 30 böcker</p></div>",
   "familj": "Avläsa tabeller och diagram",
   "formaga": [
     "procedur"
@@ -18204,7 +18212,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 30,
-  "tolerans": 1e-09
+  "tolerans": 1e-09,
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "4.502",
@@ -18219,7 +18228,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "poang": "1/0/0",
   "t": "<p>Linjediagrammet visar temperaturen utomhus en sommardag.</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"440\" height=\"280\" viewBox=\"0 0 440 280\" role=\"img\" aria-label=\"Linjediagram över temperaturen från klockan 6 till 18\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"278\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"56.0\" y1=\"220.0\" x2=\"420.0\" y2=\"220.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text x=\"48.0\" y=\"225.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#5b6773\">10</text><line x1=\"56.0\" y1=\"195.0\" x2=\"420.0\" y2=\"195.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text x=\"48.0\" y=\"200.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#5b6773\">12</text><line x1=\"56.0\" y1=\"170.0\" x2=\"420.0\" y2=\"170.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text x=\"48.0\" y=\"175.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#5b6773\">14</text><line x1=\"56.0\" y1=\"145.0\" x2=\"420.0\" y2=\"145.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text x=\"48.0\" y=\"150.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#5b6773\">16</text><line x1=\"56.0\" y1=\"120.0\" x2=\"420.0\" y2=\"120.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text x=\"48.0\" y=\"125.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#5b6773\">18</text><line x1=\"56.0\" y1=\"95.0\" x2=\"420.0\" y2=\"95.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text x=\"48.0\" y=\"100.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#5b6773\">20</text><line x1=\"56.0\" y1=\"70.0\" x2=\"420.0\" y2=\"70.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text x=\"48.0\" y=\"75.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#5b6773\">22</text><line x1=\"56.0\" y1=\"45.0\" x2=\"420.0\" y2=\"45.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text x=\"48.0\" y=\"50.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#5b6773\">24</text><line x1=\"56.0\" y1=\"20.0\" x2=\"420.0\" y2=\"20.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text x=\"48.0\" y=\"25.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#5b6773\">26</text><line x1=\"56.0\" y1=\"220.0\" x2=\"56.0\" y2=\"225.0\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><text x=\"56.0\" y=\"240.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#172b3a\">06</text><line x1=\"116.7\" y1=\"220.0\" x2=\"116.7\" y2=\"225.0\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><text x=\"116.7\" y=\"240.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#172b3a\">08</text><line x1=\"177.3\" y1=\"220.0\" x2=\"177.3\" y2=\"225.0\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><text x=\"177.3\" y=\"240.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#172b3a\">10</text><line x1=\"238.0\" y1=\"220.0\" x2=\"238.0\" y2=\"225.0\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><text x=\"238.0\" y=\"240.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#172b3a\">12</text><line x1=\"298.7\" y1=\"220.0\" x2=\"298.7\" y2=\"225.0\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><text x=\"298.7\" y=\"240.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#172b3a\">14</text><line x1=\"359.3\" y1=\"220.0\" x2=\"359.3\" y2=\"225.0\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><text x=\"359.3\" y=\"240.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#172b3a\">16</text><line x1=\"420.0\" y1=\"220.0\" x2=\"420.0\" y2=\"225.0\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><text x=\"420.0\" y=\"240.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#172b3a\">18</text><line x1=\"56.0\" y1=\"220.0\" x2=\"420.0\" y2=\"220.0\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"56.0\" y1=\"220.0\" x2=\"56.0\" y2=\"14.0\" stroke=\"#172b3a\" stroke-width=\"2\"/><polyline points=\"56.0,195.0 116.7,170.0 177.3,120.0 238.0,70.0 298.7,45.0 359.3,82.5 420.0,132.5\" fill=\"none\" stroke=\"#216d87\" stroke-width=\"2.6\"/><circle cx=\"56.0\" cy=\"195.0\" r=\"4\" fill=\"#216d87\"/><circle cx=\"116.7\" cy=\"170.0\" r=\"4\" fill=\"#216d87\"/><circle cx=\"177.3\" cy=\"120.0\" r=\"4\" fill=\"#216d87\"/><circle cx=\"238.0\" cy=\"70.0\" r=\"4\" fill=\"#216d87\"/><circle cx=\"298.7\" cy=\"45.0\" r=\"4\" fill=\"#216d87\"/><circle cx=\"359.3\" cy=\"82.5\" r=\"4\" fill=\"#216d87\"/><circle cx=\"420.0\" cy=\"132.5\" r=\"4\" fill=\"#216d87\"/><text x=\"238.0\" y=\"266.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">klockslag</text><text x=\"16\" y=\"120\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" transform=\"rotate(-90 16 120)\">temperatur (°C)</text></svg></div><p>Ange temperaturen klockan 12.</p>",
   "kgInstruktion": "Svara i °C.",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av i diagrammet</p><p>Punkten vid klockan 12 ligger på 22 °C.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 22 °C</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Punkten vid klockan 12</p><p>Punkten vid klockan 12 ligger på 22 °C.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 22 °C</p></div>",
   "familj": "Avläsa tabeller och diagram",
   "formaga": [
     "procedur"
@@ -18234,7 +18243,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 22,
-  "tolerans": 1e-09
+  "tolerans": 1e-09,
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "4.503",
@@ -18248,7 +18258,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "niva": "E",
   "poang": "1/0/0",
   "t": "<p>Linjediagrammet visar hur många besökare en simhall hade olika tider på en lördag.</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"440\" height=\"280\" viewBox=\"0 0 440 280\" role=\"img\" aria-label=\"Linjediagram över besökare i en simhall från klockan 9 till 19\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"278\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"56.0\" y1=\"220.0\" x2=\"420.0\" y2=\"220.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text x=\"48.0\" y=\"225.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#5b6773\">0</text><line x1=\"56.0\" y1=\"195.0\" x2=\"420.0\" y2=\"195.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text x=\"48.0\" y=\"200.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#5b6773\">20</text><line x1=\"56.0\" y1=\"170.0\" x2=\"420.0\" y2=\"170.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text x=\"48.0\" y=\"175.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#5b6773\">40</text><line x1=\"56.0\" y1=\"145.0\" x2=\"420.0\" y2=\"145.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text x=\"48.0\" y=\"150.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#5b6773\">60</text><line x1=\"56.0\" y1=\"120.0\" x2=\"420.0\" y2=\"120.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text x=\"48.0\" y=\"125.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#5b6773\">80</text><line x1=\"56.0\" y1=\"95.0\" x2=\"420.0\" y2=\"95.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text x=\"48.0\" y=\"100.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#5b6773\">100</text><line x1=\"56.0\" y1=\"70.0\" x2=\"420.0\" y2=\"70.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text x=\"48.0\" y=\"75.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#5b6773\">120</text><line x1=\"56.0\" y1=\"45.0\" x2=\"420.0\" y2=\"45.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text x=\"48.0\" y=\"50.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#5b6773\">140</text><line x1=\"56.0\" y1=\"20.0\" x2=\"420.0\" y2=\"20.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text x=\"48.0\" y=\"25.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#5b6773\">160</text><line x1=\"56.0\" y1=\"220.0\" x2=\"56.0\" y2=\"225.0\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><text x=\"56.0\" y=\"240.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#172b3a\">9</text><line x1=\"128.8\" y1=\"220.0\" x2=\"128.8\" y2=\"225.0\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><text x=\"128.8\" y=\"240.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#172b3a\">11</text><line x1=\"201.6\" y1=\"220.0\" x2=\"201.6\" y2=\"225.0\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><text x=\"201.6\" y=\"240.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#172b3a\">13</text><line x1=\"274.4\" y1=\"220.0\" x2=\"274.4\" y2=\"225.0\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><text x=\"274.4\" y=\"240.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#172b3a\">15</text><line x1=\"347.2\" y1=\"220.0\" x2=\"347.2\" y2=\"225.0\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><text x=\"347.2\" y=\"240.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#172b3a\">17</text><line x1=\"420.0\" y1=\"220.0\" x2=\"420.0\" y2=\"225.0\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><text x=\"420.0\" y=\"240.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#172b3a\">19</text><line x1=\"56.0\" y1=\"220.0\" x2=\"420.0\" y2=\"220.0\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"56.0\" y1=\"220.0\" x2=\"56.0\" y2=\"14.0\" stroke=\"#172b3a\" stroke-width=\"2\"/><polyline points=\"56.0,170.0 128.8,82.5 201.6,32.5 274.4,57.5 347.2,107.5 420.0,182.5\" fill=\"none\" stroke=\"#216d87\" stroke-width=\"2.6\"/><circle cx=\"56.0\" cy=\"170.0\" r=\"4\" fill=\"#216d87\"/><circle cx=\"128.8\" cy=\"82.5\" r=\"4\" fill=\"#216d87\"/><circle cx=\"201.6\" cy=\"32.5\" r=\"4\" fill=\"#216d87\"/><circle cx=\"274.4\" cy=\"57.5\" r=\"4\" fill=\"#216d87\"/><circle cx=\"347.2\" cy=\"107.5\" r=\"4\" fill=\"#216d87\"/><circle cx=\"420.0\" cy=\"182.5\" r=\"4\" fill=\"#216d87\"/><text x=\"238.0\" y=\"266.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">klockslag</text><text x=\"16\" y=\"120\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" transform=\"rotate(-90 16 120)\">besökare</text></svg></div><p>Ange vid vilken tid det var flest besökare.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av i diagrammet</p><p>Linjen når sin högsta punkt vid klockan 13, med 150 besökare.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Klockan 13</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Linjens högsta punkt</p><p>Linjen når sin högsta punkt vid klockan 13, med 150 besökare.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Klockan 13</p></div>",
   "familj": "Avläsa tabeller och diagram",
   "formaga": [
     "procedur"
@@ -18283,7 +18293,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "ratt": false,
       "kommentar": "Då var det färst besökare."
     }
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "4.504",
@@ -18326,7 +18337,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "niva": "E",
   "poang": "1/0/0",
   "t": "<p>Cirkeldiagrammet visar hur ett hushåll använder sin el under ett år.</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"260\" viewBox=\"0 0 420 260\" role=\"img\" aria-label=\"Cirkeldiagram: uppvärmning 45 %, varmvatten 25 %, hushållsel 18 %, övrigt 12 %\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><path d=\"M140 130 L140.0 25.0 A105 105 0 0 1 172.4 229.9 Z\" fill=\"#93c5fd\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"204.3\" y=\"124.8\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">45 %</text><rect x=\"270\" y=\"50\" width=\"18\" height=\"18\" fill=\"#93c5fd\"/><text x=\"296.0\" y=\"64.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#172b3a\">uppvärmning</text><path d=\"M140 130 L172.4 229.9 A105 105 0 0 1 40.1 162.4 Z\" fill=\"#fcd34d\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"110.4\" y=\"193.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">25 %</text><rect x=\"270\" y=\"84\" width=\"18\" height=\"18\" fill=\"#fcd34d\"/><text x=\"296.0\" y=\"98.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#172b3a\">varmvatten</text><path d=\"M140 130 L40.1 162.4 A105 105 0 0 1 68.1 53.5 Z\" fill=\"#86efac\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"76.9\" y=\"118.8\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">18 %</text><rect x=\"270\" y=\"118\" width=\"18\" height=\"18\" fill=\"#86efac\"/><text x=\"296.0\" y=\"132.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#172b3a\">hushållsel</text><path d=\"M140 130 L68.1 53.5 A105 105 0 0 1 140.0 25.0 Z\" fill=\"#fca5a5\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"116.0\" y=\"74.5\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">12 %</text><rect x=\"270\" y=\"152\" width=\"18\" height=\"18\" fill=\"#fca5a5\"/><text x=\"296.0\" y=\"166.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#172b3a\">övrigt</text></svg></div><p>Ange vilken användning som står för mest el.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av i diagrammet</p><p>Den största sektorn är uppvärmning, 45 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Uppvärmning</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den största sektorn</p><p>Den största sektorn är uppvärmning, 45 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Uppvärmning</p></div>",
   "familj": "Avläsa tabeller och diagram",
   "formaga": [
     "procedur"
@@ -18361,7 +18372,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "ratt": false,
       "kommentar": "Övrigt är den minsta delen."
     }
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "4.506",
@@ -18375,7 +18387,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "niva": "E",
   "poang": "1/0/0",
   "t": "<p>I tabellen visas hur många matcher ett innebandylag vann under fyra säsonger.</p><table class=\"data\" style=\"width:100%;max-width:420px;text-align:center\"><thead><tr><th scope=\"col\">Säsong</th><th scope=\"col\">Vunna matcher</th></tr></thead><tbody><tr><td>2022</td><td>11</td></tr><tr><td>2023</td><td>14</td></tr><tr><td>2024</td><td>9</td></tr><tr><td>2025</td><td>16</td></tr></tbody></table><p>Hur många matcher vann laget sammanlagt under de fyra säsongerna?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera säsongerna</p><div class=\"facit-matte\">\\[11+14+9+16=50\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 50 matcher</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera de fyra säsongerna: \\(11+14+9+16\\)</p><div class=\"facit-matte\">\\[11+14+9+16=50\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 50 matcher</p></div>",
   "familj": "Avläsa tabeller och diagram",
   "formaga": [
     "procedur"
@@ -18390,7 +18402,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 50,
-  "tolerans": 1e-09
+  "tolerans": 1e-09,
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "4.507",
@@ -18404,7 +18417,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "niva": "E",
   "poang": "1/0/0",
   "t": "<p>Frekvenstabellen visar skostorlekarna i ett fotbollslag.</p><table class=\"data\" style=\"width:100%;max-width:420px;text-align:center\"><thead><tr><th scope=\"col\">Skostorlek</th><th scope=\"col\">Antal spelare</th></tr></thead><tbody><tr><td>38</td><td>2</td></tr><tr><td>39</td><td>5</td></tr><tr><td>40</td><td>7</td></tr><tr><td>41</td><td>4</td></tr><tr><td>42</td><td>2</td></tr></tbody></table><p>Hur många spelare har skostorlek 40 eller större?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera spelarna med storlek 40 och större</p><div class=\"facit-matte\">\\[7+4+2=13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 13 spelare</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Storlek 40, 41 och 42: \\(7+4+2\\)</p><div class=\"facit-matte\">\\[7+4+2=13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 13 spelare</p></div>",
   "familj": "Avläsa tabeller och diagram",
   "formaga": [
     "procedur"
@@ -18419,7 +18432,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 13,
-  "tolerans": 1e-09
+  "tolerans": 1e-09,
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "4.508",
@@ -18434,7 +18448,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "poang": "1/0/0",
   "t": "<p>Linjediagrammet visar priset på en liter mjölk några olika år.</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"440\" height=\"280\" viewBox=\"0 0 440 280\" role=\"img\" aria-label=\"Linjediagram över mjölkpriset 2020 till 2024\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"278\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"56.0\" y1=\"220.0\" x2=\"420.0\" y2=\"220.0\" stroke=\"#e5eaf0\" stroke-width=\"1\"/><text x=\"48.0\" y=\"225.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#5b6773\">10</text><line x1=\"56.0\" y1=\"180.0\" x2=\"420.0\" y2=\"180.0\" stroke=\"#e5eaf0\" stroke-width=\"1\"/><text x=\"48.0\" y=\"185.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#5b6773\">12</text><line x1=\"56.0\" y1=\"140.0\" x2=\"420.0\" y2=\"140.0\" stroke=\"#e5eaf0\" stroke-width=\"1\"/><text x=\"48.0\" y=\"145.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#5b6773\">14</text><line x1=\"56.0\" y1=\"100.0\" x2=\"420.0\" y2=\"100.0\" stroke=\"#e5eaf0\" stroke-width=\"1\"/><text x=\"48.0\" y=\"105.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#5b6773\">16</text><line x1=\"56.0\" y1=\"60.0\" x2=\"420.0\" y2=\"60.0\" stroke=\"#e5eaf0\" stroke-width=\"1\"/><text x=\"48.0\" y=\"65.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#5b6773\">18</text><line x1=\"56.0\" y1=\"20.0\" x2=\"420.0\" y2=\"20.0\" stroke=\"#e5eaf0\" stroke-width=\"1\"/><text x=\"48.0\" y=\"25.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#5b6773\">20</text><line x1=\"56.0\" y1=\"220.0\" x2=\"56.0\" y2=\"225.0\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><text x=\"56.0\" y=\"240.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#172b3a\">2020</text><line x1=\"147.0\" y1=\"220.0\" x2=\"147.0\" y2=\"225.0\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><text x=\"147.0\" y=\"240.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#172b3a\">2021</text><line x1=\"238.0\" y1=\"220.0\" x2=\"238.0\" y2=\"225.0\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><text x=\"238.0\" y=\"240.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#172b3a\">2022</text><line x1=\"329.0\" y1=\"220.0\" x2=\"329.0\" y2=\"225.0\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><text x=\"329.0\" y=\"240.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#172b3a\">2023</text><line x1=\"420.0\" y1=\"220.0\" x2=\"420.0\" y2=\"225.0\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><text x=\"420.0\" y=\"240.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#172b3a\">2024</text><line x1=\"56.0\" y1=\"220.0\" x2=\"420.0\" y2=\"220.0\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"56.0\" y1=\"220.0\" x2=\"56.0\" y2=\"14.0\" stroke=\"#172b3a\" stroke-width=\"2\"/><polyline points=\"56.0,180.0 147.0,180.0 238.0,140.0 329.0,80.0 420.0,60.0\" fill=\"none\" stroke=\"#216d87\" stroke-width=\"2.6\"/><circle cx=\"56.0\" cy=\"180.0\" r=\"4\" fill=\"#216d87\"/><circle cx=\"147.0\" cy=\"180.0\" r=\"4\" fill=\"#216d87\"/><circle cx=\"238.0\" cy=\"140.0\" r=\"4\" fill=\"#216d87\"/><circle cx=\"329.0\" cy=\"80.0\" r=\"4\" fill=\"#216d87\"/><circle cx=\"420.0\" cy=\"60.0\" r=\"4\" fill=\"#216d87\"/><text x=\"238.0\" y=\"266.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">år</text><text x=\"16\" y=\"120\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" transform=\"rotate(-90 16 120)\">pris (kr)</text></svg></div><p>Bestäm hur mycket priset steg från 2020 till 2024.</p>",
   "kgInstruktion": "Svara i kronor.",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av priserna och ta skillnaden</p><div class=\"facit-matte\">\\[18-12=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 kr</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Priset 2024 minus priset 2020: \\(18-12\\)</p><div class=\"facit-matte\">\\[18-12=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 kr</p></div>",
   "familj": "Avläsa tabeller och diagram",
   "formaga": [
     "procedur"
@@ -18449,7 +18463,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 6,
-  "tolerans": 1e-09
+  "tolerans": 1e-09,
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "4.509",
@@ -18463,7 +18478,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "niva": "E",
   "poang": "1/0/0",
   "t": "<p>I tabellen visas antalet invånare i fyra orter.</p><table class=\"data\" style=\"width:100%;max-width:420px;text-align:center\"><thead><tr><th scope=\"col\">Ort</th><th scope=\"col\">Invånare</th></tr></thead><tbody><tr><td>Bergby</td><td>4200</td></tr><tr><td>Dalsta</td><td>2700</td></tr><tr><td>Ekhult</td><td>6100</td></tr><tr><td>Furuvik</td><td>3900</td></tr></tbody></table><p>Hur många fler invånare har Ekhult än Bergby?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ta skillnaden mellan orterna</p><div class=\"facit-matte\">\\[6\\,100-4\\,200=1\\,900\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 900 invånare</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ekhult minus Bergby: \\(6\\,100-4\\,200\\)</p><div class=\"facit-matte\">\\[6\\,100-4\\,200=1\\,900\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 900 invånare</p></div>",
   "familj": "Avläsa tabeller och diagram",
   "formaga": [
     "procedur"
@@ -18478,7 +18493,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 1900,
-  "tolerans": 1e-09
+  "tolerans": 1e-09,
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "4.510",
@@ -18492,7 +18508,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "niva": "E",
   "poang": "1/0/0",
   "t": "<p>Stapeldiagrammet visar hur många minuter Noah läste varje dag under en vecka.</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"460\" height=\"280\" viewBox=\"0 0 460 280\" role=\"img\" aria-label=\"Stapeldiagram över lästid: 20, 30, 10, 40, 20, 50 och 30 minuter\"><rect x=\"1\" y=\"1\" width=\"458\" height=\"278\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"56.0\" y1=\"224.0\" x2=\"444.0\" y2=\"224.0\" stroke=\"#e5eaf0\" stroke-width=\"1\"/><text x=\"48.0\" y=\"229.0\" font-family=\"Arial,sans-serif\" font-size=\"15.09\" text-anchor=\"end\" fill=\"#5b6773\">0</text><line x1=\"56.0\" y1=\"190.0\" x2=\"444.0\" y2=\"190.0\" stroke=\"#e5eaf0\" stroke-width=\"1\"/><text x=\"48.0\" y=\"195.0\" font-family=\"Arial,sans-serif\" font-size=\"15.09\" text-anchor=\"end\" fill=\"#5b6773\">10</text><line x1=\"56.0\" y1=\"156.0\" x2=\"444.0\" y2=\"156.0\" stroke=\"#e5eaf0\" stroke-width=\"1\"/><text x=\"48.0\" y=\"161.0\" font-family=\"Arial,sans-serif\" font-size=\"15.09\" text-anchor=\"end\" fill=\"#5b6773\">20</text><line x1=\"56.0\" y1=\"122.0\" x2=\"444.0\" y2=\"122.0\" stroke=\"#e5eaf0\" stroke-width=\"1\"/><text x=\"48.0\" y=\"127.0\" font-family=\"Arial,sans-serif\" font-size=\"15.09\" text-anchor=\"end\" fill=\"#5b6773\">30</text><line x1=\"56.0\" y1=\"88.0\" x2=\"444.0\" y2=\"88.0\" stroke=\"#e5eaf0\" stroke-width=\"1\"/><text x=\"48.0\" y=\"93.0\" font-family=\"Arial,sans-serif\" font-size=\"15.09\" text-anchor=\"end\" fill=\"#5b6773\">40</text><line x1=\"56.0\" y1=\"54.0\" x2=\"444.0\" y2=\"54.0\" stroke=\"#e5eaf0\" stroke-width=\"1\"/><text x=\"48.0\" y=\"59.0\" font-family=\"Arial,sans-serif\" font-size=\"15.09\" text-anchor=\"end\" fill=\"#5b6773\">50</text><line x1=\"56.0\" y1=\"20.0\" x2=\"444.0\" y2=\"20.0\" stroke=\"#e5eaf0\" stroke-width=\"1\"/><text x=\"48.0\" y=\"25.0\" font-family=\"Arial,sans-serif\" font-size=\"15.09\" text-anchor=\"end\" fill=\"#5b6773\">60</text><rect x=\"66.0\" y=\"156.0\" width=\"35.5\" height=\"68.0\" fill=\"#d9ecf2\" stroke=\"#216d87\" stroke-width=\"1.5\"/><text x=\"83.7\" y=\"244.0\" font-family=\"Arial,sans-serif\" font-size=\"15.09\" text-anchor=\"middle\" fill=\"#172b3a\">mån</text><rect x=\"121.4\" y=\"122.0\" width=\"35.5\" height=\"102.0\" fill=\"#d9ecf2\" stroke=\"#216d87\" stroke-width=\"1.5\"/><text x=\"139.1\" y=\"244.0\" font-family=\"Arial,sans-serif\" font-size=\"15.09\" text-anchor=\"middle\" fill=\"#172b3a\">tis</text><rect x=\"176.8\" y=\"190.0\" width=\"35.5\" height=\"34.0\" fill=\"#d9ecf2\" stroke=\"#216d87\" stroke-width=\"1.5\"/><text x=\"194.6\" y=\"244.0\" font-family=\"Arial,sans-serif\" font-size=\"15.09\" text-anchor=\"middle\" fill=\"#172b3a\">ons</text><rect x=\"232.3\" y=\"88.0\" width=\"35.5\" height=\"136.0\" fill=\"#d9ecf2\" stroke=\"#216d87\" stroke-width=\"1.5\"/><text x=\"250.0\" y=\"244.0\" font-family=\"Arial,sans-serif\" font-size=\"15.09\" text-anchor=\"middle\" fill=\"#172b3a\">tor</text><rect x=\"287.7\" y=\"156.0\" width=\"35.5\" height=\"68.0\" fill=\"#d9ecf2\" stroke=\"#216d87\" stroke-width=\"1.5\"/><text x=\"305.4\" y=\"244.0\" font-family=\"Arial,sans-serif\" font-size=\"15.09\" text-anchor=\"middle\" fill=\"#172b3a\">fre</text><rect x=\"343.1\" y=\"54.0\" width=\"35.5\" height=\"170.0\" fill=\"#d9ecf2\" stroke=\"#216d87\" stroke-width=\"1.5\"/><text x=\"360.9\" y=\"244.0\" font-family=\"Arial,sans-serif\" font-size=\"15.09\" text-anchor=\"middle\" fill=\"#172b3a\">lör</text><rect x=\"398.5\" y=\"122.0\" width=\"35.5\" height=\"102.0\" fill=\"#d9ecf2\" stroke=\"#216d87\" stroke-width=\"1.5\"/><text x=\"416.3\" y=\"244.0\" font-family=\"Arial,sans-serif\" font-size=\"15.09\" text-anchor=\"middle\" fill=\"#172b3a\">sön</text><line x1=\"56.0\" y1=\"224.0\" x2=\"444.0\" y2=\"224.0\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"56.0\" y1=\"224.0\" x2=\"56.0\" y2=\"14.0\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"16\" y=\"122\" font-family=\"Arial,sans-serif\" font-size=\"15.09\" text-anchor=\"middle\" fill=\"#172b3a\" transform=\"rotate(-90 16 122)\">minuter</text></svg></div><p>Ange vilken dag Noah läste minst.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av i diagrammet</p><p>Den lägsta stapeln är onsdagens, 10 minuter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Onsdag</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den lägsta stapeln</p><p>Den lägsta stapeln är onsdagens, 10 minuter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Onsdag</p></div>",
   "familj": "Avläsa tabeller och diagram",
   "formaga": [
     "procedur"
@@ -18527,7 +18543,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "ratt": false,
       "kommentar": "På söndagen läste Noah 30 minuter."
     }
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "4.511",
@@ -38386,7 +38403,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "summa ur stapeldiagram",
     "t": "<p>Diagrammet visar hur många cyklar en butik sålde under fyra månader. Hur många cyklar såldes sammanlagt i april och maj?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\" role=\"img\" aria-label=\"Stapeldiagram: mars 120, april 180, maj 240 och juni 150 sålda cyklar.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"278\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"54\" y1=\"234.0\" x2=\"402\" y2=\"234.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"54\" y1=\"218.2\" x2=\"402\" y2=\"218.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"54\" y1=\"202.3\" x2=\"402\" y2=\"202.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"54\" y1=\"186.5\" x2=\"402\" y2=\"186.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"54\" y1=\"170.6\" x2=\"402\" y2=\"170.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"54\" y1=\"154.8\" x2=\"402\" y2=\"154.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"54\" y1=\"138.9\" x2=\"402\" y2=\"138.9\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"54\" y1=\"123.1\" x2=\"402\" y2=\"123.1\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"54\" y1=\"107.2\" x2=\"402\" y2=\"107.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"54\" y1=\"91.4\" x2=\"402\" y2=\"91.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"54\" y1=\"75.5\" x2=\"402\" y2=\"75.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"54\" y1=\"59.7\" x2=\"402\" y2=\"59.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"54\" y1=\"43.8\" x2=\"402\" y2=\"43.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"54\" y1=\"28.0\" x2=\"402\" y2=\"28.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><rect x=\"71.4\" y=\"138.9\" width=\"52.2\" height=\"95.1\" fill=\"#2f6fca\" fill-opacity=\"0.85\"/><text x=\"97.5\" y=\"252.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">mars</text><rect x=\"158.4\" y=\"91.4\" width=\"52.2\" height=\"142.6\" fill=\"#2f6fca\" fill-opacity=\"0.85\"/><text x=\"184.5\" y=\"252.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">april</text><rect x=\"245.4\" y=\"43.8\" width=\"52.2\" height=\"190.2\" fill=\"#2f6fca\" fill-opacity=\"0.85\"/><text x=\"271.5\" y=\"252.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">maj</text><rect x=\"332.4\" y=\"115.2\" width=\"52.2\" height=\"118.8\" fill=\"#2f6fca\" fill-opacity=\"0.85\"/><text x=\"358.5\" y=\"252.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">juni</text><line x1=\"54\" y1=\"234\" x2=\"402\" y2=\"234\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><line x1=\"54\" y1=\"234\" x2=\"54\" y2=\"20\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><text x=\"48.0\" y=\"238.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">0</text><text x=\"48.0\" y=\"206.3\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">40</text><text x=\"48.0\" y=\"174.6\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">80</text><text x=\"48.0\" y=\"142.9\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">120</text><text x=\"48.0\" y=\"111.2\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">160</text><text x=\"48.0\" y=\"79.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">200</text><text x=\"48.0\" y=\"47.8\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">240</text><text x=\"48.0\" y=\"16.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#172b3a\">Antal cyklar</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av staplarna</p><p>April: 180 cyklar. Maj: 240 cyklar.</p></li><li><p class=\"facit-rubrik\">Addera</p><div class=\"facit-matte\">\\[180+240=420\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 420 cyklar</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Staplarna för april och maj</p><p>April: 180 cyklar. Maj: 240 cyklar.</p></li><li><p class=\"facit-rubrik\">Addera: \\(180+240\\)</p><div class=\"facit-matte\">\\[180+240=420\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 420 cyklar</p></div>",
     "familj": "Avläsa tabeller och diagram",
     "formaga": [
       "begrepp",
@@ -38402,7 +38419,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarstyp": "numeriskt",
     "rättSvar": 420,
     "tolerans": 0,
-    "svarFormat": "numeriskt"
+    "svarFormat": "numeriskt",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.2001",
@@ -38418,7 +38436,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "typ": "procentuell skillnad i diagram med avkortad axel",
     "t": "<p>Ett företag visar sin försäljning i ett diagram. Stapeln för år 2 ser ut att vara dubbelt så hög som stapeln för år 1. Bestäm hur många procent större försäljningen var år 2 än år 1.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\" role=\"img\" aria-label=\"Stapeldiagram där y-axeln börjar på 400. År 1 är 450 och år 2 är 500 tusen kronor.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"278\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"54\" y1=\"234.0\" x2=\"402\" y2=\"234.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"54\" y1=\"215.3\" x2=\"402\" y2=\"215.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"54\" y1=\"196.5\" x2=\"402\" y2=\"196.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"54\" y1=\"177.8\" x2=\"402\" y2=\"177.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"54\" y1=\"159.1\" x2=\"402\" y2=\"159.1\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"54\" y1=\"140.4\" x2=\"402\" y2=\"140.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"54\" y1=\"121.6\" x2=\"402\" y2=\"121.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"54\" y1=\"102.9\" x2=\"402\" y2=\"102.9\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"54\" y1=\"84.2\" x2=\"402\" y2=\"84.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"54\" y1=\"65.5\" x2=\"402\" y2=\"65.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"54\" y1=\"46.7\" x2=\"402\" y2=\"46.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"54\" y1=\"28.0\" x2=\"402\" y2=\"28.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><rect x=\"88.8\" y=\"140.4\" width=\"104.4\" height=\"93.6\" fill=\"#2f6fca\" fill-opacity=\"0.85\"/><text x=\"141.0\" y=\"252.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">År 1</text><rect x=\"262.8\" y=\"46.7\" width=\"104.4\" height=\"187.3\" fill=\"#2f6fca\" fill-opacity=\"0.85\"/><text x=\"315.0\" y=\"252.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">År 2</text><line x1=\"54\" y1=\"234\" x2=\"402\" y2=\"234\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><line x1=\"54\" y1=\"234\" x2=\"54\" y2=\"20\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><text x=\"48.0\" y=\"238.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">400</text><text x=\"48.0\" y=\"200.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">420</text><text x=\"48.0\" y=\"163.1\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">440</text><text x=\"48.0\" y=\"125.6\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">460</text><text x=\"48.0\" y=\"88.2\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">480</text><text x=\"48.0\" y=\"50.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">500</text><text x=\"48.0\" y=\"16.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#172b3a\">Försäljning (tkr)</text></svg></span>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av värdena, inte staplarnas längd</p><p>Axeln börjar på 400, inte på 0. År 1: 450 tkr, år 2: 500 tkr.</p></li><li><p class=\"facit-rubrik\">Räkna ut förändringen i procent</p><div class=\"facit-matte\">\\[\\frac{500-450}{450}=\\frac{50}{450}\\approx0{,}111=11{,}1\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 11,1 %</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av värdena, inte staplarnas längd</p><p>Axeln börjar på 400, inte på 0. År 1: 450 tkr, år 2: 500 tkr.</p></li><li><p class=\"facit-rubrik\">Förändringen i procent: \\(\\dfrac{500-450}{450}\\)</p><div class=\"facit-matte\">\\[\\frac{500-450}{450}=\\frac{50}{450}\\]</div><div class=\"facit-matte\">\\[\\frac{50}{450}\\approx0{,}111=11{,}1\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 11,1 %</p></div>",
     "familj": "Procent och jämförelser i tabeller och diagram",
     "formaga": [
       "begrepp",
@@ -38435,7 +38453,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "rättSvar": 11.1,
     "tolerans": 0.05,
     "svarFormat": "numeriskt",
-    "svarEnhet": "%"
+    "svarEnhet": "%",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.2002",
@@ -38450,7 +38469,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "avläsa korstabell",
     "t": "<p>I tabellen visas vilket språk elever i årskurs 1 och 2 läser.</p><table class=\"data\" style=\"width:100%;max-width:420px;text-align:center\"><thead><tr><th scope=\"col\"></th><th scope=\"col\">Spanska</th><th scope=\"col\">Tyska</th><th scope=\"col\">Franska</th></tr></thead><tbody><tr><td>Årskurs 1</td><td>30</td><td>20</td><td>10</td></tr><tr><td>Årskurs 2</td><td>36</td><td>18</td><td>6</td></tr></tbody></table><p>Hur många elever i årskurs 2 läser ett annat språk än spanska?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera tyska och franska i årskurs 2</p><div class=\"facit-matte\">\\[18+6=24\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 24 elever</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tyska och franska i årskurs 2: \\(18+6\\)</p><div class=\"facit-matte\">\\[18+6=24\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 24 elever</p></div>",
     "familj": "Avläsa tabeller och diagram",
     "formaga": [
       "begrepp",
@@ -38466,7 +38485,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarstyp": "numeriskt",
     "rättSvar": 24,
     "tolerans": 0,
-    "svarFormat": "numeriskt"
+    "svarFormat": "numeriskt",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.2003",
@@ -38481,7 +38501,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "antal ur vinkel i cirkeldiagram",
     "t": "<p>600 personer svarade på hur de oftast tar sig till jobbet. I ett cirkeldiagram över svaren har sektorn för cykel vinkeln \\(72^\\circ\\). Hur många svarade cykel?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sektorns andel av hela cirkeln</p><div class=\"facit-matte\">\\[\\frac{72^\\circ}{360^\\circ}=0{,}2\\]</div></li><li><p class=\"facit-rubrik\">Andel av alla svar</p><div class=\"facit-matte\">\\[0{,}2\\cdot600=120\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 120 personer</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sektorns andel av hela cirkeln: \\(\\dfrac{72^\\circ}{360^\\circ}\\)</p><div class=\"facit-matte\">\\[\\frac{72^\\circ}{360^\\circ}=0{,}2\\]</div></li><li><p class=\"facit-rubrik\">20 % av de 600 svaren</p><div class=\"facit-matte\">\\[0{,}2\\cdot600=120\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 120 personer</p></div>",
     "familj": "Procent och jämförelser i tabeller och diagram",
     "formaga": [
       "begrepp",
@@ -38497,7 +38517,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarstyp": "numeriskt",
     "rättSvar": 120,
     "tolerans": 0,
-    "svarFormat": "numeriskt"
+    "svarFormat": "numeriskt",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.2004",
@@ -38512,7 +38533,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "räkna dagar över en gräns i linjediagram",
     "t": "<p>Diagrammet visar dygnets medeltemperatur under den första veckan i maj. Hur många dagar var medeltemperaturen högre än 10 °C?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\" role=\"img\" aria-label=\"Linjediagram med punkterna 8, 11, 12, 9, 10, 14 och 13 grader för dag 1 till 7. En streckad linje visar 10 grader.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"278\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"48.0\" y1=\"22\" x2=\"48.0\" y2=\"238\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"91.8\" y1=\"22\" x2=\"91.8\" y2=\"238\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"135.5\" y1=\"22\" x2=\"135.5\" y2=\"238\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"179.3\" y1=\"22\" x2=\"179.3\" y2=\"238\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"223.0\" y1=\"22\" x2=\"223.0\" y2=\"238\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"266.8\" y1=\"22\" x2=\"266.8\" y2=\"238\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"310.5\" y1=\"22\" x2=\"310.5\" y2=\"238\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"354.3\" y1=\"22\" x2=\"354.3\" y2=\"238\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"398.0\" y1=\"22\" x2=\"398.0\" y2=\"238\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"48\" y1=\"238.0\" x2=\"398\" y2=\"238.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"48\" y1=\"211.0\" x2=\"398\" y2=\"211.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"48\" y1=\"184.0\" x2=\"398\" y2=\"184.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"48\" y1=\"157.0\" x2=\"398\" y2=\"157.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"48\" y1=\"130.0\" x2=\"398\" y2=\"130.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"48\" y1=\"103.0\" x2=\"398\" y2=\"103.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"48\" y1=\"76.0\" x2=\"398\" y2=\"76.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"48\" y1=\"49.0\" x2=\"398\" y2=\"49.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"48\" y1=\"22.0\" x2=\"398\" y2=\"22.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"48\" y1=\"238.0\" x2=\"408\" y2=\"238.0\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><polygon points=\"412,238.0 402,233.0 402,243.0\" fill=\"#172b3a\"/><line x1=\"48.0\" y1=\"238\" x2=\"48.0\" y2=\"12\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><polygon points=\"48.0,8 43.0,18 53.0,18\" fill=\"#172b3a\"/><text x=\"410.0\" y=\"229.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"end\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">dag</text><text x=\"56.0\" y=\"20.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">°C</text><text x=\"42.0\" y=\"215.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">2</text><text x=\"42.0\" y=\"188.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">4</text><text x=\"42.0\" y=\"161.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">6</text><text x=\"42.0\" y=\"134.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">8</text><text x=\"42.0\" y=\"107.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">10</text><text x=\"42.0\" y=\"80.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">12</text><text x=\"42.0\" y=\"53.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">14</text><text x=\"42.0\" y=\"255.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">0</text><clipPath id=\"kd999b64\"><rect x=\"48\" y=\"22\" width=\"350\" height=\"216\"/></clipPath><line x1=\"48\" y1=\"103.0\" x2=\"398\" y2=\"103.0\" stroke=\"#7a8794\" stroke-width=\"2\" stroke-dasharray=\"7 5\"/><polyline clip-path=\"url(#kd999b64)\" points=\"91.9,129.8 92.3,129.5 92.7,129.1 93.1,128.7 93.5,128.4 93.9,128.0 94.3,127.7 94.7,127.3 95.1,126.9 95.4,126.6 95.8,126.2 96.2,125.9 96.6,125.5 97.0,125.1 97.4,124.8 97.8,124.4 98.2,124.1 98.6,123.7 98.9,123.3 99.3,123.0 99.7,122.6 100.1,122.3 100.5,121.9 100.9,121.5 101.3,121.2 101.7,120.8 102.1,120.5 102.4,120.1 102.8,119.7 103.2,119.4 103.6,119.0 104.0,118.7 104.4,118.3 104.8,117.9 105.2,117.6 105.6,117.2 105.9,116.9 106.3,116.5 106.7,116.1 107.1,115.8 107.5,115.4 107.9,115.1 108.3,114.7 108.7,114.3 109.1,114.0 109.4,113.6 109.8,113.3 110.2,112.9 110.6,112.5 111.0,112.2 111.4,111.8 111.8,111.5 112.2,111.1 112.6,110.7 112.9,110.4 113.3,110.0 113.7,109.7 114.1,109.3 114.5,108.9 114.9,108.6 115.3,108.2 115.7,107.9 116.1,107.5 116.4,107.1 116.8,106.8 117.2,106.4 117.6,106.1 118.0,105.7 118.4,105.3 118.8,105.0 119.2,104.6 119.6,104.3 119.9,103.9 120.3,103.5 120.7,103.2 121.1,102.8 121.5,102.5 121.9,102.1 122.3,101.7 122.7,101.4 123.1,101.0 123.4,100.7 123.8,100.3 124.2,99.9 124.6,99.6 125.0,99.2 125.4,98.9 125.8,98.5 126.2,98.1 126.6,97.8 126.9,97.4 127.3,97.1 127.7,96.7 128.1,96.3 128.5,96.0 128.9,95.6 129.3,95.3 129.7,94.9 130.1,94.5 130.4,94.2 130.8,93.8 131.2,93.5 131.6,93.1 132.0,92.7 132.4,92.4 132.8,92.0 133.2,91.7 133.6,91.3 133.9,90.9 134.3,90.6 134.7,90.2 135.1,89.9 135.5,89.5 135.9,89.4 136.3,89.3 136.7,89.1 137.1,89.0 137.4,88.9 137.8,88.8 138.2,88.7 138.6,88.5 139.0,88.4 139.4,88.3 139.8,88.2 140.2,88.1 140.6,87.9 140.9,87.8 141.3,87.7 141.7,87.6 142.1,87.5 142.5,87.3 142.9,87.2 143.3,87.1 143.7,87.0 144.1,86.9 144.4,86.7 144.8,86.6 145.2,86.5 145.6,86.4 146.0,86.3 146.4,86.1 146.8,86.0 147.2,85.9 147.6,85.8 147.9,85.7 148.3,85.5 148.7,85.4 149.1,85.3 149.5,85.2 149.9,85.1 150.3,84.9 150.7,84.8 151.1,84.7 151.4,84.6 151.8,84.5 152.2,84.3 152.6,84.2 153.0,84.1 153.4,84.0 153.8,83.9 154.2,83.7 154.6,83.6 154.9,83.5 155.3,83.4 155.7,83.3 156.1,83.1 156.5,83.0 156.9,82.9 157.3,82.8 157.7,82.7 158.1,82.5 158.4,82.4 158.8,82.3 159.2,82.2 159.6,82.1 160.0,81.9 160.4,81.8 160.8,81.7 161.2,81.6 161.6,81.5 161.9,81.3 162.3,81.2 162.7,81.1 163.1,81.0 163.5,80.9 163.9,80.7 164.3,80.6 164.7,80.5 165.1,80.4 165.4,80.3 165.8,80.1 166.2,80.0 166.6,79.9 167.0,79.8 167.4,79.7 167.8,79.5 168.2,79.4 168.6,79.3 168.9,79.2 169.3,79.1 169.7,78.9 170.1,78.8 170.5,78.7 170.9,78.6 171.3,78.5 171.7,78.3 172.1,78.2 172.4,78.1 172.8,78.0 173.2,77.9 173.6,77.7 174.0,77.6 174.4,77.5 174.8,77.4 175.2,77.3 175.6,77.1 175.9,77.0 176.3,76.9 176.7,76.8 177.1,76.7 177.5,76.5 177.9,76.4 178.3,76.3 178.7,76.2 179.1,76.1 179.4,76.2 179.8,76.5 180.2,76.9 180.6,77.3 181.0,77.6 181.4,78.0 181.8,78.3 182.2,78.7 182.6,79.1 182.9,79.4 183.3,79.8 183.7,80.1 184.1,80.5 184.5,80.9 184.9,81.2 185.3,81.6 185.7,81.9 186.1,82.3 186.4,82.7 186.8,83.0 187.2,83.4 187.6,83.7 188.0,84.1 188.4,84.5 188.8,84.8 189.2,85.2 189.6,85.5 189.9,85.9 190.3,86.3 190.7,86.6 191.1,87.0 191.5,87.3 191.9,87.7 192.3,88.1 192.7,88.4 193.1,88.8 193.4,89.1 193.8,89.5 194.2,89.9 194.6,90.2 195.0,90.6 195.4,90.9 195.8,91.3 196.2,91.7 196.6,92.0 196.9,92.4 197.3,92.7 197.7,93.1 198.1,93.5 198.5,93.8 198.9,94.2 199.3,94.5 199.7,94.9 200.1,95.3 200.4,95.6 200.8,96.0 201.2,96.3 201.6,96.7 202.0,97.1 202.4,97.4 202.8,97.8 203.2,98.1 203.6,98.5 203.9,98.9 204.3,99.2 204.7,99.6 205.1,99.9 205.5,100.3 205.9,100.7 206.3,101.0 206.7,101.4 207.1,101.7 207.4,102.1 207.8,102.5 208.2,102.8 208.6,103.2 209.0,103.5 209.4,103.9 209.8,104.3 210.2,104.6 210.6,105.0 210.9,105.3 211.3,105.7 211.7,106.1 212.1,106.4 212.5,106.8 212.9,107.1 213.3,107.5 213.7,107.9 214.1,108.2 214.4,108.6 214.8,108.9 215.2,109.3 215.6,109.7 216.0,110.0 216.4,110.4 216.8,110.7 217.2,111.1 217.6,111.5 217.9,111.8 218.3,112.2 218.7,112.5 219.1,112.9 219.5,113.3 219.9,113.6 220.3,114.0 220.7,114.3 221.1,114.7 221.4,115.1 221.8,115.4 222.2,115.8 222.6,116.1 223.0,116.5 223.4,116.4 223.8,116.3 224.2,116.1 224.6,116.0 224.9,115.9 225.3,115.8 225.7,115.7 226.1,115.5 226.5,115.4 226.9,115.3 227.3,115.2 227.7,115.1 228.1,114.9 228.4,114.8 228.8,114.7 229.2,114.6 229.6,114.5 230.0,114.3 230.4,114.2 230.8,114.1 231.2,114.0 231.6,113.9 231.9,113.7 232.3,113.6 232.7,113.5 233.1,113.4 233.5,113.3 233.9,113.1 234.3,113.0 234.7,112.9 235.1,112.8 235.4,112.7 235.8,112.5 236.2,112.4 236.6,112.3 237.0,112.2 237.4,112.1 237.8,111.9 238.2,111.8 238.6,111.7 238.9,111.6 239.3,111.5 239.7,111.3 240.1,111.2 240.5,111.1 240.9,111.0 241.3,110.9 241.7,110.7 242.1,110.6 242.4,110.5 242.8,110.4 243.2,110.3 243.6,110.1 244.0,110.0 244.4,109.9 244.8,109.8 245.2,109.7 245.6,109.5 245.9,109.4 246.3,109.3 246.7,109.2 247.1,109.1 247.5,108.9 247.9,108.8 248.3,108.7 248.7,108.6 249.1,108.5 249.4,108.3 249.8,108.2 250.2,108.1 250.6,108.0 251.0,107.9 251.4,107.7 251.8,107.6 252.2,107.5 252.6,107.4 252.9,107.3 253.3,107.1 253.7,107.0 254.1,106.9 254.5,106.8 254.9,106.7 255.3,106.5 255.7,106.4 256.1,106.3 256.4,106.2 256.8,106.1 257.2,105.9 257.6,105.8 258.0,105.7 258.4,105.6 258.8,105.5 259.2,105.3 259.6,105.2 259.9,105.1 260.3,105.0 260.7,104.9 261.1,104.7 261.5,104.6 261.9,104.5 262.3,104.4 262.7,104.3 263.1,104.1 263.4,104.0 263.8,103.9 264.2,103.8 264.6,103.7 265.0,103.5 265.4,103.4 265.8,103.3 266.2,103.2 266.6,103.1 266.9,102.8 267.3,102.3 267.7,101.8 268.1,101.3 268.5,100.8 268.9,100.4 269.3,99.9 269.7,99.4 270.1,98.9 270.4,98.4 270.8,98.0 271.2,97.5 271.6,97.0 272.0,96.5 272.4,96.0 272.8,95.6 273.2,95.1 273.6,94.6 273.9,94.1 274.3,93.6 274.7,93.2 275.1,92.7 275.5,92.2 275.9,91.7 276.3,91.2 276.7,90.8 277.1,90.3 277.4,89.8 277.8,89.3 278.2,88.8 278.6,88.4 279.0,87.9 279.4,87.4 279.8,86.9 280.2,86.4 280.6,86.0 280.9,85.5 281.3,85.0 281.7,84.5 282.1,84.0 282.5,83.6 282.9,83.1 283.3,82.6 283.7,82.1 284.1,81.6 284.4,81.2 284.8,80.7 285.2,80.2 285.6,79.7 286.0,79.2 286.4,78.8 286.8,78.3 287.2,77.8 287.6,77.3 287.9,76.8 288.3,76.4 288.7,75.9 289.1,75.4 289.5,74.9 289.9,74.4 290.3,74.0 290.7,73.5 291.1,73.0 291.4,72.5 291.8,72.0 292.2,71.6 292.6,71.1 293.0,70.6 293.4,70.1 293.8,69.6 294.2,69.2 294.6,68.7 294.9,68.2 295.3,67.7 295.7,67.2 296.1,66.8 296.5,66.3 296.9,65.8 297.3,65.3 297.7,64.8 298.1,64.4 298.4,63.9 298.8,63.4 299.2,62.9 299.6,62.4 300.0,62.0 300.4,61.5 300.8,61.0 301.2,60.5 301.6,60.0 301.9,59.6 302.3,59.1 302.7,58.6 303.1,58.1 303.5,57.6 303.9,57.2 304.3,56.7 304.7,56.2 305.1,55.7 305.4,55.2 305.8,54.8 306.2,54.3 306.6,53.8 307.0,53.3 307.4,52.8 307.8,52.4 308.2,51.9 308.6,51.4 308.9,50.9 309.3,50.4 309.7,50.0 310.1,49.5 310.5,49.0 310.9,49.1 311.3,49.2 311.7,49.4 312.1,49.5 312.4,49.6 312.8,49.7 313.2,49.8 313.6,50.0 314.0,50.1 314.4,50.2 314.8,50.3 315.2,50.4 315.6,50.6 315.9,50.7 316.3,50.8 316.7,50.9 317.1,51.0 317.5,51.2 317.9,51.3 318.3,51.4 318.7,51.5 319.1,51.6 319.4,51.8 319.8,51.9 320.2,52.0 320.6,52.1 321.0,52.2 321.4,52.4 321.8,52.5 322.2,52.6 322.6,52.7 322.9,52.8 323.3,53.0 323.7,53.1 324.1,53.2 324.5,53.3 324.9,53.4 325.3,53.6 325.7,53.7 326.1,53.8 326.4,53.9 326.8,54.0 327.2,54.2 327.6,54.3 328.0,54.4 328.4,54.5 328.8,54.6 329.2,54.8 329.6,54.9 329.9,55.0 330.3,55.1 330.7,55.2 331.1,55.4 331.5,55.5 331.9,55.6 332.3,55.7 332.7,55.8 333.1,56.0 333.4,56.1 333.8,56.2 334.2,56.3 334.6,56.4 335.0,56.6 335.4,56.7 335.8,56.8 336.2,56.9 336.6,57.0 336.9,57.2 337.3,57.3 337.7,57.4 338.1,57.5 338.5,57.6 338.9,57.8 339.3,57.9 339.7,58.0 340.1,58.1 340.4,58.2 340.8,58.4 341.2,58.5 341.6,58.6 342.0,58.7 342.4,58.8 342.8,59.0 343.2,59.1 343.6,59.2 343.9,59.3 344.3,59.4 344.7,59.6 345.1,59.7 345.5,59.8 345.9,59.9 346.3,60.0 346.7,60.2 347.1,60.3 347.4,60.4 347.8,60.5 348.2,60.6 348.6,60.8 349.0,60.9 349.4,61.0 349.8,61.1 350.2,61.2 350.6,61.4 350.9,61.5 351.3,61.6 351.7,61.7 352.1,61.8 352.5,62.0 352.9,62.1 353.3,62.2 353.7,62.3 354.1,62.4\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.5\"/><circle cx=\"91.8\" cy=\"130.0\" r=\"4.5\" fill=\"#2f6fca\"/><circle cx=\"135.5\" cy=\"89.5\" r=\"4.5\" fill=\"#2f6fca\"/><circle cx=\"179.3\" cy=\"76.0\" r=\"4.5\" fill=\"#2f6fca\"/><circle cx=\"223.0\" cy=\"116.5\" r=\"4.5\" fill=\"#2f6fca\"/><circle cx=\"266.8\" cy=\"103.0\" r=\"4.5\" fill=\"#2f6fca\"/><circle cx=\"310.5\" cy=\"49.0\" r=\"4.5\" fill=\"#2f6fca\"/><circle cx=\"354.3\" cy=\"62.5\" r=\"4.5\" fill=\"#2f6fca\"/><text x=\"91.8\" y=\"255.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">1</text><text x=\"135.5\" y=\"255.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">2</text><text x=\"179.3\" y=\"255.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">3</text><text x=\"223.0\" y=\"255.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">4</text><text x=\"266.8\" y=\"255.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">5</text><text x=\"310.5\" y=\"255.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">6</text><text x=\"354.3\" y=\"255.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">7</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av varje dag</p><p>Dag 1–7: 8, 11, 12, 9, 10, 14 och 13 °C.</p></li><li><p class=\"facit-rubrik\">Räkna dagar över 10 °C</p><p>Dag 2, 3, 6 och 7. Dag 5 är exakt 10 °C och räknas inte.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 dagar</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av temperaturen dag för dag</p><p>Dag 1–7: 8, 11, 12, 9, 10, 14 och 13 °C.</p></li><li><p class=\"facit-rubrik\">Räkna dagarna med mer än \\(10\\) °C</p><p>Dag 2, 3, 6 och 7. Dag 5 är exakt 10 °C och räknas inte.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 dagar</p></div>",
     "familj": "Avläsa tabeller och diagram",
     "formaga": [
       "begrepp",
@@ -38528,7 +38549,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarstyp": "numeriskt",
     "rättSvar": 4,
     "tolerans": 0,
-    "svarFormat": "numeriskt"
+    "svarFormat": "numeriskt",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.2005",
@@ -38544,7 +38566,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "typ": "största procentuella ökning i tabell",
     "t": "<p>I tabellen visas antalet medlemmar i en förening.</p><table class=\"data\" style=\"width:100%;max-width:420px;text-align:center\"><thead><tr><th scope=\"col\">År</th><th scope=\"col\">2021</th><th scope=\"col\">2022</th><th scope=\"col\">2023</th><th scope=\"col\">2024</th></tr></thead><tbody><tr><td>Medlemmar</td><td>240</td><td>270</td><td>324</td><td>297</td></tr></tbody></table><p>Avgör vilket år antalet medlemmar ökade mest i procent jämfört med året innan.</p>",
     "kgInstruktion": "Svara med årtalet.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna förändringen varje år</p><div class=\"facit-matte\">\\[\\begin{gathered}2022:\\ \\tfrac{270}{240}=1{,}125\\ (+12{,}5\\ \\%)\\\\2023:\\ \\tfrac{324}{270}=1{,}2\\ (+20\\ \\%)\\\\2024:\\ \\tfrac{297}{324}\\approx0{,}917\\ (-8{,}3\\ \\%)\\end{gathered}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2023</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktorn: \\(\\dfrac{\\text{nytt värde}}{\\text{gammalt värde}}\\)</p><div class=\"facit-matte\">\\[\\text{2022: }\\tfrac{270}{240}=1{,}125\\ (+12{,}5\\ \\%)\\]</div><div class=\"facit-matte\">\\[\\text{2023: }\\tfrac{324}{270}=1{,}2\\ (+20\\ \\%)\\]</div><div class=\"facit-matte\">\\[\\text{2024: }\\tfrac{297}{324}\\approx0{,}917\\ (-8{,}3\\ \\%)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2023</p></div>",
     "familj": "Procent och jämförelser i tabeller och diagram",
     "formaga": [
       "procedur",
@@ -38560,7 +38582,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarstyp": "numeriskt",
     "rättSvar": 2023,
     "tolerans": 0,
-    "svarFormat": "numeriskt"
+    "svarFormat": "numeriskt",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.2006",
@@ -38575,7 +38598,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "jämföra antal ur procent i två grupper",
     "t": "<p>På skola A går 300 elever och 40 % av dem åker buss till skolan. På skola B går 640 elever och 25 % av dem åker buss. Hur många fler elever åker buss på skola B än på skola A?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal på varje skola</p><div class=\"facit-matte\">\\[\\begin{gathered}A:\\ 0{,}40\\cdot300=120\\\\B:\\ 0{,}25\\cdot640=160\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Skillnad</p><div class=\"facit-matte\">\\[160-120=40\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 40 elever fler på skola B</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antalet bussåkare: andelen gånger antalet elever</p><div class=\"facit-matte\">\\[A:\\ 0{,}40\\cdot300=120\\]</div><div class=\"facit-matte\">\\[B:\\ 0{,}25\\cdot640=160\\]</div></li><li><p class=\"facit-rubrik\">Skola B minus skola A: \\(160-120\\)</p><div class=\"facit-matte\">\\[160-120=40\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 40 elever fler på skola B</p></div>",
     "familj": "Procent och jämförelser i tabeller och diagram",
     "formaga": [
       "procedur"
@@ -38590,7 +38613,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarstyp": "numeriskt",
     "rättSvar": 40,
     "tolerans": 0,
-    "svarFormat": "numeriskt"
+    "svarFormat": "numeriskt",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.2007",
@@ -38606,7 +38630,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "typ": "välja diagramtyp",
     "t": "<p>Ett hushåll vill visa hur stor andel av den totala elförbrukningen som går till uppvärmning, varmvatten, belysning och hushållsel. Avgör vilken diagramtyp som passar bäst.</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andelar av en helhet</p><p>Ett cirkeldiagram visar hur en helhet fördelas på delar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirkeldiagram</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andelar av en helhet visas i ett cirkeldiagram</p><p>Ett cirkeldiagram visar hur en helhet fördelas på delar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirkeldiagram</p></div>",
     "familj": "Avläsa tabeller och diagram",
     "formaga": [
       "begrepp"
@@ -38642,7 +38666,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
         "ratt": false,
         "kommentar": "Visar samband mellan två variabler."
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.2008",
@@ -38657,7 +38682,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "0/1/0",
     "typ": "total andel ur två grupper",
     "t": "<p>I en enkät var 45 % av de svarande flickor och resten pojkar. Av flickorna hade 60 % ett gymkort, och av pojkarna hade 40 % ett gymkort. Bestäm hur många procent av alla svarande som hade ett gymkort.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andel av alla som är flickor med gymkort</p><div class=\"facit-matte\">\\[0{,}45\\cdot0{,}60=0{,}27\\]</div></li><li><p class=\"facit-rubrik\">Andel av alla som är pojkar med gymkort</p><div class=\"facit-matte\">\\[0{,}55\\cdot0{,}40=0{,}22\\]</div></li><li><p class=\"facit-rubrik\">Addera</p><div class=\"facit-matte\">\\[0{,}27+0{,}22=0{,}49=49\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 49 %</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flickor med gymkort: 60 % av 45 %</p><div class=\"facit-matte\">\\[0{,}45\\cdot0{,}60=0{,}27\\]</div></li><li><p class=\"facit-rubrik\">Pojkar med gymkort: 40 % av 55 %</p><div class=\"facit-matte\">\\[0{,}55\\cdot0{,}40=0{,}22\\]</div></li><li><p class=\"facit-rubrik\">Addera andelarna: \\(0{,}27+0{,}22\\)</p><div class=\"facit-matte\">\\[0{,}27+0{,}22=0{,}49=49\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 49 %</p></div>",
     "familj": "Procent och jämförelser i tabeller och diagram",
     "formaga": [
       "problemlösning",
@@ -38674,7 +38699,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "rättSvar": 49,
     "tolerans": 0,
     "svarFormat": "numeriskt",
-    "svarEnhet": "%"
+    "svarEnhet": "%",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.2009",
@@ -38690,7 +38716,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "typ": "andel ur histogram",
     "t": "<p>Histogrammet visar längden hos 30 elever. Bestäm hur många procent av eleverna som är kortare än 170 cm.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\" role=\"img\" aria-label=\"Histogram: 150–160 cm 4 elever, 160–170 cm 10 elever, 170–180 cm 12 elever och 180–190 cm 4 elever.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"278\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"54\" y1=\"230.0\" x2=\"402\" y2=\"230.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"54\" y1=\"201.1\" x2=\"402\" y2=\"201.1\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"54\" y1=\"172.3\" x2=\"402\" y2=\"172.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"54\" y1=\"143.4\" x2=\"402\" y2=\"143.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"54\" y1=\"114.6\" x2=\"402\" y2=\"114.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"54\" y1=\"85.7\" x2=\"402\" y2=\"85.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"54\" y1=\"56.9\" x2=\"402\" y2=\"56.9\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"54\" y1=\"28.0\" x2=\"402\" y2=\"28.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><rect x=\"54.0\" y=\"172.3\" width=\"87.0\" height=\"57.7\" fill=\"#2f6fca\" fill-opacity=\"0.8\" stroke=\"#fff\" stroke-width=\"1.5\"/><rect x=\"141.0\" y=\"85.7\" width=\"87.0\" height=\"144.3\" fill=\"#2f6fca\" fill-opacity=\"0.8\" stroke=\"#fff\" stroke-width=\"1.5\"/><rect x=\"228.0\" y=\"56.9\" width=\"87.0\" height=\"173.1\" fill=\"#2f6fca\" fill-opacity=\"0.8\" stroke=\"#fff\" stroke-width=\"1.5\"/><rect x=\"315.0\" y=\"172.3\" width=\"87.0\" height=\"57.7\" fill=\"#2f6fca\" fill-opacity=\"0.8\" stroke=\"#fff\" stroke-width=\"1.5\"/><line x1=\"54\" y1=\"230\" x2=\"402\" y2=\"230\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><line x1=\"54\" y1=\"230\" x2=\"54\" y2=\"20\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><text x=\"54.0\" y=\"248.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">150</text><text x=\"141.0\" y=\"248.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">160</text><text x=\"228.0\" y=\"248.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">170</text><text x=\"315.0\" y=\"248.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">180</text><text x=\"402.0\" y=\"248.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">190</text><text x=\"48.0\" y=\"205.1\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">2</text><text x=\"48.0\" y=\"176.3\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">4</text><text x=\"48.0\" y=\"147.4\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">6</text><text x=\"48.0\" y=\"118.6\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">8</text><text x=\"48.0\" y=\"89.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">10</text><text x=\"48.0\" y=\"60.9\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">12</text><text x=\"48.0\" y=\"32.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">14</text><text x=\"48.0\" y=\"16.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#172b3a\">Antal</text><text x=\"228.0\" y=\"272.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">Längd (cm)</text></svg></span>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal under 170 cm</p><div class=\"facit-matte\">\\[4+10=14\\]</div></li><li><p class=\"facit-rubrik\">Andel</p><div class=\"facit-matte\">\\[\\frac{14}{30}\\approx0{,}467=46{,}7\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 46,7 %</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal kortare än 170 cm: \\(4+10\\)</p><div class=\"facit-matte\">\\[4+10=14\\]</div></li><li><p class=\"facit-rubrik\">Andel av de 30 eleverna: \\(\\dfrac{14}{30}\\)</p><div class=\"facit-matte\">\\[\\frac{14}{30}\\approx0{,}467=46{,}7\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 46,7 %</p></div>",
     "familj": "Procent och jämförelser i tabeller och diagram",
     "formaga": [
       "procedur",
@@ -38707,7 +38733,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "rättSvar": 46.7,
     "tolerans": 0.05,
     "svarFormat": "numeriskt",
-    "svarEnhet": "%"
+    "svarEnhet": "%",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.2010",
@@ -38723,7 +38750,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "typ": "proportionell stapelhöjd",
     "t": "<p>Ett företag ökade sin omsättning från 2,4 miljoner kronor till 3,6 miljoner kronor. I ett stapeldiagram, där \\(y\\)-axeln börjar på 0, ritas stapeln för 2,4 miljoner 4,8 cm hög. Bestäm hur hög stapeln för 3,6 miljoner ska vara.</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Staplarna ska vara proportionella mot värdena</p><div class=\"facit-matte\">\\[\\frac{4{,}8}{2{,}4}=2\\ \\text{cm per miljon}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera det nya värdet med samma skala</p><div class=\"facit-matte\">\\[3{,}6\\cdot2=7{,}2\\ \\text{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7,2 cm</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skalan: \\(4{,}8\\) cm för \\(2{,}4\\) miljoner</p><div class=\"facit-matte\">\\[\\frac{4{,}8}{2{,}4}=2\\ \\text{cm per miljon}\\]</div></li><li><p class=\"facit-rubrik\">Stapeln för \\(3{,}6\\) miljoner</p><div class=\"facit-matte\">\\[3{,}6\\cdot2=7{,}2\\ \\text{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7,2 cm</p></div>",
     "familj": "Procent och jämförelser i tabeller och diagram",
     "formaga": [
       "begrepp",
@@ -38740,7 +38767,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "rättSvar": 7.2,
     "tolerans": 0,
     "svarFormat": "numeriskt",
-    "svarEnhet": "cm"
+    "svarEnhet": "cm",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.2011",
@@ -38755,7 +38783,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "0/1/0",
     "typ": "procent och procentenheter",
     "t": "<p>Andelen rökare i en kommun minskade från 20 % till 15 %. Bestäm hur många procent andelen rökare minskade.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minskningen i procentenheter</p><div class=\"facit-matte\">\\[20-15=5\\ \\text{procentenheter}\\]</div></li><li><p class=\"facit-rubrik\">Minskningen i procent av ursprungsvärdet</p><div class=\"facit-matte\">\\[\\frac{5}{20}=0{,}25=25\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25 %</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minskningen i procentenheter: \\(20-15\\)</p><div class=\"facit-matte\">\\[20-15=5\\ \\text{procentenheter}\\]</div></li><li><p class=\"facit-rubrik\">Minskningen i procent av 20 %: \\(\\dfrac{5}{20}\\)</p><div class=\"facit-matte\">\\[\\frac{5}{20}=0{,}25=25\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25 %</p></div>",
     "familj": "Procent och jämförelser i tabeller och diagram",
     "formaga": [
       "begrepp",
@@ -38772,7 +38800,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "rättSvar": 25,
     "tolerans": 0,
     "svarFormat": "numeriskt",
-    "svarEnhet": "%"
+    "svarEnhet": "%",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.2012",

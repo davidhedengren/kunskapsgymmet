@@ -77874,7 +77874,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>En månghörning med \\(n\\) hörn har \\(\\frac{n(n-3)}{2}\\) diagonaler. Hur många hörn har en månghörning med 90 diagonaler?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ställ upp och skriv i normalform</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\frac{n(n-3)}{2}=90\\\\&n^2-3n=180\\\\&n^2-3n-180=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln med \\(n\\) som obekant</p><div class=\"facit-matte\">\\[\\begin{aligned}&n=1{,}5\\pm\\sqrt{2{,}25+180}\\\\&n=1{,}5\\pm13{,}5\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Antalet hörn är positivt, så \\(n=-12\\) förkastas</p><div class=\"facit-matte\">\\[n=15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Månghörningen har 15 hörn.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal diagonaler: \\(\\frac{n(n-3)}{2}=90\\)</p><div class=\"facit-matte\">\\[n(n-3)=180\\]</div><div class=\"facit-matte\">\\[n^2-3n-180=0\\]</div></li><li><p class=\"facit-rubrik\">Pq-formeln med \\(n\\) som obekant, \\(p=-3\\) och \\(q=-180\\)</p><div class=\"facit-matte\">\\[n=1{,}5\\pm\\sqrt{2{,}25+180}\\]</div><div class=\"facit-matte\">\\[n=1{,}5\\pm\\sqrt{182{,}25}\\]</div><div class=\"facit-matte\">\\[n=1{,}5\\pm13{,}5\\]</div></li><li><p class=\"facit-rubrik\">Två fall: \\(n=15\\) och \\(n=-12\\)</p><p>Ett antal hörn kan inte vara negativt. Kontroll: \\(\\frac{15\\cdot12}{2}=90\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Månghörningen har 15 hörn.</p></div>",
     "familj": "Talproblem och villkor",
     "formaga": [
       "procedur",
@@ -77891,7 +77891,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Multiplicera båda leden med 2 och skriv ekvationen i normalform. Vilken lösning kan vara ett antal hörn?</p>",
-    "tillagd": "ma2 andragradsekvationer tillampningar 2026-12-09"
+    "tillagd": "ma2 andragradsekvationer tillampningar 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1759",
@@ -77905,7 +77906,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>En rektangulär gräsmatta är 30 m lång och 20 m bred. Två lika breda gångar korsar gräsmattan, en på längden och en på bredden. Gångarna täcker tillsammans 118,75 m². Hur breda är gångarna?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 390 256\" width=\"390\" height=\"256\" role=\"img\" aria-label=\"En rektangulär gräsmatta med två lika breda gångar som korsar varandra mitt på\" style=\"max-width:100%;height:auto\"><title>En rektangulär gräsmatta med två lika breda gångar som korsar varandra mitt på</title><rect width=\"390\" height=\"256\" fill=\"#fff\"/><rect x=\"30\" y=\"20\" width=\"300\" height=\"200\" fill=\"#d9eed0\" stroke=\"#203746\" stroke-width=\"2\"/><rect x=\"168\" y=\"20\" width=\"24\" height=\"200\" fill=\"#efe3c6\" stroke=\"#526777\" stroke-width=\"1\"/><rect x=\"30\" y=\"108\" width=\"300\" height=\"24\" fill=\"#efe3c6\" stroke=\"#526777\" stroke-width=\"1\"/><rect x=\"168\" y=\"108\" width=\"24\" height=\"24\" fill=\"#efe3c6\"/><text x=\"180\" y=\"244\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\">30 m</text><text x=\"340\" y=\"124\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\">20 m</text><text x=\"180\" y=\"14\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-style=\"italic\">x</text><text x=\"22\" y=\"125\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gångarnas area: \\(30x+20x-x^2\\)</p><p>Kvadraten där gångarna korsar varandra räknas två gånger och dras bort en gång.</p><div class=\"facit-matte\">\\[\\begin{aligned}&50x-x^2=118{,}75\\\\&x^2-50x+118{,}75=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(x=-\\frac p2\\pm\\sqrt{\\left(\\frac p2\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x=25\\pm\\sqrt{625-118{,}75}\\\\&x=25\\pm22{,}5\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Gången kan inte vara bredare än gräsmattan, så \\(x=47{,}5\\) förkastas</p><div class=\"facit-matte\">\\[x=2{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Gångarna är 2,5 m breda.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gångarnas area: \\(30x+20x-x^2\\)</p><p>Rutan där gångarna korsar varandra ingår i båda gångarna och dras bort en gång.</p><div class=\"facit-matte\">\\[50x-x^2=118{,}75\\]</div><div class=\"facit-matte\">\\[x^2-50x+118{,}75=0\\]</div></li><li><p class=\"facit-rubrik\">Pq-formeln: \\(x=-\\frac{p}{2}\\pm\\sqrt{\\left(\\frac{p}{2}\\right)^2-q}\\)</p><p>Här är \\(p=-50\\) och \\(q=118{,}75\\).</p><div class=\"facit-matte\">\\[x=25\\pm\\sqrt{625-118{,}75}\\]</div><div class=\"facit-matte\">\\[x=25\\pm\\sqrt{506{,}25}\\]</div><div class=\"facit-matte\">\\[x=25\\pm22{,}5\\]</div></li><li><p class=\"facit-rubrik\">Två fall: \\(x=2{,}5\\) och \\(x=47{,}5\\)</p><p>En gång kan inte vara 47,5 m bred när gräsmattan är 20 m bred. Kontroll: \\(50\\cdot2{,}5-2{,}5^2=118{,}75\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Gångarna är 2,5 m breda.</p></div>",
     "familj": "Andragradsekvationer i geometri",
     "formaga": [
       "modellering",
@@ -77923,7 +77924,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Teckna arean av varje gång. Hur stor är rutan där de korsar varandra, och hur många gånger har du räknat den?</p>",
-    "tillagd": "ma2 andragradsekvationer tillampningar 2026-12-09"
+    "tillagd": "ma2 andragradsekvationer tillampningar 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1760",
@@ -77937,7 +77939,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Summan \\(1+2+3+\\dots+n\\) är lika med \\(\\frac{n(n+1)}{2}\\). Hur många tal ska adderas för att summan ska bli 105?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ställ upp och skriv i normalform</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\frac{n(n+1)}{2}=105\\\\&n^2+n-210=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln med \\(n\\) som obekant</p><div class=\"facit-matte\">\\[\\begin{aligned}&n=-0{,}5\\pm\\sqrt{0{,}25+210}\\\\&n=-0{,}5\\pm14{,}5\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Ett antal är positivt, så \\(n=-15\\) förkastas</p><div class=\"facit-matte\">\\[n=14\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 14 tal ska adderas.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Summan av talen 1 till \\(n\\): \\(\\frac{n(n+1)}{2}=105\\)</p><div class=\"facit-matte\">\\[n(n+1)=210\\]</div><div class=\"facit-matte\">\\[n^2+n-210=0\\]</div></li><li><p class=\"facit-rubrik\">Faktorisera: två tal med summan \\(1\\) och produkten \\(-210\\)</p><p>Talen 15 och \\(-14\\) fungerar.</p><div class=\"facit-matte\">\\[(n+15)(n-14)=0\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: \\(n=14\\) eller \\(n=-15\\)</p><p>Ett antal tal är positivt. Kontroll: \\(\\frac{14\\cdot15}{2}=105\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 14 tal ska adderas.</p></div>",
     "familj": "Talproblem och villkor",
     "formaga": [
       "procedur"
@@ -77952,8 +77954,9 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
-    "ledtrad": "<p>Sätt \\(\\frac{n(n+1)}{2}=105\\) och multiplicera bort nämnaren. Vilken lösning kan vara ett antal tal?</p>",
-    "tillagd": "ma2 andragradsekvationer tillampningar 2026-12-09"
+    "ledtrad": "<p>Sätt \\(\\frac{n(n+1)}{2}=105\\) och multiplicera båda leden med 2. Vilka två heltal i följd har produkten 210?</p>",
+    "tillagd": "ma2 andragradsekvationer tillampningar 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1761",
@@ -77967,7 +77970,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Av en kartongbit som är 30 cm × 20 cm görs en öppen låda. I varje hörn klipps en kvadrat med sidan \\(x\\) cm bort, och kanterna viks upp. Lådans botten ska ha arean 336 cm². Bestäm bottens längd och bredd.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bottens mått blir \\(30-2x\\) och \\(20-2x\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&(30-2x)(20-2x)=336\\\\&4x^2-100x+600=336\\\\&x^2-25x+66=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(x=-\\frac p2\\pm\\sqrt{\\left(\\frac p2\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x=12{,}5\\pm\\sqrt{156{,}25-66}\\\\&x=12{,}5\\pm9{,}5\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">\\(x=22\\) går inte, eftersom \\(20-2\\cdot22\\lt0\\)</p><div class=\"facit-matte\">\\[x=3\\]</div></li><li><p class=\"facit-rubrik\">Bottens mått med \\(x=3\\)</p><div class=\"facit-matte\">\\[30-6=24,\\qquad20-6=14\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Botten är 24 cm lång och 14 cm bred.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bottens mått: \\(30-2x\\) och \\(20-2x\\)</p><p>En kvadrat med sidan \\(x\\) klipps bort i båda ändarna av varje sida.</p></li><li><p class=\"facit-rubrik\">Bottens area: \\((30-2x)(20-2x)=336\\)</p><div class=\"facit-matte\">\\[600-100x+4x^2=336\\]</div><div class=\"facit-matte\">\\[4x^2-100x+264=0\\]</div><div class=\"facit-matte\">\\[x^2-25x+66=0\\]</div></li><li><p class=\"facit-rubrik\">Pq-formeln: \\(x=-\\frac{p}{2}\\pm\\sqrt{\\left(\\frac{p}{2}\\right)^2-q}\\)</p><p>Här är \\(p=-25\\) och \\(q=66\\).</p><div class=\"facit-matte\">\\[x=12{,}5\\pm\\sqrt{156{,}25-66}\\]</div><div class=\"facit-matte\">\\[x=12{,}5\\pm\\sqrt{90{,}25}\\]</div><div class=\"facit-matte\">\\[x=12{,}5\\pm9{,}5\\]</div></li><li><p class=\"facit-rubrik\">\\(x=22\\) går inte, eftersom \\(20-2\\cdot22\\lt0\\)</p><p>Med \\(x=3\\) blir botten \\(30-6=24\\) cm lång och \\(20-6=14\\) cm bred.</p><div class=\"facit-matte\">\\[24\\cdot14=336\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Botten är 24 cm lång och 14 cm bred.</p></div>",
     "familj": "Andragradsekvationer i geometri",
     "formaga": [
       "modellering",
@@ -78003,7 +78006,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarEnhet": [
       "cm",
       "cm"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1762",
@@ -78017,7 +78021,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Bredden \\(x\\) cm i en rektangel uppfyller ekvationen \\(x^2+4x-96=0\\). Ekvationen har lösningarna \\(x=8\\) och \\(x=-12\\). Vilken slutsats stämmer?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kontroll av \\(x=8\\)</p><div class=\"facit-matte\">\\[64+32-96=0\\]</div></li><li><p class=\"facit-rubrik\">En bredd är positiv, så \\(x=-12\\) förkastas</p><p>Bara \\(x=8\\) kan vara en bredd.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bredden är 8 cm.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båda rötterna löser \\(x^2+4x-96=0\\)</p><div class=\"facit-matte\">\\[8^2+4\\cdot8-96=0\\]</div><div class=\"facit-matte\">\\[(-12)^2+4\\cdot(-12)-96=0\\]</div></li><li><p class=\"facit-rubrik\">En bredd är positiv, så \\(x=-12\\) passar inte</p><p>Bara \\(x=8\\) kan vara en bredd. Ekvationen har två lösningar, men situationen har en.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bredden är 8 cm.</p></div>",
     "familj": "Talproblem och villkor",
     "formaga": [
       "begrepp",
@@ -78055,7 +78059,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Kan en sida i en rektangel ha en negativ längd?</p>",
-    "tillagd": "ma2 andragradsekvationer tillampningar 2026-12-09"
+    "tillagd": "ma2 andragradsekvationer tillampningar 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1763",
@@ -78069,7 +78074,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Ett parallelltrapets har de parallella sidorna \\(x\\) cm och \\((x+4)\\) cm och höjden \\(x\\) cm. Arean är 30 cm². Bestäm \\(x\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Trapetsets area: \\(A=\\frac{(a+b)\\cdot h}{2}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\frac{(x+x+4)\\cdot x}{2}=30\\\\&(x+2)x=30\\\\&x^2+2x-30=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(x=-\\frac p2\\pm\\sqrt{\\left(\\frac p2\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[x=-1\\pm\\sqrt{1+30}=-1\\pm\\sqrt{31}\\]</div></li><li><p class=\"facit-rubrik\">\\(x\\) är en längd, så den negativa roten förkastas</p><div class=\"facit-matte\">\\[x=-1+\\sqrt{31}\\approx4{,}57\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-1+\\sqrt{31}\\approx4{,}57\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parallelltrapetsets area: \\(A=\\frac{(a+b)\\cdot h}{2}\\)</p><div class=\"facit-matte\">\\[\\frac{(x+x+4)\\cdot x}{2}=30\\]</div><div class=\"facit-matte\">\\[(x+2)x=30\\]</div><div class=\"facit-matte\">\\[x^2+2x=30\\]</div></li><li><p class=\"facit-rubrik\">Kvadratkomplettering: lägg till \\(1\\) i båda leden</p><div class=\"facit-matte\">\\[x^2+2x+1=31\\]</div><div class=\"facit-matte\">\\[(x+1)^2=31\\]</div></li><li><p class=\"facit-rubrik\">Två fall: \\(x+1=\\sqrt{31}\\) eller \\(x+1=-\\sqrt{31}\\)</p><p>\\(x=-1-\\sqrt{31}\\) är negativ och kan inte vara en längd.</p><div class=\"facit-matte\">\\[x=-1+\\sqrt{31}\\]</div><div class=\"facit-matte\">\\[x\\approx4{,}57\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-1+\\sqrt{31}\\approx4{,}57\\)</p></div>",
     "familj": "Andragradsekvationer i geometri",
     "formaga": [
       "procedur"
@@ -78084,8 +78089,9 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
-    "ledtrad": "<p>Använd \\(A=\\frac{(a+b)\\cdot h}{2}\\) och förenkla \\(\\frac{2x+4}{2}\\) innan du multiplicerar med höjden.</p>",
-    "tillagd": "ma2 andragradsekvationer tillampningar 2026-12-09"
+    "ledtrad": "<p>Använd \\(A=\\frac{(a+b)\\cdot h}{2}\\). Förenkla \\(\\frac{2x+4}{2}\\) innan du multiplicerar med höjden.</p>",
+    "tillagd": "ma2 andragradsekvationer tillampningar 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1764",
@@ -78099,7 +78105,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Ett tåg kör 240 km. Om medelfarten hade varit 20 km/h högre hade resan tagit en timme kortare tid. Vilken medelfart hade tåget?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tiden: \\(t=\\frac sv\\)</p><p>Med farten \\(v\\) km/h tar resan \\(\\frac{240}{v}\\) h och med \\(v+20\\) tar den \\(\\frac{240}{v+20}\\) h.</p></li><li><p class=\"facit-rubrik\">Skillnaden i tid är en timme</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\frac{240}{v}-\\frac{240}{v+20}=1\\\\&240(v+20)-240v=v(v+20)\\\\&v^2+20v-4800=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln med \\(v\\) som obekant</p><div class=\"facit-matte\">\\[\\begin{aligned}&v=-10\\pm\\sqrt{100+4800}\\\\&v=-10\\pm70\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Farten är positiv, så \\(v=-80\\) förkastas</p><div class=\"facit-matte\">\\[v=60\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tåget hade medelfarten 60 km/h.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Restiden: \\(t=\\frac{s}{v}\\)</p><p>Med farten \\(v\\) km/h tar resan \\(\\frac{240}{v}\\) h, och med \\(v+20\\) km/h tar den \\(\\frac{240}{v+20}\\) h.</p></li><li><p class=\"facit-rubrik\">Den snabbare resan tar en timme kortare tid</p><div class=\"facit-matte\">\\[\\frac{240}{v}-\\frac{240}{v+20}=1\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera båda leden med \\(v(v+20)\\)</p><div class=\"facit-matte\">\\[240(v+20)-240v\\]</div><div class=\"facit-matte\">\\[=v(v+20)\\]</div><div class=\"facit-matte\">\\[4800=v^2+20v\\]</div><div class=\"facit-matte\">\\[v^2+20v-4800=0\\]</div></li><li><p class=\"facit-rubrik\">Pq-formeln med \\(v\\) som obekant, \\(p=20\\) och \\(q=-4800\\)</p><div class=\"facit-matte\">\\[v=-10\\pm\\sqrt{100+4800}\\]</div><div class=\"facit-matte\">\\[v=-10\\pm70\\]</div></li><li><p class=\"facit-rubrik\">Två fall: \\(v=60\\) och \\(v=-80\\)</p><p>En fart är positiv. Kontroll: \\(\\frac{240}{60}-\\frac{240}{80}=4-3=1\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tåget hade medelfarten 60 km/h.</p></div>",
     "familj": "Talproblem och villkor",
     "formaga": [
       "modellering",
@@ -78117,7 +78123,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Teckna restiden med båda farterna. Skillnaden är en timme. Multiplicera bort nämnarna.</p>",
-    "tillagd": "ma2 andragradsekvationer tillampningar 2026-12-09"
+    "tillagd": "ma2 andragradsekvationer tillampningar 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1765",
@@ -78131,7 +78138,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>En rätvinklig triangel har omkretsen 56 cm och hypotenusan 25 cm. Bestäm kateternas längder.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Omkretsen ger summan av kateterna</p><div class=\"facit-matte\">\\[x+y=56-25=31\\quad\\Rightarrow\\quad y=31-x\\]</div></li><li><p class=\"facit-rubrik\">Pythagoras sats: \\(x^2+y^2=25^2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x^2+(31-x)^2=625\\\\&2x^2-62x+336=0\\\\&x^2-31x+168=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(x=-\\frac p2\\pm\\sqrt{\\left(\\frac p2\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x=15{,}5\\pm\\sqrt{240{,}25-168}\\\\&x=15{,}5\\pm8{,}5\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Båda rötterna ger samma triangel</p><div class=\"facit-matte\">\\[x=7\\Rightarrow y=24,\\qquad x=24\\Rightarrow y=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kateterna är 7 cm och 24 cm.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kateternas summa: \\(x+y=56-25=31\\)</p><p>Kalla kateterna \\(x\\) och \\(y\\).</p></li><li><p class=\"facit-rubrik\">Pythagoras sats: \\(x^2+y^2=625\\)</p><p>Kvadrera summan: \\((x+y)^2=x^2+y^2+2xy\\).</p><div class=\"facit-matte\">\\[31^2=625+2xy\\]</div><div class=\"facit-matte\">\\[961=625+2xy\\]</div><div class=\"facit-matte\">\\[xy=168\\]</div></li><li><p class=\"facit-rubrik\">Kateterna är rötterna till \\(t^2-31t+168=0\\)</p><p>Summan av rötterna är 31 och produkten 168.</p><div class=\"facit-matte\">\\[t=15{,}5\\pm\\sqrt{240{,}25-168}\\]</div><div class=\"facit-matte\">\\[t=15{,}5\\pm8{,}5\\]</div></li><li><p class=\"facit-rubrik\">Kateterna 7 och 24</p><div class=\"facit-matte\">\\[7+24+25=56\\]</div><div class=\"facit-matte\">\\[7^2+24^2=49+576=625\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kateterna är 7 cm och 24 cm.</p></div>",
     "familj": "Andragradsekvationer i geometri",
     "formaga": [
       "problemlösning"
@@ -78155,7 +78162,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
-    "ledtrad": "<p>Omkretsen ger summan av kateterna. Uttryck den ena kateten med den andra och använd Pythagoras sats.</p>",
+    "ledtrad": "<p>Omkretsen ger \\(x+y\\). Kvadrera summan och använd Pythagoras sats för att få produkten \\(xy\\).</p>",
     "tillagd": "ma2 andragradsekvationer tillampningar 2026-12-09",
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
@@ -78166,7 +78173,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarEnhet": [
       "cm",
       "cm"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1766",
@@ -78179,8 +78187,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     ],
     "niva": "C",
     "poang": "0/1/0",
-    "t": "<p>En teater säljer 400 biljetter när priset är 80 kr. Teatern räknar med att varje krona som priset sänks ger 10 sålda biljetter till. Vilket biljettpris ger intäkten 35 000 kr?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Priset \\(x\\) kr: antalet biljetter är \\(400+10(80-x)=1200-10x\\)</p><div class=\"facit-matte\">\\[x(1200-10x)=35\\,000\\]</div></li><li><p class=\"facit-rubrik\">Normalform: dela med \\(-10\\)</p><div class=\"facit-matte\">\\[x^2-120x+3500=0\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(x=-\\frac p2\\pm\\sqrt{\\left(\\frac p2\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x=60\\pm\\sqrt{3600-3500}\\\\&x=60\\pm10\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Båda priserna går</p><div class=\"facit-matte\">\\[x=50\\colon\\ 50\\cdot700=35\\,000,\\qquad x=70\\colon\\ 70\\cdot500=35\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Priset 50 kr eller 70 kr ger intäkten 35 000 kr.</p></div>",
+    "t": "<p>En teater säljer 400 biljetter när priset är 80 kr. Teatern räknar med att varje krona som priset sänks ger 10 sålda biljetter till. Vilket biljettpris ger intäkten 35 000 kr?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal biljetter vid priset \\(x\\) kr: \\(400+10(80-x)\\)</p><div class=\"facit-matte\">\\[400+800-10x=1200-10x\\]</div></li><li><p class=\"facit-rubrik\">Intäkten: \\(x(1200-10x)=35\\,000\\)</p><div class=\"facit-matte\">\\[1200x-10x^2=35\\,000\\]</div><div class=\"facit-matte\">\\[-10x^2+1200x-35\\,000=0\\]</div></li><li><p class=\"facit-rubrik\">Dela med \\(-10\\) så att \\(x^2\\) får koefficienten 1</p><div class=\"facit-matte\">\\[x^2-120x+3500=0\\]</div></li><li><p class=\"facit-rubrik\">Pq-formeln: \\(x=-\\frac{p}{2}\\pm\\sqrt{\\left(\\frac{p}{2}\\right)^2-q}\\)</p><p>Här är \\(p=-120\\) och \\(q=3500\\).</p><div class=\"facit-matte\">\\[x=60\\pm\\sqrt{3600-3500}\\]</div><div class=\"facit-matte\">\\[x=60\\pm10\\]</div></li><li><p class=\"facit-rubrik\">Båda priserna fungerar</p><div class=\"facit-matte\">\\[50\\cdot700=35\\,000\\]</div><div class=\"facit-matte\">\\[70\\cdot500=35\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Priset 50 kr eller 70 kr ger intäkten 35 000 kr.</p></div>",
     "familj": "Talproblem och villkor",
     "formaga": [
       "modellering",
@@ -78216,7 +78224,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarEnhet": [
       "kr",
       "kr"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1767",
@@ -78230,7 +78239,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>En kvadrat har sidan \\(x\\) cm. Den görs om till en rektangel genom att den ena sidan förlängs med 3 cm och den andra förkortas med 2 cm. Rektangelns area är 104 cm². Bestäm rektangelns sidor.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rektangelns sidor är \\(x+3\\) och \\(x-2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&(x+3)(x-2)=104\\\\&x^2+x-6=104\\\\&x^2+x-110=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(x=-\\frac p2\\pm\\sqrt{\\left(\\frac p2\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x=-0{,}5\\pm\\sqrt{0{,}25+110}\\\\&x=-0{,}5\\pm10{,}5\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sidan är positiv, så \\(x=-11\\) förkastas</p><div class=\"facit-matte\">\\[x=10:\\quad x+3=13,\\qquad x-2=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Rektangelns sidor är 13 cm och 8 cm.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rektangelns sidor: \\(x+3\\) och \\(x-2\\)</p><div class=\"facit-matte\">\\[(x+3)(x-2)=104\\]</div><div class=\"facit-matte\">\\[x^2+x-6=104\\]</div><div class=\"facit-matte\">\\[x^2+x-110=0\\]</div></li><li><p class=\"facit-rubrik\">Faktorisera: två tal med summan \\(1\\) och produkten \\(-110\\)</p><p>Talen 11 och \\(-10\\) fungerar.</p><div class=\"facit-matte\">\\[(x+11)(x-10)=0\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: \\(x=10\\) eller \\(x=-11\\)</p><p>Kvadratens sida är positiv, så \\(x=10\\). Sidorna blir \\(10+3=13\\) cm och \\(10-2=8\\) cm.</p><div class=\"facit-matte\">\\[13\\cdot8=104\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Rektangelns sidor är 13 cm och 8 cm.</p></div>",
     "familj": "Andragradsekvationer i geometri",
     "formaga": [
       "procedur"
@@ -78254,7 +78263,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
-    "ledtrad": "<p>Skriv rektangelns sidor med \\(x\\). Multiplicera ihop parenteserna och skriv ekvationen i normalform.</p>",
+    "ledtrad": "<p>Rektangelns sidor är \\(x+3\\) och \\(x-2\\). Multiplicera ut och skriv ekvationen som \\(x^2+px+q=0\\).</p>",
     "tillagd": "ma2 andragradsekvationer tillampningar 2026-12-09",
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
@@ -78265,7 +78274,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarEnhet": [
       "cm",
       "cm"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1768",
@@ -78279,7 +78289,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Två positiva tal skiljer sig med 4. Summan av talens kvadrater är 106. Bestäm talen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Talen \\(x\\) och \\(x+4\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x^2+(x+4)^2=106\\\\&2x^2+8x+16=106\\\\&x^2+4x-45=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(x=-\\frac p2\\pm\\sqrt{\\left(\\frac p2\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x=-2\\pm\\sqrt{4+45}\\\\&x=-2\\pm7\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Talen är positiva, så \\(x=-9\\) förkastas</p><div class=\"facit-matte\">\\[x=5,\\qquad x+4=9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Talen är 5 och 9.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Talen \\(x\\) och \\(x+4\\): \\(x^2+(x+4)^2=106\\)</p><div class=\"facit-matte\">\\[x^2+x^2+8x+16=106\\]</div><div class=\"facit-matte\">\\[2x^2+8x-90=0\\]</div></li><li><p class=\"facit-rubrik\">Dela med 2 så att \\(x^2\\) får koefficienten 1</p><div class=\"facit-matte\">\\[x^2+4x-45=0\\]</div></li><li><p class=\"facit-rubrik\">Pq-formeln: \\(x=-\\frac{p}{2}\\pm\\sqrt{\\left(\\frac{p}{2}\\right)^2-q}\\)</p><p>Här är \\(p=4\\) och \\(q=-45\\).</p><div class=\"facit-matte\">\\[x=-2\\pm\\sqrt{4+45}\\]</div><div class=\"facit-matte\">\\[x=-2\\pm7\\]</div></li><li><p class=\"facit-rubrik\">Två fall: \\(x=5\\) och \\(x=-9\\)</p><p>Talen ska vara positiva. Talen är 5 och 9, och \\(25+81=106\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Talen är 5 och 9.</p></div>",
     "familj": "Talproblem och villkor",
     "formaga": [
       "procedur"
@@ -78310,7 +78320,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "det mindre talet",
       "det större talet"
     ],
-    "antalSvar": 2
+    "antalSvar": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1769",
@@ -78324,7 +78335,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>En rektangulär hage ska byggas intill en mur. Muren bildar den ena sidan, så bara tre sidor behöver stängsel. Det finns 60 m stängsel, och hagen ska ha arean 400 m². Hagen ska vara längre längs muren än ut från muren. Bestäm hagens mått.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 190\" width=\"360\" height=\"190\" role=\"img\" aria-label=\"En rektangulär hage intill en mur med stängsel på tre sidor\" style=\"max-width:100%;height:auto\"><title>En rektangulär hage intill en mur med stängsel på tre sidor</title><rect width=\"360\" height=\"190\" fill=\"#fff\"/><line x1=\"20\" y1=\"34\" x2=\"340\" y2=\"34\" stroke=\"#526777\" stroke-width=\"8\"/><text x=\"180\" y=\"22\" fill=\"#526777\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\">mur</text><polyline points=\"80,38 80,150 280,150 280,38\" fill=\"#eef6e9\" stroke=\"#0b6fa4\" stroke-width=\"3\"/><text x=\"70\" y=\"99\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"290\" y=\"99\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">x</text><text x=\"180\" y=\"172\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\">60 − 2<tspan font-style=\"italic\">x</tspan></text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sidan ut från muren \\(x\\) m, sidan längs muren \\((60-2x)\\) m</p><div class=\"facit-matte\">\\[\\begin{aligned}&x(60-2x)=400\\\\&-2x^2+60x-400=0\\\\&x^2-30x+200=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(x=-\\frac p2\\pm\\sqrt{\\left(\\frac p2\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x=15\\pm\\sqrt{225-200}\\\\&x=15\\pm5\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Pröva båda rötterna mot villkoret</p><div class=\"facit-matte\">\\[x=10\\colon\\ 60-20=40,\\qquad x=20\\colon\\ 60-40=20\\]</div></li><li><p class=\"facit-rubrik\">Hagen ska vara längre längs muren</p><p>Bara \\(x=10\\) ger en längre sida längs muren, 40 m.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Hagen ska vara 10 m ut från muren och 40 m längs muren.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ut från muren \\(x\\) m, längs muren \\(60-2x\\) m</p><p>Två stängselsidor går ut från muren.</p><div class=\"facit-matte\">\\[x(60-2x)=400\\]</div><div class=\"facit-matte\">\\[-2x^2+60x-400=0\\]</div></li><li><p class=\"facit-rubrik\">Dela med \\(-2\\) så att \\(x^2\\) får koefficienten 1</p><div class=\"facit-matte\">\\[x^2-30x+200=0\\]</div></li><li><p class=\"facit-rubrik\">Pq-formeln: \\(x=-\\frac{p}{2}\\pm\\sqrt{\\left(\\frac{p}{2}\\right)^2-q}\\)</p><p>Här är \\(p=-30\\) och \\(q=200\\).</p><div class=\"facit-matte\">\\[x=15\\pm\\sqrt{225-200}\\]</div><div class=\"facit-matte\">\\[x=15\\pm5\\]</div></li><li><p class=\"facit-rubrik\">Pröva \\(x=10\\) och \\(x=20\\) mot villkoret</p><p>\\(x=10\\) ger 40 m längs muren, och \\(x=20\\) ger 20 m. Bara \\(x=10\\) ger en längre sida längs muren.</p><div class=\"facit-matte\">\\[10\\cdot40=400\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Hagen ska vara 10 m ut från muren och 40 m längs muren.</p></div>",
     "familj": "Andragradsekvationer i geometri",
     "formaga": [
       "modellering",
@@ -78360,7 +78371,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarEnhet": [
       "m",
       "m"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1770",
@@ -78374,7 +78386,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Två pumpar tömmer tillsammans en bassäng på 6 timmar. Ensam behöver den ena pumpen 5 timmar längre tid än den andra. Hur lång tid behöver varje pump ensam?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andel av bassängen per timme: \\(\\frac1x\\) och \\(\\frac1{x+5}\\)</p><div class=\"facit-matte\">\\[\\frac1x+\\frac1{x+5}=\\frac16\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med \\(6x(x+5)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&6(x+5)+6x=x(x+5)\\\\&12x+30=x^2+5x\\\\&x^2-7x-30=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(x=-\\frac p2\\pm\\sqrt{\\left(\\frac p2\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x=3{,}5\\pm\\sqrt{12{,}25+30}\\\\&x=3{,}5\\pm6{,}5\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Tiden är positiv, så \\(x=-3\\) förkastas</p><div class=\"facit-matte\">\\[x=10,\\qquad x+5=15\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: \\(\\frac1{10}+\\frac1{15}=\\frac16\\)</p><div class=\"facit-matte\">\\[\\frac1{10}+\\frac1{15}=\\frac{3+2}{30}=\\frac16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den ena pumpen behöver 10 timmar och den andra 15 timmar.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andel av bassängen per timme: \\(\\frac{1}{x}\\) och \\(\\frac{1}{x+5}\\)</p><p>Den snabbare pumpen behöver \\(x\\) timmar.</p><div class=\"facit-matte\">\\[\\frac{1}{x}+\\frac{1}{x+5}=\\frac{1}{6}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera båda leden med \\(6x(x+5)\\)</p><div class=\"facit-matte\">\\[6(x+5)+6x=x(x+5)\\]</div><div class=\"facit-matte\">\\[12x+30=x^2+5x\\]</div><div class=\"facit-matte\">\\[x^2-7x-30=0\\]</div></li><li><p class=\"facit-rubrik\">Pq-formeln: \\(x=-\\frac{p}{2}\\pm\\sqrt{\\left(\\frac{p}{2}\\right)^2-q}\\)</p><p>Här är \\(p=-7\\) och \\(q=-30\\).</p><div class=\"facit-matte\">\\[x=3{,}5\\pm\\sqrt{12{,}25+30}\\]</div><div class=\"facit-matte\">\\[x=3{,}5\\pm6{,}5\\]</div></li><li><p class=\"facit-rubrik\">Två fall: \\(x=10\\) och \\(x=-3\\)</p><p>En tid är positiv. Den andra pumpen behöver 15 timmar.</p><div class=\"facit-matte\">\\[\\frac{1}{10}+\\frac{1}{15}=\\frac{3+2}{30}=\\frac{1}{6}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den ena pumpen behöver 10 timmar och den andra 15 timmar.</p></div>",
     "familj": "Talproblem och villkor",
     "formaga": [
       "modellering",
@@ -78410,7 +78422,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarEnhet": [
       "h",
       "h"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1771",
@@ -78424,7 +78437,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>En stege som är 5,0 m lång står lutad mot en vägg. Om stegens fot flyttas 1,0 m längre ut från väggen glider toppen 1,0 m nedåt. Hur långt från väggen står foten från början?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pythagoras sats före och efter: \\(x^2+y^2=5^2\\)</p><p>Foten står \\(x\\) m från väggen och toppen når \\(y\\) m upp.</p><div class=\"facit-matte\">\\[\\begin{aligned}&x^2+y^2=25\\\\&(x+1)^2+(y-1)^2=25\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Utveckla den andra ekvationen och jämför</p><div class=\"facit-matte\">\\[\\begin{aligned}&x^2+y^2+2x-2y+2=25\\\\&25+2x-2y+2=25\\\\&y=x+1\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(y=x+1\\) i \\(x^2+y^2=25\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x^2+(x+1)^2=25\\\\&2x^2+2x-24=0\\\\&x^2+x-12=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(x=-\\frac p2\\pm\\sqrt{\\left(\\frac p2\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[x=-0{,}5\\pm\\sqrt{0{,}25+12}=-0{,}5\\pm3{,}5\\]</div></li><li><p class=\"facit-rubrik\">Avståndet är positivt</p><div class=\"facit-matte\">\\[x=3\\quad(y=4)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Foten står 3,0 m från väggen.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pythagoras sats före och efter flytten: \\(x^2+y^2=5^2\\)</p><p>Foten står \\(x\\) m från väggen och toppen når \\(y\\) m upp.</p><div class=\"facit-matte\">\\[x^2+y^2=25\\]</div><div class=\"facit-matte\">\\[(x+1)^2+(y-1)^2=25\\]</div></li><li><p class=\"facit-rubrik\">Utveckla den andra ekvationen och ersätt \\(x^2+y^2\\) med 25</p><div class=\"facit-matte\">\\[x^2+y^2+2x-2y+2=25\\]</div><div class=\"facit-matte\">\\[25+2x-2y+2=25\\]</div><div class=\"facit-matte\">\\[y=x+1\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(y=x+1\\) i \\(x^2+y^2=25\\)</p><div class=\"facit-matte\">\\[x^2+(x+1)^2=25\\]</div><div class=\"facit-matte\">\\[2x^2+2x-24=0\\]</div><div class=\"facit-matte\">\\[x^2+x-12=0\\]</div></li><li><p class=\"facit-rubrik\">Pq-formeln: \\(x=-\\frac{p}{2}\\pm\\sqrt{\\left(\\frac{p}{2}\\right)^2-q}\\)</p><p>Här är \\(p=1\\) och \\(q=-12\\).</p><div class=\"facit-matte\">\\[x=-0{,}5\\pm\\sqrt{0{,}25+12}\\]</div><div class=\"facit-matte\">\\[x=-0{,}5\\pm3{,}5\\]</div></li><li><p class=\"facit-rubrik\">Avståndet är positivt: \\(x=3\\) och \\(y=4\\)</p><div class=\"facit-matte\">\\[3^2+4^2=25\\]</div><div class=\"facit-matte\">\\[4^2+3^2=25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Foten står 3,0 m från väggen.</p></div>",
     "familj": "Andragradsekvationer i geometri",
     "formaga": [
       "problemlösning",
@@ -78442,7 +78455,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 3,
     "spel": true,
     "ledtrad": "<p>Ställ upp Pythagoras sats för båda lägena. Vad får du om du utvecklar den andra ekvationen och använder den första?</p>",
-    "tillagd": "ma2 andragradsekvationer tillampningar 2026-12-09"
+    "tillagd": "ma2 andragradsekvationer tillampningar 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1772",
@@ -78456,7 +78470,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>Ekvationen \\(x^2+px+12=0\\) har två lösningar, och den ena är tre gånger så stor som den andra. Bestäm alla möjliga värden på \\(p\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kalla lösningarna \\(r\\) och \\(3r\\)</p><p>Då kan vänsterledet skrivas som en produkt av faktorer:</p><div class=\"facit-matte\">\\[(x-r)(x-3r)=x^2-4rx+3r^2\\]</div></li><li><p class=\"facit-rubrik\">Jämför med ekvationen</p><div class=\"facit-matte\">\\[3r^2=12\\quad\\text{och}\\quad -4r=p\\]</div></li><li><p class=\"facit-rubrik\">Lös \\(3r^2=12\\)</p><div class=\"facit-matte\">\\[r^2=4\\quad\\Rightarrow\\quad r=\\pm2\\quad\\Rightarrow\\quad p=\\mp8\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: lösningarna när \\(p=\\pm8\\)</p><div class=\"facit-matte\">\\[p=-8\\colon\\ x=2,\\ 6\\qquad p=8\\colon\\ x=-2,\\ -6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p=-8\\) eller \\(p=8\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lösningarna \\(r\\) och \\(3r\\) ger faktorerna \\((x-r)(x-3r)\\)</p><div class=\"facit-matte\">\\[(x-r)(x-3r)=x^2-4rx+3r^2\\]</div></li><li><p class=\"facit-rubrik\">Jämför med \\(x^2+px+12\\)</p><div class=\"facit-matte\">\\[3r^2=12\\]</div><div class=\"facit-matte\">\\[p=-4r\\]</div></li><li><p class=\"facit-rubrik\">Kvadratrotsmetoden: \\(r^2=4\\) ger \\(r=\\pm2\\)</p><p>\\(r=2\\) ger \\(p=-8\\), och \\(r=-2\\) ger \\(p=8\\).</p></li><li><p class=\"facit-rubrik\">Lösningarna för \\(p=-8\\) och \\(p=8\\)</p><p>\\(x^2-8x+12=0\\) har lösningarna 2 och 6. \\(x^2+8x+12=0\\) har lösningarna \\(-2\\) och \\(-6\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p=-8\\) eller \\(p=8\\)</p></div>",
     "familj": "Talproblem och villkor",
     "formaga": [
       "problemlösning",
@@ -78488,7 +78502,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 3,
     "spel": true,
     "ledtrad": "<p>Kalla lösningarna \\(r\\) och \\(3r\\). Skriv ekvationen som \\((x-r)(x-3r)=0\\) och jämför koefficienterna.</p>",
-    "tillagd": "ma2 andragradsekvationer tillampningar 2026-12-09"
+    "tillagd": "ma2 andragradsekvationer tillampningar 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1773",
@@ -78502,7 +78517,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>En rektangel har den korta sidan 1 dm och den långa sidan \\(x\\) dm. Om man klipper bort en kvadrat med sidan 1 dm blir det kvar en mindre rektangel med samma form som den stora, det vill säga förhållandet mellan långsida och kortsida är detsamma. Bestäm \\(x\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 245\" width=\"350\" height=\"245\" role=\"img\" aria-label=\"En rektangel delad i en kvadrat och en mindre rektangel\" style=\"max-width:100%;height:auto\"><title>En rektangel delad i en kvadrat och en mindre rektangel</title><rect width=\"350\" height=\"245\" fill=\"#fff\"/><rect x=\"30\" y=\"30\" width=\"291\" height=\"180\" fill=\"#fff\" stroke=\"#203746\" stroke-width=\"2\"/><rect x=\"30\" y=\"30\" width=\"180\" height=\"180\" fill=\"#e3eff7\" stroke=\"#0b6fa4\" stroke-width=\"2\"/><rect x=\"210\" y=\"30\" width=\"111\" height=\"180\" fill=\"#fbeadb\" stroke=\"#b25c17\" stroke-width=\"2\"/><text x=\"120\" y=\"125\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\">kvadrat</text><text x=\"18\" y=\"125\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\">1</text><text x=\"175\" y=\"232\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\"><tspan font-style=\"italic\">x</tspan></text><text x=\"265\" y=\"22\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\"><tspan font-style=\"italic\">x</tspan> − 1</text><text x=\"120\" y=\"22\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\">1</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den lilla rektangeln har sidorna \\(1\\) och \\(x-1\\)</p><p>Långsidan är 1 och kortsidan \\(x-1\\), eftersom \\(x-1\\lt1\\).</p></li><li><p class=\"facit-rubrik\">Samma förhållande mellan långsida och kortsida</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\frac x1=\\frac1{x-1}\\\\&x(x-1)=1\\\\&x^2-x-1=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(x=-\\frac p2\\pm\\sqrt{\\left(\\frac p2\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[x=0{,}5\\pm\\sqrt{0{,}25+1}=0{,}5\\pm\\sqrt{1{,}25}\\]</div></li><li><p class=\"facit-rubrik\">Längden är positiv</p><div class=\"facit-matte\">\\[x=0{,}5+\\sqrt{1{,}25}=\\frac{1+\\sqrt5}{2}\\approx1{,}618\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=\\frac{1+\\sqrt5}{2}\\approx1{,}618\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den lilla rektangeln har sidorna \\(1\\) och \\(x-1\\)</p><p>Långsidan är 1 och kortsidan \\(x-1\\), eftersom \\(x-1\\lt1\\).</p></li><li><p class=\"facit-rubrik\">Samma förhållande mellan långsida och kortsida</p><div class=\"facit-matte\">\\[\\frac{x}{1}=\\frac{1}{x-1}\\]</div><div class=\"facit-matte\">\\[x(x-1)=1\\]</div><div class=\"facit-matte\">\\[x^2-x-1=0\\]</div></li><li><p class=\"facit-rubrik\">Pq-formeln: \\(x=-\\frac{p}{2}\\pm\\sqrt{\\left(\\frac{p}{2}\\right)^2-q}\\)</p><p>Här är \\(p=-1\\) och \\(q=-1\\).</p><div class=\"facit-matte\">\\[x=0{,}5\\pm\\sqrt{0{,}25+1}\\]</div><div class=\"facit-matte\">\\[x=0{,}5\\pm\\sqrt{1{,}25}\\]</div></li><li><p class=\"facit-rubrik\">Längden är den positiva roten</p><div class=\"facit-matte\">\\[\\sqrt{1{,}25}=\\frac{\\sqrt5}{2}\\]</div><div class=\"facit-matte\">\\[x=\\frac{1+\\sqrt5}{2}\\]</div><div class=\"facit-matte\">\\[x\\approx1{,}618\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=\\frac{1+\\sqrt5}{2}\\approx1{,}618\\)</p></div>",
     "familj": "Andragradsekvationer i geometri",
     "formaga": [
       "problemlösning",
@@ -78519,7 +78534,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 3,
     "spel": true,
     "ledtrad": "<p>Vilka sidor har den lilla rektangeln? Ställ upp förhållandet långsida delat med kortsida för båda rektanglarna.</p>",
-    "tillagd": "ma2 andragradsekvationer tillampningar 2026-12-09"
+    "tillagd": "ma2 andragradsekvationer tillampningar 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1774",

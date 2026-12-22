@@ -85783,14 +85783,14 @@ window.BANK = [
         "fraga": "Laddaren ger 14,7 Wh, och batteriets märkvärden motsvarar 14,8 Wh. Märkvärdena är avrundade. Vilken slutsats är rimlig?",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Märkvärden är avrundade</p><p>14,7 Wh och 14,8 Wh är nästan lika. Den lilla skillnaden visar inte att batteriet skapar energi: märkdata är avrundade och beskriver inte en exakt laddning.</p></li><li><p class=\"facit-rubrik\">Energibevarande vid verklig laddning</p><p>I en verklig laddning blir en del av den tillförda elenergin värme. Den energi som lagras kan inte överstiga den energi laddaren tillför.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Skillnaden är för liten för en säker slutsats med dessa avrundade uppgifter.</p></div>",
         "svarstyp": "alternativ",
-        "rättSvar": "Skillnaden är för liten för en säker slutsats med dessa avrundade uppgifter.",
+        "rättSvar": "Skillnaden är för liten för en säker slutsats.",
         "självrättning": true,
         "svarFormat": null,
         "svarEnhet": null,
         "tolerans": null,
         "alternativ": [
           {
-            "txt": "Skillnaden är för liten för en säker slutsats med dessa avrundade uppgifter.",
+            "txt": "Skillnaden är för liten för en säker slutsats.",
             "ratt": true,
             "kommentar": "0,1 Wh är mindre än osäkerheten i de avrundade märkvärdena. Batteriet kan inte lagra mer energi än laddaren ger, och vid en verklig laddning blir en del av energin värme."
           },
@@ -90305,9 +90305,9 @@ window.BANK = [
             "kommentar": "Den vänstra grannen ligger till vänster om mittkulan."
           },
           {
-            "txt": "Båda drar åt vänster.",
+            "txt": "Den vänstra drar åt höger och den högra åt vänster.",
             "ratt": false,
-            "kommentar": "Den högra grannen ligger till höger om mittkulan."
+            "kommentar": "Det betyder att grannarna stöter bort mittkulan. Laddningar med olika tecken dras mot varandra."
           }
         ],
         "manuellKomplettering": false,
@@ -93152,14 +93152,14 @@ window.BANK = [
         "fraga": "Varför kan ett kortslutet batteri bli varmt?",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Värmeeffekt inne i batteriet: \\(P_r=I^2r\\)</p><p>Kortslutningen ger stor ström genom den inre resistansen. Eftersom strömmen kvadreras i effektsambandet kan värmeeffekten bli stor.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den stora strömmen utvecklar värme i batteriets inre resistans.</p></div>",
         "svarstyp": "alternativ",
-        "rättSvar": "Den stora strömmen utvecklar värme i batteriets inre resistans.",
+        "rättSvar": "Strömmen utvecklar värme i batteriets inre resistans.",
         "självrättning": true,
         "svarFormat": null,
         "svarEnhet": null,
         "tolerans": null,
         "alternativ": [
           {
-            "txt": "Den stora strömmen utvecklar värme i batteriets inre resistans.",
+            "txt": "Strömmen utvecklar värme i batteriets inre resistans.",
             "ratt": true,
             "kommentar": "Vid kortslutning begränsas strömmen nästan bara av den lilla inre resistansen. Värmeeffekten \\(P=I^2r\\) växer med strömmen i kvadrat och utvecklas inne i batteriet."
           },
@@ -93711,14 +93711,14 @@ window.BANK = [
         "fraga": "Vilken uppgift har en säkring?",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Överström värmer ledningar</p><p>Stor ström ger kraftig uppvärmning av ledningarna. Säkringen bryter kretsen vid överström för att skydda ledningarna mot överhettning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Säkringen skyddar ledningarna mot överhettning genom att bryta vid överström.</p></div>",
         "svarstyp": "alternativ",
-        "rättSvar": "Den skyddar ledningarna mot överhettning genom att bryta vid överström.",
+        "rättSvar": "Den bryter strömmen innan ledningarna blir för varma.",
         "självrättning": true,
         "svarFormat": null,
         "svarEnhet": null,
         "tolerans": null,
         "alternativ": [
           {
-            "txt": "Den skyddar ledningarna mot överhettning genom att bryta vid överström.",
+            "txt": "Den bryter strömmen innan ledningarna blir för varma.",
             "ratt": true,
             "kommentar": "Ju större ström, desto mer värme utvecklas i ledningarna. Säkringen bryter innan ledningarna blir så varma att isoleringen skadas eller att det börjar brinna."
           },
@@ -97375,7 +97375,7 @@ window.BANK = [
     "rättSvar": [
       "Influens.",
       "Elektronerna dras mot den positiva staven.",
-      "Elektronerna fördelas jämnt igen och klotet är fortfarande oladdat."
+      "Klotet är fortfarande oladdat."
     ],
     "tolerans": [
       null,
@@ -97465,16 +97465,16 @@ window.BANK = [
         "fraga": "Vad händer med klotet när staven tas bort?",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Influensen upphör</p><p>Inga elektroner har lämnat eller kommit till klotet. När staven är borta fördelas de jämnt igen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elektronerna fördelas jämnt igen och klotet är fortfarande oladdat.</p></div>",
         "svarstyp": "alternativ",
-        "rättSvar": "Elektronerna fördelas jämnt igen och klotet är fortfarande oladdat.",
+        "rättSvar": "Klotet är fortfarande oladdat.",
         "självrättning": true,
         "svarFormat": null,
         "svarEnhet": null,
         "tolerans": null,
         "alternativ": [
           {
-            "txt": "Elektronerna fördelas jämnt igen och klotet är fortfarande oladdat.",
+            "txt": "Klotet är fortfarande oladdat.",
             "ratt": true,
-            "kommentar": "Ingen laddning har överförts."
+            "kommentar": "Elektronerna fördelas jämnt igen. Ingen laddning har överförts."
           },
           {
             "txt": "Klotet behåller en positiv nettoladdning.",
@@ -102855,14 +102855,14 @@ window.BANK = [
         "fraga": "Flera lampor är parallellkopplade till ett batteri med inre resistans. Varför kan lamporna lysa svagare när ännu en lampa kopplas in parallellt?",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ström i hela kretsen: \\(I=\\mathcal E/(R+r)\\)</p><p>Fler parallella lampor ger mindre ersättningsresistans och större totalström.</p><div class=\"facit-matte\">\\[I=\\frac{\\mathcal E}{R_{\\rm ers}+r}\\]</div></li><li><p class=\"facit-rubrik\">Polspänning: \\(U=\\mathcal E-rI\\)</p><p>Större totalström ger större spänningsfall inuti batteriet. Spänningen över varje lampa sjunker.</p></li><li><p class=\"facit-rubrik\">Lampans effekt: \\(P=U^2/R\\)</p><p>Varje lamps resistans är oförändrad. Lägre spänning ger därför lägre effekt i varje lampa.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Varje lampa får lägre spänning och effekt när fler lampor parallellkopplas.</p></div>",
         "svarstyp": "alternativ",
-        "rättSvar": "Större totalström ger större inre spänningsfall och lägre polspänning.",
+        "rättSvar": "Totalströmmen ökar, så batteriets polspänning sjunker.",
         "självrättning": true,
         "svarFormat": null,
         "svarEnhet": null,
         "tolerans": null,
         "alternativ": [
           {
-            "txt": "Större totalström ger större inre spänningsfall och lägre polspänning.",
+            "txt": "Totalströmmen ökar, så batteriets polspänning sjunker.",
             "ratt": true,
             "kommentar": "Varje ny lampa ger strömmen en väg till, så totalströmmen ökar. Då blir spänningsfallet \\(rI\\) inne i batteriet större, och lamporna får lägre spänning."
           },
@@ -108841,14 +108841,14 @@ window.BANK = [
         "fraga": "Vad betyder hög bindningsenergi per nukleon?",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bindningsenergi per nukleon: \\(\\frac{E_b}{A}\\)</p><p>Bindningsenergin är den energi som krävs för att dela kärnan i fria protoner och neutroner. Ju högre värde per nukleon, desto hårdare sitter nukleonerna.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det krävs mycket energi för att dela kärnan i fria protoner och neutroner.</p></div>",
         "svarstyp": "alternativ",
-        "rättSvar": "Mycket energi krävs per partikel för att dela kärnan helt i fria protoner och neutroner.",
+        "rättSvar": "Det krävs mycket energi per nukleon för att ta isär kärnan.",
         "självrättning": true,
         "svarFormat": null,
         "svarEnhet": null,
         "tolerans": null,
         "alternativ": [
           {
-            "txt": "Mycket energi krävs per partikel för att dela kärnan helt i fria protoner och neutroner.",
+            "txt": "Det krävs mycket energi per nukleon för att ta isär kärnan.",
             "ratt": true,
             "kommentar": "Bindningsenergin är den energi som måste tillföras för att ta isär kärnan. Hög bindningsenergi per nukleon betyder att varje nukleon sitter hårt bunden."
           },
@@ -109693,14 +109693,14 @@ window.BANK = [
         "fraga": "Varför har neutrala atomer av syre-16, syre-17 och syre-18 nästan samma kemiska egenskaper?",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Elektronerna bestämmer de kemiska egenskaperna</p><p>Atomerna är neutrala och har 8 protoner. Alla tre har därför 8 elektroner, ordnade på samma sätt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> De har lika många elektroner, och elektronerna bestämmer de flesta kemiska egenskaperna.</p></div>",
         "svarstyp": "alternativ",
-        "rättSvar": "De har samma antal och fördelning av elektroner.",
+        "rättSvar": "De har lika många elektroner.",
         "självrättning": true,
         "svarFormat": null,
         "svarEnhet": null,
         "tolerans": null,
         "alternativ": [
           {
-            "txt": "De har samma antal och fördelning av elektroner.",
+            "txt": "De har lika många elektroner.",
             "ratt": true,
             "kommentar": "Kemiska reaktioner handlar om elektronerna i atomens yttre del. Neutrala atomer av samma grundämne har lika många elektroner, oavsett hur många neutroner kärnan har."
           },
@@ -114355,14 +114355,14 @@ window.BANK = [
         "fraga": "Varför kan extra neutroner hjälpa en tung kärna att hållas ihop?",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Neutronen binder men stöter inte bort</p><p>Neutronen är oladdad. Den dras till sina grannar av den starka kärnkraften men ökar inte den elektriska bortstötningen. I en tung kärna med många protoner behövs därför extra neutroner.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Neutronerna bidrar till bindningen men inte till den elektriska bortstötningen.</p></div>",
         "svarstyp": "alternativ",
-        "rättSvar": "De bidrar till bindningen utan att öka protonernas elektriska bortstötning.",
+        "rättSvar": "De ökar bindningen utan att öka den elektriska repulsionen.",
         "självrättning": true,
         "svarFormat": null,
         "svarEnhet": null,
         "tolerans": null,
         "alternativ": [
           {
-            "txt": "De bidrar till bindningen utan att öka protonernas elektriska bortstötning.",
+            "txt": "De ökar bindningen utan att öka den elektriska repulsionen.",
             "ratt": true,
             "kommentar": "Neutroner dras till de andra nukleonerna av den starka kärnkraften men har ingen laddning. Fler neutroner ger alltså mer bindning utan mer elektrisk bortstötning."
           },
@@ -114645,14 +114645,14 @@ window.BANK = [
         "fraga": "Vid sönderfallet frigörs energi. Vart tar energin vägen?",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin bevaras</p><p>Massminskningen motsvarar energi som produkterna får. Det mesta blir rörelseenergi. En del kan sändas ut som gammafotoner eller följa med en neutrino.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Till rörelseenergi hos produkterna och eventuell foton- eller neutrinoenergi.</p></div>",
         "svarstyp": "alternativ",
-        "rättSvar": "Till rörelseenergi hos produkterna och eventuell foton- eller neutrinoenergi.",
+        "rättSvar": "Den blir främst rörelseenergi hos produkterna.",
         "självrättning": true,
         "svarFormat": null,
         "svarEnhet": null,
         "tolerans": null,
         "alternativ": [
           {
-            "txt": "Till rörelseenergi hos produkterna och eventuell foton- eller neutrinoenergi.",
+            "txt": "Den blir främst rörelseenergi hos produkterna.",
             "ratt": true,
             "kommentar": "Energin bevaras. Den massa som försvinner motsvarar energi som produkterna får som rörelseenergi, och ibland bär en gammafoton eller en neutrino iväg en del."
           },
@@ -115788,14 +115788,14 @@ window.BANK = [
         "fraga": "Vid kalium–argon-datering räknar man med argon som bildats när kalium-40 sönderfaller. Vad måste stämma för att det argonet ska ge rätt ålder?",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Allt argon som räknas måste ha bildats i provet</p><p>Åldern beräknas ur mängden argon som har bildats av kalium-40. Man måste därför veta hur mycket argon som fanns från början. Inget kalium eller argon får heller ha läckt ut eller tillkommit. Bara en del av sönderfallen ger argon, och det räknar man också med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Man måste kunna skilja argon från början och bildat argon åt, och varken kalium eller argon får ha tillförts eller försvunnit.</p></div>",
         "svarstyp": "alternativ",
-        "rättSvar": "Man måste känna till startmängden argon och hur mycket argon som har stannat kvar.",
+        "rättSvar": "Argonets startmängd är känd och inget argon har läckt ut.",
         "självrättning": true,
         "svarFormat": null,
         "svarEnhet": null,
         "tolerans": null,
         "alternativ": [
           {
-            "txt": "Man måste känna till startmängden argon och hur mycket argon som har stannat kvar.",
+            "txt": "Argonets startmängd är känd och inget argon har läckt ut.",
             "ratt": true,
             "kommentar": "Åldern räknas ut från hur mycket argon som har bildats. Då måste man veta hur mycket argon som fanns från början och att inget har läckt ut eller tillkommit sedan dess."
           },
@@ -116235,14 +116235,14 @@ window.BANK = [
         "fraga": "Varför blir kol-14-datering osäker när provet är mycket gammalt?",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andelen kol-14 efter lång tid: \\(2^{-t/T_{1/2}}\\)</p><p>Efter 50 000 år återstår bara cirka 0,24 % av kol-14.</p><div class=\"facit-matte\">\\[2^{-50\\,000/5\\,730}\\approx0{,}0024\\]</div><p>Så svag strålning är svår att skilja från bakgrundsstrålningen. Även lite yngre kol i provet påverkar resultatet mycket.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det finns så lite kol-14 kvar att bakgrundsstrålning och yngre kol påverkar resultatet mycket.</p></div>",
         "svarstyp": "alternativ",
-        "rättSvar": "Det finns så lite kol-14 kvar att bakgrund och små föroreningar får stor betydelse.",
+        "rättSvar": "Det finns så lite kol-14 kvar att störningar får stor betydelse.",
         "självrättning": true,
         "svarFormat": null,
         "svarEnhet": null,
         "tolerans": null,
         "alternativ": [
           {
-            "txt": "Det finns så lite kol-14 kvar att bakgrund och små föroreningar får stor betydelse.",
+            "txt": "Det finns så lite kol-14 kvar att störningar får stor betydelse.",
             "ratt": true,
             "kommentar": "Efter många halveringstider finns mycket lite kol-14 kvar, och aktiviteten blir knappt större än bakgrundsstrålningen. Lite förorening med yngre kol ger då ett stort fel i åldern."
           },
@@ -117670,14 +117670,14 @@ window.BANK = [
         "fraga": "En tumör bestrålas från flera håll vid flera behandlingstillfällen. Hur kan det minska skadorna på den friska vävnaden?",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Strålningen riktas mot tumören</p><p>Alla strålar träffar tumören. På vägen dit passerar de olika delar av den friska vävnaden. Därför får varje sådan del en lägre dos än tumören.</p></li><li><p class=\"facit-rubrik\">Pauser mellan behandlingarna</p><p>Friska celler hinner reparera en del av skadorna innan nästa behandling.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Strålningen koncentreras till tumören och frisk vävnad kan återhämta sig mellan behandlingarna.</p></div>",
         "svarstyp": "alternativ",
-        "rättSvar": "Strålningen koncentreras till tumören och frisk vävnad kan återhämta sig mellan behandlingarna.",
+        "rättSvar": "Tumören får hög dos, och frisk vävnad hinner återhämta sig.",
         "självrättning": true,
         "svarFormat": null,
         "svarEnhet": null,
         "tolerans": null,
         "alternativ": [
           {
-            "txt": "Strålningen koncentreras till tumören och frisk vävnad kan återhämta sig mellan behandlingarna.",
+            "txt": "Tumören får hög dos, och frisk vävnad hinner återhämta sig.",
             "ratt": true,
             "kommentar": "Strålningen riktas från olika håll så att dosen samlas i tumören. Frisk vävnad får mindre dos och hinner reparera en del skador mellan behandlingarna."
           },
@@ -180911,7 +180911,7 @@ window.BANK = [
         "kommentar": "Kraft och motkraft är alltid lika stora."
       },
       {
-        "txt": "Vagnens rörelse bestäms av krafterna på vagnen: hästens dragkraft är större än friktionen på vagnen.",
+        "txt": "Hästens dragkraft på vagnen är större än friktionen på vagnen.",
         "ratt": true,
         "kommentar": "Kraften från hästen och motkraften verkar på olika kroppar."
       },
@@ -187353,7 +187353,7 @@ window.BANK = [
     "självrättning": true,
     "alternativ": [
       {
-        "txt": "Gravitationen är alltid attraktiv och stora kroppar är nästan elektriskt neutrala.",
+        "txt": "Stora kroppar har stor massa men är nästan neutrala.",
         "ratt": true,
         "kommentar": "Gravitationsbidragen adderas, medan positiva och negativa laddningar tar ut varandra."
       },
@@ -187448,7 +187448,7 @@ window.BANK = [
     "självrättning": true,
     "alternativ": [
       {
-        "txt": "Neutronerna påverkas av den starka kraften och attraherar både protoner och neutroner.",
+        "txt": "Neutronerna påverkas också av den starka kraften.",
         "ratt": true,
         "kommentar": "Den starka kraften verkar mellan alla nukleoner."
       },
@@ -187549,7 +187549,7 @@ window.BANK = [
     "självrättning": true,
     "alternativ": [
       {
-        "txt": "Den kan slå loss elektroner från atomer och molekyler.",
+        "txt": "Den kan slå loss elektroner från atomer.",
         "ratt": true,
         "kommentar": "Då bildas joner."
       },
@@ -187817,9 +187817,9 @@ window.BANK = [
     "självrättning": true,
     "alternativ": [
       {
-        "txt": "Kärnorna rör sig snabbare och kan lättare komma nära varandra trots att de stöter bort varandra.",
+        "txt": "Kärnorna rör sig snabbare och kan komma närmare varandra.",
         "ratt": true,
-        "kommentar": "Högre rörelseenergi ökar chansen för fusion."
+        "kommentar": "Kärnorna stöter bort varandra. Högre rörelseenergi ökar chansen för fusion."
       },
       {
         "txt": "Värmen behövs för att klyva kärnorna.",
@@ -187969,9 +187969,9 @@ window.BANK = [
     "självrättning": true,
     "alternativ": [
       {
-        "txt": "Heliumkärnan har högre bindningsenergi per nukleon än väteisotoperna.",
+        "txt": "Heliumkärnan är hårdare bunden än väteisotoperna.",
         "ratt": true,
-        "kommentar": "Produkterna är hårdare bundna, så massan minskar."
+        "kommentar": "Bindningsenergin per nukleon är högre hos produkterna, så massan minskar."
       },
       {
         "txt": "Heliumkärnan har fler elektroner.",
@@ -188874,9 +188874,9 @@ window.BANK = [
     "självrättning": true,
     "alternativ": [
       {
-        "txt": "Gammastrålningen tar sig ut ur kroppen och kan registreras av en kamera utanför.",
+        "txt": "Gammastrålningen når en kamera utanför kroppen.",
         "ratt": true,
-        "kommentar": "En del av gammastrålningen når kameran utanför kroppen."
+        "kommentar": "Den går lätt igenom kroppens vävnader."
       },
       {
         "txt": "Gammastrålning joniserar inte alls.",
@@ -189021,7 +189021,7 @@ window.BANK = [
     "självrättning": true,
     "alternativ": [
       {
-        "txt": "Tumören får hög dos medan den friska vävnaden runt omkring får lägre dos.",
+        "txt": "Tumören får hög dos, men frisk vävnad får lägre dos.",
         "ratt": true,
         "kommentar": "Tumören ligger där strålarna möts och får hög total dos."
       },
@@ -189094,22 +189094,22 @@ window.BANK = [
     "självrättning": true,
     "alternativ": [
       {
-        "txt": "Röntgenstrålning, alltså elektromagnetisk strålning med hög energi.",
+        "txt": "Elektromagnetisk strålning med hög energi",
         "ratt": true,
-        "kommentar": "Den passerar mjukdelar lättare än ben."
+        "kommentar": "Röntgenstrålning passerar mjukdelar lättare än ben."
       },
       {
-        "txt": "Alfastrålning",
+        "txt": "Alfastrålning från ett radioaktivt ämne",
         "ratt": false,
         "kommentar": "Den skulle stoppas i huden."
       },
       {
-        "txt": "Radiovågor",
+        "txt": "Radiovågor med lång våglängd",
         "ratt": false,
         "kommentar": "De används i magnetkamera, men ger inte en röntgenbild."
       },
       {
-        "txt": "Neutronstrålning",
+        "txt": "Neutronstrålning från en reaktor",
         "ratt": false,
         "kommentar": "Den används inte vid vanlig röntgen."
       }
@@ -189638,7 +189638,7 @@ window.BANK = [
         "kommentar": "Det är elektroninfångning."
       },
       {
-        "txt": "En proton omvandlas till en neutron.",
+        "txt": "En proton omvandlas till en neutron, en positron och en neutrino.",
         "ratt": false,
         "kommentar": "Det sker vid beta-plus."
       },
@@ -204000,9 +204000,9 @@ window.BANK = [
       "kommentar": "Det är voltmetern som har mycket stor resistans. Amperemetern har mycket liten."
     },
     {
-      "txt": "Nästan all ström går genom amperemetern. Lampan slocknar och mätarens säkring kan gå sönder.",
+      "txt": "Nästan all ström går genom mätaren, och lampan slocknar.",
       "ratt": true,
-      "kommentar": "Amperemetern har mycket liten resistans och kortsluter lampan."
+      "kommentar": "Amperemetern har mycket liten resistans och kortsluter lampan. Mätarens säkring kan gå sönder."
     }
   ],
   "självrättning": true,
@@ -209336,7 +209336,7 @@ window.BANK = [
     "svarstyp": "alternativ",
     "alternativ": [
       {
-        "txt": "Den är oförändrad",
+        "txt": "Den är oförändrad, eftersom den undre boken är densamma",
         "ratt": false,
         "kommentar": "Bordet måste bära även den övre boken."
       },
@@ -209346,12 +209346,12 @@ window.BANK = [
         "kommentar": "Den övre boken trycker nedåt på den undre med sin tyngd. Bordet måste ge en lika stor extra kraft uppåt."
       },
       {
-        "txt": "Den minskar",
+        "txt": "Den minskar, eftersom den övre boken trycker nedåt",
         "ratt": false,
         "kommentar": "Mer tyngd ovanifrån ger större normalkraft, inte mindre."
       },
       {
-        "txt": "Den fördubblas alltid",
+        "txt": "Den fördubblas alltid när man lägger till en bok",
         "ratt": false,
         "kommentar": "Bara om böckerna väger lika mycket."
       }
@@ -210917,8 +210917,9 @@ window.BANK = [
   "tolerans": null,
   "alternativ": [
     {
-      "txt": "Lådan trycker Kim åt vänster med lika stor kraft",
-      "ratt": true
+      "txt": "Lådan trycker Kim åt vänster",
+      "ratt": true,
+      "kommentar": "Motkraften är lika stor som F, motsatt riktad och verkar på Kim."
     },
     {
       "txt": "Friktionen från golvet på lådan",
@@ -212377,7 +212378,7 @@ window.BANK = [
   "tolerans": null,
   "alternativ": [
     {
-      "txt": "Rörelsemängden är noll före skottet och måste vara noll efter.",
+      "txt": "Den totala rörelsemängden är noll före och efter skottet.",
       "ratt": true,
       "kommentar": "Kulans och gevärets rörelsemängder tar ut varandra."
     },
@@ -220653,7 +220654,7 @@ window.BANK = [
       "kommentar": "Då skulle reaktionen stanna. Det är styrstavarnas uppgift att fånga en del neutroner."
     },
     {
-      "txt": "Att bromsa neutronerna så att de lättare klyver uran-235",
+      "txt": "Att bromsa ner de snabba neutronerna",
       "ratt": true,
       "kommentar": "När snabba neutroner kolliderar med atomkärnor i vattnet förlorar de rörelseenergi. De långsammare neutronerna fångas lättare in av uran-235."
     },
@@ -222393,9 +222394,9 @@ window.BANK = [
       "kommentar": "Bilden bildas av strålning som går igenom kroppen."
     },
     {
-      "txt": "Skelettet absorberar mer röntgenstrålning än mjukvävnaden",
+      "txt": "Skelettet absorberar mer strålning än mjukvävnaden",
       "ratt": true,
-      "kommentar": "Rätt."
+      "kommentar": "Mindre röntgenstrålning når fram bakom skelettet, och där blir bilden ljus."
     },
     {
       "txt": "Röntgenstrålningen reflekteras av huden",
@@ -222450,9 +222451,9 @@ window.BANK = [
       "kommentar": "Det är magnetkamera (MR)."
     },
     {
-      "txt": "Röntgenstrålning som skickas genom kroppen från många olika vinklar",
+      "txt": "Röntgenstrålning från många olika vinklar",
       "ratt": true,
-      "kommentar": "Rätt."
+      "kommentar": "Datorn räknar fram snittbilden ur bilderna från alla vinklar."
     }
   ]
 },
@@ -222876,22 +222877,22 @@ window.BANK = [
   "tolerans": null,
   "alternativ": [
     {
-      "txt": "Bara masstalet",
+      "txt": "Summan av masstalen, men inte laddningen",
       "ratt": false,
       "kommentar": "Laddningen bevaras också."
     },
     {
-      "txt": "Bara antalet protoner",
+      "txt": "Antalet protoner, men inte antalet neutroner",
       "ratt": false,
       "kommentar": "Vid betasönderfall ändras antalet protoner."
     },
     {
-      "txt": "Summan av masstalen och den totala elektriska laddningen",
+      "txt": "Summan av masstalen och den totala laddningen",
       "ratt": true,
       "kommentar": "Summera masstalen och laddningarna på vardera sidan. Räkna också med laddningen hos till exempel en elektron som lämnar kärnan."
     },
     {
-      "txt": "Massan i u, exakt",
+      "txt": "Den exakta massan, mätt i enheten u",
       "ratt": false,
       "kommentar": "Massan minskar lite när energi frigörs."
     }
@@ -222948,7 +222949,7 @@ window.BANK = [
   "tolerans": null,
   "alternativ": [
     {
-      "txt": "En elektron med stor fart",
+      "txt": "En elektron med stor fart från en atomkärna",
       "ratt": false,
       "kommentar": "Det är en betapartikel."
     },
@@ -222958,12 +222959,12 @@ window.BANK = [
       "kommentar": "De fyra partiklarna i kärnan ger masstalet 4. Två av dem är protoner, så kärnan har atomnumret 2 och tillhör helium."
     },
     {
-      "txt": "En foton med hög energi",
+      "txt": "En foton med hög energi från en atomkärna",
       "ratt": false,
       "kommentar": "Det är gammastrålning."
     },
     {
-      "txt": "En väteatom",
+      "txt": "En väteatom med en proton och en elektron",
       "ratt": false,
       "kommentar": "En alfapartikel har masstal 4."
     }
@@ -223238,7 +223239,7 @@ window.BANK = [
       "kommentar": "Kvarkar har laddningen \\(\\pm\\tfrac13e\\) eller \\(\\pm\\tfrac23e\\)."
     },
     {
-      "txt": "Den starka kraften avtar inte med avståndet, och energin bildar nya kvarkpar",
+      "txt": "Energin som krävs för att dra isär dem bildar nya kvarkar",
       "ratt": true,
       "kommentar": "När man försöker dra isär kvarkarna kan energin bilda en ny kvark och en antikvark. De binder sig till de ursprungliga kvarkarna."
     }
@@ -223331,7 +223332,7 @@ window.BANK = [
       "kommentar": "Gravitationen är försumbar i kärnor och är dessutom attraktiv."
     },
     {
-      "txt": "Den starka kraften har kort räckvidd, men den elektriska repulsionen verkar mellan alla protoner",
+      "txt": "Den starka kraften når bara de närmaste nukleonerna",
       "ratt": true,
       "kommentar": "Varje proton binds främst till sina närmaste grannar. I en stor kärna tillkommer många protoner som stöter bort den på längre avstånd."
     },
@@ -223421,7 +223422,7 @@ window.BANK = [
   "tolerans": null,
   "alternativ": [
     {
-      "txt": "De flesta neutriner passerar genom hela jorden utan att växelverka",
+      "txt": "Nästan alla neutriner går rakt genom jorden",
       "ratt": true,
       "kommentar": "Neutriner saknar elektrisk laddning. Sannolikheten att en neutrino från solen ska reagera med en partikel i jorden är mycket liten."
     },
@@ -224456,12 +224457,12 @@ window.BANK = [
   "tolerans": null,
   "alternativ": [
     {
-      "txt": "Järnkärnor är för kalla",
+      "txt": "Järnkärnor är för kalla för att slås ihop",
       "ratt": false,
       "kommentar": "Hög temperatur gör att kärnorna lättare kommer nära varandra. Den avgör inte om reaktionen frigör energi."
     },
     {
-      "txt": "Järn är radioaktivt",
+      "txt": "Järn är radioaktivt och faller sönder direkt",
       "ratt": false,
       "kommentar": "Järn-56 är stabilt."
     },
@@ -224471,7 +224472,7 @@ window.BANK = [
       "kommentar": "Järnkärnor har 26 protoner."
     },
     {
-      "txt": "Nukleonerna är svagare bundna i den nya kärnan än i järn-56",
+      "txt": "Nukleonerna är svagare bundna i den nya kärnan",
       "ratt": true,
       "kommentar": "Järn-56 ligger nära toppen av kurvan för bindningsenergi per nukleon. När bindningsenergin per nukleon minskar krävs ett tillskott av energi."
     }
@@ -226871,9 +226872,9 @@ window.BANK = [
       "kommentar": "Tredje lagen gäller alltid, även under rörelse."
     },
     {
-      "txt": "Lagen drar lika hårt i repet. A vinner för att marken ger A en större friktionskraft än B",
+      "txt": "Marken ger A en större friktionskraft än den ger B",
       "ratt": true,
-      "kommentar": "Se båda lagen och repet som ett enda system. Då är det friktionskrafterna från marken som avgör åt vilket håll systemet accelererar."
+      "kommentar": "Lagen drar lika hårt i repet. Se båda lagen och repet som ett enda system. Då är det friktionskrafterna från marken som avgör åt vilket håll systemet accelererar."
     }
   ]
 },
@@ -228838,7 +228839,7 @@ window.BANK = [
         "kommentar": "Protoner rör sig inte genom ledningar."
       },
       {
-        "txt": "Elektroner leds till jorden och kulan blir oladdad",
+        "txt": "Elektroner leds från kulan till jorden",
         "ratt": true,
         "kommentar": "Metalltråden ger de extra elektronerna en väg bort från kulan. När överskottet är borta är kulan neutral."
       },
@@ -229184,7 +229185,7 @@ window.BANK = [
       "kommentar": "Då bryts strömmen och ingen lampa lyser."
     },
     {
-      "txt": "Lampa 2 har kortslutits, så att strömmen går förbi den",
+      "txt": "Lampa 2 har kortslutits",
       "ratt": true,
       "kommentar": "När strömmen går förbi lampa 2 minskar kretsens resistans. Då går det mer ström genom lampa 1 och 3, som lyser starkare."
     },
@@ -233076,7 +233077,7 @@ window.BANK = [
     "ledtrad": "<p>Tänk dig att bommen lutar lite. Hur ändras skålarnas momentarmar kring vridpunkten i de två vågarna?</p>",
     "alternativ": [
       {
-        "txt": "Isaacs. När bommen lutar får den sänkta skålen kortare momentarm och den höjda längre, så bommen stannar i ett läge som visar vilken sida som är tyngst.",
+        "txt": "Isaacs. När bommen lutar ändras momentarmarna så att den stannar i ett nytt läge.",
         "ratt": true,
         "kommentar": "Det återställande momentet uppstår eftersom upphängningspunkterna ligger under vridpunkten."
       },
@@ -233223,7 +233224,7 @@ window.BANK = [
     "ledtrad": "<p>För varje våg: vilken skål får längst momentarm kring vridpunkten när bommen lutar, den sänkta eller den höjda?</p>",
     "alternativ": [
       {
-        "txt": "A går tillbaka till vågrätt läge, B blir kvar i det lutande läget och C tippar över.",
+        "txt": "A blir vågrät igen, B stannar där den är och C tippar över.",
         "ratt": true,
         "kommentar": "Den sänkta skålen får kortare arm i A, lika lång i B och längre i C."
       },
@@ -234904,8 +234905,9 @@ window.BANK = [
         "kommentar": "Strömmen genom en gren beror på apparatens resistans och är oftast olika."
       },
       {
-        "txt": "Varje apparat får full spänning och kan slås av utan att de andra slocknar",
-        "ratt": true
+        "txt": "Varje apparat får full spänning oberoende av de andra",
+        "ratt": true,
+        "kommentar": "Slocknar en lampa lyser de andra ändå."
       },
       {
         "txt": "Den totala strömmen från elnätet blir mindre",
@@ -244930,7 +244932,7 @@ window.BANK = [
     "självrättning": true,
     "alternativ": [
       {
-        "txt": "0 N, krafterna tar ut varandra",
+        "txt": "0 N, ingen riktning",
         "ratt": true,
         "kommentar": "Rätt. Med höger som positiv riktning blir \\(F_R=30+(-30)=0\\ \\mathrm N\\)."
       },
@@ -244977,7 +244979,7 @@ window.BANK = [
     "självrättning": true,
     "alternativ": [
       {
-        "txt": "0 N, krafterna tar ut varandra",
+        "txt": "0 N, ingen riktning",
         "ratt": true,
         "kommentar": "Rätt. Med höger som positiv riktning blir \\(F_R=-20+(-20)+40=0\\ \\mathrm N\\)."
       },
@@ -245109,7 +245111,7 @@ window.BANK = [
     "självrättning": true,
     "alternativ": [
       {
-        "txt": "0 N, krafterna tar ut varandra",
+        "txt": "0 N, ingen riktning",
         "ratt": true,
         "kommentar": "Rätt. Med höger som positiv riktning blir \\(F_R=-90+90=0\\ \\mathrm N\\)."
       },
@@ -245279,7 +245281,7 @@ window.BANK = [
     "självrättning": true,
     "alternativ": [
       {
-        "txt": "0 N, krafterna tar ut varandra",
+        "txt": "0 N, ingen riktning",
         "ratt": true,
         "kommentar": "Rätt. Med höger som positiv riktning blir \\(F_R=-80+50+30=0\\ \\mathrm N\\)."
       },
@@ -248957,14 +248959,14 @@ window.BANK = [
         "arbetsinsats": 1,
         "poang": "(1/0/0)",
         "svarstyp": "alternativ",
-        "rättSvar": "Resultanten är noll och har ingen riktning.",
+        "rättSvar": "Den har ingen riktning.",
         "tolerans": null,
         "självrättning": true,
         "svarEnhet": null,
         "svarFormat": null,
         "alternativ": [
           {
-            "txt": "Resultanten är noll och har ingen riktning.",
+            "txt": "Den har ingen riktning.",
             "ratt": true,
             "kommentar": "Pilarna bildar en sluten triangel. Startpunkt och slutpunkt sammanfaller."
           },
@@ -249133,14 +249135,14 @@ window.BANK = [
         "arbetsinsats": 1,
         "poang": "(1/0/0)",
         "svarstyp": "alternativ",
-        "rättSvar": "Resultanten är noll och har ingen riktning.",
+        "rättSvar": "Resultanten är noll.",
         "tolerans": null,
         "självrättning": true,
         "svarEnhet": null,
         "svarFormat": null,
         "alternativ": [
           {
-            "txt": "Resultanten är noll och har ingen riktning.",
+            "txt": "Resultanten är noll.",
             "ratt": true,
             "kommentar": "De tre kortare pilarna ger precis motsatsen till den längsta pilen. De fyra krafterna tar ut varandra."
           },
@@ -249843,14 +249845,14 @@ window.BANK = [
         "arbetsinsats": 1,
         "poang": "(1/0/0)",
         "svarstyp": "alternativ",
-        "rättSvar": "Resultanten är noll och har ingen riktning.",
+        "rättSvar": "Den har ingen riktning.",
         "tolerans": null,
         "självrättning": true,
         "svarEnhet": null,
         "svarFormat": null,
         "alternativ": [
           {
-            "txt": "Resultanten är noll och har ingen riktning.",
+            "txt": "Den har ingen riktning.",
             "ratt": true,
             "kommentar": "Snörena bär tillsammans upp hela tyngden. I sidled drar de lika mycket åt var sitt håll."
           },
@@ -263317,7 +263319,7 @@ window.BANK = [
     "självrättning": true,
     "svarstyp": "alternativ",
     "svarFormat": null,
-    "rättSvar": "Han har räknat ut medelhastigheten. Grafen blir allt brantare, så hastigheten vid 4,0 s är större",
+    "rättSvar": "Han har räknat ut medelhastigheten under de fyra sekunderna",
     "tolerans": null,
     "alternativ": [
       {
@@ -263331,9 +263333,9 @@ window.BANK = [
         "kommentar": "Hastigheten är lutningen, och den kan bestämmas med en tangent."
       },
       {
-        "txt": "Han har räknat ut medelhastigheten. Grafen blir allt brantare, så hastigheten vid 4,0 s är större",
+        "txt": "Han har räknat ut medelhastigheten under de fyra sekunderna",
         "ratt": true,
-        "kommentar": "Den streckade linjen är en sekant. Tangenten vid 4,0 s är brantare."
+        "kommentar": "Den streckade linjen är en sekant. Tangenten vid 4,0 s är brantare, så hastigheten är större än 10 m/s."
       },
       {
         "txt": "Inget, eftersom grafen går genom origo",
@@ -263769,7 +263771,7 @@ window.BANK = [
     "självrättning": true,
     "svarstyp": "alternativ",
     "svarFormat": null,
-    "rättSvar": "Gravitationen verkar, men både stationen och astronauterna faller fritt runt jorden",
+    "rättSvar": "Både stationen och astronauterna faller fritt runt jorden",
     "tolerans": null,
     "alternativ": [
       {
@@ -263778,7 +263780,7 @@ window.BANK = [
         "kommentar": "Jordens gravitation har obegränsad räckvidd. På 400 km höjd är den bara något svagare."
       },
       {
-        "txt": "Gravitationen verkar, men både stationen och astronauterna faller fritt runt jorden",
+        "txt": "Både stationen och astronauterna faller fritt runt jorden",
         "ratt": true,
         "kommentar": "Allt i stationen faller med samma acceleration, så ingenting trycker mot golvet."
       },
@@ -263867,11 +263869,11 @@ window.BANK = [
     "självrättning": true,
     "svarstyp": "alternativ",
     "svarFormat": null,
-    "rättSvar": "Bly absorberar röntgenstrålning bra, så kroppen under förklädet får mindre strålning",
+    "rättSvar": "Blyet absorberar det mesta av röntgenstrålningen",
     "tolerans": null,
     "alternativ": [
       {
-        "txt": "Bly absorberar röntgenstrålning bra, så kroppen under förklädet får mindre strålning",
+        "txt": "Blyet absorberar det mesta av röntgenstrålningen",
         "ratt": true,
         "kommentar": "Bly har hög densitet och stort atomnummer och stoppar röntgenstrålning effektivt."
       },
@@ -264079,11 +264081,11 @@ window.BANK = [
     "självrättning": true,
     "svarstyp": "alternativ",
     "svarFormat": null,
-    "rättSvar": "Den släpper bara igenom strålning som kommer rakt underifrån, så kameran ser varifrån strålningen kommer",
+    "rättSvar": "Den släpper bara igenom strålning som kommer rakt underifrån",
     "tolerans": null,
     "alternativ": [
       {
-        "txt": "Den släpper bara igenom strålning som kommer rakt underifrån, så kameran ser varifrån strålningen kommer",
+        "txt": "Den släpper bara igenom strålning som kommer rakt underifrån",
         "ratt": true,
         "kommentar": "Snett infallande strålning stoppas av blyet. Varje punkt på detektorn tar emot strålning från punkten rakt under."
       },
@@ -264389,11 +264391,11 @@ window.BANK = [
     "självrättning": true,
     "svarstyp": "alternativ",
     "svarFormat": null,
-    "rättSvar": "Hålen är mycket mindre än mikrovågornas våglängd men mycket större än ljusets",
+    "rättSvar": "Hålen är mycket mindre än mikrovågornas våglängd",
     "tolerans": null,
     "alternativ": [
       {
-        "txt": "Hålen är mycket mindre än mikrovågornas våglängd men mycket större än ljusets",
+        "txt": "Hålen är mycket mindre än mikrovågornas våglängd",
         "ratt": true,
         "kommentar": "Vågor med mycket längre våglängd än hålen kommer inte igenom. Ljuset har våglängden ungefär 0,0005 mm."
       },
@@ -266459,13 +266461,13 @@ window.BANK = [
     "självrättning": true,
     "svarstyp": "alternativ",
     "svarFormat": null,
-    "rättSvar": "Den motsvarar energi som frigörs, främst som rörelseenergi hos alfapartikeln",
+    "rättSvar": "Den motsvarar den rörelseenergi som partiklarna får",
     "tolerans": null,
     "alternativ": [
       {
-        "txt": "Den motsvarar energi som frigörs, främst som rörelseenergi hos alfapartikeln",
+        "txt": "Den motsvarar den rörelseenergi som partiklarna får",
         "ratt": true,
-        "kommentar": "Massa och energi hänger ihop enligt \\(E=mc^2\\)."
+        "kommentar": "Alfapartikeln får det mesta av energin. Massa och energi hänger ihop enligt \\(E=mc^2\\)."
       },
       {
         "txt": "Några nukleoner har försvunnit",
@@ -267141,11 +267143,11 @@ window.BANK = [
     "självrättning": true,
     "svarstyp": "alternativ",
     "svarFormat": null,
-    "rättSvar": "Neutriner är oladdade och påverkas nästan bara av den svaga kraften, så de går rakt igenom",
+    "rättSvar": "Neutriner är oladdade och reagerar mycket sällan med materia",
     "tolerans": null,
     "alternativ": [
       {
-        "txt": "Neutriner är oladdade och påverkas nästan bara av den svaga kraften, så de går rakt igenom",
+        "txt": "Neutriner är oladdade och reagerar mycket sällan med materia",
         "ratt": true,
         "kommentar": "En neutrino kan gå genom hela jorden utan att stöta i något."
       },
@@ -267519,11 +267521,11 @@ window.BANK = [
     "självrättning": true,
     "svarstyp": "alternativ",
     "svarFormat": null,
-    "rättSvar": "Avståndet till källan blir större, så mindre strålning når händerna",
+    "rättSvar": "Mindre strålning når händerna när avståndet är större",
     "tolerans": null,
     "alternativ": [
       {
-        "txt": "Avståndet till källan blir större, så mindre strålning når händerna",
+        "txt": "Mindre strålning når händerna när avståndet är större",
         "ratt": true,
         "kommentar": "Strålningen sprids ut åt alla håll och blir svagare längre bort."
       },
@@ -267825,11 +267827,11 @@ window.BANK = [
     "självrättning": true,
     "svarstyp": "alternativ",
     "svarFormat": null,
-    "rättSvar": "Tumören får en hög dos, medan frisk vävnad längre bort får mycket mindre",
+    "rättSvar": "Tumören får en hög dos och frisk vävnad en mindre",
     "tolerans": null,
     "alternativ": [
       {
-        "txt": "Tumören får en hög dos, medan frisk vävnad längre bort får mycket mindre",
+        "txt": "Tumören får en hög dos och frisk vävnad en mindre",
         "ratt": true,
         "kommentar": "Strålningen avtar snabbt med avståndet från kornen."
       },
@@ -267874,11 +267876,11 @@ window.BANK = [
     "självrättning": true,
     "svarstyp": "alternativ",
     "svarFormat": null,
-    "rättSvar": "Gammastrålningen går igenom förpackningen och dödar bakterierna, och sprutorna blir inte radioaktiva",
+    "rättSvar": "Gammastrålningen dödar bakterierna men gör inte sprutorna radioaktiva",
     "tolerans": null,
     "alternativ": [
       {
-        "txt": "Gammastrålningen går igenom förpackningen och dödar bakterierna, och sprutorna blir inte radioaktiva",
+        "txt": "Gammastrålningen dödar bakterierna men gör inte sprutorna radioaktiva",
         "ratt": true,
         "kommentar": "Gammastrålning har lång räckvidd och skadar bakteriernas arvsmassa."
       },
@@ -267923,11 +267925,11 @@ window.BANK = [
     "självrättning": true,
     "svarstyp": "alternativ",
     "svarFormat": null,
-    "rättSvar": "Frisk vävnad hinner reparera sina skador mellan behandlingarna, men tumörcellerna klarar det sämre",
+    "rättSvar": "Frisk vävnad hinner reparera sig bättre än tumören",
     "tolerans": null,
     "alternativ": [
       {
-        "txt": "Frisk vävnad hinner reparera sina skador mellan behandlingarna, men tumörcellerna klarar det sämre",
+        "txt": "Frisk vävnad hinner reparera sig bättre än tumören",
         "ratt": true,
         "kommentar": "Därför kan tumören få en hög total dos utan att den friska vävnaden skadas lika mycket."
       },
@@ -267972,13 +267974,13 @@ window.BANK = [
     "självrättning": true,
     "svarstyp": "alternativ",
     "svarFormat": null,
-    "rättSvar": "Elektronerna bromsas in i anoden, och en del av deras rörelseenergi blir röntgenfotoner",
+    "rättSvar": "Elektronerna bromsas in hastigt när de träffar anoden",
     "tolerans": null,
     "alternativ": [
       {
-        "txt": "Elektronerna bromsas in i anoden, och en del av deras rörelseenergi blir röntgenfotoner",
+        "txt": "Elektronerna bromsas in hastigt när de träffar anoden",
         "ratt": true,
-        "kommentar": "Strålningen kallas bromsstrålning."
+        "kommentar": "En del av rörelseenergin blir då röntgenfotoner. Strålningen kallas bromsstrålning."
       },
       {
         "txt": "Anoden är radioaktiv och sänder ut röntgenstrålning",
@@ -268070,11 +268072,11 @@ window.BANK = [
     "självrättning": true,
     "svarstyp": "alternativ",
     "svarFormat": null,
-    "rättSvar": "Strålen ska träffa tumören och inte den friska vävnaden runt om",
+    "rättSvar": "Strålen ska träffa tumören och inte frisk vävnad",
     "tolerans": null,
     "alternativ": [
       {
-        "txt": "Strålen ska träffa tumören och inte den friska vävnaden runt om",
+        "txt": "Strålen ska träffa tumören och inte frisk vävnad",
         "ratt": true,
         "kommentar": "Om huvudet flyttas några millimeter kan strålen missa delar av tumören och träffa frisk vävnad."
       },
@@ -268119,11 +268121,11 @@ window.BANK = [
     "självrättning": true,
     "svarstyp": "alternativ",
     "svarFormat": null,
-    "rättSvar": "Jodet i sköldkörteln sänder ut gammastrålning som når personer nära patienten",
+    "rättSvar": "Gammastrålning från sköldkörteln når personer nära patienten",
     "tolerans": null,
     "alternativ": [
       {
-        "txt": "Jodet i sköldkörteln sänder ut gammastrålning som når personer nära patienten",
+        "txt": "Gammastrålning från sköldkörteln når personer nära patienten",
         "ratt": true,
         "kommentar": "Gammastrålningen går ut ur kroppen, och barn är extra känsliga för strålning."
       },
@@ -268895,13 +268897,13 @@ window.BANK = [
     "självrättning": true,
     "svarstyp": "alternativ",
     "svarFormat": null,
-    "rättSvar": "Kraften på föraren, eftersom inbromsningen tar längre tid",
+    "rättSvar": "Kraften på föraren under inbromsningen",
     "tolerans": null,
     "alternativ": [
       {
-        "txt": "Kraften på föraren, eftersom inbromsningen tar längre tid",
+        "txt": "Kraften på föraren under inbromsningen",
         "ratt": true,
-        "kommentar": "Impulsen är densamma, men den fördelas på en längre tid."
+        "kommentar": "Inbromsningen tar längre tid. Impulsen är densamma, men den fördelas på en längre tid."
       },
       {
         "txt": "Förarens ändring av rörelsemängd",
@@ -269135,11 +269137,11 @@ window.BANK = [
     "självrättning": true,
     "svarstyp": "alternativ",
     "svarFormat": null,
-    "rättSvar": "Drivkraften är lika stor som motståndskrafterna tillsammans",
+    "rättSvar": "Drivkraften är lika stor som motståndskrafterna",
     "tolerans": null,
     "alternativ": [
       {
-        "txt": "Drivkraften är lika stor som motståndskrafterna tillsammans",
+        "txt": "Drivkraften är lika stor som motståndskrafterna",
         "ratt": true,
         "kommentar": "Farten ändras inte, så den resulterande kraften är noll."
       },
@@ -269620,13 +269622,13 @@ window.BANK = [
     "självrättning": true,
     "svarstyp": "alternativ",
     "svarFormat": null,
-    "rättSvar": "Den möter en elektron, och båda förintas så att två gammafotoner bildas",
+    "rättSvar": "Den möter en elektron, och två gammafotoner bildas",
     "tolerans": null,
     "alternativ": [
       {
-        "txt": "Den möter en elektron, och båda förintas så att två gammafotoner bildas",
+        "txt": "Den möter en elektron, och två gammafotoner bildas",
         "ratt": true,
-        "kommentar": "Det är gammafotonerna som kameran runt patienten registrerar."
+        "kommentar": "Båda partiklarna förintas. Det är gammafotonerna som kameran runt patienten registrerar."
       },
       {
         "txt": "Den fångas in av en annan kärna i kroppen",
@@ -270042,13 +270044,13 @@ window.BANK = [
     "självrättning": true,
     "svarstyp": "alternativ",
     "svarFormat": null,
-    "rättSvar": "Bladen får laddning av samma slag och stöter bort varandra",
+    "rättSvar": "Båda bladen blir negativa och stöter bort varandra",
     "tolerans": null,
     "alternativ": [
       {
-        "txt": "Bladen får laddning av samma slag och stöter bort varandra",
+        "txt": "Båda bladen blir negativa och stöter bort varandra",
         "ratt": true,
-        "kommentar": "Elektroner flyttar från staven ner i bladen, så båda blir negativa."
+        "kommentar": "Elektroner flyttar från staven ner i bladen."
       },
       {
         "txt": "Bladen får olika laddning och stöts isär",
@@ -270091,11 +270093,11 @@ window.BANK = [
     "självrättning": true,
     "svarstyp": "alternativ",
     "svarFormat": null,
-    "rättSvar": "Du har blivit laddad, och laddningen jämnas ut när elektroner hoppar mellan dig och handtaget",
+    "rättSvar": "Du är laddad, och elektroner hoppar mellan dig och handtaget",
     "tolerans": null,
     "alternativ": [
       {
-        "txt": "Du har blivit laddad, och laddningen jämnas ut när elektroner hoppar mellan dig och handtaget",
+        "txt": "Du är laddad, och elektroner hoppar mellan dig och handtaget",
         "ratt": true,
         "kommentar": "Metallen leder, så laddningen jämnas ut på en gång."
       },
@@ -270472,21 +270474,21 @@ window.BANK = [
     "självrättning": true,
     "svarstyp": "alternativ",
     "svarFormat": null,
-    "rättSvar": "Stålkulans stöt är nästan elastisk, men i lerklumpens stöt blir rörelseenergin värme och formändring",
+    "rättSvar": "Stålkulans stöt är nästan elastisk, men lerklumpens är oelastisk",
     "tolerans": null,
     "alternativ": [
       {
-        "txt": "Stålkulans stöt är nästan elastisk, men i lerklumpens stöt blir rörelseenergin värme och formändring",
+        "txt": "Stålkulans stöt är nästan elastisk, men lerklumpens är oelastisk",
         "ratt": true,
-        "kommentar": "Därför kan stålkulan komma upp igen, men inte lerklumpen."
+        "kommentar": "Lerklumpens rörelseenergi blir värme och formändring. Därför kan stålkulan komma upp igen, men inte lerklumpen."
       },
       {
-        "txt": "Rörelsemängden bevaras bara för stålkulan",
+        "txt": "Rörelsemängden bevaras i stålkulans stöt men inte i lerklumpens",
         "ratt": false,
         "kommentar": "Golvet och jorden tar upp rörelsemängden i båda fallen. Skillnaden ligger i rörelseenergin."
       },
       {
-        "txt": "Lerklumpen har mindre massa",
+        "txt": "Lerklumpen har mindre massa och kan därför inte studsa",
         "ratt": false,
         "kommentar": "Även en tung lerklump blir liggande."
       },
@@ -271462,11 +271464,11 @@ window.BANK = [
     "självrättning": true,
     "svarstyp": "alternativ",
     "svarFormat": null,
-    "rättSvar": "Punkten har valts som nollnivå, så att dess potential är 0 V",
+    "rättSvar": "Punkten har valts som nollnivå för potentialen",
     "tolerans": null,
     "alternativ": [
       {
-        "txt": "Punkten har valts som nollnivå, så att dess potential är 0 V",
+        "txt": "Punkten har valts som nollnivå för potentialen",
         "ratt": true,
         "kommentar": "Potentialerna i resten av kretsen räknas från den punkten."
       },
@@ -273037,7 +273039,7 @@ window.BANK = [
     "självrättning": true,
     "svarstyp": "alternativ",
     "svarFormat": null,
-    "rättSvar": "Fältet finns kvar och är lika starkt",
+    "rättSvar": "Fältet är oförändrat",
     "tolerans": null,
     "alternativ": [
       {
@@ -273051,7 +273053,7 @@ window.BANK = [
         "kommentar": "Testladdningen är liten och påverkar inte fältet från kulan."
       },
       {
-        "txt": "Fältet finns kvar och är lika starkt",
+        "txt": "Fältet är oförändrat",
         "ratt": true,
         "kommentar": "Fältet kommer från kulan. Testladdningen används bara för att mäta det."
       },
@@ -273957,7 +273959,7 @@ window.BANK = [
     "självrättning": true,
     "svarstyp": "alternativ",
     "svarFormat": null,
-    "rättSvar": "Laddningarna i väggens yta förskjuts, så att positiv laddning hamnar närmast ballongen",
+    "rättSvar": "Positiv laddning i väggens yta hamnar närmast ballongen",
     "tolerans": null,
     "alternativ": [
       {
@@ -273971,7 +273973,7 @@ window.BANK = [
         "kommentar": "Det är en elektrisk kraft, inte en magnetisk."
       },
       {
-        "txt": "Laddningarna i väggens yta förskjuts, så att positiv laddning hamnar närmast ballongen",
+        "txt": "Positiv laddning i väggens yta hamnar närmast ballongen",
         "ratt": true,
         "kommentar": "Det kallas influens. Den positiva laddningen ligger närmare ballongen än den negativa och attraheras mer."
       },
@@ -278773,11 +278775,11 @@ window.BANK = [
     "självrättning": true,
     "svarstyp": "alternativ",
     "svarFormat": null,
-    "rättSvar": "De är mycket tunga och sönderfaller nästan direkt till lättare partiklar",
+    "rättSvar": "De är tunga och sönderfaller nästan direkt",
     "tolerans": null,
     "alternativ": [
       {
-        "txt": "De är mycket tunga och sönderfaller nästan direkt till lättare partiklar",
+        "txt": "De är tunga och sönderfaller nästan direkt",
         "ratt": true,
         "kommentar": "Tunga kvarkar sönderfaller snabbt. Kvar blir bara de lättaste, upp- och nedkvarkarna."
       },
@@ -278789,7 +278791,7 @@ window.BANK = [
       {
         "txt": "De påverkas inte av den starka kraften",
         "ratt": false,
-        "kommentar": "Alla kvarker påverkas av den starka kraften."
+        "kommentar": "Alla kvarkar påverkas av den starka kraften."
       },
       {
         "txt": "De är antipartiklar",
@@ -280492,11 +280494,11 @@ window.BANK = [
     "självrättning": true,
     "svarstyp": "alternativ",
     "svarFormat": null,
-    "rättSvar": "Laddning som bildas när bränslet strömmar kan ledas bort, så att ingen gnista uppstår",
+    "rättSvar": "Laddning leds bort, så att ingen gnista uppstår",
     "tolerans": null,
     "alternativ": [
       {
-        "txt": "Laddning som bildas när bränslet strömmar kan ledas bort, så att ingen gnista uppstår",
+        "txt": "Laddning leds bort, så att ingen gnista uppstår",
         "ratt": true,
         "kommentar": "Bränslet gnids mot slangar och tank, och laddning skiljs åt. Kabeln låter laddningen jämnas ut med marken."
       },

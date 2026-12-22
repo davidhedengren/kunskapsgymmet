@@ -18,7 +18,7 @@ test('Definitionsvillkor och parameterfrågor',()=>{
  assert.equal(-2-q('1.916').rättSvar,0);
  assert.equal(3**2+q('1.917').rättSvar*3-6,0);
  assert.deepEqual(q('1.918').alternativ.map(a=>a.ratt),[false,false,false,true]);
- assert.match(q('1.918').s,/x ≠ 4/);
+ assert.match(q('1.918').s,/x\\ne4/);
 });
 test('Oberoende beräkningar för tillämpningar och algebra',()=>{
  for(const x of [3,5,7,11,25]){

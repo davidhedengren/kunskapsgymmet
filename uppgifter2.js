@@ -24259,8 +24259,9 @@ window.BANK2 = [
     "traningsniva": 2,
     "alternativ": [
       {
-        "txt": "Om den mörka energin förblir ungefär konstant fortsätter accelerationen. En kontraktion kräver att dess effekt avtar så att gravitationen kan vända expansionen.",
-        "ratt": true
+        "txt": "Det avgörs av om den mörka energin består eller avtar med tiden.",
+        "ratt": true,
+        "kommentar": "Förblir den mörka energin ungefär konstant fortsätter accelerationen. En kontraktion kräver att den avtar, så att gravitationen kan vända expansionen."
       },
       {
         "txt": "Bara antalet stjärnor avgör, eftersom stjärnorna bromsar expansionen.",
@@ -24821,7 +24822,7 @@ window.BANK2 = [
     "rättSvar": [
       "A",
       "Närmare än 10 pc",
-      "Apparent magnitud är hur ljus stjärnan ser ut härifrån, absolut magnitud hur ljus den skulle se ut på 10 pc"
+      "Apparent magnitud gäller sett härifrån, absolut på avståndet 10 pc"
     ],
     "tolerans": [
       null,
@@ -24906,14 +24907,14 @@ window.BANK2 = [
         "niva": "E",
         "poang": "1/0/0",
         "svarstyp": "alternativ",
-        "rättSvar": "Apparent magnitud är hur ljus stjärnan ser ut härifrån, absolut magnitud hur ljus den skulle se ut på 10 pc",
+        "rättSvar": "Apparent magnitud gäller sett härifrån, absolut på avståndet 10 pc",
         "självrättning": true,
         "svarFormat": null,
         "svarEnhet": null,
         "tolerans": null,
         "alternativ": [
           {
-            "txt": "Apparent magnitud är hur ljus stjärnan ser ut härifrån, absolut magnitud hur ljus den skulle se ut på 10 pc",
+            "txt": "Apparent magnitud gäller sett härifrån, absolut på avståndet 10 pc",
             "ratt": true,
             "kommentar": "Med absolut magnitud jämför vi stjärnor på samma tänkta avstånd. Då påverkar deras olika avstånd till jorden inte jämförelsen."
           },
@@ -29278,7 +29279,7 @@ window.BANK2 = [
     "svarstyp": "flera_delar",
     "rättSvar": [
       "Huvudserien – stjärnorna fusionerar väte till helium i kärnan",
-      "Den har mycket stor radie, så den strålande ytan är enorm"
+      "Den har mycket stor radie"
     ],
     "tolerans": [
       null,
@@ -29335,15 +29336,16 @@ window.BANK2 = [
         "niva": "E",
         "poang": "1/0/0",
         "svarstyp": "alternativ",
-        "rättSvar": "Den har mycket stor radie, så den strålande ytan är enorm",
+        "rättSvar": "Den har mycket stor radie",
         "självrättning": true,
         "svarFormat": null,
         "svarEnhet": null,
         "tolerans": null,
         "alternativ": [
           {
-            "txt": "Den har mycket stor radie, så den strålande ytan är enorm",
-            "ratt": true
+            "txt": "Den har mycket stor radie",
+            "ratt": true,
+            "kommentar": "Den strålande ytan är enorm."
           },
           {
             "txt": "Den ligger mycket nära jorden",
@@ -34280,7 +34282,7 @@ window.BANK2 = [
     "svarstyp": "flera_delar",
     "rättSvar": [
       11.475506210984939,
-      "Den slutar som supernova och lämnar en neutronstjärna eller ett svart hål"
+      "Den exploderar som supernova"
     ],
     "tolerans": [
       0.1147550621098494,
@@ -34310,15 +34312,16 @@ window.BANK2 = [
         "niva": "C",
         "poang": "0/1/0",
         "svarstyp": "alternativ",
-        "rättSvar": "Den slutar som supernova och lämnar en neutronstjärna eller ett svart hål",
+        "rättSvar": "Den exploderar som supernova",
         "självrättning": true,
         "svarFormat": null,
         "svarEnhet": null,
         "tolerans": null,
         "alternativ": [
           {
-            "txt": "Den slutar som supernova och lämnar en neutronstjärna eller ett svart hål",
-            "ratt": true
+            "txt": "Den exploderar som supernova",
+            "ratt": true,
+            "kommentar": "Kvar blir en neutronstjärna eller ett svart hål."
           },
           {
             "txt": "Den blir en vit dvärg som solen",
@@ -37166,8 +37169,9 @@ window.BANK2 = [
     "traningsniva": 1,
     "alternativ": [
       {
-        "txt": "Big Crunch är en framtida kollaps, Big Freeze en evig expansion där universum blir kallt och glest. Tätheten och den mörka energin avgör.",
-        "ratt": true
+        "txt": "Big Crunch är en framtida kollaps och Big Freeze en evig expansion.",
+        "ratt": true,
+        "kommentar": "Vid Big Freeze blir universum kallt och glest. Tätheten och den mörka energin avgör utvecklingen."
       },
       {
         "txt": "Big Crunch är en evig expansion och Big Freeze en kollaps.",
@@ -37624,7 +37628,7 @@ window.BANK2 = [
         1070.68735
       ],
       3.49,
-      "Universum expanderar medan ljuset är på väg, så ljusets våglängd sträcks ut"
+      "Ljusets våglängd sträcks ut när universum expanderar"
     ],
     "tolerans": [
       [
@@ -37671,14 +37675,14 @@ window.BANK2 = [
         "niva": "E",
         "poang": "1/0/0",
         "svarstyp": "alternativ",
-        "rättSvar": "Universum expanderar medan ljuset är på väg, så ljusets våglängd sträcks ut",
+        "rättSvar": "Ljusets våglängd sträcks ut när universum expanderar",
         "självrättning": true,
         "svarFormat": null,
         "svarEnhet": null,
         "tolerans": null,
         "alternativ": [
           {
-            "txt": "Universum expanderar medan ljuset är på väg, så ljusets våglängd sträcks ut",
+            "txt": "Ljusets våglängd sträcks ut när universum expanderar",
             "ratt": true
           },
           {
@@ -45931,7 +45935,27 @@ window.BANK2 = [
       "Universums framtida utveckling"
     ],
     "traningsniva": 1,
-    "alternativ": [{"txt": "Expansionen bromsar in mot stillastående", "ratt": false, "kommentar": "Expansionen accelererar, den bromsar inte in."}, {"txt": "Expansionen fortsätter och avlägsna galaxer blir allt mer isolerade", "ratt": true}, {"txt": "Alla galaxer börjar snart falla mot Vintergatan", "ratt": false, "kommentar": "Galaxerna rör sig bort från varandra, inte mot oss."}, {"txt": "Universum har redan slutat expandera", "ratt": false, "kommentar": "Universum expanderar fortfarande."}]
+    "alternativ": [
+      {
+        "txt": "Expansionen bromsar in mot stillastående",
+        "ratt": false,
+        "kommentar": "Expansionen accelererar, den bromsar inte in."
+      },
+      {
+        "txt": "Avlägsna galaxer blir allt mer isolerade",
+        "ratt": true
+      },
+      {
+        "txt": "Alla galaxer börjar snart falla mot Vintergatan",
+        "ratt": false,
+        "kommentar": "Galaxerna rör sig bort från varandra, inte mot oss."
+      },
+      {
+        "txt": "Universum har redan slutat expandera",
+        "ratt": false,
+        "kommentar": "Universum expanderar fortfarande."
+      }
+    ]
   },
   {
     "miniräknare": true,
@@ -46047,7 +46071,27 @@ window.BANK2 = [
       "Universums framtida utveckling"
     ],
     "traningsniva": 1,
-    "alternativ": [{"txt": "Den bestämmer ljusets färg", "ratt": false, "kommentar": "Mörk energi påverkar inte ljusets färg."}, {"txt": "Den påverkar bara planetsystem", "ratt": false, "kommentar": "Mörk energi märks på mycket stora avstånd, inte i planetsystem."}, {"txt": "Den finns endast inne i stjärnor", "ratt": false, "kommentar": "Mörk energi finns i hela rymden."}, {"txt": "Dess egenskaper påverkar hur expansionen förändras med tiden", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Den bestämmer ljusets färg",
+        "ratt": false,
+        "kommentar": "Mörk energi påverkar inte ljusets färg."
+      },
+      {
+        "txt": "Den påverkar bara planetsystem",
+        "ratt": false,
+        "kommentar": "Mörk energi märks på mycket stora avstånd, inte i planetsystem."
+      },
+      {
+        "txt": "Den finns endast inne i stjärnor",
+        "ratt": false,
+        "kommentar": "Mörk energi finns i hela rymden."
+      },
+      {
+        "txt": "Den påverkar hur universum expanderar",
+        "ratt": true
+      }
+    ]
   },
   {
     "miniräknare": true,
@@ -46328,7 +46372,28 @@ window.BANK2 = [
       "Stjärnors utveckling och HR-diagram"
     ],
     "traningsniva": 1,
-    "alternativ": [{"txt": "De har ingen fusion", "ratt": false, "kommentar": "Massiva stjärnor har fusion, mycket kraftig sådan."}, {"txt": "De förbrukar bränslet mycket snabbare eftersom luminositeten är mycket större", "ratt": true}, {"txt": "De innehåller inget väte", "ratt": false, "kommentar": "Huvudseriestjärnor fusionerar väte."}, {"txt": "De är kallare än alla andra stjärnor", "ratt": false, "kommentar": "Massiva huvudseriestjärnor är de hetaste."}]
+    "alternativ": [
+      {
+        "txt": "De har ingen fusion",
+        "ratt": false,
+        "kommentar": "Massiva stjärnor har fusion, mycket kraftig sådan."
+      },
+      {
+        "txt": "De förbrukar bränslet mycket snabbare",
+        "ratt": true,
+        "kommentar": "Deras luminositet är mycket större än solens."
+      },
+      {
+        "txt": "De innehåller inget väte",
+        "ratt": false,
+        "kommentar": "Huvudseriestjärnor fusionerar väte."
+      },
+      {
+        "txt": "De är kallare än alla andra stjärnor",
+        "ratt": false,
+        "kommentar": "Massiva huvudseriestjärnor är de hetaste."
+      }
+    ]
   },
   {
     "id": "5.337",
@@ -48209,7 +48274,27 @@ window.BANK2 = [
       "Universums framtida utveckling"
     ],
     "traningsniva": 1,
-    "alternativ": [{"txt": "Expansionen bromsar och universum kollapsar snart.", "ratt": false, "kommentar": "Expansionen accelererar, den bromsar inte in."}, {"txt": "Alla galaxer stannar på fasta avstånd.", "ratt": false, "kommentar": "Galaxerna fortsätter att glida isär."}, {"txt": "Expansionen fortsätter och avlägsna galaxer blir allt mer separerade.", "ratt": true}, {"txt": "Universums skala börjar oscillera regelbundet.", "ratt": false, "kommentar": "Inget tyder på att expansionen växlar mellan att öka och minska."}]
+    "alternativ": [
+      {
+        "txt": "Expansionen bromsar och universum kollapsar snart.",
+        "ratt": false,
+        "kommentar": "Expansionen accelererar, den bromsar inte in."
+      },
+      {
+        "txt": "Alla galaxer stannar på fasta avstånd.",
+        "ratt": false,
+        "kommentar": "Galaxerna fortsätter att glida isär."
+      },
+      {
+        "txt": "Avlägsna galaxer blir allt mer separerade.",
+        "ratt": true
+      },
+      {
+        "txt": "Universums skala börjar oscillera regelbundet.",
+        "ratt": false,
+        "kommentar": "Inget tyder på att expansionen växlar mellan att öka och minska."
+      }
+    ]
   },
   {
     "id": "5.326",
@@ -58850,9 +58935,9 @@ window.BANK2 = [
   "tolerans": null,
   "alternativ": [
     {
-      "txt": "Bollens våglängd är omkring 10⁻³⁴ m, alldeles för liten för att märkas.",
+      "txt": "Bollens våglängd är alldeles för kort för att märkas.",
       "ratt": true,
-      "kommentar": "Vågegenskaper syns bara när våglängden är jämförbar med öppningar och hinder."
+      "kommentar": "Våglängden är omkring \\(10^{-34}\\) m. Vågegenskaper syns bara när våglängden är jämförbar med öppningar och hinder."
     },
     {
       "txt": "Bara laddade partiklar har en våglängd.",
@@ -59414,7 +59499,7 @@ window.BANK2 = [
   "tolerans": null,
   "alternativ": [
     {
-      "txt": "Planeten och stjärnan kretsar runt sin gemensamma tyngdpunkt.",
+      "txt": "De kretsar båda runt sin gemensamma tyngdpunkt.",
       "ratt": true,
       "kommentar": "Stjärnans lilla bana gör att den växelvis rör sig mot oss och bort från oss."
     },
@@ -60692,9 +60777,9 @@ window.BANK2 = [
   "tolerans": null,
   "alternativ": [
     {
-      "txt": "Samma frekvens och amplitud, men i motfas",
+      "txt": "Samma frekvens, i motfas",
       "ratt": true,
-      "kommentar": "Topp möter dal och ljudet släcks ut."
+      "kommentar": "Med samma amplitud möter topp dal, och ljudet släcks ut."
     },
     {
       "txt": "Samma frekvens, i fas",
@@ -61434,8 +61519,9 @@ window.BANK2 = [
   "tolerans": null,
   "alternativ": [
     {
-      "txt": "Samma längd som när skeppet stod still på jorden",
-      "ratt": true
+      "txt": "Samma längd som i vila",
+      "ratt": true,
+      "kommentar": "Skeppet är i vila i förhållande till astronauten."
     },
     {
       "txt": "En kortare längd än i vila",
@@ -63717,7 +63803,7 @@ window.BANK2 = [
   "tolerans": null,
   "alternativ": [
     {
-      "txt": "Magnetfältet styr de laddade partiklarna mot polområdena",
+      "txt": "Magnetfältet styr partiklarna mot polerna",
       "ratt": true
     },
     {
@@ -67856,8 +67942,9 @@ window.BANK2 = [
       "kommentar": "Värdet på Hubblekonstanten påverkar inte frågan om centrum."
     },
     {
-      "txt": "Nej, i ett likformigt expanderande universum ser alla observatörer att de andra galaxerna rör sig bort",
-      "ratt": true
+      "txt": "Nej, alla observatörer ser de andra galaxerna röra sig bort",
+      "ratt": true,
+      "kommentar": "Så är det i ett universum som expanderar likformigt."
     },
     {
       "txt": "Nej, eftersom galaxerna egentligen rör sig mot oss",
@@ -68058,8 +68145,9 @@ window.BANK2 = [
       "kommentar": "Fältet är tvärtom starkast nära polerna."
     },
     {
-      "txt": "Fältet är nästan lodrätt, så den vågräta komposanten som styr nålen är mycket liten",
-      "ratt": true
+      "txt": "Fältet är nästan lodrätt vid polen",
+      "ratt": true,
+      "kommentar": "Den vågräta komposanten, som styr nålen, är mycket liten."
     },
     {
       "txt": "Kompassnålen avmagnetiseras av kylan",
@@ -68322,8 +68410,9 @@ window.BANK2 = [
       "kommentar": "Det ger omloppstiden men inte massan."
     },
     {
-      "txt": "Stjärnans radialhastighet, som ger planetens massa",
-      "ratt": true
+      "txt": "Stjärnans radialhastighet",
+      "ratt": true,
+      "kommentar": "Radialhastigheten ger planetens massa."
     }
   ]
 },
@@ -68958,7 +69047,7 @@ window.BANK2 = [
       "kommentar": "Resonansfrekvensen bestäms av L och C, inte av elnätet."
     },
     {
-      "txt": "Spolens och kondensatorns reaktanser är lika stora",
+      "txt": "De båda reaktanserna är lika stora",
       "ratt": true
     },
     {
@@ -70603,9 +70692,9 @@ window.BANK2 = [
       "kommentar": "QR är parallell med fältet. Just den delen är kraftfri."
     },
     {
-      "txt": "Kraften på PQ går ut ur pappret och kraften på RS in i pappret. Nettokraften är noll.",
+      "txt": "Krafterna på PQ och RS tar ut varandra.",
       "ratt": true,
-      "kommentar": "I PQ och RS går samma ström åt motsatta håll över lika långa sträckor. Krafterna tar ut varandra och QR ligger längs fältet."
+      "kommentar": "Kraften på PQ går ut ur pappret och kraften på RS in i pappret, eftersom strömmen går åt motsatta håll. Sträckorna är lika långa, så krafterna är lika stora. QR ligger längs fältet och är kraftfri."
     },
     {
       "txt": "Alla tre delarna är var för sig kraftfria.",
@@ -72852,13 +72941,13 @@ window.BANK2 = [
     "självrättning": true,
     "svarstyp": "alternativ",
     "svarFormat": null,
-    "rättSvar": "Ljudets våglängd är ungefär lika stor som dörröppningen, men ljusets är mycket mindre.",
+    "rättSvar": "Ljudets våglängd är mycket längre än ljusets.",
     "tolerans": null,
     "alternativ": [
       {
-        "txt": "Ljudets våglängd är ungefär lika stor som dörröppningen, men ljusets är mycket mindre.",
+        "txt": "Ljudets våglängd är mycket längre än ljusets.",
         "ratt": true,
-        "kommentar": "Diffraktionen märks när öppningen inte är mycket större än våglängden."
+        "kommentar": "Diffraktionen märks när öppningen inte är mycket större än våglängden. Ljudets våglängd är ungefär lika stor som dörröppningen."
       },
       {
         "txt": "Ljud är en longitudinell våg och ljus är en transversell våg.",
@@ -74560,13 +74649,13 @@ window.BANK2 = [
     "självrättning": true,
     "svarstyp": "alternativ",
     "svarFormat": null,
-    "rättSvar": "Magneten bromsas, eftersom strömmen i ringen skapar en nordpol uppåt som stöter bort magneten.",
+    "rättSvar": "Magneten bromsas av den inducerade strömmen i ringen.",
     "tolerans": null,
     "alternativ": [
       {
-        "txt": "Magneten bromsas, eftersom strömmen i ringen skapar en nordpol uppåt som stöter bort magneten.",
+        "txt": "Magneten bromsas av den inducerade strömmen i ringen.",
         "ratt": true,
-        "kommentar": "Den inducerade strömmen motverkar att flödet genom ringen ökar."
+        "kommentar": "Strömmen ger ringen en nordpol uppåt, som stöter bort magneten. Den motverkar att flödet genom ringen ökar."
       },
       {
         "txt": "Magneten dras in mot ringen och faller snabbare.",

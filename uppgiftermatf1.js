@@ -19620,7 +19620,28 @@ window.BANKMATF1 = [
     "omrTidigare": [
       "bevismetoder"
     ],
-    "alternativ": [{"txt": "Anta att 3 är jämnt.", "ratt": false, "kommentar": "Att 3 är udda har inget med beviset att göra."}, {"txt": "Anta att \\(\\sqrt3=3\\).", "ratt": false, "kommentar": "√3 är inte 3, och antagandet ska vara motsatsen till påståendet."}, {"txt": "Anta att alla rationella tal är heltal.", "ratt": false, "kommentar": "Rationella tal behöver inte vara heltal."}, {"txt": "Anta att \\(\\sqrt3\\) är rationellt och kan skrivas \\(p/q\\) i förkortad form.", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Anta att 3 är jämnt.",
+        "ratt": false,
+        "kommentar": "Att 3 är udda har inget med beviset att göra."
+      },
+      {
+        "txt": "Anta att \\(\\sqrt3=3\\).",
+        "ratt": false,
+        "kommentar": "\\(\\sqrt{3}\\) är inte 3, och antagandet ska vara motsatsen till påståendet."
+      },
+      {
+        "txt": "Anta att alla rationella tal är heltal.",
+        "ratt": false,
+        "kommentar": "Rationella tal behöver inte vara heltal."
+      },
+      {
+        "txt": "Anta att \\(\\sqrt3\\) är ett rationellt tal.",
+        "ratt": true,
+        "kommentar": "Då kan \\(\\sqrt3\\) skrivas \\(p/q\\) i förkortad form."
+      }
+    ]
   },
   {
     "id": "2.302",
@@ -19701,7 +19722,27 @@ window.BANKMATF1 = [
     "omrTidigare": [
       "bevismetoder"
     ],
-    "alternativ": [{"txt": "Anta att alla heltal är positiva.", "ratt": false, "kommentar": "Påståendet handlar inte om positiva tal."}, {"txt": "Anta att n=0.", "ratt": false, "kommentar": "Antagandet ska gälla ett godtyckligt heltal, inte bara 0."}, {"txt": "Anta att det finns ett heltal n som är både jämnt och udda.", "ratt": true}, {"txt": "Anta att jämna tal inte finns.", "ratt": false, "kommentar": "Jämna tal finns, till exempel 2."}]
+    "alternativ": [
+      {
+        "txt": "Anta att alla heltal är positiva.",
+        "ratt": false,
+        "kommentar": "Påståendet handlar inte om positiva tal."
+      },
+      {
+        "txt": "Anta att \\(n=0\\).",
+        "ratt": false,
+        "kommentar": "Antagandet ska gälla ett godtyckligt heltal, inte bara 0."
+      },
+      {
+        "txt": "Anta att ett heltal är både jämnt och udda.",
+        "ratt": true
+      },
+      {
+        "txt": "Anta att jämna tal inte finns.",
+        "ratt": false,
+        "kommentar": "Jämna tal finns, till exempel 2."
+      }
+    ]
   },
   {
     "id": "2.305",
@@ -19732,7 +19773,27 @@ window.BANKMATF1 = [
       "Direkta bevis, kontraposition och metodval",
       "Matematiska induktionsbevis"
     ],
-    "alternativ": [{"txt": "Induktion över reella tal.", "ratt": false, "kommentar": "Induktion används för heltal, inte reella tal."}, {"txt": "Indirekt bevis: visa att om n är udda så är \\(n^2\\) udda.", "ratt": true}, {"txt": "Numerisk approximation.", "ratt": false, "kommentar": "En numerisk beräkning bevisar inget för alla heltal."}, {"txt": "Rita en graf.", "ratt": false, "kommentar": "En graf bevisar inget för alla heltal."}]
+    "alternativ": [
+      {
+        "txt": "Induktion över reella tal: visa steget från \\(n\\) till \\(n+1\\).",
+        "ratt": false,
+        "kommentar": "Induktion används för heltal, inte reella tal."
+      },
+      {
+        "txt": "Indirekt bevis: visa att om \\(n\\) är udda så är \\(n^2\\) udda.",
+        "ratt": true
+      },
+      {
+        "txt": "Numerisk approximation: testa många värden på \\(n\\).",
+        "ratt": false,
+        "kommentar": "En numerisk beräkning bevisar inget för alla heltal."
+      },
+      {
+        "txt": "Rita en graf: läs av var \\(n^2\\) är jämnt.",
+        "ratt": false,
+        "kommentar": "En graf bevisar inget för alla heltal."
+      }
+    ]
   },
   {
     "id": "2.322",
@@ -19762,7 +19823,27 @@ window.BANKMATF1 = [
     "familjTidigare": [
       "Direkta bevis, kontraposition och metodval"
     ],
-    "alternativ": [{"txt": "Induktionsbevis", "ratt": false, "kommentar": "Induktion behövs inte. Ett direkt bevis räcker: 2a + 2b = 2(a + b), som är jämnt."}, {"txt": "Motsägelsebevis", "ratt": false, "kommentar": "Ett motsägelsebevis behövs inte. Ett direkt bevis räcker: 2a + 2b = 2(a + b), som är jämnt."}, {"txt": "Lådprincipen", "ratt": false, "kommentar": "Lådprincipen används för att visa att två objekt hamnar i samma grupp."}, {"txt": "Direkt bevis", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Induktionsbevis",
+        "ratt": false,
+        "kommentar": "Induktion behövs inte. Ett direkt bevis räcker: \\(2a+2b=2(a+b)\\), som är jämnt."
+      },
+      {
+        "txt": "Motsägelsebevis",
+        "ratt": false,
+        "kommentar": "Ett motsägelsebevis behövs inte. Ett direkt bevis räcker: \\(2a+2b=2(a+b)\\), som är jämnt."
+      },
+      {
+        "txt": "Lådprincipen",
+        "ratt": false,
+        "kommentar": "Lådprincipen används för att visa att två objekt hamnar i samma grupp."
+      },
+      {
+        "txt": "Direkt bevis",
+        "ratt": true
+      }
+    ]
   },
   {
     "kap": 2,
@@ -21307,7 +21388,7 @@ window.BANKMATF1 = [
       {
         "txt": "Konvergerar",
         "ratt": false,
-        "kommentar": "eˣ växer utan gräns, så arean blir oändligt stor."
+        "kommentar": "\\(e^x\\) växer utan gräns, så arean blir oändligt stor."
       },
       {
         "txt": "Divergerar",
@@ -26210,7 +26291,7 @@ window.BANKMATF1 = [
       {
         "txt": "\\(y=e^{8x}\\)",
         "ratt": false,
-        "kommentar": "Talet 8 är koefficienten framför y′, inte en rot."
+        "kommentar": "Talet 8 är koefficienten framför \\(y^{\\prime}\\), inte en rot."
       }
     ],
     "rättSvar": null,
@@ -28758,7 +28839,27 @@ window.BANKMATF1 = [
     ],
     "ledtrad": "<p>Var är strecken horisontella? Vad är högerledet där?</p>",
     "traningsniva": 2,
-    "alternativ": [{"txt": "\\(y'=x-y\\)", "ratt": true}, {"txt": "\\(y'=x+y\\)", "ratt": false, "kommentar": "Med y′ = x + y blir lutningen 0 på linjen y = −x, inte på y = x."}, {"txt": "\\(y'=xy\\)", "ratt": false, "kommentar": "Med y′ = xy blir lutningen 0 på axlarna, inte på linjen y = x."}, {"txt": "\\(y'=y-x\\)", "ratt": false, "kommentar": "Med y′ = y − x blir lutningen positiv ovanför y = x, men i fältet är den negativ där."}]
+    "alternativ": [
+      {
+        "txt": "\\(y'=x-y\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(y'=x+y\\)",
+        "ratt": false,
+        "kommentar": "Med \\(y^{\\prime}=x+y\\) blir lutningen 0 på linjen \\(y=-x\\), inte på \\(y=x\\)."
+      },
+      {
+        "txt": "\\(y'=xy\\)",
+        "ratt": false,
+        "kommentar": "Med \\(y^{\\prime}=xy\\) blir lutningen 0 på axlarna, inte på linjen \\(y=x\\)."
+      },
+      {
+        "txt": "\\(y'=y-x\\)",
+        "ratt": false,
+        "kommentar": "Med \\(y^{\\prime}=y-x\\) blir lutningen positiv ovanför \\(y=x\\), men i fältet är den negativ där."
+      }
+    ]
   },
   {
     "kap": 4,
@@ -30393,7 +30494,27 @@ window.BANKMATF1 = [
     "omrTidigare": [
       "modellering_digitalt"
     ],
-    "alternativ": [{"txt": "\\(T'=k(T-20)\\) med \\(k&gt;0\\)", "ratt": false, "kommentar": "Med k > 0 skulle ett varmt föremål bli ännu varmare."}, {"txt": "\\(T'=20k\\)", "ratt": false, "kommentar": "Då ändras temperaturen lika mycket hela tiden."}, {"txt": "\\(T'=-k(T-20)\\) med \\(k&gt;0\\)", "ratt": true}, {"txt": "\\(T'=T^2\\)", "ratt": false, "kommentar": "Förändringen ska bero på skillnaden T − 20, inte på T²."}]
+    "alternativ": [
+      {
+        "txt": "\\(T'=k(T-20)\\) med \\(k&gt;0\\)",
+        "ratt": false,
+        "kommentar": "Med \\(k\\gt0\\) skulle ett varmt föremål bli ännu varmare."
+      },
+      {
+        "txt": "\\(T'=20k\\)",
+        "ratt": false,
+        "kommentar": "Då ändras temperaturen lika mycket hela tiden."
+      },
+      {
+        "txt": "\\(T'=-k(T-20)\\) med \\(k&gt;0\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(T'=T^2\\)",
+        "ratt": false,
+        "kommentar": "Förändringen ska bero på skillnaden \\(T-20\\), inte på \\(T^2\\)."
+      }
+    ]
   },
   {
     "kap": 4,
@@ -37209,7 +37330,7 @@ window.BANKMATF1 = [
       {
         "txt": "Skriv båda som \\(2a+1\\).",
         "ratt": false,
-        "kommentar": "2a + 1 är ett udda tal."
+        "kommentar": "\\(2a+1\\) är ett udda tal."
       },
       {
         "txt": "Anta att de är primtal.",
@@ -37256,7 +37377,7 @@ window.BANKMATF1 = [
       {
         "txt": "\\(n=2k\\)",
         "ratt": false,
-        "kommentar": "2k är ett jämnt tal."
+        "kommentar": "\\(2k\\) är ett jämnt tal."
       },
       {
         "txt": "\\(n=2k+1\\)",
@@ -37265,12 +37386,12 @@ window.BANKMATF1 = [
       {
         "txt": "\\(n=k/2\\)",
         "ratt": false,
-        "kommentar": "k/2 behöver inte vara ett heltal."
+        "kommentar": "\\(k/2\\) behöver inte vara ett heltal."
       },
       {
         "txt": "\\(n=k^2\\)",
         "ratt": false,
-        "kommentar": "k² är ingen allmän form för udda tal."
+        "kommentar": "\\(k^2\\) är ingen allmän form för udda tal."
       }
     ],
     "visaAlternativ": true
@@ -37309,17 +37430,17 @@ window.BANKMATF1 = [
         "ratt": true
       },
       {
-        "txt": "Lådprincipen.",
+        "txt": "Lådprincipen: dela in heltalen i jämna och udda lådor.",
         "ratt": false,
         "kommentar": "Lådprincipen används för att visa att två objekt hamnar i samma grupp."
       },
       {
-        "txt": "Numerisk approximation.",
+        "txt": "Numerisk approximation: testa många värden på \\(n\\).",
         "ratt": false,
         "kommentar": "En numerisk beräkning bevisar inget för alla heltal."
       },
       {
-        "txt": "Partiell integration.",
+        "txt": "Partiell integration: integrera \\(n^2\\) i flera steg.",
         "ratt": false,
         "kommentar": "Partiell integration används för integraler."
       }
@@ -37354,7 +37475,27 @@ window.BANKMATF1 = [
     "familjTidigare": [
       "Direkta bevis, kontraposition och metodval"
     ],
-    "alternativ": [{"txt": "\\(n=3+k\\)", "ratt": false, "kommentar": "3 | n betyder att n är en multipel av 3, inte 3 plus något."}, {"txt": "\\(n=k/3\\)", "ratt": false, "kommentar": "k/3 behöver inte vara ett heltal."}, {"txt": "\\(n=3k\\) för något heltal \\(k\\)", "ratt": true}, {"txt": "\\(n=3^k\\)", "ratt": false, "kommentar": "3ᵏ är en potens av 3, men n kan vara till exempel 6."}]
+    "alternativ": [
+      {
+        "txt": "\\(n=3+k\\)",
+        "ratt": false,
+        "kommentar": "\\(3\\mid n\\) betyder att \\(n\\) är en multipel av 3, inte 3 plus något."
+      },
+      {
+        "txt": "\\(n=k/3\\)",
+        "ratt": false,
+        "kommentar": "\\(k/3\\) behöver inte vara ett heltal."
+      },
+      {
+        "txt": "\\(n=3k\\) för något heltal \\(k\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(n=3^k\\)",
+        "ratt": false,
+        "kommentar": "\\(3^k\\) är en potens av 3, men \\(n\\) kan vara till exempel 6."
+      }
+    ]
   },
   {
     "kap": 2,
@@ -37381,7 +37522,27 @@ window.BANKMATF1 = [
     "omrTidigare": [
       "bevismetoder"
     ],
-    "alternativ": [{"txt": "Anta att det faktiskt finns heltal \\(a,b\\) med egenskap P.", "ratt": true}, {"txt": "Anta att alla reella tal är heltal.", "ratt": false, "kommentar": "Påståendet handlar om heltal a och b, inte om alla reella tal."}, {"txt": "Testa bara ett exempel.", "ratt": false, "kommentar": "Ett exempel bevisar inget."}, {"txt": "Derivera P.", "ratt": false, "kommentar": "Att derivera hör inte hemma i ett sådant bevis."}]
+    "alternativ": [
+      {
+        "txt": "Anta att det finns sådana heltal \\(a,b\\).",
+        "ratt": true
+      },
+      {
+        "txt": "Anta att alla reella tal är heltal.",
+        "ratt": false,
+        "kommentar": "Påståendet handlar om heltal \\(a\\) och \\(b\\), inte om alla reella tal."
+      },
+      {
+        "txt": "Testa bara ett exempel.",
+        "ratt": false,
+        "kommentar": "Ett exempel bevisar inget."
+      },
+      {
+        "txt": "Derivera P.",
+        "ratt": false,
+        "kommentar": "Att derivera hör inte hemma i ett sådant bevis."
+      }
+    ]
   },
   {
     "kap": 2,
@@ -37435,7 +37596,27 @@ window.BANKMATF1 = [
     "omrTidigare": [
       "bevismetoder"
     ],
-    "alternativ": [{"txt": "Att det gäller för \\(n=k-1\\).", "ratt": false, "kommentar": "Man ska gå framåt, från k till k + 1."}, {"txt": "Att det gäller för alla reella tal direkt.", "ratt": false, "kommentar": "Induktion visar steg för steg för heltal, inte för alla reella tal."}, {"txt": "Att det gäller för \\(n=k+1\\).", "ratt": true}, {"txt": "Att k är primtal.", "ratt": false, "kommentar": "k behöver inte vara ett primtal."}]
+    "alternativ": [
+      {
+        "txt": "Att det gäller för \\(n=k-1\\).",
+        "ratt": false,
+        "kommentar": "Man ska gå framåt, från \\(k\\) till \\(k+1\\)."
+      },
+      {
+        "txt": "Att det gäller för alla reella tal direkt.",
+        "ratt": false,
+        "kommentar": "Induktion visar steg för steg för heltal, inte för alla reella tal."
+      },
+      {
+        "txt": "Att det gäller för \\(n=k+1\\).",
+        "ratt": true
+      },
+      {
+        "txt": "Att \\(k\\) är primtal.",
+        "ratt": false,
+        "kommentar": "\\(k\\) behöver inte vara ett primtal."
+      }
+    ]
   },
   {
     "kap": 2,
@@ -37474,15 +37655,15 @@ window.BANKMATF1 = [
       {
         "txt": "\\(n^2\\) är alltid jämnt.",
         "ratt": false,
-        "kommentar": "n² är udda när n är udda."
+        "kommentar": "\\(n^2\\) är udda när \\(n\\) är udda."
       },
       {
         "txt": "\\(n+1\\) är alltid udda.",
         "ratt": false,
-        "kommentar": "n + 1 är jämnt när n är udda."
+        "kommentar": "\\(n+1\\) är jämnt när \\(n\\) är udda."
       },
       {
-        "txt": "Två på varandra följande heltal innehåller alltid ett jämnt tal.",
+        "txt": "Ett av talen \\(n\\) och \\(n+1\\) är alltid jämnt.",
         "ratt": true
       }
     ],
@@ -37552,7 +37733,7 @@ window.BANKMATF1 = [
       {
         "txt": "Induktionsbevis.",
         "ratt": false,
-        "kommentar": "Induktion används för påståenden om alla heltal n."
+        "kommentar": "Induktion används för påståenden om alla heltal \\(n\\)."
       },
       {
         "txt": "Motsägelsebevis med kvadratrötter.",
@@ -46784,7 +46965,27 @@ window.BANKMATF1 = [
     "familjTidigare": [
       "Direkta bevis, kontraposition och metodval"
     ],
-    "alternativ": [{"txt": "Skriv talen som \\(2a\\) och \\(2b\\).", "ratt": true}, {"txt": "Skriv talen som \\(2a+1\\) och \\(2b+1\\).", "ratt": false, "kommentar": "2a + 1 och 2b + 1 är udda tal."}, {"txt": "Anta att båda är primtal.", "ratt": false, "kommentar": "Primtal har inget med saken att göra."}, {"txt": "Derivera summan.", "ratt": false, "kommentar": "Att derivera hör inte hemma i ett sådant bevis."}]
+    "alternativ": [
+      {
+        "txt": "Skriv talen som \\(2a\\) och \\(2b\\).",
+        "ratt": true
+      },
+      {
+        "txt": "Skriv talen som \\(2a+1\\) och \\(2b+1\\).",
+        "ratt": false,
+        "kommentar": "\\(2a+1\\) och \\(2b+1\\) är udda tal."
+      },
+      {
+        "txt": "Anta att båda är primtal.",
+        "ratt": false,
+        "kommentar": "Primtal har inget med saken att göra."
+      },
+      {
+        "txt": "Derivera summan.",
+        "ratt": false,
+        "kommentar": "Att derivera hör inte hemma i ett sådant bevis."
+      }
+    ]
   },
   {
     "kap": 2,
@@ -46814,7 +47015,27 @@ window.BANKMATF1 = [
     "familjTidigare": [
       "Direkta bevis, kontraposition och metodval"
     ],
-    "alternativ": [{"txt": "\\(2a\\) och \\(2b\\)", "ratt": false, "kommentar": "2a och 2b är jämna tal."}, {"txt": "\\(2a+1\\) och \\(2b+1\\)", "ratt": true}, {"txt": "\\(a^2\\) och \\(b^2\\)", "ratt": false, "kommentar": "a² och b² är ingen allmän form för udda tal."}, {"txt": "\\(a/2\\) och \\(b/2\\)", "ratt": false, "kommentar": "a/2 behöver inte vara ett heltal."}]
+    "alternativ": [
+      {
+        "txt": "\\(2a\\) och \\(2b\\)",
+        "ratt": false,
+        "kommentar": "\\(2a\\) och \\(2b\\) är jämna tal."
+      },
+      {
+        "txt": "\\(2a+1\\) och \\(2b+1\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(a^2\\) och \\(b^2\\)",
+        "ratt": false,
+        "kommentar": "\\(a^2\\) och \\(b^2\\) är ingen allmän form för udda tal."
+      },
+      {
+        "txt": "\\(a/2\\) och \\(b/2\\)",
+        "ratt": false,
+        "kommentar": "\\(a/2\\) behöver inte vara ett heltal."
+      }
+    ]
   },
   {
     "kap": 2,
@@ -46844,7 +47065,27 @@ window.BANKMATF1 = [
     "familjTidigare": [
       "Direkta bevis, kontraposition och metodval"
     ],
-    "alternativ": [{"txt": "\\(3k\\) och \\(6k\\)", "ratt": false, "kommentar": "3k och 6k är båda delbara med 3."}, {"txt": "\\(2k\\) och \\(2k+1\\)", "ratt": false, "kommentar": "2k och 2k + 1 delar in i jämna och udda, inte efter delbarhet med 3."}, {"txt": "\\(3k+1\\) och \\(3k+2\\)", "ratt": true}, {"txt": "\\(k^2\\) och \\(k^3\\)", "ratt": false, "kommentar": "k² och k³ täcker inte alla heltal."}]
+    "alternativ": [
+      {
+        "txt": "\\(3k\\) och \\(6k\\)",
+        "ratt": false,
+        "kommentar": "\\(3k\\) och \\(6k\\) är båda delbara med 3."
+      },
+      {
+        "txt": "\\(2k\\) och \\(2k+1\\)",
+        "ratt": false,
+        "kommentar": "\\(2k\\) och \\(2k+1\\) delar in i jämna och udda, inte efter delbarhet med 3."
+      },
+      {
+        "txt": "\\(3k+1\\) och \\(3k+2\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(k^2\\) och \\(k^3\\)",
+        "ratt": false,
+        "kommentar": "\\(k^2\\) och \\(k^3\\) täcker inte alla heltal."
+      }
+    ]
   },
   {
     "kap": 2,
@@ -46931,7 +47172,27 @@ window.BANKMATF1 = [
     "familjTidigare": [
       "Direkta bevis, kontraposition och metodval"
     ],
-    "alternativ": [{"txt": "\\(n=5+k\\)", "ratt": false, "kommentar": "5 | n betyder att n är en multipel av 5, inte 5 plus något."}, {"txt": "\\(n=k/5\\)", "ratt": false, "kommentar": "k/5 behöver inte vara ett heltal."}, {"txt": "\\(n=5k\\) för något heltal \\(k\\)", "ratt": true}, {"txt": "\\(n=5^k\\)", "ratt": false, "kommentar": "5ᵏ är en potens av 5, men n kan vara till exempel 10."}]
+    "alternativ": [
+      {
+        "txt": "\\(n=5+k\\)",
+        "ratt": false,
+        "kommentar": "\\(5\\mid n\\) betyder att \\(n\\) är en multipel av 5, inte 5 plus något."
+      },
+      {
+        "txt": "\\(n=k/5\\)",
+        "ratt": false,
+        "kommentar": "\\(k/5\\) behöver inte vara ett heltal."
+      },
+      {
+        "txt": "\\(n=5k\\) för något heltal \\(k\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(n=5^k\\)",
+        "ratt": false,
+        "kommentar": "\\(5^k\\) är en potens av 5, men \\(n\\) kan vara till exempel 10."
+      }
+    ]
   },
   {
     "kap": 2,
@@ -46961,7 +47222,27 @@ window.BANKMATF1 = [
     "familjTidigare": [
       "Direkta bevis, kontraposition och metodval"
     ],
-    "alternativ": [{"txt": "Alla heltal är jämna.", "ratt": false, "kommentar": "Alla heltal är inte jämna, till exempel 3."}, {"txt": "Av två på varandra följande heltal är ett alltid jämnt.", "ratt": true}, {"txt": "\\(n^2\\) är alltid jämnt.", "ratt": false, "kommentar": "n² är udda när n är udda."}, {"txt": "\\(n+1\\) är alltid jämnt.", "ratt": false, "kommentar": "n + 1 är udda när n är jämnt."}]
+    "alternativ": [
+      {
+        "txt": "Alla heltal är jämna.",
+        "ratt": false,
+        "kommentar": "Alla heltal är inte jämna, till exempel 3."
+      },
+      {
+        "txt": "Ett av talen \\(n\\) och \\(n+1\\) är alltid jämnt.",
+        "ratt": true
+      },
+      {
+        "txt": "\\(n^2\\) är alltid jämnt.",
+        "ratt": false,
+        "kommentar": "\\(n^2\\) är udda när \\(n\\) är udda."
+      },
+      {
+        "txt": "\\(n+1\\) är alltid jämnt.",
+        "ratt": false,
+        "kommentar": "\\(n+1\\) är udda när \\(n\\) är jämnt."
+      }
+    ]
   },
   {
     "id": "2.583",
@@ -50621,53 +50902,53 @@ window.BANKMATF1 = [
     ]
   },
   {
-  "kap": 4,
-  "omr": "forandringsmodeller",
-  "niva": "E",
-  "typ": "luftmotstånd – grundmodell",
-  "poang": "1/0/0",
-  "t": "<p>För modellen \\(v'=9{,}82-0{,}50v\\) med \\(v(0)=0\\), vilken av följande funktioner är lösningen?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kontrollera begynnelsevillkoret \\(v(0)=0\\)</p><p>Pröva förslaget med faktorn 1−e upphöjt till −0,50t.</p><div class=\"facit-matte\">\\[v(0)=19{,}64(1-1)=0\\]</div></li><li><p class=\"facit-rubrik\">Derivera: \\((e^{kt})^{\\prime}=ke^{kt}\\)</p><p>Konstanttermen försvinner och exponentialtermen ger</p><div class=\"facit-matte\">\\[v^{\\prime}(t)=9{,}82e^{-0{,}50t}\\]</div></li><li><p class=\"facit-rubrik\">Sätt förslaget i högerledet</p><p>Multiplicera in 0,50 i parentesen och samla termerna. Högerledet blir samma uttryck som derivatan.</p><div class=\"facit-matte\">\\[\\begin{aligned}&9{,}82-0{,}50v\\\\&=9{,}82-9{,}82\\\\&\\quad+9{,}82e^{-0{,}50t}\\\\&=9{,}82e^{-0{,}50t}\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(v=19{,}64(1-e^{-0{,}50t})\\).</p></div>",
-  "id": "4.513",
-  "miniräknare": true,
-  "geogebra": false,
-  "familj": "Modellering med differentialekvationer",
-  "svarstyp": "alternativ",
-  "rättSvar": null,
-  "tolerans": null,
-  "självrättning": true,
-  "formaga": [
-    "procedur",
-    "begrepp"
-  ],
-  "traningsniva": 2,
-  "ledtrad": "<p>Vilka av förslagen ger \\(v(0)=0\\)? Vad blir \\(v'\\) för dem?</p>",
-  "omrTidigare": [
-    "modellering_digitalt"
-  ],
-  "alternativ": [
-    {
-      "txt": "\\(v=19{,}64(1-e^{-0{,}50t})\\)",
-      "ratt": true
-    },
-    {
-      "txt": "\\(v=19{,}64e^{0{,}50t}\\)",
-      "ratt": false,
-      "kommentar": "Vid t = 0 blir v = 19,64. Begynnelsevillkoret v(0)=0 uppfylls inte."
-    },
-    {
-      "txt": "\\(v=9{,}82t^2\\)",
-      "ratt": false,
-      "kommentar": "Vid t = 0 är derivatan 0, men ekvationen kräver v′(0)=9,82."
-    },
-    {
-      "txt": "\\(v=0{,}50t\\)",
-      "ratt": false,
-      "kommentar": "Derivatan är 0,50, men ekvationen kräver v′(0)=9,82."
-    }
-  ],
-  "visaAlternativ": true
-},
+    "kap": 4,
+    "omr": "forandringsmodeller",
+    "niva": "E",
+    "typ": "luftmotstånd – grundmodell",
+    "poang": "1/0/0",
+    "t": "<p>För modellen \\(v'=9{,}82-0{,}50v\\) med \\(v(0)=0\\), vilken av följande funktioner är lösningen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kontrollera begynnelsevillkoret \\(v(0)=0\\)</p><p>Pröva förslaget med faktorn \\(1-e\\) upphöjt till \\(-0{,}50t\\).</p><div class=\"facit-matte\">\\[v(0)=19{,}64(1-1)=0\\]</div></li><li><p class=\"facit-rubrik\">Derivera: \\((e^{kt})^{\\prime}=ke^{kt}\\)</p><p>Konstanttermen försvinner och exponentialtermen ger</p><div class=\"facit-matte\">\\[v^{\\prime}(t)=9{,}82e^{-0{,}50t}\\]</div></li><li><p class=\"facit-rubrik\">Sätt förslaget i högerledet</p><p>Multiplicera in 0,50 i parentesen och samla termerna. Högerledet blir samma uttryck som derivatan.</p><div class=\"facit-matte\">\\[\\begin{aligned}&9{,}82-0{,}50v\\\\&=9{,}82-9{,}82\\\\&\\quad+9{,}82e^{-0{,}50t}\\\\&=9{,}82e^{-0{,}50t}\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(v=19{,}64(1-e^{-0{,}50t})\\).</p></div>",
+    "id": "4.513",
+    "miniräknare": true,
+    "geogebra": false,
+    "familj": "Modellering med differentialekvationer",
+    "svarstyp": "alternativ",
+    "rättSvar": null,
+    "tolerans": null,
+    "självrättning": true,
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "traningsniva": 2,
+    "ledtrad": "<p>Vilka av förslagen ger \\(v(0)=0\\)? Vad blir \\(v'\\) för dem?</p>",
+    "omrTidigare": [
+      "modellering_digitalt"
+    ],
+    "alternativ": [
+      {
+        "txt": "\\(v=19{,}64(1-e^{-0{,}50t})\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(v=19{,}64e^{0{,}50t}\\)",
+        "ratt": false,
+        "kommentar": "Vid \\(t=0\\) blir \\(v=19{,}64\\). Begynnelsevillkoret \\(v(0)=0\\) uppfylls inte."
+      },
+      {
+        "txt": "\\(v=9{,}82t^2\\)",
+        "ratt": false,
+        "kommentar": "Vid \\(t=0\\) är derivatan 0, men ekvationen kräver \\(v^{\\prime}(0)=9{,}82\\)."
+      },
+      {
+        "txt": "\\(v=0{,}50t\\)",
+        "ratt": false,
+        "kommentar": "Derivatan är 0,50, men ekvationen kräver \\(v^{\\prime}(0)=9{,}82\\)."
+      }
+    ],
+    "visaAlternativ": true
+  },
   {
     "kap": 4,
     "omr": "forandringsmodeller",
@@ -52271,7 +52552,28 @@ window.BANKMATF1 = [
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Vad är \\(f(0)\\) och \\(f'(0)\\)? Hur ser en linje med den lutningen ut?</p>",
     "traningsniva": 2,
-    "alternativ": [{"txt": "0", "ratt": true, "kommentar": "Rätt. Både funktionsvärdet och lutningen är noll vid tangentpunkten, så tangenten är y = 0."}, {"txt": "0,008", "ratt": false, "kommentar": "Detta är funktionens verkliga värde 0,2³, inte tangentens approximation."}, {"txt": "0,04", "ratt": false, "kommentar": "Detta är 0,2². Frågan gäller tangentlinjen till x³ vid noll."}, {"txt": "0,12", "ratt": false, "kommentar": "Detta är derivatans värde 3·0,2² vid 0,2. Tangenten ska i stället bestämmas vid noll."}],
+    "alternativ": [
+      {
+        "txt": "0",
+        "ratt": true,
+        "kommentar": "Rätt. Både funktionsvärdet och lutningen är noll vid tangentpunkten, så tangenten är \\(y=0\\)."
+      },
+      {
+        "txt": "0,008",
+        "ratt": false,
+        "kommentar": "Detta är funktionens verkliga värde 0,2³, inte tangentens approximation."
+      },
+      {
+        "txt": "0,04",
+        "ratt": false,
+        "kommentar": "Detta är 0,2². Frågan gäller tangentlinjen till \\(x^3\\) vid noll."
+      },
+      {
+        "txt": "0,12",
+        "ratt": false,
+        "kommentar": "Detta är derivatans värde 3·0,2² vid 0,2. Tangenten ska i stället bestämmas vid noll."
+      }
+    ],
     "spel": true
   },
 {
@@ -52802,7 +53104,7 @@ window.BANKMATF1 = [
   "typ": "känna igen ett riktningsfält",
   "t": "<p>Figuren visar ett riktningsfält. Vilken differentialekvation hör till fältet?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 320\" role=\"img\" aria-label=\"Riktningsfält där lutningen bara beror på x: vågräta streck längs y-axeln, stigande till höger och fallande till vänster.\" style=\"width:100%;max-width:400px\"><rect x=\"1\" y=\"1\" width=\"398\" height=\"318\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"40.0\" y1=\"16\" x2=\"40.0\" y2=\"286\" stroke=\"#eef2f6\"/><line x1=\"97.3\" y1=\"16\" x2=\"97.3\" y2=\"286\" stroke=\"#eef2f6\"/><line x1=\"154.7\" y1=\"16\" x2=\"154.7\" y2=\"286\" stroke=\"#eef2f6\"/><line x1=\"212.0\" y1=\"16\" x2=\"212.0\" y2=\"286\" stroke=\"#eef2f6\"/><line x1=\"269.3\" y1=\"16\" x2=\"269.3\" y2=\"286\" stroke=\"#eef2f6\"/><line x1=\"326.7\" y1=\"16\" x2=\"326.7\" y2=\"286\" stroke=\"#eef2f6\"/><line x1=\"384.0\" y1=\"16\" x2=\"384.0\" y2=\"286\" stroke=\"#eef2f6\"/><line x1=\"40\" y1=\"286.0\" x2=\"384\" y2=\"286.0\" stroke=\"#eef2f6\"/><line x1=\"40\" y1=\"241.0\" x2=\"384\" y2=\"241.0\" stroke=\"#eef2f6\"/><line x1=\"40\" y1=\"196.0\" x2=\"384\" y2=\"196.0\" stroke=\"#eef2f6\"/><line x1=\"40\" y1=\"151.0\" x2=\"384\" y2=\"151.0\" stroke=\"#eef2f6\"/><line x1=\"40\" y1=\"106.0\" x2=\"384\" y2=\"106.0\" stroke=\"#eef2f6\"/><line x1=\"40\" y1=\"61.0\" x2=\"384\" y2=\"61.0\" stroke=\"#eef2f6\"/><line x1=\"40\" y1=\"16.0\" x2=\"384\" y2=\"16.0\" stroke=\"#eef2f6\"/><line x1=\"40\" y1=\"151.0\" x2=\"384\" y2=\"151.0\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><line x1=\"212.0\" y1=\"16\" x2=\"212.0\" y2=\"286\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><text x=\"40.0\" y=\"167.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#172b3a\">−3</text><text x=\"97.3\" y=\"167.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#172b3a\">−2</text><text x=\"154.7\" y=\"167.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#172b3a\">−1</text><text x=\"269.3\" y=\"167.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#172b3a\">1</text><text x=\"326.7\" y=\"167.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#172b3a\">2</text><text x=\"384.0\" y=\"167.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#172b3a\">3</text><text x=\"206.0\" y=\"290.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"end\" fill=\"#172b3a\">−3</text><text x=\"206.0\" y=\"245.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"end\" fill=\"#172b3a\">−2</text><text x=\"206.0\" y=\"200.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"end\" fill=\"#172b3a\">−1</text><text x=\"206.0\" y=\"110.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"end\" fill=\"#172b3a\">1</text><text x=\"206.0\" y=\"65.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"end\" fill=\"#172b3a\">2</text><text x=\"206.0\" y=\"20.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"end\" fill=\"#172b3a\">3</text><text x=\"380\" y=\"145.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" font-style=\"italic\" text-anchor=\"end\" fill=\"#172b3a\">x</text><text x=\"218.0\" y=\"28\" font-family=\"Arial,sans-serif\" font-size=\"14\" font-style=\"italic\" fill=\"#172b3a\">y</text><line x1=\"50.5\" y1=\"255.3\" x2=\"58.1\" y2=\"271.7\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"78.6\" y1=\"255.7\" x2=\"87.4\" y2=\"271.3\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"106.4\" y1=\"256.2\" x2=\"117.0\" y2=\"270.8\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"133.9\" y1=\"257.2\" x2=\"146.8\" y2=\"269.8\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"161.2\" y1=\"258.9\" x2=\"176.8\" y2=\"268.1\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"188.8\" y1=\"261.8\" x2=\"206.5\" y2=\"265.2\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"217.5\" y1=\"265.2\" x2=\"235.2\" y2=\"261.8\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"247.2\" y1=\"268.1\" x2=\"262.8\" y2=\"258.9\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"277.2\" y1=\"269.8\" x2=\"290.1\" y2=\"257.2\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"307.0\" y1=\"270.8\" x2=\"317.6\" y2=\"256.2\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"336.6\" y1=\"271.3\" x2=\"345.4\" y2=\"255.7\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"365.9\" y1=\"271.7\" x2=\"373.5\" y2=\"255.3\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"50.5\" y1=\"232.8\" x2=\"58.1\" y2=\"249.2\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"78.6\" y1=\"233.2\" x2=\"87.4\" y2=\"248.8\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"106.4\" y1=\"233.7\" x2=\"117.0\" y2=\"248.3\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"133.9\" y1=\"234.7\" x2=\"146.8\" y2=\"247.3\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"161.2\" y1=\"236.4\" x2=\"176.8\" y2=\"245.6\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"188.8\" y1=\"239.3\" x2=\"206.5\" y2=\"242.7\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"217.5\" y1=\"242.7\" x2=\"235.2\" y2=\"239.3\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"247.2\" y1=\"245.6\" x2=\"262.8\" y2=\"236.4\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"277.2\" y1=\"247.3\" x2=\"290.1\" y2=\"234.7\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"307.0\" y1=\"248.3\" x2=\"317.6\" y2=\"233.7\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"336.6\" y1=\"248.8\" x2=\"345.4\" y2=\"233.2\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"365.9\" y1=\"249.2\" x2=\"373.5\" y2=\"232.8\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"50.5\" y1=\"210.3\" x2=\"58.1\" y2=\"226.7\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"78.6\" y1=\"210.7\" x2=\"87.4\" y2=\"226.3\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"106.4\" y1=\"211.2\" x2=\"117.0\" y2=\"225.8\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"133.9\" y1=\"212.2\" x2=\"146.8\" y2=\"224.8\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"161.2\" y1=\"213.9\" x2=\"176.8\" y2=\"223.1\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"188.8\" y1=\"216.8\" x2=\"206.5\" y2=\"220.2\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"217.5\" y1=\"220.2\" x2=\"235.2\" y2=\"216.8\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"247.2\" y1=\"223.1\" x2=\"262.8\" y2=\"213.9\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"277.2\" y1=\"224.8\" x2=\"290.1\" y2=\"212.2\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"307.0\" y1=\"225.8\" x2=\"317.6\" y2=\"211.2\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"336.6\" y1=\"226.3\" x2=\"345.4\" y2=\"210.7\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"365.9\" y1=\"226.7\" x2=\"373.5\" y2=\"210.3\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"50.5\" y1=\"187.8\" x2=\"58.1\" y2=\"204.2\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"78.6\" y1=\"188.2\" x2=\"87.4\" y2=\"203.8\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"106.4\" y1=\"188.7\" x2=\"117.0\" y2=\"203.3\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"133.9\" y1=\"189.7\" x2=\"146.8\" y2=\"202.3\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"161.2\" y1=\"191.4\" x2=\"176.8\" y2=\"200.6\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"188.8\" y1=\"194.3\" x2=\"206.5\" y2=\"197.7\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"217.5\" y1=\"197.7\" x2=\"235.2\" y2=\"194.3\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"247.2\" y1=\"200.6\" x2=\"262.8\" y2=\"191.4\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"277.2\" y1=\"202.3\" x2=\"290.1\" y2=\"189.7\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"307.0\" y1=\"203.3\" x2=\"317.6\" y2=\"188.7\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"336.6\" y1=\"203.8\" x2=\"345.4\" y2=\"188.2\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"365.9\" y1=\"204.2\" x2=\"373.5\" y2=\"187.8\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"50.5\" y1=\"165.3\" x2=\"58.1\" y2=\"181.7\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"78.6\" y1=\"165.7\" x2=\"87.4\" y2=\"181.3\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"106.4\" y1=\"166.2\" x2=\"117.0\" y2=\"180.8\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"133.9\" y1=\"167.2\" x2=\"146.8\" y2=\"179.8\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"161.2\" y1=\"168.9\" x2=\"176.8\" y2=\"178.1\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"188.8\" y1=\"171.8\" x2=\"206.5\" y2=\"175.2\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"217.5\" y1=\"175.2\" x2=\"235.2\" y2=\"171.8\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"247.2\" y1=\"178.1\" x2=\"262.8\" y2=\"168.9\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"277.2\" y1=\"179.8\" x2=\"290.1\" y2=\"167.2\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"307.0\" y1=\"180.8\" x2=\"317.6\" y2=\"166.2\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"336.6\" y1=\"181.3\" x2=\"345.4\" y2=\"165.7\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"365.9\" y1=\"181.7\" x2=\"373.5\" y2=\"165.3\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"50.5\" y1=\"142.8\" x2=\"58.1\" y2=\"159.2\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"78.6\" y1=\"143.2\" x2=\"87.4\" y2=\"158.8\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"106.4\" y1=\"143.7\" x2=\"117.0\" y2=\"158.3\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"133.9\" y1=\"144.7\" x2=\"146.8\" y2=\"157.3\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"161.2\" y1=\"146.4\" x2=\"176.8\" y2=\"155.6\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"188.8\" y1=\"149.3\" x2=\"206.5\" y2=\"152.7\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"217.5\" y1=\"152.7\" x2=\"235.2\" y2=\"149.3\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"247.2\" y1=\"155.6\" x2=\"262.8\" y2=\"146.4\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"277.2\" y1=\"157.3\" x2=\"290.1\" y2=\"144.7\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"307.0\" y1=\"158.3\" x2=\"317.6\" y2=\"143.7\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"336.6\" y1=\"158.8\" x2=\"345.4\" y2=\"143.2\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"365.9\" y1=\"159.2\" x2=\"373.5\" y2=\"142.8\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"50.5\" y1=\"120.3\" x2=\"58.1\" y2=\"136.7\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"78.6\" y1=\"120.7\" x2=\"87.4\" y2=\"136.3\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"106.4\" y1=\"121.2\" x2=\"117.0\" y2=\"135.8\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"133.9\" y1=\"122.2\" x2=\"146.8\" y2=\"134.8\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"161.2\" y1=\"123.9\" x2=\"176.8\" y2=\"133.1\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"188.8\" y1=\"126.8\" x2=\"206.5\" y2=\"130.2\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"217.5\" y1=\"130.2\" x2=\"235.2\" y2=\"126.8\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"247.2\" y1=\"133.1\" x2=\"262.8\" y2=\"123.9\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"277.2\" y1=\"134.8\" x2=\"290.1\" y2=\"122.2\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"307.0\" y1=\"135.8\" x2=\"317.6\" y2=\"121.2\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"336.6\" y1=\"136.3\" x2=\"345.4\" y2=\"120.7\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"365.9\" y1=\"136.7\" x2=\"373.5\" y2=\"120.3\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"50.5\" y1=\"97.8\" x2=\"58.1\" y2=\"114.2\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"78.6\" y1=\"98.2\" x2=\"87.4\" y2=\"113.8\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"106.4\" y1=\"98.7\" x2=\"117.0\" y2=\"113.3\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"133.9\" y1=\"99.7\" x2=\"146.8\" y2=\"112.3\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"161.2\" y1=\"101.4\" x2=\"176.8\" y2=\"110.6\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"188.8\" y1=\"104.3\" x2=\"206.5\" y2=\"107.7\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"217.5\" y1=\"107.7\" x2=\"235.2\" y2=\"104.3\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"247.2\" y1=\"110.6\" x2=\"262.8\" y2=\"101.4\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"277.2\" y1=\"112.3\" x2=\"290.1\" y2=\"99.7\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"307.0\" y1=\"113.3\" x2=\"317.6\" y2=\"98.7\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"336.6\" y1=\"113.8\" x2=\"345.4\" y2=\"98.2\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"365.9\" y1=\"114.2\" x2=\"373.5\" y2=\"97.8\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"50.5\" y1=\"75.3\" x2=\"58.1\" y2=\"91.7\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"78.6\" y1=\"75.7\" x2=\"87.4\" y2=\"91.3\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"106.4\" y1=\"76.2\" x2=\"117.0\" y2=\"90.8\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"133.9\" y1=\"77.2\" x2=\"146.8\" y2=\"89.8\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"161.2\" y1=\"78.9\" x2=\"176.8\" y2=\"88.1\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"188.8\" y1=\"81.8\" x2=\"206.5\" y2=\"85.2\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"217.5\" y1=\"85.2\" x2=\"235.2\" y2=\"81.8\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"247.2\" y1=\"88.1\" x2=\"262.8\" y2=\"78.9\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"277.2\" y1=\"89.8\" x2=\"290.1\" y2=\"77.2\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"307.0\" y1=\"90.8\" x2=\"317.6\" y2=\"76.2\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"336.6\" y1=\"91.3\" x2=\"345.4\" y2=\"75.7\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"365.9\" y1=\"91.7\" x2=\"373.5\" y2=\"75.3\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"50.5\" y1=\"52.8\" x2=\"58.1\" y2=\"69.2\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"78.6\" y1=\"53.2\" x2=\"87.4\" y2=\"68.8\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"106.4\" y1=\"53.7\" x2=\"117.0\" y2=\"68.3\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"133.9\" y1=\"54.7\" x2=\"146.8\" y2=\"67.3\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"161.2\" y1=\"56.4\" x2=\"176.8\" y2=\"65.6\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"188.8\" y1=\"59.3\" x2=\"206.5\" y2=\"62.7\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"217.5\" y1=\"62.7\" x2=\"235.2\" y2=\"59.3\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"247.2\" y1=\"65.6\" x2=\"262.8\" y2=\"56.4\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"277.2\" y1=\"67.3\" x2=\"290.1\" y2=\"54.7\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"307.0\" y1=\"68.3\" x2=\"317.6\" y2=\"53.7\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"336.6\" y1=\"68.8\" x2=\"345.4\" y2=\"53.2\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"365.9\" y1=\"69.2\" x2=\"373.5\" y2=\"52.8\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"50.5\" y1=\"30.3\" x2=\"58.1\" y2=\"46.7\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"78.6\" y1=\"30.7\" x2=\"87.4\" y2=\"46.3\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"106.4\" y1=\"31.2\" x2=\"117.0\" y2=\"45.8\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"133.9\" y1=\"32.2\" x2=\"146.8\" y2=\"44.8\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"161.2\" y1=\"33.9\" x2=\"176.8\" y2=\"43.1\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"188.8\" y1=\"36.8\" x2=\"206.5\" y2=\"40.2\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"217.5\" y1=\"40.2\" x2=\"235.2\" y2=\"36.8\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"247.2\" y1=\"43.1\" x2=\"262.8\" y2=\"33.9\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"277.2\" y1=\"44.8\" x2=\"290.1\" y2=\"32.2\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"307.0\" y1=\"45.8\" x2=\"317.6\" y2=\"31.2\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"336.6\" y1=\"46.3\" x2=\"345.4\" y2=\"30.7\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"365.9\" y1=\"46.7\" x2=\"373.5\" y2=\"30.3\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/></svg></span>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Undersök vad lutningen beror på</p><p>I en lodrät kolumn har alla streck samma lutning. Höjden y ändrar alltså inte lutningen; det gör x.</p></li><li><p class=\"facit-rubrik\">Jämför tecknen till vänster och höger</p><p>Vid x=0 är strecken vågräta. Till höger stiger de och till vänster faller de. Det stämmer med y′=x.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y^{\\prime}=x\\).</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Undersök vad lutningen beror på</p><p>I en lodrät kolumn har alla streck samma lutning. Höjden \\(y\\) ändrar alltså inte lutningen; det gör \\(x\\).</p></li><li><p class=\"facit-rubrik\">Jämför tecknen till vänster och höger</p><p>Vid \\(x=0\\) är strecken vågräta. Till höger stiger de och till vänster faller de. Det stämmer med \\(y^{\\prime}=x\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y^{\\prime}=x\\).</p></div>",
   "familj": "Riktningsfält och jämvikter",
   "formaga": [
     "begrepp"
@@ -52819,22 +53121,22 @@ window.BANKMATF1 = [
   "tolerans": null,
   "alternativ": [
     {
-      "txt": "y′ = x",
+      "txt": "\\(y^{\\prime}=x\\)",
       "ratt": true,
-      "kommentar": "Lutningen beror bara på x och är 0 vid x = 0."
+      "kommentar": "Lutningen beror bara på \\(x\\) och är 0 vid \\(x=0\\)."
     },
     {
-      "txt": "y′ = y",
+      "txt": "\\(y^{\\prime}=y\\)",
       "ratt": false,
-      "kommentar": "Då skulle lutningen ändras uppåt i fältet och vara 0 längs x-axeln."
+      "kommentar": "Då skulle lutningen ändras uppåt i fältet och vara 0 längs \\(x\\)-axeln."
     },
     {
-      "txt": "y′ = −x",
+      "txt": "\\(y^{\\prime}=-x\\)",
       "ratt": false,
       "kommentar": "Då skulle strecken falla till höger."
     },
     {
-      "txt": "y′ = 2",
+      "txt": "\\(y^{\\prime}=2\\)",
       "ratt": false,
       "kommentar": "Då skulle alla streck vara parallella."
     }
@@ -52900,7 +53202,7 @@ window.BANKMATF1 = [
   "typ": "lösningskurvans beteende i ett riktningsfält",
   "t": "<p>Figuren visar riktningsfältet till \\(y'=0{,}25\\,y(4-y)\\) och lösningskurvan som börjar i \\(y(0)=1\\). Hur beter sig lösningen när \\(x\\) växer?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 320\" role=\"img\" aria-label=\"Riktningsfält med vågräta streck vid y = 0 och y = 4 och en röd lösningskurva som börjar vid y = 1 och planar ut mot y = 4.\" style=\"width:100%;max-width:400px\"><rect x=\"1\" y=\"1\" width=\"398\" height=\"318\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"40.0\" y1=\"16\" x2=\"40.0\" y2=\"286\" stroke=\"#eef2f6\"/><line x1=\"74.4\" y1=\"16\" x2=\"74.4\" y2=\"286\" stroke=\"#eef2f6\"/><line x1=\"108.8\" y1=\"16\" x2=\"108.8\" y2=\"286\" stroke=\"#eef2f6\"/><line x1=\"143.2\" y1=\"16\" x2=\"143.2\" y2=\"286\" stroke=\"#eef2f6\"/><line x1=\"177.6\" y1=\"16\" x2=\"177.6\" y2=\"286\" stroke=\"#eef2f6\"/><line x1=\"212.0\" y1=\"16\" x2=\"212.0\" y2=\"286\" stroke=\"#eef2f6\"/><line x1=\"246.4\" y1=\"16\" x2=\"246.4\" y2=\"286\" stroke=\"#eef2f6\"/><line x1=\"280.8\" y1=\"16\" x2=\"280.8\" y2=\"286\" stroke=\"#eef2f6\"/><line x1=\"315.2\" y1=\"16\" x2=\"315.2\" y2=\"286\" stroke=\"#eef2f6\"/><line x1=\"349.6\" y1=\"16\" x2=\"349.6\" y2=\"286\" stroke=\"#eef2f6\"/><line x1=\"384.0\" y1=\"16\" x2=\"384.0\" y2=\"286\" stroke=\"#eef2f6\"/><line x1=\"40\" y1=\"286.0\" x2=\"384\" y2=\"286.0\" stroke=\"#eef2f6\"/><line x1=\"40\" y1=\"241.0\" x2=\"384\" y2=\"241.0\" stroke=\"#eef2f6\"/><line x1=\"40\" y1=\"196.0\" x2=\"384\" y2=\"196.0\" stroke=\"#eef2f6\"/><line x1=\"40\" y1=\"151.0\" x2=\"384\" y2=\"151.0\" stroke=\"#eef2f6\"/><line x1=\"40\" y1=\"106.0\" x2=\"384\" y2=\"106.0\" stroke=\"#eef2f6\"/><line x1=\"40\" y1=\"61.0\" x2=\"384\" y2=\"61.0\" stroke=\"#eef2f6\"/><line x1=\"40\" y1=\"16.0\" x2=\"384\" y2=\"16.0\" stroke=\"#eef2f6\"/><line x1=\"40\" y1=\"286.0\" x2=\"384\" y2=\"286.0\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><line x1=\"40.0\" y1=\"16\" x2=\"40.0\" y2=\"286\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><text x=\"74.4\" y=\"302.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#172b3a\">1</text><text x=\"108.8\" y=\"302.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#172b3a\">2</text><text x=\"143.2\" y=\"302.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#172b3a\">3</text><text x=\"177.6\" y=\"302.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#172b3a\">4</text><text x=\"212.0\" y=\"302.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#172b3a\">5</text><text x=\"246.4\" y=\"302.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#172b3a\">6</text><text x=\"280.8\" y=\"302.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#172b3a\">7</text><text x=\"315.2\" y=\"302.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#172b3a\">8</text><text x=\"349.6\" y=\"302.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#172b3a\">9</text><text x=\"384.0\" y=\"302.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#172b3a\">10</text><text x=\"34.0\" y=\"245.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"end\" fill=\"#172b3a\">1</text><text x=\"34.0\" y=\"200.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"end\" fill=\"#172b3a\">2</text><text x=\"34.0\" y=\"155.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"end\" fill=\"#172b3a\">3</text><text x=\"34.0\" y=\"110.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"end\" fill=\"#172b3a\">4</text><text x=\"34.0\" y=\"65.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"end\" fill=\"#172b3a\">5</text><text x=\"34.0\" y=\"20.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"end\" fill=\"#172b3a\">6</text><text x=\"380\" y=\"280.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" font-style=\"italic\" text-anchor=\"end\" fill=\"#172b3a\">x</text><text x=\"46.0\" y=\"28\" font-family=\"Arial,sans-serif\" font-size=\"14\" font-style=\"italic\" fill=\"#172b3a\">y</text><line x1=\"46.5\" y1=\"268.0\" x2=\"62.1\" y2=\"259.0\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"75.2\" y1=\"268.0\" x2=\"90.8\" y2=\"259.0\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"103.9\" y1=\"268.0\" x2=\"119.5\" y2=\"259.0\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"132.5\" y1=\"268.0\" x2=\"148.1\" y2=\"259.0\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"161.2\" y1=\"268.0\" x2=\"176.8\" y2=\"259.0\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"189.9\" y1=\"268.0\" x2=\"205.5\" y2=\"259.0\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"218.5\" y1=\"268.0\" x2=\"234.1\" y2=\"259.0\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"247.2\" y1=\"268.0\" x2=\"262.8\" y2=\"259.0\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"275.9\" y1=\"268.0\" x2=\"291.5\" y2=\"259.0\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"304.5\" y1=\"268.0\" x2=\"320.1\" y2=\"259.0\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"333.2\" y1=\"268.0\" x2=\"348.8\" y2=\"259.0\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"361.9\" y1=\"268.0\" x2=\"377.5\" y2=\"259.0\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"47.9\" y1=\"247.3\" x2=\"60.8\" y2=\"234.7\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"76.6\" y1=\"247.3\" x2=\"89.4\" y2=\"234.7\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"105.2\" y1=\"247.3\" x2=\"118.1\" y2=\"234.7\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"133.9\" y1=\"247.3\" x2=\"146.8\" y2=\"234.7\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"162.6\" y1=\"247.3\" x2=\"175.4\" y2=\"234.7\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"191.2\" y1=\"247.3\" x2=\"204.1\" y2=\"234.7\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"219.9\" y1=\"247.3\" x2=\"232.8\" y2=\"234.7\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"248.6\" y1=\"247.3\" x2=\"261.4\" y2=\"234.7\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"277.2\" y1=\"247.3\" x2=\"290.1\" y2=\"234.7\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"305.9\" y1=\"247.3\" x2=\"318.8\" y2=\"234.7\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"334.6\" y1=\"247.3\" x2=\"347.4\" y2=\"234.7\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"363.2\" y1=\"247.3\" x2=\"376.1\" y2=\"234.7\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"48.6\" y1=\"225.5\" x2=\"60.0\" y2=\"211.5\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"77.3\" y1=\"225.5\" x2=\"88.7\" y2=\"211.5\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"106.0\" y1=\"225.5\" x2=\"117.4\" y2=\"211.5\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"134.6\" y1=\"225.5\" x2=\"146.0\" y2=\"211.5\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"163.3\" y1=\"225.5\" x2=\"174.7\" y2=\"211.5\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"192.0\" y1=\"225.5\" x2=\"203.4\" y2=\"211.5\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"220.6\" y1=\"225.5\" x2=\"232.0\" y2=\"211.5\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"249.3\" y1=\"225.5\" x2=\"260.7\" y2=\"211.5\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"278.0\" y1=\"225.5\" x2=\"289.4\" y2=\"211.5\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"306.6\" y1=\"225.5\" x2=\"318.0\" y2=\"211.5\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"335.3\" y1=\"225.5\" x2=\"346.7\" y2=\"211.5\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"364.0\" y1=\"225.5\" x2=\"375.4\" y2=\"211.5\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"48.9\" y1=\"203.2\" x2=\"59.8\" y2=\"188.8\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"77.5\" y1=\"203.2\" x2=\"88.5\" y2=\"188.8\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"106.2\" y1=\"203.2\" x2=\"117.1\" y2=\"188.8\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"134.9\" y1=\"203.2\" x2=\"145.8\" y2=\"188.8\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"163.5\" y1=\"203.2\" x2=\"174.5\" y2=\"188.8\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"192.2\" y1=\"203.2\" x2=\"203.1\" y2=\"188.8\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"220.9\" y1=\"203.2\" x2=\"231.8\" y2=\"188.8\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"249.5\" y1=\"203.2\" x2=\"260.5\" y2=\"188.8\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"278.2\" y1=\"203.2\" x2=\"289.1\" y2=\"188.8\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"306.9\" y1=\"203.2\" x2=\"317.8\" y2=\"188.8\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"335.5\" y1=\"203.2\" x2=\"346.5\" y2=\"188.8\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"364.2\" y1=\"203.2\" x2=\"375.1\" y2=\"188.8\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"48.6\" y1=\"180.5\" x2=\"60.0\" y2=\"166.5\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"77.3\" y1=\"180.5\" x2=\"88.7\" y2=\"166.5\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"106.0\" y1=\"180.5\" x2=\"117.4\" y2=\"166.5\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"134.6\" y1=\"180.5\" x2=\"146.0\" y2=\"166.5\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"163.3\" y1=\"180.5\" x2=\"174.7\" y2=\"166.5\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"192.0\" y1=\"180.5\" x2=\"203.4\" y2=\"166.5\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"220.6\" y1=\"180.5\" x2=\"232.0\" y2=\"166.5\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"249.3\" y1=\"180.5\" x2=\"260.7\" y2=\"166.5\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"278.0\" y1=\"180.5\" x2=\"289.4\" y2=\"166.5\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"306.6\" y1=\"180.5\" x2=\"318.0\" y2=\"166.5\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"335.3\" y1=\"180.5\" x2=\"346.7\" y2=\"166.5\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"364.0\" y1=\"180.5\" x2=\"375.4\" y2=\"166.5\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"47.9\" y1=\"157.3\" x2=\"60.8\" y2=\"144.7\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"76.6\" y1=\"157.3\" x2=\"89.4\" y2=\"144.7\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"105.2\" y1=\"157.3\" x2=\"118.1\" y2=\"144.7\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"133.9\" y1=\"157.3\" x2=\"146.8\" y2=\"144.7\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"162.6\" y1=\"157.3\" x2=\"175.4\" y2=\"144.7\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"191.2\" y1=\"157.3\" x2=\"204.1\" y2=\"144.7\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"219.9\" y1=\"157.3\" x2=\"232.8\" y2=\"144.7\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"248.6\" y1=\"157.3\" x2=\"261.4\" y2=\"144.7\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"277.2\" y1=\"157.3\" x2=\"290.1\" y2=\"144.7\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"305.9\" y1=\"157.3\" x2=\"318.8\" y2=\"144.7\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"334.6\" y1=\"157.3\" x2=\"347.4\" y2=\"144.7\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"363.2\" y1=\"157.3\" x2=\"376.1\" y2=\"144.7\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"46.5\" y1=\"133.0\" x2=\"62.1\" y2=\"124.0\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"75.2\" y1=\"133.0\" x2=\"90.8\" y2=\"124.0\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"103.9\" y1=\"133.0\" x2=\"119.5\" y2=\"124.0\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"132.5\" y1=\"133.0\" x2=\"148.1\" y2=\"124.0\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"161.2\" y1=\"133.0\" x2=\"176.8\" y2=\"124.0\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"189.9\" y1=\"133.0\" x2=\"205.5\" y2=\"124.0\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"218.5\" y1=\"133.0\" x2=\"234.1\" y2=\"124.0\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"247.2\" y1=\"133.0\" x2=\"262.8\" y2=\"124.0\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"275.9\" y1=\"133.0\" x2=\"291.5\" y2=\"124.0\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"304.5\" y1=\"133.0\" x2=\"320.1\" y2=\"124.0\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"333.2\" y1=\"133.0\" x2=\"348.8\" y2=\"124.0\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"361.9\" y1=\"133.0\" x2=\"377.5\" y2=\"124.0\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"45.3\" y1=\"106.0\" x2=\"63.3\" y2=\"106.0\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"74.0\" y1=\"106.0\" x2=\"92.0\" y2=\"106.0\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"102.7\" y1=\"106.0\" x2=\"120.7\" y2=\"106.0\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"131.3\" y1=\"106.0\" x2=\"149.3\" y2=\"106.0\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"160.0\" y1=\"106.0\" x2=\"178.0\" y2=\"106.0\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"188.7\" y1=\"106.0\" x2=\"206.7\" y2=\"106.0\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"217.3\" y1=\"106.0\" x2=\"235.3\" y2=\"106.0\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"246.0\" y1=\"106.0\" x2=\"264.0\" y2=\"106.0\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"274.7\" y1=\"106.0\" x2=\"292.7\" y2=\"106.0\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"303.3\" y1=\"106.0\" x2=\"321.3\" y2=\"106.0\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"332.0\" y1=\"106.0\" x2=\"350.0\" y2=\"106.0\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"360.7\" y1=\"106.0\" x2=\"378.7\" y2=\"106.0\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"47.1\" y1=\"78.2\" x2=\"61.6\" y2=\"88.8\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"75.8\" y1=\"78.2\" x2=\"90.2\" y2=\"88.8\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"104.4\" y1=\"78.2\" x2=\"118.9\" y2=\"88.8\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"133.1\" y1=\"78.2\" x2=\"147.6\" y2=\"88.8\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"161.8\" y1=\"78.2\" x2=\"176.2\" y2=\"88.8\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"190.4\" y1=\"78.2\" x2=\"204.9\" y2=\"88.8\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"219.1\" y1=\"78.2\" x2=\"233.6\" y2=\"88.8\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"247.8\" y1=\"78.2\" x2=\"262.2\" y2=\"88.8\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"276.4\" y1=\"78.2\" x2=\"290.9\" y2=\"88.8\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"305.1\" y1=\"78.2\" x2=\"319.6\" y2=\"88.8\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"333.8\" y1=\"78.2\" x2=\"348.2\" y2=\"88.8\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"362.4\" y1=\"78.2\" x2=\"376.9\" y2=\"88.8\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"49.6\" y1=\"53.3\" x2=\"59.0\" y2=\"68.7\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"78.3\" y1=\"53.3\" x2=\"87.7\" y2=\"68.7\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"107.0\" y1=\"53.3\" x2=\"116.4\" y2=\"68.7\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"135.6\" y1=\"53.3\" x2=\"145.0\" y2=\"68.7\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"164.3\" y1=\"53.3\" x2=\"173.7\" y2=\"68.7\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"193.0\" y1=\"53.3\" x2=\"202.4\" y2=\"68.7\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"221.6\" y1=\"53.3\" x2=\"231.0\" y2=\"68.7\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"250.3\" y1=\"53.3\" x2=\"259.7\" y2=\"68.7\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"279.0\" y1=\"53.3\" x2=\"288.4\" y2=\"68.7\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"307.6\" y1=\"53.3\" x2=\"317.0\" y2=\"68.7\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"336.3\" y1=\"53.3\" x2=\"345.7\" y2=\"68.7\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"365.0\" y1=\"53.3\" x2=\"374.4\" y2=\"68.7\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"51.2\" y1=\"30.1\" x2=\"57.5\" y2=\"46.9\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"79.9\" y1=\"30.1\" x2=\"86.1\" y2=\"46.9\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"108.5\" y1=\"30.1\" x2=\"114.8\" y2=\"46.9\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"137.2\" y1=\"30.1\" x2=\"143.5\" y2=\"46.9\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"165.9\" y1=\"30.1\" x2=\"172.1\" y2=\"46.9\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"194.5\" y1=\"30.1\" x2=\"200.8\" y2=\"46.9\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"223.2\" y1=\"30.1\" x2=\"229.5\" y2=\"46.9\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"251.9\" y1=\"30.1\" x2=\"258.1\" y2=\"46.9\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"280.5\" y1=\"30.1\" x2=\"286.8\" y2=\"46.9\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"309.2\" y1=\"30.1\" x2=\"315.5\" y2=\"46.9\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"337.9\" y1=\"30.1\" x2=\"344.1\" y2=\"46.9\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"366.5\" y1=\"30.1\" x2=\"372.8\" y2=\"46.9\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><polyline points=\"40.0,241.0 40.9,240.2 41.7,239.3 42.6,238.4 43.4,237.6 44.3,236.7 45.2,235.8 46.0,234.9 46.9,234.0 47.7,233.0 48.6,232.1 49.5,231.2 50.3,230.2 51.2,229.2 52.0,228.3 52.9,227.3 53.8,226.3 54.6,225.3 55.5,224.3 56.3,223.3 57.2,222.3 58.1,221.2 58.9,220.2 59.8,219.2 60.6,218.1 61.5,217.0 62.4,216.0 63.2,214.9 64.1,213.8 64.9,212.8 65.8,211.7 66.7,210.6 67.5,209.5 68.4,208.4 69.2,207.3 70.1,206.2 71.0,205.1 71.8,203.9 72.7,202.8 73.5,201.7 74.4,200.6 75.3,199.5 76.1,198.3 77.0,197.2 77.8,196.1 78.7,195.0 79.6,193.9 80.4,192.7 81.3,191.6 82.1,190.5 83.0,189.4 83.9,188.2 84.7,187.1 85.6,186.0 86.4,184.9 87.3,183.8 88.2,182.7 89.0,181.6 89.9,180.5 90.7,179.4 91.6,178.3 92.5,177.2 93.3,176.2 94.2,175.1 95.0,174.0 95.9,173.0 96.8,171.9 97.6,170.9 98.5,169.8 99.3,168.8 100.2,167.8 101.1,166.8 101.9,165.8 102.8,164.8 103.6,163.8 104.5,162.8 105.4,161.8 106.2,160.9 107.1,159.9 107.9,159.0 108.8,158.0 109.7,157.1 110.5,156.2 111.4,155.3 112.2,154.4 113.1,153.5 114.0,152.6 114.8,151.8 115.7,150.9 116.5,150.1 117.4,149.2 118.3,148.4 119.1,147.6 120.0,146.8 120.8,146.0 121.7,145.2 122.6,144.5 123.4,143.7 124.3,143.0 125.1,142.2 126.0,141.5 126.9,140.8 127.7,140.1 128.6,139.4 129.4,138.7 130.3,138.1 131.2,137.4 132.0,136.7 132.9,136.1 133.7,135.5 134.6,134.9 135.5,134.3 136.3,133.7 137.2,133.1 138.0,132.5 138.9,131.9 139.8,131.4 140.6,130.8 141.5,130.3 142.3,129.8 143.2,129.3 144.1,128.8 144.9,128.3 145.8,127.8 146.6,127.3 147.5,126.8 148.4,126.4 149.2,125.9 150.1,125.5 150.9,125.0 151.8,124.6 152.7,124.2 153.5,123.8 154.4,123.4 155.2,123.0 156.1,122.6 157.0,122.2 157.8,121.9 158.7,121.5 159.5,121.1 160.4,120.8 161.3,120.5 162.1,120.1 163.0,119.8 163.8,119.5 164.7,119.2 165.6,118.9 166.4,118.6 167.3,118.3 168.1,118.0 169.0,117.7 169.9,117.4 170.7,117.2 171.6,116.9 172.4,116.6 173.3,116.4 174.2,116.2 175.0,115.9 175.9,115.7 176.7,115.5 177.6,115.2 178.5,115.0 179.3,114.8 180.2,114.6 181.0,114.4 181.9,114.2 182.8,114.0 183.6,113.8 184.5,113.6 185.3,113.4 186.2,113.2 187.1,113.1 187.9,112.9 188.8,112.7 189.6,112.6 190.5,112.4 191.4,112.3 192.2,112.1 193.1,112.0 193.9,111.8 194.8,111.7 195.7,111.5 196.5,111.4 197.4,111.3 198.2,111.1 199.1,111.0 200.0,110.9 200.8,110.8 201.7,110.7 202.5,110.6 203.4,110.4 204.3,110.3 205.1,110.2 206.0,110.1 206.8,110.0 207.7,109.9 208.6,109.8 209.4,109.7 210.3,109.6 211.1,109.6 212.0,109.5 212.9,109.4 213.7,109.3 214.6,109.2 215.4,109.1 216.3,109.1 217.2,109.0 218.0,108.9 218.9,108.8 219.7,108.8 220.6,108.7 221.5,108.6 222.3,108.6 223.2,108.5 224.0,108.4 224.9,108.4 225.8,108.3 226.6,108.3 227.5,108.2 228.3,108.2 229.2,108.1 230.1,108.1 230.9,108.0 231.8,108.0 232.6,107.9 233.5,107.9 234.4,107.8 235.2,107.8 236.1,107.7 236.9,107.7 237.8,107.6 238.7,107.6 239.5,107.6 240.4,107.5 241.2,107.5 242.1,107.4 243.0,107.4 243.8,107.4 244.7,107.3 245.5,107.3 246.4,107.3 247.3,107.2 248.1,107.2 249.0,107.2 249.8,107.2 250.7,107.1 251.6,107.1 252.4,107.1 253.3,107.0 254.1,107.0 255.0,107.0 255.9,107.0 256.7,106.9 257.6,106.9 258.4,106.9 259.3,106.9 260.2,106.9 261.0,106.8 261.9,106.8 262.7,106.8 263.6,106.8 264.5,106.8 265.3,106.7 266.2,106.7 267.0,106.7 267.9,106.7 268.8,106.7 269.6,106.6 270.5,106.6 271.3,106.6 272.2,106.6 273.1,106.6 273.9,106.6 274.8,106.6 275.6,106.5 276.5,106.5 277.4,106.5 278.2,106.5 279.1,106.5 279.9,106.5 280.8,106.5 281.7,106.5 282.5,106.4 283.4,106.4 284.2,106.4 285.1,106.4 286.0,106.4 286.8,106.4 287.7,106.4 288.5,106.4 289.4,106.4 290.3,106.4 291.1,106.3 292.0,106.3 292.8,106.3 293.7,106.3 294.6,106.3 295.4,106.3 296.3,106.3 297.1,106.3 298.0,106.3 298.9,106.3 299.7,106.3 300.6,106.3 301.4,106.3 302.3,106.2 303.2,106.2 304.0,106.2 304.9,106.2 305.7,106.2 306.6,106.2 307.5,106.2 308.3,106.2 309.2,106.2 310.0,106.2 310.9,106.2 311.8,106.2 312.6,106.2 313.5,106.2 314.3,106.2 315.2,106.2 316.1,106.2 316.9,106.2 317.8,106.2 318.6,106.2 319.5,106.1 320.4,106.1 321.2,106.1 322.1,106.1 322.9,106.1 323.8,106.1 324.7,106.1 325.5,106.1 326.4,106.1 327.2,106.1 328.1,106.1 329.0,106.1 329.8,106.1 330.7,106.1 331.5,106.1 332.4,106.1 333.3,106.1 334.1,106.1 335.0,106.1 335.8,106.1 336.7,106.1 337.6,106.1 338.4,106.1 339.3,106.1 340.1,106.1 341.0,106.1 341.9,106.1 342.7,106.1 343.6,106.1 344.4,106.1 345.3,106.1 346.2,106.1 347.0,106.1 347.9,106.1 348.7,106.1 349.6,106.1 350.5,106.1 351.3,106.1 352.2,106.1 353.0,106.1 353.9,106.1 354.8,106.1 355.6,106.1 356.5,106.1 357.3,106.0 358.2,106.0 359.1,106.0 359.9,106.0 360.8,106.0 361.6,106.0 362.5,106.0 363.4,106.0 364.2,106.0 365.1,106.0 365.9,106.0 366.8,106.0 367.7,106.0 368.5,106.0 369.4,106.0 370.2,106.0 371.1,106.0 372.0,106.0 372.8,106.0 373.7,106.0 374.5,106.0 375.4,106.0 376.3,106.0 377.1,106.0 378.0,106.0 378.8,106.0 379.7,106.0 380.6,106.0 381.4,106.0 382.3,106.0 383.1,106.0 384.0,106.0\" fill=\"none\" stroke=\"#c8372d\" stroke-width=\"2.5\"/><circle cx=\"40.0\" cy=\"241.0\" r=\"4.5\" fill=\"#c8372d\"/></svg></span>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Undersök tecknet från startvärdet 1</p><p>Mellan y=0 och y=4 är båda faktorerna y och 4−y positiva. Därför växer lösningen som börjar vid 1.</p></li><li><p class=\"facit-rubrik\">Undersök vad som händer nära 4</p><p>När y närmar sig 4 går faktorn 4−y mot noll. Lutningen går därför mot noll och kurvan planar ut mot jämvikten y=4.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lösningen växer och närmar sig \\(y=4\\).</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Undersök tecknet från startvärdet 1</p><p>Mellan \\(y=0\\) och \\(y=4\\) är båda faktorerna \\(y\\) och \\(4-y\\) positiva. Därför växer lösningen som börjar vid 1.</p></li><li><p class=\"facit-rubrik\">Undersök vad som händer nära 4</p><p>När \\(y\\) närmar sig 4 går faktorn \\(4-y\\) mot noll. Lutningen går därför mot noll och kurvan planar ut mot jämvikten \\(y=4\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lösningen växer och närmar sig \\(y=4\\).</p></div>",
   "familj": "Riktningsfält och jämvikter",
   "formaga": [
     "begrepp",
@@ -52918,24 +53220,24 @@ window.BANKMATF1 = [
   "tolerans": null,
   "alternativ": [
     {
-      "txt": "Den växer och närmar sig y = 4.",
+      "txt": "Den växer och närmar sig \\(y=4\\).",
       "ratt": true,
-      "kommentar": "y′ > 0 under 4 och y′ → 0 vid 4."
+      "kommentar": "\\(y^{\\prime}\\gt0\\) under 4 och \\(y^{\\prime}\\to0\\) vid 4."
     },
     {
       "txt": "Den växer utan gräns.",
       "ratt": false,
-      "kommentar": "Vid y = 4 blir lutningen 0."
+      "kommentar": "Vid \\(y=4\\) blir lutningen 0."
     },
     {
       "txt": "Den minskar mot 0.",
       "ratt": false,
-      "kommentar": "y′ är positiv för 0 < y < 4."
+      "kommentar": "\\(y^{\\prime}\\) är positiv för \\(0\\lt y\\lt4\\)."
     },
     {
       "txt": "Den är konstant 1.",
       "ratt": false,
-      "kommentar": "y = 1 är ingen konstant lösning, eftersom y′ ≠ 0 där."
+      "kommentar": "\\(y=1\\) är ingen konstant lösning, eftersom \\(y^{\\prime}\\neq0\\) där."
     }
   ]
 },
@@ -52948,7 +53250,7 @@ window.BANKMATF1 = [
   "typ": "stabil jämvikt",
   "t": "<p>Figuren visar riktningsfältet till \\(y'=-2(y-3)\\) och jämviktslinjen \\(y=3\\) (streckad). Är jämvikten stabil?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 320\" role=\"img\" aria-label=\"Riktningsfält där strecken pekar nedåt ovanför y = 3 och uppåt under y = 3. Linjen y = 3 är streckad.\" style=\"width:100%;max-width:400px\"><rect x=\"1\" y=\"1\" width=\"398\" height=\"318\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"40.0\" y1=\"16\" x2=\"40.0\" y2=\"286\" stroke=\"#eef2f6\"/><line x1=\"108.8\" y1=\"16\" x2=\"108.8\" y2=\"286\" stroke=\"#eef2f6\"/><line x1=\"177.6\" y1=\"16\" x2=\"177.6\" y2=\"286\" stroke=\"#eef2f6\"/><line x1=\"246.4\" y1=\"16\" x2=\"246.4\" y2=\"286\" stroke=\"#eef2f6\"/><line x1=\"315.2\" y1=\"16\" x2=\"315.2\" y2=\"286\" stroke=\"#eef2f6\"/><line x1=\"384.0\" y1=\"16\" x2=\"384.0\" y2=\"286\" stroke=\"#eef2f6\"/><line x1=\"40\" y1=\"286.0\" x2=\"384\" y2=\"286.0\" stroke=\"#eef2f6\"/><line x1=\"40\" y1=\"241.0\" x2=\"384\" y2=\"241.0\" stroke=\"#eef2f6\"/><line x1=\"40\" y1=\"196.0\" x2=\"384\" y2=\"196.0\" stroke=\"#eef2f6\"/><line x1=\"40\" y1=\"151.0\" x2=\"384\" y2=\"151.0\" stroke=\"#eef2f6\"/><line x1=\"40\" y1=\"106.0\" x2=\"384\" y2=\"106.0\" stroke=\"#eef2f6\"/><line x1=\"40\" y1=\"61.0\" x2=\"384\" y2=\"61.0\" stroke=\"#eef2f6\"/><line x1=\"40\" y1=\"16.0\" x2=\"384\" y2=\"16.0\" stroke=\"#eef2f6\"/><line x1=\"40\" y1=\"286.0\" x2=\"384\" y2=\"286.0\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><line x1=\"40.0\" y1=\"16\" x2=\"40.0\" y2=\"286\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><text x=\"108.8\" y=\"302.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#172b3a\">1</text><text x=\"177.6\" y=\"302.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#172b3a\">2</text><text x=\"246.4\" y=\"302.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#172b3a\">3</text><text x=\"315.2\" y=\"302.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#172b3a\">4</text><text x=\"384.0\" y=\"302.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#172b3a\">5</text><text x=\"34.0\" y=\"245.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"end\" fill=\"#172b3a\">1</text><text x=\"34.0\" y=\"200.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"end\" fill=\"#172b3a\">2</text><text x=\"34.0\" y=\"155.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"end\" fill=\"#172b3a\">3</text><text x=\"34.0\" y=\"110.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"end\" fill=\"#172b3a\">4</text><text x=\"34.0\" y=\"65.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"end\" fill=\"#172b3a\">5</text><text x=\"34.0\" y=\"20.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"end\" fill=\"#172b3a\">6</text><text x=\"380\" y=\"280.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" font-style=\"italic\" text-anchor=\"end\" fill=\"#172b3a\">x</text><text x=\"46.0\" y=\"28\" font-family=\"Arial,sans-serif\" font-size=\"14\" font-style=\"italic\" fill=\"#172b3a\">y</text><line x1=\"51.7\" y1=\"272.1\" x2=\"57.0\" y2=\"254.9\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"80.4\" y1=\"272.1\" x2=\"85.6\" y2=\"254.9\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"109.0\" y1=\"272.1\" x2=\"114.3\" y2=\"254.9\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"137.7\" y1=\"272.1\" x2=\"143.0\" y2=\"254.9\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"166.4\" y1=\"272.1\" x2=\"171.6\" y2=\"254.9\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"195.0\" y1=\"272.1\" x2=\"200.3\" y2=\"254.9\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"223.7\" y1=\"272.1\" x2=\"229.0\" y2=\"254.9\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"252.4\" y1=\"272.1\" x2=\"257.6\" y2=\"254.9\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"281.0\" y1=\"272.1\" x2=\"286.3\" y2=\"254.9\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"309.7\" y1=\"272.1\" x2=\"315.0\" y2=\"254.9\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"338.4\" y1=\"272.1\" x2=\"343.6\" y2=\"254.9\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"367.0\" y1=\"272.1\" x2=\"372.3\" y2=\"254.9\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"51.1\" y1=\"249.4\" x2=\"57.5\" y2=\"232.6\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"79.8\" y1=\"249.4\" x2=\"86.2\" y2=\"232.6\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"108.5\" y1=\"249.4\" x2=\"114.9\" y2=\"232.6\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"137.1\" y1=\"249.4\" x2=\"143.5\" y2=\"232.6\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"165.8\" y1=\"249.4\" x2=\"172.2\" y2=\"232.6\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"194.5\" y1=\"249.4\" x2=\"200.9\" y2=\"232.6\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"223.1\" y1=\"249.4\" x2=\"229.5\" y2=\"232.6\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"251.8\" y1=\"249.4\" x2=\"258.2\" y2=\"232.6\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"280.5\" y1=\"249.4\" x2=\"286.9\" y2=\"232.6\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"309.1\" y1=\"249.4\" x2=\"315.5\" y2=\"232.6\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"337.8\" y1=\"249.4\" x2=\"344.2\" y2=\"232.6\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"366.5\" y1=\"249.4\" x2=\"372.9\" y2=\"232.6\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"50.2\" y1=\"226.5\" x2=\"58.4\" y2=\"210.5\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"78.9\" y1=\"226.5\" x2=\"87.1\" y2=\"210.5\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"107.6\" y1=\"226.5\" x2=\"115.8\" y2=\"210.5\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"136.2\" y1=\"226.5\" x2=\"144.4\" y2=\"210.5\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"164.9\" y1=\"226.5\" x2=\"173.1\" y2=\"210.5\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"193.6\" y1=\"226.5\" x2=\"201.8\" y2=\"210.5\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"222.2\" y1=\"226.5\" x2=\"230.4\" y2=\"210.5\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"250.9\" y1=\"226.5\" x2=\"259.1\" y2=\"210.5\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"279.6\" y1=\"226.5\" x2=\"287.8\" y2=\"210.5\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"308.2\" y1=\"226.5\" x2=\"316.4\" y2=\"210.5\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"336.9\" y1=\"226.5\" x2=\"345.1\" y2=\"210.5\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"365.6\" y1=\"226.5\" x2=\"373.8\" y2=\"210.5\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"48.9\" y1=\"203.2\" x2=\"59.8\" y2=\"188.8\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"77.5\" y1=\"203.2\" x2=\"88.5\" y2=\"188.8\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"106.2\" y1=\"203.2\" x2=\"117.1\" y2=\"188.8\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"134.9\" y1=\"203.2\" x2=\"145.8\" y2=\"188.8\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"163.5\" y1=\"203.2\" x2=\"174.5\" y2=\"188.8\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"192.2\" y1=\"203.2\" x2=\"203.1\" y2=\"188.8\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"220.9\" y1=\"203.2\" x2=\"231.8\" y2=\"188.8\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"249.5\" y1=\"203.2\" x2=\"260.5\" y2=\"188.8\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"278.2\" y1=\"203.2\" x2=\"289.1\" y2=\"188.8\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"306.9\" y1=\"203.2\" x2=\"317.8\" y2=\"188.8\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"335.5\" y1=\"203.2\" x2=\"346.5\" y2=\"188.8\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"364.2\" y1=\"203.2\" x2=\"375.1\" y2=\"188.8\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"46.8\" y1=\"178.4\" x2=\"61.9\" y2=\"168.6\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"75.5\" y1=\"178.4\" x2=\"90.5\" y2=\"168.6\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"104.1\" y1=\"178.4\" x2=\"119.2\" y2=\"168.6\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"132.8\" y1=\"178.4\" x2=\"147.9\" y2=\"168.6\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"161.5\" y1=\"178.4\" x2=\"176.5\" y2=\"168.6\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"190.1\" y1=\"178.4\" x2=\"205.2\" y2=\"168.6\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"218.8\" y1=\"178.4\" x2=\"233.9\" y2=\"168.6\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"247.5\" y1=\"178.4\" x2=\"262.5\" y2=\"168.6\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"276.1\" y1=\"178.4\" x2=\"291.2\" y2=\"168.6\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"304.8\" y1=\"178.4\" x2=\"319.9\" y2=\"168.6\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"333.5\" y1=\"178.4\" x2=\"348.5\" y2=\"168.6\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"362.1\" y1=\"178.4\" x2=\"377.2\" y2=\"168.6\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"45.3\" y1=\"151.0\" x2=\"63.3\" y2=\"151.0\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"74.0\" y1=\"151.0\" x2=\"92.0\" y2=\"151.0\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"102.7\" y1=\"151.0\" x2=\"120.7\" y2=\"151.0\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"131.3\" y1=\"151.0\" x2=\"149.3\" y2=\"151.0\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"160.0\" y1=\"151.0\" x2=\"178.0\" y2=\"151.0\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"188.7\" y1=\"151.0\" x2=\"206.7\" y2=\"151.0\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"217.3\" y1=\"151.0\" x2=\"235.3\" y2=\"151.0\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"246.0\" y1=\"151.0\" x2=\"264.0\" y2=\"151.0\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"274.7\" y1=\"151.0\" x2=\"292.7\" y2=\"151.0\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"303.3\" y1=\"151.0\" x2=\"321.3\" y2=\"151.0\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"332.0\" y1=\"151.0\" x2=\"350.0\" y2=\"151.0\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"360.7\" y1=\"151.0\" x2=\"378.7\" y2=\"151.0\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"46.8\" y1=\"123.6\" x2=\"61.9\" y2=\"133.4\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"75.5\" y1=\"123.6\" x2=\"90.5\" y2=\"133.4\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"104.1\" y1=\"123.6\" x2=\"119.2\" y2=\"133.4\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"132.8\" y1=\"123.6\" x2=\"147.9\" y2=\"133.4\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"161.5\" y1=\"123.6\" x2=\"176.5\" y2=\"133.4\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"190.1\" y1=\"123.6\" x2=\"205.2\" y2=\"133.4\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"218.8\" y1=\"123.6\" x2=\"233.9\" y2=\"133.4\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"247.5\" y1=\"123.6\" x2=\"262.5\" y2=\"133.4\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"276.1\" y1=\"123.6\" x2=\"291.2\" y2=\"133.4\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"304.8\" y1=\"123.6\" x2=\"319.9\" y2=\"133.4\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"333.5\" y1=\"123.6\" x2=\"348.5\" y2=\"133.4\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"362.1\" y1=\"123.6\" x2=\"377.2\" y2=\"133.4\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"48.9\" y1=\"98.8\" x2=\"59.8\" y2=\"113.2\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"77.5\" y1=\"98.8\" x2=\"88.5\" y2=\"113.2\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"106.2\" y1=\"98.8\" x2=\"117.1\" y2=\"113.2\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"134.9\" y1=\"98.8\" x2=\"145.8\" y2=\"113.2\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"163.5\" y1=\"98.8\" x2=\"174.5\" y2=\"113.2\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"192.2\" y1=\"98.8\" x2=\"203.1\" y2=\"113.2\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"220.9\" y1=\"98.8\" x2=\"231.8\" y2=\"113.2\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"249.5\" y1=\"98.8\" x2=\"260.5\" y2=\"113.2\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"278.2\" y1=\"98.8\" x2=\"289.1\" y2=\"113.2\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"306.9\" y1=\"98.8\" x2=\"317.8\" y2=\"113.2\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"335.5\" y1=\"98.8\" x2=\"346.5\" y2=\"113.2\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"364.2\" y1=\"98.8\" x2=\"375.1\" y2=\"113.2\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"50.2\" y1=\"75.5\" x2=\"58.4\" y2=\"91.5\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"78.9\" y1=\"75.5\" x2=\"87.1\" y2=\"91.5\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"107.6\" y1=\"75.5\" x2=\"115.8\" y2=\"91.5\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"136.2\" y1=\"75.5\" x2=\"144.4\" y2=\"91.5\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"164.9\" y1=\"75.5\" x2=\"173.1\" y2=\"91.5\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"193.6\" y1=\"75.5\" x2=\"201.8\" y2=\"91.5\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"222.2\" y1=\"75.5\" x2=\"230.4\" y2=\"91.5\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"250.9\" y1=\"75.5\" x2=\"259.1\" y2=\"91.5\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"279.6\" y1=\"75.5\" x2=\"287.8\" y2=\"91.5\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"308.2\" y1=\"75.5\" x2=\"316.4\" y2=\"91.5\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"336.9\" y1=\"75.5\" x2=\"345.1\" y2=\"91.5\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"365.6\" y1=\"75.5\" x2=\"373.8\" y2=\"91.5\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"51.1\" y1=\"52.6\" x2=\"57.5\" y2=\"69.4\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"79.8\" y1=\"52.6\" x2=\"86.2\" y2=\"69.4\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"108.5\" y1=\"52.6\" x2=\"114.9\" y2=\"69.4\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"137.1\" y1=\"52.6\" x2=\"143.5\" y2=\"69.4\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"165.8\" y1=\"52.6\" x2=\"172.2\" y2=\"69.4\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"194.5\" y1=\"52.6\" x2=\"200.9\" y2=\"69.4\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"223.1\" y1=\"52.6\" x2=\"229.5\" y2=\"69.4\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"251.8\" y1=\"52.6\" x2=\"258.2\" y2=\"69.4\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"280.5\" y1=\"52.6\" x2=\"286.9\" y2=\"69.4\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"309.1\" y1=\"52.6\" x2=\"315.5\" y2=\"69.4\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"337.8\" y1=\"52.6\" x2=\"344.2\" y2=\"69.4\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"366.5\" y1=\"52.6\" x2=\"372.9\" y2=\"69.4\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"51.7\" y1=\"29.9\" x2=\"57.0\" y2=\"47.1\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"80.4\" y1=\"29.9\" x2=\"85.6\" y2=\"47.1\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"109.0\" y1=\"29.9\" x2=\"114.3\" y2=\"47.1\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"137.7\" y1=\"29.9\" x2=\"143.0\" y2=\"47.1\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"166.4\" y1=\"29.9\" x2=\"171.6\" y2=\"47.1\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"195.0\" y1=\"29.9\" x2=\"200.3\" y2=\"47.1\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"223.7\" y1=\"29.9\" x2=\"229.0\" y2=\"47.1\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"252.4\" y1=\"29.9\" x2=\"257.6\" y2=\"47.1\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"281.0\" y1=\"29.9\" x2=\"286.3\" y2=\"47.1\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"309.7\" y1=\"29.9\" x2=\"315.0\" y2=\"47.1\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"338.4\" y1=\"29.9\" x2=\"343.6\" y2=\"47.1\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"367.0\" y1=\"29.9\" x2=\"372.3\" y2=\"47.1\" stroke=\"#5b7fa8\" stroke-width=\"1.6\"/><line x1=\"40\" y1=\"151.0\" x2=\"384\" y2=\"151.0\" stroke=\"#d9622b\" stroke-width=\"2\" stroke-dasharray=\"7 5\"/></svg></span>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Undersök lösningar över y=3</p><p>y−3 är positivt, så y′=−2(y−3) är negativt. Lösningarna minskar mot 3.</p></li><li><p class=\"facit-rubrik\">Undersök lösningar under y=3</p><p>y−3 är negativt, så y′ är positivt. Lösningarna ökar mot 3.</p></li><li><p class=\"facit-rubrik\">Sammanfatta stabiliteten</p><p>På båda sidor rör sig lösningarna mot jämvikten när x ökar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, jämvikten är stabil.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Undersök lösningar över \\(y=3\\)</p><p>\\(y-3\\) är positivt, så \\(y^{\\prime}=-2(y-3)\\) är negativt. Lösningarna minskar mot 3.</p></li><li><p class=\"facit-rubrik\">Undersök lösningar under \\(y=3\\)</p><p>\\(y-3\\) är negativt, så \\(y^{\\prime}\\) är positivt. Lösningarna ökar mot 3.</p></li><li><p class=\"facit-rubrik\">Sammanfatta stabiliteten</p><p>På båda sidor rör sig lösningarna mot jämvikten när \\(x\\) ökar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, jämvikten är stabil.</p></div>",
   "familj": "Riktningsfält och jämvikter",
   "formaga": [
     "begrepp",
@@ -52966,19 +53268,19 @@ window.BANKMATF1 = [
   "tolerans": null,
   "alternativ": [
     {
-      "txt": "Ja, lösningar på båda sidor närmar sig y = 3.",
+      "txt": "Ja, lösningar på båda sidor närmar sig \\(y=3\\).",
       "ratt": true,
       "kommentar": "Strecken pekar mot linjen från båda håll."
     },
     {
-      "txt": "Nej, lösningarna rör sig bort från y = 3.",
+      "txt": "Nej, lösningarna rör sig bort från \\(y=3\\).",
       "ratt": false,
-      "kommentar": "Då skulle y′ ha motsatt tecken."
+      "kommentar": "Då skulle \\(y^{\\prime}\\) ha motsatt tecken."
     },
     {
       "txt": "Det går inte att avgöra utan att lösa ekvationen.",
       "ratt": false,
-      "kommentar": "Tecknet på y′ räcker."
+      "kommentar": "Tecknet på \\(y^{\\prime}\\) räcker."
     }
   ]
 },
@@ -53016,7 +53318,7 @@ window.BANKMATF1 = [
   "typ": "ställa upp en modell för avsvalning",
   "t": "<p>En kopp te svalnar i ett rum som håller 20 °C. Temperaturen \\(T\\) ändras med en hastighet som är proportionell mot skillnaden mellan \\(T\\) och rumstemperaturen, med proportionalitetskonstanten 0,1 per minut. Vilken differentialekvation beskriver förloppet?</p>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beskriv temperaturskillnaden</p><p>Skillnaden mellan teet och rummet är T−20. Ändringshastigheten har storleken 0,1 gånger denna skillnad när teet är varmare.</p></li><li><p class=\"facit-rubrik\">Välj tecknet som ger avsvalning</p><p>När T &gt; 20 ska T′ vara negativt. Därför behövs ett minustecken:</p>\\[T^{\\prime}=-0{,}1(T-20)\\]</li><li><p class=\"facit-rubrik\">Kontrollera jämvikten</p><p>Vid T=20 blir derivatan noll: temperaturen slutar ändras när teet har samma temperatur som rummet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(T^{\\prime}=-0{,}1(T-20)\\).</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beskriv temperaturskillnaden</p><p>Skillnaden mellan teet och rummet är \\(T-20\\). Ändringshastigheten har storleken 0,1 gånger denna skillnad när teet är varmare.</p></li><li><p class=\"facit-rubrik\">Välj tecknet som ger avsvalning</p><p>När \\(T\\gt20\\) ska \\(T^{\\prime}\\) vara negativt. Därför behövs ett minustecken:</p>\\[T^{\\prime}=-0{,}1(T-20)\\]</li><li><p class=\"facit-rubrik\">Kontrollera jämvikten</p><p>Vid \\(T=20\\) blir derivatan noll: temperaturen slutar ändras när teet har samma temperatur som rummet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(T^{\\prime}=-0{,}1(T-20)\\).</p></div>",
   "familj": "Grundläggande analys av differentialekvationer",
   "formaga": [
     "modellering",
@@ -53034,24 +53336,24 @@ window.BANKMATF1 = [
   "tolerans": null,
   "alternativ": [
     {
-      "txt": "T′ = −0,1(T − 20)",
+      "txt": "\\(T^{\\prime}=-0{,}1(T-20)\\)",
       "ratt": true,
-      "kommentar": "Negativ när T > 20, alltså avsvalning."
+      "kommentar": "Negativ när \\(T\\gt20\\), alltså avsvalning."
     },
     {
-      "txt": "T′ = 0,1(T − 20)",
+      "txt": "\\(T^{\\prime}=0{,}1(T-20)\\)",
       "ratt": false,
       "kommentar": "Då skulle teet bli allt varmare."
     },
     {
-      "txt": "T′ = −0,1T",
+      "txt": "\\(T^{\\prime}=-0{,}1T\\)",
       "ratt": false,
       "kommentar": "Då skulle teet svalna mot 0 °C, inte mot rumstemperaturen."
     },
     {
-      "txt": "T = −0,1(T − 20)",
+      "txt": "\\(T=-0{,}1(T-20)\\)",
       "ratt": false,
-      "kommentar": "Ekvationen måste innehålla derivatan T′."
+      "kommentar": "Ekvationen måste innehålla derivatan \\(T^{\\prime}\\)."
     }
   ]
 },
@@ -53064,7 +53366,7 @@ window.BANKMATF1 = [
   "typ": "välja lösningskurva ur graf",
   "t": "<p>Figuren visar tre kurvor som alla går genom \\((0,\\,2)\\). Vilken av dem kan vara lösningen till \\(y^{\\prime}=-y\\), \\(y(0)=2\\)?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 320\" role=\"img\" aria-label=\"Tre kurvor som alla börjar i (0, 2). A avtar och planar ut mot x-axeln, B växer allt snabbare och C är en rät linje med lutningen 1.\" style=\"width:100%;max-width:400px\"><rect x=\"1\" y=\"1\" width=\"398\" height=\"318\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"48.0\" y1=\"22\" x2=\"48.0\" y2=\"278\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"103.0\" y1=\"22\" x2=\"103.0\" y2=\"278\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"158.0\" y1=\"22\" x2=\"158.0\" y2=\"278\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"213.0\" y1=\"22\" x2=\"213.0\" y2=\"278\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"268.0\" y1=\"22\" x2=\"268.0\" y2=\"278\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"323.0\" y1=\"22\" x2=\"323.0\" y2=\"278\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"378.0\" y1=\"22\" x2=\"378.0\" y2=\"278\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"278.0\" x2=\"378\" y2=\"278.0\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"235.3\" x2=\"378\" y2=\"235.3\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"192.7\" x2=\"378\" y2=\"192.7\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"150.0\" x2=\"378\" y2=\"150.0\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"107.3\" x2=\"378\" y2=\"107.3\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"64.7\" x2=\"378\" y2=\"64.7\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"22.0\" x2=\"378\" y2=\"22.0\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"278.0\" x2=\"388\" y2=\"278.0\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><polygon points=\"392,278.0 382,273.0 382,283.0\" fill=\"#172b3a\"/><line x1=\"48.0\" y1=\"278\" x2=\"48.0\" y2=\"12\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><polygon points=\"48.0,8 43.0,18 53.0,18\" fill=\"#172b3a\"/><text x=\"390\" y=\"269.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" fill=\"#172b3a\" font-style=\"italic\" text-anchor=\"end\">x</text><text x=\"56.0\" y=\"20\" font-family=\"Arial,sans-serif\" font-size=\"15\" fill=\"#172b3a\" font-style=\"italic\">y</text><text x=\"158.0\" y=\"295.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">1</text><text x=\"268.0\" y=\"295.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">2</text><text x=\"378.0\" y=\"295.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">3</text><text x=\"42.0\" y=\"239.3\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">1</text><text x=\"42.0\" y=\"196.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">2</text><text x=\"42.0\" y=\"154.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">3</text><text x=\"42.0\" y=\"111.3\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">4</text><text x=\"42.0\" y=\"68.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">5</text><text x=\"42.0\" y=\"26.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">6</text><text x=\"42.0\" y=\"295.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">0</text><clipPath id=\"k4a2d3613\"><rect x=\"48\" y=\"22\" width=\"330\" height=\"256\"/></clipPath><polyline clip-path=\"url(#k4a2d3613)\" points=\"48.0,192.7 48.8,193.3 49.6,193.9 50.5,194.6 51.3,195.2 52.1,195.8 53.0,196.4 53.8,197.0 54.6,197.6 55.4,198.2 56.2,198.8 57.1,199.4 57.9,200.0 58.7,200.6 59.5,201.2 60.4,201.7 61.2,202.3 62.0,202.9 62.9,203.4 63.7,204.0 64.5,204.6 65.3,205.1 66.2,205.6 67.0,206.2 67.8,206.7 68.6,207.3 69.5,207.8 70.3,208.3 71.1,208.8 71.9,209.3 72.8,209.9 73.6,210.4 74.4,210.9 75.2,211.4 76.0,211.9 76.9,212.4 77.7,212.9 78.5,213.3 79.3,213.8 80.2,214.3 81.0,214.8 81.8,215.3 82.7,215.7 83.5,216.2 84.3,216.7 85.1,217.1 85.9,217.6 86.8,218.0 87.6,218.5 88.4,218.9 89.2,219.4 90.1,219.8 90.9,220.2 91.7,220.7 92.6,221.1 93.4,221.5 94.2,221.9 95.0,222.4 95.8,222.8 96.7,223.2 97.5,223.6 98.3,224.0 99.2,224.4 100.0,224.8 100.8,225.2 101.6,225.6 102.5,226.0 103.3,226.4 104.1,226.8 104.9,227.1 105.8,227.5 106.6,227.9 107.4,228.3 108.2,228.6 109.1,229.0 109.9,229.4 110.7,229.7 111.5,230.1 112.3,230.5 113.2,230.8 114.0,231.2 114.8,231.5 115.6,231.9 116.5,232.2 117.3,232.6 118.1,232.9 119.0,233.2 119.8,233.6 120.6,233.9 121.4,234.2 122.2,234.6 123.1,234.9 123.9,235.2 124.7,235.5 125.5,235.8 126.4,236.2 127.2,236.5 128.0,236.8 128.8,237.1 129.7,237.4 130.5,237.7 131.3,238.0 132.2,238.3 133.0,238.6 133.8,238.9 134.6,239.2 135.4,239.5 136.3,239.8 137.1,240.0 137.9,240.3 138.8,240.6 139.6,240.9 140.4,241.2 141.2,241.4 142.1,241.7 142.9,242.0 143.7,242.2 144.5,242.5 145.3,242.8 146.2,243.0 147.0,243.3 147.8,243.6 148.6,243.8 149.5,244.1 150.3,244.3 151.1,244.6 151.9,244.8 152.8,245.1 153.6,245.3 154.4,245.6 155.2,245.8 156.1,246.1 156.9,246.3 157.7,246.5 158.5,246.8 159.4,247.0 160.2,247.2 161.0,247.5 161.8,247.7 162.7,247.9 163.5,248.1 164.3,248.4 165.1,248.6 166.0,248.8 166.8,249.0 167.6,249.2 168.4,249.5 169.3,249.7 170.1,249.9 170.9,250.1 171.8,250.3 172.6,250.5 173.4,250.7 174.2,250.9 175.1,251.1 175.9,251.3 176.7,251.5 177.5,251.7 178.3,251.9 179.2,252.1 180.0,252.3 180.8,252.5 181.7,252.7 182.5,252.9 183.3,253.1 184.1,253.2 185.0,253.4 185.8,253.6 186.6,253.8 187.4,254.0 188.2,254.2 189.1,254.3 189.9,254.5 190.7,254.7 191.6,254.9 192.4,255.0 193.2,255.2 194.0,255.4 194.8,255.5 195.7,255.7 196.5,255.9 197.3,256.0 198.2,256.2 199.0,256.4 199.8,256.5 200.6,256.7 201.5,256.9 202.3,257.0 203.1,257.2 203.9,257.3 204.8,257.5 205.6,257.6 206.4,257.8 207.2,257.9 208.1,258.1 208.9,258.2 209.7,258.4 210.5,258.5 211.4,258.7 212.2,258.8 213.0,259.0 213.8,259.1 214.7,259.2 215.5,259.4 216.3,259.5 217.1,259.7 218.0,259.8 218.8,259.9 219.6,260.1 220.4,260.2 221.2,260.3 222.1,260.5 222.9,260.6 223.7,260.7 224.6,260.9 225.4,261.0 226.2,261.1 227.0,261.2 227.9,261.4 228.7,261.5 229.5,261.6 230.3,261.7 231.2,261.9 232.0,262.0 232.8,262.1 233.6,262.2 234.5,262.3 235.3,262.4 236.1,262.6 236.9,262.7 237.8,262.8 238.6,262.9 239.4,263.0 240.2,263.1 241.0,263.2 241.9,263.4 242.7,263.5 243.5,263.6 244.3,263.7 245.2,263.8 246.0,263.9 246.8,264.0 247.7,264.1 248.5,264.2 249.3,264.3 250.1,264.4 250.9,264.5 251.8,264.6 252.6,264.7 253.4,264.8 254.2,264.9 255.1,265.0 255.9,265.1 256.7,265.2 257.6,265.3 258.4,265.4 259.2,265.5 260.0,265.6 260.9,265.7 261.7,265.8 262.5,265.9 263.3,265.9 264.1,266.0 265.0,266.1 265.8,266.2 266.6,266.3 267.5,266.4 268.3,266.5 269.1,266.6 269.9,266.7 270.8,266.7 271.6,266.8 272.4,266.9 273.2,267.0 274.1,267.1 274.9,267.2 275.7,267.2 276.5,267.3 277.4,267.4 278.2,267.5 279.0,267.6 279.8,267.6 280.7,267.7 281.5,267.8 282.3,267.9 283.1,267.9 283.9,268.0 284.8,268.1 285.6,268.2 286.4,268.2 287.2,268.3 288.1,268.4 288.9,268.4 289.7,268.5 290.5,268.6 291.4,268.7 292.2,268.7 293.0,268.8 293.9,268.9 294.7,268.9 295.5,269.0 296.3,269.1 297.1,269.1 298.0,269.2 298.8,269.3 299.6,269.3 300.5,269.4 301.3,269.5 302.1,269.5 302.9,269.6 303.8,269.7 304.6,269.7 305.4,269.8 306.2,269.8 307.1,269.9 307.9,270.0 308.7,270.0 309.5,270.1 310.3,270.1 311.2,270.2 312.0,270.3 312.8,270.3 313.7,270.4 314.5,270.4 315.3,270.5 316.1,270.5 316.9,270.6 317.8,270.7 318.6,270.7 319.4,270.8 320.2,270.8 321.1,270.9 321.9,270.9 322.7,271.0 323.6,271.0 324.4,271.1 325.2,271.1 326.0,271.2 326.9,271.2 327.7,271.3 328.5,271.3 329.3,271.4 330.1,271.4 331.0,271.5 331.8,271.5 332.6,271.6 333.5,271.6 334.3,271.7 335.1,271.7 335.9,271.8 336.8,271.8 337.6,271.9 338.4,271.9 339.2,272.0 340.0,272.0 340.9,272.0 341.7,272.1 342.5,272.1 343.4,272.2 344.2,272.2 345.0,272.3 345.8,272.3 346.6,272.4 347.5,272.4 348.3,272.4 349.1,272.5 349.9,272.5 350.8,272.6 351.6,272.6 352.4,272.6 353.2,272.7 354.1,272.7 354.9,272.8 355.7,272.8 356.6,272.8 357.4,272.9 358.2,272.9 359.0,273.0 359.8,273.0 360.7,273.0 361.5,273.1 362.3,273.1 363.2,273.1 364.0,273.2 364.8,273.2 365.6,273.2 366.4,273.3 367.3,273.3 368.1,273.4 368.9,273.4 369.8,273.4 370.6,273.5 371.4,273.5 372.2,273.5 373.1,273.6 373.9,273.6 374.7,273.6 375.5,273.7 376.4,273.7 377.2,273.7 378.0,273.8\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"3\"/><text x=\"180.0\" y=\"237.5\" font-family=\"Arial,sans-serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#2f6fca\">A</text><polyline clip-path=\"url(#k4a2d3613)\" points=\"48.0,192.7 48.8,192.0 49.6,191.4 50.5,190.7 51.3,190.1 52.1,189.4 53.0,188.7 53.8,188.1 54.6,187.4 55.4,186.7 56.2,186.0 57.1,185.3 57.9,184.6 58.7,183.9 59.5,183.2 60.4,182.5 61.2,181.8 62.0,181.1 62.9,180.3 63.7,179.6 64.5,178.9 65.3,178.1 66.2,177.4 67.0,176.6 67.8,175.8 68.6,175.1 69.5,174.3 70.3,173.5 71.1,172.7 71.9,171.9 72.8,171.1 73.6,170.3 74.4,169.5 75.2,168.7 76.0,167.9 76.9,167.1 77.7,166.2 78.5,165.4 79.3,164.5 80.2,163.7 81.0,162.8 81.8,161.9 82.7,161.1 83.5,160.2 84.3,159.3 85.1,158.4 85.9,157.5 86.8,156.6 87.6,155.7 88.4,154.8 89.2,153.8 90.1,152.9 90.9,152.0 91.7,151.0 92.6,150.1 93.4,149.1 94.2,148.1 95.0,147.1 95.8,146.2 96.7,145.2 97.5,144.2 98.3,143.2 99.2,142.1 100.0,141.1 100.8,140.1 101.6,139.1 102.5,138.0 103.3,137.0 104.1,135.9 104.9,134.8 105.8,133.7 106.6,132.7 107.4,131.6 108.2,130.5 109.1,129.4 109.9,128.2 110.7,127.1 111.5,126.0 112.3,124.8 113.2,123.7 114.0,122.5 114.8,121.3 115.6,120.2 116.5,119.0 117.3,117.8 118.1,116.6 119.0,115.4 119.8,114.1 120.6,112.9 121.4,111.7 122.2,110.4 123.1,109.1 123.9,107.9 124.7,106.6 125.5,105.3 126.4,104.0 127.2,102.7 128.0,101.4 128.8,100.0 129.7,98.7 130.5,97.3 131.3,96.0 132.2,94.6 133.0,93.2 133.8,91.8 134.6,90.4 135.4,89.0 136.3,87.6 137.1,86.2 137.9,84.7 138.8,83.3 139.6,81.8 140.4,80.3 141.2,78.8 142.1,77.3 142.9,75.8 143.7,74.3 144.5,72.8 145.3,71.2 146.2,69.7 147.0,68.1 147.8,66.5 148.6,64.9 149.5,63.3 150.3,61.7 151.1,60.1 151.9,58.5 152.8,56.8 153.6,55.1 154.4,53.5 155.2,51.8 156.1,50.1 156.9,48.3 157.7,46.6 158.5,44.9 159.4,43.1 160.2,41.4 161.0,39.6 161.8,37.8 162.7,36.0 163.5,34.1 164.3,32.3 165.1,30.5 166.0,28.6 166.8,26.7 167.6,24.8 168.4,22.9 169.3,21.0 170.1,19.1 170.9,17.1 171.8,15.2 172.6,13.2 173.4,11.2 174.2,9.2 175.1,7.2 175.9,5.1 176.7,3.1 177.5,1.0 178.3,-1.1 179.2,-3.2 180.0,-5.3 180.8,-7.4 181.7,-9.6 182.5,-11.8 183.3,-13.9 184.1,-16.1 185.0,-18.4 185.8,-20.6 186.6,-22.8 187.4,-25.1 188.2,-27.4 189.1,-29.7 189.9,-32.0 190.7,-34.3 191.6,-36.7 192.4,-39.1 193.2,-41.4 194.0,-43.8 194.8,-46.3 195.7,-48.7 196.5,-51.2 197.3,-53.6 198.2,-56.1 199.0,-58.7 199.8,-61.2 200.6,-63.7 201.5,-66.3 202.3,-68.9 203.1,-71.5 203.9,-74.2 204.8,-76.8 205.6,-79.5 206.4,-82.2 207.2,-84.9 208.1,-87.6 208.9,-90.4 209.7,-93.1 210.5,-95.9 211.4,-98.7 212.2,-101.6 213.0,-104.4 213.8,-107.3 214.7,-110.2 215.5,-113.1 216.3,-116.1 217.1,-119.1 218.0,-122.0 218.8,-125.1 219.6,-128.1 220.4,-131.1 221.2,-134.2 222.1,-137.3 222.9,-140.5 223.7,-143.6 224.6,-146.8 225.4,-150.0 226.2,-153.2 227.0,-156.4 227.9,-159.7 228.7,-163.0 229.5,-166.3 230.3,-169.7 231.2,-173.0 232.0,-176.4 232.8,-179.9 233.6,-183.3 234.5,-186.8 235.3,-190.3 236.1,-193.8 236.9,-197.4 237.8,-200.9 238.6,-204.5 239.4,-208.2 240.2,-211.8 241.0,-215.5 241.9,-219.2 242.7,-223.0 243.5,-226.8 244.3,-230.6 245.2,-234.0 246.0,-234.0 246.8,-234.0 247.7,-234.0 248.5,-234.0 249.3,-234.0 250.1,-234.0 250.9,-234.0 251.8,-234.0 252.6,-234.0 253.4,-234.0 254.2,-234.0 255.1,-234.0 255.9,-234.0 256.7,-234.0 257.6,-234.0 258.4,-234.0 259.2,-234.0 260.0,-234.0 260.9,-234.0 261.7,-234.0 262.5,-234.0 263.3,-234.0 264.1,-234.0 265.0,-234.0 265.8,-234.0 266.6,-234.0 267.5,-234.0 268.3,-234.0 269.1,-234.0 269.9,-234.0 270.8,-234.0 271.6,-234.0 272.4,-234.0 273.2,-234.0 274.1,-234.0 274.9,-234.0 275.7,-234.0 276.5,-234.0 277.4,-234.0 278.2,-234.0 279.0,-234.0 279.8,-234.0 280.7,-234.0 281.5,-234.0 282.3,-234.0 283.1,-234.0 283.9,-234.0 284.8,-234.0 285.6,-234.0 286.4,-234.0 287.2,-234.0 288.1,-234.0 288.9,-234.0\" fill=\"none\" stroke=\"#d9622b\" stroke-width=\"3\"/><text x=\"97.5\" y=\"56.1\" font-family=\"Arial,sans-serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#d9622b\">B</text><polyline clip-path=\"url(#k4a2d3613)\" points=\"48.0,192.7 48.8,192.3 49.6,192.0 50.5,191.7 51.3,191.4 52.1,191.1 53.0,190.7 53.8,190.4 54.6,190.1 55.4,189.8 56.2,189.5 57.1,189.1 57.9,188.8 58.7,188.5 59.5,188.2 60.4,187.9 61.2,187.5 62.0,187.2 62.9,186.9 63.7,186.6 64.5,186.3 65.3,185.9 66.2,185.6 67.0,185.3 67.8,185.0 68.6,184.7 69.5,184.3 70.3,184.0 71.1,183.7 71.9,183.4 72.8,183.1 73.6,182.7 74.4,182.4 75.2,182.1 76.0,181.8 76.9,181.5 77.7,181.1 78.5,180.8 79.3,180.5 80.2,180.2 81.0,179.9 81.8,179.5 82.7,179.2 83.5,178.9 84.3,178.6 85.1,178.3 85.9,177.9 86.8,177.6 87.6,177.3 88.4,177.0 89.2,176.7 90.1,176.3 90.9,176.0 91.7,175.7 92.6,175.4 93.4,175.1 94.2,174.7 95.0,174.4 95.8,174.1 96.7,173.8 97.5,173.5 98.3,173.1 99.2,172.8 100.0,172.5 100.8,172.2 101.6,171.9 102.5,171.5 103.3,171.2 104.1,170.9 104.9,170.6 105.8,170.3 106.6,169.9 107.4,169.6 108.2,169.3 109.1,169.0 109.9,168.7 110.7,168.3 111.5,168.0 112.3,167.7 113.2,167.4 114.0,167.1 114.8,166.7 115.6,166.4 116.5,166.1 117.3,165.8 118.1,165.5 119.0,165.1 119.8,164.8 120.6,164.5 121.4,164.2 122.2,163.9 123.1,163.5 123.9,163.2 124.7,162.9 125.5,162.6 126.4,162.3 127.2,161.9 128.0,161.6 128.8,161.3 129.7,161.0 130.5,160.7 131.3,160.3 132.2,160.0 133.0,159.7 133.8,159.4 134.6,159.1 135.4,158.7 136.3,158.4 137.1,158.1 137.9,157.8 138.8,157.5 139.6,157.1 140.4,156.8 141.2,156.5 142.1,156.2 142.9,155.9 143.7,155.5 144.5,155.2 145.3,154.9 146.2,154.6 147.0,154.3 147.8,153.9 148.6,153.6 149.5,153.3 150.3,153.0 151.1,152.7 151.9,152.3 152.8,152.0 153.6,151.7 154.4,151.4 155.2,151.1 156.1,150.7 156.9,150.4 157.7,150.1 158.5,149.8 159.4,149.5 160.2,149.1 161.0,148.8 161.8,148.5 162.7,148.2 163.5,147.9 164.3,147.5 165.1,147.2 166.0,146.9 166.8,146.6 167.6,146.3 168.4,145.9 169.3,145.6 170.1,145.3 170.9,145.0 171.8,144.7 172.6,144.3 173.4,144.0 174.2,143.7 175.1,143.4 175.9,143.1 176.7,142.7 177.5,142.4 178.3,142.1 179.2,141.8 180.0,141.5 180.8,141.1 181.7,140.8 182.5,140.5 183.3,140.2 184.1,139.9 185.0,139.5 185.8,139.2 186.6,138.9 187.4,138.6 188.2,138.3 189.1,137.9 189.9,137.6 190.7,137.3 191.6,137.0 192.4,136.7 193.2,136.3 194.0,136.0 194.8,135.7 195.7,135.4 196.5,135.1 197.3,134.7 198.2,134.4 199.0,134.1 199.8,133.8 200.6,133.5 201.5,133.1 202.3,132.8 203.1,132.5 203.9,132.2 204.8,131.9 205.6,131.5 206.4,131.2 207.2,130.9 208.1,130.6 208.9,130.3 209.7,129.9 210.5,129.6 211.4,129.3 212.2,129.0 213.0,128.7 213.8,128.3 214.7,128.0 215.5,127.7 216.3,127.4 217.1,127.1 218.0,126.7 218.8,126.4 219.6,126.1 220.4,125.8 221.2,125.5 222.1,125.1 222.9,124.8 223.7,124.5 224.6,124.2 225.4,123.9 226.2,123.5 227.0,123.2 227.9,122.9 228.7,122.6 229.5,122.3 230.3,121.9 231.2,121.6 232.0,121.3 232.8,121.0 233.6,120.7 234.5,120.3 235.3,120.0 236.1,119.7 236.9,119.4 237.8,119.1 238.6,118.7 239.4,118.4 240.2,118.1 241.0,117.8 241.9,117.5 242.7,117.1 243.5,116.8 244.3,116.5 245.2,116.2 246.0,115.9 246.8,115.5 247.7,115.2 248.5,114.9 249.3,114.6 250.1,114.3 250.9,113.9 251.8,113.6 252.6,113.3 253.4,113.0 254.2,112.7 255.1,112.3 255.9,112.0 256.7,111.7 257.6,111.4 258.4,111.1 259.2,110.7 260.0,110.4 260.9,110.1 261.7,109.8 262.5,109.5 263.3,109.1 264.1,108.8 265.0,108.5 265.8,108.2 266.6,107.9 267.5,107.5 268.3,107.2 269.1,106.9 269.9,106.6 270.8,106.3 271.6,105.9 272.4,105.6 273.2,105.3 274.1,105.0 274.9,104.7 275.7,104.3 276.5,104.0 277.4,103.7 278.2,103.4 279.0,103.1 279.8,102.7 280.7,102.4 281.5,102.1 282.3,101.8 283.1,101.5 283.9,101.1 284.8,100.8 285.6,100.5 286.4,100.2 287.2,99.9 288.1,99.5 288.9,99.2 289.7,98.9 290.5,98.6 291.4,98.3 292.2,97.9 293.0,97.6 293.9,97.3 294.7,97.0 295.5,96.7 296.3,96.3 297.1,96.0 298.0,95.7 298.8,95.4 299.6,95.1 300.5,94.7 301.3,94.4 302.1,94.1 302.9,93.8 303.8,93.5 304.6,93.1 305.4,92.8 306.2,92.5 307.1,92.2 307.9,91.9 308.7,91.5 309.5,91.2 310.3,90.9 311.2,90.6 312.0,90.3 312.8,89.9 313.7,89.6 314.5,89.3 315.3,89.0 316.1,88.7 316.9,88.3 317.8,88.0 318.6,87.7 319.4,87.4 320.2,87.1 321.1,86.7 321.9,86.4 322.7,86.1 323.6,85.8 324.4,85.5 325.2,85.1 326.0,84.8 326.9,84.5 327.7,84.2 328.5,83.9 329.3,83.5 330.1,83.2 331.0,82.9 331.8,82.6 332.6,82.3 333.5,81.9 334.3,81.6 335.1,81.3 335.9,81.0 336.8,80.7 337.6,80.3 338.4,80.0 339.2,79.7 340.0,79.4 340.9,79.1 341.7,78.7 342.5,78.4 343.4,78.1 344.2,77.8 345.0,77.5 345.8,77.1 346.6,76.8 347.5,76.5 348.3,76.2 349.1,75.9 349.9,75.5 350.8,75.2 351.6,74.9 352.4,74.6 353.2,74.3 354.1,73.9 354.9,73.6 355.7,73.3 356.6,73.0 357.4,72.7 358.2,72.3 359.0,72.0 359.8,71.7 360.7,71.4 361.5,71.1 362.3,70.7 363.2,70.4 364.0,70.1 364.8,69.8 365.6,69.5 366.4,69.1 367.3,68.8 368.1,68.5 368.9,68.2 369.8,67.9 370.6,67.5 371.4,67.2 372.2,66.9 373.1,66.6 373.9,66.3 374.7,65.9 375.5,65.6 376.4,65.3 377.2,65.0 378.0,64.7\" fill=\"none\" stroke=\"#2e9b6f\" stroke-width=\"3\"/><text x=\"334.0\" y=\"100.9\" font-family=\"Arial,sans-serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#2e9b6f\">C</text></svg></span>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm lutningen i startpunkten</p>\\[y^{\\prime}(0)=-y(0)=-2\\]<p>Alla kurvor går genom (0,2), men bara A har negativ lutning där. B och C ökar och kan därför inte vara lösningen.</p></li><li><p class=\"facit-rubrik\">Kontrollera den valda kurvan</p><p>A är kurvan y=2e⁻ˣ.</p>\\[y^{\\prime}=-2e^{-x}=-y\\]\\[y(0)=2e^0=2\\]<p>Både differentialekvationen och startvillkoret stämmer.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kurva A.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm lutningen i startpunkten</p>\\[y^{\\prime}(0)=-y(0)=-2\\]<p>Alla kurvor går genom (0,2), men bara A har negativ lutning där. B och C ökar och kan därför inte vara lösningen.</p></li><li><p class=\"facit-rubrik\">Kontrollera den valda kurvan</p><p>A är kurvan \\(y=2e^{-x}\\).</p>\\[y^{\\prime}=-2e^{-x}=-y\\]\\[y(0)=2e^0=2\\]<p>Både differentialekvationen och startvillkoret stämmer.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kurva A.</p></div>",
   "familj": "Pröva lösningar med grafer och flerval",
   "formaga": [
     "begrepp"
@@ -53083,17 +53385,17 @@ window.BANKMATF1 = [
     {
       "txt": "A",
       "ratt": true,
-      "kommentar": "Lutningen i (0, 2) är −2, och kurvan planar ut när y minskar."
+      "kommentar": "Lutningen i (0, 2) är −2, och kurvan planar ut när \\(y\\) minskar."
     },
     {
       "txt": "B",
       "ratt": false,
-      "kommentar": "B växer, men y′ = −y ska vara negativ när y > 0."
+      "kommentar": "B växer, men \\(y^{\\prime}=-y\\) ska vara negativ när \\(y\\gt0\\)."
     },
     {
       "txt": "C",
       "ratt": false,
-      "kommentar": "C har den konstanta lutningen 1, men y′ ska vara −y."
+      "kommentar": "C har den konstanta lutningen 1, men \\(y^{\\prime}\\) ska vara \\(-y\\)."
     }
   ]
 },
@@ -53129,7 +53431,7 @@ window.BANKMATF1 = [
   "typ": "vilka funktioner löser xy′ = 2y",
   "t": "<p>Vilka av funktionerna löser differentialekvationen \\(xy^{\\prime}=2y\\)?</p>",
   "kgInstruktion": "Välj alla alternativ som stämmer.",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pröva \\(y=x^2\\)</p>\\[y^{\\prime}=2x\\]\\[xy^{\\prime}=2x^2=2y\\]<p>Funktionen löser ekvationen.</p></li><li><p class=\"facit-rubrik\">Pröva y=3x²</p>\\[y^{\\prime}=6x\\]\\[xy^{\\prime}=6x^2=2y\\]<p>Även denna funktion löser ekvationen.</p></li><li><p class=\"facit-rubrik\">Pröva \\(y=x^2\\)+1</p>\\[xy^{\\prime}=2x^2,\\qquad2y=2x^2+2\\]<p>Leden skiljer sig med 2. Funktionen löser inte ekvationen.</p></li><li><p class=\"facit-rubrik\">Pröva y=x³</p>\\[xy^{\\prime}=3x^3,\\qquad2y=2x^3\\]<p>Likheten gäller bara vid x=0, inte på ett helt intervall. Funktionen är därför inte en lösning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=x^2\\) och \\(y=3x^2\\).</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pröva \\(y=x^2\\)</p>\\[y^{\\prime}=2x\\]\\[xy^{\\prime}=2x^2=2y\\]<p>Funktionen löser ekvationen.</p></li><li><p class=\"facit-rubrik\">Pröva \\(y=3x^2\\)</p>\\[y^{\\prime}=6x\\]\\[xy^{\\prime}=6x^2=2y\\]<p>Även denna funktion löser ekvationen.</p></li><li><p class=\"facit-rubrik\">Pröva \\(y=x^2+1\\)</p>\\[xy^{\\prime}=2x^2,\\qquad2y=2x^2+2\\]<p>Leden skiljer sig med 2. Funktionen löser inte ekvationen.</p></li><li><p class=\"facit-rubrik\">Pröva \\(y=x^3\\)</p>\\[xy^{\\prime}=3x^3,\\qquad2y=2x^3\\]<p>Likheten gäller bara vid \\(x=0\\), inte på ett helt intervall. Funktionen är därför inte en lösning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=x^2\\) och \\(y=3x^2\\).</p></div>",
   "familj": "Pröva lösningar med grafer och flerval",
   "formaga": [
     "procedur",
@@ -53149,22 +53451,22 @@ window.BANKMATF1 = [
     {
       "txt": "\\(y=x^2\\)",
       "ratt": true,
-      "kommentar": "x·2x = 2x² = 2y."
+      "kommentar": "\\(x\\cdot2x=2x^2=2y\\)."
     },
     {
       "txt": "\\(y=3x^2\\)",
       "ratt": true,
-      "kommentar": "x·6x = 6x² = 2y."
+      "kommentar": "\\(x\\cdot6x=6x^2=2y\\)."
     },
     {
       "txt": "\\(y=x^2+1\\)",
       "ratt": false,
-      "kommentar": "VL = 2x² men HL = 2x² + 2."
+      "kommentar": "Vänsterledet är \\(2x^2\\) men högerledet är \\(2x^2+2\\)."
     },
     {
       "txt": "\\(y=x^3\\)",
       "ratt": false,
-      "kommentar": "Leden blir 3x³ och 2x³. De är bara lika vid x=0, inte på ett helt intervall."
+      "kommentar": "Leden blir \\(3x^3\\) och \\(2x^3\\). De är bara lika vid \\(x=0\\), inte på ett helt intervall."
     }
   ],
   "visaAlternativ": true
@@ -53178,7 +53480,7 @@ window.BANKMATF1 = [
   "typ": "vilka funktioner löser y″ = −9y",
   "t": "<p>Vilka av funktionerna löser differentialekvationen \\(y^{\\prime\\prime}=-9y\\)?</p>",
   "kgInstruktion": "Välj alla alternativ som stämmer.",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pröva \\(y=\\sin(3x)\\)</p>\\[y^{\\prime}=3\\cos(3x)\\]\\[y^{\\prime\\prime}=-9\\sin(3x)=-9y\\]<p>Detta förslag stämmer.</p></li><li><p class=\"facit-rubrik\">Pröva cosinus med argumentet 3x</p>\\[y^{\\prime}=-3\\sin(3x)\\]\\[y^{\\prime\\prime}=-9\\cos(3x)=-9y\\]<p>Även detta förslag stämmer.</p></li><li><p class=\"facit-rubrik\">Pröva exponentialfunktionen</p>\\[y^{\\prime}=3e^{3x},\\qquad y^{\\prime\\prime}=9e^{3x}\\]<p>Det ger 9y, med fel tecken.</p></li><li><p class=\"facit-rubrik\">Pröva sinus med argumentet 9x</p>\\[y^{\\prime}=9\\cos(9x)\\]\\[y^{\\prime\\prime}=-81\\sin(9x)=-81y\\]<p>Här blir faktorn −81, inte −9.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=\\sin(3x)\\) och \\(y=\\cos(3x)\\).</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pröva \\(y=\\sin(3x)\\)</p>\\[y^{\\prime}=3\\cos(3x)\\]\\[y^{\\prime\\prime}=-9\\sin(3x)=-9y\\]<p>Detta förslag stämmer.</p></li><li><p class=\"facit-rubrik\">Pröva cosinus med argumentet \\(3x\\)</p>\\[y^{\\prime}=-3\\sin(3x)\\]\\[y^{\\prime\\prime}=-9\\cos(3x)=-9y\\]<p>Även detta förslag stämmer.</p></li><li><p class=\"facit-rubrik\">Pröva exponentialfunktionen</p>\\[y^{\\prime}=3e^{3x},\\qquad y^{\\prime\\prime}=9e^{3x}\\]<p>Det ger \\(9y\\), med fel tecken.</p></li><li><p class=\"facit-rubrik\">Pröva sinus med argumentet \\(9x\\)</p>\\[y^{\\prime}=9\\cos(9x)\\]\\[y^{\\prime\\prime}=-81\\sin(9x)=-81y\\]<p>Här blir faktorn −81, inte −9.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=\\sin(3x)\\) och \\(y=\\cos(3x)\\).</p></div>",
   "familj": "Pröva lösningar med grafer och flerval",
   "formaga": [
     "procedur"
@@ -53197,22 +53499,22 @@ window.BANKMATF1 = [
     {
       "txt": "\\(y=\\sin3x\\)",
       "ratt": true,
-      "kommentar": "y″ = −9 sin 3x."
+      "kommentar": "\\(y^{\\prime\\prime}=-9\\sin3x\\)."
     },
     {
       "txt": "\\(y=\\cos3x\\)",
       "ratt": true,
-      "kommentar": "y″ = −9 cos 3x."
+      "kommentar": "\\(y^{\\prime\\prime}=-9\\cos3x\\)."
     },
     {
       "txt": "\\(y=e^{3x}\\)",
       "ratt": false,
-      "kommentar": "y″ = 9y, med fel tecken."
+      "kommentar": "\\(y^{\\prime\\prime}=9y\\), med fel tecken."
     },
     {
       "txt": "\\(y=\\sin9x\\)",
       "ratt": false,
-      "kommentar": "y″ = −81y."
+      "kommentar": "\\(y^{\\prime\\prime}=-81y\\)."
     }
   ],
   "visaAlternativ": true
@@ -53411,7 +53713,7 @@ window.BANKMATF1 = [
   "typ": "välja lösningskurva för inhomogen ekvation",
   "t": "<p>Vilken kurva är lösningen till \\(y^{\\prime}=2-y\\), \\(y(0)=4\\)?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\" role=\"img\" aria-label=\"Tre kurvor. A börjar i (0, 4) och sjunker mot 2. B börjar i origo och stiger mot 2. C börjar i (0, 4) och sjunker mot 0.\" style=\"width:100%;max-width:400px\"><rect x=\"1\" y=\"1\" width=\"398\" height=\"298\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"48.0\" y1=\"22\" x2=\"48.0\" y2=\"258\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"89.2\" y1=\"22\" x2=\"89.2\" y2=\"258\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"130.5\" y1=\"22\" x2=\"130.5\" y2=\"258\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"171.8\" y1=\"22\" x2=\"171.8\" y2=\"258\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"213.0\" y1=\"22\" x2=\"213.0\" y2=\"258\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"254.2\" y1=\"22\" x2=\"254.2\" y2=\"258\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"295.5\" y1=\"22\" x2=\"295.5\" y2=\"258\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"336.8\" y1=\"22\" x2=\"336.8\" y2=\"258\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"378.0\" y1=\"22\" x2=\"378.0\" y2=\"258\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"258.0\" x2=\"378\" y2=\"258.0\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"210.8\" x2=\"378\" y2=\"210.8\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"163.6\" x2=\"378\" y2=\"163.6\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"116.4\" x2=\"378\" y2=\"116.4\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"69.2\" x2=\"378\" y2=\"69.2\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"22.0\" x2=\"378\" y2=\"22.0\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"258.0\" x2=\"388\" y2=\"258.0\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><polygon points=\"392,258.0 382,253.0 382,263.0\" fill=\"#172b3a\"/><line x1=\"48.0\" y1=\"258\" x2=\"48.0\" y2=\"12\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><polygon points=\"48.0,8 43.0,18 53.0,18\" fill=\"#172b3a\"/><text x=\"390\" y=\"249.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" fill=\"#172b3a\" font-style=\"italic\" text-anchor=\"end\">x</text><text x=\"56.0\" y=\"20\" font-family=\"Arial,sans-serif\" font-size=\"15\" fill=\"#172b3a\" font-style=\"italic\">y</text><text x=\"130.5\" y=\"275.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">1</text><text x=\"213.0\" y=\"275.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">2</text><text x=\"295.5\" y=\"275.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">3</text><text x=\"378.0\" y=\"275.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">4</text><text x=\"42.0\" y=\"214.8\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">1</text><text x=\"42.0\" y=\"167.6\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">2</text><text x=\"42.0\" y=\"120.4\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">3</text><text x=\"42.0\" y=\"73.2\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">4</text><text x=\"42.0\" y=\"26.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">5</text><text x=\"42.0\" y=\"275.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">0</text><clipPath id=\"kfd87bbdb\"><rect x=\"48\" y=\"22\" width=\"330\" height=\"236\"/></clipPath><polyline clip-path=\"url(#kfd87bbdb)\" points=\"48.0,69.2 48.8,70.1 49.6,71.1 50.5,72.0 51.3,72.9 52.1,73.8 53.0,74.7 53.8,75.6 54.6,76.5 55.4,77.3 56.2,78.2 57.1,79.0 57.9,79.9 58.7,80.7 59.5,81.5 60.4,82.3 61.2,83.2 62.0,84.0 62.9,84.8 63.7,85.5 64.5,86.3 65.3,87.1 66.2,87.8 67.0,88.6 67.8,89.3 68.6,90.1 69.5,90.8 70.3,91.5 71.1,92.3 71.9,93.0 72.8,93.7 73.6,94.4 74.4,95.1 75.2,95.7 76.0,96.4 76.9,97.1 77.7,97.7 78.5,98.4 79.3,99.0 80.2,99.7 81.0,100.3 81.8,101.0 82.7,101.6 83.5,102.2 84.3,102.8 85.1,103.4 86.0,104.0 86.8,104.6 87.6,105.2 88.4,105.8 89.2,106.3 90.1,106.9 90.9,107.5 91.7,108.0 92.6,108.6 93.4,109.1 94.2,109.7 95.0,110.2 95.8,110.7 96.7,111.3 97.5,111.8 98.3,112.3 99.2,112.8 100.0,113.3 100.8,113.8 101.6,114.3 102.5,114.8 103.3,115.3 104.1,115.8 104.9,116.3 105.8,116.7 106.6,117.2 107.4,117.7 108.2,118.1 109.0,118.6 109.9,119.0 110.7,119.5 111.5,119.9 112.4,120.3 113.2,120.8 114.0,121.2 114.8,121.6 115.6,122.0 116.5,122.4 117.3,122.8 118.1,123.3 119.0,123.7 119.8,124.1 120.6,124.4 121.4,124.8 122.2,125.2 123.1,125.6 123.9,126.0 124.7,126.4 125.5,126.7 126.4,127.1 127.2,127.5 128.0,127.8 128.8,128.2 129.7,128.5 130.5,128.9 131.3,129.2 132.2,129.6 133.0,129.9 133.8,130.2 134.6,130.6 135.4,130.9 136.3,131.2 137.1,131.5 137.9,131.9 138.8,132.2 139.6,132.5 140.4,132.8 141.2,133.1 142.1,133.4 142.9,133.7 143.7,134.0 144.5,134.3 145.3,134.6 146.2,134.9 147.0,135.2 147.8,135.5 148.6,135.7 149.5,136.0 150.3,136.3 151.1,136.6 151.9,136.8 152.8,137.1 153.6,137.4 154.4,137.6 155.2,137.9 156.1,138.1 156.9,138.4 157.7,138.6 158.6,138.9 159.4,139.1 160.2,139.4 161.0,139.6 161.8,139.9 162.7,140.1 163.5,140.3 164.3,140.6 165.1,140.8 166.0,141.0 166.8,141.2 167.6,141.5 168.4,141.7 169.3,141.9 170.1,142.1 170.9,142.3 171.8,142.5 172.6,142.7 173.4,143.0 174.2,143.2 175.1,143.4 175.9,143.6 176.7,143.8 177.5,144.0 178.3,144.2 179.2,144.3 180.0,144.5 180.8,144.7 181.7,144.9 182.5,145.1 183.3,145.3 184.1,145.5 184.9,145.7 185.8,145.8 186.6,146.0 187.4,146.2 188.2,146.4 189.1,146.5 189.9,146.7 190.7,146.9 191.6,147.0 192.4,147.2 193.2,147.4 194.0,147.5 194.8,147.7 195.7,147.8 196.5,148.0 197.3,148.2 198.2,148.3 199.0,148.5 199.8,148.6 200.6,148.8 201.5,148.9 202.3,149.1 203.1,149.2 203.9,149.3 204.8,149.5 205.6,149.6 206.4,149.8 207.2,149.9 208.0,150.0 208.9,150.2 209.7,150.3 210.5,150.4 211.3,150.6 212.2,150.7 213.0,150.8 213.8,151.0 214.7,151.1 215.5,151.2 216.3,151.3 217.1,151.4 218.0,151.6 218.8,151.7 219.6,151.8 220.4,151.9 221.2,152.0 222.1,152.2 222.9,152.3 223.7,152.4 224.6,152.5 225.4,152.6 226.2,152.7 227.0,152.8 227.9,152.9 228.7,153.0 229.5,153.1 230.3,153.2 231.2,153.3 232.0,153.4 232.8,153.6 233.6,153.7 234.4,153.7 235.3,153.8 236.1,153.9 236.9,154.0 237.7,154.1 238.6,154.2 239.4,154.3 240.2,154.4 241.0,154.5 241.9,154.6 242.7,154.7 243.5,154.8 244.3,154.9 245.2,155.0 246.0,155.0 246.8,155.1 247.7,155.2 248.5,155.3 249.3,155.4 250.1,155.5 250.9,155.5 251.8,155.6 252.6,155.7 253.4,155.8 254.2,155.9 255.1,155.9 255.9,156.0 256.7,156.1 257.6,156.2 258.4,156.2 259.2,156.3 260.0,156.4 260.9,156.4 261.7,156.5 262.5,156.6 263.3,156.7 264.1,156.7 265.0,156.8 265.8,156.9 266.6,156.9 267.5,157.0 268.3,157.1 269.1,157.1 269.9,157.2 270.8,157.3 271.6,157.3 272.4,157.4 273.2,157.4 274.1,157.5 274.9,157.6 275.7,157.6 276.5,157.7 277.4,157.7 278.2,157.8 279.0,157.9 279.8,157.9 280.6,158.0 281.5,158.0 282.3,158.1 283.1,158.1 283.9,158.2 284.8,158.2 285.6,158.3 286.4,158.4 287.2,158.4 288.1,158.5 288.9,158.5 289.7,158.6 290.5,158.6 291.4,158.7 292.2,158.7 293.0,158.8 293.9,158.8 294.7,158.9 295.5,158.9 296.3,158.9 297.1,159.0 298.0,159.0 298.8,159.1 299.6,159.1 300.5,159.2 301.3,159.2 302.1,159.3 302.9,159.3 303.8,159.3 304.6,159.4 305.4,159.4 306.2,159.5 307.1,159.5 307.9,159.6 308.7,159.6 309.5,159.6 310.4,159.7 311.2,159.7 312.0,159.8 312.8,159.8 313.7,159.8 314.5,159.9 315.3,159.9 316.1,159.9 316.9,160.0 317.8,160.0 318.6,160.0 319.4,160.1 320.2,160.1 321.1,160.2 321.9,160.2 322.7,160.2 323.6,160.3 324.4,160.3 325.2,160.3 326.0,160.4 326.8,160.4 327.7,160.4 328.5,160.4 329.3,160.5 330.1,160.5 331.0,160.5 331.8,160.6 332.6,160.6 333.4,160.6 334.3,160.7 335.1,160.7 335.9,160.7 336.8,160.7 337.6,160.8 338.4,160.8 339.2,160.8 340.1,160.9 340.9,160.9 341.7,160.9 342.5,160.9 343.4,161.0 344.2,161.0 345.0,161.0 345.8,161.0 346.7,161.1 347.5,161.1 348.3,161.1 349.1,161.1 349.9,161.2 350.8,161.2 351.6,161.2 352.4,161.2 353.2,161.3 354.1,161.3 354.9,161.3 355.7,161.3 356.6,161.4 357.4,161.4 358.2,161.4 359.0,161.4 359.8,161.4 360.7,161.5 361.5,161.5 362.3,161.5 363.1,161.5 364.0,161.6 364.8,161.6 365.6,161.6 366.4,161.6 367.3,161.6 368.1,161.7 368.9,161.7 369.8,161.7 370.6,161.7 371.4,161.7 372.2,161.7 373.1,161.8 373.9,161.8 374.7,161.8 375.5,161.8 376.4,161.8 377.2,161.9 378.0,161.9\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"3\"/><text x=\"130.5\" y=\"102.2\" font-family=\"Arial,sans-serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#2f6fca\">A</text><polyline clip-path=\"url(#kfd87bbdb)\" points=\"48.0,258.0 48.8,257.1 49.6,256.1 50.5,255.2 51.3,254.3 52.1,253.4 53.0,252.5 53.8,251.6 54.6,250.7 55.4,249.9 56.2,249.0 57.1,248.2 57.9,247.3 58.7,246.5 59.5,245.7 60.4,244.9 61.2,244.0 62.0,243.2 62.9,242.4 63.7,241.7 64.5,240.9 65.3,240.1 66.2,239.4 67.0,238.6 67.8,237.9 68.6,237.1 69.5,236.4 70.3,235.7 71.1,234.9 71.9,234.2 72.8,233.5 73.6,232.8 74.4,232.1 75.2,231.5 76.0,230.8 76.9,230.1 77.7,229.5 78.5,228.8 79.3,228.2 80.2,227.5 81.0,226.9 81.8,226.2 82.7,225.6 83.5,225.0 84.3,224.4 85.1,223.8 86.0,223.2 86.8,222.6 87.6,222.0 88.4,221.4 89.2,220.9 90.1,220.3 90.9,219.7 91.7,219.2 92.6,218.6 93.4,218.1 94.2,217.5 95.0,217.0 95.8,216.5 96.7,215.9 97.5,215.4 98.3,214.9 99.2,214.4 100.0,213.9 100.8,213.4 101.6,212.9 102.5,212.4 103.3,211.9 104.1,211.4 104.9,210.9 105.8,210.5 106.6,210.0 107.4,209.5 108.2,209.1 109.0,208.6 109.9,208.2 110.7,207.7 111.5,207.3 112.4,206.9 113.2,206.4 114.0,206.0 114.8,205.6 115.6,205.2 116.5,204.8 117.3,204.4 118.1,203.9 119.0,203.5 119.8,203.1 120.6,202.8 121.4,202.4 122.2,202.0 123.1,201.6 123.9,201.2 124.7,200.8 125.5,200.5 126.4,200.1 127.2,199.7 128.0,199.4 128.8,199.0 129.7,198.7 130.5,198.3 131.3,198.0 132.2,197.6 133.0,197.3 133.8,197.0 134.6,196.6 135.4,196.3 136.3,196.0 137.1,195.7 137.9,195.3 138.8,195.0 139.6,194.7 140.4,194.4 141.2,194.1 142.1,193.8 142.9,193.5 143.7,193.2 144.5,192.9 145.3,192.6 146.2,192.3 147.0,192.0 147.8,191.7 148.6,191.5 149.5,191.2 150.3,190.9 151.1,190.6 151.9,190.4 152.8,190.1 153.6,189.8 154.4,189.6 155.2,189.3 156.1,189.1 156.9,188.8 157.7,188.6 158.6,188.3 159.4,188.1 160.2,187.8 161.0,187.6 161.8,187.3 162.7,187.1 163.5,186.9 164.3,186.6 165.1,186.4 166.0,186.2 166.8,186.0 167.6,185.7 168.4,185.5 169.3,185.3 170.1,185.1 170.9,184.9 171.8,184.7 172.6,184.5 173.4,184.2 174.2,184.0 175.1,183.8 175.9,183.6 176.7,183.4 177.5,183.2 178.3,183.0 179.2,182.9 180.0,182.7 180.8,182.5 181.7,182.3 182.5,182.1 183.3,181.9 184.1,181.7 184.9,181.5 185.8,181.4 186.6,181.2 187.4,181.0 188.2,180.8 189.1,180.7 189.9,180.5 190.7,180.3 191.6,180.2 192.4,180.0 193.2,179.8 194.0,179.7 194.8,179.5 195.7,179.4 196.5,179.2 197.3,179.0 198.2,178.9 199.0,178.7 199.8,178.6 200.6,178.4 201.5,178.3 202.3,178.1 203.1,178.0 203.9,177.9 204.8,177.7 205.6,177.6 206.4,177.4 207.2,177.3 208.0,177.2 208.9,177.0 209.7,176.9 210.5,176.8 211.3,176.6 212.2,176.5 213.0,176.4 213.8,176.2 214.7,176.1 215.5,176.0 216.3,175.9 217.1,175.8 218.0,175.6 218.8,175.5 219.6,175.4 220.4,175.3 221.2,175.2 222.1,175.0 222.9,174.9 223.7,174.8 224.6,174.7 225.4,174.6 226.2,174.5 227.0,174.4 227.9,174.3 228.7,174.2 229.5,174.1 230.3,174.0 231.2,173.9 232.0,173.8 232.8,173.6 233.6,173.5 234.4,173.5 235.3,173.4 236.1,173.3 236.9,173.2 237.7,173.1 238.6,173.0 239.4,172.9 240.2,172.8 241.0,172.7 241.9,172.6 242.7,172.5 243.5,172.4 244.3,172.3 245.2,172.2 246.0,172.2 246.8,172.1 247.7,172.0 248.5,171.9 249.3,171.8 250.1,171.7 250.9,171.7 251.8,171.6 252.6,171.5 253.4,171.4 254.2,171.3 255.1,171.3 255.9,171.2 256.7,171.1 257.6,171.0 258.4,171.0 259.2,170.9 260.0,170.8 260.9,170.8 261.7,170.7 262.5,170.6 263.3,170.5 264.1,170.5 265.0,170.4 265.8,170.3 266.6,170.3 267.5,170.2 268.3,170.1 269.1,170.1 269.9,170.0 270.8,169.9 271.6,169.9 272.4,169.8 273.2,169.8 274.1,169.7 274.9,169.6 275.7,169.6 276.5,169.5 277.4,169.5 278.2,169.4 279.0,169.3 279.8,169.3 280.6,169.2 281.5,169.2 282.3,169.1 283.1,169.1 283.9,169.0 284.8,169.0 285.6,168.9 286.4,168.8 287.2,168.8 288.1,168.7 288.9,168.7 289.7,168.6 290.5,168.6 291.4,168.5 292.2,168.5 293.0,168.4 293.9,168.4 294.7,168.3 295.5,168.3 296.3,168.3 297.1,168.2 298.0,168.2 298.8,168.1 299.6,168.1 300.5,168.0 301.3,168.0 302.1,167.9 302.9,167.9 303.8,167.9 304.6,167.8 305.4,167.8 306.2,167.7 307.1,167.7 307.9,167.6 308.7,167.6 309.5,167.6 310.4,167.5 311.2,167.5 312.0,167.4 312.8,167.4 313.7,167.4 314.5,167.3 315.3,167.3 316.1,167.3 316.9,167.2 317.8,167.2 318.6,167.2 319.4,167.1 320.2,167.1 321.1,167.0 321.9,167.0 322.7,167.0 323.6,166.9 324.4,166.9 325.2,166.9 326.0,166.8 326.8,166.8 327.7,166.8 328.5,166.8 329.3,166.7 330.1,166.7 331.0,166.7 331.8,166.6 332.6,166.6 333.4,166.6 334.3,166.5 335.1,166.5 335.9,166.5 336.8,166.5 337.6,166.4 338.4,166.4 339.2,166.4 340.1,166.3 340.9,166.3 341.7,166.3 342.5,166.3 343.4,166.2 344.2,166.2 345.0,166.2 345.8,166.2 346.7,166.1 347.5,166.1 348.3,166.1 349.1,166.1 349.9,166.0 350.8,166.0 351.6,166.0 352.4,166.0 353.2,165.9 354.1,165.9 354.9,165.9 355.7,165.9 356.6,165.8 357.4,165.8 358.2,165.8 359.0,165.8 359.8,165.8 360.7,165.7 361.5,165.7 362.3,165.7 363.1,165.7 364.0,165.6 364.8,165.6 365.6,165.6 366.4,165.6 367.3,165.6 368.1,165.5 368.9,165.5 369.8,165.5 370.6,165.5 371.4,165.5 372.2,165.5 373.1,165.4 373.9,165.4 374.7,165.4 375.5,165.4 376.4,165.4 377.2,165.3 378.0,165.3\" fill=\"none\" stroke=\"#d9622b\" stroke-width=\"3\"/><text x=\"97.5\" y=\"252.3\" font-family=\"Arial,sans-serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#d9622b\">B</text><polyline clip-path=\"url(#kfd87bbdb)\" points=\"48.0,69.2 48.8,71.1 49.6,72.9 50.5,74.8 51.3,76.6 52.1,78.4 53.0,80.2 53.8,82.0 54.6,83.7 55.4,85.4 56.2,87.2 57.1,88.9 57.9,90.5 58.7,92.2 59.5,93.9 60.4,95.5 61.2,97.1 62.0,98.7 62.9,100.3 63.7,101.9 64.5,103.4 65.3,105.0 66.2,106.5 67.0,108.0 67.8,109.5 68.6,111.0 69.5,112.4 70.3,113.9 71.1,115.3 71.9,116.7 72.8,118.1 73.6,119.5 74.4,120.9 75.2,122.3 76.0,123.6 76.9,125.0 77.7,126.3 78.5,127.6 79.3,128.9 80.2,130.2 81.0,131.4 81.8,132.7 82.7,133.9 83.5,135.2 84.3,136.4 85.1,137.6 86.0,138.8 86.8,140.0 87.6,141.2 88.4,142.3 89.2,143.5 90.1,144.6 90.9,145.8 91.7,146.9 92.6,148.0 93.4,149.1 94.2,150.2 95.0,151.2 95.8,152.3 96.7,153.3 97.5,154.4 98.3,155.4 99.2,156.4 100.0,157.4 100.8,158.4 101.6,159.4 102.5,160.4 103.3,161.4 104.1,162.4 104.9,163.3 105.8,164.2 106.6,165.2 107.4,166.1 108.2,167.0 109.0,167.9 109.9,168.8 110.7,169.7 111.5,170.6 112.4,171.5 113.2,172.3 114.0,173.2 114.8,174.0 115.6,174.8 116.5,175.7 117.3,176.5 118.1,177.3 119.0,178.1 119.8,178.9 120.6,179.7 121.4,180.5 122.2,181.2 123.1,182.0 123.9,182.8 124.7,183.5 125.5,184.2 126.4,185.0 127.2,185.7 128.0,186.4 128.8,187.1 129.7,187.8 130.5,188.5 131.3,189.2 132.2,189.9 133.0,190.6 133.8,191.3 134.6,191.9 135.4,192.6 136.3,193.2 137.1,193.9 137.9,194.5 138.8,195.2 139.6,195.8 140.4,196.4 141.2,197.0 142.1,197.6 142.9,198.2 143.7,198.8 144.5,199.4 145.3,200.0 146.2,200.6 147.0,201.1 147.8,201.7 148.6,202.3 149.5,202.8 150.3,203.4 151.1,203.9 151.9,204.4 152.8,205.0 153.6,205.5 154.4,206.0 155.2,206.5 156.1,207.1 156.9,207.6 157.7,208.1 158.6,208.6 159.4,209.1 160.2,209.5 161.0,210.0 161.8,210.5 162.7,211.0 163.5,211.4 164.3,211.9 165.1,212.4 166.0,212.8 166.8,213.3 167.6,213.7 168.4,214.2 169.3,214.6 170.1,215.0 170.9,215.4 171.8,215.9 172.6,216.3 173.4,216.7 174.2,217.1 175.1,217.5 175.9,217.9 176.7,218.3 177.5,218.7 178.3,219.1 179.2,219.5 180.0,219.9 180.8,220.3 181.7,220.6 182.5,221.0 183.3,221.4 184.1,221.7 184.9,222.1 185.8,222.5 186.6,222.8 187.4,223.2 188.2,223.5 189.1,223.9 189.9,224.2 190.7,224.5 191.6,224.9 192.4,225.2 193.2,225.5 194.0,225.8 194.8,226.2 195.7,226.5 196.5,226.8 197.3,227.1 198.2,227.4 199.0,227.7 199.8,228.0 200.6,228.3 201.5,228.6 202.3,228.9 203.1,229.2 203.9,229.5 204.8,229.8 205.6,230.0 206.4,230.3 207.2,230.6 208.0,230.9 208.9,231.1 209.7,231.4 210.5,231.7 211.3,231.9 212.2,232.2 213.0,232.4 213.8,232.7 214.7,233.0 215.5,233.2 216.3,233.5 217.1,233.7 218.0,233.9 218.8,234.2 219.6,234.4 220.4,234.6 221.2,234.9 222.1,235.1 222.9,235.3 223.7,235.6 224.6,235.8 225.4,236.0 226.2,236.2 227.0,236.4 227.9,236.7 228.7,236.9 229.5,237.1 230.3,237.3 231.2,237.5 232.0,237.7 232.8,237.9 233.6,238.1 234.4,238.3 235.3,238.5 236.1,238.7 236.9,238.9 237.7,239.1 238.6,239.3 239.4,239.4 240.2,239.6 241.0,239.8 241.9,240.0 242.7,240.2 243.5,240.4 244.3,240.5 245.2,240.7 246.0,240.9 246.8,241.0 247.7,241.2 248.5,241.4 249.3,241.5 250.1,241.7 250.9,241.9 251.8,242.0 252.6,242.2 253.4,242.3 254.2,242.5 255.1,242.7 255.9,242.8 256.7,243.0 257.6,243.1 258.4,243.3 259.2,243.4 260.0,243.6 260.9,243.7 261.7,243.8 262.5,244.0 263.3,244.1 264.1,244.3 265.0,244.4 265.8,244.5 266.6,244.7 267.5,244.8 268.3,244.9 269.1,245.1 269.9,245.2 270.8,245.3 271.6,245.4 272.4,245.6 273.2,245.7 274.1,245.8 274.9,245.9 275.7,246.1 276.5,246.2 277.4,246.3 278.2,246.4 279.0,246.5 279.8,246.6 280.6,246.7 281.5,246.9 282.3,247.0 283.1,247.1 283.9,247.2 284.8,247.3 285.6,247.4 286.4,247.5 287.2,247.6 288.1,247.7 288.9,247.8 289.7,247.9 290.5,248.0 291.4,248.1 292.2,248.2 293.0,248.3 293.9,248.4 294.7,248.5 295.5,248.6 296.3,248.7 297.1,248.8 298.0,248.9 298.8,249.0 299.6,249.1 300.5,249.1 301.3,249.2 302.1,249.3 302.9,249.4 303.8,249.5 304.6,249.6 305.4,249.7 306.2,249.7 307.1,249.8 307.9,249.9 308.7,250.0 309.5,250.1 310.4,250.1 311.2,250.2 312.0,250.3 312.8,250.4 313.7,250.5 314.5,250.5 315.3,250.6 316.1,250.7 316.9,250.8 317.8,250.8 318.6,250.9 319.4,251.0 320.2,251.0 321.1,251.1 321.9,251.2 322.7,251.2 323.6,251.3 324.4,251.4 325.2,251.4 326.0,251.5 326.8,251.6 327.7,251.6 328.5,251.7 329.3,251.8 330.1,251.8 331.0,251.9 331.8,251.9 332.6,252.0 333.4,252.1 334.3,252.1 335.1,252.2 335.9,252.2 336.8,252.3 337.6,252.4 338.4,252.4 339.2,252.5 340.1,252.5 340.9,252.6 341.7,252.6 342.5,252.7 343.4,252.7 344.2,252.8 345.0,252.8 345.8,252.9 346.7,252.9 347.5,253.0 348.3,253.0 349.1,253.1 349.9,253.1 350.8,253.2 351.6,253.2 352.4,253.3 353.2,253.3 354.1,253.4 354.9,253.4 355.7,253.5 356.6,253.5 357.4,253.6 358.2,253.6 359.0,253.6 359.8,253.7 360.7,253.7 361.5,253.8 362.3,253.8 363.1,253.9 364.0,253.9 364.8,253.9 365.6,254.0 366.4,254.0 367.3,254.1 368.1,254.1 368.9,254.1 369.8,254.2 370.6,254.2 371.4,254.3 372.2,254.3 373.1,254.3 373.9,254.4 374.7,254.4 375.5,254.4 376.4,254.5 377.2,254.5 378.0,254.5\" fill=\"none\" stroke=\"#2e9b6f\" stroke-width=\"3\"/><text x=\"229.5\" y=\"222.6\" font-family=\"Arial,sans-serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#2e9b6f\">C</text></svg></span>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd startvärdet för att utesluta B</p><p>Kurvan ska gå genom (0,4). B börjar i (0,0) och kan inte stämma.</p></li><li><p class=\"facit-rubrik\">Bestäm jämviktsnivån</p>\\[0=2-y\\quad\\Rightarrow\\quad y=2\\]<p>A närmar sig 2, medan C närmar sig 0.</p></li><li><p class=\"facit-rubrik\">Kontrollera kurva A med lösningsformeln</p>\\[y=2+Ce^{-x},\\qquad 4=2+C\\]\\[y=2+2e^{-x}\\]<p>Derivatan är −2e⁻ˣ, vilket också är 2−y.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kurva A.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd startvärdet för att utesluta B</p><p>Kurvan ska gå genom (0,4). B börjar i (0,0) och kan inte stämma.</p></li><li><p class=\"facit-rubrik\">Bestäm jämviktsnivån</p>\\[0=2-y\\quad\\Rightarrow\\quad y=2\\]<p>A närmar sig 2, medan C närmar sig 0.</p></li><li><p class=\"facit-rubrik\">Kontrollera kurva A med lösningsformeln</p>\\[y=2+Ce^{-x},\\qquad 4=2+C\\]\\[y=2+2e^{-x}\\]<p>Derivatan är \\(-2e^{-x}\\), vilket också är \\(2-y\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kurva A.</p></div>",
   "familj": "Jämviktslösningar, ansatser och grafer",
   "formaga": [
     "begrepp"
@@ -53430,17 +53732,17 @@ window.BANKMATF1 = [
     {
       "txt": "A",
       "ratt": true,
-      "kommentar": "Börjar i 4 och närmar sig jämviktsläget y = 2."
+      "kommentar": "Börjar i 4 och närmar sig jämviktsläget \\(y=2\\)."
     },
     {
       "txt": "B",
       "ratt": false,
-      "kommentar": "B börjar i 0, men villkoret är y(0) = 4."
+      "kommentar": "B börjar i 0, men villkoret är \\(y(0)=4\\)."
     },
     {
       "txt": "C",
       "ratt": false,
-      "kommentar": "C närmar sig 0. Den löser y′ = −y, inte y′ = 2 − y."
+      "kommentar": "C närmar sig 0. Den löser \\(y^{\\prime}=-y\\), inte \\(y^{\\prime}=2-y\\)."
     }
   ]
 },
@@ -53567,17 +53869,17 @@ window.BANKMATF1 = [
     {
       "txt": "\\(y_p=Ae^{x}\\)",
       "ratt": true,
-      "kommentar": "Samma typ som högerledet, och e^x är ingen homogen lösning."
+      "kommentar": "Samma typ som högerledet, och \\(e^{x}\\) är ingen homogen lösning."
     },
     {
       "txt": "\\(y_p=Axe^{x}\\)",
       "ratt": false,
-      "kommentar": "Extra faktor x behövs bara om e^x löser den homogena ekvationen."
+      "kommentar": "Extra faktor \\(x\\) behövs bara om \\(e^{x}\\) löser den homogena ekvationen."
     },
     {
       "txt": "\\(y_p=A\\)",
       "ratt": false,
-      "kommentar": "En konstant ger −6A, som inte kan bli 5e^x."
+      "kommentar": "En konstant ger \\(-6A\\), som inte kan bli \\(5e^{x}\\)."
     },
     {
       "txt": "\\(y_p=Ax+B\\)",
@@ -53715,17 +54017,17 @@ window.BANKMATF1 = [
     {
       "txt": "\\(y_1+3y_2\\)",
       "ratt": true,
-      "kommentar": "Ger x + 3·1 = x + 3."
+      "kommentar": "Ger \\(x+3\\cdot1=x+3\\)."
     },
     {
       "txt": "\\(y_1+y_2\\)",
       "ratt": false,
-      "kommentar": "Ger x + 1."
+      "kommentar": "Ger \\(x+1\\)."
     },
     {
       "txt": "\\(3y_1+y_2\\)",
       "ratt": false,
-      "kommentar": "Ger 3x + 1."
+      "kommentar": "Ger \\(3x+1\\)."
     },
     {
       "txt": "\\(3y_1y_2\\)",
@@ -53960,17 +54262,17 @@ window.BANKMATF1 = [
       "kommentar": "Utan basfall faller ingen bricka."
     },
     {
-      "txt": "Induktionssteget: P(k) medför P(k + 1).",
+      "txt": "Induktionssteget: \\(P(k)\\) medför \\(P(k+1)\\).",
       "ratt": false,
       "kommentar": "Det motsvarar att varje bricka fäller nästa."
     },
     {
-      "txt": "Slutsatsen: påståendet gäller för alla n.",
+      "txt": "Slutsatsen: påståendet gäller för alla \\(n\\).",
       "ratt": false,
       "kommentar": "Det motsvarar att alla brickor har fallit."
     },
     {
-      "txt": "Induktionsantagandet: påståendet antas gälla för n = k.",
+      "txt": "Induktionsantagandet: påståendet antas gälla för \\(n=k\\).",
       "ratt": false,
       "kommentar": "Det är en del av induktionssteget."
     }
@@ -54030,22 +54332,22 @@ window.BANKMATF1 = [
     {
       "txt": "\\(\\dfrac{(k+1)(k+2)}{2}\\)",
       "ratt": true,
-      "kommentar": "Formeln med n = k + 1."
+      "kommentar": "Formeln med \\(n=k+1\\)."
     },
     {
       "txt": "\\(\\dfrac{k(k+2)}{2}\\)",
       "ratt": false,
-      "kommentar": "Faktorn k + 1 har försvunnit."
+      "kommentar": "Faktorn \\(k+1\\) har försvunnit."
     },
     {
       "txt": "\\(\\dfrac{(k+1)^2}{2}\\)",
       "ratt": false,
-      "kommentar": "Kontrollera med k = 1: summan ska vara 3, men detta ger 2."
+      "kommentar": "Kontrollera med \\(k=1\\): summan ska vara 3, men detta ger 2."
     },
     {
       "txt": "\\(\\dfrac{k(k+1)}{2}+k\\)",
       "ratt": false,
-      "kommentar": "Den nya termen är k + 1, inte k."
+      "kommentar": "Den nya termen är \\(k+1\\), inte \\(k\\)."
     }
   ]
 },
@@ -54083,17 +54385,17 @@ window.BANKMATF1 = [
     {
       "txt": "\\(7^k\\cdot7-1\\)",
       "ratt": false,
-      "kommentar": "Riktigt, men 7ᵏ − 1 syns inte, så antagandet kan inte användas."
+      "kommentar": "Riktigt, men \\(7^k-1\\) syns inte, så antagandet kan inte användas."
     },
     {
       "txt": "\\((7^k-1)+7\\)",
       "ratt": false,
-      "kommentar": "Det är lika med 7ᵏ + 6, inte 7ᵏ⁺¹ − 1."
+      "kommentar": "Det är lika med \\(7^k+6\\), inte \\(7^{k+1}-1\\)."
     },
     {
       "txt": "\\(6(7^k-1)+1\\)",
       "ratt": false,
-      "kommentar": "Det är inte lika med 7ᵏ⁺¹ − 1."
+      "kommentar": "Det är inte lika med \\(7^{k+1}-1\\)."
     }
   ]
 },
@@ -54222,7 +54524,7 @@ window.BANKMATF1 = [
   "tolerans": null,
   "alternativ": [
     {
-      "txt": "Den är falsk, till exempel för n = 4.",
+      "txt": "Den är falsk, till exempel för \\(n=4\\).",
       "ratt": true,
       "kommentar": "4 är jämnt men inte delbart med 6."
     },
@@ -54232,9 +54534,9 @@ window.BANKMATF1 = [
       "kommentar": "En omvändning behöver inte ha samma sanningsvärde."
     },
     {
-      "txt": "Den är sann för alla n större än 6.",
+      "txt": "Den är sann för alla \\(n\\) större än 6.",
       "ratt": false,
-      "kommentar": "n = 8 är ett motexempel."
+      "kommentar": "\\(n=8\\) är ett motexempel."
     },
     {
       "txt": "Det går inte att avgöra.",
@@ -54318,22 +54620,22 @@ window.BANKMATF1 = [
     {
       "txt": "\\(a=-3,\\ b=2\\)",
       "ratt": true,
-      "kommentar": "a² > b² men a < b."
+      "kommentar": "\\(a^2\\gt b^2\\) men \\(a\\lt b\\)."
     },
     {
       "txt": "\\(a=3,\\ b=2\\)",
       "ratt": false,
-      "kommentar": "Här är a > b, så slutsatsen gäller."
+      "kommentar": "Här är \\(a\\gt b\\), så slutsatsen gäller."
     },
     {
       "txt": "\\(a=1,\\ b=2\\)",
       "ratt": false,
-      "kommentar": "Förutsättningen a² > b² gäller inte."
+      "kommentar": "Förutsättningen \\(a^2\\gt b^2\\) gäller inte."
     },
     {
       "txt": "\\(a=-2,\\ b=-3\\)",
       "ratt": false,
-      "kommentar": "Här är a² = 4 < 9 = b², så förutsättningen gäller inte."
+      "kommentar": "Här är \\(a^2=4\\lt9=b^2\\), så förutsättningen gäller inte."
     }
   ]
 },
@@ -54363,24 +54665,24 @@ window.BANKMATF1 = [
   "tolerans": null,
   "alternativ": [
     {
-      "txt": "Divisionen med (a − b), eftersom a − b = 0.",
+      "txt": "Divisionen med \\((a-b)\\), eftersom \\(a-b=0\\).",
       "ratt": true,
       "kommentar": "Man får inte dividera med noll."
     },
     {
-      "txt": "Steget från a = b till a² = ab.",
+      "txt": "Steget från \\(a=b\\) till \\(a^2=ab\\).",
       "ratt": false,
-      "kommentar": "Multiplikation av båda leden med a är tillåten."
+      "kommentar": "Multiplikation av båda leden med \\(a\\) är tillåten."
     },
     {
-      "txt": "Faktoriseringen a² − b² = (a + b)(a − b).",
+      "txt": "Faktoriseringen \\(a^2-b^2=(a+b)(a-b)\\).",
       "ratt": false,
       "kommentar": "Konjugatregeln är korrekt."
     },
     {
-      "txt": "Steget från 2b = b till 2 = 1.",
+      "txt": "Steget från \\(2b=b\\) till 2 = 1.",
       "ratt": false,
-      "kommentar": "Det är också division, med b, men felet har redan uppstått tidigare."
+      "kommentar": "Det är också division, med \\(b\\), men felet har redan uppstått tidigare."
     }
   ]
 },
@@ -54541,12 +54843,12 @@ window.BANKMATF1 = [
     {
       "txt": "Om \\(x^2=4\\), så är \\(x=2\\).",
       "ratt": false,
-      "kommentar": "Det är omvändningens negation, och den är falsk (x = −2)."
+      "kommentar": "Det är omvändningens negation, och den är falsk \\((x=-2)\\)."
     },
     {
       "txt": "Om \\(x\\ne2\\), så är \\(x^2\\ne4\\).",
       "ratt": false,
-      "kommentar": "Det är omvändningen, och den är falsk (x = −2)."
+      "kommentar": "Det är omvändningen, och den är falsk \\((x=-2)\\)."
     },
     {
       "txt": "Om \\(x^2\\ne4\\), så är \\(x=2\\).",
@@ -54609,7 +54911,7 @@ window.BANKMATF1 = [
     {
       "txt": "\\(q^2=2k^2\\)",
       "ratt": true,
-      "kommentar": "4k² = 2q² ger q² = 2k²."
+      "kommentar": "\\(4k^2=2q^2\\) ger \\(q^2=2k^2\\)."
     },
     {
       "txt": "\\(q^2=4k^2\\)",
@@ -54619,12 +54921,12 @@ window.BANKMATF1 = [
     {
       "txt": "\\(q^2=k^2\\)",
       "ratt": false,
-      "kommentar": "4k² = 2q² ger q² = 2k²."
+      "kommentar": "\\(4k^2=2q^2\\) ger \\(q^2=2k^2\\)."
     },
     {
       "txt": "\\(q^2=2k\\)",
       "ratt": false,
-      "kommentar": "k ska också kvadreras."
+      "kommentar": "\\(k\\) ska också kvadreras."
     }
   ]
 },
@@ -54790,7 +55092,7 @@ window.BANKMATF1 = [
   "typ": "välja lösning till y′ = 5y",
   "t": "<p>Vilken funktion är en lösning till \\(y'=5y\\)?</p>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera och jämför med 5y</p><div class=\"facit-matte\">\\[y=e^{5x}\\ \\Rightarrow\\ y'=5e^{5x}=5y\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=e^{5x}\\)</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera och jämför med \\(5y\\)</p><div class=\"facit-matte\">\\[y=e^{5x}\\ \\Rightarrow\\ y'=5e^{5x}=5y\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=e^{5x}\\)</p></div>",
   "familj": "Tolka y' = ky i grafer och sammanhang",
   "formaga": [
     "begrepp"
@@ -54809,22 +55111,22 @@ window.BANKMATF1 = [
     {
       "txt": "\\(y=5e^{x}\\)",
       "ratt": false,
-      "kommentar": "Då är y′ = 5eˣ = y, inte 5y."
+      "kommentar": "Då är \\(y^{\\prime}=5e^x=y\\), inte \\(5y\\)."
     },
     {
       "txt": "\\(y=e^{x/5}\\)",
       "ratt": false,
-      "kommentar": "Då blir derivatan y/5."
+      "kommentar": "Då blir derivatan \\(y/5\\)."
     },
     {
       "txt": "\\(y=e^{5x}\\)",
       "ratt": true,
-      "kommentar": "Derivatan är 5e⁵ˣ, alltså 5y."
+      "kommentar": "Derivatan är \\(5e^{5x}\\), alltså \\(5y\\)."
     },
     {
       "txt": "\\(y=x^{5}\\)",
       "ratt": false,
-      "kommentar": "Derivatan 5x⁴ är inte 5x⁵."
+      "kommentar": "Derivatan \\(5x^4\\) är inte \\(5x^5\\)."
     }
   ]
 },
@@ -54938,7 +55240,7 @@ window.BANKMATF1 = [
   "typ": "välja kurva till y′ = −0,6y",
   "t": "<p>Kurvorna A, B och C börjar alla i \\((0,\\ 2)\\). En av dem är en lösning till \\(y'=-0{,}6y\\). Vilken?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\" role=\"img\" aria-label=\"Tre kurvor från (0, 2): A växer, B är vågrät och C avtar mot noll.\" style=\"width:100%;max-width:400px\"><rect x=\"1\" y=\"1\" width=\"398\" height=\"298\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"48.0\" y1=\"22\" x2=\"48.0\" y2=\"258\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"103.0\" y1=\"22\" x2=\"103.0\" y2=\"258\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"158.0\" y1=\"22\" x2=\"158.0\" y2=\"258\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"213.0\" y1=\"22\" x2=\"213.0\" y2=\"258\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"268.0\" y1=\"22\" x2=\"268.0\" y2=\"258\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"323.0\" y1=\"22\" x2=\"323.0\" y2=\"258\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"378.0\" y1=\"22\" x2=\"378.0\" y2=\"258\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"258.0\" x2=\"378\" y2=\"258.0\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"228.5\" x2=\"378\" y2=\"228.5\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"199.0\" x2=\"378\" y2=\"199.0\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"169.5\" x2=\"378\" y2=\"169.5\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"140.0\" x2=\"378\" y2=\"140.0\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"110.5\" x2=\"378\" y2=\"110.5\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"81.0\" x2=\"378\" y2=\"81.0\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"51.5\" x2=\"378\" y2=\"51.5\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"22.0\" x2=\"378\" y2=\"22.0\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"258.0\" x2=\"388\" y2=\"258.0\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><polygon points=\"392,258.0 382,253.0 382,263.0\" fill=\"#172b3a\"/><line x1=\"48.0\" y1=\"258\" x2=\"48.0\" y2=\"12\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><polygon points=\"48.0,8 43.0,18 53.0,18\" fill=\"#172b3a\"/><text x=\"390.0\" y=\"249.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"end\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">x</text><text x=\"56.0\" y=\"20.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">y</text><text x=\"42.0\" y=\"203.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">2</text><text x=\"42.0\" y=\"144.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">4</text><text x=\"42.0\" y=\"85.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">6</text><text x=\"42.0\" y=\"275.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">0</text><clipPath id=\"k3fa38af\"><rect x=\"48\" y=\"22\" width=\"330\" height=\"236\"/></clipPath><polyline clip-path=\"url(#k3fa38af)\" points=\"48.0,199.0 48.4,198.9 48.7,198.8 49.1,198.6 49.5,198.5 49.8,198.4 50.2,198.3 50.6,198.2 50.9,198.0 51.3,197.9 51.7,197.8 52.0,197.7 52.4,197.6 52.8,197.4 53.1,197.3 53.5,197.2 53.9,197.1 54.2,197.0 54.6,196.8 55.0,196.7 55.3,196.6 55.7,196.5 56.1,196.3 56.4,196.2 56.8,196.1 57.2,196.0 57.5,195.9 57.9,195.7 58.3,195.6 58.6,195.5 59.0,195.4 59.4,195.2 59.7,195.1 60.1,195.0 60.5,194.8 60.8,194.7 61.2,194.6 61.6,194.5 61.9,194.3 62.3,194.2 62.7,194.1 63.0,194.0 63.4,193.8 63.8,193.7 64.1,193.6 64.5,193.4 64.9,193.3 65.2,193.2 65.6,193.1 66.0,192.9 66.3,192.8 66.7,192.7 67.1,192.5 67.4,192.4 67.8,192.3 68.2,192.1 68.5,192.0 68.9,191.9 69.3,191.7 69.6,191.6 70.0,191.5 70.4,191.3 70.7,191.2 71.1,191.1 71.5,190.9 71.8,190.8 72.2,190.7 72.6,190.5 72.9,190.4 73.3,190.3 73.7,190.1 74.0,190.0 74.4,189.9 74.8,189.7 75.1,189.6 75.5,189.5 75.9,189.3 76.2,189.2 76.6,189.0 77.0,188.9 77.3,188.8 77.7,188.6 78.1,188.5 78.4,188.3 78.8,188.2 79.2,188.1 79.5,187.9 79.9,187.8 80.3,187.6 80.6,187.5 81.0,187.4 81.4,187.2 81.7,187.1 82.1,186.9 82.5,186.8 82.8,186.7 83.2,186.5 83.6,186.4 83.9,186.2 84.3,186.1 84.7,185.9 85.0,185.8 85.4,185.6 85.8,185.5 86.1,185.4 86.5,185.2 86.9,185.1 87.2,184.9 87.6,184.8 88.0,184.6 88.3,184.5 88.7,184.3 89.1,184.2 89.4,184.0 89.8,183.9 90.2,183.7 90.5,183.6 90.9,183.4 91.3,183.3 91.6,183.1 92.0,183.0 92.4,182.8 92.7,182.7 93.1,182.5 93.5,182.4 93.8,182.2 94.2,182.1 94.6,181.9 94.9,181.8 95.3,181.6 95.7,181.5 96.0,181.3 96.4,181.2 96.8,181.0 97.1,180.9 97.5,180.7 97.9,180.6 98.2,180.4 98.6,180.2 99.0,180.1 99.3,179.9 99.7,179.8 100.1,179.6 100.4,179.5 100.8,179.3 101.2,179.2 101.5,179.0 101.9,178.8 102.3,178.7 102.6,178.5 103.0,178.4 103.4,178.2 103.7,178.0 104.1,177.9 104.5,177.7 104.8,177.6 105.2,177.4 105.6,177.2 105.9,177.1 106.3,176.9 106.7,176.7 107.0,176.6 107.4,176.4 107.8,176.3 108.1,176.1 108.5,175.9 108.9,175.8 109.2,175.6 109.6,175.4 110.0,175.3 110.3,175.1 110.7,174.9 111.1,174.8 111.4,174.6 111.8,174.4 112.2,174.3 112.5,174.1 112.9,173.9 113.3,173.8 113.6,173.6 114.0,173.4 114.4,173.3 114.7,173.1 115.1,172.9 115.5,172.8 115.8,172.6 116.2,172.4 116.6,172.2 116.9,172.1 117.3,171.9 117.7,171.7 118.0,171.6 118.4,171.4 118.8,171.2 119.1,171.0 119.5,170.9 119.9,170.7 120.2,170.5 120.6,170.3 121.0,170.2 121.3,170.0 121.7,169.8 122.1,169.6 122.4,169.5 122.8,169.3 123.2,169.1 123.5,168.9 123.9,168.7 124.3,168.6 124.6,168.4 125.0,168.2 125.4,168.0 125.7,167.8 126.1,167.7 126.5,167.5 126.8,167.3 127.2,167.1 127.6,166.9 127.9,166.8 128.3,166.6 128.7,166.4 129.0,166.2 129.4,166.0 129.8,165.8 130.1,165.7 130.5,165.5 130.9,165.3 131.2,165.1 131.6,164.9 132.0,164.7 132.3,164.5 132.7,164.4 133.1,164.2 133.4,164.0 133.8,163.8 134.2,163.6 134.5,163.4 134.9,163.2 135.3,163.0 135.6,162.8 136.0,162.7 136.4,162.5 136.7,162.3 137.1,162.1 137.5,161.9 137.8,161.7 138.2,161.5 138.6,161.3 138.9,161.1 139.3,160.9 139.7,160.7 140.0,160.5 140.4,160.3 140.8,160.1 141.1,159.9 141.5,159.7 141.9,159.6 142.2,159.4 142.6,159.2 143.0,159.0 143.3,158.8 143.7,158.6 144.1,158.4 144.4,158.2 144.8,158.0 145.2,157.8 145.5,157.6 145.9,157.4 146.3,157.2 146.6,157.0 147.0,156.8 147.4,156.6 147.7,156.3 148.1,156.1 148.5,155.9 148.8,155.7 149.2,155.5 149.6,155.3 149.9,155.1 150.3,154.9 150.7,154.7 151.0,154.5 151.4,154.3 151.8,154.1 152.1,153.9 152.5,153.7 152.9,153.5 153.2,153.3 153.6,153.0 154.0,152.8 154.3,152.6 154.7,152.4 155.1,152.2 155.4,152.0 155.8,151.8 156.2,151.6 156.5,151.4 156.9,151.1 157.3,150.9 157.6,150.7 158.0,150.5 158.4,150.3 158.7,150.1 159.1,149.8 159.5,149.6 159.8,149.4 160.2,149.2 160.6,149.0 160.9,148.8 161.3,148.5 161.7,148.3 162.0,148.1 162.4,147.9 162.8,147.7 163.1,147.4 163.5,147.2 163.9,147.0 164.2,146.8 164.6,146.6 165.0,146.3 165.3,146.1 165.7,145.9 166.1,145.7 166.4,145.4 166.8,145.2 167.2,145.0 167.5,144.8 167.9,144.5 168.3,144.3 168.6,144.1 169.0,143.8 169.4,143.6 169.7,143.4 170.1,143.2 170.5,142.9 170.8,142.7 171.2,142.5 171.6,142.2 171.9,142.0 172.3,141.8 172.7,141.5 173.0,141.3 173.4,141.1 173.8,140.8 174.1,140.6 174.5,140.4 174.9,140.1 175.2,139.9 175.6,139.7 176.0,139.4 176.3,139.2 176.7,139.0 177.1,138.7 177.4,138.5 177.8,138.2 178.2,138.0 178.5,137.8 178.9,137.5 179.3,137.3 179.6,137.0 180.0,136.8 180.4,136.5 180.7,136.3 181.1,136.1 181.5,135.8 181.8,135.6 182.2,135.3 182.6,135.1 182.9,134.8 183.3,134.6 183.7,134.3 184.0,134.1 184.4,133.8 184.8,133.6 185.1,133.3 185.5,133.1 185.9,132.8 186.2,132.6 186.6,132.3 187.0,132.1 187.3,131.8 187.7,131.6 188.1,131.3 188.4,131.1 188.8,130.8 189.2,130.6 189.5,130.3 189.9,130.1 190.3,129.8 190.6,129.6 191.0,129.3 191.4,129.0 191.7,128.8 192.1,128.5 192.5,128.3 192.8,128.0 193.2,127.7 193.6,127.5 193.9,127.2 194.3,127.0 194.7,126.7 195.0,126.4 195.4,126.2 195.8,125.9 196.1,125.6 196.5,125.4 196.9,125.1 197.2,124.8 197.6,124.6 198.0,124.3 198.3,124.0 198.7,123.8 199.1,123.5 199.4,123.2 199.8,123.0 200.2,122.7 200.5,122.4 200.9,122.2 201.3,121.9 201.6,121.6 202.0,121.3 202.4,121.1 202.7,120.8 203.1,120.5 203.5,120.2 203.8,120.0 204.2,119.7 204.6,119.4 204.9,119.1 205.3,118.9 205.7,118.6 206.0,118.3 206.4,118.0 206.8,117.7 207.1,117.5 207.5,117.2 207.9,116.9 208.2,116.6 208.6,116.3 209.0,116.0 209.3,115.8 209.7,115.5 210.1,115.2 210.4,114.9 210.8,114.6 211.2,114.3 211.5,114.0 211.9,113.8 212.3,113.5 212.6,113.2 213.0,112.9 213.4,112.6 213.7,112.3 214.1,112.0 214.5,111.7 214.8,111.4 215.2,111.1 215.6,110.8 215.9,110.5 216.3,110.2 216.7,110.0 217.0,109.7 217.4,109.4 217.8,109.1 218.1,108.8 218.5,108.5 218.9,108.2 219.2,107.9 219.6,107.6 220.0,107.3 220.3,107.0 220.7,106.7 221.1,106.4 221.4,106.1 221.8,105.7 222.2,105.4 222.5,105.1 222.9,104.8 223.3,104.5 223.6,104.2 224.0,103.9 224.4,103.6 224.7,103.3 225.1,103.0 225.5,102.7 225.8,102.4 226.2,102.0 226.6,101.7 226.9,101.4 227.3,101.1 227.7,100.8 228.0,100.5 228.4,100.2 228.8,99.9 229.1,99.5 229.5,99.2 229.9,98.9 230.2,98.6 230.6,98.3 231.0,97.9 231.3,97.6 231.7,97.3 232.1,97.0 232.4,96.7 232.8,96.3 233.2,96.0 233.5,95.7 233.9,95.4 234.3,95.0 234.6,94.7 235.0,94.4 235.4,94.1 235.7,93.7 236.1,93.4 236.5,93.1 236.8,92.7 237.2,92.4 237.6,92.1 237.9,91.7 238.3,91.4 238.7,91.1 239.0,90.7 239.4,90.4 239.8,90.1 240.1,89.7 240.5,89.4 240.9,89.1 241.2,88.7 241.6,88.4 242.0,88.0 242.3,87.7 242.7,87.4 243.1,87.0 243.4,86.7 243.8,86.3 244.2,86.0 244.5,85.6 244.9,85.3 245.3,85.0 245.6,84.6 246.0,84.3 246.4,83.9 246.7,83.6 247.1,83.2 247.5,82.9 247.8,82.5 248.2,82.2 248.6,81.8 248.9,81.5 249.3,81.1 249.7,80.8 250.0,80.4 250.4,80.0 250.8,79.7 251.1,79.3 251.5,79.0 251.9,78.6 252.2,78.3 252.6,77.9 253.0,77.5 253.3,77.2 253.7,76.8 254.1,76.4 254.4,76.1 254.8,75.7 255.2,75.4 255.5,75.0 255.9,74.6 256.3,74.3 256.6,73.9 257.0,73.5 257.4,73.2 257.7,72.8 258.1,72.4 258.5,72.0 258.8,71.7 259.2,71.3 259.6,70.9 259.9,70.5 260.3,70.2 260.7,69.8 261.0,69.4 261.4,69.0 261.8,68.7 262.1,68.3 262.5,67.9 262.9,67.5 263.2,67.1 263.6,66.8 264.0,66.4 264.3,66.0 264.7,65.6 265.1,65.2 265.4,64.8 265.8,64.4 266.2,64.1 266.5,63.7 266.9,63.3 267.3,62.9 267.6,62.5 268.0,62.1 268.4,61.7 268.7,61.3 269.1,60.9 269.5,60.5 269.8,60.1 270.2,59.7 270.6,59.4 270.9,59.0 271.3,58.6 271.7,58.2 272.0,57.8 272.4,57.4 272.8,57.0 273.1,56.6 273.5,56.1 273.9,55.7 274.2,55.3 274.6,54.9 275.0,54.5 275.3,54.1 275.7,53.7 276.1,53.3 276.4,52.9 276.8,52.5 277.2,52.1 277.5,51.7 277.9,51.2 278.3,50.8 278.6,50.4 279.0,50.0 279.4,49.6 279.7,49.2 280.1,48.7 280.5,48.3 280.8,47.9 281.2,47.5 281.6,47.1 281.9,46.6 282.3,46.2 282.7,45.8 283.0,45.4 283.4,44.9 283.8,44.5 284.1,44.1 284.5,43.7 284.9,43.2 285.2,42.8 285.6,42.4 286.0,41.9 286.3,41.5 286.7,41.1 287.1,40.6 287.4,40.2 287.8,39.8 288.2,39.3 288.5,38.9 288.9,38.5 289.3,38.0 289.6,37.6 290.0,37.1 290.4,36.7 290.7,36.3 291.1,35.8 291.5,35.4 291.8,34.9 292.2,34.5 292.6,34.0 292.9,33.6 293.3,33.1 293.7,32.7 294.0,32.2 294.4,31.8 294.8,31.3 295.1,30.9 295.5,30.4 295.9,30.0 296.2,29.5 296.6,29.0 297.0,28.6 297.3,28.1 297.7,27.7 298.1,27.2 298.4,26.7 298.8,26.3 299.2,25.8 299.5,25.3 299.9,24.9 300.3,24.4 300.6,23.9 301.0,23.5 301.4,23.0 301.7,22.5 302.1,22.1 302.5,21.6 302.8,21.1 303.2,20.6 303.6,20.2 303.9,19.7 304.3,19.2 304.7,18.7 305.0,18.3 305.4,17.8 305.8,17.3 306.1,16.8 306.5,16.3 306.9,15.9 307.2,15.4 307.6,14.9 308.0,14.4 378.0,14.0\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"3\"/><polyline clip-path=\"url(#k3fa38af)\" points=\"48.0,199.0 48.4,199.0 48.7,199.0 49.1,199.0 49.5,199.0 49.8,199.0 50.2,199.0 50.6,199.0 50.9,199.0 51.3,199.0 51.7,199.0 52.0,199.0 52.4,199.0 52.8,199.0 53.1,199.0 53.5,199.0 53.9,199.0 54.2,199.0 54.6,199.0 55.0,199.0 55.3,199.0 55.7,199.0 56.1,199.0 56.4,199.0 56.8,199.0 57.2,199.0 57.5,199.0 57.9,199.0 58.3,199.0 58.6,199.0 59.0,199.0 59.4,199.0 59.7,199.0 60.1,199.0 60.5,199.0 60.8,199.0 61.2,199.0 61.6,199.0 61.9,199.0 62.3,199.0 62.7,199.0 63.0,199.0 63.4,199.0 63.8,199.0 64.1,199.0 64.5,199.0 64.9,199.0 65.2,199.0 65.6,199.0 66.0,199.0 66.3,199.0 66.7,199.0 67.1,199.0 67.4,199.0 67.8,199.0 68.2,199.0 68.5,199.0 68.9,199.0 69.3,199.0 69.6,199.0 70.0,199.0 70.4,199.0 70.7,199.0 71.1,199.0 71.5,199.0 71.8,199.0 72.2,199.0 72.6,199.0 72.9,199.0 73.3,199.0 73.7,199.0 74.0,199.0 74.4,199.0 74.8,199.0 75.1,199.0 75.5,199.0 75.9,199.0 76.2,199.0 76.6,199.0 77.0,199.0 77.3,199.0 77.7,199.0 78.1,199.0 78.4,199.0 78.8,199.0 79.2,199.0 79.5,199.0 79.9,199.0 80.3,199.0 80.6,199.0 81.0,199.0 81.4,199.0 81.7,199.0 82.1,199.0 82.5,199.0 82.8,199.0 83.2,199.0 83.6,199.0 83.9,199.0 84.3,199.0 84.7,199.0 85.0,199.0 85.4,199.0 85.8,199.0 86.1,199.0 86.5,199.0 86.9,199.0 87.2,199.0 87.6,199.0 88.0,199.0 88.3,199.0 88.7,199.0 89.1,199.0 89.4,199.0 89.8,199.0 90.2,199.0 90.5,199.0 90.9,199.0 91.3,199.0 91.6,199.0 92.0,199.0 92.4,199.0 92.7,199.0 93.1,199.0 93.5,199.0 93.8,199.0 94.2,199.0 94.6,199.0 94.9,199.0 95.3,199.0 95.7,199.0 96.0,199.0 96.4,199.0 96.8,199.0 97.1,199.0 97.5,199.0 97.9,199.0 98.2,199.0 98.6,199.0 99.0,199.0 99.3,199.0 99.7,199.0 100.1,199.0 100.4,199.0 100.8,199.0 101.2,199.0 101.5,199.0 101.9,199.0 102.3,199.0 102.6,199.0 103.0,199.0 103.4,199.0 103.7,199.0 104.1,199.0 104.5,199.0 104.8,199.0 105.2,199.0 105.6,199.0 105.9,199.0 106.3,199.0 106.7,199.0 107.0,199.0 107.4,199.0 107.8,199.0 108.1,199.0 108.5,199.0 108.9,199.0 109.2,199.0 109.6,199.0 110.0,199.0 110.3,199.0 110.7,199.0 111.1,199.0 111.4,199.0 111.8,199.0 112.2,199.0 112.5,199.0 112.9,199.0 113.3,199.0 113.6,199.0 114.0,199.0 114.4,199.0 114.7,199.0 115.1,199.0 115.5,199.0 115.8,199.0 116.2,199.0 116.6,199.0 116.9,199.0 117.3,199.0 117.7,199.0 118.0,199.0 118.4,199.0 118.8,199.0 119.1,199.0 119.5,199.0 119.9,199.0 120.2,199.0 120.6,199.0 121.0,199.0 121.3,199.0 121.7,199.0 122.1,199.0 122.4,199.0 122.8,199.0 123.2,199.0 123.5,199.0 123.9,199.0 124.3,199.0 124.6,199.0 125.0,199.0 125.4,199.0 125.7,199.0 126.1,199.0 126.5,199.0 126.8,199.0 127.2,199.0 127.6,199.0 127.9,199.0 128.3,199.0 128.7,199.0 129.0,199.0 129.4,199.0 129.8,199.0 130.1,199.0 130.5,199.0 130.9,199.0 131.2,199.0 131.6,199.0 132.0,199.0 132.3,199.0 132.7,199.0 133.1,199.0 133.4,199.0 133.8,199.0 134.2,199.0 134.5,199.0 134.9,199.0 135.3,199.0 135.6,199.0 136.0,199.0 136.4,199.0 136.7,199.0 137.1,199.0 137.5,199.0 137.8,199.0 138.2,199.0 138.6,199.0 138.9,199.0 139.3,199.0 139.7,199.0 140.0,199.0 140.4,199.0 140.8,199.0 141.1,199.0 141.5,199.0 141.9,199.0 142.2,199.0 142.6,199.0 143.0,199.0 143.3,199.0 143.7,199.0 144.1,199.0 144.4,199.0 144.8,199.0 145.2,199.0 145.5,199.0 145.9,199.0 146.3,199.0 146.6,199.0 147.0,199.0 147.4,199.0 147.7,199.0 148.1,199.0 148.5,199.0 148.8,199.0 149.2,199.0 149.6,199.0 149.9,199.0 150.3,199.0 150.7,199.0 151.0,199.0 151.4,199.0 151.8,199.0 152.1,199.0 152.5,199.0 152.9,199.0 153.2,199.0 153.6,199.0 154.0,199.0 154.3,199.0 154.7,199.0 155.1,199.0 155.4,199.0 155.8,199.0 156.2,199.0 156.5,199.0 156.9,199.0 157.3,199.0 157.6,199.0 158.0,199.0 158.4,199.0 158.7,199.0 159.1,199.0 159.5,199.0 159.8,199.0 160.2,199.0 160.6,199.0 160.9,199.0 161.3,199.0 161.7,199.0 162.0,199.0 162.4,199.0 162.8,199.0 163.1,199.0 163.5,199.0 163.9,199.0 164.2,199.0 164.6,199.0 165.0,199.0 165.3,199.0 165.7,199.0 166.1,199.0 166.4,199.0 166.8,199.0 167.2,199.0 167.5,199.0 167.9,199.0 168.3,199.0 168.6,199.0 169.0,199.0 169.4,199.0 169.7,199.0 170.1,199.0 170.5,199.0 170.8,199.0 171.2,199.0 171.6,199.0 171.9,199.0 172.3,199.0 172.7,199.0 173.0,199.0 173.4,199.0 173.8,199.0 174.1,199.0 174.5,199.0 174.9,199.0 175.2,199.0 175.6,199.0 176.0,199.0 176.3,199.0 176.7,199.0 177.1,199.0 177.4,199.0 177.8,199.0 178.2,199.0 178.5,199.0 178.9,199.0 179.3,199.0 179.6,199.0 180.0,199.0 180.4,199.0 180.7,199.0 181.1,199.0 181.5,199.0 181.8,199.0 182.2,199.0 182.6,199.0 182.9,199.0 183.3,199.0 183.7,199.0 184.0,199.0 184.4,199.0 184.8,199.0 185.1,199.0 185.5,199.0 185.9,199.0 186.2,199.0 186.6,199.0 187.0,199.0 187.3,199.0 187.7,199.0 188.1,199.0 188.4,199.0 188.8,199.0 189.2,199.0 189.5,199.0 189.9,199.0 190.3,199.0 190.6,199.0 191.0,199.0 191.4,199.0 191.7,199.0 192.1,199.0 192.5,199.0 192.8,199.0 193.2,199.0 193.6,199.0 193.9,199.0 194.3,199.0 194.7,199.0 195.0,199.0 195.4,199.0 195.8,199.0 196.1,199.0 196.5,199.0 196.9,199.0 197.2,199.0 197.6,199.0 198.0,199.0 198.3,199.0 198.7,199.0 199.1,199.0 199.4,199.0 199.8,199.0 200.2,199.0 200.5,199.0 200.9,199.0 201.3,199.0 201.6,199.0 202.0,199.0 202.4,199.0 202.7,199.0 203.1,199.0 203.5,199.0 203.8,199.0 204.2,199.0 204.6,199.0 204.9,199.0 205.3,199.0 205.7,199.0 206.0,199.0 206.4,199.0 206.8,199.0 207.1,199.0 207.5,199.0 207.9,199.0 208.2,199.0 208.6,199.0 209.0,199.0 209.3,199.0 209.7,199.0 210.1,199.0 210.4,199.0 210.8,199.0 211.2,199.0 211.5,199.0 211.9,199.0 212.3,199.0 212.6,199.0 213.0,199.0 213.4,199.0 213.7,199.0 214.1,199.0 214.5,199.0 214.8,199.0 215.2,199.0 215.6,199.0 215.9,199.0 216.3,199.0 216.7,199.0 217.0,199.0 217.4,199.0 217.8,199.0 218.1,199.0 218.5,199.0 218.9,199.0 219.2,199.0 219.6,199.0 220.0,199.0 220.3,199.0 220.7,199.0 221.1,199.0 221.4,199.0 221.8,199.0 222.2,199.0 222.5,199.0 222.9,199.0 223.3,199.0 223.6,199.0 224.0,199.0 224.4,199.0 224.7,199.0 225.1,199.0 225.5,199.0 225.8,199.0 226.2,199.0 226.6,199.0 226.9,199.0 227.3,199.0 227.7,199.0 228.0,199.0 228.4,199.0 228.8,199.0 229.1,199.0 229.5,199.0 229.9,199.0 230.2,199.0 230.6,199.0 231.0,199.0 231.3,199.0 231.7,199.0 232.1,199.0 232.4,199.0 232.8,199.0 233.2,199.0 233.5,199.0 233.9,199.0 234.3,199.0 234.6,199.0 235.0,199.0 235.4,199.0 235.7,199.0 236.1,199.0 236.5,199.0 236.8,199.0 237.2,199.0 237.6,199.0 237.9,199.0 238.3,199.0 238.7,199.0 239.0,199.0 239.4,199.0 239.8,199.0 240.1,199.0 240.5,199.0 240.9,199.0 241.2,199.0 241.6,199.0 242.0,199.0 242.3,199.0 242.7,199.0 243.1,199.0 243.4,199.0 243.8,199.0 244.2,199.0 244.5,199.0 244.9,199.0 245.3,199.0 245.6,199.0 246.0,199.0 246.4,199.0 246.7,199.0 247.1,199.0 247.5,199.0 247.8,199.0 248.2,199.0 248.6,199.0 248.9,199.0 249.3,199.0 249.7,199.0 250.0,199.0 250.4,199.0 250.8,199.0 251.1,199.0 251.5,199.0 251.9,199.0 252.2,199.0 252.6,199.0 253.0,199.0 253.3,199.0 253.7,199.0 254.1,199.0 254.4,199.0 254.8,199.0 255.2,199.0 255.5,199.0 255.9,199.0 256.3,199.0 256.6,199.0 257.0,199.0 257.4,199.0 257.7,199.0 258.1,199.0 258.5,199.0 258.8,199.0 259.2,199.0 259.6,199.0 259.9,199.0 260.3,199.0 260.7,199.0 261.0,199.0 261.4,199.0 261.8,199.0 262.1,199.0 262.5,199.0 262.9,199.0 263.2,199.0 263.6,199.0 264.0,199.0 264.3,199.0 264.7,199.0 265.1,199.0 265.4,199.0 265.8,199.0 266.2,199.0 266.5,199.0 266.9,199.0 267.3,199.0 267.6,199.0 268.0,199.0 268.4,199.0 268.7,199.0 269.1,199.0 269.5,199.0 269.8,199.0 270.2,199.0 270.6,199.0 270.9,199.0 271.3,199.0 271.7,199.0 272.0,199.0 272.4,199.0 272.8,199.0 273.1,199.0 273.5,199.0 273.9,199.0 274.2,199.0 274.6,199.0 275.0,199.0 275.3,199.0 275.7,199.0 276.1,199.0 276.4,199.0 276.8,199.0 277.2,199.0 277.5,199.0 277.9,199.0 278.3,199.0 278.6,199.0 279.0,199.0 279.4,199.0 279.7,199.0 280.1,199.0 280.5,199.0 280.8,199.0 281.2,199.0 281.6,199.0 281.9,199.0 282.3,199.0 282.7,199.0 283.0,199.0 283.4,199.0 283.8,199.0 284.1,199.0 284.5,199.0 284.9,199.0 285.2,199.0 285.6,199.0 286.0,199.0 286.3,199.0 286.7,199.0 287.1,199.0 287.4,199.0 287.8,199.0 288.2,199.0 288.5,199.0 288.9,199.0 289.3,199.0 289.6,199.0 290.0,199.0 290.4,199.0 290.7,199.0 291.1,199.0 291.5,199.0 291.8,199.0 292.2,199.0 292.6,199.0 292.9,199.0 293.3,199.0 293.7,199.0 294.0,199.0 294.4,199.0 294.8,199.0 295.1,199.0 295.5,199.0 295.9,199.0 296.2,199.0 296.6,199.0 297.0,199.0 297.3,199.0 297.7,199.0 298.1,199.0 298.4,199.0 298.8,199.0 299.2,199.0 299.5,199.0 299.9,199.0 300.3,199.0 300.6,199.0 301.0,199.0 301.4,199.0 301.7,199.0 302.1,199.0 302.5,199.0 302.8,199.0 303.2,199.0 303.6,199.0 303.9,199.0 304.3,199.0 304.7,199.0 305.0,199.0 305.4,199.0 305.8,199.0 306.1,199.0 306.5,199.0 306.9,199.0 307.2,199.0 307.6,199.0 308.0,199.0 308.3,199.0 308.7,199.0 309.1,199.0 309.4,199.0 309.8,199.0 310.2,199.0 310.5,199.0 310.9,199.0 311.3,199.0 311.6,199.0 312.0,199.0 312.4,199.0 312.7,199.0 313.1,199.0 313.5,199.0 313.8,199.0 314.2,199.0 314.6,199.0 314.9,199.0 315.3,199.0 315.7,199.0 316.0,199.0 316.4,199.0 316.8,199.0 317.1,199.0 317.5,199.0 317.9,199.0 318.2,199.0 318.6,199.0 319.0,199.0 319.3,199.0 319.7,199.0 320.1,199.0 320.4,199.0 320.8,199.0 321.2,199.0 321.5,199.0 321.9,199.0 322.3,199.0 322.6,199.0 323.0,199.0 323.4,199.0 323.7,199.0 324.1,199.0 324.5,199.0 324.8,199.0 325.2,199.0 325.6,199.0 325.9,199.0 326.3,199.0 326.7,199.0 327.0,199.0 327.4,199.0 327.8,199.0 328.1,199.0 328.5,199.0 328.9,199.0 329.2,199.0 329.6,199.0 330.0,199.0 330.3,199.0 330.7,199.0 331.1,199.0 331.4,199.0 331.8,199.0 332.2,199.0 332.5,199.0 332.9,199.0 333.3,199.0 333.6,199.0 334.0,199.0 334.4,199.0 334.7,199.0 335.1,199.0 335.5,199.0 335.8,199.0 336.2,199.0 336.6,199.0 336.9,199.0 337.3,199.0 337.7,199.0 338.0,199.0 338.4,199.0 338.8,199.0 339.1,199.0 339.5,199.0 339.9,199.0 340.2,199.0 340.6,199.0 341.0,199.0 341.3,199.0 341.7,199.0 342.1,199.0 342.4,199.0 342.8,199.0 343.2,199.0 343.5,199.0 343.9,199.0 344.3,199.0 344.6,199.0 345.0,199.0 345.4,199.0 345.7,199.0 346.1,199.0 346.5,199.0 346.8,199.0 347.2,199.0 347.6,199.0 347.9,199.0 348.3,199.0 348.7,199.0 349.0,199.0 349.4,199.0 349.8,199.0 350.1,199.0 350.5,199.0 350.9,199.0 351.2,199.0 351.6,199.0 352.0,199.0 352.3,199.0 352.7,199.0 353.1,199.0 353.4,199.0 353.8,199.0 354.2,199.0 354.5,199.0 354.9,199.0 355.3,199.0 355.6,199.0 356.0,199.0 356.4,199.0 356.7,199.0 357.1,199.0 357.5,199.0 357.8,199.0 358.2,199.0 358.6,199.0 358.9,199.0 359.3,199.0 359.7,199.0 360.0,199.0 360.4,199.0 360.8,199.0 361.1,199.0 361.5,199.0 361.9,199.0 362.2,199.0 362.6,199.0 363.0,199.0 363.3,199.0 363.7,199.0 364.1,199.0 364.4,199.0 364.8,199.0 365.2,199.0 365.5,199.0 365.9,199.0 366.3,199.0 366.6,199.0 367.0,199.0 367.4,199.0 367.7,199.0 368.1,199.0 368.5,199.0 368.8,199.0 369.2,199.0 369.6,199.0 369.9,199.0 370.3,199.0 370.7,199.0 371.0,199.0 371.4,199.0 371.8,199.0 372.1,199.0 372.5,199.0 372.9,199.0 373.2,199.0 373.6,199.0 374.0,199.0 374.3,199.0 374.7,199.0 375.1,199.0 375.4,199.0 375.8,199.0 376.2,199.0 376.5,199.0 376.9,199.0 377.3,199.0 377.6,199.0 378.0,199.0\" fill=\"none\" stroke=\"#2e8b57\" stroke-width=\"3\"/><polyline clip-path=\"url(#k3fa38af)\" points=\"48.0,199.0 48.4,199.1 48.7,199.2 49.1,199.4 49.5,199.5 49.8,199.6 50.2,199.7 50.6,199.8 50.9,199.9 51.3,200.1 51.7,200.2 52.0,200.3 52.4,200.4 52.8,200.5 53.1,200.6 53.5,200.7 53.9,200.9 54.2,201.0 54.6,201.1 55.0,201.2 55.3,201.3 55.7,201.4 56.1,201.5 56.4,201.7 56.8,201.8 57.2,201.9 57.5,202.0 57.9,202.1 58.3,202.2 58.6,202.3 59.0,202.4 59.4,202.5 59.7,202.7 60.1,202.8 60.5,202.9 60.8,203.0 61.2,203.1 61.6,203.2 61.9,203.3 62.3,203.4 62.7,203.5 63.0,203.6 63.4,203.8 63.8,203.9 64.1,204.0 64.5,204.1 64.9,204.2 65.2,204.3 65.6,204.4 66.0,204.5 66.3,204.6 66.7,204.7 67.1,204.8 67.4,204.9 67.8,205.0 68.2,205.1 68.5,205.3 68.9,205.4 69.3,205.5 69.6,205.6 70.0,205.7 70.4,205.8 70.7,205.9 71.1,206.0 71.5,206.1 71.8,206.2 72.2,206.3 72.6,206.4 72.9,206.5 73.3,206.6 73.7,206.7 74.0,206.8 74.4,206.9 74.8,207.0 75.1,207.1 75.5,207.2 75.9,207.3 76.2,207.4 76.6,207.5 77.0,207.6 77.3,207.7 77.7,207.8 78.1,207.9 78.4,208.0 78.8,208.1 79.2,208.2 79.5,208.3 79.9,208.4 80.3,208.5 80.6,208.6 81.0,208.7 81.4,208.8 81.7,208.9 82.1,209.0 82.5,209.1 82.8,209.2 83.2,209.3 83.6,209.4 83.9,209.5 84.3,209.6 84.7,209.7 85.0,209.8 85.4,209.9 85.8,210.0 86.1,210.1 86.5,210.2 86.9,210.3 87.2,210.4 87.6,210.5 88.0,210.6 88.3,210.7 88.7,210.7 89.1,210.8 89.4,210.9 89.8,211.0 90.2,211.1 90.5,211.2 90.9,211.3 91.3,211.4 91.6,211.5 92.0,211.6 92.4,211.7 92.7,211.8 93.1,211.9 93.5,212.0 93.8,212.1 94.2,212.1 94.6,212.2 94.9,212.3 95.3,212.4 95.7,212.5 96.0,212.6 96.4,212.7 96.8,212.8 97.1,212.9 97.5,213.0 97.9,213.1 98.2,213.1 98.6,213.2 99.0,213.3 99.3,213.4 99.7,213.5 100.1,213.6 100.4,213.7 100.8,213.8 101.2,213.9 101.5,213.9 101.9,214.0 102.3,214.1 102.6,214.2 103.0,214.3 103.4,214.4 103.7,214.5 104.1,214.6 104.5,214.6 104.8,214.7 105.2,214.8 105.6,214.9 105.9,215.0 106.3,215.1 106.7,215.2 107.0,215.2 107.4,215.3 107.8,215.4 108.1,215.5 108.5,215.6 108.9,215.7 109.2,215.8 109.6,215.8 110.0,215.9 110.3,216.0 110.7,216.1 111.1,216.2 111.4,216.3 111.8,216.3 112.2,216.4 112.5,216.5 112.9,216.6 113.3,216.7 113.6,216.8 114.0,216.8 114.4,216.9 114.7,217.0 115.1,217.1 115.5,217.2 115.8,217.2 116.2,217.3 116.6,217.4 116.9,217.5 117.3,217.6 117.7,217.7 118.0,217.7 118.4,217.8 118.8,217.9 119.1,218.0 119.5,218.1 119.9,218.1 120.2,218.2 120.6,218.3 121.0,218.4 121.3,218.5 121.7,218.5 122.1,218.6 122.4,218.7 122.8,218.8 123.2,218.8 123.5,218.9 123.9,219.0 124.3,219.1 124.6,219.2 125.0,219.2 125.4,219.3 125.7,219.4 126.1,219.5 126.5,219.5 126.8,219.6 127.2,219.7 127.6,219.8 127.9,219.8 128.3,219.9 128.7,220.0 129.0,220.1 129.4,220.2 129.8,220.2 130.1,220.3 130.5,220.4 130.9,220.5 131.2,220.5 131.6,220.6 132.0,220.7 132.3,220.8 132.7,220.8 133.1,220.9 133.4,221.0 133.8,221.1 134.2,221.1 134.5,221.2 134.9,221.3 135.3,221.3 135.6,221.4 136.0,221.5 136.4,221.6 136.7,221.6 137.1,221.7 137.5,221.8 137.8,221.9 138.2,221.9 138.6,222.0 138.9,222.1 139.3,222.1 139.7,222.2 140.0,222.3 140.4,222.4 140.8,222.4 141.1,222.5 141.5,222.6 141.9,222.6 142.2,222.7 142.6,222.8 143.0,222.9 143.3,222.9 143.7,223.0 144.1,223.1 144.4,223.1 144.8,223.2 145.2,223.3 145.5,223.3 145.9,223.4 146.3,223.5 146.6,223.5 147.0,223.6 147.4,223.7 147.7,223.8 148.1,223.8 148.5,223.9 148.8,224.0 149.2,224.0 149.6,224.1 149.9,224.2 150.3,224.2 150.7,224.3 151.0,224.4 151.4,224.4 151.8,224.5 152.1,224.6 152.5,224.6 152.9,224.7 153.2,224.8 153.6,224.8 154.0,224.9 154.3,225.0 154.7,225.0 155.1,225.1 155.4,225.2 155.8,225.2 156.2,225.3 156.5,225.4 156.9,225.4 157.3,225.5 157.6,225.6 158.0,225.6 158.4,225.7 158.7,225.7 159.1,225.8 159.5,225.9 159.8,225.9 160.2,226.0 160.6,226.1 160.9,226.1 161.3,226.2 161.7,226.3 162.0,226.3 162.4,226.4 162.8,226.5 163.1,226.5 163.5,226.6 163.9,226.6 164.2,226.7 164.6,226.8 165.0,226.8 165.3,226.9 165.7,227.0 166.1,227.0 166.4,227.1 166.8,227.1 167.2,227.2 167.5,227.3 167.9,227.3 168.3,227.4 168.6,227.4 169.0,227.5 169.4,227.6 169.7,227.6 170.1,227.7 170.5,227.7 170.8,227.8 171.2,227.9 171.6,227.9 171.9,228.0 172.3,228.0 172.7,228.1 173.0,228.2 173.4,228.2 173.8,228.3 174.1,228.3 174.5,228.4 174.9,228.5 175.2,228.5 175.6,228.6 176.0,228.6 176.3,228.7 176.7,228.8 177.1,228.8 177.4,228.9 177.8,228.9 178.2,229.0 178.5,229.1 178.9,229.1 179.3,229.2 179.6,229.2 180.0,229.3 180.4,229.3 180.7,229.4 181.1,229.5 181.5,229.5 181.8,229.6 182.2,229.6 182.6,229.7 182.9,229.7 183.3,229.8 183.7,229.9 184.0,229.9 184.4,230.0 184.8,230.0 185.1,230.1 185.5,230.1 185.9,230.2 186.2,230.2 186.6,230.3 187.0,230.4 187.3,230.4 187.7,230.5 188.1,230.5 188.4,230.6 188.8,230.6 189.2,230.7 189.5,230.7 189.9,230.8 190.3,230.8 190.6,230.9 191.0,231.0 191.4,231.0 191.7,231.1 192.1,231.1 192.5,231.2 192.8,231.2 193.2,231.3 193.6,231.3 193.9,231.4 194.3,231.4 194.7,231.5 195.0,231.5 195.4,231.6 195.8,231.6 196.1,231.7 196.5,231.8 196.9,231.8 197.2,231.9 197.6,231.9 198.0,232.0 198.3,232.0 198.7,232.1 199.1,232.1 199.4,232.2 199.8,232.2 200.2,232.3 200.5,232.3 200.9,232.4 201.3,232.4 201.6,232.5 202.0,232.5 202.4,232.6 202.7,232.6 203.1,232.7 203.5,232.7 203.8,232.8 204.2,232.8 204.6,232.9 204.9,232.9 205.3,233.0 205.7,233.0 206.0,233.1 206.4,233.1 206.8,233.2 207.1,233.2 207.5,233.3 207.9,233.3 208.2,233.4 208.6,233.4 209.0,233.5 209.3,233.5 209.7,233.6 210.1,233.6 210.4,233.7 210.8,233.7 211.2,233.8 211.5,233.8 211.9,233.9 212.3,233.9 212.6,234.0 213.0,234.0 213.4,234.1 213.7,234.1 214.1,234.2 214.5,234.2 214.8,234.3 215.2,234.3 215.6,234.3 215.9,234.4 216.3,234.4 216.7,234.5 217.0,234.5 217.4,234.6 217.8,234.6 218.1,234.7 218.5,234.7 218.9,234.8 219.2,234.8 219.6,234.9 220.0,234.9 220.3,235.0 220.7,235.0 221.1,235.0 221.4,235.1 221.8,235.1 222.2,235.2 222.5,235.2 222.9,235.3 223.3,235.3 223.6,235.4 224.0,235.4 224.4,235.5 224.7,235.5 225.1,235.5 225.5,235.6 225.8,235.6 226.2,235.7 226.6,235.7 226.9,235.8 227.3,235.8 227.7,235.9 228.0,235.9 228.4,235.9 228.8,236.0 229.1,236.0 229.5,236.1 229.9,236.1 230.2,236.2 230.6,236.2 231.0,236.3 231.3,236.3 231.7,236.3 232.1,236.4 232.4,236.4 232.8,236.5 233.2,236.5 233.5,236.6 233.9,236.6 234.3,236.6 234.6,236.7 235.0,236.7 235.4,236.8 235.7,236.8 236.1,236.9 236.5,236.9 236.8,236.9 237.2,237.0 237.6,237.0 237.9,237.1 238.3,237.1 238.7,237.1 239.0,237.2 239.4,237.2 239.8,237.3 240.1,237.3 240.5,237.4 240.9,237.4 241.2,237.4 241.6,237.5 242.0,237.5 242.3,237.6 242.7,237.6 243.1,237.6 243.4,237.7 243.8,237.7 244.2,237.8 244.5,237.8 244.9,237.8 245.3,237.9 245.6,237.9 246.0,238.0 246.4,238.0 246.7,238.0 247.1,238.1 247.5,238.1 247.8,238.2 248.2,238.2 248.6,238.2 248.9,238.3 249.3,238.3 249.7,238.4 250.0,238.4 250.4,238.4 250.8,238.5 251.1,238.5 251.5,238.6 251.9,238.6 252.2,238.6 252.6,238.7 253.0,238.7 253.3,238.7 253.7,238.8 254.1,238.8 254.4,238.9 254.8,238.9 255.2,238.9 255.5,239.0 255.9,239.0 256.3,239.1 256.6,239.1 257.0,239.1 257.4,239.2 257.7,239.2 258.1,239.2 258.5,239.3 258.8,239.3 259.2,239.4 259.6,239.4 259.9,239.4 260.3,239.5 260.7,239.5 261.0,239.5 261.4,239.6 261.8,239.6 262.1,239.7 262.5,239.7 262.9,239.7 263.2,239.8 263.6,239.8 264.0,239.8 264.3,239.9 264.7,239.9 265.1,239.9 265.4,240.0 265.8,240.0 266.2,240.1 266.5,240.1 266.9,240.1 267.3,240.2 267.6,240.2 268.0,240.2 268.4,240.3 268.7,240.3 269.1,240.3 269.5,240.4 269.8,240.4 270.2,240.4 270.6,240.5 270.9,240.5 271.3,240.5 271.7,240.6 272.0,240.6 272.4,240.7 272.8,240.7 273.1,240.7 273.5,240.8 273.9,240.8 274.2,240.8 274.6,240.9 275.0,240.9 275.3,240.9 275.7,241.0 276.1,241.0 276.4,241.0 276.8,241.1 277.2,241.1 277.5,241.1 277.9,241.2 278.3,241.2 278.6,241.2 279.0,241.3 279.4,241.3 279.7,241.3 280.1,241.4 280.5,241.4 280.8,241.4 281.2,241.5 281.6,241.5 281.9,241.5 282.3,241.6 282.7,241.6 283.0,241.6 283.4,241.7 283.8,241.7 284.1,241.7 284.5,241.8 284.9,241.8 285.2,241.8 285.6,241.9 286.0,241.9 286.3,241.9 286.7,242.0 287.1,242.0 287.4,242.0 287.8,242.0 288.2,242.1 288.5,242.1 288.9,242.1 289.3,242.2 289.6,242.2 290.0,242.2 290.4,242.3 290.7,242.3 291.1,242.3 291.5,242.4 291.8,242.4 292.2,242.4 292.6,242.5 292.9,242.5 293.3,242.5 293.7,242.6 294.0,242.6 294.4,242.6 294.8,242.6 295.1,242.7 295.5,242.7 295.9,242.7 296.2,242.8 296.6,242.8 297.0,242.8 297.3,242.9 297.7,242.9 298.1,242.9 298.4,242.9 298.8,243.0 299.2,243.0 299.5,243.0 299.9,243.1 300.3,243.1 300.6,243.1 301.0,243.2 301.4,243.2 301.7,243.2 302.1,243.2 302.5,243.3 302.8,243.3 303.2,243.3 303.6,243.4 303.9,243.4 304.3,243.4 304.7,243.5 305.0,243.5 305.4,243.5 305.8,243.5 306.1,243.6 306.5,243.6 306.9,243.6 307.2,243.7 307.6,243.7 308.0,243.7 308.3,243.7 308.7,243.8 309.1,243.8 309.4,243.8 309.8,243.9 310.2,243.9 310.5,243.9 310.9,243.9 311.3,244.0 311.6,244.0 312.0,244.0 312.4,244.0 312.7,244.1 313.1,244.1 313.5,244.1 313.8,244.2 314.2,244.2 314.6,244.2 314.9,244.2 315.3,244.3 315.7,244.3 316.0,244.3 316.4,244.4 316.8,244.4 317.1,244.4 317.5,244.4 317.9,244.5 318.2,244.5 318.6,244.5 319.0,244.5 319.3,244.6 319.7,244.6 320.1,244.6 320.4,244.6 320.8,244.7 321.2,244.7 321.5,244.7 321.9,244.8 322.3,244.8 322.6,244.8 323.0,244.8 323.4,244.9 323.7,244.9 324.1,244.9 324.5,244.9 324.8,245.0 325.2,245.0 325.6,245.0 325.9,245.0 326.3,245.1 326.7,245.1 327.0,245.1 327.4,245.1 327.8,245.2 328.1,245.2 328.5,245.2 328.9,245.2 329.2,245.3 329.6,245.3 330.0,245.3 330.3,245.4 330.7,245.4 331.1,245.4 331.4,245.4 331.8,245.5 332.2,245.5 332.5,245.5 332.9,245.5 333.3,245.6 333.6,245.6 334.0,245.6 334.4,245.6 334.7,245.7 335.1,245.7 335.5,245.7 335.8,245.7 336.2,245.7 336.6,245.8 336.9,245.8 337.3,245.8 337.7,245.8 338.0,245.9 338.4,245.9 338.8,245.9 339.1,245.9 339.5,246.0 339.9,246.0 340.2,246.0 340.6,246.0 341.0,246.1 341.3,246.1 341.7,246.1 342.1,246.1 342.4,246.2 342.8,246.2 343.2,246.2 343.5,246.2 343.9,246.3 344.3,246.3 344.6,246.3 345.0,246.3 345.4,246.3 345.7,246.4 346.1,246.4 346.5,246.4 346.8,246.4 347.2,246.5 347.6,246.5 347.9,246.5 348.3,246.5 348.7,246.6 349.0,246.6 349.4,246.6 349.8,246.6 350.1,246.6 350.5,246.7 350.9,246.7 351.2,246.7 351.6,246.7 352.0,246.8 352.3,246.8 352.7,246.8 353.1,246.8 353.4,246.8 353.8,246.9 354.2,246.9 354.5,246.9 354.9,246.9 355.3,247.0 355.6,247.0 356.0,247.0 356.4,247.0 356.7,247.0 357.1,247.1 357.5,247.1 357.8,247.1 358.2,247.1 358.6,247.2 358.9,247.2 359.3,247.2 359.7,247.2 360.0,247.2 360.4,247.3 360.8,247.3 361.1,247.3 361.5,247.3 361.9,247.4 362.2,247.4 362.6,247.4 363.0,247.4 363.3,247.4 363.7,247.5 364.1,247.5 364.4,247.5 364.8,247.5 365.2,247.5 365.5,247.6 365.9,247.6 366.3,247.6 366.6,247.6 367.0,247.6 367.4,247.7 367.7,247.7 368.1,247.7 368.5,247.7 368.8,247.7 369.2,247.8 369.6,247.8 369.9,247.8 370.3,247.8 370.7,247.8 371.0,247.9 371.4,247.9 371.8,247.9 372.1,247.9 372.5,248.0 372.9,248.0 373.2,248.0 373.6,248.0 374.0,248.0 374.3,248.1 374.7,248.1 375.1,248.1 375.4,248.1 375.8,248.1 376.2,248.1 376.5,248.2 376.9,248.2 377.3,248.2 377.6,248.2 378.0,248.2\" fill=\"none\" stroke=\"#d9622b\" stroke-width=\"3\"/><text x=\"158.0\" y=\"275.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">1</text><text x=\"268.0\" y=\"275.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">2</text><text x=\"378.0\" y=\"275.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">3</text><text x=\"290.0\" y=\"19.4\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#2f6fca\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">A</text><text x=\"361.5\" y=\"184.3\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#2e8b57\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">B</text><text x=\"361.5\" y=\"231.5\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#d9622b\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">C</text></svg></span>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tecknet på k avgör</p><p>Med \\(k=-0{,}6\\lt0\\) är \\(y'\\) negativ när \\(y\\) är positiv, så kurvan avtar. Lösningen är \\(y=2e^{-0{,}6x}\\), som närmar sig 0.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> C</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tecknet på \\(k\\) avgör</p><p>Med \\(k=-0{,}6\\lt0\\) är \\(y'\\) negativ när \\(y\\) är positiv, så kurvan avtar. Lösningen är \\(y=2e^{-0{,}6x}\\), som närmar sig 0.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> C</p></div>",
   "familj": "Tolka y' = ky i grafer och sammanhang",
   "formaga": [
     "begrepp"
@@ -54949,7 +55251,7 @@ window.BANKMATF1 = [
   "självrättning": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Är y′ positiv eller negativ när \\(y=2\\) och \\(k=-0{,}6\\)?</p>",
+  "ledtrad": "<p>Är \\(y^{\\prime}\\) positiv eller negativ när \\(y=2\\) och \\(k=-0{,}6\\)?</p>",
   "svarstyp": "alternativ",
   "rättSvar": null,
   "tolerans": null,
@@ -54957,17 +55259,17 @@ window.BANKMATF1 = [
     {
       "txt": "A",
       "ratt": false,
-      "kommentar": "A växer. Den löser y′ = 0,6y."
+      "kommentar": "A växer. Den löser \\(y^{\\prime}=0{,}6y\\)."
     },
     {
       "txt": "B",
       "ratt": false,
-      "kommentar": "B är konstant. Den löser y′ = 0."
+      "kommentar": "B är konstant. Den löser \\(y^{\\prime}=0\\)."
     },
     {
       "txt": "C",
       "ratt": true,
-      "kommentar": "C avtar mot 0, som y = 2e^(−0,6x)."
+      "kommentar": "C avtar mot 0, som \\(y=2e^{-0{,}6x}\\)."
     }
   ]
 },
@@ -55186,7 +55488,7 @@ window.BANKMATF1 = [
   "typ": "välja partikulärlösning",
   "t": "<p>Vilken funktion är en partikulärlösning till \\(y'+y=4\\)?</p>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pröva y = 4</p><div class=\"facit-matte\">\\[y'+y=0+4=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=4\\)</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pröva \\(y=4\\)</p><div class=\"facit-matte\">\\[y'+y=0+4=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=4\\)</p></div>",
   "familj": "Jämviktslösningar, ansatser och grafer",
   "formaga": [
     "begrepp"
@@ -55205,12 +55507,12 @@ window.BANKMATF1 = [
     {
       "txt": "\\(y=4x\\)",
       "ratt": false,
-      "kommentar": "Ger 4 + 4x."
+      "kommentar": "Ger \\(4+4x\\)."
     },
     {
       "txt": "\\(y=e^{-x}\\)",
       "ratt": false,
-      "kommentar": "Ger −e^(−x) + e^(−x) = 0."
+      "kommentar": "Ger \\(-e^{-x}+e^{-x}=0\\)."
     },
     {
       "txt": "\\(y=4\\)",
@@ -55418,7 +55720,7 @@ window.BANKMATF1 = [
   "typ": "instabilt jämviktsläge",
   "t": "<p>Figuren visar några lösningar till \\(y'=2(y-3)\\). Vad gäller för lösningar som börjar nära \\(y=3\\) men inte på \\(y=3\\)?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\" role=\"img\" aria-label=\"Fem lösningskurvor som börjar nära y = 3. Den streckade är konstant y = 3, de andra viker av uppåt eller nedåt allt snabbare.\" style=\"width:100%;max-width:400px\"><rect x=\"1\" y=\"1\" width=\"398\" height=\"298\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"48.0\" y1=\"22\" x2=\"48.0\" y2=\"258\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"103.0\" y1=\"22\" x2=\"103.0\" y2=\"258\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"158.0\" y1=\"22\" x2=\"158.0\" y2=\"258\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"213.0\" y1=\"22\" x2=\"213.0\" y2=\"258\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"268.0\" y1=\"22\" x2=\"268.0\" y2=\"258\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"323.0\" y1=\"22\" x2=\"323.0\" y2=\"258\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"378.0\" y1=\"22\" x2=\"378.0\" y2=\"258\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"258.0\" x2=\"378\" y2=\"258.0\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"238.3\" x2=\"378\" y2=\"238.3\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"218.7\" x2=\"378\" y2=\"218.7\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"199.0\" x2=\"378\" y2=\"199.0\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"179.3\" x2=\"378\" y2=\"179.3\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"159.7\" x2=\"378\" y2=\"159.7\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"140.0\" x2=\"378\" y2=\"140.0\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"120.3\" x2=\"378\" y2=\"120.3\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"100.7\" x2=\"378\" y2=\"100.7\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"81.0\" x2=\"378\" y2=\"81.0\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"61.3\" x2=\"378\" y2=\"61.3\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"41.7\" x2=\"378\" y2=\"41.7\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"22.0\" x2=\"378\" y2=\"22.0\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"258.0\" x2=\"388\" y2=\"258.0\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><polygon points=\"392,258.0 382,253.0 382,263.0\" fill=\"#172b3a\"/><line x1=\"48.0\" y1=\"258\" x2=\"48.0\" y2=\"12\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><polygon points=\"48.0,8 43.0,18 53.0,18\" fill=\"#172b3a\"/><text x=\"390.0\" y=\"249.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"end\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">x</text><text x=\"56.0\" y=\"20.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">y</text><text x=\"42.0\" y=\"222.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">1</text><text x=\"42.0\" y=\"183.3\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">2</text><text x=\"42.0\" y=\"144.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">3</text><text x=\"42.0\" y=\"104.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">4</text><text x=\"42.0\" y=\"65.3\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">5</text><text x=\"42.0\" y=\"275.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">0</text><clipPath id=\"kbb329d3\"><rect x=\"48\" y=\"22\" width=\"330\" height=\"236\"/></clipPath><polyline clip-path=\"url(#kbb329d3)\" points=\"48.0,151.8 48.4,151.8 48.7,151.9 49.1,151.9 49.5,152.0 49.8,152.0 50.2,152.0 50.6,152.1 50.9,152.1 51.3,152.2 51.7,152.2 52.0,152.2 52.4,152.3 52.8,152.3 53.1,152.4 53.5,152.4 53.9,152.4 54.2,152.5 54.6,152.5 55.0,152.6 55.3,152.6 55.7,152.7 56.1,152.7 56.4,152.7 56.8,152.8 57.2,152.8 57.5,152.9 57.9,152.9 58.3,153.0 58.6,153.0 59.0,153.0 59.4,153.1 59.7,153.1 60.1,153.2 60.5,153.2 60.8,153.3 61.2,153.3 61.6,153.3 61.9,153.4 62.3,153.4 62.7,153.5 63.0,153.5 63.4,153.6 63.8,153.6 64.1,153.7 64.5,153.7 64.9,153.8 65.2,153.8 65.6,153.8 66.0,153.9 66.3,153.9 66.7,154.0 67.1,154.0 67.4,154.1 67.8,154.1 68.2,154.2 68.5,154.2 68.9,154.3 69.3,154.3 69.6,154.4 70.0,154.4 70.4,154.5 70.7,154.5 71.1,154.6 71.5,154.6 71.8,154.7 72.2,154.7 72.6,154.8 72.9,154.8 73.3,154.9 73.7,154.9 74.0,155.0 74.4,155.0 74.8,155.1 75.1,155.1 75.5,155.2 75.9,155.2 76.2,155.3 76.6,155.3 77.0,155.4 77.3,155.4 77.7,155.5 78.1,155.5 78.4,155.6 78.8,155.6 79.2,155.7 79.5,155.7 79.9,155.8 80.3,155.8 80.6,155.9 81.0,155.9 81.4,156.0 81.7,156.0 82.1,156.1 82.5,156.1 82.8,156.2 83.2,156.3 83.6,156.3 83.9,156.4 84.3,156.4 84.7,156.5 85.0,156.5 85.4,156.6 85.8,156.6 86.1,156.7 86.5,156.7 86.9,156.8 87.2,156.9 87.6,156.9 88.0,157.0 88.3,157.0 88.7,157.1 89.1,157.1 89.4,157.2 89.8,157.3 90.2,157.3 90.5,157.4 90.9,157.4 91.3,157.5 91.6,157.5 92.0,157.6 92.4,157.7 92.7,157.7 93.1,157.8 93.5,157.8 93.8,157.9 94.2,158.0 94.6,158.0 94.9,158.1 95.3,158.1 95.7,158.2 96.0,158.3 96.4,158.3 96.8,158.4 97.1,158.4 97.5,158.5 97.9,158.6 98.2,158.6 98.6,158.7 99.0,158.8 99.3,158.8 99.7,158.9 100.1,158.9 100.4,159.0 100.8,159.1 101.2,159.1 101.5,159.2 101.9,159.3 102.3,159.3 102.6,159.4 103.0,159.5 103.4,159.5 103.7,159.6 104.1,159.7 104.5,159.7 104.8,159.8 105.2,159.8 105.6,159.9 105.9,160.0 106.3,160.0 106.7,160.1 107.0,160.2 107.4,160.2 107.8,160.3 108.1,160.4 108.5,160.5 108.9,160.5 109.2,160.6 109.6,160.7 110.0,160.7 110.3,160.8 110.7,160.9 111.1,160.9 111.4,161.0 111.8,161.1 112.2,161.1 112.5,161.2 112.9,161.3 113.3,161.4 113.6,161.4 114.0,161.5 114.4,161.6 114.7,161.6 115.1,161.7 115.5,161.8 115.8,161.9 116.2,161.9 116.6,162.0 116.9,162.1 117.3,162.2 117.7,162.2 118.0,162.3 118.4,162.4 118.8,162.5 119.1,162.5 119.5,162.6 119.9,162.7 120.2,162.8 120.6,162.8 121.0,162.9 121.3,163.0 121.7,163.1 122.1,163.1 122.4,163.2 122.8,163.3 123.2,163.4 123.5,163.4 123.9,163.5 124.3,163.6 124.6,163.7 125.0,163.8 125.4,163.8 125.7,163.9 126.1,164.0 126.5,164.1 126.8,164.2 127.2,164.2 127.6,164.3 127.9,164.4 128.3,164.5 128.7,164.6 129.0,164.6 129.4,164.7 129.8,164.8 130.1,164.9 130.5,165.0 130.9,165.1 131.2,165.1 131.6,165.2 132.0,165.3 132.3,165.4 132.7,165.5 133.1,165.6 133.4,165.7 133.8,165.7 134.2,165.8 134.5,165.9 134.9,166.0 135.3,166.1 135.6,166.2 136.0,166.3 136.4,166.3 136.7,166.4 137.1,166.5 137.5,166.6 137.8,166.7 138.2,166.8 138.6,166.9 138.9,167.0 139.3,167.1 139.7,167.2 140.0,167.2 140.4,167.3 140.8,167.4 141.1,167.5 141.5,167.6 141.9,167.7 142.2,167.8 142.6,167.9 143.0,168.0 143.3,168.1 143.7,168.2 144.1,168.3 144.4,168.4 144.8,168.4 145.2,168.5 145.5,168.6 145.9,168.7 146.3,168.8 146.6,168.9 147.0,169.0 147.4,169.1 147.7,169.2 148.1,169.3 148.5,169.4 148.8,169.5 149.2,169.6 149.6,169.7 149.9,169.8 150.3,169.9 150.7,170.0 151.0,170.1 151.4,170.2 151.8,170.3 152.1,170.4 152.5,170.5 152.9,170.6 153.2,170.7 153.6,170.8 154.0,170.9 154.3,171.0 154.7,171.1 155.1,171.2 155.4,171.3 155.8,171.4 156.2,171.5 156.5,171.7 156.9,171.8 157.3,171.9 157.6,172.0 158.0,172.1 158.4,172.2 158.7,172.3 159.1,172.4 159.5,172.5 159.8,172.6 160.2,172.7 160.6,172.8 160.9,172.9 161.3,173.1 161.7,173.2 162.0,173.3 162.4,173.4 162.8,173.5 163.1,173.6 163.5,173.7 163.9,173.8 164.2,173.9 164.6,174.1 165.0,174.2 165.3,174.3 165.7,174.4 166.1,174.5 166.4,174.6 166.8,174.7 167.2,174.9 167.5,175.0 167.9,175.1 168.3,175.2 168.6,175.3 169.0,175.4 169.4,175.6 169.7,175.7 170.1,175.8 170.5,175.9 170.8,176.0 171.2,176.2 171.6,176.3 171.9,176.4 172.3,176.5 172.7,176.7 173.0,176.8 173.4,176.9 173.8,177.0 174.1,177.1 174.5,177.3 174.9,177.4 175.2,177.5 175.6,177.6 176.0,177.8 176.3,177.9 176.7,178.0 177.1,178.1 177.4,178.3 177.8,178.4 178.2,178.5 178.5,178.7 178.9,178.8 179.3,178.9 179.6,179.0 180.0,179.2 180.4,179.3 180.7,179.4 181.1,179.6 181.5,179.7 181.8,179.8 182.2,180.0 182.6,180.1 182.9,180.2 183.3,180.4 183.7,180.5 184.0,180.6 184.4,180.8 184.8,180.9 185.1,181.0 185.5,181.2 185.9,181.3 186.2,181.5 186.6,181.6 187.0,181.7 187.3,181.9 187.7,182.0 188.1,182.2 188.4,182.3 188.8,182.4 189.2,182.6 189.5,182.7 189.9,182.9 190.3,183.0 190.6,183.2 191.0,183.3 191.4,183.4 191.7,183.6 192.1,183.7 192.5,183.9 192.8,184.0 193.2,184.2 193.6,184.3 193.9,184.5 194.3,184.6 194.7,184.8 195.0,184.9 195.4,185.1 195.8,185.2 196.1,185.4 196.5,185.5 196.9,185.7 197.2,185.8 197.6,186.0 198.0,186.1 198.3,186.3 198.7,186.4 199.1,186.6 199.4,186.7 199.8,186.9 200.2,187.1 200.5,187.2 200.9,187.4 201.3,187.5 201.6,187.7 202.0,187.9 202.4,188.0 202.7,188.2 203.1,188.3 203.5,188.5 203.8,188.7 204.2,188.8 204.6,189.0 204.9,189.1 205.3,189.3 205.7,189.5 206.0,189.6 206.4,189.8 206.8,190.0 207.1,190.1 207.5,190.3 207.9,190.5 208.2,190.6 208.6,190.8 209.0,191.0 209.3,191.2 209.7,191.3 210.1,191.5 210.4,191.7 210.8,191.8 211.2,192.0 211.5,192.2 211.9,192.4 212.3,192.5 212.6,192.7 213.0,192.9 213.4,193.1 213.7,193.2 214.1,193.4 214.5,193.6 214.8,193.8 215.2,194.0 215.6,194.1 215.9,194.3 216.3,194.5 216.7,194.7 217.0,194.9 217.4,195.0 217.8,195.2 218.1,195.4 218.5,195.6 218.9,195.8 219.2,196.0 219.6,196.2 220.0,196.3 220.3,196.5 220.7,196.7 221.1,196.9 221.4,197.1 221.8,197.3 222.2,197.5 222.5,197.7 222.9,197.9 223.3,198.1 223.6,198.3 224.0,198.4 224.4,198.6 224.7,198.8 225.1,199.0 225.5,199.2 225.8,199.4 226.2,199.6 226.6,199.8 226.9,200.0 227.3,200.2 227.7,200.4 228.0,200.6 228.4,200.8 228.8,201.0 229.1,201.2 229.5,201.4 229.9,201.6 230.2,201.9 230.6,202.1 231.0,202.3 231.3,202.5 231.7,202.7 232.1,202.9 232.4,203.1 232.8,203.3 233.2,203.5 233.5,203.7 233.9,203.9 234.3,204.2 234.6,204.4 235.0,204.6 235.4,204.8 235.7,205.0 236.1,205.2 236.5,205.5 236.8,205.7 237.2,205.9 237.6,206.1 237.9,206.3 238.3,206.6 238.7,206.8 239.0,207.0 239.4,207.2 239.8,207.5 240.1,207.7 240.5,207.9 240.9,208.1 241.2,208.4 241.6,208.6 242.0,208.8 242.3,209.0 242.7,209.3 243.1,209.5 243.4,209.7 243.8,210.0 244.2,210.2 244.5,210.4 244.9,210.7 245.3,210.9 245.6,211.1 246.0,211.4 246.4,211.6 246.7,211.9 247.1,212.1 247.5,212.3 247.8,212.6 248.2,212.8 248.6,213.1 248.9,213.3 249.3,213.6 249.7,213.8 250.0,214.1 250.4,214.3 250.8,214.5 251.1,214.8 251.5,215.0 251.9,215.3 252.2,215.5 252.6,215.8 253.0,216.1 253.3,216.3 253.7,216.6 254.1,216.8 254.4,217.1 254.8,217.3 255.2,217.6 255.5,217.8 255.9,218.1 256.3,218.4 256.6,218.6 257.0,218.9 257.4,219.2 257.7,219.4 258.1,219.7 258.5,220.0 258.8,220.2 259.2,220.5 259.6,220.8 259.9,221.0 260.3,221.3 260.7,221.6 261.0,221.8 261.4,222.1 261.8,222.4 262.1,222.7 262.5,222.9 262.9,223.2 263.2,223.5 263.6,223.8 264.0,224.1 264.3,224.3 264.7,224.6 265.1,224.9 265.4,225.2 265.8,225.5 266.2,225.7 266.5,226.0 266.9,226.3 267.3,226.6 267.6,226.9 268.0,227.2 268.4,227.5 268.7,227.8 269.1,228.1 269.5,228.4 269.8,228.7 270.2,229.0 270.6,229.2 270.9,229.5 271.3,229.8 271.7,230.1 272.0,230.4 272.4,230.7 272.8,231.1 273.1,231.4 273.5,231.7 273.9,232.0 274.2,232.3 274.6,232.6 275.0,232.9 275.3,233.2 275.7,233.5 276.1,233.8 276.4,234.1 276.8,234.5 277.2,234.8 277.5,235.1 277.9,235.4 278.3,235.7 278.6,236.0 279.0,236.4 279.4,236.7 279.7,237.0 280.1,237.3 280.5,237.7 280.8,238.0 281.2,238.3 281.6,238.6 281.9,239.0 282.3,239.3 282.7,239.6 283.0,240.0 283.4,240.3 283.8,240.6 284.1,241.0 284.5,241.3 284.9,241.6 285.2,242.0 285.6,242.3 286.0,242.7 286.3,243.0 286.7,243.3 287.1,243.7 287.4,244.0 287.8,244.4 288.2,244.7 288.5,245.1 288.9,245.4 289.3,245.8 289.6,246.1 290.0,246.5 290.4,246.9 290.7,247.2 291.1,247.6 291.5,247.9 291.8,248.3 292.2,248.6 292.6,249.0 292.9,249.4 293.3,249.7 293.7,250.1 294.0,250.5 294.4,250.8 294.8,251.2 295.1,251.6 295.5,252.0 295.9,252.3 296.2,252.7 296.6,253.1 297.0,253.5 297.3,253.8 297.7,254.2 298.1,254.6 298.4,255.0 298.8,255.4 299.2,255.8 299.5,256.1 299.9,256.5 300.3,256.9 300.6,257.3 301.0,257.7 301.4,258.1 301.7,258.5 302.1,258.9 302.5,259.3 302.8,259.7 303.2,260.1 303.6,260.5 303.9,260.9 304.3,261.3 304.7,261.7 305.0,262.1 305.4,262.5 305.8,262.9 306.1,263.3 306.5,263.7 306.9,264.1 307.2,264.6 307.6,265.0 308.0,265.4 308.3,265.8 378.0,266.0\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"3\"/><polyline clip-path=\"url(#kbb329d3)\" points=\"48.0,143.9 48.4,143.9 48.7,144.0 49.1,144.0 49.5,144.0 49.8,144.0 50.2,144.0 50.6,144.0 50.9,144.0 51.3,144.1 51.7,144.1 52.0,144.1 52.4,144.1 52.8,144.1 53.1,144.1 53.5,144.1 53.9,144.1 54.2,144.2 54.6,144.2 55.0,144.2 55.3,144.2 55.7,144.2 56.1,144.2 56.4,144.2 56.8,144.3 57.2,144.3 57.5,144.3 57.9,144.3 58.3,144.3 58.6,144.3 59.0,144.3 59.4,144.4 59.7,144.4 60.1,144.4 60.5,144.4 60.8,144.4 61.2,144.4 61.6,144.4 61.9,144.5 62.3,144.5 62.7,144.5 63.0,144.5 63.4,144.5 63.8,144.5 64.1,144.6 64.5,144.6 64.9,144.6 65.2,144.6 65.6,144.6 66.0,144.6 66.3,144.6 66.7,144.7 67.1,144.7 67.4,144.7 67.8,144.7 68.2,144.7 68.5,144.7 68.9,144.8 69.3,144.8 69.6,144.8 70.0,144.8 70.4,144.8 70.7,144.8 71.1,144.9 71.5,144.9 71.8,144.9 72.2,144.9 72.6,144.9 72.9,144.9 73.3,145.0 73.7,145.0 74.0,145.0 74.4,145.0 74.8,145.0 75.1,145.0 75.5,145.1 75.9,145.1 76.2,145.1 76.6,145.1 77.0,145.1 77.3,145.1 77.7,145.2 78.1,145.2 78.4,145.2 78.8,145.2 79.2,145.2 79.5,145.2 79.9,145.3 80.3,145.3 80.6,145.3 81.0,145.3 81.4,145.3 81.7,145.3 82.1,145.4 82.5,145.4 82.8,145.4 83.2,145.4 83.6,145.4 83.9,145.5 84.3,145.5 84.7,145.5 85.0,145.5 85.4,145.5 85.8,145.5 86.1,145.6 86.5,145.6 86.9,145.6 87.2,145.6 87.6,145.6 88.0,145.7 88.3,145.7 88.7,145.7 89.1,145.7 89.4,145.7 89.8,145.8 90.2,145.8 90.5,145.8 90.9,145.8 91.3,145.8 91.6,145.8 92.0,145.9 92.4,145.9 92.7,145.9 93.1,145.9 93.5,145.9 93.8,146.0 94.2,146.0 94.6,146.0 94.9,146.0 95.3,146.0 95.7,146.1 96.0,146.1 96.4,146.1 96.8,146.1 97.1,146.1 97.5,146.2 97.9,146.2 98.2,146.2 98.6,146.2 99.0,146.3 99.3,146.3 99.7,146.3 100.1,146.3 100.4,146.3 100.8,146.4 101.2,146.4 101.5,146.4 101.9,146.4 102.3,146.4 102.6,146.5 103.0,146.5 103.4,146.5 103.7,146.5 104.1,146.6 104.5,146.6 104.8,146.6 105.2,146.6 105.6,146.6 105.9,146.7 106.3,146.7 106.7,146.7 107.0,146.7 107.4,146.7 107.8,146.8 108.1,146.8 108.5,146.8 108.9,146.8 109.2,146.9 109.6,146.9 110.0,146.9 110.3,146.9 110.7,147.0 111.1,147.0 111.4,147.0 111.8,147.0 112.2,147.0 112.5,147.1 112.9,147.1 113.3,147.1 113.6,147.1 114.0,147.2 114.4,147.2 114.7,147.2 115.1,147.2 115.5,147.3 115.8,147.3 116.2,147.3 116.6,147.3 116.9,147.4 117.3,147.4 117.7,147.4 118.0,147.4 118.4,147.5 118.8,147.5 119.1,147.5 119.5,147.5 119.9,147.6 120.2,147.6 120.6,147.6 121.0,147.6 121.3,147.7 121.7,147.7 122.1,147.7 122.4,147.7 122.8,147.8 123.2,147.8 123.5,147.8 123.9,147.8 124.3,147.9 124.6,147.9 125.0,147.9 125.4,147.9 125.7,148.0 126.1,148.0 126.5,148.0 126.8,148.1 127.2,148.1 127.6,148.1 127.9,148.1 128.3,148.2 128.7,148.2 129.0,148.2 129.4,148.2 129.8,148.3 130.1,148.3 130.5,148.3 130.9,148.4 131.2,148.4 131.6,148.4 132.0,148.4 132.3,148.5 132.7,148.5 133.1,148.5 133.4,148.6 133.8,148.6 134.2,148.6 134.5,148.6 134.9,148.7 135.3,148.7 135.6,148.7 136.0,148.8 136.4,148.8 136.7,148.8 137.1,148.8 137.5,148.9 137.8,148.9 138.2,148.9 138.6,149.0 138.9,149.0 139.3,149.0 139.7,149.1 140.0,149.1 140.4,149.1 140.8,149.1 141.1,149.2 141.5,149.2 141.9,149.2 142.2,149.3 142.6,149.3 143.0,149.3 143.3,149.4 143.7,149.4 144.1,149.4 144.4,149.5 144.8,149.5 145.2,149.5 145.5,149.5 145.9,149.6 146.3,149.6 146.6,149.6 147.0,149.7 147.4,149.7 147.7,149.7 148.1,149.8 148.5,149.8 148.8,149.8 149.2,149.9 149.6,149.9 149.9,149.9 150.3,150.0 150.7,150.0 151.0,150.0 151.4,150.1 151.8,150.1 152.1,150.1 152.5,150.2 152.9,150.2 153.2,150.2 153.6,150.3 154.0,150.3 154.3,150.3 154.7,150.4 155.1,150.4 155.4,150.4 155.8,150.5 156.2,150.5 156.5,150.6 156.9,150.6 157.3,150.6 157.6,150.7 158.0,150.7 158.4,150.7 158.7,150.8 159.1,150.8 159.5,150.8 159.8,150.9 160.2,150.9 160.6,150.9 160.9,151.0 161.3,151.0 161.7,151.1 162.0,151.1 162.4,151.1 162.8,151.2 163.1,151.2 163.5,151.2 163.9,151.3 164.2,151.3 164.6,151.4 165.0,151.4 165.3,151.4 165.7,151.5 166.1,151.5 166.4,151.5 166.8,151.6 167.2,151.6 167.5,151.7 167.9,151.7 168.3,151.7 168.6,151.8 169.0,151.8 169.4,151.9 169.7,151.9 170.1,151.9 170.5,152.0 170.8,152.0 171.2,152.1 171.6,152.1 171.9,152.1 172.3,152.2 172.7,152.2 173.0,152.3 173.4,152.3 173.8,152.3 174.1,152.4 174.5,152.4 174.9,152.5 175.2,152.5 175.6,152.5 176.0,152.6 176.3,152.6 176.7,152.7 177.1,152.7 177.4,152.8 177.8,152.8 178.2,152.8 178.5,152.9 178.9,152.9 179.3,153.0 179.6,153.0 180.0,153.1 180.4,153.1 180.7,153.1 181.1,153.2 181.5,153.2 181.8,153.3 182.2,153.3 182.6,153.4 182.9,153.4 183.3,153.5 183.7,153.5 184.0,153.5 184.4,153.6 184.8,153.6 185.1,153.7 185.5,153.7 185.9,153.8 186.2,153.8 186.6,153.9 187.0,153.9 187.3,154.0 187.7,154.0 188.1,154.1 188.4,154.1 188.8,154.1 189.2,154.2 189.5,154.2 189.9,154.3 190.3,154.3 190.6,154.4 191.0,154.4 191.4,154.5 191.7,154.5 192.1,154.6 192.5,154.6 192.8,154.7 193.2,154.7 193.6,154.8 193.9,154.8 194.3,154.9 194.7,154.9 195.0,155.0 195.4,155.0 195.8,155.1 196.1,155.1 196.5,155.2 196.9,155.2 197.2,155.3 197.6,155.3 198.0,155.4 198.3,155.4 198.7,155.5 199.1,155.5 199.4,155.6 199.8,155.6 200.2,155.7 200.5,155.7 200.9,155.8 201.3,155.8 201.6,155.9 202.0,156.0 202.4,156.0 202.7,156.1 203.1,156.1 203.5,156.2 203.8,156.2 204.2,156.3 204.6,156.3 204.9,156.4 205.3,156.4 205.7,156.5 206.0,156.5 206.4,156.6 206.8,156.7 207.1,156.7 207.5,156.8 207.9,156.8 208.2,156.9 208.6,156.9 209.0,157.0 209.3,157.1 209.7,157.1 210.1,157.2 210.4,157.2 210.8,157.3 211.2,157.3 211.5,157.4 211.9,157.5 212.3,157.5 212.6,157.6 213.0,157.6 213.4,157.7 213.7,157.7 214.1,157.8 214.5,157.9 214.8,157.9 215.2,158.0 215.6,158.0 215.9,158.1 216.3,158.2 216.7,158.2 217.0,158.3 217.4,158.3 217.8,158.4 218.1,158.5 218.5,158.5 218.9,158.6 219.2,158.7 219.6,158.7 220.0,158.8 220.3,158.8 220.7,158.9 221.1,159.0 221.4,159.0 221.8,159.1 222.2,159.2 222.5,159.2 222.9,159.3 223.3,159.4 223.6,159.4 224.0,159.5 224.4,159.5 224.7,159.6 225.1,159.7 225.5,159.7 225.8,159.8 226.2,159.9 226.6,159.9 226.9,160.0 227.3,160.1 227.7,160.1 228.0,160.2 228.4,160.3 228.8,160.3 229.1,160.4 229.5,160.5 229.9,160.5 230.2,160.6 230.6,160.7 231.0,160.8 231.3,160.8 231.7,160.9 232.1,161.0 232.4,161.0 232.8,161.1 233.2,161.2 233.5,161.2 233.9,161.3 234.3,161.4 234.6,161.5 235.0,161.5 235.4,161.6 235.7,161.7 236.1,161.7 236.5,161.8 236.8,161.9 237.2,162.0 237.6,162.0 237.9,162.1 238.3,162.2 238.7,162.3 239.0,162.3 239.4,162.4 239.8,162.5 240.1,162.6 240.5,162.6 240.9,162.7 241.2,162.8 241.6,162.9 242.0,162.9 242.3,163.0 242.7,163.1 243.1,163.2 243.4,163.2 243.8,163.3 244.2,163.4 244.5,163.5 244.9,163.6 245.3,163.6 245.6,163.7 246.0,163.8 246.4,163.9 246.7,164.0 247.1,164.0 247.5,164.1 247.8,164.2 248.2,164.3 248.6,164.4 248.9,164.4 249.3,164.5 249.7,164.6 250.0,164.7 250.4,164.8 250.8,164.8 251.1,164.9 251.5,165.0 251.9,165.1 252.2,165.2 252.6,165.3 253.0,165.4 253.3,165.4 253.7,165.5 254.1,165.6 254.4,165.7 254.8,165.8 255.2,165.9 255.5,165.9 255.9,166.0 256.3,166.1 256.6,166.2 257.0,166.3 257.4,166.4 257.7,166.5 258.1,166.6 258.5,166.7 258.8,166.7 259.2,166.8 259.6,166.9 259.9,167.0 260.3,167.1 260.7,167.2 261.0,167.3 261.4,167.4 261.8,167.5 262.1,167.6 262.5,167.6 262.9,167.7 263.2,167.8 263.6,167.9 264.0,168.0 264.3,168.1 264.7,168.2 265.1,168.3 265.4,168.4 265.8,168.5 266.2,168.6 266.5,168.7 266.9,168.8 267.3,168.9 267.6,169.0 268.0,169.1 268.4,169.2 268.7,169.3 269.1,169.4 269.5,169.5 269.8,169.6 270.2,169.7 270.6,169.7 270.9,169.8 271.3,169.9 271.7,170.0 272.0,170.1 272.4,170.2 272.8,170.4 273.1,170.5 273.5,170.6 273.9,170.7 274.2,170.8 274.6,170.9 275.0,171.0 275.3,171.1 275.7,171.2 276.1,171.3 276.4,171.4 276.8,171.5 277.2,171.6 277.5,171.7 277.9,171.8 278.3,171.9 278.6,172.0 279.0,172.1 279.4,172.2 279.7,172.3 280.1,172.4 280.5,172.6 280.8,172.7 281.2,172.8 281.6,172.9 281.9,173.0 282.3,173.1 282.7,173.2 283.0,173.3 283.4,173.4 283.8,173.5 284.1,173.7 284.5,173.8 284.9,173.9 285.2,174.0 285.6,174.1 286.0,174.2 286.3,174.3 286.7,174.4 287.1,174.6 287.4,174.7 287.8,174.8 288.2,174.9 288.5,175.0 288.9,175.1 289.3,175.3 289.6,175.4 290.0,175.5 290.4,175.6 290.7,175.7 291.1,175.9 291.5,176.0 291.8,176.1 292.2,176.2 292.6,176.3 292.9,176.5 293.3,176.6 293.7,176.7 294.0,176.8 294.4,176.9 294.8,177.1 295.1,177.2 295.5,177.3 295.9,177.4 296.2,177.6 296.6,177.7 297.0,177.8 297.3,177.9 297.7,178.1 298.1,178.2 298.4,178.3 298.8,178.5 299.2,178.6 299.5,178.7 299.9,178.8 300.3,179.0 300.6,179.1 301.0,179.2 301.4,179.4 301.7,179.5 302.1,179.6 302.5,179.8 302.8,179.9 303.2,180.0 303.6,180.2 303.9,180.3 304.3,180.4 304.7,180.6 305.0,180.7 305.4,180.8 305.8,181.0 306.1,181.1 306.5,181.2 306.9,181.4 307.2,181.5 307.6,181.7 308.0,181.8 308.3,181.9 308.7,182.1 309.1,182.2 309.4,182.4 309.8,182.5 310.2,182.6 310.5,182.8 310.9,182.9 311.3,183.1 311.6,183.2 312.0,183.4 312.4,183.5 312.7,183.6 313.1,183.8 313.5,183.9 313.8,184.1 314.2,184.2 314.6,184.4 314.9,184.5 315.3,184.7 315.7,184.8 316.0,185.0 316.4,185.1 316.8,185.3 317.1,185.4 317.5,185.6 317.9,185.7 318.2,185.9 318.6,186.0 319.0,186.2 319.3,186.3 319.7,186.5 320.1,186.7 320.4,186.8 320.8,187.0 321.2,187.1 321.5,187.3 321.9,187.4 322.3,187.6 322.6,187.8 323.0,187.9 323.4,188.1 323.7,188.2 324.1,188.4 324.5,188.6 324.8,188.7 325.2,188.9 325.6,189.0 325.9,189.2 326.3,189.4 326.7,189.5 327.0,189.7 327.4,189.9 327.8,190.0 328.1,190.2 328.5,190.4 328.9,190.5 329.2,190.7 329.6,190.9 330.0,191.1 330.3,191.2 330.7,191.4 331.1,191.6 331.4,191.7 331.8,191.9 332.2,192.1 332.5,192.3 332.9,192.4 333.3,192.6 333.6,192.8 334.0,193.0 334.4,193.1 334.7,193.3 335.1,193.5 335.5,193.7 335.8,193.8 336.2,194.0 336.6,194.2 336.9,194.4 337.3,194.6 337.7,194.8 338.0,194.9 338.4,195.1 338.8,195.3 339.1,195.5 339.5,195.7 339.9,195.9 340.2,196.0 340.6,196.2 341.0,196.4 341.3,196.6 341.7,196.8 342.1,197.0 342.4,197.2 342.8,197.4 343.2,197.6 343.5,197.8 343.9,197.9 344.3,198.1 344.6,198.3 345.0,198.5 345.4,198.7 345.7,198.9 346.1,199.1 346.5,199.3 346.8,199.5 347.2,199.7 347.6,199.9 347.9,200.1 348.3,200.3 348.7,200.5 349.0,200.7 349.4,200.9 349.8,201.1 350.1,201.3 350.5,201.5 350.9,201.7 351.2,201.9 351.6,202.1 352.0,202.4 352.3,202.6 352.7,202.8 353.1,203.0 353.4,203.2 353.8,203.4 354.2,203.6 354.5,203.8 354.9,204.0 355.3,204.3 355.6,204.5 356.0,204.7 356.4,204.9 356.7,205.1 357.1,205.3 357.5,205.6 357.8,205.8 358.2,206.0 358.6,206.2 358.9,206.4 359.3,206.7 359.7,206.9 360.0,207.1 360.4,207.3 360.8,207.5 361.1,207.8 361.5,208.0 361.9,208.2 362.2,208.5 362.6,208.7 363.0,208.9 363.3,209.1 363.7,209.4 364.1,209.6 364.4,209.8 364.8,210.1 365.2,210.3 365.5,210.5 365.9,210.8 366.3,211.0 366.6,211.2 367.0,211.5 367.4,211.7 367.7,212.0 368.1,212.2 368.5,212.4 368.8,212.7 369.2,212.9 369.6,213.2 369.9,213.4 370.3,213.7 370.7,213.9 371.0,214.2 371.4,214.4 371.8,214.7 372.1,214.9 372.5,215.2 372.9,215.4 373.2,215.7 373.6,215.9 374.0,216.2 374.3,216.4 374.7,216.7 375.1,216.9 375.4,217.2 375.8,217.4 376.2,217.7 376.5,218.0 376.9,218.2 377.3,218.5 377.6,218.7 378.0,219.0\" fill=\"none\" stroke=\"#d9622b\" stroke-width=\"3\"/><polyline clip-path=\"url(#kbb329d3)\" points=\"48.0,140.0 48.4,140.0 48.7,140.0 49.1,140.0 49.5,140.0 49.8,140.0 50.2,140.0 50.6,140.0 50.9,140.0 51.3,140.0 51.7,140.0 52.0,140.0 52.4,140.0 52.8,140.0 53.1,140.0 53.5,140.0 53.9,140.0 54.2,140.0 54.6,140.0 55.0,140.0 55.3,140.0 55.7,140.0 56.1,140.0 56.4,140.0 56.8,140.0 57.2,140.0 57.5,140.0 57.9,140.0 58.3,140.0 58.6,140.0 59.0,140.0 59.4,140.0 59.7,140.0 60.1,140.0 60.5,140.0 60.8,140.0 61.2,140.0 61.6,140.0 61.9,140.0 62.3,140.0 62.7,140.0 63.0,140.0 63.4,140.0 63.8,140.0 64.1,140.0 64.5,140.0 64.9,140.0 65.2,140.0 65.6,140.0 66.0,140.0 66.3,140.0 66.7,140.0 67.1,140.0 67.4,140.0 67.8,140.0 68.2,140.0 68.5,140.0 68.9,140.0 69.3,140.0 69.6,140.0 70.0,140.0 70.4,140.0 70.7,140.0 71.1,140.0 71.5,140.0 71.8,140.0 72.2,140.0 72.6,140.0 72.9,140.0 73.3,140.0 73.7,140.0 74.0,140.0 74.4,140.0 74.8,140.0 75.1,140.0 75.5,140.0 75.9,140.0 76.2,140.0 76.6,140.0 77.0,140.0 77.3,140.0 77.7,140.0 78.1,140.0 78.4,140.0 78.8,140.0 79.2,140.0 79.5,140.0 79.9,140.0 80.3,140.0 80.6,140.0 81.0,140.0 81.4,140.0 81.7,140.0 82.1,140.0 82.5,140.0 82.8,140.0 83.2,140.0 83.6,140.0 83.9,140.0 84.3,140.0 84.7,140.0 85.0,140.0 85.4,140.0 85.8,140.0 86.1,140.0 86.5,140.0 86.9,140.0 87.2,140.0 87.6,140.0 88.0,140.0 88.3,140.0 88.7,140.0 89.1,140.0 89.4,140.0 89.8,140.0 90.2,140.0 90.5,140.0 90.9,140.0 91.3,140.0 91.6,140.0 92.0,140.0 92.4,140.0 92.7,140.0 93.1,140.0 93.5,140.0 93.8,140.0 94.2,140.0 94.6,140.0 94.9,140.0 95.3,140.0 95.7,140.0 96.0,140.0 96.4,140.0 96.8,140.0 97.1,140.0 97.5,140.0 97.9,140.0 98.2,140.0 98.6,140.0 99.0,140.0 99.3,140.0 99.7,140.0 100.1,140.0 100.4,140.0 100.8,140.0 101.2,140.0 101.5,140.0 101.9,140.0 102.3,140.0 102.6,140.0 103.0,140.0 103.4,140.0 103.7,140.0 104.1,140.0 104.5,140.0 104.8,140.0 105.2,140.0 105.6,140.0 105.9,140.0 106.3,140.0 106.7,140.0 107.0,140.0 107.4,140.0 107.8,140.0 108.1,140.0 108.5,140.0 108.9,140.0 109.2,140.0 109.6,140.0 110.0,140.0 110.3,140.0 110.7,140.0 111.1,140.0 111.4,140.0 111.8,140.0 112.2,140.0 112.5,140.0 112.9,140.0 113.3,140.0 113.6,140.0 114.0,140.0 114.4,140.0 114.7,140.0 115.1,140.0 115.5,140.0 115.8,140.0 116.2,140.0 116.6,140.0 116.9,140.0 117.3,140.0 117.7,140.0 118.0,140.0 118.4,140.0 118.8,140.0 119.1,140.0 119.5,140.0 119.9,140.0 120.2,140.0 120.6,140.0 121.0,140.0 121.3,140.0 121.7,140.0 122.1,140.0 122.4,140.0 122.8,140.0 123.2,140.0 123.5,140.0 123.9,140.0 124.3,140.0 124.6,140.0 125.0,140.0 125.4,140.0 125.7,140.0 126.1,140.0 126.5,140.0 126.8,140.0 127.2,140.0 127.6,140.0 127.9,140.0 128.3,140.0 128.7,140.0 129.0,140.0 129.4,140.0 129.8,140.0 130.1,140.0 130.5,140.0 130.9,140.0 131.2,140.0 131.6,140.0 132.0,140.0 132.3,140.0 132.7,140.0 133.1,140.0 133.4,140.0 133.8,140.0 134.2,140.0 134.5,140.0 134.9,140.0 135.3,140.0 135.6,140.0 136.0,140.0 136.4,140.0 136.7,140.0 137.1,140.0 137.5,140.0 137.8,140.0 138.2,140.0 138.6,140.0 138.9,140.0 139.3,140.0 139.7,140.0 140.0,140.0 140.4,140.0 140.8,140.0 141.1,140.0 141.5,140.0 141.9,140.0 142.2,140.0 142.6,140.0 143.0,140.0 143.3,140.0 143.7,140.0 144.1,140.0 144.4,140.0 144.8,140.0 145.2,140.0 145.5,140.0 145.9,140.0 146.3,140.0 146.6,140.0 147.0,140.0 147.4,140.0 147.7,140.0 148.1,140.0 148.5,140.0 148.8,140.0 149.2,140.0 149.6,140.0 149.9,140.0 150.3,140.0 150.7,140.0 151.0,140.0 151.4,140.0 151.8,140.0 152.1,140.0 152.5,140.0 152.9,140.0 153.2,140.0 153.6,140.0 154.0,140.0 154.3,140.0 154.7,140.0 155.1,140.0 155.4,140.0 155.8,140.0 156.2,140.0 156.5,140.0 156.9,140.0 157.3,140.0 157.6,140.0 158.0,140.0 158.4,140.0 158.7,140.0 159.1,140.0 159.5,140.0 159.8,140.0 160.2,140.0 160.6,140.0 160.9,140.0 161.3,140.0 161.7,140.0 162.0,140.0 162.4,140.0 162.8,140.0 163.1,140.0 163.5,140.0 163.9,140.0 164.2,140.0 164.6,140.0 165.0,140.0 165.3,140.0 165.7,140.0 166.1,140.0 166.4,140.0 166.8,140.0 167.2,140.0 167.5,140.0 167.9,140.0 168.3,140.0 168.6,140.0 169.0,140.0 169.4,140.0 169.7,140.0 170.1,140.0 170.5,140.0 170.8,140.0 171.2,140.0 171.6,140.0 171.9,140.0 172.3,140.0 172.7,140.0 173.0,140.0 173.4,140.0 173.8,140.0 174.1,140.0 174.5,140.0 174.9,140.0 175.2,140.0 175.6,140.0 176.0,140.0 176.3,140.0 176.7,140.0 177.1,140.0 177.4,140.0 177.8,140.0 178.2,140.0 178.5,140.0 178.9,140.0 179.3,140.0 179.6,140.0 180.0,140.0 180.4,140.0 180.7,140.0 181.1,140.0 181.5,140.0 181.8,140.0 182.2,140.0 182.6,140.0 182.9,140.0 183.3,140.0 183.7,140.0 184.0,140.0 184.4,140.0 184.8,140.0 185.1,140.0 185.5,140.0 185.9,140.0 186.2,140.0 186.6,140.0 187.0,140.0 187.3,140.0 187.7,140.0 188.1,140.0 188.4,140.0 188.8,140.0 189.2,140.0 189.5,140.0 189.9,140.0 190.3,140.0 190.6,140.0 191.0,140.0 191.4,140.0 191.7,140.0 192.1,140.0 192.5,140.0 192.8,140.0 193.2,140.0 193.6,140.0 193.9,140.0 194.3,140.0 194.7,140.0 195.0,140.0 195.4,140.0 195.8,140.0 196.1,140.0 196.5,140.0 196.9,140.0 197.2,140.0 197.6,140.0 198.0,140.0 198.3,140.0 198.7,140.0 199.1,140.0 199.4,140.0 199.8,140.0 200.2,140.0 200.5,140.0 200.9,140.0 201.3,140.0 201.6,140.0 202.0,140.0 202.4,140.0 202.7,140.0 203.1,140.0 203.5,140.0 203.8,140.0 204.2,140.0 204.6,140.0 204.9,140.0 205.3,140.0 205.7,140.0 206.0,140.0 206.4,140.0 206.8,140.0 207.1,140.0 207.5,140.0 207.9,140.0 208.2,140.0 208.6,140.0 209.0,140.0 209.3,140.0 209.7,140.0 210.1,140.0 210.4,140.0 210.8,140.0 211.2,140.0 211.5,140.0 211.9,140.0 212.3,140.0 212.6,140.0 213.0,140.0 213.4,140.0 213.7,140.0 214.1,140.0 214.5,140.0 214.8,140.0 215.2,140.0 215.6,140.0 215.9,140.0 216.3,140.0 216.7,140.0 217.0,140.0 217.4,140.0 217.8,140.0 218.1,140.0 218.5,140.0 218.9,140.0 219.2,140.0 219.6,140.0 220.0,140.0 220.3,140.0 220.7,140.0 221.1,140.0 221.4,140.0 221.8,140.0 222.2,140.0 222.5,140.0 222.9,140.0 223.3,140.0 223.6,140.0 224.0,140.0 224.4,140.0 224.7,140.0 225.1,140.0 225.5,140.0 225.8,140.0 226.2,140.0 226.6,140.0 226.9,140.0 227.3,140.0 227.7,140.0 228.0,140.0 228.4,140.0 228.8,140.0 229.1,140.0 229.5,140.0 229.9,140.0 230.2,140.0 230.6,140.0 231.0,140.0 231.3,140.0 231.7,140.0 232.1,140.0 232.4,140.0 232.8,140.0 233.2,140.0 233.5,140.0 233.9,140.0 234.3,140.0 234.6,140.0 235.0,140.0 235.4,140.0 235.7,140.0 236.1,140.0 236.5,140.0 236.8,140.0 237.2,140.0 237.6,140.0 237.9,140.0 238.3,140.0 238.7,140.0 239.0,140.0 239.4,140.0 239.8,140.0 240.1,140.0 240.5,140.0 240.9,140.0 241.2,140.0 241.6,140.0 242.0,140.0 242.3,140.0 242.7,140.0 243.1,140.0 243.4,140.0 243.8,140.0 244.2,140.0 244.5,140.0 244.9,140.0 245.3,140.0 245.6,140.0 246.0,140.0 246.4,140.0 246.7,140.0 247.1,140.0 247.5,140.0 247.8,140.0 248.2,140.0 248.6,140.0 248.9,140.0 249.3,140.0 249.7,140.0 250.0,140.0 250.4,140.0 250.8,140.0 251.1,140.0 251.5,140.0 251.9,140.0 252.2,140.0 252.6,140.0 253.0,140.0 253.3,140.0 253.7,140.0 254.1,140.0 254.4,140.0 254.8,140.0 255.2,140.0 255.5,140.0 255.9,140.0 256.3,140.0 256.6,140.0 257.0,140.0 257.4,140.0 257.7,140.0 258.1,140.0 258.5,140.0 258.8,140.0 259.2,140.0 259.6,140.0 259.9,140.0 260.3,140.0 260.7,140.0 261.0,140.0 261.4,140.0 261.8,140.0 262.1,140.0 262.5,140.0 262.9,140.0 263.2,140.0 263.6,140.0 264.0,140.0 264.3,140.0 264.7,140.0 265.1,140.0 265.4,140.0 265.8,140.0 266.2,140.0 266.5,140.0 266.9,140.0 267.3,140.0 267.6,140.0 268.0,140.0 268.4,140.0 268.7,140.0 269.1,140.0 269.5,140.0 269.8,140.0 270.2,140.0 270.6,140.0 270.9,140.0 271.3,140.0 271.7,140.0 272.0,140.0 272.4,140.0 272.8,140.0 273.1,140.0 273.5,140.0 273.9,140.0 274.2,140.0 274.6,140.0 275.0,140.0 275.3,140.0 275.7,140.0 276.1,140.0 276.4,140.0 276.8,140.0 277.2,140.0 277.5,140.0 277.9,140.0 278.3,140.0 278.6,140.0 279.0,140.0 279.4,140.0 279.7,140.0 280.1,140.0 280.5,140.0 280.8,140.0 281.2,140.0 281.6,140.0 281.9,140.0 282.3,140.0 282.7,140.0 283.0,140.0 283.4,140.0 283.8,140.0 284.1,140.0 284.5,140.0 284.9,140.0 285.2,140.0 285.6,140.0 286.0,140.0 286.3,140.0 286.7,140.0 287.1,140.0 287.4,140.0 287.8,140.0 288.2,140.0 288.5,140.0 288.9,140.0 289.3,140.0 289.6,140.0 290.0,140.0 290.4,140.0 290.7,140.0 291.1,140.0 291.5,140.0 291.8,140.0 292.2,140.0 292.6,140.0 292.9,140.0 293.3,140.0 293.7,140.0 294.0,140.0 294.4,140.0 294.8,140.0 295.1,140.0 295.5,140.0 295.9,140.0 296.2,140.0 296.6,140.0 297.0,140.0 297.3,140.0 297.7,140.0 298.1,140.0 298.4,140.0 298.8,140.0 299.2,140.0 299.5,140.0 299.9,140.0 300.3,140.0 300.6,140.0 301.0,140.0 301.4,140.0 301.7,140.0 302.1,140.0 302.5,140.0 302.8,140.0 303.2,140.0 303.6,140.0 303.9,140.0 304.3,140.0 304.7,140.0 305.0,140.0 305.4,140.0 305.8,140.0 306.1,140.0 306.5,140.0 306.9,140.0 307.2,140.0 307.6,140.0 308.0,140.0 308.3,140.0 308.7,140.0 309.1,140.0 309.4,140.0 309.8,140.0 310.2,140.0 310.5,140.0 310.9,140.0 311.3,140.0 311.6,140.0 312.0,140.0 312.4,140.0 312.7,140.0 313.1,140.0 313.5,140.0 313.8,140.0 314.2,140.0 314.6,140.0 314.9,140.0 315.3,140.0 315.7,140.0 316.0,140.0 316.4,140.0 316.8,140.0 317.1,140.0 317.5,140.0 317.9,140.0 318.2,140.0 318.6,140.0 319.0,140.0 319.3,140.0 319.7,140.0 320.1,140.0 320.4,140.0 320.8,140.0 321.2,140.0 321.5,140.0 321.9,140.0 322.3,140.0 322.6,140.0 323.0,140.0 323.4,140.0 323.7,140.0 324.1,140.0 324.5,140.0 324.8,140.0 325.2,140.0 325.6,140.0 325.9,140.0 326.3,140.0 326.7,140.0 327.0,140.0 327.4,140.0 327.8,140.0 328.1,140.0 328.5,140.0 328.9,140.0 329.2,140.0 329.6,140.0 330.0,140.0 330.3,140.0 330.7,140.0 331.1,140.0 331.4,140.0 331.8,140.0 332.2,140.0 332.5,140.0 332.9,140.0 333.3,140.0 333.6,140.0 334.0,140.0 334.4,140.0 334.7,140.0 335.1,140.0 335.5,140.0 335.8,140.0 336.2,140.0 336.6,140.0 336.9,140.0 337.3,140.0 337.7,140.0 338.0,140.0 338.4,140.0 338.8,140.0 339.1,140.0 339.5,140.0 339.9,140.0 340.2,140.0 340.6,140.0 341.0,140.0 341.3,140.0 341.7,140.0 342.1,140.0 342.4,140.0 342.8,140.0 343.2,140.0 343.5,140.0 343.9,140.0 344.3,140.0 344.6,140.0 345.0,140.0 345.4,140.0 345.7,140.0 346.1,140.0 346.5,140.0 346.8,140.0 347.2,140.0 347.6,140.0 347.9,140.0 348.3,140.0 348.7,140.0 349.0,140.0 349.4,140.0 349.8,140.0 350.1,140.0 350.5,140.0 350.9,140.0 351.2,140.0 351.6,140.0 352.0,140.0 352.3,140.0 352.7,140.0 353.1,140.0 353.4,140.0 353.8,140.0 354.2,140.0 354.5,140.0 354.9,140.0 355.3,140.0 355.6,140.0 356.0,140.0 356.4,140.0 356.7,140.0 357.1,140.0 357.5,140.0 357.8,140.0 358.2,140.0 358.6,140.0 358.9,140.0 359.3,140.0 359.7,140.0 360.0,140.0 360.4,140.0 360.8,140.0 361.1,140.0 361.5,140.0 361.9,140.0 362.2,140.0 362.6,140.0 363.0,140.0 363.3,140.0 363.7,140.0 364.1,140.0 364.4,140.0 364.8,140.0 365.2,140.0 365.5,140.0 365.9,140.0 366.3,140.0 366.6,140.0 367.0,140.0 367.4,140.0 367.7,140.0 368.1,140.0 368.5,140.0 368.8,140.0 369.2,140.0 369.6,140.0 369.9,140.0 370.3,140.0 370.7,140.0 371.0,140.0 371.4,140.0 371.8,140.0 372.1,140.0 372.5,140.0 372.9,140.0 373.2,140.0 373.6,140.0 374.0,140.0 374.3,140.0 374.7,140.0 375.1,140.0 375.4,140.0 375.8,140.0 376.2,140.0 376.5,140.0 376.9,140.0 377.3,140.0 377.6,140.0 378.0,140.0\" fill=\"none\" stroke=\"#7a8794\" stroke-width=\"2\" stroke-dasharray=\"7 5\"/><polyline clip-path=\"url(#kbb329d3)\" points=\"48.0,136.1 48.4,136.1 48.7,136.0 49.1,136.0 49.5,136.0 49.8,136.0 50.2,136.0 50.6,136.0 50.9,136.0 51.3,135.9 51.7,135.9 52.0,135.9 52.4,135.9 52.8,135.9 53.1,135.9 53.5,135.9 53.9,135.9 54.2,135.8 54.6,135.8 55.0,135.8 55.3,135.8 55.7,135.8 56.1,135.8 56.4,135.8 56.8,135.7 57.2,135.7 57.5,135.7 57.9,135.7 58.3,135.7 58.6,135.7 59.0,135.7 59.4,135.6 59.7,135.6 60.1,135.6 60.5,135.6 60.8,135.6 61.2,135.6 61.6,135.6 61.9,135.5 62.3,135.5 62.7,135.5 63.0,135.5 63.4,135.5 63.8,135.5 64.1,135.4 64.5,135.4 64.9,135.4 65.2,135.4 65.6,135.4 66.0,135.4 66.3,135.4 66.7,135.3 67.1,135.3 67.4,135.3 67.8,135.3 68.2,135.3 68.5,135.3 68.9,135.2 69.3,135.2 69.6,135.2 70.0,135.2 70.4,135.2 70.7,135.2 71.1,135.1 71.5,135.1 71.8,135.1 72.2,135.1 72.6,135.1 72.9,135.1 73.3,135.0 73.7,135.0 74.0,135.0 74.4,135.0 74.8,135.0 75.1,135.0 75.5,134.9 75.9,134.9 76.2,134.9 76.6,134.9 77.0,134.9 77.3,134.9 77.7,134.8 78.1,134.8 78.4,134.8 78.8,134.8 79.2,134.8 79.5,134.8 79.9,134.7 80.3,134.7 80.6,134.7 81.0,134.7 81.4,134.7 81.7,134.7 82.1,134.6 82.5,134.6 82.8,134.6 83.2,134.6 83.6,134.6 83.9,134.5 84.3,134.5 84.7,134.5 85.0,134.5 85.4,134.5 85.8,134.5 86.1,134.4 86.5,134.4 86.9,134.4 87.2,134.4 87.6,134.4 88.0,134.3 88.3,134.3 88.7,134.3 89.1,134.3 89.4,134.3 89.8,134.2 90.2,134.2 90.5,134.2 90.9,134.2 91.3,134.2 91.6,134.2 92.0,134.1 92.4,134.1 92.7,134.1 93.1,134.1 93.5,134.1 93.8,134.0 94.2,134.0 94.6,134.0 94.9,134.0 95.3,134.0 95.7,133.9 96.0,133.9 96.4,133.9 96.8,133.9 97.1,133.9 97.5,133.8 97.9,133.8 98.2,133.8 98.6,133.8 99.0,133.7 99.3,133.7 99.7,133.7 100.1,133.7 100.4,133.7 100.8,133.6 101.2,133.6 101.5,133.6 101.9,133.6 102.3,133.6 102.6,133.5 103.0,133.5 103.4,133.5 103.7,133.5 104.1,133.4 104.5,133.4 104.8,133.4 105.2,133.4 105.6,133.4 105.9,133.3 106.3,133.3 106.7,133.3 107.0,133.3 107.4,133.3 107.8,133.2 108.1,133.2 108.5,133.2 108.9,133.2 109.2,133.1 109.6,133.1 110.0,133.1 110.3,133.1 110.7,133.0 111.1,133.0 111.4,133.0 111.8,133.0 112.2,133.0 112.5,132.9 112.9,132.9 113.3,132.9 113.6,132.9 114.0,132.8 114.4,132.8 114.7,132.8 115.1,132.8 115.5,132.7 115.8,132.7 116.2,132.7 116.6,132.7 116.9,132.6 117.3,132.6 117.7,132.6 118.0,132.6 118.4,132.5 118.8,132.5 119.1,132.5 119.5,132.5 119.9,132.4 120.2,132.4 120.6,132.4 121.0,132.4 121.3,132.3 121.7,132.3 122.1,132.3 122.4,132.3 122.8,132.2 123.2,132.2 123.5,132.2 123.9,132.2 124.3,132.1 124.6,132.1 125.0,132.1 125.4,132.1 125.7,132.0 126.1,132.0 126.5,132.0 126.8,131.9 127.2,131.9 127.6,131.9 127.9,131.9 128.3,131.8 128.7,131.8 129.0,131.8 129.4,131.8 129.8,131.7 130.1,131.7 130.5,131.7 130.9,131.6 131.2,131.6 131.6,131.6 132.0,131.6 132.3,131.5 132.7,131.5 133.1,131.5 133.4,131.4 133.8,131.4 134.2,131.4 134.5,131.4 134.9,131.3 135.3,131.3 135.6,131.3 136.0,131.2 136.4,131.2 136.7,131.2 137.1,131.2 137.5,131.1 137.8,131.1 138.2,131.1 138.6,131.0 138.9,131.0 139.3,131.0 139.7,130.9 140.0,130.9 140.4,130.9 140.8,130.9 141.1,130.8 141.5,130.8 141.9,130.8 142.2,130.7 142.6,130.7 143.0,130.7 143.3,130.6 143.7,130.6 144.1,130.6 144.4,130.5 144.8,130.5 145.2,130.5 145.5,130.5 145.9,130.4 146.3,130.4 146.6,130.4 147.0,130.3 147.4,130.3 147.7,130.3 148.1,130.2 148.5,130.2 148.8,130.2 149.2,130.1 149.6,130.1 149.9,130.1 150.3,130.0 150.7,130.0 151.0,130.0 151.4,129.9 151.8,129.9 152.1,129.9 152.5,129.8 152.9,129.8 153.2,129.8 153.6,129.7 154.0,129.7 154.3,129.7 154.7,129.6 155.1,129.6 155.4,129.6 155.8,129.5 156.2,129.5 156.5,129.4 156.9,129.4 157.3,129.4 157.6,129.3 158.0,129.3 158.4,129.3 158.7,129.2 159.1,129.2 159.5,129.2 159.8,129.1 160.2,129.1 160.6,129.1 160.9,129.0 161.3,129.0 161.7,128.9 162.0,128.9 162.4,128.9 162.8,128.8 163.1,128.8 163.5,128.8 163.9,128.7 164.2,128.7 164.6,128.6 165.0,128.6 165.3,128.6 165.7,128.5 166.1,128.5 166.4,128.5 166.8,128.4 167.2,128.4 167.5,128.3 167.9,128.3 168.3,128.3 168.6,128.2 169.0,128.2 169.4,128.1 169.7,128.1 170.1,128.1 170.5,128.0 170.8,128.0 171.2,127.9 171.6,127.9 171.9,127.9 172.3,127.8 172.7,127.8 173.0,127.7 173.4,127.7 173.8,127.7 174.1,127.6 174.5,127.6 174.9,127.5 175.2,127.5 175.6,127.5 176.0,127.4 176.3,127.4 176.7,127.3 177.1,127.3 177.4,127.2 177.8,127.2 178.2,127.2 178.5,127.1 178.9,127.1 179.3,127.0 179.6,127.0 180.0,126.9 180.4,126.9 180.7,126.9 181.1,126.8 181.5,126.8 181.8,126.7 182.2,126.7 182.6,126.6 182.9,126.6 183.3,126.5 183.7,126.5 184.0,126.5 184.4,126.4 184.8,126.4 185.1,126.3 185.5,126.3 185.9,126.2 186.2,126.2 186.6,126.1 187.0,126.1 187.3,126.0 187.7,126.0 188.1,125.9 188.4,125.9 188.8,125.9 189.2,125.8 189.5,125.8 189.9,125.7 190.3,125.7 190.6,125.6 191.0,125.6 191.4,125.5 191.7,125.5 192.1,125.4 192.5,125.4 192.8,125.3 193.2,125.3 193.6,125.2 193.9,125.2 194.3,125.1 194.7,125.1 195.0,125.0 195.4,125.0 195.8,124.9 196.1,124.9 196.5,124.8 196.9,124.8 197.2,124.7 197.6,124.7 198.0,124.6 198.3,124.6 198.7,124.5 199.1,124.5 199.4,124.4 199.8,124.4 200.2,124.3 200.5,124.3 200.9,124.2 201.3,124.2 201.6,124.1 202.0,124.0 202.4,124.0 202.7,123.9 203.1,123.9 203.5,123.8 203.8,123.8 204.2,123.7 204.6,123.7 204.9,123.6 205.3,123.6 205.7,123.5 206.0,123.5 206.4,123.4 206.8,123.3 207.1,123.3 207.5,123.2 207.9,123.2 208.2,123.1 208.6,123.1 209.0,123.0 209.3,122.9 209.7,122.9 210.1,122.8 210.4,122.8 210.8,122.7 211.2,122.7 211.5,122.6 211.9,122.5 212.3,122.5 212.6,122.4 213.0,122.4 213.4,122.3 213.7,122.3 214.1,122.2 214.5,122.1 214.8,122.1 215.2,122.0 215.6,122.0 215.9,121.9 216.3,121.8 216.7,121.8 217.0,121.7 217.4,121.7 217.8,121.6 218.1,121.5 218.5,121.5 218.9,121.4 219.2,121.3 219.6,121.3 220.0,121.2 220.3,121.2 220.7,121.1 221.1,121.0 221.4,121.0 221.8,120.9 222.2,120.8 222.5,120.8 222.9,120.7 223.3,120.6 223.6,120.6 224.0,120.5 224.4,120.5 224.7,120.4 225.1,120.3 225.5,120.3 225.8,120.2 226.2,120.1 226.6,120.1 226.9,120.0 227.3,119.9 227.7,119.9 228.0,119.8 228.4,119.7 228.8,119.7 229.1,119.6 229.5,119.5 229.9,119.5 230.2,119.4 230.6,119.3 231.0,119.2 231.3,119.2 231.7,119.1 232.1,119.0 232.4,119.0 232.8,118.9 233.2,118.8 233.5,118.8 233.9,118.7 234.3,118.6 234.6,118.5 235.0,118.5 235.4,118.4 235.7,118.3 236.1,118.3 236.5,118.2 236.8,118.1 237.2,118.0 237.6,118.0 237.9,117.9 238.3,117.8 238.7,117.7 239.0,117.7 239.4,117.6 239.8,117.5 240.1,117.4 240.5,117.4 240.9,117.3 241.2,117.2 241.6,117.1 242.0,117.1 242.3,117.0 242.7,116.9 243.1,116.8 243.4,116.8 243.8,116.7 244.2,116.6 244.5,116.5 244.9,116.4 245.3,116.4 245.6,116.3 246.0,116.2 246.4,116.1 246.7,116.0 247.1,116.0 247.5,115.9 247.8,115.8 248.2,115.7 248.6,115.6 248.9,115.6 249.3,115.5 249.7,115.4 250.0,115.3 250.4,115.2 250.8,115.2 251.1,115.1 251.5,115.0 251.9,114.9 252.2,114.8 252.6,114.7 253.0,114.6 253.3,114.6 253.7,114.5 254.1,114.4 254.4,114.3 254.8,114.2 255.2,114.1 255.5,114.1 255.9,114.0 256.3,113.9 256.6,113.8 257.0,113.7 257.4,113.6 257.7,113.5 258.1,113.4 258.5,113.3 258.8,113.3 259.2,113.2 259.6,113.1 259.9,113.0 260.3,112.9 260.7,112.8 261.0,112.7 261.4,112.6 261.8,112.5 262.1,112.4 262.5,112.4 262.9,112.3 263.2,112.2 263.6,112.1 264.0,112.0 264.3,111.9 264.7,111.8 265.1,111.7 265.4,111.6 265.8,111.5 266.2,111.4 266.5,111.3 266.9,111.2 267.3,111.1 267.6,111.0 268.0,110.9 268.4,110.8 268.7,110.7 269.1,110.6 269.5,110.5 269.8,110.4 270.2,110.3 270.6,110.3 270.9,110.2 271.3,110.1 271.7,110.0 272.0,109.9 272.4,109.8 272.8,109.6 273.1,109.5 273.5,109.4 273.9,109.3 274.2,109.2 274.6,109.1 275.0,109.0 275.3,108.9 275.7,108.8 276.1,108.7 276.4,108.6 276.8,108.5 277.2,108.4 277.5,108.3 277.9,108.2 278.3,108.1 278.6,108.0 279.0,107.9 279.4,107.8 279.7,107.7 280.1,107.6 280.5,107.4 280.8,107.3 281.2,107.2 281.6,107.1 281.9,107.0 282.3,106.9 282.7,106.8 283.0,106.7 283.4,106.6 283.8,106.5 284.1,106.3 284.5,106.2 284.9,106.1 285.2,106.0 285.6,105.9 286.0,105.8 286.3,105.7 286.7,105.6 287.1,105.4 287.4,105.3 287.8,105.2 288.2,105.1 288.5,105.0 288.9,104.9 289.3,104.7 289.6,104.6 290.0,104.5 290.4,104.4 290.7,104.3 291.1,104.1 291.5,104.0 291.8,103.9 292.2,103.8 292.6,103.7 292.9,103.5 293.3,103.4 293.7,103.3 294.0,103.2 294.4,103.1 294.8,102.9 295.1,102.8 295.5,102.7 295.9,102.6 296.2,102.4 296.6,102.3 297.0,102.2 297.3,102.1 297.7,101.9 298.1,101.8 298.4,101.7 298.8,101.5 299.2,101.4 299.5,101.3 299.9,101.2 300.3,101.0 300.6,100.9 301.0,100.8 301.4,100.6 301.7,100.5 302.1,100.4 302.5,100.2 302.8,100.1 303.2,100.0 303.6,99.8 303.9,99.7 304.3,99.6 304.7,99.4 305.0,99.3 305.4,99.2 305.8,99.0 306.1,98.9 306.5,98.8 306.9,98.6 307.2,98.5 307.6,98.3 308.0,98.2 308.3,98.1 308.7,97.9 309.1,97.8 309.4,97.6 309.8,97.5 310.2,97.4 310.5,97.2 310.9,97.1 311.3,96.9 311.6,96.8 312.0,96.6 312.4,96.5 312.7,96.4 313.1,96.2 313.5,96.1 313.8,95.9 314.2,95.8 314.6,95.6 314.9,95.5 315.3,95.3 315.7,95.2 316.0,95.0 316.4,94.9 316.8,94.7 317.1,94.6 317.5,94.4 317.9,94.3 318.2,94.1 318.6,94.0 319.0,93.8 319.3,93.7 319.7,93.5 320.1,93.3 320.4,93.2 320.8,93.0 321.2,92.9 321.5,92.7 321.9,92.6 322.3,92.4 322.6,92.2 323.0,92.1 323.4,91.9 323.7,91.8 324.1,91.6 324.5,91.4 324.8,91.3 325.2,91.1 325.6,91.0 325.9,90.8 326.3,90.6 326.7,90.5 327.0,90.3 327.4,90.1 327.8,90.0 328.1,89.8 328.5,89.6 328.9,89.5 329.2,89.3 329.6,89.1 330.0,88.9 330.3,88.8 330.7,88.6 331.1,88.4 331.4,88.3 331.8,88.1 332.2,87.9 332.5,87.7 332.9,87.6 333.3,87.4 333.6,87.2 334.0,87.0 334.4,86.9 334.7,86.7 335.1,86.5 335.5,86.3 335.8,86.2 336.2,86.0 336.6,85.8 336.9,85.6 337.3,85.4 337.7,85.2 338.0,85.1 338.4,84.9 338.8,84.7 339.1,84.5 339.5,84.3 339.9,84.1 340.2,84.0 340.6,83.8 341.0,83.6 341.3,83.4 341.7,83.2 342.1,83.0 342.4,82.8 342.8,82.6 343.2,82.4 343.5,82.2 343.9,82.1 344.3,81.9 344.6,81.7 345.0,81.5 345.4,81.3 345.7,81.1 346.1,80.9 346.5,80.7 346.8,80.5 347.2,80.3 347.6,80.1 347.9,79.9 348.3,79.7 348.7,79.5 349.0,79.3 349.4,79.1 349.8,78.9 350.1,78.7 350.5,78.5 350.9,78.3 351.2,78.1 351.6,77.9 352.0,77.6 352.3,77.4 352.7,77.2 353.1,77.0 353.4,76.8 353.8,76.6 354.2,76.4 354.5,76.2 354.9,76.0 355.3,75.7 355.6,75.5 356.0,75.3 356.4,75.1 356.7,74.9 357.1,74.7 357.5,74.4 357.8,74.2 358.2,74.0 358.6,73.8 358.9,73.6 359.3,73.3 359.7,73.1 360.0,72.9 360.4,72.7 360.8,72.5 361.1,72.2 361.5,72.0 361.9,71.8 362.2,71.5 362.6,71.3 363.0,71.1 363.3,70.9 363.7,70.6 364.1,70.4 364.4,70.2 364.8,69.9 365.2,69.7 365.5,69.5 365.9,69.2 366.3,69.0 366.6,68.8 367.0,68.5 367.4,68.3 367.7,68.0 368.1,67.8 368.5,67.6 368.8,67.3 369.2,67.1 369.6,66.8 369.9,66.6 370.3,66.3 370.7,66.1 371.0,65.8 371.4,65.6 371.8,65.3 372.1,65.1 372.5,64.8 372.9,64.6 373.2,64.3 373.6,64.1 374.0,63.8 374.3,63.6 374.7,63.3 375.1,63.1 375.4,62.8 375.8,62.6 376.2,62.3 376.5,62.0 376.9,61.8 377.3,61.5 377.6,61.3 378.0,61.0\" fill=\"none\" stroke=\"#2e8b57\" stroke-width=\"3\"/><polyline clip-path=\"url(#kbb329d3)\" points=\"48.0,128.2 48.4,128.2 48.7,128.1 49.1,128.1 49.5,128.0 49.8,128.0 50.2,128.0 50.6,127.9 50.9,127.9 51.3,127.8 51.7,127.8 52.0,127.8 52.4,127.7 52.8,127.7 53.1,127.6 53.5,127.6 53.9,127.6 54.2,127.5 54.6,127.5 55.0,127.4 55.3,127.4 55.7,127.3 56.1,127.3 56.4,127.3 56.8,127.2 57.2,127.2 57.5,127.1 57.9,127.1 58.3,127.0 58.6,127.0 59.0,127.0 59.4,126.9 59.7,126.9 60.1,126.8 60.5,126.8 60.8,126.7 61.2,126.7 61.6,126.7 61.9,126.6 62.3,126.6 62.7,126.5 63.0,126.5 63.4,126.4 63.8,126.4 64.1,126.3 64.5,126.3 64.9,126.2 65.2,126.2 65.6,126.2 66.0,126.1 66.3,126.1 66.7,126.0 67.1,126.0 67.4,125.9 67.8,125.9 68.2,125.8 68.5,125.8 68.9,125.7 69.3,125.7 69.6,125.6 70.0,125.6 70.4,125.5 70.7,125.5 71.1,125.4 71.5,125.4 71.8,125.3 72.2,125.3 72.6,125.2 72.9,125.2 73.3,125.1 73.7,125.1 74.0,125.0 74.4,125.0 74.8,124.9 75.1,124.9 75.5,124.8 75.9,124.8 76.2,124.7 76.6,124.7 77.0,124.6 77.3,124.6 77.7,124.5 78.1,124.5 78.4,124.4 78.8,124.4 79.2,124.3 79.5,124.3 79.9,124.2 80.3,124.2 80.6,124.1 81.0,124.1 81.4,124.0 81.7,124.0 82.1,123.9 82.5,123.9 82.8,123.8 83.2,123.7 83.6,123.7 83.9,123.6 84.3,123.6 84.7,123.5 85.0,123.5 85.4,123.4 85.8,123.4 86.1,123.3 86.5,123.3 86.9,123.2 87.2,123.1 87.6,123.1 88.0,123.0 88.3,123.0 88.7,122.9 89.1,122.9 89.4,122.8 89.8,122.7 90.2,122.7 90.5,122.6 90.9,122.6 91.3,122.5 91.6,122.5 92.0,122.4 92.4,122.3 92.7,122.3 93.1,122.2 93.5,122.2 93.8,122.1 94.2,122.0 94.6,122.0 94.9,121.9 95.3,121.9 95.7,121.8 96.0,121.7 96.4,121.7 96.8,121.6 97.1,121.6 97.5,121.5 97.9,121.4 98.2,121.4 98.6,121.3 99.0,121.2 99.3,121.2 99.7,121.1 100.1,121.1 100.4,121.0 100.8,120.9 101.2,120.9 101.5,120.8 101.9,120.7 102.3,120.7 102.6,120.6 103.0,120.5 103.4,120.5 103.7,120.4 104.1,120.3 104.5,120.3 104.8,120.2 105.2,120.2 105.6,120.1 105.9,120.0 106.3,120.0 106.7,119.9 107.0,119.8 107.4,119.8 107.8,119.7 108.1,119.6 108.5,119.5 108.9,119.5 109.2,119.4 109.6,119.3 110.0,119.3 110.3,119.2 110.7,119.1 111.1,119.1 111.4,119.0 111.8,118.9 112.2,118.9 112.5,118.8 112.9,118.7 113.3,118.6 113.6,118.6 114.0,118.5 114.4,118.4 114.7,118.4 115.1,118.3 115.5,118.2 115.8,118.1 116.2,118.1 116.6,118.0 116.9,117.9 117.3,117.8 117.7,117.8 118.0,117.7 118.4,117.6 118.8,117.5 119.1,117.5 119.5,117.4 119.9,117.3 120.2,117.2 120.6,117.2 121.0,117.1 121.3,117.0 121.7,116.9 122.1,116.9 122.4,116.8 122.8,116.7 123.2,116.6 123.5,116.6 123.9,116.5 124.3,116.4 124.6,116.3 125.0,116.2 125.4,116.2 125.7,116.1 126.1,116.0 126.5,115.9 126.8,115.8 127.2,115.8 127.6,115.7 127.9,115.6 128.3,115.5 128.7,115.4 129.0,115.4 129.4,115.3 129.8,115.2 130.1,115.1 130.5,115.0 130.9,114.9 131.2,114.9 131.6,114.8 132.0,114.7 132.3,114.6 132.7,114.5 133.1,114.4 133.4,114.3 133.8,114.3 134.2,114.2 134.5,114.1 134.9,114.0 135.3,113.9 135.6,113.8 136.0,113.7 136.4,113.7 136.7,113.6 137.1,113.5 137.5,113.4 137.8,113.3 138.2,113.2 138.6,113.1 138.9,113.0 139.3,112.9 139.7,112.8 140.0,112.8 140.4,112.7 140.8,112.6 141.1,112.5 141.5,112.4 141.9,112.3 142.2,112.2 142.6,112.1 143.0,112.0 143.3,111.9 143.7,111.8 144.1,111.7 144.4,111.6 144.8,111.6 145.2,111.5 145.5,111.4 145.9,111.3 146.3,111.2 146.6,111.1 147.0,111.0 147.4,110.9 147.7,110.8 148.1,110.7 148.5,110.6 148.8,110.5 149.2,110.4 149.6,110.3 149.9,110.2 150.3,110.1 150.7,110.0 151.0,109.9 151.4,109.8 151.8,109.7 152.1,109.6 152.5,109.5 152.9,109.4 153.2,109.3 153.6,109.2 154.0,109.1 154.3,109.0 154.7,108.9 155.1,108.8 155.4,108.7 155.8,108.6 156.2,108.5 156.5,108.3 156.9,108.2 157.3,108.1 157.6,108.0 158.0,107.9 158.4,107.8 158.7,107.7 159.1,107.6 159.5,107.5 159.8,107.4 160.2,107.3 160.6,107.2 160.9,107.1 161.3,106.9 161.7,106.8 162.0,106.7 162.4,106.6 162.8,106.5 163.1,106.4 163.5,106.3 163.9,106.2 164.2,106.1 164.6,105.9 165.0,105.8 165.3,105.7 165.7,105.6 166.1,105.5 166.4,105.4 166.8,105.3 167.2,105.1 167.5,105.0 167.9,104.9 168.3,104.8 168.6,104.7 169.0,104.6 169.4,104.4 169.7,104.3 170.1,104.2 170.5,104.1 170.8,104.0 171.2,103.8 171.6,103.7 171.9,103.6 172.3,103.5 172.7,103.3 173.0,103.2 173.4,103.1 173.8,103.0 174.1,102.9 174.5,102.7 174.9,102.6 175.2,102.5 175.6,102.4 176.0,102.2 176.3,102.1 176.7,102.0 177.1,101.9 177.4,101.7 177.8,101.6 178.2,101.5 178.5,101.3 178.9,101.2 179.3,101.1 179.6,101.0 180.0,100.8 180.4,100.7 180.7,100.6 181.1,100.4 181.5,100.3 181.8,100.2 182.2,100.0 182.6,99.9 182.9,99.8 183.3,99.6 183.7,99.5 184.0,99.4 184.4,99.2 184.8,99.1 185.1,99.0 185.5,98.8 185.9,98.7 186.2,98.5 186.6,98.4 187.0,98.3 187.3,98.1 187.7,98.0 188.1,97.8 188.4,97.7 188.8,97.6 189.2,97.4 189.5,97.3 189.9,97.1 190.3,97.0 190.6,96.8 191.0,96.7 191.4,96.6 191.7,96.4 192.1,96.3 192.5,96.1 192.8,96.0 193.2,95.8 193.6,95.7 193.9,95.5 194.3,95.4 194.7,95.2 195.0,95.1 195.4,94.9 195.8,94.8 196.1,94.6 196.5,94.5 196.9,94.3 197.2,94.2 197.6,94.0 198.0,93.9 198.3,93.7 198.7,93.6 199.1,93.4 199.4,93.3 199.8,93.1 200.2,92.9 200.5,92.8 200.9,92.6 201.3,92.5 201.6,92.3 202.0,92.1 202.4,92.0 202.7,91.8 203.1,91.7 203.5,91.5 203.8,91.3 204.2,91.2 204.6,91.0 204.9,90.9 205.3,90.7 205.7,90.5 206.0,90.4 206.4,90.2 206.8,90.0 207.1,89.9 207.5,89.7 207.9,89.5 208.2,89.4 208.6,89.2 209.0,89.0 209.3,88.8 209.7,88.7 210.1,88.5 210.4,88.3 210.8,88.2 211.2,88.0 211.5,87.8 211.9,87.6 212.3,87.5 212.6,87.3 213.0,87.1 213.4,86.9 213.7,86.8 214.1,86.6 214.5,86.4 214.8,86.2 215.2,86.0 215.6,85.9 215.9,85.7 216.3,85.5 216.7,85.3 217.0,85.1 217.4,85.0 217.8,84.8 218.1,84.6 218.5,84.4 218.9,84.2 219.2,84.0 219.6,83.8 220.0,83.7 220.3,83.5 220.7,83.3 221.1,83.1 221.4,82.9 221.8,82.7 222.2,82.5 222.5,82.3 222.9,82.1 223.3,81.9 223.6,81.7 224.0,81.6 224.4,81.4 224.7,81.2 225.1,81.0 225.5,80.8 225.8,80.6 226.2,80.4 226.6,80.2 226.9,80.0 227.3,79.8 227.7,79.6 228.0,79.4 228.4,79.2 228.8,79.0 229.1,78.8 229.5,78.6 229.9,78.4 230.2,78.1 230.6,77.9 231.0,77.7 231.3,77.5 231.7,77.3 232.1,77.1 232.4,76.9 232.8,76.7 233.2,76.5 233.5,76.3 233.9,76.1 234.3,75.8 234.6,75.6 235.0,75.4 235.4,75.2 235.7,75.0 236.1,74.8 236.5,74.5 236.8,74.3 237.2,74.1 237.6,73.9 237.9,73.7 238.3,73.4 238.7,73.2 239.0,73.0 239.4,72.8 239.8,72.5 240.1,72.3 240.5,72.1 240.9,71.9 241.2,71.6 241.6,71.4 242.0,71.2 242.3,71.0 242.7,70.7 243.1,70.5 243.4,70.3 243.8,70.0 244.2,69.8 244.5,69.6 244.9,69.3 245.3,69.1 245.6,68.9 246.0,68.6 246.4,68.4 246.7,68.1 247.1,67.9 247.5,67.7 247.8,67.4 248.2,67.2 248.6,66.9 248.9,66.7 249.3,66.4 249.7,66.2 250.0,65.9 250.4,65.7 250.8,65.5 251.1,65.2 251.5,65.0 251.9,64.7 252.2,64.5 252.6,64.2 253.0,63.9 253.3,63.7 253.7,63.4 254.1,63.2 254.4,62.9 254.8,62.7 255.2,62.4 255.5,62.2 255.9,61.9 256.3,61.6 256.6,61.4 257.0,61.1 257.4,60.8 257.7,60.6 258.1,60.3 258.5,60.0 258.8,59.8 259.2,59.5 259.6,59.2 259.9,59.0 260.3,58.7 260.7,58.4 261.0,58.2 261.4,57.9 261.8,57.6 262.1,57.3 262.5,57.1 262.9,56.8 263.2,56.5 263.6,56.2 264.0,55.9 264.3,55.7 264.7,55.4 265.1,55.1 265.4,54.8 265.8,54.5 266.2,54.3 266.5,54.0 266.9,53.7 267.3,53.4 267.6,53.1 268.0,52.8 268.4,52.5 268.7,52.2 269.1,51.9 269.5,51.6 269.8,51.3 270.2,51.0 270.6,50.8 270.9,50.5 271.3,50.2 271.7,49.9 272.0,49.6 272.4,49.3 272.8,48.9 273.1,48.6 273.5,48.3 273.9,48.0 274.2,47.7 274.6,47.4 275.0,47.1 275.3,46.8 275.7,46.5 276.1,46.2 276.4,45.9 276.8,45.5 277.2,45.2 277.5,44.9 277.9,44.6 278.3,44.3 278.6,44.0 279.0,43.6 279.4,43.3 279.7,43.0 280.1,42.7 280.5,42.3 280.8,42.0 281.2,41.7 281.6,41.4 281.9,41.0 282.3,40.7 282.7,40.4 283.0,40.0 283.4,39.7 283.8,39.4 284.1,39.0 284.5,38.7 284.9,38.4 285.2,38.0 285.6,37.7 286.0,37.3 286.3,37.0 286.7,36.7 287.1,36.3 287.4,36.0 287.8,35.6 288.2,35.3 288.5,34.9 288.9,34.6 289.3,34.2 289.6,33.9 290.0,33.5 290.4,33.1 290.7,32.8 291.1,32.4 291.5,32.1 291.8,31.7 292.2,31.4 292.6,31.0 292.9,30.6 293.3,30.3 293.7,29.9 294.0,29.5 294.4,29.2 294.8,28.8 295.1,28.4 295.5,28.0 295.9,27.7 296.2,27.3 296.6,26.9 297.0,26.5 297.3,26.2 297.7,25.8 298.1,25.4 298.4,25.0 298.8,24.6 299.2,24.2 299.5,23.9 299.9,23.5 300.3,23.1 300.6,22.7 301.0,22.3 301.4,21.9 301.7,21.5 302.1,21.1 302.5,20.7 302.8,20.3 303.2,19.9 303.6,19.5 303.9,19.1 304.3,18.7 304.7,18.3 305.0,17.9 305.4,17.5 305.8,17.1 306.1,16.7 306.5,16.3 306.9,15.9 307.2,15.4 307.6,15.0 308.0,14.6 308.3,14.2 378.0,14.0\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"3\"/><text x=\"158.0\" y=\"275.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">0,5</text><text x=\"268.0\" y=\"275.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">1</text><text x=\"378.0\" y=\"275.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">1,5</text></svg></span>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Undersök tecknet på y′</p><p>Om \\(y\\gt3\\) är \\(y'\\gt0\\), så \\(y\\) ökar och kommer längre från 3. Om \\(y\\lt3\\) är \\(y'\\lt0\\), så \\(y\\) minskar.</p></li><li><p class=\"facit-rubrik\">Lösningsformeln visar samma sak</p><div class=\"facit-matte\">\\[y=3+Ce^{2x}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> De rör sig bort från y = 3.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Undersök tecknet på \\(y^{\\prime}\\)</p><p>Om \\(y\\gt3\\) är \\(y'\\gt0\\), så \\(y\\) ökar och kommer längre från 3. Om \\(y\\lt3\\) är \\(y'\\lt0\\), så \\(y\\) minskar.</p></li><li><p class=\"facit-rubrik\">Lösningsformeln visar samma sak</p><div class=\"facit-matte\">\\[y=3+Ce^{2x}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> De rör sig bort från \\(y=3\\).</p></div>",
   "familj": "Jämviktslösningar, ansatser och grafer",
   "formaga": [
     "begrepp",
@@ -55430,30 +55732,30 @@ window.BANKMATF1 = [
   "självrättning": true,
   "traningsniva": 2,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Är y′ positiv eller negativ när y är lite större än 3?</p>",
+  "ledtrad": "<p>Är \\(y^{\\prime}\\) positiv eller negativ när \\(y\\) är lite större än 3?</p>",
   "svarstyp": "alternativ",
   "rättSvar": null,
   "tolerans": null,
   "alternativ": [
     {
-      "txt": "De närmar sig y = 3.",
+      "txt": "De närmar sig \\(y=3\\).",
       "ratt": false,
-      "kommentar": "Det gäller när koefficienten framför (y − 3) är negativ."
+      "kommentar": "Det gäller när koefficienten framför \\((y-3)\\) är negativ."
     },
     {
-      "txt": "De rör sig bort från y = 3.",
+      "txt": "De rör sig bort från \\(y=3\\).",
       "ratt": true,
-      "kommentar": "Termen Ce^(2x) växer, så avståndet till 3 ökar."
+      "kommentar": "Termen \\(Ce^{2x}\\) växer, så avståndet till 3 ökar."
     },
     {
-      "txt": "De svänger kring y = 3.",
+      "txt": "De svänger kring \\(y=3\\).",
       "ratt": false,
       "kommentar": "En första ordningens ekvation av denna typ ger inga svängningar."
     },
     {
       "txt": "De är alla konstanta.",
       "ratt": false,
-      "kommentar": "Bara lösningen som börjar exakt i y = 3 är konstant."
+      "kommentar": "Bara lösningen som börjar exakt i \\(y=3\\) är konstant."
     }
   ]
 },
@@ -55560,7 +55862,7 @@ window.BANKMATF1 = [
   "typ": "välja karakteristisk ekvation",
   "t": "<p>Vilken är den karakteristiska ekvationen till \\(y''+4y'-5y=0\\)?</p>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ersätt derivatorna med potenser av r</p><p>\\(y''\\to r^2\\), \\(y'\\to r\\) och \\(y\\to1\\).</p><div class=\"facit-matte\">\\[r^2+4r-5=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(r^2+4r-5=0\\)</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ersätt derivatorna med potenser av \\(r\\)</p><p>\\(y''\\to r^2\\), \\(y'\\to r\\) och \\(y\\to1\\).</p><div class=\"facit-matte\">\\[r^2+4r-5=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(r^2+4r-5=0\\)</p></div>",
   "familj": "Karakteristisk ekvation och lösningstyper",
   "formaga": [
     "begrepp"
@@ -55579,7 +55881,7 @@ window.BANKMATF1 = [
     {
       "txt": "\\(r^2-4r-5=0\\)",
       "ratt": false,
-      "kommentar": "Tecknet framför r ska vara samma som framför y′."
+      "kommentar": "Tecknet framför \\(r\\) ska vara samma som framför \\(y^{\\prime}\\)."
     },
     {
       "txt": "\\(r^2+4r+5=0\\)",
@@ -55589,7 +55891,7 @@ window.BANKMATF1 = [
     {
       "txt": "\\(4r-5=0\\)",
       "ratt": false,
-      "kommentar": "Termen y″ ger r²."
+      "kommentar": "Termen \\(y^{\\prime\\prime}\\) ger \\(r^2\\)."
     },
     {
       "txt": "\\(r^2+4r-5=0\\)",
@@ -55757,7 +56059,7 @@ window.BANKMATF1 = [
     {
       "txt": "De svänger och amplituden avtar.",
       "ratt": true,
-      "kommentar": "Realdelen −1 ger dämpningen e^(−x)."
+      "kommentar": "Realdelen −1 ger dämpningen \\(e^{-x}\\)."
     },
     {
       "txt": "De växer utan att svänga.",
@@ -55794,22 +56096,22 @@ window.BANKMATF1 = [
     {
       "txt": "\\(y''+9y=0\\)",
       "ratt": false,
-      "kommentar": "r = ±3i ger svängningar med konstant amplitud."
+      "kommentar": "\\(r=\\pm3i\\) ger svängningar med konstant amplitud."
     },
     {
       "txt": "\\(y''+2y'+10y=0\\)",
       "ratt": true,
-      "kommentar": "r = −1 ± 3i ger dämpade svängningar."
+      "kommentar": "\\(r=-1\\pm3i\\) ger dämpade svängningar."
     },
     {
       "txt": "\\(y''-2y'+10y=0\\)",
       "ratt": false,
-      "kommentar": "r = 1 ± 3i ger svängningar som växer."
+      "kommentar": "\\(r=1\\pm3i\\) ger svängningar som växer."
     },
     {
       "txt": "\\(y''+5y'+6y=0\\)",
       "ratt": false,
-      "kommentar": "r = −2 och r = −3 ger ingen svängning."
+      "kommentar": "\\(r=-2\\) och \\(r=-3\\) ger ingen svängning."
     }
   ]
 },
@@ -56053,7 +56355,7 @@ window.BANKMATF1 = [
     {
       "txt": "\\(y_p=ax\\)",
       "ratt": false,
-      "kommentar": "Insättning ger 3a + 2ax. Konstanttermen 3a kan inte tas bort utan b."
+      "kommentar": "Insättning ger \\(3a+2ax\\). Konstanttermen \\(3a\\) kan inte tas bort utan \\(b\\)."
     },
     {
       "txt": "\\(y_p=ax+b\\)",
@@ -56068,7 +56370,7 @@ window.BANKMATF1 = [
     {
       "txt": "\\(y_p=a\\)",
       "ratt": false,
-      "kommentar": "En konstant kan inte ge termen 4x."
+      "kommentar": "En konstant kan inte ge termen \\(4x\\)."
     }
   ]
 },
@@ -56100,7 +56402,7 @@ window.BANKMATF1 = [
     {
       "txt": "\\(y_p=a\\sin x\\)",
       "ratt": false,
-      "kommentar": "Fel vinkelfrekvens. Högerledet innehåller sin 2x."
+      "kommentar": "Fel vinkelfrekvens. Högerledet innehåller \\(\\sin2x\\)."
     },
     {
       "txt": "\\(y_p=ax+b\\)",
@@ -56115,7 +56417,7 @@ window.BANKMATF1 = [
     {
       "txt": "\\(y_p=Ae^{2x}\\)",
       "ratt": false,
-      "kommentar": "En exponentialfunktion kan inte ge sin 2x."
+      "kommentar": "En exponentialfunktion kan inte ge \\(\\sin2x\\)."
     }
   ]
 },
@@ -56445,7 +56747,7 @@ window.BANKMATF1 = [
   "typ": "känna igen logistisk differentialekvation",
   "t": "<p>Vilken differentialekvation beskriver logistisk tillväxt med bärförmågan \\(K\\)?</p>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tillväxten bromsas när y närmar sig K</p><p>Faktorn \\(1-\\tfrac{y}{K}\\) är nära 1 när \\(y\\) är litet och blir 0 när \\(y=K\\).</p><div class=\"facit-matte\">\\[y'=ky\\left(1-\\frac{y}{K}\\right)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y'=ky\\left(1-\\frac yK\\right)\\)</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tillväxten bromsas när \\(y\\) närmar sig K</p><p>Faktorn \\(1-\\tfrac{y}{K}\\) är nära 1 när \\(y\\) är litet och blir 0 när \\(y=K\\).</p><div class=\"facit-matte\">\\[y'=ky\\left(1-\\frac{y}{K}\\right)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y'=ky\\left(1-\\frac yK\\right)\\)</p></div>",
   "familj": "Logistisk tillväxt",
   "formaga": [
     "begrepp"
@@ -57370,7 +57672,7 @@ window.BANKMATF1 = [
   "omr": "vad_ar_diffekv",
   "familj": "Riktningsfält och jämvikter",
   "t": "<p>En modell uppfyller \\(y'=y(y-4)\\). För vilket av värdena i alternativen är en lösningskurva avtagande?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tecknet på derivatan</p><p>Derivatan är negativ när faktorerna y och y − 4 har olika tecken.</p></li><li><p class=\"facit-rubrik\">Intervallet mellan nollställena</p><p>Det inträffar när 0 < y < 4. Av de fyra värdena ligger bara 2 i intervallet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> y = 2.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tecknet på derivatan</p><p>Derivatan är negativ när faktorerna \\(y\\) och \\(y-4\\) har olika tecken.</p></li><li><p class=\"facit-rubrik\">Intervallet mellan nollställena</p><p>Det inträffar när \\(0\\lt y\\lt4\\). Av de fyra värdena ligger bara 2 i intervallet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=2\\).</p></div>",
   "ledtrad": "<p>Vilket tecken ska \\(y'\\) ha när kurvan är avtagande? När har de två faktorerna olika tecken?</p>",
   "niva": "E",
   "poang": "1/0/0",
@@ -57389,24 +57691,24 @@ window.BANKMATF1 = [
   "visaAlternativ": true,
   "alternativ": [
     {
-      "txt": "y = 5",
+      "txt": "\\(y=5\\)",
       "ratt": false,
-      "kommentar": "Vid y = 5 är båda faktorerna positiva. Lutningen blir 5 · 1 = 5."
+      "kommentar": "Vid \\(y=5\\) är båda faktorerna positiva. Lutningen blir 5 · 1 = 5."
     },
     {
-      "txt": "y = 2",
+      "txt": "\\(y=2\\)",
       "ratt": true,
-      "kommentar": "När y är 2 blir derivatan 2 · (−2) = −4. Den negativa lutningen visar att kurvan är avtagande."
+      "kommentar": "När \\(y\\) är 2 blir derivatan 2 · (−2) = −4. Den negativa lutningen visar att kurvan är avtagande."
     },
     {
-      "txt": "y = −1",
+      "txt": "\\(y=-1\\)",
       "ratt": false,
-      "kommentar": "Vid y = −1 blir även den andra faktorn negativ. Produkten (−1) · (−5) är positiv."
+      "kommentar": "Vid \\(y=-1\\) blir även den andra faktorn negativ. Produkten (−1) · (−5) är positiv."
     },
     {
-      "txt": "y = 4",
+      "txt": "\\(y=4\\)",
       "ratt": false,
-      "kommentar": "Vid y = 4 försvinner faktorn y − 4. Då är lutningen noll."
+      "kommentar": "Vid \\(y=4\\) försvinner faktorn \\(y-4\\). Då är lutningen noll."
     }
   ]
 },
@@ -57597,30 +57899,30 @@ window.BANKMATF1 = [
   "självrättning": true,
   "t": "<p>En lösningskurva till \\(y'=t-y\\) går genom punkten \\((2,2)\\). Vilket påstående om kurvan är riktigt?</p>",
   "ledtrad": "<p>Vad krävs i en enda punkt för en vågrät tangent? Vad krävs för en konstant lösning?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pröva lutningen i punkten</p><p>När t = y = 2 är t − y = 0. Kurvan har alltså en vågrät tangent där.</p></li><li><p class=\"facit-rubrik\">Pröva om lösningen kan vara konstant</p><p>För den konstanta funktionen y = 2 är derivatan alltid noll. Högerledet t − 2 är däremot noll bara vid t = 2.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kurvan har en vågrät tangent vid t = 2.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pröva lutningen i punkten</p><p>När \\(t=y=2\\) är \\(t-y=0\\). Kurvan har alltså en vågrät tangent där.</p></li><li><p class=\"facit-rubrik\">Pröva om lösningen kan vara konstant</p><p>För den konstanta funktionen \\(y=2\\) är derivatan alltid noll. Högerledet \\(t-2\\) är däremot noll bara vid \\(t=2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kurvan har en vågrät tangent vid \\(t=2\\).</p></div>",
   "svarstyp": "alternativ",
   "rättSvar": null,
   "tolerans": null,
   "alternativ": [
     {
-      "txt": "Kurvan är den konstanta lösningen y = 2.",
+      "txt": "Kurvan är den konstanta lösningen \\(y=2\\).",
       "ratt": false,
-      "kommentar": "För att y = 2 ska vara en konstant lösning måste t − 2 vara noll för alla t. Det stämmer bara vid t = 2."
+      "kommentar": "För att \\(y=2\\) ska vara en konstant lösning måste \\(t-2\\) vara noll för alla \\(t\\). Det stämmer bara vid \\(t=2\\)."
     },
     {
-      "txt": "Kurvan har lutningen 1 vid t = 2.",
+      "txt": "Kurvan har lutningen 1 vid \\(t=2\\).",
       "ratt": false,
-      "kommentar": "Att punkten ligger på linjen y = t betyder inte att lösningskurvan har samma lutning som linjen."
+      "kommentar": "Att punkten ligger på linjen \\(y=t\\) betyder inte att lösningskurvan har samma lutning som linjen."
     },
     {
-      "txt": "Kurvan går genom origo eftersom t − y är noll där.",
+      "txt": "Kurvan går genom origo eftersom \\(t-y\\) är noll där.",
       "ratt": false,
       "kommentar": "I origo skulle lutningen vara noll. Det säger inte att just den här kurvan går genom origo."
     },
     {
-      "txt": "Kurvan har en vågrät tangent vid t = 2.",
+      "txt": "Kurvan har en vågrät tangent vid \\(t=2\\).",
       "ratt": true,
-      "kommentar": "I punkten (2, 2) ger differentialekvationen y′ = 2 − 2 = 0. Därför är tangenten vågrät där."
+      "kommentar": "I punkten (2, 2) ger differentialekvationen \\(y^{\\prime}=2-2=0\\). Därför är tangenten vågrät där."
     }
   ],
   "visaAlternativ": true
@@ -57690,7 +57992,7 @@ window.BANKMATF1 = [
   "miniräknare": true,
   "geogebra": true,
   "självrättning": true,
-  "t": "<p>Figuren visar riktningsfältet till en differentialekvation. Två lösningar börjar strax över respektive strax under den vågräta jämviktslinjen. Vad händer med dem när t ökar?</p><span class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Riktningsfält med negativa lutningar under y = 2, vågräta streck på y = 2 och positiva lutningar ovanför.\" viewBox=\"0 0 315 153\" style=\"max-width:100%;height:auto\"><rect width=\"315\" height=\"153\" rx=\"7\" fill=\"white\"/><g fill=\"#203044\" font-size=\"15\" font-family=\"sans-serif\"><line x1=\"52\" y1=\"142\" x2=\"52\" y2=\"15\" stroke=\"#445367\" stroke-width=\"2\"/><line x1=\"45\" y1=\"133\" x2=\"287\" y2=\"133\" stroke=\"#445367\" stroke-width=\"2\"/><text x=\"36\" y=\"20\" text-anchor=\"middle\">y</text><text x=\"296\" y=\"138\" text-anchor=\"middle\">t</text><text x=\"35\" y=\"138\" text-anchor=\"middle\">0</text><line x1=\"73.42229123600033\" y1=\"125.84458247200067\" x2=\"80.57770876399967\" y2=\"140.15541752799933\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"98.42229123600033\" y1=\"125.84458247200067\" x2=\"105.57770876399967\" y2=\"140.15541752799933\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"123.42229123600033\" y1=\"125.84458247200067\" x2=\"130.57770876399965\" y2=\"140.15541752799933\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"148.42229123600035\" y1=\"125.84458247200067\" x2=\"155.57770876399965\" y2=\"140.15541752799933\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"173.42229123600035\" y1=\"125.84458247200067\" x2=\"180.57770876399965\" y2=\"140.15541752799933\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"198.42229123600035\" y1=\"125.84458247200067\" x2=\"205.57770876399965\" y2=\"140.15541752799933\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"223.42229123600035\" y1=\"125.84458247200067\" x2=\"230.57770876399965\" y2=\"140.15541752799933\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"248.42229123600035\" y1=\"125.84458247200067\" x2=\"255.57770876399965\" y2=\"140.15541752799933\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"273.4222912360003\" y1=\"125.84458247200067\" x2=\"280.5777087639997\" y2=\"140.15541752799933\" stroke=\"#365870\" stroke-width=\"2\"/><text x=\"35\" y=\"113\" text-anchor=\"middle\">1</text><line x1=\"71.34314575050762\" y1=\"102.34314575050762\" x2=\"82.65685424949238\" y2=\"113.65685424949238\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"96.34314575050762\" y1=\"102.34314575050762\" x2=\"107.65685424949238\" y2=\"113.65685424949238\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"121.34314575050762\" y1=\"102.34314575050762\" x2=\"132.65685424949237\" y2=\"113.65685424949238\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"146.34314575050763\" y1=\"102.34314575050762\" x2=\"157.65685424949237\" y2=\"113.65685424949238\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"171.34314575050763\" y1=\"102.34314575050762\" x2=\"182.65685424949237\" y2=\"113.65685424949238\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"196.34314575050763\" y1=\"102.34314575050762\" x2=\"207.65685424949237\" y2=\"113.65685424949238\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"221.34314575050763\" y1=\"102.34314575050762\" x2=\"232.65685424949237\" y2=\"113.65685424949238\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"246.34314575050763\" y1=\"102.34314575050762\" x2=\"257.65685424949237\" y2=\"113.65685424949238\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"271.34314575050763\" y1=\"102.34314575050762\" x2=\"282.65685424949237\" y2=\"113.65685424949238\" stroke=\"#365870\" stroke-width=\"2\"/><text x=\"35\" y=\"88\" text-anchor=\"middle\">2</text><line x1=\"69.0\" y1=\"83.0\" x2=\"85.0\" y2=\"83.0\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"94.0\" y1=\"83.0\" x2=\"110.0\" y2=\"83.0\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"119.0\" y1=\"83.0\" x2=\"135.0\" y2=\"83.0\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"144.0\" y1=\"83.0\" x2=\"160.0\" y2=\"83.0\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"169.0\" y1=\"83.0\" x2=\"185.0\" y2=\"83.0\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"194.0\" y1=\"83.0\" x2=\"210.0\" y2=\"83.0\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"219.0\" y1=\"83.0\" x2=\"235.0\" y2=\"83.0\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"244.0\" y1=\"83.0\" x2=\"260.0\" y2=\"83.0\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"269.0\" y1=\"83.0\" x2=\"285.0\" y2=\"83.0\" stroke=\"#365870\" stroke-width=\"2\"/><text x=\"35\" y=\"63\" text-anchor=\"middle\">3</text><line x1=\"71.34314575050762\" y1=\"63.65685424949238\" x2=\"82.65685424949238\" y2=\"52.34314575050762\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"96.34314575050762\" y1=\"63.65685424949238\" x2=\"107.65685424949238\" y2=\"52.34314575050762\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"121.34314575050762\" y1=\"63.65685424949238\" x2=\"132.65685424949237\" y2=\"52.34314575050762\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"146.34314575050763\" y1=\"63.65685424949238\" x2=\"157.65685424949237\" y2=\"52.34314575050762\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"171.34314575050763\" y1=\"63.65685424949238\" x2=\"182.65685424949237\" y2=\"52.34314575050762\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"196.34314575050763\" y1=\"63.65685424949238\" x2=\"207.65685424949237\" y2=\"52.34314575050762\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"221.34314575050763\" y1=\"63.65685424949238\" x2=\"232.65685424949237\" y2=\"52.34314575050762\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"246.34314575050763\" y1=\"63.65685424949238\" x2=\"257.65685424949237\" y2=\"52.34314575050762\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"271.34314575050763\" y1=\"63.65685424949238\" x2=\"282.65685424949237\" y2=\"52.34314575050762\" stroke=\"#365870\" stroke-width=\"2\"/><text x=\"35\" y=\"38\" text-anchor=\"middle\">4</text><line x1=\"73.42229123600033\" y1=\"40.155417527999326\" x2=\"80.57770876399967\" y2=\"25.844582472000674\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"98.42229123600033\" y1=\"40.155417527999326\" x2=\"105.57770876399967\" y2=\"25.844582472000674\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"123.42229123600033\" y1=\"40.155417527999326\" x2=\"130.57770876399965\" y2=\"25.844582472000674\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"148.42229123600035\" y1=\"40.155417527999326\" x2=\"155.57770876399965\" y2=\"25.844582472000674\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"173.42229123600035\" y1=\"40.155417527999326\" x2=\"180.57770876399965\" y2=\"25.844582472000674\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"198.42229123600035\" y1=\"40.155417527999326\" x2=\"205.57770876399965\" y2=\"25.844582472000674\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"223.42229123600035\" y1=\"40.155417527999326\" x2=\"230.57770876399965\" y2=\"25.844582472000674\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"248.42229123600035\" y1=\"40.155417527999326\" x2=\"255.57770876399965\" y2=\"25.844582472000674\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"273.4222912360003\" y1=\"40.155417527999326\" x2=\"280.5777087639997\" y2=\"25.844582472000674\" stroke=\"#365870\" stroke-width=\"2\"/></g></svg></span>",
+  "t": "<p>Figuren visar riktningsfältet till en differentialekvation. Två lösningar börjar strax över respektive strax under den vågräta jämviktslinjen. Vad händer med dem när \\(t\\) ökar?</p><span class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Riktningsfält med negativa lutningar under y = 2, vågräta streck på y = 2 och positiva lutningar ovanför.\" viewBox=\"0 0 315 153\" style=\"max-width:100%;height:auto\"><rect width=\"315\" height=\"153\" rx=\"7\" fill=\"white\"/><g fill=\"#203044\" font-size=\"15\" font-family=\"sans-serif\"><line x1=\"52\" y1=\"142\" x2=\"52\" y2=\"15\" stroke=\"#445367\" stroke-width=\"2\"/><line x1=\"45\" y1=\"133\" x2=\"287\" y2=\"133\" stroke=\"#445367\" stroke-width=\"2\"/><text x=\"36\" y=\"20\" text-anchor=\"middle\">y</text><text x=\"296\" y=\"138\" text-anchor=\"middle\">t</text><text x=\"35\" y=\"138\" text-anchor=\"middle\">0</text><line x1=\"73.42229123600033\" y1=\"125.84458247200067\" x2=\"80.57770876399967\" y2=\"140.15541752799933\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"98.42229123600033\" y1=\"125.84458247200067\" x2=\"105.57770876399967\" y2=\"140.15541752799933\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"123.42229123600033\" y1=\"125.84458247200067\" x2=\"130.57770876399965\" y2=\"140.15541752799933\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"148.42229123600035\" y1=\"125.84458247200067\" x2=\"155.57770876399965\" y2=\"140.15541752799933\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"173.42229123600035\" y1=\"125.84458247200067\" x2=\"180.57770876399965\" y2=\"140.15541752799933\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"198.42229123600035\" y1=\"125.84458247200067\" x2=\"205.57770876399965\" y2=\"140.15541752799933\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"223.42229123600035\" y1=\"125.84458247200067\" x2=\"230.57770876399965\" y2=\"140.15541752799933\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"248.42229123600035\" y1=\"125.84458247200067\" x2=\"255.57770876399965\" y2=\"140.15541752799933\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"273.4222912360003\" y1=\"125.84458247200067\" x2=\"280.5777087639997\" y2=\"140.15541752799933\" stroke=\"#365870\" stroke-width=\"2\"/><text x=\"35\" y=\"113\" text-anchor=\"middle\">1</text><line x1=\"71.34314575050762\" y1=\"102.34314575050762\" x2=\"82.65685424949238\" y2=\"113.65685424949238\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"96.34314575050762\" y1=\"102.34314575050762\" x2=\"107.65685424949238\" y2=\"113.65685424949238\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"121.34314575050762\" y1=\"102.34314575050762\" x2=\"132.65685424949237\" y2=\"113.65685424949238\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"146.34314575050763\" y1=\"102.34314575050762\" x2=\"157.65685424949237\" y2=\"113.65685424949238\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"171.34314575050763\" y1=\"102.34314575050762\" x2=\"182.65685424949237\" y2=\"113.65685424949238\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"196.34314575050763\" y1=\"102.34314575050762\" x2=\"207.65685424949237\" y2=\"113.65685424949238\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"221.34314575050763\" y1=\"102.34314575050762\" x2=\"232.65685424949237\" y2=\"113.65685424949238\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"246.34314575050763\" y1=\"102.34314575050762\" x2=\"257.65685424949237\" y2=\"113.65685424949238\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"271.34314575050763\" y1=\"102.34314575050762\" x2=\"282.65685424949237\" y2=\"113.65685424949238\" stroke=\"#365870\" stroke-width=\"2\"/><text x=\"35\" y=\"88\" text-anchor=\"middle\">2</text><line x1=\"69.0\" y1=\"83.0\" x2=\"85.0\" y2=\"83.0\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"94.0\" y1=\"83.0\" x2=\"110.0\" y2=\"83.0\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"119.0\" y1=\"83.0\" x2=\"135.0\" y2=\"83.0\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"144.0\" y1=\"83.0\" x2=\"160.0\" y2=\"83.0\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"169.0\" y1=\"83.0\" x2=\"185.0\" y2=\"83.0\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"194.0\" y1=\"83.0\" x2=\"210.0\" y2=\"83.0\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"219.0\" y1=\"83.0\" x2=\"235.0\" y2=\"83.0\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"244.0\" y1=\"83.0\" x2=\"260.0\" y2=\"83.0\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"269.0\" y1=\"83.0\" x2=\"285.0\" y2=\"83.0\" stroke=\"#365870\" stroke-width=\"2\"/><text x=\"35\" y=\"63\" text-anchor=\"middle\">3</text><line x1=\"71.34314575050762\" y1=\"63.65685424949238\" x2=\"82.65685424949238\" y2=\"52.34314575050762\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"96.34314575050762\" y1=\"63.65685424949238\" x2=\"107.65685424949238\" y2=\"52.34314575050762\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"121.34314575050762\" y1=\"63.65685424949238\" x2=\"132.65685424949237\" y2=\"52.34314575050762\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"146.34314575050763\" y1=\"63.65685424949238\" x2=\"157.65685424949237\" y2=\"52.34314575050762\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"171.34314575050763\" y1=\"63.65685424949238\" x2=\"182.65685424949237\" y2=\"52.34314575050762\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"196.34314575050763\" y1=\"63.65685424949238\" x2=\"207.65685424949237\" y2=\"52.34314575050762\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"221.34314575050763\" y1=\"63.65685424949238\" x2=\"232.65685424949237\" y2=\"52.34314575050762\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"246.34314575050763\" y1=\"63.65685424949238\" x2=\"257.65685424949237\" y2=\"52.34314575050762\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"271.34314575050763\" y1=\"63.65685424949238\" x2=\"282.65685424949237\" y2=\"52.34314575050762\" stroke=\"#365870\" stroke-width=\"2\"/><text x=\"35\" y=\"38\" text-anchor=\"middle\">4</text><line x1=\"73.42229123600033\" y1=\"40.155417527999326\" x2=\"80.57770876399967\" y2=\"25.844582472000674\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"98.42229123600033\" y1=\"40.155417527999326\" x2=\"105.57770876399967\" y2=\"25.844582472000674\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"123.42229123600033\" y1=\"40.155417527999326\" x2=\"130.57770876399965\" y2=\"25.844582472000674\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"148.42229123600035\" y1=\"40.155417527999326\" x2=\"155.57770876399965\" y2=\"25.844582472000674\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"173.42229123600035\" y1=\"40.155417527999326\" x2=\"180.57770876399965\" y2=\"25.844582472000674\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"198.42229123600035\" y1=\"40.155417527999326\" x2=\"205.57770876399965\" y2=\"25.844582472000674\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"223.42229123600035\" y1=\"40.155417527999326\" x2=\"230.57770876399965\" y2=\"25.844582472000674\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"248.42229123600035\" y1=\"40.155417527999326\" x2=\"255.57770876399965\" y2=\"25.844582472000674\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"273.4222912360003\" y1=\"40.155417527999326\" x2=\"280.5777087639997\" y2=\"25.844582472000674\" stroke=\"#365870\" stroke-width=\"2\"/></g></svg></span>",
   "ledtrad": "<p>Åt vilket håll lutar strecken strax över och strax under linjen?</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ovanför jämviktslinjen</p><p>Fältstrecken lutar uppåt åt höger. Lösningen ovanför jämvikten växer.</p></li><li><p class=\"facit-rubrik\">Nedanför jämviktslinjen</p><p>Här lutar strecken nedåt åt höger. Lösningen under jämvikten avtar. Båda rör sig bort från jämvikten, som därför är instabil.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Båda rör sig bort från jämviktslinjen.</p></div>",
   "svarstyp": "alternativ",
@@ -57830,18 +58132,18 @@ window.BANKMATF1 = [
   "självrättning": true,
   "t": "<p>För heltal \\(a\\) och \\(b\\) vill man visa att om \\(a+b\\) är udda så är \\(a-b\\) udda. Vilket resonemang genomför beviset med kontraposition?</p>",
   "ledtrad": "<p>Vilket påstående om summan följer om du antar att differensen är jämn?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vänd på implikationen och negera båda leden</p><p>Det räcker att visa att om a − b är jämnt, så är a + b jämnt.</p></li><li><p class=\"facit-rubrik\">Knyt ihop uttrycken</p><p>a + b = (a − b) + 2b. Om a − b är jämnt är båda termerna jämna. Summan är då jämn.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Anta att a − b är jämnt och skriv a + b som (a − b) + 2b.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vänd på implikationen och negera båda leden</p><p>Det räcker att visa att om \\(a-b\\) är jämnt, så är \\(a+b\\) jämnt.</p></li><li><p class=\"facit-rubrik\">Knyt ihop uttrycken</p><p>\\(a+b=(a-b)+2b\\). Om \\(a-b\\) är jämnt är båda termerna jämna. Summan är då jämn.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Anta att \\(a-b\\) är jämnt och skriv \\(a+b\\) som \\((a-b)+2b\\).</p></div>",
   "svarstyp": "alternativ",
   "rättSvar": null,
   "tolerans": null,
   "alternativ": [
     {
-      "txt": "Anta att a − b är jämnt. Då är a + b = (a − b) + 2b också jämnt.",
+      "txt": "Anta att \\(a-b\\) är jämnt. Då är \\(a+b=(a-b)+2b\\) också jämnt.",
       "ratt": true,
-      "kommentar": "Kontraposition börjar med att förneka slutsatsen. Om differensen är jämn kan tillägget 2b inte göra summan udda."
+      "kommentar": "Kontraposition börjar med att förneka slutsatsen. Om differensen är jämn kan tillägget \\(2b\\) inte göra summan udda."
     },
     {
-      "txt": "Anta att a − b är udda. Då är a + b också udda, vilket är kontrapositionen.",
+      "txt": "Anta att \\(a-b\\) är udda. Då är \\(a+b\\) också udda, vilket är kontrapositionen.",
       "ratt": false,
       "kommentar": "Påståendet är sant, men här har villkor och slutsats bara bytt plats. I en kontraposition ska båda också negeras."
     },
@@ -57851,7 +58153,7 @@ window.BANKMATF1 = [
       "kommentar": "Två udda tal kan också ha jämn differens. Det fallet saknas i resonemanget."
     },
     {
-      "txt": "Anta att a + b är udda. Då måste båda talen vara udda.",
+      "txt": "Anta att \\(a+b\\) är udda. Då måste båda talen vara udda.",
       "ratt": false,
       "kommentar": "Två udda tal har jämn summa. För att summan ska bli udda måste det ena talet vara jämnt och det andra udda."
     }
@@ -58326,7 +58628,7 @@ window.BANKMATF1 = [
   "självrättning": true,
   "t": "<p>En givare visar hur tryckskillnaden \\(p\\) mellan en behållare och omgivningen avtar. Vilken rad i tabellen kan komma från en lösning till \\(p'=kp\\) med konstant \\(k\\)? Tryckskillnaden anges i kPa.</p><table class=\"data\"><thead><tr><th scope=\"col\">Rad</th><th scope=\"col\">0 min</th><th scope=\"col\">1 min</th><th scope=\"col\">3 min</th></tr></thead><tbody><tr><td>A</td><td>64</td><td>48</td><td>32</td></tr><tr><td>B</td><td>64</td><td>48</td><td>27</td></tr><tr><td>C</td><td>64</td><td>32</td><td>16</td></tr><tr><td>D</td><td>64</td><td>56</td><td>40</td></tr></tbody></table>",
   "ledtrad": "<p>Hur stor är minskningen per minut i procent under vart och ett av intervallen? Är intervallen lika långa?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två minuter motsvarar två enminutersintervall</p><p>Om faktorn från 0 till 1 min är r måste faktorn från 1 till 3 min vara r².</p></li><li><p class=\"facit-rubrik\">Pröva rad B</p><p>Från 64 till 48 är faktorn 3/4. Efter ytterligare två minuter blir värdet 48 · (3/4)² = 27. I de andra raderna följer det tredje värdet inte den faktorn som de två första värdena bestämmer.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Rad B.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två minuter motsvarar två enminutersintervall</p><p>Om faktorn från 0 till 1 min är \\(r\\) måste faktorn från 1 till 3 min vara \\(r^2\\).</p></li><li><p class=\"facit-rubrik\">Pröva rad B</p><p>Från 64 till 48 är faktorn 3/4. Efter ytterligare två minuter blir värdet 48 · (3/4)² = 27. I de andra raderna följer det tredje värdet inte den faktorn som de två första värdena bestämmer.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Rad B.</p></div>",
   "svarstyp": "alternativ",
   "rättSvar": null,
   "tolerans": null,
@@ -58465,32 +58767,32 @@ window.BANKMATF1 = [
   "miniräknare": false,
   "geogebra": false,
   "självrättning": true,
-  "t": "<p>På en tavla står alla tvåsiffriga positiva heltal med siffersumman 7. En elev vill beskriva mängden med uttrycket 10a + b, där a är tiotalssiffran och b entalssiffran. Vilket alternativ ger precis talen på tavlan?</p>",
+  "t": "<p>På en tavla står alla tvåsiffriga positiva heltal med siffersumman 7. En elev vill beskriva mängden med uttrycket \\(10a+b\\), där \\(a\\) är tiotalssiffran och \\(b\\) entalssiffran. Vilket alternativ ger precis talen på tavlan?</p>",
   "ledtrad": "<p>Vilka villkor ska siffrorna uppfylla? Får den första siffran vara noll?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Uttryck båda siffrorna med en variabel</p><p>Villkoret a + b = 7 ger b = 7 − a. Talen har därför formen 10a + (7 − a) = 9a + 7.</p></li><li><p class=\"facit-rubrik\">Avgränsa tiotalssiffran</p><p>a är minst 1 eftersom talet har två siffror och högst 7 eftersom b inte kan vara negativ. Det första talet blir 16 och det sista 70.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9a + 7 för heltal a från 1 till och med 7.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Uttryck båda siffrorna med en variabel</p><p>Villkoret \\(a+b=7\\) ger \\(b=7-a\\). Talen har därför formen \\(10a+(7-a)=9a+7\\).</p></li><li><p class=\"facit-rubrik\">Avgränsa tiotalssiffran</p><p>\\(a\\) är minst 1 eftersom talet har två siffror och högst 7 eftersom \\(b\\) inte kan vara negativ. Det första talet blir 16 och det sista 70.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(9a+7\\) för heltal \\(a\\) från 1 till och med 7.</p></div>",
   "svarstyp": "alternativ",
   "rättSvar": null,
   "tolerans": null,
   "alternativ": [
     {
-      "txt": "9a + 7 för heltal 0 ≤ a ≤ 7.",
+      "txt": "\\(9a+7\\) för heltal \\(0\\le a\\le7\\).",
       "ratt": false,
-      "kommentar": "När a är 0 får du talet 7. Det har bara en siffra."
+      "kommentar": "När \\(a\\) är 0 får du talet 7. Det har bara en siffra."
     },
     {
-      "txt": "11a + 7 för heltal 1 ≤ a ≤ 7.",
+      "txt": "\\(11a+7\\) för heltal \\(1\\le a\\le7\\).",
       "ratt": false,
-      "kommentar": "Pröva a = 1. Då får du 18, vars siffror har summan 9."
+      "kommentar": "Pröva \\(a=1\\). Då får du 18, vars siffror har summan 9."
     },
     {
-      "txt": "9a + 7 för heltal 1 ≤ a ≤ 6.",
+      "txt": "\\(9a+7\\) för heltal \\(1\\le a\\le6\\).",
       "ratt": false,
       "kommentar": "Talet 70 har också siffersumman 7. För att få med det behöver tiotalssiffran kunna vara 7."
     },
     {
-      "txt": "9a + 7 för heltal 1 ≤ a ≤ 7.",
+      "txt": "\\(9a+7\\) för heltal \\(1\\le a\\le7\\).",
       "ratt": true,
-      "kommentar": "Entalssiffran är 7 − a. Då blir talet 10a + 7 − a, där a kan vara allt från 1 till 7."
+      "kommentar": "Entalssiffran är \\(7-a\\). Då blir talet \\(10a+7-a\\), där \\(a\\) kan vara allt från 1 till 7."
     }
   ],
   "visaAlternativ": true

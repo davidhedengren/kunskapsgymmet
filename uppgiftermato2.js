@@ -2888,8 +2888,8 @@ window.BANKMATO2 = [
     "poang": "1/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Punkten på enhetscirkeln motsvarar vinkeln \\(210^\\circ\\). Vilken är punktens x-koordinat?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">x-koordinaten är cosinus: \\(x=\\cos v\\)</p><p>Vi söker alltså \\(\\cos210^\\circ\\).</p></li><li><p class=\"facit-rubrik\">\\(210^\\circ=180^\\circ+30^\\circ\\) ligger i tredje kvadranten</p><p>Där är x-koordinaten negativ.</p></li><li><p class=\"facit-rubrik\">Referensvinkeln \\(30^\\circ\\) ger beloppet \\(\\tfrac{\\sqrt3}{2}\\)</p><div class=\"facit-matte\">\\[x=\\cos210^\\circ=-\\cos30^\\circ=-\\frac{\\sqrt3}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-\\sqrt3/2\\)</p></div>",
+    "t": "<p>Punkten på enhetscirkeln motsvarar vinkeln \\(210^\\circ\\). Vilken är punktens \\(x\\)-koordinat?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(x\\)-koordinaten är cosinus: \\(x=\\cos v\\)</p><p>Vi söker alltså \\(\\cos210^\\circ\\).</p></li><li><p class=\"facit-rubrik\">\\(210^\\circ=180^\\circ+30^\\circ\\) ligger i tredje kvadranten</p><p>Där är \\(x\\)-koordinaten negativ.</p></li><li><p class=\"facit-rubrik\">Referensvinkeln \\(30^\\circ\\) ger beloppet \\(\\tfrac{\\sqrt3}{2}\\)</p><div class=\"facit-matte\">\\[x=\\cos210^\\circ=-\\cos30^\\circ=-\\frac{\\sqrt3}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-\\sqrt3/2\\)</p></div>",
     "familj": "Koordinater och tecken i enhetscirkeln",
     "formaga": [
       "begrepp"
@@ -2909,7 +2909,7 @@ window.BANKMATO2 = [
       {
         "txt": "\\(\\sqrt3/2\\)",
         "ratt": false,
-        "kommentar": "Rätt belopp men fel tecken. \\(210^\\circ\\) ligger i tredje kvadranten, till vänster om y-axeln, så x-koordinaten är negativ."
+        "kommentar": "Rätt belopp men fel tecken. \\(210^\\circ\\) ligger i tredje kvadranten, till vänster om \\(y\\)-axeln, så \\(x\\)-koordinaten är negativ."
       },
       {
         "txt": "\\(-\\sqrt3/2\\)",
@@ -2918,12 +2918,12 @@ window.BANKMATO2 = [
       {
         "txt": "\\(1/2\\)",
         "ratt": false,
-        "kommentar": "Det är beloppet av y-koordinaten (sinus), och tecknet är också fel. x-koordinaten är cosinus."
+        "kommentar": "Det är beloppet av \\(y\\)-koordinaten (sinus), och tecknet är också fel. \\(x\\)-koordinaten är cosinus."
       },
       {
         "txt": "\\(-1/2\\)",
         "ratt": false,
-        "kommentar": "Det är y-koordinaten, alltså \\(\\sin210^\\circ\\). Frågan gäller x-koordinaten, som är cosinus."
+        "kommentar": "Det är \\(y\\)-koordinaten, alltså \\(\\sin210^\\circ\\). Frågan gäller \\(x\\)-koordinaten, som är cosinus."
       }
     ]
   },
@@ -13785,7 +13785,27 @@ window.BANKMATO2 = [
     "omrTidigare": [
       "trig_ekvationer"
     ],
-    "alternativ": [{"txt": "\\(-1&lt;a&lt;1\\)", "ratt": true}, {"txt": "Bara \\(a=1\\)", "ratt": false, "kommentar": "sin x = 1 har bara lösningen x = 90°."}, {"txt": "\\(|a|&gt;1\\)", "ratt": false, "kommentar": "sin x kan aldrig vara större än 1 eller mindre än −1."}, {"txt": "Bara \\(a=-1\\)", "ratt": false, "kommentar": "sin x = −1 har bara lösningen x = 270°."}]
+    "alternativ": [
+      {
+        "txt": "\\(-1&lt;a&lt;1\\)",
+        "ratt": true
+      },
+      {
+        "txt": "Bara \\(a=1\\)",
+        "ratt": false,
+        "kommentar": "\\(\\sin x=1\\) har bara lösningen \\(x=90^\\circ\\)."
+      },
+      {
+        "txt": "\\(|a|&gt;1\\)",
+        "ratt": false,
+        "kommentar": "\\(\\sin x\\) kan aldrig vara större än 1 eller mindre än −1."
+      },
+      {
+        "txt": "Bara \\(a=-1\\)",
+        "ratt": false,
+        "kommentar": "\\(\\sin x=-1\\) har bara lösningen \\(x=270^\\circ\\)."
+      }
+    ]
   },
   {
     "id": "1.402",
@@ -47991,7 +48011,27 @@ window.BANKMATO2 = [
     "omrTidigare": [
       "grafer_asymptoter"
     ],
-    "alternativ": [{"txt": "\\(x=1\\)", "ratt": false, "kommentar": "ln 1 = 0, så x = 1 är ett nollställe, inte en asymptot."}, {"txt": "\\(y=0\\)", "ratt": false, "kommentar": "y = 0 är en vågrät linje, inte en lodrät."}, {"txt": "\\(x=0\\)", "ratt": true}, {"txt": "Ingen", "ratt": false, "kommentar": "ln x går mot −∞ när x går mot 0 från höger. Då finns en lodrät asymptot."}]
+    "alternativ": [
+      {
+        "txt": "\\(x=1\\)",
+        "ratt": false,
+        "kommentar": "\\(\\ln1=0\\), så \\(x=1\\) är ett nollställe, inte en asymptot."
+      },
+      {
+        "txt": "\\(y=0\\)",
+        "ratt": false,
+        "kommentar": "\\(y=0\\) är en vågrät linje, inte en lodrät."
+      },
+      {
+        "txt": "\\(x=0\\)",
+        "ratt": true
+      },
+      {
+        "txt": "Ingen",
+        "ratt": false,
+        "kommentar": "\\(\\ln x\\) går mot \\(-\\infty\\) när \\(x\\) går mot 0 från höger. Då finns en lodrät asymptot."
+      }
+    ]
   },
   {
     "id": "2.487",
@@ -48054,7 +48094,27 @@ window.BANKMATO2 = [
     "omrTidigare": [
       "grafer_asymptoter"
     ],
-    "alternativ": [{"txt": "\\(x=0\\)", "ratt": false, "kommentar": "x = 0 är en lodrät linje, inte en vågrät."}, {"txt": "\\(y=1\\)", "ratt": false, "kommentar": "e⁰ = 1 är värdet när x = 0. När x växer går e⁻ˣ mot 0."}, {"txt": "\\(y=0\\)", "ratt": true}, {"txt": "Ingen", "ratt": false, "kommentar": "e⁻ˣ går mot 0 när x växer, så y = 0 är en asymptot."}]
+    "alternativ": [
+      {
+        "txt": "\\(x=0\\)",
+        "ratt": false,
+        "kommentar": "\\(x=0\\) är en lodrät linje, inte en vågrät."
+      },
+      {
+        "txt": "\\(y=1\\)",
+        "ratt": false,
+        "kommentar": "\\(e^0=1\\) är värdet när \\(x=0\\). När \\(x\\) växer går \\(e^{-x}\\) mot 0."
+      },
+      {
+        "txt": "\\(y=0\\)",
+        "ratt": true
+      },
+      {
+        "txt": "Ingen",
+        "ratt": false,
+        "kommentar": "\\(e^{-x}\\) går mot 0 när \\(x\\) växer, så \\(y=0\\) är en asymptot."
+      }
+    ]
   },
   {
     "id": "2.414",
@@ -48789,7 +48849,27 @@ window.BANKMATO2 = [
     "omrTidigare": [
       "grafer_asymptoter"
     ],
-    "alternativ": [{"txt": "en maximipunkt", "ratt": true}, {"txt": "en minimipunkt", "ratt": false, "kommentar": "Funktionen växer före x = 2 och avtar efter. Det ger en topp, inte en botten."}, {"txt": "en terrasspunkt", "ratt": false, "kommentar": "Vid en terrasspunkt har derivatan samma tecken på båda sidor."}, {"txt": "en lodrät asymptot", "ratt": false, "kommentar": "Funktionen är deriverbar i x = 2, så där finns ingen asymptot."}]
+    "alternativ": [
+      {
+        "txt": "en maximipunkt",
+        "ratt": true
+      },
+      {
+        "txt": "en minimipunkt",
+        "ratt": false,
+        "kommentar": "Funktionen växer före \\(x=2\\) och avtar efter. Det ger en topp, inte en botten."
+      },
+      {
+        "txt": "en terrasspunkt",
+        "ratt": false,
+        "kommentar": "Vid en terrasspunkt har derivatan samma tecken på båda sidor."
+      },
+      {
+        "txt": "en lodrät asymptot",
+        "ratt": false,
+        "kommentar": "Funktionen är deriverbar i \\(x=2\\), så där finns ingen asymptot."
+      }
+    ]
   },
   {
     "id": "2.538",
@@ -67565,7 +67645,7 @@ window.BANKMATO2 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Området under linjen \\(y=3\\) för \\(0\\le x\\le4\\) roteras ett varv kring x-axeln. Vilken kropp bildas?</p>",
+    "t": "<p>Området under linjen \\(y=3\\) för \\(0\\le x\\le4\\) roteras ett varv kring \\(x\\)-axeln. Vilken kropp bildas?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Se vad linjen beskriver när den roterar</p><p>Alla punkter på linjen \\(y=3\\) har avståndet 3 till \\(x\\)-axeln. Radien är därför lika stor överallt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En cylinder med radien 3 och höjden 4.</p></div>",
     "familj": "Rotationsvolymer",
     "geogebra": false,
@@ -90709,7 +90789,27 @@ window.BANKMATO2 = [
     "familjTidigare": [
       "Polynomekvationer med komplexa lösningar"
     ],
-    "alternativ": [{"txt": "\\(-2i\\)", "ratt": false, "kommentar": "−2i har negativ imaginärdel."}, {"txt": "\\(2i\\)", "ratt": true}, {"txt": "2", "ratt": false, "kommentar": "2² + 4 = 8, inte 0."}, {"txt": "−2", "ratt": false, "kommentar": "(−2)² + 4 = 8, inte 0."}]
+    "alternativ": [
+      {
+        "txt": "\\(-2i\\)",
+        "ratt": false,
+        "kommentar": "\\(-2i\\) har negativ imaginärdel."
+      },
+      {
+        "txt": "\\(2i\\)",
+        "ratt": true
+      },
+      {
+        "txt": "2",
+        "ratt": false,
+        "kommentar": "2² + 4 = 8, inte 0."
+      },
+      {
+        "txt": "−2",
+        "ratt": false,
+        "kommentar": "(−2)² + 4 = 8, inte 0."
+      }
+    ]
   },
   {
     "id": "4.402",
@@ -91091,61 +91191,61 @@ window.BANKMATO2 = [
     ]
   },
   {
-  "id": "4.460",
-  "kap": 5,
-  "omr": "faktorsatsen",
-  "kurs": [
-    "2c"
-  ],
-  "niva": "E",
-  "poang": "1/0/0",
-  "t": "<p>För ett polynom \\(P\\) gäller \\(P(2)=0\\). Vilken av följande faktorer måste då finnas i \\(P(x)\\)?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorsatsen: \\(P(a)=0\\Leftrightarrow(x-a)\\text{ är en faktor}\\)</p><p>Det givna nollstället är a = 2. Sätt in det i faktorn x−a.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x-2\\).</p></div>",
-  "familj": "Faktorsatsen och faktorisering",
-  "geogebra": false,
-  "miniräknare": true,
-  "svarstyp": "alternativ",
-  "rättSvar": null,
-  "tolerans": null,
-  "självrättning": true,
-  "formaga": [
-    "begrepp"
-  ],
-  "ledtrad": "<p>Vilken faktor blir noll just när \\(x=2\\)?</p>",
-  "traningsniva": 1,
-  "arbetsinsats": 1,
-  "spel": true,
-  "familjNyckel": "faktorsatsen__faktorsatsen_och_faktorisering",
-  "idTidigare": "mato1 1.496",
-  "omrTidigare": [
-    "polynom_komplexa"
-  ],
-  "familjTidigare": [
-    "Faktorsatsen, faktorisering och polynomrötter"
-  ],
-  "alternativ": [
-    {
-      "txt": "\\(x-2\\)",
-      "ratt": true
-    },
-    {
-      "txt": "\\(x+2\\)",
-      "ratt": false,
-      "kommentar": "x+2 skulle kräva nollstället −2, vilket inte är givet."
-    },
-    {
-      "txt": "\\(2x-1\\)",
-      "ratt": false,
-      "kommentar": "2x−1 skulle kräva nollstället 1/2, vilket inte är givet."
-    },
-    {
-      "txt": "\\(x^2+2\\)",
-      "ratt": false,
-      "kommentar": "P(2)=0 säger inget om faktorn x²+2. Polynomet P(x)=x−2 är ett motexempel."
-    }
-  ],
-  "visaAlternativ": true
-},
+    "id": "4.460",
+    "kap": 5,
+    "omr": "faktorsatsen",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>För ett polynom \\(P\\) gäller \\(P(2)=0\\). Vilken av följande faktorer måste då finnas i \\(P(x)\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorsatsen: \\(P(a)=0\\Leftrightarrow(x-a)\\text{ är en faktor}\\)</p><p>Det givna nollstället är \\(a=2\\). Sätt in det i faktorn \\(x-a\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x-2\\).</p></div>",
+    "familj": "Faktorsatsen och faktorisering",
+    "geogebra": false,
+    "miniräknare": true,
+    "svarstyp": "alternativ",
+    "rättSvar": null,
+    "tolerans": null,
+    "självrättning": true,
+    "formaga": [
+      "begrepp"
+    ],
+    "ledtrad": "<p>Vilken faktor blir noll just när \\(x=2\\)?</p>",
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "familjNyckel": "faktorsatsen__faktorsatsen_och_faktorisering",
+    "idTidigare": "mato1 1.496",
+    "omrTidigare": [
+      "polynom_komplexa"
+    ],
+    "familjTidigare": [
+      "Faktorsatsen, faktorisering och polynomrötter"
+    ],
+    "alternativ": [
+      {
+        "txt": "\\(x-2\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(x+2\\)",
+        "ratt": false,
+        "kommentar": "\\(x+2\\) skulle kräva nollstället −2, vilket inte är givet."
+      },
+      {
+        "txt": "\\(2x-1\\)",
+        "ratt": false,
+        "kommentar": "\\(2x-1\\) skulle kräva nollstället 1/2, vilket inte är givet."
+      },
+      {
+        "txt": "\\(x^2+2\\)",
+        "ratt": false,
+        "kommentar": "\\(P(2)=0\\) säger inget om faktorn \\(x^2+2\\). Polynomet \\(P(x)=x-2\\) är ett motexempel."
+      }
+    ],
+    "visaAlternativ": true
+  },
   {
     "id": "4.461",
     "kap": 5,
@@ -95492,7 +95592,27 @@ window.BANKMATO2 = [
     "omrTidigare": [
       "deriveringsregler"
     ],
-    "alternativ": [{"txt": "\\(2xe^x\\)", "ratt": false, "kommentar": "Produktregeln ger två termer. Termen x²eˣ saknas."}, {"txt": "\\(2xe^x+x^2e^x\\)", "ratt": true}, {"txt": "\\(x^2e^x\\)", "ratt": false, "kommentar": "Produktregeln ger två termer. Termen 2xeˣ saknas."}, {"txt": "\\(2x\\cdot x^2e^x\\)", "ratt": false, "kommentar": "Produktregeln: f′ = u′v + uv′, inte u′ · u · v."}]
+    "alternativ": [
+      {
+        "txt": "\\(2xe^x\\)",
+        "ratt": false,
+        "kommentar": "Produktregeln ger två termer. Termen \\(x^2e^x\\) saknas."
+      },
+      {
+        "txt": "\\(2xe^x+x^2e^x\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(x^2e^x\\)",
+        "ratt": false,
+        "kommentar": "Produktregeln ger två termer. Termen \\(2xe^x\\) saknas."
+      },
+      {
+        "txt": "\\(2x\\cdot x^2e^x\\)",
+        "ratt": false,
+        "kommentar": "Produktregeln: \\(f^{\\prime}=u^{\\prime}v+uv^{\\prime}\\), inte \\(u^{\\prime}\\cdot u\\cdot v\\)."
+      }
+    ]
   },
   {
     "id": "2.570",
@@ -97310,9 +97430,9 @@ window.BANKMATO2 = [
       "kommentar": "Det gäller sinus och cosinus, inte tangens."
     },
     {
-      "txt": "Grafen har en lodrät asymptot vid x = 0°.",
+      "txt": "Grafen har en lodrät asymptot vid \\(x=0^\\circ\\).",
       "ratt": false,
-      "kommentar": "tan 0° = 0. Asymptoterna ligger där cos x = 0."
+      "kommentar": "\\(\\tan0^\\circ=0\\). Asymptoterna ligger där \\(\\cos x=0\\)."
     }
   ]
 },
@@ -97480,22 +97600,22 @@ window.BANKMATO2 = [
   "tolerans": null,
   "alternativ": [
     {
-      "txt": "y = sin(x − 30°) + 1",
+      "txt": "\\(y=\\sin(x-30^\\circ)+1\\)",
       "ratt": true,
       "kommentar": "Förskjuten 30° åt höger och 1 uppåt."
     },
     {
-      "txt": "y = sin(x + 30°) + 1",
+      "txt": "\\(y=\\sin(x+30^\\circ)+1\\)",
       "ratt": false,
       "kommentar": "Då skulle kurvan vara förskjuten åt vänster, med maximum vid 60°."
     },
     {
-      "txt": "y = sin(x − 30°) − 1",
+      "txt": "\\(y=\\sin(x-30^\\circ)-1\\)",
       "ratt": false,
       "kommentar": "Då skulle kurvan svänga mellan −2 och 0."
     },
     {
-      "txt": "y = sin(x + 1) − 30°",
+      "txt": "\\(y=\\sin(x+1)-30^\\circ\\)",
       "ratt": false,
       "kommentar": "Förskjutningen i sidled står inuti parentesen och den i höjdled utanför."
     }
@@ -97612,22 +97732,22 @@ window.BANKMATO2 = [
   "tolerans": null,
   "alternativ": [
     {
-      "txt": "y = sin x",
+      "txt": "\\(y=\\sin x\\)",
       "ratt": true,
-      "kommentar": "cos(x − 90°) = sin x."
+      "kommentar": "\\(\\cos(x-90^\\circ)=\\sin x\\)."
     },
     {
-      "txt": "y = −sin x",
+      "txt": "\\(y=-\\sin x\\)",
       "ratt": false,
-      "kommentar": "Det blir resultatet om cos x förskjuts 90° åt vänster."
+      "kommentar": "Det blir resultatet om \\(\\cos x\\) förskjuts 90° åt vänster."
     },
     {
-      "txt": "y = −cos x",
+      "txt": "\\(y=-\\cos x\\)",
       "ratt": false,
       "kommentar": "Det kräver en förskjutning på 180°."
     },
     {
-      "txt": "y = cos x",
+      "txt": "\\(y=\\cos x\\)",
       "ratt": false,
       "kommentar": "Kurvan har flyttats och ser inte likadan ut på samma ställe."
     }
@@ -97848,9 +97968,9 @@ window.BANKMATO2 = [
   "tolerans": null,
   "alternativ": [
     {
-      "txt": "Två icke-reella lösningar som är konjugat till varandra",
+      "txt": "Två icke-reella lösningar",
       "ratt": true,
-      "kommentar": "Uttrycket under roten är −3."
+      "kommentar": "Uttrycket under roten är −3. Lösningarna är konjugat till varandra."
     },
     {
       "txt": "Två olika reella lösningar",
@@ -97972,24 +98092,24 @@ window.BANKMATO2 = [
   "tolerans": null,
   "alternativ": [
     {
-      "txt": "x² + 2x + 5 = 0",
+      "txt": "\\(x^2+2x+5=0\\)",
       "ratt": true,
       "kommentar": "Summan −2 och produkten 5 stämmer."
     },
     {
-      "txt": "x² − 2x + 5 = 0",
+      "txt": "\\(x^2-2x+5=0\\)",
       "ratt": false,
-      "kommentar": "Den har rötterna 1 ± 2i."
+      "kommentar": "Den har rötterna \\(1\\pm2i\\)."
     },
     {
-      "txt": "x² + 2x − 3 = 0",
+      "txt": "\\(x^2+2x-3=0\\)",
       "ratt": false,
       "kommentar": "Den har de reella rötterna 1 och −3."
     },
     {
-      "txt": "x² + 5 = 0",
+      "txt": "\\(x^2+5=0\\)",
       "ratt": false,
-      "kommentar": "Den har rötterna ±i√5 på imaginära axeln."
+      "kommentar": "Den har rötterna \\(\\pm i\\sqrt{5}\\) på imaginära axeln."
     }
   ]
 },
@@ -98383,22 +98503,22 @@ window.BANKMATO2 = [
     {
       "txt": "\\(f(x)=-x+1+\\dfrac{2}{x+2}\\)",
       "ratt": true,
-      "kommentar": "Rätt asymptoter, och bråket är positivt för x > −2, så grafen ligger ovanför asymptoten där."
+      "kommentar": "Rätt asymptoter, och bråket är positivt för \\(x\\gt-2\\), så grafen ligger ovanför asymptoten där."
     },
     {
       "txt": "\\(f(x)=-x+1-\\dfrac{2}{x+2}\\)",
       "ratt": false,
-      "kommentar": "Asymptoterna stämmer, men då skulle grafen ligga under den sneda asymptoten för x > −2."
+      "kommentar": "Asymptoterna stämmer, men då skulle grafen ligga under den sneda asymptoten för \\(x\\gt-2\\)."
     },
     {
       "txt": "\\(f(x)=x+1+\\dfrac{2}{x+2}\\)",
       "ratt": false,
-      "kommentar": "Den sneda asymptoten y = x + 1 lutar uppåt, men linjen i figuren lutar nedåt."
+      "kommentar": "Den sneda asymptoten \\(y=x+1\\) lutar uppåt, men linjen i figuren lutar nedåt."
     },
     {
       "txt": "\\(f(x)=-x+1+\\dfrac{2}{x-2}\\)",
       "ratt": false,
-      "kommentar": "Då skulle den lodräta asymptoten vara x = 2, inte x = −2."
+      "kommentar": "Då skulle den lodräta asymptoten vara \\(x=2\\), inte \\(x=-2\\)."
     }
   ]
 },
@@ -98432,24 +98552,24 @@ window.BANKMATO2 = [
   "tolerans": null,
   "alternativ": [
     {
-      "txt": "Över asymptoten för stora positiva x och under för stora negativa x.",
+      "txt": "Över asymptoten för stora positiva \\(x\\) och under för stora negativa \\(x\\).",
       "ratt": true,
-      "kommentar": "Resttermen 1/(x − 2) byter tecken vid x = 2."
+      "kommentar": "Resttermen \\(1/(x-2)\\) byter tecken vid \\(x=2\\)."
     },
     {
-      "txt": "Under asymptoten för stora positiva x och över för stora negativa x.",
+      "txt": "Under asymptoten för stora positiva \\(x\\) och över för stora negativa \\(x\\).",
       "ratt": false,
-      "kommentar": "Kontrollera tecknet på 1/(x − 2) för till exempel x = 100."
+      "kommentar": "Kontrollera tecknet på \\(1/(x-2)\\) för till exempel \\(x=100\\)."
     },
     {
       "txt": "Över asymptoten på båda sidor.",
       "ratt": false,
-      "kommentar": "1/(x − 2) är negativ när x är stort negativt."
+      "kommentar": "\\(1/(x-2)\\) är negativ när \\(x\\) är stort negativt."
     },
     {
-      "txt": "Grafen skär asymptoten när x är stort.",
+      "txt": "Grafen skär asymptoten när \\(x\\) är stort.",
       "ratt": false,
-      "kommentar": "Resttermen 1/(x − 2) blir aldrig 0, så grafen skär aldrig asymptoten."
+      "kommentar": "Resttermen \\(1/(x-2)\\) blir aldrig 0, så grafen skär aldrig asymptoten."
     }
   ]
 },
@@ -98548,17 +98668,17 @@ window.BANKMATO2 = [
     {
       "txt": "\\(f(x)=\\dfrac{x^2+1}{x^2-1}\\)",
       "ratt": false,
-      "kommentar": "Lika höga grader ger den vågräta asymptoten y = 1."
+      "kommentar": "Lika höga grader ger den vågräta asymptoten \\(y=1\\)."
     },
     {
       "txt": "\\(f(x)=\\dfrac{x^3+1}{x-1}\\)",
       "ratt": false,
-      "kommentar": "Täljaren har två grader mer. Grafen växer ungefär som x², inte som en linje."
+      "kommentar": "Täljaren har två grader mer. Grafen växer ungefär som \\(x^2\\), inte som en linje."
     },
     {
       "txt": "\\(f(x)=\\dfrac{3x+1}{x-2}\\)",
       "ratt": false,
-      "kommentar": "Lika höga grader ger den vågräta asymptoten y = 3."
+      "kommentar": "Lika höga grader ger den vågräta asymptoten \\(y=3\\)."
     }
   ]
 },
@@ -98685,22 +98805,22 @@ window.BANKMATO2 = [
     {
       "txt": "\\(f(x)=x^2e^{-x}\\)",
       "ratt": true,
-      "kommentar": "Aldrig negativ, noll i origo och går mot 0 för stora x."
+      "kommentar": "Aldrig negativ, noll i origo och går mot 0 för stora \\(x\\)."
     },
     {
       "txt": "\\(f(x)=xe^{-x}\\)",
       "ratt": false,
-      "kommentar": "Den är negativ för x < 0, men grafen är positiv där."
+      "kommentar": "Den är negativ för \\(x\\lt0\\), men grafen är positiv där."
     },
     {
       "txt": "\\(f(x)=e^{-x^2}\\)",
       "ratt": false,
-      "kommentar": "Den har sitt maximum 1 i x = 0 och är symmetrisk kring y-axeln."
+      "kommentar": "Den har sitt maximum 1 i \\(x=0\\) och är symmetrisk kring \\(y\\)-axeln."
     },
     {
       "txt": "\\(f(x)=\\dfrac{\\ln x}{x}\\)",
       "ratt": false,
-      "kommentar": "Den är bara definierad för x > 0."
+      "kommentar": "Den är bara definierad för \\(x\\gt0\\)."
     }
   ]
 },
@@ -98786,12 +98906,12 @@ window.BANKMATO2 = [
     {
       "txt": "\\(x^{10}\\)",
       "ratt": false,
-      "kommentar": "Den är störst länge, men 2^x går om när x är tillräckligt stort."
+      "kommentar": "Den är störst länge, men \\(2^{x}\\) går om när \\(x\\) är tillräckligt stort."
     },
     {
       "txt": "\\(x\\ln x\\)",
       "ratt": false,
-      "kommentar": "Den växer bara lite snabbare än x."
+      "kommentar": "Den växer bara lite snabbare än \\(x\\)."
     },
     {
       "txt": "\\(100\\ln x\\)",
@@ -98831,22 +98951,22 @@ window.BANKMATO2 = [
     {
       "txt": "\\(f(x)=e^{-x^2}\\)",
       "ratt": true,
-      "kommentar": "f(−x) = f(x)."
+      "kommentar": "\\(f(-x)=f(x)\\)."
     },
     {
       "txt": "\\(f(x)=xe^{-x^2}\\)",
       "ratt": false,
-      "kommentar": "Här är f(−x) = −f(x): grafen är symmetrisk kring origo."
+      "kommentar": "Här är \\(f(-x)=-f(x)\\): grafen är symmetrisk kring origo."
     },
     {
       "txt": "\\(f(x)=e^{-x}\\)",
       "ratt": false,
-      "kommentar": "f(−x) = e^x, som inte är samma funktion."
+      "kommentar": "\\(f(-x)=e^{x}\\), som inte är samma funktion."
     },
     {
       "txt": "\\(f(x)=\\ln x\\)",
       "ratt": false,
-      "kommentar": "Den är bara definierad för x > 0."
+      "kommentar": "Den är bara definierad för \\(x\\gt0\\)."
     }
   ]
 },
@@ -99132,12 +99252,12 @@ window.BANKMATO2 = [
     {
       "txt": "C",
       "ratt": false,
-      "kommentar": "C är −z: vridning 180°."
+      "kommentar": "C är \\(-z\\): vridning 180°."
     },
     {
       "txt": "D",
       "ratt": false,
-      "kommentar": "D är konjugatet 3 − i: spegling i reella axeln."
+      "kommentar": "D är konjugatet \\(3-i\\): spegling i reella axeln."
     }
   ]
 },
@@ -99272,24 +99392,24 @@ window.BANKMATO2 = [
   "tolerans": null,
   "alternativ": [
     {
-      "txt": "När z och w pekar åt samma håll.",
+      "txt": "När \\(z\\) och \\(w\\) pekar åt samma håll.",
       "ratt": true,
       "kommentar": "Då ligger pilarna på en rät linje och ingen omväg uppstår."
     },
     {
       "txt": "Alltid.",
       "ratt": false,
-      "kommentar": "Prova z = 1 och w = i: |1 + i| = √2, men |1| + |i| = 2."
+      "kommentar": "Prova \\(z=1\\) och \\(w=i\\): \\(|1+i|=\\sqrt{2}\\), men \\(|1|+|i|=2\\)."
     },
     {
-      "txt": "När z och w är vinkelräta.",
+      "txt": "När \\(z\\) och \\(w\\) är vinkelräta.",
       "ratt": false,
-      "kommentar": "Då är |z + w| hypotenusan, som är kortare än summan av kateterna."
+      "kommentar": "Då är \\(|z+w|\\) hypotenusan, som är kortare än summan av kateterna."
     },
     {
-      "txt": "När z och w pekar åt motsatt håll.",
+      "txt": "När \\(z\\) och \\(w\\) pekar åt motsatt håll.",
       "ratt": false,
-      "kommentar": "Då tar pilarna delvis ut varandra, så |z + w| blir mindre."
+      "kommentar": "Då tar pilarna delvis ut varandra, så \\(|z+w|\\) blir mindre."
     }
   ]
 },
@@ -99526,12 +99646,12 @@ window.BANKMATO2 = [
     {
       "txt": "\\(-5e^{i\\pi/3}\\)",
       "ratt": false,
-      "kommentar": "Det är −z, en vridning med 180°."
+      "kommentar": "Det är \\(-z\\), en vridning med 180°."
     },
     {
       "txt": "\\(\\tfrac15e^{-i\\pi/3}\\)",
       "ratt": false,
-      "kommentar": "Det är 1/z. Konjugatet har samma belopp 5."
+      "kommentar": "Det är \\(1/z\\). Konjugatet har samma belopp 5."
     },
     {
       "txt": "\\(5e^{i2\\pi/3}\\)",
@@ -99571,22 +99691,22 @@ window.BANKMATO2 = [
     {
       "txt": "\\(v=\\dfrac{\\pi}{2}\\)",
       "ratt": true,
-      "kommentar": "cos(π/2) = 0 och sin(π/2) = 1."
+      "kommentar": "\\(\\cos(\\pi/2)=0\\) och \\(\\sin(\\pi/2)=1\\)."
     },
     {
       "txt": "\\(v=\\pi\\)",
       "ratt": false,
-      "kommentar": "e^(iπ) = −1."
+      "kommentar": "\\(e^{i\\pi}=-1\\)."
     },
     {
       "txt": "\\(v=\\dfrac{3\\pi}{2}\\)",
       "ratt": false,
-      "kommentar": "e^(i3π/2) = −i."
+      "kommentar": "\\(e^{i3\\pi/2}=-i\\)."
     },
     {
       "txt": "\\(v=1\\)",
       "ratt": false,
-      "kommentar": "e^(i·1) = cos 1 + i sin 1, som inte är i."
+      "kommentar": "\\(e^{i\\cdot1}=\\cos1+i\\sin1\\), som inte är \\(i\\)."
     }
   ]
 },
@@ -99821,22 +99941,22 @@ window.BANKMATO2 = [
     {
       "txt": "\\(\\sin x+\\sqrt3\\cos x\\)",
       "ratt": true,
-      "kommentar": "R = 2 och maximum vid x = 30°."
+      "kommentar": "\\(R=2\\) och maximum vid \\(x=30^\\circ\\)."
     },
     {
       "txt": "\\(\\sqrt3\\sin x+\\cos x\\)",
       "ratt": false,
-      "kommentar": "Den har R = 2 men sitt maximum vid x = 60°."
+      "kommentar": "Den har \\(R=2\\) men sitt maximum vid \\(x=60^\\circ\\)."
     },
     {
       "txt": "\\(2\\sin x+2\\cos x\\)",
       "ratt": false,
-      "kommentar": "Amplituden är 2√2, inte 2."
+      "kommentar": "Amplituden är \\(2\\sqrt{2}\\), inte 2."
     },
     {
       "txt": "\\(\\sin x-\\sqrt3\\cos x\\)",
       "ratt": false,
-      "kommentar": "Den har sitt maximum vid x = 150°."
+      "kommentar": "Den har sitt maximum vid \\(x=150^\\circ\\)."
     }
   ]
 },
@@ -99945,22 +100065,22 @@ window.BANKMATO2 = [
     {
       "txt": "\\(f(x)=2-\\dfrac{3}{x-1}\\)",
       "ratt": true,
-      "kommentar": "Rätt asymptoter, och grafen ligger under y = 2 för x > 1."
+      "kommentar": "Rätt asymptoter, och grafen ligger under \\(y=2\\) för \\(x\\gt1\\)."
     },
     {
       "txt": "\\(f(x)=2+\\dfrac{3}{x-1}\\)",
       "ratt": false,
-      "kommentar": "Då skulle grafen ligga över y = 2 till höger om x = 1."
+      "kommentar": "Då skulle grafen ligga över \\(y=2\\) till höger om \\(x=1\\)."
     },
     {
       "txt": "\\(f(x)=1-\\dfrac{3}{x-2}\\)",
       "ratt": false,
-      "kommentar": "Asymptoterna skulle då vara x = 2 och y = 1."
+      "kommentar": "Asymptoterna skulle då vara \\(x=2\\) och \\(y=1\\)."
     },
     {
       "txt": "\\(f(x)=2-\\dfrac{3}{x+1}\\)",
       "ratt": false,
-      "kommentar": "Den lodräta asymptoten skulle vara x = −1."
+      "kommentar": "Den lodräta asymptoten skulle vara \\(x=-1\\)."
     }
   ]
 },
@@ -100021,22 +100141,22 @@ window.BANKMATO2 = [
   "tolerans": null,
   "alternativ": [
     {
-      "txt": "Grafen har den vågräta asymptoten y = 0 men ingen lodrät asymptot.",
+      "txt": "Grafen har den vågräta asymptoten \\(y=0\\).",
       "ratt": true,
-      "kommentar": "x² + 1 är aldrig 0."
+      "kommentar": "Nämnaren växer obegränsat långt ut åt båda hållen, så funktionsvärdet närmar sig 0."
     },
     {
-      "txt": "Grafen har den lodräta asymptoten x = 0.",
+      "txt": "Grafen har den lodräta asymptoten \\(x=0\\).",
       "ratt": false,
-      "kommentar": "f(0) = 4, så funktionen är definierad i x = 0."
+      "kommentar": "\\(f(0)=4\\), så funktionen är definierad i \\(x=0\\)."
     },
     {
-      "txt": "Grafen har den vågräta asymptoten y = 4.",
+      "txt": "Grafen har den vågräta asymptoten \\(y=4\\).",
       "ratt": false,
       "kommentar": "4 är största värdet, inte ett värde som grafen närmar sig långt ut."
     },
     {
-      "txt": "Grafen har lodräta asymptoter vid x = ±1.",
+      "txt": "Grafen har lodräta asymptoter vid \\(x=\\pm1\\).",
       "ratt": false,
       "kommentar": "Nämnaren är 2 där, inte 0."
     }
@@ -100292,12 +100412,12 @@ window.BANKMATO2 = [
     {
       "txt": "\\(|z-(2+i)|=3\\)",
       "ratt": true,
-      "kommentar": "Avståndet till medelpunkten 2 + i är 3."
+      "kommentar": "Avståndet till medelpunkten \\(2+i\\) är 3."
     },
     {
       "txt": "\\(|z+(2+i)|=3\\)",
       "ratt": false,
-      "kommentar": "Det är en cirkel kring −2 − i."
+      "kommentar": "Det är en cirkel kring \\(-2-i\\)."
     },
     {
       "txt": "\\(|z-(2+i)|=9\\)",
@@ -100390,14 +100510,14 @@ window.BANKMATO2 = [
   "tolerans": null,
   "alternativ": [
     {
-      "txt": "Nej, avståndet till 1 är √5 ≈ 2,24, som är större än 2.",
+      "txt": "Nej, avståndet till 1 är \\(\\sqrt{5}\\approx2{,}24\\), som är större än 2.",
       "ratt": true,
       "kommentar": "Punkten ligger strax utanför cirkeln."
     },
     {
       "txt": "Ja, avståndet till 1 är 2.",
       "ratt": false,
-      "kommentar": "Avståndet är √(1² + 2²) = √5."
+      "kommentar": "Avståndet är \\(\\sqrt{1^2+2^2}=\\sqrt{5}\\)."
     },
     {
       "txt": "Ja, eftersom realdelen 2 är mindre än 1 + 2.",
@@ -100440,9 +100560,9 @@ window.BANKMATO2 = [
   "tolerans": null,
   "alternativ": [
     {
-      "txt": "\\(\\operatorname{Im}z=\\operatorname{Re}z\\), alltså linjen \\(y=x\\)",
+      "txt": "\\(\\operatorname{Im}z=\\operatorname{Re}z\\)",
       "ratt": true,
-      "kommentar": "Mittpunktsnormalen till sträckan mellan 2 och 2i."
+      "kommentar": "Mittpunktsnormalen till sträckan mellan 2 och \\(2i\\) är linjen \\(y=x\\)."
     },
     {
       "txt": "\\(\\operatorname{Re}z=2\\)",
@@ -100452,7 +100572,7 @@ window.BANKMATO2 = [
     {
       "txt": "\\(\\operatorname{Im}z=2\\)",
       "ratt": false,
-      "kommentar": "Det är en vågrät linje genom 2i."
+      "kommentar": "Det är en vågrät linje genom \\(2i\\)."
     },
     {
       "txt": "\\(y=-x\\)",
@@ -100489,22 +100609,22 @@ window.BANKMATO2 = [
   "tolerans": null,
   "alternativ": [
     {
-      "txt": "A = 3 + i",
+      "txt": "\\(A=3+i\\)",
       "ratt": true,
       "kommentar": "Re = 3 > 1 och Im = 1 < 2."
     },
     {
-      "txt": "B = i",
+      "txt": "\\(B=i\\)",
       "ratt": false,
       "kommentar": "Re = 0 är inte större än 1."
     },
     {
-      "txt": "C = 3 + 3i",
+      "txt": "\\(C=3+3i\\)",
       "ratt": false,
       "kommentar": "Im = 3 är inte mindre än 2."
     },
     {
-      "txt": "D = −1 − i",
+      "txt": "\\(D=-1-i\\)",
       "ratt": false,
       "kommentar": "Re = −1 är inte större än 1."
     }
@@ -100709,7 +100829,7 @@ window.BANKMATO2 = [
     {
       "txt": "\\(1+i,\\ 1-i,\\ -1+i,\\ -1-i\\)",
       "ratt": false,
-      "kommentar": "(1 + i)⁴ = −4, inte 16."
+      "kommentar": "\\((1+i)^4=-4\\), inte 16."
     }
   ]
 },
@@ -100805,9 +100925,9 @@ window.BANKMATO2 = [
       "kommentar": "Pilarna tar ut varandra."
     },
     {
-      "txt": "5a",
+      "txt": "\\(5a\\)",
       "ratt": false,
-      "kommentar": "Summan beror inte på a."
+      "kommentar": "Summan beror inte på \\(a\\)."
     },
     {
       "txt": "10",
@@ -100815,7 +100935,7 @@ window.BANKMATO2 = [
       "kommentar": "5 · 2 vore summan av beloppen, inte av talen."
     },
     {
-      "txt": "2i",
+      "txt": "\\(2i\\)",
       "ratt": false,
       "kommentar": "Det är bara en av lösningarna."
     }
@@ -101728,7 +101848,7 @@ window.BANKMATO2 = [
     {
       "txt": "B",
       "ratt": false,
-      "kommentar": "B har argumentet 60°, alltså z²."
+      "kommentar": "B har argumentet 60°, alltså \\(z^2\\)."
     },
     {
       "txt": "C",
@@ -101738,7 +101858,7 @@ window.BANKMATO2 = [
     {
       "txt": "D",
       "ratt": false,
-      "kommentar": "D har argumentet 240°, alltså z⁶."
+      "kommentar": "D har argumentet 240°, alltså \\(z^6\\)."
     }
   ]
 },
@@ -101789,7 +101909,7 @@ window.BANKMATO2 = [
     {
       "txt": "\\(\\cos2v=\\cos^2v+\\sin^2v\\)",
       "ratt": false,
-      "kommentar": "Det är lika med 1. Tecknet ska vara minus, eftersom i² = −1."
+      "kommentar": "Det är lika med 1. Tecknet ska vara minus, eftersom \\(i^2=-1\\)."
     }
   ]
 },
@@ -101852,22 +101972,22 @@ window.BANKMATO2 = [
     {
       "txt": "\\(x+1\\)",
       "ratt": true,
-      "kommentar": "Nollstället x = −1 ger faktorn x − (−1)."
+      "kommentar": "Nollstället \\(x=-1\\) ger faktorn \\(x-(-1)\\)."
     },
     {
       "txt": "\\(x-1\\)",
       "ratt": false,
-      "kommentar": "Då skulle p(1) = 0, men grafen skär inte x-axeln i x = 1."
+      "kommentar": "Då skulle \\(p(1)=0\\), men grafen skär inte \\(x\\)-axeln i \\(x=1\\)."
     },
     {
       "txt": "\\(x\\)",
       "ratt": false,
-      "kommentar": "p(0) är inte 0 enligt grafen."
+      "kommentar": "\\(p(0)\\) är inte 0 enligt grafen."
     },
     {
       "txt": "\\(x-2{,}5\\)",
       "ratt": false,
-      "kommentar": "Grafen skär inte x-axeln där."
+      "kommentar": "Grafen skär inte \\(x\\)-axeln där."
     }
   ]
 },
@@ -101986,7 +102106,7 @@ window.BANKMATO2 = [
     {
       "txt": "\\((x-1)^2(x+2)\\)",
       "ratt": true,
-      "kommentar": "Dubbelrot i 1 och enkel rot i −2."
+      "kommentar": "Dubbelrot i 1 och enkel rot \\(i-2\\)."
     },
     {
       "txt": "\\((x+1)^2(x-2)\\)",
@@ -101996,7 +102116,7 @@ window.BANKMATO2 = [
     {
       "txt": "\\((x-1)(x+2)^2\\)",
       "ratt": false,
-      "kommentar": "Då skulle grafen nudda x-axeln i x = −2."
+      "kommentar": "Då skulle grafen nudda \\(x\\)-axeln i \\(x=-2\\)."
     },
     {
       "txt": "\\((x-1)(x+2)\\)",
@@ -103007,7 +103127,7 @@ window.BANKMATO2 = [
     "typ": "känna igen cosinuskurvan",
     "t": "<p>Vilken funktion visas i figuren?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 300\" role=\"img\" aria-label=\"Kurva som börjar i y = 1 vid x = 0, har minimum −1 vid 180 grader och är tillbaka på 1 vid 360 grader.\" style=\"width:100%;max-width:460px\"><rect x=\"1\" y=\"1\" width=\"458\" height=\"298\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"48.0\" y1=\"22\" x2=\"48.0\" y2=\"258\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"96.8\" y1=\"22\" x2=\"96.8\" y2=\"258\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"145.5\" y1=\"22\" x2=\"145.5\" y2=\"258\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"194.3\" y1=\"22\" x2=\"194.3\" y2=\"258\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"243.0\" y1=\"22\" x2=\"243.0\" y2=\"258\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"291.8\" y1=\"22\" x2=\"291.8\" y2=\"258\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"340.5\" y1=\"22\" x2=\"340.5\" y2=\"258\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"389.3\" y1=\"22\" x2=\"389.3\" y2=\"258\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"438.0\" y1=\"22\" x2=\"438.0\" y2=\"258\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"258.0\" x2=\"438\" y2=\"258.0\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"218.7\" x2=\"438\" y2=\"218.7\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"179.3\" x2=\"438\" y2=\"179.3\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"140.0\" x2=\"438\" y2=\"140.0\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"100.7\" x2=\"438\" y2=\"100.7\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"61.3\" x2=\"438\" y2=\"61.3\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"22.0\" x2=\"438\" y2=\"22.0\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"140.0\" x2=\"448\" y2=\"140.0\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><polygon points=\"452,140.0 442,135.0 442,145.0\" fill=\"#172b3a\"/><line x1=\"48.0\" y1=\"258\" x2=\"48.0\" y2=\"12\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><polygon points=\"48.0,8 43.0,18 53.0,18\" fill=\"#172b3a\"/><text font-size=\"16.21\" x=\"450.0\" y=\"131.0\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">x</text><text font-size=\"16.21\" x=\"56.0\" y=\"20.0\" font-family=\"Arial,sans-serif\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">y</text><text font-size=\"15.09\" x=\"42.0\" y=\"222.7\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#172b3a\">−1</text><text font-size=\"15.09\" x=\"42.0\" y=\"183.3\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#172b3a\">−0,5</text><text font-size=\"15.09\" x=\"42.0\" y=\"104.7\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#172b3a\">0,5</text><text font-size=\"15.09\" x=\"42.0\" y=\"65.3\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#172b3a\">1</text><clipPath id=\"kdaef578\"><rect x=\"48\" y=\"22\" width=\"390\" height=\"236\"/></clipPath><polyline clip-path=\"url(#kdaef578)\" points=\"48.0,61.3 48.4,61.3 48.9,61.3 49.3,61.4 49.7,61.4 50.2,61.4 50.6,61.4 51.0,61.4 51.5,61.5 51.9,61.5 52.3,61.5 52.8,61.6 53.2,61.6 53.6,61.7 54.1,61.7 54.5,61.8 54.9,61.8 55.4,61.9 55.8,62.0 56.2,62.0 56.7,62.1 57.1,62.2 57.5,62.3 58.0,62.3 58.4,62.4 58.8,62.5 59.3,62.6 59.7,62.7 60.1,62.8 60.6,62.9 61.0,63.1 61.4,63.2 61.9,63.3 62.3,63.4 62.7,63.5 63.2,63.7 63.6,63.8 64.0,63.9 64.5,64.1 64.9,64.2 65.3,64.4 65.8,64.5 66.2,64.7 66.6,64.9 67.1,65.0 67.5,65.2 67.9,65.4 68.4,65.5 68.8,65.7 69.2,65.9 69.7,66.1 70.1,66.3 70.5,66.5 71.0,66.7 71.4,66.9 71.8,67.1 72.3,67.3 72.7,67.5 73.1,67.7 73.6,67.9 74.0,68.1 74.4,68.4 74.9,68.6 75.3,68.8 75.7,69.1 76.2,69.3 76.6,69.5 77.0,69.8 77.5,70.0 77.9,70.3 78.3,70.5 78.8,70.8 79.2,71.1 79.6,71.3 80.1,71.6 80.5,71.9 80.9,72.1 81.4,72.4 81.8,72.7 82.2,73.0 82.7,73.3 83.1,73.6 83.5,73.9 84.0,74.2 84.4,74.5 84.8,74.8 85.3,75.1 85.7,75.4 86.1,75.7 86.6,76.0 87.0,76.4 87.4,76.7 87.9,77.0 88.3,77.3 88.7,77.7 89.2,78.0 89.6,78.3 90.0,78.7 90.5,79.0 90.9,79.4 91.3,79.7 91.8,80.1 92.2,80.4 92.6,80.8 93.1,81.2 93.5,81.5 93.9,81.9 94.4,82.3 94.8,82.7 95.2,83.0 95.7,83.4 96.1,83.8 96.5,84.2 97.0,84.6 97.4,85.0 97.8,85.4 98.3,85.7 98.7,86.1 99.1,86.6 99.6,87.0 100.0,87.4 100.4,87.8 100.9,88.2 101.3,88.6 101.7,89.0 102.2,89.4 102.6,89.9 103.0,90.3 103.5,90.7 103.9,91.1 104.3,91.6 104.8,92.0 105.2,92.4 105.6,92.9 106.1,93.3 106.5,93.8 106.9,94.2 107.4,94.7 107.8,95.1 108.2,95.6 108.7,96.0 109.1,96.5 109.5,96.9 110.0,97.4 110.4,97.8 110.8,98.3 111.3,98.8 111.7,99.2 112.1,99.7 112.6,100.2 113.0,100.7 113.4,101.1 113.9,101.6 114.3,102.1 114.7,102.6 115.2,103.1 115.6,103.6 116.0,104.0 116.5,104.5 116.9,105.0 117.3,105.5 117.8,106.0 118.2,106.5 118.6,107.0 119.1,107.5 119.5,108.0 119.9,108.5 120.4,109.0 120.8,109.5 121.2,110.0 121.7,110.5 122.1,111.0 122.5,111.6 123.0,112.1 123.4,112.6 123.8,113.1 124.3,113.6 124.7,114.1 125.1,114.6 125.6,115.2 126.0,115.7 126.4,116.2 126.9,116.7 127.3,117.3 127.7,117.8 128.2,118.3 128.6,118.8 129.0,119.4 129.5,119.9 129.9,120.4 130.3,121.0 130.8,121.5 131.2,122.0 131.6,122.6 132.1,123.1 132.5,123.6 132.9,124.2 133.4,124.7 133.8,125.3 134.2,125.8 134.7,126.3 135.1,126.9 135.5,127.4 136.0,128.0 136.4,128.5 136.8,129.1 137.3,129.6 137.7,130.1 138.1,130.7 138.6,131.2 139.0,131.8 139.4,132.3 139.9,132.9 140.3,133.4 140.7,134.0 141.2,134.5 141.6,135.1 142.0,135.6 142.5,136.2 142.9,136.7 143.3,137.3 143.8,137.8 144.2,138.4 144.6,138.9 145.1,139.5 145.5,140.0 145.9,140.5 146.4,141.1 146.8,141.6 147.2,142.2 147.7,142.7 148.1,143.3 148.5,143.8 149.0,144.4 149.4,144.9 149.8,145.5 150.3,146.0 150.7,146.6 151.1,147.1 151.6,147.7 152.0,148.2 152.4,148.8 152.9,149.3 153.3,149.9 153.7,150.4 154.2,150.9 154.6,151.5 155.0,152.0 155.5,152.6 155.9,153.1 156.3,153.7 156.8,154.2 157.2,154.7 157.6,155.3 158.1,155.8 158.5,156.4 158.9,156.9 159.4,157.4 159.8,158.0 160.2,158.5 160.7,159.0 161.1,159.6 161.5,160.1 162.0,160.6 162.4,161.2 162.8,161.7 163.3,162.2 163.7,162.7 164.1,163.3 164.6,163.8 165.0,164.3 165.4,164.8 165.9,165.4 166.3,165.9 166.7,166.4 167.2,166.9 167.6,167.4 168.0,167.9 168.5,168.4 168.9,169.0 169.3,169.5 169.8,170.0 170.2,170.5 170.6,171.0 171.1,171.5 171.5,172.0 171.9,172.5 172.4,173.0 172.8,173.5 173.2,174.0 173.7,174.5 174.1,175.0 174.5,175.5 175.0,176.0 175.4,176.4 175.8,176.9 176.3,177.4 176.7,177.9 177.1,178.4 177.6,178.9 178.0,179.3 178.4,179.8 178.9,180.3 179.3,180.8 179.7,181.2 180.2,181.7 180.6,182.2 181.0,182.6 181.5,183.1 181.9,183.5 182.3,184.0 182.8,184.4 183.2,184.9 183.6,185.3 184.1,185.8 184.5,186.2 184.9,186.7 185.4,187.1 185.8,187.6 186.2,188.0 186.7,188.4 187.1,188.9 187.5,189.3 188.0,189.7 188.4,190.1 188.8,190.6 189.3,191.0 189.7,191.4 190.1,191.8 190.6,192.2 191.0,192.6 191.4,193.0 191.9,193.4 192.3,193.9 192.7,194.3 193.2,194.6 193.6,195.0 194.0,195.4 194.5,195.8 194.9,196.2 195.3,196.6 195.8,197.0 196.2,197.3 196.6,197.7 197.1,198.1 197.5,198.5 197.9,198.8 198.4,199.2 198.8,199.6 199.2,199.9 199.7,200.3 200.1,200.6 200.5,201.0 201.0,201.3 201.4,201.7 201.8,202.0 202.3,202.3 202.7,202.7 203.1,203.0 203.6,203.3 204.0,203.6 204.4,204.0 204.9,204.3 205.3,204.6 205.7,204.9 206.2,205.2 206.6,205.5 207.0,205.8 207.5,206.1 207.9,206.4 208.3,206.7 208.8,207.0 209.2,207.3 209.6,207.6 210.1,207.9 210.5,208.1 210.9,208.4 211.4,208.7 211.8,208.9 212.2,209.2 212.7,209.5 213.1,209.7 213.5,210.0 214.0,210.2 214.4,210.5 214.8,210.7 215.3,210.9 215.7,211.2 216.1,211.4 216.6,211.6 217.0,211.9 217.4,212.1 217.9,212.3 218.3,212.5 218.7,212.7 219.2,212.9 219.6,213.1 220.0,213.3 220.5,213.5 220.9,213.7 221.3,213.9 221.8,214.1 222.2,214.3 222.6,214.5 223.1,214.6 223.5,214.8 223.9,215.0 224.4,215.1 224.8,215.3 225.2,215.5 225.7,215.6 226.1,215.8 226.5,215.9 227.0,216.1 227.4,216.2 227.8,216.3 228.3,216.5 228.7,216.6 229.1,216.7 229.6,216.8 230.0,216.9 230.4,217.1 230.9,217.2 231.3,217.3 231.7,217.4 232.2,217.5 232.6,217.6 233.0,217.7 233.5,217.7 233.9,217.8 234.3,217.9 234.8,218.0 235.2,218.0 235.6,218.1 236.1,218.2 236.5,218.2 236.9,218.3 237.4,218.3 237.8,218.4 238.2,218.4 238.7,218.5 239.1,218.5 239.5,218.5 240.0,218.6 240.4,218.6 240.8,218.6 241.3,218.6 241.7,218.6 242.1,218.7 242.6,218.7 243.0,218.7 243.4,218.7 243.9,218.7 244.3,218.6 244.7,218.6 245.2,218.6 245.6,218.6 246.0,218.6 246.5,218.5 246.9,218.5 247.3,218.5 247.8,218.4 248.2,218.4 248.6,218.3 249.1,218.3 249.5,218.2 249.9,218.2 250.4,218.1 250.8,218.0 251.2,218.0 251.7,217.9 252.1,217.8 252.5,217.7 253.0,217.7 253.4,217.6 253.8,217.5 254.3,217.4 254.7,217.3 255.1,217.2 255.6,217.1 256.0,216.9 256.4,216.8 256.9,216.7 257.3,216.6 257.7,216.5 258.2,216.3 258.6,216.2 259.0,216.1 259.5,215.9 259.9,215.8 260.3,215.6 260.8,215.5 261.2,215.3 261.6,215.1 262.1,215.0 262.5,214.8 262.9,214.6 263.4,214.5 263.8,214.3 264.2,214.1 264.7,213.9 265.1,213.7 265.5,213.5 266.0,213.3 266.4,213.1 266.8,212.9 267.3,212.7 267.7,212.5 268.1,212.3 268.6,212.1 269.0,211.9 269.4,211.6 269.9,211.4 270.3,211.2 270.7,210.9 271.2,210.7 271.6,210.5 272.0,210.2 272.5,210.0 272.9,209.7 273.3,209.5 273.8,209.2 274.2,208.9 274.6,208.7 275.1,208.4 275.5,208.1 275.9,207.9 276.4,207.6 276.8,207.3 277.2,207.0 277.7,206.7 278.1,206.4 278.5,206.1 279.0,205.8 279.4,205.5 279.8,205.2 280.3,204.9 280.7,204.6 281.1,204.3 281.6,204.0 282.0,203.6 282.4,203.3 282.9,203.0 283.3,202.7 283.7,202.3 284.2,202.0 284.6,201.7 285.0,201.3 285.5,201.0 285.9,200.6 286.3,200.3 286.8,199.9 287.2,199.6 287.6,199.2 288.1,198.8 288.5,198.5 288.9,198.1 289.4,197.7 289.8,197.3 290.2,197.0 290.7,196.6 291.1,196.2 291.5,195.8 292.0,195.4 292.4,195.0 292.8,194.6 293.3,194.3 293.7,193.9 294.1,193.4 294.6,193.0 295.0,192.6 295.4,192.2 295.9,191.8 296.3,191.4 296.7,191.0 297.2,190.6 297.6,190.1 298.0,189.7 298.5,189.3 298.9,188.9 299.3,188.4 299.8,188.0 300.2,187.6 300.6,187.1 301.1,186.7 301.5,186.2 301.9,185.8 302.4,185.3 302.8,184.9 303.2,184.4 303.7,184.0 304.1,183.5 304.5,183.1 305.0,182.6 305.4,182.2 305.8,181.7 306.3,181.2 306.7,180.8 307.1,180.3 307.6,179.8 308.0,179.3 308.4,178.9 308.9,178.4 309.3,177.9 309.7,177.4 310.2,176.9 310.6,176.4 311.0,176.0 311.5,175.5 311.9,175.0 312.3,174.5 312.8,174.0 313.2,173.5 313.6,173.0 314.1,172.5 314.5,172.0 314.9,171.5 315.4,171.0 315.8,170.5 316.2,170.0 316.7,169.5 317.1,169.0 317.5,168.4 318.0,167.9 318.4,167.4 318.8,166.9 319.3,166.4 319.7,165.9 320.1,165.4 320.6,164.8 321.0,164.3 321.4,163.8 321.9,163.3 322.3,162.7 322.7,162.2 323.2,161.7 323.6,161.2 324.0,160.6 324.5,160.1 324.9,159.6 325.3,159.0 325.8,158.5 326.2,158.0 326.6,157.4 327.1,156.9 327.5,156.4 327.9,155.8 328.4,155.3 328.8,154.7 329.2,154.2 329.7,153.7 330.1,153.1 330.5,152.6 331.0,152.0 331.4,151.5 331.8,150.9 332.3,150.4 332.7,149.9 333.1,149.3 333.6,148.8 334.0,148.2 334.4,147.7 334.9,147.1 335.3,146.6 335.7,146.0 336.2,145.5 336.6,144.9 337.0,144.4 337.5,143.8 337.9,143.3 338.3,142.7 338.8,142.2 339.2,141.6 339.6,141.1 340.1,140.5 340.5,140.0 340.9,139.5 341.4,138.9 341.8,138.4 342.2,137.8 342.7,137.3 343.1,136.7 343.5,136.2 344.0,135.6 344.4,135.1 344.8,134.5 345.3,134.0 345.7,133.4 346.1,132.9 346.6,132.3 347.0,131.8 347.4,131.2 347.9,130.7 348.3,130.1 348.7,129.6 349.2,129.1 349.6,128.5 350.0,128.0 350.5,127.4 350.9,126.9 351.3,126.3 351.8,125.8 352.2,125.3 352.6,124.7 353.1,124.2 353.5,123.6 353.9,123.1 354.4,122.6 354.8,122.0 355.2,121.5 355.7,121.0 356.1,120.4 356.5,119.9 357.0,119.4 357.4,118.8 357.8,118.3 358.3,117.8 358.7,117.3 359.1,116.7 359.6,116.2 360.0,115.7 360.4,115.2 360.9,114.6 361.3,114.1 361.7,113.6 362.2,113.1 362.6,112.6 363.0,112.1 363.5,111.6 363.9,111.0 364.3,110.5 364.8,110.0 365.2,109.5 365.6,109.0 366.1,108.5 366.5,108.0 366.9,107.5 367.4,107.0 367.8,106.5 368.2,106.0 368.7,105.5 369.1,105.0 369.5,104.5 370.0,104.0 370.4,103.6 370.8,103.1 371.3,102.6 371.7,102.1 372.1,101.6 372.6,101.1 373.0,100.7 373.4,100.2 373.9,99.7 374.3,99.2 374.7,98.8 375.2,98.3 375.6,97.8 376.0,97.4 376.5,96.9 376.9,96.5 377.3,96.0 377.8,95.6 378.2,95.1 378.6,94.7 379.1,94.2 379.5,93.8 379.9,93.3 380.4,92.9 380.8,92.4 381.2,92.0 381.7,91.6 382.1,91.1 382.5,90.7 383.0,90.3 383.4,89.9 383.8,89.4 384.3,89.0 384.7,88.6 385.1,88.2 385.6,87.8 386.0,87.4 386.4,87.0 386.9,86.6 387.3,86.1 387.7,85.7 388.2,85.4 388.6,85.0 389.0,84.6 389.5,84.2 389.9,83.8 390.3,83.4 390.8,83.0 391.2,82.7 391.6,82.3 392.1,81.9 392.5,81.5 392.9,81.2 393.4,80.8 393.8,80.4 394.2,80.1 394.7,79.7 395.1,79.4 395.5,79.0 396.0,78.7 396.4,78.3 396.8,78.0 397.3,77.7 397.7,77.3 398.1,77.0 398.6,76.7 399.0,76.4 399.4,76.0 399.9,75.7 400.3,75.4 400.7,75.1 401.2,74.8 401.6,74.5 402.0,74.2 402.5,73.9 402.9,73.6 403.3,73.3 403.8,73.0 404.2,72.7 404.6,72.4 405.1,72.1 405.5,71.9 405.9,71.6 406.4,71.3 406.8,71.1 407.2,70.8 407.7,70.5 408.1,70.3 408.5,70.0 409.0,69.8 409.4,69.5 409.8,69.3 410.3,69.1 410.7,68.8 411.1,68.6 411.6,68.4 412.0,68.1 412.4,67.9 412.9,67.7 413.3,67.5 413.7,67.3 414.2,67.1 414.6,66.9 415.0,66.7 415.5,66.5 415.9,66.3 416.3,66.1 416.8,65.9 417.2,65.7 417.6,65.5 418.1,65.4 418.5,65.2 418.9,65.0 419.4,64.9 419.8,64.7 420.2,64.5 420.7,64.4 421.1,64.2 421.5,64.1 422.0,63.9 422.4,63.8 422.8,63.7 423.3,63.5 423.7,63.4 424.1,63.3 424.6,63.2 425.0,63.1 425.4,62.9 425.9,62.8 426.3,62.7 426.7,62.6 427.2,62.5 427.6,62.4 428.0,62.3 428.5,62.3 428.9,62.2 429.3,62.1 429.8,62.0 430.2,62.0 430.6,61.9 431.1,61.8 431.5,61.8 431.9,61.7 432.4,61.7 432.8,61.6 433.2,61.6 433.7,61.5 434.1,61.5 434.5,61.5 435.0,61.4 435.4,61.4 435.8,61.4 436.3,61.4 436.7,61.4 437.1,61.3 437.6,61.3 438.0,61.3\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"3\"/><text font-size=\"15.09\" x=\"145.5\" y=\"157.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">90°</text><text font-size=\"15.09\" x=\"243.0\" y=\"157.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">180°</text><text font-size=\"15.09\" x=\"340.5\" y=\"157.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">270°</text><text font-size=\"15.09\" x=\"438.0\" y=\"157.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">360°</text></svg></span>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Titta på kurvan där x = 0°</p><p>Kurvan börjar i sitt största värde 1. Det gäller \\(\\cos 0^\\circ=1\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=\\cos x\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Titta på kurvan där \\(x=0^\\circ\\)</p><p>Kurvan börjar i sitt största värde 1. Det gäller \\(\\cos 0^\\circ=1\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=\\cos x\\)</p></div>",
     "familj": "Avläsa sinus- och cosinuskurvor i grafer",
     "formaga": [
       "begrepp"
@@ -103024,22 +103144,22 @@ window.BANKMATO2 = [
     "tolerans": null,
     "alternativ": [
       {
-        "txt": "y = sin x",
+        "txt": "\\(y=\\sin x\\)",
         "ratt": false,
-        "kommentar": "sin 0° = 0, så sinuskurvan går genom origo."
+        "kommentar": "\\(\\sin0^\\circ=0\\), så sinuskurvan går genom origo."
       },
       {
-        "txt": "y = −cos x",
+        "txt": "\\(y=-\\cos x\\)",
         "ratt": false,
-        "kommentar": "Den kurvan börjar i −1."
+        "kommentar": "Den kurvan börjar \\(i-1\\)."
       },
       {
-        "txt": "y = cos x",
+        "txt": "\\(y=\\cos x\\)",
         "ratt": true,
-        "kommentar": "Kurvan börjar i sitt största värde 1, eftersom cos 0° = 1."
+        "kommentar": "Kurvan börjar i sitt största värde 1, eftersom \\(\\cos0^\\circ=1\\)."
       },
       {
-        "txt": "y = −sin x",
+        "txt": "\\(y=-\\sin x\\)",
         "ratt": false,
         "kommentar": "Den kurvan går genom origo och är avtagande där."
       }
@@ -103275,7 +103395,7 @@ window.BANKMATO2 = [
     "t": "<p>Vilka påståenden stämmer för \\(y=3\\cos x\\), där \\(x\\) är i grader?</p>",
     "visaAlternativ": true,
     "kgInstruktion": "Välj alla alternativ som stämmer.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd egenskaperna hos cos x</p><p>Faktorn 3 ändrar amplituden men inte perioden. Perioden är alltså \\(360^\\circ\\), största värdet \\(3\\) och minsta värdet \\(-3\\).</p></li><li><p class=\"facit-rubrik\">Kontrollera punkten där x = 0°</p><div class=\"facit-matte\">\\[3\\cos0^\\circ=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perioden är \\(360^\\circ\\), största värdet är 3 och grafen går genom \\((0^\\circ,\\ 3)\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd egenskaperna hos \\(\\cos x\\)</p><p>Faktorn 3 ändrar amplituden men inte perioden. Perioden är alltså \\(360^\\circ\\), största värdet \\(3\\) och minsta värdet \\(-3\\).</p></li><li><p class=\"facit-rubrik\">Kontrollera punkten där \\(x=0^\\circ\\)</p><div class=\"facit-matte\">\\[3\\cos0^\\circ=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perioden är \\(360^\\circ\\), största värdet är 3 och grafen går genom \\((0^\\circ,\\ 3)\\).</p></div>",
     "familj": "Sinus- och cosinuskurvor i grader",
     "formaga": [
       "begrepp"
@@ -103294,7 +103414,7 @@ window.BANKMATO2 = [
       {
         "txt": "Grafen går genom origo.",
         "ratt": false,
-        "kommentar": "3 cos 0° = 3, så grafen skär y-axeln i y = 3."
+        "kommentar": "\\(3\\cos0^\\circ=3\\), så grafen skär \\(y\\)-axeln i \\(y=3\\)."
       },
       {
         "txt": "Perioden är 360°.",
@@ -103309,12 +103429,12 @@ window.BANKMATO2 = [
       {
         "txt": "Största värdet är 3.",
         "ratt": true,
-        "kommentar": "cos x är som störst 1."
+        "kommentar": "\\(\\cos x\\) är som störst 1."
       },
       {
         "txt": "Grafen går genom punkten (0°, 3).",
         "ratt": true,
-        "kommentar": "3 cos 0° = 3 · 1 = 3."
+        "kommentar": "\\(3\\cos0^\\circ=3\\cdot1=3\\)."
       }
     ]
   },
@@ -103404,22 +103524,22 @@ window.BANKMATO2 = [
     "tolerans": null,
     "alternativ": [
       {
-        "txt": "y = cos(x − 3)",
+        "txt": "\\(y=\\cos(x-3)\\)",
         "ratt": false,
         "kommentar": "En ändring inuti parentesen flyttar kurvan i sidled."
       },
       {
-        "txt": "y = cos x − 3",
+        "txt": "\\(y=\\cos x-3\\)",
         "ratt": true,
-        "kommentar": "Alla y-värden blir 3 mindre."
+        "kommentar": "Alla \\(y\\)-värden blir 3 mindre."
       },
       {
-        "txt": "y = cos x + 3",
+        "txt": "\\(y=\\cos x+3\\)",
         "ratt": false,
         "kommentar": "+3 flyttar kurvan uppåt."
       },
       {
-        "txt": "y = 3 cos x",
+        "txt": "\\(y=3\\cos x\\)",
         "ratt": false,
         "kommentar": "Faktorn 3 ändrar amplituden."
       }
@@ -103591,29 +103711,29 @@ window.BANKMATO2 = [
     "tolerans": null,
     "alternativ": [
       {
-        "txt": "y = sin(x + 180°)",
+        "txt": "\\(y=\\sin(x+180^\\circ)\\)",
         "ratt": false,
-        "kommentar": "Ett halvt varv ger −sin x."
+        "kommentar": "Ett halvt varv ger \\(-\\sin x\\)."
       },
       {
-        "txt": "y = sin(x − 360°)",
+        "txt": "\\(y=\\sin(x-360^\\circ)\\)",
         "ratt": true,
         "kommentar": "Ett helt varv åt höger ger samma kurva."
       },
       {
-        "txt": "y = sin x + 360",
+        "txt": "\\(y=\\sin x+360\\)",
         "ratt": false,
         "kommentar": "Kurvan flyttas 360 enheter uppåt."
       },
       {
-        "txt": "y = sin(x + 360°)",
+        "txt": "\\(y=\\sin(x+360^\\circ)\\)",
         "ratt": true,
         "kommentar": "Ett helt varv åt vänster ger samma kurva."
       },
       {
-        "txt": "y = sin(x − 90°)",
+        "txt": "\\(y=\\sin(x-90^\\circ)\\)",
         "ratt": false,
-        "kommentar": "Det ger −cos x."
+        "kommentar": "Det ger \\(-\\cos x\\)."
       }
     ]
   },
@@ -104004,24 +104124,24 @@ window.BANKMATO2 = [
     "tolerans": null,
     "alternativ": [
       {
-        "txt": "y = 3 sin x + 2",
+        "txt": "\\(y=3\\sin x+2\\)",
         "ratt": false,
         "kommentar": "Då skulle kurvan svänga mellan −1 och 5."
       },
       {
-        "txt": "y = 2 cos x + 3",
+        "txt": "\\(y=2\\cos x+3\\)",
         "ratt": false,
-        "kommentar": "En cosinuskurva börjar i sitt största värde när x = 0°."
+        "kommentar": "En cosinuskurva börjar i sitt största värde när \\(x=0^\\circ\\)."
       },
       {
-        "txt": "y = 2 sin(x + 3)",
+        "txt": "\\(y=2\\sin(x+3)\\)",
         "ratt": false,
-        "kommentar": "Då skulle medellinjen vara y = 0."
+        "kommentar": "Då skulle medellinjen vara \\(y=0\\)."
       },
       {
-        "txt": "y = 2 sin x + 3",
+        "txt": "\\(y=2\\sin x+3\\)",
         "ratt": true,
-        "kommentar": "Amplituden är 2 och medellinjen y = 3."
+        "kommentar": "Amplituden är 2 och medellinjen \\(y=3\\)."
       }
     ]
   },
@@ -104299,7 +104419,7 @@ window.BANKMATO2 = [
     "typ": "när tan x inte är definierat",
     "t": "<p>För vilket av värdena är \\(\\tan x\\) inte definierat?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd att tan x = sin x / cos x</p><p>Kvoten saknar värde när nämnaren är 0.</p><div class=\"facit-matte\">\\[\\cos90^\\circ=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=90^\\circ\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd att \\(\\tan x=\\sin x/\\cos x\\)</p><p>Kvoten saknar värde när nämnaren är 0.</p><div class=\"facit-matte\">\\[\\cos90^\\circ=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=90^\\circ\\)</p></div>",
     "familj": "Period och asymptoter för tangensfunktioner",
     "formaga": [
       "begrepp"
@@ -104310,7 +104430,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>tan x = sin x / cos x. När blir nämnaren 0?</p>",
+    "ledtrad": "<p>\\(\\tan x=\\sin x/\\cos x\\). När blir nämnaren 0?</p>",
     "svarstyp": "alternativ",
     "rättSvar": null,
     "tolerans": null,
@@ -104318,22 +104438,22 @@ window.BANKMATO2 = [
       {
         "txt": "0°",
         "ratt": false,
-        "kommentar": "tan 0° = 0."
+        "kommentar": "\\(\\tan0^\\circ=0\\)."
       },
       {
         "txt": "45°",
         "ratt": false,
-        "kommentar": "tan 45° = 1."
+        "kommentar": "\\(\\tan45^\\circ=1\\)."
       },
       {
         "txt": "180°",
         "ratt": false,
-        "kommentar": "tan 180° = 0."
+        "kommentar": "\\(\\tan180^\\circ=0\\)."
       },
       {
         "txt": "90°",
         "ratt": true,
-        "kommentar": "cos 90° = 0, och man kan inte dela med 0."
+        "kommentar": "\\(\\cos90^\\circ=0\\), och man kan inte dela med 0."
       }
     ]
   },
@@ -104612,17 +104732,17 @@ window.BANKMATO2 = [
         "kommentar": "Perioden är 180°/2 = 90°."
       },
       {
-        "txt": "Grafen har en lodrät asymptot vid x = 90°.",
+        "txt": "Grafen har en lodrät asymptot vid \\(x=90^\\circ\\).",
         "ratt": false,
-        "kommentar": "tan(2 · 90°) = tan 180° = 0."
+        "kommentar": "\\(\\tan(2\\cdot90^\\circ)=\\tan180^\\circ=0\\)."
       },
       {
         "txt": "Grafen går genom origo.",
         "ratt": true,
-        "kommentar": "tan 0° = 0."
+        "kommentar": "\\(\\tan0^\\circ=0\\)."
       },
       {
-        "txt": "Grafen har en lodrät asymptot vid x = 45°.",
+        "txt": "Grafen har en lodrät asymptot vid \\(x=45^\\circ\\).",
         "ratt": true,
         "kommentar": "2 · 45° = 90°, där tangens inte är definierad."
       }
@@ -104718,7 +104838,7 @@ window.BANKMATO2 = [
     "typ": "formeln för amplituden",
     "t": "<p>Uttrycket \\(a\\sin x+b\\cos x\\) kan skrivas \\(R\\sin(x+v)\\), där \\(R\\gt0\\). Vilken formel ger \\(R\\)?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Formeln för amplituden</p><div class=\"facit-matte\">\\[R=\\sqrt{a^2+b^2}\\]</div></li><li><p class=\"facit-rubrik\">Varför inte a + b?</p><p>Sinus- och cosinuskurvorna har sina toppar på olika ställen, så topparna adderas inte rakt av.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(R=\\sqrt{a^2+b^2}\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Formeln för amplituden</p><div class=\"facit-matte\">\\[R=\\sqrt{a^2+b^2}\\]</div></li><li><p class=\"facit-rubrik\">Varför inte \\(a+b\\)?</p><p>Sinus- och cosinuskurvorna har sina toppar på olika ställen, så topparna adderas inte rakt av.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(R=\\sqrt{a^2+b^2}\\)</p></div>",
     "familj": "Skriva om kombinationer av sinus och cosinus",
     "formaga": [
       "begrepp"
@@ -104735,24 +104855,24 @@ window.BANKMATO2 = [
     "tolerans": null,
     "alternativ": [
       {
-        "txt": "R = a + b",
+        "txt": "\\(R=a+b\\)",
         "ratt": false,
-        "kommentar": "Topparna för sin x och cos x ligger på olika ställen."
+        "kommentar": "Topparna för \\(\\sin x\\) och \\(\\cos x\\) ligger på olika ställen."
       },
       {
-        "txt": "R = a² + b²",
+        "txt": "\\(R=a^2+b^2\\)",
         "ratt": false,
-        "kommentar": "Det är R², inte R."
+        "kommentar": "Det är \\(R^2\\), inte R."
       },
       {
-        "txt": "R = √(a² + b²)",
+        "txt": "\\(R=\\sqrt{a^2+b^2}\\)",
         "ratt": true,
-        "kommentar": "R är hypotenusan i en triangel med kateterna a och b."
+        "kommentar": "R är hypotenusan i en triangel med kateterna \\(a\\) och \\(b\\)."
       },
       {
-        "txt": "R = √(a + b)",
+        "txt": "\\(R=\\sqrt{a+b}\\)",
         "ratt": false,
-        "kommentar": "a och b ska kvadreras innan de adderas."
+        "kommentar": "\\(a\\) och \\(b\\) ska kvadreras innan de adderas."
       }
     ]
   },
@@ -107028,7 +107148,7 @@ window.BANKMATO2 = [
   "självrättning": true,
   "t": "<p>Figuren visar två rötter till en andragradsekvation. Båda punkterna flyttas två steg åt vänster. Vilken ekvation med ledande koefficient 1 får de flyttade punkterna som rötter?</p><span class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Ett komplext talplan med två punkter vid tre plus i och tre minus i.\" viewBox=\"0 0 350 225\" style=\"max-width:100%;height:auto\"><rect width=\"350\" height=\"225\" rx=\"7\" fill=\"white\"/><g fill=\"#203044\" font-size=\"15\" font-family=\"sans-serif\"><line x1=\"80\" y1=\"24\" x2=\"80\" y2=\"208\" stroke=\"#c5cbd0\" stroke-width=\"1\"/><line x1=\"80\" y1=\"208\" x2=\"264\" y2=\"208\" stroke=\"#c5cbd0\" stroke-width=\"1\"/><line x1=\"103\" y1=\"24\" x2=\"103\" y2=\"208\" stroke=\"#c5cbd0\" stroke-width=\"1\"/><line x1=\"80\" y1=\"185\" x2=\"264\" y2=\"185\" stroke=\"#c5cbd0\" stroke-width=\"1\"/><line x1=\"126\" y1=\"24\" x2=\"126\" y2=\"208\" stroke=\"#c5cbd0\" stroke-width=\"1\"/><line x1=\"80\" y1=\"162\" x2=\"264\" y2=\"162\" stroke=\"#c5cbd0\" stroke-width=\"1\"/><line x1=\"149\" y1=\"24\" x2=\"149\" y2=\"208\" stroke=\"#c5cbd0\" stroke-width=\"1\"/><line x1=\"80\" y1=\"139\" x2=\"264\" y2=\"139\" stroke=\"#c5cbd0\" stroke-width=\"1\"/><line x1=\"172\" y1=\"24\" x2=\"172\" y2=\"208\" stroke=\"#c5cbd0\" stroke-width=\"1\"/><line x1=\"80\" y1=\"116\" x2=\"264\" y2=\"116\" stroke=\"#c5cbd0\" stroke-width=\"1\"/><line x1=\"195\" y1=\"24\" x2=\"195\" y2=\"208\" stroke=\"#c5cbd0\" stroke-width=\"1\"/><line x1=\"80\" y1=\"93\" x2=\"264\" y2=\"93\" stroke=\"#c5cbd0\" stroke-width=\"1\"/><line x1=\"218\" y1=\"24\" x2=\"218\" y2=\"208\" stroke=\"#c5cbd0\" stroke-width=\"1\"/><line x1=\"80\" y1=\"70\" x2=\"264\" y2=\"70\" stroke=\"#c5cbd0\" stroke-width=\"1\"/><line x1=\"241\" y1=\"24\" x2=\"241\" y2=\"208\" stroke=\"#c5cbd0\" stroke-width=\"1\"/><line x1=\"80\" y1=\"47\" x2=\"264\" y2=\"47\" stroke=\"#c5cbd0\" stroke-width=\"1\"/><line x1=\"264\" y1=\"24\" x2=\"264\" y2=\"208\" stroke=\"#c5cbd0\" stroke-width=\"1\"/><line x1=\"80\" y1=\"24\" x2=\"264\" y2=\"24\" stroke=\"#c5cbd0\" stroke-width=\"1\"/><line x1=\"70.8\" y1=\"116\" x2=\"275.5\" y2=\"116\" stroke=\"#445367\" stroke-width=\"2\"/><line x1=\"172\" y1=\"214.89999999999998\" x2=\"172\" y2=\"12.5\" stroke=\"#445367\" stroke-width=\"2\"/><text x=\"295\" y=\"121\" text-anchor=\"middle\">Re z</text><text x=\"189\" y=\"15\" text-anchor=\"middle\">Im z</text><text x=\"195\" y=\"134\" text-anchor=\"middle\">1</text><text x=\"157\" y=\"97\" text-anchor=\"middle\">1</text><text x=\"160\" y=\"134\" text-anchor=\"middle\">0</text><circle cx=\"241\" cy=\"93\" r=\"4\" fill=\"#9b4228\"/><text x=\"253\" y=\"86\" text-anchor=\"middle\">A</text><circle cx=\"241\" cy=\"139\" r=\"4\" fill=\"#9b4228\"/><text x=\"253\" y=\"132\" text-anchor=\"middle\">B</text></g></svg></span>",
   "ledtrad": "<p>Var hamnar punkterna efter flytten? Vilka två faktorer ger de?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flytta realdelarna</p><p>Punkterna 3 + i och 3 − i blir 1 + i och 1 − i.</p></li><li><p class=\"facit-rubrik\">Bygg ekvationen av faktorerna</p><p>(z − 1 − i)(z − 1 + i) = (z − 1)² + 1 = z² − 2z + 2.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> z² − 2z + 2 = 0.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flytta realdelarna</p><p>Punkterna \\(3+i\\) och \\(3-i\\) blir \\(1+i\\) och \\(1-i\\).</p></li><li><p class=\"facit-rubrik\">Bygg ekvationen av faktorerna</p><p>\\((z-1-i)(z-1+i)=(z-1)^2+1=z^2-2z+2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(z^2-2z+2=0\\).</p></div>",
   "svarstyp": "alternativ",
   "rättSvar": null,
   "tolerans": null,
@@ -107037,24 +107157,24 @@ window.BANKMATO2 = [
   ],
   "alternativ": [
     {
-      "txt": "z² − 6z + 10 = 0",
+      "txt": "\\(z^2-6z+10=0\\)",
       "ratt": false,
-      "kommentar": "Den ekvationen har rötterna 3 + i och 3 − i. Det är punkternas ursprungliga lägen."
+      "kommentar": "Den ekvationen har rötterna \\(3+i\\) och \\(3-i\\). Det är punkternas ursprungliga lägen."
     },
     {
-      "txt": "z² − 2z + 2 = 0",
+      "txt": "\\(z^2-2z+2=0\\)",
       "ratt": true,
-      "kommentar": "Efter flytten är rötterna 1 + i och 1 − i. Produkten av rotfaktorerna blir (z − 1)² + 1."
+      "kommentar": "Efter flytten är rötterna \\(1+i\\) och \\(1-i\\). Produkten av rotfaktorerna blir \\((z-1)^2+1\\)."
     },
     {
-      "txt": "z² + 2z + 2 = 0",
+      "txt": "\\(z^2+2z+2=0\\)",
       "ratt": false,
       "kommentar": "Här är rötternas realdel −1. Då har punkterna flyttats fyra steg åt vänster."
     },
     {
-      "txt": "z² − 2z = 0",
+      "txt": "\\(z^2-2z=0\\)",
       "ratt": false,
-      "kommentar": "Ekvationen kan skrivas z(z − 2) = 0. Båda rötterna ligger då på den reella axeln, trots att punkterna bara flyttas i sidled."
+      "kommentar": "Ekvationen kan skrivas \\(z(z-2)=0\\). Båda rötterna ligger då på den reella axeln, trots att punkterna bara flyttas i sidled."
     }
   ],
   "visaAlternativ": true
@@ -107104,7 +107224,7 @@ window.BANKMATO2 = [
   "självrättning": true,
   "t": "<p>En vridknapp har stopp vid \\(-135^\\circ\\) och \\(+135^\\circ\\). Den står på \\(+110^\\circ\\) och ska vridas till \\(-95^\\circ\\). Vilken vridning i radianer för knappen dit utan att passera ett stopp? Vridning moturs räknas som positiv.</p>",
   "ledtrad": "<p>Var sitter stoppen? Åt vilket håll kan knappen vridas utan att passera något av dem?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Välj en möjlig väg</p><p>Knappen måste vridas medurs från +110° genom noll till −95°. Vägen moturs runt den andra sidan blockeras av stoppet vid +135°.</p></li><li><p class=\"facit-rubrik\">Räkna om vridningen</p><p>Ändringen är −95° − 110° = −205°. I radianer är det −205π/180 = −41π/36.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-41\\pi/36\\) rad.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Välj en möjlig väg</p><p>Knappen måste vridas medurs från +110° genom noll till −95°. Vägen moturs runt den andra sidan blockeras av stoppet vid +135°.</p></li><li><p class=\"facit-rubrik\">Räkna om vridningen</p><p>Ändringen är −95° − 110° = −205°. I radianer är det \\(-205\\pi/180=-41\\pi/36\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-41\\pi/36\\) rad.</p></div>",
   "svarstyp": "alternativ",
   "rättSvar": null,
   "tolerans": null,
@@ -107125,7 +107245,7 @@ window.BANKMATO2 = [
     {
       "txt": "\\(-41\\pi/36\\)",
       "ratt": true,
-      "kommentar": "Medurs till noll är det 110° och sedan ytterligare 95°. Vridningen blir −205°, alltså −205π/180 rad."
+      "kommentar": "Medurs till noll är det 110° och sedan ytterligare 95°. Vridningen blir −205°, alltså \\(-205\\pi/180\\) rad."
     },
     {
       "txt": "\\(31\\pi/36\\)",
@@ -107208,7 +107328,7 @@ window.BANKMATO2 = [
   "självrättning": true,
   "t": "<p>En ljuskägla sveper med konstant fart ett helt varv på 24 s. När tidtagningen börjar har den redan vridits \\(30^\\circ\\) moturs från norr. Vilket uttryck anger den totala vinkeln i radianer från norr efter ytterligare \\(t\\) sekunder om ljuskäglan fortsätter moturs?</p>",
   "ledtrad": "<p>Vilken vinkel har ljuskäglan redan? Hur mycket ökar den varje sekund?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Startvinkel</p><p>30° motsvarar π/6 rad.</p></li><li><p class=\"facit-rubrik\">Vinkelhastighet</p><p>På 24 s tillkommer 2π rad. Det är π/12 rad per sekund, så vinkeln är π/6 + πt/12.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\pi/6+\\pi t/12\\) rad.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Startvinkel</p><p>30° motsvarar \\(\\pi/6\\) rad.</p></li><li><p class=\"facit-rubrik\">Vinkelhastighet</p><p>På 24 s tillkommer \\(2\\pi\\) rad. Det är \\(\\pi/12\\) rad per sekund, så vinkeln är \\(\\pi/6+\\pi t/12\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\pi/6+\\pi t/12\\) rad.</p></div>",
   "svarstyp": "alternativ",
   "rättSvar": null,
   "tolerans": null,
@@ -107219,7 +107339,7 @@ window.BANKMATO2 = [
     {
       "txt": "\\(\\pi/12+\\pi t/6\\)",
       "ratt": false,
-      "kommentar": "Sätt t = 0. Då ger uttrycket π/12 rad, alltså 15°, redan från början."
+      "kommentar": "Sätt \\(t=0\\). Då ger uttrycket \\(\\pi/12\\) rad, alltså 15°, redan från början."
     },
     {
       "txt": "\\(30+\\pi t/12\\)",
@@ -107229,12 +107349,12 @@ window.BANKMATO2 = [
     {
       "txt": "\\(\\pi/6+24t\\)",
       "ratt": false,
-      "kommentar": "Talet 24 anger hur många sekunder ett varv tar. Koefficienten framför t ska ange hur många radianer ljuskäglan vrids varje sekund."
+      "kommentar": "Talet 24 anger hur många sekunder ett varv tar. Koefficienten framför \\(t\\) ska ange hur många radianer ljuskäglan vrids varje sekund."
     },
     {
       "txt": "\\(\\pi/6+\\pi t/12\\)",
       "ratt": true,
-      "kommentar": "Startvinkeln är π/6 rad. På en sekund tillkommer en tjugofjärdedels varv, alltså 2π/24 rad."
+      "kommentar": "Startvinkeln är \\(\\pi/6\\) rad. På en sekund tillkommer en tjugofjärdedels varv, alltså \\(2\\pi/24\\) rad."
     }
   ],
   "visaAlternativ": true
@@ -107285,7 +107405,7 @@ window.BANKMATO2 = [
   "självrättning": true,
   "t": "<p>En elev uppskattar längden på en båge med radien 20 cm och medelpunktsvinkeln \\(72^\\circ\\). Eleven skriver \\(s=20\\cdot72=1\\,440\\) cm. Vilken kontroll ger både en förklaring till felet och rätt båglängd?</p>",
   "ledtrad": "<p>Hur stor del av ett helt varv är 72°?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kontrollera andelen av cirkeln</p><p>72/360 = 1/5. Bågen är en femtedel av omkretsen 40π cm, alltså 8π cm.</p></li><li><p class=\"facit-rubrik\">Förklara felet</p><p>I s = rv ska v anges i radianer. Här är 72° = 2π/5 rad, vilket också ger s = 8π cm.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bågen är en femtedel av omkretsen och har längden 8π cm.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kontrollera andelen av cirkeln</p><p>72/360 = 1/5. Bågen är en femtedel av omkretsen \\(40\\pi\\) cm, alltså \\(8\\pi\\) cm.</p></li><li><p class=\"facit-rubrik\">Förklara felet</p><p>I \\(s=rv\\) ska \\(v\\) anges i radianer. Här är \\(72^\\circ=2\\pi/5\\) rad, vilket också ger \\(s=8\\pi\\) cm.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bågen är en femtedel av omkretsen och har längden \\(8\\pi\\) cm.</p></div>",
   "svarstyp": "alternativ",
   "rättSvar": null,
   "tolerans": null,
@@ -107299,9 +107419,9 @@ window.BANKMATO2 = [
       "kommentar": "Då får du en femtedel av radien. Vinkelns andel av ett varv ska tas av hela cirkelns omkrets."
     },
     {
-      "txt": "Formeln kräver radianer. Bågen är en femtedel av omkretsen och är 8π cm.",
+      "txt": "Formeln kräver radianer. Bågen är en femtedel av omkretsen och är \\(8\\pi\\) cm.",
       "ratt": true,
-      "kommentar": "72° är 2π/5 rad. I formeln för båglängd ger det 20 · 2π/5 cm."
+      "kommentar": "72° är \\(2\\pi/5\\) rad. I formeln för båglängd ger det \\(20\\cdot2\\pi/5\\) cm."
     },
     {
       "txt": "Formeln kräver radianer. Bågen är en femtedel av diametern och är 8 cm.",
@@ -108589,7 +108709,7 @@ window.BANKMATO2 = [
   "självrättning": true,
   "t": "<p>En elev använder huvudvärdena för kvadratrötterna och skriver \\(\\sqrt{-4}\\,\\sqrt{-9}=\\sqrt{(-4)(-9)}=6\\). Vilket alternativ ger rätt produkt och förklarar vad som händer i uträkningen?</p>",
   "ledtrad": "<p>Hur skrivs \\(\\sqrt{-4}\\) och \\(\\sqrt{-9}\\) med \\(i\\)? Vad är \\(i^2\\)?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna rötterna var för sig</p><p>Huvudvärdena är 2i och 3i. Deras produkt är 6i² = −6.</p></li><li><p class=\"facit-rubrik\">Granska rotregeln</p><p>Regeln för att samla två reella kvadratrötter under samma rottecken gäller för icke-negativa radikander. Här ger den fel tecken.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Produkten är −6 eftersom 2i · 3i = 6i².</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna rötterna var för sig</p><p>Huvudvärdena är \\(2i\\) och \\(3i\\). Deras produkt är \\(6i^2=-6\\).</p></li><li><p class=\"facit-rubrik\">Granska rotregeln</p><p>Regeln för att samla två reella kvadratrötter under samma rottecken gäller för icke-negativa radikander. Här ger den fel tecken.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Produkten är −6 eftersom \\(2i\\cdot3i=6i^2\\).</p></div>",
   "svarstyp": "alternativ",
   "rättSvar": null,
   "tolerans": null,
@@ -108600,12 +108720,12 @@ window.BANKMATO2 = [
     {
       "txt": "Produkten kan väljas till 6 eller −6 även när huvudvärdena är bestämda.",
       "ratt": false,
-      "kommentar": "Ekvationen z² = −4 har två lösningar, men huvudvärdet av roten är redan bestämt till 2i. Samma princip gäller för roten ur −9."
+      "kommentar": "Ekvationen \\(z^2=-4\\) har två lösningar, men huvudvärdet av roten är redan bestämt till \\(2i\\). Samma princip gäller för roten ur −9."
     },
     {
       "txt": "Produkten är −6. De två faktorerna i ger tillsammans −1.",
       "ratt": true,
-      "kommentar": "Huvudvärdena är 2i och 3i. Produkten blir 6i², och i² är −1."
+      "kommentar": "Huvudvärdena är \\(2i\\) och \\(3i\\). Produkten blir \\(6i^2\\), och \\(i^2\\) är −1."
     },
     {
       "txt": "Produkten är 6. Två huvudvärden ger alltid en positiv produkt.",
@@ -108613,7 +108733,7 @@ window.BANKMATO2 = [
       "kommentar": "Regeln för att samla två kvadratrötter under ett rottecken ger fel tecken här eftersom båda talen under rottecknen är negativa."
     },
     {
-      "txt": "Produkten är 6i. Vid multiplikationen behålls bara ett i.",
+      "txt": "Produkten är \\(6i\\). Vid multiplikationen behålls bara ett i.",
       "ratt": false,
       "kommentar": "Varje rot bidrar med en faktor i. När rötterna multipliceras måste båda faktorerna vara med."
     }
@@ -108685,12 +108805,12 @@ window.BANKMATO2 = [
       {
         "txt": "\\(\\displaystyle\\int_{0}^{2}\\big(x+2-x^2\\big)\\,dx\\)",
         "ratt": false,
-        "kommentar": "Området börjar vid skärningspunkten \\(x=-1\\), inte vid y-axeln."
+        "kommentar": "Området börjar vid skärningspunkten \\(x=-1\\), inte vid \\(y\\)-axeln."
       },
       {
         "txt": "\\(\\displaystyle\\int_{-1}^{2}\\big(x+2\\big)\\,dx\\)",
         "ratt": false,
-        "kommentar": "Det är arean under linjen ned till x-axeln. Arean under parabeln måste dras bort."
+        "kommentar": "Det är arean under linjen ned till \\(x\\)-axeln. Arean under parabeln måste dras bort."
       }
     ],
     "visaAlternativ": true,
@@ -109888,13 +110008,13 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarstyp": "alternativ",
     "svarFormat": null,
-    "rättSvar": "Han har räknat \\(9-13\\) som \\(4\\). Det ska vara \\(-4\\), och lösningarna blir \\(-3\\pm2i\\).",
+    "rättSvar": "Under rottecknet ska det stå \\(-4\\).",
     "tolerans": null,
     "alternativ": [
       {
-        "txt": "Han har räknat \\(9-13\\) som \\(4\\). Det ska vara \\(-4\\), och lösningarna blir \\(-3\\pm2i\\).",
+        "txt": "Under rottecknet ska det stå \\(-4\\).",
         "ratt": true,
-        "kommentar": "Under rottecknet står ett negativt tal, så lösningarna är inte reella."
+        "kommentar": "\\(9-13=-4\\), så lösningarna blir \\(-3\\pm2i\\). Under rottecknet står ett negativt tal, så lösningarna är inte reella."
       },
       {
         "txt": "Han ska ha \\(+3\\) i stället för \\(-3\\) först.",
@@ -110012,7 +110132,7 @@ window.BANKMATO2 = [
     "poang": "1/0/0",
     "typ": "välj integralen till ett skuggat område",
     "t": "<p>Figuren visar grafen till \\(y=f(x)\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 230\" role=\"img\" aria-label=\"Grafen till y = f(x). Området mellan grafen och x-axeln från x = 1 till x = 4 är skuggat.\" style=\"width:100%;max-width:400px\"><rect x=\"1\" y=\"1\" width=\"398\" height=\"228\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"105.5,117.7 107.0,118.1 108.6,118.5 110.1,119.0 111.6,119.4 113.2,119.7 114.7,120.1 116.2,120.5 117.8,120.8 119.3,121.2 120.9,121.5 122.4,121.8 123.9,122.1 125.5,122.4 127.0,122.7 128.5,123.0 130.1,123.3 131.6,123.5 133.1,123.8 134.7,124.0 136.2,124.2 137.8,124.4 139.3,124.6 140.8,124.8 142.4,125.0 143.9,125.2 145.4,125.3 147.0,125.5 148.5,125.6 150.1,125.7 151.6,125.9 153.1,126.0 154.7,126.1 156.2,126.1 157.7,126.2 159.3,126.3 160.8,126.3 162.4,126.4 163.9,126.4 165.4,126.4 167.0,126.4 168.5,126.4 170.0,126.4 171.6,126.4 173.1,126.3 174.6,126.3 176.2,126.2 177.7,126.1 179.3,126.1 180.8,126.0 182.3,125.9 183.9,125.7 185.4,125.6 186.9,125.5 188.5,125.3 190.0,125.2 191.6,125.0 193.1,124.8 194.6,124.6 196.2,124.4 197.7,124.2 199.2,124.0 200.8,123.8 202.3,123.5 203.9,123.3 205.4,123.0 206.9,122.7 208.5,122.4 210.0,122.1 211.5,121.8 213.1,121.5 214.6,121.2 216.1,120.8 217.7,120.5 219.2,120.1 220.8,119.7 222.3,119.4 223.8,119.0 225.4,118.5 226.9,118.1 228.4,117.7 230.0,117.3 231.5,116.8 233.1,116.3 234.6,115.9 236.1,115.4 237.7,114.9 239.2,114.4 240.7,113.9 242.3,113.3 243.8,112.8 245.4,112.3 246.9,111.7 248.4,111.1 250.0,110.5 251.5,110.0 253.0,109.3 254.6,108.7 256.1,108.1 257.6,107.5 259.2,106.8 260.7,106.2 262.3,105.5 263.8,104.8 265.3,104.1 266.9,103.4 268.4,102.7 269.9,102.0 271.5,101.3 273.0,100.5 274.6,99.8 276.1,99.0 277.6,98.2 279.2,97.4 280.7,96.6 282.2,95.8 283.8,95.0 285.3,94.2 286.9,93.3 288.4,92.5 289.9,91.6 289.9,196.0 288.4,196.0 286.9,196.0 285.3,196.0 283.8,196.0 282.2,196.0 280.7,196.0 279.2,196.0 277.6,196.0 276.1,196.0 274.6,196.0 273.0,196.0 271.5,196.0 269.9,196.0 268.4,196.0 266.9,196.0 265.3,196.0 263.8,196.0 262.3,196.0 260.7,196.0 259.2,196.0 257.6,196.0 256.1,196.0 254.6,196.0 253.0,196.0 251.5,196.0 250.0,196.0 248.4,196.0 246.9,196.0 245.4,196.0 243.8,196.0 242.3,196.0 240.7,196.0 239.2,196.0 237.7,196.0 236.1,196.0 234.6,196.0 233.1,196.0 231.5,196.0 230.0,196.0 228.4,196.0 226.9,196.0 225.4,196.0 223.8,196.0 222.3,196.0 220.8,196.0 219.2,196.0 217.7,196.0 216.1,196.0 214.6,196.0 213.1,196.0 211.5,196.0 210.0,196.0 208.5,196.0 206.9,196.0 205.4,196.0 203.9,196.0 202.3,196.0 200.8,196.0 199.2,196.0 197.7,196.0 196.2,196.0 194.6,196.0 193.1,196.0 191.6,196.0 190.0,196.0 188.5,196.0 186.9,196.0 185.4,196.0 183.9,196.0 182.3,196.0 180.8,196.0 179.3,196.0 177.7,196.0 176.2,196.0 174.6,196.0 173.1,196.0 171.6,196.0 170.0,196.0 168.5,196.0 167.0,196.0 165.4,196.0 163.9,196.0 162.4,196.0 160.8,196.0 159.3,196.0 157.7,196.0 156.2,196.0 154.7,196.0 153.1,196.0 151.6,196.0 150.1,196.0 148.5,196.0 147.0,196.0 145.4,196.0 143.9,196.0 142.4,196.0 140.8,196.0 139.3,196.0 137.8,196.0 136.2,196.0 134.7,196.0 133.1,196.0 131.6,196.0 130.1,196.0 128.5,196.0 127.0,196.0 125.5,196.0 123.9,196.0 122.4,196.0 120.9,196.0 119.3,196.0 117.8,196.0 116.2,196.0 114.7,196.0 113.2,196.0 111.6,196.0 110.1,196.0 108.6,196.0 107.0,196.0 105.5,196.0\" fill=\"#cfe0f2\" fill-opacity=\"0.85\" stroke=\"none\"/><line x1=\"105.5\" y1=\"22.0\" x2=\"105.5\" y2=\"196.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"105.5\" y=\"214.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">1</text><line x1=\"167.0\" y1=\"22.0\" x2=\"167.0\" y2=\"196.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"167.0\" y=\"214.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">2</text><line x1=\"228.4\" y1=\"22.0\" x2=\"228.4\" y2=\"196.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"228.4\" y=\"214.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">3</text><line x1=\"289.9\" y1=\"22.0\" x2=\"289.9\" y2=\"196.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"289.9\" y=\"214.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">4</text><line x1=\"351.4\" y1=\"22.0\" x2=\"351.4\" y2=\"196.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"351.4\" y=\"214.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">5</text><line x1=\"44.0\" y1=\"161.2\" x2=\"376.0\" y2=\"161.2\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"38.0\" y=\"165.2\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">1</text><line x1=\"44.0\" y1=\"126.4\" x2=\"376.0\" y2=\"126.4\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"38.0\" y=\"130.4\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">2</text><line x1=\"44.0\" y1=\"91.6\" x2=\"376.0\" y2=\"91.6\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"38.0\" y=\"95.6\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">3</text><line x1=\"44.0\" y1=\"56.8\" x2=\"376.0\" y2=\"56.8\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"38.0\" y=\"60.8\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">4</text><line x1=\"44.0\" y1=\"196.0\" x2=\"384.0\" y2=\"196.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"380.0\" y=\"188.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">x</text><line x1=\"44.0\" y1=\"200.0\" x2=\"44.0\" y2=\"14.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"52.0\" y=\"24.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">y</text><polyline points=\"44.0,91.6 44.9,92.1 45.8,92.6 46.8,93.1 47.7,93.7 48.6,94.2 49.5,94.7 50.5,95.2 51.4,95.7 52.3,96.1 53.2,96.6 54.1,97.1 55.1,97.6 56.0,98.1 56.9,98.5 57.8,99.0 58.8,99.5 59.7,99.9 60.6,100.4 61.5,100.8 62.4,101.3 63.4,101.7 64.3,102.1 65.2,102.6 66.1,103.0 67.1,103.4 68.0,103.8 68.9,104.3 69.8,104.7 70.7,105.1 71.7,105.5 72.6,105.9 73.5,106.3 74.4,106.7 75.4,107.1 76.3,107.5 77.2,107.9 78.1,108.2 79.0,108.6 80.0,109.0 80.9,109.3 81.8,109.7 82.7,110.1 83.7,110.4 84.6,110.8 85.5,111.1 86.4,111.5 87.3,111.8 88.3,112.1 89.2,112.5 90.1,112.8 91.0,113.1 92.0,113.5 92.9,113.8 93.8,114.1 94.7,114.4 95.6,114.7 96.6,115.0 97.5,115.3 98.4,115.6 99.3,115.9 100.3,116.2 101.2,116.4 102.1,116.7 103.0,117.0 103.9,117.3 104.9,117.5 105.8,117.8 106.7,118.0 107.6,118.3 108.6,118.5 109.5,118.8 110.4,119.0 111.3,119.3 112.2,119.5 113.2,119.7 114.1,120.0 115.0,120.2 115.9,120.4 116.9,120.6 117.8,120.8 118.7,121.0 119.6,121.2 120.5,121.4 121.5,121.6 122.4,121.8 123.3,122.0 124.2,122.2 125.2,122.4 126.1,122.6 127.0,122.7 127.9,122.9 128.8,123.1 129.8,123.2 130.7,123.4 131.6,123.5 132.5,123.7 133.5,123.8 134.4,124.0 135.3,124.1 136.2,124.2 137.1,124.4 138.1,124.5 139.0,124.6 139.9,124.7 140.8,124.8 141.8,124.9 142.7,125.0 143.6,125.1 144.5,125.2 145.4,125.3 146.4,125.4 147.3,125.5 148.2,125.6 149.1,125.7 150.1,125.7 151.0,125.8 151.9,125.9 152.8,125.9 153.7,126.0 154.7,126.1 155.6,126.1 156.5,126.1 157.4,126.2 158.4,126.2 159.3,126.3 160.2,126.3 161.1,126.3 162.0,126.3 163.0,126.4 163.9,126.4 164.8,126.4 165.7,126.4 166.7,126.4 167.6,126.4 168.5,126.4 169.4,126.4 170.3,126.4 171.3,126.4 172.2,126.3 173.1,126.3 174.0,126.3 175.0,126.3 175.9,126.2 176.8,126.2 177.7,126.1 178.6,126.1 179.6,126.0 180.5,126.0 181.4,125.9 182.3,125.9 183.3,125.8 184.2,125.7 185.1,125.6 186.0,125.6 186.9,125.5 187.9,125.4 188.8,125.3 189.7,125.2 190.6,125.1 191.6,125.0 192.5,124.9 193.4,124.8 194.3,124.7 195.2,124.6 196.2,124.4 197.1,124.3 198.0,124.2 198.9,124.0 199.9,123.9 200.8,123.8 201.7,123.6 202.6,123.5 203.5,123.3 204.5,123.2 205.4,123.0 206.3,122.8 207.2,122.7 208.2,122.5 209.1,122.3 210.0,122.1 210.9,122.0 211.8,121.8 212.8,121.6 213.7,121.4 214.6,121.2 215.5,121.0 216.5,120.8 217.4,120.6 218.3,120.3 219.2,120.1 220.1,119.9 221.1,119.7 222.0,119.4 222.9,119.2 223.8,119.0 224.8,118.7 225.7,118.5 226.6,118.2 227.5,118.0 228.4,117.7 229.4,117.4 230.3,117.2 231.2,116.9 232.1,116.6 233.1,116.3 234.0,116.1 234.9,115.8 235.8,115.5 236.7,115.2 237.7,114.9 238.6,114.6 239.5,114.3 240.4,114.0 241.4,113.7 242.3,113.3 243.2,113.0 244.1,112.7 245.0,112.4 246.0,112.0 246.9,111.7 247.8,111.4 248.7,111.0 249.7,110.7 250.6,110.3 251.5,110.0 252.4,109.6 253.3,109.2 254.3,108.9 255.2,108.5 256.1,108.1 257.0,107.7 258.0,107.3 258.9,107.0 259.8,106.6 260.7,106.2 261.6,105.8 262.6,105.4 263.5,105.0 264.4,104.5 265.3,104.1 266.3,103.7 267.2,103.3 268.1,102.9 269.0,102.4 269.9,102.0 270.9,101.6 271.8,101.1 272.7,100.7 273.6,100.2 274.6,99.8 275.5,99.3 276.4,98.8 277.3,98.4 278.2,97.9 279.2,97.4 280.1,96.9 281.0,96.5 281.9,96.0 282.9,95.5 283.8,95.0 284.7,94.5 285.6,94.0 286.5,93.5 287.5,93.0 288.4,92.5 289.3,91.9 290.2,91.4 291.2,90.9 292.1,90.4 293.0,89.8 293.9,89.3 294.8,88.8 295.8,88.2 296.7,87.7 297.6,87.1 298.5,86.6 299.5,86.0 300.4,85.4 301.3,84.9 302.2,84.3 303.1,83.7 304.1,83.1 305.0,82.6 305.9,82.0 306.8,81.4 307.8,80.8 308.7,80.2 309.6,79.6 310.5,79.0 311.4,78.4 312.4,77.7 313.3,77.1 314.2,76.5 315.1,75.9 316.1,75.2 317.0,74.6 317.9,74.0 318.8,73.3 319.7,72.7 320.7,72.0 321.6,71.4 322.5,70.7 323.4,70.0 324.4,69.4 325.3,68.7 326.2,68.0 327.1,67.4 328.0,66.7 329.0,66.0 329.9,65.3 330.8,64.6 331.7,63.9 332.7,63.2 333.6,62.5 334.5,61.8 335.4,61.1 336.3,60.4 337.3,59.6 338.2,58.9 339.1,58.2 340.0,57.5 341.0,56.7 341.9,56.0 342.8,55.2 343.7,54.5 344.6,53.7 345.6,53.0 346.5,52.2 347.4,51.5 348.3,50.7 349.3,49.9 350.2,49.1 351.1,48.4 352.0,47.6 352.9,46.8 353.9,46.0 354.8,45.2 355.7,44.4 356.6,43.6 357.6,42.8 358.5,42.0 359.4,41.2 360.3,40.3 361.2,39.5 362.2,38.7 363.1,37.9 364.0,37.0 364.9,36.2 365.9,35.4 366.8,34.5 367.7,33.7 368.6,32.8 369.5,31.9 370.5,31.1 371.4,30.2 372.3,29.3 373.2,28.5 374.2,27.6 375.1,26.7 376.0,25.8\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><text x=\"345.3\" y=\"43.2\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#2f6fca\" font-weight=\"bold\">y = f(x)</text></svg></span><p>Vilket uttryck ger det skuggade områdets area?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Arean under en positiv funktion: \\(A=\\int_a^b f(x)\\,dx\\)</p><p>Undre gränsen \\(a\\) är där området börjar och övre gränsen \\(b\\) är där det slutar.</p></li><li><p class=\"facit-rubrik\">Läs av gränserna i figuren</p><p>Det skuggade området går från \\(x=1\\) till \\(x=4\\), och grafen ligger ovanför x-axeln.</p><div class=\"facit-matte\">\\[A=\\int_1^4 f(x)\\,dx\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\displaystyle\\int_1^4 f(x)\\,dx\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Arean under en positiv funktion: \\(A=\\int_a^b f(x)\\,dx\\)</p><p>Undre gränsen \\(a\\) är där området börjar och övre gränsen \\(b\\) är där det slutar.</p></li><li><p class=\"facit-rubrik\">Läs av gränserna i figuren</p><p>Det skuggade området går från \\(x=1\\) till \\(x=4\\), och grafen ligger ovanför \\(x\\)-axeln.</p><div class=\"facit-matte\">\\[A=\\int_1^4 f(x)\\,dx\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\displaystyle\\int_1^4 f(x)\\,dx\\)</p></div>",
     "familj": "Area mot x-axeln med integral",
     "formaga": [
       "begrepp"
@@ -110530,13 +110650,13 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarstyp": "alternativ",
     "svarFormat": null,
-    "rättSvar": "Nej. Kvoten blir \\(x^2+x+1\\) plus en rest, så grafen närmar sig en parabel och inte en rät linje.",
+    "rättSvar": "Nej. Grafen närmar sig en parabel, inte en rät linje.",
     "tolerans": null,
     "alternativ": [
       {
-        "txt": "Nej. Kvoten blir \\(x^2+x+1\\) plus en rest, så grafen närmar sig en parabel och inte en rät linje.",
+        "txt": "Nej. Grafen närmar sig en parabel, inte en rät linje.",
         "ratt": true,
-        "kommentar": "En sned asymptot kräver att täljarens grad är exakt ett högre än nämnarens."
+        "kommentar": "Kvoten blir \\(x^2+x+1\\) plus en rest. En sned asymptot kräver att täljarens grad är exakt ett högre än nämnarens."
       },
       {
         "txt": "Ja. Asymptoten är \\(y=x^2+x+1\\).",
@@ -111198,11 +111318,11 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarstyp": "alternativ",
     "svarFormat": null,
-    "rättSvar": "Ja. Ett reellt tal \\(a\\) kan skrivas \\(a+0i\\), ett komplext tal med imaginärdelen 0.",
+    "rättSvar": "Ja. Ett reellt tal \\(a\\) kan skrivas \\(a+0i\\).",
     "tolerans": null,
     "alternativ": [
       {
-        "txt": "Ja. Ett reellt tal \\(a\\) kan skrivas \\(a+0i\\), ett komplext tal med imaginärdelen 0.",
+        "txt": "Ja. Ett reellt tal \\(a\\) kan skrivas \\(a+0i\\).",
         "ratt": true,
         "kommentar": "De reella talen är de komplexa tal som ligger på den reella axeln."
       },
@@ -118423,7 +118543,7 @@ window.BANKMATO2 = [
     "poang": "1/0/0",
     "typ": "flerval: varför sin x = 1,2 saknar lösning",
     "t": "<p>Kim försöker lösa \\(\\sin x=1{,}2\\) men hittar ingen lösning. Varför finns det ingen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(\\sin x\\) är y-koordinaten på enhetscirkeln: \\(-1\\le\\sin x\\le1\\)</p><p>Ingen punkt på enhetscirkeln har y-koordinaten 1,2.</p></li><li><p class=\"facit-rubrik\">Jämför med grafen</p><p>Kurvan \\(y=\\sin x\\) ligger mellan \\(y=-1\\) och \\(y=1\\), så linjen \\(y=1{,}2\\) skär den aldrig.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det finns ingen lösning, eftersom \\(\\sin x\\) aldrig är större än 1.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(\\sin x\\) är \\(y\\)-koordinaten på enhetscirkeln: \\(-1\\le\\sin x\\le1\\)</p><p>Ingen punkt på enhetscirkeln har \\(y\\)-koordinaten 1,2.</p></li><li><p class=\"facit-rubrik\">Jämför med grafen</p><p>Kurvan \\(y=\\sin x\\) ligger mellan \\(y=-1\\) och \\(y=1\\), så linjen \\(y=1{,}2\\) skär den aldrig.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det finns ingen lösning, eftersom \\(\\sin x\\) aldrig är större än 1.</p></div>",
     "familj": "Parameterproblem med antal trigonometriska lösningar",
     "formaga": [
       "begrepp",
@@ -118441,7 +118561,7 @@ window.BANKMATO2 = [
       {
         "txt": "\\(\\sin x\\) är aldrig större än 1.",
         "ratt": true,
-        "kommentar": "Sinus är y-koordinaten på enhetscirkeln och ligger mellan −1 och 1."
+        "kommentar": "Sinus är \\(y\\)-koordinaten på enhetscirkeln och ligger mellan −1 och 1."
       },
       {
         "txt": "Det finns en lösning, men den är större än \\(360^\\circ\\).",
@@ -119297,7 +119417,7 @@ window.BANKMATO2 = [
     "poang": "1/0/0",
     "typ": "vilken integral som är störst",
     "t": "<p>Figuren visar grafen till \\(f\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 240\" role=\"img\" aria-label=\"Grafen till f består av raka linjer genom punkterna (0, 0), (1,5; 2), (3, 0), (4, −2), (5, 0) och (6, 1). Områdena mellan grafen och x-axeln är skuggade.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"238\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"59.3,114.0 61.9,111.6 64.4,109.3 67.0,106.9 69.5,104.6 72.1,102.2 74.6,99.8 77.2,97.5 79.7,95.1 82.3,92.8 84.8,90.4 87.4,88.1 89.9,85.7 92.5,83.3 95.0,81.0 97.6,78.6 100.1,76.3 102.7,73.9 105.2,71.5 107.8,69.2 110.3,66.8 112.9,64.5 115.4,62.1 118.0,59.7 120.5,57.4 123.1,55.0 125.6,52.7 128.2,50.3 130.7,47.9 133.3,45.6 135.8,43.2 138.4,45.6 140.9,47.9 143.5,50.3 146.0,52.7 148.6,55.0 151.1,57.4 153.7,59.7 156.2,62.1 158.8,64.5 161.3,66.8 163.9,69.2 166.4,71.5 169.0,73.9 171.5,76.3 174.1,78.6 176.6,81.0 179.2,83.3 181.7,85.7 184.3,88.1 186.8,90.4 189.4,92.8 191.9,95.1 194.5,97.5 197.0,99.8 199.6,102.2 202.1,104.6 204.7,106.9 207.2,109.3 209.8,111.6 212.3,114.0 214.9,117.5 217.4,121.1 220.0,124.6 222.6,128.2 225.1,131.7 227.7,135.2 230.2,138.8 232.8,142.3 235.3,145.8 237.9,149.4 240.4,152.9 243.0,156.5 245.5,160.0 248.1,163.5 250.6,167.1 253.2,170.6 255.7,174.2 258.3,177.7 260.8,181.2 263.4,184.8 265.9,181.2 268.5,177.7 271.0,174.2 273.6,170.6 276.1,167.1 278.7,163.5 281.2,160.0 283.8,156.5 286.3,152.9 288.9,149.4 291.4,145.8 294.0,142.3 296.5,138.8 299.1,135.2 301.6,131.7 304.2,128.2 306.7,124.6 309.3,121.1 311.8,117.5 314.4,114.0 316.9,112.2 319.5,110.5 322.0,108.7 324.6,106.9 327.1,105.2 329.7,103.4 332.2,101.6 334.8,99.8 337.3,98.1 339.9,96.3 342.4,94.5 345.0,92.8 347.5,91.0 350.1,89.2 352.6,87.5 355.2,85.7 357.7,83.9 360.3,82.2 362.8,80.4 365.4,78.6 365.4,114.0 362.8,114.0 360.3,114.0 357.7,114.0 355.2,114.0 352.6,114.0 350.1,114.0 347.5,114.0 345.0,114.0 342.4,114.0 339.9,114.0 337.3,114.0 334.8,114.0 332.2,114.0 329.7,114.0 327.1,114.0 324.6,114.0 322.0,114.0 319.5,114.0 316.9,114.0 314.4,114.0 311.8,114.0 309.3,114.0 306.7,114.0 304.2,114.0 301.6,114.0 299.1,114.0 296.5,114.0 294.0,114.0 291.4,114.0 288.9,114.0 286.3,114.0 283.8,114.0 281.2,114.0 278.7,114.0 276.1,114.0 273.6,114.0 271.0,114.0 268.5,114.0 265.9,114.0 263.4,114.0 260.8,114.0 258.3,114.0 255.7,114.0 253.2,114.0 250.6,114.0 248.1,114.0 245.5,114.0 243.0,114.0 240.4,114.0 237.9,114.0 235.3,114.0 232.8,114.0 230.2,114.0 227.7,114.0 225.1,114.0 222.6,114.0 220.0,114.0 217.4,114.0 214.9,114.0 212.3,114.0 209.8,114.0 207.2,114.0 204.7,114.0 202.1,114.0 199.6,114.0 197.0,114.0 194.5,114.0 191.9,114.0 189.4,114.0 186.8,114.0 184.3,114.0 181.7,114.0 179.2,114.0 176.6,114.0 174.1,114.0 171.5,114.0 169.0,114.0 166.4,114.0 163.9,114.0 161.3,114.0 158.8,114.0 156.2,114.0 153.7,114.0 151.1,114.0 148.6,114.0 146.0,114.0 143.5,114.0 140.9,114.0 138.4,114.0 135.8,114.0 133.3,114.0 130.7,114.0 128.2,114.0 125.6,114.0 123.1,114.0 120.5,114.0 118.0,114.0 115.4,114.0 112.9,114.0 110.3,114.0 107.8,114.0 105.2,114.0 102.7,114.0 100.1,114.0 97.6,114.0 95.0,114.0 92.5,114.0 89.9,114.0 87.4,114.0 84.8,114.0 82.3,114.0 79.7,114.0 77.2,114.0 74.6,114.0 72.1,114.0 69.5,114.0 67.0,114.0 64.4,114.0 61.9,114.0 59.3,114.0\" fill=\"#cfe0f2\" fill-opacity=\"0.85\" stroke=\"none\"/><line x1=\"44.0\" y1=\"184.8\" x2=\"396.0\" y2=\"184.8\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"53.3\" y=\"188.8\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">−2</text><line x1=\"44.0\" y1=\"149.4\" x2=\"396.0\" y2=\"149.4\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"53.3\" y=\"153.4\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">−1</text><line x1=\"44.0\" y1=\"78.6\" x2=\"396.0\" y2=\"78.6\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"53.3\" y=\"82.6\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">1</text><line x1=\"44.0\" y1=\"43.2\" x2=\"396.0\" y2=\"43.2\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"53.3\" y=\"47.2\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">2</text><line x1=\"44.0\" y1=\"114.0\" x2=\"404.0\" y2=\"114.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"400.0\" y=\"106.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">x</text><line x1=\"59.3\" y1=\"210.0\" x2=\"59.3\" y2=\"14.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"67.3\" y=\"24.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">y</text><polyline points=\"59.6,113.7 60.6,112.8 61.6,111.9 62.6,111.0 63.6,110.1 64.5,109.2 65.5,108.3 66.5,107.4 67.5,106.5 68.4,105.5 69.4,104.6 70.4,103.7 71.4,102.8 72.4,101.9 73.3,101.0 74.3,100.1 75.3,99.2 76.3,98.3 77.2,97.4 78.2,96.5 79.2,95.6 80.2,94.7 81.2,93.8 82.1,92.9 83.1,92.0 84.1,91.1 85.1,90.2 86.0,89.3 87.0,88.4 88.0,87.5 89.0,86.6 90.0,85.7 90.9,84.7 91.9,83.8 92.9,82.9 93.9,82.0 94.8,81.1 95.8,80.2 96.8,79.3 97.8,78.4 98.8,77.5 99.7,76.6 100.7,75.7 101.7,74.8 102.7,73.9 103.6,73.0 104.6,72.1 105.6,71.2 106.6,70.3 107.6,69.4 108.5,68.5 109.5,67.6 110.5,66.7 111.5,65.8 112.4,64.9 113.4,64.0 114.4,63.0 115.4,62.1 116.4,61.2 117.3,60.3 118.3,59.4 119.3,58.5 120.3,57.6 121.2,56.7 122.2,55.8 123.2,54.9 124.2,54.0 125.2,53.1 126.1,52.2 127.1,51.3 128.1,50.4 129.1,49.5 130.0,48.6 131.0,47.7 132.0,46.8 133.0,45.9 134.0,45.0 134.9,44.1 135.9,43.3 136.9,44.2 137.9,45.1 138.8,46.0 139.8,46.9 140.8,47.8 141.8,48.7 142.8,49.6 143.7,50.5 144.7,51.4 145.7,52.4 146.7,53.3 147.6,54.2 148.6,55.1 149.6,56.0 150.6,56.9 151.6,57.8 152.5,58.7 153.5,59.6 154.5,60.5 155.5,61.4 156.4,62.3 157.4,63.2 158.4,64.1 159.4,65.0 160.4,65.9 161.3,66.8 162.3,67.7 163.3,68.6 164.3,69.5 165.2,70.4 166.2,71.3 167.2,72.2 168.2,73.2 169.2,74.1 170.1,75.0 171.1,75.9 172.1,76.8 173.1,77.7 174.0,78.6 175.0,79.5 176.0,80.4 177.0,81.3 178.0,82.2 178.9,83.1 179.9,84.0 180.9,84.9 181.9,85.8 182.8,86.7 183.8,87.6 184.8,88.5 185.8,89.4 186.8,90.3 187.7,91.2 188.7,92.1 189.7,93.0 190.7,93.9 191.6,94.9 192.6,95.8 193.6,96.7 194.6,97.6 195.6,98.5 196.5,99.4 197.5,100.3 198.5,101.2 199.5,102.1 200.4,103.0 201.4,103.9 202.4,104.8 203.4,105.7 204.4,106.6 205.3,107.5 206.3,108.4 207.3,109.3 208.3,110.2 209.2,111.1 210.2,112.0 211.2,112.9 212.2,113.8 213.2,115.1 214.1,116.5 215.1,117.8 216.1,119.2 217.1,120.5 218.0,121.9 219.0,123.3 220.0,124.6 221.0,126.0 222.0,127.3 222.9,128.7 223.9,130.0 224.9,131.4 225.9,132.8 226.8,134.1 227.8,135.5 228.8,136.8 229.8,138.2 230.8,139.5 231.7,140.9 232.7,142.2 233.7,143.6 234.7,145.0 235.6,146.3 236.6,147.7 237.6,149.0 238.6,150.4 239.6,151.7 240.5,153.1 241.5,154.5 242.5,155.8 243.5,157.2 244.4,158.5 245.4,159.9 246.4,161.2 247.4,162.6 248.4,164.0 249.3,165.3 250.3,166.7 251.3,168.0 252.3,169.4 253.2,170.7 254.2,172.1 255.2,173.4 256.2,174.8 257.2,176.2 258.1,177.5 259.1,178.9 260.1,180.2 261.1,181.6 262.0,182.9 263.0,184.3 264.0,183.9 265.0,182.5 266.0,181.2 266.9,179.8 267.9,178.5 268.9,177.1 269.9,175.7 270.8,174.4 271.8,173.0 272.8,171.7 273.8,170.3 274.8,169.0 275.7,167.6 276.7,166.3 277.7,164.9 278.7,163.5 279.6,162.2 280.6,160.8 281.6,159.5 282.6,158.1 283.6,156.8 284.5,155.4 285.5,154.0 286.5,152.7 287.5,151.3 288.4,150.0 289.4,148.6 290.4,147.3 291.4,145.9 292.4,144.5 293.3,143.2 294.3,141.8 295.3,140.5 296.3,139.1 297.2,137.8 298.2,136.4 299.2,135.1 300.2,133.7 301.2,132.3 302.1,131.0 303.1,129.6 304.1,128.3 305.1,126.9 306.0,125.6 307.0,124.2 308.0,122.8 309.0,121.5 310.0,120.1 310.9,118.8 311.9,117.4 312.9,116.1 313.9,114.7 314.8,113.7 315.8,113.0 316.8,112.3 317.8,111.6 318.8,111.0 319.7,110.3 320.7,109.6 321.7,108.9 322.7,108.3 323.6,107.6 324.6,106.9 325.6,106.2 326.6,105.5 327.6,104.9 328.5,104.2 329.5,103.5 330.5,102.8 331.5,102.1 332.4,101.5 333.4,100.8 334.4,100.1 335.4,99.4 336.4,98.8 337.3,98.1 338.3,97.4 339.3,96.7 340.3,96.0 341.2,95.4 342.2,94.7 343.2,94.0 344.2,93.3 345.2,92.7 346.1,92.0 347.1,91.3 348.1,90.6 349.1,89.9 350.0,89.3 351.0,88.6 352.0,87.9 353.0,87.2 354.0,86.5 354.9,85.9 355.9,85.2 356.9,84.5 357.9,83.8 358.8,83.2 359.8,82.5 360.8,81.8 361.8,81.1 362.8,80.4 363.7,79.8 364.7,79.1\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><line x1=\"110.3\" y1=\"110.0\" x2=\"110.3\" y2=\"118.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"110.3\" y=\"132.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">1</text><line x1=\"161.3\" y1=\"110.0\" x2=\"161.3\" y2=\"118.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"161.3\" y=\"132.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">2</text><line x1=\"212.3\" y1=\"110.0\" x2=\"212.3\" y2=\"118.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"221.5\" y=\"106.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">3</text><line x1=\"263.4\" y1=\"110.0\" x2=\"263.4\" y2=\"118.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"263.4\" y=\"132.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">4</text><line x1=\"314.4\" y1=\"110.0\" x2=\"314.4\" y2=\"118.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"323.6\" y=\"132.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">5</text><line x1=\"365.4\" y1=\"110.0\" x2=\"365.4\" y2=\"118.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"365.4\" y=\"132.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">6</text></svg></span><p>Vilken av integralerna har störst värde?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Integralen är arean ovanför x-axeln minus arean under x-axeln</p><p>Dela grafen i trianglar och räkna \\(A=\\dfrac{bh}{2}\\).</p></li><li><p class=\"facit-rubrik\">Trianglarnas areor</p><div class=\"facit-matte\">\\[0\\le x\\le3:\\ \\frac{3\\cdot2}{2}=3\\ \\text{(ovanför)}\\]</div><div class=\"facit-matte\">\\[3\\le x\\le5:\\ \\frac{2\\cdot2}{2}=2\\ \\text{(under)}\\]</div><div class=\"facit-matte\">\\[5\\le x\\le6:\\ \\frac{1\\cdot1}{2}=0{,}5\\ \\text{(ovanför)}\\]</div></li><li><p class=\"facit-rubrik\">Jämför integralerna</p><div class=\"facit-matte\">\\[\\int_0^3f\\,dx=3,\\quad\\int_0^6f\\,dx=1{,}5\\]</div><div class=\"facit-matte\">\\[\\int_0^5f\\,dx=1,\\quad\\int_3^5f\\,dx=-2\\]</div><p>Så fort intervallet tar med området under x-axeln minskar integralen. Den är störst från 0 till 3.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\displaystyle\\int_0^3 f(x)\\,dx\\) är störst.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Integralen är arean ovanför \\(x\\)-axeln minus arean under \\(x\\)-axeln</p><p>Dela grafen i trianglar och räkna \\(A=\\dfrac{bh}{2}\\).</p></li><li><p class=\"facit-rubrik\">Trianglarnas areor</p><div class=\"facit-matte\">\\[0\\le x\\le3:\\ \\frac{3\\cdot2}{2}=3\\ \\text{(ovanför)}\\]</div><div class=\"facit-matte\">\\[3\\le x\\le5:\\ \\frac{2\\cdot2}{2}=2\\ \\text{(under)}\\]</div><div class=\"facit-matte\">\\[5\\le x\\le6:\\ \\frac{1\\cdot1}{2}=0{,}5\\ \\text{(ovanför)}\\]</div></li><li><p class=\"facit-rubrik\">Jämför integralerna</p><div class=\"facit-matte\">\\[\\int_0^3f\\,dx=3,\\quad\\int_0^6f\\,dx=1{,}5\\]</div><div class=\"facit-matte\">\\[\\int_0^5f\\,dx=1,\\quad\\int_3^5f\\,dx=-2\\]</div><p>Så fort intervallet tar med området under \\(x\\)-axeln minskar integralen. Den är störst från 0 till 3.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\displaystyle\\int_0^3 f(x)\\,dx\\) är störst.</p></div>",
     "familj": "Areor och integraler ur grafer",
     "formaga": [
       "begrepp",
@@ -119315,28 +119435,28 @@ window.BANKMATO2 = [
       {
         "txt": "\\(\\displaystyle\\int_0^3 f(x)\\,dx\\)",
         "ratt": true,
-        "kommentar": "Hela området ligger ovanför x-axeln. Triangeln har arean \\(\\frac{3\\cdot2}{2}=3\\)."
+        "kommentar": "Hela området ligger ovanför \\(x\\)-axeln. Triangeln har arean \\(\\frac{3\\cdot2}{2}=3\\)."
       },
       {
         "txt": "\\(\\displaystyle\\int_0^6 f(x)\\,dx\\)",
         "ratt": false,
-        "kommentar": "Området från 3 till 5 ligger under x-axeln och drar bort 2. Integralen blir \\(3-2+0{,}5=1{,}5\\)."
+        "kommentar": "Området från 3 till 5 ligger under \\(x\\)-axeln och drar bort 2. Integralen blir \\(3-2+0{,}5=1{,}5\\)."
       },
       {
         "txt": "\\(\\displaystyle\\int_0^5 f(x)\\,dx\\)",
         "ratt": false,
-        "kommentar": "Här tas triangeln under x-axeln med men inte den lilla delen till höger. Integralen blir \\(3-2=1\\)."
+        "kommentar": "Här tas triangeln under \\(x\\)-axeln med men inte den lilla delen till höger. Integralen blir \\(3-2=1\\)."
       },
       {
         "txt": "\\(\\displaystyle\\int_3^5 f(x)\\,dx\\)",
         "ratt": false,
-        "kommentar": "Hela området ligger under x-axeln, så integralen är negativ, \\(-2\\)."
+        "kommentar": "Hela området ligger under \\(x\\)-axeln, så integralen är negativ, \\(-2\\)."
       }
     ],
     "visaAlternativ": true,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Vad händer med integralens värde när intervallet tar med ett område under x-axeln?</p>",
+    "ledtrad": "<p>Vad händer med integralens värde när intervallet tar med ett område under \\(x\\)-axeln?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {

@@ -9646,7 +9646,7 @@ window.BANK = [
     "niva": "E",
     "typ": "bestämma medeldensitet för två vätskor med lika stor volym",
     "poang": "(2/0/0)",
-    "t": "<p>Du blandar 180 cm³ av en vätska med densiteten 1,20 g/cm³ med 120 cm³ av en annan vätska med densiteten 0,80 g/cm³. Anta att den totala volymen är 300 cm³. Bestäm blandningens densitet.</p>",
+    "t": "<p>Du har 180 cm³ av en vätska med densiteten 1,20 g/cm³. Du häller i 120 cm³ av en annan vätska med densiteten 0,80 g/cm³. Blandningen har volymen 300 cm³. Vilken densitet har den?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Volymerna är 180 och 120 cm³, densiteterna 1,20 respektive 0,80 g/cm³. Vi söker blandningens densitet.</p></li><li><p class=\"facit-rubrik\">Massa: \\(m=\\rho V\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}m_1&=1{,}20\\cdot180=216\\ \\mathrm g\\\\m_2&=0{,}80\\cdot120=96\\ \\mathrm g\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Blandningens densitet: \\(\\rho=(m_1+m_2)/V_{\\mathrm{tot}}\\)</p><div class=\"facit-matte\">\\[\\rho=\\frac{216+96}{300}=1{,}04\\ \\mathrm{g/cm^3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}04\\ \\mathrm{g/cm^3}\\).</p></div>",
     "familj": "Sammansatta och ihåliga föremål",
     "familjNyckel": "densitet__sammansatt_densitet_och_ihaliga_foremal",

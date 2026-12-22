@@ -52542,7 +52542,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "typ": "motexempel till ett påstående om primtal",
     "t": "<p>Leo påstår: ”Alla primtal är udda.” Avgör vilket av talen som är ett motexempel som visar att påståendet är falskt.</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett motexempel</p><p>Ett motexempel är ett primtal som inte är udda. Talet 2 är ett primtal, eftersom det bara är delbart med 1 och sig självt, och det är jämnt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Motexemplet ska vara ett primtal som inte är udda</p></li><li><p class=\"facit-rubrik\">Motexempel: \\(2\\) är ett jämnt primtal</p><p>Talet 2 är bara delbart med 1 och sig självt, och det är jämnt. 9 och 15 är udda men inga primtal, och 1 är inget primtal.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2</p></div>",
     "familj": "Satser, motexempel och vad ett bevis är",
     "formaga": [
       "begrepp",
@@ -52579,7 +52579,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
         "ratt": false,
         "kommentar": "15 är varken primtal eller jämnt."
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.2123",
@@ -52594,7 +52595,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "typ": "formulera omvändningen till en implikation",
     "t": "<p>Påståendet ”Om det regnar, så är gatan blöt” är sant. Avgör vilket som är det omvända påståendet.</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Byt plats på villkor och slutsats</p><p>I ”om A, så B” är A villkoret och B slutsatsen. Det omvända påståendet är ”om B, så A”: om gatan är blöt, så regnar det. Det omvända påståendet är inte säkert sant, eftersom gatan till exempel kan ha spolats.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Om gatan är blöt, så regnar det.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Påståendet har formen \\(A\\Rightarrow B\\). Det omvända är \\(B\\Rightarrow A\\)</p><p>\\(A\\): det regnar. \\(B\\): gatan är blöt. Det omvända blir ”Om gatan är blöt, så regnar det”.</p></li><li><p class=\"facit-rubrik\">Det omvända påståendet är inte säkert sant</p><p>Gatan kan till exempel vara blöt för att den har spolats.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Om gatan är blöt, så regnar det.</p></div>",
     "familj": "Implikation och ekvivalens",
     "formaga": [
       "begrepp"
@@ -52628,9 +52629,10 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       {
         "txt": "Det regnar om och endast om gatan är blöt.",
         "ratt": false,
-        "kommentar": "Det är en ekvivalens, alltså båda riktningarna samtidigt."
+        "kommentar": "Det är en ekvivalens, det vill säga båda riktningarna samtidigt."
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.2124",
@@ -52645,7 +52647,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "typ": "motexempel till omvändningen om romber",
     "t": "<p>Satsen ”Om en fyrhörning är en romb, så är dess diagonaler vinkelräta” är sann. Det omvända påståendet är falskt. Avgör vilken fyrhörning som är ett motexempel till det omvända påståendet.</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det omvända påståendet</p><p>”Om diagonalerna är vinkelräta, så är fyrhörningen en romb.” Ett motexempel är en fyrhörning med vinkelräta diagonaler som inte är en romb.</p></li><li><p class=\"facit-rubrik\">Draken</p><p>En drake har vinkelräta diagonaler men två par olika långa sidor. Den är alltså ingen romb.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En drake med olika långa sidpar</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det omvända \\(B\\Rightarrow A\\): ”Om diagonalerna är vinkelräta, så är fyrhörningen en romb”</p><p>Ett motexempel har vinkelräta diagonaler men är ingen romb.</p></li><li><p class=\"facit-rubrik\">Motexempel: en drake med olika långa sidpar</p><p>En drake har vinkelräta diagonaler, men sidorna är två par olika långa. Den är ingen romb.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En drake med olika långa sidpar.</p></div>",
     "familj": "Satser, motexempel och vad ett bevis är",
     "formaga": [
       "resonemang",
@@ -52682,7 +52684,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
         "ratt": false,
         "kommentar": "Dess diagonaler är inte vinkelräta."
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.2125",
@@ -52697,7 +52700,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "typ": "bevis att summan av tre på varandra följande heltal är delbar med 3",
     "t": "<p>Påstående: ”Summan av tre heltal som följer på varandra är alltid delbar med 3.” Ett bevis börjar så här: kalla talen \\(n\\), \\(n+1\\) och \\(n+2\\). Avgör vilket steg som avslutar beviset.</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förenkla summan</p><div class=\"facit-matte\">\\[n+(n+1)+(n+2)=3n+3\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut 3</p><div class=\"facit-matte\">\\[3n+3=3(n+1)\\]</div></li><li><p class=\"facit-rubrik\">Slutsats</p><p>Eftersom \\(n+1\\) är ett heltal är summan 3 gånger ett heltal, alltså delbar med 3, för varje \\(n\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3n+3=3(n+1)\\), alltså delbar med 3 för alla \\(n\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägg ihop \\(n\\), \\(n+1\\) och \\(n+2\\)</p><div class=\"facit-matte\">\\[n+(n+1)+(n+2)=3n+3\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut \\(3\\): \\(3n+3=3(n+1)\\)</p><p>\\(n+1\\) är ett heltal, så summan är 3 gånger ett heltal. Den är delbar med 3 för varje \\(n\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3n+3=3(n+1)\\), som är delbart med 3 för alla \\(n\\).</p></div>",
     "familj": "Satser, motexempel och vad ett bevis är",
     "formaga": [
       "resonemang",
@@ -52720,12 +52723,12 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
         "kommentar": "Några exempel bevisar inte att det gäller alla heltal."
       },
       {
-        "txt": "Summan är 3n + 3 = 3(n + 1), alltså delbar med 3 för alla n.",
+        "txt": "Summan är 3n + 3 = 3(n + 1), som är delbart med 3 för alla n.",
         "ratt": true,
         "kommentar": "Ett heltal gånger 3 är delbart med 3."
       },
       {
-        "txt": "Summan är 3n, alltså delbar med 3.",
+        "txt": "Summan är 3n, som är delbart med 3.",
         "ratt": false,
         "kommentar": "Summan blir 3n + 3, inte 3n."
       },
@@ -52734,7 +52737,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
         "ratt": false,
         "kommentar": "Det följer inte av att ett av talen är delbart med 3."
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.2126",
@@ -52748,7 +52752,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "varför exempel inte räcker som bevis",
     "t": "<p>Ett påstående är: ”Summan av två udda tal är alltid jämn.” Avgör vilket alternativ som är ett bevis för påståendet.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Allmänna udda tal</p><p>Två udda tal kan skrivas \\(2m+1\\) och \\(2n+1\\), där \\(m\\) och \\(n\\) är heltal.</p><div class=\"facit-matte\">\\[(2m+1)+(2n+1)=2m+2n+2=2(m+n+1)\\]</div></li><li><p class=\"facit-rubrik\">Slutsats</p><p>Summan är 2 gånger ett heltal och alltså jämn, för alla udda tal.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((2m+1)+(2n+1)=2(m+n+1)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två udda tal kan skrivas \\(2m+1\\) och \\(2n+1\\)</p><p>\\(m\\) och \\(n\\) är heltal. Kalla summan \\(S\\).</p></li><li><p class=\"facit-rubrik\">Lägg ihop och bryt ut \\(2\\)</p><div class=\"facit-matte\">\\[S=(2m+1)+(2n+1)\\]</div><div class=\"facit-matte\">\\[S=2m+2n+2\\]</div><div class=\"facit-matte\">\\[S=2(m+n+1)\\]</div><p>Summan är 2 gånger ett heltal och därför jämn, för alla udda tal.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((2m+1)+(2n+1)=2(m+n+1)\\)</p></div>",
     "familj": "Satser, motexempel och vad ett bevis är",
     "formaga": [
       "resonemang",
@@ -52785,7 +52789,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
         "ratt": false,
         "kommentar": "Det finns oändligt många udda tal."
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.2127",
@@ -52800,7 +52805,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "typ": "nödvändigt och tillräckligt villkor",
     "t": "<p>Villkoret är att en fyrhörning har fyra räta vinklar. Avgör om villkoret är nödvändigt eller tillräckligt för att fyrhörningen ska vara en kvadrat.</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nödvändigt</p><p>Alla kvadrater har fyra räta vinklar. Utan räta vinklar kan fyrhörningen alltså inte vara en kvadrat. Villkoret är nödvändigt.</p></li><li><p class=\"facit-rubrik\">Inte tillräckligt</p><p>En rektangel med olika långa sidor har fyra räta vinklar men är ingen kvadrat. Villkoret räcker alltså inte.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nödvändigt men inte tillräckligt</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nödvändigt: kvadrat \\(\\Rightarrow\\) fyra räta vinklar</p><p>Alla kvadrater har fyra räta vinklar. Utan räta vinklar kan fyrhörningen inte vara en kvadrat.</p></li><li><p class=\"facit-rubrik\">Inte tillräckligt: motexempel en rektangel \\(3\\) cm gånger \\(5\\) cm</p><p>Den har fyra räta vinklar men är ingen kvadrat. Villkoret räcker inte.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nödvändigt men inte tillräckligt.</p></div>",
     "familj": "Implikation och ekvivalens",
     "formaga": [
       "begrepp",
@@ -52837,7 +52842,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
         "ratt": false,
         "kommentar": "Alla kvadrater har fyra räta vinklar."
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.2128",
@@ -52851,7 +52857,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "vinkelsumman i en sexhörning ur triangeluppdelning",
     "t": "<p>Vinkelsumman i en fyrhörning kan bevisas genom att en diagonal delar den i två trianglar. På samma sätt kan en konvex sexhörning delas i trianglar med diagonaler från ett hörn. Bestäm vinkelsumman i en sexhörning.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 250\" role=\"img\" aria-label=\"En konvex sexhörning ABCDEF. Från hörnet A är diagonalerna AC, AD och AE dragna. De delar sexhörningen i trianglar.\" style=\"width:100%;max-width:400px\"><rect x=\"1\" y=\"1\" width=\"398\" height=\"248\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"133.3,163.5 200.0,202.0 266.7,163.5\" fill=\"#2f6fca\" fill-opacity=\"0.12\"/><polygon points=\"133.3,163.5 266.7,86.5 200.0,48.0\" fill=\"#2f6fca\" fill-opacity=\"0.12\"/><polygon points=\"133.3,163.5 200.0,202.0 266.7,163.5 266.7,86.5 200.0,48.0 133.3,86.5\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"133.3\" y1=\"163.5\" x2=\"266.7\" y2=\"163.5\" stroke=\"#d9622b\" stroke-width=\"2.2\"/><line x1=\"133.3\" y1=\"163.5\" x2=\"266.7\" y2=\"86.5\" stroke=\"#d9622b\" stroke-width=\"2.2\"/><line x1=\"133.3\" y1=\"163.5\" x2=\"200.0\" y2=\"48.0\" stroke=\"#d9622b\" stroke-width=\"2.2\"/><text x=\"120.3\" y=\"176.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">A</text><text x=\"200.0\" y=\"222.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">B</text><text x=\"279.7\" y=\"176.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">C</text><text x=\"279.7\" y=\"84.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">D</text><text x=\"200.0\" y=\"38.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">E</text><text x=\"120.3\" y=\"84.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">F</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal trianglar</p><p>Från ett hörn kan man dra diagonaler till de tre hörn som inte är grannar. De delar sexhörningen i fyra trianglar.</p></li><li><p class=\"facit-rubrik\">Vinkelsumman</p><div class=\"facit-matte\">\\[4\\cdot180^\\circ=720^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(720^\\circ\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Diagonalerna från ett hörn ger \\(6-2=4\\) trianglar</p><p>Från ett hörn går diagonaler till de tre hörn som inte är grannar.</p></li><li><p class=\"facit-rubrik\">Varje triangel har vinkelsumman \\(180^\\circ\\)</p><div class=\"facit-matte\">\\[4\\cdot180^\\circ=720^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(720^\\circ\\)</p></div>",
     "familj": "Bevis med vinklar",
     "formaga": [
       "procedur",
@@ -52868,7 +52874,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "rättSvar": 720,
     "tolerans": 0,
     "svarFormat": "numeriskt",
-    "svarEnhet": "°"
+    "svarEnhet": "°",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.2129",
@@ -52882,7 +52889,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "0/1/0",
     "typ": "bevis genom kontraposition",
     "t": "<p>Du ska bevisa påståendet ”Om \\(n^2\\) är jämnt, så är \\(n\\) jämnt” för heltal \\(n\\). Avgör vilket av alternativen som ger ett korrekt bevis.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kontraposition</p><p>”Om A, så B” är sant precis när ”om inte B, så inte A” är sant. Det räcker alltså att visa: om \\(n\\) är udda, så är \\(n^2\\) udda.</p></li><li><p class=\"facit-rubrik\">Beviset</p><div class=\"facit-matte\">\\[n=2k+1\\ \\Rightarrow\\ n^2=4k^2+4k+1=2(2k^2+2k)+1\\]</div><p>Det är udda, och därmed är det ursprungliga påståendet bevisat.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Visa att om \\(n\\) är udda, så är \\(n^2\\) udda.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(A\\Rightarrow B\\) är sant precis när ”inte \\(B\\Rightarrow\\) inte \\(A\\)” är sant</p><p>Det räcker att visa: om \\(n\\) är udda, så är \\(n^2\\) udda.</p></li><li><p class=\"facit-rubrik\">Ett udda tal kan skrivas \\(n=2k+1\\)</p><div class=\"facit-matte\">\\[n^2=(2k+1)^2\\]</div><div class=\"facit-matte\">\\[n^2=4k^2+4k+1\\]</div><div class=\"facit-matte\">\\[n^2=2(2k^2+2k)+1\\]</div><p>\\(n^2\\) är udda. Då är också det ursprungliga påståendet bevisat.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Visa att om \\(n\\) är udda, så är \\(n^2\\) udda.</p></div>",
     "familj": "Satser, motexempel och vad ett bevis är",
     "formaga": [
       "resonemang",
@@ -52894,7 +52901,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "självrättning": true,
     "traningsniva": 3,
     "arbetsinsats": 2,
-    "ledtrad": "<p>Det kan vara enklare att visa vad som händer när n är udda.</p>",
+    "ledtrad": "<p>Det kan vara enklare att visa vad som händer när \\(n\\) är udda.</p>",
     "svarstyp": "alternativ",
     "rättSvar": null,
     "tolerans": null,
@@ -52919,7 +52926,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
         "ratt": false,
         "kommentar": "Det stämmer inte och handlar inte om påståendet."
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.2130",
@@ -52932,9 +52940,9 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "C",
     "poang": "0/1/0",
     "typ": "hitta felet i ett falskt bevis",
-    "t": "<p>Här är ett ”bevis” för att \\(2=1\\). Låt \\(a=b\\), där \\(b\\neq0\\).</p><div class=\"facit-matte\">\\[a^2=ab\\ \\Rightarrow\\ a^2-b^2=ab-b^2\\ \\Rightarrow\\ (a+b)(a-b)=b(a-b)\\ \\Rightarrow\\ a+b=b\\ \\Rightarrow\\ 2b=b\\ \\Rightarrow\\ 2=1\\]</div><p>Avgör i vilket steg det blir fel.</p>",
+    "t": "<p>Här är ett ”bevis” för att \\(2=1\\). Låt \\(a=b\\), där \\(b\\neq0\\).</p><div class=\"facit-matte\">\\[a^2=ab\\]</div><div class=\"facit-matte\">\\[a^2-b^2=ab-b^2\\]</div><div class=\"facit-matte\">\\[(a+b)(a-b)=b(a-b)\\]</div><div class=\"facit-matte\">\\[a+b=b\\]</div><div class=\"facit-matte\">\\[2b=b\\]</div><div class=\"facit-matte\">\\[2=1\\]</div><p>Avgör i vilket steg det blir fel.</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Division med noll</p><p>När man går från \\((a+b)(a-b)=b(a-b)\\) till \\(a+b=b\\) delar man med \\(a-b\\). Eftersom \\(a=b\\) är \\(a-b=0\\), och man får inte dela med 0.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> När båda leden delas med \\(a-b\\), som är 0.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Steget från \\((a+b)(a-b)=b(a-b)\\) till \\(a+b=b\\)</p><p>Där delar man båda leden med \\(a-b\\).</p></li><li><p class=\"facit-rubrik\">Eftersom \\(a=b\\) är \\(a-b=0\\)</p><p>Man får inte dela med 0. Därför blir beviset fel i just det steget.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> När båda leden delas med \\(a-b\\), som är 0.</p></div>",
     "familj": "Satser, motexempel och vad ett bevis är",
     "formaga": [
       "resonemang",
@@ -52946,7 +52954,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "självrättning": true,
     "traningsniva": 3,
     "arbetsinsats": 2,
-    "ledtrad": "<p>Vad är a − b när a = b?</p>",
+    "ledtrad": "<p>Vad är \\(a-b\\) när \\(a=b\\)?</p>",
     "svarstyp": "alternativ",
     "rättSvar": null,
     "tolerans": null,
@@ -52971,7 +52979,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
         "ratt": false,
         "kommentar": "Det är tillåtet eftersom b ≠ 0, men felet har redan skett."
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.2131",
@@ -54466,7 +54475,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "typ": "värdera ett bevis med stegen i omvänd ordning",
     "t": "<p>Hugo vill bevisa att vinkelsumman i en fyrhörning är \\(360^\\circ\\) och skriver:</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 220\" role=\"img\" aria-label=\"En fyrhörning ABCD där diagonalen AC är streckad och delar den i två trianglar.\" style=\"width:100%;max-width:400px\"><rect x=\"1\" y=\"1\" width=\"398\" height=\"218\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"98.3,172.0 271.9,172.0 301.7,62.9 133.0,48.0\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"98.3\" y1=\"172.0\" x2=\"301.7\" y2=\"62.9\" stroke=\"#2f6fca\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><text x=\"85.3\" y=\"184.4\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">A</text><text x=\"283.5\" y=\"186.5\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">B</text><text x=\"315.1\" y=\"61.1\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">C</text><text x=\"122.2\" y=\"42.6\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">D</text></svg></span><p><em>Vinkelsumman i fyrhörningen är \\(360^\\circ\\) \\(\\Rightarrow\\) \\(2\\cdot180^\\circ=360^\\circ\\) \\(\\Rightarrow\\) vinklarna i de två trianglarna \\(ABC\\) och \\(ACD\\) har summan \\(360^\\circ\\) \\(\\Rightarrow\\) diagonalen \\(AC\\) delar fyrhörningen i två trianglar.</em></p><p>Avgör hur beviset ska bedömas.</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Är påståendena sanna?</p><p>Ja, vart och ett av påståendena är sant.</p></li><li><p class=\"facit-rubrik\">Följer de av varandra?</p><p>Kedjan börjar med det som ska bevisas och slutar med det man vet från början. Ett bevis ska gå åt andra hållet: diagonalen ger två trianglar, varje triangel har vinkelsumman \\(180^\\circ\\), alltså är summan \\(2\\cdot180^\\circ=360^\\circ\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Påståendena är sanna, men beviset utgår från det som ska bevisas.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje påstående är sant, till exempel \\(2\\cdot180^\\circ=360^\\circ\\)</p></li><li><p class=\"facit-rubrik\">Kedjan börjar med \\(360^\\circ\\), det som ska bevisas</p><p>Hugo utgår från slutsatsen och slutar med det man vet från början. Ett bevis ska gå åt andra hållet.</p></li><li><p class=\"facit-rubrik\">Rätt ordning: diagonalen \\(AC\\) ger två trianglar</p><p>Varje triangel har vinkelsumman \\(180^\\circ\\), så fyrhörningens vinkelsumma är \\(2\\cdot180^\\circ=360^\\circ\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Påståendena är sanna, men beviset utgår från det som ska bevisas.</p></div>",
     "familj": "Satser, motexempel och vad ett bevis är",
     "formaga": [
       "resonemang",
@@ -54503,7 +54512,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
         "ratt": false,
         "kommentar": "Det är just det som inte är visat."
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.2167",
@@ -54518,7 +54528,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "typ": "välja pil mellan sidlängder och rätvinklighet",
     "t": "<p>Avgör vilken pil som ska stå mellan de två påståendena, där det vänstra står först.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 170\" role=\"img\" aria-label=\"Två påståenden i var sin ruta. Till vänster: triangelns sidor är 5, 12 och 13. Till höger: triangeln är rätvinklig. Mellan dem står ett frågetecken.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"168\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"20\" y=\"40\" width=\"150\" height=\"90\" rx=\"38\" fill=\"#2f6fca\" fill-opacity=\"0.08\" stroke=\"#172b3a\" stroke-width=\"2.2\"/><text x=\"95.0\" y=\"68.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">Triangelns sidor</text><text x=\"95.0\" y=\"88.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">är 5, 12 och 13</text><rect x=\"250\" y=\"40\" width=\"150\" height=\"90\" rx=\"38\" fill=\"#2f6fca\" fill-opacity=\"0.08\" stroke=\"#172b3a\" stroke-width=\"2.2\"/><text x=\"325.0\" y=\"68.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">Triangeln</text><text x=\"325.0\" y=\"88.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">är rätvinklig</text><text x=\"210.0\" y=\"92.0\" font-family=\"Arial,sans-serif\" font-size=\"26\" text-anchor=\"middle\" fill=\"#d9622b\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">?</text></svg></span>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vänster till höger</p><div class=\"facit-matte\">\\[5^2+12^2=25+144=169=13^2\\]</div><p>Enligt Pythagoras sats omvänd är triangeln rätvinklig. Pilen åt höger gäller.</p></li><li><p class=\"facit-rubrik\">Höger till vänster</p><p>En rätvinklig triangel kan ha helt andra sidor, till exempel 3, 4 och 5. Pilen åt vänster gäller inte.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\Rightarrow\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pröva \\(\\Rightarrow\\) med Pythagoras sats omvänd: \\(a^2+b^2=c^2\\)</p><div class=\"facit-matte\">\\[5^2+12^2=25+144\\]</div><div class=\"facit-matte\">\\[25+144=169=13^2\\]</div><p>Triangeln är rätvinklig, så pilen åt höger gäller.</p></li><li><p class=\"facit-rubrik\">Pröva \\(\\Leftarrow\\): motexempel med sidorna \\(3\\), \\(4\\) och \\(5\\)</p><p>Den triangeln är också rätvinklig men har andra sidor. Pilen åt vänster gäller inte.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\Rightarrow\\)</p></div>",
     "familj": "Implikation och ekvivalens",
     "formaga": [
       "resonemang",
@@ -54550,7 +54560,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
         "ratt": false,
         "kommentar": "Bara den ena riktningen gäller."
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.2168",
@@ -54565,7 +54576,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "typ": "vem har rätt om implikationens riktning",
     "t": "<p>Omar och Ella diskuterar två påståenden om ett reellt tal \\(x\\):</p><p>\\(P:\\ x^2=5x\\) och \\(Q:\\ x=5\\).</p><p>Omar säger: ”Det gäller att \\(P\\Rightarrow Q\\).” Ella svarar: ”Nej, det är tvärtom: \\(Q\\Rightarrow P\\).” Avgör vem som har rätt.</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Q ⇒ P</p><p>Om \\(x=5\\) är \\(x^2=25\\) och \\(5x=25\\). Det stämmer.</p></li><li><p class=\"facit-rubrik\">P ⇒ Q</p><p>\\(x^2=5x\\Leftrightarrow x(x-5)=0\\Leftrightarrow x=0\\) eller \\(x=5\\). Talet \\(x=0\\) uppfyller P men inte Q, så \\(P\\Rightarrow Q\\) gäller inte.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ella har rätt.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pröva Ellas \\(Q\\Rightarrow P\\) med \\(x=5\\)</p><div class=\"facit-matte\">\\[5^2=25\\]</div><div class=\"facit-matte\">\\[5\\cdot5=25\\]</div><p>Den riktningen gäller.</p></li><li><p class=\"facit-rubrik\">Lös \\(x^2=5x\\) genom att bryta ut \\(x\\)</p><div class=\"facit-matte\">\\[x^2-5x=0\\]</div><div class=\"facit-matte\">\\[x(x-5)=0\\]</div><div class=\"facit-matte\">\\[x=0\\text{ eller }x=5\\]</div></li><li><p class=\"facit-rubrik\">Pröva Omars \\(P\\Rightarrow Q\\): motexempel \\(x=0\\)</p><p>\\(x=0\\) uppfyller \\(P\\) men inte \\(Q\\). Den riktningen gäller inte.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ella har rätt.</p></div>",
     "familj": "Implikation och ekvivalens",
     "formaga": [
       "resonemang",
@@ -54577,7 +54588,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "självrättning": true,
     "traningsniva": 3,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Lös ekvationen x² = 5x. Finns det någon lösning som inte är 5?</p>",
+    "ledtrad": "<p>Lös ekvationen \\(x^2=5x\\). Finns det någon lösning som inte är 5?</p>",
     "svarstyp": "alternativ",
     "rättSvar": null,
     "tolerans": null,
@@ -54602,7 +54613,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
         "ratt": false,
         "kommentar": "Pröva x = 5 i P."
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.2169",

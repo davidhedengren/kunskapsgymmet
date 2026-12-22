@@ -120,7 +120,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "enhetscirkeln_trianglar__exakta_trigonometriska_varden_i_enhetscirkeln",
-    "ledtrad": "<p>Använd en referensvinkel på \\(30^\\circ\\), \\(45^\\circ\\) eller \\(60^\\circ\\) och kvadranten för att avgöra tecknet.</p>",
+    "ledtrad": "<p>I vilken kvadrant ligger varje vinkel? Vilken vinkel i första kvadranten har samma värde, bortsett från tecknet?</p>",
     "spelIntro": "<p>Bestäm exakt.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -151,7 +151,7 @@ window.BANKMATO2 = [
     "rättSvar": "1/2",
     "tolerans": null,
     "självrättning": true,
-    "ledtrad": "<p>Använd en referensvinkel på \\(30^\\circ\\), \\(45^\\circ\\) eller \\(60^\\circ\\) och kvadranten för att avgöra tecknet.</p>",
+    "ledtrad": "<p>Vilken vinkel i första kvadranten har samma höjd på enhetscirkeln?</p>",
     "svarFormat": "uttryck",
     "traningsniva": 2,
     "arbetsinsats": 1,
@@ -249,7 +249,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "enhetscirkeln_trianglar__exakta_trigonometriska_varden_i_enhetscirkeln",
-    "ledtrad": "<p>Använd en referensvinkel på \\(30^\\circ\\), \\(45^\\circ\\) eller \\(60^\\circ\\) och kvadranten för att avgöra tecknet.</p>",
+    "ledtrad": "<p>Hur långt från x-axeln ligger varje vinkel? Vilket tecken får värdet i den kvadranten?</p>",
     "spelIntro": "<p>Bestäm exakt.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -347,7 +347,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "enhetscirkeln_trianglar__exakta_trigonometriska_varden_i_enhetscirkeln",
-    "ledtrad": "<p>Använd en referensvinkel på \\(30^\\circ\\), \\(45^\\circ\\) eller \\(60^\\circ\\) och kvadranten för att avgöra tecknet.</p>",
+    "ledtrad": "<p>I vilken kvadrant ligger varje vinkel? Vilken vinkel i första kvadranten har samma värde, bortsett från tecknet?</p>",
     "spelIntro": "<p>Bestäm exakt.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -378,7 +378,7 @@ window.BANKMATO2 = [
     "rättSvar": "-sqrt(3)/2",
     "tolerans": null,
     "självrättning": true,
-    "ledtrad": "<p>Använd en referensvinkel på \\(30^\\circ\\), \\(45^\\circ\\) eller \\(60^\\circ\\) och kvadranten för att avgöra tecknet.</p>",
+    "ledtrad": "<p>Hur långt förbi \\(180^\\circ\\) är vinkeln? Vilket tecken har x-koordinaten där?</p>",
     "svarFormat": "uttryck",
     "traningsniva": 2,
     "arbetsinsats": 1,
@@ -409,7 +409,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "enhetscirkeln_formler__symmetrier_och_periodicitet_i_enhetscirkeln",
-    "ledtrad": "<p>Spegling i y-axeln ger vinkeln \\(180^\\circ-v\\), och spegling i x-axeln ger \\(360^\\circ-v\\).</p>",
+    "ledtrad": "<p>Vilken koordinat byter tecken vid varje spegling? Hur ändras vinkeln?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -537,7 +537,7 @@ window.BANKMATO2 = [
     "rättSvar": "-sqrt(2)/2",
     "tolerans": null,
     "självrättning": true,
-    "ledtrad": "<p>Använd en referensvinkel på \\(30^\\circ\\), \\(45^\\circ\\) eller \\(60^\\circ\\) och kvadranten för att avgöra tecknet.</p>",
+    "ledtrad": "<p>Hur långt är det från \\(315^\\circ\\) till ett helt varv? Är y-koordinaten positiv eller negativ där?</p>",
     "svarFormat": "uttryck",
     "traningsniva": 2,
     "arbetsinsats": 1,
@@ -577,7 +577,7 @@ window.BANKMATO2 = [
       false
     ],
     "familjNyckel": "enhetscirkeln_trianglar__koordinater_och_tecken_i_enhetscirkeln",
-    "ledtrad": "<p>Punkten på enhetscirkeln har koordinaterna \\((\\cos v,\\sin v)\\). Använd en referensvinkel och kvadranten för tecknen.</p>",
+    "ledtrad": "<p>Vad betyder x- och y-koordinaten för en punkt på enhetscirkeln? Vilken vinkel i första kvadranten kan du jämföra med?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Punkten \\(P\\) ligger på enhetscirkeln och motsvarar vinkeln \\(120^\\circ\\).</p><span class=\"fig\"><svg preserveAspectRatio=\"xMidYMid meet\" width=\"390\" height=\"265\" viewBox=\"0 0 390 265\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Enhetscirkel med en radie till vinkeln 120 grader\">\n<rect x=\"1\" y=\"1\" width=\"388\" height=\"263\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/>\n\n<circle cx=\"190\" cy=\"135\" r=\"82\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"2\"/>\n<line x1=\"60\" y1=\"135\" x2=\"330\" y2=\"135\" stroke=\"#2B2527\" stroke-width=\"1.8\"/>\n<line x1=\"190\" y1=\"35\" x2=\"190\" y2=\"235\" stroke=\"#2B2527\" stroke-width=\"1.8\"/>\n<line x1=\"190\" y1=\"135\" x2=\"149.0\" y2=\"64.0\" stroke=\"#268FA3\" stroke-width=\"2.5\"/>\n<line x1=\"149.0\" y1=\"64.0\" x2=\"149.0\" y2=\"135\" stroke=\"#268FA3\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/>\n<line x1=\"149.0\" y1=\"64.0\" x2=\"190\" y2=\"64.0\" stroke=\"#268FA3\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/>\n<circle cx=\"149.0\" cy=\"64.0\" r=\"5\" fill=\"#268FA3\"/>\n<path d=\"M 220 135 A 30 30 0 0 0 175.0 109.0\" fill=\"none\" stroke=\"#5C575E\" stroke-width=\"1.5\"/>\n<text x=\"202\" y=\"114\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#5C575E\">120°</text>\n<text x=\"141.0\" y=\"54.0\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#268FA3\">P</text>\n<text x=\"333\" y=\"128\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#2B2527\">x</text>\n<text x=\"198\" y=\"42\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#2B2527\">y</text>\n<text x=\"279\" y=\"152\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#5C575E\">1</text>\n\n</svg></span>",
     "spelDelar": [
@@ -736,7 +736,7 @@ window.BANKMATO2 = [
     "rättSvar": "-1",
     "tolerans": null,
     "självrättning": true,
-    "ledtrad": "<p>Använd en referensvinkel på \\(30^\\circ\\), \\(45^\\circ\\) eller \\(60^\\circ\\) och kvadranten för att avgöra tecknet.</p>",
+    "ledtrad": "<p>Hur hör tangens ihop med sinus och cosinus? Har de samma tecken i andra kvadranten?</p>",
     "svarFormat": "uttryck",
     "traningsniva": 2,
     "arbetsinsats": 1,
@@ -834,7 +834,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "enhetscirkeln_formler__symmetrier_och_periodicitet_i_enhetscirkeln",
-    "ledtrad": "<p>Använd en referensvinkel på \\(30^\\circ\\), \\(45^\\circ\\) eller \\(60^\\circ\\) och kvadranten för att avgöra tecknet.</p>",
+    "ledtrad": "<p>Vilken vinkel i första kvadranten är en spegelbild av varje vinkel? Vilket tecken får värdet?</p>",
     "spelIntro": "<p>Använd symmetrier i enhetscirkeln och bestäm exakt.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -865,7 +865,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "enhetscirkeln_trianglar__koordinater_och_tecken_i_enhetscirkeln",
-    "ledtrad": "<p>Punkten på enhetscirkeln har koordinaterna \\((\\cos v,\\sin v)\\). Använd en referensvinkel och kvadranten för tecknen.</p>",
+    "ledtrad": "<p>Vilken koordinat ger cosinus och vilken ger sinus? Vilka tecken har de i varje kvadrant?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -895,7 +895,7 @@ window.BANKMATO2 = [
     "rättSvar": "sqrt(3)/2",
     "tolerans": null,
     "självrättning": true,
-    "ledtrad": "<p>Använd en referensvinkel på \\(30^\\circ\\), \\(45^\\circ\\) eller \\(60^\\circ\\) och kvadranten för att avgöra tecknet.</p>",
+    "ledtrad": "<p>Vilken vinkel får du om punkten speglas i x-axeln? Ändras x-koordinaten då?</p>",
     "svarFormat": "uttryck",
     "traningsniva": 2,
     "arbetsinsats": 1,
@@ -979,7 +979,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "enhetscirkeln_trianglar__exakta_trigonometriska_varden_i_enhetscirkeln",
-    "ledtrad": "<p>Använd en referensvinkel på \\(30^\\circ\\), \\(45^\\circ\\) eller \\(60^\\circ\\) och kvadranten för att avgöra tecknet.</p>",
+    "ledtrad": "<p>Åt vilket håll går en negativ vinkel? I vilken kvadrant hamnar du?</p>",
     "spelIntro": "<p>Bestäm exakt.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
@@ -1077,7 +1077,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "enhetscirkeln_trianglar__exakta_trigonometriska_varden_i_enhetscirkeln",
-    "ledtrad": "<p>Använd en referensvinkel på \\(30^\\circ\\), \\(45^\\circ\\) eller \\(60^\\circ\\) och kvadranten för att avgöra tecknet.</p>",
+    "ledtrad": "<p>Vilka av vinklarna har \\(45^\\circ\\) till närmaste del av x-axeln, och vilka har \\(60^\\circ\\)? Vilket tecken får värdet?</p>",
     "spelIntro": "<p>Bestäm exakt.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -1108,7 +1108,7 @@ window.BANKMATO2 = [
     "rättSvar": "-sqrt(3)/2",
     "tolerans": null,
     "självrättning": true,
-    "ledtrad": "<p>Använd en referensvinkel på \\(30^\\circ\\), \\(45^\\circ\\) eller \\(60^\\circ\\) och kvadranten för att avgöra tecknet.</p>",
+    "ledtrad": "<p>Hur många grader förbi \\(180^\\circ\\) är vinkeln? Är y-koordinaten positiv eller negativ där?</p>",
     "svarFormat": "uttryck",
     "traningsniva": 2,
     "arbetsinsats": 1,
@@ -1297,7 +1297,7 @@ window.BANKMATO2 = [
     "rättSvar": "-sqrt(2)/2",
     "tolerans": null,
     "självrättning": true,
-    "ledtrad": "<p>Använd en referensvinkel på \\(30^\\circ\\), \\(45^\\circ\\) eller \\(60^\\circ\\) och kvadranten för att avgöra tecknet.</p>",
+    "ledtrad": "<p>Vilken vinkel ligger på andra sidan origo? Hur skiljer sig koordinaterna åt?</p>",
     "svarFormat": "uttryck",
     "traningsniva": 2,
     "arbetsinsats": 1,
@@ -1456,7 +1456,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "enhetscirkeln_trianglar__exakta_trigonometriska_varden_i_enhetscirkeln",
-    "ledtrad": "<p>Använd en referensvinkel på \\(30^\\circ\\), \\(45^\\circ\\) eller \\(60^\\circ\\) och kvadranten för att avgöra tecknet.</p>",
+    "ledtrad": "<p>Vilken vinkel i första kvadranten hör till var och en av a–c? Var på enhetscirkeln ligger punkterna i d?</p>",
     "spelIntro": "<p>Bestäm exakt.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -1487,7 +1487,7 @@ window.BANKMATO2 = [
     "rättSvar": "-sqrt(3)",
     "tolerans": null,
     "självrättning": true,
-    "ledtrad": "<p>Använd en referensvinkel på \\(30^\\circ\\), \\(45^\\circ\\) eller \\(60^\\circ\\) och kvadranten för att avgöra tecknet.</p>",
+    "ledtrad": "<p>Vilka värden har \\(\\sin120^\\circ\\) och \\(\\cos120^\\circ\\)? Vad blir kvoten?</p>",
     "svarFormat": "uttryck",
     "traningsniva": 2,
     "arbetsinsats": 1,
@@ -1547,7 +1547,7 @@ window.BANKMATO2 = [
       "d"
     ],
     "familjNyckel": "enhetscirkeln_trianglar__koordinater_och_tecken_i_enhetscirkeln",
-    "ledtrad": "<p>Sinus är positiv i första och andra kvadranten, cosinus i första och fjärde och tangens i första och tredje.</p>",
+    "ledtrad": "<p>I vilken kvadrant ligger vinkeln? Vilka tecken har x- och y-koordinaten där?</p>",
     "spelDelning": "deluppgifter",
     "spelDelar": [
       {
@@ -1688,7 +1688,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "enhetscirkeln_formler__symmetrier_och_periodicitet_i_enhetscirkeln",
-    "ledtrad": "<p>Använd spegling i enhetscirkeln och att sinus och cosinus har perioden \\(360^\\circ\\) medan tangens har \\(180^\\circ\\).</p>",
+    "ledtrad": "<p>Hur ändras punkten på enhetscirkeln när vinkeln byts mot den nya? Hur långt är det tills funktionen upprepar sig?</p>",
     "spelIntro": "<p>Förenkla med hjälp av symmetrier och funktionernas perioder.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -1902,7 +1902,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "enhetscirkeln_trianglar__koordinater_och_tecken_i_enhetscirkeln",
-    "ledtrad": "<p>Punkten på enhetscirkeln har koordinaterna \\((\\cos v,\\sin v)\\). Använd en referensvinkel och kvadranten för tecknen.</p>",
+    "ledtrad": "<p>Vilken av funktionerna ger x-koordinaten? Vilka tecken har koordinaterna i varje kvadrant?</p>",
     "spelIntro": "<p>Bestäm koordinaterna för punkten på enhetscirkeln som motsvarar vinkeln</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
@@ -2150,7 +2150,7 @@ window.BANKMATO2 = [
       "uttryck"
     ],
     "familjNyckel": "enhetscirkeln_trianglar__exakta_trigonometriska_varden_i_enhetscirkeln",
-    "ledtrad": "<p>Använd en referensvinkel på \\(30^\\circ\\), \\(45^\\circ\\) eller \\(60^\\circ\\) och kvadranten för att avgöra tecknet.</p>",
+    "ledtrad": "<p>Hur långt förbi \\(180^\\circ\\) är vinkeln? Vilka tecken har koordinaterna i den kvadranten?</p>",
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
       "a",
@@ -2306,7 +2306,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "enhetscirkeln_trianglar__exakta_trigonometriska_varden_i_enhetscirkeln",
-    "ledtrad": "<p>Använd en referensvinkel på \\(30^\\circ\\), \\(45^\\circ\\) eller \\(60^\\circ\\) och kvadranten för att avgöra tecknet.</p>",
+    "ledtrad": "<p>Hur stor är vinkeln till närmaste del av x-axeln? Vilket tecken ska värdet ha?</p>",
     "spelIntro": "<p>Bestäm exakt.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -2510,7 +2510,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "enhetscirkeln_trianglar__koordinater_och_tecken_i_enhetscirkeln",
-    "ledtrad": "<p>Sinus är positiv i första och andra kvadranten, cosinus i första och fjärde och tangens i första och tredje.</p>",
+    "ledtrad": "<p>I vilken kvadrant ligger vinkeln? Vilka tecken har x- och y-koordinaten där?</p>",
     "spelIntro": "<p>Avgör utan räknare om uttrycken är positiva eller negativa.</p>",
     "traningsniva": 1,
     "arbetsinsats": 3,
@@ -2608,7 +2608,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "enhetscirkeln_trianglar__exakta_trigonometriska_varden_i_enhetscirkeln",
-    "ledtrad": "<p>Använd en referensvinkel på \\(30^\\circ\\), \\(45^\\circ\\) eller \\(60^\\circ\\) och kvadranten för att avgöra tecknet.</p>",
+    "ledtrad": "<p>I vilken kvadrant ligger varje vinkel? Vilken vinkel i första kvadranten har samma värde, bortsett från tecknet?</p>",
     "spelIntro": "<p>Bestäm exakt.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -2807,7 +2807,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "enhetscirkeln_trianglar__exakta_trigonometriska_varden_i_enhetscirkeln",
-    "ledtrad": "<p>Använd en referensvinkel på \\(30^\\circ\\), \\(45^\\circ\\) eller \\(60^\\circ\\) och kvadranten för att avgöra tecknet.</p>",
+    "ledtrad": "<p>Hur långt från x-axeln ligger varje vinkel? Vilket tecken får värdet i den kvadranten?</p>",
     "spelIntro": "<p>Bestäm exakt.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -2899,7 +2899,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": true,
     "familjNyckel": "enhetscirkeln_trianglar__koordinater_och_tecken_i_enhetscirkeln",
-    "ledtrad": "<p>x-koordinaten är \\(\\cos210^\\circ\\). Använd en referensvinkel på \\(30^\\circ\\), \\(45^\\circ\\) eller \\(60^\\circ\\) och kvadranten för att avgöra tecknet.</p>",
+    "ledtrad": "<p>Vilken trigonometrisk funktion ger x-koordinaten? Hur långt förbi \\(180^\\circ\\) är vinkeln?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "omrTidigare": [
@@ -3073,7 +3073,7 @@ window.BANKMATO2 = [
     "tolerans": 0,
     "självrättning": true,
     "familjNyckel": "enhetscirkeln_formler__symmetrier_och_periodicitet_i_enhetscirkeln",
-    "ledtrad": "<p>Använd att cosinus är en jämn funktion: jämför \\(\\cos(-x)\\) med \\(\\cos x\\).</p>",
+    "ledtrad": "<p>Var ligger vinklarna 1,2 och −1,2 i förhållande till varandra på enhetscirkeln? Vilken koordinat har de gemensam?</p>",
     "svarFormat": "numeriskt",
     "traningsniva": 1,
     "arbetsinsats": 1,
@@ -3104,7 +3104,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "uttryck",
     "familjNyckel": "enhetscirkeln_formler__symmetrier_och_periodicitet_i_enhetscirkeln",
-    "ledtrad": "<p>Sinus har perioden \\(360^\\circ\\). Dra bort hela varv från \\(750^\\circ\\).</p>",
+    "ledtrad": "<p>Hur många hela varv ryms i \\(750^\\circ\\)? Vilken vinkel blir kvar?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "omrTidigare": [
@@ -3257,7 +3257,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": true,
     "familjNyckel": "enhetscirkeln_formler__bestam_trigonometriska_varden_fran_ett_givet_varde",
-    "ledtrad": "<p>Använd en 3–4–5-triangel och låt kvadranten bestämma tecknet.</p>",
+    "ledtrad": "<p>Vilken rätvinklig triangel har kateterna 3 och 4? Vilket tecken har x-koordinaten i fjärde kvadranten?</p>",
     "svarFormat": "uttryck",
     "traningsniva": 3,
     "arbetsinsats": 2,
@@ -3319,7 +3319,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "uttryck",
     "familjNyckel": "enhetscirkeln_trianglar__koordinater_och_tecken_i_enhetscirkeln",
-    "ledtrad": "<p>x-koordinaten är \\(\\cos120^\\circ\\). Använd en referensvinkel på \\(30^\\circ\\), \\(45^\\circ\\) eller \\(60^\\circ\\) och kvadranten för att avgöra tecknet.</p>",
+    "ledtrad": "<p>Vilken trigonometrisk funktion ger x-koordinaten? Är den positiv eller negativ i andra kvadranten?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "omrTidigare": [
@@ -3349,7 +3349,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "uttryck",
     "familjNyckel": "enhetscirkeln_trianglar__koordinater_och_tecken_i_enhetscirkeln",
-    "ledtrad": "<p>y-koordinaten är \\(\\sin225^\\circ\\). Använd en referensvinkel på \\(30^\\circ\\), \\(45^\\circ\\) eller \\(60^\\circ\\) och kvadranten för att avgöra tecknet.</p>",
+    "ledtrad": "<p>Vilken trigonometrisk funktion ger y-koordinaten? I vilken kvadrant ligger punkten?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "omrTidigare": [
@@ -3412,7 +3412,7 @@ window.BANKMATO2 = [
     "tolerans": 0,
     "självrättning": true,
     "familjNyckel": "enhetscirkeln_formler__symmetrier_och_periodicitet_i_enhetscirkeln",
-    "ledtrad": "<p>Reducera vinkeln modulo 180°, eftersom tangens har period 180°.</p>",
+    "ledtrad": "<p>Hur ofta upprepar sig tangens? Vilken vinkel under \\(180^\\circ\\) har samma värde?</p>",
     "svarFormat": "numeriskt",
     "traningsniva": 2,
     "arbetsinsats": 2,
@@ -3443,7 +3443,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "uttryck",
     "familjNyckel": "enhetscirkeln_trianglar__koordinater_och_tecken_i_enhetscirkeln",
-    "ledtrad": "<p>x-koordinaten är \\(\\cos300^\\circ\\). Använd en referensvinkel på \\(30^\\circ\\), \\(45^\\circ\\) eller \\(60^\\circ\\) och kvadranten för att avgöra tecknet.</p>",
+    "ledtrad": "<p>Vilken trigonometrisk funktion ger x-koordinaten? Hur långt är det från \\(300^\\circ\\) till ett helt varv?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "omrTidigare": [
@@ -3474,7 +3474,7 @@ window.BANKMATO2 = [
     "tolerans": 0,
     "självrättning": true,
     "familjNyckel": "enhetscirkeln_trianglar__koordinater_och_tecken_i_enhetscirkeln",
-    "ledtrad": "<p>Bestäm först referensvinkeln och använd sedan tecknen för att välja kvadrant.</p>",
+    "ledtrad": "<p>I vilken kvadrant är båda koordinaterna negativa? Vilken vinkel i första kvadranten har cosinusvärdet \\(\\frac{\\sqrt3}{2}\\)?</p>",
     "svarFormat": "grader",
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
@@ -3510,7 +3510,7 @@ window.BANKMATO2 = [
       "procedur"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Cosinus är x-koordinaten för punkten på enhetscirkeln.</p>",
+    "ledtrad": "<p>Vilken koordinat på enhetscirkeln är cosinus? Vilka sidor har en halv liksidig triangel?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -3604,7 +3604,7 @@ window.BANKMATO2 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Kvadranterna börjar vid 0°, 90°, 180° och 270°.</p>",
+    "ledtrad": "<p>Vid vilka vinklar börjar de olika kvadranterna?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -3662,7 +3662,7 @@ window.BANKMATO2 = [
     "miniräknare": false,
     "geogebra": false,
     "självrättning": true,
-    "ledtrad": "<p>Bestäm referensvinkeln och tecknet i rätt kvadrant för varje term.</p>",
+    "ledtrad": "<p>Vilket värde har varje term för sig? Vilka av dem är negativa?</p>",
     "spel": true,
     "traningsniva": 3,
     "arbetsinsats": 2,
@@ -3690,7 +3690,7 @@ window.BANKMATO2 = [
     "miniräknare": false,
     "geogebra": false,
     "självrättning": true,
-    "ledtrad": "<p>Dela åttahörningen i trianglar med ett hörn i origo. Använd koordinaterna för hörnet vid \\(45^\\circ\\).</p>",
+    "ledtrad": "<p>Hur många likadana trianglar blir det om du drar linjer från origo till hörnen? Hur stor är vinkeln vid origo i var och en?</p>",
     "spel": true,
     "traningsniva": 4,
     "arbetsinsats": 2,
@@ -4620,7 +4620,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": true,
     "familjNyckel": "additionsformler__anvanda_additionsformler_for_sinus_och_cosinus",
-    "ledtrad": "<p>Skriv \\(75^\\circ\\) som summan av två standardvinklar vars exakta sinus- och cosinusvärden du känner till.</p>",
+    "ledtrad": "<p>Vilka två vinklar med kända exakta värden har summan \\(75^\\circ\\)?</p>",
     "svarFormat": "uttryck",
     "traningsniva": 2,
     "arbetsinsats": 2,
@@ -5114,7 +5114,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": true,
     "familjNyckel": "additionsformler__anvanda_additionsformler_for_sinus_och_cosinus",
-    "ledtrad": "<p>Skriv \\(15^\\circ\\) som skillnaden mellan två standardvinklar och välj rätt formel för cosinus.</p>",
+    "ledtrad": "<p>Vilka två vinklar med kända exakta värden har differensen \\(15^\\circ\\)?</p>",
     "svarFormat": "uttryck",
     "traningsniva": 2,
     "arbetsinsats": 2,
@@ -5459,7 +5459,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "bråk",
     "familjNyckel": "dubbla_vinkeln__anvanda_formler_for_dubbla_vinkeln",
-    "ledtrad": "<p>Kvadrera båda leden. Då får du \\(\\sin^2x+2\\sin x\\cos x+\\cos^2x\\).</p>",
+    "ledtrad": "<p>Vad händer om du kvadrerar båda leden? Vilka termer kan då förenklas?</p>",
     "traningsniva": 4,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -5694,7 +5694,7 @@ window.BANKMATO2 = [
       true
     ],
     "familjNyckel": "dubbla_vinkeln__anvanda_formler_for_dubbla_vinkeln",
-    "ledtrad": "<p>Rita en rätvinklig triangel med kateterna 1 och 2. Läs av \\(\\sin v\\) och \\(\\cos v\\) och använd formlerna för dubbla vinkeln.</p>",
+    "ledtrad": "<p>Hur ser en rätvinklig triangel ut där tangens för en vinkel är 2? Vad blir sinus och cosinus i den?</p>",
     "svarFormat": [
       "uttryck",
       "uttryck"
@@ -5997,7 +5997,7 @@ window.BANKMATO2 = [
     ],
     "självrättning": true,
     "familjNyckel": "trig_ekv_formler__trigonometriska_ekvationer_med_identiteter_och_faktorisering",
-    "ledtrad": "<p>Byt först ut \\(2\\sin x\\cos x\\) mot en sinus med dubbel vinkel. Tänk sedan på vilket intervall \\(2x\\) ligger i.</p>",
+    "ledtrad": "<p>Vilken formel har samma form som vänsterledet? Hur många varv ska den dubbla vinkeln gå?</p>",
     "svarFormat": [
       "uttryck",
       "uttryck",
@@ -6290,7 +6290,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "trig_identiteter__trigonometriska_ettan_och_identiteter",
-    "ledtrad": "<p>Byt \\(\\sin^2x+\\cos^2x\\) mot 1. Vid förkortning måste du kontrollera att nämnaren inte är noll.</p>",
+    "ledtrad": "<p>Var kan du använda trigonometriska ettan? Vad kan sedan förkortas?</p>",
     "spelIntro": "<p>Förenkla.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -6332,7 +6332,7 @@ window.BANKMATO2 = [
       true
     ],
     "familjNyckel": "trig_identiteter__trigonometriska_ettan_och_identiteter",
-    "ledtrad": "<p>Använd trigonometriska ettan. I andra kvadranten är sinus positiv och cosinus negativ.</p>",
+    "ledtrad": "<p>Vilket samband finns mellan sinus och cosinus för samma vinkel? Vilket tecken har sinus i andra kvadranten?</p>",
     "svarFormat": [
       "uttryck",
       "uttryck"
@@ -7136,7 +7136,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": true,
     "familjNyckel": "additionsformler__anvanda_additionsformler_for_sinus_och_cosinus",
-    "ledtrad": "<p>Utveckla \\(\\cos(x-180^\\circ)\\). Termen med \\(\\sin180^\\circ\\) försvinner.</p>",
+    "ledtrad": "<p>Vad blir uttrycket med subtraktionsformeln för cosinus? Vilken term försvinner?</p>",
     "svarFormat": "uttryck",
     "traningsniva": 2,
     "arbetsinsats": 1,
@@ -7204,7 +7204,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": true,
     "familjNyckel": "dubbla_vinkeln__visa_och_forenkla_med_formler_for_dubbla_vinkeln",
-    "ledtrad": "<p>Använd två olika former av dubbelvinkelformeln för cosinus.</p>",
+    "ledtrad": "<p>Hur kan \\(\\cos2x\\) skrivas med bara sinus, och hur med bara cosinus? Vilken form gör att ettan försvinner?</p>",
     "svarFormat": "uttryck",
     "traningsniva": 3,
     "arbetsinsats": 1,
@@ -7442,7 +7442,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": true,
     "familjNyckel": "dubbla_vinkeln__visa_och_forenkla_med_formler_for_dubbla_vinkeln",
-    "ledtrad": "<p>Skriv täljaren med \\(\\sin^2x\\) och nämnaren med \\(\\cos^2x\\).</p>",
+    "ledtrad": "<p>Vilken form av \\(\\cos2x\\) passar i täljaren, och vilken passar i nämnaren?</p>",
     "svarFormat": "uttryck",
     "traningsniva": 3,
     "arbetsinsats": 1,
@@ -7476,7 +7476,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": true,
     "familjNyckel": "dubbla_vinkeln__anvanda_formler_for_dubbla_vinkeln",
-    "ledtrad": "<p>Bestäm först \\(\\cos x\\) med trigonometriska ettan. Använd sedan en dubbelvinkelformel.</p>",
+    "ledtrad": "<p>Vilket värde och vilket tecken har \\(\\cos x\\)? Behöver du det för att få \\(\\cos2x\\)?</p>",
     "svarFormat": "uttryck",
     "traningsniva": 3,
     "arbetsinsats": 1,
@@ -7612,7 +7612,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": true,
     "familjNyckel": "trig_identiteter__trigonometriska_ettan_och_identiteter",
-    "ledtrad": "<p>Utveckla kvadraten och använd både trigonometriska ettan och dubbelvinkelformeln för sinus.</p>",
+    "ledtrad": "<p>Vad blir kvadraten när du utvecklar den? Vilka två termer blir tillsammans 1?</p>",
     "svarFormat": "uttryck",
     "traningsniva": 3,
     "arbetsinsats": 1,
@@ -7646,7 +7646,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": true,
     "familjNyckel": "dubbla_vinkeln__visa_och_forenkla_med_formler_for_dubbla_vinkeln",
-    "ledtrad": "<p>Ersätt \\(\\sin2x\\) med \\(2\\sin x\\cos x\\) och förkorta.</p>",
+    "ledtrad": "<p>Hur kan \\(\\sin2x\\) skrivas med vinkeln \\(x\\)? Vad kan sedan förkortas?</p>",
     "svarFormat": "uttryck",
     "traningsniva": 2,
     "arbetsinsats": 1,
@@ -7714,7 +7714,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "additionsformler__visa_och_forenkla_med_additionsformler",
-    "ledtrad": "<p>Utveckla de två uttrycken var för sig. Tänk på tecknen när du subtraherar.</p>",
+    "ledtrad": "<p>Vad blir vart och ett av uttrycken med additionsformeln? Vilka termer tar ut varandra?</p>",
     "spel": false,
     "traningsniva": 3,
     "arbetsinsats": 2,
@@ -7782,7 +7782,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": true,
     "familjNyckel": "additionsformler__anvanda_additionsformler_for_sinus_och_cosinus",
-    "ledtrad": "<p>Använd tangensformeln för \\(45^\\circ-30^\\circ\\).</p>",
+    "ledtrad": "<p>Vilka två vinklar med kända tangensvärden har differensen \\(15^\\circ\\)?</p>",
     "svarFormat": "uttryck",
     "traningsniva": 3,
     "arbetsinsats": 1,
@@ -7848,7 +7848,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": true,
     "familjNyckel": "additionsformler__anvanda_additionsformler_for_sinus_och_cosinus",
-    "ledtrad": "<p>Gör en teckenkontroll med enhetscirkeln innan du räknar.</p>",
+    "ledtrad": "<p>I vilken kvadrant ligger vinkeln? Vilka två kända vinklar har summan \\(105^\\circ\\)?</p>",
     "svarFormat": "uttryck",
     "traningsniva": 2,
     "arbetsinsats": 2,
@@ -8082,7 +8082,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "dubbla_vinkeln__visa_och_forenkla_med_formler_for_dubbla_vinkeln",
-    "ledtrad": "<p>Använd trigonometriska ettan och formeln för \\(\\sin2x\\).</p>",
+    "ledtrad": "<p>Vad kan du bryta ut i a och b? Vilken känd formel ser du i d?</p>",
     "spelIntro": "<p>Förenkla.</p>",
     "traningsniva": 1,
     "arbetsinsats": 3,
@@ -8115,7 +8115,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": true,
     "familjNyckel": "additionsformler__visa_och_forenkla_med_additionsformler",
-    "ledtrad": "<p>Använd additionsformeln för cosinus.</p>",
+    "ledtrad": "<p>Vad blir uttrycket med additionsformeln? Vilka värden har sinus och cosinus för \\(90^\\circ\\)?</p>",
     "svarFormat": "uttryck",
     "traningsniva": 2,
     "arbetsinsats": 1,
@@ -8182,7 +8182,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": true,
     "familjNyckel": "dubbla_vinkeln__anvanda_formler_for_dubbla_vinkeln",
-    "ledtrad": "<p>Kvadrera båda leden och utveckla \\((\\sin x+\\cos x)^2\\).</p>",
+    "ledtrad": "<p>Vad får du om du kvadrerar båda leden? Var i resultatet finns \\(\\sin2x\\)?</p>",
     "svarFormat": "uttryck",
     "traningsniva": 3,
     "arbetsinsats": 2,
@@ -8215,7 +8215,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": true,
     "familjNyckel": "trig_identiteter__trigonometriska_ettan_och_identiteter",
-    "ledtrad": "<p>Använd gemensam nämnare och trigonometriska ettan i täljaren.</p>",
+    "ledtrad": "<p>Vilken gemensam nämnare har bråken? Vad blir täljaren då?</p>",
     "svarFormat": "uttryck",
     "traningsniva": 3,
     "arbetsinsats": 1,
@@ -8284,7 +8284,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": true,
     "familjNyckel": "dubbla_vinkeln__visa_och_forenkla_med_formler_for_dubbla_vinkeln",
-    "ledtrad": "<p>Använd skillnaden av två kvadrater och trigonometriska ettan.</p>",
+    "ledtrad": "<p>Kan uttrycket skrivas som en skillnad mellan två kvadrater? Vad blir den ena faktorn?</p>",
     "svarFormat": "uttryck",
     "traningsniva": 3,
     "arbetsinsats": 1,
@@ -8507,7 +8507,7 @@ window.BANKMATO2 = [
       "procedur"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Skriv om trigonometriska ettan.</p>",
+    "ledtrad": "<p>Vilket samband finns mellan \\(\\sin^2x\\) och \\(\\cos^2x\\)?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -8701,7 +8701,7 @@ window.BANKMATO2 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Använd formeln för \\(\\sin2v\\).</p>",
+    "ledtrad": "<p>Hur kan sinus för dubbla vinkeln skrivas med sinus och cosinus för vinkeln själv?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -8764,7 +8764,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "trig_ekv_formler__trigonometriska_ekvationer_med_andragradssubstitution",
-    "ledtrad": "<p>Skriv vänsterledet som \\(1+\\tan^2x\\). Då blir ekvationen en andragradsekvation i \\(\\tan x\\).</p>",
+    "ledtrad": "<p>Hur kan \\(\\frac1{\\cos^2x}\\) skrivas med \\(\\tan x\\)? Vilken sorts ekvation får du då?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -8801,7 +8801,7 @@ window.BANKMATO2 = [
     ],
     "självrättning": true,
     "familjNyckel": "trig_ekv_formler__trigonometriska_ekvationer_med_identiteter_och_faktorisering",
-    "ledtrad": "<p>Skriv \\(\\cos2x\\) med \\(\\sin x\\) så att ekvationen bara innehåller en trigonometrisk funktion.</p>",
+    "ledtrad": "<p>Vilken form av \\(\\cos2x\\) gör att ekvationen bara innehåller en trigonometrisk funktion?</p>",
     "svarFormat": [
       "uttryck",
       "uttryck",
@@ -8930,7 +8930,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "trig_grundekvationer__grundlaggande_trigonometriska_ekvationer",
-    "ledtrad": "<p>Sinus har två lösningar per varv: v och \\(180^\\circ-v\\). Cosinus har två lösningar per varv: v och \\(360^\\circ-v\\). Tangens upprepar sig efter \\(180^\\circ\\).</p>",
+    "ledtrad": "<p>Vilken vinkel ger värdet i första hand? Vilken annan vinkel på varvet har samma värde?</p>",
     "spelIntro": "<p>Lös i intervallet \\(0\\le x&lt;360^\\circ\\).</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -9021,7 +9021,7 @@ window.BANKMATO2 = [
       null
     ],
     "familjNyckel": "trig_grundekvationer__trigonometriska_ekvationer_med_generell_losning",
-    "ledtrad": "<p>Ange alla lösningar med perioden: \\(+n\\cdot360^\\circ\\) för sinus och cosinus och \\(+n\\cdot180^\\circ\\) för tangens. Sinus har två lösningar per varv: v och \\(180^\\circ-v\\).</p>",
+    "ledtrad": "<p>Vilka vinklar på ett varv löser ekvationen? Hur långt är det tills lösningarna upprepar sig?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Lös ekvationen. Ange alla lösningar.</p>",
     "spelDelar": [
@@ -9214,7 +9214,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "trig_grundekvationer__trigonometriska_ekvationer_med_multipel_vinkel_och_fas",
-    "ledtrad": "<p>Sätt det som står inne i parentesen lika med en grundlösning, och lägg till perioden innan du delar. Vinkeln \\(2x\\) ska gå två varv och \\(3x\\) tre varv.</p>",
+    "ledtrad": "<p>Vilka värden kan hela uttrycket i parentesen ha? Hur många varv går det när \\(x\\) går ett varv?</p>",
     "spelIntro": "<p>Lös i intervallet \\(0\\le x&lt;360^\\circ\\).</p>",
     "traningsniva": 3,
     "arbetsinsats": 3,
@@ -9320,7 +9320,7 @@ window.BANKMATO2 = [
     ],
     "självrättning": true,
     "familjNyckel": "trig_ekv_formler__trigonometriska_ekvationer_med_identiteter_och_faktorisering",
-    "ledtrad": "<p>Skriv om \\(\\sin2x\\) och faktorisera. En produkt är noll när minst en faktor är noll.</p>",
+    "ledtrad": "<p>Hur kan \\(\\sin2x\\) skrivas med vinkeln \\(x\\)? Vad kan du sedan bryta ut?</p>",
     "svarFormat": [
       "uttryck",
       "uttryck",
@@ -9380,7 +9380,7 @@ window.BANKMATO2 = [
       true
     ],
     "familjNyckel": "trig_grundekvationer__grundlaggande_trigonometriska_ekvationer",
-    "ledtrad": "<p>Sinus har två lösningar per varv: v och \\(180^\\circ-v\\). Cosinus har två lösningar per varv: v och \\(360^\\circ-v\\). Tangens upprepar sig efter \\(180^\\circ\\).</p>",
+    "ledtrad": "<p>Var på enhetscirkeln har punkten rätt höjd, rätt x-koordinat eller rätt lutning? Hur många sådana punkter finns det på ett varv?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Lös i intervallet \\(0^\\circ\\le x&lt;360^\\circ\\).</p>",
     "spelDelar": [
@@ -9496,7 +9496,7 @@ window.BANKMATO2 = [
       null
     ],
     "familjNyckel": "trig_ekv_formler__trigonometriska_ekvationer_med_andragradssubstitution",
-    "ledtrad": "<p>En produkt är noll när någon av faktorerna är noll. I b) och c) får du två tecken när du drar roten ur.</p>",
+    "ledtrad": "<p>När är en produkt noll? Vilka två tecken är möjliga när du drar roten ur?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Lös algebraiskt.</p>",
     "spelDelar": [
@@ -9695,7 +9695,7 @@ window.BANKMATO2 = [
       true
     ],
     "familjNyckel": "trig_grundekvationer__grundlaggande_trigonometriska_ekvationer",
-    "ledtrad": "<p>Sinus har två lösningar per varv: v och \\(180^\\circ-v\\). Cosinus har två lösningar per varv: v och \\(360^\\circ-v\\). Tangens upprepar sig efter \\(180^\\circ\\).</p>",
+    "ledtrad": "<p>Vilka kvadranter är möjliga med det tecknet? Vilken vinkel ligger i var och en av dem?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Lös i intervallet \\(0\\le x&lt;360^\\circ\\).</p>",
     "spelDelar": [
@@ -9784,7 +9784,7 @@ window.BANKMATO2 = [
     ],
     "självrättning": true,
     "familjNyckel": "kurvor_radianer__trigonometriska_ekvationer_i_radianer",
-    "ledtrad": "<p>Rita båda leden som funktioner och bestäm alla skärningar på hela intervallet. Kontrollera även varför det inte kan finnas lösningar när \\(0{,}18x&gt;1\\).</p>",
+    "ledtrad": "<p>Hur ser båda ledens grafer ut i samma koordinatsystem? Hur stort kan \\(x\\) vara innan linjen når över 1?</p>",
     "svarFormat": [
       "numeriskt",
       "numeriskt"
@@ -9939,7 +9939,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "trig_grundekvationer__trigonometriska_ekvationer_med_multipel_vinkel_och_fas",
-    "ledtrad": "<p>Sätt det som står inne i parentesen lika med en grundlösning, och lägg till perioden innan du löser ut x.</p>",
+    "ledtrad": "<p>Vad ska hela uttrycket i parentesen vara lika med? När lägger du till perioden, före eller efter att \\(x\\) löses ut?</p>",
     "spelIntro": "<p>Lös i intervallet \\(0\\le x&lt;360^\\circ\\).</p>",
     "traningsniva": 3,
     "arbetsinsats": 3,
@@ -9982,7 +9982,7 @@ window.BANKMATO2 = [
     ],
     "självrättning": true,
     "familjNyckel": "trig_grundekvationer__trigonometriska_ekvationer_med_multipel_vinkel_och_fas",
-    "ledtrad": "<p>Sätt först det trigonometriska uttrycket ensamt. Hitta grundlösningarna och lägg därefter till rätt period; avsluta med att välja lösningar i det givna intervallet.</p>",
+    "ledtrad": "<p>Vilka två vinklar på ett varv har sinusvärdet \\(\\frac12\\)? Vilket intervall ligger \\(2x+30^\\circ\\) i?</p>",
     "svarFormat": [
       "grader",
       "grader",
@@ -10026,7 +10026,7 @@ window.BANKMATO2 = [
     ],
     "självrättning": true,
     "familjNyckel": "trig_ekv_formler__trigonometriska_ekvationer_med_andragradssubstitution",
-    "ledtrad": "<p>Skriv först \\(\\cos^2x\\) med hjälp av \\(\\sin x\\), så får du en andragradsekvation.</p>",
+    "ledtrad": "<p>Vad kan du byta \\(\\cos^2x\\) mot så att bara sinus finns kvar?</p>",
     "svarFormat": [
       "uttryck",
       "uttryck",
@@ -10062,7 +10062,7 @@ window.BANKMATO2 = [
     "rättSvar": "{30,150}",
     "tolerans": null,
     "självrättning": true,
-    "ledtrad": "<p>Dela båda leden med 2. Sinus har två lösningar per varv: v och \\(180^\\circ-v\\).</p>",
+    "ledtrad": "<p>Vad blir \\(\\sin x\\)? Var på enhetscirkeln finns den höjden?</p>",
     "svarFormat": "lösningsmängd",
     "traningsniva": 2,
     "arbetsinsats": 2,
@@ -10267,7 +10267,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "trig_grundekvationer__grundlaggande_trigonometriska_ekvationer",
-    "ledtrad": "<p>Isolera sinus, cosinus eller tangens först. Sinus har två lösningar per varv: v och \\(180^\\circ-v\\). Cosinus har två lösningar per varv: v och \\(360^\\circ-v\\). Tangens upprepar sig efter \\(180^\\circ\\).</p>",
+    "ledtrad": "<p>Vad blir ekvationen i d när cosinus står ensam? Vilka två vinklar på varvet hör till varje värde?</p>",
     "spelIntro": "<p>Lös i intervallet \\(0^\\circ\\le x&lt;360^\\circ\\).</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -10329,7 +10329,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "trig_grundekvationer__grundlaggande_trigonometriska_ekvationer",
-    "ledtrad": "<p>Dela båda leden med \\(\\cos x\\). Då får du en ekvation med \\(\\tan x\\).</p>",
+    "ledtrad": "<p>Vad får du om du delar båda leden med \\(\\cos x\\)? Kan \\(\\cos x\\) vara noll här?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -10381,7 +10381,7 @@ window.BANKMATO2 = [
       null
     ],
     "familjNyckel": "trig_ekv_formler__trigonometriska_ekvationer_med_identiteter_och_faktorisering",
-    "ledtrad": "<p>I b) delar du med 4 och löser för \\(2x-60^\\circ\\). I c) är en produkt noll när någon av faktorerna är noll.</p>",
+    "ledtrad": "<p>Vad ska stå ensamt i b innan du söker vinkeln? När är produkten i c noll?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Ange alla lösningar. Vinkeln \\(x\\) mäts i grader.</p>",
     "spelDelar": [
@@ -10507,7 +10507,7 @@ window.BANKMATO2 = [
       true
     ],
     "familjNyckel": "trig_grundekvationer__grundlaggande_trigonometriska_ekvationer",
-    "ledtrad": "<p>Dela med talet framför sinus, cosinus eller tangens först. Cosinus har två lösningar per varv: v och \\(360^\\circ-v\\).</p>",
+    "ledtrad": "<p>Vad blir högerledet när den trigonometriska funktionen står ensam? Vilka vinklar på varvet har det värdet?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Lös i intervallet \\(0^\\circ\\le x&lt;360^\\circ\\).</p>",
     "spelDelar": [
@@ -10737,7 +10737,7 @@ window.BANKMATO2 = [
       true
     ],
     "familjNyckel": "trig_grundekvationer__grundlaggande_trigonometriska_ekvationer",
-    "ledtrad": "<p>Sinus har två lösningar per varv: v och \\(180^\\circ-v\\). Cosinus har två lösningar per varv: v och \\(360^\\circ-v\\). Tangens upprepar sig efter \\(180^\\circ\\).</p>",
+    "ledtrad": "<p>I vilka kvadranter har funktionen det tecknet? Vilken vinkel får du i var och en av dem?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Lös i intervallet \\(0\\le x&lt;360^\\circ\\).</p>",
     "spelDelar": [
@@ -10843,7 +10843,7 @@ window.BANKMATO2 = [
     ],
     "självrättning": true,
     "familjNyckel": "kurvor_radianer__trigonometriska_ekvationer_i_radianer",
-    "ledtrad": "<p>Rita båda leden som funktioner på hela intervallet 0 till 6 och läs av samtliga skärningspunkters x-koordinater.</p>",
+    "ledtrad": "<p>Var skär graferna till de två leden varandra? Hur många skärningar finns i hela intervallet?</p>",
     "svarFormat": [
       "numeriskt",
       "numeriskt",
@@ -10881,7 +10881,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "trig_grundekvationer__trigonometriska_ekvationer_med_generell_losning",
-    "ledtrad": "<p>Sinus har två lösningar per varv: v och \\(180^\\circ-v\\). Lägg till \\(n\\cdot360^\\circ\\).</p>",
+    "ledtrad": "<p>Vilka två vinklar på ett varv har den höjden på enhetscirkeln? Hur får du med alla andra varv?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -10910,7 +10910,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "trig_grundekvationer__trigonometriska_ekvationer_med_generell_losning",
-    "ledtrad": "<p>Cosinus har två lösningar per varv: v och \\(360^\\circ-v\\). Lägg till \\(n\\cdot360^\\circ\\).</p>",
+    "ledtrad": "<p>I vilka kvadranter är cosinus negativ? Hur får du med lösningarna på alla andra varv?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -10942,7 +10942,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "trig_grundekvationer__trigonometriska_ekvationer_med_generell_losning",
-    "ledtrad": "<p>Sinus ger två vinklar per varv när värdet ligger strikt mellan −1 och 1.</p>",
+    "ledtrad": "<p>Vilka två punkter på enhetscirkeln har den höjden? Hur ofta upprepas lösningarna?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -11047,7 +11047,7 @@ window.BANKMATO2 = [
     "rättSvar": "{45,135,225,315}",
     "tolerans": null,
     "självrättning": true,
-    "ledtrad": "<p>Lös först för 2x och dela sedan med 2. Gå två varv, alltså upp till \\(720^\\circ\\), innan du delar.</p>",
+    "ledtrad": "<p>Var på enhetscirkeln är cosinus noll? Hur många varv går \\(2x\\) när \\(x\\) går ett varv?</p>",
     "svarFormat": "lösningsmängd",
     "traningsniva": 2,
     "arbetsinsats": 2,
@@ -11129,7 +11129,7 @@ window.BANKMATO2 = [
     ],
     "självrättning": true,
     "familjNyckel": "trig_grundekvationer__grundlaggande_trigonometriska_ekvationer",
-    "ledtrad": "<p>Isolera först \\(\\cos x\\) och använd enhetscirkeln.</p>",
+    "ledtrad": "<p>Vad blir \\(\\cos x\\) när det står ensamt? Vilka två punkter på enhetscirkeln har den x-koordinaten?</p>",
     "svarFormat": [
       "uttryck",
       "uttryck"
@@ -11218,7 +11218,7 @@ window.BANKMATO2 = [
     "tolerans": 0,
     "självrättning": true,
     "familjNyckel": "trig_grundekvationer__trigonometriska_ekvationer_med_multipel_vinkel_och_fas",
-    "ledtrad": "<p>Du behöver inte lösa ut alla sex tiderna. Bestäm signalens period och hur många nollställen cosinus har per period.</p>",
+    "ledtrad": "<p>Hur lång är signalens period? Hur många nollställen har cosinus på en period?</p>",
     "svarFormat": "heltal",
     "svarsstruktur": null,
     "svarEtiketter": null,
@@ -11581,7 +11581,7 @@ window.BANKMATO2 = [
     ],
     "självrättning": true,
     "familjNyckel": "trig_ekv_formler__trigonometriska_ekvationer_med_identiteter_och_faktorisering",
-    "ledtrad": "<p>Flytta allt till ett led, skriv om \\(\\sin2x\\) och faktorisera.</p>",
+    "ledtrad": "<p>Vad händer om du samlar allt i ett led och skriver om \\(\\sin2x\\)? Vilken faktor är gemensam?</p>",
     "svarFormat": [
       "uttryck",
       "uttryck",
@@ -11627,7 +11627,7 @@ window.BANKMATO2 = [
     ],
     "självrättning": true,
     "familjNyckel": "trig_ekv_formler__trigonometriska_ekvationer_med_identiteter_och_faktorisering",
-    "ledtrad": "<p>Flytta högerledet till vänster och faktorisera ut \\(\\sin x\\).</p>",
+    "ledtrad": "<p>Får du dela med \\(\\sin x\\) utan att tappa lösningar? Vad kan du göra i stället?</p>",
     "svarFormat": [
       "uttryck",
       "uttryck",
@@ -11715,7 +11715,7 @@ window.BANKMATO2 = [
     ],
     "självrättning": true,
     "familjNyckel": "trig_grundekvationer__grundlaggande_trigonometriska_ekvationer",
-    "ledtrad": "<p>Kvadrering kan skapa extralösningar. Kvadrera, lös kandidaterna och kontrollera dem sedan i ursprungsekvationen.</p>",
+    "ledtrad": "<p>Vad får du om du kvadrerar båda leden? Hur ser du vilka av lösningarna som är falska?</p>",
     "svarFormat": [
       "uttryck",
       "uttryck"
@@ -11804,7 +11804,7 @@ window.BANKMATO2 = [
       null
     ],
     "självrättning": true,
-    "ledtrad": "<p>Skriv \\(\\cos2x\\) med \\(\\cos x\\) och behandla sedan ekvationen som en andragradsekvation.</p>",
+    "ledtrad": "<p>Vilken form av \\(\\cos2x\\) gör att ekvationen bara innehåller en trigonometrisk funktion?</p>",
     "svarFormat": [
       "uttryck",
       "uttryck",
@@ -11878,7 +11878,7 @@ window.BANKMATO2 = [
     ],
     "självrättning": true,
     "familjNyckel": "trig_grundekvationer__grundlaggande_trigonometriska_ekvationer",
-    "ledtrad": "<p>Använd enhetscirkeln och välj bara de lösningar som ligger mellan \\(-180^\\circ\\) och \\(180^\\circ\\).</p>",
+    "ledtrad": "<p>Vilka två vinklar på ett varv har det sinusvärdet? Ligger båda i det givna intervallet?</p>",
     "svarFormat": [
       "uttryck",
       "uttryck"
@@ -12089,7 +12089,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": true,
     "familjNyckel": "trig_grundekvationer__trigonometriska_ekvationer_med_multipel_vinkel_och_fas",
-    "ledtrad": "<p>Sätt först det trigonometriska uttrycket ensamt. Hitta grundlösningarna och lägg därefter till rätt period; avsluta med att välja lösningar i det givna intervallet.</p>",
+    "ledtrad": "<p>Vilka vinklar har tangensvärdet 1? Vilket är det minsta värde som parentesen kan ha när \\(t\\ge0\\)?</p>",
     "svarFormat": [
       "uttryck",
       "uttryck"
@@ -12175,7 +12175,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": true,
     "familjNyckel": "trig_grundekvationer__grundlaggande_trigonometriska_ekvationer",
-    "ledtrad": "<p>Lös ut \\(\\sin x\\) först. Sinus har två lösningar per varv: v och \\(180^\\circ-v\\).</p>",
+    "ledtrad": "<p>Vad blir \\(\\sin x\\) när det står ensamt? Vilka två punkter på enhetscirkeln har den höjden?</p>",
     "svarsstruktur": "mängd",
     "svarFormat": [
       "uttryck",
@@ -12214,7 +12214,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": true,
     "familjNyckel": "trig_ekv_formler__trigonometriska_ekvationer_med_andragradssubstitution",
-    "ledtrad": "<p>Lös ut \\(\\cos^2x\\) och dra roten ur. Glöm inte att cosinus kan vara negativ.</p>",
+    "ledtrad": "<p>Vad blir \\(\\cos^2x\\)? Vilka två tecken kan \\(\\cos x\\) då ha?</p>",
     "svarsstruktur": "mängd",
     "svarFormat": [
       "uttryck",
@@ -12255,7 +12255,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": true,
     "familjNyckel": "trig_ekv_formler__trigonometriska_ekvationer_med_andragradssubstitution",
-    "ledtrad": "<p>Ekvationen innehåller både cosinus och sinus. Byt ut \\(\\cos^2x\\) så att bara \\(\\sin x\\) finns kvar.</p>",
+    "ledtrad": "<p>Vad kan du byta \\(\\cos^2x\\) mot så att bara sinus finns kvar?</p>",
     "svarsstruktur": "mängd",
     "svarFormat": [
       "uttryck",
@@ -12453,7 +12453,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": true,
     "familjNyckel": "trig_grundekvationer__grundlaggande_trigonometriska_ekvationer",
-    "ledtrad": "<p>Dela båda leden med \\(\\cos x\\). Då får du en ekvation med \\(\\tan x\\).</p>",
+    "ledtrad": "<p>Vad blir ekvationen om du delar båda leden med \\(\\cos x\\)? Hur ofta upprepas tangensvärdena?</p>",
     "svarsstruktur": "mängd",
     "svarFormat": [
       "uttryck",
@@ -12492,7 +12492,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": true,
     "familjNyckel": "trig_ekv_formler__trigonometriska_ekvationer_med_identiteter_och_faktorisering",
-    "ledtrad": "<p>Vänsterledet är \\(\\sin2x\\). Lös för 2x och gå två varv innan du delar med 2.</p>",
+    "ledtrad": "<p>Vilken formel har samma form som vänsterledet? Hur många varv ska den dubbla vinkeln gå innan du delar?</p>",
     "svarsstruktur": "mängd",
     "svarFormat": [
       "uttryck",
@@ -12675,7 +12675,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": true,
     "familjNyckel": "trig_grundekvationer__grundlaggande_trigonometriska_ekvationer",
-    "ledtrad": "<p>Lös ut \\(\\cos x\\) först. Cosinus har två lösningar per varv: v och \\(360^\\circ-v\\).</p>",
+    "ledtrad": "<p>Vad blir \\(\\cos x\\) när det står ensamt? I vilka kvadranter är det värdet möjligt?</p>",
     "svarsstruktur": "mängd",
     "svarFormat": [
       "uttryck",
@@ -12719,7 +12719,7 @@ window.BANKMATO2 = [
     ],
     "självrättning": true,
     "familjNyckel": "trig_problemlosning_2__tangenter_och_optimering_med_trigonometriska_funktioner",
-    "ledtrad": "<p>I tangentpunkten är både linjens och kurvans y-värde lika, och deras lutningar lika. Använd radianer när du deriverar sinusfunktionen.</p>",
+    "ledtrad": "<p>Vad är det två grafer har gemensamt i en tangeringspunkt? Vilka två ekvationer får du då?</p>",
     "svarFormat": [
       "numeriskt",
       "numeriskt"
@@ -12848,7 +12848,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": true,
     "familjNyckel": "trig_problemlosning_1__parameterproblem_med_antal_trigonometriska_losningar",
-    "ledtrad": "<p>Tänk dig cosinuskurvan för ett varv och flytta en vågrät linje uppåt och nedåt.</p>",
+    "ledtrad": "<p>Hur ser cosinuskurvan ut under ett varv? Hur många gånger skär en vågrät linje den på olika höjd?</p>",
     "svarFormat": "intervall",
     "traningsniva": 3,
     "arbetsinsats": 2,
@@ -12956,7 +12956,7 @@ window.BANKMATO2 = [
       true
     ],
     "familjNyckel": "trig_grundekvationer__grundlaggande_trigonometriska_ekvationer",
-    "ledtrad": "<p>Sinus har två lösningar per varv: v och \\(180^\\circ-v\\). Cosinus har två lösningar per varv: v och \\(360^\\circ-v\\). Tangens upprepar sig efter \\(180^\\circ\\).</p>",
+    "ledtrad": "<p>Vilken av ekvationerna ska skrivas om först? Vilka två vinklar på varvet hör till varje värde?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Lös ekvationen. Ange alla lösningar i det angivna intervallet.</p>",
     "spelDelar": [
@@ -13072,7 +13072,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": true,
     "familjNyckel": "trig_ekv_formler__trigonometriska_ekvationer_med_andragradssubstitution",
-    "ledtrad": "<p>Produkten är lika med 1, inte 0, så du kan inte sätta faktorerna lika med noll direkt. Multiplicera först ut.</p>",
+    "ledtrad": "<p>Kan du sätta faktorerna lika med noll när produkten är 1? Vad får du om du multiplicerar in och samlar allt?</p>",
     "svarsstruktur": "mängd",
     "svarFormat": [
       "uttryck",
@@ -13216,7 +13216,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "trig_ekv_formler__trigonometriska_ekvationer_med_andragradssubstitution",
-    "ledtrad": "<p>Isolera sinus, cosinus eller tangens först. I d) får du två tecken när du drar roten ur.</p>",
+    "ledtrad": "<p>Vad blir ekvationerna när den trigonometriska funktionen står ensam? Hur många tecken får du i d?</p>",
     "spelIntro": "<p>Lös ekvationen. Ange alla lösningar i intervallet \\(0\\le x&lt;360^\\circ\\).</p>",
     "traningsniva": 3,
     "arbetsinsats": 3,
@@ -13472,7 +13472,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "trig_grundekvationer__trigonometriska_ekvationer_med_generell_losning",
-    "ledtrad": "<p>Isolera sinus, cosinus eller tangens först. Sinus har två lösningar per varv: v och \\(180^\\circ-v\\).</p>",
+    "ledtrad": "<p>I vilka kvadranter ligger lösningarna till varje ekvation? Vilken ekvation ska skrivas om först?</p>",
     "spelIntro": "<p>Lös. Ange alla lösningar i \\(0\\le x&lt;360^\\circ\\).</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -13505,7 +13505,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": true,
     "familjNyckel": "trig_grundekvationer__trigonometriska_ekvationer_med_multipel_vinkel_och_fas",
-    "ledtrad": "<p>Lös först för \\(x+30^\\circ\\) och dra sedan bort \\(30^\\circ\\). Sinus har två lösningar per varv: v och \\(180^\\circ-v\\).</p>",
+    "ledtrad": "<p>Vilka värden kan \\(x+30^\\circ\\) ha? Vad blir \\(x\\) då, och ligger det i intervallet?</p>",
     "svarsstruktur": "mängd",
     "svarFormat": [
       "uttryck",
@@ -13692,7 +13692,7 @@ window.BANKMATO2 = [
     "miniräknare": false,
     "geogebra": false,
     "självrättning": true,
-    "ledtrad": "<p>Skriv allt med \\(\\sin x\\) med hjälp av trigonometriska ettan. Då får du en andragradsekvation.</p>",
+    "ledtrad": "<p>Vad kan du byta \\(\\cos^2x\\) mot? Vilken sorts ekvation får du i \\(\\sin x\\)?</p>",
     "spel": true,
     "traningsniva": 5,
     "arbetsinsats": 3,
@@ -14044,7 +14044,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": true,
     "familjNyckel": "trig_grundekvationer__trigonometriska_ekvationer_med_generell_losning",
-    "ledtrad": "<p>Sinus har två lösningar per varv: v och \\(180^\\circ-v\\). Lägg till \\(n\\cdot360^\\circ\\) till båda.</p>",
+    "ledtrad": "<p>Vilka två vinklar på ett varv har sinusvärdet \\(\\frac12\\)? Hur kommer övriga varv med?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "omrTidigare": [
@@ -14097,7 +14097,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": true,
     "familjNyckel": "trig_grundekvationer__trigonometriska_ekvationer_med_generell_losning",
-    "ledtrad": "<p>Sätt först det trigonometriska uttrycket ensamt. Hitta grundlösningarna och lägg därefter till rätt period; avsluta med att välja lösningar i det givna intervallet.</p>",
+    "ledtrad": "<p>Vilken vinkel på varvet har cosinusvärdet −1? Vad händer med perioden när du delar med 2?</p>",
     "svarFormat": "uttryck_med_villkor",
     "traningsniva": 2,
     "arbetsinsats": 2,
@@ -14216,7 +14216,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": true,
     "familjNyckel": "trig_grundekvationer__trigonometriska_ekvationer_med_multipel_vinkel_och_fas",
-    "ledtrad": "<p>Översätt först x-intervallet till ett intervall för u=4x.</p>",
+    "ledtrad": "<p>Vilket intervall ligger \\(4x\\) i? Hur många varv blir det?</p>",
     "svarFormat": [
       "uttryck",
       "uttryck",
@@ -14317,7 +14317,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": true,
     "familjNyckel": "trig_grundekvationer__trigonometriska_ekvationer_med_multipel_vinkel_och_fas",
-    "ledtrad": "<p>Det är samma trigonometriska ekvation som i en ren matematikuppgift, men variabeln är tid.</p>",
+    "ledtrad": "<p>Vilka vinklar ger sinusvärdet \\(\\frac12\\)? Vilken vinkel har strålen när \\(t=0\\)?</p>",
     "svarFormat": [
       "uttryck",
       "uttryck"
@@ -14448,7 +14448,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "trig_grundekvationer__trigonometriska_ekvationer_med_generell_losning",
-    "ledtrad": "<p>Skriv om sin 2x och faktorisera. Varje faktor kan ge en egen lösningsfamilj.</p>",
+    "ledtrad": "<p>Hur kan \\(\\sin2x\\) skrivas med vinkeln \\(x\\)? Vad är gemensamt när allt står i ett led?</p>",
     "svarFormat": null,
     "traningsniva": 4,
     "arbetsinsats": 2,
@@ -14575,7 +14575,7 @@ window.BANKMATO2 = [
     ],
     "svarFormat": "grader",
     "svarEnhet": "°",
-    "ledtrad": "<p>Dela först med 2.</p>",
+    "ledtrad": "<p>Vad blir \\(\\sin x\\) när det står ensamt? Vilken vinkel mellan \\(0^\\circ\\) och \\(90^\\circ\\) har det värdet?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -14608,7 +14608,7 @@ window.BANKMATO2 = [
     ],
     "svarFormat": "grader",
     "svarEnhet": "°",
-    "ledtrad": "<p>Sinus har samma värde för \\(v\\) och \\(180^\\circ-v\\).</p>",
+    "ledtrad": "<p>Vilken spetsig vinkel har sinusvärdet 0,5? Vilken annan vinkel ligger på samma höjd på enhetscirkeln?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -14641,7 +14641,7 @@ window.BANKMATO2 = [
     ],
     "svarFormat": "grader",
     "svarEnhet": "°",
-    "ledtrad": "<p>Cosinus har samma värde för \\(v\\) och \\(360^\\circ-v\\).</p>",
+    "ledtrad": "<p>Vilken spetsig vinkel har cosinusvärdet 0,5? Vilken vinkel får du om punkten speglas i x-axeln?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -14659,28 +14659,41 @@ window.BANKMATO2 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Lös ekvationen \\(\\sin x=0\\) för \\(0^\\circ\\le x\\lt360^\\circ\\). Ange den största lösningen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sinus (y-koordinaten) är noll på x-axeln</p><div class=\"facit-matte\">\\[x=0^\\circ,\\quad x=180^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Den största lösningen i intervallet</p><p>\\(360^\\circ\\) ingår inte, så den största är \\(180^\\circ\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(180^\\circ\\)</p></div>",
+    "t": "<p>Lös ekvationen \\(\\sin x=0\\) för \\(0^\\circ\\le x\\lt360^\\circ\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sinus är \\(y\\)-koordinaten på enhetscirkeln, och den är 0 på \\(x\\)-axeln</p><div class=\"facit-matte\">\\[x=0^\\circ\\quad\\text{och}\\quad x=180^\\circ\\]</div><p>\\(360^\\circ\\) ingår inte i intervallet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=0^\\circ\\) och \\(x=180^\\circ\\)</p></div>",
     "familj": "Grundläggande trigonometriska ekvationer",
     "geogebra": false,
     "miniräknare": false,
-    "svarstyp": "numeriskt",
-    "rättSvar": 180,
-    "tolerans": 1e-09,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      0,
+      180
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
     "självrättning": true,
     "formaga": [
       "procedur",
       "begrepp"
     ],
-    "svarFormat": "grader",
+    "svarFormat": [
+      "grader",
+      "grader"
+    ],
     "svarEnhet": "°",
-    "ledtrad": "<p>Var på enhetscirkeln är y-koordinaten 0?</p>",
+    "ledtrad": "<p>Var på enhetscirkeln är \\(y\\)-koordinaten 0?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjNyckel": "trig_grundekvationer__grundlaggande_trigonometriska_ekvationer",
     "omrTidigare": [
       "trig_ekvationer"
+    ],
+    "svarEtiketter": [
+      "x",
+      "x"
     ]
   },
   {
@@ -14819,7 +14832,7 @@ window.BANKMATO2 = [
         "arbetsinsats": 1
       }],
     "familjNyckel": "kurvor_radianer__amplitud_period_och_medellinje_for_trigonometriska_funktioner",
-    "ledtrad": "<p>Skilj på hur högt grafen svänger, hur lång en svängning är och vilket y-värde den svänger kring.</p>",
+    "ledtrad": "<p>Vilken konstant bestämmer hur högt grafen svänger? Vilken bestämmer hur lång en svängning är?</p>",
     "spelIntro": "<p>Funktionen \\(f\\) ges av \\(f(x)=-5\\cos(4x)+2\\). Vinkeln \\(x\\) mäts i radianer.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -14851,7 +14864,7 @@ window.BANKMATO2 = [
     "självrättning": false,
     "spel": false,
     "familjNyckel": "kurvor_radianer__skissa_trigonometriska_grafer",
-    "ledtrad": "<p>a) Räkna i figuren hur många gånger kurvan har skurit \\(x\\)-axeln fram till \\(P\\). b) Faktorn 2 framför \\(x\\) halverar perioden.</p>",
+    "ledtrad": "<p>Hur många gånger har kurvan skurit \\(x\\)-axeln fram till \\(P\\)? Vad gör tvåan i b med periodens längd?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -15004,7 +15017,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": true,
     "familjNyckel": "kurvor_radianer__bestam_trigonometrisk_funktion_fran_graf_och_egenskaper",
-    "ledtrad": "<p>Medellinjen ligger mitt emellan 5 och 1, och amplituden är halva skillnaden. Från ett maximum till nästa minimum är det en halv period.</p>",
+    "ledtrad": "<p>Var ligger mitten mellan det största och det minsta värdet? Hur stor del av en period är det från ett maximum till nästa minimum?</p>",
     "svarFormat": [
       "numeriskt",
       "numeriskt",
@@ -15052,7 +15065,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": true,
     "familjNyckel": "kurvor_radianer__bestam_trigonometrisk_funktion_fran_graf_och_egenskaper",
-    "ledtrad": "<p>Läs av största och minsta värdet för A och B och avståndet mellan två maximipunkter för perioden. Bestäm v sist med en punkt där grafen passerar medellinjen uppåt.</p>",
+    "ledtrad": "<p>Vilka är det största och det minsta värdet? Hur långt är det mellan två toppar? Var passerar grafen medellinjen på väg uppåt?</p>",
     "svarFormat": [
       "numeriskt",
       "numeriskt",
@@ -15163,7 +15176,7 @@ window.BANKMATO2 = [
         "arbetsinsats": 1
       }],
     "familjNyckel": "kurvor_radianer__fasforskjutning_i_trigonometriska_funktioner",
-    "ledtrad": "<p>Skilj på hur högt grafen svänger, hur lång en svängning är och vilket y-värde den svänger kring.</p>",
+    "ledtrad": "<p>Vad betyder var och en av konstanterna i formeln? Vad måste du göra i parentesen innan förskjutningen kan läsas av?</p>",
     "spelIntro": "<p>Funktionen \\(f\\) ges av \\(f(x)=2\\sin(3(x-\\pi/6))+1\\). Vinkeln \\(x\\) mäts i radianer.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -15239,7 +15252,7 @@ window.BANKMATO2 = [
       false
     ],
     "familjNyckel": "kurvor_radianer__fasforskjutning_i_trigonometriska_funktioner",
-    "ledtrad": "<p>Jämför med \\(y=\\sin x\\): ett tal inne i parentesen flyttar grafen i sidled, en faktor framför ändrar amplituden och ett tal efteråt flyttar den uppåt eller nedåt.</p>",
+    "ledtrad": "<p>Vilka av talen påverkar \\(x\\), och vilka påverkar funktionsvärdet?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Beskriv hur grafen till \\(y=\\sin x\\) förändras för funktionen.</p>",
     "spelDelar": [
@@ -15419,7 +15432,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": true,
     "familjNyckel": "kurvor_radianer__period_och_asymptoter_for_tangensfunktioner",
-    "ledtrad": "<p>Perioden för \\(\\tan(kx)\\) är \\(\\pi/k\\).</p>",
+    "ledtrad": "<p>Hur lång är perioden för \\(\\tan x\\)? Hur mycket fortare går vinkeln \\(2x\\) ett varv?</p>",
     "svarFormat": "uttryck",
     "traningsniva": 2,
     "arbetsinsats": 1,
@@ -15603,7 +15616,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "kurvor_radianer__amplitud_period_och_medellinje_for_trigonometriska_funktioner",
-    "ledtrad": "<p>Perioden är \\(2\\pi/k\\), där k är faktorn framför x. Det minsta värdet får du när sinus är −1.</p>",
+    "ledtrad": "<p>Hur långt måste \\(x\\) gå för att \\(\\frac x2\\) ska gå ett helt varv? Vilket är det minsta värde sinus kan ha?</p>",
     "spelIntro": "<p>Funktionen ges av \\(f(x)=-1+4\\sin(x/2)\\).</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
@@ -15708,7 +15721,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": true,
     "familjNyckel": "kurvor_radianer__fasforskjutning_i_trigonometriska_funktioner",
-    "ledtrad": "<p>Medellinjen ligger mitt emellan största och minsta värdet. Fasförskjutningen c är x-värdet där grafen passerar medellinjen uppåt.</p>",
+    "ledtrad": "<p>Var ligger mitten mellan topp och dal? Var passerar grafen den linjen på väg uppåt?</p>",
     "svarFormat": [
       "numeriskt",
       "numeriskt",
@@ -15755,7 +15768,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": true,
     "familjNyckel": "kurvor_radianer__fasforskjutning_i_trigonometriska_funktioner",
-    "ledtrad": "<p>Skriv argumentet på formen \\(k(x-c)\\). Då är c förskjutningen åt höger.</p>",
+    "ledtrad": "<p>Vad får du om du bryter ut talet framför \\(x\\) i parentesen? För vilket \\(x\\) är parentesen noll?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Ange den horisontella fasförskjutningen jämfört med grundfunktionen.</p>",
     "spelDelar": [
@@ -15844,7 +15857,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": true,
     "familjNyckel": "kurvor_radianer__fasforskjutning_i_trigonometriska_funktioner",
-    "ledtrad": "<p>Minus inne i parentesen flyttar grafen åt höger.</p>",
+    "ledtrad": "<p>För vilket \\(x\\) är parentesen noll? Var ligger då grafens startpunkt?</p>",
     "svarFormat": "uttryck",
     "traningsniva": 2,
     "arbetsinsats": 1,
@@ -15893,7 +15906,7 @@ window.BANKMATO2 = [
       true
     ],
     "familjNyckel": "kurvor_radianer__skriva_om_kombinationer_av_sinus_och_cosinus",
-    "ledtrad": "<p>Utveckla \\(R\\sin(x+v)\\) med additionsformeln och jämför koefficienterna framför \\(\\sin x\\) och \\(\\cos x\\).</p>",
+    "ledtrad": "<p>Vad blir \\(R\\sin(x+v)\\) när du utvecklar det? Vilka två villkor får du för \\(R\\) och \\(v\\)?</p>",
     "svarFormat": [
       "numeriskt",
       "uttryck",
@@ -15946,7 +15959,7 @@ window.BANKMATO2 = [
     ],
     "självrättning": true,
     "familjNyckel": "kurvor_radianer__bestam_trigonometrisk_funktion_fran_graf_och_egenskaper",
-    "ledtrad": "<p>Ekvationen går inte att lösa för hand. Rita båda graferna och läs av skärningspunkterna för \\(0\\le x\\le8\\).</p>",
+    "ledtrad": "<p>Går ekvationen \\(f(x)=g(x)\\) att lösa för hand? Var skär graferna varandra i intervallet?</p>",
     "svarsstruktur": "mängd",
     "svarFormat": [
       "numeriskt",
@@ -16167,7 +16180,7 @@ window.BANKMATO2 = [
       null
     ],
     "självrättning": true,
-    "ledtrad": "<p>Amplituden är faktorn framför sinus. Perioden är \\(2\\pi/k\\).</p>",
+    "ledtrad": "<p>Vilket tal bestämmer hur högt grafen svänger? Hur långt måste \\(x\\) gå för att \\(2x\\) ska gå ett helt varv?</p>",
     "svarFormat": [
       "numeriskt",
       "uttryck"
@@ -16225,7 +16238,7 @@ window.BANKMATO2 = [
       true
     ],
     "familjNyckel": "kurvor_radianer__period_och_asymptoter_for_tangensfunktioner",
-    "ledtrad": "<p>Tangens har perioden \\(\\pi\\). Asymptoterna uppstår när cosinus i nämnaren är noll.</p>",
+    "ledtrad": "<p>Hur lång är perioden för \\(\\tan x\\)? För vilka vinklar är cosinus noll?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Funktionen \\(f\\) ges av \\(f(x)=\\tan(2x)\\), där \\(x\\) mäts i radianer.</p>",
     "spelDelar": [{
@@ -16386,7 +16399,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "kurvor_radianer__bestam_trigonometrisk_funktion_fran_graf_och_egenskaper",
-    "ledtrad": "<p>Läs av största och minsta värdet. Medellinjen ligger mitt emellan, och perioden är avståndet mellan två maximipunkter.</p>",
+    "ledtrad": "<p>Vilka är det största och det minsta värdet? Hur långt är det mellan två toppar?</p>",
     "spelIntro": "<p>Grafen visar en sinusfunktion.</p><span class=\"fig\"><svg aria-label=\"Periodisk graf\" height=\"270\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" viewBox=\"0 0 470 270\" width=\"470\" xmlns=\"http://www.w3.org/2000/svg\"><rect fill=\"#fff\" height=\"268\" rx=\"10\" stroke=\"#E4E3E6\" width=\"468\" x=\"1\" y=\"1\"></rect><line stroke=\"#E8ECEF\" x1=\"103.4\" x2=\"103.4\" y1=\"25\" y2=\"232\"></line><line stroke=\"#E8ECEF\" x1=\"151.8\" x2=\"151.8\" y1=\"25\" y2=\"232\"></line><text fill=\"#5C575E\" font-family=\"sans-serif\" font-size=\"15.42\" text-anchor=\"middle\" x=\"151.8\" y=\"250\">1</text><line stroke=\"#E8ECEF\" x1=\"200.1\" x2=\"200.1\" y1=\"25\" y2=\"232\"></line><text fill=\"#5C575E\" font-family=\"sans-serif\" font-size=\"15.42\" text-anchor=\"middle\" x=\"200.1\" y=\"250\">2</text><line stroke=\"#E8ECEF\" x1=\"248.5\" x2=\"248.5\" y1=\"25\" y2=\"232\"></line><text fill=\"#5C575E\" font-family=\"sans-serif\" font-size=\"15.42\" text-anchor=\"middle\" x=\"248.5\" y=\"250\">3</text><line stroke=\"#E8ECEF\" x1=\"296.9\" x2=\"296.9\" y1=\"25\" y2=\"232\"></line><text fill=\"#5C575E\" font-family=\"sans-serif\" font-size=\"15.42\" text-anchor=\"middle\" x=\"296.9\" y=\"250\">4</text><line stroke=\"#E8ECEF\" x1=\"345.2\" x2=\"345.2\" y1=\"25\" y2=\"232\"></line><text fill=\"#5C575E\" font-family=\"sans-serif\" font-size=\"15.42\" text-anchor=\"middle\" x=\"345.2\" y=\"250\">5</text><line stroke=\"#E8ECEF\" x1=\"393.6\" x2=\"393.6\" y1=\"25\" y2=\"232\"></line><text fill=\"#5C575E\" font-family=\"sans-serif\" font-size=\"15.42\" text-anchor=\"middle\" x=\"393.6\" y=\"250\">6</text><line stroke=\"#E8ECEF\" x1=\"55\" x2=\"442\" y1=\"206.1\" y2=\"206.1\"></line><text fill=\"#5C575E\" font-family=\"sans-serif\" font-size=\"15.42\" text-anchor=\"end\" x=\"47\" y=\"210.1\">-1</text><line stroke=\"#E8ECEF\" x1=\"55\" x2=\"442\" y1=\"180.2\" y2=\"180.2\"></line><line stroke=\"#E8ECEF\" x1=\"55\" x2=\"442\" y1=\"154.4\" y2=\"154.4\"></line><text fill=\"#5C575E\" font-family=\"sans-serif\" font-size=\"15.42\" text-anchor=\"end\" x=\"47\" y=\"158.4\">1</text><line stroke=\"#E8ECEF\" x1=\"55\" x2=\"442\" y1=\"128.5\" y2=\"128.5\"></line><text fill=\"#5C575E\" font-family=\"sans-serif\" font-size=\"15.42\" text-anchor=\"end\" x=\"47\" y=\"132.5\">2</text><line stroke=\"#E8ECEF\" x1=\"55\" x2=\"442\" y1=\"102.6\" y2=\"102.6\"></line><text fill=\"#5C575E\" font-family=\"sans-serif\" font-size=\"15.42\" text-anchor=\"end\" x=\"47\" y=\"106.6\">3</text><line stroke=\"#E8ECEF\" x1=\"55\" x2=\"442\" y1=\"76.8\" y2=\"76.8\"></line><text fill=\"#5C575E\" font-family=\"sans-serif\" font-size=\"15.42\" text-anchor=\"end\" x=\"47\" y=\"80.8\">4</text><line stroke=\"#E8ECEF\" x1=\"55\" x2=\"442\" y1=\"50.9\" y2=\"50.9\"></line><text fill=\"#5C575E\" font-family=\"sans-serif\" font-size=\"15.42\" text-anchor=\"end\" x=\"47\" y=\"54.9\">5</text><line stroke=\"#2B2527\" stroke-width=\"1.6\" x1=\"55\" x2=\"442\" y1=\"180.2\" y2=\"180.2\"></line><line stroke=\"#2B2527\" stroke-width=\"1.6\" x1=\"103.4\" x2=\"103.4\" y1=\"25\" y2=\"232\"></line><polyline fill=\"none\" points=\"55.0,128.5 56.8,132.9 58.5,137.3 60.3,141.7 62.0,146.1 63.8,150.4 65.6,154.6 67.3,158.7 69.1,162.7 70.8,166.7 72.6,170.5 74.3,174.1 76.1,177.6 77.9,181.0 79.6,184.2 81.4,187.2 83.1,190.0 84.9,192.6 86.7,195.0 88.4,197.2 90.2,199.1 91.9,200.8 93.7,202.3 95.5,203.6 97.2,204.6 99.0,205.3 100.7,205.8 102.5,206.1 104.3,206.1 106.0,205.8 107.8,205.3 109.5,204.6 111.3,203.6 113.0,202.3 114.8,200.8 116.6,199.1 118.3,197.2 120.1,195.0 121.8,192.6 123.6,190.0 125.4,187.2 127.1,184.2 128.9,181.0 130.6,177.6 132.4,174.1 134.2,170.5 135.9,166.7 137.7,162.7 139.4,158.7 141.2,154.6 143.0,150.4 144.7,146.1 146.5,141.7 148.2,137.3 150.0,132.9 151.8,128.5 153.5,124.1 155.3,119.7 157.0,115.3 158.8,110.9 160.5,106.6 162.3,102.4 164.1,98.3 165.8,94.3 167.6,90.3 169.3,86.5 171.1,82.9 172.9,79.4 174.6,76.0 176.4,72.8 178.1,69.8 179.9,67.0 181.7,64.4 183.4,62.0 185.2,59.8 186.9,57.9 188.7,56.2 190.4,54.7 192.2,53.4 194.0,52.4 195.7,51.7 197.5,51.2 199.2,50.9 201.0,50.9 202.8,51.2 204.5,51.7 206.3,52.4 208.0,53.4 209.8,54.7 211.6,56.2 213.3,57.9 215.1,59.8 216.8,62.0 218.6,64.4 220.4,67.0 222.1,69.8 223.9,72.8 225.6,76.0 227.4,79.4 229.2,82.9 230.9,86.5 232.7,90.3 234.4,94.3 236.2,98.3 237.9,102.4 239.7,106.6 241.5,110.9 243.2,115.3 245.0,119.7 246.7,124.1 248.5,128.5 250.3,132.9 252.0,137.3 253.8,141.7 255.5,146.1 257.3,150.4 259.1,154.6 260.8,158.7 262.6,162.7 264.3,166.7 266.1,170.5 267.9,174.1 269.6,177.6 271.4,181.0 273.1,184.2 274.9,187.2 276.6,190.0 278.4,192.6 280.2,195.0 281.9,197.2 283.7,199.1 285.4,200.8 287.2,202.3 289.0,203.6 290.7,204.6 292.5,205.3 294.2,205.8 296.0,206.1 297.8,206.1 299.5,205.8 301.3,205.3 303.0,204.6 304.8,203.6 306.6,202.3 308.3,200.8 310.1,199.1 311.8,197.2 313.6,195.0 315.3,192.6 317.1,190.0 318.9,187.2 320.6,184.2 322.4,181.0 324.1,177.6 325.9,174.1 327.7,170.5 329.4,166.7 331.2,162.7 332.9,158.7 334.7,154.6 336.5,150.4 338.2,146.1 340.0,141.7 341.7,137.3 343.5,132.9 345.2,128.5 347.0,124.1 348.8,119.7 350.5,115.3 352.3,110.9 354.0,106.6 355.8,102.4 357.6,98.3 359.3,94.3 361.1,90.3 362.8,86.5 364.6,82.9 366.4,79.4 368.1,76.0 369.9,72.8 371.6,69.8 373.4,67.0 375.2,64.4 376.9,62.0 378.7,59.8 380.4,57.9 382.2,56.2 383.9,54.7 385.7,53.4 387.5,52.4 389.2,51.7 391.0,51.2 392.7,50.9 394.5,50.9 396.3,51.2 398.0,51.7 399.8,52.4 401.5,53.4 403.3,54.7 405.1,56.2 406.8,57.9 408.6,59.8 410.3,62.0 412.1,64.4 413.9,67.0 415.6,69.8 417.4,72.8 419.1,76.0 420.9,79.4 422.6,82.9 424.4,86.5 426.2,90.3 427.9,94.3 429.7,98.3 431.4,102.4 433.2,106.6 435.0,110.9 436.7,115.3 438.5,119.7 440.2,124.1 442.0,128.5\" stroke=\"#B43123\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.2\"></polyline><text fill=\"#B43123\" font-family=\"sans-serif\" font-size=\"16.89\" text-anchor=\"end\" x=\"411.0\" y=\"55.0\">f</text><text font-family=\"sans-serif\" font-size=\"16.16\" text-anchor=\"end\" x=\"440\" y=\"172.2\">x</text><text font-family=\"sans-serif\" font-size=\"16.16\" x=\"111.4\" y=\"37\">y</text></svg></span>",
     "traningsniva": 1,
     "arbetsinsats": 2,
@@ -16496,7 +16509,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": true,
     "familjNyckel": "kurvor_radianer__amplitud_period_och_medellinje_for_trigonometriska_funktioner",
-    "ledtrad": "<p>Skilj på hur högt grafen svänger, hur lång en svängning är och vilket y-värde den svänger kring.</p>",
+    "ledtrad": "<p>Vilken konstant bestämmer hur högt grafen svänger? Vilken bestämmer hur lång en svängning är?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Funktionen \\(f\\) ges av \\(f(x)=3\\sin(2x)-4\\). Vinkeln \\(x\\) mäts i radianer.</p>",
     "spelDelar": [{
@@ -16690,7 +16703,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": true,
     "familjNyckel": "kurvor_radianer__bestam_trigonometrisk_funktion_fran_graf_och_egenskaper",
-    "ledtrad": "<p>Avståndet mellan två maximipunkter är en period. Medellinjen ligger mitt emellan 5 och 1. Cosinus har sitt maximum där argumentet är 0, och det bestämmer c.</p>",
+    "ledtrad": "<p>Hur långt är det mellan två toppar? Vad ska parentesen vara lika med vid en topp på en cosinuskurva?</p>",
     "svarFormat": [
       "numeriskt",
       "numeriskt",
@@ -17049,7 +17062,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "kurvor_radianer__amplitud_period_och_medellinje_for_trigonometriska_funktioner",
-    "ledtrad": "<p>Amplituden är beloppet av faktorn framför sinus eller cosinus. Perioden är \\(2\\pi/k\\), och medellinjen är det konstanta tillägget.</p>",
+    "ledtrad": "<p>Kan en amplitud vara negativ? Hur långt måste \\(x\\) gå för att uttrycket i parentesen ska gå ett helt varv?</p>",
     "spelIntro": "<p>Ange funktionens amplitud, period och medellinje.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -17251,7 +17264,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "kurvor_radianer__bestam_trigonometrisk_funktion_fran_graf_och_egenskaper",
-    "ledtrad": "<p>Rita grafen och linjen \\(y=1{,}5\\) och läs av var grafen ligger över linjen.</p>",
+    "ledtrad": "<p>Hur ser du i en graf var \\(f(x)\\) är större än 1,5? Vilken linje kan du rita?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -17283,7 +17296,7 @@ window.BANKMATO2 = [
     "självrättning": false,
     "spel": false,
     "familjNyckel": "kurvor_radianer__skissa_trigonometriska_grafer",
-    "ledtrad": "<p>a) Räkna i figuren hur många gånger kurvan har skurit \\(x\\)-axeln fram till \\(P\\). b) \\(\\cos\\frac x4\\) har dubbelt så lång period som \\(\\cos\\frac x2\\).</p>",
+    "ledtrad": "<p>Hur många gånger har kurvan skurit \\(x\\)-axeln fram till \\(P\\)? Går \\(\\frac x4\\) långsammare eller snabbare än \\(\\frac x2\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -17405,7 +17418,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": true,
     "familjNyckel": "kurvor_radianer__amplitud_period_och_medellinje_for_trigonometriska_funktioner",
-    "ledtrad": "<p>Skilj på hur högt grafen svänger, hur lång en svängning är och vilket y-värde den svänger kring.</p>",
+    "ledtrad": "<p>Vilket tal bestämmer amplituden och vilket bestämmer perioden? Vad händer med grafen när 2 dras bort?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Funktionen \\(f\\) ges av \\(f(x)=4\\sin(3x)-2\\). Vinkeln \\(x\\) mäts i radianer.</p>",
     "spelDelar": [{
@@ -17485,7 +17498,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "kurvor_radianer__skriva_om_kombinationer_av_sinus_och_cosinus",
-    "ledtrad": "<p>Skriv uttrycket som \\(R\\sin(x-v)\\) med additionsformeln och jämför koefficienterna framför \\(\\sin x\\) och \\(\\cos x\\).</p>",
+    "ledtrad": "<p>Hur kan uttrycket skrivas som en enda sinusfunktion? För vilken vinkel är sinus som störst?</p>",
     "spel": false,
     "traningsniva": 4,
     "arbetsinsats": 3,
@@ -17518,7 +17531,7 @@ window.BANKMATO2 = [
     "tolerans": 0,
     "självrättning": true,
     "familjNyckel": "kurvor_radianer__skriva_om_kombinationer_av_sinus_och_cosinus",
-    "ledtrad": "<p>Skriv uttrycket som \\(R\\sin(x-v)\\). Utveckla med additionsformeln och jämför koefficienterna framför \\(\\sin x\\) och \\(\\cos x\\).</p>",
+    "ledtrad": "<p>Vad blir \\(R\\sin(x-v)\\) när du utvecklar det? Vad ska koefficienterna framför \\(\\sin x\\) och \\(\\cos x\\) vara?</p>",
     "svarFormat": "uttryck",
     "traningsniva": 3,
     "arbetsinsats": 2,
@@ -17616,7 +17629,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "kurvor_radianer__fasforskjutning_i_trigonometriska_funktioner",
-    "ledtrad": "<p>Skriv argumentet på formen \\(k(x-c)\\). Då är c förskjutningen i positiv x-riktning.</p>",
+    "ledtrad": "<p>Vilket värde på \\(x\\) gör parentesen till noll? Är det till höger eller till vänster om origo?</p>",
     "spelIntro": "<p>Ange fasförskjutningen i positiv x-riktning.</p>",
     "traningsniva": 3,
     "arbetsinsats": 3,
@@ -17651,7 +17664,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": true,
     "familjNyckel": "kurvor_radianer__bestam_trigonometrisk_funktion_fran_graf_och_egenskaper",
-    "ledtrad": "<p>Läs av största och minsta värdet för A och B och perioden för k.</p>",
+    "ledtrad": "<p>Vilka är det största och det minsta värdet? Hur många perioder ryms på \\(2\\pi\\)?</p>",
     "svarFormat": [
       "numeriskt",
       "numeriskt",
@@ -17870,7 +17883,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": true,
     "familjNyckel": "kurvor_radianer__bestam_trigonometrisk_funktion_fran_graf_och_egenskaper",
-    "ledtrad": "<p>Avståndet mellan två maximipunkter är perioden. Medellinjen ligger mitt emellan 7 och −1. Cosinus har sitt maximum där argumentet är 0.</p>",
+    "ledtrad": "<p>Hur lång är perioden enligt topparna? Var ligger mitten mellan 7 och −1?</p>",
     "svarFormat": [
       "numeriskt",
       "numeriskt",
@@ -18007,7 +18020,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": true,
     "familjNyckel": "kurvor_radianer__period_och_asymptoter_for_tangensfunktioner",
-    "ledtrad": "<p>Dividera tangens grundperiod π med koefficienten framför x.</p>",
+    "ledtrad": "<p>Hur lång är perioden för \\(\\tan x\\)? Hur långt måste \\(x\\) gå för att \\(\\frac x2\\) ska gå lika långt?</p>",
     "svarFormat": "uttryck",
     "traningsniva": 2,
     "arbetsinsats": 1,
@@ -18038,7 +18051,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "kurvor_radianer__trigonometriska_ekvationer_i_radianer",
-    "ledtrad": "<p>Isolera tangensuttrycket, använd tangensfunktionens grundlösning och lägg sedan till perioden \\(\\pi\\). Lös därefter ut \\(x\\).</p>",
+    "ledtrad": "<p>Vilken vinkel har tangensvärdet \\(\\sqrt3\\)? Hur ofta upprepas det, och vad händer när du delar med 2?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -18076,7 +18089,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": true,
     "familjNyckel": "kurvor_radianer__period_och_asymptoter_for_tangensfunktioner",
-    "ledtrad": "<p>Bestäm asymptoternas allmänna x-lägen och välj de två som ligger närmast 0, en på varje sida.</p>",
+    "ledtrad": "<p>För vilka vinklar är tangens inte definierad? Vilka två av asymptoterna ligger närmast \\(x=0\\)?</p>",
     "svarFormat": [
       "uttryck",
       "uttryck"
@@ -18130,7 +18143,7 @@ window.BANKMATO2 = [
       false
     ],
     "familjNyckel": "kurvor_radianer__period_och_asymptoter_for_tangensfunktioner",
-    "ledtrad": "<p>Perioden för \\(\\tan(kx)\\) är \\(\\pi/k\\). Asymptoterna ligger där argumentet är \\(\\pi/2+n\\pi\\). Talen framför och efter tangens påverkar inte asymptoterna.</p>",
+    "ledtrad": "<p>För vilka vinklar är \\(\\tan\\) inte definierad? Vad ska då uttrycket i parentesen vara?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Ange funktionens period och alla lodräta asymptoter.</p>",
     "spelDelar": [
@@ -18214,7 +18227,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "kurvor_radianer__bestam_trigonometrisk_funktion_fran_graf_och_egenskaper",
-    "ledtrad": "<p>Läs av \\(A\\) och \\(B\\) ur största och minsta värdet och \\(k\\) ur perioden. Leta sedan upp en punkt där grafen går uppåt genom medellinjen. Där är vinkeln \\(kx+v\\) ett helt antal varv, \\(2\\pi n\\).</p>",
+    "ledtrad": "<p>Vilka konstanter kan läsas av ur största och minsta värdet? Var passerar grafen medellinjen uppåt?</p>",
     "spel": false,
     "traningsniva": 4,
     "arbetsinsats": 3,
@@ -18249,7 +18262,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": true,
     "familjNyckel": "asinx_bcosx__skriva_om_kombinationer_av_sinus_och_cosinus",
-    "ledtrad": "<p>Skriv \\(5\\sin x-12\\cos x\\) som \\(R\\sin(x+v)\\). Uttrycket varierar då mellan \\(-R\\) och R.</p>",
+    "ledtrad": "<p>Mellan vilka värden kan \\(5\\sin x-12\\cos x\\) variera? Vad händer när 7 läggs till?</p>",
     "svarFormat": [
       "numeriskt",
       "numeriskt"
@@ -18292,7 +18305,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": true,
     "familjNyckel": "trig_problemlosning_2__tolka_och_bestamma_trigonometriska_modeller",
-    "ledtrad": "<p>För \\(a+b\\cos(c(t-d))\\) är största värdet \\(a+|b|\\), perioden \\(2\\pi/|c|\\) och en maxpunkt fås när cosinusargumentet är 0.</p>",
+    "ledtrad": "<p>Vilket värde har cosinus när vattnet står som högst? Vad ska parentesen då vara?</p>",
     "svarFormat": [
       "numeriskt",
       "numeriskt",
@@ -18339,7 +18352,7 @@ window.BANKMATO2 = [
     ],
     "självrättning": true,
     "familjNyckel": "kurvor_radianer__bestam_trigonometrisk_funktion_fran_graf_och_egenskaper",
-    "ledtrad": "<p>Rita grafen och linjen \\(y=2\\) och läs av de två första skärningspunkterna med positivt x.</p>",
+    "ledtrad": "<p>Var skär grafen linjen \\(y=2\\)? Vilka av skärningarna ligger till höger om origo?</p>",
     "svarsstruktur": "mängd",
     "svarFormat": [
       "numeriskt",
@@ -18490,7 +18503,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": true,
     "familjNyckel": "kurvor_radianer__skriva_om_kombinationer_av_sinus_och_cosinus",
-    "ledtrad": "<p>Skriv först om uttrycket som \\(R\\sin(x-\\varphi)\\). Då kan både amplituden och läget för maximum läsas av.</p>",
+    "ledtrad": "<p>Hur kan uttrycket skrivas som en enda sinusfunktion? För vilken vinkel är den som störst?</p>",
     "svarFormat": [
       "uttryck",
       "uttryck"
@@ -18507,7 +18520,7 @@ window.BANKMATO2 = [
         "etikett": "a",
         "fraga": "<p>Bestäm funktionens största möjliga värde.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv som \\(R\\sin(x-v)\\) med additionsformeln</p><div class=\"facit-matte\">\\[R\\cos v=1\\]</div><div class=\"facit-matte\">\\[R\\sin v=1\\]</div><div class=\"facit-matte\">\\[R=\\sqrt{1^2+1^2}=\\sqrt2\\]</div><div class=\"facit-matte\">\\[\\tan v=1\\quad\\Rightarrow\\quad v=\\frac\\pi4\\]</div><div class=\"facit-matte\">\\[f(x)=\\sqrt2\\sin\\left(x-\\frac\\pi4\\right)\\]</div></li><li><p class=\"facit-rubrik\">Sinus är störst 1</p><div class=\"facit-matte\">\\[\\sqrt2\\cdot1=\\sqrt2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det största värdet är \\(\\sqrt2\\).</p></div>",
-        "ledtrad": "<p>Skriv om summan till en enda sinusfunktion. Amplituden blir då det största möjliga absolutvärdet.</p>",
+        "ledtrad": "<p>Hur kan skillnaden skrivas som en enda sinusfunktion? Vad blir amplituden?</p>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 3,
@@ -18574,7 +18587,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": true,
     "familjNyckel": "kurvor_radianer__amplitud_period_och_medellinje_for_trigonometriska_funktioner",
-    "ledtrad": "<p>Amplituden är beloppet av faktorn framför sinus eller cosinus. Perioden är \\(2\\pi/k\\), och medellinjen är talet som läggs till.</p>",
+    "ledtrad": "<p>Vilket tal i varje formel ändrar höjden på svängningen, vilket ändrar längden och vilket flyttar grafen i höjdled?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Ange funktionens amplitud, period och medellinje.</p>",
     "spelDelar": [
@@ -18678,7 +18691,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": true,
     "familjNyckel": "kurvor_radianer__bestam_trigonometrisk_funktion_fran_graf_och_egenskaper",
-    "ledtrad": "<p>Amplituden är faktorn framför cosinus och perioden \\(2\\pi/k\\). Största och minsta värdet får du när cosinus är 1 respektive −1.</p>",
+    "ledtrad": "<p>Vilka värden kan cosinus variera mellan? Vad blir \\(f(x)\\) för vart och ett av dem?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>För funktionen \\(f\\) gäller att \\(f(x)=3\\cos(2x-\\pi)+1\\).</p>",
     "spelDelar": [
@@ -18837,7 +18850,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": true,
     "familjNyckel": "asinx_bcosx__skriva_om_kombinationer_av_sinus_och_cosinus",
-    "ledtrad": "<p>Använd att amplituden hos \\(a\\sin x+b\\cos x\\) är \\(\\sqrt{a^2+b^2}\\).</p>",
+    "ledtrad": "<p>Hur hör amplituden ihop med koefficienterna framför \\(\\sin x\\) och \\(\\cos x\\)? Vilken ekvation får du för \\(a\\)?</p>",
     "svarFormat": "numeriskt",
     "traningsniva": 3,
     "arbetsinsats": 2,
@@ -18868,7 +18881,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": true,
     "familjNyckel": "asinx_bcosx__skriva_om_kombinationer_av_sinus_och_cosinus",
-    "ledtrad": "<p>Utveckla \\(R\\sin(x-v)\\) och jämför tecknet framför cosinustermen.</p>",
+    "ledtrad": "<p>Vad blir \\(R\\sin(x-v)\\) när du utvecklar det? Vilket tecken får cosinustermen?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -18981,7 +18994,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "kurvor_radianer__skriva_om_kombinationer_av_sinus_och_cosinus",
-    "ledtrad": "<p>Utveckla \\(R\\sin(x+v)\\) med additionsformeln och jämför med \\(\\sqrt3\\sin x+\\cos x\\).</p>",
+    "ledtrad": "<p>Vad blir \\(R\\sin(x+v)\\) när du utvecklar det? Hur stort kan sinus som mest vara?</p>",
     "spelIntro": "<p>Uttrycket är</p><p>\\[E(x)=\\sqrt3\\sin x+\\cos x.\\]</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
@@ -19101,7 +19114,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": true,
     "familjNyckel": "kurvor_radianer__fasforskjutning_i_trigonometriska_funktioner",
-    "ledtrad": "<p>Faktorisera koefficienten framför x innan du läser av fasen.</p>",
+    "ledtrad": "<p>Vad får du om du bryter ut 2 i parentesen? För vilket \\(x\\) är parentesen noll?</p>",
     "svarFormat": "uttryck",
     "traningsniva": 2,
     "arbetsinsats": 2,
@@ -19132,7 +19145,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": true,
     "familjNyckel": "kurvor_radianer__fasforskjutning_i_trigonometriska_funktioner",
-    "ledtrad": "<p>Cosinus har sitt maximum där argumentet är 0 eller en multipel av \\(2\\pi\\).</p>",
+    "ledtrad": "<p>För vilka vinklar är cosinus som störst? Vad blir parentesen när \\(x=\\frac\\pi8\\)?</p>",
     "svarFormat": "uttryck",
     "traningsniva": 3,
     "arbetsinsats": 2,
@@ -19194,7 +19207,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "kurvor_radianer__fasforskjutning_i_trigonometriska_funktioner",
-    "ledtrad": "<p>Sinus passerar medellinjen uppåt där argumentet är 0. Skriv funktionen som \\(A\\sin(x-c)+B\\).</p>",
+    "ledtrad": "<p>Vilket värde ska parentesen ha där en sinuskurva passerar medellinjen uppåt? Vilka tal ger amplituden och medellinjen?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -19319,7 +19332,7 @@ window.BANKMATO2 = [
     "tolerans": 0,
     "självrättning": true,
     "familjNyckel": "kurvor_radianer__period_och_asymptoter_for_tangensfunktioner",
-    "ledtrad": "<p>Perioden för \\(\\tan(bx)\\) är \\(\\pi/b\\).</p>",
+    "ledtrad": "<p>Hur lång är perioden för \\(\\tan x\\)? Vad ska den delas med för att bli \\(\\frac\\pi4\\)?</p>",
     "svarFormat": "numeriskt",
     "traningsniva": 2,
     "arbetsinsats": 2,
@@ -19435,7 +19448,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "kurvor_radianer__period_och_asymptoter_for_tangensfunktioner",
-    "ledtrad": "<p>Perioden för \\(\\tan(kx)\\) är \\(\\pi/k\\). Asymptoterna ligger där argumentet är \\(\\pm\\pi/2\\).</p>",
+    "ledtrad": "<p>Hur långt måste \\(x\\) gå för att vinkeln ska öka med \\(\\pi\\)? För vilka vinklar är tangens inte definierad?</p>",
     "spelIntro": "<p>Studera tangensfunktionerna \\(y=\\tan x\\), \\(y=\\tan(2x)\\), \\(y=\\tan(3x)\\) och \\(y=\\tan(x/2)\\).</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -19467,7 +19480,7 @@ window.BANKMATO2 = [
     "tolerans": 0,
     "självrättning": true,
     "familjNyckel": "kurvor_radianer__period_och_asymptoter_for_tangensfunktioner",
-    "ledtrad": "<p>Modellen blir odefinierad där tangens har en asymptot, alltså där argumentet är \\(\\pi/2\\).</p>",
+    "ledtrad": "<p>För vilken vinkel är tangens inte definierad? Vilket \\(t\\) ger den vinkeln?</p>",
     "svarFormat": "numeriskt",
     "traningsniva": 3,
     "arbetsinsats": 2,
@@ -19499,7 +19512,7 @@ window.BANKMATO2 = [
     "självrättning": false,
     "spel": false,
     "familjNyckel": "kurvor_radianer__skissa_trigonometriska_grafer",
-    "ledtrad": "<p>Faktorn 2 framför x halverar perioden. Markera var en hel period slutar och var maximum och minimum ligger.</p>",
+    "ledtrad": "<p>Hur lång blir en period när \\(x\\) multipliceras med 2? Var på den ligger topp, dal och nollställen?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -19530,7 +19543,7 @@ window.BANKMATO2 = [
     "självrättning": false,
     "spel": false,
     "familjNyckel": "kurvor_radianer__skissa_trigonometriska_grafer",
-    "ledtrad": "<p>Faktorn \\(1/2\\) framför x dubblar perioden till \\(4\\pi\\). Markera var maximum, nollställen och minimum ligger.</p>",
+    "ledtrad": "<p>Hur långt måste \\(x\\) gå för att \\(\\frac x2\\) ska gå ett helt varv? Var börjar en cosinuskurva?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -19561,7 +19574,7 @@ window.BANKMATO2 = [
     "självrättning": false,
     "spel": false,
     "familjNyckel": "kurvor_radianer__skissa_trigonometriska_grafer",
-    "ledtrad": "<p>Faktorn 2 framför sinus dubblar amplituden. Perioden är fortfarande \\(2\\pi\\).</p>",
+    "ledtrad": "<p>Vad händer med varje y-värde när sinus multipliceras med 2? Ändras perioden?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -19592,7 +19605,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "kurvor_radianer__bestam_trigonometrisk_funktion_fran_graf_och_egenskaper",
-    "ledtrad": "<p>Skärningspunkterna går inte att räkna fram för hand. Rita båda graferna och läs av alla skärningar för \\(0\\le x\\le12\\).</p>",
+    "ledtrad": "<p>Går ekvationen \\(f(x)=g(x)\\) att lösa för hand? Hur många gånger skär graferna varandra i intervallet?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -19654,7 +19667,7 @@ window.BANKMATO2 = [
     "självrättning": false,
     "spel": false,
     "familjNyckel": "kurvor_radianer__skissa_trigonometriska_grafer",
-    "ledtrad": "<p>Minus \\(\\pi/3\\) inne i parentesen flyttar sinuskurvan \\(\\pi/3\\) åt höger.</p>",
+    "ledtrad": "<p>För vilket \\(x\\) är parentesen noll? Åt vilket håll har sinuskurvan då flyttats?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -19685,7 +19698,7 @@ window.BANKMATO2 = [
     "självrättning": false,
     "spel": false,
     "familjNyckel": "kurvor_radianer__skissa_trigonometriska_grafer",
-    "ledtrad": "<p>Minustecknet speglar kurvan i x-axeln, och faktorn 2 framför x halverar perioden.</p>",
+    "ledtrad": "<p>Var börjar kurvan när det står ett minustecken framför? Hur många perioder ryms på \\(2\\pi\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -19716,7 +19729,7 @@ window.BANKMATO2 = [
     "självrättning": false,
     "spel": false,
     "familjNyckel": "kurvor_radianer__skissa_trigonometriska_grafer",
-    "ledtrad": "<p>Bestäm period, amplitud och medellinje ur formeln innan du ritar.</p>",
+    "ledtrad": "<p>Var ligger medellinjen? Hur högt svänger kurvan, och hur lång är en period?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -19778,7 +19791,7 @@ window.BANKMATO2 = [
     "självrättning": false,
     "spel": false,
     "familjNyckel": "kurvor_radianer__skissa_trigonometriska_grafer",
-    "ledtrad": "<p>Faktorn 2 framför x halverar perioden, så kurvan hinner två hela perioder på \\(0\\le x\\le2\\pi\\).</p>",
+    "ledtrad": "<p>Hur många hela perioder av \\(\\sin(2x)\\) ryms där den streckade kurvan har en? Ändras höjden?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -19809,7 +19822,7 @@ window.BANKMATO2 = [
     "självrättning": false,
     "spel": false,
     "familjNyckel": "kurvor_radianer__skissa_trigonometriska_grafer",
-    "ledtrad": "<p>Faktorn \\(1/2\\) framför x dubblar perioden.</p>",
+    "ledtrad": "<p>Är \\(\\cos\\frac x2\\) snabbare eller långsammare än den streckade kurvan? Var hamnar det första nollstället?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -19871,7 +19884,7 @@ window.BANKMATO2 = [
     "självrättning": false,
     "spel": false,
     "familjNyckel": "kurvor_radianer__skissa_trigonometriska_grafer",
-    "ledtrad": "<p>Faktorn 3 ger amplituden 3, och −1 flyttar kurvan ett steg nedåt.</p>",
+    "ledtrad": "<p>Vilket tal ger amplituden? Vad händer med hela kurvan när 1 dras bort?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -19995,7 +20008,7 @@ window.BANKMATO2 = [
     "självrättning": false,
     "spel": false,
     "familjNyckel": "kurvor_radianer__skissa_trigonometriska_grafer",
-    "ledtrad": "<p>Minustecknet gör att kurvan börjar i ett minimum. Faktorn 2 framför x halverar perioden.</p>",
+    "ledtrad": "<p>Börjar kurvan i en topp eller i en dal? Hur lång är perioden, och var ligger medellinjen?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -20090,7 +20103,7 @@ window.BANKMATO2 = [
     "självrättning": false,
     "spel": false,
     "familjNyckel": "kurvor_radianer__skissa_trigonometriska_grafer",
-    "ledtrad": "<p>Minus \\(\\pi/2\\) inne i parentesen flyttar kurvan \\(\\pi/2\\) åt höger. Amplituden är 3.</p>",
+    "ledtrad": "<p>Åt vilket håll flyttas kurvan? Vilka blir det största och det minsta värdet?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -20152,7 +20165,7 @@ window.BANKMATO2 = [
     "självrättning": false,
     "spel": false,
     "familjNyckel": "kurvor_radianer__skissa_trigonometriska_grafer",
-    "ledtrad": "<p>Faktorn \\(1/2\\) framför x gör perioden \\(4\\pi\\). Rita minst så långt.</p>",
+    "ledtrad": "<p>Hur långt måste \\(x\\) gå för att \\(\\frac x2\\) ska gå ett helt varv? Räcker koordinatsystemet till det?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -20183,7 +20196,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "kurvor_radianer__skriva_om_kombinationer_av_sinus_och_cosinus",
-    "ledtrad": "<p>Uttrycket går inte att skriva som en enda sinusfunktion, eftersom vinklarna är x och 1,7x. Rita grafen och läs av den högsta punkten.</p>",
+    "ledtrad": "<p>Kan uttrycket skrivas som en enda sinusfunktion när vinklarna är olika? Var ligger grafens högsta punkt?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -20214,7 +20227,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": true,
     "familjNyckel": "kurvor_radianer__skriva_om_kombinationer_av_sinus_och_cosinus",
-    "ledtrad": "<p>Skriv \\(y_1+y_2\\) som \\(R\\sin(x+v)\\). Jämför koefficienterna framför \\(\\sin x\\) och \\(\\cos x\\).</p>",
+    "ledtrad": "<p>Vad blir \\(R\\sin(x+v)\\) när du utvecklar det? Vad ska koefficienterna framför \\(\\sin x\\) och \\(\\cos x\\) vara?</p>",
     "svarFormat": "uttryck",
     "traningsniva": 3,
     "arbetsinsats": 2,
@@ -20338,7 +20351,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "kurvor_radianer__bestam_trigonometrisk_funktion_fran_graf_och_egenskaper",
-    "ledtrad": "<p>a är halva skillnaden mellan största och minsta värdet, och d ligger mitt emellan. b bestäms av perioden.</p>",
+    "ledtrad": "<p>Hur stor är halva skillnaden mellan största och minsta värdet? Var ligger mitten mellan dem?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -20401,7 +20414,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "kurvor_radianer__bestam_trigonometrisk_funktion_fran_graf_och_egenskaper",
-    "ledtrad": "<p>a är amplituden. Perioden \\(2\\pi/b\\) ska vara \\(\\pi/2\\).</p>",
+    "ledtrad": "<p>Vilken av konstanterna är amplituden? Hur många perioder ryms på \\(2\\pi\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -20432,7 +20445,7 @@ window.BANKMATO2 = [
     "självrättning": false,
     "spel": false,
     "familjNyckel": "kurvor_radianer__skissa_trigonometriska_grafer",
-    "ledtrad": "<p>Faktorn 2 framför x halverar perioden. Största och minsta värdet får du när cosinus är 1 respektive −1.</p>",
+    "ledtrad": "<p>Vilka är det största och det minsta värdet när cosinus går mellan −1 och 1? Hur många perioder ryms på \\(2\\pi\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -20543,7 +20556,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "kurvor_radianer__amplitud_period_och_medellinje_for_trigonometriska_funktioner",
-    "ledtrad": "<p>Amplituden är faktorn framför sinus, perioden \\(2\\pi/k\\) och medellinjen talet som läggs till. Största och minsta värdet ligger en amplitud från medellinjen.</p>",
+    "ledtrad": "<p>Vilken konstant hör till var och en av egenskaperna? Hur långt från medellinjen ligger toppen?</p>",
     "spelIntro": "<p>För funktionen \\(f\\) gäller att \\(f(x)=3\\sin(2x-\\pi/2)-1\\).</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -20605,7 +20618,7 @@ window.BANKMATO2 = [
     "självrättning": false,
     "spel": false,
     "familjNyckel": "kurvor_radianer__skissa_trigonometriska_grafer",
-    "ledtrad": "<p>Faktorn 2 framför sinus dubblar avståndet till x-axeln i varje punkt. Nollställena ligger kvar.</p>",
+    "ledtrad": "<p>Vad händer med y-värdet i varje punkt på den inritade kurvan? Vad händer där värdet är noll?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -20636,7 +20649,7 @@ window.BANKMATO2 = [
     "självrättning": false,
     "spel": false,
     "familjNyckel": "kurvor_radianer__skissa_trigonometriska_grafer",
-    "ledtrad": "<p>Faktorn 2 framför x halverar perioden, så kurvan hinner två hela perioder på \\(0\\le x\\le2\\pi\\).</p>",
+    "ledtrad": "<p>Var börjar en cosinuskurva? Hur många gånger hinner den svänga på \\(2\\pi\\) när vinkeln är \\(2x\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -20747,7 +20760,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "kurvor_radianer__amplitud_period_och_medellinje_for_trigonometriska_funktioner",
-    "ledtrad": "<p>Amplituden är beloppet av −2. Perioden är \\(2\\pi/3\\). Största och minsta värdet ligger en amplitud från medellinjen.</p>",
+    "ledtrad": "<p>Kan amplituden vara negativ? Vilket värde har cosinus när \\(f(x)\\) är som störst?</p>",
     "spelIntro": "<p>För funktionen \\(f\\) gäller att \\(f(x)=-2\\cos(3x)+4\\).</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -21407,7 +21420,7 @@ window.BANKMATO2 = [
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Uttryck rotationen i radianmått.</p>",
     "familjNyckel": "radianbegreppet__omvandling_mellan_grader_och_radianer",
-    "ledtrad": "<p>Utgå från att ett helt varv är \\(2\\pi\\) rad och ta rätt andel av ett varv.</p>",
+    "ledtrad": "<p>Hur många radianer är ett helt varv? Hur stor del av varvet är det?</p>",
     "spelDelar": [
       {
         "etikett": "a",
@@ -21471,7 +21484,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "uttryck",
     "familjNyckel": "radianbegreppet__omvandling_mellan_grader_och_radianer",
-    "ledtrad": "<p>Multiplicera gradtalet med \\(\\pi/180\\).</p>",
+    "ledtrad": "<p>Hur många radianer är \\(180^\\circ\\)? Hur stor del av det är \\(150^\\circ\\)?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "omrTidigare": [
@@ -21998,7 +22011,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "grader",
     "familjNyckel": "radianbegreppet__omvandling_mellan_grader_och_radianer",
-    "ledtrad": "<p>Multiplicera med \\(180/\\pi\\).</p>",
+    "ledtrad": "<p>Hur många grader är \\(\\pi\\) radianer? Vad är tre fjärdedelar av det?</p>",
     "svarEnhet": "°",
     "traningsniva": 1,
     "arbetsinsats": 1,
@@ -22120,7 +22133,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "uttryck",
     "familjNyckel": "radianbegreppet__omvandling_mellan_grader_och_radianer",
-    "ledtrad": "<p>Multiplicera gradtalet med \\(\\pi/180\\).</p>",
+    "ledtrad": "<p>Hur många radianer är \\(180^\\circ\\)? Hur kan \\(\\frac{75}{180}\\) förkortas?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "omrTidigare": [
@@ -22473,7 +22486,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "familjNyckel": "radianbegreppet__omvandling_mellan_grader_och_radianer",
-    "ledtrad": "<p>Dela den totala vinkeln med \\(2\\pi\\).</p>",
+    "ledtrad": "<p>Hur många radianer är ett helt varv? Hur många sådana ryms i \\(5\\pi\\)?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "omrTidigare": [
@@ -24134,7 +24147,7 @@ window.BANKMATO2 = [
       "procedur"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Ett helt varv är \\(2\\pi\\) radianer.</p>",
+    "ledtrad": "<p>Hur stor del av ett varv är \\(180^\\circ\\)? Hur många radianer är hela varvet?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -24295,7 +24308,7 @@ window.BANKMATO2 = [
     ],
     "svarFormat": "grader",
     "svarEnhet": "°",
-    "ledtrad": "<p>Byt \\(\\pi\\) mot \\(180^\\circ\\).</p>",
+    "ledtrad": "<p>Hur många grader motsvarar \\(\\pi\\) radianer?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -24328,7 +24341,7 @@ window.BANKMATO2 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "cm²",
-    "ledtrad": "<p>Sektorns area är \\(\\frac{r^2v}{2}\\) när \\(v\\) är i radianer.</p>",
+    "ledtrad": "<p>Hur stor del av hela cirkeln är sektorn när vinkeln är 1 radian?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -24635,7 +24648,7 @@ window.BANKMATO2 = [
         "t": "<p>Omvandla mellan grader och radianer.</p><p>Omvandla \\(165^\\circ\\) till radianer.</p>",
         "kgInstruktion": "Svara exakt.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från grader till radianer: multiplicera med \\(\\frac{\\pi}{180^\\circ}\\)</p><div class=\"facit-matte\">\\[165^\\circ\\cdot\\frac{\\pi}{180^\\circ}=\\frac{11\\pi}{12}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{11\\pi}{12}\\) rad.</p></div>",
-        "ledtrad": "<p>Multiplicera med \\(\\dfrac{\\pi}{180^\\circ}\\) och förkorta.</p>",
+        "ledtrad": "<p>Hur stor del av \\(180^\\circ\\) är vinkeln? Går bråket att förkorta?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
@@ -24647,7 +24660,7 @@ window.BANKMATO2 = [
         "t": "<p>Omvandla mellan grader och radianer.</p><p>Omvandla \\(-110^\\circ\\) till radianer.</p>",
         "kgInstruktion": "Svara exakt.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från grader till radianer: multiplicera med \\(\\frac{\\pi}{180^\\circ}\\)</p><div class=\"facit-matte\">\\[-110^\\circ\\cdot\\frac{\\pi}{180^\\circ}=-\\frac{11\\pi}{18}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-\\frac{11\\pi}{18}\\) rad.</p></div>",
-        "ledtrad": "<p>Multiplicera med \\(\\dfrac{\\pi}{180^\\circ}\\).</p>",
+        "ledtrad": "<p>Hur stor del av \\(180^\\circ\\) är \\(110^\\circ\\)? Vad händer med tecknet?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
@@ -24659,7 +24672,7 @@ window.BANKMATO2 = [
         "t": "<p>Omvandla mellan grader och radianer.</p><p>Omvandla \\(\\dfrac{5\\pi}{12}\\) radianer till grader.</p>",
         "kgInstruktion": "Svara exakt.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från radianer till grader: multiplicera med \\(\\frac{180^\\circ}{\\pi}\\)</p><div class=\"facit-matte\">\\[\\frac{5\\pi}{12}\\cdot\\frac{180^\\circ}{\\pi}=75^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(75^\\circ\\).</p></div>",
-        "ledtrad": "<p>Multiplicera med \\(\\dfrac{180^\\circ}{\\pi}\\).</p>",
+        "ledtrad": "<p>Hur många grader är \\(\\pi\\) radianer? Vad är en tolftedel av det?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
@@ -24671,7 +24684,7 @@ window.BANKMATO2 = [
         "t": "<p>Omvandla mellan grader och radianer.</p><p>Omvandla \\(-\\dfrac{33\\pi}{4}\\) radianer till grader.</p>",
         "kgInstruktion": "Svara exakt.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från radianer till grader: multiplicera med \\(\\frac{180^\\circ}{\\pi}\\)</p><div class=\"facit-matte\">\\[-\\frac{33\\pi}{4}\\cdot\\frac{180^\\circ}{\\pi}=-1485^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-1485^\\circ\\).</p></div>",
-        "ledtrad": "<p>Multiplicera med \\(\\dfrac{180^\\circ}{\\pi}\\).</p>",
+        "ledtrad": "<p>Hur många grader är \\(\\frac\\pi4\\) radianer? Vad händer med tecknet?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
@@ -24791,7 +24804,7 @@ window.BANKMATO2 = [
     "rättSvar": 16,
     "tolerans": 0,
     "självrättning": true,
-    "ledtrad": "<p>Största värdet är medellinjen plus amplituden och minsta värdet medellinjen minus amplituden.</p>",
+    "ledtrad": "<p>Vilket är det största värde sinus kan ha? Vad blir \\(f(t)\\) då?</p>",
     "svarFormat": "numeriskt",
     "traningsniva": 1,
     "arbetsinsats": 1,
@@ -24892,7 +24905,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "familjNyckel": "trig_problemlosning_2__tolka_och_bestamma_trigonometriska_modeller",
-    "ledtrad": "<p>Minsta värdet är medellinjen minus amplituden.</p>",
+    "ledtrad": "<p>Vilket är det minsta värde sinus kan ha? Vad blir \\(f(t)\\) då?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "omrTidigare": [
@@ -24956,7 +24969,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "familjNyckel": "trig_problemlosning_2__tolka_och_bestamma_trigonometriska_modeller",
-    "ledtrad": "<p>Jämför med standardformen \\(\\sin(2\\pi t/T)\\).</p>",
+    "ledtrad": "<p>Hur stort måste \\(t\\) vara för att vinkeln ska ha ökat med \\(2\\pi\\)?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "omrTidigare": [
@@ -25134,7 +25147,7 @@ window.BANKMATO2 = [
       false
     ],
     "familjNyckel": "trig_problemlosning_2__tolka_och_bestamma_trigonometriska_modeller",
-    "ledtrad": "<p>Läs av största och minsta värde, perioden och var ett maximum ligger. Cosinus har sitt maximum där argumentet är 0.</p>",
+    "ledtrad": "<p>Hur högt når sensorn som mest och som minst? Vad ska cosinus vara när höjden är 9?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>En sensors höjd över ett golv varierar periodiskt. Grafen visar hur höjden varierar.</p><span class=\"fig\"><svg preserveAspectRatio=\"xMidYMid meet\" width=\"520\" height=\"300\" viewBox=\"0 0 520 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Periodisk cosinuskurva med maximum 11 vid t 2, minimum 3 vid t 8 och nästa maximum vid t 14, samt streckad linje y lika med 9\">\n<rect x=\"1\" y=\"1\" width=\"518\" height=\"298\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/>\n<g stroke=\"#E3E7EB\" stroke-width=\"1\"><line x1=\"60\" y1=\"40\" x2=\"60\" y2=\"250\"/><line x1=\"110\" y1=\"40\" x2=\"110\" y2=\"250\"/><line x1=\"160\" y1=\"40\" x2=\"160\" y2=\"250\"/><line x1=\"210\" y1=\"40\" x2=\"210\" y2=\"250\"/><line x1=\"260\" y1=\"40\" x2=\"260\" y2=\"250\"/><line x1=\"310\" y1=\"40\" x2=\"310\" y2=\"250\"/><line x1=\"360\" y1=\"40\" x2=\"360\" y2=\"250\"/><line x1=\"410\" y1=\"40\" x2=\"410\" y2=\"250\"/><line x1=\"460\" y1=\"40\" x2=\"460\" y2=\"250\"/><line x1=\"55\" y1=\"197\" x2=\"465\" y2=\"197\"/><line x1=\"55\" y1=\"165\" x2=\"465\" y2=\"165\"/><line x1=\"55\" y1=\"133\" x2=\"465\" y2=\"133\"/><line x1=\"55\" y1=\"101\" x2=\"465\" y2=\"101\"/><line x1=\"55\" y1=\"69\" x2=\"465\" y2=\"69\"/></g>\n<line x1=\"55\" y1=\"245\" x2=\"475\" y2=\"245\" stroke=\"#2B2527\" stroke-width=\"1.7\"/><path d=\"M475 245 l-9 -5 v10 z\" fill=\"#2B2527\"/>\n<line x1=\"60\" y1=\"258\" x2=\"60\" y2=\"30\" stroke=\"#2B2527\" stroke-width=\"1.7\"/><path d=\"M60 30 l-5 9 h10 z\" fill=\"#2B2527\"/>\n<line x1=\"60\" y1=\"101\" x2=\"460\" y2=\"101\" stroke=\"#8A8F96\" stroke-width=\"1.4\" stroke-dasharray=\"6 5\"/>\n<polyline points=\"60.0,101.0 62.5,98.1 65.0,95.4 67.5,92.7 70.0,90.2 72.5,87.7 75.0,85.4 77.5,83.3 80.0,81.2 82.5,79.3 85.0,77.6 87.5,76.0 90.0,74.5 92.5,73.3 95.0,72.1 97.5,71.2 100.0,70.4 102.5,69.8 105.0,69.4 107.5,69.1 110.0,69.0 112.5,69.1 115.0,69.4 117.5,69.8 120.0,70.4 122.5,71.2 125.0,72.1 127.5,73.3 130.0,74.5 132.5,76.0 135.0,77.6 137.5,79.3 140.0,81.2 142.5,83.3 145.0,85.4 147.5,87.7 150.0,90.2 152.5,92.7 155.0,95.4 157.5,98.1 160.0,101.0 162.5,103.9 165.0,107.0 167.5,110.1 170.0,113.2 172.5,116.4 175.0,119.7 177.5,123.0 180.0,126.3 182.5,129.7 185.0,133.0 187.5,136.3 190.0,139.7 192.5,143.0 195.0,146.3 197.5,149.6 200.0,152.8 202.5,155.9 205.0,159.0 207.5,162.1 210.0,165.0 212.5,167.9 215.0,170.6 217.5,173.3 220.0,175.8 222.5,178.3 225.0,180.6 227.5,182.7 230.0,184.8 232.5,186.7 235.0,188.4 237.5,190.0 240.0,191.5 242.5,192.7 245.0,193.9 247.5,194.8 250.0,195.6 252.5,196.2 255.0,196.6 257.5,196.9 260.0,197.0 262.5,196.9 265.0,196.6 267.5,196.2 270.0,195.6 272.5,194.8 275.0,193.9 277.5,192.7 280.0,191.5 282.5,190.0 285.0,188.4 287.5,186.7 290.0,184.8 292.5,182.7 295.0,180.6 297.5,178.3 300.0,175.8 302.5,173.3 305.0,170.6 307.5,167.9 310.0,165.0 312.5,162.1 315.0,159.0 317.5,155.9 320.0,152.8 322.5,149.6 325.0,146.3 327.5,143.0 330.0,139.7 332.5,136.3 335.0,133.0 337.5,129.7 340.0,126.3 342.5,123.0 345.0,119.7 347.5,116.4 350.0,113.2 352.5,110.1 355.0,107.0 357.5,103.9 360.0,101.0 362.5,98.1 365.0,95.4 367.5,92.7 370.0,90.2 372.5,87.7 375.0,85.4 377.5,83.3 380.0,81.2 382.5,79.3 385.0,77.6 387.5,76.0 390.0,74.5 392.5,73.3 395.0,72.1 397.5,71.2 400.0,70.4 402.5,69.8 405.0,69.4 407.5,69.1 410.0,69.0 412.5,69.1 415.0,69.4 417.5,69.8 420.0,70.4 422.5,71.2 425.0,72.1 427.5,73.3 430.0,74.5 432.5,76.0 435.0,77.6 437.5,79.3 440.0,81.2 442.5,83.3 445.0,85.4 447.5,87.7 450.0,90.2 452.5,92.7 455.0,95.4 457.5,98.1 460.0,101.0\" fill=\"none\" stroke=\"#B43123\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<g fill=\"#B43123\"><circle cx=\"110\" cy=\"69\" r=\"4\"/><circle cx=\"260\" cy=\"197\" r=\"4\"/><circle cx=\"410\" cy=\"69\" r=\"4\"/></g>\n<text x=\"480\" y=\"249\" font-family=\"sans-serif\" font-size=\"17.06\" fill=\"#2B2527\">t (h)</text><text x=\"68\" y=\"32\" font-family=\"sans-serif\" font-size=\"17.06\" fill=\"#2B2527\">h</text>\n<text x=\"110\" y=\"272\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"17.06\" fill=\"#50494B\">2</text><text x=\"260\" y=\"272\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"17.06\" fill=\"#50494B\">8</text><text x=\"410\" y=\"272\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"17.06\" fill=\"#50494B\">14</text>\n<text x=\"43\" y=\"201\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"17.06\" fill=\"#50494B\">3</text><text x=\"43\" y=\"105\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"17.06\" fill=\"#50494B\">9</text><text x=\"43\" y=\"73\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"17.06\" fill=\"#50494B\">11</text>\n</svg></span>",
     "spelDelar": [
@@ -25225,7 +25238,7 @@ window.BANKMATO2 = [
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>En periodisk storhet modelleras av \\(f(t)=25+5\\sin(2\\pi t/14)\\).</p>",
     "familjNyckel": "trig_problemlosning_2__tolka_och_bestamma_trigonometriska_modeller",
-    "ledtrad": "<p>I formen \\(D+A\\sin(\\ldots)\\) är \\(D\\) medellinjen och \\(|A|\\) amplituden.</p>",
+    "ledtrad": "<p>Vilket värde svänger grafen kring? Hur långt därifrån når den som mest?</p>",
     "spelDelar": [
       {
         "etikett": "a",
@@ -25278,7 +25291,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "familjNyckel": "trig_problemlosning_2__tidpunkter_och_intervall_i_trigonometriska_modeller",
-    "ledtrad": "<p>Rita grafen och den vågräta linjen. Läs av eller räkna ut skärningspunkterna och se var grafen ligger över linjen. Dela den tid bojen är över 2,20 m med perioden.</p>",
+    "ledtrad": "<p>När är höjden precis 2,20 m? Hur lång tid är bojen över den höjden innan den passerar den igen?</p>",
     "traningsniva": 4,
     "arbetsinsats": 3,
     "omrTidigare": [
@@ -25327,7 +25340,7 @@ window.BANKMATO2 = [
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>En periodisk storhet modelleras av \\(f(t)=8+2\\sin(2\\pi t/5)\\).</p>",
     "familjNyckel": "trig_problemlosning_2__tolka_och_bestamma_trigonometriska_modeller",
-    "ledtrad": "<p>Använd medellinjen 8 och amplituden 2.</p>",
+    "ledtrad": "<p>Mellan vilka värden varierar sinus? Vad blir \\(f(t)\\) för vart och ett av dem?</p>",
     "spelDelar": [
       {
         "etikett": "a",
@@ -25387,7 +25400,7 @@ window.BANKMATO2 = [
       false
     ],
     "familjNyckel": "trig_problemlosning_2__tidpunkter_och_intervall_i_trigonometriska_modeller",
-    "ledtrad": "<p>Medelhöjden är lägsta punkten plus radien. Gondolen startar på medelhöjd uppåt, så en sinusmodell passar.</p>",
+    "ledtrad": "<p>Hur högt över marken ligger hjulets mitt? Var i svängningen befinner sig gondolen när tiden startar?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Ett pariserhjul har diametern 32 m och dess lägsta punkt ligger 3 m över marken. Ett varv tar 40 s. Vid \\(t=0\\) befinner sig en gondol på medelhöjd och är på väg uppåt.</p><span class=\"fig\"><svg preserveAspectRatio=\"xMidYMid meet\" width=\"430\" height=\"285\" viewBox=\"0 0 430 285\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Pariserhjul med diameter 32 meter och lägsta punkt 3 meter över marken\">\n<rect x=\"1\" y=\"1\" width=\"428\" height=\"283\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/>\n<line x1=\"45\" y1=\"248\" x2=\"390\" y2=\"248\" stroke=\"#2B2527\" stroke-width=\"2\"/>\n<circle cx=\"210\" cy=\"135\" r=\"82\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"2.2\"/>\n<line x1=\"210\" y1=\"135\" x2=\"210\" y2=\"217\" stroke=\"#5C575E\"/><line x1=\"210\" y1=\"135\" x2=\"292\" y2=\"135\" stroke=\"#5C575E\"/><line x1=\"210\" y1=\"135\" x2=\"210\" y2=\"53\" stroke=\"#5C575E\"/>\n<circle cx=\"292\" cy=\"135\" r=\"7\" fill=\"#268FA3\"/><text x=\"305\" y=\"139\" font-family=\"sans-serif\" font-size=\"14.11\">gondol vid t=0</text>\n<line x1=\"120\" y1=\"53\" x2=\"120\" y2=\"217\" stroke=\"#B43123\"/><line x1=\"114\" y1=\"53\" x2=\"126\" y2=\"53\" stroke=\"#B43123\"/><line x1=\"114\" y1=\"217\" x2=\"126\" y2=\"217\" stroke=\"#B43123\"/><text x=\"93\" y=\"139\" font-family=\"sans-serif\" font-size=\"14.11\" fill=\"#B43123\">32 m</text>\n<line x1=\"330\" y1=\"217\" x2=\"330\" y2=\"248\" stroke=\"#268FA3\"/><line x1=\"324\" y1=\"217\" x2=\"336\" y2=\"217\" stroke=\"#268FA3\"/><line x1=\"324\" y1=\"248\" x2=\"336\" y2=\"248\" stroke=\"#268FA3\"/><text x=\"342\" y=\"236\" font-family=\"sans-serif\" font-size=\"14.11\" fill=\"#268FA3\">3 m</text>\n</svg></span>",
     "spelDelar": [
@@ -25532,7 +25545,7 @@ window.BANKMATO2 = [
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Vattennivån vid en kaj modelleras av \\(h(t)=6+5\\cos\\left(\\frac{\\pi t}{6}\\right)\\), där \\(h\\) mäts i meter och \\(t\\) i timmar.</p>",
     "familjNyckel": "trig_problemlosning_2__tolka_och_bestamma_trigonometriska_modeller",
-    "ledtrad": "<p>I a) räcker amplituden. I b) behöver du derivera modellen.</p>",
+    "ledtrad": "<p>Hur långt är det från medellinjen till toppen och till dalen? Vad behöver du göra med modellen för att få \\(h'\\)?</p>",
     "svarEnhet": [
       "m",
       "m/h"
@@ -25660,7 +25673,7 @@ window.BANKMATO2 = [
       true
     ],
     "familjNyckel": "trig_problemlosning_2__tolka_och_bestamma_trigonometriska_modeller",
-    "ledtrad": "<p>Rita grafen och den vågräta linjen. Läs av eller räkna ut skärningspunkterna och se var grafen ligger över linjen.</p>",
+    "ledtrad": "<p>Vilken linje visar 16 timmars dagsljus i grafen? Var ligger kurvan över den?</p>",
     "svarFormat": [
       "numeriskt",
       "numeriskt"
@@ -25741,8 +25754,8 @@ window.BANKMATO2 = [
     "poang": "0/3/0",
     "miniräknare": true,
     "geogebra": true,
-    "t": "<p>En gondols höjd över marken varierar periodiskt enligt grafen.</p><span class=\"fig\"><svg preserveAspectRatio=\"xMidYMid meet\" width=\"500\" height=\"280\" viewBox=\"0 0 500 280\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Höjd över tid\"><rect x=\"1\" y=\"1\" width=\"498\" height=\"278\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><line x1=\"55.0\" y1=\"25\" x2=\"55.0\" y2=\"242\" stroke=\"#E8ECEF\"/><line x1=\"124.5\" y1=\"25\" x2=\"124.5\" y2=\"242\" stroke=\"#E8ECEF\"/><text font-size=\"15.75\" x=\"124.5\" y=\"260\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#5C575E\">4</text><line x1=\"194.0\" y1=\"25\" x2=\"194.0\" y2=\"242\" stroke=\"#E8ECEF\"/><text font-size=\"15.75\" x=\"194.0\" y=\"260\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#5C575E\">8</text><line x1=\"263.5\" y1=\"25\" x2=\"263.5\" y2=\"242\" stroke=\"#E8ECEF\"/><text font-size=\"15.75\" x=\"263.5\" y=\"260\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#5C575E\">12</text><line x1=\"333.0\" y1=\"25\" x2=\"333.0\" y2=\"242\" stroke=\"#E8ECEF\"/><text font-size=\"15.75\" x=\"333.0\" y=\"260\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#5C575E\">16</text><line x1=\"402.5\" y1=\"25\" x2=\"402.5\" y2=\"242\" stroke=\"#E8ECEF\"/><text font-size=\"15.75\" x=\"402.5\" y=\"260\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#5C575E\">20</text><line x1=\"472.0\" y1=\"25\" x2=\"472.0\" y2=\"242\" stroke=\"#E8ECEF\"/><text font-size=\"15.75\" x=\"472.0\" y=\"260\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#5C575E\">24</text><line x1=\"55\" y1=\"198.6\" x2=\"472\" y2=\"198.6\" stroke=\"#E8ECEF\"/><text font-size=\"15.75\" x=\"47\" y=\"202.6\" text-anchor=\"end\" font-family=\"sans-serif\" fill=\"#5C575E\">10</text><line x1=\"55\" y1=\"155.2\" x2=\"472\" y2=\"155.2\" stroke=\"#E8ECEF\"/><text font-size=\"15.75\" x=\"47\" y=\"159.2\" text-anchor=\"end\" font-family=\"sans-serif\" fill=\"#5C575E\">20</text><line x1=\"55\" y1=\"111.8\" x2=\"472\" y2=\"111.8\" stroke=\"#E8ECEF\"/><text font-size=\"15.75\" x=\"47\" y=\"115.8\" text-anchor=\"end\" font-family=\"sans-serif\" fill=\"#5C575E\">30</text><line x1=\"55\" y1=\"68.4\" x2=\"472\" y2=\"68.4\" stroke=\"#E8ECEF\"/><text font-size=\"15.75\" x=\"47\" y=\"72.4\" text-anchor=\"end\" font-family=\"sans-serif\" fill=\"#5C575E\">40</text><line x1=\"55\" y1=\"25.0\" x2=\"472\" y2=\"25.0\" stroke=\"#E8ECEF\"/><text font-size=\"15.75\" x=\"47\" y=\"29.0\" text-anchor=\"end\" font-family=\"sans-serif\" fill=\"#5C575E\">50</text><line x1=\"55\" y1=\"242.0\" x2=\"472\" y2=\"242.0\" stroke=\"#2B2527\" stroke-width=\"1.6\"/><line x1=\"55.0\" y1=\"25\" x2=\"55.0\" y2=\"242\" stroke=\"#2B2527\" stroke-width=\"1.6\"/><polyline points=\"55.0,159.5 56.9,155.6 58.8,151.6 60.7,147.4 62.6,143.2 64.5,138.9 66.4,134.5 68.3,130.1 70.2,125.7 72.1,121.2 74.0,116.8 75.8,112.3 77.7,107.9 79.6,103.5 81.5,99.2 83.4,94.9 85.3,90.8 87.2,86.7 89.1,82.7 91.0,78.9 92.9,75.2 94.8,71.6 96.7,68.2 98.6,65.0 100.5,61.9 102.4,59.1 104.3,56.4 106.2,54.0 108.1,51.7 110.0,49.7 111.9,48.0 113.8,46.4 115.7,45.1 117.5,44.1 119.4,43.3 121.3,42.7 123.2,42.4 125.1,42.4 127.0,42.6 128.9,43.1 130.8,43.8 132.7,44.7 134.6,46.0 136.5,47.4 138.4,49.1 140.3,51.0 142.2,53.2 144.1,55.6 146.0,58.2 147.9,61.0 149.8,63.9 151.7,67.1 153.6,70.5 155.5,74.0 157.4,77.6 159.2,81.4 161.1,85.3 163.0,89.4 164.9,93.5 166.8,97.8 168.7,102.1 170.6,106.4 172.5,110.8 174.4,115.3 176.3,119.7 178.2,124.2 180.1,128.6 182.0,133.1 183.9,137.4 185.8,141.8 187.7,146.0 189.6,150.2 191.5,154.3 193.4,158.2 195.3,162.1 197.2,165.8 199.1,169.4 201.0,172.8 202.8,176.0 204.7,179.0 206.6,181.9 208.5,184.5 210.4,187.0 212.3,189.2 214.2,191.2 216.1,193.0 218.0,194.5 219.9,195.8 221.8,196.9 223.7,197.7 225.6,198.2 227.5,198.5 229.4,198.6 231.3,198.4 233.2,197.9 235.1,197.2 237.0,196.2 238.9,195.0 240.8,193.5 242.7,191.8 244.5,189.9 246.4,187.8 248.3,185.4 250.2,182.8 252.1,180.0 254.0,177.0 255.9,173.8 257.8,170.5 259.7,167.0 261.6,163.3 263.5,159.5 265.4,155.6 267.3,151.6 269.2,147.4 271.1,143.2 273.0,138.9 274.9,134.5 276.8,130.1 278.7,125.7 280.6,121.2 282.5,116.8 284.3,112.3 286.2,107.9 288.1,103.5 290.0,99.2 291.9,94.9 293.8,90.8 295.7,86.7 297.6,82.7 299.5,78.9 301.4,75.2 303.3,71.6 305.2,68.2 307.1,65.0 309.0,61.9 310.9,59.1 312.8,56.4 314.7,54.0 316.6,51.7 318.5,49.7 320.4,48.0 322.3,46.4 324.2,45.1 326.1,44.1 327.9,43.3 329.8,42.7 331.7,42.4 333.6,42.4 335.5,42.6 337.4,43.1 339.3,43.8 341.2,44.7 343.1,46.0 345.0,47.4 346.9,49.1 348.8,51.0 350.7,53.2 352.6,55.6 354.5,58.2 356.4,61.0 358.3,63.9 360.2,67.1 362.1,70.5 364.0,74.0 365.9,77.6 367.8,81.4 369.6,85.3 371.5,89.4 373.4,93.5 375.3,97.8 377.2,102.1 379.1,106.4 381.0,110.8 382.9,115.3 384.8,119.7 386.7,124.2 388.6,128.6 390.5,133.1 392.4,137.4 394.3,141.8 396.2,146.0 398.1,150.2 400.0,154.3 401.9,158.2 403.8,162.1 405.7,165.8 407.6,169.4 409.4,172.8 411.3,176.0 413.2,179.0 415.1,181.9 417.0,184.5 418.9,187.0 420.8,189.2 422.7,191.2 424.6,193.0 426.5,194.5 428.4,195.8 430.3,196.9 432.2,197.7 434.1,198.2 436.0,198.5 437.9,198.6 439.8,198.4 441.7,197.9 443.6,197.2 445.5,196.2 447.4,195.0 449.3,193.5 451.2,191.8 453.0,189.9 454.9,187.8 456.8,185.4 458.7,182.8 460.6,180.0 462.5,177.0 464.4,173.8 466.3,170.5 468.2,167.0 470.1,163.3 472.0,159.5\" fill=\"none\" stroke=\"#B43123\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"124.5\" cy=\"42.4\" r=\"4.5\" fill=\"#B43123\"/><circle cx=\"228.8\" cy=\"198.6\" r=\"4.5\" fill=\"#B43123\"/><text font-size=\"17.25\" x=\"235.8\" y=\"190.6\" font-family=\"sans-serif\" stroke=\"#fff\" stroke-width=\"3.6\" stroke-linejoin=\"round\" fill=\"#fff\">min</text><text font-size=\"17.25\" x=\"235.8\" y=\"190.6\" font-family=\"sans-serif\" fill=\"#B43123\">min</text><text x=\"470\" y=\"234.0\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"11\">x</text><text x=\"63.0\" y=\"37\" font-family=\"sans-serif\" font-size=\"11\">y</text><text font-size=\"17.25\" x=\"438.6\" y=\"190.5\" text-anchor=\"end\" font-family=\"sans-serif\" stroke=\"#fff\" stroke-width=\"3.6\" stroke-linejoin=\"round\" fill=\"#fff\">h(t)</text><text font-size=\"17.25\" x=\"438.6\" y=\"190.5\" text-anchor=\"end\" font-family=\"sans-serif\" fill=\"#B43123\">h(t)</text><text font-size=\"17.25\" x=\"131.5\" y=\"34.4\" font-family=\"sans-serif\" stroke=\"#fff\" stroke-width=\"3.6\" stroke-linejoin=\"round\" fill=\"#fff\">max</text><text font-size=\"17.25\" x=\"131.5\" y=\"34.4\" font-family=\"sans-serif\" fill=\"#B43123\">max</text></svg></span><p>a) Bestäm en cosinusmodell \\(h(t)=A\\cos(k(t-t_0))+B\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Hur lång tid under ett varv är gondolen högre än 37 m?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av i grafen</p><p>Största höjden är 46 m och minsta höjden är 10 m.</p></li><li><p class=\"facit-rubrik\">Medellinjen är medelvärdet av max och min, amplituden är halva skillnaden</p><div class=\"facit-matte\">\\[B=\\frac{46+10}{2}=28\\]</div><div class=\"facit-matte\">\\[A=\\frac{46-10}{2}=18\\]</div></li><li><p class=\"facit-rubrik\">Från maximum till minimum är det en halv period</p><div class=\"facit-matte\">\\[\\frac T2=10-4=6\\quad\\Leftrightarrow\\quad T=12\\]</div><div class=\"facit-matte\">\\[k=\\frac{2\\pi}{12}=\\frac{\\pi}{6}\\]</div></li><li><p class=\"facit-rubrik\">Cosinus är störst när vinkeln är 0</p><p>Maximum ligger vid \\(t=4\\), så \\(t_0=4\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(h(t)=18\\cos\\left(\\frac{\\pi}{6}(t-4)\\right)+28\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt upp olikheten \\(h(t)\\gt37\\) och lös ut cosinus</p><div class=\"facit-matte\">\\[18\\cos\\left(\\frac{\\pi}{6}(t-4)\\right)+28\\gt37\\]</div><div class=\"facit-matte\">\\[\\cos\\left(\\frac{\\pi}{6}(t-4)\\right)\\gt\\frac12\\]</div></li><li><p class=\"facit-rubrik\">Cosinus är större än \\(\\frac12\\) mellan \\(-\\frac{\\pi}{3}\\) och \\(\\frac{\\pi}{3}\\)</p><div class=\"facit-matte\">\\[-\\frac{\\pi}{3}\\lt\\frac{\\pi}{6}(t-4)\\lt\\frac{\\pi}{3}\\]</div><div class=\"facit-matte\">\\[2\\lt t\\lt6\\]</div><div class=\"facit-matte\">\\[6-2=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 h.</p></div></div></div>",
+    "t": "<p>En gondols höjd över marken varierar periodiskt enligt grafen. Tiden \\(t\\) mäts i minuter och höjden i meter.</p><span class=\"fig\"><svg preserveAspectRatio=\"xMidYMid meet\" width=\"500\" height=\"280\" viewBox=\"0 0 500 280\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Höjd över tid\"><rect x=\"1\" y=\"1\" width=\"498\" height=\"278\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><line x1=\"55.0\" y1=\"25\" x2=\"55.0\" y2=\"242\" stroke=\"#E8ECEF\"/><line x1=\"124.5\" y1=\"25\" x2=\"124.5\" y2=\"242\" stroke=\"#E8ECEF\"/><text font-size=\"15.75\" x=\"124.5\" y=\"260\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#5C575E\">4</text><line x1=\"194.0\" y1=\"25\" x2=\"194.0\" y2=\"242\" stroke=\"#E8ECEF\"/><text font-size=\"15.75\" x=\"194.0\" y=\"260\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#5C575E\">8</text><line x1=\"263.5\" y1=\"25\" x2=\"263.5\" y2=\"242\" stroke=\"#E8ECEF\"/><text font-size=\"15.75\" x=\"263.5\" y=\"260\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#5C575E\">12</text><line x1=\"333.0\" y1=\"25\" x2=\"333.0\" y2=\"242\" stroke=\"#E8ECEF\"/><text font-size=\"15.75\" x=\"333.0\" y=\"260\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#5C575E\">16</text><line x1=\"402.5\" y1=\"25\" x2=\"402.5\" y2=\"242\" stroke=\"#E8ECEF\"/><text font-size=\"15.75\" x=\"402.5\" y=\"260\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#5C575E\">20</text><line x1=\"472.0\" y1=\"25\" x2=\"472.0\" y2=\"242\" stroke=\"#E8ECEF\"/><text font-size=\"15.75\" x=\"472.0\" y=\"260\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#5C575E\">24</text><line x1=\"55\" y1=\"198.6\" x2=\"472\" y2=\"198.6\" stroke=\"#E8ECEF\"/><text font-size=\"15.75\" x=\"47\" y=\"202.6\" text-anchor=\"end\" font-family=\"sans-serif\" fill=\"#5C575E\">10</text><line x1=\"55\" y1=\"155.2\" x2=\"472\" y2=\"155.2\" stroke=\"#E8ECEF\"/><text font-size=\"15.75\" x=\"47\" y=\"159.2\" text-anchor=\"end\" font-family=\"sans-serif\" fill=\"#5C575E\">20</text><line x1=\"55\" y1=\"111.8\" x2=\"472\" y2=\"111.8\" stroke=\"#E8ECEF\"/><text font-size=\"15.75\" x=\"47\" y=\"115.8\" text-anchor=\"end\" font-family=\"sans-serif\" fill=\"#5C575E\">30</text><line x1=\"55\" y1=\"68.4\" x2=\"472\" y2=\"68.4\" stroke=\"#E8ECEF\"/><text font-size=\"15.75\" x=\"47\" y=\"72.4\" text-anchor=\"end\" font-family=\"sans-serif\" fill=\"#5C575E\">40</text><line x1=\"55\" y1=\"25.0\" x2=\"472\" y2=\"25.0\" stroke=\"#E8ECEF\"/><text font-size=\"15.75\" x=\"47\" y=\"29.0\" text-anchor=\"end\" font-family=\"sans-serif\" fill=\"#5C575E\">50</text><line x1=\"55\" y1=\"242.0\" x2=\"472\" y2=\"242.0\" stroke=\"#2B2527\" stroke-width=\"1.6\"/><line x1=\"55.0\" y1=\"25\" x2=\"55.0\" y2=\"242\" stroke=\"#2B2527\" stroke-width=\"1.6\"/><polyline points=\"55.0,159.5 56.9,155.6 58.8,151.6 60.7,147.4 62.6,143.2 64.5,138.9 66.4,134.5 68.3,130.1 70.2,125.7 72.1,121.2 74.0,116.8 75.8,112.3 77.7,107.9 79.6,103.5 81.5,99.2 83.4,94.9 85.3,90.8 87.2,86.7 89.1,82.7 91.0,78.9 92.9,75.2 94.8,71.6 96.7,68.2 98.6,65.0 100.5,61.9 102.4,59.1 104.3,56.4 106.2,54.0 108.1,51.7 110.0,49.7 111.9,48.0 113.8,46.4 115.7,45.1 117.5,44.1 119.4,43.3 121.3,42.7 123.2,42.4 125.1,42.4 127.0,42.6 128.9,43.1 130.8,43.8 132.7,44.7 134.6,46.0 136.5,47.4 138.4,49.1 140.3,51.0 142.2,53.2 144.1,55.6 146.0,58.2 147.9,61.0 149.8,63.9 151.7,67.1 153.6,70.5 155.5,74.0 157.4,77.6 159.2,81.4 161.1,85.3 163.0,89.4 164.9,93.5 166.8,97.8 168.7,102.1 170.6,106.4 172.5,110.8 174.4,115.3 176.3,119.7 178.2,124.2 180.1,128.6 182.0,133.1 183.9,137.4 185.8,141.8 187.7,146.0 189.6,150.2 191.5,154.3 193.4,158.2 195.3,162.1 197.2,165.8 199.1,169.4 201.0,172.8 202.8,176.0 204.7,179.0 206.6,181.9 208.5,184.5 210.4,187.0 212.3,189.2 214.2,191.2 216.1,193.0 218.0,194.5 219.9,195.8 221.8,196.9 223.7,197.7 225.6,198.2 227.5,198.5 229.4,198.6 231.3,198.4 233.2,197.9 235.1,197.2 237.0,196.2 238.9,195.0 240.8,193.5 242.7,191.8 244.5,189.9 246.4,187.8 248.3,185.4 250.2,182.8 252.1,180.0 254.0,177.0 255.9,173.8 257.8,170.5 259.7,167.0 261.6,163.3 263.5,159.5 265.4,155.6 267.3,151.6 269.2,147.4 271.1,143.2 273.0,138.9 274.9,134.5 276.8,130.1 278.7,125.7 280.6,121.2 282.5,116.8 284.3,112.3 286.2,107.9 288.1,103.5 290.0,99.2 291.9,94.9 293.8,90.8 295.7,86.7 297.6,82.7 299.5,78.9 301.4,75.2 303.3,71.6 305.2,68.2 307.1,65.0 309.0,61.9 310.9,59.1 312.8,56.4 314.7,54.0 316.6,51.7 318.5,49.7 320.4,48.0 322.3,46.4 324.2,45.1 326.1,44.1 327.9,43.3 329.8,42.7 331.7,42.4 333.6,42.4 335.5,42.6 337.4,43.1 339.3,43.8 341.2,44.7 343.1,46.0 345.0,47.4 346.9,49.1 348.8,51.0 350.7,53.2 352.6,55.6 354.5,58.2 356.4,61.0 358.3,63.9 360.2,67.1 362.1,70.5 364.0,74.0 365.9,77.6 367.8,81.4 369.6,85.3 371.5,89.4 373.4,93.5 375.3,97.8 377.2,102.1 379.1,106.4 381.0,110.8 382.9,115.3 384.8,119.7 386.7,124.2 388.6,128.6 390.5,133.1 392.4,137.4 394.3,141.8 396.2,146.0 398.1,150.2 400.0,154.3 401.9,158.2 403.8,162.1 405.7,165.8 407.6,169.4 409.4,172.8 411.3,176.0 413.2,179.0 415.1,181.9 417.0,184.5 418.9,187.0 420.8,189.2 422.7,191.2 424.6,193.0 426.5,194.5 428.4,195.8 430.3,196.9 432.2,197.7 434.1,198.2 436.0,198.5 437.9,198.6 439.8,198.4 441.7,197.9 443.6,197.2 445.5,196.2 447.4,195.0 449.3,193.5 451.2,191.8 453.0,189.9 454.9,187.8 456.8,185.4 458.7,182.8 460.6,180.0 462.5,177.0 464.4,173.8 466.3,170.5 468.2,167.0 470.1,163.3 472.0,159.5\" fill=\"none\" stroke=\"#B43123\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"124.5\" cy=\"42.4\" r=\"4.5\" fill=\"#B43123\"/><circle cx=\"228.8\" cy=\"198.6\" r=\"4.5\" fill=\"#B43123\"/><text font-size=\"17.25\" x=\"235.8\" y=\"190.6\" font-family=\"sans-serif\" stroke=\"#fff\" stroke-width=\"3.6\" stroke-linejoin=\"round\" fill=\"#fff\">min</text><text font-size=\"17.25\" x=\"235.8\" y=\"190.6\" font-family=\"sans-serif\" fill=\"#B43123\">min</text><text x=\"470\" y=\"234.0\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"11\">x</text><text x=\"63.0\" y=\"37\" font-family=\"sans-serif\" font-size=\"11\">y</text><text font-size=\"17.25\" x=\"438.6\" y=\"190.5\" text-anchor=\"end\" font-family=\"sans-serif\" stroke=\"#fff\" stroke-width=\"3.6\" stroke-linejoin=\"round\" fill=\"#fff\">h(t)</text><text font-size=\"17.25\" x=\"438.6\" y=\"190.5\" text-anchor=\"end\" font-family=\"sans-serif\" fill=\"#B43123\">h(t)</text><text font-size=\"17.25\" x=\"131.5\" y=\"34.4\" font-family=\"sans-serif\" stroke=\"#fff\" stroke-width=\"3.6\" stroke-linejoin=\"round\" fill=\"#fff\">max</text><text font-size=\"17.25\" x=\"131.5\" y=\"34.4\" font-family=\"sans-serif\" fill=\"#B43123\">max</text></svg></span><p>a) Bestäm en cosinusmodell \\(h(t)=A\\cos(k(t-t_0))+B\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Hur lång tid under ett varv är gondolen högre än 37 m?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av i grafen</p><p>Största höjden är 46 m och minsta höjden är 10 m.</p></li><li><p class=\"facit-rubrik\">Medellinjen är medelvärdet av max och min, amplituden är halva skillnaden</p><div class=\"facit-matte\">\\[B=\\frac{46+10}{2}=28\\]</div><div class=\"facit-matte\">\\[A=\\frac{46-10}{2}=18\\]</div></li><li><p class=\"facit-rubrik\">Från maximum till minimum är det en halv period</p><div class=\"facit-matte\">\\[\\frac T2=10-4=6\\quad\\Leftrightarrow\\quad T=12\\]</div><div class=\"facit-matte\">\\[k=\\frac{2\\pi}{12}=\\frac{\\pi}{6}\\]</div></li><li><p class=\"facit-rubrik\">Cosinus är störst när vinkeln är 0</p><p>Maximum ligger vid \\(t=4\\), så \\(t_0=4\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(h(t)=18\\cos\\left(\\frac{\\pi}{6}(t-4)\\right)+28\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt upp olikheten \\(h(t)\\gt37\\) och lös ut cosinus</p><div class=\"facit-matte\">\\[18\\cos\\left(\\frac{\\pi}{6}(t-4)\\right)+28\\gt37\\]</div><div class=\"facit-matte\">\\[\\cos\\left(\\frac{\\pi}{6}(t-4)\\right)\\gt\\frac12\\]</div></li><li><p class=\"facit-rubrik\">Cosinus är större än \\(\\frac12\\) mellan \\(-\\frac{\\pi}{3}\\) och \\(\\frac{\\pi}{3}\\)</p><div class=\"facit-matte\">\\[-\\frac{\\pi}{3}\\lt\\frac{\\pi}{6}(t-4)\\lt\\frac{\\pi}{3}\\]</div><div class=\"facit-matte\">\\[2\\lt t\\lt6\\]</div><div class=\"facit-matte\">\\[6-2=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 minuter.</p></div></div></div>",
     "familj": "Tidpunkter och intervall i trigonometriska modeller",
     "formaga": [
       "procedur",
@@ -25764,9 +25777,9 @@ window.BANKMATO2 = [
       false
     ],
     "familjNyckel": "trig_problemlosning_2__tidpunkter_och_intervall_i_trigonometriska_modeller",
-    "ledtrad": "<p>Läs av största och minsta höjd, perioden och var ett maximum ligger. Rita grafen och den vågräta linjen. Läs av eller räkna ut skärningspunkterna och se var grafen ligger över linjen.</p>",
+    "ledtrad": "<p>Vilka är den största och den minsta höjden, och när inträffar de? När är höjden precis 37 m?</p>",
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>En gondols höjd över marken varierar periodiskt enligt grafen.</p><span class=\"fig\"><svg preserveAspectRatio=\"xMidYMid meet\" width=\"500\" height=\"280\" viewBox=\"0 0 500 280\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Höjd över tid\"><rect x=\"1\" y=\"1\" width=\"498\" height=\"278\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><line x1=\"55.0\" y1=\"25\" x2=\"55.0\" y2=\"242\" stroke=\"#E8ECEF\"/><line x1=\"124.5\" y1=\"25\" x2=\"124.5\" y2=\"242\" stroke=\"#E8ECEF\"/><text font-size=\"15.75\" x=\"124.5\" y=\"260\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#5C575E\">4</text><line x1=\"194.0\" y1=\"25\" x2=\"194.0\" y2=\"242\" stroke=\"#E8ECEF\"/><text font-size=\"15.75\" x=\"194.0\" y=\"260\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#5C575E\">8</text><line x1=\"263.5\" y1=\"25\" x2=\"263.5\" y2=\"242\" stroke=\"#E8ECEF\"/><text font-size=\"15.75\" x=\"263.5\" y=\"260\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#5C575E\">12</text><line x1=\"333.0\" y1=\"25\" x2=\"333.0\" y2=\"242\" stroke=\"#E8ECEF\"/><text font-size=\"15.75\" x=\"333.0\" y=\"260\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#5C575E\">16</text><line x1=\"402.5\" y1=\"25\" x2=\"402.5\" y2=\"242\" stroke=\"#E8ECEF\"/><text font-size=\"15.75\" x=\"402.5\" y=\"260\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#5C575E\">20</text><line x1=\"472.0\" y1=\"25\" x2=\"472.0\" y2=\"242\" stroke=\"#E8ECEF\"/><text font-size=\"15.75\" x=\"472.0\" y=\"260\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#5C575E\">24</text><line x1=\"55\" y1=\"198.6\" x2=\"472\" y2=\"198.6\" stroke=\"#E8ECEF\"/><text font-size=\"15.75\" x=\"47\" y=\"202.6\" text-anchor=\"end\" font-family=\"sans-serif\" fill=\"#5C575E\">10</text><line x1=\"55\" y1=\"155.2\" x2=\"472\" y2=\"155.2\" stroke=\"#E8ECEF\"/><text font-size=\"15.75\" x=\"47\" y=\"159.2\" text-anchor=\"end\" font-family=\"sans-serif\" fill=\"#5C575E\">20</text><line x1=\"55\" y1=\"111.8\" x2=\"472\" y2=\"111.8\" stroke=\"#E8ECEF\"/><text font-size=\"15.75\" x=\"47\" y=\"115.8\" text-anchor=\"end\" font-family=\"sans-serif\" fill=\"#5C575E\">30</text><line x1=\"55\" y1=\"68.4\" x2=\"472\" y2=\"68.4\" stroke=\"#E8ECEF\"/><text font-size=\"15.75\" x=\"47\" y=\"72.4\" text-anchor=\"end\" font-family=\"sans-serif\" fill=\"#5C575E\">40</text><line x1=\"55\" y1=\"25.0\" x2=\"472\" y2=\"25.0\" stroke=\"#E8ECEF\"/><text font-size=\"15.75\" x=\"47\" y=\"29.0\" text-anchor=\"end\" font-family=\"sans-serif\" fill=\"#5C575E\">50</text><line x1=\"55\" y1=\"242.0\" x2=\"472\" y2=\"242.0\" stroke=\"#2B2527\" stroke-width=\"1.6\"/><line x1=\"55.0\" y1=\"25\" x2=\"55.0\" y2=\"242\" stroke=\"#2B2527\" stroke-width=\"1.6\"/><polyline points=\"55.0,159.5 56.9,155.6 58.8,151.6 60.7,147.4 62.6,143.2 64.5,138.9 66.4,134.5 68.3,130.1 70.2,125.7 72.1,121.2 74.0,116.8 75.8,112.3 77.7,107.9 79.6,103.5 81.5,99.2 83.4,94.9 85.3,90.8 87.2,86.7 89.1,82.7 91.0,78.9 92.9,75.2 94.8,71.6 96.7,68.2 98.6,65.0 100.5,61.9 102.4,59.1 104.3,56.4 106.2,54.0 108.1,51.7 110.0,49.7 111.9,48.0 113.8,46.4 115.7,45.1 117.5,44.1 119.4,43.3 121.3,42.7 123.2,42.4 125.1,42.4 127.0,42.6 128.9,43.1 130.8,43.8 132.7,44.7 134.6,46.0 136.5,47.4 138.4,49.1 140.3,51.0 142.2,53.2 144.1,55.6 146.0,58.2 147.9,61.0 149.8,63.9 151.7,67.1 153.6,70.5 155.5,74.0 157.4,77.6 159.2,81.4 161.1,85.3 163.0,89.4 164.9,93.5 166.8,97.8 168.7,102.1 170.6,106.4 172.5,110.8 174.4,115.3 176.3,119.7 178.2,124.2 180.1,128.6 182.0,133.1 183.9,137.4 185.8,141.8 187.7,146.0 189.6,150.2 191.5,154.3 193.4,158.2 195.3,162.1 197.2,165.8 199.1,169.4 201.0,172.8 202.8,176.0 204.7,179.0 206.6,181.9 208.5,184.5 210.4,187.0 212.3,189.2 214.2,191.2 216.1,193.0 218.0,194.5 219.9,195.8 221.8,196.9 223.7,197.7 225.6,198.2 227.5,198.5 229.4,198.6 231.3,198.4 233.2,197.9 235.1,197.2 237.0,196.2 238.9,195.0 240.8,193.5 242.7,191.8 244.5,189.9 246.4,187.8 248.3,185.4 250.2,182.8 252.1,180.0 254.0,177.0 255.9,173.8 257.8,170.5 259.7,167.0 261.6,163.3 263.5,159.5 265.4,155.6 267.3,151.6 269.2,147.4 271.1,143.2 273.0,138.9 274.9,134.5 276.8,130.1 278.7,125.7 280.6,121.2 282.5,116.8 284.3,112.3 286.2,107.9 288.1,103.5 290.0,99.2 291.9,94.9 293.8,90.8 295.7,86.7 297.6,82.7 299.5,78.9 301.4,75.2 303.3,71.6 305.2,68.2 307.1,65.0 309.0,61.9 310.9,59.1 312.8,56.4 314.7,54.0 316.6,51.7 318.5,49.7 320.4,48.0 322.3,46.4 324.2,45.1 326.1,44.1 327.9,43.3 329.8,42.7 331.7,42.4 333.6,42.4 335.5,42.6 337.4,43.1 339.3,43.8 341.2,44.7 343.1,46.0 345.0,47.4 346.9,49.1 348.8,51.0 350.7,53.2 352.6,55.6 354.5,58.2 356.4,61.0 358.3,63.9 360.2,67.1 362.1,70.5 364.0,74.0 365.9,77.6 367.8,81.4 369.6,85.3 371.5,89.4 373.4,93.5 375.3,97.8 377.2,102.1 379.1,106.4 381.0,110.8 382.9,115.3 384.8,119.7 386.7,124.2 388.6,128.6 390.5,133.1 392.4,137.4 394.3,141.8 396.2,146.0 398.1,150.2 400.0,154.3 401.9,158.2 403.8,162.1 405.7,165.8 407.6,169.4 409.4,172.8 411.3,176.0 413.2,179.0 415.1,181.9 417.0,184.5 418.9,187.0 420.8,189.2 422.7,191.2 424.6,193.0 426.5,194.5 428.4,195.8 430.3,196.9 432.2,197.7 434.1,198.2 436.0,198.5 437.9,198.6 439.8,198.4 441.7,197.9 443.6,197.2 445.5,196.2 447.4,195.0 449.3,193.5 451.2,191.8 453.0,189.9 454.9,187.8 456.8,185.4 458.7,182.8 460.6,180.0 462.5,177.0 464.4,173.8 466.3,170.5 468.2,167.0 470.1,163.3 472.0,159.5\" fill=\"none\" stroke=\"#B43123\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"124.5\" cy=\"42.4\" r=\"4.5\" fill=\"#B43123\"/><circle cx=\"228.8\" cy=\"198.6\" r=\"4.5\" fill=\"#B43123\"/><text font-size=\"17.25\" x=\"235.8\" y=\"190.6\" font-family=\"sans-serif\" stroke=\"#fff\" stroke-width=\"3.6\" stroke-linejoin=\"round\" fill=\"#fff\">min</text><text font-size=\"17.25\" x=\"235.8\" y=\"190.6\" font-family=\"sans-serif\" fill=\"#B43123\">min</text><text x=\"470\" y=\"234.0\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"11\">x</text><text x=\"63.0\" y=\"37\" font-family=\"sans-serif\" font-size=\"11\">y</text><text font-size=\"17.25\" x=\"438.6\" y=\"190.5\" text-anchor=\"end\" font-family=\"sans-serif\" stroke=\"#fff\" stroke-width=\"3.6\" stroke-linejoin=\"round\" fill=\"#fff\">h(t)</text><text font-size=\"17.25\" x=\"438.6\" y=\"190.5\" text-anchor=\"end\" font-family=\"sans-serif\" fill=\"#B43123\">h(t)</text><text font-size=\"17.25\" x=\"131.5\" y=\"34.4\" font-family=\"sans-serif\" stroke=\"#fff\" stroke-width=\"3.6\" stroke-linejoin=\"round\" fill=\"#fff\">max</text><text font-size=\"17.25\" x=\"131.5\" y=\"34.4\" font-family=\"sans-serif\" fill=\"#B43123\">max</text></svg></span>",
+    "spelIntro": "<p>En gondols höjd över marken varierar periodiskt enligt grafen. Tiden \\(t\\) mäts i minuter och höjden i meter.</p><span class=\"fig\"><svg preserveAspectRatio=\"xMidYMid meet\" width=\"500\" height=\"280\" viewBox=\"0 0 500 280\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Höjd över tid\"><rect x=\"1\" y=\"1\" width=\"498\" height=\"278\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><line x1=\"55.0\" y1=\"25\" x2=\"55.0\" y2=\"242\" stroke=\"#E8ECEF\"/><line x1=\"124.5\" y1=\"25\" x2=\"124.5\" y2=\"242\" stroke=\"#E8ECEF\"/><text font-size=\"15.75\" x=\"124.5\" y=\"260\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#5C575E\">4</text><line x1=\"194.0\" y1=\"25\" x2=\"194.0\" y2=\"242\" stroke=\"#E8ECEF\"/><text font-size=\"15.75\" x=\"194.0\" y=\"260\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#5C575E\">8</text><line x1=\"263.5\" y1=\"25\" x2=\"263.5\" y2=\"242\" stroke=\"#E8ECEF\"/><text font-size=\"15.75\" x=\"263.5\" y=\"260\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#5C575E\">12</text><line x1=\"333.0\" y1=\"25\" x2=\"333.0\" y2=\"242\" stroke=\"#E8ECEF\"/><text font-size=\"15.75\" x=\"333.0\" y=\"260\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#5C575E\">16</text><line x1=\"402.5\" y1=\"25\" x2=\"402.5\" y2=\"242\" stroke=\"#E8ECEF\"/><text font-size=\"15.75\" x=\"402.5\" y=\"260\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#5C575E\">20</text><line x1=\"472.0\" y1=\"25\" x2=\"472.0\" y2=\"242\" stroke=\"#E8ECEF\"/><text font-size=\"15.75\" x=\"472.0\" y=\"260\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#5C575E\">24</text><line x1=\"55\" y1=\"198.6\" x2=\"472\" y2=\"198.6\" stroke=\"#E8ECEF\"/><text font-size=\"15.75\" x=\"47\" y=\"202.6\" text-anchor=\"end\" font-family=\"sans-serif\" fill=\"#5C575E\">10</text><line x1=\"55\" y1=\"155.2\" x2=\"472\" y2=\"155.2\" stroke=\"#E8ECEF\"/><text font-size=\"15.75\" x=\"47\" y=\"159.2\" text-anchor=\"end\" font-family=\"sans-serif\" fill=\"#5C575E\">20</text><line x1=\"55\" y1=\"111.8\" x2=\"472\" y2=\"111.8\" stroke=\"#E8ECEF\"/><text font-size=\"15.75\" x=\"47\" y=\"115.8\" text-anchor=\"end\" font-family=\"sans-serif\" fill=\"#5C575E\">30</text><line x1=\"55\" y1=\"68.4\" x2=\"472\" y2=\"68.4\" stroke=\"#E8ECEF\"/><text font-size=\"15.75\" x=\"47\" y=\"72.4\" text-anchor=\"end\" font-family=\"sans-serif\" fill=\"#5C575E\">40</text><line x1=\"55\" y1=\"25.0\" x2=\"472\" y2=\"25.0\" stroke=\"#E8ECEF\"/><text font-size=\"15.75\" x=\"47\" y=\"29.0\" text-anchor=\"end\" font-family=\"sans-serif\" fill=\"#5C575E\">50</text><line x1=\"55\" y1=\"242.0\" x2=\"472\" y2=\"242.0\" stroke=\"#2B2527\" stroke-width=\"1.6\"/><line x1=\"55.0\" y1=\"25\" x2=\"55.0\" y2=\"242\" stroke=\"#2B2527\" stroke-width=\"1.6\"/><polyline points=\"55.0,159.5 56.9,155.6 58.8,151.6 60.7,147.4 62.6,143.2 64.5,138.9 66.4,134.5 68.3,130.1 70.2,125.7 72.1,121.2 74.0,116.8 75.8,112.3 77.7,107.9 79.6,103.5 81.5,99.2 83.4,94.9 85.3,90.8 87.2,86.7 89.1,82.7 91.0,78.9 92.9,75.2 94.8,71.6 96.7,68.2 98.6,65.0 100.5,61.9 102.4,59.1 104.3,56.4 106.2,54.0 108.1,51.7 110.0,49.7 111.9,48.0 113.8,46.4 115.7,45.1 117.5,44.1 119.4,43.3 121.3,42.7 123.2,42.4 125.1,42.4 127.0,42.6 128.9,43.1 130.8,43.8 132.7,44.7 134.6,46.0 136.5,47.4 138.4,49.1 140.3,51.0 142.2,53.2 144.1,55.6 146.0,58.2 147.9,61.0 149.8,63.9 151.7,67.1 153.6,70.5 155.5,74.0 157.4,77.6 159.2,81.4 161.1,85.3 163.0,89.4 164.9,93.5 166.8,97.8 168.7,102.1 170.6,106.4 172.5,110.8 174.4,115.3 176.3,119.7 178.2,124.2 180.1,128.6 182.0,133.1 183.9,137.4 185.8,141.8 187.7,146.0 189.6,150.2 191.5,154.3 193.4,158.2 195.3,162.1 197.2,165.8 199.1,169.4 201.0,172.8 202.8,176.0 204.7,179.0 206.6,181.9 208.5,184.5 210.4,187.0 212.3,189.2 214.2,191.2 216.1,193.0 218.0,194.5 219.9,195.8 221.8,196.9 223.7,197.7 225.6,198.2 227.5,198.5 229.4,198.6 231.3,198.4 233.2,197.9 235.1,197.2 237.0,196.2 238.9,195.0 240.8,193.5 242.7,191.8 244.5,189.9 246.4,187.8 248.3,185.4 250.2,182.8 252.1,180.0 254.0,177.0 255.9,173.8 257.8,170.5 259.7,167.0 261.6,163.3 263.5,159.5 265.4,155.6 267.3,151.6 269.2,147.4 271.1,143.2 273.0,138.9 274.9,134.5 276.8,130.1 278.7,125.7 280.6,121.2 282.5,116.8 284.3,112.3 286.2,107.9 288.1,103.5 290.0,99.2 291.9,94.9 293.8,90.8 295.7,86.7 297.6,82.7 299.5,78.9 301.4,75.2 303.3,71.6 305.2,68.2 307.1,65.0 309.0,61.9 310.9,59.1 312.8,56.4 314.7,54.0 316.6,51.7 318.5,49.7 320.4,48.0 322.3,46.4 324.2,45.1 326.1,44.1 327.9,43.3 329.8,42.7 331.7,42.4 333.6,42.4 335.5,42.6 337.4,43.1 339.3,43.8 341.2,44.7 343.1,46.0 345.0,47.4 346.9,49.1 348.8,51.0 350.7,53.2 352.6,55.6 354.5,58.2 356.4,61.0 358.3,63.9 360.2,67.1 362.1,70.5 364.0,74.0 365.9,77.6 367.8,81.4 369.6,85.3 371.5,89.4 373.4,93.5 375.3,97.8 377.2,102.1 379.1,106.4 381.0,110.8 382.9,115.3 384.8,119.7 386.7,124.2 388.6,128.6 390.5,133.1 392.4,137.4 394.3,141.8 396.2,146.0 398.1,150.2 400.0,154.3 401.9,158.2 403.8,162.1 405.7,165.8 407.6,169.4 409.4,172.8 411.3,176.0 413.2,179.0 415.1,181.9 417.0,184.5 418.9,187.0 420.8,189.2 422.7,191.2 424.6,193.0 426.5,194.5 428.4,195.8 430.3,196.9 432.2,197.7 434.1,198.2 436.0,198.5 437.9,198.6 439.8,198.4 441.7,197.9 443.6,197.2 445.5,196.2 447.4,195.0 449.3,193.5 451.2,191.8 453.0,189.9 454.9,187.8 456.8,185.4 458.7,182.8 460.6,180.0 462.5,177.0 464.4,173.8 466.3,170.5 468.2,167.0 470.1,163.3 472.0,159.5\" fill=\"none\" stroke=\"#B43123\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"124.5\" cy=\"42.4\" r=\"4.5\" fill=\"#B43123\"/><circle cx=\"228.8\" cy=\"198.6\" r=\"4.5\" fill=\"#B43123\"/><text font-size=\"17.25\" x=\"235.8\" y=\"190.6\" font-family=\"sans-serif\" stroke=\"#fff\" stroke-width=\"3.6\" stroke-linejoin=\"round\" fill=\"#fff\">min</text><text font-size=\"17.25\" x=\"235.8\" y=\"190.6\" font-family=\"sans-serif\" fill=\"#B43123\">min</text><text x=\"470\" y=\"234.0\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"11\">x</text><text x=\"63.0\" y=\"37\" font-family=\"sans-serif\" font-size=\"11\">y</text><text font-size=\"17.25\" x=\"438.6\" y=\"190.5\" text-anchor=\"end\" font-family=\"sans-serif\" stroke=\"#fff\" stroke-width=\"3.6\" stroke-linejoin=\"round\" fill=\"#fff\">h(t)</text><text font-size=\"17.25\" x=\"438.6\" y=\"190.5\" text-anchor=\"end\" font-family=\"sans-serif\" fill=\"#B43123\">h(t)</text><text font-size=\"17.25\" x=\"131.5\" y=\"34.4\" font-family=\"sans-serif\" stroke=\"#fff\" stroke-width=\"3.6\" stroke-linejoin=\"round\" fill=\"#fff\">max</text><text font-size=\"17.25\" x=\"131.5\" y=\"34.4\" font-family=\"sans-serif\" fill=\"#B43123\">max</text></svg></span>",
     "spelDelar": [
       {
         "etikett": "a",
@@ -25779,7 +25792,7 @@ window.BANKMATO2 = [
       {
         "etikett": "b",
         "fraga": "<p>Använd modellen \\(h(t)=18\\cos\\left(\\frac\\pi6(t-4)\\right)+28\\). Hur lång tid under ett varv är gondolen högre än 37 m?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt upp olikheten \\(h(t)\\gt37\\) och lös ut cosinus</p><div class=\"facit-matte\">\\[18\\cos\\left(\\frac{\\pi}{6}(t-4)\\right)+28\\gt37\\]</div><div class=\"facit-matte\">\\[\\cos\\left(\\frac{\\pi}{6}(t-4)\\right)\\gt\\frac12\\]</div></li><li><p class=\"facit-rubrik\">Cosinus är större än \\(\\frac12\\) mellan \\(-\\frac{\\pi}{3}\\) och \\(\\frac{\\pi}{3}\\)</p><div class=\"facit-matte\">\\[-\\frac{\\pi}{3}\\lt\\frac{\\pi}{6}(t-4)\\lt\\frac{\\pi}{3}\\]</div><div class=\"facit-matte\">\\[2\\lt t\\lt6\\]</div><div class=\"facit-matte\">\\[6-2=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 h.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt upp olikheten \\(h(t)\\gt37\\) och lös ut cosinus</p><div class=\"facit-matte\">\\[18\\cos\\left(\\frac{\\pi}{6}(t-4)\\right)+28\\gt37\\]</div><div class=\"facit-matte\">\\[\\cos\\left(\\frac{\\pi}{6}(t-4)\\right)\\gt\\frac12\\]</div></li><li><p class=\"facit-rubrik\">Cosinus är större än \\(\\frac12\\) mellan \\(-\\frac{\\pi}{3}\\) och \\(\\frac{\\pi}{3}\\)</p><div class=\"facit-matte\">\\[-\\frac{\\pi}{3}\\lt\\frac{\\pi}{6}(t-4)\\lt\\frac{\\pi}{3}\\]</div><div class=\"facit-matte\">\\[2\\lt t\\lt6\\]</div><div class=\"facit-matte\">\\[6-2=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 minuter.</p></div>",
         "niva": "C",
         "traningsniva": 3,
         "arbetsinsats": 1
@@ -25826,7 +25839,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "trig_problemlosning_2__tidpunkter_och_intervall_i_trigonometriska_modeller",
-    "ledtrad": "<p>Medellinjen är 2,4 och amplituden 0,8. Perioden är \\(2\\pi\\) delat med \\(\\pi/6\\).</p>",
+    "ledtrad": "<p>Mellan vilka värden varierar sinus i modellen? När är den delen noll första gången?</p>",
     "spel": false,
     "traningsniva": 3,
     "arbetsinsats": 2,
@@ -26162,7 +26175,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "trig_problemlosning_2__tolka_och_bestamma_trigonometriska_modeller",
-    "ledtrad": "<p>Medellinjen är talet som läggs till, amplituden faktorn framför sinus och perioden \\(2\\pi/k\\).</p>",
+    "ledtrad": "<p>Vilket tal svänger funktionen kring, och hur långt når den därifrån? Hur stort är \\(t\\) när vinkeln har ökat med \\(2\\pi\\)?</p>",
     "spelIntro": "<p>En periodisk storhet beskrivs av \\(f(t)=7+3\\sin\\left(\\frac{\\pi}{4}(t-2)\\right)\\).</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
@@ -26244,8 +26257,8 @@ window.BANKMATO2 = [
     "poang": "1/0/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>Vattennivån modelleras av</p><p>\\[h(t)=3+1{,}2\\sin\\left(\\frac{\\pi}{6}(t-1)\\right).\\]</p><p>Bestäm den första tidpunkten \\(t&gt;1\\) då vattennivån åter är 3 m.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nivån är 3 m när sinusdelen är 0</p><div class=\"facit-matte\">\\[\\sin\\left(\\frac{\\pi}{6}(t-1)\\right)=0\\]</div></li><li><p class=\"facit-rubrik\">Efter vinkeln 0 är nästa nollställe \\(\\pi\\)</p><div class=\"facit-matte\">\\[\\frac{\\pi}{6}(t-1)=\\pi\\]</div><div class=\"facit-matte\">\\[t-1=6\\]</div><div class=\"facit-matte\">\\[t=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(t=7\\).</p></div>",
+    "t": "<p>Vattennivån i en hamn är \\(h(t)\\) meter vid tiden \\(t\\) timmar, där</p><p>\\[h(t)=3+1{,}2\\sin\\left(\\frac{\\pi}{6}(t-1)\\right).\\]</p><p>Bestäm den första tidpunkten \\(t&gt;1\\) då vattennivån åter är 3 m.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nivån är 3 m när sinusdelen är 0</p><div class=\"facit-matte\">\\[\\sin\\left(\\frac{\\pi}{6}(t-1)\\right)=0\\]</div></li><li><p class=\"facit-rubrik\">Efter vinkeln 0 är nästa nollställe \\(\\pi\\)</p><div class=\"facit-matte\">\\[\\frac{\\pi}{6}(t-1)=\\pi\\]</div><div class=\"facit-matte\">\\[t-1=6\\]</div><div class=\"facit-matte\">\\[t=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(t=7\\) timmar.</p></div>",
     "familj": "Tidpunkter och intervall i trigonometriska modeller",
     "formaga": [
       "procedur"
@@ -26256,7 +26269,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "familjNyckel": "trig_problemlosning_2__tidpunkter_och_intervall_i_trigonometriska_modeller",
-    "ledtrad": "<p>Sätt sinusdelen lika med 0 och välj nästa nollställe efter argumentet 0.</p>",
+    "ledtrad": "<p>Vad måste sinusdelen vara när nivån är 3 m? Vilken är nästa vinkel efter 0 där sinus har det värdet?</p>",
     "svarEnhet": "h",
     "traningsniva": 2,
     "arbetsinsats": 1,
@@ -26297,7 +26310,7 @@ window.BANKMATO2 = [
       true
     ],
     "familjNyckel": "trig_problemlosning_2__tidpunkter_och_intervall_i_trigonometriska_modeller",
-    "ledtrad": "<p>Sätt modellen lika med 20 och lös cosinusekvationen. Ett helt varv ger två lösningar.</p>",
+    "ledtrad": "<p>Vad blir cosinusdelen när höjden är 20 m? Hur många gånger per varv passerar stolen den höjden?</p>",
     "svarFormat": [
       "numeriskt",
       "numeriskt"
@@ -26382,7 +26395,7 @@ window.BANKMATO2 = [
       true
     ],
     "familjNyckel": "trig_problemlosning_2__tolka_och_bestamma_trigonometriska_modeller",
-    "ledtrad": "<p>Sätt höjdmodellen lika med 25. När du har löst cosinusekvationen, kontrollera att båda lösningarna ligger i första varvet.</p>",
+    "ledtrad": "<p>Vilken ekvation får du när höjden är 25 m? Ligger alla lösningar i det första varvet?</p>",
     "svarFormat": [
       "numeriskt",
       "numeriskt"
@@ -26413,8 +26426,8 @@ window.BANKMATO2 = [
     "poang": "1/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>En signal modelleras av</p><p>\\[S(t)=55+15\\cos\\left(\\frac{\\pi t}{45}\\right).\\]</p><p>Hur lång tid går det mellan två efterföljande maximipunkter?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Perioden för \\(\\sin(kt)\\) och \\(\\cos(kt)\\) är \\(\\frac{2\\pi}{k}\\)</p><div class=\"facit-matte\">\\[T=\\frac{2\\pi}{\\pi/45}=90\\]</div><p>Tiden mellan två maximipunkter är en period.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 90 tidsenheter.</p></div>",
+    "t": "<p>Styrkan hos en signal modelleras av funktionen nedan, där \\(t\\) är tiden i minuter.</p><p>\\[S(t)=55+15\\cos\\left(\\frac{\\pi t}{45}\\right).\\]</p><p>Hur lång tid går det mellan två efterföljande maximipunkter?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Perioden för \\(\\sin(kt)\\) och \\(\\cos(kt)\\) är \\(\\frac{2\\pi}{k}\\)</p><div class=\"facit-matte\">\\[T=\\frac{2\\pi}{\\pi/45}=90\\]</div><p>Tiden mellan två maximipunkter är en period.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 90 minuter.</p></div>",
     "familj": "Tolka och bestämma trigonometriska modeller",
     "formaga": [
       "begrepp",
@@ -26426,7 +26439,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "familjNyckel": "trig_problemlosning_2__tolka_och_bestamma_trigonometriska_modeller",
-    "ledtrad": "<p>Bestäm perioden från koefficienten framför \\(t\\).</p>",
+    "ledtrad": "<p>Hur mycket ska \\(t\\) öka för att vinkeln ska öka med \\(2\\pi\\)?</p>",
     "svarEnhet": "min",
     "traningsniva": 2,
     "arbetsinsats": 1,
@@ -26595,7 +26608,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "trig_problemlosning_2__tidpunkter_och_intervall_i_trigonometriska_modeller",
-    "ledtrad": "<p>Cosinus varierar mellan −1 och 1. Perioden är \\(2\\pi\\) delat med \\(\\pi/20\\).</p>",
+    "ledtrad": "<p>Vilka värden har cosinus i den högsta och i den lägsta punkten? Hur mycket ska vinkeln öka under ett varv?</p>",
     "spelIntro": "<p>Höjden över marken för en gondol i ett pariserhjul modelleras av</p><p>\\[h(t)=14-12\\cos\\left(\\frac{\\pi t}{20}\\right),\\]</p><p>där \\(t\\) mäts i sekunder.</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
@@ -26811,9 +26824,9 @@ window.BANKMATO2 = [
     "poang": "1/0/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>Trycket modelleras av</p><p>\\[p(t)=80+20\\sin\\left(\\frac{2\\pi t}{5}\\right).\\]</p><p>Hur stor del av en period är trycket större än 80?</p>",
+    "t": "<p>Trycket i en ledning är \\(p(t)\\) kPa efter \\(t\\) sekunder, där</p><p>\\[p(t)=80+20\\sin\\left(\\frac{2\\pi t}{5}\\right).\\]</p><p>Hur stor del av en period är trycket större än 80 kPa?</p>",
     "kgInstruktion": "Svara i procent.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Trycket är större än 80 när sinus är positiv</p><div class=\"facit-matte\">\\[80+20\\sin\\left(\\frac{2\\pi t}{5}\\right)\\gt80\\quad\\Leftrightarrow\\quad\\sin\\left(\\frac{2\\pi t}{5}\\right)\\gt0\\]</div><p>Sinus är positiv under halva varje period.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 50 %.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Trycket är större än 80 kPa när sinus är positiv</p><div class=\"facit-matte\">\\[80+20\\sin\\left(\\frac{2\\pi t}{5}\\right)\\gt80\\quad\\Leftrightarrow\\quad\\sin\\left(\\frac{2\\pi t}{5}\\right)\\gt0\\]</div><p>Sinus är positiv under halva varje period.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 50 %.</p></div>",
     "familj": "Tidpunkter och intervall i trigonometriska modeller",
     "formaga": [
       "begrepp",
@@ -26944,7 +26957,7 @@ window.BANKMATO2 = [
       true
     ],
     "familjNyckel": "trig_problemlosning_2__tolka_och_bestamma_trigonometriska_modeller",
-    "ledtrad": "<p>Medelhöjden är lägsta punkten plus radien. Längst till höger på väg uppåt betyder att gondolen är på medelhöjd.</p>",
+    "ledtrad": "<p>Hur högt över marken ligger hjulets mitt? Vilken av sinus och cosinus börjar i mitten på väg uppåt?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Ett pariserhjul har radien 20 m. Hjulets lägsta punkt är 5 m över marken och det gör ett varv på 40 s. Vid tiden \\(t=0\\) befinner sig gondolen P längst till höger på hjulet och rör sig uppåt.</p><span class=\"fig smal\"><svg preserveAspectRatio=\"xMidYMid meet\" width=\"390\" height=\"300\" viewBox=\"0 0 390 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Pariserhjul med radie och höjd över marken\"><rect x=\"1\" y=\"1\" width=\"388\" height=\"298\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><line x1=\"35\" y1=\"270\" x2=\"355\" y2=\"270\" stroke=\"#7B756F\" stroke-width=\"2\"/><circle cx=\"195\" cy=\"145\" r=\"100\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"2.2\"/><circle cx=\"195\" cy=\"145\" r=\"4\" fill=\"#2B2527\"/><line x1=\"195\" y1=\"145\" x2=\"195\" y2=\"45\" stroke=\"#268FA3\" stroke-width=\"2\"/><text x=\"207\" y=\"98\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#268FA3\">20 m</text><line x1=\"195\" y1=\"245\" x2=\"195\" y2=\"270\" stroke=\"#B43123\" stroke-width=\"1.7\"/><text x=\"207\" y=\"263\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#B43123\">5 m</text><circle cx=\"295\" cy=\"145\" r=\"5\" fill=\"#B43123\"/><text x=\"304\" y=\"139\" font-family=\"sans-serif\" font-size=\"12\">P</text></svg></span>",
     "spelDelar": [
@@ -27088,7 +27101,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "trig_problemlosning_2__tidpunkter_och_intervall_i_trigonometriska_modeller",
-    "ledtrad": "<p>Cosinus har sitt maximum där argumentet är 0. Minsta värdet får du när cosinus är −1.</p>",
+    "ledtrad": "<p>Vilket värde har cosinus när det är som varmast och som kallast? Vad ska parentesen då vara?</p>",
     "spelIntro": "<p>Under ett dygn modelleras temperaturen i ett växthus av</p><p>\\[T(t)=18+5\\cos(\\pi(t-14)/12),\\qquad 0\\le t\\le24.\\]</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
@@ -27119,7 +27132,7 @@ window.BANKMATO2 = [
     "rättSvar": null,
     "tolerans": null,
     "självrättning": false,
-    "ledtrad": "<p>Perioden är \\(2\\pi/k\\), där k är hela faktorn framför t, alltså \\(\\pi/5\\).</p>",
+    "ledtrad": "<p>Hur stort är \\(t\\) när vinkeln \\(\\frac{\\pi t}5\\) har gått ett helt varv?</p>",
     "spel": false,
     "traningsniva": 2,
     "arbetsinsats": 2,
@@ -27276,7 +27289,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "trig_problemlosning_2__tolka_och_bestamma_trigonometriska_modeller",
-    "ledtrad": "<p>I b) behöver du derivera \\(\\tan(\\pi t/6)\\). Glöm inte derivatan av den inre funktionen \\(\\pi t/6\\).</p>",
+    "ledtrad": "<p>Vad betyder \"hur snabbt\" matematiskt? Vilken inre funktion finns i modellen?</p>",
     "spelIntro": "<p>En fyrs ljusstråle roterar med konstant period 12 s. Avståndet \\(d(t)\\) från ljusfläcken till en markerad punkt på en rak kaj modelleras under en del av varvet av</p><p>\\[d(t)=40\\tan(\\pi t/6),\\qquad 0\\le t&lt;3.\\]</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
@@ -27413,7 +27426,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "trig_problemlosning_2__tidpunkter_och_intervall_i_trigonometriska_modeller",
-    "ledtrad": "<p>Perioden är \\(2\\pi\\) delat med \\(\\pi/4\\). Största värdet är medellinjen plus amplituden och minsta värdet medellinjen minus amplituden.</p>",
+    "ledtrad": "<p>Hur mycket ska \\(t\\) öka för att vinkeln ska öka med \\(2\\pi\\)? Vilken vinkel ger den högsta punkten?</p>",
     "spelIntro": "<p>Höjden \\(h\\) i meter för en boj på en våg modelleras under en kort tid av</p><p>\\[h(t)=1{,}8+0{,}35\\sin(\\pi t/4),\\]</p><p>där \\(t\\) mäts i sekunder.</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
@@ -27924,7 +27937,7 @@ window.BANKMATO2 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "h",
-    "ledtrad": "<p>Tiden mellan två högvatten är perioden.</p>",
+    "ledtrad": "<p>Hur många grader ska vinkeln \\(30t\\) öka mellan två toppar?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -28074,7 +28087,7 @@ window.BANKMATO2 = [
       "kort_text"
     ],
     "familjNyckel": "kort_om_derivator__grundlaggande_deriveringsregler",
-    "ledtrad": "<p>Titta på det yttersta räknesättet: summa, produkt, kvot eller en funktion inuti en annan.</p>",
+    "ledtrad": "<p>Vilket är det yttersta räknesättet i varje funktion?</p>",
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
       "a",
@@ -28207,7 +28220,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "kvotregeln__derivering_med_kvotregeln",
-    "ledtrad": "<p>Alla tre funktionerna är kvoter. I a) behöver du kedjeregeln för att derivera täljaren.</p>",
+    "ledtrad": "<p>Vilken regel gäller för ett bråk med \\(x\\) i både täljare och nämnare? Vilken täljare har en inre funktion?</p>",
     "spelIntro": "<p>Derivera.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
@@ -28389,7 +28402,7 @@ window.BANKMATO2 = [
     "rättSvar": "3*x^2+6*x",
     "tolerans": null,
     "självrättning": true,
-    "ledtrad": "<p>Funktionen är en produkt av \\(x^2\\) och \\(x+3\\). Du kan också multiplicera ut först.</p>",
+    "ledtrad": "<p>Vilka är de två faktorerna? Blir det enklare om du multiplicerar in först?</p>",
     "svarFormat": "uttryck",
     "traningsniva": 1,
     "arbetsinsats": 1,
@@ -28549,7 +28562,7 @@ window.BANKMATO2 = [
       "uttryck"
     ],
     "familjNyckel": "produktregeln__derivering_med_produktregeln",
-    "ledtrad": "<p>Skriv först upp deriveringsregeln med \\(u\\) och \\(v\\). Sätt sedan in de givna värdena.</p>",
+    "ledtrad": "<p>Hur ser reglerna för en produkt och för en kvot ut med \\(u\\) och \\(v\\)? Vilka värden behövs i dem?</p>",
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
       "a",
@@ -28903,7 +28916,7 @@ window.BANKMATO2 = [
     "rättSvar": "2*x-4/x^2",
     "tolerans": null,
     "självrättning": true,
-    "ledtrad": "<p>Dela varje term i täljaren med \\(x\\). Då kan du derivera term för term.</p>",
+    "ledtrad": "<p>Vad blir funktionen om du delar varje term med \\(x\\)?</p>",
     "svarFormat": "uttryck",
     "traningsniva": 2,
     "arbetsinsats": 1,
@@ -29266,7 +29279,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "kvotregeln__derivering_med_kvotregeln",
-    "ledtrad": "<p>Alla tre funktionerna är kvoter. Skriv upp täljaren och nämnaren och deras derivator innan du sätter in i kvotregeln. I a) kan trigonometriska ettan förenkla täljaren.</p>",
+    "ledtrad": "<p>Vilka är täljaren och nämnaren i varje funktion, och vad blir deras derivator? I a: vad blir \\(\\sin^2x+\\cos^2x\\)?</p>",
     "spelIntro": "<p>Derivera.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
@@ -29864,7 +29877,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": true,
     "familjNyckel": "kort_om_derivator__grundlaggande_deriveringsregler",
-    "ledtrad": "<p>Potensregeln fungerar även för negativa exponenter och bråk.</p>",
+    "ledtrad": "<p>Vad händer med exponenten när en potens deriveras? Gäller det också när den är negativ eller ett bråk?</p>",
     "svarFormat": "uttryck",
     "traningsniva": 2,
     "arbetsinsats": 1,
@@ -30414,7 +30427,7 @@ window.BANKMATO2 = [
       true
     ],
     "familjNyckel": "kvotregeln__derivering_med_kvotregeln",
-    "ledtrad": "<p>Alla fyra funktionerna är kvoter. Förenkla genom att bryta ut gemensamma faktorer i täljaren och förkorta mot nämnaren.</p>",
+    "ledtrad": "<p>Vilka är täljaren och nämnaren i varje funktion? Vilken faktor kan brytas ut och förkortas efter deriveringen?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Derivera och förenkla så långt som möjligt.</p>",
     "spelDelar": [
@@ -30628,7 +30641,7 @@ window.BANKMATO2 = [
       "numeriskt"
     ],
     "familjNyckel": "produktregeln__derivering_med_produktregeln",
-    "ledtrad": "<p>Använd först funktionsvärdet för att få en parameter. Derivera sedan och använd derivatavärdet.</p>",
+    "ledtrad": "<p>Vad säger \\(f(0)=2\\) om den ena konstanten? Vad blir \\(f'(0)\\) när du har deriverat produkten?</p>",
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
       "a",
@@ -30689,7 +30702,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": true,
     "familjNyckel": "kvotregeln__derivering_med_kvotregeln",
-    "ledtrad": "<p>Skriv först upp kvotregeln med \\(u\\) och \\(v\\). Sätt sedan in de givna värdena.</p>",
+    "ledtrad": "<p>Hur ser kvotregeln ut? Vilken term kommer först i täljaren, och vad ska den delas med?</p>",
     "svarFormat": "uttryck",
     "traningsniva": 3,
     "arbetsinsats": 1,
@@ -30884,7 +30897,7 @@ window.BANKMATO2 = [
     "rättSvar": 13,
     "tolerans": 0,
     "självrättning": true,
-    "ledtrad": "<p>Funktionen är en produkt. Derivera den innan du sätter in \\(x=1\\).</p>",
+    "ledtrad": "<p>Vilken regel gäller för en produkt? Ska du sätta in \\(x=1\\) före eller efter deriveringen?</p>",
     "svarFormat": "numeriskt",
     "traningsniva": 2,
     "arbetsinsats": 1,
@@ -31031,7 +31044,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "uttryck",
     "familjNyckel": "kvotregeln__derivering_med_kvotregeln",
-    "ledtrad": "<p>Du kan använda kvotregeln, men det går fortare om du skriver funktionen som en potens.</p>",
+    "ledtrad": "<p>Hur kan bråket skrivas som en potens med negativ exponent? Vilken är då den inre funktionen?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -31073,7 +31086,7 @@ window.BANKMATO2 = [
       true
     ],
     "familjNyckel": "kvotregeln__derivering_med_kvotregeln",
-    "ledtrad": "<p>Titta på funktionens yttersta struktur.</p>",
+    "ledtrad": "<p>Är funktionen ytterst en produkt, en kvot eller en funktion inuti en annan?</p>",
     "svarFormat": [
       "kort_text",
       "kort_text",
@@ -31161,7 +31174,7 @@ window.BANKMATO2 = [
       null
     ],
     "familjNyckel": "kvotregeln__derivering_med_kvotregeln",
-    "ledtrad": "<p>Du kan förenkla funktionen före deriveringen eller använda kvotregeln. Jämför med vad som händer om du delar derivatorna med varandra.</p>",
+    "ledtrad": "<p>Vad får du om du förenklar bråket innan du deriverar? Stämmer det med derivatornas kvot?</p>",
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
       "derivata",
@@ -31510,7 +31523,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "uttryck",
     "familjNyckel": "kort_om_derivator__grundlaggande_deriveringsregler",
-    "ledtrad": "<p>Bestäm först \\(f'(x)\\), och derivera sedan resultatet en gång till.</p>",
+    "ledtrad": "<p>Vad blir \\(f'(x)\\)? Vad händer om du deriverar en gång till?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -31542,7 +31555,7 @@ window.BANKMATO2 = [
     "tolerans": 0,
     "självrättning": true,
     "familjNyckel": "kort_om_derivator__grundlaggande_deriveringsregler",
-    "ledtrad": "<p>Derivera först och sätt sedan in \\(x=-1\\). Tänk på tecknet när ett negativt tal upphöjs till 3.</p>",
+    "ledtrad": "<p>Vad blir \\(f'(x)\\)? Vilket tecken får ett negativt tal upphöjt till 3?</p>",
     "svarFormat": "numeriskt",
     "traningsniva": 1,
     "arbetsinsats": 1,
@@ -31650,7 +31663,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": true,
     "familjNyckel": "produktregeln__derivering_med_produktregeln",
-    "ledtrad": "<p>Båda faktorerna beror på \\(x\\), så båda termerna i produktregeln behövs.</p>",
+    "ledtrad": "<p>Vilka är de två faktorerna? Vilken gemensam faktor kan du bryta ut efteråt?</p>",
     "svarFormat": "uttryck",
     "traningsniva": 2,
     "arbetsinsats": 1,
@@ -31850,7 +31863,7 @@ window.BANKMATO2 = [
     "rättSvar": null,
     "tolerans": null,
     "självrättning": false,
-    "ledtrad": "<p>Derivera \\(x\\cdot x\\) på två sätt: med Wilmas regel och genom att först förenkla produkten.</p>",
+    "ledtrad": "<p>Vad blir \\(x\\cdot x\\) innan du deriverar, och vad är derivatan av det? Vad ger Wilmas regel?</p>",
     "spel": false,
     "traningsniva": 3,
     "arbetsinsats": 2,
@@ -31961,7 +31974,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "familjNyckel": "produktregeln__derivering_med_produktregeln",
-    "ledtrad": "<p>Använd produktregeln med \\(u=x^2\\) och \\(v=e^x\\). Sätt sedan in \\(x=1\\).</p>",
+    "ledtrad": "<p>Vilka är de två faktorerna? Vad blir derivatan innan du sätter in \\(x=1\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "omrTidigare": [
@@ -32059,7 +32072,7 @@ window.BANKMATO2 = [
       "procedur"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Deriveringsregeln för \\(x^n\\) ger \\(nx^{n-1}\\).</p>",
+    "ledtrad": "<p>Vad händer med exponenten när en potens deriveras?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -32152,7 +32165,7 @@ window.BANKMATO2 = [
       "procedur"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Skriv \\(\\frac4x\\) som \\(4x^{-1}\\).</p>",
+    "ledtrad": "<p>Hur kan bråket skrivas som en potens av \\(x\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -32183,7 +32196,7 @@ window.BANKMATO2 = [
       "procedur"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Skriv \\(\\sqrt x\\) som \\(x^{1/2}\\).</p>",
+    "ledtrad": "<p>Vilken exponent motsvarar kvadratroten?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -32214,7 +32227,7 @@ window.BANKMATO2 = [
       "procedur"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Använd produktregeln eller multiplicera först ihop.</p>",
+    "ledtrad": "<p>Vad blir uttrycket om du multiplicerar in? Kan du derivera term för term då?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -32276,7 +32289,7 @@ window.BANKMATO2 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Derivera först och sätt sedan in \\(x=2\\).</p>",
+    "ledtrad": "<p>Vad blir \\(f'(x)\\)? Ska du sätta in 2 före eller efter deriveringen?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -32304,7 +32317,7 @@ window.BANKMATO2 = [
     "miniräknare": true,
     "geogebra": false,
     "självrättning": true,
-    "ledtrad": "<p>Skriv \\(f'(2)\\) som ett uttryck i \\(n\\) och pröva några heltal.</p>",
+    "ledtrad": "<p>Hur ser \\(f'(2)\\) ut när \\(n\\) är okänt? Vilket heltal ger 80?</p>",
     "spel": true,
     "traningsniva": 4,
     "arbetsinsats": 2,
@@ -32490,7 +32503,7 @@ window.BANKMATO2 = [
       "numeriskt"
     ],
     "familjNyckel": "derivata_sammansatta__berakna_sammansatta_funktioner",
-    "ledtrad": "<p>Sätt först \\(g(x)\\) i \\(f\\). Rotuttrycket måste vara icke-negativt.</p>",
+    "ledtrad": "<p>Vad blir uttrycket när \\(g(x)\\) sätts in i \\(f\\)? Vilka värden får stå under rottecknet?</p>",
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
       "sammansättning",
@@ -32623,7 +32636,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "derivata_sammansatta__derivering_med_kedjeregeln",
-    "ledtrad": "<p>Kedjeregeln: derivera den yttre funktionen och multiplicera med derivatan av den inre.</p>",
+    "ledtrad": "<p>Vad är den inre funktionen i varje uttryck? Vad blir dess derivata?</p>",
     "spelIntro": "<p>Derivera med kedjeregeln.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -32653,7 +32666,7 @@ window.BANKMATO2 = [
     "rättSvar": "12*(3*x+1)^3",
     "tolerans": null,
     "självrättning": true,
-    "ledtrad": "<p>Derivera potensen som vanligt och multiplicera med derivatan av \\(3x+1\\).</p>",
+    "ledtrad": "<p>Vad är den inre funktionen? Vilken faktor ger dess derivata?</p>",
     "svarFormat": "uttryck",
     "traningsniva": 1,
     "arbetsinsats": 1,
@@ -32750,7 +32763,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "exp_log_derivata__kedjeregeln_med_logaritmfunktioner",
-    "ledtrad": "<p>Kedjeregeln: derivera den yttre funktionen och multiplicera med derivatan av den inre.</p>",
+    "ledtrad": "<p>Vad står inne i varje funktion? Vad blir den inre derivatan?</p>",
     "spelIntro": "<p>Derivera.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -32785,7 +32798,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "bråk",
     "familjNyckel": "exp_log_derivata__kedjeregeln_med_logaritmfunktioner",
-    "ledtrad": "<p>Derivatan av \\(\\ln(g(x))\\) är \\(\\frac{g'(x)}{g(x)}\\). Läs av \\(f(1)\\) och \\(f'(1)\\) i figuren.</p>",
+    "ledtrad": "<p>Vad är \\(f(1)\\) och \\(f'(1)\\) enligt figuren? Hur deriveras en logaritm med en inre funktion?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -32819,7 +32832,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "familjNyckel": "derivata_sammansatta__derivering_med_kedjeregeln",
-    "ledtrad": "<p>Du behöver två saker från figuren: \\(f(1)\\) och tangentens lutning \\(f'(1)\\).</p>",
+    "ledtrad": "<p>Vad är \\(f(1)\\), och vilken lutning har tangenten? Vilken är den yttre funktionen i \\(h\\)?</p>",
     "traningsniva": 4,
     "arbetsinsats": 3,
     "omrTidigare": [
@@ -32849,7 +32862,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "familjNyckel": "derivata_sammansatta__derivering_med_kedjeregeln",
-    "ledtrad": "<p>Derivera med kedjeregeln innan du sätter in \\(x=1\\).</p>",
+    "ledtrad": "<p>Vad är den inre funktionen? Vad blir derivatan när \\(x=1\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -32878,7 +32891,7 @@ window.BANKMATO2 = [
     "rättSvar": "1/sqrt(2*x+5)",
     "tolerans": null,
     "självrättning": true,
-    "ledtrad": "<p>Skriv roten som potensen \\((2x+5)^{1/2}\\).</p>",
+    "ledtrad": "<p>Vilken exponent motsvarar kvadratroten? Vad är den inre derivatan?</p>",
     "svarFormat": "uttryck",
     "traningsniva": 2,
     "arbetsinsats": 1,
@@ -32925,7 +32938,7 @@ window.BANKMATO2 = [
       true
     ],
     "familjNyckel": "derivata_sammansatta__derivering_med_kedjeregeln",
-    "ledtrad": "<p>Rita \\(h\\) och linjen \\(y=0{,}6\\) och läs av skärningspunkterna.</p>",
+    "ledtrad": "<p>Var skär grafen till \\(h\\) linjen \\(y=0{,}6\\)? Vilken inre derivata behövs i b?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Låt</p><p>\\[f(u)=\\sin u,\\qquad g(x)=\\frac{x^2}{3}+0{,}5x.\\]</p><p>Funktionen \\(h\\) definieras av \\(h(x)=f(g(x))\\).</p>",
     "spelDelar": [
@@ -33062,7 +33075,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "exp_log_derivata__kedjeregeln_med_logaritmfunktioner",
-    "ledtrad": "<p>Kedjeregeln: derivera den yttre funktionen och multiplicera med derivatan av den inre.</p>",
+    "ledtrad": "<p>Vilka är den yttre och den inre funktionen i varje uttryck?</p>",
     "spelIntro": "<p>Derivera.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -33104,7 +33117,7 @@ window.BANKMATO2 = [
       true
     ],
     "familjNyckel": "derivata_sammansatta__berakna_sammansatta_funktioner",
-    "ledtrad": "<p>Bilda först \\(f(g(x))\\). Därefter återstår en vanlig andragradsekvation.</p>",
+    "ledtrad": "<p>Vad blir \\(f\\) när \\(x\\) byts mot \\(g(x)\\)? Vilken sorts ekvation får du?</p>",
     "svarFormat": [
       "numeriskt",
       "numeriskt"
@@ -33139,7 +33152,7 @@ window.BANKMATO2 = [
     "rättSvar": "2*x*e^(x^2)",
     "tolerans": null,
     "självrättning": true,
-    "ledtrad": "<p>Derivatan av \\(e^u\\) är \\(e^u\\). Glöm inte den inre derivatan av \\(x^2\\).</p>",
+    "ledtrad": "<p>Vad blir \\(e^u\\) när det deriveras? Vad är derivatan av exponenten?</p>",
     "svarFormat": "uttryck",
     "traningsniva": 2,
     "arbetsinsats": 1,
@@ -33179,7 +33192,7 @@ window.BANKMATO2 = [
       false
     ],
     "familjNyckel": "derivata_sammansatta__berakna_sammansatta_funktioner",
-    "ledtrad": "<p>Sätt in \\(g(x)\\) på x:s plats i f. Roten är bara definierad när uttrycket under rottecknet är minst 0.</p>",
+    "ledtrad": "<p>Vilken funktion är den inre i a, och vilken är det i b? Vilka \\(x\\) ger något under rottecknet som inte är negativt?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Låt</p><p>\\[ f(x)=\\sqrt{x+1},\\qquad g(x)=x^2-4. \\]</p>",
     "spelDelar": [
@@ -33239,7 +33252,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "familjNyckel": "derivata_sammansatta__berakna_sammansatta_funktioner",
-    "ledtrad": "<p>Bilda de två sammansättningarna var för sig innan du sätter dem lika.</p>",
+    "ledtrad": "<p>Vad blir \\(f(g(x))\\) och \\(g(f(x))\\) var för sig? Är de lika för alla \\(x\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "omrTidigare": [
@@ -33335,7 +33348,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "derivata_sammansatta__derivering_med_kedjeregeln",
-    "ledtrad": "<p>Derivatan av \\(e^{g(x)}\\) är \\(g'(x)e^{g(x)}\\).</p>",
+    "ledtrad": "<p>Vad är exponentens derivata i varje uttryck? Var hamnar den?</p>",
     "spelIntro": "<p>Derivera.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -33419,7 +33432,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "derivata_sammansatta__berakna_sammansatta_funktioner",
-    "ledtrad": "<p>Sätt in \\(g(x)\\) på x:s plats i f. Roten är bara definierad när uttrycket under rottecknet är minst 0.</p>",
+    "ledtrad": "<p>Vad blir uttrycket under rottecknet när \\(g(x)\\) sätts in? När är det minst noll?</p>",
     "spelIntro": "<p>Låt \\(f(x)=\\sqrt{x+4}\\) och \\(g(x)=3x-1\\).</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
@@ -33546,7 +33559,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "derivata_sammansatta__derivering_med_kedjeregeln",
-    "ledtrad": "<p>Kedjeregeln: derivera den yttre funktionen och multiplicera med derivatan av den inre. Derivatan av \\(\\sin u\\) är \\(\\cos u\\) och av \\(\\cos u\\) är den \\(-\\sin u\\).</p>",
+    "ledtrad": "<p>Vilken derivata har den yttre funktionen, och vilket tecken får den? Vad är den inre derivatan?</p>",
     "spelIntro": "<p>Derivera.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -33672,7 +33685,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "exp_log_derivata__kedjeregeln_med_logaritmfunktioner",
-    "ledtrad": "<p>Kedjeregeln: derivera den yttre funktionen och multiplicera med derivatan av den inre. Alla fyra är en potens eller exponentialfunktion av en inre funktion.</p>",
+    "ledtrad": "<p>Vilken funktion är ytterst: en potens eller en exponentialfunktion? Vad är den inre derivatan?</p>",
     "spelIntro": "<p>Derivera och förenkla.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -33705,7 +33718,7 @@ window.BANKMATO2 = [
     "rättSvar": "5/(5*x-2)",
     "tolerans": null,
     "självrättning": true,
-    "ledtrad": "<p>Derivatan av \\(\\ln u\\) är \\(\\frac1u\\). Multiplicera med den inre derivatan.</p>",
+    "ledtrad": "<p>Vad blir derivatan av en logaritm? Vilken faktor ger \\(5x-2\\)?</p>",
     "svarFormat": "uttryck",
     "traningsniva": 1,
     "arbetsinsats": 1,
@@ -33752,7 +33765,7 @@ window.BANKMATO2 = [
       null
     ],
     "familjNyckel": "derivata_sammansatta__derivering_med_kedjeregeln",
-    "ledtrad": "<p>Identifiera den yttre funktionen och det inre uttrycket \\(1+x^2\\).</p>",
+    "ledtrad": "<p>Vilken är den inre funktionen under rottecknet? Finns dess derivata med i Leos svar?</p>",
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
       "a",
@@ -33814,7 +33827,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "familjNyckel": "derivata_sammansatta__derivering_med_kedjeregeln",
-    "ledtrad": "<p>Det viktiga är att \\(f'\\) ska beräknas vid \\(g(1)\\), inte vid 1.</p>",
+    "ledtrad": "<p>I vilket \\(x\\)-värde ska \\(f'\\) beräknas? Vad är \\(g(1)\\)?</p>",
     "traningsniva": 3,
     "arbetsinsats": 1,
     "omrTidigare": [
@@ -33853,7 +33866,7 @@ window.BANKMATO2 = [
       true
     ],
     "familjNyckel": "derivata_sammansatta__derivering_med_kedjeregeln",
-    "ledtrad": "<p>För derivatan behöver du kedjeregeln för \\((f(x))^2\\).</p>",
+    "ledtrad": "<p>Vad är den yttre och vad är den inre funktionen i \\(g\\)? Vilka värden från figuren behövs?</p>",
     "svarFormat": [
       "numeriskt",
       "numeriskt"
@@ -33980,7 +33993,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "derivata_sammansatta__derivering_med_kedjeregeln",
-    "ledtrad": "<p>Kedjeregeln: derivera den yttre funktionen och multiplicera med derivatan av den inre.</p>",
+    "ledtrad": "<p>Vad är den inre derivatan i varje uttryck? Vilken exponent har kvadratroten?</p>",
     "spelIntro": "<p>Derivera.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -34010,7 +34023,7 @@ window.BANKMATO2 = [
     "rättSvar": "10*x*(x^2+1)^4",
     "tolerans": null,
     "självrättning": true,
-    "ledtrad": "<p>Den inre funktionen är \\(x^2+1\\).</p>",
+    "ledtrad": "<p>Vad är den inre funktionen? Vad blir den när den deriveras?</p>",
     "svarFormat": "uttryck",
     "traningsniva": 2,
     "arbetsinsats": 1,
@@ -34041,7 +34054,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "familjNyckel": "derivata_sammansatta__berakna_sammansatta_funktioner",
-    "ledtrad": "<p>Derivera först med kedjeregeln och använd sedan villkoret vid \\(x=1\\).</p>",
+    "ledtrad": "<p>Vad blir \\(h'(x)\\) med \\(a\\) kvar? Vilken ekvation ger villkoret när \\(x=1\\)?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -34084,7 +34097,7 @@ window.BANKMATO2 = [
       "uttryck"
     ],
     "familjNyckel": "derivata_sammansatta__berakna_sammansatta_funktioner",
-    "ledtrad": "<p>Det som står inne i sinus är den naturliga kandidaten till \\(g(x)\\).</p>",
+    "ledtrad": "<p>Vad står inne i sinus? Vad blir det när du deriverar det?</p>",
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
       "g",
@@ -34150,7 +34163,7 @@ window.BANKMATO2 = [
       true
     ],
     "familjNyckel": "derivata_sammansatta__derivering_med_kedjeregeln",
-    "ledtrad": "<p>Isolera först roten och kvadrera. Lös därefter den återstående ekvationen digitalt på det givna intervallet.</p>",
+    "ledtrad": "<p>Vad måste stå under rottecknet för att roten ska bli 2,2? Hur kan du hitta alla lösningar i intervallet med en graf?</p>",
     "svarFormat": [
       "numeriskt",
       "numeriskt"
@@ -34185,7 +34198,7 @@ window.BANKMATO2 = [
     "rättSvar": "-3*x^2*sin(x^3)",
     "tolerans": null,
     "självrättning": true,
-    "ledtrad": "<p>Derivatan av \\(\\cos u\\) är \\(-\\sin u\\). Den inre funktionen är \\(x^3\\).</p>",
+    "ledtrad": "<p>Vilket tecken får derivatan av cosinus? Vad är den inre derivatan?</p>",
     "svarFormat": "uttryck",
     "traningsniva": 2,
     "arbetsinsats": 1,
@@ -34439,7 +34452,7 @@ window.BANKMATO2 = [
     "rättSvar": "e^(sin(x))*cos(x)",
     "tolerans": null,
     "självrättning": true,
-    "ledtrad": "<p>Den inre funktionen är \\(\\sin x\\).</p>",
+    "ledtrad": "<p>Vad blir en exponentialfunktion när den deriveras? Vad är exponentens derivata?</p>",
     "svarFormat": "uttryck",
     "traningsniva": 2,
     "arbetsinsats": 1,
@@ -34536,7 +34549,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "exp_log_derivata__kedjeregeln_med_logaritmfunktioner",
-    "ledtrad": "<p>Kedjeregeln: derivera den yttre funktionen och multiplicera med derivatan av den inre.</p>",
+    "ledtrad": "<p>Vad är den yttre funktionen i varje uttryck? Vilken faktor kommer från den inre?</p>",
     "spelIntro": "<p>Derivera.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -34570,7 +34583,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "uttryck",
     "familjNyckel": "exp_log_derivata__kedjeregeln_med_logaritmfunktioner",
-    "ledtrad": "<p>Bestäm både funktionsvärdet och derivatans värde vid \\(x=1\\).</p>",
+    "ledtrad": "<p>Vilken y-koordinat har punkten? Vilken lutning har kurvan där?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -34604,7 +34617,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "uttryck",
     "familjNyckel": "derivata_sammansatta__derivering_med_kedjeregeln",
-    "ledtrad": "<p>Här är den inre funktionen \\(1+(f(x))^2\\). Glöm inte derivatan av \\(f(x)\\).</p>",
+    "ledtrad": "<p>Vad är det som står under rottecknet? Vad blir derivatan av \\((f(x))^2\\)?</p>",
     "traningsniva": 4,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -34654,7 +34667,7 @@ window.BANKMATO2 = [
       "uttryck"
     ],
     "familjNyckel": "exp_log_derivata__kedjeregeln_med_logaritmfunktioner",
-    "ledtrad": "<p>Derivera den yttre funktionen och multiplicera med derivatan av uttrycket inuti.</p>",
+    "ledtrad": "<p>Vad blir derivatan av uttrycket inuti i vart och ett av fallen?</p>",
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
       "a",
@@ -34733,7 +34746,7 @@ window.BANKMATO2 = [
     "rättSvar": "4*x^3/(1+x^4)",
     "tolerans": null,
     "självrättning": true,
-    "ledtrad": "<p>Den inre funktionen är \\(1+x^4\\).</p>",
+    "ledtrad": "<p>Vad är den inre funktionen, och vad blir dess derivata? Var i svaret hamnar den?</p>",
     "svarFormat": "uttryck",
     "traningsniva": 2,
     "arbetsinsats": 1,
@@ -34780,7 +34793,7 @@ window.BANKMATO2 = [
       false
     ],
     "familjNyckel": "exp_log_derivata__kedjeregeln_med_logaritmfunktioner",
-    "ledtrad": "<p>Jämför \\(h(-x)\\) med \\(h(x)\\).</p>",
+    "ledtrad": "<p>Vad blir uttrycket i parentesen när logaritmen är 0,8? Vad gäller för \\(h(-x)\\) och \\(h(x)\\)?</p>",
     "spel": false,
     "svarFormat": [
       "numeriskt",
@@ -34877,7 +34890,7 @@ window.BANKMATO2 = [
       "numeriskt"
     ],
     "familjNyckel": "exp_log_derivata__kedjeregeln_med_logaritmfunktioner",
-    "ledtrad": "<p>Varje funktion kräver kedjeregeln innan du sätter in det givna \\(x\\)-värdet.</p>",
+    "ledtrad": "<p>Vad blir derivatan innan du sätter in \\(x\\)? Vilken inre derivata har varje funktion?</p>",
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
       "a",
@@ -35047,7 +35060,7 @@ window.BANKMATO2 = [
     "rättSvar": 12,
     "tolerans": 0,
     "självrättning": true,
-    "ledtrad": "<p>Derivera först med kedjeregeln och sätt därefter in \\(x=1\\).</p>",
+    "ledtrad": "<p>Vad är den inre funktionen? Vad blir den och dess derivata när \\(x=1\\)?</p>",
     "svarFormat": "numeriskt",
     "traningsniva": 2,
     "arbetsinsats": 1,
@@ -35178,7 +35191,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "uttryck",
     "familjNyckel": "derivata_sammansatta__derivering_med_kedjeregeln",
-    "ledtrad": "<p>Ytterst finns sinus, därefter en kvadratrot och innerst \\(x^2+1\\).</p>",
+    "ledtrad": "<p>Hur många funktioner ligger inuti varandra? Vad blir derivatan av var och en?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -35246,7 +35259,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "derivata_sammansatta__berakna_sammansatta_funktioner",
-    "ledtrad": "<p>Sätt först in \\(g(x)\\) i \\(f\\). Derivera sedan den sammansatta funktionen.</p>",
+    "ledtrad": "<p>Vad blir \\(f\\) när \\(x\\) byts mot \\(\\sin x\\)? Vilken är då den inre funktionen?</p>",
     "spelIntro": "<p>Låt \\(f(x)=x^2+1\\) och \\(g(x)=\\sin x\\).</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
@@ -35286,7 +35299,7 @@ window.BANKMATO2 = [
       true
     ],
     "familjNyckel": "derivata_sammansatta__berakna_sammansatta_funktioner",
-    "ledtrad": "<p>Det som står i exponenten är den naturliga kandidaten till \\(g(x)\\).</p>",
+    "ledtrad": "<p>Vad står i exponenten? Vad blir det när du deriverar det?</p>",
     "svarFormat": [
       "uttryck",
       "uttryck"
@@ -35346,7 +35359,7 @@ window.BANKMATO2 = [
     "rättSvar": "6*x*(x^2+1)^2*cos((x^2+1)^3)",
     "tolerans": null,
     "självrättning": true,
-    "ledtrad": "<p>Arbeta utifrån och in: derivera sinus, sedan kuben, sedan \\(x^2+1\\).</p>",
+    "ledtrad": "<p>Hur många funktioner ligger inuti varandra? Vilken är ytterst och vilken är innerst?</p>",
     "svarFormat": "uttryck",
     "traningsniva": 3,
     "arbetsinsats": 2,
@@ -35377,7 +35390,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "uttryck",
     "familjNyckel": "exp_log_derivata__kedjeregeln_med_logaritmfunktioner",
-    "ledtrad": "<p>Derivatan av \\(\\ln(g(x))\\) är \\(\\frac{g'(x)}{g(x)}\\).</p>",
+    "ledtrad": "<p>Hur deriveras en logaritm? Vad är den inre derivatan?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "omrTidigare": [
@@ -35441,7 +35454,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "familjNyckel": "derivata_sammansatta__berakna_sammansatta_funktioner",
-    "ledtrad": "<p>Använd \\(g(2)\\) för att veta var \\(f'\\) ska avläsas.</p>",
+    "ledtrad": "<p>Vad är \\(g(2)\\)? Vilket av värdena för \\(f'\\) behöver du då?</p>",
     "traningsniva": 4,
     "arbetsinsats": 1,
     "omrTidigare": [
@@ -35472,7 +35485,7 @@ window.BANKMATO2 = [
     "rättSvar": 3,
     "tolerans": 0,
     "självrättning": true,
-    "ledtrad": "<p>Derivera först och sätt sedan \\(x=0\\).</p>",
+    "ledtrad": "<p>Vad blir \\(f'(x)\\) med \\(a\\) kvar? Vad blir parentesen när \\(x=0\\)?</p>",
     "svarFormat": "numeriskt",
     "traningsniva": 3,
     "arbetsinsats": 2,
@@ -35503,7 +35516,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "uttryck",
     "familjNyckel": "derivata_sammansatta__derivering_med_kedjeregeln",
-    "ledtrad": "<p>Derivera först exponentialfunktionen, sedan sinus och sist \\(2x\\).</p>",
+    "ledtrad": "<p>Vilka tre funktioner ligger inuti varandra? Vad blir derivatan av var och en?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -35712,7 +35725,7 @@ window.BANKMATO2 = [
       null
     ],
     "familjNyckel": "derivata_sammansatta__berakna_sammansatta_funktioner",
-    "ledtrad": "<p>Skriv kedjeregeln symboliskt innan du sätter in funktionerna.</p>",
+    "ledtrad": "<p>Hur ser kedjeregeln ut med \\(f\\) och \\(g\\)? Vad saknas i \\(f'(g(x))\\)?</p>",
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
       "derivata",
@@ -35930,7 +35943,7 @@ window.BANKMATO2 = [
       "procedur"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Inre funktionen är \\(2x+1\\) med derivatan 2.</p>",
+    "ledtrad": "<p>Vad är den inre funktionens derivata? Kan du kontrollera genom att utveckla kvadraten?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -35961,7 +35974,7 @@ window.BANKMATO2 = [
       "procedur"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Inre funktionen är \\(5x\\).</p>",
+    "ledtrad": "<p>Vad är exponentens derivata? Vad händer med själva exponentialfunktionen?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -35992,7 +36005,7 @@ window.BANKMATO2 = [
       "procedur"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Skriv som \\((2x+1)^{1/2}\\) och använd kedjeregeln.</p>",
+    "ledtrad": "<p>Vilken exponent har en kvadratrot? Vad är den inre derivatan?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -36023,7 +36036,7 @@ window.BANKMATO2 = [
       "procedur"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Yttre derivatan är \\(4(\\ldots)^3\\), inre derivatan är \\(2x\\).</p>",
+    "ledtrad": "<p>Vad blir derivatan av den yttre potensen? Vad är derivatan av parentesen?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -36055,7 +36068,7 @@ window.BANKMATO2 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Glöm inte inre derivatan, som är \\(-1\\).</p>",
+    "ledtrad": "<p>Vilken derivata har \\(5-x\\)? Vad blir parentesen när \\(x=4\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -36086,7 +36099,7 @@ window.BANKMATO2 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Beräkna först det inre värdet \\(g(1)\\).</p>",
+    "ledtrad": "<p>Vad är \\(g(1)\\)? Vad gör \\(f\\) med det värdet?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -36117,7 +36130,7 @@ window.BANKMATO2 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Beräkna först det inre värdet \\(f(2)\\).</p>",
+    "ledtrad": "<p>Vad är \\(f(2)\\)? Vad gör \\(g\\) med det värdet?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -36161,7 +36174,7 @@ window.BANKMATO2 = [
       false
     ],
     "familjNyckel": "exp_log_derivata__derivering_av_specialfunktioner",
-    "ledtrad": "<p>ln är bara definierad för positiva tal. Sätt uttrycket inne i logaritmen större än 0. Derivatan av \\(\\ln(g(x))\\) är \\(\\frac{g'(x)}{g(x)}\\).</p>",
+    "ledtrad": "<p>Vilka tal är en logaritm definierad för? Vad ska då gälla för uttrycket i parentesen?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Derivera och ange funktionens definitionsmängd.</p>",
     "spelDelar": [
@@ -36425,7 +36438,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "exp_log_derivata__derivering_av_specialfunktioner",
-    "ledtrad": "<p>Skriv om a) och b) med logaritmlagarna innan du deriverar. I c) och d) behövs kedjeregeln.</p>",
+    "ledtrad": "<p>Kan a och b skrivas om med logaritmlagarna innan du deriverar? Vad är den inre derivatan i c och d?</p>",
     "spelIntro": "<p>Derivera.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -36844,7 +36857,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "exp_log_derivata__derivering_av_specialfunktioner",
-    "ledtrad": "<p>Derivatan av \\(e^{g(x)}\\) är \\(g'(x)e^{g(x)}\\).</p>",
+    "ledtrad": "<p>Vad är derivatan av exponenten i varje uttryck? Vad händer med konstanten i d?</p>",
     "spelIntro": "<p>Derivera.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -37002,7 +37015,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "exp_log_derivata__derivering_av_logaritmfunktioner",
-    "ledtrad": "<p>ln är bara definierad för positiva tal. Sätt uttrycket inne i logaritmen större än 0. Asymptoten ligger där uttrycket inne i logaritmen går mot 0.</p>",
+    "ledtrad": "<p>Vilka tal är en logaritm definierad för? Vad händer med logaritmen när uttrycket i parentesen närmar sig noll?</p>",
     "spelIntro": "<p>För funktionen \\(f\\) gäller att \\(f(x)=\\ln(x-3)+2\\).</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -37063,7 +37076,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "exp_log_derivata__derivering_av_logaritmfunktioner",
-    "ledtrad": "<p>ln är bara definierad för positiva tal. Sätt uttrycket inne i logaritmen större än 0. Derivatan av \\(\\ln(g(x))\\) är \\(\\frac{g'(x)}{g(x)}\\).</p>",
+    "ledtrad": "<p>När är \\(5-2x\\) större än noll? Vilket tecken har den inre derivatan?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -37095,7 +37108,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": true,
     "familjNyckel": "exp_log_derivata__derivering_av_logaritmfunktioner",
-    "ledtrad": "<p>Derivera först logaritmen med kedjeregeln och sätt sedan in x=2.</p>",
+    "ledtrad": "<p>Vad är \\(f'(x)\\) när logaritmen har en inre funktion? Vad blir den när \\(x=2\\)?</p>",
     "svarFormat": "uttryck",
     "traningsniva": 2,
     "arbetsinsats": 1,
@@ -37384,7 +37397,7 @@ window.BANKMATO2 = [
       true
     ],
     "familjNyckel": "derivata_sammansatta__kedjeregeln_for_trigonometriska_och_exponentiella_funktioner",
-    "ledtrad": "<p>Kedjeregeln: derivera den yttre funktionen och multiplicera med derivatan av den inre. Derivatan av \\(\\tan u\\) är \\(\\frac1{\\cos^2u}\\).</p>",
+    "ledtrad": "<p>Vad är den inre derivatan i varje uttryck? Vilken derivata har tangens?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Derivera.</p>",
     "spelDelar": [
@@ -37593,7 +37606,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "exp_log_derivata__derivering_av_specialfunktioner",
-    "ledtrad": "<p>Derivatan av \\(\\ln(g(x))\\) är \\(\\frac{g'(x)}{g(x)}\\). Derivatan av \\(a^{kx}\\) är \\(ka^{kx}\\ln a\\).</p>",
+    "ledtrad": "<p>Hur deriveras en logaritm med en inre funktion? Vilken extra faktor får du när basen inte är \\(e\\)?</p>",
     "spelIntro": "<p>Derivera.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -37831,7 +37844,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "exp_log_derivata__derivering_av_specialfunktioner",
-    "ledtrad": "<p>a) är en produkt, b) en kvot och c) en logaritm av en inre funktion.</p>",
+    "ledtrad": "<p>Vilket är det yttersta räknesättet i var och en av funktionerna?</p>",
     "spelIntro": "<p>Derivera och förenkla så långt som möjligt.</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
@@ -38248,7 +38261,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "exp_log_derivata__derivering_av_logaritmfunktioner",
-    "ledtrad": "<p>Derivatan av \\(\\ln(g(x))\\) är \\(\\frac{g'(x)}{g(x)}\\).</p>",
+    "ledtrad": "<p>Vad är den inre funktionen i varje logaritm? Vad är \\(\\ln(3x)\\) om du skriver om det med en logaritmlag?</p>",
     "spelIntro": "<p>Derivera.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -38281,7 +38294,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": true,
     "familjNyckel": "exp_log_derivata__derivering_av_logaritmfunktioner",
-    "ledtrad": "<p>Derivera med produktregeln och sätt derivatan lika med 0.</p>",
+    "ledtrad": "<p>Vilken regel gäller för en produkt? Vad är derivatan i en stationär punkt?</p>",
     "svarFormat": "uttryck",
     "traningsniva": 3,
     "arbetsinsats": 2,
@@ -38327,7 +38340,7 @@ window.BANKMATO2 = [
       true
     ],
     "familjNyckel": "exp_log_derivata__derivering_av_logaritmfunktioner",
-    "ledtrad": "<p>ln är bara definierad för positiva tal. Sätt uttrycket inne i logaritmen större än 0.</p>",
+    "ledtrad": "<p>Vad måste gälla för uttrycket i logaritmen? Vad blir olikheten i c när \\(x\\) är negativt?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Bestäm definitionsmängden.</p>",
     "spelDelar": [
@@ -38590,7 +38603,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "familjNyckel": "trig_problemlosning_2__tangenter_och_optimering_med_trigonometriska_funktioner",
-    "ledtrad": "<p>Tangentens lutning är \\(f'(\\pi/4)\\). Derivera sinus och cosinus och sätt in \\(x=\\pi/4\\).</p>",
+    "ledtrad": "<p>Hur hör tangentens lutning ihop med derivatan? Vilka värden har sinus och cosinus för \\(\\frac\\pi4\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -38625,7 +38638,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": true,
     "familjNyckel": "exp_log_derivata__tangentproblem_med_specialfunktioner",
-    "ledtrad": "<p>Du känner redan till tangentpunkten. Bestäm bara derivatan i x=1 och använd punkt-lutningsformen.</p>",
+    "ledtrad": "<p>Vilken y-koordinat har skärningspunkten? Vad blir derivatan där?</p>",
     "svarFormat": "uttryck",
     "traningsniva": 3,
     "arbetsinsats": 2,
@@ -38844,7 +38857,7 @@ window.BANKMATO2 = [
     "rättSvar": "2*x/(x^2+1)",
     "tolerans": null,
     "självrättning": true,
-    "ledtrad": "<p>Den inre funktionen är \\(x^2+1\\).</p>",
+    "ledtrad": "<p>Vad är den inre funktionen? Hur deriveras en logaritm?</p>",
     "svarFormat": "uttryck",
     "traningsniva": 2,
     "arbetsinsats": 1,
@@ -38942,7 +38955,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "exp_log_derivata__derivering_av_logaritmfunktioner",
-    "ledtrad": "<p>ln är bara definierad för positiva tal. Sätt uttrycket inne i logaritmen större än 0.</p>",
+    "ledtrad": "<p>För vilka \\(x\\) är uttrycket i logaritmen positivt? Vänds olikhetstecknet i c?</p>",
     "spelIntro": "<p>Ange funktionens definitionsmängd.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -38975,7 +38988,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": true,
     "familjNyckel": "exp_log_derivata__derivering_av_logaritmfunktioner",
-    "ledtrad": "<p>Du behöver både punktens y-värde och derivatans värde där.</p>",
+    "ledtrad": "<p>Vilken y-koordinat har punkten? Vad är derivatan där?</p>",
     "svarFormat": "uttryck",
     "traningsniva": 3,
     "arbetsinsats": 2,
@@ -39748,7 +39761,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "exp_log_derivata__derivering_av_specialfunktioner",
-    "ledtrad": "<p>Kedjeregeln: derivera den yttre funktionen och multiplicera med derivatan av den inre.</p>",
+    "ledtrad": "<p>Vad är den inre derivatan i varje uttryck? Vilket tecken får derivatan av cosinus?</p>",
     "spelIntro": "<p>Derivera.</p>",
     "traningsniva": 1,
     "arbetsinsats": 3,
@@ -39875,7 +39888,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "exp_log_derivata__derivering_av_specialfunktioner",
-    "ledtrad": "<p>Derivatan av \\(e^{2x}\\) är \\(2e^{2x}\\) och av \\(2^x\\) är den \\(2^x\\ln2\\).</p>",
+    "ledtrad": "<p>Vad händer med en konstant framför funktionen när du deriverar? Vilken extra faktor får \\(5^x\\)?</p>",
     "spelIntro": "<p>Derivera.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -40069,7 +40082,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "derivata_sammansatta__kedjeregeln_for_trigonometriska_och_exponentiella_funktioner",
-    "ledtrad": "<p>Kedjeregeln: derivera den yttre funktionen och multiplicera med derivatan av den inre.</p>",
+    "ledtrad": "<p>Vilken faktor ger den inre funktionen i varje uttryck? Vad är derivatan av \\(\\frac x3\\)?</p>",
     "spelIntro": "<p>Derivera.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -40102,7 +40115,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": true,
     "familjNyckel": "derivata_sammansatta__kedjeregeln_for_trigonometriska_och_exponentiella_funktioner",
-    "ledtrad": "<p>Derivera först. Sätt sedan in de exakta trigonometriska värdena.</p>",
+    "ledtrad": "<p>Vad är exponentens derivata? Vilka värden har sinus och cosinus för \\(\\frac\\pi6\\)?</p>",
     "svarFormat": "uttryck",
     "traningsniva": 2,
     "arbetsinsats": 1,
@@ -40165,7 +40178,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": true,
     "familjNyckel": "exp_log_derivata__tangentproblem_med_specialfunktioner",
-    "ledtrad": "<p>Kontrollera först punkten och använd sedan produktregeln för tangentens lutning.</p>",
+    "ledtrad": "<p>Ligger origo på kurvan? Vilken lutning har kurvan där?</p>",
     "svarFormat": "uttryck",
     "traningsniva": 3,
     "arbetsinsats": 2,
@@ -40196,7 +40209,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "uttryck",
     "familjNyckel": "derivata_sammansatta__kedjeregeln_for_trigonometriska_och_exponentiella_funktioner",
-    "ledtrad": "<p>Derivatan av \\(e^{g(x)}\\) är \\(g'(x)e^{g(x)}\\).</p>",
+    "ledtrad": "<p>Vad är derivatan av exponenten?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "omrTidigare": [
@@ -40258,7 +40271,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "uttryck",
     "familjNyckel": "derivata_sammansatta__kedjeregeln_for_trigonometriska_och_exponentiella_funktioner",
-    "ledtrad": "<p>Kedjeregeln: derivera den yttre funktionen och multiplicera med derivatan av den inre. Den inre funktionen är \\(x^2\\).</p>",
+    "ledtrad": "<p>Vad står inne i sinus? Vad blir det när du deriverar det?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "omrTidigare": [
@@ -40288,7 +40301,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "uttryck",
     "familjNyckel": "derivata_sammansatta__kedjeregeln_for_trigonometriska_och_exponentiella_funktioner",
-    "ledtrad": "<p>Derivatan av \\(e^{g(x)}\\) är \\(g'(x)e^{g(x)}\\).</p>",
+    "ledtrad": "<p>Vad är derivatan av exponenten? Vad händer med tecknet?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "omrTidigare": [
@@ -40509,7 +40522,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "familjNyckel": "derivata_sammansatta__kedjeregeln_for_trigonometriska_och_exponentiella_funktioner",
-    "ledtrad": "<p>Kedjeregeln: derivera den yttre funktionen och multiplicera med derivatan av den inre. Sätt in x-värdet efter deriveringen.</p>",
+    "ledtrad": "<p>Vad blir \\(f'(x)\\)? Räknar räknaren i radianer när du sätter in värdet?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "omrTidigare": [
@@ -40570,7 +40583,7 @@ window.BANKMATO2 = [
       "procedur"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Derivatan av \\(\\ln x\\) är en av standardderivatorna.</p>",
+    "ledtrad": "<p>Hur ändras lutningen hos \\(\\ln x\\) när \\(x\\) växer? Vilken enkel funktion beskriver det?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -40632,7 +40645,7 @@ window.BANKMATO2 = [
       "procedur"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Tänk på tecknet.</p>",
+    "ledtrad": "<p>Lutar cosinuskurvan uppåt eller nedåt strax till höger om \\(x=0\\)?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -40663,7 +40676,7 @@ window.BANKMATO2 = [
       "procedur"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Inre derivatan av \\(4x\\) är 4.</p>",
+    "ledtrad": "<p>Vad är exponentens derivata? Vad händer med trean framför?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -40725,7 +40738,7 @@ window.BANKMATO2 = [
       "procedur"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Derivatan av \\(a^x\\) är \\(a^x\\ln a\\).</p>",
+    "ledtrad": "<p>Vilken extra faktor får derivatan när basen inte är \\(e\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -40756,7 +40769,7 @@ window.BANKMATO2 = [
       "procedur"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Inre derivatan av \\(4x\\) är 4.</p>",
+    "ledtrad": "<p>Vad blir derivatan av sinus? Vad är den inre derivatan?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -40888,7 +40901,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "derivata_problemlosning__geometrisk_optimering_med_derivata",
-    "ledtrad": "<p>Rektangelns area är bredden gånger höjden, där höjden är \\(12-x^2\\). Derivera och sätt derivatan lika med 0.</p>",
+    "ledtrad": "<p>Vilka mått har rektangeln när hörnet ligger vid \\(x\\)? Vad gäller för derivatan när arean är som störst?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -40982,7 +40995,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "familjNyckel": "derivata_problemlosning__tillampad_optimering_med_derivata",
-    "ledtrad": "<p>Med de övre hörnen i \\((\\pm x,\\,12-x^2)\\) är arean \\(2x(12-x^2)\\). Derivera och sätt derivatan lika med 0.</p>",
+    "ledtrad": "<p>Hur bred är rektangeln när det högra hörnet ligger vid \\(x\\)? Hur hög är den?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -41074,7 +41087,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "uttryck",
     "familjNyckel": "derivata_problemlosning__tillampad_optimering_med_derivata",
-    "ledtrad": "<p>Avståndet i kvadrat från \\((0,3)\\) till \\((x,x^2)\\) är \\(x^2+(x^2-3)^2\\). Minimera det uttrycket.</p>",
+    "ledtrad": "<p>Hur kan avståndet i kvadrat skrivas med bara \\(x\\)? Varför räcker det att minimera kvadraten?</p>",
     "traningsniva": 5,
     "arbetsinsats": 3,
     "omrTidigare": [
@@ -41138,7 +41151,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "derivata_problemlosning__tillampad_optimering_med_derivata",
-    "ledtrad": "<p>Derivera med produkt- och kedjeregeln och sätt \\(P'(v)=0\\). Jämför med ändpunkterna.</p>",
+    "ledtrad": "<p>Vad är \\(P'(v)\\) när effekten är som störst? Behöver du jämföra med ändpunkterna?</p>",
     "traningsniva": 5,
     "arbetsinsats": 3,
     "omrTidigare": [
@@ -41168,7 +41181,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "derivata_problemlosning__tillampad_optimering_med_derivata",
-    "ledtrad": "<p>Derivera och skriv om \\(\\cos(2v)\\) så att ekvationen \\(A'(v)=0\\) bara innehåller \\(\\cos v\\).</p>",
+    "ledtrad": "<p>Vilken ekvation får du när \\(A'(v)=0\\)? Hur kan den skrivas med bara \\(\\cos v\\)?</p>",
     "traningsniva": 4,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -41236,7 +41249,7 @@ window.BANKMATO2 = [
       0
     ],
     "självrättning": true,
-    "ledtrad": "<p>Skriv den andra sidan med hjälp av omkretsen. Arean blir då en andragradsfunktion av x.</p>",
+    "ledtrad": "<p>Hur lång är den andra sidan när den ena är \\(x\\)? Vilken sorts funktion blir arean?</p>",
     "svarFormat": [
       "numeriskt",
       "numeriskt"
@@ -41481,8 +41494,8 @@ window.BANKMATO2 = [
     "poang": "1/0/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>En population modelleras av \\(N(t)=1000e^{0{,}2t}\\). Bestäm den momentana tillväxthastigheten vid \\(t=5\\), avrundad till heltal.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera: \\(\\left(e^{kt}\\right)'=ke^{kt}\\)</p><div class=\"facit-matte\">\\[N'(t)=1000\\cdot0{,}2e^{0{,}2t}=200e^{0{,}2t}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(t=5\\)</p><div class=\"facit-matte\">\\[N'(5)=200e^{0{,}2\\cdot5}=200e\\approx544\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Populationen växer med cirka 544 individer per tidsenhet.</p></div>",
+    "t": "<p>En population modelleras av \\(N(t)=1000e^{0{,}2t}\\), där \\(t\\) är tiden i år. Bestäm den momentana tillväxthastigheten vid \\(t=5\\), avrundad till heltal.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera: \\(\\left(e^{kt}\\right)'=ke^{kt}\\)</p><div class=\"facit-matte\">\\[N'(t)=1000\\cdot0{,}2e^{0{,}2t}=200e^{0{,}2t}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(t=5\\)</p><div class=\"facit-matte\">\\[N'(5)=200e^{0{,}2\\cdot5}=200e\\approx544\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Populationen växer med cirka 544 individer per år.</p></div>",
     "familj": "Tangentproblem i tillämpningar",
     "formaga": [
       "procedur",
@@ -41493,7 +41506,7 @@ window.BANKMATO2 = [
     "tolerans": 1,
     "självrättning": true,
     "familjNyckel": "derivata_problemlosning__tangentproblem_i_tillampningar",
-    "ledtrad": "<p>Derivatan i tidpunkten är tangentens lutning och modellens momentana förändringshastighet.</p>",
+    "ledtrad": "<p>Vad betyder momentan tillväxthastighet? Vad ska du göra med \\(N(t)\\) innan du sätter in tiden?</p>",
     "svarFormat": "numeriskt",
     "traningsniva": 2,
     "arbetsinsats": 1,
@@ -41658,7 +41671,7 @@ window.BANKMATO2 = [
       false
     ],
     "familjNyckel": "derivata_problemlosning__geometrisk_optimering_med_derivata",
-    "ledtrad": "<p>Sidan längs ån blir \\(180-2x\\). Arean är \\(x(180-2x)\\). Derivera och sätt derivatan lika med 0.</p>",
+    "ledtrad": "<p>Hur mycket stängsel är kvar till sidan längs ån när de två andra är \\(x\\)? Vad gäller för derivatan när arean är som störst?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>En rektangulär hage ska ligga längs en rak å, så stängsel behövs bara på tre sidor. Man har 180 m stängsel.</p><p>Låt \\(x\\) vara de två sidorna vinkelräta mot ån.</p>",
     "spelDelar": [
@@ -41751,7 +41764,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "derivata_problemlosning__tillampad_optimering_med_derivata",
-    "ledtrad": "<p>Volymen 120 liter ger höjden uttryckt i x. Glasytan är botten plus fyra sidor. Derivera och sätt derivatan lika med 0.</p>",
+    "ledtrad": "<p>Hur många kubikcentimeter är 120 liter? Hur kan höjden skrivas med \\(x\\)?</p>",
     "traningsniva": 4,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -41782,7 +41795,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "derivata_problemlosning__tillampad_optimering_med_derivata",
-    "ledtrad": "<p>Låt den tryckta ytan ha bredden x, så att höjden är \\(384/x\\). Hela affischens area är \\((x+4)(384/x+6)\\). Minimera den.</p>",
+    "ledtrad": "<p>Hur hög är den tryckta ytan när bredden är \\(x\\)? Hur mycket ska läggas till för marginalerna?</p>",
     "traningsniva": 4,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -41868,7 +41881,7 @@ window.BANKMATO2 = [
     "rättSvar": 18.84955592153876,
     "tolerans": 0.05,
     "självrättning": true,
-    "ledtrad": "<p>Höjden är konstant. Skriv volymen som en funktion av bara radien.</p>",
+    "ledtrad": "<p>Vilken storhet är konstant? Hur beror volymen då på radien, och hur beror radien på tiden?</p>",
     "svarFormat": "numeriskt",
     "traningsniva": 3,
     "arbetsinsats": 2,
@@ -42096,7 +42109,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "derivata_problemlosning__geometrisk_optimering_med_derivata",
-    "ledtrad": "<p>Skriv den andra sidan med hjälp av omkretsen. Arean blir då en andragradsfunktion av x.</p>",
+    "ledtrad": "<p>Hur kan den ena sidan skrivas med hjälp av den andra? Var har en andragradsfunktion sitt största värde?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -42402,7 +42415,7 @@ window.BANKMATO2 = [
     "ledtrad": "<p>Skriv arean som en funktion av sidlängden. Hur hänger \\(\\frac{dA}{dt}\\), \\(\\frac{dA}{ds}\\) och \\(\\frac{ds}{dt}\\) ihop?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>En kvadratisk ljusbild på en vägg växer men behåller sin form. När sidlängden är 3,0 m ökar bildens area med 1,8 m²/s.</p><span class=\"fig\"><svg style=\"width:100%;max-width:360px\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 230\" role=\"img\" aria-label=\"Kvadratisk ljusbild med sidlängden s lika med 3,0 meter\"><rect width=\"360\" height=\"230\" fill=\"white\"/><rect x=\"105\" y=\"25\" width=\"150\" height=\"150\" fill=\"#dbeafe\" stroke=\"#164e63\" stroke-width=\"2\"/><path d=\"M105 185v15M255 185v15M105 193H255\" fill=\"none\" stroke=\"#164e63\" stroke-width=\"2\"/><text x=\"180\" y=\"222\" text-anchor=\"middle\" fill=\"#172033\" font-size=\"17\">s = 3,0 m</text></svg></span>",
-    "spelDelar": [{"etikett": "a", "fraga": "<p>Bestäm \\(dA/ds\\) när \\(s=3,0\\) m.</p>", "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera arean med avseende på sidlängden</p><div class=\"facit-matte\">\\[A=s^2\\]</div><div class=\"facit-matte\">\\[\\frac{dA}{ds}=2s\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(s=3{,}0\\)</p><div class=\"facit-matte\">\\[\\frac{dA}{ds}=2\\cdot3{,}0=6{,}0\\]</div><p>Enheten är m²/m, alltså m.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{dA}{ds}=6{,}0\\) m.</p></div>", "niva": "E", "traningsniva": 2, "arbetsinsats": 1, "poang": "1/0/0", "ledtrad": "<p>Skriv kvadratens area som en funktion av sidlängden och derivera med avseende på sidan.</p>"}, {"etikett": "b", "fraga": "<p>Bestäm hur snabbt sidlängden ökar.</p>", "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: \\(\\frac{dA}{dt}=\\frac{dA}{ds}\\cdot\\frac{ds}{dt}\\)</p><div class=\"facit-matte\">\\[\\frac{dA}{dt}=2s\\cdot\\frac{ds}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(\\frac{dA}{dt}=1{,}8\\) och \\(s=3{,}0\\)</p><div class=\"facit-matte\">\\[1{,}8=6{,}0\\cdot\\frac{ds}{dt}\\]</div><div class=\"facit-matte\">\\[\\frac{ds}{dt}=\\frac{1{,}8}{6{,}0}=0{,}30\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sidlängden ökar med 0,30 m/s.</p></div>", "niva": "C", "traningsniva": 3, "arbetsinsats": 1}],
+    "spelDelar": [{"etikett": "a", "fraga": "<p>Bestäm \\(dA/ds\\) när \\(s=3,0\\) m.</p>", "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera arean med avseende på sidlängden</p><div class=\"facit-matte\">\\[A=s^2\\]</div><div class=\"facit-matte\">\\[\\frac{dA}{ds}=2s\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(s=3{,}0\\)</p><div class=\"facit-matte\">\\[\\frac{dA}{ds}=2\\cdot3{,}0=6{,}0\\]</div><p>Enheten är m²/m, alltså m.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{dA}{ds}=6{,}0\\) m.</p></div>", "niva": "E", "traningsniva": 2, "arbetsinsats": 1, "poang": "1/0/0", "ledtrad": "<p>Hur beror kvadratens area på sidan? Vad blir det när du deriverar?</p>"}, {"etikett": "b", "fraga": "<p>Bestäm hur snabbt sidlängden ökar.</p>", "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: \\(\\frac{dA}{dt}=\\frac{dA}{ds}\\cdot\\frac{ds}{dt}\\)</p><div class=\"facit-matte\">\\[\\frac{dA}{dt}=2s\\cdot\\frac{ds}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(\\frac{dA}{dt}=1{,}8\\) och \\(s=3{,}0\\)</p><div class=\"facit-matte\">\\[1{,}8=6{,}0\\cdot\\frac{ds}{dt}\\]</div><div class=\"facit-matte\">\\[\\frac{ds}{dt}=\\frac{1{,}8}{6{,}0}=0{,}30\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sidlängden ökar med 0,30 m/s.</p></div>", "niva": "C", "traningsniva": 3, "arbetsinsats": 1}],
     "traningsniva": 3,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -42648,7 +42661,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "familjNyckel": "derivata_problemlosning__geometrisk_optimering_med_derivata",
-    "ledtrad": "<p>Sidan längs muren blir \\(80-2x\\). Arean är \\(x(80-2x)\\). Derivera och sätt derivatan lika med 0.</p>",
+    "ledtrad": "<p>Hur mycket stängsel blir kvar till sidan längs muren? För vilket mått är arean som störst?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -42966,7 +42979,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "familjNyckel": "derivata_problemlosning__tillampad_optimering_med_derivata",
-    "ledtrad": "<p>Den andra sidan är \\(100/x\\). Skriv omkretsen som funktion av x och minimera den.</p>",
+    "ledtrad": "<p>Hur lång är den andra sidan när den ena är \\(x\\) cm? Hur ser omkretsen ut som funktion av \\(x\\)?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -43121,7 +43134,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "familjNyckel": "forandringshastigheter__samband_mellan_forandringshastigheter",
-    "ledtrad": "<p>Både radien och höjden ändras. Använd sambandet mellan dem för att skriva volymen med bara \\(h\\).</p>",
+    "ledtrad": "<p>Vilken av radien och höjden kan du byta ut med hjälp av sambandet i texten? Vad är givet om volymen?</p>",
     "traningsniva": 4,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -43196,7 +43209,7 @@ window.BANKMATO2 = [
       "numeriskt"
     ],
     "familjNyckel": "derivata_problemlosning__geometrisk_optimering_med_derivata",
-    "ledtrad": "<p>Låt bredden vara \\(x\\) och använd arean för att skriva höjden med \\(x\\). Tänk på att över- och underkanten kostar dubbelt så mycket per meter.</p>",
+    "ledtrad": "<p>Hur hög är skylten när bredden är \\(x\\)? Vilka kanter kostar dubbelt så mycket?</p>",
     "traningsniva": 5,
     "arbetsinsats": 3,
     "omrTidigare": [
@@ -43301,7 +43314,7 @@ window.BANKMATO2 = [
     "rättSvar": null,
     "tolerans": null,
     "självrättning": false,
-    "ledtrad": "<p>Den andra sidan är \\(48/x\\). Skriv omkretsen som funktion av x, minimera och kontrollera med en teckentabell.</p>",
+    "ledtrad": "<p>Hur kan den ena sidan skrivas med hjälp av den andra? Hur visar du att derivatans nollställe ger ett minimum?</p>",
     "spel": false,
     "traningsniva": 3,
     "arbetsinsats": 2,
@@ -43365,7 +43378,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "derivata_problemlosning__geometrisk_optimering_med_derivata",
-    "ledtrad": "<p>Volymen är 330 cm³. Uttryck höjden i radien och sätt in den i burkens totala area.</p>",
+    "ledtrad": "<p>Hur många kubikcentimeter är 0,33 liter? Hur kan höjden skrivas med radien?</p>",
     "traningsniva": 4,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -43428,7 +43441,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "forandringshastigheter__samband_mellan_forandringshastigheter",
-    "ledtrad": "<p>Höjden är konstant. Skriv volymen som en funktion av bara radien.</p>",
+    "ledtrad": "<p>Vilken storhet ändras inte? Hur ser volymen ut som funktion av radien?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -43525,7 +43538,7 @@ window.BANKMATO2 = [
     "tolerans": 0,
     "självrättning": true,
     "familjNyckel": "derivata_problemlosning__geometrisk_optimering_med_derivata",
-    "ledtrad": "<p>Uttryck både bredd och höjd med samma variabel innan du deriverar.</p>",
+    "ledtrad": "<p>Hur bred och hur hög är rektangeln när det högra hörnet ligger vid \\(x\\)?</p>",
     "svarFormat": "numeriskt",
     "traningsniva": 3,
     "arbetsinsats": 2,
@@ -43605,8 +43618,8 @@ window.BANKMATO2 = [
     "poang": "1/0/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>Temperaturen modelleras av \\(T(t)=20+60e^{-0{,}1t}\\) °C. Bestäm \\(T'(10)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera: \\(\\left(e^{kt}\\right)'=ke^{kt}\\)</p><div class=\"facit-matte\">\\[T'(t)=60\\cdot(-0{,}1)e^{-0{,}1t}=-6e^{-0{,}1t}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(t=10\\)</p><div class=\"facit-matte\">\\[T'(10)=-6e^{-1}\\approx-2{,}21\\]</div><p>Minustecknet visar att temperaturen sjunker.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(T'(10)\\approx-2{,}21\\) °C per tidsenhet.</p></div>",
+    "t": "<p>Temperaturen i en kopp te är \\(T(t)=20+60e^{-0{,}1t}\\) °C efter \\(t\\) minuter. Bestäm \\(T'(10)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera: \\(\\left(e^{kt}\\right)'=ke^{kt}\\)</p><div class=\"facit-matte\">\\[T'(t)=60\\cdot(-0{,}1)e^{-0{,}1t}=-6e^{-0{,}1t}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(t=10\\)</p><div class=\"facit-matte\">\\[T'(10)=-6e^{-1}\\approx-2{,}21\\]</div><p>Minustecknet visar att temperaturen sjunker.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(T'(10)\\approx-2{,}21\\) °C per minut.</p></div>",
     "familj": "Tangentproblem i tillämpningar",
     "formaga": [
       "procedur"
@@ -43648,7 +43661,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "familjNyckel": "derivata_problemlosning__tangentproblem_i_tillampningar",
-    "ledtrad": "<p>Derivatan av \\(\\ln x\\) är \\(1/x\\).</p>",
+    "ledtrad": "<p>Vad är derivatan av \\(\\ln x\\)? Hur hör den ihop med lutningen?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "omrTidigare": [
@@ -43679,7 +43692,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "familjNyckel": "derivata_problemlosning__tangentproblem_i_tillampningar",
-    "ledtrad": "<p>Tangentens lutning är derivatans värde vid det angivna värdet på variabeln.</p>",
+    "ledtrad": "<p>Vad blir \\(s'(t)\\)? Vad ska du sätta in i den?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "omrTidigare": [
@@ -43710,7 +43723,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "familjNyckel": "derivata_problemlosning__tangentproblem_i_tillampningar",
-    "ledtrad": "<p>Tangentens lutning är derivatans värde vid det angivna värdet på variabeln.</p>",
+    "ledtrad": "<p>Vad blir derivatan av varje term? Vad blir de när \\(x=1\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "omrTidigare": [
@@ -43742,7 +43755,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "familjNyckel": "derivata_problemlosning__tangentproblem_i_tillampningar",
-    "ledtrad": "<p>Tangentens lutning är derivatans värde vid det angivna värdet på variabeln.</p>",
+    "ledtrad": "<p>Vilken bokstav är variabeln, och vilken är en konstant? Vad blir \\(A'(r)\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "omrTidigare": [
@@ -43806,7 +43819,7 @@ window.BANKMATO2 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "m/s",
-    "ledtrad": "<p>Hastigheten är derivatan av sträckan.</p>",
+    "ledtrad": "<p>Hur hör hastigheten ihop med sträckan? Vad blir \\(s'(t)\\)?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -43837,7 +43850,7 @@ window.BANKMATO2 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Tangentens lutning är derivatans värde.</p>",
+    "ledtrad": "<p>Vad blir derivatan av \\(x^2\\)? Vilket \\(x\\) ska du sätta in?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -43868,7 +43881,7 @@ window.BANKMATO2 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Sätt derivatan lika med noll.</p>",
+    "ledtrad": "<p>Vilken lutning har grafen i sin lägsta punkt?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -43900,7 +43913,7 @@ window.BANKMATO2 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "m/h",
-    "ledtrad": "<p>Förändringshastigheten är derivatan.</p>",
+    "ledtrad": "<p>Vad beskriver hur snabbt nivån ändras? Vad blir \\(h'(t)\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -43932,7 +43945,7 @@ window.BANKMATO2 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "kr/st",
-    "ledtrad": "<p>Derivera kostnadsfunktionen och sätt in \\(x=50\\).</p>",
+    "ledtrad": "<p>Vad blir \\(K'(x)\\)? Vad händer med den fasta kostnaden när du deriverar?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -43963,7 +43976,7 @@ window.BANKMATO2 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Bestäm först var derivatan är noll.</p>",
+    "ledtrad": "<p>För vilket \\(x\\) är derivatan noll? Vad är funktionsvärdet där?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -44027,7 +44040,7 @@ window.BANKMATO2 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "s",
-    "ledtrad": "<p>I högsta punkten är derivatan noll.</p>",
+    "ledtrad": "<p>Vilken hastighet har bollen i den högsta punkten? Hur hör den ihop med \\(h(t)\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -44527,7 +44540,7 @@ window.BANKMATO2 = [
         "poang": "1/0/0",
         "traningsniva": 2,
         "arbetsinsats": 1,
-        "ledtrad": "<p>Skriv funktionen som en linjär del plus en bråkterm som går mot noll för stora |x|.</p>"
+        "ledtrad": "<p>För vilket \\(x\\) är funktionen inte definierad? Vad blir kvar för stora \\(|x|\\) när du har delat täljaren med nämnaren?</p>"
       },
       {
         "etikett": "b",
@@ -44545,7 +44558,7 @@ window.BANKMATO2 = [
           "Minimum: x",
           "Minimum: y"
         ],
-        "ledtrad": "<p>Lös f′(x)=0 och undersök teckenbytena. Sätt in x-värdena i originalfunktionen.</p>"
+        "ledtrad": "<p>Var är derivatan noll? Vilket teckenbyte hör till ett maximum, och vilket till ett minimum?</p>"
       },
       {
         "etikett": "c",
@@ -44848,7 +44861,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "grafer_derivator__grafanalys_med_derivata",
-    "ledtrad": "<p>Derivera och skriv derivatan som ett enda bråk. För c) kan du undersöka det största värdet av \\(a-a\\ln a\\).</p>",
+    "ledtrad": "<p>Var är derivatan noll, uttryckt i \\(a\\)? Vad blir funktionsvärdet där, och hur stort kan det som mest bli?</p>",
     "spel": false,
     "traningsniva": 5,
     "arbetsinsats": 3,
@@ -45267,7 +45280,7 @@ window.BANKMATO2 = [
         "poang": "1/0/0",
         "traningsniva": 2,
         "arbetsinsats": 1,
-        "ledtrad": "<p>Undersök vad som händer när x närmar sig definitionsmängdens vänstra gräns.</p>"
+        "ledtrad": "<p>Var slutar funktionen att vara definierad? Vad händer med funktionsvärdet när \\(x\\) närmar sig den gränsen?</p>"
       },
       {
         "etikett": "b",
@@ -45277,7 +45290,7 @@ window.BANKMATO2 = [
         "poang": "0/1/0",
         "traningsniva": 3,
         "arbetsinsats": 1,
-        "ledtrad": "<p>Derivera och undersök var derivatan byter från negativ till positiv.</p>"
+        "ledtrad": "<p>Var är derivatan noll? Vilket tecken har den på var sida om punkten?</p>"
       },
       {
         "etikett": "c",
@@ -45289,7 +45302,7 @@ window.BANKMATO2 = [
         "traningsniva": 3,
         "arbetsinsats": 1,
         "svarsstruktur": "mängd",
-        "ledtrad": "<p>Rita funktionen och linjen y=2 i samma koordinatsystem.</p>"
+        "ledtrad": "<p>Hur många gånger skär grafen den vågräta linjen? Kan ekvationen lösas för hand?</p>"
       }],
     "familjNyckel": "olika_grafer__grafanalys_av_specialfunktioner",
     "ledtrad": "<p>För vilket \\(x\\) blir nämnaren 0? Var byter derivatan tecken? I c) kan du rita grafen och linjen i ett digitalt verktyg.</p>",
@@ -46129,7 +46142,7 @@ window.BANKMATO2 = [
           "x",
           "y"
         ],
-        "ledtrad": "<p>Bestäm var derivatan byter från negativ till positiv. Beräkna sedan funktionsvärdet där.</p>"
+        "ledtrad": "<p>Var är derivatan noll? Hur ser du att punkten är en minimipunkt?</p>"
       },
       {
         "etikett": "b",
@@ -46141,7 +46154,7 @@ window.BANKMATO2 = [
         "traningsniva": 2,
         "arbetsinsats": 1,
         "svarsstruktur": "mängd",
-        "ledtrad": "<p>Rita funktionen och linjen y=1 i samma koordinatsystem.</p>"
+        "ledtrad": "<p>Vilken linje kan du rita tillsammans med grafen? Hur många skärningar ser du?</p>"
       }],
     "familjNyckel": "olika_grafer__grafanalys_av_specialfunktioner",
     "ledtrad": "<p>Var är derivatan 0? I b) kan du rita grafen och en vågrät linje i ett digitalt verktyg.</p>",
@@ -46703,7 +46716,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "sneda_asymptoter__asymptoter_med_polynomdivision",
-    "ledtrad": "<p>Undersök först var nämnaren är 0. Dividera sedan täljaren med nämnaren.</p>",
+    "ledtrad": "<p>För vilket \\(x\\) är nämnaren noll? Vad blir kvoten och resten när du delar täljaren med nämnaren?</p>",
     "spel": false,
     "traningsniva": 2,
     "arbetsinsats": 2,
@@ -46906,7 +46919,7 @@ window.BANKMATO2 = [
       true
     ],
     "familjNyckel": "olika_grafer__grafanalys_av_specialfunktioner",
-    "ledtrad": "<p>Dividera täljaren med nämnaren. Då blir både asymptoterna och derivatan enklare att bestämma.</p>",
+    "ledtrad": "<p>Vad blir funktionen när du har delat täljaren med nämnaren? Hur hjälper den formen dig i båda uppgifterna?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Funktionen ges av</p><p>\\[f(x)=\\frac{x^2+1}{x-2}.\\]</p>",
     "spelDelar": [{
@@ -46922,7 +46935,7 @@ window.BANKMATO2 = [
           "a (lodrät)",
           "g(x) (sned)"
         ],
-        "ledtrad": "<p>Skriv funktionen som en linjär del plus en bråkterm som går mot noll för stora |x|.</p>"
+        "ledtrad": "<p>Vilket \\(x\\) är inte tillåtet? Vad blir kvoten när täljaren delas med nämnaren?</p>"
       },
       {
         "etikett": "b",
@@ -46939,7 +46952,7 @@ window.BANKMATO2 = [
           "Minimum: x",
           "Minimum: y"
         ],
-        "ledtrad": "<p>Lös f′(x)=0 och undersök teckenbytena. Sätt in x-värdena i originalfunktionen.</p>"
+        "ledtrad": "<p>Vilka \\(x\\) ger derivatan noll? Vilket tecken har derivatan mellan dem och utanför dem?</p>"
       }],
     "svarFormat": [
       [
@@ -47402,7 +47415,7 @@ window.BANKMATO2 = [
         "niva": "C",
         "traningsniva": 3,
         "arbetsinsats": 1,
-        "ledtrad": "<p>Undersök derivatans tecken på grenen x&gt;1.</p>"
+        "ledtrad": "<p>Var till höger om \\(x=1\\) är derivatan noll? Byter den tecken från minus till plus där?</p>"
       },
       {
         "etikett": "b",
@@ -47413,7 +47426,7 @@ window.BANKMATO2 = [
         "traningsniva": 3,
         "arbetsinsats": 1,
         "svarsstruktur": "mängd",
-        "ledtrad": "<p>Rita grafen och linjen y=10. Undersök båda sidorna om x=1.</p>"
+        "ledtrad": "<p>Var skär grafen linjen \\(y=10\\)? Finns det skärningar på båda sidor om \\(x=1\\)?</p>"
       }],
     "familjNyckel": "olika_grafer__grafanalys_av_specialfunktioner",
     "ledtrad": "<p>Var är derivatan 0 på den högra grenen? I b) får du en polynomekvation om du multiplicerar med nämnaren.</p>",
@@ -47572,7 +47585,7 @@ window.BANKMATO2 = [
     "rättSvar": null,
     "tolerans": null,
     "självrättning": false,
-    "ledtrad": "<p>Dividera täljaren med \\(x-2\\) och jämför kvoten med \\(x+5\\).</p>",
+    "ledtrad": "<p>Vad blir kvoten när täljaren delas med \\(x-2\\)? Har \\(b\\) någon betydelse för den sneda asymptoten?</p>",
     "spel": false,
     "traningsniva": 3,
     "arbetsinsats": 2,
@@ -47721,7 +47734,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "kurvor_asymptoter__skissa_grafer_och_asymptoter",
-    "ledtrad": "<p>Skriv \\(|x|\\) utan absolutbelopp för \\(x\\gt0\\) och för \\(x\\lt0\\).</p>",
+    "ledtrad": "<p>Vad är \\(|x|\\) när \\(x\\) är positivt, och vad är det när \\(x\\) är negativt? Vad närmar sig kvoten i varje fall?</p>",
     "spel": false,
     "traningsniva": 4,
     "arbetsinsats": 3,
@@ -47964,7 +47977,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": true,
     "familjNyckel": "olika_grafer__grafanalys_av_specialfunktioner",
-    "ledtrad": "<p>Undersök vad som händer med \\(\\ln x\\) när \\(x\\) närmar sig 0 från höger.</p>",
+    "ledtrad": "<p>Vad händer med \\(\\ln x\\) när \\(x\\) är ett mycket litet positivt tal?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "omrTidigare": [
@@ -48371,7 +48384,7 @@ window.BANKMATO2 = [
     "miniräknare": true,
     "geogebra": false,
     "självrättning": true,
-    "ledtrad": "<p>Derivera med kvotregeln och bryt ut \\(e^x\\).</p>",
+    "ledtrad": "<p>Vilken regel gäller för ett bråk? Vad kan du bryta ut ur täljaren, och vad måste då vara noll?</p>",
     "spel": true,
     "traningsniva": 3,
     "arbetsinsats": 2,
@@ -48513,7 +48526,7 @@ window.BANKMATO2 = [
       "procedur"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Dela täljare och nämnare med \\(x\\).</p>",
+    "ledtrad": "<p>Vad händer med \\(\\frac1x\\) när \\(x\\) blir mycket stort? Vilka termer betyder då mest?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -48891,7 +48904,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "integraler_primitiva__bestam_primitiva_funktioner",
-    "ledtrad": "<p>Skriv \\(2/x^2\\), \\(\\sqrt x\\) och \\(x^{-3}\\) som potenser av x innan du använder att \\(x^n\\) har den primitiva funktionen \\(\\frac{x^{n+1}}{n+1}\\).</p>",
+    "ledtrad": "<p>Hur kan bråket i b och roten i c skrivas som potenser? Vad händer med exponenten när du går baklänges från en derivata?</p>",
     "spelIntro": "<p>Bestäm en primitiv funktion.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -48988,7 +49001,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "integraler_primitiva__bestamda_integraler_med_trigonometriska_funktioner",
-    "ledtrad": "<p>I d) behövs en inre faktor: \\(e^{2x}\\) har den primitiva funktionen \\(\\frac12e^{2x}\\).</p>",
+    "ledtrad": "<p>Vilka funktioner har integranderna som derivata? Vilken faktor behöver du ta hänsyn till i d?</p>",
     "spelIntro": "<p>Beräkna.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -49130,7 +49143,7 @@ window.BANKMATO2 = [
       true
     ],
     "familjNyckel": "integraler_primitiva__bestam_primitiva_funktioner",
-    "ledtrad": "<p>Använd att \\(x^n\\) har den primitiva funktionen \\(\\frac{x^{n+1}}{n+1}\\). En primitiv funktion till \\(1/x\\) är \\(\\ln x\\).</p>",
+    "ledtrad": "<p>Vilken funktion ger varje uttryck när den deriveras? Vilken term går inte att lösa med potensregeln?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Bestäm en primitiv funktion.</p>",
     "spelDelar": [
@@ -49362,7 +49375,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "integraler_primitiva__bestam_primitiva_funktioner",
-    "ledtrad": "<p>Bestäm först en primitiv funktion med en konstant C. Sätt sedan in villkoret för att bestämma C.</p>",
+    "ledtrad": "<p>Hur ser alla primitiva funktioner ut? Vilket värde på konstanten ger rätt funktionsvärde?</p>",
     "spelIntro": "<p>Bestäm den primitiva funktion \\(F\\) som uppfyller villkoret.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
@@ -49459,7 +49472,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "integraler_primitiva__berakna_bestamda_integraler",
-    "ledtrad": "<p>Bestäm en primitiv funktion och beräkna \\(F(b)-F(a)\\). Skriv \\(\\sqrt x\\) som \\(x^{1/2}\\) i d).</p>",
+    "ledtrad": "<p>Vad är en primitiv funktion i varje fall? Vilken exponent motsvarar roten i d?</p>",
     "spelIntro": "<p>Beräkna.</p>",
     "traningsniva": 1,
     "arbetsinsats": 3,
@@ -49490,7 +49503,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "uttryck",
     "familjNyckel": "integraler_primitiva__bestamda_integraler_med_trigonometriska_funktioner",
-    "ledtrad": "<p>Trigonometriska ettan gör att \\(\\sin^2x+\\cos^2x\\) kan ersättas med 1.</p>",
+    "ledtrad": "<p>Vad är \\(\\sin^2x+\\cos^2x\\) för alla \\(x\\)? Vad blir då kvar att integrera?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "omrTidigare": [
@@ -49534,7 +49547,7 @@ window.BANKMATO2 = [
       true
     ],
     "familjNyckel": "integraler_primitiva__bestam_primitiva_funktioner",
-    "ledtrad": "<p>I c) och d) behövs en inre faktor. Kontrollera genom att derivera ditt svar.</p>",
+    "ledtrad": "<p>Vilken funktion ger uttrycket när den deriveras? Vad händer med den inre derivatan i c och d?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Bestäm en primitiv funktion och kontrollera genom derivering.</p>",
     "spelDelar": [
@@ -49811,7 +49824,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "familjNyckel": "integraler_primitiva__berakna_bestamda_integraler",
-    "ledtrad": "<p>Integralen saknar en primitiv funktion som går att skriva upp. Beräkna den numeriskt.</p>",
+    "ledtrad": "<p>Finns det en primitiv funktion som går att skriva upp? Hur får du annars fram ett värde?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -49873,7 +49886,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "uttryck",
     "familjNyckel": "integraler_primitiva__berakna_bestamda_integraler",
-    "ledtrad": "<p>Integranden är derivatan av produkten \\(g(x)h(x)\\) enligt produktregeln.</p>",
+    "ledtrad": "<p>Vilken deriveringsregel ger ett uttryck av den formen? Vad är då en primitiv funktion?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -49903,7 +49916,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "uttryck",
     "familjNyckel": "integraler_primitiva__bestamda_integraler_med_trigonometriska_funktioner",
-    "ledtrad": "<p>Trigonometriska ettan gör att \\(\\sin^2x+\\cos^2x\\) kan ersättas med 1.</p>",
+    "ledtrad": "<p>Hur kan de två första termerna förenklas? Vad är en primitiv funktion till \\(\\cos x\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "omrTidigare": [
@@ -49999,7 +50012,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "integraler_primitiva__bestamda_integraler_med_trigonometriska_funktioner",
-    "ledtrad": "<p>Den primitiva funktionen till \\(\\cos(kx)\\) är \\(\\frac1k\\sin(kx)\\), och till \\(\\sin(kx)\\) är den \\(-\\frac1k\\cos(kx)\\).</p>",
+    "ledtrad": "<p>Vad får du om du deriverar \\(\\sin(kx)\\) och \\(\\cos(kx)\\)? Vilken faktor måste du kompensera för?</p>",
     "spelIntro": "<p>Beräkna.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -50044,7 +50057,7 @@ window.BANKMATO2 = [
       true
     ],
     "familjNyckel": "integraler_primitiva__bestam_primitiva_funktioner",
-    "ledtrad": "<p>I b) och c) behövs en inre faktor: dela med talet framför x.</p>",
+    "ledtrad": "<p>Hur kan du kontrollera din primitiva funktion? Vilken faktor kommer från den inre derivatan i b och c?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Bestäm en primitiv funktion \\(F\\) till \\(f\\).</p>",
     "spelDelar": [
@@ -50272,7 +50285,7 @@ window.BANKMATO2 = [
       "b"
     ],
     "familjNyckel": "integraler_primitiva__berakna_bestamda_integraler",
-    "ledtrad": "<p>Dela upp området i trianglar och rektanglar. Areor under x-axeln räknas negativt i a) men positivt i b).</p>",
+    "ledtrad": "<p>Vilka enkla figurer består området av? Vilka av dem ligger under \\(x\\)-axeln?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Grafen är linjär mellan de markerade punkterna.</p><span class=\"fig\"><svg preserveAspectRatio=\"xMidYMid meet\" width=\"470\" height=\"260\" viewBox=\"0 0 470 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Styckvis linjär graf med markerade brytpunkter\"><rect x=\"1\" y=\"1\" width=\"468\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><g stroke=\"#E8ECEF\"><line x1=\"55\" y1=\"25\" x2=\"55\" y2=\"225\"/><line x1=\"100\" y1=\"25\" x2=\"100\" y2=\"225\"/><line x1=\"145\" y1=\"25\" x2=\"145\" y2=\"225\"/><line x1=\"190\" y1=\"25\" x2=\"190\" y2=\"225\"/><line x1=\"235\" y1=\"25\" x2=\"235\" y2=\"225\"/><line x1=\"280\" y1=\"25\" x2=\"280\" y2=\"225\"/><line x1=\"325\" y1=\"25\" x2=\"325\" y2=\"225\"/><line x1=\"370\" y1=\"25\" x2=\"370\" y2=\"225\"/><line x1=\"415\" y1=\"25\" x2=\"415\" y2=\"225\"/><line x1=\"55\" y1=\"225\" x2=\"415\" y2=\"225\"/><line x1=\"55\" y1=\"200\" x2=\"415\" y2=\"200\"/><line x1=\"55\" y1=\"175\" x2=\"415\" y2=\"175\"/><line x1=\"55\" y1=\"150\" x2=\"415\" y2=\"150\"/><line x1=\"55\" y1=\"125\" x2=\"415\" y2=\"125\"/><line x1=\"55\" y1=\"100\" x2=\"415\" y2=\"100\"/><line x1=\"55\" y1=\"75\" x2=\"415\" y2=\"75\"/><line x1=\"55\" y1=\"50\" x2=\"415\" y2=\"50\"/><line x1=\"55\" y1=\"25\" x2=\"415\" y2=\"25\"/></g><line x1=\"55\" y1=\"125\" x2=\"415\" y2=\"125\" stroke=\"#2B2527\" stroke-width=\"1.6\"/><line x1=\"55\" y1=\"25\" x2=\"55\" y2=\"225\" stroke=\"#2B2527\" stroke-width=\"1.6\"/><polyline points=\"55,125 145,75 280,175 415,100\" fill=\"none\" stroke=\"#B43123\" stroke-width=\"2.5\"/><text x=\"145\" y=\"64\" font-family=\"sans-serif\" font-size=\"11\">(2,2)</text><text x=\"280\" y=\"192\" font-family=\"sans-serif\" font-size=\"11\">(5,-2)</text><text x=\"405\" y=\"92\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"11\">(8,1)</text><text x=\"405\" y=\"117\" font-family=\"sans-serif\" font-size=\"11\">x</text><text x=\"64\" y=\"38\" font-family=\"sans-serif\" font-size=\"11\">f(x)</text></svg></span>",
     "spelDelar": [
@@ -50324,7 +50337,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "bråk",
     "familjNyckel": "integraler_primitiva__berakna_bestamda_integraler",
-    "ledtrad": "<p>Integranden är derivatan av produkten \\(g(x)h(x)\\) enligt produktregeln.</p>",
+    "ledtrad": "<p>Vilken produkt har integranden som derivata? Vad är den i gränserna 0 och 1?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -50354,7 +50367,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "familjNyckel": "integraler_primitiva__berakna_bestamda_integraler",
-    "ledtrad": "<p>\\(1+\\tan^2x\\) är derivatan av \\(\\tan x\\).</p>",
+    "ledtrad": "<p>Vilken funktion har derivatan \\(1+\\tan^2x\\)?</p>",
     "traningsniva": 3,
     "arbetsinsats": 1,
     "omrTidigare": [
@@ -50384,7 +50397,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "uttryck",
     "familjNyckel": "integraler_primitiva__bestamda_integraler_med_trigonometriska_funktioner",
-    "ledtrad": "<p>Integranden är derivatan av produkten \\(g(x)h(x)\\) enligt produktregeln.</p>",
+    "ledtrad": "<p>Känner du igen produktregeln? Vad är \\(g(x)h(x)\\) i de två gränserna?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -50414,7 +50427,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "familjNyckel": "integraler_primitiva__berakna_bestamda_integraler",
-    "ledtrad": "<p>Integralen saknar en primitiv funktion som går att skriva upp. Beräkna den numeriskt.</p>",
+    "ledtrad": "<p>Vad händer om du försöker hitta en primitiv funktion? Vilket hjälpmedel kan ge ett närmevärde?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -50542,7 +50555,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "integraler_primitiva__bestam_primitiva_funktioner",
-    "ledtrad": "<p>Bestäm en primitiv funktion med en konstant C och använd funktionsvärdet för att bestämma C.</p>",
+    "ledtrad": "<p>Vilka funktioner har den givna derivatan? Hur använder du funktionsvärdet?</p>",
     "spelIntro": "<p>Bestäm \\(F(x)\\) om \\(F'\\) och ett funktionsvärde är givna.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -50639,7 +50652,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "integraler_primitiva__bestamda_integraler_med_trigonometriska_funktioner",
-    "ledtrad": "<p>Bestäm en primitiv funktion till varje integrand och beräkna \\(F(b)-F(a)\\).</p>",
+    "ledtrad": "<p>Vad är en primitiv funktion till varje integrand? I vilken ordning sätts gränserna in?</p>",
     "spelIntro": "<p>Beräkna.</p>",
     "traningsniva": 1,
     "arbetsinsats": 3,
@@ -50767,7 +50780,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "integraler_primitiva__bestamda_integraler_med_trigonometriska_funktioner",
-    "ledtrad": "<p>Dela med talet framför x i a)–c). I d) är \\(\\frac{(3x+1)^3}{9}\\) en primitiv funktion, eller så multiplicerar du ut först.</p>",
+    "ledtrad": "<p>Vilken inre derivata har varje funktion? Vill du använda den i d eller utveckla kvadraten först?</p>",
     "spelIntro": "<p>Beräkna exakt.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -50799,7 +50812,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "familjNyckel": "integraler_primitiva__berakna_bestamda_integraler",
-    "ledtrad": "<p>Beräkna integralen uttryckt i k och sätt den lika med 10.</p>",
+    "ledtrad": "<p>Vad blir integralen med \\(k\\) kvar? Vilken ekvation ger villkoret?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -50895,7 +50908,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "integraler_primitiva__bestam_primitiva_funktioner",
-    "ledtrad": "<p>Skriv \\(\\sqrt x\\) som \\(x^{1/2}\\) och använd att \\(x^n\\) har den primitiva funktionen \\(\\frac{x^{n+1}}{n+1}\\).</p>",
+    "ledtrad": "<p>Hur skrivs roten som en potens? Vilket tecken får en primitiv funktion till sinus?</p>",
     "spelIntro": "<p>Bestäm en primitiv funktion.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -51089,7 +51102,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "integraler_primitiva__bestamda_integraler_med_trigonometriska_funktioner",
-    "ledtrad": "<p>Den primitiva funktionen till \\(\\sin x\\) är \\(-\\cos x\\) och till \\(\\cos x\\) är den \\(\\sin x\\).</p>",
+    "ledtrad": "<p>Vilken funktion har derivatan \\(\\sin x\\), och vilken har derivatan \\(\\cos x\\)? Var blir tecknet minus?</p>",
     "spelIntro": "<p>Beräkna.</p>",
     "traningsniva": 1,
     "arbetsinsats": 3,
@@ -51120,7 +51133,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "uttryck",
     "familjNyckel": "integraler_primitiva__bestamda_integraler_med_trigonometriska_funktioner",
-    "ledtrad": "<p>Skriv \\(\\sin x\\cos x\\) som \\(\\frac12\\sin2x\\) med formeln för dubbla vinkeln.</p>",
+    "ledtrad": "<p>Hur kan \\(\\sin x\\cos x\\) skrivas med dubbla vinkeln? Vad är en primitiv funktion till det?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "omrTidigare": [
@@ -51150,7 +51163,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "uttryck",
     "familjNyckel": "integraler_primitiva__bestamda_integraler_med_trigonometriska_funktioner",
-    "ledtrad": "<p>Integranden är derivatan av produkten \\(g(x)h(x)\\) enligt produktregeln.</p>",
+    "ledtrad": "<p>Vad blir produkten \\(g(x)h(x)\\)? Behöver du alls räkna ut \\(g'\\) och \\(h'\\)?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -51180,7 +51193,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "uttryck",
     "familjNyckel": "integraler_primitiva__berakna_bestamda_integraler",
-    "ledtrad": "<p>Integranden är derivatan av produkten \\(g(x)h(x)\\) enligt produktregeln.</p>",
+    "ledtrad": "<p>Vilken funktion får integranden som derivata? Vad är \\(e^{\\ln2}\\)?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -51210,7 +51223,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "familjNyckel": "integraler_primitiva__berakna_bestamda_integraler",
-    "ledtrad": "<p>Integralen saknar en primitiv funktion som går att skriva upp. Beräkna den numeriskt.</p>",
+    "ledtrad": "<p>Kan integralen beräknas exakt för hand? Hur får du annars fram ett närmevärde?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -51240,7 +51253,7 @@ window.BANKMATO2 = [
     "rättSvar": 3,
     "tolerans": 0,
     "självrättning": true,
-    "ledtrad": "<p>Den primitiva funktionen till \\(\\sin x\\) är \\(-\\cos x\\) och till \\(\\cos x\\) är den \\(\\sin x\\).</p>",
+    "ledtrad": "<p>Vilka funktioner har derivatorna \\(\\sin x\\) och \\(\\cos x\\)? Vad blir värdena i de två gränserna?</p>",
     "svarFormat": "numeriskt",
     "traningsniva": 2,
     "arbetsinsats": 2,
@@ -51285,7 +51298,7 @@ window.BANKMATO2 = [
       true
     ],
     "familjNyckel": "integraler_primitiva__bestam_primitiva_funktioner",
-    "ledtrad": "<p>Använd att \\(x^n\\) har den primitiva funktionen \\(\\frac{x^{n+1}}{n+1}\\). En primitiv funktion till \\(1/x\\) är \\(\\ln x\\).</p>",
+    "ledtrad": "<p>Vilken funktion ger varje uttryck när den deriveras? Vad har derivatan \\(\\frac1x\\)?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Bestäm en primitiv funktion.</p>",
     "spelDelar": [
@@ -51434,7 +51447,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "integraler_primitiva__berakna_bestamda_integraler",
-    "ledtrad": "<p>I b) är funktionen udda. I c) skriver du \\(1/\\sqrt x\\) som \\(x^{-1/2}\\).</p>",
+    "ledtrad": "<p>Vad händer med arean på var sida om \\(y\\)-axeln i b? Vilken exponent motsvarar \\(\\frac1{\\sqrt x}\\)?</p>",
     "spelIntro": "<p>Beräkna exakt.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -51517,7 +51530,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "integraler_primitiva__bestamda_integraler_med_trigonometriska_funktioner",
-    "ledtrad": "<p>Bestäm en primitiv funktion till varje integrand och beräkna \\(F(b)-F(a)\\).</p>",
+    "ledtrad": "<p>Vilken funktion har derivatan \\(\\frac1x\\)? Vad är \\(\\ln(e^2)\\)?</p>",
     "spelIntro": "<p>Beräkna.</p>",
     "traningsniva": 1,
     "arbetsinsats": 2,
@@ -51614,7 +51627,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "integraler_primitiva__bestam_primitiva_funktioner",
-    "ledtrad": "<p>I b) och c) behövs en inre faktor: dela med talet framför x.</p>",
+    "ledtrad": "<p>Vad får du om du deriverar \\(e^{2x}\\) och \\(\\sin3x\\)? Vad måste du då kompensera för?</p>",
     "spelIntro": "<p>Bestäm en primitiv funktion.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -51683,7 +51696,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "integraler_primitiva__berakna_bestamda_integraler",
-    "ledtrad": "<p>Medelvärdet är integralen över intervallet delad med intervallets längd.</p>",
+    "ledtrad": "<p>Hur hög är en rektangel som har samma area och samma bredd som området under grafen?</p>",
     "spelIntro": "<p>Bestäm medelvärdet av funktionen.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
@@ -51907,7 +51920,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "integraler_primitiva__berakna_bestamda_integraler",
-    "ledtrad": "<p>Bestäm en primitiv funktion term för term och beräkna \\(F(b)-F(a)\\).</p>",
+    "ledtrad": "<p>Vad är en primitiv funktion till varje term? Vad blir det med en negativ gräns i c?</p>",
     "spelIntro": "<p>Beräkna.</p>",
     "traningsniva": 1,
     "arbetsinsats": 3,
@@ -52004,7 +52017,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "integraler_primitiva__bestam_primitiva_funktioner",
-    "ledtrad": "<p>Använd att \\(x^n\\) har den primitiva funktionen \\(\\frac{x^{n+1}}{n+1}\\). En primitiv funktion till \\(1/x\\) är \\(\\ln x\\).</p>",
+    "ledtrad": "<p>Vilken funktion har du deriverat om resultatet är \\(\\cos x\\), \\(e^x\\) eller \\(\\frac1x\\)?</p>",
     "spelIntro": "<p>Bestäm en primitiv funktion.</p>",
     "traningsniva": 1,
     "arbetsinsats": 3,
@@ -52101,7 +52114,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "integraler_primitiva__bestam_primitiva_funktioner",
-    "ledtrad": "<p>Använd att \\(x^n\\) har den primitiva funktionen \\(\\frac{x^{n+1}}{n+1}\\). Skriv \\(x^{-2}\\) på samma sätt.</p>",
+    "ledtrad": "<p>Vad händer med exponenten när du deriverar? Hur går du baklänges?</p>",
     "spelIntro": "<p>Bestäm en primitiv funktion till funktionen.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -52229,7 +52242,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "familjNyckel": "integraler_primitiva__berakna_bestamda_integraler",
-    "ledtrad": "<p>Integralen saknar en primitiv funktion som går att skriva upp. Beräkna den numeriskt.</p>",
+    "ledtrad": "<p>Finns det en primitiv funktion som du kan skriva upp? Hur kan räknaren hjälpa dig?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -52261,7 +52274,7 @@ window.BANKMATO2 = [
     "rättSvar": 6,
     "tolerans": 0,
     "självrättning": true,
-    "ledtrad": "<p>Beräkna integralen uttryckt i a och sätt den lika med 4.</p>",
+    "ledtrad": "<p>Vad blir integralen med \\(a\\) kvar? Vad ska den vara lika med?</p>",
     "svarFormat": "numeriskt",
     "traningsniva": 2,
     "arbetsinsats": 2,
@@ -52358,7 +52371,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "integraler_primitiva__bestam_primitiva_funktioner",
-    "ledtrad": "<p>Använd att \\(x^n\\) har den primitiva funktionen \\(\\frac{x^{n+1}}{n+1}\\). En primitiv funktion till \\(1/x\\) är \\(\\ln x\\).</p>",
+    "ledtrad": "<p>Vad händer med en konstant framför funktionen? Vilken funktion har derivatan \\(\\frac1x\\)?</p>",
     "spelIntro": "<p>Bestäm en primitiv funktion till funktionen.</p>",
     "traningsniva": 1,
     "arbetsinsats": 3,
@@ -52455,7 +52468,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "integraler_primitiva__bestam_primitiva_funktioner",
-    "ledtrad": "<p>Alla fyra har en inre funktion av formen \\(kx+m\\). Dela med k när du bildar den primitiva funktionen.</p>",
+    "ledtrad": "<p>Vad är den inre funktionen i varje uttryck? Vad blir den inre derivatan, och hur kompenserar du för den?</p>",
     "spelIntro": "<p>Bestäm en primitiv funktion till funktionen.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -52552,7 +52565,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "integraler_primitiva__bestam_primitiva_funktioner",
-    "ledtrad": "<p>Använd att \\(x^n\\) har den primitiva funktionen \\(\\frac{x^{n+1}}{n+1}\\). Konstanten 7 ger termen 7x.</p>",
+    "ledtrad": "<p>Vilken exponent får varje term efter ett steg baklänges? Vad har derivatan 7?</p>",
     "spelIntro": "<p>Bestäm en primitiv funktion till funktionen.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -52843,7 +52856,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "integraler_primitiva__bestam_primitiva_funktioner",
-    "ledtrad": "<p>Alla fyra har en inre funktion av formen \\(kx+m\\). Dela med k när du bildar den primitiva funktionen.</p>",
+    "ledtrad": "<p>Vilken inre derivata har varje uttryck? Vad får du om du deriverar ditt svar?</p>",
     "spelIntro": "<p>Bestäm en primitiv funktion till funktionen.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -52940,7 +52953,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "integraler_primitiva__bestam_primitiva_funktioner",
-    "ledtrad": "<p>Skriv \\(x^{-1/2}\\) och \\(\\frac2{x^2}\\) som potenser och använd att \\(x^n\\) har den primitiva funktionen \\(\\frac{x^{n+1}}{n+1}\\).</p>",
+    "ledtrad": "<p>Hur skrivs \\(\\frac2{x^2}\\) som en potens? Vilken exponent får \\(x^{-\\frac12}\\) efter ett steg baklänges?</p>",
     "spelIntro": "<p>Bestäm en primitiv funktion till funktionen.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -53037,7 +53050,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "integraler_primitiva__bestam_primitiva_funktioner",
-    "ledtrad": "<p>Dela med talet framför x. Den primitiva funktionen till \\(e^{-x}\\) är \\(-e^{-x}\\).</p>",
+    "ledtrad": "<p>Vilken inre derivata har varje uttryck? I vilka av dem blir tecknet minus?</p>",
     "spelIntro": "<p>Bestäm en primitiv funktion till funktionen.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -53134,7 +53147,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "integraler_primitiva__bestam_primitiva_funktioner",
-    "ledtrad": "<p>Bestäm en primitiv funktion term för term. Konstanten −2 ger termen \\(-2x\\).</p>",
+    "ledtrad": "<p>Vilken funktion ger varje term när den deriveras? Vad har en konstant derivata?</p>",
     "spelIntro": "<p>Bestäm en primitiv funktion till funktionen.</p>",
     "traningsniva": 1,
     "arbetsinsats": 3,
@@ -53231,7 +53244,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "integraler_primitiva__bestam_primitiva_funktioner",
-    "ledtrad": "<p>Alla fyra har en inre funktion av formen \\(kx+m\\). Dela med k när du bildar den primitiva funktionen.</p>",
+    "ledtrad": "<p>Vad är den inre derivatan i varje uttryck? Var hamnar den i den primitiva funktionen?</p>",
     "spelIntro": "<p>Bestäm en primitiv funktion till funktionen.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -53328,7 +53341,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "familjNyckel": "integraler_primitiva__berakna_bestamda_integraler",
-    "ledtrad": "<p>Beräkna integralen uttryckt i a och sätt den lika med 8.</p>",
+    "ledtrad": "<p>Hur ser integralens värde ut när \\(a\\) är okänt? Vilken ekvation får du?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -53424,7 +53437,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "integraler_primitiva__bestamda_integraler_med_trigonometriska_funktioner",
-    "ledtrad": "<p>Bestäm en primitiv funktion till varje integrand och beräkna \\(F(b)-F(a)\\).</p>",
+    "ledtrad": "<p>Vilken funktion har integranden som derivata? Vad är cosinus för \\(0\\) och för \\(\\pi\\)?</p>",
     "spelIntro": "<p>Beräkna.</p>",
     "traningsniva": 1,
     "arbetsinsats": 3,
@@ -53455,7 +53468,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "familjNyckel": "integraler_primitiva__berakna_bestamda_integraler",
-    "ledtrad": "<p>Beräkna integralen uttryckt i a och sätt den lika med 15.</p>",
+    "ledtrad": "<p>Vad blir integralen när den övre gränsen är \\(a\\)? Vilken av ekvationens lösningar passar villkoret?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -53678,7 +53691,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "integraler_primitiva__bestamda_integraler_med_trigonometriska_funktioner",
-    "ledtrad": "<p>I d) är \\(4e^{2x}\\) två gånger derivatan av \\(e^{2x}\\).</p>",
+    "ledtrad": "<p>Vad är en primitiv funktion till varje integrand? Vilken inre derivata har \\(e^{2x}\\)?</p>",
     "spelIntro": "<p>Beräkna integralen.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -53775,7 +53788,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "integraler_primitiva__bestamda_integraler_med_trigonometriska_funktioner",
-    "ledtrad": "<p>Skriv \\(x^{-1/2}\\) som en potens och använd att \\(x^n\\) har den primitiva funktionen \\(\\frac{x^{n+1}}{n+1}\\).</p>",
+    "ledtrad": "<p>Vilken exponent får \\(x^{-\\frac12}\\) efter ett steg baklänges? Vilken funktion har derivatan \\(\\sin x\\)?</p>",
     "spelIntro": "<p>Beräkna.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -53904,7 +53917,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "familjNyckel": "integraler_primitiva__berakna_bestamda_integraler",
-    "ledtrad": "<p>Beräkna integralen uttryckt i \\(a\\) och sätt den lika med 12.</p>",
+    "ledtrad": "<p>Vad är en primitiv funktion när \\(a\\) är en konstant? Vilken ekvation ger värdet 12?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -54000,7 +54013,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "integraler_primitiva__bestamda_integraler_med_trigonometriska_funktioner",
-    "ledtrad": "<p>Bestäm en primitiv funktion till varje integrand och beräkna \\(F(b)-F(a)\\).</p>",
+    "ledtrad": "<p>Vilka av integranderna är potenser av \\(x\\)? Vad har derivatan \\(\\frac1x\\), och vad har derivatan \\(\\sin x\\)?</p>",
     "spelIntro": "<p>Beräkna.</p>",
     "traningsniva": 1,
     "arbetsinsats": 3,
@@ -54032,7 +54045,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "familjNyckel": "integraler_primitiva__berakna_bestamda_integraler",
-    "ledtrad": "<p>Beräkna integralen uttryckt i a och sätt den lika med 9.</p>",
+    "ledtrad": "<p>Vad blir integralen när den övre gränsen är \\(a\\)? Vilken ekvation får du då?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -54092,7 +54105,7 @@ window.BANKMATO2 = [
       "procedur"
     ],
     "svarFormat": "primitiv",
-    "ledtrad": "<p>Höj exponenten ett steg och dela med den nya exponenten.</p>",
+    "ledtrad": "<p>Vilken funktion får du \\(6x\\) av när du deriverar?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -54123,7 +54136,7 @@ window.BANKMATO2 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Bestäm en primitiv funktion och sätt in gränserna.</p>",
+    "ledtrad": "<p>Vilken funktion har derivatan \\(3x^2\\)? Vad är den i de två gränserna?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -54154,7 +54167,7 @@ window.BANKMATO2 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Integralen av en konstant är konstanten gånger intervallets längd.</p>",
+    "ledtrad": "<p>Vilken figur bildar området under linjen \\(y=2\\)?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -54185,7 +54198,7 @@ window.BANKMATO2 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Bestäm en primitiv funktion term för term.</p>",
+    "ledtrad": "<p>Vad är en primitiv funktion till varje term? Vad är den i de två gränserna?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -54216,7 +54229,7 @@ window.BANKMATO2 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>En primitiv funktion till \\(\\sin x\\) är \\(-\\cos x\\).</p>",
+    "ledtrad": "<p>Vilken funktion har derivatan \\(\\sin x\\)? Vad är den för \\(0\\) och för \\(\\pi\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -54247,7 +54260,7 @@ window.BANKMATO2 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>En primitiv funktion till \\(\\frac1x\\) är \\(\\ln x\\) för \\(x\\gt0\\).</p>",
+    "ledtrad": "<p>Vilken funktion har derivatan \\(\\frac1x\\)? Vad är den för \\(1\\) och för \\(e\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -54279,7 +54292,7 @@ window.BANKMATO2 = [
       "begrepp"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Bestäm först alla primitiva funktioner och använd sedan villkoret för att bestämma \\(C\\).</p>",
+    "ledtrad": "<p>Hur ser alla primitiva funktioner ut? Vad ska konstanten vara när \\(x=0\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -54307,7 +54320,7 @@ window.BANKMATO2 = [
     "miniräknare": true,
     "geogebra": false,
     "självrättning": true,
-    "ledtrad": "<p>Beräkna integralen uttryckt i \\(a\\) och lös ekvationen.</p>",
+    "ledtrad": "<p>Vad blir integralen när den övre gränsen är \\(a\\)? Vilken ekvation får du för \\(\\cos a\\)?</p>",
     "spel": true,
     "traningsniva": 4,
     "arbetsinsats": 2,
@@ -54642,7 +54655,7 @@ window.BANKMATO2 = [
     "rättSvar": 8,
     "tolerans": 0,
     "självrättning": true,
-    "ledtrad": "<p>Integrera \\(x\\) från 0 till 4, eller räkna triangelns area.</p>",
+    "ledtrad": "<p>Vilken figur bildar området? Kan du kontrollera arean med en integral?</p>",
     "svarFormat": "numeriskt",
     "traningsniva": 1,
     "arbetsinsats": 1,
@@ -55382,7 +55395,7 @@ window.BANKMATO2 = [
         "traningsniva": 2,
         "arbetsinsats": 1,
         "t": "<p>Graferna \\(y=1\\) och \\(y=|x-1|\\) innesluter det skuggade området.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 310\" width=\"500\" height=\"310\" role=\"img\" aria-label=\"Linjen y = 1 och v-formade grafen y = |x − 1| innesluter en triangel.\"><title>Linjen y = 1 och v-formade grafen y = |x − 1| innesluter en triangel.</title><rect width=\"500\" height=\"310\" fill=\"#fff\"/><path d=\"M55.000,97.308 L58.375,97.308 L61.750,97.308 L65.125,97.308 L68.500,97.308 L71.875,97.308 L75.250,97.308 L78.625,97.308 L82.000,97.308 L85.375,97.308 L88.750,97.308 L92.125,97.308 L95.500,97.308 L98.875,97.308 L102.250,97.308 L105.625,97.308 L109.000,97.308 L112.375,97.308 L115.750,97.308 L119.125,97.308 L122.500,97.308 L125.875,97.308 L129.250,97.308 L132.625,97.308 L136.000,97.308 L139.375,97.308 L142.750,97.308 L146.125,97.308 L149.500,97.308 L152.875,97.308 L156.250,97.308 L159.625,97.308 L163.000,97.308 L166.375,97.308 L169.750,97.308 L173.125,97.308 L176.500,97.308 L179.875,97.308 L183.250,97.308 L186.625,97.308 L190.000,97.308 L193.375,97.308 L196.750,97.308 L200.125,97.308 L203.500,97.308 L206.875,97.308 L210.250,97.308 L213.625,97.308 L217.000,97.308 L220.375,97.308 L223.750,97.308 L227.125,97.308 L230.500,97.308 L233.875,97.308 L237.250,97.308 L240.625,97.308 L244.000,97.308 L247.375,97.308 L250.750,97.308 L254.125,97.308 L257.500,97.308 L260.875,97.308 L264.250,97.308 L267.625,97.308 L271.000,97.308 L274.375,97.308 L277.750,97.308 L281.125,97.308 L284.500,97.308 L287.875,97.308 L291.250,97.308 L294.625,97.308 L298.000,97.308 L301.375,97.308 L304.750,97.308 L308.125,97.308 L311.500,97.308 L314.875,97.308 L318.250,97.308 L321.625,97.308 L325.000,97.308 L328.375,97.308 L331.750,97.308 L335.125,97.308 L338.500,97.308 L341.875,97.308 L345.250,97.308 L348.625,97.308 L352.000,97.308 L355.375,97.308 L358.750,97.308 L362.125,97.308 L365.500,97.308 L368.875,97.308 L372.250,97.308 L375.625,97.308 L379.000,97.308 L382.375,97.308 L385.750,97.308 L389.125,97.308 L392.500,97.308 L395.875,97.308 L399.250,97.308 L402.625,97.308 L406.000,97.308 L409.375,97.308 L412.750,97.308 L416.125,97.308 L419.500,97.308 L422.875,97.308 L426.250,97.308 L429.625,97.308 L433.000,97.308 L436.375,97.308 L439.750,97.308 L443.125,97.308 L446.500,97.308 L449.875,97.308 L453.250,97.308 L456.625,97.308 L460.000,97.308 L460.000,97.308 L456.625,99.936 L453.250,102.564 L449.875,105.192 L446.500,107.821 L443.125,110.449 L439.750,113.077 L436.375,115.705 L433.000,118.333 L429.625,120.962 L426.250,123.590 L422.875,126.218 L419.500,128.846 L416.125,131.474 L412.750,134.103 L409.375,136.731 L406.000,139.359 L402.625,141.987 L399.250,144.615 L395.875,147.244 L392.500,149.872 L389.125,152.500 L385.750,155.128 L382.375,157.756 L379.000,160.385 L375.625,163.013 L372.250,165.641 L368.875,168.269 L365.500,170.897 L362.125,173.526 L358.750,176.154 L355.375,178.782 L352.000,181.410 L348.625,184.038 L345.250,186.667 L341.875,189.295 L338.500,191.923 L335.125,194.551 L331.750,197.179 L328.375,199.808 L325.000,202.436 L321.625,205.064 L318.250,207.692 L314.875,210.321 L311.500,212.949 L308.125,215.577 L304.750,218.205 L301.375,220.833 L298.000,223.462 L294.625,226.090 L291.250,228.718 L287.875,231.346 L284.500,233.974 L281.125,236.603 L277.750,239.231 L274.375,241.859 L271.000,244.487 L267.625,247.115 L264.250,249.744 L260.875,252.372 L257.500,255.000 L254.125,252.372 L250.750,249.744 L247.375,247.115 L244.000,244.487 L240.625,241.859 L237.250,239.231 L233.875,236.603 L230.500,233.974 L227.125,231.346 L223.750,228.718 L220.375,226.090 L217.000,223.462 L213.625,220.833 L210.250,218.205 L206.875,215.577 L203.500,212.949 L200.125,210.321 L196.750,207.692 L193.375,205.064 L190.000,202.436 L186.625,199.808 L183.250,197.179 L179.875,194.551 L176.500,191.923 L173.125,189.295 L169.750,186.667 L166.375,184.038 L163.000,181.410 L159.625,178.782 L156.250,176.154 L152.875,173.526 L149.500,170.897 L146.125,168.269 L142.750,165.641 L139.375,163.013 L136.000,160.385 L132.625,157.756 L129.250,155.128 L125.875,152.500 L122.500,149.872 L119.125,147.244 L115.750,144.615 L112.375,141.987 L109.000,139.359 L105.625,136.731 L102.250,134.103 L98.875,131.474 L95.500,128.846 L92.125,126.218 L88.750,123.590 L85.375,120.962 L82.000,118.333 L78.625,115.705 L75.250,113.077 L71.875,110.449 L68.500,107.821 L65.125,105.192 L61.750,102.564 L58.375,99.936 L55.000,97.308 Z\" fill=\"#dcecf1\"/><line x1=\"55.0\" y1=\"251.0\" x2=\"55.0\" y2=\"259.0\" stroke=\"#536979\"/><text x=\"55.0\" y=\"279.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"16\" fill=\"#243f52\">0</text><line x1=\"257.5\" y1=\"251.0\" x2=\"257.5\" y2=\"259.0\" stroke=\"#536979\"/><text x=\"257.5\" y=\"279.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"16\" fill=\"#243f52\">1</text><line x1=\"460.0\" y1=\"251.0\" x2=\"460.0\" y2=\"259.0\" stroke=\"#536979\"/><text x=\"460.0\" y=\"279.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"16\" fill=\"#243f52\">2</text><line x1=\"51.0\" y1=\"97.30769230769232\" x2=\"59.0\" y2=\"97.30769230769232\" stroke=\"#536979\"/><text x=\"43.0\" y=\"102.31\" text-anchor=\"end\" font-family=\"Arial,sans-serif\" font-size=\"16\" fill=\"#243f52\">1</text><line x1=\"45\" y1=\"255.0\" x2=\"472\" y2=\"255.0\" stroke=\"#243f52\" stroke-width=\"1.6\"/><line x1=\"55.0\" y1=\"35\" x2=\"55.0\" y2=\"268\" stroke=\"#243f52\" stroke-width=\"1.6\"/><text x=\"482\" y=\"260.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"16\" fill=\"#243f52\">x</text><text x=\"68.0\" y=\"31\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"16\" fill=\"#243f52\">y</text><path d=\"M55.000,97.308 L58.375,97.308 L61.750,97.308 L65.125,97.308 L68.500,97.308 L71.875,97.308 L75.250,97.308 L78.625,97.308 L82.000,97.308 L85.375,97.308 L88.750,97.308 L92.125,97.308 L95.500,97.308 L98.875,97.308 L102.250,97.308 L105.625,97.308 L109.000,97.308 L112.375,97.308 L115.750,97.308 L119.125,97.308 L122.500,97.308 L125.875,97.308 L129.250,97.308 L132.625,97.308 L136.000,97.308 L139.375,97.308 L142.750,97.308 L146.125,97.308 L149.500,97.308 L152.875,97.308 L156.250,97.308 L159.625,97.308 L163.000,97.308 L166.375,97.308 L169.750,97.308 L173.125,97.308 L176.500,97.308 L179.875,97.308 L183.250,97.308 L186.625,97.308 L190.000,97.308 L193.375,97.308 L196.750,97.308 L200.125,97.308 L203.500,97.308 L206.875,97.308 L210.250,97.308 L213.625,97.308 L217.000,97.308 L220.375,97.308 L223.750,97.308 L227.125,97.308 L230.500,97.308 L233.875,97.308 L237.250,97.308 L240.625,97.308 L244.000,97.308 L247.375,97.308 L250.750,97.308 L254.125,97.308 L257.500,97.308 L260.875,97.308 L264.250,97.308 L267.625,97.308 L271.000,97.308 L274.375,97.308 L277.750,97.308 L281.125,97.308 L284.500,97.308 L287.875,97.308 L291.250,97.308 L294.625,97.308 L298.000,97.308 L301.375,97.308 L304.750,97.308 L308.125,97.308 L311.500,97.308 L314.875,97.308 L318.250,97.308 L321.625,97.308 L325.000,97.308 L328.375,97.308 L331.750,97.308 L335.125,97.308 L338.500,97.308 L341.875,97.308 L345.250,97.308 L348.625,97.308 L352.000,97.308 L355.375,97.308 L358.750,97.308 L362.125,97.308 L365.500,97.308 L368.875,97.308 L372.250,97.308 L375.625,97.308 L379.000,97.308 L382.375,97.308 L385.750,97.308 L389.125,97.308 L392.500,97.308 L395.875,97.308 L399.250,97.308 L402.625,97.308 L406.000,97.308 L409.375,97.308 L412.750,97.308 L416.125,97.308 L419.500,97.308 L422.875,97.308 L426.250,97.308 L429.625,97.308 L433.000,97.308 L436.375,97.308 L439.750,97.308 L443.125,97.308 L446.500,97.308 L449.875,97.308 L453.250,97.308 L456.625,97.308 L460.000,97.308\" fill=\"none\" stroke=\"#176d8d\" stroke-width=\"2.5\"/><path d=\"M55.000,97.308 L58.375,99.936 L61.750,102.564 L65.125,105.192 L68.500,107.821 L71.875,110.449 L75.250,113.077 L78.625,115.705 L82.000,118.333 L85.375,120.962 L88.750,123.590 L92.125,126.218 L95.500,128.846 L98.875,131.474 L102.250,134.103 L105.625,136.731 L109.000,139.359 L112.375,141.987 L115.750,144.615 L119.125,147.244 L122.500,149.872 L125.875,152.500 L129.250,155.128 L132.625,157.756 L136.000,160.385 L139.375,163.013 L142.750,165.641 L146.125,168.269 L149.500,170.897 L152.875,173.526 L156.250,176.154 L159.625,178.782 L163.000,181.410 L166.375,184.038 L169.750,186.667 L173.125,189.295 L176.500,191.923 L179.875,194.551 L183.250,197.179 L186.625,199.808 L190.000,202.436 L193.375,205.064 L196.750,207.692 L200.125,210.321 L203.500,212.949 L206.875,215.577 L210.250,218.205 L213.625,220.833 L217.000,223.462 L220.375,226.090 L223.750,228.718 L227.125,231.346 L230.500,233.974 L233.875,236.603 L237.250,239.231 L240.625,241.859 L244.000,244.487 L247.375,247.115 L250.750,249.744 L254.125,252.372 L257.500,255.000 L260.875,252.372 L264.250,249.744 L267.625,247.115 L271.000,244.487 L274.375,241.859 L277.750,239.231 L281.125,236.603 L284.500,233.974 L287.875,231.346 L291.250,228.718 L294.625,226.090 L298.000,223.462 L301.375,220.833 L304.750,218.205 L308.125,215.577 L311.500,212.949 L314.875,210.321 L318.250,207.692 L321.625,205.064 L325.000,202.436 L328.375,199.808 L331.750,197.179 L335.125,194.551 L338.500,191.923 L341.875,189.295 L345.250,186.667 L348.625,184.038 L352.000,181.410 L355.375,178.782 L358.750,176.154 L362.125,173.526 L365.500,170.897 L368.875,168.269 L372.250,165.641 L375.625,163.013 L379.000,160.385 L382.375,157.756 L385.750,155.128 L389.125,152.500 L392.500,149.872 L395.875,147.244 L399.250,144.615 L402.625,141.987 L406.000,139.359 L409.375,136.731 L412.750,134.103 L416.125,131.474 L419.500,128.846 L422.875,126.218 L426.250,123.590 L429.625,120.962 L433.000,118.333 L436.375,115.705 L439.750,113.077 L443.125,110.449 L446.500,107.821 L449.875,105.192 L453.250,102.564 L456.625,99.936 L460.000,97.308\" fill=\"none\" stroke=\"#b53b26\" stroke-width=\"2.5\"/><text x=\"190\" y=\"73\" text-anchor=\"start\" font-family=\"Arial,sans-serif\" font-size=\"16\" fill=\"#176d8d\">y = 1</text><text x=\"185\" y=\"165\" text-anchor=\"start\" font-family=\"Arial,sans-serif\" font-size=\"16\" fill=\"#b53b26\">y = |x − 1|</text></svg></span><p>Ställ upp en integral eller en summa av integraler för arean.</p>",
-        "ledtrad": "<p>V-grafen består av två räta linjer. Dela intervallet vid spetsen.</p>"
+        "ledtrad": "<p>Var byter grafen riktning? Vilken linje gäller på var sida om den punkten?</p>"
       },
       {
         "etikett": "c",
@@ -55393,7 +55406,7 @@ window.BANKMATO2 = [
         "traningsniva": 3,
         "arbetsinsats": 1,
         "t": "<p>Graferna \\(y=1\\) och \\(y=|x-1|\\) innesluter det skuggade området.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 310\" width=\"500\" height=\"310\" role=\"img\" aria-label=\"Linjen y = 1 och v-formade grafen y = |x − 1| innesluter en triangel.\"><title>Linjen y = 1 och v-formade grafen y = |x − 1| innesluter en triangel.</title><rect width=\"500\" height=\"310\" fill=\"#fff\"/><path d=\"M55.000,97.308 L58.375,97.308 L61.750,97.308 L65.125,97.308 L68.500,97.308 L71.875,97.308 L75.250,97.308 L78.625,97.308 L82.000,97.308 L85.375,97.308 L88.750,97.308 L92.125,97.308 L95.500,97.308 L98.875,97.308 L102.250,97.308 L105.625,97.308 L109.000,97.308 L112.375,97.308 L115.750,97.308 L119.125,97.308 L122.500,97.308 L125.875,97.308 L129.250,97.308 L132.625,97.308 L136.000,97.308 L139.375,97.308 L142.750,97.308 L146.125,97.308 L149.500,97.308 L152.875,97.308 L156.250,97.308 L159.625,97.308 L163.000,97.308 L166.375,97.308 L169.750,97.308 L173.125,97.308 L176.500,97.308 L179.875,97.308 L183.250,97.308 L186.625,97.308 L190.000,97.308 L193.375,97.308 L196.750,97.308 L200.125,97.308 L203.500,97.308 L206.875,97.308 L210.250,97.308 L213.625,97.308 L217.000,97.308 L220.375,97.308 L223.750,97.308 L227.125,97.308 L230.500,97.308 L233.875,97.308 L237.250,97.308 L240.625,97.308 L244.000,97.308 L247.375,97.308 L250.750,97.308 L254.125,97.308 L257.500,97.308 L260.875,97.308 L264.250,97.308 L267.625,97.308 L271.000,97.308 L274.375,97.308 L277.750,97.308 L281.125,97.308 L284.500,97.308 L287.875,97.308 L291.250,97.308 L294.625,97.308 L298.000,97.308 L301.375,97.308 L304.750,97.308 L308.125,97.308 L311.500,97.308 L314.875,97.308 L318.250,97.308 L321.625,97.308 L325.000,97.308 L328.375,97.308 L331.750,97.308 L335.125,97.308 L338.500,97.308 L341.875,97.308 L345.250,97.308 L348.625,97.308 L352.000,97.308 L355.375,97.308 L358.750,97.308 L362.125,97.308 L365.500,97.308 L368.875,97.308 L372.250,97.308 L375.625,97.308 L379.000,97.308 L382.375,97.308 L385.750,97.308 L389.125,97.308 L392.500,97.308 L395.875,97.308 L399.250,97.308 L402.625,97.308 L406.000,97.308 L409.375,97.308 L412.750,97.308 L416.125,97.308 L419.500,97.308 L422.875,97.308 L426.250,97.308 L429.625,97.308 L433.000,97.308 L436.375,97.308 L439.750,97.308 L443.125,97.308 L446.500,97.308 L449.875,97.308 L453.250,97.308 L456.625,97.308 L460.000,97.308 L460.000,97.308 L456.625,99.936 L453.250,102.564 L449.875,105.192 L446.500,107.821 L443.125,110.449 L439.750,113.077 L436.375,115.705 L433.000,118.333 L429.625,120.962 L426.250,123.590 L422.875,126.218 L419.500,128.846 L416.125,131.474 L412.750,134.103 L409.375,136.731 L406.000,139.359 L402.625,141.987 L399.250,144.615 L395.875,147.244 L392.500,149.872 L389.125,152.500 L385.750,155.128 L382.375,157.756 L379.000,160.385 L375.625,163.013 L372.250,165.641 L368.875,168.269 L365.500,170.897 L362.125,173.526 L358.750,176.154 L355.375,178.782 L352.000,181.410 L348.625,184.038 L345.250,186.667 L341.875,189.295 L338.500,191.923 L335.125,194.551 L331.750,197.179 L328.375,199.808 L325.000,202.436 L321.625,205.064 L318.250,207.692 L314.875,210.321 L311.500,212.949 L308.125,215.577 L304.750,218.205 L301.375,220.833 L298.000,223.462 L294.625,226.090 L291.250,228.718 L287.875,231.346 L284.500,233.974 L281.125,236.603 L277.750,239.231 L274.375,241.859 L271.000,244.487 L267.625,247.115 L264.250,249.744 L260.875,252.372 L257.500,255.000 L254.125,252.372 L250.750,249.744 L247.375,247.115 L244.000,244.487 L240.625,241.859 L237.250,239.231 L233.875,236.603 L230.500,233.974 L227.125,231.346 L223.750,228.718 L220.375,226.090 L217.000,223.462 L213.625,220.833 L210.250,218.205 L206.875,215.577 L203.500,212.949 L200.125,210.321 L196.750,207.692 L193.375,205.064 L190.000,202.436 L186.625,199.808 L183.250,197.179 L179.875,194.551 L176.500,191.923 L173.125,189.295 L169.750,186.667 L166.375,184.038 L163.000,181.410 L159.625,178.782 L156.250,176.154 L152.875,173.526 L149.500,170.897 L146.125,168.269 L142.750,165.641 L139.375,163.013 L136.000,160.385 L132.625,157.756 L129.250,155.128 L125.875,152.500 L122.500,149.872 L119.125,147.244 L115.750,144.615 L112.375,141.987 L109.000,139.359 L105.625,136.731 L102.250,134.103 L98.875,131.474 L95.500,128.846 L92.125,126.218 L88.750,123.590 L85.375,120.962 L82.000,118.333 L78.625,115.705 L75.250,113.077 L71.875,110.449 L68.500,107.821 L65.125,105.192 L61.750,102.564 L58.375,99.936 L55.000,97.308 Z\" fill=\"#dcecf1\"/><line x1=\"55.0\" y1=\"251.0\" x2=\"55.0\" y2=\"259.0\" stroke=\"#536979\"/><text x=\"55.0\" y=\"279.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"16\" fill=\"#243f52\">0</text><line x1=\"257.5\" y1=\"251.0\" x2=\"257.5\" y2=\"259.0\" stroke=\"#536979\"/><text x=\"257.5\" y=\"279.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"16\" fill=\"#243f52\">1</text><line x1=\"460.0\" y1=\"251.0\" x2=\"460.0\" y2=\"259.0\" stroke=\"#536979\"/><text x=\"460.0\" y=\"279.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"16\" fill=\"#243f52\">2</text><line x1=\"51.0\" y1=\"97.30769230769232\" x2=\"59.0\" y2=\"97.30769230769232\" stroke=\"#536979\"/><text x=\"43.0\" y=\"102.31\" text-anchor=\"end\" font-family=\"Arial,sans-serif\" font-size=\"16\" fill=\"#243f52\">1</text><line x1=\"45\" y1=\"255.0\" x2=\"472\" y2=\"255.0\" stroke=\"#243f52\" stroke-width=\"1.6\"/><line x1=\"55.0\" y1=\"35\" x2=\"55.0\" y2=\"268\" stroke=\"#243f52\" stroke-width=\"1.6\"/><text x=\"482\" y=\"260.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"16\" fill=\"#243f52\">x</text><text x=\"68.0\" y=\"31\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"16\" fill=\"#243f52\">y</text><path d=\"M55.000,97.308 L58.375,97.308 L61.750,97.308 L65.125,97.308 L68.500,97.308 L71.875,97.308 L75.250,97.308 L78.625,97.308 L82.000,97.308 L85.375,97.308 L88.750,97.308 L92.125,97.308 L95.500,97.308 L98.875,97.308 L102.250,97.308 L105.625,97.308 L109.000,97.308 L112.375,97.308 L115.750,97.308 L119.125,97.308 L122.500,97.308 L125.875,97.308 L129.250,97.308 L132.625,97.308 L136.000,97.308 L139.375,97.308 L142.750,97.308 L146.125,97.308 L149.500,97.308 L152.875,97.308 L156.250,97.308 L159.625,97.308 L163.000,97.308 L166.375,97.308 L169.750,97.308 L173.125,97.308 L176.500,97.308 L179.875,97.308 L183.250,97.308 L186.625,97.308 L190.000,97.308 L193.375,97.308 L196.750,97.308 L200.125,97.308 L203.500,97.308 L206.875,97.308 L210.250,97.308 L213.625,97.308 L217.000,97.308 L220.375,97.308 L223.750,97.308 L227.125,97.308 L230.500,97.308 L233.875,97.308 L237.250,97.308 L240.625,97.308 L244.000,97.308 L247.375,97.308 L250.750,97.308 L254.125,97.308 L257.500,97.308 L260.875,97.308 L264.250,97.308 L267.625,97.308 L271.000,97.308 L274.375,97.308 L277.750,97.308 L281.125,97.308 L284.500,97.308 L287.875,97.308 L291.250,97.308 L294.625,97.308 L298.000,97.308 L301.375,97.308 L304.750,97.308 L308.125,97.308 L311.500,97.308 L314.875,97.308 L318.250,97.308 L321.625,97.308 L325.000,97.308 L328.375,97.308 L331.750,97.308 L335.125,97.308 L338.500,97.308 L341.875,97.308 L345.250,97.308 L348.625,97.308 L352.000,97.308 L355.375,97.308 L358.750,97.308 L362.125,97.308 L365.500,97.308 L368.875,97.308 L372.250,97.308 L375.625,97.308 L379.000,97.308 L382.375,97.308 L385.750,97.308 L389.125,97.308 L392.500,97.308 L395.875,97.308 L399.250,97.308 L402.625,97.308 L406.000,97.308 L409.375,97.308 L412.750,97.308 L416.125,97.308 L419.500,97.308 L422.875,97.308 L426.250,97.308 L429.625,97.308 L433.000,97.308 L436.375,97.308 L439.750,97.308 L443.125,97.308 L446.500,97.308 L449.875,97.308 L453.250,97.308 L456.625,97.308 L460.000,97.308\" fill=\"none\" stroke=\"#176d8d\" stroke-width=\"2.5\"/><path d=\"M55.000,97.308 L58.375,99.936 L61.750,102.564 L65.125,105.192 L68.500,107.821 L71.875,110.449 L75.250,113.077 L78.625,115.705 L82.000,118.333 L85.375,120.962 L88.750,123.590 L92.125,126.218 L95.500,128.846 L98.875,131.474 L102.250,134.103 L105.625,136.731 L109.000,139.359 L112.375,141.987 L115.750,144.615 L119.125,147.244 L122.500,149.872 L125.875,152.500 L129.250,155.128 L132.625,157.756 L136.000,160.385 L139.375,163.013 L142.750,165.641 L146.125,168.269 L149.500,170.897 L152.875,173.526 L156.250,176.154 L159.625,178.782 L163.000,181.410 L166.375,184.038 L169.750,186.667 L173.125,189.295 L176.500,191.923 L179.875,194.551 L183.250,197.179 L186.625,199.808 L190.000,202.436 L193.375,205.064 L196.750,207.692 L200.125,210.321 L203.500,212.949 L206.875,215.577 L210.250,218.205 L213.625,220.833 L217.000,223.462 L220.375,226.090 L223.750,228.718 L227.125,231.346 L230.500,233.974 L233.875,236.603 L237.250,239.231 L240.625,241.859 L244.000,244.487 L247.375,247.115 L250.750,249.744 L254.125,252.372 L257.500,255.000 L260.875,252.372 L264.250,249.744 L267.625,247.115 L271.000,244.487 L274.375,241.859 L277.750,239.231 L281.125,236.603 L284.500,233.974 L287.875,231.346 L291.250,228.718 L294.625,226.090 L298.000,223.462 L301.375,220.833 L304.750,218.205 L308.125,215.577 L311.500,212.949 L314.875,210.321 L318.250,207.692 L321.625,205.064 L325.000,202.436 L328.375,199.808 L331.750,197.179 L335.125,194.551 L338.500,191.923 L341.875,189.295 L345.250,186.667 L348.625,184.038 L352.000,181.410 L355.375,178.782 L358.750,176.154 L362.125,173.526 L365.500,170.897 L368.875,168.269 L372.250,165.641 L375.625,163.013 L379.000,160.385 L382.375,157.756 L385.750,155.128 L389.125,152.500 L392.500,149.872 L395.875,147.244 L399.250,144.615 L402.625,141.987 L406.000,139.359 L409.375,136.731 L412.750,134.103 L416.125,131.474 L419.500,128.846 L422.875,126.218 L426.250,123.590 L429.625,120.962 L433.000,118.333 L436.375,115.705 L439.750,113.077 L443.125,110.449 L446.500,107.821 L449.875,105.192 L453.250,102.564 L456.625,99.936 L460.000,97.308\" fill=\"none\" stroke=\"#b53b26\" stroke-width=\"2.5\"/><text x=\"190\" y=\"73\" text-anchor=\"start\" font-family=\"Arial,sans-serif\" font-size=\"16\" fill=\"#176d8d\">y = 1</text><text x=\"185\" y=\"165\" text-anchor=\"start\" font-family=\"Arial,sans-serif\" font-size=\"16\" fill=\"#b53b26\">y = |x − 1|</text></svg></span><p>Beräkna arean exakt.</p>",
-        "ledtrad": "<p>Beräkna de två integralerna var för sig eller använd triangelns area.</p>"
+        "ledtrad": "<p>Vad blir arean av varje del? Kan du kontrollera med triangelns area?</p>"
       }
     ],
     "traningsniva": 3,
@@ -56268,7 +56281,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "familjNyckel": "grafiska_metoder__geometrisk_area_och_area_fran_graf_med_integral",
-    "ledtrad": "<p>Uttryck arean med \\(a\\) och sätt den lika med den givna arean.</p>",
+    "ledtrad": "<p>Vad är höjden mellan linjen och parabeln för ett visst \\(x\\)? Vad blir arean uttryckt i \\(a\\)?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -56486,7 +56499,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "grafiska_metoder__geometrisk_area_och_area_fran_graf_med_integral",
-    "ledtrad": "<p>Funktionen är positiv på intervallet, så arean är integralen från 0 till 2.</p>",
+    "ledtrad": "<p>Vilken integral ger arean? Ligger kurvan över \\(x\\)-axeln i hela intervallet?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -56861,7 +56874,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "uttryck",
     "familjNyckel": "areor_mellan_kurvor__area_mellan_kurvor_med_integral",
-    "ledtrad": "<p>Skärningspunkterna blir integrationsgränser. Skriv skillnaden mellan funktionerna i kvadratkompletterad form.</p>",
+    "ledtrad": "<p>Var skär kurvorna varandra? Vilken av dem ligger överst mellan skärningarna?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -57017,7 +57030,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "familjNyckel": "integraler_areor__parameterproblem_med_area_och_integral",
-    "ledtrad": "<p>Arean är \\(\\int_0^2ax\\,dx\\). Sätt den lika med 4.</p>",
+    "ledtrad": "<p>Vilken figur bildar området? Vad blir dess area uttryckt i \\(a\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "omrTidigare": [
@@ -57047,7 +57060,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "familjNyckel": "integraler_areor__parameterproblem_med_area_och_integral",
-    "ledtrad": "<p>Arean är \\(\\int_0^3kx\\,dx\\). Sätt den lika med 9.</p>",
+    "ledtrad": "<p>Vilken figur bildar området? Hur hög är den vid \\(x=3\\), uttryckt i \\(k\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "omrTidigare": [
@@ -57147,7 +57160,7 @@ window.BANKMATO2 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Området är en rektangel.</p>",
+    "ledtrad": "<p>Vilken figur bildar området? Hur bred är den?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -57178,7 +57191,7 @@ window.BANKMATO2 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Integrera, eller se området som en parallelltrapets.</p>",
+    "ledtrad": "<p>Hur hög är linjen vid de två gränserna? Vilken figur bildar området?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -57235,7 +57248,7 @@ window.BANKMATO2 = [
     "miniräknare": true,
     "geogebra": false,
     "självrättning": true,
-    "ledtrad": "<p>Beräkna funktionsvärdena i delningspunkterna. De är höjder i trapetserna.</p>",
+    "ledtrad": "<p>Hur bred är varje trapets? Vilka två höjder har var och en av dem?</p>",
     "spel": true,
     "traningsniva": 4,
     "arbetsinsats": 2,
@@ -57265,7 +57278,7 @@ window.BANKMATO2 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Arean är integralen av \\(x^2\\) från 0 till 3.</p>",
+    "ledtrad": "<p>Vilken integral ger arean? Vad är en primitiv funktion till \\(x^2\\)?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -57331,7 +57344,7 @@ window.BANKMATO2 = [
       "begrepp"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>En primitiv funktion till \\(e^x\\) är \\(e^x\\).</p>",
+    "ledtrad": "<p>Vilken funktion har derivatan \\(e^x\\)? Vad är den i de två gränserna?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -57542,7 +57555,7 @@ window.BANKMATO2 = [
         "t": "<p>Bestäm arean av området mellan graferna till \\(y=\\sin x\\) och \\(y=\\cos x\\) i intervallet.</p><p>\\(0\\le x\\le\\pi\\)</p>",
         "kgInstruktion": "Svara exakt.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm var graferna skär varandra</p><div class=\"facit-matte\">\\[\\sin x=\\cos x\\]</div><div class=\"facit-matte\">\\[x=\\frac\\pi4\\]</div><p>Till vänster om skärningen ligger \\(y=\\cos x\\) överst, och till höger ligger \\(y=\\sin x\\) överst.</p></li><li><p class=\"facit-rubrik\">Beräkna arean på var sida om skärningen</p><div class=\"facit-matte\">\\[A_1=\\int_0^{\\pi/4}(\\cos x-\\sin x)\\,dx=\\left[\\sin x+\\cos x\\right]_0^{\\pi/4}=\\sqrt2-1\\]</div><div class=\"facit-matte\">\\[A_2=\\int_{\\pi/4}^{\\pi}(\\sin x-\\cos x)\\,dx=\\left[-\\cos x-\\sin x\\right]_{\\pi/4}^{\\pi}=1+\\sqrt2\\]</div></li><li><p class=\"facit-rubrik\">Addera areorna</p><div class=\"facit-matte\">\\[A_1+A_2=2\\sqrt2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean är \\(2\\sqrt2\\) areaenheter.</p></div>",
-        "ledtrad": "<p>Dela upp intervallet där graferna skär varandra.</p>",
+        "ledtrad": "<p>Var skär graferna varandra i intervallet? Vilken av dem ligger överst i varje del?</p>",
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 4,
@@ -57749,7 +57762,7 @@ window.BANKMATO2 = [
       "uttryck"
     ],
     "familjNyckel": "integraler_storheter__energi_som_integral_av_effekt",
-    "ledtrad": "<p>Energin är integralen av effekten över tiden. Med effekt i kW och tid i h blir enheten kWh.</p>",
+    "ledtrad": "<p>Vad får du när du summerar effekt gånger tid? Vilken enhet blir det av kW och h?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>En maskins effekt varierar enligt \\(P(t)=2t+5\\) kW under \\(0\\le t\\le4\\) h.</p>",
     "spelDelar": [
@@ -57820,7 +57833,7 @@ window.BANKMATO2 = [
       false
     ],
     "familjNyckel": "integraler_storheter__volym_som_integral_av_flode",
-    "ledtrad": "<p>Volymen är arean under flödesgrafen. Dela upp området i trianglar och rektanglar. Medelflödet är volymen delad med tiden.</p>",
+    "ledtrad": "<p>Vad betyder arean under en flödesgraf? Vilket jämnt flöde hade gett samma volym?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Grafen visar ett vattenflöde in i en tank under 10 minuter. Mellan markerade punkter ändras flödet linjärt.</p><span class=\"fig\"><svg preserveAspectRatio=\"xMidYMid meet\" width=\"440\" height=\"260\" viewBox=\"0 0 440 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Flödet i liter per minut: från 0 till 12 på 2 minuter, konstant till 6 minuter och sedan ner till 4 vid 10 minuter.\">\n<rect x=\"1\" y=\"1\" width=\"438\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/>\n<line x1=\"52.0\" y1=\"20\" x2=\"52.0\" y2=\"222\" stroke=\"#E8EEF0\" stroke-width=\"1\"/>\n<line x1=\"126.0\" y1=\"20\" x2=\"126.0\" y2=\"222\" stroke=\"#E8EEF0\" stroke-width=\"1\"/>\n<line x1=\"200.0\" y1=\"20\" x2=\"200.0\" y2=\"222\" stroke=\"#E8EEF0\" stroke-width=\"1\"/>\n<line x1=\"274.0\" y1=\"20\" x2=\"274.0\" y2=\"222\" stroke=\"#E8EEF0\" stroke-width=\"1\"/>\n<line x1=\"348.0\" y1=\"20\" x2=\"348.0\" y2=\"222\" stroke=\"#E8EEF0\" stroke-width=\"1\"/>\n<line x1=\"422.0\" y1=\"20\" x2=\"422.0\" y2=\"222\" stroke=\"#E8EEF0\" stroke-width=\"1\"/>\n<line x1=\"52\" y1=\"222.0\" x2=\"422\" y2=\"222.0\" stroke=\"#E8EEF0\" stroke-width=\"1\"/>\n<line x1=\"52\" y1=\"164.3\" x2=\"422\" y2=\"164.3\" stroke=\"#E8EEF0\" stroke-width=\"1\"/>\n<line x1=\"52\" y1=\"106.6\" x2=\"422\" y2=\"106.6\" stroke=\"#E8EEF0\" stroke-width=\"1\"/>\n<line x1=\"52\" y1=\"48.9\" x2=\"422\" y2=\"48.9\" stroke=\"#E8EEF0\" stroke-width=\"1\"/>\n<line x1=\"52.0\" y1=\"20\" x2=\"52.0\" y2=\"222\" stroke=\"#2B2527\" stroke-width=\"1.6\"/>\n<line x1=\"52\" y1=\"222.0\" x2=\"422\" y2=\"222.0\" stroke=\"#2B2527\" stroke-width=\"1.6\"/>\n<text x=\"52.0\" y=\"246\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14.44\" fill=\"#5C575E\">0</text>\n<text x=\"126.0\" y=\"246\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14.44\" fill=\"#5C575E\">2</text>\n<text x=\"274.0\" y=\"246\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14.44\" fill=\"#5C575E\">6</text>\n<text x=\"422.0\" y=\"246\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14.44\" fill=\"#5C575E\">10</text>\n<text x=\"44\" y=\"168.3\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14.44\" fill=\"#5C575E\">4</text>\n<text x=\"44\" y=\"110.6\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14.44\" fill=\"#5C575E\">8</text>\n<text x=\"44\" y=\"52.9\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14.44\" fill=\"#5C575E\">12</text>\n<polyline points=\"52,222 126,49 274,49 422,164\" fill=\"none\" stroke=\"#B43123\" stroke-width=\"3\"/><circle cx=\"52\" cy=\"222\" r=\"4\" fill=\"#B43123\"/><circle cx=\"126\" cy=\"49\" r=\"4\" fill=\"#B43123\"/><circle cx=\"274\" cy=\"49\" r=\"4\" fill=\"#B43123\"/><circle cx=\"422\" cy=\"165\" r=\"4\" fill=\"#B43123\"/><text x=\"65\" y=\"35\" font-family=\"sans-serif\" font-size=\"14.44\" fill=\"#5C575E\">flöde (L/min)</text><text x=\"415\" y=\"225\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14.44\" stroke=\"#fff\" stroke-width=\"3.6\" stroke-linejoin=\"round\" fill=\"#fff\">tid (min)</text><text x=\"415\" y=\"225\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14.44\" fill=\"#5C575E\">tid (min)</text>\n</svg></span>",
     "spelDelar": [
@@ -57947,7 +57960,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "familjNyckel": "integraler_storheter__stracka_som_integral_av_hastighet",
-    "ledtrad": "<p>Sträckan är integralen av hastigheten över tiden. Hastigheten är positiv hela tiden.</p>",
+    "ledtrad": "<p>Vad betyder arean under en hastighetsgraf? Vilken integral ger den?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -58122,7 +58135,7 @@ window.BANKMATO2 = [
     }
   ],
   "familjNyckel": "integraler_storheter__volym_som_integral_av_flode",
-  "ledtrad": "<p>Vattenmängden är minst när \\(q(t)\\) byter tecken från negativ till positiv. Mängden vid en tidpunkt är 120 plus integralen av q fram dit.</p>",
+  "ledtrad": "<p>Vilket tecken har \\(q(t)\\) när vattnet minskar? Vad händer med vattenmängden när det byter tecken?</p>",
   "spelIntro": "<p>En reservoar innehåller från början 120 m³ vatten. Skillnaden mellan inflödet och utflödet är</p><p>\\[q(t)=3t-6\\quad\\text{m}^3/\\text{h},\\qquad0\\le t\\le8.\\]</p>",
   "traningsniva": 3,
   "arbetsinsats": 2,
@@ -58153,7 +58166,7 @@ window.BANKMATO2 = [
     "rättSvar": 60,
     "tolerans": 0.01,
     "självrättning": true,
-    "ledtrad": "<p>Sträckan är integralen av hastigheten över tiden.</p>",
+    "ledtrad": "<p>Vad betyder arean under en hastighetsgraf? Vilka gränser gäller här?</p>",
     "svarFormat": "numeriskt",
     "traningsniva": 1,
     "arbetsinsats": 1,
@@ -58184,7 +58197,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "familjNyckel": "integraler_storheter__tillampa_integraler_i_modeller",
-    "ledtrad": "<p>Den totala regnmängden är integralen av intensiteten över de tio timmarna.</p>",
+    "ledtrad": "<p>Vad får du om du summerar intensitet gånger tid? Vilken inre derivata har sinusdelen?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -58214,7 +58227,7 @@ window.BANKMATO2 = [
     "tolerans": 0,
     "självrättning": true,
     "familjNyckel": "integraler_storheter__tillampa_integraler_i_modeller",
-    "ledtrad": "<p>En hastighet integrerad över tid ger den ackumulerade mängden.</p>",
+    "ledtrad": "<p>Hur mycket läkemedel ges under en mycket kort stund? Hur lägger du ihop alla sådana bidrag?</p>",
     "svarFormat": "numeriskt",
     "svarEnhet": "mg",
     "traningsniva": 2,
@@ -58283,7 +58296,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "integraler_storheter__stracka_som_integral_av_hastighet",
-    "ledtrad": "<p>Förflyttningen är integralen av v. För den totala sträckan delar du intervallet där v byter tecken och räknar varje del som positiv.</p>",
+    "ledtrad": "<p>När byter hastigheten tecken? Hur skiljer sig förflyttningen från den totala sträckan?</p>",
     "spelIntro": "<p>En partikel rör sig längs en rät linje med hastigheten</p><p>\\[ v(t)=3t^2-12t+9 \\]</p><p>meter per sekund under intervallet \\(0\\le t\\le5\\).</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
@@ -58314,7 +58327,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "familjNyckel": "integraler_storheter__volym_som_integral_av_flode",
-    "ledtrad": "<p>Volymen är integralen av flödet över tiden.</p>",
+    "ledtrad": "<p>Vad betyder arean under flödesgrafen? Vilken integral ger den?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -58345,7 +58358,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "familjNyckel": "integraler_storheter__energi_som_integral_av_effekt",
-    "ledtrad": "<p>Energin är integralen av effekten. Med effekt i W och tid i h får du Wh, som du sedan skriver om till kWh.</p>",
+    "ledtrad": "<p>Vad får du när du summerar effekt gånger tid? Hur många Wh är en kWh?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -58377,7 +58390,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "familjNyckel": "integraler_storheter__stracka_som_integral_av_hastighet",
-    "ledtrad": "<p>Förflyttningen är integralen av hastigheten över intervallet.</p>",
+    "ledtrad": "<p>Vad betyder integralen av hastigheten? Vad är en primitiv funktion till \\(v(t)\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -58415,7 +58428,7 @@ window.BANKMATO2 = [
       true
     ],
     "familjNyckel": "integraler_storheter__energi_som_integral_av_effekt",
-    "ledtrad": "<p>Energin är integralen av effekten. Med effekt i W och tid i h får du energin i Wh.</p>",
+    "ledtrad": "<p>Hur mycket energi blir det under en mycket kort stund? Vilka gränser får integralen?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>En funktion \\(P(t)=200+50t\\) anger effekt i watt under tidsintervallet \\(0\\le t\\le4\\) timmar.</p>",
     "spelDelar": [
@@ -58610,7 +58623,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "integraler_storheter__volym_som_integral_av_flode",
-    "ledtrad": "<p>a) Volymen är integralen av flödet över tiden. b) Lägg till de 200 liter som fanns från början.</p>",
+    "ledtrad": "<p>Hur mycket vatten rinner in under de tio minuterna? Vad fanns redan i tanken?</p>",
     "spelIntro": "<p>Inflödet till en tank är \\(q(t)=30-2t\\) liter/minut<br>för \\(0\\le t\\le10\\).</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
@@ -58641,7 +58654,7 @@ window.BANKMATO2 = [
     "rättSvar": 64,
     "tolerans": 0.01,
     "självrättning": true,
-    "ledtrad": "<p>Volymen är integralen av flödet över tiden.</p>",
+    "ledtrad": "<p>Hur stor volym passerar under en mycket kort stund? Vad är en primitiv funktion till \\(3t^2\\)?</p>",
     "svarFormat": "numeriskt",
     "traningsniva": 1,
     "arbetsinsats": 1,
@@ -58672,7 +58685,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "familjNyckel": "integraler_storheter__tillampa_integraler_i_modeller",
-    "ledtrad": "<p>Energin är integralen av effekten över de åtta timmarna. Beräkna den numeriskt eller term för term.</p>",
+    "ledtrad": "<p>Vilken integral ger energin? Vilken inre derivata har den trigonometriska delen?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -58705,7 +58718,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "familjNyckel": "integraler_storheter__energi_som_integral_av_effekt",
-    "ledtrad": "<p>Energin är integralen av effekten. Den primitiva funktionen till \\(\\sin(kt)\\) är \\(-\\frac1k\\cos(kt)\\).</p>",
+    "ledtrad": "<p>Vilken integral ger energin? Vilken enhet får du innan du räknar om till kWh?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -58738,7 +58751,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "familjNyckel": "integraler_storheter__volym_som_integral_av_flode",
-    "ledtrad": "<p>Volymen är arean under flödesgrafen: en rektangel de första 4 minuterna och en parallelltrapets därefter.</p>",
+    "ledtrad": "<p>Vilken figur bildar området de första fyra minuterna, och vilken bildar det sedan?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -58768,7 +58781,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "integraler_storheter__stracka_som_integral_av_hastighet",
-    "ledtrad": "<p>Förflyttningen är integralen av v. För den totala sträckan delar du intervallet där v byter tecken och räknar varje del som positiv.</p>",
+    "ledtrad": "<p>När är hastigheten noll? Hur räknas den del där hastigheten är negativ?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -58850,7 +58863,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "integraler_storheter__stracka_som_integral_av_hastighet",
-    "ledtrad": "<p>Förflyttningen är integralen av hastigheten. Du kan också räkna arean under v-t-grafen.</p>",
+    "ledtrad": "<p>Vilken area bildar varje v-t-graf? Är hastigheten positiv i hela intervallet?</p>",
     "spelIntro": "<p>En hastighet \\(v(t)\\) anges i m/s. Bestäm förflyttningen.</p>",
     "traningsniva": 1,
     "arbetsinsats": 2,
@@ -58882,7 +58895,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "familjNyckel": "integraler_storheter__volym_som_integral_av_flode",
-    "ledtrad": "<p>Volymen är arean under flödesgrafen. Dela upp området i enkla figurer.</p>",
+    "ledtrad": "<p>Vad betyder arean under grafen? Vilka enkla figurer kan den delas i?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -58912,7 +58925,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "integraler_storheter__volym_som_integral_av_flode",
-    "ledtrad": "<p>Volymen är arean under flödesgrafen. Dela upp området i trianglar och rektanglar.</p>",
+    "ledtrad": "<p>Vilken storhet får du av flöde gånger tid? Vilka figurer ser du under grafen?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -58943,7 +58956,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "familjNyckel": "integraler_storheter__volym_som_integral_av_flode",
-    "ledtrad": "<p>Volymen efter t minuter är 50 plus integralen av \\(q(t)-12\\). Sätt uttrycket lika med den sökta volymen och lös ekvationen.</p>",
+    "ledtrad": "<p>Hur snabbt ändras volymen när vatten både rinner in och ut? Hur mycket ska den öka från början?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -58973,7 +58986,7 @@ window.BANKMATO2 = [
     "rättSvar": 24,
     "tolerans": 0.01,
     "självrättning": true,
-    "ledtrad": "<p>Energin är integralen av effekten över tiden. Med effekt i kW och tid i h blir enheten kWh.</p>",
+    "ledtrad": "<p>Vilken integral ger energin? Vilken enhet blir det av kW och h?</p>",
     "svarFormat": "numeriskt",
     "traningsniva": 2,
     "arbetsinsats": 2,
@@ -59004,7 +59017,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "familjNyckel": "integraler_storheter__tillampa_integraler_i_modeller",
-    "ledtrad": "<p>Massan är integralen av massan per meter över stångens längd.</p>",
+    "ledtrad": "<p>Hur mycket väger en mycket kort bit av stången? Hur lägger du ihop alla bitar?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -59035,7 +59048,7 @@ window.BANKMATO2 = [
     "tolerans": 0,
     "självrättning": true,
     "familjNyckel": "integraler_storheter__tillampa_integraler_i_modeller",
-    "ledtrad": "<p>Nettoflödet är inflödet minus utflödet. Integrera nettoflödet från 0 till 5.</p>",
+    "ledtrad": "<p>Hur stort är nettoflödet vid tiden \\(t\\)? Vad betyder integralen av det?</p>",
     "svarFormat": "numeriskt",
     "svarEnhet": "L",
     "traningsniva": 2,
@@ -59068,7 +59081,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "familjNyckel": "integraler_storheter__tillampa_integraler_i_modeller",
-    "ledtrad": "<p>Antalet fordon är integralen av trafikflödet över de sex timmarna. Integralen saknar en enkel primitiv funktion. Beräkna den numeriskt.</p>",
+    "ledtrad": "<p>Hur många fordon passerar under en mycket kort stund? Kan integralen beräknas exakt för hand?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -59110,7 +59123,7 @@ window.BANKMATO2 = [
       true
     ],
     "familjNyckel": "integraler_storheter__volym_som_integral_av_flode",
-    "ledtrad": "<p>Förändringen av vattenmängden är integralen av q. Reservoaren fylls där \\(q>0\\) och töms där \\(q<0\\).</p>",
+    "ledtrad": "<p>Vilket tecken har \\(q\\) när vattnet ökar? Vad händer med vattenvolymen när \\(q\\) är noll?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Skillnaden mellan inflödet och utflödet i en vattenreservoar kan under sex timmar beskrivas av</p><p>\\[q(t)=t^2-6t+5,\\qquad 0\\le t\\le6,\\]</p><p>där \\(q\\) mäts i m³/h. Positivt \\(q\\) betyder att reservoaren fylls och negativt \\(q\\) att den töms. Vid \\(t=0\\) finns 30 m³ vatten.</p><span class=\"fig\"><svg preserveAspectRatio=\"xMidYMid meet\" width=\"490\" height=\"285\" viewBox=\"0 0 490 285\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Graf av skillnaden mellan inflöde och utflöde, q lika med t kvadrat minus 6t plus 5, med nollställen vid t 1 och t 5\">\n<rect x=\"1\" y=\"1\" width=\"488\" height=\"283\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/>\n<g stroke=\"#E2E6EA\" stroke-width=\"1\"><line x1=\"70\" y1=\"35\" x2=\"70\" y2=\"245\"/><line x1=\"133.33333333333331\" y1=\"35\" x2=\"133.33333333333331\" y2=\"245\"/><line x1=\"196.66666666666666\" y1=\"35\" x2=\"196.66666666666666\" y2=\"245\"/><line x1=\"260\" y1=\"35\" x2=\"260\" y2=\"245\"/><line x1=\"323.3333333333333\" y1=\"35\" x2=\"323.3333333333333\" y2=\"245\"/><line x1=\"386.6666666666667\" y1=\"35\" x2=\"386.6666666666667\" y2=\"245\"/><line x1=\"450\" y1=\"35\" x2=\"450\" y2=\"245\"/><line x1=\"65\" y1=\"225.9090909090909\" x2=\"455\" y2=\"225.9090909090909\"/><line x1=\"65\" y1=\"187.72727272727275\" x2=\"455\" y2=\"187.72727272727275\"/><line x1=\"65\" y1=\"149.54545454545456\" x2=\"455\" y2=\"149.54545454545456\"/><line x1=\"65\" y1=\"111.36363636363637\" x2=\"455\" y2=\"111.36363636363637\"/><line x1=\"65\" y1=\"73.18181818181816\" x2=\"455\" y2=\"73.18181818181816\"/></g>\n<line x1=\"65\" y1=\"149.54545454545456\" x2=\"465\" y2=\"149.54545454545456\" stroke=\"#2B2527\" stroke-width=\"1.6\"/><path d=\"M465 149.54545454545456 l-9 -5 v10 z\" fill=\"#2B2527\"/>\n<line x1=\"70\" y1=\"250\" x2=\"70\" y2=\"28\" stroke=\"#2B2527\" stroke-width=\"1.6\"/>\n<polyline points=\"70.0,54.1 72.1,57.9 74.2,61.6 76.3,65.4 78.4,69.0 80.6,72.7 82.7,76.2 84.8,79.8 86.9,83.3 89.0,86.7 91.1,90.2 93.2,93.5 95.3,96.9 97.4,100.1 99.6,103.4 101.7,106.6 103.8,109.8 105.9,112.9 108.0,115.9 110.1,119.0 112.2,122.0 114.3,124.9 116.4,127.8 118.6,130.7 120.7,133.5 122.8,136.3 124.9,139.0 127.0,141.7 129.1,144.4 131.2,147.0 133.3,149.5 135.4,152.1 137.6,154.6 139.7,157.0 141.8,159.4 143.9,161.7 146.0,164.1 148.1,166.3 150.2,168.6 152.3,170.7 154.4,172.9 156.6,175.0 158.7,177.0 160.8,179.1 162.9,181.0 165.0,183.0 167.1,184.8 169.2,186.7 171.3,188.5 173.4,190.3 175.6,192.0 177.7,193.6 179.8,195.3 181.9,196.9 184.0,198.4 186.1,199.9 188.2,201.4 190.3,202.8 192.4,204.2 194.6,205.5 196.7,206.8 198.8,208.1 200.9,209.3 203.0,210.4 205.1,211.6 207.2,212.7 209.3,213.7 211.4,214.7 213.6,215.6 215.7,216.6 217.8,217.4 219.9,218.3 222.0,219.0 224.1,219.8 226.2,220.5 228.3,221.1 230.4,221.8 232.6,222.3 234.7,222.9 236.8,223.3 238.9,223.8 241.0,224.2 243.1,224.6 245.2,224.9 247.3,225.1 249.4,225.4 251.6,225.6 253.7,225.7 255.8,225.8 257.9,225.9 260.0,225.9 262.1,225.9 264.2,225.8 266.3,225.7 268.4,225.6 270.6,225.4 272.7,225.1 274.8,224.9 276.9,224.6 279.0,224.2 281.1,223.8 283.2,223.3 285.3,222.9 287.4,222.3 289.6,221.8 291.7,221.1 293.8,220.5 295.9,219.8 298.0,219.0 300.1,218.3 302.2,217.4 304.3,216.6 306.4,215.6 308.6,214.7 310.7,213.7 312.8,212.7 314.9,211.6 317.0,210.4 319.1,209.3 321.2,208.1 323.3,206.8 325.4,205.5 327.6,204.2 329.7,202.8 331.8,201.4 333.9,199.9 336.0,198.4 338.1,196.9 340.2,195.3 342.3,193.6 344.4,192.0 346.6,190.3 348.7,188.5 350.8,186.7 352.9,184.8 355.0,183.0 357.1,181.0 359.2,179.1 361.3,177.0 363.4,175.0 365.6,172.9 367.7,170.7 369.8,168.6 371.9,166.3 374.0,164.1 376.1,161.7 378.2,159.4 380.3,157.0 382.4,154.6 384.6,152.1 386.7,149.5 388.8,147.0 390.9,144.4 393.0,141.7 395.1,139.0 397.2,136.3 399.3,133.5 401.4,130.7 403.6,127.8 405.7,124.9 407.8,122.0 409.9,119.0 412.0,115.9 414.1,112.9 416.2,109.8 418.3,106.6 420.4,103.4 422.6,100.1 424.7,96.9 426.8,93.5 428.9,90.2 431.0,86.7 433.1,83.3 435.2,79.8 437.3,76.2 439.4,72.7 441.6,69.0 443.7,65.4 445.8,61.6 447.9,57.9 450.0,54.1\" fill=\"none\" stroke=\"#B43123\" stroke-width=\"3\" stroke-linejoin=\"round\"/>\n<circle cx=\"133.33333333333331\" cy=\"149.54545454545456\" r=\"4\" fill=\"#B43123\"/><circle cx=\"386.6666666666667\" cy=\"149.54545454545456\" r=\"4\" fill=\"#B43123\"/><text x=\"133.33333333333331\" y=\"169.54545454545456\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14.04\" fill=\"#50494B\">1</text><text x=\"386.6666666666667\" y=\"169.54545454545456\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14.04\" fill=\"#50494B\">5</text><text font-size=\"16.08\" x=\"468\" y=\"144.54545454545456\" font-family=\"sans-serif\" fill=\"#2B2527\">t</text><text font-size=\"16.08\" x=\"78\" y=\"30\" font-family=\"sans-serif\" fill=\"#2B2527\">q</text>\n</svg></span>",
     "spelDelar": [
@@ -59188,7 +59201,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "familjNyckel": "integraler_storheter__volym_som_integral_av_flode",
-    "ledtrad": "<p>Volymen är arean under flödesgrafen. Dela upp området i enkla figurer.</p>",
+    "ledtrad": "<p>Vad betyder arean under grafen? Var kan du dela den i rektanglar, trianglar eller parallelltrapetser?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -59206,8 +59219,8 @@ window.BANKMATO2 = [
     "poang": "0/3/0",
     "miniräknare": true,
     "geogebra": true,
-    "t": "<p>En partikels hastighet är</p><p>\\[v(t)=6t^2-18t+12,\\qquad0\\le t\\le3.\\]</p><p>a) Bestäm partikelns förflyttning under intervallet.<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Bestäm den totala sträcka partikeln färdas.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förflyttningen är integralen av hastigheten</p><div class=\"facit-matte\">\\[\\int_0^3\\left(6t^2-18t+12\\right)dt=\\left[2t^3-9t^2+12t\\right]_0^3\\]</div></li><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[54-81+36-0=9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Förflyttningen är 9 längdenheter.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ta reda på när partikeln vänder: \\(v(t)=0\\)</p><div class=\"facit-matte\">\\[6t^2-18t+12=6(t-1)(t-2)=0\\]</div><div class=\"facit-matte\">\\[t=1\\quad\\text{eller}\\quad t=2\\]</div></li><li><p class=\"facit-rubrik\">Beräkna läget med \\(s(t)=2t^3-9t^2+12t\\)</p><div class=\"facit-matte\">\\[s(0)=0,\\qquad s(1)=5,\\qquad s(2)=4,\\qquad s(3)=9\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop sträckorna mellan vändpunkterna</p><div class=\"facit-matte\">\\[5+1+5=11\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den totala sträckan är 11 längdenheter.</p></div></div></div>",
+    "t": "<p>En partikel har hastigheten \\(v(t)\\) m/s efter \\(t\\) sekunder, där</p><p>\\[v(t)=6t^2-18t+12,\\qquad0\\le t\\le3.\\]</p><p>a) Bestäm partikelns förflyttning under intervallet.<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Bestäm den totala sträcka partikeln färdas.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förflyttningen är integralen av hastigheten</p><div class=\"facit-matte\">\\[\\int_0^3\\left(6t^2-18t+12\\right)dt=\\left[2t^3-9t^2+12t\\right]_0^3\\]</div></li><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[54-81+36-0=9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Förflyttningen är 9 m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ta reda på när partikeln vänder: \\(v(t)=0\\)</p><div class=\"facit-matte\">\\[6t^2-18t+12=6(t-1)(t-2)=0\\]</div><div class=\"facit-matte\">\\[t=1\\quad\\text{eller}\\quad t=2\\]</div></li><li><p class=\"facit-rubrik\">Beräkna läget med \\(s(t)=2t^3-9t^2+12t\\)</p><div class=\"facit-matte\">\\[s(0)=0,\\qquad s(1)=5,\\qquad s(2)=4,\\qquad s(3)=9\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop sträckorna mellan vändpunkterna</p><div class=\"facit-matte\">\\[5+1+5=11\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den totala sträckan är 11 m.</p></div></div></div>",
     "familj": "Sträcka som integral av hastighet",
     "formaga": [
       "procedur",
@@ -59240,7 +59253,7 @@ window.BANKMATO2 = [
       {
         "etikett": "a",
         "fraga": "<p>Bestäm partikelns förflyttning under intervallet.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förflyttningen är integralen av hastigheten</p><div class=\"facit-matte\">\\[\\int_0^3\\left(6t^2-18t+12\\right)dt=\\left[2t^3-9t^2+12t\\right]_0^3\\]</div></li><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[54-81+36-0=9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Förflyttningen är 9 längdenheter.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förflyttningen är integralen av hastigheten</p><div class=\"facit-matte\">\\[\\int_0^3\\left(6t^2-18t+12\\right)dt=\\left[2t^3-9t^2+12t\\right]_0^3\\]</div></li><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[54-81+36-0=9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Förflyttningen är 9 m.</p></div>",
         "niva": "C",
         "traningsniva": 3,
         "arbetsinsats": 1
@@ -59248,15 +59261,15 @@ window.BANKMATO2 = [
       {
         "etikett": "b",
         "fraga": "<p>Bestäm den totala sträcka partikeln färdas.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ta reda på när partikeln vänder: \\(v(t)=0\\)</p><div class=\"facit-matte\">\\[6t^2-18t+12=6(t-1)(t-2)=0\\]</div><div class=\"facit-matte\">\\[t=1\\quad\\text{eller}\\quad t=2\\]</div></li><li><p class=\"facit-rubrik\">Beräkna läget med \\(s(t)=2t^3-9t^2+12t\\)</p><div class=\"facit-matte\">\\[s(0)=0,\\qquad s(1)=5,\\qquad s(2)=4,\\qquad s(3)=9\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop sträckorna mellan vändpunkterna</p><div class=\"facit-matte\">\\[5+1+5=11\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den totala sträckan är 11 längdenheter.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ta reda på när partikeln vänder: \\(v(t)=0\\)</p><div class=\"facit-matte\">\\[6t^2-18t+12=6(t-1)(t-2)=0\\]</div><div class=\"facit-matte\">\\[t=1\\quad\\text{eller}\\quad t=2\\]</div></li><li><p class=\"facit-rubrik\">Beräkna läget med \\(s(t)=2t^3-9t^2+12t\\)</p><div class=\"facit-matte\">\\[s(0)=0,\\qquad s(1)=5,\\qquad s(2)=4,\\qquad s(3)=9\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop sträckorna mellan vändpunkterna</p><div class=\"facit-matte\">\\[5+1+5=11\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den totala sträckan är 11 m.</p></div>",
         "niva": "C",
         "traningsniva": 3,
         "arbetsinsats": 1
       }
     ],
     "familjNyckel": "integraler_storheter__stracka_som_integral_av_hastighet",
-    "ledtrad": "<p>Förflyttningen är integralen av v. För den totala sträckan delar du intervallet där v byter tecken och räknar varje del som positiv.</p>",
-    "spelIntro": "<p>En partikels hastighet är</p><p>\\[v(t)=6t^2-18t+12,\\qquad0\\le t\\le3.\\]</p>",
+    "ledtrad": "<p>Vid vilka tider är hastigheten noll? Vilken del av rörelsen går bakåt?</p>",
+    "spelIntro": "<p>En partikel har hastigheten \\(v(t)\\) m/s efter \\(t\\) sekunder, där</p><p>\\[v(t)=6t^2-18t+12,\\qquad0\\le t\\le3.\\]</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -59287,7 +59300,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "familjNyckel": "integraler_storheter__energi_som_integral_av_effekt",
-    "ledtrad": "<p>Energin är integralen av effekten. Med effekt i W och tid i h får du Wh. Dela med 1 000 för kWh.</p>",
+    "ledtrad": "<p>Vilken integral ger energin? Vad ska du göra för att gå från Wh till kWh?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -59318,7 +59331,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "integraler_storheter__tillampa_integraler_i_modeller",
-    "ledtrad": "<p>Beräkna integralen av T över de 12 timmarna och dela med 12.</p>",
+    "ledtrad": "<p>Vad är integralen av temperaturen över de 12 timmarna? Vad ska den delas med?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -59440,7 +59453,7 @@ window.BANKMATO2 = [
     "rättSvar": 8,
     "tolerans": 0.01,
     "självrättning": true,
-    "ledtrad": "<p>Förflyttningen är integralen av hastigheten. Här räknas delar under t-axeln negativt.</p>",
+    "ledtrad": "<p>Vad betyder integralen av hastigheten? Vad händer med de delar där hastigheten är negativ?</p>",
     "svarFormat": "numeriskt",
     "traningsniva": 2,
     "arbetsinsats": 2,
@@ -59471,7 +59484,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "familjNyckel": "integraler_storheter__energi_som_integral_av_effekt",
-    "ledtrad": "<p>Energin är integralen av effekten. Med effekt i W och tid i h får du Wh.</p>",
+    "ledtrad": "<p>Vilken integral ger energin? Vilken inre derivata har sinusfunktionen?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -59607,8 +59620,8 @@ window.BANKMATO2 = [
     "poang": "0/3/0",
     "miniräknare": true,
     "geogebra": true,
-    "t": "<p>En partikels hastighet ges av</p><p>\\[v(t)=t^2-4t+3,\\qquad 0\\le t\\le4.\\]</p><span class=\"fig\"><svg preserveAspectRatio=\"xMidYMid meet\" width=\"420\" height=\"260\" viewBox=\"0 0 420 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Hastigheten v(t) för 0 ≤ t ≤ 4. Den är noll vid t = 1 och t = 3.\">\n<rect x=\"1\" y=\"1\" width=\"418\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/>\n<line x1=\"52.0\" y1=\"20\" x2=\"52.0\" y2=\"222\" stroke=\"#E8EEF0\" stroke-width=\"1\"/>\n<line x1=\"139.5\" y1=\"20\" x2=\"139.5\" y2=\"222\" stroke=\"#E8EEF0\" stroke-width=\"1\"/>\n<line x1=\"227.0\" y1=\"20\" x2=\"227.0\" y2=\"222\" stroke=\"#E8EEF0\" stroke-width=\"1\"/>\n<line x1=\"314.5\" y1=\"20\" x2=\"314.5\" y2=\"222\" stroke=\"#E8EEF0\" stroke-width=\"1\"/>\n<line x1=\"402.0\" y1=\"20\" x2=\"402.0\" y2=\"222\" stroke=\"#E8EEF0\" stroke-width=\"1\"/>\n<line x1=\"52\" y1=\"188.3\" x2=\"402\" y2=\"188.3\" stroke=\"#E8EEF0\" stroke-width=\"1\"/>\n<line x1=\"52\" y1=\"154.7\" x2=\"402\" y2=\"154.7\" stroke=\"#E8EEF0\" stroke-width=\"1\"/>\n<line x1=\"52\" y1=\"121.0\" x2=\"402\" y2=\"121.0\" stroke=\"#E8EEF0\" stroke-width=\"1\"/>\n<line x1=\"52\" y1=\"87.3\" x2=\"402\" y2=\"87.3\" stroke=\"#E8EEF0\" stroke-width=\"1\"/>\n<line x1=\"52\" y1=\"53.7\" x2=\"402\" y2=\"53.7\" stroke=\"#E8EEF0\" stroke-width=\"1\"/>\n<line x1=\"52.0\" y1=\"20\" x2=\"52.0\" y2=\"222\" stroke=\"#2B2527\" stroke-width=\"1.6\"/>\n<line x1=\"52\" y1=\"154.7\" x2=\"402\" y2=\"154.7\" stroke=\"#2B2527\" stroke-width=\"1.6\"/>\n<text x=\"52.0\" y=\"246\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13.78\" fill=\"#5C575E\">0</text>\n<text x=\"139.5\" y=\"246\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13.78\" fill=\"#5C575E\">1</text>\n<text x=\"227.0\" y=\"246\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13.78\" fill=\"#5C575E\">2</text>\n<text x=\"314.5\" y=\"246\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13.78\" fill=\"#5C575E\">3</text>\n<text x=\"402.0\" y=\"246\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13.78\" fill=\"#5C575E\">4</text>\n<text x=\"44\" y=\"192.3\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"13.78\" fill=\"#5C575E\">−1</text>\n<text x=\"44\" y=\"158.7\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"13.78\" fill=\"#5C575E\">0</text>\n<text x=\"44\" y=\"57.7\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"13.78\" fill=\"#5C575E\">3</text>\n<path d=\"M52.0,53.7 L53.5,55.9 L54.9,58.1 L56.4,60.3 L57.8,62.5 L59.3,64.7 L60.8,66.8 L62.2,68.9 L63.7,71.0 L65.1,73.1 L66.6,75.2 L68.0,77.2 L69.5,79.3 L71.0,81.3 L72.4,83.3 L73.9,85.2 L75.3,87.2 L76.8,89.1 L78.2,91.0 L79.7,92.9 L81.2,94.8 L82.6,96.7 L84.1,98.5 L85.5,100.3 L87.0,102.1 L88.5,103.9 L89.9,105.7 L91.4,107.4 L92.8,109.2 L94.3,110.9 L95.8,112.6 L97.2,114.3 L98.7,115.9 L100.1,117.5 L101.6,119.2 L103.0,120.8 L104.5,122.3 L106.0,123.9 L107.4,125.5 L108.9,127.0 L110.3,128.5 L111.8,130.0 L113.2,131.4 L114.7,132.9 L116.2,134.3 L117.6,135.7 L119.1,137.1 L120.5,138.5 L122.0,139.9 L123.5,141.2 L124.9,142.5 L126.4,143.8 L127.8,145.1 L129.3,146.4 L130.8,147.6 L132.2,148.8 L133.7,150.0 L135.1,151.2 L136.6,152.4 L138.0,153.5 L139.5,154.7 L141.0,155.8 L142.4,156.9 L143.9,157.9 L145.3,159.0 L146.8,160.0 L148.2,161.1 L149.7,162.1 L151.2,163.0 L152.6,164.0 L154.1,165.0 L155.5,165.9 L157.0,166.8 L158.5,167.7 L159.9,168.5 L161.4,169.4 L162.8,170.2 L164.3,171.0 L165.8,171.8 L167.2,172.6 L168.7,173.4 L170.1,174.1 L171.6,174.8 L173.0,175.5 L174.5,176.2 L176.0,176.9 L177.4,177.5 L178.9,178.1 L180.3,178.8 L181.8,179.3 L183.2,179.9 L184.7,180.5 L186.2,181.0 L187.6,181.5 L189.1,182.0 L190.5,182.5 L192.0,182.9 L193.5,183.4 L194.9,183.8 L196.4,184.2 L197.8,184.6 L199.3,185.0 L200.8,185.3 L202.2,185.6 L203.7,185.9 L205.1,186.2 L206.6,186.5 L208.0,186.8 L209.5,187.0 L211.0,187.2 L212.4,187.4 L213.9,187.6 L215.3,187.7 L216.8,187.9 L218.2,188.0 L219.7,188.1 L221.2,188.2 L222.6,188.2 L224.1,188.3 L225.5,188.3 L227.0,188.3 L228.5,188.3 L229.9,188.3 L231.4,188.2 L232.8,188.2 L234.3,188.1 L235.8,188.0 L237.2,187.9 L238.7,187.7 L240.1,187.6 L241.6,187.4 L243.0,187.2 L244.5,187.0 L246.0,186.8 L247.4,186.5 L248.9,186.2 L250.3,185.9 L251.8,185.6 L253.2,185.3 L254.7,185.0 L256.2,184.6 L257.6,184.2 L259.1,183.8 L260.5,183.4 L262.0,182.9 L263.5,182.5 L264.9,182.0 L266.4,181.5 L267.8,181.0 L269.3,180.5 L270.8,179.9 L272.2,179.3 L273.7,178.8 L275.1,178.1 L276.6,177.5 L278.0,176.9 L279.5,176.2 L281.0,175.5 L282.4,174.8 L283.9,174.1 L285.3,173.4 L286.8,172.6 L288.2,171.8 L289.7,171.0 L291.2,170.2 L292.6,169.4 L294.1,168.5 L295.5,167.7 L297.0,166.8 L298.5,165.9 L299.9,165.0 L301.4,164.0 L302.8,163.0 L304.3,162.1 L305.8,161.1 L307.2,160.0 L308.7,159.0 L310.1,157.9 L311.6,156.9 L313.0,155.8 L314.5,154.7 L316.0,153.5 L317.4,152.4 L318.9,151.2 L320.3,150.0 L321.8,148.8 L323.2,147.6 L324.7,146.4 L326.2,145.1 L327.6,143.8 L329.1,142.5 L330.5,141.2 L332.0,139.9 L333.5,138.5 L334.9,137.1 L336.4,135.7 L337.8,134.3 L339.3,132.9 L340.8,131.4 L342.2,130.0 L343.7,128.5 L345.1,127.0 L346.6,125.5 L348.0,123.9 L349.5,122.3 L351.0,120.8 L352.4,119.2 L353.9,117.5 L355.3,115.9 L356.8,114.3 L358.2,112.6 L359.7,110.9 L361.2,109.2 L362.6,107.4 L364.1,105.7 L365.5,103.9 L367.0,102.1 L368.5,100.3 L369.9,98.5 L371.4,96.7 L372.8,94.8 L374.3,92.9 L375.8,91.0 L377.2,89.1 L378.7,87.2 L380.1,85.2 L381.6,83.3 L383.0,81.3 L384.5,79.3 L386.0,77.2 L387.4,75.2 L388.9,73.1 L390.3,71.0 L391.8,68.9 L393.2,66.8 L394.7,64.7 L396.2,62.5 L397.6,60.3 L399.1,58.1 L400.5,55.9 L402.0,53.7\" fill=\"none\" stroke=\"#B43123\" stroke-width=\"2.4\"/>\n<text x=\"60\" y=\"34\" font-family=\"sans-serif\" font-size=\"13.78\" fill=\"#5C575E\">v(t)</text>\n</svg></span><p>a) Bestäm partikelns förflyttning under tidsintervallet.<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Bestäm den totala sträcka som partikeln rör sig.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förflyttningen är integralen av hastigheten</p><div class=\"facit-matte\">\\[\\int_0^4\\left(t^2-4t+3\\right)dt=\\left[\\frac{t^3}{3}-2t^2+3t\\right]_0^4\\]</div></li><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\frac{64}{3}-32+12-0=\\frac43\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Förflyttningen är \\(\\frac43\\) längdenheter.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ta reda på när partikeln vänder: \\(v(t)=0\\)</p><div class=\"facit-matte\">\\[t^2-4t+3=(t-1)(t-3)=0\\]</div><div class=\"facit-matte\">\\[t=1\\quad\\text{eller}\\quad t=3\\]</div></li><li><p class=\"facit-rubrik\">Beräkna läget med \\(s(t)=\\frac{t^3}{3}-2t^2+3t\\)</p><div class=\"facit-matte\">\\[s(0)=0,\\qquad s(1)=\\frac43,\\qquad s(3)=0,\\qquad s(4)=\\frac43\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop sträckorna mellan vändpunkterna</p><div class=\"facit-matte\">\\[\\frac43+\\frac43+\\frac43=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den totala sträckan är 4 längdenheter.</p></div></div></div>",
+    "t": "<p>En partikel har hastigheten \\(v(t)\\) m/s efter \\(t\\) sekunder, där</p><p>\\[v(t)=t^2-4t+3,\\qquad 0\\le t\\le4.\\]</p><span class=\"fig\"><svg preserveAspectRatio=\"xMidYMid meet\" width=\"420\" height=\"260\" viewBox=\"0 0 420 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Hastigheten v(t) för 0 ≤ t ≤ 4. Den är noll vid t = 1 och t = 3.\">\n<rect x=\"1\" y=\"1\" width=\"418\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/>\n<line x1=\"52.0\" y1=\"20\" x2=\"52.0\" y2=\"222\" stroke=\"#E8EEF0\" stroke-width=\"1\"/>\n<line x1=\"139.5\" y1=\"20\" x2=\"139.5\" y2=\"222\" stroke=\"#E8EEF0\" stroke-width=\"1\"/>\n<line x1=\"227.0\" y1=\"20\" x2=\"227.0\" y2=\"222\" stroke=\"#E8EEF0\" stroke-width=\"1\"/>\n<line x1=\"314.5\" y1=\"20\" x2=\"314.5\" y2=\"222\" stroke=\"#E8EEF0\" stroke-width=\"1\"/>\n<line x1=\"402.0\" y1=\"20\" x2=\"402.0\" y2=\"222\" stroke=\"#E8EEF0\" stroke-width=\"1\"/>\n<line x1=\"52\" y1=\"188.3\" x2=\"402\" y2=\"188.3\" stroke=\"#E8EEF0\" stroke-width=\"1\"/>\n<line x1=\"52\" y1=\"154.7\" x2=\"402\" y2=\"154.7\" stroke=\"#E8EEF0\" stroke-width=\"1\"/>\n<line x1=\"52\" y1=\"121.0\" x2=\"402\" y2=\"121.0\" stroke=\"#E8EEF0\" stroke-width=\"1\"/>\n<line x1=\"52\" y1=\"87.3\" x2=\"402\" y2=\"87.3\" stroke=\"#E8EEF0\" stroke-width=\"1\"/>\n<line x1=\"52\" y1=\"53.7\" x2=\"402\" y2=\"53.7\" stroke=\"#E8EEF0\" stroke-width=\"1\"/>\n<line x1=\"52.0\" y1=\"20\" x2=\"52.0\" y2=\"222\" stroke=\"#2B2527\" stroke-width=\"1.6\"/>\n<line x1=\"52\" y1=\"154.7\" x2=\"402\" y2=\"154.7\" stroke=\"#2B2527\" stroke-width=\"1.6\"/>\n<text x=\"52.0\" y=\"246\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13.78\" fill=\"#5C575E\">0</text>\n<text x=\"139.5\" y=\"246\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13.78\" fill=\"#5C575E\">1</text>\n<text x=\"227.0\" y=\"246\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13.78\" fill=\"#5C575E\">2</text>\n<text x=\"314.5\" y=\"246\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13.78\" fill=\"#5C575E\">3</text>\n<text x=\"402.0\" y=\"246\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13.78\" fill=\"#5C575E\">4</text>\n<text x=\"44\" y=\"192.3\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"13.78\" fill=\"#5C575E\">−1</text>\n<text x=\"44\" y=\"158.7\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"13.78\" fill=\"#5C575E\">0</text>\n<text x=\"44\" y=\"57.7\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"13.78\" fill=\"#5C575E\">3</text>\n<path d=\"M52.0,53.7 L53.5,55.9 L54.9,58.1 L56.4,60.3 L57.8,62.5 L59.3,64.7 L60.8,66.8 L62.2,68.9 L63.7,71.0 L65.1,73.1 L66.6,75.2 L68.0,77.2 L69.5,79.3 L71.0,81.3 L72.4,83.3 L73.9,85.2 L75.3,87.2 L76.8,89.1 L78.2,91.0 L79.7,92.9 L81.2,94.8 L82.6,96.7 L84.1,98.5 L85.5,100.3 L87.0,102.1 L88.5,103.9 L89.9,105.7 L91.4,107.4 L92.8,109.2 L94.3,110.9 L95.8,112.6 L97.2,114.3 L98.7,115.9 L100.1,117.5 L101.6,119.2 L103.0,120.8 L104.5,122.3 L106.0,123.9 L107.4,125.5 L108.9,127.0 L110.3,128.5 L111.8,130.0 L113.2,131.4 L114.7,132.9 L116.2,134.3 L117.6,135.7 L119.1,137.1 L120.5,138.5 L122.0,139.9 L123.5,141.2 L124.9,142.5 L126.4,143.8 L127.8,145.1 L129.3,146.4 L130.8,147.6 L132.2,148.8 L133.7,150.0 L135.1,151.2 L136.6,152.4 L138.0,153.5 L139.5,154.7 L141.0,155.8 L142.4,156.9 L143.9,157.9 L145.3,159.0 L146.8,160.0 L148.2,161.1 L149.7,162.1 L151.2,163.0 L152.6,164.0 L154.1,165.0 L155.5,165.9 L157.0,166.8 L158.5,167.7 L159.9,168.5 L161.4,169.4 L162.8,170.2 L164.3,171.0 L165.8,171.8 L167.2,172.6 L168.7,173.4 L170.1,174.1 L171.6,174.8 L173.0,175.5 L174.5,176.2 L176.0,176.9 L177.4,177.5 L178.9,178.1 L180.3,178.8 L181.8,179.3 L183.2,179.9 L184.7,180.5 L186.2,181.0 L187.6,181.5 L189.1,182.0 L190.5,182.5 L192.0,182.9 L193.5,183.4 L194.9,183.8 L196.4,184.2 L197.8,184.6 L199.3,185.0 L200.8,185.3 L202.2,185.6 L203.7,185.9 L205.1,186.2 L206.6,186.5 L208.0,186.8 L209.5,187.0 L211.0,187.2 L212.4,187.4 L213.9,187.6 L215.3,187.7 L216.8,187.9 L218.2,188.0 L219.7,188.1 L221.2,188.2 L222.6,188.2 L224.1,188.3 L225.5,188.3 L227.0,188.3 L228.5,188.3 L229.9,188.3 L231.4,188.2 L232.8,188.2 L234.3,188.1 L235.8,188.0 L237.2,187.9 L238.7,187.7 L240.1,187.6 L241.6,187.4 L243.0,187.2 L244.5,187.0 L246.0,186.8 L247.4,186.5 L248.9,186.2 L250.3,185.9 L251.8,185.6 L253.2,185.3 L254.7,185.0 L256.2,184.6 L257.6,184.2 L259.1,183.8 L260.5,183.4 L262.0,182.9 L263.5,182.5 L264.9,182.0 L266.4,181.5 L267.8,181.0 L269.3,180.5 L270.8,179.9 L272.2,179.3 L273.7,178.8 L275.1,178.1 L276.6,177.5 L278.0,176.9 L279.5,176.2 L281.0,175.5 L282.4,174.8 L283.9,174.1 L285.3,173.4 L286.8,172.6 L288.2,171.8 L289.7,171.0 L291.2,170.2 L292.6,169.4 L294.1,168.5 L295.5,167.7 L297.0,166.8 L298.5,165.9 L299.9,165.0 L301.4,164.0 L302.8,163.0 L304.3,162.1 L305.8,161.1 L307.2,160.0 L308.7,159.0 L310.1,157.9 L311.6,156.9 L313.0,155.8 L314.5,154.7 L316.0,153.5 L317.4,152.4 L318.9,151.2 L320.3,150.0 L321.8,148.8 L323.2,147.6 L324.7,146.4 L326.2,145.1 L327.6,143.8 L329.1,142.5 L330.5,141.2 L332.0,139.9 L333.5,138.5 L334.9,137.1 L336.4,135.7 L337.8,134.3 L339.3,132.9 L340.8,131.4 L342.2,130.0 L343.7,128.5 L345.1,127.0 L346.6,125.5 L348.0,123.9 L349.5,122.3 L351.0,120.8 L352.4,119.2 L353.9,117.5 L355.3,115.9 L356.8,114.3 L358.2,112.6 L359.7,110.9 L361.2,109.2 L362.6,107.4 L364.1,105.7 L365.5,103.9 L367.0,102.1 L368.5,100.3 L369.9,98.5 L371.4,96.7 L372.8,94.8 L374.3,92.9 L375.8,91.0 L377.2,89.1 L378.7,87.2 L380.1,85.2 L381.6,83.3 L383.0,81.3 L384.5,79.3 L386.0,77.2 L387.4,75.2 L388.9,73.1 L390.3,71.0 L391.8,68.9 L393.2,66.8 L394.7,64.7 L396.2,62.5 L397.6,60.3 L399.1,58.1 L400.5,55.9 L402.0,53.7\" fill=\"none\" stroke=\"#B43123\" stroke-width=\"2.4\"/>\n<text x=\"60\" y=\"34\" font-family=\"sans-serif\" font-size=\"13.78\" fill=\"#5C575E\">v(t)</text>\n</svg></span><p>a) Bestäm partikelns förflyttning under tidsintervallet.<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Bestäm den totala sträcka som partikeln rör sig.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förflyttningen är integralen av hastigheten</p><div class=\"facit-matte\">\\[\\int_0^4\\left(t^2-4t+3\\right)dt=\\left[\\frac{t^3}{3}-2t^2+3t\\right]_0^4\\]</div></li><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\frac{64}{3}-32+12-0=\\frac43\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Förflyttningen är \\(\\frac43\\) m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ta reda på när partikeln vänder: \\(v(t)=0\\)</p><div class=\"facit-matte\">\\[t^2-4t+3=(t-1)(t-3)=0\\]</div><div class=\"facit-matte\">\\[t=1\\quad\\text{eller}\\quad t=3\\]</div></li><li><p class=\"facit-rubrik\">Beräkna läget med \\(s(t)=\\frac{t^3}{3}-2t^2+3t\\)</p><div class=\"facit-matte\">\\[s(0)=0,\\qquad s(1)=\\frac43,\\qquad s(3)=0,\\qquad s(4)=\\frac43\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop sträckorna mellan vändpunkterna</p><div class=\"facit-matte\">\\[\\frac43+\\frac43+\\frac43=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den totala sträckan är 4 m.</p></div></div></div>",
     "familj": "Sträcka som integral av hastighet",
     "formaga": [
       "procedur",
@@ -59641,7 +59654,7 @@ window.BANKMATO2 = [
       {
         "etikett": "a",
         "fraga": "<p>Bestäm partikelns förflyttning under tidsintervallet.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förflyttningen är integralen av hastigheten</p><div class=\"facit-matte\">\\[\\int_0^4\\left(t^2-4t+3\\right)dt=\\left[\\frac{t^3}{3}-2t^2+3t\\right]_0^4\\]</div></li><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\frac{64}{3}-32+12-0=\\frac43\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Förflyttningen är \\(\\frac43\\) längdenheter.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förflyttningen är integralen av hastigheten</p><div class=\"facit-matte\">\\[\\int_0^4\\left(t^2-4t+3\\right)dt=\\left[\\frac{t^3}{3}-2t^2+3t\\right]_0^4\\]</div></li><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\frac{64}{3}-32+12-0=\\frac43\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Förflyttningen är \\(\\frac43\\) m.</p></div>",
         "niva": "C",
         "traningsniva": 3,
         "arbetsinsats": 1
@@ -59649,15 +59662,15 @@ window.BANKMATO2 = [
       {
         "etikett": "b",
         "fraga": "<p>Bestäm den totala sträcka som partikeln rör sig.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ta reda på när partikeln vänder: \\(v(t)=0\\)</p><div class=\"facit-matte\">\\[t^2-4t+3=(t-1)(t-3)=0\\]</div><div class=\"facit-matte\">\\[t=1\\quad\\text{eller}\\quad t=3\\]</div></li><li><p class=\"facit-rubrik\">Beräkna läget med \\(s(t)=\\frac{t^3}{3}-2t^2+3t\\)</p><div class=\"facit-matte\">\\[s(0)=0,\\qquad s(1)=\\frac43,\\qquad s(3)=0,\\qquad s(4)=\\frac43\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop sträckorna mellan vändpunkterna</p><div class=\"facit-matte\">\\[\\frac43+\\frac43+\\frac43=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den totala sträckan är 4 längdenheter.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ta reda på när partikeln vänder: \\(v(t)=0\\)</p><div class=\"facit-matte\">\\[t^2-4t+3=(t-1)(t-3)=0\\]</div><div class=\"facit-matte\">\\[t=1\\quad\\text{eller}\\quad t=3\\]</div></li><li><p class=\"facit-rubrik\">Beräkna läget med \\(s(t)=\\frac{t^3}{3}-2t^2+3t\\)</p><div class=\"facit-matte\">\\[s(0)=0,\\qquad s(1)=\\frac43,\\qquad s(3)=0,\\qquad s(4)=\\frac43\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop sträckorna mellan vändpunkterna</p><div class=\"facit-matte\">\\[\\frac43+\\frac43+\\frac43=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den totala sträckan är 4 m.</p></div>",
         "niva": "C",
         "traningsniva": 3,
         "arbetsinsats": 1
       }
     ],
     "familjNyckel": "integraler_storheter__stracka_som_integral_av_hastighet",
-    "ledtrad": "<p>Förflyttningen är integralen av v. För den totala sträckan delar du intervallet där v byter tecken och räknar varje del som positiv.</p>",
-    "spelIntro": "<p>En partikels hastighet ges av</p><p>\\[v(t)=t^2-4t+3,\\qquad 0\\le t\\le4.\\]</p><span class=\"fig\"><svg preserveAspectRatio=\"xMidYMid meet\" width=\"420\" height=\"260\" viewBox=\"0 0 420 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Hastigheten v(t) för 0 ≤ t ≤ 4. Den är noll vid t = 1 och t = 3.\">\n<rect x=\"1\" y=\"1\" width=\"418\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/>\n<line x1=\"52.0\" y1=\"20\" x2=\"52.0\" y2=\"222\" stroke=\"#E8EEF0\" stroke-width=\"1\"/>\n<line x1=\"139.5\" y1=\"20\" x2=\"139.5\" y2=\"222\" stroke=\"#E8EEF0\" stroke-width=\"1\"/>\n<line x1=\"227.0\" y1=\"20\" x2=\"227.0\" y2=\"222\" stroke=\"#E8EEF0\" stroke-width=\"1\"/>\n<line x1=\"314.5\" y1=\"20\" x2=\"314.5\" y2=\"222\" stroke=\"#E8EEF0\" stroke-width=\"1\"/>\n<line x1=\"402.0\" y1=\"20\" x2=\"402.0\" y2=\"222\" stroke=\"#E8EEF0\" stroke-width=\"1\"/>\n<line x1=\"52\" y1=\"188.3\" x2=\"402\" y2=\"188.3\" stroke=\"#E8EEF0\" stroke-width=\"1\"/>\n<line x1=\"52\" y1=\"154.7\" x2=\"402\" y2=\"154.7\" stroke=\"#E8EEF0\" stroke-width=\"1\"/>\n<line x1=\"52\" y1=\"121.0\" x2=\"402\" y2=\"121.0\" stroke=\"#E8EEF0\" stroke-width=\"1\"/>\n<line x1=\"52\" y1=\"87.3\" x2=\"402\" y2=\"87.3\" stroke=\"#E8EEF0\" stroke-width=\"1\"/>\n<line x1=\"52\" y1=\"53.7\" x2=\"402\" y2=\"53.7\" stroke=\"#E8EEF0\" stroke-width=\"1\"/>\n<line x1=\"52.0\" y1=\"20\" x2=\"52.0\" y2=\"222\" stroke=\"#2B2527\" stroke-width=\"1.6\"/>\n<line x1=\"52\" y1=\"154.7\" x2=\"402\" y2=\"154.7\" stroke=\"#2B2527\" stroke-width=\"1.6\"/>\n<text x=\"52.0\" y=\"246\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13.78\" fill=\"#5C575E\">0</text>\n<text x=\"139.5\" y=\"246\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13.78\" fill=\"#5C575E\">1</text>\n<text x=\"227.0\" y=\"246\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13.78\" fill=\"#5C575E\">2</text>\n<text x=\"314.5\" y=\"246\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13.78\" fill=\"#5C575E\">3</text>\n<text x=\"402.0\" y=\"246\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13.78\" fill=\"#5C575E\">4</text>\n<text x=\"44\" y=\"192.3\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"13.78\" fill=\"#5C575E\">−1</text>\n<text x=\"44\" y=\"158.7\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"13.78\" fill=\"#5C575E\">0</text>\n<text x=\"44\" y=\"57.7\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"13.78\" fill=\"#5C575E\">3</text>\n<path d=\"M52.0,53.7 L53.5,55.9 L54.9,58.1 L56.4,60.3 L57.8,62.5 L59.3,64.7 L60.8,66.8 L62.2,68.9 L63.7,71.0 L65.1,73.1 L66.6,75.2 L68.0,77.2 L69.5,79.3 L71.0,81.3 L72.4,83.3 L73.9,85.2 L75.3,87.2 L76.8,89.1 L78.2,91.0 L79.7,92.9 L81.2,94.8 L82.6,96.7 L84.1,98.5 L85.5,100.3 L87.0,102.1 L88.5,103.9 L89.9,105.7 L91.4,107.4 L92.8,109.2 L94.3,110.9 L95.8,112.6 L97.2,114.3 L98.7,115.9 L100.1,117.5 L101.6,119.2 L103.0,120.8 L104.5,122.3 L106.0,123.9 L107.4,125.5 L108.9,127.0 L110.3,128.5 L111.8,130.0 L113.2,131.4 L114.7,132.9 L116.2,134.3 L117.6,135.7 L119.1,137.1 L120.5,138.5 L122.0,139.9 L123.5,141.2 L124.9,142.5 L126.4,143.8 L127.8,145.1 L129.3,146.4 L130.8,147.6 L132.2,148.8 L133.7,150.0 L135.1,151.2 L136.6,152.4 L138.0,153.5 L139.5,154.7 L141.0,155.8 L142.4,156.9 L143.9,157.9 L145.3,159.0 L146.8,160.0 L148.2,161.1 L149.7,162.1 L151.2,163.0 L152.6,164.0 L154.1,165.0 L155.5,165.9 L157.0,166.8 L158.5,167.7 L159.9,168.5 L161.4,169.4 L162.8,170.2 L164.3,171.0 L165.8,171.8 L167.2,172.6 L168.7,173.4 L170.1,174.1 L171.6,174.8 L173.0,175.5 L174.5,176.2 L176.0,176.9 L177.4,177.5 L178.9,178.1 L180.3,178.8 L181.8,179.3 L183.2,179.9 L184.7,180.5 L186.2,181.0 L187.6,181.5 L189.1,182.0 L190.5,182.5 L192.0,182.9 L193.5,183.4 L194.9,183.8 L196.4,184.2 L197.8,184.6 L199.3,185.0 L200.8,185.3 L202.2,185.6 L203.7,185.9 L205.1,186.2 L206.6,186.5 L208.0,186.8 L209.5,187.0 L211.0,187.2 L212.4,187.4 L213.9,187.6 L215.3,187.7 L216.8,187.9 L218.2,188.0 L219.7,188.1 L221.2,188.2 L222.6,188.2 L224.1,188.3 L225.5,188.3 L227.0,188.3 L228.5,188.3 L229.9,188.3 L231.4,188.2 L232.8,188.2 L234.3,188.1 L235.8,188.0 L237.2,187.9 L238.7,187.7 L240.1,187.6 L241.6,187.4 L243.0,187.2 L244.5,187.0 L246.0,186.8 L247.4,186.5 L248.9,186.2 L250.3,185.9 L251.8,185.6 L253.2,185.3 L254.7,185.0 L256.2,184.6 L257.6,184.2 L259.1,183.8 L260.5,183.4 L262.0,182.9 L263.5,182.5 L264.9,182.0 L266.4,181.5 L267.8,181.0 L269.3,180.5 L270.8,179.9 L272.2,179.3 L273.7,178.8 L275.1,178.1 L276.6,177.5 L278.0,176.9 L279.5,176.2 L281.0,175.5 L282.4,174.8 L283.9,174.1 L285.3,173.4 L286.8,172.6 L288.2,171.8 L289.7,171.0 L291.2,170.2 L292.6,169.4 L294.1,168.5 L295.5,167.7 L297.0,166.8 L298.5,165.9 L299.9,165.0 L301.4,164.0 L302.8,163.0 L304.3,162.1 L305.8,161.1 L307.2,160.0 L308.7,159.0 L310.1,157.9 L311.6,156.9 L313.0,155.8 L314.5,154.7 L316.0,153.5 L317.4,152.4 L318.9,151.2 L320.3,150.0 L321.8,148.8 L323.2,147.6 L324.7,146.4 L326.2,145.1 L327.6,143.8 L329.1,142.5 L330.5,141.2 L332.0,139.9 L333.5,138.5 L334.9,137.1 L336.4,135.7 L337.8,134.3 L339.3,132.9 L340.8,131.4 L342.2,130.0 L343.7,128.5 L345.1,127.0 L346.6,125.5 L348.0,123.9 L349.5,122.3 L351.0,120.8 L352.4,119.2 L353.9,117.5 L355.3,115.9 L356.8,114.3 L358.2,112.6 L359.7,110.9 L361.2,109.2 L362.6,107.4 L364.1,105.7 L365.5,103.9 L367.0,102.1 L368.5,100.3 L369.9,98.5 L371.4,96.7 L372.8,94.8 L374.3,92.9 L375.8,91.0 L377.2,89.1 L378.7,87.2 L380.1,85.2 L381.6,83.3 L383.0,81.3 L384.5,79.3 L386.0,77.2 L387.4,75.2 L388.9,73.1 L390.3,71.0 L391.8,68.9 L393.2,66.8 L394.7,64.7 L396.2,62.5 L397.6,60.3 L399.1,58.1 L400.5,55.9 L402.0,53.7\" fill=\"none\" stroke=\"#B43123\" stroke-width=\"2.4\"/>\n<text x=\"60\" y=\"34\" font-family=\"sans-serif\" font-size=\"13.78\" fill=\"#5C575E\">v(t)</text>\n</svg></span>",
+    "ledtrad": "<p>Var i figuren skär grafen tidsaxeln? Hur räknas delen under axeln i a och i b?</p>",
+    "spelIntro": "<p>En partikel har hastigheten \\(v(t)\\) m/s efter \\(t\\) sekunder, där</p><p>\\[v(t)=t^2-4t+3,\\qquad 0\\le t\\le4.\\]</p><span class=\"fig\"><svg preserveAspectRatio=\"xMidYMid meet\" width=\"420\" height=\"260\" viewBox=\"0 0 420 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Hastigheten v(t) för 0 ≤ t ≤ 4. Den är noll vid t = 1 och t = 3.\">\n<rect x=\"1\" y=\"1\" width=\"418\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/>\n<line x1=\"52.0\" y1=\"20\" x2=\"52.0\" y2=\"222\" stroke=\"#E8EEF0\" stroke-width=\"1\"/>\n<line x1=\"139.5\" y1=\"20\" x2=\"139.5\" y2=\"222\" stroke=\"#E8EEF0\" stroke-width=\"1\"/>\n<line x1=\"227.0\" y1=\"20\" x2=\"227.0\" y2=\"222\" stroke=\"#E8EEF0\" stroke-width=\"1\"/>\n<line x1=\"314.5\" y1=\"20\" x2=\"314.5\" y2=\"222\" stroke=\"#E8EEF0\" stroke-width=\"1\"/>\n<line x1=\"402.0\" y1=\"20\" x2=\"402.0\" y2=\"222\" stroke=\"#E8EEF0\" stroke-width=\"1\"/>\n<line x1=\"52\" y1=\"188.3\" x2=\"402\" y2=\"188.3\" stroke=\"#E8EEF0\" stroke-width=\"1\"/>\n<line x1=\"52\" y1=\"154.7\" x2=\"402\" y2=\"154.7\" stroke=\"#E8EEF0\" stroke-width=\"1\"/>\n<line x1=\"52\" y1=\"121.0\" x2=\"402\" y2=\"121.0\" stroke=\"#E8EEF0\" stroke-width=\"1\"/>\n<line x1=\"52\" y1=\"87.3\" x2=\"402\" y2=\"87.3\" stroke=\"#E8EEF0\" stroke-width=\"1\"/>\n<line x1=\"52\" y1=\"53.7\" x2=\"402\" y2=\"53.7\" stroke=\"#E8EEF0\" stroke-width=\"1\"/>\n<line x1=\"52.0\" y1=\"20\" x2=\"52.0\" y2=\"222\" stroke=\"#2B2527\" stroke-width=\"1.6\"/>\n<line x1=\"52\" y1=\"154.7\" x2=\"402\" y2=\"154.7\" stroke=\"#2B2527\" stroke-width=\"1.6\"/>\n<text x=\"52.0\" y=\"246\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13.78\" fill=\"#5C575E\">0</text>\n<text x=\"139.5\" y=\"246\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13.78\" fill=\"#5C575E\">1</text>\n<text x=\"227.0\" y=\"246\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13.78\" fill=\"#5C575E\">2</text>\n<text x=\"314.5\" y=\"246\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13.78\" fill=\"#5C575E\">3</text>\n<text x=\"402.0\" y=\"246\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13.78\" fill=\"#5C575E\">4</text>\n<text x=\"44\" y=\"192.3\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"13.78\" fill=\"#5C575E\">−1</text>\n<text x=\"44\" y=\"158.7\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"13.78\" fill=\"#5C575E\">0</text>\n<text x=\"44\" y=\"57.7\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"13.78\" fill=\"#5C575E\">3</text>\n<path d=\"M52.0,53.7 L53.5,55.9 L54.9,58.1 L56.4,60.3 L57.8,62.5 L59.3,64.7 L60.8,66.8 L62.2,68.9 L63.7,71.0 L65.1,73.1 L66.6,75.2 L68.0,77.2 L69.5,79.3 L71.0,81.3 L72.4,83.3 L73.9,85.2 L75.3,87.2 L76.8,89.1 L78.2,91.0 L79.7,92.9 L81.2,94.8 L82.6,96.7 L84.1,98.5 L85.5,100.3 L87.0,102.1 L88.5,103.9 L89.9,105.7 L91.4,107.4 L92.8,109.2 L94.3,110.9 L95.8,112.6 L97.2,114.3 L98.7,115.9 L100.1,117.5 L101.6,119.2 L103.0,120.8 L104.5,122.3 L106.0,123.9 L107.4,125.5 L108.9,127.0 L110.3,128.5 L111.8,130.0 L113.2,131.4 L114.7,132.9 L116.2,134.3 L117.6,135.7 L119.1,137.1 L120.5,138.5 L122.0,139.9 L123.5,141.2 L124.9,142.5 L126.4,143.8 L127.8,145.1 L129.3,146.4 L130.8,147.6 L132.2,148.8 L133.7,150.0 L135.1,151.2 L136.6,152.4 L138.0,153.5 L139.5,154.7 L141.0,155.8 L142.4,156.9 L143.9,157.9 L145.3,159.0 L146.8,160.0 L148.2,161.1 L149.7,162.1 L151.2,163.0 L152.6,164.0 L154.1,165.0 L155.5,165.9 L157.0,166.8 L158.5,167.7 L159.9,168.5 L161.4,169.4 L162.8,170.2 L164.3,171.0 L165.8,171.8 L167.2,172.6 L168.7,173.4 L170.1,174.1 L171.6,174.8 L173.0,175.5 L174.5,176.2 L176.0,176.9 L177.4,177.5 L178.9,178.1 L180.3,178.8 L181.8,179.3 L183.2,179.9 L184.7,180.5 L186.2,181.0 L187.6,181.5 L189.1,182.0 L190.5,182.5 L192.0,182.9 L193.5,183.4 L194.9,183.8 L196.4,184.2 L197.8,184.6 L199.3,185.0 L200.8,185.3 L202.2,185.6 L203.7,185.9 L205.1,186.2 L206.6,186.5 L208.0,186.8 L209.5,187.0 L211.0,187.2 L212.4,187.4 L213.9,187.6 L215.3,187.7 L216.8,187.9 L218.2,188.0 L219.7,188.1 L221.2,188.2 L222.6,188.2 L224.1,188.3 L225.5,188.3 L227.0,188.3 L228.5,188.3 L229.9,188.3 L231.4,188.2 L232.8,188.2 L234.3,188.1 L235.8,188.0 L237.2,187.9 L238.7,187.7 L240.1,187.6 L241.6,187.4 L243.0,187.2 L244.5,187.0 L246.0,186.8 L247.4,186.5 L248.9,186.2 L250.3,185.9 L251.8,185.6 L253.2,185.3 L254.7,185.0 L256.2,184.6 L257.6,184.2 L259.1,183.8 L260.5,183.4 L262.0,182.9 L263.5,182.5 L264.9,182.0 L266.4,181.5 L267.8,181.0 L269.3,180.5 L270.8,179.9 L272.2,179.3 L273.7,178.8 L275.1,178.1 L276.6,177.5 L278.0,176.9 L279.5,176.2 L281.0,175.5 L282.4,174.8 L283.9,174.1 L285.3,173.4 L286.8,172.6 L288.2,171.8 L289.7,171.0 L291.2,170.2 L292.6,169.4 L294.1,168.5 L295.5,167.7 L297.0,166.8 L298.5,165.9 L299.9,165.0 L301.4,164.0 L302.8,163.0 L304.3,162.1 L305.8,161.1 L307.2,160.0 L308.7,159.0 L310.1,157.9 L311.6,156.9 L313.0,155.8 L314.5,154.7 L316.0,153.5 L317.4,152.4 L318.9,151.2 L320.3,150.0 L321.8,148.8 L323.2,147.6 L324.7,146.4 L326.2,145.1 L327.6,143.8 L329.1,142.5 L330.5,141.2 L332.0,139.9 L333.5,138.5 L334.9,137.1 L336.4,135.7 L337.8,134.3 L339.3,132.9 L340.8,131.4 L342.2,130.0 L343.7,128.5 L345.1,127.0 L346.6,125.5 L348.0,123.9 L349.5,122.3 L351.0,120.8 L352.4,119.2 L353.9,117.5 L355.3,115.9 L356.8,114.3 L358.2,112.6 L359.7,110.9 L361.2,109.2 L362.6,107.4 L364.1,105.7 L365.5,103.9 L367.0,102.1 L368.5,100.3 L369.9,98.5 L371.4,96.7 L372.8,94.8 L374.3,92.9 L375.8,91.0 L377.2,89.1 L378.7,87.2 L380.1,85.2 L381.6,83.3 L383.0,81.3 L384.5,79.3 L386.0,77.2 L387.4,75.2 L388.9,73.1 L390.3,71.0 L391.8,68.9 L393.2,66.8 L394.7,64.7 L396.2,62.5 L397.6,60.3 L399.1,58.1 L400.5,55.9 L402.0,53.7\" fill=\"none\" stroke=\"#B43123\" stroke-width=\"2.4\"/>\n<text x=\"60\" y=\"34\" font-family=\"sans-serif\" font-size=\"13.78\" fill=\"#5C575E\">v(t)</text>\n</svg></span>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -59724,7 +59737,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "integraler_storheter__tillampa_integraler_i_modeller",
-    "ledtrad": "<p>a) Mängden är integralen av r över de åtta timmarna. b) Lös ekvationen där integralen från 0 till T är hälften av mängden.</p>",
+    "ledtrad": "<p>Vad betyder integralen av tillförseln? Vilken ekvation får du när den övre gränsen är okänd?</p>",
     "spelIntro": "<p>Ett läkemedel tillförs kroppen med hastigheten</p><p>\\[r(t)=12te^{-0{,}6t},\\qquad0\\le t\\le8,\\]</p><p>där \\(r\\) mäts i mg/h.</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
@@ -59757,7 +59770,7 @@ window.BANKMATO2 = [
     "tolerans": 0,
     "självrättning": true,
     "familjNyckel": "integraler_storheter__tillampa_integraler_i_modeller",
-    "ledtrad": "<p>Glöm inte begynnelsevärdet K(0): integralen ger bara förändringen.</p>",
+    "ledtrad": "<p>Vad ger integralen av marginalkostnaden? Vilken kostnad finns redan vid \\(x=0\\)?</p>",
     "svarFormat": "numeriskt",
     "svarEnhet": "kr",
     "traningsniva": 3,
@@ -59800,7 +59813,7 @@ window.BANKMATO2 = [
       false
     ],
     "familjNyckel": "integraler_storheter__volym_som_integral_av_flode",
-    "ledtrad": "<p>Volymen är integralen av flödet över tiden. Du kan också räkna arean under grafen.</p>",
+    "ledtrad": "<p>Vilken figur bildar området under varje flödesgraf? Vad betyder dess area?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Ett inflöde \\(q(t)\\) mäts i liter per minut. Bestäm den tillförda volymen.</p>",
     "spelDelar": [
@@ -59872,7 +59885,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "familjNyckel": "integraler_storheter__stracka_som_integral_av_hastighet",
-    "ledtrad": "<p>Sträckan är integralen av hastigheten över tiden.</p>",
+    "ledtrad": "<p>Vad betyder arean under hastighetsgrafen? Vilken figur är det?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -59902,7 +59915,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "familjNyckel": "integraler_storheter__volym_som_integral_av_flode",
-    "ledtrad": "<p>Integrera flödet över de 10 minuterna och lägg till de 80 liter som fanns från början.</p>",
+    "ledtrad": "<p>Hur mycket vatten rinner in under tio minuter? Vad fanns i tanken från början?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -59962,7 +59975,7 @@ window.BANKMATO2 = [
     "rättSvar": null,
     "tolerans": null,
     "självrättning": false,
-    "ledtrad": "<p>Volymen är integralen av flödet över tiden. Den primitiva funktionen till \\(e^{-0{,}2t}\\) är \\(-5e^{-0{,}2t}\\).</p>",
+    "ledtrad": "<p>Vilken integral ger volymen? Vad får du om du deriverar \\(e^{-0{,}2t}\\)?</p>",
     "spel": false,
     "traningsniva": 2,
     "arbetsinsats": 2,
@@ -60024,7 +60037,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "familjNyckel": "integraler_storheter__tillampa_integraler_i_modeller",
-    "ledtrad": "<p>Arbetet är integralen av kraften över sträckan.</p>",
+    "ledtrad": "<p>Hur stort arbete görs på en mycket kort sträcka? Hur lägger du ihop alla sådana bidrag?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -60054,7 +60067,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "integraler_storheter__stracka_som_integral_av_hastighet",
-    "ledtrad": "<p>Förflyttningen är integralen av v. För den totala sträckan delar du intervallet där v byter tecken och räknar varje del som positiv.</p>",
+    "ledtrad": "<p>När vänder rörelsen? Vilken figur bildar grafen före och efter den tidpunkten?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -60084,7 +60097,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "uttryck",
     "familjNyckel": "integraler_storheter__stracka_som_integral_av_hastighet",
-    "ledtrad": "<p>\\(P(5)\\) är 5000 plus integralen av \\(P'(t)\\) från 0 till 5.</p>",
+    "ledtrad": "<p>Vad ger integralen av \\(P'(t)\\)? Vad fanns redan när \\(t=0\\)?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -60114,7 +60127,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "integraler_storheter__tillampa_integraler_i_modeller",
-    "ledtrad": "<p>Vattenmängden ökar så länge nettoflödet är positivt. Rita q och se var den byter tecken.</p>",
+    "ledtrad": "<p>Hur länge är nettoflödet positivt? Vad händer med volymen efter den tidpunkten?</p>",
     "traningsniva": 5,
     "arbetsinsats": 3,
     "omrTidigare": [
@@ -60145,7 +60158,7 @@ window.BANKMATO2 = [
     "tolerans": 1e-09,
     "självrättning": true,
     "familjNyckel": "integraler_storheter__tillampa_integraler_i_modeller",
-    "ledtrad": "<p>Densitet per längdenhet integrerad över längden ger total massa.</p>",
+    "ledtrad": "<p>Hur mycket väger en mycket kort bit av stången? Vilka gränser får integralen?</p>",
     "svarFormat": "numeriskt",
     "svarEnhet": "kg",
     "traningsniva": 2,
@@ -60178,7 +60191,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "familjNyckel": "integraler_storheter__volym_som_integral_av_flode",
-    "ledtrad": "<p>Den tillförda volymen efter T minuter är \\(\\int_0^T(6t-t^2)\\,dt\\). Sätt den lika med 18.</p>",
+    "ledtrad": "<p>Hur stor volym har runnit in efter \\(T\\) minuter? Vilken ekvation får du för \\(T\\)?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -60248,7 +60261,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "integraler_storheter__volym_som_integral_av_flode",
-    "ledtrad": "<p>a) Mängden efter 10 minuter är 120 plus integralen av flödet från 0 till 10.</p>",
+    "ledtrad": "<p>Vad fanns från början, och hur mycket har runnit in? Vad ska den totala volymen delas med i b?</p>",
     "spelIntro": "<p>Vatten rinner in i en tank. Flödet \\(q(t)\\), i liter per minut, ges av</p><p>\\[q(t)=18+6\\sin(\\pi t/10).\\]</p><p>Modellen gäller \\(0\\le t\\le20\\).</p><p>Tanken innehåller 120 liter från början.</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
@@ -60279,7 +60292,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "familjNyckel": "integraler_storheter__energi_som_integral_av_effekt",
-    "ledtrad": "<p>Energin är integralen av effekten över tiden. Med effekt i kW och tid i h blir enheten kWh.</p>",
+    "ledtrad": "<p>Vilken integral ger energin? Vad är en primitiv funktion till varje term i \\(P(t)\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -60311,7 +60324,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "familjNyckel": "integraler_storheter__stracka_som_integral_av_hastighet",
-    "ledtrad": "<p>Sträckan är integralen av hastigheten över tiden.</p>",
+    "ledtrad": "<p>Vilken figur bildar området under hastighetsgrafen? Vad betyder dess area?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -60372,7 +60385,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "familjNyckel": "integraler_storheter__stracka_som_integral_av_hastighet",
-    "ledtrad": "<p>Antalet detaljer är integralen av produktionshastigheten över de 10 timmarna.</p>",
+    "ledtrad": "<p>Hur många detaljer hinner maskinen göra under en mycket kort stund? Vad ger summan av alla dem?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -60404,7 +60417,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "integraler_storheter__volym_som_integral_av_flode",
-    "ledtrad": "<p>a) Volymen är integralen av flödet över de 6 minuterna. b) Medelflödet är volymen delad med tiden.</p>",
+    "ledtrad": "<p>Hur räknar du ut ett medelvärde av ett flöde? Går modellen genom hela perioder under 6 minuter?</p>",
     "spel": false,
     "traningsniva": 4,
     "arbetsinsats": 3,
@@ -60435,7 +60448,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "familjNyckel": "integraler_storheter__stracka_som_integral_av_hastighet",
-    "ledtrad": "<p>Hastighetsändringen är integralen av accelerationen. Lägg till starthastigheten 8 m/s.</p>",
+    "ledtrad": "<p>Vad betyder integralen av accelerationen? Vilken hastighet har bilen från början?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -60487,7 +60500,7 @@ window.BANKMATO2 = [
       null
     ],
     "familjNyckel": "integraler_storheter__volym_som_integral_av_flode",
-    "ledtrad": "<p>a) Mängden efter 8 timmar är 500 plus integralen av q. b) Mängden ökar där \\(q(t)>0\\).</p>",
+    "ledtrad": "<p>Hur mycket har vattenmängden ändrats? Vad säger tecknet på \\(q(t)\\)?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>En reservoar innehåller 500 m³ vatten. Under de följande 8 timmarna är nettotillflödet</p><p>\\[q(t)=20-3t\\]</p><p>m³/h.</p>",
     "spelDelar": [
@@ -60537,7 +60550,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "familjNyckel": "integraler_storheter__energi_som_integral_av_effekt",
-    "ledtrad": "<p>Energin är integralen av effekten. Med effekt i W och tid i s blir enheten J.</p>",
+    "ledtrad": "<p>Vad får du när du summerar effekt gånger tid? Vilken enhet blir det av W och s?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "omrTidigare": [
@@ -60567,7 +60580,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "familjNyckel": "integraler_storheter__energi_som_integral_av_effekt",
-    "ledtrad": "<p>Energin är integralen av effekten. Den primitiva funktionen till \\(e^{-0{,}2t}\\) är \\(-5e^{-0{,}2t}\\).</p>",
+    "ledtrad": "<p>Vilken integral ger energin? Vad får du om du deriverar \\(e^{-0{,}2t}\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -60597,7 +60610,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "familjNyckel": "integraler_storheter__energi_som_integral_av_effekt",
-    "ledtrad": "<p>Energin är integralen av effekten över tiden. Med effekt i kW och tid i h blir enheten kWh.</p>",
+    "ledtrad": "<p>Vilken figur bildar området under effektgrafen? Vad betyder dess area?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "omrTidigare": [
@@ -60659,7 +60672,7 @@ window.BANKMATO2 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "m",
-    "ledtrad": "<p>Sträckan är arean under hastighetsgrafen.</p>",
+    "ledtrad": "<p>Vilken figur bildar området under hastighetsgrafen? Hur bred och hur hög är den?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -60691,7 +60704,7 @@ window.BANKMATO2 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "m",
-    "ledtrad": "<p>Sträckan är integralen av hastigheten.</p>",
+    "ledtrad": "<p>Vilken figur bildar området under hastighetsgrafen? Hur hög är den efter 5 sekunder?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -60723,7 +60736,7 @@ window.BANKMATO2 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "liter",
-    "ledtrad": "<p>Volymen är integralen av flödet.</p>",
+    "ledtrad": "<p>Vilken figur bildar området under flödesgrafen? Vad betyder dess area?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -60755,7 +60768,7 @@ window.BANKMATO2 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "liter",
-    "ledtrad": "<p>Integrera flödet från 0 till 4.</p>",
+    "ledtrad": "<p>Vilka gränser får integralen? Vad är en primitiv funktion till \\(2t+3\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -60787,7 +60800,7 @@ window.BANKMATO2 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "kWh",
-    "ledtrad": "<p>Energi är integralen av effekten.</p>",
+    "ledtrad": "<p>Vilken figur bildar området under effektgrafen? Hur hög är den efter 4 timmar?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -60819,7 +60832,7 @@ window.BANKMATO2 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "invånare",
-    "ledtrad": "<p>Integrera tillväxthastigheten.</p>",
+    "ledtrad": "<p>Vad betyder integralen av tillväxthastigheten? Vilka gränser gäller?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -60850,7 +60863,7 @@ window.BANKMATO2 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Medelvärdet är integralen delad med intervallets längd.</p>",
+    "ledtrad": "<p>Vad blir integralen över intervallet? Hur långt är intervallet?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -60882,7 +60895,7 @@ window.BANKMATO2 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "m",
-    "ledtrad": "<p>Bestäm först när hastigheten är noll.</p>",
+    "ledtrad": "<p>När står cyklisten still? Vad betyder arean under hastighetsgrafen fram till dess?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -60933,7 +60946,7 @@ window.BANKMATO2 = [
       "b"
     ],
     "familjNyckel": "sannolikhetsfordelning__normalisera_tathetsfunktion_och_bestam_parameter",
-    "ledtrad": "<p>Hela arean under täthetsfunktionen är 1. Integrera över intervallet och sätt integralen lika med 1 för att bestämma k. Sedan är \\(P(X<1)\\) integralen från 0 till 1.</p>",
+    "ledtrad": "<p>Hur stor ska hela arean under grafen vara? Vilka gränser gäller i b?</p>",
     "spelDelning": "deluppgifter",
     "spelDelar": [
       {
@@ -61083,7 +61096,7 @@ window.BANKMATO2 = [
     "rättSvar": 0.25,
     "tolerans": 0.01,
     "självrättning": true,
-    "ledtrad": "<p>Rektangeln under grafen ska ha arean 1.</p>",
+    "ledtrad": "<p>Vilken figur bildar området under grafen? Vilken area ska den ha?</p>",
     "svarFormat": "numeriskt",
     "traningsniva": 1,
     "arbetsinsats": 1,
@@ -61181,7 +61194,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "sannolikhetsfordelning__sannolikhet_och_kvantiler_fran_tathetsfunktion",
-    "ledtrad": "<p>Sannolikheten är arean under täthetsfunktionen över intervallet, alltså integralen mellan gränserna. För en kontinuerlig slumpvariabel är sannolikheten för ett enda värde noll.</p>",
+    "ledtrad": "<p>Mellan vilka gränser ska du integrera i varje fall? Hur stor area har en enda punkt?</p>",
     "spelIntro": "<p>En kontinuerlig slumpvariabel har täthetsfunktionen \\(f(x)=\\frac{x}{8}\\) för \\(0\\le x\\le4\\), och \\(f(x)=0\\) annars. Beräkna.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -61213,7 +61226,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "familjNyckel": "sannolikhetsfordelning__sannolikhet_och_kvantiler_fran_tathetsfunktion",
-    "ledtrad": "<p>Sannolikheten är arean under täthetsfunktionen över intervallet, alltså integralen mellan gränserna.</p>",
+    "ledtrad": "<p>Vilken figur bildar området under grafen till vänster om 0,5? Vad är dess area?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -61243,7 +61256,7 @@ window.BANKMATO2 = [
     "rättSvar": 0.25,
     "tolerans": 0.01,
     "självrättning": true,
-    "ledtrad": "<p>Sannolikheten är arean under täthetsfunktionen över intervallet, alltså integralen mellan gränserna.</p>",
+    "ledtrad": "<p>Mellan vilka gränser ska du integrera? Vad är en primitiv funktion till \\(2x\\)?</p>",
     "svarFormat": "numeriskt",
     "traningsniva": 1,
     "arbetsinsats": 1,
@@ -61311,7 +61324,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "sannolikhetsfordelning__sannolikhet_och_kvantiler_fran_tathetsfunktion",
-    "ledtrad": "<p>Hela arean under täthetsfunktionen är 1. Integrera över intervallet och sätt integralen lika med 1 för att bestämma k. Sedan är \\(P(1\\le X\\le3)\\) integralen från 1 till 3.</p>",
+    "ledtrad": "<p>Vilken ekvation ger villkoret att hela arean är 1? Vilka gränser gäller i b?</p>",
     "spelIntro": "<p>En slumpvariabel \\(X\\) har täthetsfunktionen</p><p>\\[f(x)=kx(4-x),\\qquad 0\\le x\\le4,\\]</p><p>och \\(f(x)=0\\) annars.</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
@@ -61381,7 +61394,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "sannolikhetsfordelning__sannolikhet_och_kvantiler_fran_tathetsfunktion",
-    "ledtrad": "<p>Hela arean under täthetsfunktionen är 1. Integrera över intervallet och sätt integralen lika med 1 för att bestämma k. \\(P(X>2{,}5)\\) är integralen från 2,5 till 4.</p>",
+    "ledtrad": "<p>Hur stor ska hela arean vara? Vad får du om du deriverar \\(e^{-0{,}5x}\\)?</p>",
     "spelIntro": "<p>En kontinuerlig slumpvariabel \\(X\\) har täthetsfunktionen</p><p>\\[f(x)=ke^{-0{,}5x},\\qquad0\\le x\\le4,\\]</p><p>och \\(f(x)=0\\) annars.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
@@ -61436,7 +61449,7 @@ window.BANKMATO2 = [
       "c"
     ],
     "familjNyckel": "sannolikhetsfordelning__normalisera_tathetsfunktion_och_bestam_parameter",
-    "ledtrad": "<p>Bestäm \\(P(X<1/2)\\) uttryckt i a och sätt den lika med 1/8. Väntevärdet är \\(\\int_0^1x\\,f(x)\\,dx\\).</p>",
+    "ledtrad": "<p>Vad blir sannolikheten uttryckt i \\(a\\)? Hur kan du använda komplementet i b?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>För varje \\(a&gt;0\\) ges täthetsfunktionen</p><p>\\[f_a(x)=ax^{a-1},\\qquad0&lt;x&lt;1.\\]</p><p>För ett visst värde på \\(a\\) gäller \\(P(X&lt;1/2)=1/8\\).</p>",
     "spelDelar": [
@@ -61494,7 +61507,7 @@ window.BANKMATO2 = [
     "rättSvar": 0.33333333,
     "tolerans": 0.01,
     "självrättning": true,
-    "ledtrad": "<p>Täthetsfunktionen är konstant, så sannolikheten är intervallets längd delad med hela intervallets längd.</p>",
+    "ledtrad": "<p>Hur stor del av hela intervallet är mellan 3 och 5?</p>",
     "svarFormat": "numeriskt",
     "traningsniva": 1,
     "arbetsinsats": 1,
@@ -61562,7 +61575,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "sannolikhetsfordelning__sannolikhet_och_kvantiler_fran_tathetsfunktion",
-    "ledtrad": "<p>Hela arean under täthetsfunktionen är 1. Integrera över intervallet och sätt integralen lika med 1 för att bestämma k. Medianen m är det tal där arean till vänster är 0,5. Ställ upp integralen från intervallets början till m och sätt den lika med 0,5.</p>",
+    "ledtrad": "<p>Hur stor ska hela arean vara? Hur stor area ligger till vänster om medianen?</p>",
     "spelIntro": "<p>En väntetid \\(X\\) har täthetsfunktionen</p><p>\\[f(x)=k(1+x),\\qquad 0\\le x\\le2.\\]</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
@@ -61603,7 +61616,7 @@ window.BANKMATO2 = [
       false
     ],
     "familjNyckel": "sannolikhetsfordelning__normalisera_tathetsfunktion_och_bestam_parameter",
-    "ledtrad": "<p>Hela arean under täthetsfunktionen är 1. Integrera över intervallet och sätt integralen lika med 1 för att bestämma k. \\(P(X>1{,}5)\\) är integralen från 1,5 till 2.</p>",
+    "ledtrad": "<p>Vilken figur bildar området under grafen? Vilken area ska den ha?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>En kontinuerlig slumpvariabel \\(X\\) har täthetsfunktionen</p><p>\\[ f(x)=kx,\\qquad 0\\le x\\le2, \\]</p><p>och \\(f(x)=0\\) utanför intervallet.</p>",
     "spelDelar": [
@@ -61662,7 +61675,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "sannolikhetsfordelning__sannolikhet_och_kvantiler_fran_tathetsfunktion",
-    "ledtrad": "<p>Hela arean under täthetsfunktionen är 1. Integrera över intervallet och sätt integralen lika med 1 för att bestämma k. \\(P(X\\le1)\\) är integralen från 0 till 1.</p>",
+    "ledtrad": "<p>Vilken ekvation får du när hela arean ska vara 1? Vilka gränser gäller för sannolikheten?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -61692,7 +61705,7 @@ window.BANKMATO2 = [
     "rättSvar": 0.28,
     "tolerans": 0.01,
     "självrättning": true,
-    "ledtrad": "<p>Hela arean är 1. Arean till höger om 4 är resten.</p>",
+    "ledtrad": "<p>Hur stor är hela arean? Vad blir kvar till höger om 4?</p>",
     "svarFormat": "numeriskt",
     "traningsniva": 1,
     "arbetsinsats": 1,
@@ -61755,7 +61768,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "sannolikhet",
     "familjNyckel": "sannolikhetsfordelning__sannolikhet_och_kvantiler_fran_tathetsfunktion",
-    "ledtrad": "<p>Integrera tätheten över just det intervall som sannolikheten gäller.</p>",
+    "ledtrad": "<p>Vilka gränser gäller för sannolikheten? Vad är en primitiv funktion till \\(4-x^2\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -61785,7 +61798,7 @@ window.BANKMATO2 = [
     "rättSvar": 0.5,
     "tolerans": 0.01,
     "självrättning": true,
-    "ledtrad": "<p>Symmetrin gör att arean till vänster om 0 är lika stor som arean till höger.</p>",
+    "ledtrad": "<p>Hur förhåller sig arean till vänster om 0 till arean till höger? Vad är de tillsammans?</p>",
     "svarFormat": "numeriskt",
     "traningsniva": 1,
     "arbetsinsats": 1,
@@ -61853,7 +61866,7 @@ window.BANKMATO2 = [
         "arbetsinsats": 1
       }],
     "familjNyckel": "sannolikhetsfordelning__sannolikhet_och_kvantiler_fran_tathetsfunktion",
-    "ledtrad": "<p>Hela arean under täthetsfunktionen är 1. Integrera över intervallet och sätt integralen lika med 1 för att bestämma k. Medianen m är det tal där arean till vänster är 0,5. Ställ upp integralen från intervallets början till m och sätt den lika med 0,5. Lös ekvationen numeriskt.</p>",
+    "ledtrad": "<p>Hur stor ska hela arean vara? Vilken ekvation får du när den övre gränsen är \\(m\\)?</p>",
     "spelIntro": "<p>En kontinuerlig slumpvariabel har täthetsfunktionen</p><p>\\[f(x)=k(1+x^2),\\qquad0\\le x\\le2,\\]</p><p>och \\(f(x)=0\\) annars.</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
@@ -62006,7 +62019,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "sannolikhetsfordelning__sannolikhet_och_kvantiler_fran_tathetsfunktion",
-    "ledtrad": "<p>Hela arean under täthetsfunktionen är 1. Integrera över intervallet och sätt integralen lika med 1 för att bestämma k. Sannolikheterna är integraler över respektive intervall.</p>",
+    "ledtrad": "<p>Vilken figur bildar området under grafen? Hur hör svaren i b och c ihop?</p>",
     "spelIntro": "<p>Funktionen \\(f(x)=kx\\) för \\(0\\le x\\le2\\) och \\(f(x)=0\\) annars ska vara en täthetsfunktion.</p>",
     "traningsniva": 1,
     "arbetsinsats": 2,
@@ -62037,7 +62050,7 @@ window.BANKMATO2 = [
     "rättSvar": 50,
     "tolerans": 0.01,
     "självrättning": true,
-    "ledtrad": "<p>Normalfördelningen är symmetrisk kring medelvärdet.</p>",
+    "ledtrad": "<p>Var ligger symmetrilinjen i en normalfördelningskurva?</p>",
     "svarFormat": "numeriskt",
     "traningsniva": 1,
     "arbetsinsats": 1,
@@ -62257,7 +62270,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "sannolikhetsfordelning__sannolikhet_och_kvantiler_fran_tathetsfunktion",
-    "ledtrad": "<p>Hela arean under täthetsfunktionen är 1. Multiplicera in \\(x^2\\) i parentesen innan du integrerar.</p>",
+    "ledtrad": "<p>Vad blir uttrycket när du multiplicerar in \\(x^2\\)? Hur stor ska hela arean vara?</p>",
     "spelIntro": "<p>En täthetsfunktion ges av</p><p>\\[f(x)=kx^2(3-x),\\qquad 0\\le x\\le3.\\]</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
@@ -62288,7 +62301,7 @@ window.BANKMATO2 = [
     "rättSvar": 0.16666666666666666,
     "tolerans": 1e-09,
     "självrättning": true,
-    "ledtrad": "<p>Den totala arean under täthetsfunktionen ska vara 1. Ta med både den övre och den undre integrationsgränsen.</p>",
+    "ledtrad": "<p>Vilka gränser har intervallet? Vad ska integralen mellan dem vara lika med?</p>",
     "svarFormat": "numeriskt",
     "traningsniva": 2,
     "arbetsinsats": 1,
@@ -62356,7 +62369,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "sannolikhetsfordelning__sannolikhet_och_kvantiler_fran_tathetsfunktion",
-    "ledtrad": "<p>Triangeln ska ha arean 1. \\(P(|X|<0{,}5)\\) är arean mellan \\(-0{,}5\\) och 0,5.</p>",
+    "ledtrad": "<p>Vilken area har en triangel med basen 2 och höjden \\(a\\)? Mellan vilka \\(x\\)-värden ligger området i b?</p>",
     "spelIntro": "<p>Grafen visar en symmetrisk, triangelformad täthetsfunktion på intervallet \\(-1\\le x\\le 1\\).</p><p>Funktionen kan skrivas \\(f(x)=a(1-|x|)\\) för \\(-1\\le x\\le1\\).</p><span class=\"fig\"><svg preserveAspectRatio=\"xMidYMid meet\" width=\"420\" height=\"250\" viewBox=\"0 0 420 250\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Triangelformad täthetsfunktion på intervallet minus ett till ett\">\n<rect x=\"1\" y=\"1\" width=\"418\" height=\"248\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/>\n<line x1=\"55\" y1=\"190\" x2=\"380\" y2=\"190\" stroke=\"#2B2527\" stroke-width=\"1.7\"/><path d=\"M380 190 l-8 -4 v8 z\" fill=\"#2B2527\"/>\n<line x1=\"210\" y1=\"210\" x2=\"210\" y2=\"35\" stroke=\"#2B2527\" stroke-width=\"1.7\"/><path d=\"M210 35 l-5 9 h10 z\" fill=\"#2B2527\"/>\n<polygon points=\"95,190 210,70 325,190\" fill=\"#E8F3F5\" stroke=\"#268FA3\" stroke-width=\"2.4\"/>\n<line x1=\"152.5\" y1=\"190\" x2=\"152.5\" y2=\"130\" stroke=\"#B43123\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/><line x1=\"267.5\" y1=\"190\" x2=\"267.5\" y2=\"130\" stroke=\"#B43123\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/>\n<text x=\"95\" y=\"208\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13.78\">−1</text><text x=\"325\" y=\"208\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13.78\">1</text><text x=\"152.5\" y=\"208\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13.78\" fill=\"#B43123\">−0,5</text><text x=\"267.5\" y=\"208\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13.78\" fill=\"#B43123\">0,5</text>\n<text x=\"217\" y=\"67\" font-family=\"sans-serif\" font-size=\"13.78\" fill=\"#268FA3\">f(x)</text>\n</svg></span>",
     "traningsniva": 3,
     "arbetsinsats": 2,
@@ -62418,7 +62431,7 @@ window.BANKMATO2 = [
     "rättSvar": 0.11111111,
     "tolerans": 0.01,
     "självrättning": true,
-    "ledtrad": "<p>Hela arean under täthetsfunktionen är 1. Integrera över intervallet och sätt integralen lika med 1 för att bestämma k.</p>",
+    "ledtrad": "<p>Vad blir integralen från 0 till 3 med \\(k\\) kvar? Vad ska den vara lika med?</p>",
     "svarFormat": "numeriskt",
     "traningsniva": 2,
     "arbetsinsats": 1,
@@ -62450,7 +62463,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "uttryck",
     "familjNyckel": "sannolikhetsfordelning__sannolikhet_och_kvantiler_fran_tathetsfunktion",
-    "ledtrad": "<p>Medianen m är det tal där arean till vänster är 0,5. Ställ upp integralen från intervallets början till m och sätt den lika med 0,5.</p>",
+    "ledtrad": "<p>Hur stor area ligger till vänster om medianen? Vilken ekvation får du?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -62482,7 +62495,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "familjNyckel": "sannolikhetsfordelning__normalisera_tathetsfunktion_och_bestam_parameter",
-    "ledtrad": "<p>Täthetsfunktionen är konstant, så sannolikheten är intervallets längd delad med hela intervallets längd.</p>",
+    "ledtrad": "<p>Hur långt är hela intervallet? Hur stor del av det ligger mellan 3 och 5?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -62596,7 +62609,7 @@ window.BANKMATO2 = [
     "rättSvar": 0.75,
     "tolerans": 0.01,
     "självrättning": true,
-    "ledtrad": "<p>Sannolikheten är arean under täthetsfunktionen över intervallet, alltså integralen mellan gränserna.</p>",
+    "ledtrad": "<p>Hur stor är arean till vänster om 1? Hur stor är hela arean?</p>",
     "svarFormat": "numeriskt",
     "traningsniva": 2,
     "arbetsinsats": 1,
@@ -62680,7 +62693,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "sannolikhetsfordelning__sannolikhet_och_kvantiler_fran_tathetsfunktion",
-    "ledtrad": "<p>Kontrollera att hela arean är 1. Sannolikheterna är integraler över respektive intervall.</p>",
+    "ledtrad": "<p>Vilka två krav ställs på en täthetsfunktion? Vilka gränser gäller i b och i c?</p>",
     "spelIntro": "<p>En kontinuerlig slumpvariabel har täthetsfunktionen \\(f(x)=2x\\) för \\(0\\le x\\le1\\).</p>",
     "traningsniva": 1,
     "arbetsinsats": 2,
@@ -62730,7 +62743,7 @@ window.BANKMATO2 = [
       "b"
     ],
     "familjNyckel": "sannolikhetsfordelning__normalisera_tathetsfunktion_och_bestam_parameter",
-    "ledtrad": "<p>Bestäm \\(P\\left(X\\lt\\frac12\\right)\\) uttryckt i \\(a\\) och sätt den lika med \\(\\frac14\\).</p>",
+    "ledtrad": "<p>Vad blir \\(P\\left(X\\lt \\frac12\\right)\\) uttryckt i \\(a\\)? Vilken ekvation får du då?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>För \\(a&gt;0\\) ges en familj av täthetsfunktioner av</p><p>\\[f_a(x)=a x^{a-1},\\qquad 0&lt;x\\le1,\\]</p><p>För en viss funktion i familjen gäller</p><p>\\[P\\left(X&lt;\\frac12\\right)=\\frac14.\\]</p>",
     "spelDelar": [
@@ -62780,7 +62793,7 @@ window.BANKMATO2 = [
     "rättSvar": 0.29289322,
     "tolerans": 0.01,
     "självrättning": true,
-    "ledtrad": "<p>Medianen m är det tal där arean till vänster är 0,5. Ställ upp integralen från intervallets början till m och sätt den lika med 0,5. Lös ekvationen numeriskt.</p>",
+    "ledtrad": "<p>Hur stor area ligger till vänster om medianen? Vilken av ekvationens lösningar ligger i intervallet?</p>",
     "svarFormat": "numeriskt",
     "traningsniva": 3,
     "arbetsinsats": 2,
@@ -62812,7 +62825,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "familjNyckel": "sannolikhetsfordelning__sannolikhet_och_kvantiler_fran_tathetsfunktion",
-    "ledtrad": "<p>Sannolikheten är \\(\\int_0^50{,}2e^{-0{,}2t}\\,dt\\).</p>",
+    "ledtrad": "<p>Vilka gränser gäller för högst 5 minuter? Vad får du om du deriverar \\(e^{-0{,}2t}\\)?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -63028,7 +63041,7 @@ window.BANKMATO2 = [
       true
     ],
     "familjNyckel": "sannolikhetsfordelning__sannolikhet_och_kvantiler_fran_tathetsfunktion",
-    "ledtrad": "<p>Sannolikheten är integralen av täthetsfunktionen över intervallet. Den primitiva funktionen till \\(0{,}25e^{-0{,}25t}\\) är \\(-e^{-0{,}25t}\\).</p>",
+    "ledtrad": "<p>Vilka gränser gäller i a? Hur kan du använda komplementet i b?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Väntetiden \\(T\\) i minuter till en kundtjänst modelleras med täthetsfunktionen</p><p>\\[ f(t)=0{,}25e^{-0{,}25t},\\qquad t\\ge0. \\]</p>",
     "spelDelar": [{"etikett": "a", "fraga": "<p>Bestäm sannolikheten att väntetiden är högst 5 minuter.</p>", "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sannolikheten är arean under täthetsfunktionen</p><div class=\"facit-matte\">\\[P(T\\le5)=\\int_0^50{,}25e^{-0{,}25t}\\,dt=\\left[-e^{-0{,}25t}\\right]_0^5\\]</div></li><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[P(T\\le5)=1-e^{-1{,}25}\\approx0{,}713\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 0,71, alltså 71 %.</p></div>", "niva": "C", "poang": "0/1/0", "traningsniva": 3, "arbetsinsats": 1}, {"etikett": "b", "fraga": "<p>Bestäm sannolikheten att väntetiden överstiger 6 minuter.</p>", "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hela arean är 1, så räkna ut det som är kvar</p><div class=\"facit-matte\">\\[P(T\\gt6)=1-\\int_0^60{,}25e^{-0{,}25t}\\,dt=1-\\left(1-e^{-1{,}5}\\right)\\]</div><div class=\"facit-matte\">\\[P(T\\gt6)=e^{-1{,}5}\\approx0{,}223\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 0,22, alltså 22 %.</p></div>", "niva": "C", "poang": "0/1/0", "traningsniva": 3, "arbetsinsats": 1}],
@@ -63120,7 +63133,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "sannolikhetsfordelning__sannolikhet_och_kvantiler_fran_tathetsfunktion",
-    "ledtrad": "<p>Hela arean under täthetsfunktionen är 1. Integrera över intervallet och sätt integralen lika med 1 för att bestämma k. Sannolikheterna är integraler över respektive intervall.</p>",
+    "ledtrad": "<p>Vilken figur bildar området under grafen? Vilka gränser gäller i b och c?</p>",
     "spelIntro": "<p>Funktionen \\(f(x)=k(4-x)\\) för \\(0\\le x\\le4\\) och 0 annars ska vara en täthetsfunktion.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
@@ -63205,7 +63218,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "sannolikhetsfordelning__normalisera_tathetsfunktion_och_bestam_parameter",
-    "ledtrad": "<p>Hela arean under täthetsfunktionen är 1. Integrera över intervallet och sätt integralen lika med 1 för att bestämma k.</p>",
+    "ledtrad": "<p>Vilken figur bildar området i a och i b? Vad ska varje area vara lika med?</p>",
     "spelIntro": "<p>För funktionen anges att \\(f(x)=kx^n\\) på intervallet och \\(f(x)=0\\) utanför. Bestäm \\(k\\) så att \\(f\\) blir en täthetsfunktion.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
@@ -63337,7 +63350,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "familjNyckel": "sannolikhetsfordelning__sannolikhet_och_kvantiler_fran_tathetsfunktion",
-    "ledtrad": "<p>I en normalfördelning ligger ungefär 68 % inom en standardavvikelse från medelvärdet och ungefär 95 % inom två.</p>",
+    "ledtrad": "<p>Hur många standardavvikelser från medelvärdet når området åt varje håll?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -63439,7 +63452,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "sannolikhetsfordelning__sannolikhet_och_kvantiler_fran_tathetsfunktion",
-    "ledtrad": "<p>Hela arean under täthetsfunktionen är 1. Integrera över intervallet och sätt integralen lika med 1 för att bestämma k. Integralerna beräknas numeriskt.</p>",
+    "ledtrad": "<p>Hur stor ska hela arean vara? Kan integralen beräknas för hand, och vad betyder \\(|X|\\lt 1\\)?</p>",
     "spelIntro": "<p>En kontinuerlig slumpvariabel har täthetsfunktionen</p><p>\\[f(x)=ke^{-x^2/2},\\qquad-2\\le x\\le2,\\]</p><p>och \\(f(x)=0\\) annars.</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
@@ -63501,7 +63514,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "sannolikhetsfordelning__sannolikhet_och_kvantiler_fran_tathetsfunktion",
-    "ledtrad": "<p>En större standardavvikelse ger en lägre och bredare kurva.</p>",
+    "ledtrad": "<p>Vilken av kurvorna är mest utspridd? Vad händer med höjden när arean ska vara 1?</p>",
     "spel": false,
     "traningsniva": 1,
     "arbetsinsats": 1,
@@ -63533,7 +63546,7 @@ window.BANKMATO2 = [
     "rättSvar": 1,
     "tolerans": 0.01,
     "självrättning": true,
-    "ledtrad": "<p>Bestäm \\(P(X<1/2)\\) uttryckt i a och sätt den lika med 1/4.</p>",
+    "ledtrad": "<p>Vad blir \\(P\\left(X\\lt \\frac12\\right)\\) uttryckt i \\(a\\)? Hur skrivs \\(\\frac14\\) som en potens av \\(\\frac12\\)?</p>",
     "svarFormat": "numeriskt",
     "traningsniva": 4,
     "arbetsinsats": 3,
@@ -63595,7 +63608,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "bråk",
     "familjNyckel": "sannolikhetsfordelning__sannolikhet_och_kvantiler_fran_tathetsfunktion",
-    "ledtrad": "<p>Hela arean under täthetsfunktionen är 1. Integrera över intervallet och sätt integralen lika med 1 för att bestämma k.</p>",
+    "ledtrad": "<p>Vilken figur bildar området under linjen? Hur hög är den vid \\(x=3\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "omrTidigare": [
@@ -63626,7 +63639,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "sannolikhetsfordelning__normalisera_tathetsfunktion_och_bestam_parameter",
-    "ledtrad": "<p>Täthetsfunktionen är konstant, så sannolikheten är intervallets längd delad med hela intervallets längd. Konstanten bestäms av att rektangeln ska ha arean 1.</p>",
+    "ledtrad": "<p>Hur bred är rektangeln under grafen? Hur stor del av den ligger till höger om 5?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -63657,7 +63670,7 @@ window.BANKMATO2 = [
     "rättSvar": 0.1,
     "tolerans": 0.001,
     "självrättning": true,
-    "ledtrad": "<p>Symmetrin kring 3 gör att arean till vänster om 1 är lika stor som arean till höger om 5.</p>",
+    "ledtrad": "<p>Hur långt från symmetrilinjen ligger 1 och 5? Vad säger det om de två areorna?</p>",
     "svarFormat": "numeriskt",
     "traningsniva": 2,
     "arbetsinsats": 2,
@@ -63720,7 +63733,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "familjNyckel": "sannolikhetsfordelning__normalisera_tathetsfunktion_och_bestam_parameter",
-    "ledtrad": "<p>Hela arean under täthetsfunktionen är 1. Integrera över intervallet och sätt integralen lika med 1 för att bestämma k.</p>",
+    "ledtrad": "<p>Hur hög är triangeln under linjen vid \\(x=4\\)? Vilken area ska den ha?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "omrTidigare": [
@@ -63783,7 +63796,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "familjNyckel": "sannolikhetsfordelning__normalisera_tathetsfunktion_och_bestam_parameter",
-    "ledtrad": "<p>Hela arean under täthetsfunktionen är 1. Integrera över intervallet och sätt integralen lika med 1 för att bestämma k.</p>",
+    "ledtrad": "<p>Vilken figur bildar området mellan grafen och \\(x\\)-axeln? Vilken area ska den ha?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "omrTidigare": [
@@ -63814,7 +63827,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "familjNyckel": "sannolikhetsfordelning__normalisera_tathetsfunktion_och_bestam_parameter",
-    "ledtrad": "<p>Hela arean under täthetsfunktionen är 1. Integrera över intervallet och sätt integralen lika med 1 för att bestämma k.</p>",
+    "ledtrad": "<p>Vad blir uttrycket när du multiplicerar in \\(x\\)? Vad ska integralen från 0 till 1 vara?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -63844,7 +63857,7 @@ window.BANKMATO2 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Sannolikheten är arean under täthetsfunktionen.</p>",
+    "ledtrad": "<p>Vilken figur bildar området från 0 till 3? Hur hög är den?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -63876,7 +63889,7 @@ window.BANKMATO2 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Arean av en rektangel med bredden 4 och höjden 0,1.</p>",
+    "ledtrad": "<p>Hur bred är rektangeln mellan 2 och 6? Hur hög är den?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -63940,7 +63953,7 @@ window.BANKMATO2 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Integrera täthetsfunktionen från 0 till 0,5.</p>",
+    "ledtrad": "<p>Hur hög är triangeln vid \\(x=0{,}5\\)? Vad är dess area?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -63972,7 +63985,7 @@ window.BANKMATO2 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Den totala arean ska vara 1.</p>",
+    "ledtrad": "<p>Hur bred är rektangeln under grafen? Vilken area ska den ha?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -64004,7 +64017,7 @@ window.BANKMATO2 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Sätt integralen över hela intervallet lika med 1. Kom ihåg att den undre gränsen är 1, inte 0.</p>",
+    "ledtrad": "<p>Vilka gränser får integralen? Vad ska den vara lika med?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -64036,7 +64049,7 @@ window.BANKMATO2 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Medelvärdet av en likformig fördelning ligger mitt i intervallet.</p>",
+    "ledtrad": "<p>Var i intervallet ligger jämviktspunkten när alla värden är lika sannolika?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -64068,7 +64081,7 @@ window.BANKMATO2 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "%",
-    "ledtrad": "<p>Tänk på normalfördelningskurvan och tumregeln 68–95–99,7.</p>",
+    "ledtrad": "<p>Vilken tumregel gäller för en, två och tre standardavvikelser?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -64133,7 +64146,7 @@ window.BANKMATO2 = [
         "t": "<p>Bestäm konstanten \\(k\\) så att \\(f(x)\\) blir en täthetsfunktion på det angivna intervallet.</p><p>\\(f(x)=kx\\), \\(1\\le x\\le4\\)</p>",
         "kgInstruktion": "Svara exakt.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hela arean under täthetsfunktionen är 1</p></li><li><p class=\"facit-rubrik\">Integrera \\(kx\\) från 1 till 4</p><div class=\"facit-matte\">\\[\\int_1^4kx\\,dx=\\left[\\frac{kx^2}{2}\\right]_1^4=8k-\\frac k2=\\frac{15k}{2}=1\\]</div><div class=\"facit-matte\">\\[k=\\frac{2}{15}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=\\frac{2}{15}\\).</p></div>",
-        "ledtrad": "<p>Arean under grafen ska vara 1.</p>",
+        "ledtrad": "<p>Vad blir integralen från 1 till 4 med \\(k\\) kvar? Vad ska den vara lika med?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
@@ -64145,7 +64158,7 @@ window.BANKMATO2 = [
         "t": "<p>Bestäm konstanten \\(k\\) så att \\(f(x)\\) blir en täthetsfunktion på det angivna intervallet.</p><p>\\(f(x)=kx^2\\), \\(-1\\le x\\le1\\)</p>",
         "kgInstruktion": "Svara exakt.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hela arean under täthetsfunktionen är 1</p></li><li><p class=\"facit-rubrik\">Integrera \\(kx^2\\) från \\(-1\\) till 1</p><div class=\"facit-matte\">\\[\\int_{-1}^1kx^2\\,dx=\\left[\\frac{kx^3}{3}\\right]_{-1}^1=\\frac k3+\\frac k3=\\frac{2k}{3}=1\\]</div><div class=\"facit-matte\">\\[k=\\frac32\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=\\frac32\\).</p></div>",
-        "ledtrad": "<p>Arean under grafen ska vara 1.</p>",
+        "ledtrad": "<p>Är funktionen symmetrisk kring \\(y\\)-axeln? Vad ska hela arean vara?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
@@ -64157,7 +64170,7 @@ window.BANKMATO2 = [
         "t": "<p>Bestäm konstanten \\(k\\) så att \\(f(x)\\) blir en täthetsfunktion på det angivna intervallet.</p><p>\\(f(x)=k(4-x^2)\\), \\(-2\\le x\\le2\\)</p>",
         "kgInstruktion": "Svara exakt.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hela arean under täthetsfunktionen är 1</p></li><li><p class=\"facit-rubrik\">Integrera \\(k\\left(4-x^2\\right)\\) från \\(-2\\) till 2</p><div class=\"facit-matte\">\\[k\\left[4x-\\frac{x^3}{3}\\right]_{-2}^2=k\\left(\\frac{16}{3}+\\frac{16}{3}\\right)=\\frac{32k}{3}=1\\]</div><div class=\"facit-matte\">\\[k=\\frac{3}{32}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=\\frac{3}{32}\\).</p></div>",
-        "ledtrad": "<p>Beräkna integralen utan \\(k\\) först.</p>",
+        "ledtrad": "<p>Vad blir integralen om du bryter ut \\(k\\)? Vad ska produkten vara lika med?</p>",
         "niva": "E",
         "poang": "1/1/0",
         "traningsniva": 2,
@@ -64169,7 +64182,7 @@ window.BANKMATO2 = [
         "t": "<p>Bestäm konstanten \\(k\\) så att \\(f(x)\\) blir en täthetsfunktion på det angivna intervallet.</p><p>\\(f(x)=\\dfrac kx\\), \\(1\\le x\\le3\\)</p>",
         "kgInstruktion": "Svara exakt.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hela arean under täthetsfunktionen är 1</p></li><li><p class=\"facit-rubrik\">Integrera \\(\\frac kx\\) från 1 till 3</p><div class=\"facit-matte\">\\[\\int_1^3\\frac kx\\,dx=\\left[k\\ln x\\right]_1^3=k\\ln3-0=1\\]</div><div class=\"facit-matte\">\\[k=\\frac{1}{\\ln3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=\\frac{1}{\\ln3}\\approx0{,}910\\).</p></div>",
-        "ledtrad": "<p>En primitiv funktion till \\(\\dfrac1x\\) är \\(\\ln x\\).</p>",
+        "ledtrad": "<p>Vilken funktion har derivatan \\(\\frac1x\\)? Vad är \\(\\ln1\\)?</p>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 3,
@@ -64187,7 +64200,7 @@ window.BANKMATO2 = [
         "traningsniva": 3,
         "arbetsinsats": 2
       }],
-    "ledtrad": "<p>Den totala sannolikheten, alltså arean under grafen, är 1.</p>",
+    "ledtrad": "<p>Hur stor är den totala sannolikheten? Vad blir varje integral när \\(k\\) bryts ut?</p>",
     "traningsniva": 3,
     "kurs": [
       "2c"
@@ -64241,7 +64254,7 @@ window.BANKMATO2 = [
         "fraga": "Bestäm \\(P(0\\lt x\\lt6)\\).",
         "t": "<p>Slumpvariabeln \\(x\\) har täthetsfunktionen \\(f(x)=\\dfrac{x}{50}\\) för \\(0\\le x\\le10\\).</p><p>Bestäm \\(P(0\\lt x\\lt6)\\).</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sannolikheten är arean under täthetsfunktionen</p><p>En primitiv funktion till \\(\\frac{x}{50}\\) är \\(\\frac{x^2}{100}\\).</p></li><li><p class=\"facit-rubrik\">Integrera från 0 till 6</p><div class=\"facit-matte\">\\[P(0\\lt x\\lt6)=\\left[\\frac{x^2}{100}\\right]_0^6=0{,}36-0=0{,}36\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(P(0\\lt x\\lt6)=0{,}36\\).</p></div>",
-        "ledtrad": "<p>Sannolikheten är arean under grafen.</p>",
+        "ledtrad": "<p>Vilka gränser gäller? Vilken area under grafen motsvarar sannolikheten?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
@@ -64252,7 +64265,7 @@ window.BANKMATO2 = [
         "fraga": "Bestäm \\(P(4\\lt x\\lt6)\\).",
         "t": "<p>Slumpvariabeln \\(x\\) har täthetsfunktionen \\(f(x)=\\dfrac{x}{50}\\) för \\(0\\le x\\le10\\).</p><p>Bestäm \\(P(4\\lt x\\lt6)\\).</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sannolikheten är arean under täthetsfunktionen</p><p>En primitiv funktion till \\(\\frac{x}{50}\\) är \\(\\frac{x^2}{100}\\).</p></li><li><p class=\"facit-rubrik\">Integrera från 4 till 6</p><div class=\"facit-matte\">\\[P(4\\lt x\\lt6)=\\left[\\frac{x^2}{100}\\right]_4^6=0{,}36-0{,}16=0{,}20\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(P(4\\lt x\\lt6)=0{,}20\\).</p></div>",
-        "ledtrad": "<p>En primitiv funktion är \\(\\dfrac{x^2}{100}\\).</p>",
+        "ledtrad": "<p>Vilka gränser gäller? Vilken primitiv funktion använder du?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
@@ -64263,7 +64276,7 @@ window.BANKMATO2 = [
         "fraga": "Bestäm \\(P(x\\ge2)\\).",
         "t": "<p>Slumpvariabeln \\(x\\) har täthetsfunktionen \\(f(x)=\\dfrac{x}{50}\\) för \\(0\\le x\\le10\\).</p><p>Bestäm \\(P(x\\ge2)\\).</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sannolikheten är arean under täthetsfunktionen</p><p>En primitiv funktion till \\(\\frac{x}{50}\\) är \\(\\frac{x^2}{100}\\).</p></li><li><p class=\"facit-rubrik\">Integrera från 2 till 10</p><div class=\"facit-matte\">\\[P(x\\ge2)=\\left[\\frac{x^2}{100}\\right]_2^{10}=1-0{,}04=0{,}96\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(P(x\\ge2)=0{,}96\\).</p></div>",
-        "ledtrad": "<p>Använd komplementet.</p>",
+        "ledtrad": "<p>Hur stor är sannolikheten för det motsatta? Vad är summan av de två?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
@@ -64320,7 +64333,7 @@ window.BANKMATO2 = [
         "fraga": "Bestäm \\(P(x\\lt-2)\\).",
         "t": "<p>Slumpvariabeln \\(x\\) har täthetsfunktionen \\(f(x)=\\dfrac{3}{256}(16-x^2)\\) för \\(-4\\le x\\le4\\).</p><p>Bestäm \\(P(x\\lt-2)\\).</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sannolikheten är arean under täthetsfunktionen</p><p>En primitiv funktion är \\(\\frac{3}{256}\\left(16x-\\frac{x^3}{3}\\right)\\).</p></li><li><p class=\"facit-rubrik\">Integrera från \\(-4\\) till \\(-2\\)</p><div class=\"facit-matte\">\\[P(x\\lt-2)=\\frac{3}{256}\\left[16x-\\frac{x^3}{3}\\right]_{-4}^{-2}\\]</div><div class=\"facit-matte\">\\[P(x\\lt-2)=\\frac{3}{256}\\left(-\\frac{88}{3}+\\frac{128}{3}\\right)=\\frac{5}{32}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(P(x\\lt-2)=\\frac{5}{32}\\approx0{,}156\\).</p></div>",
-        "ledtrad": "<p>Integrera från −4 till −2.</p>",
+        "ledtrad": "<p>Var börjar funktionen? Vilka gränser får integralen då?</p>",
         "niva": "C",
         "poang": "1/1/0",
         "traningsniva": 3,
@@ -64338,7 +64351,7 @@ window.BANKMATO2 = [
         "arbetsinsats": 2
       }
     ],
-    "ledtrad": "<p>Sannolikheten är arean under grafen.</p>",
+    "ledtrad": "<p>Vilka gränser gäller i varje del? Kan du ha nytta av att grafen är symmetrisk?</p>",
     "traningsniva": 3,
     "kurs": [
       "2c"
@@ -64390,7 +64403,7 @@ window.BANKMATO2 = [
         "t": "<p>Funktionen \\(f(x)=k\\sin^2x\\) är en täthetsfunktion på intervallet \\(0\\le x\\le\\pi\\).</p><p>Bestäm \\(k\\).</p>",
         "kgInstruktion": "Svara exakt.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv om med \\(\\sin^2x=\\frac{1-\\cos2x}{2}\\)</p><div class=\"facit-matte\">\\[\\int\\sin^2x\\,dx=\\int\\left(\\frac12-\\frac{\\cos2x}{2}\\right)dx=\\frac x2-\\frac{\\sin2x}{4}+C\\]</div></li><li><p class=\"facit-rubrik\">Hela arean under täthetsfunktionen är 1</p><div class=\"facit-matte\">\\[k\\left[\\frac x2-\\frac{\\sin2x}{4}\\right]_0^{\\pi}=\\frac{k\\pi}{2}=1\\]</div><div class=\"facit-matte\">\\[k=\\frac{2}{\\pi}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=\\frac{2}{\\pi}\\).</p></div>",
-        "ledtrad": "<p>Skriv om \\(\\sin^2x\\) med formeln för dubbla vinkeln.</p>",
+        "ledtrad": "<p>Hur kan \\(\\sin^2x\\) skrivas med \\(\\cos2x\\)? Vad ska hela arean vara?</p>",
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 4,
@@ -64402,13 +64415,13 @@ window.BANKMATO2 = [
         "t": "<p>Funktionen \\(f(x)=k\\sin^2x\\) är en täthetsfunktion på intervallet \\(0\\le x\\le\\pi\\).</p><p>Det gäller att \\(k=\\dfrac2\\pi\\).</p><p>Bestäm \\(P\\left(\\dfrac\\pi4\\lt x\\lt\\dfrac\\pi3\\right)\\).</p>",
         "kgInstruktion": "Avrunda till tre decimaler.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv om med \\(\\sin^2x=\\frac{1-\\cos2x}{2}\\)</p><div class=\"facit-matte\">\\[\\int\\sin^2x\\,dx=\\int\\left(\\frac12-\\frac{\\cos2x}{2}\\right)dx=\\frac x2-\\frac{\\sin2x}{4}+C\\]</div></li><li><p class=\"facit-rubrik\">Sannolikheten är arean under täthetsfunktionen</p><p>Här är \\(k=\\frac{2}{\\pi}\\).</p><div class=\"facit-matte\">\\[\\frac{2}{\\pi}\\left[\\frac x2-\\frac{\\sin2x}{4}\\right]_{\\pi/4}^{\\pi/3}=\\frac{2}{\\pi}\\left(\\frac{\\pi}{6}-\\frac{\\sqrt3}{8}-\\left(\\frac{\\pi}{8}-\\frac14\\right)\\right)\\approx0{,}105\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(P\\left(\\frac{\\pi}{4}\\lt x\\lt\\frac{\\pi}{3}\\right)\\approx0{,}105\\).</p></div>",
-        "ledtrad": "<p>Använd samma primitiva funktion som när \\(k\\) bestämdes.</p>",
+        "ledtrad": "<p>Vilka gränser gäller? Vad är sinus för de dubbla vinklarna?</p>",
         "niva": "A",
         "poang": "0/1/1",
         "traningsniva": 4,
         "arbetsinsats": 2
       }],
-    "ledtrad": "<p>Arean under grafen ska vara 1.</p>",
+    "ledtrad": "<p>Vilken area ska hela området ha? Hur kan \\(\\sin^2x\\) skrivas om så att det går att integrera?</p>",
     "traningsniva": 4,
     "kurs": [
       "2c"
@@ -64436,7 +64449,7 @@ window.BANKMATO2 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Sannolikheten är arean av en rektangel.</p>",
+    "ledtrad": "<p>Hur bred är rektangeln från 18 till 30 minuter? Hur hög är den?</p>",
     "traningsniva": 1,
     "kurs": [
       "2c"
@@ -64464,7 +64477,7 @@ window.BANKMATO2 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Integrera täthetsfunktionen över intervallet.</p>",
+    "ledtrad": "<p>Vilken funktion har derivatan \\(3x^2\\)? Vilka gränser gäller?</p>",
     "traningsniva": 2,
     "kurs": [
       "2c"
@@ -64514,7 +64527,7 @@ window.BANKMATO2 = [
         "fraga": "Hur stor är sannolikheten att behovet inte överstiger 3 miljoner liter?",
         "t": "<p>Dygnsbehovet \\(x\\) miljoner liter bensin i en stad har täthetsfunktionen \\(f(x)=0{,}41-0{,}08x\\) för \\(0\\le x\\le4\\).</p><p>Hur stor är sannolikheten att behovet inte överstiger 3 miljoner liter?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sannolikheten är arean under täthetsfunktionen</p><div class=\"facit-matte\">\\[P(x\\le3)=\\int_0^3(0{,}41-0{,}08x)\\,dx=\\left[0{,}41x-0{,}04x^2\\right]_0^3\\]</div></li><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[P(x\\le3)=1{,}23-0{,}36=0{,}87\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sannolikheten är 0,87.</p></div>",
-        "ledtrad": "<p>Integrera från 0 till 3.</p>",
+        "ledtrad": "<p>Vilka värden på \\(x\\) är högst 3? Vilka gränser får integralen?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
@@ -64525,14 +64538,14 @@ window.BANKMATO2 = [
         "fraga": "Hur stor är sannolikheten att behovet är minst 2 miljoner liter?",
         "t": "<p>Dygnsbehovet \\(x\\) miljoner liter bensin i en stad har täthetsfunktionen \\(f(x)=0{,}41-0{,}08x\\) för \\(0\\le x\\le4\\).</p><p>Hur stor är sannolikheten att behovet är minst 2 miljoner liter?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sannolikheten är arean under täthetsfunktionen</p><p>Behovet är högst 4 miljoner liter.</p><div class=\"facit-matte\">\\[P(x\\ge2)=\\int_2^4(0{,}41-0{,}08x)\\,dx=\\left[0{,}41x-0{,}04x^2\\right]_2^4\\]</div></li><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[P(x\\ge2)=1-0{,}66=0{,}34\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sannolikheten är 0,34.</p></div>",
-        "ledtrad": "<p>Använd komplementet eller integrera från 2 till 4.</p>",
+        "ledtrad": "<p>Vilka värden på \\(x\\) är minst 2? Är det enklare att räkna ut sannolikheten för de andra?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
         "arbetsinsats": 1
       }
     ],
-    "ledtrad": "<p>Sannolikheter är areor under täthetsfunktionen.</p>",
+    "ledtrad": "<p>Vilka gränser motsvarar \"högst 3\", och vilka motsvarar \"minst 2\"?</p>",
     "traningsniva": 2,
     "kurs": [
       "2c"
@@ -64586,7 +64599,7 @@ window.BANKMATO2 = [
         "fraga": "Bestäm \\(P(0\\le x\\le10)\\).",
         "t": "<p>Regnmängden \\(x\\) mm under ett dygn på en ort har täthetsfunktionen \\(f(x)=\\dfrac{\\pi}{30}\\sin\\dfrac{\\pi x}{15}\\) för \\(0\\le x\\le15\\).</p><p>Bestäm \\(P(0\\le x\\le10)\\).</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sannolikheten är arean under täthetsfunktionen</p></li><li><p class=\"facit-rubrik\">Bestäm en primitiv funktion</p><p>Den inre derivatan är \\(\\frac{\\pi}{15}\\).</p><div class=\"facit-matte\">\\[\\int\\frac{\\pi}{30}\\sin\\left(\\frac{\\pi x}{15}\\right)dx=-\\frac12\\cos\\left(\\frac{\\pi x}{15}\\right)+C\\]</div></li><li><p class=\"facit-rubrik\">Integrera från 0 till 10</p><div class=\"facit-matte\">\\[P(0\\le x\\le10)=\\left[-\\frac12\\cos\\left(\\frac{\\pi x}{15}\\right)\\right]_0^{10}=\\frac14+\\frac12=0{,}75\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(P(0\\le x\\le10)=0{,}75\\).</p></div>",
-        "ledtrad": "<p>En primitiv funktion är \\(-\\dfrac12\\cos\\dfrac{\\pi x}{15}\\).</p>",
+        "ledtrad": "<p>Vad får du om du deriverar \\(\\cos\\frac{\\pi x}{15}\\)? Vad måste du kompensera för?</p>",
         "niva": "C",
         "poang": "1/1/0",
         "traningsniva": 3,
@@ -64598,7 +64611,7 @@ window.BANKMATO2 = [
         "t": "<p>Regnmängden \\(x\\) mm under ett dygn på en ort har täthetsfunktionen \\(f(x)=\\dfrac{\\pi}{30}\\sin\\dfrac{\\pi x}{15}\\) för \\(0\\le x\\le15\\).</p><p>Bestäm \\(P(12\\le x\\le15)\\).</p>",
         "kgInstruktion": "Avrunda till två värdesiffror.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sannolikheten är arean under täthetsfunktionen</p></li><li><p class=\"facit-rubrik\">Bestäm en primitiv funktion</p><p>Den inre derivatan är \\(\\frac{\\pi}{15}\\).</p><div class=\"facit-matte\">\\[\\int\\frac{\\pi}{30}\\sin\\left(\\frac{\\pi x}{15}\\right)dx=-\\frac12\\cos\\left(\\frac{\\pi x}{15}\\right)+C\\]</div></li><li><p class=\"facit-rubrik\">Integrera från 12 till 15</p><div class=\"facit-matte\">\\[P(12\\le x\\le15)=\\left[-\\frac12\\cos\\left(\\frac{\\pi x}{15}\\right)\\right]_{12}^{15}\\]</div><div class=\"facit-matte\">\\[P(12\\le x\\le15)=\\frac12+\\frac12\\cos\\left(\\frac{12\\pi}{15}\\right)\\approx0{,}095\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(P(12\\le x\\le15)\\approx0{,}095\\).</p></div>",
-        "ledtrad": "<p>Använd samma primitiva funktion.</p>",
+        "ledtrad": "<p>Vilka gränser gäller? Kan du använda samma primitiva funktion som för de första 10 millimetrarna?</p>",
         "niva": "C",
         "poang": "1/1/0",
         "traningsniva": 3,
@@ -64609,13 +64622,13 @@ window.BANKMATO2 = [
         "fraga": "Ungefär hur många dygn per år faller det mindre än 1 mm regn enligt modellen?",
         "t": "<p>Regnmängden \\(x\\) mm under ett dygn på en ort har täthetsfunktionen \\(f(x)=\\dfrac{\\pi}{30}\\sin\\dfrac{\\pi x}{15}\\) för \\(0\\le x\\le15\\).</p><p>Ungefär hur många dygn per år faller det mindre än 1 mm regn enligt modellen?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sannolikheten är arean under täthetsfunktionen</p></li><li><p class=\"facit-rubrik\">Bestäm en primitiv funktion</p><p>Den inre derivatan är \\(\\frac{\\pi}{15}\\).</p><div class=\"facit-matte\">\\[\\int\\frac{\\pi}{30}\\sin\\left(\\frac{\\pi x}{15}\\right)dx=-\\frac12\\cos\\left(\\frac{\\pi x}{15}\\right)+C\\]</div></li><li><p class=\"facit-rubrik\">Integrera från 0 till 1</p><div class=\"facit-matte\">\\[P(x\\lt1)=\\left[-\\frac12\\cos\\left(\\frac{\\pi x}{15}\\right)\\right]_0^1=\\frac12-\\frac12\\cos\\left(\\frac{\\pi}{15}\\right)\\approx0{,}0109\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med antalet dygn på ett år</p><div class=\"facit-matte\">\\[365\\cdot0{,}0109\\approx4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 4 dygn.</p></div>",
-        "ledtrad": "<p>Beräkna sannolikheten för ett dygn och multiplicera med antalet dygn.</p>",
+        "ledtrad": "<p>Hur stor är sannolikheten för mindre än 1 mm ett visst dygn? Hur många dygn har ett år?</p>",
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 4,
         "arbetsinsats": 2
       }],
-    "ledtrad": "<p>Sannolikheten är arean under grafen.</p>",
+    "ledtrad": "<p>Vilka gränser gäller i varje fråga? Hur går du från en sannolikhet till ett antal dygn?</p>",
     "traningsniva": 4,
     "kurs": [
       "2c"
@@ -64670,7 +64683,7 @@ window.BANKMATO2 = [
         "t": "<p>Kötiden \\(t\\) min i en affär är exponentialfördelad med medelvärdet 3 min, alltså med täthetsfunktionen \\(f(t)=\\dfrac13e^{-t/3}\\) för \\(t\\ge0\\).</p><p>Hur stor är sannolikheten att man får vänta mindre än 2 minuter?</p>",
         "kgInstruktion": "Avrunda till två decimaler.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sannolikheten är arean under täthetsfunktionen</p><p>En primitiv funktion till \\(\\frac13e^{-t/3}\\) är \\(-e^{-t/3}\\).</p></li><li><p class=\"facit-rubrik\">Integrera från 0 till 2</p><div class=\"facit-matte\">\\[P(t\\lt2)=\\left[-e^{-t/3}\\right]_0^2=1-e^{-2/3}\\approx0{,}49\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 0,49.</p></div>",
-        "ledtrad": "<p>En primitiv funktion är \\(-e^{-t/3}\\).</p>",
+        "ledtrad": "<p>Vilka gränser gäller? Vad får du om du deriverar \\(e^{-\\frac t3}\\)?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
@@ -64682,7 +64695,7 @@ window.BANKMATO2 = [
         "t": "<p>Kötiden \\(t\\) min i en affär är exponentialfördelad med medelvärdet 3 min, alltså med täthetsfunktionen \\(f(t)=\\dfrac13e^{-t/3}\\) för \\(t\\ge0\\).</p><p>Hur stor är sannolikheten att man får vänta mellan 2 och 4 minuter?</p>",
         "kgInstruktion": "Avrunda till två decimaler.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sannolikheten är arean under täthetsfunktionen</p><p>En primitiv funktion till \\(\\frac13e^{-t/3}\\) är \\(-e^{-t/3}\\).</p></li><li><p class=\"facit-rubrik\">Integrera från 2 till 4</p><div class=\"facit-matte\">\\[P(2\\lt t\\lt4)=\\left[-e^{-t/3}\\right]_2^4=e^{-2/3}-e^{-4/3}\\approx0{,}25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 0,25.</p></div>",
-        "ledtrad": "<p>Integrera mellan 2 och 4.</p>",
+        "ledtrad": "<p>Vilka gränser gäller? Vilken av exponentialtermerna är störst?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
@@ -64751,7 +64764,7 @@ window.BANKMATO2 = [
         "t": "<p>Livslängden \\(t\\) år hos ett batteri är exponentialfördelad med medelvärdet 5 år, \\(f(t)=\\dfrac15e^{-t/5}\\) för \\(t\\ge0\\).</p><p>Hur stor är sannolikheten att batteriet håller mer än 8 år?</p>",
         "kgInstruktion": "Avrunda till två decimaler.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hela arean är 1, så räkna ut det som är kvar</p><div class=\"facit-matte\">\\[P(t\\gt8)=1-\\int_0^8\\frac15e^{-t/5}\\,dt=1-\\left[-e^{-t/5}\\right]_0^8\\]</div></li><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[P(t\\gt8)=1-\\left(1-e^{-8/5}\\right)=e^{-1{,}6}\\approx0{,}20\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 0,20.</p></div>",
-        "ledtrad": "<p>Integralen är generaliserad. Eller använd komplementet.</p>",
+        "ledtrad": "<p>Hur stor är sannolikheten att det håller högst 8 år? Vad är då resten?</p>",
         "niva": "E",
         "poang": "1/1/0",
         "traningsniva": 2,
@@ -64763,7 +64776,7 @@ window.BANKMATO2 = [
         "t": "<p>Livslängden \\(t\\) år hos ett batteri är exponentialfördelad med medelvärdet 5 år, \\(f(t)=\\dfrac15e^{-t/5}\\) för \\(t\\ge0\\).</p><p>Bestäm \\(a\\) så att \\(P(t\\le a)=0{,}50\\).</p>",
         "kgInstruktion": "Avrunda till en decimal.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Arean från 0 till \\(a\\) ska vara 0,50</p><div class=\"facit-matte\">\\[\\left[-e^{-t/5}\\right]_0^a=1-e^{-a/5}=0{,}50\\]</div><div class=\"facit-matte\">\\[e^{-a/5}=0{,}50\\]</div></li><li><p class=\"facit-rubrik\">Ta den naturliga logaritmen av båda leden</p><div class=\"facit-matte\">\\[a=-5\\ln0{,}50\\approx3{,}5\\]</div><p>Hälften av batterierna håller alltså kortare tid än 3,5 år, trots att medelvärdet är 5 år.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a\\approx3{,}5\\) år.</p></div>",
-        "ledtrad": "<p>Lös ekvationen med logaritmer.</p>",
+        "ledtrad": "<p>Vad blir sannolikheten uttryckt i \\(a\\)? Hur löser du ut en exponent?</p>",
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 3,
@@ -64799,7 +64812,7 @@ window.BANKMATO2 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Ställ upp \\(P(x\\gt15)\\) och lös ut \\(a\\) med logaritmer.</p>",
+    "ledtrad": "<p>Vad blir sannolikheten för mer än 15 m uttryckt i \\(a\\)? Hur löser du ut en exponent?</p>",
     "traningsniva": 4,
     "kurs": [
       "2c"
@@ -64897,7 +64910,7 @@ window.BANKMATO2 = [
         "t": "<p>Slumpvariabeln \\(x\\) är normalfördelad med medelvärdet \\(\\mu=22\\) och standardavvikelsen \\(\\sigma=5\\). Använd räknaren eller GeoGebra.</p><p>Bestäm \\(P(19\\lt x\\lt25)\\).</p>",
         "kgInstruktion": "Avrunda till två decimaler.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd normalfördelningen i ett digitalt verktyg</p><p>Medelvärdet är 22 och standardavvikelsen 5.</p></li><li><p class=\"facit-rubrik\">Mata in gränserna 19 och 25</p><div class=\"facit-matte\">\\[P(19\\lt x\\lt25)\\approx0{,}45\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 0,45.</p></div>",
-        "ledtrad": "<p>Använd normalfördelningsfunktionen på räknaren.</p>",
+        "ledtrad": "<p>Vilka är den undre och den övre gränsen? Vilket medelvärde och vilken standardavvikelse gäller?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
@@ -64909,13 +64922,13 @@ window.BANKMATO2 = [
         "t": "<p>Slumpvariabeln \\(x\\) är normalfördelad med medelvärdet \\(\\mu=22\\) och standardavvikelsen \\(\\sigma=5\\). Använd räknaren eller GeoGebra.</p><p>Bestäm \\(P(18\\lt x\\lt26)\\).</p>",
         "kgInstruktion": "Avrunda till två decimaler.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd normalfördelningen i ett digitalt verktyg</p><p>Medelvärdet är 22 och standardavvikelsen 5.</p></li><li><p class=\"facit-rubrik\">Mata in gränserna 18 och 26</p><div class=\"facit-matte\">\\[P(18\\lt x\\lt26)\\approx0{,}58\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 0,58.</p></div>",
-        "ledtrad": "<p>Använd normalfördelningsfunktionen på räknaren.</p>",
+        "ledtrad": "<p>Vilka är gränserna? Ligger intervallet lika långt åt båda håll från medelvärdet?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
         "arbetsinsats": 1
       }],
-    "ledtrad": "<p>Normalfördelningens täthetsfunktion saknar elementär primitiv funktion, så sannolikheter beräknas numeriskt.</p>",
+    "ledtrad": "<p>Finns det en primitiv funktion som går att skriva upp? Vilka värden behöver räknaren?</p>",
     "traningsniva": 2,
     "kurs": [
       "2c"
@@ -64979,13 +64992,13 @@ window.BANKMATO2 = [
         "t": "<p>Slumpvariabeln \\(x\\) är normalfördelad med \\(\\mu=50\\) och \\(\\sigma=10\\).</p><p>Bestäm \\(P(x\\gt60)\\).</p>",
         "kgInstruktion": "Avrunda till två decimaler.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Halva arean ligger till höger om medelvärdet</p><p>Mellan medelvärdet 50 och \\(60=\\mu+\\sigma\\) ligger 34,1 %.</p><div class=\"facit-matte\">\\[P(x\\gt60)=0{,}5-0{,}341\\approx0{,}16\\]</div><p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 204\" role=\"img\" aria-label=\"Normalfördelningskurva med medelvärdet 50. Arean över 60 är skuggad.\" style=\"width:100%;max-width:380px;height:auto\"><rect x=\"1\" y=\"1\" width=\"378\" height=\"202\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><path d=\"M 237.4 170 237.4 81.4 238.2 82.8 238.9 84.2 239.7 85.6 240.4 87.0 241.1 88.4 241.9 89.7 242.6 91.1 243.4 92.5 244.1 93.8 244.8 95.2 245.6 96.5 246.3 97.9 247.1 99.2 247.8 100.5 248.5 101.8 249.3 103.2 250.0 104.5 250.8 105.7 251.5 107.0 252.2 108.3 253.0 109.6 253.7 110.8 254.5 112.0 255.2 113.3 256.0 114.5 256.7 115.7 257.4 116.9 258.2 118.0 258.9 119.2 259.7 120.4 260.4 121.5 261.1 122.6 261.9 123.7 262.6 124.8 263.4 125.9 264.1 126.9 264.8 128.0 265.6 129.0 266.3 130.0 267.1 131.0 267.8 132.0 268.6 133.0 269.3 133.9 270.0 134.8 270.8 135.8 271.5 136.7 272.3 137.6 273.0 138.4 273.7 139.3 274.5 140.1 275.2 140.9 276.0 141.8 276.7 142.5 277.4 143.3 278.2 144.1 278.9 144.8 279.7 145.6 280.4 146.3 281.2 147.0 281.9 147.7 282.6 148.3 283.4 149.0 284.1 149.6 284.9 150.2 285.6 150.9 286.3 151.4 287.1 152.0 287.8 152.6 288.6 153.2 289.3 153.7 290.0 154.2 290.8 154.7 291.5 155.2 292.3 155.7 293.0 156.2 293.8 156.7 294.5 157.1 295.2 157.5 296.0 158.0 296.7 158.4 297.5 158.8 298.2 159.2 298.9 159.6 299.7 159.9 300.4 160.3 301.2 160.6 301.9 161.0 302.6 161.3 303.4 161.6 304.1 161.9 304.9 162.2 305.6 162.5 306.3 162.8 307.1 163.1 307.8 163.3 308.6 163.6 309.3 163.8 310.1 164.1 310.8 164.3 311.5 164.5 312.3 164.7 313.0 164.9 313.8 165.1 314.5 165.3 315.2 165.5 316.0 165.7 316.7 165.9 317.5 166.1 318.2 166.2 318.9 166.4 319.7 166.5 320.4 166.7 321.2 166.8 321.9 166.9 322.7 167.1 323.4 167.2 324.1 167.3 324.9 167.4 325.6 167.6 326.4 167.7 327.1 167.8 327.8 167.9 328.6 168.0 329.3 168.0 330.1 168.1 330.8 168.2 331.5 168.3 332.3 168.4 333.0 168.5 333.8 168.5 334.5 168.6 335.2 168.7 336.0 168.7 336.7 168.8 337.5 168.8 338.2 168.9 339.0 168.9 339.7 169.0 340.4 169.0 341.2 169.1 341.9 169.1 342.7 169.2 343.4 169.2 344.1 169.3 344.9 169.3 345.6 169.3 346.4 169.4 347.1 169.4 347.8 169.4 348.6 169.5 349.3 169.5 350.1 169.5 350.8 169.5 351.6 169.6 352.3 169.6 353.0 169.6 353.8 169.6 354.5 169.6 355.3 169.7 356.0 169.7 356.0 170 Z\" fill=\"#2D70B3\" fill-opacity=\"0.25\"/><path d=\"M 24.0 169.7 26.1 169.6 28.1 169.6 30.2 169.5 32.3 169.4 34.4 169.3 36.5 169.2 38.5 169.1 40.6 169.0 42.7 168.8 44.8 168.7 46.8 168.5 48.9 168.3 51.0 168.0 53.0 167.7 55.1 167.4 57.2 167.1 59.3 166.7 61.4 166.3 63.4 165.9 65.5 165.3 67.6 164.8 69.7 164.2 71.7 163.5 73.8 162.7 75.9 161.9 78.0 161.0 80.0 160.1 82.1 159.0 84.2 157.9 86.2 156.7 88.3 155.3 90.4 153.9 92.5 152.4 94.5 150.7 96.6 149.0 98.7 147.1 100.8 145.1 102.8 143.0 104.9 140.8 107.0 138.4 109.1 135.9 111.2 133.3 113.2 130.6 115.3 127.8 117.4 124.8 119.4 121.7 121.5 118.5 123.6 115.2 125.7 111.8 127.8 108.3 129.8 104.7 131.9 101.1 134.0 97.3 136.1 93.5 138.1 89.7 140.2 85.9 142.3 82.0 144.3 78.1 146.4 74.3 148.5 70.4 150.6 66.7 152.7 62.9 154.7 59.3 156.8 55.7 158.9 52.3 160.9 49.0 163.0 45.8 165.1 42.8 167.2 40.0 169.2 37.3 171.3 34.9 173.4 32.7 175.5 30.7 177.6 28.9 179.6 27.5 181.7 26.2 183.8 25.3 185.8 24.6 187.9 24.1 190.0 24.0 192.1 24.1 194.1 24.6 196.2 25.3 198.3 26.2 200.4 27.5 202.4 28.9 204.5 30.7 206.6 32.7 208.7 34.9 210.8 37.3 212.8 40.0 214.9 42.8 217.0 45.8 219.1 49.0 221.1 52.3 223.2 55.7 225.3 59.3 227.4 62.9 229.4 66.7 231.5 70.4 233.6 74.3 235.6 78.1 237.7 82.0 239.8 85.9 241.9 89.7 243.9 93.5 246.0 97.3 248.1 101.1 250.2 104.7 252.2 108.3 254.3 111.8 256.4 115.2 258.5 118.5 260.6 121.7 262.6 124.8 264.7 127.8 266.8 130.6 268.9 133.3 270.9 135.9 273.0 138.4 275.1 140.8 277.1 143.0 279.2 145.1 281.3 147.1 283.4 149.0 285.4 150.7 287.5 152.4 289.6 153.9 291.7 155.3 293.8 156.7 295.8 157.9 297.9 159.0 300.0 160.1 302.1 161.0 304.1 161.9 306.2 162.7 308.3 163.5 310.4 164.2 312.4 164.8 314.5 165.3 316.6 165.9 318.6 166.3 320.7 166.7 322.8 167.1 324.9 167.4 326.9 167.7 329.0 168.0 331.1 168.3 333.2 168.5 335.2 168.7 337.3 168.8 339.4 169.0 341.5 169.1 343.6 169.2 345.6 169.3 347.7 169.4 349.8 169.5 351.9 169.6 353.9 169.6 356.0 169.7\" fill=\"none\" stroke=\"#2D70B3\" stroke-width=\"2.5\"/><line x1=\"24\" y1=\"170\" x2=\"356\" y2=\"170\" stroke=\"#2B2527\" stroke-width=\"1.5\"/><line x1=\"190.0\" y1=\"24.0\" x2=\"190.0\" y2=\"170\" stroke=\"#8E8993\" stroke-width=\"1.2\" stroke-dasharray=\"4 4\"/><line x1=\"237.4\" y1=\"81.4\" x2=\"237.4\" y2=\"170\" stroke=\"#2D70B3\" stroke-width=\"1.5\"/><line x1=\"190.0\" y1=\"170\" x2=\"190.0\" y2=\"175\" stroke=\"#2B2527\"/><text x=\"190.0\" y=\"190\" text-anchor=\"middle\" font-size=\"12\" fill=\"#2B2527\">50</text><line x1=\"237.4\" y1=\"170\" x2=\"237.4\" y2=\"175\" stroke=\"#2B2527\"/><text x=\"237.4\" y=\"190\" text-anchor=\"middle\" font-size=\"12\" fill=\"#2B2527\">60</text></svg></span></p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 0,16.</p></div>",
-        "ledtrad": "<p>Använd symmetrin.</p>",
+        "ledtrad": "<p>Hur stor andel ligger utanför 40 till 60? Hur fördelas den på de två sidorna?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
         "arbetsinsats": 1
       }],
-    "ledtrad": "<p>Inom \\(\\mu\\pm\\sigma\\) ligger cirka 68 % och inom \\(\\mu\\pm2\\sigma\\) cirka 95 %.</p>",
+    "ledtrad": "<p>Hur många standardavvikelser från medelvärdet är 40 och 60? Hur stor del ligger utanför?</p>",
     "traningsniva": 2,
     "kurs": [
       "2c"
@@ -65066,13 +65079,13 @@ window.BANKMATO2 = [
         "t": "<p>Livslängden \\(t\\) år hos ett bilbatteri har medelvärdet 4,5 år. Jämför två modeller.</p><p>Med normalfördelningen (\\(\\sigma=1{,}5\\) år): bestäm \\(a\\) så att \\(P(t\\le a)=0{,}10\\).</p>",
         "kgInstruktion": "Avrunda till två decimaler. Avrunda till en decimal.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd den inversa normalfördelningen i ett digitalt verktyg</p><p>Arean till vänster om \\(a\\) ska vara 0,10. Medelvärdet är 4,5 och standardavvikelsen 1,5.</p><div class=\"facit-matte\">\\[a\\approx2{,}6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a\\approx2{,}6\\) år.</p></div>",
-        "ledtrad": "<p>Använd inversen till normalfördelningen på räknaren.</p>",
+        "ledtrad": "<p>Är sannolikheten eller gränsen given? Vilken funktion på räknaren går från sannolikhet till gräns?</p>",
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 3,
         "arbetsinsats": 2
       }],
-    "ledtrad": "<p>Samma medelvärde kan ge mycket olika sannolikheter beroende på fördelningen.</p>",
+    "ledtrad": "<p>Vilken fördelning gäller i varje fråga? Vilka gränser motsvarar högst 3 år?</p>",
     "traningsniva": 3,
     "kurs": [
       "2c"
@@ -65123,7 +65136,7 @@ window.BANKMATO2 = [
         "t": "<p>Graviditetens längd \\(x\\) dagar är normalfördelad med medelvärdet 266 dagar och standardavvikelsen 16 dagar.</p><p>Hur stor är sannolikheten att graviditeten varar mellan 240 och 280 dagar?</p>",
         "kgInstruktion": "Avrunda till två decimaler.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd normalfördelningen i ett digitalt verktyg</p><p>Medelvärdet är 266 och standardavvikelsen 16.</p></li><li><p class=\"facit-rubrik\">Mata in gränserna 240 och 280</p><div class=\"facit-matte\">\\[P(240\\lt x\\lt280)\\approx0{,}76\\]</div><p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 204\" role=\"img\" aria-label=\"Normalfördelningskurva med medelvärdet 266. Arean mellan 240 och 280 är skuggad.\" style=\"width:100%;max-width:380px;height:auto\"><rect x=\"1\" y=\"1\" width=\"378\" height=\"202\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><path d=\"M 112.9 170 112.9 131.0 113.7 130.0 114.4 129.0 115.2 128.0 115.9 126.9 116.6 125.9 117.4 124.8 118.1 123.7 118.9 122.6 119.6 121.5 120.3 120.4 121.1 119.2 121.8 118.0 122.6 116.9 123.3 115.7 124.0 114.5 124.8 113.3 125.5 112.0 126.3 110.8 127.0 109.6 127.8 108.3 128.5 107.0 129.2 105.7 130.0 104.5 130.7 103.2 131.5 101.8 132.2 100.5 132.9 99.2 133.7 97.9 134.4 96.5 135.2 95.2 135.9 93.8 136.6 92.5 137.4 91.1 138.1 89.7 138.9 88.4 139.6 87.0 140.3 85.6 141.1 84.2 141.8 82.8 142.6 81.4 143.3 80.1 144.1 78.7 144.8 77.3 145.5 75.9 146.3 74.5 147.0 73.2 147.8 71.8 148.5 70.4 149.2 69.1 150.0 67.7 150.7 66.4 151.5 65.0 152.2 63.7 152.9 62.4 153.7 61.1 154.4 59.8 155.2 58.5 155.9 57.2 156.7 56.0 157.4 54.7 158.1 53.5 158.9 52.3 159.6 51.1 160.4 49.9 161.1 48.7 161.8 47.6 162.6 46.5 163.3 45.4 164.1 44.3 164.8 43.2 165.5 42.2 166.3 41.2 167.0 40.2 167.8 39.2 168.5 38.2 169.2 37.3 170.0 36.4 170.7 35.6 171.5 34.7 172.2 33.9 173.0 33.1 173.7 32.4 174.4 31.7 175.2 31.0 175.9 30.3 176.7 29.7 177.4 29.1 178.1 28.5 178.9 28.0 179.6 27.5 180.4 27.0 181.1 26.5 181.8 26.1 182.6 25.8 183.3 25.4 184.1 25.1 184.8 24.9 185.6 24.6 186.3 24.4 187.0 24.3 187.8 24.2 188.5 24.1 189.3 24.0 190.0 24.0 190.7 24.0 191.5 24.1 192.2 24.2 193.0 24.3 193.7 24.4 194.4 24.6 195.2 24.9 195.9 25.1 196.7 25.4 197.4 25.8 198.2 26.1 198.9 26.5 199.6 27.0 200.4 27.5 201.1 28.0 201.9 28.5 202.6 29.1 203.3 29.7 204.1 30.3 204.8 31.0 205.6 31.7 206.3 32.4 207.0 33.1 207.8 33.9 208.5 34.7 209.3 35.6 210.0 36.4 210.8 37.3 211.5 38.2 212.2 39.2 213.0 40.2 213.7 41.2 214.5 42.2 215.2 43.2 215.9 44.3 216.7 45.4 217.4 46.5 218.2 47.6 218.9 48.7 219.6 49.9 220.4 51.1 221.1 52.3 221.9 53.5 222.6 54.7 223.3 56.0 224.1 57.2 224.8 58.5 225.6 59.8 226.3 61.1 227.1 62.4 227.8 63.7 228.5 65.0 229.3 66.4 230.0 67.7 230.8 69.1 231.5 70.4 231.5 170 Z\" fill=\"#2D70B3\" fill-opacity=\"0.25\"/><path d=\"M 24.0 169.7 26.1 169.6 28.2 169.6 30.2 169.5 32.3 169.4 34.4 169.3 36.4 169.2 38.5 169.1 40.6 169.0 42.7 168.8 44.8 168.7 46.8 168.5 48.9 168.3 51.0 168.0 53.1 167.7 55.1 167.4 57.2 167.1 59.3 166.7 61.3 166.3 63.4 165.9 65.5 165.3 67.6 164.8 69.7 164.2 71.7 163.5 73.8 162.7 75.9 161.9 77.9 161.0 80.0 160.1 82.1 159.0 84.2 157.9 86.2 156.7 88.3 155.3 90.4 153.9 92.5 152.4 94.6 150.7 96.6 149.0 98.7 147.1 100.8 145.1 102.8 143.0 104.9 140.8 107.0 138.4 109.1 135.9 111.2 133.3 113.2 130.6 115.3 127.8 117.4 124.8 119.4 121.7 121.5 118.5 123.6 115.2 125.7 111.8 127.8 108.3 129.8 104.7 131.9 101.1 134.0 97.3 136.1 93.5 138.1 89.7 140.2 85.9 142.3 82.0 144.3 78.1 146.4 74.3 148.5 70.4 150.6 66.7 152.7 62.9 154.7 59.3 156.8 55.7 158.9 52.3 160.9 49.0 163.0 45.8 165.1 42.8 167.2 40.0 169.2 37.3 171.3 34.9 173.4 32.7 175.5 30.7 177.6 28.9 179.6 27.5 181.7 26.2 183.8 25.3 185.9 24.6 187.9 24.1 190.0 24.0 192.1 24.1 194.1 24.6 196.2 25.3 198.3 26.2 200.4 27.5 202.4 28.9 204.5 30.7 206.6 32.7 208.7 34.9 210.8 37.3 212.8 40.0 214.9 42.8 217.0 45.8 219.1 49.0 221.1 52.3 223.2 55.7 225.3 59.3 227.4 62.9 229.4 66.7 231.5 70.4 233.6 74.3 235.6 78.1 237.7 82.0 239.8 85.9 241.9 89.7 243.9 93.5 246.0 97.3 248.1 101.1 250.2 104.7 252.2 108.3 254.3 111.8 256.4 115.2 258.5 118.5 260.6 121.7 262.6 124.8 264.7 127.8 266.8 130.6 268.9 133.3 270.9 135.9 273.0 138.4 275.1 140.8 277.1 143.0 279.2 145.1 281.3 147.1 283.4 149.0 285.4 150.7 287.5 152.4 289.6 153.9 291.7 155.3 293.8 156.7 295.8 157.9 297.9 159.0 300.0 160.1 302.1 161.0 304.1 161.9 306.2 162.7 308.3 163.5 310.4 164.2 312.4 164.8 314.5 165.3 316.6 165.9 318.6 166.3 320.7 166.7 322.8 167.1 324.9 167.4 326.9 167.7 329.0 168.0 331.1 168.3 333.2 168.5 335.2 168.7 337.3 168.8 339.4 169.0 341.5 169.1 343.6 169.2 345.6 169.3 347.7 169.4 349.8 169.5 351.9 169.6 353.9 169.6 356.0 169.7\" fill=\"none\" stroke=\"#2D70B3\" stroke-width=\"2.5\"/><line x1=\"24\" y1=\"170\" x2=\"356\" y2=\"170\" stroke=\"#2B2527\" stroke-width=\"1.5\"/><line x1=\"190.0\" y1=\"24.0\" x2=\"190.0\" y2=\"170\" stroke=\"#8E8993\" stroke-width=\"1.2\" stroke-dasharray=\"4 4\"/><line x1=\"112.9\" y1=\"131.0\" x2=\"112.9\" y2=\"170\" stroke=\"#2D70B3\" stroke-width=\"1.5\"/><line x1=\"231.5\" y1=\"70.4\" x2=\"231.5\" y2=\"170\" stroke=\"#2D70B3\" stroke-width=\"1.5\"/><line x1=\"112.9\" y1=\"170\" x2=\"112.9\" y2=\"175\" stroke=\"#2B2527\"/><text x=\"112.9\" y=\"190\" text-anchor=\"middle\" font-size=\"12\" fill=\"#2B2527\">240</text><line x1=\"190.0\" y1=\"170\" x2=\"190.0\" y2=\"175\" stroke=\"#2B2527\"/><text x=\"190.0\" y=\"190\" text-anchor=\"middle\" font-size=\"12\" fill=\"#2B2527\">266</text><line x1=\"231.5\" y1=\"170\" x2=\"231.5\" y2=\"175\" stroke=\"#2B2527\"/><text x=\"231.5\" y=\"190\" text-anchor=\"middle\" font-size=\"12\" fill=\"#2B2527\">280</text></svg></span></p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 0,76.</p></div>",
-        "ledtrad": "<p>Använd normalfördelningsfunktionen på räknaren.</p>",
+        "ledtrad": "<p>Vilka är den undre och den övre gränsen? Vilka fler värden behöver räknaren?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
@@ -65135,13 +65148,13 @@ window.BANKMATO2 = [
         "t": "<p>Graviditetens längd \\(x\\) dagar är normalfördelad med medelvärdet 266 dagar och standardavvikelsen 16 dagar.</p><p>Hur stor är sannolikheten att graviditeten varar längre än 285 dagar?</p>",
         "kgInstruktion": "Avrunda till två decimaler.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd normalfördelningen i ett digitalt verktyg</p><p>Medelvärdet är 266 och standardavvikelsen 16.</p></li><li><p class=\"facit-rubrik\">Mata in den undre gränsen 285</p><div class=\"facit-matte\">\\[P(x\\gt285)\\approx0{,}12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 0,12.</p></div>",
-        "ledtrad": "<p>Använd komplementet eller en övre gräns långt bort.</p>",
+        "ledtrad": "<p>Hur stor är sannolikheten för högst 285 dagar? Vad är då resten?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
         "arbetsinsats": 1
       }],
-    "ledtrad": "<p>Normalfördelning med räknare.</p>",
+    "ledtrad": "<p>Vilka gränser gäller i varje fråga? Vilket medelvärde och vilken standardavvikelse använder du?</p>",
     "traningsniva": 2,
     "kurs": [
       "2c"
@@ -65170,7 +65183,7 @@ window.BANKMATO2 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Formulera villkoret som \\(P(x\\le X)\\) och använd inversen.</p>",
+    "ledtrad": "<p>Hur stor andel lyser högst \\(X\\) timmar? Vilken funktion på räknaren går från sannolikhet till gräns?</p>",
     "traningsniva": 3,
     "kurs": [
       "2c"
@@ -65231,7 +65244,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "uttryck",
     "familjNyckel": "skivmetoden__rotationsvolymer",
-    "ledtrad": "<p>Tvärsnitten är brickor med ytterradien \\(2\\) och innerradien \\(x\\). Volymen är \\(\\pi\\int(R^2-r^2)\\,dx\\).</p>",
+    "ledtrad": "<p>Hur ser ett tvärsnitt ut när området snurrar? Vilken radie är störst, och vilken är minst?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -65261,7 +65274,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "uttryck",
     "familjNyckel": "skivmetoden__rotationsvolymer",
-    "ledtrad": "<p>Varje tvärsnitt är en cirkelskiva med radien \\(y\\). Volymen är \\(\\pi\\int_a^by^2\\,dx\\).</p>",
+    "ledtrad": "<p>Vilken form har ett tvärsnitt vinkelrätt mot \\(x\\)-axeln? Hur stor är radien vid \\(x\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -65292,7 +65305,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "skivmetoden__rotationsvolymer",
-    "ledtrad": "<p>Lägg klotets medelpunkt i origo. Tvärsnitten vinkelrätt mot x-axeln är cirklar med radien \\(\\sqrt{25-x^2}\\). Integrera från 3 till 5.</p>",
+    "ledtrad": "<p>Hur stor är tvärsnittets radie på avståndet \\(x\\) från klotets mitt? Mellan vilka \\(x\\)-värden ligger biten?</p>",
     "traningsniva": 5,
     "arbetsinsats": 3,
     "omrTidigare": [
@@ -65322,7 +65335,7 @@ window.BANKMATO2 = [
     "rättSvar": 1.04719755,
     "tolerans": 0.02,
     "självrättning": true,
-    "ledtrad": "<p>Varje tvärsnitt är en cirkelskiva med radien \\(y\\). Volymen är \\(\\pi\\int_a^by^2\\,dx\\).</p>",
+    "ledtrad": "<p>Vilken radie har tvärsnittet vid \\(x\\)? Vilken känd kropp bildas?</p>",
     "svarFormat": "numeriskt",
     "traningsniva": 1,
     "arbetsinsats": 1,
@@ -65353,7 +65366,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "skivmetoden__rotationsvolymer",
-    "ledtrad": "<p>Tvärsnitten är brickor. Volymen är \\(\\pi\\int_a^b(R^2-r^2)\\,dx\\), där R är ytterradien och r innerradien.</p>",
+    "ledtrad": "<p>Hur ser ett tvärsnitt av vasens material ut? Vilken funktion ger den yttre radien, och vilken ger den inre?</p>",
     "traningsniva": 4,
     "arbetsinsats": 3,
     "omrTidigare": [
@@ -65444,7 +65457,7 @@ window.BANKMATO2 = [
     "rättSvar": 4.1887902,
     "tolerans": 0.02,
     "självrättning": true,
-    "ledtrad": "<p>Varje tvärsnitt är en cirkelskiva med radien \\(y\\). Volymen är \\(\\pi\\int_a^by^2\\,dx\\).</p>",
+    "ledtrad": "<p>Vad är radien vid \\(x\\)? Vad blir den i kvadrat?</p>",
     "svarFormat": "numeriskt",
     "traningsniva": 1,
     "arbetsinsats": 1,
@@ -65506,7 +65519,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "familjNyckel": "skivmetoden__rotationsvolymer",
-    "ledtrad": "<p>Varje tvärsnitt är en cirkelskiva med radien \\(y\\). Volymen är \\(\\pi\\int_a^by^2\\,dx\\). Integralen beräknas numeriskt.</p>",
+    "ledtrad": "<p>Vad blir \\(e^{-x^2}\\) i kvadrat? Kan integralen beräknas för hand?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -65568,7 +65581,7 @@ window.BANKMATO2 = [
     "rättSvar": 3.14159265,
     "tolerans": 0.02,
     "självrättning": true,
-    "ledtrad": "<p>Varje tvärsnitt är en cirkelskiva med radien \\(y\\). Volymen är \\(\\pi\\int_a^by^2\\,dx\\).</p>",
+    "ledtrad": "<p>Vilken radie har kroppen vid \\(x=3\\)? Kan du kontrollera med volymen av en kon?</p>",
     "svarFormat": "numeriskt",
     "traningsniva": 1,
     "arbetsinsats": 1,
@@ -65600,7 +65613,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "skivmetoden__rotationsvolymer",
-    "ledtrad": "<p>Tvärsnitten är brickor. Volymen är \\(\\pi\\int_a^b(R^2-r^2)\\,dx\\), där R är ytterradien och r innerradien.</p>",
+    "ledtrad": "<p>Vilken form har ett tvärsnitt av materialet? Hur får du dess area ur de två radierna?</p>",
     "traningsniva": 4,
     "arbetsinsats": 3,
     "omrTidigare": [
@@ -65744,7 +65757,7 @@ window.BANKMATO2 = [
     "rättSvar": 9.42477796,
     "tolerans": 0.02,
     "självrättning": true,
-    "ledtrad": "<p>Varje tvärsnitt är en cirkelskiva med radien \\(y\\). Volymen är \\(\\pi\\int_a^by^2\\,dx\\).</p>",
+    "ledtrad": "<p>Hur stor är radien vid \\(x\\)? Vilken area har då tvärsnittet?</p>",
     "svarFormat": "numeriskt",
     "traningsniva": 1,
     "arbetsinsats": 1,
@@ -65806,7 +65819,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "skivmetoden__rotationsvolymer",
-    "ledtrad": "<p>Vid rotation kring y-axeln är radien x. Lös ut x ur båda kurvorna och avgör vilken som ligger längst från y-axeln.</p>",
+    "ledtrad": "<p>Vad är radien när området snurrar kring \\(y\\)-axeln? Vilken kurva ligger längst från den axeln?</p>",
     "traningsniva": 4,
     "arbetsinsats": 3,
     "omrTidigare": [
@@ -65836,7 +65849,7 @@ window.BANKMATO2 = [
     "rättSvar": 33.51032164,
     "tolerans": 0.02,
     "självrättning": true,
-    "ledtrad": "<p>Varje tvärsnitt är en cirkelskiva med radien \\(y\\). Volymen är \\(\\pi\\int_a^by^2\\,dx\\).</p>",
+    "ledtrad": "<p>Hur stor är tvärsnittets area vid \\(x\\)? Mellan vilka gränser ska den integreras?</p>",
     "svarFormat": "numeriskt",
     "traningsniva": 1,
     "arbetsinsats": 1,
@@ -65867,7 +65880,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "familjNyckel": "skivmetoden__rotationsvolymer",
-    "ledtrad": "<p>Varje tvärsnitt är en cirkelskiva med radien \\(y\\). Volymen är \\(\\pi\\int_a^by^2\\,dx\\). Integralen beräknas numeriskt.</p>",
+    "ledtrad": "<p>Vilken radie har tvärsnittet vid \\(x\\)? Hur får du ett värde på integralen när den inte går att räkna för hand?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -66169,7 +66182,7 @@ window.BANKMATO2 = [
     "spelDelning": "deluppgifter",
     "spelDelar": [{"etikett": "a", "fraga": "<p>\\(y=x+1\\) för \\(0\\le x\\le2\\).</p><p>Figuren hör till del a.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"390\" height=\"250\" viewBox=\"0 0 390 250\" role=\"img\" aria-label=\"y = x + 1\" style=\"color:#243247;max-width:100%;height:auto\"><rect x=\"1\" y=\"1\" width=\"388\" height=\"248\" rx=\"8\" fill=\"#fff\" stroke=\"#dce1e7\"/><polygon points=\"46,204 46.00,157.14 49.88,155.97 53.75,154.80 57.62,153.63 61.50,152.46 65.38,151.29 69.25,150.11 73.12,148.94 77.00,147.77 80.88,146.60 84.75,145.43 88.62,144.26 92.50,143.09 96.38,141.91 100.25,140.74 104.12,139.57 108.00,138.40 111.88,137.23 115.75,136.06 119.62,134.89 123.50,133.71 127.38,132.54 131.25,131.37 135.12,130.20 139.00,129.03 142.88,127.86 146.75,126.69 150.62,125.51 154.50,124.34 158.38,123.17 162.25,122.00 166.12,120.83 170.00,119.66 173.88,118.49 177.75,117.31 181.62,116.14 185.50,114.97 189.38,113.80 193.25,112.63 197.12,111.46 201.00,110.29 204.88,109.11 208.75,107.94 212.62,106.77 216.50,105.60 220.38,104.43 224.25,103.26 228.12,102.09 232.00,100.91 235.88,99.74 239.75,98.57 243.62,97.40 247.50,96.23 251.38,95.06 255.25,93.89 259.12,92.71 263.00,91.54 266.88,90.37 270.75,89.20 274.62,88.03 278.50,86.86 282.38,85.69 286.25,84.51 290.12,83.34 294.00,82.17 297.88,81.00 301.75,79.83 305.62,78.66 309.50,77.49 313.38,76.31 317.25,75.14 321.12,73.97 325.00,72.80 328.88,71.63 332.75,70.46 336.62,69.29 340.50,68.11 344.38,66.94 348.25,65.77 352.12,64.60 356.00,63.43 356,204\" fill=\"#e4eef5\"/><path d=\"M46 18 V204 H370\" fill=\"none\" stroke=\"#243247\" stroke-width=\"1.5\"/><text x=\"35\" y=\"220\" font-size=\"12\" fill=\"#243247\">0</text><text x=\"373\" y=\"208\" font-size=\"12\" fill=\"#243247\">x</text><text x=\"14\" y=\"25\" font-size=\"12\" fill=\"#243247\">y</text><polyline points=\"46.00,157.14 49.88,155.97 53.75,154.80 57.62,153.63 61.50,152.46 65.38,151.29 69.25,150.11 73.12,148.94 77.00,147.77 80.88,146.60 84.75,145.43 88.62,144.26 92.50,143.09 96.38,141.91 100.25,140.74 104.12,139.57 108.00,138.40 111.88,137.23 115.75,136.06 119.62,134.89 123.50,133.71 127.38,132.54 131.25,131.37 135.12,130.20 139.00,129.03 142.88,127.86 146.75,126.69 150.62,125.51 154.50,124.34 158.38,123.17 162.25,122.00 166.12,120.83 170.00,119.66 173.88,118.49 177.75,117.31 181.62,116.14 185.50,114.97 189.38,113.80 193.25,112.63 197.12,111.46 201.00,110.29 204.88,109.11 208.75,107.94 212.62,106.77 216.50,105.60 220.38,104.43 224.25,103.26 228.12,102.09 232.00,100.91 235.88,99.74 239.75,98.57 243.62,97.40 247.50,96.23 251.38,95.06 255.25,93.89 259.12,92.71 263.00,91.54 266.88,90.37 270.75,89.20 274.62,88.03 278.50,86.86 282.38,85.69 286.25,84.51 290.12,83.34 294.00,82.17 297.88,81.00 301.75,79.83 305.62,78.66 309.50,77.49 313.38,76.31 317.25,75.14 321.12,73.97 325.00,72.80 328.88,71.63 332.75,70.46 336.62,69.29 340.50,68.11 344.38,66.94 348.25,65.77 352.12,64.60 356.00,63.43\" fill=\"none\" stroke=\"#b43123\" stroke-width=\"2.5\"/><text x=\"356\" y=\"223\" text-anchor=\"middle\" fill=\"#243247\" font-size=\"12\">2</text><text x=\"160\" y=\"35\" fill=\"#243247\" font-size=\"12\">y = x + 1</text></svg></span>", "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje tvärsnitt är en cirkelskiva: \\(V=\\pi\\int_a^by^2\\,dx\\)</p></li><li><p class=\"facit-rubrik\">Sätt in \\(y=x+1\\) och utveckla kvadraten</p><div class=\"facit-matte\">\\[V=\\pi\\int_0^2(x+1)^2\\,dx=\\pi\\int_0^2\\left(x^2+2x+1\\right)dx\\]</div></li><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[V=\\pi\\left[\\frac{x^3}{3}+x^2+x\\right]_0^2=\\pi\\left(\\frac83+4+2\\right)=\\frac{26\\pi}{3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{26\\pi}{3}\\) volymenheter.</p></div>", "niva": "E", "poang": "1/0/0", "traningsniva": 2, "arbetsinsats": 1}, {"etikett": "b", "fraga": "<p>\\(y=\\sqrt{x}\\) för \\(0\\le x\\le5\\).</p>", "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje tvärsnitt är en cirkelskiva: \\(V=\\pi\\int_a^by^2\\,dx\\)</p></li><li><p class=\"facit-rubrik\">Sätt in \\(y=\\sqrt x\\): \\(y^2=x\\)</p><div class=\"facit-matte\">\\[V=\\pi\\int_0^5x\\,dx=\\pi\\left[\\frac{x^2}{2}\\right]_0^5=\\frac{25\\pi}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{25\\pi}{2}\\) volymenheter.</p></div>", "niva": "E", "poang": "1/0/0", "traningsniva": 2, "arbetsinsats": 1}, {"etikett": "c", "fraga": "<p>\\(y=2\\) för \\(0\\le x\\le3\\).</p>", "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje tvärsnitt är en cirkelskiva: \\(V=\\pi\\int_a^by^2\\,dx\\)</p></li><li><p class=\"facit-rubrik\">Sätt in \\(y=2\\): \\(y^2=4\\)</p><div class=\"facit-matte\">\\[V=\\pi\\int_0^34\\,dx=\\pi\\left[4x\\right]_0^3=12\\pi\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(12\\pi\\) volymenheter.</p></div>", "niva": "E", "poang": "1/0/0", "traningsniva": 1, "arbetsinsats": 1}],
     "familjNyckel": "skivmetoden__rotationsvolymer",
-    "ledtrad": "<p>Varje tvärsnitt är en cirkelskiva med radien \\(y\\). Volymen är \\(\\pi\\int_a^by^2\\,dx\\). I c) blir kroppen en cylinder.</p>",
+    "ledtrad": "<p>Hur stor är radien vid \\(x\\) i varje fall? Vilken välkänd kropp bildas i c?</p>",
     "spelIntro": "<p>Området under grafen roteras kring x-axeln. Bestäm volymen.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
@@ -66263,7 +66276,7 @@ window.BANKMATO2 = [
     "rättSvar": 5.86430629,
     "tolerans": 0.02,
     "självrättning": true,
-    "ledtrad": "<p>Varje tvärsnitt är en cirkelskiva med radien \\(y\\). Utveckla \\(\\left(x^2+1\\right)^2\\) innan du integrerar.</p>",
+    "ledtrad": "<p>Vad blir radien i kvadrat när du utvecklar den? Hur många termer ska integreras?</p>",
     "svarFormat": "numeriskt",
     "traningsniva": 2,
     "arbetsinsats": 2,
@@ -66305,7 +66318,7 @@ window.BANKMATO2 = [
       true
     ],
     "familjNyckel": "skivmetoden__rotationsvolymer",
-    "ledtrad": "<p>Tvärsnitten är brickor med ytterradien \\(2x\\) och innerradien \\(x\\). Volymen är \\(\\pi\\int(R^2-r^2)\\,dx\\).</p>",
+    "ledtrad": "<p>Vilken linje ligger längst från \\(x\\)-axeln? Hur stor area har ringen mellan de två cirklarna?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Området mellan \\(y=2x\\) och \\(y=x\\) för \\(0\\le x\\le2\\) roteras kring x-axeln.</p><div class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 284\" role=\"img\" aria-label=\"Området mellan y = 2x och y = x och kroppen som bildas när det roteras kring x-axeln.\" style=\"width:100%;max-width:380px;height:auto\"><rect x=\"1\" y=\"1\" width=\"378\" height=\"282\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><line x1=\"83.5\" y1=\"34\" x2=\"83.5\" y2=\"254\" stroke=\"#E4E3E6\"/><text x=\"83.5\" y=\"271\" text-anchor=\"middle\" font-size=\"12\" fill=\"#6B6670\">0</text><line x1=\"132.8\" y1=\"34\" x2=\"132.8\" y2=\"254\" stroke=\"#E4E3E6\"/><text x=\"132.8\" y=\"271\" text-anchor=\"middle\" font-size=\"12\" fill=\"#6B6670\">0,5</text><line x1=\"182.2\" y1=\"34\" x2=\"182.2\" y2=\"254\" stroke=\"#E4E3E6\"/><text x=\"182.2\" y=\"271\" text-anchor=\"middle\" font-size=\"12\" fill=\"#6B6670\">1</text><line x1=\"231.5\" y1=\"34\" x2=\"231.5\" y2=\"254\" stroke=\"#E4E3E6\"/><text x=\"231.5\" y=\"271\" text-anchor=\"middle\" font-size=\"12\" fill=\"#6B6670\">1,5</text><line x1=\"280.8\" y1=\"34\" x2=\"280.8\" y2=\"254\" stroke=\"#E4E3E6\"/><text x=\"280.8\" y=\"271\" text-anchor=\"middle\" font-size=\"12\" fill=\"#6B6670\">2</text><line x1=\"330.1\" y1=\"34\" x2=\"330.1\" y2=\"254\" stroke=\"#E4E3E6\"/><text x=\"330.1\" y=\"271\" text-anchor=\"middle\" font-size=\"12\" fill=\"#6B6670\">2,5</text><line x1=\"48\" y1=\"254.0\" x2=\"340\" y2=\"254.0\" stroke=\"#E4E3E6\"/><text x=\"41\" y=\"258.0\" text-anchor=\"end\" font-size=\"12\" fill=\"#6B6670\">−5</text><line x1=\"48\" y1=\"232.0\" x2=\"340\" y2=\"232.0\" stroke=\"#E4E3E6\"/><text x=\"41\" y=\"236.0\" text-anchor=\"end\" font-size=\"12\" fill=\"#6B6670\">−4</text><line x1=\"48\" y1=\"210.0\" x2=\"340\" y2=\"210.0\" stroke=\"#E4E3E6\"/><text x=\"41\" y=\"214.0\" text-anchor=\"end\" font-size=\"12\" fill=\"#6B6670\">−3</text><line x1=\"48\" y1=\"188.0\" x2=\"340\" y2=\"188.0\" stroke=\"#E4E3E6\"/><text x=\"41\" y=\"192.0\" text-anchor=\"end\" font-size=\"12\" fill=\"#6B6670\">−2</text><line x1=\"48\" y1=\"166.0\" x2=\"340\" y2=\"166.0\" stroke=\"#E4E3E6\"/><text x=\"41\" y=\"170.0\" text-anchor=\"end\" font-size=\"12\" fill=\"#6B6670\">−1</text><line x1=\"48\" y1=\"144.0\" x2=\"340\" y2=\"144.0\" stroke=\"#E4E3E6\"/><text x=\"41\" y=\"148.0\" text-anchor=\"end\" font-size=\"12\" fill=\"#6B6670\">0</text><line x1=\"48\" y1=\"122.0\" x2=\"340\" y2=\"122.0\" stroke=\"#E4E3E6\"/><text x=\"41\" y=\"126.0\" text-anchor=\"end\" font-size=\"12\" fill=\"#6B6670\">1</text><line x1=\"48\" y1=\"100.0\" x2=\"340\" y2=\"100.0\" stroke=\"#E4E3E6\"/><text x=\"41\" y=\"104.0\" text-anchor=\"end\" font-size=\"12\" fill=\"#6B6670\">2</text><line x1=\"48\" y1=\"78.0\" x2=\"340\" y2=\"78.0\" stroke=\"#E4E3E6\"/><text x=\"41\" y=\"82.0\" text-anchor=\"end\" font-size=\"12\" fill=\"#6B6670\">3</text><line x1=\"48\" y1=\"56.0\" x2=\"340\" y2=\"56.0\" stroke=\"#E4E3E6\"/><text x=\"41\" y=\"60.0\" text-anchor=\"end\" font-size=\"12\" fill=\"#6B6670\">4</text><line x1=\"48\" y1=\"34.0\" x2=\"340\" y2=\"34.0\" stroke=\"#E4E3E6\"/><text x=\"41\" y=\"38.0\" text-anchor=\"end\" font-size=\"12\" fill=\"#6B6670\">5</text><path d=\"M 83.5 144.0 84.5 143.6 85.5 143.1 86.5 142.7 87.5 142.2 88.4 141.8 89.4 141.4 90.4 140.9 91.4 140.5 92.4 140.0 93.4 139.6 94.4 139.2 95.4 138.7 96.3 138.3 97.3 137.8 98.3 137.4 99.3 137.0 100.3 136.5 101.3 136.1 102.3 135.6 103.2 135.2 104.2 134.8 105.2 134.3 106.2 133.9 107.2 133.4 108.2 133.0 109.2 132.6 110.1 132.1 111.1 131.7 112.1 131.2 113.1 130.8 114.1 130.4 115.1 129.9 116.1 129.5 117.1 129.0 118.0 128.6 119.0 128.2 120.0 127.7 121.0 127.3 122.0 126.8 123.0 126.4 124.0 126.0 124.9 125.5 125.9 125.1 126.9 124.6 127.9 124.2 128.9 123.8 129.9 123.3 130.9 122.9 131.9 122.4 132.8 122.0 133.8 121.6 134.8 121.1 135.8 120.7 136.8 120.2 137.8 119.8 138.8 119.4 139.7 118.9 140.7 118.5 141.7 118.0 142.7 117.6 143.7 117.2 144.7 116.7 145.7 116.3 146.6 115.8 147.6 115.4 148.6 115.0 149.6 114.5 150.6 114.1 151.6 113.6 152.6 113.2 153.6 112.8 154.5 112.3 155.5 111.9 156.5 111.4 157.5 111.0 158.5 110.6 159.5 110.1 160.5 109.7 161.4 109.2 162.4 108.8 163.4 108.4 164.4 107.9 165.4 107.5 166.4 107.0 167.4 106.6 168.4 106.2 169.3 105.7 170.3 105.3 171.3 104.8 172.3 104.4 173.3 104.0 174.3 103.5 175.3 103.1 176.2 102.6 177.2 102.2 178.2 101.8 179.2 101.3 180.2 100.9 181.2 100.4 182.2 100.0 183.1 99.6 184.1 99.1 185.1 98.7 186.1 98.2 187.1 97.8 188.1 97.4 189.1 96.9 190.1 96.5 191.0 96.0 192.0 95.6 193.0 95.2 194.0 94.7 195.0 94.3 196.0 93.8 197.0 93.4 197.9 93.0 198.9 92.5 199.9 92.1 200.9 91.6 201.9 91.2 202.9 90.8 203.9 90.3 204.9 89.9 205.8 89.4 206.8 89.0 207.8 88.6 208.8 88.1 209.8 87.7 210.8 87.2 211.8 86.8 212.7 86.4 213.7 85.9 214.7 85.5 215.7 85.0 216.7 84.6 217.7 84.2 218.7 83.7 219.6 83.3 220.6 82.8 221.6 82.4 222.6 82.0 223.6 81.5 224.6 81.1 225.6 80.6 226.6 80.2 227.5 79.8 228.5 79.3 229.5 78.9 230.5 78.4 231.5 78.0 232.5 77.6 233.5 77.1 234.4 76.7 235.4 76.2 236.4 75.8 237.4 75.4 238.4 74.9 239.4 74.5 240.4 74.0 241.4 73.6 242.3 73.2 243.3 72.7 244.3 72.3 245.3 71.8 246.3 71.4 247.3 71.0 248.3 70.5 249.2 70.1 250.2 69.6 251.2 69.2 252.2 68.8 253.2 68.3 254.2 67.9 255.2 67.4 256.1 67.0 257.1 66.6 258.1 66.1 259.1 65.7 260.1 65.2 261.1 64.8 262.1 64.4 263.1 63.9 264.0 63.5 265.0 63.0 266.0 62.6 267.0 62.2 268.0 61.7 269.0 61.3 270.0 60.8 270.9 60.4 271.9 60.0 272.9 59.5 273.9 59.1 274.9 58.6 275.9 58.2 276.9 57.8 277.9 57.3 278.8 56.9 279.8 56.4 280.8 56.0 280.8 100.0 279.8 100.2 278.8 100.4 277.9 100.7 276.9 100.9 275.9 101.1 274.9 101.3 273.9 101.5 272.9 101.8 271.9 102.0 270.9 102.2 270.0 102.4 269.0 102.6 268.0 102.9 267.0 103.1 266.0 103.3 265.0 103.5 264.0 103.7 263.1 104.0 262.1 104.2 261.1 104.4 260.1 104.6 259.1 104.8 258.1 105.1 257.1 105.3 256.1 105.5 255.2 105.7 254.2 105.9 253.2 106.2 252.2 106.4 251.2 106.6 250.2 106.8 249.2 107.0 248.3 107.3 247.3 107.5 246.3 107.7 245.3 107.9 244.3 108.1 243.3 108.4 242.3 108.6 241.4 108.8 240.4 109.0 239.4 109.2 238.4 109.5 237.4 109.7 236.4 109.9 235.4 110.1 234.4 110.3 233.5 110.6 232.5 110.8 231.5 111.0 230.5 111.2 229.5 111.4 228.5 111.7 227.5 111.9 226.6 112.1 225.6 112.3 224.6 112.5 223.6 112.8 222.6 113.0 221.6 113.2 220.6 113.4 219.6 113.6 218.7 113.9 217.7 114.1 216.7 114.3 215.7 114.5 214.7 114.7 213.7 115.0 212.7 115.2 211.8 115.4 210.8 115.6 209.8 115.8 208.8 116.1 207.8 116.3 206.8 116.5 205.8 116.7 204.9 116.9 203.9 117.2 202.9 117.4 201.9 117.6 200.9 117.8 199.9 118.0 198.9 118.3 197.9 118.5 197.0 118.7 196.0 118.9 195.0 119.1 194.0 119.4 193.0 119.6 192.0 119.8 191.0 120.0 190.1 120.2 189.1 120.5 188.1 120.7 187.1 120.9 186.1 121.1 185.1 121.3 184.1 121.6 183.1 121.8 182.2 122.0 181.2 122.2 180.2 122.4 179.2 122.7 178.2 122.9 177.2 123.1 176.2 123.3 175.3 123.5 174.3 123.8 173.3 124.0 172.3 124.2 171.3 124.4 170.3 124.6 169.3 124.9 168.4 125.1 167.4 125.3 166.4 125.5 165.4 125.7 164.4 126.0 163.4 126.2 162.4 126.4 161.4 126.6 160.5 126.8 159.5 127.1 158.5 127.3 157.5 127.5 156.5 127.7 155.5 127.9 154.5 128.2 153.6 128.4 152.6 128.6 151.6 128.8 150.6 129.0 149.6 129.3 148.6 129.5 147.6 129.7 146.6 129.9 145.7 130.1 144.7 130.4 143.7 130.6 142.7 130.8 141.7 131.0 140.7 131.2 139.7 131.5 138.8 131.7 137.8 131.9 136.8 132.1 135.8 132.3 134.8 132.6 133.8 132.8 132.8 133.0 131.9 133.2 130.9 133.4 129.9 133.7 128.9 133.9 127.9 134.1 126.9 134.3 125.9 134.5 124.9 134.8 124.0 135.0 123.0 135.2 122.0 135.4 121.0 135.6 120.0 135.9 119.0 136.1 118.0 136.3 117.1 136.5 116.1 136.7 115.1 137.0 114.1 137.2 113.1 137.4 112.1 137.6 111.1 137.8 110.1 138.1 109.2 138.3 108.2 138.5 107.2 138.7 106.2 138.9 105.2 139.2 104.2 139.4 103.2 139.6 102.3 139.8 101.3 140.0 100.3 140.3 99.3 140.5 98.3 140.7 97.3 140.9 96.3 141.1 95.4 141.4 94.4 141.6 93.4 141.8 92.4 142.0 91.4 142.2 90.4 142.5 89.4 142.7 88.4 142.9 87.5 143.1 86.5 143.3 85.5 143.6 84.5 143.8 83.5 144.0 Z\" fill=\"#2D70B3\" fill-opacity=\"0.22\"/><path d=\"M 83.5 144.0 84.5 144.4 85.5 144.9 86.5 145.3 87.5 145.8 88.4 146.2 89.4 146.6 90.4 147.1 91.4 147.5 92.4 148.0 93.4 148.4 94.4 148.8 95.4 149.3 96.3 149.7 97.3 150.2 98.3 150.6 99.3 151.0 100.3 151.5 101.3 151.9 102.3 152.4 103.2 152.8 104.2 153.2 105.2 153.7 106.2 154.1 107.2 154.6 108.2 155.0 109.2 155.4 110.1 155.9 111.1 156.3 112.1 156.8 113.1 157.2 114.1 157.6 115.1 158.1 116.1 158.5 117.1 159.0 118.0 159.4 119.0 159.8 120.0 160.3 121.0 160.7 122.0 161.2 123.0 161.6 124.0 162.0 124.9 162.5 125.9 162.9 126.9 163.4 127.9 163.8 128.9 164.2 129.9 164.7 130.9 165.1 131.9 165.6 132.8 166.0 133.8 166.4 134.8 166.9 135.8 167.3 136.8 167.8 137.8 168.2 138.8 168.6 139.7 169.1 140.7 169.5 141.7 170.0 142.7 170.4 143.7 170.8 144.7 171.3 145.7 171.7 146.6 172.2 147.6 172.6 148.6 173.0 149.6 173.5 150.6 173.9 151.6 174.4 152.6 174.8 153.6 175.2 154.5 175.7 155.5 176.1 156.5 176.6 157.5 177.0 158.5 177.4 159.5 177.9 160.5 178.3 161.4 178.8 162.4 179.2 163.4 179.6 164.4 180.1 165.4 180.5 166.4 181.0 167.4 181.4 168.4 181.8 169.3 182.3 170.3 182.7 171.3 183.2 172.3 183.6 173.3 184.0 174.3 184.5 175.3 184.9 176.2 185.4 177.2 185.8 178.2 186.2 179.2 186.7 180.2 187.1 181.2 187.6 182.2 188.0 183.1 188.4 184.1 188.9 185.1 189.3 186.1 189.8 187.1 190.2 188.1 190.6 189.1 191.1 190.1 191.5 191.0 192.0 192.0 192.4 193.0 192.8 194.0 193.3 195.0 193.7 196.0 194.2 197.0 194.6 197.9 195.0 198.9 195.5 199.9 195.9 200.9 196.4 201.9 196.8 202.9 197.2 203.9 197.7 204.9 198.1 205.8 198.6 206.8 199.0 207.8 199.4 208.8 199.9 209.8 200.3 210.8 200.8 211.8 201.2 212.7 201.6 213.7 202.1 214.7 202.5 215.7 203.0 216.7 203.4 217.7 203.8 218.7 204.3 219.6 204.7 220.6 205.2 221.6 205.6 222.6 206.0 223.6 206.5 224.6 206.9 225.6 207.4 226.6 207.8 227.5 208.2 228.5 208.7 229.5 209.1 230.5 209.6 231.5 210.0 232.5 210.4 233.5 210.9 234.4 211.3 235.4 211.8 236.4 212.2 237.4 212.6 238.4 213.1 239.4 213.5 240.4 214.0 241.4 214.4 242.3 214.8 243.3 215.3 244.3 215.7 245.3 216.2 246.3 216.6 247.3 217.0 248.3 217.5 249.2 217.9 250.2 218.4 251.2 218.8 252.2 219.2 253.2 219.7 254.2 220.1 255.2 220.6 256.1 221.0 257.1 221.4 258.1 221.9 259.1 222.3 260.1 222.8 261.1 223.2 262.1 223.6 263.1 224.1 264.0 224.5 265.0 225.0 266.0 225.4 267.0 225.8 268.0 226.3 269.0 226.7 270.0 227.2 270.9 227.6 271.9 228.0 272.9 228.5 273.9 228.9 274.9 229.4 275.9 229.8 276.9 230.2 277.9 230.7 278.8 231.1 279.8 231.6 280.8 232.0 280.8 188.0 279.8 187.8 278.8 187.6 277.9 187.3 276.9 187.1 275.9 186.9 274.9 186.7 273.9 186.5 272.9 186.2 271.9 186.0 270.9 185.8 270.0 185.6 269.0 185.4 268.0 185.1 267.0 184.9 266.0 184.7 265.0 184.5 264.0 184.3 263.1 184.0 262.1 183.8 261.1 183.6 260.1 183.4 259.1 183.2 258.1 182.9 257.1 182.7 256.1 182.5 255.2 182.3 254.2 182.1 253.2 181.8 252.2 181.6 251.2 181.4 250.2 181.2 249.2 181.0 248.3 180.7 247.3 180.5 246.3 180.3 245.3 180.1 244.3 179.9 243.3 179.6 242.3 179.4 241.4 179.2 240.4 179.0 239.4 178.8 238.4 178.5 237.4 178.3 236.4 178.1 235.4 177.9 234.4 177.7 233.5 177.4 232.5 177.2 231.5 177.0 230.5 176.8 229.5 176.6 228.5 176.3 227.5 176.1 226.6 175.9 225.6 175.7 224.6 175.5 223.6 175.2 222.6 175.0 221.6 174.8 220.6 174.6 219.6 174.4 218.7 174.1 217.7 173.9 216.7 173.7 215.7 173.5 214.7 173.3 213.7 173.0 212.7 172.8 211.8 172.6 210.8 172.4 209.8 172.2 208.8 171.9 207.8 171.7 206.8 171.5 205.8 171.3 204.9 171.1 203.9 170.8 202.9 170.6 201.9 170.4 200.9 170.2 199.9 170.0 198.9 169.7 197.9 169.5 197.0 169.3 196.0 169.1 195.0 168.9 194.0 168.6 193.0 168.4 192.0 168.2 191.0 168.0 190.1 167.8 189.1 167.5 188.1 167.3 187.1 167.1 186.1 166.9 185.1 166.7 184.1 166.4 183.1 166.2 182.2 166.0 181.2 165.8 180.2 165.6 179.2 165.3 178.2 165.1 177.2 164.9 176.2 164.7 175.3 164.5 174.3 164.2 173.3 164.0 172.3 163.8 171.3 163.6 170.3 163.4 169.3 163.1 168.4 162.9 167.4 162.7 166.4 162.5 165.4 162.3 164.4 162.0 163.4 161.8 162.4 161.6 161.4 161.4 160.5 161.2 159.5 160.9 158.5 160.7 157.5 160.5 156.5 160.3 155.5 160.1 154.5 159.8 153.6 159.6 152.6 159.4 151.6 159.2 150.6 159.0 149.6 158.7 148.6 158.5 147.6 158.3 146.6 158.1 145.7 157.9 144.7 157.6 143.7 157.4 142.7 157.2 141.7 157.0 140.7 156.8 139.7 156.5 138.8 156.3 137.8 156.1 136.8 155.9 135.8 155.7 134.8 155.4 133.8 155.2 132.8 155.0 131.9 154.8 130.9 154.6 129.9 154.3 128.9 154.1 127.9 153.9 126.9 153.7 125.9 153.5 124.9 153.2 124.0 153.0 123.0 152.8 122.0 152.6 121.0 152.4 120.0 152.1 119.0 151.9 118.0 151.7 117.1 151.5 116.1 151.3 115.1 151.0 114.1 150.8 113.1 150.6 112.1 150.4 111.1 150.2 110.1 149.9 109.2 149.7 108.2 149.5 107.2 149.3 106.2 149.1 105.2 148.8 104.2 148.6 103.2 148.4 102.3 148.2 101.3 148.0 100.3 147.7 99.3 147.5 98.3 147.3 97.3 147.1 96.3 146.9 95.4 146.6 94.4 146.4 93.4 146.2 92.4 146.0 91.4 145.8 90.4 145.5 89.4 145.3 88.4 145.1 87.5 144.9 86.5 144.7 85.5 144.4 84.5 144.2 83.5 144.0 Z\" fill=\"#2D70B3\" fill-opacity=\"0.09\"/><line x1=\"48\" y1=\"144.0\" x2=\"340\" y2=\"144.0\" stroke=\"#2B2527\" stroke-width=\"1.5\"/><text x=\"366\" y=\"148.0\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" fill=\"#2B2527\">x</text><path d=\"M 353 133.0 a 5 11 0 1 0 5 15\" fill=\"none\" stroke=\"#6B6670\" stroke-width=\"1.8\"/><path d=\"M 361 143.0 l -6.5 2 l 5 6 Z\" fill=\"#6B6670\"/><line x1=\"83.5\" y1=\"34\" x2=\"83.5\" y2=\"254\" stroke=\"#2B2527\" stroke-width=\"1.5\"/><text x=\"83.5\" y=\"22\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" fill=\"#2B2527\">y</text><ellipse cx=\"149.3\" cy=\"144.0\" rx=\"5.0\" ry=\"29.3\" fill=\"none\" stroke=\"#8E8993\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><ellipse cx=\"215.0\" cy=\"144.0\" rx=\"10.0\" ry=\"58.7\" fill=\"none\" stroke=\"#8E8993\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><path d=\"M 83.5 144.0 84.5 144.4 85.5 144.9 86.5 145.3 87.5 145.8 88.4 146.2 89.4 146.6 90.4 147.1 91.4 147.5 92.4 148.0 93.4 148.4 94.4 148.8 95.4 149.3 96.3 149.7 97.3 150.2 98.3 150.6 99.3 151.0 100.3 151.5 101.3 151.9 102.3 152.4 103.2 152.8 104.2 153.2 105.2 153.7 106.2 154.1 107.2 154.6 108.2 155.0 109.2 155.4 110.1 155.9 111.1 156.3 112.1 156.8 113.1 157.2 114.1 157.6 115.1 158.1 116.1 158.5 117.1 159.0 118.0 159.4 119.0 159.8 120.0 160.3 121.0 160.7 122.0 161.2 123.0 161.6 124.0 162.0 124.9 162.5 125.9 162.9 126.9 163.4 127.9 163.8 128.9 164.2 129.9 164.7 130.9 165.1 131.9 165.6 132.8 166.0 133.8 166.4 134.8 166.9 135.8 167.3 136.8 167.8 137.8 168.2 138.8 168.6 139.7 169.1 140.7 169.5 141.7 170.0 142.7 170.4 143.7 170.8 144.7 171.3 145.7 171.7 146.6 172.2 147.6 172.6 148.6 173.0 149.6 173.5 150.6 173.9 151.6 174.4 152.6 174.8 153.6 175.2 154.5 175.7 155.5 176.1 156.5 176.6 157.5 177.0 158.5 177.4 159.5 177.9 160.5 178.3 161.4 178.8 162.4 179.2 163.4 179.6 164.4 180.1 165.4 180.5 166.4 181.0 167.4 181.4 168.4 181.8 169.3 182.3 170.3 182.7 171.3 183.2 172.3 183.6 173.3 184.0 174.3 184.5 175.3 184.9 176.2 185.4 177.2 185.8 178.2 186.2 179.2 186.7 180.2 187.1 181.2 187.6 182.2 188.0 183.1 188.4 184.1 188.9 185.1 189.3 186.1 189.8 187.1 190.2 188.1 190.6 189.1 191.1 190.1 191.5 191.0 192.0 192.0 192.4 193.0 192.8 194.0 193.3 195.0 193.7 196.0 194.2 197.0 194.6 197.9 195.0 198.9 195.5 199.9 195.9 200.9 196.4 201.9 196.8 202.9 197.2 203.9 197.7 204.9 198.1 205.8 198.6 206.8 199.0 207.8 199.4 208.8 199.9 209.8 200.3 210.8 200.8 211.8 201.2 212.7 201.6 213.7 202.1 214.7 202.5 215.7 203.0 216.7 203.4 217.7 203.8 218.7 204.3 219.6 204.7 220.6 205.2 221.6 205.6 222.6 206.0 223.6 206.5 224.6 206.9 225.6 207.4 226.6 207.8 227.5 208.2 228.5 208.7 229.5 209.1 230.5 209.6 231.5 210.0 232.5 210.4 233.5 210.9 234.4 211.3 235.4 211.8 236.4 212.2 237.4 212.6 238.4 213.1 239.4 213.5 240.4 214.0 241.4 214.4 242.3 214.8 243.3 215.3 244.3 215.7 245.3 216.2 246.3 216.6 247.3 217.0 248.3 217.5 249.2 217.9 250.2 218.4 251.2 218.8 252.2 219.2 253.2 219.7 254.2 220.1 255.2 220.6 256.1 221.0 257.1 221.4 258.1 221.9 259.1 222.3 260.1 222.8 261.1 223.2 262.1 223.6 263.1 224.1 264.0 224.5 265.0 225.0 266.0 225.4 267.0 225.8 268.0 226.3 269.0 226.7 270.0 227.2 270.9 227.6 271.9 228.0 272.9 228.5 273.9 228.9 274.9 229.4 275.9 229.8 276.9 230.2 277.9 230.7 278.8 231.1 279.8 231.6 280.8 232.0\" fill=\"none\" stroke=\"#2D70B3\" stroke-width=\"1.5\" stroke-dasharray=\"6 4\"/><ellipse cx=\"280.8\" cy=\"144.0\" rx=\"15.0\" ry=\"88.0\" fill=\"none\" stroke=\"#2D70B3\" stroke-width=\"1.6\"/><path d=\"M 83.5 144.0 84.5 143.6 85.5 143.1 86.5 142.7 87.5 142.2 88.4 141.8 89.4 141.4 90.4 140.9 91.4 140.5 92.4 140.0 93.4 139.6 94.4 139.2 95.4 138.7 96.3 138.3 97.3 137.8 98.3 137.4 99.3 137.0 100.3 136.5 101.3 136.1 102.3 135.6 103.2 135.2 104.2 134.8 105.2 134.3 106.2 133.9 107.2 133.4 108.2 133.0 109.2 132.6 110.1 132.1 111.1 131.7 112.1 131.2 113.1 130.8 114.1 130.4 115.1 129.9 116.1 129.5 117.1 129.0 118.0 128.6 119.0 128.2 120.0 127.7 121.0 127.3 122.0 126.8 123.0 126.4 124.0 126.0 124.9 125.5 125.9 125.1 126.9 124.6 127.9 124.2 128.9 123.8 129.9 123.3 130.9 122.9 131.9 122.4 132.8 122.0 133.8 121.6 134.8 121.1 135.8 120.7 136.8 120.2 137.8 119.8 138.8 119.4 139.7 118.9 140.7 118.5 141.7 118.0 142.7 117.6 143.7 117.2 144.7 116.7 145.7 116.3 146.6 115.8 147.6 115.4 148.6 115.0 149.6 114.5 150.6 114.1 151.6 113.6 152.6 113.2 153.6 112.8 154.5 112.3 155.5 111.9 156.5 111.4 157.5 111.0 158.5 110.6 159.5 110.1 160.5 109.7 161.4 109.2 162.4 108.8 163.4 108.4 164.4 107.9 165.4 107.5 166.4 107.0 167.4 106.6 168.4 106.2 169.3 105.7 170.3 105.3 171.3 104.8 172.3 104.4 173.3 104.0 174.3 103.5 175.3 103.1 176.2 102.6 177.2 102.2 178.2 101.8 179.2 101.3 180.2 100.9 181.2 100.4 182.2 100.0 183.1 99.6 184.1 99.1 185.1 98.7 186.1 98.2 187.1 97.8 188.1 97.4 189.1 96.9 190.1 96.5 191.0 96.0 192.0 95.6 193.0 95.2 194.0 94.7 195.0 94.3 196.0 93.8 197.0 93.4 197.9 93.0 198.9 92.5 199.9 92.1 200.9 91.6 201.9 91.2 202.9 90.8 203.9 90.3 204.9 89.9 205.8 89.4 206.8 89.0 207.8 88.6 208.8 88.1 209.8 87.7 210.8 87.2 211.8 86.8 212.7 86.4 213.7 85.9 214.7 85.5 215.7 85.0 216.7 84.6 217.7 84.2 218.7 83.7 219.6 83.3 220.6 82.8 221.6 82.4 222.6 82.0 223.6 81.5 224.6 81.1 225.6 80.6 226.6 80.2 227.5 79.8 228.5 79.3 229.5 78.9 230.5 78.4 231.5 78.0 232.5 77.6 233.5 77.1 234.4 76.7 235.4 76.2 236.4 75.8 237.4 75.4 238.4 74.9 239.4 74.5 240.4 74.0 241.4 73.6 242.3 73.2 243.3 72.7 244.3 72.3 245.3 71.8 246.3 71.4 247.3 71.0 248.3 70.5 249.2 70.1 250.2 69.6 251.2 69.2 252.2 68.8 253.2 68.3 254.2 67.9 255.2 67.4 256.1 67.0 257.1 66.6 258.1 66.1 259.1 65.7 260.1 65.2 261.1 64.8 262.1 64.4 263.1 63.9 264.0 63.5 265.0 63.0 266.0 62.6 267.0 62.2 268.0 61.7 269.0 61.3 270.0 60.8 270.9 60.4 271.9 60.0 272.9 59.5 273.9 59.1 274.9 58.6 275.9 58.2 276.9 57.8 277.9 57.3 278.8 56.9 279.8 56.4 280.8 56.0\" fill=\"none\" stroke=\"#2D70B3\" stroke-width=\"2.5\"/><path d=\"M 83.5 144.0 84.5 144.2 85.5 144.4 86.5 144.7 87.5 144.9 88.4 145.1 89.4 145.3 90.4 145.5 91.4 145.8 92.4 146.0 93.4 146.2 94.4 146.4 95.4 146.6 96.3 146.9 97.3 147.1 98.3 147.3 99.3 147.5 100.3 147.7 101.3 148.0 102.3 148.2 103.2 148.4 104.2 148.6 105.2 148.8 106.2 149.1 107.2 149.3 108.2 149.5 109.2 149.7 110.1 149.9 111.1 150.2 112.1 150.4 113.1 150.6 114.1 150.8 115.1 151.0 116.1 151.3 117.1 151.5 118.0 151.7 119.0 151.9 120.0 152.1 121.0 152.4 122.0 152.6 123.0 152.8 124.0 153.0 124.9 153.2 125.9 153.5 126.9 153.7 127.9 153.9 128.9 154.1 129.9 154.3 130.9 154.6 131.9 154.8 132.8 155.0 133.8 155.2 134.8 155.4 135.8 155.7 136.8 155.9 137.8 156.1 138.8 156.3 139.7 156.5 140.7 156.8 141.7 157.0 142.7 157.2 143.7 157.4 144.7 157.6 145.7 157.9 146.6 158.1 147.6 158.3 148.6 158.5 149.6 158.7 150.6 159.0 151.6 159.2 152.6 159.4 153.6 159.6 154.5 159.8 155.5 160.1 156.5 160.3 157.5 160.5 158.5 160.7 159.5 160.9 160.5 161.2 161.4 161.4 162.4 161.6 163.4 161.8 164.4 162.0 165.4 162.3 166.4 162.5 167.4 162.7 168.4 162.9 169.3 163.1 170.3 163.4 171.3 163.6 172.3 163.8 173.3 164.0 174.3 164.2 175.3 164.5 176.2 164.7 177.2 164.9 178.2 165.1 179.2 165.3 180.2 165.6 181.2 165.8 182.2 166.0 183.1 166.2 184.1 166.4 185.1 166.7 186.1 166.9 187.1 167.1 188.1 167.3 189.1 167.5 190.1 167.8 191.0 168.0 192.0 168.2 193.0 168.4 194.0 168.6 195.0 168.9 196.0 169.1 197.0 169.3 197.9 169.5 198.9 169.7 199.9 170.0 200.9 170.2 201.9 170.4 202.9 170.6 203.9 170.8 204.9 171.1 205.8 171.3 206.8 171.5 207.8 171.7 208.8 171.9 209.8 172.2 210.8 172.4 211.8 172.6 212.7 172.8 213.7 173.0 214.7 173.3 215.7 173.5 216.7 173.7 217.7 173.9 218.7 174.1 219.6 174.4 220.6 174.6 221.6 174.8 222.6 175.0 223.6 175.2 224.6 175.5 225.6 175.7 226.6 175.9 227.5 176.1 228.5 176.3 229.5 176.6 230.5 176.8 231.5 177.0 232.5 177.2 233.5 177.4 234.4 177.7 235.4 177.9 236.4 178.1 237.4 178.3 238.4 178.5 239.4 178.8 240.4 179.0 241.4 179.2 242.3 179.4 243.3 179.6 244.3 179.9 245.3 180.1 246.3 180.3 247.3 180.5 248.3 180.7 249.2 181.0 250.2 181.2 251.2 181.4 252.2 181.6 253.2 181.8 254.2 182.1 255.2 182.3 256.1 182.5 257.1 182.7 258.1 182.9 259.1 183.2 260.1 183.4 261.1 183.6 262.1 183.8 263.1 184.0 264.0 184.3 265.0 184.5 266.0 184.7 267.0 184.9 268.0 185.1 269.0 185.4 270.0 185.6 270.9 185.8 271.9 186.0 272.9 186.2 273.9 186.5 274.9 186.7 275.9 186.9 276.9 187.1 277.9 187.3 278.8 187.6 279.8 187.8 280.8 188.0\" fill=\"none\" stroke=\"#C74440\" stroke-width=\"1.5\" stroke-dasharray=\"6 4\"/><ellipse cx=\"280.8\" cy=\"144.0\" rx=\"7.5\" ry=\"44.0\" fill=\"none\" stroke=\"#C74440\" stroke-width=\"1.6\"/><path d=\"M 83.5 144.0 84.5 143.8 85.5 143.6 86.5 143.3 87.5 143.1 88.4 142.9 89.4 142.7 90.4 142.5 91.4 142.2 92.4 142.0 93.4 141.8 94.4 141.6 95.4 141.4 96.3 141.1 97.3 140.9 98.3 140.7 99.3 140.5 100.3 140.3 101.3 140.0 102.3 139.8 103.2 139.6 104.2 139.4 105.2 139.2 106.2 138.9 107.2 138.7 108.2 138.5 109.2 138.3 110.1 138.1 111.1 137.8 112.1 137.6 113.1 137.4 114.1 137.2 115.1 137.0 116.1 136.7 117.1 136.5 118.0 136.3 119.0 136.1 120.0 135.9 121.0 135.6 122.0 135.4 123.0 135.2 124.0 135.0 124.9 134.8 125.9 134.5 126.9 134.3 127.9 134.1 128.9 133.9 129.9 133.7 130.9 133.4 131.9 133.2 132.8 133.0 133.8 132.8 134.8 132.6 135.8 132.3 136.8 132.1 137.8 131.9 138.8 131.7 139.7 131.5 140.7 131.2 141.7 131.0 142.7 130.8 143.7 130.6 144.7 130.4 145.7 130.1 146.6 129.9 147.6 129.7 148.6 129.5 149.6 129.3 150.6 129.0 151.6 128.8 152.6 128.6 153.6 128.4 154.5 128.2 155.5 127.9 156.5 127.7 157.5 127.5 158.5 127.3 159.5 127.1 160.5 126.8 161.4 126.6 162.4 126.4 163.4 126.2 164.4 126.0 165.4 125.7 166.4 125.5 167.4 125.3 168.4 125.1 169.3 124.9 170.3 124.6 171.3 124.4 172.3 124.2 173.3 124.0 174.3 123.8 175.3 123.5 176.2 123.3 177.2 123.1 178.2 122.9 179.2 122.7 180.2 122.4 181.2 122.2 182.2 122.0 183.1 121.8 184.1 121.6 185.1 121.3 186.1 121.1 187.1 120.9 188.1 120.7 189.1 120.5 190.1 120.2 191.0 120.0 192.0 119.8 193.0 119.6 194.0 119.4 195.0 119.1 196.0 118.9 197.0 118.7 197.9 118.5 198.9 118.3 199.9 118.0 200.9 117.8 201.9 117.6 202.9 117.4 203.9 117.2 204.9 116.9 205.8 116.7 206.8 116.5 207.8 116.3 208.8 116.1 209.8 115.8 210.8 115.6 211.8 115.4 212.7 115.2 213.7 115.0 214.7 114.7 215.7 114.5 216.7 114.3 217.7 114.1 218.7 113.9 219.6 113.6 220.6 113.4 221.6 113.2 222.6 113.0 223.6 112.8 224.6 112.5 225.6 112.3 226.6 112.1 227.5 111.9 228.5 111.7 229.5 111.4 230.5 111.2 231.5 111.0 232.5 110.8 233.5 110.6 234.4 110.3 235.4 110.1 236.4 109.9 237.4 109.7 238.4 109.5 239.4 109.2 240.4 109.0 241.4 108.8 242.3 108.6 243.3 108.4 244.3 108.1 245.3 107.9 246.3 107.7 247.3 107.5 248.3 107.3 249.2 107.0 250.2 106.8 251.2 106.6 252.2 106.4 253.2 106.2 254.2 105.9 255.2 105.7 256.1 105.5 257.1 105.3 258.1 105.1 259.1 104.8 260.1 104.6 261.1 104.4 262.1 104.2 263.1 104.0 264.0 103.7 265.0 103.5 266.0 103.3 267.0 103.1 268.0 102.9 269.0 102.6 270.0 102.4 270.9 102.2 271.9 102.0 272.9 101.8 273.9 101.5 274.9 101.3 275.9 101.1 276.9 100.9 277.9 100.7 278.8 100.4 279.8 100.2 280.8 100.0\" fill=\"none\" stroke=\"#C74440\" stroke-width=\"2.5\"/><text paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" x=\"172.3\" y=\"92.4\" text-anchor=\"end\" font-size=\"13\" fill=\"#2D70B3\">y = 2x</text><text paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" x=\"221.6\" y=\"134.1\" text-anchor=\"middle\" font-size=\"13\" fill=\"#C74440\">y = x</text></svg></div>",
     "spelDelar": [
@@ -66439,7 +66452,7 @@ window.BANKMATO2 = [
     "rättSvar": 125.66370614,
     "tolerans": 0.5,
     "självrättning": true,
-    "ledtrad": "<p>Tvärsnitten är brickor med ytterradien \\(3\\) och innerradien \\(1\\). Volymen är \\(\\pi\\int(R^2-r^2)\\,dx\\).</p>",
+    "ledtrad": "<p>Hur ser tvärsnittet ut? Ändras det längs \\(x\\)-axeln?</p>",
     "svarFormat": "numeriskt",
     "traningsniva": 3,
     "arbetsinsats": 2,
@@ -66501,7 +66514,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "skivmetoden__rotationsvolymer",
-    "ledtrad": "<p>Tvärsnitten vinkelrätt mot y-axeln är brickor med radierna \\(3\\pm\\sqrt{1-y^2}\\). Integralen av \\(\\sqrt{1-y^2}\\) kan tolkas som en halvcirkels area.</p>",
+    "ledtrad": "<p>Hur långt från \\(y\\)-axeln ligger cirkelns inre och yttre kant på höjden \\(y\\)? Vilken känd area ger integralen?</p>",
     "traningsniva": 5,
     "arbetsinsats": 3,
     "omrTidigare": [
@@ -66583,7 +66596,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "skivmetoden__rotationsvolymer",
-    "ledtrad": "<p>Varje tvärsnitt är en cirkelskiva med radien \\(y\\). Volymen är \\(\\pi\\int_a^by^2\\,dx\\).</p>",
+    "ledtrad": "<p>Vad är radien i kvadrat i varje fall? Vilken av dem blir enklast att integrera?</p>",
     "spelIntro": "<p>Bestäm volymen när området under kurvan roterar ett varv kring x-axeln.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
@@ -66614,7 +66627,7 @@ window.BANKMATO2 = [
     "rättSvar": 4.9348022,
     "tolerans": 0.02,
     "självrättning": true,
-    "ledtrad": "<p>Varje tvärsnitt är en cirkelskiva med radien \\(y\\). Volymen är \\(\\pi\\int_a^by^2\\,dx\\). Skriv \\(\\sin^2x\\) med formeln för dubbla vinkeln.</p>",
+    "ledtrad": "<p>Vad blir radien i kvadrat? Hur kan \\(\\sin^2x\\) skrivas så att det går att integrera?</p>",
     "svarFormat": "numeriskt",
     "traningsniva": 3,
     "arbetsinsats": 2,
@@ -66676,7 +66689,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "familjNyckel": "skivmetoden__rotationsvolymer",
-    "ledtrad": "<p>Varje tvärsnitt är en cirkelskiva med radien \\(y\\). Volymen är \\(\\pi\\int_a^by^2\\,dx\\). Integralen beräknas numeriskt.</p>",
+    "ledtrad": "<p>Vilken radie har tvärsnittet vid \\(x\\)? Vilket hjälpmedel kan beräkna integralen?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -66738,7 +66751,7 @@ window.BANKMATO2 = [
     "rättSvar": 6,
     "tolerans": 0.02,
     "självrättning": true,
-    "ledtrad": "<p>Varje tvärsnitt är en cirkelskiva med radien \\(y\\). Volymen är \\(\\pi\\int_a^by^2\\,dx\\). Beräkna volymen uttryckt i k och sätt den lika med \\(12\\pi\\).</p>",
+    "ledtrad": "<p>Vad blir volymen med \\(k\\) kvar? Vilken av ekvationens lösningar är tillåten?</p>",
     "svarFormat": "numeriskt",
     "traningsniva": 2,
     "arbetsinsats": 2,
@@ -66769,7 +66782,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "uttryck",
     "familjNyckel": "skivmetoden__rotationsvolymer",
-    "ledtrad": "<p>Tvärsnitten är brickor med ytterradien \\(2\\) och innerradien \\(x^2\\). Volymen är \\(\\pi\\int(R^2-r^2)\\,dx\\).</p>",
+    "ledtrad": "<p>Vilken kurva ger den yttre radien? Vad blir skillnaden mellan radierna i kvadrat?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -66920,7 +66933,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "uttryck",
     "familjNyckel": "skivmetoden__rotationsvolymer",
-    "ledtrad": "<p>Varje tvärsnitt är en cirkelskiva med radien \\(y\\). Volymen är \\(\\pi\\int_a^by^2\\,dx\\).</p>",
+    "ledtrad": "<p>Vilken form har kroppen? Vad blir \\((2-x)^2\\) när du utvecklar det?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -66983,7 +66996,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "familjNyckel": "skivmetoden__rotationsvolymer",
-    "ledtrad": "<p>Bestäm skärningspunkten numeriskt. Tvärsnitten är brickor med radierna \\(e^{-x}\\) och \\(0{,}2x\\). Integralen beräknas numeriskt.</p>",
+    "ledtrad": "<p>Var skär kurvorna varandra? Vilken av dem ger den yttre radien?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -67076,7 +67089,7 @@ window.BANKMATO2 = [
     "rättSvar": 2,
     "tolerans": 0.02,
     "självrättning": true,
-    "ledtrad": "<p>Varje tvärsnitt är en cirkelskiva med radien \\(y\\). Volymen är \\(\\pi\\int_a^by^2\\,dx\\). Beräkna volymen uttryckt i a och sätt den lika med \\(32\\pi\\).</p>",
+    "ledtrad": "<p>Vad blir \\(a\\sqrt x\\) i kvadrat? Vilken ekvation får du för \\(a\\)?</p>",
     "svarFormat": "numeriskt",
     "traningsniva": 2,
     "arbetsinsats": 2,
@@ -67231,7 +67244,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "uttryck",
     "familjNyckel": "skivmetoden__rotationsvolymer",
-    "ledtrad": "<p>Varje tvärsnitt är en cirkelskiva med radien \\(y\\). Utveckla \\(\\left(\\frac x2+1\\right)^2\\) innan du integrerar.</p>",
+    "ledtrad": "<p>Vad blir radien i kvadrat när du utvecklar den? Vilka är gränserna?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -67356,7 +67369,7 @@ window.BANKMATO2 = [
       "begrepp"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Kvadrera \\(y\\) innan du integrerar.</p>",
+    "ledtrad": "<p>Vilken radie har tvärsnittet vid \\(x\\)? Vad blir den i kvadrat?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -67422,7 +67435,7 @@ window.BANKMATO2 = [
       "begrepp"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>En primitiv funktion till \\(\\frac1{x^2}\\) är \\(-\\frac1x\\).</p>",
+    "ledtrad": "<p>Vad blir \\(\\frac1x\\) i kvadrat? Vilken funktion har det som derivata?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -67518,7 +67531,7 @@ window.BANKMATO2 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Rita området och tänk dig att det snurrar runt x-axeln.</p>",
+    "ledtrad": "<p>Vad händer med linjen när den snurrar runt \\(x\\)-axeln? Ändras avståndet till axeln?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -67717,7 +67730,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "imaginara_tal__imaginara_tal_och_potenser_av_i",
-    "ledtrad": "<p>Potenserna av i upprepas med perioden 4: \\(i,\\,-1,\\,-i,\\,1\\). Dela exponenten med 4 och titta på resten.</p>",
+    "ledtrad": "<p>Hur ofta upprepar sig potenserna av \\(i\\)? Vilken rest får exponenten?</p>",
     "spelIntro": "<p>Förenkla.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -67817,7 +67830,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "konjugat_raknesatt__rakna_med_komplexa_tal",
-    "ledtrad": "<p>I b) är faktorerna varandras konjugat. I c) kan du räkna \\((1-i)^2\\) först. I d) förlänger du med \\(1-i\\).</p>",
+    "ledtrad": "<p>Vad är \\(i^2\\)? Vilka faktorer i b och d är varandras konjugat?</p>",
     "spelIntro": "<p>Beräkna och skriv på formen \\(a+bi\\).</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -67914,7 +67927,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "konjugat_raknesatt__rakna_med_komplexa_tal",
-    "ledtrad": "<p>Addera eller subtrahera realdelarna för sig och imaginärdelarna för sig.</p>",
+    "ledtrad": "<p>Vilka termer är reella, och vilka är imaginära? Vad händer med tecknen när en parentes dras bort?</p>",
     "spelIntro": "<p>Beräkna.</p>",
     "traningsniva": 1,
     "arbetsinsats": 3,
@@ -68137,7 +68150,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "konjugat_raknesatt__division_av_komplexa_tal",
-    "ledtrad": "<p>Förläng varje bråk med nämnarens konjugat. I d) räcker det att förlänga med i.</p>",
+    "ledtrad": "<p>Vad kan du förlänga varje bråk med för att nämnaren ska bli reell?</p>",
     "spelIntro": "<p>Dividera och skriv svaret på formen \\(a+bi\\).</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -68503,7 +68516,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "konjugat_raknesatt__konjugat_och_absolutbelopp_av_komplexa_tal",
-    "ledtrad": "<p>Konjugatet byter tecken på imaginärdelen. Absolutbeloppet av \\(a+bi\\) är \\(\\sqrt{a^2+b^2}\\). Jämför \\(z\\bar z\\) med \\(|z|^2\\).</p>",
+    "ledtrad": "<p>Vilken del byter tecken i konjugatet? Hur långt från origo ligger talet?</p>",
     "spelIntro": "<p>Låt \\(z=-3+4i\\).</p>",
     "traningsniva": 1,
     "arbetsinsats": 2,
@@ -68586,7 +68599,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "konjugat_raknesatt__rakna_med_komplexa_tal",
-    "ledtrad": "<p>Lös ut z som i en vanlig ekvation. I c) dividerar du med \\(1+i\\) och förlänger med konjugatet.</p>",
+    "ledtrad": "<p>Hur får du \\(z\\) ensamt i varje ekvation? Vad förlänger du med i c?</p>",
     "spelIntro": "<p>Lös ekvationen och skriv \\(z\\) på formen \\(a+bi\\).</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
@@ -68617,7 +68630,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "uttryck",
     "familjNyckel": "konjugat_raknesatt__division_av_komplexa_tal",
-    "ledtrad": "<p>Förläng bråket med nämnarens konjugat, \\(1-i\\). Då blir nämnaren ett reellt tal.</p>",
+    "ledtrad": "<p>Vilket tal gör nämnaren reell när du förlänger med det?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -68648,7 +68661,7 @@ window.BANKMATO2 = [
     "rättSvar": "3+4i",
     "tolerans": null,
     "självrättning": true,
-    "ledtrad": "<p>Lös ut z genom att subtrahera \\(2-i\\) från båda leden.</p>",
+    "ledtrad": "<p>Vad ska du göra i båda leden för att få \\(z\\) ensamt?</p>",
     "svarFormat": "uttryck",
     "traningsniva": 1,
     "arbetsinsats": 1,
@@ -68828,7 +68841,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "konjugat_raknesatt__konjugat_och_absolutbelopp_av_komplexa_tal",
-    "ledtrad": "<p>Konjugatet byter tecken på imaginärdelen. Absolutbeloppet av \\(a+bi\\) är \\(\\sqrt{a^2+b^2}\\).</p>",
+    "ledtrad": "<p>Vad händer med imaginärdelen i konjugatet? Hur hör produkten i c ihop med absolutbeloppet i b?</p>",
     "spelIntro": "<p>För \\(z=5-12i\\), bestäm</p>",
     "traningsniva": 1,
     "arbetsinsats": 2,
@@ -68960,7 +68973,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "familjNyckel": "konjugat_raknesatt__rakna_med_komplexa_tal",
-    "ledtrad": "<p>Argumentet 45° betyder att realdelen och imaginärdelen är lika stora och positiva. Förläng med \\(2+i\\) och jämför delarna.</p>",
+    "ledtrad": "<p>Hur hör realdelen och imaginärdelen ihop när argumentet är \\(45^\\circ\\)? Hur får du fram dem ur bråket?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -69104,7 +69117,7 @@ window.BANKMATO2 = [
       true
     ],
     "familjNyckel": "konjugat_raknesatt__konjugat_och_absolutbelopp_av_komplexa_tal",
-    "ledtrad": "<p>Konjugatet byter tecken på imaginärdelen. Absolutbeloppet av \\(a+bi\\) är \\(\\sqrt{a^2+b^2}\\). För \\(1/z\\) förlänger du med \\(\\bar z\\).</p>",
+    "ledtrad": "<p>Hur långt från origo ligger talet? Vad kan du förlänga \\(\\frac1z\\) med?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>För \\(z=-3+4i\\), bestäm</p>",
     "spelDelar": [
@@ -69609,7 +69622,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "konjugat_raknesatt__rakna_med_komplexa_tal",
-    "ledtrad": "<p>Addera eller subtrahera realdelarna för sig och imaginärdelarna för sig.</p>",
+    "ledtrad": "<p>Vilka termer hör ihop? Vad händer med tecknen när du multiplicerar in −2 i c?</p>",
     "spelIntro": "<p>Beräkna och skriv svaret på formen \\(a+bi\\).</p>",
     "traningsniva": 1,
     "arbetsinsats": 3,
@@ -69706,7 +69719,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "konjugat_raknesatt__rakna_med_komplexa_tal",
-    "ledtrad": "<p>Lös ut z som i en vanlig ekvation. I c) dividerar du och förlänger med konjugatet. I d) multiplicerar du med \\(2-i\\).</p>",
+    "ledtrad": "<p>Vilken räkneoperation gör \\(z\\) ensamt i varje ekvation? Var behövs konjugatet?</p>",
     "spelIntro": "<p>Lös ekvationen och skriv svaret på formen \\(a+bi\\).</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -69738,7 +69751,7 @@ window.BANKMATO2 = [
     "rättSvar": "5/sqrt(2)",
     "tolerans": null,
     "självrättning": true,
-    "ledtrad": "<p>Absolutbeloppet av en kvot är kvoten av absolutbeloppen.</p>",
+    "ledtrad": "<p>Hur stora är täljarens och nämnarens absolutbelopp? Hur hör de ihop med kvotens?</p>",
     "svarFormat": "uttryck",
     "traningsniva": 3,
     "arbetsinsats": 2,
@@ -69835,7 +69848,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "konjugat_raknesatt__division_av_komplexa_tal",
-    "ledtrad": "<p>Förläng varje bråk med nämnarens konjugat.</p>",
+    "ledtrad": "<p>Vilket konjugat hör till varje nämnare? Vad blir nämnaren efter förlängningen?</p>",
     "spelIntro": "<p>Dividera och skriv svaret på formen \\(a+bi\\).</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -70075,7 +70088,7 @@ window.BANKMATO2 = [
       false
     ],
     "familjNyckel": "konjugat_raknesatt__konjugat_och_absolutbelopp_av_komplexa_tal",
-    "ledtrad": "<p>Konjugatet byter tecken på imaginärdelen. Absolutbeloppet av \\(a+bi\\) är \\(\\sqrt{a^2+b^2}\\).</p>",
+    "ledtrad": "<p>Vilken del byter tecken i konjugatet? Vilka kateter har den rätvinkliga triangeln från origo till talet?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Bestäm talets konjugat och absolutbelopp.</p>",
     "spelDelar": [
@@ -70373,7 +70386,7 @@ window.BANKMATO2 = [
       false
     ],
     "familjNyckel": "konjugat_raknesatt__konjugat_och_absolutbelopp_av_komplexa_tal",
-    "ledtrad": "<p>Konjugatet byter tecken på imaginärdelen. Absolutbeloppet av \\(a+bi\\) är \\(\\sqrt{a^2+b^2}\\).</p>",
+    "ledtrad": "<p>Vad händer med imaginärdelens tecken? Påverkar tecknen avståndet till origo?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Bestäm konjugat och absolutbelopp.</p>",
     "spelDelar": [
@@ -70456,7 +70469,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "konjugat_raknesatt__konjugat_och_absolutbelopp_av_komplexa_tal",
-    "ledtrad": "<p>Konjugatet är talets spegelbild i den reella axeln. Avståndet till origo ändras inte vid en spegling.</p>",
+    "ledtrad": "<p>Var ligger konjugatet i förhållande till den reella axeln? Ändras avståndet till origo då?</p>",
     "spel": false,
     "traningsniva": 3,
     "arbetsinsats": 2,
@@ -70653,7 +70666,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "konjugat_raknesatt__rakna_med_komplexa_tal",
-    "ledtrad": "<p>Addera eller subtrahera realdelarna för sig och imaginärdelarna för sig.</p>",
+    "ledtrad": "<p>Vilka delar kan läggas ihop? Vad händer med tecknen i b och d när parentesen tas bort?</p>",
     "spelIntro": "<p>Beräkna och skriv svaret på formen \\(a+bi\\).</p>",
     "traningsniva": 1,
     "arbetsinsats": 3,
@@ -70796,7 +70809,7 @@ window.BANKMATO2 = [
       false
     ],
     "familjNyckel": "konjugat_raknesatt__konjugat_och_absolutbelopp_av_komplexa_tal",
-    "ledtrad": "<p>Konjugatet byter tecken på imaginärdelen. Absolutbeloppet av \\(a+bi\\) är \\(\\sqrt{a^2+b^2}\\).</p>",
+    "ledtrad": "<p>Vilken del av talet byter tecken? Hur långt från origo ligger talet i talplanet?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Bestäm konjugatet och absolutbeloppet.</p>",
     "spelDelar": [
@@ -70945,7 +70958,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "konjugat_raknesatt__division_av_komplexa_tal",
-    "ledtrad": "<p>Förläng varje bråk med nämnarens konjugat.</p>",
+    "ledtrad": "<p>Vad ska varje bråk förlängas med? Vad blir \\(i^2\\) när du multiplicerar ihop täljaren?</p>",
     "spelIntro": "<p>Beräkna och skriv svaret på formen \\(a+bi\\).</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -71174,7 +71187,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "konjugat_raknesatt__rakna_med_komplexa_tal",
-    "ledtrad": "<p>Lös ut z som i en vanlig ekvation, med realdel och imaginärdel för sig.</p>",
+    "ledtrad": "<p>Vad behöver du göra i båda leden för att få \\(z\\) ensamt?</p>",
     "spelIntro": "<p>Bestäm \\(z\\).</p>",
     "traningsniva": 1,
     "arbetsinsats": 3,
@@ -71271,7 +71284,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "konjugat_raknesatt__division_av_komplexa_tal",
-    "ledtrad": "<p>Dividera med talet framför z och förläng med dess konjugat.</p>",
+    "ledtrad": "<p>Vad ska du dela med? Hur blir du av med \\(i\\) i nämnaren?</p>",
     "spelIntro": "<p>Bestäm \\(z\\).</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -71368,7 +71381,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "konjugat_raknesatt__rakna_med_komplexa_tal",
-    "ledtrad": "<p>Räkna \\((1+i)^2\\) först och använd resultatet för de högre potenserna.</p>",
+    "ledtrad": "<p>Vad blir kvadraten \\((1+i)^2\\)? Hur kan du använda den i de högre potenserna?</p>",
     "spelIntro": "<p>Beräkna.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -71465,7 +71478,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "konjugat_raknesatt__konjugat_och_absolutbelopp_av_komplexa_tal",
-    "ledtrad": "<p>Konjugatet är \\(3+4i\\). För \\(1/z\\) förlänger du med \\(\\bar z\\).</p>",
+    "ledtrad": "<p>Vad är \\(\\overline z\\)? Vilka delar tar ut varandra i a, och vilka i b?</p>",
     "spelIntro": "<p>Låt \\(z=3-4i\\). Beräkna.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -71510,7 +71523,7 @@ window.BANKMATO2 = [
       false
     ],
     "familjNyckel": "konjugat_raknesatt__rakna_med_komplexa_tal",
-    "ledtrad": "<p>Två komplexa tal är lika när realdelarna är lika och imaginärdelarna är lika. I d) multiplicerar du först ut vänsterledet.</p>",
+    "ledtrad": "<p>Vad måste gälla för realdelarna och imaginärdelarna när två komplexa tal är lika?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Bestäm de reella talen \\(a\\) och \\(b\\).</p>",
     "spelDelar": [
@@ -71608,7 +71621,7 @@ window.BANKMATO2 = [
       false
     ],
     "familjNyckel": "konjugat_raknesatt__konjugat_och_absolutbelopp_av_komplexa_tal",
-    "ledtrad": "<p>I \\(a+bi\\) är a realdelen och b imaginärdelen. Absolutbeloppet är \\(\\sqrt{a^2+b^2}\\).</p>",
+    "ledtrad": "<p>Vilken del står utan \\(i\\)? Hur långt från origo ligger talet?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>För vart och ett av talen, bestäm realdel, imaginärdel och absolutbelopp.</p>",
     "spelDelar": [
@@ -72067,18 +72080,18 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Låt \\(z_1=3+3i\\) och \\(z_2=-1+2i\\).</p><p>a) Bestäm \\(z_1+z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Bestäm \\(z_1-z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) Bestäm \\(z_1z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) Bestäm \\(\\overline{z_1}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(3+3i)+(-1+2i)=(3-1)+(3+2)i=2+5i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2+5i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(3+3i)-(-1+2i)=(3+1)+(3-2)i=4+i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4+i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(3+3i)(-1+2i)=-3+6i-3i+6i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[-3+3i-6=-9+3i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-9+3i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_1}=\\overline{3+3i}=3-3i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\overline{z_1}=3-3i\\).</p></div></div></div>",
+    "t": "<p>Låt \\(z_1=3+3i\\) och \\(z_2=-1+2i\\).</p><p>a) Bestäm \\(2z_1+z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Bestäm \\(z_1-3z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) Bestäm \\(z_1^2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) Bestäm \\(\\overline{z_2}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in 2 och addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[2(3+3i)+(-1+2i)=(6+6i)+(-1+2i)=5+8i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5+8i\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in 3 och subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(3+3i)-3(-1+2i)=(3+3i)-(-3+6i)=6-3i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6-3i\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första kvadreringsregeln: \\((a+b)^2=a^2+2ab+b^2\\)</p><div class=\"facit-matte\">\\[(3+3i)^2=3^2+2\\cdot3\\cdot 3i+(3i)^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[9+18i-9=18i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(18i\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_2}=\\overline{-1+2i}=-1-2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-1-2i\\)</p></div></div></div>",
     "familj": "Räkna med komplexa tal",
     "formaga": [
       "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
-      "2+5*i",
-      "4+i",
-      "-9+3*i",
-      "3-3*i"
+      "5+8*i",
+      "6-3*i",
+      "0+18*i",
+      "-1-2*i"
     ],
     "tolerans": [
       null,
@@ -72108,36 +72121,40 @@ window.BANKMATO2 = [
     "spelDelning": "deluppgifter",
     "spelDelar": [
       {
-        "ledtrad": "<p>Vilka delar hör ihop när du adderar komplexa tal?</p>", "etikett": "a",
-        "fraga": "<p>Bestäm \\(z_1+z_2\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(3+3i)+(-1+2i)=(3-1)+(3+2)i=2+5i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2+5i\\).</p></div>",
+        "ledtrad": "<p>I vilken ordning räknar du? Vilka delar hör sedan ihop?</p>",
+        "etikett": "a",
+        "fraga": "<p>Bestäm \\(2z_1+z_2\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in 2 och addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[2(3+3i)+(-1+2i)=(6+6i)+(-1+2i)=5+8i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5+8i\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
         "arbetsinsats": 1
       },
       {
-        "ledtrad": "<p>Vad händer med båda delarna när det andra talet dras ifrån?</p>", "etikett": "b",
-        "fraga": "<p>Bestäm \\(z_1-z_2\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(3+3i)-(-1+2i)=(3+1)+(3-2)i=4+i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4+i\\).</p></div>",
+        "ledtrad": "<p>Vad blir det andra talet efter multiplikationen? Vad gör minustecknet med båda delarna?</p>",
+        "etikett": "b",
+        "fraga": "<p>Bestäm \\(z_1-3z_2\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in 3 och subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(3+3i)-3(-1+2i)=(3+3i)-(-3+6i)=6-3i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6-3i\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
         "arbetsinsats": 1
       },
       {
-        "ledtrad": "<p>Hur många produkter blir det, och vad är \\(i^2\\)?</p>", "etikett": "c",
-        "fraga": "<p>Bestäm \\(z_1z_2\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(3+3i)(-1+2i)=-3+6i-3i+6i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[-3+3i-6=-9+3i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-9+3i\\).</p></div>",
+        "ledtrad": "<p>Vilken regel gäller för kvadraten på en parentes? Vad är \\(i^2\\)?</p>",
+        "etikett": "c",
+        "fraga": "<p>Bestäm \\(z_1^2\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första kvadreringsregeln: \\((a+b)^2=a^2+2ab+b^2\\)</p><div class=\"facit-matte\">\\[(3+3i)^2=3^2+2\\cdot3\\cdot 3i+(3i)^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[9+18i-9=18i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(18i\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
         "arbetsinsats": 1
       },
       {
-        "ledtrad": "<p>Vilken del av talet byter tecken i konjugatet?</p>", "etikett": "d",
-        "fraga": "<p>Bestäm \\(\\overline{z_1}\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_1}=\\overline{3+3i}=3-3i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\overline{z_1}=3-3i\\).</p></div>",
+        "ledtrad": "<p>Vilken del av talet byter tecken i konjugatet?</p>",
+        "etikett": "d",
+        "fraga": "<p>Bestäm \\(\\overline{z_2}\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_2}=\\overline{-1+2i}=-1-2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-1-2i\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
@@ -72145,7 +72162,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "konjugat_raknesatt__rakna_med_komplexa_tal",
-    "ledtrad": "<p>Vilka delar hör ihop när du adderar och subtraherar? Vad är \\(i^2\\)?</p>",
+    "ledtrad": "<p>Vad räknar du ut först: produkten eller summan? Vad är \\(i^2\\)?</p>",
     "spelIntro": "<p>Låt \\(z_1=3+3i\\) och \\(z_2=-1+2i\\).</p>",
     "traningsniva": 1,
     "arbetsinsats": 3,
@@ -72164,18 +72181,18 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Låt \\(z_1=5-2i\\) och \\(z_2=2+2i\\).</p><p>a) Bestäm \\(z_1+z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Bestäm \\(z_1-z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) Bestäm \\(z_1z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) Bestäm \\(\\overline{z_1}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(5-2i)+(2+2i)=(5+2)+(-2+2)i=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(5-2i)-(2+2i)=(5-2)+(-2-2)i=3-4i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3-4i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(5-2i)(2+2i)=10+10i-4i-4i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[10+6i+4=14+6i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(14+6i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_1}=\\overline{5-2i}=5+2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\overline{z_1}=5+2i\\).</p></div></div></div>",
+    "t": "<p>Låt \\(z_1=5-2i\\) och \\(z_2=2+3i\\).</p><p>a) Bestäm \\(\\overline{z_1}+z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Bestäm \\(z_1-\\overline{z_2}\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) Bestäm \\(z_1\\overline{z_1}\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) Bestäm \\(\\overline{z_1+z_2}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_1}=5+2i\\]</div></li><li><p class=\"facit-rubrik\">Addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(5+2i)+(2+3i)=7+5i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7+5i\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_2}=2-3i\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(5-2i)-(2-3i)=3+i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3+i\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett tal gånger sitt konjugat: \\((a+bi)(a-bi)=a^2+b^2\\)</p><div class=\"facit-matte\">\\[(5-2i)(5+2i)=5^2+2^2=29\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(29\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera först realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[z_1+z_2=(5-2i)+(2+3i)=7+i\\]</div></li><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{7+i}=7-i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7-i\\)</p></div></div></div>",
     "familj": "Räkna med komplexa tal",
     "formaga": [
       "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
-      "7+0*i",
-      "3-4*i",
-      "14+6*i",
-      "5+2*i"
+      "7+5*i",
+      "3+1*i",
+      "29",
+      "7-1*i"
     ],
     "tolerans": [
       null,
@@ -72205,46 +72222,50 @@ window.BANKMATO2 = [
     "spelDelning": "deluppgifter",
     "spelDelar": [
       {
-        "ledtrad": "<p>Vad är summan av realdelarna? Vad är summan av imaginärdelarna?</p>", "etikett": "a",
-        "fraga": "<p>Bestäm \\(z_1+z_2\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(5-2i)+(2+2i)=(5+2)+(-2+2)i=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7.</p></div>",
+        "ledtrad": "<p>Vad blir konjugatet till \\(z_1\\)? Vilka delar hör sedan ihop?</p>",
+        "etikett": "a",
+        "fraga": "<p>Bestäm \\(\\overline{z_1}+z_2\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_1}=5+2i\\]</div></li><li><p class=\"facit-rubrik\">Addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(5+2i)+(2+3i)=7+5i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7+5i\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "traningsniva": 1,
+        "traningsniva": 2,
         "arbetsinsats": 1
       },
       {
-        "ledtrad": "<p>Vilka tecken får det andra talets delar när parentesen tas bort?</p>", "etikett": "b",
-        "fraga": "<p>Bestäm \\(z_1-z_2\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(5-2i)-(2+2i)=(5-2)+(-2-2)i=3-4i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3-4i\\).</p></div>",
+        "ledtrad": "<p>Vad blir konjugatet till \\(z_2\\)? Vad gör minustecknet med båda delarna?</p>",
+        "etikett": "b",
+        "fraga": "<p>Bestäm \\(z_1-\\overline{z_2}\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_2}=2-3i\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(5-2i)-(2-3i)=3+i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3+i\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "traningsniva": 1,
+        "traningsniva": 2,
         "arbetsinsats": 1
       },
       {
-        "ledtrad": "<p>Vilka två av produkterna är reella? Vad är \\(i^2\\)?</p>", "etikett": "c",
-        "fraga": "<p>Bestäm \\(z_1z_2\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(5-2i)(2+2i)=10+10i-4i-4i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[10+6i+4=14+6i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(14+6i\\).</p></div>",
+        "ledtrad": "<p>Vad händer med termerna som innehåller \\(i\\) när ett tal multipliceras med sitt konjugat?</p>",
+        "etikett": "c",
+        "fraga": "<p>Bestäm \\(z_1\\overline{z_1}\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett tal gånger sitt konjugat: \\((a+bi)(a-bi)=a^2+b^2\\)</p><div class=\"facit-matte\">\\[(5-2i)(5+2i)=5^2+2^2=29\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(29\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "traningsniva": 1,
+        "traningsniva": 2,
         "arbetsinsats": 1
       },
       {
-        "ledtrad": "<p>Var hamnar talet när det speglas i den reella axeln?</p>", "etikett": "d",
-        "fraga": "<p>Bestäm \\(\\overline{z_1}\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_1}=\\overline{5-2i}=5+2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\overline{z_1}=5+2i\\).</p></div>",
+        "ledtrad": "<p>Vad ska räknas ut först, summan eller konjugatet?</p>",
+        "etikett": "d",
+        "fraga": "<p>Bestäm \\(\\overline{z_1+z_2}\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera först realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[z_1+z_2=(5-2i)+(2+3i)=7+i\\]</div></li><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{7+i}=7-i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7-i\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "traningsniva": 1,
+        "traningsniva": 2,
         "arbetsinsats": 1
       }
     ],
     "familjNyckel": "konjugat_raknesatt__rakna_med_komplexa_tal",
-    "ledtrad": "<p>Vilka delar hör ihop när du adderar och subtraherar? Vad är \\(i^2\\)?</p>",
-    "spelIntro": "<p>Låt \\(z_1=5-2i\\) och \\(z_2=2+2i\\).</p>",
-    "traningsniva": 1,
+    "ledtrad": "<p>Vilken del byter tecken i ett konjugat? I vilken ordning räknar du?</p>",
+    "spelIntro": "<p>Låt \\(z_1=5-2i\\) och \\(z_2=2+3i\\).</p>",
+    "traningsniva": 2,
     "arbetsinsats": 3,
     "omrTidigare": [
       "komplex_aritmetik"
@@ -72293,18 +72314,18 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Låt \\(z_1=2-5i\\) och \\(z_2=-3+i\\).</p><p>a) Bestäm \\(z_1+z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Bestäm \\(z_1-z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) Bestäm \\(z_1z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) Bestäm \\(\\overline{z_1}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(2-5i)+(-3+i)=(2-3)+(-5+1)i=-1-4i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-1-4i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(2-5i)-(-3+i)=(2+3)+(-5-1)i=5-6i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5-6i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(2-5i)(-3+i)=-6+2i+15i-5i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[-6+17i+5=-1+17i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-1+17i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_1}=\\overline{2-5i}=2+5i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\overline{z_1}=2+5i\\).</p></div></div></div>",
+    "t": "<p>Låt \\(z_1=2-5i\\) och \\(z_2=-3+i\\).</p><p>a) Bestäm \\(z_2-z_1\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Bestäm \\(iz_1\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) Bestäm \\(z_1\\overline{z_2}\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) Bestäm imaginärdelen av \\(z_1z_2\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(-3+i)-(2-5i)=-5+6i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-5+6i\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in \\(i\\) och använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[i(2-5i)=2i-5i^2=5+2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5+2i\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_2}=-3-i\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(2-5i)(-3-i)=-6-2i+15i+5i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[-6+13i-5=-11+13i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-11+13i\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(2-5i)(-3+i)=-6+2i+15i-5i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[-6+17i+5=-1+17i\\]</div></li><li><p class=\"facit-rubrik\">Imaginärdelen: talet framför \\(i\\)</p><div class=\"facit-matte\">\\[\\operatorname{Im}(z_1z_2)=17\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(17\\)</p></div></div></div>",
     "familj": "Räkna med komplexa tal",
     "formaga": [
       "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
-      "-1-4*i",
-      "5-6*i",
-      "-1+17*i",
-      "2+5*i"
+      "-5+6*i",
+      "5+2*i",
+      "-11+13*i",
+      "17"
     ],
     "tolerans": [
       null,
@@ -72334,46 +72355,50 @@ window.BANKMATO2 = [
     "spelDelning": "deluppgifter",
     "spelDelar": [
       {
-        "ledtrad": "<p>Vilka delar hör ihop när du adderar komplexa tal?</p>", "etikett": "a",
-        "fraga": "<p>Bestäm \\(z_1+z_2\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(2-5i)+(-3+i)=(2-3)+(-5+1)i=-1-4i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-1-4i\\).</p></div>",
+        "ledtrad": "<p>Vilket tal står först? Vad gör minustecknet med båda delarna i det andra?</p>",
+        "etikett": "a",
+        "fraga": "<p>Bestäm \\(z_2-z_1\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(-3+i)-(2-5i)=-5+6i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-5+6i\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "traningsniva": 1,
+        "traningsniva": 2,
         "arbetsinsats": 1
       },
       {
-        "ledtrad": "<p>Vad händer med båda delarna när det andra talet dras ifrån?</p>", "etikett": "b",
-        "fraga": "<p>Bestäm \\(z_1-z_2\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(2-5i)-(-3+i)=(2+3)+(-5-1)i=5-6i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5-6i\\).</p></div>",
+        "ledtrad": "<p>Vad blir \\(i\\) gånger realdelen, och vad blir \\(i\\) gånger imaginärdelen?</p>",
+        "etikett": "b",
+        "fraga": "<p>Bestäm \\(iz_1\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in \\(i\\) och använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[i(2-5i)=2i-5i^2=5+2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5+2i\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "traningsniva": 1,
+        "traningsniva": 2,
         "arbetsinsats": 1
       },
       {
-        "ledtrad": "<p>Hur många produkter blir det, och vad är \\(i^2\\)?</p>", "etikett": "c",
-        "fraga": "<p>Bestäm \\(z_1z_2\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(2-5i)(-3+i)=-6+2i+15i-5i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[-6+17i+5=-1+17i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-1+17i\\).</p></div>",
+        "ledtrad": "<p>Vad blir konjugatet till \\(z_2\\)? Hur många produkter blir det när parenteserna multipliceras?</p>",
+        "etikett": "c",
+        "fraga": "<p>Bestäm \\(z_1\\overline{z_2}\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_2}=-3-i\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(2-5i)(-3-i)=-6-2i+15i+5i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[-6+13i-5=-11+13i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-11+13i\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "traningsniva": 1,
+        "traningsniva": 2,
         "arbetsinsats": 1
       },
       {
-        "ledtrad": "<p>Vilken del av talet byter tecken i konjugatet?</p>", "etikett": "d",
-        "fraga": "<p>Bestäm \\(\\overline{z_1}\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_1}=\\overline{2-5i}=2+5i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\overline{z_1}=2+5i\\).</p></div>",
+        "ledtrad": "<p>Vad blir produkten på formen \\(a+bi\\)? Vilket av talen \\(a\\) och \\(b\\) är imaginärdelen?</p>",
+        "etikett": "d",
+        "fraga": "<p>Bestäm imaginärdelen av \\(z_1z_2\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(2-5i)(-3+i)=-6+2i+15i-5i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[-6+17i+5=-1+17i\\]</div></li><li><p class=\"facit-rubrik\">Imaginärdelen: talet framför \\(i\\)</p><div class=\"facit-matte\">\\[\\operatorname{Im}(z_1z_2)=17\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(17\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "traningsniva": 1,
+        "traningsniva": 2,
         "arbetsinsats": 1
       }
     ],
     "familjNyckel": "konjugat_raknesatt__rakna_med_komplexa_tal",
-    "ledtrad": "<p>Vilka delar hör ihop när du adderar och subtraherar? Vad är \\(i^2\\)?</p>",
+    "ledtrad": "<p>Vad är \\(i^2\\)? Vilka termer hör ihop efter multiplikationen?</p>",
     "spelIntro": "<p>Låt \\(z_1=2-5i\\) och \\(z_2=-3+i\\).</p>",
-    "traningsniva": 1,
+    "traningsniva": 2,
     "arbetsinsats": 3,
     "omrTidigare": [
       "komplex_aritmetik"
@@ -72390,18 +72415,18 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Låt \\(z_1=6+i\\) och \\(z_2=1+3i\\).</p><p>a) Bestäm \\(z_1+z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Bestäm \\(z_1-z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) Bestäm \\(z_1z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) Bestäm \\(\\overline{z_1}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(6+i)+(1+3i)=(6+1)+(1+3)i=7+4i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7+4i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(6+i)-(1+3i)=(6-1)+(1-3)i=5-2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5-2i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(6+i)(1+3i)=6+18i+i+3i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[6+19i-3=3+19i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3+19i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_1}=\\overline{6+i}=6-i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\overline{z_1}=6-i\\).</p></div></div></div>",
+    "t": "<p>Låt \\(z_1=6+i\\) och \\(z_2=1+3i\\).</p><p>a) Bestäm \\(2z_1+z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Bestäm \\(z_1-3z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) Bestäm \\(z_1^2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) Bestäm \\(\\overline{z_2}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in 2 och addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[2(6+i)+(1+3i)=(12+2i)+(1+3i)=13+5i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(13+5i\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in 3 och subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(6+i)-3(1+3i)=(6+i)-(3+9i)=3-8i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3-8i\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första kvadreringsregeln: \\((a+b)^2=a^2+2ab+b^2\\)</p><div class=\"facit-matte\">\\[(6+i)^2=6^2+2\\cdot6\\cdot i+i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[36+12i-1=35+12i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(35+12i\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_2}=\\overline{1+3i}=1-3i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1-3i\\)</p></div></div></div>",
     "familj": "Räkna med komplexa tal",
     "formaga": [
       "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
-      "7+4*i",
-      "5-2*i",
-      "3+19*i",
-      "6-i"
+      "13+5*i",
+      "3-8*i",
+      "35+12*i",
+      "1-3*i"
     ],
     "tolerans": [
       null,
@@ -72431,36 +72456,40 @@ window.BANKMATO2 = [
     "spelDelning": "deluppgifter",
     "spelDelar": [
       {
-        "ledtrad": "<p>Vad är summan av realdelarna? Vad är summan av imaginärdelarna?</p>", "etikett": "a",
-        "fraga": "<p>Bestäm \\(z_1+z_2\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(6+i)+(1+3i)=(6+1)+(1+3)i=7+4i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7+4i\\).</p></div>",
+        "ledtrad": "<p>I vilken ordning räknar du? Vilka delar hör sedan ihop?</p>",
+        "etikett": "a",
+        "fraga": "<p>Bestäm \\(2z_1+z_2\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in 2 och addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[2(6+i)+(1+3i)=(12+2i)+(1+3i)=13+5i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(13+5i\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
         "arbetsinsats": 1
       },
       {
-        "ledtrad": "<p>Vilka tecken får det andra talets delar när parentesen tas bort?</p>", "etikett": "b",
-        "fraga": "<p>Bestäm \\(z_1-z_2\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(6+i)-(1+3i)=(6-1)+(1-3)i=5-2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5-2i\\).</p></div>",
+        "ledtrad": "<p>Vad blir det andra talet efter multiplikationen? Vad gör minustecknet med båda delarna?</p>",
+        "etikett": "b",
+        "fraga": "<p>Bestäm \\(z_1-3z_2\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in 3 och subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(6+i)-3(1+3i)=(6+i)-(3+9i)=3-8i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3-8i\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
         "arbetsinsats": 1
       },
       {
-        "ledtrad": "<p>Vilka två av produkterna är reella? Vad är \\(i^2\\)?</p>", "etikett": "c",
-        "fraga": "<p>Bestäm \\(z_1z_2\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(6+i)(1+3i)=6+18i+i+3i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[6+19i-3=3+19i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3+19i\\).</p></div>",
+        "ledtrad": "<p>Vilken regel gäller för kvadraten på en parentes? Vad är \\(i^2\\)?</p>",
+        "etikett": "c",
+        "fraga": "<p>Bestäm \\(z_1^2\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första kvadreringsregeln: \\((a+b)^2=a^2+2ab+b^2\\)</p><div class=\"facit-matte\">\\[(6+i)^2=6^2+2\\cdot6\\cdot i+i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[36+12i-1=35+12i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(35+12i\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
         "arbetsinsats": 1
       },
       {
-        "ledtrad": "<p>Var hamnar talet när det speglas i den reella axeln?</p>", "etikett": "d",
-        "fraga": "<p>Bestäm \\(\\overline{z_1}\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_1}=\\overline{6+i}=6-i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\overline{z_1}=6-i\\).</p></div>",
+        "ledtrad": "<p>Vilken del av talet byter tecken i konjugatet?</p>",
+        "etikett": "d",
+        "fraga": "<p>Bestäm \\(\\overline{z_2}\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_2}=\\overline{1+3i}=1-3i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1-3i\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
@@ -72468,7 +72497,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "konjugat_raknesatt__rakna_med_komplexa_tal",
-    "ledtrad": "<p>Vilka delar hör ihop när du adderar och subtraherar? Vad är \\(i^2\\)?</p>",
+    "ledtrad": "<p>Vad räknar du ut först: produkten eller summan? Vad är \\(i^2\\)?</p>",
     "spelIntro": "<p>Låt \\(z_1=6+i\\) och \\(z_2=1+3i\\).</p>",
     "traningsniva": 1,
     "arbetsinsats": 3,
@@ -72487,18 +72516,18 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Låt \\(z_1=1-2i\\) och \\(z_2=3+4i\\).</p><p>a) Bestäm \\(z_1+z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Bestäm \\(z_1-z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) Bestäm \\(z_1z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) Bestäm \\(\\overline{z_1}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(1-2i)+(3+4i)=(1+3)+(-2+4)i=4+2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4+2i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(1-2i)-(3+4i)=(1-3)+(-2-4)i=-2-6i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-2-6i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(1-2i)(3+4i)=3+4i-6i-8i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[3-2i+8=11-2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(11-2i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_1}=\\overline{1-2i}=1+2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\overline{z_1}=1+2i\\).</p></div></div></div>",
+    "t": "<p>Låt \\(z_1=1-2i\\) och \\(z_2=3+4i\\).</p><p>a) Bestäm \\(\\overline{z_1}+z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Bestäm \\(z_1-\\overline{z_2}\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) Bestäm \\(z_1\\overline{z_1}\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) Bestäm \\(\\overline{z_1+z_2}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_1}=1+2i\\]</div></li><li><p class=\"facit-rubrik\">Addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(1+2i)+(3+4i)=4+6i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4+6i\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_2}=3-4i\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(1-2i)-(3-4i)=-2+2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-2+2i\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett tal gånger sitt konjugat: \\((a+bi)(a-bi)=a^2+b^2\\)</p><div class=\"facit-matte\">\\[(1-2i)(1+2i)=1^2+2^2=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera först realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[z_1+z_2=(1-2i)+(3+4i)=4+2i\\]</div></li><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{4+2i}=4-2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4-2i\\)</p></div></div></div>",
     "familj": "Räkna med komplexa tal",
     "formaga": [
       "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
-      "4+2*i",
-      "-2-6*i",
-      "11-2*i",
-      "1+2*i"
+      "4+6*i",
+      "-2+2*i",
+      "5",
+      "4-2*i"
     ],
     "tolerans": [
       null,
@@ -72528,46 +72557,50 @@ window.BANKMATO2 = [
     "spelDelning": "deluppgifter",
     "spelDelar": [
       {
-        "ledtrad": "<p>Vilka delar hör ihop när du adderar komplexa tal?</p>", "etikett": "a",
-        "fraga": "<p>Bestäm \\(z_1+z_2\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(1-2i)+(3+4i)=(1+3)+(-2+4)i=4+2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4+2i\\).</p></div>",
+        "ledtrad": "<p>Vad blir konjugatet till \\(z_1\\)? Vilka delar hör sedan ihop?</p>",
+        "etikett": "a",
+        "fraga": "<p>Bestäm \\(\\overline{z_1}+z_2\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_1}=1+2i\\]</div></li><li><p class=\"facit-rubrik\">Addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(1+2i)+(3+4i)=4+6i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4+6i\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "traningsniva": 1,
+        "traningsniva": 2,
         "arbetsinsats": 1
       },
       {
-        "ledtrad": "<p>Vad händer med båda delarna när det andra talet dras ifrån?</p>", "etikett": "b",
-        "fraga": "<p>Bestäm \\(z_1-z_2\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(1-2i)-(3+4i)=(1-3)+(-2-4)i=-2-6i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-2-6i\\).</p></div>",
+        "ledtrad": "<p>Vad blir konjugatet till \\(z_2\\)? Vad gör minustecknet med båda delarna?</p>",
+        "etikett": "b",
+        "fraga": "<p>Bestäm \\(z_1-\\overline{z_2}\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_2}=3-4i\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(1-2i)-(3-4i)=-2+2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-2+2i\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "traningsniva": 1,
+        "traningsniva": 2,
         "arbetsinsats": 1
       },
       {
-        "ledtrad": "<p>Hur många produkter blir det, och vad är \\(i^2\\)?</p>", "etikett": "c",
-        "fraga": "<p>Bestäm \\(z_1z_2\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(1-2i)(3+4i)=3+4i-6i-8i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[3-2i+8=11-2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(11-2i\\).</p></div>",
+        "ledtrad": "<p>Vad händer med termerna som innehåller \\(i\\) när ett tal multipliceras med sitt konjugat?</p>",
+        "etikett": "c",
+        "fraga": "<p>Bestäm \\(z_1\\overline{z_1}\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett tal gånger sitt konjugat: \\((a+bi)(a-bi)=a^2+b^2\\)</p><div class=\"facit-matte\">\\[(1-2i)(1+2i)=1^2+2^2=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "traningsniva": 1,
+        "traningsniva": 2,
         "arbetsinsats": 1
       },
       {
-        "ledtrad": "<p>Vilken del av talet byter tecken i konjugatet?</p>", "etikett": "d",
-        "fraga": "<p>Bestäm \\(\\overline{z_1}\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_1}=\\overline{1-2i}=1+2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\overline{z_1}=1+2i\\).</p></div>",
+        "ledtrad": "<p>Vad ska räknas ut först, summan eller konjugatet?</p>",
+        "etikett": "d",
+        "fraga": "<p>Bestäm \\(\\overline{z_1+z_2}\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera först realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[z_1+z_2=(1-2i)+(3+4i)=4+2i\\]</div></li><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{4+2i}=4-2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4-2i\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "traningsniva": 1,
+        "traningsniva": 2,
         "arbetsinsats": 1
       }
     ],
     "familjNyckel": "konjugat_raknesatt__rakna_med_komplexa_tal",
-    "ledtrad": "<p>Vilka delar hör ihop när du adderar och subtraherar? Vad är \\(i^2\\)?</p>",
+    "ledtrad": "<p>Vilken del byter tecken i ett konjugat? I vilken ordning räknar du?</p>",
     "spelIntro": "<p>Låt \\(z_1=1-2i\\) och \\(z_2=3+4i\\).</p>",
-    "traningsniva": 1,
+    "traningsniva": 2,
     "arbetsinsats": 3,
     "omrTidigare": [
       "komplex_aritmetik"
@@ -72584,18 +72617,18 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Låt \\(z_1=-4+i\\) och \\(z_2=2-3i\\).</p><p>a) Bestäm \\(z_1+z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Bestäm \\(z_1-z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) Bestäm \\(z_1z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) Bestäm \\(\\overline{z_1}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(-4+i)+(2-3i)=(-4+2)+(1-3)i=-2-2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-2-2i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(-4+i)-(2-3i)=(-4-2)+(1+3)i=-6+4i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-6+4i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(-4+i)(2-3i)=-8+12i+2i-3i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[-8+14i+3=-5+14i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-5+14i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_1}=\\overline{-4+i}=-4-i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\overline{z_1}=-4-i\\).</p></div></div></div>",
+    "t": "<p>Låt \\(z_1=-4+i\\) och \\(z_2=2-3i\\).</p><p>a) Bestäm \\(z_2-z_1\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Bestäm \\(iz_1\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) Bestäm \\(z_1\\overline{z_2}\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) Bestäm imaginärdelen av \\(z_1z_2\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(2-3i)-(-4+i)=6-4i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6-4i\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in \\(i\\) och använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[i(-4+i)=-4i+i^2=-1-4i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-1-4i\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_2}=2+3i\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(-4+i)(2+3i)=-8-12i+2i+3i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[-8-10i-3=-11-10i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-11-10i\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(-4+i)(2-3i)=-8+12i+2i-3i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[-8+14i+3=-5+14i\\]</div></li><li><p class=\"facit-rubrik\">Imaginärdelen: talet framför \\(i\\)</p><div class=\"facit-matte\">\\[\\operatorname{Im}(z_1z_2)=14\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(14\\)</p></div></div></div>",
     "familj": "Räkna med komplexa tal",
     "formaga": [
       "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
-      "-2-2*i",
-      "-6+4*i",
-      "-5+14*i",
-      "-4-i"
+      "6-4*i",
+      "-1-4*i",
+      "-11-10*i",
+      "14"
     ],
     "tolerans": [
       null,
@@ -72625,46 +72658,50 @@ window.BANKMATO2 = [
     "spelDelning": "deluppgifter",
     "spelDelar": [
       {
-        "ledtrad": "<p>Vad är summan av realdelarna? Vad är summan av imaginärdelarna?</p>", "etikett": "a",
-        "fraga": "<p>Bestäm \\(z_1+z_2\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(-4+i)+(2-3i)=(-4+2)+(1-3)i=-2-2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-2-2i\\).</p></div>",
+        "ledtrad": "<p>Vilket tal står först? Vad gör minustecknet med båda delarna i det andra?</p>",
+        "etikett": "a",
+        "fraga": "<p>Bestäm \\(z_2-z_1\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(2-3i)-(-4+i)=6-4i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6-4i\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "traningsniva": 1,
+        "traningsniva": 2,
         "arbetsinsats": 1
       },
       {
-        "ledtrad": "<p>Vilka tecken får det andra talets delar när parentesen tas bort?</p>", "etikett": "b",
-        "fraga": "<p>Bestäm \\(z_1-z_2\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(-4+i)-(2-3i)=(-4-2)+(1+3)i=-6+4i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-6+4i\\).</p></div>",
+        "ledtrad": "<p>Vad blir \\(i\\) gånger realdelen, och vad blir \\(i\\) gånger imaginärdelen?</p>",
+        "etikett": "b",
+        "fraga": "<p>Bestäm \\(iz_1\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in \\(i\\) och använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[i(-4+i)=-4i+i^2=-1-4i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-1-4i\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "traningsniva": 1,
+        "traningsniva": 2,
         "arbetsinsats": 1
       },
       {
-        "ledtrad": "<p>Vilka två av produkterna är reella? Vad är \\(i^2\\)?</p>", "etikett": "c",
-        "fraga": "<p>Bestäm \\(z_1z_2\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(-4+i)(2-3i)=-8+12i+2i-3i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[-8+14i+3=-5+14i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-5+14i\\).</p></div>",
+        "ledtrad": "<p>Vad blir konjugatet till \\(z_2\\)? Hur många produkter blir det när parenteserna multipliceras?</p>",
+        "etikett": "c",
+        "fraga": "<p>Bestäm \\(z_1\\overline{z_2}\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_2}=2+3i\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(-4+i)(2+3i)=-8-12i+2i+3i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[-8-10i-3=-11-10i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-11-10i\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "traningsniva": 1,
+        "traningsniva": 2,
         "arbetsinsats": 1
       },
       {
-        "ledtrad": "<p>Var hamnar talet när det speglas i den reella axeln?</p>", "etikett": "d",
-        "fraga": "<p>Bestäm \\(\\overline{z_1}\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_1}=\\overline{-4+i}=-4-i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\overline{z_1}=-4-i\\).</p></div>",
+        "ledtrad": "<p>Vad blir produkten på formen \\(a+bi\\)? Vilket av talen \\(a\\) och \\(b\\) är imaginärdelen?</p>",
+        "etikett": "d",
+        "fraga": "<p>Bestäm imaginärdelen av \\(z_1z_2\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(-4+i)(2-3i)=-8+12i+2i-3i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[-8+14i+3=-5+14i\\]</div></li><li><p class=\"facit-rubrik\">Imaginärdelen: talet framför \\(i\\)</p><div class=\"facit-matte\">\\[\\operatorname{Im}(z_1z_2)=14\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(14\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "traningsniva": 1,
+        "traningsniva": 2,
         "arbetsinsats": 1
       }
     ],
     "familjNyckel": "konjugat_raknesatt__rakna_med_komplexa_tal",
-    "ledtrad": "<p>Vilka delar hör ihop när du adderar och subtraherar? Vad är \\(i^2\\)?</p>",
+    "ledtrad": "<p>Vad är \\(i^2\\)? Vilka termer hör ihop efter multiplikationen?</p>",
     "spelIntro": "<p>Låt \\(z_1=-4+i\\) och \\(z_2=2-3i\\).</p>",
-    "traningsniva": 1,
+    "traningsniva": 2,
     "arbetsinsats": 3,
     "omrTidigare": [
       "komplex_aritmetik"
@@ -72681,18 +72718,18 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Låt \\(z_1=5+3i\\) och \\(z_2=-2+i\\).</p><p>a) Bestäm \\(z_1+z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Bestäm \\(z_1-z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) Bestäm \\(z_1z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) Bestäm \\(\\overline{z_1}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(5+3i)+(-2+i)=(5-2)+(3+1)i=3+4i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3+4i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(5+3i)-(-2+i)=(5+2)+(3-1)i=7+2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7+2i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(5+3i)(-2+i)=-10+5i-6i+3i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[-10-i-3=-13-i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-13-i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_1}=\\overline{5+3i}=5-3i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\overline{z_1}=5-3i\\).</p></div></div></div>",
+    "t": "<p>Låt \\(z_1=5+3i\\) och \\(z_2=-2+i\\).</p><p>a) Bestäm \\(2z_1+z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Bestäm \\(z_1-3z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) Bestäm \\(z_1^2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) Bestäm \\(\\overline{z_2}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in 2 och addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[2(5+3i)+(-2+i)=(10+6i)+(-2+i)=8+7i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8+7i\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in 3 och subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(5+3i)-3(-2+i)=(5+3i)-(-6+3i)=11\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(11\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första kvadreringsregeln: \\((a+b)^2=a^2+2ab+b^2\\)</p><div class=\"facit-matte\">\\[(5+3i)^2=5^2+2\\cdot5\\cdot 3i+(3i)^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[25+30i-9=16+30i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(16+30i\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_2}=\\overline{-2+i}=-2-i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-2-i\\)</p></div></div></div>",
     "familj": "Räkna med komplexa tal",
     "formaga": [
       "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
-      "3+4*i",
-      "7+2*i",
-      "-13-i",
-      "5-3*i"
+      "8+7*i",
+      "11",
+      "16+30*i",
+      "-2-1*i"
     ],
     "tolerans": [
       null,
@@ -72722,36 +72759,40 @@ window.BANKMATO2 = [
     "spelDelning": "deluppgifter",
     "spelDelar": [
       {
-        "ledtrad": "<p>Vilka delar hör ihop när du adderar komplexa tal?</p>", "etikett": "a",
-        "fraga": "<p>Bestäm \\(z_1+z_2\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(5+3i)+(-2+i)=(5-2)+(3+1)i=3+4i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3+4i\\).</p></div>",
+        "ledtrad": "<p>I vilken ordning räknar du? Vilka delar hör sedan ihop?</p>",
+        "etikett": "a",
+        "fraga": "<p>Bestäm \\(2z_1+z_2\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in 2 och addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[2(5+3i)+(-2+i)=(10+6i)+(-2+i)=8+7i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8+7i\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
         "arbetsinsats": 1
       },
       {
-        "ledtrad": "<p>Vad händer med båda delarna när det andra talet dras ifrån?</p>", "etikett": "b",
-        "fraga": "<p>Bestäm \\(z_1-z_2\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(5+3i)-(-2+i)=(5+2)+(3-1)i=7+2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7+2i\\).</p></div>",
+        "ledtrad": "<p>Vad blir det andra talet efter multiplikationen? Vad gör minustecknet med båda delarna?</p>",
+        "etikett": "b",
+        "fraga": "<p>Bestäm \\(z_1-3z_2\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in 3 och subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(5+3i)-3(-2+i)=(5+3i)-(-6+3i)=11\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(11\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
         "arbetsinsats": 1
       },
       {
-        "ledtrad": "<p>Hur många produkter blir det, och vad är \\(i^2\\)?</p>", "etikett": "c",
-        "fraga": "<p>Bestäm \\(z_1z_2\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(5+3i)(-2+i)=-10+5i-6i+3i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[-10-i-3=-13-i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-13-i\\).</p></div>",
+        "ledtrad": "<p>Vilken regel gäller för kvadraten på en parentes? Vad är \\(i^2\\)?</p>",
+        "etikett": "c",
+        "fraga": "<p>Bestäm \\(z_1^2\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första kvadreringsregeln: \\((a+b)^2=a^2+2ab+b^2\\)</p><div class=\"facit-matte\">\\[(5+3i)^2=5^2+2\\cdot5\\cdot 3i+(3i)^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[25+30i-9=16+30i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(16+30i\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
         "arbetsinsats": 1
       },
       {
-        "ledtrad": "<p>Vilken del av talet byter tecken i konjugatet?</p>", "etikett": "d",
-        "fraga": "<p>Bestäm \\(\\overline{z_1}\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_1}=\\overline{5+3i}=5-3i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\overline{z_1}=5-3i\\).</p></div>",
+        "ledtrad": "<p>Vilken del av talet byter tecken i konjugatet?</p>",
+        "etikett": "d",
+        "fraga": "<p>Bestäm \\(\\overline{z_2}\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_2}=\\overline{-2+i}=-2-i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-2-i\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
@@ -72759,7 +72800,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "konjugat_raknesatt__rakna_med_komplexa_tal",
-    "ledtrad": "<p>Vilka delar hör ihop när du adderar och subtraherar? Vad är \\(i^2\\)?</p>",
+    "ledtrad": "<p>Vad räknar du ut först: produkten eller summan? Vad är \\(i^2\\)?</p>",
     "spelIntro": "<p>Låt \\(z_1=5+3i\\) och \\(z_2=-2+i\\).</p>",
     "traningsniva": 1,
     "arbetsinsats": 3,
@@ -72778,18 +72819,18 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Låt \\(z_1=2+2i\\) och \\(z_2=4-i\\).</p><p>a) Bestäm \\(z_1+z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Bestäm \\(z_1-z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) Bestäm \\(z_1z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) Bestäm \\(\\overline{z_1}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(2+2i)+(4-i)=(2+4)+(2-1)i=6+i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6+i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(2+2i)-(4-i)=(2-4)+(2+1)i=-2+3i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-2+3i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(2+2i)(4-i)=8-2i+8i-2i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[8+6i+2=10+6i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(10+6i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_1}=\\overline{2+2i}=2-2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\overline{z_1}=2-2i\\).</p></div></div></div>",
+    "t": "<p>Låt \\(z_1=2+2i\\) och \\(z_2=4-i\\).</p><p>a) Bestäm \\(\\overline{z_1}+z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Bestäm \\(z_1-\\overline{z_2}\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) Bestäm \\(z_1\\overline{z_1}\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) Bestäm \\(\\overline{z_1+z_2}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_1}=2-2i\\]</div></li><li><p class=\"facit-rubrik\">Addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(2-2i)+(4-i)=6-3i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6-3i\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_2}=4+i\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(2+2i)-(4+i)=-2+i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-2+i\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett tal gånger sitt konjugat: \\((a+bi)(a-bi)=a^2+b^2\\)</p><div class=\"facit-matte\">\\[(2+2i)(2-2i)=2^2+2^2=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera först realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[z_1+z_2=(2+2i)+(4-i)=6+i\\]</div></li><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{6+i}=6-i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6-i\\)</p></div></div></div>",
     "familj": "Räkna med komplexa tal",
     "formaga": [
       "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
-      "6+i",
-      "-2+3*i",
-      "10+6*i",
-      "2-2*i"
+      "6-3*i",
+      "-2+1*i",
+      "8",
+      "6-1*i"
     ],
     "tolerans": [
       null,
@@ -72819,46 +72860,50 @@ window.BANKMATO2 = [
     "spelDelning": "deluppgifter",
     "spelDelar": [
       {
-        "ledtrad": "<p>Vad är summan av realdelarna? Vad är summan av imaginärdelarna?</p>", "etikett": "a",
-        "fraga": "<p>Bestäm \\(z_1+z_2\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(2+2i)+(4-i)=(2+4)+(2-1)i=6+i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6+i\\).</p></div>",
+        "ledtrad": "<p>Vad blir konjugatet till \\(z_1\\)? Vilka delar hör sedan ihop?</p>",
+        "etikett": "a",
+        "fraga": "<p>Bestäm \\(\\overline{z_1}+z_2\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_1}=2-2i\\]</div></li><li><p class=\"facit-rubrik\">Addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(2-2i)+(4-i)=6-3i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6-3i\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "traningsniva": 1,
+        "traningsniva": 2,
         "arbetsinsats": 1
       },
       {
-        "ledtrad": "<p>Vilka tecken får det andra talets delar när parentesen tas bort?</p>", "etikett": "b",
-        "fraga": "<p>Bestäm \\(z_1-z_2\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(2+2i)-(4-i)=(2-4)+(2+1)i=-2+3i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-2+3i\\).</p></div>",
+        "ledtrad": "<p>Vad blir konjugatet till \\(z_2\\)? Vad gör minustecknet med båda delarna?</p>",
+        "etikett": "b",
+        "fraga": "<p>Bestäm \\(z_1-\\overline{z_2}\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_2}=4+i\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(2+2i)-(4+i)=-2+i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-2+i\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "traningsniva": 1,
+        "traningsniva": 2,
         "arbetsinsats": 1
       },
       {
-        "ledtrad": "<p>Vilka två av produkterna är reella? Vad är \\(i^2\\)?</p>", "etikett": "c",
-        "fraga": "<p>Bestäm \\(z_1z_2\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(2+2i)(4-i)=8-2i+8i-2i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[8+6i+2=10+6i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(10+6i\\).</p></div>",
+        "ledtrad": "<p>Vad händer med termerna som innehåller \\(i\\) när ett tal multipliceras med sitt konjugat?</p>",
+        "etikett": "c",
+        "fraga": "<p>Bestäm \\(z_1\\overline{z_1}\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett tal gånger sitt konjugat: \\((a+bi)(a-bi)=a^2+b^2\\)</p><div class=\"facit-matte\">\\[(2+2i)(2-2i)=2^2+2^2=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "traningsniva": 1,
+        "traningsniva": 2,
         "arbetsinsats": 1
       },
       {
-        "ledtrad": "<p>Var hamnar talet när det speglas i den reella axeln?</p>", "etikett": "d",
-        "fraga": "<p>Bestäm \\(\\overline{z_1}\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_1}=\\overline{2+2i}=2-2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\overline{z_1}=2-2i\\).</p></div>",
+        "ledtrad": "<p>Vad ska räknas ut först, summan eller konjugatet?</p>",
+        "etikett": "d",
+        "fraga": "<p>Bestäm \\(\\overline{z_1+z_2}\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera först realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[z_1+z_2=(2+2i)+(4-i)=6+i\\]</div></li><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{6+i}=6-i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6-i\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "traningsniva": 1,
+        "traningsniva": 2,
         "arbetsinsats": 1
       }
     ],
     "familjNyckel": "konjugat_raknesatt__rakna_med_komplexa_tal",
-    "ledtrad": "<p>Vilka delar hör ihop när du adderar och subtraherar? Vad är \\(i^2\\)?</p>",
+    "ledtrad": "<p>Vilken del byter tecken i ett konjugat? I vilken ordning räknar du?</p>",
     "spelIntro": "<p>Låt \\(z_1=2+2i\\) och \\(z_2=4-i\\).</p>",
-    "traningsniva": 1,
+    "traningsniva": 2,
     "arbetsinsats": 3,
     "omrTidigare": [
       "komplex_aritmetik"
@@ -72875,18 +72920,18 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Låt \\(z_1=-1+5i\\) och \\(z_2=3+2i\\).</p><p>a) Bestäm \\(z_1+z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Bestäm \\(z_1-z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) Bestäm \\(z_1z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) Bestäm \\(\\overline{z_1}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(-1+5i)+(3+2i)=(-1+3)+(5+2)i=2+7i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2+7i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(-1+5i)-(3+2i)=(-1-3)+(5-2)i=-4+3i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-4+3i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(-1+5i)(3+2i)=-3-2i+15i+10i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[-3+13i-10=-13+13i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-13+13i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_1}=\\overline{-1+5i}=-1-5i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\overline{z_1}=-1-5i\\).</p></div></div></div>",
+    "t": "<p>Låt \\(z_1=-1+5i\\) och \\(z_2=3+2i\\).</p><p>a) Bestäm \\(z_2-z_1\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Bestäm \\(iz_1\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) Bestäm \\(z_1\\overline{z_2}\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) Bestäm imaginärdelen av \\(z_1z_2\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(3+2i)-(-1+5i)=4-3i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4-3i\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in \\(i\\) och använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[i(-1+5i)=-i+5i^2=-5-i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-5-i\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_2}=3-2i\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(-1+5i)(3-2i)=-3+2i+15i-10i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[-3+17i+10=7+17i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7+17i\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(-1+5i)(3+2i)=-3-2i+15i+10i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[-3+13i-10=-13+13i\\]</div></li><li><p class=\"facit-rubrik\">Imaginärdelen: talet framför \\(i\\)</p><div class=\"facit-matte\">\\[\\operatorname{Im}(z_1z_2)=13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(13\\)</p></div></div></div>",
     "familj": "Räkna med komplexa tal",
     "formaga": [
       "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
-      "2+7*i",
-      "-4+3*i",
-      "-13+13*i",
-      "-1-5*i"
+      "4-3*i",
+      "-5-1*i",
+      "7+17*i",
+      "13"
     ],
     "tolerans": [
       null,
@@ -72916,46 +72961,50 @@ window.BANKMATO2 = [
     "spelDelning": "deluppgifter",
     "spelDelar": [
       {
-        "ledtrad": "<p>Vilka delar hör ihop när du adderar komplexa tal?</p>", "etikett": "a",
-        "fraga": "<p>Bestäm \\(z_1+z_2\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(-1+5i)+(3+2i)=(-1+3)+(5+2)i=2+7i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2+7i\\).</p></div>",
+        "ledtrad": "<p>Vilket tal står först? Vad gör minustecknet med båda delarna i det andra?</p>",
+        "etikett": "a",
+        "fraga": "<p>Bestäm \\(z_2-z_1\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(3+2i)-(-1+5i)=4-3i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4-3i\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "traningsniva": 1,
+        "traningsniva": 2,
         "arbetsinsats": 1
       },
       {
-        "ledtrad": "<p>Vad händer med båda delarna när det andra talet dras ifrån?</p>", "etikett": "b",
-        "fraga": "<p>Bestäm \\(z_1-z_2\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(-1+5i)-(3+2i)=(-1-3)+(5-2)i=-4+3i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-4+3i\\).</p></div>",
+        "ledtrad": "<p>Vad blir \\(i\\) gånger realdelen, och vad blir \\(i\\) gånger imaginärdelen?</p>",
+        "etikett": "b",
+        "fraga": "<p>Bestäm \\(iz_1\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in \\(i\\) och använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[i(-1+5i)=-i+5i^2=-5-i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-5-i\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "traningsniva": 1,
+        "traningsniva": 2,
         "arbetsinsats": 1
       },
       {
-        "ledtrad": "<p>Hur många produkter blir det, och vad är \\(i^2\\)?</p>", "etikett": "c",
-        "fraga": "<p>Bestäm \\(z_1z_2\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(-1+5i)(3+2i)=-3-2i+15i+10i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[-3+13i-10=-13+13i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-13+13i\\).</p></div>",
+        "ledtrad": "<p>Vad blir konjugatet till \\(z_2\\)? Hur många produkter blir det när parenteserna multipliceras?</p>",
+        "etikett": "c",
+        "fraga": "<p>Bestäm \\(z_1\\overline{z_2}\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_2}=3-2i\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(-1+5i)(3-2i)=-3+2i+15i-10i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[-3+17i+10=7+17i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7+17i\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "traningsniva": 1,
+        "traningsniva": 2,
         "arbetsinsats": 1
       },
       {
-        "ledtrad": "<p>Vilken del av talet byter tecken i konjugatet?</p>", "etikett": "d",
-        "fraga": "<p>Bestäm \\(\\overline{z_1}\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_1}=\\overline{-1+5i}=-1-5i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\overline{z_1}=-1-5i\\).</p></div>",
+        "ledtrad": "<p>Vad blir produkten på formen \\(a+bi\\)? Vilket av talen \\(a\\) och \\(b\\) är imaginärdelen?</p>",
+        "etikett": "d",
+        "fraga": "<p>Bestäm imaginärdelen av \\(z_1z_2\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(-1+5i)(3+2i)=-3-2i+15i+10i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[-3+13i-10=-13+13i\\]</div></li><li><p class=\"facit-rubrik\">Imaginärdelen: talet framför \\(i\\)</p><div class=\"facit-matte\">\\[\\operatorname{Im}(z_1z_2)=13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(13\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "traningsniva": 1,
+        "traningsniva": 2,
         "arbetsinsats": 1
       }
     ],
     "familjNyckel": "konjugat_raknesatt__rakna_med_komplexa_tal",
-    "ledtrad": "<p>Vilka delar hör ihop när du adderar och subtraherar? Vad är \\(i^2\\)?</p>",
+    "ledtrad": "<p>Vad är \\(i^2\\)? Vilka termer hör ihop efter multiplikationen?</p>",
     "spelIntro": "<p>Låt \\(z_1=-1+5i\\) och \\(z_2=3+2i\\).</p>",
-    "traningsniva": 1,
+    "traningsniva": 2,
     "arbetsinsats": 3,
     "omrTidigare": [
       "komplex_aritmetik"
@@ -72972,18 +73021,18 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Låt \\(z_1=7-2i\\) och \\(z_2=1-4i\\).</p><p>a) Bestäm \\(z_1+z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Bestäm \\(z_1-z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) Bestäm \\(z_1z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) Bestäm \\(\\overline{z_1}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(7-2i)+(1-4i)=(7+1)+(-2-4)i=8-6i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8-6i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(7-2i)-(1-4i)=(7-1)+(-2+4)i=6+2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6+2i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(7-2i)(1-4i)=7-28i-2i+8i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[7-30i-8=-1-30i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-1-30i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_1}=\\overline{7-2i}=7+2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\overline{z_1}=7+2i\\).</p></div></div></div>",
+    "t": "<p>Låt \\(z_1=7-2i\\) och \\(z_2=1-4i\\).</p><p>a) Bestäm \\(2z_1+z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Bestäm \\(z_1-3z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) Bestäm \\(z_1^2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) Bestäm \\(\\overline{z_2}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in 2 och addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[2(7-2i)+(1-4i)=(14-4i)+(1-4i)=15-8i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(15-8i\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in 3 och subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(7-2i)-3(1-4i)=(7-2i)-(3-12i)=4+10i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4+10i\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andra kvadreringsregeln: \\((a-b)^2=a^2-2ab+b^2\\)</p><div class=\"facit-matte\">\\[(7-2i)^2=7^2-2\\cdot7\\cdot 2i+(2i)^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[49-28i-4=45-28i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(45-28i\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_2}=\\overline{1-4i}=1+4i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1+4i\\)</p></div></div></div>",
     "familj": "Räkna med komplexa tal",
     "formaga": [
       "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
-      "8-6*i",
-      "6+2*i",
-      "-1-30*i",
-      "7+2*i"
+      "15-8*i",
+      "4+10*i",
+      "45-28*i",
+      "1+4*i"
     ],
     "tolerans": [
       null,
@@ -73013,36 +73062,40 @@ window.BANKMATO2 = [
     "spelDelning": "deluppgifter",
     "spelDelar": [
       {
-        "ledtrad": "<p>Vad är summan av realdelarna? Vad är summan av imaginärdelarna?</p>", "etikett": "a",
-        "fraga": "<p>Bestäm \\(z_1+z_2\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(7-2i)+(1-4i)=(7+1)+(-2-4)i=8-6i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8-6i\\).</p></div>",
+        "ledtrad": "<p>I vilken ordning räknar du? Vilka delar hör sedan ihop?</p>",
+        "etikett": "a",
+        "fraga": "<p>Bestäm \\(2z_1+z_2\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in 2 och addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[2(7-2i)+(1-4i)=(14-4i)+(1-4i)=15-8i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(15-8i\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
         "arbetsinsats": 1
       },
       {
-        "ledtrad": "<p>Vilka tecken får det andra talets delar när parentesen tas bort?</p>", "etikett": "b",
-        "fraga": "<p>Bestäm \\(z_1-z_2\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(7-2i)-(1-4i)=(7-1)+(-2+4)i=6+2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6+2i\\).</p></div>",
+        "ledtrad": "<p>Vad blir det andra talet efter multiplikationen? Vad gör minustecknet med båda delarna?</p>",
+        "etikett": "b",
+        "fraga": "<p>Bestäm \\(z_1-3z_2\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in 3 och subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(7-2i)-3(1-4i)=(7-2i)-(3-12i)=4+10i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4+10i\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
         "arbetsinsats": 1
       },
       {
-        "ledtrad": "<p>Vilka två av produkterna är reella? Vad är \\(i^2\\)?</p>", "etikett": "c",
-        "fraga": "<p>Bestäm \\(z_1z_2\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(7-2i)(1-4i)=7-28i-2i+8i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[7-30i-8=-1-30i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-1-30i\\).</p></div>",
+        "ledtrad": "<p>Vilken regel gäller för kvadraten på en parentes? Vad är \\(i^2\\)?</p>",
+        "etikett": "c",
+        "fraga": "<p>Bestäm \\(z_1^2\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andra kvadreringsregeln: \\((a-b)^2=a^2-2ab+b^2\\)</p><div class=\"facit-matte\">\\[(7-2i)^2=7^2-2\\cdot7\\cdot 2i+(2i)^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[49-28i-4=45-28i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(45-28i\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
         "arbetsinsats": 1
       },
       {
-        "ledtrad": "<p>Var hamnar talet när det speglas i den reella axeln?</p>", "etikett": "d",
-        "fraga": "<p>Bestäm \\(\\overline{z_1}\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_1}=\\overline{7-2i}=7+2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\overline{z_1}=7+2i\\).</p></div>",
+        "ledtrad": "<p>Vilken del av talet byter tecken i konjugatet?</p>",
+        "etikett": "d",
+        "fraga": "<p>Bestäm \\(\\overline{z_2}\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_2}=\\overline{1-4i}=1+4i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1+4i\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
@@ -73050,7 +73103,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "konjugat_raknesatt__rakna_med_komplexa_tal",
-    "ledtrad": "<p>Vilka delar hör ihop när du adderar och subtraherar? Vad är \\(i^2\\)?</p>",
+    "ledtrad": "<p>Vad räknar du ut först: produkten eller summan? Vad är \\(i^2\\)?</p>",
     "spelIntro": "<p>Låt \\(z_1=7-2i\\) och \\(z_2=1-4i\\).</p>",
     "traningsniva": 1,
     "arbetsinsats": 3,
@@ -73069,18 +73122,18 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Låt \\(z_1=3-6i\\) och \\(z_2=-2-i\\).</p><p>a) Bestäm \\(z_1+z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Bestäm \\(z_1-z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) Bestäm \\(z_1z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) Bestäm \\(\\overline{z_1}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(3-6i)+(-2-i)=(3-2)+(-6-1)i=1-7i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1-7i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(3-6i)-(-2-i)=(3+2)+(-6+1)i=5-5i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5-5i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(3-6i)(-2-i)=-6-3i+12i+6i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[-6+9i-6=-12+9i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-12+9i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_1}=\\overline{3-6i}=3+6i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\overline{z_1}=3+6i\\).</p></div></div></div>",
+    "t": "<p>Låt \\(z_1=3-6i\\) och \\(z_2=-2-i\\).</p><p>a) Bestäm \\(\\overline{z_1}+z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Bestäm \\(z_1-\\overline{z_2}\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) Bestäm \\(z_1\\overline{z_1}\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) Bestäm \\(\\overline{z_1+z_2}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_1}=3+6i\\]</div></li><li><p class=\"facit-rubrik\">Addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(3+6i)+(-2-i)=1+5i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1+5i\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_2}=-2+i\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(3-6i)-(-2+i)=5-7i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5-7i\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett tal gånger sitt konjugat: \\((a+bi)(a-bi)=a^2+b^2\\)</p><div class=\"facit-matte\">\\[(3-6i)(3+6i)=3^2+6^2=45\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(45\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera först realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[z_1+z_2=(3-6i)+(-2-i)=1-7i\\]</div></li><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{1-7i}=1+7i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1+7i\\)</p></div></div></div>",
     "familj": "Räkna med komplexa tal",
     "formaga": [
       "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
-      "1-7*i",
-      "5-5*i",
-      "-12+9*i",
-      "3+6*i"
+      "1+5*i",
+      "5-7*i",
+      "45",
+      "1+7*i"
     ],
     "tolerans": [
       null,
@@ -73110,46 +73163,50 @@ window.BANKMATO2 = [
     "spelDelning": "deluppgifter",
     "spelDelar": [
       {
-        "ledtrad": "<p>Vilka delar hör ihop när du adderar komplexa tal?</p>", "etikett": "a",
-        "fraga": "<p>Bestäm \\(z_1+z_2\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(3-6i)+(-2-i)=(3-2)+(-6-1)i=1-7i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1-7i\\).</p></div>",
+        "ledtrad": "<p>Vad blir konjugatet till \\(z_1\\)? Vilka delar hör sedan ihop?</p>",
+        "etikett": "a",
+        "fraga": "<p>Bestäm \\(\\overline{z_1}+z_2\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_1}=3+6i\\]</div></li><li><p class=\"facit-rubrik\">Addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(3+6i)+(-2-i)=1+5i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1+5i\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "traningsniva": 1,
+        "traningsniva": 2,
         "arbetsinsats": 1
       },
       {
-        "ledtrad": "<p>Vad händer med båda delarna när det andra talet dras ifrån?</p>", "etikett": "b",
-        "fraga": "<p>Bestäm \\(z_1-z_2\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(3-6i)-(-2-i)=(3+2)+(-6+1)i=5-5i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5-5i\\).</p></div>",
+        "ledtrad": "<p>Vad blir konjugatet till \\(z_2\\)? Vad gör minustecknet med båda delarna?</p>",
+        "etikett": "b",
+        "fraga": "<p>Bestäm \\(z_1-\\overline{z_2}\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_2}=-2+i\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(3-6i)-(-2+i)=5-7i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5-7i\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "traningsniva": 1,
+        "traningsniva": 2,
         "arbetsinsats": 1
       },
       {
-        "ledtrad": "<p>Hur många produkter blir det, och vad är \\(i^2\\)?</p>", "etikett": "c",
-        "fraga": "<p>Bestäm \\(z_1z_2\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(3-6i)(-2-i)=-6-3i+12i+6i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[-6+9i-6=-12+9i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-12+9i\\).</p></div>",
+        "ledtrad": "<p>Vad händer med termerna som innehåller \\(i\\) när ett tal multipliceras med sitt konjugat?</p>",
+        "etikett": "c",
+        "fraga": "<p>Bestäm \\(z_1\\overline{z_1}\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett tal gånger sitt konjugat: \\((a+bi)(a-bi)=a^2+b^2\\)</p><div class=\"facit-matte\">\\[(3-6i)(3+6i)=3^2+6^2=45\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(45\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "traningsniva": 1,
+        "traningsniva": 2,
         "arbetsinsats": 1
       },
       {
-        "ledtrad": "<p>Vilken del av talet byter tecken i konjugatet?</p>", "etikett": "d",
-        "fraga": "<p>Bestäm \\(\\overline{z_1}\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_1}=\\overline{3-6i}=3+6i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\overline{z_1}=3+6i\\).</p></div>",
+        "ledtrad": "<p>Vad ska räknas ut först, summan eller konjugatet?</p>",
+        "etikett": "d",
+        "fraga": "<p>Bestäm \\(\\overline{z_1+z_2}\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera först realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[z_1+z_2=(3-6i)+(-2-i)=1-7i\\]</div></li><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{1-7i}=1+7i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1+7i\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "traningsniva": 1,
+        "traningsniva": 2,
         "arbetsinsats": 1
       }
     ],
     "familjNyckel": "konjugat_raknesatt__rakna_med_komplexa_tal",
-    "ledtrad": "<p>Vilka delar hör ihop när du adderar och subtraherar? Vad är \\(i^2\\)?</p>",
+    "ledtrad": "<p>Vilken del byter tecken i ett konjugat? I vilken ordning räknar du?</p>",
     "spelIntro": "<p>Låt \\(z_1=3-6i\\) och \\(z_2=-2-i\\).</p>",
-    "traningsniva": 1,
+    "traningsniva": 2,
     "arbetsinsats": 3,
     "omrTidigare": [
       "komplex_aritmetik"
@@ -73166,18 +73223,18 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Låt \\(z_1=4+5i\\) och \\(z_2=2+3i\\).</p><p>a) Bestäm \\(z_1+z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Bestäm \\(z_1-z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) Bestäm \\(z_1z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) Bestäm \\(\\overline{z_1}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(4+5i)+(2+3i)=(4+2)+(5+3)i=6+8i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6+8i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(4+5i)-(2+3i)=(4-2)+(5-3)i=2+2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2+2i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(4+5i)(2+3i)=8+12i+10i+15i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[8+22i-15=-7+22i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-7+22i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_1}=\\overline{4+5i}=4-5i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\overline{z_1}=4-5i\\).</p></div></div></div>",
+    "t": "<p>Låt \\(z_1=4+5i\\) och \\(z_2=2+3i\\).</p><p>a) Bestäm \\(z_2-z_1\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Bestäm \\(iz_1\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) Bestäm \\(z_1\\overline{z_2}\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) Bestäm imaginärdelen av \\(z_1z_2\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(2+3i)-(4+5i)=-2-2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-2-2i\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in \\(i\\) och använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[i(4+5i)=4i+5i^2=-5+4i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-5+4i\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_2}=2-3i\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(4+5i)(2-3i)=8-12i+10i-15i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[8-2i+15=23-2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(23-2i\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(4+5i)(2+3i)=8+12i+10i+15i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[8+22i-15=-7+22i\\]</div></li><li><p class=\"facit-rubrik\">Imaginärdelen: talet framför \\(i\\)</p><div class=\"facit-matte\">\\[\\operatorname{Im}(z_1z_2)=22\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(22\\)</p></div></div></div>",
     "familj": "Räkna med komplexa tal",
     "formaga": [
       "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
-      "6+8*i",
-      "2+2*i",
-      "-7+22*i",
-      "4-5*i"
+      "-2-2*i",
+      "-5+4*i",
+      "23-2*i",
+      "22"
     ],
     "tolerans": [
       null,
@@ -73207,46 +73264,50 @@ window.BANKMATO2 = [
     "spelDelning": "deluppgifter",
     "spelDelar": [
       {
-        "ledtrad": "<p>Vad är summan av realdelarna? Vad är summan av imaginärdelarna?</p>", "etikett": "a",
-        "fraga": "<p>Bestäm \\(z_1+z_2\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(4+5i)+(2+3i)=(4+2)+(5+3)i=6+8i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6+8i\\).</p></div>",
+        "ledtrad": "<p>Vilket tal står först? Vad gör minustecknet med båda delarna i det andra?</p>",
+        "etikett": "a",
+        "fraga": "<p>Bestäm \\(z_2-z_1\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(2+3i)-(4+5i)=-2-2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-2-2i\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "traningsniva": 1,
+        "traningsniva": 2,
         "arbetsinsats": 1
       },
       {
-        "ledtrad": "<p>Vilka tecken får det andra talets delar när parentesen tas bort?</p>", "etikett": "b",
-        "fraga": "<p>Bestäm \\(z_1-z_2\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(4+5i)-(2+3i)=(4-2)+(5-3)i=2+2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2+2i\\).</p></div>",
+        "ledtrad": "<p>Vad blir \\(i\\) gånger realdelen, och vad blir \\(i\\) gånger imaginärdelen?</p>",
+        "etikett": "b",
+        "fraga": "<p>Bestäm \\(iz_1\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in \\(i\\) och använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[i(4+5i)=4i+5i^2=-5+4i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-5+4i\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "traningsniva": 1,
+        "traningsniva": 2,
         "arbetsinsats": 1
       },
       {
-        "ledtrad": "<p>Vilka två av produkterna är reella? Vad är \\(i^2\\)?</p>", "etikett": "c",
-        "fraga": "<p>Bestäm \\(z_1z_2\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(4+5i)(2+3i)=8+12i+10i+15i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[8+22i-15=-7+22i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-7+22i\\).</p></div>",
+        "ledtrad": "<p>Vad blir konjugatet till \\(z_2\\)? Hur många produkter blir det när parenteserna multipliceras?</p>",
+        "etikett": "c",
+        "fraga": "<p>Bestäm \\(z_1\\overline{z_2}\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_2}=2-3i\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(4+5i)(2-3i)=8-12i+10i-15i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[8-2i+15=23-2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(23-2i\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "traningsniva": 1,
+        "traningsniva": 2,
         "arbetsinsats": 1
       },
       {
-        "ledtrad": "<p>Var hamnar talet när det speglas i den reella axeln?</p>", "etikett": "d",
-        "fraga": "<p>Bestäm \\(\\overline{z_1}\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_1}=\\overline{4+5i}=4-5i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\overline{z_1}=4-5i\\).</p></div>",
+        "ledtrad": "<p>Vad blir produkten på formen \\(a+bi\\)? Vilket av talen \\(a\\) och \\(b\\) är imaginärdelen?</p>",
+        "etikett": "d",
+        "fraga": "<p>Bestäm imaginärdelen av \\(z_1z_2\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(4+5i)(2+3i)=8+12i+10i+15i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[8+22i-15=-7+22i\\]</div></li><li><p class=\"facit-rubrik\">Imaginärdelen: talet framför \\(i\\)</p><div class=\"facit-matte\">\\[\\operatorname{Im}(z_1z_2)=22\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(22\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "traningsniva": 1,
+        "traningsniva": 2,
         "arbetsinsats": 1
       }
     ],
     "familjNyckel": "konjugat_raknesatt__rakna_med_komplexa_tal",
-    "ledtrad": "<p>Vilka delar hör ihop när du adderar och subtraherar? Vad är \\(i^2\\)?</p>",
+    "ledtrad": "<p>Vad är \\(i^2\\)? Vilka termer hör ihop efter multiplikationen?</p>",
     "spelIntro": "<p>Låt \\(z_1=4+5i\\) och \\(z_2=2+3i\\).</p>",
-    "traningsniva": 1,
+    "traningsniva": 2,
     "arbetsinsats": 3,
     "omrTidigare": [
       "komplex_aritmetik"
@@ -73275,7 +73336,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "uttryck",
     "familjNyckel": "konjugat_raknesatt__division_av_komplexa_tal",
-    "ledtrad": "<p>Förläng bråket med nämnarens konjugat, \\(1-i\\). Då blir nämnaren ett reellt tal.</p>",
+    "ledtrad": "<p>Vad ska du förlänga med för att nämnaren ska bli reell? Vad blir \\(7+i\\) gånger det talet?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -73305,7 +73366,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "uttryck",
     "familjNyckel": "konjugat_raknesatt__division_av_komplexa_tal",
-    "ledtrad": "<p>Förläng bråket med nämnarens konjugat, \\(2+i\\). Då blir nämnaren ett reellt tal.</p>",
+    "ledtrad": "<p>Vilket är nämnarens konjugat? Vad blir nämnaren gånger det?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -73410,7 +73471,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "uttryck",
     "familjNyckel": "konjugat_raknesatt__division_av_komplexa_tal",
-    "ledtrad": "<p>Förläng bråket med nämnarens konjugat, \\(1+2i\\). Då blir nämnaren ett reellt tal.</p>",
+    "ledtrad": "<p>Vilket tal är konjugat till \\(1-2i\\)? Vad blir \\(i^2\\) i täljaren?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -73440,7 +73501,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "uttryck",
     "familjNyckel": "konjugat_raknesatt__division_av_komplexa_tal",
-    "ledtrad": "<p>Förläng bråket med nämnarens konjugat, \\(2-i\\). Då blir nämnaren ett reellt tal.</p>",
+    "ledtrad": "<p>Vad blir nämnaren när du förlänger med dess konjugat? Vad blir täljaren?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -73470,7 +73531,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "uttryck",
     "familjNyckel": "konjugat_raknesatt__division_av_komplexa_tal",
-    "ledtrad": "<p>Förläng bråket med nämnarens konjugat, \\(1+i\\). Då blir nämnaren ett reellt tal.</p>",
+    "ledtrad": "<p>Hur blir du av med \\(i\\) i nämnaren? Kan du förkorta efteråt?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -73500,7 +73561,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "uttryck",
     "familjNyckel": "konjugat_raknesatt__division_av_komplexa_tal",
-    "ledtrad": "<p>Förläng bråket med nämnarens konjugat, \\(2-2i\\). Då blir nämnaren ett reellt tal.</p>",
+    "ledtrad": "<p>Kan bråket förkortas innan du förlänger? Vilket är sedan nämnarens konjugat?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -73530,7 +73591,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "uttryck",
     "familjNyckel": "konjugat_raknesatt__division_av_komplexa_tal",
-    "ledtrad": "<p>Förläng bråket med nämnarens konjugat, \\(1-2i\\). Då blir nämnaren ett reellt tal.</p>",
+    "ledtrad": "<p>Vad är konjugatet till \\(1+2i\\)? Vilka delar får täljaren när du har multiplicerat ihop den?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -73560,7 +73621,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "uttryck",
     "familjNyckel": "konjugat_raknesatt__division_av_komplexa_tal",
-    "ledtrad": "<p>Förläng bråket med nämnarens konjugat, \\(3+i\\). Då blir nämnaren ett reellt tal.</p>",
+    "ledtrad": "<p>Vilket tal gör \\(3-i\\) reellt när du multiplicerar med det?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -73786,7 +73847,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "konjugat_raknesatt__konjugat_och_absolutbelopp_av_komplexa_tal",
-    "ledtrad": "<p>Konjugatet byter tecken på imaginärdelen. Absolutbeloppet av \\(a+bi\\) är \\(\\sqrt{a^2+b^2}\\).</p>",
+    "ledtrad": "<p>Vad är avståndet från origo till talet? Vilken del byter tecken i konjugatet?</p>",
     "spelIntro": "<p>Bestäm för \\(z=3-4i\\):</p>",
     "traningsniva": 1,
     "arbetsinsats": 2,
@@ -73980,7 +74041,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "imaginara_tal__imaginara_tal_och_potenser_av_i",
-    "ledtrad": "<p>Skriv först uttrycket som en enda potens av \\(i\\). Dela sedan exponenten med 4 och titta på resten.</p>",
+    "ledtrad": "<p>Kan uttrycket skrivas som en enda potens av \\(i\\)? Vilken rest får exponenten vid division med 4?</p>",
     "spelIntro": "<p>Bestäm.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -74242,7 +74303,7 @@ window.BANKMATO2 = [
       "procedur"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Addera realdelarna för sig och imaginärdelarna för sig.</p>",
+    "ledtrad": "<p>Vilka termer är reella, och vilka är imaginära?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -74274,7 +74335,7 @@ window.BANKMATO2 = [
       "procedur"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Det är definitionen av \\(i\\).</p>",
+    "ledtrad": "<p>Hur är talet \\(i\\) definierat?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -74309,7 +74370,7 @@ window.BANKMATO2 = [
       "procedur"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Multiplicera båda delarna med 3.</p>",
+    "ledtrad": "<p>Vilka termer ska trean multipliceras med?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -74404,7 +74465,7 @@ window.BANKMATO2 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Ett komplext tal \\(a+bi\\) har realdelen \\(a\\).</p>",
+    "ledtrad": "<p>Vilken del av talet står utan \\(i\\)?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -74554,7 +74615,7 @@ window.BANKMATO2 = [
       "begrepp"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Konjugatet byter tecken på imaginärdelen.</p>",
+    "ledtrad": "<p>Vilken del av talet byter tecken i konjugatet?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -74610,7 +74671,7 @@ window.BANKMATO2 = [
     "miniräknare": true,
     "geogebra": false,
     "självrättning": true,
-    "ledtrad": "<p>Förläng med konjugatet till nämnaren och skriv kvoten på formen \\(x+yi\\).</p>",
+    "ledtrad": "<p>Vad blir kvoten på formen \\(x+yi\\)? Vilken del ska vara noll?</p>",
     "spel": true,
     "traningsniva": 4,
     "arbetsinsats": 2,
@@ -74897,7 +74958,7 @@ window.BANKMATO2 = [
     "självrättning": false,
     "spel": false,
     "familjNyckel": "komplexa_vektorer__komplexa_tal_som_punkter_och_vektorer",
-    "ledtrad": "<p>Addera realdelarna och imaginärdelarna var för sig. Absolutbeloppet är avståndet till origo.</p>",
+    "ledtrad": "<p>Vad blir realdelarna tillsammans, och vad blir imaginärdelarna tillsammans? Hur långt från origo ligger summan?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -75169,7 +75230,7 @@ window.BANKMATO2 = [
     "självrättning": false,
     "spel": false,
     "familjNyckel": "avlasa_rita__ortslinjer_och_omraden_i_komplexa_talplanet",
-    "ledtrad": "<p>Läs av \\(z_1\\) och \\(z_2\\) i figuren. Argumentet är vinkeln från positiva reella axeln till punkten.</p>",
+    "ledtrad": "<p>Vilka tal ligger i \\(z_1\\) och \\(z_2\\)? Åt vilket håll från origo ligger punkten i b, och vad motsvarar \\(x\\) och \\(y\\) i c?</p>",
     "traningsniva": 4,
     "arbetsinsats": 3,
     "omrTidigare": [
@@ -75204,7 +75265,7 @@ window.BANKMATO2 = [
     "självrättning": false,
     "spel": false,
     "familjNyckel": "avlasa_rita__ortslinjer_och_omraden_i_komplexa_talplanet",
-    "ledtrad": "<p>Läs av \\(z_1\\) och \\(z_2\\) i figuren. Argumentet är vinkeln från positiva reella axeln till punkten.</p>",
+    "ledtrad": "<p>Vilka tal ligger i \\(z_1\\) och \\(z_2\\)? Åt vilket håll från origo ligger punkten i b, och vad motsvarar \\(x\\) och \\(y\\) i c?</p>",
     "traningsniva": 4,
     "arbetsinsats": 3,
     "omrTidigare": [
@@ -75320,7 +75381,7 @@ window.BANKMATO2 = [
     "självrättning": false,
     "spel": false,
     "familjNyckel": "avlasa_rita__ortslinjer_och_omraden_i_komplexa_talplanet",
-    "ledtrad": "<p>Läs av \\(z_1\\) och \\(z_2\\) i figuren. Argumentet är vinkeln från positiva reella axeln till punkten.</p>",
+    "ledtrad": "<p>Vilka tal ligger i \\(z_1\\) och \\(z_2\\)? Vad betyder absolutbeloppet av en skillnad i talplanet?</p>",
     "traningsniva": 4,
     "arbetsinsats": 3,
     "omrTidigare": [
@@ -75667,7 +75728,7 @@ window.BANKMATO2 = [
     "självrättning": false,
     "spel": false,
     "familjNyckel": "avlasa_rita__ortslinjer_och_omraden_i_komplexa_talplanet",
-    "ledtrad": "<p>Läs av \\(z_1\\) och \\(z_2\\) i figuren. Argumentet är vinkeln från positiva reella axeln till punkten.</p>",
+    "ledtrad": "<p>Vilka tal ligger i \\(z_1\\) och \\(z_2\\)? Åt vilket håll från origo ligger punkten i b, och vad motsvarar \\(x\\) och \\(y\\) i c?</p>",
     "traningsniva": 4,
     "arbetsinsats": 3,
     "omrTidigare": [
@@ -75730,7 +75791,7 @@ window.BANKMATO2 = [
     "rättSvar": 5,
     "tolerans": 0.01,
     "självrättning": true,
-    "ledtrad": "<p>Avståndet mellan två tal är absolutbeloppet av deras skillnad.</p>",
+    "ledtrad": "<p>Vad får du om du tar skillnaden mellan talen? Vad betyder absolutbeloppet av den?</p>",
     "svarFormat": "numeriskt",
     "traningsniva": 1,
     "arbetsinsats": 1,
@@ -76255,7 +76316,7 @@ window.BANKMATO2 = [
     "självrättning": false,
     "spel": false,
     "familjNyckel": "avlasa_rita__ortslinjer_och_omraden_i_komplexa_talplanet",
-    "ledtrad": "<p>Läs av \\(z_1\\) och \\(z_2\\) i figuren. Argumentet är vinkeln från positiva reella axeln till punkten.</p>",
+    "ledtrad": "<p>Vilka tal ligger i \\(z_1\\) och \\(z_2\\)? Vad betyder absolutbeloppet av en skillnad i talplanet?</p>",
     "traningsniva": 4,
     "arbetsinsats": 3,
     "omrTidigare": [
@@ -76541,7 +76602,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "mult_div_polar__avbildningar_rotation_och_skalning_med_komplexa_tal",
-    "ledtrad": "<p>Punkten \\((a,b)\\) motsvarar talet \\(a+bi\\).</p>",
+    "ledtrad": "<p>Vilken koordinat motsvarar realdelen, och vilken motsvarar imaginärdelen?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -76957,7 +77018,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "avlasa_rita__ortslinjer_och_omraden_i_komplexa_talplanet",
-    "ledtrad": "<p>Skriv \\(|z+2-i|\\) som \\(|z-(-2+i)|\\). Olikheten beskriver punkter som ligger närmare än 3 från en punkt.</p>",
+    "ledtrad": "<p>Vad betyder absolutbeloppet av en skillnad i talplanet? Vilken punkt mäts avståndet från?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -76992,7 +77053,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "avlasa_rita__ortslinjer_och_omraden_i_komplexa_talplanet",
-    "ledtrad": "<p>Skriv båda cirklarnas ekvationer med \\(x\\) och \\(y\\) och subtrahera dem. Då försvinner kvadraterna.</p>",
+    "ledtrad": "<p>Hur ser cirklarnas ekvationer ut med \\(x\\) och \\(y\\)? Vad händer med kvadraterna om du subtraherar den ena från den andra?</p>",
     "traningsniva": 4,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -77388,7 +77449,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "avlasa_rita__ortslinjer_och_omraden_i_komplexa_talplanet",
-    "ledtrad": "<p>Realdelen är x-koordinaten och imaginärdelen y-koordinaten. Konjugatet byter tecken på imaginärdelen.</p>",
+    "ledtrad": "<p>Vilken del av talet står utan \\(i\\)? Vilken del byter tecken i konjugatet?</p>",
     "spelIntro": "<p>För \\(z=-4+3i\\), bestäm</p>",
     "traningsniva": 1,
     "arbetsinsats": 3,
@@ -77561,7 +77622,7 @@ window.BANKMATO2 = [
       "begrepp"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Realdelen läses på den vågräta axeln och imaginärdelen på den lodräta.</p>",
+    "ledtrad": "<p>Vilken koordinat ger realdelen, och vilken ger imaginärdelen?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -77630,7 +77691,7 @@ window.BANKMATO2 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Avståndet till origo är absolutbeloppet.</p>",
+    "ledtrad": "<p>Vilka kateter har den rätvinkliga triangeln från origo till talet?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -77699,7 +77760,7 @@ window.BANKMATO2 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Avståndet mellan \\(z\\) och \\(w\\) är \\(|z-w|\\).</p>",
+    "ledtrad": "<p>Hur långt är det mellan punkterna i sidled, och hur långt är det i höjdled?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -77797,7 +77858,7 @@ window.BANKMATO2 = [
       "begrepp"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Mittpunkten är medelvärdet av talen.</p>",
+    "ledtrad": "<p>Vad är medelvärdet av realdelarna? Vad är medelvärdet av imaginärdelarna?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -77905,7 +77966,7 @@ window.BANKMATO2 = [
     "miniräknare": false,
     "geogebra": false,
     "självrättning": true,
-    "ledtrad": "<p>Avståndet mellan två punkter är beloppet av skillnaden.</p>",
+    "ledtrad": "<p>Vad blir \\(z_1-z_2\\)? Hur långt från origo ligger den skillnaden?</p>",
     "spel": true,
     "traningsniva": 3,
     "arbetsinsats": 2,
@@ -77944,7 +78005,7 @@ window.BANKMATO2 = [
       false
     ],
     "familjNyckel": "mult_div_polar__multiplikation_och_division_i_polar_form",
-    "ledtrad": "<p>Vid multiplikation multipliceras beloppen och argumenten adderas. Vid division delas beloppen och argumenten subtraheras.</p>",
+    "ledtrad": "<p>Vad händer med beloppen och med argumenten när talen multipliceras? Vad händer när de divideras?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>De komplexa talen är</p><p>\\[ z_1=2(\\cos30^\\circ+i\\sin30^\\circ) \\]</p><p>och</p><p>\\[ z_2=3(\\cos(-45^\\circ)+i\\sin(-45^\\circ)). \\]</p><p>Bestäm i polär form</p>",
     "spelDelar": [
@@ -78018,7 +78079,7 @@ window.BANKMATO2 = [
       true
     ],
     "familjNyckel": "mult_div_polar__multiplikation_och_division_i_polar_form",
-    "ledtrad": "<p>Vid multiplikation multipliceras beloppen och argumenten adderas. Vid division delas beloppen och argumenten subtraheras.</p>",
+    "ledtrad": "<p>Vilka argument ska läggas ihop, och vilka ska dras ifrån varandra? Vad gör du med beloppen?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Beräkna i polär form.</p>",
     "spelDelar": [
@@ -78157,7 +78218,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "polar_form__vaxla_mellan_former_for_komplexa_tal",
-    "ledtrad": "<p>Beloppet är \\(\\sqrt{a^2+b^2}\\). Rita talet för att se i vilken kvadrant argumentet ligger.</p>",
+    "ledtrad": "<p>Hur långt från origo ligger varje tal? I vilken riktning från origo ligger det?</p>",
     "spelIntro": "<p>Skriv på polär form.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
@@ -78187,7 +78248,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "mult_div_polar__multiplikation_och_division_i_polar_form",
-    "ledtrad": "<p>Vid multiplikation multipliceras beloppen och argumenten adderas. Vid division delas beloppen och argumenten subtraheras.</p>",
+    "ledtrad": "<p>Vad händer med ett negativt argument när du multiplicerar, och vad händer när du dividerar?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -78228,7 +78289,7 @@ window.BANKMATO2 = [
       true
     ],
     "familjNyckel": "polar_form__vaxla_mellan_former_for_komplexa_tal",
-    "ledtrad": "<p>Beloppet är \\(\\sqrt{a^2+b^2}\\). Rita talet för att se i vilken kvadrant argumentet ligger.</p>",
+    "ledtrad": "<p>I vilken kvadrant eller på vilken axel ligger varje tal? Hur långt är det till origo?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Skriv på polär form med \\(0\\le v&lt;2\\pi\\).</p>",
     "spelDelar": [
@@ -78345,7 +78406,7 @@ window.BANKMATO2 = [
       true
     ],
     "familjNyckel": "polar_form__vaxla_mellan_former_for_komplexa_tal",
-    "ledtrad": "<p>Räkna ut cosinus och sinus för vinkeln och multiplicera med beloppet.</p>",
+    "ledtrad": "<p>Vilka värden har cosinus och sinus för varje vinkel? Vad ska de multipliceras med?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Skriv på formen \\(a+bi\\).</p>",
     "spelDelar": [
@@ -78494,7 +78555,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "polar_form__vaxla_mellan_former_for_komplexa_tal",
-    "ledtrad": "<p>Beloppet är \\(\\sqrt{a^2+b^2}\\). Rita talet för att se i vilken kvadrant argumentet ligger.</p>",
+    "ledtrad": "<p>Hur stor är vinkeln från den positiva reella axeln till varje tal? Hur långt är det till origo?</p>",
     "spelIntro": "<p>Skriv i polär form \\(r(\\cos v+i\\sin v)\\), med \\(0\\le v&lt;2\\pi\\).</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -78575,7 +78636,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "mult_div_polar__multiplikation_och_division_i_polar_form",
-    "ledtrad": "<p>Vid multiplikation multipliceras beloppen och argumenten adderas. Vid division delas beloppen och argumenten subtraheras. Omvandla till rektangulär form med exakta värden på cosinus och sinus.</p>",
+    "ledtrad": "<p>Vad gör du med belopp och argument i en produkt och i en kvot? Vilka värden har cosinus och sinus för den nya vinkeln?</p>",
     "spelIntro": "<p>De komplexa talen är</p><p>\\[z_1=3\\left(\\cos\\frac\\pi6+i\\sin\\frac\\pi6\\right),\\qquad z_2=2\\left(\\cos\\frac\\pi3+i\\sin\\frac\\pi3\\right).\\]</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
@@ -78621,7 +78682,7 @@ window.BANKMATO2 = [
       false
     ],
     "familjNyckel": "polar_form__absolutbelopp_och_argument_for_komplexa_tal",
-    "ledtrad": "<p>Vid multiplikation multipliceras beloppen och argumenten adderas. Vid division delas beloppen och argumenten subtraheras.</p>",
+    "ledtrad": "<p>Hur kan en kvadrat skrivas som en produkt? Vilket belopp och vilket argument har talet 1?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>\\[z_1=3\\left(\\cos20^\\circ+i\\sin20^\\circ\\right),\\qquad z_2=2\\left(\\cos40^\\circ+i\\sin40^\\circ\\right).\\]</p><p>Räkna utan att gå över till rektangulär form.</p>",
     "spelDelar": [
@@ -78770,7 +78831,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "polar_form__vaxla_mellan_former_for_komplexa_tal",
-    "ledtrad": "<p>Räkna ut cosinus och sinus för vinkeln och multiplicera med beloppet.</p>",
+    "ledtrad": "<p>Vilket tecken har cosinus och sinus i vinkelns kvadrant? Vad blir de gånger beloppet?</p>",
     "spelIntro": "<p>Skriv på formen \\(a+bi\\).</p>",
     "traningsniva": 1,
     "arbetsinsats": 3,
@@ -78800,7 +78861,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "polar_form__vaxla_mellan_former_for_komplexa_tal",
-    "ledtrad": "<p>Multiplicera absolutbeloppen och addera argumenten. Räkna sedan ut cosinus och sinus för den nya vinkeln.</p>",
+    "ledtrad": "<p>Vad blir produktens belopp och argument? Räknar räknaren i radianer?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -79066,7 +79127,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "mult_div_polar__multiplikation_och_division_i_polar_form",
-    "ledtrad": "<p>Vid multiplikation multipliceras beloppen och argumenten adderas. Vid division delas beloppen och argumenten subtraheras.</p>",
+    "ledtrad": "<p>Vad händer med argumenten i en produkt och i en kvot? Behöver du dra bort ett helt varv?</p>",
     "spelIntro": "<p>Beräkna i polär form.</p>",
     "traningsniva": 1,
     "arbetsinsats": 2,
@@ -79150,7 +79211,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "polar_form__vaxla_mellan_former_for_komplexa_tal",
-    "ledtrad": "<p>Beloppet är \\(\\sqrt{a^2+b^2}\\). Rita talet för att se i vilken kvadrant argumentet ligger.</p>",
+    "ledtrad": "<p>Var i talplanet ligger varje tal? Vilken rätvinklig triangel ger vinkeln?</p>",
     "spelIntro": "<p>Skriv på polär form med argument i intervallet \\(0\\le v&lt;2\\pi\\).</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
@@ -79181,7 +79242,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "polar_form__vaxla_mellan_former_for_komplexa_tal",
-    "ledtrad": "<p>Beloppet är \\(\\sqrt{a^2+b^2}\\). Rita talet för att se i vilken kvadrant argumentet ligger.</p>",
+    "ledtrad": "<p>Vilka kateter har triangeln från origo till talet? Hur långt är det från \\(180^\\circ\\) till talets riktning?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -79210,7 +79271,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "mult_div_polar__multiplikation_och_division_i_polar_form",
-    "ledtrad": "<p>Vid multiplikation multipliceras beloppen och argumenten adderas. Vid division delas beloppen och argumenten subtraheras.</p>",
+    "ledtrad": "<p>Vad gör du med vinklarna i en produkt och i en kvot? Vad gör du med beloppen?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -79239,7 +79300,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "polar_form__vaxla_mellan_former_for_komplexa_tal",
-    "ledtrad": "<p>Beloppet är \\(\\sqrt{a^2+b^2}\\). Rita talet för att se i vilken kvadrant argumentet ligger.</p>",
+    "ledtrad": "<p>Åt vilket håll från origo ligger talet? Hur stor är vinkeln till den reella axeln?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -79270,7 +79331,7 @@ window.BANKMATO2 = [
     "rättSvar": "2*(cos(2*pi/3)+i*sin(2*pi/3))",
     "tolerans": null,
     "självrättning": true,
-    "ledtrad": "<p>Beloppet är \\(\\sqrt{a^2+b^2}\\). Rita talet för att se i vilken kvadrant argumentet ligger.</p>",
+    "ledtrad": "<p>I vilken kvadrant ligger talet? Vad är avståndet till origo?</p>",
     "svarFormat": "uttryck",
     "traningsniva": 2,
     "arbetsinsats": 2,
@@ -79316,7 +79377,7 @@ window.BANKMATO2 = [
       true
     ],
     "familjNyckel": "polar_form__vaxla_mellan_former_for_komplexa_tal",
-    "ledtrad": "<p>Beloppet är \\(\\sqrt{a^2+b^2}\\). Rita talet för att se i vilken kvadrant argumentet ligger.</p>",
+    "ledtrad": "<p>Vilka tal ligger på en axel, och vilka ligger i en kvadrant? Hur stor är vinkeln till den reella axeln?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Skriv i polär form med argument i intervallet \\(0\\le v&lt;2\\pi\\).</p>",
     "spelDelar": [
@@ -79606,7 +79667,7 @@ window.BANKMATO2 = [
       "numeriskt"
     ],
     "familjNyckel": "polar_form__vaxla_mellan_former_for_komplexa_tal",
-    "ledtrad": "<p>Skriv talet på polär form. Vid en n:te potens upphöjs beloppet till n och argumentet multipliceras med n. För \\(1/z\\) förlänger du med konjugatet.</p>",
+    "ledtrad": "<p>Vad händer med belopp och argument när ett tal upphöjs till 5? Vad kan du förlänga \\(\\frac1z\\) med?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Det komplexa talet är \\(z=1+i\\sqrt3\\).</p>",
     "spelDelar": [
@@ -79720,7 +79781,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "polar_form__vaxla_mellan_former_for_komplexa_tal",
-    "ledtrad": "<p>Beloppet är \\(\\sqrt{a^2+b^2}\\). Rita talet för att se i vilken kvadrant argumentet ligger.</p>",
+    "ledtrad": "<p>Hur långt är varje tal från origo? Vilken vinkel bildar det med den positiva reella axeln?</p>",
     "spelIntro": "<p>Skriv talen på polär form med argument i intervallet \\(0\\le v&lt;2\\pi\\).</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
@@ -80176,7 +80237,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "polar_form__vaxla_mellan_former_for_komplexa_tal",
-    "ledtrad": "<p>Absolutbeloppet av \\(z^n\\) är \\(1{,}1^n\\) och argumentet är \\(0{,}7n\\). Beräkna talen med ett digitalt verktyg och jämför avstånden till \\(-2+i\\).</p>",
+    "ledtrad": "<p>Vad är beloppet och argumentet för \\(z^n\\)? Hur mäter du avståndet till punkten \\(-2+i\\)?</p>",
     "traningsniva": 5,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -80205,7 +80266,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "polar_form__vaxla_mellan_former_for_komplexa_tal",
-    "ledtrad": "<p>Beloppet är \\(\\sqrt{a^2+b^2}\\). Rita talet för att se i vilken kvadrant argumentet ligger.</p>",
+    "ledtrad": "<p>Vilken del av talet är negativ, och var ligger det då? Hur stora är triangelns kateter?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -80249,7 +80310,7 @@ window.BANKMATO2 = [
       true
     ],
     "familjNyckel": "polar_form__vaxla_mellan_former_for_komplexa_tal",
-    "ledtrad": "<p>Beloppet är \\(\\sqrt{a^2+b^2}\\). Rita talet för att se i vilken kvadrant argumentet ligger.</p>",
+    "ledtrad": "<p>I vilken kvadrant ligger varje tal? Vilka av trianglarna har lika långa kateter?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Skriv i polär form.</p>",
     "spelDelar": [
@@ -80346,7 +80407,7 @@ window.BANKMATO2 = [
       true
     ],
     "familjNyckel": "polar_form__vaxla_mellan_former_for_komplexa_tal",
-    "ledtrad": "<p>Talen ligger på någon av axlarna. Beloppet är avståndet till origo och argumentet är 0, \\(\\pi/2\\), \\(\\pi\\) eller \\(3\\pi/2\\).</p>",
+    "ledtrad": "<p>På vilken axel ligger varje tal? Åt vilket håll pekar det från origo?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Skriv i polär form.</p>",
     "spelDelar": [
@@ -80443,7 +80504,7 @@ window.BANKMATO2 = [
       true
     ],
     "familjNyckel": "polar_form__vaxla_mellan_former_for_komplexa_tal",
-    "ledtrad": "<p>Räkna ut cosinus och sinus för vinkeln och multiplicera med beloppet.</p>",
+    "ledtrad": "<p>Åt vilket håll pekar varje vinkel? Vilka värden har cosinus och sinus där?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Skriv på formen \\(a+bi\\).</p>",
     "spelDelar": [
@@ -80569,7 +80630,7 @@ window.BANKMATO2 = [
       true
     ],
     "familjNyckel": "mult_div_polar__multiplikation_och_division_i_polar_form",
-    "ledtrad": "<p>Multiplicera beloppen och addera argumenten.</p>",
+    "ledtrad": "<p>Vad blir produkten av beloppen? Vad händer med de två vinklarna?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Beräkna i polär form.</p>",
     "spelDelar": [
@@ -80652,7 +80713,7 @@ window.BANKMATO2 = [
       true
     ],
     "familjNyckel": "mult_div_polar__multiplikation_och_division_i_polar_form",
-    "ledtrad": "<p>Dela beloppen och subtrahera argumenten.</p>",
+    "ledtrad": "<p>Vad blir kvoten av beloppen? Vilken vinkel ska dras från vilken?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Beräkna i polär form.</p>",
     "spelDelar": [
@@ -80933,7 +80994,7 @@ window.BANKMATO2 = [
       true
     ],
     "familjNyckel": "polar_form__vaxla_mellan_former_for_komplexa_tal",
-    "ledtrad": "<p>Beloppet är \\(\\sqrt{a^2+b^2}\\). Rita talet för att se i vilken kvadrant argumentet ligger. Skriv sedan \\(re^{iv}\\).</p>",
+    "ledtrad": "<p>Vilket belopp och vilket argument har varje tal? Var hamnar de i den exponentiella formen?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Skriv i exponentiell form.</p>",
     "spelDelar": [
@@ -81054,7 +81115,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "polar_form__vaxla_mellan_former_for_komplexa_tal",
-    "ledtrad": "<p>Skriv \\(1+i\\) och \\(-1+i\\) på polär form först. Multiplicera eller dividera sedan beloppen och addera eller subtrahera argumenten.</p>",
+    "ledtrad": "<p>Hur ser \\(1+i\\) och \\(-1+i\\) ut i polär form? Vad gör du sedan med belopp och argument?</p>",
     "spelIntro": "<p>Beräkna och svara i polär form.</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
@@ -81097,7 +81158,7 @@ window.BANKMATO2 = [
       true
     ],
     "familjNyckel": "polar_form__absolutbelopp_och_argument_for_komplexa_tal",
-    "ledtrad": "<p>Lägg till eller dra bort ett helt varv, \\(2\\pi\\), tills argumentet hamnar i intervallet.</p>",
+    "ledtrad": "<p>Hur många radianer är ett helt varv? Hur många varv behöver du lägga till eller dra bort?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Skriv om så att argumentet ligger i intervallet \\(-\\pi&lt;v\\le\\pi\\).</p>",
     "spelDelar": [
@@ -81210,7 +81271,7 @@ window.BANKMATO2 = [
       true
     ],
     "familjNyckel": "polar_form__vaxla_mellan_former_for_komplexa_tal",
-    "ledtrad": "<p>Beloppet av en produkt är produkten av beloppen, och beloppet av en kvot är kvoten av beloppen.</p>",
+    "ledtrad": "<p>Vilket belopp har varje faktor för sig? Hur hör de ihop med beloppet av hela uttrycket?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Beräkna absolutbeloppet av produkten eller kvoten utan att först skriva på formen \\(a+bi\\).</p>",
     "spelDelar": [
@@ -81366,7 +81427,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "polar_form__vaxla_mellan_former_for_komplexa_tal",
-    "ledtrad": "<p>Beloppet är \\(\\sqrt{a^2+b^2}\\). Rita talet för att se i vilken kvadrant argumentet ligger.</p>",
+    "ledtrad": "<p>Hur långa är triangelns kateter? Vilken vinkel får den när de är lika långa?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -81396,7 +81457,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "polar_form__vaxla_mellan_former_for_komplexa_tal",
-    "ledtrad": "<p>Beloppet är \\(\\sqrt{a^2+b^2}\\). Rita talet för att se i vilken kvadrant argumentet ligger.</p>",
+    "ledtrad": "<p>I vilken kvadrant ligger talet? Hur långt är det från halva varvet till talets riktning?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -81426,7 +81487,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "polar_form__vaxla_mellan_former_for_komplexa_tal",
-    "ledtrad": "<p>Beloppet är \\(\\sqrt{a^2+b^2}\\). Rita talet för att se i vilken kvadrant argumentet ligger.</p>",
+    "ledtrad": "<p>Vilka tecken har de två delarna? Hur långt förbi ett halvt varv pekar talet?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -81516,7 +81577,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "polar_form__vaxla_mellan_former_for_komplexa_tal",
-    "ledtrad": "<p>Beloppet är \\(\\sqrt{a^2+b^2}\\). Rita talet för att se i vilken kvadrant argumentet ligger.</p>",
+    "ledtrad": "<p>Vilken vinkel har en triangel med kateterna 1 och \\(\\sqrt3\\)? Hur lång är hypotenusan?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -81841,7 +81902,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "polar_form__absolutbelopp_och_argument_for_komplexa_tal",
-    "ledtrad": "<p>\\(z^3\\) har argumentet \\(3v\\). Ett negativt reellt tal har argumentet \\(\\pi\\) plus hela varv.</p>",
+    "ledtrad": "<p>Vilket argument har \\(z^3\\), uttryckt i \\(v\\)? Åt vilket håll pekar ett negativt reellt tal?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -81937,7 +81998,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "polar_form__vaxla_mellan_former_for_komplexa_tal",
-    "ledtrad": "<p>Beloppet är \\(\\sqrt{a^2+b^2}\\). Rita talet för att se i vilken kvadrant argumentet ligger.</p>",
+    "ledtrad": "<p>Var i talplanet ligger varje tal? Hur stor är vinkeln till närmaste del av den reella axeln?</p>",
     "spelIntro": "<p>Skriv talen i polär form \\(r(\\cos v+i\\sin v)\\). Ange \\(0\\le v&lt;2\\pi\\).</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -82034,7 +82095,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "mult_div_polar__multiplikation_och_division_i_polar_form",
-    "ledtrad": "<p>Vid multiplikation multipliceras beloppen och argumenten adderas. Vid division delas beloppen och argumenten subtraheras.</p>",
+    "ledtrad": "<p>Vad gör du med belopp och argument i a och b? Vilken potenslag ger samma sak i c och d?</p>",
     "spelIntro": "<p>Beräkna i polär form.</p>",
     "traningsniva": 1,
     "arbetsinsats": 3,
@@ -82131,7 +82192,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "polar_form__vaxla_mellan_former_for_komplexa_tal",
-    "ledtrad": "<p>Beloppet är \\(\\sqrt{a^2+b^2}\\). Rita talet för att se i vilken kvadrant argumentet ligger. Skriv sedan \\(re^{iv}\\).</p>",
+    "ledtrad": "<p>Hur långt från origo ligger varje tal? Vilket argument mellan 0 och \\(2\\pi\\) har det?</p>",
     "spelIntro": "<p>Skriv i exponentiell form \\(re^{iv}\\), där \\(0\\le v&lt;2\\pi\\).</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -82228,7 +82289,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "polar_form__vaxla_mellan_former_for_komplexa_tal",
-    "ledtrad": "<p>Vinklarna 0, \\(\\pi/2\\), \\(\\pi\\) och \\(3\\pi/2\\) pekar längs axlarna.</p>",
+    "ledtrad": "<p>Åt vilket håll pekar varje vinkel? Vilken av delarna blir noll?</p>",
     "spelIntro": "<p>Skriv i rektangulär form.</p>",
     "traningsniva": 1,
     "arbetsinsats": 3,
@@ -82425,7 +82486,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "familjNyckel": "polar_form__absolutbelopp_och_argument_for_komplexa_tal",
-    "ledtrad": "<p>Beloppet är \\(\\sqrt{a^2+b^2}\\).</p>",
+    "ledtrad": "<p>Vilka kateter har triangeln från origo till talet? Vad är \\((3\\sqrt3)^2\\)?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "omrTidigare": [
@@ -82492,7 +82553,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": true,
     "familjNyckel": "polar_form__absolutbelopp_och_argument_for_komplexa_tal",
-    "ledtrad": "<p>Bestäm först kvadranten; arctan ensam kan ge fel argument.</p>",
+    "ledtrad": "<p>I vilken kvadrant ligger talet? Vilken vinkel har triangeln med kateterna \\(5\\sqrt3\\) och 5?</p>",
     "svarFormat": [
       "numeriskt",
       "uttryck"
@@ -82667,7 +82728,7 @@ window.BANKMATO2 = [
     ],
     "svarFormat": "grader",
     "svarEnhet": "°",
-    "ledtrad": "<p>I polär form är vinkeln argumentet.</p>",
+    "ledtrad": "<p>Vad betyder vinkeln i den polära formen?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -82939,7 +83000,7 @@ window.BANKMATO2 = [
     "miniräknare": false,
     "geogebra": false,
     "självrättning": true,
-    "ledtrad": "<p>Rita talet i det komplexa talplanet för att se i vilken kvadrant det ligger.</p>",
+    "ledtrad": "<p>I vilken kvadrant ligger talet? Vad händer med argumentet när talet upphöjs till 3?</p>",
     "spel": true,
     "traningsniva": 4,
     "arbetsinsats": 2,
@@ -83156,7 +83217,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "ekvationen_zn__komplexa_rotter_med_de_moivres_formel",
-    "ledtrad": "<p>Rötterna ligger jämnt fördelade på en cirkel. Välj en rot som inte ligger på den reella axeln.</p>",
+    "ledtrad": "<p>Hur stor vinkel är det mellan två rötter som ligger bredvid varandra? Vilka av rötterna ligger på den reella axeln?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "omrTidigare": [
@@ -83531,7 +83592,7 @@ window.BANKMATO2 = [
       false
     ],
     "familjNyckel": "ekvationen_zn__komplexa_rotter_med_de_moivres_formel",
-    "ledtrad": "<p>I a) och b) räcker det att dra roten ur, med båda tecknen. I c) skriver du 27 i polär form.</p>",
+    "ledtrad": "<p>Vilka två tal har rätt kvadrat i a och i b? Hur många rötter ska ekvationen i c ha?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Lös ekvationen och ange alla komplexa lösningar.</p>",
     "spelDelar": [
@@ -83971,7 +84032,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "ekvationen_zn__komplexa_rotter_med_de_moivres_formel",
-    "ledtrad": "<p>Rötterna ligger jämnt fördelade på en cirkel. Välj en rot som inte ligger på den reella axeln.</p>",
+    "ledtrad": "<p>Hur långt från origo ligger rötterna? Hur stor vinkel är det mellan två av dem?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "omrTidigare": [
@@ -84073,7 +84134,7 @@ window.BANKMATO2 = [
       false
     ],
     "familjNyckel": "ekvationen_zn__komplexa_rotter_med_de_moivres_formel",
-    "ledtrad": "<p>Skriv högerledet i polär form. Antalet rötter är lika med exponenten, och de ligger jämnt fördelade på en cirkel.</p>",
+    "ledtrad": "<p>Hur många rötter har varje ekvation? Hur ligger de i förhållande till varandra i talplanet?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Lös och ange alla komplexa rötter i polär form.</p>",
     "spelDelar": [
@@ -84155,7 +84216,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "ekvationen_zn__komplexa_rotter_med_de_moivres_formel",
-    "ledtrad": "<p>Rötterna ligger jämnt fördelade på en cirkel. Välj en rot som inte ligger på den reella axeln.</p>",
+    "ledtrad": "<p>Hur många rötter finns det, och hur stor vinkel är det mellan dem? Vilken av dem är reell?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "omrTidigare": [
@@ -85162,7 +85223,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "de_moivre__potenser_av_komplexa_tal_med_de_moivres_formel",
-    "ledtrad": "<p>Vid en n:te potens upphöjs beloppet till n och argumentet multipliceras med n.</p>",
+    "ledtrad": "<p>Vad händer med beloppet när talet upphöjs till 3? Vad händer med exponenten?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "omrTidigare": [
@@ -85464,7 +85525,7 @@ window.BANKMATO2 = [
       "procedur"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Skriv \\(i^3\\) som \\(i^2\\cdot i\\).</p>",
+    "ledtrad": "<p>Hur kan \\(i^3\\) delas upp i faktorer där en är \\(i^2\\)?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -85495,7 +85556,7 @@ window.BANKMATO2 = [
       "procedur"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Skriv \\(i^4\\) som \\((i^2)^2\\).</p>",
+    "ledtrad": "<p>Vad är \\(i^2\\)? Hur kan \\(i^4\\) skrivas med hjälp av det?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -85558,7 +85619,7 @@ window.BANKMATO2 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Vid upphöjning upphöjs absolutbeloppet.</p>",
+    "ledtrad": "<p>Vilket belopp har \\(z\\)? Vad händer med det i produkten \\(z\\cdot z\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -85787,7 +85848,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "polynomekv_hogre__polynomekvationer_och_komplexa_rotter",
-    "ledtrad": "<p>Reella koefficienter innebär att varje icke-reell rot har sitt konjugat som rot. Multiplicera faktorerna parvis, konjugat för konjugat.</p>",
+    "ledtrad": "<p>Vilket tal är också rot när en rot är icke-reell och koefficienterna är reella? Vilka faktorer är lämpliga att multiplicera först?</p>",
     "spel": false,
     "traningsniva": 4,
     "arbetsinsats": 3,
@@ -85854,7 +85915,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "polynomdivision__polynomdivision",
-    "ledtrad": "<p>Dividera de ledande termerna, multiplicera tillbaka och subtrahera. Skriv ut saknade termer med koefficienten 0.</p>",
+    "ledtrad": "<p>Vad ska \\(x\\) multipliceras med för att ge \\(x^3\\)? Vad blir kvar när du har subtraherat?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -85917,7 +85978,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "polynomdivision__polynomdivision",
-    "ledtrad": "<p>Dividera de ledande termerna, multiplicera tillbaka och subtrahera. Skriv ut saknade termer med koefficienten 0.</p>",
+    "ledtrad": "<p>Vad ska \\(x\\) multipliceras med för att ge \\(2x^4\\)? Vad gör du med termen som saknas?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -85980,7 +86041,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "polynomekv_hogre__polynomekvationer_och_komplexa_rotter",
-    "ledtrad": "<p>Reella koefficienter innebär att varje icke-reell rot har sitt konjugat som rot. Skriv polynomet i faktorform.</p>",
+    "ledtrad": "<p>Vilken är den tredje roten? Hur ser polynomet ut i faktorform?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -86238,7 +86299,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "polynomekv_hogre__polynomekvationer_och_komplexa_rotter",
-    "ledtrad": "<p>Reella koefficienter innebär att varje icke-reell rot har sitt konjugat som rot. En dubbelrot ger två likadana faktorer.</p>",
+    "ledtrad": "<p>Vilken rot hör ihop med \\(2+i\\)? Hur många faktorer ger en dubbelrot?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -86271,7 +86332,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "uttryck",
     "familjNyckel": "polynomdivision__polynomdivision",
-    "ledtrad": "<p>Dividera de ledande termerna, multiplicera tillbaka och subtrahera. Skriv ut saknade termer med koefficienten 0. Kontrollera genom att multiplicera kvoten med \\(x-2\\).</p>",
+    "ledtrad": "<p>Vad ska \\(x\\) multipliceras med för att ge \\(x^3\\)? Vad blir kvar när du har subtraherat?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -86486,7 +86547,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "uttryck",
     "familjNyckel": "polynomdivision__polynomdivision",
-    "ledtrad": "<p>Dividera med den kända faktorn. Kvoten blir ett andragradspolynom som du löser med pq-formeln.</p>",
+    "ledtrad": "<p>Vilken faktor ger roten \\(x=2\\)? Vilken grad har kvoten, och hur hittar du dess nollställen?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -86751,7 +86812,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "polynomdivision__polynomdivision",
-    "ledtrad": "<p>Dividera de ledande termerna, multiplicera tillbaka och subtrahera. Skriv ut saknade termer med koefficienten 0.</p>",
+    "ledtrad": "<p>Vilka termer saknas i a? Vad ska \\(x\\) multipliceras med för att ge polynomets första term?</p>",
     "spelIntro": "<p>Dividera.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
@@ -87088,7 +87149,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "polynomdivision__polynomdivision",
-    "ledtrad": "<p>Dividera de ledande termerna, multiplicera tillbaka och subtrahera. Skriv ut saknade termer med koefficienten 0.</p>",
+    "ledtrad": "<p>I vilka av polynomen saknas termer? Vilken är kvotens första term i varje uppgift?</p>",
     "spelIntro": "<p>Utför polynomdivision.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -87120,7 +87181,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "polynomekv_hogre__polynomekvationer_och_komplexa_rotter",
-    "ledtrad": "<p>Reella koefficienter innebär att även \\(2-i\\) är en rot. Kalla den tredje roten \\(r\\) och jämför koefficienterna i \\((z^2+bz+c)(z-r)\\) med polynomet.</p>",
+    "ledtrad": "<p>Vilken andra rot måste finnas? Vad blir produkten av alla tre rötterna?</p>",
     "traningsniva": 4,
     "arbetsinsats": 3,
     "omrTidigare": [
@@ -87283,7 +87344,7 @@ window.BANKMATO2 = [
       null
     ],
     "familjNyckel": "polynomekv_hogre__polynomekvationer_och_komplexa_rotter",
-    "ledtrad": "<p>Bestäm nollställena med ett digitalt verktyg. I b) kan du dividera bort de tre reella faktorerna, så att en andragradsekvation blir kvar.</p>",
+    "ledtrad": "<p>Hur kan du hitta de reella nollställena med en graf? Vad blir kvar när deras faktorer har dividerats bort?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Polynomet ges av</p><p>\\[P(x)=x^5-4x^3+x+1.\\]</p>",
     "spelDelar": [
@@ -87611,7 +87672,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "polynomdivision__polynomdivision",
-    "ledtrad": "<p>Dividera de ledande termerna, multiplicera tillbaka och subtrahera. Skriv ut saknade termer med koefficienten 0.</p>",
+    "ledtrad": "<p>Vilken term saknas i b? När är divisionen klar?</p>",
     "spelIntro": "<p>Utför polynomdivision och ange kvot och rest.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
@@ -87763,7 +87824,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "polynomekv_hogre__polynomekvationer_och_komplexa_rotter",
-    "ledtrad": "<p>Reella koefficienter innebär att varje icke-reell rot har sitt konjugat som rot. Skriv sedan polynomet i faktorform.</p>",
+    "ledtrad": "<p>Vilken är den tredje roten? Hur hör konstanttermen ihop med rötterna?</p>",
     "spel": false,
     "traningsniva": 3,
     "arbetsinsats": 2,
@@ -87837,7 +87898,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": true,
     "familjNyckel": "polynomekv_hogre__polynomekvationer_och_komplexa_rotter",
-    "ledtrad": "<p>Lägg till och dra ifrån \\(4x^2\\). Då kan du använda först kvadreringsregeln och sedan konjugatregeln.</p>",
+    "ledtrad": "<p>Vad kan du lägga till och dra ifrån för att få en jämn kvadrat? Vilken regel passar för skillnaden mellan två kvadrater?</p>",
     "svarFormat": [
       "uttryck",
       "uttryck",
@@ -87988,7 +88049,7 @@ window.BANKMATO2 = [
       null
     ],
     "familjNyckel": "polynomekv_hogre__polynomekvationer_och_komplexa_rotter",
-    "ledtrad": "<p>Reella koefficienter innebär att varje icke-reell rot har sitt konjugat som rot. Skriv polynomet i faktorform.</p>",
+    "ledtrad": "<p>Vilket tal är också rot när koefficienterna är reella? Vad blir produkten av de två faktorerna?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Ett polynom med reella koefficienter har roten \\(2+3i\\).</p>",
     "spelDelar": [
@@ -88051,7 +88112,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "polynomdivision__polynomdivision",
-    "ledtrad": "<p>Dividera de ledande termerna, multiplicera tillbaka och subtrahera. Skriv ut saknade termer med koefficienten 0.</p>",
+    "ledtrad": "<p>Vad ska \\(x^2\\) multipliceras med för att ge \\(2x^4\\)? Vilken grad kan resten som högst ha?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -88147,7 +88208,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "polynomdivision__polynomdivision",
-    "ledtrad": "<p>Dividera de ledande termerna, multiplicera tillbaka och subtrahera. Skriv ut saknade termer med koefficienten 0.</p>",
+    "ledtrad": "<p>Vilken är kvotens första term i varje division? Går någon av täljarna att faktorisera?</p>",
     "spelIntro": "<p>Utför polynomdivision.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -88592,7 +88653,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "polynomdivision__polynomdivision",
-    "ledtrad": "<p>Dividera de ledande termerna, multiplicera tillbaka och subtrahera. Skriv ut saknade termer med koefficienten 0.</p>",
+    "ledtrad": "<p>Vilka termer saknas i b? Vilken är kvotens första term i varje division?</p>",
     "spelIntro": "<p>Utför polynomdivision.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -88622,7 +88683,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "polynomdivision__polynomdivision",
-    "ledtrad": "<p>Följ stegen i divisionen: dividera ledande termer, multiplicera tillbaka och subtrahera. Varje ruta är resultatet av ett sådant steg.</p>",
+    "ledtrad": "<p>Vilket steg i divisionen hör varje ruta till? Vad får du när du multiplicerar tillbaka?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -88666,7 +88727,7 @@ window.BANKMATO2 = [
       false
     ],
     "familjNyckel": "polynomdivision__polynomdivision",
-    "ledtrad": "<p>Dividera de ledande termerna, multiplicera tillbaka och subtrahera. Skriv ut saknade termer med koefficienten 0.</p>",
+    "ledtrad": "<p>Vilken är kvotens första term? Hur ser du att det som är kvar är resten?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Utför polynomdivision och ange både kvot och rest.</p>",
     "spelDelar": [
@@ -88832,7 +88893,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "polynomdivision__polynomdivision",
-    "ledtrad": "<p>Dividera med varje faktor i tur och ordning. En faktor ger resten 0.</p>",
+    "ledtrad": "<p>Vad blir resten om du dividerar med en faktor till polynomet?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -88970,7 +89031,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "polynomdivision__polynomdivision",
-    "ledtrad": "<p>Dividera de ledande termerna, multiplicera tillbaka och subtrahera. Skriv ut saknade termer med koefficienten 0.</p>",
+    "ledtrad": "<p>Vad ska \\(x^2\\) multipliceras med för att ge \\(x^4\\)? Vilka termer saknas?</p>",
     "spelIntro": "<p>Utför polynomdivision.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
@@ -89000,7 +89061,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "polynomdivision__polynomdivision",
-    "ledtrad": "<p>Följ stegen i divisionen: dividera ledande termer, multiplicera tillbaka och subtrahera.</p>",
+    "ledtrad": "<p>Vad får du när du multiplicerar tillbaka? Vad blir kvar när du har subtraherat?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -89030,7 +89091,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "uttryck",
     "familjNyckel": "polynomdivision__polynomdivision",
-    "ledtrad": "<p>Dividera med den kända faktorn. Kvoten blir ett andragradspolynom som du löser med pq-formeln.</p>",
+    "ledtrad": "<p>Vilken faktor hör till nollstället \\(x=1\\)? Hur hittar du kvotens nollställen?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -89154,7 +89215,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "polynomdivision__polynomdivision",
-    "ledtrad": "<p>Dividera de ledande termerna, multiplicera tillbaka och subtrahera. Skriv ut saknade termer med koefficienten 0.</p>",
+    "ledtrad": "<p>Vilka potenser av \\(x\\) saknas i varje täljare? Vad händer med tecknen när du subtraherar?</p>",
     "spelIntro": "<p>Utför divisionerna och ange kvot och rest. Skriv in saknade termer med koefficienten 0 innan du börjar.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
@@ -89223,7 +89284,7 @@ window.BANKMATO2 = [
     ],
     "självrättning": true,
     "familjNyckel": "polynomekv_hogre__polynomekvationer_och_komplexa_rotter",
-    "ledtrad": "<p>Flytta 2,5 till vänsterledet. Grafens skärningar med x-axeln visar de reella lösningarna.</p>",
+    "ledtrad": "<p>Vad får du om allt samlas i ett led? Var syns lösningarna i grafen?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -89292,7 +89353,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "polynomdivision__polynomdivision",
-    "ledtrad": "<p>Skriv \\(x^3+0x^2-7x+6\\) innan du börjar dividera.</p>",
+    "ledtrad": "<p>Vilken koefficient har \\(x^2\\) när termen inte är utskriven? Vad ska \\(x\\) multipliceras med först?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -89366,9 +89427,9 @@ window.BANKMATO2 = [
       "b"
     ],
     "spelDelning": "deluppgifter",
-    "spelDelar": [{"etikett": "a", "fraga": "<p>\\((x-2)(x^2+2x+4)\\)</p>", "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in \\(x\\) och sedan \\(-2\\)</p><div class=\"facit-matte\">\\[x(x^2+2x+4)=x^3+2x^2+4x\\]</div><div class=\"facit-matte\">\\[-2(x^2+2x+4)=-2x^2-4x-8\\]</div></li><li><p class=\"facit-rubrik\">Addera termerna</p><p>Termerna med \\(x^2\\) och \\(x\\) tar ut varandra.</p><div class=\"facit-matte\">\\[(x-2)(x^2+2x+4)=x^3-8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Högerledet blir \\(x^3-8\\), så likheten stämmer.</p></div>", "niva": "E", "poang": "1/0/0", "traningsniva": 2, "arbetsinsats": 1, "ledtrad": "<p>Multiplicera varje term i den första parentesen med varje term i den andra. Samla sedan termer av samma slag.</p>"}, {"etikett": "b", "fraga": "<p>\\((x+2)(x^2-x+3)-5\\)</p>", "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in \\(x\\) och sedan 2</p><div class=\"facit-matte\">\\[x(x^2-x+3)=x^3-x^2+3x\\]</div><div class=\"facit-matte\">\\[2(x^2-x+3)=2x^2-2x+6\\]</div></li><li><p class=\"facit-rubrik\">Addera termerna och subtrahera 5</p><div class=\"facit-matte\">\\[x^3+x^2+x+6-5=x^3+x^2+x+1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Högerledet blir \\(x^3+x^2+x+1\\), så likheten stämmer.</p></div>", "niva": "E", "poang": "1/0/0", "traningsniva": 2, "arbetsinsats": 1, "ledtrad": "<p>Multiplicera varje term i den första parentesen med varje term i den andra. Samla sedan termer av samma slag.</p>"}],
+    "spelDelar": [{"etikett": "a", "fraga": "<p>\\((x-2)(x^2+2x+4)\\)</p>", "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in \\(x\\) och sedan \\(-2\\)</p><div class=\"facit-matte\">\\[x(x^2+2x+4)=x^3+2x^2+4x\\]</div><div class=\"facit-matte\">\\[-2(x^2+2x+4)=-2x^2-4x-8\\]</div></li><li><p class=\"facit-rubrik\">Addera termerna</p><p>Termerna med \\(x^2\\) och \\(x\\) tar ut varandra.</p><div class=\"facit-matte\">\\[(x-2)(x^2+2x+4)=x^3-8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Högerledet blir \\(x^3-8\\), så likheten stämmer.</p></div>", "niva": "E", "poang": "1/0/0", "traningsniva": 2, "arbetsinsats": 1, "ledtrad": "<p>Hur många produkter får du när parenteserna multipliceras? Vilka av dem tar ut varandra?</p>"}, {"etikett": "b", "fraga": "<p>\\((x+2)(x^2-x+3)-5\\)</p>", "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in \\(x\\) och sedan 2</p><div class=\"facit-matte\">\\[x(x^2-x+3)=x^3-x^2+3x\\]</div><div class=\"facit-matte\">\\[2(x^2-x+3)=2x^2-2x+6\\]</div></li><li><p class=\"facit-rubrik\">Addera termerna och subtrahera 5</p><div class=\"facit-matte\">\\[x^3+x^2+x+6-5=x^3+x^2+x+1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Högerledet blir \\(x^3+x^2+x+1\\), så likheten stämmer.</p></div>", "niva": "E", "poang": "1/0/0", "traningsniva": 2, "arbetsinsats": 1, "ledtrad": "<p>Vilka produkter får du när parenteserna multipliceras? Vad händer med konstanten när 5 dras bort?</p>"}],
     "familjNyckel": "polynomdivision__polynomdivision",
-    "ledtrad": "<p>Multiplicera varje term i den första parentesen med varje term i den andra. Samla sedan termer av samma slag.</p>",
+    "ledtrad": "<p>Vilka termer ska varje term i den första parentesen multipliceras med? Vilka av produkterna kan läggas ihop?</p>",
     "spelIntro": "<p>Utveckla uttrycket och förenkla.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
@@ -89398,7 +89459,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "polynomdivision__polynomdivision",
-    "ledtrad": "<p>Dividera med den faktor som den kända roten ger. Pröva sedan små heltal i den kvot du får.</p>",
+    "ledtrad": "<p>Vilken faktor ger roten \\(x=2\\)? Vilket heltal ger kvoten värdet noll?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -89466,7 +89527,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "polynomdivision__polynomdivision",
-    "ledtrad": "<p>Dividera de ledande termerna, multiplicera tillbaka och subtrahera. Skriv ut saknade termer med koefficienten 0.</p>",
+    "ledtrad": "<p>Vad ska \\(x^2\\) multipliceras med för att ge täljarens första term? Vilka potenser av \\(x\\) saknas?</p>",
     "spelIntro": "<p>Utför polynomdivision.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
@@ -89526,7 +89587,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "polynomdivision__polynomdivision",
-    "ledtrad": "<p>Dividera de ledande termerna, multiplicera tillbaka och subtrahera. Skriv ut saknade termer med koefficienten 0.</p>",
+    "ledtrad": "<p>Vad ska \\(x^2\\) multipliceras med för att ge \\(3x^4\\)? När ska du sluta dividera?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -89557,7 +89618,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "polynomdivision__polynomdivision",
-    "ledtrad": "<p>Multiplicera \\((x+1)(2x^2-5x+c)\\) och jämför koefficienterna med \\(P(x)\\).</p>",
+    "ledtrad": "<p>Vad blir \\((x+1)(2x^2-5x+c)\\) när du multiplicerar ihop det? Vad måste gälla för koefficienterna?</p>",
     "traningsniva": 4,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -89639,7 +89700,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "polynomdivision__polynomdivision",
-    "ledtrad": "<p>Dividera de ledande termerna, multiplicera tillbaka och subtrahera. Skriv ut saknade termer med koefficienten 0.</p>",
+    "ledtrad": "<p>Vilka termer saknas i b? Vad blir kvar efter den första subtraktionen?</p>",
     "spelIntro": "<p>Utför polynomdivision.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
@@ -89671,7 +89732,7 @@ window.BANKMATO2 = [
     "rättSvar": null,
     "tolerans": null,
     "självrättning": false,
-    "ledtrad": "<p>Reella koefficienter innebär att varje icke-reell rot har sitt konjugat som rot. Skriv polynomet i faktorform.</p>",
+    "ledtrad": "<p>Vilken är den tredje roten? Vilka två faktorer är det lämpligt att multiplicera först?</p>",
     "spel": false,
     "traningsniva": 3,
     "arbetsinsats": 2,
@@ -89704,7 +89765,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "polynomdivision__polynomdivision",
-    "ledtrad": "<p>Dividera de ledande termerna, multiplicera tillbaka och subtrahera. Skriv ut saknade termer med koefficienten 0.</p>",
+    "ledtrad": "<p>Vilken term saknas i täljaren? Vad blir kvar när \\(x\\) inte längre går i resten?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -89799,7 +89860,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "polynomekv_hogre__polynomekvationer_och_komplexa_rotter",
-    "ledtrad": "<p>Bestäm de tre reella nollställena med ett digitalt verktyg. Dividera sedan bort deras faktorer.</p>",
+    "ledtrad": "<p>Vilka reella nollställen ser du om du ritar grafen? Vad blir kvar när du dividerar bort deras faktorer?</p>",
     "traningsniva": 4,
     "arbetsinsats": 3,
     "omrTidigare": [
@@ -89866,7 +89927,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "polynomekv_hogre__polynomekvationer_och_komplexa_rotter",
-    "ledtrad": "<p>Reella koefficienter innebär att varje icke-reellt nollställe har sitt konjugat som nollställe. Ett dubbelt nollställe ger två likadana faktorer.</p>",
+    "ledtrad": "<p>Vilket nollställe hör ihop med \\(1+3i\\)? Hur många faktorer ger ett dubbelt nollställe?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -89951,7 +90012,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "polynomdivision__polynomdivision",
-    "ledtrad": "<p>Dividera de ledande termerna, multiplicera tillbaka och subtrahera. Skriv ut saknade termer med koefficienten 0.</p>",
+    "ledtrad": "<p>Vilken av täljarna är en skillnad mellan två kvadrater? Vilka termer saknas i b?</p>",
     "spelIntro": "<p>Utför polynomdivision.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
@@ -89982,7 +90043,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "uttryck",
     "familjNyckel": "faktorsatsen__faktorsatsen_och_faktorisering",
-    "ledtrad": "<p>Dividera med den kända faktorn. Kvoten blir ett andragradspolynom som du löser med pq-formeln.</p>",
+    "ledtrad": "<p>Vilken faktor hör till nollstället? Vilken grad har kvoten, och hur faktoriserar du den?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -90016,7 +90077,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "polynomekv_hogre__polynomekvationer_och_komplexa_rotter",
-    "ledtrad": "<p>Reella koefficienter innebär att varje icke-reellt nollställe har sitt konjugat som nollställe. Skriv polynomet i faktorform.</p>",
+    "ledtrad": "<p>Vilket nollställe måste också finnas när koefficienterna är reella? Hur ser faktorformen ut?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -90201,7 +90262,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "polynomdivision__polynomdivision",
-    "ledtrad": "<p>Dividera de ledande termerna, multiplicera tillbaka och subtrahera. Skriv ut saknade termer med koefficienten 0.</p>",
+    "ledtrad": "<p>Vilken är kvotens första term i varje division? Vilka termer saknas i c?</p>",
     "spelIntro": "<p>Utför polynomdivision och ange kvot och rest.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -90231,7 +90292,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "polynomdivision__polynomdivision",
-    "ledtrad": "<p>Dividera med den kända faktorn. Kvoten blir ett andragradspolynom som du löser med pq-formeln.</p>",
+    "ledtrad": "<p>Vilken faktor kan du dividera med? Vilken sorts ekvation ger de andra nollställena?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -90403,7 +90464,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "polynomdivision__polynomdivision",
-    "ledtrad": "<p>Dividera de ledande termerna, multiplicera tillbaka och subtrahera. Skriv ut saknade termer med koefficienten 0. Skriv ut saknade termer.</p>",
+    "ledtrad": "<p>Vilka potenser av \\(x\\) saknas i täljarna? Vad ska \\(x\\) multipliceras med för att ge den första termen?</p>",
     "spelIntro": "<p>Utför polynomdivision.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -90435,7 +90496,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "polynomekv_hogre__polynomekvationer_och_komplexa_rotter",
-    "ledtrad": "<p>Reella koefficienter innebär att varje icke-reellt nollställe har sitt konjugat som nollställe. Ett dubbelt nollställe ger två likadana faktorer.</p>",
+    "ledtrad": "<p>Vilket nollställe hör ihop med \\(1+i\\)? Hur syns ett dubbelt nollställe i faktorformen?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -90532,7 +90593,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "polynomdivision__polynomdivision",
-    "ledtrad": "<p>Dividera de ledande termerna, multiplicera tillbaka och subtrahera. Skriv ut saknade termer med koefficienten 0.</p>",
+    "ledtrad": "<p>Vad ska \\(x\\) multipliceras med för att ge täljarens första term? Vad blir resten?</p>",
     "spelIntro": "<p>Utför polynomdivision.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -90627,7 +90688,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "familjNyckel": "andragradsekv_komplexa__andragradsekvationer_med_komplexa_losningar",
-    "ledtrad": "<p>Använd pq-formeln. Talet under rottecknet blir negativt, och roten ur ett negativt tal ger en imaginär del. Realdelen är \\(-p/2\\).</p>",
+    "ledtrad": "<p>Vad blir talet under rottecknet i pq-formeln? Vilken del av lösningen är gemensam för båda rötterna?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "omrTidigare": [
@@ -90773,7 +90834,7 @@ window.BANKMATO2 = [
       "procedur"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Kontrollera först om \\(x-4\\) går att bryta ut genom gruppering.</p>",
+    "ledtrad": "<p>Vad är gemensamt i de två första termerna, och i de två sista? Kan \\(x-4\\) brytas ut?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -90805,7 +90866,7 @@ window.BANKMATO2 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Restsatsen säger att resten vid division med \\(x-a\\) är \\(P(a)\\).</p>",
+    "ledtrad": "<p>Hur kan du få resten utan att utföra hela divisionen? Vilket värde på \\(x\\) gör \\(x-2\\) till noll?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -90873,7 +90934,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": true,
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Skriv täljaren som \\(x^3+0x^2+0x-8\\) och dividera med \\(x-2\\).</p>",
+    "ledtrad": "<p>Vilka termer saknas i täljaren? Vad ska \\(x\\) multipliceras med för att ge \\(x^3\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -90939,7 +91000,7 @@ window.BANKMATO2 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "Du kan antingen göra polynomdivision eller först faktorisera täljaren.",
+    "ledtrad": "<p>Vilka två tal har summan 5 och produkten 6? Vad kan sedan förkortas?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -91165,7 +91226,7 @@ window.BANKMATO2 = [
       "procedur",
       "begrepp"
     ],
-    "ledtrad": "Använd att ett nollställe gör polynomets värde lika med 0.",
+    "ledtrad": "<p>Vad får du när \\(x=-2\\) sätts in i polynomet? Vad ska det vara lika med?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -91201,7 +91262,7 @@ window.BANKMATO2 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Sätt in \\(x=1\\).</p>",
+    "ledtrad": "<p>Vad blir varje term när \\(x=1\\)?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -91235,7 +91296,7 @@ window.BANKMATO2 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Faktorisera, eller använd att rötternas produkt är 6.</p>",
+    "ledtrad": "<p>Vad är produkten av rötterna? Vad är deras summa?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -91569,7 +91630,7 @@ window.BANKMATO2 = [
       "procedur"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Använd konjugatregeln på täljaren.</p>",
+    "ledtrad": "<p>Hur kan täljaren faktoriseras?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -91601,7 +91662,7 @@ window.BANKMATO2 = [
       "begrepp"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Använd polynomdivision, eller kontrollera genom att multiplicera \\((x-2)\\) med din kvot.</p>",
+    "ledtrad": "<p>Vilka termer saknas i täljaren? Vad får du om du multiplicerar \\(x-2\\) med din kvot?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -91633,7 +91694,7 @@ window.BANKMATO2 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Restsatsen: resten vid division med \\(x-a\\) är \\(p(a)\\).</p>",
+    "ledtrad": "<p>Vilket värde på \\(x\\) gör \\(x-1\\) till noll? Vad är polynomets värde där?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -91661,7 +91722,7 @@ window.BANKMATO2 = [
     "miniräknare": true,
     "geogebra": false,
     "självrättning": true,
-    "ledtrad": "<p>Använd restsatsen i stället för att utföra divisionerna.</p>",
+    "ledtrad": "<p>Vilka värden har polynomet i \\(x=1\\) och \\(x=-1\\)? Vilka två ekvationer ger det?</p>",
     "spel": true,
     "traningsniva": 4,
     "arbetsinsats": 2,
@@ -91695,7 +91756,7 @@ window.BANKMATO2 = [
     "miniräknare": true,
     "geogebra": false,
     "självrättning": true,
-    "ledtrad": "<p>Använd faktorsatsen för att bestämma \\(k\\). Utför sedan divisionen.</p>",
+    "ledtrad": "<p>Vad ska polynomets värde vara i \\(x=3\\)? Vilken ekvation får du för \\(k\\)?</p>",
     "spel": true,
     "traningsniva": 4,
     "arbetsinsats": 2,
@@ -91887,7 +91948,7 @@ window.BANKMATO2 = [
     ],
     "spel": true,
     "familjNyckel": "sinus_cosinuskurvor__sinus_och_cosinuskurvor_i_grader",
-    "ledtrad": "<p>Ta en egenskap i taget: talet framför sinus, talet framför \\(x\\) och konstanten.</p>",
+    "ledtrad": "<p>Vilken konstant bestämmer höjden på svängningen, och vilken bestämmer var mitten ligger? Hur långt måste \\(x\\) gå för att \\(3x\\) ska gå ett helt varv?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -92788,7 +92849,7 @@ window.BANKMATO2 = [
       "begrepp",
       "procedur"
     ],
-    "ledtrad": "<p>Skriv perioden som ett uttryck i \\(b\\) och sätt det lika med \\(45^\\circ\\).</p>",
+    "ledtrad": "<p>Hur lång är perioden för \\(\\tan x\\) i grader? Vad händer med den när \\(x\\) multipliceras med \\(b\\)?</p>",
     "traningsniva": 3,
     "arbetsinsats": 1,
     "spel": true,
@@ -93172,7 +93233,7 @@ window.BANKMATO2 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Amplituden är \\(\\sqrt{a^2+b^2}\\).</p>",
+    "ledtrad": "<p>Vilka kateter har den rätvinkliga triangel där amplituden är hypotenusa?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -93577,7 +93638,7 @@ window.BANKMATO2 = [
         "t": "<p>Lös ekvationen i det angivna intervallet.</p><p>\\(\\sin v=0{,}95\\), \\(180^\\circ\\le v\\le540^\\circ\\)</p>",
         "kgInstruktion": "Avrunda till en decimal.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grundlösning med räknare: \\(\\sin^{-1}0{,}95\\)</p><div class=\"facit-matte\">\\[v\\approx71{,}8^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Symmetri: \\(\\sin(180^\\circ-v)=\\sin v\\)</p><div class=\"facit-matte\">\\[v\\approx180^\\circ-71{,}8^\\circ=108{,}2^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Lägg till ett varv för att hamna i \\(180^\\circ\\le v\\le540^\\circ\\)</p><div class=\"facit-matte\">\\[v\\approx431{,}8^\\circ,\\quad v\\approx468{,}2^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(v\\approx431{,}8^\\circ\\) och \\(v\\approx468{,}2^\\circ\\)</p></div>",
-        "ledtrad": "<p>Bestäm de två lösningsfamiljerna och välj de lösningar som ligger i intervallet.</p>",
+        "ledtrad": "<p>Vilka två vinklar på varvet har det sinusvärdet? Hur många varv ska du lägga till?</p>",
         "niva": "C",
         "poang": "1/1/0",
         "traningsniva": 3,
@@ -93589,13 +93650,13 @@ window.BANKMATO2 = [
         "t": "<p>Lös ekvationen i det angivna intervallet.</p><p>\\(\\cos v=0{,}058\\), \\(180^\\circ\\le v\\le540^\\circ\\)</p>",
         "kgInstruktion": "Avrunda till en decimal.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grundlösning med räknare: \\(\\cos^{-1}0{,}058\\)</p><div class=\"facit-matte\">\\[v\\approx86{,}7^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Cosinus: \\(v=\\pm86{,}7^\\circ+n\\cdot360^\\circ\\)</p><p>Cosinus har samma värde för \\(v\\) och \\(-v\\).</p></li><li><p class=\"facit-rubrik\">Välj i \\(180^\\circ\\le v\\le540^\\circ\\)</p><div class=\"facit-matte\">\\[v\\approx-86{,}7^\\circ+360^\\circ=273{,}3^\\circ,\\quad v\\approx86{,}7^\\circ+360^\\circ=446{,}7^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(v\\approx273{,}3^\\circ\\) och \\(v\\approx446{,}7^\\circ\\)</p></div>",
-        "ledtrad": "<p>Cosinusekvationen har lösningarna \\(\\pm v_0+n\\cdot360^\\circ\\).</p>",
+        "ledtrad": "<p>Vilka två vinklar på varvet har det cosinusvärdet? Vilka av lösningarna ligger mellan \\(180^\\circ\\) och \\(540^\\circ\\)?</p>",
         "niva": "C",
         "poang": "1/1/0",
         "traningsniva": 3,
         "arbetsinsats": 2
       }],
-    "ledtrad": "<p>Skriv den allmänna lösningen och välj ut lösningarna i intervallet.</p>",
+    "ledtrad": "<p>Vilken lösning ger räknaren, och vilken annan vinkel på varvet har samma värde? Vilka av dem hamnar i intervallet om du lägger till hela varv?</p>",
     "traningsniva": 3,
     "kurs": [
       "2c"
@@ -93646,7 +93707,7 @@ window.BANKMATO2 = [
         "t": "<p>Lös ekvationen i intervallet \\(2\\pi\\le x\\le4\\pi\\).</p><p>\\(\\cos x=\\dfrac14\\)</p>",
         "kgInstruktion": "Avrunda till två decimaler.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grundlösning i radianer: \\(\\cos^{-1}\\tfrac14\\)</p><div class=\"facit-matte\">\\[x\\approx1{,}318\\]</div></li><li><p class=\"facit-rubrik\">Cosinus: \\(x=\\pm1{,}318+n\\cdot2\\pi\\)</p><p>Välj \\(n\\) så att \\(2\\pi\\le x\\le4\\pi\\).</p></li><li><p class=\"facit-rubrik\">Lösningarna i intervallet</p><div class=\"facit-matte\">\\[x\\approx2\\pi+1{,}318\\approx7{,}60,\\quad x\\approx4\\pi-1{,}318\\approx11{,}25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\approx7{,}60\\) och \\(x\\approx11{,}25\\)</p></div>",
-        "ledtrad": "<p>Lösningarna är \\(\\pm x_0+n\\cdot2\\pi\\).</p>",
+        "ledtrad": "<p>Vilken vinkel ger räknaren? Hur hamnar du i det andra varvet?</p>",
         "niva": "C",
         "poang": "1/1/0",
         "traningsniva": 3,
@@ -93658,13 +93719,13 @@ window.BANKMATO2 = [
         "t": "<p>Lös ekvationen i intervallet \\(2\\pi\\le x\\le4\\pi\\).</p><p>\\(\\cos x=\\dfrac\\pi4\\)</p>",
         "kgInstruktion": "Avrunda till två decimaler.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grundlösning i radianer: \\(\\cos^{-1}\\tfrac{\\pi}{4}\\)</p><div class=\"facit-matte\">\\[\\frac{\\pi}{4}\\approx0{,}785\\ \\Rightarrow\\ x\\approx0{,}668\\]</div></li><li><p class=\"facit-rubrik\">Cosinus: \\(x=\\pm0{,}668+n\\cdot2\\pi\\)</p><p>Välj \\(n\\) så att \\(2\\pi\\le x\\le4\\pi\\).</p></li><li><p class=\"facit-rubrik\">Lösningarna i intervallet</p><div class=\"facit-matte\">\\[x\\approx2\\pi+0{,}668\\approx6{,}95,\\quad x\\approx4\\pi-0{,}668\\approx11{,}90\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\approx6{,}95\\) och \\(x\\approx11{,}90\\)</p></div>",
-        "ledtrad": "<p>\\(\\dfrac\\pi4\\approx0{,}785\\) ligger mellan −1 och 1, så ekvationen har lösningar.</p>",
+        "ledtrad": "<p>Ligger högerledet mellan −1 och 1? Vilken vinkel ger räknaren, och hur kommer du till det andra varvet?</p>",
         "niva": "C",
         "poang": "1/1/0",
         "traningsniva": 3,
         "arbetsinsats": 2
       }],
-    "ledtrad": "<p>Räknaren ska stå i radianer.</p>",
+    "ledtrad": "<p>Räknar räknaren i radianer? Vilket varv motsvarar intervallet?</p>",
     "traningsniva": 3,
     "kurs": [
       "2c"
@@ -93715,7 +93776,7 @@ window.BANKMATO2 = [
         "t": "<p>Lös ekvationen för \\(0^\\circ\\le x\\lt360^\\circ\\).</p><p>\\(\\sin2x=0{,}78\\)</p>",
         "kgInstruktion": "Avrunda till en decimal.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(u=2x\\); grundlösning \\(\\sin^{-1}0{,}78\\)</p><div class=\"facit-matte\">\\[u\\approx51{,}3^\\circ\\quad\\text{eller}\\quad u\\approx180^\\circ-51{,}3^\\circ=128{,}7^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Dela med 2: perioden blir 180°</p><div class=\"facit-matte\">\\[x\\approx25{,}6^\\circ+n\\cdot180^\\circ\\quad\\text{eller}\\quad x\\approx64{,}4^\\circ+n\\cdot180^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Välj i intervallet</p><div class=\"facit-matte\">\\[x\\approx25{,}6^\\circ,\\ 64{,}4^\\circ,\\ 205{,}6^\\circ,\\ 244{,}4^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\approx25{,}6^\\circ,\\ 64{,}4^\\circ,\\ 205{,}6^\\circ\\) och \\(244{,}4^\\circ\\)</p></div>",
-        "ledtrad": "<p>Lös först för \\(2x\\) och dela sedan med 2. Perioden halveras.</p>",
+        "ledtrad": "<p>Vilka värden kan \\(2x\\) ha på två varv? Vad blir \\(x\\) då?</p>",
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 3,
@@ -93727,13 +93788,13 @@ window.BANKMATO2 = [
         "t": "<p>Lös ekvationen för \\(0^\\circ\\le x\\lt360^\\circ\\).</p><p>\\(\\sin(x-25^\\circ)=0{,}25\\)</p>",
         "kgInstruktion": "Avrunda till en decimal.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(u=x-25^\\circ\\); grundlösning \\(\\sin^{-1}0{,}25\\)</p><div class=\"facit-matte\">\\[u\\approx14{,}5^\\circ\\quad\\text{eller}\\quad u\\approx180^\\circ-14{,}5^\\circ=165{,}5^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Lägg till \\(25^\\circ\\)</p><div class=\"facit-matte\">\\[x\\approx39{,}5^\\circ\\quad\\text{eller}\\quad x\\approx190{,}5^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\approx39{,}5^\\circ\\) och \\(x\\approx190{,}5^\\circ\\)</p></div>",
-        "ledtrad": "<p>Lös för vinkeln \\(x-25^\\circ\\) först.</p>",
+        "ledtrad": "<p>Vilka två vinklar på varvet har sinusvärdet 0,25? Vad ska du göra för att få \\(x\\)?</p>",
         "niva": "C",
         "poang": "1/1/0",
         "traningsniva": 3,
         "arbetsinsats": 2
       }],
-    "ledtrad": "<p>Lös för hela argumentet och räkna sedan ut \\(x\\).</p>",
+    "ledtrad": "<p>Vad ska hela uttrycket i parentesen vara? Hur får du fram \\(x\\) i varje fall?</p>",
     "traningsniva": 3,
     "kurs": [
       "2c"
@@ -94067,7 +94128,7 @@ window.BANKMATO2 = [
     "svarFormat": "grader",
     "spel": true,
     "familjNyckel": "forskjutna_kurvor__fasforskjutning_i_trigonometriska_funktioner",
-    "ledtrad": "<p>Jämför var \\(\\sin x\\) och \\(\\cos x\\) har sina maximipunkter.</p>",
+    "ledtrad": "<p>För vilka vinklar har \\(\\sin x\\) och \\(\\cos x\\) sina toppar? Hur långt är det mellan dem?</p>",
     "traningsniva": 3,
     "arbetsinsats": 1,
     "omrTidigare": [
@@ -94239,7 +94300,7 @@ window.BANKMATO2 = [
     "miniräknare": false,
     "geogebra": false,
     "självrättning": true,
-    "ledtrad": "<p>Bestäm först \\(\\sin v\\) med rätt tecken. Använd sedan formlerna för dubbla vinkeln.</p>",
+    "ledtrad": "<p>Vilket tecken har sinus i den kvadranten? Vilka värden behöver du i formlerna för dubbla vinkeln?</p>",
     "spel": true,
     "traningsniva": 5,
     "arbetsinsats": 3,
@@ -94282,7 +94343,7 @@ window.BANKMATO2 = [
     "svarFormat": "numeriskt",
     "spel": true,
     "familjNyckel": "additionsformler__anvanda_additionsformler_for_sinus_och_cosinus",
-    "ledtrad": "<p>Byt ut varje sinus- och cosinusvärde i formeln mot det givna talet.</p>",
+    "ledtrad": "<p>Vilket av de givna talen hör till varje faktor i formeln?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "omrTidigare": [
@@ -94313,7 +94374,7 @@ window.BANKMATO2 = [
     "svarFormat": "numeriskt",
     "spel": true,
     "familjNyckel": "additionsformler__anvanda_additionsformler_for_sinus_och_cosinus",
-    "ledtrad": "<p>Skriv upp de exakta värdena för \\(\\sin\\) och \\(\\cos\\) av \\(30^\\circ\\) och \\(60^\\circ\\) innan du sätter in dem.</p>",
+    "ledtrad": "<p>Vilka exakta värden har sinus och cosinus för \\(30^\\circ\\) och \\(60^\\circ\\)?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "omrTidigare": [
@@ -94370,7 +94431,7 @@ window.BANKMATO2 = [
     "miniräknare": false,
     "geogebra": false,
     "självrättning": true,
-    "ledtrad": "<p>Rita rätvinkliga trianglar för \\(A\\) och \\(B\\) och bestäm sinus och cosinus. Beräkna sedan \\(\\cos(A+B)\\).</p>",
+    "ledtrad": "<p>Hur ser rätvinkliga trianglar ut där tangens är \\(\\frac12\\) och \\(\\frac13\\)? Vad blir sinus eller cosinus för summan?</p>",
     "spel": true,
     "traningsniva": 5,
     "arbetsinsats": 3,
@@ -94892,7 +94953,7 @@ window.BANKMATO2 = [
     "svarFormat": "uttryck",
     "spel": true,
     "familjNyckel": "derivatan_sin_cos__derivering_av_trigonometriska_funktioner",
-    "ledtrad": "<p>Derivera varje term för sig. Tänk på tecknet när du deriverar cosinus.</p>",
+    "ledtrad": "<p>Vad blir derivatan av varje term? Vilket tecken får derivatan av cosinus?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "omrTidigare": [
@@ -95043,7 +95104,7 @@ window.BANKMATO2 = [
     "svarFormat": "uttryck",
     "spel": true,
     "familjNyckel": "derivata_sammansatta__kedjeregeln_for_trigonometriska_och_exponentiella_funktioner",
-    "ledtrad": "<p>Derivera cosinus som vanligt och multiplicera sedan med derivatan av det som står inne i parentesen.</p>",
+    "ledtrad": "<p>Vad är den inre derivatan? Vilket tecken får derivatan av cosinus?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "omrTidigare": [
@@ -95142,7 +95203,7 @@ window.BANKMATO2 = [
         "fraga": "\\(y=-5e^{-5x}+1\\)",
         "t": "<p>Derivera funktionen.</p><p>\\(y=-5e^{-5x}+1\\)</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(e^{kx}\\): \\(ke^{kx}\\)</p><div class=\"facit-matte\">\\[y'=-5\\cdot(-5)e^{-5x}=25e^{-5x}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y'=25e^{-5x}\\).</p></div>",
-        "ledtrad": "<p>Inre derivatan är −5.</p>",
+        "ledtrad": "<p>Vad är exponentens derivata? Vad händer med konstanten 1?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
@@ -95153,7 +95214,7 @@ window.BANKMATO2 = [
         "fraga": "\\(y=4\\cos4x+3\\sin6x\\)",
         "t": "<p>Derivera funktionen.</p><p>\\(y=4\\cos4x+3\\sin6x\\)</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: \\((\\cos kx)'=-k\\sin kx\\) och \\((\\sin kx)'=k\\cos kx\\)</p><div class=\"facit-matte\">\\[y'=4\\cdot(-4\\sin4x)+3\\cdot6\\cos6x=-16\\sin4x+18\\cos6x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y'=-16\\sin4x+18\\cos6x\\).</p></div>",
-        "ledtrad": "<p>Derivera varje term och multiplicera med inre derivatan.</p>",
+        "ledtrad": "<p>Vilken inre derivata har varje term? Vilket tecken får derivatan av cosinus?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
@@ -95175,7 +95236,7 @@ window.BANKMATO2 = [
         "fraga": "\\(y=\\ln(4x+1)-x\\)",
         "t": "<p>Derivera funktionen.</p><p>\\(y=\\ln(4x+1)-x\\)</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: \\(\\left(\\ln u\\right)'=\\frac{u'}{u}\\)</p><div class=\"facit-matte\">\\[y'=\\frac{4}{4x+1}-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y'=\\frac{4}{4x+1}-1\\).</p></div>",
-        "ledtrad": "<p>Derivatan av \\(\\ln u\\) är \\(\\dfrac{u^{\\prime}}{u}\\).</p>",
+        "ledtrad": "<p>Vad är den inre derivatan i logaritmen? Vad blir derivatan av \\(-x\\)?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
@@ -95193,7 +95254,7 @@ window.BANKMATO2 = [
         "arbetsinsats": 2
       }
     ],
-    "ledtrad": "<p>Kedjeregeln: yttre derivata gånger inre derivata.</p>",
+    "ledtrad": "<p>Vad är den inre funktionen i varje term? Vad blir dess derivata?</p>",
     "traningsniva": 3,
     "kurs": [
       "2c"
@@ -95530,7 +95591,7 @@ window.BANKMATO2 = [
         "fraga": "\\(f(x)=x\\ln x\\)",
         "t": "<p>Derivera funktionen med produktregeln.</p><p>\\(f(x)=x\\ln x\\)</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktregeln \\((uv)'=u'v+uv'\\)</p><div class=\"facit-matte\">\\[f'(x)=1\\cdot\\ln x+x\\cdot\\frac1x\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med \\(x\\) eftersom \\(x>0\\)</p><div class=\"facit-matte\">\\[x\\cdot\\frac1x=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(x)=\\ln x+1\\)</p></div>",
-        "ledtrad": "<p>Derivatan av \\(\\ln x\\) är \\(\\dfrac1x\\).</p>",
+        "ledtrad": "<p>Vilka är de två faktorerna? Vad kan förkortas i den ena termen?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
@@ -95541,7 +95602,7 @@ window.BANKMATO2 = [
         "fraga": "\\(f(x)=x^4\\cos x\\)",
         "t": "<p>Derivera funktionen med produktregeln.</p><p>\\(f(x)=x^4\\cos x\\)</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera \\(x^4\\) och \\(\\cos x\\) var för sig</p><div class=\"facit-matte\">\\[(x^4)'=4x^3,\\quad(\\cos x)'=-\\sin x\\]</div></li><li><p class=\"facit-rubrik\">Produktregeln \\((uv)'=u'v+uv'\\)</p><div class=\"facit-matte\">\\[f'(x)=4x^3\\cos x-x^4\\sin x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(x)=4x^3\\cos x-x^4\\sin x\\)</p></div>",
-        "ledtrad": "<p>Derivatan av \\(\\cos x\\) är \\(-\\sin x\\).</p>",
+        "ledtrad": "<p>Vilka är de två faktorerna, och vad blir deras derivator? Vilket tecken får cosinus?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
@@ -95552,7 +95613,7 @@ window.BANKMATO2 = [
         "fraga": "\\(f(x)=\\sin x\\cos x\\)",
         "t": "<p>Derivera funktionen med produktregeln.</p><p>\\(f(x)=\\sin x\\cos x\\)</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktregeln \\((uv)'=u'v+uv'\\)</p><div class=\"facit-matte\">\\[f'(x)=\\cos x\\cdot\\cos x-\\sin x\\cdot\\sin x\\]</div></li><li><p class=\"facit-rubrik\">Cosinus för dubbla vinkeln</p><div class=\"facit-matte\">\\[\\cos^2x-\\sin^2x=\\cos 2x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(x)=\\cos2x\\)</p></div>",
-        "ledtrad": "<p>Förenkla resultatet med formeln för dubbla vinkeln.</p>",
+        "ledtrad": "<p>Vad blir de två termerna i produktregeln? Vilken formel för dubbla vinkeln liknar resultatet?</p>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 3,
@@ -95653,7 +95714,7 @@ window.BANKMATO2 = [
     "svarFormat": "numeriskt",
     "spel": true,
     "familjNyckel": "kvotregeln__derivering_med_kvotregeln",
-    "ledtrad": "<p>Bestäm \\(u\\), \\(u'\\), \\(v\\) och \\(v'\\). Förenkla täljaren innan du sätter in \\(x=0\\).</p>",
+    "ledtrad": "<p>Vad är derivatan av täljaren och av nämnaren? Vad blir kvar i täljaren när du förenklar?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "omrTidigare": [
@@ -95684,7 +95745,7 @@ window.BANKMATO2 = [
     "svarFormat": "uttryck",
     "spel": true,
     "familjNyckel": "kvotregeln__derivering_med_kvotregeln",
-    "ledtrad": "<p>Sätt parentes runt \\(x+1\\) när du multiplicerar med \\(v'\\).</p>",
+    "ledtrad": "<p>Vilken term i täljaren får ett minustecken? Vad är derivatan av \\(1+\\frac1x\\)?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "omrTidigare": [
@@ -95825,7 +95886,7 @@ window.BANKMATO2 = [
         "fraga": "\\(f(x)=\\dfrac{x^2}{2x+1}\\)",
         "t": "<p>Derivera funktionen med kvotregeln. Förenkla så långt som möjligt.</p><p>\\(f(x)=\\dfrac{x^2}{2x+1}\\)</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvotregeln \\(\\left(\\frac uv\\right)'=\\frac{u'v-uv'}{v^2}\\)</p><div class=\"facit-matte\">\\[f'(x)=\\frac{2x(2x+1)-x^2\\cdot2}{(2x+1)^2}\\]</div></li><li><p class=\"facit-rubrik\">Samla termerna i täljaren</p><div class=\"facit-matte\">\\[4x^2+2x-2x^2=2x^2+2x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(x)=\\dfrac{2x^2+2x}{(2x+1)^2}\\)</p></div>",
-        "ledtrad": "<p>Använd kvotregeln och förenkla täljaren.</p>",
+        "ledtrad": "<p>Vad är derivatan av täljaren och av nämnaren? Vilka termer kan läggas ihop i den nya täljaren?</p>",
         "niva": "E",
         "poang": "1/1/0",
         "traningsniva": 2,
@@ -95836,7 +95897,7 @@ window.BANKMATO2 = [
         "fraga": "\\(f(x)=\\dfrac{x+1}{x^2+1}\\)",
         "t": "<p>Derivera funktionen med kvotregeln. Förenkla så långt som möjligt.</p><p>\\(f(x)=\\dfrac{x+1}{x^2+1}\\)</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvotregeln \\(\\left(\\frac uv\\right)'=\\frac{u'v-uv'}{v^2}\\)</p><div class=\"facit-matte\">\\[f'(x)=\\frac{1\\cdot(x^2+1)-(x+1)\\cdot2x}{(x^2+1)^2}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera in \\(-2x\\) i täljaren</p><div class=\"facit-matte\">\\[x^2+1-2x^2-2x=1-2x-x^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(x)=\\dfrac{1-2x-x^2}{(x^2+1)^2}\\)</p></div>",
-        "ledtrad": "<p>Var noga med tecknen när täljaren förenklas.</p>",
+        "ledtrad": "<p>Vad är derivatan av täljaren och av nämnaren? Vad händer med tecknen när parentesen dras bort?</p>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 3,
@@ -96002,7 +96063,7 @@ window.BANKMATO2 = [
     "svarEnhet": "cm",
     "spel": true,
     "familjNyckel": "derivata_problemlosning__geometrisk_optimering_med_derivata",
-    "ledtrad": "<p>Multiplicera in \\(x\\) i parentesen och derivera. Sätt derivatan lika med noll.</p>",
+    "ledtrad": "<p>Vad blir arean när du multiplicerar in \\(x\\)? Vad är derivatan av det?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "omrTidigare": [
@@ -96117,7 +96178,7 @@ window.BANKMATO2 = [
     "spelIntro": "<p>Tor flyger drake med en 65 m lång lina som hålls sträckt och lika lång hela tiden. Draken är på höjden \\(h\\) m och linan bildar vinkeln \\(\\theta\\) rad mot marken, så att \\(h=65\\sin\\theta\\). Just nu är \\(h=40\\) m.</p>",
     "spelDelar": [{"etikett": "a", "fraga": "Vinkeln ökar med 0,20 rad/s. Hur snabbt stiger draken?", "t": "<p>Tor flyger drake med en 65 m lång lina som hålls sträckt och lika lång hela tiden. Draken är på höjden \\(h\\) m och linan bildar vinkeln \\(\\theta\\) rad mot marken, så att \\(h=65\\sin\\theta\\). Just nu är \\(h=40\\) m.</p><p>Vinkeln ökar med 0,20 rad/s. Hur snabbt stiger draken?</p>",
 "kgInstruktion": "Avrunda till två värdesiffror.", "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera \\(h=65\\sin\\theta\\) med avseende på tiden</p><div class=\"facit-matte\">\\[\\frac{dh}{dt}=65\\cos\\theta\\cdot\\frac{d\\theta}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Pythagoras sats ger den vågräta kateten</p><div class=\"facit-matte\">\\[65\\cos\\theta=\\sqrt{65^2-40^2}\\approx51{,}2\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(\\frac{d\\theta}{dt}=0{,}20\\)</p><div class=\"facit-matte\">\\[\\frac{dh}{dt}\\approx51{,}2\\cdot0{,}20=10{,}24\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Draken stiger med cirka 10 m/s.</p></div>", "ledtrad": "<p>Vilka storheter ändras med tiden, och vilken är konstant? Vad är vinkelns derivata?</p>", "niva": "C", "poang": "0/2/0", "traningsniva": 3, "arbetsinsats": 2}, {"etikett": "b", "fraga": "Draken sjunker med 2,0 m/s. Bestäm \\(\\dfrac{\\mathrm d\\theta}{\\mathrm dt}\\).", "t": "<p>Tor flyger drake med en 65 m lång lina som hålls sträckt och lika lång hela tiden. Draken är på höjden \\(h\\) m och linan bildar vinkeln \\(\\theta\\) rad mot marken, så att \\(h=65\\sin\\theta\\). Just nu är \\(h=40\\) m.</p><p>Draken sjunker med 2,0 m/s. Bestäm \\(\\dfrac{\\mathrm d\\theta}{\\mathrm dt}\\).</p>",
-"kgInstruktion": "Avrunda till två värdesiffror.", "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera \\(h=65\\sin\\theta\\) med avseende på tiden</p><div class=\"facit-matte\">\\[\\frac{dh}{dt}=65\\cos\\theta\\cdot\\frac{d\\theta}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Pythagoras sats ger den vågräta kateten</p><div class=\"facit-matte\">\\[65\\cos\\theta=\\sqrt{65^2-40^2}\\approx51{,}2\\]</div></li><li><p class=\"facit-rubrik\">Draken sjunker, så \\(\\frac{dh}{dt}=-2{,}0\\)</p><div class=\"facit-matte\">\\[-2{,}0=51{,}2\\cdot\\frac{d\\theta}{dt}\\]</div><div class=\"facit-matte\">\\[\\frac{d\\theta}{dt}=-\\frac{2{,}0}{51{,}2}\\approx-0{,}039\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{d\\theta}{dt}\\approx-0{,}039\\) rad/s.</p></div>", "ledtrad": "<p>Använd samma samband som för höjden, men lös ut vinkelhastigheten.</p>", "niva": "C", "poang": "0/2/0", "traningsniva": 3, "arbetsinsats": 2}],
+"kgInstruktion": "Avrunda till två värdesiffror.", "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera \\(h=65\\sin\\theta\\) med avseende på tiden</p><div class=\"facit-matte\">\\[\\frac{dh}{dt}=65\\cos\\theta\\cdot\\frac{d\\theta}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Pythagoras sats ger den vågräta kateten</p><div class=\"facit-matte\">\\[65\\cos\\theta=\\sqrt{65^2-40^2}\\approx51{,}2\\]</div></li><li><p class=\"facit-rubrik\">Draken sjunker, så \\(\\frac{dh}{dt}=-2{,}0\\)</p><div class=\"facit-matte\">\\[-2{,}0=51{,}2\\cdot\\frac{d\\theta}{dt}\\]</div><div class=\"facit-matte\">\\[\\frac{d\\theta}{dt}=-\\frac{2{,}0}{51{,}2}\\approx-0{,}039\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{d\\theta}{dt}\\approx-0{,}039\\) rad/s.</p></div>", "ledtrad": "<p>Vilket samband finns mellan höjden och vinkeln? Vilken av förändringshastigheterna är känd nu?</p>", "niva": "C", "poang": "0/2/0", "traningsniva": 3, "arbetsinsats": 2}],
     "ledtrad": "<p>Vad är derivatan av \\(\\sin\\theta\\)? Pythagoras sats ger den vågräta kateten \\(65\\cos\\theta\\).</p>",
     "traningsniva": 3,
     "kurs": [
@@ -96240,7 +96301,7 @@ window.BANKMATO2 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Bestäm först temperaturen vid 60 W. Effekten och temperaturen beror båda på tiden.</p>",
+    "ledtrad": "<p>Vilken temperatur har tråden när effekten är 60 W? Hur hör effektens och temperaturens förändringshastigheter ihop?</p>",
     "traningsniva": 4,
     "svarEnhet": "K/s",
     "kurs": [
@@ -96481,7 +96542,7 @@ window.BANKMATO2 = [
     "miniräknare": true,
     "geogebra": false,
     "självrättning": true,
-    "ledtrad": "<p>Skriv vänsterledet som en enda sinusfunktion först.</p>",
+    "ledtrad": "<p>Hur kan vänsterledet skrivas som en enda sinusfunktion? Vilka vinklar ger rätt värde?</p>",
     "spel": true,
     "traningsniva": 4,
     "arbetsinsats": 2,
@@ -97209,7 +97270,7 @@ window.BANKMATO2 = [
   "självrättning": true,
   "traningsniva": 3,
   "arbetsinsats": 2,
-  "ledtrad": "<p>Sätt höjden lika med 12 m och lös ut \\(\\tan v\\).</p>",
+  "ledtrad": "<p>Vilken ekvation får du när höjden är 12 m? Hur får du vinkeln ur ett tangensvärde?</p>",
   "svarstyp": "numeriskt",
   "rättSvar": 67.4,
   "tolerans": 0.05,
@@ -97285,7 +97346,7 @@ window.BANKMATO2 = [
   "självrättning": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Jämför var kurvorna har sina maximipunkter.</p>",
+  "ledtrad": "<p>Var ligger en topp på varje kurva? Hur långt är det mellan topparna i sidled?</p>",
   "svarstyp": "numeriskt",
   "rättSvar": 45,
   "tolerans": 0,
@@ -97630,7 +97691,7 @@ window.BANKMATO2 = [
   ],
   "traningsniva": 2,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Använd pq-formeln. Uttrycket under rottecknet blir negativt.</p>",
+  "ledtrad": "<p>Vad blir talet under rottecknet i pq-formeln? Hur skriver du roten ur ett negativt tal?</p>",
   "svarstyp": "flera_delar",
   "rättSvar": [
     "1+3*i",
@@ -97974,7 +98035,7 @@ window.BANKMATO2 = [
   "självrättning": true,
   "traningsniva": 2,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Räkna ut 2θ först.</p>",
+  "ledtrad": "<p>Vad är \\(2\\theta\\)? Vilka värden ska sättas in i formeln?</p>",
   "svarstyp": "numeriskt",
   "rättSvar": 35.3,
   "tolerans": 0.05,
@@ -98405,7 +98466,7 @@ window.BANKMATO2 = [
   "självrättning": true,
   "traningsniva": 2,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Jämför graden i täljaren och nämnaren.</p>",
+  "ledtrad": "<p>Vad måste gälla för täljarens grad jämfört med nämnarens?</p>",
   "svarstyp": "alternativ",
   "rättSvar": null,
   "tolerans": null,
@@ -98457,7 +98518,7 @@ window.BANKMATO2 = [
   ],
   "traningsniva": 2,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Dela varje term i \\(K(x)\\) med \\(x\\).</p>",
+  "ledtrad": "<p>Vad blir varje term i \\(K(x)\\) när den delas med \\(x\\)? Vilken av dem försvinner för stora \\(x\\)?</p>",
   "svarstyp": "flera_delar",
   "rättSvar": [
     0.05,
@@ -98643,7 +98704,7 @@ window.BANKMATO2 = [
   "självrättning": true,
   "traningsniva": 2,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Ordna funktionstyperna logaritm, potens och exponentialfunktion efter hur snabbt de växer.</p>",
+  "ledtrad": "<p>Vilken av funktionerna fördubblas gång på gång? Vilken växer långsammast?</p>",
   "svarstyp": "alternativ",
   "rättSvar": null,
   "tolerans": null,
@@ -99033,7 +99094,7 @@ window.BANKMATO2 = [
   "självrättning": true,
   "traningsniva": 2,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Addera talen först. Beräkna sedan absolutbeloppet av summan.</p>",
+  "ledtrad": "<p>Vad blir summan av talen? Hur långt från origo ligger den?</p>",
   "svarstyp": "numeriskt",
   "rättSvar": 5,
   "tolerans": 0,
@@ -99186,7 +99247,7 @@ window.BANKMATO2 = [
   "självrättning": true,
   "traningsniva": 3,
   "arbetsinsats": 2,
-  "ledtrad": "<p>Addera förflyttningarna. Avståndet är absolutbeloppet av summan.</p>",
+  "ledtrad": "<p>Var hamnar båten om du lägger ihop förflyttningarna? Hur långt är det därifrån till origo?</p>",
   "svarstyp": "numeriskt",
   "rättSvar": 6.32,
   "tolerans": 0.005,
@@ -99653,7 +99714,7 @@ window.BANKMATO2 = [
   "självrättning": true,
   "traningsniva": 3,
   "arbetsinsats": 2,
-  "ledtrad": "<p>Summan har formen a sin x + b cos x.</p>",
+  "ledtrad": "<p>Vilka tal står framför \\(\\sin x\\) och \\(\\cos x\\) i summan? Hur ger de amplituden?</p>",
   "svarstyp": "numeriskt",
   "rättSvar": 2.83,
   "tolerans": 0.005,
@@ -100154,7 +100215,7 @@ window.BANKMATO2 = [
   "självrättning": true,
   "traningsniva": 2,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Läs av medelpunkt och radie. \\(|z-a|\\) är avståndet från \\(z\\) till \\(a\\).</p>",
+  "ledtrad": "<p>Var ligger cirkelns medelpunkt, och hur stor är radien? Hur skrivs avståndet mellan \\(z\\) och ett tal?</p>",
   "svarstyp": "alternativ",
   "rättSvar": null,
   "tolerans": null,
@@ -100353,7 +100414,7 @@ window.BANKMATO2 = [
   "självrättning": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Kontrollera båda villkoren för varje punkt.</p>",
+  "ledtrad": "<p>Vilken realdel och vilken imaginärdel har varje punkt? Vilken punkt uppfyller båda villkoren?</p>",
   "svarstyp": "alternativ",
   "rättSvar": null,
   "tolerans": null,
@@ -100556,7 +100617,7 @@ window.BANKMATO2 = [
   "självrättning": true,
   "traningsniva": 2,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Läs av punkterna i figuren och kontrollera en av dem.</p>",
+  "ledtrad": "<p>Hur långt från origo ligger punkterna? Vad blir \\(z^4\\) för en av dem?</p>",
   "svarstyp": "alternativ",
   "rättSvar": null,
   "tolerans": null,
@@ -100759,7 +100820,7 @@ window.BANKMATO2 = [
   "självrättning": true,
   "traningsniva": 3,
   "arbetsinsats": 2,
-  "ledtrad": "<p>Skriv 8i i polär form och dela argumentet med 3.</p>",
+  "ledtrad": "<p>Åt vilket håll pekar \\(8i\\)? Hur hör argumentet för \\(z^3\\) ihop med argumentet för \\(z\\)?</p>",
   "svarstyp": "numeriskt",
   "rättSvar": 30,
   "tolerans": 0,
@@ -100789,7 +100850,7 @@ window.BANKMATO2 = [
   "självrättning": true,
   "traningsniva": 3,
   "arbetsinsats": 2,
-  "ledtrad": "<p>Räkna lösningarna och läs av radien. Sätt in den reella lösningen.</p>",
+  "ledtrad": "<p>Hur många lösningar ser du? Hur långt från origo ligger de?</p>",
   "svarstyp": "alternativ",
   "rättSvar": null,
   "tolerans": null,
@@ -101152,7 +101213,7 @@ window.BANKMATO2 = [
   ],
   "traningsniva": 3,
   "arbetsinsats": 2,
-  "ledtrad": "<p>Gruppera termerna två och två, eller dividera med \\(x-2\\).</p>",
+  "ledtrad": "<p>Vad är gemensamt i de två första termerna, och i de två sista? Vilken faktor ger de andra rötterna?</p>",
   "svarstyp": "flera_delar",
   "rättSvar": [
     -1,
@@ -101352,7 +101413,7 @@ window.BANKMATO2 = [
   "självrättning": true,
   "traningsniva": 3,
   "arbetsinsats": 2,
-  "ledtrad": "<p>Skriv polynomet i faktorform och multiplicera ihop.</p>",
+  "ledtrad": "<p>Vilka tre faktorer har polynomet? Vad blir produkten av dem när \\(x=0\\)?</p>",
   "svarstyp": "numeriskt",
   "rättSvar": -2,
   "tolerans": 0,
@@ -101528,7 +101589,7 @@ window.BANKMATO2 = [
   "självrättning": true,
   "traningsniva": 2,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Beloppet av en potens är beloppet upphöjt till exponenten.</p>",
+  "ledtrad": "<p>Vilket belopp har \\(1+2i\\)? Vad händer med beloppet när talet upphöjs till 5?</p>",
   "svarstyp": "numeriskt",
   "rättSvar": 55.9,
   "tolerans": 0.05,
@@ -101896,7 +101957,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "t": "<p>Bestäm derivatan till \\(f(x)=\\sin(3x)\\).</p>",
     "s": "<div class=\"facit-v2\"><p class=\"facit-rubrik\"><strong>Multiplicera med den inre derivatan.</strong></p><div class=\"facit-matte\">\\[f'(x)=\\cos(3x)\\cdot3\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(3\\cos(3x)\\).</p></div>",
-    "ledtrad": "<p>Använd kedjeregeln.</p>",
+    "ledtrad": "<p>Vad är den inre funktionen? Vad är dess derivata?</p>",
     "rättSvar": "3*cos(3*x)",
     "svarFormat": "uttryck",
     "svarstyp": "uttryck",
@@ -101968,7 +102029,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "t": "<p>Det komplexa talet \\(z=-3+4i\\) är markerat i figuren. Bestäm \\(|z|\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 300\" role=\"img\" aria-label=\"Komplext tal i talplanet\" style=\"width:100%;max-width:500px\"><title>Komplext tal i talplanet</title><rect width=\"500\" height=\"300\" rx=\"12\" fill=\"#fff\"/><line x1=\"126.667\" y1=\"45\" x2=\"126.667\" y2=\"245\" stroke=\"#d9e2eb\" stroke-width=\"1\"/><text x=\"126.667\" y=\"269\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">-4</text><line x1=\"188.333\" y1=\"45\" x2=\"188.333\" y2=\"245\" stroke=\"#d9e2eb\" stroke-width=\"1\"/><text x=\"188.333\" y=\"269\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">-3</text><line x1=\"250\" y1=\"45\" x2=\"250\" y2=\"245\" stroke=\"#d9e2eb\" stroke-width=\"1\"/><text x=\"250\" y=\"269\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">-2</text><line x1=\"311.667\" y1=\"45\" x2=\"311.667\" y2=\"245\" stroke=\"#d9e2eb\" stroke-width=\"1\"/><text x=\"311.667\" y=\"269\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">-1</text><line x1=\"373.333\" y1=\"45\" x2=\"373.333\" y2=\"245\" stroke=\"#d9e2eb\" stroke-width=\"1\"/><text x=\"373.333\" y=\"269\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">0</text><line x1=\"435\" y1=\"45\" x2=\"435\" y2=\"245\" stroke=\"#d9e2eb\" stroke-width=\"1\"/><text x=\"435\" y=\"269\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">1</text><line x1=\"65\" y1=\"211.667\" x2=\"435\" y2=\"211.667\" stroke=\"#d9e2eb\" stroke-width=\"1\"/><text x=\"55\" y=\"216.667\" text-anchor=\"end\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">0</text><line x1=\"65\" y1=\"178.333\" x2=\"435\" y2=\"178.333\" stroke=\"#d9e2eb\" stroke-width=\"1\"/><text x=\"55\" y=\"183.333\" text-anchor=\"end\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">1</text><line x1=\"65\" y1=\"145\" x2=\"435\" y2=\"145\" stroke=\"#d9e2eb\" stroke-width=\"1\"/><text x=\"55\" y=\"150\" text-anchor=\"end\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">2</text><line x1=\"65\" y1=\"111.667\" x2=\"435\" y2=\"111.667\" stroke=\"#d9e2eb\" stroke-width=\"1\"/><text x=\"55\" y=\"116.667\" text-anchor=\"end\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">3</text><line x1=\"65\" y1=\"78.3333\" x2=\"435\" y2=\"78.3333\" stroke=\"#d9e2eb\" stroke-width=\"1\"/><text x=\"55\" y=\"83.3333\" text-anchor=\"end\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">4</text><line x1=\"65\" y1=\"45\" x2=\"435\" y2=\"45\" stroke=\"#d9e2eb\" stroke-width=\"1\"/><text x=\"55\" y=\"50\" text-anchor=\"end\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">5</text><line x1=\"65\" y1=\"211.667\" x2=\"445\" y2=\"211.667\" stroke=\"#334b63\" stroke-width=\"2\"/><line x1=\"373.333\" y1=\"245\" x2=\"373.333\" y2=\"35\" stroke=\"#334b63\" stroke-width=\"2\"/><text x=\"440\" y=\"292\" text-anchor=\"end\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">Re</text><text x=\"65\" y=\"24\" text-anchor=\"start\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">Im</text><circle cx=\"188.333\" cy=\"78.333\" r=\"4\" fill=\"#af3451\"/><rect x=\"193.333\" y=\"51.333\" width=\"22\" height=\"21\" fill=\"#fff\"/><text x=\"196.333\" y=\"68.3333\" text-anchor=\"start\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">z</text></svg></span>",
     "s": "<div class=\"facit-v2\"><p class=\"facit-rubrik\"><strong>Absolutbeloppet är avståndet till origo.</strong></p><div class=\"facit-matte\">\\[|z|=\\sqrt{(-3)^2+4^2}=5\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 5.</p></div>",
-    "ledtrad": "<p>Använd realdelen och imaginärdelen som kateter.</p>",
+    "ledtrad": "<p>Vilka kateter har den rätvinkliga triangeln från origo till talet?</p>",
     "rättSvar": 5,
     "svarFormat": "numeriskt",
     "svarstyp": "numeriskt",
@@ -102003,7 +102064,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "t": "<p>Derivera \\(f(x)=(x^2+1)e^x\\).</p>",
     "s": "<div class=\"facit-v2\"><p class=\"facit-rubrik\"><strong>Båda faktorerna beror på x.</strong></p><div class=\"facit-matte\">\\[f'(x)=2xe^x+(x^2+1)e^x\\]</div><div class=\"facit-matte\">\\[=e^x(x^2+2x+1)\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(e^x(x^2+2x+1)\\).</p></div>",
-    "ledtrad": "<p>Använd produktregeln.</p>",
+    "ledtrad": "<p>Vilka är de två faktorerna? Vad blir derivatan av var och en?</p>",
     "rättSvar": "exp(x)*(x^2+2*x+1)",
     "svarFormat": "uttryck",
     "svarstyp": "uttryck",
@@ -102038,7 +102099,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "t": "<p>Derivera \\(f(x)=\\dfrac{x}{x+2}\\), där \\(x\\ne-2\\).</p>",
     "s": "<div class=\"facit-v2\"><p class=\"facit-rubrik\"><strong>Kvotregeln tar hänsyn till både täljare och nämnare.</strong></p><div class=\"facit-matte\">\\[f'(x)=\\frac{1\\cdot(x+2)-x\\cdot1}{(x+2)^2}\\]</div><div class=\"facit-matte\">\\[=\\frac{2}{(x+2)^2}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{2}{(x+2)^2}\\).</p></div>",
-    "ledtrad": "<p>Kontrollera ordningen i kvotregelns täljare.</p>",
+    "ledtrad": "<p>Vad är derivatan av täljaren och av nämnaren? Vilken term kommer först i täljaren?</p>",
     "rättSvar": "2/(x+2)^2",
     "svarFormat": "uttryck",
     "svarstyp": "uttryck",
@@ -102073,7 +102134,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "t": "<p>Funktionen \\(f(x)=\\ln(7-2x)\\) är definierad för \\(x\\lt 3{,}5\\). Bestäm \\(f'(x)\\).</p>",
     "s": "<div class=\"facit-v2\"><p class=\"facit-rubrik\"><strong>Derivatan av ln u är u′/u.</strong></p><div class=\"facit-matte\">\\[f'(x)=\\frac{-2}{7-2x}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(-\\dfrac{2}{7-2x}\\).</p></div>",
-    "ledtrad": "<p>Den inre funktionen är 7 − 2x.</p>",
+    "ledtrad": "<p>Vad är den inre funktionens derivata? Vilket tecken har den?</p>",
     "rättSvar": "-2/(7-2*x)",
     "svarFormat": "uttryck",
     "svarstyp": "uttryck",
@@ -102195,7 +102256,7 @@ window.BANKMATO2 = [
     "t": "<p>Området mellan \\(y=\\sqrt{2x}\\), x-axeln och linjerna \\(x=0\\) och \\(x=3\\) roterar ett helt varv kring x-axeln. Bestäm volymen.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 300\" role=\"img\" aria-label=\"Rotationsområdets övre gräns\" style=\"width:100%;max-width:500px\"><title>Rotationsområdets övre gräns</title><rect width=\"500\" height=\"300\" rx=\"12\" fill=\"#fff\"/><line x1=\"65\" y1=\"45\" x2=\"65\" y2=\"245\" stroke=\"#d9e2eb\" stroke-width=\"1\"/><text x=\"65\" y=\"269\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">0</text><line x1=\"188.333\" y1=\"45\" x2=\"188.333\" y2=\"245\" stroke=\"#d9e2eb\" stroke-width=\"1\"/><text x=\"188.333\" y=\"269\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">1</text><line x1=\"311.667\" y1=\"45\" x2=\"311.667\" y2=\"245\" stroke=\"#d9e2eb\" stroke-width=\"1\"/><text x=\"311.667\" y=\"269\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">2</text><line x1=\"435\" y1=\"45\" x2=\"435\" y2=\"245\" stroke=\"#d9e2eb\" stroke-width=\"1\"/><text x=\"435\" y=\"269\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">3</text><line x1=\"65\" y1=\"245\" x2=\"435\" y2=\"245\" stroke=\"#d9e2eb\" stroke-width=\"1\"/><text x=\"55\" y=\"250\" text-anchor=\"end\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">0</text><line x1=\"65\" y1=\"178.333\" x2=\"435\" y2=\"178.333\" stroke=\"#d9e2eb\" stroke-width=\"1\"/><text x=\"55\" y=\"183.333\" text-anchor=\"end\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">1</text><line x1=\"65\" y1=\"111.667\" x2=\"435\" y2=\"111.667\" stroke=\"#d9e2eb\" stroke-width=\"1\"/><text x=\"55\" y=\"116.667\" text-anchor=\"end\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">2</text><line x1=\"65\" y1=\"45\" x2=\"435\" y2=\"45\" stroke=\"#d9e2eb\" stroke-width=\"1\"/><text x=\"55\" y=\"50\" text-anchor=\"end\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">3</text><line x1=\"65\" y1=\"245\" x2=\"445\" y2=\"245\" stroke=\"#334b63\" stroke-width=\"2\"/><line x1=\"65\" y1=\"245\" x2=\"65\" y2=\"35\" stroke=\"#334b63\" stroke-width=\"2\"/><text x=\"440\" y=\"292\" text-anchor=\"end\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">x</text><text x=\"65\" y=\"24\" text-anchor=\"start\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">y</text><path d=\"M65.000 245.000 L66.542 234.459 L68.083 230.093 L69.625 226.743 L71.167 223.918 L72.708 221.430 L74.250 219.180 L75.792 217.111 L77.333 215.186 L78.875 213.377 L80.417 211.667 L81.958 210.040 L83.500 208.485 L85.042 206.994 L86.583 205.559 L88.125 204.175 L89.667 202.836 L91.208 201.539 L92.750 200.279 L94.292 199.053 L95.833 197.860 L97.375 196.695 L98.917 195.559 L100.458 194.447 L102.000 193.360 L103.542 192.295 L105.083 191.252 L106.625 190.228 L108.167 189.223 L109.708 188.235 L111.250 187.265 L112.792 186.311 L114.333 185.372 L115.875 184.447 L117.417 183.536 L118.958 182.639 L120.500 181.754 L122.042 180.882 L123.583 180.021 L125.125 179.172 L126.667 178.333 L128.208 177.505 L129.750 176.687 L131.292 175.879 L132.833 175.079 L134.375 174.289 L135.917 173.508 L137.458 172.735 L139.000 171.970 L140.542 171.214 L142.083 170.464 L143.625 169.723 L145.167 168.988 L146.708 168.261 L148.250 167.540 L149.792 166.826 L151.333 166.119 L152.875 165.418 L154.417 164.723 L155.958 164.034 L157.500 163.350 L159.042 162.673 L160.583 162.001 L162.125 161.334 L163.667 160.673 L165.208 160.016 L166.750 159.365 L168.292 158.719 L169.833 158.077 L171.375 157.440 L172.917 156.808 L174.458 156.181 L176.000 155.557 L177.542 154.938 L179.083 154.324 L180.625 153.713 L182.167 153.106 L183.708 152.504 L185.250 151.905 L186.792 151.310 L188.333 150.719 L189.875 150.132 L191.417 149.548 L192.958 148.968 L194.500 148.391 L196.042 147.817 L197.583 147.247 L199.125 146.681 L200.667 146.117 L202.208 145.557 L203.750 145.000 L205.292 144.446 L206.833 143.895 L208.375 143.347 L209.917 142.802 L211.458 142.260 L213.000 141.720 L214.542 141.184 L216.083 140.650 L217.625 140.119 L219.167 139.591 L220.708 139.065 L222.250 138.542 L223.792 138.021 L225.333 137.503 L226.875 136.988 L228.417 136.475 L229.958 135.964 L231.500 135.455 L233.042 134.950 L234.583 134.446 L236.125 133.944 L237.667 133.445 L239.208 132.948 L240.750 132.454 L242.292 131.961 L243.833 131.471 L245.375 130.982 L246.917 130.496 L248.458 130.012 L250.000 129.530 L251.542 129.050 L253.083 128.572 L254.625 128.095 L256.167 127.621 L257.708 127.149 L259.250 126.678 L260.792 126.210 L262.333 125.743 L263.875 125.278 L265.417 124.815 L266.958 124.354 L268.500 123.894 L270.042 123.436 L271.583 122.980 L273.125 122.526 L274.667 122.073 L276.208 121.622 L277.750 121.172 L279.292 120.724 L280.833 120.278 L282.375 119.833 L283.917 119.390 L285.458 118.949 L287.000 118.509 L288.542 118.070 L290.083 117.634 L291.625 117.198 L293.167 116.764 L294.708 116.332 L296.250 115.901 L297.792 115.471 L299.333 115.043 L300.875 114.616 L302.417 114.191 L303.958 113.767 L305.500 113.344 L307.042 112.923 L308.583 112.503 L310.125 112.084 L311.667 111.667 L313.208 111.251 L314.750 110.836 L316.292 110.422 L317.833 110.010 L319.375 109.599 L320.917 109.190 L322.458 108.781 L324.000 108.374 L325.542 107.968 L327.083 107.563 L328.625 107.160 L330.167 106.757 L331.708 106.356 L333.250 105.956 L334.792 105.557 L336.333 105.159 L337.875 104.762 L339.417 104.367 L340.958 103.972 L342.500 103.579 L344.042 103.186 L345.583 102.795 L347.125 102.405 L348.667 102.016 L350.208 101.628 L351.750 101.241 L353.292 100.855 L354.833 100.470 L356.375 100.086 L357.917 99.703 L359.458 99.322 L361.000 98.941 L362.542 98.561 L364.083 98.182 L365.625 97.804 L367.167 97.427 L368.708 97.051 L370.250 96.676 L371.792 96.302 L373.333 95.929 L374.875 95.557 L376.417 95.185 L377.958 94.815 L379.500 94.445 L381.042 94.077 L382.583 93.709 L384.125 93.342 L385.667 92.977 L387.208 92.612 L388.750 92.247 L390.292 91.884 L391.833 91.522 L393.375 91.160 L394.917 90.800 L396.458 90.440 L398.000 90.081 L399.542 89.722 L401.083 89.365 L402.625 89.009 L404.167 88.653 L405.708 88.298 L407.250 87.944 L408.792 87.590 L410.333 87.238 L411.875 86.886 L413.417 86.535 L414.958 86.185 L416.500 85.836 L418.042 85.487 L419.583 85.139 L421.125 84.792 L422.667 84.445 L424.208 84.100 L425.750 83.755 L427.292 83.411 L428.833 83.067 L430.375 82.725 L431.917 82.383 L433.458 82.041 L435.000 81.701\" fill=\"none\" stroke=\"#146a96\" stroke-width=\"3\"/></svg></span>",
     "kgInstruktion": "Svara exakt i volymenheter.",
     "s": "<div class=\"facit-v2\"><p class=\"facit-rubrik\"><strong>Tvärsnittets radie är √(2x).</strong></p><div class=\"facit-matte\">\\[V=\\pi\\int_0^3(\\sqrt{2x})^2\\,dx\\]</div><div class=\"facit-matte\">\\[=\\pi[x^2]_0^3=9\\pi\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(9\\pi\\) volymenheter.</p></div>",
-    "ledtrad": "<p>Vid rotationen bildar varje tvärsnitt en cirkelskiva.</p>",
+    "ledtrad": "<p>Hur stor är radien i ett tvärsnitt vid \\(x\\)? Vad blir den i kvadrat?</p>",
     "rättSvar": "9*pi",
     "svarFormat": "uttryck",
     "svarstyp": "uttryck",
@@ -102230,7 +102291,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "t": "<p>En täthetsfunktion är \\(f(x)=kx\\) för \\(0\\le x\\le4\\) och noll utanför intervallet. Bestäm konstanten \\(k\\).</p>",
     "s": "<div class=\"facit-v2\"><p class=\"facit-rubrik\"><strong>Den totala sannolikheten är 1.</strong></p><div class=\"facit-matte\">\\[\\int_0^4kx\\,dx=k\\left[\\frac{x^2}{2}\\right]_0^4=8k\\]</div><div class=\"facit-matte\">\\[8k=1\\Rightarrow k=\\frac18\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=1/8\\).</p></div>",
-    "ledtrad": "<p>Hela arean under en täthetsfunktion ska vara ett.</p>",
+    "ledtrad": "<p>Vilken figur bildar området under grafen? Hur stor ska dess area vara?</p>",
     "rättSvar": 0.125,
     "svarFormat": "numeriskt",
     "svarstyp": "numeriskt",
@@ -102265,7 +102326,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "t": "<p>Skriv \\(\\dfrac{5+i}{1-2i}\\) på formen \\(a+bi\\).</p>",
     "s": "<div class=\"facit-v2\"><p class=\"facit-rubrik\"><strong>Förläng med nämnarens konjugat.</strong></p><div class=\"facit-matte\">\\[\\frac{(5+i)(1+2i)}{(1-2i)(1+2i)}\\]</div><div class=\"facit-matte\">\\[=\\frac{3+11i}{5}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac35+\\dfrac{11}{5}i\\).</p></div>",
-    "ledtrad": "<p>Gör nämnaren reell genom att använda konjugatet.</p>",
+    "ledtrad": "<p>Vilket tal gör nämnaren reell när du förlänger med det?</p>",
     "rättSvar": "3/5+11/5*i",
     "svarFormat": "uttryck",
     "svarstyp": "uttryck",
@@ -102300,7 +102361,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "t": "<p>Polynomet \\(p(x)=x^3-3x^2+4\\) har nollstället \\(x=2\\). Faktorisera polynomet i förstagradsfaktorer.</p>",
     "s": "<div class=\"facit-v2\"><p class=\"facit-rubrik\"><strong>Faktorsatsen ger den första faktorn.</strong></p><div class=\"facit-matte\">\\[p(x)=(x-2)(x^2-x-2)\\]</div><div class=\"facit-matte\">\\[=(x-2)(x-2)(x+1)\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\((x-2)^2(x+1)\\).</p></div>",
-    "ledtrad": "<p>Dela först polynomet med x − 2.</p>",
+    "ledtrad": "<p>Vad blir kvoten när du delar med \\(x-2\\)? Går den att faktorisera?</p>",
     "rättSvar": "(x-2)^2*(x+1)",
     "svarFormat": "faktoriserat",
     "svarstyp": "uttryck",
@@ -102370,7 +102431,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "t": "<p>En nivå varierar enligt \\(h(t)=5+3\\cos(\\pi t/3)\\) meter, där \\(t\\) är tiden i timmar. Bestäm nivån efter en timme.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 300\" role=\"img\" aria-label=\"Periodisk nivå under sex timmar\" style=\"width:100%;max-width:500px\"><title>Periodisk nivå under sex timmar</title><rect width=\"500\" height=\"300\" rx=\"12\" fill=\"#fff\"/><line x1=\"65\" y1=\"45\" x2=\"65\" y2=\"245\" stroke=\"#d9e2eb\" stroke-width=\"1\"/><text x=\"65\" y=\"269\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">0</text><line x1=\"126.667\" y1=\"45\" x2=\"126.667\" y2=\"245\" stroke=\"#d9e2eb\" stroke-width=\"1\"/><text x=\"126.667\" y=\"269\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">1</text><line x1=\"188.333\" y1=\"45\" x2=\"188.333\" y2=\"245\" stroke=\"#d9e2eb\" stroke-width=\"1\"/><text x=\"188.333\" y=\"269\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">2</text><line x1=\"250\" y1=\"45\" x2=\"250\" y2=\"245\" stroke=\"#d9e2eb\" stroke-width=\"1\"/><text x=\"250\" y=\"269\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">3</text><line x1=\"311.667\" y1=\"45\" x2=\"311.667\" y2=\"245\" stroke=\"#d9e2eb\" stroke-width=\"1\"/><text x=\"311.667\" y=\"269\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">4</text><line x1=\"373.333\" y1=\"45\" x2=\"373.333\" y2=\"245\" stroke=\"#d9e2eb\" stroke-width=\"1\"/><text x=\"373.333\" y=\"269\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">5</text><line x1=\"435\" y1=\"45\" x2=\"435\" y2=\"245\" stroke=\"#d9e2eb\" stroke-width=\"1\"/><text x=\"435\" y=\"269\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">6</text><line x1=\"65\" y1=\"245\" x2=\"435\" y2=\"245\" stroke=\"#d9e2eb\" stroke-width=\"1\"/><text x=\"55\" y=\"250\" text-anchor=\"end\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">0</text><line x1=\"65\" y1=\"205\" x2=\"435\" y2=\"205\" stroke=\"#d9e2eb\" stroke-width=\"1\"/><text x=\"55\" y=\"210\" text-anchor=\"end\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">2</text><line x1=\"65\" y1=\"165\" x2=\"435\" y2=\"165\" stroke=\"#d9e2eb\" stroke-width=\"1\"/><text x=\"55\" y=\"170\" text-anchor=\"end\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">4</text><line x1=\"65\" y1=\"125\" x2=\"435\" y2=\"125\" stroke=\"#d9e2eb\" stroke-width=\"1\"/><text x=\"55\" y=\"130\" text-anchor=\"end\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">6</text><line x1=\"65\" y1=\"85\" x2=\"435\" y2=\"85\" stroke=\"#d9e2eb\" stroke-width=\"1\"/><text x=\"55\" y=\"90\" text-anchor=\"end\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">8</text><line x1=\"65\" y1=\"45\" x2=\"435\" y2=\"45\" stroke=\"#d9e2eb\" stroke-width=\"1\"/><text x=\"55\" y=\"50\" text-anchor=\"end\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">10</text><line x1=\"65\" y1=\"245\" x2=\"445\" y2=\"245\" stroke=\"#334b63\" stroke-width=\"2\"/><line x1=\"65\" y1=\"245\" x2=\"65\" y2=\"35\" stroke=\"#334b63\" stroke-width=\"2\"/><text x=\"440\" y=\"292\" text-anchor=\"end\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">Tid (h)</text><text x=\"65\" y=\"24\" text-anchor=\"start\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">Nivå (m)</text><path d=\"M65.000 85.000 L66.542 85.021 L68.083 85.082 L69.625 85.185 L71.167 85.329 L72.708 85.513 L74.250 85.739 L75.792 86.005 L77.333 86.311 L78.875 86.658 L80.417 87.044 L81.958 87.471 L83.500 87.937 L85.042 88.442 L86.583 88.985 L88.125 89.567 L89.667 90.187 L91.208 90.845 L92.750 91.540 L94.292 92.271 L95.833 93.038 L97.375 93.842 L98.917 94.680 L100.458 95.552 L102.000 96.459 L103.542 97.399 L105.083 98.371 L106.625 99.376 L108.167 100.411 L109.708 101.478 L111.250 102.574 L112.792 103.699 L114.333 104.852 L115.875 106.033 L117.417 107.241 L118.958 108.474 L120.500 109.733 L122.042 111.016 L123.583 112.322 L125.125 113.650 L126.667 115.000 L128.208 116.370 L129.750 117.761 L131.292 119.169 L132.833 120.596 L134.375 122.039 L135.917 123.498 L137.458 124.972 L139.000 126.459 L140.542 127.959 L142.083 129.471 L143.625 130.993 L145.167 132.525 L146.708 134.066 L148.250 135.614 L149.792 137.168 L151.333 138.728 L152.875 140.292 L154.417 141.860 L155.958 143.429 L157.500 145.000 L159.042 146.571 L160.583 148.140 L162.125 149.708 L163.667 151.272 L165.208 152.832 L166.750 154.386 L168.292 155.934 L169.833 157.475 L171.375 159.007 L172.917 160.529 L174.458 162.041 L176.000 163.541 L177.542 165.028 L179.083 166.502 L180.625 167.961 L182.167 169.404 L183.708 170.831 L185.250 172.239 L186.792 173.630 L188.333 175.000 L189.875 176.350 L191.417 177.678 L192.958 178.984 L194.500 180.267 L196.042 181.526 L197.583 182.759 L199.125 183.967 L200.667 185.148 L202.208 186.301 L203.750 187.426 L205.292 188.522 L206.833 189.589 L208.375 190.624 L209.917 191.629 L211.458 192.601 L213.000 193.541 L214.542 194.448 L216.083 195.320 L217.625 196.158 L219.167 196.962 L220.708 197.729 L222.250 198.460 L223.792 199.155 L225.333 199.813 L226.875 200.433 L228.417 201.015 L229.958 201.558 L231.500 202.063 L233.042 202.529 L234.583 202.956 L236.125 203.342 L237.667 203.689 L239.208 203.995 L240.750 204.261 L242.292 204.487 L243.833 204.671 L245.375 204.815 L246.917 204.918 L248.458 204.979 L250.000 205.000 L251.542 204.979 L253.083 204.918 L254.625 204.815 L256.167 204.671 L257.708 204.487 L259.250 204.261 L260.792 203.995 L262.333 203.689 L263.875 203.342 L265.417 202.956 L266.958 202.529 L268.500 202.063 L270.042 201.558 L271.583 201.015 L273.125 200.433 L274.667 199.813 L276.208 199.155 L277.750 198.460 L279.292 197.729 L280.833 196.962 L282.375 196.158 L283.917 195.320 L285.458 194.448 L287.000 193.541 L288.542 192.601 L290.083 191.629 L291.625 190.624 L293.167 189.589 L294.708 188.522 L296.250 187.426 L297.792 186.301 L299.333 185.148 L300.875 183.967 L302.417 182.759 L303.958 181.526 L305.500 180.267 L307.042 178.984 L308.583 177.678 L310.125 176.350 L311.667 175.000 L313.208 173.630 L314.750 172.239 L316.292 170.831 L317.833 169.404 L319.375 167.961 L320.917 166.502 L322.458 165.028 L324.000 163.541 L325.542 162.041 L327.083 160.529 L328.625 159.007 L330.167 157.475 L331.708 155.934 L333.250 154.386 L334.792 152.832 L336.333 151.272 L337.875 149.708 L339.417 148.140 L340.958 146.571 L342.500 145.000 L344.042 143.429 L345.583 141.860 L347.125 140.292 L348.667 138.728 L350.208 137.168 L351.750 135.614 L353.292 134.066 L354.833 132.525 L356.375 130.993 L357.917 129.471 L359.458 127.959 L361.000 126.459 L362.542 124.972 L364.083 123.498 L365.625 122.039 L367.167 120.596 L368.708 119.169 L370.250 117.761 L371.792 116.370 L373.333 115.000 L374.875 113.650 L376.417 112.322 L377.958 111.016 L379.500 109.733 L381.042 108.474 L382.583 107.241 L384.125 106.033 L385.667 104.852 L387.208 103.699 L388.750 102.574 L390.292 101.478 L391.833 100.411 L393.375 99.376 L394.917 98.371 L396.458 97.399 L398.000 96.459 L399.542 95.552 L401.083 94.680 L402.625 93.842 L404.167 93.038 L405.708 92.271 L407.250 91.540 L408.792 90.845 L410.333 90.187 L411.875 89.567 L413.417 88.985 L414.958 88.442 L416.500 87.937 L418.042 87.471 L419.583 87.044 L421.125 86.658 L422.667 86.311 L424.208 86.005 L425.750 85.739 L427.292 85.513 L428.833 85.329 L430.375 85.185 L431.917 85.082 L433.458 85.021 L435.000 85.000\" fill=\"none\" stroke=\"#146a96\" stroke-width=\"3\"/></svg></span>",
     "s": "<div class=\"facit-v2\"><p class=\"facit-rubrik\"><strong>Sätt in t = 1 och använd radianer.</strong></p><div class=\"facit-matte\">\\[h(1)=5+3\\cos(\\pi/3)\\]</div><div class=\"facit-matte\">\\[=5+3\\cdot\\frac12=6{,}5\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 6,5 m.</p></div>",
-    "ledtrad": "<p>Kontrollera att räknaren använder radianer.</p>",
+    "ledtrad": "<p>Vad blir vinkeln när \\(t=1\\)? Räknar räknaren i radianer?</p>",
     "rättSvar": 6.5,
     "svarFormat": "numeriskt",
     "svarstyp": "numeriskt",
@@ -102406,7 +102467,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "t": "<p>För \\(x\\ge0\\) ges funktionen \\(f(x)=xe^{-x}\\). Vid vilket \\(x\\)-värde är funktionen som störst?</p>",
     "s": "<div class=\"facit-v2\"><p class=\"facit-rubrik\"><strong>Exponentialfaktorn är alltid positiv.</strong></p><div class=\"facit-matte\">\\[f'(x)=e^{-x}-xe^{-x}=e^{-x}(1-x)\\]</div><p>Derivatan är positiv för 0 ≤ x &lt; 1 och negativ för x &gt; 1. Därför är x = 1 ett maximum på hela det givna intervallet.</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=1\\).</p></div>",
-    "ledtrad": "<p>Använd produktregeln och undersök derivatans tecken.</p>",
+    "ledtrad": "<p>Var är derivatan noll? Vilket tecken har den före och efter?</p>",
     "rättSvar": 1,
     "svarFormat": "numeriskt",
     "svarstyp": "numeriskt",
@@ -102441,7 +102502,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "t": "<p>Funktionen \\(f\\) ges av \\(f(x)=(2x+1)^3\\). Bestäm \\(f''(1)\\).</p>",
     "s": "<div class=\"facit-v2\"><p class=\"facit-rubrik\"><strong>Kedjeregeln behövs vid båda deriveringarna.</strong></p><div class=\"facit-matte\">\\[f'(x)=6(2x+1)^2\\]</div><div class=\"facit-matte\">\\[f''(x)=24(2x+1)\\]</div><div class=\"facit-matte\">\\[f''(1)=24\\cdot3=72\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 72.</p></div>",
-    "ledtrad": "<p>Glöm inte den inre derivatan när du deriverar en andra gång.</p>",
+    "ledtrad": "<p>Vad blir \\(f'(x)\\)? Vilken inre derivata får du när du deriverar en gång till?</p>",
     "rättSvar": 72,
     "svarFormat": "numeriskt",
     "svarstyp": "numeriskt",
@@ -102477,7 +102538,7 @@ window.BANKMATO2 = [
     "t": "<p>Lös ekvationen \\(z^2=-12\\).</p>",
     "kgInstruktion": "Skriv en rot i varje fält.",
     "s": "<div class=\"facit-v2\"><p class=\"facit-rubrik\"><strong>Använd att i² = −1.</strong></p><div class=\"facit-matte\">\\[z=\\pm\\sqrt{12}\\,i=\\pm2\\sqrt3\\,i\\]</div><p>Båda rötterna ger −12 när de kvadreras.</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(z=2\\sqrt3\\,i\\) eller \\(z=-2\\sqrt3\\,i\\).</p></div>",
-    "ledtrad": "<p>Rötterna är rent imaginära.</p>",
+    "ledtrad": "<p>Hur kan roten ur ett negativt tal skrivas med \\(i\\)? Hur kan \\(\\sqrt{12}\\) förenklas?</p>",
     "rättSvar": [
       "2*sqrt(3)*i",
       "-2*sqrt(3)*i"
@@ -102526,7 +102587,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "t": "<p>Bestäm \\(a\\) så att \\(\\displaystyle\\int_0^{\\pi/2}(a\\cos x+\\sin x)\\,dx=2\\).</p>",
     "s": "<div class=\"facit-v2\"><p class=\"facit-rubrik\"><strong>Integrera med a som konstant.</strong></p><div class=\"facit-matte\">\\[[a\\sin x-\\cos x]_0^{\\pi/2}\\]</div><div class=\"facit-matte\">\\[=a-(-1)=a+1\\]</div><div class=\"facit-matte\">\\[a+1=2\\Rightarrow a=1\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=1\\).</p></div>",
-    "ledtrad": "<p>Den okända konstanten a påverkas inte när du integrerar med avseende på x.</p>",
+    "ledtrad": "<p>Vad blir integralen av varje term? Vilken ekvation får du för \\(a\\)?</p>",
     "rättSvar": 1,
     "svarFormat": "numeriskt",
     "svarstyp": "numeriskt",
@@ -102562,7 +102623,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "t": "<p>Visa att \\(F(x)=x\\sin x\\) är en primitiv funktion till \\(f(x)=x\\cos x+\\sin x\\). Beräkna sedan \\(\\displaystyle\\int_0^{\\pi/2}(x\\cos x+\\sin x)\\,dx\\) exakt.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktregeln: \\((uv)'=u'v+uv'\\)</p><div class=\"facit-matte\">\\[F'(x)=1\\cdot\\sin x+x\\cos x=x\\cos x+\\sin x=f(x)\\]</div><p>Alltså är F en primitiv funktion till f.</p></li><li><p class=\"facit-rubrik\">Integralen med primitiv funktion: \\(\\int_a^b f(x)\\,dx=F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\int_0^{\\pi/2}(x\\cos x+\\sin x)\\,dx=\\Big[x\\sin x\\Big]_0^{\\pi/2}=\\frac\\pi2\\cdot\\sin\\frac\\pi2-0=\\frac\\pi2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\pi/2\\).</p></div>",
-    "ledtrad": "<p>Derivera \\(x\\sin x\\) med produktregeln och jämför med integranden.</p>",
+    "ledtrad": "<p>Vad får du när du deriverar \\(x\\sin x\\)? Hur kan du använda det i integralen?</p>",
     "rättSvar": "pi/2",
     "svarFormat": "uttryck",
     "svarstyp": "uttryck",
@@ -102597,7 +102658,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "t": "<p>Funktionen \\(f(x)=3\\sin x+b\\cos x\\) har största värdet 5. Konstanten \\(b\\) är positiv. Bestäm \\(b\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför koefficienter: \\(R\\sin(x+v)=R\\cos v\\,\\sin x+R\\sin v\\,\\cos x\\)</p><div class=\"facit-matte\">\\[R\\cos\\varphi=3,\\qquad R\\sin\\varphi=b\\]</div></li><li><p class=\"facit-rubrik\">Amplituden: \\(R=\\sqrt{a^2+b^2}\\)</p><div class=\"facit-matte\">\\[R^2=3^2+b^2\\]</div></li><li><p class=\"facit-rubrik\">Största värdet är amplituden: R = 5</p><div class=\"facit-matte\">\\[25=9+b^2\\ \\Rightarrow\\ b^2=16\\]</div></li><li><p class=\"facit-rubrik\">\\(b\\) är positiv</p><div class=\"facit-matte\">\\[b=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=4\\)</p></div>",
-    "ledtrad": "<p>Använd additionsformeln för sin(x + φ) och trigonometriska ettan.</p>",
+    "ledtrad": "<p>Hur hör amplituden ihop med talen framför \\(\\sin x\\) och \\(\\cos x\\)? Vilken ekvation får du för \\(b\\)?</p>",
     "rättSvar": 4,
     "svarFormat": "numeriskt",
     "svarstyp": "numeriskt",
@@ -102661,7 +102722,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "t": "<p>Förenkla så långt som möjligt:</p><div class=\"facit-matte\">\\[\\sin(180^\\circ+x)+\\cos(90^\\circ+x)\\]</div>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett halvt varv: \\(\\sin(180^\\circ+x)=-\\sin x\\)</p><p>Punkten speglas genom origo, så y-koordinaten byter tecken.</p></li><li><p class=\"facit-rubrik\">Komplementvinkel: \\(\\cos(90^\\circ+x)=-\\sin x\\)</p><p>Additionsformeln ger \\(\\cos(90^\\circ+x)=\\cos90^\\circ\\cos x-\\sin90^\\circ\\sin x=0-\\sin x\\).</p></li><li><p class=\"facit-rubrik\">Två likadana termer läggs ihop</p><div class=\"facit-matte\">\\[-\\sin x+(-\\sin x)=-2\\sin x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-2\\sin x\\)</p></div>",
-    "ledtrad": "<p>Skriv båda termerna med samma trigonometriska funktion.</p>",
+    "ledtrad": "<p>Vad händer med punkten på enhetscirkeln när ett halvt varv läggs till? Kan båda termerna skrivas med sinus?</p>",
     "rättSvar": "-2*sin(x)",
     "svarstyp": "uttryck",
     "svarFormat": "uttryck",
@@ -102717,7 +102778,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "t": "<p>Förenkla uttrycket där det är definierat:</p><div class=\"facit-matte\">\\[\\frac{1-\\cos^2x}{\\sin x}\\div\\frac{\\cos x}{1-\\sin^2x}\\]</div>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första kvoten: \\(1-\\cos^2x=\\sin^2x\\)</p><div class=\"facit-matte\">\\[\\frac{1-\\cos^2x}{\\sin x}=\\frac{\\sin^2x}{\\sin x}=\\sin x\\]</div></li><li><p class=\"facit-rubrik\">Andra kvoten: \\(1-\\sin^2x=\\cos^2x\\)</p><div class=\"facit-matte\">\\[\\frac{\\cos x}{1-\\sin^2x}=\\frac{\\cos x}{\\cos^2x}=\\frac{1}{\\cos x}\\]</div></li><li><p class=\"facit-rubrik\">Att dela med \\(\\tfrac{1}{\\cos x}\\) är att multiplicera med \\(\\cos x\\)</p><div class=\"facit-matte\">\\[\\sin x\\div\\frac{1}{\\cos x}=\\sin x\\cos x\\]</div></li><li><p class=\"facit-rubrik\">Villkor från ursprungsuttrycket</p><p>Både \\(\\sin x\\neq0\\) och \\(\\cos x\\neq0\\) krävs.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\sin x\\cos x\\)</p></div>",
-    "ledtrad": "<p>Förenkla de två kvoterna innan du dividerar.</p>",
+    "ledtrad": "<p>Vad kan \\(1-\\cos^2x\\) och \\(1-\\sin^2x\\) bytas mot? Hur delar du med ett bråk?</p>",
     "rättSvar": "sin(x)*cos(x)",
     "svarstyp": "uttryck",
     "svarFormat": "uttryck",
@@ -102745,7 +102806,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "t": "<p>Förenkla uttrycket där det är definierat:</p><div class=\"facit-matte\">\\[\\left(\\frac1{1-\\sin x}-\\frac1{1+\\sin x}\\right)\\cos^2x\\]</div>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gemensam nämnare: \\((1-\\sin x)(1+\\sin x)=1-\\sin^2x\\)</p><div class=\"facit-matte\">\\[\\frac{1}{1-\\sin x}-\\frac{1}{1+\\sin x}=\\frac{(1+\\sin x)-(1-\\sin x)}{1-\\sin^2x}\\]</div></li><li><p class=\"facit-rubrik\">Minustecknet byter tecken på hela den andra täljaren</p><div class=\"facit-matte\">\\[(1+\\sin x)-(1-\\sin x)=2\\sin x\\]</div></li><li><p class=\"facit-rubrik\">Nämnaren med trigonometriska ettan: \\(1-\\sin^2x=\\cos^2x\\)</p><div class=\"facit-matte\">\\[\\frac{2\\sin x}{\\cos^2x}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med \\(\\cos^2x\\): nämnaren försvinner</p><div class=\"facit-matte\">\\[\\frac{2\\sin x}{\\cos^2x}\\cdot\\cos^2x=2\\sin x\\]</div></li><li><p class=\"facit-rubrik\">Villkor</p><p>Ursprungsuttrycket kräver \\(\\sin x\\neq\\pm1\\), det vill säga \\(\\cos x\\neq0\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2\\sin x\\)</p></div>",
-    "ledtrad": "<p>Var noga med minustecknet framför den andra täljaren.</p>",
+    "ledtrad": "<p>Vilken gemensam nämnare har bråken? Vad blir den när du multiplicerar ihop parenteserna?</p>",
     "rättSvar": "2*sin(x)",
     "svarstyp": "uttryck",
     "svarFormat": "uttryck",
@@ -102773,7 +102834,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "t": "<p>För vinkeln v gäller \\(\\sin v=3/5\\) och \\(0&lt;v&lt;90^\\circ\\). Bestäm exakt</p><div class=\"facit-matte\">\\[\\frac1{\\cos(180^\\circ+v)}\\]</div><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 360\" style=\"width:100%;max-width:500px\" role=\"img\" aria-label=\"Enhetscirkel med punkten P i första kvadranten och Q diametralt motsatt. Vinkeln v hör till P.\"><title>Enhetscirkel med punkten P i första kvadranten och Q diametralt motsatt. Vinkeln v hör till P.</title><rect width=\"500\" height=\"360\" fill=\"white\" rx=\"10\"/><circle cx=\"250\" cy=\"170\" r=\"115\" fill=\"#f0f7fb\" stroke=\"#25465f\" stroke-width=\"2\"/><path d=\"M95 170H410 M250 310V30\" fill=\"none\" stroke=\"#25465f\" stroke-width=\"2\"/><path d=\"M342.00 101.00L158.00 239.00\" stroke=\"#087b9b\" stroke-width=\"3\"/><circle cx=\"342.00\" cy=\"101.00\" r=\"5\" fill=\"#087b9b\"/><circle cx=\"158.00\" cy=\"239.00\" r=\"5\" fill=\"#087b9b\"/><text x=\"360.0\" y=\"88.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">P</text><text x=\"138.0\" y=\"263.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">Q</text><text x=\"427\" y=\"177\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">x</text><text x=\"252\" y=\"22\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">y</text><text x=\"263\" y=\"192\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"16\" fill=\"#172e46\">O</text><path d=\"M290 170 A40 40 0 0 0 282.00 146.00\" fill=\"none\" stroke=\"#b35316\" stroke-width=\"2\"/><text x=\"306\" y=\"157\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">v</text><path d=\"M342.00 101.00V170\" stroke=\"#5c6e7e\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><text x=\"377.0\" y=\"140\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">3/5</text><text x=\"250\" y=\"340\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">P och Q ligger på samma diameter.</text></svg></span>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Trigonometriska ettan: \\(\\sin^2v+\\cos^2v=1\\)</p><div class=\"facit-matte\">\\[\\cos^2v=1-\\left(\\frac35\\right)^2=\\frac{16}{25}\\]</div></li><li><p class=\"facit-rubrik\">Första kvadranten: cosinus positiv</p><div class=\"facit-matte\">\\[\\cos v=\\frac45\\]</div></li><li><p class=\"facit-rubrik\">Ett halvt varv: \\(\\cos(180^\\circ+v)=-\\cos v\\)</p><div class=\"facit-matte\">\\[\\cos(180^\\circ+v)=-\\frac45\\]</div></li><li><p class=\"facit-rubrik\">Vänd på bråket för att få \\(\\tfrac{1}{\\cos(180^\\circ+v)}\\)</p><div class=\"facit-matte\">\\[\\frac{1}{-\\frac45}=-\\frac54\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-\\frac54\\)</p></div>",
-    "ledtrad": "<p>Bestäm först cos v, sedan värdet efter ett halvt varv.</p>",
+    "ledtrad": "<p>Vad är \\(\\cos v\\) i triangeln? Vad händer med cosinus efter ett halvt varv till?</p>",
     "rättSvar": "-5/4",
     "svarstyp": "uttryck",
     "svarFormat": "uttryck",
@@ -102801,7 +102862,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Amplituden är avståndet från medellinjen upp till en topp.</p>",
+    "ledtrad": "<p>Var ligger kurvans mitt? Hur långt är det därifrån upp till en topp?</p>",
     "svarstyp": "numeriskt",
     "rättSvar": 4,
     "tolerans": 0,
@@ -102859,7 +102920,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Medellinjen ligger mitt emellan kurvans högsta och lägsta värde.</p>",
+    "ledtrad": "<p>Vilka är kurvans högsta och lägsta y-värden? Vad ligger mitt emellan dem?</p>",
     "svarstyp": "numeriskt",
     "rättSvar": 2.5,
     "tolerans": 0,
@@ -102993,7 +103054,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Leta upp kurvans lägsta punkt och läs av dess x-värde.</p>",
+    "ledtrad": "<p>Var ligger kurvans lägsta punkt? Vilket x-värde hör till den?</p>",
     "svarstyp": "numeriskt",
     "rättSvar": 270,
     "tolerans": 0,
@@ -103022,7 +103083,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Följ kurvan från vänster till höger och räkna hur många gånger den passerar linjen.</p>",
+    "ledtrad": "<p>Var skär kurvan linjen på väg ned? Skär den linjen igen på väg upp?</p>",
     "svarstyp": "numeriskt",
     "rättSvar": 2,
     "tolerans": 0,
@@ -103054,7 +103115,7 @@ window.BANKMATO2 = [
     ],
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Sätt in det minsta och det största värde som cos x kan ha.</p>",
+    "ledtrad": "<p>Mellan vilka värden kan \\(\\cos x\\) variera? Vad blir \\(y\\) för vart och ett av dem?</p>",
     "svarstyp": "flera_delar",
     "rättSvar": [
       -6,
@@ -103096,7 +103157,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Origo räknas inte, eftersom x ska vara positivt.</p>",
+    "ledtrad": "<p>Var skär kurvan \\(x\\)-axeln första gången efter origo?</p>",
     "svarstyp": "numeriskt",
     "rättSvar": 45,
     "tolerans": 0,
@@ -103210,7 +103271,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Jämför de två kurvornas högsta värden.</p>",
+    "ledtrad": "<p>Hur högt når varje kurva? Hur stor är skillnaden?</p>",
     "svarstyp": "numeriskt",
     "rättSvar": 2,
     "tolerans": 0,
@@ -103375,7 +103436,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Börja med att räkna ut 120° − 30°.</p>",
+    "ledtrad": "<p>Vilken vinkel ska du sätta in i sinus när \\(x=120^\\circ\\)? Vad säger tabellen om den?</p>",
     "svarstyp": "numeriskt",
     "rättSvar": 1,
     "tolerans": 0,
@@ -103542,7 +103603,7 @@ window.BANKMATO2 = [
     ],
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Behandla förskjutningen i sidled och förskjutningen i höjdled var för sig.</p>",
+    "ledtrad": "<p>Åt vilket håll flyttar talet i parentesen grafen? Vad gör talet utanför med höjden?</p>",
     "svarstyp": "flera_delar",
     "rättSvar": [
       60,
@@ -103680,7 +103741,7 @@ window.BANKMATO2 = [
     ],
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Läs av y-värdet i en topp och i en dal.</p>",
+    "ledtrad": "<p>Vilket y-värde har en topp, och vilket har en dal?</p>",
     "svarstyp": "flera_delar",
     "rättSvar": [
       3,
@@ -103750,7 +103811,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Konstanten c anger var medellinjen ligger.</p>",
+    "ledtrad": "<p>Vad ligger mitt emellan 4 och 12? Vad säger det om \\(c\\)?</p>",
     "svarstyp": "numeriskt",
     "rättSvar": 8,
     "tolerans": 0,
@@ -103779,7 +103840,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Perioden är avståndet mellan två toppar som kommer efter varandra.</p>",
+    "ledtrad": "<p>Vilka x-värden har de två topparna? Hur långt är det mellan dem?</p>",
     "svarstyp": "numeriskt",
     "rättSvar": 120,
     "tolerans": 0,
@@ -103808,7 +103869,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Ett varv är klart när gondolen är tillbaka på samma höjd och rör sig åt samma håll.</p>",
+    "ledtrad": "<p>När är gondolen tillbaka på samma höjd och på väg åt samma håll?</p>",
     "svarstyp": "numeriskt",
     "rättSvar": 6,
     "tolerans": 0,
@@ -103837,7 +103898,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Läs av djupet i en topp och i en dal.</p>",
+    "ledtrad": "<p>Vilket djup visar en topp, och vilket visar en dal?</p>",
     "svarstyp": "numeriskt",
     "rättSvar": 1.5,
     "tolerans": 0,
@@ -104063,7 +104124,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Var försiktig med minustecknet när du räknar skillnaden mellan 13 och −15.</p>",
+    "ledtrad": "<p>Vilka temperaturer har de markerade punkterna? Hur stor är halva skillnaden mellan dem?</p>",
     "svarstyp": "numeriskt",
     "rättSvar": 14,
     "tolerans": 0,
@@ -104151,7 +104212,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Gå från x = 45° rakt upp till kurvan och läs av y-värdet.</p>",
+    "ledtrad": "<p>Vilket y-värde har kurvan när \\(x=45^\\circ\\)?</p>",
     "svarstyp": "numeriskt",
     "rättSvar": 1,
     "tolerans": 0,
@@ -104229,7 +104290,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Titta bara på kurvdelen mellan asymptoterna vid 90° och 270°.</p>",
+    "ledtrad": "<p>Vilken del av kurvan ligger i intervallet? Var skär den linjen?</p>",
     "svarstyp": "numeriskt",
     "rättSvar": 135,
     "tolerans": 0,
@@ -104406,7 +104467,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Räkna ut tan 8° och skriv talet i procent.</p>",
+    "ledtrad": "<p>Vad är \\(\\tan8^\\circ\\)? Hur skriver du ett decimaltal i procent?</p>",
     "svarstyp": "numeriskt",
     "rättSvar": 14.1,
     "tolerans": 0.05,
@@ -104599,7 +104660,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Tänk på a och b som kateter i en rätvinklig triangel.</p>",
+    "ledtrad": "<p>Vad är \\(R\\) i en rätvinklig triangel med kateterna \\(a\\) och \\(b\\)?</p>",
     "svarstyp": "alternativ",
     "rättSvar": null,
     "tolerans": null,
@@ -104705,7 +104766,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Räkna ut √(a² + b²) och dra ut en kvadrat ur roten.</p>",
+    "ledtrad": "<p>Vilken hypotenusa har en triangel med två lika långa kateter? Kan roten förenklas?</p>",
     "svarstyp": "uttryck",
     "rättSvar": "3sqrt(2)",
     "tolerans": null,
@@ -104734,7 +104795,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Amplituden för a sin x + b cos x är √(a² + b²).</p>",
+    "ledtrad": "<p>Vilken rätvinklig triangel kan du rita med talen 9 och 12?</p>",
     "svarstyp": "numeriskt",
     "rättSvar": 15,
     "tolerans": 0,
@@ -104794,7 +104855,7 @@ window.BANKMATO2 = [
     ],
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Minustecknet påverkar inte amplituden, eftersom b kvadreras.</p>",
+    "ledtrad": "<p>Vad är amplituden? Mellan vilka värden varierar funktionen då?</p>",
     "svarstyp": "flera_delar",
     "rättSvar": [
       5,
@@ -104928,7 +104989,7 @@ window.BANKMATO2 = [
     ],
     "traningsniva": 3,
     "arbetsinsats": 2,
-    "ledtrad": "<p>Använd formeln för sin(u + v) och de exakta värdena för 30°.</p>",
+    "ledtrad": "<p>Vad blir uttrycket med additionsformeln? Vilka exakta värden har \\(\\sin30^\\circ\\) och \\(\\cos30^\\circ\\)?</p>",
     "svarstyp": "flera_delar",
     "rättSvar": [
       "sqrt(3)",
@@ -105132,7 +105193,7 @@ window.BANKMATO2 = [
     "miniräknare": false,
     "geogebra": false,
     "självrättning": true,
-    "ledtrad": "<p>Flytta över allt till ena sidan och bryt ut \\(\\sin x\\). Glöm inte ändpunkterna i intervallet.</p>",
+    "ledtrad": "<p>Vad kan du bryta ut när allt står i ett led? Ingår båda ändpunkterna i intervallet?</p>",
     "spel": true,
     "traningsniva": 5,
     "arbetsinsats": 3,
@@ -105383,7 +105444,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "uttryck",
     "idTidigare": "mato1 4.417",
-    "ledtrad": "<p>Sinus är 1 när vinkeln är \\(\\pi/2+2k\\pi\\). Sätt \\(x-\\pi/6\\) lika med detta och kontrollera det givna intervallet.</p>",
+    "ledtrad": "<p>För vilken vinkel är sinus lika med 1? Vad är då \\(x\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -105808,8 +105869,8 @@ window.BANKMATO2 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>Halten av ett ämne i blodet modelleras av \\(C(t)=18t e^{-0{,}45t}\\) mg/l för \\(t\\ge0\\). Bestäm när halten är störst och det största värdet.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktregeln: \\((uv)'=u'v+uv'\\)</p><div class=\"facit-matte\">\\[C'(t)=18\\cdot e^{-0{,}45t}+18t\\cdot(-0{,}45e^{-0{,}45t})\\]</div><div class=\"facit-matte\">\\[C'(t)=18(1-0{,}45t)e^{-0{,}45t}\\]</div></li><li><p class=\"facit-rubrik\">Sätt derivatan lika med 0</p><p>Eftersom \\(e^{-0{,}45t}\\gt0\\) är derivatan 0 när \\(1-0{,}45t=0\\).</p><div class=\"facit-matte\">\\[t=\\frac{1}{0{,}45}\\approx2{,}22\\]</div><div class=\"facit-matte\">\\[\\begin{array}{c|ccc}t &  & 2{,}22 & \\\\ \\hline C'(t) & + & 0 & -\\\\ C(t) & \\nearrow & \\text{max} & \\searrow\\end{array}\\]</div></li><li><p class=\"facit-rubrik\">Beräkna den största halten</p><div class=\"facit-matte\">\\[C\\left(\\frac{1}{0{,}45}\\right)=\\frac{18}{0{,}45}\\cdot e^{-1}\\approx14{,}7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Halten är störst efter cirka 2,2 h. Den är då cirka 14,7 mg/l.</p></div>",
+    "t": "<p>Halten av ett ämne i blodet modelleras av \\(C(t)=18t e^{-0{,}45t}\\) mg/l för \\(t\\ge0\\), där \\(t\\) är tiden i timmar. Bestäm när halten är störst och det största värdet.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktregeln: \\((uv)'=u'v+uv'\\)</p><div class=\"facit-matte\">\\[C'(t)=18\\cdot e^{-0{,}45t}+18t\\cdot(-0{,}45e^{-0{,}45t})\\]</div><div class=\"facit-matte\">\\[C'(t)=18(1-0{,}45t)e^{-0{,}45t}\\]</div></li><li><p class=\"facit-rubrik\">Sätt derivatan lika med 0</p><p>Eftersom \\(e^{-0{,}45t}\\gt0\\) är derivatan 0 när \\(1-0{,}45t=0\\).</p><div class=\"facit-matte\">\\[t=\\frac{1}{0{,}45}\\approx2{,}22\\]</div><div class=\"facit-matte\">\\[\\begin{array}{c|ccc}t &  & 2{,}22 & \\\\ \\hline C'(t) & + & 0 & -\\\\ C(t) & \\nearrow & \\text{max} & \\searrow\\end{array}\\]</div></li><li><p class=\"facit-rubrik\">Beräkna den största halten</p><div class=\"facit-matte\">\\[C\\left(\\frac{1}{0{,}45}\\right)=\\frac{18}{0{,}45}\\cdot e^{-1}\\approx14{,}7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Halten är störst efter cirka 2,2 timmar. Den är då cirka 14,7 mg/l.</p></div>",
     "familj": "Derivering med produktregeln",
     "geogebra": false,
     "miniräknare": true,
@@ -105880,8 +105941,8 @@ window.BANKMATO2 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>En modell för en läkemedelseffekt är \\(E(t)=12t^2e^{-0{,}5t}\\) för \\(t\\ge0\\). Bestäm när effekten är som störst.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktregeln: \\((uv)'=u'v+uv'\\)</p><div class=\"facit-matte\">\\[E'(t)=24t\\cdot e^{-0{,}5t}+12t^2\\cdot(-0{,}5e^{-0{,}5t})\\]</div><div class=\"facit-matte\">\\[E'(t)=6t(4-t)e^{-0{,}5t}\\]</div></li><li><p class=\"facit-rubrik\">Sätt derivatan lika med 0</p><div class=\"facit-matte\">\\[6t(4-t)=0\\]</div><div class=\"facit-matte\">\\[t_1=0\\qquad t_2=4\\]</div></li><li><p class=\"facit-rubrik\">Teckentabell för \\(t\\gt0\\)</p><div class=\"facit-matte\">\\[\\begin{array}{c|ccc}t &  & 4 & \\\\ \\hline E'(t) & + & 0 & -\\\\ E(t) & \\nearrow & \\text{max} & \\searrow\\end{array}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Effekten är störst för \\(t=4\\).</p></div>",
+    "t": "<p>En modell för en läkemedelseffekt är \\(E(t)=12t^2e^{-0{,}5t}\\) för \\(t\\ge0\\), där \\(t\\) är tiden i timmar. Bestäm när effekten är som störst.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktregeln: \\((uv)'=u'v+uv'\\)</p><div class=\"facit-matte\">\\[E'(t)=24t\\cdot e^{-0{,}5t}+12t^2\\cdot(-0{,}5e^{-0{,}5t})\\]</div><div class=\"facit-matte\">\\[E'(t)=6t(4-t)e^{-0{,}5t}\\]</div></li><li><p class=\"facit-rubrik\">Sätt derivatan lika med 0</p><div class=\"facit-matte\">\\[6t(4-t)=0\\]</div><div class=\"facit-matte\">\\[t_1=0\\qquad t_2=4\\]</div></li><li><p class=\"facit-rubrik\">Teckentabell för \\(t\\gt0\\)</p><div class=\"facit-matte\">\\[\\begin{array}{c|ccc}t &  & 4 & \\\\ \\hline E'(t) & + & 0 & -\\\\ E(t) & \\nearrow & \\text{max} & \\searrow\\end{array}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Effekten är störst efter 4 timmar.</p></div>",
     "familj": "Derivering med produktregeln",
     "geogebra": false,
     "miniräknare": true,
@@ -105917,8 +105978,8 @@ window.BANKMATO2 = [
     ],
     "niva": "A",
     "poang": "0/0/3",
-    "t": "<p>En läkemedelshalt modelleras av \\(C(t)=20t^2e^{-0{,}6t}\\) för \\(t\\ge0\\). Bestäm när halten är som störst och hur länge halten är större än 15.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktregeln: \\((uv)'=u'v+uv'\\)</p><div class=\"facit-matte\">\\[C'(t)=40t\\cdot e^{-0{,}6t}+20t^2\\cdot(-0{,}6e^{-0{,}6t})\\]</div><div class=\"facit-matte\">\\[C'(t)=4t(10-3t)e^{-0{,}6t}\\]</div></li><li><p class=\"facit-rubrik\">Sätt derivatan lika med 0</p><div class=\"facit-matte\">\\[10-3t=0\\]</div><div class=\"facit-matte\">\\[t=\\frac{10}{3}\\approx3{,}33\\]</div></li><li><p class=\"facit-rubrik\">Teckentabell för \\(t\\gt0\\)</p><div class=\"facit-matte\">\\[\\begin{array}{c|ccc}t &  & 3{,}33 & \\\\ \\hline C'(t) & + & 0 & -\\\\ C(t) & \\nearrow & \\text{max} & \\searrow\\end{array}\\]</div><div class=\"facit-matte\">\\[C\\left(\\frac{10}{3}\\right)\\approx30{,}1\\]</div></li><li><p class=\"facit-rubrik\">Lös \\(C(t)=15\\) med ett digitalt verktyg</p><div class=\"facit-matte\">\\[20t^2e^{-0{,}6t}=15\\]</div><div class=\"facit-matte\">\\[t_1\\approx1{,}27\\qquad t_2\\approx6{,}93\\]</div><p>Halten växer fram till maximum och avtar sedan, så den är större än 15 mellan \\(t_1\\) och \\(t_2\\).</p></li><li><p class=\"facit-rubrik\">Beräkna tidens längd</p><div class=\"facit-matte\">\\[6{,}934-1{,}266\\approx5{,}67\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Halten är störst för \\(t\\approx3{,}33\\). Den är större än 15 från \\(t\\approx1{,}27\\) till \\(t\\approx6{,}93\\), alltså i cirka 5,67 tidsenheter.</p></div>",
+    "t": "<p>Halten av ett läkemedel i blodet är \\(C(t)=20t^2e^{-0{,}6t}\\) mg/l efter \\(t\\) timmar, där \\(t\\ge0\\). Bestäm när halten är som störst och hur länge halten är större än 15 mg/l.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktregeln: \\((uv)'=u'v+uv'\\)</p><div class=\"facit-matte\">\\[C'(t)=40t\\cdot e^{-0{,}6t}+20t^2\\cdot(-0{,}6e^{-0{,}6t})\\]</div><div class=\"facit-matte\">\\[C'(t)=4t(10-3t)e^{-0{,}6t}\\]</div></li><li><p class=\"facit-rubrik\">Sätt derivatan lika med 0</p><div class=\"facit-matte\">\\[10-3t=0\\]</div><div class=\"facit-matte\">\\[t=\\frac{10}{3}\\approx3{,}33\\]</div></li><li><p class=\"facit-rubrik\">Teckentabell för \\(t\\gt0\\)</p><div class=\"facit-matte\">\\[\\begin{array}{c|ccc}t &  & 3{,}33 & \\\\ \\hline C'(t) & + & 0 & -\\\\ C(t) & \\nearrow & \\text{max} & \\searrow\\end{array}\\]</div><div class=\"facit-matte\">\\[C\\left(\\frac{10}{3}\\right)\\approx30{,}1\\]</div></li><li><p class=\"facit-rubrik\">Lös \\(C(t)=15\\) med ett digitalt verktyg</p><div class=\"facit-matte\">\\[20t^2e^{-0{,}6t}=15\\]</div><div class=\"facit-matte\">\\[t_1\\approx1{,}27\\qquad t_2\\approx6{,}93\\]</div><p>Halten växer fram till maximum och avtar sedan, så den är större än 15 mellan \\(t_1\\) och \\(t_2\\).</p></li><li><p class=\"facit-rubrik\">Beräkna tidens längd</p><div class=\"facit-matte\">\\[6{,}934-1{,}266\\approx5{,}67\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Halten är störst efter cirka 3,33 timmar. Den är större än 15 mg/l från \\(t\\approx1{,}27\\) till \\(t\\approx6{,}93\\), alltså i cirka 5,67 timmar.</p></div>",
     "familj": "Derivering med produktregeln",
     "geogebra": false,
     "miniräknare": true,
@@ -106004,7 +106065,7 @@ window.BANKMATO2 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Använd ett digitalt verktyg och kontrollera noggrant parenteserna i integranden.</p>",
+    "ledtrad": "<p>Finns det en enkel primitiv funktion? Hur skriver du integranden i det digitala verktyget?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -106052,7 +106113,7 @@ window.BANKMATO2 = [
       null,
       "numeriskt"
     ],
-    "ledtrad": "<p>Skissa eller studera grafen först. Beräkna därefter integralvärdet digitalt.</p>",
+    "ledtrad": "<p>Var i intervallet ligger grafen över \\(x\\)-axeln? Vilken av areorna ser störst ut?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -106148,7 +106209,7 @@ window.BANKMATO2 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Beräkna integralen numeriskt och avrunda till tre decimaler.</p>",
+    "ledtrad": "<p>Hur skriver du integranden i det digitala verktyget? Vilka är gränserna?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -106195,7 +106256,7 @@ window.BANKMATO2 = [
       null,
       "numeriskt"
     ],
-    "ledtrad": "<p>Studera först var \\(\\cos(x^2)\\) ligger över respektive under x-axeln. Beräkna därefter integralen numeriskt.</p>",
+    "ledtrad": "<p>För vilket \\(x\\) byter \\(\\cos(x^2)\\) tecken? Vilken av areorna ser störst ut?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -106238,7 +106299,7 @@ window.BANKMATO2 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Kontrollera parenteserna i exponenten och använd gränserna 0 och 5. Avrunda till tre decimaler.</p>",
+    "ledtrad": "<p>Vad ingår i exponenten? Vilka är gränserna?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -106313,7 +106374,7 @@ window.BANKMATO2 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Eftersom hastigheten inte blir negativ behöver du inte dela upp intervallet. Integrera \\(v(t)\\) från 0 till 4.</p>",
+    "ledtrad": "<p>Kan hastigheten bli negativ? Vilken integral ger då sträckan?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -106388,7 +106449,7 @@ window.BANKMATO2 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Energi är integral av effekt över tid. Intervallet 0 till 6 motsvarar en hel period för sinustermen.</p>",
+    "ledtrad": "<p>Vilken integral ger energin? Vad blir sinustermens bidrag under en hel period?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -106426,7 +106487,7 @@ window.BANKMATO2 = [
       "procedur",
       "problemlösning"
     ],
-    "ledtrad": "<p>Vattenmängdens derivata är nettoflödet. Leta efter en tidpunkt där nettoflödet går från positivt till negativt och jämför även med ändpunkterna.</p>",
+    "ledtrad": "<p>När är inflödet lika stort som utflödet? Vad händer med vattenmängden före och efter den tidpunkten?</p>",
     "traningsniva": 5,
     "arbetsinsats": 3,
     "spel": false,
@@ -106587,7 +106648,7 @@ window.BANKMATO2 = [
     "miniräknare": true,
     "geogebra": false,
     "självrättning": true,
-    "ledtrad": "<p>Bestäm först de två sammansatta uttrycken. Sätt in hela \\(g(x)\\) där det står \\(x\\) i \\(f\\), och omvänt.</p>",
+    "ledtrad": "<p>Vad blir \\(f\\) när \\(x\\) byts mot \\(g(x)\\)? Vad blir \\(g\\) när \\(x\\) byts mot \\(f(x)\\)?</p>",
     "spel": true,
     "traningsniva": 4,
     "arbetsinsats": 2,
@@ -106636,7 +106697,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "t": "<p>Funktionen f är bara definierad för de fem x-värdena i tabellen. Bestäm alla x som uppfyller \\(f(f(x))=0\\).</p><table class=\"data\" style=\"width:100%;max-width:440px;border-collapse:collapse;text-align:center\"><thead><tr><th scope=\"col\" style=\"padding:8px;border:1px solid #8796a5\">x</th><th scope=\"col\" style=\"padding:8px;border:1px solid #8796a5\">f(x)</th></tr></thead><tbody><tr><td style=\"padding:8px;border:1px solid #8796a5\">−2</td><td style=\"padding:8px;border:1px solid #8796a5\">−1</td></tr><tr><td style=\"padding:8px;border:1px solid #8796a5\">−1</td><td style=\"padding:8px;border:1px solid #8796a5\">0</td></tr><tr><td style=\"padding:8px;border:1px solid #8796a5\">0</td><td style=\"padding:8px;border:1px solid #8796a5\">2</td></tr><tr><td style=\"padding:8px;border:1px solid #8796a5\">1</td><td style=\"padding:8px;border:1px solid #8796a5\">0</td></tr><tr><td style=\"padding:8px;border:1px solid #8796a5\">2</td><td style=\"padding:8px;border:1px solid #8796a5\">1</td></tr></tbody></table>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det yttre funktionsvärdet ska bli noll</p><p>Yttre f blir noll när dess indata är −1 eller 1. Alltså söker vi de x där f(x) är −1 eller 1.</p></li><li><p class=\"facit-rubrik\">Hitta de x-värden som ger −1 eller 1</p><p>Tabellen ger f(−2) = −1 och f(2) = 1. Därför fungerar x = −2 och x = 2.</p></li><li><p class=\"facit-rubrik\">Kontrollera båda sammansatta funktionsvärdena</p><p>Kontroll: f(f(−2)) = f(−1) = 0 och f(f(2)) = f(1) = 0.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> x = −2 eller x = 2.</p></div>",
-    "ledtrad": "<p>Använd tabellen två gånger, med det första svaret som ny indata.</p>",
+    "ledtrad": "<p>Vilka tal ger funktionsvärdet 0? Vilka \\(x\\) ger de talen som första svar?</p>",
     "rättSvar": [
       -2,
       2
@@ -106686,7 +106747,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "t": "<p>Låt f(x) = 2x−3 och g(x) = 5−x. Hur många reella lösningar har ekvationen \\(f(g(x))=g(f(x))\\)?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna båda funktionssammansättningarna</p><p>Sätt in g i f och f i g.</p><div class=\"facit-matte\">\\[\\begin{aligned}f(g(x))&=2(5-x)-3\\\\&=7-2x\\end{aligned}\\]</div><div class=\"facit-matte\">\\[\\begin{aligned}g(f(x))&=5-(2x-3)\\\\&=8-2x\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden är alltid 1</p><p>Uttrycken skiljer sig alltid med 1. Ekvationen skulle ge 7 = 8, vilket är omöjligt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0 lösningar.</p></div>",
-    "ledtrad": "<p>Att använda samma två funktioner betyder inte att ordningen är oviktig.</p>",
+    "ledtrad": "<p>Vad blir de två sammansatta funktionerna? Kan de någonsin vara lika?</p>",
     "rättSvar": 0,
     "svarstyp": "uttryck",
     "svarFormat": "uttryck",
@@ -106722,7 +106783,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "t": "<p>Funktionen f är linjär. För alla reella x gäller \\(f(f(x))=4x+3\\). Dessutom är f(0) &lt; 0. Bestäm f(x).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in en linjär funktion i sig själv</p><p>Skriv f(x) = ax+b. Då blir sammansättningen</p><div class=\"facit-matte\">\\[f(f(x))=a^2x+ab+b\\]</div></li><li><p class=\"facit-rubrik\">Jämför koefficienterna med 4x + 3</p><p>Jämför med 4x+3: a² = 4 och b(a+1) = 3.</p></li><li><p class=\"facit-rubrik\">Villkoret f(0) &lt; 0 väljer den negativa lutningen</p><p>Om a = 2 blir b = 1, vilket strider mot f(0) < 0. Om a = −2 blir b = −3, vilket uppfyller villkoret.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)=-2x-3\\).</p></div>",
-    "ledtrad": "<p>Skriv först den linjära funktionen med två okända koefficienter.</p>",
+    "ledtrad": "<p>Hur ser en linjär funktion ut med okända koefficienter? Vad blir \\(f(f(x))\\) då?</p>",
     "rättSvar": "-2*x-3",
     "svarstyp": "uttryck",
     "svarFormat": "uttryck",
@@ -106758,7 +106819,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "t": "<p>För alla reella x gäller</p><div class=\"facit-matte\">\\[f(2x+1)=x^2-2x+4.\\]</div><p>Bestäm ett uttryck för f(x).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ge det inre argumentet ett eget namn</p><p>Kalla indata till f för u. Om u = 2x+1 är x = (u−1)/2.</p></li><li><p class=\"facit-rubrik\">Ersätt x med uttrycket i u</p><p>Sätt in detta i högerledet.</p><div class=\"facit-matte\">\\[f(u)=\\left(\\frac{u-1}{2}\\right)^2-(u-1)+4\\]</div></li><li><p class=\"facit-rubrik\">Utveckla kvadraten och samla termer</p><p>Utveckla och samla termer.</p><div class=\"facit-matte\">\\[f(u)=\\frac{u^2}4-\\frac{3u}2+\\frac{21}4\\]</div></li><li><p class=\"facit-rubrik\">Skriv funktionen med x som variabel</p><p>Variabeln kan sedan kallas x igen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)=x^2/4-3x/2+21/4\\).</p></div>",
-    "ledtrad": "<p>Skilj variabeln i högerledet från det som matas in i f.</p>",
+    "ledtrad": "<p>Vad ska \\(x\\) vara i vänsterledet för att \\(f\\) ska få in ett visst tal \\(t\\)?</p>",
     "rättSvar": "x^2/4-3*x/2+21/4",
     "svarstyp": "uttryck",
     "svarFormat": "uttryck",
@@ -106779,7 +106840,7 @@ window.BANKMATO2 = [
   "familj": "Parameterproblem med antal trigonometriska lösningar",
   "t": "<p>För hur många heltalsvärden på k har ekvationen \\(2\\sin x=k\\) exakt två lösningar i intervallet \\(0\\le x<2\\pi\\)?</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Möjliga höjder på sinuskurvan</p><p>Två lösningar kräver −2 < k < 2. Vid ändvärdena finns bara en lösning per period.</p></li><li><p class=\"facit-rubrik\">Heltalen i det öppna intervallet</p><p>Värdena är −1, 0 och 1. Även vid k = 0 finns två lösningar, x = 0 och x = π.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 heltalsvärden.</p></div>",
-  "ledtrad": "<p>Betrakta en hel period och lägg märke till vilken ändpunkt som ingår.</p>",
+  "ledtrad": "<p>Vad måste \\(\\frac k2\\) ligga mellan? Hur många lösningar ger topparna, dalarna och nollställena på ett varv?</p>",
   "niva": "C",
   "poang": "0/1/0",
   "formaga": [
@@ -106806,7 +106867,7 @@ window.BANKMATO2 = [
   "familj": "Tillämpningar med trigonometriska formler",
   "t": "<p>En givare har signalen \\(s(t)=3\\sin t+4\\cos t\\). Tiden t kan anta alla värden från 0 till \\(2\\pi\\). Vilket är signalens största värde?</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv signalen som en förskjuten sinuskurva</p><p>Sätt s(t) = R sin(t + v). Additionsformeln ger R cos v = 3 och R sin v = 4.</p></li><li><p class=\"facit-rubrik\">Bestäm amplituden</p><p>Kvadrering och addition ger R² = 3² + 4² = 25. Under ett helt varv antar sinus värdet 1, så det största värdet är 5.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5.</p></div>",
-  "ledtrad": "<p>Utveckla sin(t + v) och jämför koefficienterna.</p>",
+  "ledtrad": "<p>Hur kan summan skrivas som en enda sinusfunktion? Vad blir amplituden?</p>",
   "niva": "C",
   "poang": "0/1/0",
   "formaga": [
@@ -106843,7 +106904,7 @@ window.BANKMATO2 = [
   "geogebra": false,
   "självrättning": true,
   "t": "<p>Punkten P i figuren visar den ena roten till en andragradsekvation med reella koefficienter. Hur stort är avståndet mellan de båda rötterna i det komplexa talplanet?</p><span class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Komplext talplan med en rot vid minus två plus tre i.\" viewBox=\"0 0 350 225\" style=\"max-width:100%;height:auto\"><rect width=\"350\" height=\"225\" rx=\"7\" fill=\"white\"/><g fill=\"#203044\" font-size=\"15\" font-family=\"sans-serif\"><line x1=\"80\" y1=\"24\" x2=\"80\" y2=\"208\" stroke=\"#c5cbd0\" stroke-width=\"1\"/><line x1=\"80\" y1=\"208\" x2=\"264\" y2=\"208\" stroke=\"#c5cbd0\" stroke-width=\"1\"/><line x1=\"103\" y1=\"24\" x2=\"103\" y2=\"208\" stroke=\"#c5cbd0\" stroke-width=\"1\"/><line x1=\"80\" y1=\"185\" x2=\"264\" y2=\"185\" stroke=\"#c5cbd0\" stroke-width=\"1\"/><line x1=\"126\" y1=\"24\" x2=\"126\" y2=\"208\" stroke=\"#c5cbd0\" stroke-width=\"1\"/><line x1=\"80\" y1=\"162\" x2=\"264\" y2=\"162\" stroke=\"#c5cbd0\" stroke-width=\"1\"/><line x1=\"149\" y1=\"24\" x2=\"149\" y2=\"208\" stroke=\"#c5cbd0\" stroke-width=\"1\"/><line x1=\"80\" y1=\"139\" x2=\"264\" y2=\"139\" stroke=\"#c5cbd0\" stroke-width=\"1\"/><line x1=\"172\" y1=\"24\" x2=\"172\" y2=\"208\" stroke=\"#c5cbd0\" stroke-width=\"1\"/><line x1=\"80\" y1=\"116\" x2=\"264\" y2=\"116\" stroke=\"#c5cbd0\" stroke-width=\"1\"/><line x1=\"195\" y1=\"24\" x2=\"195\" y2=\"208\" stroke=\"#c5cbd0\" stroke-width=\"1\"/><line x1=\"80\" y1=\"93\" x2=\"264\" y2=\"93\" stroke=\"#c5cbd0\" stroke-width=\"1\"/><line x1=\"218\" y1=\"24\" x2=\"218\" y2=\"208\" stroke=\"#c5cbd0\" stroke-width=\"1\"/><line x1=\"80\" y1=\"70\" x2=\"264\" y2=\"70\" stroke=\"#c5cbd0\" stroke-width=\"1\"/><line x1=\"241\" y1=\"24\" x2=\"241\" y2=\"208\" stroke=\"#c5cbd0\" stroke-width=\"1\"/><line x1=\"80\" y1=\"47\" x2=\"264\" y2=\"47\" stroke=\"#c5cbd0\" stroke-width=\"1\"/><line x1=\"264\" y1=\"24\" x2=\"264\" y2=\"208\" stroke=\"#c5cbd0\" stroke-width=\"1\"/><line x1=\"80\" y1=\"24\" x2=\"264\" y2=\"24\" stroke=\"#c5cbd0\" stroke-width=\"1\"/><line x1=\"70.8\" y1=\"116\" x2=\"275.5\" y2=\"116\" stroke=\"#445367\" stroke-width=\"2\"/><line x1=\"172\" y1=\"214.89999999999998\" x2=\"172\" y2=\"12.5\" stroke=\"#445367\" stroke-width=\"2\"/><text x=\"295\" y=\"121\" text-anchor=\"middle\">Re z</text><text x=\"189\" y=\"15\" text-anchor=\"middle\">Im z</text><text x=\"195\" y=\"134\" text-anchor=\"middle\">1</text><text x=\"157\" y=\"97\" text-anchor=\"middle\">1</text><text x=\"160\" y=\"134\" text-anchor=\"middle\">0</text><circle cx=\"126\" cy=\"47\" r=\"4\" fill=\"#9b4228\"/><text x=\"138\" y=\"40\" text-anchor=\"middle\">P</text></g></svg></span>",
-  "ledtrad": "<p>Använd symmetrin för ett par konjugerade rötter.</p>",
+  "ledtrad": "<p>Hur ligger de två rötterna i förhållande till den reella axeln?</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Spegling i den reella axeln</p><p>P har imaginärdel 3. Den andra roten är konjugatet och har samma realdel men imaginärdel −3.</p></li><li><p class=\"facit-rubrik\">Avståndet mellan punkterna</p><p>Punkterna ligger på samma lodräta linje. Avståndet är 3 − (−3) = 6.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 längdenheter.</p></div>",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
@@ -106870,7 +106931,7 @@ window.BANKMATO2 = [
   "geogebra": false,
   "självrättning": true,
   "t": "<p>Rötterna till \\(z^2+6z+13=0\\) är ändpunkter på en sträcka i det komplexa talplanet. Vilken realdel har sträckans mittpunkt?</p>",
-  "ledtrad": "<p>Sök summan av rötterna innan du räknar ut deras medelvärde.</p>",
+  "ledtrad": "<p>Vad är summan av rötterna? Hur får du mittpunkten ur den?</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rötternas summa</p><p>Om rötterna är u och v ger faktoriseringen (z − u)(z − v) koefficienten −(u + v) = 6.</p></li><li><p class=\"facit-rubrik\">Mittpunkten är medelvärdet</p><p>Mittpunkten motsvarar (u + v)/2 = −6/2 = −3. Dess realdel är −3.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> −3.</p></div>",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
@@ -106897,7 +106958,7 @@ window.BANKMATO2 = [
   "geogebra": false,
   "självrättning": true,
   "t": "<p>Figuren visar två rötter till en andragradsekvation. Båda punkterna flyttas två steg åt vänster. Vilken ekvation med ledande koefficient 1 får de flyttade punkterna som rötter?</p><span class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Ett komplext talplan med två punkter vid tre plus i och tre minus i.\" viewBox=\"0 0 350 225\" style=\"max-width:100%;height:auto\"><rect width=\"350\" height=\"225\" rx=\"7\" fill=\"white\"/><g fill=\"#203044\" font-size=\"15\" font-family=\"sans-serif\"><line x1=\"80\" y1=\"24\" x2=\"80\" y2=\"208\" stroke=\"#c5cbd0\" stroke-width=\"1\"/><line x1=\"80\" y1=\"208\" x2=\"264\" y2=\"208\" stroke=\"#c5cbd0\" stroke-width=\"1\"/><line x1=\"103\" y1=\"24\" x2=\"103\" y2=\"208\" stroke=\"#c5cbd0\" stroke-width=\"1\"/><line x1=\"80\" y1=\"185\" x2=\"264\" y2=\"185\" stroke=\"#c5cbd0\" stroke-width=\"1\"/><line x1=\"126\" y1=\"24\" x2=\"126\" y2=\"208\" stroke=\"#c5cbd0\" stroke-width=\"1\"/><line x1=\"80\" y1=\"162\" x2=\"264\" y2=\"162\" stroke=\"#c5cbd0\" stroke-width=\"1\"/><line x1=\"149\" y1=\"24\" x2=\"149\" y2=\"208\" stroke=\"#c5cbd0\" stroke-width=\"1\"/><line x1=\"80\" y1=\"139\" x2=\"264\" y2=\"139\" stroke=\"#c5cbd0\" stroke-width=\"1\"/><line x1=\"172\" y1=\"24\" x2=\"172\" y2=\"208\" stroke=\"#c5cbd0\" stroke-width=\"1\"/><line x1=\"80\" y1=\"116\" x2=\"264\" y2=\"116\" stroke=\"#c5cbd0\" stroke-width=\"1\"/><line x1=\"195\" y1=\"24\" x2=\"195\" y2=\"208\" stroke=\"#c5cbd0\" stroke-width=\"1\"/><line x1=\"80\" y1=\"93\" x2=\"264\" y2=\"93\" stroke=\"#c5cbd0\" stroke-width=\"1\"/><line x1=\"218\" y1=\"24\" x2=\"218\" y2=\"208\" stroke=\"#c5cbd0\" stroke-width=\"1\"/><line x1=\"80\" y1=\"70\" x2=\"264\" y2=\"70\" stroke=\"#c5cbd0\" stroke-width=\"1\"/><line x1=\"241\" y1=\"24\" x2=\"241\" y2=\"208\" stroke=\"#c5cbd0\" stroke-width=\"1\"/><line x1=\"80\" y1=\"47\" x2=\"264\" y2=\"47\" stroke=\"#c5cbd0\" stroke-width=\"1\"/><line x1=\"264\" y1=\"24\" x2=\"264\" y2=\"208\" stroke=\"#c5cbd0\" stroke-width=\"1\"/><line x1=\"80\" y1=\"24\" x2=\"264\" y2=\"24\" stroke=\"#c5cbd0\" stroke-width=\"1\"/><line x1=\"70.8\" y1=\"116\" x2=\"275.5\" y2=\"116\" stroke=\"#445367\" stroke-width=\"2\"/><line x1=\"172\" y1=\"214.89999999999998\" x2=\"172\" y2=\"12.5\" stroke=\"#445367\" stroke-width=\"2\"/><text x=\"295\" y=\"121\" text-anchor=\"middle\">Re z</text><text x=\"189\" y=\"15\" text-anchor=\"middle\">Im z</text><text x=\"195\" y=\"134\" text-anchor=\"middle\">1</text><text x=\"157\" y=\"97\" text-anchor=\"middle\">1</text><text x=\"160\" y=\"134\" text-anchor=\"middle\">0</text><circle cx=\"241\" cy=\"93\" r=\"4\" fill=\"#9b4228\"/><text x=\"253\" y=\"86\" text-anchor=\"middle\">A</text><circle cx=\"241\" cy=\"139\" r=\"4\" fill=\"#9b4228\"/><text x=\"253\" y=\"132\" text-anchor=\"middle\">B</text></g></svg></span>",
-  "ledtrad": "<p>Flytta först punkterna och bilda sedan de två rotfaktorerna.</p>",
+  "ledtrad": "<p>Var hamnar punkterna efter flytten? Vilka två faktorer ger de?</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flytta realdelarna</p><p>Punkterna 3 + i och 3 − i blir 1 + i och 1 − i.</p></li><li><p class=\"facit-rubrik\">Bygg ekvationen av faktorerna</p><p>(z − 1 − i)(z − 1 + i) = (z − 1)² + 1 = z² − 2z + 2.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> z² − 2z + 2 = 0.</p></div>",
   "svarstyp": "alternativ",
   "rättSvar": null,
@@ -106973,7 +107034,7 @@ window.BANKMATO2 = [
   "geogebra": false,
   "självrättning": true,
   "t": "<p>En vridknapp har stopp vid \\(-135^\\circ\\) och \\(+135^\\circ\\). Den står på \\(+110^\\circ\\) och ska vridas till \\(-95^\\circ\\). Vilken vridning i radianer för knappen dit utan att passera ett stopp? Vridning moturs räknas som positiv.</p>",
-  "ledtrad": "<p>Undersök först åt vilket håll knappen kan vridas hela vägen.</p>",
+  "ledtrad": "<p>Var sitter stoppen? Åt vilket håll kan knappen vridas utan att passera något av dem?</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Välj en möjlig väg</p><p>Knappen måste vridas medurs från +110° genom noll till −95°. Vägen moturs runt den andra sidan blockeras av stoppet vid +135°.</p></li><li><p class=\"facit-rubrik\">Räkna om vridningen</p><p>Ändringen är −95° − 110° = −205°. I radianer är det −205π/180 = −41π/36.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-41\\pi/36\\) rad.</p></div>",
   "svarstyp": "alternativ",
   "rättSvar": null,
@@ -107022,7 +107083,7 @@ window.BANKMATO2 = [
   "geogebra": false,
   "självrättning": true,
   "t": "<p>Ett roterande hjul filmas när det gör 150 varv per minut. Hjulet får vrida sig högst \\(\\pi/12\\) radianer mellan två bilder. Hur många bilder per sekund måste kameran minst ta om tiden mellan bilderna är konstant?</p>",
-  "ledtrad": "<p>Skriv först rotationshastigheten i radianer per sekund.</p>",
+  "ledtrad": "<p>Hur många radianer vrids hjulet på en sekund? Hur många steg på \\(\\frac\\pi{12}\\) ryms i det?</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkel per sekund</p><p>150 varv/min är 2,5 varv/s, alltså 5π rad/s.</p></li><li><p class=\"facit-rubrik\">Dela en sekund i tillräckligt många intervall</p><p>Antalet intervall per sekund måste vara minst 5π/(π/12) = 60. Vid 60 bilder/s vrids hjulet precis π/12 mellan bilderna.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60 bilder per sekund.</p></div>",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
@@ -107049,7 +107110,7 @@ window.BANKMATO2 = [
   "geogebra": false,
   "självrättning": true,
   "t": "<p>En löparbana svänger längs två cirkelbågar som har samma medelpunkt. Löparna på innerbanan och ytterbanan svänger genom samma vinkel. Radierna skiljer sig med 1,20 m och den yttre bågen är 2,10 m längre än den inre. Hur stor är svängens vinkel i radianer?</p><span class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Två cirkelbågar med samma medelpunkt och vinkel v. Skillnaden mellan radierna är 1,20 m.\" viewBox=\"0 0 211 161\" style=\"max-width:100%;height:auto\"><rect width=\"211\" height=\"161\" rx=\"7\" fill=\"white\"/><g fill=\"#203044\" font-size=\"15\" font-family=\"sans-serif\"><path d=\"M121 126 A67 67 0 0 0 42.06 60.07\" fill=\"none\" stroke=\"#32667a\" stroke-width=\"2.5\"/><path d=\"M158 126 A104 104 0 0 0 35.46 23.67\" fill=\"none\" stroke=\"#32667a\" stroke-width=\"2.5\"/><line x1=\"54\" y1=\"126\" x2=\"166\" y2=\"126\" stroke=\"#445367\" stroke-width=\"2\"/><line x1=\"54\" y1=\"126\" x2=\"34.57117993420536\" y2=\"18.74553179074087\" stroke=\"#445367\" stroke-width=\"2\"/><line x1=\"121\" y1=\"132\" x2=\"158\" y2=\"132\" stroke=\"#445367\" stroke-width=\"2\"/><line x1=\"121\" y1=\"129\" x2=\"121\" y2=\"136\" stroke=\"#445367\" stroke-width=\"2\"/><line x1=\"158\" y1=\"129\" x2=\"158\" y2=\"136\" stroke=\"#445367\" stroke-width=\"2\"/><text x=\"145\" y=\"154\" text-anchor=\"middle\">1,20 m</text><text x=\"77\" y=\"114\" text-anchor=\"middle\">v</text></g></svg></span>",
-  "ledtrad": "<p>Skriv ett uttryck för varje båglängd och jämför dem.</p>",
+  "ledtrad": "<p>Hur beror en båglängd på radien och vinkeln? Vad blir skillnaden mellan bågarna?</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv båglängderna med samma vinkel</p><p>Om den inre radien är r och vinkeln är v radianer blir längderna rv och (r + 1,20)v.</p></li><li><p class=\"facit-rubrik\">Använd skillnaden mellan längderna</p><p>Skillnaden är 1,20v = 2,10. Därför är v = 2,10/1,20 = 1,75 rad.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,75 rad.</p></div>",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
@@ -107077,7 +107138,7 @@ window.BANKMATO2 = [
   "geogebra": false,
   "självrättning": true,
   "t": "<p>En ljuskägla sveper med konstant fart ett helt varv på 24 s. När tidtagningen börjar har den redan vridits \\(30^\\circ\\) moturs från norr. Vilket uttryck anger den totala vinkeln i radianer från norr efter ytterligare \\(t\\) sekunder om ljuskäglan fortsätter moturs?</p>",
-  "ledtrad": "<p>Håll isär vinkeln från början och den vinkel som tillkommer per sekund.</p>",
+  "ledtrad": "<p>Vilken vinkel har ljuskäglan redan? Hur mycket ökar den varje sekund?</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Startvinkel</p><p>30° motsvarar π/6 rad.</p></li><li><p class=\"facit-rubrik\">Vinkelhastighet</p><p>På 24 s tillkommer 2π rad. Det är π/12 rad per sekund, så vinkeln är π/6 + πt/12.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\pi/6+\\pi t/12\\) rad.</p></div>",
   "svarstyp": "alternativ",
   "rättSvar": null,
@@ -107126,7 +107187,7 @@ window.BANKMATO2 = [
   "geogebra": false,
   "självrättning": true,
   "t": "<p>En maskin har två remskivor. Den stora har radien 12 cm och den lilla radien 8 cm. Remmen glider inte. Hur många grader vrids den lilla skivan när den stora vrids \\(2\\pi/3\\) radianer?</p>",
-  "ledtrad": "<p>Jämför den sträcka som passerar längs de båda skivornas kanter.</p>",
+  "ledtrad": "<p>Hur lång sträcka av remmen passerar den stora skivan? Hur långt rör sig då kanten på den lilla?</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma remlängd vid båda skivorna</p><p>Den stora skivans kant flyttar sig 12 · 2π/3 = 8π cm. Lika mycket rem passerar den lilla skivan.</p></li><li><p class=\"facit-rubrik\">Vinkeln vid den lilla skivan</p><p>8π/8 = π rad. Det är 180°.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 180°.</p></div>",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
@@ -107212,7 +107273,7 @@ window.BANKMATO2 = [
     "tolerans": 1e-09,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Det finns en form av formeln för \\(\\cos2v\\) där bara \\(\\sin v\\) ingår.</p>",
+    "ledtrad": "<p>Hur kan \\(\\cos2v\\) skrivas så att bara sinus ingår?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -107291,7 +107352,7 @@ window.BANKMATO2 = [
     ],
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Använd areasatsen. Tänk på att två vinklar mellan \\(0^\\circ\\) och \\(180^\\circ\\) har samma sinusvärde.</p>",
+    "ledtrad": "<p>Hur beräknar du arean av en triangel med två kända sidor och vinkeln mellan dem? Hur många vinklar har samma sinusvärde?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -107523,7 +107584,7 @@ window.BANKMATO2 = [
     ],
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Följ en vågrät linje uppifrån och ned. Titta noga på grafens ändpunkter.</p>",
+    "ledtrad": "<p>Hur många gånger skär en vågrät linje grafen på olika höjd? Vad händer i intervallets ändpunkter?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -107668,7 +107729,7 @@ window.BANKMATO2 = [
     "svarEnhet": "°F/min",
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Lutningen i grafen säger hur många °F en ändring på 1 °C motsvarar.</p>",
+    "ledtrad": "<p>Hur många °F stiger temperaturen när den stiger 1 °C?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -107730,7 +107791,7 @@ window.BANKMATO2 = [
     "svarEnhet": "m/s",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Spetsen ligger längre bort än personen. Uttryck spetsens avstånd till stolpen med \\(x\\).</p>",
+    "ledtrad": "<p>Hur långt från stolpen är skuggans spets, uttryckt i \\(x\\)? Hur snabbt ändras \\(x\\)?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -107791,7 +107852,7 @@ window.BANKMATO2 = [
     "svarEnhet": "cm²/min",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Skriv arean med diametern \\(d\\) i stället för radien, eller räkna om allt till radien först.</p>",
+    "ledtrad": "<p>Hur ser arean ut som funktion av diametern? Hur hör förändringshastigheterna ihop?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -107922,7 +107983,7 @@ window.BANKMATO2 = [
   "geogebra": false,
   "självrättning": true,
   "t": "<p>En elev skriver \\(x^3+2x^2+4=(x^2+1)(x+1)+(x^2-x+3)\\) och säger att resten är \\(x^2-x+3\\). Likheten stämmer. Vad är resten när divisionen med \\(x^2+1\\) har slutförts?</p>",
-  "ledtrad": "<p>Jämför graden på den föreslagna resten med graden på divisorn.</p>",
+  "ledtrad": "<p>Får resten ha samma grad som divisorn? Hur många gånger till går \\(x^2+1\\) i den?</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Granska graden</p><p>Restens grad måste vara lägre än divisorns grad. Uttrycket x² − x + 3 kan fortfarande delas en gång med x² + 1.</p></li><li><p class=\"facit-rubrik\">Gör sista subtraktionen</p><p>(x² − x + 3) − (x² + 1) = −x + 2. Graden är nu ett.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2-x\\).</p></div>",
   "svarstyp": "uttryck",
   "svarFormat": "uttryck",
@@ -107949,7 +108010,7 @@ window.BANKMATO2 = [
   "geogebra": false,
   "självrättning": true,
   "t": "<p>Polynomen \\(P\\) och \\(Q\\) ger resterna 2 respektive 3 när de divideras med \\(x-4\\). Vilken rest ger \\(P(x)Q(x)-P(x)\\) vid division med \\(x-4\\)?</p>",
-  "ledtrad": "<p>Du kan använda de givna resterna utan att känna till alla koefficienter.</p>",
+  "ledtrad": "<p>Vilka värden har \\(P(4)\\) och \\(Q(4)\\)? Vad blir hela uttrycket då?</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tolka de två givna resterna</p><p>Restsatsen ger P(4) = 2 och Q(4) = 3.</p></li><li><p class=\"facit-rubrik\">Beräkna det nya polynomets värde</p><p>Vid x = 4 får vi 2 · 3 − 2 = 4. Det är också resten vid division med x − 4.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4.</p></div>",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
@@ -108030,7 +108091,7 @@ window.BANKMATO2 = [
     ],
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Lös som en vanlig andragradsekvation, grafiskt eller med pq-formeln efter att du delat med 2.</p>",
+    "ledtrad": "<p>Vad blir ekvationen när du har delat med 2? Vilken formel passar sedan?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -108112,7 +108173,7 @@ window.BANKMATO2 = [
     "visaAlternativ": true,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Ersätt \\(\\cos^2x\\) med ett uttryck i \\(\\sin x\\).</p>",
+    "ledtrad": "<p>Hur kan \\(\\cos^2x\\) skrivas med sinus? Vad blir uttrycket när du har förenklat?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -108217,7 +108278,7 @@ window.BANKMATO2 = [
     ],
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>En produkt är noll när någon av faktorerna är noll. Lös två enkla ekvationer.</p>",
+    "ledtrad": "<p>När är en produkt noll? Vilka två enklare ekvationer får du?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -108350,7 +108411,7 @@ window.BANKMATO2 = [
   "geogebra": false,
   "självrättning": true,
   "t": "<p>En talföljd ges av \\(a_n=i^{n+1}\\). Vilket är det minsta heltalet \\(n\\) större än 42 för vilket \\(a_n=-1\\)?</p>",
-  "ledtrad": "<p>Skilj mellan följdens index och exponenten i potensen.</p>",
+  "ledtrad": "<p>Vilken exponent ger potensen \\(i\\) värdet −1? Hur hör exponenten ihop med \\(n\\)?</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hitta rätt plats i cykeln</p><p>i² = −1 och potenserna upprepas med perioden fyra. Exponenten n + 1 måste därför ge resten 2 vid division med 4.</p></li><li><p class=\"facit-rubrik\">Hitta första tillåtna index</p><p>Efter n = 42 är de första exponenterna 44, 45 och 46. Först 46 ger resten 2. Då är n = 45.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 45.</p></div>",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
@@ -108458,7 +108519,7 @@ window.BANKMATO2 = [
   "geogebra": false,
   "självrättning": true,
   "t": "<p>En elev använder huvudvärdena för kvadratrötterna och skriver \\(\\sqrt{-4}\\,\\sqrt{-9}=\\sqrt{(-4)(-9)}=6\\). Vilket alternativ ger rätt produkt och förklarar vad som händer i uträkningen?</p>",
-  "ledtrad": "<p>Skriv först varje kvadratrot som en multipel av i.</p>",
+  "ledtrad": "<p>Hur skrivs \\(\\sqrt{-4}\\) och \\(\\sqrt{-9}\\) med \\(i\\)? Vad är \\(i^2\\)?</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna rötterna var för sig</p><p>Huvudvärdena är 2i och 3i. Deras produkt är 6i² = −6.</p></li><li><p class=\"facit-rubrik\">Granska rotregeln</p><p>Regeln för att samla två reella kvadratrötter under samma rottecken gäller för icke-negativa radikander. Här ger den fel tecken.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Produkten är −6 eftersom 2i · 3i = 6i².</p></div>",
   "svarstyp": "alternativ",
   "rättSvar": null,
@@ -108507,7 +108568,7 @@ window.BANKMATO2 = [
   "geogebra": false,
   "självrättning": true,
   "t": "<p>En följd börjar med \\(z_0=2\\). Varje nytt tal fås genom att först multiplicera det föregående med \\(i\\) och sedan lägga till 1. Vad är imaginärdelen av \\(z_3\\)?</p>",
-  "ledtrad": "<p>Gör båda räkneoperationerna i varje steg innan du går vidare.</p>",
+  "ledtrad": "<p>Vad blir \\(z_1\\)? Vilka två räkneoperationer ska göras i varje steg, och i vilken ordning?</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Följ regeln två steg</p><p>z₁ = 2i + 1. Sedan är z₂ = i(1 + 2i) + 1 = −1 + i.</p></li><li><p class=\"facit-rubrik\">Beräkna det tredje talet</p><p>z₃ = i(−1 + i) + 1 = −i − 1 + 1 = −i. Imaginärdelen är koefficienten −1.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> −1.</p></div>",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
@@ -108715,7 +108776,7 @@ window.BANKMATO2 = [
     "tolerans": 1e-09,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Skriv \\(\\sqrt x\\) som en potens av \\(x\\) innan du tar fram en primitiv funktion.</p>",
+    "ledtrad": "<p>Var skär graferna varandra? Vilken exponent motsvarar kvadratroten?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -108822,7 +108883,7 @@ window.BANKMATO2 = [
   "geogebra": false,
   "självrättning": true,
   "t": "<p>För vilket reellt tal \\(a\\) är kvoten \\(\\frac{3+ai}{1-i}\\) rent imaginär?</p>",
-  "ledtrad": "<p>Förläng med nämnarens konjugat och leta efter kvotens realdel.</p>",
+  "ledtrad": "<p>Vad blir kvoten när du förlänger med nämnarens konjugat? Vilken del ska vara noll?</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gör nämnaren reell</p><p>Förläng med 1 + i. Täljaren blir (3 + ai)(1 + i) = (3 − a) + (3 + a)i och nämnaren blir 2.</p></li><li><p class=\"facit-rubrik\">Låt realdelen bli noll</p><p>(3 − a)/2 = 0 ger a = 3. Kvoten blir då 3i.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3.</p></div>",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
@@ -109308,7 +109369,7 @@ window.BANKMATO2 = [
     "visaAlternativ": true,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Räkna avståndet mellan båten och fyren och jämför med 3 km.</p>",
+    "ledtrad": "<p>Vad är skillnaden mellan talen? Är dess belopp större eller mindre än räckvidden?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -109571,7 +109632,7 @@ window.BANKMATO2 = [
     "visaAlternativ": true,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Titta på talet under rottecknet i pq-formeln.</p>",
+    "ledtrad": "<p>Vad blir talet under rottecknet i pq-formeln för varje ekvation?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -109601,7 +109662,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Dela upp \\(-49\\) som \\(49\\cdot(-1)\\).</p>",
+    "ledtrad": "<p>Vilka två faktorer kan \\(-49\\) delas upp i? Vad är roten ur var och en?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -109654,7 +109715,7 @@ window.BANKMATO2 = [
     "visaAlternativ": true,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Beräkna \\((2-i)^2\\) och sätt in i vänsterledet.</p>",
+    "ledtrad": "<p>Vad blir \\((2-i)^2\\)? Vad blir hela vänsterledet?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -109785,7 +109846,7 @@ window.BANKMATO2 = [
     "visaAlternativ": true,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Räkna ut \\(9-13\\) själv.</p>",
+    "ledtrad": "<p>Vad är \\(9-13\\)? Stämmer nästa steg?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -109838,7 +109899,7 @@ window.BANKMATO2 = [
     "visaAlternativ": true,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Lös ekvationen och leta upp punkterna med rätt realdel och imaginärdel.</p>",
+    "ledtrad": "<p>Vad blir ekvationens lösningar? Vilken av delarna läses på den vågräta axeln?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -109949,7 +110010,7 @@ window.BANKMATO2 = [
     "tolerans": 1e-09,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Läs av gränserna i figuren och bestäm en primitiv funktion till \\(x^2+1\\).</p>",
+    "ledtrad": "<p>Mellan vilka \\(x\\)-värden ligger området? Vad är en primitiv funktion till \\(x^2+1\\)?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -110086,7 +110147,7 @@ window.BANKMATO2 = [
     "tolerans": 1e-09,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Teckna arean som en integral med \\(a\\) som övre gräns.</p>",
+    "ledtrad": "<p>Vilken integral ger arean? Vad blir den när den övre gränsen är \\(a\\)?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -110253,7 +110314,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Skriv \\(f(x)\\) som tre bråk med nämnaren \\(x\\).</p>",
+    "ledtrad": "<p>Vad blir varje term när den delas med \\(x\\)? Vilken av dem försvinner för stora \\(|x|\\)?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -110313,7 +110374,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Skriv täljaren som \\(-2x^2+0x+3\\) innan du dividerar.</p>",
+    "ledtrad": "<p>Vilken term saknas i täljaren? Vad blir kvoten när du dividerar?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -110343,7 +110404,7 @@ window.BANKMATO2 = [
     "tolerans": 1e-09,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Multiplicera ut \\((2x+1)(x+1)\\) och jämför med täljaren.</p>",
+    "ledtrad": "<p>Vad blir \\((2x+1)(x+1)\\)? Vad saknas för att det ska bli täljaren?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -110374,7 +110435,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Teckna först omkretsen som en funktion av \\(x\\).</p>",
+    "ledtrad": "<p>Hur lång är den andra sidan när den ena är \\(x\\)? Vad händer med den när \\(x\\) blir mycket stort?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -110561,7 +110622,7 @@ window.BANKMATO2 = [
     "visaAlternativ": true,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Derivera alternativen. Tänk på tecknet när du deriverar \\(\\cos x\\).</p>",
+    "ledtrad": "<p>Vad blir derivatan av varje alternativ? Vilket tecken får derivatan av \\(\\cos x\\)?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -110592,7 +110653,7 @@ window.BANKMATO2 = [
     "svarEnhet": "m/h",
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Förändringshastigheten är derivatan. Glöm inte den inre derivatan 0,5.</p>",
+    "ledtrad": "<p>Vad blir \\(h'(t)\\), och vilken inre derivata ingår? Vad är \\(t\\) vid midnatt?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -110622,7 +110683,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Räkna ut lutningen med derivatan i \\(x=\\pi\\).</p>",
+    "ledtrad": "<p>Vad är derivatan av \\(\\sin x\\)? Vad är den i \\(x=\\pi\\)?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -110699,7 +110760,7 @@ window.BANKMATO2 = [
     ],
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Derivera och lös ekvationen \\(f'(x)=0\\). Det finns två lösningar.</p>",
+    "ledtrad": "<p>Vad blir \\(f'(x)\\)? Vilka vinklar i intervallet har rätt sinusvärde?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -110731,7 +110792,7 @@ window.BANKMATO2 = [
     "svarEnhet": "m/s",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Derivera höjden. Ställ räknaren i radianer.</p>",
+    "ledtrad": "<p>Vad blir \\(h'(t)\\)? Räknar räknaren i radianer?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -110865,7 +110926,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Realdelen står ensam och imaginärdelen står framför \\(i\\).</p>",
+    "ledtrad": "<p>Vilken av delarna ska stå framför \\(i\\)?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -110965,7 +111026,7 @@ window.BANKMATO2 = [
     "visaAlternativ": true,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Räkna ut varje tal med \\(i^2=-1\\).</p>",
+    "ledtrad": "<p>Vad blir varje tal när \\(i^2\\) byts mot −1?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -111042,7 +111103,7 @@ window.BANKMATO2 = [
     ],
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Jämför realdelarna för sig och imaginärdelarna för sig.</p>",
+    "ledtrad": "<p>Vad måste gälla för realdelarna när talen är lika? Vad gäller för imaginärdelarna?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -111125,7 +111186,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Upphöj \\(-3\\) och \\(i\\) var för sig.</p>",
+    "ledtrad": "<p>Vad är \\((-3)^3\\)? Vad är \\(i^3\\)?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -111209,7 +111270,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Skriv \\(i^{-1}\\) som ett bråk och förläng med \\(i\\).</p>",
+    "ledtrad": "<p>Hur skrivs \\(i^{-1}\\) som ett bråk? Vad kan du förlänga med?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -111286,7 +111347,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Dela absolutbeloppen och subtrahera argumenten.</p>",
+    "ledtrad": "<p>Vad händer med beloppen och med exponenterna i en kvot? Åt vilket håll pekar resultatet?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -111317,7 +111378,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Beräkna \\(4e^{i\\pi/3}\\) med Eulers formel.</p>",
+    "ledtrad": "<p>Var ligger spetsen före vridningen? Vilka värden har cosinus och sinus för vinkeln?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -111430,7 +111491,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Skriv om varje term till formen \\(a+bi\\) först.</p>",
+    "ledtrad": "<p>Åt vilket håll från origo pekar varje term?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -111491,7 +111552,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Räkna först ut argumentet för \\(t=20\\).</p>",
+    "ledtrad": "<p>Vilken vinkel har visaren när \\(t=20\\)? Vilka värden har cosinus och sinus där?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -111522,7 +111583,7 @@ window.BANKMATO2 = [
     "svarEnhet": "h",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Derivera med produktregeln och bryt ut \\(e^{-0{,}5t}\\).</p>",
+    "ledtrad": "<p>Vilken deriveringsregel passar? Vad kan du bryta ut, och vad måste då vara noll?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -111721,7 +111782,7 @@ window.BANKMATO2 = [
     ],
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Börja med punkten där \\(x=0\\).</p>",
+    "ledtrad": "<p>Vad är \\(e^{0}\\)? Vad säger den punkten om \\(a\\)?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -111900,7 +111961,7 @@ window.BANKMATO2 = [
     "svarEnhet": "km/h",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Derivera och sätt derivatan lika med 0. Skriv \\(\\dfrac{250}{v}\\) som \\(250v^{-1}\\).</p>",
+    "ledtrad": "<p>Hur skrivs \\(\\frac{250}v\\) som en potens? Vad är derivatan när kostnaden är som lägst?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -111977,7 +112038,7 @@ window.BANKMATO2 = [
     "svarEnhet": "m",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Skriv \\(12\\sin x-5\\cos x\\) som \\(R\\sin(x+v)\\). Du behöver bara \\(R\\).</p>",
+    "ledtrad": "<p>Hur stor är amplituden? Hur många amplituder är det mellan den högsta och den lägsta punkten?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -112055,7 +112116,7 @@ window.BANKMATO2 = [
     ],
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Använd additionsformeln för \\(\\sin(x+v)\\).</p>",
+    "ledtrad": "<p>Vad blir uttrycket med additionsformeln? Vilka värden har sinus och cosinus för vinkeln?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -112203,7 +112264,7 @@ window.BANKMATO2 = [
     ],
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Faktorn 2 i \\(2x\\) påverkar perioden men inte amplituden.</p>",
+    "ledtrad": "<p>Vilka tal ger amplituden? Hur långt måste \\(x\\) gå för att \\(2x\\) ska gå ett helt varv?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -112599,7 +112660,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Skriv \\(\\tan x\\) som en kvot av sinus och cosinus.</p>",
+    "ledtrad": "<p>Hur kan \\(\\tan x\\) skrivas med sinus och cosinus?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -113607,7 +113668,7 @@ window.BANKMATO2 = [
     ],
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Största och minsta värde kan finnas där derivatan är noll, men också i intervallets ändpunkter.</p>",
+    "ledtrad": "<p>Var är derivatan noll? Vilka funktionsvärden finns i intervallets ändpunkter?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -113684,7 +113745,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Upphöj absolutbeloppet till 4 och multiplicera argumentet med 4.</p>",
+    "ledtrad": "<p>Vad händer med beloppet när talet upphöjs till 4? Vad händer med argumentet?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -113849,7 +113910,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Skriv först \\(z\\) i polär form med hjälp av figuren.</p>",
+    "ledtrad": "<p>Vilket belopp och vilket argument har \\(z\\) i figuren? Vad blir de för \\(z^4\\)?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -114116,7 +114177,7 @@ window.BANKMATO2 = [
     "visaAlternativ": true,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Räkna ut båda leden för varje värde.</p>",
+    "ledtrad": "<p>Vad blir vänsterledet och högerledet för varje värde på \\(x\\)?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -114469,7 +114530,7 @@ window.BANKMATO2 = [
     "tolerans": 1e-09,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Tangentens lutning är derivatans värde i punkten.</p>",
+    "ledtrad": "<p>Vad blir \\(f'(x)\\)? Vilket \\(x\\) har punkten P?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -114500,7 +114561,7 @@ window.BANKMATO2 = [
     "svarEnhet": "°C/min",
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Derivera \\(T(t)\\) och sätt in \\(t=4\\).</p>",
+    "ledtrad": "<p>Vad beskriver hur snabbt temperaturen stiger? Vad blir \\(T'(t)\\)?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -114614,7 +114675,7 @@ window.BANKMATO2 = [
     "svarEnhet": "m/s",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Derivera \\(\\sin2t\\). Glöm inte den inre derivatan.</p>",
+    "ledtrad": "<p>Hur hör hastigheten ihop med läget? Vilken inre derivata har sinusfunktionen?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -114660,7 +114721,7 @@ window.BANKMATO2 = [
     ],
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Bestäm först lutningen \\(k\\) med derivatan i \\(x=4\\).</p>",
+    "ledtrad": "<p>Vilken lutning har kurvan i \\(x=4\\)? Vilket \\(m\\) gör att linjen går genom punkten?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -114689,7 +114750,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Dela upp bråket i två termer och skriv \\(\\frac3x\\) som en potens.</p>",
+    "ledtrad": "<p>Vad blir bråket om du delar varje term i täljaren med \\(x\\)?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -114736,7 +114797,7 @@ window.BANKMATO2 = [
     ],
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Skriv en ekvation där derivatan är 12.</p>",
+    "ledtrad": "<p>Vad blir derivatan av \\(x^3\\)? Vilken ekvation får du när lutningen är 12?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -114931,7 +114992,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Båtens förflyttning plus strömmens förflyttning ska ge ön.</p>",
+    "ledtrad": "<p>Vad ska båtens och strömmens förflyttningar bli tillsammans?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -114984,7 +115045,7 @@ window.BANKMATO2 = [
     "visaAlternativ": true,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Avståndet till origo är absolutbeloppet.</p>",
+    "ledtrad": "<p>Vad är avståndet från origo till \\(3+4i\\)? Vad är det för de andra talen?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -115015,7 +115076,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Läs av \\(z\\) och \\(w\\). Subtrahera realdelarna för sig och imaginärdelarna för sig.</p>",
+    "ledtrad": "<p>Vilka tal pekar pilarna på? Vad blir skillnaden mellan realdelarna, och mellan imaginärdelarna?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -115076,7 +115137,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Lägg pilarna till \\(z\\) och \\(iz\\) efter varandra.</p>",
+    "ledtrad": "<p>Vad blir \\(iz\\)? Var hamnar du om du går längs den ena pilen och sedan längs den andra?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -115107,7 +115168,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Addera alla realdelar för sig och alla imaginärdelar för sig.</p>",
+    "ledtrad": "<p>Vad blir summan av realdelarna, och av imaginärdelarna? Har du med startpunkten?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -115259,7 +115320,7 @@ window.BANKMATO2 = [
     "visaAlternativ": true,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Pröva gärna med \\(x=y=90^\\circ\\) för att utesluta alternativ.</p>",
+    "ledtrad": "<p>Vad är \\(\\sin(x+y)\\) när \\(x=y=90^\\circ\\)? Vilka alternativ ger samma värde?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -115289,7 +115350,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Bestäm först \\(\\sin\\) och \\(\\cos\\) för båda vinklarna.</p>",
+    "ledtrad": "<p>Vad är sinus och cosinus för varje vinkel i trianglarna? Vilken formel behöver du?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -115449,7 +115510,7 @@ window.BANKMATO2 = [
     "visaAlternativ": true,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Jämför uttrycket med additionsformeln för sinus.</p>",
+    "ledtrad": "<p>Vilken additionsformel har samma form som uttrycket?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -115532,7 +115593,7 @@ window.BANKMATO2 = [
     "visaAlternativ": true,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Pröva formeln med \\(x=y=90^\\circ\\).</p>",
+    "ledtrad": "<p>Vad är \\(\\cos180^\\circ\\)? Vad ger Hugos formel om \\(x\\) och \\(y\\) är \\(90^\\circ\\) var?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -115561,7 +115622,7 @@ window.BANKMATO2 = [
     "tolerans": 1e-09,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Skriv vänsterledet som en enda sinusfunktion.</p>",
+    "ledtrad": "<p>Vilken additionsformel har samma form som vänsterledet? För vilken vinkel är sinus 1?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -115621,7 +115682,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Tangentens lutning är \\(f'(2)\\).</p>",
+    "ledtrad": "<p>Vad är derivatan i \\(x=2\\)? Vilket \\(m\\) gör att linjen går genom punkten?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -115811,7 +115872,7 @@ window.BANKMATO2 = [
     "svarEnhet": "kr",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Derivera \\(I(p)\\) och sök var derivatan är noll.</p>",
+    "ledtrad": "<p>Vad blir intäkten när du multiplicerar in \\(p\\)? Vad är derivatan när den är som störst?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -115842,7 +115903,7 @@ window.BANKMATO2 = [
     "svarEnhet": "km/h",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Skriv \\(\\frac{2450}{v}\\) som \\(2450v^{-1}\\) innan du deriverar.</p>",
+    "ledtrad": "<p>Hur skrivs \\(\\frac{2450}v\\) som en potens? Vad gäller för derivatan när kostnaden är som lägst?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -115904,7 +115965,7 @@ window.BANKMATO2 = [
     "svarEnhet": "m²",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Skriv arean som en funktion av \\(x\\) och derivera.</p>",
+    "ledtrad": "<p>Vilken area har altanen när den ena sidan är \\(x\\)? Vad gäller för derivatan när den är som störst?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -116241,7 +116302,7 @@ window.BANKMATO2 = [
     "tolerans": 1e-09,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Bryt ut \\(\\sin x\\) i stället för att dela med det.</p>",
+    "ledtrad": "<p>För vilka vinklar är \\(\\sin x\\) noll? Vad händer om man delar med noll?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -116452,7 +116513,7 @@ window.BANKMATO2 = [
     ],
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Vänsterledet är en av formlerna för \\(\\cos2x\\).</p>",
+    "ledtrad": "<p>Vilken formel för dubbla vinkeln känner du igen? Hur många varv ska den vinkeln gå?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -116545,7 +116606,7 @@ window.BANKMATO2 = [
     "svarEnhet": "m²/s",
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Skriv arean som täcks med hjälp av höjden \\(h\\).</p>",
+    "ledtrad": "<p>Hur beror den täckta arean på höjden? Hur snabbt ändras höjden?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -116658,7 +116719,7 @@ window.BANKMATO2 = [
     "svarEnhet": "s/min",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Derivera \\(T\\) med avseende på \\(L\\) först.</p>",
+    "ledtrad": "<p>Hur beror perioden på linans längd? Hur hör förändringshastigheterna ihop?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -116750,7 +116811,7 @@ window.BANKMATO2 = [
     "svarEnhet": "m/s",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Derivera \\(h\\) med avseende på \\(v\\) först.</p>",
+    "ledtrad": "<p>Vad är derivatan av \\(h\\) med avseende på \\(v\\)? Hur snabbt ändras \\(v\\)?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -116780,7 +116841,7 @@ window.BANKMATO2 = [
     "svarEnhet": "W",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Derivera \\(E\\) med avseende på \\(v\\).</p>",
+    "ledtrad": "<p>Vad är derivatan av \\(E\\) med avseende på \\(v\\)? Hur snabbt ändras farten?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -116863,7 +116924,7 @@ window.BANKMATO2 = [
     "visaAlternativ": true,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Pröva formeln på \\(\\frac1x\\), vars derivata du känner.</p>",
+    "ledtrad": "<p>Vad är derivatan av \\(\\frac1x\\)? Vad ger Saras formel?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -116952,7 +117013,7 @@ window.BANKMATO2 = [
     "tolerans": 1e-09,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Derivera med \\(u=20t\\) och \\(v=t^2+4\\).</p>",
+    "ledtrad": "<p>Vad är derivatan av täljaren och av nämnaren? Vad säger tecknet på \\(C'(1)\\) om koncentrationen?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -117012,7 +117073,7 @@ window.BANKMATO2 = [
     "svarEnhet": "Ω",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Bryt ut \\(R+2\\) i täljaren innan du sätter den lika med noll.</p>",
+    "ledtrad": "<p>Vilken gemensam faktor har termerna i täljaren? Vad måste sedan vara noll?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -117042,7 +117103,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Räkna ut derivatan i \\(x=3\\) med kvotregeln.</p>",
+    "ledtrad": "<p>Vad är derivatan i \\(x=3\\)? Vilket \\(m\\) gör att linjen går genom punkten?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -117073,7 +117134,7 @@ window.BANKMATO2 = [
     "svarEnhet": "fiskar/år",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Tillväxthastigheten är \\(N'(2)\\).</p>",
+    "ledtrad": "<p>Vad beskriver hur snabbt beståndet växer? Vad är derivatan av täljaren och av nämnaren?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -117126,7 +117187,7 @@ window.BANKMATO2 = [
     "visaAlternativ": true,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Bestäm derivatans tecken.</p>",
+    "ledtrad": "<p>Vad blir derivatan? Kan den bli negativ för något \\(x\\) i intervallet?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -117207,7 +117268,7 @@ window.BANKMATO2 = [
     "visaAlternativ": true,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Skriv \\(\\tan v\\) med \\(\\sin v\\) och \\(\\cos v\\).</p>",
+    "ledtrad": "<p>Hur kan tangens skrivas med sinus och cosinus? Vad är cosinus för \\(90^\\circ\\)?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -118250,7 +118311,7 @@ window.BANKMATO2 = [
     ],
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Läs av skärningspunkterna i figuren. Kontrollera genom att sätta in värdena.</p>",
+    "ledtrad": "<p>Var skär kurvorna varandra i figuren? Stämmer det när du sätter in vinklarna?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -118643,7 +118704,7 @@ window.BANKMATO2 = [
     ],
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Skriv 0,75 som ett bråk och rita en rätvinklig triangel.</p>",
+    "ledtrad": "<p>Hur skrivs 0,75 som ett bråk? Hur lång är hypotenusan i den rätvinkliga triangeln?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -118884,7 +118945,7 @@ window.BANKMATO2 = [
     "tolerans": 1e-09,
     "traningsniva": 3,
     "arbetsinsats": 2,
-    "ledtrad": "<p>Skärningspunkterna blir \\(\\pm\\sqrt a\\). Ställ upp arean som ett uttryck i \\(a\\) och sätt det lika med 36.</p>",
+    "ledtrad": "<p>Var skär linjen parabeln, uttryckt i \\(a\\)? Vad blir arean mellan dem?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -119094,7 +119155,7 @@ window.BANKMATO2 = [
     "svarEnhet": "m/s",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Arean under en accelerationsgraf är fartens ändring. Glöm inte startfarten.</p>",
+    "ledtrad": "<p>Vad betyder arean under en accelerationsgraf? Vilken fart har bilen från början?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {

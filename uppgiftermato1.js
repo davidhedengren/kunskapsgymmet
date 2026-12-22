@@ -12359,26 +12359,39 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Uttrycket är \\[\\frac{2x-3}{x^2-9}.\\]</p><p>Bestäm de värden på \\(x\\) för vilka uttrycket inte är definierat. Vad blir summan av värdena?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln i nämnaren</p><div class=\"facit-matte\">\\[x^2-9=(x-3)(x+3)\\]</div></li><li><p class=\"facit-rubrik\">Värdena där uttrycket inte är definierat, och deras summa</p><div class=\"facit-matte\">\\[x=3,\\ x=-3:\\qquad 3+(-3)=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0</p></div>",
+    "t": "<p>Uttrycket är \\[\\frac{2x-3}{x^2-9}.\\]</p><p>Ange för vilka \\(x\\) uttrycket inte är definierat.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln i nämnaren</p><div class=\"facit-matte\">\\[x^2-9=(x-3)(x+3)\\]</div></li><li><p class=\"facit-rubrik\">Uttrycket är inte definierat när nämnaren är 0</p><div class=\"facit-matte\">\\[x=-3\\quad\\text{och}\\quad x=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-3\\) och \\(x=3\\)</p></div>",
     "familj": "Definitionsmängd för rationella uttryck",
     "geogebra": false,
     "miniräknare": false,
-    "svarstyp": "numeriskt",
-    "rättSvar": 0,
-    "tolerans": 0.001,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      -3,
+      3
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
     "självrättning": true,
     "formaga": [
       "procedur",
       "begrepp"
     ],
-    "svarFormat": "numeriskt",
-    "ledtrad": "<p>Faktorisera nämnaren. Vilka x-värden gör den noll?</p>",
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "ledtrad": "<p>När är ett bråk inte definierat? Hur kan nämnaren faktoriseras?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
     "familjTidigare": [
       "Bestämma definitionsmängd för rationella uttryck"
+    ],
+    "svarEtiketter": [
+      "x",
+      "x"
     ]
   },
   {
@@ -12391,26 +12404,39 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Uttrycket är \\[\\frac{x^2+1}{x^2-5x+6}.\\]</p><p>Bestäm de värden på \\(x\\) för vilka uttrycket inte är definierat. Vad blir summan av värdena?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorisera nämnaren: summa \\(-5\\), produkt 6</p><div class=\"facit-matte\">\\[x^2-5x+6=(x-2)(x-3)\\]</div></li><li><p class=\"facit-rubrik\">Värdena där uttrycket inte är definierat, och deras summa</p><div class=\"facit-matte\">\\[x=2,\\ x=3:\\qquad 2+3=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5</p></div>",
+    "t": "<p>Uttrycket är \\[\\frac{x^2+1}{x^2-5x+6}.\\]</p><p>Ange för vilka \\(x\\) uttrycket inte är definierat.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorisera nämnaren: summa \\(-5\\), produkt 6</p><div class=\"facit-matte\">\\[x^2-5x+6=(x-2)(x-3)\\]</div></li><li><p class=\"facit-rubrik\">Uttrycket är inte definierat när nämnaren är 0</p><div class=\"facit-matte\">\\[x=2\\quad\\text{och}\\quad x=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=2\\) och \\(x=3\\)</p></div>",
     "familj": "Definitionsmängd för rationella uttryck",
     "geogebra": false,
     "miniräknare": false,
-    "svarstyp": "numeriskt",
-    "rättSvar": 5,
-    "tolerans": 0.001,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      2,
+      3
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
     "självrättning": true,
     "formaga": [
       "procedur",
       "begrepp"
     ],
-    "svarFormat": "numeriskt",
-    "ledtrad": "<p>Faktorisera nämnaren \\(x^2-5x+6\\) och sätt varje faktor lika med noll.</p>",
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "ledtrad": "<p>Vilken del av bråket får inte bli noll? Vilka två tal har produkten 6 och summan \\(-5\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
     "familjTidigare": [
       "Bestämma definitionsmängd för rationella uttryck"
+    ],
+    "svarEtiketter": [
+      "x",
+      "x"
     ]
   },
   {
@@ -12423,26 +12449,39 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Uttrycket är \\[\\frac{x-7}{x^2+x-12}.\\]</p><p>Bestäm de värden på \\(x\\) för vilka uttrycket inte är definierat. Vad blir summan av värdena?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorisera nämnaren: summa 1, produkt \\(-12\\)</p><div class=\"facit-matte\">\\[x^2+x-12=(x+4)(x-3)\\]</div></li><li><p class=\"facit-rubrik\">Värdena där uttrycket inte är definierat, och deras summa</p><div class=\"facit-matte\">\\[x=-4,\\ x=3:\\qquad -4+3=-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-1\\)</p></div>",
+    "t": "<p>Uttrycket är \\[\\frac{x-7}{x^2+x-12}.\\]</p><p>Ange för vilka \\(x\\) uttrycket inte är definierat.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorisera nämnaren: summa 1, produkt \\(-12\\)</p><div class=\"facit-matte\">\\[x^2+x-12=(x+4)(x-3)\\]</div></li><li><p class=\"facit-rubrik\">Uttrycket är inte definierat när nämnaren är 0</p><div class=\"facit-matte\">\\[x=-4\\quad\\text{och}\\quad x=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-4\\) och \\(x=3\\)</p></div>",
     "familj": "Definitionsmängd för rationella uttryck",
     "geogebra": false,
     "miniräknare": false,
-    "svarstyp": "numeriskt",
-    "rättSvar": -1,
-    "tolerans": 0.001,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      -4,
+      3
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
     "självrättning": true,
     "formaga": [
       "procedur",
       "begrepp"
     ],
-    "svarFormat": "numeriskt",
-    "ledtrad": "<p>Sök två tal med produkten \\(-12\\) och summan 1 för att faktorisera nämnaren.</p>",
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "ledtrad": "<p>Vilka två tal har produkten \\(-12\\) och summan 1? Vad säger de om nämnaren?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
     "familjTidigare": [
       "Bestämma definitionsmängd för rationella uttryck"
+    ],
+    "svarEtiketter": [
+      "x",
+      "x"
     ]
   },
   {
@@ -12455,26 +12494,43 @@ window.BANKMATO1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>Uttrycket är \\[\\frac{x+2}{x^3-x}.\\]</p><p>Bestäm de värden på \\(x\\) för vilka uttrycket inte är definierat. Vad blir summan av värdena?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut x och använd konjugatregeln</p><div class=\"facit-matte\">\\[x^3-x=x(x^2-1)=x(x-1)(x+1)\\]</div></li><li><p class=\"facit-rubrik\">Tre värden gör nämnaren noll</p><div class=\"facit-matte\">\\[x=0,\\quad x=1,\\quad x=-1\\]</div></li><li><p class=\"facit-rubrik\">Summan</p><div class=\"facit-matte\">\\[0+1+(-1)=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0</p></div>",
+    "t": "<p>Uttrycket är \\[\\frac{x+2}{x^3-x}.\\]</p><p>Ange för vilka \\(x\\) uttrycket inte är definierat.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut \\(x\\) och använd konjugatregeln</p><div class=\"facit-matte\">\\[x^3-x=x(x^2-1)=x(x-1)(x+1)\\]</div></li><li><p class=\"facit-rubrik\">Uttrycket är inte definierat när nämnaren är 0</p><div class=\"facit-matte\">\\[x=-1,\\quad x=0,\\quad x=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-1\\), \\(x=0\\) och \\(x=1\\)</p></div>",
     "familj": "Definitionsmängd för rationella uttryck",
     "geogebra": false,
     "miniräknare": false,
-    "svarstyp": "numeriskt",
-    "rättSvar": 0,
-    "tolerans": 0.001,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      -1,
+      0,
+      1
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09,
+      1e-09
+    ],
     "självrättning": true,
     "formaga": [
       "procedur",
       "begrepp"
     ],
-    "svarFormat": "numeriskt",
-    "ledtrad": "<p>Bryt först ut x ur nämnaren och faktorisera sedan vidare.</p>",
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt",
+      "numeriskt"
+    ],
+    "ledtrad": "<p>Vilken faktor finns i båda termerna i nämnaren? Kan det som blir kvar faktoriseras vidare?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
     "familjTidigare": [
       "Bestämma definitionsmängd för rationella uttryck"
+    ],
+    "svarEtiketter": [
+      "x",
+      "x",
+      "x"
     ]
   },
   {
@@ -13258,7 +13314,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>En bakteriekultur kan beskrivas med funktionen</p><p>\\[N(t)=150\\cdot 1{,}12^t.\\]</p><p>a) Vad är startvärdet?<br>b) Vilken procentuell ökning motsvarar tillväxtfaktorn?<br>c) Skriv funktionen med basen \\(e\\) på formen \\(N(t)=150e^{kt}\\), och bestäm \\(k\\).</p>",
+    "t": "<p>Antalet bakterier i en odling efter \\(t\\) timmar är</p><p>\\[N(t)=150\\cdot 1{,}12^t.\\]</p><p>a) Vad är startvärdet?<br>b) Med hur många procent ökar antalet varje timme?<br>c) Skriv funktionen med basen \\(e\\) på formen \\(N(t)=150e^{kt}\\), och bestäm \\(k\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">a) Startvärdet är värdet när \\(t=0\\)</p><div class=\"facit-matte\">\\[N(0)=150\\cdot1{,}12^0=150\\cdot1=150\\]</div></li><li><p class=\"facit-rubrik\">b) Förändringsfaktorn 1,12 betyder +12 %</p><div class=\"facit-matte\">\\[1{,}12=1+0{,}12\\]</div></li><li><p class=\"facit-rubrik\">c) Byt bas: \\(a^x=e^{x\\ln a}\\), eftersom \\(a=e^{\\ln a}\\)</p><div class=\"facit-matte\">\\[1{,}12^t=e^{t\\ln1{,}12}\\quad\\Rightarrow\\quad k=\\ln1{,}12\\approx0{,}1133\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) 150 &nbsp; b) 12 % &nbsp; c) \\(N(t)=150e^{0{,}1133t}\\)</p></div>",
     "familj": "Skriva a^x med basen e",
     "geogebra": false,
@@ -13286,7 +13342,7 @@ window.BANKMATO1 = [
       "b",
       "c"
     ],
-    "ledtrad": "<p>Startvärdet är \\(N(0)\\), och faktorn 1,12 visar ökningen per tidsenhet. I c) skriver du 1,12 som \\(e^k\\).</p>",
+    "ledtrad": "<p>Startvärdet är \\(N(0)\\), och faktorn 1,12 visar ökningen per timme. I c) skriver du 1,12 som \\(e^k\\).</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
     "spel": true,
@@ -16463,8 +16519,8 @@ window.BANKMATO1 = [
     ],
     "niva": "A",
     "poang": "0/0/3",
-    "t": "<p>En population följer modellen \\(P(t)=Ce^{kt}\\). Vid \\(t=0\\) finns 1200 individer och vid \\(t=5\\) finns 2100 individer.</p><p>Bestäm den tidpunkt då populationens tillväxthastighet första gången är 250 individer per tidsenhet.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">C är startvärdet</p><div class=\"facit-matte\">\\[P(0)=C=1200\\]</div></li><li><p class=\"facit-rubrik\">Bestäm k med \\(P(5)=2100\\)</p><div class=\"facit-matte\">\\[e^{5k}=\\frac{2100}{1200}=1{,}75\\quad\\Rightarrow\\quad k=\\frac{\\ln1{,}75}{5}\\approx0{,}1119\\]</div></li><li><p class=\"facit-rubrik\">Derivatan av \\(Ce^{kt}\\) är \\(kCe^{kt}\\)</p><div class=\"facit-matte\">\\[P'(t)=1200k\\,e^{kt}=250\\quad\\Rightarrow\\quad e^{kt}=\\frac{250}{1200k}\\]</div></li><li><p class=\"facit-rubrik\">Logaritmera</p><div class=\"facit-matte\">\\[t=\\frac{1}{k}\\ln\\frac{250}{1200k}\\approx5{,}55\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 5,55 tidsenheter</p></div>",
+    "t": "<p>En population följer modellen \\(P(t)=Ce^{kt}\\), där \\(t\\) är tiden i år. Vid \\(t=0\\) finns 1200 individer och vid \\(t=5\\) finns 2100 individer.</p><p>Bestäm den tidpunkt då populationens tillväxthastighet första gången är 250 individer per år.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">C är startvärdet</p><div class=\"facit-matte\">\\[P(0)=C=1200\\]</div></li><li><p class=\"facit-rubrik\">Bestäm k med \\(P(5)=2100\\)</p><div class=\"facit-matte\">\\[e^{5k}=\\frac{2100}{1200}=1{,}75\\quad\\Rightarrow\\quad k=\\frac{\\ln1{,}75}{5}\\approx0{,}1119\\]</div></li><li><p class=\"facit-rubrik\">Derivatan av \\(Ce^{kt}\\) är \\(kCe^{kt}\\)</p><div class=\"facit-matte\">\\[P'(t)=1200k\\,e^{kt}=250\\quad\\Rightarrow\\quad e^{kt}=\\frac{250}{1200k}\\]</div></li><li><p class=\"facit-rubrik\">Logaritmera</p><div class=\"facit-matte\">\\[t=\\frac{1}{k}\\ln\\frac{250}{1200k}\\approx5{,}55\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 5,55 år</p></div>",
     "familj": "Exponentialmodeller med e och ln",
     "geogebra": false,
     "miniräknare": true,
@@ -22804,8 +22860,8 @@ window.BANKMATO1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>En population beskrivs av \\(P(t)=1200\\cdot1{,}18^t\\).</p><p>När ökar populationen med 300 individer per tidsenhet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(1{,}18^t\\)</p><div class=\"facit-matte\">\\[P'(t)=1200\\cdot1{,}18^t\\ln1{,}18\\]</div></li><li><p class=\"facit-rubrik\">Sätt lika med 300 och få potensen ensam</p><div class=\"facit-matte\">\\[1{,}18^t=\\frac{300}{1200\\ln1{,}18}\\approx1{,}510\\]</div></li><li><p class=\"facit-rubrik\">Logaritmera</p><div class=\"facit-matte\">\\[t=\\frac{\\ln1{,}510}{\\ln1{,}18}\\approx2{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> efter cirka 2,5 tidsenheter</p></div>",
+    "t": "<p>En population beskrivs av \\(P(t)=1200\\cdot1{,}18^t\\), där \\(t\\) är tiden i år.</p><p>När ökar populationen med 300 individer per år?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(1{,}18^t\\)</p><div class=\"facit-matte\">\\[P'(t)=1200\\cdot1{,}18^t\\ln1{,}18\\]</div></li><li><p class=\"facit-rubrik\">Sätt lika med 300 och få potensen ensam</p><div class=\"facit-matte\">\\[1{,}18^t=\\frac{300}{1200\\ln1{,}18}\\approx1{,}510\\]</div></li><li><p class=\"facit-rubrik\">Logaritmera</p><div class=\"facit-matte\">\\[t=\\frac{\\ln1{,}510}{\\ln1{,}18}\\approx2{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> efter cirka 2,5 år</p></div>",
     "familj": "Exponentialmodeller med e och ln",
     "geogebra": false,
     "miniräknare": true,
@@ -29757,31 +29813,43 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^3-3x\\).</p><p>Lös ekvationen \\(f'(x)=0\\). Ange den största lösningen.</p>",
-    "kgInstruktion": "Om inget positivt nollställe finns, svara 0.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera och faktorisera med konjugatregeln</p><div class=\"facit-matte\">\\[f'(x)=3x^2-3=3(x-1)(x+1)\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: en produkt är 0 när någon faktor är 0</p><div class=\"facit-matte\">\\[x=-1\\quad\\text{och}\\quad x=1\\]</div><p>Det största positiva är 1.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1</p></div>",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^3-3x\\).</p><p>Lös ekvationen \\(f'(x)=0\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera och faktorisera med konjugatregeln</p><div class=\"facit-matte\">\\[f'(x)=3x^2-3=3(x-1)(x+1)\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: en produkt är 0 när någon faktor är 0</p><div class=\"facit-matte\">\\[x=-1\\quad\\text{och}\\quad x=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-1\\) och \\(x=1\\)</p></div>",
     "familj": "Derivatans tecken",
     "geogebra": false,
     "miniräknare": false,
-    "svarstyp": "numeriskt",
-    "rättSvar": 1,
-    "tolerans": 0.001,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      -1,
+      1
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
     "självrättning": true,
     "formaga": [
       "procedur",
       "begrepp"
     ],
-    "svarFormat": "numeriskt",
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
     "familjTidigare": [
       "Analysera derivatans tecken och nollställen",
       "Derivatans tecken och nollställen"
     ],
-    "ledtrad": "<p>Bryt ut 3 ur \\(f'(x)\\) och använd konjugatregeln.</p>",
+    "ledtrad": "<p>Vad blir \\(f'(x)\\)? Hur många lösningar kan en andragradsekvation ha?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
     "omrTidigare": [
       "deriveringsregler"
+    ],
+    "svarEtiketter": [
+      "x",
+      "x"
     ]
   },
   {
@@ -29794,31 +29862,47 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^4-8x^2\\).</p><p>Lös ekvationen \\(f'(x)=0\\). Ange den största lösningen.</p>",
-    "kgInstruktion": "Om inget positivt nollställe finns, svara 0.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera och bryt ut 4x</p><div class=\"facit-matte\">\\[f'(x)=4x^3-16x=4x(x-2)(x+2)\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: en produkt är 0 när någon faktor är 0</p><div class=\"facit-matte\">\\[x=-2,\\quad x=0,\\quad x=2\\]</div><p>Det största positiva är 2.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2</p></div>",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^4-8x^2\\).</p><p>Lös ekvationen \\(f'(x)=0\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera och bryt ut \\(4x\\)</p><div class=\"facit-matte\">\\[f'(x)=4x^3-16x=4x(x^2-4)=4x(x-2)(x+2)\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: en produkt är 0 när någon faktor är 0</p><div class=\"facit-matte\">\\[x=-2,\\quad x=0,\\quad x=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-2\\), \\(x=0\\) och \\(x=2\\)</p></div>",
     "familj": "Derivatans tecken",
     "geogebra": false,
     "miniräknare": false,
-    "svarstyp": "numeriskt",
-    "rättSvar": 2,
-    "tolerans": 0.001,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      -2,
+      0,
+      2
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09,
+      1e-09
+    ],
     "självrättning": true,
     "formaga": [
       "procedur",
       "begrepp"
     ],
-    "svarFormat": "numeriskt",
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt",
+      "numeriskt"
+    ],
     "familjTidigare": [
       "Analysera derivatans tecken och nollställen",
       "Derivatans tecken och nollställen"
     ],
-    "ledtrad": "<p>Bryt ut \\(4x\\) ur \\(f'(x)\\) och faktorisera resten med konjugatregeln.</p>",
+    "ledtrad": "<p>Vad kan brytas ut ur \\(f'(x)\\)? Vad händer om du i stället delar båda leden med \\(x\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
     "omrTidigare": [
       "deriveringsregler"
+    ],
+    "svarEtiketter": [
+      "x",
+      "x",
+      "x"
     ]
   },
   {
@@ -29887,31 +29971,43 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^4-4x^3\\).</p><p>Lös ekvationen \\(f'(x)=0\\). Ange den största lösningen.</p>",
-    "kgInstruktion": "Om inget positivt nollställe finns, svara 0.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera \\(x^4-4x^3\\)</p><div class=\"facit-matte\">\\[f'(x)=4x^3-12x^2\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut \\(4x^2\\)</p><div class=\"facit-matte\">\\[f'(x)=4x^2(x-3)\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: en produkt är 0 när någon faktor är 0</p><div class=\"facit-matte\">\\[x=0\\quad\\text{och}\\quad x=3\\]</div><p>Det största positiva är 3.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3</p></div>",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^4-4x^3\\).</p><p>Lös ekvationen \\(f'(x)=0\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera \\(x^4-4x^3\\)</p><div class=\"facit-matte\">\\[f'(x)=4x^3-12x^2\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut \\(4x^2\\)</p><div class=\"facit-matte\">\\[f'(x)=4x^2(x-3)\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: en produkt är 0 när någon faktor är 0</p><div class=\"facit-matte\">\\[x=0\\quad\\text{och}\\quad x=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=0\\) och \\(x=3\\)</p></div>",
     "familj": "Derivatans tecken",
     "geogebra": false,
     "miniräknare": false,
-    "svarstyp": "numeriskt",
-    "rättSvar": 3,
-    "tolerans": 0.001,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      0,
+      3
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
     "självrättning": true,
     "formaga": [
       "procedur",
       "begrepp"
     ],
-    "svarFormat": "numeriskt",
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
     "familjTidigare": [
       "Analysera derivatans tecken och nollställen",
       "Derivatans tecken och nollställen"
     ],
-    "ledtrad": "<p>Bryt ut den största gemensamma faktorn \\(4x^2\\) ur \\(f'(x)\\).</p>",
+    "ledtrad": "<p>Vilken är den största faktor som finns i båda termerna i \\(f'(x)\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
     "omrTidigare": [
       "deriveringsregler"
+    ],
+    "svarEtiketter": [
+      "x",
+      "x"
     ]
   },
   {
@@ -37747,8 +37843,8 @@ window.BANKMATO1 = [
     ],
     "niva": "C",
     "poang": "0/3/0",
-    "t": "<p>En populations storlek beskrivs av \\(P(t)=t^3-9t^2+24t+5\\) på intervallet \\(0\\le t\\le6\\). Bestäm modellens största och minsta värde på intervallet och förklara varför ändpunkterna måste kontrolleras.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös \\(P'(t)=0\\) med pq-formeln</p><div class=\"facit-matte\">\\[P'(t)=3t^2-18t+24\\]</div><div class=\"facit-matte\">\\[t^2-6t+8=0\\quad\\Rightarrow\\quad t=3\\pm\\sqrt{9-8}=3\\pm1\\]</div><p>Både \\(t=2\\) och \\(t=4\\) ligger i intervallet.</p></li><li><p class=\"facit-rubrik\">Beräkna värdet i nollställena</p><div class=\"facit-matte\">\\[P(2)=8-36+48+5=25\\]</div><div class=\"facit-matte\">\\[P(4)=64-144+96+5=21\\]</div></li><li><p class=\"facit-rubrik\">Beräkna värdet i ändpunkterna</p><div class=\"facit-matte\">\\[P(0)=5\\]</div><div class=\"facit-matte\">\\[P(6)=216-324+144+5=41\\]</div></li><li><p class=\"facit-rubrik\">Varför ändpunkterna måste kontrolleras</p><p>Intervallet tar slut där. Därför kan det största eller minsta värdet ligga i en ändpunkt även om derivatan inte är noll. Här gör båda det.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det största värdet är 41, för \\(t=6\\). Det minsta är 5, för \\(t=0\\). Båda ligger i ändpunkterna, där derivatan inte är noll.</p></div>",
+    "t": "<p>En population består av \\(P(t)=t^3-9t^2+24t+5\\) tusen individer efter \\(t\\) år, där \\(0\\le t\\le6\\). Bestäm modellens största och minsta värde på intervallet och förklara varför ändpunkterna måste kontrolleras.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös \\(P'(t)=0\\) med pq-formeln</p><div class=\"facit-matte\">\\[P'(t)=3t^2-18t+24\\]</div><div class=\"facit-matte\">\\[t^2-6t+8=0\\quad\\Rightarrow\\quad t=3\\pm\\sqrt{9-8}=3\\pm1\\]</div><p>Både \\(t=2\\) och \\(t=4\\) ligger i intervallet.</p></li><li><p class=\"facit-rubrik\">Beräkna värdet i nollställena</p><div class=\"facit-matte\">\\[P(2)=8-36+48+5=25\\]</div><div class=\"facit-matte\">\\[P(4)=64-144+96+5=21\\]</div></li><li><p class=\"facit-rubrik\">Beräkna värdet i ändpunkterna</p><div class=\"facit-matte\">\\[P(0)=5\\]</div><div class=\"facit-matte\">\\[P(6)=216-324+144+5=41\\]</div></li><li><p class=\"facit-rubrik\">Varför ändpunkterna måste kontrolleras</p><p>Intervallet tar slut där. Därför kan det största eller minsta värdet ligga i en ändpunkt även om derivatan inte är noll. Här gör båda det.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det största värdet är 41 tusen individer, för \\(t=6\\). Det minsta är 5 tusen, för \\(t=0\\). Båda ligger i ändpunkterna, där derivatan inte är noll.</p></div>",
     "familj": "Största och minsta värde på ett intervall",
     "geogebra": false,
     "miniräknare": true,
@@ -37765,7 +37861,7 @@ window.BANKMATO1 = [
       "Bestämma extremvärden för givna funktioner",
       "Bestämma extremvärden"
     ],
-    "ledtrad": "<p>På ett slutet intervall räcker det inte att bara undersöka där derivatan är noll. Vilka ytterligare x-värden kan ge det största eller minsta funktionsvärdet?</p>",
+    "ledtrad": "<p>På ett slutet intervall räcker det inte att bara undersöka där derivatan är noll. Vilka fler värden på \\(t\\) kan ge det största eller minsta funktionsvärdet?</p>",
     "traningsniva": 4,
     "arbetsinsats": 3,
     "spel": false,
@@ -39954,8 +40050,8 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>En båts hastighet varierar enligt diagrammet.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"245\" viewBox=\"0 0 400 245\" style=\"max-width:100%;height:auto\" role=\"img\" aria-label=\"Hastighet-tid-diagram för en båt\"><rect x=\"1\" y=\"1\" width=\"398\" height=\"243\" rx=\"8\" fill=\"#fff\" stroke=\"#E4E3E6\" /><line x1=\"48.0\" y1=\"20\" x2=\"48.0\" y2=\"200\" stroke=\"#EEEDEF\" /><line x1=\"101.7\" y1=\"20\" x2=\"101.7\" y2=\"200\" stroke=\"#EEEDEF\" /><text font-size=\"13.13\" x=\"101.7\" y=\"216\" text-anchor=\"middle\">1</text><line x1=\"155.3\" y1=\"20\" x2=\"155.3\" y2=\"200\" stroke=\"#EEEDEF\" /><text font-size=\"13.13\" x=\"155.3\" y=\"216\" text-anchor=\"middle\">2</text><line x1=\"209.0\" y1=\"20\" x2=\"209.0\" y2=\"200\" stroke=\"#EEEDEF\" /><text font-size=\"13.13\" x=\"209.0\" y=\"216\" text-anchor=\"middle\">3</text><line x1=\"262.7\" y1=\"20\" x2=\"262.7\" y2=\"200\" stroke=\"#EEEDEF\" /><text font-size=\"13.13\" x=\"262.7\" y=\"216\" text-anchor=\"middle\">4</text><line x1=\"316.3\" y1=\"20\" x2=\"316.3\" y2=\"200\" stroke=\"#EEEDEF\" /><text font-size=\"13.13\" x=\"316.3\" y=\"216\" text-anchor=\"middle\">5</text><line x1=\"370.0\" y1=\"20\" x2=\"370.0\" y2=\"200\" stroke=\"#EEEDEF\" /><text font-size=\"13.13\" x=\"370.0\" y=\"216\" text-anchor=\"middle\">6</text><line x1=\"48\" y1=\"200.0\" x2=\"370\" y2=\"200.0\" stroke=\"#EEEDEF\" /><line x1=\"48\" y1=\"170.0\" x2=\"370\" y2=\"170.0\" stroke=\"#EEEDEF\" /><line x1=\"48\" y1=\"140.0\" x2=\"370\" y2=\"140.0\" stroke=\"#EEEDEF\" /><line x1=\"48\" y1=\"110.0\" x2=\"370\" y2=\"110.0\" stroke=\"#EEEDEF\" /><line x1=\"48\" y1=\"80.0\" x2=\"370\" y2=\"80.0\" stroke=\"#EEEDEF\" /><line x1=\"48\" y1=\"50.0\" x2=\"370\" y2=\"50.0\" stroke=\"#EEEDEF\" /><line x1=\"48\" y1=\"20.0\" x2=\"370\" y2=\"20.0\" stroke=\"#EEEDEF\" /><line x1=\"48\" y1=\"200\" x2=\"376\" y2=\"200\" stroke=\"#2B2527\" stroke-width=\"1.6\" /><line x1=\"48\" y1=\"200\" x2=\"48\" y2=\"20\" stroke=\"#2B2527\" stroke-width=\"1.6\" /><polygon points=\"48.0,200.0 48.0,140.0 209.0,50.0 370.0,140.0 370.0,200.0\" fill=\"#EAF0F8\" opacity=\"0.8\" /><polyline points=\"48.0,140.0 209.0,50.0 370.0,140.0\" fill=\"none\" stroke=\"#B43123\" stroke-width=\"2.7\" stroke-linejoin=\"round\" /><text x=\"365\" y=\"225\" text-anchor=\"end\" font-size=\"12.72\">t</text><text x=\"55\" y=\"32\" font-size=\"12.72\">v</text></svg></span><p>Hastigheten är 2 vid start, 5 vid \\(t=3\\) och 2 vid \\(t=6\\). Bestäm båtens medelhastighet under de 6 tidsenheterna.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sträckan är arean under grafen</p><p>Området är två lika parallelltrapets med sidorna 2 och 5 och bredden 3.</p></li><li><p class=\"facit-rubrik\">Summera de två parallelltrapetsen</p><div class=\"facit-matte\">\\[s=2\\cdot\\frac{2+5}{2}\\cdot3=21\\]</div></li><li><p class=\"facit-rubrik\">Medelhastighet = sträcka / tid</p><div class=\"facit-matte\">\\[\\bar v=\\frac{21}{6}=3{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,5</p></div>",
+    "t": "<p>En båts hastighet varierar enligt diagrammet.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"245\" viewBox=\"0 0 400 245\" style=\"max-width:100%;height:auto\" role=\"img\" aria-label=\"Hastighet-tid-diagram för en båt\"><rect x=\"1\" y=\"1\" width=\"398\" height=\"243\" rx=\"8\" fill=\"#fff\" stroke=\"#E4E3E6\" /><line x1=\"48.0\" y1=\"20\" x2=\"48.0\" y2=\"200\" stroke=\"#EEEDEF\" /><line x1=\"101.7\" y1=\"20\" x2=\"101.7\" y2=\"200\" stroke=\"#EEEDEF\" /><text font-size=\"13.13\" x=\"101.7\" y=\"216\" text-anchor=\"middle\">1</text><line x1=\"155.3\" y1=\"20\" x2=\"155.3\" y2=\"200\" stroke=\"#EEEDEF\" /><text font-size=\"13.13\" x=\"155.3\" y=\"216\" text-anchor=\"middle\">2</text><line x1=\"209.0\" y1=\"20\" x2=\"209.0\" y2=\"200\" stroke=\"#EEEDEF\" /><text font-size=\"13.13\" x=\"209.0\" y=\"216\" text-anchor=\"middle\">3</text><line x1=\"262.7\" y1=\"20\" x2=\"262.7\" y2=\"200\" stroke=\"#EEEDEF\" /><text font-size=\"13.13\" x=\"262.7\" y=\"216\" text-anchor=\"middle\">4</text><line x1=\"316.3\" y1=\"20\" x2=\"316.3\" y2=\"200\" stroke=\"#EEEDEF\" /><text font-size=\"13.13\" x=\"316.3\" y=\"216\" text-anchor=\"middle\">5</text><line x1=\"370.0\" y1=\"20\" x2=\"370.0\" y2=\"200\" stroke=\"#EEEDEF\" /><text font-size=\"13.13\" x=\"370.0\" y=\"216\" text-anchor=\"middle\">6</text><line x1=\"48\" y1=\"200.0\" x2=\"370\" y2=\"200.0\" stroke=\"#EEEDEF\" /><line x1=\"48\" y1=\"170.0\" x2=\"370\" y2=\"170.0\" stroke=\"#EEEDEF\" /><line x1=\"48\" y1=\"140.0\" x2=\"370\" y2=\"140.0\" stroke=\"#EEEDEF\" /><line x1=\"48\" y1=\"110.0\" x2=\"370\" y2=\"110.0\" stroke=\"#EEEDEF\" /><line x1=\"48\" y1=\"80.0\" x2=\"370\" y2=\"80.0\" stroke=\"#EEEDEF\" /><line x1=\"48\" y1=\"50.0\" x2=\"370\" y2=\"50.0\" stroke=\"#EEEDEF\" /><line x1=\"48\" y1=\"20.0\" x2=\"370\" y2=\"20.0\" stroke=\"#EEEDEF\" /><line x1=\"48\" y1=\"200\" x2=\"376\" y2=\"200\" stroke=\"#2B2527\" stroke-width=\"1.6\" /><line x1=\"48\" y1=\"200\" x2=\"48\" y2=\"20\" stroke=\"#2B2527\" stroke-width=\"1.6\" /><polygon points=\"48.0,200.0 48.0,140.0 209.0,50.0 370.0,140.0 370.0,200.0\" fill=\"#EAF0F8\" opacity=\"0.8\" /><polyline points=\"48.0,140.0 209.0,50.0 370.0,140.0\" fill=\"none\" stroke=\"#B43123\" stroke-width=\"2.7\" stroke-linejoin=\"round\" /><text x=\"365\" y=\"225\" text-anchor=\"end\" font-size=\"12.72\">t</text><text x=\"55\" y=\"32\" font-size=\"12.72\">v</text></svg></span><p>Hastigheten är 2 m/s vid start, 5 m/s efter 3 sekunder och 2 m/s efter 6 sekunder. Bestäm båtens medelhastighet under de 6 sekunderna.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sträckan är arean under grafen</p><p>Området är två lika parallelltrapets med sidorna 2 och 5 och bredden 3.</p></li><li><p class=\"facit-rubrik\">Summera de två parallelltrapetsen</p><div class=\"facit-matte\">\\[s=2\\cdot\\frac{2+5}{2}\\cdot3=21\\]</div></li><li><p class=\"facit-rubrik\">Medelhastighet = sträcka / tid</p><div class=\"facit-matte\">\\[\\bar v=\\frac{21}{6}=3{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,5 m/s</p></div>",
     "familj": "Sträcka och förflyttning från hastighet",
     "geogebra": false,
     "miniräknare": true,
@@ -40313,8 +40409,8 @@ window.BANKMATO1 = [
     ],
     "niva": "C",
     "poang": "1/2/0",
-    "t": "<p>Två föremål startar på samma position vid \\(t=0\\). Deras hastigheter är \\(v_1(t)=t+2\\) och \\(v_2(t)=t^2\\) för \\(0\\le t\\le2\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"265\" viewBox=\"0 0 400 265\" style=\"max-width:100%;height:auto\" role=\"img\" aria-label=\"Två hastighetskurvor med markerad area mellan dem\"><rect x=\"1\" y=\"1\" width=\"398\" height=\"263\" rx=\"8\" fill=\"#fff\" stroke=\"#E4E3E6\" /><line x1=\"101.7\" y1=\"20\" x2=\"101.7\" y2=\"220\" stroke=\"#EEEDEF\" /><line x1=\"209.0\" y1=\"20\" x2=\"209.0\" y2=\"220\" stroke=\"#EEEDEF\" /><line x1=\"316.3\" y1=\"20\" x2=\"316.3\" y2=\"220\" stroke=\"#EEEDEF\" /><line x1=\"48\" y1=\"201.1\" x2=\"370\" y2=\"201.1\" stroke=\"#EEEDEF\" /><line x1=\"48\" y1=\"163.4\" x2=\"370\" y2=\"163.4\" stroke=\"#EEEDEF\" /><line x1=\"48\" y1=\"125.7\" x2=\"370\" y2=\"125.7\" stroke=\"#EEEDEF\" /><line x1=\"48\" y1=\"87.9\" x2=\"370\" y2=\"87.9\" stroke=\"#EEEDEF\" /><line x1=\"48\" y1=\"50.2\" x2=\"370\" y2=\"50.2\" stroke=\"#EEEDEF\" /><line x1=\"48\" y1=\"201.1\" x2=\"370\" y2=\"201.1\" stroke=\"#2B2527\" stroke-width=\"1.5\" /><line x1=\"101.7\" y1=\"20\" x2=\"101.7\" y2=\"220\" stroke=\"#2B2527\" stroke-width=\"1.5\" /><polygon points=\"101.7,125.7 103.5,125.0 105.2,124.4 107.0,123.8 108.8,123.1 110.6,122.5 112.4,121.9 114.2,121.3 116.0,120.6 117.8,120.0 119.6,119.4 121.3,118.7 123.1,118.1 124.9,117.5 126.7,116.9 128.5,116.2 130.3,115.6 132.1,115.0 133.9,114.3 135.7,113.7 137.4,113.1 139.2,112.5 141.0,111.8 142.8,111.2 144.6,110.6 146.4,109.9 148.2,109.3 150.0,108.7 151.8,108.1 153.5,107.4 155.3,106.8 157.1,106.2 158.9,105.5 160.7,104.9 162.5,104.3 164.3,103.6 166.1,103.0 167.9,102.4 169.6,101.8 171.4,101.1 173.2,100.5 175.0,99.9 176.8,99.2 178.6,98.6 180.4,98.0 182.2,97.4 184.0,96.7 185.7,96.1 187.5,95.5 189.3,94.8 191.1,94.2 192.9,93.6 194.7,93.0 196.5,92.3 198.3,91.7 200.1,91.1 201.8,90.4 203.6,89.8 205.4,89.2 207.2,88.6 209.0,87.9 210.8,87.3 212.6,86.7 214.4,86.0 216.2,85.4 217.9,84.8 219.7,84.2 221.5,83.5 223.3,82.9 225.1,82.3 226.9,81.6 228.7,81.0 230.5,80.4 232.3,79.7 234.0,79.1 235.8,78.5 237.6,77.9 239.4,77.2 241.2,76.6 243.0,76.0 244.8,75.3 246.6,74.7 248.4,74.1 250.1,73.5 251.9,72.8 253.7,72.2 255.5,71.6 257.3,70.9 259.1,70.3 260.9,69.7 262.7,69.1 264.5,68.4 266.2,67.8 268.0,67.2 269.8,66.5 271.6,65.9 273.4,65.3 275.2,64.7 277.0,64.0 278.8,63.4 280.6,62.8 282.3,62.1 284.1,61.5 285.9,60.9 287.7,60.3 289.5,59.6 291.3,59.0 293.1,58.4 294.9,57.7 296.7,57.1 298.4,56.5 300.2,55.8 302.0,55.2 303.8,54.6 305.6,54.0 307.4,53.3 309.2,52.7 311.0,52.1 312.8,51.4 314.5,50.8 316.3,50.2 316.3,50.2 314.5,52.7 312.8,55.2 311.0,57.6 309.2,60.1 307.4,62.5 305.6,64.9 303.8,67.3 302.0,69.6 300.2,72.0 298.4,74.3 296.7,76.6 294.9,78.9 293.1,81.1 291.3,83.4 289.5,85.6 287.7,87.8 285.9,89.9 284.1,92.1 282.3,94.2 280.6,96.3 278.8,98.4 277.0,100.5 275.2,102.5 273.4,104.5 271.6,106.5 269.8,108.5 268.0,110.5 266.2,112.4 264.5,114.3 262.7,116.2 260.9,118.1 259.1,120.0 257.3,121.8 255.5,123.6 253.7,125.4 251.9,127.2 250.1,128.9 248.4,130.6 246.6,132.4 244.8,134.0 243.0,135.7 241.2,137.4 239.4,139.0 237.6,140.6 235.8,142.2 234.0,143.7 232.3,145.3 230.5,146.8 228.7,148.3 226.9,149.8 225.1,151.2 223.3,152.7 221.5,154.1 219.7,155.5 217.9,156.8 216.2,158.2 214.4,159.5 212.6,160.8 210.8,162.1 209.0,163.4 207.2,164.6 205.4,165.9 203.6,167.1 201.8,168.3 200.1,169.4 198.3,170.6 196.5,171.7 194.7,172.8 192.9,173.9 191.1,174.9 189.3,176.0 187.5,177.0 185.7,178.0 184.0,179.0 182.2,179.9 180.4,180.8 178.6,181.8 176.8,182.6 175.0,183.5 173.2,184.4 171.4,185.2 169.6,186.0 167.9,186.8 166.1,187.5 164.3,188.3 162.5,189.0 160.7,189.7 158.9,190.4 157.1,191.1 155.3,191.7 153.5,192.3 151.8,192.9 150.0,193.5 148.2,194.0 146.4,194.6 144.6,195.1 142.8,195.6 141.0,196.1 139.2,196.5 137.4,196.9 135.7,197.3 133.9,197.7 132.1,198.1 130.3,198.4 128.5,198.8 126.7,199.1 124.9,199.4 123.1,199.6 121.3,199.9 119.6,200.1 117.8,200.3 116.0,200.5 114.2,200.6 112.4,200.8 110.6,200.9 108.8,201.0 107.0,201.0 105.2,201.1 103.5,201.1 101.7,201.1\" fill=\"#EAF0F8\" opacity=\"0.9\" /><polyline points=\"58.7,140.8 60.4,140.2 62.1,139.6 63.7,139.0 65.4,138.4 67.1,137.8 68.8,137.2 70.4,136.6 72.1,136.1 73.8,135.5 75.4,134.9 77.1,134.3 78.8,133.7 80.4,133.1 82.1,132.5 83.8,131.9 85.4,131.4 87.1,130.8 88.8,130.2 90.5,129.6 92.1,129.0 93.8,128.4 95.5,127.8 97.1,127.3 98.8,126.7 100.5,126.1 102.1,125.5 103.8,124.9 105.5,124.3 107.2,123.7 108.8,123.1 110.5,122.6 112.2,122.0 113.8,121.4 115.5,120.8 117.2,120.2 118.8,119.6 120.5,119.0 122.2,118.4 123.8,117.9 125.5,117.3 127.2,116.7 128.9,116.1 130.5,115.5 132.2,114.9 133.9,114.3 135.5,113.8 137.2,113.2 138.9,112.6 140.5,112.0 142.2,111.4 143.9,110.8 145.6,110.2 147.2,109.6 148.9,109.1 150.6,108.5 152.2,107.9 153.9,107.3 155.6,106.7 157.2,106.1 158.9,105.5 160.6,104.9 162.3,104.4 163.9,103.8 165.6,103.2 167.3,102.6 168.9,102.0 170.6,101.4 172.3,100.8 173.9,100.3 175.6,99.7 177.3,99.1 178.9,98.5 180.6,97.9 182.3,97.3 184.0,96.7 185.6,96.1 187.3,95.6 189.0,95.0 190.6,94.4 192.3,93.8 194.0,93.2 195.6,92.6 197.3,92.0 199.0,91.4 200.7,90.9 202.3,90.3 204.0,89.7 205.7,89.1 207.3,88.5 209.0,87.9 210.7,87.3 212.3,86.8 214.0,86.2 215.7,85.6 217.3,85.0 219.0,84.4 220.7,83.8 222.4,83.2 224.0,82.6 225.7,82.1 227.4,81.5 229.0,80.9 230.7,80.3 232.4,79.7 234.0,79.1 235.7,78.5 237.4,77.9 239.1,77.4 240.7,76.8 242.4,76.2 244.1,75.6 245.7,75.0 247.4,74.4 249.1,73.8 250.7,73.2 252.4,72.7 254.1,72.1 255.7,71.5 257.4,70.9 259.1,70.3 260.8,69.7 262.4,69.1 264.1,68.6 265.8,68.0 267.4,67.4 269.1,66.8 270.8,66.2 272.4,65.6 274.1,65.0 275.8,64.4 277.5,63.9 279.1,63.3 280.8,62.7 282.5,62.1 284.1,61.5 285.8,60.9 287.5,60.3 289.1,59.7 290.8,59.2 292.5,58.6 294.2,58.0 295.8,57.4 297.5,56.8 299.2,56.2 300.8,55.6 302.5,55.1 304.2,54.5 305.8,53.9 307.5,53.3 309.2,52.7 310.8,52.1 312.5,51.5 314.2,50.9 315.9,50.4 317.5,49.8 319.2,49.2 320.9,48.6 322.5,48.0 324.2,47.4 325.9,46.8 327.5,46.2 329.2,45.7 330.9,45.1 332.6,44.5 334.2,43.9 335.9,43.3 337.6,42.7 339.2,42.1 340.9,41.6 342.6,41.0 344.2,40.4 345.9,39.8 347.6,39.2 349.2,38.6 350.9,38.0 352.6,37.4 354.3,36.9 355.9,36.3 357.6,35.7 359.3,35.1\" fill=\"none\" stroke=\"#2A5D9E\" stroke-width=\"2.5\" /><polyline points=\"58.7,195.1 60.4,195.6 62.1,196.0 63.7,196.4 65.4,196.8 67.1,197.2 68.8,197.6 70.4,197.9 72.1,198.3 73.8,198.6 75.4,198.9 77.1,199.2 78.8,199.4 80.4,199.7 82.1,199.9 83.8,200.1 85.4,200.3 87.1,200.4 88.8,200.6 90.5,200.7 92.1,200.8 93.8,200.9 95.5,201.0 97.1,201.1 98.8,201.1 100.5,201.1 102.1,201.1 103.8,201.1 105.5,201.1 107.2,201.0 108.8,201.0 110.5,200.9 112.2,200.8 113.8,200.6 115.5,200.5 117.2,200.3 118.8,200.2 120.5,200.0 122.2,199.8 123.8,199.5 125.5,199.3 127.2,199.0 128.9,198.7 130.5,198.4 132.2,198.1 133.9,197.7 135.5,197.4 137.2,197.0 138.9,196.6 140.5,196.2 142.2,195.7 143.9,195.3 145.6,194.8 147.2,194.3 148.9,193.8 150.6,193.3 152.2,192.8 153.9,192.2 155.6,191.6 157.2,191.0 158.9,190.4 160.6,189.8 162.3,189.1 163.9,188.4 165.6,187.7 167.3,187.0 168.9,186.3 170.6,185.6 172.3,184.8 173.9,184.0 175.6,183.2 177.3,182.4 178.9,181.6 180.6,180.7 182.3,179.8 184.0,179.0 185.6,178.0 187.3,177.1 189.0,176.2 190.6,175.2 192.3,174.2 194.0,173.2 195.6,172.2 197.3,171.2 199.0,170.1 200.7,169.0 202.3,167.9 204.0,166.8 205.7,165.7 207.3,164.6 209.0,163.4 210.7,162.2 212.3,161.0 214.0,159.8 215.7,158.6 217.3,157.3 219.0,156.0 220.7,154.7 222.4,153.4 224.0,152.1 225.7,150.7 227.4,149.4 229.0,148.0 230.7,146.6 232.4,145.2 234.0,143.7 235.7,142.3 237.4,140.8 239.1,139.3 240.7,137.8 242.4,136.3 244.1,134.7 245.7,133.1 247.4,131.6 249.1,130.0 250.7,128.3 252.4,126.7 254.1,125.0 255.7,123.4 257.4,121.7 259.1,120.0 260.8,118.2 262.4,116.5 264.1,114.7 265.8,112.9 267.4,111.1 269.1,109.3 270.8,107.5 272.4,105.6 274.1,103.7 275.8,101.8 277.5,99.9 279.1,98.0 280.8,96.0 282.5,94.1 284.1,92.1 285.8,90.1 287.5,88.0 289.1,86.0 290.8,83.9 292.5,81.9 294.2,79.8 295.8,77.7 297.5,75.5 299.2,73.4 300.8,71.2 302.5,69.0 304.2,66.8 305.8,64.6 307.5,62.3 309.2,60.1 310.8,57.8 312.5,55.5 314.2,53.2 315.9,50.9 317.5,48.5 319.2,46.1 320.9,43.7 322.5,41.3 324.2,38.9 325.9,36.5 327.5,34.0 329.2,31.5 330.9,29.0 332.6,26.5 334.2,24.0 335.9,21.4 337.6,18.9 339.2,16.3 340.9,13.7 342.6,11.0 344.2,8.4 345.9,5.7 347.6,3.0 349.2,0.4 350.9,-2.4 352.6,-5.1 354.3,-7.9 355.9,-10.6 357.6,-13.4 359.3,-16.2\" fill=\"none\" stroke=\"#B43123\" stroke-width=\"2.5\" /><text x=\"285\" y=\"70\" font-size=\"13.13\" fill=\"#2A5D9E\" stroke=\"#fff\" stroke-width=\"2.9\" stroke-linejoin=\"round\" paint-order=\"stroke\">v₁=t+2</text><text x=\"300\" y=\"130\" font-size=\"13.13\" fill=\"#B43123\">v₂=t²</text></svg></span><p>Hur långt ifrån varandra är föremålen vid \\(t=2\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndet = integralen av hastighetsskillnaden</p><div class=\"facit-matte\">\\[\\Delta s=\\int_0^2\\bigl((t+2)-t^2\\bigr)\\,dt\\]</div><p>\\(v_1\\ge v_2\\) på intervallet, så skillnaden växer hela tiden.</p></li><li><p class=\"facit-rubrik\">Primitiv funktion och gränserna</p><div class=\"facit-matte\">\\[\\left[\\frac{t^2}{2}+2t-\\frac{t^3}{3}\\right]_0^2=2+4-\\frac83=\\frac{10}{3}\\approx3{,}33\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,33</p></div>",
+    "t": "<p>Två föremål startar på samma position vid \\(t=0\\). Deras hastigheter i m/s är \\(v_1(t)=t+2\\) och \\(v_2(t)=t^2\\) för \\(0\\le t\\le2\\), där \\(t\\) är tiden i sekunder.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"265\" viewBox=\"0 0 400 265\" style=\"max-width:100%;height:auto\" role=\"img\" aria-label=\"Två hastighetskurvor med markerad area mellan dem\"><rect x=\"1\" y=\"1\" width=\"398\" height=\"263\" rx=\"8\" fill=\"#fff\" stroke=\"#E4E3E6\" /><line x1=\"101.7\" y1=\"20\" x2=\"101.7\" y2=\"220\" stroke=\"#EEEDEF\" /><line x1=\"209.0\" y1=\"20\" x2=\"209.0\" y2=\"220\" stroke=\"#EEEDEF\" /><line x1=\"316.3\" y1=\"20\" x2=\"316.3\" y2=\"220\" stroke=\"#EEEDEF\" /><line x1=\"48\" y1=\"201.1\" x2=\"370\" y2=\"201.1\" stroke=\"#EEEDEF\" /><line x1=\"48\" y1=\"163.4\" x2=\"370\" y2=\"163.4\" stroke=\"#EEEDEF\" /><line x1=\"48\" y1=\"125.7\" x2=\"370\" y2=\"125.7\" stroke=\"#EEEDEF\" /><line x1=\"48\" y1=\"87.9\" x2=\"370\" y2=\"87.9\" stroke=\"#EEEDEF\" /><line x1=\"48\" y1=\"50.2\" x2=\"370\" y2=\"50.2\" stroke=\"#EEEDEF\" /><line x1=\"48\" y1=\"201.1\" x2=\"370\" y2=\"201.1\" stroke=\"#2B2527\" stroke-width=\"1.5\" /><line x1=\"101.7\" y1=\"20\" x2=\"101.7\" y2=\"220\" stroke=\"#2B2527\" stroke-width=\"1.5\" /><polygon points=\"101.7,125.7 103.5,125.0 105.2,124.4 107.0,123.8 108.8,123.1 110.6,122.5 112.4,121.9 114.2,121.3 116.0,120.6 117.8,120.0 119.6,119.4 121.3,118.7 123.1,118.1 124.9,117.5 126.7,116.9 128.5,116.2 130.3,115.6 132.1,115.0 133.9,114.3 135.7,113.7 137.4,113.1 139.2,112.5 141.0,111.8 142.8,111.2 144.6,110.6 146.4,109.9 148.2,109.3 150.0,108.7 151.8,108.1 153.5,107.4 155.3,106.8 157.1,106.2 158.9,105.5 160.7,104.9 162.5,104.3 164.3,103.6 166.1,103.0 167.9,102.4 169.6,101.8 171.4,101.1 173.2,100.5 175.0,99.9 176.8,99.2 178.6,98.6 180.4,98.0 182.2,97.4 184.0,96.7 185.7,96.1 187.5,95.5 189.3,94.8 191.1,94.2 192.9,93.6 194.7,93.0 196.5,92.3 198.3,91.7 200.1,91.1 201.8,90.4 203.6,89.8 205.4,89.2 207.2,88.6 209.0,87.9 210.8,87.3 212.6,86.7 214.4,86.0 216.2,85.4 217.9,84.8 219.7,84.2 221.5,83.5 223.3,82.9 225.1,82.3 226.9,81.6 228.7,81.0 230.5,80.4 232.3,79.7 234.0,79.1 235.8,78.5 237.6,77.9 239.4,77.2 241.2,76.6 243.0,76.0 244.8,75.3 246.6,74.7 248.4,74.1 250.1,73.5 251.9,72.8 253.7,72.2 255.5,71.6 257.3,70.9 259.1,70.3 260.9,69.7 262.7,69.1 264.5,68.4 266.2,67.8 268.0,67.2 269.8,66.5 271.6,65.9 273.4,65.3 275.2,64.7 277.0,64.0 278.8,63.4 280.6,62.8 282.3,62.1 284.1,61.5 285.9,60.9 287.7,60.3 289.5,59.6 291.3,59.0 293.1,58.4 294.9,57.7 296.7,57.1 298.4,56.5 300.2,55.8 302.0,55.2 303.8,54.6 305.6,54.0 307.4,53.3 309.2,52.7 311.0,52.1 312.8,51.4 314.5,50.8 316.3,50.2 316.3,50.2 314.5,52.7 312.8,55.2 311.0,57.6 309.2,60.1 307.4,62.5 305.6,64.9 303.8,67.3 302.0,69.6 300.2,72.0 298.4,74.3 296.7,76.6 294.9,78.9 293.1,81.1 291.3,83.4 289.5,85.6 287.7,87.8 285.9,89.9 284.1,92.1 282.3,94.2 280.6,96.3 278.8,98.4 277.0,100.5 275.2,102.5 273.4,104.5 271.6,106.5 269.8,108.5 268.0,110.5 266.2,112.4 264.5,114.3 262.7,116.2 260.9,118.1 259.1,120.0 257.3,121.8 255.5,123.6 253.7,125.4 251.9,127.2 250.1,128.9 248.4,130.6 246.6,132.4 244.8,134.0 243.0,135.7 241.2,137.4 239.4,139.0 237.6,140.6 235.8,142.2 234.0,143.7 232.3,145.3 230.5,146.8 228.7,148.3 226.9,149.8 225.1,151.2 223.3,152.7 221.5,154.1 219.7,155.5 217.9,156.8 216.2,158.2 214.4,159.5 212.6,160.8 210.8,162.1 209.0,163.4 207.2,164.6 205.4,165.9 203.6,167.1 201.8,168.3 200.1,169.4 198.3,170.6 196.5,171.7 194.7,172.8 192.9,173.9 191.1,174.9 189.3,176.0 187.5,177.0 185.7,178.0 184.0,179.0 182.2,179.9 180.4,180.8 178.6,181.8 176.8,182.6 175.0,183.5 173.2,184.4 171.4,185.2 169.6,186.0 167.9,186.8 166.1,187.5 164.3,188.3 162.5,189.0 160.7,189.7 158.9,190.4 157.1,191.1 155.3,191.7 153.5,192.3 151.8,192.9 150.0,193.5 148.2,194.0 146.4,194.6 144.6,195.1 142.8,195.6 141.0,196.1 139.2,196.5 137.4,196.9 135.7,197.3 133.9,197.7 132.1,198.1 130.3,198.4 128.5,198.8 126.7,199.1 124.9,199.4 123.1,199.6 121.3,199.9 119.6,200.1 117.8,200.3 116.0,200.5 114.2,200.6 112.4,200.8 110.6,200.9 108.8,201.0 107.0,201.0 105.2,201.1 103.5,201.1 101.7,201.1\" fill=\"#EAF0F8\" opacity=\"0.9\" /><polyline points=\"58.7,140.8 60.4,140.2 62.1,139.6 63.7,139.0 65.4,138.4 67.1,137.8 68.8,137.2 70.4,136.6 72.1,136.1 73.8,135.5 75.4,134.9 77.1,134.3 78.8,133.7 80.4,133.1 82.1,132.5 83.8,131.9 85.4,131.4 87.1,130.8 88.8,130.2 90.5,129.6 92.1,129.0 93.8,128.4 95.5,127.8 97.1,127.3 98.8,126.7 100.5,126.1 102.1,125.5 103.8,124.9 105.5,124.3 107.2,123.7 108.8,123.1 110.5,122.6 112.2,122.0 113.8,121.4 115.5,120.8 117.2,120.2 118.8,119.6 120.5,119.0 122.2,118.4 123.8,117.9 125.5,117.3 127.2,116.7 128.9,116.1 130.5,115.5 132.2,114.9 133.9,114.3 135.5,113.8 137.2,113.2 138.9,112.6 140.5,112.0 142.2,111.4 143.9,110.8 145.6,110.2 147.2,109.6 148.9,109.1 150.6,108.5 152.2,107.9 153.9,107.3 155.6,106.7 157.2,106.1 158.9,105.5 160.6,104.9 162.3,104.4 163.9,103.8 165.6,103.2 167.3,102.6 168.9,102.0 170.6,101.4 172.3,100.8 173.9,100.3 175.6,99.7 177.3,99.1 178.9,98.5 180.6,97.9 182.3,97.3 184.0,96.7 185.6,96.1 187.3,95.6 189.0,95.0 190.6,94.4 192.3,93.8 194.0,93.2 195.6,92.6 197.3,92.0 199.0,91.4 200.7,90.9 202.3,90.3 204.0,89.7 205.7,89.1 207.3,88.5 209.0,87.9 210.7,87.3 212.3,86.8 214.0,86.2 215.7,85.6 217.3,85.0 219.0,84.4 220.7,83.8 222.4,83.2 224.0,82.6 225.7,82.1 227.4,81.5 229.0,80.9 230.7,80.3 232.4,79.7 234.0,79.1 235.7,78.5 237.4,77.9 239.1,77.4 240.7,76.8 242.4,76.2 244.1,75.6 245.7,75.0 247.4,74.4 249.1,73.8 250.7,73.2 252.4,72.7 254.1,72.1 255.7,71.5 257.4,70.9 259.1,70.3 260.8,69.7 262.4,69.1 264.1,68.6 265.8,68.0 267.4,67.4 269.1,66.8 270.8,66.2 272.4,65.6 274.1,65.0 275.8,64.4 277.5,63.9 279.1,63.3 280.8,62.7 282.5,62.1 284.1,61.5 285.8,60.9 287.5,60.3 289.1,59.7 290.8,59.2 292.5,58.6 294.2,58.0 295.8,57.4 297.5,56.8 299.2,56.2 300.8,55.6 302.5,55.1 304.2,54.5 305.8,53.9 307.5,53.3 309.2,52.7 310.8,52.1 312.5,51.5 314.2,50.9 315.9,50.4 317.5,49.8 319.2,49.2 320.9,48.6 322.5,48.0 324.2,47.4 325.9,46.8 327.5,46.2 329.2,45.7 330.9,45.1 332.6,44.5 334.2,43.9 335.9,43.3 337.6,42.7 339.2,42.1 340.9,41.6 342.6,41.0 344.2,40.4 345.9,39.8 347.6,39.2 349.2,38.6 350.9,38.0 352.6,37.4 354.3,36.9 355.9,36.3 357.6,35.7 359.3,35.1\" fill=\"none\" stroke=\"#2A5D9E\" stroke-width=\"2.5\" /><polyline points=\"58.7,195.1 60.4,195.6 62.1,196.0 63.7,196.4 65.4,196.8 67.1,197.2 68.8,197.6 70.4,197.9 72.1,198.3 73.8,198.6 75.4,198.9 77.1,199.2 78.8,199.4 80.4,199.7 82.1,199.9 83.8,200.1 85.4,200.3 87.1,200.4 88.8,200.6 90.5,200.7 92.1,200.8 93.8,200.9 95.5,201.0 97.1,201.1 98.8,201.1 100.5,201.1 102.1,201.1 103.8,201.1 105.5,201.1 107.2,201.0 108.8,201.0 110.5,200.9 112.2,200.8 113.8,200.6 115.5,200.5 117.2,200.3 118.8,200.2 120.5,200.0 122.2,199.8 123.8,199.5 125.5,199.3 127.2,199.0 128.9,198.7 130.5,198.4 132.2,198.1 133.9,197.7 135.5,197.4 137.2,197.0 138.9,196.6 140.5,196.2 142.2,195.7 143.9,195.3 145.6,194.8 147.2,194.3 148.9,193.8 150.6,193.3 152.2,192.8 153.9,192.2 155.6,191.6 157.2,191.0 158.9,190.4 160.6,189.8 162.3,189.1 163.9,188.4 165.6,187.7 167.3,187.0 168.9,186.3 170.6,185.6 172.3,184.8 173.9,184.0 175.6,183.2 177.3,182.4 178.9,181.6 180.6,180.7 182.3,179.8 184.0,179.0 185.6,178.0 187.3,177.1 189.0,176.2 190.6,175.2 192.3,174.2 194.0,173.2 195.6,172.2 197.3,171.2 199.0,170.1 200.7,169.0 202.3,167.9 204.0,166.8 205.7,165.7 207.3,164.6 209.0,163.4 210.7,162.2 212.3,161.0 214.0,159.8 215.7,158.6 217.3,157.3 219.0,156.0 220.7,154.7 222.4,153.4 224.0,152.1 225.7,150.7 227.4,149.4 229.0,148.0 230.7,146.6 232.4,145.2 234.0,143.7 235.7,142.3 237.4,140.8 239.1,139.3 240.7,137.8 242.4,136.3 244.1,134.7 245.7,133.1 247.4,131.6 249.1,130.0 250.7,128.3 252.4,126.7 254.1,125.0 255.7,123.4 257.4,121.7 259.1,120.0 260.8,118.2 262.4,116.5 264.1,114.7 265.8,112.9 267.4,111.1 269.1,109.3 270.8,107.5 272.4,105.6 274.1,103.7 275.8,101.8 277.5,99.9 279.1,98.0 280.8,96.0 282.5,94.1 284.1,92.1 285.8,90.1 287.5,88.0 289.1,86.0 290.8,83.9 292.5,81.9 294.2,79.8 295.8,77.7 297.5,75.5 299.2,73.4 300.8,71.2 302.5,69.0 304.2,66.8 305.8,64.6 307.5,62.3 309.2,60.1 310.8,57.8 312.5,55.5 314.2,53.2 315.9,50.9 317.5,48.5 319.2,46.1 320.9,43.7 322.5,41.3 324.2,38.9 325.9,36.5 327.5,34.0 329.2,31.5 330.9,29.0 332.6,26.5 334.2,24.0 335.9,21.4 337.6,18.9 339.2,16.3 340.9,13.7 342.6,11.0 344.2,8.4 345.9,5.7 347.6,3.0 349.2,0.4 350.9,-2.4 352.6,-5.1 354.3,-7.9 355.9,-10.6 357.6,-13.4 359.3,-16.2\" fill=\"none\" stroke=\"#B43123\" stroke-width=\"2.5\" /><text x=\"285\" y=\"70\" font-size=\"13.13\" fill=\"#2A5D9E\" stroke=\"#fff\" stroke-width=\"2.9\" stroke-linejoin=\"round\" paint-order=\"stroke\">v₁=t+2</text><text x=\"300\" y=\"130\" font-size=\"13.13\" fill=\"#B43123\">v₂=t²</text></svg></span><p>Hur långt ifrån varandra är föremålen vid \\(t=2\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndet = integralen av hastighetsskillnaden</p><div class=\"facit-matte\">\\[\\Delta s=\\int_0^2\\bigl((t+2)-t^2\\bigr)\\,dt\\]</div><p>\\(v_1\\ge v_2\\) på intervallet, så skillnaden växer hela tiden.</p></li><li><p class=\"facit-rubrik\">Primitiv funktion och gränserna</p><div class=\"facit-matte\">\\[\\left[\\frac{t^2}{2}+2t-\\frac{t^3}{3}\\right]_0^2=2+4-\\frac83=\\frac{10}{3}\\approx3{,}33\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,33 m</p></div>",
     "familj": "Sträcka och förflyttning från hastighet",
     "geogebra": false,
     "miniräknare": true,
@@ -44584,8 +44680,8 @@ window.BANKMATO1 = [
     ],
     "niva": "C",
     "poang": "1/1/0",
-    "t": "<p>En behållares fyllnadsgrad modelleras av \\(F(t)=-2t^3+15t^2+12\\) för \\(0\\le t\\le 5\\).</p><p>Bestäm funktionens största värde på intervallet. Motivera med en teckentabell.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös \\(F'(t)=0\\)</p><div class=\"facit-matte\">\\[F'(t)=-6t^2+30t=-6t(t-5)\\]</div><p>Derivatan är noll för \\(t=0\\) och \\(t=5\\), som är intervallets ändpunkter.</p></li><li><p class=\"facit-rubrik\">Beräkna \\(F(t)\\) i ändpunkterna</p><div class=\"facit-matte\">\\[F(0)=12\\]</div><div class=\"facit-matte\">\\[F(5)=-2\\cdot125+15\\cdot25+12=137\\]</div></li><li><p class=\"facit-rubrik\">Teckentabell</p><p>Mellan ändpunkterna är till exempel \\(F'(1)=24\\gt0\\).</p><div class=\"facit-matte\">\\[\\begin{array}{c|ccc}t & 0 & & 5\\\\ \\hline F'(t) & 0 & + & 0\\\\ F(t) & 12 & \\nearrow & 137\\end{array}\\]</div><p>Funktionen växer i hela intervallet, så det största värdet finns i den högra ändpunkten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det största värdet är 137, för \\(t=5\\).</p></div>",
+    "t": "<p>Under en påfyllning innehåller en tank \\(F(t)=-2t^3+15t^2+12\\) liter vatten efter \\(t\\) minuter, där \\(0\\le t\\le 5\\).</p><p>Bestäm funktionens största värde på intervallet. Motivera med en teckentabell.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös \\(F'(t)=0\\)</p><div class=\"facit-matte\">\\[F'(t)=-6t^2+30t=-6t(t-5)\\]</div><p>Derivatan är noll för \\(t=0\\) och \\(t=5\\), som är intervallets ändpunkter.</p></li><li><p class=\"facit-rubrik\">Beräkna \\(F(t)\\) i ändpunkterna</p><div class=\"facit-matte\">\\[F(0)=12\\]</div><div class=\"facit-matte\">\\[F(5)=-2\\cdot125+15\\cdot25+12=137\\]</div></li><li><p class=\"facit-rubrik\">Teckentabell</p><p>Mellan ändpunkterna är till exempel \\(F'(1)=24\\gt0\\).</p><div class=\"facit-matte\">\\[\\begin{array}{c|ccc}t & 0 & & 5\\\\ \\hline F'(t) & 0 & + & 0\\\\ F(t) & 12 & \\nearrow & 137\\end{array}\\]</div><p>Funktionen växer i hela intervallet, så det största värdet finns i den högra ändpunkten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det största värdet är 137 liter, för \\(t=5\\).</p></div>",
     "familj": "Optimering i givna modeller",
     "geogebra": false,
     "miniräknare": false,
@@ -47313,8 +47409,8 @@ window.BANKMATO1 = [
     ],
     "niva": "C",
     "poang": "1/2/0",
-    "t": "<p>En läkemedelskoncentration modelleras av</p><p>\\[C(t)=5t\\,e^{-0{,}4t},\\qquad t\\ge0.\\]</p><p>Funktionens derivata är</p><p>\\[C^{\\prime}(t)=5e^{-0{,}4t}(1-0,4t).\\]</p><p>a) När är koncentrationen som störst?<br>b) Bestäm det största värdet med två decimaler.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">a) Exponentialfaktorn är alltid positiv</p><p>Derivatans tecken bestäms därför av \\(1-0{,}4t\\).</p></li><li><p class=\"facit-rubrik\">a) \\(C'(t)=0\\)</p><div class=\"facit-matte\">\\[1-0{,}4t=0\\quad\\Rightarrow\\quad t=2{,}5\\]</div></li><li><p class=\"facit-rubrik\">a) Teckenbyte + till − ger maximum</p><p>Före 2,5 är \\(1-0{,}4t\\gt0\\), efter är den negativ.</p></li><li><p class=\"facit-rubrik\">b) Sätt in \\(t=2{,}5\\)</p><div class=\"facit-matte\">\\[C(2{,}5)=5\\cdot2{,}5\\,e^{-1}=12{,}5e^{-1}\\approx4{,}60\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) \\(t=2{,}5\\) &nbsp; b) 4,60</p></div>",
+    "t": "<p>Koncentrationen av ett läkemedel i blodet är \\(C(t)\\) mg/l efter \\(t\\) timmar, där</p><p>\\[C(t)=5t\\,e^{-0{,}4t},\\qquad t\\ge0.\\]</p><p>Funktionens derivata är</p><p>\\[C^{\\prime}(t)=5e^{-0{,}4t}(1-0{,}4t).\\]</p><p>a) När är koncentrationen som störst?<br>b) Bestäm det största värdet.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">a) Exponentialfaktorn är alltid positiv</p><p>Derivatans tecken bestäms därför av \\(1-0{,}4t\\).</p></li><li><p class=\"facit-rubrik\">a) \\(C'(t)=0\\)</p><div class=\"facit-matte\">\\[1-0{,}4t=0\\quad\\Rightarrow\\quad t=2{,}5\\]</div></li><li><p class=\"facit-rubrik\">a) Teckenbyte + till − ger maximum</p><p>Före 2,5 är \\(1-0{,}4t\\gt0\\), efter är den negativ.</p></li><li><p class=\"facit-rubrik\">b) Sätt in \\(t=2{,}5\\)</p><div class=\"facit-matte\">\\[C(2{,}5)=5\\cdot2{,}5\\,e^{-1}=12{,}5e^{-1}\\approx4{,}60\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) efter 2,5 timmar &nbsp; b) 4,60 mg/l</p></div>",
     "familj": "Exponentialmodeller med e och ln",
     "geogebra": false,
     "miniräknare": true,
@@ -47346,7 +47442,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Optimera exponentialmodell med given derivata"
-    ]
+    ],
+    "kgInstruktion": "Svara på b) med två decimaler."
   },
   {
     "id": "3.455",
@@ -47543,8 +47640,8 @@ window.BANKMATO1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>Temperaturen i en ugn modelleras under \\(0\\le t\\le 8\\) av \\(T(t)=-0{,}5t^3+4t^2+20\\).</p><p>a) Bestäm den lägsta temperaturen under intervallet.<br>b) Bestäm den högsta temperaturen under intervallet.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nollställen till \\(T'(t)\\)</p><div class=\"facit-matte\">\\[T'(t)=-1{,}5t^2+8t=t(8-1{,}5t)=0\\]</div><div class=\"facit-matte\">\\[\\Rightarrow t=0,\\ t=\\frac{16}{3}\\]</div></li><li><p class=\"facit-rubrik\">Slutet intervall: jämför derivatans nollställen med ändpunkterna</p><div class=\"facit-matte\">\\[T(0)=20,\\quad T\\!\\left(\\tfrac{16}{3}\\right)\\approx57{,}93\\]</div><div class=\"facit-matte\">\\[T(8)=-256+256+20=20\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) 20, b) 57,93</p></div>",
+    "t": "<p>Ett vattenbad värms upp och får sedan svalna. Temperaturen är \\(T(t)=-0{,}5t^3+4t^2+20\\) °C efter \\(t\\) timmar, där \\(0\\le t\\le 8\\).</p><p>a) Bestäm den lägsta temperaturen under intervallet.<br>b) Bestäm den högsta temperaturen under intervallet.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nollställen till \\(T'(t)\\)</p><div class=\"facit-matte\">\\[T'(t)=-1{,}5t^2+8t=t(8-1{,}5t)=0\\]</div><div class=\"facit-matte\">\\[\\Rightarrow t=0,\\ t=\\frac{16}{3}\\]</div></li><li><p class=\"facit-rubrik\">Slutet intervall: jämför derivatans nollställen med ändpunkterna</p><div class=\"facit-matte\">\\[T(0)=20,\\quad T\\!\\left(\\tfrac{16}{3}\\right)\\approx57{,}93\\]</div><div class=\"facit-matte\">\\[T(8)=-256+256+20=20\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) 20 °C, b) 57,93 °C</p></div>",
     "familj": "Optimering i givna modeller",
     "geogebra": false,
     "miniräknare": true,
@@ -49883,7 +49980,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>En boll kastas uppåt. Bollens höjd över marken kan modelleras med \\(h(t)=-4{,}9t^2+18{,}5t+1{,}8\\). Bestäm bollens största höjd och när den uppnås.</p>",
+    "t": "<p>En boll kastas uppåt. Bollens höjd över marken är \\(h(t)=-4{,}9t^2+18{,}5t+1{,}8\\) meter efter \\(t\\) sekunder. Bestäm bollens största höjd och när den uppnås.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vid högsta punkten är \\(h'(t)=0\\)</p><div class=\"facit-matte\">\\[h'(t)=-9{,}8t+18{,}5=0\\quad\\Rightarrow\\quad t=\\frac{18{,}5}{9{,}8}\\approx1{,}89\\ \\text{s}\\]</div></li><li><p class=\"facit-rubrik\">Största höjden är \\(h(1{,}888)\\)</p><div class=\"facit-matte\">\\[h(1{,}888)\\approx-4{,}9\\cdot3{,}564+18{,}5\\cdot1{,}888+1{,}8\\]</div><div class=\"facit-matte\">\\[\\approx19{,}26\\ \\text{m}\\]</div><p>Räkna med t oavrundat för att få rätt höjd.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka \\(19{,}26\\) m efter \\(1{,}89\\) s</p></div>",
     "familj": "Rörelse och hastighet",
     "geogebra": false,
@@ -71222,25 +71319,38 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Lös \\(|x+1|=4\\). Ange den största lösningen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(x+1\\) är 4 eller \\(-4\\)</p><div class=\"facit-matte\">\\[x+1=4\\quad\\text{eller}\\quad x+1=-4\\]</div></li><li><p class=\"facit-rubrik\">Dra bort 1</p><div class=\"facit-matte\">\\[x=3\\quad\\text{eller}\\quad x=-5\\]</div></li><li><p class=\"facit-rubrik\">Välj den största lösningen</p><p>3 är större än \\(-5\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3</p></div>",
+    "t": "<p>Lös ekvationen \\(|x+1|=4\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(x+1\\) är 4 eller \\(-4\\)</p><div class=\"facit-matte\">\\[x+1=4\\quad\\text{eller}\\quad x+1=-4\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera 1 från båda leden</p><div class=\"facit-matte\">\\[x=3\\quad\\text{eller}\\quad x=-5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-5\\) och \\(x=3\\)</p></div>",
     "familj": "Ekvationer med absolutbelopp",
     "geogebra": false,
     "miniräknare": false,
-    "svarstyp": "numeriskt",
-    "rättSvar": 3,
-    "tolerans": null,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      -5,
+      3
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "Talet \\(x+1\\) kan vara antingen 4 eller -4.",
+    "ledtrad": "<p>Vilka två tal har absolutbeloppet 4?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
-    "svarFormat": "numeriskt",
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
     "familjTidigare": [
       "Lösa ekvationer med absolutbelopp"
+    ],
+    "svarEtiketter": [
+      "x",
+      "x"
     ]
   },
   {
@@ -71253,28 +71363,41 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Lös ekvationen \\((x-2)(x+2)=0\\). Ange den positiva lösningen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Någon faktor måste vara noll</p><div class=\"facit-matte\">\\[x-2=0\\quad\\text{eller}\\quad x+2=0\\]</div></li><li><p class=\"facit-rubrik\">Lösningarna är 2 och \\(-2\\)</p><p>Det positiva nollstället är 2.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2</p></div>",
+    "t": "<p>Lös ekvationen \\((x-2)(x+2)=0\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nollproduktmetoden: en produkt är 0 när någon faktor är 0</p><div class=\"facit-matte\">\\[x-2=0\\quad\\text{eller}\\quad x+2=0\\]</div></li><li><p class=\"facit-rubrik\">Lös ekvationerna</p><div class=\"facit-matte\">\\[x=2\\quad\\text{eller}\\quad x=-2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-2\\) och \\(x=2\\)</p></div>",
     "familj": "Lösa polynomekvationer",
     "geogebra": false,
     "miniräknare": false,
-    "svarstyp": "numeriskt",
-    "rättSvar": 2,
-    "tolerans": null,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      -2,
+      2
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Sätt varje faktor lika med noll.</p>",
+    "ledtrad": "<p>När blir en produkt av två faktorer noll?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
-    "svarFormat": "numeriskt",
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
     "omrTidigare": [
       "polynom"
     ],
     "familjTidigare": [
       "Faktorisera och lösa polynomekvationer"
+    ],
+    "svarEtiketter": [
+      "x",
+      "x"
     ]
   },
   {
@@ -73023,14 +73146,20 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Lös \\(|x+2|=3\\). Ange den minsta lösningen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(x+2\\) är 3 eller \\(-3\\)</p><div class=\"facit-matte\">\\[x+2=3\\quad\\text{eller}\\quad x+2=-3\\]</div></li><li><p class=\"facit-rubrik\">Dra bort 2</p><div class=\"facit-matte\">\\[x=1\\quad\\text{eller}\\quad x=-5\\]</div></li><li><p class=\"facit-rubrik\">Välj den minsta lösningen</p><p>\\(-5\\) är mindre än 1.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-5\\)</p></div>",
+    "t": "<p>Lös ekvationen \\(|x+2|=3\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(x+2\\) är 3 eller \\(-3\\)</p><div class=\"facit-matte\">\\[x+2=3\\quad\\text{eller}\\quad x+2=-3\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera 2 från båda leden</p><div class=\"facit-matte\">\\[x=1\\quad\\text{eller}\\quad x=-5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-5\\) och \\(x=1\\)</p></div>",
     "familj": "Ekvationer med absolutbelopp",
     "geogebra": false,
     "miniräknare": false,
-    "svarstyp": "numeriskt",
-    "rättSvar": -5,
-    "tolerans": null,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      -5,
+      1
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -73039,9 +73168,16 @@ window.BANKMATO1 = [
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
-    "svarFormat": "numeriskt",
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
     "familjTidigare": [
       "Lösa ekvationer med absolutbelopp"
+    ],
+    "svarEtiketter": [
+      "x",
+      "x"
     ]
   },
   {
@@ -76872,28 +77008,41 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Lös ekvationen \\(f'(x)=0\\) för \\(f(x)=x^3-3x\\) och ange den positiva lösningen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(x^3-3x\\) i verktyget</p><div class=\"facit-matte\">\\[f'(x)=3x^2-3\\]</div></li><li><p class=\"facit-rubrik\">Lös \\(f'(x)=0\\)</p><div class=\"facit-matte\">\\[x^2=1\\quad\\Rightarrow\\quad x=-1\\ \\text{eller}\\ x=1\\]</div><p>Det positiva värdet är 1.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1</p></div>",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^3-3x^2-9x\\).</p><p>Lös ekvationen \\(f'(x)=0\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm derivatan med verktyget</p><div class=\"facit-matte\">\\[f'(x)=3x^2-6x-9\\]</div></li><li><p class=\"facit-rubrik\">Lös \\(f'(x)=0\\) med verktyget</p><div class=\"facit-matte\">\\[3x^2-6x-9=0\\quad\\Rightarrow\\quad x=-1\\ \\text{eller}\\ x=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-1\\) och \\(x=3\\)</p></div>",
     "familj": "Analysera funktioner med digitalt verktyg",
     "geogebra": true,
     "miniräknare": true,
-    "svarstyp": "numeriskt",
-    "rättSvar": 1,
-    "tolerans": null,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      -1,
+      3
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Beräkna derivatan digitalt och lös sedan ekvationen \\(f'(x)=0\\).</p>",
+    "ledtrad": "<p>Hur får du fram derivatan i verktyget? Var skär derivatans graf \\(x\\)-axeln?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
-    "svarFormat": "numeriskt",
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
     "omrTidigare": [
       "derivering_digitalt"
     ],
     "familjTidigare": [
       "Lösa derivataekvation digitalt"
+    ],
+    "svarEtiketter": [
+      "x",
+      "x"
     ]
   },
   {
@@ -78349,8 +78498,8 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Mängden av ett radioaktivt ämne beskrivs av \\(N(t)=120e^{-0{,}05t}\\). Vid en viss tidpunkt är \\(N(t)=60\\). Hur stor är förändringshastigheten \\(N'(t)\\) just då?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan uttryckt i N</p><div class=\"facit-matte\">\\[N'(t)=-0{,}05\\cdot120e^{-0{,}05t}=-0{,}05\\,N(t)\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(N(t)=60\\)</p><div class=\"facit-matte\">\\[N'(t)=-0{,}05\\cdot60=-3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-3\\) per tidsenhet</p></div>",
+    "t": "<p>Mängden av ett radioaktivt ämne är \\(N(t)=120e^{-0{,}05t}\\) mg efter \\(t\\) dygn. Vid en viss tidpunkt finns 60 mg kvar. Hur stor är förändringshastigheten \\(N'(t)\\) just då?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan uttryckt i N</p><div class=\"facit-matte\">\\[N'(t)=-0{,}05\\cdot120e^{-0{,}05t}=-0{,}05\\,N(t)\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(N(t)=60\\)</p><div class=\"facit-matte\">\\[N'(t)=-0{,}05\\cdot60=-3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-3\\) mg per dygn</p></div>",
     "familj": "Derivata i exponentialmodeller",
     "geogebra": false,
     "miniräknare": true,
@@ -78870,7 +79019,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En population växer enligt modellen \\(P(t)=200e^{0{,}1t}\\). Bestäm \\(P(5)\\).</p>",
+    "t": "<p>En population växer enligt modellen \\(P(t)=200e^{0{,}1t}\\), där \\(t\\) är tiden i år. Bestäm \\(P(5)\\).</p>",
     "kgInstruktion": "Avrunda till heltal.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(t=5\\)</p><div class=\"facit-matte\">\\[P(5)=200e^{0{,}5}\\approx329{,}7\\]</div></li><li><p class=\"facit-rubrik\">Avrunda till heltal</p><div class=\"facit-matte\">\\[\\approx330\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 330</p></div>",
     "familj": "Exponentialmodeller med e och ln",
@@ -78905,9 +79054,9 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Storleken på en population beskrivs av \\(P(t)=150e^{0{,}2t}\\). Efter hur lång tid har populationen fördubblats?</p>",
+    "t": "<p>Storleken på en population beskrivs av \\(P(t)=150e^{0{,}2t}\\), där \\(t\\) är tiden i år. Efter hur lång tid har populationen fördubblats?</p>",
     "kgInstruktion": "Avrunda till två decimaler.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fördubbling: dubbla startvärdet</p><div class=\"facit-matte\">\\[150e^{0{,}2t}=300\\quad\\Rightarrow\\quad e^{0{,}2t}=2\\]</div></li><li><p class=\"facit-rubrik\">Logaritmera</p><div class=\"facit-matte\">\\[0{,}2t=\\ln2\\quad\\Rightarrow\\quad t=\\frac{\\ln2}{0{,}2}\\approx3{,}47\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,47 tidsenheter</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fördubbling: dubbla startvärdet</p><div class=\"facit-matte\">\\[150e^{0{,}2t}=300\\quad\\Rightarrow\\quad e^{0{,}2t}=2\\]</div></li><li><p class=\"facit-rubrik\">Logaritmera</p><div class=\"facit-matte\">\\[0{,}2t=\\ln2\\quad\\Rightarrow\\quad t=\\frac{\\ln2}{0{,}2}\\approx3{,}47\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,47 år</p></div>",
     "familj": "Exponentialmodeller med e och ln",
     "geogebra": false,
     "miniräknare": true,

@@ -4819,7 +4819,7 @@ window.BANK2 = [
       "Hookes lag, fjäderenergi och kopplingar"
     ],
     "familjNyckelFöreHierarki": "fjadrar__fjadrar_hookes_lag_energi_och_kopplingar",
-    "ledtrad": "<p>Lös ut fjäderkonstanten ur Hookes lag. Identifiera om uppgiften handlar om kraft, förlängning eller energi.</p>",
+    "ledtrad": "<p>Handlar uppgiften om kraft och förlängning eller om energi? Vilken lag hör till det?</p>",
     "traningsniva": 1
   },
   {
@@ -6668,7 +6668,7 @@ window.BANK2 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Följ vikten från ena vändläget och tillbaka.</p>",
+    "ledtrad": "<p>Hur många gånger passerar vikten jämviktsläget under en period? Hur långt är det från jämviktsläget till ett vändläge?</p>",
     "traningsniva": 1,
     "svarEnhet": "m",
     "familjNyckel": "svangningar__amplitud_period_fart_och_acceleration"
@@ -6801,7 +6801,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Lös ut \\(k\\).</p>",
+    "ledtrad": "<p>Vilket samband finns mellan perioden, massan och fjäderkonstanten? Hur blir du av med rottecknet?</p>",
     "traningsniva": 1,
     "svarEnhet": "N/m",
     "familjNyckel": "svangningar__fjaderoscillatorn"
@@ -6853,7 +6853,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Lös ut \\(k\\).</p>",
+    "ledtrad": "<p>Vad har gungan och en vikt i en fjäder gemensamt? Vilken storhet i sambandet för perioden är okänd?</p>",
     "traningsniva": 1,
     "svarEnhet": "N/m",
     "familjNyckel": "svangningar__fjaderoscillatorn"
@@ -7319,7 +7319,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Bestäm perioden först.</p>",
+    "ledtrad": "<p>Hur lång tid tar en enda svängning? Hur hör den tiden ihop med fjäderkonstanten?</p>",
     "traningsniva": 2,
     "svarEnhet": "N/m",
     "familjNyckel": "svangningar__fjaderoscillatorn"
@@ -7452,7 +7452,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>\\(T^2\\) är proportionell mot massan.</p>",
+    "ledtrad": "<p>Hur beror perioden på massan? Vad händer med massan i sambandet när perioden blir 1,20 gånger så lång?</p>",
     "traningsniva": 3,
     "svarEnhet": "kg",
     "familjNyckel": "svangningar__fjaderoscillatorn"
@@ -8403,7 +8403,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Ett stygn är en svängning.</p>",
+    "ledtrad": "<p>Hur många hela svängningar motsvarar ett stygn? Hur stor är amplituden om vändlägena ligger 8,4 mm från varandra?</p>",
     "traningsniva": 2,
     "svarEnhet": "m/s",
     "familjNyckel": "svangningar__amplitud_period_fart_och_acceleration"
@@ -8454,7 +8454,7 @@ window.BANK2 = [
         "fraga": "Bestäm strängens största fart.",
         "t": "<p>Mitten av en gitarrsträng svänger harmoniskt med frekvensen 196 Hz. Avståndet mellan strängens vändlägen är 3,00 mm.</p><p>Bestäm strängens största fart.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(f=196\\) Hz. Amplituden är halva avståndet mellan vändlägena: \\(A=1{,}50\\) mm \\(=1{,}50\\cdot10^{-3}\\) m. Sökt: strängens största fart \\(v_{\\max}\\).</p></li><li><p class=\"facit-rubrik\">Vinkelfrekvensen: \\(\\omega=2\\pi f\\)</p><div class=\"facit-matte\">\\[\\omega=2\\pi\\cdot196\\approx1\\,231{,}5\\ \\text{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Största fart: \\(v_{\\max}=A\\omega\\)</p><div class=\"facit-matte\">\\[v_{\\max}=1{,}50\\cdot10^{-3}\\cdot1\\,231{,}5\\approx1{,}85\\ \\text{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}85\\) m/s</p></div>",
-        "ledtrad": "<p>Amplituden är halva avståndet mellan vändlägena.</p>",
+        "ledtrad": "<p>Hur stor är amplituden om avståndet mellan vändlägena är 3,00 mm? Var i svängningen är farten störst?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
@@ -9503,7 +9503,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Energiprincipen.</p>",
+    "ledtrad": "<p>Vilken energi har klossen när den släpps? Hur är energin fördelad i det läge som frågan gäller?</p>",
     "traningsniva": 3,
     "svarEnhet": "m/s",
     "familjNyckel": "svangningar__fjaderoscillatorn"
@@ -10780,7 +10780,7 @@ window.BANK2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckelTidigare": "vagrorelser__superposition",
-    "ledtrad": "<p>Flytta först varje puls enligt dess hastighet och addera därefter elongationerna punkt för punkt.</p>",
+    "ledtrad": "<p>Hur långt har varje puls hunnit vid den angivna tiden? Vad händer med elongationerna där pulserna överlappar?</p>",
     "familjTidigare": [
       "Superposition och stående vågor"
     ],
@@ -11742,7 +11742,7 @@ window.BANK2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckelTidigare": "ljud_horsel__ljudniva_och_decibel",
-    "ledtrad": "<p>När ljudet sprids fritt åt alla håll avtar intensiteten som \\(1/r^2\\). När avståndet ökar används därför nivåminskningen \\(20\\log_{10}(r_2/r_1)\\).</p>",
+    "ledtrad": "<p>Hur många gånger längre bort är den andra punkten? Hur ändras intensiteten då, och vad betyder det i decibel?</p>",
     "miniräknare": true,
     "geogebra": false,
     "traningsniva": 3
@@ -12061,7 +12061,7 @@ window.BANK2 = [
     "svarFormat": "numeriskt",
     "svarEnhet": "m",
     "familjNyckelTidigare": "extrema_frekvenser__ultraljud",
-    "ledtrad": "<p>Ekot går både fram till insekten och tillbaka.</p>",
+    "ledtrad": "<p>Hur lång sträcka har ljudet gått när ekot kommer tillbaka?</p>",
     "omrTidigare": [
       "extrema_frekvenser"
     ],
@@ -12122,7 +12122,7 @@ window.BANK2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckelTidigare": "extrema_frekvenser__ultraljud",
-    "ledtrad": "<p>Ekot har gått både fram till fartyget och tillbaka.</p>",
+    "ledtrad": "<p>Vilken väg har pulsen gått på 0,48 s? Till vilken av frågorna behövs frekvensen?</p>",
     "omrTidigare": [
       "extrema_frekvenser"
     ],
@@ -12155,7 +12155,7 @@ window.BANK2 = [
     "svarFormat": "numeriskt",
     "svarEnhet": "cm",
     "familjNyckelTidigare": "extrema_frekvenser__ultraljud",
-    "ledtrad": "<p>Ekot går både ner till gränsytan och upp igen.</p>",
+    "ledtrad": "<p>Hur många gånger passerar pulsen sträckan mellan givaren och gränsytan?</p>",
     "omrTidigare": [
       "extrema_frekvenser"
     ],
@@ -12895,14 +12895,14 @@ window.BANK2 = [
     "rättSvar": null,
     "tolerans": null,
     "självrättning": false,
-    "ledtrad": "<p>Avgör först om röret är öppet i båda ändar eller slutet i ena. Det bestämmer om längden motsvarar multiplar av \\(\\lambda/2\\) eller udda multiplar av \\(\\lambda/4\\).</p>",
+    "ledtrad": "<p>Är röret öppet i båda ändar eller slutet i den ena? Finns det en nod eller en buk i varje ände, och hur många kvarts våglängder ryms däremellan?</p>",
     "spelDelning": "deluppgifter",
     "spelDelar": [
       {
         "etikett": "a",
         "t": "<p>Figuren visar tre pipor som svänger i de mönster som är inritade. A är öppen i båda ändar. B och C är stängda nedtill och öppna upptill. Ljudhastigheten är 340 m/s.</p><span class=\"fig\"><svg aria-label=\"Tre pipor med analytiska förskjutningsmönster och givna längder\" height=\"280\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" style=\"max-width:100%;height:auto\" viewBox=\"0 0 480 280\" width=\"480\" xmlns=\"http://www.w3.org/2000/svg\"><title>Tre pipor med analytiska förskjutningsmönster och givna längder</title><rect fill=\"white\" height=\"280\" width=\"480\"></rect><line stroke=\"#7b8797\" stroke-width=\"2\" x1=\"56.000\" x2=\"56.000\" y1=\"55.000\" y2=\"220.000\"></line><line stroke=\"#7b8797\" stroke-width=\"2\" x1=\"114.000\" x2=\"114.000\" y1=\"55.000\" y2=\"220.000\"></line><text fill=\"#223047\" font-family=\"Arial, sans-serif\" font-size=\"19\" text-anchor=\"middle\" x=\"85.00\" y=\"30.00\">A</text><g stroke=\"#223047\" stroke-width=\"1.4\"><line x1=\"130.00\" y1=\"55.00\" x2=\"130.00\" y2=\"220.00\"/><line x1=\"125.00\" y1=\"55.00\" x2=\"135.00\" y2=\"55.00\"/><line x1=\"125.00\" y1=\"220.00\" x2=\"135.00\" y2=\"220.00\"/></g><text x=\"156.00\" y=\"137.50\" font-family=\"Arial, sans-serif\" font-size=\"17\" fill=\"#223047\" text-anchor=\"middle\" transform=\"rotate(-90 156.00 137.50)\">0,80 m</text><polyline fill=\"none\" points=\"109.000,220.000 108.988,218.350 108.953,216.700 108.893,215.050 108.811,213.400 108.705,211.750 108.575,210.100 108.422,208.450 108.246,206.800 108.047,205.150 107.825,203.500 107.581,201.850 107.315,200.200 107.026,198.550 106.716,196.900 106.384,195.250 106.031,193.600 105.658,191.950 105.264,190.300 104.850,188.650 104.416,187.000 103.964,185.350 103.492,183.700 103.003,182.050 102.495,180.400 101.971,178.750 101.429,177.100 100.871,175.450 100.298,173.800 99.710,172.150 99.107,170.500 98.490,168.850 97.860,167.200 97.217,165.550 96.562,163.900 95.896,162.250 95.219,160.600 94.532,158.950 93.835,157.300 93.130,155.650 92.416,154.000 91.696,152.350 90.969,150.700 90.235,149.050 89.497,147.400 88.754,145.750 88.008,144.100 87.259,142.450 86.507,140.800 85.754,139.150 85.000,137.500 84.246,135.850 83.493,134.200 82.741,132.550 81.992,130.900 81.246,129.250 80.503,127.600 79.765,125.950 79.031,124.300 78.304,122.650 77.584,121.000 76.870,119.350 76.165,117.700 75.468,116.050 74.781,114.400 74.104,112.750 73.438,111.100 72.783,109.450 72.140,107.800 71.510,106.150 70.893,104.500 70.290,102.850 69.702,101.200 69.129,99.550 68.571,97.900 68.029,96.250 67.505,94.600 66.997,92.950 66.508,91.300 66.036,89.650 65.584,88.000 65.150,86.350 64.736,84.700 64.342,83.050 63.969,81.400 63.616,79.750 63.284,78.100 62.974,76.450 62.685,74.800 62.419,73.150 62.175,71.500 61.953,69.850 61.754,68.200 61.578,66.550 61.425,64.900 61.295,63.250 61.189,61.600 61.107,59.950 61.047,58.300 61.012,56.650 61.000,55.000\" stroke=\"#2867a8\" stroke-width=\"2\"></polyline><polyline fill=\"none\" points=\"61.000,220.000 61.012,218.350 61.047,216.700 61.107,215.050 61.189,213.400 61.295,211.750 61.425,210.100 61.578,208.450 61.754,206.800 61.953,205.150 62.175,203.500 62.419,201.850 62.685,200.200 62.974,198.550 63.284,196.900 63.616,195.250 63.969,193.600 64.342,191.950 64.736,190.300 65.150,188.650 65.584,187.000 66.036,185.350 66.508,183.700 66.997,182.050 67.505,180.400 68.029,178.750 68.571,177.100 69.129,175.450 69.702,173.800 70.290,172.150 70.893,170.500 71.510,168.850 72.140,167.200 72.783,165.550 73.438,163.900 74.104,162.250 74.781,160.600 75.468,158.950 76.165,157.300 76.870,155.650 77.584,154.000 78.304,152.350 79.031,150.700 79.765,149.050 80.503,147.400 81.246,145.750 81.992,144.100 82.741,142.450 83.493,140.800 84.246,139.150 85.000,137.500 85.754,135.850 86.507,134.200 87.259,132.550 88.008,130.900 88.754,129.250 89.497,127.600 90.235,125.950 90.969,124.300 91.696,122.650 92.416,121.000 93.130,119.350 93.835,117.700 94.532,116.050 95.219,114.400 95.896,112.750 96.562,111.100 97.217,109.450 97.860,107.800 98.490,106.150 99.107,104.500 99.710,102.850 100.298,101.200 100.871,99.550 101.429,97.900 101.971,96.250 102.495,94.600 103.003,92.950 103.492,91.300 103.964,89.650 104.416,88.000 104.850,86.350 105.264,84.700 105.658,83.050 106.031,81.400 106.384,79.750 106.716,78.100 107.026,76.450 107.315,74.800 107.581,73.150 107.825,71.500 108.047,69.850 108.246,68.200 108.422,66.550 108.575,64.900 108.705,63.250 108.811,61.600 108.893,59.950 108.953,58.300 108.988,56.650 109.000,55.000\" stroke=\"#2867a8\" stroke-dasharray=\"5 5\" stroke-width=\"2\"></polyline><line stroke=\"#7b8797\" stroke-width=\"2\" x1=\"211.000\" x2=\"211.000\" y1=\"55.000\" y2=\"220.000\"></line><line stroke=\"#7b8797\" stroke-width=\"2\" x1=\"269.000\" x2=\"269.000\" y1=\"55.000\" y2=\"220.000\"></line><text fill=\"#223047\" font-family=\"Arial, sans-serif\" font-size=\"19\" text-anchor=\"middle\" x=\"240.00\" y=\"30.00\">B</text><g stroke=\"#223047\" stroke-width=\"1.4\"><line x1=\"285.00\" y1=\"55.00\" x2=\"285.00\" y2=\"220.00\"/><line x1=\"280.00\" y1=\"55.00\" x2=\"290.00\" y2=\"55.00\"/><line x1=\"280.00\" y1=\"220.00\" x2=\"290.00\" y2=\"220.00\"/></g><text x=\"311.00\" y=\"137.50\" font-family=\"Arial, sans-serif\" font-size=\"17\" fill=\"#223047\" text-anchor=\"middle\" transform=\"rotate(-90 311.00 137.50)\">0,60 m</text><line stroke=\"#223047\" stroke-width=\"4\" x1=\"211.000\" x2=\"269.000\" y1=\"220.000\" y2=\"220.000\"></line><polyline fill=\"none\" points=\"240.000,220.000 241.131,218.350 242.259,216.700 243.382,215.050 244.497,213.400 245.603,211.750 246.696,210.100 247.774,208.450 248.835,206.800 249.876,205.150 250.896,203.500 251.891,201.850 252.860,200.200 253.800,198.550 254.710,196.900 255.587,195.250 256.429,193.600 257.235,191.950 258.003,190.300 258.730,188.650 259.416,187.000 260.059,185.350 260.658,183.700 261.210,182.050 261.716,180.400 262.173,178.750 262.581,177.100 262.939,175.450 263.246,173.800 263.501,172.150 263.705,170.500 263.855,168.850 263.953,167.200 263.997,165.550 263.988,163.900 263.926,162.250 263.811,160.600 263.643,158.950 263.422,157.300 263.149,155.650 262.825,154.000 262.451,152.350 262.026,150.700 261.553,149.050 261.031,147.400 260.463,145.750 259.850,144.100 259.192,142.450 258.492,140.800 257.751,139.150 256.971,137.500 256.152,135.850 255.298,134.200 254.410,132.550 253.490,130.900 252.540,129.250 251.562,127.600 250.559,125.950 249.532,124.300 248.483,122.650 247.416,121.000 246.333,119.350 245.235,117.700 244.126,116.050 243.008,114.400 241.883,112.750 240.754,111.100 239.623,109.450 238.493,107.800 237.366,106.150 236.246,104.500 235.133,102.850 234.031,101.200 232.943,99.550 231.870,97.900 230.816,96.250 229.781,94.600 228.770,92.950 227.783,91.300 226.823,89.650 225.893,88.000 224.994,86.350 224.129,84.700 223.298,83.050 222.505,81.400 221.750,79.750 221.036,78.100 220.364,76.450 219.736,74.800 219.153,73.150 218.616,71.500 218.126,69.850 217.685,68.200 217.294,66.550 216.953,64.900 216.663,63.250 216.425,61.600 216.239,59.950 216.107,58.300 216.027,56.650 216.000,55.000\" stroke=\"#2867a8\" stroke-width=\"2\"></polyline><polyline fill=\"none\" points=\"240.000,220.000 238.869,218.350 237.741,216.700 236.618,215.050 235.503,213.400 234.397,211.750 233.304,210.100 232.226,208.450 231.165,206.800 230.124,205.150 229.104,203.500 228.109,201.850 227.140,200.200 226.200,198.550 225.290,196.900 224.413,195.250 223.571,193.600 222.765,191.950 221.997,190.300 221.270,188.650 220.584,187.000 219.941,185.350 219.342,183.700 218.790,182.050 218.284,180.400 217.827,178.750 217.419,177.100 217.061,175.450 216.754,173.800 216.499,172.150 216.295,170.500 216.145,168.850 216.047,167.200 216.003,165.550 216.012,163.900 216.074,162.250 216.189,160.600 216.357,158.950 216.578,157.300 216.851,155.650 217.175,154.000 217.549,152.350 217.974,150.700 218.447,149.050 218.969,147.400 219.537,145.750 220.150,144.100 220.808,142.450 221.508,140.800 222.249,139.150 223.029,137.500 223.848,135.850 224.702,134.200 225.590,132.550 226.510,130.900 227.460,129.250 228.438,127.600 229.441,125.950 230.468,124.300 231.517,122.650 232.584,121.000 233.667,119.350 234.765,117.700 235.874,116.050 236.992,114.400 238.117,112.750 239.246,111.100 240.377,109.450 241.507,107.800 242.634,106.150 243.754,104.500 244.867,102.850 245.969,101.200 247.057,99.550 248.130,97.900 249.184,96.250 250.219,94.600 251.230,92.950 252.217,91.300 253.177,89.650 254.107,88.000 255.006,86.350 255.871,84.700 256.702,83.050 257.495,81.400 258.250,79.750 258.964,78.100 259.636,76.450 260.264,74.800 260.847,73.150 261.384,71.500 261.874,69.850 262.315,68.200 262.706,66.550 263.047,64.900 263.337,63.250 263.575,61.600 263.761,59.950 263.893,58.300 263.973,56.650 264.000,55.000\" stroke=\"#2867a8\" stroke-dasharray=\"5 5\" stroke-width=\"2\"></polyline><line stroke=\"#7b8797\" stroke-width=\"2\" x1=\"366.000\" x2=\"366.000\" y1=\"55.000\" y2=\"220.000\"></line><line stroke=\"#7b8797\" stroke-width=\"2\" x1=\"424.000\" x2=\"424.000\" y1=\"55.000\" y2=\"220.000\"></line><text fill=\"#223047\" font-family=\"Arial, sans-serif\" font-size=\"19\" text-anchor=\"middle\" x=\"395.00\" y=\"30.00\">C</text><g stroke=\"#223047\" stroke-width=\"1.4\"><line x1=\"440.00\" y1=\"55.00\" x2=\"440.00\" y2=\"220.00\"/><line x1=\"435.00\" y1=\"55.00\" x2=\"445.00\" y2=\"55.00\"/><line x1=\"435.00\" y1=\"220.00\" x2=\"445.00\" y2=\"220.00\"/></g><text x=\"466.00\" y=\"137.50\" font-family=\"Arial, sans-serif\" font-size=\"17\" fill=\"#223047\" text-anchor=\"middle\" transform=\"rotate(-90 466.00 137.50)\">0,45 m</text><line stroke=\"#223047\" stroke-width=\"4\" x1=\"366.000\" x2=\"424.000\" y1=\"220.000\" y2=\"220.000\"></line><polyline fill=\"none\" points=\"395.000,220.000 395.377,218.350 395.754,216.700 396.131,215.050 396.507,213.400 396.883,211.750 397.259,210.100 397.634,208.450 398.008,206.800 398.382,205.150 398.754,203.500 399.126,201.850 399.497,200.200 399.867,198.550 400.235,196.900 400.603,195.250 400.969,193.600 401.333,191.950 401.696,190.300 402.057,188.650 402.416,187.000 402.774,185.350 403.130,183.700 403.483,182.050 403.835,180.400 404.184,178.750 404.532,177.100 404.876,175.450 405.219,173.800 405.559,172.150 405.896,170.500 406.230,168.850 406.562,167.200 406.891,165.550 407.217,163.900 407.540,162.250 407.860,160.600 408.177,158.950 408.490,157.300 408.800,155.650 409.107,154.000 409.410,152.350 409.710,150.700 410.006,149.050 410.298,147.400 410.587,145.750 410.871,144.100 411.152,142.450 411.429,140.800 411.702,139.150 411.971,137.500 412.235,135.850 412.495,134.200 412.751,132.550 413.003,130.900 413.250,129.250 413.492,127.600 413.730,125.950 413.964,124.300 414.192,122.650 414.416,121.000 414.636,119.350 414.850,117.700 415.059,116.050 415.264,114.400 415.463,112.750 415.658,111.100 415.847,109.450 416.031,107.800 416.210,106.150 416.384,104.500 416.553,102.850 416.716,101.200 416.874,99.550 417.026,97.900 417.173,96.250 417.315,94.600 417.451,92.950 417.581,91.300 417.706,89.650 417.825,88.000 417.939,86.350 418.047,84.700 418.149,83.050 418.246,81.400 418.337,79.750 418.422,78.100 418.501,76.450 418.575,74.800 418.643,73.150 418.705,71.500 418.761,69.850 418.811,68.200 418.855,66.550 418.893,64.900 418.926,63.250 418.953,61.600 418.973,59.950 418.988,58.300 418.997,56.650 419.000,55.000\" stroke=\"#2867a8\" stroke-width=\"2\"></polyline><polyline fill=\"none\" points=\"395.000,220.000 394.623,218.350 394.246,216.700 393.869,215.050 393.493,213.400 393.117,211.750 392.741,210.100 392.366,208.450 391.992,206.800 391.618,205.150 391.246,203.500 390.874,201.850 390.503,200.200 390.133,198.550 389.765,196.900 389.397,195.250 389.031,193.600 388.667,191.950 388.304,190.300 387.943,188.650 387.584,187.000 387.226,185.350 386.870,183.700 386.517,182.050 386.165,180.400 385.816,178.750 385.468,177.100 385.124,175.450 384.781,173.800 384.441,172.150 384.104,170.500 383.770,168.850 383.438,167.200 383.109,165.550 382.783,163.900 382.460,162.250 382.140,160.600 381.823,158.950 381.510,157.300 381.200,155.650 380.893,154.000 380.590,152.350 380.290,150.700 379.994,149.050 379.702,147.400 379.413,145.750 379.129,144.100 378.848,142.450 378.571,140.800 378.298,139.150 378.029,137.500 377.765,135.850 377.505,134.200 377.249,132.550 376.997,130.900 376.750,129.250 376.508,127.600 376.270,125.950 376.036,124.300 375.808,122.650 375.584,121.000 375.364,119.350 375.150,117.700 374.941,116.050 374.736,114.400 374.537,112.750 374.342,111.100 374.153,109.450 373.969,107.800 373.790,106.150 373.616,104.500 373.447,102.850 373.284,101.200 373.126,99.550 372.974,97.900 372.827,96.250 372.685,94.600 372.549,92.950 372.419,91.300 372.294,89.650 372.175,88.000 372.061,86.350 371.953,84.700 371.851,83.050 371.754,81.400 371.663,79.750 371.578,78.100 371.499,76.450 371.425,74.800 371.357,73.150 371.295,71.500 371.239,69.850 371.189,68.200 371.145,66.550 371.107,64.900 371.074,63.250 371.047,61.600 371.027,59.950 371.012,58.300 371.003,56.650 371.000,55.000\" stroke=\"#2867a8\" stroke-dasharray=\"5 5\" stroke-width=\"2\"></polyline></svg></span><div class=\"spel-en-del\"><p>Bestäm frekvensen för tonen från varje pipa.</p></div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vågformeln: \\(f=v/\\lambda\\)</p><p>En öppen ände ger en buk i luftpartiklarnas rörelse, en stängd ände ger en nod. Avläs hur stor del av en våglängd som ryms i varje pipa.</p></li><li><p class=\"facit-rubrik\">Pipa A: \\(L=\\lambda_A/2\\)</p><p>A har en buk i varje ände och en nod i mitten: en halv våglängd ryms i 0,80 m.</p><div class=\"facit-matte\">\\[\\begin{aligned}\\lambda_A&=2\\cdot0{,}80=1{,}60\\ \\mathrm m\\\\f_A&=340/1{,}60=212{,}5\\ \\mathrm{Hz}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Pipa B: \\(L=3\\lambda_B/4\\)</p><p>Från noden längst ned till buken överst ryms tre fjärdedels våglängd i 0,60 m.</p><div class=\"facit-matte\">\\[\\begin{aligned}\\lambda_B&=4\\cdot0{,}60/3=0{,}80\\ \\mathrm m\\\\f_B&=340/0{,}80=425\\ \\mathrm{Hz}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Pipa C: \\(L=\\lambda_C/4\\)</p><p>C har en nod nedtill och en buk upptill: en fjärdedels våglängd ryms i 0,45 m.</p><div class=\"facit-matte\">\\[\\begin{aligned}\\lambda_C&=4\\cdot0{,}45=1{,}80\\ \\mathrm m\\\\f_C&=340/1{,}80\\approx188{,}9\\ \\mathrm{Hz}\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A: cirka 213 Hz. B: 425 Hz. C: cirka 189 Hz.</p></div>",
-        "ledtrad": "<p>Avgör först om röret är öppet i båda ändar eller slutet i ena. Det bestämmer om längden motsvarar multiplar av \\(\\lambda/2\\) eller udda multiplar av \\(\\lambda/4\\).</p>",
+        "ledtrad": "<p>Är röret öppet i båda ändar eller slutet i den ena? Finns det en nod eller en buk i varje ände, och hur många kvarts våglängder ryms däremellan?</p>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 3
@@ -12911,7 +12911,7 @@ window.BANK2 = [
         "etikett": "b",
         "t": "<p>Figuren visar tre pipor som svänger i de mönster som är inritade. A är öppen i båda ändar. B och C är stängda nedtill och öppna upptill. Ljudhastigheten är 340 m/s.</p><span class=\"fig\"><svg aria-label=\"Tre pipor med analytiska förskjutningsmönster och givna längder\" height=\"280\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" style=\"max-width:100%;height:auto\" viewBox=\"0 0 480 280\" width=\"480\" xmlns=\"http://www.w3.org/2000/svg\"><title>Tre pipor med analytiska förskjutningsmönster och givna längder</title><rect fill=\"white\" height=\"280\" width=\"480\"></rect><line stroke=\"#7b8797\" stroke-width=\"2\" x1=\"56.000\" x2=\"56.000\" y1=\"55.000\" y2=\"220.000\"></line><line stroke=\"#7b8797\" stroke-width=\"2\" x1=\"114.000\" x2=\"114.000\" y1=\"55.000\" y2=\"220.000\"></line><text fill=\"#223047\" font-family=\"Arial, sans-serif\" font-size=\"19\" text-anchor=\"middle\" x=\"85.00\" y=\"30.00\">A</text><g stroke=\"#223047\" stroke-width=\"1.4\"><line x1=\"130.00\" y1=\"55.00\" x2=\"130.00\" y2=\"220.00\"/><line x1=\"125.00\" y1=\"55.00\" x2=\"135.00\" y2=\"55.00\"/><line x1=\"125.00\" y1=\"220.00\" x2=\"135.00\" y2=\"220.00\"/></g><text x=\"156.00\" y=\"137.50\" font-family=\"Arial, sans-serif\" font-size=\"17\" fill=\"#223047\" text-anchor=\"middle\" transform=\"rotate(-90 156.00 137.50)\">0,80 m</text><polyline fill=\"none\" points=\"109.000,220.000 108.988,218.350 108.953,216.700 108.893,215.050 108.811,213.400 108.705,211.750 108.575,210.100 108.422,208.450 108.246,206.800 108.047,205.150 107.825,203.500 107.581,201.850 107.315,200.200 107.026,198.550 106.716,196.900 106.384,195.250 106.031,193.600 105.658,191.950 105.264,190.300 104.850,188.650 104.416,187.000 103.964,185.350 103.492,183.700 103.003,182.050 102.495,180.400 101.971,178.750 101.429,177.100 100.871,175.450 100.298,173.800 99.710,172.150 99.107,170.500 98.490,168.850 97.860,167.200 97.217,165.550 96.562,163.900 95.896,162.250 95.219,160.600 94.532,158.950 93.835,157.300 93.130,155.650 92.416,154.000 91.696,152.350 90.969,150.700 90.235,149.050 89.497,147.400 88.754,145.750 88.008,144.100 87.259,142.450 86.507,140.800 85.754,139.150 85.000,137.500 84.246,135.850 83.493,134.200 82.741,132.550 81.992,130.900 81.246,129.250 80.503,127.600 79.765,125.950 79.031,124.300 78.304,122.650 77.584,121.000 76.870,119.350 76.165,117.700 75.468,116.050 74.781,114.400 74.104,112.750 73.438,111.100 72.783,109.450 72.140,107.800 71.510,106.150 70.893,104.500 70.290,102.850 69.702,101.200 69.129,99.550 68.571,97.900 68.029,96.250 67.505,94.600 66.997,92.950 66.508,91.300 66.036,89.650 65.584,88.000 65.150,86.350 64.736,84.700 64.342,83.050 63.969,81.400 63.616,79.750 63.284,78.100 62.974,76.450 62.685,74.800 62.419,73.150 62.175,71.500 61.953,69.850 61.754,68.200 61.578,66.550 61.425,64.900 61.295,63.250 61.189,61.600 61.107,59.950 61.047,58.300 61.012,56.650 61.000,55.000\" stroke=\"#2867a8\" stroke-width=\"2\"></polyline><polyline fill=\"none\" points=\"61.000,220.000 61.012,218.350 61.047,216.700 61.107,215.050 61.189,213.400 61.295,211.750 61.425,210.100 61.578,208.450 61.754,206.800 61.953,205.150 62.175,203.500 62.419,201.850 62.685,200.200 62.974,198.550 63.284,196.900 63.616,195.250 63.969,193.600 64.342,191.950 64.736,190.300 65.150,188.650 65.584,187.000 66.036,185.350 66.508,183.700 66.997,182.050 67.505,180.400 68.029,178.750 68.571,177.100 69.129,175.450 69.702,173.800 70.290,172.150 70.893,170.500 71.510,168.850 72.140,167.200 72.783,165.550 73.438,163.900 74.104,162.250 74.781,160.600 75.468,158.950 76.165,157.300 76.870,155.650 77.584,154.000 78.304,152.350 79.031,150.700 79.765,149.050 80.503,147.400 81.246,145.750 81.992,144.100 82.741,142.450 83.493,140.800 84.246,139.150 85.000,137.500 85.754,135.850 86.507,134.200 87.259,132.550 88.008,130.900 88.754,129.250 89.497,127.600 90.235,125.950 90.969,124.300 91.696,122.650 92.416,121.000 93.130,119.350 93.835,117.700 94.532,116.050 95.219,114.400 95.896,112.750 96.562,111.100 97.217,109.450 97.860,107.800 98.490,106.150 99.107,104.500 99.710,102.850 100.298,101.200 100.871,99.550 101.429,97.900 101.971,96.250 102.495,94.600 103.003,92.950 103.492,91.300 103.964,89.650 104.416,88.000 104.850,86.350 105.264,84.700 105.658,83.050 106.031,81.400 106.384,79.750 106.716,78.100 107.026,76.450 107.315,74.800 107.581,73.150 107.825,71.500 108.047,69.850 108.246,68.200 108.422,66.550 108.575,64.900 108.705,63.250 108.811,61.600 108.893,59.950 108.953,58.300 108.988,56.650 109.000,55.000\" stroke=\"#2867a8\" stroke-dasharray=\"5 5\" stroke-width=\"2\"></polyline><line stroke=\"#7b8797\" stroke-width=\"2\" x1=\"211.000\" x2=\"211.000\" y1=\"55.000\" y2=\"220.000\"></line><line stroke=\"#7b8797\" stroke-width=\"2\" x1=\"269.000\" x2=\"269.000\" y1=\"55.000\" y2=\"220.000\"></line><text fill=\"#223047\" font-family=\"Arial, sans-serif\" font-size=\"19\" text-anchor=\"middle\" x=\"240.00\" y=\"30.00\">B</text><g stroke=\"#223047\" stroke-width=\"1.4\"><line x1=\"285.00\" y1=\"55.00\" x2=\"285.00\" y2=\"220.00\"/><line x1=\"280.00\" y1=\"55.00\" x2=\"290.00\" y2=\"55.00\"/><line x1=\"280.00\" y1=\"220.00\" x2=\"290.00\" y2=\"220.00\"/></g><text x=\"311.00\" y=\"137.50\" font-family=\"Arial, sans-serif\" font-size=\"17\" fill=\"#223047\" text-anchor=\"middle\" transform=\"rotate(-90 311.00 137.50)\">0,60 m</text><line stroke=\"#223047\" stroke-width=\"4\" x1=\"211.000\" x2=\"269.000\" y1=\"220.000\" y2=\"220.000\"></line><polyline fill=\"none\" points=\"240.000,220.000 241.131,218.350 242.259,216.700 243.382,215.050 244.497,213.400 245.603,211.750 246.696,210.100 247.774,208.450 248.835,206.800 249.876,205.150 250.896,203.500 251.891,201.850 252.860,200.200 253.800,198.550 254.710,196.900 255.587,195.250 256.429,193.600 257.235,191.950 258.003,190.300 258.730,188.650 259.416,187.000 260.059,185.350 260.658,183.700 261.210,182.050 261.716,180.400 262.173,178.750 262.581,177.100 262.939,175.450 263.246,173.800 263.501,172.150 263.705,170.500 263.855,168.850 263.953,167.200 263.997,165.550 263.988,163.900 263.926,162.250 263.811,160.600 263.643,158.950 263.422,157.300 263.149,155.650 262.825,154.000 262.451,152.350 262.026,150.700 261.553,149.050 261.031,147.400 260.463,145.750 259.850,144.100 259.192,142.450 258.492,140.800 257.751,139.150 256.971,137.500 256.152,135.850 255.298,134.200 254.410,132.550 253.490,130.900 252.540,129.250 251.562,127.600 250.559,125.950 249.532,124.300 248.483,122.650 247.416,121.000 246.333,119.350 245.235,117.700 244.126,116.050 243.008,114.400 241.883,112.750 240.754,111.100 239.623,109.450 238.493,107.800 237.366,106.150 236.246,104.500 235.133,102.850 234.031,101.200 232.943,99.550 231.870,97.900 230.816,96.250 229.781,94.600 228.770,92.950 227.783,91.300 226.823,89.650 225.893,88.000 224.994,86.350 224.129,84.700 223.298,83.050 222.505,81.400 221.750,79.750 221.036,78.100 220.364,76.450 219.736,74.800 219.153,73.150 218.616,71.500 218.126,69.850 217.685,68.200 217.294,66.550 216.953,64.900 216.663,63.250 216.425,61.600 216.239,59.950 216.107,58.300 216.027,56.650 216.000,55.000\" stroke=\"#2867a8\" stroke-width=\"2\"></polyline><polyline fill=\"none\" points=\"240.000,220.000 238.869,218.350 237.741,216.700 236.618,215.050 235.503,213.400 234.397,211.750 233.304,210.100 232.226,208.450 231.165,206.800 230.124,205.150 229.104,203.500 228.109,201.850 227.140,200.200 226.200,198.550 225.290,196.900 224.413,195.250 223.571,193.600 222.765,191.950 221.997,190.300 221.270,188.650 220.584,187.000 219.941,185.350 219.342,183.700 218.790,182.050 218.284,180.400 217.827,178.750 217.419,177.100 217.061,175.450 216.754,173.800 216.499,172.150 216.295,170.500 216.145,168.850 216.047,167.200 216.003,165.550 216.012,163.900 216.074,162.250 216.189,160.600 216.357,158.950 216.578,157.300 216.851,155.650 217.175,154.000 217.549,152.350 217.974,150.700 218.447,149.050 218.969,147.400 219.537,145.750 220.150,144.100 220.808,142.450 221.508,140.800 222.249,139.150 223.029,137.500 223.848,135.850 224.702,134.200 225.590,132.550 226.510,130.900 227.460,129.250 228.438,127.600 229.441,125.950 230.468,124.300 231.517,122.650 232.584,121.000 233.667,119.350 234.765,117.700 235.874,116.050 236.992,114.400 238.117,112.750 239.246,111.100 240.377,109.450 241.507,107.800 242.634,106.150 243.754,104.500 244.867,102.850 245.969,101.200 247.057,99.550 248.130,97.900 249.184,96.250 250.219,94.600 251.230,92.950 252.217,91.300 253.177,89.650 254.107,88.000 255.006,86.350 255.871,84.700 256.702,83.050 257.495,81.400 258.250,79.750 258.964,78.100 259.636,76.450 260.264,74.800 260.847,73.150 261.384,71.500 261.874,69.850 262.315,68.200 262.706,66.550 263.047,64.900 263.337,63.250 263.575,61.600 263.761,59.950 263.893,58.300 263.973,56.650 264.000,55.000\" stroke=\"#2867a8\" stroke-dasharray=\"5 5\" stroke-width=\"2\"></polyline><line stroke=\"#7b8797\" stroke-width=\"2\" x1=\"366.000\" x2=\"366.000\" y1=\"55.000\" y2=\"220.000\"></line><line stroke=\"#7b8797\" stroke-width=\"2\" x1=\"424.000\" x2=\"424.000\" y1=\"55.000\" y2=\"220.000\"></line><text fill=\"#223047\" font-family=\"Arial, sans-serif\" font-size=\"19\" text-anchor=\"middle\" x=\"395.00\" y=\"30.00\">C</text><g stroke=\"#223047\" stroke-width=\"1.4\"><line x1=\"440.00\" y1=\"55.00\" x2=\"440.00\" y2=\"220.00\"/><line x1=\"435.00\" y1=\"55.00\" x2=\"445.00\" y2=\"55.00\"/><line x1=\"435.00\" y1=\"220.00\" x2=\"445.00\" y2=\"220.00\"/></g><text x=\"466.00\" y=\"137.50\" font-family=\"Arial, sans-serif\" font-size=\"17\" fill=\"#223047\" text-anchor=\"middle\" transform=\"rotate(-90 466.00 137.50)\">0,45 m</text><line stroke=\"#223047\" stroke-width=\"4\" x1=\"366.000\" x2=\"424.000\" y1=\"220.000\" y2=\"220.000\"></line><polyline fill=\"none\" points=\"395.000,220.000 395.377,218.350 395.754,216.700 396.131,215.050 396.507,213.400 396.883,211.750 397.259,210.100 397.634,208.450 398.008,206.800 398.382,205.150 398.754,203.500 399.126,201.850 399.497,200.200 399.867,198.550 400.235,196.900 400.603,195.250 400.969,193.600 401.333,191.950 401.696,190.300 402.057,188.650 402.416,187.000 402.774,185.350 403.130,183.700 403.483,182.050 403.835,180.400 404.184,178.750 404.532,177.100 404.876,175.450 405.219,173.800 405.559,172.150 405.896,170.500 406.230,168.850 406.562,167.200 406.891,165.550 407.217,163.900 407.540,162.250 407.860,160.600 408.177,158.950 408.490,157.300 408.800,155.650 409.107,154.000 409.410,152.350 409.710,150.700 410.006,149.050 410.298,147.400 410.587,145.750 410.871,144.100 411.152,142.450 411.429,140.800 411.702,139.150 411.971,137.500 412.235,135.850 412.495,134.200 412.751,132.550 413.003,130.900 413.250,129.250 413.492,127.600 413.730,125.950 413.964,124.300 414.192,122.650 414.416,121.000 414.636,119.350 414.850,117.700 415.059,116.050 415.264,114.400 415.463,112.750 415.658,111.100 415.847,109.450 416.031,107.800 416.210,106.150 416.384,104.500 416.553,102.850 416.716,101.200 416.874,99.550 417.026,97.900 417.173,96.250 417.315,94.600 417.451,92.950 417.581,91.300 417.706,89.650 417.825,88.000 417.939,86.350 418.047,84.700 418.149,83.050 418.246,81.400 418.337,79.750 418.422,78.100 418.501,76.450 418.575,74.800 418.643,73.150 418.705,71.500 418.761,69.850 418.811,68.200 418.855,66.550 418.893,64.900 418.926,63.250 418.953,61.600 418.973,59.950 418.988,58.300 418.997,56.650 419.000,55.000\" stroke=\"#2867a8\" stroke-width=\"2\"></polyline><polyline fill=\"none\" points=\"395.000,220.000 394.623,218.350 394.246,216.700 393.869,215.050 393.493,213.400 393.117,211.750 392.741,210.100 392.366,208.450 391.992,206.800 391.618,205.150 391.246,203.500 390.874,201.850 390.503,200.200 390.133,198.550 389.765,196.900 389.397,195.250 389.031,193.600 388.667,191.950 388.304,190.300 387.943,188.650 387.584,187.000 387.226,185.350 386.870,183.700 386.517,182.050 386.165,180.400 385.816,178.750 385.468,177.100 385.124,175.450 384.781,173.800 384.441,172.150 384.104,170.500 383.770,168.850 383.438,167.200 383.109,165.550 382.783,163.900 382.460,162.250 382.140,160.600 381.823,158.950 381.510,157.300 381.200,155.650 380.893,154.000 380.590,152.350 380.290,150.700 379.994,149.050 379.702,147.400 379.413,145.750 379.129,144.100 378.848,142.450 378.571,140.800 378.298,139.150 378.029,137.500 377.765,135.850 377.505,134.200 377.249,132.550 376.997,130.900 376.750,129.250 376.508,127.600 376.270,125.950 376.036,124.300 375.808,122.650 375.584,121.000 375.364,119.350 375.150,117.700 374.941,116.050 374.736,114.400 374.537,112.750 374.342,111.100 374.153,109.450 373.969,107.800 373.790,106.150 373.616,104.500 373.447,102.850 373.284,101.200 373.126,99.550 372.974,97.900 372.827,96.250 372.685,94.600 372.549,92.950 372.419,91.300 372.294,89.650 372.175,88.000 372.061,86.350 371.953,84.700 371.851,83.050 371.754,81.400 371.663,79.750 371.578,78.100 371.499,76.450 371.425,74.800 371.357,73.150 371.295,71.500 371.239,69.850 371.189,68.200 371.145,66.550 371.107,64.900 371.074,63.250 371.047,61.600 371.027,59.950 371.012,58.300 371.003,56.650 371.000,55.000\" stroke=\"#2867a8\" stroke-dasharray=\"5 5\" stroke-width=\"2\"></polyline></svg></span><div class=\"spel-en-del\"><p>Vilka två toner ligger närmast varandra i frekvens?</p></div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna frekvenserna med \\(f=v/\\lambda\\)</p><p>Mönstren i figuren ger \\(\\lambda_A=2\\cdot0,80=1,60\\) m, \\(\\lambda_B=4\\cdot0,60/3=0,80\\) m och \\(\\lambda_C=4\\cdot0,45=1,80\\) m.</p><div class=\"facit-matte\">\\[\\begin{aligned}f_A&=212{,}5\\ \\mathrm{Hz}\\\\f_B&=425\\ \\mathrm{Hz}\\\\f_C&\\approx188{,}9\\ \\mathrm{Hz}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Jämför skillnaderna: \\(\\Delta f=|f_i-f_j|\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}|f_A-f_C|&\\approx23{,}6\\ \\mathrm{Hz}\\\\|f_B-f_A|&=212{,}5\\ \\mathrm{Hz}\\\\|f_B-f_C|&\\approx236{,}1\\ \\mathrm{Hz}\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A och C ligger närmast varandra, med cirka 24 Hz skillnad.</p></div>",
-        "ledtrad": "<p>Avgör först om röret är öppet i båda ändar eller slutet i ena. Det bestämmer om längden motsvarar multiplar av \\(\\lambda/2\\) eller udda multiplar av \\(\\lambda/4\\).</p>",
+        "ledtrad": "<p>Är röret öppet i båda ändar eller slutet i den ena? Finns det en nod eller en buk i varje ände, och hur många kvarts våglängder ryms däremellan?</p>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 3
@@ -14979,7 +14979,7 @@ window.BANK2 = [
     "familjTidigare": [
       "Magnetfält och magnetisk kraft"
     ],
-    "ledtrad": "<p>Den magnetiska kraften på staven ska vara lika stor som tyngdkraften.</p>",
+    "ledtrad": "<p>Vilka två krafter verkar på staven? Vad gäller för krafterna när staven precis hålls uppe?</p>",
     "svarVardesiffror": 2,
     "svarTabell": {
       "0": [
@@ -17057,7 +17057,7 @@ window.BANK2 = [
     "rättSvar": null,
     "tolerans": null,
     "självrättning": false,
-    "ledtrad": "<p>Följ strömmen runt spolen med höger hand. Fingrarna följer strömmen och tummen pekar mot spolens nordpol och fältets riktning inne i spolen.</p>",
+    "ledtrad": "<p>Åt vilket håll går strömmen på spolens framsida? Vilken ände av spolen blir då nordpol enligt högerhandsregeln?</p>",
     "omrTidigare": [
       "magnetism"
     ],
@@ -18032,7 +18032,7 @@ window.BANK2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "svarEnhet": "µT",
-    "ledtrad": "<p>Mät avståndet från ledarens mitt och räkna om det till meter innan du sätter in värdena.</p>",
+    "ledtrad": "<p>Varifrån mäts avståndet till en ledare? Vilken enhet ska avståndet ha i sambandet?</p>",
     "omrTidigare": [
       "magnetism"
     ],
@@ -19300,7 +19300,7 @@ window.BANK2 = [
     "rättSvar": null,
     "tolerans": null,
     "självrättning": true,
-    "ledtrad": "<p>Börja med höger tumme längs strömpilen. Vrid sedan handen så att fingrarna pekar mot dig.</p>",
+    "ledtrad": "<p>Åt vilket håll ska tummen peka, och åt vilket håll ska fingrarna peka när fältet går ut ur pappret?</p>",
     "familjTidigare": [
       "Riktningsfrågor: kraft på ledare i magnetfält"
     ],
@@ -26572,7 +26572,7 @@ window.BANK2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "svarEnhet": "c",
-    "ledtrad": "<p>Lös ut fartkvoten ur gammaformeln. Svaret ska vara en andel av c.</p>",
+    "ledtrad": "<p>Vilken storhet i gammafaktorn är okänd? Hur får du bort bråket och rottecknet?</p>",
     "familjTidigare": [
       "Tidsdilatation och egentid"
     ],
@@ -26601,7 +26601,7 @@ window.BANK2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "svarEnhet": "h",
-    "ledtrad": "<p>Sömnen sker på en och samma plats i astronautens referenssystem, så \\(6{,}0\\ \\mathrm h\\) är egentiden \\(\\Delta\\tau\\).</p>",
+    "ledtrad": "<p>I vilket system börjar och slutar sömnen på samma plats? Vilken av tiderna är då egentiden?</p>",
     "miniräknare": true,
     "geogebra": false,
     "traningsniva": 1
@@ -26624,7 +26624,7 @@ window.BANK2 = [
     "rättSvar": null,
     "tolerans": null,
     "självrättning": false,
-    "ledtrad": "<p>Laboratoriets livslängd är dilaterad. Livslängden i partikelns vilosystem är egentiden.</p>",
+    "ledtrad": "<p>I vilket system mäts egentiden, i laboratoriet eller i partikelns vilosystem? Ska svaret bli större eller mindre än den givna tiden?</p>",
     "miniräknare": true,
     "geogebra": false,
     "traningsniva": 2
@@ -26649,7 +26649,7 @@ window.BANK2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "svarEnhet": "c",
-    "ledtrad": "<p>Kvoten mellan den uppmätta tiden och egentiden ger Lorentzfaktorn.</p>",
+    "ledtrad": "<p>Vilken av de två tiderna är egentiden? Vad säger kvoten mellan tiderna om gammafaktorn?</p>",
     "familjTidigare": [
       "Tidsdilatation och egentid"
     ],
@@ -26676,7 +26676,7 @@ window.BANK2 = [
     "rättSvar": null,
     "tolerans": null,
     "självrättning": false,
-    "ledtrad": "<p>Pelles klocka mäter egentiden eftersom läsningen sker på samma plats i skeppet.</p>",
+    "ledtrad": "<p>Vem mäter egentiden, Pelle eller en person på jorden? Vem av dem får den längre tiden?</p>",
     "miniräknare": true,
     "geogebra": false,
     "traningsniva": 1
@@ -26730,7 +26730,7 @@ window.BANK2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "svarEnhet": "h",
-    "ledtrad": "<p>Händelserna sker på samma plats på jorden, så jordens tidsintervall \\(\\Delta\\tau\\) är egentiden. Bestäm den först ur klingonernas mätning.</p>",
+    "ledtrad": "<p>På vilken plats sker de två händelserna, och vem mäter därför egentiden? Hur får du fram den ur klingonernas mätning?</p>",
     "miniräknare": true,
     "geogebra": false,
     "traningsniva": 3
@@ -26756,7 +26756,7 @@ window.BANK2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "svarEnhet": "m",
-    "ledtrad": "<p>Den längd du mäter är kontraherad. Skeppets vilolängd \\(L_0\\) är längden i skeppets eget system.</p>",
+    "ledtrad": "<p>Är skeppet i vila eller i rörelse när du mäter längden? Ska vilolängden bli större eller mindre än 41,2 m?</p>",
     "miniräknare": true,
     "geogebra": false,
     "traningsniva": 1
@@ -26782,7 +26782,7 @@ window.BANK2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "svarEnhet": "ljusår",
-    "ledtrad": "<p>Jorden och stjärnan är i vila relativt varandra, så \\(135\\) ljusår är vilolängden.</p>",
+    "ledtrad": "<p>I vilket referenssystem är avståndet 135 ljusår uppmätt? Hur rör sig jorden och stjärnan sett från rymdskeppet?</p>",
     "svarTabell": [
       [
         34.222247801738206
@@ -26812,7 +26812,7 @@ window.BANK2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "svarEnhet": "c",
-    "ledtrad": "<p>Längdkontraktionen ger först Lorentzfaktorn. Egenlängden mäts i föremålets vilosystem.</p>",
+    "ledtrad": "<p>Vilken av längderna är vilolängden? Vad säger kvoten mellan dem om gammafaktorn?</p>",
     "miniräknare": true,
     "geogebra": false,
     "traningsniva": 2
@@ -26837,7 +26837,7 @@ window.BANK2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "svarEnhet": "c",
-    "ledtrad": "<p>Linjalens vilolängd är \\(1{,}00\\ \\mathrm m\\), medan den observerade längden är kontraherad.</p>",
+    "ledtrad": "<p>Vilken längd är linjalens vilolängd, och vilken är den som du ska mäta? Hur stor blir kvoten mellan dem?</p>",
     "miniräknare": true,
     "geogebra": false,
     "traningsniva": 2
@@ -26861,7 +26861,7 @@ window.BANK2 = [
     "rättSvar": null,
     "tolerans": null,
     "självrättning": false,
-    "ledtrad": "<p>Ett ljusår är sträckan som ljuset färdas under ett år. Egenlängden mäts i föremålets vilosystem.</p>",
+    "ledtrad": "<p>Hur många sekunder är ett år? Hur långt hinner ljuset på den tiden?</p>",
     "familjTidigare": [
       "Längdkontraktion och egenlängd"
     ],
@@ -26890,7 +26890,7 @@ window.BANK2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "svarEnhet": "år",
-    "ledtrad": "<p>I jordens referenssystem är avståndet \\(8{,}6\\) ljusår och farten \\(0{,}95\\) ljusår per år.</p>",
+    "ledtrad": "<p>Hur långt hinner rymdskeppet på ett år, räknat i ljusår? Behövs relativitetsteorin när både sträckan och tiden mäts från jorden?</p>",
     "familjTidigare": [
       "Längdkontraktion och egenlängd"
     ],
@@ -26918,7 +26918,7 @@ window.BANK2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "svarEnhet": "år",
-    "ledtrad": "<p>Avståndet 8,6 ljusår är vilolängden i jordens referenssystem. Beräkna först restiden enligt jorden. Tiden ombord är sedan egentiden.</p>",
+    "ledtrad": "<p>Hur lång tid tar resan sett från jorden? Vem är på plats både vid starten och vid ankomsten, och mäter därför egentiden?</p>",
     "familjTidigare": [
       "Längdkontraktion och egenlängd"
     ],
@@ -26944,7 +26944,7 @@ window.BANK2 = [
     "rättSvar": null,
     "tolerans": null,
     "självrättning": false,
-    "ledtrad": "<p>Avståndet mellan solen och Sirius är kontraherat i resenärens referenssystem.</p>",
+    "ledtrad": "<p>I vilket system är 8,6 ljusår vilolängden? Vad händer med avståndet för den som rör sig längs det?</p>",
     "miniräknare": true,
     "geogebra": false,
     "traningsniva": 2
@@ -26969,7 +26969,7 @@ window.BANK2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "svarEnhet": "km",
-    "ledtrad": "<p>Jorden mäter vilolängden mellan marken och skeppets aktuella position. Kaptenen mäter den kontraherade sträckan.</p>",
+    "ledtrad": "<p>Vem mäter vilolängden av sträckan mellan marken och skeppet? Blir sträckan längre eller kortare för kaptenen?</p>",
     "miniräknare": true,
     "geogebra": false,
     "traningsniva": 2
@@ -26994,7 +26994,7 @@ window.BANK2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "svarEnhet": "c",
-    "ledtrad": "<p>Avståndet \\(625\\ \\mathrm{km}\\) är vilolängden i jordens referenssystem, medan kaptenen mäter den kontraherade längden \\(267\\ \\mathrm{km}\\).</p>",
+    "ledtrad": "<p>Vilken av längderna 625 km och 267 km är vilolängden? Vad ger kvoten mellan dem?</p>",
     "miniräknare": true,
     "geogebra": false,
     "traningsniva": 2
@@ -27019,7 +27019,7 @@ window.BANK2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "svarEnhet": "m",
-    "ledtrad": "<p>Tågets \\(101\\ \\mathrm m\\) är vilolängden. För personen vid tunneln är tåget i rörelse och därför längdkontraherat.</p>",
+    "ledtrad": "<p>I vilket system är tåget 101 m långt? Rör sig tåget eller tunneln sett från marken?</p>",
     "omrTidigare": [
       "tid_och_langd"
     ],
@@ -27048,7 +27048,7 @@ window.BANK2 = [
     "rättSvar": null,
     "tolerans": null,
     "självrättning": false,
-    "ledtrad": "<p>I lokförarens referenssystem är tåget i vila och tunneln rör sig. Därför kontraheras tunnelns längd.</p>",
+    "ledtrad": "<p>Vad är i vila och vad rör sig för lokföraren? Vilken av längderna blir då kortare?</p>",
     "omrTidigare": [
       "tid_och_langd"
     ],
@@ -27080,7 +27080,7 @@ window.BANK2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "svarEnhet": "μs",
-    "ledtrad": "<p>Myonens vilolivslängd är egentiden. Börja med att ange vilket referenssystem varje mätning görs i.</p>",
+    "ledtrad": "<p>I vilket referenssystem är livstiden \\(2{,}2\\cdot10^{-6}\\) s uppmätt? Ska livstiden på jorden bli längre eller kortare?</p>",
     "omrTidigare": [
       "tid_och_langd"
     ],
@@ -27109,7 +27109,7 @@ window.BANK2 = [
     "rättSvar": null,
     "tolerans": null,
     "självrättning": false,
-    "ledtrad": "<p>I myonens system är atmosfärens sträcka kontraherad; den sträcka som hinner passera under egentiden är</p>",
+    "ledtrad": "<p>Hur länge lever myonen enligt klockorna på jorden? Hur långt hinner den på den tiden?</p>",
     "omrTidigare": [
       "tid_och_langd"
     ],
@@ -27141,7 +27141,7 @@ window.BANK2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "svarEnhet": "år",
-    "ledtrad": "<p>Jordens \\(5{,}0\\) år är den dilaterade tiden. Besättningen mäter egentiden.</p>",
+    "ledtrad": "<p>Vem mäter egentiden för uppdraget, besättningen eller vi på jorden? Ska svaret bli större eller mindre än 5,0 år?</p>",
     "omrTidigare": [
       "tid_och_langd"
     ],
@@ -27173,7 +27173,7 @@ window.BANK2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "svarEnhet": "år",
-    "ledtrad": "<p>Nu är \\(5{,}0\\) år egentiden ombord. Jordens tid är dilaterad.</p>",
+    "ledtrad": "<p>Vem har mätt 5,0 år den här gången? Går det längre eller kortare tid på jorden?</p>",
     "omrTidigare": [
       "tid_och_langd"
     ],
@@ -27204,7 +27204,7 @@ window.BANK2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "svarEnhet": "ljusår",
-    "ledtrad": "<p>Kvoten mellan jordens tid och egentiden ombord ger Lorentzfaktorn.</p>",
+    "ledtrad": "<p>Vilken av tiderna 12,0 år och 9,2 år är egentiden? Hur får du farten ur kvoten mellan dem?</p>",
     "omrTidigare": [
       "tid_och_langd"
     ],
@@ -27235,7 +27235,7 @@ window.BANK2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "svarEnhet": "år",
-    "ledtrad": "<p>Avståndskvoten ger Lorentzfaktorn och därifrån farten. Börja med att ange vilket referenssystem varje mätning görs i.</p>",
+    "ledtrad": "<p>Vilket av avstånden är vilolängden? Vilken fart ger den kvoten mellan avstånden?</p>",
     "omrTidigare": [
       "tid_och_langd"
     ],
@@ -27266,7 +27266,7 @@ window.BANK2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "svarEnhet": "km³",
-    "ledtrad": "<p>Endast dimensionen parallellt med rörelsen kontraheras. De två tvärgående sidorna förblir \\(1{,}0\\ \\mathrm{km}\\).</p>",
+    "ledtrad": "<p>Vilka av kubens sidor är parallella med rörelsen? Vad händer med de andra sidorna?</p>",
     "omrTidigare": [
       "tid_och_langd"
     ],
@@ -27361,7 +27361,7 @@ window.BANK2 = [
     "svarFormat": "numeriskt",
     "svarEnhet": "MeV",
     "familjNyckelFöreHierarki": "massa_och_energi__massa_energi_ekvivalens",
-    "ledtrad": "<p>Använd neutronens vilomassa för att beräkna viloenergin. Ingen fart behövs.</p>",
+    "ledtrad": "<p>Vilken massa har neutronen? Spelar neutronens fart någon roll för viloenergin?</p>",
     "omrTidigare": [
       "massa_och_energi"
     ],
@@ -27391,7 +27391,7 @@ window.BANK2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckelFöreHierarki": "massa_och_energi__massa_energi_ekvivalens",
-    "ledtrad": "<p>Omvandla teraelektronvolt till elektronvolt och därefter till joule.</p>",
+    "ledtrad": "<p>Vad betyder prefixet tera? Hur många joule är en elektronvolt?</p>",
     "omrTidigare": [
       "massa_och_energi"
     ],
@@ -27455,7 +27455,7 @@ window.BANK2 = [
     "svarFormat": "numeriskt",
     "svarEnhet": "kg",
     "familjNyckelFöreHierarki": "massa_och_energi__massa_energi_ekvivalens",
-    "ledtrad": "<p>Den tillförda värmeenergin ökar systemets totala massa. Håll isär vattnets specifika värmekapacitet och ljusets hastighet.</p>",
+    "ledtrad": "<p>Hur mycket energi krävs för att värma vattnet? Vilken massa motsvarar den energin?</p>",
     "omrTidigare": [
       "massa_och_energi"
     ],
@@ -27487,7 +27487,7 @@ window.BANK2 = [
     "svarFormat": "numeriskt",
     "svarEnhet": "kg",
     "familjNyckelFöreHierarki": "massa_och_energi__massa_energi_ekvivalens",
-    "ledtrad": "<p>Vid denna fart räcker den klassiska rörelseenergin mycket väl.</p>",
+    "ledtrad": "<p>Hur stor är bilens fart jämfört med ljusets? Vilket uttryck för rörelseenergin räcker då?</p>",
     "omrTidigare": [
       "massa_och_energi"
     ],
@@ -27519,7 +27519,7 @@ window.BANK2 = [
     "svarFormat": "numeriskt",
     "svarEnhet": "kg",
     "familjNyckelFöreHierarki": "massa_och_energi__massa_energi_ekvivalens",
-    "ledtrad": "<p>Omvandla den frigjorda energin till joule och använd mass–energiekvivalensen.</p>",
+    "ledtrad": "<p>Hur många joule är 200 MeV? Hur hör energi och massa ihop?</p>",
     "omrTidigare": [
       "massa_och_energi"
     ],
@@ -27579,7 +27579,7 @@ window.BANK2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckelFöreHierarki": "massa_och_energi__massa_energi_ekvivalens",
-    "ledtrad": "<p>Omvandla hela grammet till energi och därefter till kilowattimmar.</p>",
+    "ledtrad": "<p>Hur mycket energi motsvarar massan 1 gram? Hur många joule är en kilowattimme?</p>",
     "omrTidigare": [
       "massa_och_energi"
     ],
@@ -27644,7 +27644,7 @@ window.BANK2 = [
     "svarFormat": "numeriskt",
     "svarEnhet": "MeV",
     "familjNyckelTidigare": "relativistisk_energi__totalenergi_och_viloenergi",
-    "ledtrad": "<p>Viloenergin beror endast på partikelns vilomassa, inte på dess fart.</p>",
+    "ledtrad": "<p>Beror viloenergin på partikelns fart? Vilken massa ska du använda?</p>",
     "familjTidigare": [
       "Relativistisk energi"
     ],
@@ -27729,7 +27729,7 @@ window.BANK2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckelTidigare": "relativistisk_energi__relativistisk_kinetisk_energi",
-    "ledtrad": "<p>Uttryck först farten som andel av c. Skilj sedan rörelseenergin från neutronens viloenergi.</p>",
+    "ledtrad": "<p>Hur stor andel av ljusets fart har neutronen? Vad återstår av den totala energin när viloenergin är borträknad?</p>",
     "familjTidigare": [
       "Relativistisk energi"
     ],
@@ -27785,7 +27785,7 @@ window.BANK2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckelTidigare": "relativistisk_energi__relativistisk_kinetisk_energi",
-    "ledtrad": "<p>Arbetet är ökningen i relativistisk rörelseenergi, vilket här är skillnaden i total energi.</p>",
+    "ledtrad": "<p>Vilken energi har elektronen före och efter? Hur hör arbetet ihop med skillnaden?</p>",
     "familjTidigare": [
       "Relativistisk energi"
     ],
@@ -27813,7 +27813,7 @@ window.BANK2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckelTidigare": "relativistisk_energi__relativistisk_kinetisk_energi",
-    "ledtrad": "<p>I den klassiska modellen blir spänningens arbete rörelseenergi.</p>",
+    "ledtrad": "<p>Hur stort arbete uträttar det elektriska fältet på elektronen? Vad blir det arbetet i den klassiska modellen?</p>",
     "familjTidigare": [
       "Relativistisk energi"
     ],
@@ -27870,7 +27870,7 @@ window.BANK2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckelTidigare": "relativistisk_energi__relativistisk_kinetisk_energi",
-    "ledtrad": "<p>Använd den klassiska formeln trots att resultatet måste rimlighetskontrolleras.</p>",
+    "ledtrad": "<p>Vilken energi får elektronen av spänningen? Är farten som den klassiska modellen ger rimlig?</p>",
     "familjTidigare": [
       "Relativistisk energi"
     ],
@@ -27926,14 +27926,14 @@ window.BANK2 = [
     "rättSvar": null,
     "tolerans": null,
     "självrättning": false,
-    "ledtrad": "<p>Färdtiden i markens system fås ur sträcka delat med fart. Identifiera egentiden – den mäts i det system där de två händelserna sker på samma plats.</p>",
+    "ledtrad": "<p>Vilken händelse börjar och vilken slutar tidsintervallet? I vilket system sker båda på samma plats?</p>",
     "spelDelning": "deluppgifter",
     "spelDelar": [
       {
         "etikett": "a",
         "t": "<p>Myoner bildas högt uppe i atmosfären när kosmisk strålning träffar luftmolekyler. En myon bildas 15,0 km över marken och rör sig rakt nedåt med farten 0,995<em>c</em>. Myonens halveringstid är 1,50 μs mätt i myonens eget vilosystem.</p><span class=\"fig smal\"><svg aria-label=\"Myon som bildas 15,0 km över marken och rör sig rakt nedåt mot marken.\" height=\"339\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" viewBox=\"19.286 8.015 221.429 197.781\" width=\"380\" xmlns=\"http://www.w3.org/2000/svg\"><title>Myon som bildas 15,0 km över marken och rör sig rakt nedåt mot marken.</title><rect fill=\"#EDEEF1\" height=\"13\" width=\"200\" x=\"30\" y=\"175\"></rect><line stroke=\"#2B2527\" stroke-linecap=\"round\" stroke-width=\"2.6\" x1=\"30\" x2=\"230\" y1=\"175\" y2=\"175\"></line><line stroke=\"#9A959C\" stroke-dasharray=\"6 5\" stroke-width=\"1.2\" x1=\"92\" x2=\"230\" y1=\"32\" y2=\"32\"></line><text fill=\"#5C575E\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"600\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-linejoin=\"round\" stroke-width=\"4\" text-anchor=\"middle\" x=\"161\" y=\"22\">myonen bildas här</text><circle cx=\"150\" cy=\"32\" fill=\"#2B2527\" r=\"4.6\"></circle><line stroke=\"#2A5D9E\" stroke-linecap=\"round\" stroke-width=\"2.3\" x1=\"150\" x2=\"150\" y1=\"45\" y2=\"150\"></line><polygon fill=\"#2A5D9E\" points=\"150,161 154.4,151.5 145.6,151.5\"></polygon><text fill=\"#2A5D9E\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"10\" font-weight=\"600\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-linejoin=\"round\" stroke-width=\"4\" text-anchor=\"start\" x=\"160\" y=\"104\">v = 0,995c</text><line stroke=\"#9A959C\" stroke-width=\"1.2\" x1=\"70\" x2=\"70\" y1=\"32\" y2=\"175\"></line><line stroke=\"#9A959C\" stroke-linecap=\"round\" stroke-width=\"1.2\" x1=\"65\" x2=\"75\" y1=\"32\" y2=\"32\"></line><line stroke=\"#9A959C\" stroke-linecap=\"round\" stroke-width=\"1.2\" x1=\"65\" x2=\"75\" y1=\"175\" y2=\"175\"></line><text fill=\"#5C575E\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"600\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-linejoin=\"round\" stroke-width=\"4\" text-anchor=\"end\" x=\"63\" y=\"107\">15,0 km</text><text fill=\"#5C575E\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"600\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-linejoin=\"round\" stroke-width=\"4\" text-anchor=\"middle\" x=\"130\" y=\"199\">marken</text></svg></span><div class=\"spel-en-del\"><p>Hur lång tid tar färden till marken mätt från marken? Hur stor andel av myonerna skulle nå marken om man räknade helt klassiskt, utan relativitetsteori?</p></div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Färdtid från marken: \\(t=L/v\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}t&=\\frac{15000}{0{,}995\\cdot2{,}998\\cdot10^8}\\\\&\\approx50{,}28\\ \\mathrm{\\mu s}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Klassisk överlevnadsandel: \\(f=2^{-t/T_{1/2}}\\)</p><p>Utan relativitet skulle 1,50 μs användas som halveringstid även från marken.</p><div class=\"facit-matte\">\\[f=2^{-50{,}28/1{,}50}\\approx8{,}1\\cdot10^{-11}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Färdtiden är cirka 50,3 μs. Den klassiska andelen är cirka \\(8{,}1\\cdot10^{-11}\\).</p></div>",
-        "ledtrad": "<p>Färdtiden i markens system fås ur sträcka delat med fart. Identifiera egentiden – den mäts i det system där de två händelserna sker på samma plats.</p>",
+        "ledtrad": "<p>Vilken händelse börjar och vilken slutar tidsintervallet? I vilket system sker båda på samma plats?</p>",
         "niva": "A",
         "poang": "0/0/1",
         "traningsniva": 3
@@ -27942,7 +27942,7 @@ window.BANK2 = [
         "etikett": "b",
         "t": "<p>Myoner bildas högt uppe i atmosfären när kosmisk strålning träffar luftmolekyler. En myon bildas 15,0 km över marken och rör sig rakt nedåt med farten 0,995<em>c</em>. Myonens halveringstid är 1,50 μs mätt i myonens eget vilosystem.</p><span class=\"fig smal\"><svg aria-label=\"Myon som bildas 15,0 km över marken och rör sig rakt nedåt mot marken.\" height=\"339\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" viewBox=\"19.286 8.015 221.429 197.781\" width=\"380\" xmlns=\"http://www.w3.org/2000/svg\"><title>Myon som bildas 15,0 km över marken och rör sig rakt nedåt mot marken.</title><rect fill=\"#EDEEF1\" height=\"13\" width=\"200\" x=\"30\" y=\"175\"></rect><line stroke=\"#2B2527\" stroke-linecap=\"round\" stroke-width=\"2.6\" x1=\"30\" x2=\"230\" y1=\"175\" y2=\"175\"></line><line stroke=\"#9A959C\" stroke-dasharray=\"6 5\" stroke-width=\"1.2\" x1=\"92\" x2=\"230\" y1=\"32\" y2=\"32\"></line><text fill=\"#5C575E\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"600\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-linejoin=\"round\" stroke-width=\"4\" text-anchor=\"middle\" x=\"161\" y=\"22\">myonen bildas här</text><circle cx=\"150\" cy=\"32\" fill=\"#2B2527\" r=\"4.6\"></circle><line stroke=\"#2A5D9E\" stroke-linecap=\"round\" stroke-width=\"2.3\" x1=\"150\" x2=\"150\" y1=\"45\" y2=\"150\"></line><polygon fill=\"#2A5D9E\" points=\"150,161 154.4,151.5 145.6,151.5\"></polygon><text fill=\"#2A5D9E\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"10\" font-weight=\"600\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-linejoin=\"round\" stroke-width=\"4\" text-anchor=\"start\" x=\"160\" y=\"104\">v = 0,995c</text><line stroke=\"#9A959C\" stroke-width=\"1.2\" x1=\"70\" x2=\"70\" y1=\"32\" y2=\"175\"></line><line stroke=\"#9A959C\" stroke-linecap=\"round\" stroke-width=\"1.2\" x1=\"65\" x2=\"75\" y1=\"32\" y2=\"32\"></line><line stroke=\"#9A959C\" stroke-linecap=\"round\" stroke-width=\"1.2\" x1=\"65\" x2=\"75\" y1=\"175\" y2=\"175\"></line><text fill=\"#5C575E\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"600\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-linejoin=\"round\" stroke-width=\"4\" text-anchor=\"end\" x=\"63\" y=\"107\">15,0 km</text><text fill=\"#5C575E\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"600\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-linejoin=\"round\" stroke-width=\"4\" text-anchor=\"middle\" x=\"130\" y=\"199\">marken</text></svg></span><div class=\"spel-en-del\"><p>Bestäm den andel myoner som faktiskt når marken. Gör beräkningen både i markens system och i myonens vilosystem och visa att de två beskrivningarna ger samma andel.</p></div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Myonens egentid från markens beskrivning: \\(\\tau=t/\\gamma\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}\\gamma&=1/\\sqrt{1-0{,}995^2}\\approx10{,}01\\\\\\tau&=t\\sqrt{1-0{,}995^2}\\approx5{,}02\\ \\mathrm{\\mu s}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">I myonens system förkortas atmosfären: \\(L=L_0/\\gamma\\)</p><p>Myonen står stilla medan marken rör sig mot den. Tiden tills marken når myonen blir</p><div class=\"facit-matte\">\\[\\tau=\\frac{L_0/\\gamma}{v}=\\frac{L_0/v}{\\gamma}=\\frac t\\gamma\\]</div></li><li><p class=\"facit-rubrik\">Samma egentid ger samma sönderfall: \\(f=2^{-\\tau/T_{1/2}}\\)</p><div class=\"facit-matte\">\\[f=2^{-5{,}02/1{,}50}\\approx0{,}098\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 9,8 % når marken. Båda referenssystemen ger samma egentid och samma andel.</p></div>",
-        "ledtrad": "<p>Färdtiden i markens system fås ur sträcka delat med fart. Identifiera egentiden – den mäts i det system där de två händelserna sker på samma plats.</p>",
+        "ledtrad": "<p>Vilken händelse börjar och vilken slutar tidsintervallet? I vilket system sker båda på samma plats?</p>",
         "niva": "A",
         "poang": "0/0/1",
         "traningsniva": 5
@@ -28103,7 +28103,7 @@ window.BANK2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckelTidigare": "relativistisk_energi__totalenergi_och_viloenergi",
-    "ledtrad": "<p>Totalenergin bestämmer gamma. Skilj sedan mellan laboratoriets mätsträcka och elektronens förkortade längd.</p>",
+    "ledtrad": "<p>Vad säger totalenergin om gammafaktorn? Hur lång är mätsträckan för elektronen själv?</p>",
     "spelDelning": "deluppgifter",
     "spelDelar": [
       {
@@ -28177,7 +28177,7 @@ window.BANK2 = [
         "etikett": "b",
         "t": "<p>Solen strålar ut effekten 3,828·10<sup>26</sup> W. Energin kommer från fusion av väte till helium, en process där 0,71 % av det förbrukade vätets massa omvandlas till energi. Solens massa är 1,989·10<sup>30</sup> kg.</p><div class=\"spel-en-del\"><p>Hur mycket väte förbrukas varje sekund?</p></div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bara 0,71 % blir energi: \\(\\dot m_H=\\dot m/0{,}0071\\)</p><p>Den förbrukade vätemassan är större än massförlusten, eftersom det mesta av vätets massa finns kvar i heliumet.</p></li><li><p class=\"facit-rubrik\">Beräkna väteförbrukningen från solens effekt</p><div class=\"facit-matte\">\\[\\begin{aligned}\\dot m&=P/c^2\\\\&\\approx4{,}26\\cdot10^9\\ \\mathrm{kg/s}\\\\\\dot m_H&=\\dot m/0{,}0071\\\\&\\approx6{,}00\\cdot10^{11}\\ \\mathrm{kg/s}\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka \\(6{,}0\\cdot10^{11}\\) kg väte förbrukas varje sekund.</p></div>",
-        "ledtrad": "<p>Massförlusten är bara 0,71 % av mängden väte som förbrukas.</p>",
+        "ledtrad": "<p>Hur stor massa motsvarar den utstrålade energin varje sekund? Är det hela den förbrukade vätemassan eller bara en del av den?</p>",
         "niva": "A",
         "poang": "0/0/1",
         "traningsniva": 3
@@ -28731,7 +28731,7 @@ window.BANK2 = [
         "etikett": "a",
         "t": "<p>En GPS-satellit rör sig i sin bana med farten 3,87 km/s. Eftersom farten är liten jämfört med ljushastigheten kan gammafaktorn skrivas som γ ≈ 1 + <em>v</em><sup>2</sup>/2<em>c</em><sup>2</sup>.</p><p>Ta bara hänsyn till den effekt som farten ger enligt den speciella relativitetsteorin. Bortse från gravitationen och från att klockan på marken också rör sig. Hur mycket mindre tid visar satellitens klocka än en klocka på marken under ett dygn?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Satellitens fart är \\(v=3870\\) m/s</p><p>Ett dygn är 86400 s. Här räknas bara hastighetseffekten; gravitationen och markklockans rörelse har uttryckligen uteslutits.</p></li><li><p class=\"facit-rubrik\">Tidsförlust vid liten fart: \\(\\delta t\\approx t\\,v^2/(2c^2)\\)</p><p>Satellitens egentid är \\(\\tau=t/\\gamma\\). När gamma är nära 1 blir \\(t-\\tau\\approx t(\\gamma-1)\\).</p><div class=\"facit-matte\">\\[\\begin{aligned}\\delta t&\\approx86400\\cdot\\frac{3870^2}{2(2{,}998\\cdot10^8)^2}\\\\&\\approx7{,}20\\cdot10^{-6}\\ \\mathrm s\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Satellitklockan visar cirka 7,2 μs mindre tid per dygn i denna modell.</p></div>",
-        "ledtrad": "<p>Använd approximationen för gamma. Ett dygn är 86400 s; sök skillnaden mellan markens tid och satellitens egentid.</p>",
+        "ledtrad": "<p>Hur många sekunder är ett dygn? Hur mycket skiljer sig gammafaktorn från 1?</p>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 3,
@@ -29986,7 +29986,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Kraften är stenens tyngd.</p>",
+    "ledtrad": "<p>Vilken kraft trycker ihop fjädern? I vilken enhet ska hoptryckningen stå?</p>",
     "traningsniva": 1,
     "svarEnhet": "N/m",
     "familjNyckel": "fjadrar__hookes_lag_och_fjaderkonstant"
@@ -30078,7 +30078,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Använd skillnaderna i kraft och längd.</p>",
+    "ledtrad": "<p>Hur mycket ökar kraften mellan de två mätningarna, och hur mycket längre blir bandet då?</p>",
     "traningsniva": 2,
     "svarEnhet": "N/m",
     "familjNyckel": "fjadrar__hookes_lag_och_fjaderkonstant"
@@ -32459,7 +32459,7 @@ window.BANK2 = [
     "svarFormat": "numeriskt",
     "svarEnhet": "V",
     "familjNyckelTidigare": "induktion__faradays_och_lenz_lag",
-    "ledtrad": "<p>Jämför hur snabbt flödet ändras i de två försöken.</p>",
+    "ledtrad": "<p>I vilket av försöken ändras flödet snabbast? Hur många gånger snabbare?</p>",
     "familjTidigare": [
       "Faradays lag, magnetiskt flöde och induktion"
     ],
@@ -34807,7 +34807,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Hjulets periferi rör sig lika fort som cykeln.</p>",
+    "ledtrad": "<p>Hur fort rör sig en punkt på däckets yta sett från cykeln? Hur hör den farten ihop med vinkelhastigheten?</p>",
     "traningsniva": 1,
     "svarEnhet": "rad/s",
     "familjNyckel": "cirkel__fart_varvtal_och_centripetalacceleration"
@@ -36503,7 +36503,7 @@ window.BANK2 = [
         "fraga": "Protonens fart är \\(1{,}58\\cdot10^6\\) m/s. Hur stor rörelseenergi har protonen?",
         "t": "<p>En proton rör sig vinkelrätt mot ett magnetfält med flödestätheten 0,30 T i en cirkelbana med radien 5,5 cm.</p><p>Protonens fart är \\(1{,}58\\cdot10^6\\) m/s. Hur stor rörelseenergi har protonen?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rörelseenergi: \\(E_k=\\dfrac{mv^2}{2}\\)</p><div class=\"facit-matte\">\\[E_k=\\frac{1{,}673\\cdot10^{-27}\\cdot(1{,}58\\cdot10^{6})^2}{2}\\approx2{,}09\\cdot10^{-15}\\ \\mathrm J\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}09\\cdot10^{-15}\\) J</p></div>",
-        "ledtrad": "<p>Använd den givna farten i formeln för rörelseenergi.</p>",
+        "ledtrad": "<p>Vilken fart och vilken massa har protonen? Är farten liten jämfört med ljusets?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
@@ -36570,7 +36570,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Bestäm farten ur rörelseenergin.</p>",
+    "ledtrad": "<p>Vilken fart har protonen? Hur många joule är 55 keV?</p>",
     "traningsniva": 3,
     "svarEnhet": "m",
     "familjNyckel": "laddade_partiklar__magnetisk_kraft_och_banradie"
@@ -37658,7 +37658,7 @@ window.BANK2 = [
         "etikett": "b",
         "t": "<p>En kvasar har rödförskjutningen \\(z=0{,}25\\). Hubblekonstanten är \\(70\\) km/(s·Mpc).</p><p>Avståndet till kvasaren är \\(1{,}07\\cdot10^3\\) Mpc. Ungefär hur länge har ljuset varit på väg, om man räknar med \\(t=d/c\\)?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Avståndet är \\(d=1{,}07\\cdot10^3\\ \\mathrm{Mpc}\\). Sökt: ljusets gångtid \\(t\\).</p></li><li><p class=\"facit-rubrik\">Avståndet i ljusår, med \\(1\\ \\mathrm{pc}\\approx3{,}26\\) ljusår</p><p>\\(1{,}07\\cdot10^3\\ \\mathrm{Mpc}=1{,}07\\cdot10^9\\ \\mathrm{pc}\\) och \\(1{,}07\\cdot10^9\\cdot3{,}26\\approx3{,}49\\cdot10^9\\).</p><p>Avståndet är alltså cirka \\(3{,}49\\cdot10^9\\) ljusår.</p></li><li><p class=\"facit-rubrik\">Sträcka = fart · tid: \\(t=d/c\\)</p><p>Ljuset färdas ett ljusår på ett år, så tiden är 3,49 miljarder år.</p><p>Överslaget bortser från att universum har expanderat medan ljuset var på väg.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ljuset har varit på väg i cirka 3,5 miljarder år.</p></div></div>",
-        "ledtrad": "<p>Räkna om avståndet till ljusår. Ljuset färdas ett ljusår på ett år.</p>",
+        "ledtrad": "<p>Hur många ljusår är avståndet? Hur långt hinner ljuset på ett år?</p>",
         "niva": "C",
         "poang": "0/1/0"
       },
@@ -37666,7 +37666,7 @@ window.BANK2 = [
         "etikett": "c",
         "t": "<p>En kvasar har rödförskjutningen \\(z=0{,}25\\). Hubblekonstanten är \\(70\\) km/(s·Mpc).</p><p>Vad orsakar kvasarens rödförskjutning enligt dagens kosmologi?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rödförskjutningen kommer från universums expansion</p><p>Medan ljuset färdas mot oss expanderar rummet. Ljusvågorna sträcks ut, så alla spektrallinjer får längre våglängd.</p><p>Ju längre ljuset har färdats i det expanderande rummet, desto större blir rödförskjutningen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Universum expanderar medan ljuset är på väg, så ljusets våglängd sträcks ut.</p></div></div>",
-        "ledtrad": "<p>Tänk på vad som händer med rummet medan ljuset är på väg.</p>",
+        "ledtrad": "<p>Vad händer med rummet, och därmed med ljusets våglängd, medan ljuset är på väg?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "svarstyp": "alternativ",
@@ -38383,7 +38383,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Räkna i parsec och omvandla.</p>",
+    "ledtrad": "<p>Vilken enhet får avståndet när parallaxen är given i bågsekunder? Hur många ljusår är en parsec?</p>",
     "traningsniva": 1,
     "svarEnhet": "ljusår",
     "familjNyckel": "avstandsmatning__synvinkel_parallax_och_avstandsenheter"
@@ -38435,7 +38435,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Omvandla till parsec först.</p>",
+    "ledtrad": "<p>Hur många parsec är 10,8 ljusår? Hur hör avståndet i parsec ihop med parallaxen?</p>",
     "traningsniva": 1,
     "svarEnhet": "″",
     "familjNyckel": "avstandsmatning__synvinkel_parallax_och_avstandsenheter"
@@ -38824,7 +38824,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Lös ut \\(\\lg r\\).</p>",
+    "ledtrad": "<p>Hur stor är skillnaden mellan magnituderna? Vad säger skillnaden om avståndet?</p>",
     "traningsniva": 2,
     "svarEnhet": "pc",
     "familjNyckel": "magnituder__apparent_och_absolut_magnitud"
@@ -38850,7 +38850,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Bestäm avståndet först.</p>",
+    "ledtrad": "<p>Hur långt bort är stjärnan enligt parallaxen? Ska den absoluta magnituden bli större eller mindre än \\(-0{,}27\\)?</p>",
     "traningsniva": 2,
     "familjNyckel": "magnituder__apparent_och_absolut_magnitud"
   },
@@ -38977,7 +38977,7 @@ window.BANK2 = [
       "procedur",
       "modellering"
     ],
-    "ledtrad": "<p>En magnitud motsvarar en faktor \\(10^{0{,}4}\\approx2{,}5\\).</p>",
+    "ledtrad": "<p>Hur många gånger större blir luminositeten när magnituden minskar med 1? Vad händer när den minskar med 3,83?</p>",
     "traningsniva": 2,
     "familjNyckel": "magnituder__magnitud_och_luminositet",
     "svarFormat": "numeriskt"
@@ -39456,7 +39456,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Bestäm vågens hastighet.</p>",
+    "ledtrad": "<p>Vilken frekvens har vågen när korken guppar två gånger per sekund? Hur fort rör sig då ett vågberg?</p>",
     "traningsniva": 2,
     "svarEnhet": "s",
     "familjNyckel": "vagrorelser__vaghastighet_och_vagens_form"
@@ -39631,7 +39631,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Båtens längd är en våglängd.</p>",
+    "ledtrad": "<p>Hur många våglängder ryms längs båten? Vad motsvarar tiden 3,0 s?</p>",
     "traningsniva": 2,
     "svarEnhet": "m/s",
     "familjNyckel": "vagrorelser__vaghastighet_och_vagens_form"
@@ -39657,7 +39657,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Avståndet mellan två förtätningar är en våglängd.</p>",
+    "ledtrad": "<p>Hur stor del av en våglängd är det mellan två förtätningar?</p>",
     "traningsniva": 1,
     "svarEnhet": "m",
     "familjNyckel": "vagrorelser__vaghastighet_och_vagens_form"
@@ -42233,7 +42233,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Öppen pipa.</p>",
+    "ledtrad": "<p>Finns det nod eller buk i rörets öppna ändar? Hur stor del av en våglängd ryms i röret vid grundtonen?</p>",
     "traningsniva": 1,
     "svarEnhet": "Hz",
     "familjNyckel": "ljudvagor__grundton_och_overtoner_i_oppna_och_halvoppna_ror"
@@ -42470,7 +42470,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Grundtonen i öppen pipa.</p>",
+    "ledtrad": "<p>Vilken våglängd har tonen? Hur stor del av den ryms i ett öppet rör vid grundtonen?</p>",
     "traningsniva": 2,
     "svarEnhet": "m",
     "familjNyckel": "ljudvagor__resonansror_och_kundts_ror"
@@ -42497,7 +42497,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Halvöppen pipa.</p>",
+    "ledtrad": "<p>Vad finns vid den slutna änden, en nod eller en buk? Hur stor del av en våglängd ryms i röret vid grundtonen?</p>",
     "traningsniva": 1,
     "svarEnhet": "m",
     "familjNyckel": "ljudvagor__grundton_och_overtoner_i_oppna_och_halvoppna_ror"
@@ -42591,7 +42591,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Öppen pipa.</p>",
+    "ledtrad": "<p>Hur kort är våglängden vid 40 kHz? Hur stor del av den ryms i en öppen pipa vid grundtonen?</p>",
     "traningsniva": 1,
     "svarEnhet": "m",
     "familjNyckel": "ljudvagor__grundton_och_overtoner_i_oppna_och_halvoppna_ror"
@@ -42684,7 +42684,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Frekvensen är proportionell mot ljudhastigheten.</p>",
+    "ledtrad": "<p>Ändras pipans längd eller våglängden när temperaturen stiger? Hur ändras då frekvensen när ljudet går fortare?</p>",
     "traningsniva": 2,
     "svarEnhet": "Hz",
     "familjNyckel": "ljudvagor__grundton_och_overtoner_i_oppna_och_halvoppna_ror"
@@ -42831,7 +42831,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Öppen pipa.</p>",
+    "ledtrad": "<p>Vilken våglängd har den lägsta tonen? Hur hör våglängden ihop med längden hos en öppen pipa?</p>",
     "traningsniva": 1,
     "svarEnhet": "m",
     "familjNyckel": "ljudvagor__grundton_och_overtoner_i_oppna_och_halvoppna_ror"
@@ -42858,7 +42858,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Halvöppen pipa.</p>",
+    "ledtrad": "<p>Vilken ände av hörselgången är sluten? Hur stor del av en våglängd ryms i den vid grundtonen?</p>",
     "traningsniva": 2,
     "svarEnhet": "Hz",
     "familjNyckel": "ljudvagor__grundton_och_overtoner_i_oppna_och_halvoppna_ror"
@@ -43114,14 +43114,14 @@ window.BANK2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckelTidigare": "relativistisk_energi__relativistisk_kinetisk_energi",
-    "ledtrad": "<p>Beräkna gammafaktorn från rörelseenergin. Laboratoriets varvtid är omkretsen delad med farten. Egentiden fås sedan genom tidsdilatation.</p>",
+    "ledtrad": "<p>Hur hör rörelseenergin ihop med gammafaktorn? Hur lång tid tar ett varv i laboratoriet, och vem mäter egentiden?</p>",
     "spelDelning": "deluppgifter",
     "spelDelar": [
       {
         "etikett": "a",
         "t": "<p>I en stor acceleratorring accelereras protoner till rörelseenergin 6,5 TeV. Ringens omkrets är 27 km.</p><div class=\"spel-en-del\"><p>Bestäm gammafaktorn.</p></div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rörelseenergin ger \\(\\gamma=1+K/E_0\\)</p><p>6,5 TeV är 6,5·10⁶ MeV. Viloenergin är 938 MeV och måste läggas till för att få totalenergin.</p></li><li><p class=\"facit-rubrik\">Sätt in båda energierna i samma enhet</p><div class=\"facit-matte\">\\[\\begin{aligned}\\gamma&=1+6{,}5\\cdot10^6/938\\\\&\\approx6931\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\gamma\\approx6{,}93\\cdot10^3\\).</p></div>",
-        "ledtrad": "<p>Omvandla rörelseenergin till samma enhet som viloenergin innan du löser ut gamma.</p>",
+        "ledtrad": "<p>Hur stor är protonens viloenergi i samma enhet som rörelseenergin?</p>",
         "niva": "A",
         "poang": "0/0/1",
         "traningsniva": 4
@@ -43130,7 +43130,7 @@ window.BANK2 = [
         "etikett": "b",
         "t": "<p>I en stor acceleratorring accelereras protoner till rörelseenergin 6,5 TeV. Ringens omkrets är 27 km.</p><div class=\"spel-en-del\"><p>Hur nära ljushastigheten går protonerna?</p></div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fartkvoten ges av \\(\\beta=\\sqrt{1-1/\\gamma^2}\\)</p><p>Gamma är cirka 6931. Fartkvoten ligger så nära 1 att det är tydligare att söka skillnaden c−v.</p></li><li><p class=\"facit-rubrik\">Undvik subtraktion av nästan lika tal: \\(1-\\beta=\\frac{1/\\gamma^2}{1+\\beta}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}1-\\beta&\\approx\\frac1{2\\gamma^2}\\\\&\\approx1{,}04\\cdot10^{-8}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden i m/s: \\(c-v=c(1-\\beta)\\)</p><p>Tiopotenserna 10⁸ och 10⁻⁸ tar ut varandra i produkten.</p><div class=\"facit-matte\">\\[\\begin{aligned}c-v&\\approx2{,}998\\cdot1{,}04\\\\&\\approx3{,}1\\ \\mathrm{m/s}\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Protonerna färdas cirka 3,1 m/s långsammare än ljuset.</p></div>",
-        "ledtrad": "<p>När gamma är mycket stor kan det vara lättare att räkna ut c−v än att avrunda v/c till 1.</p>",
+        "ledtrad": "<p>Vad händer med \\(v/c\\) när gammafaktorn är mycket stor? Går det att räkna ut skillnaden \\(c-v\\) i stället?</p>",
         "niva": "A",
         "poang": "0/0/1",
         "traningsniva": 4
@@ -43200,14 +43200,14 @@ window.BANK2 = [
     "rättSvar": null,
     "tolerans": null,
     "självrättning": false,
-    "ledtrad": "<p>I den resandes system är det sträckan som är kontraherad. Börja med att ange vilket referenssystem varje mätning görs i.</p>",
+    "ledtrad": "<p>Vilket avstånd och vilken tid mäter tvillingen på jorden? Vad är annorlunda för den som reser?</p>",
     "spelDelning": "deluppgifter",
     "spelDelar": [
       {
         "etikett": "a",
         "t": "<p>Två tvillingar är 25 år gamla. Den ena reser till en stjärna 8,0 ljusår bort med farten 0,80<em>c</em> och återvänder genast med samma fart. Den andra stannar på jorden.</p><div class=\"spel-en-del\"><p>Hur gamla är tvillingarna vid återseendet?</p></div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jordens tur och retur: \\(t=2L_0/v\\)</p><div class=\"facit-matte\">\\[t=2\\cdot8{,}0/0{,}80=20\\ \\mathrm{år}\\]</div></li><li><p class=\"facit-rubrik\">Resenärens egentid: \\(\\tau=t\\sqrt{1-v^2/c^2}\\)</p><div class=\"facit-matte\">\\[\\tau=20\\sqrt{1-0{,}80^2}=12\\ \\mathrm{år}\\]</div></li><li><p class=\"facit-rubrik\">Lägg till startåldern 25 år</p><div class=\"facit-matte\">\\[\\begin{aligned}25+20&=45\\\\25+12&=37\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tvillingen på jorden är 45 år och resenären 37 år.</p></div>",
-        "ledtrad": "<p>I den resandes system är det sträckan som är kontraherad. Börja med att ange vilket referenssystem varje mätning görs i.</p>",
+        "ledtrad": "<p>Vilket avstånd och vilken tid mäter tvillingen på jorden? Vad är annorlunda för den som reser?</p>",
         "niva": "A",
         "poang": "0/0/1",
         "traningsniva": 3
@@ -43216,7 +43216,7 @@ window.BANK2 = [
         "etikett": "b",
         "t": "<p>Två tvillingar är 25 år gamla. Den ena reser till en stjärna 8,0 ljusår bort med farten 0,80<em>c</em> och återvänder genast med samma fart. Den andra stannar på jorden.</p><div class=\"spel-en-del\"><p>I jordens system blir den resande tvillingens egentid för hela tur-och-returresan \\(12{,}0\\) år. Verifiera samma egentid genom att i den resandes system använda längdkontraktionen av sträckan till stjärnan.</p></div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">På varje reseetapp kontraheras sträckan: \\(L=L_0\\sqrt{1-v^2/c^2}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}L&=8{,}0\\sqrt{1-0{,}80^2}\\\\&=4{,}8\\ \\mathrm{ljusår}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Tiden i de två skeppssystemen: \\(\\tau=2L/v\\)</p><div class=\"facit-matte\">\\[\\tau=2\\cdot4{,}8/0{,}80=12\\ \\mathrm{år}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Resenären får även med kontraherade avstånd totalt 12 år.</p></div>",
-        "ledtrad": "<p>I den resandes system är det sträckan som är kontraherad. Börja med att ange vilket referenssystem varje mätning görs i.</p>",
+        "ledtrad": "<p>Vilket avstånd och vilken tid mäter tvillingen på jorden? Vad är annorlunda för den som reser?</p>",
         "niva": "A",
         "poang": "0/0/1",
         "traningsniva": 4
@@ -43225,7 +43225,7 @@ window.BANK2 = [
         "etikett": "c",
         "t": "<p>Två tvillingar är 25 år gamla. Den ena reser till en stjärna 8,0 ljusår bort med farten 0,80<em>c</em> och återvänder genast med samma fart. Den andra stannar på jorden.</p><div class=\"spel-en-del\"><p>Båda tvillingarna ser den andra röra sig. Varför blir situationen ändå inte symmetrisk?</p></div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vändningen byter den resandes inertialsystem</p><p>Den resande använder ett system på utfärden och ett annat på hemfärden. Jordtvillingen kan beskriva hela förloppet i ett och samma inertialsystem. Man kan därför inte tillämpa en enda ömsesidig tidsdilatation symmetriskt på hela resan.</p></li><li><p class=\"facit-rubrik\">Jämför klockorna vid återseendet</p><p>Beräkningen i a visar 20 förflutna år på jorden och 12 ombord. Båda tvillingarna kan jämföra sina klockor på samma plats när de återförenas.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den resande byter referenssystem vid vändningen; situationen för hela resan är inte symmetrisk.</p></div>",
-        "ledtrad": "<p>I den resandes system är det sträckan som är kontraherad. Börja med att ange vilket referenssystem varje mätning görs i.</p>",
+        "ledtrad": "<p>Vad gör den resande tvillingen under resan som den andra aldrig gör?</p>",
         "niva": "A",
         "poang": "0/0/1",
         "traningsniva": 4
@@ -43261,7 +43261,7 @@ window.BANK2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckelFöreHierarki": "massa_och_energi__massa_energi_ekvivalens",
-    "ledtrad": "<p>Fotonens energi måste minst räcka till båda partiklarnas viloenergi.</p>",
+    "ledtrad": "<p>Hur stor viloenergi har de två partiklarna tillsammans? Varifrån kommer den energin?</p>",
     "spelDelning": "deluppgifter",
     "spelDelar": [
       {
@@ -43492,7 +43492,7 @@ window.BANK2 = [
   "rättSvar": null,
   "tolerans": null,
   "självrättning": true,
-  "ledtrad": "<p>Vinklarna mäts från normalen. Fundera på hur ljusets fart ändras när det går från luft till glas.</p>",
+  "ledtrad": "<p>Varifrån mäts infallsvinkeln och brytningsvinkeln? Går ljuset fortare eller långsammare i glas än i luft?</p>",
   "familjTidigare": [
     "Snells lag och brytning"
   ],
@@ -43834,7 +43834,7 @@ window.BANK2 = [
   "rättSvar": null,
   "tolerans": null,
   "självrättning": true,
-  "ledtrad": "<p>Skilj på vågens fart, frekvens och våglängd. Frågan gäller vakuum.</p>",
+  "ledtrad": "<p>Vilka av storheterna fart, frekvens och våglängd är lika för alla elektromagnetiska vågor i vakuum?</p>",
   "familjTidigare": [
     "Elektromagnetiska vågor och spektrum"
   ],
@@ -43886,7 +43886,7 @@ window.BANK2 = [
     "svarFormat": "numeriskt",
     "svarEnhet": "mm",
     "miniräknare": true,
-    "ledtrad": "<p>Nära mitten är avståndet mellan två ljusa band nästan konstant. Skilj på avståndet mellan spalterna och avståndet till skärmen.</p>",
+    "ledtrad": "<p>Vilket av avstånden är spaltavståndet, och vilket är avståndet till skärmen? Vad händer med bandavståndet om skärmen flyttas längre bort?</p>",
     "familjTidigare": [
       "Dubbelspalt och gitter"
     ],
@@ -44223,7 +44223,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Lös ut \\(I\\) ur formeln för ljudnivå.</p>",
+    "ledtrad": "<p>Vilken storhet i sambandet för ljudnivå är okänd? Hur får du bort logaritmen?</p>",
     "traningsniva": 1,
     "svarEnhet": "W/m²",
     "familjNyckel": "ljud_horsel__ljudintensitet_och_ljudniva"
@@ -44250,7 +44250,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Sätt in i formeln.</p>",
+    "ledtrad": "<p>Hur många gånger större än den svagaste hörbara intensiteten är den givna? Vad blir det i decibel?</p>",
     "traningsniva": 1,
     "svarEnhet": "dB",
     "familjNyckel": "ljud_horsel__ljudintensitet_och_ljudniva"
@@ -44896,7 +44896,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>25 dB skillnad.</p>",
+    "ledtrad": "<p>Hur många decibel är skillnaden? Vad händer med intensiteten varje gång ljudnivån ändras med 10 dB?</p>",
     "traningsniva": 2,
     "familjNyckel": "ljud_horsel__ljudintensitet_och_ljudniva"
   },
@@ -45166,7 +45166,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Halverad intensitet.</p>",
+    "ledtrad": "<p>Vad händer med intensiteten när en av smällarna tas bort? Hur mycket ändras ljudnivån då?</p>",
     "traningsniva": 2,
     "svarEnhet": "dB",
     "familjNyckel": "ljud_horsel__ljudintensitet_och_ljudniva"
@@ -45464,7 +45464,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Intensiteten minskar med kvadraten på avståndet.</p>",
+    "ledtrad": "<p>Hur många gånger längre bort är 10 km än 5,0 m? Hur mycket mindre blir intensiteten?</p>",
     "traningsniva": 3,
     "svarEnhet": "dB",
     "familjNyckel": "ljud_horsel__ljudintensitet_och_ljudniva"
@@ -45553,7 +45553,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Intensiteten är omvänt proportionell mot \\(r^2\\).</p>",
+    "ledtrad": "<p>Hur många gånger längre bort är pappans öra? Vad blir kvoten mellan intensiteterna?</p>",
     "traningsniva": 2,
     "svarEnhet": "dB",
     "familjNyckel": "ljud_horsel__ljudintensitet_och_ljudniva"
@@ -45579,7 +45579,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Intensiteterna adderas.</p>",
+    "ledtrad": "<p>Vad är det som adderas när flera vrålar samtidigt, intensiteterna eller ljudnivåerna? Hur många gånger större är intensiteten vid 109 dB?</p>",
     "traningsniva": 2,
     "familjNyckel": "ljud_horsel__ljudintensitet_och_ljudniva"
   },
@@ -45866,7 +45866,7 @@ window.BANK2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "miniräknare": true,
-    "ledtrad": "<p>Sätt fartkvoten 0,80 i uttrycket för gamma.</p>",
+    "ledtrad": "<p>Vad är \\(v/c\\) här? Vad blir kvadraten på den kvoten?</p>",
     "omrTidigare": [
       "tid_och_langd"
     ],
@@ -46509,7 +46509,7 @@ window.BANK2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "svarEnhet": "dygn",
-    "ledtrad": "<p>Skriv vad som faktiskt observeras och vilket astronomiskt samband som kopplar observationen till den sökta storheten.</p>",
+    "ledtrad": "<p>Vad händer mellan två likadana dippar? Hur långt har planeten då kommit i sin bana?</p>",
     "familjTidigare": [
       "Exoplaneter och transitmetoden"
     ],
@@ -48784,7 +48784,7 @@ window.BANK2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "svarEnhet": "cm",
-    "ledtrad": "<p>Peka ut centralmaximum i figuren. Det första ljusa bandet intill det ligger ett bandavstånd bort.</p>",
+    "ledtrad": "<p>Var i figuren finns centralmaximum? Hur många bandavstånd bort ligger det första ljusa bandet intill?</p>",
     "familjTidigare": [
       "Dubbelspalt och gitter"
     ],
@@ -48852,7 +48852,7 @@ window.BANK2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "svarEnhet": "nm",
-    "ledtrad": "<p>Jämför bandavståndet med avståndet till skärmen. Ange de två avstånden i samma enhet.</p>",
+    "ledtrad": "<p>Vad är det Nora har mätt? Vilka längder måste räknas om för att enheterna ska stämma?</p>",
     "familjTidigare": [
       "Dubbelspalt och gitter"
     ],
@@ -48886,7 +48886,7 @@ window.BANK2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "svarEnhet": "°",
-    "ledtrad": "<p>Här känner du redan avståndet mellan linjerna. Uttryck det i samma enhet som våglängden.</p>",
+    "ledtrad": "<p>Vad är gitterkonstanten här? Vilken ordning har det maximum som frågan gäller?</p>",
     "familjTidigare": [
       "Dubbelspalt och gitter"
     ],
@@ -49675,7 +49675,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Omvandla gitterkonstanten till meter.</p>",
+    "ledtrad": "<p>Hur många meter är gitterkonstanten? Vilken vägskillnad ger andra ordningens maximum?</p>",
     "traningsniva": 2,
     "svarEnhet": "°",
     "familjNyckel": "vagrorelselara__gitterekvationen"
@@ -50980,7 +50980,7 @@ window.BANK2 = [
     "svarFormat": "numeriskt",
     "svarEnhet": "nm",
     "familjNyckelFöreHierarki": "temperaturstralning__temperaturstralning_wien_och_stefan_boltzmann",
-    "ledtrad": "<p>En lampa avger också strålning som ögat inte ser. Använd glödtrådens temperatur för att hitta toppen i hela spektrumet.</p>",
+    "ledtrad": "<p>Hur hör temperaturen ihop med den våglängd där strålningen är starkast? Är den våglängden synlig?</p>",
     "familjTidigare": [
       "Temperaturstrålning: Wien och Stefan–Boltzmann"
     ],
@@ -51746,7 +51746,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Lös ut \\(B\\).</p>",
+    "ledtrad": "<p>Vad bestämmer toppvärdet hos den inducerade spänningen? Hur får du vinkelhastigheten ur frekvensen?</p>",
     "traningsniva": 2,
     "svarEnhet": "T",
     "familjNyckel": "vaxelstrom__generatorn"
@@ -52335,7 +52335,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Räkna i kelvin.</p>",
+    "ledtrad": "<p>Vilken temperaturskala gäller i strålningslagen? Hur många kelvin är 0 °C?</p>",
     "traningsniva": 1,
     "svarEnhet": "W",
     "familjNyckel": "temperaturstralning__stefanboltzmanns_lag"
@@ -52361,7 +52361,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Kulans area är \\(4\\pi r^2\\).</p>",
+    "ledtrad": "<p>Hur stor är kulans begränsningsyta? Vilken radie har kulan?</p>",
     "traningsniva": 2,
     "svarEnhet": "W",
     "familjNyckel": "temperaturstralning__stefanboltzmanns_lag"
@@ -52469,7 +52469,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Ta hänsyn till instrålningen från omgivningen.</p>",
+    "ledtrad": "<p>Vilken strålning tar kroppen emot från omgivningen? Hur får du energi ur effekt och tid?</p>",
     "traningsniva": 3,
     "svarEnhet": "J",
     "familjNyckel": "temperaturstralning__stefanboltzmanns_lag"
@@ -52495,7 +52495,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Trådens area är en cylindermantel.</p>",
+    "ledtrad": "<p>Vilken form har trådens yta, och hur stor är den? Vad betyder det att tråden strålar 60 % av vad en svart kropp gör?</p>",
     "traningsniva": 3,
     "svarEnhet": "°C",
     "familjNyckel": "temperaturstralning__stefanboltzmanns_lag"
@@ -52521,7 +52521,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Rörets area per meter är \\(\\pi d\\).</p>",
+    "ledtrad": "<p>Vilka två temperaturer behövs, och i vilken enhet? Hur stor yta har en meter av röret?</p>",
     "traningsniva": 3,
     "svarEnhet": "W",
     "familjNyckel": "temperaturstralning__stefanboltzmanns_lag"
@@ -52547,7 +52547,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Börja med den elektriska effekten och trådens mantelarea. I jämvikt motsvarar effekten nettot av utgående och inkommande strålning. Temperaturerna i strålningslagen ska anges i kelvin.</p>",
+    "ledtrad": "<p>Vad blir den elektriska effekten? Vart tar energin vägen när tråden sitter i vakuum och temperaturen är konstant?</p>",
     "traningsniva": 4,
     "svarEnhet": "°C",
     "familjNyckel": "temperaturstralning__stefanboltzmanns_lag"
@@ -52625,7 +52625,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Nettoeffekten är proportionell mot \\(T^4-T_0^4\\).</p>",
+    "ledtrad": "<p>Hur beror nettoutstrålningen på kroppens och rummets temperaturer? Vad kan förkortas bort i kvoten?</p>",
     "traningsniva": 3,
     "familjNyckel": "temperaturstralning__stefanboltzmanns_lag"
   },
@@ -52873,7 +52873,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Nu är omgivningen varmare än kroppen.</p>",
+    "ledtrad": "<p>Vad är varmast, huden eller bastun? Åt vilket håll går då nettostrålningen?</p>",
     "traningsniva": 2,
     "svarEnhet": "W",
     "familjNyckel": "temperaturstralning__stefanboltzmanns_lag"
@@ -53367,7 +53367,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Wiens lag.</p>",
+    "ledtrad": "<p>Vilken lag kopplar ihop temperaturen med den våglängd där strålningen är starkast? I vilken enhet ska våglängden stå?</p>",
     "traningsniva": 1,
     "svarEnhet": "K",
     "familjNyckel": "temperaturstralning__wiens_forskjutningslag"
@@ -54240,7 +54240,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Våglängden är proportionell mot hastigheten.</p>",
+    "ledtrad": "<p>Ändras frekvensen när ljuset går ned i vattnet? Vad händer då med våglängden när ljuset går långsammare?</p>",
     "traningsniva": 2,
     "svarEnhet": "nm",
     "familjNyckel": "straloptik__snells_brytningslag"
@@ -55454,7 +55454,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Avståndet består av två vågräta delsträckor: en fram till brytningspunkten och en därifrån till fisken. Snells lag använder vinklar från normalen.</p>",
+    "ledtrad": "<p>Var bryts strålen? Hur långt är det vågrätt från ögonen dit, och därifrån till fisken? Är 45° vinkeln mot normalen?</p>",
     "traningsniva": 4,
     "svarEnhet": "m",
     "familjNyckel": "straloptik__snells_brytningslag"
@@ -56096,7 +56096,7 @@ window.BANK2 = [
         "fraga": "Beräkna perioden.",
         "t": "<p>En pendel gör 28 hela svängningar på exakt 50 s.</p><p>Beräkna perioden.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Perioden är tiden för en hel svängning</p><div class=\"facit-matte\">\\[T=\\frac{50}{28}\\approx1{,}8\\ \\mathrm s\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,8 s</p></div>",
-        "ledtrad": "<p>Tiden delat med antal svängningar.</p>",
+        "ledtrad": "<p>Hur lång tid tar 28 svängningar? Hur stor del av tiden är en svängning?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
@@ -56106,7 +56106,7 @@ window.BANK2 = [
         "fraga": "Beräkna frekvensen.",
         "t": "<p>En pendel gör 28 hela svängningar på exakt 50 s.</p><p>Beräkna frekvensen.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Frekvensen: \\(f=\\frac{\\text{antal svängningar}}{\\text{tid}}\\)</p><div class=\"facit-matte\">\\[f=\\frac{28}{50}=0{,}56\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,56 Hz</p></div>",
-        "ledtrad": "<p>Antal svängningar per sekund.</p>",
+        "ledtrad": "<p>Vad betyder frekvens? Hur många svängningar hinner pendeln på en sekund?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
@@ -56229,7 +56229,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Lös ut \\(l\\).</p>",
+    "ledtrad": "<p>Vad motsvarar pendelns längd här? Hur blir du av med rottecknet i sambandet för perioden?</p>",
     "traningsniva": 2,
     "svarEnhet": "m",
     "familjNyckel": "pendlar__pendelns_period"
@@ -56347,7 +56347,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Lös ut \\(l\\).</p>",
+    "ledtrad": "<p>Vilket samband finns mellan pendelns period och längd? Vilken storhet är okänd?</p>",
     "traningsniva": 1,
     "svarEnhet": "m",
     "familjNyckel": "pendlar__pendelns_period"
@@ -56479,7 +56479,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Lös ut \\(g\\).</p>",
+    "ledtrad": "<p>Vilket samband för pendeln innehåller tyngdaccelerationen? Ska svaret bli större eller mindre än på jorden?</p>",
     "traningsniva": 2,
     "svarEnhet": "m/s²",
     "familjNyckel": "pendlar__tyngdacceleration_energi_och_pendelforsok"
@@ -57545,7 +57545,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Dela effekten med en fotons energi.</p>",
+    "ledtrad": "<p>Hur mycket energi träffar en kvadratmeter varje sekund? Hur stor energi har en foton?</p>",
     "traningsniva": 2,
     "familjNyckel": "ljus_partikelstrom__fotonens_energi"
   },
@@ -58055,7 +58055,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Bestäm pulsens energi.</p>",
+    "ledtrad": "<p>Hur mycket energi har en hel puls? Hur många fotoner räcker energin till?</p>",
     "traningsniva": 2,
     "familjNyckel": "ljus_partikelstrom__fotonens_energi"
   },
@@ -58105,7 +58105,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Total energi delat med tiden.</p>",
+    "ledtrad": "<p>Hur stor energi har alla fotonerna tillsammans? Under hur lång tid sänds de ut?</p>",
     "traningsniva": 2,
     "svarEnhet": "W",
     "familjNyckel": "ljus_partikelstrom__fotonens_energi"
@@ -59252,7 +59252,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 2,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Bestäm γ ur kvoten mellan tiderna.</p>",
+  "ledtrad": "<p>Vilken av tiderna är egentiden? Hur hör kvoten mellan tiderna ihop med farten?</p>",
   "svarstyp": "numeriskt",
   "rättSvar": 0.6,
   "tolerans": 0.005,
@@ -59576,7 +59576,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 2,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Jämför krafterna på partiklarna. Jämför sedan deras massor.</p>",
+  "ledtrad": "<p>Hur stora är krafterna på elektronen och protonen jämfört med varandra? Vilken av partiklarna är lättast att accelerera?</p>",
   "svarstyp": "alternativ",
   "rättSvar": null,
   "tolerans": null,
@@ -60821,7 +60821,7 @@ window.BANK2 = [
   "miniräknare": true,
   "geogebra": false,
   "självrättning": true,
-  "ledtrad": "<p>Använd skeppets fartkvot 0,60 i gammaformeln.</p>",
+  "ledtrad": "<p>Vilket värde har \\(v/c\\) för skeppet? Kan gammafaktorn bli mindre än 1?</p>",
   "spel": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
@@ -60848,7 +60848,7 @@ window.BANK2 = [
   "miniräknare": true,
   "geogebra": false,
   "självrättning": true,
-  "ledtrad": "<p>Använd partikelns fartkvot 0,80 i gammaformeln.</p>",
+  "ledtrad": "<p>Vilket värde har \\(v/c\\) för partikeln? Vad blir kvar under rottecknet?</p>",
   "spel": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
@@ -60875,7 +60875,7 @@ window.BANK2 = [
   "miniräknare": true,
   "geogebra": false,
   "självrättning": true,
-  "ledtrad": "<p>Använd protonens fartkvot 0,99 i gammaformeln.</p>",
+  "ledtrad": "<p>Hur nära 1 är \\(v/c\\) för protonen? Vad betyder det för nämnaren i gammafaktorn?</p>",
   "spel": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
@@ -60902,7 +60902,7 @@ window.BANK2 = [
   "miniräknare": true,
   "geogebra": false,
   "självrättning": true,
-  "ledtrad": "<p>Den tid som mäts i rymdskeppet är egentiden. Från jorden blir tiden längre.</p>",
+  "ledtrad": "<p>Var sker experimentet, och vilken klocka mäter därför egentiden? Blir tiden längre eller kortare från jorden?</p>",
   "spel": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
@@ -60931,7 +60931,7 @@ window.BANK2 = [
   "miniräknare": true,
   "geogebra": false,
   "självrättning": true,
-  "ledtrad": "<p>Livslängden i myonens vilosystem är egentiden.</p>",
+  "ledtrad": "<p>I vilket system är livslängden 2,2 µs uppmätt? Lever myonen längre eller kortare tid sett från marken?</p>",
   "spel": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
@@ -61005,7 +61005,7 @@ window.BANK2 = [
   "miniräknare": true,
   "geogebra": false,
   "självrättning": true,
-  "ledtrad": "<p>Titta på kurvan nära fartkvoten 1 och jämför med gammaformelns nämnare.</p>",
+  "ledtrad": "<p>Hur ser kurvan ut nära \\(v/c=1\\)? Vad händer med nämnaren i gammafaktorn där?</p>",
   "spel": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
@@ -61051,7 +61051,7 @@ window.BANK2 = [
   "miniräknare": true,
   "geogebra": false,
   "självrättning": true,
-  "ledtrad": "<p>Gå från 0,90 på den vågräta axeln upp till kurvan och vidare till gammaaxeln.</p>",
+  "ledtrad": "<p>Var på den vågräta axeln ligger 0,90? Vilket värde har kurvan där?</p>",
   "spel": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
@@ -61076,7 +61076,7 @@ window.BANK2 = [
   "miniräknare": true,
   "geogebra": false,
   "självrättning": true,
-  "ledtrad": "<p>Multiplicera egentiden med gammafaktorn.</p>",
+  "ledtrad": "<p>Vilken klocka mäter egentiden för måltiden? Vad betyder gammafaktorn 2,0 för tiden på jorden?</p>",
   "spel": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
@@ -61104,7 +61104,7 @@ window.BANK2 = [
   "miniräknare": true,
   "geogebra": false,
   "självrättning": true,
-  "ledtrad": "<p>Tiden i skeppet är egentiden.</p>",
+  "ledtrad": "<p>Vem mäter egentiden mellan hjärtslagen? Vilken gammafaktor ger farten?</p>",
   "spel": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
@@ -61132,7 +61132,7 @@ window.BANK2 = [
   "miniräknare": true,
   "geogebra": false,
   "självrättning": true,
-  "ledtrad": "<p>En längd i rörelse blir kortare med faktorn \\(1/\\gamma\\).</p>",
+  "ledtrad": "<p>Vilken längd är vilolängden? Vad händer med längden när skeppet rör sig förbi?</p>",
   "spel": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
@@ -61160,7 +61160,7 @@ window.BANK2 = [
   "miniräknare": true,
   "geogebra": false,
   "självrättning": true,
-  "ledtrad": "<p>Beräkna \\(\\sqrt{1-v^2/c^2}\\) först.</p>",
+  "ledtrad": "<p>Vilken gammafaktor ger farten? Blir staven längre eller kortare sett från laboratoriet?</p>",
   "spel": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
@@ -61189,7 +61189,7 @@ window.BANK2 = [
   "miniräknare": true,
   "geogebra": false,
   "självrättning": true,
-  "ledtrad": "<p>Avståndet mellan jorden och stjärnan är egenlängden.</p>",
+  "ledtrad": "<p>I vilket system är jorden och stjärnan i vila? Vad händer med avståndet för den som reser?</p>",
   "spel": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
@@ -61217,7 +61217,7 @@ window.BANK2 = [
   "miniräknare": true,
   "geogebra": false,
   "självrättning": true,
-  "ledtrad": "<p>Längdkontraktion gäller i en riktning.</p>",
+  "ledtrad": "<p>I vilken riktning rör sig skeppet? Påverkas måtten vinkelrätt mot rörelsen?</p>",
   "spel": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
@@ -61309,7 +61309,7 @@ window.BANK2 = [
   "miniräknare": true,
   "geogebra": false,
   "självrättning": true,
-  "ledtrad": "<p>Dela egenlängden med gammafaktorn.</p>",
+  "ledtrad": "<p>Vad betyder gammafaktorn 2,5 för en längd i rörelse? Ska svaret bli större eller mindre än 50 m?</p>",
   "spel": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
@@ -61338,7 +61338,7 @@ window.BANK2 = [
   "miniräknare": true,
   "geogebra": false,
   "självrättning": true,
-  "ledtrad": "<p>För myonen rör sig atmosfären, och sträckan blir kortare.</p>",
+  "ledtrad": "<p>Vad är det som rör sig i myonens vilosystem? Vad händer då med sträckan 15 km?</p>",
   "spel": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
@@ -61366,7 +61366,7 @@ window.BANK2 = [
   "miniräknare": true,
   "geogebra": false,
   "självrättning": true,
-  "ledtrad": "<p>Tunneln är i vila relativt marken. 300 m är dess egenlängd.</p>",
+  "ledtrad": "<p>Är tunneln i vila eller i rörelse sett från tåget? Vilken längd är då tunnelns vilolängd?</p>",
   "spel": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
@@ -61395,7 +61395,7 @@ window.BANK2 = [
   "miniräknare": true,
   "geogebra": false,
   "självrättning": true,
-  "ledtrad": "<p>Kvoten \\(L/L_0\\) är \\(\\sqrt{1-v^2/c^2}\\).</p>",
+  "ledtrad": "<p>Vilken kvot mellan längderna frågas det efter? Behöver du veta hur långt föremålet är?</p>",
   "spel": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
@@ -61469,7 +61469,7 @@ window.BANK2 = [
   "miniräknare": true,
   "geogebra": false,
   "självrättning": true,
-  "ledtrad": "<p>Räkna om massan till kg.</p>",
+  "ledtrad": "<p>Vilken enhet ska massan ha? Hur hör massa och energi ihop?</p>",
   "spel": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
@@ -61497,7 +61497,7 @@ window.BANK2 = [
   "miniräknare": true,
   "geogebra": false,
   "självrättning": true,
-  "ledtrad": "<p>Multiplicera massan med ljusfarten i kvadrat.</p>",
+  "ledtrad": "<p>Hur mycket energi motsvarar ett kilogram? Spelar det någon roll att det är just vatten?</p>",
   "spel": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
@@ -61581,7 +61581,7 @@ window.BANK2 = [
   "miniräknare": true,
   "geogebra": false,
   "självrättning": true,
-  "ledtrad": "<p>Rörelseenergin är den totala energin minus viloenergin.</p>",
+  "ledtrad": "<p>Hur stor är elektronens totala energi? Hur mycket av den är viloenergi?</p>",
   "spel": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
@@ -61681,7 +61681,7 @@ window.BANK2 = [
   "miniräknare": true,
   "geogebra": false,
   "självrättning": true,
-  "ledtrad": "<p>Tänk på vad som händer med massan i en kärnreaktion.</p>",
+  "ledtrad": "<p>Vad händer med den totala massan när energi frigörs i en kärnreaktion?</p>",
   "spel": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
@@ -61728,7 +61728,7 @@ window.BANK2 = [
   "miniräknare": true,
   "geogebra": false,
   "självrättning": true,
-  "ledtrad": "<p>Det är massminskningen som omvandlas till energi.</p>",
+  "ledtrad": "<p>Vilken massa omvandlas till energi, hela 1,0 kg eller bara en del? Vilken enhet ska den ha?</p>",
   "spel": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
@@ -61756,7 +61756,7 @@ window.BANK2 = [
   "miniräknare": true,
   "geogebra": false,
   "självrättning": true,
-  "ledtrad": "<p>Rörelseenergin är \\((\\gamma-1)E_0\\). Elektronens viloenergi i MeV finns i formelsamlingen.</p>",
+  "ledtrad": "<p>Hur stor är elektronens viloenergi i MeV? Hur många gånger viloenergin är den totala energin?</p>",
   "spel": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
@@ -61840,7 +61840,7 @@ window.BANK2 = [
   "miniräknare": true,
   "geogebra": false,
   "självrättning": true,
-  "ledtrad": "<p>Lös ut \\(B\\) ur sambandet för kraften på en ledare.</p>",
+  "ledtrad": "<p>Vilket samband gäller för kraften på en ledare i ett magnetfält? Vilken storhet är okänd?</p>",
   "spel": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
@@ -61868,7 +61868,7 @@ window.BANK2 = [
   "miniräknare": true,
   "geogebra": false,
   "självrättning": true,
-  "ledtrad": "<p>Lös ut \\(I\\). Glöm inte att räkna om centimeter till meter.</p>",
+  "ledtrad": "<p>Vilken storhet i sambandet för kraften är okänd? Vilken enhet ska längden ha?</p>",
   "spel": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
@@ -62337,7 +62337,7 @@ window.BANK2 = [
   "miniräknare": true,
   "geogebra": false,
   "självrättning": true,
-  "ledtrad": "<p>Peka med höger tumme i strömmens riktning.</p>",
+  "ledtrad": "<p>Åt vilket håll ska tummen peka när strömmen går in i pappret? Hur böjer sig då fingrarna?</p>",
   "spel": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
@@ -63431,7 +63431,7 @@ window.BANK2 = [
   "miniräknare": true,
   "geogebra": false,
   "självrättning": true,
-  "ledtrad": "<p>Gå upp från 4 på den vågräta axeln till linjen.</p>",
+  "ledtrad": "<p>Vad visar den vågräta axeln? Vilken spänning hör till farten 4 m/s på linjen?</p>",
   "spel": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
@@ -63558,7 +63558,7 @@ window.BANK2 = [
   "miniräknare": true,
   "geogebra": false,
   "självrättning": true,
-  "ledtrad": "<p>Komponenterna är kateter i en rätvinklig triangel.</p>",
+  "ledtrad": "<p>Vilken vinkel är det mellan den horisontella och den vertikala komponenten? Vilken sida i triangeln är det totala fältet?</p>",
   "spel": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
@@ -63826,7 +63826,7 @@ window.BANK2 = [
   "miniräknare": true,
   "geogebra": false,
   "självrättning": true,
-  "ledtrad": "<p>Sträckan K₁P är hypotenusan i en rätvinklig triangel.</p>",
+  "ledtrad": "<p>Vilken form har triangeln som sträckorna 12 cm och 5,0 cm bildar? Vilken sida är K₁P?</p>",
   "spel": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
@@ -63854,7 +63854,7 @@ window.BANK2 = [
   "miniräknare": true,
   "geogebra": false,
   "självrättning": true,
-  "ledtrad": "<p>Vägen är vinkelrät mot AB, så B, A och bilen bildar en rätvinklig triangel.</p>",
+  "ledtrad": "<p>Var ligger den räta vinkeln i triangeln med hörnen A, B och bilen? Vilken sida är den sökta?</p>",
   "spel": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
@@ -64017,7 +64017,7 @@ window.BANK2 = [
   "miniräknare": true,
   "geogebra": false,
   "självrättning": true,
-  "ledtrad": "<p>Vid det första minimumet är vägskillnaden en halv våglängd.</p>",
+  "ledtrad": "<p>Hur ligger vågorna i förhållande till varandra i ett minimum? Hur stor del av en våglängd är vägskillnaden i det första?</p>",
   "spel": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
@@ -65242,7 +65242,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Följ en vågrät linje från A till den lodräta axeln. Små tal (och negativa) betyder ljusstark.</p>",
+  "ledtrad": "<p>Vilket värde har den lodräta axeln på samma höjd som A? Åt vilket håll växer magnituden?</p>",
   "familjNyckel": "stjarnornas_utveckling__stjarnors_utveckling_och_hr_diagram",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
@@ -65479,7 +65479,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Gå rakt upp från C till färgbandet överst.</p>",
+  "ledtrad": "<p>Vilken bokstav i färgbandet ligger rakt ovanför C?</p>",
   "familjNyckel": "stjarnornas_utveckling__stjarnors_utveckling_och_hr_diagram",
   "svarstyp": "alternativ",
   "rättSvar": null,
@@ -65617,7 +65617,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Läs av P mot den lodräta axeln.</p>",
+  "ledtrad": "<p>Vilket värde har den lodräta axeln på samma höjd som P? Hur mycket ändras luminositeten mellan två rutlinjer?</p>",
   "familjNyckel": "farg_ljusstyrka__luminositet_radie_och_temperatur",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
@@ -65768,7 +65768,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Varje tunn rutlinje är en magnitud. De tjocka linjerna är −10, −5, 0 och så vidare.</p>",
+  "ledtrad": "<p>Mellan vilka två tjocka linjer ligger Rigel? Hur stor är skillnaden mellan två tunna linjer?</p>",
   "familjNyckel": "stjarnornas_utveckling__stjarnors_utveckling_och_hr_diagram",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
@@ -65840,7 +65840,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Gå rakt ned från Aldebaran till temperaturaxeln. Temperaturen ökar åt vänster.</p>",
+  "ledtrad": "<p>Vad visar den vågräta axeln rakt under Aldebaran? Åt vilket håll ökar temperaturen?</p>",
   "familjNyckel": "stjarnornas_utveckling__stjarnors_utveckling_och_hr_diagram",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
@@ -65959,7 +65959,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Magnitudskalan är omvänd: mindre tal betyder ljusare.</p>",
+  "ledtrad": "<p>Betyder ett litet eller ett stort magnitudtal att stjärnan ser ljusstark ut? Vad betyder minustecknet?</p>",
   "familjNyckel": "magnituder__apparent_och_absolut_magnitud",
   "svarstyp": "alternativ",
   "rättSvar": null,
@@ -66177,7 +66177,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 2,
   "arbetsinsats": 2,
-  "ledtrad": "<p>Avståndet ska vara i parsec.</p>",
+  "ledtrad": "<p>På vilket avstånd är den absoluta och den apparenta magnituden lika? Ligger stjärnan närmare eller längre bort än så?</p>",
   "familjNyckel": "magnituder__apparent_och_absolut_magnitud",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
@@ -66355,7 +66355,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Avståndet i parsec är 1 delat med parallaxen i bågsekunder.</p>",
+  "ledtrad": "<p>Hur långt bort är en stjärna med parallaxen 1″? Är den här stjärnan närmare eller längre bort?</p>",
   "familjNyckel": "avstandsmatning__synvinkel_parallax_och_avstandsenheter",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
@@ -66383,7 +66383,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Parallaxen i bågsekunder är 1 delat med avståndet i parsec.</p>",
+  "ledtrad": "<p>Hur stor parallax har en stjärna 1 pc bort? Vad händer med parallaxen när avståndet blir 20 gånger så stort?</p>",
   "familjNyckel": "avstandsmatning__synvinkel_parallax_och_avstandsenheter",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
@@ -66680,7 +66680,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Gör om till bågsekunder först.</p>",
+  "ledtrad": "<p>I vilken enhet ska parallaxen stå för att avståndet ska bli i parsec? Har en liten parallax ett kort eller långt avstånd?</p>",
   "familjNyckel": "avstandsmatning__synvinkel_parallax_och_avstandsenheter",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
@@ -70270,7 +70270,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 2,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Tänk dig först att strömpilen i B pekar rakt åt höger. Vrid sedan både ledaren och kraftpilen till figurens läge.</p>",
+  "ledtrad": "<p>Vad blir kraftens riktning om strömmen i B i stället pekar rakt åt höger? Vad händer med kraften när du vrider tillbaka ledaren?</p>",
   "svarstyp": "alternativ",
   "rättSvar": null,
   "tolerans": null,
@@ -70319,7 +70319,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 2,
   "arbetsinsats": 1,
-  "ledtrad": "<p>De långa pilarna visar fältet. Börja med att avgöra om strömmen går mot dig eller från dig.</p>",
+  "ledtrad": "<p>Går strömmen mot dig eller från dig i de två fallen? Åt vilket håll pekar då tummen?</p>",
   "svarstyp": "alternativ",
   "rättSvar": null,
   "tolerans": null,
@@ -70368,7 +70368,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Tänk på vilket håll ut ur en karta som ligger plant på ett bord motsvarar.</p>",
+  "ledtrad": "<p>Vilka riktningar på kartan motsvarar öster och norr? Vilken riktning i verkligheten motsvarar rakt ut ur kartan?</p>",
   "svarstyp": "alternativ",
   "rättSvar": null,
   "tolerans": null,
@@ -70417,7 +70417,7 @@ window.BANK2 = [
     "självrättning": true,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Skriv flödestätheten i tesla och den aktiva ledarlängden i meter.</p>",
+    "ledtrad": "<p>Hur stor del av ledaren ligger i fältet? Vilka enheter behöver räknas om?</p>",
     "svarstyp": "flera_delar",
     "svarFormat": [
       "numeriskt",
@@ -70451,7 +70451,7 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "<p>Hur stor är den magnetiska kraften på ledaren?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kraft på en vinkelrät ledare, F = BIℓ</p><p>Med SI-enheter blir kraften 0,038 · 3,4 · 0,095 N = 0,012274 N. Ström åt höger och fält in i pappret ger kraft uppåt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 mN.</p></div>",
-        "ledtrad": "<p>Skriv flödestätheten i tesla och den aktiva ledarlängden i meter.</p>",
+        "ledtrad": "<p>Hur stor del av ledaren ligger i fältet? Vilka enheter behöver räknas om?</p>",
         "traningsniva": 2,
         "arbetsinsats": 1
       },
@@ -70459,7 +70459,7 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "<p>Hur stor ska strömmen vara för att kraften ska bli 21 mN?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös ut strömmen, I = F/(Bℓ)</p><p>Den önskade kraften är 0,021 N. Strömmen blir 0,021/(0,038 · 0,095) A ≈ 5,82 A.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,8 A.</p></div>",
-        "ledtrad": "<p>Fältet och längden är desamma. Lös ut strömmen ur kraftsambandet.</p>",
+        "ledtrad": "<p>Vilka storheter är oförändrade? Behövs en större eller mindre ström än 3,4 A?</p>",
         "traningsniva": 2,
         "arbetsinsats": 1
       }
@@ -70583,7 +70583,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 3,
   "arbetsinsats": 2,
-  "ledtrad": "<p>Gå längs ledaren från P. Jämför först varje del med magnetfältet och använd sedan högerhandsregeln.</p>",
+  "ledtrad": "<p>Vilka delar av ledaren är parallella med fältet? Vilken kraft får de delarna?</p>",
   "svarstyp": "alternativ",
   "rättSvar": null,
   "tolerans": null,
@@ -70750,7 +70750,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 3,
   "arbetsinsats": 2,
-  "ledtrad": "<p>Bestäm kraftens riktning i en zon i taget innan du lägger ihop bidragen.</p>",
+  "ledtrad": "<p>Åt vilket håll verkar kraften i var och en av zonerna? Samverkar krafterna eller motverkar de varandra?</p>",
   "svarstyp": "alternativ",
   "rättSvar": null,
   "tolerans": null,
@@ -70799,7 +70799,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 3,
   "arbetsinsats": 2,
-  "ledtrad": "<p>Skilj på kraften på ledaren och kraften på föremålet som står på vågen.</p>",
+  "ledtrad": "<p>Vilket föremål står på vågen? Vad säger Newtons tredje lag om kraften på magneten?</p>",
   "svarstyp": "alternativ",
   "rättSvar": null,
   "tolerans": null,
@@ -70848,7 +70848,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 2,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Skissa ledaren på var sin sida om riktningen för maximal kraft.</p>",
+  "ledtrad": "<p>Vid vilken vinkel är kraften störst? Vilken annan vinkel ligger lika långt från den?</p>",
   "svarstyp": "alternativ",
   "rättSvar": null,
   "tolerans": null,
@@ -70896,7 +70896,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 3,
   "arbetsinsats": 2,
-  "ledtrad": "<p>Rita två små fältpilar i varje punkt P. För en ledare är fältpilen tangent till en cirkel kring ledaren.</p>",
+  "ledtrad": "<p>Åt vilket håll pekar fältet från var och en av källorna i P? Pekar de två fälten åt samma håll?</p>",
   "svarstyp": "alternativ",
   "rättSvar": null,
   "tolerans": null,
@@ -70943,7 +70943,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 2,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Leta först efter två ledare vars bidrag tar ut varandra.</p>",
+  "ledtrad": "<p>Vilka två ledare ligger på var sin sida om P? Vad händer när deras fält läggs ihop?</p>",
   "svarstyp": "alternativ",
   "rättSvar": null,
   "tolerans": null,
@@ -70991,7 +70991,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 3,
   "arbetsinsats": 2,
-  "ledtrad": "<p>Markera fältpilarna i P. Två pilar sammanfaller och den tredje är vinkelrät mot dem.</p>",
+  "ledtrad": "<p>Åt vilket håll pekar fältet från var och en av ledarna? Vilka av fälten är parallella?</p>",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "svarEnhet": "mT",
@@ -71031,7 +71031,7 @@ window.BANK2 = [
   "familj": "Induktiv och kapacitiv reaktans",
   "t": "<p>En ideal kondensator har reaktansen 120 Ω vid 50 Hz. Vid vilken frekvens är reaktansen 30 Ω?</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kapacitiv reaktans</p><p>\\(X_C=1/(2\\pi fC)\\). När reaktansen blir en fjärdedel måste frekvensen bli fyra gånger så hög.</p></li><li><p class=\"facit-rubrik\">Ny frekvens</p><p>4 · 50 Hz = 200 Hz.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 200 Hz.</p></div>",
-  "ledtrad": "<p>Produkten av frekvens och kapacitiv reaktans är konstant för samma kondensator.</p>",
+  "ledtrad": "<p>Hur ändras en kondensators reaktans när frekvensen ökar? Hur många gånger mindre ska reaktansen bli?</p>",
   "niva": "E",
   "poang": "1/0/0",
   "formaga": [
@@ -71056,7 +71056,7 @@ window.BANK2 = [
   "familj": "Reaktans och frekvens i grafer och kretsar",
   "t": "<p>Två ideala komponenter undersöks var för sig. Vilken komponent är spolen?</p><table class=\"data\"><thead><tr><th scope=\"col\">Frekvens (Hz)</th><th scope=\"col\">P (Ω)</th><th scope=\"col\">Q (Ω)</th></tr></thead><tbody><tr><td>100</td><td>18</td><td>72</td></tr><tr><td>200</td><td>36</td><td>36</td></tr></tbody></table>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Frekvensberoendet</p><p>Spolens reaktans ökar när frekvensen ökar. Kondensatorns reaktans minskar.</p></li><li><p class=\"facit-rubrik\">Avläsning</p><p>För P fördubblas reaktansen när frekvensen fördubblas.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> Komponent P.</p></div>",
-  "ledtrad": "<p>Följ samma komponent från den första raden till den andra.</p>",
+  "ledtrad": "<p>Vad händer med spolens reaktans när frekvensen fördubblas? Vilken av komponenterna gör så?</p>",
   "niva": "E",
   "poang": "1/0/0",
   "formaga": [
@@ -71098,7 +71098,7 @@ window.BANK2 = [
   "familj": "Induktiv och kapacitiv reaktans",
   "t": "<p>En ideal spole ansluts till 100 Hz. Spänningens effektivvärde är 6,0 V och strömmens effektivvärde är 0,15 A. Bestäm induktansen.</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Reaktans ur mätvärdena</p><p>\\(X_L=U/I=6{,}0/0{,}15=40\\,\\Omega\\).</p></li><li><p class=\"facit-rubrik\">Induktans ur reaktansen</p><p>\\(L=X_L/(2\\pi f)=40/(200\\pi)\\,\\mathrm H\\approx 63{,}7\\,\\mathrm{mH}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 64 mH.</p></div>",
-  "ledtrad": "<p>Bestäm först komponentens reaktans.</p>",
+  "ledtrad": "<p>Hur stor reaktans har spolen enligt spänningen och strömmen? Hur beror reaktansen på frekvensen?</p>",
   "niva": "C",
   "poang": "0/1/0",
   "formaga": [
@@ -71123,7 +71123,7 @@ window.BANK2 = [
   "familj": "Induktiv och kapacitiv reaktans",
   "t": "<p>En sinusformad spänning med effektivvärdet 8,0 V läggs över en ideal kondensator på 25 μF. Vid vilken frekvens blir strömmens effektivvärde 0,40 A?</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kondensatorns reaktans</p><p>\\(X_C=U/I=8{,}0/0{,}40=20\\,\\Omega\\).</p></li><li><p class=\"facit-rubrik\">Lös ut frekvensen</p><p>\\(f=1/(2\\pi CX_C)=1/(2\\pi\\cdot25\\cdot10^{-6}\\cdot20)\\,\\mathrm{Hz}\\approx318{,}3\\,\\mathrm{Hz}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 318 Hz.</p></div>",
-  "ledtrad": "<p>Skriv kapacitansen i farad innan du sätter in den.</p>",
+  "ledtrad": "<p>Vilken reaktans krävs för den strömmen? Hur många farad är 25 μF?</p>",
   "niva": "C",
   "poang": "0/1/0",
   "formaga": [
@@ -71198,7 +71198,7 @@ window.BANK2 = [
   "familj": "Reaktans och frekvens i grafer och kretsar",
   "t": "<p>Tabellen gäller en seriekrets med resistor, ideal spole och ideal kondensator. Spänningens effektivvärde hålls konstant. Vid vilken av de tre frekvenserna blir strömmen störst?</p><table class=\"data\"><thead><tr><th scope=\"col\">Frekvens (Hz)</th><th scope=\"col\">Spole (Ω)</th><th scope=\"col\">Kondensator (Ω)</th></tr></thead><tbody><tr><td>100</td><td>20</td><td>80</td></tr><tr><td>200</td><td>40</td><td>40</td></tr><tr><td>400</td><td>80</td><td>20</td></tr></tbody></table>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Strömmen vid resonans</p><p>Impedansen är minst när de båda reaktanserna tar ut varandra.</p></li><li><p class=\"facit-rubrik\">Jämförelse i tabellen</p><p>Vid 200 Hz är såväl den induktiva som den kapacitiva reaktansen 40 Ω.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 200 Hz.</p></div>",
-  "ledtrad": "<p>Jämför skillnaden mellan reaktanserna vid varje frekvens.</p>",
+  "ledtrad": "<p>Vad bestämmer hur stor strömmen blir i en seriekrets? När är skillnaden mellan reaktanserna minst?</p>",
   "niva": "C",
   "poang": "0/1/0",
   "formaga": [
@@ -71223,7 +71223,7 @@ window.BANK2 = [
   "familj": "Reaktans och frekvens i grafer och kretsar",
   "t": "<p>Vid en viss frekvens har komponenterna i en seriekrets resistansen 12 Ω, den induktiva reaktansen 21 Ω och den kapacitiva reaktansen 16 Ω. Spänningens effektivvärde är 26 V. Bestäm strömmens effektivvärde.</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Seriekretsens impedans</p><p>\\(Z=\\sqrt{R^2+(X_L-X_C)^2}=\\sqrt{12^2+5^2}\\,\\Omega=13\\,\\Omega\\).</p></li><li><p class=\"facit-rubrik\">Ström från effektivvärdena</p><p>\\(I=U/Z=26/13\\,\\mathrm A=2\\,\\mathrm A\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 2 A.</p></div>",
-  "ledtrad": "<p>Spolens och kondensatorns reaktanser har motsatt verkan.</p>",
+  "ledtrad": "<p>Hur samverkar spolens och kondensatorns reaktanser? Kan resistansen adderas direkt till dem?</p>",
   "niva": "C",
   "poang": "0/1/0",
   "formaga": [
@@ -71248,7 +71248,7 @@ window.BANK2 = [
   "familj": "Resonans i LC-krets",
   "t": "<p>Vid 100 Hz har en spole reaktansen 15 Ω och en kondensator reaktansen 60 Ω. Komponenterna kopplas i serie. Vid vilken frekvens är deras reaktanser lika stora?</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ändra frekvensen med en faktor</p><p>Om frekvensen multipliceras med k blir reaktanserna 15k Ω respektive 60/k Ω.</p></li><li><p class=\"facit-rubrik\">Villkoret för resonans</p><p>15k = 60/k ger k² = 4. Frekvensen är positiv, alltså k = 2 och f = 200 Hz.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 200 Hz.</p></div>",
-  "ledtrad": "<p>När frekvensen ändras ökar den ena reaktansen samtidigt som den andra minskar.</p>",
+  "ledtrad": "<p>Vilken av reaktanserna ökar när frekvensen ökar, och vilken minskar? Hur beror var och en av dem på frekvensen?</p>",
   "niva": "C",
   "poang": "0/1/0",
   "formaga": [
@@ -71283,7 +71283,7 @@ window.BANK2 = [
   "geogebra": false,
   "självrättning": true,
   "t": "<p>En ideal transformator har 600 varv på primärsidan, som ansluts till 24 V växelspänning. På sekundärsidan finns uttag efter 100, 150 och 300 varv, räknat från en gemensam anslutning. Vilket uttag ska användas tillsammans med den gemensamma anslutningen för att få 6,0 V?</p>",
-  "ledtrad": "<p>Jämför den önskade spänningen med primärspänningen.</p>",
+  "ledtrad": "<p>Hur många gånger lägre än primärspänningen ska spänningen vara? Hur många varv krävs då?</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Spänningen per varv</p><p>På primärsidan är den 24/600 = 0,040 V per varv. Den är lika stor på sekundärsidan.</p></li><li><p class=\"facit-rubrik\">Välj antal varv</p><p>6,0/0,040 = 150 varv.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> Uttaget efter 150 varv.</p></div>",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
@@ -71307,7 +71307,7 @@ window.BANK2 = [
   "geogebra": false,
   "självrättning": true,
   "t": "<p>En överföringsledning har resistansen 0,80 Ω totalt för fram- och återledaren. Effekten som matas in i ledningen är 12 kW vid 300 V. Man höjer spänningen till 600 V och matar in samma effekt. Med hur många watt minskar värmeförlusten i ledningen? Anta effektfaktor 1 och använd effektivvärden.</p>",
-  "ledtrad": "<p>Räkna ut strömmen vid båda spänningarna innan du jämför förlusterna.</p>",
+  "ledtrad": "<p>Hur stor är strömmen i ledningen vid var och en av spänningarna? Vad händer med förlusten när strömmen minskar?</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Strömmarna vid de två spänningarna</p><p>I = P/U ger först 12 000/300 = 40 A och sedan 12 000/600 = 20 A.</p></li><li><p class=\"facit-rubrik\">Skillnaden i värmeförlust</p><p>Förlusteffekten är RI². Minskningen är 0,80 · (40² − 20²) W = 960 W.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 960 W.</p></div>",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
@@ -71332,7 +71332,7 @@ window.BANK2 = [
   "geogebra": false,
   "självrättning": true,
   "t": "<p>Vid ett belastningsprov mäts växelspänning och ström på båda sidor av en transformator. Värdena i tabellen är effektivvärden. Effektfaktorn är 1 på båda sidor. Vilken verkningsgrad har transformatorn vid provet?</p><table class=\"data\"><thead><tr><th scope=\"col\">Sida</th><th scope=\"col\">Spänning (V)</th><th scope=\"col\">Ström (A)</th></tr></thead><tbody><tr><td>Primär</td><td>120</td><td>0,50</td></tr><tr><td>Sekundär</td><td>18</td><td>3,0</td></tr></tbody></table>",
-  "ledtrad": "<p>Identifiera först vilken sida som tar emot effekt och vilken som levererar den till lasten.</p>",
+  "ledtrad": "<p>Vilken sida tar emot effekt, och vilken lämnar den vidare? Hur får du effekten ur tabellen?</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tillförd och avgiven effekt</p><p>Primärsidan tar emot 120 · 0,50 = 60 W. Sekundärsidan levererar 18 · 3,0 = 54 W.</p></li><li><p class=\"facit-rubrik\">Andelen som når lasten</p><p>η = 54/60 = 0,90, vilket motsvarar 90 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 90 %.</p></div>",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
@@ -71382,7 +71382,7 @@ window.BANK2 = [
   "geogebra": false,
   "självrättning": true,
   "t": "<p>Ett oscilloskop visar spänningen över kondensatorn i en fritt svängande LC-krets. Spänningen når en positiv topp vid 0,40 ms. Nästa topp, som är negativ, kommer vid 0,90 ms. Vilken frekvens svänger kretsen med?</p>",
-  "ledtrad": "<p>En period går från en positiv topp till nästa positiva topp.</p>",
+  "ledtrad": "<p>Hur stor del av en period är det från en positiv topp till nästa negativa?</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från positiv till negativ topp</p><p>Tidsskillnaden är 0,90 − 0,40 = 0,50 ms. Den motsvarar en halv period.</p></li><li><p class=\"facit-rubrik\">Använd f = 1/T</p><p>En hel period är 1,0 ms. Frekvensen är 1/(0,0010 s) = 1 000 Hz = 1,0 kHz.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 1,0 kHz.</p></div>",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
@@ -71408,7 +71408,7 @@ window.BANK2 = [
   "geogebra": false,
   "självrättning": true,
   "t": "<p>En radiomottagare har en fast spole och en kondensator som kan ställas in steglöst mellan 40 och 160 pF. När kapacitansen är 160 pF är resonansfrekvensen 0,80 MHz. Vilken av stationerna i listan kan mottagaren ställas in på?</p>",
-  "ledtrad": "<p>Bestäm frekvensen vid var och en av kondensatorns två ytterlägen.</p>",
+  "ledtrad": "<p>Vid vilken kapacitans är resonansfrekvensen högst? Hur ändras frekvensen när kapacitansen blir en fjärdedel?</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bandets nedre gräns</p><p>Resonansfrekvensen f = 1/(2π√(LC)) är lägst vid störst kapacitans. Den nedre gränsen är alltså 0,80 MHz.</p></li><li><p class=\"facit-rubrik\">Bandets övre gräns</p><p>När kapacitansen minskar från 160 till 40 pF blir frekvensen dubbelt så stor. Intervallet sträcker sig till 1,60 MHz. Av alternativen ligger bara 1,20 MHz i intervallet.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> Stationen på 1,20 MHz.</p></div>",
   "svarstyp": "alternativ",
   "rättSvar": null,
@@ -71450,7 +71450,7 @@ window.BANK2 = [
   "geogebra": false,
   "självrättning": true,
   "t": "<p>I en ideal LC-krets växlar energin mellan kondensatorn och spolen. Vid ett visst ögonblick finns 36 % av kretsens totala energi i kondensatorn. Hur många procent av strömmens toppvärde är strömmens belopp då?</p>",
-  "ledtrad": "<p>Jämför spolens energi i detta ögonblick med dess största möjliga energi.</p>",
+  "ledtrad": "<p>Hur stor del av energin finns i spolen? Hur beror spolens energi på strömmen?</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin i spolen</p><p>I spolen finns då 64 % av den totala energin. Vid strömmens toppvärde finns hela energin i spolen.</p></li><li><p class=\"facit-rubrik\">Jämför strömmarna</p><p>Spolens energi är LI²/2. Därför är (I/I<sub>max</sub>)² = 0,64. Beloppet är √0,64 = 0,80 av toppvärdet.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 80 %.</p></div>",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
@@ -71527,7 +71527,7 @@ window.BANK2 = [
   "geogebra": false,
   "självrättning": true,
   "t": "<p>Ett instrument registrerar en partikelstråle endast om partiklarnas de Broglie-våglängd är minst 0,20 nm. Vid farten 600 m/s har partiklarna våglängden 0,15 nm. Hur mycket måste farten minst sänkas för att samma sorts partiklar ska kunna registreras? Räkna med icke-relativistiska farter.</p>",
-  "ledtrad": "<p>Bestäm först farten precis vid instrumentets gräns.</p>",
+  "ledtrad": "<p>Vad händer med våglängden när farten minskar? Vilken fart ger precis gränsvärdet 0,20 nm?</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sök den högsta fart som klarar gränsen</p><p>För samma partikelmassa är λv = h/m konstant. Vid gränsen är farten 600 · 0,15/0,20 = 450 m/s.</p></li><li><p class=\"facit-rubrik\">Beräkna sänkningen</p><p>Farten måste sänkas med minst 600 − 450 = 150 m/s.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 150 m/s.</p></div>",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
@@ -71553,7 +71553,7 @@ window.BANK2 = [
   "geogebra": false,
   "självrättning": true,
   "t": "<p>I ett försök med elektrondiffraktion är radien hos en viss ring på skärmen proportionell mot elektronernas de Broglie-våglängd. Elektronerna accelereras från vila. Först är ringens radie 18 mm. Vilken av ändringarna skulle minska radien till 9 mm om försöksuppställningen i övrigt är oförändrad? Räkna med icke-relativistiska farter.</p>",
-  "ledtrad": "<p>Undersök först vilken rörelsemängd som ger den önskade ringradien.</p>",
+  "ledtrad": "<p>Hur mycket ska våglängden ändras? Hur ändras då rörelsemängden, och hur hör den ihop med spänningen?</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Halvera ringens radie</p><p>Då måste även våglängden halveras. Sambandet λ = h/p ger att elektronernas rörelsemängd behöver fördubblas.</p></li><li><p class=\"facit-rubrik\">Koppla rörelsemängden till spänningen</p><p>Rörelseenergin p²/(2m) måste fyrdubblas. Den energi elektronen får är eU, så accelerationsspänningen måste fyrdubblas.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> Fyrdubbla accelerationsspänningen.</p></div>",
   "svarstyp": "alternativ",
   "rättSvar": null,
@@ -71779,7 +71779,7 @@ window.BANK2 = [
     "svarVardesiffror": 2,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Bestäm först tågets egenlängd, som inte beror på farten.</p>",
+    "ledtrad": "<p>Hur långt är tåget när det står stilla? Beror den längden på farten?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -71828,7 +71828,7 @@ window.BANK2 = [
   "geogebra": false,
   "självrättning": true,
   "t": "<p>En galax ligger 40 Mpc bort. Hubblekonstanten är 70 km/(s·Mpc). Galaxens uppmätta hastighet bort från oss är 2 500 km/s. Vilken hastighet längs siktlinjen har galaxen utöver den som Hubbles lag ger?</p>",
-  "ledtrad": "<p>Den uppmätta hastigheten är summan av två bidrag.</p>",
+  "ledtrad": "<p>Vilken hastighet ger expansionen på det avståndet? Vad är det då som ger resten av den uppmätta hastigheten?</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna expansionens bidrag</p><p>Enligt v = H₀d ger expansionen 70 · 40 = 2 800 km/s bort från oss.</p></li><li><p class=\"facit-rubrik\">Jämför med mätningen</p><p>Det extra bidraget är 2 500 − 2 800 = −300 km/s. Galaxens egenrörelse har alltså en komponent mot oss även om den totalt avlägsnar sig.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> −300 km/s.</p></div>",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
@@ -71882,7 +71882,7 @@ window.BANK2 = [
   "geogebra": false,
   "självrättning": true,
   "t": "<p>I två modeller av universums expansion följer astronomer avståndet mellan två galaxer som enbart följer expansionen. Tabellen visar avståndet vid tre tidpunkter med lika lång tid emellan. Vilken slutsats stöds av tabellen?</p><table class=\"data\"><thead><tr><th scope=\"col\">Modell</th><th scope=\"col\">Första (Mpc)</th><th scope=\"col\">Andra (Mpc)</th><th scope=\"col\">Tredje (Mpc)</th></tr></thead><tbody><tr><td>A</td><td>40</td><td>48</td><td>54</td></tr><tr><td>B</td><td>40</td><td>46</td><td>54</td></tr></tbody></table>",
-  "ledtrad": "<p>Jämför ändringen under första intervallet med ändringen under det andra.</p>",
+  "ledtrad": "<p>Hur mycket ändras avståndet under det första intervallet, och under det andra? Vad säger det om expansionstakten?</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför avståndsökningen under lika lång tid</p><p>I modell A ökar avståndet först med 8 Mpc och sedan med 6 Mpc. I B ökar det först med 6 Mpc och sedan med 8 Mpc.</p></li><li><p class=\"facit-rubrik\">Tolka ändringen i medelhastighet</p><p>Båda avstånden fortsätter att öka. Ökningen per tidsintervall avtar i A och tilltar i B.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> Expansionens medelhastighet mellan galaxerna minskar i A och ökar i B.</p></div>",
   "svarstyp": "alternativ",
   "rättSvar": null,
@@ -72074,7 +72074,7 @@ window.BANK2 = [
     "svarVardesiffror": 2,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Skriv båda energierna som ett tal gånger \\(mc^2\\).</p>",
+    "ledtrad": "<p>Hur skriver du båda energierna med samma faktor \\(mc^2\\)? Vad kan sedan förkortas bort?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -72124,7 +72124,7 @@ window.BANK2 = [
     "visaAlternativ": true,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Totala energin är \\(\\gamma mc^2\\). Jämför \\(\\gamma\\) vid de två farterna.</p>",
+    "ledtrad": "<p>Vilken storhet i den totala energin ändras med farten? Hur stor är den vid de två farterna?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -72235,7 +72235,7 @@ window.BANK2 = [
     "svarVardesiffror": 2,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Märkningen anger effektivvärden. Räkna först ut den vanliga strömmen.</p>",
+    "ledtrad": "<p>Är 230 V ett effektivvärde eller ett toppvärde? Hur stort är strömmens effektivvärde?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -72313,7 +72313,7 @@ window.BANK2 = [
     "svarVardesiffror": 2,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Sätt in tiden i sekunder. Vinkeln \\(100\\pi t\\) är i radianer.</p>",
+    "ledtrad": "<p>Hur många sekunder är 2,5 ms? Räknar du vinkeln \\(100\\pi t\\) i grader eller radianer?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -72340,7 +72340,7 @@ window.BANK2 = [
     "svarEnhet": "varv",
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Spänningen sänks lika många gånger som antalet varv minskar.</p>",
+    "ledtrad": "<p>Hur många gånger lägre blir spänningen? Vad betyder det för antalet varv?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -72493,7 +72493,7 @@ window.BANK2 = [
   "geogebra": false,
   "självrättning": true,
   "t": "<p>En ljuspuls går genom 12 m glasfiber. En annan puls går samtidigt lika långt i vakuum. I fibern färdas pulsen med hastigheten 2,0 · 10⁸ m/s. Hur många nanosekunder senare kommer pulsen i fibern fram?</p>",
-  "ledtrad": "<p>Beräkna en gångtid för varje väg innan du jämför dem.</p>",
+  "ledtrad": "<p>Hur lång tid tar det för ljuset i fibern, och hur lång tid tar det i vakuum?</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna gångtiderna</p><p>I fibern tar det 12/(2,0 · 10⁸) s = 60 ns. I vakuum blir tiden cirka 12/(3,0 · 10⁸) s = 40 ns.</p></li><li><p class=\"facit-rubrik\">Jämför ankomsttiderna</p><p>Pulsen i fibern behöver cirka 60 − 40 = 20 ns längre tid.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> Cirka 20 ns.</p></div>",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
@@ -72519,7 +72519,7 @@ window.BANK2 = [
   "geogebra": false,
   "självrättning": true,
   "t": "<p>En ljuskälla sänder samtidigt ut ljus med frekvenserna 500 THz och 600 THz. Ljuset passerar ett filter som bara släpper igenom våglängder mellan 550 och 650 nm i luft. Vilken del av ljuset kommer igenom? Räkna med ljusets hastighet i vakuum.</p>",
-  "ledtrad": "<p>En högre frekvens ger en kortare våglängd.</p>",
+  "ledtrad": "<p>Vilka våglängder motsvarar de två frekvenserna? Vilka av dem ligger inom filtrets område?</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Översätt frekvens till våglängd</p><p>Med λ = c/f blir våglängden cirka 600 nm för 500 THz och cirka 500 nm för 600 THz.</p></li><li><p class=\"facit-rubrik\">Jämför med filtrets intervall</p><p>600 nm ligger mellan 550 och 650 nm. Det ljuset har frekvensen 500 THz. Det andra ljuset stoppas.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> Bara ljuset med frekvensen 500 THz.</p></div>",
   "svarstyp": "alternativ",
   "rättSvar": null,
@@ -72565,7 +72565,7 @@ window.BANK2 = [
   "geogebra": false,
   "självrättning": true,
   "t": "<p>En radiosändare skickar en kort signal som innehåller 240 hela svängningar. Signalens våglängd i luft är 1,25 m. Hur lång tid tar det från det att signalens början når en mottagare tills dess slut når samma mottagare?</p>",
-  "ledtrad": "<p>Skilj på en svängnings längd och hela signalens längd.</p>",
+  "ledtrad": "<p>Hur lång är hela signalen när den innehåller 240 våglängder? Hur fort rör den sig?</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm signalens längd i rummet</p><p>240 våglängder upptar 240 · 1,25 = 300 m längs färdvägen.</p></li><li><p class=\"facit-rubrik\">Räkna om längden till en tid</p><p>I luft är vågens hastighet cirka 3,00 · 10⁸ m/s. Tiden för 300 m att passera mottagaren är cirka 1,00 · 10⁻⁶ s = 1,00 μs.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> Cirka 1,00 μs.</p></div>",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
@@ -72591,7 +72591,7 @@ window.BANK2 = [
   "geogebra": false,
   "självrättning": true,
   "t": "<p>Två lasrar ger lika stor effekt i smala ljusstrålar. Den ena har våglängden 450 nm och den andra 675 nm. Under en kort tid sänder den första ut 8,0 miljarder fotoner. Hur många miljarder fotoner sänder den andra ut under lika lång tid?</p>",
-  "ledtrad": "<p>Håll isär strålens totala energi och energin hos en enskild foton.</p>",
+  "ledtrad": "<p>Hur stor energi har en foton i var och en av strålarna? Vad är lika för de två lasrarna?</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför energin</p><p>Lika effekt under lika lång tid ger lika stor total energi. Energin per foton är hc/λ, så en foton vid 675 nm har 450/675 = 2/3 så mycket energi som en vid 450 nm.</p></li><li><p class=\"facit-rubrik\">Jämför antalet fotoner</p><p>Den andra lasern behöver då sända 3/2 så många fotoner. Det blir 8,0 · 3/2 = 12 miljarder.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 12 miljarder fotoner.</p></div>",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
@@ -72876,7 +72876,7 @@ window.BANK2 = [
     "visaAlternativ": true,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Jämför våglängden för ljud och för ljus med dörrens bredd.</p>",
+    "ledtrad": "<p>Hur stor är ljudets våglängd jämfört med dörrens bredd? Hur är det med ljusets?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -72904,7 +72904,7 @@ window.BANK2 = [
     "svarVardesiffror": 2,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Amplituden räknas från jämviktsläget, inte från dalen.</p>",
+    "ledtrad": "<p>Varifrån mäts amplituden? Hur stor del av avståndet mellan topp och dal är den?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -72932,7 +72932,7 @@ window.BANK2 = [
     "svarVardesiffror": 2,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Vågen flyttar sig en viss sträcka på en viss tid.</p>",
+    "ledtrad": "<p>Hur långt kommer vågen på 6,0 s? Hur långt kommer den då på en sekund?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -73015,7 +73015,7 @@ window.BANK2 = [
     "svarEnhet": "linjer",
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Räkna alla möjliga hopp nedåt mellan två nivåer.</p>",
+    "ledtrad": "<p>Vilka nivåer kan elektronen stanna på längs vägen? Hur många olika hopp nedåt finns det?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -73043,7 +73043,7 @@ window.BANK2 = [
     "svarVardesiffror": 2,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Fotonens energi är skillnaden mellan nivåerna.</p>",
+    "ledtrad": "<p>Vilka två nivåer handlar hoppet om? Vart tar energin vägen när elektronen faller?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -73170,7 +73170,7 @@ window.BANK2 = [
     "svarVardesiffror": 2,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Räkna först energin i joule och gör sedan om till elektronvolt.</p>",
+    "ledtrad": "<p>Hur hör en fotons energi ihop med våglängden? Vilken enhet passar bäst för en så liten energi?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -73220,7 +73220,7 @@ window.BANK2 = [
     "visaAlternativ": true,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Räkna ut våglängden och jämför med det synliga området.</p>",
+    "ledtrad": "<p>Vilken våglängd har fotonen? Ligger den inom det synliga området?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -73363,7 +73363,7 @@ window.BANK2 = [
     "svarVardesiffror": 2,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Läs av hur lång tid det tar innan kurvan upprepar sig.</p>",
+    "ledtrad": "<p>Hur lång tid går det innan kurvan upprepar sig? Hur hör den tiden ihop med pendelns längd?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -73611,7 +73611,7 @@ window.BANK2 = [
     "svarVardesiffror": 2,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Bestäm först fältstyrkan mellan plattorna.</p>",
+    "ledtrad": "<p>Hur stark är det elektriska fältet mellan plattorna? Vilken kraft ger det på dammkornets laddning?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -73964,7 +73964,7 @@ window.BANK2 = [
     "svarVardesiffror": 2,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Räkna om omloppstiden till sekunder och bestäm först månens fart.</p>",
+    "ledtrad": "<p>Hur många sekunder är 27,3 dygn? Hur långt hinner månen på den tiden?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -74127,7 +74127,7 @@ window.BANK2 = [
     "svarVardesiffror": 2,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Bestäm först farten för bladet vid kanten.</p>",
+    "ledtrad": "<p>Hur lång sträcka rör sig bladet på ett varv? Vilken fart ger det?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -74232,7 +74232,7 @@ window.BANK2 = [
     "svarVardesiffror": 2,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Gammafaktorn är kvoten mellan de två tiderna.</p>",
+    "ledtrad": "<p>I vilket system är livslängden 2,2 µs uppmätt? Vad säger gammafaktorn om livslängden i ringen?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -74261,7 +74261,7 @@ window.BANK2 = [
     "svarVardesiffror": 2,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Kvoten mellan tiderna ger roten \\(\\sqrt{1-v^2/c^2}\\).</p>",
+    "ledtrad": "<p>Vilken klocka mäter egentiden för filmen? Vad säger kvoten mellan tiderna om farten?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -74335,7 +74335,7 @@ window.BANK2 = [
     "svarVardesiffror": 2,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Räkna först livslängden mätt i laboratoriet.</p>",
+    "ledtrad": "<p>Hur länge lever pionen sett från laboratoriet? Hur långt hinner den på den tiden?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -74392,7 +74392,7 @@ window.BANK2 = [
     "svarVardesiffror": 2,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Räkna med många decimaler i roten. Skillnaden är liten.</p>",
+    "ledtrad": "<p>Hur mycket skiljer sig gammafaktorn från 1? Hur många decimaler behövs för att skillnaden ska synas?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -74420,7 +74420,7 @@ window.BANK2 = [
     "svarVardesiffror": 2,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Räkna först ut ringens area i m².</p>",
+    "ledtrad": "<p>Hur stor area har ringen? Vilken vinkel har fältet mot ringens yta?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -74449,7 +74449,7 @@ window.BANK2 = [
     "svarVardesiffror": 2,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Spänningen beror på hur snabbt flödet ändras. Läs av lutningen.</p>",
+    "ledtrad": "<p>Hur mycket ändras flödet under de första 0,30 sekunderna? Vad betyder kurvans lutning?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -74506,7 +74506,7 @@ window.BANK2 = [
     "svarVardesiffror": 2,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Omvandla cm², mT och µs till SI-enheter först.</p>",
+    "ledtrad": "<p>Hur mycket ändras flödet genom ett varv? Vilka enheter behöver räknas om?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -74534,7 +74534,7 @@ window.BANK2 = [
     "svarVardesiffror": 2,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Lös ut tiden ur induktionslagen.</p>",
+    "ledtrad": "<p>Vad bestämmer hur stor den inducerade spänningen blir? Vilken storhet i sambandet är okänd?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -74612,7 +74612,7 @@ window.BANK2 = [
     "svarVardesiffror": 2,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Räkna först den inducerade spänningen.</p>",
+    "ledtrad": "<p>Hur stor spänning induceras i spolen? Vilken ström driver den genom resistansen?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -75164,7 +75164,7 @@ window.BANK2 = [
     "svarVardesiffror": 2,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Omvandla mH och kHz till H och Hz innan du sätter in.</p>",
+    "ledtrad": "<p>Hur beror en spoles reaktans på frekvensen? Vilka enheter ska induktansen och frekvensen ha?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -75192,7 +75192,7 @@ window.BANK2 = [
     "svarVardesiffror": 2,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Bestäm först drosselns reaktans. Den fungerar som resistansen i Ohms lag.</p>",
+    "ledtrad": "<p>Hur stor är drosselns reaktans vid 50 Hz? Vilken roll spelar reaktansen när du räknar ut strömmen?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -75220,7 +75220,7 @@ window.BANK2 = [
     "svarVardesiffror": 2,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Lös ut frekvensen ur sambandet för induktiv reaktans.</p>",
+    "ledtrad": "<p>Hur hör spolens reaktans ihop med frekvensen? Vilken storhet är okänd?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -75297,7 +75297,7 @@ window.BANK2 = [
     "svarVardesiffror": 2,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Reaktansen används som resistansen i Ohms lag. Tänk på att strömmen är given i mA.</p>",
+    "ledtrad": "<p>Hur hör spänning, ström och reaktans ihop? I vilken enhet ska strömmen stå?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -75487,7 +75487,7 @@ window.BANK2 = [
     "svarVardesiffror": 2,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Bestäm först stångens fart efter 1,8 m fritt fall.</p>",
+    "ledtrad": "<p>Vilken fart har stången efter 1,8 m fritt fall? Hur hör farten ihop med den inducerade spänningen?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {

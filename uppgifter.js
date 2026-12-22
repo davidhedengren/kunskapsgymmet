@@ -186454,7 +186454,7 @@ window.BANK = [
     "niva": "C",
     "typ": "ström i lysrör",
     "poang": "(0/1/1)",
-    "t": "<p>I ett lysrör passerar varje sekund \\(3{,}8\\cdot10^{16}\\) elektroner åt ena hållet och \\(1{,}2\\cdot10^{16}\\) positiva joner med laddningen +e åt andra hållet genom ett tvärsnitt. Hur stor är strömmen?</p>",
+    "t": "<p>Varje sekund passerar \\(3{,}8\\cdot10^{16}\\) elektroner genom ett tvärsnitt av ett lysrör. Samtidigt passerar \\(1{,}2\\cdot10^{16}\\) positiva joner åt motsatt håll. Varje jon har laddningen +e. Hur stor är strömmen?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Laddning och antal elementarladdningar: \\(Q=ne\\)</p><p>Elektronernas laddning varje sekund:</p><div class=\"facit-matte\">\\[Q_1=3{,}8\\cdot10^{16}\\cdot1{,}602\\cdot10^{-19}\\approx6{,}09\\cdot10^{-3}\\ \\mathrm{C}\\]</div><p>Jonernas laddning varje sekund:</p><div class=\"facit-matte\">\\[Q_2=1{,}2\\cdot10^{16}\\cdot1{,}602\\cdot10^{-19}\\approx1{,}92\\cdot10^{-3}\\ \\mathrm{C}\\]</div></li><li><p class=\"facit-rubrik\">Ström: \\(I=\\dfrac{Q}{t}\\)</p><p>Laddningarna har olika tecken och rör sig åt olika håll. Därför ger de ström åt samma håll, och bidragen läggs ihop.</p><div class=\"facit-matte\">\\[I=\\frac{6{,}09\\cdot10^{-3}+1{,}92\\cdot10^{-3}}{1}\\approx0{,}0080\\ \\mathrm{A}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,0080 A, alltså 8,0 mA.</p></div>",
     "id": "8.469",
     "miniräknare": true,

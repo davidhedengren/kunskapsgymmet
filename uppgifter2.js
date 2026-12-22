@@ -1737,7 +1737,7 @@ window.BANK2 = [
         "etikett": "b",
         "t": "<p>En kurva med radien 75 m ska doseras så att en bil kan köra genom den med farten 72 km/h utan att någon friktionskraft behövs. Bilen har massan 1200 kg.</p><span class=\"fig smal\" style=\"max-width:340px\"><svg aria-label=\"Bil bakifrån i tvärsnitt på en doserad kurva med normalkraft och tyngdkraft.\" height=\"249\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" viewBox=\"17.914 0.000 244.693 160.090\" width=\"380\" xmlns=\"http://www.w3.org/2000/svg\"><title>Bil bakifrån i tvärsnitt på en doserad kurva med normalkraft och tyngdkraft.</title><defs><marker id=\"f133N\" markerHeight=\"6\" markerWidth=\"6\" orient=\"auto\" refX=\"9\" refY=\"5\" viewBox=\"0 0 10 10\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#B43123\"></path></marker><marker id=\"f133G\" markerHeight=\"6\" markerWidth=\"6\" orient=\"auto\" refX=\"9\" refY=\"5\" viewBox=\"0 0 10 10\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#B43123\"></path></marker></defs>\n<g transform=\"rotate(-18 30 150)\">\n<line stroke=\"#2B2527\" stroke-linecap=\"round\" stroke-width=\"3.4\" x1=\"30\" x2=\"262\" y1=\"150\" y2=\"150\"></line>\n<rect fill=\"#3E4146\" height=\"27\" rx=\"5\" stroke=\"#2B2527\" stroke-width=\"1.8\" width=\"20\" x=\"100\" y=\"123\"></rect>\n<rect fill=\"#3E4146\" height=\"27\" rx=\"5\" stroke=\"#2B2527\" stroke-width=\"1.8\" width=\"20\" x=\"180\" y=\"123\"></rect>\n<path d=\"M 92 126 L 98 90 Q 101 78 113 74 L 124 48 Q 128 39 140 37 L 160 37 Q 172 39 176 48 L 187 74 Q 199 78 202 90 L 208 126 Q 208 134 199 134 L 101 134 Q 92 134 92 126 Z\" fill=\"#AFC8DE\" stroke=\"#2B2527\" stroke-linejoin=\"round\" stroke-width=\"2.2\"></path>\n<path d=\"M 126 50 Q 129 44 140 43 L 160 43 Q 171 44 174 50 L 183 73 L 117 73 Z\" fill=\"#DDEAF5\" stroke=\"#2B2527\" stroke-width=\"1.4\"></path>\n<rect fill=\"#C4736B\" height=\"10\" rx=\"3\" stroke=\"#2B2527\" stroke-width=\"1.3\" width=\"22\" x=\"106\" y=\"89\"></rect>\n<rect fill=\"#C4736B\" height=\"10\" rx=\"3\" stroke=\"#2B2527\" stroke-width=\"1.3\" width=\"22\" x=\"172\" y=\"89\"></rect>\n<rect fill=\"#F2F2EE\" height=\"12\" rx=\"2\" stroke=\"#2B2527\" stroke-width=\"1.2\" width=\"36\" x=\"132\" y=\"110\"></rect>\n<line stroke=\"#7B8793\" stroke-width=\"1.2\" x1=\"105\" x2=\"195\" y1=\"104\" y2=\"104\"></line>\n</g>\n<line stroke=\"#9A959C\" stroke-dasharray=\"5 4\" stroke-width=\"1.3\" x1=\"30\" x2=\"247\" y1=\"150\" y2=\"150\"></line>\n<path d=\"M 70 150 A 40 40 0 0 0 68.04 137.64\" fill=\"none\" stroke=\"#9A959C\" stroke-width=\"1.4\"></path>\n<text fill=\"#5C575E\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"12\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" text-anchor=\"middle\" x=\"82\" y=\"143\">θ</text>\n<circle cx=\"129.91\" cy=\"69.17\" fill=\"#2B2527\" r=\"3.2\"></circle>\n<line stroke=\"#B43123\" stroke-linecap=\"round\" stroke-width=\"2.5\" x1=\"129.91\" x2=\"129.91\" y1=\"69.17\" y2=\"127.17\"></line>\n<polygon fill=\"#B43123\" points=\"129.91,136.17 125.41,126.17 134.41,126.17\"></polygon>\n<text fill=\"#B43123\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"11\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" x=\"138.91\" y=\"123.17\">mg</text>\n<g data-force-origin=\"144.13,112.92\" data-force-vector=\"-21.63,-66.58\"><line x1=\"144.13\" y1=\"112.92\" x2=\"125.126\" y2=\"54.4241\" stroke=\"#165e9b\" stroke-width=\"2.5\"/><polygon points=\"122.5,46.34 129.007,53.1635 121.246,55.6847\" fill=\"#165e9b\"/><circle cx=\"144.13\" cy=\"112.92\" r=\"3\" fill=\"#165e9b\"/></g><text x=\"110\" y=\"49\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"12\" fill=\"#165e9b\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">F<tspan baseline-shift=\"sub\" font-size=\"75%\">N</tspan></text></svg></span><div class=\"spel-en-del\"><p>Bestäm doseringsvinkeln θ.</p></div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gör om farten till m/s</p><div class=\"facit-matte\">\\[\\frac{72}{3{,}6}=20\\ \\mathrm{m/s}\\]</div></li><li><p class=\"facit-rubrik\">Doseringsvinkel: \\(\\tan\\theta=\\dfrac{v^2}{rg}\\)</p><div class=\"facit-matte\">\\[\\tan\\theta=\\frac{20^2}{75\\cdot9{,}82}\\approx0{,}543\\]</div><div class=\"facit-matte\">\\[\\theta\\approx28{,}5^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Doseringsvinkeln är cirka 29°.</p></div>",
-        "ledtrad": "<p>Vilken fart har bilen i m/s? Använd sambandet i uppgiften.</p>",
+        "ledtrad": "<p>Vilken fart har bilen i m/s? Hur hänger vinkeln ihop med farten och radien?</p>",
         "niva": "C",
         "poang": "0/1/0"
       },
@@ -23917,7 +23917,8 @@ window.BANK2 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "kg/m³",
-    "traningsniva": 4
+    "traningsniva": 4,
+    "kgInstruktion": "Solens radie är 6,96·10⁸ m. Jupiters massa är 1,90·10²⁷ kg."
   },
   {
     "miniräknare": true,
@@ -24175,7 +24176,8 @@ window.BANK2 = [
     "svarFormat": "numeriskt",
     "svarEnhet": "miljarder år",
     "svarVardesiffror": 2,
-    "traningsniva": 3
+    "traningsniva": 3,
+    "kgInstruktion": "1 pc är 3,086·10¹⁶ m."
   },
   {
     "miniräknare": true,
@@ -24556,7 +24558,8 @@ window.BANK2 = [
         "ledtrad": "<p>Hur många meter är en parsec?</p>",
         "niva": "E",
         "poang": "1/0/0",
-        "fraga": "Hur långt är det till galaxen i meter?"
+        "fraga": "Hur långt är det till galaxen i meter?",
+        "kgInstruktion": "1 pc är 3,086·10¹⁶ m."
       },
       {
         "etikett": "b",
@@ -24590,7 +24593,8 @@ window.BANK2 = [
       2,
       2
     ],
-    "spelIntro": "<p>En dvärggalax ligger 62 kpc från jorden.</p>"
+    "spelIntro": "<p>En dvärggalax ligger 62 kpc från jorden.</p>",
+    "kgInstruktion": "1 pc är 3,086·10¹⁶ m."
   },
   {
     "miniräknare": true,
@@ -24641,7 +24645,8 @@ window.BANK2 = [
         "ledtrad": "<p>Hur stort är avståndet i parsec? Hur många meter är en parsec?</p>",
         "niva": "E",
         "poang": "1/0/0",
-        "fraga": "Hur långt bort ligger stjärnan i meter?"
+        "fraga": "Hur långt bort ligger stjärnan i meter?",
+        "kgInstruktion": "1 pc är 3,086·10¹⁶ m."
       }
     ],
     "svarFormat": [
@@ -24666,7 +24671,8 @@ window.BANK2 = [
       3,
       3
     ],
-    "spelIntro": "<p>En stjärna har parallaxen \\(p=0{,}393\\) bågsekunder. Skissen visar jorden med ett halvårs mellanrum.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"250\" viewBox=\"0 0 420 250\" role=\"img\" aria-label=\"Parallaxvinkeln p är vinkeln vid stjärnan mellan riktningarna mot solen och jorden i januari.\"><title>Parallaxvinkeln p är vinkeln vid stjärnan mellan riktningarna mot solen och jorden i januari.</title><line x1=\"75\" y1=\"201\" x2=\"345\" y2=\"201\" stroke=\"#205c9d\" stroke-width=\"2\"/><line x1=\"210\" y1=\"201\" x2=\"210\" y2=\"29\" stroke=\"#263748\" stroke-width=\"1.6\" stroke-dasharray=\"6 4\"/><line x1=\"75\" y1=\"201\" x2=\"210\" y2=\"29\" stroke=\"#263748\" stroke-width=\"2\"/><circle cx=\"75\" cy=\"201\" r=\"7\" fill=\"#205c9d\"/><line x1=\"345\" y1=\"201\" x2=\"210\" y2=\"29\" stroke=\"#263748\" stroke-width=\"2\"/><circle cx=\"345\" cy=\"201\" r=\"7\" fill=\"#205c9d\"/><circle cx=\"210\" cy=\"201\" r=\"11\" fill=\"#aa6200\"/><circle cx=\"210\" cy=\"201\" r=\"9\" fill=\"#ffcb51\"/><circle cx=\"210\" cy=\"29\" r=\"7\" fill=\"#263748\"/><circle cx=\"210\" cy=\"29\" r=\"5\" fill=\"#ffdf89\"/><text x=\"269\" y=\"25\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Stjärna</text><text x=\"75\" y=\"233\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Januari</text><text x=\"345\" y=\"233\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Juli</text><text x=\"210\" y=\"233\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Solen</text><text x=\"144\" y=\"191\" fill=\"#205c9d\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">1 AU</text><path d=\"M210.000 91.000 A62 62 0 0 1 171.720 77.771\" stroke=\"#b63424\" fill=\"none\" stroke-width=\"2.4\"/><text x=\"183\" y=\"109\" fill=\"#b63424\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">p</text></svg></span>"
+    "spelIntro": "<p>En stjärna har parallaxen \\(p=0{,}393\\) bågsekunder. Skissen visar jorden med ett halvårs mellanrum.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"250\" viewBox=\"0 0 420 250\" role=\"img\" aria-label=\"Parallaxvinkeln p är vinkeln vid stjärnan mellan riktningarna mot solen och jorden i januari.\"><title>Parallaxvinkeln p är vinkeln vid stjärnan mellan riktningarna mot solen och jorden i januari.</title><line x1=\"75\" y1=\"201\" x2=\"345\" y2=\"201\" stroke=\"#205c9d\" stroke-width=\"2\"/><line x1=\"210\" y1=\"201\" x2=\"210\" y2=\"29\" stroke=\"#263748\" stroke-width=\"1.6\" stroke-dasharray=\"6 4\"/><line x1=\"75\" y1=\"201\" x2=\"210\" y2=\"29\" stroke=\"#263748\" stroke-width=\"2\"/><circle cx=\"75\" cy=\"201\" r=\"7\" fill=\"#205c9d\"/><line x1=\"345\" y1=\"201\" x2=\"210\" y2=\"29\" stroke=\"#263748\" stroke-width=\"2\"/><circle cx=\"345\" cy=\"201\" r=\"7\" fill=\"#205c9d\"/><circle cx=\"210\" cy=\"201\" r=\"11\" fill=\"#aa6200\"/><circle cx=\"210\" cy=\"201\" r=\"9\" fill=\"#ffcb51\"/><circle cx=\"210\" cy=\"29\" r=\"7\" fill=\"#263748\"/><circle cx=\"210\" cy=\"29\" r=\"5\" fill=\"#ffdf89\"/><text x=\"269\" y=\"25\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Stjärna</text><text x=\"75\" y=\"233\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Januari</text><text x=\"345\" y=\"233\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Juli</text><text x=\"210\" y=\"233\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Solen</text><text x=\"144\" y=\"191\" fill=\"#205c9d\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">1 AU</text><path d=\"M210.000 91.000 A62 62 0 0 1 171.720 77.771\" stroke=\"#b63424\" fill=\"none\" stroke-width=\"2.4\"/><text x=\"183\" y=\"109\" fill=\"#b63424\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">p</text></svg></span>",
+    "kgInstruktion": "1 pc är 3,086·10¹⁶ m."
   },
   {
     "miniräknare": true,
@@ -24801,7 +24807,8 @@ window.BANK2 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "″",
-    "traningsniva": 4
+    "traningsniva": 4,
+    "kgInstruktion": "1 pc är 3,086·10¹⁶ m."
   },
   {
     "id": "5.24",
@@ -25309,97 +25316,98 @@ window.BANK2 = [
     "svarVardesiffror": [
       3,
       3
-    ]
+    ],
+    "kgInstruktion": "1 pc är 3,086·10¹⁶ m. 1 AU är 1,496·10¹¹ m."
   },
 {
-    "id": "5.30",
-    "kap": 5,
-    "omr": "magnituder",
-    "niva": "A",
-    "poang": "0/1/1",
-    "typ": "beräkna luminositet från absolut magnitud, ur text, sökt luminositet",
-    "t": "<p>En stjärna har absolut magnitud \\(M=+0{,}58\\).</p><p>Magnituderna gäller all strålning från stjärnan.</p><ol type=\"a\"><li>Hur många gånger större effekt strålar stjärnan ut än solen?</li><li>Hur stor effekt strålar stjärnan ut?</li></ol>",
-    "kgInstruktion": "Solens absoluta magnitud är +4,74. Svara med en faktor.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Absolut magnitud jämfört med solen: \\(M=4{,}74-2{,}5\\lg\\dfrac{L}{L_\\odot}\\), lös ut \\(\\dfrac{L}{L_\\odot}\\)</p><div class=\"facit-matte\">\\[\\lg\\frac{L}{L_\\odot}=\\frac{4{,}74-0{,}58}{2{,}5}=1{,}664\\]</div><div class=\"facit-matte\">\\[\\frac{L}{L_\\odot}=10^{1{,}664}\\approx46{,}1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stjärnan strålar ut 46,1 gånger solens effekt.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera med solens effekt</p><div class=\"facit-matte\">\\[L=46{,}1\\cdot3{,}83\\cdot10^{26}\\approx1{,}77\\cdot10^{28}\\ \\mathrm{W}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stjärnan strålar ut effekten 1,77·10²⁸ W.</p></div></div></div>",
-    "familj": "Magnitud och luminositet",
-    "formaga": [
-      "modellering",
-      "procedur"
-    ],
-    "familjNyckel": "farg_ljusstyrka__stjarnors_farg_temperatur_och_ljusstyrka",
-    "svarstyp": "flera_delar",
-    "rättSvar": [
-      46.13175745603795,
-      1.7659236754171329e+28
-    ],
-    "tolerans": [
-      4.73989529149622,
-      1.9302061685526515e+27
-    ],
-    "självrättning": [
-      true,
-      true
-    ],
-    "familjNyckelTidigare": "farg_ljusstyrka__magnitudskalan",
-    "spelDelning": "deluppgifter",
-    "spelDelar": [
-      {
-        "etikett": "a",
-        "t": "<p>En stjärna har absolut magnitud \\(M=+0{,}58\\).</p><p>Magnituderna gäller all strålning från stjärnan.</p><p>Hur många gånger större effekt strålar stjärnan ut än solen?</p>",
-        "kgInstruktion": "Solens absoluta magnitud är +4,74. Svara med en faktor.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Absolut magnitud jämfört med solen: \\(M=4{,}74-2{,}5\\lg\\dfrac{L}{L_\\odot}\\), lös ut \\(\\dfrac{L}{L_\\odot}\\)</p><div class=\"facit-matte\">\\[\\lg\\frac{L}{L_\\odot}=\\frac{4{,}74-0{,}58}{2{,}5}=1{,}664\\]</div><div class=\"facit-matte\">\\[\\frac{L}{L_\\odot}=10^{1{,}664}\\approx46{,}1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stjärnan strålar ut 46,1 gånger solens effekt.</p></div>",
-        "ledtrad": "<p>Hur hör skillnaden i absolut magnitud ihop med stjärnornas effekter?</p>",
-        "niva": "C",
-        "poang": "0/1/0",
-        "traningsniva": 4,
-        "miniräknare": true,
-        "geogebra": false,
-        "spel": true,
-        "arbetsinsats": 2
-      },
-      {
-        "kgInstruktion": "Solens absoluta magnitud är +4,74.",
-        "etikett": "b",
-        "t": "<p>En stjärna har absolut magnitud \\(M=+0{,}58\\).</p><p>Magnituderna gäller all strålning från stjärnan.</p><p>Hur stor effekt strålar stjärnan ut?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Absolut magnitud jämfört med solen: \\(M=4{,}74-2{,}5\\lg\\dfrac{L}{L_\\odot}\\), lös ut \\(\\dfrac{L}{L_\\odot}\\)</p><div class=\"facit-matte\">\\[\\lg\\frac{L}{L_\\odot}=\\frac{4{,}74-0{,}58}{2{,}5}=1{,}664\\]</div><div class=\"facit-matte\">\\[\\frac{L}{L_\\odot}=10^{1{,}664}\\approx46{,}1\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med solens effekt</p><div class=\"facit-matte\">\\[L=46{,}1\\cdot3{,}83\\cdot10^{26}\\approx1{,}77\\cdot10^{28}\\ \\mathrm{W}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stjärnan strålar ut effekten 1,77·10²⁸ W.</p></div>",
-        "ledtrad": "<p>Hur många gånger större är effekten än solens? Hur stor är solens effekt?</p>",
-        "niva": "A",
-        "poang": "0/0/1",
-        "traningsniva": 5,
-        "miniräknare": true,
-        "geogebra": false,
-        "spel": true,
-        "arbetsinsats": 3
-      }
-    ],
-    "svarFormat": [
-      "multipel",
-      "numeriskt"
-    ],
-    "svarEnhet": [
-      null,
-      "W"
-    ],
-    "ledtrad": "<p>Hur stor är skillnaden i magnitud mellan stjärnan och solen?</p>",
-    "svarsstruktur": "ordnad",
-    "svarEtiketter": [
-      "a",
-      "b"
-    ],
-    "omrTidigare": [
-      "farg_ljusstyrka"
-    ],
-    "familjTidigare": [
-      "Stjärnors färg, temperatur och ljusstyrka"
-    ],
-    "traningsniva": 5,
-    "miniräknare": true,
-    "geogebra": false,
-    "spel": true,
-    "arbetsinsats": 3
-  },
+  "id": "5.30",
+  "kap": 5,
+  "omr": "magnituder",
+  "niva": "A",
+  "poang": "0/1/1",
+  "typ": "beräkna luminositet från absolut magnitud, ur text, sökt luminositet",
+  "t": "<p>En stjärna har absolut magnitud \\(M=+0{,}58\\).</p><p>Magnituderna gäller all strålning från stjärnan.</p><ol type=\"a\"><li>Hur många gånger större effekt strålar stjärnan ut än solen?</li><li>Hur stor effekt strålar stjärnan ut?</li></ol>",
+  "kgInstruktion": "Solens luminositet är 3,83·10²⁶ W. Solens absoluta magnitud är +4,74. Svara med en faktor.",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Absolut magnitud jämfört med solen: \\(M=4{,}74-2{,}5\\lg\\dfrac{L}{L_\\odot}\\), lös ut \\(\\dfrac{L}{L_\\odot}\\)</p><div class=\"facit-matte\">\\[\\lg\\frac{L}{L_\\odot}=\\frac{4{,}74-0{,}58}{2{,}5}=1{,}664\\]</div><div class=\"facit-matte\">\\[\\frac{L}{L_\\odot}=10^{1{,}664}\\approx46{,}1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stjärnan strålar ut 46,1 gånger solens effekt.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera med solens effekt</p><div class=\"facit-matte\">\\[L=46{,}1\\cdot3{,}83\\cdot10^{26}\\approx1{,}77\\cdot10^{28}\\ \\mathrm{W}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stjärnan strålar ut effekten 1,77·10²⁸ W.</p></div></div></div>",
+  "familj": "Magnitud och luminositet",
+  "formaga": [
+    "modellering",
+    "procedur"
+  ],
+  "familjNyckel": "farg_ljusstyrka__stjarnors_farg_temperatur_och_ljusstyrka",
+  "svarstyp": "flera_delar",
+  "rättSvar": [
+    46.13175745603795,
+    1.7659236754171329e+28
+  ],
+  "tolerans": [
+    4.73989529149622,
+    1.9302061685526515e+27
+  ],
+  "självrättning": [
+    true,
+    true
+  ],
+  "familjNyckelTidigare": "farg_ljusstyrka__magnitudskalan",
+  "spelDelning": "deluppgifter",
+  "spelDelar": [
+    {
+      "etikett": "a",
+      "t": "<p>En stjärna har absolut magnitud \\(M=+0{,}58\\).</p><p>Magnituderna gäller all strålning från stjärnan.</p><p>Hur många gånger större effekt strålar stjärnan ut än solen?</p>",
+      "kgInstruktion": "Solens absoluta magnitud är +4,74. Svara med en faktor.",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Absolut magnitud jämfört med solen: \\(M=4{,}74-2{,}5\\lg\\dfrac{L}{L_\\odot}\\), lös ut \\(\\dfrac{L}{L_\\odot}\\)</p><div class=\"facit-matte\">\\[\\lg\\frac{L}{L_\\odot}=\\frac{4{,}74-0{,}58}{2{,}5}=1{,}664\\]</div><div class=\"facit-matte\">\\[\\frac{L}{L_\\odot}=10^{1{,}664}\\approx46{,}1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stjärnan strålar ut 46,1 gånger solens effekt.</p></div>",
+      "ledtrad": "<p>Hur hör skillnaden i absolut magnitud ihop med stjärnornas effekter?</p>",
+      "niva": "C",
+      "poang": "0/1/0",
+      "traningsniva": 4,
+      "miniräknare": true,
+      "geogebra": false,
+      "spel": true,
+      "arbetsinsats": 2
+    },
+    {
+      "kgInstruktion": "Solens luminositet är 3,83·10²⁶ W. Solens absoluta magnitud är +4,74.",
+      "etikett": "b",
+      "t": "<p>En stjärna har absolut magnitud \\(M=+0{,}58\\).</p><p>Magnituderna gäller all strålning från stjärnan.</p><p>Hur stor effekt strålar stjärnan ut?</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Absolut magnitud jämfört med solen: \\(M=4{,}74-2{,}5\\lg\\dfrac{L}{L_\\odot}\\), lös ut \\(\\dfrac{L}{L_\\odot}\\)</p><div class=\"facit-matte\">\\[\\lg\\frac{L}{L_\\odot}=\\frac{4{,}74-0{,}58}{2{,}5}=1{,}664\\]</div><div class=\"facit-matte\">\\[\\frac{L}{L_\\odot}=10^{1{,}664}\\approx46{,}1\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med solens effekt</p><div class=\"facit-matte\">\\[L=46{,}1\\cdot3{,}83\\cdot10^{26}\\approx1{,}77\\cdot10^{28}\\ \\mathrm{W}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stjärnan strålar ut effekten 1,77·10²⁸ W.</p></div>",
+      "ledtrad": "<p>Hur många gånger större är effekten än solens? Hur stor är solens effekt?</p>",
+      "niva": "A",
+      "poang": "0/0/1",
+      "traningsniva": 5,
+      "miniräknare": true,
+      "geogebra": false,
+      "spel": true,
+      "arbetsinsats": 3
+    }
+  ],
+  "svarFormat": [
+    "multipel",
+    "numeriskt"
+  ],
+  "svarEnhet": [
+    null,
+    "W"
+  ],
+  "ledtrad": "<p>Hur stor är skillnaden i magnitud mellan stjärnan och solen?</p>",
+  "svarsstruktur": "ordnad",
+  "svarEtiketter": [
+    "a",
+    "b"
+  ],
+  "omrTidigare": [
+    "farg_ljusstyrka"
+  ],
+  "familjTidigare": [
+    "Stjärnors färg, temperatur och ljusstyrka"
+  ],
+  "traningsniva": 5,
+  "miniräknare": true,
+  "geogebra": false,
+  "spel": true,
+  "arbetsinsats": 3
+},
 {
-  "kgInstruktion": "Solens absoluta magnitud är +4,74.",
+  "kgInstruktion": "Solens luminositet är 3,83·10²⁶ W. Solens absoluta magnitud är +4,74.",
   "id": "5.31",
   "kap": 5,
   "omr": "magnituder",
@@ -25435,90 +25443,91 @@ window.BANK2 = [
   "arbetsinsats": 2
 },
 {
-    "kgInstruktion": "Solens absoluta magnitud är +4,74.",
-    "id": "5.32",
-    "kap": 5,
-    "omr": "farg_ljusstyrka",
-    "niva": "A",
-    "poang": "0/1/1",
-    "typ": "beräkna luminositet och absolut magnitud från radie och temperatur, ur text, sökt två storheter",
-    "t": "<p>En blåvit stjärna har radien 3,4 R<sub>sol</sub> och yttemperaturen 12 000 K.</p><ol type=\"a\"><li>Beräkna luminositeten i enheter av solens luminositet.</li><li>Bestäm stjärnans absoluta magnitud.</li></ol><p>Magnituderna gäller all strålning från stjärnan.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stefan–Boltzmanns lag jämfört med solen: \\(\\dfrac{L}{L_\\odot}=\\left(\\dfrac{R}{R_\\odot}\\right)^2\\left(\\dfrac{T}{T_\\odot}\\right)^4\\)</p><div class=\"facit-matte\">\\[\\frac{L}{L_\\odot}=3{,}4^2\\cdot\\left(\\frac{12000}{5772}\\right)^4\\approx216\\]</div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><p class=\"facit-svar\"><strong>Svar:</strong> Stjärnan har 216 gånger solens luminositet.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Absolut magnitud jämfört med solen: \\(M=4{,}74-2{,}5\\lg\\dfrac{L}{L_\\odot}\\)</p><div class=\"facit-matte\">\\[M=4{,}74-2{,}5\\lg216\\approx-1{,}10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den absoluta magnituden är −1,10.</p></div></div></div>",
-    "familj": "Luminositet, radie och temperatur",
-    "formaga": [
-      "modellering",
-      "procedur"
-    ],
-    "familjNyckel": "farg_ljusstyrka__stjarnors_farg_temperatur_och_ljusstyrka",
-    "svarstyp": "flera_delar",
-    "rättSvar": [
-      215.9620933967342,
-      -1.0959438214729573
-    ],
-    "tolerans": [
-      6.938755987053419,
-      0.14944586162973544
-    ],
-    "självrättning": [
-      true,
-      true
-    ],
-    "svarFormat": [
-      "numeriskt",
-      "numeriskt"
-    ],
-    "svarEnhet": [
-      "L☉",
-      null
-    ],
-    "svarsstruktur": "ordnad",
-    "svarEtiketter": [
-      "a",
-      "b"
-    ],
-    "familjNyckelTidigare": "farg_ljusstyrka__magnitudskalan",
-    "ledtrad": "<p>Hur stora är radien och temperaturen jämfört med solens? Vad säger luminositeten om magnituden?</p>",
-    "spelDelning": "deluppgifter",
-    "spelDelar": [
-      {
-        "etikett": "a",
-        "t": "<p>En blåvit stjärna har radien 3,4 R<sub>sol</sub> och yttemperaturen 12 000 K.</p><p>Magnituderna gäller all strålning från stjärnan.</p><div class=\"spel-en-del\"><p>Beräkna luminositeten i enheter av solens luminositet.</p></div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stefan–Boltzmanns lag jämfört med solen: \\(\\dfrac{L}{L_\\odot}=\\left(\\dfrac{R}{R_\\odot}\\right)^2\\left(\\dfrac{T}{T_\\odot}\\right)^4\\)</p><div class=\"facit-matte\">\\[\\frac{L}{L_\\odot}=3{,}4^2\\cdot\\left(\\frac{12000}{5772}\\right)^4\\approx216\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stjärnan har 216 gånger solens luminositet.</p></div>",
-        "ledtrad": "<p>Hur stora är radien och temperaturen jämfört med solens?</p>",
-        "niva": "C",
-        "poang": "0/1/0",
-        "traningsniva": 3,
-        "miniräknare": true,
-        "geogebra": false,
-        "spel": true,
-        "arbetsinsats": 2
-      },
-      {
-        "kgInstruktion": "Solens absoluta magnitud är +4,74.",
-        "etikett": "b",
-        "t": "<p>En blåvit stjärna har radien 3,4 R<sub>sol</sub> och yttemperaturen 12 000 K.</p><p>Magnituderna gäller all strålning från stjärnan.</p><div class=\"spel-en-del\"><p>Bestäm stjärnans absoluta magnitud.</p></div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stefan–Boltzmanns lag jämfört med solen: \\(\\dfrac{L}{L_\\odot}=\\left(\\dfrac{R}{R_\\odot}\\right)^2\\left(\\dfrac{T}{T_\\odot}\\right)^4\\)</p><div class=\"facit-matte\">\\[\\frac{L}{L_\\odot}=3{,}4^2\\cdot\\left(\\frac{12000}{5772}\\right)^4\\approx216\\]</div></li><li><p class=\"facit-rubrik\">Absolut magnitud jämfört med solen: \\(M=4{,}74-2{,}5\\lg\\dfrac{L}{L_\\odot}\\)</p><div class=\"facit-matte\">\\[M=4{,}74-2{,}5\\lg216\\approx-1{,}10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den absoluta magnituden är −1,10.</p></div>",
-        "ledtrad": "<p>Hur många gånger större luminositet än solen har stjärnan? Vilken magnitud har solen?</p>",
-        "niva": "A",
-        "poang": "0/0/1",
-        "traningsniva": 5,
-        "miniräknare": true,
-        "geogebra": false,
-        "spel": true,
-        "arbetsinsats": 3
-      }
-    ],
-    "familjTidigare": [
-      "Stjärnors färg, temperatur och ljusstyrka"
-    ],
-    "traningsniva": 5,
-    "miniräknare": true,
-    "geogebra": false,
-    "spel": true,
-    "arbetsinsats": 3
-  },
+  "kgInstruktion": "Solens yttemperatur är 5 772 K. Solens absoluta magnitud är +4,74.",
+  "id": "5.32",
+  "kap": 5,
+  "omr": "farg_ljusstyrka",
+  "niva": "A",
+  "poang": "0/1/1",
+  "typ": "beräkna luminositet och absolut magnitud från radie och temperatur, ur text, sökt två storheter",
+  "t": "<p>En blåvit stjärna har radien 3,4 R<sub>sol</sub> och yttemperaturen 12 000 K.</p><ol type=\"a\"><li>Beräkna luminositeten i enheter av solens luminositet.</li><li>Bestäm stjärnans absoluta magnitud.</li></ol><p>Magnituderna gäller all strålning från stjärnan.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stefan–Boltzmanns lag jämfört med solen: \\(\\dfrac{L}{L_\\odot}=\\left(\\dfrac{R}{R_\\odot}\\right)^2\\left(\\dfrac{T}{T_\\odot}\\right)^4\\)</p><div class=\"facit-matte\">\\[\\frac{L}{L_\\odot}=3{,}4^2\\cdot\\left(\\frac{12000}{5772}\\right)^4\\approx216\\]</div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><p class=\"facit-svar\"><strong>Svar:</strong> Stjärnan har 216 gånger solens luminositet.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Absolut magnitud jämfört med solen: \\(M=4{,}74-2{,}5\\lg\\dfrac{L}{L_\\odot}\\)</p><div class=\"facit-matte\">\\[M=4{,}74-2{,}5\\lg216\\approx-1{,}10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den absoluta magnituden är −1,10.</p></div></div></div>",
+  "familj": "Luminositet, radie och temperatur",
+  "formaga": [
+    "modellering",
+    "procedur"
+  ],
+  "familjNyckel": "farg_ljusstyrka__stjarnors_farg_temperatur_och_ljusstyrka",
+  "svarstyp": "flera_delar",
+  "rättSvar": [
+    215.9620933967342,
+    -1.0959438214729573
+  ],
+  "tolerans": [
+    6.938755987053419,
+    0.14944586162973544
+  ],
+  "självrättning": [
+    true,
+    true
+  ],
+  "svarFormat": [
+    "numeriskt",
+    "numeriskt"
+  ],
+  "svarEnhet": [
+    "L☉",
+    null
+  ],
+  "svarsstruktur": "ordnad",
+  "svarEtiketter": [
+    "a",
+    "b"
+  ],
+  "familjNyckelTidigare": "farg_ljusstyrka__magnitudskalan",
+  "ledtrad": "<p>Hur stora är radien och temperaturen jämfört med solens? Vad säger luminositeten om magnituden?</p>",
+  "spelDelning": "deluppgifter",
+  "spelDelar": [
+    {
+      "etikett": "a",
+      "t": "<p>En blåvit stjärna har radien 3,4 R<sub>sol</sub> och yttemperaturen 12 000 K.</p><p>Magnituderna gäller all strålning från stjärnan.</p><div class=\"spel-en-del\"><p>Beräkna luminositeten i enheter av solens luminositet.</p></div>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stefan–Boltzmanns lag jämfört med solen: \\(\\dfrac{L}{L_\\odot}=\\left(\\dfrac{R}{R_\\odot}\\right)^2\\left(\\dfrac{T}{T_\\odot}\\right)^4\\)</p><div class=\"facit-matte\">\\[\\frac{L}{L_\\odot}=3{,}4^2\\cdot\\left(\\frac{12000}{5772}\\right)^4\\approx216\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stjärnan har 216 gånger solens luminositet.</p></div>",
+      "ledtrad": "<p>Hur stora är radien och temperaturen jämfört med solens?</p>",
+      "niva": "C",
+      "poang": "0/1/0",
+      "traningsniva": 3,
+      "miniräknare": true,
+      "geogebra": false,
+      "spel": true,
+      "arbetsinsats": 2,
+      "kgInstruktion": "Solens yttemperatur är 5 772 K."
+    },
+    {
+      "kgInstruktion": "Solens yttemperatur är 5 772 K. Solens absoluta magnitud är +4,74.",
+      "etikett": "b",
+      "t": "<p>En blåvit stjärna har radien 3,4 R<sub>sol</sub> och yttemperaturen 12 000 K.</p><p>Magnituderna gäller all strålning från stjärnan.</p><div class=\"spel-en-del\"><p>Bestäm stjärnans absoluta magnitud.</p></div>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stefan–Boltzmanns lag jämfört med solen: \\(\\dfrac{L}{L_\\odot}=\\left(\\dfrac{R}{R_\\odot}\\right)^2\\left(\\dfrac{T}{T_\\odot}\\right)^4\\)</p><div class=\"facit-matte\">\\[\\frac{L}{L_\\odot}=3{,}4^2\\cdot\\left(\\frac{12000}{5772}\\right)^4\\approx216\\]</div></li><li><p class=\"facit-rubrik\">Absolut magnitud jämfört med solen: \\(M=4{,}74-2{,}5\\lg\\dfrac{L}{L_\\odot}\\)</p><div class=\"facit-matte\">\\[M=4{,}74-2{,}5\\lg216\\approx-1{,}10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den absoluta magnituden är −1,10.</p></div>",
+      "ledtrad": "<p>Hur många gånger större luminositet än solen har stjärnan? Vilken magnitud har solen?</p>",
+      "niva": "A",
+      "poang": "0/0/1",
+      "traningsniva": 5,
+      "miniräknare": true,
+      "geogebra": false,
+      "spel": true,
+      "arbetsinsats": 3
+    }
+  ],
+  "familjTidigare": [
+    "Stjärnors färg, temperatur och ljusstyrka"
+  ],
+  "traningsniva": 5,
+  "miniräknare": true,
+  "geogebra": false,
+  "spel": true,
+  "arbetsinsats": 3
+},
 {
-  "kgInstruktion": "Solens absoluta magnitud är +4,74.",
+  "kgInstruktion": "Solens yttemperatur är 5 772 K. Solens absoluta magnitud är +4,74.",
   "id": "5.33",
   "kap": 5,
   "omr": "farg_ljusstyrka",
@@ -25551,7 +25560,7 @@ window.BANK2 = [
   "arbetsinsats": 3
 },
 {
-  "kgInstruktion": "Solens absoluta magnitud är +4,74.",
+  "kgInstruktion": "Solens yttemperatur är 5 772 K. Solens absoluta magnitud är +4,74.",
   "id": "5.34",
   "kap": 5,
   "omr": "farg_ljusstyrka",
@@ -25584,214 +25593,214 @@ window.BANK2 = [
   "arbetsinsats": 3
 },
 {
-    "id": "5.35",
-    "kap": 5,
-    "omr": "magnituder",
-    "niva": "A",
-    "poang": "0/1/2",
-    "typ": "jämföra två stjärnors luminositet, absoluta magnitud och avstånd, ur tabell, sökt flera storheter",
-    "t": "<p>Två stjärnor har följande egenskaper:</p><table class=\"data\" style=\"width:100%;text-align:center\"><tr><th>Stjärna</th><th>Radie<br>(solradier)</th><th>Temperatur<br>(K)</th><th>Skenbar<br>magnitud</th></tr><tr><td>A</td><td>2,8</td><td>10 300</td><td>+1,58</td></tr><tr><td>B</td><td>8,8</td><td>4 700</td><td>+1,14</td></tr></table><p>Magnituderna gäller all strålning från stjärnan.</p><ol type=\"a\"><li>Hur många gånger solens effekt strålar respektive stjärna ut?</li><li>Bestäm den absoluta magnituden för A och för B.</li><li>Hur långt bort ligger A och B?</li></ol>",
-    "kgInstruktion": "Solens absoluta magnitud är +4,74. Ange faktorn för A och för B.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stefan–Boltzmanns lag jämfört med solen: \\(\\dfrac{L}{L_\\odot}=\\left(\\dfrac{R}{R_\\odot}\\right)^2\\left(\\dfrac{T}{T_\\odot}\\right)^4\\)</p><div class=\"facit-matte\">\\[\\frac{L_A}{L_\\odot}=2{,}8^2\\cdot\\left(\\frac{10300}{5772}\\right)^4\\approx79{,}5\\]</div><div class=\"facit-matte\">\\[\\frac{L_B}{L_\\odot}=8{,}8^2\\cdot\\left(\\frac{4700}{5772}\\right)^4\\approx34{,}0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A strålar ut 79,5 och B 34,0 gånger solens effekt.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Absolut magnitud jämfört med solen: \\(M=4{,}74-2{,}5\\lg\\dfrac{L}{L_\\odot}\\)</p><div class=\"facit-matte\">\\[M_A=4{,}74-2{,}5\\lg79{,}5\\approx-0{,}011\\]</div><div class=\"facit-matte\">\\[M_B=4{,}74-2{,}5\\lg34{,}0\\approx0{,}91\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den absoluta magnituden är −0,01 för A och +0,91 för B.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avstånd och magnitud: \\(m-M=5\\lg\\dfrac{d}{10}\\), lös ut \\(d\\)</p><div class=\"facit-matte\">\\[\\lg\\frac{d_A}{10}=\\frac{1{,}58-(-0{,}011)}{5}\\approx0{,}3182\\]</div><div class=\"facit-matte\">\\[d_A=10\\cdot10^{0{,}3182}\\approx20{,}8\\ \\mathrm{pc}\\]</div><div class=\"facit-matte\">\\[\\lg\\frac{d_B}{10}=\\frac{1{,}14-0{,}91}{5}=0{,}046\\]</div><div class=\"facit-matte\">\\[d_B=10\\cdot10^{0{,}046}\\approx11{,}1\\ \\mathrm{pc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A ligger 20,8 pc bort och B 11,1 pc bort.</p></div></div></div>",
-    "familj": "Magnitud och luminositet",
-    "formaga": [
-      "modellering",
-      "procedur"
+  "id": "5.35",
+  "kap": 5,
+  "omr": "magnituder",
+  "niva": "A",
+  "poang": "0/1/2",
+  "typ": "jämföra två stjärnors luminositet, absoluta magnitud och avstånd, ur tabell, sökt flera storheter",
+  "t": "<p>Två stjärnor har följande egenskaper:</p><table class=\"data\" style=\"width:100%;text-align:center\"><tr><th>Stjärna</th><th>Radie<br>(solradier)</th><th>Temperatur<br>(K)</th><th>Skenbar<br>magnitud</th></tr><tr><td>A</td><td>2,8</td><td>10 300</td><td>+1,58</td></tr><tr><td>B</td><td>8,8</td><td>4 700</td><td>+1,14</td></tr></table><p>Magnituderna gäller all strålning från stjärnan.</p><ol type=\"a\"><li>Hur många gånger solens effekt strålar respektive stjärna ut?</li><li>Bestäm den absoluta magnituden för A och för B.</li><li>Hur långt bort ligger A och B?</li></ol>",
+  "kgInstruktion": "Solens yttemperatur är 5 772 K. Solens absoluta magnitud är +4,74. Ange faktorn för A och för B.",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stefan–Boltzmanns lag jämfört med solen: \\(\\dfrac{L}{L_\\odot}=\\left(\\dfrac{R}{R_\\odot}\\right)^2\\left(\\dfrac{T}{T_\\odot}\\right)^4\\)</p><div class=\"facit-matte\">\\[\\frac{L_A}{L_\\odot}=2{,}8^2\\cdot\\left(\\frac{10300}{5772}\\right)^4\\approx79{,}5\\]</div><div class=\"facit-matte\">\\[\\frac{L_B}{L_\\odot}=8{,}8^2\\cdot\\left(\\frac{4700}{5772}\\right)^4\\approx34{,}0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A strålar ut 79,5 och B 34,0 gånger solens effekt.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Absolut magnitud jämfört med solen: \\(M=4{,}74-2{,}5\\lg\\dfrac{L}{L_\\odot}\\)</p><div class=\"facit-matte\">\\[M_A=4{,}74-2{,}5\\lg79{,}5\\approx-0{,}011\\]</div><div class=\"facit-matte\">\\[M_B=4{,}74-2{,}5\\lg34{,}0\\approx0{,}91\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den absoluta magnituden är −0,01 för A och +0,91 för B.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avstånd och magnitud: \\(m-M=5\\lg\\dfrac{d}{10}\\), lös ut \\(d\\)</p><div class=\"facit-matte\">\\[\\lg\\frac{d_A}{10}=\\frac{1{,}58-(-0{,}011)}{5}\\approx0{,}3182\\]</div><div class=\"facit-matte\">\\[d_A=10\\cdot10^{0{,}3182}\\approx20{,}8\\ \\mathrm{pc}\\]</div><div class=\"facit-matte\">\\[\\lg\\frac{d_B}{10}=\\frac{1{,}14-0{,}91}{5}=0{,}046\\]</div><div class=\"facit-matte\">\\[d_B=10\\cdot10^{0{,}046}\\approx11{,}1\\ \\mathrm{pc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A ligger 20,8 pc bort och B 11,1 pc bort.</p></div></div></div>",
+  "familj": "Magnitud och luminositet",
+  "formaga": [
+    "modellering",
+    "procedur"
+  ],
+  "familjNyckel": "farg_ljusstyrka__stjarnors_farg_temperatur_och_ljusstyrka",
+  "svarstyp": "flera_delar",
+  "rättSvar": [
+    [
+      79.49863499655105,
+      34.04485480692806
     ],
-    "familjNyckel": "farg_ljusstyrka__stjarnors_farg_temperatur_och_ljusstyrka",
-    "svarstyp": "flera_delar",
-    "rättSvar": [
-      [
+    [
+      -0.010899179548252036,
+      0.9098712841065479
+    ],
+    [
+      20.805580417996847,
+      11.11797628088402
+    ]
+  ],
+  "tolerans": [
+    [
+      2.554252095211589,
+      1.0938444631853756
+    ],
+    [
+      0.11678553057651177,
+      0.13476497266767862
+    ],
+    [
+      1.3384686977086524,
+      0.715243840107364
+    ]
+  ],
+  "självrättning": [
+    true,
+    true,
+    true
+  ],
+  "familjNyckelTidigare": "farg_ljusstyrka__magnitudskalan",
+  "ledtrad": "<p>Vad säger radien och temperaturen om effekten? Vilken storhet får du ur effekten?</p>",
+  "spelDelning": "deluppgifter",
+  "spelDelar": [
+    {
+      "etikett": "a",
+      "t": "<p>Två stjärnor har följande egenskaper:</p><table class=\"data\" style=\"width:100%;text-align:center\"><tr><th>Stjärna</th><th>Radie<br>(solradier)</th><th>Temperatur<br>(K)</th><th>Skenbar<br>magnitud</th></tr><tr><td>A</td><td>2,8</td><td>10 300</td><td>+1,58</td></tr><tr><td>B</td><td>8,8</td><td>4 700</td><td>+1,14</td></tr></table><p>Magnituderna gäller all strålning från stjärnan.</p><p>Hur många gånger solens effekt strålar respektive stjärna ut?</p>",
+      "kgInstruktion": "Solens yttemperatur är 5 772 K. Ange faktorn för A och för B.",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stefan–Boltzmanns lag jämfört med solen: \\(\\dfrac{L}{L_\\odot}=\\left(\\dfrac{R}{R_\\odot}\\right)^2\\left(\\dfrac{T}{T_\\odot}\\right)^4\\)</p><div class=\"facit-matte\">\\[\\frac{L_A}{L_\\odot}=2{,}8^2\\cdot\\left(\\frac{10300}{5772}\\right)^4\\approx79{,}5\\]</div><div class=\"facit-matte\">\\[\\frac{L_B}{L_\\odot}=8{,}8^2\\cdot\\left(\\frac{4700}{5772}\\right)^4\\approx34{,}0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A strålar ut 79,5 och B 34,0 gånger solens effekt.</p></div>",
+      "ledtrad": "<p>Hur hör effekten ihop med radien och temperaturen? Jämför med solen.</p>",
+      "niva": "C",
+      "poang": "0/1/0",
+      "traningsniva": 3,
+      "miniräknare": true,
+      "geogebra": false,
+      "spel": true,
+      "arbetsinsats": 2,
+      "rättSvar": [
         79.49863499655105,
         34.04485480692806
       ],
-      [
-        -0.010899179548252036,
-        0.9098712841065479
+      "svarEtiketter": [
+        "A",
+        "B"
       ],
-      [
-        20.805580417996847,
-        11.11797628088402
-      ]
-    ],
-    "tolerans": [
-      [
+      "svarsstruktur": "ordnad",
+      "svarEnhet": [
+        null,
+        null
+      ],
+      "tolerans": [
         2.554252095211589,
         1.0938444631853756
       ],
-      [
+      "svarFormat": [
+        "numeriskt",
+        "numeriskt"
+      ],
+      "självrättning": [
+        true,
+        true
+      ]
+    },
+    {
+      "kgInstruktion": "Solens yttemperatur är 5 772 K. Solens absoluta magnitud är +4,74.",
+      "etikett": "b",
+      "t": "<p>Två stjärnor har följande egenskaper:</p><table class=\"data\" style=\"width:100%;text-align:center\"><tr><th>Stjärna</th><th>Radie<br>(solradier)</th><th>Temperatur<br>(K)</th><th>Skenbar<br>magnitud</th></tr><tr><td>A</td><td>2,8</td><td>10 300</td><td>+1,58</td></tr><tr><td>B</td><td>8,8</td><td>4 700</td><td>+1,14</td></tr></table><p>Magnituderna gäller all strålning från stjärnan.</p><p>Bestäm den absoluta magnituden för A och för B.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stefan–Boltzmanns lag jämfört med solen: \\(\\dfrac{L}{L_\\odot}=\\left(\\dfrac{R}{R_\\odot}\\right)^2\\left(\\dfrac{T}{T_\\odot}\\right)^4\\)</p><div class=\"facit-matte\">\\[\\frac{L_A}{L_\\odot}=2{,}8^2\\cdot\\left(\\frac{10300}{5772}\\right)^4\\approx79{,}5\\]</div><div class=\"facit-matte\">\\[\\frac{L_B}{L_\\odot}=8{,}8^2\\cdot\\left(\\frac{4700}{5772}\\right)^4\\approx34{,}0\\]</div></li><li><p class=\"facit-rubrik\">Absolut magnitud jämfört med solen: \\(M=4{,}74-2{,}5\\lg\\dfrac{L}{L_\\odot}\\)</p><div class=\"facit-matte\">\\[M_A=4{,}74-2{,}5\\lg79{,}5\\approx-0{,}011\\]</div><div class=\"facit-matte\">\\[M_B=4{,}74-2{,}5\\lg34{,}0\\approx0{,}91\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den absoluta magnituden är −0,01 för A och +0,91 för B.</p></div>",
+      "ledtrad": "<p>Vad får du veta om stjärnornas effekt ur tabellen? Hur hör effekten ihop med den absoluta magnituden?</p>",
+      "niva": "A",
+      "poang": "0/0/1",
+      "traningsniva": 5,
+      "miniräknare": true,
+      "geogebra": false,
+      "spel": true,
+      "arbetsinsats": 3,
+      "rättSvar": [
+        -0.010899179548252036,
+        0.9098712841065479
+      ],
+      "svarEtiketter": [
+        "A",
+        "B"
+      ],
+      "svarsstruktur": "ordnad",
+      "svarEnhet": [
+        null,
+        null
+      ],
+      "tolerans": [
         0.11678553057651177,
         0.13476497266767862
       ],
-      [
-        1.3384686977086524,
-        0.715243840107364
+      "svarFormat": [
+        "numeriskt",
+        "numeriskt"
+      ],
+      "självrättning": [
+        true,
+        true
       ]
-    ],
-    "självrättning": [
-      true,
-      true,
-      true
-    ],
-    "familjNyckelTidigare": "farg_ljusstyrka__magnitudskalan",
-    "ledtrad": "<p>Vad säger radien och temperaturen om effekten? Vilken storhet får du ur effekten?</p>",
-    "spelDelning": "deluppgifter",
-    "spelDelar": [
-      {
-        "etikett": "a",
-        "t": "<p>Två stjärnor har följande egenskaper:</p><table class=\"data\" style=\"width:100%;text-align:center\"><tr><th>Stjärna</th><th>Radie<br>(solradier)</th><th>Temperatur<br>(K)</th><th>Skenbar<br>magnitud</th></tr><tr><td>A</td><td>2,8</td><td>10 300</td><td>+1,58</td></tr><tr><td>B</td><td>8,8</td><td>4 700</td><td>+1,14</td></tr></table><p>Magnituderna gäller all strålning från stjärnan.</p><p>Hur många gånger solens effekt strålar respektive stjärna ut?</p>",
-        "kgInstruktion": "Ange faktorn för A och för B.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stefan–Boltzmanns lag jämfört med solen: \\(\\dfrac{L}{L_\\odot}=\\left(\\dfrac{R}{R_\\odot}\\right)^2\\left(\\dfrac{T}{T_\\odot}\\right)^4\\)</p><div class=\"facit-matte\">\\[\\frac{L_A}{L_\\odot}=2{,}8^2\\cdot\\left(\\frac{10300}{5772}\\right)^4\\approx79{,}5\\]</div><div class=\"facit-matte\">\\[\\frac{L_B}{L_\\odot}=8{,}8^2\\cdot\\left(\\frac{4700}{5772}\\right)^4\\approx34{,}0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A strålar ut 79,5 och B 34,0 gånger solens effekt.</p></div>",
-        "ledtrad": "<p>Hur hör effekten ihop med radien och temperaturen? Jämför med solen.</p>",
-        "niva": "C",
-        "poang": "0/1/0",
-        "traningsniva": 3,
-        "miniräknare": true,
-        "geogebra": false,
-        "spel": true,
-        "arbetsinsats": 2,
-        "rättSvar": [
-          79.49863499655105,
-          34.04485480692806
-        ],
-        "svarEtiketter": [
-          "A",
-          "B"
-        ],
-        "svarsstruktur": "ordnad",
-        "svarEnhet": [
-          null,
-          null
-        ],
-        "tolerans": [
-          2.554252095211589,
-          1.0938444631853756
-        ],
-        "svarFormat": [
-          "numeriskt",
-          "numeriskt"
-        ],
-        "självrättning": [
-          true,
-          true
-        ]
-      },
-      {
-        "kgInstruktion": "Solens absoluta magnitud är +4,74.",
-        "etikett": "b",
-        "t": "<p>Två stjärnor har följande egenskaper:</p><table class=\"data\" style=\"width:100%;text-align:center\"><tr><th>Stjärna</th><th>Radie<br>(solradier)</th><th>Temperatur<br>(K)</th><th>Skenbar<br>magnitud</th></tr><tr><td>A</td><td>2,8</td><td>10 300</td><td>+1,58</td></tr><tr><td>B</td><td>8,8</td><td>4 700</td><td>+1,14</td></tr></table><p>Magnituderna gäller all strålning från stjärnan.</p><p>Bestäm den absoluta magnituden för A och för B.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stefan–Boltzmanns lag jämfört med solen: \\(\\dfrac{L}{L_\\odot}=\\left(\\dfrac{R}{R_\\odot}\\right)^2\\left(\\dfrac{T}{T_\\odot}\\right)^4\\)</p><div class=\"facit-matte\">\\[\\frac{L_A}{L_\\odot}=2{,}8^2\\cdot\\left(\\frac{10300}{5772}\\right)^4\\approx79{,}5\\]</div><div class=\"facit-matte\">\\[\\frac{L_B}{L_\\odot}=8{,}8^2\\cdot\\left(\\frac{4700}{5772}\\right)^4\\approx34{,}0\\]</div></li><li><p class=\"facit-rubrik\">Absolut magnitud jämfört med solen: \\(M=4{,}74-2{,}5\\lg\\dfrac{L}{L_\\odot}\\)</p><div class=\"facit-matte\">\\[M_A=4{,}74-2{,}5\\lg79{,}5\\approx-0{,}011\\]</div><div class=\"facit-matte\">\\[M_B=4{,}74-2{,}5\\lg34{,}0\\approx0{,}91\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den absoluta magnituden är −0,01 för A och +0,91 för B.</p></div>",
-        "ledtrad": "<p>Vad får du veta om stjärnornas effekt ur tabellen? Hur hör effekten ihop med den absoluta magnituden?</p>",
-        "niva": "A",
-        "poang": "0/0/1",
-        "traningsniva": 5,
-        "miniräknare": true,
-        "geogebra": false,
-        "spel": true,
-        "arbetsinsats": 3,
-        "rättSvar": [
-          -0.010899179548252036,
-          0.9098712841065479
-        ],
-        "svarEtiketter": [
-          "A",
-          "B"
-        ],
-        "svarsstruktur": "ordnad",
-        "svarEnhet": [
-          null,
-          null
-        ],
-        "tolerans": [
-          0.11678553057651177,
-          0.13476497266767862
-        ],
-        "svarFormat": [
-          "numeriskt",
-          "numeriskt"
-        ],
-        "självrättning": [
-          true,
-          true
-        ]
-      },
-      {
-        "kgInstruktion": "Solens absoluta magnitud är +4,74.",
-        "etikett": "c",
-        "t": "<p>Två stjärnor har följande egenskaper:</p><table class=\"data\" style=\"width:100%;text-align:center\"><tr><th>Stjärna</th><th>Radie<br>(solradier)</th><th>Temperatur<br>(K)</th><th>Skenbar<br>magnitud</th></tr><tr><td>A</td><td>2,8</td><td>10 300</td><td>+1,58</td></tr><tr><td>B</td><td>8,8</td><td>4 700</td><td>+1,14</td></tr></table><p>Magnituderna gäller all strålning från stjärnan.</p><p>Hur långt bort ligger A och B?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stefan–Boltzmanns lag jämfört med solen: \\(\\dfrac{L}{L_\\odot}=\\left(\\dfrac{R}{R_\\odot}\\right)^2\\left(\\dfrac{T}{T_\\odot}\\right)^4\\)</p><div class=\"facit-matte\">\\[\\frac{L_A}{L_\\odot}=2{,}8^2\\cdot\\left(\\frac{10300}{5772}\\right)^4\\approx79{,}5\\]</div><div class=\"facit-matte\">\\[\\frac{L_B}{L_\\odot}=8{,}8^2\\cdot\\left(\\frac{4700}{5772}\\right)^4\\approx34{,}0\\]</div></li><li><p class=\"facit-rubrik\">Absolut magnitud jämfört med solen: \\(M=4{,}74-2{,}5\\lg\\dfrac{L}{L_\\odot}\\)</p><div class=\"facit-matte\">\\[M_A=4{,}74-2{,}5\\lg79{,}5\\approx-0{,}011\\]</div><div class=\"facit-matte\">\\[M_B=4{,}74-2{,}5\\lg34{,}0\\approx0{,}91\\]</div></li><li><p class=\"facit-rubrik\">Avstånd och magnitud: \\(m-M=5\\lg\\dfrac{d}{10}\\), lös ut \\(d\\)</p><div class=\"facit-matte\">\\[\\lg\\frac{d_A}{10}=\\frac{1{,}58-(-0{,}011)}{5}\\approx0{,}3182\\]</div><div class=\"facit-matte\">\\[d_A=10\\cdot10^{0{,}3182}\\approx20{,}8\\ \\mathrm{pc}\\]</div><div class=\"facit-matte\">\\[\\lg\\frac{d_B}{10}=\\frac{1{,}14-0{,}91}{5}=0{,}046\\]</div><div class=\"facit-matte\">\\[d_B=10\\cdot10^{0{,}046}\\approx11{,}1\\ \\mathrm{pc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A ligger 20,8 pc bort och B 11,1 pc bort.</p></div>",
-        "ledtrad": "<p>Vilken absolut magnitud har stjärnorna? Hur hör den ihop med avståndet?</p>",
-        "niva": "A",
-        "poang": "0/0/1",
-        "traningsniva": 5,
-        "miniräknare": true,
-        "geogebra": false,
-        "spel": true,
-        "arbetsinsats": 3,
-        "rättSvar": [
-          20.805580417996847,
-          11.11797628088402
-        ],
-        "svarEtiketter": [
-          "A",
-          "B"
-        ],
-        "svarsstruktur": "ordnad",
-        "svarEnhet": [
-          "pc",
-          "pc"
-        ],
-        "tolerans": [
-          1.3384686977086524,
-          0.715243840107364
-        ],
-        "svarFormat": [
-          "numeriskt",
-          "numeriskt"
-        ],
-        "självrättning": [
-          true,
-          true
-        ]
-      }
-    ],
-    "omrTidigare": [
-      "farg_ljusstyrka"
-    ],
-    "familjTidigare": [
-      "Stjärnors färg, temperatur och ljusstyrka"
-    ],
-    "traningsniva": 5,
-    "miniräknare": true,
-    "geogebra": false,
-    "spel": true,
-    "arbetsinsats": 3,
-    "svarsstruktur": "ordnad",
-    "svarEtiketter": [
-      "a",
-      "b",
-      "c"
-    ],
-    "svarFormat": [
-      "numeriskt",
-      "numeriskt",
-      "numeriskt"
-    ],
-    "svarEnhet": [
-      [
-        null,
-        null
+    },
+    {
+      "kgInstruktion": "Solens yttemperatur är 5 772 K. Solens absoluta magnitud är +4,74.",
+      "etikett": "c",
+      "t": "<p>Två stjärnor har följande egenskaper:</p><table class=\"data\" style=\"width:100%;text-align:center\"><tr><th>Stjärna</th><th>Radie<br>(solradier)</th><th>Temperatur<br>(K)</th><th>Skenbar<br>magnitud</th></tr><tr><td>A</td><td>2,8</td><td>10 300</td><td>+1,58</td></tr><tr><td>B</td><td>8,8</td><td>4 700</td><td>+1,14</td></tr></table><p>Magnituderna gäller all strålning från stjärnan.</p><p>Hur långt bort ligger A och B?</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stefan–Boltzmanns lag jämfört med solen: \\(\\dfrac{L}{L_\\odot}=\\left(\\dfrac{R}{R_\\odot}\\right)^2\\left(\\dfrac{T}{T_\\odot}\\right)^4\\)</p><div class=\"facit-matte\">\\[\\frac{L_A}{L_\\odot}=2{,}8^2\\cdot\\left(\\frac{10300}{5772}\\right)^4\\approx79{,}5\\]</div><div class=\"facit-matte\">\\[\\frac{L_B}{L_\\odot}=8{,}8^2\\cdot\\left(\\frac{4700}{5772}\\right)^4\\approx34{,}0\\]</div></li><li><p class=\"facit-rubrik\">Absolut magnitud jämfört med solen: \\(M=4{,}74-2{,}5\\lg\\dfrac{L}{L_\\odot}\\)</p><div class=\"facit-matte\">\\[M_A=4{,}74-2{,}5\\lg79{,}5\\approx-0{,}011\\]</div><div class=\"facit-matte\">\\[M_B=4{,}74-2{,}5\\lg34{,}0\\approx0{,}91\\]</div></li><li><p class=\"facit-rubrik\">Avstånd och magnitud: \\(m-M=5\\lg\\dfrac{d}{10}\\), lös ut \\(d\\)</p><div class=\"facit-matte\">\\[\\lg\\frac{d_A}{10}=\\frac{1{,}58-(-0{,}011)}{5}\\approx0{,}3182\\]</div><div class=\"facit-matte\">\\[d_A=10\\cdot10^{0{,}3182}\\approx20{,}8\\ \\mathrm{pc}\\]</div><div class=\"facit-matte\">\\[\\lg\\frac{d_B}{10}=\\frac{1{,}14-0{,}91}{5}=0{,}046\\]</div><div class=\"facit-matte\">\\[d_B=10\\cdot10^{0{,}046}\\approx11{,}1\\ \\mathrm{pc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A ligger 20,8 pc bort och B 11,1 pc bort.</p></div>",
+      "ledtrad": "<p>Vilken absolut magnitud har stjärnorna? Hur hör den ihop med avståndet?</p>",
+      "niva": "A",
+      "poang": "0/0/1",
+      "traningsniva": 5,
+      "miniräknare": true,
+      "geogebra": false,
+      "spel": true,
+      "arbetsinsats": 3,
+      "rättSvar": [
+        20.805580417996847,
+        11.11797628088402
       ],
-      [
-        null,
-        null
+      "svarEtiketter": [
+        "A",
+        "B"
       ],
-      [
+      "svarsstruktur": "ordnad",
+      "svarEnhet": [
         "pc",
         "pc"
+      ],
+      "tolerans": [
+        1.3384686977086524,
+        0.715243840107364
+      ],
+      "svarFormat": [
+        "numeriskt",
+        "numeriskt"
+      ],
+      "självrättning": [
+        true,
+        true
       ]
+    }
+  ],
+  "omrTidigare": [
+    "farg_ljusstyrka"
+  ],
+  "familjTidigare": [
+    "Stjärnors färg, temperatur och ljusstyrka"
+  ],
+  "traningsniva": 5,
+  "miniräknare": true,
+  "geogebra": false,
+  "spel": true,
+  "arbetsinsats": 3,
+  "svarsstruktur": "ordnad",
+  "svarEtiketter": [
+    "a",
+    "b",
+    "c"
+  ],
+  "svarFormat": [
+    "numeriskt",
+    "numeriskt",
+    "numeriskt"
+  ],
+  "svarEnhet": [
+    [
+      null,
+      null
+    ],
+    [
+      null,
+      null
+    ],
+    [
+      "pc",
+      "pc"
     ]
-  },
+  ]
+},
   {
     "miniräknare": true,
     "geogebra": false,
@@ -25962,7 +25971,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stefan–Boltzmanns lag: \\(L=4\\pi R^2\\sigma T^4\\), lös ut \\(T\\)</p><div class=\"facit-matte\">\\[T=\\left(\\frac{3{,}83\\cdot10^{26}}{4\\pi\\cdot(6{,}96\\cdot10^8)^2\\cdot5{,}67\\cdot10^{-8}}\\right)^{1/4}\\approx5770\\ \\mathrm{K}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Solens yttemperatur är 5 770 K.</p></div>",
         "ledtrad": "<p>Hur stor är solens yta? Vilket samband finns mellan luminositet och temperatur?</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "kgInstruktion": "Solens radie är 6,96·10⁸ m. Solens luminositet är 3,83·10²⁶ W."
       },
       {
         "etikett": "b",
@@ -25986,7 +25996,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stefan–Boltzmanns lag jämfört med solen: \\(\\dfrac{L}{L_\\odot}=\\left(\\dfrac{R}{R_\\odot}\\right)^2\\left(\\dfrac{T}{T_\\odot}\\right)^4\\), lös ut \\(T\\)</p><div class=\"facit-matte\">\\[\\left(\\frac{T}{T_\\odot}\\right)^4=\\frac{1}{0{,}5^2}=4\\]</div><div class=\"facit-matte\">\\[T=5772\\cdot4^{1/4}\\approx8160\\ \\mathrm{K}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stjärnans yttemperatur är 8 160 K.</p></div>",
         "ledtrad": "<p>Hur många gånger mindre är ytan? Hur mycket måste temperaturen då öka?</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "kgInstruktion": "Solens yttemperatur är 5 772 K."
       },
       {
         "etikett": "e",
@@ -26000,95 +26011,97 @@ window.BANK2 = [
     "familjTidigare": [
       "Stjärnors färg, temperatur och ljusstyrka"
     ],
-    "traningsniva": 3
+    "traningsniva": 3,
+    "kgInstruktion": "Solens radie är 6,96·10⁸ m. Solens luminositet är 3,83·10²⁶ W."
   },
 {
-    "kgInstruktion": "Solens absoluta magnitud är +4,74.",
-    "id": "5.39",
-    "kap": 5,
-    "omr": "farg_ljusstyrka",
-    "niva": "A",
-    "poang": "0/1/1",
-    "typ": "beräkna luminositet och absolut magnitud från temperatur och radie, ur text, sökt två storheter",
-    "t": "<p>Stjärnan Procyon har yttemperaturen 6530 K och radien 2,05 R<sub>sol</sub>.</p><ol type=\"a\"><li>Beräkna luminositeten i L<sub>sol</sub>.</li><li>Bestäm den absoluta magnituden.</li></ol><p>Magnituderna gäller all strålning från stjärnan.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stefan–Boltzmanns lag jämfört med solen: \\(\\dfrac{L}{L_\\odot}=\\left(\\dfrac{R}{R_\\odot}\\right)^2\\left(\\dfrac{T}{T_\\odot}\\right)^4\\)</p><div class=\"facit-matte\">\\[\\frac{L}{L_\\odot}=2{,}05^2\\cdot\\left(\\frac{6530}{5772}\\right)^4\\approx6{,}88\\]</div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><p class=\"facit-svar\"><strong>Svar:</strong> Procyon har 6,88 gånger solens luminositet.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Absolut magnitud jämfört med solen: \\(M=4{,}74-2{,}5\\lg\\dfrac{L}{L_\\odot}\\)</p><div class=\"facit-matte\">\\[M=4{,}74-2{,}5\\lg6{,}88\\approx2{,}65\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den absoluta magnituden är +2,65.</p></div></div></div>",
-    "familj": "Luminositet, radie och temperatur",
-    "formaga": [
-      "modellering",
-      "procedur"
-    ],
-    "familjNyckel": "farg_ljusstyrka__stjarnors_farg_temperatur_och_ljusstyrka",
-    "svarstyp": "flera_delar",
-    "rättSvar": [
-      6.884226607511908,
-      2.645362106185056
-    ],
-    "tolerans": [
-      0.2211868195839029,
-      0.1959284101710984
-    ],
-    "självrättning": [
-      true,
-      true
-    ],
-    "svarFormat": [
-      "numeriskt",
-      "numeriskt"
-    ],
-    "svarEnhet": [
-      "L☉",
-      null
-    ],
-    "svarsstruktur": "ordnad",
-    "svarEtiketter": [
-      "a",
-      "b"
-    ],
-    "familjNyckelTidigare": "farg_ljusstyrka__magnitudskalan",
-    "ledtrad": "<p>Hur stora är radien och temperaturen jämfört med solens? Vad säger luminositeten om magnituden?</p>",
-    "spelDelning": "deluppgifter",
-    "spelDelar": [
-      {
-        "etikett": "a",
-        "t": "<p>Stjärnan Procyon har yttemperaturen 6530 K och radien 2,05 R<sub>sol</sub>.</p><p>Magnituderna gäller all strålning från stjärnan.</p><div class=\"spel-en-del\"><p>Beräkna luminositeten i L<sub>sol</sub>.</p></div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stefan–Boltzmanns lag jämfört med solen: \\(\\dfrac{L}{L_\\odot}=\\left(\\dfrac{R}{R_\\odot}\\right)^2\\left(\\dfrac{T}{T_\\odot}\\right)^4\\)</p><div class=\"facit-matte\">\\[\\frac{L}{L_\\odot}=2{,}05^2\\cdot\\left(\\frac{6530}{5772}\\right)^4\\approx6{,}88\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Procyon har 6,88 gånger solens luminositet.</p></div>",
-        "ledtrad": "<p>Hur stora är radien och temperaturen jämfört med solens?</p>",
-        "niva": "C",
-        "poang": "0/1/0",
-        "traningsniva": 3,
-        "miniräknare": true,
-        "geogebra": false,
-        "spel": true,
-        "arbetsinsats": 2
-      },
-      {
-        "kgInstruktion": "Solens absoluta magnitud är +4,74.",
-        "etikett": "b",
-        "t": "<p>Stjärnan Procyon har yttemperaturen 6530 K och radien 2,05 R<sub>sol</sub>.</p><p>Magnituderna gäller all strålning från stjärnan.</p><div class=\"spel-en-del\"><p>Bestäm den absoluta magnituden.</p></div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stefan–Boltzmanns lag jämfört med solen: \\(\\dfrac{L}{L_\\odot}=\\left(\\dfrac{R}{R_\\odot}\\right)^2\\left(\\dfrac{T}{T_\\odot}\\right)^4\\)</p><div class=\"facit-matte\">\\[\\frac{L}{L_\\odot}=2{,}05^2\\cdot\\left(\\frac{6530}{5772}\\right)^4\\approx6{,}88\\]</div></li><li><p class=\"facit-rubrik\">Absolut magnitud jämfört med solen: \\(M=4{,}74-2{,}5\\lg\\dfrac{L}{L_\\odot}\\)</p><div class=\"facit-matte\">\\[M=4{,}74-2{,}5\\lg6{,}88\\approx2{,}65\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den absoluta magnituden är +2,65.</p></div>",
-        "ledtrad": "<p>Hur många gånger större luminositet än solen har Procyon? Vilken magnitud har solen?</p>",
-        "niva": "A",
-        "poang": "0/0/1",
-        "traningsniva": 5,
-        "miniräknare": true,
-        "geogebra": false,
-        "spel": true,
-        "arbetsinsats": 3
-      }
-    ],
-    "familjTidigare": [
-      "Stjärnors färg, temperatur och ljusstyrka"
-    ],
-    "traningsniva": 5,
-    "miniräknare": true,
-    "geogebra": false,
-    "spel": true,
-    "arbetsinsats": 3
-  },
+  "kgInstruktion": "Solens yttemperatur är 5 772 K. Solens absoluta magnitud är +4,74.",
+  "id": "5.39",
+  "kap": 5,
+  "omr": "farg_ljusstyrka",
+  "niva": "A",
+  "poang": "0/1/1",
+  "typ": "beräkna luminositet och absolut magnitud från temperatur och radie, ur text, sökt två storheter",
+  "t": "<p>Stjärnan Procyon har yttemperaturen 6530 K och radien 2,05 R<sub>sol</sub>.</p><ol type=\"a\"><li>Beräkna luminositeten i L<sub>sol</sub>.</li><li>Bestäm den absoluta magnituden.</li></ol><p>Magnituderna gäller all strålning från stjärnan.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stefan–Boltzmanns lag jämfört med solen: \\(\\dfrac{L}{L_\\odot}=\\left(\\dfrac{R}{R_\\odot}\\right)^2\\left(\\dfrac{T}{T_\\odot}\\right)^4\\)</p><div class=\"facit-matte\">\\[\\frac{L}{L_\\odot}=2{,}05^2\\cdot\\left(\\frac{6530}{5772}\\right)^4\\approx6{,}88\\]</div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><p class=\"facit-svar\"><strong>Svar:</strong> Procyon har 6,88 gånger solens luminositet.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Absolut magnitud jämfört med solen: \\(M=4{,}74-2{,}5\\lg\\dfrac{L}{L_\\odot}\\)</p><div class=\"facit-matte\">\\[M=4{,}74-2{,}5\\lg6{,}88\\approx2{,}65\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den absoluta magnituden är +2,65.</p></div></div></div>",
+  "familj": "Luminositet, radie och temperatur",
+  "formaga": [
+    "modellering",
+    "procedur"
+  ],
+  "familjNyckel": "farg_ljusstyrka__stjarnors_farg_temperatur_och_ljusstyrka",
+  "svarstyp": "flera_delar",
+  "rättSvar": [
+    6.884226607511908,
+    2.645362106185056
+  ],
+  "tolerans": [
+    0.2211868195839029,
+    0.1959284101710984
+  ],
+  "självrättning": [
+    true,
+    true
+  ],
+  "svarFormat": [
+    "numeriskt",
+    "numeriskt"
+  ],
+  "svarEnhet": [
+    "L☉",
+    null
+  ],
+  "svarsstruktur": "ordnad",
+  "svarEtiketter": [
+    "a",
+    "b"
+  ],
+  "familjNyckelTidigare": "farg_ljusstyrka__magnitudskalan",
+  "ledtrad": "<p>Hur stora är radien och temperaturen jämfört med solens? Vad säger luminositeten om magnituden?</p>",
+  "spelDelning": "deluppgifter",
+  "spelDelar": [
+    {
+      "etikett": "a",
+      "t": "<p>Stjärnan Procyon har yttemperaturen 6530 K och radien 2,05 R<sub>sol</sub>.</p><p>Magnituderna gäller all strålning från stjärnan.</p><div class=\"spel-en-del\"><p>Beräkna luminositeten i L<sub>sol</sub>.</p></div>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stefan–Boltzmanns lag jämfört med solen: \\(\\dfrac{L}{L_\\odot}=\\left(\\dfrac{R}{R_\\odot}\\right)^2\\left(\\dfrac{T}{T_\\odot}\\right)^4\\)</p><div class=\"facit-matte\">\\[\\frac{L}{L_\\odot}=2{,}05^2\\cdot\\left(\\frac{6530}{5772}\\right)^4\\approx6{,}88\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Procyon har 6,88 gånger solens luminositet.</p></div>",
+      "ledtrad": "<p>Hur stora är radien och temperaturen jämfört med solens?</p>",
+      "niva": "C",
+      "poang": "0/1/0",
+      "traningsniva": 3,
+      "miniräknare": true,
+      "geogebra": false,
+      "spel": true,
+      "arbetsinsats": 2,
+      "kgInstruktion": "Solens yttemperatur är 5 772 K."
+    },
+    {
+      "kgInstruktion": "Solens yttemperatur är 5 772 K. Solens absoluta magnitud är +4,74.",
+      "etikett": "b",
+      "t": "<p>Stjärnan Procyon har yttemperaturen 6530 K och radien 2,05 R<sub>sol</sub>.</p><p>Magnituderna gäller all strålning från stjärnan.</p><div class=\"spel-en-del\"><p>Bestäm den absoluta magnituden.</p></div>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stefan–Boltzmanns lag jämfört med solen: \\(\\dfrac{L}{L_\\odot}=\\left(\\dfrac{R}{R_\\odot}\\right)^2\\left(\\dfrac{T}{T_\\odot}\\right)^4\\)</p><div class=\"facit-matte\">\\[\\frac{L}{L_\\odot}=2{,}05^2\\cdot\\left(\\frac{6530}{5772}\\right)^4\\approx6{,}88\\]</div></li><li><p class=\"facit-rubrik\">Absolut magnitud jämfört med solen: \\(M=4{,}74-2{,}5\\lg\\dfrac{L}{L_\\odot}\\)</p><div class=\"facit-matte\">\\[M=4{,}74-2{,}5\\lg6{,}88\\approx2{,}65\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den absoluta magnituden är +2,65.</p></div>",
+      "ledtrad": "<p>Hur många gånger större luminositet än solen har Procyon? Vilken magnitud har solen?</p>",
+      "niva": "A",
+      "poang": "0/0/1",
+      "traningsniva": 5,
+      "miniräknare": true,
+      "geogebra": false,
+      "spel": true,
+      "arbetsinsats": 3
+    }
+  ],
+  "familjTidigare": [
+    "Stjärnors färg, temperatur och ljusstyrka"
+  ],
+  "traningsniva": 5,
+  "miniräknare": true,
+  "geogebra": false,
+  "spel": true,
+  "arbetsinsats": 3
+},
   {
     "miniräknare": true,
     "geogebra": false,
-    "kgInstruktion": "Solens absoluta magnitud är +4,74.",
+    "kgInstruktion": "Solens yttemperatur är 5 772 K. Solens absoluta magnitud är +4,74.",
     "id": "5.40",
     "kap": 5,
     "omr": "magnituder",
@@ -26171,7 +26184,7 @@ window.BANK2 = [
         "poang": "0/0/1"
       },
       {
-        "kgInstruktion": "Solens absoluta magnitud är +4,74.",
+        "kgInstruktion": "Solens yttemperatur är 5 772 K. Solens absoluta magnitud är +4,74.",
         "etikett": "d",
         "t": "<p>En röd superjätte har parallaxen 0,00451 bågsekunder, apparent magnitud +0,50 och yttemperaturen 3500 K.</p><div class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"211\" viewBox=\"0 0 420 211\" role=\"img\" aria-label=\"Skiss med förstorade vinklar. Jorden och stjärnan bildar en rät vinkel vid solen. Parallaxvinkeln p mäts vid stjärnan. Avståndet från solen till stjärnan är d.\"><title>Skiss med förstorade vinklar. Jorden och stjärnan bildar en rät vinkel vid solen. Parallaxvinkeln p mäts vid stjärnan. Avståndet från solen till stjärnan är d.</title><line x1=\"70\" y1=\"43\" x2=\"70\" y2=\"163\" stroke=\"#205c9d\" stroke-width=\"3\"/><line x1=\"70\" y1=\"163\" x2=\"350\" y2=\"163\" stroke=\"#263748\" stroke-width=\"2\"/><line x1=\"70\" y1=\"43\" x2=\"350\" y2=\"163\" stroke=\"#263748\" stroke-width=\"2\"/><line x1=\"70\" y1=\"144\" x2=\"89\" y2=\"144\" stroke=\"#263748\" stroke-width=\"2\"/><line x1=\"89\" y1=\"144\" x2=\"89\" y2=\"163\" stroke=\"#263748\" stroke-width=\"2\"/><path d=\"M274.000 163.000 A76 76 0 0 1 280.145 133.062\" stroke=\"#b63424\" fill=\"none\" stroke-width=\"2.4\"/><text x=\"249\" y=\"149\" fill=\"#b63424\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">p</text><circle cx=\"70\" cy=\"43\" r=\"7\" fill=\"#205c9d\"/><circle cx=\"70\" cy=\"163\" r=\"11\" fill=\"#aa6200\"/><circle cx=\"70\" cy=\"163\" r=\"9\" fill=\"#ffcb51\"/><circle cx=\"350\" cy=\"163\" r=\"7\" fill=\"#263748\"/><circle cx=\"350\" cy=\"163\" r=\"5\" fill=\"#ffdf89\"/><text x=\"70\" y=\"24\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Jorden</text><text x=\"70\" y=\"195\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Solen</text><text x=\"350\" y=\"195\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Stjärna</text><text x=\"36\" y=\"111\" fill=\"#205c9d\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">1 AU</text><text x=\"204\" y=\"186\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">d</text></svg></div><p>Magnituderna gäller all strålning från stjärnan.</p><div class=\"spel-en-del\"><p>Bestäm radien i R<sub>sol</sub>.</p></div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndet ur parallaxen: \\(d=\\dfrac{1}{p}\\)</p><div class=\"facit-matte\">\\[d=\\frac{1}{0{,}00451}\\approx222\\ \\mathrm{pc}\\]</div></li><li><p class=\"facit-rubrik\">Avstånd och magnitud: \\(m-M=5\\lg\\dfrac{d}{10}\\), lös ut \\(M\\)</p><div class=\"facit-matte\">\\[M=0{,}50-5\\lg\\frac{221{,}7}{10}\\approx-6{,}23\\]</div></li><li><p class=\"facit-rubrik\">Absolut magnitud jämfört med solen: \\(M=4{,}74-2{,}5\\lg\\dfrac{L}{L_\\odot}\\), lös ut \\(\\dfrac{L}{L_\\odot}\\)</p><div class=\"facit-matte\">\\[\\lg\\frac{L}{L_\\odot}=\\frac{4{,}74-(-6{,}23)}{2{,}5}=4{,}388\\]</div><div class=\"facit-matte\">\\[\\frac{L}{L_\\odot}=10^{4{,}388}\\approx2{,}44\\cdot10^4\\]</div></li><li><p class=\"facit-rubrik\">Stefan–Boltzmanns lag jämfört med solen, lös ut radien: \\(\\dfrac{R}{R_\\odot}=\\sqrt{\\dfrac{L}{L_\\odot}}\\cdot\\left(\\dfrac{T_\\odot}{T}\\right)^2\\)</p><div class=\"facit-matte\">\\[\\frac{R}{R_\\odot}=\\sqrt{2{,}44\\cdot10^4}\\cdot\\left(\\frac{5772}{3500}\\right)^2\\approx425\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Radien är 425 solradier.</p></div>",
@@ -26244,176 +26257,176 @@ window.BANK2 = [
   "arbetsinsats": 1
 },
 {
-    "id": "5.42",
-    "kap": 5,
-    "omr": "magnituder",
-    "niva": "A",
-    "poang": "2/1/3",
-    "typ": "kombinera parallax, magnitud, Wiens lag, luminositet och fotonenergi, ur text, sökt sex storheter",
-    "t": "<p>En stjärna har skenbar magnitud +4,36, parallaxen 0,01925 bågsekunder och strålningsmaximum vid 632 nm.</p><p>Magnituderna gäller all strålning från stjärnan.</p><p>Ljuset antas nå jorden utan att absorberas på vägen.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"211\" viewBox=\"0 0 420 211\" role=\"img\" aria-label=\"Skiss med förstorade vinklar. Jorden och stjärnan bildar en rät vinkel vid solen. Parallaxvinkeln p mäts vid stjärnan. Avståndet från solen till stjärnan är d.\"><title>Skiss med förstorade vinklar. Jorden och stjärnan bildar en rät vinkel vid solen. Parallaxvinkeln p mäts vid stjärnan. Avståndet från solen till stjärnan är d.</title><line x1=\"70\" y1=\"43\" x2=\"70\" y2=\"163\" stroke=\"#205c9d\" stroke-width=\"3\"/><line x1=\"70\" y1=\"163\" x2=\"350\" y2=\"163\" stroke=\"#263748\" stroke-width=\"2\"/><line x1=\"70\" y1=\"43\" x2=\"350\" y2=\"163\" stroke=\"#263748\" stroke-width=\"2\"/><line x1=\"70\" y1=\"144\" x2=\"89\" y2=\"144\" stroke=\"#263748\" stroke-width=\"2\"/><line x1=\"89\" y1=\"144\" x2=\"89\" y2=\"163\" stroke=\"#263748\" stroke-width=\"2\"/><path d=\"M274.000 163.000 A76 76 0 0 1 280.145 133.062\" stroke=\"#b63424\" fill=\"none\" stroke-width=\"2.4\"/><text x=\"249\" y=\"149\" fill=\"#b63424\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">p</text><circle cx=\"70\" cy=\"43\" r=\"7\" fill=\"#205c9d\"/><circle cx=\"70\" cy=\"163\" r=\"11\" fill=\"#aa6200\"/><circle cx=\"70\" cy=\"163\" r=\"9\" fill=\"#ffcb51\"/><circle cx=\"350\" cy=\"163\" r=\"7\" fill=\"#263748\"/><circle cx=\"350\" cy=\"163\" r=\"5\" fill=\"#ffdf89\"/><text x=\"70\" y=\"24\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Jorden</text><text x=\"70\" y=\"195\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Solen</text><text x=\"350\" y=\"195\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Stjärna</text><text x=\"36\" y=\"111\" fill=\"#205c9d\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">1 AU</text><text x=\"204\" y=\"186\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">d</text></svg></span><ol type=\"a\"><li>Hur långt bort ligger stjärnan?</li><li>Bestäm stjärnans absoluta magnitud.</li><li>Vilken yttemperatur har stjärnan?</li><li>Hur många gånger solens effekt strålar stjärnan ut?</li><li>Vilken intensitet har strålningen vid jorden?</li><li>Ett teleskop har en cirkelformad öppning med radien 3,0 m. Hur många fotoner träffar öppningen varje sekund? Räkna som om alla infallande fotoner har våglängden 632 nm.</li></ol>",
-    "kgInstruktion": "Solens absoluta magnitud är +4,74. Svara med en faktor.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndet ur parallaxen: \\(d=\\dfrac{1}{p}\\)</p><div class=\"facit-matte\">\\[d=\\frac{1}{0{,}01925}\\approx51{,}95\\ \\mathrm{pc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är 51,9 pc.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avstånd och magnitud: \\(m-M=5\\lg\\dfrac{d}{10}\\), lös ut \\(M\\)</p><div class=\"facit-matte\">\\[M=4{,}36-5\\lg\\frac{51{,}95}{10}\\approx0{,}782\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den absoluta magnituden är +0,78.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Wiens förskjutningslag: \\(\\lambda_{\\text{max}}T=2{,}898\\cdot10^{-3}\\), lös ut \\(T\\)</p><div class=\"facit-matte\">\\[T=\\frac{2{,}898\\cdot10^{-3}}{632\\cdot10^{-9}}\\approx4590\\ \\mathrm{K}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Yttemperaturen är 4 590 K.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Absolut magnitud jämfört med solen: \\(M=4{,}74-2{,}5\\lg\\dfrac{L}{L_\\odot}\\), lös ut \\(\\dfrac{L}{L_\\odot}\\)</p><div class=\"facit-matte\">\\[\\lg\\frac{L}{L_\\odot}=\\frac{4{,}74-0{,}782}{2{,}5}\\approx1{,}583\\]</div><div class=\"facit-matte\">\\[\\frac{L}{L_\\odot}=10^{1{,}583}\\approx38{,}3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stjärnan strålar ut 38,3 gånger solens effekt.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">e)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stjärnans effekt i watt</p><div class=\"facit-matte\">\\[L=38{,}3\\cdot3{,}83\\cdot10^{26}\\approx1{,}467\\cdot10^{28}\\ \\mathrm{W}\\]</div></li><li><p class=\"facit-rubrik\">Avståndet i meter: \\(1~\\text{pc}=3{,}086\\cdot10^{16}~\\text{m}\\)</p><div class=\"facit-matte\">\\[d=51{,}95\\cdot3{,}086\\cdot10^{16}\\approx1{,}603\\cdot10^{18}\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Strålningen sprids över en sfär: \\(I=\\dfrac{L}{4\\pi d^2}\\)</p><div class=\"facit-matte\">\\[I=\\frac{1{,}467\\cdot10^{28}}{4\\pi\\cdot(1{,}603\\cdot10^{18})^2}\\approx4{,}54\\cdot10^{-10}\\ \\mathrm{W/m^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Intensiteten är 4,54·10⁻¹⁰ W/m².</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">f)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Teleskopets öppning tar emot effekten \\(P=IA\\)</p><div class=\"facit-matte\">\\[P=4{,}54\\cdot10^{-10}\\cdot\\pi\\cdot3{,}0^2\\approx1{,}284\\cdot10^{-8}\\ \\mathrm{W}\\]</div></li><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\dfrac{hc}{\\lambda}\\)</p><div class=\"facit-matte\">\\[E=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{632\\cdot10^{-9}}\\approx3{,}143\\cdot10^{-19}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Antalet fotoner per sekund: \\(\\dfrac{P}{E}\\)</p><div class=\"facit-matte\">\\[\\frac{1{,}284\\cdot10^{-8}}{3{,}143\\cdot10^{-19}}\\approx4{,}1\\cdot10^{10}~\\text{s}^{-1}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Varje sekund träffar 4,1·10¹⁰ fotoner öppningen.</p></div></div></div>",
-    "familj": "Magnitud och luminositet",
-    "formaga": [
-      "modellering",
-      "problemlösning"
-    ],
-    "familjNyckel": "avstandsmatning__astronomisk_avstandsmatning",
-    "svarstyp": "flera_delar",
-    "rättSvar": [
-      51.94805194805195,
-      0.7821536692225965,
-      4585.443037974683,
-      38.29468771635267,
-      4.5391049219603156e-10,
-      40804399956.27891
-    ],
-    "tolerans": [
-      0.6233766233766234,
-      0.015643073384451932,
-      55.02531645569619,
-      3.934660633058121,
-      4.962411158787771e-11,
-      4464013227.37595
-    ],
-    "självrättning": [
-      true,
-      true,
-      true,
-      true,
-      true,
-      true
-    ],
-    "svarFormat": [
-      "numeriskt",
-      "numeriskt",
-      "numeriskt",
-      "multipel",
-      "numeriskt",
-      "numeriskt"
-    ],
-    "svarEnhet": [
-      "pc",
-      null,
-      "K",
-      null,
-      "W/m²",
-      "fotoner/s"
-    ],
-    "svarsstruktur": "ordnad",
-    "svarEtiketter": [
-      "a",
-      "b",
-      "c",
-      "d",
-      "e",
-      "f"
-    ],
-    "familjNyckelTidigare": "avstandsmatning__parallax",
-    "ledtrad": "<p>Vilka storheter får du ur parallaxen och ur våglängden? Vad kan du räkna ut med dem?</p>",
-    "spelDelning": "deluppgifter",
-    "spelDelar": [
-      {
-        "etikett": "a",
-        "t": "<p>En stjärna har skenbar magnitud +4,36, parallaxen 0,01925 bågsekunder och strålningsmaximum vid 632 nm.</p><p>Magnituderna gäller all strålning från stjärnan.</p><p>Ljuset antas nå jorden utan att absorberas på vägen.</p><p>Hur långt bort ligger stjärnan?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"211\" viewBox=\"0 0 420 211\" role=\"img\" aria-label=\"Skiss med förstorade vinklar. Jorden och stjärnan bildar en rät vinkel vid solen. Parallaxvinkeln p mäts vid stjärnan. Avståndet från solen till stjärnan är d.\"><title>Skiss med förstorade vinklar. Jorden och stjärnan bildar en rät vinkel vid solen. Parallaxvinkeln p mäts vid stjärnan. Avståndet från solen till stjärnan är d.</title><line x1=\"70\" y1=\"43\" x2=\"70\" y2=\"163\" stroke=\"#205c9d\" stroke-width=\"3\"/><line x1=\"70\" y1=\"163\" x2=\"350\" y2=\"163\" stroke=\"#263748\" stroke-width=\"2\"/><line x1=\"70\" y1=\"43\" x2=\"350\" y2=\"163\" stroke=\"#263748\" stroke-width=\"2\"/><line x1=\"70\" y1=\"144\" x2=\"89\" y2=\"144\" stroke=\"#263748\" stroke-width=\"2\"/><line x1=\"89\" y1=\"144\" x2=\"89\" y2=\"163\" stroke=\"#263748\" stroke-width=\"2\"/><path d=\"M274.000 163.000 A76 76 0 0 1 280.145 133.062\" stroke=\"#b63424\" fill=\"none\" stroke-width=\"2.4\"/><text x=\"249\" y=\"149\" fill=\"#b63424\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">p</text><circle cx=\"70\" cy=\"43\" r=\"7\" fill=\"#205c9d\"/><circle cx=\"70\" cy=\"163\" r=\"11\" fill=\"#aa6200\"/><circle cx=\"70\" cy=\"163\" r=\"9\" fill=\"#ffcb51\"/><circle cx=\"350\" cy=\"163\" r=\"7\" fill=\"#263748\"/><circle cx=\"350\" cy=\"163\" r=\"5\" fill=\"#ffdf89\"/><text x=\"70\" y=\"24\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Jorden</text><text x=\"70\" y=\"195\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Solen</text><text x=\"350\" y=\"195\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Stjärna</text><text x=\"36\" y=\"111\" fill=\"#205c9d\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">1 AU</text><text x=\"204\" y=\"186\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">d</text></svg></span>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndet ur parallaxen: \\(d=\\dfrac{1}{p}\\)</p><div class=\"facit-matte\">\\[d=\\frac{1}{0{,}01925}\\approx51{,}95\\ \\mathrm{pc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är 51,9 pc.</p></div>",
-        "ledtrad": "<p>Hur hör avståndet ihop med parallaxen?</p>",
-        "niva": "E",
-        "poang": "1/0/0",
-        "traningsniva": 2,
-        "miniräknare": true,
-        "geogebra": false,
-        "spel": true,
-        "arbetsinsats": 1,
-        "fraga": "<p>Hur långt bort ligger stjärnan?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"211\" viewBox=\"0 0 420 211\" role=\"img\" aria-label=\"Skiss med förstorade vinklar. Jorden och stjärnan bildar en rät vinkel vid solen. Parallaxvinkeln p mäts vid stjärnan. Avståndet från solen till stjärnan är d.\"><title>Skiss med förstorade vinklar. Jorden och stjärnan bildar en rät vinkel vid solen. Parallaxvinkeln p mäts vid stjärnan. Avståndet från solen till stjärnan är d.</title><line x1=\"70\" y1=\"43\" x2=\"70\" y2=\"163\" stroke=\"#205c9d\" stroke-width=\"3\"/><line x1=\"70\" y1=\"163\" x2=\"350\" y2=\"163\" stroke=\"#263748\" stroke-width=\"2\"/><line x1=\"70\" y1=\"43\" x2=\"350\" y2=\"163\" stroke=\"#263748\" stroke-width=\"2\"/><line x1=\"70\" y1=\"144\" x2=\"89\" y2=\"144\" stroke=\"#263748\" stroke-width=\"2\"/><line x1=\"89\" y1=\"144\" x2=\"89\" y2=\"163\" stroke=\"#263748\" stroke-width=\"2\"/><path d=\"M274.000 163.000 A76 76 0 0 1 280.145 133.062\" stroke=\"#b63424\" fill=\"none\" stroke-width=\"2.4\"/><text x=\"249\" y=\"149\" fill=\"#b63424\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">p</text><circle cx=\"70\" cy=\"43\" r=\"7\" fill=\"#205c9d\"/><circle cx=\"70\" cy=\"163\" r=\"11\" fill=\"#aa6200\"/><circle cx=\"70\" cy=\"163\" r=\"9\" fill=\"#ffcb51\"/><circle cx=\"350\" cy=\"163\" r=\"7\" fill=\"#263748\"/><circle cx=\"350\" cy=\"163\" r=\"5\" fill=\"#ffdf89\"/><text x=\"70\" y=\"24\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Jorden</text><text x=\"70\" y=\"195\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Solen</text><text x=\"350\" y=\"195\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Stjärna</text><text x=\"36\" y=\"111\" fill=\"#205c9d\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">1 AU</text><text x=\"204\" y=\"186\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">d</text></svg></span>"
-      },
-      {
-        "etikett": "b",
-        "t": "<p>En stjärna har skenbar magnitud +4,36, parallaxen 0,01925 bågsekunder och strålningsmaximum vid 632 nm.</p><p>Magnituderna gäller all strålning från stjärnan.</p><p>Ljuset antas nå jorden utan att absorberas på vägen.</p><p>Bestäm stjärnans absoluta magnitud.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndet ur parallaxen: \\(d=\\dfrac{1}{p}\\)</p><div class=\"facit-matte\">\\[d=\\frac{1}{0{,}01925}\\approx51{,}95\\ \\mathrm{pc}\\]</div></li><li><p class=\"facit-rubrik\">Avstånd och magnitud: \\(m-M=5\\lg\\dfrac{d}{10}\\), lös ut \\(M\\)</p><div class=\"facit-matte\">\\[M=4{,}36-5\\lg\\frac{51{,}95}{10}\\approx0{,}782\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den absoluta magnituden är +0,78.</p></div>",
-        "ledtrad": "<p>Hur långt bort är stjärnan? Hur hör det ihop med magnituderna?</p>",
-        "niva": "C",
-        "poang": "0/1/0",
-        "traningsniva": 4,
-        "miniräknare": true,
-        "geogebra": false,
-        "spel": true,
-        "arbetsinsats": 2,
-        "fraga": "Bestäm stjärnans absoluta magnitud."
-      },
-      {
-        "etikett": "c",
-        "t": "<p>En stjärna har skenbar magnitud +4,36, parallaxen 0,01925 bågsekunder och strålningsmaximum vid 632 nm.</p><p>Magnituderna gäller all strålning från stjärnan.</p><p>Ljuset antas nå jorden utan att absorberas på vägen.</p><p>Vilken yttemperatur har stjärnan?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Wiens förskjutningslag: \\(\\lambda_{\\text{max}}T=2{,}898\\cdot10^{-3}\\), lös ut \\(T\\)</p><div class=\"facit-matte\">\\[T=\\frac{2{,}898\\cdot10^{-3}}{632\\cdot10^{-9}}\\approx4590\\ \\mathrm{K}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Yttemperaturen är 4 590 K.</p></div>",
-        "ledtrad": "<p>Hur hör våglängden vid maximum ihop med temperaturen?</p>",
-        "niva": "E",
-        "poang": "1/0/0",
-        "traningsniva": 2,
-        "miniräknare": true,
-        "geogebra": false,
-        "spel": true,
-        "arbetsinsats": 1,
-        "fraga": "Vilken yttemperatur har stjärnan?"
-      },
-      {
-        "etikett": "d",
-        "t": "<p>En stjärna har skenbar magnitud +4,36, parallaxen 0,01925 bågsekunder och strålningsmaximum vid 632 nm.</p><p>Magnituderna gäller all strålning från stjärnan.</p><p>Ljuset antas nå jorden utan att absorberas på vägen.</p><p>Hur många gånger solens effekt strålar stjärnan ut?</p>",
-        "kgInstruktion": "Solens absoluta magnitud är +4,74. Svara med en faktor.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndet ur parallaxen: \\(d=\\dfrac{1}{p}\\)</p><div class=\"facit-matte\">\\[d=\\frac{1}{0{,}01925}\\approx51{,}95\\ \\mathrm{pc}\\]</div></li><li><p class=\"facit-rubrik\">Avstånd och magnitud: \\(m-M=5\\lg\\dfrac{d}{10}\\), lös ut \\(M\\)</p><div class=\"facit-matte\">\\[M=4{,}36-5\\lg\\frac{51{,}95}{10}\\approx0{,}782\\]</div></li><li><p class=\"facit-rubrik\">Absolut magnitud jämfört med solen: \\(M=4{,}74-2{,}5\\lg\\dfrac{L}{L_\\odot}\\), lös ut \\(\\dfrac{L}{L_\\odot}\\)</p><div class=\"facit-matte\">\\[\\lg\\frac{L}{L_\\odot}=\\frac{4{,}74-0{,}782}{2{,}5}\\approx1{,}583\\]</div><div class=\"facit-matte\">\\[\\frac{L}{L_\\odot}=10^{1{,}583}\\approx38{,}3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stjärnan strålar ut 38,3 gånger solens effekt.</p></div>",
-        "ledtrad": "<p>Vilken absolut magnitud har stjärnan? Jämför med solens.</p>",
-        "niva": "A",
-        "poang": "0/0/1",
-        "traningsniva": 5,
-        "miniräknare": true,
-        "geogebra": false,
-        "spel": true,
-        "arbetsinsats": 3,
-        "fraga": "Hur många gånger solens effekt strålar stjärnan ut?"
-      },
-      {
-        "kgInstruktion": "Solens absoluta magnitud är +4,74.",
-        "etikett": "e",
-        "t": "<p>En stjärna har skenbar magnitud +4,36, parallaxen 0,01925 bågsekunder och strålningsmaximum vid 632 nm.</p><p>Magnituderna gäller all strålning från stjärnan.</p><p>Ljuset antas nå jorden utan att absorberas på vägen.</p><p>Vilken intensitet har strålningen vid jorden?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndet ur parallaxen: \\(d=\\dfrac{1}{p}\\)</p><div class=\"facit-matte\">\\[d=\\frac{1}{0{,}01925}\\approx51{,}95\\ \\mathrm{pc}\\]</div></li><li><p class=\"facit-rubrik\">Avstånd och magnitud: \\(m-M=5\\lg\\dfrac{d}{10}\\), lös ut \\(M\\)</p><div class=\"facit-matte\">\\[M=4{,}36-5\\lg\\frac{51{,}95}{10}\\approx0{,}782\\]</div></li><li><p class=\"facit-rubrik\">Absolut magnitud jämfört med solen: \\(M=4{,}74-2{,}5\\lg\\dfrac{L}{L_\\odot}\\), lös ut \\(\\dfrac{L}{L_\\odot}\\)</p><div class=\"facit-matte\">\\[\\lg\\frac{L}{L_\\odot}=\\frac{4{,}74-0{,}782}{2{,}5}\\approx1{,}583\\]</div><div class=\"facit-matte\">\\[\\frac{L}{L_\\odot}=10^{1{,}583}\\approx38{,}3\\]</div></li><li><p class=\"facit-rubrik\">Stjärnans effekt i watt</p><div class=\"facit-matte\">\\[L=38{,}3\\cdot3{,}83\\cdot10^{26}\\approx1{,}467\\cdot10^{28}\\ \\mathrm{W}\\]</div></li><li><p class=\"facit-rubrik\">Avståndet i meter: \\(1~\\text{pc}=3{,}086\\cdot10^{16}~\\text{m}\\)</p><div class=\"facit-matte\">\\[d=51{,}95\\cdot3{,}086\\cdot10^{16}\\approx1{,}603\\cdot10^{18}\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Strålningen sprids över en sfär: \\(I=\\dfrac{L}{4\\pi d^2}\\)</p><div class=\"facit-matte\">\\[I=\\frac{1{,}467\\cdot10^{28}}{4\\pi\\cdot(1{,}603\\cdot10^{18})^2}\\approx4{,}54\\cdot10^{-10}\\ \\mathrm{W/m^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Intensiteten är 4,54·10⁻¹⁰ W/m².</p></div>",
-        "ledtrad": "<p>Hur stor effekt strålar stjärnan ut? Hur stor yta har strålningen spridit sig över vid jorden?</p>",
-        "niva": "A",
-        "poang": "0/0/1",
-        "traningsniva": 5,
-        "miniräknare": true,
-        "geogebra": false,
-        "spel": true,
-        "arbetsinsats": 3,
-        "fraga": "Vilken intensitet har strålningen vid jorden?"
-      },
-      {
-        "kgInstruktion": "Solens absoluta magnitud är +4,74.",
-        "etikett": "f",
-        "t": "<p>En stjärna har skenbar magnitud +4,36, parallaxen 0,01925 bågsekunder och strålningsmaximum vid 632 nm.</p><p>Magnituderna gäller all strålning från stjärnan.</p><p>Ljuset antas nå jorden utan att absorberas på vägen.</p><p>Ett teleskop har en cirkelformad öppning med radien 3,0 m. Hur många fotoner träffar öppningen varje sekund? Räkna som om alla infallande fotoner har våglängden 632 nm.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndet ur parallaxen: \\(d=\\dfrac{1}{p}\\)</p><div class=\"facit-matte\">\\[d=\\frac{1}{0{,}01925}\\approx51{,}95\\ \\mathrm{pc}\\]</div></li><li><p class=\"facit-rubrik\">Avstånd och magnitud: \\(m-M=5\\lg\\dfrac{d}{10}\\), lös ut \\(M\\)</p><div class=\"facit-matte\">\\[M=4{,}36-5\\lg\\frac{51{,}95}{10}\\approx0{,}782\\]</div></li><li><p class=\"facit-rubrik\">Absolut magnitud jämfört med solen: \\(M=4{,}74-2{,}5\\lg\\dfrac{L}{L_\\odot}\\), lös ut \\(\\dfrac{L}{L_\\odot}\\)</p><div class=\"facit-matte\">\\[\\lg\\frac{L}{L_\\odot}=\\frac{4{,}74-0{,}782}{2{,}5}\\approx1{,}583\\]</div><div class=\"facit-matte\">\\[\\frac{L}{L_\\odot}=10^{1{,}583}\\approx38{,}3\\]</div></li><li><p class=\"facit-rubrik\">Stjärnans effekt i watt</p><div class=\"facit-matte\">\\[L=38{,}3\\cdot3{,}83\\cdot10^{26}\\approx1{,}467\\cdot10^{28}\\ \\mathrm{W}\\]</div></li><li><p class=\"facit-rubrik\">Avståndet i meter: \\(1~\\text{pc}=3{,}086\\cdot10^{16}~\\text{m}\\)</p><div class=\"facit-matte\">\\[d=51{,}95\\cdot3{,}086\\cdot10^{16}\\approx1{,}603\\cdot10^{18}\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Strålningen sprids över en sfär: \\(I=\\dfrac{L}{4\\pi d^2}\\)</p><div class=\"facit-matte\">\\[I=\\frac{1{,}467\\cdot10^{28}}{4\\pi\\cdot(1{,}603\\cdot10^{18})^2}\\approx4{,}54\\cdot10^{-10}\\ \\mathrm{W/m^2}\\]</div></li><li><p class=\"facit-rubrik\">Teleskopets öppning tar emot effekten \\(P=IA\\)</p><div class=\"facit-matte\">\\[P=4{,}54\\cdot10^{-10}\\cdot\\pi\\cdot3{,}0^2\\approx1{,}284\\cdot10^{-8}\\ \\mathrm{W}\\]</div></li><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\dfrac{hc}{\\lambda}\\)</p><div class=\"facit-matte\">\\[E=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{632\\cdot10^{-9}}\\approx3{,}143\\cdot10^{-19}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Antalet fotoner per sekund: \\(\\dfrac{P}{E}\\)</p><div class=\"facit-matte\">\\[\\frac{1{,}284\\cdot10^{-8}}{3{,}143\\cdot10^{-19}}\\approx4{,}1\\cdot10^{10}~\\text{s}^{-1}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Varje sekund träffar 4,1·10¹⁰ fotoner öppningen.</p></div>",
-        "ledtrad": "<p>Hur stor effekt tar teleskopet emot? Hur stor energi har en foton?</p>",
-        "niva": "A",
-        "poang": "0/0/1",
-        "traningsniva": 5,
-        "miniräknare": true,
-        "geogebra": false,
-        "spel": true,
-        "arbetsinsats": 3,
-        "fraga": "Ett teleskop har en cirkelformad öppning med radien 3,0 m. Hur många fotoner träffar öppningen varje sekund? Räkna som om alla infallande fotoner har våglängden 632 nm."
-      }
-    ],
-    "omrTidigare": [
-      "avstandsmatning"
-    ],
-    "familjTidigare": [
-      "Astronomisk avståndsmätning"
-    ],
-    "traningsniva": 5,
-    "miniräknare": true,
-    "geogebra": false,
-    "spel": true,
-    "arbetsinsats": 3,
-    "spelIntro": "<p>En stjärna har skenbar magnitud +4,36, parallaxen 0,01925 bågsekunder och strålningsmaximum vid 632 nm.</p><p>Magnituderna gäller all strålning från stjärnan.</p><p>Ljuset antas nå jorden utan att absorberas på vägen.</p>"
-  },
+  "id": "5.42",
+  "kap": 5,
+  "omr": "magnituder",
+  "niva": "A",
+  "poang": "2/1/3",
+  "typ": "kombinera parallax, magnitud, Wiens lag, luminositet och fotonenergi, ur text, sökt sex storheter",
+  "t": "<p>En stjärna har skenbar magnitud +4,36, parallaxen 0,01925 bågsekunder och strålningsmaximum vid 632 nm.</p><p>Magnituderna gäller all strålning från stjärnan.</p><p>Ljuset antas nå jorden utan att absorberas på vägen.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"211\" viewBox=\"0 0 420 211\" role=\"img\" aria-label=\"Skiss med förstorade vinklar. Jorden och stjärnan bildar en rät vinkel vid solen. Parallaxvinkeln p mäts vid stjärnan. Avståndet från solen till stjärnan är d.\"><title>Skiss med förstorade vinklar. Jorden och stjärnan bildar en rät vinkel vid solen. Parallaxvinkeln p mäts vid stjärnan. Avståndet från solen till stjärnan är d.</title><line x1=\"70\" y1=\"43\" x2=\"70\" y2=\"163\" stroke=\"#205c9d\" stroke-width=\"3\"/><line x1=\"70\" y1=\"163\" x2=\"350\" y2=\"163\" stroke=\"#263748\" stroke-width=\"2\"/><line x1=\"70\" y1=\"43\" x2=\"350\" y2=\"163\" stroke=\"#263748\" stroke-width=\"2\"/><line x1=\"70\" y1=\"144\" x2=\"89\" y2=\"144\" stroke=\"#263748\" stroke-width=\"2\"/><line x1=\"89\" y1=\"144\" x2=\"89\" y2=\"163\" stroke=\"#263748\" stroke-width=\"2\"/><path d=\"M274.000 163.000 A76 76 0 0 1 280.145 133.062\" stroke=\"#b63424\" fill=\"none\" stroke-width=\"2.4\"/><text x=\"249\" y=\"149\" fill=\"#b63424\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">p</text><circle cx=\"70\" cy=\"43\" r=\"7\" fill=\"#205c9d\"/><circle cx=\"70\" cy=\"163\" r=\"11\" fill=\"#aa6200\"/><circle cx=\"70\" cy=\"163\" r=\"9\" fill=\"#ffcb51\"/><circle cx=\"350\" cy=\"163\" r=\"7\" fill=\"#263748\"/><circle cx=\"350\" cy=\"163\" r=\"5\" fill=\"#ffdf89\"/><text x=\"70\" y=\"24\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Jorden</text><text x=\"70\" y=\"195\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Solen</text><text x=\"350\" y=\"195\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Stjärna</text><text x=\"36\" y=\"111\" fill=\"#205c9d\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">1 AU</text><text x=\"204\" y=\"186\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">d</text></svg></span><ol type=\"a\"><li>Hur långt bort ligger stjärnan?</li><li>Bestäm stjärnans absoluta magnitud.</li><li>Vilken yttemperatur har stjärnan?</li><li>Hur många gånger solens effekt strålar stjärnan ut?</li><li>Vilken intensitet har strålningen vid jorden?</li><li>Ett teleskop har en cirkelformad öppning med radien 3,0 m. Hur många fotoner träffar öppningen varje sekund? Räkna som om alla infallande fotoner har våglängden 632 nm.</li></ol>",
+  "kgInstruktion": "Solens luminositet är 3,83·10²⁶ W. 1 pc är 3,086·10¹⁶ m. Solens absoluta magnitud är +4,74. Svara med en faktor.",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndet ur parallaxen: \\(d=\\dfrac{1}{p}\\)</p><div class=\"facit-matte\">\\[d=\\frac{1}{0{,}01925}\\approx51{,}95\\ \\mathrm{pc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är 51,9 pc.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avstånd och magnitud: \\(m-M=5\\lg\\dfrac{d}{10}\\), lös ut \\(M\\)</p><div class=\"facit-matte\">\\[M=4{,}36-5\\lg\\frac{51{,}95}{10}\\approx0{,}782\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den absoluta magnituden är +0,78.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Wiens förskjutningslag: \\(\\lambda_{\\text{max}}T=2{,}898\\cdot10^{-3}\\), lös ut \\(T\\)</p><div class=\"facit-matte\">\\[T=\\frac{2{,}898\\cdot10^{-3}}{632\\cdot10^{-9}}\\approx4590\\ \\mathrm{K}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Yttemperaturen är 4 590 K.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Absolut magnitud jämfört med solen: \\(M=4{,}74-2{,}5\\lg\\dfrac{L}{L_\\odot}\\), lös ut \\(\\dfrac{L}{L_\\odot}\\)</p><div class=\"facit-matte\">\\[\\lg\\frac{L}{L_\\odot}=\\frac{4{,}74-0{,}782}{2{,}5}\\approx1{,}583\\]</div><div class=\"facit-matte\">\\[\\frac{L}{L_\\odot}=10^{1{,}583}\\approx38{,}3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stjärnan strålar ut 38,3 gånger solens effekt.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">e)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stjärnans effekt i watt</p><div class=\"facit-matte\">\\[L=38{,}3\\cdot3{,}83\\cdot10^{26}\\approx1{,}467\\cdot10^{28}\\ \\mathrm{W}\\]</div></li><li><p class=\"facit-rubrik\">Avståndet i meter: \\(1~\\text{pc}=3{,}086\\cdot10^{16}~\\text{m}\\)</p><div class=\"facit-matte\">\\[d=51{,}95\\cdot3{,}086\\cdot10^{16}\\approx1{,}603\\cdot10^{18}\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Strålningen sprids över en sfär: \\(I=\\dfrac{L}{4\\pi d^2}\\)</p><div class=\"facit-matte\">\\[I=\\frac{1{,}467\\cdot10^{28}}{4\\pi\\cdot(1{,}603\\cdot10^{18})^2}\\approx4{,}54\\cdot10^{-10}\\ \\mathrm{W/m^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Intensiteten är 4,54·10⁻¹⁰ W/m².</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">f)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Teleskopets öppning tar emot effekten \\(P=IA\\)</p><div class=\"facit-matte\">\\[P=4{,}54\\cdot10^{-10}\\cdot\\pi\\cdot3{,}0^2\\approx1{,}284\\cdot10^{-8}\\ \\mathrm{W}\\]</div></li><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\dfrac{hc}{\\lambda}\\)</p><div class=\"facit-matte\">\\[E=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{632\\cdot10^{-9}}\\approx3{,}143\\cdot10^{-19}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Antalet fotoner per sekund: \\(\\dfrac{P}{E}\\)</p><div class=\"facit-matte\">\\[\\frac{1{,}284\\cdot10^{-8}}{3{,}143\\cdot10^{-19}}\\approx4{,}1\\cdot10^{10}~\\text{s}^{-1}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Varje sekund träffar 4,1·10¹⁰ fotoner öppningen.</p></div></div></div>",
+  "familj": "Magnitud och luminositet",
+  "formaga": [
+    "modellering",
+    "problemlösning"
+  ],
+  "familjNyckel": "avstandsmatning__astronomisk_avstandsmatning",
+  "svarstyp": "flera_delar",
+  "rättSvar": [
+    51.94805194805195,
+    0.7821536692225965,
+    4585.443037974683,
+    38.29468771635267,
+    4.5391049219603156e-10,
+    40804399956.27891
+  ],
+  "tolerans": [
+    0.6233766233766234,
+    0.015643073384451932,
+    55.02531645569619,
+    3.934660633058121,
+    4.962411158787771e-11,
+    4464013227.37595
+  ],
+  "självrättning": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "svarFormat": [
+    "numeriskt",
+    "numeriskt",
+    "numeriskt",
+    "multipel",
+    "numeriskt",
+    "numeriskt"
+  ],
+  "svarEnhet": [
+    "pc",
+    null,
+    "K",
+    null,
+    "W/m²",
+    "fotoner/s"
+  ],
+  "svarsstruktur": "ordnad",
+  "svarEtiketter": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f"
+  ],
+  "familjNyckelTidigare": "avstandsmatning__parallax",
+  "ledtrad": "<p>Vilka storheter får du ur parallaxen och ur våglängden? Vad kan du räkna ut med dem?</p>",
+  "spelDelning": "deluppgifter",
+  "spelDelar": [
+    {
+      "etikett": "a",
+      "t": "<p>En stjärna har skenbar magnitud +4,36, parallaxen 0,01925 bågsekunder och strålningsmaximum vid 632 nm.</p><p>Magnituderna gäller all strålning från stjärnan.</p><p>Ljuset antas nå jorden utan att absorberas på vägen.</p><p>Hur långt bort ligger stjärnan?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"211\" viewBox=\"0 0 420 211\" role=\"img\" aria-label=\"Skiss med förstorade vinklar. Jorden och stjärnan bildar en rät vinkel vid solen. Parallaxvinkeln p mäts vid stjärnan. Avståndet från solen till stjärnan är d.\"><title>Skiss med förstorade vinklar. Jorden och stjärnan bildar en rät vinkel vid solen. Parallaxvinkeln p mäts vid stjärnan. Avståndet från solen till stjärnan är d.</title><line x1=\"70\" y1=\"43\" x2=\"70\" y2=\"163\" stroke=\"#205c9d\" stroke-width=\"3\"/><line x1=\"70\" y1=\"163\" x2=\"350\" y2=\"163\" stroke=\"#263748\" stroke-width=\"2\"/><line x1=\"70\" y1=\"43\" x2=\"350\" y2=\"163\" stroke=\"#263748\" stroke-width=\"2\"/><line x1=\"70\" y1=\"144\" x2=\"89\" y2=\"144\" stroke=\"#263748\" stroke-width=\"2\"/><line x1=\"89\" y1=\"144\" x2=\"89\" y2=\"163\" stroke=\"#263748\" stroke-width=\"2\"/><path d=\"M274.000 163.000 A76 76 0 0 1 280.145 133.062\" stroke=\"#b63424\" fill=\"none\" stroke-width=\"2.4\"/><text x=\"249\" y=\"149\" fill=\"#b63424\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">p</text><circle cx=\"70\" cy=\"43\" r=\"7\" fill=\"#205c9d\"/><circle cx=\"70\" cy=\"163\" r=\"11\" fill=\"#aa6200\"/><circle cx=\"70\" cy=\"163\" r=\"9\" fill=\"#ffcb51\"/><circle cx=\"350\" cy=\"163\" r=\"7\" fill=\"#263748\"/><circle cx=\"350\" cy=\"163\" r=\"5\" fill=\"#ffdf89\"/><text x=\"70\" y=\"24\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Jorden</text><text x=\"70\" y=\"195\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Solen</text><text x=\"350\" y=\"195\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Stjärna</text><text x=\"36\" y=\"111\" fill=\"#205c9d\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">1 AU</text><text x=\"204\" y=\"186\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">d</text></svg></span>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndet ur parallaxen: \\(d=\\dfrac{1}{p}\\)</p><div class=\"facit-matte\">\\[d=\\frac{1}{0{,}01925}\\approx51{,}95\\ \\mathrm{pc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är 51,9 pc.</p></div>",
+      "ledtrad": "<p>Hur hör avståndet ihop med parallaxen?</p>",
+      "niva": "E",
+      "poang": "1/0/0",
+      "traningsniva": 2,
+      "miniräknare": true,
+      "geogebra": false,
+      "spel": true,
+      "arbetsinsats": 1,
+      "fraga": "<p>Hur långt bort ligger stjärnan?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"211\" viewBox=\"0 0 420 211\" role=\"img\" aria-label=\"Skiss med förstorade vinklar. Jorden och stjärnan bildar en rät vinkel vid solen. Parallaxvinkeln p mäts vid stjärnan. Avståndet från solen till stjärnan är d.\"><title>Skiss med förstorade vinklar. Jorden och stjärnan bildar en rät vinkel vid solen. Parallaxvinkeln p mäts vid stjärnan. Avståndet från solen till stjärnan är d.</title><line x1=\"70\" y1=\"43\" x2=\"70\" y2=\"163\" stroke=\"#205c9d\" stroke-width=\"3\"/><line x1=\"70\" y1=\"163\" x2=\"350\" y2=\"163\" stroke=\"#263748\" stroke-width=\"2\"/><line x1=\"70\" y1=\"43\" x2=\"350\" y2=\"163\" stroke=\"#263748\" stroke-width=\"2\"/><line x1=\"70\" y1=\"144\" x2=\"89\" y2=\"144\" stroke=\"#263748\" stroke-width=\"2\"/><line x1=\"89\" y1=\"144\" x2=\"89\" y2=\"163\" stroke=\"#263748\" stroke-width=\"2\"/><path d=\"M274.000 163.000 A76 76 0 0 1 280.145 133.062\" stroke=\"#b63424\" fill=\"none\" stroke-width=\"2.4\"/><text x=\"249\" y=\"149\" fill=\"#b63424\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">p</text><circle cx=\"70\" cy=\"43\" r=\"7\" fill=\"#205c9d\"/><circle cx=\"70\" cy=\"163\" r=\"11\" fill=\"#aa6200\"/><circle cx=\"70\" cy=\"163\" r=\"9\" fill=\"#ffcb51\"/><circle cx=\"350\" cy=\"163\" r=\"7\" fill=\"#263748\"/><circle cx=\"350\" cy=\"163\" r=\"5\" fill=\"#ffdf89\"/><text x=\"70\" y=\"24\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Jorden</text><text x=\"70\" y=\"195\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Solen</text><text x=\"350\" y=\"195\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Stjärna</text><text x=\"36\" y=\"111\" fill=\"#205c9d\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">1 AU</text><text x=\"204\" y=\"186\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">d</text></svg></span>"
+    },
+    {
+      "etikett": "b",
+      "t": "<p>En stjärna har skenbar magnitud +4,36, parallaxen 0,01925 bågsekunder och strålningsmaximum vid 632 nm.</p><p>Magnituderna gäller all strålning från stjärnan.</p><p>Ljuset antas nå jorden utan att absorberas på vägen.</p><p>Bestäm stjärnans absoluta magnitud.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndet ur parallaxen: \\(d=\\dfrac{1}{p}\\)</p><div class=\"facit-matte\">\\[d=\\frac{1}{0{,}01925}\\approx51{,}95\\ \\mathrm{pc}\\]</div></li><li><p class=\"facit-rubrik\">Avstånd och magnitud: \\(m-M=5\\lg\\dfrac{d}{10}\\), lös ut \\(M\\)</p><div class=\"facit-matte\">\\[M=4{,}36-5\\lg\\frac{51{,}95}{10}\\approx0{,}782\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den absoluta magnituden är +0,78.</p></div>",
+      "ledtrad": "<p>Hur långt bort är stjärnan? Hur hör det ihop med magnituderna?</p>",
+      "niva": "C",
+      "poang": "0/1/0",
+      "traningsniva": 4,
+      "miniräknare": true,
+      "geogebra": false,
+      "spel": true,
+      "arbetsinsats": 2,
+      "fraga": "Bestäm stjärnans absoluta magnitud."
+    },
+    {
+      "etikett": "c",
+      "t": "<p>En stjärna har skenbar magnitud +4,36, parallaxen 0,01925 bågsekunder och strålningsmaximum vid 632 nm.</p><p>Magnituderna gäller all strålning från stjärnan.</p><p>Ljuset antas nå jorden utan att absorberas på vägen.</p><p>Vilken yttemperatur har stjärnan?</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Wiens förskjutningslag: \\(\\lambda_{\\text{max}}T=2{,}898\\cdot10^{-3}\\), lös ut \\(T\\)</p><div class=\"facit-matte\">\\[T=\\frac{2{,}898\\cdot10^{-3}}{632\\cdot10^{-9}}\\approx4590\\ \\mathrm{K}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Yttemperaturen är 4 590 K.</p></div>",
+      "ledtrad": "<p>Hur hör våglängden vid maximum ihop med temperaturen?</p>",
+      "niva": "E",
+      "poang": "1/0/0",
+      "traningsniva": 2,
+      "miniräknare": true,
+      "geogebra": false,
+      "spel": true,
+      "arbetsinsats": 1,
+      "fraga": "Vilken yttemperatur har stjärnan?"
+    },
+    {
+      "etikett": "d",
+      "t": "<p>En stjärna har skenbar magnitud +4,36, parallaxen 0,01925 bågsekunder och strålningsmaximum vid 632 nm.</p><p>Magnituderna gäller all strålning från stjärnan.</p><p>Ljuset antas nå jorden utan att absorberas på vägen.</p><p>Hur många gånger solens effekt strålar stjärnan ut?</p>",
+      "kgInstruktion": "Solens absoluta magnitud är +4,74. Svara med en faktor.",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndet ur parallaxen: \\(d=\\dfrac{1}{p}\\)</p><div class=\"facit-matte\">\\[d=\\frac{1}{0{,}01925}\\approx51{,}95\\ \\mathrm{pc}\\]</div></li><li><p class=\"facit-rubrik\">Avstånd och magnitud: \\(m-M=5\\lg\\dfrac{d}{10}\\), lös ut \\(M\\)</p><div class=\"facit-matte\">\\[M=4{,}36-5\\lg\\frac{51{,}95}{10}\\approx0{,}782\\]</div></li><li><p class=\"facit-rubrik\">Absolut magnitud jämfört med solen: \\(M=4{,}74-2{,}5\\lg\\dfrac{L}{L_\\odot}\\), lös ut \\(\\dfrac{L}{L_\\odot}\\)</p><div class=\"facit-matte\">\\[\\lg\\frac{L}{L_\\odot}=\\frac{4{,}74-0{,}782}{2{,}5}\\approx1{,}583\\]</div><div class=\"facit-matte\">\\[\\frac{L}{L_\\odot}=10^{1{,}583}\\approx38{,}3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stjärnan strålar ut 38,3 gånger solens effekt.</p></div>",
+      "ledtrad": "<p>Vilken absolut magnitud har stjärnan? Jämför med solens.</p>",
+      "niva": "A",
+      "poang": "0/0/1",
+      "traningsniva": 5,
+      "miniräknare": true,
+      "geogebra": false,
+      "spel": true,
+      "arbetsinsats": 3,
+      "fraga": "Hur många gånger solens effekt strålar stjärnan ut?"
+    },
+    {
+      "kgInstruktion": "Solens luminositet är 3,83·10²⁶ W. 1 pc är 3,086·10¹⁶ m. Solens absoluta magnitud är +4,74.",
+      "etikett": "e",
+      "t": "<p>En stjärna har skenbar magnitud +4,36, parallaxen 0,01925 bågsekunder och strålningsmaximum vid 632 nm.</p><p>Magnituderna gäller all strålning från stjärnan.</p><p>Ljuset antas nå jorden utan att absorberas på vägen.</p><p>Vilken intensitet har strålningen vid jorden?</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndet ur parallaxen: \\(d=\\dfrac{1}{p}\\)</p><div class=\"facit-matte\">\\[d=\\frac{1}{0{,}01925}\\approx51{,}95\\ \\mathrm{pc}\\]</div></li><li><p class=\"facit-rubrik\">Avstånd och magnitud: \\(m-M=5\\lg\\dfrac{d}{10}\\), lös ut \\(M\\)</p><div class=\"facit-matte\">\\[M=4{,}36-5\\lg\\frac{51{,}95}{10}\\approx0{,}782\\]</div></li><li><p class=\"facit-rubrik\">Absolut magnitud jämfört med solen: \\(M=4{,}74-2{,}5\\lg\\dfrac{L}{L_\\odot}\\), lös ut \\(\\dfrac{L}{L_\\odot}\\)</p><div class=\"facit-matte\">\\[\\lg\\frac{L}{L_\\odot}=\\frac{4{,}74-0{,}782}{2{,}5}\\approx1{,}583\\]</div><div class=\"facit-matte\">\\[\\frac{L}{L_\\odot}=10^{1{,}583}\\approx38{,}3\\]</div></li><li><p class=\"facit-rubrik\">Stjärnans effekt i watt</p><div class=\"facit-matte\">\\[L=38{,}3\\cdot3{,}83\\cdot10^{26}\\approx1{,}467\\cdot10^{28}\\ \\mathrm{W}\\]</div></li><li><p class=\"facit-rubrik\">Avståndet i meter: \\(1~\\text{pc}=3{,}086\\cdot10^{16}~\\text{m}\\)</p><div class=\"facit-matte\">\\[d=51{,}95\\cdot3{,}086\\cdot10^{16}\\approx1{,}603\\cdot10^{18}\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Strålningen sprids över en sfär: \\(I=\\dfrac{L}{4\\pi d^2}\\)</p><div class=\"facit-matte\">\\[I=\\frac{1{,}467\\cdot10^{28}}{4\\pi\\cdot(1{,}603\\cdot10^{18})^2}\\approx4{,}54\\cdot10^{-10}\\ \\mathrm{W/m^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Intensiteten är 4,54·10⁻¹⁰ W/m².</p></div>",
+      "ledtrad": "<p>Hur stor effekt strålar stjärnan ut? Hur stor yta har strålningen spridit sig över vid jorden?</p>",
+      "niva": "A",
+      "poang": "0/0/1",
+      "traningsniva": 5,
+      "miniräknare": true,
+      "geogebra": false,
+      "spel": true,
+      "arbetsinsats": 3,
+      "fraga": "Vilken intensitet har strålningen vid jorden?"
+    },
+    {
+      "kgInstruktion": "Solens luminositet är 3,83·10²⁶ W. 1 pc är 3,086·10¹⁶ m. Solens absoluta magnitud är +4,74.",
+      "etikett": "f",
+      "t": "<p>En stjärna har skenbar magnitud +4,36, parallaxen 0,01925 bågsekunder och strålningsmaximum vid 632 nm.</p><p>Magnituderna gäller all strålning från stjärnan.</p><p>Ljuset antas nå jorden utan att absorberas på vägen.</p><p>Ett teleskop har en cirkelformad öppning med radien 3,0 m. Hur många fotoner träffar öppningen varje sekund? Räkna som om alla infallande fotoner har våglängden 632 nm.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndet ur parallaxen: \\(d=\\dfrac{1}{p}\\)</p><div class=\"facit-matte\">\\[d=\\frac{1}{0{,}01925}\\approx51{,}95\\ \\mathrm{pc}\\]</div></li><li><p class=\"facit-rubrik\">Avstånd och magnitud: \\(m-M=5\\lg\\dfrac{d}{10}\\), lös ut \\(M\\)</p><div class=\"facit-matte\">\\[M=4{,}36-5\\lg\\frac{51{,}95}{10}\\approx0{,}782\\]</div></li><li><p class=\"facit-rubrik\">Absolut magnitud jämfört med solen: \\(M=4{,}74-2{,}5\\lg\\dfrac{L}{L_\\odot}\\), lös ut \\(\\dfrac{L}{L_\\odot}\\)</p><div class=\"facit-matte\">\\[\\lg\\frac{L}{L_\\odot}=\\frac{4{,}74-0{,}782}{2{,}5}\\approx1{,}583\\]</div><div class=\"facit-matte\">\\[\\frac{L}{L_\\odot}=10^{1{,}583}\\approx38{,}3\\]</div></li><li><p class=\"facit-rubrik\">Stjärnans effekt i watt</p><div class=\"facit-matte\">\\[L=38{,}3\\cdot3{,}83\\cdot10^{26}\\approx1{,}467\\cdot10^{28}\\ \\mathrm{W}\\]</div></li><li><p class=\"facit-rubrik\">Avståndet i meter: \\(1~\\text{pc}=3{,}086\\cdot10^{16}~\\text{m}\\)</p><div class=\"facit-matte\">\\[d=51{,}95\\cdot3{,}086\\cdot10^{16}\\approx1{,}603\\cdot10^{18}\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Strålningen sprids över en sfär: \\(I=\\dfrac{L}{4\\pi d^2}\\)</p><div class=\"facit-matte\">\\[I=\\frac{1{,}467\\cdot10^{28}}{4\\pi\\cdot(1{,}603\\cdot10^{18})^2}\\approx4{,}54\\cdot10^{-10}\\ \\mathrm{W/m^2}\\]</div></li><li><p class=\"facit-rubrik\">Teleskopets öppning tar emot effekten \\(P=IA\\)</p><div class=\"facit-matte\">\\[P=4{,}54\\cdot10^{-10}\\cdot\\pi\\cdot3{,}0^2\\approx1{,}284\\cdot10^{-8}\\ \\mathrm{W}\\]</div></li><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\dfrac{hc}{\\lambda}\\)</p><div class=\"facit-matte\">\\[E=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{632\\cdot10^{-9}}\\approx3{,}143\\cdot10^{-19}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Antalet fotoner per sekund: \\(\\dfrac{P}{E}\\)</p><div class=\"facit-matte\">\\[\\frac{1{,}284\\cdot10^{-8}}{3{,}143\\cdot10^{-19}}\\approx4{,}1\\cdot10^{10}~\\text{s}^{-1}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Varje sekund träffar 4,1·10¹⁰ fotoner öppningen.</p></div>",
+      "ledtrad": "<p>Hur stor effekt tar teleskopet emot? Hur stor energi har en foton?</p>",
+      "niva": "A",
+      "poang": "0/0/1",
+      "traningsniva": 5,
+      "miniräknare": true,
+      "geogebra": false,
+      "spel": true,
+      "arbetsinsats": 3,
+      "fraga": "Ett teleskop har en cirkelformad öppning med radien 3,0 m. Hur många fotoner träffar öppningen varje sekund? Räkna som om alla infallande fotoner har våglängden 632 nm."
+    }
+  ],
+  "omrTidigare": [
+    "avstandsmatning"
+  ],
+  "familjTidigare": [
+    "Astronomisk avståndsmätning"
+  ],
+  "traningsniva": 5,
+  "miniräknare": true,
+  "geogebra": false,
+  "spel": true,
+  "arbetsinsats": 3,
+  "spelIntro": "<p>En stjärna har skenbar magnitud +4,36, parallaxen 0,01925 bågsekunder och strålningsmaximum vid 632 nm.</p><p>Magnituderna gäller all strålning från stjärnan.</p><p>Ljuset antas nå jorden utan att absorberas på vägen.</p>"
+},
   {
     "miniräknare": true,
     "geogebra": false,
@@ -26616,7 +26629,7 @@ window.BANK2 = [
     "typ": "bestämma egentiden ur uppmätt livslängd",
     "poang": "(0/2/0)",
     "t": "<p>I ett laboratorium rör sig partiklar med farten \\(2{,}70\\cdot10^8\\) m/s. Deras medellivslängd i laboratoriet är \\(4{,}76\\cdot10^{-6}\\) s. Hur lång är medellivslängden i partiklarnas vilosystem?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Laboratoriets tid är \\(t=4{,}76\\) μs</p><p>Partikelns vilolivslängd är egentiden. Den är kortare än laboratoriets uppmätta tid.</p></li><li><p class=\"facit-rubrik\">Lös ut egentiden: \\(\\tau=t\\sqrt{1-v^2/c^2}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}\\tau&=4{,}76\\sqrt{1-(2{,}70/3{,}00)^2}\\\\&\\approx2{,}07\\ \\mathrm{\\mu s}\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vilolivslängden är cirka 2,07 μs med c ≈ 3,00·10⁸ m/s.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Laboratoriets tid är \\(t=4{,}76\\) μs</p><p>Partikelns vilolivslängd är egentiden. Den är kortare än laboratoriets uppmätta tid.</p></li><li><p class=\"facit-rubrik\">Lös ut egentiden: \\(\\tau=t\\sqrt{1-v^2/c^2}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}\\tau&=4{,}76\\sqrt{1-(2{,}70/3{,}00)^2}\\\\&\\approx2{,}07\\ \\mathrm{\\mu s}\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vilolivslängden är cirka 2,07 μs med \\(c\\approx3{,}00\\cdot10^8\\) m/s.</p></div>",
     "familj": "Tidsdilatation och egentid",
     "formaga": [
       "procedur"
@@ -26771,7 +26784,7 @@ window.BANK2 = [
     "typ": "beräkna kontraherad sträcka ombord",
     "poang": "(2/0/0)",
     "t": "<p>Avståndet till en stjärna är 135 ljusår i jordens referenssystem. Du reser mot stjärnan med farten \\(2{,}90\\cdot10^8\\) m/s relativt jorden. Vilket avstånd mellan jorden och stjärnan mäter du ombord?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jorden och stjärnan definierar egenlängden: \\(L_0=135\\) ljusår</p><p>I skeppets system rör sig både jorden och stjärnan. Avståndet mellan dem är därför kortare.</p></li><li><p class=\"facit-rubrik\">Längdkontraktion: \\(L=L_0\\sqrt{1-v^2/c^2}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}L&=135\\sqrt{1-(2{,}90/3{,}00)^2}\\\\&\\approx34{,}6\\ \\mathrm{ljusår}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Ljusfartens tabellvärde påverkar svaret här</p><p>Här har vi använt \\(c=3{,}00\\cdot10^8\\) m/s. Med \\(c=2{,}998\\cdot10^8\\) m/s blir svaret cirka 34,2 ljusår. Skillnaden märks eftersom farten ligger nära ljusfarten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 34,6 ljusår med c = 3,00·10⁸ m/s; cirka 34,2 ljusår med c = 2,998·10⁸ m/s.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jorden och stjärnan definierar egenlängden: \\(L_0=135\\) ljusår</p><p>I skeppets system rör sig både jorden och stjärnan. Avståndet mellan dem är därför kortare.</p></li><li><p class=\"facit-rubrik\">Längdkontraktion: \\(L=L_0\\sqrt{1-v^2/c^2}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}L&=135\\sqrt{1-(2{,}90/3{,}00)^2}\\\\&\\approx34{,}6\\ \\mathrm{ljusår}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Ljusfartens tabellvärde påverkar svaret här</p><p>Här har vi använt \\(c=3{,}00\\cdot10^8\\) m/s. Med \\(c=2{,}998\\cdot10^8\\) m/s blir svaret cirka 34,2 ljusår. Skillnaden märks eftersom farten ligger nära ljusfarten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 34,6 ljusår med \\(c=3{,}00\\cdot10^8\\) m/s; cirka 34,2 ljusår med \\(c=2{,}998\\cdot10^8\\) m/s.</p></div>",
     "familj": "Längdkontraktion och egenlängd",
     "formaga": [
       "begrepp",
@@ -26869,7 +26882,8 @@ window.BANK2 = [
     ],
     "miniräknare": true,
     "geogebra": false,
-    "traningsniva": 1
+    "traningsniva": 1,
+    "kgInstruktion": "1 ljusår är 9,461·10¹⁵ m."
   },
   {
     "id": "6.16",
@@ -28678,7 +28692,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ljusminskningen är andelen av stjärnskivan som täcks: \\(\\dfrac{\\Delta L}{L}=\\left(\\dfrac{R_{\\text{p}}}{R_{\\text{s}}}\\right)^2\\), lös ut \\(R_{\\text{p}}\\)</p><div class=\"facit-matte\">\\[R_{\\text{p}}=\\sqrt{0{,}0121}\\cdot1{,}10\\cdot6{,}96\\cdot10^8\\approx8{,}42\\cdot10^7\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Radien i jordradier</p><p>Jordens radie är \\(6{,}371\\cdot10^6\\) m.</p><div class=\"facit-matte\">\\[\\frac{8{,}42\\cdot10^7}{6{,}371\\cdot10^6}\\approx13{,}2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Planetens radie är 13,2 jordradier.</p></div>",
         "ledtrad": "<p>Hur stor andel av stjärnskivans yta täcker planeten?</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "kgInstruktion": "Solens radie är 6,96·10⁸ m. Jordens radie är 6,371·10⁶ m."
       },
       {
         "etikett": "b",
@@ -28686,7 +28701,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Omloppstiden är tiden mellan två minskningar</p><div class=\"facit-matte\">\\[T=88\\cdot86400\\approx7{,}60\\cdot10^6\\ \\mathrm{s}\\]</div></li><li><p class=\"facit-rubrik\">Stjärnans massa</p><div class=\"facit-matte\">\\[M=1{,}05\\cdot1{,}989\\cdot10^{30}\\approx2{,}088\\cdot10^{30}\\ \\mathrm{kg}\\]</div></li><li><p class=\"facit-rubrik\">Keplers tredje lag: \\(T^2=\\dfrac{4\\pi^2r^3}{GM}\\), lös ut \\(r\\)</p><div class=\"facit-matte\">\\[r^3=\\frac{6{,}674\\cdot10^{-11}\\cdot2{,}088\\cdot10^{30}\\cdot(7{,}60\\cdot10^6)^2}{4\\pi^2}\\approx2{,}04\\cdot10^{32}\\]</div><div class=\"facit-matte\">\\[r=\\left(2{,}04\\cdot10^{32}\\right)^{1/3}\\approx5{,}89\\cdot10^{10}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Planetens banradie är 5,9·10¹⁰ m.</p></div>",
         "ledtrad": "<p>Vilken omloppstid har planeten? Vilket samband ger banradien?</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "kgInstruktion": "Solens massa är 1,989·10³⁰ kg."
       }
     ],
     "familjTidigare": [
@@ -28705,7 +28721,8 @@ window.BANK2 = [
       "b"
     ],
     "svarsstruktur": "ordnad",
-    "traningsniva": 3
+    "traningsniva": 3,
+    "kgInstruktion": "Solens radie är 6,96·10⁸ m. Jordens radie är 6,371·10⁶ m. Solens massa är 1,989·10³⁰ kg."
   },
   {
     "id": "6.55",
@@ -38218,7 +38235,8 @@ window.BANK2 = [
         "ledtrad": "<p>Hur många meter är en parsec?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
-        "traningsniva": 1
+        "traningsniva": 1,
+        "kgInstruktion": "1 pc är 3,086·10¹⁶ m."
       },
       {
         "etikett": "b",
@@ -38233,7 +38251,8 @@ window.BANK2 = [
     ],
     "ledtrad": "<p>Hur stor är en parsec i de andra enheterna?</p>",
     "traningsniva": 1,
-    "familjNyckel": "avstandsmatning__synvinkel_parallax_och_avstandsenheter"
+    "familjNyckel": "avstandsmatning__synvinkel_parallax_och_avstandsenheter",
+    "kgInstruktion": "1 pc är 3,086·10¹⁶ m."
   },
   {
     "kap": 5,
@@ -38294,12 +38313,14 @@ window.BANK2 = [
         "ledtrad": "<p>Hur många meter är en parsec?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
-        "traningsniva": 1
+        "traningsniva": 1,
+        "kgInstruktion": "1 pc är 3,086·10¹⁶ m."
       }
     ],
     "ledtrad": "<p>Hur hör avståndet ihop med parallaxen?</p>",
     "traningsniva": 1,
-    "familjNyckel": "avstandsmatning__synvinkel_parallax_och_avstandsenheter"
+    "familjNyckel": "avstandsmatning__synvinkel_parallax_och_avstandsenheter",
+    "kgInstruktion": "1 pc är 3,086·10¹⁶ m."
   },
   {
     "kap": 5,
@@ -38882,7 +38903,8 @@ window.BANK2 = [
     "ledtrad": "<p>Hur mycket får magnituden öka? Hur många gånger längre bort motsvarar det?</p>",
     "traningsniva": 4,
     "svarEnhet": "pc",
-    "familjNyckel": "magnituder__apparent_och_absolut_magnitud"
+    "familjNyckel": "magnituder__apparent_och_absolut_magnitud",
+    "kgInstruktion": "1 pc är 3,086·10¹⁶ m. 1 AU är 1,496·10¹¹ m."
   },
   {
     "kap": 5,
@@ -38997,7 +39019,7 @@ window.BANK2 = [
     "typ": "jämföra två komponenters luminositet och färg i en dubbelstjärna med Stefan-Boltzmanns och Wiens lagar, ur text, sökt luminositet och våglängder",
     "poang": "(0/2/2)",
     "t": "<p>En dubbelstjärna består av en het vit och en sval röd komponent. Den vita har yttemperaturen 12 000 K och radien 1,8 solradier. Den röda har yttemperaturen 3200 K och radien 25 solradier.</p><ol type=\"a\"><li>Beräkna varje komponents luminositet i solenheter.</li><li>Bestäm var vardera komponenten har sitt strålningsmaximum.</li><li>Om systemet fotograferas genom ett blått filter, vilken komponent syns tydligast?</li></ol>",
-    "kgInstruktion": "Svara med den vita och den röda komponentens luminositet, i den ordningen. Svara i nm, den vita komponenten först.",
+    "kgInstruktion": "Solens yttemperatur är 5 772 K. Svara med den vita och den röda komponentens luminositet, i den ordningen. Svara i nm, den vita komponenten först.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stefan–Boltzmanns lag jämfört med solen: \\(\\dfrac{L}{L_\\odot}=\\left(\\dfrac{R}{R_\\odot}\\right)^2\\left(\\dfrac{T}{T_\\odot}\\right)^4\\)</p><div class=\"facit-matte\">\\[\\frac{L_{\\text{vit}}}{L_\\odot}=1{,}8^2\\cdot\\left(\\frac{12000}{5772}\\right)^4\\approx61\\]</div><div class=\"facit-matte\">\\[\\frac{L_{\\text{röd}}}{L_\\odot}=25^2\\cdot\\left(\\frac{3200}{5772}\\right)^4\\approx59\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den vita komponenten har 61 gånger solens luminositet och den röda 59 gånger.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Wiens förskjutningslag: \\(\\lambda_{\\text{max}}T=2{,}898\\cdot10^{-3}\\), lös ut \\(\\lambda_{\\text{max}}\\)</p><div class=\"facit-matte\">\\[\\lambda_{\\text{vit}}=\\frac{2{,}898\\cdot10^{-3}}{12000}\\approx242\\cdot10^{-9}\\ \\mathrm{m}\\]</div><div class=\"facit-matte\">\\[\\lambda_{\\text{röd}}=\\frac{2{,}898\\cdot10^{-3}}{3200}\\approx906\\cdot10^{-9}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den vita komponenten har sitt maximum vid 242 nm och den röda vid 906 nm.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den heta stjärnan strålar mest vid korta våglängder</p><p>Komponenterna har nästan samma luminositet. Den röda strålar mest i infrarött och ger lite blått ljus.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den vita, heta komponenten syns tydligast.</p></div></div></div>",
     "familj": "Luminositet, radie och temperatur",
     "formaga": [
@@ -39040,7 +39062,7 @@ window.BANK2 = [
       {
         "etikett": "a",
         "t": "<p>En dubbelstjärna består av en het vit och en sval röd komponent. Den vita har yttemperaturen 12 000 K och radien 1,8 solradier. Den röda har yttemperaturen 3200 K och radien 25 solradier.</p><div class=\"spel-en-del\"><p>Beräkna varje komponents luminositet i solenheter.</p></div>",
-        "kgInstruktion": "Svara med den vita och den röda komponentens luminositet, i den ordningen.",
+        "kgInstruktion": "Solens yttemperatur är 5 772 K. Svara med den vita och den röda komponentens luminositet, i den ordningen.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stefan–Boltzmanns lag jämfört med solen: \\(\\dfrac{L}{L_\\odot}=\\left(\\dfrac{R}{R_\\odot}\\right)^2\\left(\\dfrac{T}{T_\\odot}\\right)^4\\)</p><div class=\"facit-matte\">\\[\\frac{L_{\\text{vit}}}{L_\\odot}=1{,}8^2\\cdot\\left(\\frac{12000}{5772}\\right)^4\\approx61\\]</div><div class=\"facit-matte\">\\[\\frac{L_{\\text{röd}}}{L_\\odot}=25^2\\cdot\\left(\\frac{3200}{5772}\\right)^4\\approx59\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den vita komponenten har 61 gånger solens luminositet och den röda 59 gånger.</p></div>",
         "ledtrad": "<p>Hur stora är radien och temperaturen jämfört med solens för varje komponent?</p>",
         "niva": "A",
@@ -43194,7 +43216,7 @@ window.BANK2 = [
     "typ": "beräkna åldersskillnaden i tvillingparadoxen från båda systemen och förklara asymmetrin, ur text, sökt tid och förklaring",
     "poang": "(0/2/2)",
     "t": "<p>Två tvillingar är 25 år. En stannar på jorden. Den andra reser till en stjärna 8,0 ljusår bort i jordens system och vänder genast tillbaka. Farten är 0,80<em>c</em> relativt jorden på båda sträckorna.</p><ol type=\"a\"><li>Hur gamla är tvillingarna när de möts igen?</li><li>Beräkna restiden ombord med hjälp av längdkontraktion. Räkna på utresan och hemresan var för sig och lägg ihop tiderna.</li><li>Båda tvillingarna rör sig relativt varandra. Varför är situationen ändå inte symmetrisk?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jordens tur och retur: \\(t=2L_0/v\\)</p><div class=\"facit-matte\">\\[t=2\\cdot8{,}0/0{,}80=20\\ \\mathrm{år}\\]</div></li><li><p class=\"facit-rubrik\">Resenärens egentid: \\(\\tau=t\\sqrt{1-v^2/c^2}\\)</p><div class=\"facit-matte\">\\[\\tau=20\\sqrt{1-0{,}80^2}=12\\ \\mathrm{år}\\]</div></li><li><p class=\"facit-rubrik\">Lägg till startåldern 25 år</p><div class=\"facit-matte\">\\[\\begin{aligned}25+20&=45\\\\25+12&=37\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tvillingen på jorden är 45 år och resenären 37 år.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">På varje reseetapp kontraheras sträckan: \\(L=L_0\\sqrt{1-v^2/c^2}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}L&=8{,}0\\sqrt{1-0{,}80^2}\\\\&=4{,}8\\ \\mathrm{ljusår}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Tiden i de två skeppssystemen: \\(\\tau=2L/v\\)</p><div class=\"facit-matte\">\\[\\tau=2\\cdot4{,}8/0{,}80=12\\ \\mathrm{år}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Resenären får även med kontraherade avstånd totalt 12 år.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vändningen byter den resandes inertialsystem</p><p>Den resande använder ett system på utfärden och ett annat på hemfärden. Jordtvillingen kan beskriva hela förloppet i ett och samma inertialsystem. Man kan därför inte tillämpa en enda ömsesidig tidsdilatation symmetriskt på hela resan.</p></li><li><p class=\"facit-rubrik\">Jämför klockorna vid återseendet</p><p>Hela resan tar 20 år på jorden och 12 år ombord. Båda tvillingarna kan jämföra sina klockor på samma plats när de återförenas.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den resande byter referenssystem vid vändningen; situationen för hela resan är inte symmetrisk.</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jordens tur och retur: \\(t=2L_0/v\\)</p><div class=\"facit-matte\">\\[t=2\\cdot8{,}0/0{,}80=20\\ \\mathrm{år}\\]</div></li><li><p class=\"facit-rubrik\">Resenärens egentid: \\(\\tau=t\\sqrt{1-v^2/c^2}\\)</p><div class=\"facit-matte\">\\[\\tau=20\\sqrt{1-0{,}80^2}=12\\ \\mathrm{år}\\]</div></li><li><p class=\"facit-rubrik\">Lägg till startåldern 25 år</p><div class=\"facit-matte\">\\[\\begin{aligned}25+20&=45\\\\25+12&=37\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tvillingen på jorden är 45 år och resenären 37 år.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">På varje reseetapp kontraheras sträckan: \\(L=L_0\\sqrt{1-v^2/c^2}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}L&=8{,}0\\sqrt{1-0{,}80^2}\\\\&=4{,}8\\ \\mathrm{ljusår}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Tiden i de två skeppssystemen: \\(\\tau=2L/v\\)</p><div class=\"facit-matte\">\\[\\tau=2\\cdot4{,}8/0{,}80=12\\ \\mathrm{år}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Resan tar totalt 12 år ombord.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vändningen byter den resandes inertialsystem</p><p>Tvillingen på jorden är hela tiden kvar i samma inertialsystem. Den resande har ett system på utresan och ett annat på hemresan. Därför har de två tvillingarna inte samma situation.</p></li><li><p class=\"facit-rubrik\">Jämför klockorna vid återseendet</p><p>Hela resan tar 20 år på jorden och 12 år ombord. Klockorna jämförs på samma plats, så båda är överens om vem som är äldst.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den resande byter inertialsystem vid vändningen. Det gör inte tvillingen på jorden.</p></div></div></div></div>",
     "familj": "Resor, myoner och paradoxer",
     "formaga": [
       "problemlösning",
@@ -43220,7 +43242,7 @@ window.BANK2 = [
       {
         "etikett": "b",
         "t": "<p>Två tvillingar är 25 år. En stannar på jorden. Den andra reser till en stjärna 8,0 ljusår bort i jordens system och vänder genast tillbaka. Farten är 0,80<em>c</em> relativt jorden på båda sträckorna.</p><div class=\"spel-en-del\"><p>Beräkna restiden ombord med hjälp av längdkontraktion. Räkna på utresan och hemresan var för sig och lägg ihop tiderna.</p></div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">På varje reseetapp kontraheras sträckan: \\(L=L_0\\sqrt{1-v^2/c^2}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}L&=8{,}0\\sqrt{1-0{,}80^2}\\\\&=4{,}8\\ \\mathrm{ljusår}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Tiden i de två skeppssystemen: \\(\\tau=2L/v\\)</p><div class=\"facit-matte\">\\[\\tau=2\\cdot4{,}8/0{,}80=12\\ \\mathrm{år}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Resenären får även med kontraherade avstånd totalt 12 år.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">På varje reseetapp kontraheras sträckan: \\(L=L_0\\sqrt{1-v^2/c^2}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}L&=8{,}0\\sqrt{1-0{,}80^2}\\\\&=4{,}8\\ \\mathrm{ljusår}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Tiden i de två skeppssystemen: \\(\\tau=2L/v\\)</p><div class=\"facit-matte\">\\[\\tau=2\\cdot4{,}8/0{,}80=12\\ \\mathrm{år}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Resan tar totalt 12 år ombord.</p></div>",
         "ledtrad": "<p>Vilket avstånd och vilken tid mäter tvillingen på jorden? Vad är annorlunda för den som reser?</p>",
         "niva": "A",
         "poang": "0/0/1",
@@ -43229,7 +43251,7 @@ window.BANK2 = [
       {
         "etikett": "c",
         "t": "<p>Två tvillingar är 25 år. En stannar på jorden. Den andra reser till en stjärna 8,0 ljusår bort i jordens system och vänder genast tillbaka. Farten är 0,80<em>c</em> relativt jorden på båda sträckorna.</p><div class=\"spel-en-del\"><p>Båda tvillingarna rör sig relativt varandra. Varför är situationen ändå inte symmetrisk?</p></div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vändningen byter den resandes inertialsystem</p><p>Den resande använder ett system på utfärden och ett annat på hemfärden. Jordtvillingen kan beskriva hela förloppet i ett och samma inertialsystem. Man kan därför inte tillämpa en enda ömsesidig tidsdilatation symmetriskt på hela resan.</p></li><li><p class=\"facit-rubrik\">Jämför klockorna vid återseendet</p><p>Hela resan tar 20 år på jorden och 12 år ombord. Båda tvillingarna kan jämföra sina klockor på samma plats när de återförenas.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den resande byter referenssystem vid vändningen; situationen för hela resan är inte symmetrisk.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vändningen byter den resandes inertialsystem</p><p>Tvillingen på jorden är hela tiden kvar i samma inertialsystem. Den resande har ett system på utresan och ett annat på hemresan. Därför har de två tvillingarna inte samma situation.</p></li><li><p class=\"facit-rubrik\">Jämför klockorna vid återseendet</p><p>Hela resan tar 20 år på jorden och 12 år ombord. Klockorna jämförs på samma plats, så båda är överens om vem som är äldst.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den resande byter inertialsystem vid vändningen. Det gör inte tvillingen på jorden.</p></div>",
         "ledtrad": "<p>Vad gör den resande tvillingen under resan som den andra aldrig gör?</p>",
         "niva": "A",
         "poang": "0/0/1",
@@ -43254,7 +43276,7 @@ window.BANK2 = [
     "typ": "beräkna tröskelenergi och våglängd för parbildning och förklara varför en atomkärna behövs, ur text, sökt energi våglängd och förklaring",
     "poang": "(0/2/2)",
     "t": "<p>Vid parbildning omvandlas en foton till ett elektron–positronpar.</p><ol type=\"a\"><li>Bestäm den minsta fotonenergi som krävs, och motsvarande våglängd.</li><li>En foton med energin 2,50 MeV ger upphov till parbildning. Hur stor rörelseenergi får partiklarna dela på?</li><li>Parbildning kan inte ske i tomma rymden för en ensam foton. Parbildningen sker här nära en tung atomkärna. Förklara varför.</li></ol><p>Bortse i a och b från atomkärnans rekylenergi.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Paret kräver två viloenergier: \\(E_{\\text{min}}=2m_ec^2\\)</p><p>Vi försummar kärnans lilla rekylenergi enligt uppgiften.</p><div class=\"facit-matte\">\\[\\begin{aligned}E_{\\text{min}}&=2\\cdot0{,}511\\\\&=1{,}022\\ \\mathrm{MeV}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Fotonens våglängd: \\(\\lambda=hc/E\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}\\lambda&=\\frac{1240\\ \\mathrm{eV\\,nm}}{1{,}022\\cdot10^6\\ \\mathrm{eV}}\\\\&\\approx0{,}00121\\ \\mathrm{nm}=1{,}21\\ \\mathrm{pm}\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Minst cirka 1,022 MeV krävs i modellen, vilket motsvarar våglängden 1,21 pm.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin fördelas mellan vilo- och rörelseenergi: \\(K_{\\text{tot}}=E_\\gamma-2E_0\\)</p><p>Båda partiklarnas viloenergi måste dras bort. Kärnans rekylenergi försummas.</p></li><li><p class=\"facit-rubrik\">Dra bort 1,022 MeV från fotonens energi</p><div class=\"facit-matte\">\\[\\begin{aligned}K_{\\text{tot}}&=2{,}50-1{,}022\\\\&=1{,}478\\ \\mathrm{MeV}\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elektronen och positronen delar på cirka 1,48 MeV rörelseenergi.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonen har \\(E=pc\\), men paret har positiv vilomassa</p><p>För en ensam foton är \\(E^2-p^2c^2=0\\). För ett elektron–positronpar är motsvarande uttryck positivt. Energi och rörelsemängd kan därför inte båda bevaras om endast fotonen och paret deltar.</p></li><li><p class=\"facit-rubrik\">Atomkärnan kan ta upp rekyl</p><p>Kärnan ger möjlighet att bevara både energi och rörelsemängd. Dess stora massa gör att rekylenergin är så liten att den ofta kan försummas. Detta utesluter inte andra parbildningsprocesser, exempelvis med två fotoner.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den tunga atomkärnan tar upp rekyl så att både energi och rörelsemängd kan bevaras.</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Paret kräver två viloenergier: \\(E_{\\text{min}}=2m_ec^2\\)</p><p>Vi försummar kärnans lilla rekylenergi enligt uppgiften.</p><div class=\"facit-matte\">\\[\\begin{aligned}E_{\\text{min}}&=2\\cdot0{,}511\\\\&=1{,}022\\ \\mathrm{MeV}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Fotonens våglängd: \\(\\lambda=hc/E\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}\\lambda&=\\frac{1240\\ \\mathrm{eV\\,nm}}{1{,}022\\cdot10^6\\ \\mathrm{eV}}\\\\&\\approx0{,}00121\\ \\mathrm{nm}=1{,}21\\ \\mathrm{pm}\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Minst cirka 1,022 MeV krävs i modellen, vilket motsvarar våglängden 1,21 pm.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin fördelas mellan vilo- och rörelseenergi: \\(K_{\\text{tot}}=E_\\gamma-2E_0\\)</p><p>Båda partiklarnas viloenergi måste dras bort. Kärnans rekylenergi försummas.</p></li><li><p class=\"facit-rubrik\">Dra bort 1,022 MeV från fotonens energi</p><div class=\"facit-matte\">\\[\\begin{aligned}K_{\\text{tot}}&=2{,}50-1{,}022\\\\&=1{,}478\\ \\mathrm{MeV}\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elektronen och positronen delar på cirka 1,48 MeV rörelseenergi.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonen har \\(E=pc\\), men paret har positiv vilomassa</p><p>För en ensam foton är \\(E^2-p^2c^2=0\\). För ett elektron–positronpar är motsvarande uttryck positivt. Energi och rörelsemängd kan därför inte båda bevaras om endast fotonen och paret deltar.</p></li><li><p class=\"facit-rubrik\">Atomkärnan kan ta upp rekyl</p><p>Kärnan tar emot en del av rörelsemängden. Den är så tung att den nästan inte får någon rörelseenergi, och därför kan rekylenergin försummas.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den tunga atomkärnan tar upp rekyl så att både energi och rörelsemängd kan bevaras.</p></div></div></div></div>",
     "familj": "Viloenergi och E = mc²",
     "formaga": [
       "problemlösning",
@@ -43290,7 +43312,7 @@ window.BANK2 = [
       {
         "etikett": "c",
         "t": "<p>Vid parbildning omvandlas en foton till ett elektron–positronpar.</p><div class=\"spel-en-del\"><p>Parbildning kan inte ske i tomma rymden för en ensam foton. Parbildningen sker här nära en tung atomkärna. Förklara varför.</p></div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonen har \\(E=pc\\), men paret har positiv vilomassa</p><p>För en ensam foton är \\(E^2-p^2c^2=0\\). För ett elektron–positronpar är motsvarande uttryck positivt. Energi och rörelsemängd kan därför inte båda bevaras om endast fotonen och paret deltar.</p></li><li><p class=\"facit-rubrik\">Atomkärnan kan ta upp rekyl</p><p>Kärnan ger möjlighet att bevara både energi och rörelsemängd. Dess stora massa gör att rekylenergin är så liten att den ofta kan försummas. Detta utesluter inte andra parbildningsprocesser, exempelvis med två fotoner.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den tunga atomkärnan tar upp rekyl så att både energi och rörelsemängd kan bevaras.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonen har \\(E=pc\\), men paret har positiv vilomassa</p><p>För en ensam foton är \\(E^2-p^2c^2=0\\). För ett elektron–positronpar är motsvarande uttryck positivt. Energi och rörelsemängd kan därför inte båda bevaras om endast fotonen och paret deltar.</p></li><li><p class=\"facit-rubrik\">Atomkärnan kan ta upp rekyl</p><p>Kärnan tar emot en del av rörelsemängden. Den är så tung att den nästan inte får någon rörelseenergi, och därför kan rekylenergin försummas.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den tunga atomkärnan tar upp rekyl så att både energi och rörelsemängd kan bevaras.</p></div>",
         "ledtrad": "<p>Kan både energi och rörelsemängd bevaras om bara en foton och det nybildade paret deltar?</p>",
         "niva": "A",
         "poang": "0/0/1",
@@ -43725,7 +43747,7 @@ window.BANK2 = [
     "niva": "E",
     "poang": "(2/0/0)",
     "t": "<p>Vilken övergång i väte ger en foton med störst energi?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Väteatomens energinivåer: \\(E_n=-\\dfrac{13{,}6}{n^2}\\)</p><div class=\"facit-matte\">\\[E_1=-13{,}6\\ \\mathrm{eV}\\]</div><div class=\"facit-matte\">\\[E_2=-3{,}40\\ \\mathrm{eV}\\]</div><div class=\"facit-matte\">\\[E_3\\approx-1{,}51\\ \\mathrm{eV}\\]</div><div class=\"facit-matte\">\\[E_4=-0{,}85\\ \\mathrm{eV}\\]</div></li><li><p class=\"facit-rubrik\">Fotonens energi är skillnaden mellan energinivåerna</p><p>Skillnaden är 10,2 eV från nivå 2 till nivå 1. Mellan högre nivåer är den mindre än 2 eV.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Övergången från n = 2 till n = 1 ger störst fotonenergi.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Väteatomens energinivåer: \\(E_n=-\\dfrac{13{,}6}{n^2}\\)</p><div class=\"facit-matte\">\\[E_1=-13{,}6\\ \\mathrm{eV}\\]</div><div class=\"facit-matte\">\\[E_2=-3{,}40\\ \\mathrm{eV}\\]</div><div class=\"facit-matte\">\\[E_3\\approx-1{,}51\\ \\mathrm{eV}\\]</div><div class=\"facit-matte\">\\[E_4=-0{,}85\\ \\mathrm{eV}\\]</div></li><li><p class=\"facit-rubrik\">Fotonens energi är skillnaden mellan energinivåerna</p><p>Skillnaden är 10,2 eV från nivå 2 till nivå 1. Mellan högre nivåer är den mindre än 2 eV.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Övergången från \\(n=2\\) till \\(n=1\\) ger störst fotonenergi.</p></div>",
     "familj": "Spektrallinjer och fotoner",
     "formaga": [
       "begrepp"
@@ -47600,7 +47622,7 @@ window.BANK2 = [
     "poang": "(1/1/0)",
     "t": "<p>Stjärnan Alkaid i Karlavagnen har radien 2,37·10<sup>9</sup> m och yttemperaturen 15 500 K.</p><p>Magnituderna gäller all strålning från stjärnan.</p><ol type=\"a\"><li>Beräkna stjärnans luminositet.</li><li>Bestäm stjärnans absoluta magnitud.</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stjärnans yta: \\(A=4\\pi R^2\\)</p><div class=\"facit-matte\">\\[A=4\\pi\\cdot(2{,}37\\cdot10^9)^2\\approx7{,}058\\cdot10^{19}\\ \\mathrm{m^2}\\]</div></li><li><p class=\"facit-rubrik\">Stefan–Boltzmanns lag: \\(L=A\\sigma T^4\\)</p><div class=\"facit-matte\">\\[L=7{,}058\\cdot10^{19}\\cdot5{,}67\\cdot10^{-8}\\cdot15500^4\\approx2{,}31\\cdot10^{29}\\ \\mathrm{W}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stjärnans luminositet är 2,31·10²⁹ W.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Luminositeten jämfört med solens</p><div class=\"facit-matte\">\\[\\frac{L}{L_\\odot}=\\frac{2{,}31\\cdot10^{29}}{3{,}83\\cdot10^{26}}\\approx603\\]</div></li><li><p class=\"facit-rubrik\">Absolut magnitud jämfört med solen: \\(M=4{,}74-2{,}5\\lg\\dfrac{L}{L_\\odot}\\)</p><div class=\"facit-matte\">\\[M=4{,}74-2{,}5\\lg603\\approx-2{,}21\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stjärnans absoluta magnitud är −2,2.</p></div></div></div>",
-    "kgInstruktion": "Solens absoluta magnitud är +4,74.",
+    "kgInstruktion": "Solens luminositet är 3,83·10²⁶ W. Solens absoluta magnitud är +4,74.",
     "id": "5.360",
     "miniräknare": true,
     "geogebra": false,
@@ -47650,7 +47672,7 @@ window.BANK2 = [
         "traningsniva": 2
       },
       {
-        "kgInstruktion": "Solens absoluta magnitud är +4,74.",
+        "kgInstruktion": "Solens luminositet är 3,83·10²⁶ W. Solens absoluta magnitud är +4,74.",
         "etikett": "b",
         "fraga": "Använd luminositeten 2,31·10<sup>29</sup> W. Bestäm stjärnans absoluta magnitud.",
         "t": "<p>Stjärnan Alkaid i Karlavagnen har radien 2,37·10<sup>9</sup> m och yttemperaturen 15 500 K.</p><p>Magnituderna gäller all strålning från stjärnan.</p><p>Använd luminositeten 2,31·10<sup>29</sup> W. Bestäm stjärnans absoluta magnitud.</p>",
@@ -47671,7 +47693,7 @@ window.BANK2 = [
     "poang": "(1/1/0)",
     "t": "<p>Den blåvita stjärnan Bellatrix i Orion har den absoluta magnituden −2,8 och yttemperaturen 22 000 K.</p><p>Magnituderna gäller all strålning från stjärnan.</p><ol type=\"a\"><li>Hur många gånger större luminositet än solen har Bellatrix?</li><li>Hur många gånger större radie än solen har Bellatrix?</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Absolut magnitud jämfört med solen: \\(M=4{,}74-2{,}5\\lg\\dfrac{L}{L_\\odot}\\), lös ut \\(\\dfrac{L}{L_\\odot}\\)</p><div class=\"facit-matte\">\\[\\lg\\frac{L}{L_\\odot}=\\frac{4{,}74-(-2{,}8)}{2{,}5}=3{,}016\\]</div><div class=\"facit-matte\">\\[\\frac{L}{L_\\odot}=10^{3{,}016}\\approx1040\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bellatrix har cirka 1 040 gånger större luminositet än solen.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stefan–Boltzmanns lag jämfört med solen: \\(\\dfrac{L}{L_\\odot}=\\left(\\dfrac{R}{R_\\odot}\\right)^2\\left(\\dfrac{T}{T_\\odot}\\right)^4\\), lös ut \\(\\dfrac{R}{R_\\odot}\\)</p><div class=\"facit-matte\">\\[\\frac{R}{R_\\odot}=\\sqrt{1040}\\cdot\\left(\\frac{5772}{22000}\\right)^2\\approx2{,}2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bellatrix har cirka 2,2 gånger större radie än solen.</p></div></div></div>",
-    "kgInstruktion": "Solens absoluta magnitud är +4,74.",
+    "kgInstruktion": "Solens yttemperatur är 5 772 K. Solens absoluta magnitud är +4,74.",
     "id": "5.361",
     "miniräknare": true,
     "geogebra": false,
@@ -47729,7 +47751,8 @@ window.BANK2 = [
         "ledtrad": "<p>Hur hör luminositeten ihop med radien och temperaturen?</p>",
         "niva": "C",
         "poang": "(0/1/0)",
-        "traningsniva": 3
+        "traningsniva": 3,
+        "kgInstruktion": "Solens yttemperatur är 5 772 K."
       }
     ],
     "spelIntro": "<p>Den blåvita stjärnan Bellatrix i Orion har den absoluta magnituden −2,8 och yttemperaturen 22 000 K.</p><p>Magnituderna gäller all strålning från stjärnan.</p>"
@@ -47742,7 +47765,7 @@ window.BANK2 = [
     "poang": "(1/1/0)",
     "t": "<p>Den orange jättestjärnan Aldebaran har 440 gånger solens luminositet och 44 gånger solens radie.</p><p>Magnituderna gäller all strålning från stjärnan.</p><ol type=\"a\"><li>Vilken yttemperatur har Aldebaran?</li><li>Vilken absolut magnitud har Aldebaran?</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stefan–Boltzmanns lag jämfört med solen: \\(\\dfrac{L}{L_\\odot}=\\left(\\dfrac{R}{R_\\odot}\\right)^2\\left(\\dfrac{T}{T_\\odot}\\right)^4\\), lös ut \\(T\\)</p><div class=\"facit-matte\">\\[T=5772\\cdot\\left(\\frac{440}{44^2}\\right)^{1/4}\\approx3990\\ \\mathrm{K}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Aldebarans yttemperatur är cirka 3 990 K.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Absolut magnitud jämfört med solen: \\(M=4{,}74-2{,}5\\lg\\dfrac{L}{L_\\odot}\\)</p><div class=\"facit-matte\">\\[M=4{,}74-2{,}5\\lg440\\approx-1{,}87\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Aldebarans absoluta magnitud är −1,9.</p></div></div></div>",
-    "kgInstruktion": "Solens absoluta magnitud är +4,74.",
+    "kgInstruktion": "Solens yttemperatur är 5 772 K. Solens absoluta magnitud är +4,74.",
     "id": "5.362",
     "miniräknare": true,
     "geogebra": false,
@@ -47789,7 +47812,8 @@ window.BANK2 = [
         "ledtrad": "<p>Hur hör luminositeten ihop med radien och temperaturen?</p>",
         "niva": "C",
         "poang": "(0/1/0)",
-        "traningsniva": 3
+        "traningsniva": 3,
+        "kgInstruktion": "Solens yttemperatur är 5 772 K."
       },
       {
         "kgInstruktion": "Solens absoluta magnitud är +4,74.",
@@ -47935,7 +47959,8 @@ window.BANK2 = [
         "ledtrad": "<p>Hur stor är solens yta? Vilket samband finns mellan luminositet och temperatur?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
-        "traningsniva": 2
+        "traningsniva": 2,
+        "kgInstruktion": "Solens radie är 6,96·10⁸ m. Solens luminositet är 3,83·10²⁶ W."
       },
       {
         "etikett": "b",
@@ -47957,7 +47982,8 @@ window.BANK2 = [
         "poang": "(0/1/1)",
         "traningsniva": 4
       }
-    ]
+    ],
+    "kgInstruktion": "Solens radie är 6,96·10⁸ m. Solens luminositet är 3,83·10²⁶ W."
   },
   {
     "kap": 5,
@@ -47967,7 +47993,7 @@ window.BANK2 = [
     "poang": "(1/2/0)",
     "t": "<p>Vega har radien 2,7 gånger solens och yttemperaturen 9 600 K.</p><p>Magnituderna gäller all strålning från stjärnan.</p><ol type=\"a\"><li>Hur många gånger större luminositet än solen har Vega?</li><li>Vilken absolut magnitud har Vega?</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stefan–Boltzmanns lag jämfört med solen: \\(\\dfrac{L}{L_\\odot}=\\left(\\dfrac{R}{R_\\odot}\\right)^2\\left(\\dfrac{T}{T_\\odot}\\right)^4\\)</p><div class=\"facit-matte\">\\[\\frac{L}{L_\\odot}=2{,}7^2\\cdot\\left(\\frac{9600}{5772}\\right)^4\\approx56\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vega har 56 gånger större luminositet än solen.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Absolut magnitud jämfört med solen: \\(M=4{,}74-2{,}5\\lg\\dfrac{L}{L_\\odot}\\)</p><div class=\"facit-matte\">\\[M=4{,}74-2{,}5\\lg56\\approx0{,}37\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vegas absoluta magnitud är +0,4.</p></div></div></div>",
-    "kgInstruktion": "Solens absoluta magnitud är +4,74.",
+    "kgInstruktion": "Solens yttemperatur är 5 772 K. Solens absoluta magnitud är +4,74.",
     "id": "5.365",
     "miniräknare": true,
     "geogebra": false,
@@ -48014,7 +48040,8 @@ window.BANK2 = [
         "ledtrad": "<p>Hur stora är radien och temperaturen jämfört med solens?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
-        "traningsniva": 2
+        "traningsniva": 2,
+        "kgInstruktion": "Solens yttemperatur är 5 772 K."
       },
       {
         "kgInstruktion": "Solens absoluta magnitud är +4,74.",
@@ -48038,7 +48065,7 @@ window.BANK2 = [
     "poang": "(3/1/1)",
     "t": "<p>Den röda superjätten Antares i Skorpionen har parallaxen 0,0059″, apparent magnitud +1,0 och yttemperaturen 3 600 K.</p><p>Magnituderna gäller all strålning från stjärnan.</p><ol type=\"a\"><li>Bestäm avståndet till Antares.</li><li>Bestäm den absoluta magnituden.</li><li>Hur många gånger större luminositet än solen har Antares?</li><li>Hur många solradier är Antares radie?</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndet ur parallaxen: \\(d=\\dfrac{1}{p}\\)</p><div class=\"facit-matte\">\\[d=\\frac{1}{0{,}0059}\\approx169\\ \\mathrm{pc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet till Antares är 169 pc.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avstånd och magnitud: \\(m-M=5\\lg\\dfrac{d}{10}\\), lös ut \\(M\\)</p><div class=\"facit-matte\">\\[M=1{,}0-5\\lg\\frac{169}{10}\\approx-5{,}14\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den absoluta magnituden är −5,1.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Absolut magnitud jämfört med solen: \\(M=4{,}74-2{,}5\\lg\\dfrac{L}{L_\\odot}\\), lös ut \\(\\dfrac{L}{L_\\odot}\\)</p><div class=\"facit-matte\">\\[\\lg\\frac{L}{L_\\odot}=\\frac{4{,}74-(-5{,}15)}{2{,}5}=3{,}956\\]</div><div class=\"facit-matte\">\\[\\frac{L}{L_\\odot}=10^{3{,}956}\\approx9000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Antares har cirka 9 000 gånger större luminositet än solen.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stefan–Boltzmanns lag jämfört med solen: \\(\\dfrac{L}{L_\\odot}=\\left(\\dfrac{R}{R_\\odot}\\right)^2\\left(\\dfrac{T}{T_\\odot}\\right)^4\\), lös ut \\(\\dfrac{R}{R_\\odot}\\)</p><div class=\"facit-matte\">\\[\\frac{R}{R_\\odot}=\\sqrt{9000}\\cdot\\left(\\frac{5772}{3600}\\right)^2\\approx244\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Antares radie är cirka 240 solradier.</p></div></div></div>",
-    "kgInstruktion": "Solens absoluta magnitud är +4,74.",
+    "kgInstruktion": "Solens yttemperatur är 5 772 K. Solens absoluta magnitud är +4,74.",
     "id": "5.366",
     "miniräknare": true,
     "geogebra": false,
@@ -48129,7 +48156,8 @@ window.BANK2 = [
         "ledtrad": "<p>Hur hör luminositeten ihop med radien och temperaturen?</p>",
         "niva": "C",
         "poang": "(0/1/1)",
-        "traningsniva": 4
+        "traningsniva": 4,
+        "kgInstruktion": "Solens yttemperatur är 5 772 K."
       }
     ]
   },
@@ -48141,7 +48169,7 @@ window.BANK2 = [
     "poang": "(0/1/2)",
     "t": "<p>Sirius har radien 1,711 gånger solens, yttemperaturen 9 940 K och apparent magnitud −1,47.</p><p>Magnituderna gäller all strålning från stjärnan.</p><p>Bestäm Sirius parallax.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stefan–Boltzmanns lag jämfört med solen: \\(\\dfrac{L}{L_\\odot}=\\left(\\dfrac{R}{R_\\odot}\\right)^2\\left(\\dfrac{T}{T_\\odot}\\right)^4\\)</p><div class=\"facit-matte\">\\[\\frac{L}{L_\\odot}=1{,}711^2\\cdot\\left(\\frac{9940}{5772}\\right)^4\\approx25{,}75\\]</div></li><li><p class=\"facit-rubrik\">Absolut magnitud jämfört med solen: \\(M=4{,}74-2{,}5\\lg\\dfrac{L}{L_\\odot}\\)</p><div class=\"facit-matte\">\\[M=4{,}74-2{,}5\\lg25{,}75\\approx1{,}21\\]</div></li><li><p class=\"facit-rubrik\">Avstånd och magnitud: \\(m-M=5\\lg\\dfrac{d}{10}\\), lös ut \\(d\\)</p><div class=\"facit-matte\">\\[d=10\\cdot10^{(-1{,}47-1{,}21)/5}\\approx2{,}91\\ \\mathrm{pc}\\]</div></li><li><p class=\"facit-rubrik\">Parallaxen: \\(p=\\dfrac{1}{d}\\)</p><div class=\"facit-matte\">\\[p=\\frac{1}{2{,}91}\\approx0{,}344\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sirius parallax är 0,34″.</p></div>",
-    "kgInstruktion": "Solens absoluta magnitud är +4,74.",
+    "kgInstruktion": "Solens yttemperatur är 5 772 K. Solens absoluta magnitud är +4,74.",
     "id": "5.367",
     "miniräknare": true,
     "geogebra": false,
@@ -48167,7 +48195,7 @@ window.BANK2 = [
     "poang": "(2/2/1)",
     "t": "<p>Stjärnan Hamal i Väduren har apparent magnitud +2,0 och parallaxen 0,0496″. Dess strålning är intensivast vid 650 nm.</p><p>Magnituderna gäller all strålning från stjärnan.</p><p>Strålningen antas nå jorden utan att absorberas på vägen.</p><ol type=\"a\"><li>Bestäm den absoluta magnituden.</li><li>Bestäm stjärnans yttemperatur.</li><li>Hur stor intensitet når jorden från stjärnan?</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndet ur parallaxen: \\(d=\\dfrac{1}{p}\\)</p><div class=\"facit-matte\">\\[d=\\frac{1}{0{,}0496}\\approx20{,}2\\ \\mathrm{pc}\\]</div></li><li><p class=\"facit-rubrik\">Avstånd och magnitud: \\(m-M=5\\lg\\dfrac{d}{10}\\), lös ut \\(M\\)</p><div class=\"facit-matte\">\\[M=2{,}0-5\\lg\\frac{20{,}2}{10}\\approx0{,}47\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den absoluta magnituden är +0,5.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Wiens förskjutningslag: \\(\\lambda_{\\text{max}}T=2{,}898\\cdot10^{-3}\\), lös ut \\(T\\)</p><div class=\"facit-matte\">\\[T=\\frac{2{,}898\\cdot10^{-3}}{650\\cdot10^{-9}}\\approx4460\\ \\mathrm{K}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stjärnans yttemperatur är 4 460 K.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Absolut magnitud jämfört med solen: \\(M=4{,}74-2{,}5\\lg\\dfrac{L}{L_\\odot}\\), lös ut \\(\\dfrac{L}{L_\\odot}\\)</p><div class=\"facit-matte\">\\[\\lg\\frac{L}{L_\\odot}=\\frac{4{,}74-0{,}48}{2{,}5}=1{,}704\\]</div><div class=\"facit-matte\">\\[L=10^{1{,}704}\\cdot3{,}83\\cdot10^{26}\\approx1{,}94\\cdot10^{28}\\ \\mathrm{W}\\]</div></li><li><p class=\"facit-rubrik\">Avståndet i meter: \\(1~\\text{pc}=3{,}086\\cdot10^{16}~\\text{m}\\)</p><div class=\"facit-matte\">\\[d=20{,}2\\cdot3{,}086\\cdot10^{16}\\approx6{,}23\\cdot10^{17}\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Intensiteten: \\(I=\\dfrac{L}{4\\pi d^2}\\)</p><div class=\"facit-matte\">\\[I=\\frac{1{,}94\\cdot10^{28}}{4\\pi\\cdot(6{,}23\\cdot10^{17})^2}\\approx4{,}0\\cdot10^{-9}\\ \\mathrm{W/m^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Intensiteten vid jorden är 4,0·10⁻⁹ W/m².</p></div></div></div>",
-    "kgInstruktion": "Solens absoluta magnitud är +4,74.",
+    "kgInstruktion": "Solens luminositet är 3,83·10²⁶ W. 1 pc är 3,086·10¹⁶ m. Solens absoluta magnitud är +4,74.",
     "id": "5.368",
     "miniräknare": true,
     "geogebra": false,
@@ -48234,7 +48262,7 @@ window.BANK2 = [
         "traningsniva": 1
       },
       {
-        "kgInstruktion": "Solens absoluta magnitud är +4,74.",
+        "kgInstruktion": "Solens luminositet är 3,83·10²⁶ W. 1 pc är 3,086·10¹⁶ m. Solens absoluta magnitud är +4,74.",
         "etikett": "c",
         "fraga": "Hur stor intensitet når jorden från stjärnan?",
         "t": "<p>Stjärnan Hamal i Väduren har apparent magnitud +2,0 och parallaxen 0,0496″. Dess strålning är intensivast vid 650 nm.</p><p>Magnituderna gäller all strålning från stjärnan.</p><p>Strålningen antas nå jorden utan att absorberas på vägen.</p><p>Den absoluta magnituden är +0,48 och avståndet 20,2 pc.</p><div class=\"spel-en-del\"><p>Hur stor intensitet når jorden från stjärnan?</p></div>",
@@ -48831,7 +48859,7 @@ window.BANK2 = [
     "typ": "huvudkvanttal ur banradie",
     "poang": "(0/1/0)",
     "t": "<p>I Bohrs modell för väte är \\(r_n=n^2r_1\\), \\(v_n=\\dfrac{v_1}{n}\\) och \\(E_n=-\\dfrac{13{,}6\\text{ eV}}{n^2}\\), där \\(r_1=\\dfrac{\\varepsilon_0h^2}{\\pi m_ee^2}\\) och \\(v_1=\\dfrac{e^2}{2\\varepsilon_0h}\\).</p><p>I vilket tillstånd \\(n\\) har vätets elektronbana diametern ungefär 500 nm?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bohrradien: \\(r_1=\\dfrac{\\varepsilon_0h^2}{\\pi m_{\\text{e}}e^2}\\)</p><div class=\"facit-matte\">\\[r_1=\\frac{8{,}854\\cdot10^{-12}\\cdot(6{,}626\\cdot10^{-34})^2}{\\pi\\cdot9{,}109\\cdot10^{-31}\\cdot(1{,}602\\cdot10^{-19})^2}\\approx5{,}29\\cdot10^{-11}\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Banans radie: \\(r_n=n^2r_1\\), lös ut \\(n\\)</p><p>Radien är hälften av diametern, 250 nm.</p><div class=\"facit-matte\">\\[n=\\sqrt{\\frac{250\\cdot10^{-9}}{5{,}29\\cdot10^{-11}}}\\approx68{,}7\\]</div><p>Tillståndet måste vara ett heltal. Närmast ligger 69.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Atomen är i tillståndet n = 69.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bohrradien: \\(r_1=\\dfrac{\\varepsilon_0h^2}{\\pi m_{\\text{e}}e^2}\\)</p><div class=\"facit-matte\">\\[r_1=\\frac{8{,}854\\cdot10^{-12}\\cdot(6{,}626\\cdot10^{-34})^2}{\\pi\\cdot9{,}109\\cdot10^{-31}\\cdot(1{,}602\\cdot10^{-19})^2}\\approx5{,}29\\cdot10^{-11}\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Banans radie: \\(r_n=n^2r_1\\), lös ut \\(n\\)</p><p>Radien är hälften av diametern, 250 nm.</p><div class=\"facit-matte\">\\[n=\\sqrt{\\frac{250\\cdot10^{-9}}{5{,}29\\cdot10^{-11}}}\\approx68{,}7\\]</div><p>Tillståndet måste vara ett heltal. Närmast ligger 69.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Atomen är i tillståndet \\(n=69\\).</p></div>",
     "id": "4.511",
     "miniräknare": true,
     "geogebra": false,
@@ -58684,7 +58712,8 @@ window.BANK2 = [
     "rättSvar": 384707339000000000,
     "tolerans": 10000000000000000,
     "svarEnhet": "kg/m³",
-    "svarVardesiffror": 2
+    "svarVardesiffror": 2,
+    "kgInstruktion": "Solens massa är 1,989·10³⁰ kg."
   },
   {
     "id": "5.375",
@@ -58710,7 +58739,8 @@ window.BANK2 = [
     "rättSvar": 29.53845147,
     "tolerans": 0.6,
     "svarEnhet": "km",
-    "svarVardesiffror": 2
+    "svarVardesiffror": 2,
+    "kgInstruktion": "Solens massa är 1,989·10³⁰ kg."
   },
   {
     "id": "5.376",
@@ -58736,7 +58766,8 @@ window.BANK2 = [
     "svarFormat": "numeriskt",
     "rättSvar": 121.8804318,
     "tolerans": 3.6745861079401934,
-    "svarVardesiffror": 2
+    "svarVardesiffror": 2,
+    "kgInstruktion": "Solens yttemperatur är 5 772 K."
   },
 {
   "id": "4.512",
@@ -59445,7 +59476,8 @@ window.BANK2 = [
   "tolerans": 500000,
   "svarFormat": "numeriskt",
   "svarEnhet": "m",
-  "svarVardesiffror": 2
+  "svarVardesiffror": 2,
+  "kgInstruktion": "Solens radie är 6,96·10⁸ m."
 },
 {
   "id": "5.379",
@@ -60234,7 +60266,8 @@ window.BANK2 = [
   "rättSvar": 0.013,
   "tolerans": 0.0005,
   "svarFormat": "numeriskt",
-  "svarVardesiffror": 2
+  "svarVardesiffror": 2,
+  "kgInstruktion": "Solens yttemperatur är 5 772 K."
 },
 {
   "id": "5.389",
@@ -60329,7 +60362,8 @@ window.BANK2 = [
   "tolerans": 0.05,
   "svarFormat": "numeriskt",
   "svarEnhet": "min",
-  "svarVardesiffror": 2
+  "svarVardesiffror": 2,
+  "kgInstruktion": "1 AU är 1,496·10¹¹ m."
 },
 {
   "id": "5.392",
@@ -61735,7 +61769,7 @@ window.BANK2 = [
   "niva": "E",
   "poang": "(1/0/0)",
   "t": "<p>En partikels totala energi är tre gånger så stor som dess viloenergi.</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"150\" viewBox=\"0 0 420 150\" role=\"img\" aria-label=\"Stapel för viloenergin och en tre gånger så hög stapel för den totala energin\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"148\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"100\" y=\"100\" width=\"70\" height=\"30\" fill=\"#d9ecf2\" stroke=\"#216d87\" stroke-width=\"2\"/><rect x=\"250\" y=\"40\" width=\"70\" height=\"90\" fill=\"#fbe3d6\" stroke=\"#c2410c\" stroke-width=\"2\"/><line x1=\"250.0\" y1=\"70.0\" x2=\"320.0\" y2=\"70.0\" stroke=\"#c2410c\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><line x1=\"250.0\" y1=\"100.0\" x2=\"320.0\" y2=\"100.0\" stroke=\"#c2410c\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><text x=\"135.0\" y=\"145.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">E₀</text><text x=\"285.0\" y=\"145.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">E = 3E₀</text></svg></div><p>Hur stor är partikelns gammafaktor \\(\\gamma\\)?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Totalenergin är \\(E=\\gamma E_0\\)</p><p>I frågan är totalenergin tre gånger viloenergin: E = 3E₀.</p></li><li><p class=\"facit-rubrik\">Jämför faktorerna framför viloenergin</p><div class=\"facit-matte\">\\[\\begin{aligned}\\gamma&=E/E_0\\\\&=3\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\gamma=3\\).</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Totalenergin är \\(E=\\gamma E_0\\)</p><p>I frågan är totalenergin tre gånger viloenergin: \\(E=3E_0\\).</p></li><li><p class=\"facit-rubrik\">Jämför faktorerna framför viloenergin</p><div class=\"facit-matte\">\\[\\begin{aligned}\\gamma&=E/E_0\\\\&=3\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\gamma=3\\).</p></div>",
   "familj": "Total energi och rörelseenergi",
   "formaga": [
     "begrepp"
@@ -61761,7 +61795,7 @@ window.BANK2 = [
   "niva": "E",
   "poang": "(1/0/0)",
   "t": "<p>Einsteins samband \\(E=mc^2\\) är en av fysikens mest kända formler.</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"190\" viewBox=\"0 0 420 190\" role=\"img\" aria-label=\"Massa och energi kopplas samman av E = mc²\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"188\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"40\" y=\"60\" width=\"110\" height=\"70\" rx=\"10\" fill=\"#d9ecf2\" stroke=\"#216d87\" stroke-width=\"2\"/><text x=\"95.0\" y=\"102.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">massa</text><line x1=\"165.0\" y1=\"95.0\" x2=\"255.0\" y2=\"95.0\" stroke=\"#c2410c\" stroke-width=\"3\"/><polygon points=\"255.0,95.0 244.9,99.3 244.9,90.7\" fill=\"#c2410c\"/><text x=\"210.0\" y=\"82.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\">E = mc²</text><path d=\"M330 50 L344 82 L378 84 L352 104 L362 138 L330 118 L298 138 L308 104 L282 84 L316 82 Z\" fill=\"#fde68a\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"330.0\" y=\"162.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">energi</text></svg></div><p>Vad betyder sambandet?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Viloenergi och massa hör ihop: \\(E_0=mc^2\\)</p><p>Ett föremål har energi även när det är i vila. Om ett system förlorar energi och allt annat hålls oförändrat minskar dess massa med energin dividerad med c².</p></li><li><p class=\"facit-rubrik\">Sambandet lovar ingen valfri fullständig omvandling</p><p>Formeln anger ekvivalensen mellan massa och energi. Den säger inte att alla material enkelt kan omvandlas helt till användbar energi.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Massa motsvarar energi; viloenergin är massan multiplicerad med ljusfarten i kvadrat.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Viloenergi och massa hör ihop: \\(E_0=mc^2\\)</p><p>Ett föremål har energi även när det är i vila. Om ett system förlorar energi och allt annat hålls oförändrat minskar dess massa med energin dividerad med \\(c^2\\).</p></li><li><p class=\"facit-rubrik\">Sambandet lovar ingen valfri fullständig omvandling</p><p>Formeln anger ekvivalensen mellan massa och energi. Den säger inte att alla material enkelt kan omvandlas helt till användbar energi.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Massa motsvarar energi; viloenergin är massan multiplicerad med ljusfarten i kvadrat.</p></div>",
   "familj": "Viloenergi och E = mc²",
   "formaga": [
     "begrepp"
@@ -66965,7 +66999,7 @@ window.BANK2 = [
   "tolerans": 0.05
 },
 {
-  "kgInstruktion": "Solens absoluta magnitud är +4,74.",
+  "kgInstruktion": "Solens yttemperatur är 5 772 K. Solens absoluta magnitud är +4,74.",
   "id": "5.447",
   "kap": 5,
   "omr": "magnituder",
@@ -67244,10 +67278,11 @@ window.BANK2 = [
   "svarEtiketter": [
     "Yttemperatur",
     "Radie (R☉)"
-  ]
+  ],
+  "kgInstruktion": "Solens yttemperatur är 5 772 K."
 },
 {
-  "kgInstruktion": "Solens absoluta magnitud är +4,74.",
+  "kgInstruktion": "Solens yttemperatur är 5 772 K. Solens absoluta magnitud är +4,74.",
   "id": "5.455",
   "kap": 5,
   "omr": "farg_ljusstyrka",
@@ -67325,7 +67360,7 @@ window.BANK2 = [
   "tolerans": 0.1
 },
 {
-  "kgInstruktion": "Solens absoluta magnitud är +4,74.",
+  "kgInstruktion": "Solens yttemperatur är 5 772 K. Solens absoluta magnitud är +4,74.",
   "id": "5.457",
   "kap": 5,
   "omr": "farg_ljusstyrka",
@@ -67405,7 +67440,8 @@ window.BANK2 = [
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 16.452337777777778,
-  "tolerans": 2.4678506666666666
+  "tolerans": 2.4678506666666666,
+  "kgInstruktion": "Solens yttemperatur är 5 772 K."
 },
 {
   "id": "5.459",
@@ -67530,7 +67566,8 @@ window.BANK2 = [
   "svarEtiketter": [
     "Luminositet (W)",
     "Jämfört med solen"
-  ]
+  ],
+  "kgInstruktion": "Solens luminositet är 3,83·10²⁶ W. 1 pc är 3,086·10¹⁶ m."
 },
 {
   "id": "5.463",
@@ -68289,7 +68326,8 @@ window.BANK2 = [
   "svarEtiketter": [
     "Omloppstid",
     "Radie (jordradier)"
-  ]
+  ],
+  "kgInstruktion": "Solens radie är 6,96·10⁸ m. Jordens radie är 6,371·10⁶ m."
 },
 {
   "id": "5.473",
@@ -68365,7 +68403,8 @@ window.BANK2 = [
   "svarEtiketter": [
     "Omloppstid",
     "Banfart"
-  ]
+  ],
+  "kgInstruktion": "1 AU är 1,496·10¹¹ m."
 },
 {
   "id": "5.475",
@@ -68441,7 +68480,8 @@ window.BANK2 = [
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 0.811492072698,
-  "tolerans": 0.02
+  "tolerans": 0.02,
+  "kgInstruktion": "Solens yttemperatur är 5 772 K."
 },
 {
   "id": "5.477",
@@ -68489,7 +68529,8 @@ window.BANK2 = [
   "svarEtiketter": [
     "a) Per sekund",
     "b) Andel"
-  ]
+  ],
+  "kgInstruktion": "Solens luminositet är 3,83·10²⁶ W. Solens massa är 1,989·10³⁰ kg."
 },
 {
   "id": "5.478",
@@ -68537,7 +68578,8 @@ window.BANK2 = [
   "svarEtiketter": [
     "Solradier",
     "AU"
-  ]
+  ],
+  "kgInstruktion": "Solens radie är 6,96·10⁸ m. Solens yttemperatur är 5 772 K. 1 AU är 1,496·10¹¹ m."
 },
 {
   "id": "5.479",
@@ -68643,7 +68685,8 @@ window.BANK2 = [
   "rättSvar": 0.350741121421,
   "tolerans": 0.00350741121421,
   "svarVardesiffror": 2,
-  "svarEnhet": "°"
+  "svarEnhet": "°",
+  "kgInstruktion": "1 AU är 1,496·10¹¹ m."
 },
 {
   "id": "5.482",
@@ -68691,7 +68734,8 @@ window.BANK2 = [
   "svarEtiketter": [
     "Avstånd",
     "Restid"
-  ]
+  ],
+  "kgInstruktion": "1 pc är 3,086·10¹⁶ m."
 },
 {
   "id": "5.483",
@@ -69946,7 +69990,7 @@ window.BANK2 = [
   "niva": "E",
   "typ": "vilken foton kan absorberas",
   "poang": "(1/0/0)",
-  "t": "<p>En väteatom är i grundtillståndet, −13,6 eV. Nivån n = 2 ligger på −3,4 eV och n = 3 på −1,51 eV. Vilken av fotonerna kan atomen absorbera?</p>",
+  "t": "<p>En väteatom är i grundtillståndet, −13,6 eV. Nivån \\(n=2\\) ligger på −3,4 eV och \\(n=3\\) på −1,51 eV. Vilken av fotonerna kan atomen absorbera?</p>",
   "visaAlternativ": true,
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi måste vara precis lika stor som skillnaden mellan två nivåer</p><div class=\"facit-matte\">\\[E_2-E_1=-3{,}4-(-13{,}6)=10{,}2\\ \\mathrm{eV}\\]</div><div class=\"facit-matte\">\\[E_3-E_1=-1{,}51-(-13{,}6)=12{,}09\\ \\mathrm{eV}\\]</div><p>Av fotonerna är det bara den med 10,2 eV som stämmer med en skillnad.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Atomen kan absorbera fotonen med energin 10,2 eV.</p></div>",
   "familj": "Energinivåer i väteatomen",
@@ -70052,7 +70096,7 @@ window.BANK2 = [
   "poang": "(1/0/0)",
   "t": "<p>En väteatom i grundtillståndet (−13,6 eV) absorberar en foton med energin 13,06 eV. I väteatomen gäller \\(E_n=-\\dfrac{13{,}6}{n^2}\\) eV. Till vilken nivå \\(n\\) hamnar elektronen?</p>",
   "kgInstruktion": "Svara med värdet på n.",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Atomens energi ökar med fotonens energi</p><div class=\"facit-matte\">\\[E_n=-13{,}6+13{,}06=-0{,}54\\ \\mathrm{eV}\\]</div></li><li><p class=\"facit-rubrik\">Väteatomens energinivåer: \\(E_n=-\\dfrac{13{,}6}{n^2}\\), lös ut \\(n\\)</p><div class=\"facit-matte\">\\[n^2=\\frac{13{,}6}{0{,}54}\\approx25{,}2\\]</div><div class=\"facit-matte\">\\[n\\approx5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elektronen hamnar på nivån n = 5.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Atomens energi ökar med fotonens energi</p><div class=\"facit-matte\">\\[E_n=-13{,}6+13{,}06=-0{,}54\\ \\mathrm{eV}\\]</div></li><li><p class=\"facit-rubrik\">Väteatomens energinivåer: \\(E_n=-\\dfrac{13{,}6}{n^2}\\), lös ut \\(n\\)</p><div class=\"facit-matte\">\\[n^2=\\frac{13{,}6}{0{,}54}\\approx25{,}2\\]</div><div class=\"facit-matte\">\\[n\\approx5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elektronen hamnar på nivån \\(n=5\\).</p></div>",
   "familj": "Energinivåer i väteatomen",
   "formaga": [
     "procedur",
@@ -70830,7 +70874,7 @@ window.BANK2 = [
   "typ": "summera krafter från två motriktade fält",
   "poang": "(0/2/0)",
   "t": "<p>En rak ledare för strömmen 3,0 A åt höger genom två fältzoner. Kryss visar fält in i pappret och punkter fält ut ur pappret. Utanför zonerna är fältet försumbart. Hur stor är den resulterande magnetiska kraften och åt vilket håll verkar den?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"430\" height=\"171\" viewBox=\"0 0 430 171\" role=\"img\" aria-label=\"Ström genom två angränsande fältzoner. Till vänster går fältet in i och till höger ut ur pappret.\"><title>Ström genom två angränsande fältzoner. Till vänster går fältet in i och till höger ut ur pappret.</title><rect x=\"23\" y=\"36\" width=\"202\" height=\"79\" fill=\"#edf5f8\" stroke=\"none\"/><line x1=\"36.60\" y1=\"48.10\" x2=\"43.40\" y2=\"54.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"36.60\" y1=\"54.90\" x2=\"43.40\" y2=\"48.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"60.60\" y1=\"48.10\" x2=\"67.40\" y2=\"54.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"60.60\" y1=\"54.90\" x2=\"67.40\" y2=\"48.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"84.60\" y1=\"48.10\" x2=\"91.40\" y2=\"54.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"84.60\" y1=\"54.90\" x2=\"91.40\" y2=\"48.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"108.60\" y1=\"48.10\" x2=\"115.40\" y2=\"54.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"108.60\" y1=\"54.90\" x2=\"115.40\" y2=\"48.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"132.60\" y1=\"48.10\" x2=\"139.40\" y2=\"54.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"132.60\" y1=\"54.90\" x2=\"139.40\" y2=\"48.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"156.60\" y1=\"48.10\" x2=\"163.40\" y2=\"54.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"156.60\" y1=\"54.90\" x2=\"163.40\" y2=\"48.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"180.60\" y1=\"48.10\" x2=\"187.40\" y2=\"54.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"180.60\" y1=\"54.90\" x2=\"187.40\" y2=\"48.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"204.60\" y1=\"48.10\" x2=\"211.40\" y2=\"54.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"204.60\" y1=\"54.90\" x2=\"211.40\" y2=\"48.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"36.60\" y1=\"72.10\" x2=\"43.40\" y2=\"78.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"36.60\" y1=\"78.90\" x2=\"43.40\" y2=\"72.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"60.60\" y1=\"72.10\" x2=\"67.40\" y2=\"78.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"60.60\" y1=\"78.90\" x2=\"67.40\" y2=\"72.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"84.60\" y1=\"72.10\" x2=\"91.40\" y2=\"78.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"84.60\" y1=\"78.90\" x2=\"91.40\" y2=\"72.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"108.60\" y1=\"72.10\" x2=\"115.40\" y2=\"78.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"108.60\" y1=\"78.90\" x2=\"115.40\" y2=\"72.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"132.60\" y1=\"72.10\" x2=\"139.40\" y2=\"78.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"132.60\" y1=\"78.90\" x2=\"139.40\" y2=\"72.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"156.60\" y1=\"72.10\" x2=\"163.40\" y2=\"78.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"156.60\" y1=\"78.90\" x2=\"163.40\" y2=\"72.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"180.60\" y1=\"72.10\" x2=\"187.40\" y2=\"78.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"180.60\" y1=\"78.90\" x2=\"187.40\" y2=\"72.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"204.60\" y1=\"72.10\" x2=\"211.40\" y2=\"78.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"204.60\" y1=\"78.90\" x2=\"211.40\" y2=\"72.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"36.60\" y1=\"96.10\" x2=\"43.40\" y2=\"102.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"36.60\" y1=\"102.90\" x2=\"43.40\" y2=\"96.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"60.60\" y1=\"96.10\" x2=\"67.40\" y2=\"102.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"60.60\" y1=\"102.90\" x2=\"67.40\" y2=\"96.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"84.60\" y1=\"96.10\" x2=\"91.40\" y2=\"102.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"84.60\" y1=\"102.90\" x2=\"91.40\" y2=\"96.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"108.60\" y1=\"96.10\" x2=\"115.40\" y2=\"102.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"108.60\" y1=\"102.90\" x2=\"115.40\" y2=\"96.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"132.60\" y1=\"96.10\" x2=\"139.40\" y2=\"102.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"132.60\" y1=\"102.90\" x2=\"139.40\" y2=\"96.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"156.60\" y1=\"96.10\" x2=\"163.40\" y2=\"102.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"156.60\" y1=\"102.90\" x2=\"163.40\" y2=\"96.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"180.60\" y1=\"96.10\" x2=\"187.40\" y2=\"102.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"180.60\" y1=\"102.90\" x2=\"187.40\" y2=\"96.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"204.60\" y1=\"96.10\" x2=\"211.40\" y2=\"102.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"204.60\" y1=\"102.90\" x2=\"211.40\" y2=\"96.10\" stroke=\"#226585\" stroke-width=\"2\"/><rect x=\"230\" y=\"36\" width=\"135\" height=\"79\" fill=\"#edf5f8\" stroke=\"none\"/><circle cx=\"249.5\" cy=\"51.5\" r=\"2.7\" fill=\"#226585\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"273.5\" cy=\"51.5\" r=\"2.7\" fill=\"#226585\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"297.5\" cy=\"51.5\" r=\"2.7\" fill=\"#226585\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"321.5\" cy=\"51.5\" r=\"2.7\" fill=\"#226585\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"345.5\" cy=\"51.5\" r=\"2.7\" fill=\"#226585\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"249.5\" cy=\"75.5\" r=\"2.7\" fill=\"#226585\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"273.5\" cy=\"75.5\" r=\"2.7\" fill=\"#226585\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"297.5\" cy=\"75.5\" r=\"2.7\" fill=\"#226585\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"321.5\" cy=\"75.5\" r=\"2.7\" fill=\"#226585\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"345.5\" cy=\"75.5\" r=\"2.7\" fill=\"#226585\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"249.5\" cy=\"99.5\" r=\"2.7\" fill=\"#226585\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"273.5\" cy=\"99.5\" r=\"2.7\" fill=\"#226585\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"297.5\" cy=\"99.5\" r=\"2.7\" fill=\"#226585\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"321.5\" cy=\"99.5\" r=\"2.7\" fill=\"#226585\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"345.5\" cy=\"99.5\" r=\"2.7\" fill=\"#226585\" stroke=\"none\" stroke-width=\"2\"/><text x=\"122\" y=\"24\" text-anchor=\"middle\" fill=\"#226585\" font-family=\"Arial, sans-serif\" font-size=\"17\">30 mT</text><text x=\"296\" y=\"24\" text-anchor=\"middle\" fill=\"#226585\" font-family=\"Arial, sans-serif\" font-size=\"17\">20 mT</text><line x1=\"9.00\" y1=\"76.00\" x2=\"397.00\" y2=\"76.00\" stroke=\"#973d22\" stroke-width=\"4\"/><polygon points=\"410.00,76.00 397.00,81.98 397.00,70.02\" fill=\"#973d22\"/><text x=\"398\" y=\"61\" text-anchor=\"middle\" fill=\"#973d22\" font-family=\"Arial, sans-serif\" font-size=\"17\">I</text><line x1=\"23.00\" y1=\"129.00\" x2=\"225.00\" y2=\"129.00\" stroke=\"#536670\" stroke-width=\"1.4\"/><line x1=\"23.00\" y1=\"124.00\" x2=\"23.00\" y2=\"134.00\" stroke=\"#536670\" stroke-width=\"2\"/><line x1=\"225.00\" y1=\"124.00\" x2=\"225.00\" y2=\"134.00\" stroke=\"#536670\" stroke-width=\"2\"/><text x=\"124.0\" y=\"151\" text-anchor=\"middle\" fill=\"#172c39\" font-family=\"Arial, sans-serif\" font-size=\"17\">12 cm</text><line x1=\"230.00\" y1=\"129.00\" x2=\"365.00\" y2=\"129.00\" stroke=\"#536670\" stroke-width=\"1.4\"/><line x1=\"230.00\" y1=\"124.00\" x2=\"230.00\" y2=\"134.00\" stroke=\"#536670\" stroke-width=\"2\"/><line x1=\"365.00\" y1=\"124.00\" x2=\"365.00\" y2=\"134.00\" stroke=\"#536670\" stroke-width=\"2\"/><text x=\"297.5\" y=\"151\" text-anchor=\"middle\" fill=\"#172c39\" font-family=\"Arial, sans-serif\" font-size=\"17\">8,0 cm</text></svg></span>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Magnetisk kraft i varje zon, F = BIℓ</p><p>Vänster zon ger 0,030 · 3,0 · 0,12 N = 10,8 mN uppåt. Höger zon ger 0,020 · 3,0 · 0,080 N = 4,8 mN nedåt.</p></li><li><p class=\"facit-rubrik\">Resultant, F = F₁ − F₂</p><p>Kraften uppåt är störst. Skillnaden är 10,8 − 4,8 = 6,0 mN.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6,0 mN uppåt.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Magnetisk kraft i varje zon, F = BIℓ</p><p>Vänster zon ger 0,030 · 3,0 · 0,12 N = 10,8 mN uppåt. Höger zon ger 0,020 · 3,0 · 0,080 N = 4,8 mN nedåt.</p></li><li><p class=\"facit-rubrik\">Resultant, \\(F=F_1-F_2\\)</p><p>Kraften uppåt är störst. Skillnaden är 10,8 − 4,8 = 6,0 mN.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6,0 mN uppåt.</p></div>",
   "familj": "Kraft på en strömförande ledare",
   "familjNyckel": "magnetism__kraft_pa_en_stromforande_ledare",
   "formaga": [
@@ -71122,7 +71166,7 @@ window.BANK2 = [
   "omr": "vaxelstrom_spole_kondensator",
   "familj": "Induktiv och kapacitiv reaktans",
   "t": "<p>En ideal kondensator har reaktansen 120 Ω vid 50 Hz. Vid vilken frekvens är reaktansen 30 Ω?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kapacitiv reaktans</p><p>\\(X_C=1/(2\\pi fC)\\). När reaktansen blir en fjärdedel måste frekvensen bli fyra gånger så hög.</p></li><li><p class=\"facit-rubrik\">Ny frekvens</p><p>4 · 50 Hz = 200 Hz.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 200 Hz.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kapacitiv reaktans: \\(X_C=\\dfrac{1}{2\\pi fC}\\)</p><p>Reaktansen och frekvensen är omvänt proportionella. Reaktansen ska bli en fjärdedel så stor, från 120 Ω till 30 Ω. Då måste frekvensen bli fyra gånger så hög.</p><div class=\"facit-matte\">\\[f=4\\cdot50=200\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Frekvensen är 200 Hz.</p></div>",
   "ledtrad": "<p>Hur ändras en kondensators reaktans när frekvensen ökar? Hur många gånger mindre ska reaktansen bli?</p>",
   "niva": "E",
   "poang": "1/0/0",
@@ -71147,7 +71191,7 @@ window.BANK2 = [
   "omr": "vaxelstrom_spole_kondensator",
   "familj": "Reaktans och frekvens i grafer och kretsar",
   "t": "<p>Två ideala komponenter undersöks var för sig. Vilken komponent är spolen?</p><table class=\"data\"><thead><tr><th scope=\"col\">Frekvens (Hz)</th><th scope=\"col\">P (Ω)</th><th scope=\"col\">Q (Ω)</th></tr></thead><tbody><tr><td>100</td><td>18</td><td>72</td></tr><tr><td>200</td><td>36</td><td>36</td></tr></tbody></table>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Frekvensberoendet</p><p>Spolens reaktans ökar när frekvensen ökar. Kondensatorns reaktans minskar.</p></li><li><p class=\"facit-rubrik\">Avläsning</p><p>För P fördubblas reaktansen när frekvensen fördubblas.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> Komponent P.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Reaktanserna beror olika på frekvensen: \\(X_L=2\\pi fL\\) och \\(X_C=\\dfrac{1}{2\\pi fC}\\)</p><p>Spolens reaktans ökar när frekvensen ökar. Kondensatorns reaktans minskar.</p></li><li><p class=\"facit-rubrik\">Läs av tabellen</p><p>När frekvensen fördubblas ökar reaktansen hos P från 18 Ω till 36 Ω. Reaktansen hos Q halveras, från 72 Ω till 36 Ω.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Komponent P är spolen.</p></div>",
   "ledtrad": "<p>Vad händer med spolens reaktans när frekvensen fördubblas? Vilken av komponenterna gör så?</p>",
   "niva": "E",
   "poang": "1/0/0",
@@ -71189,7 +71233,7 @@ window.BANK2 = [
   "omr": "vaxelstrom_spole_kondensator",
   "familj": "Induktiv och kapacitiv reaktans",
   "t": "<p>En ideal spole ansluts till 100 Hz. Spänningens effektivvärde är 6,0 V och strömmens effektivvärde är 0,15 A. Bestäm induktansen.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Reaktans ur mätvärdena</p><p>\\(X_L=U/I=6{,}0/0{,}15=40\\,\\Omega\\).</p></li><li><p class=\"facit-rubrik\">Induktans ur reaktansen</p><p>\\(L=X_L/(2\\pi f)=40/(200\\pi)\\,\\mathrm H\\approx 63{,}7\\,\\mathrm{mH}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 64 mH.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Spolens reaktans: \\(X_L=\\dfrac{U}{I}\\)</p><div class=\"facit-matte\">\\[X_L=\\frac{6{,}0}{0{,}15}=40\\ \\Omega\\]</div></li><li><p class=\"facit-rubrik\">Induktiv reaktans: \\(X_L=2\\pi fL\\), lös ut \\(L\\)</p><div class=\"facit-matte\">\\[L=\\frac{X_L}{2\\pi f}=\\frac{40}{2\\pi\\cdot100}\\approx0{,}0637\\ \\mathrm H\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Induktansen är 64 mH.</p></div>",
   "ledtrad": "<p>Hur stor reaktans har spolen enligt spänningen och strömmen? Hur beror reaktansen på frekvensen?</p>",
   "niva": "C",
   "poang": "0/1/0",
@@ -71214,7 +71258,7 @@ window.BANK2 = [
   "omr": "vaxelstrom_spole_kondensator",
   "familj": "Induktiv och kapacitiv reaktans",
   "t": "<p>En sinusformad spänning med effektivvärdet 8,0 V läggs över en ideal kondensator på 25 μF. Vid vilken frekvens blir strömmens effektivvärde 0,40 A?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kondensatorns reaktans</p><p>\\(X_C=U/I=8{,}0/0{,}40=20\\,\\Omega\\).</p></li><li><p class=\"facit-rubrik\">Lös ut frekvensen</p><p>\\(f=1/(2\\pi CX_C)=1/(2\\pi\\cdot25\\cdot10^{-6}\\cdot20)\\,\\mathrm{Hz}\\approx318{,}3\\,\\mathrm{Hz}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 318 Hz.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kondensatorns reaktans: \\(X_C=\\dfrac{U}{I}\\)</p><div class=\"facit-matte\">\\[X_C=\\frac{8{,}0}{0{,}40}=20\\ \\Omega\\]</div></li><li><p class=\"facit-rubrik\">Kapacitiv reaktans: \\(X_C=\\dfrac{1}{2\\pi fC}\\), lös ut \\(f\\)</p><div class=\"facit-matte\">\\[f=\\frac{1}{2\\pi CX_C}=\\frac{1}{2\\pi\\cdot25\\cdot10^{-6}\\cdot20}\\approx318\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Frekvensen är 318 Hz.</p></div>",
   "ledtrad": "<p>Vilken reaktans krävs för den strömmen? Hur många farad är 25 μF?</p>",
   "niva": "C",
   "poang": "0/1/0",
@@ -71239,7 +71283,7 @@ window.BANK2 = [
   "omr": "vaxelstrom_spole_kondensator",
   "familj": "Resonans i LC-krets",
   "t": "<p>En ideal LC-krets svänger med frekvensen 900 Hz. Kapacitansen görs nio gånger så stor medan induktansen behålls. Vilken blir den nya svängningsfrekvensen?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Resonansfrekvens</p><p>\\(f_0=1/(2\\pi\\sqrt{LC})\\). När kapacitansen blir nio gånger så stor blir nämnaren tre gånger så stor.</p></li><li><p class=\"facit-rubrik\">Den nya frekvensen</p><p>900/3 = 300 Hz.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 300 Hz.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Svängningsfrekvensen i en LC-krets: \\(f_0=\\dfrac{1}{2\\pi\\sqrt{LC}}\\)</p><p>När kapacitansen blir nio gånger så stor blir \\(\\sqrt{LC}\\) tre gånger så stor. Frekvensen blir då en tredjedel så hög.</p><div class=\"facit-matte\">\\[f=\\frac{900}{3}=300\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den nya svängningsfrekvensen är 300 Hz.</p></div>",
   "ledtrad": "<p>Hur ändras kvadratroten när talet under rottecknet multipliceras med nio?</p>",
   "niva": "C",
   "poang": "0/1/0",
@@ -71264,7 +71308,7 @@ window.BANK2 = [
   "omr": "vaxelstrom_spole_kondensator",
   "familj": "Resonans i LC-krets",
   "t": "<p>En LC-krets ska behålla sin resonansfrekvens när spolen byts ut. Den nya spolen har dubbelt så stor induktans. Den gamla kondensatorn var på 12 μF. Vilken kapacitans ska den nya kondensatorn ha?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Villkoret för oförändrad frekvens</p><p>I \\(f_0=1/(2\\pi\\sqrt{LC})\\) måste produkten LC vara konstant.</p></li><li><p class=\"facit-rubrik\">Kompensera för den nya spolen</p><p>Dubbel induktans kräver halv kapacitans. 12/2 = 6 μF.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 6 μF.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Resonansfrekvens: \\(f_0=\\dfrac{1}{2\\pi\\sqrt{LC}}\\)</p><p>Frekvensen är oförändrad om produkten \\(LC\\) är lika stor som förut.</p></li><li><p class=\"facit-rubrik\">Dubbel induktans kräver halv kapacitans</p><div class=\"facit-matte\">\\[C=\\frac{12}{2}=6\\ \\text{μF}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den nya kondensatorn ska ha kapacitansen 6 μF.</p></div>",
   "ledtrad": "<p>Vilken produkt avgör resonansfrekvensen?</p>",
   "niva": "E",
   "poang": "1/0/0",
@@ -71289,7 +71333,7 @@ window.BANK2 = [
   "omr": "vaxelstrom_spole_kondensator",
   "familj": "Reaktans och frekvens i grafer och kretsar",
   "t": "<p>Tabellen gäller en seriekrets med resistor, ideal spole och ideal kondensator. Spänningens effektivvärde hålls konstant. Vid vilken av de tre frekvenserna blir strömmen störst?</p><table class=\"data\"><thead><tr><th scope=\"col\">Frekvens (Hz)</th><th scope=\"col\">Spole (Ω)</th><th scope=\"col\">Kondensator (Ω)</th></tr></thead><tbody><tr><td>100</td><td>20</td><td>80</td></tr><tr><td>200</td><td>40</td><td>40</td></tr><tr><td>400</td><td>80</td><td>20</td></tr></tbody></table>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Strömmen vid resonans</p><p>Impedansen är minst när de båda reaktanserna tar ut varandra.</p></li><li><p class=\"facit-rubrik\">Jämförelse i tabellen</p><p>Vid 200 Hz är såväl den induktiva som den kapacitiva reaktansen 40 Ω.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 200 Hz.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Impedans i en seriekrets: \\(Z=\\sqrt{R^2+(X_L-X_C)^2}\\)</p><p>Impedansen är minst när reaktanserna är lika stora. Då är strömmen störst.</p></li><li><p class=\"facit-rubrik\">Läs av tabellen</p><p>Vid 200 Hz har både spolen och kondensatorn reaktansen 40 Ω.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Strömmen är störst vid 200 Hz.</p></div>",
   "ledtrad": "<p>Vad bestämmer hur stor strömmen blir i en seriekrets? När är skillnaden mellan reaktanserna minst?</p>",
   "niva": "C",
   "poang": "0/1/0",
@@ -71314,7 +71358,7 @@ window.BANK2 = [
   "omr": "vaxelstrom_spole_kondensator",
   "familj": "Reaktans och frekvens i grafer och kretsar",
   "t": "<p>Vid en viss frekvens har komponenterna i en seriekrets resistansen 12 Ω, den induktiva reaktansen 21 Ω och den kapacitiva reaktansen 16 Ω. Spänningens effektivvärde är 26 V. Bestäm strömmens effektivvärde.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Seriekretsens impedans</p><p>\\(Z=\\sqrt{R^2+(X_L-X_C)^2}=\\sqrt{12^2+5^2}\\,\\Omega=13\\,\\Omega\\).</p></li><li><p class=\"facit-rubrik\">Ström från effektivvärdena</p><p>\\(I=U/Z=26/13\\,\\mathrm A=2\\,\\mathrm A\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 2 A.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Impedans i en seriekrets: \\(Z=\\sqrt{R^2+(X_L-X_C)^2}\\)</p><div class=\"facit-matte\">\\[Z=\\sqrt{12^2+(21-16)^2}=13\\ \\Omega\\]</div></li><li><p class=\"facit-rubrik\">Strömmens effektivvärde: \\(I=\\dfrac{U}{Z}\\)</p><div class=\"facit-matte\">\\[I=\\frac{26}{13}=2{,}0\\ \\mathrm A\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Strömmens effektivvärde är 2,0 A.</p></div>",
   "ledtrad": "<p>Hur samverkar spolens och kondensatorns reaktanser? Kan resistansen adderas direkt till dem?</p>",
   "niva": "C",
   "poang": "0/1/0",
@@ -71339,7 +71383,7 @@ window.BANK2 = [
   "omr": "vaxelstrom_spole_kondensator",
   "familj": "Resonans i LC-krets",
   "t": "<p>Vid 100 Hz har en spole reaktansen 15 Ω och en kondensator reaktansen 60 Ω. Komponenterna kopplas i serie. Vid vilken frekvens är deras reaktanser lika stora?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ändra frekvensen med en faktor</p><p>Om frekvensen multipliceras med \\(k\\) blir reaktanserna \\(15k\\) Ω respektive \\(60/k\\) Ω.</p></li><li><p class=\"facit-rubrik\">Villkoret för resonans</p><p>\\(15k=60/k\\) ger \\(k^2=4\\). Frekvensen är positiv, alltså \\(k=2\\) och \\(f=200\\) Hz.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 200 Hz.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Reaktansernas frekvensberoende</p><p>Spolens reaktans är proportionell mot frekvensen och kondensatorns är omvänt proportionell. Om frekvensen blir \\(k\\) gånger så hög blir reaktanserna \\(15k\\) och \\(\\dfrac{60}{k}\\), mätt i ohm.</p></li><li><p class=\"facit-rubrik\">Sätt reaktanserna lika</p><div class=\"facit-matte\">\\[15k=\\frac{60}{k}\\]</div><div class=\"facit-matte\">\\[k^2=4\\]</div><p>Frekvensen är positiv, så \\(k=2\\).</p><div class=\"facit-matte\">\\[f=2\\cdot100=200\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Reaktanserna är lika stora vid 200 Hz.</p></div>",
   "ledtrad": "<p>Vilken av reaktanserna ökar när frekvensen ökar, och vilken minskar? Hur beror var och en av dem på frekvensen?</p>",
   "niva": "C",
   "poang": "0/1/0",
@@ -71376,7 +71420,7 @@ window.BANK2 = [
   "självrättning": true,
   "t": "<p>En ideal transformator har 600 varv på primärsidan, som ansluts till 24 V växelspänning. På sekundärsidan finns uttag efter 100, 150 och 300 varv, räknat från en gemensam anslutning. Vilket uttag ska användas tillsammans med den gemensamma anslutningen för att få 6,0 V?</p>",
   "ledtrad": "<p>Hur många gånger lägre än primärspänningen ska spänningen vara? Hur många varv krävs då?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Spänningen per varv</p><p>På primärsidan är den 24/600 = 0,040 V per varv. Den är lika stor på sekundärsidan.</p></li><li><p class=\"facit-rubrik\">Välj antal varv</p><p>6,0/0,040 = 150 varv.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> Uttaget efter 150 varv.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ideal transformator: spänningen per varv är lika stor på båda sidor</p><div class=\"facit-matte\">\\[\\frac{24}{600}=0{,}040\\ \\text{V per varv}\\]</div></li><li><p class=\"facit-rubrik\">Antalet varv som ger 6,0 V</p><div class=\"facit-matte\">\\[N_2=\\frac{6{,}0}{0{,}040}=150\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Uttaget efter 150 varv ska användas.</p></div>",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 150,
@@ -71400,7 +71444,7 @@ window.BANK2 = [
   "självrättning": true,
   "t": "<p>En överföringsledning har resistansen 0,80 Ω totalt för fram- och återledaren. Effekten som matas in i ledningen är 12 kW vid 300 V. Man höjer spänningen till 600 V och matar in samma effekt. Med hur många watt minskar värmeförlusten i ledningen? Anta effektfaktor 1 och använd effektivvärden.</p>",
   "ledtrad": "<p>Hur stor är strömmen i ledningen vid var och en av spänningarna? Vad händer med förlusten när strömmen minskar?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Strömmarna vid de två spänningarna</p><p>\\(I=P/U\\) ger först 12 000/300 = 40 A och sedan 12 000/600 = 20 A.</p></li><li><p class=\"facit-rubrik\">Skillnaden i värmeförlust</p><p>Förlusteffekten är RI². Minskningen är 0,80 · (40² − 20²) W = 960 W.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 960 W.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Strömmen vid varje spänning: \\(I=\\dfrac{P}{U}\\)</p><div class=\"facit-matte\">\\[I_1=\\frac{12\\,000}{300}=40\\ \\mathrm A\\]</div><div class=\"facit-matte\">\\[I_2=\\frac{12\\,000}{600}=20\\ \\mathrm A\\]</div></li><li><p class=\"facit-rubrik\">Värmeförlusten i ledningen: \\(P_{\\text{förlust}}=RI^2\\)</p><div class=\"facit-matte\">\\[0{,}80\\cdot40^2=1\\,280\\ \\mathrm W\\]</div><div class=\"facit-matte\">\\[0{,}80\\cdot20^2=320\\ \\mathrm W\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden mellan förlusterna</p><div class=\"facit-matte\">\\[1\\,280-320=960\\ \\mathrm W\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Värmeförlusten minskar med 960 W.</p></div>",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 960,
@@ -71425,7 +71469,7 @@ window.BANK2 = [
   "självrättning": true,
   "t": "<p>Vid ett belastningsprov mäts växelspänning och ström på båda sidor av en transformator. Värdena i tabellen är effektivvärden. Effektfaktorn är 1 på båda sidor. Vilken verkningsgrad har transformatorn vid provet?</p><table class=\"data\"><thead><tr><th scope=\"col\">Sida</th><th scope=\"col\">Spänning (V)</th><th scope=\"col\">Ström (A)</th></tr></thead><tbody><tr><td>Primär</td><td>120</td><td>0,50</td></tr><tr><td>Sekundär</td><td>18</td><td>3,0</td></tr></tbody></table>",
   "ledtrad": "<p>Vilken sida tar emot effekt, och vilken lämnar den vidare? Hur får du effekten ur tabellen?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tillförd och avgiven effekt</p><p>Primärsidan tar emot 120 · 0,50 = 60 W. Sekundärsidan levererar 18 · 3,0 = 54 W.</p></li><li><p class=\"facit-rubrik\">Andelen som når lasten</p><p>η = 54/60 = 0,90, vilket motsvarar 90 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 90 %.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Effekten på varje sida: \\(P=UI\\)</p><div class=\"facit-matte\">\\[P_1=120\\cdot0{,}50=60\\ \\mathrm W\\]</div><div class=\"facit-matte\">\\[P_2=18\\cdot3{,}0=54\\ \\mathrm W\\]</div></li><li><p class=\"facit-rubrik\">Verkningsgrad: \\(\\eta=\\dfrac{P_2}{P_1}\\)</p><div class=\"facit-matte\">\\[\\eta=\\frac{54}{60}=0{,}90\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Verkningsgraden är 90 %.</p></div>",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 90,
@@ -71450,7 +71494,7 @@ window.BANK2 = [
   "självrättning": true,
   "t": "<p>En seriekrets med en spole, en kondensator och ett motstånd drivs med konstant effektivspänning. Tabellen visar strömmen vid fem frekvenser. Vilken av de fem frekvenserna ger den bästa uppskattningen av resonansfrekvensen?</p><table class=\"data\"><thead><tr><th scope=\"col\">Frekvens (Hz)</th><th scope=\"col\">Ström (mA)</th></tr></thead><tbody><tr><td>400</td><td>31</td></tr><tr><td>450</td><td>53</td></tr><tr><td>500</td><td>82</td></tr><tr><td>550</td><td>51</td></tr><tr><td>600</td><td>34</td></tr></tbody></table>",
   "ledtrad": "<p>Vilken storhet i tabellen når ett maximum vid resonans?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Identifiera strömtoppen</p><p>Vid resonans tar spolens och kondensatorns reaktanser ut varandra. Impedansen är då minst och strömmen störst.</p></li><li><p class=\"facit-rubrik\">Läs av tabellen</p><p>Det största uppmätta värdet är 82 mA vid 500 Hz. Mätningarna ger en uppskattning av resonansfrekvensen.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 500 Hz.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vid resonans är strömmen störst</p><p>Spolens och kondensatorns reaktanser tar ut varandra, så impedansen är som minst.</p></li><li><p class=\"facit-rubrik\">Läs av tabellen</p><p>Den största strömmen är 82 mA, och den mäts vid 500 Hz.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Resonansfrekvensen är cirka 500 Hz.</p></div>",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 500,
@@ -71475,7 +71519,7 @@ window.BANK2 = [
   "självrättning": true,
   "t": "<p>Ett oscilloskop visar spänningen över kondensatorn i en fritt svängande LC-krets. Spänningen når en positiv topp vid 0,40 ms. Nästa topp, som är negativ, kommer vid 0,90 ms. Vilken frekvens svänger kretsen med?</p>",
   "ledtrad": "<p>Hur stor del av en period är det från en positiv topp till nästa negativa?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från positiv till negativ topp</p><p>Tidsskillnaden är 0,90 − 0,40 = 0,50 ms. Den motsvarar en halv period.</p></li><li><p class=\"facit-rubrik\">Använd \\(f=1/T\\)</p><p>En hel period är 1,0 ms. Frekvensen är 1/(0,0010 s) = 1 000 Hz = 1,0 kHz.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 1,0 kHz.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från en positiv topp till nästa negativa är det en halv period</p><div class=\"facit-matte\">\\[\\frac T2=0{,}90-0{,}40=0{,}50\\ \\mathrm{ms}\\]</div><div class=\"facit-matte\">\\[T=1{,}0\\ \\mathrm{ms}\\]</div></li><li><p class=\"facit-rubrik\">Frekvens: \\(f=\\dfrac1T\\)</p><div class=\"facit-matte\">\\[f=\\frac{1}{1{,}0\\cdot10^{-3}}=1{,}0\\cdot10^3\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kretsen svänger med frekvensen 1,0 kHz.</p></div>",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 1,
@@ -71501,7 +71545,7 @@ window.BANK2 = [
   "självrättning": true,
   "t": "<p>En radiomottagare har en fast spole och en kondensator som kan ställas in steglöst mellan 40 och 160 pF. När kapacitansen är 160 pF är resonansfrekvensen 0,80 MHz. Vilken av stationerna i listan kan mottagaren ställas in på?</p>",
   "ledtrad": "<p>Vid vilken kapacitans är resonansfrekvensen högst? Hur ändras frekvensen när kapacitansen blir en fjärdedel?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bandets nedre gräns</p><p>Resonansfrekvensen f = 1/(2π√(LC)) är lägst vid störst kapacitans. Den nedre gränsen är alltså 0,80 MHz.</p></li><li><p class=\"facit-rubrik\">Bandets övre gräns</p><p>När kapacitansen minskar från 160 till 40 pF blir frekvensen dubbelt så stor. Intervallet sträcker sig till 1,60 MHz. Av alternativen ligger bara 1,20 MHz i intervallet.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> Stationen på 1,20 MHz.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Resonansfrekvens: \\(f_0=\\dfrac{1}{2\\pi\\sqrt{LC}}\\)</p><p>Den största kapacitansen ger den lägsta frekvensen, alltså 0,80 MHz.</p></li><li><p class=\"facit-rubrik\">Den högsta frekvensen</p><p>När kapacitansen minskar från 160 pF till 40 pF blir den en fjärdedel så stor. Då blir \\(\\sqrt{LC}\\) hälften så stor och frekvensen dubbelt så hög.</p><div class=\"facit-matte\">\\[f=2\\cdot0{,}80=1{,}60\\ \\mathrm{MHz}\\]</div><p>Av stationerna är det bara den på 1,20 MHz som ligger mellan 0,80 MHz och 1,60 MHz.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Mottagaren kan ställas in på stationen på 1,20 MHz.</p></div>",
   "svarstyp": "alternativ",
   "rättSvar": null,
   "tolerans": null,
@@ -71543,7 +71587,7 @@ window.BANK2 = [
   "självrättning": true,
   "t": "<p>I en ideal LC-krets växlar energin mellan kondensatorn och spolen. Vid ett visst ögonblick finns 36 % av kretsens totala energi i kondensatorn. Hur många procent av strömmens toppvärde är strömmens belopp då?</p>",
   "ledtrad": "<p>Hur stor del av energin finns i spolen? Hur beror spolens energi på strömmen?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin i spolen</p><p>I spolen finns då 64 % av den totala energin. Vid strömmens toppvärde finns hela energin i spolen.</p></li><li><p class=\"facit-rubrik\">Jämför strömmarna</p><p>Spolens energi är LI²/2. Därför är (I/I<sub>max</sub>)² = 0,64. Beloppet är √0,64 = 0,80 av toppvärdet.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 80 %.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Spolens del av energin</p><p>Kondensatorn har 36 % av energin, så spolen har 64 %. När strömmen är som störst har spolen all energi.</p></li><li><p class=\"facit-rubrik\">Energin i en spole: \\(E=\\dfrac{LI^2}{2}\\)</p><p>Energin är proportionell mot strömmen i kvadrat.</p><div class=\"facit-matte\">\\[\\left(\\frac{I}{I_{\\text{max}}}\\right)^2=0{,}64\\]</div><div class=\"facit-matte\">\\[\\frac{I}{I_{\\text{max}}}=\\sqrt{0{,}64}=0{,}80\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Strömmens belopp är 80 % av toppvärdet.</p></div>",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 80,
@@ -71569,7 +71613,7 @@ window.BANK2 = [
   "självrättning": true,
   "t": "<p>Vid resonans i en seriekrets är frekvensen 400 Hz. Kondensatorns reaktans är då 50 Ω. Vilken induktans har spolen?</p>",
   "ledtrad": "<p>Vilken reaktans måste spolen ha vid resonans?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Reaktanserna vid resonans</p><p>Spolens reaktans är lika stor som kondensatorns, alltså 50 Ω.</p></li><li><p class=\"facit-rubrik\">Lös ut L ur X<sub>L</sub> = 2πfL</p><p>L = 50/(2π · 400) H ≈ 0,0199 H. Med två värdesiffror är det 2,0 · 10¹ mH.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 20 mH.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vid resonans är reaktanserna lika stora: \\(X_L=X_C\\)</p><div class=\"facit-matte\">\\[X_L=50\\ \\Omega\\]</div></li><li><p class=\"facit-rubrik\">Induktiv reaktans: \\(X_L=2\\pi fL\\), lös ut \\(L\\)</p><div class=\"facit-matte\">\\[L=\\frac{X_L}{2\\pi f}=\\frac{50}{2\\pi\\cdot400}\\approx0{,}020\\ \\mathrm H\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Spolens induktans är 20 mH.</p></div>",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 19.89436788648692,
@@ -71595,7 +71639,7 @@ window.BANK2 = [
   "självrättning": true,
   "t": "<p>I två försök har neutronerna de Broglie-våglängderna 0,12 nm och 0,18 nm. Hur många gånger så stor är rörelseenergin i det första försöket som i det andra? Räkna med icke-relativistiska farter.</p>",
   "ledtrad": "<p>Hur beror energin på rörelsemängden när massan är densamma?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför rörelsemängderna med λ = h/p</p><p>Den kortare våglängden hör till den större rörelsemängden. Kvoten p₁/p₂ är 0,18/0,12 = 1,5.</p></li><li><p class=\"facit-rubrik\">Använd E = p²/(2m)</p><p>Partiklarna har samma massa. Energikvoten är därför 1,5² = 2,25.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> Cirka 2,3 gånger.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">de Broglie-våglängden: \\(\\lambda=\\dfrac hp\\)</p><p>Rörelsemängden är omvänt proportionell mot våglängden.</p><div class=\"facit-matte\">\\[\\frac{p_1}{p_2}=\\frac{\\lambda_2}{\\lambda_1}=\\frac{0{,}18}{0{,}12}=1{,}5\\]</div></li><li><p class=\"facit-rubrik\">Rörelseenergin uttryckt i rörelsemängden: \\(E_k=\\dfrac{p^2}{2m}\\)</p><p>Neutronerna har samma massa i båda försöken.</p><div class=\"facit-matte\">\\[\\frac{E_1}{E_2}=1{,}5^2=2{,}25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Rörelseenergin är cirka 2,3 gånger så stor i det första försöket.</p></div>",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 2.25,
@@ -71620,7 +71664,7 @@ window.BANK2 = [
   "självrättning": true,
   "t": "<p>Ett instrument registrerar en partikelstråle endast om partiklarnas de Broglie-våglängd är minst 0,20 nm. Vid farten 600 m/s har partiklarna våglängden 0,15 nm. Hur mycket måste farten minst sänkas för att samma sorts partiklar ska kunna registreras? Räkna med icke-relativistiska farter.</p>",
   "ledtrad": "<p>Vad händer med våglängden när farten minskar? Vilken fart ger precis gränsvärdet 0,20 nm?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sök den högsta fart som klarar gränsen</p><p>För samma partikelmassa är λv = h/m konstant. Vid gränsen är farten 600 · 0,15/0,20 = 450 m/s.</p></li><li><p class=\"facit-rubrik\">Beräkna sänkningen</p><p>Farten måste sänkas med minst 600 − 450 = 150 m/s.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 150 m/s.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">de Broglie-våglängden: \\(\\lambda=\\dfrac{h}{mv}\\)</p><p>Partiklarnas massa är densamma, så produkten \\(\\lambda v\\) är konstant.</p><div class=\"facit-matte\">\\[v=\\frac{600\\cdot0{,}15}{0{,}20}=450\\ \\mathrm{m/s}\\]</div><p>En lägre fart ger en längre våglängd. Farten får alltså vara högst 450 m/s.</p></li><li><p class=\"facit-rubrik\">Hur mycket farten måste sänkas</p><div class=\"facit-matte\">\\[600-450=150\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Farten måste sänkas med minst 150 m/s.</p></div>",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 150,
@@ -71646,7 +71690,7 @@ window.BANK2 = [
   "självrättning": true,
   "t": "<p>I ett försök med elektrondiffraktion är radien hos en viss ring på skärmen proportionell mot elektronernas de Broglie-våglängd. Elektronerna accelereras från vila. Först är ringens radie 18 mm. Vilken av ändringarna skulle minska radien till 9 mm om försöksuppställningen i övrigt är oförändrad? Räkna med icke-relativistiska farter.</p>",
   "ledtrad": "<p>Hur mycket ska våglängden ändras? Hur ändras då rörelsemängden, och hur hör den ihop med spänningen?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Halvera ringens radie</p><p>Då måste även våglängden halveras. Sambandet λ = h/p ger att elektronernas rörelsemängd behöver fördubblas.</p></li><li><p class=\"facit-rubrik\">Koppla rörelsemängden till spänningen</p><p>Rörelseenergin p²/(2m) måste fyrdubblas. Den energi elektronen får är eU, så accelerationsspänningen måste fyrdubblas.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> Fyrdubbla accelerationsspänningen.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ringens radie är proportionell mot våglängden</p><p>Radien ska halveras, från 18 mm till 9 mm. Då måste också våglängden halveras.</p></li><li><p class=\"facit-rubrik\">de Broglie-våglängden: \\(\\lambda=\\dfrac hp\\)</p><p>Halva våglängden kräver dubbelt så stor rörelsemängd.</p></li><li><p class=\"facit-rubrik\">Accelerationsspänningen ger rörelseenergin: \\(eU=\\dfrac{p^2}{2m}\\)</p><p>När rörelsemängden fördubblas blir rörelseenergin fyra gånger så stor. Det kräver fyra gånger så hög spänning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Accelerationsspänningen ska fyrdubblas.</p></div>",
   "svarstyp": "alternativ",
   "rättSvar": null,
   "tolerans": null,
@@ -71921,7 +71965,7 @@ window.BANK2 = [
   "självrättning": true,
   "t": "<p>En galax ligger 40 Mpc bort. Hubblekonstanten är 70 km/(s·Mpc). Galaxens uppmätta hastighet bort från oss är 2 500 km/s. Vilken hastighet längs siktlinjen har galaxen utöver den som Hubbles lag ger?</p>",
   "ledtrad": "<p>Vilken hastighet ger expansionen på det avståndet? Vad är det då som ger resten av den uppmätta hastigheten?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna expansionens bidrag</p><p>Enligt v = H₀d ger expansionen 70 · 40 = 2 800 km/s bort från oss.</p></li><li><p class=\"facit-rubrik\">Jämför med mätningen</p><p>Det extra bidraget är 2 500 − 2 800 = −300 km/s. Galaxens egenrörelse har alltså en komponent mot oss även om den totalt avlägsnar sig.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> −300 km/s.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hubbles lag: \\(v=H_0d\\)</p><div class=\"facit-matte\">\\[v=70\\cdot40=2\\,800\\ \\mathrm{km/s}\\]</div><p>Så snabbt skulle galaxen röra sig bort från oss om bara expansionen påverkade den.</p></li><li><p class=\"facit-rubrik\">Skillnaden mot den uppmätta hastigheten</p><div class=\"facit-matte\">\\[2\\,500-2\\,800=-300\\ \\mathrm{km/s}\\]</div><p>Minustecknet betyder att galaxens egen rörelse är riktad mot oss.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> −300 km/s, alltså 300 km/s mot oss.</p></div>",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": -300,
@@ -71949,7 +71993,7 @@ window.BANK2 = [
   "självrättning": true,
   "t": "<p>Två spektrallinjer från samma galax har våglängderna 400 och 600 nm i laboratoriet. I galaxens spektrum ligger den kortare linjen vid 420 nm. Vid vilken våglängd ska astronomen leta efter den andra linjen om båda påverkas av samma kosmologiska rödförskjutning?</p>",
   "ledtrad": "<p>Vad är gemensamt för linjerna när rymden har utvidgats lika mycket för båda?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm hur mycket ljuset har sträckts ut</p><p>Kvoten mellan observerad våglängd och laboratorievåglängd är 420/400 = 1,05 för den första linjen.</p></li><li><p class=\"facit-rubrik\">Använd samma faktor</p><p>Den andra linjen ska ligga vid 1,05 · 600 = 630 nm. Förskjutningen i nanometer blir olika för de två linjerna.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 630 nm.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kosmologisk rödförskjutning: alla våglängder sträcks ut med samma faktor</p><div class=\"facit-matte\">\\[\\frac{420}{400}=1{,}05\\]</div></li><li><p class=\"facit-rubrik\">Den andra linjens våglängd</p><div class=\"facit-matte\">\\[\\lambda=1{,}05\\cdot600=630\\ \\mathrm{nm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den andra linjen ska ligga vid 630 nm.</p></div>",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 630,
@@ -71975,7 +72019,7 @@ window.BANK2 = [
   "självrättning": true,
   "t": "<p>Två galaxer följer universums expansion. Tabellen visar avståndet i Mpc i två modeller. Mätningarna 1, 2 och 3 görs med lika långa tidsintervall.</p><table class=\"data\"><thead><tr><th scope=\"col\">Modell</th><th scope=\"col\">1</th><th scope=\"col\">2</th><th scope=\"col\">3</th></tr></thead><tbody><tr><td>A</td><td>40</td><td>48</td><td>54</td></tr><tr><td>B</td><td>40</td><td>46</td><td>54</td></tr></tbody></table><p>Jämför de två tidsintervallen. Hur ändras medelhastigheten i varje modell?</p>",
   "ledtrad": "<p>Hur mycket ändras avståndet under det första intervallet, och under det andra? Vad säger det om expansionstakten?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför avståndsökningen under lika lång tid</p><p>I modell A ökar avståndet först med 8 Mpc och sedan med 6 Mpc. I B ökar det först med 6 Mpc och sedan med 8 Mpc.</p></li><li><p class=\"facit-rubrik\">Tolka ändringen i medelhastighet</p><p>Båda avstånden fortsätter att öka. Ökningen per tidsintervall avtar i A och tilltar i B.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> Expansionens medelhastighet mellan galaxerna minskar i A och ökar i B.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hur mycket avståndet ökar i modell A</p><p>Först ökar det med 8 Mpc och sedan med 6 Mpc.</p></li><li><p class=\"facit-rubrik\">Hur mycket avståndet ökar i modell B</p><p>Först ökar det med 6 Mpc och sedan med 8 Mpc.</p></li><li><p class=\"facit-rubrik\">Tidsintervallen är lika långa</p><p>En mindre ökning på samma tid betyder lägre medelhastighet. En större ökning betyder högre.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Medelhastigheten minskar i modell A och ökar i modell B.</p></div>",
   "svarstyp": "alternativ",
   "rättSvar": null,
   "tolerans": null,
@@ -72586,7 +72630,7 @@ window.BANK2 = [
   "självrättning": true,
   "t": "<p>En ljuspuls går genom 12 m glasfiber. En annan puls går samtidigt lika långt i vakuum. I fibern färdas pulsen med hastigheten 2,0 · 10⁸ m/s. Hur många nanosekunder senare kommer pulsen i fibern fram?</p>",
   "ledtrad": "<p>Hur lång tid tar det för ljuset i fibern, och hur lång tid tar det i vakuum?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna gångtiderna</p><p>I fibern tar det 12/(2,0 · 10⁸) s = 60 ns. I vakuum blir tiden cirka 12/(3,0 · 10⁸) s = 40 ns.</p></li><li><p class=\"facit-rubrik\">Jämför ankomsttiderna</p><p>Pulsen i fibern behöver cirka 60 − 40 = 20 ns längre tid.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> Cirka 20 ns.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tiden för varje puls: \\(t=\\dfrac sv\\)</p><div class=\"facit-matte\">\\[t_{\\text{fiber}}=\\frac{12}{2{,}0\\cdot10^8}=6{,}0\\cdot10^{-8}\\ \\mathrm s=60\\ \\mathrm{ns}\\]</div><div class=\"facit-matte\">\\[t_{\\text{vakuum}}=\\frac{12}{3{,}00\\cdot10^8}=4{,}0\\cdot10^{-8}\\ \\mathrm s=40\\ \\mathrm{ns}\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden i tid</p><div class=\"facit-matte\">\\[60-40=20\\ \\mathrm{ns}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Pulsen i fibern kommer fram cirka 20 ns senare.</p></div>",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 19.972308576221753,
@@ -72612,7 +72656,7 @@ window.BANK2 = [
   "självrättning": true,
   "t": "<p>En ljuskälla sänder samtidigt ut ljus med frekvenserna 500 THz och 600 THz. Ljuset passerar ett filter som bara släpper igenom våglängder mellan 550 och 650 nm i luft. Vilken del av ljuset kommer igenom? Räkna med ljusets hastighet i vakuum.</p>",
   "ledtrad": "<p>Vilka våglängder motsvarar de två frekvenserna? Vilka av dem ligger inom filtrets område?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Översätt frekvens till våglängd</p><p>Med λ = c/f blir våglängden cirka 600 nm för 500 THz och cirka 500 nm för 600 THz.</p></li><li><p class=\"facit-rubrik\">Jämför med filtrets intervall</p><p>600 nm ligger mellan 550 och 650 nm. Det ljuset har frekvensen 500 THz. Det andra ljuset stoppas.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> Bara ljuset med frekvensen 500 THz.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från frekvens till våglängd: \\(\\lambda=\\dfrac cf\\)</p><div class=\"facit-matte\">\\[\\lambda_1=\\frac{3{,}00\\cdot10^8}{500\\cdot10^{12}}=6{,}00\\cdot10^{-7}\\ \\mathrm m=600\\ \\mathrm{nm}\\]</div><div class=\"facit-matte\">\\[\\lambda_2=\\frac{3{,}00\\cdot10^8}{600\\cdot10^{12}}=5{,}00\\cdot10^{-7}\\ \\mathrm m=500\\ \\mathrm{nm}\\]</div></li><li><p class=\"facit-rubrik\">Jämför med filtret</p><p>Filtret släpper igenom våglängder mellan 550 nm och 650 nm. Där ligger 600 nm men inte 500 nm.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bara ljuset med frekvensen 500 THz kommer igenom.</p></div>",
   "svarstyp": "alternativ",
   "rättSvar": null,
   "tolerans": null,
@@ -72658,7 +72702,7 @@ window.BANK2 = [
   "självrättning": true,
   "t": "<p>En radiosändare skickar en kort signal som innehåller 240 hela svängningar. Signalens våglängd i luft är 1,25 m. Hur lång tid tar det från det att signalens början når en mottagare tills dess slut når samma mottagare?</p>",
   "ledtrad": "<p>Hur lång är hela signalen när den innehåller 240 våglängder? Hur fort rör den sig?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm signalens längd i rummet</p><p>240 våglängder upptar 240 · 1,25 = 300 m längs färdvägen.</p></li><li><p class=\"facit-rubrik\">Räkna om längden till en tid</p><p>I luft är vågens hastighet cirka 3,00 · 10⁸ m/s. Tiden för 300 m att passera mottagaren är cirka 1,00 · 10⁻⁶ s = 1,00 μs.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> Cirka 1,00 μs.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Signalens längd är antalet svängningar gånger våglängden</p><div class=\"facit-matte\">\\[s=240\\cdot1{,}25=300\\ \\mathrm m\\]</div></li><li><p class=\"facit-rubrik\">Tiden det tar för hela signalen att passera: \\(t=\\dfrac sc\\)</p><div class=\"facit-matte\">\\[t=\\frac{300}{3{,}00\\cdot10^8}=1{,}00\\cdot10^{-6}\\ \\mathrm s\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det tar cirka 1,00 μs.</p></div>",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 1.000692285594456,
@@ -72684,7 +72728,7 @@ window.BANK2 = [
   "självrättning": true,
   "t": "<p>Två lasrar ger lika stor effekt i smala ljusstrålar. Den ena har våglängden 450 nm och den andra 675 nm. Under en kort tid sänder den första ut 8,0 miljarder fotoner. Hur många miljarder fotoner sänder den andra ut under lika lång tid?</p>",
   "ledtrad": "<p>Hur stor energi har en foton i var och en av strålarna? Vad är lika för de två lasrarna?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför energin</p><p>Lika effekt under lika lång tid ger lika stor total energi. Energin per foton är hc/λ, så en foton vid 675 nm har 450/675 = 2/3 så mycket energi som en vid 450 nm.</p></li><li><p class=\"facit-rubrik\">Jämför antalet fotoner</p><p>Den andra lasern behöver då sända 3/2 så många fotoner. Det blir 8,0 · 3/2 = 12 miljarder.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 12 miljarder fotoner.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\dfrac{hc}{\\lambda}\\)</p><p>Energin är omvänt proportionell mot våglängden.</p><div class=\"facit-matte\">\\[\\frac{E_{675}}{E_{450}}=\\frac{450}{675}=\\frac23\\]</div></li><li><p class=\"facit-rubrik\">Lasrarna sänder ut lika mycket energi på samma tid</p><p>Fotonerna i den andra strålen har två tredjedelar så mycket energi var. Därför behövs \\(\\dfrac32\\) gånger så många.</p><div class=\"facit-matte\">\\[8{,}0\\cdot\\frac32=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den andra lasern sänder ut 12 miljarder fotoner.</p></div>",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 12,

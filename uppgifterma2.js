@@ -61381,7 +61381,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Bestäm summan av rötterna till ekvationen \\(x^2-13x+5=0\\) utan att lösa den.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rötternas summa och produkt: \\(x_1+x_2=-p\\) och \\(x_1\\cdot x_2=q\\)</p><p>Här är \\(p=-13\\) och \\(q=5\\).</p></li><li><p class=\"facit-rubrik\">Summan är \\(-p\\)</p><div class=\"facit-matte\">\\[x_1+x_2=-(-13)=13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Summan av rötterna är 13.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rötternas summa: \\(x_1+x_2=-p\\)</p><p>Ekvationen står på formen \\(x^2+px+q=0\\) med \\(p=-13\\).</p></li><li><p class=\"facit-rubrik\">Byt tecken på \\(p\\)</p><div class=\"facit-matte\">\\[x_1+x_2=-(-13)=13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Summan av rötterna är 13.</p></div>",
     "familj": "Rötternas summa och produkt",
     "formaga": [
       "procedur"
@@ -61397,7 +61397,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 1,
     "spel": true,
     "ledtrad": "<p>Ekvationen står på formen \\(x^2+px+q=0\\). Vilket värde har \\(p\\), och hur hänger det ihop med summan?</p>",
-    "tillagd": "ma2 samband rötter 2026-12-08"
+    "tillagd": "ma2 samband rötter 2026-12-08",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1359",
@@ -61410,7 +61411,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ekvationen \\(x^2+4x-21=0\\) har två rötter.</p><p>Bestäm rötternas produkt utan att lösa ekvationen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rötternas summa och produkt: \\(x_1+x_2=-p\\) och \\(x_1\\cdot x_2=q\\)</p><p>Här är \\(q=-21\\).</p></li><li><p class=\"facit-rubrik\">Produkten är \\(q\\)</p><div class=\"facit-matte\">\\[x_1\\cdot x_2=-21\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><p>Rötterna är \\(-7\\) och \\(3\\), och \\(-7\\cdot3=-21\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Produkten är \\(-21\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rötternas produkt: \\(x_1\\cdot x_2=q\\)</p><p>Här är \\(q=-21\\).</p><div class=\"facit-matte\">\\[x_1\\cdot x_2=-21\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: \\(x^2+4x-21=(x+7)(x-3)\\)</p><div class=\"facit-matte\">\\[(-7)\\cdot3=-21\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Produkten är \\(-21\\).</p></div>",
     "familj": "Rötternas summa och produkt",
     "formaga": [
       "procedur"
@@ -61426,7 +61427,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 1,
     "spel": true,
     "ledtrad": "<p>Produkten av rötterna är konstanttermen \\(q\\) när ekvationen står på formen \\(x^2+px+q=0\\).</p>",
-    "tillagd": "ma2 samband rötter 2026-12-08"
+    "tillagd": "ma2 samband rötter 2026-12-08",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1360",
@@ -61439,7 +61441,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vilken ekvation har två rötter med summan 6 och produkten \\(-7\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rötternas summa och produkt: \\(x_1+x_2=-p\\) och \\(x_1\\cdot x_2=q\\)</p><p>Summan 6 ger \\(-p=6\\), det vill säga \\(p=-6\\). Produkten ger \\(q=-7\\).</p></li><li><p class=\"facit-rubrik\">Ekvationen blir \\(x^2-6x-7=0\\)</p><p>Rötterna är \\(7\\) och \\(-1\\): \\(7+(-1)=6\\) och \\(7\\cdot(-1)=-7\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2-6x-7=0\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Summan 6 är \\(-p\\)</p><div class=\"facit-matte\">\\[-p=6\\]</div><div class=\"facit-matte\">\\[p=-6\\]</div></li><li><p class=\"facit-rubrik\">Produkten \\(-7\\) är \\(q\\)</p><div class=\"facit-matte\">\\[q=-7\\]</div><p>Ekvationen blir \\(x^2-6x-7=0\\).</p></li><li><p class=\"facit-rubrik\">Kontroll med rötterna 7 och \\(-1\\)</p><div class=\"facit-matte\">\\[7+(-1)=6\\]</div><div class=\"facit-matte\">\\[7\\cdot(-1)=-7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2-6x-7=0\\)</p></div>",
     "familj": "Rötternas summa och produkt",
     "formaga": [
       "begrepp"
@@ -61476,7 +61478,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 1,
     "spel": true,
     "ledtrad": "<p>Summan av rötterna är \\(-p\\) och produkten är \\(q\\). Se upp med tecknet på \\(p\\).</p>",
-    "tillagd": "ma2 samband rötter 2026-12-08"
+    "tillagd": "ma2 samband rötter 2026-12-08",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1361",
@@ -61489,7 +61492,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ekvationen \\(x^2+px+q=0\\) har rötterna 4 och 7.</p><p>Bestäm \\(p\\) och \\(q\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rötternas summa och produkt: \\(x_1+x_2=-p\\) och \\(x_1\\cdot x_2=q\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x_1+x_2=4+7=11\\quad\\Rightarrow\\quad p=-11\\\\&x_1\\cdot x_2=4\\cdot7=28\\quad\\Rightarrow\\quad q=28\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med faktorerna \\((x-4)(x-7)\\)</p><div class=\"facit-matte\">\\[(x-4)(x-7)=x^2-7x-4x+28=x^2-11x+28\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p=-11\\) och \\(q=28\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rötternas summa \\(4+7=11\\) är \\(-p\\)</p><div class=\"facit-matte\">\\[p=-11\\]</div></li><li><p class=\"facit-rubrik\">Rötternas produkt \\(4\\cdot7=28\\) är \\(q\\)</p><div class=\"facit-matte\">\\[q=28\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera ut \\((x-4)(x-7)\\)</p><div class=\"facit-matte\">\\[x^2-7x-4x+28\\]</div><div class=\"facit-matte\">\\[=x^2-11x+28\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p=-11\\) och \\(q=28\\).</p></div>",
     "familj": "Från rötter till ekvation",
     "formaga": [
       "procedur"
@@ -61520,7 +61523,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "p",
       "q"
     ],
-    "antalSvar": 2
+    "antalSvar": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1362",
@@ -61533,7 +61537,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En andragradsekvation har rötterna \\(-3\\) och \\(-6\\).</p><p>Skriv ekvationen på formen \\(x^2+px+q=0\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje rot \\(r\\) ger en faktor \\(x-r\\)</p><p>\\(x=-3\\) ger faktorn \\(x+3\\) och \\(x=-6\\) ger faktorn \\(x+6\\).</p></li><li><p class=\"facit-rubrik\">Multiplicera faktorerna</p><div class=\"facit-matte\">\\[\\begin{aligned}&(x+3)(x+6)=0\\\\&x^2+6x+3x+18=0\\\\&x^2+9x+18=0\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2+9x+18=0\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Roten \\(-3\\) ger faktorn \\(x+3\\) och roten \\(-6\\) faktorn \\(x+6\\)</p><div class=\"facit-matte\">\\[(x+3)(x+6)=0\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera ut \\((x+3)(x+6)\\)</p><div class=\"facit-matte\">\\[x^2+6x+3x+18=0\\]</div><div class=\"facit-matte\">\\[x^2+9x+18=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2+9x+18=0\\)</p></div>",
     "familj": "Från rötter till ekvation",
     "formaga": [
       "procedur"
@@ -61550,7 +61554,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "spel": true,
     "ledtrad": "<p>Roten \\(-3\\) ger faktorn \\(x+3\\). Multiplicera ihop de två faktorerna.</p>",
     "tillagd": "ma2 samband rötter 2026-12-08",
-    "kgInstruktion": "Svara på formen \\(x^2+px+q=0\\), till exempel x^2-3x+2=0."
+    "kgInstruktion": "Svara på formen \\(x^2+px+q=0\\), till exempel x^2-3x+2=0.",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1363",
@@ -61563,7 +61568,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En andragradsekvation har rötterna \\(5\\) och \\(-5\\).</p><p>Skriv ekvationen på formen \\(x^2+px+q=0\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rötternas summa och produkt: \\(x_1+x_2=-p\\) och \\(x_1\\cdot x_2=q\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x_1+x_2=5+(-5)=0\\quad\\Rightarrow\\quad p=0\\\\&x_1\\cdot x_2=5\\cdot(-5)=-25\\quad\\Rightarrow\\quad q=-25\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Ekvationen saknar \\(x\\)-term</p><div class=\"facit-matte\">\\[x^2-25=0\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med konjugatregeln</p><div class=\"facit-matte\">\\[(x+5)(x-5)=x^2-25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2-25=0\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rötternas summa \\(5+(-5)=0\\) ger \\(p=0\\)</p><p>Ekvationen saknar \\(x\\)-term.</p></li><li><p class=\"facit-rubrik\">Rötternas produkt \\(5\\cdot(-5)\\) är \\(q\\)</p><div class=\"facit-matte\">\\[q=-25\\]</div><div class=\"facit-matte\">\\[x^2-25=0\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med konjugatregeln: \\((x+5)(x-5)=x^2-25\\)</p><p>Faktorerna blir 0 för \\(x=-5\\) respektive \\(x=5\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2-25=0\\)</p></div>",
     "familj": "Från rötter till ekvation",
     "formaga": [
       "procedur"
@@ -61580,7 +61585,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "spel": true,
     "ledtrad": "<p>Vad blir summan av rötterna? Då vet du hur stor \\(x\\)-termen är.</p>",
     "tillagd": "ma2 samband rötter 2026-12-08",
-    "kgInstruktion": "Svara på formen \\(x^2+px+q=0\\), till exempel x^2-3x+2=0."
+    "kgInstruktion": "Svara på formen \\(x^2+px+q=0\\), till exempel x^2-3x+2=0.",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1364",
@@ -61593,7 +61599,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Figuren visar grafen till \\(y=x^2+px+q\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 290\" width=\"380\" height=\"290\" role=\"img\" aria-label=\"Grafen till y = x² + px + q, en parabel som skär x-axeln där x = −4 och x = 1\" style=\"max-width:100%;height:auto\"><title>Grafen till y = x² + px + q, en parabel som skär x-axeln där x = −4 och x = 1</title><rect width=\"380\" height=\"290\" fill=\"#fff\"/><line x1=\"69.1\" y1=\"250.0\" x2=\"69.1\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"107.7\" y1=\"250.0\" x2=\"107.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"146.2\" y1=\"250.0\" x2=\"146.2\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"184.7\" y1=\"250.0\" x2=\"184.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"223.3\" y1=\"250.0\" x2=\"223.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"261.8\" y1=\"250.0\" x2=\"261.8\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"300.3\" y1=\"250.0\" x2=\"300.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"338.9\" y1=\"250.0\" x2=\"338.9\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"230.7\" x2=\"362.0\" y2=\"230.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"192.0\" x2=\"362.0\" y2=\"192.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"153.3\" x2=\"362.0\" y2=\"153.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"114.7\" x2=\"362.0\" y2=\"114.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"76.0\" x2=\"362.0\" y2=\"76.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"37.3\" x2=\"362.0\" y2=\"37.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"114.7\" x2=\"363.0\" y2=\"114.7\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"372.0,114.7 363.0,118.7 363.0,110.6\" fill=\"#203746\"/><line x1=\"261.8\" y1=\"250.0\" x2=\"261.8\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"261.8,8.0 265.9,17.0 257.8,17.0\" fill=\"#203746\"/><line x1=\"69.1\" y1=\"110.7\" x2=\"69.1\" y2=\"118.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"69.1\" y=\"132.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−5</text><line x1=\"107.7\" y1=\"110.7\" x2=\"107.7\" y2=\"118.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"107.7\" y=\"132.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−4</text><line x1=\"146.2\" y1=\"110.7\" x2=\"146.2\" y2=\"118.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"146.2\" y=\"132.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−3</text><line x1=\"184.7\" y1=\"110.7\" x2=\"184.7\" y2=\"118.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"184.7\" y=\"132.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><line x1=\"223.3\" y1=\"110.7\" x2=\"223.3\" y2=\"118.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"223.3\" y=\"132.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><line x1=\"261.8\" y1=\"110.7\" x2=\"261.8\" y2=\"118.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"300.3\" y1=\"110.7\" x2=\"300.3\" y2=\"118.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"300.3\" y=\"132.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"338.9\" y1=\"110.7\" x2=\"338.9\" y2=\"118.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"338.9\" y=\"132.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"257.8\" y1=\"230.7\" x2=\"265.8\" y2=\"230.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"253.8\" y=\"235.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−6</text><line x1=\"257.8\" y1=\"192.0\" x2=\"265.8\" y2=\"192.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"253.8\" y=\"196.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−4</text><line x1=\"257.8\" y1=\"153.3\" x2=\"265.8\" y2=\"153.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"253.8\" y=\"157.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><line x1=\"257.8\" y1=\"114.7\" x2=\"265.8\" y2=\"114.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"257.8\" y1=\"76.0\" x2=\"265.8\" y2=\"76.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"253.8\" y=\"80.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"257.8\" y1=\"37.3\" x2=\"265.8\" y2=\"37.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"253.8\" y=\"41.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"370.0\" y=\"105.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"270.8\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><polyline points=\"75.9,21.8 77.1,25.8 78.3,29.8 79.5,33.8 80.7,37.7 82.0,41.6 83.2,45.5 84.4,49.3 85.6,53.1 86.8,56.8 88.1,60.5 89.3,64.2 90.5,67.8 91.7,71.4 93.0,75.0 94.2,78.5 95.4,81.9 96.6,85.4 97.8,88.8 99.1,92.1 100.3,95.4 101.5,98.7 102.7,101.9 103.9,105.1 105.2,108.3 106.4,111.4 107.6,114.5 108.8,117.5 110.0,120.6 111.3,123.5 112.5,126.4 113.7,129.3 114.9,132.2 116.1,135.0 117.4,137.8 118.6,140.5 119.8,143.2 121.0,145.9 122.2,148.5 123.5,151.1 124.7,153.6 125.9,156.1 127.1,158.6 128.3,161.0 129.6,163.4 130.8,165.7 132.0,168.0 133.2,170.3 134.4,172.5 135.7,174.7 136.9,176.9 138.1,179.0 139.3,181.0 140.5,183.1 141.8,185.1 143.0,187.0 144.2,189.0 145.4,190.8 146.6,192.7 147.9,194.5 149.1,196.2 150.3,198.0 151.5,199.7 152.7,201.3 154.0,202.9 155.2,204.5 156.4,206.0 157.6,207.5 158.8,209.0 160.1,210.4 161.3,211.8 162.5,213.1 163.7,214.4 164.9,215.6 166.2,216.9 167.4,218.1 168.6,219.2 169.8,220.3 171.1,221.4 172.3,222.4 173.5,223.4 174.7,224.3 175.9,225.2 177.2,226.1 178.4,227.0 179.6,227.7 180.8,228.5 182.0,229.2 183.3,229.9 184.5,230.5 185.7,231.1 186.9,231.7 188.1,232.2 189.4,232.7 190.6,233.2 191.8,233.6 193.0,233.9 194.2,234.3 195.5,234.6 196.7,234.8 197.9,235.0 199.1,235.2 200.3,235.3 201.6,235.4 202.8,235.5 204.0,235.5 205.2,235.5 206.4,235.4 207.7,235.3 208.9,235.2 210.1,235.0 211.3,234.8 212.5,234.6 213.8,234.3 215.0,233.9 216.2,233.6 217.4,233.2 218.6,232.7 219.9,232.2 221.1,231.7 222.3,231.1 223.5,230.5 224.7,229.9 226.0,229.2 227.2,228.5 228.4,227.7 229.6,227.0 230.8,226.1 232.1,225.2 233.3,224.3 234.5,223.4 235.7,222.4 236.9,221.4 238.2,220.3 239.4,219.2 240.6,218.1 241.8,216.9 243.1,215.6 244.3,214.4 245.5,213.1 246.7,211.8 247.9,210.4 249.2,209.0 250.4,207.5 251.6,206.0 252.8,204.5 254.0,202.9 255.3,201.3 256.5,199.7 257.7,198.0 258.9,196.2 260.1,194.5 261.4,192.7 262.6,190.8 263.8,189.0 265.0,187.0 266.2,185.1 267.5,183.1 268.7,181.0 269.9,179.0 271.1,176.9 272.3,174.7 273.6,172.5 274.8,170.3 276.0,168.0 277.2,165.7 278.4,163.4 279.7,161.0 280.9,158.6 282.1,156.1 283.3,153.6 284.5,151.1 285.8,148.5 287.0,145.9 288.2,143.2 289.4,140.5 290.6,137.8 291.9,135.0 293.1,132.2 294.3,129.3 295.5,126.4 296.7,123.5 298.0,120.6 299.2,117.5 300.4,114.5 301.6,111.4 302.8,108.3 304.1,105.1 305.3,101.9 306.5,98.7 307.7,95.4 308.9,92.1 310.2,88.8 311.4,85.4 312.6,81.9 313.8,78.5 315.0,75.0 316.3,71.4 317.5,67.8 318.7,64.2 319.9,60.5 321.2,56.8 322.4,53.1 323.6,49.3 324.8,45.5 326.0,41.6 327.3,37.7 328.5,33.8 329.7,29.8 330.9,25.8 332.1,21.8\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg></span><p>Bestäm \\(q\\) med hjälp av nollställena.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av nollställena</p><p>Grafen skär \\(x\\)-axeln där \\(x=-4\\) och \\(x=1\\).</p></li><li><p class=\"facit-rubrik\">Produkten av rötterna är \\(q\\)</p><div class=\"facit-matte\">\\[q=-4\\cdot1=-4\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><p>Grafen skär \\(y\\)-axeln där \\(y=-4\\), och det är \\(q\\) eftersom \\(y(0)=q\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(q=-4\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av nollställena: \\(x=-4\\) och \\(x=1\\)</p><p>Grafen skär \\(x\\)-axeln i de två punkterna.</p></li><li><p class=\"facit-rubrik\">Rötternas produkt är \\(q\\)</p><div class=\"facit-matte\">\\[q=(-4)\\cdot1=-4\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: grafen skär \\(y\\)-axeln i \\(y=q\\)</p><p>När \\(x=0\\) är \\(y=q\\), och grafen skär \\(y\\)-axeln i \\(-4\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(q=-4\\)</p></div>",
     "familj": "Rötter och koefficienter i grafer",
     "formaga": [
       "begrepp"
@@ -61609,7 +61615,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 1,
     "spel": true,
     "ledtrad": "<p>Läs av var grafen skär \\(x\\)-axeln. Vad blir produkten av de två talen?</p>",
-    "tillagd": "ma2 samband rötter 2026-12-08"
+    "tillagd": "ma2 samband rötter 2026-12-08",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1365",
@@ -61622,7 +61629,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ekvationen \\(x^2-21x+q=0\\) har roten \\(x=9\\).</p><p>Bestäm den andra roten med hjälp av rötternas summa.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rötternas summa och produkt: \\(x_1+x_2=-p\\) och \\(x_1\\cdot x_2=q\\)</p><div class=\"facit-matte\">\\[x_1+x_2=-(-21)=21\\]</div></li><li><p class=\"facit-rubrik\">Den andra roten</p><div class=\"facit-matte\">\\[\\begin{aligned}&9+x_2=21\\\\&x_2=12\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den andra roten är \\(x=12\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rötternas summa: \\(x_1+x_2=-p=21\\)</p><div class=\"facit-matte\">\\[9+x_2=21\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(x_2\\)</p><div class=\"facit-matte\">\\[x_2=21-9=12\\]</div><p>Kontroll: \\(q=9\\cdot12=108\\), och \\(9^2-21\\cdot9+108=81-189+108=0\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den andra roten är \\(x=12\\).</p></div>",
     "familj": "Rötternas summa och produkt",
     "formaga": [
       "procedur"
@@ -61638,7 +61645,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 1,
     "spel": true,
     "ledtrad": "<p>Summan av rötterna är \\(-p=21\\). Vad ska läggas till 9 för att få 21?</p>",
-    "tillagd": "ma2 samband rötter 2026-12-08"
+    "tillagd": "ma2 samband rötter 2026-12-08",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1366",
@@ -61651,7 +61659,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ekvationen \\(x^2+px+30=0\\) har roten \\(x=2\\).</p><p>Bestäm den andra roten med hjälp av rötternas produkt.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rötternas summa och produkt: \\(x_1+x_2=-p\\) och \\(x_1\\cdot x_2=q\\)</p><div class=\"facit-matte\">\\[x_1\\cdot x_2=30\\]</div></li><li><p class=\"facit-rubrik\">Den andra roten</p><div class=\"facit-matte\">\\[\\begin{aligned}&2\\cdot x_2=30\\\\&x_2=15\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den andra roten är \\(x=15\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rötternas produkt: \\(x_1\\cdot x_2=q=30\\)</p><div class=\"facit-matte\">\\[2\\cdot x_2=30\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(x_2\\)</p><div class=\"facit-matte\">\\[x_2=\\frac{30}{2}=15\\]</div><p>Kontroll: summan \\(2+15=17\\) ger \\(p=-17\\), och \\(2^2-17\\cdot2+30=0\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den andra roten är \\(x=15\\).</p></div>",
     "familj": "Rötternas summa och produkt",
     "formaga": [
       "procedur"
@@ -61667,7 +61675,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 1,
     "spel": true,
     "ledtrad": "<p>Produkten av rötterna är \\(q=30\\). Vilket tal gånger 2 blir 30?</p>",
-    "tillagd": "ma2 samband rötter 2026-12-08"
+    "tillagd": "ma2 samband rötter 2026-12-08",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1367",
@@ -61680,7 +61689,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ekvationen \\(x^2-8x+15=0\\) har rötterna \\(x_1=3\\) och \\(x_2=5\\).</p><table class=\"data\" style=\"width:100%;max-width:300px\"><thead><tr><th scope=\"col\" style=\"text-align:center\"></th><th scope=\"col\" style=\"text-align:center\">\\(x_1+x_2\\)</th><th scope=\"col\" style=\"text-align:center\">\\(x_1\\cdot x_2\\)</th></tr></thead><tbody><tr><td style=\"text-align:center;white-space:nowrap\">Värde</td><td style=\"text-align:center;white-space:nowrap\">?</td><td style=\"text-align:center;white-space:nowrap\">?</td></tr></tbody></table><p>Beräkna \\(x_1+x_2\\) och \\(x_1\\cdot x_2\\). Jämför med talen i ekvationen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna med rötterna</p><div class=\"facit-matte\">\\[\\begin{aligned}&x_1+x_2=3+5=8\\\\&x_1\\cdot x_2=3\\cdot5=15\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Rötternas summa och produkt: \\(x_1+x_2=-p\\) och \\(x_1\\cdot x_2=q\\)</p><p>I ekvationen är \\(p=-8\\) och \\(q=15\\). Summan är \\(-p=8\\) och produkten är \\(q=15\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x_1+x_2=8\\) och \\(x_1\\cdot x_2=15\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna med rötterna 3 och 5</p><div class=\"facit-matte\">\\[x_1+x_2=3+5=8\\]</div><div class=\"facit-matte\">\\[x_1\\cdot x_2=3\\cdot5=15\\]</div></li><li><p class=\"facit-rubrik\">Jämför med \\(p=-8\\) och \\(q=15\\)</p><p>Summan är \\(-p=8\\) och produkten är \\(q=15\\). Det stämmer med sambanden \\(x_1+x_2=-p\\) och \\(x_1\\cdot x_2=q\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x_1+x_2=8\\) och \\(x_1\\cdot x_2=15\\).</p></div>",
     "familj": "Rötternas summa och produkt",
     "formaga": [
       "begrepp"
@@ -61711,7 +61720,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "x₁ + x₂",
       "x₁ · x₂"
     ],
-    "antalSvar": 2
+    "antalSvar": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1368",
@@ -61724,7 +61734,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Figuren visar grafen till \\(y=x^2+px+q\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 290\" width=\"380\" height=\"290\" role=\"img\" aria-label=\"Grafen till y = x² + px + q, en parabel som skär x-axeln där x = 2 och x = 6\" style=\"max-width:100%;height:auto\"><title>Grafen till y = x² + px + q, en parabel som skär x-axeln där x = 2 och x = 6</title><rect width=\"380\" height=\"290\" fill=\"#fff\"/><line x1=\"66.6\" y1=\"250.0\" x2=\"66.6\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"101.0\" y1=\"250.0\" x2=\"101.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"135.3\" y1=\"250.0\" x2=\"135.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"169.7\" y1=\"250.0\" x2=\"169.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"204.0\" y1=\"250.0\" x2=\"204.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"238.3\" y1=\"250.0\" x2=\"238.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"272.7\" y1=\"250.0\" x2=\"272.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"307.0\" y1=\"250.0\" x2=\"307.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"341.4\" y1=\"250.0\" x2=\"341.4\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"228.9\" x2=\"362.0\" y2=\"228.9\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"186.7\" x2=\"362.0\" y2=\"186.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"144.5\" x2=\"362.0\" y2=\"144.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"102.4\" x2=\"362.0\" y2=\"102.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"60.2\" x2=\"362.0\" y2=\"60.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"18.0\" x2=\"362.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"144.5\" x2=\"363.0\" y2=\"144.5\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"372.0,144.5 363.0,148.6 363.0,140.5\" fill=\"#203746\"/><line x1=\"66.6\" y1=\"250.0\" x2=\"66.6\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"66.6,8.0 70.7,17.0 62.6,17.0\" fill=\"#203746\"/><line x1=\"66.6\" y1=\"140.5\" x2=\"66.6\" y2=\"148.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"101.0\" y1=\"140.5\" x2=\"101.0\" y2=\"148.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"101.0\" y=\"162.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"135.3\" y1=\"140.5\" x2=\"135.3\" y2=\"148.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"135.3\" y=\"162.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"169.7\" y1=\"140.5\" x2=\"169.7\" y2=\"148.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"169.7\" y=\"162.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><line x1=\"204.0\" y1=\"140.5\" x2=\"204.0\" y2=\"148.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"204.0\" y=\"162.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><line x1=\"238.3\" y1=\"140.5\" x2=\"238.3\" y2=\"148.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"238.3\" y=\"162.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><line x1=\"272.7\" y1=\"140.5\" x2=\"272.7\" y2=\"148.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"272.7\" y=\"162.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><line x1=\"307.0\" y1=\"140.5\" x2=\"307.0\" y2=\"148.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"307.0\" y=\"162.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">7</text><line x1=\"341.4\" y1=\"140.5\" x2=\"341.4\" y2=\"148.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"341.4\" y=\"162.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">8</text><line x1=\"62.6\" y1=\"228.9\" x2=\"70.6\" y2=\"228.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"58.6\" y=\"233.4\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−4</text><line x1=\"62.6\" y1=\"186.7\" x2=\"70.6\" y2=\"186.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"58.6\" y=\"191.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><line x1=\"62.6\" y1=\"144.5\" x2=\"70.6\" y2=\"144.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"62.6\" y1=\"102.4\" x2=\"70.6\" y2=\"102.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"58.6\" y=\"106.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"62.6\" y1=\"60.2\" x2=\"70.6\" y2=\"60.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"58.6\" y=\"64.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><line x1=\"62.6\" y1=\"18.0\" x2=\"70.6\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"58.6\" y=\"22.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><text x=\"370.0\" y=\"135.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"75.6\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><polyline points=\"96.1,20.7 97.0,24.1 97.9,27.5 98.8,30.9 99.7,34.3 100.6,37.7 101.5,41.0 102.4,44.2 103.3,47.5 104.2,50.7 105.1,53.9 106.0,57.1 106.9,60.2 107.8,63.3 108.7,66.4 109.6,69.5 110.5,72.5 111.4,75.5 112.3,78.4 113.2,81.4 114.1,84.3 115.0,87.2 115.9,90.0 116.8,92.8 117.7,95.6 118.6,98.4 119.5,101.1 120.4,103.8 121.3,106.5 122.2,109.2 123.1,111.8 124.0,114.4 124.9,116.9 125.8,119.4 126.6,121.9 127.5,124.4 128.4,126.9 129.3,129.3 130.2,131.7 131.1,134.0 132.0,136.4 132.9,138.7 133.8,140.9 134.7,143.2 135.6,145.4 136.5,147.6 137.4,149.7 138.3,151.8 139.2,153.9 140.1,156.0 141.0,158.0 141.9,160.1 142.8,162.0 143.7,164.0 144.6,165.9 145.5,167.8 146.4,169.7 147.3,171.5 148.2,173.3 149.1,175.1 150.0,176.8 150.9,178.6 151.8,180.3 152.7,181.9 153.6,183.6 154.5,185.2 155.4,186.7 156.3,188.3 157.2,189.8 158.1,191.3 159.0,192.8 159.9,194.2 160.8,195.6 161.7,197.0 162.6,198.3 163.5,199.6 164.4,200.9 165.3,202.2 166.2,203.4 167.1,204.6 168.0,205.8 168.9,206.9 169.8,208.0 170.7,209.1 171.6,210.2 172.5,211.2 173.4,212.2 174.3,213.2 175.2,214.1 176.1,215.0 177.0,215.9 177.9,216.7 178.8,217.6 179.7,218.4 180.6,219.1 181.5,219.9 182.4,220.6 183.3,221.3 184.2,221.9 185.1,222.5 186.0,223.1 186.9,223.7 187.8,224.2 188.7,224.7 189.6,225.2 190.5,225.7 191.4,226.1 192.3,226.5 193.2,226.8 194.1,227.2 195.0,227.5 195.9,227.7 196.8,228.0 197.7,228.2 198.6,228.4 199.5,228.5 200.4,228.7 201.3,228.8 202.2,228.9 203.1,228.9 204.0,228.9 204.9,228.9 205.8,228.9 206.7,228.8 207.6,228.7 208.5,228.5 209.4,228.4 210.3,228.2 211.2,228.0 212.1,227.7 213.0,227.5 213.9,227.2 214.8,226.8 215.7,226.5 216.6,226.1 217.5,225.7 218.4,225.2 219.3,224.7 220.2,224.2 221.1,223.7 222.0,223.1 222.9,222.5 223.8,221.9 224.7,221.3 225.6,220.6 226.5,219.9 227.4,219.1 228.3,218.4 229.2,217.6 230.1,216.7 231.0,215.9 231.9,215.0 232.8,214.1 233.7,213.2 234.6,212.2 235.5,211.2 236.4,210.2 237.3,209.1 238.2,208.0 239.1,206.9 240.0,205.8 240.9,204.6 241.8,203.4 242.7,202.2 243.6,200.9 244.5,199.6 245.4,198.3 246.3,197.0 247.2,195.6 248.1,194.2 249.0,192.8 249.9,191.3 250.8,189.8 251.7,188.3 252.6,186.7 253.5,185.2 254.4,183.6 255.3,181.9 256.2,180.3 257.1,178.6 258.0,176.8 258.9,175.1 259.8,173.3 260.7,171.5 261.6,169.7 262.5,167.8 263.4,165.9 264.3,164.0 265.2,162.0 266.1,160.1 267.0,158.0 267.9,156.0 268.8,153.9 269.7,151.8 270.6,149.7 271.5,147.6 272.4,145.4 273.3,143.2 274.2,140.9 275.1,138.7 276.0,136.4 276.9,134.0 277.8,131.7 278.7,129.3 279.6,126.9 280.5,124.4 281.4,121.9 282.2,119.4 283.1,116.9 284.0,114.4 284.9,111.8 285.8,109.2 286.7,106.5 287.6,103.8 288.5,101.1 289.4,98.4 290.3,95.6 291.2,92.8 292.1,90.0 293.0,87.2 293.9,84.3 294.8,81.4 295.7,78.4 296.6,75.5 297.5,72.5 298.4,69.5 299.3,66.4 300.2,63.3 301.1,60.2 302.0,57.1 302.9,53.9 303.8,50.7 304.7,47.5 305.6,44.2 306.5,41.0 307.4,37.7 308.3,34.3 309.2,30.9 310.1,27.5 311.0,24.1 311.9,20.7\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg></span><p>Bestäm \\(p\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av nollställena</p><p>Grafen skär \\(x\\)-axeln där \\(x=2\\) och \\(x=6\\).</p></li><li><p class=\"facit-rubrik\">Summan av rötterna är \\(-p\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&2+6=8\\\\&-p=8\\\\&p=-8\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p=-8\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av nollställena: \\(x=2\\) och \\(x=6\\)</p><p>Grafen skär \\(x\\)-axeln i de två punkterna.</p></li><li><p class=\"facit-rubrik\">Rötternas summa är \\(-p\\)</p><div class=\"facit-matte\">\\[-p=2+6=8\\]</div><div class=\"facit-matte\">\\[p=-8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p=-8\\)</p></div>",
     "familj": "Rötter och koefficienter i grafer",
     "formaga": [
       "begrepp"
@@ -61740,7 +61750,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 1,
     "spel": true,
     "ledtrad": "<p>Läs av nollställena och addera dem. Summan är lika med \\(-p\\), så tänk på tecknet.</p>",
-    "tillagd": "ma2 samband rötter 2026-12-08"
+    "tillagd": "ma2 samband rötter 2026-12-08",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1369",
@@ -61753,7 +61764,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vilken ekvation har rötterna \\(x=2\\) och \\(x=-9\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rötternas summa och produkt: \\(x_1+x_2=-p\\) och \\(x_1\\cdot x_2=q\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x_1+x_2=2+(-9)=-7\\quad\\Rightarrow\\quad p=7\\\\&x_1\\cdot x_2=2\\cdot(-9)=-18\\quad\\Rightarrow\\quad q=-18\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med faktorerna \\((x-2)(x+9)\\)</p><div class=\"facit-matte\">\\[(x-2)(x+9)=x^2+9x-2x-18=x^2+7x-18\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2+7x-18=0\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rötternas summa \\(2+(-9)=-7\\) är \\(-p\\)</p><div class=\"facit-matte\">\\[p=7\\]</div></li><li><p class=\"facit-rubrik\">Rötternas produkt \\(2\\cdot(-9)\\) är \\(q\\)</p><div class=\"facit-matte\">\\[q=-18\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera ut \\((x-2)(x+9)\\)</p><div class=\"facit-matte\">\\[x^2+9x-2x-18\\]</div><div class=\"facit-matte\">\\[=x^2+7x-18\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2+7x-18=0\\)</p></div>",
     "familj": "Från rötter till ekvation",
     "formaga": [
       "procedur"
@@ -61790,7 +61801,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 1,
     "spel": true,
     "ledtrad": "<p>Roten 2 ger faktorn \\(x-2\\) och roten \\(-9\\) ger faktorn \\(x+9\\). Multiplicera dem.</p>",
-    "tillagd": "ma2 samband rötter 2026-12-08"
+    "tillagd": "ma2 samband rötter 2026-12-08",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1370",
@@ -61803,7 +61815,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Ekvationen \\(x^2+px+q=0\\) har rötterna \\(\\frac12\\) och \\(4\\).</p><p>Bestäm \\(p\\) och \\(q\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rötternas summa och produkt: \\(x_1+x_2=-p\\) och \\(x_1\\cdot x_2=q\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x_1+x_2=\\frac12+4=4{,}5\\quad\\Rightarrow\\quad p=-4{,}5\\\\&x_1\\cdot x_2=\\frac12\\cdot4=2\\quad\\Rightarrow\\quad q=2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med faktorerna \\(\\left(x-\\frac12\\right)(x-4)\\)</p><div class=\"facit-matte\">\\[x^2-4x-\\frac12x+2=x^2-4{,}5x+2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p=-4{,}5\\) och \\(q=2\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rötternas summa \\(\\frac12+4=4{,}5\\) är \\(-p\\)</p><div class=\"facit-matte\">\\[p=-4{,}5\\]</div></li><li><p class=\"facit-rubrik\">Rötternas produkt \\(\\frac12\\cdot4=2\\) är \\(q\\)</p><div class=\"facit-matte\">\\[q=2\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera ut \\(\\left(x-\\frac12\\right)(x-4)\\)</p><div class=\"facit-matte\">\\[x^2-4x-\\frac{1}{2}x+2\\]</div><div class=\"facit-matte\">\\[=x^2-4{,}5x+2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p=-4{,}5\\) och \\(q=2\\).</p></div>",
     "familj": "Från rötter till ekvation",
     "formaga": [
       "procedur"
@@ -61834,7 +61846,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "p",
       "q"
     ],
-    "antalSvar": 2
+    "antalSvar": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1371",
@@ -61847,7 +61860,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Ekvationen \\(x^2+px-24=0\\) har roten \\(x=-8\\).</p><p>Bestäm den andra roten och \\(p\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produkten av rötterna är \\(q=-24\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&-8\\cdot x_2=-24\\\\&x_2=3\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Summan av rötterna är \\(-p\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&-8+3=-5\\\\&-p=-5\\\\&p=5\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[(-8)^2+5\\cdot(-8)-24=64-40-24=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den andra roten är \\(x=3\\) och \\(p=5\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rötternas produkt är \\(q=-24\\)</p><div class=\"facit-matte\">\\[-8\\cdot x_2=-24\\]</div><div class=\"facit-matte\">\\[x_2=3\\]</div></li><li><p class=\"facit-rubrik\">Rötternas summa är \\(-p\\)</p><div class=\"facit-matte\">\\[-p=-8+3=-5\\]</div><div class=\"facit-matte\">\\[p=5\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: sätt in \\(x=-8\\) i \\(x^2+5x-24\\)</p><div class=\"facit-matte\">\\[64-40-24=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den andra roten är \\(x=3\\) och \\(p=5\\).</p></div>",
     "familj": "Rötternas summa och produkt",
     "formaga": [
       "procedur"
@@ -61878,7 +61891,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "andra roten x",
       "p"
     ],
-    "antalSvar": 2
+    "antalSvar": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1372",
@@ -61891,7 +61905,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Bestäm medelvärdet av de två rötterna till \\(x^2-11x+3=0\\) utan att lösa ekvationen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rötternas summa och produkt: \\(x_1+x_2=-p\\) och \\(x_1\\cdot x_2=q\\)</p><div class=\"facit-matte\">\\[x_1+x_2=-(-11)=11\\]</div></li><li><p class=\"facit-rubrik\">Medelvärdet är summan delat med 2: \\(\\frac{x_1+x_2}{2}\\)</p><div class=\"facit-matte\">\\[\\frac{11}{2}=5{,}5\\]</div></li><li><p class=\"facit-rubrik\">Tolkning</p><p>Medelvärdet av rötterna är \\(x\\)-koordinaten för parabelns symmetrilinje, \\(x=5{,}5\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Medelvärdet är 5,5.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rötternas summa: \\(x_1+x_2=-p\\)</p><div class=\"facit-matte\">\\[x_1+x_2=-(-11)=11\\]</div></li><li><p class=\"facit-rubrik\">Medelvärdet är summan delad med 2</p><div class=\"facit-matte\">\\[\\frac{x_1+x_2}{2}=\\frac{11}{2}=5{,}5\\]</div></li><li><p class=\"facit-rubrik\">Medelvärdet ligger på symmetrilinjen</p><p>Parabeln \\(y=x^2-11x+3\\) har symmetrilinjen \\(x=5{,}5\\), mitt emellan nollställena.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Medelvärdet är 5,5.</p></div>",
     "familj": "Rötternas summa och produkt",
     "formaga": [
       "procedur"
@@ -61907,7 +61921,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Du behöver inte rötterna var för sig. Vad är deras summa? Dela den med 2.</p>",
-    "tillagd": "ma2 samband rötter 2026-12-08"
+    "tillagd": "ma2 samband rötter 2026-12-08",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1373",
@@ -61920,7 +61935,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Figuren visar en del av grafen till \\(y=x^2+px+q\\). Det ena nollstället syns inte i figuren.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 290\" width=\"380\" height=\"290\" role=\"img\" aria-label=\"Del av grafen till y = x² + px + q. Grafen skär x-axeln där x = −2 och y-axeln där y = −6. Det andra nollstället syns inte\" style=\"max-width:100%;height:auto\"><title>Del av grafen till y = x² + px + q. Grafen skär x-axeln där x = −2 och y-axeln där y = −6. Det andra nollstället syns inte</title><rect width=\"380\" height=\"290\" fill=\"#fff\"/><line x1=\"67.1\" y1=\"250.0\" x2=\"67.1\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"119.7\" y1=\"250.0\" x2=\"119.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"172.4\" y1=\"250.0\" x2=\"172.4\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"225.1\" y1=\"250.0\" x2=\"225.1\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"277.7\" y1=\"250.0\" x2=\"277.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"330.4\" y1=\"250.0\" x2=\"330.4\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"216.9\" x2=\"362.0\" y2=\"216.9\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"183.7\" x2=\"362.0\" y2=\"183.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"150.6\" x2=\"362.0\" y2=\"150.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"117.4\" x2=\"362.0\" y2=\"117.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"84.3\" x2=\"362.0\" y2=\"84.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"51.1\" x2=\"362.0\" y2=\"51.1\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"18.0\" x2=\"362.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"117.4\" x2=\"363.0\" y2=\"117.4\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"372.0,117.4 363.0,121.5 363.0,113.4\" fill=\"#203746\"/><line x1=\"277.7\" y1=\"250.0\" x2=\"277.7\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"277.7,8.0 281.8,17.0 273.7,17.0\" fill=\"#203746\"/><line x1=\"67.1\" y1=\"113.4\" x2=\"67.1\" y2=\"121.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"67.1\" y=\"135.4\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−4</text><line x1=\"119.7\" y1=\"113.4\" x2=\"119.7\" y2=\"121.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"119.7\" y=\"135.4\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−3</text><line x1=\"172.4\" y1=\"113.4\" x2=\"172.4\" y2=\"121.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"172.4\" y=\"135.4\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><line x1=\"225.1\" y1=\"113.4\" x2=\"225.1\" y2=\"121.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"225.1\" y=\"135.4\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><line x1=\"277.7\" y1=\"113.4\" x2=\"277.7\" y2=\"121.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"330.4\" y1=\"113.4\" x2=\"330.4\" y2=\"121.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"330.4\" y=\"135.4\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"273.7\" y1=\"216.9\" x2=\"281.7\" y2=\"216.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"269.7\" y=\"221.4\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−6</text><line x1=\"273.7\" y1=\"183.7\" x2=\"281.7\" y2=\"183.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"269.7\" y=\"188.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−4</text><line x1=\"273.7\" y1=\"150.6\" x2=\"281.7\" y2=\"150.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"269.7\" y=\"155.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><line x1=\"273.7\" y1=\"117.4\" x2=\"281.7\" y2=\"117.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"273.7\" y1=\"84.3\" x2=\"281.7\" y2=\"84.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"269.7\" y=\"88.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"273.7\" y1=\"51.1\" x2=\"281.7\" y2=\"51.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"269.7\" y=\"55.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><line x1=\"273.7\" y1=\"18.0\" x2=\"281.7\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"269.7\" y=\"22.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><text x=\"370.0\" y=\"108.4\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"286.7\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><polyline points=\"120.1,18.8 121.2,21.3 122.4,23.8 123.5,26.2 124.6,28.7 125.8,31.1 126.9,33.5 128.1,36.0 129.2,38.3 130.4,40.7 131.5,43.1 132.6,45.4 133.8,47.8 134.9,50.1 136.1,52.4 137.2,54.7 138.3,56.9 139.5,59.2 140.6,61.4 141.8,63.6 142.9,65.8 144.0,68.0 145.2,70.2 146.3,72.4 147.5,74.5 148.6,76.6 149.8,78.7 150.9,80.8 152.0,82.9 153.2,85.0 154.3,87.0 155.5,89.1 156.6,91.1 157.7,93.1 158.9,95.1 160.0,97.0 161.2,99.0 162.3,100.9 163.4,102.9 164.6,104.8 165.7,106.7 166.9,108.5 168.0,110.4 169.2,112.3 170.3,114.1 171.4,115.9 172.6,117.7 173.7,119.5 174.9,121.3 176.0,123.0 177.1,124.8 178.3,126.5 179.4,128.2 180.6,129.9 181.7,131.5 182.8,133.2 184.0,134.9 185.1,136.5 186.3,138.1 187.4,139.7 188.6,141.3 189.7,142.8 190.8,144.4 192.0,145.9 193.1,147.5 194.3,149.0 195.4,150.4 196.5,151.9 197.7,153.4 198.8,154.8 200.0,156.3 201.1,157.7 202.2,159.1 203.4,160.4 204.5,161.8 205.7,163.2 206.8,164.5 208.0,165.8 209.1,167.1 210.2,168.4 211.4,169.7 212.5,170.9 213.7,172.2 214.8,173.4 215.9,174.6 217.1,175.8 218.2,177.0 219.4,178.1 220.5,179.3 221.6,180.4 222.8,181.5 223.9,182.6 225.1,183.7 226.2,184.8 227.3,185.8 228.5,186.9 229.6,187.9 230.8,188.9 231.9,189.9 233.1,190.9 234.2,191.8 235.3,192.8 236.5,193.7 237.6,194.6 238.8,195.5 239.9,196.4 241.0,197.3 242.2,198.1 243.3,199.0 244.5,199.8 245.6,200.6 246.7,201.4 247.9,202.1 249.0,202.9 250.2,203.6 251.3,204.4 252.5,205.1 253.6,205.8 254.7,206.5 255.9,207.1 257.0,207.8 258.2,208.4 259.3,209.0 260.4,209.6 261.6,210.2 262.7,210.8 263.9,211.3 265.0,211.9 266.1,212.4 267.3,212.9 268.4,213.4 269.6,213.9 270.7,214.4 271.9,214.8 273.0,215.2 274.1,215.6 275.3,216.0 276.4,216.4 277.6,216.8 278.7,217.2 279.8,217.5 281.0,217.8 282.1,218.1 283.3,218.4 284.4,218.7 285.5,219.0 286.7,219.2 287.8,219.4 289.0,219.6 290.1,219.8 291.3,220.0 292.4,220.2 293.5,220.3 294.7,220.5 295.8,220.6 297.0,220.7 298.1,220.8 299.2,220.9 300.4,220.9 301.5,221.0 302.7,221.0 303.8,221.0 304.9,221.0 306.1,221.0 307.2,220.9 308.4,220.9 309.5,220.8 310.7,220.7 311.8,220.6 312.9,220.5 314.1,220.4 315.2,220.3 316.4,220.1 317.5,219.9 318.6,219.7 319.8,219.5 320.9,219.3 322.1,219.1 323.2,218.8 324.3,218.5 325.5,218.3 326.6,218.0 327.8,217.6 328.9,217.3 330.0,217.0 331.2,216.6 332.3,216.2 333.5,215.8 334.6,215.4 335.8,215.0 336.9,214.6 338.0,214.1 339.2,213.6 340.3,213.1 341.5,212.6 342.6,212.1 343.7,211.6 344.9,211.0 346.0,210.5 347.2,209.9 348.3,209.3 349.4,208.7 350.6,208.1 351.7,207.4 352.9,206.8 354.0,206.1 355.2,205.4 356.3,204.7 357.4,204.0 358.6,203.2 359.7,202.5 360.9,201.7 362.0,200.9\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg></span><p>Bestäm det nollstället.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av \\(q\\) och ett nollställe</p><p>Grafen skär \\(y\\)-axeln där \\(y=-6\\), så \\(q=-6\\). Ett nollställe är \\(x=-2\\).</p></li><li><p class=\"facit-rubrik\">Produkten av rötterna är \\(q\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&-2\\cdot x_2=-6\\\\&x_2=3\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det andra nollstället är \\(x=3\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av \\(q\\) där grafen skär \\(y\\)-axeln</p><p>Grafen skär \\(y\\)-axeln där \\(y=-6\\), så \\(q=-6\\). Ett nollställe är \\(x=-2\\).</p></li><li><p class=\"facit-rubrik\">Rötternas produkt är \\(q\\)</p><div class=\"facit-matte\">\\[-2\\cdot x_2=-6\\]</div><div class=\"facit-matte\">\\[x_2=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det andra nollstället är \\(x=3\\).</p></div>",
     "familj": "Rötter och koefficienter i grafer",
     "formaga": [
       "begrepp",
@@ -61937,7 +61952,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Var skär grafen \\(y\\)-axeln? Det värdet är \\(q\\), som också är produkten av nollställena.</p>",
-    "tillagd": "ma2 samband rötter 2026-12-08"
+    "tillagd": "ma2 samband rötter 2026-12-08",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1374",
@@ -61950,7 +61966,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Två tal har summan 10 och produkten 21.</p><p>Bestäm talen genom att ställa upp en andragradsekvation som har talen som rötter.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rötternas summa och produkt: \\(x_1+x_2=-p\\) och \\(x_1\\cdot x_2=q\\)</p><p>Summan 10 ger \\(p=-10\\) och produkten 21 ger \\(q=21\\).</p></li><li><p class=\"facit-rubrik\">Ekvationen och dess lösningar</p><div class=\"facit-matte\">\\[\\begin{aligned}&x^2-10x+21=0\\\\&(x-3)(x-7)=0\\\\&x=3\\quad\\text{eller}\\quad x=7\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><p>\\(3+7=10\\) och \\(3\\cdot7=21\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Talen är 3 och 7.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Summan 10 ger \\(p=-10\\) och produkten 21 ger \\(q=21\\)</p><div class=\"facit-matte\">\\[x^2-10x+21=0\\]</div></li><li><p class=\"facit-rubrik\">Pq-formeln med \\(p=-10\\) och \\(q=21\\)</p><div class=\"facit-matte\">\\[x=5\\pm\\sqrt{25-21}\\]</div><div class=\"facit-matte\">\\[x=5\\pm2\\]</div></li><li><p class=\"facit-rubrik\">Talen är 3 och 7</p><div class=\"facit-matte\">\\[3+7=10\\]</div><div class=\"facit-matte\">\\[3\\cdot7=21\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Talen är 3 och 7.</p></div>",
     "familj": "Från rötter till ekvation",
     "formaga": [
       "modellering",
@@ -61982,7 +61998,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Talen är rötter till \\(x^2+px+q=0\\) med \\(-p=10\\) och \\(q=21\\). Lös den ekvationen.</p>",
-    "tillagd": "ma2 samband rötter 2026-12-08"
+    "tillagd": "ma2 samband rötter 2026-12-08",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1375",
@@ -61995,7 +62012,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Figuren visar en del av grafen till \\(y=x^2+px+q\\) och grafens symmetrilinje \\(x=-3\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 290\" width=\"380\" height=\"290\" role=\"img\" aria-label=\"Del av grafen till y = x² + px + q med symmetrilinjen x = −3 streckad. Grafen skär x-axeln där x = 1\" style=\"max-width:100%;height:auto\"><title>Del av grafen till y = x² + px + q med symmetrilinjen x = −3 streckad. Grafen skär x-axeln där x = 1</title><rect width=\"380\" height=\"290\" fill=\"#fff\"/><line x1=\"72.3\" y1=\"250.0\" x2=\"72.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"116.2\" y1=\"250.0\" x2=\"116.2\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"160.1\" y1=\"250.0\" x2=\"160.1\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"204.0\" y1=\"250.0\" x2=\"204.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"247.9\" y1=\"250.0\" x2=\"247.9\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"291.8\" y1=\"250.0\" x2=\"291.8\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"335.7\" y1=\"250.0\" x2=\"335.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"230.7\" x2=\"362.0\" y2=\"230.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"192.0\" x2=\"362.0\" y2=\"192.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"153.3\" x2=\"362.0\" y2=\"153.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"114.7\" x2=\"362.0\" y2=\"114.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"76.0\" x2=\"362.0\" y2=\"76.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"37.3\" x2=\"362.0\" y2=\"37.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"76.0\" x2=\"363.0\" y2=\"76.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"372.0,76.0 363.0,80.0 363.0,72.0\" fill=\"#203746\"/><line x1=\"247.9\" y1=\"250.0\" x2=\"247.9\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"247.9,8.0 251.9,17.0 243.8,17.0\" fill=\"#203746\"/><line x1=\"72.3\" y1=\"72.0\" x2=\"72.3\" y2=\"80.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"72.3\" y=\"94.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−4</text><line x1=\"116.2\" y1=\"72.0\" x2=\"116.2\" y2=\"80.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"116.2\" y=\"94.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−3</text><line x1=\"160.1\" y1=\"72.0\" x2=\"160.1\" y2=\"80.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"160.1\" y=\"94.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><line x1=\"204.0\" y1=\"72.0\" x2=\"204.0\" y2=\"80.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"204.0\" y=\"94.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><line x1=\"247.9\" y1=\"72.0\" x2=\"247.9\" y2=\"80.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"291.8\" y1=\"72.0\" x2=\"291.8\" y2=\"80.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"291.8\" y=\"94.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"335.7\" y1=\"72.0\" x2=\"335.7\" y2=\"80.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"335.7\" y=\"94.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"243.9\" y1=\"230.7\" x2=\"251.9\" y2=\"230.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"239.9\" y=\"235.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−16</text><line x1=\"243.9\" y1=\"192.0\" x2=\"251.9\" y2=\"192.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"239.9\" y=\"196.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−12</text><line x1=\"243.9\" y1=\"153.3\" x2=\"251.9\" y2=\"153.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"239.9\" y=\"157.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−8</text><line x1=\"243.9\" y1=\"114.7\" x2=\"251.9\" y2=\"114.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"239.9\" y=\"119.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−4</text><line x1=\"243.9\" y1=\"76.0\" x2=\"251.9\" y2=\"76.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"243.9\" y1=\"37.3\" x2=\"251.9\" y2=\"37.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"239.9\" y=\"41.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"370.0\" y=\"67.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"256.9\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><line x1=\"116.2\" y1=\"250.0\" x2=\"116.2\" y2=\"18.0\" stroke=\"#b13b19\" stroke-width=\"1.8\" stroke-dasharray=\"7 5\"/><text x=\"125.7\" y=\"34.2\" fill=\"#b13b19\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">x = −3</text><polyline points=\"46.0,205.9 47.3,206.8 48.5,207.7 49.8,208.5 51.0,209.3 52.3,210.2 53.6,211.0 54.8,211.8 56.1,212.5 57.4,213.3 58.6,214.0 59.9,214.7 61.1,215.4 62.4,216.1 63.7,216.8 64.9,217.5 66.2,218.1 67.5,218.7 68.7,219.3 70.0,219.9 71.2,220.5 72.5,221.1 73.8,221.6 75.0,222.1 76.3,222.7 77.5,223.2 78.8,223.6 80.1,224.1 81.3,224.6 82.6,225.0 83.9,225.4 85.1,225.8 86.4,226.2 87.6,226.6 88.9,226.9 90.2,227.3 91.4,227.6 92.7,227.9 93.9,228.2 95.2,228.5 96.5,228.7 97.7,229.0 99.0,229.2 100.3,229.4 101.5,229.6 102.8,229.8 104.0,229.9 105.3,230.1 106.6,230.2 107.8,230.3 109.1,230.4 110.4,230.5 111.6,230.6 112.9,230.6 114.1,230.6 115.4,230.7 116.7,230.7 117.9,230.7 119.2,230.6 120.4,230.6 121.7,230.5 123.0,230.4 124.2,230.3 125.5,230.2 126.8,230.1 128.0,230.0 129.3,229.8 130.5,229.6 131.8,229.4 133.1,229.2 134.3,229.0 135.6,228.8 136.9,228.5 138.1,228.3 139.4,228.0 140.6,227.7 141.9,227.4 143.2,227.0 144.4,226.7 145.7,226.3 146.9,225.9 148.2,225.5 149.5,225.1 150.7,224.7 152.0,224.2 153.3,223.8 154.5,223.3 155.8,222.8 157.0,222.3 158.3,221.8 159.6,221.2 160.8,220.7 162.1,220.1 163.3,219.5 164.6,218.9 165.9,218.3 167.1,217.7 168.4,217.0 169.7,216.3 170.9,215.7 172.2,215.0 173.4,214.2 174.7,213.5 176.0,212.8 177.2,212.0 178.5,211.2 179.8,210.4 181.0,209.6 182.3,208.8 183.5,207.9 184.8,207.1 186.1,206.2 187.3,205.3 188.6,204.4 189.8,203.5 191.1,202.5 192.4,201.6 193.6,200.6 194.9,199.6 196.2,198.6 197.4,197.6 198.7,196.5 199.9,195.5 201.2,194.4 202.5,193.3 203.7,192.2 205.0,191.1 206.2,190.0 207.5,188.8 208.8,187.7 210.0,186.5 211.3,185.3 212.6,184.1 213.8,182.9 215.1,181.6 216.3,180.4 217.6,179.1 218.9,177.8 220.1,176.5 221.4,175.2 222.7,173.8 223.9,172.5 225.2,171.1 226.4,169.7 227.7,168.3 229.0,166.9 230.2,165.4 231.5,164.0 232.7,162.5 234.0,161.0 235.3,159.5 236.5,158.0 237.8,156.5 239.1,154.9 240.3,153.4 241.6,151.8 242.8,150.2 244.1,148.6 245.4,147.0 246.6,145.3 247.9,143.7 249.2,142.0 250.4,140.3 251.7,138.6 252.9,136.9 254.2,135.1 255.5,133.4 256.7,131.6 258.0,129.8 259.2,128.0 260.5,126.2 261.8,124.4 263.0,122.5 264.3,120.6 265.6,118.8 266.8,116.9 268.1,114.9 269.3,113.0 270.6,111.1 271.9,109.1 273.1,107.1 274.4,105.1 275.6,103.1 276.9,101.1 278.2,99.0 279.4,97.0 280.7,94.9 282.0,92.8 283.2,90.7 284.5,88.6 285.7,86.5 287.0,84.3 288.3,82.1 289.5,79.9 290.8,77.7 292.1,75.5 293.3,73.3 294.6,71.0 295.8,68.8 297.1,66.5 298.4,64.2 299.6,61.9 300.9,59.5 302.1,57.2 303.4,54.8 304.7,52.4 305.9,50.1 307.2,47.6 308.5,45.2 309.7,42.8 311.0,40.3 312.2,37.8 313.5,35.4 314.8,32.8 316.0,30.3 317.3,27.8 318.5,25.2 319.8,22.7 321.1,20.1\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg></span><p>Bestäm \\(p\\) och \\(q\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Symmetrilinjen ligger mitt emellan nollställena: \\(x=\\frac{x_1+x_2}{2}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\frac{1+x_2}{2}=-3\\\\&x_2=-7\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Rötternas summa och produkt: \\(x_1+x_2=-p\\) och \\(x_1\\cdot x_2=q\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x_1+x_2=1+(-7)=-6\\quad\\Rightarrow\\quad p=6\\\\&x_1\\cdot x_2=1\\cdot(-7)=-7\\quad\\Rightarrow\\quad q=-7\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><p>\\(y(0)=q=-7\\) stämmer med var grafen skär \\(y\\)-axeln.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p=6\\) och \\(q=-7\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Symmetrilinjen ligger mitt emellan nollställena: \\(\\frac{x_1+x_2}{2}=-3\\)</p><div class=\"facit-matte\">\\[\\frac{1+x_2}{2}=-3\\]</div><div class=\"facit-matte\">\\[1+x_2=-6\\]</div><div class=\"facit-matte\">\\[x_2=-7\\]</div></li><li><p class=\"facit-rubrik\">Rötternas summa \\(1+(-7)=-6\\) är \\(-p\\)</p><div class=\"facit-matte\">\\[p=6\\]</div></li><li><p class=\"facit-rubrik\">Rötternas produkt \\(1\\cdot(-7)\\) är \\(q\\)</p><div class=\"facit-matte\">\\[q=-7\\]</div><p>Grafen skär \\(y\\)-axeln i \\(y=q=-7\\), som i figuren.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p=6\\) och \\(q=-7\\).</p></div>",
     "familj": "Rötter och koefficienter i grafer",
     "formaga": [
       "begrepp",
@@ -62027,7 +62044,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "p",
       "q"
     ],
-    "antalSvar": 2
+    "antalSvar": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1376",
@@ -62040,7 +62058,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Ekvationen \\(x^2+px+q=0\\) har två rötter som båda är positiva.</p><p>Vad gäller då för \\(p\\) och \\(q\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rötternas summa och produkt: \\(x_1+x_2=-p\\) och \\(x_1\\cdot x_2=q\\)</p><p>Summan av rötterna är \\(-p\\) och produkten är \\(q\\).</p></li><li><p class=\"facit-rubrik\">Två positiva tal har positiv summa och positiv produkt</p><div class=\"facit-matte\">\\[\\begin{aligned}&-p\\gt0\\quad\\Rightarrow\\quad p\\lt0\\\\&q\\gt0\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p\\lt 0\\) och \\(q\\gt 0\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två positiva rötter har positiv summa: \\(-p\\gt0\\)</p><div class=\"facit-matte\">\\[p\\lt0\\]</div></li><li><p class=\"facit-rubrik\">Två positiva rötter har positiv produkt: \\(q\\gt0\\)</p><p>Exempel: rötterna 2 och 3 ger \\(x^2-5x+6=0\\) med \\(p=-5\\) och \\(q=6\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p\\lt 0\\) och \\(q\\gt 0\\)</p></div>",
     "familj": "Rötternas summa och produkt",
     "formaga": [
       "begrepp",
@@ -62078,7 +62096,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Om båda rötterna är positiva, vilket tecken har då deras summa och deras produkt?</p>",
-    "tillagd": "ma2 samband rötter 2026-12-08"
+    "tillagd": "ma2 samband rötter 2026-12-08",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1377",
@@ -62091,7 +62110,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Ekvationen \\(x^2+px+q=0\\) har rötterna \\(\\sqrt5\\) och \\(-\\sqrt5\\).</p><p>Bestäm \\(p\\) och \\(q\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rötternas summa och produkt: \\(x_1+x_2=-p\\) och \\(x_1\\cdot x_2=q\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x_1+x_2=\\sqrt5+(-\\sqrt5)=0\\quad\\Rightarrow\\quad p=0\\\\&x_1\\cdot x_2=\\sqrt5\\cdot(-\\sqrt5)=-5\\quad\\Rightarrow\\quad q=-5\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><p>\\(x^2-5=0\\) ger \\(x^2=5\\) och \\(x=\\pm\\sqrt5\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p=0\\) och \\(q=-5\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rötternas summa \\(\\sqrt5+(-\\sqrt5)=0\\) är \\(-p\\)</p><div class=\"facit-matte\">\\[p=0\\]</div></li><li><p class=\"facit-rubrik\">Rötternas produkt är \\(q\\)</p><div class=\"facit-matte\">\\[q=\\sqrt5\\cdot(-\\sqrt5)=-5\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: \\(x^2-5=0\\) ger \\(x^2=5\\)</p><div class=\"facit-matte\">\\[x=\\pm\\sqrt5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p=0\\) och \\(q=-5\\).</p></div>",
     "familj": "Från rötter till ekvation",
     "formaga": [
       "procedur"
@@ -62122,7 +62141,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "p",
       "q"
     ],
-    "antalSvar": 2
+    "antalSvar": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1378",
@@ -62135,7 +62155,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Bestäm summan och produkten av rötterna till ekvationen \\(2x^2-8x+6=0\\) utan att lösa den.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv ekvationen på formen \\(x^2+px+q=0\\) först. Dela med 2</p><div class=\"facit-matte\">\\[x^2-4x+3=0\\]</div></li><li><p class=\"facit-rubrik\">Rötternas summa och produkt: \\(x_1+x_2=-p\\) och \\(x_1\\cdot x_2=q\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x_1+x_2=-(-4)=4\\\\&x_1\\cdot x_2=3\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><p>Rötterna är 1 och 3: \\(1+3=4\\) och \\(1\\cdot3=3\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Summan är 4 och produkten är 3.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela båda leden med 2 så att \\(x^2\\) får koefficienten 1</p><div class=\"facit-matte\">\\[x^2-4x+3=0\\]</div><p>Sambanden gäller bara på den formen.</p></li><li><p class=\"facit-rubrik\">Rötternas summa är \\(-p\\) och produkten \\(q\\)</p><div class=\"facit-matte\">\\[x_1+x_2=-(-4)=4\\]</div><div class=\"facit-matte\">\\[x_1\\cdot x_2=3\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: \\(x^2-4x+3=(x-1)(x-3)\\)</p><div class=\"facit-matte\">\\[1+3=4\\]</div><div class=\"facit-matte\">\\[1\\cdot3=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Summan är 4 och produkten är 3.</p></div>",
     "familj": "Rötternas summa och produkt",
     "formaga": [
       "procedur",
@@ -62167,7 +62187,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "summa",
       "produkt"
     ],
-    "antalSvar": 2
+    "antalSvar": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1379",
@@ -62180,7 +62201,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>En rektangel har omkretsen 18 cm och arean 20 cm². Rektangelns sidor är rötter till en ekvation \\(x^2+px+q=0\\).</p><p>Bestäm \\(p\\) och \\(q\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Omkretsen ger summan av sidorna</p><div class=\"facit-matte\">\\[\\begin{aligned}&2(a+b)=18\\\\&a+b=9\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Arean ger produkten av sidorna</p><div class=\"facit-matte\">\\[a\\cdot b=20\\]</div></li><li><p class=\"facit-rubrik\">Rötternas summa och produkt: \\(x_1+x_2=-p\\) och \\(x_1\\cdot x_2=q\\)</p><p>\\(-p=9\\) och \\(q=20\\), så \\(p=-9\\) och \\(q=20\\).</p></li><li><p class=\"facit-rubrik\">Kontroll</p><p>\\(x^2-9x+20=(x-4)(x-5)\\). Sidorna är 4 cm och 5 cm: omkretsen \\(2(4+5)=18\\) och arean \\(4\\cdot5=20\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p=-9\\) och \\(q=20\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Omkretsen ger summan av sidorna: \\(2(a+b)=18\\)</p><div class=\"facit-matte\">\\[a+b=9\\]</div></li><li><p class=\"facit-rubrik\">Arean ger produkten av sidorna</p><div class=\"facit-matte\">\\[a\\cdot b=20\\]</div></li><li><p class=\"facit-rubrik\">Summan är \\(-p\\) och produkten \\(q\\)</p><div class=\"facit-matte\">\\[p=-9\\]</div><div class=\"facit-matte\">\\[q=20\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: \\(x^2-9x+20=(x-4)(x-5)\\)</p><p>Sidorna är 4 cm och 5 cm: omkretsen är \\(2(4+5)=18\\) och arean \\(4\\cdot5=20\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p=-9\\) och \\(q=20\\).</p></div>",
     "familj": "Från rötter till ekvation",
     "formaga": [
       "modellering",
@@ -62212,7 +62233,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "p",
       "q"
     ],
-    "antalSvar": 2
+    "antalSvar": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1380",
@@ -62225,7 +62247,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Ekvationen \\(x^2-9x+q=0\\) har två rötter, och den ena roten är dubbelt så stor som den andra.</p><p>Bestäm \\(q\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kalla rötterna \\(r\\) och \\(2r\\)</p><p>Den ena är dubbelt så stor som den andra.</p></li><li><p class=\"facit-rubrik\">Summan är \\(-p=9\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&r+2r=9\\\\&3r=9\\\\&r=3\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Produkten är \\(q\\)</p><div class=\"facit-matte\">\\[q=3\\cdot6=18\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><p>\\(x^2-9x+18=(x-3)(x-6)\\), och 6 är dubbelt så stort som 3.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(q=18\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kalla rötterna \\(r\\) och \\(2r\\)</p><p>Den ena roten är dubbelt så stor som den andra.</p></li><li><p class=\"facit-rubrik\">Rötternas summa är \\(-p=9\\)</p><div class=\"facit-matte\">\\[r+2r=9\\]</div><div class=\"facit-matte\">\\[3r=9\\]</div><div class=\"facit-matte\">\\[r=3\\]</div><p>Rötterna är 3 och 6.</p></li><li><p class=\"facit-rubrik\">Rötternas produkt är \\(q\\)</p><div class=\"facit-matte\">\\[q=3\\cdot6=18\\]</div><p>Kontroll: \\(x^2-9x+18=(x-3)(x-6)\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(q=18\\)</p></div>",
     "familj": "Rötternas summa och produkt",
     "formaga": [
       "problemlösning",
@@ -62242,7 +62264,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Kalla rötterna \\(r\\) och \\(2r\\). Summan av dem är känd, så du kan bestämma \\(r\\).</p>",
-    "tillagd": "ma2 samband rötter 2026-12-08"
+    "tillagd": "ma2 samband rötter 2026-12-08",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1381",
@@ -62255,7 +62278,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Ekvationen \\(x^2+3x-10=0\\) har rötterna \\(x_1\\) och \\(x_2\\).</p><p>Bestäm värdet av \\(x_1^2x_2+x_1x_2^2\\) utan att lösa ekvationen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut \\(x_1x_2\\)</p><div class=\"facit-matte\">\\[x_1^2x_2+x_1x_2^2=x_1x_2(x_1+x_2)\\]</div></li><li><p class=\"facit-rubrik\">Rötternas summa och produkt: \\(x_1+x_2=-p\\) och \\(x_1\\cdot x_2=q\\)</p><p>\\(x_1+x_2=-3\\) och \\(x_1x_2=-10\\).</p></li><li><p class=\"facit-rubrik\">Sätt in</p><div class=\"facit-matte\">\\[x_1x_2(x_1+x_2)=-10\\cdot(-3)=30\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med rötterna 2 och −5</p><div class=\"facit-matte\">\\[2^2\\cdot(-5)+2\\cdot(-5)^2=-20+50=30\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Värdet är 30.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut den gemensamma faktorn \\(x_1x_2\\)</p><div class=\"facit-matte\">\\[x_1^2x_2+x_1x_2^2\\]</div><div class=\"facit-matte\">\\[=x_1x_2(x_1+x_2)\\]</div></li><li><p class=\"facit-rubrik\">Summan och produkten ur \\(p=3\\) och \\(q=-10\\)</p><div class=\"facit-matte\">\\[x_1+x_2=-3\\]</div><div class=\"facit-matte\">\\[x_1x_2=-10\\]</div></li><li><p class=\"facit-rubrik\">Sätt in i det faktoriserade uttrycket</p><div class=\"facit-matte\">\\[(-10)\\cdot(-3)=30\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med rötterna 2 och \\(-5\\)</p><div class=\"facit-matte\">\\[2^2\\cdot(-5)+2\\cdot(-5)^2\\]</div><div class=\"facit-matte\">\\[=-20+50=30\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Värdet är 30.</p></div>",
     "familj": "Rötternas summa och produkt",
     "formaga": [
       "problemlösning",
@@ -62272,7 +62295,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Bryt ut en gemensam faktor ur uttrycket. Då ingår bara summan och produkten av rötterna.</p>",
-    "tillagd": "ma2 samband rötter 2026-12-08"
+    "tillagd": "ma2 samband rötter 2026-12-08",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1382",
@@ -62285,7 +62309,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Ekvationen \\(x^2+ax+9=0\\) har en dubbelrot, det vill säga bara en lösning.</p><p>Bestäm alla möjliga värden på \\(a\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En dubbelrot \\(r\\) betyder att båda rötterna är \\(r\\)</p><p>Ekvationen är \\((x-r)^2=0\\).</p></li><li><p class=\"facit-rubrik\">Produkten av rötterna är \\(q=9\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&r\\cdot r=9\\\\&r=3\\quad\\text{eller}\\quad r=-3\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Summan av rötterna är \\(-a\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&r=3:\\ -a=6,\\ a=-6\\\\&r=-3:\\ -a=-6,\\ a=6\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><p>\\(x^2-6x+9=(x-3)^2\\) och \\(x^2+6x+9=(x+3)^2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=6\\) eller \\(a=-6\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En dubbelrot \\(r\\) betyder att båda rötterna är \\(r\\)</p><p>Ekvationen kan skrivas \\((x-r)^2=0\\).</p></li><li><p class=\"facit-rubrik\">Rötternas produkt är \\(q=9\\)</p><div class=\"facit-matte\">\\[r\\cdot r=9\\]</div><div class=\"facit-matte\">\\[r=\\pm3\\]</div></li><li><p class=\"facit-rubrik\">Rötternas summa \\(r+r\\) är \\(-a\\)</p><div class=\"facit-matte\">\\[r=3\\ \\text{ger}\\ a=-6\\]</div><div class=\"facit-matte\">\\[r=-3\\ \\text{ger}\\ a=6\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med kvadreringsreglerna</p><div class=\"facit-matte\">\\[x^2-6x+9=(x-3)^2\\]</div><div class=\"facit-matte\">\\[x^2+6x+9=(x+3)^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=6\\) eller \\(a=-6\\).</p></div>",
     "familj": "Från rötter till ekvation",
     "formaga": [
       "problemlösning",
@@ -62317,7 +62341,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Om dubbelroten är \\(r\\) är produkten \\(r\\cdot r=9\\). Vilka tal \\(r\\) finns? Använd sedan summan.</p>",
-    "tillagd": "ma2 samband rötter 2026-12-08"
+    "tillagd": "ma2 samband rötter 2026-12-08",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1383",
@@ -62330,7 +62355,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Figuren visar en del av grafen till \\(y=x^2+px+q\\) och symmetrilinjen \\(x=2{,}5\\). Det andra nollstället syns inte.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 290\" width=\"380\" height=\"290\" role=\"img\" aria-label=\"Del av grafen till y = x² + px + q med symmetrilinjen x = 2,5 streckad. Grafen skär x-axeln där x = −1\" style=\"max-width:100%;height:auto\"><title>Del av grafen till y = x² + px + q med symmetrilinjen x = 2,5 streckad. Grafen skär x-axeln där x = −1</title><rect width=\"380\" height=\"290\" fill=\"#fff\"/><line x1=\"67.1\" y1=\"250.0\" x2=\"67.1\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"119.7\" y1=\"250.0\" x2=\"119.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"172.4\" y1=\"250.0\" x2=\"172.4\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"225.1\" y1=\"250.0\" x2=\"225.1\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"277.7\" y1=\"250.0\" x2=\"277.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"330.4\" y1=\"250.0\" x2=\"330.4\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"224.2\" x2=\"362.0\" y2=\"224.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"172.7\" x2=\"362.0\" y2=\"172.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"121.1\" x2=\"362.0\" y2=\"121.1\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"69.6\" x2=\"362.0\" y2=\"69.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"18.0\" x2=\"362.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"69.6\" x2=\"363.0\" y2=\"69.6\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"372.0,69.6 363.0,73.6 363.0,65.5\" fill=\"#203746\"/><line x1=\"172.4\" y1=\"250.0\" x2=\"172.4\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"172.4,8.0 176.4,17.0 168.3,17.0\" fill=\"#203746\"/><line x1=\"67.1\" y1=\"65.6\" x2=\"67.1\" y2=\"73.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"67.1\" y=\"87.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><line x1=\"119.7\" y1=\"65.6\" x2=\"119.7\" y2=\"73.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"119.7\" y=\"87.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><line x1=\"172.4\" y1=\"65.6\" x2=\"172.4\" y2=\"73.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"225.1\" y1=\"65.6\" x2=\"225.1\" y2=\"73.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"225.1\" y=\"87.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"277.7\" y1=\"65.6\" x2=\"277.7\" y2=\"73.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"277.7\" y=\"87.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"330.4\" y1=\"65.6\" x2=\"330.4\" y2=\"73.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"330.4\" y=\"87.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><line x1=\"168.4\" y1=\"224.2\" x2=\"176.4\" y2=\"224.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"164.4\" y=\"228.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−12</text><line x1=\"168.4\" y1=\"172.7\" x2=\"176.4\" y2=\"172.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"164.4\" y=\"177.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−8</text><line x1=\"168.4\" y1=\"121.1\" x2=\"176.4\" y2=\"121.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"164.4\" y=\"125.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−4</text><line x1=\"168.4\" y1=\"69.6\" x2=\"176.4\" y2=\"69.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"168.4\" y1=\"18.0\" x2=\"176.4\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"164.4\" y=\"22.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"370.0\" y=\"60.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"181.4\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><line x1=\"304.1\" y1=\"250.0\" x2=\"304.1\" y2=\"18.0\" stroke=\"#b13b19\" stroke-width=\"1.8\" stroke-dasharray=\"7 5\"/><text x=\"313.5\" y=\"34.2\" fill=\"#b13b19\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">x = 2,5</text><polyline points=\"92.2,18.8 93.4,21.3 94.7,23.8 96.0,26.3 97.3,28.7 98.5,31.2 99.8,33.6 101.1,36.0 102.4,38.4 103.6,40.8 104.9,43.1 106.2,45.5 107.4,47.8 108.7,50.1 110.0,52.4 111.3,54.7 112.5,57.0 113.8,59.2 115.1,61.5 116.4,63.7 117.6,65.9 118.9,68.1 120.2,70.3 121.4,72.5 122.7,74.6 124.0,76.8 125.3,78.9 126.5,81.0 127.8,83.1 129.1,85.2 130.4,87.2 131.6,89.3 132.9,91.3 134.2,93.3 135.4,95.3 136.7,97.3 138.0,99.3 139.3,101.2 140.5,103.2 141.8,105.1 143.1,107.0 144.4,108.9 145.6,110.8 146.9,112.7 148.2,114.5 149.4,116.4 150.7,118.2 152.0,120.0 153.3,121.8 154.5,123.5 155.8,125.3 157.1,127.1 158.4,128.8 159.6,130.5 160.9,132.2 162.2,133.9 163.4,135.6 164.7,137.2 166.0,138.9 167.3,140.5 168.5,142.1 169.8,143.7 171.1,145.3 172.4,146.8 173.6,148.4 174.9,149.9 176.2,151.4 177.4,152.9 178.7,154.4 180.0,155.9 181.3,157.4 182.5,158.8 183.8,160.2 185.1,161.7 186.4,163.1 187.6,164.4 188.9,165.8 190.2,167.2 191.4,168.5 192.7,169.8 194.0,171.1 195.3,172.4 196.5,173.7 197.8,175.0 199.1,176.2 200.4,177.5 201.6,178.7 202.9,179.9 204.2,181.1 205.4,182.3 206.7,183.4 208.0,184.6 209.3,185.7 210.5,186.8 211.8,187.9 213.1,189.0 214.4,190.0 215.6,191.1 216.9,192.1 218.2,193.2 219.4,194.2 220.7,195.2 222.0,196.1 223.3,197.1 224.5,198.1 225.8,199.0 227.1,199.9 228.4,200.8 229.6,201.7 230.9,202.6 232.2,203.4 233.4,204.3 234.7,205.1 236.0,205.9 237.3,206.7 238.5,207.5 239.8,208.3 241.1,209.0 242.4,209.8 243.6,210.5 244.9,211.2 246.2,211.9 247.5,212.5 248.7,213.2 250.0,213.9 251.3,214.5 252.5,215.1 253.8,215.7 255.1,216.3 256.4,216.9 257.6,217.4 258.9,218.0 260.2,218.5 261.5,219.0 262.7,219.5 264.0,220.0 265.3,220.4 266.5,220.9 267.8,221.3 269.1,221.8 270.4,222.2 271.6,222.6 272.9,222.9 274.2,223.3 275.5,223.6 276.7,224.0 278.0,224.3 279.3,224.6 280.5,224.9 281.8,225.1 283.1,225.4 284.4,225.6 285.6,225.9 286.9,226.1 288.2,226.3 289.5,226.5 290.7,226.6 292.0,226.8 293.3,226.9 294.5,227.0 295.8,227.1 297.1,227.2 298.4,227.3 299.6,227.4 300.9,227.4 302.2,227.4 303.5,227.4 304.7,227.4 306.0,227.4 307.3,227.4 308.5,227.4 309.8,227.3 311.1,227.2 312.4,227.1 313.6,227.0 314.9,226.9 316.2,226.8 317.5,226.6 318.7,226.4 320.0,226.3 321.3,226.1 322.5,225.9 323.8,225.6 325.1,225.4 326.4,225.1 327.6,224.9 328.9,224.6 330.2,224.3 331.5,224.0 332.7,223.6 334.0,223.3 335.3,222.9 336.5,222.5 337.8,222.2 339.1,221.7 340.4,221.3 341.6,220.9 342.9,220.4 344.2,220.0 345.5,219.5 346.7,219.0 348.0,218.5 349.3,217.9 350.5,217.4 351.8,216.8 353.1,216.3 354.4,215.7 355.6,215.1 356.9,214.5 358.2,213.8 359.5,213.2 360.7,212.5 362.0,211.8\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg></span><p>Bestäm \\(p\\) och \\(q\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nollstället \\(x=-1\\) ligger \\(3{,}5\\) till vänster om symmetrilinjen</p><p>Det andra ligger \\(3{,}5\\) till höger: \\(2{,}5+3{,}5=6\\).</p></li><li><p class=\"facit-rubrik\">Rötternas summa och produkt: \\(x_1+x_2=-p\\) och \\(x_1\\cdot x_2=q\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x_1+x_2=-1+6=5\\quad\\Rightarrow\\quad p=-5\\\\&x_1\\cdot x_2=-1\\cdot6=-6\\quad\\Rightarrow\\quad q=-6\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><p>\\(y(0)=q=-6\\) stämmer med figuren.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p=-5\\) och \\(q=-6\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nollstället \\(x=-1\\) ligger 3,5 till vänster om symmetrilinjen</p><p>Det andra ligger lika långt till höger: \\(2{,}5+3{,}5=6\\).</p></li><li><p class=\"facit-rubrik\">Rötternas summa \\(-1+6=5\\) är \\(-p\\)</p><div class=\"facit-matte\">\\[p=-5\\]</div></li><li><p class=\"facit-rubrik\">Rötternas produkt \\((-1)\\cdot6\\) är \\(q\\)</p><div class=\"facit-matte\">\\[q=-6\\]</div><p>Grafen skär \\(y\\)-axeln i \\(y=q=-6\\), som i figuren.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p=-5\\) och \\(q=-6\\).</p></div>",
     "familj": "Rötter och koefficienter i grafer",
     "formaga": [
       "begrepp",
@@ -62362,7 +62387,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "p",
       "q"
     ],
-    "antalSvar": 2
+    "antalSvar": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1384",
@@ -62375,7 +62401,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Ekvationen \\(x^2+6x+4=0\\) har rötterna \\(x_1\\) och \\(x_2\\).</p><p>Bestäm \\((x_1+1)(x_2+1)\\) utan att lösa ekvationen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ut parenteserna</p><div class=\"facit-matte\">\\[(x_1+1)(x_2+1)=x_1x_2+x_1+x_2+1\\]</div></li><li><p class=\"facit-rubrik\">Rötternas summa och produkt: \\(x_1+x_2=-p\\) och \\(x_1\\cdot x_2=q\\)</p><p>\\(x_1+x_2=-6\\) och \\(x_1x_2=4\\).</p></li><li><p class=\"facit-rubrik\">Sätt in</p><div class=\"facit-matte\">\\[4+(-6)+1=-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((x_1+1)(x_2+1)=-1\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ut \\((x_1+1)(x_2+1)\\)</p><div class=\"facit-matte\">\\[x_1x_2+x_1+x_2+1\\]</div></li><li><p class=\"facit-rubrik\">Summan och produkten ur \\(p=6\\) och \\(q=4\\)</p><div class=\"facit-matte\">\\[x_1+x_2=-6\\]</div><div class=\"facit-matte\">\\[x_1x_2=4\\]</div></li><li><p class=\"facit-rubrik\">Sätt in i \\(x_1x_2+(x_1+x_2)+1\\)</p><div class=\"facit-matte\">\\[4+(-6)+1=-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((x_1+1)(x_2+1)=-1\\)</p></div>",
     "familj": "Rötternas summa och produkt",
     "formaga": [
       "procedur",
@@ -62392,7 +62418,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Multiplicera ut parenteserna. Vilka delar av uttrycket är summan och produkten av rötterna?</p>",
-    "tillagd": "ma2 samband rötter 2026-12-08"
+    "tillagd": "ma2 samband rötter 2026-12-08",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1385",
@@ -62405,7 +62432,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Ekvationen \\(x^2-5x+3=0\\) har rötterna \\(x_1\\) och \\(x_2\\).</p><p>Bestäm \\(p\\) och \\(q\\) så att ekvationen \\(x^2+px+q=0\\) har rötterna \\(2x_1\\) och \\(2x_2\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rötternas summa och produkt: \\(x_1+x_2=-p\\) och \\(x_1\\cdot x_2=q\\) i den första ekvationen</p><p>\\(x_1+x_2=5\\) och \\(x_1x_2=3\\).</p></li><li><p class=\"facit-rubrik\">Summan och produkten av de nya rötterna</p><div class=\"facit-matte\">\\[\\begin{aligned}&2x_1+2x_2=2(x_1+x_2)=2\\cdot5=10\\\\&2x_1\\cdot2x_2=4x_1x_2=4\\cdot3=12\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Den nya ekvationen</p><p>\\(-p=10\\) och \\(q=12\\), så \\(p=-10\\) och \\(q=12\\): \\(x^2-10x+12=0\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p=-10\\) och \\(q=12\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Summan och produkten i \\(x^2-5x+3=0\\)</p><div class=\"facit-matte\">\\[x_1+x_2=5\\]</div><div class=\"facit-matte\">\\[x_1x_2=3\\]</div></li><li><p class=\"facit-rubrik\">Summan av de nya rötterna: \\(2x_1+2x_2=2(x_1+x_2)\\)</p><div class=\"facit-matte\">\\[2\\cdot5=10\\]</div><div class=\"facit-matte\">\\[p=-10\\]</div></li><li><p class=\"facit-rubrik\">Produkten av de nya rötterna: \\(2x_1\\cdot2x_2=4x_1x_2\\)</p><div class=\"facit-matte\">\\[4\\cdot3=12\\]</div><div class=\"facit-matte\">\\[q=12\\]</div><p>Den nya ekvationen är \\(x^2-10x+12=0\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p=-10\\) och \\(q=12\\).</p></div>",
     "familj": "Från rötter till ekvation",
     "formaga": [
       "problemlösning",
@@ -62437,7 +62464,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "p",
       "q"
     ],
-    "antalSvar": 2
+    "antalSvar": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1386",
@@ -62450,7 +62478,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Ekvationen \\(x^2-7x+q=0\\) har rötterna \\(x_1\\) och \\(x_2\\), och \\(x_1^2+x_2^2=29\\).</p><p>Bestäm \\(q\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadreringsregeln: \\((x_1+x_2)^2=x_1^2+2x_1x_2+x_2^2\\)</p><div class=\"facit-matte\">\\[x_1^2+x_2^2=(x_1+x_2)^2-2x_1x_2\\]</div></li><li><p class=\"facit-rubrik\">Rötternas summa och produkt: \\(x_1+x_2=-p\\) och \\(x_1\\cdot x_2=q\\)</p><p>\\(x_1+x_2=7\\) och \\(x_1x_2=q\\).</p></li><li><p class=\"facit-rubrik\">Lös ut \\(q\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&29=7^2-2q\\\\&29=49-2q\\\\&2q=20\\\\&q=10\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><p>\\(x^2-7x+10=(x-2)(x-5)\\) och \\(2^2+5^2=4+25=29\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(q=10\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadreringsregeln: \\((x_1+x_2)^2=x_1^2+2x_1x_2+x_2^2\\)</p><div class=\"facit-matte\">\\[x_1^2+x_2^2=(x_1+x_2)^2-2x_1x_2\\]</div></li><li><p class=\"facit-rubrik\">Rötternas summa är 7 och produkten \\(q\\)</p><div class=\"facit-matte\">\\[29=7^2-2q\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(q\\)</p><div class=\"facit-matte\">\\[29=49-2q\\]</div><div class=\"facit-matte\">\\[2q=20\\]</div><div class=\"facit-matte\">\\[q=10\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: \\(x^2-7x+10=(x-2)(x-5)\\)</p><div class=\"facit-matte\">\\[2^2+5^2=4+25=29\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(q=10\\)</p></div>",
     "familj": "Rötternas summa och produkt",
     "formaga": [
       "problemlösning",
@@ -62467,7 +62495,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 3,
     "spel": true,
     "ledtrad": "<p>Skriv \\(x_1^2+x_2^2\\) med hjälp av \\((x_1+x_2)^2\\). Då ingår bara summan och produkten.</p>",
-    "tillagd": "ma2 samband rötter 2026-12-08"
+    "tillagd": "ma2 samband rötter 2026-12-08",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1387",
@@ -62480,7 +62509,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Kan ekvationen \\(x^2+px+q=0\\) ha två positiva rötter om \\(q\\lt0\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rötternas summa och produkt: \\(x_1+x_2=-p\\) och \\(x_1\\cdot x_2=q\\)</p><p>Produkten av rötterna är \\(q\\).</p></li><li><p class=\"facit-rubrik\">Tecknet på produkten när \\(q\\lt0\\)</p><p>En produkt av två tal är negativ bara om talen har olika tecken. Den ena roten är positiv och den andra negativ.</p></li><li><p class=\"facit-rubrik\">Det finns alltid två rötter när \\(q\\lt0\\)</p><p>\\(\\left(\\frac p2\\right)^2-q\\gt0\\) eftersom \\(-q\\gt0\\). Ekvationen har två rötter, men de kan aldrig båda vara positiva.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, produkten av rötterna är negativ, så rötterna har olika tecken.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rötternas produkt är \\(q\\lt0\\)</p><p>En produkt av två tal är negativ bara om talen har olika tecken.</p></li><li><p class=\"facit-rubrik\">Den ena roten är positiv och den andra negativ</p><p>Två positiva rötter skulle ge en positiv produkt.</p></li><li><p class=\"facit-rubrik\">Två rötter finns alltid när \\(q\\lt0\\)</p><div class=\"facit-matte\">\\[\\left(\\frac{p}{2}\\right)^2-q\\gt0\\]</div><p>Talet under rottecknet är positivt eftersom \\(-q\\gt0\\). Ekvationen har två rötter, men de kan aldrig båda vara positiva.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, produkten av rötterna är negativ, så rötterna har olika tecken.</p></div>",
     "familj": "Rötternas summa och produkt",
     "formaga": [
       "resonemang",
@@ -62518,7 +62547,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 3,
     "spel": true,
     "ledtrad": "<p>Vad säger tecknet på \\(q\\) om rötterna? Tänk på vad som gäller för en produkt av två positiva tal.</p>",
-    "tillagd": "ma2 samband rötter 2026-12-08"
+    "tillagd": "ma2 samband rötter 2026-12-08",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1388",
@@ -62531,7 +62561,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>Ekvationen \\(x^2+px+12=0\\) har två heltalsrötter.</p><p>Bestäm alla möjliga värden på \\(p\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rötternas summa och produkt: \\(x_1+x_2=-p\\) och \\(x_1\\cdot x_2=q\\)</p><p>Rötterna är heltal med produkten 12, och \\(p\\) är minus deras summa.</p></li><li><p class=\"facit-rubrik\">Positiva heltalspar med produkten 12</p><div class=\"facit-matte\">\\[\\begin{aligned}&1\\cdot12:\\ p=-13\\\\&2\\cdot6:\\ p=-8\\\\&3\\cdot4:\\ p=-7\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Negativa heltalspar med produkten 12</p><div class=\"facit-matte\">\\[\\begin{aligned}&(-1)(-12):\\ p=13\\\\&(-2)(-6):\\ p=8\\\\&(-3)(-4):\\ p=7\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Slutsats</p><p>Sex möjliga värden: \\(p=\\pm7\\), \\(p=\\pm8\\) och \\(p=\\pm13\\). Till exempel ger \\(p=-8\\) ekvationen \\((x-2)(x-6)=0\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p=-13,\\ -8,\\ -7,\\ 7,\\ 8\\) eller \\(13\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rötternas produkt är 12 och summan \\(-p\\)</p><p>Rötterna är heltal, så de bildar ett heltalspar med produkten 12.</p></li><li><p class=\"facit-rubrik\">Positiva heltalspar med produkten 12</p><div class=\"facit-matte\">\\[1\\cdot12\\ \\text{ger}\\ p=-13\\]</div><div class=\"facit-matte\">\\[2\\cdot6\\ \\text{ger}\\ p=-8\\]</div><div class=\"facit-matte\">\\[3\\cdot4\\ \\text{ger}\\ p=-7\\]</div></li><li><p class=\"facit-rubrik\">Negativa heltalspar med produkten 12</p><div class=\"facit-matte\">\\[(-1)(-12)\\ \\text{ger}\\ p=13\\]</div><div class=\"facit-matte\">\\[(-2)(-6)\\ \\text{ger}\\ p=8\\]</div><div class=\"facit-matte\">\\[(-3)(-4)\\ \\text{ger}\\ p=7\\]</div></li><li><p class=\"facit-rubrik\">Sex värden på \\(p\\)</p><p>Till exempel ger \\(p=-8\\) ekvationen \\(x^2-8x+12=(x-2)(x-6)=0\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p=-13,\\ -8,\\ -7,\\ 7,\\ 8\\) eller \\(13\\).</p></div>",
     "familj": "Från rötter till ekvation",
     "formaga": [
       "problemlösning",
@@ -62579,7 +62609,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 3,
     "spel": true,
     "ledtrad": "<p>Lista alla par av heltal vars produkt är 12. Glöm inte att två negativa tal också har positiv produkt.</p>",
-    "tillagd": "ma2 samband rötter 2026-12-08"
+    "tillagd": "ma2 samband rötter 2026-12-08",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1389",
@@ -62592,7 +62623,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>Ekvationen \\(x^2-3x-1=0\\) har rötterna \\(x_1\\) och \\(x_2\\).</p><p>Bestäm \\(p\\) och \\(q\\) så att ekvationen \\(x^2+px+q=0\\) har rötterna \\(x_1^2\\) och \\(x_2^2\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rötternas summa och produkt: \\(x_1+x_2=-p\\) och \\(x_1\\cdot x_2=q\\) i den första ekvationen</p><p>\\(x_1+x_2=3\\) och \\(x_1x_2=-1\\).</p></li><li><p class=\"facit-rubrik\">Summan av de nya rötterna: \\(x_1^2+x_2^2=(x_1+x_2)^2-2x_1x_2\\)</p><div class=\"facit-matte\">\\[3^2-2\\cdot(-1)=9+2=11\\]</div></li><li><p class=\"facit-rubrik\">Produkten av de nya rötterna</p><div class=\"facit-matte\">\\[x_1^2\\cdot x_2^2=(x_1x_2)^2=(-1)^2=1\\]</div></li><li><p class=\"facit-rubrik\">Den nya ekvationen</p><p>\\(-p=11\\) och \\(q=1\\), så \\(p=-11\\) och \\(q=1\\): \\(x^2-11x+1=0\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p=-11\\) och \\(q=1\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Summan och produkten i \\(x^2-3x-1=0\\)</p><div class=\"facit-matte\">\\[x_1+x_2=3\\]</div><div class=\"facit-matte\">\\[x_1x_2=-1\\]</div></li><li><p class=\"facit-rubrik\">Summan av de nya rötterna: \\(x_1^2+x_2^2=(x_1+x_2)^2-2x_1x_2\\)</p><div class=\"facit-matte\">\\[3^2-2\\cdot(-1)=11\\]</div><div class=\"facit-matte\">\\[p=-11\\]</div></li><li><p class=\"facit-rubrik\">Produkten av de nya rötterna: \\(x_1^2x_2^2=(x_1x_2)^2\\)</p><div class=\"facit-matte\">\\[(-1)^2=1\\]</div><div class=\"facit-matte\">\\[q=1\\]</div><p>Den nya ekvationen är \\(x^2-11x+1=0\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p=-11\\) och \\(q=1\\).</p></div>",
     "familj": "Från rötter till ekvation",
     "formaga": [
       "problemlösning",
@@ -62624,7 +62655,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "p",
       "q"
     ],
-    "antalSvar": 2
+    "antalSvar": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1390",

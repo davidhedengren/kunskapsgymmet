@@ -225087,7 +225087,7 @@ window.BANK = [
   "niva": "C",
   "typ": "energi för att ta loss en neutron",
   "poang": "(0/1/0)",
-  "t": "<p>Hur mycket energi krävs för att ta loss en neutron från kol-13, så att kol-12 och en fri neutron bildas? Atommassorna är 13,003355 u för kol-13 och 12,000000 u för kol-12.</p>",
+  "t": "<p>Hur mycket energi behövs för att ta loss en neutron från en kol-13-kärna? Kvar blir en kol-12-kärna. Atommassan är 13,003355 u för kol-13 och 12,000000 u för kol-12.</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massökningen: \\(\\Delta m=m_{\\text{efter}}-m_{\\text{före}}\\)</p><p>Delarna har större massa än kol-13-atomen, så energi måste tillföras.</p><div class=\"facit-matte\">\\[\\Delta m=12{,}000000+1{,}008665-13{,}003355=0{,}005310\\ \\mathrm{u}\\]</div></li><li><p class=\"facit-rubrik\">Massa och energi: \\(E=\\Delta m\\cdot931{,}5\\ \\mathrm{MeV/u}\\)</p><div class=\"facit-matte\">\\[E=0{,}005310\\cdot931{,}5\\approx4{,}95\\ \\mathrm{MeV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,95 MeV.</p></div>",
   "familj": "Massdefekt och bindningsenergi",
   "formaga": [

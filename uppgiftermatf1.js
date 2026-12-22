@@ -4099,7 +4099,7 @@ window.BANKMATF1 = [
     "poang": "1/0/0",
     "t": "<p>Ett fotbollslag har 16 spelare. Fem ska utses till straffläggare. Varje spelare får slå en straff, och ordningen ska bestämmas.</p><p>Vilket uttryck ger antalet möjliga straffläggarlistor?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"440\" height=\"150\" viewBox=\"0 0 440 150\" role=\"img\" aria-label=\"Fem numrerade platser i straffläggarlistan\"><rect width=\"440\" height=\"150\" fill=\"white\"/><g fill=\"#173548\" font-family=\"sans-serif\" font-size=\"17\"><text x=\"220\" y=\"30\" text-anchor=\"middle\">Straffläggarnas ordning</text><rect x=\"35\" y=\"53\" width=\"60\" height=\"48\" fill=\"#e6eff9\" stroke=\"#2463a2\"/><text x=\"65\" y=\"83\" text-anchor=\"middle\">1</text><rect x=\"112\" y=\"53\" width=\"60\" height=\"48\" fill=\"#e6eff9\" stroke=\"#2463a2\"/><text x=\"142\" y=\"83\" text-anchor=\"middle\">2</text><rect x=\"189\" y=\"53\" width=\"60\" height=\"48\" fill=\"#e6eff9\" stroke=\"#2463a2\"/><text x=\"219\" y=\"83\" text-anchor=\"middle\">3</text><rect x=\"266\" y=\"53\" width=\"60\" height=\"48\" fill=\"#e6eff9\" stroke=\"#2463a2\"/><text x=\"296\" y=\"83\" text-anchor=\"middle\">4</text><rect x=\"343\" y=\"53\" width=\"60\" height=\"48\" fill=\"#e6eff9\" stroke=\"#2463a2\"/><text x=\"373\" y=\"83\" text-anchor=\"middle\">5</text><text x=\"220\" y=\"133\" text-anchor=\"middle\">En spelare på varje plats</text></g></svg></span>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>Idé:</strong> Här väljer vi både <em>vilka</em> fem spelare som ska slå och <em>i vilken ordning</em> de ska slå. När ordningen spelar roll använder vi permutationer. För första straffen finns 16 val, därefter 15, 14, 13 och 12:</p><div class=\"facit-matte\">\\[P(16,5)=16\\cdot15\\cdot14\\cdot13\\cdot12\\]</div><p>Rätt uttryck är alltså \\(P(16,5)\\). Kombinationer räknar grupper utan ordning; \\(16!\\) räknar alla 16 spelare i en lista, och \\(11!\\) räknar bara de elva som inte valts.</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(P(16,5)=16\\cdot15\\cdot14\\cdot13\\cdot12\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Permutationer: ordningen spelar roll</p><p>En ny ordning ger en ny lista. Den första straffen har 16 val, nästa 15 och så vidare.</p><div class=\"facit-matte\">\\[P(16{,}5)=16\\cdot15\\cdot14\\cdot13\\cdot12\\]</div><p>Uttrycket \\(\\binom{16}{5}\\) räknar grupper utan ordning, \\(16!\\) ordnar alla 16 spelare och \\(11!\\) ordnar dem som inte är med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(P(16{,}5)=16\\cdot15\\cdot14\\cdot13\\cdot12\\).</p></div>",
     "id": "1.20",
     "miniräknare": true,
     "geogebra": false,
@@ -4111,7 +4111,7 @@ window.BANKMATF1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Ordningen spelar roll och 5 av 16 väljs. Hur många kan slå första straffen, hur många den andra och så vidare?</p>",
+    "ledtrad": "<p>Hur många spelare kan slå den första straffen? Hur många finns kvar till den andra?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "permutationer_kombinationer"
@@ -4145,7 +4145,7 @@ window.BANKMATF1 = [
     "typ": "välja grupp utan ordning",
     "poang": "1/0/0",
     "t": "<p>Ur en trupp med 23 spelare ska fem väljas till en grupp. Ordningen saknar betydelse. Hur många olika grupper kan väljas?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>Idé:</strong> Vi ska bara välja vilka fem spelare som ingår. Det spelar ingen roll i vilken ordning de väljs, så vi använder en kombination.</p><div class=\"facit-matte\">\\[\\binom{23}{5}=\\frac{23!}{5!18!}=\\mathbf{33\\,649}\\]</div><p>Det finns alltså <strong>33 649 olika grupper</strong>.</p><p class=\"facit-svar\"><strong>Svar:</strong> 33 649 grupper.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kombinationer: ordningen spelar ingen roll</p><div class=\"facit-matte\">\\[\\binom{23}{5}=\\frac{23!}{5!\\cdot18!}=33\\,649\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 33 649 grupper.</p></div>",
     "id": "1.21",
     "miniräknare": true,
     "geogebra": false,
@@ -4158,7 +4158,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "antal_satt",
-    "ledtrad": "<p>Ordningen spelar ingen roll, så antalet är \\(\\binom nk\\), där n är antalet att välja bland och k antalet som väljs.</p>",
+    "ledtrad": "<p>Blir det en ny grupp om samma spelare väljs i en annan ordning?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "permutationer_kombinationer"
@@ -4171,7 +4171,7 @@ window.BANKMATF1 = [
     "typ": "ordna grupper i block",
     "poang": "0/2/0",
     "t": "<span class=\"fig\"><svg width=\"470\" height=\"215\" viewBox=\"0 0 480 220\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Tre block med geografiböcker, religionsböcker och romaner som ska stå tillsammans\">\n<rect width=\"480\" height=\"220\" fill=\"white\"/>\n<rect x=\"30\" y=\"60\" width=\"170\" height=\"86\" rx=\"7\" fill=\"#2C62A8\" fill-opacity=\".12\" stroke=\"#2C62A8\" stroke-width=\"2.2\"/><text x=\"115\" y=\"98\" font-size=\"15\" text-anchor=\"middle\">6 geografiböcker</text>\n<rect x=\"212\" y=\"60\" width=\"128\" height=\"86\" rx=\"7\" fill=\"#2E7D52\" fill-opacity=\".12\" stroke=\"#2E7D52\" stroke-width=\"2.2\"/><text x=\"276\" y=\"98\" font-size=\"15\" text-anchor=\"middle\">4 religionsböcker</text>\n<rect x=\"352\" y=\"60\" width=\"100\" height=\"86\" rx=\"7\" fill=\"#B48A18\" fill-opacity=\".12\" stroke=\"#B48A18\" stroke-width=\"2.2\"/><text x=\"402\" y=\"98\" font-size=\"15\" text-anchor=\"middle\">3 romaner</text>\n<line x1=\"20\" y1=\"152\" x2=\"462\" y2=\"152\" stroke=\"#333\" stroke-width=\"4\"/>\n\n</svg></span><p>I en bokhylla ska 6 geografiböcker, 4 religionsböcker och 3 romaner ställas så att böcker av samma kategori står tillsammans. Alla böcker är olika. Hur många ordningar finns?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Ordningen på böckerna spelar roll. De tre kategoriblocken kan ordnas på \\(3!\\) sätt. Inom blocken finns \\(6!\\), \\(4!\\) respektive \\(3!\\) ordningar. Totalt</p><div class=\"facit-matte\">\\[3!\\cdot6!\\cdot4!\\cdot3!=\\mathbf{622\\,080}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 622 080 ordningar.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Behandla dem som hör ihop som ett block</p><p>Varje kategori är ett block. De tre blocken kan ordnas på \\(3!\\) sätt.</p></li><li><p class=\"facit-rubrik\">Ordna böckerna inom varje block</p><div class=\"facit-matte\">\\[6!\\cdot4!\\cdot3!\\]</div></li><li><p class=\"facit-rubrik\">Multiplikationsprincipen: varje val kan kombineras med de andra</p><div class=\"facit-matte\">\\[3!\\cdot6!\\cdot4!\\cdot3!=622\\,080\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 622 080 ordningar.</p></div>",
     "id": "1.26",
     "miniräknare": true,
     "geogebra": false,
@@ -4185,7 +4185,7 @@ window.BANKMATF1 = [
       "resonemang"
     ],
     "svarFormat": "antal_satt",
-    "ledtrad": "<p>Behandla det som måste sitta ihop som ett block. Räkna både blockets placering bland övriga objekt och eventuell intern ordning i blocket.</p>",
+    "ledtrad": "<p>På hur många sätt kan de tre kategorierna ordnas? På hur många sätt kan böckerna ordnas inom varje kategori?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "permutationer_kombinationer"
@@ -4198,7 +4198,7 @@ window.BANKMATF1 = [
     "typ": "antal pokerhänder",
     "poang": "2/0/0",
     "t": "<p>En pokerhand består av 5 kort ur en kortlek med 52 kort. Hur många olika händer finns?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>Idé:</strong> En pokerhand bestäms av vilka fem kort som ingår; kortens ordning spelar ingen roll. Därför använder vi kombinationer.</p><div class=\"facit-matte\">\\[\\binom{52}{5}=\\frac{52!}{5!47!}=\\mathbf{2\\,598\\,960}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 2 598 960 händer.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kombinationer: ordningen spelar ingen roll</p><p>En hand bestäms bara av vilka fem kort som ingår.</p><div class=\"facit-matte\">\\[\\binom{52}{5}=\\frac{52!}{5!\\cdot47!}=2\\,598\\,960\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 598 960 händer.</p></div>",
     "id": "1.27",
     "miniräknare": true,
     "geogebra": false,
@@ -4211,7 +4211,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "antal_satt",
-    "ledtrad": "<p>Ordningen spelar ingen roll, så antalet är \\(\\binom nk\\), där n är antalet att välja bland och k antalet som väljs.</p>",
+    "ledtrad": "<p>Blir det en ny hand om korten kommer i en annan ordning?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "permutationer_kombinationer"
@@ -4224,7 +4224,7 @@ window.BANKMATF1 = [
     "typ": "tolka och använda kombinationsformel",
     "poang": "2/0/0",
     "t": "<p>Förklara med ord vad \\(\\binom nk\\) betyder och skriv formeln med fakulteter.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>Nyckelidé:</strong> Eftersom bara vilka objekt som väljs är viktiga och inte deras inbördes ordning används kombinationer. Då räknas varje grupp en gång med \\(\\binom{n}{k}\\), i stället för en gång för varje möjlig ordning. \\(\\binom nk\\) är antalet sätt att välja \\(k\\) objekt bland \\(n\\) när ordningen inte spelar roll. Formeln är</p><div class=\"facit-matte\">\\[\\binom nk=\\frac{n!}{k!(n-k)!}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\binom nk\\) är antalet sätt att välja \\(k\\) av \\(n\\) objekt när ordningen inte spelar roll: \\(\\binom nk=\\dfrac{n!}{k!(n-k)!}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förklara med ord</p><p>\\(\\binom nk\\) är antalet sätt att välja \\(k\\) objekt bland \\(n\\) olika objekt när ordningen inte spelar någon roll.</p></li><li><p class=\"facit-rubrik\">Utgå från antalet ordnade urval</p><div class=\"facit-matte\">\\[P(n,k)=\\frac{n!}{(n-k)!}\\]</div></li><li><p class=\"facit-rubrik\">Dividera med antalet ordningar av de valda</p><p>Varje grupp med \\(k\\) objekt kan ordnas på \\(k!\\) sätt men ska bara räknas en gång.</p><div class=\"facit-matte\">\\[\\binom nk=\\frac{n!}{k!(n-k)!}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\binom nk\\) är antalet sätt att välja \\(k\\) av \\(n\\) objekt när ordningen inte spelar roll: \\(\\binom nk=\\frac{n!}{k!(n-k)!}\\).</p></div>",
     "id": "1.28",
     "miniräknare": true,
     "geogebra": false,
@@ -4237,7 +4237,7 @@ window.BANKMATF1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>\\(\\binom nk\\) är antalet sätt att välja k föremål bland n när ordningen inte spelar roll.</p>",
+    "ledtrad": "<p>Vad står talen \\(n\\) och \\(k\\) för? Spelar ordningen någon roll?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "permutationer_kombinationer"
@@ -4322,7 +4322,7 @@ window.BANKMATF1 = [
     "typ": "jämföra ordnade och oordnade urval",
     "poang": "4/0/0",
     "t": "<p>Av 33 elever ska 9 delta i en aktivitet.</p><ol type=\"a\"><li>Hur många olika köordningar kan 9 av eleverna bilda?</li><li>Hur många olika grupper om 9 elever kan väljas om ordningen inte spelar roll?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p><strong>Nyckelidé:</strong> I en kö spelar ordningen roll, så använd ett ordnat urval.</p><div class=\"facit-matte\">\\[P(33,9)=\\frac{33!}{24!}=13\\,995\\,229\\,248\\,000\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(13\\,995\\,229\\,248\\,000\\approx 1{,}40\\cdot 10^{13}\\).</p><p>En miniräknare visar oftast \\(1{,}399522925\\cdot 10^{13}\\). Ett korrekt avrundat svar i grundpotensform godtas.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p><strong>Nyckelidé:</strong> I en grupp spelar ordningen inte roll, så använd en kombination.</p><div class=\"facit-matte\">\\[\\binom{33}{9}=38\\,567\\,100\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(38\\,567\\,100\\).</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Permutationer: ordningen spelar roll</p><p>I en kö har varje plats betydelse.</p><div class=\"facit-matte\">\\[P(33{,}9)=\\frac{33!}{24!}=13\\,995\\,229\\,248\\,000\\]</div><p>En miniräknare visar oftast \\(1{,}399522925\\cdot10^{13}\\). Ett rätt avrundat svar i grundpotensform godtas.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(13\\,995\\,229\\,248\\,000\\approx1{,}40\\cdot10^{13}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kombinationer: ordningen spelar ingen roll</p><p>Samma nio elever bildar samma grupp, hur de än väljs.</p><div class=\"facit-matte\">\\[\\binom{33}{9}=\\frac{33!}{9!\\cdot24!}=38\\,567\\,100\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 38 567 100 grupper.</p></div></div></div>",
     "id": "1.32",
     "miniräknare": true,
     "geogebra": false,
@@ -4358,17 +4358,17 @@ window.BANKMATF1 = [
       {
         "etikett": "a",
         "t": "<p>Av 33 elever ska 9 delta i en aktivitet.</p><div class=\"spel-en-del\">Hur många olika köordningar kan 9 av eleverna bilda?</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>Nyckelidé:</strong> I en kö spelar ordningen roll, så använd ett ordnat urval.</p><div class=\"facit-matte\">\\[P(33,9)=\\frac{33!}{24!}=13\\,995\\,229\\,248\\,000\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(13\\,995\\,229\\,248\\,000\\approx 1{,}40\\cdot 10^{13}\\).</p><p>En miniräknare visar oftast \\(1{,}399522925\\cdot 10^{13}\\). Ett korrekt avrundat svar i grundpotensform godtas.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Permutationer: ordningen spelar roll</p><p>I en kö har varje plats betydelse.</p><div class=\"facit-matte\">\\[P(33{,}9)=\\frac{33!}{24!}=13\\,995\\,229\\,248\\,000\\]</div><p>En miniräknare visar oftast \\(1{,}399522925\\cdot10^{13}\\). Ett rätt avrundat svar i grundpotensform godtas.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(13\\,995\\,229\\,248\\,000\\approx1{,}40\\cdot10^{13}\\).</p></div>",
         "niva": "E"
       },
       {
         "etikett": "b",
         "t": "<p>Av 33 elever ska 9 delta i en aktivitet.</p><div class=\"spel-en-del\">Hur många olika grupper om 9 elever kan väljas om ordningen inte spelar roll?</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>Nyckelidé:</strong> I en grupp spelar ordningen inte roll, så använd en kombination.</p><div class=\"facit-matte\">\\[\\binom{33}{9}=38\\,567\\,100\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(38\\,567\\,100\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kombinationer: ordningen spelar ingen roll</p><p>Samma nio elever bildar samma grupp, hur de än väljs.</p><div class=\"facit-matte\">\\[\\binom{33}{9}=\\frac{33!}{9!\\cdot24!}=38\\,567\\,100\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 38 567 100 grupper.</p></div>",
         "niva": "E"
       }
     ],
-    "ledtrad": "<p>Köordningar: ordningen spelar roll. Grupper: ordningen spelar ingen roll, så dela med \\(9!\\).</p>",
+    "ledtrad": "<p>Blir det ett nytt resultat om två av de valda eleverna byter plats?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "permutationer_kombinationer"
@@ -4453,7 +4453,7 @@ window.BANKMATF1 = [
     "typ": "permutationer med upprepade objekt",
     "poang": "0/2/0",
     "t": "<span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 456 84\" style=\"width:100%;max-width:456px\" role=\"img\" aria-label=\"Bokstavsbrickor: MATEMATIK\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><rect x=\"12\" y=\"18\" width=\"40\" height=\"48\" rx=\"5\" fill=\"#edf3fb\" stroke=\"#2c62a8\" stroke-width=\"2\"/><text x=\"32\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"24\" fill=\"#182435\">M</text><rect x=\"60\" y=\"18\" width=\"40\" height=\"48\" rx=\"5\" fill=\"#edf3fb\" stroke=\"#2c62a8\" stroke-width=\"2\"/><text x=\"80\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"24\" fill=\"#182435\">A</text><rect x=\"108\" y=\"18\" width=\"40\" height=\"48\" rx=\"5\" fill=\"#edf3fb\" stroke=\"#2c62a8\" stroke-width=\"2\"/><text x=\"128\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"24\" fill=\"#182435\">T</text><rect x=\"156\" y=\"18\" width=\"40\" height=\"48\" rx=\"5\" fill=\"#edf3fb\" stroke=\"#2c62a8\" stroke-width=\"2\"/><text x=\"176\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"24\" fill=\"#182435\">E</text><rect x=\"204\" y=\"18\" width=\"40\" height=\"48\" rx=\"5\" fill=\"#edf3fb\" stroke=\"#2c62a8\" stroke-width=\"2\"/><text x=\"224\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"24\" fill=\"#182435\">M</text><rect x=\"252\" y=\"18\" width=\"40\" height=\"48\" rx=\"5\" fill=\"#edf3fb\" stroke=\"#2c62a8\" stroke-width=\"2\"/><text x=\"272\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"24\" fill=\"#182435\">A</text><rect x=\"300\" y=\"18\" width=\"40\" height=\"48\" rx=\"5\" fill=\"#edf3fb\" stroke=\"#2c62a8\" stroke-width=\"2\"/><text x=\"320\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"24\" fill=\"#182435\">T</text><rect x=\"348\" y=\"18\" width=\"40\" height=\"48\" rx=\"5\" fill=\"#edf3fb\" stroke=\"#2c62a8\" stroke-width=\"2\"/><text x=\"368\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"24\" fill=\"#182435\">I</text><rect x=\"396\" y=\"18\" width=\"40\" height=\"48\" rx=\"5\" fill=\"#edf3fb\" stroke=\"#2c62a8\" stroke-width=\"2\"/><text x=\"416\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"24\" fill=\"#182435\">K</text></svg></span><p>Hur många olika bokstavsordningar kan bildas av bokstäverna i ordet MATEMATIK?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Här gör den det, vilket är signalen för permutationer. Ordet har 9 bokstäver. A, M och T förekommer vardera två gånger. Därför blir antalet</p><div class=\"facit-matte\">\\[\\frac{9!}{2!2!2!}=\\mathbf{45\\,360}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 45 360 ordningar.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna bokstäverna</p><p>Ordet har 9 bokstäver. M, A och T förekommer två gånger var.</p></li><li><p class=\"facit-rubrik\">Dividera med antalet byten av likadana bokstäver</p><div class=\"facit-matte\">\\[\\frac{9!}{2!\\cdot2!\\cdot2!}=45\\,360\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 45 360 ordningar.</p></div>",
     "id": "1.40",
     "miniräknare": true,
     "geogebra": false,
@@ -4467,7 +4467,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Börja med alla permutationer som om objekten vore olika. Dividera sedan med fakulteten för varje grupp av identiska objekt.</p>",
+    "ledtrad": "<p>Vilka bokstäver förekommer mer än en gång? Vad händer när två likadana bokstäver byter plats?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "permutationer_kombinationer"
@@ -4480,7 +4480,7 @@ window.BANKMATF1 = [
     "typ": "prispall",
     "poang": "1/0/0",
     "t": "<p>Åtta finalister tävlar i ett lopp. På hur många sätt kan guld, silver och brons fördelas?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>Idé:</strong> Vi väljer tre personer men platserna guld, silver och brons är olika. Därför spelar ordningen roll och vi använder permutationer. För guldet finns 8 val, för silvret 7 återstående val och för bronset 6:</p><div class=\"facit-matte\">\\[P(8,3)=8\\cdot7\\cdot6=\\mathbf{336}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 336 sätt.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Permutationer: ordningen spelar roll</p><p>Medaljerna är olika. Guldet har 8 val, silvret 7 och bronset 6.</p><div class=\"facit-matte\">\\[P(8{,}3)=8\\cdot7\\cdot6=336\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 336 sätt.</p></div>",
     "id": "1.69",
     "miniräknare": false,
     "geogebra": false,
@@ -4493,7 +4493,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Ordningen spelar roll och bara några väljs. Det första valet kan göras på n sätt, nästa på \\(n-1\\) sätt och så vidare.</p>",
+    "ledtrad": "<p>Hur många kan ta guld? Hur många finns sedan kvar till silver och brons?</p>",
     "traningsniva": 1,
     "omrTidigare": [
       "permutationer_kombinationer"
@@ -4506,7 +4506,7 @@ window.BANKMATF1 = [
     "typ": "spellista",
     "poang": "1/0/0",
     "t": "<p>Sju olika låtar ska placeras i en spellista. På hur många olika sätt kan hela spellistan ordnas?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>Idé:</strong> Alla sju låtar används och varje ny ordning ger en ny spellista. Det är därför en permutation av 7 olika objekt.</p><div class=\"facit-matte\">\\[7!=7\\cdot6\\cdot5\\cdot4\\cdot3\\cdot2\\cdot1=\\mathbf{5040}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 5040 sätt.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Permutationer: alla objekt ska ordnas</p><div class=\"facit-matte\">\\[7!=7\\cdot6\\cdot5\\cdot4\\cdot3\\cdot2\\cdot1=5\\,040\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 040 sätt.</p></div>",
     "id": "1.70",
     "miniräknare": false,
     "geogebra": false,
@@ -4519,7 +4519,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "antal_satt",
-    "ledtrad": "<p>Alla ska ordnas, så antalet ordningar är \\(n!\\).</p>",
+    "ledtrad": "<p>Hur många låtar kan spelas först? Hur många finns kvar till nästa plats?</p>",
     "traningsniva": 1,
     "omrTidigare": [
       "permutationer_kombinationer"
@@ -4532,7 +4532,7 @@ window.BANKMATF1 = [
     "typ": "ordningsvillkor före",
     "poang": "0/2/0",
     "t": "<p>Åtta olika presentationer ska hållas under en dag. Presentation A måste ligga före presentation B, men i övrigt finns inga begränsningar.</p><p>Hur många ordningar är möjliga?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>Idé:</strong> Utan villkor finns \\(8!\\) ordningar. För varje ordning där A ligger före B finns en motsvarande ordning där A och B byter plats. Exakt hälften uppfyller därför villkoret:</p><div class=\"facit-matte\">\\[\\frac{8!}{2}=\\mathbf{20\\,160}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 20 160 ordningar.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla ordningar</p><div class=\"facit-matte\">\\[8!=40\\,320\\]</div></li><li><p class=\"facit-rubrik\">A kommer före B i hälften av ordningarna</p><p>Byt plats på A och B. Då bildar varje ordning med A före B ett par med en ordning där B kommer före A.</p><div class=\"facit-matte\">\\[\\frac{40\\,320}{2}=20\\,160\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 160 ordningar.</p></div>",
     "id": "1.71",
     "miniräknare": true,
     "geogebra": false,
@@ -4545,7 +4545,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Räkna alla ordningar. I precis hälften av dem kommer A före B.</p>",
+    "ledtrad": "<p>Vad händer med en ordning om A och B byter plats? Hur stor del av alla ordningar har A före B?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "permutationer_kombinationer"
@@ -4558,7 +4558,7 @@ window.BANKMATF1 = [
     "typ": "två objekt intill",
     "poang": "0/2/0",
     "t": "<p>Nio olika böcker ska ställas på en hylla. Två bestämda böcker ska stå bredvid varandra.</p><p>På hur många sätt kan böckerna ordnas?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>Idé:</strong> Betrakta de två bestämda böckerna som ett block. Då har vi blocket plus sju andra böcker, alltså 8 objekt att ordna. De 8 objekten kan ordnas på \\(8!\\) sätt. Inuti blocket kan böckerna ligga i 2 ordningar.</p><div class=\"facit-matte\">\\[2\\cdot8!=\\mathbf{80\\,640}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 80 640 sätt.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Behandla dem som hör ihop som ett block</p><p>Blocket och de 7 andra böckerna är 8 objekt. De kan ordnas på \\(8!\\) sätt.</p></li><li><p class=\"facit-rubrik\">Ordna böckerna i blocket</p><p>De två böckerna kan stå i 2 ordningar.</p><div class=\"facit-matte\">\\[2\\cdot8!=80\\,640\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 80 640 sätt.</p></div>",
     "id": "1.72",
     "miniräknare": true,
     "geogebra": false,
@@ -4571,7 +4571,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "antal_satt",
-    "ledtrad": "<p>Se de som ska stå tillsammans som ett enda block. Ordna blocken och multiplicera med antalet ordningar inne i blocket.</p>",
+    "ledtrad": "<p>Hur många saker ska ordnas om de två böckerna räknas som en? Kan de två byta plats med varandra?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "permutationer_kombinationer"
@@ -4584,7 +4584,7 @@ window.BANKMATF1 = [
     "typ": "kombinationer med minst-villkor",
     "poang": "0/2/0",
     "t": "<p>En grupp på 5 personer ska väljas bland 13 personer. Fyra personer har en särskild kompetens.</p><p>Hur många grupper innehåller minst två av de fyra?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Välj antingen två, tre eller fyra personer med särskild kompetens. Fyll resten av femgruppen med personer utan denna kompetens. Fallen överlappar inte. Dela upp i disjunkta fall efter hur många av de fyra särskilda personerna som väljs:</p><div class=\"facit-matte\">\\[\\sum_{k=2}^4\\binom4k\\binom{9}{5-k}=657\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 657 grupper.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela upp i fall efter antalet med särskild kompetens</p><p>De andra väljs bland de \\(13-4=9\\) personer som saknar kompetensen.</p><div class=\"facit-matte\">\\[\\text{2 av de fyra:}\\quad\\binom42\\binom93=6\\cdot84=504\\]</div><div class=\"facit-matte\">\\[\\text{3 av de fyra:}\\quad\\binom43\\binom92=4\\cdot36=144\\]</div><div class=\"facit-matte\">\\[\\text{4 av de fyra:}\\quad\\binom44\\binom91=1\\cdot9=9\\]</div></li><li><p class=\"facit-rubrik\">Additionsprincipen: addera antalen när bara ett av fallen väljs</p><div class=\"facit-matte\">\\[504+144+9=657\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 657 grupper.</p></div>",
     "id": "1.465",
     "miniräknare": true,
     "geogebra": false,
@@ -4599,7 +4599,7 @@ window.BANKMATF1 = [
       "problemlösning"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Dela upp i fall efter hur många som väljs ur varje grupp, multiplicera inom varje fall och addera fallen. Fallen är 2, 3 eller 4 av de fyra.</p>",
+    "ledtrad": "<p>Hur många av de fyra kan ingå i gruppen? Hur många väljs då bland de andra?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "permutationer_kombinationer"
@@ -4612,7 +4612,7 @@ window.BANKMATF1 = [
     "typ": "upprepade bokstäver",
     "poang": "0/2/0",
     "t": "<span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 456 84\" style=\"width:100%;max-width:456px\" role=\"img\" aria-label=\"Bokstavsbrickor: STATISTIK\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><rect x=\"12\" y=\"18\" width=\"40\" height=\"48\" rx=\"5\" fill=\"#edf3fb\" stroke=\"#2c62a8\" stroke-width=\"2\"/><text x=\"32\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"24\" fill=\"#182435\">S</text><rect x=\"60\" y=\"18\" width=\"40\" height=\"48\" rx=\"5\" fill=\"#edf3fb\" stroke=\"#2c62a8\" stroke-width=\"2\"/><text x=\"80\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"24\" fill=\"#182435\">T</text><rect x=\"108\" y=\"18\" width=\"40\" height=\"48\" rx=\"5\" fill=\"#edf3fb\" stroke=\"#2c62a8\" stroke-width=\"2\"/><text x=\"128\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"24\" fill=\"#182435\">A</text><rect x=\"156\" y=\"18\" width=\"40\" height=\"48\" rx=\"5\" fill=\"#edf3fb\" stroke=\"#2c62a8\" stroke-width=\"2\"/><text x=\"176\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"24\" fill=\"#182435\">T</text><rect x=\"204\" y=\"18\" width=\"40\" height=\"48\" rx=\"5\" fill=\"#edf3fb\" stroke=\"#2c62a8\" stroke-width=\"2\"/><text x=\"224\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"24\" fill=\"#182435\">I</text><rect x=\"252\" y=\"18\" width=\"40\" height=\"48\" rx=\"5\" fill=\"#edf3fb\" stroke=\"#2c62a8\" stroke-width=\"2\"/><text x=\"272\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"24\" fill=\"#182435\">S</text><rect x=\"300\" y=\"18\" width=\"40\" height=\"48\" rx=\"5\" fill=\"#edf3fb\" stroke=\"#2c62a8\" stroke-width=\"2\"/><text x=\"320\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"24\" fill=\"#182435\">T</text><rect x=\"348\" y=\"18\" width=\"40\" height=\"48\" rx=\"5\" fill=\"#edf3fb\" stroke=\"#2c62a8\" stroke-width=\"2\"/><text x=\"368\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"24\" fill=\"#182435\">I</text><rect x=\"396\" y=\"18\" width=\"40\" height=\"48\" rx=\"5\" fill=\"#edf3fb\" stroke=\"#2c62a8\" stroke-width=\"2\"/><text x=\"416\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"24\" fill=\"#182435\">K</text></svg></span><p>Hur många olika bokstavsordningar kan bildas av bokstäverna i ordet <strong>STATISTIK</strong>?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Ordet har 9 bokstäver. T förekommer 3 gånger, S 2 gånger och I 2 gånger. Om alla bokstäver vore olika skulle vi ha \\(9!\\) ordningar, men byten mellan identiska bokstäver ger inga nya ord.</p><div class=\"facit-matte\">\\[\\frac{9!}{3!2!2!}=\\mathbf{15\\,120}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 15 120 ordningar.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna bokstäverna</p><p>Ordet har 9 bokstäver. T förekommer tre gånger, S två gånger och I två gånger.</p></li><li><p class=\"facit-rubrik\">Dividera med antalet byten av likadana bokstäver</p><div class=\"facit-matte\">\\[\\frac{9!}{3!\\cdot2!\\cdot2!}=15\\,120\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 120 ordningar.</p></div>",
     "id": "1.73",
     "miniräknare": true,
     "geogebra": false,
@@ -4626,7 +4626,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Börja med alla permutationer som om objekten vore olika. Dividera sedan med fakulteten för varje grupp av identiska objekt.</p>",
+    "ledtrad": "<p>Vilka bokstäver förekommer mer än en gång? Vad händer när två likadana bokstäver byter plats?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "permutationer_kombinationer"
@@ -4638,14 +4638,14 @@ window.BANKMATF1 = [
     "niva": "C",
     "typ": "inte bredvid varandra",
     "poang": "0/2/0",
-    "t": "<p>Tio personer ska ställa sig på led. Två bestämda personer, A och B, vill inte stå bredvid varandra.</p><p>Hur många ordningar är möjliga?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>Idé:</strong> Räkna alla ordningar och ta bort dem där A och B står bredvid varandra. Alla ordningar: \\(10!\\). Om A och B står ihop behandlas de som ett block. Då ordnas 9 objekt på \\(9!\\) sätt och blocket kan vara AB eller BA.</p><div class=\"facit-matte\">\\[10!-2\\cdot9!=3\\,628\\,800-725\\,760=\\mathbf{2\\,903\\,040}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 2 903 040 ordningar.</p></div>",
+    "t": "<p>Nio personer ska ställa sig på led. Två bestämda personer, A och B, vill inte stå bredvid varandra.</p><p>Hur många ordningar är möjliga?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla ordningar</p><div class=\"facit-matte\">\\[9!=362\\,880\\]</div></li><li><p class=\"facit-rubrik\">Räkna ordningarna där A och B står bredvid varandra</p><p>Behandla A och B som ett block. Blocket och de 7 andra är 8 objekt, och blocket kan vara AB eller BA.</p><div class=\"facit-matte\">\\[2\\cdot8!=80\\,640\\]</div></li><li><p class=\"facit-rubrik\">Dra bort dem som inte är tillåtna</p><div class=\"facit-matte\">\\[362\\,880-80\\,640=282\\,240\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 282 240 ordningar.</p></div>",
     "id": "1.74",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Permutationer och ordningar med placeringsvillkor",
     "svarstyp": "numeriskt",
-    "rättSvar": 2903040,
+    "rättSvar": 282240,
     "tolerans": null,
     "självrättning": true,
     "formaga": [
@@ -4653,7 +4653,7 @@ window.BANKMATF1 = [
       "resonemang"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Prova komplement eller luckmetoden. Vid komplement räknar du alla ordningar och drar bort dem där de förbjudna objekten ligger tillsammans som ett block.</p>",
+    "ledtrad": "<p>Är det lättare att räkna ordningarna där A och B står bredvid varandra?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "permutationer_kombinationer"
@@ -4666,7 +4666,7 @@ window.BANKMATF1 = [
     "typ": "personer på ändplatser",
     "poang": "0/2/0",
     "t": "<p>Sju personer ska stå på led. Två bestämda lärare ska stå på de två yttersta platserna.</p><p>På hur många sätt kan ledet ordnas?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Lärarna kan byta plats med varandra på \\(2!\\) sätt. De fem övriga personerna kan ordnas på mittplatserna på \\(5!\\) sätt.</p><div class=\"facit-matte\">\\[2!\\cdot5!=\\mathbf{240}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 240 sätt.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Börja med platserna som har ett villkor</p><p>De två lärarna kan ställa sig ytterst på \\(2!\\) sätt.</p></li><li><p class=\"facit-rubrik\">Ordna de andra</p><p>De fem andra personerna kan ordnas på \\(5!\\) sätt.</p></li><li><p class=\"facit-rubrik\">Multiplikationsprincipen: varje val kan kombineras med de andra</p><div class=\"facit-matte\">\\[2!\\cdot5!=2\\cdot120=240\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 240 sätt.</p></div>",
     "id": "1.75",
     "miniräknare": true,
     "geogebra": false,
@@ -4679,7 +4679,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Lärarna kan stå på de yttersta platserna på 2 sätt. Hur många sätt kan de övriga fem ordnas?</p>",
+    "ledtrad": "<p>Vilka platser har ett villkor? Hur många personer är kvar till de andra platserna?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "permutationer_kombinationer"
@@ -4692,7 +4692,7 @@ window.BANKMATF1 = [
     "typ": "inga särskilda böcker intill",
     "poang": "0/1/1",
     "t": "<span class=\"fig\"><svg width=\"440\" height=\"215\" viewBox=\"0 0 450 220\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Åtta böcker på en hylla där tre är matematikböcker\">\n<rect width=\"450\" height=\"220\" fill=\"white\"/>\n<rect x=\"52\" y=\"74\" width=\"34\" height=\"96\" fill=\"#ddd\" fill-opacity=\"1\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"98\" y=\"60\" width=\"34\" height=\"110\" fill=\"#ddd\" fill-opacity=\"1\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"144\" y=\"82\" width=\"34\" height=\"88\" fill=\"#2C62A8\" fill-opacity=\".22\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"161\" y=\"132\" font-size=\"15\" text-anchor=\"middle\" fill=\"#2C62A8\" font-weight=\"700\">M</text><rect x=\"190\" y=\"66\" width=\"34\" height=\"104\" fill=\"#ddd\" fill-opacity=\"1\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"236\" y=\"78\" width=\"34\" height=\"92\" fill=\"#2C62A8\" fill-opacity=\".22\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"253\" y=\"130\" font-size=\"15\" text-anchor=\"middle\" fill=\"#2C62A8\" font-weight=\"700\">M</text><rect x=\"282\" y=\"58\" width=\"34\" height=\"112\" fill=\"#ddd\" fill-opacity=\"1\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"328\" y=\"70\" width=\"34\" height=\"100\" fill=\"#ddd\" fill-opacity=\"1\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"374\" y=\"80\" width=\"34\" height=\"90\" fill=\"#2C62A8\" fill-opacity=\".22\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"391\" y=\"131\" font-size=\"15\" text-anchor=\"middle\" fill=\"#2C62A8\" font-weight=\"700\">M</text>\n<line x1=\"34\" y1=\"170\" x2=\"426\" y2=\"170\" stroke=\"#333\" stroke-width=\"5\"/>\n<text x=\"225\" y=\"200\" font-size=\"15\" text-anchor=\"middle\">8 olika böcker, varav 3 matematikböcker (M)</text>\n</svg></span><p>Åtta olika böcker ska ställas på en hylla. Tre av böckerna är matematikböcker. Ingen av matematikböckerna får stå bredvid en annan matematikbok.</p><p>På hur många sätt kan böckerna ordnas?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>Nyckelidé:</strong> Placera först de fem övriga böckerna. De kan ordnas på \\(5!\\) sätt.</p><span class=\"fig\"><svg width=\"440\" height=\"235\" viewBox=\"0 0 450 240\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"De fem övriga böckerna skapar sex luckor där matematikböckerna kan placeras\">\n<rect width=\"450\" height=\"240\" fill=\"white\"/>\n<rect x=\"105\" y=\"70\" width=\"36\" height=\"100\" fill=\"#ddd\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"161\" y=\"58\" width=\"36\" height=\"112\" fill=\"#ddd\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"217\" y=\"78\" width=\"36\" height=\"92\" fill=\"#ddd\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"273\" y=\"64\" width=\"36\" height=\"106\" fill=\"#ddd\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"329\" y=\"74\" width=\"36\" height=\"96\" fill=\"#ddd\" stroke=\"#333\" stroke-width=\"1.5\"/>\n<line x1=\"60\" y1=\"170\" x2=\"400\" y2=\"170\" stroke=\"#333\" stroke-width=\"5\"/>\n<path d=\"M87 178 v14\" stroke=\"#B23A2E\" stroke-width=\"2\"/><circle cx=\"87\" cy=\"199\" r=\"9\" fill=\"#fff\" stroke=\"#B23A2E\" stroke-width=\"1.8\"/><text x=\"87\" y=\"204\" font-size=\"14.77\" text-anchor=\"middle\" fill=\"#B23A2E\">1</text><path d=\"M143 178 v14\" stroke=\"#B23A2E\" stroke-width=\"2\"/><circle cx=\"143\" cy=\"199\" r=\"9\" fill=\"#fff\" stroke=\"#B23A2E\" stroke-width=\"1.8\"/><text x=\"143\" y=\"204\" font-size=\"14.77\" text-anchor=\"middle\" fill=\"#B23A2E\">2</text><path d=\"M199 178 v14\" stroke=\"#B23A2E\" stroke-width=\"2\"/><circle cx=\"199\" cy=\"199\" r=\"9\" fill=\"#fff\" stroke=\"#B23A2E\" stroke-width=\"1.8\"/><text x=\"199\" y=\"204\" font-size=\"14.77\" text-anchor=\"middle\" fill=\"#B23A2E\">3</text><path d=\"M255 178 v14\" stroke=\"#B23A2E\" stroke-width=\"2\"/><circle cx=\"255\" cy=\"199\" r=\"9\" fill=\"#fff\" stroke=\"#B23A2E\" stroke-width=\"1.8\"/><text x=\"255\" y=\"204\" font-size=\"14.77\" text-anchor=\"middle\" fill=\"#B23A2E\">4</text><path d=\"M311 178 v14\" stroke=\"#B23A2E\" stroke-width=\"2\"/><circle cx=\"311\" cy=\"199\" r=\"9\" fill=\"#fff\" stroke=\"#B23A2E\" stroke-width=\"1.8\"/><text x=\"311\" y=\"204\" font-size=\"14.77\" text-anchor=\"middle\" fill=\"#B23A2E\">5</text><path d=\"M367 178 v14\" stroke=\"#B23A2E\" stroke-width=\"2\"/><circle cx=\"367\" cy=\"199\" r=\"9\" fill=\"#fff\" stroke=\"#B23A2E\" stroke-width=\"1.8\"/><text x=\"367\" y=\"204\" font-size=\"14.77\" text-anchor=\"middle\" fill=\"#B23A2E\">6</text>\n<text x=\"225\" y=\"230\" font-size=\"18.46\" text-anchor=\"middle\">5 övriga böcker ger 6 luckor</text>\n</svg></span><p>När de står på hyllan finns 6 luckor där matematikböcker kan placeras utan att hamna bredvid varandra. Välj 3 av de 6 luckorna och ordna sedan de tre olika matematikböckerna:</p><div class=\"facit-matte\">\\[5!\\binom63 3!=120\\cdot20\\cdot6=\\mathbf{14\\,400}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 14 400 sätt.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ordna de andra böckerna först</p><p>De fem böckerna kan ordnas på \\(5!\\) sätt.</p><p><svg width=\"440\" height=\"235\" viewBox=\"0 0 450 240\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"De fem övriga böckerna skapar sex luckor där matematikböckerna kan placeras\">\n<rect width=\"450\" height=\"240\" fill=\"white\"/>\n<rect x=\"105\" y=\"70\" width=\"36\" height=\"100\" fill=\"#ddd\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"161\" y=\"58\" width=\"36\" height=\"112\" fill=\"#ddd\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"217\" y=\"78\" width=\"36\" height=\"92\" fill=\"#ddd\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"273\" y=\"64\" width=\"36\" height=\"106\" fill=\"#ddd\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"329\" y=\"74\" width=\"36\" height=\"96\" fill=\"#ddd\" stroke=\"#333\" stroke-width=\"1.5\"/>\n<line x1=\"60\" y1=\"170\" x2=\"400\" y2=\"170\" stroke=\"#333\" stroke-width=\"5\"/>\n<path d=\"M87 178 v14\" stroke=\"#B23A2E\" stroke-width=\"2\"/><circle cx=\"87\" cy=\"199\" r=\"9\" fill=\"#fff\" stroke=\"#B23A2E\" stroke-width=\"1.8\"/><text x=\"87\" y=\"204\" font-size=\"14.77\" text-anchor=\"middle\" fill=\"#B23A2E\">1</text><path d=\"M143 178 v14\" stroke=\"#B23A2E\" stroke-width=\"2\"/><circle cx=\"143\" cy=\"199\" r=\"9\" fill=\"#fff\" stroke=\"#B23A2E\" stroke-width=\"1.8\"/><text x=\"143\" y=\"204\" font-size=\"14.77\" text-anchor=\"middle\" fill=\"#B23A2E\">2</text><path d=\"M199 178 v14\" stroke=\"#B23A2E\" stroke-width=\"2\"/><circle cx=\"199\" cy=\"199\" r=\"9\" fill=\"#fff\" stroke=\"#B23A2E\" stroke-width=\"1.8\"/><text x=\"199\" y=\"204\" font-size=\"14.77\" text-anchor=\"middle\" fill=\"#B23A2E\">3</text><path d=\"M255 178 v14\" stroke=\"#B23A2E\" stroke-width=\"2\"/><circle cx=\"255\" cy=\"199\" r=\"9\" fill=\"#fff\" stroke=\"#B23A2E\" stroke-width=\"1.8\"/><text x=\"255\" y=\"204\" font-size=\"14.77\" text-anchor=\"middle\" fill=\"#B23A2E\">4</text><path d=\"M311 178 v14\" stroke=\"#B23A2E\" stroke-width=\"2\"/><circle cx=\"311\" cy=\"199\" r=\"9\" fill=\"#fff\" stroke=\"#B23A2E\" stroke-width=\"1.8\"/><text x=\"311\" y=\"204\" font-size=\"14.77\" text-anchor=\"middle\" fill=\"#B23A2E\">5</text><path d=\"M367 178 v14\" stroke=\"#B23A2E\" stroke-width=\"2\"/><circle cx=\"367\" cy=\"199\" r=\"9\" fill=\"#fff\" stroke=\"#B23A2E\" stroke-width=\"1.8\"/><text x=\"367\" y=\"204\" font-size=\"14.77\" text-anchor=\"middle\" fill=\"#B23A2E\">6</text>\n<text x=\"225\" y=\"230\" font-size=\"18.46\" text-anchor=\"middle\">5 övriga böcker ger 6 luckor</text>\n</svg></p></li><li><p class=\"facit-rubrik\">Placera matematikböckerna i luckorna</p><p>Det finns 6 luckor och högst en matematikbok får stå i varje. Välj 3 luckor och ordna sedan de tre böckerna i dem.</p><div class=\"facit-matte\">\\[\\binom63\\cdot3!=20\\cdot6=120\\]</div></li><li><p class=\"facit-rubrik\">Multiplikationsprincipen: varje val kan kombineras med de andra</p><div class=\"facit-matte\">\\[5!\\cdot120=120\\cdot120=14\\,400\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 14 400 sätt.</p></div>",
     "id": "1.76",
     "miniräknare": true,
     "geogebra": false,
@@ -4705,7 +4705,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Prova komplement eller luckmetoden. Vid komplement räknar du alla ordningar och drar bort dem där de förbjudna objekten ligger tillsammans som ett block.</p>",
+    "ledtrad": "<p>Ställ upp de andra böckerna först. Var kan matematikböckerna då stå utan att hamna bredvid varandra?</p>",
     "traningsniva": 4,
     "omrTidigare": [
       "permutationer_kombinationer"
@@ -4718,7 +4718,7 @@ window.BANKMATF1 = [
     "typ": "två föredrag i bestämd följd",
     "poang": "0/2/0",
     "t": "<p>Sex olika presentationer ska hållas på en konferens. Presentation A ska hållas direkt före presentation B.</p><p>På hur många sätt kan presentationerna ordnas?</p>",
-    "s": "<div class=\"facit-v2\"><p>Behandla A och B som ett sammanhängande block, AB. Blocket och de fyra andra presentationerna kan ordnas på \\(5!=120\\) sätt. Ordningen i blocket är redan bestämd: A före B.</p><p class=\"facit-svar\"><strong>Svar:</strong> 120 sätt.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Behandla dem som hör ihop som ett block</p><p>A kommer direkt före B, så ordningen i blocket är bestämd. Blocket AB och de 4 andra presentationerna är 5 objekt.</p><div class=\"facit-matte\">\\[5!=120\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 120 sätt.</p></div>",
     "id": "1.77",
     "miniräknare": true,
     "geogebra": false,
@@ -4731,7 +4731,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Räkna A och B som ett block. Hur många saker ska då ordnas?</p>",
+    "ledtrad": "<p>Hur många saker ska ordnas om A och B räknas som en? Kan A och B byta plats?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "permutationer_kombinationer"
@@ -4744,7 +4744,7 @@ window.BANKMATF1 = [
     "typ": "kod utan upprepning och nollrestriktion",
     "poang": "0/2/0",
     "t": "<p>En kod består av fem olika siffror. Första siffran får inte vara 0.</p><p>Hur många sådana koder finns?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>Idé:</strong> Koden kan inte börja med 0 och ingen siffra får återanvändas. Därför måste antalet val uppdateras efter varje vald siffra. Första positionen: 9 val (1–9). Därefter återstår 9 möjliga siffror, inklusive 0, sedan 8, 7 och 6.</p><div class=\"facit-matte\">\\[9\\cdot9\\cdot8\\cdot7\\cdot6=\\mathbf{27\\,216}\\]</div><p>Det finns alltså <strong>27 216 koder</strong>.</p><p class=\"facit-svar\"><strong>Svar:</strong> 27 216 koder.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><p>Den första siffran har 9 val. Sedan blir 0 tillåten, så den andra siffran har också 9 val. Därefter minskar antalet med 1 för varje plats.</p><div class=\"facit-matte\">\\[9\\cdot9\\cdot8\\cdot7\\cdot6=27\\,216\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 27 216 koder.</p></div>",
     "id": "1.78",
     "miniräknare": true,
     "geogebra": false,
@@ -4757,7 +4757,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Första siffran kan väljas på 9 sätt. Därefter finns 9, 8, 7 och 6 siffror kvar.</p>",
+    "ledtrad": "<p>Hur många siffror kan stå först? Vilka siffror är tillåtna på nästa plats?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "permutationer_kombinationer"
@@ -4771,7 +4771,7 @@ window.BANKMATF1 = [
     "poang": "2/0/0",
     "id": "1.121",
     "t": "<p>Hur många olika bokstavsordningar kan bildas av bokstäverna i ordet <em>SOLAR</em> om alla bokstäver används? Alla bokstäver ska användas en gång; resultatet behöver inte vara ett riktigt ord.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Ordet har 5 olika bokstäver. Antalet ord fås därför som antalet permutationer av 5 objekt:</p><div class=\"facit-matte\">\\[5!=120\\]</div><p class=\"facit-svar\"><strong>Det går att bilda 120 olika bokstavsordningar.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Permutationer: alla objekt ska ordnas</p><p>Ordet har 5 olika bokstäver.</p><div class=\"facit-matte\">\\[5!=5\\cdot4\\cdot3\\cdot2\\cdot1=120\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 120 bokstavsordningar.</p></div>",
     "miniräknare": false,
     "geogebra": false,
     "familj": "Permutationer och ordnade urval",
@@ -4783,7 +4783,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Alla ska ordnas, så antalet ordningar är \\(n!\\).</p>",
+    "ledtrad": "<p>Hur många bokstäver kan stå först? Hur många finns kvar till nästa plats?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "permutationer_kombinationer"
@@ -4855,7 +4855,7 @@ window.BANKMATF1 = [
     "poang": "0/2/0",
     "id": "1.123",
     "t": "<span class=\"fig\"><svg width=\"430\" height=\"175\" viewBox=\"0 0 440 180\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Hylla med tolv platser i rad\">\n<rect width=\"440\" height=\"180\" fill=\"white\"/>\n<rect x=\"30\" y=\"42\" width=\"378\" height=\"80\" fill=\"none\" stroke=\"#333\" stroke-width=\"3\"/>\n<line x1=\"61.5\" y1=\"42\" x2=\"61.5\" y2=\"122\" stroke=\"#999\" stroke-width=\"1.2\"/><line x1=\"93.0\" y1=\"42\" x2=\"93.0\" y2=\"122\" stroke=\"#999\" stroke-width=\"1.2\"/><line x1=\"124.5\" y1=\"42\" x2=\"124.5\" y2=\"122\" stroke=\"#999\" stroke-width=\"1.2\"/><line x1=\"156.0\" y1=\"42\" x2=\"156.0\" y2=\"122\" stroke=\"#999\" stroke-width=\"1.2\"/><line x1=\"187.5\" y1=\"42\" x2=\"187.5\" y2=\"122\" stroke=\"#999\" stroke-width=\"1.2\"/><line x1=\"219.0\" y1=\"42\" x2=\"219.0\" y2=\"122\" stroke=\"#999\" stroke-width=\"1.2\"/><line x1=\"250.5\" y1=\"42\" x2=\"250.5\" y2=\"122\" stroke=\"#999\" stroke-width=\"1.2\"/><line x1=\"282.0\" y1=\"42\" x2=\"282.0\" y2=\"122\" stroke=\"#999\" stroke-width=\"1.2\"/><line x1=\"313.5\" y1=\"42\" x2=\"313.5\" y2=\"122\" stroke=\"#999\" stroke-width=\"1.2\"/><line x1=\"345.0\" y1=\"42\" x2=\"345.0\" y2=\"122\" stroke=\"#999\" stroke-width=\"1.2\"/><line x1=\"376.5\" y1=\"42\" x2=\"376.5\" y2=\"122\" stroke=\"#999\" stroke-width=\"1.2\"/><line x1=\"408.0\" y1=\"42\" x2=\"408.0\" y2=\"122\" stroke=\"#999\" stroke-width=\"1.2\"/>\n<text x=\"219\" y=\"150\" font-size=\"15\" text-anchor=\"middle\">12 platser i rad – A och B får inte bli grannar</text>\n<rect x=\"30\" y=\"42\" width=\"31.5\" height=\"80\" fill=\"#2C62A8\" fill-opacity=\".13\"/>\n<text x=\"46\" y=\"90\" font-size=\"16\" text-anchor=\"middle\">A</text>\n<rect x=\"187.5\" y=\"42\" width=\"31.5\" height=\"80\" fill=\"#2E7D52\" fill-opacity=\".13\"/>\n<text x=\"203\" y=\"90\" font-size=\"16\" text-anchor=\"middle\">B</text>\n</svg></span><p>Tolv olika kemiska ämnen ska placeras på en hylla. Ämne A och ämne B får inte stå bredvid varandra eftersom de kan reagera med varandra.</p><p>På hur många sätt kan ämnena placeras?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Vi räknar först alla möjliga ordningar och drar sedan bort de förbjudna. Totalt antal ordningar av 12 olika ämnen är</p><div class=\"facit-matte\">\\[12!\\]</div><p>Om A och B står bredvid varandra kan de ses som ett block. Då har vi blocket \\(AB\\) eller \\(BA\\) samt de övriga 10 ämnena, alltså totalt 11 objekt att ordna. Det ger</p><div class=\"facit-matte\">\\[2\\cdot 11!\\]</div><p>förbjudna ordningar. Alltså blir antalet tillåtna ordningar</p><div class=\"facit-matte\">\\[12!-2\\cdot 11!=11!(12-2)=10\\cdot 11!\\]</div><p class=\"facit-svar\"><strong>Svaret är \\(399\\,168\\,000\\).</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla ordningar</p><div class=\"facit-matte\">\\[12!=479\\,001\\,600\\]</div></li><li><p class=\"facit-rubrik\">Räkna ordningarna där A och B står bredvid varandra</p><p>Behandla A och B som ett block. Blocket och de 10 andra ämnena är 11 objekt, och blocket kan vara AB eller BA.</p><div class=\"facit-matte\">\\[2\\cdot11!=79\\,833\\,600\\]</div></li><li><p class=\"facit-rubrik\">Dra bort dem som inte är tillåtna</p><div class=\"facit-matte\">\\[479\\,001\\,600-79\\,833\\,600=399\\,168\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 399 168 000 sätt.</p></div>",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Permutationer och ordnade urval",
@@ -4868,7 +4868,7 @@ window.BANKMATF1 = [
       "resonemang"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Räkna alla urval och dra bort dem som bryter mot villkoret. Räkna ordningarna där A och B står bredvid varandra med ett block.</p>",
+    "ledtrad": "<p>Är det lättare att räkna placeringarna där A och B står bredvid varandra?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "permutationer_kombinationer"
@@ -4881,7 +4881,7 @@ window.BANKMATF1 = [
     "typ": "ordna personer i rad",
     "poang": "2/0/0",
     "t": "<p>Sex olika personer ställer sig i en kö. På hur många sätt kan de stå?</p>",
-    "s": "<div class=\"facit-v2\"><p>Första platsen i kön kan tas av någon av de 6 personerna. När den är fylld finns 5 personer kvar till nästa plats, sedan 4 och så vidare.</p><p>Multiplicera antalet val för de sex platserna:</p><div class=\"facit-matte\">\\[6\\cdot5\\cdot4\\cdot3\\cdot2\\cdot1=6!=720.\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 720 sätt.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Permutationer: alla objekt ska ordnas</p><p>Den första platsen har 6 val. Sedan finns 5 personer kvar till nästa plats, 4 till platsen efter och så vidare.</p><div class=\"facit-matte\">\\[6\\cdot5\\cdot4\\cdot3\\cdot2\\cdot1=6!=720\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 720 sätt.</p></div>",
     "id": "1.136",
     "miniräknare": false,
     "geogebra": false,
@@ -4894,7 +4894,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "antal_satt",
-    "ledtrad": "<p>Hur många personer kan stå först? Hur många finns sedan kvar till nästa plats?</p>",
+    "ledtrad": "<p>Hur många personer kan stå först? Hur många finns kvar till nästa plats?</p>",
     "traningsniva": 1,
     "omrTidigare": [
       "permutationer_kombinationer"
@@ -4907,7 +4907,7 @@ window.BANKMATF1 = [
     "typ": "permutation med upprepade bokstäver",
     "poang": "1/1/0",
     "t": "<span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 312 84\" style=\"width:100%;max-width:312px\" role=\"img\" aria-label=\"Bokstavsbrickor: ANANAS\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><rect x=\"12\" y=\"18\" width=\"40\" height=\"48\" rx=\"5\" fill=\"#edf3fb\" stroke=\"#2c62a8\" stroke-width=\"2\"/><text x=\"32\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"24\" fill=\"#182435\">A</text><rect x=\"60\" y=\"18\" width=\"40\" height=\"48\" rx=\"5\" fill=\"#edf3fb\" stroke=\"#2c62a8\" stroke-width=\"2\"/><text x=\"80\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"24\" fill=\"#182435\">N</text><rect x=\"108\" y=\"18\" width=\"40\" height=\"48\" rx=\"5\" fill=\"#edf3fb\" stroke=\"#2c62a8\" stroke-width=\"2\"/><text x=\"128\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"24\" fill=\"#182435\">A</text><rect x=\"156\" y=\"18\" width=\"40\" height=\"48\" rx=\"5\" fill=\"#edf3fb\" stroke=\"#2c62a8\" stroke-width=\"2\"/><text x=\"176\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"24\" fill=\"#182435\">N</text><rect x=\"204\" y=\"18\" width=\"40\" height=\"48\" rx=\"5\" fill=\"#edf3fb\" stroke=\"#2c62a8\" stroke-width=\"2\"/><text x=\"224\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"24\" fill=\"#182435\">A</text><rect x=\"252\" y=\"18\" width=\"40\" height=\"48\" rx=\"5\" fill=\"#edf3fb\" stroke=\"#2c62a8\" stroke-width=\"2\"/><text x=\"272\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"24\" fill=\"#182435\">S</text></svg></span><p>Hur många olika bokstavsordningar kan bildas av bokstäverna i ordet ANANAS?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Det finns 6 bokstäver: A förekommer 3 gånger, N 2 gånger och S 1 gång. Därför är antalet olika ordningar</p><div class=\"facit-matte\">\\[\\frac{6!}{3!2!}=60\\]</div><p><strong>60 ordningar</strong>.</p><p class=\"facit-svar\"><strong>Svar:</strong> 60 ordningar.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna bokstäverna</p><p>Ordet har 6 bokstäver. A förekommer tre gånger och N två gånger.</p></li><li><p class=\"facit-rubrik\">Dividera med antalet byten av likadana bokstäver</p><div class=\"facit-matte\">\\[\\frac{6!}{3!\\cdot2!}=60\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60 ordningar.</p></div>",
     "id": "1.137",
     "miniräknare": true,
     "geogebra": false,
@@ -4921,7 +4921,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Börja med alla permutationer som om objekten vore olika. Dividera sedan med fakulteten för varje grupp av identiska objekt.</p>",
+    "ledtrad": "<p>Vilka bokstäver förekommer mer än en gång? Vad händer när två likadana bokstäver byter plats?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "permutationer_kombinationer"
@@ -4934,7 +4934,7 @@ window.BANKMATF1 = [
     "typ": "två personer ska stå tillsammans",
     "poang": "0/2/0",
     "t": "<p>Åtta elever ska stå på rad. Alva och Bo vill stå bredvid varandra. På hur många sätt kan raden ordnas?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Betrakta Alva och Bo som ett block. Då ska 7 objekt ordnas: blocket plus 6 andra elever. Det kan göras på \\(7!\\) sätt. Inne i blocket kan Alva och Bo byta plats på 2 sätt.</p><div class=\"facit-matte\">\\[2\\cdot7!=10\\,080\\]</div><p><strong>10 080 sätt</strong>.</p><p class=\"facit-svar\"><strong>Svar:</strong> 10 080 sätt.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Behandla dem som hör ihop som ett block</p><p>Blocket och de 6 andra eleverna är 7 objekt. De kan ordnas på \\(7!\\) sätt.</p></li><li><p class=\"facit-rubrik\">Ordna Alva och Bo i blocket</p><p>De kan stå i 2 ordningar.</p><div class=\"facit-matte\">\\[2\\cdot7!=10\\,080\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 080 sätt.</p></div>",
     "id": "1.138",
     "miniräknare": true,
     "geogebra": false,
@@ -4947,7 +4947,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Behandla det som måste sitta ihop som ett block. Räkna både blockets placering bland övriga objekt och eventuell intern ordning i blocket.</p>",
+    "ledtrad": "<p>Hur många ska ordnas om Alva och Bo räknas som en? Kan de två byta plats med varandra?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "permutationer_kombinationer"
@@ -4986,7 +4986,7 @@ window.BANKMATF1 = [
     "typ": "fördela identiska objekt med olika minimikrav",
     "poang": "0/1/2",
     "t": "<p>20 likadana markörer ska fördelas mellan lådorna A, B, C och D. A ska få minst 2, B minst 3, C minst 1 och D minst 2 markörer.</p><p>På hur många sätt kan markörerna fördelas?</p>",
-    "s": "<div class=\"facit-v2\"><p>Lägg först de 8 obligatoriska markörerna i lådorna. De 12 återstående visas med stjärnor och fördelas med tre streck mellan lådorna. Välj streckens tre platser bland 15 symboler.</p><div class=\"facit-matte\">\\[\\begin{gathered}20-(2+3+1+2)=12\\\\\\binom{12+3}{3}=455\\end{gathered}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 455 sätt.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägg ut de markörer som måste finnas</p><div class=\"facit-matte\">\\[20-(2+3+1+2)=12\\]</div></li><li><p class=\"facit-rubrik\">Visa fördelningen med stjärnor och streck</p><p>De 12 markörerna är stjärnor. Tre streck skiljer de fyra lådorna åt. Då finns \\(12+3=15\\) platser i rad.</p></li><li><p class=\"facit-rubrik\">Välj platserna för strecken</p><div class=\"facit-matte\">\\[\\binom{15}{3}=455\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 455 sätt.</p></div>",
     "id": "1.466",
     "miniräknare": true,
     "geogebra": false,
@@ -5001,7 +5001,7 @@ window.BANKMATF1 = [
       "problemlösning"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Uppfyll först minimiantalet i varje låda. Fördela sedan resten med stjärnor och streck.</p>",
+    "ledtrad": "<p>Lägg först det som måste finnas i varje låda. Hur många markörer är då kvar att fördela fritt?</p>",
     "traningsniva": 5,
     "omrTidigare": [
       "permutationer_kombinationer"
@@ -5017,7 +5017,7 @@ window.BANKMATF1 = [
     "typ": "ordna med två block",
     "poang": "0/2/0",
     "t": "<p>Nio böcker står på en hylla. Tre fysikböcker ska stå tillsammans och två historieböcker ska också stå tillsammans. Alla böcker är olika. På hur många sätt kan böckerna ordnas?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Betrakta fysikböckerna som ett block och historieböckerna som ett block. Tillsammans med de 4 övriga böckerna blir det 6 objekt att ordna: \\(6!\\) sätt. Inom fysikblocket finns \\(3!\\) ordningar och inom historieblocket \\(2!\\).</p><div class=\"facit-matte\">\\[6!3!2!=8640\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 8640 sätt.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Behandla dem som hör ihop som ett block</p><p>Fysikböckerna är ett block och historieböckerna ett annat. De två blocken och de 4 andra böckerna är 6 objekt, som kan ordnas på \\(6!\\) sätt.</p></li><li><p class=\"facit-rubrik\">Ordna böckerna inom varje block</p><p>Fysikböckerna kan ordnas på \\(3!\\) sätt och historieböckerna på \\(2!\\) sätt.</p></li><li><p class=\"facit-rubrik\">Multiplikationsprincipen: varje val kan kombineras med de andra</p><div class=\"facit-matte\">\\[6!\\cdot3!\\cdot2!=720\\cdot6\\cdot2=8\\,640\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 640 sätt.</p></div>",
     "id": "1.153",
     "miniräknare": true,
     "geogebra": false,
@@ -5031,7 +5031,7 @@ window.BANKMATF1 = [
       "resonemang"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Behandla det som måste sitta ihop som ett block. Räkna både blockets placering bland övriga objekt och eventuell intern ordning i blocket.</p>",
+    "ledtrad": "<p>Hur många saker ska ordnas om varje ämne som står tillsammans räknas som en? Vad kan ändras inne i blocken?</p>",
     "traningsniva": 4,
     "omrTidigare": [
       "permutationer_kombinationer"
@@ -5044,7 +5044,7 @@ window.BANKMATF1 = [
     "typ": "gruppval med minst-villkor",
     "poang": "0/2/0",
     "t": "<p>En arbetsgrupp på 5 personer ska väljas bland 7 kvinnor och 4 män. Gruppen ska innehålla minst 3 kvinnor. Hur många grupper är möjliga?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>Nyckelidé:</strong> Eftersom bara vilka objekt som väljs är viktiga och inte deras inbördes ordning används kombinationer. Då räknas varje grupp en gång med \\(\\binom{n}{k}\\), i stället för en gång för varje möjlig ordning. Räkna fallen 3, 4 respektive 5 kvinnor:</p><div class=\"facit-matte\">\\[\\binom73\\binom42+\\binom74\\binom41+\\binom75\\binom40=210+140+21=\\mathbf{371}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 371 grupper.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela upp i fall efter antalet kvinnor</p><div class=\"facit-matte\">\\[\\text{3 kvinnor:}\\quad\\binom73\\binom42=35\\cdot6=210\\]</div><div class=\"facit-matte\">\\[\\text{4 kvinnor:}\\quad\\binom74\\binom41=35\\cdot4=140\\]</div><div class=\"facit-matte\">\\[\\text{5 kvinnor:}\\quad\\binom75\\binom40=21\\cdot1=21\\]</div></li><li><p class=\"facit-rubrik\">Additionsprincipen: addera antalen när bara ett av fallen väljs</p><div class=\"facit-matte\">\\[210+140+21=371\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 371 grupper.</p></div>",
     "id": "1.41",
     "miniräknare": true,
     "geogebra": false,
@@ -5057,7 +5057,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Dela upp i fall efter hur många som väljs ur varje grupp, multiplicera inom varje fall och addera fallen. Fallen är 3, 4 eller 5 kvinnor.</p>",
+    "ledtrad": "<p>Hur många kvinnor kan det vara i gruppen? Hur många män väljs då?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "permutationer_kombinationer"
@@ -5070,7 +5070,7 @@ window.BANKMATF1 = [
     "typ": "fördela personer i olika grupper",
     "poang": "0/2/0",
     "t": "<span class=\"fig\"><svg width=\"450\" height=\"230\" viewBox=\"0 0 460 235\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Tre namngivna bilar med plats för tre, fyra respektive fem personer\">\n<rect width=\"460\" height=\"235\" fill=\"white\"/>\n<rect x=\"28\" y=\"52\" width=\"118\" height=\"132\" rx=\"10\" fill=\"#2C62A8\" fill-opacity=\".06\" stroke=\"#333\" stroke-width=\"2\"/>\n<text x=\"87\" y=\"76\" font-size=\"15\" text-anchor=\"middle\">Bil 1</text>\n<text x=\"87\" y=\"130\" font-size=\"26\" text-anchor=\"middle\" fill=\"#2C62A8\">3</text>\n<text x=\"87\" y=\"156\" font-size=\"14\" text-anchor=\"middle\" fill=\"#555\">platser</text>\n<rect x=\"166\" y=\"52\" width=\"118\" height=\"132\" rx=\"10\" fill=\"#2E7D52\" fill-opacity=\".06\" stroke=\"#333\" stroke-width=\"2\"/>\n<text x=\"225\" y=\"76\" font-size=\"15\" text-anchor=\"middle\">Bil 2</text>\n<text x=\"225\" y=\"130\" font-size=\"26\" text-anchor=\"middle\" fill=\"#2E7D52\">4</text>\n<text x=\"225\" y=\"156\" font-size=\"14\" text-anchor=\"middle\" fill=\"#555\">platser</text>\n<rect x=\"304\" y=\"52\" width=\"118\" height=\"132\" rx=\"10\" fill=\"#B48A18\" fill-opacity=\".06\" stroke=\"#333\" stroke-width=\"2\"/>\n<text x=\"363\" y=\"76\" font-size=\"15\" text-anchor=\"middle\">Bil 3</text>\n<text x=\"363\" y=\"130\" font-size=\"26\" text-anchor=\"middle\" fill=\"#B48A18\">5</text>\n<text x=\"363\" y=\"156\" font-size=\"14\" text-anchor=\"middle\" fill=\"#555\">platser</text>\n<text x=\"225\" y=\"30\" font-size=\"15\" text-anchor=\"middle\">12 personer ska fördelas</text>\n<text x=\"225\" y=\"212\" font-size=\"14\" text-anchor=\"middle\" fill=\"#777\">Bilarna är namngivna, så det spelar roll i vilken bil man hamnar.</text>\n</svg></span><p>12 personer ska fördelas i tre namngivna bilar som tar 3, 4 respektive 5 personer. Platserna inne i bilarna spelar ingen roll. På hur många sätt kan fördelningen göras?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>Nyckelidé:</strong> Eftersom bara vilka objekt som väljs är viktiga och inte deras inbördes ordning används kombinationer. Då räknas varje grupp en gång med \\(\\binom{n}{k}\\), i stället för en gång för varje möjlig ordning. Välj först 3 till första bilen och sedan 4 av de återstående 9 till den andra. Resten går i tredje:</p><div class=\"facit-matte\">\\[\\binom{12}{3}\\binom94=\\mathbf{27\\,720}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 27 720 sätt.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Välj personer till en bil i taget</p><p>Den första bilen får 3 av 12 personer och den andra 4 av de 9 som är kvar. De 5 sista åker i den tredje bilen.</p><div class=\"facit-matte\">\\[\\binom{12}{3}\\binom94=220\\cdot126=27\\,720\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 27 720 sätt.</p></div>",
     "id": "1.42",
     "miniräknare": true,
     "geogebra": false,
@@ -5083,7 +5083,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Välj först 3 personer till första bilen, sedan 4 av de återstående till den andra. Resten får plats i den tredje.</p>",
+    "ledtrad": "<p>Fyll en bil i taget. Hur många personer finns kvar att välja bland till nästa bil?</p>",
     "traningsniva": 4,
     "omrTidigare": [
       "permutationer_kombinationer"
@@ -5096,7 +5096,7 @@ window.BANKMATF1 = [
     "typ": "kombinatoriskt bevis",
     "poang": "0/0/3",
     "t": "<p>Visa kombinatoriskt att</p><p>\\[\\binom n2+\\binom n1=\\binom{n+1}{2}.\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Tänk en grupp med \\(n+1\\) personer där en särskild person heter P. Antalet par är \\(\\binom{n+1}{2}\\). Dela paren i två typer: par utan P, \\(\\binom n2\\), och par med P, där den andra personen kan väljas på \\(\\binom n1=n\\) sätt. Därför måste <strong>\\(\\binom n2+\\binom n1=\\binom{n+1}{2}\\)</strong>.</p><p class=\"facit-svar\"><strong>Svar:</strong> Båda leden räknar paren bland \\(n+1\\) personer: par utan P och par med P.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Högerledet räknar alla par bland \\(n+1\\) personer</p><p>Tänk på en grupp med \\(n+1\\) personer, där en heter P. Antalet par är \\(\\binom{n+1}{2}\\).</p></li><li><p class=\"facit-rubrik\">Dela upp paren i två fall</p><div class=\"facit-matte\">\\[\\text{Par utan P:}\\quad\\binom n2\\]</div><div class=\"facit-matte\">\\[\\text{Par med P:}\\quad\\binom n1\\]</div><p>I det första fallet väljs två av de \\(n\\) andra personerna. I det andra väljs en av dem till P.</p></li><li><p class=\"facit-rubrik\">Additionsprincipen: addera antalen när bara ett av fallen väljs</p><p>Varje par hör till exakt ett av fallen.</p><div class=\"facit-matte\">\\[\\binom n2+\\binom n1=\\binom{n+1}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Båda leden räknar paren bland \\(n+1\\) personer. Vänsterledet delar upp dem i par utan P och par med P.</p></div>",
     "id": "1.43",
     "miniräknare": true,
     "geogebra": false,
@@ -5108,7 +5108,7 @@ window.BANKMATF1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Hitta en konkret situation som båda leden räknar. Dela ena räknesättet i disjunkta fall och visa att det andra räknar samma objekt direkt.</p>",
+    "ledtrad": "<p>Vilka par räknar högerledet? Dela upp samma par i två sorter.</p>",
     "traningsniva": 5,
     "spel": false,
     "omrTidigare": [
@@ -5122,7 +5122,7 @@ window.BANKMATF1 = [
     "typ": "kombinationer med minst-villkor",
     "poang": "0/2/0",
     "t": "<p>En arbetsgrupp med 5 personer ska väljas bland 7 elever från NA och 6 elever från TE. Gruppen ska innehålla minst 2 elever från varje program.</p><p>På hur många sätt kan gruppen väljas?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>Nyckelidé:</strong> Eftersom bara vilka objekt som väljs är viktiga och inte deras inbördes ordning används kombinationer. Då räknas varje grupp en gång med \\(\\binom{n}{k}\\), i stället för en gång för varje möjlig ordning. Eftersom gruppen har 5 personer är de möjliga fördelningarna \\(2+3\\) eller \\(3+2\\).</p><div class=\"facit-matte\">\\[\\binom72\\binom63+\\binom73\\binom62=21\\cdot20+35\\cdot15=945\\]</div><p><strong>945 grupper</strong>.</p><p class=\"facit-svar\"><strong>Svar:</strong> 945 grupper.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela upp i fall efter antalet elever från varje program</p><div class=\"facit-matte\">\\[\\text{2 från NA och 3 från TE:}\\quad\\binom72\\binom63=21\\cdot20=420\\]</div><div class=\"facit-matte\">\\[\\text{3 från NA och 2 från TE:}\\quad\\binom73\\binom62=35\\cdot15=525\\]</div></li><li><p class=\"facit-rubrik\">Additionsprincipen: addera antalen när bara ett av fallen väljs</p><div class=\"facit-matte\">\\[420+525=945\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 945 sätt.</p></div>",
     "id": "1.48",
     "miniräknare": true,
     "geogebra": false,
@@ -5135,7 +5135,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Dela upp i fall efter hur många som väljs ur varje grupp, multiplicera inom varje fall och addera fallen. Fallen är 2 NA och 3 TE eller 3 NA och 2 TE.</p>",
+    "ledtrad": "<p>Hur kan de fem platserna fördelas mellan programmen så att villkoret är uppfyllt?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "permutationer_kombinationer"
@@ -5149,7 +5149,7 @@ window.BANKMATF1 = [
     "poang": "1/0/0",
     "t": "<p>Fyra sensorer ska väljas ur en uppsättning med 12 olika sensorer.</p><p>Hur många urval finns?</p>",
     "kgInstruktion": "Ordningen spelar ingen roll.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>Nyckelidé:</strong> Eftersom bara vilka objekt som väljs är viktiga och inte deras inbördes ordning används kombinationer. Då räknas varje grupp en gång med \\(\\binom{n}{k}\\), i stället för en gång för varje möjlig ordning. <strong>Idé:</strong> Vi väljer vilka 4 sensorer som ska ingå. Sensorernas inbördes ordning spelar ingen roll, så vi använder en kombination.</p><div class=\"facit-matte\">\\[\\binom{12}{4}=\\frac{12!}{4!8!}=\\mathbf{495}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 495 urval.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kombinationer: ordningen spelar ingen roll</p><div class=\"facit-matte\">\\[\\binom{12}{4}=\\frac{12!}{4!\\cdot8!}=\\frac{12\\cdot11\\cdot10\\cdot9}{4\\cdot3\\cdot2\\cdot1}=495\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 495 urval.</p></div>",
     "id": "1.79",
     "miniräknare": false,
     "geogebra": false,
@@ -5162,7 +5162,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Ordningen spelar ingen roll, så antalet är \\(\\binom nk\\), där n är antalet att välja bland och k antalet som väljs.</p>",
+    "ledtrad": "<p>Blir det ett nytt urval om samma sensorer väljs i en annan ordning?</p>",
     "traningsniva": 1,
     "omrTidigare": [
       "permutationer_kombinationer"
@@ -5175,7 +5175,7 @@ window.BANKMATF1 = [
     "typ": "välja toppings",
     "poang": "1/0/0",
     "t": "<p>En pizza ska få exakt 3 olika toppings från en lista med 9 toppings.</p><p>Hur många olika pizzor kan skapas om ordningen på toppingarna inte spelar roll?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>Nyckelidé:</strong> Eftersom bara vilka objekt som väljs är viktiga och inte deras inbördes ordning används kombinationer. Då räknas varje grupp en gång med \\(\\binom{n}{k}\\), i stället för en gång för varje möjlig ordning. <strong>Idé:</strong> En pizza bestäms av vilka tre toppings som väljs, inte av i vilken ordning vi nämner dem. Därför använder vi kombinationer.</p><div class=\"facit-matte\">\\[\\binom93=\\frac{9!}{3!6!}=\\mathbf{84}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 84 pizzor.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kombinationer: ordningen spelar ingen roll</p><div class=\"facit-matte\">\\[\\binom93=\\frac{9!}{3!\\cdot6!}=\\frac{9\\cdot8\\cdot7}{3\\cdot2\\cdot1}=84\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 84 pizzor.</p></div>",
     "id": "1.80",
     "miniräknare": false,
     "geogebra": false,
@@ -5189,7 +5189,7 @@ window.BANKMATF1 = [
       "resonemang"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Ordningen spelar ingen roll, så antalet är \\(\\binom nk\\), där n är antalet att välja bland och k antalet som väljs.</p>",
+    "ledtrad": "<p>Blir det en ny pizza om samma toppings läggs på i en annan ordning?</p>",
     "traningsniva": 1,
     "omrTidigare": [
       "permutationer_kombinationer"
@@ -5202,7 +5202,7 @@ window.BANKMATF1 = [
     "typ": "kommitté med minstvillkor",
     "poang": "0/3/0",
     "t": "<p>En kommitté med 6 personer ska väljas bland 8 elever från grupp A och 7 elever från grupp B. Kommittén ska innehålla minst 2 personer från varje grupp.</p><p>Hur många kommittéer är möjliga?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>Idé:</strong> Eftersom kommittén har 6 personer och minst 2 ska komma från varje grupp finns tre möjliga fördelningar: \\((2,4),(3,3),(4,2)\\).</p><div class=\"facit-matte\">\\[\\binom{8}{2}\\binom74+\\binom83\\binom73+\\binom84\\binom72\\]</div><div class=\"facit-matte\">\\[=28\\cdot35+56\\cdot35+70\\cdot21=\\mathbf{4410}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 4410 kommittéer.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela upp i fall efter antalet elever från varje grupp</p><div class=\"facit-matte\">\\[\\text{2 från A och 4 från B:}\\quad\\binom82\\binom74=28\\cdot35=980\\]</div><div class=\"facit-matte\">\\[\\text{3 från A och 3 från B:}\\quad\\binom83\\binom73=56\\cdot35=1\\,960\\]</div><div class=\"facit-matte\">\\[\\text{4 från A och 2 från B:}\\quad\\binom84\\binom72=70\\cdot21=1\\,470\\]</div></li><li><p class=\"facit-rubrik\">Additionsprincipen: addera antalen när bara ett av fallen väljs</p><div class=\"facit-matte\">\\[980+1\\,960+1\\,470=4\\,410\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 410 kommittéer.</p></div>",
     "id": "1.81",
     "miniräknare": true,
     "geogebra": false,
@@ -5215,7 +5215,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Dela upp i fall efter hur många som väljs ur varje grupp, multiplicera inom varje fall och addera fallen. Fallen är 2–4 från grupp A.</p>",
+    "ledtrad": "<p>Hur kan de sex platserna fördelas mellan grupperna så att villkoret är uppfyllt?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "permutationer_kombinationer"
@@ -5228,7 +5228,7 @@ window.BANKMATF1 = [
     "typ": "lag med positionskategori",
     "poang": "0/2/0",
     "t": "<p>En tränare ska välja 5 spelare till en övning. Det finns 3 målvakter och 12 utespelare. Exakt en av de fem ska vara målvakt.</p><p>Hur många lag kan väljas?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>Idé:</strong> Kravet ”exakt en målvakt” delar urvalet i två oberoende val: en målvakt och fyra utespelare. Välj målvakten på \\(\\binom{3}{1}=3\\) sätt och utespelarna på \\(\\binom{12}{4}=495\\) sätt.</p><div class=\"facit-matte\">\\[\\binom{3}{1}\\binom{12}{4}=3\\cdot495=\\mathbf{1485}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 1485 lag.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Välj målvakt och utespelare var för sig</p><div class=\"facit-matte\">\\[\\text{Målvakt:}\\quad\\binom31=3\\]</div><div class=\"facit-matte\">\\[\\text{Utespelare:}\\quad\\binom{12}{4}=495\\]</div></li><li><p class=\"facit-rubrik\">Multiplikationsprincipen: varje val kan kombineras med de andra</p><div class=\"facit-matte\">\\[3\\cdot495=1\\,485\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 485 lag.</p></div>",
     "id": "1.82",
     "miniräknare": true,
     "geogebra": false,
@@ -5241,7 +5241,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Välj 1 målvakt och 4 utespelare och multiplicera antalen.</p>",
+    "ledtrad": "<p>Hur många målvakter och hur många utespelare ska väljas?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "permutationer_kombinationer"
@@ -5254,7 +5254,7 @@ window.BANKMATF1 = [
     "typ": "minst en från varje kategori",
     "poang": "0/2/0",
     "t": "<p>Ett övningsprov ska innehålla 5 uppgifter. Läraren har 8 algebrauppgifter och 6 kombinatorikuppgifter. Provet ska innehålla minst en uppgift från varje område.</p><p>Hur många olika prov kan skapas om uppgifternas ordning inte spelar roll?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>Nyckelidé:</strong> Eftersom bara vilka objekt som väljs är viktiga och inte deras inbördes ordning används kombinationer. Då räknas varje grupp en gång med \\(\\binom{n}{k}\\), i stället för en gång för varje möjlig ordning. <strong>Komplementmetod:</strong> Börja med alla sätt att välja 5 av 14 och ta bort proven som bara innehåller ett område.</p><div class=\"facit-matte\">\\[\\binom{14}{5}-\\binom85-\\binom65=2002-56-6=\\mathbf{1940}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 1940 prov.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla urval</p><div class=\"facit-matte\">\\[\\binom{14}{5}=2\\,002\\]</div></li><li><p class=\"facit-rubrik\">Räkna proven som bara har ett område</p><div class=\"facit-matte\">\\[\\text{Bara algebra:}\\quad\\binom85=56\\]</div><div class=\"facit-matte\">\\[\\text{Bara kombinatorik:}\\quad\\binom65=6\\]</div></li><li><p class=\"facit-rubrik\">Dra bort dem som inte är tillåtna</p><div class=\"facit-matte\">\\[2\\,002-56-6=1\\,940\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 940 prov.</p></div>",
     "id": "1.83",
     "miniräknare": true,
     "geogebra": false,
@@ -5268,7 +5268,7 @@ window.BANKMATF1 = [
       "resonemang"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Räkna alla urval och dra bort dem som bryter mot villkoret. Dra bort de prov som bara har algebra och de som bara har kombinatorik.</p>",
+    "ledtrad": "<p>Vilka prov uppfyller inte villkoret? Är de lättare att räkna?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "permutationer_kombinationer"
@@ -5281,7 +5281,7 @@ window.BANKMATF1 = [
     "typ": "minst en av två specialister",
     "poang": "0/2/0",
     "t": "<p>Ett projektteam med 5 personer ska väljas bland 12 personer. Två av personerna är specialister A och B. Teamet måste innehålla minst en av specialisterna.</p><p>Hur många team är möjliga?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>Nyckelidé:</strong> Eftersom bara vilka objekt som väljs är viktiga och inte deras inbördes ordning används kombinationer. Då räknas varje grupp en gång med \\(\\binom{n}{k}\\), i stället för en gång för varje möjlig ordning. <strong>Komplementmetod:</strong> Räkna alla team och ta bort dem som inte innehåller någon av specialisterna.</p><div class=\"facit-matte\">\\[\\binom{12}{5}-\\binom{10}{5}=792-252=\\mathbf{540}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 540 team.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla urval</p><div class=\"facit-matte\">\\[\\binom{12}{5}=792\\]</div></li><li><p class=\"facit-rubrik\">Räkna teamen utan A och B</p><p>Alla fem väljs bland de 10 andra.</p><div class=\"facit-matte\">\\[\\binom{10}{5}=252\\]</div></li><li><p class=\"facit-rubrik\">Dra bort dem som inte är tillåtna</p><div class=\"facit-matte\">\\[792-252=540\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 540 team.</p></div>",
     "id": "1.84",
     "miniräknare": true,
     "geogebra": false,
@@ -5294,7 +5294,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Räkna alla urval och dra bort dem som bryter mot villkoret. Dra bort de team där varken A eller B ingår.</p>",
+    "ledtrad": "<p>Vilka team uppfyller inte villkoret? Är de lättare att räkna?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "permutationer_kombinationer"
@@ -5307,7 +5307,7 @@ window.BANKMATF1 = [
     "typ": "oförenligt par",
     "poang": "0/2/0",
     "t": "<p>Fyra forskningsidéer ska väljas bland 10 olika idéer. Två bestämda idéer, A och B, får inte båda väljas.</p><p>Hur många urval är möjliga?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Räkna alla fyrgrupper och ta bort dem som innehåller både A och B.</p><div class=\"facit-matte\">\\[\\binom{10}{4}-\\binom{8}{2}=210-28=\\mathbf{182}\\]</div><p>I den andra termen är A och B redan valda, så endast två platser återstår.</p><p class=\"facit-svar\"><strong>Svar:</strong> 182 urval.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla urval</p><div class=\"facit-matte\">\\[\\binom{10}{4}=210\\]</div></li><li><p class=\"facit-rubrik\">Räkna urvalen med både A och B</p><p>A och B är redan valda. Välj 2 av de 8 andra idéerna.</p><div class=\"facit-matte\">\\[\\binom82=28\\]</div></li><li><p class=\"facit-rubrik\">Dra bort dem som inte är tillåtna</p><div class=\"facit-matte\">\\[210-28=182\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 182 urval.</p></div>",
     "id": "1.85",
     "miniräknare": true,
     "geogebra": false,
@@ -5320,7 +5320,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Räkna alla urval och dra bort dem som bryter mot villkoret. Dra bort urvalen där både A och B ingår.</p>",
+    "ledtrad": "<p>Vilka urval är inte tillåtna? Hur många idéer väljs i dem utöver A och B?</p>",
     "traningsniva": 3,
     "omrTidigare": ["permutationer_kombinationer", "permutationer"],
     "familjTidigare": ["Permutationer och ordningar med placeringsvillkor"]
@@ -5332,7 +5332,7 @@ window.BANKMATF1 = [
     "typ": "flera kategorier med minstvillkor",
     "poang": "0/3/0",
     "t": "<p>Sex uppgifter ska väljas från en bank med 4 analysuppgifter, 5 kombinatorikuppgifter och 3 talteoriuppgifter. Minst en uppgift från varje område måste ingå.</p><p>Hur många olika sexuppgiftsprov kan skapas?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>Idé:</strong> Använd komplement och inklusion–exklusion. Totalt finns \\(\\binom{12}{6}=924\\) urval. Utan analys:</p><div class=\"facit-matte\">\\[\\binom86=28\\]</div><p>Utan kombinatorik:</p><div class=\"facit-matte\">\\[\\binom76=7\\]</div><p>Utan talteori:</p><div class=\"facit-matte\">\\[\\binom96=84\\]</div><p>Det går inte att välja 6 uppgifter från bara ett av de tre områdena, så inga dubbelborttagna fall behöver läggas tillbaka.</p><div class=\"facit-matte\">\\[924-28-7-84=\\mathbf{805}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 805 prov.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla urval</p><div class=\"facit-matte\">\\[\\binom{12}{6}=924\\]</div></li><li><p class=\"facit-rubrik\">Räkna proven där ett område saknas</p><div class=\"facit-matte\">\\[\\text{Utan analys:}\\quad\\binom86=28\\]</div><div class=\"facit-matte\">\\[\\text{Utan kombinatorik:}\\quad\\binom76=7\\]</div><div class=\"facit-matte\">\\[\\text{Utan talteori:}\\quad\\binom96=84\\]</div><p>Inget område har 6 uppgifter. Därför kan inget prov sakna två områden, och inget prov räknas två gånger.</p></li><li><p class=\"facit-rubrik\">Dra bort dem som inte är tillåtna</p><div class=\"facit-matte\">\\[924-28-7-84=805\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 805 prov.</p></div>",
     "id": "1.86",
     "miniräknare": true,
     "geogebra": false,
@@ -5347,7 +5347,7 @@ window.BANKMATF1 = [
       "problemlösning"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Räkna alla urval och dra bort dem som bryter mot villkoret. Dra bort de prov där något område saknas. Se upp så att du inte drar bort något två gånger.</p>",
+    "ledtrad": "<p>Vilka prov uppfyller inte villkoret? Kan ett prov sakna två områden?</p>",
     "traningsniva": 4,
     "omrTidigare": [
       "permutationer_kombinationer"
@@ -5359,14 +5359,14 @@ window.BANKMATF1 = [
     "niva": "C",
     "typ": "cirkulära permutationer med placeringsvillkor",
     "poang": "0/3/0",
-    "t": "<p>11 olika personer sitter runt ett runt bord. Rotationer räknas som samma placering. Två bestämda personer får inte sitta bredvid varandra.</p><p>Hur många placeringar finns?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Totalt finns \\((11-1)!\\) cirkulära placeringar. Om de två bestämda personerna sitter ihop betraktas de som ett block; då finns \\(2(11-2)!\\) placeringar.</p><div class=\"facit-matte\">\\[(11-1)!-2(11-2)!=2903040\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 2903040.</p></div>",
+    "t": "<p>Nio personer sätter sig runt ett runt bord. Två placeringar räknas som samma om den ena är en vridning av den andra. Två bestämda personer får inte sitta bredvid varandra.</p><p>Hur många placeringar finns?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla placeringar runt bordet</p><p>Låt en person sitta på en bestämd plats. Då kan de 8 andra ordnas på \\(8!\\) sätt.</p><div class=\"facit-matte\">\\[8!=40\\,320\\]</div></li><li><p class=\"facit-rubrik\">Räkna placeringarna där de två sitter bredvid varandra</p><p>Behandla de två som ett block. Då finns 8 objekt runt bordet, och blocket har 2 ordningar.</p><div class=\"facit-matte\">\\[2\\cdot7!=10\\,080\\]</div></li><li><p class=\"facit-rubrik\">Dra bort dem som inte är tillåtna</p><div class=\"facit-matte\">\\[40\\,320-10\\,080=30\\,240\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 30 240 placeringar.</p></div>",
     "id": "1.467",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Permutationer och ordningar med placeringsvillkor",
     "svarstyp": "numeriskt",
-    "rättSvar": 2903040,
+    "rättSvar": 30240,
     "tolerans": 0,
     "självrättning": true,
     "formaga": [
@@ -5375,7 +5375,7 @@ window.BANKMATF1 = [
       "problemlösning"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Fixera en person för att ta bort rotationerna. Hantera sedan placeringsvillkoret med komplement eller genom att se två personer som ett block.</p>",
+    "ledtrad": "<p>Låt en person sitta still så att vridningar inte räknas. Hur kan du sedan räkna bort de otillåtna placeringarna?</p>",
     "traningsniva": 4,
     "omrTidigare": [
       "permutationer_kombinationer"
@@ -5388,7 +5388,7 @@ window.BANKMATF1 = [
     "typ": "välja två representanter",
     "poang": "1/0/0",
     "t": "<p>Två representanter ska väljas bland 9 elever. Roller eller ordning spelar ingen roll.</p><p>Hur många par kan väljas?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>Nyckelidé:</strong> Eftersom bara vilka objekt som väljs är viktiga och inte deras inbördes ordning används kombinationer. Då räknas varje grupp en gång med \\(\\binom{n}{k}\\), i stället för en gång för varje möjlig ordning. <strong>Idé:</strong> Roller saknas, så paret \\(\\{A,B\\}\\) är samma urval som \\(\\{B,A\\}\\). Ordningen spelar alltså inte roll.</p><div class=\"facit-matte\">\\[\\binom92=\\frac{9\\cdot8}{2}=\\mathbf{36}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 36 par.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kombinationer: ordningen spelar ingen roll</p><div class=\"facit-matte\">\\[\\binom92=\\frac{9\\cdot8}{2\\cdot1}=36\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 36 par.</p></div>",
     "id": "1.87",
     "miniräknare": false,
     "geogebra": false,
@@ -5401,7 +5401,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Ordningen spelar ingen roll, så antalet är \\(\\binom nk\\), där n är antalet att välja bland och k antalet som väljs.</p>",
+    "ledtrad": "<p>Är paret A och B ett annat par än B och A?</p>",
     "traningsniva": 1,
     "omrTidigare": [
       "permutationer_kombinationer"
@@ -5414,7 +5414,7 @@ window.BANKMATF1 = [
     "typ": "exakt antal erfarna",
     "poang": "0/2/0",
     "t": "<p>En grupp på 5 personer ska väljas bland 4 erfarna och 8 nya deltagare. Gruppen ska innehålla exakt 2 erfarna.</p><p>Hur många grupper är möjliga?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>Nyckelidé:</strong> Eftersom bara vilka objekt som väljs är viktiga och inte deras inbördes ordning används kombinationer. Då räknas varje grupp en gång med \\(\\binom{n}{k}\\), i stället för en gång för varje möjlig ordning. <strong>Idé:</strong> Kravet ”exakt 2 erfarna” betyder att de övriga 3 personerna måste vara nya. Valen görs oberoende inom de två kategorierna.</p><div class=\"facit-matte\">\\[\\binom42\\binom83=6\\cdot56=\\mathbf{336}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 336 grupper.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Välj ur varje grupp för sig</p><div class=\"facit-matte\">\\[\\text{Erfarna:}\\quad\\binom42=6\\]</div><div class=\"facit-matte\">\\[\\text{Nya:}\\quad\\binom83=56\\]</div></li><li><p class=\"facit-rubrik\">Multiplikationsprincipen: varje val kan kombineras med de andra</p><div class=\"facit-matte\">\\[6\\cdot56=336\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 336 grupper.</p></div>",
     "id": "1.88",
     "miniräknare": true,
     "geogebra": false,
@@ -5427,7 +5427,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Välj ur varje grupp för sig med \\(\\binom nk\\) och multiplicera antalen.</p>",
+    "ledtrad": "<p>Hur många nya deltagare ska ingå när två är erfarna?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "permutationer_kombinationer"
@@ -5440,7 +5440,7 @@ window.BANKMATF1 = [
     "typ": "högst en från kategori",
     "poang": "0/2/0",
     "t": "<p>Fem laboratorieprover ska väljas bland 7 jordprover och 5 vattenprover. Högst ett vattenprov får väljas.</p><p>Hur många urval finns?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>Nyckelidé:</strong> Eftersom bara vilka objekt som väljs är viktiga och inte deras inbördes ordning används kombinationer. Då räknas varje grupp en gång med \\(\\binom{n}{k}\\), i stället för en gång för varje möjlig ordning. <strong>Idé:</strong> ”Högst ett” betyder två fall: 0 eller 1 vattenprov. 0 vattenprov:</p><div class=\"facit-matte\">\\[\\binom75=21\\]</div><p>1 vattenprov:</p><div class=\"facit-matte\">\\[\\binom51\\binom74=5\\cdot35=175\\]</div><p>Totalt</p><div class=\"facit-matte\">\\[21+175=\\mathbf{196}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 196 urval.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela upp i fall efter antalet vattenprover</p><div class=\"facit-matte\">\\[\\text{0 vattenprover:}\\quad\\binom75=21\\]</div><div class=\"facit-matte\">\\[\\text{1 vattenprov:}\\quad\\binom51\\binom74=5\\cdot35=175\\]</div></li><li><p class=\"facit-rubrik\">Additionsprincipen: addera antalen när bara ett av fallen väljs</p><div class=\"facit-matte\">\\[21+175=196\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 196 urval.</p></div>",
     "id": "1.89",
     "miniräknare": true,
     "geogebra": false,
@@ -5453,7 +5453,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Dela upp i fall efter hur många som väljs ur varje grupp, multiplicera inom varje fall och addera fallen. Fallen är 0 eller 1 vattenprov.</p>",
+    "ledtrad": "<p>Vilka antal vattenprover är tillåtna? Hur många jordprover väljs då?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "permutationer_kombinationer"
@@ -5466,7 +5466,7 @@ window.BANKMATF1 = [
     "typ": "lika många från två kategorier",
     "poang": "0/2/0",
     "t": "<p>Sex fotografier ska väljas till en utställning bland 10 landskapsbilder och 8 porträtt. Exakt lika många bilder av varje typ ska väljas.</p><p>Hur många urval finns?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>Idé:</strong> Eftersom totalt 6 bilder ska väljas och antalet av de två typerna ska vara lika, måste urvalet bestå av 3 landskapsbilder och 3 porträtt. Landskapsbilderna kan väljas på \\(\\binom{10}{3}\\) sätt och porträtten på \\(\\binom83\\) sätt. Valen kan kombineras fritt:</p><div class=\"facit-matte\">\\[\\binom{10}{3}\\binom83=120\\cdot56=\\mathbf{6720}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 6720 urval.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm antalet av varje typ</p><p>Sex bilder med lika många av varje typ ger 3 landskapsbilder och 3 porträtt.</p></li><li><p class=\"facit-rubrik\">Välj ur varje grupp för sig</p><div class=\"facit-matte\">\\[\\text{Landskapsbilder:}\\quad\\binom{10}{3}=120\\]</div><div class=\"facit-matte\">\\[\\text{Porträtt:}\\quad\\binom83=56\\]</div></li><li><p class=\"facit-rubrik\">Multiplikationsprincipen: varje val kan kombineras med de andra</p><div class=\"facit-matte\">\\[120\\cdot56=6\\,720\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 720 urval.</p></div>",
     "id": "1.90",
     "miniräknare": true,
     "geogebra": false,
@@ -5479,7 +5479,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Lika många av varje typ betyder 3 av varje. Välj ur varje grupp för sig med \\(\\binom nk\\) och multiplicera antalen.</p>",
+    "ledtrad": "<p>Hur många bilder av varje typ ska väljas?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "permutationer_kombinationer"
@@ -5492,7 +5492,7 @@ window.BANKMATF1 = [
     "typ": "laguttagning med tre positionstyper",
     "poang": "0/3/0",
     "t": "<p>Ett sexmannalag ska väljas bland 5 försvarare, 5 mittfältare och 4 anfallare. Laget ska innehålla minst en spelare från varje positionstyp och minst 2 försvarare.</p><p>Hur många lag kan väljas?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>Idé:</strong> Dela upp efter antalet försvarare. <strong>2 försvarare:</strong> fördelningarna för mittfältare/anfallare är \\((1,3),(2,2),(3,1)\\):</p><div class=\"facit-matte\">\\[\\binom{5}{2}\\left(\\binom51\\binom43+\\binom{5}{2}\\binom42+\\binom53\\binom41\\right)=1200\\]</div><p><strong>3 försvarare:</strong> \\((1,2),(2,1)\\):</p><div class=\"facit-matte\">\\[\\binom53\\left(\\binom51\\binom42+\\binom{5}{2}\\binom41\\right)=700\\]</div><p><strong>4 försvarare:</strong> en mittfältare och en anfallare:</p><div class=\"facit-matte\">\\[\\binom54\\binom51\\binom41=100\\]</div><p>Totalt <strong>\\(1200+700+100=2000\\)</strong> lag.</p><p class=\"facit-svar\"><strong>Svar:</strong> 2000 lag.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela upp i fall efter antalet försvarare</p><table><tbody><tr><th>Försvarare</th><th>Mittfältare</th><th>Anfallare</th><th>Antal lag</th></tr><tr><td>2</td><td>1</td><td>3</td><td>\\(\\binom52\\binom51\\binom43=200\\)</td></tr><tr><td>2</td><td>2</td><td>2</td><td>\\(\\binom52\\binom52\\binom42=600\\)</td></tr><tr><td>2</td><td>3</td><td>1</td><td>\\(\\binom52\\binom53\\binom41=400\\)</td></tr><tr><td>3</td><td>1</td><td>2</td><td>\\(\\binom53\\binom51\\binom42=300\\)</td></tr><tr><td>3</td><td>2</td><td>1</td><td>\\(\\binom53\\binom52\\binom41=400\\)</td></tr><tr><td>4</td><td>1</td><td>1</td><td>\\(\\binom54\\binom51\\binom41=100\\)</td></tr></tbody></table></li><li><p class=\"facit-rubrik\">Additionsprincipen: addera antalen när bara ett av fallen väljs</p><div class=\"facit-matte\">\\[200+600+400+300+400+100=2\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 000 lag.</p></div>",
     "id": "1.91",
     "miniräknare": true,
     "geogebra": false,
@@ -5507,7 +5507,7 @@ window.BANKMATF1 = [
       "problemlösning"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Dela upp i fall efter hur många som väljs ur varje grupp, multiplicera inom varje fall och addera fallen. Fördela de sex platserna så att alla villkor uppfylls och räkna varje fall för sig.</p>",
+    "ledtrad": "<p>Hur många försvarare kan laget ha? Hur kan resten av platserna fördelas i varje fall?</p>",
     "traningsniva": 4,
     "omrTidigare": [
       "permutationer_kombinationer"
@@ -5520,7 +5520,7 @@ window.BANKMATF1 = [
     "typ": "exakt en av två personer",
     "poang": "0/2/0",
     "t": "<p>En kommitté med 5 personer ska väljas bland 12 personer. Exakt en av två bestämda personer, A och B, ska ingå.</p><p>Hur många kommittéer är möjliga?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>Idé:</strong> Kravet ”exakt en av A och B” innebär två symmetriska fall: A är med och B är inte med, eller B är med och A är inte med. Välj först vilken av A och B som ska ingå: 2 möjligheter. När den personen är vald återstår 4 platser, och de väljs bland de 10 personer som varken är A eller B:</p><div class=\"facit-matte\">\\[2\\binom{10}{4}=2\\cdot210=\\mathbf{420}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 420 kommittéer.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Välj vem av A och B som ska ingå</p><div class=\"facit-matte\">\\[\\binom21=2\\]</div></li><li><p class=\"facit-rubrik\">Välj de andra</p><p>De 4 andra platserna fylls bland de 10 personer som varken är A eller B.</p><div class=\"facit-matte\">\\[\\binom{10}{4}=210\\]</div></li><li><p class=\"facit-rubrik\">Multiplikationsprincipen: varje val kan kombineras med de andra</p><div class=\"facit-matte\">\\[2\\cdot210=420\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 420 kommittéer.</p></div>",
     "id": "1.92",
     "miniräknare": true,
     "geogebra": false,
@@ -5533,7 +5533,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Antingen ingår A men inte B, eller B men inte A. Räkna ett fall och dubbla.</p>",
+    "ledtrad": "<p>Vem av A och B är med? Bland hur många väljs sedan de andra?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "permutationer_kombinationer"
@@ -5546,7 +5546,7 @@ window.BANKMATF1 = [
     "typ": "kortaste vägar i rutnät",
     "poang": "0/2/0",
     "t": "<span class=\"fig\"><svg height=\"340\" width=\"470\" viewBox=\"0 0 470 340\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Rutnät från A till B med fem steg åt höger och tre steg upp\"><rect width=\"470\" height=\"340\" fill=\"white\"/><g stroke=\"#bbb\" stroke-width=\"1.2\"><line x1=\"70\" y1=\"55\" x2=\"70\" y2=\"235\"/><line x1=\"130\" y1=\"55\" x2=\"130\" y2=\"235\"/><line x1=\"190\" y1=\"55\" x2=\"190\" y2=\"235\"/><line x1=\"250\" y1=\"55\" x2=\"250\" y2=\"235\"/><line x1=\"310\" y1=\"55\" x2=\"310\" y2=\"235\"/><line x1=\"370\" y1=\"55\" x2=\"370\" y2=\"235\"/><line x1=\"70\" y1=\"55\" x2=\"370\" y2=\"55\"/><line x1=\"70\" y1=\"115\" x2=\"370\" y2=\"115\"/><line x1=\"70\" y1=\"175\" x2=\"370\" y2=\"175\"/><line x1=\"70\" y1=\"235\" x2=\"370\" y2=\"235\"/></g><circle cx=\"70\" cy=\"235\" r=\"5\" fill=\"#222\"/><circle cx=\"370\" cy=\"55\" r=\"5\" fill=\"#222\"/><text x=\"48\" y=\"258\" font-size=\"18\">A</text><text x=\"382\" y=\"52\" font-size=\"18\">B</text><text x=\"125\" y=\"280\" font-size=\"15\">endast höger eller upp</text></svg></span><p>En robot ska gå från A till B längs rutnätets linjer. Den får bara gå åt höger eller upp och ska ta en kortaste väg.</p><p>Hur många olika kortaste vägar finns?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Varje kortaste väg består av exakt 5 steg åt höger och 3 steg upp, totalt 8 steg. En väg bestäms av vilka 3 av de 8 stegen som är uppsteg. Därför är antalet</p><div class=\"facit-matte\">\\[\\binom83=\\mathbf{56}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 56 vägar.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna stegen i en kortaste väg</p><p>Vägen har 5 steg åt höger och 3 steg upp, alltså 8 steg.</p></li><li><p class=\"facit-rubrik\">Välj vilka steg som går upp</p><p>Då är vägen bestämd, eftersom resten går åt höger.</p><div class=\"facit-matte\">\\[\\binom83=56\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 56 vägar.</p></div>",
     "id": "1.93",
     "miniräknare": true,
     "geogebra": false,
@@ -5560,7 +5560,7 @@ window.BANKMATF1 = [
       "problemlösning"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>En kortaste väg bestäms av ordningen på höger- och uppstegen. Räkna alla sådana stegsekvenser och ta vid behov bort dem som går genom den förbjudna punkten.</p>",
+    "ledtrad": "<p>Hur många steg har en kortaste väg? Vad skiljer två olika vägar åt?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "permutationer_kombinationer"
@@ -5573,7 +5573,7 @@ window.BANKMATF1 = [
     "typ": "obligatoriska uppgifter",
     "poang": "0/2/0",
     "t": "<p>Ett prov ska bestå av 5 uppgifter valda bland 8. Två bestämda uppgifter måste vara med.</p><p>Hur många olika prov kan skapas om ordningen inte spelar roll?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>Idé:</strong> De två obligatoriska uppgifterna är redan bestämda och behöver inte väljas igen. Av provets fem platser återstår därför tre. Dessa tre uppgifter väljs bland de 6 uppgifter som inte är obligatoriska:</p><div class=\"facit-matte\">\\[\\binom63=\\mathbf{20}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 20 prov.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ta med de uppgifter som måste ingå</p><p>Då återstår \\(5-2=3\\) uppgifter att välja bland de \\(8-2=6\\) andra.</p></li><li><p class=\"facit-rubrik\">Kombinationer: ordningen spelar ingen roll</p><div class=\"facit-matte\">\\[\\binom63=20\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 prov.</p></div>",
     "id": "1.94",
     "miniräknare": true,
     "geogebra": false,
@@ -5600,7 +5600,7 @@ window.BANKMATF1 = [
     "poang": "2/0/0",
     "id": "1.124",
     "t": "<p>En klass har 11 elever. Tre av dem ska väljas till elevrådet.</p><p>På hur många sätt kan valet göras?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>Nyckelidé:</strong> Eftersom bara vilka objekt som väljs är viktiga och inte deras inbördes ordning används kombinationer. Då räknas varje grupp en gång med \\(\\binom{n}{k}\\), i stället för en gång för varje möjlig ordning. Här spelar ordningen ingen roll. Vi ska alltså välja 3 elever av 11, vilket är en kombination:</p><div class=\"facit-matte\">\\[\\binom{11}{3}=\\frac{11!}{3!\\,8!}=165\\]</div><p class=\"facit-svar\"><strong>Det finns 165 möjliga elevråd.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kombinationer: ordningen spelar ingen roll</p><div class=\"facit-matte\">\\[\\binom{11}{3}=\\frac{11!}{3!\\cdot8!}=165\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 165 sätt.</p></div>",
     "miniräknare": false,
     "geogebra": false,
     "familj": "Kombinationer och urval",
@@ -5612,7 +5612,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Ordningen spelar ingen roll, så antalet är \\(\\binom nk\\), där n är antalet att välja bland och k antalet som väljs.</p>",
+    "ledtrad": "<p>Blir det ett nytt elevråd om samma elever väljs i en annan ordning?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "permutationer_kombinationer"
@@ -5626,7 +5626,7 @@ window.BANKMATF1 = [
     "poang": "0/1/2",
     "id": "1.125",
     "t": "<p>Du köper 12 burkar läsk. Butiken har fyra smaker och tillräckligt många burkar av varje. Bara antalet av varje smak spelar roll.</p><ol type=\"a\"><li>På hur många sätt kan du välja om du får hoppa över smaker?</li><li>På hur många sätt kan du välja om minst en burk av varje smak måste ingå?</li></ol>",
-    "s": "<div class=\"facit-v2\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2\"><p>Visa de 12 burkarna med stjärnor och skilj de fyra smakerna åt med tre streck. Streck bredvid varandra innebär att en smak får noll burkar. Välj streckens tre platser bland de 15 symbolerna.</p><div class=\"facit-matte\">\\[\\binom{12+3}{3}=455\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 455 sätt.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2\"><p>Välj först en burk av varje smak. De 8 återstående burkarna visas med stjärnor och fördelas med tre streck mellan smakerna. Välj streckens platser bland 11 symboler.</p><div class=\"facit-matte\">\\[\\begin{gathered}12-4=8\\\\\\binom{8+3}{3}=165\\end{gathered}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 165 sätt.</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Visa fördelningen med stjärnor och streck</p><p>De 12 burkarna är stjärnor. Tre streck skiljer de fyra smakerna åt. Då finns \\(12+3=15\\) platser i rad.</p></li><li><p class=\"facit-rubrik\">Välj platserna för strecken</p><p>Två streck bredvid varandra betyder att en smak får noll burkar.</p><div class=\"facit-matte\">\\[\\binom{15}{3}=455\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 455 sätt.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ta först en burk av varje smak</p><div class=\"facit-matte\">\\[12-4=8\\]</div></li><li><p class=\"facit-rubrik\">Visa fördelningen med stjärnor och streck</p><p>De 8 andra burkarna är stjärnor. Tre streck skiljer smakerna åt. Då finns \\(8+3=11\\) platser i rad.</p></li><li><p class=\"facit-rubrik\">Välj platserna för strecken</p><div class=\"facit-matte\">\\[\\binom{11}{3}=165\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 165 sätt.</p></div></div></div>",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Fördela identiska objekt med villkor",
@@ -5651,7 +5651,7 @@ window.BANKMATF1 = [
       "a",
       "b"
     ],
-    "ledtrad": "<p>Tänk på föremålen som stjärnor och skiljeväggar mellan grupperna. Antalet sätt är \\(\\binom{n+k-1}{k-1}\\) för n föremål i k grupper. I andra delen ska varje smak väljas minst en gång, så dela ut en av varje först.</p>",
+    "ledtrad": "<p>Hur kan fyra smaker skiljas åt om burkarna ritas som stjärnor i en rad? Om några burkar måste vara med, hur många är då kvar att välja fritt?</p>",
     "traningsniva": 4,
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Du köper 12 burkar läsk. Butiken har fyra smaker och tillräckligt många burkar av varje. Bara antalet av varje smak spelar roll.</p>",
@@ -5662,7 +5662,7 @@ window.BANKMATF1 = [
         "traningsniva": 3,
         "poang": "0/1/0",
         "fraga": "På hur många sätt kan du välja om du får hoppa över smaker?",
-        "s": "<div class=\"facit-v2\"><p>Visa de 12 burkarna med stjärnor och skilj de fyra smakerna åt med tre streck. Streck bredvid varandra innebär att en smak får noll burkar. Välj streckens tre platser bland de 15 symbolerna.</p><div class=\"facit-matte\">\\[\\binom{12+3}{3}=455\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 455 sätt.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Visa fördelningen med stjärnor och streck</p><p>De 12 burkarna är stjärnor. Tre streck skiljer de fyra smakerna åt. Då finns \\(12+3=15\\) platser i rad.</p></li><li><p class=\"facit-rubrik\">Välj platserna för strecken</p><p>Två streck bredvid varandra betyder att en smak får noll burkar.</p><div class=\"facit-matte\">\\[\\binom{15}{3}=455\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 455 sätt.</p></div>",
         "t": "<p>Du köper 12 burkar läsk. Butiken har fyra smaker och tillräckligt många burkar av varje. Bara antalet burkar av varje smak spelar roll.</p><p>På hur många sätt kan du välja om du får hoppa över smaker?</p>",
         "ledtrad": "<p>En fördelning kan visas med 12 stjärnor och tre streck som skiljer smakerna åt.</p>"
       },
@@ -5672,7 +5672,7 @@ window.BANKMATF1 = [
         "traningsniva": 3,
         "poang": "0/2/0",
         "fraga": "På hur många sätt kan du välja om minst en burk av varje smak måste ingå?",
-        "s": "<div class=\"facit-v2\"><p>Välj först en burk av varje smak. De 8 återstående burkarna visas med stjärnor och fördelas med tre streck mellan smakerna. Välj streckens platser bland 11 symboler.</p><div class=\"facit-matte\">\\[\\begin{gathered}12-4=8\\\\\\binom{8+3}{3}=165\\end{gathered}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 165 sätt.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ta först en burk av varje smak</p><div class=\"facit-matte\">\\[12-4=8\\]</div></li><li><p class=\"facit-rubrik\">Visa fördelningen med stjärnor och streck</p><p>De 8 andra burkarna är stjärnor. Tre streck skiljer smakerna åt. Då finns \\(8+3=11\\) platser i rad.</p></li><li><p class=\"facit-rubrik\">Välj platserna för strecken</p><div class=\"facit-matte\">\\[\\binom{11}{3}=165\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 165 sätt.</p></div>",
         "t": "<p>Du köper 12 burkar läsk. Butiken har fyra smaker och tillräckligt många burkar av varje. Bara antalet burkar av varje smak spelar roll.</p><p>På hur många sätt kan du välja om minst en burk av varje smak måste ingå?</p>"
       }
     ],
@@ -5690,7 +5690,7 @@ window.BANKMATF1 = [
     "typ": "grupp med minst-villkor",
     "poang": "0/2/0",
     "t": "<p>En kommitté på 5 personer väljs bland 6 tekniker och 5 ekonomer. Minst 2 ekonomer ska vara med. Hur många kommittéer är möjliga?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>Nyckelidé:</strong> Eftersom bara vilka objekt som väljs är viktiga och inte deras inbördes ordning används kombinationer. Då räknas varje grupp en gång med \\(\\binom{n}{k}\\), i stället för en gång för varje möjlig ordning. Räkna fallen med 2, 3, 4 eller 5 ekonomer:</p><div class=\"facit-matte\">\\[\\binom52\\binom63+\\binom53\\binom62+\\binom54\\binom61+\\binom55\\binom60\\]</div><div class=\"facit-matte\">\\[=10\\cdot20+10\\cdot15+5\\cdot6+1=381\\]</div><p><strong>381 kommittéer</strong>.</p><p class=\"facit-svar\"><strong>Svar:</strong> 381 kommittéer.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla urval</p><div class=\"facit-matte\">\\[\\binom{11}{5}=462\\]</div></li><li><p class=\"facit-rubrik\">Räkna kommittéerna med för få ekonomer</p><div class=\"facit-matte\">\\[\\text{0 ekonomer:}\\quad\\binom65=6\\]</div><div class=\"facit-matte\">\\[\\text{1 ekonom:}\\quad\\binom51\\binom64=5\\cdot15=75\\]</div></li><li><p class=\"facit-rubrik\">Dra bort dem som inte är tillåtna</p><div class=\"facit-matte\">\\[462-6-75=381\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 381 kommittéer.</p></div>",
     "id": "1.142",
     "miniräknare": true,
     "geogebra": false,
@@ -5703,7 +5703,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Dela upp i fall efter hur många som väljs ur varje grupp, multiplicera inom varje fall och addera fallen. Fallen är 2–5 ekonomer, eller räkna alla och dra bort fallen med 0 eller 1 ekonom.</p>",
+    "ledtrad": "<p>Vilka antal ekonomer uppfyller inte villkoret? Är de fallen lättare att räkna?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "permutationer_kombinationer"
@@ -5715,21 +5715,21 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "kortval",
     "poang": "2/0/0",
-    "t": "<p>Hur många femkortshänder kan väljas ur en kortlek med 52 olika kort?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>Nyckelidé:</strong> Eftersom bara vilka objekt som väljs är viktiga och inte deras inbördes ordning används kombinationer. Då räknas varje grupp en gång med \\(\\binom{n}{k}\\), i stället för en gång för varje möjlig ordning. Ordningen spelar ingen roll:</p><div class=\"facit-matte\">\\[\\binom{52}{5}=2\\,598\\,960\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 2 598 960 händer.</p></div>",
+    "t": "<p>Hur många olika händer med tre kort kan väljas ur en kortlek med 52 olika kort?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kombinationer: ordningen spelar ingen roll</p><div class=\"facit-matte\">\\[\\binom{52}{3}=\\frac{52\\cdot51\\cdot50}{3\\cdot2\\cdot1}=22\\,100\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 22 100 händer.</p></div>",
     "id": "1.154",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Kombinationer och urval",
     "svarstyp": "numeriskt",
-    "rättSvar": 2598960,
+    "rättSvar": 22100,
     "tolerans": null,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Ordningen spelar ingen roll, så antalet är \\(\\binom nk\\), där n är antalet att välja bland och k antalet som väljs.</p>",
+    "ledtrad": "<p>Blir det en ny hand om samma kort dras i en annan ordning?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "permutationer_kombinationer"
@@ -5742,7 +5742,7 @@ window.BANKMATF1 = [
     "typ": "val med förbjudet par",
     "poang": "0/2/0",
     "t": "<p>Fem personer ska väljas bland 12. Två särskilda personer, A och B, får inte båda ingå samtidigt. Hur många grupper är möjliga?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Totalt finns \\(\\binom{12}{5}\\) grupper. Förbjudna grupper innehåller både A och B; då väljs de övriga 3 bland 10 personer:</p><div class=\"facit-matte\">\\[\\binom{12}{5}-\\binom{10}{3}=792-120=672\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 672 grupper.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla urval</p><div class=\"facit-matte\">\\[\\binom{12}{5}=792\\]</div></li><li><p class=\"facit-rubrik\">Räkna grupperna med både A och B</p><p>A och B är redan valda. Välj 3 av de 10 andra personerna.</p><div class=\"facit-matte\">\\[\\binom{10}{3}=120\\]</div></li><li><p class=\"facit-rubrik\">Dra bort dem som inte är tillåtna</p><div class=\"facit-matte\">\\[792-120=672\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 672 grupper.</p></div>",
     "id": "1.156",
     "miniräknare": true,
     "geogebra": false,
@@ -5755,7 +5755,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Räkna alla urval och dra bort dem som bryter mot villkoret. Dra bort grupperna där både A och B ingår.</p>",
+    "ledtrad": "<p>Vilka grupper är inte tillåtna? Hur många personer väljs i dem utöver A och B?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "permutationer_kombinationer",
@@ -5798,7 +5798,7 @@ window.BANKMATF1 = [
     "typ": "ordnade roller",
     "poang": "2/0/0",
     "t": "<p>I en förening med 14 medlemmar ska en ordförande och en vice ordförande väljas. Samma person kan inte ha båda rollerna.</p><p>Hur många val är möjliga?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Rollerna är olika, så ordningen spelar roll. Det finns 14 val till ordförande och sedan 13 val till vice ordförande:</p><div class=\"facit-matte\">\\[14\\cdot13=182\\]</div><p class=\"facit-svar\"><strong>Svar: 182.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Permutationer: ordningen spelar roll</p><p>Rollerna är olika. Posten som ordförande har 14 val och posten som vice ordförande 13.</p><div class=\"facit-matte\">\\[P(14{,}2)=14\\cdot13=182\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 182 val.</p></div>",
     "id": "1.189",
     "miniräknare": true,
     "geogebra": false,
@@ -5811,7 +5811,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Avgör om rollerna eller platserna gör ordningen viktig. Om samma valda personer i annan ordning ger ett nytt resultat ska ett ordnat urval användas.</p>",
+    "ledtrad": "<p>Blir det ett nytt resultat om de två byter roller?</p>",
     "traningsniva": 1,
     "omrTidigare": [
       "permutationer_kombinationer"
@@ -5824,7 +5824,7 @@ window.BANKMATF1 = [
     "typ": "ordna del av en grupp",
     "poang": "2/0/0",
     "t": "<p>Av 9 löpare ska fyra väljas ut och placeras på fyra olika stafettsträckor. Hur många laguppställningar finns?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Vi väljer fyra personer och sträckorna är olika, så ordningen spelar roll:</p><div class=\"facit-matte\">\\[P(9,4)=9\\cdot8\\cdot7\\cdot6=3024\\]</div><p class=\"facit-svar\"><strong>Svar: 3024.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Permutationer: ordningen spelar roll</p><p>Sträckorna är olika. Antalet val minskar med 1 för varje sträcka.</p><div class=\"facit-matte\">\\[P(9{,}4)=9\\cdot8\\cdot7\\cdot6=3\\,024\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 024 laguppställningar.</p></div>",
     "id": "1.191",
     "miniräknare": false,
     "geogebra": false,
@@ -5837,7 +5837,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Avgör om rollerna eller platserna gör ordningen viktig. Om samma valda personer i annan ordning ger ett nytt resultat ska ett ordnat urval användas.</p>",
+    "ledtrad": "<p>Blir det en ny laguppställning om två löpare byter sträcka?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "permutationer_kombinationer"
@@ -5850,7 +5850,7 @@ window.BANKMATF1 = [
     "typ": "cirkulär permutation",
     "poang": "0/2/0",
     "t": "<p>Tio personer sätter sig runt ett runt bord. Två placeringar som bara skiljer sig genom att alla har roterat lika mycket räknas som samma.</p><p>Hur många olika placeringar finns?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Fixera en person på en plats för att ta bort rotationerna. De övriga 9 personerna kan sedan ordnas på</p><div class=\"facit-matte\">\\[9!=362\\,880\\]</div><p>sätt.</p><p class=\"facit-svar\"><strong>Svar: 362 880 placeringar.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Låt en person sitta på en bestämd plats</p><p>Då räknas varje placering en gång, eftersom vridningarna försvinner.</p></li><li><p class=\"facit-rubrik\">Ordna de andra</p><p>De 9 andra personerna kan sätta sig i vilken ordning som helst.</p><div class=\"facit-matte\">\\[9!=362\\,880\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 362 880 placeringar.</p></div>",
     "id": "1.192",
     "miniräknare": true,
     "geogebra": false,
@@ -5863,7 +5863,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Fixera en person för att ta bort rotationerna. Hantera sedan placeringsvillkoret med komplement eller genom att se två personer som ett block.</p>",
+    "ledtrad": "<p>Hur kan du låsa placeringen så att vridningar inte räknas flera gånger?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "permutationer_kombinationer"
@@ -5876,7 +5876,7 @@ window.BANKMATF1 = [
     "typ": "alla särskilda böcker tillsammans",
     "poang": "0/2/0",
     "t": "<p>Sju olika böcker ska ställas på en hylla. Fyra av dem är matematikböcker och ska stå tillsammans.</p><p>Hur många ordningar är möjliga?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Betrakta de fyra matematikböckerna som ett block. Då finns blocket och tre andra böcker, alltså 4 objekt, som kan ordnas på \\(4!\\) sätt. Inuti blocket kan de fyra matematikböckerna ordnas på \\(4!\\) sätt.</p><div class=\"facit-matte\">\\[4!\\cdot4!=24\\cdot24=576\\]</div><p class=\"facit-svar\"><strong>Svar: 576.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Behandla dem som hör ihop som ett block</p><p>Blocket och de 3 andra böckerna är 4 objekt. De kan ordnas på \\(4!\\) sätt.</p></li><li><p class=\"facit-rubrik\">Ordna böckerna i blocket</p><p>De 4 matematikböckerna kan ordnas på \\(4!\\) sätt.</p></li><li><p class=\"facit-rubrik\">Multiplikationsprincipen: varje val kan kombineras med de andra</p><div class=\"facit-matte\">\\[4!\\cdot4!=24\\cdot24=576\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 576 ordningar.</p></div>",
     "id": "1.194",
     "miniräknare": true,
     "geogebra": false,
@@ -5889,7 +5889,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Se de som ska stå tillsammans som ett enda block. Ordna blocken och multiplicera med antalet ordningar inne i blocket.</p>",
+    "ledtrad": "<p>Hur många saker ska ordnas om matematikböckerna räknas som en? Vad kan ändras inne i blocket?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "permutationer_kombinationer"
@@ -5902,7 +5902,7 @@ window.BANKMATF1 = [
     "typ": "två personer inte intill",
     "poang": "0/2/0",
     "t": "<p>Sju personer ska stå på rad. Två bestämda personer får inte stå bredvid varandra.</p><p>Hur många ordningar är möjliga?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Alla ordningar:</p><div class=\"facit-matte\">\\[7!=5040\\]</div><p>Ordningar där de två står tillsammans: behandla dem som ett block. Då finns 6 objekt att ordna och två interna ordningar:</p><div class=\"facit-matte\">\\[2\\cdot6!=1440\\]</div><p>Tillåtna ordningar:</p><div class=\"facit-matte\">\\[5040-1440=3600\\]</div><p class=\"facit-svar\"><strong>Svar: 3600.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla ordningar</p><div class=\"facit-matte\">\\[7!=5\\,040\\]</div></li><li><p class=\"facit-rubrik\">Räkna ordningarna där de två står bredvid varandra</p><p>Behandla dem som ett block. Blocket och de 5 andra är 6 objekt, och blocket har 2 ordningar.</p><div class=\"facit-matte\">\\[2\\cdot6!=1\\,440\\]</div></li><li><p class=\"facit-rubrik\">Dra bort dem som inte är tillåtna</p><div class=\"facit-matte\">\\[5\\,040-1\\,440=3\\,600\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 600 ordningar.</p></div>",
     "id": "1.195",
     "miniräknare": true,
     "geogebra": false,
@@ -5916,7 +5916,7 @@ window.BANKMATF1 = [
       "resonemang"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Räkna alla urval och dra bort dem som bryter mot villkoret. Räkna ordningarna där de två står bredvid varandra med ett block.</p>",
+    "ledtrad": "<p>Är det lättare att räkna ordningarna där de två står bredvid varandra?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "permutationer_kombinationer"
@@ -5928,21 +5928,21 @@ window.BANKMATF1 = [
     "niva": "A",
     "typ": "lärare separerade av elever",
     "poang": "0/1/2",
-    "t": "<p>Fem elever och tre lärare ska stå på rad. Ingen lärare får stå bredvid en annan lärare.</p><p>Hur många ordningar är möjliga?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Ordna först de fem eleverna: \\(5!\\) sätt. De skapar 6 möjliga luckor för lärare:</p><div class=\"facit-matte\">\\[\\square\\,E\\,\\square\\,E\\,\\square\\,E\\,\\square\\,E\\,\\square\\,E\\,\\square\\]</div><p>Välj 3 av dessa 6 luckor och placera sedan de tre olika lärarna i de valda luckorna:</p><div class=\"facit-matte\">\\[5!\\binom63 3!=120\\cdot20\\cdot6=14\\,400\\]</div><p class=\"facit-svar\"><strong>Svar: 14 400.</strong></p></div>",
+    "t": "<p>Fyra elever och tre lärare ska stå på rad. Ingen lärare får stå bredvid en annan lärare.</p><p>Hur många ordningar är möjliga?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ordna eleverna först</p><p>De fyra eleverna kan ordnas på \\(4!\\) sätt. Mellan och bredvid dem finns 5 luckor.</p><div class=\"facit-matte\">\\[\\square\\ \\text{E}\\ \\square\\ \\text{E}\\ \\square\\ \\text{E}\\ \\square\\ \\text{E}\\ \\square\\]</div></li><li><p class=\"facit-rubrik\">Placera lärarna i luckorna</p><p>Högst en lärare får stå i varje lucka. Välj 3 luckor och ordna sedan de tre lärarna i dem.</p><div class=\"facit-matte\">\\[\\binom53\\cdot3!=10\\cdot6=60\\]</div></li><li><p class=\"facit-rubrik\">Multiplikationsprincipen: varje val kan kombineras med de andra</p><div class=\"facit-matte\">\\[4!\\cdot60=24\\cdot60=1\\,440\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 440 ordningar.</p></div>",
     "id": "1.196",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Permutationer och ordningar med placeringsvillkor",
     "svarstyp": "numeriskt",
-    "rättSvar": 14400,
+    "rättSvar": 1440,
     "tolerans": null,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Placera först de andra och sätt sedan in de som inte får stå bredvid varandra i luckorna mellan dem.</p>",
+    "ledtrad": "<p>Ställ upp eleverna först. Var kan lärarna då stå utan att hamna bredvid varandra?</p>",
     "traningsniva": 4,
     "omrTidigare": [
       "permutationer_kombinationer"
@@ -5954,14 +5954,14 @@ window.BANKMATF1 = [
     "niva": "C",
     "typ": "kombinationer med minst-villkor",
     "poang": "0/3/0",
-    "t": "<p>En grupp på 5 personer ska väljas bland 17 personer. Fyra personer har en särskild kompetens.</p><p>Hur många grupper innehåller minst två av de fyra?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Välj antingen två, tre eller fyra personer med särskild kompetens. Fyll de återstående platserna med personer utan denna kompetens. Addera de tre fallen. Dela upp i disjunkta fall efter hur många av de fyra särskilda personerna som väljs:</p><div class=\"facit-matte\">\\[\\sum_{k=2}^4\\binom4k\\binom{13}{5-k}=2041\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 2041 grupper.</p></div>",
+    "t": "<p>Du ska ta med dig 4 av 12 böcker på semestern. Fem av böckerna är deckare.</p><p>Hur många urval innehåller minst två deckare?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla urval</p><div class=\"facit-matte\">\\[\\binom{12}{4}=495\\]</div></li><li><p class=\"facit-rubrik\">Räkna urvalen med för få deckare</p><p>De andra böckerna är \\(12-5=7\\) stycken.</p><div class=\"facit-matte\">\\[\\text{0 deckare:}\\quad\\binom74=35\\]</div><div class=\"facit-matte\">\\[\\text{1 deckare:}\\quad\\binom51\\binom73=5\\cdot35=175\\]</div></li><li><p class=\"facit-rubrik\">Dra bort dem som inte är tillåtna</p><div class=\"facit-matte\">\\[495-35-175=285\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 285 urval.</p></div>",
     "id": "1.469",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Kombinationer och urval",
     "svarstyp": "numeriskt",
-    "rättSvar": 2041,
+    "rättSvar": 285,
     "tolerans": 0,
     "självrättning": true,
     "formaga": [
@@ -5970,8 +5970,8 @@ window.BANKMATF1 = [
       "problemlösning"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Dela upp i fall efter hur många som väljs ur varje grupp, multiplicera inom varje fall och addera fallen. Fallen är 2, 3 eller 4 av de fyra.</p>",
-    "traningsniva": 4,
+    "ledtrad": "<p>Vilka urval har för få deckare? Är de lättare att räkna?</p>",
+    "traningsniva": 3,
     "omrTidigare": [
       "permutationer_kombinationer"
     ]
@@ -6015,7 +6015,7 @@ window.BANKMATF1 = [
     "typ": "kombinationer med upprepning och två obligatoriska sorter",
     "poang": "0/1/1",
     "t": "<p>Du väljer 7 bakverk bland fyra sorter: kanel, choklad, vanilj och citron. Flera av samma sort får väljas. Minst ett kanelbakverk och ett chokladbakverk måste ingå. Bara antalet av varje sort spelar roll.</p><p>Hur många val är möjliga?</p>",
-    "s": "<div class=\"facit-v2\"><p>Välj först ett kanelbakverk och ett chokladbakverk. De fem återstående bakverken visas med stjärnor. Tre streck skiljer sorterna åt. Välj streckens platser bland åtta symboler.</p><div class=\"facit-matte\">\\[\\begin{gathered}7-2=5\\\\\\binom{5+3}{3}=56\\end{gathered}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 56 val.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ta först de bakverk som måste ingå</p><p>Ta ett kanelbakverk och ett chokladbakverk.</p><div class=\"facit-matte\">\\[7-2=5\\]</div></li><li><p class=\"facit-rubrik\">Visa fördelningen med stjärnor och streck</p><p>De 5 andra bakverken är stjärnor. Tre streck skiljer de fyra sorterna åt. Då finns \\(5+3=8\\) platser i rad.</p></li><li><p class=\"facit-rubrik\">Välj platserna för strecken</p><div class=\"facit-matte\">\\[\\binom83=56\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 56 val.</p></div>",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Fördela identiska objekt med villkor",
@@ -6029,7 +6029,7 @@ window.BANKMATF1 = [
       "problemlösning"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Ge först ett kanel- och ett chokladbakverk. Fördela sedan resten fritt. Tänk på föremålen som stjärnor och skiljeväggar mellan grupperna. Antalet sätt är \\(\\binom{n+k-1}{k-1}\\) för n föremål i k grupper.</p>",
+    "ledtrad": "<p>Vilka bakverk måste vara med? Hur många är sedan kvar att välja fritt?</p>",
     "traningsniva": 4,
     "omrTidigare": [
       "permutationer_kombinationer"
@@ -6076,20 +6076,20 @@ window.BANKMATF1 = [
     "niva": "C",
     "typ": "välja grupp med minst två från varje kategori",
     "poang": "0/2/0",
-    "t": "<p>En arbetsgrupp med 5 personer ska väljas bland 7 personer från avdelning A och 6 personer från avdelning B. Gruppen ska innehålla minst 2 personer från vardera avdelningen.</p><p>Hur många grupper är möjliga?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Med 5 personer och minst 2 från varje avdelning finns bara två möjliga fördelningar: 2 från A och 3 från B, eller 3 från A och 2 från B. Därför</p><div class=\"facit-matte\">\\[\\binom72\\binom63+\\binom73\\binom62\\]</div><div class=\"facit-matte\">\\[=21\\cdot20+35\\cdot15=420+525=945\\]</div><p class=\"facit-svar\"><strong>Svar: 945 grupper.</strong></p></div>",
+    "t": "<p>En arbetsgrupp med 5 personer ska väljas bland 8 personer från avdelning A och 5 personer från avdelning B. Gruppen ska innehålla minst 2 personer från vardera avdelningen.</p><p>Hur många grupper är möjliga?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela upp i fall efter antalet från varje avdelning</p><div class=\"facit-matte\">\\[\\text{2 från A och 3 från B:}\\quad\\binom82\\binom53=28\\cdot10=280\\]</div><div class=\"facit-matte\">\\[\\text{3 från A och 2 från B:}\\quad\\binom83\\binom52=56\\cdot10=560\\]</div></li><li><p class=\"facit-rubrik\">Additionsprincipen: addera antalen när bara ett av fallen väljs</p><div class=\"facit-matte\">\\[280+560=840\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 840 grupper.</p></div>",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Kombinationer och urval",
     "svarstyp": "numeriskt",
-    "rättSvar": 945,
+    "rättSvar": 840,
     "tolerans": null,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Dela upp i fall efter hur många som väljs ur varje grupp, multiplicera inom varje fall och addera fallen. Fallen är 2 från A och 3 från B eller 3 från A och 2 från B.</p>",
+    "ledtrad": "<p>Hur kan de fem platserna fördelas mellan avdelningarna så att villkoret är uppfyllt?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "permutationer_kombinationer"
@@ -6103,7 +6103,7 @@ window.BANKMATF1 = [
     "typ": "välja provuppgifter med flera kategorivillkor",
     "poang": "0/3/0",
     "t": "<p>Ett prov ska innehålla 6 uppgifter. Läraren kan välja bland 5 algebrauppgifter, 4 kombinatorikuppgifter och 3 talteoriuppgifter.</p><p>Provet ska innehålla minst 2 kombinatorikuppgifter och minst 1 talteoriuppgift. Hur många olika prov kan skapas om ordningen inte spelar roll?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Vi delar upp efter hur många kombinatorikuppgifter och talteoriuppgifter som väljs. De möjliga fördelningarna \\((A,K,T)\\) är</p><div class=\"facit-matte\">\\[(3,2,1),(2,2,2),(1,2,3),(2,3,1),(1,3,2),(0,3,3),(1,4,1),(0,4,2)\\]</div><p>För varje fördelning väljer vi uppgifter inom respektive kategori och adderar fallen:</p><div class=\"facit-matte\">\\[\\binom53\\binom42\\binom31+\\binom52\\binom42\\binom32+\\binom51\\binom42\\binom33\\]</div><div class=\"facit-matte\">\\[+\\binom52\\binom43\\binom31+\\binom51\\binom43\\binom32+\\binom50\\binom43\\binom33\\]</div><div class=\"facit-matte\">\\[+\\binom51\\binom44\\binom31+\\binom50\\binom44\\binom32=592\\]</div><p class=\"facit-svar\"><strong>Svar: 592 olika prov.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela upp i fall efter antalet uppgifter från varje område</p><table><tbody><tr><th>Algebra</th><th>Kombinatorik</th><th>Talteori</th><th>Antal prov</th></tr><tr><td>3</td><td>2</td><td>1</td><td>\\(\\binom53\\binom42\\binom31=180\\)</td></tr><tr><td>2</td><td>2</td><td>2</td><td>\\(\\binom52\\binom42\\binom32=180\\)</td></tr><tr><td>1</td><td>2</td><td>3</td><td>\\(\\binom51\\binom42\\binom33=30\\)</td></tr><tr><td>2</td><td>3</td><td>1</td><td>\\(\\binom52\\binom43\\binom31=120\\)</td></tr><tr><td>1</td><td>3</td><td>2</td><td>\\(\\binom51\\binom43\\binom32=60\\)</td></tr><tr><td>0</td><td>3</td><td>3</td><td>\\(\\binom50\\binom43\\binom33=4\\)</td></tr><tr><td>1</td><td>4</td><td>1</td><td>\\(\\binom51\\binom44\\binom31=15\\)</td></tr><tr><td>0</td><td>4</td><td>2</td><td>\\(\\binom50\\binom44\\binom32=3\\)</td></tr></tbody></table></li><li><p class=\"facit-rubrik\">Additionsprincipen: addera antalen när bara ett av fallen väljs</p><div class=\"facit-matte\">\\[180+180+30+120+60+4+15+3=592\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 592 prov.</p></div>",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Kombinationer och urval",
@@ -6117,7 +6117,7 @@ window.BANKMATF1 = [
       "problemlösning"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Dela upp i fall efter hur många som väljs ur varje grupp, multiplicera inom varje fall och addera fallen. Gå igenom de möjliga antalen kombinatorik- och talteoriuppgifter.</p>",
+    "ledtrad": "<p>Hur många kombinatorikuppgifter kan provet ha? Hur kan resten av platserna fördelas i varje fall?</p>",
     "traningsniva": 4,
     "omrTidigare": [
       "permutationer_kombinationer"
@@ -6131,7 +6131,7 @@ window.BANKMATF1 = [
     "typ": "ordna bokstäver med upprepning och vokaler tillsammans",
     "poang": "0/2/0",
     "t": "<p>Hur många olika bokstavsordningar kan bildas av alla bokstäver i <strong>MATEMATIK</strong> om alla vokaler ska stå tillsammans? Alla bokstäver ska användas en gång; resultatet behöver inte vara ett riktigt ord.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Vokalerna är A, A, E och I. Betrakta dem först som ett block. Då ska följande sex objekt ordnas: vokalblocket, M, M, T, T, K. Eftersom M och T förekommer två gånger vardera blir antalet yttre ordningar</p><div class=\"facit-matte\">\\[\\frac{6!}{2!2!}=180\\]</div><p>Inne i vokalblocket kan A, A, E och I ordnas på</p><div class=\"facit-matte\">\\[\\frac{4!}{2!}=12\\]</div><p>sätt. Multiplikationsprincipen ger</p><div class=\"facit-matte\">\\[180\\cdot12=2160\\]</div><p class=\"facit-svar\"><strong>Svar: 2160 bokstavsordningar.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Behandla dem som hör ihop som ett block</p><p>Vokalerna A, A, E och I är ett block. Då ska blocket och bokstäverna M, M, T, T och K ordnas, alltså 6 objekt. M och T förekommer två gånger var.</p><div class=\"facit-matte\">\\[\\frac{6!}{2!\\cdot2!}=180\\]</div></li><li><p class=\"facit-rubrik\">Ordna vokalerna i blocket</p><p>Blocket har 4 bokstäver, och A förekommer två gånger.</p><div class=\"facit-matte\">\\[\\frac{4!}{2!}=12\\]</div></li><li><p class=\"facit-rubrik\">Multiplikationsprincipen: varje val kan kombineras med de andra</p><div class=\"facit-matte\">\\[180\\cdot12=2\\,160\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 160 bokstavsordningar.</p></div>",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Permutationer och ordningar med placeringsvillkor",
@@ -6143,7 +6143,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Se de som ska stå tillsammans som ett enda block. Ordna blocken och multiplicera med antalet ordningar inne i blocket. Tänk på att flera bokstäver förekommer två gånger.</p>",
+    "ledtrad": "<p>Hur många saker ska ordnas om vokalerna räknas som en? Vilka bokstäver är likadana?</p>",
     "traningsniva": 4,
     "omrTidigare": [
       "permutationer_kombinationer"
@@ -6157,7 +6157,7 @@ window.BANKMATF1 = [
     "typ": "ordna böcker med två blockvillkor",
     "poang": "0/2/0",
     "t": "<p>På en hylla ska 8 olika böcker ställas i rad. Tre bestämda matematikböcker ska stå tillsammans och två bestämda fysikböcker ska också stå tillsammans.</p><p>På hur många sätt kan böckerna ordnas?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Se de tre matematikböckerna som ett block och de två fysikböckerna som ett annat block. Tillsammans med de tre återstående böckerna har vi då 5 objekt att ordna:</p><div class=\"facit-matte\">\\[5!\\]</div><p>Matematikböckerna kan ordnas inom sitt block på \\(3!\\) sätt och fysikböckerna på \\(2!\\) sätt. Totalt</p><div class=\"facit-matte\">\\[5!\\cdot3!\\cdot2!=120\\cdot6\\cdot2=1440\\]</div><p class=\"facit-svar\"><strong>Svar: 1440 ordningar.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Behandla dem som hör ihop som ett block</p><p>Matematikböckerna är ett block och fysikböckerna ett annat. De två blocken och de 3 andra böckerna är 5 objekt, som kan ordnas på \\(5!\\) sätt.</p></li><li><p class=\"facit-rubrik\">Ordna böckerna inom varje block</p><p>Matematikböckerna kan ordnas på \\(3!\\) sätt och fysikböckerna på \\(2!\\) sätt.</p></li><li><p class=\"facit-rubrik\">Multiplikationsprincipen: varje val kan kombineras med de andra</p><div class=\"facit-matte\">\\[5!\\cdot3!\\cdot2!=120\\cdot6\\cdot2=1\\,440\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 440 sätt.</p></div>",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Permutationer och ordningar med placeringsvillkor",
@@ -6170,7 +6170,7 @@ window.BANKMATF1 = [
       "resonemang"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Se de som ska stå tillsammans som ett enda block. Ordna blocken och multiplicera med antalet ordningar inne i blocket. Här finns två block.</p>",
+    "ledtrad": "<p>Hur många saker ska ordnas om varje ämne som står tillsammans räknas som en? Vad kan ändras inne i blocken?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "permutationer_kombinationer"
@@ -6239,7 +6239,7 @@ window.BANKMATF1 = [
     "typ": "kod med exakta typer av tecken utan upprepning",
     "poang": "0/2/0",
     "t": "<p>En kod har 6 tecken: exakt 2 bokstäver och 4 siffror. Bokstäverna väljs bland A, B, C, D och E, och siffrorna bland 0–9. Inget tecken får användas mer än en gång. Koden får börja med 0.</p><p>Hur många koder är möjliga?</p>",
-    "s": "<div class=\"facit-v2\"><p>Välj först bokstävernas två platser. Fyll dem med olika bokstäver och de andra fyra platserna med olika siffror. Ordningen spelar roll eftersom det är koder.</p><div class=\"facit-matte\">\\[\\binom62\\cdot(5\\cdot4)\\cdot(10\\cdot9\\cdot8\\cdot7)=1512000\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 1 512 000 koder.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Välj platserna för bokstäverna</p><p>Två av de sex platserna ska ha bokstäver.</p><div class=\"facit-matte\">\\[\\binom62=15\\]</div></li><li><p class=\"facit-rubrik\">Fyll platserna med olika tecken</p><div class=\"facit-matte\">\\[\\text{Bokstäver:}\\quad5\\cdot4=20\\]</div><div class=\"facit-matte\">\\[\\text{Siffror:}\\quad10\\cdot9\\cdot8\\cdot7=5\\,040\\]</div></li><li><p class=\"facit-rubrik\">Multiplikationsprincipen: varje val kan kombineras med de andra</p><div class=\"facit-matte\">\\[15\\cdot20\\cdot5\\,040=1\\,512\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 512 000 koder.</p></div>",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Permutationer och ordnade urval",
@@ -6252,7 +6252,7 @@ window.BANKMATF1 = [
       "problemlösning"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Välj först de två platserna för bokstäverna. Hur många val återstår för varje tecken?</p>",
+    "ledtrad": "<p>Var i koden kan de två bokstäverna stå? Hur många val finns sedan för varje tecken?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "permutationer_kombinationer"
@@ -6266,7 +6266,7 @@ window.BANKMATF1 = [
     "typ": "registreringskod med minst en vokal och utan upprepning",
     "poang": "0/3/0",
     "t": "<p>En kod har tre bokstäver följda av tre siffror. Bokstäverna väljs bland A–Z (26 bokstäver) och siffrorna bland 0–9. Ingen bokstav eller siffra får användas mer än en gång. Den första siffran får vara 0. Här räknas A, E, I, O och U som vokaler.</p><p>Hur många koder innehåller minst en vokal?</p>",
-    "s": "<div class=\"facit-v2\"><p>Dra bort bokstavsdelarna utan vokal från alla bokstavsdelar. De 21 andra bokstäverna ger de förbjudna fallen. Multiplicera sedan med antalet sifferdelar.</p><div class=\"facit-matte\">\\[N=(26\\cdot25\\cdot24-21\\cdot20\\cdot19)(10\\cdot9\\cdot8)=5486400\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 5 486 400 koder.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna bokstavsdelarna</p><div class=\"facit-matte\">\\[\\text{Alla:}\\quad26\\cdot25\\cdot24=15\\,600\\]</div><div class=\"facit-matte\">\\[\\text{Utan vokal:}\\quad21\\cdot20\\cdot19=7\\,980\\]</div></li><li><p class=\"facit-rubrik\">Dra bort dem som inte är tillåtna</p><div class=\"facit-matte\">\\[15\\,600-7\\,980=7\\,620\\]</div></li><li><p class=\"facit-rubrik\">Räkna sifferdelarna</p><div class=\"facit-matte\">\\[10\\cdot9\\cdot8=720\\]</div></li><li><p class=\"facit-rubrik\">Multiplikationsprincipen: varje val kan kombineras med de andra</p><div class=\"facit-matte\">\\[7\\,620\\cdot720=5\\,486\\,400\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 486 400 koder.</p></div>",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Permutationer och ordnade urval",
@@ -6279,7 +6279,7 @@ window.BANKMATF1 = [
       "problemlösning"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Räkna alla bokstavsdelar och dra bort dem som bara har konsonanter. Räkna sedan sifferdelarna.</p>",
+    "ledtrad": "<p>Är det lättare att räkna bokstavsdelarna som saknar vokal?</p>",
     "traningsniva": 4,
     "omrTidigare": [
       "permutationer_kombinationer"
@@ -6320,7 +6320,7 @@ window.BANKMATF1 = [
     "typ": "prispall med förbjudet par",
     "poang": "0/2/0",
     "t": "<p>Åtta löpare deltar i ett lopp. Guld, silver och brons ska delas ut. Två bestämda löpare, A och B, får av en särskild anledning inte båda finnas på prispallen.</p><p>Hur många möjliga prispallar finns?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Utan begränsningen finns</p><div class=\"facit-matte\">\\[8\\cdot7\\cdot6=336\\]</div><p>ordnade prispallar. Räkna de förbjudna fallen: A och B är båda med. Den tredje personen väljs bland de övriga 6 och de tre personerna kan ordnas på prispallen på \\(3!\\) sätt:</p><div class=\"facit-matte\">\\[6\\cdot3!=36\\]</div><p>Tillåtna prispallar:</p><div class=\"facit-matte\">\\[336-36=300\\]</div><p class=\"facit-svar\"><strong>Svar: 300.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla prispallar</p><div class=\"facit-matte\">\\[8\\cdot7\\cdot6=336\\]</div></li><li><p class=\"facit-rubrik\">Räkna prispallarna där både A och B finns med</p><p>Den tredje personen är en av de 6 andra. De tre kan sedan placeras på prispallen på \\(3!\\) sätt.</p><div class=\"facit-matte\">\\[6\\cdot3!=36\\]</div></li><li><p class=\"facit-rubrik\">Dra bort dem som inte är tillåtna</p><div class=\"facit-matte\">\\[336-36=300\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 300 prispallar.</p></div>",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Permutationer och ordningar med placeringsvillkor",
@@ -6333,7 +6333,7 @@ window.BANKMATF1 = [
       "resonemang"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Räkna alla urval och dra bort dem som bryter mot villkoret. Dra bort prispallarna där både A och B finns med.</p>",
+    "ledtrad": "<p>Är det lättare att räkna prispallarna där både A och B finns med?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "permutationer_kombinationer"
@@ -6347,7 +6347,7 @@ window.BANKMATF1 = [
     "typ": "kortaste vägar i rutnät med förbjuden punkt",
     "poang": "0/3/0",
     "t": "<span class=\"fig smal\"><svg width=\"330\" height=\"270\" viewBox=\"0 0 350 280\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Rutnät med startpunkten A, slutpunkten B och punkten P\">\n<rect x=\"12\" y=\"12\" width=\"326\" height=\"252\" rx=\"7\" fill=\"white\" stroke=\"#d0d0d0\"/>\n<line x1=\"45\" y1=\"45\" x2=\"45\" y2=\"225\" stroke=\"#aaa\" stroke-width=\"1\"/><line x1=\"95\" y1=\"45\" x2=\"95\" y2=\"225\" stroke=\"#aaa\" stroke-width=\"1\"/><line x1=\"145\" y1=\"45\" x2=\"145\" y2=\"225\" stroke=\"#aaa\" stroke-width=\"1\"/><line x1=\"195\" y1=\"45\" x2=\"195\" y2=\"225\" stroke=\"#aaa\" stroke-width=\"1\"/><line x1=\"245\" y1=\"45\" x2=\"245\" y2=\"225\" stroke=\"#aaa\" stroke-width=\"1\"/><line x1=\"295\" y1=\"45\" x2=\"295\" y2=\"225\" stroke=\"#aaa\" stroke-width=\"1\"/><line x1=\"45\" y1=\"225\" x2=\"295\" y2=\"225\" stroke=\"#aaa\" stroke-width=\"1\"/><line x1=\"45\" y1=\"180\" x2=\"295\" y2=\"180\" stroke=\"#aaa\" stroke-width=\"1\"/><line x1=\"45\" y1=\"135\" x2=\"295\" y2=\"135\" stroke=\"#aaa\" stroke-width=\"1\"/><line x1=\"45\" y1=\"90\" x2=\"295\" y2=\"90\" stroke=\"#aaa\" stroke-width=\"1\"/><line x1=\"45\" y1=\"45\" x2=\"295\" y2=\"45\" stroke=\"#aaa\" stroke-width=\"1\"/>\n<circle cx=\"45\" cy=\"225\" r=\"5\" fill=\"#333\"/><text x=\"24\" y=\"232\" font-size=\"15\">A</text>\n<circle cx=\"295\" cy=\"45\" r=\"5\" fill=\"#333\"/><text x=\"304\" y=\"50\" font-size=\"15\">B</text>\n<circle cx=\"145\" cy=\"180\" r=\"6\" fill=\"#b45f32\"/><text x=\"154\" y=\"172\" font-size=\"15\">P</text>\n<text x=\"56\" y=\"255\" font-size=\"12\">endast åt höger eller uppåt</text>\n</svg></span><p>Från A till B ska man gå en kortaste väg i rutnätet. Man får bara gå åt höger eller uppåt. Punkten P får inte passeras.</p><p>Hur många kortaste vägar finns?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Från A till B krävs 5 steg åt höger och 4 steg uppåt, totalt 9 steg. Utan begränsning finns</p><div class=\"facit-matte\">\\[\\binom94=126\\]</div><p>kortaste vägar. Räkna sedan vägarna som passerar P. Från A till P krävs 2 steg åt höger och 1 upp:</p><div class=\"facit-matte\">\\[\\binom31=3\\]</div><p>Från P till B krävs 3 steg åt höger och 3 upp:</p><div class=\"facit-matte\">\\[\\binom63=20\\]</div><p>Alltså passerar</p><div class=\"facit-matte\">\\[3\\cdot20=60\\]</div><p>vägar P. Antalet tillåtna vägar är därför</p><div class=\"facit-matte\">\\[126-60=66\\]</div><p class=\"facit-svar\"><strong>Svar: 66 vägar.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla kortaste vägar</p><p>Vägen har 5 steg åt höger och 4 steg upp. Välj vilka 4 av de 9 stegen som går upp.</p><div class=\"facit-matte\">\\[\\binom94=126\\]</div></li><li><p class=\"facit-rubrik\">Räkna vägarna som går genom P</p><div class=\"facit-matte\">\\[\\text{Från A till P, 2 åt höger och 1 upp:}\\quad\\binom31=3\\]</div><div class=\"facit-matte\">\\[\\text{Från P till B, 3 åt höger och 3 upp:}\\quad\\binom63=20\\]</div><div class=\"facit-matte\">\\[3\\cdot20=60\\]</div></li><li><p class=\"facit-rubrik\">Dra bort dem som inte är tillåtna</p><div class=\"facit-matte\">\\[126-60=66\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 66 vägar.</p></div>",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Kombinationer och urval",
@@ -6360,7 +6360,7 @@ window.BANKMATF1 = [
       "problemlösning"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>En kortaste väg bestäms av ordningen på höger- och uppstegen. Räkna alla sådana stegsekvenser och ta vid behov bort dem som går genom den förbjudna punkten.</p>",
+    "ledtrad": "<p>Hur många steg har en kortaste väg? Vilka vägar ska räknas bort?</p>",
     "traningsniva": 4,
     "omrTidigare": [
       "permutationer_kombinationer"
@@ -6374,7 +6374,7 @@ window.BANKMATF1 = [
     "typ": "välja styrelse med minimi- och maximivillkor",
     "poang": "0/2/0",
     "t": "<p>En styrelse med 5 personer ska väljas bland 9 anställda. Tre av de anställda är chefer. Styrelsen ska innehålla minst 1 men högst 2 chefer.</p><p>Hur många styrelser är möjliga?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Vi delar upp i två fall.</p><p><strong>Exakt 1 chef:</strong></p><div class=\"facit-matte\">\\[\\binom31\\binom64=3\\cdot15=45\\]</div><p><strong>Exakt 2 chefer:</strong></p><div class=\"facit-matte\">\\[\\binom32\\binom63=3\\cdot20=60\\]</div><p>Fallen kan inte överlappa, så vi adderar:</p><div class=\"facit-matte\">\\[45+60=105\\]</div><p class=\"facit-svar\"><strong>Svar: 105 styrelser.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela upp i fall efter antalet chefer</p><p>De andra väljs bland de \\(9-3=6\\) anställda som inte är chefer.</p><div class=\"facit-matte\">\\[\\text{1 chef:}\\quad\\binom31\\binom64=3\\cdot15=45\\]</div><div class=\"facit-matte\">\\[\\text{2 chefer:}\\quad\\binom32\\binom63=3\\cdot20=60\\]</div></li><li><p class=\"facit-rubrik\">Additionsprincipen: addera antalen när bara ett av fallen väljs</p><div class=\"facit-matte\">\\[45+60=105\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 105 styrelser.</p></div>",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Kombinationer och urval",
@@ -6387,7 +6387,7 @@ window.BANKMATF1 = [
       "resonemang"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Dela upp i fall efter hur många som väljs ur varje grupp, multiplicera inom varje fall och addera fallen. Fallen är 1 eller 2 chefer.</p>",
+    "ledtrad": "<p>Hur många chefer kan styrelsen ha? Hur många väljs då bland de andra?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "permutationer_kombinationer"
@@ -6400,7 +6400,7 @@ window.BANKMATF1 = [
     "niva": "A",
     "poang": "0/0/1",
     "t": "<p>Åtta likadana kulor ska fördelas mellan lådorna A, B och C. Lådor får vara tomma.</p><p>På hur många sätt kan kulorna fördelas?</p>",
-    "s": "<div class=\"facit-v2\"><p>Visa kulorna med åtta stjärnor. Två streck skiljer lådorna åt, till exempel **|***|*** för 2, 3 och 3 kulor. Välj streckens två platser bland tio symboler. Streck kan stå bredvid varandra för en tom låda.</p><div class=\"facit-matte\">\\[\\binom{8+2}{2}=45\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 45 sätt.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Visa fördelningen med stjärnor och streck</p><p>De 8 kulorna är stjärnor. Två streck skiljer de tre lådorna åt. Raden nedan betyder 2, 3 och 3 kulor.</p><div class=\"facit-matte\">\\[\\star\\,\\star\\ |\\ \\star\\,\\star\\,\\star\\ |\\ \\star\\,\\star\\,\\star\\]</div></li><li><p class=\"facit-rubrik\">Välj platserna för strecken</p><p>Det finns \\(8+2=10\\) platser i rad. Två streck bredvid varandra betyder att en låda är tom.</p><div class=\"facit-matte\">\\[\\binom{10}{2}=45\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 45 sätt.</p></div>",
     "familj": "Fördela identiska objekt med villkor",
     "miniräknare": true,
     "geogebra": false,
@@ -6413,7 +6413,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Tänk på föremålen som stjärnor och skiljeväggar mellan grupperna. Antalet sätt är \\(\\binom{n+k-1}{k-1}\\) för n föremål i k grupper.</p>",
+    "ledtrad": "<p>Hur kan tre lådor skiljas åt om kulorna ritas som stjärnor i en rad?</p>",
     "traningsniva": 4,
     "typ": "fördela identiska objekt mellan märkta lådor",
     "omrTidigare": [
@@ -6430,7 +6430,7 @@ window.BANKMATF1 = [
     "niva": "A",
     "poang": "0/0/1",
     "t": "<p>Tio likadana godisbitar ska fördelas mellan fyra barn. Varje barn ska få minst en bit.</p><p>På hur många sätt kan godisbitarna fördelas?</p>",
-    "s": "<div class=\"facit-v2\"><p>Ge först varje barn en bit. De sex återstående bitarna visas med stjärnor, och tre streck skiljer barnens portioner åt. Välj streckens platser bland nio symboler.</p><div class=\"facit-matte\">\\[\\begin{gathered}10-4=6\\\\\\binom{6+3}{3}=84\\end{gathered}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 84 sätt.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ge först varje barn en bit</p><div class=\"facit-matte\">\\[10-4=6\\]</div></li><li><p class=\"facit-rubrik\">Visa fördelningen med stjärnor och streck</p><p>De 6 andra bitarna är stjärnor. Tre streck skiljer de fyra barnen åt. Då finns \\(6+3=9\\) platser i rad.</p></li><li><p class=\"facit-rubrik\">Välj platserna för strecken</p><div class=\"facit-matte\">\\[\\binom93=84\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 84 sätt.</p></div>",
     "familj": "Fördela identiska objekt med villkor",
     "miniräknare": true,
     "geogebra": false,
@@ -6444,7 +6444,7 @@ window.BANKMATF1 = [
       "problemlösning"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Ge först varje barn en bit. Fördela sedan resten fritt. Tänk på föremålen som stjärnor och skiljeväggar mellan grupperna. Antalet sätt är \\(\\binom{n+k-1}{k-1}\\) för n föremål i k grupper.</p>",
+    "ledtrad": "<p>Vad måste varje barn få? Hur många bitar är sedan kvar att fördela fritt?</p>",
     "traningsniva": 4,
     "typ": "fördela identiska objekt med minst ett i varje grupp",
     "omrTidigare": [
@@ -7652,7 +7652,7 @@ window.BANKMATF1 = [
     "poang": "0/2/0",
     "id": "1.129",
     "t": "<span class=\"fig\"><svg width=\"340\" height=\"235\" viewBox=\"0 0 350 240\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Rutnät med tre steg åt höger och två steg uppåt från A till B\">\n<rect width=\"350\" height=\"240\" fill=\"white\"/>\n<g stroke=\"#666\" stroke-width=\"1.5\"><line x1=\"60\" y1=\"45\" x2=\"60\" y2=\"185\"/><line x1=\"130\" y1=\"45\" x2=\"130\" y2=\"185\"/><line x1=\"200\" y1=\"45\" x2=\"200\" y2=\"185\"/><line x1=\"270\" y1=\"45\" x2=\"270\" y2=\"185\"/><line x1=\"60\" y1=\"45\" x2=\"270\" y2=\"45\"/><line x1=\"60\" y1=\"115\" x2=\"270\" y2=\"115\"/><line x1=\"60\" y1=\"185\" x2=\"270\" y2=\"185\"/></g>\n<circle cx=\"60\" cy=\"185\" r=\"5\" fill=\"#222\"/><circle cx=\"270\" cy=\"45\" r=\"5\" fill=\"#222\"/>\n<circle cx=\"200\" cy=\"115\" r=\"4.5\" fill=\"#B23A2E\"/>\n<text x=\"40\" y=\"204\" font-size=\"16\">A</text><text x=\"278\" y=\"41\" font-size=\"16\">B</text>\n<text x=\"208\" y=\"110\" font-size=\"13\" fill=\"#B23A2E\">M</text>\n<text x=\"60\" y=\"225\" font-size=\"14\">endast steg åt höger eller uppåt</text>\n</svg></span><p>Man går från punkt A till punkt B i rutnätet genom att bara gå åt höger eller uppåt.</p><ol type=\"a\"><li>Hur många kortaste vägar finns det?</li><li>Hur många av dessa vägar passerar genom punkten mitt i rutnätet, alltså punkten som ligger 2 steg åt höger och 1 steg upp från A?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>En kortaste väg består av 5 steg: 3 åt höger och 2 uppåt. Välj vilka 2 av de 5 positionerna som är uppsteg:</p><div class=\"facit-matte\">\\[\\binom52=10\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 10.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Från A till M behövs 2 högersteg och 1 uppsteg: \\(\\binom31=3\\) vägar. Från M till B behövs 1 högersteg och 1 uppsteg: \\(\\binom21=2\\) vägar. Multiplikationsprincipen ger</p><div class=\"facit-matte\">\\[3\\cdot2=6\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 6.</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna stegen i en kortaste väg</p><p>Vägen har 3 steg åt höger och 2 steg upp, alltså 5 steg.</p></li><li><p class=\"facit-rubrik\">Välj vilka steg som går upp</p><div class=\"facit-matte\">\\[\\binom52=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 vägar.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela upp vägen vid punkten</p><div class=\"facit-matte\">\\[\\text{Till punkten, 2 åt höger och 1 upp:}\\quad\\binom31=3\\]</div><div class=\"facit-matte\">\\[\\text{Från punkten, 1 åt höger och 1 upp:}\\quad\\binom21=2\\]</div></li><li><p class=\"facit-rubrik\">Multiplikationsprincipen: varje val kan kombineras med de andra</p><div class=\"facit-matte\">\\[3\\cdot2=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 vägar.</p></div></div></div>",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Kombinationer och urval",
@@ -7681,7 +7681,7 @@ window.BANKMATF1 = [
       {
         "etikett": "a",
         "t": "<span class=\"fig\"><svg width=\"340\" height=\"235\" viewBox=\"0 0 350 240\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Rutnät med tre steg åt höger och två steg uppåt från A till B\">\n<rect width=\"350\" height=\"240\" fill=\"white\"/>\n<g stroke=\"#666\" stroke-width=\"1.5\"><line x1=\"60\" y1=\"45\" x2=\"60\" y2=\"185\"/><line x1=\"130\" y1=\"45\" x2=\"130\" y2=\"185\"/><line x1=\"200\" y1=\"45\" x2=\"200\" y2=\"185\"/><line x1=\"270\" y1=\"45\" x2=\"270\" y2=\"185\"/><line x1=\"60\" y1=\"45\" x2=\"270\" y2=\"45\"/><line x1=\"60\" y1=\"115\" x2=\"270\" y2=\"115\"/><line x1=\"60\" y1=\"185\" x2=\"270\" y2=\"185\"/></g>\n<circle cx=\"60\" cy=\"185\" r=\"5\" fill=\"#222\"/><circle cx=\"270\" cy=\"45\" r=\"5\" fill=\"#222\"/>\n<circle cx=\"200\" cy=\"115\" r=\"4.5\" fill=\"#B23A2E\"/>\n<text x=\"40\" y=\"204\" font-size=\"16\">A</text><text x=\"278\" y=\"41\" font-size=\"16\">B</text>\n<text x=\"208\" y=\"110\" font-size=\"13\" fill=\"#B23A2E\">M</text>\n<text x=\"60\" y=\"225\" font-size=\"14\">endast steg åt höger eller uppåt</text>\n</svg></span><p>Man går från punkt A till punkt B i rutnätet genom att bara gå åt höger eller uppåt.</p><div class=\"spel-en-del\">Hur många kortaste vägar finns det?</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>En kortaste väg består av 5 steg: 3 åt höger och 2 uppåt. Välj vilka 2 av de 5 positionerna som är uppsteg:</p><div class=\"facit-matte\">\\[\\binom52=10\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 10.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna stegen i en kortaste väg</p><p>Vägen har 3 steg åt höger och 2 steg upp, alltså 5 steg.</p></li><li><p class=\"facit-rubrik\">Välj vilka steg som går upp</p><div class=\"facit-matte\">\\[\\binom52=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 vägar.</p></div>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 2
@@ -7689,13 +7689,13 @@ window.BANKMATF1 = [
       {
         "etikett": "b",
         "t": "<span class=\"fig\"><svg width=\"340\" height=\"235\" viewBox=\"0 0 350 240\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Rutnät med tre steg åt höger och två steg uppåt från A till B\">\n<rect width=\"350\" height=\"240\" fill=\"white\"/>\n<g stroke=\"#666\" stroke-width=\"1.5\"><line x1=\"60\" y1=\"45\" x2=\"60\" y2=\"185\"/><line x1=\"130\" y1=\"45\" x2=\"130\" y2=\"185\"/><line x1=\"200\" y1=\"45\" x2=\"200\" y2=\"185\"/><line x1=\"270\" y1=\"45\" x2=\"270\" y2=\"185\"/><line x1=\"60\" y1=\"45\" x2=\"270\" y2=\"45\"/><line x1=\"60\" y1=\"115\" x2=\"270\" y2=\"115\"/><line x1=\"60\" y1=\"185\" x2=\"270\" y2=\"185\"/></g>\n<circle cx=\"60\" cy=\"185\" r=\"5\" fill=\"#222\"/><circle cx=\"270\" cy=\"45\" r=\"5\" fill=\"#222\"/>\n<circle cx=\"200\" cy=\"115\" r=\"4.5\" fill=\"#B23A2E\"/>\n<text x=\"40\" y=\"204\" font-size=\"16\">A</text><text x=\"278\" y=\"41\" font-size=\"16\">B</text>\n<text x=\"208\" y=\"110\" font-size=\"13\" fill=\"#B23A2E\">M</text>\n<text x=\"60\" y=\"225\" font-size=\"14\">endast steg åt höger eller uppåt</text>\n</svg></span><p>Man går från punkt A till punkt B i rutnätet genom att bara gå åt höger eller uppåt.</p><div class=\"spel-en-del\">Hur många av de kortaste vägarna passerar genom punkten mitt i rutnätet, alltså punkten som ligger 2 steg åt höger och 1 steg upp från A?</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Från A till M behövs 2 högersteg och 1 uppsteg: \\(\\binom31=3\\) vägar. Från M till B behövs 1 högersteg och 1 uppsteg: \\(\\binom21=2\\) vägar. Multiplikationsprincipen ger</p><div class=\"facit-matte\">\\[3\\cdot2=6\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 6.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela upp vägen vid punkten</p><div class=\"facit-matte\">\\[\\text{Till punkten, 2 åt höger och 1 upp:}\\quad\\binom31=3\\]</div><div class=\"facit-matte\">\\[\\text{Från punkten, 1 åt höger och 1 upp:}\\quad\\binom21=2\\]</div></li><li><p class=\"facit-rubrik\">Multiplikationsprincipen: varje val kan kombineras med de andra</p><div class=\"facit-matte\">\\[3\\cdot2=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 vägar.</p></div>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>En kortaste väg bestäms av vilka positioner som är uppsteg. För en väg genom en bestämd punkt multipliceras antalet vägar fram till punkten med antalet vägar därifrån.</p>",
+    "ledtrad": "<p>Hur många steg har en kortaste väg? Vad skiljer två olika vägar åt?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "permutationer_kombinationer"
@@ -40187,7 +40187,7 @@ window.BANKMATF1 = [
     "typ": "permutationer – rutin",
     "poang": "1/0/0",
     "t": "<p>I ett maraton deltar 42 löpare. På hur många sätt kan guld, silver och brons fördelas om ingen placering delas?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-metod\"><strong>Nyckelidé:</strong> Placeringarna är olika, så ordningen spelar roll.</p><div class=\"facit-arbete\"><p>Guld: 42 val, silver: 41, brons: 40.</p><div class=\"facit-matte\">\\[42\\cdot41\\cdot40=68\\,880\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 68880</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Permutationer: ordningen spelar roll</p><p>Medaljerna är olika. Guldet har 42 val, silvret 41 och bronset 40.</p><div class=\"facit-matte\">\\[P(42{,}3)=42\\cdot41\\cdot40=68\\,880\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 68 880 sätt.</p></div>",
     "id": "1.588",
     "miniräknare": true,
     "geogebra": false,
@@ -40202,7 +40202,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 2,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Ordningen spelar roll och bara några väljs. Det första valet kan göras på n sätt, nästa på \\(n-1\\) sätt och så vidare.</p>",
+    "ledtrad": "<p>Hur många löpare kan ta guld? Hur många finns sedan kvar till silver och brons?</p>",
     "omrTidigare": [
       "permutationer_kombinationer"
     ]
@@ -40214,7 +40214,7 @@ window.BANKMATF1 = [
     "typ": "permutationer – rutin",
     "poang": "1/0/0",
     "t": "<p>Hur många olika bokstavskoder kan bildas av bokstäverna L, A, R och S om exakt två bokstäver ska användas utan upprepning?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-metod\"><strong>Nyckelidé:</strong> Välj och ordna två av fyra olika bokstäver.</p><div class=\"facit-arbete\"><p>Första platsen har 4 val och den andra 3.</p><div class=\"facit-matte\">\\[4\\cdot3=12\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 12</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Permutationer: ordningen spelar roll</p><p>Den första platsen har 4 val och den andra 3.</p><div class=\"facit-matte\">\\[P(4{,}2)=4\\cdot3=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 koder.</p></div>",
     "id": "1.589",
     "miniräknare": false,
     "geogebra": false,
@@ -40229,7 +40229,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 1,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Ordningen spelar roll och bara några väljs. Det första valet kan göras på n sätt, nästa på \\(n-1\\) sätt och så vidare.</p>",
+    "ledtrad": "<p>Hur många bokstäver finns kvar när den första är vald?</p>",
     "omrTidigare": [
       "permutationer_kombinationer"
     ]
@@ -40240,14 +40240,14 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "permutationer – rutin",
     "poang": "1/0/0",
-    "t": "<p>Hur många olika bokstavskoder kan bildas av bokstäverna L, A, R och S om exakt tre bokstäver ska användas utan upprepning?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-metod\"><strong>Nyckelidé:</strong> Tre av fyra olika bokstäver ska väljas och ordnas.</p><div class=\"facit-arbete\"><div class=\"facit-matte\">\\[4\\cdot3\\cdot2=24\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 24</p></div></div>",
+    "t": "<p>Hur många olika bokstavskoder med tre bokstäver kan bildas av bokstäverna i ordet FYSIK? Varje bokstav får användas högst en gång.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Permutationer: ordningen spelar roll</p><p>Ordet FYSIK har 5 olika bokstäver. Platserna har 5, 4 och 3 val.</p><div class=\"facit-matte\">\\[P(5{,}3)=5\\cdot4\\cdot3=60\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60 koder.</p></div>",
     "id": "1.590",
     "miniräknare": false,
     "geogebra": false,
     "familj": "Permutationer och ordnade urval",
     "svarstyp": "numeriskt",
-    "rättSvar": 24,
+    "rättSvar": 60,
     "tolerans": 0,
     "självrättning": true,
     "formaga": [
@@ -40256,7 +40256,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 1,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Ordningen spelar roll och bara några väljs. Det första valet kan göras på n sätt, nästa på \\(n-1\\) sätt och så vidare.</p>",
+    "ledtrad": "<p>Hur många bokstäver finns kvar till varje ny plats?</p>",
     "omrTidigare": [
       "permutationer_kombinationer"
     ]
@@ -40295,7 +40295,7 @@ window.BANKMATF1 = [
     "typ": "permutationer – rutin",
     "poang": "1/1/0",
     "t": "<p>Hur många olika bokstavsordningar kan bildas av ordet MINNE?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-metod\"><strong>Nyckelidé:</strong> Fem bokstäver ordnas, men N förekommer två gånger.</p><div class=\"facit-arbete\"><p>Om alla fem vore olika hade vi \\(5!\\) ordningar. Bytet av de två N ger ingen ny ordning, så vi dividerar med \\(2!\\).</p><div class=\"facit-matte\">\\[\\frac{5!}{2!}=60\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 60</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna bokstäverna</p><p>Ordet har 5 bokstäver, och N förekommer två gånger.</p></li><li><p class=\"facit-rubrik\">Dividera med antalet byten av likadana bokstäver</p><div class=\"facit-matte\">\\[\\frac{5!}{2!}=60\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60 ordningar.</p></div>",
     "id": "1.592",
     "miniräknare": true,
     "geogebra": false,
@@ -40310,7 +40310,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 3,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Om en bokstav förekommer flera gånger delar du \\(n!\\) med fakulteten av antalet likadana bokstäver.</p>",
+    "ledtrad": "<p>Vilken bokstav förekommer mer än en gång? Vad händer när de likadana bokstäverna byter plats?</p>",
     "omrTidigare": [
       "permutationer_kombinationer"
     ]
@@ -40322,7 +40322,7 @@ window.BANKMATF1 = [
     "typ": "permutationer – rutin",
     "poang": "1/1/0",
     "t": "<p>Hur många olika bokstavsordningar kan bildas av ordet PROPP?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-metod\"><strong>Nyckelidé:</strong> Fem bokstäver ordnas, men P förekommer tre gånger.</p><div class=\"facit-arbete\"><div class=\"facit-matte\">\\[\\frac{5!}{3!}=20\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 20</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna bokstäverna</p><p>Ordet har 5 bokstäver, och P förekommer tre gånger.</p></li><li><p class=\"facit-rubrik\">Dividera med antalet byten av likadana bokstäver</p><div class=\"facit-matte\">\\[\\frac{5!}{3!}=20\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 ordningar.</p></div>",
     "id": "1.593",
     "miniräknare": true,
     "geogebra": false,
@@ -40337,7 +40337,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 3,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Om en bokstav förekommer flera gånger delar du \\(n!\\) med fakulteten av antalet likadana bokstäver.</p>",
+    "ledtrad": "<p>Vilken bokstav förekommer mer än en gång? På hur många sätt kan de likadana bokstäverna byta plats?</p>",
     "omrTidigare": [
       "permutationer_kombinationer"
     ]
@@ -40376,7 +40376,7 @@ window.BANKMATF1 = [
     "typ": "permutationer – rutin",
     "poang": "1/1/0",
     "t": "<p>Hur många olika bokstavsordningar kan bildas av ordet FLIPPFLOPP?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-metod\"><strong>Nyckelidé:</strong> Ord med upprepade bokstäver kräver division med fakulteterna för upprepningarna.</p><div class=\"facit-arbete\"><p>Ordet har 10 bokstäver: F två gånger, L två gånger, P fyra gånger samt I och O en gång.</p><div class=\"facit-matte\">\\[\\frac{10!}{2!\\,2!\\,4!}=37\\,800\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 37800</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna bokstäverna</p><p>Ordet har 10 bokstäver. F och L förekommer två gånger var och P fyra gånger.</p></li><li><p class=\"facit-rubrik\">Dividera med antalet byten av likadana bokstäver</p><div class=\"facit-matte\">\\[\\frac{10!}{2!\\cdot2!\\cdot4!}=37\\,800\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 37 800 ordningar.</p></div>",
     "id": "1.595",
     "miniräknare": true,
     "geogebra": false,
@@ -40391,7 +40391,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 4,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Om en bokstav förekommer flera gånger delar du \\(n!\\) med fakulteten av antalet likadana bokstäver.</p>",
+    "ledtrad": "<p>Hur många gånger förekommer varje bokstav? På hur många sätt kan de likadana bokstäverna byta plats?</p>",
     "omrTidigare": [
       "permutationer_kombinationer"
     ]
@@ -40403,7 +40403,7 @@ window.BANKMATF1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Till en filmkväll kommer sju vänner, en i taget.</p><p>På hur många sätt kan ankomstordningen se ut?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Den första som kommer kan vara vilken som helst av de 7, den andra någon av de 6 som är kvar, och så vidare.</p><div class=\"facit-matte\">\\[7!=7\\cdot6\\cdot5\\cdot4\\cdot3\\cdot2\\cdot1=5\\,040\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 5 040 sätt</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Permutationer: alla objekt ska ordnas</p><div class=\"facit-matte\">\\[7!=7\\cdot6\\cdot5\\cdot4\\cdot3\\cdot2\\cdot1=5\\,040\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 040 sätt.</p></div>",
     "familj": "Permutationer och ordnade urval",
     "formaga": [
       "procedur"
@@ -40426,7 +40426,7 @@ window.BANKMATF1 = [
     "niva": "C",
     "poang": "1/1/0",
     "t": "<p>Bokstäverna i ordet MAGNOLIA ligger på lösa brickor. Man lägger ut 5 av brickorna i rad.</p><p>Hur många olika bokstavsföljder med 5 bokstäver kan bildas? Varje bricka får användas högst en gång.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>MAGNOLIA har 8 brickor med 7 olika bokstäver, där A finns två gånger. Inga två A: välj och ordna 5 av de 7 olika bokstäverna,</p><div class=\"facit-matte\">\\[7\\cdot6\\cdot5\\cdot4\\cdot3=2\\,520\\]</div><p>Två A: välj platser för A, \\(\\binom52=10\\), och fyll de tre övriga platserna med de 6 andra bokstäverna i ordning, \\(6\\cdot5\\cdot4=120\\). Det ger \\(1\\,200\\).</p><div class=\"facit-matte\">\\[2\\,520+1\\,200=3\\,720\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 3 720 bokstavsföljder</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fall 1: högst ett A</p><p>Alla fem bokstäver är olika. Välj och ordna dem bland de 7 bokstäverna M, A, G, N, O, L och I.</p><div class=\"facit-matte\">\\[P(7{,}5)=7\\cdot6\\cdot5\\cdot4\\cdot3=2\\,520\\]</div></li><li><p class=\"facit-rubrik\">Fall 2: två A</p><p>Välj först platser till de två A:na. Fyll sedan de tre andra platserna med tre av de 6 andra bokstäverna.</p><div class=\"facit-matte\">\\[\\binom52\\cdot P(6{,}3)=10\\cdot6\\cdot5\\cdot4=1\\,200\\]</div></li><li><p class=\"facit-rubrik\">Additionsprincipen: addera antalen när bara ett av fallen väljs</p><div class=\"facit-matte\">\\[2\\,520+1\\,200=3\\,720\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 720 bokstavsföljder.</p></div>",
     "familj": "Permutationer och ordnade urval",
     "formaga": [
       "procedur",
@@ -40435,7 +40435,7 @@ window.BANKMATF1 = [
     "miniräknare": true,
     "geogebra": false,
     "självrättning": true,
-    "ledtrad": "<p>Dela upp i fall: följder med högst ett A och följder med två A.</p>",
+    "ledtrad": "<p>Hur många A finns på brickorna? Dela upp i fall efter hur många A som används.</p>",
     "spel": true,
     "traningsniva": 4,
     "svarstyp": "numeriskt",
@@ -40450,7 +40450,7 @@ window.BANKMATF1 = [
     "typ": "permutationer med likadana föremål",
     "poang": "2/1/0",
     "t": "<p>Kulor med samma färg går inte att skilja åt. Kulorna läggs i en rad.</p><ol type=\"a\"><li>På hur många sätt kan två blå och fyra röda kulor läggas i rad?</li><li>På hur många sätt kan fem röda, två vita och sju blå kulor läggas i rad?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Kulor med samma färg är identiska. Välj därför bara de två positionerna för blå kulor; alla andra positioner blir röda. Välj vilka 2 av de 6 platserna som får blå kulor:</p><div class=\"facit-matte\">\\[\\binom62=15\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 15 sätt</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Om alla kulor vore olika skulle det finnas 14! ordningar. Byten inom de fem röda, de två vita och de sju blå ändrar inte färgföljden. Dividera med dessa tre fakulteter.</p><div class=\"facit-matte\">\\[\\dfrac{14!}{5!\\,2!\\,7!}=72\\,072\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 72 072 sätt</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Välj platserna för de blå kulorna</p><p>De röda kulorna får platserna som blir kvar.</p><div class=\"facit-matte\">\\[\\binom62=15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 sätt.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla ordningar</p><p>Om alla 14 kulor vore olika skulle det finnas \\(14!\\) ordningar.</p></li><li><p class=\"facit-rubrik\">Dividera med antalet byten av likadana kulor</p><div class=\"facit-matte\">\\[\\frac{14!}{5!\\cdot2!\\cdot7!}=72\\,072\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 72 072 sätt.</p></div></div></div>",
     "id": "1.656",
     "miniräknare": true,
     "geogebra": false,
@@ -40485,7 +40485,7 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "På hur många sätt kan två blå och fyra röda kulor läggas i rad?",
         "t": "<p>Kulor med samma färg går inte att skilja åt. Kulorna läggs i en rad.</p><p>På hur många sätt kan två blå och fyra röda kulor läggas i rad?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Kulor med samma färg är identiska. Välj därför bara de två positionerna för blå kulor; alla andra positioner blir röda. Välj vilka 2 av de 6 platserna som får blå kulor:</p><div class=\"facit-matte\">\\[\\binom62=15\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 15 sätt</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Välj platserna för de blå kulorna</p><p>De röda kulorna får platserna som blir kvar.</p><div class=\"facit-matte\">\\[\\binom62=15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 sätt.</p></div>",
         "ledtrad": "<p>Det räcker att bestämma var de blå kulorna ligger.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -40495,14 +40495,14 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "På hur många sätt kan fem röda, två vita och sju blå kulor läggas i rad?",
         "t": "<p>Kulor med samma färg går inte att skilja åt. Kulorna läggs i en rad.</p><p>På hur många sätt kan fem röda, två vita och sju blå kulor läggas i rad?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Om alla kulor vore olika skulle det finnas 14! ordningar. Byten inom de fem röda, de två vita och de sju blå ändrar inte färgföljden. Dividera med dessa tre fakulteter.</p><div class=\"facit-matte\">\\[\\dfrac{14!}{5!\\,2!\\,7!}=72\\,072\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 72 072 sätt</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla ordningar</p><p>Om alla 14 kulor vore olika skulle det finnas \\(14!\\) ordningar.</p></li><li><p class=\"facit-rubrik\">Dividera med antalet byten av likadana kulor</p><div class=\"facit-matte\">\\[\\frac{14!}{5!\\cdot2!\\cdot7!}=72\\,072\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 72 072 sätt.</p></div>",
         "ledtrad": "<p>Dela antalet ordningar av 14 föremål med antalet sätt att byta plats på likadana kulor.</p>",
         "niva": "C",
         "poang": "1/1/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Kulor med samma färg är likadana.</p>",
+    "ledtrad": "<p>Hur många ordningar ser likadana ut när kulor med samma färg byter plats?</p>",
     "traningsniva": 3
   },
   {
@@ -40512,7 +40512,7 @@ window.BANKMATF1 = [
     "typ": "ordnat urval",
     "poang": "2/0/0",
     "t": "<p>I en biosalong finns 6 tomma platser i rad. Ett sällskap på 10 personer kommer. Sex av dem sätter sig på platserna.</p><p>På hur många sätt kan platserna fyllas?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Ordningen spelar roll:</p><div class=\"facit-matte\">\\[P(10,6)=10\\cdot9\\cdot8\\cdot7\\cdot6\\cdot5=151\\,200\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 151 200 sätt</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Permutationer: ordningen spelar roll</p><p>Platserna är olika. Antalet val minskar med 1 för varje plats.</p><div class=\"facit-matte\">\\[P(10{,}6)=10\\cdot9\\cdot8\\cdot7\\cdot6\\cdot5=151\\,200\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 151 200 sätt.</p></div>",
     "id": "1.658",
     "miniräknare": true,
     "geogebra": false,
@@ -40525,7 +40525,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Hur många kan sätta sig på första platsen, andra platsen och så vidare?</p>",
+    "ledtrad": "<p>Hur många kan sätta sig på den första platsen, den andra platsen och så vidare?</p>",
     "traningsniva": 2
   },
   {
@@ -40558,7 +40558,7 @@ window.BANKMATF1 = [
     "typ": "med och utan upprepning",
     "poang": "2/0/0",
     "t": "<p>Man bildar bokstavskoder med tre bokstäver ur alfabetets åtta första bokstäver, A–H.</p><ol type=\"a\"><li>Hur många bokstavskoder kan bildas om varje bokstav bara får användas en gång?</li><li>Hur många bokstavskoder kan bildas om samma bokstav får användas flera gånger?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Ingen bokstav får återanvändas, så antalet val minskar från 8 till 7 till 6.</p><div class=\"facit-matte\">\\[8\\cdot7\\cdot6=336\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 336 ord</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Alla åtta bokstäver är tillgängliga på var och en av de tre positionerna.</p><div class=\"facit-matte\">\\[8^3=512\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 512 ord</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Permutationer: ordningen spelar roll</p><p>Varje bokstav används högst en gång, så antalet val minskar med 1 för varje plats.</p><div class=\"facit-matte\">\\[P(8{,}3)=8\\cdot7\\cdot6=336\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 336 koder.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><p>Bokstäverna får upprepas, så det finns 8 val på varje plats.</p><div class=\"facit-matte\">\\[8\\cdot8\\cdot8=8^3=512\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 512 koder.</p></div></div></div>",
     "id": "1.663",
     "miniräknare": true,
     "geogebra": false,
@@ -40593,7 +40593,7 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "Hur många bokstavskoder kan bildas om varje bokstav bara får användas en gång?",
         "t": "<p>Man bildar bokstavskoder med tre bokstäver ur alfabetets åtta första bokstäver, A–H.</p><p>Hur många bokstavskoder kan bildas om varje bokstav bara får användas en gång?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Ingen bokstav får återanvändas, så antalet val minskar från 8 till 7 till 6.</p><div class=\"facit-matte\">\\[8\\cdot7\\cdot6=336\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 336 ord</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Permutationer: ordningen spelar roll</p><p>Varje bokstav används högst en gång, så antalet val minskar med 1 för varje plats.</p><div class=\"facit-matte\">\\[P(8{,}3)=8\\cdot7\\cdot6=336\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 336 koder.</p></div>",
         "ledtrad": "<p>Hur många bokstäver finns kvar till andra positionen?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -40603,14 +40603,14 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "Hur många bokstavskoder kan bildas om samma bokstav får användas flera gånger?",
         "t": "<p>Man bildar bokstavskoder med tre bokstäver ur alfabetets åtta första bokstäver, A–H.</p><p>Hur många bokstavskoder kan bildas om samma bokstav får användas flera gånger?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Alla åtta bokstäver är tillgängliga på var och en av de tre positionerna.</p><div class=\"facit-matte\">\\[8^3=512\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 512 ord</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><p>Bokstäverna får upprepas, så det finns 8 val på varje plats.</p><div class=\"facit-matte\">\\[8\\cdot8\\cdot8=8^3=512\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 512 koder.</p></div>",
         "ledtrad": "<p>Hur många val finns för varje position?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1
       }
     ],
-    "ledtrad": "<p>Utan upprepning minskar antalet val för varje bokstav. Med upprepning har varje position 8 möjligheter.</p>",
+    "ledtrad": "<p>Minskar antalet val när en bokstav har använts?</p>",
     "traningsniva": 1
   },
   {
@@ -40695,7 +40695,7 @@ window.BANKMATF1 = [
     "typ": "bredvid och inte bredvid",
     "poang": "0/3/0",
     "t": "<p>Sex kompisar har platser bredvid varandra på bio. Två av dem är Beata och Cissi.</p><ol type=\"a\"><li>På hur många sätt kan de sätta sig om Beata och Cissi måste sitta bredvid varandra?</li><li>På hur många sätt kan de sätta sig om Beata och Cissi inte får sitta bredvid varandra?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Se Beata och Cissi som ett ”block”. Då ska 5 enheter ordnas:</p><div class=\"facit-matte\">\\[5!=120\\]</div><p>Inom blocket kan de sitta på 2 sätt.</p><div class=\"facit-matte\">\\[2\\cdot120=240\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 240 sätt</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Alla ordningar:</p><div class=\"facit-matte\">\\[6!=720\\]</div><p>Ordningar där de sitter bredvid varandra:</p><div class=\"facit-matte\">\\[2\\cdot5!=240\\]</div><div class=\"facit-matte\">\\[720-240=480\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 480 sätt</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Behandla dem som hör ihop som ett block</p><p>Blocket och de 4 andra är 5 objekt. De kan ordnas på \\(5!\\) sätt.</p></li><li><p class=\"facit-rubrik\">Ordna Beata och Cissi i blocket</p><p>De kan sitta i 2 ordningar.</p><div class=\"facit-matte\">\\[2\\cdot5!=240\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 240 sätt.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla ordningar</p><div class=\"facit-matte\">\\[6!=720\\]</div></li><li><p class=\"facit-rubrik\">Räkna ordningarna där de sitter bredvid varandra</p><p>Behandla Beata och Cissi som ett block med 2 ordningar.</p><div class=\"facit-matte\">\\[2\\cdot5!=240\\]</div></li><li><p class=\"facit-rubrik\">Dra bort dem som inte är tillåtna</p><div class=\"facit-matte\">\\[720-240=480\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 480 sätt.</p></div></div></div>",
     "id": "1.665",
     "miniräknare": true,
     "geogebra": false,
@@ -40730,7 +40730,7 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "På hur många sätt kan de sätta sig om Beata och Cissi måste sitta bredvid varandra?",
         "t": "<p>Sex kompisar har platser bredvid varandra på bio. Två av dem är Beata och Cissi.</p><p>På hur många sätt kan de sätta sig om Beata och Cissi måste sitta bredvid varandra?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Se Beata och Cissi som ett ”block”. Då ska 5 enheter ordnas:</p><div class=\"facit-matte\">\\[5!=120\\]</div><p>Inom blocket kan de sitta på 2 sätt.</p><div class=\"facit-matte\">\\[2\\cdot120=240\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 240 sätt</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Behandla dem som hör ihop som ett block</p><p>Blocket och de 4 andra är 5 objekt. De kan ordnas på \\(5!\\) sätt.</p></li><li><p class=\"facit-rubrik\">Ordna Beata och Cissi i blocket</p><p>De kan sitta i 2 ordningar.</p><div class=\"facit-matte\">\\[2\\cdot5!=240\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 240 sätt.</p></div>",
         "ledtrad": "<p>Behandla Beata och Cissi som en enhet. Glöm inte att de kan byta plats med varandra.</p>",
         "niva": "C",
         "poang": "0/1/0",
@@ -40740,14 +40740,14 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "På hur många sätt kan de sätta sig om Beata och Cissi inte får sitta bredvid varandra?",
         "t": "<p>Sex kompisar har platser bredvid varandra på bio. Två av dem är Beata och Cissi.</p><p>På hur många sätt kan de sätta sig om Beata och Cissi inte får sitta bredvid varandra?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Alla ordningar:</p><div class=\"facit-matte\">\\[6!=720\\]</div><p>Ordningar där de sitter bredvid varandra:</p><div class=\"facit-matte\">\\[2\\cdot5!=240\\]</div><div class=\"facit-matte\">\\[720-240=480\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 480 sätt</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla ordningar</p><div class=\"facit-matte\">\\[6!=720\\]</div></li><li><p class=\"facit-rubrik\">Räkna ordningarna där de sitter bredvid varandra</p><p>Behandla Beata och Cissi som ett block med 2 ordningar.</p><div class=\"facit-matte\">\\[2\\cdot5!=240\\]</div></li><li><p class=\"facit-rubrik\">Dra bort dem som inte är tillåtna</p><div class=\"facit-matte\">\\[720-240=480\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 480 sätt.</p></div>",
         "ledtrad": "<p>Räkna alla ordningar och dra bort dem där de sitter bredvid varandra.</p>",
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Använd ”block” för personer som ska sitta tillsammans.</p>",
+    "ledtrad": "<p>Hur många saker ska ordnas om Beata och Cissi räknas som en?</p>",
     "traningsniva": 3
   },
   {
@@ -40757,7 +40757,7 @@ window.BANKMATF1 = [
     "typ": "villkor på vissa platser",
     "poang": "1/1/0",
     "t": "<p>Fyra män och fyra kvinnor ska sätta sig på en rad med 8 stolar.</p><ol type=\"a\"><li>På hur många sätt kan de sätta sig om en man ska sitta på första stolen?</li><li>På hur många sätt kan de sätta sig om kvinnor ska sitta på både första och sista stolen?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Första stolen: 4 män. Övriga 7 personer: \\(7!\\).</p><div class=\"facit-matte\">\\[4\\cdot7!=20\\,160\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 20 160 sätt</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Första stolen: 4 kvinnor. Sista stolen: 3 kvarvarande kvinnor. Övriga 6 personer: \\(6!\\).</p><div class=\"facit-matte\">\\[4\\cdot3\\cdot6!=8\\,640\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 8 640 sätt</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Börja med stolen som har ett villkor</p><p>En av de 4 männen sitter på den första stolen.</p></li><li><p class=\"facit-rubrik\">Ordna de andra</p><p>De 7 andra personerna kan sätta sig på \\(7!\\) sätt.</p><div class=\"facit-matte\">\\[4\\cdot7!=20\\,160\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 160 sätt.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Börja med stolarna som har ett villkor</p><p>Den första stolen har 4 kvinnor att välja på. Den sista har 3 kvinnor kvar.</p></li><li><p class=\"facit-rubrik\">Ordna de andra</p><p>De 6 andra personerna kan sätta sig på \\(6!\\) sätt.</p><div class=\"facit-matte\">\\[4\\cdot3\\cdot6!=8\\,640\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 640 sätt.</p></div></div></div>",
     "id": "1.666",
     "miniräknare": true,
     "geogebra": false,
@@ -40791,7 +40791,7 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "På hur många sätt kan de sätta sig om en man ska sitta på första stolen?",
         "t": "<p>Fyra män och fyra kvinnor ska sätta sig på en rad med 8 stolar.</p><p>På hur många sätt kan de sätta sig om en man ska sitta på första stolen?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Första stolen: 4 män. Övriga 7 personer: \\(7!\\).</p><div class=\"facit-matte\">\\[4\\cdot7!=20\\,160\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 20 160 sätt</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Börja med stolen som har ett villkor</p><p>En av de 4 männen sitter på den första stolen.</p></li><li><p class=\"facit-rubrik\">Ordna de andra</p><p>De 7 andra personerna kan sätta sig på \\(7!\\) sätt.</p><div class=\"facit-matte\">\\[4\\cdot7!=20\\,160\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 160 sätt.</p></div>",
         "ledtrad": "<p>Placera personen på första stolen först.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -40801,14 +40801,14 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "På hur många sätt kan de sätta sig om kvinnor ska sitta på både första och sista stolen?",
         "t": "<p>Fyra män och fyra kvinnor ska sätta sig på en rad med 8 stolar.</p><p>På hur många sätt kan de sätta sig om kvinnor ska sitta på både första och sista stolen?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Första stolen: 4 kvinnor. Sista stolen: 3 kvarvarande kvinnor. Övriga 6 personer: \\(6!\\).</p><div class=\"facit-matte\">\\[4\\cdot3\\cdot6!=8\\,640\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 8 640 sätt</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Börja med stolarna som har ett villkor</p><p>Den första stolen har 4 kvinnor att välja på. Den sista har 3 kvinnor kvar.</p></li><li><p class=\"facit-rubrik\">Ordna de andra</p><p>De 6 andra personerna kan sätta sig på \\(6!\\) sätt.</p><div class=\"facit-matte\">\\[4\\cdot3\\cdot6!=8\\,640\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 640 sätt.</p></div>",
         "ledtrad": "<p>Fyll de två villkorsplatserna först.</p>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Placera de personer som har villkor först.</p>",
+    "ledtrad": "<p>Vilka stolar har ett villkor? Börja med dem.</p>",
     "traningsniva": 3
   },
   {
@@ -40818,7 +40818,7 @@ window.BANKMATF1 = [
     "typ": "runt bord",
     "poang": "0/3/0",
     "t": "<p>Personer ska sätta sig runt ett runt bord. Två placeringar räknas som samma om den ena är en vridning av den andra.</p><ol type=\"a\"><li>På hur många sätt kan 5 personer sätta sig?</li><li>Sex personer, bland dem Abdi och Karl, sätter sig runt bordet. På hur många sätt kan de sätta sig om Abdi och Karl ska sitta bredvid varandra?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Låt en person sätta sig först. Hennes plats bestämmer bara vridningen. De andra fyra ordnas på \\(4!=24\\) sätt.</p><p class=\"facit-svar\"><strong>Svar:</strong> 24 sätt</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Se Abdi och Karl som ett block: 5 enheter runt bordet ger \\(4!=24\\) sätt. Inom blocket: 2 sätt.</p><div class=\"facit-matte\">\\[2\\cdot24=48\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 48 sätt</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Låt en person sitta på en bestämd plats</p><p>Då räknas varje placering en gång. De 4 andra kan ordnas på \\(4!\\) sätt.</p><div class=\"facit-matte\">\\[4!=24\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 24 sätt.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Behandla dem som hör ihop som ett block</p><p>Abdi och Karl är ett block. Blocket och de 4 andra är 5 objekt runt bordet.</p></li><li><p class=\"facit-rubrik\">Låt ett av objekten sitta på en bestämd plats</p><p>De 4 andra objekten kan ordnas på \\(4!\\) sätt. I blocket kan Abdi och Karl byta plats.</p><div class=\"facit-matte\">\\[2\\cdot4!=48\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 48 sätt.</p></div></div></div>",
     "id": "1.667",
     "miniräknare": true,
     "geogebra": false,
@@ -40853,7 +40853,7 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "På hur många sätt kan 5 personer sätta sig?",
         "t": "<p>Personer ska sätta sig runt ett runt bord. Två placeringar räknas som samma om den ena är en vridning av den andra.</p><p>På hur många sätt kan 5 personer sätta sig?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Låt en person sätta sig först. Hennes plats bestämmer bara vridningen. De andra fyra ordnas på \\(4!=24\\) sätt.</p><p class=\"facit-svar\"><strong>Svar:</strong> 24 sätt</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Låt en person sitta på en bestämd plats</p><p>Då räknas varje placering en gång. De 4 andra kan ordnas på \\(4!\\) sätt.</p><div class=\"facit-matte\">\\[4!=24\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 24 sätt.</p></div>",
         "ledtrad": "<p>Hur många av de \\(5!\\) ordningarna är bara vridningar av varandra?</p>",
         "niva": "C",
         "poang": "0/1/0",
@@ -40863,14 +40863,14 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "Sex personer, bland dem Abdi och Karl, sätter sig runt bordet. På hur många sätt kan de sätta sig om Abdi och Karl ska sitta bredvid varandra?",
         "t": "<p>Personer ska sätta sig runt ett runt bord. Två placeringar räknas som samma om den ena är en vridning av den andra.</p><p>Sex personer, bland dem Abdi och Karl, sätter sig runt bordet. På hur många sätt kan de sätta sig om Abdi och Karl ska sitta bredvid varandra?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Se Abdi och Karl som ett block: 5 enheter runt bordet ger \\(4!=24\\) sätt. Inom blocket: 2 sätt.</p><div class=\"facit-matte\">\\[2\\cdot24=48\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 48 sätt</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Behandla dem som hör ihop som ett block</p><p>Abdi och Karl är ett block. Blocket och de 4 andra är 5 objekt runt bordet.</p></li><li><p class=\"facit-rubrik\">Låt ett av objekten sitta på en bestämd plats</p><p>De 4 andra objekten kan ordnas på \\(4!\\) sätt. I blocket kan Abdi och Karl byta plats.</p><div class=\"facit-matte\">\\[2\\cdot4!=48\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 48 sätt.</p></div>",
         "ledtrad": "<p>Behandla Abdi och Karl som en enhet, och tänk på att placeringen är runt ett bord.</p>",
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 4
       }
     ],
-    "ledtrad": "<p>Vid ett runt bord ger en vridning ingen ny placering.</p>",
+    "ledtrad": "<p>Hur kan du låsa placeringen så att vridningar inte räknas flera gånger?</p>",
     "traningsniva": 4
   },
   {
@@ -40880,7 +40880,7 @@ window.BANKMATF1 = [
     "typ": "ordnade urval med villkor",
     "poang": "4/0/0",
     "t": "<p>Ett stafettlag på 4 × 100 m ska tas ut, och ordningen mellan sträckorna spelar roll. Tränaren har 5 herrar och 7 damer att välja bland, och mixade lag är tillåtna.</p><ol type=\"a\"><li>Hur många olika lag kan bildas med bara damer?</li><li>Hur många olika lag kan bildas om alla 12 får väljas?</li><li>Hur många olika lag kan bildas om en dam springer första sträckan och herrar de tre sista?</li><li>Hur många olika lag kan bildas om damer springer de två första sträckorna och herrar de två sista?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Välj en dam till varje sträcka. Ingen får springa två sträckor, så antalet val minskar efter varje val.</p><div class=\"facit-matte\">\\[P(7,4)=7\\cdot6\\cdot5\\cdot4=840\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 840 lag</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Välj en av de tolv till första sträckan, sedan en av de elva som återstår och så vidare.</p><div class=\"facit-matte\">\\[P(12,4)=12\\cdot11\\cdot10\\cdot9=11\\,880\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 11 880 lag</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Det finns sju val för första sträckan. De tre herrarna väljs sedan i ordning bland fem olika herrar.</p><div class=\"facit-matte\">\\[7\\cdot5\\cdot4\\cdot3=420\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 420 lag</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>De två damerna väljs i ordning på 7·6 sätt. För varje sådant val kan herrarna väljas i ordning på 5·4 sätt.</p><div class=\"facit-matte\">\\[P(7,2)\\cdot P(5,2)=42\\cdot20=840\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 840 lag</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Permutationer: ordningen spelar roll</p><p>Sträckorna är olika. Välj 4 av de 7 damerna.</p><div class=\"facit-matte\">\\[P(7{,}4)=7\\cdot6\\cdot5\\cdot4=840\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 840 lag.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Permutationer: ordningen spelar roll</p><p>Välj 4 av de \\(5+7=12\\) löparna.</p><div class=\"facit-matte\">\\[P(12{,}4)=12\\cdot11\\cdot10\\cdot9=11\\,880\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 11 880 lag.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><p>Den första sträckan har 7 damer att välja på. De tre sista sträckorna har 5, 4 och 3 herrar att välja på.</p><div class=\"facit-matte\">\\[7\\cdot5\\cdot4\\cdot3=420\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 420 lag.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><p>De två första sträckorna har 7 och 6 damer att välja på. De två sista har 5 och 4 herrar.</p><div class=\"facit-matte\">\\[7\\cdot6\\cdot5\\cdot4=840\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 840 lag.</p></div></div></div>",
     "id": "1.668",
     "miniräknare": true,
     "geogebra": false,
@@ -40922,7 +40922,7 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "Hur många olika lag kan bildas med bara damer?",
         "t": "<p>Ett stafettlag på 4 × 100 m ska tas ut, och ordningen mellan sträckorna spelar roll. Tränaren har 5 herrar och 7 damer att välja bland, och mixade lag är tillåtna.</p><p>Hur många olika lag kan bildas med bara damer?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Välj en dam till varje sträcka. Ingen får springa två sträckor, så antalet val minskar efter varje val.</p><div class=\"facit-matte\">\\[P(7,4)=7\\cdot6\\cdot5\\cdot4=840\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 840 lag</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Permutationer: ordningen spelar roll</p><p>Sträckorna är olika. Välj 4 av de 7 damerna.</p><div class=\"facit-matte\">\\[P(7{,}4)=7\\cdot6\\cdot5\\cdot4=840\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 840 lag.</p></div>",
         "ledtrad": "<p>Ordningen spelar roll.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -40932,7 +40932,7 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "Hur många olika lag kan bildas om alla 12 får väljas?",
         "t": "<p>Ett stafettlag på 4 × 100 m ska tas ut, och ordningen mellan sträckorna spelar roll. Tränaren har 5 herrar och 7 damer att välja bland, och mixade lag är tillåtna.</p><p>Hur många olika lag kan bildas om alla 12 får väljas?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Välj en av de tolv till första sträckan, sedan en av de elva som återstår och så vidare.</p><div class=\"facit-matte\">\\[P(12,4)=12\\cdot11\\cdot10\\cdot9=11\\,880\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 11 880 lag</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Permutationer: ordningen spelar roll</p><p>Välj 4 av de \\(5+7=12\\) löparna.</p><div class=\"facit-matte\">\\[P(12{,}4)=12\\cdot11\\cdot10\\cdot9=11\\,880\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 11 880 lag.</p></div>",
         "ledtrad": "<p>Hur många kan springa första sträckan?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -40942,7 +40942,7 @@ window.BANKMATF1 = [
         "etikett": "c",
         "fraga": "Hur många olika lag kan bildas om en dam springer första sträckan och herrar de tre sista?",
         "t": "<p>Ett stafettlag på 4 × 100 m ska tas ut, och ordningen mellan sträckorna spelar roll. Tränaren har 5 herrar och 7 damer att välja bland, och mixade lag är tillåtna.</p><p>Hur många olika lag kan bildas om en dam springer första sträckan och herrar de tre sista?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Det finns sju val för första sträckan. De tre herrarna väljs sedan i ordning bland fem olika herrar.</p><div class=\"facit-matte\">\\[7\\cdot5\\cdot4\\cdot3=420\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 420 lag</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><p>Den första sträckan har 7 damer att välja på. De tre sista sträckorna har 5, 4 och 3 herrar att välja på.</p><div class=\"facit-matte\">\\[7\\cdot5\\cdot4\\cdot3=420\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 420 lag.</p></div>",
         "ledtrad": "<p>Gå igenom sträckorna i tur och ordning.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -40952,14 +40952,14 @@ window.BANKMATF1 = [
         "etikett": "d",
         "fraga": "Hur många olika lag kan bildas om damer springer de två första sträckorna och herrar de två sista?",
         "t": "<p>Ett stafettlag på 4 × 100 m ska tas ut, och ordningen mellan sträckorna spelar roll. Tränaren har 5 herrar och 7 damer att välja bland, och mixade lag är tillåtna.</p><p>Hur många olika lag kan bildas om damer springer de två första sträckorna och herrar de två sista?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>De två damerna väljs i ordning på 7·6 sätt. För varje sådant val kan herrarna väljas i ordning på 5·4 sätt.</p><div class=\"facit-matte\">\\[P(7,2)\\cdot P(5,2)=42\\cdot20=840\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 840 lag</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><p>De två första sträckorna har 7 och 6 damer att välja på. De två sista har 5 och 4 herrar.</p><div class=\"facit-matte\">\\[7\\cdot6\\cdot5\\cdot4=840\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 840 lag.</p></div>",
         "ledtrad": "<p>Välj damerna i ordning och herrarna i ordning.</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>Ordningen mellan sträckorna spelar roll.</p>",
+    "ledtrad": "<p>Hur många löpare kan springa den första sträckan? Hur många finns kvar till nästa?</p>",
     "traningsniva": 2
   },
   {
@@ -40969,7 +40969,7 @@ window.BANKMATF1 = [
     "typ": "två villkor på en rad",
     "poang": "0/4/1",
     "t": "<p>Tio personer i en familj ställer upp sig på en rad för ett foto. Bland dem finns Mia, Per, Stina och Pelle.</p><ol type=\"a\"><li>På hur många sätt kan de ställa upp sig om Mia och Per ska stå bredvid varandra?</li><li>På hur många sätt kan de ställa upp sig om Mia och Per inte ska stå bredvid varandra?</li><li>På hur många sätt kan de ställa upp sig om Mia och Per ska stå bredvid varandra, medan Stina och Pelle inte ska göra det?</li></ol>",
-    "s": "<div class=\"facit-v2\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2\"><p>Räkna Mia och Per som ett block. Då finns nio enheter att ordna. Inom blocket kan de stå i två olika ordningar.</p><div class=\"facit-matte\">\\[9!\\cdot2=725760\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 725760 sätt.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Komplementet är placeringarna där Mia och Per står tillsammans. Dra dessa från alla 10! ordningar.</p><div class=\"facit-matte\">\\[10!-2\\cdot9!=3\\,628\\,800-725\\,760=2\\,903\\,040\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 2 903 040 sätt</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Räkna först Mia och Per tillsammans. Dra sedan bort de placeringar där också Stina och Pelle bildar ett block. De två blocken har två interna ordningar var. Mia och Per tillsammans:</p><div class=\"facit-matte\">\\[2\\cdot9!=725\\,760\\]</div><p>Av dessa står även Stina och Pelle tillsammans i \\(2\\cdot2\\cdot8!=161\\,280\\) fall (två block, 8 enheter).</p><div class=\"facit-matte\">\\[725\\,760-161\\,280=564\\,480\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 564 480 sätt</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Behandla dem som hör ihop som ett block</p><p>Mia och Per är ett block. Blocket och de 8 andra är 9 objekt, och blocket har 2 ordningar.</p><div class=\"facit-matte\">\\[2\\cdot9!=725\\,760\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 725 760 sätt.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla ordningar</p><div class=\"facit-matte\">\\[10!=3\\,628\\,800\\]</div></li><li><p class=\"facit-rubrik\">Räkna ordningarna där Mia och Per står bredvid varandra</p><p>Behandla dem som ett block med 2 ordningar.</p><div class=\"facit-matte\">\\[2\\cdot9!=725\\,760\\]</div></li><li><p class=\"facit-rubrik\">Dra bort dem som inte är tillåtna</p><div class=\"facit-matte\">\\[3\\,628\\,800-725\\,760=2\\,903\\,040\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 903 040 sätt.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna ordningarna där Mia och Per står bredvid varandra</p><p>Behandla dem som ett block med 2 ordningar.</p><div class=\"facit-matte\">\\[2\\cdot9!=725\\,760\\]</div></li><li><p class=\"facit-rubrik\">Räkna de av dem där också Stina och Pelle står bredvid varandra</p><p>Nu finns två block och 6 andra, alltså 8 objekt. Varje block har 2 ordningar.</p><div class=\"facit-matte\">\\[2\\cdot2\\cdot8!=161\\,280\\]</div></li><li><p class=\"facit-rubrik\">Dra bort dem som inte är tillåtna</p><div class=\"facit-matte\">\\[725\\,760-161\\,280=564\\,480\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 564 480 sätt.</p></div></div></div>",
     "id": "1.669",
     "miniräknare": true,
     "geogebra": false,
@@ -41008,7 +41008,7 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "På hur många sätt kan de ställa upp sig om Mia och Per ska stå bredvid varandra?",
         "t": "<p>Tio personer i en familj ställer upp sig på en rad för ett foto. Bland dem finns Mia, Per, Stina och Pelle.</p><p>På hur många sätt kan de ställa upp sig om Mia och Per ska stå bredvid varandra?</p>",
-        "s": "<div class=\"facit-v2\"><p>Räkna Mia och Per som ett block. Då finns nio enheter att ordna. Inom blocket kan de stå i två olika ordningar.</p><div class=\"facit-matte\">\\[9!\\cdot2=725760\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 725760 sätt.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Behandla dem som hör ihop som ett block</p><p>Mia och Per är ett block. Blocket och de 8 andra är 9 objekt, och blocket har 2 ordningar.</p><div class=\"facit-matte\">\\[2\\cdot9!=725\\,760\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 725 760 sätt.</p></div>",
         "ledtrad": "<p>Behandla Mia och Per som en enhet.</p>",
         "niva": "C",
         "poang": "0/1/0",
@@ -41018,7 +41018,7 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "På hur många sätt kan de ställa upp sig om Mia och Per inte ska stå bredvid varandra?",
         "t": "<p>Tio personer i en familj ställer upp sig på en rad för ett foto. Bland dem finns Mia, Per, Stina och Pelle.</p><p>På hur många sätt kan de ställa upp sig om Mia och Per inte ska stå bredvid varandra?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Komplementet är placeringarna där Mia och Per står tillsammans. Dra dessa från alla 10! ordningar.</p><div class=\"facit-matte\">\\[10!-2\\cdot9!=3\\,628\\,800-725\\,760=2\\,903\\,040\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 2 903 040 sätt</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla ordningar</p><div class=\"facit-matte\">\\[10!=3\\,628\\,800\\]</div></li><li><p class=\"facit-rubrik\">Räkna ordningarna där Mia och Per står bredvid varandra</p><p>Behandla dem som ett block med 2 ordningar.</p><div class=\"facit-matte\">\\[2\\cdot9!=725\\,760\\]</div></li><li><p class=\"facit-rubrik\">Dra bort dem som inte är tillåtna</p><div class=\"facit-matte\">\\[3\\,628\\,800-725\\,760=2\\,903\\,040\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 903 040 sätt.</p></div>",
         "ledtrad": "<p>Se Mia och Per som ett block. Om de inte får stå bredvid varandra räknar du alla ordningar och drar bort blockfallen.</p>",
         "niva": "C",
         "poang": "0/2/0",
@@ -41028,14 +41028,14 @@ window.BANKMATF1 = [
         "etikett": "c",
         "fraga": "På hur många sätt kan de ställa upp sig om Mia och Per ska stå bredvid varandra, medan Stina och Pelle inte ska göra det?",
         "t": "<p>Tio personer i en familj ställer upp sig på en rad för ett foto. Bland dem finns Mia, Per, Stina och Pelle.</p><p>På hur många sätt kan de ställa upp sig om Mia och Per ska stå bredvid varandra, medan Stina och Pelle inte ska göra det?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Räkna först Mia och Per tillsammans. Dra sedan bort de placeringar där också Stina och Pelle bildar ett block. De två blocken har två interna ordningar var. Mia och Per tillsammans:</p><div class=\"facit-matte\">\\[2\\cdot9!=725\\,760\\]</div><p>Av dessa står även Stina och Pelle tillsammans i \\(2\\cdot2\\cdot8!=161\\,280\\) fall (två block, 8 enheter).</p><div class=\"facit-matte\">\\[725\\,760-161\\,280=564\\,480\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 564 480 sätt</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna ordningarna där Mia och Per står bredvid varandra</p><p>Behandla dem som ett block med 2 ordningar.</p><div class=\"facit-matte\">\\[2\\cdot9!=725\\,760\\]</div></li><li><p class=\"facit-rubrik\">Räkna de av dem där också Stina och Pelle står bredvid varandra</p><p>Nu finns två block och 6 andra, alltså 8 objekt. Varje block har 2 ordningar.</p><div class=\"facit-matte\">\\[2\\cdot2\\cdot8!=161\\,280\\]</div></li><li><p class=\"facit-rubrik\">Dra bort dem som inte är tillåtna</p><div class=\"facit-matte\">\\[725\\,760-161\\,280=564\\,480\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 564 480 sätt.</p></div>",
         "ledtrad": "<p>Utgå från uppställningarna där Mia och Per står tillsammans och dra bort dem där även Stina och Pelle gör det.</p>",
         "niva": "A",
         "poang": "0/1/1",
         "traningsniva": 4
       }
     ],
-    "ledtrad": "<p>Använd block och komplement.</p>",
+    "ledtrad": "<p>Vilka ska stå tillsammans? Vad är lättast att räkna: de tillåtna uppställningarna eller de otillåtna?</p>",
     "traningsniva": 4
   },
   {
@@ -41045,7 +41045,7 @@ window.BANKMATF1 = [
     "typ": "grupper som ska stå samlade",
     "poang": "0/2/0",
     "t": "<p>Josefin har 5 olika nummer av Min Häst, 4 olika nummer av Bamse och 3 olika nummer av Fantomen. Hon ställer alla tidningarna i en rad i bokhyllan så att varje tidning står samlad med sina egna nummer.</p><p>På hur många sätt kan tidningarna ställas?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Ordna inom varje tidning:</p><div class=\"facit-matte\">\\[5!\\cdot4!\\cdot3!=120\\cdot24\\cdot6\\]</div><p>Ordna de tre grupperna:</p><div class=\"facit-matte\">\\[3!=6\\]</div><div class=\"facit-matte\">\\[120\\cdot24\\cdot6\\cdot6=103\\,680\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 103 680 sätt</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Behandla dem som hör ihop som ett block</p><p>Varje tidning är ett block. De tre blocken kan ordnas på \\(3!\\) sätt.</p></li><li><p class=\"facit-rubrik\">Ordna numren inom varje block</p><div class=\"facit-matte\">\\[5!\\cdot4!\\cdot3!=120\\cdot24\\cdot6=17\\,280\\]</div></li><li><p class=\"facit-rubrik\">Multiplikationsprincipen: varje val kan kombineras med de andra</p><div class=\"facit-matte\">\\[3!\\cdot17\\,280=6\\cdot17\\,280=103\\,680\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 103 680 sätt.</p></div>",
     "id": "1.670",
     "miniräknare": true,
     "geogebra": false,
@@ -41059,7 +41059,7 @@ window.BANKMATF1 = [
       "problemlösning"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Ordna först numren inom varje tidning. I vilken ordning kan sedan de tre grupperna stå?</p>",
+    "ledtrad": "<p>På hur många sätt kan numren ordnas inom varje tidning? I vilken ordning kan de tre grupperna stå?</p>",
     "traningsniva": 3
   },
   {
@@ -41069,7 +41069,7 @@ window.BANKMATF1 = [
     "typ": "ordningar med upprepade slag",
     "poang": "1/1/0",
     "t": "<p>Under 14 dagar äter Mohammed en glass om dagen: tre vaniljglassar, två isglassar, fyra jordgubbsglassar och fem chokladglassar. Glassar av samma sort är likadana.</p><p>I hur många olika ordningar kan han ha ätit glassarna?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Om alla glassar vore olika skulle antalet ordningar vara 14!. Byten mellan glassar av samma sort ändrar inte följden. Dividera därför med 3!, 2!, 4! och 5!.</p><div class=\"facit-matte\">\\[\\frac{14!}{3!\\,2!\\,4!\\,5!}=2\\,522\\,520\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 2 522 520 ordningar</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla ordningar</p><p>Om alla 14 glassar vore olika skulle det finnas \\(14!\\) ordningar.</p></li><li><p class=\"facit-rubrik\">Dividera med antalet byten av likadana glassar</p><div class=\"facit-matte\">\\[\\frac{14!}{3!\\cdot2!\\cdot4!\\cdot5!}=2\\,522\\,520\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 522 520 ordningar.</p></div>",
     "id": "1.671",
     "miniräknare": true,
     "geogebra": false,
@@ -41093,7 +41093,7 @@ window.BANKMATF1 = [
     "typ": "ekvationer med P(n,k)",
     "poang": "1/5/0",
     "t": "<p>Lös ekvationerna. \\(P(n,k)=n(n-1)\\cdots(n-k+1)\\) är antalet ordnade urval av \\(k\\) bland \\(n\\).</p><ol type=\"a\"><li>\\(P(n,2)=72\\)</li><li>\\(P(n,5)=7\\cdot P(n,4)\\)</li><li>\\(P(n,4)=42\\cdot P(n,2)\\)</li><li>\\(2P(n,2)+50=P(2n,2)\\)</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>\\(n(n-1)=72\\iff n^2-n-72=0\\iff n=9\\) eller \\(n=-8\\). Endast \\(n=9\\) duger.</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(n=9\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>\\(P(n,5)=P(n,4)\\cdot(n-4)\\), så \\(n-4=7\\iff n=11\\).</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(n=11\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>\\(P(n,4)=P(n,2)(n-2)(n-3)\\), så \\((n-2)(n-3)=42\\iff n^2-5n-36=0\\iff n=9\\) (eller \\(n=-4\\), som inte duger).</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(n=9\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><div class=\"facit-matte\">\\[2n(n-1)+50=2n(2n-1)\\iff2n^2-2n+50=4n^2-2n\\iff n^2=25\\]</div><p>\\(n=5\\) (negativa \\(n\\) duger inte).</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(n=5\\)</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv \\(P(n,2)\\) som en produkt</p><div class=\"facit-matte\">\\[n(n-1)=72\\]</div><div class=\"facit-matte\">\\[n^2-n-72=0\\]</div></li><li><p class=\"facit-rubrik\">Lös andragradsekvationen</p><div class=\"facit-matte\">\\[n=9\\quad\\text{eller}\\quad n=-8\\]</div><p>Antalet \\(n\\) kan inte vara negativt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(n=9\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför faktorerna</p><p>\\(P(n,5)\\) har en faktor mer än \\(P(n,4)\\), nämligen \\(n-4\\).</p><div class=\"facit-matte\">\\[(n-4)\\cdot P(n,4)=7\\cdot P(n,4)\\]</div></li><li><p class=\"facit-rubrik\">Dividera båda leden med \\(P(n,4)\\)</p><div class=\"facit-matte\">\\[n-4=7\\]</div><div class=\"facit-matte\">\\[n=11\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(n=11\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför faktorerna</p><p>\\(P(n,4)\\) har två faktorer mer än \\(P(n,2)\\), nämligen \\(n-2\\) och \\(n-3\\).</p></li><li><p class=\"facit-rubrik\">Dividera båda leden med \\(P(n,2)\\)</p><div class=\"facit-matte\">\\[(n-2)(n-3)=42\\]</div><div class=\"facit-matte\">\\[n^2-5n-36=0\\]</div></li><li><p class=\"facit-rubrik\">Lös andragradsekvationen</p><div class=\"facit-matte\">\\[n=9\\quad\\text{eller}\\quad n=-4\\]</div><p>Antalet \\(n\\) kan inte vara negativt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(n=9\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv båda leden som produkter</p><div class=\"facit-matte\">\\[2n(n-1)+50=2n(2n-1)\\]</div></li><li><p class=\"facit-rubrik\">Förenkla och lös ekvationen</p><div class=\"facit-matte\">\\[2n^2-2n+50=4n^2-2n\\]</div><div class=\"facit-matte\">\\[50=2n^2\\]</div><div class=\"facit-matte\">\\[n^2=25\\]</div><div class=\"facit-matte\">\\[n=5\\quad\\text{eller}\\quad n=-5\\]</div><p>Antalet \\(n\\) kan inte vara negativt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(n=5\\).</p></div></div></div>",
     "id": "1.672",
     "miniräknare": true,
     "geogebra": false,
@@ -41136,7 +41136,7 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "\\(P(n,2)=72\\)",
         "t": "<p>Lös ekvationerna. \\(P(n,k)=n(n-1)\\cdots(n-k+1)\\) är antalet ordnade urval av \\(k\\) bland \\(n\\).</p><p>\\(P(n,2)=72\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>\\(n(n-1)=72\\iff n^2-n-72=0\\iff n=9\\) eller \\(n=-8\\). Endast \\(n=9\\) duger.</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(n=9\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv \\(P(n,2)\\) som en produkt</p><div class=\"facit-matte\">\\[n(n-1)=72\\]</div><div class=\"facit-matte\">\\[n^2-n-72=0\\]</div></li><li><p class=\"facit-rubrik\">Lös andragradsekvationen</p><div class=\"facit-matte\">\\[n=9\\quad\\text{eller}\\quad n=-8\\]</div><p>Antalet \\(n\\) kan inte vara negativt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(n=9\\).</p></div>",
         "ledtrad": "<p>Skriv \\(P(n,2)\\) som en produkt.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -41146,7 +41146,7 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "\\(P(n,5)=7\\cdot P(n,4)\\)",
         "t": "<p>Lös ekvationerna. \\(P(n,k)=n(n-1)\\cdots(n-k+1)\\) är antalet ordnade urval av \\(k\\) bland \\(n\\).</p><p>\\(P(n,5)=7\\cdot P(n,4)\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>\\(P(n,5)=P(n,4)\\cdot(n-4)\\), så \\(n-4=7\\iff n=11\\).</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(n=11\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför faktorerna</p><p>\\(P(n,5)\\) har en faktor mer än \\(P(n,4)\\), nämligen \\(n-4\\).</p><div class=\"facit-matte\">\\[(n-4)\\cdot P(n,4)=7\\cdot P(n,4)\\]</div></li><li><p class=\"facit-rubrik\">Dividera båda leden med \\(P(n,4)\\)</p><div class=\"facit-matte\">\\[n-4=7\\]</div><div class=\"facit-matte\">\\[n=11\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(n=11\\).</p></div>",
         "ledtrad": "<p>Hur skiljer sig \\(P(n,5)\\) från \\(P(n,4)\\)?</p>",
         "niva": "C",
         "poang": "0/1/0",
@@ -41156,7 +41156,7 @@ window.BANKMATF1 = [
         "etikett": "c",
         "fraga": "\\(P(n,4)=42\\cdot P(n,2)\\)",
         "t": "<p>Lös ekvationerna. \\(P(n,k)=n(n-1)\\cdots(n-k+1)\\) är antalet ordnade urval av \\(k\\) bland \\(n\\).</p><p>\\(P(n,4)=42\\cdot P(n,2)\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>\\(P(n,4)=P(n,2)(n-2)(n-3)\\), så \\((n-2)(n-3)=42\\iff n^2-5n-36=0\\iff n=9\\) (eller \\(n=-4\\), som inte duger).</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(n=9\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför faktorerna</p><p>\\(P(n,4)\\) har två faktorer mer än \\(P(n,2)\\), nämligen \\(n-2\\) och \\(n-3\\).</p></li><li><p class=\"facit-rubrik\">Dividera båda leden med \\(P(n,2)\\)</p><div class=\"facit-matte\">\\[(n-2)(n-3)=42\\]</div><div class=\"facit-matte\">\\[n^2-5n-36=0\\]</div></li><li><p class=\"facit-rubrik\">Lös andragradsekvationen</p><div class=\"facit-matte\">\\[n=9\\quad\\text{eller}\\quad n=-4\\]</div><p>Antalet \\(n\\) kan inte vara negativt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(n=9\\).</p></div>",
         "ledtrad": "<p>Dela båda leden med \\(P(n,2)\\).</p>",
         "niva": "C",
         "poang": "0/2/0",
@@ -41166,14 +41166,14 @@ window.BANKMATF1 = [
         "etikett": "d",
         "fraga": "\\(2P(n,2)+50=P(2n,2)\\)",
         "t": "<p>Lös ekvationerna. \\(P(n,k)=n(n-1)\\cdots(n-k+1)\\) är antalet ordnade urval av \\(k\\) bland \\(n\\).</p><p>\\(2P(n,2)+50=P(2n,2)\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-matte\">\\[2n(n-1)+50=2n(2n-1)\\iff2n^2-2n+50=4n^2-2n\\iff n^2=25\\]</div><p>\\(n=5\\) (negativa \\(n\\) duger inte).</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(n=5\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv båda leden som produkter</p><div class=\"facit-matte\">\\[2n(n-1)+50=2n(2n-1)\\]</div></li><li><p class=\"facit-rubrik\">Förenkla och lös ekvationen</p><div class=\"facit-matte\">\\[2n^2-2n+50=4n^2-2n\\]</div><div class=\"facit-matte\">\\[50=2n^2\\]</div><div class=\"facit-matte\">\\[n^2=25\\]</div><div class=\"facit-matte\">\\[n=5\\quad\\text{eller}\\quad n=-5\\]</div><p>Antalet \\(n\\) kan inte vara negativt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(n=5\\).</p></div>",
         "ledtrad": "<p>Skriv båda sidor som produkter och förenkla.</p>",
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 4
       }
     ],
-    "ledtrad": "<p>Skriv \\(P(n,k)\\) som en produkt av \\(k\\) faktorer.</p>",
+    "ledtrad": "<p>Skriv \\(P(n,k)\\) som en produkt av \\(k\\) faktorer. Vilka faktorer är gemensamma?</p>",
     "traningsniva": 4
   },
   {
@@ -41183,7 +41183,7 @@ window.BANKMATF1 = [
     "typ": "ord ur givna bokstäver med villkor",
     "poang": "3/1/0",
     "t": "<p>Man bildar bokstavskoder med fem bokstäver ur bokstäverna A, B, C, D, E, F och G.</p><ol type=\"a\"><li>Hur många bokstavskoder kan bildas om varje bokstav får användas flera gånger?</li><li>Hur många bokstavskoder kan bildas om ingen bokstav får användas mer än en gång?</li><li>Hur många bokstavskoder kan bildas om C ska stå i mitten och ingen bokstav får användas mer än en gång?</li><li>Hur många bokstavskoder kan bildas om det ska stå en vokal i mitten och ingen bokstav får användas mer än en gång?</li></ol>",
-    "s": "<div class=\"facit-v2\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Alla sju bokstäver är tillåtna på var och en av de fem positionerna.</p><div class=\"facit-matte\">\\[7^5=16\\,807\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 16 807 ord</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Välj bokstäverna i ordning. Varje använt tecken minskar nästa positions möjligheter med ett.</p><div class=\"facit-matte\">\\[7\\cdot6\\cdot5\\cdot4\\cdot3=2\\,520\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 2 520 ord</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2\"><p>C är bestämt på tredje platsen. Fyll de fyra andra platserna med olika bokstäver bland de sex som återstår.</p><div class=\"facit-matte\">\\[6\\cdot5\\cdot4\\cdot3=360\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 360 sätt.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2\"><p>Välj A eller E till tredje platsen. Fyll de fyra andra platserna med olika bokstäver bland de sex som återstår.</p><div class=\"facit-matte\">\\[2\\cdot6\\cdot5\\cdot4\\cdot3=720\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 720 sätt.</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><p>Bokstäverna får upprepas, så det finns 7 val på varje plats.</p><div class=\"facit-matte\">\\[7^5=16\\,807\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 16 807 koder.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Permutationer: ordningen spelar roll</p><p>Varje bokstav används högst en gång, så antalet val minskar med 1 för varje plats.</p><div class=\"facit-matte\">\\[P(7{,}5)=7\\cdot6\\cdot5\\cdot4\\cdot3=2\\,520\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 520 koder.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Börja med platsen som har ett villkor</p><p>C står i mitten. Välj och ordna sedan 4 av de 6 andra bokstäverna.</p><div class=\"facit-matte\">\\[P(6{,}4)=6\\cdot5\\cdot4\\cdot3=360\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 360 koder.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Börja med platsen som har ett villkor</p><p>Vokalen i mitten är A eller E. Välj och ordna sedan 4 av de 6 bokstäver som är kvar.</p><div class=\"facit-matte\">\\[2\\cdot P(6{,}4)=2\\cdot6\\cdot5\\cdot4\\cdot3=720\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 720 koder.</p></div></div></div>",
     "id": "1.739",
     "miniräknare": true,
     "geogebra": false,
@@ -41225,7 +41225,7 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "Hur många bokstavskoder kan bildas om varje bokstav får användas flera gånger?",
         "t": "<p>Man bildar bokstavskoder med fem bokstäver ur bokstäverna A, B, C, D, E, F och G.</p><p>Hur många bokstavskoder kan bildas om varje bokstav får användas flera gånger?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Alla sju bokstäver är tillåtna på var och en av de fem positionerna.</p><div class=\"facit-matte\">\\[7^5=16\\,807\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 16 807 ord</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><p>Bokstäverna får upprepas, så det finns 7 val på varje plats.</p><div class=\"facit-matte\">\\[7^5=16\\,807\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 16 807 koder.</p></div>",
         "ledtrad": "<p>Hur många val finns för varje position?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -41235,7 +41235,7 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "Hur många bokstavskoder kan bildas om ingen bokstav får användas mer än en gång?",
         "t": "<p>Man bildar bokstavskoder med fem bokstäver ur bokstäverna A, B, C, D, E, F och G.</p><p>Hur många bokstavskoder kan bildas om ingen bokstav får användas mer än en gång?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Välj bokstäverna i ordning. Varje använt tecken minskar nästa positions möjligheter med ett.</p><div class=\"facit-matte\">\\[7\\cdot6\\cdot5\\cdot4\\cdot3=2\\,520\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 2 520 ord</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Permutationer: ordningen spelar roll</p><p>Varje bokstav används högst en gång, så antalet val minskar med 1 för varje plats.</p><div class=\"facit-matte\">\\[P(7{,}5)=7\\cdot6\\cdot5\\cdot4\\cdot3=2\\,520\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 520 koder.</p></div>",
         "ledtrad": "<p>Hur många bokstäver finns kvar till varje position?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -41245,7 +41245,7 @@ window.BANKMATF1 = [
         "etikett": "c",
         "fraga": "Hur många bokstavskoder kan bildas om C ska stå i mitten och ingen bokstav får användas mer än en gång?",
         "t": "<p>Man bildar bokstavskoder med fem bokstäver ur bokstäverna A, B, C, D, E, F och G.</p><p>Hur många bokstavskoder kan bildas om C ska stå i mitten och ingen bokstav får användas mer än en gång?</p>",
-        "s": "<div class=\"facit-v2\"><p>C är bestämt på tredje platsen. Fyll de fyra andra platserna med olika bokstäver bland de sex som återstår.</p><div class=\"facit-matte\">\\[6\\cdot5\\cdot4\\cdot3=360\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 360 sätt.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Börja med platsen som har ett villkor</p><p>C står i mitten. Välj och ordna sedan 4 av de 6 andra bokstäverna.</p><div class=\"facit-matte\">\\[P(6{,}4)=6\\cdot5\\cdot4\\cdot3=360\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 360 koder.</p></div>",
         "ledtrad": "<p>Placera C först.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -41255,14 +41255,14 @@ window.BANKMATF1 = [
         "etikett": "d",
         "fraga": "Hur många bokstavskoder kan bildas om det ska stå en vokal i mitten och ingen bokstav får användas mer än en gång?",
         "t": "<p>Man bildar bokstavskoder med fem bokstäver ur bokstäverna A, B, C, D, E, F och G.</p><p>Hur många bokstavskoder kan bildas om det ska stå en vokal i mitten och ingen bokstav får användas mer än en gång?</p>",
-        "s": "<div class=\"facit-v2\"><p>Välj A eller E till tredje platsen. Fyll de fyra andra platserna med olika bokstäver bland de sex som återstår.</p><div class=\"facit-matte\">\\[2\\cdot6\\cdot5\\cdot4\\cdot3=720\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 720 sätt.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Börja med platsen som har ett villkor</p><p>Vokalen i mitten är A eller E. Välj och ordna sedan 4 av de 6 bokstäver som är kvar.</p><div class=\"facit-matte\">\\[2\\cdot P(6{,}4)=2\\cdot6\\cdot5\\cdot4\\cdot3=720\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 720 koder.</p></div>",
         "ledtrad": "<p>Vilka av bokstäverna är vokaler?</p>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Börja med positioner som har villkor.</p>",
+    "ledtrad": "<p>Vilka platser har ett villkor? Börja med dem.</p>",
     "traningsniva": 3
   },
   {
@@ -41271,8 +41271,8 @@ window.BANKMATF1 = [
     "niva": "C",
     "typ": "ord med upprepade bokstäver",
     "poang": "3/2/0",
-    "t": "<p>Man bildar bokstavskoder genom att använda alla bokstäverna i ett ord i ny ordning. Ordet behöver inte betyda något.</p><ol type=\"a\"><li>Hur många bokstavskoder med 4 bokstäver kan bildas av bokstäverna i VÄGG?</li><li>Hur många bokstavskoder med 6 bokstäver kan bildas av bokstäverna i PAPPAN?</li><li>Hur många bokstavskoder med 9 bokstäver kan bildas av bokstäverna i MATEMATIK?</li></ol>",
-    "s": "<div class=\"facit-v2\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2\"><p>Fyra olika bokstäver skulle ge 4! ordningar. De två G kan byta plats utan att koden ändras, så varje kod räknas två gånger.</p><div class=\"facit-matte\">\\[\\frac{4!}{2!}=12\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 12 sätt.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2\"><p>Sex olika bokstäver skulle ge 6! ordningar. Byten mellan de tre P eller de två A ändrar inte koden. Dividera bort dessa upprepningar.</p><div class=\"facit-matte\">\\[\\frac{6!}{3!\\,2!}=60\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 60 sätt.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2\"><p>Nio olika bokstäver skulle ge 9! ordningar. M, A och T förekommer två gånger var. Byten inom varje par ändrar inte koden, så dividera med 2! tre gånger.</p><div class=\"facit-matte\">\\[\\frac{9!}{2!\\,2!\\,2!}=45360\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 45360 sätt.</p></div></div></div></div>",
+    "t": "<p>Man bildar bokstavskoder genom att använda alla bokstäverna i ett ord i ny ordning. Ordet behöver inte betyda något.</p><ol type=\"a\"><li>Hur många bokstavskoder med 4 bokstäver kan bildas av bokstäverna i VÄGG?</li><li>Hur många bokstavskoder med 8 bokstäver kan bildas av bokstäverna i KOKOSNÖT?</li><li>Hur många bokstavskoder med 9 bokstäver kan bildas av bokstäverna i PARALLELL?</li></ol>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna bokstäverna</p><p>Ordet har 4 bokstäver, och G förekommer två gånger.</p></li><li><p class=\"facit-rubrik\">Dividera med antalet byten av likadana bokstäver</p><div class=\"facit-matte\">\\[\\frac{4!}{2!}=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 koder.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna bokstäverna</p><p>Ordet har 8 bokstäver. K och O förekommer två gånger var.</p></li><li><p class=\"facit-rubrik\">Dividera med antalet byten av likadana bokstäver</p><div class=\"facit-matte\">\\[\\frac{8!}{2!\\cdot2!}=10\\,080\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 080 koder.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna bokstäverna</p><p>Ordet har 9 bokstäver. A förekommer två gånger och L fyra gånger.</p></li><li><p class=\"facit-rubrik\">Dividera med antalet byten av likadana bokstäver</p><div class=\"facit-matte\">\\[\\frac{9!}{2!\\cdot4!}=7\\,560\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7 560 koder.</p></div></div></div>",
     "id": "1.740",
     "miniräknare": true,
     "geogebra": false,
@@ -41280,8 +41280,8 @@ window.BANKMATF1 = [
     "svarstyp": "flera_delar",
     "rättSvar": [
       12,
-      60,
-      45360
+      10080,
+      7560
     ],
     "tolerans": [
       0,
@@ -41311,7 +41311,7 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "Hur många bokstavskoder med 4 bokstäver kan bildas av bokstäverna i VÄGG?",
         "t": "<p>Man bildar bokstavskoder genom att använda alla bokstäverna i ett ord i ny ordning. Ordet behöver inte betyda något.</p><p>Hur många bokstavskoder med 4 bokstäver kan bildas av bokstäverna i VÄGG?</p>",
-        "s": "<div class=\"facit-v2\"><p>Fyra olika bokstäver skulle ge 4! ordningar. De två G kan byta plats utan att koden ändras, så varje kod räknas två gånger.</p><div class=\"facit-matte\">\\[\\frac{4!}{2!}=12\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 12 sätt.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna bokstäverna</p><p>Ordet har 4 bokstäver, och G förekommer två gånger.</p></li><li><p class=\"facit-rubrik\">Dividera med antalet byten av likadana bokstäver</p><div class=\"facit-matte\">\\[\\frac{4!}{2!}=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 koder.</p></div>",
         "ledtrad": "<p>Hur många gånger räknas varje ord om man först behandlar de två G som olika?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -41319,26 +41319,26 @@ window.BANKMATF1 = [
       },
       {
         "etikett": "b",
-        "fraga": "Hur många bokstavskoder med 6 bokstäver kan bildas av bokstäverna i PAPPAN?",
-        "t": "<p>Man bildar bokstavskoder genom att använda alla bokstäverna i ett ord i ny ordning. Ordet behöver inte betyda något.</p><p>Hur många bokstavskoder med 6 bokstäver kan bildas av bokstäverna i PAPPAN?</p>",
-        "s": "<div class=\"facit-v2\"><p>Sex olika bokstäver skulle ge 6! ordningar. Byten mellan de tre P eller de två A ändrar inte koden. Dividera bort dessa upprepningar.</p><div class=\"facit-matte\">\\[\\frac{6!}{3!\\,2!}=60\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 60 sätt.</p></div>",
-        "ledtrad": "<p>Dela \\(6!\\) med antalet sätt att ordna varje upprepad bokstav.</p>",
+        "fraga": "Hur många bokstavskoder med 8 bokstäver kan bildas av bokstäverna i KOKOSNÖT?",
+        "t": "<p>Man bildar bokstavskoder genom att använda alla bokstäverna i ett ord i ny ordning. Ordet behöver inte betyda något.</p><p>Hur många bokstavskoder med 8 bokstäver kan bildas av bokstäverna i KOKOSNÖT?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna bokstäverna</p><p>Ordet har 8 bokstäver. K och O förekommer två gånger var.</p></li><li><p class=\"facit-rubrik\">Dividera med antalet byten av likadana bokstäver</p><div class=\"facit-matte\">\\[\\frac{8!}{2!\\cdot2!}=10\\,080\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 080 koder.</p></div>",
+        "ledtrad": "<p>Hur många gånger förekommer varje bokstav?</p>",
         "niva": "C",
         "poang": "1/1/0",
         "traningsniva": 3
       },
       {
         "etikett": "c",
-        "fraga": "Hur många bokstavskoder med 9 bokstäver kan bildas av bokstäverna i MATEMATIK?",
-        "t": "<p>Man bildar bokstavskoder genom att använda alla bokstäverna i ett ord i ny ordning. Ordet behöver inte betyda något.</p><p>Hur många bokstavskoder med 9 bokstäver kan bildas av bokstäverna i MATEMATIK?</p>",
-        "s": "<div class=\"facit-v2\"><p>Nio olika bokstäver skulle ge 9! ordningar. M, A och T förekommer två gånger var. Byten inom varje par ändrar inte koden, så dividera med 2! tre gånger.</p><div class=\"facit-matte\">\\[\\frac{9!}{2!\\,2!\\,2!}=45360\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 45360 sätt.</p></div>",
+        "fraga": "Hur många bokstavskoder med 9 bokstäver kan bildas av bokstäverna i PARALLELL?",
+        "t": "<p>Man bildar bokstavskoder genom att använda alla bokstäverna i ett ord i ny ordning. Ordet behöver inte betyda något.</p><p>Hur många bokstavskoder med 9 bokstäver kan bildas av bokstäverna i PARALLELL?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna bokstäverna</p><p>Ordet har 9 bokstäver. A förekommer två gånger och L fyra gånger.</p></li><li><p class=\"facit-rubrik\">Dividera med antalet byten av likadana bokstäver</p><div class=\"facit-matte\">\\[\\frac{9!}{2!\\cdot4!}=7\\,560\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7 560 koder.</p></div>",
         "ledtrad": "<p>Vilka bokstäver förekommer mer än en gång?</p>",
         "niva": "C",
         "poang": "1/1/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Dela med antalet sätt att byta plats på likadana bokstäver.</p>",
+    "ledtrad": "<p>Vilka bokstäver förekommer mer än en gång? Vad händer när två likadana bokstäver byter plats?</p>",
     "traningsniva": 3
   },
   {
@@ -41348,7 +41348,7 @@ window.BANKMATF1 = [
     "typ": "ordningar av faktorer",
     "poang": "1/1/0",
     "t": "<p>Produkten \\(a^2b^3c^4\\) skrivs utan exponenter som en produkt av nio faktorer, till exempel \\(aabbbcccc\\) eller \\(abcabcbcc\\).</p><p>På hur många olika sätt kan faktorerna ordnas?</p>",
-    "s": "<div class=\"facit-v2\"><p>Nio olika faktorer skulle ge 9! följder. Byten mellan de två a, tre b eller fyra c ändrar inte den skrivna följden. Dividera bort dessa upprepningar.</p><div class=\"facit-matte\">\\[\\frac{9!}{2!\\,3!\\,4!}=1260\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 1260 sätt.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna faktorerna</p><p>Produkten har \\(2+3+4=9\\) faktorer: \\(a\\) två gånger, \\(b\\) tre gånger och \\(c\\) fyra gånger.</p></li><li><p class=\"facit-rubrik\">Dividera med antalet byten av likadana faktorer</p><div class=\"facit-matte\">\\[\\frac{9!}{2!\\cdot3!\\cdot4!}=1\\,260\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 260 sätt.</p></div>",
     "id": "1.742",
     "miniräknare": true,
     "geogebra": false,
@@ -41362,7 +41362,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Tänk på produkten som ett ord med nio bokstäver.</p>",
+    "ledtrad": "<p>Tänk på produkten som ett ord. Hur många bokstäver har det, och vilka är likadana?</p>",
     "traningsniva": 3
   },
   {
@@ -41372,7 +41372,7 @@ window.BANKMATF1 = [
     "typ": "grupper och varannan",
     "poang": "0/4/0",
     "t": "<p>Fyra kvinnor och fyra män ska sätta sig på en rad med 8 stolar.</p><ol type=\"a\"><li>På hur många sätt kan de sätta sig om kvinnorna ska sitta tillsammans och männen tillsammans?</li><li>På hur många sätt kan de sätta sig om det ska vara varannan kvinna och varannan man?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Kvinnorna till vänster eller till höger: 2. Inom grupperna: \\(4!\\cdot4!\\).</p><div class=\"facit-matte\">\\[2\\cdot24\\cdot24=1\\,152\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 1 152 sätt</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Raden börjar med en kvinna eller en man: 2. Ordna kvinnorna och männen: \\(4!\\cdot4!\\).</p><div class=\"facit-matte\">\\[2\\cdot24\\cdot24=1\\,152\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 1 152 sätt</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Behandla dem som hör ihop som ett block</p><p>Kvinnorna är ett block och männen ett annat. De två blocken har 2 ordningar.</p></li><li><p class=\"facit-rubrik\">Ordna personerna inom varje block</p><div class=\"facit-matte\">\\[4!\\cdot4!=24\\cdot24=576\\]</div></li><li><p class=\"facit-rubrik\">Multiplikationsprincipen: varje val kan kombineras med de andra</p><div class=\"facit-matte\">\\[2\\cdot576=1\\,152\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 152 sätt.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Välj vem som sitter först</p><p>Raden börjar med en kvinna eller en man. Sedan är det bestämt vilka stolar som är kvinnornas och vilka som är männens.</p></li><li><p class=\"facit-rubrik\">Ordna kvinnorna och männen på sina stolar</p><div class=\"facit-matte\">\\[4!\\cdot4!=24\\cdot24=576\\]</div></li><li><p class=\"facit-rubrik\">Multiplikationsprincipen: varje val kan kombineras med de andra</p><div class=\"facit-matte\">\\[2\\cdot576=1\\,152\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 152 sätt.</p></div></div></div>",
     "id": "1.749",
     "miniräknare": true,
     "geogebra": false,
@@ -41407,7 +41407,7 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "På hur många sätt kan de sätta sig om kvinnorna ska sitta tillsammans och männen tillsammans?",
         "t": "<p>Fyra kvinnor och fyra män ska sätta sig på en rad med 8 stolar.</p><p>På hur många sätt kan de sätta sig om kvinnorna ska sitta tillsammans och männen tillsammans?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Kvinnorna till vänster eller till höger: 2. Inom grupperna: \\(4!\\cdot4!\\).</p><div class=\"facit-matte\">\\[2\\cdot24\\cdot24=1\\,152\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 1 152 sätt</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Behandla dem som hör ihop som ett block</p><p>Kvinnorna är ett block och männen ett annat. De två blocken har 2 ordningar.</p></li><li><p class=\"facit-rubrik\">Ordna personerna inom varje block</p><div class=\"facit-matte\">\\[4!\\cdot4!=24\\cdot24=576\\]</div></li><li><p class=\"facit-rubrik\">Multiplikationsprincipen: varje val kan kombineras med de andra</p><div class=\"facit-matte\">\\[2\\cdot576=1\\,152\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 152 sätt.</p></div>",
         "ledtrad": "<p>Vilken grupp sitter till vänster? Ordna sedan inom grupperna.</p>",
         "niva": "C",
         "poang": "0/2/0",
@@ -41417,14 +41417,14 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "På hur många sätt kan de sätta sig om det ska vara varannan kvinna och varannan man?",
         "t": "<p>Fyra kvinnor och fyra män ska sätta sig på en rad med 8 stolar.</p><p>På hur många sätt kan de sätta sig om det ska vara varannan kvinna och varannan man?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Raden börjar med en kvinna eller en man: 2. Ordna kvinnorna och männen: \\(4!\\cdot4!\\).</p><div class=\"facit-matte\">\\[2\\cdot24\\cdot24=1\\,152\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 1 152 sätt</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Välj vem som sitter först</p><p>Raden börjar med en kvinna eller en man. Sedan är det bestämt vilka stolar som är kvinnornas och vilka som är männens.</p></li><li><p class=\"facit-rubrik\">Ordna kvinnorna och männen på sina stolar</p><div class=\"facit-matte\">\\[4!\\cdot4!=24\\cdot24=576\\]</div></li><li><p class=\"facit-rubrik\">Multiplikationsprincipen: varje val kan kombineras med de andra</p><div class=\"facit-matte\">\\[2\\cdot576=1\\,152\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 152 sätt.</p></div>",
         "ledtrad": "<p>Vem sitter först? Därefter är det bestämt vilka platser som är kvinnornas.</p>",
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Bestäm först mönstret och ordna sedan personerna.</p>",
+    "ledtrad": "<p>Vilka mönster är möjliga? På hur många sätt kan personerna sedan ordnas?</p>",
     "traningsniva": 3
   },
   {
@@ -41434,7 +41434,7 @@ window.BANKMATF1 = [
     "typ": "böcker i två grupper",
     "poang": "1/1/0",
     "t": "<p>Elisabeth har 8 olika kemiböcker och 5 olika matematikböcker. Hon ställer dem i en rad så att kemiböckerna står för sig och matematikböckerna för sig.</p><p>På hur många sätt kan hon ställa böckerna?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Vilken grupp står först: 2. Kemiböckerna: \\(8!\\). Matematikböckerna: \\(5!\\).</p><div class=\"facit-matte\">\\[2\\cdot8!\\cdot5!=9\\,676\\,800\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 9 676 800 sätt</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Behandla dem som hör ihop som ett block</p><p>Varje ämne är ett block. De två blocken har 2 ordningar.</p></li><li><p class=\"facit-rubrik\">Ordna böckerna inom varje block</p><p>Kemiböckerna kan ordnas på \\(8!\\) sätt och matematikböckerna på \\(5!\\) sätt.</p></li><li><p class=\"facit-rubrik\">Multiplikationsprincipen: varje val kan kombineras med de andra</p><div class=\"facit-matte\">\\[2\\cdot8!\\cdot5!=9\\,676\\,800\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9 676 800 sätt.</p></div>",
     "id": "1.750",
     "miniräknare": true,
     "geogebra": false,
@@ -41447,7 +41447,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Ordna inom varje grupp och glöm inte gruppernas ordning.</p>",
+    "ledtrad": "<p>Vilket ämne står först? På hur många sätt kan böckerna ordnas inom varje ämne?</p>",
     "traningsniva": 3
   },
   {
@@ -41456,14 +41456,14 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "kombinationer – tillämpning",
     "poang": "1/0/0",
-    "t": "<p>På Lotto väljer man 7 nummer av 35 möjliga och ordningen spelar ingen roll. Hur många olika rader finns?</p>",
-    "s": "<div class=\"facit-v2\"><p>En rad bestäms av vilka sju nummer som väljs. Ordningen spelar ingen roll.</p><div class=\"facit-matte\">\\[\\binom{35}7=6724520\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 6724520 sätt.</p></div>",
+    "t": "<p>På Vikinglotto väljer man 6 nummer av 48 möjliga. Ordningen spelar ingen roll. Hur många olika rader finns det?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kombinationer: ordningen spelar ingen roll</p><div class=\"facit-matte\">\\[\\binom{48}{6}=\\frac{48!}{6!\\cdot42!}=12\\,271\\,512\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 271 512 rader.</p></div>",
     "id": "1.596",
     "miniräknare": false,
     "geogebra": false,
     "familj": "Kombinationer och urval",
     "svarstyp": "numeriskt",
-    "rättSvar": 6724520,
+    "rättSvar": 12271512,
     "tolerans": 0,
     "självrättning": true,
     "formaga": [
@@ -41472,7 +41472,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 2,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Ordningen spelar ingen roll, så antalet är \\(\\binom nk\\), där n är antalet att välja bland och k antalet som väljs.</p>",
+    "ledtrad": "<p>Blir det en ny rad om samma nummer väljs i en annan ordning?</p>",
     "omrTidigare": [
       "permutationer_kombinationer"
     ]
@@ -41483,14 +41483,14 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "kombinationer – tillämpning",
     "poang": "1/0/0",
-    "t": "<p>I ett möte finns 4 deltagare från Norge, 5 från Sverige och 3 från Danmark. Hur många delegationer med tre personer kan bildas om exakt en från varje land ska vara med?</p>",
-    "s": "<div class=\"facit-v2\"><p>Välj en deltagare från varje land. Varje val kan kombineras med alla val från de andra länderna.</p><div class=\"facit-matte\">\\[4\\cdot5\\cdot3=60\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 60 sätt.</p></div>",
+    "t": "<p>På en restaurang arbetar 6 kockar, 8 servitörer och 4 diskare. Till ett kvällspass behövs en av varje. På hur många sätt kan personalen till passet väljas?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><p>Välj en kock, en servitör och en diskare.</p><div class=\"facit-matte\">\\[6\\cdot8\\cdot4=192\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 192 sätt.</p></div>",
     "id": "1.597",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Kombinationer och urval",
     "svarstyp": "numeriskt",
-    "rättSvar": 60,
+    "rättSvar": 192,
     "tolerans": 0,
     "självrättning": true,
     "formaga": [
@@ -41499,7 +41499,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 2,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Välj ur varje grupp för sig med \\(\\binom nk\\) och multiplicera antalen.</p>",
+    "ledtrad": "<p>Hur många val finns ur varje grupp? Kan alla val kombineras med varandra?</p>",
     "omrTidigare": [
       "permutationer_kombinationer"
     ]
@@ -41510,8 +41510,8 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "kombinationer – tillämpning",
     "poang": "1/0/0",
-    "t": "<p>I ett möte finns 4 deltagare från Norge, 5 från Sverige och 3 från Danmark. Hur många delegationer med tre personer kan bildas om alla tre ska vara från Sverige?</p>",
-    "s": "<div class=\"facit-v2\"><p>Välj tre av de fem svenskarna. Ordningen i gruppen spelar ingen roll.</p><div class=\"facit-matte\">\\[\\binom53=10\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 10 sätt.</p></div>",
+    "t": "<p>På ett möte finns 4 deltagare från Norge, 5 från Sverige och 3 från Danmark. Hur många delegationer med tre personer kan bildas om alla tre ska vara från Sverige?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kombinationer: ordningen spelar ingen roll</p><p>Alla tre väljs bland de 5 deltagarna från Sverige.</p><div class=\"facit-matte\">\\[\\binom53=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 delegationer.</p></div>",
     "id": "1.598",
     "miniräknare": true,
     "geogebra": false,
@@ -41526,7 +41526,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 1,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Ordningen spelar ingen roll, så antalet är \\(\\binom nk\\), där n är antalet att välja bland och k antalet som väljs.</p>",
+    "ledtrad": "<p>Bland hur många personer väljs delegationen?</p>",
     "omrTidigare": [
       "permutationer_kombinationer"
     ]
@@ -41537,14 +41537,14 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "kombinationer – tillämpning",
     "poang": "1/0/0",
-    "t": "<p>I ett möte finns 4 deltagare från Norge, 5 från Sverige och 3 från Danmark. Hur många delegationer med tre personer kan bildas om exakt två ska vara från Sverige?</p>",
-    "s": "<div class=\"facit-v2\"><p>Välj två av de fem svenskarna och en av de sju andra deltagarna.</p><div class=\"facit-matte\">\\[\\binom52\\cdot7=70\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 70 sätt.</p></div>",
+    "t": "<p>I en hylla står 6 olika matematikböcker och 4 olika fysikböcker. Du ska låna två matematikböcker och en fysikbok. På hur många sätt kan du välja böckerna?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Välj ur varje ämne för sig</p><div class=\"facit-matte\">\\[\\text{Matematikböcker:}\\quad\\binom62=15\\]</div><div class=\"facit-matte\">\\[\\text{Fysikböcker:}\\quad\\binom41=4\\]</div></li><li><p class=\"facit-rubrik\">Multiplikationsprincipen: varje val kan kombineras med de andra</p><div class=\"facit-matte\">\\[15\\cdot4=60\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60 sätt.</p></div>",
     "id": "1.599",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Kombinationer och urval",
     "svarstyp": "numeriskt",
-    "rättSvar": 70,
+    "rättSvar": 60,
     "tolerans": 0,
     "självrättning": true,
     "formaga": [
@@ -41553,7 +41553,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 2,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Välj 2 från Sverige och 1 av de övriga sju. Välj ur varje grupp för sig med \\(\\binom nk\\) och multiplicera antalen.</p>",
+    "ledtrad": "<p>Hur många böcker ska väljas ur varje ämne?</p>",
     "omrTidigare": [
       "permutationer_kombinationer"
     ]
@@ -41564,14 +41564,14 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "kombinationer – tillämpning",
     "poang": "1/0/0",
-    "t": "<p>Ett hockeylag har 3 målvakter, 10 backar och 15 forwards. På hur många sätt kan man välja 1 målvakt, 2 backar och 3 forwards om ordningen inom positionerna saknar betydelse?</p>",
-    "s": "<div class=\"facit-v2\"><p>Välj en målvakt, två backar och tre forwards. Ordningen inom varje spelargrupp spelar ingen roll. Multiplicera antalen möjliga urval.</p><div class=\"facit-matte\">\\[\\binom31\\binom{10}2\\binom{15}3=3\\cdot45\\cdot455=61425\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 61425 sätt.</p></div>",
+    "t": "<p>Ett innebandylag har 2 målvakter, 8 backar och 9 forwards. På hur många sätt kan man välja 1 målvakt, 2 backar och 3 forwards om ordningen inom positionerna saknar betydelse?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Välj ur varje grupp för sig</p><div class=\"facit-matte\">\\[\\text{Målvakt:}\\quad\\binom21=2\\]</div><div class=\"facit-matte\">\\[\\text{Backar:}\\quad\\binom82=28\\]</div><div class=\"facit-matte\">\\[\\text{Forwards:}\\quad\\binom93=84\\]</div></li><li><p class=\"facit-rubrik\">Multiplikationsprincipen: varje val kan kombineras med de andra</p><div class=\"facit-matte\">\\[2\\cdot28\\cdot84=4\\,704\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 704 sätt.</p></div>",
     "id": "1.600",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Kombinationer och urval",
     "svarstyp": "numeriskt",
-    "rättSvar": 61425,
+    "rättSvar": 4704,
     "tolerans": 0,
     "självrättning": true,
     "formaga": [
@@ -41580,7 +41580,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 2,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Välj ur varje grupp för sig med \\(\\binom nk\\) och multiplicera antalen.</p>",
+    "ledtrad": "<p>Välj målvakt, backar och forwards var för sig. Hur kombineras valen?</p>",
     "omrTidigare": [
       "permutationer_kombinationer"
     ]
@@ -41591,14 +41591,14 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "kombinationer – tillämpning",
     "poang": "1/0/0",
-    "t": "<p>I en tennisklubb finns 10 kvinnor och 10 män. Hur många matcher kan bildas där två män möter två kvinnor, om ordningen inom varje lag saknar betydelse?</p>",
-    "s": "<div class=\"facit-v2\"><p>Välj två män och två kvinnor. Varje herrpar kan möta varje dampar.</p><div class=\"facit-matte\">\\[\\binom{10}2\\binom{10}2=45\\cdot45=2025\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 2025 sätt.</p></div>",
+    "t": "<p>I en badmintonklubb finns 8 kvinnor och 6 män. Hur många matcher kan bildas där två män möter två kvinnor, om ordningen inom varje lag saknar betydelse?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Välj de två lagen var för sig</p><div class=\"facit-matte\">\\[\\text{Män:}\\quad\\binom62=15\\]</div><div class=\"facit-matte\">\\[\\text{Kvinnor:}\\quad\\binom82=28\\]</div></li><li><p class=\"facit-rubrik\">Multiplikationsprincipen: varje val kan kombineras med de andra</p><div class=\"facit-matte\">\\[15\\cdot28=420\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 420 matcher.</p></div>",
     "id": "1.601",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Kombinationer och urval",
     "svarstyp": "numeriskt",
-    "rättSvar": 2025,
+    "rättSvar": 420,
     "tolerans": 0,
     "självrättning": true,
     "formaga": [
@@ -41607,7 +41607,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 2,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Välj två män och två kvinnor. Välj ur varje grupp för sig med \\(\\binom nk\\) och multiplicera antalen.</p>",
+    "ledtrad": "<p>På hur många sätt kan männens lag väljas? Hur många lag kan de möta?</p>",
     "omrTidigare": [
       "permutationer_kombinationer"
     ]
@@ -41646,7 +41646,7 @@ window.BANKMATF1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>I en kör finns 7 sopraner och 9 altar. Till ett framträdande ska 2 sopraner och 3 altar väljas.</p><p>På hur många sätt kan gruppen väljas?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Sopranerna:</p><div class=\"facit-matte\">\\[\\binom72=21\\]</div><p>Altarna:</p><div class=\"facit-matte\">\\[\\binom93=84\\]</div><p>Varje val av sopraner kan kombineras med varje val av altar:</p><div class=\"facit-matte\">\\[21\\cdot84=1\\,764\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 1 764 sätt</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Välj ur varje stämma för sig</p><div class=\"facit-matte\">\\[\\text{Sopraner:}\\quad\\binom72=21\\]</div><div class=\"facit-matte\">\\[\\text{Altar:}\\quad\\binom93=84\\]</div></li><li><p class=\"facit-rubrik\">Multiplikationsprincipen: varje val kan kombineras med de andra</p><div class=\"facit-matte\">\\[21\\cdot84=1\\,764\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 764 sätt.</p></div>",
     "familj": "Kombinationer och urval",
     "formaga": [
       "procedur"
@@ -41654,7 +41654,7 @@ window.BANKMATF1 = [
     "miniräknare": true,
     "geogebra": false,
     "självrättning": true,
-    "ledtrad": "<p>Välj sopranerna och altarna var för sig och använd multiplikationsprincipen.</p>",
+    "ledtrad": "<p>Välj sopranerna och altarna var för sig. Hur kombineras valen?</p>",
     "spel": true,
     "traningsniva": 2,
     "svarstyp": "numeriskt",
@@ -41668,8 +41668,8 @@ window.BANKMATF1 = [
     "omr": "kombinationer",
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>En bartender har 10 olika smaksirap. Två av dem, mynta och chili, passar inte ihop.</p><p>På hur många sätt kan hon välja 4 sirap om inte både mynta och chili får komma med?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Alla urval:</p><div class=\"facit-matte\">\\[\\binom{10}4=210\\]</div><p>Urval med både mynta och chili: de två övriga väljs bland 8,</p><div class=\"facit-matte\">\\[\\binom82=28\\]</div><div class=\"facit-matte\">\\[210-28=182\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 182 sätt</p></div>",
+    "t": "<p>En glassbar har 9 olika smaker. Två av dem, mynta och chili, passar inte ihop.</p><p>På hur många sätt kan man välja 4 olika smaker om inte både mynta och chili får vara med?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla urval</p><div class=\"facit-matte\">\\[\\binom94=126\\]</div></li><li><p class=\"facit-rubrik\">Räkna urvalen med både mynta och chili</p><p>De två är redan valda. Välj 2 av de 7 andra smakerna.</p><div class=\"facit-matte\">\\[\\binom72=21\\]</div></li><li><p class=\"facit-rubrik\">Dra bort dem som inte är tillåtna</p><div class=\"facit-matte\">\\[126-21=105\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 105 sätt.</p></div>",
     "familj": "Kombinationer och urval",
     "formaga": [
       "procedur",
@@ -41678,11 +41678,11 @@ window.BANKMATF1 = [
     "miniräknare": true,
     "geogebra": false,
     "självrättning": true,
-    "ledtrad": "<p>Räkna alla urval och dra bort dem som innehåller båda de olämpliga sirapen.</p>",
+    "ledtrad": "<p>Vilka urval är inte tillåtna? Hur många smaker väljs i dem utöver mynta och chili?</p>",
     "spel": true,
     "traningsniva": 3,
     "svarstyp": "numeriskt",
-    "rättSvar": 182,
+    "rättSvar": 105,
     "tolerans": null,
     "typ": "urval med förbjudet par"
   },
@@ -41693,7 +41693,7 @@ window.BANKMATF1 = [
     "niva": "C",
     "poang": "1/1/0",
     "t": "<p>En tränare har tre listor med 8 övningar var: styrka, rörlighet och kondition. Ett pass ska innehålla 2 styrkeövningar, 2 rörlighetsövningar och 1 konditionsövning.</p><p>Hur många olika pass kan tränaren sätta ihop om ordningen mellan övningarna inte spelar någon roll?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Räkna urvalen inom varje övningskategori utan att ordna dem. Varje styrkeurval kan kombineras med alla rörlighets- och konditionsurval.</p><div class=\"facit-matte\">\\[\\binom82\\cdot\\binom82\\cdot\\binom81=28\\cdot28\\cdot8=6\\,272\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 6 272 pass</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Välj ur varje lista för sig</p><div class=\"facit-matte\">\\[\\text{Styrka:}\\quad\\binom82=28\\]</div><div class=\"facit-matte\">\\[\\text{Rörlighet:}\\quad\\binom82=28\\]</div><div class=\"facit-matte\">\\[\\text{Kondition:}\\quad\\binom81=8\\]</div></li><li><p class=\"facit-rubrik\">Multiplikationsprincipen: varje val kan kombineras med de andra</p><div class=\"facit-matte\">\\[28\\cdot28\\cdot8=6\\,272\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 272 pass.</p></div>",
     "familj": "Kombinationer och urval",
     "formaga": [
       "procedur"
@@ -41701,7 +41701,7 @@ window.BANKMATF1 = [
     "miniräknare": true,
     "geogebra": false,
     "självrättning": true,
-    "ledtrad": "<p>Välj ur varje lista för sig och multiplicera.</p>",
+    "ledtrad": "<p>Välj ur varje lista för sig. Hur kombineras valen?</p>",
     "spel": true,
     "traningsniva": 3,
     "svarstyp": "numeriskt",
@@ -41716,7 +41716,7 @@ window.BANKMATF1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>En tränare har tre listor med 8 övningar var: styrka, rörlighet och kondition. Ett pass ska innehålla 2 styrkeövningar, 2 rörlighetsövningar och 1 konditionsövning.</p><p>Hur många olika pass kan tränaren sätta ihop om ordningen mellan de fem övningarna spelar roll?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Utan hänsyn till ordning: \\(\\binom82\\cdot\\binom82\\cdot\\binom81=6\\,272\\) sätt att välja övningarna. De fem valda övningarna kan ordnas på \\(5!=120\\) sätt: \\(6\\,272\\cdot120=752\\,640\\).</p><p class=\"facit-svar\"><strong>Svar:</strong> 752 640 pass</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Välj övningarna ur varje lista för sig</p><div class=\"facit-matte\">\\[\\binom82\\binom82\\binom81=28\\cdot28\\cdot8=6\\,272\\]</div></li><li><p class=\"facit-rubrik\">Ordna de fem övningarna</p><div class=\"facit-matte\">\\[5!=120\\]</div></li><li><p class=\"facit-rubrik\">Multiplikationsprincipen: varje val kan kombineras med de andra</p><div class=\"facit-matte\">\\[6\\,272\\cdot120=752\\,640\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 752 640 pass.</p></div>",
     "familj": "Kombinationer och urval",
     "formaga": [
       "procedur",
@@ -41739,22 +41739,22 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "antal urval ur kortlek",
     "poang": "1/0/0",
-    "t": "<p>En pokerhand består av 5 kort ur en vanlig kortlek med 52 kort.</p><p>Hur många olika pokerhänder finns det?</p>",
+    "t": "<p>I ett kortspel med 40 olika kort får varje spelare 4 kort.</p><p>Hur många olika uppsättningar kort kan en spelare få?</p>",
     "kgInstruktion": "Ordningen spelar ingen roll.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Fem olika kort väljs och ordningen räknas inte. De ordnade femkortsvalen måste därför divideras med 5!, som är antalet ordningar av samma fem kort.</p><div class=\"facit-matte\">\\[\\binom{52}{5}=\\dfrac{52\\cdot51\\cdot50\\cdot49\\cdot48}{5!}=2\\,598\\,960\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 2 598 960 händer</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kombinationer: ordningen spelar ingen roll</p><div class=\"facit-matte\">\\[\\binom{40}{4}=\\frac{40\\cdot39\\cdot38\\cdot37}{4\\cdot3\\cdot2\\cdot1}=91\\,390\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 91 390 uppsättningar.</p></div>",
     "id": "1.642",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Kombinationer och urval",
     "svarstyp": "numeriskt",
-    "rättSvar": 2598960,
+    "rättSvar": 91390,
     "tolerans": 0,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Spelar ordningen roll? Välj rätt räknesätt.</p>",
+    "ledtrad": "<p>Blir det en ny uppsättning om samma kort delas ut i en annan ordning?</p>",
     "traningsniva": 2
   },
   {
@@ -41764,7 +41764,7 @@ window.BANKMATF1 = [
     "typ": "urval med ett givet element",
     "poang": "2/0/0",
     "t": "<p>Oskar har 8 golfklubbor och tar med sig 5 av dem till en runda.</p><ol type=\"a\"><li>På hur många sätt kan han välja klubborna?</li><li>Puttern måste vara med. På hur många sätt kan han välja klubborna?</li></ol>",
-    "s": "<div class=\"facit-v2\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Det är ett urval av fem bland åtta och ordningen saknar betydelse.</p><div class=\"facit-matte\">\\[\\binom85=56\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 56 sätt</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2\"><p>Puttern är redan vald. Välj fyra klubbor till bland de sju andra.</p><div class=\"facit-matte\">\\[\\binom74=35\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 35 sätt.</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kombinationer: ordningen spelar ingen roll</p><div class=\"facit-matte\">\\[\\binom85=\\frac{8!}{5!\\cdot3!}=56\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 56 sätt.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ta med puttern</p><p>Då återstår 4 klubbor att välja bland de 7 andra.</p></li><li><p class=\"facit-rubrik\">Kombinationer: ordningen spelar ingen roll</p><div class=\"facit-matte\">\\[\\binom74=35\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 35 sätt.</p></div></div></div>",
     "id": "1.643",
     "miniräknare": true,
     "geogebra": false,
@@ -41799,7 +41799,7 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "På hur många sätt kan han välja klubborna?",
         "t": "<p>Oskar har 8 golfklubbor och tar med sig 5 av dem till en runda.</p><p>På hur många sätt kan han välja klubborna?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Det är ett urval av fem bland åtta och ordningen saknar betydelse.</p><div class=\"facit-matte\">\\[\\binom85=56\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 56 sätt</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kombinationer: ordningen spelar ingen roll</p><div class=\"facit-matte\">\\[\\binom85=\\frac{8!}{5!\\cdot3!}=56\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 56 sätt.</p></div>",
         "ledtrad": "<p>Ordningen spelar ingen roll.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -41809,14 +41809,14 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "Puttern måste vara med. På hur många sätt kan han välja klubborna?",
         "t": "<p>Oskar har 8 golfklubbor och tar med sig 5 av dem till en runda.</p><p>Puttern måste vara med. På hur många sätt kan han välja klubborna?</p>",
-        "s": "<div class=\"facit-v2\"><p>Puttern är redan vald. Välj fyra klubbor till bland de sju andra.</p><div class=\"facit-matte\">\\[\\binom74=35\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 35 sätt.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ta med puttern</p><p>Då återstår 4 klubbor att välja bland de 7 andra.</p></li><li><p class=\"facit-rubrik\">Kombinationer: ordningen spelar ingen roll</p><div class=\"facit-matte\">\\[\\binom74=35\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 35 sätt.</p></div>",
         "ledtrad": "<p>Om puttern redan är vald, hur många klubbor återstår att välja och bland hur många?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>Ordningen spelar ingen roll, så antalet är \\(\\binom nk\\), där n är antalet att välja bland och k antalet som väljs. Om puttern måste vara med väljer du bara de övriga fyra.</p>",
+    "ledtrad": "<p>Spelar ordningen någon roll när klubborna väljs?</p>",
     "traningsniva": 2
   },
   {
@@ -41826,7 +41826,7 @@ window.BANKMATF1 = [
     "typ": "urval ur flera grupper",
     "poang": "3/2/0",
     "t": "<p>Vid ett möte finns 4 deltagare från Norge, 5 från Sverige och 3 från Danmark. En delegation med 3 personer ska väljas.</p><ol type=\"a\"><li>På hur många sätt kan delegationen väljas om det ska vara en från varje land?</li><li>På hur många sätt kan delegationen väljas om exakt två ska komma från Sverige?</li><li>På hur många sätt kan delegationen väljas om två ska komma från samma land och den tredje från ett annat land?</li></ol>",
-    "s": "<div class=\"facit-v2\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Välj en person från varje land. Varje lands val kan kombineras med alla val i de andra länderna.</p><div class=\"facit-matte\">\\[4\\cdot5\\cdot3=60\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 60 sätt</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2\"><p>Välj två av de fem svenskarna och en av de sju deltagarna från andra länder.</p><div class=\"facit-matte\">\\[\\binom52\\cdot7=70\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 70 sätt.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2\"><p>Dela upp efter vilket land som får två representanter: Norge, Sverige eller Danmark. Välj två från det landet och en bland de övriga. Fallen överlappar inte.</p><div class=\"facit-matte\">\\[\\binom42\\cdot8+\\binom52\\cdot7+\\binom32\\cdot9=48+70+27=145\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 145 sätt.</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><p>Välj en deltagare från varje land.</p><div class=\"facit-matte\">\\[4\\cdot5\\cdot3=60\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60 sätt.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Välj två svenskar och en av de andra</p><p>De andra är \\(4+3=7\\) deltagare.</p><div class=\"facit-matte\">\\[\\binom52\\cdot7=10\\cdot7=70\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 70 sätt.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela upp efter landet som får två deltagare</p><p>Den tredje deltagaren väljs bland alla från de andra två länderna.</p><div class=\"facit-matte\">\\[\\text{Två från Norge:}\\quad\\binom42\\cdot8=6\\cdot8=48\\]</div><div class=\"facit-matte\">\\[\\text{Två från Sverige:}\\quad\\binom52\\cdot7=10\\cdot7=70\\]</div><div class=\"facit-matte\">\\[\\text{Två från Danmark:}\\quad\\binom32\\cdot9=3\\cdot9=27\\]</div></li><li><p class=\"facit-rubrik\">Additionsprincipen: addera antalen när bara ett av fallen väljs</p><div class=\"facit-matte\">\\[48+70+27=145\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 145 sätt.</p></div></div></div>",
     "id": "1.644",
     "miniräknare": true,
     "geogebra": false,
@@ -41865,7 +41865,7 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "På hur många sätt kan delegationen väljas om det ska vara en från varje land?",
         "t": "<p>Vid ett möte finns 4 deltagare från Norge, 5 från Sverige och 3 från Danmark. En delegation med 3 personer ska väljas.</p><p>På hur många sätt kan delegationen väljas om det ska vara en från varje land?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Välj en person från varje land. Varje lands val kan kombineras med alla val i de andra länderna.</p><div class=\"facit-matte\">\\[4\\cdot5\\cdot3=60\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 60 sätt</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><p>Välj en deltagare från varje land.</p><div class=\"facit-matte\">\\[4\\cdot5\\cdot3=60\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60 sätt.</p></div>",
         "ledtrad": "<p>Välj en från varje land och använd multiplikationsprincipen.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -41875,7 +41875,7 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "På hur många sätt kan delegationen väljas om exakt två ska komma från Sverige?",
         "t": "<p>Vid ett möte finns 4 deltagare från Norge, 5 från Sverige och 3 från Danmark. En delegation med 3 personer ska väljas.</p><p>På hur många sätt kan delegationen väljas om exakt två ska komma från Sverige?</p>",
-        "s": "<div class=\"facit-v2\"><p>Välj två av de fem svenskarna och en av de sju deltagarna från andra länder.</p><div class=\"facit-matte\">\\[\\binom52\\cdot7=70\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 70 sätt.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Välj två svenskar och en av de andra</p><p>De andra är \\(4+3=7\\) deltagare.</p><div class=\"facit-matte\">\\[\\binom52\\cdot7=10\\cdot7=70\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 70 sätt.</p></div>",
         "ledtrad": "<p>Välj först två svenskar. Bland vilka väljs den tredje?</p>",
         "niva": "E",
         "poang": "2/0/0",
@@ -41885,14 +41885,14 @@ window.BANKMATF1 = [
         "etikett": "c",
         "fraga": "På hur många sätt kan delegationen väljas om två ska komma från samma land och den tredje från ett annat land?",
         "t": "<p>Vid ett möte finns 4 deltagare från Norge, 5 från Sverige och 3 från Danmark. En delegation med 3 personer ska väljas.</p><p>På hur många sätt kan delegationen väljas om två ska komma från samma land och den tredje från ett annat land?</p>",
-        "s": "<div class=\"facit-v2\"><p>Dela upp efter vilket land som får två representanter: Norge, Sverige eller Danmark. Välj två från det landet och en bland de övriga. Fallen överlappar inte.</p><div class=\"facit-matte\">\\[\\binom42\\cdot8+\\binom52\\cdot7+\\binom32\\cdot9=48+70+27=145\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 145 sätt.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela upp efter landet som får två deltagare</p><p>Den tredje deltagaren väljs bland alla från de andra två länderna.</p><div class=\"facit-matte\">\\[\\text{Två från Norge:}\\quad\\binom42\\cdot8=6\\cdot8=48\\]</div><div class=\"facit-matte\">\\[\\text{Två från Sverige:}\\quad\\binom52\\cdot7=10\\cdot7=70\\]</div><div class=\"facit-matte\">\\[\\text{Två från Danmark:}\\quad\\binom32\\cdot9=3\\cdot9=27\\]</div></li><li><p class=\"facit-rubrik\">Additionsprincipen: addera antalen när bara ett av fallen väljs</p><div class=\"facit-matte\">\\[48+70+27=145\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 145 sätt.</p></div>",
         "ledtrad": "<p>Dela upp i fall efter vilket land paret kommer från, och addera.</p>",
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Kombinera urval ur grupperna med multiplikations- och additionsprincipen.</p>",
+    "ledtrad": "<p>Vilka länder kan deltagarna komma från i varje deluppgift?</p>",
     "traningsniva": 3
   },
   {
@@ -41902,7 +41902,7 @@ window.BANKMATF1 = [
     "typ": "urval ur flera grupper",
     "poang": "2/0/0",
     "t": "<p>Ett hockeylag har 3 målvakter, 10 backar och 15 forwards. På isen ska det stå 1 målvakt, 2 backar och 3 forwards. Ordningen inom varje grupp spelar ingen roll.</p><p>På hur många sätt kan laget ställa upp?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Välj en målvakt, två backar och tre forwards. Varje grupp är ett oordnat urval; de tre gruppernas antal multipliceras.</p><div class=\"facit-matte\">\\[3\\cdot\\binom{10}{2}\\cdot\\binom{15}{3}=3\\cdot45\\cdot455=61\\,425\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 61 425 sätt</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Välj ur varje grupp för sig</p><div class=\"facit-matte\">\\[\\text{Målvakt:}\\quad\\binom31=3\\]</div><div class=\"facit-matte\">\\[\\text{Backar:}\\quad\\binom{10}{2}=45\\]</div><div class=\"facit-matte\">\\[\\text{Forwards:}\\quad\\binom{15}{3}=455\\]</div></li><li><p class=\"facit-rubrik\">Multiplikationsprincipen: varje val kan kombineras med de andra</p><div class=\"facit-matte\">\\[3\\cdot45\\cdot455=61\\,425\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 61 425 sätt.</p></div>",
     "id": "1.645",
     "miniräknare": true,
     "geogebra": false,
@@ -41915,7 +41915,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Välj ur varje grupp för sig och multiplicera.</p>",
+    "ledtrad": "<p>Välj målvakt, backar och forwards var för sig. Hur kombineras valen?</p>",
     "traningsniva": 2
   },
   {
@@ -41925,7 +41925,7 @@ window.BANKMATF1 = [
     "typ": "urval ur två grupper",
     "poang": "2/0/0",
     "t": "<p>I en tennisklubb finns 10 kvinnor och 10 män. På en träning spelas en dubbelmatch där två män möter två kvinnor.</p><p>På hur många sätt kan en sådan match sättas ihop?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Varje val av två män kan kombineras med varje val av två kvinnor. Ordningen inom varje par spelar ingen roll. Männen:</p><div class=\"facit-matte\">\\[\\binom{10}{2}=45\\]</div><p>Kvinnorna:</p><div class=\"facit-matte\">\\[\\binom{10}{2}=45\\]</div><div class=\"facit-matte\">\\[45\\cdot45=2\\,025\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 2 025 sätt</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Välj de två paren var för sig</p><div class=\"facit-matte\">\\[\\text{Män:}\\quad\\binom{10}{2}=45\\]</div><div class=\"facit-matte\">\\[\\text{Kvinnor:}\\quad\\binom{10}{2}=45\\]</div></li><li><p class=\"facit-rubrik\">Multiplikationsprincipen: varje val kan kombineras med de andra</p><div class=\"facit-matte\">\\[45\\cdot45=2\\,025\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 025 sätt.</p></div>",
     "id": "1.646",
     "miniräknare": true,
     "geogebra": false,
@@ -41938,7 +41938,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Välj männen och kvinnorna var för sig.</p>",
+    "ledtrad": "<p>Välj männen och kvinnorna var för sig. Hur kombineras valen?</p>",
     "traningsniva": 2
   },
   {
@@ -41948,7 +41948,7 @@ window.BANKMATF1 = [
     "typ": "urval med villkor på grupper",
     "poang": "3/0/0",
     "t": "<p>I en klass finns 10 flickor och 22 pojkar. En grupp med fyra elever ska väljas för ett studiebesök.</p><ol type=\"a\"><li>På hur många sätt kan gruppen väljas om den bara ska bestå av flickor?</li><li>På hur många sätt kan gruppen väljas om det ska vara två pojkar och två flickor?</li><li>På hur många sätt kan gruppen väljas om könet inte spelar någon roll?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Välj fyra bland de tio flickorna. Ordningen inom gruppen saknar betydelse.</p><div class=\"facit-matte\">\\[\\binom{10}{4}=210\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 210 sätt</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Välj två av de tjugotvå pojkarna och två av de tio flickorna. Multiplicera antalen eftersom båda valen ska göras.</p><div class=\"facit-matte\">\\[\\binom{22}{2}\\cdot\\binom{10}{2}=231\\cdot45=10\\,395\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 10 395 sätt</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Det finns 10 + 22 = 32 elever. Välj fyra utan hänsyn till ordning.</p><div class=\"facit-matte\">\\[\\binom{32}{4}=35\\,960\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 35 960 sätt</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kombinationer: ordningen spelar ingen roll</p><p>Alla fyra väljs bland de 10 flickorna.</p><div class=\"facit-matte\">\\[\\binom{10}{4}=210\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 210 sätt.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Välj pojkar och flickor var för sig</p><div class=\"facit-matte\">\\[\\text{Pojkar:}\\quad\\binom{22}{2}=231\\]</div><div class=\"facit-matte\">\\[\\text{Flickor:}\\quad\\binom{10}{2}=45\\]</div></li><li><p class=\"facit-rubrik\">Multiplikationsprincipen: varje val kan kombineras med de andra</p><div class=\"facit-matte\">\\[231\\cdot45=10\\,395\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 395 sätt.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kombinationer: ordningen spelar ingen roll</p><p>Alla fyra väljs bland de \\(10+22=32\\) eleverna.</p><div class=\"facit-matte\">\\[\\binom{32}{4}=35\\,960\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 35 960 sätt.</p></div></div></div>",
     "id": "1.647",
     "miniräknare": true,
     "geogebra": false,
@@ -41986,7 +41986,7 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "På hur många sätt kan gruppen väljas om den bara ska bestå av flickor?",
         "t": "<p>I en klass finns 10 flickor och 22 pojkar. En grupp med fyra elever ska väljas för ett studiebesök.</p><p>På hur många sätt kan gruppen väljas om den bara ska bestå av flickor?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Välj fyra bland de tio flickorna. Ordningen inom gruppen saknar betydelse.</p><div class=\"facit-matte\">\\[\\binom{10}{4}=210\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 210 sätt</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kombinationer: ordningen spelar ingen roll</p><p>Alla fyra väljs bland de 10 flickorna.</p><div class=\"facit-matte\">\\[\\binom{10}{4}=210\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 210 sätt.</p></div>",
         "ledtrad": "<p>Välj fyra bland flickorna.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -41996,7 +41996,7 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "På hur många sätt kan gruppen väljas om det ska vara två pojkar och två flickor?",
         "t": "<p>I en klass finns 10 flickor och 22 pojkar. En grupp med fyra elever ska väljas för ett studiebesök.</p><p>På hur många sätt kan gruppen väljas om det ska vara två pojkar och två flickor?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Välj två av de tjugotvå pojkarna och två av de tio flickorna. Multiplicera antalen eftersom båda valen ska göras.</p><div class=\"facit-matte\">\\[\\binom{22}{2}\\cdot\\binom{10}{2}=231\\cdot45=10\\,395\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 10 395 sätt</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Välj pojkar och flickor var för sig</p><div class=\"facit-matte\">\\[\\text{Pojkar:}\\quad\\binom{22}{2}=231\\]</div><div class=\"facit-matte\">\\[\\text{Flickor:}\\quad\\binom{10}{2}=45\\]</div></li><li><p class=\"facit-rubrik\">Multiplikationsprincipen: varje val kan kombineras med de andra</p><div class=\"facit-matte\">\\[231\\cdot45=10\\,395\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 395 sätt.</p></div>",
         "ledtrad": "<p>Välj pojkarna och flickorna var för sig.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -42006,14 +42006,14 @@ window.BANKMATF1 = [
         "etikett": "c",
         "fraga": "På hur många sätt kan gruppen väljas om könet inte spelar någon roll?",
         "t": "<p>I en klass finns 10 flickor och 22 pojkar. En grupp med fyra elever ska väljas för ett studiebesök.</p><p>På hur många sätt kan gruppen väljas om könet inte spelar någon roll?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Det finns 10 + 22 = 32 elever. Välj fyra utan hänsyn till ordning.</p><div class=\"facit-matte\">\\[\\binom{32}{4}=35\\,960\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 35 960 sätt</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kombinationer: ordningen spelar ingen roll</p><p>Alla fyra väljs bland de \\(10+22=32\\) eleverna.</p><div class=\"facit-matte\">\\[\\binom{32}{4}=35\\,960\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 35 960 sätt.</p></div>",
         "ledtrad": "<p>Hur många elever finns det totalt?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>Ordningen spelar ingen roll, så antalet är \\(\\binom nk\\), där n är antalet att välja bland och k antalet som väljs. Dela upp efter hur många flickor och pojkar som ska vara med.</p>",
+    "ledtrad": "<p>Bland vilka elever väljs gruppen i varje deluppgift?</p>",
     "traningsniva": 2
   },
   {
@@ -42023,7 +42023,7 @@ window.BANKMATF1 = [
     "typ": "linjer och trianglar ur punkter",
     "poang": "2/0/0",
     "t": "<p>I ett koordinatsystem ritas 8 punkter så att inga tre av dem ligger på samma räta linje.</p><ol type=\"a\"><li>Hur många räta linjer kan dras genom två av punkterna?</li><li>Hur många trianglar kan bildas med hörnen i punkterna?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Varje linje bestäms av två punkter:</p><div class=\"facit-matte\">\\[\\binom82=28\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 28 linjer</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Varje val av tre punkter ger en triangel, eftersom inga tre ligger på en linje:</p><div class=\"facit-matte\">\\[\\binom83=56\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 56 trianglar</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje par av punkter ger en linje</p><p>Inga tre punkter ligger på samma linje, så alla linjer är olika.</p><div class=\"facit-matte\">\\[\\binom82=28\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 28 linjer.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje val av tre punkter ger en triangel</p><p>Inga tre punkter ligger på samma linje, så de bildar alltid en triangel.</p><div class=\"facit-matte\">\\[\\binom83=56\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 56 trianglar.</p></div></div></div>",
     "id": "1.648",
     "miniräknare": true,
     "geogebra": false,
@@ -42058,7 +42058,7 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "Hur många räta linjer kan dras genom två av punkterna?",
         "t": "<p>I ett koordinatsystem ritas 8 punkter så att inga tre av dem ligger på samma räta linje.</p><p>Hur många räta linjer kan dras genom två av punkterna?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Varje linje bestäms av två punkter:</p><div class=\"facit-matte\">\\[\\binom82=28\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 28 linjer</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje par av punkter ger en linje</p><p>Inga tre punkter ligger på samma linje, så alla linjer är olika.</p><div class=\"facit-matte\">\\[\\binom82=28\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 28 linjer.</p></div>",
         "ledtrad": "<p>Hur många punkter bestämmer en linje?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -42068,14 +42068,14 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "Hur många trianglar kan bildas med hörnen i punkterna?",
         "t": "<p>I ett koordinatsystem ritas 8 punkter så att inga tre av dem ligger på samma räta linje.</p><p>Hur många trianglar kan bildas med hörnen i punkterna?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Varje val av tre punkter ger en triangel, eftersom inga tre ligger på en linje:</p><div class=\"facit-matte\">\\[\\binom83=56\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 56 trianglar</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje val av tre punkter ger en triangel</p><p>Inga tre punkter ligger på samma linje, så de bildar alltid en triangel.</p><div class=\"facit-matte\">\\[\\binom83=56\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 56 trianglar.</p></div>",
         "ledtrad": "<p>Hur många punkter bestämmer en triangel?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>Ordningen mellan punkterna spelar ingen roll.</p>",
+    "ledtrad": "<p>Hur många punkter bestämmer en linje? Hur många bestämmer en triangel?</p>",
     "traningsniva": 2
   },
   {
@@ -42085,7 +42085,7 @@ window.BANKMATF1 = [
     "typ": "fördela personer på grupper av olika storlek",
     "poang": "1/1/0",
     "t": "<p>Sju studenter ska övernatta. Det finns ett rum för tre personer, ett för två och ett för en person. Den sjunde får sova i bilen.</p><p>På hur många sätt kan studenterna fördelas?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Välj tre till det största rummet, två av de återstående till nästa och en till enkelrummet. Den sista hamnar i bilen.</p><div class=\"facit-matte\">\\[\\binom73\\binom42\\binom21\\binom11=35\\cdot6\\cdot2\\cdot1=420\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 420 sätt</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fyll ett rum i taget</p><div class=\"facit-matte\">\\[\\text{Rummet för tre:}\\quad\\binom73=35\\]</div><div class=\"facit-matte\">\\[\\text{Rummet för två:}\\quad\\binom42=6\\]</div><div class=\"facit-matte\">\\[\\text{Rummet för en:}\\quad\\binom21=2\\]</div><p>Den sista studenten får sova i bilen.</p></li><li><p class=\"facit-rubrik\">Multiplikationsprincipen: varje val kan kombineras med de andra</p><div class=\"facit-matte\">\\[35\\cdot6\\cdot2=420\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 420 sätt.</p></div>",
     "id": "1.649",
     "miniräknare": true,
     "geogebra": false,
@@ -42109,7 +42109,7 @@ window.BANKMATF1 = [
     "typ": "fördela personer på roller",
     "poang": "1/1/0",
     "t": "<p>Åtta personer arbetar på ett företag. En ska vara chef, två ska sköta servrarna och fem ska programmera.</p><p>På hur många sätt kan de åtta fördelas på uppgifterna?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Välj först vem som är chef. Välj sedan två av de sju återstående till servrarna. De fem som återstår blir programmerare. Ingen behöver ordnas inom sin grupp.</p><div class=\"facit-matte\">\\[\\binom81\\binom72\\binom55=8\\cdot21\\cdot1=168\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 168 sätt</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fyll en uppgift i taget</p><div class=\"facit-matte\">\\[\\text{Chef:}\\quad\\binom81=8\\]</div><div class=\"facit-matte\">\\[\\text{Servrar:}\\quad\\binom72=21\\]</div><p>De 5 som är kvar programmerar.</p></li><li><p class=\"facit-rubrik\">Multiplikationsprincipen: varje val kan kombineras med de andra</p><div class=\"facit-matte\">\\[8\\cdot21=168\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 168 sätt.</p></div>",
     "id": "1.650",
     "miniräknare": true,
     "geogebra": false,
@@ -42123,7 +42123,7 @@ window.BANKMATF1 = [
       "problemlösning"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Välj chefen först, sedan serverteknikerna. Resten programmerar.</p>",
+    "ledtrad": "<p>Välj chefen först. Hur många finns sedan kvar att välja bland till servrarna?</p>",
     "traningsniva": 3
   },
   {
@@ -42133,7 +42133,7 @@ window.BANKMATF1 = [
     "typ": "minst k via komplement",
     "poang": "0/2/0",
     "t": "<p>I en klass finns 16 pojkar och 9 flickor. En grupp med 6 personer ska väljas.</p><p>På hur många sätt kan gruppen väljas om den måste innehålla minst två flickor?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Komplementet till minst två flickor är ingen flicka eller exakt en flicka. Räkna alla sexgrupper och dra bort dessa två disjunkta fall. Alla grupper:</p><div class=\"facit-matte\">\\[\\binom{25}{6}=177\\,100\\]</div><p>Ingen flicka:</p><div class=\"facit-matte\">\\[\\binom{16}{6}=8\\,008\\]</div><p>Exakt en flicka:</p><div class=\"facit-matte\">\\[9\\cdot\\binom{16}{5}=39\\,312\\]</div><div class=\"facit-matte\">\\[177\\,100-8\\,008-39\\,312=129\\,780\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 129 780 sätt</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla urval</p><div class=\"facit-matte\">\\[\\binom{25}{6}=177\\,100\\]</div></li><li><p class=\"facit-rubrik\">Räkna grupperna med för få flickor</p><div class=\"facit-matte\">\\[\\text{0 flickor:}\\quad\\binom{16}{6}=8\\,008\\]</div><div class=\"facit-matte\">\\[\\text{1 flicka:}\\quad\\binom91\\binom{16}{5}=9\\cdot4\\,368=39\\,312\\]</div></li><li><p class=\"facit-rubrik\">Dra bort dem som inte är tillåtna</p><div class=\"facit-matte\">\\[177\\,100-8\\,008-39\\,312=129\\,780\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 129 780 sätt.</p></div>",
     "id": "1.651",
     "miniräknare": true,
     "geogebra": false,
@@ -42147,7 +42147,7 @@ window.BANKMATF1 = [
       "problemlösning"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Räkna alla grupper och dra bort dem som har för få flickor.</p>",
+    "ledtrad": "<p>Vilka grupper har för få flickor? Är de lättare att räkna?</p>",
     "traningsniva": 3
   },
   {
@@ -42158,7 +42158,7 @@ window.BANKMATF1 = [
     "poang": "3/1/0",
     "t": "<p>Du har bokstäverna A, B, C, D, E och F och väljer ut en grupp bokstäver.</p><ol type=\"a\"><li>På hur många sätt kan du välja tre bokstäver?</li><li>På hur många sätt kan du välja tre bokstäver om A måste vara med?</li><li>På hur många sätt kan du välja fyra bokstäver om både A och B måste vara med?</li><li>På hur många sätt kan du välja fyra bokstäver om minst en av A och B måste vara med?</li></ol>",
     "kgInstruktion": "Ordningen spelar ingen roll.",
-    "s": "<div class=\"facit-v2\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Välj tre av de sex olika bokstäverna utan att ordna dem.</p><div class=\"facit-matte\">\\[\\binom63=20\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 20 sätt</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2\"><p>A är redan vald. Välj två bokstäver till bland de fem andra.</p><div class=\"facit-matte\">\\[\\binom52=10\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 10 sätt.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2\"><p>A och B är redan valda. Välj två bokstäver till bland de fyra andra.</p><div class=\"facit-matte\">\\[\\binom42=6\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 6 sätt.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2\"><p>Räkna alla urval av fyra och ta bort urvalet CDEF. Det är det enda som saknar både A och B.</p><div class=\"facit-matte\">\\[\\binom64-1=15-1=14\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 14 sätt.</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kombinationer: ordningen spelar ingen roll</p><div class=\"facit-matte\">\\[\\binom63=20\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 sätt.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ta med A</p><p>Då återstår 2 bokstäver att välja bland de 5 andra.</p><div class=\"facit-matte\">\\[\\binom52=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 sätt.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ta med A och B</p><p>Då återstår 2 bokstäver att välja bland de 4 andra.</p><div class=\"facit-matte\">\\[\\binom42=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 sätt.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla urval</p><div class=\"facit-matte\">\\[\\binom64=15\\]</div></li><li><p class=\"facit-rubrik\">Räkna urvalen utan både A och B</p><p>Bara C, D, E och F återstår, så det finns ett sådant urval.</p></li><li><p class=\"facit-rubrik\">Dra bort dem som inte är tillåtna</p><div class=\"facit-matte\">\\[15-1=14\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 14 sätt.</p></div></div></div>",
     "id": "1.652",
     "miniräknare": true,
     "geogebra": false,
@@ -42202,7 +42202,7 @@ window.BANKMATF1 = [
         "fraga": "På hur många sätt kan du välja tre bokstäver?",
         "t": "<p>Du har bokstäverna A, B, C, D, E och F och väljer ut en grupp bokstäver.</p><p>På hur många sätt kan du välja tre bokstäver?</p>",
         "kgInstruktion": "Ordningen spelar ingen roll.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Välj tre av de sex olika bokstäverna utan att ordna dem.</p><div class=\"facit-matte\">\\[\\binom63=20\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 20 sätt</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kombinationer: ordningen spelar ingen roll</p><div class=\"facit-matte\">\\[\\binom63=20\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 sätt.</p></div>",
         "ledtrad": "<p>Ordningen spelar ingen roll.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -42213,7 +42213,7 @@ window.BANKMATF1 = [
         "fraga": "På hur många sätt kan du välja tre bokstäver om A måste vara med?",
         "t": "<p>Du har bokstäverna A, B, C, D, E och F och väljer ut en grupp bokstäver.</p><p>På hur många sätt kan du välja tre bokstäver om A måste vara med?</p>",
         "kgInstruktion": "Ordningen spelar ingen roll.",
-        "s": "<div class=\"facit-v2\"><p>A är redan vald. Välj två bokstäver till bland de fem andra.</p><div class=\"facit-matte\">\\[\\binom52=10\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 10 sätt.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ta med A</p><p>Då återstår 2 bokstäver att välja bland de 5 andra.</p><div class=\"facit-matte\">\\[\\binom52=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 sätt.</p></div>",
         "ledtrad": "<p>Hur många bokstäver återstår att välja, och bland hur många?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -42224,7 +42224,7 @@ window.BANKMATF1 = [
         "fraga": "På hur många sätt kan du välja fyra bokstäver om både A och B måste vara med?",
         "t": "<p>Du har bokstäverna A, B, C, D, E och F och väljer ut en grupp bokstäver.</p><p>På hur många sätt kan du välja fyra bokstäver om både A och B måste vara med?</p>",
         "kgInstruktion": "Ordningen spelar ingen roll.",
-        "s": "<div class=\"facit-v2\"><p>A och B är redan valda. Välj två bokstäver till bland de fyra andra.</p><div class=\"facit-matte\">\\[\\binom42=6\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 6 sätt.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ta med A och B</p><p>Då återstår 2 bokstäver att välja bland de 4 andra.</p><div class=\"facit-matte\">\\[\\binom42=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 sätt.</p></div>",
         "ledtrad": "<p>A och B är redan valda.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -42235,14 +42235,14 @@ window.BANKMATF1 = [
         "fraga": "På hur många sätt kan du välja fyra bokstäver om minst en av A och B måste vara med?",
         "t": "<p>Du har bokstäverna A, B, C, D, E och F och väljer ut en grupp bokstäver.</p><p>På hur många sätt kan du välja fyra bokstäver om minst en av A och B måste vara med?</p>",
         "kgInstruktion": "Ordningen spelar ingen roll.",
-        "s": "<div class=\"facit-v2\"><p>Räkna alla urval av fyra och ta bort urvalet CDEF. Det är det enda som saknar både A och B.</p><div class=\"facit-matte\">\\[\\binom64-1=15-1=14\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 14 sätt.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla urval</p><div class=\"facit-matte\">\\[\\binom64=15\\]</div></li><li><p class=\"facit-rubrik\">Räkna urvalen utan både A och B</p><p>Bara C, D, E och F återstår, så det finns ett sådant urval.</p></li><li><p class=\"facit-rubrik\">Dra bort dem som inte är tillåtna</p><div class=\"facit-matte\">\\[15-1=14\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 14 sätt.</p></div>",
         "ledtrad": "<p>Räkna alla urval och dra bort dem som saknar både A och B.</p>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Ordningen spelar ingen roll, så antalet är \\(\\binom nk\\), där n är antalet att välja bland och k antalet som väljs. Om A måste vara med väljer du bara de övriga två bokstäverna.</p>",
+    "ledtrad": "<p>Vilka bokstäver är redan valda? Hur många återstår att välja, och bland hur många?</p>",
     "traningsniva": 3
   },
   {
@@ -42252,7 +42252,7 @@ window.BANKMATF1 = [
     "typ": "exakt k och minst en",
     "poang": "2/1/0",
     "t": "<p>I en tävling deltar 4 tjejer och 9 killar. Tre av dem går vidare till final.</p><ol type=\"a\"><li>På hur många sätt kan finalisterna väljas om exakt en tjej ska vara med?</li><li>På hur många sätt kan finalisterna väljas om exakt en kille ska vara med?</li><li>På hur många sätt kan finalisterna väljas om minst en tjej ska vara med?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Välj en av de fyra tjejerna och två av de nio killarna. Gruppens ordning saknar betydelse.</p><div class=\"facit-matte\">\\[\\binom41\\cdot\\binom92=4\\cdot36=144\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 144 sätt</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Välj en av de nio killarna och två av de fyra tjejerna.</p><div class=\"facit-matte\">\\[\\binom91\\cdot\\binom42=9\\cdot6=54\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 54 sätt</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Räkna alla tregrupper och ta bort grupperna med bara killar. Alla urval minus urval med bara killar:</p><div class=\"facit-matte\">\\[\\binom{13}{3}-\\binom93=286-84=202\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 202 sätt</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Välj en tjej och två killar</p><div class=\"facit-matte\">\\[\\binom41\\binom92=4\\cdot36=144\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 144 sätt.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Välj en kille och två tjejer</p><div class=\"facit-matte\">\\[\\binom91\\binom42=9\\cdot6=54\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 54 sätt.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla urval</p><div class=\"facit-matte\">\\[\\binom{13}{3}=286\\]</div></li><li><p class=\"facit-rubrik\">Räkna urvalen med bara killar</p><div class=\"facit-matte\">\\[\\binom93=84\\]</div></li><li><p class=\"facit-rubrik\">Dra bort dem som inte är tillåtna</p><div class=\"facit-matte\">\\[286-84=202\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 202 sätt.</p></div></div></div>",
     "id": "1.653",
     "miniräknare": true,
     "geogebra": false,
@@ -42290,7 +42290,7 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "På hur många sätt kan finalisterna väljas om exakt en tjej ska vara med?",
         "t": "<p>I en tävling deltar 4 tjejer och 9 killar. Tre av dem går vidare till final.</p><p>På hur många sätt kan finalisterna väljas om exakt en tjej ska vara med?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Välj en av de fyra tjejerna och två av de nio killarna. Gruppens ordning saknar betydelse.</p><div class=\"facit-matte\">\\[\\binom41\\cdot\\binom92=4\\cdot36=144\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 144 sätt</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Välj en tjej och två killar</p><div class=\"facit-matte\">\\[\\binom41\\binom92=4\\cdot36=144\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 144 sätt.</p></div>",
         "ledtrad": "<p>Exakt en tjej betyder att de två andra är killar.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -42300,7 +42300,7 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "På hur många sätt kan finalisterna väljas om exakt en kille ska vara med?",
         "t": "<p>I en tävling deltar 4 tjejer och 9 killar. Tre av dem går vidare till final.</p><p>På hur många sätt kan finalisterna väljas om exakt en kille ska vara med?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Välj en av de nio killarna och två av de fyra tjejerna.</p><div class=\"facit-matte\">\\[\\binom91\\cdot\\binom42=9\\cdot6=54\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 54 sätt</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Välj en kille och två tjejer</p><div class=\"facit-matte\">\\[\\binom91\\binom42=9\\cdot6=54\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 54 sätt.</p></div>",
         "ledtrad": "<p>Exakt en kille betyder att de två andra är tjejer.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -42310,14 +42310,14 @@ window.BANKMATF1 = [
         "etikett": "c",
         "fraga": "På hur många sätt kan finalisterna väljas om minst en tjej ska vara med?",
         "t": "<p>I en tävling deltar 4 tjejer och 9 killar. Tre av dem går vidare till final.</p><p>På hur många sätt kan finalisterna väljas om minst en tjej ska vara med?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Räkna alla tregrupper och ta bort grupperna med bara killar. Alla urval minus urval med bara killar:</p><div class=\"facit-matte\">\\[\\binom{13}{3}-\\binom93=286-84=202\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 202 sätt</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla urval</p><div class=\"facit-matte\">\\[\\binom{13}{3}=286\\]</div></li><li><p class=\"facit-rubrik\">Räkna urvalen med bara killar</p><div class=\"facit-matte\">\\[\\binom93=84\\]</div></li><li><p class=\"facit-rubrik\">Dra bort dem som inte är tillåtna</p><div class=\"facit-matte\">\\[286-84=202\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 202 sätt.</p></div>",
         "ledtrad": "<p>Vad är motsatsen till ”minst en tjej”?</p>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Välj tjejer och killar var för sig.</p>",
+    "ledtrad": "<p>Hur många tjejer och hur många killar ska väljas i varje deluppgift?</p>",
     "traningsniva": 3
   },
   {
@@ -42327,7 +42327,7 @@ window.BANKMATF1 = [
     "typ": "urval med och utan en viss person",
     "poang": "4/0/0",
     "t": "<p>I en klass finns 10 tjejer och 20 killar. Tre personer ska representera klassen. En av tjejerna heter Lisa.</p><ol type=\"a\"><li>På hur många sätt kan de tre väljas om Lisa måste vara med?</li><li>På hur många sätt kan de tre väljas om Lisa inte får vara med?</li><li>På hur många sätt kan de tre väljas om det ska vara två killar och en tjej?</li><li>På hur många sätt kan de tre väljas om det ska vara tre tjejer och Lisa måste vara med?</li></ol>",
-    "s": "<div class=\"facit-v2\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2\"><p>Lisa är redan vald. Välj de två andra representanterna bland de 29 övriga eleverna.</p><div class=\"facit-matte\">\\[\\binom{29}2=406\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 406 sätt.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2\"><p>Uteslut Lisa och välj tre representanter bland de 29 andra eleverna.</p><div class=\"facit-matte\">\\[\\binom{29}3=3654\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 3654 sätt.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Välj två av de tjugo killarna och en av de tio tjejerna. Multiplicera de två antalen urval.</p><div class=\"facit-matte\">\\[\\binom{20}{2}\\cdot\\binom{10}{1}=190\\cdot10=1\\,900\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 1 900 sätt</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2\"><p>Lisa är redan vald. Välj två representanter till bland de nio andra tjejerna.</p><div class=\"facit-matte\">\\[\\binom92=36\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 36 sätt.</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ta med Lisa</p><p>Då återstår 2 personer att välja bland de 29 andra eleverna.</p><div class=\"facit-matte\">\\[\\binom{29}{2}=406\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 406 sätt.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna bort Lisa</p><p>Alla tre väljs bland de 29 andra eleverna.</p><div class=\"facit-matte\">\\[\\binom{29}{3}=3\\,654\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 654 sätt.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Välj killar och tjejer var för sig</p><div class=\"facit-matte\">\\[\\binom{20}{2}\\binom{10}{1}=190\\cdot10=1\\,900\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 900 sätt.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ta med Lisa</p><p>Då återstår 2 tjejer att välja bland de 9 andra.</p><div class=\"facit-matte\">\\[\\binom92=36\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 36 sätt.</p></div></div></div>",
     "id": "1.654",
     "miniräknare": true,
     "geogebra": false,
@@ -42369,7 +42369,7 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "På hur många sätt kan de tre väljas om Lisa måste vara med?",
         "t": "<p>I en klass finns 10 tjejer och 20 killar. Tre personer ska representera klassen. En av tjejerna heter Lisa.</p><p>På hur många sätt kan de tre väljas om Lisa måste vara med?</p>",
-        "s": "<div class=\"facit-v2\"><p>Lisa är redan vald. Välj de två andra representanterna bland de 29 övriga eleverna.</p><div class=\"facit-matte\">\\[\\binom{29}2=406\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 406 sätt.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ta med Lisa</p><p>Då återstår 2 personer att välja bland de 29 andra eleverna.</p><div class=\"facit-matte\">\\[\\binom{29}{2}=406\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 406 sätt.</p></div>",
         "ledtrad": "<p>Lisa är redan vald.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -42379,7 +42379,7 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "På hur många sätt kan de tre väljas om Lisa inte får vara med?",
         "t": "<p>I en klass finns 10 tjejer och 20 killar. Tre personer ska representera klassen. En av tjejerna heter Lisa.</p><p>På hur många sätt kan de tre väljas om Lisa inte får vara med?</p>",
-        "s": "<div class=\"facit-v2\"><p>Uteslut Lisa och välj tre representanter bland de 29 andra eleverna.</p><div class=\"facit-matte\">\\[\\binom{29}3=3654\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 3654 sätt.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna bort Lisa</p><p>Alla tre väljs bland de 29 andra eleverna.</p><div class=\"facit-matte\">\\[\\binom{29}{3}=3\\,654\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 654 sätt.</p></div>",
         "ledtrad": "<p>Bland hur många personer väljer man nu?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -42389,7 +42389,7 @@ window.BANKMATF1 = [
         "etikett": "c",
         "fraga": "På hur många sätt kan de tre väljas om det ska vara två killar och en tjej?",
         "t": "<p>I en klass finns 10 tjejer och 20 killar. Tre personer ska representera klassen. En av tjejerna heter Lisa.</p><p>På hur många sätt kan de tre väljas om det ska vara två killar och en tjej?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Välj två av de tjugo killarna och en av de tio tjejerna. Multiplicera de två antalen urval.</p><div class=\"facit-matte\">\\[\\binom{20}{2}\\cdot\\binom{10}{1}=190\\cdot10=1\\,900\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 1 900 sätt</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Välj killar och tjejer var för sig</p><div class=\"facit-matte\">\\[\\binom{20}{2}\\binom{10}{1}=190\\cdot10=1\\,900\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 900 sätt.</p></div>",
         "ledtrad": "<p>Välj killar och tjejer var för sig.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -42399,14 +42399,14 @@ window.BANKMATF1 = [
         "etikett": "d",
         "fraga": "På hur många sätt kan de tre väljas om det ska vara tre tjejer och Lisa måste vara med?",
         "t": "<p>I en klass finns 10 tjejer och 20 killar. Tre personer ska representera klassen. En av tjejerna heter Lisa.</p><p>På hur många sätt kan de tre väljas om det ska vara tre tjejer och Lisa måste vara med?</p>",
-        "s": "<div class=\"facit-v2\"><p>Lisa är redan vald. Välj två representanter till bland de nio andra tjejerna.</p><div class=\"facit-matte\">\\[\\binom92=36\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 36 sätt.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ta med Lisa</p><p>Då återstår 2 tjejer att välja bland de 9 andra.</p><div class=\"facit-matte\">\\[\\binom92=36\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 36 sätt.</p></div>",
         "ledtrad": "<p>Hur många tjejer återstår att välja bland?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>Ordningen spelar ingen roll, så antalet är \\(\\binom nk\\), där n är antalet att välja bland och k antalet som väljs. Om Lisa måste vara med väljer du bara de övriga två.</p>",
+    "ledtrad": "<p>Är någon redan vald? Bland hur många väljs de andra?</p>",
     "traningsniva": 2
   },
   {
@@ -42416,7 +42416,7 @@ window.BANKMATF1 = [
     "typ": "minst en ur varje grupp",
     "poang": "0/2/0",
     "t": "<p>Bland 12 lärare och 14 elever ska en grupp på 5 personer väljas. Gruppen ska innehålla minst en lärare och minst en elev.</p><p>På hur många sätt kan gruppen väljas?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Räkna alla femgrupper. De otillåtna består av enbart elever eller enbart lärare. Dessa två fall överlappar inte och kan subtraheras var för sig. Alla grupper:</p><div class=\"facit-matte\">\\[\\binom{26}{5}=65\\,780\\]</div><p>Bara elever:</p><div class=\"facit-matte\">\\[\\binom{14}{5}=2\\,002\\]</div><p>Bara lärare:</p><div class=\"facit-matte\">\\[\\binom{12}{5}=792\\]</div><div class=\"facit-matte\">\\[65\\,780-2\\,002-792=62\\,986\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 62 986 sätt</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla urval</p><div class=\"facit-matte\">\\[\\binom{26}{5}=65\\,780\\]</div></li><li><p class=\"facit-rubrik\">Räkna grupperna som bara har lärare eller bara elever</p><div class=\"facit-matte\">\\[\\text{Bara elever:}\\quad\\binom{14}{5}=2\\,002\\]</div><div class=\"facit-matte\">\\[\\text{Bara lärare:}\\quad\\binom{12}{5}=792\\]</div></li><li><p class=\"facit-rubrik\">Dra bort dem som inte är tillåtna</p><div class=\"facit-matte\">\\[65\\,780-2\\,002-792=62\\,986\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 62 986 sätt.</p></div>",
     "id": "1.655",
     "miniräknare": true,
     "geogebra": false,
@@ -42430,7 +42430,7 @@ window.BANKMATF1 = [
       "problemlösning"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Vilka grupper uppfyller inte villkoret? Dra bort dem från alla grupper.</p>",
+    "ledtrad": "<p>Vilka grupper uppfyller inte villkoret? Är de lättare att räkna?</p>",
     "traningsniva": 3
   },
   {
@@ -42440,7 +42440,7 @@ window.BANKMATF1 = [
     "typ": "dela in i grupper",
     "poang": "1/4/0",
     "t": "<p>En tränare har tio spelare.</p><ol type=\"a\"><li>På hur många sätt kan spelarna delas i en grupp med 4 och en grupp med 6?</li><li>På hur många sätt kan spelarna delas i två lag med fem i varje? Lagen har inga namn.</li><li>Spelarna ska bilda två lag med fem i varje. Lagen har inga namn. På hur många sätt kan lagen bildas om de två bästa spelarna ska vara i olika lag?</li></ol>",
-    "s": "<div class=\"facit-v2\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>När fyra är valda är gruppen med sex bestämd:</p><div class=\"facit-matte\">\\[\\binom{10}{4}=210\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 210 sätt</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>\\(\\binom{10}{5}=252\\) räknar varje indelning två gånger: att välja ABCDE ger samma indelning som att välja FGHIJ.</p><div class=\"facit-matte\">\\[\\dfrac{252}{2}=126\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 126 sätt</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2\"><p>Utgå från laget med den bästa spelaren. De fyra lagkamraterna väljs bland de åtta spelare som inte är de två bästa. Det andra laget bestäms då automatiskt, så varje indelning räknas en gång.</p><div class=\"facit-matte\">\\[\\binom84=70\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 70 sätt.</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kombinationer: ordningen spelar ingen roll</p><p>Välj de fyra till den ena gruppen. De sex andra bildar den andra gruppen.</p><div class=\"facit-matte\">\\[\\binom{10}{4}=210\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 210 sätt.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Välj spelarna till det ena laget</p><div class=\"facit-matte\">\\[\\binom{10}{5}=252\\]</div></li><li><p class=\"facit-rubrik\">Dividera med 2</p><p>Lagen har inga namn. Varje indelning räknas därför två gånger, en gång för vart och ett av de två lagen.</p><div class=\"facit-matte\">\\[\\frac{252}{2}=126\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 126 sätt.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utgå från laget med den bästa spelaren</p><p>Den näst bästa spelaren är i det andra laget. De 4 lagkamraterna väljs därför bland 8 spelare.</p><div class=\"facit-matte\">\\[\\binom84=70\\]</div><p>De andra bildar det andra laget, så varje indelning räknas en gång.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 70 sätt.</p></div></div></div>",
     "id": "1.657",
     "miniräknare": true,
     "geogebra": false,
@@ -42479,7 +42479,7 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "På hur många sätt kan spelarna delas i en grupp med 4 och en grupp med 6?",
         "t": "<p>En tränare har tio spelare.</p><p>På hur många sätt kan spelarna delas i en grupp med 4 och en grupp med 6?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>När fyra är valda är gruppen med sex bestämd:</p><div class=\"facit-matte\">\\[\\binom{10}{4}=210\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 210 sätt</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kombinationer: ordningen spelar ingen roll</p><p>Välj de fyra till den ena gruppen. De sex andra bildar den andra gruppen.</p><div class=\"facit-matte\">\\[\\binom{10}{4}=210\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 210 sätt.</p></div>",
         "ledtrad": "<p>När den ena gruppen är vald, är då den andra bestämd?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -42489,7 +42489,7 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "På hur många sätt kan spelarna delas i två lag med fem i varje? Lagen har inga namn.",
         "t": "<p>En tränare har tio spelare.</p><p>På hur många sätt kan spelarna delas i två lag med fem i varje? Lagen har inga namn.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>\\(\\binom{10}{5}=252\\) räknar varje indelning två gånger: att välja ABCDE ger samma indelning som att välja FGHIJ.</p><div class=\"facit-matte\">\\[\\dfrac{252}{2}=126\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 126 sätt</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Välj spelarna till det ena laget</p><div class=\"facit-matte\">\\[\\binom{10}{5}=252\\]</div></li><li><p class=\"facit-rubrik\">Dividera med 2</p><p>Lagen har inga namn. Varje indelning räknas därför två gånger, en gång för vart och ett av de två lagen.</p><div class=\"facit-matte\">\\[\\frac{252}{2}=126\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 126 sätt.</p></div>",
         "ledtrad": "<p>Om du väljer det ena laget, har du då samtidigt valt det andra? Räknas samma indelning flera gånger?</p>",
         "niva": "C",
         "poang": "0/2/0",
@@ -42499,14 +42499,14 @@ window.BANKMATF1 = [
         "etikett": "c",
         "fraga": "Spelarna ska bilda två lag med fem i varje. Lagen har inga namn. På hur många sätt kan lagen bildas om de två bästa spelarna ska vara i olika lag?",
         "t": "<p>En tränare har tio spelare.</p><p>Spelarna ska bilda två lag med fem i varje. Lagen har inga namn. På hur många sätt kan lagen bildas om de två bästa spelarna ska vara i olika lag?</p>",
-        "s": "<div class=\"facit-v2\"><p>Utgå från laget med den bästa spelaren. De fyra lagkamraterna väljs bland de åtta spelare som inte är de två bästa. Det andra laget bestäms då automatiskt, så varje indelning räknas en gång.</p><div class=\"facit-matte\">\\[\\binom84=70\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 70 sätt.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utgå från laget med den bästa spelaren</p><p>Den näst bästa spelaren är i det andra laget. De 4 lagkamraterna väljs därför bland 8 spelare.</p><div class=\"facit-matte\">\\[\\binom84=70\\]</div><p>De andra bildar det andra laget, så varje indelning räknas en gång.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 70 sätt.</p></div>",
         "ledtrad": "<p>Utgå från laget där den bästa spelaren finns. Vilka får inte väljas dit?</p>",
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 4
       }
     ],
-    "ledtrad": "<p>Fundera på om lagen kan skiljas åt.</p>",
+    "ledtrad": "<p>Om du väljer den ena gruppen, är då den andra bestämd? Kan du räkna samma indelning två gånger?</p>",
     "traningsniva": 4
   },
   {
@@ -42516,7 +42516,7 @@ window.BANKMATF1 = [
     "typ": "urval med två specifika personer",
     "poang": "2/1/0",
     "t": "<p>En förening har 15 medlemmar, bland dem Stina och Olle. En grupp med 5 medlemmar ska väljas.</p><ol type=\"a\"><li>På hur många sätt kan gruppen väljas om både Stina och Olle ska vara med?</li><li>På hur många sätt kan gruppen väljas om varken Stina eller Olle ska vara med?</li><li>På hur många sätt kan gruppen väljas om exakt en av Stina och Olle ska vara med?</li></ol>",
-    "s": "<div class=\"facit-v2\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2\"><p>Stina och Olle är redan valda. Välj tre medlemmar till bland de tretton andra.</p><div class=\"facit-matte\">\\[\\binom{13}3=286\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 286 sätt.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Uteslut Stina och Olle. Välj fem bland de tretton återstående medlemmarna.</p><div class=\"facit-matte\">\\[\\binom{13}{5}=1\\,287\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 1 287 sätt</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2\"><p>Välj antingen Stina eller Olle, på två sätt. Välj sedan fyra av de tretton andra medlemmarna.</p><div class=\"facit-matte\">\\[2\\binom{13}4=1430\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 1430 sätt.</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ta med Stina och Olle</p><p>Då återstår 3 medlemmar att välja bland de 13 andra.</p><div class=\"facit-matte\">\\[\\binom{13}{3}=286\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 286 sätt.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna bort Stina och Olle</p><p>Alla fem väljs bland de 13 andra medlemmarna.</p><div class=\"facit-matte\">\\[\\binom{13}{5}=1\\,287\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 287 sätt.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Välj vem av Stina och Olle som ska vara med</p><p>Det finns 2 val. Sedan återstår 4 medlemmar att välja bland de 13 andra.</p><div class=\"facit-matte\">\\[2\\cdot\\binom{13}{4}=2\\cdot715=1\\,430\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 430 sätt.</p></div></div></div>",
     "id": "1.659",
     "miniräknare": true,
     "geogebra": false,
@@ -42555,7 +42555,7 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "På hur många sätt kan gruppen väljas om både Stina och Olle ska vara med?",
         "t": "<p>En förening har 15 medlemmar, bland dem Stina och Olle. En grupp med 5 medlemmar ska väljas.</p><p>På hur många sätt kan gruppen väljas om både Stina och Olle ska vara med?</p>",
-        "s": "<div class=\"facit-v2\"><p>Stina och Olle är redan valda. Välj tre medlemmar till bland de tretton andra.</p><div class=\"facit-matte\">\\[\\binom{13}3=286\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 286 sätt.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ta med Stina och Olle</p><p>Då återstår 3 medlemmar att välja bland de 13 andra.</p><div class=\"facit-matte\">\\[\\binom{13}{3}=286\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 286 sätt.</p></div>",
         "ledtrad": "<p>Två platser är redan tagna.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -42565,7 +42565,7 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "På hur många sätt kan gruppen väljas om varken Stina eller Olle ska vara med?",
         "t": "<p>En förening har 15 medlemmar, bland dem Stina och Olle. En grupp med 5 medlemmar ska väljas.</p><p>På hur många sätt kan gruppen väljas om varken Stina eller Olle ska vara med?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Uteslut Stina och Olle. Välj fem bland de tretton återstående medlemmarna.</p><div class=\"facit-matte\">\\[\\binom{13}{5}=1\\,287\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 1 287 sätt</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna bort Stina och Olle</p><p>Alla fem väljs bland de 13 andra medlemmarna.</p><div class=\"facit-matte\">\\[\\binom{13}{5}=1\\,287\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 287 sätt.</p></div>",
         "ledtrad": "<p>Bland hur många väljer man?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -42575,14 +42575,14 @@ window.BANKMATF1 = [
         "etikett": "c",
         "fraga": "På hur många sätt kan gruppen väljas om exakt en av Stina och Olle ska vara med?",
         "t": "<p>En förening har 15 medlemmar, bland dem Stina och Olle. En grupp med 5 medlemmar ska väljas.</p><p>På hur många sätt kan gruppen väljas om exakt en av Stina och Olle ska vara med?</p>",
-        "s": "<div class=\"facit-v2\"><p>Välj antingen Stina eller Olle, på två sätt. Välj sedan fyra av de tretton andra medlemmarna.</p><div class=\"facit-matte\">\\[2\\binom{13}4=1430\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 1430 sätt.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Välj vem av Stina och Olle som ska vara med</p><p>Det finns 2 val. Sedan återstår 4 medlemmar att välja bland de 13 andra.</p><div class=\"facit-matte\">\\[2\\cdot\\binom{13}{4}=2\\cdot715=1\\,430\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 430 sätt.</p></div>",
         "ledtrad": "<p>Vem av dem är med? Hur många platser återstår?</p>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Ordningen spelar ingen roll, så antalet är \\(\\binom nk\\), där n är antalet att välja bland och k antalet som väljs. Om Stina och Olle ska vara med väljer du bara de övriga tre.</p>",
+    "ledtrad": "<p>Är någon av Stina och Olle redan vald? Bland hur många väljs de andra?</p>",
     "traningsniva": 3
   },
   {
@@ -42592,7 +42592,7 @@ window.BANKMATF1 = [
     "typ": "lotto med rätta och felaktiga nummer",
     "poang": "2/2/0",
     "t": "<p>På Lotto väljer man 7 nummer av 35. Sedan dras 7 vinstnummer.</p><ol type=\"a\"><li>Hur många olika lottorader finns det?</li><li>Hur många rader har exakt 6 rätt?</li><li>Hur många rader har 0 rätt?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>En lottorad är ett oordnat urval av sju olika nummer bland trettiofem.</p><div class=\"facit-matte\">\\[\\binom{35}{7}=6\\,724\\,520\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 6 724 520 rader</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Exakt sex rätt kräver sex av de sju vinstnumren och ett av de tjugoåtta övriga. 6 av de 7 vinstnumren och 1 av de 28 andra:</p><div class=\"facit-matte\">\\[\\binom76\\cdot\\binom{28}{1}=7\\cdot28=196\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 196 rader</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Alla sju nummer måste väljas bland de tjugoåtta som inte är vinstnummer. Alla 7 nummer väljs bland de 28 som inte dras:</p><div class=\"facit-matte\">\\[\\binom{28}{7}=1\\,184\\,040\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 1 184 040 rader</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kombinationer: ordningen spelar ingen roll</p><div class=\"facit-matte\">\\[\\binom{35}{7}=6\\,724\\,520\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 724 520 rader.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Välj vinstnummer och andra nummer var för sig</p><p>Raden har 6 av de 7 vinstnumren och 1 av de \\(35-7=28\\) andra.</p><div class=\"facit-matte\">\\[\\binom76\\binom{28}{1}=7\\cdot28=196\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 196 rader.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Välj bara bland numren som inte är vinstnummer</p><p>De är \\(35-7=28\\) stycken.</p><div class=\"facit-matte\">\\[\\binom{28}{7}=1\\,184\\,040\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 184 040 rader.</p></div></div></div>",
     "id": "1.660",
     "miniräknare": true,
     "geogebra": false,
@@ -42631,7 +42631,7 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "Hur många olika lottorader finns det?",
         "t": "<p>På Lotto väljer man 7 nummer av 35. Sedan dras 7 vinstnummer.</p><p>Hur många olika lottorader finns det?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>En lottorad är ett oordnat urval av sju olika nummer bland trettiofem.</p><div class=\"facit-matte\">\\[\\binom{35}{7}=6\\,724\\,520\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 6 724 520 rader</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kombinationer: ordningen spelar ingen roll</p><div class=\"facit-matte\">\\[\\binom{35}{7}=6\\,724\\,520\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 724 520 rader.</p></div>",
         "ledtrad": "<p>Ordningen spelar ingen roll.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -42641,7 +42641,7 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "Hur många rader har exakt 6 rätt?",
         "t": "<p>På Lotto väljer man 7 nummer av 35. Sedan dras 7 vinstnummer.</p><p>Hur många rader har exakt 6 rätt?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Exakt sex rätt kräver sex av de sju vinstnumren och ett av de tjugoåtta övriga. 6 av de 7 vinstnumren och 1 av de 28 andra:</p><div class=\"facit-matte\">\\[\\binom76\\cdot\\binom{28}{1}=7\\cdot28=196\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 196 rader</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Välj vinstnummer och andra nummer var för sig</p><p>Raden har 6 av de 7 vinstnumren och 1 av de \\(35-7=28\\) andra.</p><div class=\"facit-matte\">\\[\\binom76\\binom{28}{1}=7\\cdot28=196\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 196 rader.</p></div>",
         "ledtrad": "<p>Hur många av numren ska vara vinstnummer och hur många ska vara felaktiga?</p>",
         "niva": "C",
         "poang": "1/1/0",
@@ -42651,14 +42651,14 @@ window.BANKMATF1 = [
         "etikett": "c",
         "fraga": "Hur många rader har 0 rätt?",
         "t": "<p>På Lotto väljer man 7 nummer av 35. Sedan dras 7 vinstnummer.</p><p>Hur många rader har 0 rätt?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Alla sju nummer måste väljas bland de tjugoåtta som inte är vinstnummer. Alla 7 nummer väljs bland de 28 som inte dras:</p><div class=\"facit-matte\">\\[\\binom{28}{7}=1\\,184\\,040\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 1 184 040 rader</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Välj bara bland numren som inte är vinstnummer</p><p>De är \\(35-7=28\\) stycken.</p><div class=\"facit-matte\">\\[\\binom{28}{7}=1\\,184\\,040\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 184 040 rader.</p></div>",
         "ledtrad": "<p>Bland vilka nummer väljs alla sju?</p>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Dela upp numren i vinstnummer och övriga.</p>",
+    "ledtrad": "<p>Hur många av numren på raden ska vara vinstnummer? Hur många ska inte vara det?</p>",
     "traningsniva": 3
   },
   {
@@ -42668,7 +42668,7 @@ window.BANKMATF1 = [
     "typ": "stryktips med rätta och felaktiga tecken",
     "poang": "1/4/0",
     "t": "<p>På Stryktipset tippar man 13 matcher med 1, X eller 2.</p><ol type=\"a\"><li>Hur många olika rader finns det?</li><li>Hur många rader har exakt 12 rätt?</li><li>Hur många rader har 0 rätt?</li><li>Hur många rader har exakt 9 rätt?</li></ol>",
-    "s": "<div class=\"facit-v2\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Varje match har tre möjliga tecken. För en fullständig rad görs tretton val.</p><div class=\"facit-matte\">\\[3^{13}=1\\,594\\,323\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 1 594 323 rader</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2\"><p>Välj vilken av de tretton matcherna som är fel. På den matchen finns två felaktiga tecken.</p><div class=\"facit-matte\">\\[13\\cdot2=26\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 26 sätt.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2\"><p>Varje match ska ha ett av sina två felaktiga tecken. Multiplicera antalet val för de tretton matcherna.</p><div class=\"facit-matte\">\\[2^{13}=8192\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 8192 sätt.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2\"><p>Välj vilka nio matcher som är rätt. På var och en av de fyra andra matcherna finns två felaktiga tecken.</p><div class=\"facit-matte\">\\[\\binom{13}9\\cdot2^4=715\\cdot16=11440\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 11440 sätt.</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><p>Varje match har 3 val.</p><div class=\"facit-matte\">\\[3^{13}=1\\,594\\,323\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 594 323 rader.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Välj matchen som är fel</p><p>Det finns 13 matcher att välja på, och den valda matchen kan vara fel på 2 sätt.</p><div class=\"facit-matte\">\\[13\\cdot2=26\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 26 rader.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><p>Varje match kan vara fel på 2 sätt.</p><div class=\"facit-matte\">\\[2^{13}=8\\,192\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 192 rader.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Välj matcherna som är rätt</p><div class=\"facit-matte\">\\[\\binom{13}{9}=715\\]</div></li><li><p class=\"facit-rubrik\">De andra matcherna är fel</p><p>Var och en av de 4 andra matcherna kan vara fel på 2 sätt.</p><div class=\"facit-matte\">\\[2^4=16\\]</div></li><li><p class=\"facit-rubrik\">Multiplikationsprincipen: varje val kan kombineras med de andra</p><div class=\"facit-matte\">\\[715\\cdot16=11\\,440\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 11 440 rader.</p></div></div></div>",
     "id": "1.661",
     "miniräknare": true,
     "geogebra": false,
@@ -42711,7 +42711,7 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "Hur många olika rader finns det?",
         "t": "<p>På Stryktipset tippar man 13 matcher med 1, X eller 2.</p><p>Hur många olika rader finns det?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Varje match har tre möjliga tecken. För en fullständig rad görs tretton val.</p><div class=\"facit-matte\">\\[3^{13}=1\\,594\\,323\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 1 594 323 rader</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><p>Varje match har 3 val.</p><div class=\"facit-matte\">\\[3^{13}=1\\,594\\,323\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 594 323 rader.</p></div>",
         "ledtrad": "<p>Hur många val finns för varje match?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -42721,7 +42721,7 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "Hur många rader har exakt 12 rätt?",
         "t": "<p>På Stryktipset tippar man 13 matcher med 1, X eller 2.</p><p>Hur många rader har exakt 12 rätt?</p>",
-        "s": "<div class=\"facit-v2\"><p>Välj vilken av de tretton matcherna som är fel. På den matchen finns två felaktiga tecken.</p><div class=\"facit-matte\">\\[13\\cdot2=26\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 26 sätt.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Välj matchen som är fel</p><p>Det finns 13 matcher att välja på, och den valda matchen kan vara fel på 2 sätt.</p><div class=\"facit-matte\">\\[13\\cdot2=26\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 26 rader.</p></div>",
         "ledtrad": "<p>Vilken match är fel, och på hur många sätt kan den vara fel?</p>",
         "niva": "C",
         "poang": "0/1/0",
@@ -42731,7 +42731,7 @@ window.BANKMATF1 = [
         "etikett": "c",
         "fraga": "Hur många rader har 0 rätt?",
         "t": "<p>På Stryktipset tippar man 13 matcher med 1, X eller 2.</p><p>Hur många rader har 0 rätt?</p>",
-        "s": "<div class=\"facit-v2\"><p>Varje match ska ha ett av sina två felaktiga tecken. Multiplicera antalet val för de tretton matcherna.</p><div class=\"facit-matte\">\\[2^{13}=8192\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 8192 sätt.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><p>Varje match kan vara fel på 2 sätt.</p><div class=\"facit-matte\">\\[2^{13}=8\\,192\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 192 rader.</p></div>",
         "ledtrad": "<p>Hur många felaktiga tecken finns det för varje match?</p>",
         "niva": "C",
         "poang": "0/1/0",
@@ -42741,14 +42741,14 @@ window.BANKMATF1 = [
         "etikett": "d",
         "fraga": "Hur många rader har exakt 9 rätt?",
         "t": "<p>På Stryktipset tippar man 13 matcher med 1, X eller 2.</p><p>Hur många rader har exakt 9 rätt?</p>",
-        "s": "<div class=\"facit-v2\"><p>Välj vilka nio matcher som är rätt. På var och en av de fyra andra matcherna finns två felaktiga tecken.</p><div class=\"facit-matte\">\\[\\binom{13}9\\cdot2^4=715\\cdot16=11440\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 11440 sätt.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Välj matcherna som är rätt</p><div class=\"facit-matte\">\\[\\binom{13}{9}=715\\]</div></li><li><p class=\"facit-rubrik\">De andra matcherna är fel</p><p>Var och en av de 4 andra matcherna kan vara fel på 2 sätt.</p><div class=\"facit-matte\">\\[2^4=16\\]</div></li><li><p class=\"facit-rubrik\">Multiplikationsprincipen: varje val kan kombineras med de andra</p><div class=\"facit-matte\">\\[715\\cdot16=11\\,440\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 11 440 rader.</p></div>",
         "ledtrad": "<p>Välj först vilka matcher som är rätt. På hur många sätt kan de andra vara fel?</p>",
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 4
       }
     ],
-    "ledtrad": "<p>Varje match har ett rätt och två felaktiga tecken.</p>",
+    "ledtrad": "<p>Hur många val finns för varje match? Hur många av dem är fel?</p>",
     "traningsniva": 4
   },
   {
@@ -51413,7 +51413,7 @@ window.BANKMATF1 = [
     "typ": "välja metod för en grupp utan roller",
     "t": "<p>Tre av sex elever ska väljas till en arbetsgrupp. Ingen får en särskild roll, och ordningen saknar betydelse. Vilket uttryck räknar antalet grupper?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2\"><p>Vi väljer vilka tre elever som ska vara med. Samma grupp ska räknas en gång oavsett i vilken ordning eleverna väljs. Därför används en kombination.</p><div class=\"facit-matte\">\\[\\binom63=20\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> Uttrycket \\(\\binom63\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kombinationer: ordningen spelar ingen roll</p><p>Samma grupp ska bara räknas en gång.</p><div class=\"facit-matte\">\\[\\binom63=20\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Uttrycket \\(\\binom63\\).</p></div>",
     "ledtrad": "<p>Skulle samma tre elever bli en ny grupp om de valdes i en annan ordning?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
@@ -51460,8 +51460,8 @@ window.BANKMATF1 = [
     "typ": "välja metod för olika roller",
     "t": "<p>Bland sex elever ska en ordförande, en sekreterare och en kassör utses. Wilma får bara en roll. Vilket uttryck räknar antalet sätt att fördela rollerna?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2\"><p>Rollerna är olika. Det finns sex val till den första rollen, fem till nästa och fyra till den sista. Att byta roller mellan två elever ger ett annat resultat.</p><div class=\"facit-matte\">\\[6\\cdot5\\cdot4=120\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> Uttrycket \\(6\\cdot5\\cdot4\\).</p></div>",
-    "ledtrad": "<p>Är det samma resultat om ordföranden och kassören byter roller?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Permutationer: ordningen spelar roll</p><p>Rollerna är olika. Den första rollen har 6 val, nästa 5 och den sista 4.</p><div class=\"facit-matte\">\\[6\\cdot5\\cdot4=120\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Uttrycket \\(6\\cdot5\\cdot4\\).</p></div>",
+    "ledtrad": "<p>Blir det samma resultat om ordföranden och kassören byter roller?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "formaga": [
@@ -51506,8 +51506,8 @@ window.BANKMATF1 = [
     "poang": "1/0/0",
     "typ": "hitta dubbelräknade par",
     "t": "<p>Två av eleverna A, B, C och D ska väljas till ett par utan olika roller. Leo skriver AB, BA, AC, CA, AD, DA, BC, CB, BD, DB, CD och DC. Hur många olika par finns egentligen?</p>",
-    "s": "<div class=\"facit-v2\"><p>AB och BA är samma par. Varje par har räknats två gånger. De olika paren är AB, AC, AD, BC, BD och CD.</p><div class=\"facit-matte\">\\[\\frac{12}{2}=6\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 6 par.</p></div>",
-    "ledtrad": "<p>Jämför AB med BA när eleverna inte har olika roller.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje par har räknats två gånger</p><p>AB och BA är samma par, eftersom eleverna inte har olika roller.</p><div class=\"facit-matte\">\\[\\frac{12}{2}=6\\]</div><p>Paren är AB, AC, AD, BC, BD och CD.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 par.</p></div>",
+    "ledtrad": "<p>Är AB och BA olika par när eleverna inte har olika roller?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "formaga": [
@@ -51678,7 +51678,7 @@ window.BANKMATF1 = [
     "poang": "1/0/0",
     "typ": "urval med en bestämd person",
     "t": "<p>Tre av fem elever ska väljas till en grupp utan olika roller. Alva måste vara med. Hur många olika grupper kan bildas?</p>",
-    "s": "<div class=\"facit-v2\"><p>Alva fyller redan en plats. Välj de två andra eleverna bland de fyra återstående. Att välja tre bland alla fem skulle även räkna grupper utan Alva.</p><div class=\"facit-matte\">\\[\\binom42=6\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 6 grupper.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ta med Alva</p><p>Då återstår 2 elever att välja bland de 4 andra.</p></li><li><p class=\"facit-rubrik\">Kombinationer: ordningen spelar ingen roll</p><div class=\"facit-matte\">\\[\\binom42=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 grupper.</p></div>",
     "ledtrad": "<p>Hur många platser återstår när Alva redan är vald?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,

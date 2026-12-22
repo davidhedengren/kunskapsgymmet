@@ -4766,7 +4766,7 @@ window.BANK2 = [
     "typ": "beräkna fjäderkraft med Hookes lag, ur text, sökt kraft",
     "poang": "(2/0/0)",
     "t": "<p>En fjäder med fjäderkonstanten 180 N/m dras ut 6,0 cm. Hur stor är fjäderkraften?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 280\" width=\"480\" height=\"280\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Fjäder och massa; förlängning från referensläge\" style=\"max-width:100%;height:auto\"><title>Fjäder och massa; förlängning från referensläge</title><rect width=\"480\" height=\"280\" fill=\"white\"/><line x1=\"60.000\" y1=\"65.000\" x2=\"60.000\" y2=\"205.000\" stroke=\"#223047\" stroke-width=\"2\"/><line x1=\"50.000\" y1=\"205.000\" x2=\"440.000\" y2=\"205.000\" stroke=\"#7b8797\" stroke-width=\"2\"/><polyline points=\"60.000,170.000 75.000,170.000 75.000,177.000 82.750,163.000 90.500,177.000 98.250,163.000 106.000,177.000 113.750,163.000 121.500,177.000 129.250,163.000 137.000,177.000 144.750,163.000 152.500,177.000 160.250,163.000 168.000,177.000 175.750,163.000 183.500,177.000 191.250,163.000 199.000,177.000 206.750,163.000 214.500,177.000 222.250,163.000 230.000,177.000 230.000,170.000 245.000,170.000\" fill=\"none\" stroke=\"#223047\" stroke-width=\"2\"/><rect x=\"245\" y=\"145\" width=\"60\" height=\"60\" rx=\"3\" fill=\"#eaf2f8\" stroke=\"#223047\" stroke-width=\"2\"/><text x=\"275.00\" y=\"180.00\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#223047\" text-anchor=\"middle\">m</text><text x=\"153.00\" y=\"148.00\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#223047\" text-anchor=\"middle\">k</text><line x1=\"225.000\" y1=\"120.000\" x2=\"225.000\" y2=\"225.000\" stroke=\"#7b8797\" stroke-width=\"1\" stroke-dasharray=\"5 5\"/><line x1=\"225.000\" y1=\"240.000\" x2=\"275.000\" y2=\"240.000\" stroke=\"#7b8797\" stroke-width=\"1.2\"/><line x1=\"225.000\" y1=\"245.000\" x2=\"225.000\" y2=\"235.000\" stroke=\"#7b8797\" stroke-width=\"1.2\"/><line x1=\"275.000\" y1=\"245.000\" x2=\"275.000\" y2=\"235.000\" stroke=\"#7b8797\" stroke-width=\"1.2\"/><text x=\"250.00\" y=\"230.00\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#223047\" text-anchor=\"middle\">x</text><text x=\"225.00\" y=\"103.00\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#7b8797\" text-anchor=\"middle\">x = 0</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Använd Hookes lag och skriv förlängningen i meter.</p></li><li><div class=\"facit-matte\">\\[x=6{,}0\\ \\mathrm{cm}=0{,}060\\ \\mathrm m\\]\\[F=kx=180\\cdot0{,}060=10{,}8\\ \\mathrm N\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fjäderkraften är \\(10{,}8\\ \\mathrm N\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hookes lag: \\(F=kx\\)</p><p>Förlängningen är 6,0 cm = 0,060 m.</p><div class=\"facit-matte\">\\[F=180\\cdot0{,}060=10{,}8\\ \\mathrm{N}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fjäderkraften är cirka 11 N.</p></div>",
     "familj": "Hookes lag och fjäderkonstant",
     "formaga": [
       "procedur"
@@ -4784,7 +4784,7 @@ window.BANK2 = [
       "Hookes lag, fjäderenergi och kopplingar"
     ],
     "familjNyckelFöreHierarki": "fjadrar__fjadrar_hookes_lag_energi_och_kopplingar",
-    "ledtrad": "<p>Använd Hookes lag och skriv förlängningen i meter. Identifiera om uppgiften handlar om kraft, förlängning eller energi.</p>",
+    "ledtrad": "<p>Vilken lag beskriver sambandet mellan fjäderkraft och förlängning? Vilken enhet ska förlängningen ha?</p>",
     "traningsniva": 1
   },
   {
@@ -4828,7 +4828,7 @@ window.BANK2 = [
     "typ": "bestämma fjäderkonstant ur en hängande massas jämviktsläge, ur diagram, sökt fjäderkonstant",
     "poang": "(2/0/0)",
     "t": "<p>En vikt med massan 0,40 kg förlänger en vertikal fjäder 3,2 cm när den hänger stilla. Bestäm fjäderkonstanten.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 280\" width=\"480\" height=\"280\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Fjäder och massa; förlängning från referensläge\" style=\"max-width:100%;height:auto\"><title>Fjäder och massa; förlängning från referensläge</title><rect width=\"480\" height=\"280\" fill=\"white\"/><line x1=\"170.000\" y1=\"40.000\" x2=\"310.000\" y2=\"40.000\" stroke=\"#223047\" stroke-width=\"2\"/><polyline points=\"240.000,40.000 240.000,55.000 247.000,55.000 233.000,59.500 247.000,64.000 233.000,68.500 247.000,73.000 233.000,77.500 247.000,82.000 233.000,86.500 247.000,91.000 233.000,95.500 247.000,100.000 233.000,104.500 247.000,109.000 233.000,113.500 247.000,118.000 233.000,122.500 247.000,127.000 233.000,131.500 247.000,136.000 233.000,140.500 247.000,145.000 240.000,145.000 240.000,160.000\" fill=\"none\" stroke=\"#223047\" stroke-width=\"2\"/><rect x=\"215\" y=\"160\" width=\"50\" height=\"40\" rx=\"3\" fill=\"#eaf2f8\" stroke=\"#223047\" stroke-width=\"2\"/><text x=\"240.00\" y=\"185.00\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#223047\" text-anchor=\"middle\">m</text><text x=\"278.00\" y=\"104.00\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#223047\" text-anchor=\"middle\">k</text><line x1=\"285.000\" y1=\"100.000\" x2=\"370.000\" y2=\"100.000\" stroke=\"#7b8797\" stroke-width=\"1\" stroke-dasharray=\"5 5\"/><line x1=\"330.000\" y1=\"100.000\" x2=\"330.000\" y2=\"160.000\" stroke=\"#7b8797\" stroke-width=\"1.2\"/><line x1=\"325.000\" y1=\"100.000\" x2=\"335.000\" y2=\"100.000\" stroke=\"#7b8797\" stroke-width=\"1.2\"/><line x1=\"325.000\" y1=\"160.000\" x2=\"335.000\" y2=\"160.000\" stroke=\"#7b8797\" stroke-width=\"1.2\"/><text x=\"354.00\" y=\"130.00\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#223047\" text-anchor=\"middle\">x</text><text x=\"368.00\" y=\"90.00\" font-family=\"Arial, sans-serif\" font-size=\"13\" fill=\"#7b8797\" text-anchor=\"middle\">x = 0</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Massan är i jämvikt, så fjäderkraften balanserar tyngdkraften.</p></li><li><div class=\"facit-matte\">\\[F_{\\mathrm f}=F_g\\quad\\Longrightarrow\\quad kx=mg\\]\\[x=3{,}2\\ \\mathrm{cm}=0{,}032\\ \\mathrm m\\]\\[k=\\frac{mg}{x}=\\frac{0{,}40\\cdot9{,}82}{0{,}032}=122{,}8\\ \\mathrm{N/m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fjäderkonstanten är ungefär \\(123\\ \\mathrm{N/m}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vikten hänger stilla: \\(kx=mg\\)</p><p>Förlängningen är 3,2 cm = 0,032 m.</p><div class=\"facit-matte\">\\[k=\\frac{mg}{x}\\]</div><div class=\"facit-matte\">\\[k=\\frac{0{,}40\\cdot9{,}82}{0{,}032}\\approx123\\ \\mathrm{N/m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fjäderkonstanten är cirka 120 N/m.</p></div>",
     "familj": "Hookes lag och fjäderkonstant",
     "formaga": [
       "procedur"
@@ -4846,7 +4846,7 @@ window.BANK2 = [
       "Hookes lag, fjäderenergi och kopplingar"
     ],
     "familjNyckelFöreHierarki": "fjadrar__fjadrar_hookes_lag_energi_och_kopplingar",
-    "ledtrad": "<p>Massan är i jämvikt, så fjäderkraften balanserar tyngdkraften.</p>",
+    "ledtrad": "<p>Vikten hänger stilla. Vad vet du då om de två krafterna på den?</p>",
     "traningsniva": 2
   },
   {
@@ -4859,7 +4859,7 @@ window.BANK2 = [
     "typ": "bestämma massa ur fjäderkonstant och förlängning, ur text, sökt massa",
     "poang": "(2/0/0)",
     "t": "<p>En fjäder med k = 95 N/m förlängs 7,5 cm av en hängande last. Bestäm lastens massa.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 280\" width=\"480\" height=\"280\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Fjäder och massa; förlängning från referensläge\" style=\"max-width:100%;height:auto\"><title>Fjäder och massa; förlängning från referensläge</title><rect width=\"480\" height=\"280\" fill=\"white\"/><line x1=\"170.000\" y1=\"40.000\" x2=\"310.000\" y2=\"40.000\" stroke=\"#223047\" stroke-width=\"2\"/><polyline points=\"240.000,40.000 240.000,55.000 247.000,55.000 233.000,59.500 247.000,64.000 233.000,68.500 247.000,73.000 233.000,77.500 247.000,82.000 233.000,86.500 247.000,91.000 233.000,95.500 247.000,100.000 233.000,104.500 247.000,109.000 233.000,113.500 247.000,118.000 233.000,122.500 247.000,127.000 233.000,131.500 247.000,136.000 233.000,140.500 247.000,145.000 240.000,145.000 240.000,160.000\" fill=\"none\" stroke=\"#223047\" stroke-width=\"2\"/><rect x=\"215\" y=\"160\" width=\"50\" height=\"40\" rx=\"3\" fill=\"#eaf2f8\" stroke=\"#223047\" stroke-width=\"2\"/><text x=\"240.00\" y=\"185.00\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#223047\" text-anchor=\"middle\">m</text><text x=\"278.00\" y=\"104.00\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#223047\" text-anchor=\"middle\">k</text><line x1=\"285.000\" y1=\"100.000\" x2=\"370.000\" y2=\"100.000\" stroke=\"#7b8797\" stroke-width=\"1\" stroke-dasharray=\"5 5\"/><line x1=\"330.000\" y1=\"100.000\" x2=\"330.000\" y2=\"160.000\" stroke=\"#7b8797\" stroke-width=\"1.2\"/><line x1=\"325.000\" y1=\"100.000\" x2=\"335.000\" y2=\"100.000\" stroke=\"#7b8797\" stroke-width=\"1.2\"/><line x1=\"325.000\" y1=\"160.000\" x2=\"335.000\" y2=\"160.000\" stroke=\"#7b8797\" stroke-width=\"1.2\"/><text x=\"354.00\" y=\"130.00\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#223047\" text-anchor=\"middle\">x</text><text x=\"368.00\" y=\"90.00\" font-family=\"Arial, sans-serif\" font-size=\"13\" fill=\"#7b8797\" text-anchor=\"middle\">x = 0</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Lasten hänger stilla, så fjäderkraft och tyngdkraft är lika stora.</p></li><li><div class=\"facit-matte\">\\[kx=mg\\quad\\Longrightarrow\\quad m=\\frac{kx}{g}\\]\\[m=\\frac{95\\cdot0{,}075}{9{,}82}=0{,}726\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lastens massa är ungefär \\(0{,}73\\ \\mathrm{kg}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lasten hänger stilla: \\(mg=kx\\)</p><p>Förlängningen är 7,5 cm = 0,075 m.</p><div class=\"facit-matte\">\\[m=\\frac{kx}{g}\\]</div><div class=\"facit-matte\">\\[m=\\frac{95\\cdot0{,}075}{9{,}82}\\approx0{,}73\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lastens massa är cirka 0,73 kg.</p></div>",
     "familj": "Hookes lag och fjäderkonstant",
     "formaga": [
       "procedur"
@@ -4877,7 +4877,7 @@ window.BANK2 = [
       "Hookes lag, fjäderenergi och kopplingar"
     ],
     "familjNyckelFöreHierarki": "fjadrar__fjadrar_hookes_lag_energi_och_kopplingar",
-    "ledtrad": "<p>Lasten hänger stilla, så fjäderkraft och tyngdkraft är lika stora.</p>",
+    "ledtrad": "<p>Lasten hänger stilla. Vad vet du då om de två krafterna på den?</p>",
     "traningsniva": 2
   },
   {
@@ -4890,7 +4890,7 @@ window.BANK2 = [
     "typ": "beräkna lagrad energi i en hoptryckt fjäder, ur text, sökt energi",
     "poang": "(2/0/0)",
     "t": "<p>En fjäder med k = 250 N/m trycks ihop 0,12 m. Hur mycket energi lagras i fjädern?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 280\" width=\"480\" height=\"280\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Fjäder och massa; förlängning från referensläge\" style=\"max-width:100%;height:auto\"><title>Fjäder och massa; förlängning från referensläge</title><rect width=\"480\" height=\"280\" fill=\"white\"/><line x1=\"60.000\" y1=\"65.000\" x2=\"60.000\" y2=\"205.000\" stroke=\"#223047\" stroke-width=\"2\"/><line x1=\"50.000\" y1=\"205.000\" x2=\"440.000\" y2=\"205.000\" stroke=\"#7b8797\" stroke-width=\"2\"/><polyline points=\"60.000,170.000 75.000,170.000 75.000,177.000 82.750,163.000 90.500,177.000 98.250,163.000 106.000,177.000 113.750,163.000 121.500,177.000 129.250,163.000 137.000,177.000 144.750,163.000 152.500,177.000 160.250,163.000 168.000,177.000 175.750,163.000 183.500,177.000 191.250,163.000 199.000,177.000 206.750,163.000 214.500,177.000 222.250,163.000 230.000,177.000 230.000,170.000 245.000,170.000\" fill=\"none\" stroke=\"#223047\" stroke-width=\"2\"/><rect x=\"245\" y=\"145\" width=\"60\" height=\"60\" rx=\"3\" fill=\"#eaf2f8\" stroke=\"#223047\" stroke-width=\"2\"/><text x=\"275.00\" y=\"180.00\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#223047\" text-anchor=\"middle\">m</text><text x=\"153.00\" y=\"148.00\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#223047\" text-anchor=\"middle\">k</text><line x1=\"335.000\" y1=\"120.000\" x2=\"335.000\" y2=\"225.000\" stroke=\"#7b8797\" stroke-width=\"1\" stroke-dasharray=\"5 5\"/><line x1=\"335.000\" y1=\"240.000\" x2=\"275.000\" y2=\"240.000\" stroke=\"#7b8797\" stroke-width=\"1.2\"/><line x1=\"335.000\" y1=\"245.000\" x2=\"335.000\" y2=\"235.000\" stroke=\"#7b8797\" stroke-width=\"1.2\"/><line x1=\"275.000\" y1=\"245.000\" x2=\"275.000\" y2=\"235.000\" stroke=\"#7b8797\" stroke-width=\"1.2\"/><text x=\"305.00\" y=\"230.00\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#223047\" text-anchor=\"middle\">x</text><text x=\"335.00\" y=\"103.00\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#7b8797\" text-anchor=\"middle\">x = 0</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Den elastiska energin i en ideal fjäder är \\(kx^2/2\\).</p></li><li><div class=\"facit-matte\">\\[E_{\\mathrm f}=\\frac{kx^2}{2}=\\frac{250\\cdot0{,}12^2}{2}=1{,}80\\ \\mathrm J\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fjädern lagrar \\(1{,}8\\ \\mathrm J\\).</p><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\">Eftersom energin är proportionell mot \\(x^2\\) ger dubbla hoptryckningen fyra gånger så stor energi.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin i en fjäder: \\(E=\\dfrac{kx^2}{2}\\)</p><div class=\"facit-matte\">\\[E=\\frac{250\\cdot0{,}12^2}{2}=1{,}8\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fjädern lagrar energin 1,8 J.</p></div>",
     "familj": "Fjäderenergi",
     "formaga": [
       "procedur"
@@ -4908,7 +4908,7 @@ window.BANK2 = [
       "Hookes lag, fjäderenergi och kopplingar"
     ],
     "familjNyckelFöreHierarki": "fjadrar__fjadrar_hookes_lag_energi_och_kopplingar",
-    "ledtrad": "<p>Den elastiska energin i en ideal fjäder är \\(kx^2/2\\). Identifiera om uppgiften handlar om kraft, förlängning eller energi.</p>",
+    "ledtrad": "<p>Vilket samband ger energin i en fjäder när fjäderkonstanten och hoptryckningen är kända?</p>",
     "traningsniva": 1
   },
   {
@@ -4921,7 +4921,7 @@ window.BANK2 = [
     "typ": "jämföra fjäderkonstanter ur lutningen i ett kraft-förlängningsdiagram, ur diagram, sökt jämförelse",
     "poang": "(2/0/0)",
     "t": "<p>Diagrammet visar F som funktion av x för två fjädrar. Vilken fjäder har störst fjäderkonstant? Motivera kort.</p><span class=\"fig smal\"><svg viewBox=\"10.529 5.239 248.102 163.820\" width=\"380\" height=\"251\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Kraft som funktion av förlängning för två fjädrar A och B.\" xmlns=\"http://www.w3.org/2000/svg\"><title>Kraft som funktion av förlängning för två fjädrar A och B.</title><g transform=\"translate(-1,-19)\"><line x1=\"40\" y1=\"160\" x2=\"241.4\" y2=\"160\" stroke=\"#2B2527\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"250,160 242,163.8 242,156.2\" fill=\"#2B2527\"/><line x1=\"40\" y1=\"160\" x2=\"40\" y2=\"40.6\" stroke=\"#2B2527\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"40,32 43.8,40 36.2,40\" fill=\"#2B2527\"/><text x=\"250\" y=\"179\" text-anchor=\"end\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"10\" font-weight=\"400\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">förlängning x</text><g transform=\"rotate(-90 26 96)\"><text x=\"26\" y=\"96\" text-anchor=\"middle\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"10\" font-weight=\"400\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">kraft F</text></g><line x1=\"40\" y1=\"160\" x2=\"226\" y2=\"48\" stroke=\"#B43123\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><text x=\"237\" y=\"52\" text-anchor=\"start\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"12\" font-weight=\"700\" fill=\"#B43123\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">A</text><line x1=\"40\" y1=\"160\" x2=\"226\" y2=\"102\" stroke=\"#2A5D9E\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><text x=\"237\" y=\"106\" text-anchor=\"start\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"12\" font-weight=\"700\" fill=\"#2A5D9E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">B</text></g></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">I ett diagram med \\(F\\) på y-axeln och \\(x\\) på x-axeln är lutningen fjäderkonstanten.</p></li><li><div class=\"facit-matte\">\\[F=kx\\quad\\Longrightarrow\\quad k=\\frac{\\Delta F}{\\Delta x}\\]</div></li><li><p>Linje A är brantare än linje B och har därför större lutning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fjäder A har störst fjäderkonstant och är alltså styvast.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fjäderkonstanten är linjens lutning: \\(k=\\dfrac{F}{x}\\)</p><p>Linje A är brantare än linje B. Samma förlängning kräver alltså en större kraft i fjäder A.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fjäder A har störst fjäderkonstant.</p></div>",
     "familj": "Hookes lag och fjäderkonstant",
     "formaga": [
       "begrepp",
@@ -4938,7 +4938,7 @@ window.BANK2 = [
       "Hookes lag, fjäderenergi och kopplingar"
     ],
     "familjNyckelFöreHierarki": "fjadrar__fjadrar_hookes_lag_energi_och_kopplingar",
-    "ledtrad": "<p>I ett diagram med \\(F\\) på y-axeln och \\(x\\) på x-axeln är lutningen fjäderkonstanten.</p>",
+    "ledtrad": "<p>Vilken storhet är linjens lutning när kraften står på y-axeln och förlängningen på x-axeln?</p>",
     "traningsniva": 1
   },
   {
@@ -4951,7 +4951,7 @@ window.BANK2 = [
     "typ": "ange riktningen på fjäderkraften när kroppen dragits ur jämviktsläget, ur diagram, sökt riktning",
     "poang": "(1/0/0)",
     "t": "<p>En kloss är dragen åt höger från fjäderns jämviktsläge. Åt vilket håll verkar fjäderkraften?</p><span class=\"fig bred\"><svg viewBox=\"0.000 5.971 298.600 144.684\" width=\"620\" height=\"300\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Kloss utdragen åt höger från fjäderns jämviktsläge.\" xmlns=\"http://www.w3.org/2000/svg\"><title>Kloss utdragen åt höger från fjäderns jämviktsläge.</title><g transform=\"translate(-6.4,-23.2)\"><line x1=\"30\" y1=\"56\" x2=\"30\" y2=\"136\" stroke=\"#2B2527\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"28.4\" y1=\"60\" x2=\"19.4\" y2=\"69\" stroke=\"#9A959C\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"28.4\" y1=\"74.4\" x2=\"19.4\" y2=\"83.4\" stroke=\"#9A959C\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"28.4\" y1=\"88.8\" x2=\"19.4\" y2=\"97.8\" stroke=\"#9A959C\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"28.4\" y1=\"103.2\" x2=\"19.4\" y2=\"112.2\" stroke=\"#9A959C\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"28.4\" y1=\"117.6\" x2=\"19.4\" y2=\"126.6\" stroke=\"#9A959C\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"28.4\" y1=\"132\" x2=\"19.4\" y2=\"141\" stroke=\"#9A959C\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><rect x=\"30\" y=\"136\" width=\"262\" height=\"6\" fill=\"#E6E8EC\"/><line x1=\"30\" y1=\"136\" x2=\"292\" y2=\"136\" stroke=\"#2B2527\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><path d=\"M 30 96 L 39 96 L 43.39 103.5 L 52.17 88.5 L 60.94 103.5 L 69.72 88.5 L 78.5 103.5 L 87.28 88.5 L 96.06 103.5 L 104.83 88.5 L 113.61 103.5 L 122.39 88.5 L 131.17 103.5 L 139.94 88.5 L 148.72 103.5 L 157.5 88.5 L 166.28 103.5 L 175.06 88.5 L 183.83 103.5 L 192.61 88.5 L 197 96 L 206 96\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"206\" y=\"79\" width=\"58\" height=\"34\" rx=\"4\" fill=\"#EDEEF1\" stroke=\"#2B2527\" stroke-width=\"2\"/><line x1=\"178\" y1=\"50\" x2=\"178\" y2=\"136\" stroke=\"#9A959C\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><text x=\"178\" y=\"44\" text-anchor=\"middle\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"10\" font-weight=\"400\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">jämviktsläge</text><line x1=\"178\" y1=\"154\" x2=\"235\" y2=\"154\" stroke=\"#9A959C\" stroke-width=\"1.2\"/><line x1=\"178\" y1=\"149\" x2=\"178\" y2=\"159\" stroke=\"#9A959C\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"235\" y1=\"149\" x2=\"235\" y2=\"159\" stroke=\"#9A959C\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"206.5\" y=\"168\" text-anchor=\"middle\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"12\" font-weight=\"600\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">x</text></g></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Fjäderkraften är återförande och pekar motsatt förskjutningen.</p></li><li><div class=\"facit-matte\">\\[F_x=-kx\\]</div></li><li><p>Klossen är förskjuten åt höger, alltså är kraftens riktning åt vänster, mot jämviktsläget.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fjäderkraften verkar åt vänster.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fjäderkraften är riktad mot jämviktsläget</p><p>Klossen är till höger om jämviktsläget. Fjädern drar den därför tillbaka åt vänster.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fjäderkraften verkar åt vänster.</p></div>",
     "familj": "Hookes lag och fjäderkonstant",
     "formaga": [
       "procedur"
@@ -4967,7 +4967,7 @@ window.BANK2 = [
       "Hookes lag, fjäderenergi och kopplingar"
     ],
     "familjNyckelFöreHierarki": "fjadrar__fjadrar_hookes_lag_energi_och_kopplingar",
-    "ledtrad": "<p>Fjäderkraften är återförande och pekar motsatt förskjutningen.</p>",
+    "ledtrad": "<p>Åt vilket håll vill fjädern röra klossen när den är utdragen?</p>",
     "traningsniva": 1
   },
   {
@@ -4980,7 +4980,7 @@ window.BANK2 = [
     "typ": "bestämma obelastad längd ur belastad längd kraft och fjäderkonstant, ur text, sökt längd",
     "poang": "(2/0/0)",
     "t": "<p>En fjäder är 18,4 cm lång när den belastas med 2,0 N. Fjäderkonstanten är 125 N/m. Bestäm fjäderns obelastade längd.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 280\" width=\"480\" height=\"280\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Fjäder och massa; förlängning från referensläge\" style=\"max-width:100%;height:auto\"><title>Fjäder och massa; förlängning från referensläge</title><rect width=\"480\" height=\"280\" fill=\"white\"/><line x1=\"170.000\" y1=\"40.000\" x2=\"310.000\" y2=\"40.000\" stroke=\"#223047\" stroke-width=\"2\"/><polyline points=\"240.000,40.000 240.000,55.000 247.000,55.000 233.000,59.500 247.000,64.000 233.000,68.500 247.000,73.000 233.000,77.500 247.000,82.000 233.000,86.500 247.000,91.000 233.000,95.500 247.000,100.000 233.000,104.500 247.000,109.000 233.000,113.500 247.000,118.000 233.000,122.500 247.000,127.000 233.000,131.500 247.000,136.000 233.000,140.500 247.000,145.000 240.000,145.000 240.000,160.000\" fill=\"none\" stroke=\"#223047\" stroke-width=\"2\"/><rect x=\"215\" y=\"160\" width=\"50\" height=\"40\" rx=\"3\" fill=\"#eaf2f8\" stroke=\"#223047\" stroke-width=\"2\"/><text x=\"240.00\" y=\"185.00\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#223047\" text-anchor=\"middle\">m</text><text x=\"278.00\" y=\"104.00\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#223047\" text-anchor=\"middle\">k</text><line x1=\"285.000\" y1=\"100.000\" x2=\"370.000\" y2=\"100.000\" stroke=\"#7b8797\" stroke-width=\"1\" stroke-dasharray=\"5 5\"/><line x1=\"330.000\" y1=\"100.000\" x2=\"330.000\" y2=\"160.000\" stroke=\"#7b8797\" stroke-width=\"1.2\"/><line x1=\"325.000\" y1=\"100.000\" x2=\"335.000\" y2=\"100.000\" stroke=\"#7b8797\" stroke-width=\"1.2\"/><line x1=\"325.000\" y1=\"160.000\" x2=\"335.000\" y2=\"160.000\" stroke=\"#7b8797\" stroke-width=\"1.2\"/><text x=\"354.00\" y=\"130.00\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#223047\" text-anchor=\"middle\">x</text><text x=\"368.00\" y=\"90.00\" font-family=\"Arial, sans-serif\" font-size=\"13\" fill=\"#7b8797\" text-anchor=\"middle\">x = 0</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Beräkna först förlängningen med Hookes lag.</p></li><li><div class=\"facit-matte\">\\[x=\\frac{F}{k}=\\frac{2{,}0}{125}=0{,}016\\ \\mathrm m=1{,}6\\ \\mathrm{cm}\\]</div></li><li><p>Den obelastade längden är den belastade längden minus förlängningen.</p></li><li><div class=\"facit-matte\">\\[L_0=18{,}4-1{,}6=16{,}8\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fjäderns obelastade längd är \\(16{,}8\\ \\mathrm{cm}\\).</p><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\">I Hookes lag används förlängningen, inte fjäderns hela längd.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hookes lag: \\(F=kx\\), lös ut \\(x\\)</p><div class=\"facit-matte\">\\[x=\\frac{F}{k}=\\frac{2{,}0}{125}=0{,}016\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Dra förlängningen från fjäderns längd</p><p>Förlängningen är 1,6 cm.</p><div class=\"facit-matte\">\\[18{,}4-1{,}6=16{,}8\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fjäderns obelastade längd är 16,8 cm.</p></div>",
     "familj": "Hookes lag och fjäderkonstant",
     "formaga": [
       "procedur"
@@ -4998,7 +4998,7 @@ window.BANK2 = [
       "Hookes lag, fjäderenergi och kopplingar"
     ],
     "familjNyckelFöreHierarki": "fjadrar__fjadrar_hookes_lag_energi_och_kopplingar",
-    "ledtrad": "<p>Beräkna först förlängningen med Hookes lag. Identifiera om uppgiften handlar om kraft, förlängning eller energi.</p>",
+    "ledtrad": "<p>Hur långt har fjädern förlängts av kraften? Vad är skillnaden mellan förlängning och längd?</p>",
     "traningsniva": 2
   },
   {
@@ -5011,7 +5011,7 @@ window.BANK2 = [
     "typ": "beräkna nedsjunkning för en last som bärs av två parallella fjädrar, ur text, sökt sträcka",
     "poang": "(1/2/0)",
     "t": "<p>En plattform med massan 6,0 kg hänger i två parallella fjädrar med k₁ = 120 N/m och k₂ = 180 N/m. Hur långt sjunker plattformen från fjädrarnas obelastade läge?</p><span class=\"fig smal\"><svg viewBox=\"0 0 211 169\" width=\"380\" height=\"304\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Plattform som hänger i två parallella fjädrar.\" xmlns=\"http://www.w3.org/2000/svg\"><title>Plattform som hänger i två parallella fjädrar.</title><g transform=\"translate(-50,-2)\"><line x1=\"68\" y1=\"26\" x2=\"248\" y2=\"26\" stroke=\"#2B2527\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"72\" y1=\"24.4\" x2=\"63\" y2=\"15.4\" stroke=\"#9A959C\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"86.33\" y1=\"24.4\" x2=\"77.33\" y2=\"15.4\" stroke=\"#9A959C\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"100.67\" y1=\"24.4\" x2=\"91.67\" y2=\"15.4\" stroke=\"#9A959C\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"115\" y1=\"24.4\" x2=\"106\" y2=\"15.4\" stroke=\"#9A959C\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"129.33\" y1=\"24.4\" x2=\"120.33\" y2=\"15.4\" stroke=\"#9A959C\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"143.67\" y1=\"24.4\" x2=\"134.67\" y2=\"15.4\" stroke=\"#9A959C\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"158\" y1=\"24.4\" x2=\"149\" y2=\"15.4\" stroke=\"#9A959C\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"172.33\" y1=\"24.4\" x2=\"163.33\" y2=\"15.4\" stroke=\"#9A959C\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"186.67\" y1=\"24.4\" x2=\"177.67\" y2=\"15.4\" stroke=\"#9A959C\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"201\" y1=\"24.4\" x2=\"192\" y2=\"15.4\" stroke=\"#9A959C\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"215.33\" y1=\"24.4\" x2=\"206.33\" y2=\"15.4\" stroke=\"#9A959C\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"229.67\" y1=\"24.4\" x2=\"220.67\" y2=\"15.4\" stroke=\"#9A959C\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"244\" y1=\"24.4\" x2=\"235\" y2=\"15.4\" stroke=\"#9A959C\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 108 26 L 108 35 L 114.5 38 L 101.5 44 L 114.5 50 L 101.5 56 L 114.5 62 L 101.5 68 L 114.5 74 L 101.5 80 L 114.5 86 L 101.5 92 L 114.5 98 L 101.5 104 L 114.5 110 L 101.5 116 L 108 119 L 108 128\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M 208 26 L 208 35 L 214.5 38 L 201.5 44 L 214.5 50 L 201.5 56 L 214.5 62 L 201.5 68 L 214.5 74 L 201.5 80 L 214.5 86 L 201.5 92 L 214.5 98 L 201.5 104 L 214.5 110 L 201.5 116 L 208 119 L 208 128\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"82\" y=\"128\" width=\"152\" height=\"30\" rx=\"4\" fill=\"#EDEEF1\" stroke=\"#2B2527\" stroke-width=\"2\"/></g></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Parallellkopplade fjädrar får samma förlängning och deras krafter adderas.</p></li><li><div class=\"facit-matte\">\\[F_1+F_2=mg\\]\\[k_1x+k_2x=mg\\quad\\Longrightarrow\\quad x=\\frac{mg}{k_1+k_2}\\]\\[x=\\frac{6{,}0\\cdot9{,}82}{120+180}=0{,}1964\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Plattformen sjunker ungefär \\(0{,}20\\ \\mathrm m\\), alltså \\(20\\ \\mathrm{cm}\\).</p><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Den sammanlagda fjäderkonstanten är</p><div class=\"facit-matte\">\\[k_{\\mathrm{eq}}=k_1+k_2=300\\ \\mathrm{N/m}\\].</div></div></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parallella fjädrar har samma förlängning</p><p>Fjäderkrafterna bär tillsammans plattformens tyngd.</p><div class=\"facit-matte\">\\[k_1x+k_2x=mg\\]</div><div class=\"facit-matte\">\\[x=\\frac{mg}{k_1+k_2}\\]</div><div class=\"facit-matte\">\\[x=\\frac{6{,}0\\cdot9{,}82}{120+180}\\approx0{,}196\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Plattformen sjunker cirka 0,20 m.</p></div>",
     "familj": "Fjädrar i serie och parallellt",
     "formaga": [
       "procedur"
@@ -5027,7 +5027,7 @@ window.BANK2 = [
       "Hookes lag, fjäderenergi och kopplingar"
     ],
     "familjNyckelFöreHierarki": "fjadrar__fjadrar_hookes_lag_energi_och_kopplingar",
-    "ledtrad": "<p>Parallellkopplade fjädrar får samma förlängning och deras krafter adderas.</p>",
+    "ledtrad": "<p>Hur mycket förlängs varje fjäder jämfört med den andra? Vad bär de tillsammans?</p>",
     "traningsniva": 3
   },
   {
@@ -5040,7 +5040,7 @@ window.BANK2 = [
     "typ": "bestämma fjäderkonstant och obelastad längd ur två mätningar, ur text, sökt fjäderkonstant och längd",
     "poang": "(1/2/0)",
     "t": "<p>En fjäder är 21,0 cm lång vid kraften 2,0 N och 25,0 cm lång vid 5,0 N. Bestäm fjäderkonstanten och fjäderns obelastade längd.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 280\" width=\"480\" height=\"280\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Fjäder och massa; förlängning från referensläge\" style=\"max-width:100%;height:auto\"><title>Fjäder och massa; förlängning från referensläge</title><rect width=\"480\" height=\"280\" fill=\"white\"/><line x1=\"170.000\" y1=\"40.000\" x2=\"310.000\" y2=\"40.000\" stroke=\"#223047\" stroke-width=\"2\"/><polyline points=\"240.000,40.000 240.000,55.000 247.000,55.000 233.000,59.500 247.000,64.000 233.000,68.500 247.000,73.000 233.000,77.500 247.000,82.000 233.000,86.500 247.000,91.000 233.000,95.500 247.000,100.000 233.000,104.500 247.000,109.000 233.000,113.500 247.000,118.000 233.000,122.500 247.000,127.000 233.000,131.500 247.000,136.000 233.000,140.500 247.000,145.000 240.000,145.000 240.000,160.000\" fill=\"none\" stroke=\"#223047\" stroke-width=\"2\"/><rect x=\"215\" y=\"160\" width=\"50\" height=\"40\" rx=\"3\" fill=\"#eaf2f8\" stroke=\"#223047\" stroke-width=\"2\"/><text x=\"240.00\" y=\"185.00\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#223047\" text-anchor=\"middle\">m</text><text x=\"278.00\" y=\"104.00\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#223047\" text-anchor=\"middle\">k</text><line x1=\"285.000\" y1=\"100.000\" x2=\"370.000\" y2=\"100.000\" stroke=\"#7b8797\" stroke-width=\"1\" stroke-dasharray=\"5 5\"/><line x1=\"330.000\" y1=\"100.000\" x2=\"330.000\" y2=\"160.000\" stroke=\"#7b8797\" stroke-width=\"1.2\"/><line x1=\"325.000\" y1=\"100.000\" x2=\"335.000\" y2=\"100.000\" stroke=\"#7b8797\" stroke-width=\"1.2\"/><line x1=\"325.000\" y1=\"160.000\" x2=\"335.000\" y2=\"160.000\" stroke=\"#7b8797\" stroke-width=\"1.2\"/><text x=\"354.00\" y=\"130.00\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#223047\" text-anchor=\"middle\">x</text><text x=\"368.00\" y=\"90.00\" font-family=\"Arial, sans-serif\" font-size=\"13\" fill=\"#7b8797\" text-anchor=\"middle\">x = 0</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Ta skillnaden mellan mätningarna; då försvinner den okända obelastade längden.</p></li><li><div class=\"facit-matte\">\\[\\Delta F=5{,}0-2{,}0=3{,}0\\ \\mathrm N\\]\\[\\Delta x=25{,}0-21{,}0=4{,}0\\ \\mathrm{cm}=0{,}040\\ \\mathrm m\\]\\[k=\\frac{\\Delta F}{\\Delta x}=\\frac{3{,}0}{0{,}040}=75\\ \\mathrm{N/m}\\]</div></li><li><p>Vid kraften \\(2{,}0\\ \\mathrm N\\) är förlängningen</p></li><li><div class=\"facit-matte\">\\[x=\\frac{F}{k}=\\frac{2{,}0}{75}=0{,}0267\\ \\mathrm m=2{,}67\\ \\mathrm{cm}\\]\\[L_0=21{,}0-2{,}67=18{,}33\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=75\\ \\mathrm{N/m}\\) och den obelastade längden är ungefär \\(18{,}3\\ \\mathrm{cm}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fjäderkonstanten ur två mätningar: \\(k=\\dfrac{\\Delta F}{\\Delta x}\\)</p><div class=\"facit-matte\">\\[\\Delta F=5{,}0-2{,}0=3{,}0\\ \\mathrm{N}\\]</div><div class=\"facit-matte\">\\[\\Delta x=25{,}0-21{,}0=4{,}0\\ \\mathrm{cm}\\]</div><p>Längdskillnaden är 0,040 m.</p><div class=\"facit-matte\">\\[k=\\frac{3{,}0}{0{,}040}=75\\ \\mathrm{N/m}\\]</div></li><li><p class=\"facit-rubrik\">Förlängningen vid 2,0 N: \\(x=\\dfrac{F}{k}\\)</p><div class=\"facit-matte\">\\[x=\\frac{2{,}0}{75}\\approx0{,}027\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Dra förlängningen från fjäderns längd</p><div class=\"facit-matte\">\\[21{,}0-2{,}7=18{,}3\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fjäderkonstanten är 75 N/m och den obelastade längden 18,3 cm.</p></div>",
     "familj": "Hookes lag och fjäderkonstant",
     "formaga": [
       "procedur"
@@ -5056,7 +5056,7 @@ window.BANK2 = [
       "Hookes lag, fjäderenergi och kopplingar"
     ],
     "familjNyckelFöreHierarki": "fjadrar__fjadrar_hookes_lag_energi_och_kopplingar",
-    "ledtrad": "<p>Ta skillnaden mellan mätningarna; då försvinner den okända obelastade längden.</p>",
+    "ledtrad": "<p>Hur mycket ökar kraften och längden mellan de två mätningarna? Vad behöver du inte veta då?</p>",
     "traningsniva": 3
   },
   {
@@ -5069,7 +5069,7 @@ window.BANK2 = [
     "typ": "omvandla fjäderenergi till lägesenergi på en friktionsfri ramp, ur diagram, sökt höjd",
     "poang": "(1/2/0)",
     "t": "<p>En kloss med massan 1,5 kg skjuts uppför en friktionsfri ramp av en fjäder med k = 400 N/m som tryckts ihop 8,0 cm. Hur högt stiger klossen?</p><span class=\"fig bred\"><svg viewBox=\"0.000 5.651 389.679 134.755\" width=\"620\" height=\"214\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Kloss som skjuts iväg av en hoptryckt fjäder uppför en ramp.\" xmlns=\"http://www.w3.org/2000/svg\"><title>Kloss som skjuts iväg av en hoptryckt fjäder uppför en ramp.</title><g transform=\"translate(-2.4,-79.88)\"><line x1=\"26\" y1=\"110\" x2=\"26\" y2=\"176\" stroke=\"#2B2527\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"24.4\" y1=\"114\" x2=\"15.4\" y2=\"123\" stroke=\"#9A959C\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"24.4\" y1=\"128.5\" x2=\"15.4\" y2=\"137.5\" stroke=\"#9A959C\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"24.4\" y1=\"143\" x2=\"15.4\" y2=\"152\" stroke=\"#9A959C\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"24.4\" y1=\"157.5\" x2=\"15.4\" y2=\"166.5\" stroke=\"#9A959C\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"24.4\" y1=\"172\" x2=\"15.4\" y2=\"181\" stroke=\"#9A959C\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><rect x=\"26\" y=\"176\" width=\"180\" height=\"6\" fill=\"#E6E8EC\"/><line x1=\"26\" y1=\"176\" x2=\"206\" y2=\"176\" stroke=\"#2B2527\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"206\" y1=\"176\" x2=\"338\" y2=\"99.79\" stroke=\"#2B2527\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><path d=\"M 26 152 L 35 152 L 36.11 158 L 38.34 146 L 40.57 158 L 42.8 146 L 45.02 158 L 47.25 146 L 49.48 158 L 51.7 146 L 53.93 158 L 56.16 146 L 58.39 158 L 60.61 146 L 62.84 158 L 65.07 146 L 67.3 158 L 69.52 146 L 71.75 158 L 73.98 146 L 76.2 158 L 78.43 146 L 80.66 158 L 82.89 146 L 84 152 L 93 152\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"93\" y=\"137\" width=\"46\" height=\"30\" rx=\"4\" fill=\"#EDEEF1\" stroke=\"#2B2527\" stroke-width=\"2\"/><line x1=\"139\" y1=\"152\" x2=\"202\" y2=\"152\" stroke=\"#9A959C\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"202\" y1=\"152\" x2=\"294\" y2=\"107.88\" stroke=\"#9A959C\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><rect x=\"281\" y=\"98.88\" width=\"34\" height=\"22\" rx=\"3.5\" fill=\"#EDEEF1\" stroke=\"#2B2527\" stroke-width=\"2\" transform=\"rotate(-30 298 109.88)\"/><line x1=\"298\" y1=\"122.88\" x2=\"362\" y2=\"122.88\" stroke=\"#9A959C\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"370\" y1=\"122.88\" x2=\"370\" y2=\"176\" stroke=\"#9A959C\" stroke-width=\"1.2\"/><line x1=\"365\" y1=\"122.88\" x2=\"375\" y2=\"122.88\" stroke=\"#9A959C\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"365\" y1=\"176\" x2=\"375\" y2=\"176\" stroke=\"#9A959C\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"379\" y=\"153.44\" text-anchor=\"start\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"13.45\" font-weight=\"600\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">h</text><line x1=\"93\" y1=\"198\" x2=\"139\" y2=\"198\" stroke=\"#9A959C\" stroke-width=\"1.2\"/><line x1=\"93\" y1=\"193\" x2=\"93\" y2=\"203\" stroke=\"#9A959C\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"139\" y1=\"193\" x2=\"139\" y2=\"203\" stroke=\"#9A959C\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"116\" y=\"212\" text-anchor=\"middle\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"12.17\" font-weight=\"600\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">8,0 cm</text><path d=\"M 240 176 A 34 34 0 0 0 235.44 159\" fill=\"none\" stroke=\"#9A959C\" stroke-width=\"1.3\"/><text x=\"254\" y=\"167\" text-anchor=\"middle\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"12.81\" font-weight=\"600\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">30°</text></g></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Rampen är friktionsfri, så fjäderenergin omvandlas till lägesenergi.</p></li><li><div class=\"facit-matte\">\\[\\frac{kx^2}{2}=mgh\\]\\[h=\\frac{kx^2}{2mg}=\\frac{400\\cdot0{,}080^2}{2\\cdot1{,}5\\cdot9{,}82}=0{,}0869\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Klossen stiger ungefär \\(0{,}087\\ \\mathrm m\\), alltså \\(8{,}7\\ \\mathrm{cm}\\).</p><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\">Rampens lutning påverkar sträckan längs rampen, men inte den största höjden.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin bevaras: \\(\\dfrac{kx^2}{2}=mgh\\)</p><p>Rampen är friktionsfri. I vändläget är klossens fart noll.</p><div class=\"facit-matte\">\\[h=\\frac{kx^2}{2mg}\\]</div><div class=\"facit-matte\">\\[h=\\frac{400\\cdot0{,}080^2}{2\\cdot1{,}5\\cdot9{,}82}\\approx0{,}087\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Klossen stiger cirka 8,7 cm. Rampens lutning påverkar inte höjden.</p></div>",
     "familj": "Fjäderenergi",
     "formaga": [
       "procedur",
@@ -5086,7 +5086,7 @@ window.BANK2 = [
       "Hookes lag, fjäderenergi och kopplingar"
     ],
     "familjNyckelFöreHierarki": "fjadrar__fjadrar_hookes_lag_energi_och_kopplingar",
-    "ledtrad": "<p>Rampen är friktionsfri, så fjäderenergin omvandlas till lägesenergi.</p>",
+    "ledtrad": "<p>Vilken energi finns i fjädern från början? Vilken energi har klossen när den vänder?</p>",
     "traningsniva": 3
   },
   {
@@ -5099,7 +5099,7 @@ window.BANK2 = [
     "typ": "tolka en fjädervågs skala och beräkna kraft vid ett givet utslag, ur diagram, sökt kraft",
     "poang": "(2/0/0)",
     "t": "<p>En fjädervåg ger 0 N vid 4,0 cm och 6,0 N vid 10,0 cm på skalan. Vilken kraft motsvarar 7,5 cm?</p><span class=\"fig smal\"><svg viewBox=\"9.905 1.065 104.345 219.871\" width=\"260\" height=\"548\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Fjädervåg med skala; 4,0 cm motsvarar 0 N och 10,0 cm motsvarar 6,0 N.\" xmlns=\"http://www.w3.org/2000/svg\"><title>Fjädervåg med skala; 4,0 cm motsvarar 0 N och 10,0 cm motsvarar 6,0 N.</title><g transform=\"translate(-48.8,-11)\"><rect x=\"67\" y=\"24\" width=\"58\" height=\"196\" rx=\"7\" fill=\"#EDEEF1\" stroke=\"#2B2527\" stroke-width=\"2\"/><line x1=\"76\" y1=\"44\" x2=\"89\" y2=\"44\" stroke=\"#5C575E\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"72\" y=\"47.5\" text-anchor=\"end\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"400\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">0</text><line x1=\"76\" y1=\"57\" x2=\"83\" y2=\"57\" stroke=\"#5C575E\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"70\" x2=\"89\" y2=\"70\" stroke=\"#5C575E\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"72\" y=\"73.5\" text-anchor=\"end\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"400\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">2</text><line x1=\"76\" y1=\"83\" x2=\"83\" y2=\"83\" stroke=\"#5C575E\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"96\" x2=\"89\" y2=\"96\" stroke=\"#5C575E\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"72\" y=\"99.5\" text-anchor=\"end\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"400\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">4</text><line x1=\"76\" y1=\"109\" x2=\"83\" y2=\"109\" stroke=\"#5C575E\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"122\" x2=\"89\" y2=\"122\" stroke=\"#5C575E\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"72\" y=\"125.5\" text-anchor=\"end\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"400\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">6</text><line x1=\"76\" y1=\"135\" x2=\"83\" y2=\"135\" stroke=\"#5C575E\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"148\" x2=\"89\" y2=\"148\" stroke=\"#5C575E\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"72\" y=\"151.5\" text-anchor=\"end\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"400\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">8</text><line x1=\"76\" y1=\"161\" x2=\"83\" y2=\"161\" stroke=\"#5C575E\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"174\" x2=\"89\" y2=\"174\" stroke=\"#5C575E\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"72\" y=\"177.5\" text-anchor=\"end\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"400\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">10</text><line x1=\"76\" y1=\"187\" x2=\"83\" y2=\"187\" stroke=\"#5C575E\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"200\" x2=\"89\" y2=\"200\" stroke=\"#5C575E\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"72\" y=\"203.5\" text-anchor=\"end\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"400\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">12</text><line x1=\"93\" y1=\"96\" x2=\"120\" y2=\"96\" stroke=\"#5C575E\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><text x=\"130\" y=\"100\" text-anchor=\"start\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"10\" font-weight=\"600\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">0 N</text><line x1=\"93\" y1=\"141.5\" x2=\"120\" y2=\"141.5\" stroke=\"#B43123\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><text x=\"130\" y=\"145.5\" text-anchor=\"start\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"10\" font-weight=\"600\" fill=\"#B43123\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">?</text><line x1=\"93\" y1=\"174\" x2=\"120\" y2=\"174\" stroke=\"#2A5D9E\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><text x=\"130\" y=\"178\" text-anchor=\"start\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"10\" font-weight=\"600\" fill=\"#2A5D9E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">6,0 N</text></g></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Skalvärdet \\(4{,}0\\ \\mathrm{cm}\\) är nollpunkten.</p></li><li><p class=\"facit-metod\">Förlängningen mäts från den.</p></li><li><div class=\"facit-matte\">\\[\\Delta x=10{,}0-4{,}0=6{,}0\\ \\mathrm{cm}\\]\\[\\frac{F}{x}=\\frac{6{,}0\\ \\mathrm N}{6{,}0\\ \\mathrm{cm}}=1{,}0\\ \\mathrm{N/cm}\\]</div></li><li><p>Vid skalvärdet \\(7{,}5\\ \\mathrm{cm}\\) är förlängningen \\(7{,}5-4{,}0=3{,}5\\ \\mathrm{cm}\\).</p></li><li><div class=\"facit-matte\">\\[F=1{,}0\\cdot3{,}5=3{,}5\\ \\mathrm N\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Skalvärdet motsvarar kraften \\(3{,}5\\ \\mathrm N\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kraften per centimeter</p><p>Förlängningen är noll vid 4,0 cm. Kraften 6,0 N ger förlängningen \\(10{,}0-4{,}0=6{,}0\\) cm.</p><div class=\"facit-matte\">\\[\\frac{6{,}0}{6{,}0}=1{,}0\\ \\mathrm{N/cm}\\]</div></li><li><p class=\"facit-rubrik\">Förlängningen vid 7,5 cm</p><div class=\"facit-matte\">\\[7{,}5-4{,}0=3{,}5\\ \\mathrm{cm}\\]</div></li><li><p class=\"facit-rubrik\">Kraften är proportionell mot förlängningen</p><div class=\"facit-matte\">\\[1{,}0\\cdot3{,}5=3{,}5\\ \\mathrm{N}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kraften är 3,5 N.</p></div>",
     "familj": "Hookes lag och fjäderkonstant",
     "formaga": [
       "procedur"
@@ -5118,7 +5118,7 @@ window.BANK2 = [
       "Hookes lag, fjäderenergi och kopplingar"
     ],
     "familjNyckelFöreHierarki": "fjadrar__fjadrar_hookes_lag_energi_och_kopplingar",
-    "ledtrad": "<p>Skalvärdet \\(4{,}0\\ \\mathrm{cm}\\) är nollpunkten. Förlängningen mäts från den.</p>",
+    "ledtrad": "<p>Var på skalan är förlängningen noll? Hur stor kraft motsvarar en centimeter?</p>",
     "traningsniva": 2
   },
   {
@@ -5131,7 +5131,7 @@ window.BANK2 = [
     "typ": "beräkna total förlängning för två seriekopplade fjädrar, ur diagram, sökt förlängning",
     "poang": "(0/3/0)",
     "t": "<p>Två fjädrar med k₁ = 100 N/m och k₂ = 200 N/m kopplas i serie och belastas med 3,0 kg. Bestäm den totala förlängningen.</p><span class=\"fig smal\"><svg viewBox=\"7.990 0.510 104.040 242.490\" width=\"260\" height=\"606\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Två seriekopplade fjädrar med en hängande massa.\" xmlns=\"http://www.w3.org/2000/svg\"><title>Två seriekopplade fjädrar med en hängande massa.</title><g transform=\"translate(-68,0)\"><line x1=\"86\" y1=\"24\" x2=\"174\" y2=\"24\" stroke=\"#2B2527\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"90\" y1=\"22.4\" x2=\"81\" y2=\"13.4\" stroke=\"#9A959C\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"106\" y1=\"22.4\" x2=\"97\" y2=\"13.4\" stroke=\"#9A959C\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"122\" y1=\"22.4\" x2=\"113\" y2=\"13.4\" stroke=\"#9A959C\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"22.4\" x2=\"129\" y2=\"13.4\" stroke=\"#9A959C\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"154\" y1=\"22.4\" x2=\"145\" y2=\"13.4\" stroke=\"#9A959C\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"170\" y1=\"22.4\" x2=\"161\" y2=\"13.4\" stroke=\"#9A959C\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 130 24 L 130 33 L 136.5 35.92 L 123.5 41.75 L 136.5 47.58 L 123.5 53.42 L 136.5 59.25 L 123.5 65.08 L 136.5 70.92 L 123.5 76.75 L 136.5 82.58 L 123.5 88.42 L 136.5 94.25 L 123.5 100.08 L 130 103 L 130 112\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"130\" cy=\"112\" r=\"3.6\" fill=\"#2B2527\"/><path d=\"M 130 112 L 130 121 L 136.5 123.75 L 123.5 129.25 L 136.5 134.75 L 123.5 140.25 L 136.5 145.75 L 123.5 151.25 L 136.5 156.75 L 123.5 162.25 L 136.5 167.75 L 123.5 173.25 L 136.5 178.75 L 123.5 184.25 L 130 187 L 130 196\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"101\" y=\"198\" width=\"58\" height=\"32\" rx=\"4\" fill=\"#EDEEF1\" stroke=\"#2B2527\" stroke-width=\"2\"/></g></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">I en seriekoppling verkar samma kraft i båda fjädrarna, och förlängningarna adderas.</p></li><li><div class=\"facit-matte\">\\[F=mg=3{,}0\\cdot9{,}82=29{,}46\\ \\mathrm N\\]\\[x_1=\\frac{F}{k_1}=\\frac{29{,}46}{100}=0{,}2946\\ \\mathrm m\\]\\[x_2=\\frac{F}{k_2}=\\frac{29{,}46}{200}=0{,}1473\\ \\mathrm m\\]\\[x_{\\mathrm{tot}}=x_1+x_2=0{,}4419\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den totala förlängningen är ungefär \\(0{,}44\\ \\mathrm m\\).</p><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\">Det motsvarar \\(k_{\\mathrm{eq}}=66{,}7\\ \\mathrm{N/m}\\), som är mindre än båda fjäderkonstanterna.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Seriekopplade fjädrar har samma kraft</p><p>Kraften i varje fjäder är lastens tyngd.</p><div class=\"facit-matte\">\\[F=3{,}0\\cdot9{,}82\\approx29{,}5\\ \\mathrm{N}\\]</div></li><li><p class=\"facit-rubrik\">Förlängningen av varje fjäder: \\(x=\\dfrac{F}{k}\\)</p><div class=\"facit-matte\">\\[x_1=\\frac{29{,}46}{100}\\approx0{,}295\\ \\mathrm{m}\\]</div><div class=\"facit-matte\">\\[x_2=\\frac{29{,}46}{200}\\approx0{,}147\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop förlängningarna</p><div class=\"facit-matte\">\\[x=0{,}295+0{,}147\\approx0{,}44\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den totala förlängningen är cirka 0,44 m.</p></div>",
     "familj": "Fjädrar i serie och parallellt",
     "formaga": [
       "procedur"
@@ -5149,7 +5149,7 @@ window.BANK2 = [
       "Hookes lag, fjäderenergi och kopplingar"
     ],
     "familjNyckelFöreHierarki": "fjadrar__fjadrar_hookes_lag_energi_och_kopplingar",
-    "ledtrad": "<p>I en seriekoppling verkar samma kraft i båda fjädrarna, och förlängningarna adderas.</p>",
+    "ledtrad": "<p>Fjädrarna hänger i rad. Hur stor kraft verkar i varje fjäder?</p>",
     "traningsniva": 3
   },
   {
@@ -5162,7 +5162,7 @@ window.BANK2 = [
     "typ": "välja koppling av två fjädrar så att både förlängning och belastning håller sig inom gränser, ur text, sökt koppling",
     "poang": "(0/1/3)",
     "t": "<p>En last med massan 6,0 kg ska ge 10–15 cm förlängning. Två fjädrar, 180 och 300 N/m, får kopplas i serie eller parallellt. Ingen fjäder får belastas med mer än 40 N. Vilken koppling fungerar?</p><span class=\"fig smal\"><svg viewBox=\"0 0 300 218.58\" width=\"380\" height=\"277\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Två fjädrar kopplade parallellt respektive i serie med samma last.\" xmlns=\"http://www.w3.org/2000/svg\"><title>Två fjädrar kopplade parallellt respektive i serie med samma last.</title><g transform=\"translate(-14,3.58)\"><line x1=\"32\" y1=\"40\" x2=\"162\" y2=\"40\" stroke=\"#2B2527\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"36\" y1=\"38.4\" x2=\"27\" y2=\"29.4\" stroke=\"#9A959C\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"49.56\" y1=\"38.4\" x2=\"40.56\" y2=\"29.4\" stroke=\"#9A959C\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"63.11\" y1=\"38.4\" x2=\"54.11\" y2=\"29.4\" stroke=\"#9A959C\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"76.67\" y1=\"38.4\" x2=\"67.67\" y2=\"29.4\" stroke=\"#9A959C\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"90.22\" y1=\"38.4\" x2=\"81.22\" y2=\"29.4\" stroke=\"#9A959C\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"103.78\" y1=\"38.4\" x2=\"94.78\" y2=\"29.4\" stroke=\"#9A959C\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"117.33\" y1=\"38.4\" x2=\"108.33\" y2=\"29.4\" stroke=\"#9A959C\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"130.89\" y1=\"38.4\" x2=\"121.89\" y2=\"29.4\" stroke=\"#9A959C\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"144.44\" y1=\"38.4\" x2=\"135.44\" y2=\"29.4\" stroke=\"#9A959C\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"158\" y1=\"38.4\" x2=\"149\" y2=\"29.4\" stroke=\"#9A959C\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 62 40 L 62 49 L 68 52.08 L 56 58.25 L 68 64.42 L 56 70.58 L 68 76.75 L 56 82.92 L 68 89.08 L 56 95.25 L 68 101.42 L 56 107.58 L 68 113.75 L 56 119.92 L 62 123 L 62 132\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M 132 40 L 132 49 L 138 52.08 L 126 58.25 L 138 64.42 L 126 70.58 L 138 76.75 L 126 82.92 L 138 89.08 L 126 95.25 L 138 101.42 L 126 107.58 L 138 113.75 L 126 119.92 L 132 123 L 132 132\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"43\" y=\"132\" width=\"108\" height=\"30\" rx=\"4\" fill=\"#EDEEF1\" stroke=\"#2B2527\" stroke-width=\"2\"/><text x=\"97\" y=\"18\" text-anchor=\"middle\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"11\" font-weight=\"700\" fill=\"#2B2527\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">parallellt</text><text x=\"37.16\" y=\"90\" text-anchor=\"start\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"10.5\" font-weight=\"600\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">k</text><text x=\"43.46\" y=\"92.1\" text-anchor=\"start\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"600\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">1</text><text x=\"146\" y=\"90\" text-anchor=\"start\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"10.5\" font-weight=\"600\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">k</text><text x=\"152.3\" y=\"92.1\" text-anchor=\"start\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"600\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">2</text><line x1=\"228\" y1=\"40\" x2=\"296\" y2=\"40\" stroke=\"#2B2527\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"232\" y1=\"38.4\" x2=\"223\" y2=\"29.4\" stroke=\"#9A959C\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"247\" y1=\"38.4\" x2=\"238\" y2=\"29.4\" stroke=\"#9A959C\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"262\" y1=\"38.4\" x2=\"253\" y2=\"29.4\" stroke=\"#9A959C\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"277\" y1=\"38.4\" x2=\"268\" y2=\"29.4\" stroke=\"#9A959C\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"292\" y1=\"38.4\" x2=\"283\" y2=\"29.4\" stroke=\"#9A959C\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 262 40 L 262 49 L 268 51.4 L 256 56.2 L 268 61 L 256 65.8 L 268 70.6 L 256 75.4 L 268 80.2 L 256 85 L 268 89.8 L 256 94.6 L 262 97 L 262 106\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"262\" cy=\"106\" r=\"3.2\" fill=\"#2B2527\"/><path d=\"M 262 106 L 262 115 L 268 117.4 L 256 122.2 L 268 127 L 256 131.8 L 268 136.6 L 256 141.4 L 268 146.2 L 256 151 L 268 155.8 L 256 160.6 L 262 163 L 262 172\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"223\" y=\"172\" width=\"78\" height=\"30\" rx=\"4\" fill=\"#EDEEF1\" stroke=\"#2B2527\" stroke-width=\"2\"/><text x=\"262\" y=\"18\" text-anchor=\"middle\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"11\" font-weight=\"700\" fill=\"#2B2527\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">serie</text><text x=\"275\" y=\"77\" text-anchor=\"start\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"10.5\" font-weight=\"600\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">k</text><text x=\"281.3\" y=\"79.1\" text-anchor=\"start\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"600\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">1</text><text x=\"275\" y=\"143\" text-anchor=\"start\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"10.5\" font-weight=\"600\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">k</text><text x=\"281.3\" y=\"145.1\" text-anchor=\"start\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"600\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">2</text></g></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Pröva båda kopplingarna mot både förlängnings- och kraftkravet.</p></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">P</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Parallellt adderas fjäderkonstanterna.</p></li><li><div class=\"facit-matte\">\\[k_{\\mathrm{eq}}=180+300=480\\ \\mathrm{N/m}\\]\\[x=\\frac{mg}{k_{\\mathrm{eq}}}=\\frac{6{,}0\\cdot9{,}82}{480}=0{,}1228\\ \\mathrm m\\]\\[F_1=180\\cdot0{,}1228=22{,}1\\ \\mathrm N,\\qquad F_2=300\\cdot0{,}1228=36{,}8\\ \\mathrm N\\]</div></li><li><p>Förlängningen är \\(12{,}3\\ \\mathrm{cm}\\) och båda krafterna är under \\(40\\ \\mathrm N\\).</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">S</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>I serie verkar hela tyngdkraften i båda fjädrarna.</p></li><li><div class=\"facit-matte\">\\[F=mg=58{,}9\\ \\mathrm N&gt;40\\ \\mathrm N\\]\\[x=\\frac{58{,}9}{180}+\\frac{58{,}9}{300}=0{,}524\\ \\mathrm m\\]</div></li><li><p>Seriekopplingen bryter mot båda kraven.</p></li></ol></div></div><p class=\"facit-svar\"><strong>Svar:</strong> Fjädrarna ska kopplas parallellt.</p><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\">I en seriekoppling går samma kraft genom båda fjädrarna, medan parallellkopplade fjädrar får samma förlängning.</p></li><li><p class=\"facit-not\">Därför måste både kraftgränsen och förlängningsintervallet kontrolleras separat för varje koppling.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lastens tyngd</p><div class=\"facit-matte\">\\[F=6{,}0\\cdot9{,}82\\approx58{,}9\\ \\mathrm{N}\\]</div></li><li><p class=\"facit-rubrik\">Parallellt: samma förlängning i båda fjädrarna</p><div class=\"facit-matte\">\\[x=\\frac{58{,}9}{180+300}\\approx0{,}123\\ \\mathrm{m}\\]</div><p>Förlängningen 12,3 cm är mellan 10 cm och 15 cm.</p><div class=\"facit-matte\">\\[F_1=180\\cdot0{,}123\\approx22\\ \\mathrm{N}\\]</div><div class=\"facit-matte\">\\[F_2=300\\cdot0{,}123\\approx37\\ \\mathrm{N}\\]</div><p>Båda krafterna är mindre än 40 N, så kopplingen klarar båda kraven.</p></li><li><p class=\"facit-rubrik\">I serie: samma kraft i båda fjädrarna</p><p>Varje fjäder belastas med hela tyngden, 58,9 N. Det är mer än 40 N.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fjädrarna ska kopplas parallellt.</p></div>",
     "familj": "Fjädrar i serie och parallellt",
     "formaga": [
       "problemlösning"
@@ -5178,7 +5178,7 @@ window.BANK2 = [
       "Hookes lag, fjäderenergi och kopplingar"
     ],
     "familjNyckelFöreHierarki": "fjadrar__fjadrar_hookes_lag_energi_och_kopplingar",
-    "ledtrad": "<p>Pröva båda kopplingarna mot både förlängnings- och kraftkravet.</p>",
+    "ledtrad": "<p>Vad är lika för fjädrarna när de sitter parallellt, och vad är lika i serie? Vilka två krav ska varje koppling klara?</p>",
     "traningsniva": 5
   },
   {
@@ -5191,7 +5191,7 @@ window.BANK2 = [
     "typ": "dimensionera en fjäderbuffert utifrån krav på både energi och största kraft, ur text, sökt fjäderkonstant",
     "poang": "(0/1/3)",
     "t": "<p>En vagn med massan 500 kg kör med farten 4,0 m/s mot en fjäderbuffert. Fjädern får tryckas ihop högst 0,30 m och kraften får aldrig överstiga 30 kN. Vilket intervall på k uppfyller båda kraven?</p><span class=\"fig bred\"><svg viewBox=\"0.000 5.329 338.600 131.268\" width=\"620\" height=\"240\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Vagn som bromsas av en fjäderbuffert mot en vägg.\" xmlns=\"http://www.w3.org/2000/svg\"><title>Vagn som bromsas av en fjäderbuffert mot en vägg.</title><g transform=\"translate(-7,-41)\"><rect x=\"20\" y=\"130\" width=\"302\" height=\"6\" fill=\"#E6E8EC\"/><line x1=\"20\" y1=\"130\" x2=\"322\" y2=\"130\" stroke=\"#2B2527\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"322\" y1=\"54\" x2=\"322\" y2=\"130\" stroke=\"#2B2527\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"323.6\" y1=\"58\" x2=\"332.6\" y2=\"67\" stroke=\"#9A959C\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"323.6\" y1=\"75\" x2=\"332.6\" y2=\"84\" stroke=\"#9A959C\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"323.6\" y1=\"92\" x2=\"332.6\" y2=\"101\" stroke=\"#9A959C\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"323.6\" y1=\"109\" x2=\"332.6\" y2=\"118\" stroke=\"#9A959C\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"323.6\" y1=\"126\" x2=\"332.6\" y2=\"135\" stroke=\"#9A959C\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 214 104 L 223 104 L 225.5 111.5 L 230.5 96.5 L 235.5 111.5 L 240.5 96.5 L 245.5 111.5 L 250.5 96.5 L 255.5 111.5 L 260.5 96.5 L 265.5 111.5 L 270.5 96.5 L 275.5 111.5 L 280.5 96.5 L 285.5 111.5 L 290.5 96.5 L 295.5 111.5 L 300.5 96.5 L 305.5 111.5 L 310.5 96.5 L 313 104 L 322 104\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"77\" y=\"85\" width=\"62\" height=\"30\" rx=\"4\" fill=\"#EDEEF1\" stroke=\"#2B2527\" stroke-width=\"2\"/><circle cx=\"90\" cy=\"122\" r=\"7\" fill=\"#FFFFFF\" stroke=\"#2B2527\" stroke-width=\"1.8\"/><circle cx=\"90\" cy=\"122\" r=\"2.2\" fill=\"#2B2527\"/><circle cx=\"126\" cy=\"122\" r=\"7\" fill=\"#FFFFFF\" stroke=\"#2B2527\" stroke-width=\"1.8\"/><circle cx=\"126\" cy=\"122\" r=\"2.2\" fill=\"#2B2527\"/><line x1=\"148\" y1=\"78\" x2=\"193.9\" y2=\"78\" stroke=\"#2A5D9E\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"204,78 194.5,82.4 194.5,73.6\" fill=\"#2A5D9E\"/><line x1=\"214\" y1=\"86\" x2=\"214\" y2=\"160\" stroke=\"#9A959C\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"260\" y1=\"86\" x2=\"260\" y2=\"160\" stroke=\"#9A959C\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"214\" y1=\"156\" x2=\"260\" y2=\"156\" stroke=\"#9A959C\" stroke-width=\"1.2\"/><line x1=\"214\" y1=\"151\" x2=\"214\" y2=\"161\" stroke=\"#9A959C\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"260\" y1=\"151\" x2=\"260\" y2=\"161\" stroke=\"#9A959C\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"237\" y=\"170\" text-anchor=\"middle\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"11.13\" font-weight=\"600\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">0,30 m</text></g></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Använd energin för att koppla ihop stoppsträckan, fjäderkonstanten och den största kraften.</p></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">1</span><div class=\"facit-arbete\"><p>För att stoppa vagnen senast vid \\(x=0{,}30\\ \\mathrm m\\) krävs</p><div class=\"facit-matte\">\\[\\frac{kx^2}{2}\\ge\\frac{mv^2}{2}\\quad\\Longrightarrow\\quad k\\ge\\frac{mv^2}{x^2}\\]\\[k\\ge\\frac{500\\cdot4{,}0^2}{0{,}30^2}=8{,}89\\cdot10^4\\ \\mathrm{N/m}\\]</div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">2</span><div class=\"facit-arbete\"><p>Vid den verkliga maximala hoptryckningen gäller både \\(kx_{\\max}^2=mv^2\\) och \\(F_{\\max}=kx_{\\max}\\).</p><p>Därför</p><div class=\"facit-matte\">\\[F_{\\max}=\\sqrt{kmv^2}\\le30000\\ \\mathrm N\\]\\[k\\le\\frac{(30000)^2}{500\\cdot4{,}0^2}=1{,}125\\cdot10^5\\ \\mathrm{N/m}\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> Fjäderkonstanten måste ligga i intervallet \\(88{,}9\\le k\\le112{,}5\\ \\mathrm{kN/m}\\).</p><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\">Det tidigare gränsvärdet \\(100\\ \\mathrm{kN/m}\\) skulle felaktigt anta att alla fjädrar trycks ihop hela \\(0{,}30\\ \\mathrm m\\).</p></li><li><p class=\"facit-not\">En styvare fjäder stoppar vagnen tidigare.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rörelseenergin blir fjäderenergi: \\(\\dfrac{kx^2}{2}=\\dfrac{mv^2}{2}\\)</p><div class=\"facit-matte\">\\[kx^2=mv^2\\]</div></li><li><p class=\"facit-rubrik\">Hoptryckningen är högst 0,30 m: minsta \\(k\\)</p><div class=\"facit-matte\">\\[k=\\frac{mv^2}{x^2}\\]</div><div class=\"facit-matte\">\\[k=\\frac{500\\cdot4{,}0^2}{0{,}30^2}\\approx88\\,900\\ \\mathrm{N/m}\\]</div><p>En styvare fjäder trycks ihop mindre.</p></li><li><p class=\"facit-rubrik\">Kraften är högst 30 kN: största \\(k\\)</p><p>Hookes lag ger \\(x=\\dfrac{F}{k}\\). Sätt in i \\(kx^2=mv^2\\).</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\frac{F^2}{k}=mv^2\\\\&k=\\frac{F^2}{mv^2}\\end{aligned}\\]</div><div class=\"facit-matte\">\\[k=\\frac{30\\,000^2}{500\\cdot4{,}0^2}=112\\,500\\ \\mathrm{N/m}\\]</div><p>En styvare fjäder ger en större kraft.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fjäderkonstanten ska vara mellan 89 kN/m och 112 kN/m.</p></div>",
     "familj": "Fjäderenergi",
     "formaga": [
       "problemlösning"
@@ -5207,7 +5207,7 @@ window.BANK2 = [
       "Hookes lag, fjäderenergi och kopplingar"
     ],
     "familjNyckelFöreHierarki": "fjadrar__fjadrar_hookes_lag_energi_och_kopplingar",
-    "ledtrad": "<p>Använd energin för att koppla ihop stoppsträckan, fjäderkonstanten och den största kraften.</p>",
+    "ledtrad": "<p>Vad händer med vagnens rörelseenergi? Vilket krav ger den minsta fjäderkonstanten, och vilket ger den största?</p>",
     "traningsniva": 5
   },
   {
@@ -5220,7 +5220,7 @@ window.BANK2 = [
     "typ": "beräkna periodtid för en fjäderoscillator, ur text, sökt tid",
     "poang": "(2/0/0)",
     "t": "<p>En vikt med massan 0,25 kg svänger i en fjäder med k = 100 N/m. Bestäm periodtiden.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 280\" width=\"480\" height=\"280\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Fjäder och massa; förlängning från referensläge\" style=\"max-width:100%;height:auto\"><title>Fjäder och massa; förlängning från referensläge</title><rect width=\"480\" height=\"280\" fill=\"white\"/><line x1=\"60.000\" y1=\"65.000\" x2=\"60.000\" y2=\"205.000\" stroke=\"#223047\" stroke-width=\"2\"/><line x1=\"50.000\" y1=\"205.000\" x2=\"440.000\" y2=\"205.000\" stroke=\"#7b8797\" stroke-width=\"2\"/><polyline points=\"60.000,170.000 75.000,170.000 75.000,177.000 82.750,163.000 90.500,177.000 98.250,163.000 106.000,177.000 113.750,163.000 121.500,177.000 129.250,163.000 137.000,177.000 144.750,163.000 152.500,177.000 160.250,163.000 168.000,177.000 175.750,163.000 183.500,177.000 191.250,163.000 199.000,177.000 206.750,163.000 214.500,177.000 222.250,163.000 230.000,177.000 230.000,170.000 245.000,170.000\" fill=\"none\" stroke=\"#223047\" stroke-width=\"2\"/><rect x=\"245\" y=\"145\" width=\"60\" height=\"60\" rx=\"3\" fill=\"#eaf2f8\" stroke=\"#223047\" stroke-width=\"2\"/><text x=\"275.00\" y=\"180.00\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"#223047\" text-anchor=\"middle\">m</text><text x=\"153.00\" y=\"148.00\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"#223047\" text-anchor=\"middle\">k</text><line x1=\"225.000\" y1=\"120.000\" x2=\"225.000\" y2=\"225.000\" stroke=\"#7b8797\" stroke-width=\"1\" stroke-dasharray=\"5 5\"/><line x1=\"225.000\" y1=\"240.000\" x2=\"275.000\" y2=\"240.000\" stroke=\"#7b8797\" stroke-width=\"1.2\"/><line x1=\"225.000\" y1=\"245.000\" x2=\"225.000\" y2=\"235.000\" stroke=\"#7b8797\" stroke-width=\"1.2\"/><line x1=\"275.000\" y1=\"245.000\" x2=\"275.000\" y2=\"235.000\" stroke=\"#7b8797\" stroke-width=\"1.2\"/><text x=\"250.00\" y=\"230.00\" font-family=\"Arial, sans-serif\" font-size=\"15.75\" fill=\"#223047\" text-anchor=\"middle\">x</text><text x=\"225.00\" y=\"103.00\" font-family=\"Arial, sans-serif\" font-size=\"15.75\" fill=\"#7b8797\" text-anchor=\"middle\">x = 0</text><line x1=\"350.000\" y1=\"150.000\" x2=\"403.700\" y2=\"150.000\" stroke=\"#b54b42\" stroke-width=\"2.4\"/><polygon points=\"410,150 401.0,146.0 401.0,154.0\" fill=\"#b54b42\"/><line x1=\"410.000\" y1=\"170.000\" x2=\"356.300\" y2=\"170.000\" stroke=\"#b54b42\" stroke-width=\"2.4\"/><polygon points=\"350,170 359.0,174.0 359.0,166.0\" fill=\"#b54b42\"/><text x=\"380.00\" y=\"130.00\" font-family=\"Arial, sans-serif\" font-size=\"15.75\" fill=\"#223047\" text-anchor=\"middle\">svängning</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Periodtiden för en ideal fjäderoscillator bestäms av massan och fjäderkonstanten.</p></li><li><div class=\"facit-matte\">\\[T=2\\pi\\sqrt{\\frac{m}{k}}=2\\pi\\sqrt{\\frac{0{,}25}{100}}=0{,}314\\ \\mathrm s\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Periodtiden är ungefär \\(0{,}31\\ \\mathrm s\\).</p><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\">I den ideala modellen beror perioden inte på amplituden.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Periodtid i en fjäder: \\(T=2\\pi\\sqrt{\\dfrac{m}{k}}\\)</p><div class=\"facit-matte\">\\[T=2\\pi\\sqrt{\\frac{0{,}25}{100}}\\approx0{,}31\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Periodtiden är cirka 0,31 s.</p></div>",
     "familj": "Fjäderoscillatorn",
     "formaga": [
       "procedur"
@@ -5232,7 +5232,7 @@ window.BANK2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "svarEnhet": "s",
-    "ledtrad": "<p>Periodtiden för en ideal fjäderoscillator bestäms av massan och fjäderkonstanten.</p>",
+    "ledtrad": "<p>Vilka två storheter bestämmer periodtiden för en vikt i en fjäder?</p>",
     "familjTidigare": [
       "Amplitud, period och frekvens"
     ],
@@ -5248,7 +5248,7 @@ window.BANK2 = [
     "typ": "räkna om mellan periodtid och frekvens, ur text, sökt frekvens",
     "poang": "(1/0/0)",
     "t": "<p>En svängning har perioden 0,80 s. Bestäm frekvensen.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 280\" width=\"480\" height=\"280\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Sinusvåg med tydligt markerad period eller våglängd\" style=\"max-width:100%;height:auto\"><title>Sinusvåg med tydligt markerad period eller våglängd</title><rect width=\"480\" height=\"280\" fill=\"white\"/><line x1=\"45.000\" y1=\"140.000\" x2=\"435.700\" y2=\"140.000\" stroke=\"#7b8797\" stroke-width=\"2.4\"/><polygon points=\"442,140 433.0,136.0 433.0,144.0\" fill=\"#7b8797\"/><line x1=\"55.000\" y1=\"220.000\" x2=\"55.000\" y2=\"48.300\" stroke=\"#7b8797\" stroke-width=\"2.4\"/><polygon points=\"55,42 51.0,51.0 59.0,51.0\" fill=\"#7b8797\"/><polyline points=\"55.000,140.000 56.850,136.547 58.700,133.107 60.550,129.694 62.400,126.322 64.250,123.004 66.100,119.753 67.950,116.582 69.800,113.504 71.650,110.530 73.500,107.672 75.350,104.942 77.200,102.350 79.050,99.907 80.900,97.622 82.750,95.504 84.600,93.562 86.450,91.803 88.300,90.235 90.150,88.862 92.000,87.692 93.850,86.728 95.700,85.974 97.550,85.434 99.400,85.109 101.250,85.000 103.100,85.109 104.950,85.434 106.800,85.974 108.650,86.728 110.500,87.692 112.350,88.862 114.200,90.235 116.050,91.803 117.900,93.562 119.750,95.504 121.600,97.622 123.450,99.907 125.300,102.350 127.150,104.942 129.000,107.672 130.850,110.530 132.700,113.504 134.550,116.582 136.400,119.753 138.250,123.004 140.100,126.322 141.950,129.694 143.800,133.107 145.650,136.547 147.500,140.000 149.350,143.453 151.200,146.893 153.050,150.306 154.900,153.678 156.750,156.996 158.600,160.247 160.450,163.418 162.300,166.496 164.150,169.470 166.000,172.328 167.850,175.058 169.700,177.650 171.550,180.093 173.400,182.378 175.250,184.496 177.100,186.438 178.950,188.197 180.800,189.765 182.650,191.138 184.500,192.308 186.350,193.272 188.200,194.026 190.050,194.566 191.900,194.891 193.750,195.000 195.600,194.891 197.450,194.566 199.300,194.026 201.150,193.272 203.000,192.308 204.850,191.138 206.700,189.765 208.550,188.197 210.400,186.438 212.250,184.496 214.100,182.378 215.950,180.093 217.800,177.650 219.650,175.058 221.500,172.328 223.350,169.470 225.200,166.496 227.050,163.418 228.900,160.247 230.750,156.996 232.600,153.678 234.450,150.306 236.300,146.893 238.150,143.453 240.000,140.000 241.850,136.547 243.700,133.107 245.550,129.694 247.400,126.322 249.250,123.004 251.100,119.753 252.950,116.582 254.800,113.504 256.650,110.530 258.500,107.672 260.350,104.942 262.200,102.350 264.050,99.907 265.900,97.622 267.750,95.504 269.600,93.562 271.450,91.803 273.300,90.235 275.150,88.862 277.000,87.692 278.850,86.728 280.700,85.974 282.550,85.434 284.400,85.109 286.250,85.000 288.100,85.109 289.950,85.434 291.800,85.974 293.650,86.728 295.500,87.692 297.350,88.862 299.200,90.235 301.050,91.803 302.900,93.562 304.750,95.504 306.600,97.622 308.450,99.907 310.300,102.350 312.150,104.942 314.000,107.672 315.850,110.530 317.700,113.504 319.550,116.582 321.400,119.753 323.250,123.004 325.100,126.322 326.950,129.694 328.800,133.107 330.650,136.547 332.500,140.000 334.350,143.453 336.200,146.893 338.050,150.306 339.900,153.678 341.750,156.996 343.600,160.247 345.450,163.418 347.300,166.496 349.150,169.470 351.000,172.328 352.850,175.058 354.700,177.650 356.550,180.093 358.400,182.378 360.250,184.496 362.100,186.438 363.950,188.197 365.800,189.765 367.650,191.138 369.500,192.308 371.350,193.272 373.200,194.026 375.050,194.566 376.900,194.891 378.750,195.000 380.600,194.891 382.450,194.566 384.300,194.026 386.150,193.272 388.000,192.308 389.850,191.138 391.700,189.765 393.550,188.197 395.400,186.438 397.250,184.496 399.100,182.378 400.950,180.093 402.800,177.650 404.650,175.058 406.500,172.328 408.350,169.470 410.200,166.496 412.050,163.418 413.900,160.247 415.750,156.996 417.600,153.678 419.450,150.306 421.300,146.893 423.150,143.453 425.000,140.000\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"2.4\"/><text x=\"40.00\" y=\"45.00\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#223047\" text-anchor=\"middle\">y</text><text x=\"443.00\" y=\"166.00\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#223047\" text-anchor=\"middle\">t</text><line x1=\"101.250\" y1=\"57.000\" x2=\"286.250\" y2=\"57.000\" stroke=\"#7b8797\" stroke-width=\"1.2\"/><line x1=\"101.250\" y1=\"62.000\" x2=\"101.250\" y2=\"52.000\" stroke=\"#7b8797\" stroke-width=\"1.2\"/><line x1=\"286.250\" y1=\"62.000\" x2=\"286.250\" y2=\"52.000\" stroke=\"#7b8797\" stroke-width=\"1.2\"/><text x=\"193.75\" y=\"47.00\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#223047\" text-anchor=\"middle\">T</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Frekvensen är ett delat med periodtiden.</p></li><li><div class=\"facit-matte\">\\[f=\\frac{1}{T}=\\frac{1}{0{,}80}=1{,}25\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Frekvensen är \\(1{,}25\\ \\mathrm{Hz}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Frekvens: \\(f=\\dfrac{1}{T}\\)</p><div class=\"facit-matte\">\\[f=\\frac{1}{0{,}80}=1{,}25\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Frekvensen är 1,25 Hz.</p></div>",
     "familj": "Amplitud, period, fart och acceleration",
     "formaga": [
       "procedur"
@@ -5260,7 +5260,7 @@ window.BANK2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "svarEnhet": "Hz",
-    "ledtrad": "<p>Frekvensen är ett delat med periodtiden. Period och frekvens är varandras inverser: \\(f=1/T\\).</p>",
+    "ledtrad": "<p>Hur många svängningar hinns med på en sekund?</p>",
     "familjTidigare": [
       "Amplitud, period och frekvens"
     ],
@@ -5276,7 +5276,7 @@ window.BANK2 = [
     "typ": "avläsa amplitud och periodtid ur ett läge-tid-diagram, ur diagram, sökt amplitud och tid",
     "poang": "(2/0/0)",
     "t": "<p>Bestäm amplituden och periodtiden ur diagrammet.</p><span class=\"fig bred\"><svg viewBox=\"10.593 5.778 298.431 145.333\" width=\"620\" height=\"302\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Läge-tid-diagram för en harmonisk svängning.\" xmlns=\"http://www.w3.org/2000/svg\"><title>Läge-tid-diagram för en harmonisk svängning.</title><g transform=\"translate(7,-11)\"><line x1=\"46\" y1=\"92\" x2=\"282.2\" y2=\"92\" stroke=\"#2B2527\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><polygon points=\"290.8,92 282.8,95.6 282.8,88.4\" fill=\"#2B2527\"/><line x1=\"46\" y1=\"154\" x2=\"46\" y2=\"32.6\" stroke=\"#2B2527\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><polygon points=\"46,24 49.6,32 42.4,32\" fill=\"#2B2527\"/><text x=\"288.8\" y=\"124\" text-anchor=\"end\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9.5\" font-weight=\"400\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">t / s</text><g transform=\"rotate(-90 16 92)\"><text x=\"16\" y=\"92\" text-anchor=\"middle\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9.5\" font-weight=\"400\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">x / cm</text></g><line x1=\"82.8\" y1=\"92\" x2=\"82.8\" y2=\"97\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text x=\"82.8\" y=\"109\" text-anchor=\"middle\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"400\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">0,4</text><line x1=\"119.6\" y1=\"92\" x2=\"119.6\" y2=\"97\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text x=\"119.6\" y=\"109\" text-anchor=\"middle\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"400\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">0,8</text><line x1=\"156.4\" y1=\"92\" x2=\"156.4\" y2=\"97\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text x=\"156.4\" y=\"109\" text-anchor=\"middle\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"400\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">1,2</text><line x1=\"193.2\" y1=\"92\" x2=\"193.2\" y2=\"97\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text x=\"193.2\" y=\"109\" text-anchor=\"middle\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"400\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">1,6</text><line x1=\"230\" y1=\"92\" x2=\"230\" y2=\"97\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text x=\"230\" y=\"109\" text-anchor=\"middle\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"400\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">2,0</text><line x1=\"266.8\" y1=\"92\" x2=\"266.8\" y2=\"97\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text x=\"266.8\" y=\"109\" text-anchor=\"middle\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"400\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">2,4</text><line x1=\"41\" y1=\"46\" x2=\"46\" y2=\"46\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text x=\"37\" y=\"49.5\" text-anchor=\"end\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"400\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">6</text><line x1=\"41\" y1=\"69\" x2=\"46\" y2=\"69\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text x=\"37\" y=\"72.5\" text-anchor=\"end\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"400\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">3</text><line x1=\"41\" y1=\"115\" x2=\"46\" y2=\"115\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text x=\"37\" y=\"118.5\" text-anchor=\"end\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"400\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">−3</text><line x1=\"41\" y1=\"138\" x2=\"46\" y2=\"138\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text x=\"37\" y=\"141.5\" text-anchor=\"end\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"400\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">−6</text><path d=\"M 46 92 L 46.85 89.78 L 47.7 87.56 L 48.55 85.35 L 49.4 83.16 L 50.25 80.99 L 51.1 78.85 L 51.94 76.73 L 52.79 74.65 L 53.64 72.62 L 54.49 70.62 L 55.34 68.68 L 56.19 66.79 L 57.04 64.96 L 57.89 63.2 L 58.74 61.5 L 59.59 59.87 L 60.44 58.32 L 61.29 56.84 L 62.14 55.45 L 62.98 54.14 L 63.83 52.92 L 64.68 51.8 L 65.53 50.76 L 66.38 49.83 L 67.23 48.99 L 68.08 48.25 L 68.93 47.62 L 69.78 47.08 L 70.63 46.66 L 71.48 46.34 L 72.33 46.12 L 73.18 46.01 L 74.02 46.01 L 74.87 46.12 L 75.72 46.34 L 76.57 46.66 L 77.42 47.08 L 78.27 47.62 L 79.12 48.25 L 79.97 48.99 L 80.82 49.83 L 81.67 50.76 L 82.52 51.8 L 83.37 52.92 L 84.22 54.14 L 85.06 55.45 L 85.91 56.84 L 86.76 58.32 L 87.61 59.87 L 88.46 61.5 L 89.31 63.2 L 90.16 64.96 L 91.01 66.79 L 91.86 68.68 L 92.71 70.62 L 93.56 72.62 L 94.41 74.65 L 95.26 76.73 L 96.1 78.85 L 96.95 80.99 L 97.8 83.16 L 98.65 85.35 L 99.5 87.56 L 100.35 89.78 L 101.2 92 L 102.05 94.22 L 102.9 96.44 L 103.75 98.65 L 104.6 100.84 L 105.45 103.01 L 106.3 105.15 L 107.14 107.27 L 107.99 109.35 L 108.84 111.38 L 109.69 113.38 L 110.54 115.32 L 111.39 117.21 L 112.24 119.04 L 113.09 120.8 L 113.94 122.5 L 114.79 124.13 L 115.64 125.68 L 116.49 127.16 L 117.34 128.55 L 118.18 129.86 L 119.03 131.08 L 119.88 132.2 L 120.73 133.24 L 121.58 134.17 L 122.43 135.01 L 123.28 135.75 L 124.13 136.38 L 124.98 136.92 L 125.83 137.34 L 126.68 137.66 L 127.53 137.88 L 128.38 137.99 L 129.22 137.99 L 130.07 137.88 L 130.92 137.66 L 131.77 137.34 L 132.62 136.92 L 133.47 136.38 L 134.32 135.75 L 135.17 135.01 L 136.02 134.17 L 136.87 133.24 L 137.72 132.2 L 138.57 131.08 L 139.42 129.86 L 140.26 128.55 L 141.11 127.16 L 141.96 125.68 L 142.81 124.13 L 143.66 122.5 L 144.51 120.8 L 145.36 119.04 L 146.21 117.21 L 147.06 115.32 L 147.91 113.38 L 148.76 111.38 L 149.61 109.35 L 150.46 107.27 L 151.3 105.15 L 152.15 103.01 L 153 100.84 L 153.85 98.65 L 154.7 96.44 L 155.55 94.22 L 156.4 92 L 157.25 89.78 L 158.1 87.56 L 158.95 85.35 L 159.8 83.16 L 160.65 80.99 L 161.5 78.85 L 162.34 76.73 L 163.19 74.65 L 164.04 72.62 L 164.89 70.62 L 165.74 68.68 L 166.59 66.79 L 167.44 64.96 L 168.29 63.2 L 169.14 61.5 L 169.99 59.87 L 170.84 58.32 L 171.69 56.84 L 172.54 55.45 L 173.38 54.14 L 174.23 52.92 L 175.08 51.8 L 175.93 50.76 L 176.78 49.83 L 177.63 48.99 L 178.48 48.25 L 179.33 47.62 L 180.18 47.08 L 181.03 46.66 L 181.88 46.34 L 182.73 46.12 L 183.58 46.01 L 184.42 46.01 L 185.27 46.12 L 186.12 46.34 L 186.97 46.66 L 187.82 47.08 L 188.67 47.62 L 189.52 48.25 L 190.37 48.99 L 191.22 49.83 L 192.07 50.76 L 192.92 51.8 L 193.77 52.92 L 194.62 54.14 L 195.46 55.45 L 196.31 56.84 L 197.16 58.32 L 198.01 59.87 L 198.86 61.5 L 199.71 63.2 L 200.56 64.96 L 201.41 66.79 L 202.26 68.68 L 203.11 70.62 L 203.96 72.62 L 204.81 74.65 L 205.66 76.73 L 206.5 78.85 L 207.35 80.99 L 208.2 83.16 L 209.05 85.35 L 209.9 87.56 L 210.75 89.78 L 211.6 92 L 212.45 94.22 L 213.3 96.44 L 214.15 98.65 L 215 100.84 L 215.85 103.01 L 216.7 105.15 L 217.54 107.27 L 218.39 109.35 L 219.24 111.38 L 220.09 113.38 L 220.94 115.32 L 221.79 117.21 L 222.64 119.04 L 223.49 120.8 L 224.34 122.5 L 225.19 124.13 L 226.04 125.68 L 226.89 127.16 L 227.74 128.55 L 228.58 129.86 L 229.43 131.08 L 230.28 132.2 L 231.13 133.24 L 231.98 134.17 L 232.83 135.01 L 233.68 135.75 L 234.53 136.38 L 235.38 136.92 L 236.23 137.34 L 237.08 137.66 L 237.93 137.88 L 238.78 137.99 L 239.62 137.99 L 240.47 137.88 L 241.32 137.66 L 242.17 137.34 L 243.02 136.92 L 243.87 136.38 L 244.72 135.75 L 245.57 135.01 L 246.42 134.17 L 247.27 133.24 L 248.12 132.2 L 248.97 131.08 L 249.82 129.86 L 250.66 128.55 L 251.51 127.16 L 252.36 125.68 L 253.21 124.13 L 254.06 122.5 L 254.91 120.8 L 255.76 119.04 L 256.61 117.21 L 257.46 115.32 L 258.31 113.38 L 259.16 111.38 L 260.01 109.35 L 260.86 107.27 L 261.7 105.15 L 262.55 103.01 L 263.4 100.84 L 264.25 98.65 L 265.1 96.44 L 265.95 94.22 L 266.8 92\" fill=\"none\" stroke=\"#2A5D9E\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">A</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Amplituden är det största avståndet från jämviktsläget</p><div class=\"facit-matte\">\\[x=0\\].</div></div></li><li><div class=\"facit-matte\">\\[A=6{,}0\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Amplituden är \\(6{,}0\\ \\mathrm{cm}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">T</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Periodtiden avläses mellan två likadana lägen med samma rörelseriktning, till exempel två toppar.</p></li><li><div class=\"facit-matte\">\\[T=1{,}2\\ \\mathrm s\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Periodtiden är \\(1{,}2\\ \\mathrm s\\).</p><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\">Tiden från en topp till nästa botten är bara en halv period.</p></li></ol></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Amplituden är det största avståndet från jämviktsläget</p><p>Kurvans toppar ligger 6,0 cm från jämviktsläget.</p></li><li><p class=\"facit-rubrik\">Periodtiden är tiden mellan två toppar</p><p>Avståndet mellan två toppar i diagrammet är 1,2 s.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Amplituden är 6,0 cm och periodtiden 1,2 s.</p></div>",
     "familj": "Amplitud, period, fart och acceleration",
     "formaga": [
       "procedur"
@@ -5286,7 +5286,7 @@ window.BANK2 = [
     "rättSvar": null,
     "tolerans": null,
     "självrättning": false,
-    "ledtrad": "<p>Amplituden är det största avståndet från jämviktsläget \\(x=0\\).</p>",
+    "ledtrad": "<p>Mellan vilka två punkter på kurvan läser du av amplituden, och mellan vilka läser du av periodtiden?</p>",
     "familjTidigare": [
       "Amplitud, period och frekvens"
     ],
@@ -5302,7 +5302,7 @@ window.BANK2 = [
     "typ": "beräkna vinkelfrekvens ur periodtiden, ur text, sökt vinkelfrekvens",
     "poang": "(2/0/0)",
     "t": "<p>En harmonisk oscillator har perioden 0,50 s. Bestäm vinkelfrekvensen ω.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 280\" width=\"480\" height=\"280\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Sinusvåg med tydligt markerad period eller våglängd\" style=\"max-width:100%;height:auto\"><title>Sinusvåg med tydligt markerad period eller våglängd</title><rect width=\"480\" height=\"280\" fill=\"white\"/><line x1=\"45.000\" y1=\"140.000\" x2=\"435.700\" y2=\"140.000\" stroke=\"#7b8797\" stroke-width=\"2.4\"/><polygon points=\"442,140 433.0,136.0 433.0,144.0\" fill=\"#7b8797\"/><line x1=\"55.000\" y1=\"220.000\" x2=\"55.000\" y2=\"48.300\" stroke=\"#7b8797\" stroke-width=\"2.4\"/><polygon points=\"55,42 51.0,51.0 59.0,51.0\" fill=\"#7b8797\"/><polyline points=\"55.000,140.000 56.850,136.547 58.700,133.107 60.550,129.694 62.400,126.322 64.250,123.004 66.100,119.753 67.950,116.582 69.800,113.504 71.650,110.530 73.500,107.672 75.350,104.942 77.200,102.350 79.050,99.907 80.900,97.622 82.750,95.504 84.600,93.562 86.450,91.803 88.300,90.235 90.150,88.862 92.000,87.692 93.850,86.728 95.700,85.974 97.550,85.434 99.400,85.109 101.250,85.000 103.100,85.109 104.950,85.434 106.800,85.974 108.650,86.728 110.500,87.692 112.350,88.862 114.200,90.235 116.050,91.803 117.900,93.562 119.750,95.504 121.600,97.622 123.450,99.907 125.300,102.350 127.150,104.942 129.000,107.672 130.850,110.530 132.700,113.504 134.550,116.582 136.400,119.753 138.250,123.004 140.100,126.322 141.950,129.694 143.800,133.107 145.650,136.547 147.500,140.000 149.350,143.453 151.200,146.893 153.050,150.306 154.900,153.678 156.750,156.996 158.600,160.247 160.450,163.418 162.300,166.496 164.150,169.470 166.000,172.328 167.850,175.058 169.700,177.650 171.550,180.093 173.400,182.378 175.250,184.496 177.100,186.438 178.950,188.197 180.800,189.765 182.650,191.138 184.500,192.308 186.350,193.272 188.200,194.026 190.050,194.566 191.900,194.891 193.750,195.000 195.600,194.891 197.450,194.566 199.300,194.026 201.150,193.272 203.000,192.308 204.850,191.138 206.700,189.765 208.550,188.197 210.400,186.438 212.250,184.496 214.100,182.378 215.950,180.093 217.800,177.650 219.650,175.058 221.500,172.328 223.350,169.470 225.200,166.496 227.050,163.418 228.900,160.247 230.750,156.996 232.600,153.678 234.450,150.306 236.300,146.893 238.150,143.453 240.000,140.000 241.850,136.547 243.700,133.107 245.550,129.694 247.400,126.322 249.250,123.004 251.100,119.753 252.950,116.582 254.800,113.504 256.650,110.530 258.500,107.672 260.350,104.942 262.200,102.350 264.050,99.907 265.900,97.622 267.750,95.504 269.600,93.562 271.450,91.803 273.300,90.235 275.150,88.862 277.000,87.692 278.850,86.728 280.700,85.974 282.550,85.434 284.400,85.109 286.250,85.000 288.100,85.109 289.950,85.434 291.800,85.974 293.650,86.728 295.500,87.692 297.350,88.862 299.200,90.235 301.050,91.803 302.900,93.562 304.750,95.504 306.600,97.622 308.450,99.907 310.300,102.350 312.150,104.942 314.000,107.672 315.850,110.530 317.700,113.504 319.550,116.582 321.400,119.753 323.250,123.004 325.100,126.322 326.950,129.694 328.800,133.107 330.650,136.547 332.500,140.000 334.350,143.453 336.200,146.893 338.050,150.306 339.900,153.678 341.750,156.996 343.600,160.247 345.450,163.418 347.300,166.496 349.150,169.470 351.000,172.328 352.850,175.058 354.700,177.650 356.550,180.093 358.400,182.378 360.250,184.496 362.100,186.438 363.950,188.197 365.800,189.765 367.650,191.138 369.500,192.308 371.350,193.272 373.200,194.026 375.050,194.566 376.900,194.891 378.750,195.000 380.600,194.891 382.450,194.566 384.300,194.026 386.150,193.272 388.000,192.308 389.850,191.138 391.700,189.765 393.550,188.197 395.400,186.438 397.250,184.496 399.100,182.378 400.950,180.093 402.800,177.650 404.650,175.058 406.500,172.328 408.350,169.470 410.200,166.496 412.050,163.418 413.900,160.247 415.750,156.996 417.600,153.678 419.450,150.306 421.300,146.893 423.150,143.453 425.000,140.000\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"2.4\"/><text x=\"40.00\" y=\"45.00\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#223047\" text-anchor=\"middle\">y</text><text x=\"443.00\" y=\"166.00\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#223047\" text-anchor=\"middle\">t</text><line x1=\"101.250\" y1=\"57.000\" x2=\"286.250\" y2=\"57.000\" stroke=\"#7b8797\" stroke-width=\"1.2\"/><line x1=\"101.250\" y1=\"62.000\" x2=\"101.250\" y2=\"52.000\" stroke=\"#7b8797\" stroke-width=\"1.2\"/><line x1=\"286.250\" y1=\"62.000\" x2=\"286.250\" y2=\"52.000\" stroke=\"#7b8797\" stroke-width=\"1.2\"/><text x=\"193.75\" y=\"47.00\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#223047\" text-anchor=\"middle\">T</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">En hel period motsvarar fasändringen \\(2\\pi\\) radianer.</p></li><li><div class=\"facit-matte\">\\[\\omega=\\frac{2\\pi}{T}=\\frac{2\\pi}{0{,}50}=12{,}57\\ \\mathrm{rad/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vinkelfrekvensen är ungefär \\(12{,}6\\ \\mathrm{rad/s}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelfrekvens: \\(\\omega=\\dfrac{2\\pi}{T}\\)</p><div class=\"facit-matte\">\\[\\omega=\\frac{2\\pi}{0{,}50}\\approx12{,}6\\ \\mathrm{rad/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vinkelfrekvensen är cirka 13 rad/s.</p></div>",
     "familj": "Amplitud, period, fart och acceleration",
     "formaga": [
       "procedur"
@@ -5314,7 +5314,7 @@ window.BANK2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "svarEnhet": "rad/s",
-    "ledtrad": "<p>En hel period motsvarar fasändringen \\(2\\pi\\) radianer. Period och frekvens är varandras inverser: \\(f=1/T\\).</p>",
+    "ledtrad": "<p>Hur många radianer motsvarar en hel svängning?</p>",
     "familjTidigare": [
       "Amplitud, period och frekvens"
     ],
@@ -5330,7 +5330,7 @@ window.BANK2 = [
     "typ": "beräkna största fart ur amplitud och periodtid, ur diagram, sökt fart",
     "poang": "(2/0/0)",
     "t": "<p>En harmonisk svängning har amplituden 8,0 cm och periodtiden 0,64 s. Bestäm den största hastigheten.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 280\" width=\"480\" height=\"280\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Sinusvåg med tydligt markerad period eller våglängd\" style=\"max-width:100%;height:auto\"><title>Sinusvåg med tydligt markerad period eller våglängd</title><rect width=\"480\" height=\"280\" fill=\"white\"/><line x1=\"45.000\" y1=\"140.000\" x2=\"435.700\" y2=\"140.000\" stroke=\"#7b8797\" stroke-width=\"2.4\"/><polygon points=\"442,140 433.0,136.0 433.0,144.0\" fill=\"#7b8797\"/><line x1=\"55.000\" y1=\"220.000\" x2=\"55.000\" y2=\"48.300\" stroke=\"#7b8797\" stroke-width=\"2.4\"/><polygon points=\"55,42 51.0,51.0 59.0,51.0\" fill=\"#7b8797\"/><polyline points=\"55.000,140.000 56.850,136.547 58.700,133.107 60.550,129.694 62.400,126.322 64.250,123.004 66.100,119.753 67.950,116.582 69.800,113.504 71.650,110.530 73.500,107.672 75.350,104.942 77.200,102.350 79.050,99.907 80.900,97.622 82.750,95.504 84.600,93.562 86.450,91.803 88.300,90.235 90.150,88.862 92.000,87.692 93.850,86.728 95.700,85.974 97.550,85.434 99.400,85.109 101.250,85.000 103.100,85.109 104.950,85.434 106.800,85.974 108.650,86.728 110.500,87.692 112.350,88.862 114.200,90.235 116.050,91.803 117.900,93.562 119.750,95.504 121.600,97.622 123.450,99.907 125.300,102.350 127.150,104.942 129.000,107.672 130.850,110.530 132.700,113.504 134.550,116.582 136.400,119.753 138.250,123.004 140.100,126.322 141.950,129.694 143.800,133.107 145.650,136.547 147.500,140.000 149.350,143.453 151.200,146.893 153.050,150.306 154.900,153.678 156.750,156.996 158.600,160.247 160.450,163.418 162.300,166.496 164.150,169.470 166.000,172.328 167.850,175.058 169.700,177.650 171.550,180.093 173.400,182.378 175.250,184.496 177.100,186.438 178.950,188.197 180.800,189.765 182.650,191.138 184.500,192.308 186.350,193.272 188.200,194.026 190.050,194.566 191.900,194.891 193.750,195.000 195.600,194.891 197.450,194.566 199.300,194.026 201.150,193.272 203.000,192.308 204.850,191.138 206.700,189.765 208.550,188.197 210.400,186.438 212.250,184.496 214.100,182.378 215.950,180.093 217.800,177.650 219.650,175.058 221.500,172.328 223.350,169.470 225.200,166.496 227.050,163.418 228.900,160.247 230.750,156.996 232.600,153.678 234.450,150.306 236.300,146.893 238.150,143.453 240.000,140.000 241.850,136.547 243.700,133.107 245.550,129.694 247.400,126.322 249.250,123.004 251.100,119.753 252.950,116.582 254.800,113.504 256.650,110.530 258.500,107.672 260.350,104.942 262.200,102.350 264.050,99.907 265.900,97.622 267.750,95.504 269.600,93.562 271.450,91.803 273.300,90.235 275.150,88.862 277.000,87.692 278.850,86.728 280.700,85.974 282.550,85.434 284.400,85.109 286.250,85.000 288.100,85.109 289.950,85.434 291.800,85.974 293.650,86.728 295.500,87.692 297.350,88.862 299.200,90.235 301.050,91.803 302.900,93.562 304.750,95.504 306.600,97.622 308.450,99.907 310.300,102.350 312.150,104.942 314.000,107.672 315.850,110.530 317.700,113.504 319.550,116.582 321.400,119.753 323.250,123.004 325.100,126.322 326.950,129.694 328.800,133.107 330.650,136.547 332.500,140.000 334.350,143.453 336.200,146.893 338.050,150.306 339.900,153.678 341.750,156.996 343.600,160.247 345.450,163.418 347.300,166.496 349.150,169.470 351.000,172.328 352.850,175.058 354.700,177.650 356.550,180.093 358.400,182.378 360.250,184.496 362.100,186.438 363.950,188.197 365.800,189.765 367.650,191.138 369.500,192.308 371.350,193.272 373.200,194.026 375.050,194.566 376.900,194.891 378.750,195.000 380.600,194.891 382.450,194.566 384.300,194.026 386.150,193.272 388.000,192.308 389.850,191.138 391.700,189.765 393.550,188.197 395.400,186.438 397.250,184.496 399.100,182.378 400.950,180.093 402.800,177.650 404.650,175.058 406.500,172.328 408.350,169.470 410.200,166.496 412.050,163.418 413.900,160.247 415.750,156.996 417.600,153.678 419.450,150.306 421.300,146.893 423.150,143.453 425.000,140.000\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"2.4\"/><text x=\"40.00\" y=\"45.00\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#223047\" text-anchor=\"middle\">y</text><text x=\"443.00\" y=\"166.00\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#223047\" text-anchor=\"middle\">t</text><line x1=\"101.250\" y1=\"57.000\" x2=\"286.250\" y2=\"57.000\" stroke=\"#7b8797\" stroke-width=\"1.2\"/><line x1=\"101.250\" y1=\"62.000\" x2=\"101.250\" y2=\"52.000\" stroke=\"#7b8797\" stroke-width=\"1.2\"/><line x1=\"286.250\" y1=\"62.000\" x2=\"286.250\" y2=\"52.000\" stroke=\"#7b8797\" stroke-width=\"1.2\"/><text x=\"193.75\" y=\"47.00\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#223047\" text-anchor=\"middle\">T</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Den största farten är</p><div class=\"facit-matte\">\\[v_{\\max}=\\omega A\\].</div></div></li><li><p class=\"facit-metod\">Skriv amplituden i meter.</p></li><li><div class=\"facit-matte\">\\[A=8{,}0\\ \\mathrm{cm}=0{,}080\\ \\mathrm m\\]\\[\\omega=\\frac{2\\pi}{T}=\\frac{2\\pi}{0{,}64}=9{,}817\\ \\mathrm{rad/s}\\]\\[v_{\\max}=\\omega A=9{,}817\\cdot0{,}080=0{,}785\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den största farten är ungefär \\(0{,}79\\ \\mathrm{m/s}\\).</p><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\">Maxfarten uppnås i jämviktsläget.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelfrekvens: \\(\\omega=\\dfrac{2\\pi}{T}\\)</p><div class=\"facit-matte\">\\[\\omega=\\frac{2\\pi}{0{,}64}\\approx9{,}82\\ \\mathrm{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Största hastigheten: \\(v_\\text{max}=A\\omega\\)</p><p>Amplituden är 8,0 cm = 0,080 m.</p><div class=\"facit-matte\">\\[v_\\text{max}=0{,}080\\cdot9{,}82\\approx0{,}79\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den största hastigheten är cirka 0,79 m/s.</p></div>",
     "familj": "Amplitud, period, fart och acceleration",
     "formaga": [
       "procedur"
@@ -5342,7 +5342,7 @@ window.BANK2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "svarEnhet": "m/s",
-    "ledtrad": "<p>Den största farten är \\(v_{\\max}=\\omega A\\). Skriv amplituden i meter.</p>",
+    "ledtrad": "<p>I vilket läge är hastigheten störst? Hur hör den ihop med amplituden och periodtiden?</p>",
     "familjTidigare": [
       "Amplitud, period och frekvens"
     ],
@@ -5358,7 +5358,7 @@ window.BANK2 = [
     "typ": "beräkna största acceleration ur amplitud och frekvens, ur text, sökt acceleration",
     "poang": "(2/0/0)",
     "t": "<p>En oscillator har amplituden 5,0 cm och frekvensen 2,0 Hz. Bestäm största accelerationen.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 280\" width=\"480\" height=\"280\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Sinusvåg med tydligt markerad period eller våglängd\" style=\"max-width:100%;height:auto\"><title>Sinusvåg med tydligt markerad period eller våglängd</title><rect width=\"480\" height=\"280\" fill=\"white\"/><line x1=\"45.000\" y1=\"140.000\" x2=\"435.700\" y2=\"140.000\" stroke=\"#7b8797\" stroke-width=\"2.4\"/><polygon points=\"442,140 433.0,136.0 433.0,144.0\" fill=\"#7b8797\"/><line x1=\"55.000\" y1=\"220.000\" x2=\"55.000\" y2=\"48.300\" stroke=\"#7b8797\" stroke-width=\"2.4\"/><polygon points=\"55,42 51.0,51.0 59.0,51.0\" fill=\"#7b8797\"/><polyline points=\"55.000,140.000 56.850,136.547 58.700,133.107 60.550,129.694 62.400,126.322 64.250,123.004 66.100,119.753 67.950,116.582 69.800,113.504 71.650,110.530 73.500,107.672 75.350,104.942 77.200,102.350 79.050,99.907 80.900,97.622 82.750,95.504 84.600,93.562 86.450,91.803 88.300,90.235 90.150,88.862 92.000,87.692 93.850,86.728 95.700,85.974 97.550,85.434 99.400,85.109 101.250,85.000 103.100,85.109 104.950,85.434 106.800,85.974 108.650,86.728 110.500,87.692 112.350,88.862 114.200,90.235 116.050,91.803 117.900,93.562 119.750,95.504 121.600,97.622 123.450,99.907 125.300,102.350 127.150,104.942 129.000,107.672 130.850,110.530 132.700,113.504 134.550,116.582 136.400,119.753 138.250,123.004 140.100,126.322 141.950,129.694 143.800,133.107 145.650,136.547 147.500,140.000 149.350,143.453 151.200,146.893 153.050,150.306 154.900,153.678 156.750,156.996 158.600,160.247 160.450,163.418 162.300,166.496 164.150,169.470 166.000,172.328 167.850,175.058 169.700,177.650 171.550,180.093 173.400,182.378 175.250,184.496 177.100,186.438 178.950,188.197 180.800,189.765 182.650,191.138 184.500,192.308 186.350,193.272 188.200,194.026 190.050,194.566 191.900,194.891 193.750,195.000 195.600,194.891 197.450,194.566 199.300,194.026 201.150,193.272 203.000,192.308 204.850,191.138 206.700,189.765 208.550,188.197 210.400,186.438 212.250,184.496 214.100,182.378 215.950,180.093 217.800,177.650 219.650,175.058 221.500,172.328 223.350,169.470 225.200,166.496 227.050,163.418 228.900,160.247 230.750,156.996 232.600,153.678 234.450,150.306 236.300,146.893 238.150,143.453 240.000,140.000 241.850,136.547 243.700,133.107 245.550,129.694 247.400,126.322 249.250,123.004 251.100,119.753 252.950,116.582 254.800,113.504 256.650,110.530 258.500,107.672 260.350,104.942 262.200,102.350 264.050,99.907 265.900,97.622 267.750,95.504 269.600,93.562 271.450,91.803 273.300,90.235 275.150,88.862 277.000,87.692 278.850,86.728 280.700,85.974 282.550,85.434 284.400,85.109 286.250,85.000 288.100,85.109 289.950,85.434 291.800,85.974 293.650,86.728 295.500,87.692 297.350,88.862 299.200,90.235 301.050,91.803 302.900,93.562 304.750,95.504 306.600,97.622 308.450,99.907 310.300,102.350 312.150,104.942 314.000,107.672 315.850,110.530 317.700,113.504 319.550,116.582 321.400,119.753 323.250,123.004 325.100,126.322 326.950,129.694 328.800,133.107 330.650,136.547 332.500,140.000 334.350,143.453 336.200,146.893 338.050,150.306 339.900,153.678 341.750,156.996 343.600,160.247 345.450,163.418 347.300,166.496 349.150,169.470 351.000,172.328 352.850,175.058 354.700,177.650 356.550,180.093 358.400,182.378 360.250,184.496 362.100,186.438 363.950,188.197 365.800,189.765 367.650,191.138 369.500,192.308 371.350,193.272 373.200,194.026 375.050,194.566 376.900,194.891 378.750,195.000 380.600,194.891 382.450,194.566 384.300,194.026 386.150,193.272 388.000,192.308 389.850,191.138 391.700,189.765 393.550,188.197 395.400,186.438 397.250,184.496 399.100,182.378 400.950,180.093 402.800,177.650 404.650,175.058 406.500,172.328 408.350,169.470 410.200,166.496 412.050,163.418 413.900,160.247 415.750,156.996 417.600,153.678 419.450,150.306 421.300,146.893 423.150,143.453 425.000,140.000\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"2.4\"/><text x=\"40.00\" y=\"45.00\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#223047\" text-anchor=\"middle\">y</text><text x=\"443.00\" y=\"166.00\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#223047\" text-anchor=\"middle\">t</text><line x1=\"101.250\" y1=\"57.000\" x2=\"286.250\" y2=\"57.000\" stroke=\"#7b8797\" stroke-width=\"1.2\"/><line x1=\"101.250\" y1=\"62.000\" x2=\"101.250\" y2=\"52.000\" stroke=\"#7b8797\" stroke-width=\"1.2\"/><line x1=\"286.250\" y1=\"62.000\" x2=\"286.250\" y2=\"52.000\" stroke=\"#7b8797\" stroke-width=\"1.2\"/><text x=\"193.75\" y=\"47.00\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#223047\" text-anchor=\"middle\">T</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Accelerationens största belopp är</p><div class=\"facit-matte\">\\[a_{\\max}=\\omega^2A\\].</div></div></li><li><div class=\"facit-matte\">\\[A=5{,}0\\ \\mathrm{cm}=0{,}050\\ \\mathrm m\\]\\[\\omega=2\\pi f=2\\pi\\cdot2{,}0=12{,}57\\ \\mathrm{rad/s}\\]\\[a_{\\max}=\\omega^2A=12{,}57^2\\cdot0{,}050=7{,}90\\ \\mathrm{m/s^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det största accelerationsbeloppet är \\(7{,}9\\ \\mathrm{m/s^2}\\).</p><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\">Maxaccelerationen uppnås i vändlägena.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelfrekvens: \\(\\omega=2\\pi f\\)</p><div class=\"facit-matte\">\\[\\omega=2\\pi\\cdot2{,}0\\approx12{,}6\\ \\mathrm{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Största accelerationen: \\(a_\\text{max}=A\\omega^2\\)</p><p>Amplituden är 5,0 cm = 0,050 m.</p><div class=\"facit-matte\">\\[a_\\text{max}=0{,}050\\cdot12{,}57^2\\approx7{,}9\\ \\mathrm{m/s^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den största accelerationen är cirka 7,9 m/s².</p></div>",
     "familj": "Amplitud, period, fart och acceleration",
     "formaga": [
       "procedur"
@@ -5370,7 +5370,7 @@ window.BANK2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "svarEnhet": "m/s²",
-    "ledtrad": "<p>Accelerationens största belopp är \\(a_{\\max}=\\omega^2A\\). Period och frekvens är varandras inverser: \\(f=1/T\\).</p>",
+    "ledtrad": "<p>I vilket läge är accelerationen störst? Hur hör den ihop med amplituden och frekvensen?</p>",
     "familjTidigare": [
       "Amplitud, period och frekvens"
     ],
@@ -5386,7 +5386,7 @@ window.BANK2 = [
     "typ": "ange var farten och accelerationen är störst under en svängning, ur diagram, sökt läge",
     "poang": "(2/0/0)",
     "t": "<p>En kropp svänger mellan A och C med jämviktsläget B. Var är farten störst och var är accelerationens storlek störst?</p><span class=\"fig bred\"><svg viewBox=\"0.000 7.283 336.600 127.301\" width=\"620\" height=\"234\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Kropp som svänger mellan vändlägena A och C kring jämviktsläget B.\" xmlns=\"http://www.w3.org/2000/svg\"><title>Kropp som svänger mellan vändlägena A och C kring jämviktsläget B.</title><g transform=\"translate(-4.4,-21.64)\"><line x1=\"28\" y1=\"58\" x2=\"28\" y2=\"126\" stroke=\"#2B2527\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"26.4\" y1=\"62\" x2=\"17.4\" y2=\"71\" stroke=\"#9A959C\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"26.4\" y1=\"77\" x2=\"17.4\" y2=\"86\" stroke=\"#9A959C\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"26.4\" y1=\"92\" x2=\"17.4\" y2=\"101\" stroke=\"#9A959C\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"26.4\" y1=\"107\" x2=\"17.4\" y2=\"116\" stroke=\"#9A959C\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"26.4\" y1=\"122\" x2=\"17.4\" y2=\"131\" stroke=\"#9A959C\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><rect x=\"28\" y=\"126\" width=\"300\" height=\"6\" fill=\"#E6E8EC\"/><line x1=\"28\" y1=\"126\" x2=\"328\" y2=\"126\" stroke=\"#2B2527\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><path d=\"M 28 92 L 37 92 L 41.38 99 L 50.12 85 L 58.88 99 L 67.62 85 L 76.38 99 L 85.12 85 L 93.88 99 L 102.62 85 L 111.38 99 L 120.12 85 L 128.88 99 L 137.62 85 L 146.38 99 L 155.12 85 L 163.88 99 L 172.62 85 L 177 92 L 186 92\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"188\" y=\"77\" width=\"44\" height=\"30\" rx=\"4\" fill=\"#EDEEF1\" stroke=\"#2B2527\" stroke-width=\"2\"/><line x1=\"138\" y1=\"50\" x2=\"138\" y2=\"126\" stroke=\"#9A959C\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><text x=\"138\" y=\"44\" text-anchor=\"middle\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"12\" font-weight=\"700\" fill=\"#2B2527\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">A</text><text x=\"138\" y=\"148\" text-anchor=\"middle\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9.5\" font-weight=\"400\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">vändläge</text><line x1=\"210\" y1=\"50\" x2=\"210\" y2=\"126\" stroke=\"#9A959C\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><text x=\"210\" y=\"44\" text-anchor=\"middle\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"12\" font-weight=\"700\" fill=\"#2B2527\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">B</text><text x=\"210\" y=\"148\" text-anchor=\"middle\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9.5\" font-weight=\"400\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">jämviktsläge</text><line x1=\"282\" y1=\"50\" x2=\"282\" y2=\"126\" stroke=\"#9A959C\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><text x=\"282\" y=\"44\" text-anchor=\"middle\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"12\" font-weight=\"700\" fill=\"#2B2527\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">C</text><text x=\"282\" y=\"148\" text-anchor=\"middle\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9.5\" font-weight=\"400\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">vändläge</text><line x1=\"144\" y1=\"136\" x2=\"265.9\" y2=\"136\" stroke=\"#2A5D9E\" stroke-width=\"1.9\" stroke-linecap=\"round\"/><polygon points=\"276,136 266.5,140.4 266.5,131.6\" fill=\"#2A5D9E\"/><line x1=\"276\" y1=\"136\" x2=\"154.1\" y2=\"136\" stroke=\"#2A5D9E\" stroke-width=\"1.9\" stroke-linecap=\"round\"/><polygon points=\"144,136 153.5,131.6 153.5,140.4\" fill=\"#2A5D9E\"/></g></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Vid harmonisk svängning gäller \\(a=-\\omega^2x\\), medan rörelseenergin är störst när fjäderenergin är minst.</p></li><li><div class=\"facit-matte\">\\[|v|_{\\max}\\text{ vid }x=0,\\qquad |a|_{\\max}=\\omega^2A\\text{ vid }x=\\pm A\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Farten är störst i jämviktsläget B. Accelerationens belopp är störst i vändlägena A och C.</p><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\">I vändlägena är farten noll, trots att accelerationen är som störst.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Farten är störst i jämviktsläget</p><p>I B är fjäderenergin minst. Där är rörelseenergin störst.</p></li><li><p class=\"facit-rubrik\">Accelerationen är proportionell mot elongationen: \\(a=-\\omega^2x\\)</p><p>Avståndet från jämviktsläget är störst i vändlägena. Där är farten noll.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Farten är störst i B. Accelerationens storlek är störst i A och C.</p></div>",
     "familj": "Amplitud, period, fart och acceleration",
     "formaga": [
       "procedur"
@@ -5396,7 +5396,7 @@ window.BANK2 = [
     "rättSvar": null,
     "tolerans": null,
     "självrättning": false,
-    "ledtrad": "<p>Vid harmonisk svängning gäller \\(a=-\\omega^2x\\), medan rörelseenergin är störst när fjäderenergin är minst.</p>",
+    "ledtrad": "<p>I vilket läge är kroppen stilla ett ögonblick? I vilket läge är kraften på den noll?</p>",
     "familjTidigare": [
       "Amplitud, period och frekvens"
     ],
@@ -5412,7 +5412,7 @@ window.BANK2 = [
     "typ": "resonera om hur periodtiden ändras när massan fyrdubblas, ur text, sökt jämförelse",
     "poang": "(1/0/0)",
     "t": "<p>En vikt svänger i en fjäder. Vikten byts mot en med fyra gånger så stor massa. Hur ändras periodtiden?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 280\" width=\"480\" height=\"280\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Fjäder och massa; förlängning från referensläge\" style=\"max-width:100%;height:auto\"><title>Fjäder och massa; förlängning från referensläge</title><rect width=\"480\" height=\"280\" fill=\"white\"/><line x1=\"60.000\" y1=\"65.000\" x2=\"60.000\" y2=\"205.000\" stroke=\"#223047\" stroke-width=\"2\"/><line x1=\"50.000\" y1=\"205.000\" x2=\"440.000\" y2=\"205.000\" stroke=\"#7b8797\" stroke-width=\"2\"/><polyline points=\"60.000,170.000 75.000,170.000 75.000,177.000 82.750,163.000 90.500,177.000 98.250,163.000 106.000,177.000 113.750,163.000 121.500,177.000 129.250,163.000 137.000,177.000 144.750,163.000 152.500,177.000 160.250,163.000 168.000,177.000 175.750,163.000 183.500,177.000 191.250,163.000 199.000,177.000 206.750,163.000 214.500,177.000 222.250,163.000 230.000,177.000 230.000,170.000 245.000,170.000\" fill=\"none\" stroke=\"#223047\" stroke-width=\"2\"/><rect x=\"245\" y=\"145\" width=\"60\" height=\"60\" rx=\"3\" fill=\"#eaf2f8\" stroke=\"#223047\" stroke-width=\"2\"/><text x=\"275.00\" y=\"180.00\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"#223047\" text-anchor=\"middle\">m</text><text x=\"153.00\" y=\"148.00\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"#223047\" text-anchor=\"middle\">k</text><line x1=\"225.000\" y1=\"120.000\" x2=\"225.000\" y2=\"225.000\" stroke=\"#7b8797\" stroke-width=\"1\" stroke-dasharray=\"5 5\"/><line x1=\"225.000\" y1=\"240.000\" x2=\"275.000\" y2=\"240.000\" stroke=\"#7b8797\" stroke-width=\"1.2\"/><line x1=\"225.000\" y1=\"245.000\" x2=\"225.000\" y2=\"235.000\" stroke=\"#7b8797\" stroke-width=\"1.2\"/><line x1=\"275.000\" y1=\"245.000\" x2=\"275.000\" y2=\"235.000\" stroke=\"#7b8797\" stroke-width=\"1.2\"/><text x=\"250.00\" y=\"230.00\" font-family=\"Arial, sans-serif\" font-size=\"15.75\" fill=\"#223047\" text-anchor=\"middle\">x</text><text x=\"225.00\" y=\"103.00\" font-family=\"Arial, sans-serif\" font-size=\"15.75\" fill=\"#7b8797\" text-anchor=\"middle\">x = 0</text><line x1=\"350.000\" y1=\"150.000\" x2=\"403.700\" y2=\"150.000\" stroke=\"#b54b42\" stroke-width=\"2.4\"/><polygon points=\"410,150 401.0,146.0 401.0,154.0\" fill=\"#b54b42\"/><line x1=\"410.000\" y1=\"170.000\" x2=\"356.300\" y2=\"170.000\" stroke=\"#b54b42\" stroke-width=\"2.4\"/><polygon points=\"350,170 359.0,174.0 359.0,166.0\" fill=\"#b54b42\"/><text x=\"380.00\" y=\"130.00\" font-family=\"Arial, sans-serif\" font-size=\"15.75\" fill=\"#223047\" text-anchor=\"middle\">svängning</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">För samma fjäder är periodtiden proportionell mot kvadratroten ur massan.</p></li><li><div class=\"facit-matte\">\\[T=2\\pi\\sqrt{\\frac{m}{k}}\\]\\[\\frac{T_2}{T_1}=\\sqrt{\\frac{m_2}{m_1}}=\\sqrt4=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Periodtiden blir dubbelt så lång.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Periodtid i en fjäder: \\(T=2\\pi\\sqrt{\\dfrac{m}{k}}\\)</p><p>Periodtiden är proportionell mot \\(\\sqrt{m}\\).</p><div class=\"facit-matte\">\\[\\frac{T_2}{T_1}=\\sqrt{\\frac{4m}{m}}=\\sqrt{4}=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Periodtiden blir dubbelt så lång.</p></div>",
     "familj": "Fjäderoscillatorn",
     "formaga": [
       "procedur"
@@ -5422,7 +5422,7 @@ window.BANK2 = [
     "rättSvar": null,
     "tolerans": null,
     "självrättning": false,
-    "ledtrad": "<p>För samma fjäder är periodtiden proportionell mot kvadratroten ur massan.</p>",
+    "ledtrad": "<p>Var i formeln för periodtiden står massan? Vad händer med roten när massan blir fyra gånger så stor?</p>",
     "familjTidigare": [
       "Amplitud, period och frekvens"
     ],
@@ -5438,7 +5438,7 @@ window.BANK2 = [
     "typ": "bestämma periodtid genom att först ta fram fjäderkonstanten ur jämviktsläget, ur diagram, sökt tid",
     "poang": "(1/2/0)",
     "t": "<p>En vikt med massan 0,45 kg förlänger en fjäder 7,5 cm i jämvikt. Vikten dras ned lite och släpps. Bestäm svängningens periodtid.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 280\" width=\"480\" height=\"280\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Fjäder och massa; förlängning från referensläge\" style=\"max-width:100%;height:auto\"><title>Fjäder och massa; förlängning från referensläge</title><rect width=\"480\" height=\"280\" fill=\"white\"/><line x1=\"170.000\" y1=\"40.000\" x2=\"310.000\" y2=\"40.000\" stroke=\"#223047\" stroke-width=\"2\"/><polyline points=\"240.000,40.000 240.000,55.000 247.000,55.000 233.000,59.500 247.000,64.000 233.000,68.500 247.000,73.000 233.000,77.500 247.000,82.000 233.000,86.500 247.000,91.000 233.000,95.500 247.000,100.000 233.000,104.500 247.000,109.000 233.000,113.500 247.000,118.000 233.000,122.500 247.000,127.000 233.000,131.500 247.000,136.000 233.000,140.500 247.000,145.000 240.000,145.000 240.000,160.000\" fill=\"none\" stroke=\"#223047\" stroke-width=\"2\"/><rect x=\"215\" y=\"160\" width=\"50\" height=\"40\" rx=\"3\" fill=\"#eaf2f8\" stroke=\"#223047\" stroke-width=\"2\"/><text x=\"240.00\" y=\"185.00\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"#223047\" text-anchor=\"middle\">m</text><text x=\"278.00\" y=\"104.00\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"#223047\" text-anchor=\"middle\">k</text><line x1=\"285.000\" y1=\"100.000\" x2=\"370.000\" y2=\"100.000\" stroke=\"#7b8797\" stroke-width=\"1\" stroke-dasharray=\"5 5\"/><line x1=\"330.000\" y1=\"100.000\" x2=\"330.000\" y2=\"160.000\" stroke=\"#7b8797\" stroke-width=\"1.2\"/><line x1=\"325.000\" y1=\"100.000\" x2=\"335.000\" y2=\"100.000\" stroke=\"#7b8797\" stroke-width=\"1.2\"/><line x1=\"325.000\" y1=\"160.000\" x2=\"335.000\" y2=\"160.000\" stroke=\"#7b8797\" stroke-width=\"1.2\"/><text x=\"354.00\" y=\"130.00\" font-family=\"Arial, sans-serif\" font-size=\"15.75\" fill=\"#223047\" text-anchor=\"middle\">x</text><text x=\"368.00\" y=\"90.00\" font-family=\"Arial, sans-serif\" font-size=\"14.63\" fill=\"#7b8797\" text-anchor=\"middle\">x = 0</text><line x1=\"390.000\" y1=\"135.000\" x2=\"390.000\" y2=\"183.700\" stroke=\"#b54b42\" stroke-width=\"2.4\"/><polygon points=\"390,190 394.0,181.0 386.0,181.0\" fill=\"#b54b42\"/><line x1=\"410.000\" y1=\"190.000\" x2=\"410.000\" y2=\"141.300\" stroke=\"#b54b42\" stroke-width=\"2.4\"/><polygon points=\"410,135 406.0,144.0 414.0,144.0\" fill=\"#b54b42\"/><text x=\"390.00\" y=\"221.00\" font-family=\"Arial, sans-serif\" font-size=\"15.75\" fill=\"#223047\" text-anchor=\"middle\">svängning</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Använd först jämviktsläget för att bestämma fjäderkonstanten.</p></li><li><div class=\"facit-matte\">\\[kx=mg\\quad\\Longrightarrow\\quad k=\\frac{mg}{x}\\]\\[k=\\frac{0{,}45\\cdot9{,}82}{0{,}075}=58{,}92\\ \\mathrm{N/m}\\]</div></li><li><p>Sätt sedan in \\(k\\) i periodformeln.</p></li><li><div class=\"facit-matte\">\\[T=2\\pi\\sqrt{\\frac{m}{k}}=2\\pi\\sqrt{\\frac{0{,}45}{58{,}92}}=0{,}549\\ \\mathrm s\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Periodtiden är ungefär \\(0{,}55\\ \\mathrm s\\).</p><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\">Eftersom \\(k=mg/x\\) kan resultatet även skrivas \\(T=2\\pi\\sqrt{x/g}\\).</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vikten hänger stilla: \\(kx=mg\\)</p><p>Förlängningen är 7,5 cm = 0,075 m.</p><div class=\"facit-matte\">\\[k=\\frac{0{,}45\\cdot9{,}82}{0{,}075}\\approx58{,}9\\ \\mathrm{N/m}\\]</div></li><li><p class=\"facit-rubrik\">Periodtid i en fjäder: \\(T=2\\pi\\sqrt{\\dfrac{m}{k}}\\)</p><div class=\"facit-matte\">\\[T=2\\pi\\sqrt{\\frac{0{,}45}{58{,}9}}\\approx0{,}55\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Periodtiden är cirka 0,55 s.</p></div>",
     "familj": "Fjäderoscillatorn",
     "formaga": [
       "procedur"
@@ -5450,7 +5450,7 @@ window.BANK2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "svarEnhet": "s",
-    "ledtrad": "<p>Använd först jämviktsläget för att bestämma fjäderkonstanten.</p>",
+    "ledtrad": "<p>Vad kan du bestämma när vikten hänger stilla? Vilka storheter behövs för periodtiden?</p>",
     "familjTidigare": [
       "Amplitud, period och frekvens"
     ],
@@ -5466,7 +5466,7 @@ window.BANK2 = [
     "typ": "beräkna farten vid en given elongation med energiprincipen, ur text, sökt fart",
     "poang": "(1/2/0)",
     "t": "<p>En kloss med massan 0,60 kg svänger friktionsfritt i en fjäder med k = 150 N/m och amplituden 10 cm. Bestäm farten när elongationen är 6,0 cm.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 280\" width=\"480\" height=\"280\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Fjäder och massa; förlängning från referensläge\" style=\"max-width:100%;height:auto\"><title>Fjäder och massa; förlängning från referensläge</title><rect width=\"480\" height=\"280\" fill=\"white\"/><line x1=\"60.000\" y1=\"65.000\" x2=\"60.000\" y2=\"205.000\" stroke=\"#223047\" stroke-width=\"2\"/><line x1=\"50.000\" y1=\"205.000\" x2=\"440.000\" y2=\"205.000\" stroke=\"#7b8797\" stroke-width=\"2\"/><polyline points=\"60.000,170.000 75.000,170.000 75.000,177.000 82.750,163.000 90.500,177.000 98.250,163.000 106.000,177.000 113.750,163.000 121.500,177.000 129.250,163.000 137.000,177.000 144.750,163.000 152.500,177.000 160.250,163.000 168.000,177.000 175.750,163.000 183.500,177.000 191.250,163.000 199.000,177.000 206.750,163.000 214.500,177.000 222.250,163.000 230.000,177.000 230.000,170.000 245.000,170.000\" fill=\"none\" stroke=\"#223047\" stroke-width=\"2\"/><rect x=\"245\" y=\"145\" width=\"60\" height=\"60\" rx=\"3\" fill=\"#eaf2f8\" stroke=\"#223047\" stroke-width=\"2\"/><text x=\"275.00\" y=\"180.00\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"#223047\" text-anchor=\"middle\">m</text><text x=\"153.00\" y=\"148.00\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"#223047\" text-anchor=\"middle\">k</text><line x1=\"225.000\" y1=\"120.000\" x2=\"225.000\" y2=\"225.000\" stroke=\"#7b8797\" stroke-width=\"1\" stroke-dasharray=\"5 5\"/><line x1=\"225.000\" y1=\"240.000\" x2=\"275.000\" y2=\"240.000\" stroke=\"#7b8797\" stroke-width=\"1.2\"/><line x1=\"225.000\" y1=\"245.000\" x2=\"225.000\" y2=\"235.000\" stroke=\"#7b8797\" stroke-width=\"1.2\"/><line x1=\"275.000\" y1=\"245.000\" x2=\"275.000\" y2=\"235.000\" stroke=\"#7b8797\" stroke-width=\"1.2\"/><text x=\"250.00\" y=\"230.00\" font-family=\"Arial, sans-serif\" font-size=\"15.75\" fill=\"#223047\" text-anchor=\"middle\">x</text><text x=\"225.00\" y=\"103.00\" font-family=\"Arial, sans-serif\" font-size=\"15.75\" fill=\"#7b8797\" text-anchor=\"middle\">x = 0</text><line x1=\"350.000\" y1=\"150.000\" x2=\"403.700\" y2=\"150.000\" stroke=\"#b54b42\" stroke-width=\"2.4\"/><polygon points=\"410,150 401.0,146.0 401.0,154.0\" fill=\"#b54b42\"/><line x1=\"410.000\" y1=\"170.000\" x2=\"356.300\" y2=\"170.000\" stroke=\"#b54b42\" stroke-width=\"2.4\"/><polygon points=\"350,170 359.0,174.0 359.0,166.0\" fill=\"#b54b42\"/><text x=\"380.00\" y=\"130.00\" font-family=\"Arial, sans-serif\" font-size=\"15.75\" fill=\"#223047\" text-anchor=\"middle\">svängning</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Den mekaniska energin bevaras.</p></li><li><p class=\"facit-metod\">I vändläget är all energi elastisk.</p></li><li><div class=\"facit-matte\">\\[\\frac{kA^2}{2}=\\frac{kx^2}{2}+\\frac{mv^2}{2}\\]\\[v=\\sqrt{\\frac{k}{m}(A^2-x^2)}\\]\\[v=\\sqrt{\\frac{150}{0{,}60}\\left(0{,}10^2-0{,}060^2\\right)}=1{,}265\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Farten är ungefär \\(1{,}3\\ \\mathrm{m/s}\\).</p><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\">Farten är lika stor vid \\(x=+6{,}0\\ \\mathrm{cm}\\) och \\(x=-6{,}0\\ \\mathrm{cm}\\), men riktningen kan vara olika.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin bevaras: \\(\\dfrac{kA^2}{2}=\\dfrac{kx^2}{2}+\\dfrac{mv^2}{2}\\)</p><p>I vändläget är hela energin fjäderenergi.</p><div class=\"facit-matte\">\\[v=\\sqrt{\\frac{k(A^2-x^2)}{m}}\\]</div><div class=\"facit-matte\">\\[v=\\sqrt{\\frac{150(0{,}10^2-0{,}060^2)}{0{,}60}}\\approx1{,}3\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Farten är cirka 1,3 m/s.</p></div>",
     "familj": "Fjäderoscillatorn",
     "formaga": [
       "procedur"
@@ -5476,7 +5476,7 @@ window.BANK2 = [
     "rättSvar": null,
     "tolerans": null,
     "självrättning": false,
-    "ledtrad": "<p>Den mekaniska energin bevaras. I vändläget är all energi elastisk.</p>",
+    "ledtrad": "<p>Hur stor är energin i vändläget? Hur är den fördelad när elongationen är 6,0 cm?</p>",
     "familjTidigare": [
       "Amplitud, period och frekvens"
     ],
@@ -5492,7 +5492,7 @@ window.BANK2 = [
     "typ": "beräkna acceleration och riktning ur elongationen, ur text, sökt acceleration och riktning",
     "poang": "(1/2/0)",
     "t": "<p>En kloss med massan 0,40 kg sitter i en fjäder med k = 80 N/m. I ett ögonblick är klossen 3,5 cm till höger om jämviktsläget. Bestäm accelerationen.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 280\" width=\"480\" height=\"280\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Fjäder och massa; förlängning från referensläge\" style=\"max-width:100%;height:auto\"><title>Fjäder och massa; förlängning från referensläge</title><rect width=\"480\" height=\"280\" fill=\"white\"/><line x1=\"60.000\" y1=\"65.000\" x2=\"60.000\" y2=\"205.000\" stroke=\"#223047\" stroke-width=\"2\"/><line x1=\"50.000\" y1=\"205.000\" x2=\"440.000\" y2=\"205.000\" stroke=\"#7b8797\" stroke-width=\"2\"/><polyline points=\"60.000,170.000 75.000,170.000 75.000,177.000 82.750,163.000 90.500,177.000 98.250,163.000 106.000,177.000 113.750,163.000 121.500,177.000 129.250,163.000 137.000,177.000 144.750,163.000 152.500,177.000 160.250,163.000 168.000,177.000 175.750,163.000 183.500,177.000 191.250,163.000 199.000,177.000 206.750,163.000 214.500,177.000 222.250,163.000 230.000,177.000 230.000,170.000 245.000,170.000\" fill=\"none\" stroke=\"#223047\" stroke-width=\"2\"/><rect x=\"245\" y=\"145\" width=\"60\" height=\"60\" rx=\"3\" fill=\"#eaf2f8\" stroke=\"#223047\" stroke-width=\"2\"/><text x=\"275.00\" y=\"180.00\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"#223047\" text-anchor=\"middle\">m</text><text x=\"153.00\" y=\"148.00\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"#223047\" text-anchor=\"middle\">k</text><line x1=\"225.000\" y1=\"120.000\" x2=\"225.000\" y2=\"225.000\" stroke=\"#7b8797\" stroke-width=\"1\" stroke-dasharray=\"5 5\"/><line x1=\"225.000\" y1=\"240.000\" x2=\"275.000\" y2=\"240.000\" stroke=\"#7b8797\" stroke-width=\"1.2\"/><line x1=\"225.000\" y1=\"245.000\" x2=\"225.000\" y2=\"235.000\" stroke=\"#7b8797\" stroke-width=\"1.2\"/><line x1=\"275.000\" y1=\"245.000\" x2=\"275.000\" y2=\"235.000\" stroke=\"#7b8797\" stroke-width=\"1.2\"/><text x=\"250.00\" y=\"230.00\" font-family=\"Arial, sans-serif\" font-size=\"15.75\" fill=\"#223047\" text-anchor=\"middle\">x</text><text x=\"225.00\" y=\"103.00\" font-family=\"Arial, sans-serif\" font-size=\"15.75\" fill=\"#7b8797\" text-anchor=\"middle\">x = 0</text><line x1=\"350.000\" y1=\"150.000\" x2=\"403.700\" y2=\"150.000\" stroke=\"#b54b42\" stroke-width=\"2.4\"/><polygon points=\"410,150 401.0,146.0 401.0,154.0\" fill=\"#b54b42\"/><line x1=\"410.000\" y1=\"170.000\" x2=\"356.300\" y2=\"170.000\" stroke=\"#b54b42\" stroke-width=\"2.4\"/><polygon points=\"350,170 359.0,174.0 359.0,166.0\" fill=\"#b54b42\"/><text x=\"380.00\" y=\"130.00\" font-family=\"Arial, sans-serif\" font-size=\"15.75\" fill=\"#223047\" text-anchor=\"middle\">svängning</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Välj höger som positiv riktning.</p></li><li><p class=\"facit-metod\">Fjäderkraften är återförande.</p></li><li><div class=\"facit-matte\">\\[F_x=-kx,\\qquad a_x=\\frac{F_x}{m}=-\\frac{kx}{m}\\]\\[a_x=-\\frac{80\\cdot0{,}035}{0{,}40}=-7{,}0\\ \\mathrm{m/s^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Accelerationen är \\(7{,}0\\ \\mathrm{m/s^2}\\) åt vänster, mot jämviktsläget.</p><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\">Minustecknet i \\(a=-kx/m\\) är fysikaliskt viktigt: accelerationen pekar alltid mot jämviktsläget.</p></li><li><p class=\"facit-not\">Detta är kännetecknet för en harmonisk återförande rörelse.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fjäderkraften: \\(F=kx\\)</p><p>Avståndet från jämviktsläget är 3,5 cm = 0,035 m.</p><div class=\"facit-matte\">\\[F=80\\cdot0{,}035=2{,}8\\ \\mathrm{N}\\]</div></li><li><p class=\"facit-rubrik\">Newtons andra lag: \\(a=\\dfrac{F}{m}\\)</p><div class=\"facit-matte\">\\[a=\\frac{2{,}8}{0{,}40}=7{,}0\\ \\mathrm{m/s^2}\\]</div><p>Klossen är till höger om jämviktsläget. Fjäderkraften är därför riktad åt vänster.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Accelerationen är 7,0 m/s² åt vänster.</p></div>",
     "familj": "Fjäderoscillatorn",
     "formaga": [
       "procedur"
@@ -5504,7 +5504,7 @@ window.BANK2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "svarEnhet": "m/s²",
-    "ledtrad": "<p>Välj höger som positiv riktning. Fjäderkraften är återförande.</p>",
+    "ledtrad": "<p>Hur stor är kraften från fjädern i det ögonblicket? Åt vilket håll är den riktad?</p>",
     "familjTidigare": [
       "Amplitud, period och frekvens"
     ],
@@ -5520,7 +5520,7 @@ window.BANK2 = [
     "typ": "bestämma amplitud ur periodtid och största fart, ur text, sökt amplitud",
     "poang": "(1/2/0)",
     "t": "<p>En oscillator har periodtiden 0,90 s och maximal hastighet 0,85 m/s. Bestäm amplituden.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 280\" width=\"480\" height=\"280\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Sinusvåg med tydligt markerad period eller våglängd\" style=\"max-width:100%;height:auto\"><title>Sinusvåg med tydligt markerad period eller våglängd</title><rect width=\"480\" height=\"280\" fill=\"white\"/><line x1=\"45.000\" y1=\"140.000\" x2=\"435.700\" y2=\"140.000\" stroke=\"#7b8797\" stroke-width=\"2.4\"/><polygon points=\"442,140 433.0,136.0 433.0,144.0\" fill=\"#7b8797\"/><line x1=\"55.000\" y1=\"220.000\" x2=\"55.000\" y2=\"48.300\" stroke=\"#7b8797\" stroke-width=\"2.4\"/><polygon points=\"55,42 51.0,51.0 59.0,51.0\" fill=\"#7b8797\"/><polyline points=\"55.000,140.000 56.850,136.547 58.700,133.107 60.550,129.694 62.400,126.322 64.250,123.004 66.100,119.753 67.950,116.582 69.800,113.504 71.650,110.530 73.500,107.672 75.350,104.942 77.200,102.350 79.050,99.907 80.900,97.622 82.750,95.504 84.600,93.562 86.450,91.803 88.300,90.235 90.150,88.862 92.000,87.692 93.850,86.728 95.700,85.974 97.550,85.434 99.400,85.109 101.250,85.000 103.100,85.109 104.950,85.434 106.800,85.974 108.650,86.728 110.500,87.692 112.350,88.862 114.200,90.235 116.050,91.803 117.900,93.562 119.750,95.504 121.600,97.622 123.450,99.907 125.300,102.350 127.150,104.942 129.000,107.672 130.850,110.530 132.700,113.504 134.550,116.582 136.400,119.753 138.250,123.004 140.100,126.322 141.950,129.694 143.800,133.107 145.650,136.547 147.500,140.000 149.350,143.453 151.200,146.893 153.050,150.306 154.900,153.678 156.750,156.996 158.600,160.247 160.450,163.418 162.300,166.496 164.150,169.470 166.000,172.328 167.850,175.058 169.700,177.650 171.550,180.093 173.400,182.378 175.250,184.496 177.100,186.438 178.950,188.197 180.800,189.765 182.650,191.138 184.500,192.308 186.350,193.272 188.200,194.026 190.050,194.566 191.900,194.891 193.750,195.000 195.600,194.891 197.450,194.566 199.300,194.026 201.150,193.272 203.000,192.308 204.850,191.138 206.700,189.765 208.550,188.197 210.400,186.438 212.250,184.496 214.100,182.378 215.950,180.093 217.800,177.650 219.650,175.058 221.500,172.328 223.350,169.470 225.200,166.496 227.050,163.418 228.900,160.247 230.750,156.996 232.600,153.678 234.450,150.306 236.300,146.893 238.150,143.453 240.000,140.000 241.850,136.547 243.700,133.107 245.550,129.694 247.400,126.322 249.250,123.004 251.100,119.753 252.950,116.582 254.800,113.504 256.650,110.530 258.500,107.672 260.350,104.942 262.200,102.350 264.050,99.907 265.900,97.622 267.750,95.504 269.600,93.562 271.450,91.803 273.300,90.235 275.150,88.862 277.000,87.692 278.850,86.728 280.700,85.974 282.550,85.434 284.400,85.109 286.250,85.000 288.100,85.109 289.950,85.434 291.800,85.974 293.650,86.728 295.500,87.692 297.350,88.862 299.200,90.235 301.050,91.803 302.900,93.562 304.750,95.504 306.600,97.622 308.450,99.907 310.300,102.350 312.150,104.942 314.000,107.672 315.850,110.530 317.700,113.504 319.550,116.582 321.400,119.753 323.250,123.004 325.100,126.322 326.950,129.694 328.800,133.107 330.650,136.547 332.500,140.000 334.350,143.453 336.200,146.893 338.050,150.306 339.900,153.678 341.750,156.996 343.600,160.247 345.450,163.418 347.300,166.496 349.150,169.470 351.000,172.328 352.850,175.058 354.700,177.650 356.550,180.093 358.400,182.378 360.250,184.496 362.100,186.438 363.950,188.197 365.800,189.765 367.650,191.138 369.500,192.308 371.350,193.272 373.200,194.026 375.050,194.566 376.900,194.891 378.750,195.000 380.600,194.891 382.450,194.566 384.300,194.026 386.150,193.272 388.000,192.308 389.850,191.138 391.700,189.765 393.550,188.197 395.400,186.438 397.250,184.496 399.100,182.378 400.950,180.093 402.800,177.650 404.650,175.058 406.500,172.328 408.350,169.470 410.200,166.496 412.050,163.418 413.900,160.247 415.750,156.996 417.600,153.678 419.450,150.306 421.300,146.893 423.150,143.453 425.000,140.000\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"2.4\"/><text x=\"40.00\" y=\"45.00\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#223047\" text-anchor=\"middle\">y</text><text x=\"443.00\" y=\"166.00\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#223047\" text-anchor=\"middle\">t</text><line x1=\"101.250\" y1=\"57.000\" x2=\"286.250\" y2=\"57.000\" stroke=\"#7b8797\" stroke-width=\"1.2\"/><line x1=\"101.250\" y1=\"62.000\" x2=\"101.250\" y2=\"52.000\" stroke=\"#7b8797\" stroke-width=\"1.2\"/><line x1=\"286.250\" y1=\"62.000\" x2=\"286.250\" y2=\"52.000\" stroke=\"#7b8797\" stroke-width=\"1.2\"/><text x=\"193.75\" y=\"47.00\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#223047\" text-anchor=\"middle\">T</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Använd sambandet mellan maximal fart, vinkelfrekvens och amplitud.</p></li><li><div class=\"facit-matte\">\\[v_{\\max}=\\omega A,\\qquad \\omega=\\frac{2\\pi}{T}\\]\\[A=\\frac{v_{\\max}}{\\omega}=\\frac{v_{\\max}T}{2\\pi}\\]\\[A=\\frac{0{,}85\\cdot0{,}90}{2\\pi}=0{,}1218\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Amplituden är ungefär \\(0{,}12\\ \\mathrm m\\), alltså \\(12\\ \\mathrm{cm}\\).</p><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\">Sambandet \\(v_{\\max}=\\omega A\\) gäller eftersom hastigheten är som störst i jämviktsläget.</p></li><li><p class=\"facit-not\">I vändlägena är hastigheten i stället noll.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelfrekvens: \\(\\omega=\\dfrac{2\\pi}{T}\\)</p><div class=\"facit-matte\">\\[\\omega=\\frac{2\\pi}{0{,}90}\\approx6{,}98\\ \\mathrm{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Största hastigheten: \\(v_\\text{max}=A\\omega\\), lös ut \\(A\\)</p><div class=\"facit-matte\">\\[A=\\frac{v_\\text{max}}{\\omega}=\\frac{0{,}85}{6{,}98}\\approx0{,}12\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Amplituden är cirka 0,12 m, alltså 12 cm.</p></div>",
     "familj": "Amplitud, period, fart och acceleration",
     "formaga": [
       "procedur"
@@ -5530,7 +5530,7 @@ window.BANK2 = [
     "rättSvar": null,
     "tolerans": null,
     "självrättning": false,
-    "ledtrad": "<p>Använd sambandet mellan maximal fart, vinkelfrekvens och amplitud.</p>",
+    "ledtrad": "<p>Vilket samband finns mellan största hastigheten, amplituden och periodtiden?</p>",
     "familjTidigare": [
       "Amplitud, period och frekvens"
     ],
@@ -5546,7 +5546,7 @@ window.BANK2 = [
     "typ": "bestämma tiden till en given elongation med cosinusfunktionen, ur diagram, sökt tid",
     "poang": "(0/3/0)",
     "t": "<p>En oscillator startar i högra vändläget med amplituden 6,0 cm och perioden 0,80 s. När passerar den första gången x = +3,0 cm?</p><span class=\"fig bred\"><svg viewBox=\"10.31 5.7 351.39 149.64\" width=\"620\" height=\"264.03\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Svängning som startar i högra vändläget; läget +3,0 cm markerat.\" xmlns=\"http://www.w3.org/2000/svg\"><title>Svängning som startar i högra vändläget; läget +3,0 cm markerat.</title><g transform=\"translate(7,-5)\"><line x1=\"46\" y1=\"88\" x2=\"303.4\" y2=\"88\" stroke=\"#2B2527\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><polygon points=\"312,88 304,91.6 304,84.4\" fill=\"#2B2527\"/><line x1=\"46\" y1=\"152\" x2=\"46\" y2=\"26.6\" stroke=\"#2B2527\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><polygon points=\"46,18 49.6,26 42.4,26\" fill=\"#2B2527\"/><text font-size=\"11.92\" x=\"310\" y=\"120\" text-anchor=\"end\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-weight=\"400\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">t / s</text><g transform=\"rotate(-90 16 88)\"><text font-size=\"11.92\" x=\"16\" y=\"88\" text-anchor=\"middle\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-weight=\"400\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">x / cm</text></g><line x1=\"106\" y1=\"88\" x2=\"106\" y2=\"93\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text font-size=\"11.29\" x=\"106\" y=\"105\" text-anchor=\"middle\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-weight=\"400\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">0,2</text><line x1=\"166\" y1=\"88\" x2=\"166\" y2=\"93\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text font-size=\"11.29\" x=\"166\" y=\"105\" text-anchor=\"middle\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-weight=\"400\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">0,4</text><line x1=\"226\" y1=\"88\" x2=\"226\" y2=\"93\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text font-size=\"11.29\" x=\"226\" y=\"105\" text-anchor=\"middle\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-weight=\"400\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">0,6</text><line x1=\"286\" y1=\"88\" x2=\"286\" y2=\"93\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text font-size=\"11.29\" x=\"286\" y=\"105\" text-anchor=\"middle\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-weight=\"400\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">0,8</text><line x1=\"41\" y1=\"40\" x2=\"46\" y2=\"40\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text font-size=\"11.29\" x=\"37\" y=\"43.5\" text-anchor=\"end\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-weight=\"400\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">6</text><line x1=\"41\" y1=\"136\" x2=\"46\" y2=\"136\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text font-size=\"11.29\" x=\"37\" y=\"139.5\" text-anchor=\"end\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-weight=\"400\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">−6</text><path d=\"M 46 40 L 46.92 40.01 L 47.85 40.06 L 48.77 40.13 L 49.69 40.22 L 50.62 40.35 L 51.54 40.5 L 52.46 40.69 L 53.38 40.89 L 54.31 41.13 L 55.23 41.39 L 56.15 41.69 L 57.08 42 L 58 42.35 L 58.92 42.72 L 59.85 43.12 L 60.77 43.54 L 61.69 43.99 L 62.62 44.47 L 63.54 44.97 L 64.46 45.5 L 65.38 46.05 L 66.31 46.63 L 67.23 47.23 L 68.15 47.85 L 69.08 48.5 L 70 49.17 L 70.92 49.86 L 71.85 50.58 L 72.77 51.31 L 73.69 52.07 L 74.62 52.85 L 75.54 53.65 L 76.46 54.47 L 77.38 55.31 L 78.31 56.17 L 79.23 57.05 L 80.15 57.94 L 81.08 58.86 L 82 59.79 L 82.92 60.73 L 83.85 61.7 L 84.77 62.67 L 85.69 63.67 L 86.62 64.67 L 87.54 65.69 L 88.46 66.73 L 89.38 67.77 L 90.31 68.83 L 91.23 69.9 L 92.15 70.98 L 93.08 72.07 L 94 73.17 L 94.92 74.27 L 95.85 75.39 L 96.77 76.51 L 97.69 77.64 L 98.62 78.78 L 99.54 79.92 L 100.46 81.06 L 101.38 82.21 L 102.31 83.37 L 103.23 84.52 L 104.15 85.68 L 105.08 86.84 L 106 88 L 106.92 89.16 L 107.85 90.32 L 108.77 91.48 L 109.69 92.63 L 110.62 93.79 L 111.54 94.94 L 112.46 96.08 L 113.38 97.22 L 114.31 98.36 L 115.23 99.49 L 116.15 100.61 L 117.08 101.73 L 118 102.83 L 118.92 103.93 L 119.85 105.02 L 120.77 106.1 L 121.69 107.17 L 122.62 108.23 L 123.54 109.27 L 124.46 110.31 L 125.38 111.33 L 126.31 112.33 L 127.23 113.33 L 128.15 114.3 L 129.08 115.27 L 130 116.21 L 130.92 117.14 L 131.85 118.06 L 132.77 118.95 L 133.69 119.83 L 134.62 120.69 L 135.54 121.53 L 136.46 122.35 L 137.38 123.15 L 138.31 123.93 L 139.23 124.69 L 140.15 125.42 L 141.08 126.14 L 142 126.83 L 142.92 127.5 L 143.85 128.15 L 144.77 128.77 L 145.69 129.37 L 146.62 129.95 L 147.54 130.5 L 148.46 131.03 L 149.38 131.53 L 150.31 132.01 L 151.23 132.46 L 152.15 132.88 L 153.08 133.28 L 154 133.65 L 154.92 134 L 155.85 134.31 L 156.77 134.61 L 157.69 134.87 L 158.62 135.11 L 159.54 135.31 L 160.46 135.5 L 161.38 135.65 L 162.31 135.78 L 163.23 135.87 L 164.15 135.94 L 165.08 135.99 L 166 136 L 166.92 135.99 L 167.85 135.94 L 168.77 135.87 L 169.69 135.78 L 170.62 135.65 L 171.54 135.5 L 172.46 135.31 L 173.38 135.11 L 174.31 134.87 L 175.23 134.61 L 176.15 134.31 L 177.08 134 L 178 133.65 L 178.92 133.28 L 179.85 132.88 L 180.77 132.46 L 181.69 132.01 L 182.62 131.53 L 183.54 131.03 L 184.46 130.5 L 185.38 129.95 L 186.31 129.37 L 187.23 128.77 L 188.15 128.15 L 189.08 127.5 L 190 126.83 L 190.92 126.14 L 191.85 125.42 L 192.77 124.69 L 193.69 123.93 L 194.62 123.15 L 195.54 122.35 L 196.46 121.53 L 197.38 120.69 L 198.31 119.83 L 199.23 118.95 L 200.15 118.06 L 201.08 117.14 L 202 116.21 L 202.92 115.27 L 203.85 114.3 L 204.77 113.33 L 205.69 112.33 L 206.62 111.33 L 207.54 110.31 L 208.46 109.27 L 209.38 108.23 L 210.31 107.17 L 211.23 106.1 L 212.15 105.02 L 213.08 103.93 L 214 102.83 L 214.92 101.73 L 215.85 100.61 L 216.77 99.49 L 217.69 98.36 L 218.62 97.22 L 219.54 96.08 L 220.46 94.94 L 221.38 93.79 L 222.31 92.63 L 223.23 91.48 L 224.15 90.32 L 225.08 89.16 L 226 88 L 226.92 86.84 L 227.85 85.68 L 228.77 84.52 L 229.69 83.37 L 230.62 82.21 L 231.54 81.06 L 232.46 79.92 L 233.38 78.78 L 234.31 77.64 L 235.23 76.51 L 236.15 75.39 L 237.08 74.27 L 238 73.17 L 238.92 72.07 L 239.85 70.98 L 240.77 69.9 L 241.69 68.83 L 242.62 67.77 L 243.54 66.73 L 244.46 65.69 L 245.38 64.67 L 246.31 63.67 L 247.23 62.67 L 248.15 61.7 L 249.08 60.73 L 250 59.79 L 250.92 58.86 L 251.85 57.94 L 252.77 57.05 L 253.69 56.17 L 254.62 55.31 L 255.54 54.47 L 256.46 53.65 L 257.38 52.85 L 258.31 52.07 L 259.23 51.31 L 260.15 50.58 L 261.08 49.86 L 262 49.17 L 262.92 48.5 L 263.85 47.85 L 264.77 47.23 L 265.69 46.63 L 266.62 46.05 L 267.54 45.5 L 268.46 44.97 L 269.38 44.47 L 270.31 43.99 L 271.23 43.54 L 272.15 43.12 L 273.08 42.72 L 274 42.35 L 274.92 42 L 275.85 41.69 L 276.77 41.39 L 277.69 41.13 L 278.62 40.89 L 279.54 40.69 L 280.46 40.5 L 281.38 40.35 L 282.31 40.22 L 283.23 40.13 L 284.15 40.06 L 285.08 40.01 L 286 40\" fill=\"none\" stroke=\"#2A5D9E\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"46\" y1=\"64\" x2=\"294\" y2=\"64\" stroke=\"#B43123\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"6 4.5\"/><text font-size=\"12.55\" x=\"300\" y=\"68\" text-anchor=\"start\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-weight=\"600\" fill=\"#B43123\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">+3,0 cm</text><circle cx=\"86\" cy=\"64\" r=\"4.2\" fill=\"#2B2527\"/><line x1=\"86\" y1=\"64\" x2=\"86\" y2=\"114\" stroke=\"#9A959C\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"4 3.5\"/><text font-size=\"13.18\" x=\"86\" y=\"132\" text-anchor=\"middle\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-weight=\"700\" fill=\"#2B2527\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">t = ?</text></g></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">När svängningen startar i det högra vändläget kan läget skrivas med cosinus.</p></li><li><div class=\"facit-matte\">\\[x(t)=A\\cos(\\omega t),\\qquad \\omega=\\frac{2\\pi}{T}\\]</div></li><li><p>Sätt \\(x=3{,}0\\ \\mathrm{cm}\\) och \\(A=6{,}0\\ \\mathrm{cm}\\).</p></li><li><div class=\"facit-matte\">\\[\\cos(\\omega t)=\\frac{x}{A}=\\frac{3{,}0}{6{,}0}=0{,}50\\]\\[\\omega t=\\frac{\\pi}{3}\\]\\[t=\\frac{\\pi/3}{2\\pi/T}=\\frac{T}{6}=\\frac{0{,}80}{6}=0{,}133\\ \\mathrm s\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Första passagen sker efter ungefär \\(0{,}13\\ \\mathrm s\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Svängningen startar i vändläget: \\(x=A\\cos\\omega t\\)</p><p>Vinkelfrekvensen är \\(\\omega=\\dfrac{2\\pi}{0{,}80}\\).</p></li><li><p class=\"facit-rubrik\">Lös ekvationen \\(x=3{,}0\\) cm</p><div class=\"facit-matte\">\\[\\begin{aligned}&6{,}0\\cos\\omega t=3{,}0\\\\&\\cos\\omega t=0{,}50\\\\&\\omega t=\\frac{\\pi}{3}\\end{aligned}\\]</div><p>Den minsta positiva lösningen ger den första gången.</p></li><li><p class=\"facit-rubrik\">Lös ut tiden</p><div class=\"facit-matte\">\\[t=\\frac{\\pi}{3}\\cdot\\frac{0{,}80}{2\\pi}=\\frac{0{,}80}{6}\\approx0{,}133\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Oscillatorn passerar läget efter cirka 0,13 s.</p></div>",
     "familj": "Amplitud, period, fart och acceleration",
     "formaga": [
       "procedur"
@@ -5556,7 +5556,7 @@ window.BANK2 = [
     "rättSvar": null,
     "tolerans": null,
     "självrättning": false,
-    "ledtrad": "<p>När svängningen startar i det högra vändläget kan läget skrivas med cosinus.</p>",
+    "ledtrad": "<p>Vilken funktion beskriver en svängning som startar i ett vändläge? Vilken ekvation får du för tiden?</p>",
     "familjTidigare": [
       "Amplitud, period och frekvens"
     ],
@@ -5572,7 +5572,7 @@ window.BANK2 = [
     "typ": "bestämma fjäderkonstant amplitud och största fart ur ett kraft-tid-diagram, ur diagram, sökt fjäderkonstant amplitud och fart",
     "poang": "(0/1/3)",
     "t": "<p>En oscillator med massan 0,50 kg har kraftkurvan i figuren. Perioden är 0,70 s och kraftamplituden 6,0 N. Bestäm k, amplituden och största hastigheten.</p><span class=\"fig bred\"><svg viewBox=\"9.5 6.56 395.5 155.23\" width=\"620\" height=\"243.34\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Fjäderkraften som funktion av tiden för en massa i en fjäder.\" xmlns=\"http://www.w3.org/2000/svg\"><title>Fjäderkraften som funktion av tiden för en massa i en fjäder.</title><g transform=\"translate(7,-0.2)\"><line x1=\"46\" y1=\"92\" x2=\"376.4\" y2=\"92\" stroke=\"#2B2527\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><polygon points=\"385,92 377,95.6 377,88.4\" fill=\"#2B2527\"/><line x1=\"46\" y1=\"154\" x2=\"46\" y2=\"32.6\" stroke=\"#2B2527\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><polygon points=\"46,24 49.6,32 42.4,32\" fill=\"#2B2527\"/><text x=\"383\" y=\"124\" text-anchor=\"end\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"11.61\" font-weight=\"400\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">t / s</text><g transform=\"rotate(-90 16 92)\"><text x=\"16\" y=\"92\" text-anchor=\"middle\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"11.61\" font-weight=\"400\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">F / N</text></g><line x1=\"109\" y1=\"92\" x2=\"109\" y2=\"97\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text font-size=\"12\" x=\"109\" y=\"109\" text-anchor=\"middle\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-weight=\"400\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">0,35</text><line x1=\"172\" y1=\"92\" x2=\"172\" y2=\"97\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text font-size=\"12\" x=\"172\" y=\"109\" text-anchor=\"middle\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-weight=\"400\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">0,70</text><line x1=\"235\" y1=\"92\" x2=\"235\" y2=\"97\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text font-size=\"12\" x=\"235\" y=\"109\" text-anchor=\"middle\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-weight=\"400\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">1,05</text><line x1=\"298\" y1=\"92\" x2=\"298\" y2=\"97\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text font-size=\"12\" x=\"298\" y=\"109\" text-anchor=\"middle\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-weight=\"400\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">1,40</text><line x1=\"361\" y1=\"92\" x2=\"361\" y2=\"97\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text font-size=\"12\" x=\"361\" y=\"109\" text-anchor=\"middle\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-weight=\"400\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">1,75</text><line x1=\"41\" y1=\"46\" x2=\"46\" y2=\"46\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text font-size=\"12\" x=\"37\" y=\"49.5\" text-anchor=\"end\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-weight=\"400\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">6</text><line x1=\"41\" y1=\"138\" x2=\"46\" y2=\"138\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text font-size=\"12\" x=\"37\" y=\"141.5\" text-anchor=\"end\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-weight=\"400\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">−6</text><path d=\"M 46 46 L 47.21 46.08 L 48.42 46.34 L 49.63 46.75 L 50.85 47.34 L 52.06 48.08 L 53.27 48.99 L 54.48 50.05 L 55.69 51.27 L 56.9 52.63 L 58.12 54.14 L 59.33 55.79 L 60.54 57.57 L 61.75 59.47 L 62.96 61.5 L 64.17 63.63 L 65.38 65.87 L 66.6 68.2 L 67.81 70.62 L 69.02 73.12 L 70.23 75.69 L 71.44 78.31 L 72.65 80.99 L 73.87 83.71 L 75.08 86.46 L 76.29 89.22 L 77.5 92 L 78.71 94.78 L 79.92 97.54 L 81.13 100.29 L 82.35 103.01 L 83.56 105.69 L 84.77 108.31 L 85.98 110.88 L 87.19 113.38 L 88.4 115.8 L 89.62 118.13 L 90.83 120.37 L 92.04 122.5 L 93.25 124.53 L 94.46 126.43 L 95.67 128.21 L 96.88 129.86 L 98.1 131.37 L 99.31 132.73 L 100.52 133.95 L 101.73 135.01 L 102.94 135.92 L 104.15 136.66 L 105.37 137.25 L 106.58 137.66 L 107.79 137.92 L 109 138 L 110.21 137.92 L 111.42 137.66 L 112.63 137.25 L 113.85 136.66 L 115.06 135.92 L 116.27 135.01 L 117.48 133.95 L 118.69 132.73 L 119.9 131.37 L 121.12 129.86 L 122.33 128.21 L 123.54 126.43 L 124.75 124.53 L 125.96 122.5 L 127.17 120.37 L 128.38 118.13 L 129.6 115.8 L 130.81 113.38 L 132.02 110.88 L 133.23 108.31 L 134.44 105.69 L 135.65 103.01 L 136.87 100.29 L 138.08 97.54 L 139.29 94.78 L 140.5 92 L 141.71 89.22 L 142.92 86.46 L 144.13 83.71 L 145.35 80.99 L 146.56 78.31 L 147.77 75.69 L 148.98 73.12 L 150.19 70.62 L 151.4 68.2 L 152.62 65.87 L 153.83 63.63 L 155.04 61.5 L 156.25 59.47 L 157.46 57.57 L 158.67 55.79 L 159.88 54.14 L 161.1 52.63 L 162.31 51.27 L 163.52 50.05 L 164.73 48.99 L 165.94 48.08 L 167.15 47.34 L 168.37 46.75 L 169.58 46.34 L 170.79 46.08 L 172 46 L 173.21 46.08 L 174.42 46.34 L 175.63 46.75 L 176.85 47.34 L 178.06 48.08 L 179.27 48.99 L 180.48 50.05 L 181.69 51.27 L 182.9 52.63 L 184.12 54.14 L 185.33 55.79 L 186.54 57.57 L 187.75 59.47 L 188.96 61.5 L 190.17 63.63 L 191.38 65.87 L 192.6 68.2 L 193.81 70.62 L 195.02 73.12 L 196.23 75.69 L 197.44 78.31 L 198.65 80.99 L 199.87 83.71 L 201.08 86.46 L 202.29 89.22 L 203.5 92 L 204.71 94.78 L 205.92 97.54 L 207.13 100.29 L 208.35 103.01 L 209.56 105.69 L 210.77 108.31 L 211.98 110.88 L 213.19 113.38 L 214.4 115.8 L 215.62 118.13 L 216.83 120.37 L 218.04 122.5 L 219.25 124.53 L 220.46 126.43 L 221.67 128.21 L 222.88 129.86 L 224.1 131.37 L 225.31 132.73 L 226.52 133.95 L 227.73 135.01 L 228.94 135.92 L 230.15 136.66 L 231.37 137.25 L 232.58 137.66 L 233.79 137.92 L 235 138 L 236.21 137.92 L 237.42 137.66 L 238.63 137.25 L 239.85 136.66 L 241.06 135.92 L 242.27 135.01 L 243.48 133.95 L 244.69 132.73 L 245.9 131.37 L 247.12 129.86 L 248.33 128.21 L 249.54 126.43 L 250.75 124.53 L 251.96 122.5 L 253.17 120.37 L 254.38 118.13 L 255.6 115.8 L 256.81 113.38 L 258.02 110.88 L 259.23 108.31 L 260.44 105.69 L 261.65 103.01 L 262.87 100.29 L 264.08 97.54 L 265.29 94.78 L 266.5 92 L 267.71 89.22 L 268.92 86.46 L 270.13 83.71 L 271.35 80.99 L 272.56 78.31 L 273.77 75.69 L 274.98 73.12 L 276.19 70.62 L 277.4 68.2 L 278.62 65.87 L 279.83 63.63 L 281.04 61.5 L 282.25 59.47 L 283.46 57.57 L 284.67 55.79 L 285.88 54.14 L 287.1 52.63 L 288.31 51.27 L 289.52 50.05 L 290.73 48.99 L 291.94 48.08 L 293.15 47.34 L 294.37 46.75 L 295.58 46.34 L 296.79 46.08 L 298 46 L 299.21 46.08 L 300.42 46.34 L 301.63 46.75 L 302.85 47.34 L 304.06 48.08 L 305.27 48.99 L 306.48 50.05 L 307.69 51.27 L 308.9 52.63 L 310.12 54.14 L 311.33 55.79 L 312.54 57.57 L 313.75 59.47 L 314.96 61.5 L 316.17 63.63 L 317.38 65.87 L 318.6 68.2 L 319.81 70.62 L 321.02 73.12 L 322.23 75.69 L 323.44 78.31 L 324.65 80.99 L 325.87 83.71 L 327.08 86.46 L 328.29 89.22 L 329.5 92 L 330.71 94.78 L 331.92 97.54 L 333.13 100.29 L 334.35 103.01 L 335.56 105.69 L 336.77 108.31 L 337.98 110.88 L 339.19 113.38 L 340.4 115.8 L 341.62 118.13 L 342.83 120.37 L 344.04 122.5 L 345.25 124.53 L 346.46 126.43 L 347.67 128.21 L 348.88 129.86 L 350.1 131.37 L 351.31 132.73 L 352.52 133.95 L 353.73 135.01 L 354.94 135.92 L 356.15 136.66 L 357.37 137.25 L 358.58 137.66 L 359.79 137.92 L 361 138\" fill=\"none\" stroke=\"#B43123\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"46\" y1=\"30\" x2=\"172\" y2=\"30\" stroke=\"#9A959C\" stroke-width=\"1.2\"/><line x1=\"46\" y1=\"25\" x2=\"46\" y2=\"35\" stroke=\"#9A959C\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"172\" y1=\"25\" x2=\"172\" y2=\"35\" stroke=\"#9A959C\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text font-size=\"14.44\" x=\"109\" y=\"21\" text-anchor=\"middle\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-weight=\"600\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">T = 0,70 s</text></g></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">k</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Lös ut fjäderkonstanten ur periodformeln.</p></li><li><div class=\"facit-matte\">\\[T=2\\pi\\sqrt{\\frac{m}{k}}\\quad\\Longrightarrow\\quad k=\\frac{4\\pi^2m}{T^2}\\]\\[k=\\frac{4\\pi^2\\cdot0{,}50}{0{,}70^2}=40{,}28\\ \\mathrm{N/m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=40{,}3\\ \\mathrm{N/m}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">A</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Den största kraften uppträder i vändläget, där</p><div class=\"facit-matte\">\\[|x|=A\\].</div></div></li><li><div class=\"facit-matte\">\\[F_{\\max}=kA\\quad\\Longrightarrow\\quad A=\\frac{6{,}0}{40{,}28}=0{,}149\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Amplituden är ungefär \\(0{,}15\\ \\mathrm m\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">v</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v_{\\max}=\\omega A=\\frac{2\\pi}{0{,}70}\\cdot0{,}149=1{,}34\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den största farten är ungefär \\(1{,}3\\ \\mathrm{m/s}\\).</p></div></div><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Kraftamplituden inträffar i vändläget, där</p><div class=\"facit-matte\">\\[|x|=A\\].</div></div></li><li><p class=\"facit-not\">Den största hastigheten inträffar däremot i jämviktsläget, så två olika lägen i svängningen används i lösningen.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Periodtid i en fjäder: \\(T=2\\pi\\sqrt{\\dfrac{m}{k}}\\), lös ut \\(k\\)</p><div class=\"facit-matte\">\\[k=\\frac{4\\pi^2m}{T^2}\\]</div><div class=\"facit-matte\">\\[k=\\frac{4\\pi^2\\cdot0{,}50}{0{,}70^2}\\approx40{,}3\\ \\mathrm{N/m}\\]</div></li><li><p class=\"facit-rubrik\">Kraften är störst i vändläget: \\(F_\\text{max}=kA\\)</p><div class=\"facit-matte\">\\[A=\\frac{6{,}0}{40{,}3}\\approx0{,}149\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Hastigheten är störst i jämviktsläget: \\(v_\\text{max}=A\\omega\\)</p><div class=\"facit-matte\">\\[v_\\text{max}=0{,}149\\cdot\\frac{2\\pi}{0{,}70}\\approx1{,}34\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fjäderkonstanten är 40 N/m, amplituden 0,15 m och den största hastigheten 1,3 m/s.</p></div>",
     "familj": "Fjäderoscillatorn",
     "formaga": [
       "problemlösning"
@@ -5582,7 +5582,7 @@ window.BANK2 = [
     "rättSvar": null,
     "tolerans": null,
     "självrättning": false,
-    "ledtrad": "<p>Lös ut fjäderkonstanten ur periodformeln. Period och frekvens är varandras inverser: \\(f=1/T\\).</p>",
+    "ledtrad": "<p>Vilken storhet får du ur massan och perioden? I vilket läge är kraften störst, och i vilket är hastigheten störst?</p>",
     "familjTidigare": [
       "Amplitud, period och frekvens"
     ],
@@ -5598,7 +5598,7 @@ window.BANK2 = [
     "typ": "bestämma massa och amplitud ur största och minsta kraft i en lodrät fjäder, ur text, sökt massa och amplitud",
     "poang": "(0/1/3)",
     "t": "<p>En vertikal fjäderoscillator har perioden 0,60 s. Kraftsensorn i fjädern visar 2,0 N som minst och 14 N som störst. Bestäm massan och svängningens amplitud.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 280\" width=\"480\" height=\"280\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Fjäder och massa; förlängning från referensläge\" style=\"max-width:100%;height:auto\"><title>Fjäder och massa; förlängning från referensläge</title><rect width=\"480\" height=\"280\" fill=\"white\"/><line x1=\"170.000\" y1=\"40.000\" x2=\"310.000\" y2=\"40.000\" stroke=\"#223047\" stroke-width=\"2\"/><polyline points=\"240.000,40.000 240.000,55.000 247.000,55.000 233.000,59.500 247.000,64.000 233.000,68.500 247.000,73.000 233.000,77.500 247.000,82.000 233.000,86.500 247.000,91.000 233.000,95.500 247.000,100.000 233.000,104.500 247.000,109.000 233.000,113.500 247.000,118.000 233.000,122.500 247.000,127.000 233.000,131.500 247.000,136.000 233.000,140.500 247.000,145.000 240.000,145.000 240.000,160.000\" fill=\"none\" stroke=\"#223047\" stroke-width=\"2\"/><rect x=\"215\" y=\"160\" width=\"50\" height=\"40\" rx=\"3\" fill=\"#eaf2f8\" stroke=\"#223047\" stroke-width=\"2\"/><text x=\"240.00\" y=\"185.00\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"#223047\" text-anchor=\"middle\">m</text><text x=\"278.00\" y=\"104.00\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"#223047\" text-anchor=\"middle\">k</text><line x1=\"285.000\" y1=\"100.000\" x2=\"370.000\" y2=\"100.000\" stroke=\"#7b8797\" stroke-width=\"1\" stroke-dasharray=\"5 5\"/><line x1=\"330.000\" y1=\"100.000\" x2=\"330.000\" y2=\"160.000\" stroke=\"#7b8797\" stroke-width=\"1.2\"/><line x1=\"325.000\" y1=\"100.000\" x2=\"335.000\" y2=\"100.000\" stroke=\"#7b8797\" stroke-width=\"1.2\"/><line x1=\"325.000\" y1=\"160.000\" x2=\"335.000\" y2=\"160.000\" stroke=\"#7b8797\" stroke-width=\"1.2\"/><text x=\"354.00\" y=\"130.00\" font-family=\"Arial, sans-serif\" font-size=\"15.75\" fill=\"#223047\" text-anchor=\"middle\">x</text><text x=\"368.00\" y=\"90.00\" font-family=\"Arial, sans-serif\" font-size=\"14.63\" fill=\"#7b8797\" text-anchor=\"middle\">x = 0</text><line x1=\"390.000\" y1=\"135.000\" x2=\"390.000\" y2=\"183.700\" stroke=\"#b54b42\" stroke-width=\"2.4\"/><polygon points=\"390,190 394.0,181.0 386.0,181.0\" fill=\"#b54b42\"/><line x1=\"410.000\" y1=\"190.000\" x2=\"410.000\" y2=\"141.300\" stroke=\"#b54b42\" stroke-width=\"2.4\"/><polygon points=\"410,135 406.0,144.0 414.0,144.0\" fill=\"#b54b42\"/><text x=\"390.00\" y=\"221.00\" font-family=\"Arial, sans-serif\" font-size=\"15.75\" fill=\"#223047\" text-anchor=\"middle\">svängning</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">m</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Fjäderkraften svänger symmetriskt kring jämviktsvärdet \\(mg\\).</p></li><li><div class=\"facit-matte\">\\[mg=\\frac{F_{\\max}+F_{\\min}}{2}=\\frac{14+2{,}0}{2}=8{,}0\\ \\mathrm N\\]\\[m=\\frac{8{,}0}{9{,}82}=0{,}8147\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Massan är ungefär \\(0{,}81\\ \\mathrm{kg}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">A</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Periodtiden ger först fjäderkonstanten.</p></li><li><div class=\"facit-matte\">\\[k=\\frac{4\\pi^2m}{T^2}=\\frac{4\\pi^2\\cdot0{,}8147}{0{,}60^2}=89{,}34\\ \\mathrm{N/m}\\]</div></li><li><p>Kraftens amplitud är halva skillnaden mellan största och minsta värde.</p></li><li><div class=\"facit-matte\">\\[\\Delta F=\\frac{14-2{,}0}{2}=6{,}0\\ \\mathrm N\\]\\[A=\\frac{\\Delta F}{k}=\\frac{6{,}0}{89{,}34}=0{,}0672\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Amplituden är ungefär \\(0{,}067\\ \\mathrm m\\), alltså \\(6{,}7\\ \\mathrm{cm}\\).</p><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\">Eftersom sensorn alltid visar positiv kraft är fjädern sträckt under hela svängningen.</p></li></ol></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I jämviktsläget är fjäderkraften lika stor som tyngdkraften</p><p>Jämviktsläget ligger mitt emellan vändlägena. Kraften är där medelvärdet av 2,0 N och 14 N.</p><div class=\"facit-matte\">\\[mg=\\frac{2{,}0+14}{2}=8{,}0\\ \\mathrm{N}\\]</div><div class=\"facit-matte\">\\[m=\\frac{8{,}0}{9{,}82}\\approx0{,}815\\ \\mathrm{kg}\\]</div></li><li><p class=\"facit-rubrik\">Periodtid i en fjäder: \\(T=2\\pi\\sqrt{\\dfrac{m}{k}}\\), lös ut \\(k\\)</p><div class=\"facit-matte\">\\[k=\\frac{4\\pi^2m}{T^2}\\]</div><div class=\"facit-matte\">\\[k=\\frac{4\\pi^2\\cdot0{,}815}{0{,}60^2}\\approx89{,}4\\ \\mathrm{N/m}\\]</div></li><li><p class=\"facit-rubrik\">Från jämviktsläget till ett vändläge ändras kraften med \\(kA\\)</p><div class=\"facit-matte\">\\[kA=14-8{,}0=6{,}0\\ \\mathrm{N}\\]</div><div class=\"facit-matte\">\\[A=\\frac{6{,}0}{89{,}4}\\approx0{,}067\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Massan är 0,81 kg och amplituden 0,067 m.</p></div>",
     "familj": "Fjäderoscillatorn",
     "formaga": [
       "problemlösning"
@@ -5608,7 +5608,7 @@ window.BANK2 = [
     "rättSvar": null,
     "tolerans": null,
     "självrättning": false,
-    "ledtrad": "<p>Fjäderkraften svänger symmetriskt kring jämviktsvärdet \\(mg\\).</p>",
+    "ledtrad": "<p>Hur stor är fjäderkraften i jämviktsläget? Hur mycket ändras den från jämviktsläget till ett vändläge?</p>",
     "familjTidigare": [
       "Amplitud, period och frekvens"
     ],
@@ -5621,7 +5621,7 @@ window.BANK2 = [
     "typ": "svängning ur given funktion",
     "poang": "(4/1/0)",
     "t": "<p>En kula med massan 50 g svänger i en fjäder. Elongationen är \\(y(t)=0{,}020\\sin(10t)\\), med \\(y\\) i meter och \\(t\\) i sekunder.</p><p>Räkna i radianer.</p><ol type=\"a\"><li>Beräkna perioden.</li><li>Beräkna fjäderkonstanten.</li><li>Beräkna den största farten.</li><li>Beräkna den totala energin.</li><li>Beräkna elongationen vid \\(t=0{,}40\\) s.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\omega=10\\) rad/s, \\(T=\\dfrac{2\\pi}{\\omega}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}63\\) s</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\omega=\\sqrt{\\dfrac km}\\iff k=m\\omega^2=0{,}050\\cdot10^2\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5{,}0\\) N/m</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v_{max}=A\\omega=0{,}020\\cdot10\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}20\\) m/s</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[E=\\dfrac{mv_{max}^2}{2}=\\dfrac{0{,}050\\cdot0{,}20^2}{2}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}0010\\) J</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[y(0{,}40)=0{,}020\\sin4{,}0\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-0{,}015\\) m</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelfrekvens: \\(\\omega=\\dfrac{2\\pi}{T}\\), lös ut \\(T\\)</p><p>Jämför med \\(y=A\\sin\\omega t\\). Här är \\(\\omega=10\\) rad/s.</p><div class=\"facit-matte\">\\[T=\\frac{2\\pi}{10}\\approx0{,}63\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perioden är cirka 0,63 s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelfrekvens i en fjäder: \\(\\omega=\\sqrt{\\dfrac{k}{m}}\\), lös ut \\(k\\)</p><p>Jämför med \\(y=A\\sin\\omega t\\). Här är \\(\\omega=10\\) rad/s.</p><div class=\"facit-matte\">\\[k=m\\omega^2=0{,}050\\cdot10^2=5{,}0\\ \\mathrm{N/m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fjäderkonstanten är 5,0 N/m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största farten: \\(v_\\text{max}=A\\omega\\)</p><p>Jämför med \\(y=A\\sin\\omega t\\). Här är \\(A=0{,}020\\) m och \\(\\omega=10\\) rad/s.</p><div class=\"facit-matte\">\\[v_\\text{max}=0{,}020\\cdot10=0{,}20\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den största farten är 0,20 m/s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största farten: \\(v_\\text{max}=A\\omega\\)</p><div class=\"facit-matte\">\\[v_\\text{max}=0{,}020\\cdot10=0{,}20\\ \\mathrm{m/s}\\]</div></li><li><p class=\"facit-rubrik\">I jämviktsläget är hela energin rörelseenergi: \\(E=\\dfrac{mv_\\text{max}^2}{2}\\)</p><div class=\"facit-matte\">\\[E=\\frac{0{,}050\\cdot0{,}20^2}{2}=0{,}0010\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den totala energin är 0,0010 J.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">e)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in tiden i funktionen</p><p>Räknaren ska vara inställd på radianer.</p><div class=\"facit-matte\">\\[y(0{,}40)=0{,}020\\sin(10\\cdot0{,}40)=0{,}020\\sin4{,}0\\approx-0{,}015\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elongationen är −0,015 m.</p></div></div></div>",
     "id": "2.303",
     "miniräknare": true,
     "geogebra": false,
@@ -5674,8 +5674,8 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "Beräkna perioden.",
         "t": "<p>En kula med massan 50 g svänger i en fjäder. Elongationen är \\(y(t)=0{,}020\\sin(10t)\\), med \\(y\\) i meter och \\(t\\) i sekunder.</p><p>Räkna i radianer.</p><p>Beräkna perioden.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\omega=10\\) rad/s, \\(T=\\dfrac{2\\pi}{\\omega}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}63\\) s</p></div>",
-        "ledtrad": "<p>Läs av vinkelhastigheten i funktionen.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelfrekvens: \\(\\omega=\\dfrac{2\\pi}{T}\\), lös ut \\(T\\)</p><p>Jämför med \\(y=A\\sin\\omega t\\). Här är \\(\\omega=10\\) rad/s.</p><div class=\"facit-matte\">\\[T=\\frac{2\\pi}{10}\\approx0{,}63\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perioden är cirka 0,63 s.</p></div>",
+        "ledtrad": "<p>Vilket tal i funktionen är \\(\\omega\\)? Hur många radianer är en hel svängning?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
@@ -5684,8 +5684,8 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "Beräkna fjäderkonstanten.",
         "t": "<p>En kula med massan 50 g svänger i en fjäder. Elongationen är \\(y(t)=0{,}020\\sin(10t)\\), med \\(y\\) i meter och \\(t\\) i sekunder.</p><p>Räkna i radianer.</p><p>Beräkna fjäderkonstanten.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\omega=\\sqrt{\\dfrac km}\\iff k=m\\omega^2=0{,}050\\cdot10^2\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5{,}0\\) N/m</p></div>",
-        "ledtrad": "<p>\\(\\omega^2=\\dfrac km\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelfrekvens i en fjäder: \\(\\omega=\\sqrt{\\dfrac{k}{m}}\\), lös ut \\(k\\)</p><p>Jämför med \\(y=A\\sin\\omega t\\). Här är \\(\\omega=10\\) rad/s.</p><div class=\"facit-matte\">\\[k=m\\omega^2=0{,}050\\cdot10^2=5{,}0\\ \\mathrm{N/m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fjäderkonstanten är 5,0 N/m.</p></div>",
+        "ledtrad": "<p>Vilket samband finns mellan \\(\\omega\\), massan och fjäderkonstanten?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
@@ -5694,8 +5694,8 @@ window.BANK2 = [
         "etikett": "c",
         "fraga": "Beräkna den största farten.",
         "t": "<p>En kula med massan 50 g svänger i en fjäder. Elongationen är \\(y(t)=0{,}020\\sin(10t)\\), med \\(y\\) i meter och \\(t\\) i sekunder.</p><p>Räkna i radianer.</p><p>Beräkna den största farten.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v_{max}=A\\omega=0{,}020\\cdot10\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}20\\) m/s</p></div>",
-        "ledtrad": "<p>\\(v_{max}=A\\omega\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största farten: \\(v_\\text{max}=A\\omega\\)</p><p>Jämför med \\(y=A\\sin\\omega t\\). Här är \\(A=0{,}020\\) m och \\(\\omega=10\\) rad/s.</p><div class=\"facit-matte\">\\[v_\\text{max}=0{,}020\\cdot10=0{,}20\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den största farten är 0,20 m/s.</p></div>",
+        "ledtrad": "<p>I vilket läge är farten störst? Vilka två tal i funktionen bestämmer den?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
@@ -5704,8 +5704,8 @@ window.BANK2 = [
         "etikett": "d",
         "fraga": "Beräkna den totala energin.",
         "t": "<p>En kula med massan 50 g svänger i en fjäder. Elongationen är \\(y(t)=0{,}020\\sin(10t)\\), med \\(y\\) i meter och \\(t\\) i sekunder.</p><p>Räkna i radianer.</p><p>Beräkna den totala energin.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[E=\\dfrac{mv_{max}^2}{2}=\\dfrac{0{,}050\\cdot0{,}20^2}{2}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}0010\\) J</p></div>",
-        "ledtrad": "<p>All energi är rörelseenergi vid jämviktsläget.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största farten: \\(v_\\text{max}=A\\omega\\)</p><div class=\"facit-matte\">\\[v_\\text{max}=0{,}020\\cdot10=0{,}20\\ \\mathrm{m/s}\\]</div></li><li><p class=\"facit-rubrik\">I jämviktsläget är hela energin rörelseenergi: \\(E=\\dfrac{mv_\\text{max}^2}{2}\\)</p><div class=\"facit-matte\">\\[E=\\frac{0{,}050\\cdot0{,}20^2}{2}=0{,}0010\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den totala energin är 0,0010 J.</p></div>",
+        "ledtrad": "<p>I vilket läge är hela energin rörelseenergi?</p>",
         "niva": "C",
         "poang": "(0/1/0)",
         "traningsniva": 3
@@ -5714,14 +5714,14 @@ window.BANK2 = [
         "etikett": "e",
         "fraga": "Beräkna elongationen vid \\(t=0{,}40\\) s.",
         "t": "<p>En kula med massan 50 g svänger i en fjäder. Elongationen är \\(y(t)=0{,}020\\sin(10t)\\), med \\(y\\) i meter och \\(t\\) i sekunder.</p><p>Räkna i radianer.</p><p>Beräkna elongationen vid \\(t=0{,}40\\) s.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[y(0{,}40)=0{,}020\\sin4{,}0\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-0{,}015\\) m</p></div>",
-        "ledtrad": "<p>Sätt in \\(t=0{,}40\\) med räknaren i radianer.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in tiden i funktionen</p><p>Räknaren ska vara inställd på radianer.</p><div class=\"facit-matte\">\\[y(0{,}40)=0{,}020\\sin(10\\cdot0{,}40)=0{,}020\\sin4{,}0\\approx-0{,}015\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elongationen är −0,015 m.</p></div>",
+        "ledtrad": "<p>Vilken vinkelenhet ska räknaren vara inställd på?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>Jämför med \\(y=A\\sin\\omega t\\).</p>",
+    "ledtrad": "<p>Vad betyder talen 0,020 och 10 i funktionen?</p>",
     "traningsniva": 3,
     "familjNyckel": "svangningar__fjaderoscillatorn"
   },
@@ -5733,7 +5733,7 @@ window.BANK2 = [
     "poang": "(2/4/0)",
     "t": "<p>En vikt med massan 1,15 kg svänger i en fjäder med \\(y(t)=0{,}650\\sin(8{,}40t)\\) (meter, sekunder).</p><p>Räkna i radianer.</p><ol type=\"a\"><li>Bestäm frekvensen.</li><li>Skriv hastigheten \\(v(t)\\) som funktion av tiden.</li><li>Beräkna den totala energin.</li><li>Beräkna rörelseenergin när elongationen är 0,360 m.</li><li>Beräkna accelerationen i det nedre vändläget.</li></ol>",
     "kgInstruktion": "Uppåt räknas som positiv riktning.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[f=\\dfrac{\\omega}{2\\pi}=\\dfrac{8{,}40}{2\\pi}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}34\\) Hz</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v(t)=y^{\\prime}(t)=0{,}650\\cdot8{,}40\\cos(8{,}40t)=5{,}46\\cos(8{,}40t)\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(v(t)=5{,}46\\cos(8{,}40t)\\) m/s</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[E=\\dfrac{mA^2\\omega^2}{2}=\\dfrac{1{,}15\\cdot(0{,}650\\cdot8{,}40)^2}{2}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(17{,}1\\) J</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[E_k=\\dfrac{m\\omega^2}{2}(A^2-y^2)=\\dfrac{1{,}15\\cdot8{,}40^2}{2}(0{,}650^2-0{,}360^2)\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(11{,}9\\) J</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(a=-\\omega^2y\\) med \\(y=-0{,}650\\): \\(a=8{,}40^2\\cdot0{,}650\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(45{,}9\\) m/s²</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelfrekvens: \\(\\omega=2\\pi f\\), lös ut \\(f\\)</p><p>Jämför med \\(y=A\\sin\\omega t\\). Här är \\(\\omega=8{,}40\\) rad/s.</p><div class=\"facit-matte\">\\[f=\\frac{8{,}40}{2\\pi}\\approx1{,}34\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Frekvensen är 1,34 Hz.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hastigheten är lägets derivata: \\(v(t)=y'(t)\\)</p><div class=\"facit-matte\">\\[v(t)=0{,}650\\cdot8{,}40\\cos(8{,}40t)=5{,}46\\cos(8{,}40t)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Hastigheten är \\(v(t)=5{,}46\\cos(8{,}40t)\\) m/s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största farten: \\(v_\\text{max}=A\\omega\\)</p><div class=\"facit-matte\">\\[v_\\text{max}=0{,}650\\cdot8{,}40=5{,}46\\ \\mathrm{m/s}\\]</div></li><li><p class=\"facit-rubrik\">I jämviktsläget är hela energin rörelseenergi: \\(E=\\dfrac{mv_\\text{max}^2}{2}\\)</p><div class=\"facit-matte\">\\[E=\\frac{1{,}15\\cdot5{,}46^2}{2}\\approx17{,}1\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den totala energin är 17,1 J.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den totala energin: \\(E=\\dfrac{mv_\\text{max}^2}{2}\\)</p><p>Den största farten är \\(A\\omega=0{,}650\\cdot8{,}40=5{,}46\\) m/s.</p><div class=\"facit-matte\">\\[E=\\frac{1{,}15\\cdot5{,}46^2}{2}\\approx17{,}14\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Fjäderkonstanten: \\(k=m\\omega^2\\)</p><div class=\"facit-matte\">\\[k=1{,}15\\cdot8{,}40^2\\approx81{,}1\\ \\mathrm{N/m}\\]</div></li><li><p class=\"facit-rubrik\">Rörelseenergin är resten av energin: \\(E_k=E-\\dfrac{ky^2}{2}\\)</p><div class=\"facit-matte\">\\[E_k=17{,}14-\\frac{81{,}1\\cdot0{,}360^2}{2}\\approx11{,}9\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Rörelseenergin är 11,9 J.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">e)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Acceleration i en harmonisk svängning: \\(a=-\\omega^2y\\)</p><p>I det nedre vändläget är \\(y=-0{,}650\\) m.</p><div class=\"facit-matte\">\\[a=-8{,}40^2\\cdot(-0{,}650)\\approx45{,}9\\ \\mathrm{m/s^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Accelerationen är 45,9 m/s², riktad uppåt.</p></div></div></div>",
     "id": "2.304",
     "miniräknare": true,
     "geogebra": false,
@@ -5787,8 +5787,8 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "Bestäm frekvensen.",
         "t": "<p>En vikt med massan 1,15 kg svänger i en fjäder med \\(y(t)=0{,}650\\sin(8{,}40t)\\) (meter, sekunder).</p><p>Räkna i radianer.</p><p>Bestäm frekvensen.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[f=\\dfrac{\\omega}{2\\pi}=\\dfrac{8{,}40}{2\\pi}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}34\\) Hz</p></div>",
-        "ledtrad": "<p>\\(\\omega=2\\pi f\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelfrekvens: \\(\\omega=2\\pi f\\), lös ut \\(f\\)</p><p>Jämför med \\(y=A\\sin\\omega t\\). Här är \\(\\omega=8{,}40\\) rad/s.</p><div class=\"facit-matte\">\\[f=\\frac{8{,}40}{2\\pi}\\approx1{,}34\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Frekvensen är 1,34 Hz.</p></div>",
+        "ledtrad": "<p>Vilket tal i funktionen är \\(\\omega\\)? Hur hör det ihop med frekvensen?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
@@ -5797,8 +5797,8 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "Skriv hastigheten \\(v(t)\\) som funktion av tiden.",
         "t": "<p>En vikt med massan 1,15 kg svänger i en fjäder med \\(y(t)=0{,}650\\sin(8{,}40t)\\) (meter, sekunder).</p><p>Räkna i radianer.</p><p>Skriv hastigheten \\(v(t)\\) som funktion av tiden.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v(t)=y^{\\prime}(t)=0{,}650\\cdot8{,}40\\cos(8{,}40t)=5{,}46\\cos(8{,}40t)\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(v(t)=5{,}46\\cos(8{,}40t)\\) m/s</p></div>",
-        "ledtrad": "<p>Hastigheten är derivatan av elongationen.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hastigheten är lägets derivata: \\(v(t)=y'(t)\\)</p><div class=\"facit-matte\">\\[v(t)=0{,}650\\cdot8{,}40\\cos(8{,}40t)=5{,}46\\cos(8{,}40t)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Hastigheten är \\(v(t)=5{,}46\\cos(8{,}40t)\\) m/s.</p></div>",
+        "ledtrad": "<p>Hur får du hastigheten ur en funktion för läget?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
@@ -5807,8 +5807,8 @@ window.BANK2 = [
         "etikett": "c",
         "fraga": "Beräkna den totala energin.",
         "t": "<p>En vikt med massan 1,15 kg svänger i en fjäder med \\(y(t)=0{,}650\\sin(8{,}40t)\\) (meter, sekunder).</p><p>Räkna i radianer.</p><p>Beräkna den totala energin.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[E=\\dfrac{mA^2\\omega^2}{2}=\\dfrac{1{,}15\\cdot(0{,}650\\cdot8{,}40)^2}{2}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(17{,}1\\) J</p></div>",
-        "ledtrad": "<p>Använd största farten.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största farten: \\(v_\\text{max}=A\\omega\\)</p><div class=\"facit-matte\">\\[v_\\text{max}=0{,}650\\cdot8{,}40=5{,}46\\ \\mathrm{m/s}\\]</div></li><li><p class=\"facit-rubrik\">I jämviktsläget är hela energin rörelseenergi: \\(E=\\dfrac{mv_\\text{max}^2}{2}\\)</p><div class=\"facit-matte\">\\[E=\\frac{1{,}15\\cdot5{,}46^2}{2}\\approx17{,}1\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den totala energin är 17,1 J.</p></div>",
+        "ledtrad": "<p>I vilket läge är hela energin rörelseenergi? Hur stor är farten där?</p>",
         "niva": "C",
         "poang": "(0/1/0)",
         "traningsniva": 3
@@ -5817,8 +5817,8 @@ window.BANK2 = [
         "etikett": "d",
         "fraga": "Beräkna rörelseenergin när elongationen är 0,360 m.",
         "t": "<p>En vikt med massan 1,15 kg svänger i en fjäder med \\(y(t)=0{,}650\\sin(8{,}40t)\\) (meter, sekunder).</p><p>Räkna i radianer.</p><p>Beräkna rörelseenergin när elongationen är 0,360 m.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[E_k=\\dfrac{m\\omega^2}{2}(A^2-y^2)=\\dfrac{1{,}15\\cdot8{,}40^2}{2}(0{,}650^2-0{,}360^2)\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(11{,}9\\) J</p></div>",
-        "ledtrad": "<p>Totala energin minus fjäderenergin \\(\\dfrac{ky^2}{2}\\) med \\(k=m\\omega^2\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den totala energin: \\(E=\\dfrac{mv_\\text{max}^2}{2}\\)</p><p>Den största farten är \\(A\\omega=0{,}650\\cdot8{,}40=5{,}46\\) m/s.</p><div class=\"facit-matte\">\\[E=\\frac{1{,}15\\cdot5{,}46^2}{2}\\approx17{,}14\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Fjäderkonstanten: \\(k=m\\omega^2\\)</p><div class=\"facit-matte\">\\[k=1{,}15\\cdot8{,}40^2\\approx81{,}1\\ \\mathrm{N/m}\\]</div></li><li><p class=\"facit-rubrik\">Rörelseenergin är resten av energin: \\(E_k=E-\\dfrac{ky^2}{2}\\)</p><div class=\"facit-matte\">\\[E_k=17{,}14-\\frac{81{,}1\\cdot0{,}360^2}{2}\\approx11{,}9\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Rörelseenergin är 11,9 J.</p></div>",
+        "ledtrad": "<p>Hur mycket av energin finns i fjädern när elongationen är 0,360 m?</p>",
         "niva": "C",
         "poang": "(0/2/0)",
         "traningsniva": 3
@@ -5827,14 +5827,14 @@ window.BANK2 = [
         "etikett": "e",
         "fraga": "Beräkna accelerationen i det nedre vändläget.",
         "t": "<p>En vikt med massan 1,15 kg svänger i en fjäder med \\(y(t)=0{,}650\\sin(8{,}40t)\\) (meter, sekunder).</p><p>Räkna i radianer.</p><p>Beräkna accelerationen i det nedre vändläget.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(a=-\\omega^2y\\) med \\(y=-0{,}650\\): \\(a=8{,}40^2\\cdot0{,}650\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(45{,}9\\) m/s²</p></div>",
-        "ledtrad": "<p>\\(a=-\\omega^2y\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Acceleration i en harmonisk svängning: \\(a=-\\omega^2y\\)</p><p>I det nedre vändläget är \\(y=-0{,}650\\) m.</p><div class=\"facit-matte\">\\[a=-8{,}40^2\\cdot(-0{,}650)\\approx45{,}9\\ \\mathrm{m/s^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Accelerationen är 45,9 m/s², riktad uppåt.</p></div>",
+        "ledtrad": "<p>Vilken elongation har vikten i det nedre vändläget? Hur hör accelerationen ihop med elongationen?</p>",
         "niva": "C",
         "poang": "(0/1/0)",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Jämför med \\(y=A\\sin\\omega t\\).</p>",
+    "ledtrad": "<p>Vad betyder talen 0,650 och 8,40 i funktionen?</p>",
     "traningsniva": 3,
     "familjNyckel": "svangningar__fjaderoscillatorn"
   },
@@ -5845,7 +5845,7 @@ window.BANK2 = [
     "typ": "svängning ur hastighetsfunktion",
     "poang": "(3/0/0)",
     "t": "<p>En vikt med massan 0,50 kg svänger i en fjäder. Hastigheten är \\(v(t)=0{,}036\\cos(4{,}71t)\\) (m/s, s).</p><p>Räkna i radianer.</p><ol type=\"a\"><li>Bestäm perioden.</li><li>Bestäm amplituden.</li><li>Bestäm fjäderkonstanten.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[T=\\dfrac{2\\pi}{4{,}71}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}3\\) s</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v_{max}=A\\omega\\iff A=\\dfrac{0{,}036}{4{,}71}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}0076\\) m</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[k=m\\omega^2=0{,}50\\cdot4{,}71^2\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(11\\) N/m</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelfrekvens: \\(\\omega=\\dfrac{2\\pi}{T}\\), lös ut \\(T\\)</p><p>Jämför med \\(v=A\\omega\\cos\\omega t\\). Här är \\(\\omega=4{,}71\\) rad/s.</p><div class=\"facit-matte\">\\[T=\\frac{2\\pi}{4{,}71}\\approx1{,}33\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perioden är cirka 1,3 s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största hastigheten: \\(v_\\text{max}=A\\omega\\), lös ut \\(A\\)</p><p>Jämför med \\(v=A\\omega\\cos\\omega t\\). Här är \\(v_\\text{max}=0{,}036\\) m/s och \\(\\omega=4{,}71\\) rad/s.</p><div class=\"facit-matte\">\\[A=\\frac{0{,}036}{4{,}71}\\approx0{,}0076\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Amplituden är cirka 0,0076 m, alltså 7,6 mm.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelfrekvens i en fjäder: \\(\\omega=\\sqrt{\\dfrac{k}{m}}\\), lös ut \\(k\\)</p><p>Jämför med \\(v=A\\omega\\cos\\omega t\\). Här är \\(\\omega=4{,}71\\) rad/s.</p><div class=\"facit-matte\">\\[k=m\\omega^2=0{,}50\\cdot4{,}71^2\\approx11\\ \\mathrm{N/m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fjäderkonstanten är cirka 11 N/m.</p></div></div></div>",
     "id": "2.305",
     "miniräknare": true,
     "geogebra": false,
@@ -5888,8 +5888,8 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "Bestäm perioden.",
         "t": "<p>En vikt med massan 0,50 kg svänger i en fjäder. Hastigheten är \\(v(t)=0{,}036\\cos(4{,}71t)\\) (m/s, s).</p><p>Räkna i radianer.</p><p>Bestäm perioden.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[T=\\dfrac{2\\pi}{4{,}71}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}3\\) s</p></div>",
-        "ledtrad": "<p>Läs av \\(\\omega\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelfrekvens: \\(\\omega=\\dfrac{2\\pi}{T}\\), lös ut \\(T\\)</p><p>Jämför med \\(v=A\\omega\\cos\\omega t\\). Här är \\(\\omega=4{,}71\\) rad/s.</p><div class=\"facit-matte\">\\[T=\\frac{2\\pi}{4{,}71}\\approx1{,}33\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perioden är cirka 1,3 s.</p></div>",
+        "ledtrad": "<p>Vilket tal i funktionen är \\(\\omega\\)? Hur många radianer är en hel svängning?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
@@ -5898,8 +5898,8 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "Bestäm amplituden.",
         "t": "<p>En vikt med massan 0,50 kg svänger i en fjäder. Hastigheten är \\(v(t)=0{,}036\\cos(4{,}71t)\\) (m/s, s).</p><p>Räkna i radianer.</p><p>Bestäm amplituden.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v_{max}=A\\omega\\iff A=\\dfrac{0{,}036}{4{,}71}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}0076\\) m</p></div>",
-        "ledtrad": "<p>Den största farten är \\(A\\omega\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största hastigheten: \\(v_\\text{max}=A\\omega\\), lös ut \\(A\\)</p><p>Jämför med \\(v=A\\omega\\cos\\omega t\\). Här är \\(v_\\text{max}=0{,}036\\) m/s och \\(\\omega=4{,}71\\) rad/s.</p><div class=\"facit-matte\">\\[A=\\frac{0{,}036}{4{,}71}\\approx0{,}0076\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Amplituden är cirka 0,0076 m, alltså 7,6 mm.</p></div>",
+        "ledtrad": "<p>Vilket tal i funktionen är den största hastigheten? Hur hör den ihop med amplituden?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
@@ -5908,14 +5908,14 @@ window.BANK2 = [
         "etikett": "c",
         "fraga": "Bestäm fjäderkonstanten.",
         "t": "<p>En vikt med massan 0,50 kg svänger i en fjäder. Hastigheten är \\(v(t)=0{,}036\\cos(4{,}71t)\\) (m/s, s).</p><p>Räkna i radianer.</p><p>Bestäm fjäderkonstanten.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[k=m\\omega^2=0{,}50\\cdot4{,}71^2\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(11\\) N/m</p></div>",
-        "ledtrad": "<p>\\(\\omega^2=\\dfrac km\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelfrekvens i en fjäder: \\(\\omega=\\sqrt{\\dfrac{k}{m}}\\), lös ut \\(k\\)</p><p>Jämför med \\(v=A\\omega\\cos\\omega t\\). Här är \\(\\omega=4{,}71\\) rad/s.</p><div class=\"facit-matte\">\\[k=m\\omega^2=0{,}50\\cdot4{,}71^2\\approx11\\ \\mathrm{N/m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fjäderkonstanten är cirka 11 N/m.</p></div>",
+        "ledtrad": "<p>Vilket samband finns mellan \\(\\omega\\), massan och fjäderkonstanten?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>Hastigheten är \\(v=A\\omega\\cos\\omega t\\).</p>",
+    "ledtrad": "<p>Hur skrivs hastigheten i en harmonisk svängning? Vad betyder talen 0,036 och 4,71?</p>",
     "traningsniva": 2,
     "familjNyckel": "svangningar__fjaderoscillatorn"
   },
@@ -5925,9 +5925,9 @@ window.BANK2 = [
     "niva": "C",
     "typ": "fasförskjuten svängning",
     "poang": "(1/4/0)",
-    "t": "<p>En vikt svänger med elongationen \\(y(t)=0{,}074\\sin(4{,}16t-2{,}42)\\) (meter, sekunder) räknat från att mätningen startar.</p><p>Räkna i radianer.</p><ol type=\"a\"><li>Var befinner sig vikten när mätningen startar?</li><li>Vilken hastighet har vikten då?</li><li>När når vikten jämviktsläget första gången?</li><li>När når vikten det övre vändläget första gången?</li></ol>",
+    "t": "<p>En vikt svänger med elongationen \\(y(t)=0{,}074\\sin(4{,}16t-2{,}42)\\) (meter, sekunder) räknat från att mätningen startar.</p><p>Räkna i radianer.</p><ol type=\"a\"><li>Var befinner sig vikten när mätningen startar?</li><li>Vilken hastighet har vikten när mätningen startar?</li><li>När når vikten jämviktsläget första gången?</li><li>När når vikten det övre vändläget första gången?</li></ol>",
     "kgInstruktion": "Ett negativt värde betyder under jämviktsläget.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[y(0)=0{,}074\\sin(-2{,}42)\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-0{,}049\\) m</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(v(t)=0{,}074\\cdot4{,}16\\cos(4{,}16t-2{,}42)\\), så \\(v(0)=0{,}308\\cos(-2{,}42)\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-0{,}23\\) m/s</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[4{,}16t-2{,}42=0\\iff t=\\dfrac{2{,}42}{4{,}16}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}58\\) s</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[4{,}16t-2{,}42=\\dfrac\\pi2\\iff t=\\dfrac{2{,}42+\\pi/2}{4{,}16}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}96\\) s</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(t=0\\)</p><div class=\"facit-matte\">\\[y(0)=0{,}074\\sin(-2{,}42)\\approx-0{,}049\\]</div><p>Elongationen är negativ.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vikten är 0,049 m under jämviktsläget.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hastigheten är lägets derivata: \\(v(t)=y'(t)\\)</p><div class=\"facit-matte\">\\[v(t)=0{,}074\\cdot4{,}16\\cos(4{,}16t-2{,}42)\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(t=0\\)</p><div class=\"facit-matte\">\\[v(0)=0{,}074\\cdot4{,}16\\cos(-2{,}42)\\approx-0{,}23\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Hastigheten är −0,23 m/s. Vikten är alltså på väg nedåt.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I jämviktsläget är \\(y=0\\)</p><p>Vinkeln \\(4{,}16t-2{,}42\\) är \\(-2{,}42\\) från början och växer. Den når först nollstället 0.</p><div class=\"facit-matte\">\\[\\begin{aligned}&4{,}16t-2{,}42=0\\\\&t=\\frac{2{,}42}{4{,}16}\\approx0{,}58\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vikten når jämviktsläget efter 0,58 s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I det övre vändläget är sinus 1</p><p>Vinkeln \\(4{,}16t-2{,}42\\) är \\(-2{,}42\\) från början och växer. Den når först \\(\\dfrac{\\pi}{2}\\).</p><div class=\"facit-matte\">\\[\\begin{aligned}&4{,}16t-2{,}42=\\frac{\\pi}{2}\\\\&t=\\frac{2{,}42+1{,}571}{4{,}16}\\approx0{,}96\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vikten når det övre vändläget efter 0,96 s.</p></div></div></div>",
     "id": "2.306",
     "miniräknare": true,
     "geogebra": false,
@@ -5977,18 +5977,18 @@ window.BANK2 = [
         "fraga": "Var befinner sig vikten när mätningen startar?",
         "t": "<p>En vikt svänger med elongationen \\(y(t)=0{,}074\\sin(4{,}16t-2{,}42)\\) (meter, sekunder) räknat från att mätningen startar.</p><p>Räkna i radianer.</p><p>Var befinner sig vikten när mätningen startar?</p>",
         "kgInstruktion": "Ett negativt värde betyder under jämviktsläget.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[y(0)=0{,}074\\sin(-2{,}42)\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-0{,}049\\) m</p></div>",
-        "ledtrad": "<p>Sätt in \\(t=0\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(t=0\\)</p><div class=\"facit-matte\">\\[y(0)=0{,}074\\sin(-2{,}42)\\approx-0{,}049\\]</div><p>Elongationen är negativ.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vikten är 0,049 m under jämviktsläget.</p></div>",
+        "ledtrad": "<p>Vilken tid gäller när mätningen startar? Vilken vinkelenhet ska räknaren vara inställd på?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
       },
       {
         "etikett": "b",
-        "fraga": "Vilken hastighet har vikten då?",
-        "t": "<p>En vikt svänger med elongationen \\(y(t)=0{,}074\\sin(4{,}16t-2{,}42)\\) (meter, sekunder) räknat från att mätningen startar.</p><p>Räkna i radianer.</p><p>Vilken hastighet har vikten då?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(v(t)=0{,}074\\cdot4{,}16\\cos(4{,}16t-2{,}42)\\), så \\(v(0)=0{,}308\\cos(-2{,}42)\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-0{,}23\\) m/s</p></div>",
-        "ledtrad": "<p>Derivera elongationen.</p>",
+        "fraga": "Vilken hastighet har vikten när mätningen startar?",
+        "t": "<p>En vikt svänger med elongationen \\(y(t)=0{,}074\\sin(4{,}16t-2{,}42)\\) (meter, sekunder) räknat från att mätningen startar.</p><p>Räkna i radianer.</p><p>Vilken hastighet har vikten när mätningen startar?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hastigheten är lägets derivata: \\(v(t)=y'(t)\\)</p><div class=\"facit-matte\">\\[v(t)=0{,}074\\cdot4{,}16\\cos(4{,}16t-2{,}42)\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(t=0\\)</p><div class=\"facit-matte\">\\[v(0)=0{,}074\\cdot4{,}16\\cos(-2{,}42)\\approx-0{,}23\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Hastigheten är −0,23 m/s. Vikten är alltså på väg nedåt.</p></div>",
+        "ledtrad": "<p>Hur får du hastigheten ur funktionen för läget?</p>",
         "niva": "C",
         "poang": "(0/1/0)",
         "traningsniva": 3
@@ -5997,8 +5997,8 @@ window.BANK2 = [
         "etikett": "c",
         "fraga": "När når vikten jämviktsläget första gången?",
         "t": "<p>En vikt svänger med elongationen \\(y(t)=0{,}074\\sin(4{,}16t-2{,}42)\\) (meter, sekunder) räknat från att mätningen startar.</p><p>Räkna i radianer.</p><p>När når vikten jämviktsläget första gången?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[4{,}16t-2{,}42=0\\iff t=\\dfrac{2{,}42}{4{,}16}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}58\\) s</p></div>",
-        "ledtrad": "<p>När är sinusargumentet noll?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I jämviktsläget är \\(y=0\\)</p><p>Vinkeln \\(4{,}16t-2{,}42\\) är \\(-2{,}42\\) från början och växer. Den når först nollstället 0.</p><div class=\"facit-matte\">\\[\\begin{aligned}&4{,}16t-2{,}42=0\\\\&t=\\frac{2{,}42}{4{,}16}\\approx0{,}58\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vikten når jämviktsläget efter 0,58 s.</p></div>",
+        "ledtrad": "<p>Vilken elongation har vikten i jämviktsläget? Vilken vinkel når funktionen då först?</p>",
         "niva": "C",
         "poang": "(0/1/0)",
         "traningsniva": 3
@@ -6007,14 +6007,14 @@ window.BANK2 = [
         "etikett": "d",
         "fraga": "När når vikten det övre vändläget första gången?",
         "t": "<p>En vikt svänger med elongationen \\(y(t)=0{,}074\\sin(4{,}16t-2{,}42)\\) (meter, sekunder) räknat från att mätningen startar.</p><p>Räkna i radianer.</p><p>När når vikten det övre vändläget första gången?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[4{,}16t-2{,}42=\\dfrac\\pi2\\iff t=\\dfrac{2{,}42+\\pi/2}{4{,}16}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}96\\) s</p></div>",
-        "ledtrad": "<p>När är sinus lika med 1?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I det övre vändläget är sinus 1</p><p>Vinkeln \\(4{,}16t-2{,}42\\) är \\(-2{,}42\\) från början och växer. Den når först \\(\\dfrac{\\pi}{2}\\).</p><div class=\"facit-matte\">\\[\\begin{aligned}&4{,}16t-2{,}42=\\frac{\\pi}{2}\\\\&t=\\frac{2{,}42+1{,}571}{4{,}16}\\approx0{,}96\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vikten når det övre vändläget efter 0,96 s.</p></div>",
+        "ledtrad": "<p>Vilket värde har sinus i det övre vändläget? Vilken vinkel når funktionen då först?</p>",
         "niva": "C",
         "poang": "(0/2/0)",
         "traningsniva": 4
       }
     ],
-    "ledtrad": "<p>Elongationen är \\(A\\sin(\\omega t+\\varphi)\\).</p>",
+    "ledtrad": "<p>Vilken tid gäller när mätningen startar? Vilket värde har vinkeln i jämviktsläget och i det övre vändläget?</p>",
     "traningsniva": 4,
     "familjNyckel": "svangningar__amplitud_period_fart_och_acceleration"
   },
@@ -6025,7 +6025,7 @@ window.BANK2 = [
     "typ": "svängning ur mätdata",
     "poang": "(3/0/0)",
     "t": "<p>En vikt svänger mellan markeringarna 10 cm och 60 cm på en linjal och gör 10 hela svängningar på 33 s.</p><ol type=\"a\"><li>Bestäm perioden.</li><li>Bestäm amplituden.</li><li>Bestäm den största farten.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[T=\\dfrac{33}{10}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}3\\) s</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Avståndet mellan vändlägena är 50 cm, alltså</p><div class=\"facit-matte\">\\[A=\\dfrac{0{,}50}{2}\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}25\\) m</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v_{max}=A\\omega=0{,}25\\cdot\\dfrac{2\\pi}{3{,}3}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}48\\) m/s</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Perioden är tiden för en hel svängning</p><div class=\"facit-matte\">\\[T=\\frac{33}{10}=3{,}3\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perioden är 3,3 s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Amplituden är halva avståndet mellan vändlägena</p><div class=\"facit-matte\">\\[A=\\frac{60-10}{2}=25\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Amplituden är 0,25 m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Amplituden är halva avståndet mellan vändlägena</p><div class=\"facit-matte\">\\[A=\\frac{60-10}{2}=25\\ \\mathrm{cm}\\]</div></li><li><p class=\"facit-rubrik\">Vinkelfrekvens: \\(\\omega=\\dfrac{2\\pi}{T}\\)</p><p>Perioden är \\(\\dfrac{33}{10}=3{,}3\\) s.</p><div class=\"facit-matte\">\\[\\omega=\\frac{2\\pi}{3{,}3}\\approx1{,}90\\ \\mathrm{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Största farten: \\(v_\\text{max}=A\\omega\\)</p><div class=\"facit-matte\">\\[v_\\text{max}=0{,}25\\cdot1{,}90\\approx0{,}48\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den största farten är cirka 0,48 m/s.</p></div></div></div>",
     "id": "2.307",
     "miniräknare": true,
     "geogebra": false,
@@ -6068,8 +6068,8 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "Bestäm perioden.",
         "t": "<p>En vikt svänger mellan markeringarna 10 cm och 60 cm på en linjal och gör 10 hela svängningar på 33 s.</p><p>Bestäm perioden.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[T=\\dfrac{33}{10}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}3\\) s</p></div>",
-        "ledtrad": "<p>En svängning tar en period.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Perioden är tiden för en hel svängning</p><div class=\"facit-matte\">\\[T=\\frac{33}{10}=3{,}3\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perioden är 3,3 s.</p></div>",
+        "ledtrad": "<p>Hur lång tid tar en enda svängning?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
@@ -6078,8 +6078,8 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "Bestäm amplituden.",
         "t": "<p>En vikt svänger mellan markeringarna 10 cm och 60 cm på en linjal och gör 10 hela svängningar på 33 s.</p><p>Bestäm amplituden.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Avståndet mellan vändlägena är 50 cm, alltså</p><div class=\"facit-matte\">\\[A=\\dfrac{0{,}50}{2}\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}25\\) m</p></div>",
-        "ledtrad": "<p>Amplituden är halva avståndet mellan vändlägena.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Amplituden är halva avståndet mellan vändlägena</p><div class=\"facit-matte\">\\[A=\\frac{60-10}{2}=25\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Amplituden är 0,25 m.</p></div>",
+        "ledtrad": "<p>Hur långt är det mellan vändlägena? Var ligger jämviktsläget?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
@@ -6088,14 +6088,14 @@ window.BANK2 = [
         "etikett": "c",
         "fraga": "Bestäm den största farten.",
         "t": "<p>En vikt svänger mellan markeringarna 10 cm och 60 cm på en linjal och gör 10 hela svängningar på 33 s.</p><p>Bestäm den största farten.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v_{max}=A\\omega=0{,}25\\cdot\\dfrac{2\\pi}{3{,}3}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}48\\) m/s</p></div>",
-        "ledtrad": "<p>\\(v_{max}=A\\omega\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Amplituden är halva avståndet mellan vändlägena</p><div class=\"facit-matte\">\\[A=\\frac{60-10}{2}=25\\ \\mathrm{cm}\\]</div></li><li><p class=\"facit-rubrik\">Vinkelfrekvens: \\(\\omega=\\dfrac{2\\pi}{T}\\)</p><p>Perioden är \\(\\dfrac{33}{10}=3{,}3\\) s.</p><div class=\"facit-matte\">\\[\\omega=\\frac{2\\pi}{3{,}3}\\approx1{,}90\\ \\mathrm{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Största farten: \\(v_\\text{max}=A\\omega\\)</p><div class=\"facit-matte\">\\[v_\\text{max}=0{,}25\\cdot1{,}90\\approx0{,}48\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den största farten är cirka 0,48 m/s.</p></div>",
+        "ledtrad": "<p>Vilket samband finns mellan största farten, amplituden och perioden?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>Amplituden är halva avståndet mellan vändlägena.</p>",
+    "ledtrad": "<p>Hur lång tid tar en svängning? Var är jämviktsläget?</p>",
     "traningsniva": 2,
     "familjNyckel": "svangningar__amplitud_period_fart_och_acceleration"
   },
@@ -6132,7 +6132,7 @@ window.BANK2 = [
     "typ": "jordbävning",
     "poang": "(2/0/0)",
     "t": "<p>Vid en jordbävning svänger ett hustak upp och ned med frekvensen 1,2 Hz och amplituden 30 cm.</p><ol type=\"a\"><li>Bestäm takets största fart.</li><li>Bestäm takets största acceleration.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v_{max}=A\\omega=0{,}30\\cdot2\\pi\\cdot1{,}2\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}3\\) m/s</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[a_{max}=A\\omega^2=0{,}30\\cdot(2\\pi\\cdot1{,}2)^2\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(17\\) m/s²</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelfrekvens: \\(\\omega=2\\pi f\\)</p><div class=\"facit-matte\">\\[\\omega=2\\pi\\cdot1{,}2\\approx7{,}54\\ \\mathrm{rad/s}\\]</div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största farten: \\(v_\\text{max}=A\\omega\\)</p><div class=\"facit-matte\">\\[v_\\text{max}=0{,}30\\cdot7{,}54\\approx2{,}3\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den största farten är cirka 2,3 m/s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största accelerationen: \\(a_\\text{max}=A\\omega^2\\)</p><div class=\"facit-matte\">\\[a_\\text{max}=0{,}30\\cdot7{,}54^2\\approx17\\ \\mathrm{m/s^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den största accelerationen är cirka 17 m/s².</p></div></div></div>",
     "id": "2.309",
     "miniräknare": true,
     "geogebra": false,
@@ -6170,8 +6170,8 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "Bestäm takets största fart.",
         "t": "<p>Vid en jordbävning svänger ett hustak upp och ned med frekvensen 1,2 Hz och amplituden 30 cm.</p><p>Bestäm takets största fart.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v_{max}=A\\omega=0{,}30\\cdot2\\pi\\cdot1{,}2\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}3\\) m/s</p></div>",
-        "ledtrad": "<p>\\(\\omega=2\\pi f\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelfrekvens: \\(\\omega=2\\pi f\\)</p><div class=\"facit-matte\">\\[\\omega=2\\pi\\cdot1{,}2\\approx7{,}54\\ \\mathrm{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Största farten: \\(v_\\text{max}=A\\omega\\)</p><div class=\"facit-matte\">\\[v_\\text{max}=0{,}30\\cdot7{,}54\\approx2{,}3\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den största farten är cirka 2,3 m/s.</p></div>",
+        "ledtrad": "<p>Vilken vinkelfrekvens har svängningen? Vilken enhet ska amplituden ha?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
@@ -6180,14 +6180,14 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "Bestäm takets största acceleration.",
         "t": "<p>Vid en jordbävning svänger ett hustak upp och ned med frekvensen 1,2 Hz och amplituden 30 cm.</p><p>Bestäm takets största acceleration.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[a_{max}=A\\omega^2=0{,}30\\cdot(2\\pi\\cdot1{,}2)^2\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(17\\) m/s²</p></div>",
-        "ledtrad": "<p>\\(a_{max}=A\\omega^2\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelfrekvens: \\(\\omega=2\\pi f\\)</p><div class=\"facit-matte\">\\[\\omega=2\\pi\\cdot1{,}2\\approx7{,}54\\ \\mathrm{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Största accelerationen: \\(a_\\text{max}=A\\omega^2\\)</p><div class=\"facit-matte\">\\[a_\\text{max}=0{,}30\\cdot7{,}54^2\\approx17\\ \\mathrm{m/s^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den största accelerationen är cirka 17 m/s².</p></div>",
+        "ledtrad": "<p>Vilken vinkelfrekvens har svängningen? Hur hör accelerationen ihop med avståndet från jämviktsläget?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>Använd \\(\\omega=2\\pi f\\).</p>",
+    "ledtrad": "<p>Vilken vinkelfrekvens har svängningen? Var är farten störst, och var är accelerationen störst?</p>",
     "traningsniva": 2,
     "familjNyckel": "svangningar__amplitud_period_fart_och_acceleration"
   },
@@ -6198,7 +6198,7 @@ window.BANK2 = [
     "typ": "amplitud ur acceleration",
     "poang": "(1/1/0)",
     "t": "<p>Toppen av ett höghus svänger i sidled med frekvensen 0,17 Hz. Den största accelerationen är 2,0 % av tyngdaccelerationen. Hur stor är amplituden?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[A=\\dfrac{a_{max}}{\\omega^2}=\\dfrac{0{,}020\\cdot9{,}82}{(2\\pi\\cdot0{,}17)^2}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}17\\) m</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största accelerationen: 2,0 % av \\(g\\)</p><div class=\"facit-matte\">\\[a_\\text{max}=0{,}020\\cdot9{,}82\\approx0{,}196\\ \\mathrm{m/s^2}\\]</div></li><li><p class=\"facit-rubrik\">Vinkelfrekvens: \\(\\omega=2\\pi f\\)</p><div class=\"facit-matte\">\\[\\omega=2\\pi\\cdot0{,}17\\approx1{,}07\\ \\mathrm{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Största accelerationen: \\(a_\\text{max}=A\\omega^2\\), lös ut \\(A\\)</p><div class=\"facit-matte\">\\[A=\\frac{0{,}196}{1{,}07^2}\\approx0{,}17\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Amplituden är cirka 0,17 m.</p></div>",
     "id": "2.310",
     "miniräknare": true,
     "geogebra": false,
@@ -6212,7 +6212,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>\\(a_{max}=A\\omega^2\\).</p>",
+    "ledtrad": "<p>Hur stor är den största accelerationen i m/s²? Hur hör den ihop med amplituden?</p>",
     "traningsniva": 3,
     "svarEnhet": "m",
     "familjNyckel": "svangningar__amplitud_period_fart_och_acceleration"
@@ -6224,7 +6224,7 @@ window.BANK2 = [
     "typ": "symaskinsnål",
     "poang": "(1/1/0)",
     "t": "<p>En symaskinsnål svänger harmoniskt. Avståndet mellan vändlägena är 8,4 mm, och nålen gör 24 stygn på 9,0 s. Hur stor är nålens största fart?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(A=4{,}2\\) mm, \\(f=\\dfrac{24}{9{,}0}\\) Hz.</p></li><li><div class=\"facit-matte\">\\[v_{max}=A\\cdot2\\pi f\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}070\\) m/s</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Frekvensen är antalet svängningar per sekund</p><p>Varje stygn är en hel svängning.</p><div class=\"facit-matte\">\\[f=\\frac{24}{9{,}0}\\approx2{,}67\\ \\mathrm{Hz}\\]</div></li><li><p class=\"facit-rubrik\">Amplituden är halva avståndet mellan vändlägena</p><div class=\"facit-matte\">\\[A=\\frac{8{,}4}{2}=4{,}2\\ \\mathrm{mm}\\]</div></li><li><p class=\"facit-rubrik\">Största farten: \\(v_\\text{max}=A\\cdot2\\pi f\\)</p><div class=\"facit-matte\">\\[v_\\text{max}=0{,}0042\\cdot2\\pi\\cdot2{,}67\\approx0{,}070\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nålens största fart är cirka 0,070 m/s.</p></div>",
     "id": "2.311",
     "miniräknare": true,
     "geogebra": false,
@@ -6238,7 +6238,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Varje stygn är en hel svängning.</p>",
+    "ledtrad": "<p>Hur lång tid tar ett stygn? Hur stor är amplituden?</p>",
     "traningsniva": 3,
     "svarEnhet": "m/s",
     "familjNyckel": "svangningar__amplitud_period_fart_och_acceleration"
@@ -6250,7 +6250,7 @@ window.BANK2 = [
     "typ": "stämgaffel",
     "poang": "(2/0/0)",
     "t": "<p>En stämgaffel med frekvensen 440,0 Hz slås an. Avståndet mellan skänklarnas vändlägen är 2,24 mm.</p><ol type=\"a\"><li>Bestäm skänklarnas största fart.</li><li>Bestäm skänklarnas största acceleration.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(A=1{,}12\\) mm.</p></li><li><div class=\"facit-matte\">\\[v_{max}=A\\cdot2\\pi f\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}10\\) m/s</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[a_{max}=A(2\\pi f)^2\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8\\,560\\) m/s²</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Amplituden är halva avståndet mellan vändlägena</p><div class=\"facit-matte\">\\[A=\\frac{2{,}24}{2}=1{,}12\\ \\mathrm{mm}\\]</div></li><li><p class=\"facit-rubrik\">Vinkelfrekvens: \\(\\omega=2\\pi f\\)</p><div class=\"facit-matte\">\\[\\omega=2\\pi\\cdot440{,}0\\approx2\\,765\\ \\mathrm{rad/s}\\]</div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största farten: \\(v_\\text{max}=A\\omega\\)</p><div class=\"facit-matte\">\\[v_\\text{max}=0{,}00112\\cdot2\\,765\\approx3{,}10\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den största farten är 3,10 m/s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största accelerationen: \\(a_\\text{max}=A\\omega^2\\)</p><div class=\"facit-matte\">\\[a_\\text{max}=0{,}00112\\cdot2\\,765^2\\approx8\\,560\\ \\mathrm{m/s^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den största accelerationen är 8 560 m/s².</p></div></div></div>",
     "id": "2.312",
     "miniräknare": true,
     "geogebra": false,
@@ -6288,8 +6288,8 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "Bestäm skänklarnas största fart.",
         "t": "<p>En stämgaffel med frekvensen 440,0 Hz slås an. Avståndet mellan skänklarnas vändlägen är 2,24 mm.</p><p>Bestäm skänklarnas största fart.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(A=1{,}12\\) mm.</p></li><li><div class=\"facit-matte\">\\[v_{max}=A\\cdot2\\pi f\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}10\\) m/s</p></div>",
-        "ledtrad": "<p>Amplituden är halva avståndet.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Amplituden är halva avståndet mellan vändlägena</p><div class=\"facit-matte\">\\[A=\\frac{2{,}24}{2}=1{,}12\\ \\mathrm{mm}\\]</div></li><li><p class=\"facit-rubrik\">Vinkelfrekvens: \\(\\omega=2\\pi f\\)</p><div class=\"facit-matte\">\\[\\omega=2\\pi\\cdot440{,}0\\approx2\\,765\\ \\mathrm{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Största farten: \\(v_\\text{max}=A\\omega\\)</p><div class=\"facit-matte\">\\[v_\\text{max}=0{,}00112\\cdot2\\,765\\approx3{,}10\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den största farten är 3,10 m/s.</p></div>",
+        "ledtrad": "<p>Hur stor är amplituden? Vilken vinkelfrekvens har svängningen?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
@@ -6298,14 +6298,14 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "Bestäm skänklarnas största acceleration.",
         "t": "<p>En stämgaffel med frekvensen 440,0 Hz slås an. Avståndet mellan skänklarnas vändlägen är 2,24 mm.</p><p>Bestäm skänklarnas största acceleration.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[a_{max}=A(2\\pi f)^2\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8\\,560\\) m/s²</p></div>",
-        "ledtrad": "<p>\\(a_{max}=A\\omega^2\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Amplituden är halva avståndet mellan vändlägena</p><div class=\"facit-matte\">\\[A=\\frac{2{,}24}{2}=1{,}12\\ \\mathrm{mm}\\]</div></li><li><p class=\"facit-rubrik\">Vinkelfrekvens: \\(\\omega=2\\pi f\\)</p><div class=\"facit-matte\">\\[\\omega=2\\pi\\cdot440{,}0\\approx2\\,765\\ \\mathrm{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Största accelerationen: \\(a_\\text{max}=A\\omega^2\\)</p><div class=\"facit-matte\">\\[a_\\text{max}=0{,}00112\\cdot2\\,765^2\\approx8\\,560\\ \\mathrm{m/s^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den största accelerationen är 8 560 m/s².</p></div>",
+        "ledtrad": "<p>Hur stor är amplituden? Hur hör accelerationen ihop med avståndet från jämviktsläget?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>\\(\\omega=2\\pi f\\).</p>",
+    "ledtrad": "<p>Hur stor är amplituden? Vilken vinkelfrekvens har svängningen?</p>",
     "traningsniva": 2,
     "familjNyckel": "svangningar__amplitud_period_fart_och_acceleration"
   },
@@ -6316,7 +6316,7 @@ window.BANK2 = [
     "typ": "fjäderkonstant och energi",
     "poang": "(1/1/0)",
     "t": "<p>En vikt med massan 240 g svänger i en fjäder med amplituden 4,5 cm och frekvensen 2,5 Hz.</p><ol type=\"a\"><li>Beräkna fjäderkonstanten.</li><li>Hur stor rörelseenergi har vikten vid jämviktsläget?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[k=m\\omega^2=0{,}240\\cdot(2\\pi\\cdot2{,}5)^2\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(59\\) N/m</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[E_k=\\dfrac{kA^2}{2}=\\dfrac{59\\cdot0{,}045^2}{2}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}060\\) J</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelfrekvens: \\(\\omega=2\\pi f\\)</p><div class=\"facit-matte\">\\[\\omega=2\\pi\\cdot2{,}5\\approx15{,}7\\ \\mathrm{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Vinkelfrekvens i en fjäder: \\(\\omega=\\sqrt{\\dfrac{k}{m}}\\), lös ut \\(k\\)</p><div class=\"facit-matte\">\\[k=m\\omega^2=0{,}240\\cdot15{,}7^2\\approx59{,}2\\ \\mathrm{N/m}\\]</div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><p class=\"facit-svar\"><strong>Svar:</strong> Fjäderkonstanten är cirka 59 N/m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fjäderenergin i vändläget blir rörelseenergi: \\(E_k=\\dfrac{kA^2}{2}\\)</p><div class=\"facit-matte\">\\[E_k=\\frac{59{,}2\\cdot0{,}045^2}{2}\\approx0{,}060\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Rörelseenergin är cirka 0,060 J.</p></div></div></div>",
     "id": "2.313",
     "miniräknare": true,
     "geogebra": false,
@@ -6354,8 +6354,8 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "Beräkna fjäderkonstanten.",
         "t": "<p>En vikt med massan 240 g svänger i en fjäder med amplituden 4,5 cm och frekvensen 2,5 Hz.</p><p>Beräkna fjäderkonstanten.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[k=m\\omega^2=0{,}240\\cdot(2\\pi\\cdot2{,}5)^2\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(59\\) N/m</p></div>",
-        "ledtrad": "<p>\\(\\omega^2=\\dfrac km\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelfrekvens: \\(\\omega=2\\pi f\\)</p><div class=\"facit-matte\">\\[\\omega=2\\pi\\cdot2{,}5\\approx15{,}7\\ \\mathrm{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Vinkelfrekvens i en fjäder: \\(\\omega=\\sqrt{\\dfrac{k}{m}}\\), lös ut \\(k\\)</p><div class=\"facit-matte\">\\[k=m\\omega^2=0{,}240\\cdot15{,}7^2\\approx59{,}2\\ \\mathrm{N/m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fjäderkonstanten är cirka 59 N/m.</p></div>",
+        "ledtrad": "<p>Vilken vinkelfrekvens har svängningen? Hur hör den ihop med massan och fjäderkonstanten?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
@@ -6364,14 +6364,14 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "Hur stor rörelseenergi har vikten vid jämviktsläget?",
         "t": "<p>En vikt med massan 240 g svänger i en fjäder med amplituden 4,5 cm och frekvensen 2,5 Hz.</p><p>Hur stor rörelseenergi har vikten vid jämviktsläget?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[E_k=\\dfrac{kA^2}{2}=\\dfrac{59\\cdot0{,}045^2}{2}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}060\\) J</p></div>",
-        "ledtrad": "<p>Vid jämviktsläget är all energi rörelseenergi.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelfrekvens: \\(\\omega=2\\pi f\\)</p><div class=\"facit-matte\">\\[\\omega=2\\pi\\cdot2{,}5\\approx15{,}7\\ \\mathrm{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Vinkelfrekvens i en fjäder: \\(\\omega=\\sqrt{\\dfrac{k}{m}}\\), lös ut \\(k\\)</p><div class=\"facit-matte\">\\[k=m\\omega^2=0{,}240\\cdot15{,}7^2\\approx59{,}2\\ \\mathrm{N/m}\\]</div></li><li><p class=\"facit-rubrik\">Fjäderenergin i vändläget blir rörelseenergi: \\(E_k=\\dfrac{kA^2}{2}\\)</p><div class=\"facit-matte\">\\[E_k=\\frac{59{,}2\\cdot0{,}045^2}{2}\\approx0{,}060\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Rörelseenergin är cirka 0,060 J.</p></div>",
+        "ledtrad": "<p>I vilket läge är hela energin fjäderenergi? Vad har den blivit i jämviktsläget?</p>",
         "niva": "C",
         "poang": "(0/1/0)",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Energin är \\(\\dfrac{kA^2}{2}\\).</p>",
+    "ledtrad": "<p>Vilket samband finns mellan frekvens, massa och fjäderkonstant? Vad har fjäderenergin blivit i jämviktsläget?</p>",
     "traningsniva": 3,
     "familjNyckel": "svangningar__fjaderoscillatorn"
   },
@@ -6382,7 +6382,7 @@ window.BANK2 = [
     "typ": "amplitud ur läge och fart",
     "poang": "(0/3/0)",
     "t": "<p>Ett föremål med massan 2,7 kg hänger i en fjäder med \\(k=310\\) N/m. När det är 0,020 m från jämviktsläget är farten 0,55 m/s.</p><ol type=\"a\"><li>Beräkna amplituden.</li><li>Beräkna den största farten.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\dfrac{kA^2}{2}=\\dfrac{ky^2}{2}+\\dfrac{mv^2}{2}\\iff A=\\sqrt{0{,}020^2+\\dfrac{2{,}7\\cdot0{,}55^2}{310}}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}055\\) m</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v_{max}=A\\sqrt{\\dfrac km}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}59\\) m/s</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin bevaras: \\(\\dfrac{kA^2}{2}=\\dfrac{ky^2}{2}+\\dfrac{mv^2}{2}\\)</p><div class=\"facit-matte\">\\[A=\\sqrt{y^2+\\frac{mv^2}{k}}\\]</div><div class=\"facit-matte\">\\[A=\\sqrt{0{,}020^2+\\frac{2{,}7\\cdot0{,}55^2}{310}}\\approx0{,}055\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Amplituden är cirka 0,055 m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin bevaras: \\(\\dfrac{mv_\\text{max}^2}{2}=\\dfrac{ky^2}{2}+\\dfrac{mv^2}{2}\\)</p><p>I jämviktsläget är hela energin rörelseenergi.</p><div class=\"facit-matte\">\\[v_\\text{max}=\\sqrt{v^2+\\frac{ky^2}{m}}\\]</div><div class=\"facit-matte\">\\[v_\\text{max}=\\sqrt{0{,}55^2+\\frac{310\\cdot0{,}020^2}{2{,}7}}\\approx0{,}59\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den största farten är cirka 0,59 m/s.</p></div></div></div>",
     "id": "2.314",
     "miniräknare": true,
     "geogebra": false,
@@ -6421,8 +6421,8 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "Beräkna amplituden.",
         "t": "<p>Ett föremål med massan 2,7 kg hänger i en fjäder med \\(k=310\\) N/m. När det är 0,020 m från jämviktsläget är farten 0,55 m/s.</p><p>Beräkna amplituden.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\dfrac{kA^2}{2}=\\dfrac{ky^2}{2}+\\dfrac{mv^2}{2}\\iff A=\\sqrt{0{,}020^2+\\dfrac{2{,}7\\cdot0{,}55^2}{310}}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}055\\) m</p></div>",
-        "ledtrad": "<p>Använd energiprincipen.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin bevaras: \\(\\dfrac{kA^2}{2}=\\dfrac{ky^2}{2}+\\dfrac{mv^2}{2}\\)</p><div class=\"facit-matte\">\\[A=\\sqrt{y^2+\\frac{mv^2}{k}}\\]</div><div class=\"facit-matte\">\\[A=\\sqrt{0{,}020^2+\\frac{2{,}7\\cdot0{,}55^2}{310}}\\approx0{,}055\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Amplituden är cirka 0,055 m.</p></div>",
+        "ledtrad": "<p>Vilka två sorters energi har föremålet i det kända läget? Vilken har det i vändläget?</p>",
         "niva": "C",
         "poang": "(0/2/0)",
         "traningsniva": 3
@@ -6431,14 +6431,14 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "Beräkna den största farten.",
         "t": "<p>Ett föremål med massan 2,7 kg hänger i en fjäder med \\(k=310\\) N/m. När det är 0,020 m från jämviktsläget är farten 0,55 m/s.</p><p>Amplituden är 5,5 cm.</p><p>Beräkna den största farten.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v_{max}=A\\sqrt{\\dfrac km}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}59\\) m/s</p></div>",
-        "ledtrad": "<p>\\(v_{max}=A\\omega\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin bevaras: \\(\\dfrac{mv_\\text{max}^2}{2}=\\dfrac{ky^2}{2}+\\dfrac{mv^2}{2}\\)</p><p>I jämviktsläget är hela energin rörelseenergi.</p><div class=\"facit-matte\">\\[v_\\text{max}=\\sqrt{v^2+\\frac{ky^2}{m}}\\]</div><div class=\"facit-matte\">\\[v_\\text{max}=\\sqrt{0{,}55^2+\\frac{310\\cdot0{,}020^2}{2{,}7}}\\approx0{,}59\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den största farten är cirka 0,59 m/s.</p></div>",
+        "ledtrad": "<p>Vilken sorts energi har föremålet i jämviktsläget? Hur stor är den totala energin?</p>",
         "niva": "C",
         "poang": "(0/1/0)",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Den totala energin är konstant.</p>",
+    "ledtrad": "<p>Vilka två sorters energi har föremålet i det kända läget? Vad är energin i vändläget och i jämviktsläget?</p>",
     "traningsniva": 3,
     "familjNyckel": "svangningar__fjaderoscillatorn"
   },
@@ -6449,7 +6449,7 @@ window.BANK2 = [
     "typ": "svängning efter slag",
     "poang": "(1/2/0)",
     "t": "<p>En stålkula med massan 885 g hänger i vila i en fjäder med \\(k=184\\) N/m. Den får ett slag så att den har farten 2,26 m/s uppåt i jämviktsläget.</p><ol type=\"a\"><li>Beräkna perioden.</li><li>Beräkna amplituden.</li><li>Beräkna den största accelerationen.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[T=2\\pi\\sqrt{\\dfrac mk}=2\\pi\\sqrt{\\dfrac{0{,}885}{184}}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}436\\) s</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[A=\\dfrac{v_{max}}{\\omega}=2{,}26\\sqrt{\\dfrac{0{,}885}{184}}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}157\\) m</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[a_{max}=A\\omega^2=v_{max}\\omega=2{,}26\\sqrt{\\dfrac{184}{0{,}885}}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(32{,}6\\) m/s²</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Period i en fjäder: \\(T=2\\pi\\sqrt{\\dfrac{m}{k}}\\)</p><div class=\"facit-matte\">\\[T=2\\pi\\sqrt{\\frac{0{,}885}{184}}\\approx0{,}436\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perioden är 0,436 s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelfrekvens i en fjäder: \\(\\omega=\\sqrt{\\dfrac{k}{m}}\\)</p><div class=\"facit-matte\">\\[\\omega=\\sqrt{\\frac{184}{0{,}885}}\\approx14{,}42\\ \\mathrm{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Största farten: \\(v_\\text{max}=A\\omega\\), lös ut \\(A\\)</p><p>Farten är störst i jämviktsläget, så \\(v_\\text{max}=2{,}26\\) m/s.</p><div class=\"facit-matte\">\\[A=\\frac{2{,}26}{14{,}42}\\approx0{,}157\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Amplituden är 0,157 m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelfrekvens i en fjäder: \\(\\omega=\\sqrt{\\dfrac{k}{m}}\\)</p><div class=\"facit-matte\">\\[\\omega=\\sqrt{\\frac{184}{0{,}885}}\\approx14{,}42\\ \\mathrm{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Största accelerationen: \\(a_\\text{max}=A\\omega^2=v_\\text{max}\\cdot\\omega\\)</p><p>Farten är störst i jämviktsläget, så \\(v_\\text{max}=2{,}26\\) m/s.</p><div class=\"facit-matte\">\\[a_\\text{max}=2{,}26\\cdot14{,}42\\approx32{,}6\\ \\mathrm{m/s^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den största accelerationen är 32,6 m/s².</p></div></div></div>",
     "id": "2.315",
     "miniräknare": true,
     "geogebra": false,
@@ -6492,8 +6492,8 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "Beräkna perioden.",
         "t": "<p>En stålkula med massan 885 g hänger i vila i en fjäder med \\(k=184\\) N/m. Den får ett slag så att den har farten 2,26 m/s uppåt i jämviktsläget.</p><p>Beräkna perioden.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[T=2\\pi\\sqrt{\\dfrac mk}=2\\pi\\sqrt{\\dfrac{0{,}885}{184}}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}436\\) s</p></div>",
-        "ledtrad": "<p>\\(T=2\\pi\\sqrt{m/k}\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Period i en fjäder: \\(T=2\\pi\\sqrt{\\dfrac{m}{k}}\\)</p><div class=\"facit-matte\">\\[T=2\\pi\\sqrt{\\frac{0{,}885}{184}}\\approx0{,}436\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perioden är 0,436 s.</p></div>",
+        "ledtrad": "<p>Vilka två storheter bestämmer perioden för en kula i en fjäder?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
@@ -6502,8 +6502,8 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "Beräkna amplituden.",
         "t": "<p>En stålkula med massan 885 g hänger i vila i en fjäder med \\(k=184\\) N/m. Den får ett slag så att den har farten 2,26 m/s uppåt i jämviktsläget.</p><p>Beräkna amplituden.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[A=\\dfrac{v_{max}}{\\omega}=2{,}26\\sqrt{\\dfrac{0{,}885}{184}}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}157\\) m</p></div>",
-        "ledtrad": "<p>Farten i jämviktsläget är den största farten.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelfrekvens i en fjäder: \\(\\omega=\\sqrt{\\dfrac{k}{m}}\\)</p><div class=\"facit-matte\">\\[\\omega=\\sqrt{\\frac{184}{0{,}885}}\\approx14{,}42\\ \\mathrm{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Största farten: \\(v_\\text{max}=A\\omega\\), lös ut \\(A\\)</p><p>Farten är störst i jämviktsläget, så \\(v_\\text{max}=2{,}26\\) m/s.</p><div class=\"facit-matte\">\\[A=\\frac{2{,}26}{14{,}42}\\approx0{,}157\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Amplituden är 0,157 m.</p></div>",
+        "ledtrad": "<p>Var i svängningen är farten störst? Hur hör den ihop med amplituden?</p>",
         "niva": "C",
         "poang": "(0/1/0)",
         "traningsniva": 3
@@ -6512,14 +6512,14 @@ window.BANK2 = [
         "etikett": "c",
         "fraga": "Beräkna den största accelerationen.",
         "t": "<p>En stålkula med massan 885 g hänger i vila i en fjäder med \\(k=184\\) N/m. Den får ett slag så att den har farten 2,26 m/s uppåt i jämviktsläget.</p><p>Beräkna den största accelerationen.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[a_{max}=A\\omega^2=v_{max}\\omega=2{,}26\\sqrt{\\dfrac{184}{0{,}885}}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(32{,}6\\) m/s²</p></div>",
-        "ledtrad": "<p>\\(a_{max}=A\\omega^2\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelfrekvens i en fjäder: \\(\\omega=\\sqrt{\\dfrac{k}{m}}\\)</p><div class=\"facit-matte\">\\[\\omega=\\sqrt{\\frac{184}{0{,}885}}\\approx14{,}42\\ \\mathrm{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Största accelerationen: \\(a_\\text{max}=A\\omega^2=v_\\text{max}\\cdot\\omega\\)</p><p>Farten är störst i jämviktsläget, så \\(v_\\text{max}=2{,}26\\) m/s.</p><div class=\"facit-matte\">\\[a_\\text{max}=2{,}26\\cdot14{,}42\\approx32{,}6\\ \\mathrm{m/s^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den största accelerationen är 32,6 m/s².</p></div>",
+        "ledtrad": "<p>Vilket samband finns mellan största farten och största accelerationen?</p>",
         "niva": "C",
         "poang": "(0/1/0)",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Vinkelhastigheten är \\(\\omega=\\sqrt{k/m}\\).</p>",
+    "ledtrad": "<p>Var i svängningen är farten 2,26 m/s? Hur hör den ihop med amplituden och accelerationen?</p>",
     "traningsniva": 3,
     "familjNyckel": "svangningar__fjaderoscillatorn"
   },
@@ -6530,7 +6530,7 @@ window.BANK2 = [
     "typ": "kolv i motor",
     "poang": "(2/0/0)",
     "t": "<p>Kolven i en motor rör sig upp och ned med 3 600 varv per minut. Det största avståndet från jämviktsläget är 5,00 cm.</p><ol type=\"a\"><li>Bestäm kolvens största fart.</li><li>Bestäm kolvens största acceleration.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(f=60\\) Hz.</p></li><li><div class=\"facit-matte\">\\[v_{max}=A\\omega=0{,}0500\\cdot2\\pi\\cdot60\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(18{,}8\\) m/s</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[a_{max}=A\\omega^2\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7\\,106\\) m/s²</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Frekvensen är antalet varv per sekund</p><div class=\"facit-matte\">\\[f=\\frac{3\\,600}{60}=60\\ \\mathrm{Hz}\\]</div></li><li><p class=\"facit-rubrik\">Vinkelfrekvens: \\(\\omega=2\\pi f\\)</p><div class=\"facit-matte\">\\[\\omega=2\\pi\\cdot60\\approx377{,}0\\ \\mathrm{rad/s}\\]</div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största farten: \\(v_\\text{max}=A\\omega\\)</p><div class=\"facit-matte\">\\[v_\\text{max}=0{,}0500\\cdot377{,}0\\approx18{,}8\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den största farten är 18,8 m/s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största accelerationen: \\(a_\\text{max}=A\\omega^2\\)</p><div class=\"facit-matte\">\\[a_\\text{max}=0{,}0500\\cdot377{,}0^2\\approx7\\,110\\ \\mathrm{m/s^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den största accelerationen är 7 110 m/s².</p></div></div></div>",
     "id": "2.316",
     "miniräknare": true,
     "geogebra": false,
@@ -6568,8 +6568,8 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "Bestäm kolvens största fart.",
         "t": "<p>Kolven i en motor rör sig upp och ned med 3 600 varv per minut. Det största avståndet från jämviktsläget är 5,00 cm.</p><p>Bestäm kolvens största fart.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(f=60\\) Hz.</p></li><li><div class=\"facit-matte\">\\[v_{max}=A\\omega=0{,}0500\\cdot2\\pi\\cdot60\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(18{,}8\\) m/s</p></div>",
-        "ledtrad": "<p>Räkna om varvtalet till Hz.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Frekvensen är antalet varv per sekund</p><div class=\"facit-matte\">\\[f=\\frac{3\\,600}{60}=60\\ \\mathrm{Hz}\\]</div></li><li><p class=\"facit-rubrik\">Vinkelfrekvens: \\(\\omega=2\\pi f\\)</p><div class=\"facit-matte\">\\[\\omega=2\\pi\\cdot60\\approx377{,}0\\ \\mathrm{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Största farten: \\(v_\\text{max}=A\\omega\\)</p><div class=\"facit-matte\">\\[v_\\text{max}=0{,}0500\\cdot377{,}0\\approx18{,}8\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den största farten är 18,8 m/s.</p></div>",
+        "ledtrad": "<p>Hur många varv gör motorn på en sekund? Vilken vinkelfrekvens ger det?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
@@ -6578,14 +6578,14 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "Bestäm kolvens största acceleration.",
         "t": "<p>Kolven i en motor rör sig upp och ned med 3 600 varv per minut. Det största avståndet från jämviktsläget är 5,00 cm.</p><p>Bestäm kolvens största acceleration.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[a_{max}=A\\omega^2\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7\\,106\\) m/s²</p></div>",
-        "ledtrad": "<p>\\(a_{max}=A\\omega^2\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Frekvensen är antalet varv per sekund</p><div class=\"facit-matte\">\\[f=\\frac{3\\,600}{60}=60\\ \\mathrm{Hz}\\]</div></li><li><p class=\"facit-rubrik\">Vinkelfrekvens: \\(\\omega=2\\pi f\\)</p><div class=\"facit-matte\">\\[\\omega=2\\pi\\cdot60\\approx377{,}0\\ \\mathrm{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Största accelerationen: \\(a_\\text{max}=A\\omega^2\\)</p><div class=\"facit-matte\">\\[a_\\text{max}=0{,}0500\\cdot377{,}0^2\\approx7\\,110\\ \\mathrm{m/s^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den största accelerationen är 7 110 m/s².</p></div>",
+        "ledtrad": "<p>Hur många varv gör motorn på en sekund? Hur hör accelerationen ihop med avståndet från jämviktsläget?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>Rörelsen kan beskrivas som harmonisk svängning.</p>",
+    "ledtrad": "<p>Hur många varv gör motorn på en sekund? Vilken vinkelfrekvens ger det?</p>",
     "traningsniva": 2,
     "familjNyckel": "svangningar__amplitud_period_fart_och_acceleration"
   },
@@ -6596,7 +6596,7 @@ window.BANK2 = [
     "typ": "frekvens ur läge och acceleration",
     "poang": "(0/2/0)",
     "t": "<p>En vikt svänger i en fjäder. När elongationen är 0,280 m är accelerationen \\(-5{,}30\\) m/s². Bestäm frekvensen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[a=-\\omega^2y\\iff\\omega=\\sqrt{\\dfrac{5{,}30}{0{,}280}}\\].</div></li><li><div class=\"facit-matte\">\\[f=\\dfrac{\\omega}{2\\pi}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}692\\) Hz</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Acceleration i en harmonisk svängning: \\(a=-\\omega^2y\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&-5{,}30=-\\omega^2\\cdot0{,}280\\\\&\\omega=\\sqrt{\\frac{5{,}30}{0{,}280}}\\approx4{,}351\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Vinkelfrekvens: \\(\\omega=2\\pi f\\), lös ut \\(f\\)</p><div class=\"facit-matte\">\\[f=\\frac{4{,}351}{2\\pi}\\approx0{,}692\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Frekvensen är 0,692 Hz.</p></div>",
     "id": "2.317",
     "miniräknare": true,
     "geogebra": false,
@@ -6610,7 +6610,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>\\(a=-\\omega^2y\\) gäller vid harmonisk svängning.</p>",
+    "ledtrad": "<p>Vilket samband finns mellan acceleration och elongation i en harmonisk svängning?</p>",
     "traningsniva": 3,
     "svarEnhet": "Hz",
     "familjNyckel": "svangningar__amplitud_period_fart_och_acceleration"
@@ -6622,7 +6622,7 @@ window.BANK2 = [
     "typ": "tid mellan två lägen",
     "poang": "(0/2/0)",
     "t": "<p>En vikt svänger med perioden 0,900 s och amplituden 0,320 m och är i jämviktsläget vid \\(t=0\\). Hur lång tid tar det att gå från \\(y=0\\) till \\(y=0{,}160\\) m?</p><p>Räkna i radianer.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[y=0{,}320\\sin\\dfrac{2\\pi t}{0{,}900}\\].</div></li><li><div class=\"facit-matte\">\\[\\sin\\dfrac{2\\pi t}{0{,}900}=\\dfrac12\\iff\\dfrac{2\\pi t}{0{,}900}=\\dfrac\\pi6\\iff t=\\dfrac{0{,}900}{12}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}0750\\) s</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Svängningen startar i jämviktsläget: \\(y=A\\sin\\omega t\\)</p><p>Vinkelfrekvensen är \\(\\omega=\\dfrac{2\\pi}{0{,}900}\\).</p></li><li><p class=\"facit-rubrik\">Lös ekvationen \\(y=0{,}160\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&0{,}320\\sin\\omega t=0{,}160\\\\&\\sin\\omega t=0{,}5\\\\&\\omega t=\\frac{\\pi}{6}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Lös ut tiden</p><div class=\"facit-matte\">\\[t=\\frac{\\pi}{6}\\cdot\\frac{0{,}900}{2\\pi}=\\frac{0{,}900}{12}=0{,}0750\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det tar 0,0750 s.</p></div>",
     "id": "2.318",
     "miniräknare": true,
     "geogebra": false,
@@ -6636,7 +6636,7 @@ window.BANK2 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Teckna elongationen som funktion av tiden och lös \\(y=0{,}160\\).</p>",
+    "ledtrad": "<p>Vilken funktion beskriver en svängning som startar i jämviktsläget? Vilken ekvation får du för tiden?</p>",
     "traningsniva": 4,
     "svarEnhet": "s",
     "familjNyckel": "svangningar__amplitud_period_fart_och_acceleration"
@@ -6673,7 +6673,7 @@ window.BANK2 = [
     "typ": "period, frekvens och vinkelhastighet",
     "poang": "(3/0/0)",
     "t": "<p>En vikt med massan 0,450 kg hänger i en fjäder med fjäderkonstanten 55,2 N/m och sätts i svängning.</p><ol type=\"a\"><li>Vilken period får svängningen?</li><li>Vilken frekvens får svängningen?</li><li>Bestäm svängningens vinkelhastighet.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[T=2\\pi\\sqrt{\\dfrac{0{,}450}{55{,}2}}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}567\\) s</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[f=\\dfrac1T\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}76\\) Hz</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\omega=\\dfrac{2\\pi}{T}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(11{,}1\\) rad/s</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Period i en fjäder: \\(T=2\\pi\\sqrt{\\dfrac{m}{k}}\\)</p><div class=\"facit-matte\">\\[T=2\\pi\\sqrt{\\frac{0{,}450}{55{,}2}}\\approx0{,}567\\ \\mathrm{s}\\]</div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><p class=\"facit-svar\"><strong>Svar:</strong> Perioden är 0,567 s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Frekvens: \\(f=\\dfrac{1}{T}\\)</p><div class=\"facit-matte\">\\[f=\\frac{1}{0{,}567}\\approx1{,}76\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Frekvensen är 1,76 Hz.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelhastighet: \\(\\omega=\\dfrac{2\\pi}{T}\\)</p><div class=\"facit-matte\">\\[\\omega=\\frac{2\\pi}{0{,}567}\\approx11{,}1\\ \\mathrm{rad/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vinkelhastigheten är 11,1 rad/s.</p></div></div></div>",
     "id": "2.466",
     "miniräknare": true,
     "geogebra": false,
@@ -6716,8 +6716,8 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "Vilken period får svängningen?",
         "t": "<p>En vikt med massan 0,450 kg hänger i en fjäder med fjäderkonstanten 55,2 N/m och sätts i svängning.</p><p>Vilken period får svängningen?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[T=2\\pi\\sqrt{\\dfrac{0{,}450}{55{,}2}}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}567\\) s</p></div>",
-        "ledtrad": "<p>\\(T=2\\pi\\sqrt{\\dfrac mk}\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Period i en fjäder: \\(T=2\\pi\\sqrt{\\dfrac{m}{k}}\\)</p><div class=\"facit-matte\">\\[T=2\\pi\\sqrt{\\frac{0{,}450}{55{,}2}}\\approx0{,}567\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perioden är 0,567 s.</p></div>",
+        "ledtrad": "<p>Vilka två storheter bestämmer perioden för en vikt i en fjäder?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
@@ -6726,8 +6726,8 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "Vilken frekvens får svängningen?",
         "t": "<p>En vikt med massan 0,450 kg hänger i en fjäder med fjäderkonstanten 55,2 N/m och sätts i svängning.</p>Perioden är 0,567 s.<p>Vilken frekvens får svängningen?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[f=\\dfrac1T\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}76\\) Hz</p></div>",
-        "ledtrad": "<p>\\(f=\\dfrac1T\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Period i en fjäder: \\(T=2\\pi\\sqrt{\\dfrac{m}{k}}\\)</p><div class=\"facit-matte\">\\[T=2\\pi\\sqrt{\\frac{0{,}450}{55{,}2}}\\approx0{,}567\\ \\mathrm{s}\\]</div></li><li><p class=\"facit-rubrik\">Frekvens: \\(f=\\dfrac{1}{T}\\)</p><div class=\"facit-matte\">\\[f=\\frac{1}{0{,}567}\\approx1{,}76\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Frekvensen är 1,76 Hz.</p></div>",
+        "ledtrad": "<p>Vilken period har svängningen? Hur många svängningar hinns med på en sekund?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
@@ -6736,14 +6736,14 @@ window.BANK2 = [
         "etikett": "c",
         "fraga": "Bestäm svängningens vinkelhastighet.",
         "t": "<p>En vikt med massan 0,450 kg hänger i en fjäder med fjäderkonstanten 55,2 N/m och sätts i svängning.</p>Perioden är 0,567 s.<p>Bestäm svängningens vinkelhastighet.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\omega=\\dfrac{2\\pi}{T}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(11{,}1\\) rad/s</p></div>",
-        "ledtrad": "<p>\\(\\omega=2\\pi f\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Period i en fjäder: \\(T=2\\pi\\sqrt{\\dfrac{m}{k}}\\)</p><div class=\"facit-matte\">\\[T=2\\pi\\sqrt{\\frac{0{,}450}{55{,}2}}\\approx0{,}567\\ \\mathrm{s}\\]</div></li><li><p class=\"facit-rubrik\">Vinkelhastighet: \\(\\omega=\\dfrac{2\\pi}{T}\\)</p><div class=\"facit-matte\">\\[\\omega=\\frac{2\\pi}{0{,}567}\\approx11{,}1\\ \\mathrm{rad/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vinkelhastigheten är 11,1 rad/s.</p></div>",
+        "ledtrad": "<p>Hur många radianer motsvarar en hel svängning?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
       }
     ],
-    "ledtrad": "<p>\\(T=2\\pi\\sqrt{\\dfrac mk}\\).</p>",
+    "ledtrad": "<p>Vilka två storheter bestämmer perioden för en vikt i en fjäder?</p>",
     "traningsniva": 1,
     "familjNyckel": "svangningar__fjaderoscillatorn"
   },
@@ -6754,7 +6754,7 @@ window.BANK2 = [
     "typ": "tid till vändläget",
     "poang": "(1/1/0)",
     "t": "<p>En sten med massan 1,45 kg svänger i en fjäder med fjäderkonstanten 110 N/m. Hur lång tid tar det från jämviktsläget till översta vändläget?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Det är en fjärdedels period:</p><div class=\"facit-matte\">\\[\\dfrac T4=\\dfrac{2\\pi}{4}\\sqrt{\\dfrac{1{,}45}{110}}\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}180\\) s</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Period i en fjäder: \\(T=2\\pi\\sqrt{\\dfrac{m}{k}}\\)</p><div class=\"facit-matte\">\\[T=2\\pi\\sqrt{\\frac{1{,}45}{110}}\\approx0{,}721\\ \\mathrm{s}\\]</div></li><li><p class=\"facit-rubrik\">Från jämviktsläget till vändläget är det en fjärdedels period</p><div class=\"facit-matte\">\\[\\frac{T}{4}=\\frac{0{,}721}{4}\\approx0{,}180\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det tar 0,18 s.</p></div>",
     "id": "2.467",
     "miniräknare": true,
     "geogebra": false,
@@ -6768,7 +6768,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Hur stor del av en period?</p>",
+    "ledtrad": "<p>Hur stor del av en svängning är rörelsen från jämviktsläget till ett vändläge?</p>",
     "traningsniva": 2,
     "svarEnhet": "s",
     "familjNyckel": "svangningar__fjaderoscillatorn"
@@ -6858,7 +6858,7 @@ window.BANK2 = [
     "typ": "tid till jämviktsläget",
     "poang": "(0/1/0)",
     "t": "<p>En vikt med massan 1,65 kg förlänger en fjäder 0,215 m. Vikten dras ned ytterligare 0,130 m och släpps. Hur lång tid tar det innan den passerar jämviktsläget första gången?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(k=\\dfrac{1{,}65\\cdot9{,}82}{0{,}215}\\approx75{,}4\\) N/m.</p></li><li><p>Tiden är en fjärdedels period: \\(\\dfrac{2\\pi}{4}\\sqrt{\\dfrac{1{,}65}{75{,}4}}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}232\\) s</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vikten hänger stilla: \\(kx=mg\\)</p><div class=\"facit-matte\">\\[k=\\frac{1{,}65\\cdot9{,}82}{0{,}215}\\approx75{,}4\\ \\mathrm{N/m}\\]</div></li><li><p class=\"facit-rubrik\">Period i en fjäder: \\(T=2\\pi\\sqrt{\\dfrac{m}{k}}\\)</p><div class=\"facit-matte\">\\[T=2\\pi\\sqrt{\\frac{1{,}65}{75{,}4}}\\approx0{,}929\\ \\mathrm{s}\\]</div></li><li><p class=\"facit-rubrik\">Från vändläget till jämviktsläget är det en fjärdedels period</p><p>Amplituden påverkar inte tiden.</p><div class=\"facit-matte\">\\[\\frac{T}{4}=\\frac{0{,}929}{4}\\approx0{,}232\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det tar 0,232 s.</p></div>",
     "id": "2.471",
     "miniräknare": true,
     "geogebra": false,
@@ -6872,7 +6872,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Amplituden påverkar inte perioden.</p>",
+    "ledtrad": "<p>Vilka uppgifter behövs för perioden? Hur stor del av en svängning är det från vändläget till jämviktsläget?</p>",
     "traningsniva": 3,
     "svarEnhet": "s",
     "familjNyckel": "svangningar__fjaderoscillatorn"
@@ -6884,7 +6884,7 @@ window.BANK2 = [
     "typ": "flöte och flaska",
     "poang": "(1/1/0)",
     "t": "<p>Ett flöte med massan 52 g guppar upp och ned i vattnet med frekvensen 3,0 Hz. Se rörelsen som en fjädersvängning.</p><ol type=\"a\"><li>Vilken fjäderkonstant motsvarar vattnet?</li><li>En flaska med massan 0,28 kg och liknande form guppar i vattnet. Vilken frekvens bör den ha?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[k=4\\pi^2f^2m=4\\pi^2\\cdot3{,}0^2\\cdot0{,}052\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(18\\) N/m</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[f=\\dfrac1{2\\pi}\\sqrt{\\dfrac{18}{0{,}28}}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}3\\) Hz</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelfrekvens: \\(\\omega=2\\pi f\\)</p><div class=\"facit-matte\">\\[\\omega=2\\pi\\cdot3{,}0\\approx18{,}85\\ \\mathrm{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Vinkelfrekvens i en fjäder: \\(\\omega=\\sqrt{\\dfrac{k}{m}}\\), lös ut \\(k\\)</p><div class=\"facit-matte\">\\[k=m\\omega^2=0{,}052\\cdot18{,}85^2\\approx18{,}5\\ \\mathrm{N/m}\\]</div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><p class=\"facit-svar\"><strong>Svar:</strong> Vattnet motsvarar fjäderkonstanten 18 N/m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flaskans vinkelfrekvens: \\(\\omega=\\sqrt{\\dfrac{k}{m}}\\)</p><p>Flaskan har liknande form, så fjäderkonstanten är densamma.</p><div class=\"facit-matte\">\\[\\omega=\\sqrt{\\frac{18{,}5}{0{,}28}}\\approx8{,}13\\ \\mathrm{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Frekvens: \\(f=\\dfrac{\\omega}{2\\pi}\\)</p><div class=\"facit-matte\">\\[f=\\frac{8{,}13}{2\\pi}\\approx1{,}3\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Flaskan bör ha frekvensen 1,3 Hz.</p></div></div></div>",
     "id": "2.472",
     "miniräknare": true,
     "geogebra": false,
@@ -6923,8 +6923,8 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "Vilken fjäderkonstant motsvarar vattnet?",
         "t": "<p>Ett flöte med massan 52 g guppar upp och ned i vattnet med frekvensen 3,0 Hz. Se rörelsen som en fjädersvängning.</p><p>Vilken fjäderkonstant motsvarar vattnet?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[k=4\\pi^2f^2m=4\\pi^2\\cdot3{,}0^2\\cdot0{,}052\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(18\\) N/m</p></div>",
-        "ledtrad": "<p>Lös ut \\(k\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelfrekvens: \\(\\omega=2\\pi f\\)</p><div class=\"facit-matte\">\\[\\omega=2\\pi\\cdot3{,}0\\approx18{,}85\\ \\mathrm{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Vinkelfrekvens i en fjäder: \\(\\omega=\\sqrt{\\dfrac{k}{m}}\\), lös ut \\(k\\)</p><div class=\"facit-matte\">\\[k=m\\omega^2=0{,}052\\cdot18{,}85^2\\approx18{,}5\\ \\mathrm{N/m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vattnet motsvarar fjäderkonstanten 18 N/m.</p></div>",
+        "ledtrad": "<p>Vilken vinkelfrekvens har flötet? Hur hör den ihop med massan och fjäderkonstanten?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
@@ -6933,14 +6933,14 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "En flaska med massan 0,28 kg och liknande form guppar i vattnet. Vilken frekvens bör den ha?",
         "t": "<p>Ett flöte med massan 52 g guppar upp och ned i vattnet med frekvensen 3,0 Hz. Se rörelsen som en fjädersvängning.</p>Fjäderkonstanten är 18 N/m.<p>En flaska med massan 0,28 kg och liknande form guppar i vattnet. Vilken frekvens bör den ha?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[f=\\dfrac1{2\\pi}\\sqrt{\\dfrac{18}{0{,}28}}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}3\\) Hz</p></div>",
-        "ledtrad": "<p>Samma fjäderkonstant.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelfrekvens: \\(\\omega=2\\pi f\\)</p><div class=\"facit-matte\">\\[\\omega=2\\pi\\cdot3{,}0\\approx18{,}85\\ \\mathrm{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Vinkelfrekvens i en fjäder: \\(\\omega=\\sqrt{\\dfrac{k}{m}}\\), lös ut \\(k\\)</p><div class=\"facit-matte\">\\[k=m\\omega^2=0{,}052\\cdot18{,}85^2\\approx18{,}5\\ \\mathrm{N/m}\\]</div></li><li><p class=\"facit-rubrik\">Flaskans vinkelfrekvens: \\(\\omega=\\sqrt{\\dfrac{k}{m}}\\)</p><p>Flaskan har liknande form, så fjäderkonstanten är densamma.</p><div class=\"facit-matte\">\\[\\omega=\\sqrt{\\frac{18{,}5}{0{,}28}}\\approx8{,}13\\ \\mathrm{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Frekvens: \\(f=\\dfrac{\\omega}{2\\pi}\\)</p><div class=\"facit-matte\">\\[f=\\frac{8{,}13}{2\\pi}\\approx1{,}3\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Flaskan bör ha frekvensen 1,3 Hz.</p></div>",
+        "ledtrad": "<p>Vilken fjäderkonstant motsvarar vattnet? Vilken storhet är annorlunda för flaskan?</p>",
         "niva": "C",
         "poang": "(0/1/0)",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>\\(T=2\\pi\\sqrt{\\dfrac mk}\\).</p>",
+    "ledtrad": "<p>Vilket samband finns mellan frekvens, massa och fjäderkonstant? Vad är lika för flötet och flaskan?</p>",
     "traningsniva": 2,
     "familjNyckel": "svangningar__fjaderoscillatorn"
   },
@@ -6951,7 +6951,7 @@ window.BANK2 = [
     "typ": "massa ur frekvens",
     "poang": "(1/0/0)",
     "t": "<p>Ett föremål i en fjäder med fjäderkonstanten 120 N/m svänger med frekvensen 6,00 Hz. Bestäm föremålets massa.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\omega=2\\pi\\cdot6{,}00\\approx37{,}7\\) rad/s.</p></li><li><div class=\"facit-matte\">\\[m=\\dfrac{k}{\\omega^2}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}0844\\) kg</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelfrekvens: \\(\\omega=2\\pi f\\)</p><div class=\"facit-matte\">\\[\\omega=2\\pi\\cdot6{,}00\\approx37{,}70\\ \\mathrm{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Vinkelfrekvens i en fjäder: \\(\\omega=\\sqrt{\\dfrac{k}{m}}\\), lös ut \\(m\\)</p><div class=\"facit-matte\">\\[m=\\frac{k}{\\omega^2}=\\frac{120}{37{,}70^2}\\approx0{,}0844\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Föremålets massa är 0,0844 kg, alltså 84,4 g.</p></div>",
     "id": "2.473",
     "miniräknare": true,
     "geogebra": false,
@@ -6965,7 +6965,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>\\(\\omega=\\sqrt{\\dfrac km}\\).</p>",
+    "ledtrad": "<p>Vilken vinkelfrekvens har svängningen? Hur hör den ihop med massan och fjäderkonstanten?</p>",
     "traningsniva": 2,
     "svarEnhet": "kg",
     "familjNyckel": "svangningar__fjaderoscillatorn"
@@ -6977,7 +6977,7 @@ window.BANK2 = [
     "typ": "spindelnät",
     "poang": "(1/1/0)",
     "t": "<p>En spindel med massan 0,30 g sitter i ett nät som väger nästan ingenting. Nätet svänger med frekvensen 15 Hz.</p><ol type=\"a\"><li>Vilken fjäderkonstant har nätet?</li><li>I stället fastnar en insekt med massan 0,10 g i nätet. Vilken frekvens får nätet?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[k=4\\pi^2\\cdot15^2\\cdot0{,}30\\cdot10^{-3}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}7\\) N/m</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(f\\sim\\dfrac{1}{\\sqrt m}\\): \\(15\\sqrt{\\dfrac{0{,}30}{0{,}10}}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(26\\) Hz</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelfrekvens: \\(\\omega=2\\pi f\\)</p><div class=\"facit-matte\">\\[\\omega=2\\pi\\cdot15\\approx94{,}2\\ \\mathrm{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Vinkelfrekvens i en fjäder: \\(\\omega=\\sqrt{\\dfrac{k}{m}}\\), lös ut \\(k\\)</p><p>Spindelns massa är 0,30 g = 0,00030 kg.</p><div class=\"facit-matte\">\\[k=m\\omega^2=0{,}00030\\cdot94{,}2^2\\approx2{,}7\\ \\mathrm{N/m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nätets fjäderkonstant är cirka 2,7 N/m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Frekvensen är proportionell mot \\(\\dfrac{1}{\\sqrt{m}}\\)</p><p>Nätet är detsamma. Insektens massa är en tredjedel av spindelns.</p><div class=\"facit-matte\">\\[f=15\\cdot\\sqrt{\\frac{0{,}30}{0{,}10}}\\approx26\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nätet får frekvensen 26 Hz.</p></div></div></div>",
     "id": "2.474",
     "miniräknare": true,
     "geogebra": false,
@@ -7016,8 +7016,8 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "Vilken fjäderkonstant har nätet?",
         "t": "<p>En spindel med massan 0,30 g sitter i ett nät som väger nästan ingenting. Nätet svänger med frekvensen 15 Hz.</p><p>Vilken fjäderkonstant har nätet?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[k=4\\pi^2\\cdot15^2\\cdot0{,}30\\cdot10^{-3}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}7\\) N/m</p></div>",
-        "ledtrad": "<p>Lös ut \\(k\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelfrekvens: \\(\\omega=2\\pi f\\)</p><div class=\"facit-matte\">\\[\\omega=2\\pi\\cdot15\\approx94{,}2\\ \\mathrm{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Vinkelfrekvens i en fjäder: \\(\\omega=\\sqrt{\\dfrac{k}{m}}\\), lös ut \\(k\\)</p><p>Spindelns massa är 0,30 g = 0,00030 kg.</p><div class=\"facit-matte\">\\[k=m\\omega^2=0{,}00030\\cdot94{,}2^2\\approx2{,}7\\ \\mathrm{N/m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nätets fjäderkonstant är cirka 2,7 N/m.</p></div>",
+        "ledtrad": "<p>Vilken vinkelfrekvens har svängningen? Vilken enhet ska massan ha?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
@@ -7026,14 +7026,14 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "I stället fastnar en insekt med massan 0,10 g i nätet. Vilken frekvens får nätet?",
         "t": "<p>En spindel med massan 0,30 g sitter i ett nät som väger nästan ingenting. Nätet svänger med frekvensen 15 Hz.</p><p>I stället fastnar en insekt med massan 0,10 g i nätet. Vilken frekvens får nätet?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(f\\sim\\dfrac{1}{\\sqrt m}\\): \\(15\\sqrt{\\dfrac{0{,}30}{0{,}10}}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(26\\) Hz</p></div>",
-        "ledtrad": "<p>Hur beror frekvensen på massan?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Frekvensen är proportionell mot \\(\\dfrac{1}{\\sqrt{m}}\\)</p><p>Nätet är detsamma. Insektens massa är en tredjedel av spindelns.</p><div class=\"facit-matte\">\\[f=15\\cdot\\sqrt{\\frac{0{,}30}{0{,}10}}\\approx26\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nätet får frekvensen 26 Hz.</p></div>",
+        "ledtrad": "<p>Hur ändras frekvensen när massan blir en tredjedel så stor?</p>",
         "niva": "C",
         "poang": "(0/1/0)",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>\\(f=\\dfrac{1}{2\\pi}\\sqrt{\\dfrac km}\\).</p>",
+    "ledtrad": "<p>Vilket samband finns mellan frekvens, massa och fjäderkonstant? Vad är lika för spindeln och insekten?</p>",
     "traningsniva": 2,
     "familjNyckel": "svangningar__fjaderoscillatorn"
   },
@@ -7044,7 +7044,7 @@ window.BANK2 = [
     "typ": "vad påverkar perioden",
     "poang": "(3/1/0)",
     "t": "<p>En vikt i en fjäder svänger med perioden 1,00 s och amplituden 5,00 cm.</p><ol type=\"a\"><li>Vilken blir perioden om amplituden fördubblas?</li><li>Vilken blir perioden om massan fördubblas?</li><li>Vilken blir perioden om fjäderkonstanten fördubblas?</li><li>Vilken blir perioden om försöket flyttas till månen?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><p>Perioden beror inte på amplituden.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}00\\) s</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(T\\sim\\sqrt m\\): \\(1{,}00\\sqrt2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}41\\) s</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(T\\sim\\dfrac1{\\sqrt k}\\): \\(\\dfrac{1{,}00}{\\sqrt2}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}707\\) s</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>Perioden beror inte på \\(g\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}00\\) s</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Period i en fjäder: \\(T=2\\pi\\sqrt{\\dfrac{m}{k}}\\)</p><p>Amplituden finns inte med i formeln.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perioden är fortfarande 1,00 s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Perioden är proportionell mot \\(\\sqrt{m}\\)</p><p>Dubbla massan ger faktorn \\(\\sqrt{2}\\).</p><div class=\"facit-matte\">\\[T=1{,}00\\cdot\\sqrt{2}\\approx1{,}41\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perioden blir 1,41 s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Perioden är proportionell mot \\(\\dfrac{1}{\\sqrt{k}}\\)</p><p>Dubbla fjäderkonstanten ger faktorn \\(\\dfrac{1}{\\sqrt{2}}\\).</p><div class=\"facit-matte\">\\[T=\\frac{1{,}00}{\\sqrt{2}}\\approx0{,}707\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perioden blir 0,707 s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Period i en fjäder: \\(T=2\\pi\\sqrt{\\dfrac{m}{k}}\\)</p><p>Tyngdaccelerationen finns inte med i formeln.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perioden är fortfarande 1,00 s.</p></div></div></div>",
     "id": "2.475",
     "miniräknare": true,
     "geogebra": false,
@@ -7092,8 +7092,8 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "Vilken blir perioden om amplituden fördubblas?",
         "t": "<p>En vikt i en fjäder svänger med perioden 1,00 s och amplituden 5,00 cm.</p><p>Vilken blir perioden om amplituden fördubblas?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Perioden beror inte på amplituden.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}00\\) s</p></div>",
-        "ledtrad": "<p>Finns amplituden i formeln?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Period i en fjäder: \\(T=2\\pi\\sqrt{\\dfrac{m}{k}}\\)</p><p>Amplituden finns inte med i formeln.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perioden är fortfarande 1,00 s.</p></div>",
+        "ledtrad": "<p>Finns amplituden med i formeln för perioden?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
@@ -7102,8 +7102,8 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "Vilken blir perioden om massan fördubblas?",
         "t": "<p>En vikt i en fjäder svänger med perioden 1,00 s och amplituden 5,00 cm.</p><p>Vilken blir perioden om massan fördubblas?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(T\\sim\\sqrt m\\): \\(1{,}00\\sqrt2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}41\\) s</p></div>",
-        "ledtrad": "<p>\\(T\\sim\\sqrt m\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Perioden är proportionell mot \\(\\sqrt{m}\\)</p><p>Dubbla massan ger faktorn \\(\\sqrt{2}\\).</p><div class=\"facit-matte\">\\[T=1{,}00\\cdot\\sqrt{2}\\approx1{,}41\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perioden blir 1,41 s.</p></div>",
+        "ledtrad": "<p>Var i formeln för perioden står massan? Vad händer med roten när massan fördubblas?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
@@ -7112,8 +7112,8 @@ window.BANK2 = [
         "etikett": "c",
         "fraga": "Vilken blir perioden om fjäderkonstanten fördubblas?",
         "t": "<p>En vikt i en fjäder svänger med perioden 1,00 s och amplituden 5,00 cm.</p><p>Vilken blir perioden om fjäderkonstanten fördubblas?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(T\\sim\\dfrac1{\\sqrt k}\\): \\(\\dfrac{1{,}00}{\\sqrt2}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}707\\) s</p></div>",
-        "ledtrad": "<p>\\(T\\sim\\dfrac{1}{\\sqrt k}\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Perioden är proportionell mot \\(\\dfrac{1}{\\sqrt{k}}\\)</p><p>Dubbla fjäderkonstanten ger faktorn \\(\\dfrac{1}{\\sqrt{2}}\\).</p><div class=\"facit-matte\">\\[T=\\frac{1{,}00}{\\sqrt{2}}\\approx0{,}707\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perioden blir 0,707 s.</p></div>",
+        "ledtrad": "<p>Var i formeln för perioden står fjäderkonstanten? Vad händer med roten när den fördubblas?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
@@ -7122,14 +7122,14 @@ window.BANK2 = [
         "etikett": "d",
         "fraga": "Vilken blir perioden om försöket flyttas till månen?",
         "t": "<p>En vikt i en fjäder svänger med perioden 1,00 s och amplituden 5,00 cm.</p><p>Vilken blir perioden om försöket flyttas till månen?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Perioden beror inte på \\(g\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}00\\) s</p></div>",
-        "ledtrad": "<p>Finns \\(g\\) i formeln?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Period i en fjäder: \\(T=2\\pi\\sqrt{\\dfrac{m}{k}}\\)</p><p>Tyngdaccelerationen finns inte med i formeln.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perioden är fortfarande 1,00 s.</p></div>",
+        "ledtrad": "<p>Finns tyngdaccelerationen med i formeln för perioden?</p>",
         "niva": "C",
         "poang": "(0/1/0)",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>\\(T=2\\pi\\sqrt{\\dfrac mk}\\).</p>",
+    "ledtrad": "<p>Vilka storheter finns i formeln för perioden, och vilka saknas?</p>",
     "traningsniva": 2,
     "familjNyckel": "svangningar__fjaderoscillatorn"
   },
@@ -7140,7 +7140,7 @@ window.BANK2 = [
     "typ": "Sannas fjäder",
     "poang": "(2/1/0)",
     "t": "<p>En vikt med massan 0,35 kg förlänger en fjäder 15 cm. Vikten sätts i svängning med amplituden 3,5 cm.</p><ol type=\"a\"><li>Bestäm fjäderkonstanten.</li><li>Hur lång tid tar det från övre till nedre vändläget?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[k=\\dfrac{0{,}35\\cdot9{,}82}{0{,}15}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(23\\) N/m</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>En halv period: \\(\\pi\\sqrt{\\dfrac{0{,}35}{22{,}9}}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}39\\) s</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vikten hänger stilla: \\(kx=mg\\)</p><p>Förlängningen är 15 cm = 0,15 m.</p><div class=\"facit-matte\">\\[k=\\frac{0{,}35\\cdot9{,}82}{0{,}15}\\approx22{,}9\\ \\mathrm{N/m}\\]</div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><p class=\"facit-svar\"><strong>Svar:</strong> Fjäderkonstanten är cirka 23 N/m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Period i en fjäder: \\(T=2\\pi\\sqrt{\\dfrac{m}{k}}\\)</p><p>Amplituden påverkar inte perioden.</p><div class=\"facit-matte\">\\[T=2\\pi\\sqrt{\\frac{0{,}35}{22{,}9}}\\approx0{,}777\\ \\mathrm{s}\\]</div></li><li><p class=\"facit-rubrik\">Mellan vändlägena är det en halv period</p><div class=\"facit-matte\">\\[\\frac{T}{2}=\\frac{0{,}777}{2}\\approx0{,}39\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det tar cirka 0,39 s.</p></div></div></div>",
     "id": "2.476",
     "miniräknare": true,
     "geogebra": false,
@@ -7178,8 +7178,8 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "Bestäm fjäderkonstanten.",
         "t": "<p>En vikt med massan 0,35 kg förlänger en fjäder 15 cm. Vikten sätts i svängning med amplituden 3,5 cm.</p><p>Bestäm fjäderkonstanten.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[k=\\dfrac{0{,}35\\cdot9{,}82}{0{,}15}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(23\\) N/m</p></div>",
-        "ledtrad": "<p>\\(F=kx\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vikten hänger stilla: \\(kx=mg\\)</p><p>Förlängningen är 15 cm = 0,15 m.</p><div class=\"facit-matte\">\\[k=\\frac{0{,}35\\cdot9{,}82}{0{,}15}\\approx22{,}9\\ \\mathrm{N/m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fjäderkonstanten är cirka 23 N/m.</p></div>",
+        "ledtrad": "<p>Vikten hänger stilla från början. Vad vet du då om de två krafterna på den?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
@@ -7188,14 +7188,14 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "Hur lång tid tar det från övre till nedre vändläget?",
         "t": "<p>En vikt med massan 0,35 kg förlänger en fjäder 15 cm. Vikten sätts i svängning med amplituden 3,5 cm.</p>Fjäderkonstanten är 22,9 N/m.<p>Hur lång tid tar det från övre till nedre vändläget?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En halv period: \\(\\pi\\sqrt{\\dfrac{0{,}35}{22{,}9}}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}39\\) s</p></div>",
-        "ledtrad": "<p>Hur stor del av en period?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vikten hänger stilla: \\(kx=mg\\)</p><p>Förlängningen är 15 cm = 0,15 m.</p><div class=\"facit-matte\">\\[k=\\frac{0{,}35\\cdot9{,}82}{0{,}15}\\approx22{,}9\\ \\mathrm{N/m}\\]</div></li><li><p class=\"facit-rubrik\">Period i en fjäder: \\(T=2\\pi\\sqrt{\\dfrac{m}{k}}\\)</p><p>Amplituden påverkar inte perioden.</p><div class=\"facit-matte\">\\[T=2\\pi\\sqrt{\\frac{0{,}35}{22{,}9}}\\approx0{,}777\\ \\mathrm{s}\\]</div></li><li><p class=\"facit-rubrik\">Mellan vändlägena är det en halv period</p><div class=\"facit-matte\">\\[\\frac{T}{2}=\\frac{0{,}777}{2}\\approx0{,}39\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det tar cirka 0,39 s.</p></div>",
+        "ledtrad": "<p>Hur stor del av en period är det mellan vändlägena? Påverkar amplituden tiden?</p>",
         "niva": "E",
         "poang": "(1/1/0)",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>\\(T=2\\pi\\sqrt{\\dfrac mk}\\).</p>",
+    "ledtrad": "<p>Vad kan du bestämma när vikten hänger stilla? Hur stor del av en svängning är det mellan vändlägena?</p>",
     "traningsniva": 2,
     "familjNyckel": "svangningar__fjaderoscillatorn"
   },
@@ -7206,7 +7206,7 @@ window.BANK2 = [
     "typ": "okänd fjäderkonstant ur två perioder",
     "poang": "(0/1/1)",
     "t": "<p>En kula med massan \\(m\\) i en fjäder med fjäderkonstanten 20 N/m svänger med perioden 2,00 s. En kula med massan \\(3m\\) i en annan fjäder svänger med perioden 1,00 s. Bestäm den andra fjäderns fjäderkonstant.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[T^2=\\dfrac{4\\pi^2m}{k}\\].</div></li><li><div class=\"facit-berakning\"><p>Kvoten:</p><div class=\"facit-matte\">\\[\\dfrac{1{,}00^2}{2{,}00^2}=\\dfrac{3m/k}{m/20}\\iff k=3\\cdot20\\cdot4\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(240\\) N/m</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Period i en fjäder: \\(T=2\\pi\\sqrt{\\dfrac{m}{k}}\\), lös ut \\(k\\)</p><div class=\"facit-matte\">\\[k=\\frac{4\\pi^2m}{T^2}\\]</div></li><li><p class=\"facit-rubrik\">Jämför de två fjädrarna</p><p>Massan är tre gånger så stor, så \\(k\\) blir tre gånger så stor. Perioden är hälften så lång, så \\(T^2\\) blir en fjärdedel och \\(k\\) fyra gånger så stor.</p><div class=\"facit-matte\">\\[k=20\\cdot3\\cdot4=240\\ \\mathrm{N/m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den andra fjäderns fjäderkonstant är 240 N/m.</p></div>",
     "id": "2.477",
     "miniräknare": true,
     "geogebra": false,
@@ -7219,7 +7219,7 @@ window.BANK2 = [
       "problemlösning"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Dela uttrycken för \\(T^2\\) med varandra.</p>",
+    "ledtrad": "<p>Hur kan du skriva fjäderkonstanten med massan och perioden? Vad händer när du jämför de två kulorna?</p>",
     "traningsniva": 4,
     "svarEnhet": "N/m",
     "familjNyckel": "svangningar__fjaderoscillatorn"
@@ -7231,7 +7231,7 @@ window.BANK2 = [
     "typ": "simhopp från svikt",
     "poang": "(2/0/0)",
     "t": "<p>En simhoppare med massan 75 kg svänger upp och ned längst ut på en svikt, som kan ses som en fjäder med fjäderkonstanten 4,1 kN/m. Avståndet mellan övre och nedre vändläget är 0,30 m.</p><ol type=\"a\"><li>Bestäm amplituden.</li><li>Bestäm perioden.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[A=\\dfrac{0{,}30}{2}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}15\\) m</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[T=2\\pi\\sqrt{\\dfrac{75}{4\\,100}}\\].</div></li><li><p>Den ändras inte om utslaget blir större.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}85\\) s</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Amplituden är halva avståndet mellan vändlägena</p><div class=\"facit-matte\">\\[A=\\frac{0{,}30}{2}=0{,}15\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Amplituden är 0,15 m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Period i en fjäder: \\(T=2\\pi\\sqrt{\\dfrac{m}{k}}\\)</p><p>Fjäderkonstanten är 4,1 kN/m = 4 100 N/m.</p><div class=\"facit-matte\">\\[T=2\\pi\\sqrt{\\frac{75}{4\\,100}}\\approx0{,}85\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perioden är cirka 0,85 s.</p></div></div></div>",
     "id": "2.478",
     "miniräknare": true,
     "geogebra": false,
@@ -7270,8 +7270,8 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "Bestäm amplituden.",
         "t": "<p>En simhoppare med massan 75 kg svänger upp och ned längst ut på en svikt, som kan ses som en fjäder med fjäderkonstanten 4,1 kN/m. Avståndet mellan övre och nedre vändläget är 0,30 m.</p><p>Bestäm amplituden.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[A=\\dfrac{0{,}30}{2}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}15\\) m</p></div>",
-        "ledtrad": "<p>Amplituden är halva avståndet mellan vändlägena.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Amplituden är halva avståndet mellan vändlägena</p><div class=\"facit-matte\">\\[A=\\frac{0{,}30}{2}=0{,}15\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Amplituden är 0,15 m.</p></div>",
+        "ledtrad": "<p>Var ligger jämviktsläget mellan vändlägena?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
@@ -7280,14 +7280,14 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "Bestäm perioden.",
         "t": "<p>En simhoppare med massan 75 kg svänger upp och ned längst ut på en svikt, som kan ses som en fjäder med fjäderkonstanten 4,1 kN/m. Avståndet mellan övre och nedre vändläget är 0,30 m.</p><p>Bestäm perioden.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[T=2\\pi\\sqrt{\\dfrac{75}{4\\,100}}\\].</div></li><li><p>Den ändras inte om utslaget blir större.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}85\\) s</p></div>",
-        "ledtrad": "<p>\\(T=2\\pi\\sqrt{\\dfrac mk}\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Period i en fjäder: \\(T=2\\pi\\sqrt{\\dfrac{m}{k}}\\)</p><p>Fjäderkonstanten är 4,1 kN/m = 4 100 N/m.</p><div class=\"facit-matte\">\\[T=2\\pi\\sqrt{\\frac{75}{4\\,100}}\\approx0{,}85\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perioden är cirka 0,85 s.</p></div>",
+        "ledtrad": "<p>Vilka två storheter bestämmer perioden? Vilken enhet ska fjäderkonstanten ha?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
       }
     ],
-    "ledtrad": "<p>Perioden beror inte på amplituden.</p>",
+    "ledtrad": "<p>Var ligger jämviktsläget mellan vändlägena? Vilka storheter bestämmer perioden?</p>",
     "traningsniva": 1,
     "familjNyckel": "svangningar__amplitud_period_fart_och_acceleration"
   },
@@ -7324,7 +7324,7 @@ window.BANK2 = [
     "typ": "massa ur två frekvenser",
     "poang": "(0/1/1)",
     "t": "<p>En vikt med massan \\(m\\) svänger i en fjäder med frekvensen 0,83 Hz. När massan ökas med 780 g blir frekvensen 0,60 Hz. Bestäm \\(m\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\left(\\dfrac{0{,}83}{0{,}60}\\right)^2=\\dfrac{m+0{,}780}{m}\\iff m=\\dfrac{0{,}780}{1{,}914-1}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}85\\) kg</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fjäderkonstanten är densamma: \\(k=m(2\\pi f)^2\\)</p><p>Produkten \\(mf^2\\) är alltså lika stor i båda svängningarna.</p><div class=\"facit-matte\">\\[\\begin{aligned}&m\\cdot0{,}83^2=(m+0{,}780)\\cdot0{,}60^2\\\\&0{,}6889m=0{,}36m+0{,}2808\\\\&m=\\frac{0{,}2808}{0{,}3289}\\approx0{,}85\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Massan \\(m\\) är cirka 0,85 kg.</p></div>",
     "id": "2.480",
     "miniräknare": true,
     "geogebra": false,
@@ -7337,7 +7337,7 @@ window.BANK2 = [
       "problemlösning"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>\\(f^2\\) är omvänt proportionell mot massan.</p>",
+    "ledtrad": "<p>Vad är lika i de två svängningarna? Hur kan du skriva det med massan och frekvensen?</p>",
     "traningsniva": 4,
     "svarEnhet": "kg",
     "familjNyckel": "svangningar__fjaderoscillatorn"
@@ -7349,7 +7349,7 @@ window.BANK2 = [
     "typ": "kula med ändrad massa",
     "poang": "(1/2/0)",
     "t": "<p>En kula med massan 750 g svänger i en fjäder med frekvensen 1,33 Hz.</p><ol type=\"a\"><li>Bestäm fjäderkonstanten.</li><li>Vilken frekvens blir det om massan ökas med 220 g?</li><li>Vilken frekvens blir det om massan minskas med 220 g?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[k=4\\pi^2f^2m=4\\pi^2\\cdot1{,}33^2\\cdot0{,}750\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(52{,}4\\) N/m</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[f=1{,}33\\sqrt{\\dfrac{0{,}750}{0{,}970}}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}17\\) Hz</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[f=1{,}33\\sqrt{\\dfrac{0{,}750}{0{,}530}}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}58\\) Hz</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelfrekvens: \\(\\omega=2\\pi f\\)</p><div class=\"facit-matte\">\\[\\omega=2\\pi\\cdot1{,}33\\approx8{,}357\\ \\mathrm{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Vinkelfrekvens i en fjäder: \\(\\omega=\\sqrt{\\dfrac{k}{m}}\\), lös ut \\(k\\)</p><div class=\"facit-matte\">\\[k=m\\omega^2=0{,}750\\cdot8{,}357^2\\approx52{,}4\\ \\mathrm{N/m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fjäderkonstanten är 52,4 N/m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Frekvensen är proportionell mot \\(\\dfrac{1}{\\sqrt{m}}\\)</p><p>Massan blir \\(750+220=970\\) g.</p><div class=\"facit-matte\">\\[f=1{,}33\\cdot\\sqrt{\\frac{750}{970}}\\approx1{,}17\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Frekvensen blir 1,17 Hz.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Frekvensen är proportionell mot \\(\\dfrac{1}{\\sqrt{m}}\\)</p><p>Massan blir \\(750-220=530\\) g.</p><div class=\"facit-matte\">\\[f=1{,}33\\cdot\\sqrt{\\frac{750}{530}}\\approx1{,}58\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Frekvensen blir 1,58 Hz.</p></div></div></div>",
     "id": "2.481",
     "miniräknare": true,
     "geogebra": false,
@@ -7393,8 +7393,8 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "Bestäm fjäderkonstanten.",
         "t": "<p>En kula med massan 750 g svänger i en fjäder med frekvensen 1,33 Hz.</p><p>Bestäm fjäderkonstanten.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[k=4\\pi^2f^2m=4\\pi^2\\cdot1{,}33^2\\cdot0{,}750\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(52{,}4\\) N/m</p></div>",
-        "ledtrad": "<p>Lös ut \\(k\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelfrekvens: \\(\\omega=2\\pi f\\)</p><div class=\"facit-matte\">\\[\\omega=2\\pi\\cdot1{,}33\\approx8{,}357\\ \\mathrm{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Vinkelfrekvens i en fjäder: \\(\\omega=\\sqrt{\\dfrac{k}{m}}\\), lös ut \\(k\\)</p><div class=\"facit-matte\">\\[k=m\\omega^2=0{,}750\\cdot8{,}357^2\\approx52{,}4\\ \\mathrm{N/m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fjäderkonstanten är 52,4 N/m.</p></div>",
+        "ledtrad": "<p>Vilken vinkelfrekvens har svängningen? Hur hör den ihop med massan och fjäderkonstanten?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
@@ -7403,8 +7403,8 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "Vilken frekvens blir det om massan ökas med 220 g?",
         "t": "<p>En kula med massan 750 g svänger i en fjäder med frekvensen 1,33 Hz.</p><p>Vilken frekvens blir det om massan ökas med 220 g?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[f=1{,}33\\sqrt{\\dfrac{0{,}750}{0{,}970}}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}17\\) Hz</p></div>",
-        "ledtrad": "<p>\\(f\\sim\\dfrac{1}{\\sqrt m}\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Frekvensen är proportionell mot \\(\\dfrac{1}{\\sqrt{m}}\\)</p><p>Massan blir \\(750+220=970\\) g.</p><div class=\"facit-matte\">\\[f=1{,}33\\cdot\\sqrt{\\frac{750}{970}}\\approx1{,}17\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Frekvensen blir 1,17 Hz.</p></div>",
+        "ledtrad": "<p>Hur stor är massan efter ökningen? Hur beror frekvensen på massan?</p>",
         "niva": "C",
         "poang": "(0/1/0)",
         "traningsniva": 2
@@ -7413,14 +7413,14 @@ window.BANK2 = [
         "etikett": "c",
         "fraga": "Vilken frekvens blir det om massan minskas med 220 g?",
         "t": "<p>En kula med massan 750 g svänger i en fjäder med frekvensen 1,33 Hz.</p><p>Vilken frekvens blir det om massan minskas med 220 g?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[f=1{,}33\\sqrt{\\dfrac{0{,}750}{0{,}530}}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}58\\) Hz</p></div>",
-        "ledtrad": "<p>\\(f\\sim\\dfrac{1}{\\sqrt m}\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Frekvensen är proportionell mot \\(\\dfrac{1}{\\sqrt{m}}\\)</p><p>Massan blir \\(750-220=530\\) g.</p><div class=\"facit-matte\">\\[f=1{,}33\\cdot\\sqrt{\\frac{750}{530}}\\approx1{,}58\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Frekvensen blir 1,58 Hz.</p></div>",
+        "ledtrad": "<p>Hur stor är massan efter minskningen? Hur beror frekvensen på massan?</p>",
         "niva": "C",
         "poang": "(0/1/0)",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>\\(f=\\dfrac{1}{2\\pi}\\sqrt{\\dfrac km}\\).</p>",
+    "ledtrad": "<p>Vad är lika i de tre svängningarna? Hur ändras frekvensen när massan ändras?</p>",
     "traningsniva": 2,
     "familjNyckel": "svangningar__fjaderoscillatorn"
   },
@@ -7457,7 +7457,7 @@ window.BANK2 = [
     "typ": "kula lossnar från fjäder",
     "poang": "(1/2/2)",
     "t": "<p>Två hoplimmade kulor, 1,50 kg och 2,00 kg, hänger stilla i en fjäder med fjäderkonstanten 165 N/m. Limfogen släpper och en kula lossnar. Den kvarvarande kulan svänger harmoniskt.</p><ol type=\"a\"><li>Den lätta kulan lossnar. Bestäm amplituden.</li><li>Bestäm perioden när den lätta kulan har lossnat.</li><li>Den tunga kulan lossnar i stället. Bestäm amplituden.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><p>Jämviktsläget flyttas upp \\(\\dfrac{1{,}50\\cdot9{,}82}{165}\\), och kulan startar i vila där.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}0893\\) m</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[T=2\\pi\\sqrt{\\dfrac{2{,}00}{165}}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}692\\) s</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>Jämviktsläget flyttas upp \\(\\dfrac{2{,}00\\cdot9{,}82}{165}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}119\\) m</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämviktsläget flyttas uppåt: \\(kx=mg\\)</p><p>Den lätta kulans tyngd försvinner. Den tunga kulan är stilla när limfogen släpper, så den startar i det nedre vändläget. Amplituden är sträckan som jämviktsläget flyttas.</p><div class=\"facit-matte\">\\[A=\\frac{1{,}50\\cdot9{,}82}{165}\\approx0{,}0893\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Amplituden är 0,0893 m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Period i en fjäder: \\(T=2\\pi\\sqrt{\\dfrac{m}{k}}\\)</p><p>Den tunga kulan, 2,00 kg, är kvar.</p><div class=\"facit-matte\">\\[T=2\\pi\\sqrt{\\frac{2{,}00}{165}}\\approx0{,}692\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perioden är 0,692 s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämviktsläget flyttas uppåt: \\(kx=mg\\)</p><p>Den tunga kulans tyngd försvinner. Den lätta kulan är stilla när limfogen släpper, så den startar i det nedre vändläget. Amplituden är sträckan som jämviktsläget flyttas.</p><div class=\"facit-matte\">\\[A=\\frac{2{,}00\\cdot9{,}82}{165}\\approx0{,}119\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Amplituden är 0,119 m.</p></div></div></div>",
     "id": "2.483",
     "miniräknare": true,
     "geogebra": false,
@@ -7501,8 +7501,8 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "Den lätta kulan lossnar. Bestäm amplituden.",
         "t": "<p>Två hoplimmade kulor, 1,50 kg och 2,00 kg, hänger stilla i en fjäder med fjäderkonstanten 165 N/m. Limfogen släpper och en kula lossnar. Den kvarvarande kulan svänger harmoniskt.</p><p>Den lätta kulan lossnar. Bestäm amplituden.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Jämviktsläget flyttas upp \\(\\dfrac{1{,}50\\cdot9{,}82}{165}\\), och kulan startar i vila där.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}0893\\) m</p></div>",
-        "ledtrad": "<p>Hur mycket flyttas jämviktsläget?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämviktsläget flyttas uppåt: \\(kx=mg\\)</p><p>Den lätta kulans tyngd försvinner. Den tunga kulan är stilla när limfogen släpper, så den startar i det nedre vändläget. Amplituden är sträckan som jämviktsläget flyttas.</p><div class=\"facit-matte\">\\[A=\\frac{1{,}50\\cdot9{,}82}{165}\\approx0{,}0893\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Amplituden är 0,0893 m.</p></div>",
+        "ledtrad": "<p>Hur mycket mindre blir fjäderkraften i jämvikt när den lätta kulan är borta?</p>",
         "niva": "A",
         "poang": "(0/1/1)",
         "traningsniva": 4
@@ -7511,8 +7511,8 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "Bestäm perioden när den lätta kulan har lossnat.",
         "t": "<p>Två hoplimmade kulor, 1,50 kg och 2,00 kg, hänger stilla i en fjäder med fjäderkonstanten 165 N/m. Limfogen släpper och en kula lossnar. Den kvarvarande kulan svänger harmoniskt.</p><p>Bestäm perioden när den lätta kulan har lossnat.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[T=2\\pi\\sqrt{\\dfrac{2{,}00}{165}}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}692\\) s</p></div>",
-        "ledtrad": "<p>Vilken massa svänger?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Period i en fjäder: \\(T=2\\pi\\sqrt{\\dfrac{m}{k}}\\)</p><p>Den tunga kulan, 2,00 kg, är kvar.</p><div class=\"facit-matte\">\\[T=2\\pi\\sqrt{\\frac{2{,}00}{165}}\\approx0{,}692\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perioden är 0,692 s.</p></div>",
+        "ledtrad": "<p>Vilken massa svänger när den lätta kulan har lossnat?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
@@ -7521,14 +7521,14 @@ window.BANK2 = [
         "etikett": "c",
         "fraga": "Den tunga kulan lossnar i stället. Bestäm amplituden.",
         "t": "<p>Två hoplimmade kulor, 1,50 kg och 2,00 kg, hänger stilla i en fjäder med fjäderkonstanten 165 N/m. Limfogen släpper och en kula lossnar. Den kvarvarande kulan svänger harmoniskt.</p><p>Den tunga kulan lossnar i stället. Bestäm amplituden.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Jämviktsläget flyttas upp \\(\\dfrac{2{,}00\\cdot9{,}82}{165}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}119\\) m</p></div>",
-        "ledtrad": "<p>Hur mycket flyttas jämviktsläget?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämviktsläget flyttas uppåt: \\(kx=mg\\)</p><p>Den tunga kulans tyngd försvinner. Den lätta kulan är stilla när limfogen släpper, så den startar i det nedre vändläget. Amplituden är sträckan som jämviktsläget flyttas.</p><div class=\"facit-matte\">\\[A=\\frac{2{,}00\\cdot9{,}82}{165}\\approx0{,}119\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Amplituden är 0,119 m.</p></div>",
+        "ledtrad": "<p>Hur mycket mindre blir fjäderkraften i jämvikt när den tunga kulan är borta?</p>",
         "niva": "A",
         "poang": "(0/1/1)",
         "traningsniva": 4
       }
     ],
-    "ledtrad": "<p>Amplituden är avståndet mellan startläget och det nya jämviktsläget.</p>",
+    "ledtrad": "<p>Var ligger det nya jämviktsläget? Vilken fart har kulan just när den andra lossnar?</p>",
     "traningsniva": 4,
     "familjNyckel": "svangningar__amplitud_period_fart_och_acceleration"
   },
@@ -7539,7 +7539,7 @@ window.BANK2 = [
     "typ": "bilens svängning efter gupp",
     "poang": "(1/1/0)",
     "t": "<p>En bil har massan 1 700 kg. När en förare med massan 66,0 kg sätter sig i trycks fjädringen ihop 5,0 mm.</p><ol type=\"a\"><li>Beräkna bilens fjäderkonstant.</li><li>Bilen med föraren kör över ett gupp. Vilken period får svängningen?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[k=\\dfrac{66{,}0\\cdot9{,}82}{0{,}0050}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}3\\cdot10^{5}\\) N/m</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Hela massan svänger:</p><div class=\"facit-matte\">\\[T=2\\pi\\sqrt{\\dfrac{1\\,766}{1{,}3\\cdot10^5}}\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}73\\) s</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förarens tyngd trycker ihop fjädringen: \\(kx=mg\\)</p><p>Hoptryckningen är 5,0 mm = 0,0050 m.</p><div class=\"facit-matte\">\\[k=\\frac{66{,}0\\cdot9{,}82}{0{,}0050}\\approx129\\,600\\ \\mathrm{N/m}\\]</div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><p class=\"facit-svar\"><strong>Svar:</strong> Fjäderkonstanten är cirka 130 000 N/m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Period i en fjäder: \\(T=2\\pi\\sqrt{\\dfrac{m}{k}}\\)</p><p>Bilen och föraren har tillsammans massan \\(1\\,700+66=1\\,766\\) kg.</p><div class=\"facit-matte\">\\[T=2\\pi\\sqrt{\\frac{1\\,766}{129\\,600}}\\approx0{,}73\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perioden är cirka 0,73 s.</p></div></div></div>",
     "id": "2.484",
     "miniräknare": true,
     "geogebra": false,
@@ -7578,8 +7578,8 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "Beräkna bilens fjäderkonstant.",
         "t": "<p>En bil har massan 1 700 kg. När en förare med massan 66,0 kg sätter sig i trycks fjädringen ihop 5,0 mm.</p><p>Beräkna bilens fjäderkonstant.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[k=\\dfrac{66{,}0\\cdot9{,}82}{0{,}0050}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}3\\cdot10^{5}\\) N/m</p></div>",
-        "ledtrad": "<p>Förarens tyngd ger hoptryckningen.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förarens tyngd trycker ihop fjädringen: \\(kx=mg\\)</p><p>Hoptryckningen är 5,0 mm = 0,0050 m.</p><div class=\"facit-matte\">\\[k=\\frac{66{,}0\\cdot9{,}82}{0{,}0050}\\approx129\\,600\\ \\mathrm{N/m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fjäderkonstanten är cirka 130 000 N/m.</p></div>",
+        "ledtrad": "<p>Vilken kraft trycker ihop fjädringen 5,0 mm?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
@@ -7588,14 +7588,14 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "Bilen med föraren kör över ett gupp. Vilken period får svängningen?",
         "t": "<p>En bil har massan 1 700 kg. När en förare med massan 66,0 kg sätter sig i trycks fjädringen ihop 5,0 mm.</p>Fjäderkonstanten är \\(1{,}3\\cdot10^5\\) N/m.<p>Bilen med föraren kör över ett gupp. Vilken period får svängningen?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Hela massan svänger:</p><div class=\"facit-matte\">\\[T=2\\pi\\sqrt{\\dfrac{1\\,766}{1{,}3\\cdot10^5}}\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}73\\) s</p></div>",
-        "ledtrad": "<p>Vilken massa svänger?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förarens tyngd trycker ihop fjädringen: \\(kx=mg\\)</p><p>Hoptryckningen är 5,0 mm = 0,0050 m.</p><div class=\"facit-matte\">\\[k=\\frac{66{,}0\\cdot9{,}82}{0{,}0050}\\approx129\\,600\\ \\mathrm{N/m}\\]</div></li><li><p class=\"facit-rubrik\">Period i en fjäder: \\(T=2\\pi\\sqrt{\\dfrac{m}{k}}\\)</p><p>Bilen och föraren har tillsammans massan \\(1\\,700+66=1\\,766\\) kg.</p><div class=\"facit-matte\">\\[T=2\\pi\\sqrt{\\frac{1\\,766}{129\\,600}}\\approx0{,}73\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perioden är cirka 0,73 s.</p></div>",
+        "ledtrad": "<p>Vilken fjäderkonstant har bilen? Vilken massa svänger?</p>",
         "niva": "C",
         "poang": "(0/1/0)",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>\\(T=2\\pi\\sqrt{\\dfrac mk}\\).</p>",
+    "ledtrad": "<p>Vilken kraft trycker ihop fjädringen när föraren sätter sig? Vilken massa svänger sedan?</p>",
     "traningsniva": 3,
     "familjNyckel": "svangningar__fjaderoscillatorn"
   },
@@ -7606,7 +7606,7 @@ window.BANK2 = [
     "typ": "roddbåt som guppar",
     "poang": "(0/2/0)",
     "t": "<p>En roddbåt med massan 47 kg sjunker 8,0 cm när Diana (92 kg) sätter sig i den. Hon kliver ur och båten guppar. Se rörelsen som en fjädersvängning. Vilken period får båten?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(k=\\dfrac{92\\cdot9{,}82}{0{,}080}\\approx1{,}13\\cdot10^4\\) N/m.</p></li><li><div class=\"facit-berakning\"><p>Bara båten svänger:</p><div class=\"facit-matte\">\\[T=2\\pi\\sqrt{\\dfrac{47}{1{,}13\\cdot10^4}}\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}41\\) s</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dianas tyngd trycker ned båten: \\(kx=mg\\)</p><p>Båten sjunker 8,0 cm = 0,080 m.</p><div class=\"facit-matte\">\\[k=\\frac{92\\cdot9{,}82}{0{,}080}\\approx11\\,290\\ \\mathrm{N/m}\\]</div></li><li><p class=\"facit-rubrik\">Period i en fjäder: \\(T=2\\pi\\sqrt{\\dfrac{m}{k}}\\)</p><p>Diana har klivit ur, så bara båten svänger.</p><div class=\"facit-matte\">\\[T=2\\pi\\sqrt{\\frac{47}{11\\,290}}\\approx0{,}41\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Båtens period är cirka 0,41 s.</p></div>",
     "id": "2.485",
     "miniräknare": true,
     "geogebra": false,
@@ -7620,7 +7620,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Vilken massa svänger efter att hon klivit ur?</p>",
+    "ledtrad": "<p>Vad kan du bestämma när Diana sätter sig i båten? Vilken massa svänger när hon har klivit ur?</p>",
     "traningsniva": 3,
     "svarEnhet": "s",
     "familjNyckel": "svangningar__fjaderoscillatorn"
@@ -7632,7 +7632,7 @@ window.BANK2 = [
     "typ": "kloss mellan fjädrar",
     "poang": "(1/2/0)",
     "t": "<p>En kloss med massan 0,25 kg ligger på ett friktionsfritt bord. Fjädrarna har fjäderkonstanten 16 N/m var.</p><ol type=\"a\"><li>Klossen är fäst i en fjäder. Beräkna perioden.</li><li>Klossen sitter mellan två fjädrar, en på varje sida. Beräkna perioden.</li><li>Klossen hänger i två seriekopplade fjädrar. Beräkna perioden.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[T=2\\pi\\sqrt{\\dfrac{0{,}25}{16}}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}79\\) s</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>Båda fjädrarna drar tillbaka: \\(k=32\\) N/m.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}56\\) s</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>I serie: \\(k=8{,}0\\) N/m.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}1\\) s</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Period i en fjäder: \\(T=2\\pi\\sqrt{\\dfrac{m}{k}}\\)</p><div class=\"facit-matte\">\\[T=2\\pi\\sqrt{\\frac{0{,}25}{16}}\\approx0{,}79\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perioden är cirka 0,79 s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Total fjäderkonstant: krafterna läggs ihop</p><p>När klossen flyttas åt sidan för båda fjädrarna den tillbaka åt samma håll.</p><div class=\"facit-matte\">\\[k=16+16=32\\ \\mathrm{N/m}\\]</div></li><li><p class=\"facit-rubrik\">Period i en fjäder: \\(T=2\\pi\\sqrt{\\dfrac{m}{k}}\\)</p><div class=\"facit-matte\">\\[T=2\\pi\\sqrt{\\frac{0{,}25}{32}}\\approx0{,}56\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perioden är cirka 0,56 s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Total fjäderkonstant: förlängningarna läggs ihop</p><p>Två fjädrar i serie förlängs dubbelt så mycket av samma kraft. Fjäderkonstanten är därför hälften så stor.</p><div class=\"facit-matte\">\\[k=\\frac{16}{2}=8{,}0\\ \\mathrm{N/m}\\]</div></li><li><p class=\"facit-rubrik\">Period i en fjäder: \\(T=2\\pi\\sqrt{\\dfrac{m}{k}}\\)</p><div class=\"facit-matte\">\\[T=2\\pi\\sqrt{\\frac{0{,}25}{8{,}0}}\\approx1{,}1\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perioden är cirka 1,1 s.</p></div></div></div>",
     "id": "2.486",
     "miniräknare": true,
     "geogebra": false,
@@ -7676,8 +7676,8 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "Klossen är fäst i en fjäder. Beräkna perioden.",
         "t": "<p>En kloss med massan 0,25 kg ligger på ett friktionsfritt bord. Fjädrarna har fjäderkonstanten 16 N/m var.</p><p>Klossen är fäst i en fjäder. Beräkna perioden.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[T=2\\pi\\sqrt{\\dfrac{0{,}25}{16}}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}79\\) s</p></div>",
-        "ledtrad": "<p>\\(T=2\\pi\\sqrt{\\dfrac mk}\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Period i en fjäder: \\(T=2\\pi\\sqrt{\\dfrac{m}{k}}\\)</p><div class=\"facit-matte\">\\[T=2\\pi\\sqrt{\\frac{0{,}25}{16}}\\approx0{,}79\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perioden är cirka 0,79 s.</p></div>",
+        "ledtrad": "<p>Vilka två storheter bestämmer perioden?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
@@ -7686,8 +7686,8 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "Klossen sitter mellan två fjädrar, en på varje sida. Beräkna perioden.",
         "t": "<p>En kloss med massan 0,25 kg ligger på ett friktionsfritt bord. Fjädrarna har fjäderkonstanten 16 N/m var.</p><p>Klossen sitter mellan två fjädrar, en på varje sida. Beräkna perioden.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Båda fjädrarna drar tillbaka: \\(k=32\\) N/m.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}56\\) s</p></div>",
-        "ledtrad": "<p>Vilken total fjäderkonstant verkar på klossen?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Total fjäderkonstant: krafterna läggs ihop</p><p>När klossen flyttas åt sidan för båda fjädrarna den tillbaka åt samma håll.</p><div class=\"facit-matte\">\\[k=16+16=32\\ \\mathrm{N/m}\\]</div></li><li><p class=\"facit-rubrik\">Period i en fjäder: \\(T=2\\pi\\sqrt{\\dfrac{m}{k}}\\)</p><div class=\"facit-matte\">\\[T=2\\pi\\sqrt{\\frac{0{,}25}{32}}\\approx0{,}56\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perioden är cirka 0,56 s.</p></div>",
+        "ledtrad": "<p>Vad händer med de två fjäderkrafterna när klossen flyttas åt sidan?</p>",
         "niva": "C",
         "poang": "(0/1/0)",
         "traningsniva": 3
@@ -7696,14 +7696,14 @@ window.BANK2 = [
         "etikett": "c",
         "fraga": "Klossen hänger i två seriekopplade fjädrar. Beräkna perioden.",
         "t": "<p>En kloss med massan 0,25 kg ligger på ett friktionsfritt bord. Fjädrarna har fjäderkonstanten 16 N/m var.</p><p>Klossen hänger i två seriekopplade fjädrar. Beräkna perioden.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>I serie: \\(k=8{,}0\\) N/m.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}1\\) s</p></div>",
-        "ledtrad": "<p>Seriekoppling halverar fjäderkonstanten för två lika fjädrar.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Total fjäderkonstant: förlängningarna läggs ihop</p><p>Två fjädrar i serie förlängs dubbelt så mycket av samma kraft. Fjäderkonstanten är därför hälften så stor.</p><div class=\"facit-matte\">\\[k=\\frac{16}{2}=8{,}0\\ \\mathrm{N/m}\\]</div></li><li><p class=\"facit-rubrik\">Period i en fjäder: \\(T=2\\pi\\sqrt{\\dfrac{m}{k}}\\)</p><div class=\"facit-matte\">\\[T=2\\pi\\sqrt{\\frac{0{,}25}{8{,}0}}\\approx1{,}1\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perioden är cirka 1,1 s.</p></div>",
+        "ledtrad": "<p>Hur mycket förlängs två fjädrar i rad jämfört med en ensam?</p>",
         "niva": "C",
         "poang": "(0/1/0)",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Bestäm den sammanlagda fjäderkonstanten.</p>",
+    "ledtrad": "<p>Hur stor är den totala fjäderkonstanten i varje fall?</p>",
     "traningsniva": 3,
     "familjNyckel": "svangningar__fjaderoscillatorn"
   },
@@ -7713,26 +7713,26 @@ window.BANK2 = [
     "niva": "C",
     "typ": "kula med given svängningsekvation",
     "poang": "(3/2/0)",
-    "t": "<p>En kula med massan 50 g svänger i en fjäder enligt \\(y=0{,}020\\sin(10t)\\) (meter, sekunder).</p><ol type=\"a\"><li>Beräkna perioden.</li><li>Beräkna fjäderkonstanten.</li><li>Beräkna kulans totala energi.</li><li>Beräkna elongationen vid \\(t=0{,}40\\) s.</li><li>Beräkna hastigheten vid \\(t=0{,}40\\) s.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\omega=10\\) rad/s.</p></li><li><div class=\"facit-matte\">\\[T=\\dfrac{2\\pi}{10}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}63\\) s</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[k=m\\omega^2=0{,}050\\cdot10^2\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5{,}0\\) N/m</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[E=\\dfrac{kA^2}{2}=\\dfrac{5{,}0\\cdot0{,}020^2}{2}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}0010\\) J</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(y=0{,}020\\sin4{,}0\\) (radianer).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-0{,}015\\) m</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v=0{,}020\\cdot10\\cos4{,}0\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-0{,}13\\) m/s</p></li></ol></div>",
+    "t": "<p>En kula med massan 80 g svänger i en fjäder enligt \\(y=0{,}035\\sin(12t)\\) (meter, sekunder).</p><ol type=\"a\"><li>Beräkna perioden.</li><li>Beräkna fjäderkonstanten.</li><li>Beräkna kulans totala energi.</li><li>Beräkna elongationen vid \\(t=0{,}30\\) s.</li><li>Beräkna hastigheten vid \\(t=0{,}30\\) s.</li></ol>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelfrekvens: \\(\\omega=\\dfrac{2\\pi}{T}\\), lös ut \\(T\\)</p><p>Jämför med \\(y=A\\sin\\omega t\\). Här är \\(\\omega=12\\) rad/s.</p><div class=\"facit-matte\">\\[T=\\frac{2\\pi}{12}\\approx0{,}52\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perioden är cirka 0,52 s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelfrekvens i en fjäder: \\(\\omega=\\sqrt{\\dfrac{k}{m}}\\), lös ut \\(k\\)</p><p>Jämför med \\(y=A\\sin\\omega t\\). Här är \\(\\omega=12\\) rad/s.</p><div class=\"facit-matte\">\\[k=m\\omega^2=0{,}080\\cdot12^2\\approx11{,}5\\ \\mathrm{N/m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fjäderkonstanten är cirka 12 N/m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fjäderkonstanten: \\(k=m\\omega^2\\)</p><div class=\"facit-matte\">\\[k=0{,}080\\cdot12^2=11{,}52\\ \\mathrm{N/m}\\]</div></li><li><p class=\"facit-rubrik\">I vändläget är hela energin fjäderenergi: \\(E=\\dfrac{kA^2}{2}\\)</p><p>Amplituden är 0,035 m.</p><div class=\"facit-matte\">\\[E=\\frac{11{,}52\\cdot0{,}035^2}{2}\\approx0{,}0071\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kulans totala energi är cirka 0,0071 J.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in tiden i funktionen</p><p>Räknaren ska vara inställd på radianer.</p><div class=\"facit-matte\">\\[y(0{,}30)=0{,}035\\sin(12\\cdot0{,}30)=0{,}035\\sin3{,}6\\approx-0{,}015\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elongationen är −0,015 m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">e)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hastigheten är lägets derivata: \\(v(t)=y'(t)\\)</p><div class=\"facit-matte\">\\[v(t)=0{,}035\\cdot12\\cos(12t)\\]</div></li><li><p class=\"facit-rubrik\">Sätt in tiden</p><p>Räknaren ska vara inställd på radianer.</p><div class=\"facit-matte\">\\[v(0{,}30)=0{,}42\\cos3{,}6\\approx-0{,}38\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Hastigheten är −0,38 m/s.</p></div></div></div>",
     "id": "2.507",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Fjäderoscillatorn",
     "svarstyp": "flera_delar",
     "rättSvar": [
-      0.6283185307179586,
-      5,
-      0.001,
-      -0.015136049906158565,
-      -0.13072872417272238
+      0.523599,
+      11.52,
+      0.007056,
+      -0.0154882,
+      -0.376639
     ],
     "tolerans": [
-      0.00942,
-      0.075,
-      5.1e-05,
+      0.00785398,
+      0.51,
+      0.00010584,
       0.00051,
-      0.0051
+      0.00564958
     ],
     "självrättning": true,
     "formaga": [
@@ -7761,14 +7761,14 @@ window.BANK2 = [
       "m/s"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>En kula med massan 50 g svänger i en fjäder enligt \\(y=0{,}020\\sin(10t)\\) (meter, sekunder).</p>",
+    "spelIntro": "<p>En kula med massan 80 g svänger i en fjäder enligt \\(y=0{,}035\\sin(12t)\\) (meter, sekunder).</p>",
     "spelDelar": [
       {
         "etikett": "a",
         "fraga": "Beräkna perioden.",
-        "t": "<p>En kula med massan 50 g svänger i en fjäder enligt \\(y=0{,}020\\sin(10t)\\) (meter, sekunder).</p><p>Beräkna perioden.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\omega=10\\) rad/s.</p></li><li><div class=\"facit-matte\">\\[T=\\dfrac{2\\pi}{10}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}63\\) s</p></div>",
-        "ledtrad": "<p>\\(T=\\dfrac{2\\pi}\\omega\\).</p>",
+        "t": "<p>En kula med massan 80 g svänger i en fjäder enligt \\(y=0{,}035\\sin(12t)\\) (meter, sekunder).</p><p>Beräkna perioden.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelfrekvens: \\(\\omega=\\dfrac{2\\pi}{T}\\), lös ut \\(T\\)</p><p>Jämför med \\(y=A\\sin\\omega t\\). Här är \\(\\omega=12\\) rad/s.</p><div class=\"facit-matte\">\\[T=\\frac{2\\pi}{12}\\approx0{,}52\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perioden är cirka 0,52 s.</p></div>",
+        "ledtrad": "<p>Vilket tal i funktionen är \\(\\omega\\)? Hur många radianer är en hel svängning?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
@@ -7776,9 +7776,9 @@ window.BANK2 = [
       {
         "etikett": "b",
         "fraga": "Beräkna fjäderkonstanten.",
-        "t": "<p>En kula med massan 50 g svänger i en fjäder enligt \\(y=0{,}020\\sin(10t)\\) (meter, sekunder).</p><p>Beräkna fjäderkonstanten.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[k=m\\omega^2=0{,}050\\cdot10^2\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5{,}0\\) N/m</p></div>",
-        "ledtrad": "<p>\\(\\omega^2=\\dfrac km\\).</p>",
+        "t": "<p>En kula med massan 80 g svänger i en fjäder enligt \\(y=0{,}035\\sin(12t)\\) (meter, sekunder).</p><p>Beräkna fjäderkonstanten.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelfrekvens i en fjäder: \\(\\omega=\\sqrt{\\dfrac{k}{m}}\\), lös ut \\(k\\)</p><p>Jämför med \\(y=A\\sin\\omega t\\). Här är \\(\\omega=12\\) rad/s.</p><div class=\"facit-matte\">\\[k=m\\omega^2=0{,}080\\cdot12^2\\approx11{,}5\\ \\mathrm{N/m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fjäderkonstanten är cirka 12 N/m.</p></div>",
+        "ledtrad": "<p>Vilket samband finns mellan \\(\\omega\\), massan och fjäderkonstanten?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
@@ -7786,35 +7786,35 @@ window.BANK2 = [
       {
         "etikett": "c",
         "fraga": "Beräkna kulans totala energi.",
-        "t": "<p>En kula med massan 50 g svänger i en fjäder enligt \\(y=0{,}020\\sin(10t)\\) (meter, sekunder).</p>Fjäderkonstanten är 5,0 N/m.<p>Beräkna kulans totala energi.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[E=\\dfrac{kA^2}{2}=\\dfrac{5{,}0\\cdot0{,}020^2}{2}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}0010\\) J</p></div>",
-        "ledtrad": "<p>\\(E=\\dfrac{kA^2}2\\).</p>",
+        "t": "<p>En kula med massan 80 g svänger i en fjäder enligt \\(y=0{,}035\\sin(12t)\\) (meter, sekunder).</p>Fjäderkonstanten är 5,0 N/m.<p>Beräkna kulans totala energi.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fjäderkonstanten: \\(k=m\\omega^2\\)</p><div class=\"facit-matte\">\\[k=0{,}080\\cdot12^2=11{,}52\\ \\mathrm{N/m}\\]</div></li><li><p class=\"facit-rubrik\">I vändläget är hela energin fjäderenergi: \\(E=\\dfrac{kA^2}{2}\\)</p><p>Amplituden är 0,035 m.</p><div class=\"facit-matte\">\\[E=\\frac{11{,}52\\cdot0{,}035^2}{2}\\approx0{,}0071\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kulans totala energi är cirka 0,0071 J.</p></div>",
+        "ledtrad": "<p>I vilket läge är hela energin fjäderenergi?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
       },
       {
         "etikett": "d",
-        "fraga": "Beräkna elongationen vid \\(t=0{,}40\\) s.",
-        "t": "<p>En kula med massan 50 g svänger i en fjäder enligt \\(y=0{,}020\\sin(10t)\\) (meter, sekunder).</p><p>Beräkna elongationen vid \\(t=0{,}40\\) s.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(y=0{,}020\\sin4{,}0\\) (radianer).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-0{,}015\\) m</p></div>",
-        "ledtrad": "<p>Räknaren ska stå i radianer.</p>",
+        "fraga": "Beräkna elongationen vid \\(t=0{,}30\\) s.",
+        "t": "<p>En kula med massan 80 g svänger i en fjäder enligt \\(y=0{,}035\\sin(12t)\\) (meter, sekunder).</p><p>Beräkna elongationen vid \\(t=0{,}30\\) s.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in tiden i funktionen</p><p>Räknaren ska vara inställd på radianer.</p><div class=\"facit-matte\">\\[y(0{,}30)=0{,}035\\sin(12\\cdot0{,}30)=0{,}035\\sin3{,}6\\approx-0{,}015\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elongationen är −0,015 m.</p></div>",
+        "ledtrad": "<p>Vilken vinkelenhet ska räknaren vara inställd på?</p>",
         "niva": "C",
         "poang": "(0/1/0)",
         "traningsniva": 2
       },
       {
         "etikett": "e",
-        "fraga": "Beräkna hastigheten vid \\(t=0{,}40\\) s.",
-        "t": "<p>En kula med massan 50 g svänger i en fjäder enligt \\(y=0{,}020\\sin(10t)\\) (meter, sekunder).</p><p>Beräkna hastigheten vid \\(t=0{,}40\\) s.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v=0{,}020\\cdot10\\cos4{,}0\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-0{,}13\\) m/s</p></div>",
-        "ledtrad": "<p>\\(v=A\\omega\\cos\\omega t\\).</p>",
+        "fraga": "Beräkna hastigheten vid \\(t=0{,}30\\) s.",
+        "t": "<p>En kula med massan 80 g svänger i en fjäder enligt \\(y=0{,}035\\sin(12t)\\) (meter, sekunder).</p><p>Beräkna hastigheten vid \\(t=0{,}30\\) s.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hastigheten är lägets derivata: \\(v(t)=y'(t)\\)</p><div class=\"facit-matte\">\\[v(t)=0{,}035\\cdot12\\cos(12t)\\]</div></li><li><p class=\"facit-rubrik\">Sätt in tiden</p><p>Räknaren ska vara inställd på radianer.</p><div class=\"facit-matte\">\\[v(0{,}30)=0{,}42\\cos3{,}6\\approx-0{,}38\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Hastigheten är −0,38 m/s.</p></div>",
+        "ledtrad": "<p>Hur får du hastigheten ur funktionen för läget?</p>",
         "niva": "C",
         "poang": "(0/1/0)",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>Jämför med \\(y=A\\sin\\omega t\\).</p>",
+    "ledtrad": "<p>Vad betyder talen 0,035 och 12 i funktionen?</p>",
     "traningsniva": 2,
     "familjNyckel": "svangningar__fjaderoscillatorn"
   },
@@ -7824,24 +7824,24 @@ window.BANK2 = [
     "niva": "C",
     "typ": "energi i svängande vikt",
     "poang": "(3/2/0)",
-    "t": "<p>En vikt med massan 1,15 kg svänger i en fjäder enligt \\(y=0{,}650\\sin(8{,}40t)\\) (meter, sekunder).</p><ol type=\"a\"><li>Bestäm frekvensen.</li><li>Beräkna viktens totala energi.</li><li>Beräkna rörelseenergin när elongationen är 0,360 m.</li><li>Beräkna accelerationen i nedre vändläget.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[f=\\dfrac{8{,}40}{2\\pi}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}34\\) Hz</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(v_{max}=0{,}650\\cdot8{,}40=5{,}46\\) m/s.</p></li><li><div class=\"facit-matte\">\\[E=\\dfrac{1{,}15\\cdot5{,}46^2}{2}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(17{,}1\\) J</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(k=m\\omega^2\\approx81{,}1\\) N/m.</p></li><li><div class=\"facit-matte\">\\[E_k=E-\\dfrac{ky^2}{2}=17{,}1-\\dfrac{81{,}1\\cdot0{,}360^2}{2}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(11{,}9\\) J</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(a=\\omega^2A=8{,}40^2\\cdot0{,}650\\), riktad uppåt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(45{,}9\\) m/s²</p></li></ol></div>",
+    "t": "<p>En vikt med massan 0,250 kg svänger i en fjäder enligt \\(y=0{,}120\\sin(9{,}50t)\\) (meter, sekunder).</p><ol type=\"a\"><li>Bestäm frekvensen.</li><li>Beräkna viktens totala energi.</li><li>Beräkna rörelseenergin när elongationen är 0,0700 m.</li><li>Beräkna accelerationen i nedre vändläget.</li></ol>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelfrekvens: \\(\\omega=2\\pi f\\), lös ut \\(f\\)</p><p>Jämför med \\(y=A\\sin\\omega t\\). Här är \\(\\omega=9{,}50\\) rad/s.</p><div class=\"facit-matte\">\\[f=\\frac{9{,}50}{2\\pi}\\approx1{,}51\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Frekvensen är 1,51 Hz.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största farten: \\(v_\\text{max}=A\\omega\\)</p><div class=\"facit-matte\">\\[v_\\text{max}=0{,}120\\cdot9{,}50=1{,}14\\ \\mathrm{m/s}\\]</div></li><li><p class=\"facit-rubrik\">I jämviktsläget är hela energin rörelseenergi: \\(E=\\dfrac{mv_\\text{max}^2}{2}\\)</p><div class=\"facit-matte\">\\[E=\\frac{0{,}250\\cdot1{,}14^2}{2}\\approx0{,}162\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Viktens totala energi är 0,162 J.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den totala energin: \\(E=\\dfrac{mv_\\text{max}^2}{2}\\)</p><p>Den största farten är \\(A\\omega=0{,}120\\cdot9{,}50=1{,}14\\) m/s.</p><div class=\"facit-matte\">\\[E=\\frac{0{,}250\\cdot1{,}14^2}{2}\\approx0{,}1625\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Fjäderkonstanten: \\(k=m\\omega^2\\)</p><div class=\"facit-matte\">\\[k=0{,}250\\cdot9{,}50^2\\approx22{,}56\\ \\mathrm{N/m}\\]</div></li><li><p class=\"facit-rubrik\">Rörelseenergin är resten av energin: \\(E_k=E-\\dfrac{ky^2}{2}\\)</p><div class=\"facit-matte\">\\[E_k=0{,}1625-\\frac{22{,}56\\cdot0{,}0700^2}{2}\\approx0{,}107\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Rörelseenergin är 0,107 J.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största accelerationen: \\(a_\\text{max}=A\\omega^2\\)</p><p>I vändläget är avståndet till jämviktsläget lika med amplituden.</p><div class=\"facit-matte\">\\[a_\\text{max}=0{,}120\\cdot9{,}50^2\\approx10{,}8\\ \\mathrm{m/s^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Accelerationen är 10,8 m/s², riktad uppåt.</p></div></div></div>",
     "id": "2.508",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Fjäderoscillatorn",
     "svarstyp": "flera_delar",
     "rättSvar": [
-      1.336901521971921,
-      17.141670000000005,
-      11.883538800000006,
-      45.864000000000004
+      1.51197,
+      0.16245,
+      0.107172,
+      10.83
     ],
     "tolerans": [
-      0.0201,
-      0.257,
-      0.178,
-      0.688
+      0.0226796,
+      0.00243675,
+      0.00160758,
+      0.16245
     ],
     "självrättning": true,
     "formaga": [
@@ -7868,14 +7868,14 @@ window.BANK2 = [
       "m/s²"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>En vikt med massan 1,15 kg svänger i en fjäder enligt \\(y=0{,}650\\sin(8{,}40t)\\) (meter, sekunder).</p>",
+    "spelIntro": "<p>En vikt med massan 0,250 kg svänger i en fjäder enligt \\(y=0{,}120\\sin(9{,}50t)\\) (meter, sekunder).</p>",
     "spelDelar": [
       {
         "etikett": "a",
         "fraga": "Bestäm frekvensen.",
-        "t": "<p>En vikt med massan 1,15 kg svänger i en fjäder enligt \\(y=0{,}650\\sin(8{,}40t)\\) (meter, sekunder).</p><p>Bestäm frekvensen.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[f=\\dfrac{8{,}40}{2\\pi}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}34\\) Hz</p></div>",
-        "ledtrad": "<p>\\(\\omega=2\\pi f\\).</p>",
+        "t": "<p>En vikt med massan 0,250 kg svänger i en fjäder enligt \\(y=0{,}120\\sin(9{,}50t)\\) (meter, sekunder).</p><p>Bestäm frekvensen.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelfrekvens: \\(\\omega=2\\pi f\\), lös ut \\(f\\)</p><p>Jämför med \\(y=A\\sin\\omega t\\). Här är \\(\\omega=9{,}50\\) rad/s.</p><div class=\"facit-matte\">\\[f=\\frac{9{,}50}{2\\pi}\\approx1{,}51\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Frekvensen är 1,51 Hz.</p></div>",
+        "ledtrad": "<p>Vilket tal i funktionen är \\(\\omega\\)? Hur hör det ihop med frekvensen?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
@@ -7883,19 +7883,19 @@ window.BANK2 = [
       {
         "etikett": "b",
         "fraga": "Beräkna viktens totala energi.",
-        "t": "<p>En vikt med massan 1,15 kg svänger i en fjäder enligt \\(y=0{,}650\\sin(8{,}40t)\\) (meter, sekunder).</p><p>Beräkna viktens totala energi.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(v_{max}=0{,}650\\cdot8{,}40=5{,}46\\) m/s.</p></li><li><div class=\"facit-matte\">\\[E=\\dfrac{1{,}15\\cdot5{,}46^2}{2}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(17{,}1\\) J</p></div>",
-        "ledtrad": "<p>Totala energin är största rörelseenergin.</p>",
+        "t": "<p>En vikt med massan 0,250 kg svänger i en fjäder enligt \\(y=0{,}120\\sin(9{,}50t)\\) (meter, sekunder).</p><p>Beräkna viktens totala energi.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största farten: \\(v_\\text{max}=A\\omega\\)</p><div class=\"facit-matte\">\\[v_\\text{max}=0{,}120\\cdot9{,}50=1{,}14\\ \\mathrm{m/s}\\]</div></li><li><p class=\"facit-rubrik\">I jämviktsläget är hela energin rörelseenergi: \\(E=\\dfrac{mv_\\text{max}^2}{2}\\)</p><div class=\"facit-matte\">\\[E=\\frac{0{,}250\\cdot1{,}14^2}{2}\\approx0{,}162\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Viktens totala energi är 0,162 J.</p></div>",
+        "ledtrad": "<p>I vilket läge är hela energin rörelseenergi? Hur stor är farten där?</p>",
         "niva": "E",
         "poang": "(1/1/0)",
         "traningsniva": 2
       },
       {
         "etikett": "c",
-        "fraga": "Beräkna rörelseenergin när elongationen är 0,360 m.",
-        "t": "<p>En vikt med massan 1,15 kg svänger i en fjäder enligt \\(y=0{,}650\\sin(8{,}40t)\\) (meter, sekunder).</p>Den totala energin är 17,1 J.<p>Beräkna rörelseenergin när elongationen är 0,360 m.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(k=m\\omega^2\\approx81{,}1\\) N/m.</p></li><li><div class=\"facit-matte\">\\[E_k=E-\\dfrac{ky^2}{2}=17{,}1-\\dfrac{81{,}1\\cdot0{,}360^2}{2}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(11{,}9\\) J</p></div>",
-        "ledtrad": "<p>Dra av fjäderenergin.</p>",
+        "fraga": "Beräkna rörelseenergin när elongationen är 0,0700 m.",
+        "t": "<p>En vikt med massan 0,250 kg svänger i en fjäder enligt \\(y=0{,}120\\sin(9{,}50t)\\) (meter, sekunder).</p>Den totala energin är 17,1 J.<p>Beräkna rörelseenergin när elongationen är 0,0700 m.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den totala energin: \\(E=\\dfrac{mv_\\text{max}^2}{2}\\)</p><p>Den största farten är \\(A\\omega=0{,}120\\cdot9{,}50=1{,}14\\) m/s.</p><div class=\"facit-matte\">\\[E=\\frac{0{,}250\\cdot1{,}14^2}{2}\\approx0{,}1625\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Fjäderkonstanten: \\(k=m\\omega^2\\)</p><div class=\"facit-matte\">\\[k=0{,}250\\cdot9{,}50^2\\approx22{,}56\\ \\mathrm{N/m}\\]</div></li><li><p class=\"facit-rubrik\">Rörelseenergin är resten av energin: \\(E_k=E-\\dfrac{ky^2}{2}\\)</p><div class=\"facit-matte\">\\[E_k=0{,}1625-\\frac{22{,}56\\cdot0{,}0700^2}{2}\\approx0{,}107\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Rörelseenergin är 0,107 J.</p></div>",
+        "ledtrad": "<p>Hur mycket av energin finns i fjädern när elongationen är 0,0700 m?</p>",
         "niva": "C",
         "poang": "(0/1/0)",
         "traningsniva": 3
@@ -7903,15 +7903,15 @@ window.BANK2 = [
       {
         "etikett": "d",
         "fraga": "Beräkna accelerationen i nedre vändläget.",
-        "t": "<p>En vikt med massan 1,15 kg svänger i en fjäder enligt \\(y=0{,}650\\sin(8{,}40t)\\) (meter, sekunder).</p><p>Beräkna accelerationen i nedre vändläget.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(a=\\omega^2A=8{,}40^2\\cdot0{,}650\\), riktad uppåt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(45{,}9\\) m/s²</p></div>",
-        "ledtrad": "<p>\\(a=-\\omega^2y\\) med \\(y=-A\\).</p>",
+        "t": "<p>En vikt med massan 0,250 kg svänger i en fjäder enligt \\(y=0{,}120\\sin(9{,}50t)\\) (meter, sekunder).</p><p>Beräkna accelerationen i nedre vändläget.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största accelerationen: \\(a_\\text{max}=A\\omega^2\\)</p><p>I vändläget är avståndet till jämviktsläget lika med amplituden.</p><div class=\"facit-matte\">\\[a_\\text{max}=0{,}120\\cdot9{,}50^2\\approx10{,}8\\ \\mathrm{m/s^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Accelerationen är 10,8 m/s², riktad uppåt.</p></div>",
+        "ledtrad": "<p>Hur långt från jämviktsläget är vikten? Hur hör accelerationen ihop med det avståndet?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>Energin växlar mellan rörelseenergi och fjäderenergi.</p>",
+    "ledtrad": "<p>Vad betyder talen 0,120 och 9,50 i funktionen?</p>",
     "traningsniva": 3,
     "familjNyckel": "svangningar__fjaderoscillatorn"
   },
@@ -7921,24 +7921,24 @@ window.BANK2 = [
     "niva": "E",
     "typ": "svängning ur hastighetsekvation",
     "poang": "(4/0/0)",
-    "t": "<p>En vikt med massan 0,50 kg svänger i en fjäder. Hastigheten är \\(v=0{,}036\\cos(4{,}71t)\\) (m/s, s).</p><ol type=\"a\"><li>Bestäm perioden.</li><li>Bestäm amplituden.</li><li>Bestäm största accelerationen.</li><li>Bestäm fjäderkonstanten.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[T=\\dfrac{2\\pi}{4{,}71}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}3\\) s</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[A=\\dfrac{v_{max}}{\\omega}=\\dfrac{0{,}036}{4{,}71}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}0076\\) m</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[a_{max}=v_{max}\\omega=0{,}036\\cdot4{,}71\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}17\\) m/s²</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[k=m\\omega^2=0{,}50\\cdot4{,}71^2\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(11\\) N/m</p></li></ol></div>",
+    "t": "<p>En vikt med massan 0,20 kg svänger i en fjäder. Hastigheten är \\(v=0{,}45\\cos(6{,}0t)\\) (m/s, s).</p><ol type=\"a\"><li>Bestäm perioden.</li><li>Bestäm amplituden.</li><li>Bestäm största accelerationen.</li><li>Bestäm fjäderkonstanten.</li></ol>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelfrekvens: \\(\\omega=\\dfrac{2\\pi}{T}\\), lös ut \\(T\\)</p><p>Jämför med \\(v=A\\omega\\cos\\omega t\\). Här är \\(\\omega=6{,}0\\) rad/s.</p><div class=\"facit-matte\">\\[T=\\frac{2\\pi}{6{,}0}\\approx1{,}05\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perioden är cirka 1,0 s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största hastigheten: \\(v_\\text{max}=A\\omega\\), lös ut \\(A\\)</p><p>Jämför med \\(v=A\\omega\\cos\\omega t\\). Här är \\(v_\\text{max}=0{,}45\\) m/s och \\(\\omega=6{,}0\\) rad/s.</p><div class=\"facit-matte\">\\[A=\\frac{0{,}45}{6{,}0}=0{,}075\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Amplituden är 0,075 m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Accelerationen är hastighetens derivata: \\(a(t)=v'(t)\\)</p><div class=\"facit-matte\">\\[a(t)=-0{,}45\\cdot6{,}0\\sin(6{,}0t)=-2{,}7\\sin(6{,}0t)\\]</div><p>Sinus är som minst \\(-1\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den största accelerationen är 2,7 m/s².</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelfrekvens i en fjäder: \\(\\omega=\\sqrt{\\dfrac{k}{m}}\\), lös ut \\(k\\)</p><p>Jämför med \\(v=A\\omega\\cos\\omega t\\). Här är \\(\\omega=6{,}0\\) rad/s.</p><div class=\"facit-matte\">\\[k=m\\omega^2=0{,}20\\cdot6{,}0^2=7{,}2\\ \\mathrm{N/m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fjäderkonstanten är 7,2 N/m.</p></div></div></div>",
     "id": "2.509",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Fjäderoscillatorn",
     "svarstyp": "flera_delar",
     "rättSvar": [
-      1.3340096193587232,
-      0.007643312101910827,
-      0.16956,
-      11.09205
+      1.0472,
+      0.075,
+      2.7,
+      7.2
     ],
     "tolerans": [
       0.051,
-      0.000115,
-      0.0051,
-      0.51
+      0.001125,
+      0.051,
+      0.108
     ],
     "självrättning": true,
     "formaga": [
@@ -7964,14 +7964,14 @@ window.BANK2 = [
       "N/m"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>En vikt med massan 0,50 kg svänger i en fjäder. Hastigheten är \\(v=0{,}036\\cos(4{,}71t)\\) (m/s, s).</p>",
+    "spelIntro": "<p>En vikt med massan 0,20 kg svänger i en fjäder. Hastigheten är \\(v=0{,}45\\cos(6{,}0t)\\) (m/s, s).</p>",
     "spelDelar": [
       {
         "etikett": "a",
         "fraga": "Bestäm perioden.",
-        "t": "<p>En vikt med massan 0,50 kg svänger i en fjäder. Hastigheten är \\(v=0{,}036\\cos(4{,}71t)\\) (m/s, s).</p><p>Bestäm perioden.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[T=\\dfrac{2\\pi}{4{,}71}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}3\\) s</p></div>",
-        "ledtrad": "<p>\\(\\omega=4{,}71\\) rad/s.</p>",
+        "t": "<p>En vikt med massan 0,20 kg svänger i en fjäder. Hastigheten är \\(v=0{,}45\\cos(6{,}0t)\\) (m/s, s).</p><p>Bestäm perioden.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelfrekvens: \\(\\omega=\\dfrac{2\\pi}{T}\\), lös ut \\(T\\)</p><p>Jämför med \\(v=A\\omega\\cos\\omega t\\). Här är \\(\\omega=6{,}0\\) rad/s.</p><div class=\"facit-matte\">\\[T=\\frac{2\\pi}{6{,}0}\\approx1{,}05\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perioden är cirka 1,0 s.</p></div>",
+        "ledtrad": "<p>Vilket tal i funktionen är \\(\\omega\\)? Hur många radianer är en hel svängning?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
@@ -7979,9 +7979,9 @@ window.BANK2 = [
       {
         "etikett": "b",
         "fraga": "Bestäm amplituden.",
-        "t": "<p>En vikt med massan 0,50 kg svänger i en fjäder. Hastigheten är \\(v=0{,}036\\cos(4{,}71t)\\) (m/s, s).</p><p>Bestäm amplituden.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[A=\\dfrac{v_{max}}{\\omega}=\\dfrac{0{,}036}{4{,}71}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}0076\\) m</p></div>",
-        "ledtrad": "<p>\\(v_{max}=A\\omega\\).</p>",
+        "t": "<p>En vikt med massan 0,20 kg svänger i en fjäder. Hastigheten är \\(v=0{,}45\\cos(6{,}0t)\\) (m/s, s).</p><p>Bestäm amplituden.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största hastigheten: \\(v_\\text{max}=A\\omega\\), lös ut \\(A\\)</p><p>Jämför med \\(v=A\\omega\\cos\\omega t\\). Här är \\(v_\\text{max}=0{,}45\\) m/s och \\(\\omega=6{,}0\\) rad/s.</p><div class=\"facit-matte\">\\[A=\\frac{0{,}45}{6{,}0}=0{,}075\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Amplituden är 0,075 m.</p></div>",
+        "ledtrad": "<p>Vilket tal i funktionen är den största hastigheten? Hur hör den ihop med amplituden?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
@@ -7989,9 +7989,9 @@ window.BANK2 = [
       {
         "etikett": "c",
         "fraga": "Bestäm största accelerationen.",
-        "t": "<p>En vikt med massan 0,50 kg svänger i en fjäder. Hastigheten är \\(v=0{,}036\\cos(4{,}71t)\\) (m/s, s).</p><p>Bestäm största accelerationen.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[a_{max}=v_{max}\\omega=0{,}036\\cdot4{,}71\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}17\\) m/s²</p></div>",
-        "ledtrad": "<p>\\(a_{max}=A\\omega^2\\).</p>",
+        "t": "<p>En vikt med massan 0,20 kg svänger i en fjäder. Hastigheten är \\(v=0{,}45\\cos(6{,}0t)\\) (m/s, s).</p><p>Bestäm största accelerationen.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Accelerationen är hastighetens derivata: \\(a(t)=v'(t)\\)</p><div class=\"facit-matte\">\\[a(t)=-0{,}45\\cdot6{,}0\\sin(6{,}0t)=-2{,}7\\sin(6{,}0t)\\]</div><p>Sinus är som minst \\(-1\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den största accelerationen är 2,7 m/s².</p></div>",
+        "ledtrad": "<p>Hur får du accelerationen ur funktionen för hastigheten?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
@@ -7999,15 +7999,15 @@ window.BANK2 = [
       {
         "etikett": "d",
         "fraga": "Bestäm fjäderkonstanten.",
-        "t": "<p>En vikt med massan 0,50 kg svänger i en fjäder. Hastigheten är \\(v=0{,}036\\cos(4{,}71t)\\) (m/s, s).</p><p>Bestäm fjäderkonstanten.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[k=m\\omega^2=0{,}50\\cdot4{,}71^2\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(11\\) N/m</p></div>",
-        "ledtrad": "<p>\\(\\omega^2=\\dfrac km\\).</p>",
+        "t": "<p>En vikt med massan 0,20 kg svänger i en fjäder. Hastigheten är \\(v=0{,}45\\cos(6{,}0t)\\) (m/s, s).</p><p>Bestäm fjäderkonstanten.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelfrekvens i en fjäder: \\(\\omega=\\sqrt{\\dfrac{k}{m}}\\), lös ut \\(k\\)</p><p>Jämför med \\(v=A\\omega\\cos\\omega t\\). Här är \\(\\omega=6{,}0\\) rad/s.</p><div class=\"facit-matte\">\\[k=m\\omega^2=0{,}20\\cdot6{,}0^2=7{,}2\\ \\mathrm{N/m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fjäderkonstanten är 7,2 N/m.</p></div>",
+        "ledtrad": "<p>Vilket samband finns mellan \\(\\omega\\), massan och fjäderkonstanten?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>Jämför med \\(v=A\\omega\\cos\\omega t\\).</p>",
+    "ledtrad": "<p>Hur skrivs hastigheten i en harmonisk svängning? Vad betyder talen 0,45 och 6,0?</p>",
     "traningsniva": 2,
     "familjNyckel": "svangningar__fjaderoscillatorn"
   },
@@ -8017,24 +8017,25 @@ window.BANK2 = [
     "niva": "C",
     "typ": "svängning med fasförskjutning",
     "poang": "(1/3/2)",
-    "t": "<p>En vikt svänger enligt \\(y=0{,}074\\sin(4{,}16t-2{,}42)\\) (meter, sekunder). Räkna i radianer. Mätningen startar vid \\(t=0\\).</p><ol type=\"a\"><li>Var befinner sig vikten när mätningen startar?</li><li>Vilken hastighet har vikten då?</li><li>När når vikten jämviktsläget första gången?</li><li>När når vikten övre vändläget första gången?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(y(0)=0{,}074\\sin(-2{,}42)\\), alltså under jämviktsläget.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-0{,}049\\) m</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v(0)=0{,}074\\cdot4{,}16\\cos(-2{,}42)\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-0{,}23\\) m/s</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>Vikten rör sig nedåt och vänder.</p></li><li><div class=\"facit-berakning\"><p>Nästa nollställe:</p><div class=\"facit-matte\">\\[4{,}16t-2{,}42=0\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}58\\) s</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[4{,}16t-2{,}42=\\dfrac\\pi2\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}96\\) s</p></li></ol></div>",
+    "t": "<p>En vikt svänger enligt \\(y=0{,}052\\sin(3{,}20t-1{,}90)\\) (meter, sekunder). Räkna i radianer. Mätningen startar vid \\(t=0\\).</p><ol type=\"a\"><li>Var befinner sig vikten när mätningen startar?</li><li>Vilken hastighet har vikten när mätningen startar?</li><li>När når vikten jämviktsläget första gången?</li><li>När når vikten övre vändläget första gången?</li></ol>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(t=0\\)</p><div class=\"facit-matte\">\\[y(0)=0{,}052\\sin(-1{,}90)\\approx-0{,}049\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elongationen är −0,049 m. Vikten är alltså under jämviktsläget.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hastigheten är lägets derivata: \\(v(t)=y'(t)\\)</p><div class=\"facit-matte\">\\[v(t)=0{,}052\\cdot3{,}20\\cos(3{,}20t-1{,}90)\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(t=0\\)</p><div class=\"facit-matte\">\\[v(0)=0{,}052\\cdot3{,}20\\cos(-1{,}90)\\approx-0{,}054\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Hastigheten är −0,054 m/s. Vikten är alltså på väg nedåt.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I jämviktsläget är \\(y=0\\)</p><p>Vinkeln \\(3{,}20t-1{,}90\\) är \\(-1{,}90\\) från början och växer. Den når först nollstället 0.</p><div class=\"facit-matte\">\\[\\begin{aligned}&3{,}20t-1{,}90=0\\\\&t=\\frac{1{,}90}{3{,}20}\\approx0{,}59\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vikten når jämviktsläget efter 0,59 s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I det övre vändläget är sinus 1</p><p>Vinkeln \\(3{,}20t-1{,}90\\) är \\(-1{,}90\\) från början och växer. Den når först \\(\\dfrac{\\pi}{2}\\).</p><div class=\"facit-matte\">\\[\\begin{aligned}&3{,}20t-1{,}90=\\frac{\\pi}{2}\\\\&t=\\frac{1{,}90+1{,}571}{3{,}20}\\approx1{,}08\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vikten når det övre vändläget efter 1,1 s.</p></div></div></div>",
+    "kgInstruktion": "Ett negativt värde betyder under jämviktsläget.",
     "id": "2.510",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Fjäderoscillatorn",
     "svarstyp": "flera_delar",
     "rättSvar": [
-      -0.04888300889466085,
-      -0.23111229751869514,
-      0.5817307692307692,
-      0.9593260400949271
+      -0.0492076,
+      -0.0537954,
+      0.59375,
+      1.08462
     ],
     "tolerans": [
-      0.000733,
-      0.0051,
-      0.00873,
-      0.0144
+      0.000738114,
+      0.000806931,
+      0.00890625,
+      0.051
     ],
     "självrättning": true,
     "formaga": [
@@ -8061,24 +8062,24 @@ window.BANK2 = [
       "s"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>En vikt svänger enligt \\(y=0{,}074\\sin(4{,}16t-2{,}42)\\) (meter, sekunder). Räkna i radianer. Mätningen startar vid \\(t=0\\).</p>",
+    "spelIntro": "<p>En vikt svänger enligt \\(y=0{,}052\\sin(3{,}20t-1{,}90)\\) (meter, sekunder). Räkna i radianer. Mätningen startar vid \\(t=0\\).</p>",
     "spelDelar": [
       {
         "etikett": "a",
         "fraga": "Var befinner sig vikten när mätningen startar?",
-        "t": "<p>En vikt svänger enligt \\(y=0{,}074\\sin(4{,}16t-2{,}42)\\) (meter, sekunder). Räkna i radianer. Mätningen startar vid \\(t=0\\).</p><p>Var befinner sig vikten när mätningen startar?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(y(0)=0{,}074\\sin(-2{,}42)\\), alltså under jämviktsläget.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-0{,}049\\) m</p></div>",
-        "ledtrad": "<p>Sätt \\(t=0\\).</p>",
+        "t": "<p>En vikt svänger enligt \\(y=0{,}052\\sin(3{,}20t-1{,}90)\\) (meter, sekunder). Räkna i radianer. Mätningen startar vid \\(t=0\\).</p><p>Var befinner sig vikten när mätningen startar?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(t=0\\)</p><div class=\"facit-matte\">\\[y(0)=0{,}052\\sin(-1{,}90)\\approx-0{,}049\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elongationen är −0,049 m. Vikten är alltså under jämviktsläget.</p></div>",
+        "ledtrad": "<p>Vilken tid gäller när mätningen startar?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
       },
       {
         "etikett": "b",
-        "fraga": "Vilken hastighet har vikten då?",
-        "t": "<p>En vikt svänger enligt \\(y=0{,}074\\sin(4{,}16t-2{,}42)\\) (meter, sekunder). Räkna i radianer. Mätningen startar vid \\(t=0\\).</p><p>Vilken hastighet har vikten då?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v(0)=0{,}074\\cdot4{,}16\\cos(-2{,}42)\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-0{,}23\\) m/s</p></div>",
-        "ledtrad": "<p>Derivera.</p>",
+        "fraga": "Vilken hastighet har vikten när mätningen startar?",
+        "t": "<p>En vikt svänger enligt \\(y=0{,}052\\sin(3{,}20t-1{,}90)\\) (meter, sekunder). Räkna i radianer. Mätningen startar vid \\(t=0\\).</p><p>Vilken hastighet har vikten när mätningen startar?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hastigheten är lägets derivata: \\(v(t)=y'(t)\\)</p><div class=\"facit-matte\">\\[v(t)=0{,}052\\cdot3{,}20\\cos(3{,}20t-1{,}90)\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(t=0\\)</p><div class=\"facit-matte\">\\[v(0)=0{,}052\\cdot3{,}20\\cos(-1{,}90)\\approx-0{,}054\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Hastigheten är −0,054 m/s. Vikten är alltså på väg nedåt.</p></div>",
+        "ledtrad": "<p>Hur får du hastigheten ur funktionen för läget?</p>",
         "niva": "C",
         "poang": "(0/1/0)",
         "traningsniva": 2
@@ -8086,9 +8087,9 @@ window.BANK2 = [
       {
         "etikett": "c",
         "fraga": "När når vikten jämviktsläget första gången?",
-        "t": "<p>En vikt svänger enligt \\(y=0{,}074\\sin(4{,}16t-2{,}42)\\) (meter, sekunder). Räkna i radianer. Mätningen startar vid \\(t=0\\).</p><p>När når vikten jämviktsläget första gången?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vikten rör sig nedåt och vänder.</p></li><li><div class=\"facit-berakning\"><p>Nästa nollställe:</p><div class=\"facit-matte\">\\[4{,}16t-2{,}42=0\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}58\\) s</p></div>",
-        "ledtrad": "<p>Lös \\(\\sin(4{,}16t-2{,}42)=0\\) för första \\(t>0\\).</p>",
+        "t": "<p>En vikt svänger enligt \\(y=0{,}052\\sin(3{,}20t-1{,}90)\\) (meter, sekunder). Räkna i radianer. Mätningen startar vid \\(t=0\\).</p><p>När når vikten jämviktsläget första gången?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I jämviktsläget är \\(y=0\\)</p><p>Vinkeln \\(3{,}20t-1{,}90\\) är \\(-1{,}90\\) från början och växer. Den når först nollstället 0.</p><div class=\"facit-matte\">\\[\\begin{aligned}&3{,}20t-1{,}90=0\\\\&t=\\frac{1{,}90}{3{,}20}\\approx0{,}59\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vikten når jämviktsläget efter 0,59 s.</p></div>",
+        "ledtrad": "<p>Vilken elongation har vikten i jämviktsläget? Vilken vinkel når funktionen då först?</p>",
         "niva": "C",
         "poang": "(0/1/1)",
         "traningsniva": 3
@@ -8096,15 +8097,15 @@ window.BANK2 = [
       {
         "etikett": "d",
         "fraga": "När når vikten övre vändläget första gången?",
-        "t": "<p>En vikt svänger enligt \\(y=0{,}074\\sin(4{,}16t-2{,}42)\\) (meter, sekunder). Räkna i radianer. Mätningen startar vid \\(t=0\\).</p><p>När når vikten övre vändläget första gången?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[4{,}16t-2{,}42=\\dfrac\\pi2\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}96\\) s</p></div>",
-        "ledtrad": "<p>Övre vändläget: \\(\\sin=1\\).</p>",
+        "t": "<p>En vikt svänger enligt \\(y=0{,}052\\sin(3{,}20t-1{,}90)\\) (meter, sekunder). Räkna i radianer. Mätningen startar vid \\(t=0\\).</p><p>När når vikten övre vändläget första gången?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I det övre vändläget är sinus 1</p><p>Vinkeln \\(3{,}20t-1{,}90\\) är \\(-1{,}90\\) från början och växer. Den når först \\(\\dfrac{\\pi}{2}\\).</p><div class=\"facit-matte\">\\[\\begin{aligned}&3{,}20t-1{,}90=\\frac{\\pi}{2}\\\\&t=\\frac{1{,}90+1{,}571}{3{,}20}\\approx1{,}08\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vikten når det övre vändläget efter 1,1 s.</p></div>",
+        "ledtrad": "<p>Vilket värde har sinus i det övre vändläget? Vilken vinkel når funktionen då först?</p>",
         "niva": "C",
         "poang": "(0/1/1)",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Räkna i radianer.</p>",
+    "ledtrad": "<p>Vilken tid gäller när mätningen startar? Vilket värde har vinkeln i jämviktsläget och i det övre vändläget?</p>",
     "traningsniva": 3,
     "familjNyckel": "svangningar__fjaderoscillatorn"
   },
@@ -8114,22 +8115,22 @@ window.BANK2 = [
     "niva": "E",
     "typ": "vikt framför linjal",
     "poang": "(3/0/0)",
-    "t": "<p>En vikt i en fjäder rör sig mellan markeringarna 10 cm och 60 cm på en linjal och gör 10 hela svängningar på 33 s.</p><ol type=\"a\"><li>Bestäm perioden.</li><li>Bestäm amplituden.</li><li>Bestäm viktens största fart.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[T=\\dfrac{33}{10}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}3\\) s</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(A=\\dfrac{60-10}{2}\\) cm.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}25\\) m</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v_{max}=A\\omega=0{,}25\\cdot\\dfrac{2\\pi}{3{,}3}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}48\\) m/s</p></li></ol></div>",
+    "t": "<p>En vikt i en fjäder rör sig mellan markeringarna 12 cm och 48 cm på en linjal och gör 15 hela svängningar på 24 s.</p><ol type=\"a\"><li>Bestäm perioden.</li><li>Bestäm amplituden.</li><li>Bestäm viktens största fart.</li></ol>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Perioden är tiden för en hel svängning</p><div class=\"facit-matte\">\\[T=\\frac{24}{15}=1{,}6\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perioden är 1,6 s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Amplituden är halva avståndet mellan vändlägena</p><div class=\"facit-matte\">\\[A=\\frac{48-12}{2}=18\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Amplituden är 0,18 m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Amplituden är halva avståndet mellan vändlägena</p><div class=\"facit-matte\">\\[A=\\frac{48-12}{2}=18\\ \\mathrm{cm}\\]</div></li><li><p class=\"facit-rubrik\">Vinkelfrekvens: \\(\\omega=\\dfrac{2\\pi}{T}\\)</p><p>Perioden är \\(\\dfrac{24}{15}=1{,}6\\) s.</p><div class=\"facit-matte\">\\[\\omega=\\frac{2\\pi}{1{,}6}\\approx3{,}93\\ \\mathrm{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Största farten: \\(v_\\text{max}=A\\omega\\)</p><div class=\"facit-matte\">\\[v_\\text{max}=0{,}18\\cdot3{,}93\\approx0{,}71\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Viktens största fart är cirka 0,71 m/s.</p></div></div></div>",
     "id": "2.511",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Amplitud, period, fart och acceleration",
     "svarstyp": "flera_delar",
     "rättSvar": [
-      3.3,
-      0.25,
-      0.47599888690754444
+      1.6,
+      0.18,
+      0.706858
     ],
     "tolerans": [
       0.051,
       0.0051,
-      0.00714
+      0.0106029
     ],
     "självrättning": true,
     "formaga": [
@@ -8152,14 +8153,14 @@ window.BANK2 = [
       "m/s"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>En vikt i en fjäder rör sig mellan markeringarna 10 cm och 60 cm på en linjal och gör 10 hela svängningar på 33 s.</p>",
+    "spelIntro": "<p>En vikt i en fjäder rör sig mellan markeringarna 12 cm och 48 cm på en linjal och gör 15 hela svängningar på 24 s.</p>",
     "spelDelar": [
       {
         "etikett": "a",
         "fraga": "Bestäm perioden.",
-        "t": "<p>En vikt i en fjäder rör sig mellan markeringarna 10 cm och 60 cm på en linjal och gör 10 hela svängningar på 33 s.</p><p>Bestäm perioden.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[T=\\dfrac{33}{10}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}3\\) s</p></div>",
-        "ledtrad": "<p>Tid delat med antal svängningar.</p>",
+        "t": "<p>En vikt i en fjäder rör sig mellan markeringarna 12 cm och 48 cm på en linjal och gör 15 hela svängningar på 24 s.</p><p>Bestäm perioden.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Perioden är tiden för en hel svängning</p><div class=\"facit-matte\">\\[T=\\frac{24}{15}=1{,}6\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perioden är 1,6 s.</p></div>",
+        "ledtrad": "<p>Hur lång tid tar en enda svängning?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
@@ -8167,9 +8168,9 @@ window.BANK2 = [
       {
         "etikett": "b",
         "fraga": "Bestäm amplituden.",
-        "t": "<p>En vikt i en fjäder rör sig mellan markeringarna 10 cm och 60 cm på en linjal och gör 10 hela svängningar på 33 s.</p><p>Bestäm amplituden.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(A=\\dfrac{60-10}{2}\\) cm.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}25\\) m</p></div>",
-        "ledtrad": "<p>Halva avståndet mellan vändlägena.</p>",
+        "t": "<p>En vikt i en fjäder rör sig mellan markeringarna 12 cm och 48 cm på en linjal och gör 15 hela svängningar på 24 s.</p><p>Bestäm amplituden.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Amplituden är halva avståndet mellan vändlägena</p><div class=\"facit-matte\">\\[A=\\frac{48-12}{2}=18\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Amplituden är 0,18 m.</p></div>",
+        "ledtrad": "<p>Hur långt är det mellan vändlägena? Var ligger jämviktsläget?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
@@ -8177,15 +8178,15 @@ window.BANK2 = [
       {
         "etikett": "c",
         "fraga": "Bestäm viktens största fart.",
-        "t": "<p>En vikt i en fjäder rör sig mellan markeringarna 10 cm och 60 cm på en linjal och gör 10 hela svängningar på 33 s.</p><p>Bestäm viktens största fart.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v_{max}=A\\omega=0{,}25\\cdot\\dfrac{2\\pi}{3{,}3}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}48\\) m/s</p></div>",
-        "ledtrad": "<p>\\(v_{max}=A\\omega\\).</p>",
+        "t": "<p>En vikt i en fjäder rör sig mellan markeringarna 12 cm och 48 cm på en linjal och gör 15 hela svängningar på 24 s.</p><p>Bestäm viktens största fart.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Amplituden är halva avståndet mellan vändlägena</p><div class=\"facit-matte\">\\[A=\\frac{48-12}{2}=18\\ \\mathrm{cm}\\]</div></li><li><p class=\"facit-rubrik\">Vinkelfrekvens: \\(\\omega=\\dfrac{2\\pi}{T}\\)</p><p>Perioden är \\(\\dfrac{24}{15}=1{,}6\\) s.</p><div class=\"facit-matte\">\\[\\omega=\\frac{2\\pi}{1{,}6}\\approx3{,}93\\ \\mathrm{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Största farten: \\(v_\\text{max}=A\\omega\\)</p><div class=\"facit-matte\">\\[v_\\text{max}=0{,}18\\cdot3{,}93\\approx0{,}71\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Viktens största fart är cirka 0,71 m/s.</p></div>",
+        "ledtrad": "<p>Vilket samband finns mellan största farten, amplituden och perioden?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>\\(v_{max}=A\\omega\\).</p>",
+    "ledtrad": "<p>Hur lång tid tar en svängning? Var är jämviktsläget?</p>",
     "traningsniva": 2,
     "familjNyckel": "svangningar__amplitud_period_fart_och_acceleration"
   },
@@ -8221,20 +8222,20 @@ window.BANK2 = [
     "niva": "E",
     "typ": "svängande hustak vid jordbävning",
     "poang": "(2/0/0)",
-    "t": "<p>Taket på ett höghus svänger med frekvensen 1,2 Hz och amplituden 30 cm.</p><ol type=\"a\"><li>Bestäm takets största fart.</li><li>Bestäm takets största acceleration.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v_{max}=2\\pi\\cdot1{,}2\\cdot0{,}30\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}3\\) m/s</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[a_{max}=(2\\pi\\cdot1{,}2)^2\\cdot0{,}30\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(17\\) m/s²</p></li></ol></div>",
+    "t": "<p>Taket på ett höghus svänger i sidled med frekvensen 0,20 Hz och amplituden 15 cm.</p><ol type=\"a\"><li>Bestäm takets största fart.</li><li>Bestäm takets största acceleration.</li></ol>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelfrekvens: \\(\\omega=2\\pi f\\)</p><div class=\"facit-matte\">\\[\\omega=2\\pi\\cdot0{,}20\\approx1{,}26\\ \\mathrm{rad/s}\\]</div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största farten: \\(v_\\text{max}=A\\omega\\)</p><div class=\"facit-matte\">\\[v_\\text{max}=0{,}15\\cdot1{,}26\\approx0{,}19\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Takets största fart är cirka 0,19 m/s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största accelerationen: \\(a_\\text{max}=A\\omega^2\\)</p><div class=\"facit-matte\">\\[a_\\text{max}=0{,}15\\cdot1{,}26^2\\approx0{,}24\\ \\mathrm{m/s^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Takets största acceleration är cirka 0,24 m/s².</p></div></div></div>",
     "id": "2.513",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Amplitud, period, fart och acceleration",
     "svarstyp": "flera_delar",
     "rättSvar": [
-      2.261946710584651,
-      17.05467640508241
+      0.188496,
+      0.236871
     ],
     "tolerans": [
-      0.051,
-      0.51
+      0.0051,
+      0.0051
     ],
     "självrättning": true,
     "formaga": [
@@ -8254,14 +8255,14 @@ window.BANK2 = [
       "m/s²"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Taket på ett höghus svänger med frekvensen 1,2 Hz och amplituden 30 cm.</p>",
+    "spelIntro": "<p>Taket på ett höghus svänger i sidled med frekvensen 0,20 Hz och amplituden 15 cm.</p>",
     "spelDelar": [
       {
         "etikett": "a",
         "fraga": "Bestäm takets största fart.",
-        "t": "<p>Taket på ett höghus svänger med frekvensen 1,2 Hz och amplituden 30 cm.</p><p>Bestäm takets största fart.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v_{max}=2\\pi\\cdot1{,}2\\cdot0{,}30\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}3\\) m/s</p></div>",
-        "ledtrad": "<p>\\(v_{max}=A\\omega\\).</p>",
+        "t": "<p>Taket på ett höghus svänger i sidled med frekvensen 0,20 Hz och amplituden 15 cm.</p><p>Bestäm takets största fart.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelfrekvens: \\(\\omega=2\\pi f\\)</p><div class=\"facit-matte\">\\[\\omega=2\\pi\\cdot0{,}20\\approx1{,}26\\ \\mathrm{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Största farten: \\(v_\\text{max}=A\\omega\\)</p><div class=\"facit-matte\">\\[v_\\text{max}=0{,}15\\cdot1{,}26\\approx0{,}19\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Takets största fart är cirka 0,19 m/s.</p></div>",
+        "ledtrad": "<p>Vilken vinkelfrekvens har svängningen? Vilken enhet ska amplituden ha?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
@@ -8269,15 +8270,15 @@ window.BANK2 = [
       {
         "etikett": "b",
         "fraga": "Bestäm takets största acceleration.",
-        "t": "<p>Taket på ett höghus svänger med frekvensen 1,2 Hz och amplituden 30 cm.</p><p>Bestäm takets största acceleration.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[a_{max}=(2\\pi\\cdot1{,}2)^2\\cdot0{,}30\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(17\\) m/s²</p></div>",
-        "ledtrad": "<p>\\(a_{max}=A\\omega^2\\).</p>",
+        "t": "<p>Taket på ett höghus svänger i sidled med frekvensen 0,20 Hz och amplituden 15 cm.</p><p>Bestäm takets största acceleration.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelfrekvens: \\(\\omega=2\\pi f\\)</p><div class=\"facit-matte\">\\[\\omega=2\\pi\\cdot0{,}20\\approx1{,}26\\ \\mathrm{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Största accelerationen: \\(a_\\text{max}=A\\omega^2\\)</p><div class=\"facit-matte\">\\[a_\\text{max}=0{,}15\\cdot1{,}26^2\\approx0{,}24\\ \\mathrm{m/s^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Takets största acceleration är cirka 0,24 m/s².</p></div>",
+        "ledtrad": "<p>Vilken vinkelfrekvens har svängningen? Hur hör accelerationen ihop med avståndet från jämviktsläget?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
       }
     ],
-    "ledtrad": "<p>\\(\\omega=2\\pi f\\).</p>",
+    "ledtrad": "<p>Vilken vinkelfrekvens har svängningen? Var är farten störst, och var är accelerationen störst?</p>",
     "traningsniva": 1,
     "familjNyckel": "svangningar__amplitud_period_fart_och_acceleration"
   },
@@ -8288,7 +8289,7 @@ window.BANK2 = [
     "typ": "bil på ojämn väg",
     "poang": "(2/1/0)",
     "t": "<p>En bil studsar upp och ned med frekvensen 1,3 Hz. Den största accelerationen är 0,20 m/s².</p><ol type=\"a\"><li>Bestäm amplituden.</li><li>Bestäm största farten.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[A=\\dfrac{a_{max}}{\\omega^2}=\\dfrac{0{,}20}{(2\\pi\\cdot1{,}3)^2}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}0030\\) m</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v_{max}=\\dfrac{a_{max}}{\\omega}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}024\\) m/s</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelfrekvens: \\(\\omega=2\\pi f\\)</p><div class=\"facit-matte\">\\[\\omega=2\\pi\\cdot1{,}3\\approx8{,}17\\ \\mathrm{rad/s}\\]</div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största accelerationen: \\(a_\\text{max}=A\\omega^2\\), lös ut \\(A\\)</p><div class=\"facit-matte\">\\[A=\\frac{0{,}20}{8{,}17^2}\\approx0{,}0030\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Amplituden är cirka 0,0030 m, alltså 3,0 mm.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största accelerationen: \\(a_\\text{max}=v_\\text{max}\\cdot\\omega\\), lös ut \\(v_\\text{max}\\)</p><div class=\"facit-matte\">\\[v_\\text{max}=\\frac{0{,}20}{8{,}17}\\approx0{,}024\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den största farten är cirka 0,024 m/s.</p></div></div></div>",
     "id": "2.514",
     "miniräknare": true,
     "geogebra": false,
@@ -8326,8 +8327,8 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "Bestäm amplituden.",
         "t": "<p>En bil studsar upp och ned med frekvensen 1,3 Hz. Den största accelerationen är 0,20 m/s².</p><p>Bestäm amplituden.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[A=\\dfrac{a_{max}}{\\omega^2}=\\dfrac{0{,}20}{(2\\pi\\cdot1{,}3)^2}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}0030\\) m</p></div>",
-        "ledtrad": "<p>\\(a_{max}=A\\omega^2\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelfrekvens: \\(\\omega=2\\pi f\\)</p><div class=\"facit-matte\">\\[\\omega=2\\pi\\cdot1{,}3\\approx8{,}17\\ \\mathrm{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Största accelerationen: \\(a_\\text{max}=A\\omega^2\\), lös ut \\(A\\)</p><div class=\"facit-matte\">\\[A=\\frac{0{,}20}{8{,}17^2}\\approx0{,}0030\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Amplituden är cirka 0,0030 m, alltså 3,0 mm.</p></div>",
+        "ledtrad": "<p>Vilken vinkelfrekvens har svängningen? Hur hör största accelerationen ihop med amplituden?</p>",
         "niva": "E",
         "poang": "(1/1/0)",
         "traningsniva": 2
@@ -8336,14 +8337,14 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "Bestäm största farten.",
         "t": "<p>En bil studsar upp och ned med frekvensen 1,3 Hz. Den största accelerationen är 0,20 m/s².</p><p>Bestäm största farten.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v_{max}=\\dfrac{a_{max}}{\\omega}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}024\\) m/s</p></div>",
-        "ledtrad": "<p>\\(v_{max}=A\\omega\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelfrekvens: \\(\\omega=2\\pi f\\)</p><div class=\"facit-matte\">\\[\\omega=2\\pi\\cdot1{,}3\\approx8{,}17\\ \\mathrm{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Största accelerationen: \\(a_\\text{max}=v_\\text{max}\\cdot\\omega\\), lös ut \\(v_\\text{max}\\)</p><div class=\"facit-matte\">\\[v_\\text{max}=\\frac{0{,}20}{8{,}17}\\approx0{,}024\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den största farten är cirka 0,024 m/s.</p></div>",
+        "ledtrad": "<p>Vilket samband finns mellan största farten och största accelerationen?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>\\(\\omega=2\\pi f\\).</p>",
+    "ledtrad": "<p>Vilken vinkelfrekvens har svängningen? Hur hör största accelerationen ihop med amplituden?</p>",
     "traningsniva": 2,
     "familjNyckel": "svangningar__amplitud_period_fart_och_acceleration"
   },
@@ -8472,7 +8473,7 @@ window.BANK2 = [
     "typ": "tid till vändläget",
     "poang": "(1/1/0)",
     "t": "<p>En vikt med massan 0,235 kg svänger i en fjäder med fjäderkonstanten 305 N/m. Den startar i jämviktsläget med rörelse uppåt.</p><ol type=\"a\"><li>Bestäm vinkelhastigheten.</li><li>När når vikten övre vändläget första gången?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\omega=\\sqrt{\\dfrac{305}{0{,}235}}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(36{,}0\\) rad/s</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>En fjärdedels period:</p><div class=\"facit-matte\">\\[t=\\dfrac{\\pi}{2\\omega}\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}0436\\) s</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelhastighet i en fjäder: \\(\\omega=\\sqrt{\\dfrac{k}{m}}\\)</p><div class=\"facit-matte\">\\[\\omega=\\sqrt{\\frac{305}{0{,}235}}\\approx36{,}0\\ \\mathrm{rad/s}\\]</div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><p class=\"facit-svar\"><strong>Svar:</strong> Vinkelhastigheten är 36,0 rad/s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Perioden: \\(T=\\dfrac{2\\pi}{\\omega}\\)</p><div class=\"facit-matte\">\\[T=\\frac{2\\pi}{36{,}0}\\approx0{,}1745\\ \\mathrm{s}\\]</div></li><li><p class=\"facit-rubrik\">Från jämviktsläget till vändläget är det en fjärdedels period</p><div class=\"facit-matte\">\\[\\frac{T}{4}=\\frac{0{,}1745}{4}\\approx0{,}0436\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vikten når det övre vändläget efter 0,0436 s.</p></div></div></div>",
     "id": "2.518",
     "miniräknare": true,
     "geogebra": false,
@@ -8510,8 +8511,8 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "Bestäm vinkelhastigheten.",
         "t": "<p>En vikt med massan 0,235 kg svänger i en fjäder med fjäderkonstanten 305 N/m. Den startar i jämviktsläget med rörelse uppåt.</p><p>Bestäm vinkelhastigheten.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\omega=\\sqrt{\\dfrac{305}{0{,}235}}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(36{,}0\\) rad/s</p></div>",
-        "ledtrad": "<p>\\(\\omega=\\sqrt{\\dfrac km}\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelhastighet i en fjäder: \\(\\omega=\\sqrt{\\dfrac{k}{m}}\\)</p><div class=\"facit-matte\">\\[\\omega=\\sqrt{\\frac{305}{0{,}235}}\\approx36{,}0\\ \\mathrm{rad/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vinkelhastigheten är 36,0 rad/s.</p></div>",
+        "ledtrad": "<p>Vilka två storheter bestämmer vinkelhastigheten?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
@@ -8520,14 +8521,14 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "När når vikten övre vändläget första gången?",
         "t": "<p>En vikt med massan 0,235 kg svänger i en fjäder med fjäderkonstanten 305 N/m. Den startar i jämviktsläget med rörelse uppåt.</p>\\(\\omega=36{,}0\\) rad/s.<p>När når vikten övre vändläget första gången?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>En fjärdedels period:</p><div class=\"facit-matte\">\\[t=\\dfrac{\\pi}{2\\omega}\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}0436\\) s</p></div>",
-        "ledtrad": "<p>Hur stor del av en period?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelhastighet i en fjäder: \\(\\omega=\\sqrt{\\dfrac{k}{m}}\\)</p><div class=\"facit-matte\">\\[\\omega=\\sqrt{\\frac{305}{0{,}235}}\\approx36{,}0\\ \\mathrm{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Perioden: \\(T=\\dfrac{2\\pi}{\\omega}\\)</p><div class=\"facit-matte\">\\[T=\\frac{2\\pi}{36{,}0}\\approx0{,}1745\\ \\mathrm{s}\\]</div></li><li><p class=\"facit-rubrik\">Från jämviktsläget till vändläget är det en fjärdedels period</p><div class=\"facit-matte\">\\[\\frac{T}{4}=\\frac{0{,}1745}{4}\\approx0{,}0436\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vikten når det övre vändläget efter 0,0436 s.</p></div>",
+        "ledtrad": "<p>Hur stor del av en period är det från jämviktsläget till det övre vändläget?</p>",
         "niva": "C",
         "poang": "(0/1/0)",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>Amplituden påverkar inte tiderna.</p>",
+    "ledtrad": "<p>Vilka storheter bestämmer hur snabbt vikten svänger? Hur stor del av en svängning är det till det övre vändläget?</p>",
     "traningsniva": 2,
     "familjNyckel": "svangningar__fjaderoscillatorn"
   },
@@ -8537,20 +8538,20 @@ window.BANK2 = [
     "niva": "C",
     "typ": "tid mellan två lägen",
     "poang": "(0/2/0)",
-    "t": "<p>En vikt svänger med perioden 0,900 s och amplituden 0,320 m. Vid \\(t=0\\) är den i jämviktsläget på väg uppåt.</p><ol type=\"a\"><li>Hur lång tid tar det från \\(y=0\\) till \\(y=0{,}160\\) m?</li><li>Hur lång tid tar det från \\(y=0{,}160\\) m till \\(y=0{,}320\\) m?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\sin\\omega t=0{,}5\\iff\\omega t=\\dfrac\\pi6\\), alltså \\(t=\\dfrac{T}{12}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}0750\\) s</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\dfrac T4-\\dfrac{T}{12}=\\dfrac T6\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}150\\) s</p></li></ol></div>",
+    "t": "<p>En vikt svänger med perioden 1,20 s och amplituden 0,240 m. Vid \\(t=0\\) är den i jämviktsläget på väg uppåt.</p><ol type=\"a\"><li>Hur lång tid tar det från \\(y=0\\) till \\(y=0{,}120\\) m?</li><li>Hur lång tid tar det från \\(y=0{,}120\\) m till \\(y=0{,}240\\) m?</li></ol>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Svängningen startar i jämviktsläget: \\(y=A\\sin\\omega t\\)</p><p>Vinkelfrekvensen är \\(\\omega=\\dfrac{2\\pi}{1{,}20}\\). Lös ekvationen \\(y=0{,}120\\).</p><div class=\"facit-matte\">\\[\\begin{aligned}&0{,}240\\sin\\omega t=0{,}120\\\\&\\sin\\omega t=0{,}5\\\\&\\omega t=\\frac{\\pi}{6}\\end{aligned}\\]</div><div class=\"facit-matte\">\\[t=\\frac{\\pi}{6}\\cdot\\frac{1{,}20}{2\\pi}=\\frac{1{,}20}{12}=0{,}100\\ \\mathrm{s}\\]</div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><p class=\"facit-svar\"><strong>Svar:</strong> Det tar 0,100 s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vändläget nås efter en fjärdedels period</p><p>Elongationen 0,240 m är amplituden.</p><div class=\"facit-matte\">\\[\\frac{T}{4}=\\frac{1{,}20}{4}=0{,}300\\ \\mathrm{s}\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden mellan tiderna</p><div class=\"facit-matte\">\\[0{,}300-0{,}100=0{,}200\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det tar 0,200 s.</p></div></div></div>",
     "id": "2.519",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Amplitud, period, fart och acceleration",
     "svarstyp": "flera_delar",
     "rättSvar": [
-      0.075,
-      0.15
+      0.1,
+      0.2
     ],
     "tolerans": [
-      0.00112,
-      0.00225
+      0.0015,
+      0.003
     ],
     "självrättning": true,
     "formaga": [
@@ -8571,30 +8572,30 @@ window.BANK2 = [
       "s"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>En vikt svänger med perioden 0,900 s och amplituden 0,320 m. Vid \\(t=0\\) är den i jämviktsläget på väg uppåt.</p>",
+    "spelIntro": "<p>En vikt svänger med perioden 1,20 s och amplituden 0,240 m. Vid \\(t=0\\) är den i jämviktsläget på väg uppåt.</p>",
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "Hur lång tid tar det från \\(y=0\\) till \\(y=0{,}160\\) m?",
-        "t": "<p>En vikt svänger med perioden 0,900 s och amplituden 0,320 m. Vid \\(t=0\\) är den i jämviktsläget på väg uppåt.</p><p>Hur lång tid tar det från \\(y=0\\) till \\(y=0{,}160\\) m?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\sin\\omega t=0{,}5\\iff\\omega t=\\dfrac\\pi6\\), alltså \\(t=\\dfrac{T}{12}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}0750\\) s</p></div>",
-        "ledtrad": "<p>Lös \\(0{,}320\\sin\\omega t=0{,}160\\).</p>",
+        "fraga": "Hur lång tid tar det från \\(y=0\\) till \\(y=0{,}120\\) m?",
+        "t": "<p>En vikt svänger med perioden 1,20 s och amplituden 0,240 m. Vid \\(t=0\\) är den i jämviktsläget på väg uppåt.</p><p>Hur lång tid tar det från \\(y=0\\) till \\(y=0{,}120\\) m?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Svängningen startar i jämviktsläget: \\(y=A\\sin\\omega t\\)</p><p>Vinkelfrekvensen är \\(\\omega=\\dfrac{2\\pi}{1{,}20}\\). Lös ekvationen \\(y=0{,}120\\).</p><div class=\"facit-matte\">\\[\\begin{aligned}&0{,}240\\sin\\omega t=0{,}120\\\\&\\sin\\omega t=0{,}5\\\\&\\omega t=\\frac{\\pi}{6}\\end{aligned}\\]</div><div class=\"facit-matte\">\\[t=\\frac{\\pi}{6}\\cdot\\frac{1{,}20}{2\\pi}=\\frac{1{,}20}{12}=0{,}100\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det tar 0,100 s.</p></div>",
+        "ledtrad": "<p>Vilken funktion beskriver svängningen? Vilken ekvation får du när \\(y=0{,}120\\) m?</p>",
         "niva": "C",
         "poang": "(0/1/0)",
         "traningsniva": 3
       },
       {
         "etikett": "b",
-        "fraga": "Hur lång tid tar det från \\(y=0{,}160\\) m till \\(y=0{,}320\\) m?",
-        "t": "<p>En vikt svänger med perioden 0,900 s och amplituden 0,320 m. Vid \\(t=0\\) är den i jämviktsläget på väg uppåt.</p><p>Hur lång tid tar det från \\(y=0{,}160\\) m till \\(y=0{,}320\\) m?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\dfrac T4-\\dfrac{T}{12}=\\dfrac T6\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}150\\) s</p></div>",
-        "ledtrad": "<p>Vändläget nås efter \\(\\dfrac T4\\).</p>",
+        "fraga": "Hur lång tid tar det från \\(y=0{,}120\\) m till \\(y=0{,}240\\) m?",
+        "t": "<p>En vikt svänger med perioden 1,20 s och amplituden 0,240 m. Vid \\(t=0\\) är den i jämviktsläget på väg uppåt.</p><p>Hur lång tid tar det från \\(y=0{,}120\\) m till \\(y=0{,}240\\) m?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Svängningen startar i jämviktsläget: \\(y=A\\sin\\omega t\\)</p><p>Vinkelfrekvensen är \\(\\omega=\\dfrac{2\\pi}{1{,}20}\\). Lös ekvationen \\(y=0{,}120\\).</p><div class=\"facit-matte\">\\[\\begin{aligned}&0{,}240\\sin\\omega t=0{,}120\\\\&\\sin\\omega t=0{,}5\\\\&\\omega t=\\frac{\\pi}{6}\\end{aligned}\\]</div><div class=\"facit-matte\">\\[t=\\frac{\\pi}{6}\\cdot\\frac{1{,}20}{2\\pi}=\\frac{1{,}20}{12}=0{,}100\\ \\mathrm{s}\\]</div></li><li><p class=\"facit-rubrik\">Vändläget nås efter en fjärdedels period</p><p>Elongationen 0,240 m är amplituden.</p><div class=\"facit-matte\">\\[\\frac{T}{4}=\\frac{1{,}20}{4}=0{,}300\\ \\mathrm{s}\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden mellan tiderna</p><div class=\"facit-matte\">\\[0{,}300-0{,}100=0{,}200\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det tar 0,200 s.</p></div>",
+        "ledtrad": "<p>När passerar vikten 0,120 m, och när når den vändläget?</p>",
         "niva": "C",
         "poang": "(0/1/0)",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Rörelsen är långsammast nära vändlägena.</p>",
+    "ledtrad": "<p>Vilken funktion beskriver en svängning som startar i jämviktsläget? När når vikten vändläget?</p>",
     "traningsniva": 3,
     "familjNyckel": "svangningar__amplitud_period_fart_och_acceleration"
   },
@@ -8630,20 +8631,20 @@ window.BANK2 = [
     "niva": "E",
     "typ": "fjäderkonstant och rörelseenergi",
     "poang": "(2/0/0)",
-    "t": "<p>En vikt med massan 240 g svänger med amplituden 4,5 cm och frekvensen 2,5 Hz.</p><ol type=\"a\"><li>Beräkna fjäderkonstanten.</li><li>Hur stor rörelseenergi har vikten i jämviktsläget?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[k=m\\omega^2=0{,}240(2\\pi\\cdot2{,}5)^2\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(59\\) N/m</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[E_k=\\dfrac{kA^2}{2}=\\dfrac{59\\cdot0{,}045^2}{2}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}060\\) J</p></li></ol></div>",
+    "t": "<p>En vikt med massan 350 g svänger med amplituden 6,0 cm och frekvensen 1,8 Hz.</p><ol type=\"a\"><li>Beräkna fjäderkonstanten.</li><li>Hur stor rörelseenergi har vikten i jämviktsläget?</li></ol>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelfrekvens: \\(\\omega=2\\pi f\\)</p><div class=\"facit-matte\">\\[\\omega=2\\pi\\cdot1{,}8\\approx11{,}31\\ \\mathrm{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Vinkelfrekvens i en fjäder: \\(\\omega=\\sqrt{\\dfrac{k}{m}}\\), lös ut \\(k\\)</p><div class=\"facit-matte\">\\[k=m\\omega^2=0{,}350\\cdot11{,}31^2\\approx44{,}8\\ \\mathrm{N/m}\\]</div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><p class=\"facit-svar\"><strong>Svar:</strong> Fjäderkonstanten är cirka 45 N/m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fjäderenergin i vändläget blir rörelseenergi: \\(E_k=\\dfrac{kA^2}{2}\\)</p><div class=\"facit-matte\">\\[E_k=\\frac{44{,}8\\cdot0{,}060^2}{2}\\approx0{,}081\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Rörelseenergin är cirka 0,081 J.</p></div></div></div>",
     "id": "2.521",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Fjäderoscillatorn",
     "svarstyp": "flera_delar",
     "rättSvar": [
-      59.21762640653615,
-      0.059957846736617845
+      44.7685,
+      0.0805833
     ],
     "tolerans": [
-      0.888,
-      0.000899
+      0.671528,
+      0.00120875
     ],
     "självrättning": true,
     "formaga": [
@@ -8663,14 +8664,14 @@ window.BANK2 = [
       "J"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>En vikt med massan 240 g svänger med amplituden 4,5 cm och frekvensen 2,5 Hz.</p>",
+    "spelIntro": "<p>En vikt med massan 350 g svänger med amplituden 6,0 cm och frekvensen 1,8 Hz.</p>",
     "spelDelar": [
       {
         "etikett": "a",
         "fraga": "Beräkna fjäderkonstanten.",
-        "t": "<p>En vikt med massan 240 g svänger med amplituden 4,5 cm och frekvensen 2,5 Hz.</p><p>Beräkna fjäderkonstanten.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[k=m\\omega^2=0{,}240(2\\pi\\cdot2{,}5)^2\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(59\\) N/m</p></div>",
-        "ledtrad": "<p>\\(\\omega^2=\\dfrac km\\).</p>",
+        "t": "<p>En vikt med massan 350 g svänger med amplituden 6,0 cm och frekvensen 1,8 Hz.</p><p>Beräkna fjäderkonstanten.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelfrekvens: \\(\\omega=2\\pi f\\)</p><div class=\"facit-matte\">\\[\\omega=2\\pi\\cdot1{,}8\\approx11{,}31\\ \\mathrm{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Vinkelfrekvens i en fjäder: \\(\\omega=\\sqrt{\\dfrac{k}{m}}\\), lös ut \\(k\\)</p><div class=\"facit-matte\">\\[k=m\\omega^2=0{,}350\\cdot11{,}31^2\\approx44{,}8\\ \\mathrm{N/m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fjäderkonstanten är cirka 45 N/m.</p></div>",
+        "ledtrad": "<p>Vilken vinkelfrekvens har svängningen? Hur hör den ihop med massan och fjäderkonstanten?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
@@ -8678,15 +8679,15 @@ window.BANK2 = [
       {
         "etikett": "b",
         "fraga": "Hur stor rörelseenergi har vikten i jämviktsläget?",
-        "t": "<p>En vikt med massan 240 g svänger med amplituden 4,5 cm och frekvensen 2,5 Hz.</p>Fjäderkonstanten är 59 N/m.<p>Hur stor rörelseenergi har vikten i jämviktsläget?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[E_k=\\dfrac{kA^2}{2}=\\dfrac{59\\cdot0{,}045^2}{2}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}060\\) J</p></div>",
-        "ledtrad": "<p>All energi är rörelseenergi i jämviktsläget.</p>",
+        "t": "<p>En vikt med massan 350 g svänger med amplituden 6,0 cm och frekvensen 1,8 Hz.</p>Fjäderkonstanten är 59 N/m.<p>Hur stor rörelseenergi har vikten i jämviktsläget?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelfrekvens: \\(\\omega=2\\pi f\\)</p><div class=\"facit-matte\">\\[\\omega=2\\pi\\cdot1{,}8\\approx11{,}31\\ \\mathrm{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Vinkelfrekvens i en fjäder: \\(\\omega=\\sqrt{\\dfrac{k}{m}}\\), lös ut \\(k\\)</p><div class=\"facit-matte\">\\[k=m\\omega^2=0{,}350\\cdot11{,}31^2\\approx44{,}8\\ \\mathrm{N/m}\\]</div></li><li><p class=\"facit-rubrik\">Fjäderenergin i vändläget blir rörelseenergi: \\(E_k=\\dfrac{kA^2}{2}\\)</p><div class=\"facit-matte\">\\[E_k=\\frac{44{,}8\\cdot0{,}060^2}{2}\\approx0{,}081\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Rörelseenergin är cirka 0,081 J.</p></div>",
+        "ledtrad": "<p>I vilket läge är hela energin fjäderenergi? Vad har den blivit i jämviktsläget?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>\\(E=\\dfrac{kA^2}{2}\\).</p>",
+    "ledtrad": "<p>Vilket samband finns mellan frekvens, massa och fjäderkonstant? Vad har fjäderenergin blivit i jämviktsläget?</p>",
     "traningsniva": 2,
     "familjNyckel": "svangningar__fjaderoscillatorn"
   },
@@ -8696,20 +8697,20 @@ window.BANK2 = [
     "niva": "C",
     "typ": "amplitud ur läge och fart",
     "poang": "(0/2/0)",
-    "t": "<p>Ett föremål med massan 2,7 kg hänger i en fjäder med fjäderkonstanten 310 N/m. När det är 0,020 m från jämviktsläget är farten 0,55 m/s.</p><ol type=\"a\"><li>Beräkna amplituden.</li><li>Beräkna största farten.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\dfrac{kA^2}{2}=\\dfrac{ky^2}{2}+\\dfrac{mv^2}{2}\\iff A=\\sqrt{y^2+\\dfrac{mv^2}{k}}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}055\\) m</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v_{max}=A\\omega=A\\sqrt{\\dfrac km}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}59\\) m/s</p></li></ol></div>",
+    "t": "<p>Ett föremål med massan 1,8 kg hänger i en fjäder med fjäderkonstanten 250 N/m. När det är 0,030 m från jämviktsläget är farten 0,64 m/s.</p><ol type=\"a\"><li>Beräkna amplituden.</li><li>Beräkna största farten.</li></ol>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin bevaras: \\(\\dfrac{kA^2}{2}=\\dfrac{ky^2}{2}+\\dfrac{mv^2}{2}\\)</p><div class=\"facit-matte\">\\[A=\\sqrt{y^2+\\frac{mv^2}{k}}\\]</div><div class=\"facit-matte\">\\[A=\\sqrt{0{,}030^2+\\frac{1{,}8\\cdot0{,}64^2}{250}}\\approx0{,}062\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Amplituden är cirka 0,062 m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin bevaras: \\(\\dfrac{mv_\\text{max}^2}{2}=\\dfrac{ky^2}{2}+\\dfrac{mv^2}{2}\\)</p><p>I jämviktsläget är hela energin rörelseenergi.</p><div class=\"facit-matte\">\\[v_\\text{max}=\\sqrt{v^2+\\frac{ky^2}{m}}\\]</div><div class=\"facit-matte\">\\[v_\\text{max}=\\sqrt{0{,}64^2+\\frac{250\\cdot0{,}030^2}{1{,}8}}\\approx0{,}73\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den största farten är cirka 0,73 m/s.</p></div></div></div>",
     "id": "2.522",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Fjäderoscillatorn",
     "svarstyp": "flera_delar",
     "rättSvar": [
-      0.0550879062894465,
-      0.5902761437885882
+      0.0620413,
+      0.731163
     ],
     "tolerans": [
-      0.000826,
-      0.00885
+      0.000930619,
+      0.0109675
     ],
     "självrättning": true,
     "formaga": [
@@ -8730,14 +8731,14 @@ window.BANK2 = [
       "m/s"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Ett föremål med massan 2,7 kg hänger i en fjäder med fjäderkonstanten 310 N/m. När det är 0,020 m från jämviktsläget är farten 0,55 m/s.</p>",
+    "spelIntro": "<p>Ett föremål med massan 1,8 kg hänger i en fjäder med fjäderkonstanten 250 N/m. När det är 0,030 m från jämviktsläget är farten 0,64 m/s.</p>",
     "spelDelar": [
       {
         "etikett": "a",
         "fraga": "Beräkna amplituden.",
-        "t": "<p>Ett föremål med massan 2,7 kg hänger i en fjäder med fjäderkonstanten 310 N/m. När det är 0,020 m från jämviktsläget är farten 0,55 m/s.</p><p>Beräkna amplituden.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\dfrac{kA^2}{2}=\\dfrac{ky^2}{2}+\\dfrac{mv^2}{2}\\iff A=\\sqrt{y^2+\\dfrac{mv^2}{k}}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}055\\) m</p></div>",
-        "ledtrad": "<p>Energiprincipen.</p>",
+        "t": "<p>Ett föremål med massan 1,8 kg hänger i en fjäder med fjäderkonstanten 250 N/m. När det är 0,030 m från jämviktsläget är farten 0,64 m/s.</p><p>Beräkna amplituden.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin bevaras: \\(\\dfrac{kA^2}{2}=\\dfrac{ky^2}{2}+\\dfrac{mv^2}{2}\\)</p><div class=\"facit-matte\">\\[A=\\sqrt{y^2+\\frac{mv^2}{k}}\\]</div><div class=\"facit-matte\">\\[A=\\sqrt{0{,}030^2+\\frac{1{,}8\\cdot0{,}64^2}{250}}\\approx0{,}062\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Amplituden är cirka 0,062 m.</p></div>",
+        "ledtrad": "<p>Vilka två sorters energi har föremålet i det kända läget? Vilken har det i vändläget?</p>",
         "niva": "C",
         "poang": "(0/1/0)",
         "traningsniva": 3
@@ -8745,15 +8746,15 @@ window.BANK2 = [
       {
         "etikett": "b",
         "fraga": "Beräkna största farten.",
-        "t": "<p>Ett föremål med massan 2,7 kg hänger i en fjäder med fjäderkonstanten 310 N/m. När det är 0,020 m från jämviktsläget är farten 0,55 m/s.</p>Amplituden är 5,5 cm.<p>Beräkna största farten.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v_{max}=A\\omega=A\\sqrt{\\dfrac km}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}59\\) m/s</p></div>",
-        "ledtrad": "<p>\\(v_{max}=A\\omega\\).</p>",
+        "t": "<p>Ett föremål med massan 1,8 kg hänger i en fjäder med fjäderkonstanten 250 N/m. När det är 0,030 m från jämviktsläget är farten 0,64 m/s.</p>Amplituden är 5,5 cm.<p>Beräkna största farten.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin bevaras: \\(\\dfrac{mv_\\text{max}^2}{2}=\\dfrac{ky^2}{2}+\\dfrac{mv^2}{2}\\)</p><p>I jämviktsläget är hela energin rörelseenergi.</p><div class=\"facit-matte\">\\[v_\\text{max}=\\sqrt{v^2+\\frac{ky^2}{m}}\\]</div><div class=\"facit-matte\">\\[v_\\text{max}=\\sqrt{0{,}64^2+\\frac{250\\cdot0{,}030^2}{1{,}8}}\\approx0{,}73\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den största farten är cirka 0,73 m/s.</p></div>",
+        "ledtrad": "<p>Vilken sorts energi har föremålet i jämviktsläget? Hur stor är den totala energin?</p>",
         "niva": "C",
         "poang": "(0/1/0)",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>Den totala energin är konstant.</p>",
+    "ledtrad": "<p>Vilka två sorters energi har föremålet i det kända läget? Vad är energin i vändläget och i jämviktsläget?</p>",
     "traningsniva": 3,
     "familjNyckel": "svangningar__fjaderoscillatorn"
   },
@@ -8763,22 +8764,22 @@ window.BANK2 = [
     "niva": "E",
     "typ": "kula som slås till",
     "poang": "(3/1/0)",
-    "t": "<p>En stålkula med massan 885 g hänger stilla i en fjäder med fjäderkonstanten 184 N/m. Den slås till i jämviktsläget så att den får farten 2,26 m/s uppåt.</p><ol type=\"a\"><li>Beräkna perioden.</li><li>Beräkna amplituden.</li><li>Beräkna största accelerationen.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[T=2\\pi\\sqrt{\\dfrac{0{,}885}{184}}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}436\\) s</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[A=\\dfrac{v_{max}}{\\omega}=\\dfrac{2{,}26}{14{,}4}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}157\\) m</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[a_{max}=v_{max}\\omega\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(32{,}6\\) m/s²</p></li></ol></div>",
+    "t": "<p>En stålkula med massan 640 g hänger stilla i en fjäder med fjäderkonstanten 125 N/m. Den slås till i jämviktsläget så att den får farten 1,45 m/s uppåt.</p><ol type=\"a\"><li>Beräkna perioden.</li><li>Beräkna amplituden.</li><li>Beräkna största accelerationen.</li></ol>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Period i en fjäder: \\(T=2\\pi\\sqrt{\\dfrac{m}{k}}\\)</p><div class=\"facit-matte\">\\[T=2\\pi\\sqrt{\\frac{0{,}640}{125}}\\approx0{,}450\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perioden är 0,450 s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelfrekvens i en fjäder: \\(\\omega=\\sqrt{\\dfrac{k}{m}}\\)</p><div class=\"facit-matte\">\\[\\omega=\\sqrt{\\frac{125}{0{,}640}}\\approx13{,}98\\ \\mathrm{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Största farten: \\(v_\\text{max}=A\\omega\\), lös ut \\(A\\)</p><p>Farten är störst i jämviktsläget, så \\(v_\\text{max}=1{,}45\\) m/s.</p><div class=\"facit-matte\">\\[A=\\frac{1{,}45}{13{,}98}\\approx0{,}104\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Amplituden är 0,104 m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelfrekvens i en fjäder: \\(\\omega=\\sqrt{\\dfrac{k}{m}}\\)</p><div class=\"facit-matte\">\\[\\omega=\\sqrt{\\frac{125}{0{,}640}}\\approx13{,}98\\ \\mathrm{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Största accelerationen: \\(a_\\text{max}=A\\omega^2=v_\\text{max}\\cdot\\omega\\)</p><p>Farten är störst i jämviktsläget, så \\(v_\\text{max}=1{,}45\\) m/s.</p><div class=\"facit-matte\">\\[a_\\text{max}=1{,}45\\cdot13{,}98\\approx20{,}3\\ \\mathrm{m/s^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den största accelerationen är 20,3 m/s².</p></div></div></div>",
     "id": "2.523",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Fjäderoscillatorn",
     "svarstyp": "flera_delar",
     "rättSvar": [
-      0.4357552138669859,
-      0.15673686755889282,
-      32.5871001478376
+      0.449588,
+      0.103754,
+      20.2644
     ],
     "tolerans": [
-      0.00654,
-      0.00235,
-      0.489
+      0.00674382,
+      0.0015563,
+      0.303965
     ],
     "självrättning": true,
     "formaga": [
@@ -8801,14 +8802,14 @@ window.BANK2 = [
       "m/s²"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>En stålkula med massan 885 g hänger stilla i en fjäder med fjäderkonstanten 184 N/m. Den slås till i jämviktsläget så att den får farten 2,26 m/s uppåt.</p>",
+    "spelIntro": "<p>En stålkula med massan 640 g hänger stilla i en fjäder med fjäderkonstanten 125 N/m. Den slås till i jämviktsläget så att den får farten 1,45 m/s uppåt.</p>",
     "spelDelar": [
       {
         "etikett": "a",
         "fraga": "Beräkna perioden.",
-        "t": "<p>En stålkula med massan 885 g hänger stilla i en fjäder med fjäderkonstanten 184 N/m. Den slås till i jämviktsläget så att den får farten 2,26 m/s uppåt.</p><p>Beräkna perioden.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[T=2\\pi\\sqrt{\\dfrac{0{,}885}{184}}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}436\\) s</p></div>",
-        "ledtrad": "<p>\\(T=2\\pi\\sqrt{\\dfrac mk}\\).</p>",
+        "t": "<p>En stålkula med massan 640 g hänger stilla i en fjäder med fjäderkonstanten 125 N/m. Den slås till i jämviktsläget så att den får farten 1,45 m/s uppåt.</p><p>Beräkna perioden.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Period i en fjäder: \\(T=2\\pi\\sqrt{\\dfrac{m}{k}}\\)</p><div class=\"facit-matte\">\\[T=2\\pi\\sqrt{\\frac{0{,}640}{125}}\\approx0{,}450\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perioden är 0,450 s.</p></div>",
+        "ledtrad": "<p>Vilka två storheter bestämmer perioden för en kula i en fjäder?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
@@ -8816,9 +8817,9 @@ window.BANK2 = [
       {
         "etikett": "b",
         "fraga": "Beräkna amplituden.",
-        "t": "<p>En stålkula med massan 885 g hänger stilla i en fjäder med fjäderkonstanten 184 N/m. Den slås till i jämviktsläget så att den får farten 2,26 m/s uppåt.</p><p>Beräkna amplituden.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[A=\\dfrac{v_{max}}{\\omega}=\\dfrac{2{,}26}{14{,}4}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}157\\) m</p></div>",
-        "ledtrad": "<p>Farten i jämviktsläget är största farten.</p>",
+        "t": "<p>En stålkula med massan 640 g hänger stilla i en fjäder med fjäderkonstanten 125 N/m. Den slås till i jämviktsläget så att den får farten 1,45 m/s uppåt.</p><p>Beräkna amplituden.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelfrekvens i en fjäder: \\(\\omega=\\sqrt{\\dfrac{k}{m}}\\)</p><div class=\"facit-matte\">\\[\\omega=\\sqrt{\\frac{125}{0{,}640}}\\approx13{,}98\\ \\mathrm{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Största farten: \\(v_\\text{max}=A\\omega\\), lös ut \\(A\\)</p><p>Farten är störst i jämviktsläget, så \\(v_\\text{max}=1{,}45\\) m/s.</p><div class=\"facit-matte\">\\[A=\\frac{1{,}45}{13{,}98}\\approx0{,}104\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Amplituden är 0,104 m.</p></div>",
+        "ledtrad": "<p>Var i svängningen är farten störst? Hur hör den ihop med amplituden?</p>",
         "niva": "E",
         "poang": "(1/1/0)",
         "traningsniva": 2
@@ -8826,15 +8827,15 @@ window.BANK2 = [
       {
         "etikett": "c",
         "fraga": "Beräkna största accelerationen.",
-        "t": "<p>En stålkula med massan 885 g hänger stilla i en fjäder med fjäderkonstanten 184 N/m. Den slås till i jämviktsläget så att den får farten 2,26 m/s uppåt.</p><p>Beräkna största accelerationen.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[a_{max}=v_{max}\\omega\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(32{,}6\\) m/s²</p></div>",
-        "ledtrad": "<p>\\(a_{max}=A\\omega^2\\).</p>",
+        "t": "<p>En stålkula med massan 640 g hänger stilla i en fjäder med fjäderkonstanten 125 N/m. Den slås till i jämviktsläget så att den får farten 1,45 m/s uppåt.</p><p>Beräkna största accelerationen.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelfrekvens i en fjäder: \\(\\omega=\\sqrt{\\dfrac{k}{m}}\\)</p><div class=\"facit-matte\">\\[\\omega=\\sqrt{\\frac{125}{0{,}640}}\\approx13{,}98\\ \\mathrm{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Största accelerationen: \\(a_\\text{max}=A\\omega^2=v_\\text{max}\\cdot\\omega\\)</p><p>Farten är störst i jämviktsläget, så \\(v_\\text{max}=1{,}45\\) m/s.</p><div class=\"facit-matte\">\\[a_\\text{max}=1{,}45\\cdot13{,}98\\approx20{,}3\\ \\mathrm{m/s^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den största accelerationen är 20,3 m/s².</p></div>",
+        "ledtrad": "<p>Vilket samband finns mellan största farten och största accelerationen?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>\\(\\omega=\\sqrt{\\dfrac km}\\).</p>",
+    "ledtrad": "<p>Var i svängningen är farten 1,45 m/s? Hur hör den ihop med amplituden och accelerationen?</p>",
     "traningsniva": 2,
     "familjNyckel": "svangningar__fjaderoscillatorn"
   },
@@ -8844,20 +8845,20 @@ window.BANK2 = [
     "niva": "E",
     "typ": "kolv i motor",
     "poang": "(2/0/0)",
-    "t": "<p>En kolv i en motor svänger upp och ned med 3 600 varv/min och amplituden 5,00 cm.</p><ol type=\"a\"><li>Bestäm kolvens största fart.</li><li>Bestäm kolvens största acceleration.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(f=60{,}0\\) Hz.</p></li><li><div class=\"facit-matte\">\\[v_{max}=2\\pi\\cdot60{,}0\\cdot0{,}0500\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(18{,}8\\) m/s</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[a_{max}=(2\\pi\\cdot60{,}0)^2\\cdot0{,}0500\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7\\,106\\) m/s²</p></li></ol></div>",
+    "t": "<p>En kolv i en motor svänger upp och ned med 2 400 varv/min och amplituden 4,00 cm.</p><ol type=\"a\"><li>Bestäm kolvens största fart.</li><li>Bestäm kolvens största acceleration.</li></ol>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Frekvensen är antalet varv per sekund</p><div class=\"facit-matte\">\\[f=\\frac{2\\,400}{60}=40\\ \\mathrm{Hz}\\]</div></li><li><p class=\"facit-rubrik\">Vinkelfrekvens: \\(\\omega=2\\pi f\\)</p><div class=\"facit-matte\">\\[\\omega=2\\pi\\cdot40\\approx251{,}3\\ \\mathrm{rad/s}\\]</div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största farten: \\(v_\\text{max}=A\\omega\\)</p><div class=\"facit-matte\">\\[v_\\text{max}=0{,}0400\\cdot251{,}3\\approx10{,}1\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kolvens största fart är 10,1 m/s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största accelerationen: \\(a_\\text{max}=A\\omega^2\\)</p><div class=\"facit-matte\">\\[a_\\text{max}=0{,}0400\\cdot251{,}3^2\\approx2\\,530\\ \\mathrm{m/s^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kolvens största acceleration är 2 530 m/s².</p></div></div></div>",
     "id": "2.524",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Amplitud, period, fart och acceleration",
     "svarstyp": "flera_delar",
     "rättSvar": [
-      18.84955592153876,
-      7106.115168784337
+      10.0531,
+      2526.62
     ],
     "tolerans": [
-      0.283,
-      107.0
+      0.150796,
+      37.8993
     ],
     "självrättning": true,
     "formaga": [
@@ -8877,14 +8878,14 @@ window.BANK2 = [
       "m/s²"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>En kolv i en motor svänger upp och ned med 3 600 varv/min och amplituden 5,00 cm.</p>",
+    "spelIntro": "<p>En kolv i en motor svänger upp och ned med 2 400 varv/min och amplituden 4,00 cm.</p>",
     "spelDelar": [
       {
         "etikett": "a",
         "fraga": "Bestäm kolvens största fart.",
-        "t": "<p>En kolv i en motor svänger upp och ned med 3 600 varv/min och amplituden 5,00 cm.</p><p>Bestäm kolvens största fart.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(f=60{,}0\\) Hz.</p></li><li><div class=\"facit-matte\">\\[v_{max}=2\\pi\\cdot60{,}0\\cdot0{,}0500\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(18{,}8\\) m/s</p></div>",
-        "ledtrad": "<p>Omvandla varvtalet till frekvens.</p>",
+        "t": "<p>En kolv i en motor svänger upp och ned med 2 400 varv/min och amplituden 4,00 cm.</p><p>Bestäm kolvens största fart.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Frekvensen är antalet varv per sekund</p><div class=\"facit-matte\">\\[f=\\frac{2\\,400}{60}=40\\ \\mathrm{Hz}\\]</div></li><li><p class=\"facit-rubrik\">Vinkelfrekvens: \\(\\omega=2\\pi f\\)</p><div class=\"facit-matte\">\\[\\omega=2\\pi\\cdot40\\approx251{,}3\\ \\mathrm{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Största farten: \\(v_\\text{max}=A\\omega\\)</p><div class=\"facit-matte\">\\[v_\\text{max}=0{,}0400\\cdot251{,}3\\approx10{,}1\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kolvens största fart är 10,1 m/s.</p></div>",
+        "ledtrad": "<p>Hur många varv gör motorn på en sekund? Vilken vinkelfrekvens ger det?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
@@ -8892,15 +8893,15 @@ window.BANK2 = [
       {
         "etikett": "b",
         "fraga": "Bestäm kolvens största acceleration.",
-        "t": "<p>En kolv i en motor svänger upp och ned med 3 600 varv/min och amplituden 5,00 cm.</p><p>Bestäm kolvens största acceleration.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[a_{max}=(2\\pi\\cdot60{,}0)^2\\cdot0{,}0500\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7\\,106\\) m/s²</p></div>",
-        "ledtrad": "<p>\\(a_{max}=A\\omega^2\\).</p>",
+        "t": "<p>En kolv i en motor svänger upp och ned med 2 400 varv/min och amplituden 4,00 cm.</p><p>Bestäm kolvens största acceleration.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Frekvensen är antalet varv per sekund</p><div class=\"facit-matte\">\\[f=\\frac{2\\,400}{60}=40\\ \\mathrm{Hz}\\]</div></li><li><p class=\"facit-rubrik\">Vinkelfrekvens: \\(\\omega=2\\pi f\\)</p><div class=\"facit-matte\">\\[\\omega=2\\pi\\cdot40\\approx251{,}3\\ \\mathrm{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Största accelerationen: \\(a_\\text{max}=A\\omega^2\\)</p><div class=\"facit-matte\">\\[a_\\text{max}=0{,}0400\\cdot251{,}3^2\\approx2\\,530\\ \\mathrm{m/s^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kolvens största acceleration är 2 530 m/s².</p></div>",
+        "ledtrad": "<p>Hur många varv gör motorn på en sekund? Hur hör accelerationen ihop med avståndet från jämviktsläget?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>\\(\\omega=2\\pi f\\).</p>",
+    "ledtrad": "<p>Hur många varv gör motorn på en sekund? Vilken vinkelfrekvens ger det?</p>",
     "traningsniva": 2,
     "familjNyckel": "svangningar__amplitud_period_fart_och_acceleration"
   },
@@ -8911,7 +8912,7 @@ window.BANK2 = [
     "typ": "skaktest av radio",
     "poang": "(3/0/0)",
     "t": "<p>En radio med massan 5,24 kg skakas med frekvensen 120 Hz och den största accelerationen 98,2 m/s².</p><ol type=\"a\"><li>Bestäm amplituden.</li><li>Bestäm radions största fart.</li><li>Bestäm den största kraften på radion.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[A=\\dfrac{98{,}2}{(2\\pi\\cdot120)^2}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}000173\\) m</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v_{max}=\\dfrac{a_{max}}{\\omega}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}130\\) m/s</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[F=ma_{max}=5{,}24\\cdot98{,}2\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(515\\) N</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelfrekvens: \\(\\omega=2\\pi f\\)</p><div class=\"facit-matte\">\\[\\omega=2\\pi\\cdot120\\approx754{,}0\\ \\mathrm{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Största accelerationen: \\(a_\\text{max}=A\\omega^2\\), lös ut \\(A\\)</p><div class=\"facit-matte\">\\[A=\\frac{98{,}2}{754{,}0^2}\\approx0{,}000173\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Amplituden är 0,000173 m, alltså 0,173 mm.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelfrekvens: \\(\\omega=2\\pi f\\)</p><div class=\"facit-matte\">\\[\\omega=2\\pi\\cdot120\\approx754{,}0\\ \\mathrm{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Största accelerationen: \\(a_\\text{max}=v_\\text{max}\\cdot\\omega\\), lös ut \\(v_\\text{max}\\)</p><div class=\"facit-matte\">\\[v_\\text{max}=\\frac{98{,}2}{754{,}0}\\approx0{,}130\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Radions största fart är 0,130 m/s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons andra lag: \\(F=ma\\)</p><div class=\"facit-matte\">\\[F=5{,}24\\cdot98{,}2\\approx515\\ \\mathrm{N}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den största kraften är 515 N.</p></div></div></div>",
     "id": "2.525",
     "miniräknare": true,
     "geogebra": false,
@@ -8954,8 +8955,8 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "Bestäm amplituden.",
         "t": "<p>En radio med massan 5,24 kg skakas med frekvensen 120 Hz och den största accelerationen 98,2 m/s².</p><p>Bestäm amplituden.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[A=\\dfrac{98{,}2}{(2\\pi\\cdot120)^2}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}000173\\) m</p></div>",
-        "ledtrad": "<p>\\(a_{max}=A\\omega^2\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelfrekvens: \\(\\omega=2\\pi f\\)</p><div class=\"facit-matte\">\\[\\omega=2\\pi\\cdot120\\approx754{,}0\\ \\mathrm{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Största accelerationen: \\(a_\\text{max}=A\\omega^2\\), lös ut \\(A\\)</p><div class=\"facit-matte\">\\[A=\\frac{98{,}2}{754{,}0^2}\\approx0{,}000173\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Amplituden är 0,000173 m, alltså 0,173 mm.</p></div>",
+        "ledtrad": "<p>Vilken vinkelfrekvens har svängningen? Hur hör största accelerationen ihop med amplituden?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
@@ -8964,8 +8965,8 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "Bestäm radions största fart.",
         "t": "<p>En radio med massan 5,24 kg skakas med frekvensen 120 Hz och den största accelerationen 98,2 m/s².</p><p>Bestäm radions största fart.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v_{max}=\\dfrac{a_{max}}{\\omega}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}130\\) m/s</p></div>",
-        "ledtrad": "<p>\\(v_{max}=A\\omega\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelfrekvens: \\(\\omega=2\\pi f\\)</p><div class=\"facit-matte\">\\[\\omega=2\\pi\\cdot120\\approx754{,}0\\ \\mathrm{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Största accelerationen: \\(a_\\text{max}=v_\\text{max}\\cdot\\omega\\), lös ut \\(v_\\text{max}\\)</p><div class=\"facit-matte\">\\[v_\\text{max}=\\frac{98{,}2}{754{,}0}\\approx0{,}130\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Radions största fart är 0,130 m/s.</p></div>",
+        "ledtrad": "<p>Vilket samband finns mellan största farten och största accelerationen?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
@@ -8974,14 +8975,14 @@ window.BANK2 = [
         "etikett": "c",
         "fraga": "Bestäm den största kraften på radion.",
         "t": "<p>En radio med massan 5,24 kg skakas med frekvensen 120 Hz och den största accelerationen 98,2 m/s².</p><p>Bestäm den största kraften på radion.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[F=ma_{max}=5{,}24\\cdot98{,}2\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(515\\) N</p></div>",
-        "ledtrad": "<p>Newtons andra lag.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons andra lag: \\(F=ma\\)</p><div class=\"facit-matte\">\\[F=5{,}24\\cdot98{,}2\\approx515\\ \\mathrm{N}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den största kraften är 515 N.</p></div>",
+        "ledtrad": "<p>Vilken lag ger kraften när accelerationen är känd?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
       }
     ],
-    "ledtrad": "<p>\\(\\omega=2\\pi f\\).</p>",
+    "ledtrad": "<p>Vilken vinkelfrekvens har svängningen? Hur hör största accelerationen ihop med amplitud, fart och kraft?</p>",
     "traningsniva": 2,
     "familjNyckel": "svangningar__amplitud_period_fart_och_acceleration"
   },
@@ -8992,7 +8993,7 @@ window.BANK2 = [
     "typ": "bananer i fjädervåg",
     "poang": "(0/1/0)",
     "t": "<p>En bananklase hänger i en fjädervåg med fjäderkonstanten 16 N/m och svänger med amplituden 20,0 cm och största farten 40 cm/s. Hur mycket väger bananerna?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\omega=\\dfrac{0{,}40}{0{,}200}=2{,}0\\) rad/s.</p></li><li><div class=\"facit-matte\">\\[m=\\dfrac{k}{\\omega^2}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4{,}0\\) kg</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största farten: \\(v_\\text{max}=A\\omega\\), lös ut \\(\\omega\\)</p><div class=\"facit-matte\">\\[\\omega=\\frac{40}{20{,}0}=2{,}0\\ \\mathrm{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Vinkelfrekvens i en fjäder: \\(\\omega=\\sqrt{\\dfrac{k}{m}}\\), lös ut \\(m\\)</p><div class=\"facit-matte\">\\[m=\\frac{k}{\\omega^2}=\\frac{16}{2{,}0^2}=4{,}0\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bananerna väger 4,0 kg.</p></div>",
     "id": "2.526",
     "miniräknare": true,
     "geogebra": false,
@@ -9006,7 +9007,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Bestäm \\(\\omega\\) först.</p>",
+    "ledtrad": "<p>Vilken vinkelfrekvens får du ur farten och amplituden? Hur hör den ihop med massan?</p>",
     "traningsniva": 3,
     "svarEnhet": "kg",
     "familjNyckel": "svangningar__fjaderoscillatorn"
@@ -9018,7 +9019,7 @@ window.BANK2 = [
     "typ": "fågelns vingslag",
     "poang": "(0/1/0)",
     "t": "<p>En liten fågels vingar svänger harmoniskt med amplituden 5,0 cm och största accelerationen 12 m/s². Hur många vingslag gör fågeln per minut?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\omega=\\sqrt{\\dfrac{12}{0{,}050}}\\approx15{,}5\\) rad/s, \\(f\\approx2{,}47\\) Hz.</p></li><li><p>Per minut: \\(60f\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(148\\) </p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största accelerationen: \\(a_\\text{max}=A\\omega^2\\), lös ut \\(\\omega\\)</p><p>Amplituden är 5,0 cm = 0,050 m.</p><div class=\"facit-matte\">\\[\\omega=\\sqrt{\\frac{12}{0{,}050}}\\approx15{,}49\\ \\mathrm{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Vinkelfrekvens: \\(\\omega=2\\pi f\\), lös ut \\(f\\)</p><div class=\"facit-matte\">\\[f=\\frac{15{,}49}{2\\pi}\\approx2{,}465\\ \\mathrm{Hz}\\]</div></li><li><p class=\"facit-rubrik\">Vingslag på en minut</p><div class=\"facit-matte\">\\[60\\cdot2{,}465\\approx148\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fågeln gör cirka 150 vingslag per minut.</p></div>",
     "id": "2.527",
     "miniräknare": true,
     "geogebra": false,
@@ -9032,7 +9033,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>\\(a_{max}=A\\omega^2\\).</p>",
+    "ledtrad": "<p>Vilken vinkelfrekvens får du ur accelerationen och amplituden? Hur många svängningar blir det på en minut?</p>",
     "traningsniva": 3,
     "familjNyckel": "svangningar__amplitud_period_fart_och_acceleration"
   },
@@ -9043,7 +9044,7 @@ window.BANK2 = [
     "typ": "vikt släpps från ospänd fjäder",
     "poang": "(0/3/0)",
     "t": "<p>En vikt med massan 250 g fästs i en hängande ospänd fjäder och släpps. Fjädern förlängs 20 cm innan vikten når nedre vändläget.</p><ol type=\"a\"><li>Bestäm amplituden.</li><li>Bestäm fjäderkonstanten.</li><li>Bestäm frekvensen.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><p>Vikten svänger mellan 0 och 20 cm, så jämviktsläget ligger vid 10 cm.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}10\\) m</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>I jämviktsläget:</p><div class=\"facit-matte\">\\[k\\cdot0{,}10=0{,}250\\cdot9{,}82\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(25\\) N/m</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[f=\\dfrac1{2\\pi}\\sqrt{\\dfrac{24{,}6}{0{,}250}}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}6\\) Hz</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Startläget är det övre vändläget</p><p>Vikten är stilla när den släpps. Avståndet mellan vändlägena är 20 cm, och amplituden är hälften.</p><div class=\"facit-matte\">\\[A=\\frac{20}{2}=10\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Amplituden är 0,10 m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämviktsläget ligger mitt emellan vändlägena</p><p>Fjädern är då förlängd \\(\\dfrac{20}{2}=10\\) cm = 0,10 m.</p></li><li><p class=\"facit-rubrik\">I jämviktsläget är krafterna lika stora: \\(kx=mg\\)</p><div class=\"facit-matte\">\\[k=\\frac{0{,}250\\cdot9{,}82}{0{,}10}\\approx24{,}6\\ \\mathrm{N/m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fjäderkonstanten är cirka 25 N/m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I jämviktsläget är krafterna lika stora: \\(kx=mg\\)</p><p>Jämviktsläget ligger mitt emellan vändlägena. Fjädern är då förlängd 0,10 m.</p><div class=\"facit-matte\">\\[k=\\frac{0{,}250\\cdot9{,}82}{0{,}10}\\approx24{,}6\\ \\mathrm{N/m}\\]</div></li><li><p class=\"facit-rubrik\">Period i en fjäder: \\(T=2\\pi\\sqrt{\\dfrac{m}{k}}\\)</p><div class=\"facit-matte\">\\[T=2\\pi\\sqrt{\\frac{0{,}250}{24{,}6}}\\approx0{,}633\\ \\mathrm{s}\\]</div></li><li><p class=\"facit-rubrik\">Frekvens: \\(f=\\dfrac{1}{T}\\)</p><div class=\"facit-matte\">\\[f=\\frac{1}{0{,}633}\\approx1{,}6\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Frekvensen är cirka 1,6 Hz.</p></div></div></div>",
     "id": "2.528",
     "miniräknare": true,
     "geogebra": false,
@@ -9087,8 +9088,8 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "Bestäm amplituden.",
         "t": "<p>En vikt med massan 250 g fästs i en hängande ospänd fjäder och släpps. Fjädern förlängs 20 cm innan vikten når nedre vändläget.</p><p>Bestäm amplituden.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vikten svänger mellan 0 och 20 cm, så jämviktsläget ligger vid 10 cm.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}10\\) m</p></div>",
-        "ledtrad": "<p>Var ligger jämviktsläget?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Startläget är det övre vändläget</p><p>Vikten är stilla när den släpps. Avståndet mellan vändlägena är 20 cm, och amplituden är hälften.</p><div class=\"facit-matte\">\\[A=\\frac{20}{2}=10\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Amplituden är 0,10 m.</p></div>",
+        "ledtrad": "<p>Vilken fart har vikten i startläget? Var ligger jämviktsläget?</p>",
         "niva": "C",
         "poang": "(0/1/0)",
         "traningsniva": 3
@@ -9097,8 +9098,8 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "Bestäm fjäderkonstanten.",
         "t": "<p>En vikt med massan 250 g fästs i en hängande ospänd fjäder och släpps. Fjädern förlängs 20 cm innan vikten når nedre vändläget.</p>Jämviktsläget ligger 10 cm under startläget.<p>Bestäm fjäderkonstanten.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>I jämviktsläget:</p><div class=\"facit-matte\">\\[k\\cdot0{,}10=0{,}250\\cdot9{,}82\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(25\\) N/m</p></div>",
-        "ledtrad": "<p>I jämviktsläget är fjäderkraften lika med tyngden.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämviktsläget ligger mitt emellan vändlägena</p><p>Fjädern är då förlängd \\(\\dfrac{20}{2}=10\\) cm = 0,10 m.</p></li><li><p class=\"facit-rubrik\">I jämviktsläget är krafterna lika stora: \\(kx=mg\\)</p><div class=\"facit-matte\">\\[k=\\frac{0{,}250\\cdot9{,}82}{0{,}10}\\approx24{,}6\\ \\mathrm{N/m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fjäderkonstanten är cirka 25 N/m.</p></div>",
+        "ledtrad": "<p>Hur mycket är fjädern förlängd i jämviktsläget? Vad vet du om krafterna där?</p>",
         "niva": "C",
         "poang": "(0/1/0)",
         "traningsniva": 3
@@ -9107,14 +9108,14 @@ window.BANK2 = [
         "etikett": "c",
         "fraga": "Bestäm frekvensen.",
         "t": "<p>En vikt med massan 250 g fästs i en hängande ospänd fjäder och släpps. Fjädern förlängs 20 cm innan vikten når nedre vändläget.</p>Fjäderkonstanten är 24,6 N/m.<p>Bestäm frekvensen.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[f=\\dfrac1{2\\pi}\\sqrt{\\dfrac{24{,}6}{0{,}250}}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}6\\) Hz</p></div>",
-        "ledtrad": "<p>\\(\\omega=\\sqrt{\\dfrac km}\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I jämviktsläget är krafterna lika stora: \\(kx=mg\\)</p><p>Jämviktsläget ligger mitt emellan vändlägena. Fjädern är då förlängd 0,10 m.</p><div class=\"facit-matte\">\\[k=\\frac{0{,}250\\cdot9{,}82}{0{,}10}\\approx24{,}6\\ \\mathrm{N/m}\\]</div></li><li><p class=\"facit-rubrik\">Period i en fjäder: \\(T=2\\pi\\sqrt{\\dfrac{m}{k}}\\)</p><div class=\"facit-matte\">\\[T=2\\pi\\sqrt{\\frac{0{,}250}{24{,}6}}\\approx0{,}633\\ \\mathrm{s}\\]</div></li><li><p class=\"facit-rubrik\">Frekvens: \\(f=\\dfrac{1}{T}\\)</p><div class=\"facit-matte\">\\[f=\\frac{1}{0{,}633}\\approx1{,}6\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Frekvensen är cirka 1,6 Hz.</p></div>",
+        "ledtrad": "<p>Vilken fjäderkonstant har fjädern? Hur hör den ihop med perioden?</p>",
         "niva": "C",
         "poang": "(0/1/0)",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>Startläget och nedre vändläget ligger symmetriskt kring jämviktsläget.</p>",
+    "ledtrad": "<p>Vilken fart har vikten i startläget och i det nedre vändläget? Var ligger jämviktsläget?</p>",
     "traningsniva": 3,
     "familjNyckel": "svangningar__fjaderoscillatorn"
   },
@@ -9125,7 +9126,7 @@ window.BANK2 = [
     "typ": "hjärtats svängning",
     "poang": "(2/0/0)",
     "t": "<p>Ett hjärta slår 66 slag per minut med amplituden ungefär 3,0 mm.</p><ol type=\"a\"><li>Beräkna största farten.</li><li>Beräkna största accelerationen.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(f=1{,}1\\) Hz.</p></li><li><div class=\"facit-matte\">\\[v_{max}=2\\pi\\cdot1{,}1\\cdot0{,}0030\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}021\\) m/s</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[a_{max}=(2\\pi\\cdot1{,}1)^2\\cdot0{,}0030\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}14\\) m/s²</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Frekvensen är antalet slag per sekund</p><div class=\"facit-matte\">\\[f=\\frac{66}{60}=1{,}1\\ \\mathrm{Hz}\\]</div></li><li><p class=\"facit-rubrik\">Vinkelfrekvens: \\(\\omega=2\\pi f\\)</p><div class=\"facit-matte\">\\[\\omega=2\\pi\\cdot1{,}1\\approx6{,}91\\ \\mathrm{rad/s}\\]</div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största farten: \\(v_\\text{max}=A\\omega\\)</p><div class=\"facit-matte\">\\[v_\\text{max}=0{,}0030\\cdot6{,}91\\approx0{,}021\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den största farten är cirka 0,021 m/s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största accelerationen: \\(a_\\text{max}=A\\omega^2\\)</p><div class=\"facit-matte\">\\[a_\\text{max}=0{,}0030\\cdot6{,}91^2\\approx0{,}143\\ \\mathrm{m/s^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den största accelerationen är cirka 0,14 m/s².</p></div></div></div>",
     "id": "2.529",
     "miniräknare": true,
     "geogebra": false,
@@ -9163,8 +9164,8 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "Beräkna största farten.",
         "t": "<p>Ett hjärta slår 66 slag per minut med amplituden ungefär 3,0 mm.</p><p>Beräkna största farten.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(f=1{,}1\\) Hz.</p></li><li><div class=\"facit-matte\">\\[v_{max}=2\\pi\\cdot1{,}1\\cdot0{,}0030\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}021\\) m/s</p></div>",
-        "ledtrad": "<p>Omvandla till frekvens.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Frekvensen är antalet slag per sekund</p><div class=\"facit-matte\">\\[f=\\frac{66}{60}=1{,}1\\ \\mathrm{Hz}\\]</div></li><li><p class=\"facit-rubrik\">Vinkelfrekvens: \\(\\omega=2\\pi f\\)</p><div class=\"facit-matte\">\\[\\omega=2\\pi\\cdot1{,}1\\approx6{,}91\\ \\mathrm{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Största farten: \\(v_\\text{max}=A\\omega\\)</p><div class=\"facit-matte\">\\[v_\\text{max}=0{,}0030\\cdot6{,}91\\approx0{,}021\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den största farten är cirka 0,021 m/s.</p></div>",
+        "ledtrad": "<p>Hur många slag gör hjärtat på en sekund? Vilken enhet ska amplituden ha?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
@@ -9173,14 +9174,14 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "Beräkna största accelerationen.",
         "t": "<p>Ett hjärta slår 66 slag per minut med amplituden ungefär 3,0 mm.</p><p>Beräkna största accelerationen.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[a_{max}=(2\\pi\\cdot1{,}1)^2\\cdot0{,}0030\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}14\\) m/s²</p></div>",
-        "ledtrad": "<p>\\(a_{max}=A\\omega^2\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Frekvensen är antalet slag per sekund</p><div class=\"facit-matte\">\\[f=\\frac{66}{60}=1{,}1\\ \\mathrm{Hz}\\]</div></li><li><p class=\"facit-rubrik\">Vinkelfrekvens: \\(\\omega=2\\pi f\\)</p><div class=\"facit-matte\">\\[\\omega=2\\pi\\cdot1{,}1\\approx6{,}91\\ \\mathrm{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Största accelerationen: \\(a_\\text{max}=A\\omega^2\\)</p><div class=\"facit-matte\">\\[a_\\text{max}=0{,}0030\\cdot6{,}91^2\\approx0{,}143\\ \\mathrm{m/s^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den största accelerationen är cirka 0,14 m/s².</p></div>",
+        "ledtrad": "<p>Hur många slag gör hjärtat på en sekund? Hur hör accelerationen ihop med avståndet från jämviktsläget?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>\\(\\omega=2\\pi f\\).</p>",
+    "ledtrad": "<p>Hur många slag gör hjärtat på en sekund? Vilken vinkelfrekvens ger det?</p>",
     "traningsniva": 2,
     "familjNyckel": "svangningar__amplitud_period_fart_och_acceleration"
   },
@@ -9191,7 +9192,7 @@ window.BANK2 = [
     "typ": "frekvens ur utskjuten kloss",
     "poang": "(0/1/1)",
     "t": "<p>En horisontell fjäder trycks ihop 0,0620 m och skjuter iväg en kloss med farten 1,50 m/s på ett friktionsfritt bord. Om klossen i stället fästs i fjädern svänger den. Vilken frekvens får den?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\dfrac{kx^2}{2}=\\dfrac{mv^2}{2}\\iff\\sqrt{\\dfrac km}=\\dfrac vx=\\dfrac{1{,}50}{0{,}0620}\\].</div></li><li><div class=\"facit-matte\">\\[f=\\dfrac{\\omega}{2\\pi}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}85\\) Hz</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fjäderenergin blir rörelseenergi: \\(\\dfrac{kx^2}{2}=\\dfrac{mv^2}{2}\\)</p><div class=\"facit-matte\">\\[\\sqrt{\\frac{k}{m}}=\\frac{v}{x}\\]</div></li><li><p class=\"facit-rubrik\">Vinkelfrekvens i en fjäder: \\(\\omega=\\sqrt{\\dfrac{k}{m}}\\)</p><div class=\"facit-matte\">\\[\\omega=\\frac{1{,}50}{0{,}0620}\\approx24{,}19\\ \\mathrm{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Frekvens: \\(f=\\dfrac{\\omega}{2\\pi}\\)</p><div class=\"facit-matte\">\\[f=\\frac{24{,}19}{2\\pi}\\approx3{,}85\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Frekvensen är 3,85 Hz.</p></div>",
     "id": "2.530",
     "miniräknare": true,
     "geogebra": false,
@@ -9204,7 +9205,7 @@ window.BANK2 = [
       "problemlösning"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>\\(\\omega=\\sqrt{\\dfrac km}\\) kan bestämmas utan att känna till \\(k\\) och \\(m\\) var för sig.</p>",
+    "ledtrad": "<p>Vilken kvot får du ur energisambandet när klossen skjuts iväg? Var finns den kvoten i formeln för svängningen?</p>",
     "traningsniva": 4,
     "svarEnhet": "Hz",
     "familjNyckel": "svangningar__fjaderoscillatorn"
@@ -9216,7 +9217,7 @@ window.BANK2 = [
     "typ": "fjäderkonstant ur två lägen",
     "poang": "(0/1/1)",
     "t": "<p>En kula med massan 0,60 kg svänger i en fjäder. Vid elongationen −0,12 m är farten 5,70 m/s och vid −0,23 m är farten 4,80 m/s. Bestäm fjäderkonstanten.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\dfrac{ky_1^2}{2}+\\dfrac{mv_1^2}{2}=\\dfrac{ky_2^2}{2}+\\dfrac{mv_2^2}{2}\\iff k=\\dfrac{m(v_1^2-v_2^2)}{y_2^2-y_1^2}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(147\\) N/m</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin är lika stor i båda lägena: \\(E=\\dfrac{ky^2}{2}+\\dfrac{mv^2}{2}\\)</p><p>Multiplicera ekvationen med 2.</p><div class=\"facit-matte\">\\[\\begin{aligned}&k\\cdot0{,}12^2+0{,}60\\cdot5{,}70^2=k\\cdot0{,}23^2+0{,}60\\cdot4{,}80^2\\\\&0{,}0144k+19{,}494=0{,}0529k+13{,}824\\\\&5{,}67=0{,}0385k\\\\&k\\approx147\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fjäderkonstanten är cirka 150 N/m.</p></div>",
     "id": "2.531",
     "miniräknare": true,
     "geogebra": false,
@@ -9229,7 +9230,7 @@ window.BANK2 = [
       "problemlösning"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Den totala energin är densamma i båda lägena.</p>",
+    "ledtrad": "<p>Vad är lika stort i de två lägena? Vilken ekvation får du?</p>",
     "traningsniva": 4,
     "svarEnhet": "N/m",
     "familjNyckel": "svangningar__fjaderoscillatorn"
@@ -9241,7 +9242,7 @@ window.BANK2 = [
     "typ": "högtalarmembran",
     "poang": "(1/2/0)",
     "t": "<p>Ett högtalarmembran med massan 50,0 g svänger med frekvensen 2,0 kHz och amplituden 0,18 mm.</p><ol type=\"a\"><li>Vilken är den största kraften på membranet?</li><li>Hur stor mekanisk energi har membranet?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[F=mA\\omega^2=0{,}0500\\cdot0{,}18\\cdot10^{-3}(2\\pi\\cdot2\\,000)^2\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1\\,421\\) N</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[E=\\dfrac{m(A\\omega)^2}{2}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}13\\) J</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelfrekvens: \\(\\omega=2\\pi f\\)</p><div class=\"facit-matte\">\\[\\omega=2\\pi\\cdot2\\,000\\approx12\\,570\\ \\mathrm{rad/s}\\]</div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största accelerationen: \\(a_\\text{max}=A\\omega^2\\)</p><p>Amplituden är 0,18 mm = 0,00018 m.</p><div class=\"facit-matte\">\\[a_\\text{max}=0{,}00018\\cdot12\\,570^2\\approx28\\,440\\ \\mathrm{m/s^2}\\]</div></li><li><p class=\"facit-rubrik\">Newtons andra lag: \\(F=ma\\)</p><div class=\"facit-matte\">\\[F=0{,}0500\\cdot28\\,440\\approx1\\,420\\ \\mathrm{N}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den största kraften är cirka 1 400 N.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största farten: \\(v_\\text{max}=A\\omega\\)</p><p>Amplituden är 0,18 mm = 0,00018 m.</p><div class=\"facit-matte\">\\[v_\\text{max}=0{,}00018\\cdot12\\,570\\approx2{,}26\\ \\mathrm{m/s}\\]</div></li><li><p class=\"facit-rubrik\">I jämviktsläget är hela energin rörelseenergi: \\(E=\\dfrac{mv_\\text{max}^2}{2}\\)</p><div class=\"facit-matte\">\\[E=\\frac{0{,}0500\\cdot2{,}26^2}{2}\\approx0{,}13\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den mekaniska energin är cirka 0,13 J.</p></div></div></div>",
     "id": "2.532",
     "miniräknare": true,
     "geogebra": false,
@@ -9279,8 +9280,8 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "Vilken är den största kraften på membranet?",
         "t": "<p>Ett högtalarmembran med massan 50,0 g svänger med frekvensen 2,0 kHz och amplituden 0,18 mm.</p><p>Vilken är den största kraften på membranet?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[F=mA\\omega^2=0{,}0500\\cdot0{,}18\\cdot10^{-3}(2\\pi\\cdot2\\,000)^2\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1\\,421\\) N</p></div>",
-        "ledtrad": "<p>\\(F=ma_{max}\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelfrekvens: \\(\\omega=2\\pi f\\)</p><div class=\"facit-matte\">\\[\\omega=2\\pi\\cdot2\\,000\\approx12\\,570\\ \\mathrm{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Största accelerationen: \\(a_\\text{max}=A\\omega^2\\)</p><p>Amplituden är 0,18 mm = 0,00018 m.</p><div class=\"facit-matte\">\\[a_\\text{max}=0{,}00018\\cdot12\\,570^2\\approx28\\,440\\ \\mathrm{m/s^2}\\]</div></li><li><p class=\"facit-rubrik\">Newtons andra lag: \\(F=ma\\)</p><div class=\"facit-matte\">\\[F=0{,}0500\\cdot28\\,440\\approx1\\,420\\ \\mathrm{N}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den största kraften är cirka 1 400 N.</p></div>",
+        "ledtrad": "<p>Vilken är membranets största acceleration? Vilken lag ger kraften?</p>",
         "niva": "E",
         "poang": "(1/1/0)",
         "traningsniva": 2
@@ -9289,14 +9290,14 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "Hur stor mekanisk energi har membranet?",
         "t": "<p>Ett högtalarmembran med massan 50,0 g svänger med frekvensen 2,0 kHz och amplituden 0,18 mm.</p><p>Hur stor mekanisk energi har membranet?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[E=\\dfrac{m(A\\omega)^2}{2}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}13\\) J</p></div>",
-        "ledtrad": "<p>Totala energin är största rörelseenergin.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelfrekvens: \\(\\omega=2\\pi f\\)</p><div class=\"facit-matte\">\\[\\omega=2\\pi\\cdot2\\,000\\approx12\\,570\\ \\mathrm{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Största farten: \\(v_\\text{max}=A\\omega\\)</p><p>Amplituden är 0,18 mm = 0,00018 m.</p><div class=\"facit-matte\">\\[v_\\text{max}=0{,}00018\\cdot12\\,570\\approx2{,}26\\ \\mathrm{m/s}\\]</div></li><li><p class=\"facit-rubrik\">I jämviktsläget är hela energin rörelseenergi: \\(E=\\dfrac{mv_\\text{max}^2}{2}\\)</p><div class=\"facit-matte\">\\[E=\\frac{0{,}0500\\cdot2{,}26^2}{2}\\approx0{,}13\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den mekaniska energin är cirka 0,13 J.</p></div>",
+        "ledtrad": "<p>I vilket läge är hela energin rörelseenergi? Hur stor är farten där?</p>",
         "niva": "C",
         "poang": "(0/1/0)",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>\\(\\omega=2\\pi f\\).</p>",
+    "ledtrad": "<p>Vilken vinkelfrekvens har svängningen? I vilket läge är kraften störst, och i vilket är farten störst?</p>",
     "traningsniva": 2,
     "familjNyckel": "svangningar__amplitud_period_fart_och_acceleration"
   },
@@ -9307,7 +9308,7 @@ window.BANK2 = [
     "typ": "energi ur läge och fart",
     "poang": "(3/1/0)",
     "t": "<p>En leksak med massan 150 g svänger i en fjäder med fjäderkonstanten 300 N/m. Den har farten 0,300 m/s vid elongationen 0,0120 m.</p><ol type=\"a\"><li>Bestäm den totala energin.</li><li>Bestäm amplituden.</li><li>Bestäm största farten.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[E=\\dfrac{300\\cdot0{,}0120^2}{2}+\\dfrac{0{,}150\\cdot0{,}300^2}{2}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}0284\\) J</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[A=\\sqrt{\\dfrac{2E}{k}}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}0137\\) m</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v_{max}=\\sqrt{\\dfrac{2E}{m}}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}615\\) m/s</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den totala energin: \\(E=\\dfrac{ky^2}{2}+\\dfrac{mv^2}{2}\\)</p><div class=\"facit-matte\">\\[E=\\frac{300\\cdot0{,}0120^2}{2}+\\frac{0{,}150\\cdot0{,}300^2}{2}=0{,}02835\\ \\mathrm{J}\\]</div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><p class=\"facit-svar\"><strong>Svar:</strong> Den totala energin är 0,0284 J.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I vändläget är hela energin fjäderenergi: \\(E=\\dfrac{kA^2}{2}\\)</p><div class=\"facit-matte\">\\[A=\\sqrt{\\frac{2E}{k}}\\]</div><div class=\"facit-matte\">\\[A=\\sqrt{\\frac{2\\cdot0{,}02835}{300}}\\approx0{,}0137\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Amplituden är 0,0137 m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I jämviktsläget är hela energin rörelseenergi: \\(E=\\dfrac{mv_\\text{max}^2}{2}\\)</p><div class=\"facit-matte\">\\[v_\\text{max}=\\sqrt{\\frac{2E}{m}}\\]</div><div class=\"facit-matte\">\\[v_\\text{max}=\\sqrt{\\frac{2\\cdot0{,}02835}{0{,}150}}\\approx0{,}615\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den största farten är 0,615 m/s.</p></div></div></div>",
     "id": "2.533",
     "miniräknare": true,
     "geogebra": false,
@@ -9350,8 +9351,8 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "Bestäm den totala energin.",
         "t": "<p>En leksak med massan 150 g svänger i en fjäder med fjäderkonstanten 300 N/m. Den har farten 0,300 m/s vid elongationen 0,0120 m.</p><p>Bestäm den totala energin.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[E=\\dfrac{300\\cdot0{,}0120^2}{2}+\\dfrac{0{,}150\\cdot0{,}300^2}{2}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}0284\\) J</p></div>",
-        "ledtrad": "<p>Summa av fjäderenergi och rörelseenergi.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den totala energin: \\(E=\\dfrac{ky^2}{2}+\\dfrac{mv^2}{2}\\)</p><div class=\"facit-matte\">\\[E=\\frac{300\\cdot0{,}0120^2}{2}+\\frac{0{,}150\\cdot0{,}300^2}{2}=0{,}02835\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den totala energin är 0,0284 J.</p></div>",
+        "ledtrad": "<p>Vilka två sorters energi har leksaken i det kända läget?</p>",
         "niva": "E",
         "poang": "(1/1/0)",
         "traningsniva": 2
@@ -9360,8 +9361,8 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "Bestäm amplituden.",
         "t": "<p>En leksak med massan 150 g svänger i en fjäder med fjäderkonstanten 300 N/m. Den har farten 0,300 m/s vid elongationen 0,0120 m.</p>Den totala energin är 28,4 mJ.<p>Bestäm amplituden.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[A=\\sqrt{\\dfrac{2E}{k}}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}0137\\) m</p></div>",
-        "ledtrad": "<p>\\(E=\\dfrac{kA^2}2\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den totala energin: \\(E=\\dfrac{ky^2}{2}+\\dfrac{mv^2}{2}\\)</p><div class=\"facit-matte\">\\[E=\\frac{300\\cdot0{,}0120^2}{2}+\\frac{0{,}150\\cdot0{,}300^2}{2}=0{,}02835\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">I vändläget är hela energin fjäderenergi: \\(E=\\dfrac{kA^2}{2}\\)</p><div class=\"facit-matte\">\\[A=\\sqrt{\\frac{2E}{k}}\\]</div><div class=\"facit-matte\">\\[A=\\sqrt{\\frac{2\\cdot0{,}02835}{300}}\\approx0{,}0137\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Amplituden är 0,0137 m.</p></div>",
+        "ledtrad": "<p>Hur stor är den totala energin? Vilken sorts energi är den i vändläget?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
@@ -9370,14 +9371,14 @@ window.BANK2 = [
         "etikett": "c",
         "fraga": "Bestäm största farten.",
         "t": "<p>En leksak med massan 150 g svänger i en fjäder med fjäderkonstanten 300 N/m. Den har farten 0,300 m/s vid elongationen 0,0120 m.</p>Den totala energin är 28,4 mJ.<p>Bestäm största farten.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v_{max}=\\sqrt{\\dfrac{2E}{m}}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}615\\) m/s</p></div>",
-        "ledtrad": "<p>\\(E=\\dfrac{mv_{max}^2}2\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den totala energin: \\(E=\\dfrac{ky^2}{2}+\\dfrac{mv^2}{2}\\)</p><div class=\"facit-matte\">\\[E=\\frac{300\\cdot0{,}0120^2}{2}+\\frac{0{,}150\\cdot0{,}300^2}{2}=0{,}02835\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">I jämviktsläget är hela energin rörelseenergi: \\(E=\\dfrac{mv_\\text{max}^2}{2}\\)</p><div class=\"facit-matte\">\\[v_\\text{max}=\\sqrt{\\frac{2E}{m}}\\]</div><div class=\"facit-matte\">\\[v_\\text{max}=\\sqrt{\\frac{2\\cdot0{,}02835}{0{,}150}}\\approx0{,}615\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den största farten är 0,615 m/s.</p></div>",
+        "ledtrad": "<p>Hur stor är den totala energin? Vilken sorts energi är den i jämviktsläget?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>Den totala energin är konstant.</p>",
+    "ledtrad": "<p>Vilka två sorters energi har leksaken i det kända läget? Vad är energin i vändläget och i jämviktsläget?</p>",
     "traningsniva": 2,
     "familjNyckel": "svangningar__fjaderoscillatorn"
   },
@@ -9388,7 +9389,7 @@ window.BANK2 = [
     "typ": "elongation vid halva största farten",
     "poang": "(0/1/1)",
     "t": "<p>En partikel svänger harmoniskt med amplituden 3,00 cm. Hur stor är elongationen när farten är hälften av största farten?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v=A\\omega\\sqrt{1-(y/A)^2}=\\dfrac{A\\omega}2\\iff y=A\\dfrac{\\sqrt3}{2}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}0260\\) m</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rörelseenergin är en fjärdedel av den totala energin</p><p>Rörelseenergin är proportionell mot \\(v^2\\), och \\((\\dfrac{1}{2})^2=\\dfrac{1}{4}\\).</p></li><li><p class=\"facit-rubrik\">Resten är fjäderenergi: \\(\\dfrac{ky^2}{2}=\\dfrac{3}{4}\\cdot\\dfrac{kA^2}{2}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&y^2=\\frac{3A^2}{4}\\\\&y=\\frac{\\sqrt{3}\\cdot A}{2}\\end{aligned}\\]</div><div class=\"facit-matte\">\\[y=\\frac{\\sqrt{3}\\cdot3{,}00}{2}\\approx2{,}60\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elongationen är 0,0260 m, alltså 2,60 cm.</p></div>",
     "id": "2.534",
     "miniräknare": true,
     "geogebra": false,
@@ -9401,7 +9402,7 @@ window.BANK2 = [
       "problemlösning"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Använd \\(\\cos^2+\\sin^2=1\\) eller energiprincipen.</p>",
+    "ledtrad": "<p>Hur stor del av energin är rörelseenergi när farten är hälften av den största? Var finns resten?</p>",
     "traningsniva": 4,
     "svarEnhet": "m",
     "familjNyckel": "svangningar__amplitud_period_fart_och_acceleration"
@@ -9413,7 +9414,7 @@ window.BANK2 = [
     "typ": "amplitud ur ögonblicksbild",
     "poang": "(0/2/0)",
     "t": "<p>En vikt med massan 20 g svänger i en fjäder med frekvensen 2,0 Hz. I ett ögonblick är \\(y=5{,}0\\) cm och \\(v=-30\\) cm/s.</p><ol type=\"a\"><li>Beräkna amplituden.</li><li>Beräkna den totala energin.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\omega=4\\pi\\) rad/s.</p></li><li><div class=\"facit-matte\">\\[A=\\sqrt{y^2+\\dfrac{v^2}{\\omega^2}}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}055\\) m</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[E=\\dfrac{m(A\\omega)^2}{2}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}0048\\) J</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fjäderkonstanten: \\(k=m(2\\pi f)^2\\)</p><p>Massan är 20 g = 0,020 kg.</p><div class=\"facit-matte\">\\[k=0{,}020\\cdot(2\\pi\\cdot2{,}0)^2\\approx3{,}158\\ \\mathrm{N/m}\\]</div></li><li><p class=\"facit-rubrik\">Den totala energin: \\(E=\\dfrac{ky^2}{2}+\\dfrac{mv^2}{2}\\)</p><div class=\"facit-matte\">\\[E=\\frac{3{,}158\\cdot0{,}050^2}{2}+\\frac{0{,}020\\cdot0{,}30^2}{2}\\approx0{,}00485\\ \\mathrm{J}\\]</div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I vändläget är hela energin fjäderenergi: \\(E=\\dfrac{kA^2}{2}\\)</p><div class=\"facit-matte\">\\[A=\\sqrt{\\frac{2E}{k}}\\]</div><div class=\"facit-matte\">\\[A=\\sqrt{\\frac{2\\cdot0{,}00485}{3{,}158}}\\approx0{,}055\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Amplituden är cirka 0,055 m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><p class=\"facit-svar\"><strong>Svar:</strong> Den totala energin är cirka 0,0048 J.</p></div></div></div>",
     "id": "2.535",
     "miniräknare": true,
     "geogebra": false,
@@ -9452,8 +9453,8 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "Beräkna amplituden.",
         "t": "<p>En vikt med massan 20 g svänger i en fjäder med frekvensen 2,0 Hz. I ett ögonblick är \\(y=5{,}0\\) cm och \\(v=-30\\) cm/s.</p><p>Beräkna amplituden.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\omega=4\\pi\\) rad/s.</p></li><li><div class=\"facit-matte\">\\[A=\\sqrt{y^2+\\dfrac{v^2}{\\omega^2}}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}055\\) m</p></div>",
-        "ledtrad": "<p>\\(A^2=y^2+\\dfrac{v^2}{\\omega^2}\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fjäderkonstanten: \\(k=m(2\\pi f)^2\\)</p><p>Massan är 20 g = 0,020 kg.</p><div class=\"facit-matte\">\\[k=0{,}020\\cdot(2\\pi\\cdot2{,}0)^2\\approx3{,}158\\ \\mathrm{N/m}\\]</div></li><li><p class=\"facit-rubrik\">Den totala energin: \\(E=\\dfrac{ky^2}{2}+\\dfrac{mv^2}{2}\\)</p><div class=\"facit-matte\">\\[E=\\frac{3{,}158\\cdot0{,}050^2}{2}+\\frac{0{,}020\\cdot0{,}30^2}{2}\\approx0{,}00485\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">I vändläget är hela energin fjäderenergi: \\(E=\\dfrac{kA^2}{2}\\)</p><div class=\"facit-matte\">\\[A=\\sqrt{\\frac{2E}{k}}\\]</div><div class=\"facit-matte\">\\[A=\\sqrt{\\frac{2\\cdot0{,}00485}{3{,}158}}\\approx0{,}055\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Amplituden är cirka 0,055 m.</p></div>",
+        "ledtrad": "<p>Vilka två sorters energi har vikten i ögonblicket? Vilken har den i vändläget?</p>",
         "niva": "C",
         "poang": "(0/1/0)",
         "traningsniva": 3
@@ -9462,14 +9463,14 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "Beräkna den totala energin.",
         "t": "<p>En vikt med massan 20 g svänger i en fjäder med frekvensen 2,0 Hz. I ett ögonblick är \\(y=5{,}0\\) cm och \\(v=-30\\) cm/s.</p>Amplituden är 5,5 cm.<p>Beräkna den totala energin.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[E=\\dfrac{m(A\\omega)^2}{2}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}0048\\) J</p></div>",
-        "ledtrad": "<p>\\(E=\\dfrac{mv_{max}^2}{2}\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fjäderkonstanten: \\(k=m(2\\pi f)^2\\)</p><p>Massan är 20 g = 0,020 kg.</p><div class=\"facit-matte\">\\[k=0{,}020\\cdot(2\\pi\\cdot2{,}0)^2\\approx3{,}158\\ \\mathrm{N/m}\\]</div></li><li><p class=\"facit-rubrik\">Den totala energin: \\(E=\\dfrac{ky^2}{2}+\\dfrac{mv^2}{2}\\)</p><div class=\"facit-matte\">\\[E=\\frac{3{,}158\\cdot0{,}050^2}{2}+\\frac{0{,}020\\cdot0{,}30^2}{2}\\approx0{,}00485\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den totala energin är cirka 0,0048 J.</p></div>",
+        "ledtrad": "<p>Vilken fjäderkonstant har fjädern? Vilka två sorters energi har vikten i ögonblicket?</p>",
         "niva": "C",
         "poang": "(0/1/0)",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Energiprincipen eller \\(A^2=y^2+(v/\\omega)^2\\).</p>",
+    "ledtrad": "<p>Vilken fjäderkonstant har fjädern? Vilka två sorters energi har vikten i det kända ögonblicket?</p>",
     "traningsniva": 3,
     "familjNyckel": "svangningar__fjaderoscillatorn"
   },
@@ -9506,7 +9507,7 @@ window.BANK2 = [
     "typ": "vikt som dras ut med känd kraft",
     "poang": "(2/1/0)",
     "t": "<p>En vikt med massan 2,0 kg sitter i en horisontell fjäder med fjäderkonstanten 98 N/m. Vikten dras ut med kraften 9,8 N och släpps.</p><ol type=\"a\"><li>Bestäm amplituden.</li><li>Bestäm perioden.</li><li>Bestäm farten 5,0 cm från jämviktsläget.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[A=\\dfrac Fk=\\dfrac{9{,}8}{98}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}10\\) m</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[T=2\\pi\\sqrt{\\dfrac{2{,}0}{98}}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}90\\) s</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v=\\sqrt{\\dfrac km(A^2-y^2)}=\\sqrt{49(0{,}010-0{,}0025)}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}61\\) m/s</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hookes lag: \\(F=kx\\), lös ut \\(x\\)</p><p>Vikten släpps från vila, så startläget är ett vändläge.</p><div class=\"facit-matte\">\\[A=\\frac{9{,}8}{98}=0{,}10\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Amplituden är 0,10 m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Period i en fjäder: \\(T=2\\pi\\sqrt{\\dfrac{m}{k}}\\)</p><div class=\"facit-matte\">\\[T=2\\pi\\sqrt{\\frac{2{,}0}{98}}\\approx0{,}90\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perioden är cirka 0,90 s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Amplituden: \\(A=\\dfrac{F}{k}\\)</p><div class=\"facit-matte\">\\[A=\\frac{9{,}8}{98}=0{,}10\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Energin bevaras: \\(\\dfrac{kA^2}{2}=\\dfrac{ky^2}{2}+\\dfrac{mv^2}{2}\\)</p><div class=\"facit-matte\">\\[v=\\sqrt{\\frac{k(A^2-y^2)}{m}}\\]</div><div class=\"facit-matte\">\\[v=\\sqrt{\\frac{98(0{,}10^2-0{,}050^2)}{2{,}0}}\\approx0{,}61\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Farten är cirka 0,61 m/s.</p></div></div></div>",
     "id": "2.537",
     "miniräknare": true,
     "geogebra": false,
@@ -9549,8 +9550,8 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "Bestäm amplituden.",
         "t": "<p>En vikt med massan 2,0 kg sitter i en horisontell fjäder med fjäderkonstanten 98 N/m. Vikten dras ut med kraften 9,8 N och släpps.</p><p>Bestäm amplituden.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[A=\\dfrac Fk=\\dfrac{9{,}8}{98}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}10\\) m</p></div>",
-        "ledtrad": "<p>Hookes lag.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hookes lag: \\(F=kx\\), lös ut \\(x\\)</p><p>Vikten släpps från vila, så startläget är ett vändläge.</p><div class=\"facit-matte\">\\[A=\\frac{9{,}8}{98}=0{,}10\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Amplituden är 0,10 m.</p></div>",
+        "ledtrad": "<p>Hur långt dras fjädern ut av kraften?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
@@ -9559,8 +9560,8 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "Bestäm perioden.",
         "t": "<p>En vikt med massan 2,0 kg sitter i en horisontell fjäder med fjäderkonstanten 98 N/m. Vikten dras ut med kraften 9,8 N och släpps.</p><p>Bestäm perioden.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[T=2\\pi\\sqrt{\\dfrac{2{,}0}{98}}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}90\\) s</p></div>",
-        "ledtrad": "<p>\\(T=2\\pi\\sqrt{\\dfrac mk}\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Period i en fjäder: \\(T=2\\pi\\sqrt{\\dfrac{m}{k}}\\)</p><div class=\"facit-matte\">\\[T=2\\pi\\sqrt{\\frac{2{,}0}{98}}\\approx0{,}90\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perioden är cirka 0,90 s.</p></div>",
+        "ledtrad": "<p>Vilka två storheter bestämmer perioden?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
@@ -9569,14 +9570,14 @@ window.BANK2 = [
         "etikett": "c",
         "fraga": "Bestäm farten 5,0 cm från jämviktsläget.",
         "t": "<p>En vikt med massan 2,0 kg sitter i en horisontell fjäder med fjäderkonstanten 98 N/m. Vikten dras ut med kraften 9,8 N och släpps.</p>Amplituden är 0,10 m.<p>Bestäm farten 5,0 cm från jämviktsläget.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v=\\sqrt{\\dfrac km(A^2-y^2)}=\\sqrt{49(0{,}010-0{,}0025)}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}61\\) m/s</p></div>",
-        "ledtrad": "<p>Energiprincipen.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Amplituden: \\(A=\\dfrac{F}{k}\\)</p><div class=\"facit-matte\">\\[A=\\frac{9{,}8}{98}=0{,}10\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Energin bevaras: \\(\\dfrac{kA^2}{2}=\\dfrac{ky^2}{2}+\\dfrac{mv^2}{2}\\)</p><div class=\"facit-matte\">\\[v=\\sqrt{\\frac{k(A^2-y^2)}{m}}\\]</div><div class=\"facit-matte\">\\[v=\\sqrt{\\frac{98(0{,}10^2-0{,}050^2)}{2{,}0}}\\approx0{,}61\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Farten är cirka 0,61 m/s.</p></div>",
+        "ledtrad": "<p>Hur stor är amplituden? Hur är energin fördelad 5,0 cm från jämviktsläget?</p>",
         "niva": "C",
         "poang": "(0/1/0)",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>\\(E=\\dfrac{kA^2}2\\).</p>",
+    "ledtrad": "<p>Hur långt dras fjädern ut av kraften? Hur är energin fördelad 5,0 cm från jämviktsläget?</p>",
     "traningsniva": 3,
     "familjNyckel": "svangningar__fjaderoscillatorn"
   },
@@ -9590,7 +9591,7 @@ window.BANK2 = [
     "typ": "beräkna periodtid för en matematisk pendel, ur text, sökt tid",
     "poang": "(2/0/0)",
     "t": "<p>En matematisk pendel är 1,0 m lång. Bestäm periodtiden.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 280\" width=\"480\" height=\"280\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Pendel med längd och vinkel från lodlinjen\" style=\"max-width:100%;height:auto\"><title>Pendel med längd och vinkel från lodlinjen</title><rect width=\"480\" height=\"280\" fill=\"white\"/><line x1=\"175.000\" y1=\"45.000\" x2=\"265.000\" y2=\"45.000\" stroke=\"#223047\" stroke-width=\"2\"/><line x1=\"220.000\" y1=\"45.000\" x2=\"220.000\" y2=\"215.000\" stroke=\"#7b8797\" stroke-width=\"1.5\" stroke-dasharray=\"5 5\"/><line x1=\"220.000\" y1=\"45.000\" x2=\"267.898\" y2=\"192.414\" stroke=\"#223047\" stroke-width=\"2.5\"/><circle cx=\"267.89763412811686\" cy=\"192.4137600257488\" r=\"12\" fill=\"#2867a8\" stroke=\"#2867a8\" stroke-width=\"2\"/><polyline points=\"264.807,182.903 262.091,183.756 259.359,184.556 256.611,185.302 253.850,185.994 251.075,186.631 248.288,187.214 245.490,187.742 242.683,188.215 239.867,188.633 237.043,188.995 234.212,189.302 231.377,189.553 228.536,189.749 225.693,189.888 222.847,189.972 220.000,190.000 217.153,189.972 214.307,189.888 211.464,189.749 208.623,189.553 205.788,189.302 202.957,188.995 200.133,188.633 197.317,188.215 194.510,187.742 191.712,187.214 188.925,186.631 186.150,185.994 183.389,185.302 180.641,184.556 177.909,183.756 175.193,182.903\" fill=\"none\" stroke=\"#7b8797\" stroke-width=\"1.6\"/><polyline points=\"235.451,92.553 234.983,92.702 234.514,92.847 234.044,92.987 233.572,93.123 233.099,93.254 232.625,93.380 232.149,93.502 231.672,93.618 231.194,93.731 230.715,93.838 230.235,93.941 229.755,94.039 229.273,94.133 228.790,94.221 228.306,94.305 227.822,94.384 227.337,94.459 226.851,94.528 226.364,94.593 225.877,94.653 225.389,94.709 224.901,94.759 224.412,94.805 223.923,94.846 223.433,94.882 222.944,94.913 222.453,94.940 221.963,94.961 221.472,94.978 220.982,94.990 220.491,94.998 220.000,95.000\" fill=\"none\" stroke=\"#7b8797\" stroke-width=\"1.6\"/><text x=\"230.6\" y=\"117.2\" font-family=\"'Times New Roman', Times, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#223047\" text-anchor=\"middle\">θ</text><text x=\"261.1\" y=\"135.4\" font-family=\"'Times New Roman', Times, serif\" font-style=\"italic\" font-size=\"18\" fill=\"#223047\" text-anchor=\"middle\">l</text><circle cx=\"220\" cy=\"45\" r=\"4\" fill=\"#223047\" stroke=\"#223047\" stroke-width=\"2\"/></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">För små utslag används periodformeln för en matematisk pendel.</p></li><li><div class=\"facit-matte\">\\[T=2\\pi\\sqrt{\\frac{l}{g}}=2\\pi\\sqrt{\\frac{1{,}0}{9{,}82}}=2{,}005\\ \\mathrm s\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Periodtiden är ungefär \\(2{,}0\\ \\mathrm s\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pendelns periodtid: \\(T=2\\pi\\sqrt{\\dfrac{l}{g}}\\)</p><div class=\"facit-matte\">\\[T=2\\pi\\sqrt{\\frac{1{,}0}{9{,}82}}\\approx2{,}0\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Periodtiden är cirka 2,0 s.</p></div>",
     "familj": "Pendelns period",
     "formaga": [
       "procedur"
@@ -9603,7 +9604,7 @@ window.BANK2 = [
     "svarFormat": "numeriskt",
     "svarEnhet": "s",
     "familjNyckelTidigare": "pendlar__matematisk_pendel_period",
-    "ledtrad": "<p>För små utslag används periodformeln för en matematisk pendel.</p>",
+    "ledtrad": "<p>Vilka storheter bestämmer periodtiden för en pendel med små utslag?</p>",
     "familjTidigare": [
       "Matematisk och konisk pendel"
     ],
@@ -9619,7 +9620,7 @@ window.BANK2 = [
     "typ": "bestämma pendellängd ur periodtiden, ur text, sökt längd",
     "poang": "(2/0/0)",
     "t": "<p>En pendel har periodtiden 1,60 s. Bestäm pendelns längd.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 280\" width=\"480\" height=\"280\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Pendel med längd och vinkel från lodlinjen\" style=\"max-width:100%;height:auto\"><title>Pendel med längd och vinkel från lodlinjen</title><rect width=\"480\" height=\"280\" fill=\"white\"/><line x1=\"175.000\" y1=\"45.000\" x2=\"265.000\" y2=\"45.000\" stroke=\"#223047\" stroke-width=\"2\"/><line x1=\"220.000\" y1=\"45.000\" x2=\"220.000\" y2=\"215.000\" stroke=\"#7b8797\" stroke-width=\"1.5\" stroke-dasharray=\"5 5\"/><line x1=\"220.000\" y1=\"45.000\" x2=\"267.898\" y2=\"192.414\" stroke=\"#223047\" stroke-width=\"2.5\"/><circle cx=\"267.89763412811686\" cy=\"192.4137600257488\" r=\"12\" fill=\"#2867a8\" stroke=\"#2867a8\" stroke-width=\"2\"/><polyline points=\"264.807,182.903 262.091,183.756 259.359,184.556 256.611,185.302 253.850,185.994 251.075,186.631 248.288,187.214 245.490,187.742 242.683,188.215 239.867,188.633 237.043,188.995 234.212,189.302 231.377,189.553 228.536,189.749 225.693,189.888 222.847,189.972 220.000,190.000 217.153,189.972 214.307,189.888 211.464,189.749 208.623,189.553 205.788,189.302 202.957,188.995 200.133,188.633 197.317,188.215 194.510,187.742 191.712,187.214 188.925,186.631 186.150,185.994 183.389,185.302 180.641,184.556 177.909,183.756 175.193,182.903\" fill=\"none\" stroke=\"#7b8797\" stroke-width=\"1.6\"/><polyline points=\"235.451,92.553 234.983,92.702 234.514,92.847 234.044,92.987 233.572,93.123 233.099,93.254 232.625,93.380 232.149,93.502 231.672,93.618 231.194,93.731 230.715,93.838 230.235,93.941 229.755,94.039 229.273,94.133 228.790,94.221 228.306,94.305 227.822,94.384 227.337,94.459 226.851,94.528 226.364,94.593 225.877,94.653 225.389,94.709 224.901,94.759 224.412,94.805 223.923,94.846 223.433,94.882 222.944,94.913 222.453,94.940 221.963,94.961 221.472,94.978 220.982,94.990 220.491,94.998 220.000,95.000\" fill=\"none\" stroke=\"#7b8797\" stroke-width=\"1.6\"/><text x=\"230.6\" y=\"117.2\" font-family=\"'Times New Roman', Times, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#223047\" text-anchor=\"middle\">θ</text><text x=\"261.1\" y=\"135.4\" font-family=\"'Times New Roman', Times, serif\" font-style=\"italic\" font-size=\"18\" fill=\"#223047\" text-anchor=\"middle\">l</text><circle cx=\"220\" cy=\"45\" r=\"4\" fill=\"#223047\" stroke=\"#223047\" stroke-width=\"2\"/></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Lös ut pendellängden ur periodformeln.</p></li><li><div class=\"facit-matte\">\\[T=2\\pi\\sqrt{\\frac{l}{g}}\\quad\\Longrightarrow\\quad l=g\\left(\\frac{T}{2\\pi}\\right)^2\\]\\[l=9{,}82\\left(\\frac{1{,}60}{2\\pi}\\right)^2=0{,}637\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Pendeln är ungefär \\(0{,}64\\ \\mathrm m\\) lång.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pendelns periodtid: \\(T=2\\pi\\sqrt{\\dfrac{l}{g}}\\), lös ut \\(l\\)</p><div class=\"facit-matte\">\\[l=\\frac{gT^2}{4\\pi^2}\\]</div><div class=\"facit-matte\">\\[l=\\frac{9{,}82\\cdot1{,}60^2}{4\\pi^2}\\approx0{,}637\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Pendeln är 0,637 m lång.</p></div>",
     "familj": "Pendelns period",
     "formaga": [
       "procedur"
@@ -9632,7 +9633,7 @@ window.BANK2 = [
     "svarFormat": "numeriskt",
     "svarEnhet": "m",
     "familjNyckelTidigare": "pendlar__matematisk_pendel_period",
-    "ledtrad": "<p>Lös ut pendellängden ur periodformeln. För små utslag hos en matematisk pendel gäller \\(T=2\\pi\\sqrt{l/g}\\).</p>",
+    "ledtrad": "<p>I vilket samband finns periodtid och längd? Hur får du bort rottecknet?</p>",
     "familjTidigare": [
       "Matematisk och konisk pendel"
     ],
@@ -9648,7 +9649,7 @@ window.BANK2 = [
     "typ": "bestämma periodtid ur antal svängningar och total tid, ur text, sökt tid",
     "poang": "(2/0/0)",
     "t": "<p>En pendel gör 36 hela svängningar på 54 s. Bestäm periodtiden.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 280\" width=\"480\" height=\"280\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Pendel med längd och vinkel från lodlinjen\" style=\"max-width:100%;height:auto\"><title>Pendel med längd och vinkel från lodlinjen</title><rect width=\"480\" height=\"280\" fill=\"white\"/><line x1=\"175.000\" y1=\"45.000\" x2=\"265.000\" y2=\"45.000\" stroke=\"#223047\" stroke-width=\"2\"/><line x1=\"220.000\" y1=\"45.000\" x2=\"220.000\" y2=\"215.000\" stroke=\"#7b8797\" stroke-width=\"1.5\" stroke-dasharray=\"5 5\"/><line x1=\"220.000\" y1=\"45.000\" x2=\"267.898\" y2=\"192.414\" stroke=\"#223047\" stroke-width=\"2.5\"/><circle cx=\"267.89763412811686\" cy=\"192.4137600257488\" r=\"12\" fill=\"#2867a8\" stroke=\"#2867a8\" stroke-width=\"2\"/><polyline points=\"264.807,182.903 262.091,183.756 259.359,184.556 256.611,185.302 253.850,185.994 251.075,186.631 248.288,187.214 245.490,187.742 242.683,188.215 239.867,188.633 237.043,188.995 234.212,189.302 231.377,189.553 228.536,189.749 225.693,189.888 222.847,189.972 220.000,190.000 217.153,189.972 214.307,189.888 211.464,189.749 208.623,189.553 205.788,189.302 202.957,188.995 200.133,188.633 197.317,188.215 194.510,187.742 191.712,187.214 188.925,186.631 186.150,185.994 183.389,185.302 180.641,184.556 177.909,183.756 175.193,182.903\" fill=\"none\" stroke=\"#7b8797\" stroke-width=\"1.6\"/><polyline points=\"235.451,92.553 234.983,92.702 234.514,92.847 234.044,92.987 233.572,93.123 233.099,93.254 232.625,93.380 232.149,93.502 231.672,93.618 231.194,93.731 230.715,93.838 230.235,93.941 229.755,94.039 229.273,94.133 228.790,94.221 228.306,94.305 227.822,94.384 227.337,94.459 226.851,94.528 226.364,94.593 225.877,94.653 225.389,94.709 224.901,94.759 224.412,94.805 223.923,94.846 223.433,94.882 222.944,94.913 222.453,94.940 221.963,94.961 221.472,94.978 220.982,94.990 220.491,94.998 220.000,95.000\" fill=\"none\" stroke=\"#7b8797\" stroke-width=\"1.6\"/><text x=\"230.6\" y=\"117.2\" font-family=\"'Times New Roman', Times, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#223047\" text-anchor=\"middle\">θ</text><text x=\"261.1\" y=\"135.4\" font-family=\"'Times New Roman', Times, serif\" font-style=\"italic\" font-size=\"18\" fill=\"#223047\" text-anchor=\"middle\">l</text><circle cx=\"220\" cy=\"45\" r=\"4\" fill=\"#223047\" stroke=\"#223047\" stroke-width=\"2\"/></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Periodtiden är den totala tiden delad med antalet hela svängningar.</p></li><li><div class=\"facit-matte\">\\[T=\\frac{t}{N}=\\frac{54}{36}=1{,}50\\ \\mathrm s\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Periodtiden är \\(1{,}50\\ \\mathrm s\\).</p><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\">Mätning över många perioder minskar osäkerheten i tidtagningen.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Periodtiden är tiden för en hel svängning</p><div class=\"facit-matte\">\\[T=\\frac{54}{36}=1{,}5\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Periodtiden är 1,5 s.</p></div>",
     "familj": "Pendelns period",
     "formaga": [
       "procedur"
@@ -9661,7 +9662,7 @@ window.BANK2 = [
     "svarFormat": "numeriskt",
     "svarEnhet": "s",
     "familjNyckelTidigare": "pendlar__matematisk_pendel_period",
-    "ledtrad": "<p>Periodtiden är den totala tiden delad med antalet hela svängningar.</p>",
+    "ledtrad": "<p>Hur lång tid tar en enda svängning?</p>",
     "familjTidigare": [
       "Matematisk och konisk pendel"
     ],
@@ -9677,7 +9678,7 @@ window.BANK2 = [
     "typ": "räkna om periodtid till frekvens, ur text, sökt frekvens",
     "poang": "(1/0/0)",
     "t": "<p>En pendel har periodtiden 2,5 s. Bestäm frekvensen.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 280\" width=\"480\" height=\"280\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Pendel med längd och vinkel från lodlinjen\" style=\"max-width:100%;height:auto\"><title>Pendel med längd och vinkel från lodlinjen</title><rect width=\"480\" height=\"280\" fill=\"white\"/><line x1=\"175.000\" y1=\"45.000\" x2=\"265.000\" y2=\"45.000\" stroke=\"#223047\" stroke-width=\"2\"/><line x1=\"220.000\" y1=\"45.000\" x2=\"220.000\" y2=\"215.000\" stroke=\"#7b8797\" stroke-width=\"1.5\" stroke-dasharray=\"5 5\"/><line x1=\"220.000\" y1=\"45.000\" x2=\"267.898\" y2=\"192.414\" stroke=\"#223047\" stroke-width=\"2.5\"/><circle cx=\"267.89763412811686\" cy=\"192.4137600257488\" r=\"12\" fill=\"#2867a8\" stroke=\"#2867a8\" stroke-width=\"2\"/><polyline points=\"264.807,182.903 262.091,183.756 259.359,184.556 256.611,185.302 253.850,185.994 251.075,186.631 248.288,187.214 245.490,187.742 242.683,188.215 239.867,188.633 237.043,188.995 234.212,189.302 231.377,189.553 228.536,189.749 225.693,189.888 222.847,189.972 220.000,190.000 217.153,189.972 214.307,189.888 211.464,189.749 208.623,189.553 205.788,189.302 202.957,188.995 200.133,188.633 197.317,188.215 194.510,187.742 191.712,187.214 188.925,186.631 186.150,185.994 183.389,185.302 180.641,184.556 177.909,183.756 175.193,182.903\" fill=\"none\" stroke=\"#7b8797\" stroke-width=\"1.6\"/><polyline points=\"235.451,92.553 234.983,92.702 234.514,92.847 234.044,92.987 233.572,93.123 233.099,93.254 232.625,93.380 232.149,93.502 231.672,93.618 231.194,93.731 230.715,93.838 230.235,93.941 229.755,94.039 229.273,94.133 228.790,94.221 228.306,94.305 227.822,94.384 227.337,94.459 226.851,94.528 226.364,94.593 225.877,94.653 225.389,94.709 224.901,94.759 224.412,94.805 223.923,94.846 223.433,94.882 222.944,94.913 222.453,94.940 221.963,94.961 221.472,94.978 220.982,94.990 220.491,94.998 220.000,95.000\" fill=\"none\" stroke=\"#7b8797\" stroke-width=\"1.6\"/><text x=\"230.6\" y=\"117.2\" font-family=\"'Times New Roman', Times, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#223047\" text-anchor=\"middle\">θ</text><text x=\"261.1\" y=\"135.4\" font-family=\"'Times New Roman', Times, serif\" font-style=\"italic\" font-size=\"18\" fill=\"#223047\" text-anchor=\"middle\">l</text><circle cx=\"220\" cy=\"45\" r=\"4\" fill=\"#223047\" stroke=\"#223047\" stroke-width=\"2\"/></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Frekvensen är ett delat med periodtiden.</p></li><li><div class=\"facit-matte\">\\[f=\\frac{1}{T}=\\frac{1}{2{,}5}=0{,}40\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Frekvensen är \\(0{,}40\\ \\mathrm{Hz}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Frekvens: \\(f=\\dfrac{1}{T}\\)</p><div class=\"facit-matte\">\\[f=\\frac{1}{2{,}5}=0{,}40\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Frekvensen är 0,40 Hz.</p></div>",
     "familj": "Pendelns period",
     "formaga": [
       "procedur"
@@ -9690,7 +9691,7 @@ window.BANK2 = [
     "svarFormat": "numeriskt",
     "svarEnhet": "Hz",
     "familjNyckelTidigare": "pendlar__matematisk_pendel_period",
-    "ledtrad": "<p>Frekvensen är ett delat med periodtiden. För små utslag hos en matematisk pendel gäller \\(T=2\\pi\\sqrt{l/g}\\).</p>",
+    "ledtrad": "<p>Hur stor del av en svängning hinner pendeln med på en sekund?</p>",
     "familjTidigare": [
       "Matematisk och konisk pendel"
     ],
@@ -9706,7 +9707,7 @@ window.BANK2 = [
     "typ": "resonera om massans betydelse för en pendels periodtid, ur text, sökt jämförelse",
     "poang": "(1/0/0)",
     "t": "<p>Två lika långa pendlar har massorna 0,10 kg och 0,80 kg. Vilken har längst periodtid vid små utslag?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Periodformeln för små utslag innehåller inte lodets massa.</p></li><li><div class=\"facit-matte\">\\[T=2\\pi\\sqrt{\\frac{l}{g}}\\]</div></li><li><p>Eftersom pendlarna har samma längd och befinner sig i samma tyngdfält får de samma \\(T\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Pendlarna har samma periodtid.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pendelns periodtid: \\(T=2\\pi\\sqrt{\\dfrac{l}{g}}\\)</p><p>Massan finns inte med i formeln. Pendlarna är lika långa.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Pendlarna har samma periodtid.</p></div>",
     "familj": "Pendelns period",
     "formaga": [
       "procedur"
@@ -9717,7 +9718,7 @@ window.BANK2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckelTidigare": "pendlar__matematisk_pendel_period",
-    "ledtrad": "<p>Periodformeln för små utslag innehåller inte lodets massa.</p>",
+    "ledtrad": "<p>Vilka storheter finns med i formeln för pendelns periodtid?</p>",
     "familjTidigare": [
       "Matematisk och konisk pendel"
     ],
@@ -9726,6 +9727,7 @@ window.BANK2 = [
   {
     "miniräknare": true,
     "geogebra": false,
+    "kgInstruktion": "Tyngdaccelerationen på månen är 1,62 m/s².",
     "id": "2.36",
     "kap": 2,
     "omr": "pendlar",
@@ -9733,7 +9735,7 @@ window.BANK2 = [
     "typ": "beräkna periodtid på månen med annan tyngdacceleration, ur text, sökt tid",
     "poang": "(2/0/0)",
     "t": "<p>En 0,80 m lång pendel används på månen. Bestäm periodtiden.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 280\" width=\"480\" height=\"280\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Pendel med längd och vinkel från lodlinjen\" style=\"max-width:100%;height:auto\"><title>Pendel med längd och vinkel från lodlinjen</title><rect width=\"480\" height=\"280\" fill=\"white\"/><line x1=\"175.000\" y1=\"45.000\" x2=\"265.000\" y2=\"45.000\" stroke=\"#223047\" stroke-width=\"2\"/><line x1=\"220.000\" y1=\"45.000\" x2=\"220.000\" y2=\"215.000\" stroke=\"#7b8797\" stroke-width=\"1.5\" stroke-dasharray=\"5 5\"/><line x1=\"220.000\" y1=\"45.000\" x2=\"267.898\" y2=\"192.414\" stroke=\"#223047\" stroke-width=\"2.5\"/><circle cx=\"267.89763412811686\" cy=\"192.4137600257488\" r=\"12\" fill=\"#2867a8\" stroke=\"#2867a8\" stroke-width=\"2\"/><polyline points=\"264.807,182.903 262.091,183.756 259.359,184.556 256.611,185.302 253.850,185.994 251.075,186.631 248.288,187.214 245.490,187.742 242.683,188.215 239.867,188.633 237.043,188.995 234.212,189.302 231.377,189.553 228.536,189.749 225.693,189.888 222.847,189.972 220.000,190.000 217.153,189.972 214.307,189.888 211.464,189.749 208.623,189.553 205.788,189.302 202.957,188.995 200.133,188.633 197.317,188.215 194.510,187.742 191.712,187.214 188.925,186.631 186.150,185.994 183.389,185.302 180.641,184.556 177.909,183.756 175.193,182.903\" fill=\"none\" stroke=\"#7b8797\" stroke-width=\"1.6\"/><polyline points=\"235.451,92.553 234.983,92.702 234.514,92.847 234.044,92.987 233.572,93.123 233.099,93.254 232.625,93.380 232.149,93.502 231.672,93.618 231.194,93.731 230.715,93.838 230.235,93.941 229.755,94.039 229.273,94.133 228.790,94.221 228.306,94.305 227.822,94.384 227.337,94.459 226.851,94.528 226.364,94.593 225.877,94.653 225.389,94.709 224.901,94.759 224.412,94.805 223.923,94.846 223.433,94.882 222.944,94.913 222.453,94.940 221.963,94.961 221.472,94.978 220.982,94.990 220.491,94.998 220.000,95.000\" fill=\"none\" stroke=\"#7b8797\" stroke-width=\"1.6\"/><text x=\"230.6\" y=\"117.2\" font-family=\"'Times New Roman', Times, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#223047\" text-anchor=\"middle\">θ</text><text x=\"261.1\" y=\"135.4\" font-family=\"'Times New Roman', Times, serif\" font-style=\"italic\" font-size=\"18\" fill=\"#223047\" text-anchor=\"middle\">l</text><circle cx=\"220\" cy=\"45\" r=\"4\" fill=\"#223047\" stroke=\"#223047\" stroke-width=\"2\"/></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Använd månens tyngdacceleration i pendelformeln.</p></li><li><div class=\"facit-matte\">\\[T=2\\pi\\sqrt{\\frac{l}{g_{\\mathrm{månen}}}}=2\\pi\\sqrt{\\frac{0{,}80}{1{,}62}}=4{,}415\\ \\mathrm s\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Periodtiden är ungefär \\(4{,}4\\ \\mathrm s\\).</p><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\">Svagare tyngdkraft ger längre periodtid.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pendelns periodtid: \\(T=2\\pi\\sqrt{\\dfrac{l}{g}}\\)</p><div class=\"facit-matte\">\\[T=2\\pi\\sqrt{\\frac{0{,}80}{1{,}62}}\\approx4{,}4\\ \\mathrm{s}\\]</div><p>Tyngdaccelerationen är mindre på månen, så periodtiden blir längre än på jorden.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Periodtiden är cirka 4,4 s.</p></div>",
     "familj": "Pendelns period",
     "formaga": [
       "procedur"
@@ -9746,7 +9748,7 @@ window.BANK2 = [
     "svarFormat": "numeriskt",
     "svarEnhet": "s",
     "familjNyckelTidigare": "pendlar__matematisk_pendel_period",
-    "ledtrad": "<p>Använd månens tyngdacceleration i pendelformeln. För små utslag hos en matematisk pendel gäller \\(T=2\\pi\\sqrt{l/g}\\).</p>",
+    "ledtrad": "<p>Vilken storhet i formeln för periodtiden är annorlunda på månen?</p>",
     "familjTidigare": [
       "Matematisk och konisk pendel"
     ],
@@ -9762,7 +9764,7 @@ window.BANK2 = [
     "typ": "resonera om hur periodtiden ändras med pendellängden, ur text, sökt jämförelse",
     "poang": "(1/0/0)",
     "t": "<p>Pendel B är fyra gånger så lång som pendel A. Hur många gånger större periodtid får B?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">För samma tyngdacceleration är periodtiden proportionell mot kvadratroten ur längden.</p></li><li><div class=\"facit-matte\">\\[\\frac{T_B}{T_A}=\\sqrt{\\frac{l_B}{l_A}}=\\sqrt4=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Pendel B får dubbelt så lång periodtid som pendel A.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pendelns periodtid: \\(T=2\\pi\\sqrt{\\dfrac{l}{g}}\\)</p><p>Periodtiden är proportionell mot \\(\\sqrt{l}\\).</p><div class=\"facit-matte\">\\[\\frac{T_B}{T_A}=\\sqrt{\\frac{4l}{l}}=\\sqrt{4}=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Pendel B har dubbelt så lång periodtid.</p></div>",
     "familj": "Pendelns period",
     "formaga": [
       "procedur"
@@ -9773,7 +9775,7 @@ window.BANK2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckelTidigare": "pendlar__matematisk_pendel_period",
-    "ledtrad": "<p>För samma tyngdacceleration är periodtiden proportionell mot kvadratroten ur längden.</p>",
+    "ledtrad": "<p>Var i formeln för periodtiden står längden? Vad händer med roten när längden blir fyra gånger så stor?</p>",
     "familjTidigare": [
       "Matematisk och konisk pendel"
     ],
@@ -9789,7 +9791,7 @@ window.BANK2 = [
     "typ": "avgöra vilken längd som ska användas i pendelformeln, ur diagram, sökt längd",
     "poang": "(1/0/0)",
     "t": "<p>Avståndet från upphängningspunkten till lodets centrum är 0,95 m. Vilken längd ska användas i pendelformeln?</p><span class=\"fig smal\"><svg viewBox=\"9.158 3.767 201.430 179.895\" width=\"380\" height=\"339\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Pendellängden mäts till lodets tyngdpunkt.\" xmlns=\"http://www.w3.org/2000/svg\"><title>Pendellängden mäts till lodets tyngdpunkt.</title><g transform=\"translate(-48,-4)\"><line x1=\"92\" y1=\"28\" x2=\"188\" y2=\"28\" stroke=\"#2B2527\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"96\" y1=\"26.4\" x2=\"87\" y2=\"17.4\" stroke=\"#9A959C\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"110.67\" y1=\"26.4\" x2=\"101.67\" y2=\"17.4\" stroke=\"#9A959C\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"125.33\" y1=\"26.4\" x2=\"116.33\" y2=\"17.4\" stroke=\"#9A959C\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"140\" y1=\"26.4\" x2=\"131\" y2=\"17.4\" stroke=\"#9A959C\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"154.67\" y1=\"26.4\" x2=\"145.67\" y2=\"17.4\" stroke=\"#9A959C\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"169.33\" y1=\"26.4\" x2=\"160.33\" y2=\"17.4\" stroke=\"#9A959C\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"184\" y1=\"26.4\" x2=\"175\" y2=\"17.4\" stroke=\"#9A959C\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"140\" y1=\"28\" x2=\"140\" y2=\"130\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"140\" cy=\"28\" r=\"3.4\" fill=\"#2B2527\"/><path d=\"M 130 130 L 150 130 L 150 162 L 140 178 L 130 162 Z\" fill=\"#EDEEF1\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linejoin=\"round\"/><circle cx=\"140\" cy=\"150\" r=\"3.8\" fill=\"#2B2527\"/><text x=\"158\" y=\"154\" text-anchor=\"start\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9.5\" font-weight=\"400\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">lodets tyngdpunkt</text><line x1=\"106\" y1=\"28\" x2=\"106\" y2=\"150\" stroke=\"#9A959C\" stroke-width=\"1.2\"/><line x1=\"101\" y1=\"28\" x2=\"111\" y2=\"28\" stroke=\"#9A959C\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"101\" y1=\"150\" x2=\"111\" y2=\"150\" stroke=\"#9A959C\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"97\" y=\"93\" text-anchor=\"end\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"10\" font-weight=\"600\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">0,95 m</text></g></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">En matematisk pendels längd mäts från upphängningspunkten till lodets tyngdpunkt.</p></li><li><div class=\"facit-matte\">\\[l=0{,}95\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Längden \\(0{,}95\\ \\mathrm m\\) ska användas.</p><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\">Man mäter alltså inte till lodets överkant eller underkant.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pendellängden mäts till lodets tyngdpunkt</p><p>Lodet är symmetriskt, så tyngdpunkten ligger i dess centrum.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Pendellängden är 0,95 m.</p></div>",
     "familj": "Pendelns period",
     "formaga": [
       "procedur"
@@ -9800,7 +9802,7 @@ window.BANK2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckelTidigare": "pendlar__matematisk_pendel_period",
-    "ledtrad": "<p>En matematisk pendels längd mäts från upphängningspunkten till lodets tyngdpunkt.</p>",
+    "ledtrad": "<p>Mellan vilka två punkter mäts pendelns längd?</p>",
     "familjTidigare": [
       "Matematisk och konisk pendel"
     ],
@@ -9816,7 +9818,7 @@ window.BANK2 = [
     "typ": "bestämma tyngdaccelerationen experimentellt med en pendel, ur text, sökt tyngdacceleration",
     "poang": "(1/2/0)",
     "t": "<p>En 0,72 m lång pendel gör 25 svängningar på 42,6 s. Bestäm ett experimentellt värde på g.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 280\" width=\"480\" height=\"280\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Pendel med längd och vinkel från lodlinjen\" style=\"max-width:100%;height:auto\"><title>Pendel med längd och vinkel från lodlinjen</title><rect width=\"480\" height=\"280\" fill=\"white\"/><line x1=\"175.000\" y1=\"45.000\" x2=\"265.000\" y2=\"45.000\" stroke=\"#223047\" stroke-width=\"2\"/><line x1=\"220.000\" y1=\"45.000\" x2=\"220.000\" y2=\"215.000\" stroke=\"#7b8797\" stroke-width=\"1.5\" stroke-dasharray=\"5 5\"/><line x1=\"220.000\" y1=\"45.000\" x2=\"267.898\" y2=\"192.414\" stroke=\"#223047\" stroke-width=\"2.5\"/><circle cx=\"267.89763412811686\" cy=\"192.4137600257488\" r=\"12\" fill=\"#2867a8\" stroke=\"#2867a8\" stroke-width=\"2\"/><polyline points=\"264.807,182.903 262.091,183.756 259.359,184.556 256.611,185.302 253.850,185.994 251.075,186.631 248.288,187.214 245.490,187.742 242.683,188.215 239.867,188.633 237.043,188.995 234.212,189.302 231.377,189.553 228.536,189.749 225.693,189.888 222.847,189.972 220.000,190.000 217.153,189.972 214.307,189.888 211.464,189.749 208.623,189.553 205.788,189.302 202.957,188.995 200.133,188.633 197.317,188.215 194.510,187.742 191.712,187.214 188.925,186.631 186.150,185.994 183.389,185.302 180.641,184.556 177.909,183.756 175.193,182.903\" fill=\"none\" stroke=\"#7b8797\" stroke-width=\"1.6\"/><polyline points=\"235.451,92.553 234.983,92.702 234.514,92.847 234.044,92.987 233.572,93.123 233.099,93.254 232.625,93.380 232.149,93.502 231.672,93.618 231.194,93.731 230.715,93.838 230.235,93.941 229.755,94.039 229.273,94.133 228.790,94.221 228.306,94.305 227.822,94.384 227.337,94.459 226.851,94.528 226.364,94.593 225.877,94.653 225.389,94.709 224.901,94.759 224.412,94.805 223.923,94.846 223.433,94.882 222.944,94.913 222.453,94.940 221.963,94.961 221.472,94.978 220.982,94.990 220.491,94.998 220.000,95.000\" fill=\"none\" stroke=\"#7b8797\" stroke-width=\"1.6\"/><text x=\"230.6\" y=\"117.2\" font-family=\"'Times New Roman', Times, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#223047\" text-anchor=\"middle\">θ</text><text x=\"261.1\" y=\"135.4\" font-family=\"'Times New Roman', Times, serif\" font-style=\"italic\" font-size=\"18\" fill=\"#223047\" text-anchor=\"middle\">l</text><circle cx=\"220\" cy=\"45\" r=\"4\" fill=\"#223047\" stroke=\"#223047\" stroke-width=\"2\"/></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Bestäm först periodtiden ur den uppmätta tiden.</p></li><li><div class=\"facit-matte\">\\[T=\\frac{42{,}6}{25}=1{,}704\\ \\mathrm s\\]</div></li><li><p>Lös sedan ut \\(g\\) ur pendelformeln.</p></li><li><div class=\"facit-matte\">\\[T=2\\pi\\sqrt{\\frac{l}{g}}\\quad\\Longrightarrow\\quad g=\\frac{4\\pi^2l}{T^2}\\]\\[g=\\frac{4\\pi^2\\cdot0{,}72}{1{,}704^2}=9{,}79\\ \\mathrm{m/s^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det experimentella värdet är \\(g\\approx9{,}79\\ \\mathrm{m/s^2}\\).</p><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\">Det avviker med ungefär \\(0{,}3\\,\\%\\) från \\(9{,}82\\ \\mathrm{m/s^2}\\).</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Periodtiden är tiden för en hel svängning</p><div class=\"facit-matte\">\\[T=\\frac{42{,}6}{25}=1{,}704\\ \\mathrm{s}\\]</div></li><li><p class=\"facit-rubrik\">Pendelns periodtid: \\(T=2\\pi\\sqrt{\\dfrac{l}{g}}\\), lös ut \\(g\\)</p><div class=\"facit-matte\">\\[g=\\frac{4\\pi^2l}{T^2}\\]</div><div class=\"facit-matte\">\\[g=\\frac{4\\pi^2\\cdot0{,}72}{1{,}704^2}\\approx9{,}79\\ \\mathrm{m/s^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det experimentella värdet är 9,79 m/s².</p></div>",
     "familj": "Tyngdacceleration, energi och pendelförsök",
     "formaga": [
       "procedur"
@@ -9829,7 +9831,7 @@ window.BANK2 = [
     "svarFormat": "numeriskt",
     "svarEnhet": "m/s²",
     "familjNyckelTidigare": "pendlar__matematisk_pendel_period",
-    "ledtrad": "<p>Bestäm först periodtiden ur den uppmätta tiden. För små utslag hos en matematisk pendel gäller \\(T=2\\pi\\sqrt{l/g}\\).</p>",
+    "ledtrad": "<p>Hur lång tid tar en svängning? I vilket samband finns periodtid, längd och \\(g\\)?</p>",
     "familjTidigare": [
       "Matematisk och konisk pendel"
     ],
@@ -9845,7 +9847,7 @@ window.BANK2 = [
     "typ": "beräkna hur mycket ett pendelur går fel när pendeln förlängs av värme, ur text, sökt tid",
     "poang": "(1/2/0)",
     "t": "<p>Ett pendelur får 0,20 % längre pendel när temperaturen stiger. Hur mycket efter går klockan på ett dygn?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 280\" width=\"480\" height=\"280\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Pendel med längd och vinkel från lodlinjen\" style=\"max-width:100%;height:auto\"><title>Pendel med längd och vinkel från lodlinjen</title><rect width=\"480\" height=\"280\" fill=\"white\"/><line x1=\"175.000\" y1=\"45.000\" x2=\"265.000\" y2=\"45.000\" stroke=\"#223047\" stroke-width=\"2\"/><line x1=\"220.000\" y1=\"45.000\" x2=\"220.000\" y2=\"215.000\" stroke=\"#7b8797\" stroke-width=\"1.5\" stroke-dasharray=\"5 5\"/><line x1=\"220.000\" y1=\"45.000\" x2=\"267.898\" y2=\"192.414\" stroke=\"#223047\" stroke-width=\"2.5\"/><circle cx=\"267.89763412811686\" cy=\"192.4137600257488\" r=\"12\" fill=\"#2867a8\" stroke=\"#2867a8\" stroke-width=\"2\"/><polyline points=\"264.807,182.903 262.091,183.756 259.359,184.556 256.611,185.302 253.850,185.994 251.075,186.631 248.288,187.214 245.490,187.742 242.683,188.215 239.867,188.633 237.043,188.995 234.212,189.302 231.377,189.553 228.536,189.749 225.693,189.888 222.847,189.972 220.000,190.000 217.153,189.972 214.307,189.888 211.464,189.749 208.623,189.553 205.788,189.302 202.957,188.995 200.133,188.633 197.317,188.215 194.510,187.742 191.712,187.214 188.925,186.631 186.150,185.994 183.389,185.302 180.641,184.556 177.909,183.756 175.193,182.903\" fill=\"none\" stroke=\"#7b8797\" stroke-width=\"1.6\"/><polyline points=\"235.451,92.553 234.983,92.702 234.514,92.847 234.044,92.987 233.572,93.123 233.099,93.254 232.625,93.380 232.149,93.502 231.672,93.618 231.194,93.731 230.715,93.838 230.235,93.941 229.755,94.039 229.273,94.133 228.790,94.221 228.306,94.305 227.822,94.384 227.337,94.459 226.851,94.528 226.364,94.593 225.877,94.653 225.389,94.709 224.901,94.759 224.412,94.805 223.923,94.846 223.433,94.882 222.944,94.913 222.453,94.940 221.963,94.961 221.472,94.978 220.982,94.990 220.491,94.998 220.000,95.000\" fill=\"none\" stroke=\"#7b8797\" stroke-width=\"1.6\"/><text x=\"230.6\" y=\"117.2\" font-family=\"'Times New Roman', Times, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#223047\" text-anchor=\"middle\">θ</text><text x=\"261.1\" y=\"135.4\" font-family=\"'Times New Roman', Times, serif\" font-style=\"italic\" font-size=\"18\" fill=\"#223047\" text-anchor=\"middle\">l</text><circle cx=\"220\" cy=\"45\" r=\"4\" fill=\"#223047\" stroke=\"#223047\" stroke-width=\"2\"/></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Periodtiden är proportionell mot kvadratroten ur pendellängden.</p></li><li><div class=\"facit-matte\">\\[\\frac{T_2}{T_1}=\\sqrt{\\frac{l_2}{l_1}}=\\sqrt{1{,}0020}=1{,}0009995\\]</div></li><li><p>Klockan går långsammare.</p></li><li><p>På ett verkligt dygn visar den tiden \\(86400/(T_2/T_1)\\).</p></li><li><div class=\"facit-matte\">\\[\\Delta t=86400-\\frac{86400}{1{,}0009995}=86{,}3\\ \\mathrm s\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Klockan går efter ungefär \\(86\\ \\mathrm s\\) per dygn.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Periodtiden är proportionell mot \\(\\sqrt{l}\\)</p><p>Pendeln blir 1,0020 gånger så lång.</p><div class=\"facit-matte\">\\[\\frac{T_2}{T_1}=\\sqrt{1{,}0020}\\approx1{,}000999\\]</div></li><li><p class=\"facit-rubrik\">Tiden som klockan visar på ett dygn</p><p>Ett dygn är 86 400 s. Klockan går långsammare när periodtiden är längre.</p><div class=\"facit-matte\">\\[\\frac{86\\,400}{1{,}0009995}\\approx86\\,313{,}7\\ \\mathrm{s}\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden på ett dygn</p><div class=\"facit-matte\">\\[86\\,400-86\\,313{,}7=86{,}3\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Klockan går 86 s efter per dygn.</p></div>",
     "familj": "Pendelns period",
     "formaga": [
       "procedur"
@@ -9858,7 +9860,7 @@ window.BANK2 = [
     "svarFormat": "numeriskt",
     "svarEnhet": "s",
     "familjNyckelTidigare": "pendlar__matematisk_pendel_period",
-    "ledtrad": "<p>Periodtiden är proportionell mot kvadratroten ur pendellängden.</p>",
+    "ledtrad": "<p>Hur ändras periodtiden när pendeln blir längre? Hur många svängningar hinns då med på ett dygn?</p>",
     "familjTidigare": [
       "Matematisk och konisk pendel"
     ],
@@ -9874,7 +9876,7 @@ window.BANK2 = [
     "typ": "beräkna farten i bottenläget med energiprincipen, ur diagram, sökt höjd och fart",
     "poang": "(1/2/0)",
     "t": "<p>En 1,2 m lång pendel släpps vid vinkeln 25° från lodlinjen. Bestäm farten i bottenläget.</p><span class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 280\" width=\"480\" height=\"280\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Pendel med längd och vinkel från lodlinjen\" style=\"max-width:100%;height:auto\"><title>Pendel med längd och vinkel från lodlinjen</title><rect width=\"480\" height=\"280\" fill=\"white\"/><line x1=\"175.000\" y1=\"45.000\" x2=\"265.000\" y2=\"45.000\" stroke=\"#223047\" stroke-width=\"2\"/><line x1=\"220.000\" y1=\"45.000\" x2=\"220.000\" y2=\"215.000\" stroke=\"#7b8797\" stroke-width=\"1.5\" stroke-dasharray=\"5 5\"/><line x1=\"220.000\" y1=\"45.000\" x2=\"285.506\" y2=\"185.478\" stroke=\"#223047\" stroke-width=\"2.5\"/><circle cx=\"285.5058305698084\" cy=\"185.47770699068073\" r=\"12\" fill=\"#2867a8\" stroke=\"#2867a8\" stroke-width=\"2\"/><polyline points=\"281.280,176.415 277.674,178.037 274.025,179.560 270.335,180.983 266.609,182.305 262.847,183.525 259.054,184.642 255.232,185.655 251.384,186.563 247.512,187.366 243.620,188.063 239.710,188.654 235.786,189.138 231.850,189.515 227.905,189.784 223.954,189.946 220.000,190.000 216.046,189.946 212.095,189.784 208.150,189.515 204.214,189.138 200.290,188.654 196.380,188.063 192.488,187.366 188.616,186.563 184.768,185.655 180.946,184.642 177.153,183.525 173.391,182.305 169.665,180.983 165.975,179.560 162.326,178.037 158.720,176.415\" fill=\"none\" stroke=\"#7b8797\" stroke-width=\"1.6\"/><polyline points=\"241.131,90.315 240.511,90.599 239.887,90.875 239.260,91.142 238.629,91.400 237.995,91.650 237.357,91.891 236.716,92.123 236.072,92.347 235.425,92.561 234.775,92.767 234.122,92.964 233.467,93.152 232.809,93.331 232.149,93.502 231.487,93.663 230.822,93.815 230.155,93.958 229.487,94.092 228.817,94.217 228.145,94.332 227.471,94.439 226.797,94.536 226.121,94.624 225.443,94.703 224.765,94.772 224.086,94.833 223.406,94.884 222.726,94.926 222.045,94.958 221.363,94.981 220.682,94.995 220.000,95.000\" fill=\"none\" stroke=\"#7b8797\" stroke-width=\"1.6\"/><text x=\"237.7\" y=\"130.0\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#223047\" text-anchor=\"middle\">25°</text><text x=\"275.0\" y=\"144.0\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#223047\" text-anchor=\"start\">1,2 m</text><circle cx=\"220\" cy=\"45\" r=\"4\" fill=\"#223047\" stroke=\"#223047\" stroke-width=\"2\"/><circle cx=\"220\" cy=\"200\" r=\"12\" fill=\"white\" stroke=\"#2867a8\" stroke-width=\"2\"/><line x1=\"220.000\" y1=\"200.000\" x2=\"148.300\" y2=\"200.000\" stroke=\"#b54b42\" stroke-width=\"2.4\"/><polygon points=\"142,200 151.0,204.0 151.0,196.0\" fill=\"#b54b42\"/><text x=\"130.00\" y=\"188.00\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#b54b42\" text-anchor=\"middle\">v</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Beräkna först höjdskillnaden och använd sedan energiprincipen.</p></li><li><div class=\"facit-matte\">\\[h=l-l\\cos\\theta=l(1-\\cos\\theta)\\]\\[h=1{,}2(1-\\cos25^\\circ)=0{,}1124\\ \\mathrm m\\]</div></li><li><p>Lägesenergin i vändläget blir rörelseenergi i bottenläget.</p></li><li><div class=\"facit-matte\">\\[mgh=\\frac{mv^2}{2}\\quad\\Longrightarrow\\quad v=\\sqrt{2gh}\\]\\[v=\\sqrt{2\\cdot9{,}82\\cdot0{,}1124}=1{,}49\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Farten i bottenläget är ungefär \\(1{,}5\\ \\mathrm{m/s}\\).</p><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\">Massan förkortas bort och påverkar inte resultatet.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Höjden över bottenläget: \\(h=l-l\\cos\\theta\\)</p><div class=\"facit-matte\">\\[h=1{,}2-1{,}2\\cdot\\cos25^\\circ\\approx0{,}112\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Energin bevaras: \\(mgh=\\dfrac{mv^2}{2}\\)</p><p>Massan förkortas bort.</p><div class=\"facit-matte\">\\[v=\\sqrt{2gh}\\]</div><div class=\"facit-matte\">\\[v=\\sqrt{2\\cdot9{,}82\\cdot0{,}1124}\\approx1{,}5\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Farten är cirka 1,5 m/s.</p></div>",
     "familj": "Tyngdacceleration, energi och pendelförsök",
     "formaga": [
       "procedur",
@@ -9888,7 +9890,7 @@ window.BANK2 = [
     "svarFormat": "numeriskt",
     "svarEnhet": "m/s",
     "familjNyckelTidigare": "pendlar__pendel_och_energi",
-    "ledtrad": "<p>Beräkna först höjdskillnaden och använd sedan energiprincipen.</p>",
+    "ledtrad": "<p>Hur mycket högre är kulan vid 25° än i bottenläget? Vad händer med lägesenergin?</p>",
     "familjTidigare": [
       "Matematisk och konisk pendel"
     ],
@@ -9904,7 +9906,7 @@ window.BANK2 = [
     "typ": "bestämma tyngdaccelerationen på en annan himlakropp ur två periodtider, ur text, sökt tyngdacceleration",
     "poang": "(1/2/0)",
     "t": "<p>En pendel har perioden 2,00 s på jorden. När samma pendel tas till en annan himlakropp blir perioden 2,40 s.</p><p>Bestäm tyngdaccelerationen på den andra himlakroppen.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 280\" width=\"480\" height=\"280\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Pendel med längd och vinkel från lodlinjen\" style=\"max-width:100%;height:auto\"><title>Pendel med längd och vinkel från lodlinjen</title><rect width=\"480\" height=\"280\" fill=\"white\"/><line x1=\"175.000\" y1=\"45.000\" x2=\"265.000\" y2=\"45.000\" stroke=\"#223047\" stroke-width=\"2\"/><line x1=\"220.000\" y1=\"45.000\" x2=\"220.000\" y2=\"215.000\" stroke=\"#7b8797\" stroke-width=\"1.5\" stroke-dasharray=\"5 5\"/><line x1=\"220.000\" y1=\"45.000\" x2=\"267.898\" y2=\"192.414\" stroke=\"#223047\" stroke-width=\"2.5\"/><circle cx=\"267.89763412811686\" cy=\"192.4137600257488\" r=\"12\" fill=\"#2867a8\" stroke=\"#2867a8\" stroke-width=\"2\"/><polyline points=\"264.807,182.903 262.091,183.756 259.359,184.556 256.611,185.302 253.850,185.994 251.075,186.631 248.288,187.214 245.490,187.742 242.683,188.215 239.867,188.633 237.043,188.995 234.212,189.302 231.377,189.553 228.536,189.749 225.693,189.888 222.847,189.972 220.000,190.000 217.153,189.972 214.307,189.888 211.464,189.749 208.623,189.553 205.788,189.302 202.957,188.995 200.133,188.633 197.317,188.215 194.510,187.742 191.712,187.214 188.925,186.631 186.150,185.994 183.389,185.302 180.641,184.556 177.909,183.756 175.193,182.903\" fill=\"none\" stroke=\"#7b8797\" stroke-width=\"1.6\"/><polyline points=\"235.451,92.553 234.983,92.702 234.514,92.847 234.044,92.987 233.572,93.123 233.099,93.254 232.625,93.380 232.149,93.502 231.672,93.618 231.194,93.731 230.715,93.838 230.235,93.941 229.755,94.039 229.273,94.133 228.790,94.221 228.306,94.305 227.822,94.384 227.337,94.459 226.851,94.528 226.364,94.593 225.877,94.653 225.389,94.709 224.901,94.759 224.412,94.805 223.923,94.846 223.433,94.882 222.944,94.913 222.453,94.940 221.963,94.961 221.472,94.978 220.982,94.990 220.491,94.998 220.000,95.000\" fill=\"none\" stroke=\"#7b8797\" stroke-width=\"1.6\"/><text x=\"230.6\" y=\"117.2\" font-family=\"'Times New Roman', Times, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#223047\" text-anchor=\"middle\">θ</text><text x=\"261.1\" y=\"135.4\" font-family=\"'Times New Roman', Times, serif\" font-style=\"italic\" font-size=\"18\" fill=\"#223047\" text-anchor=\"middle\">l</text><circle cx=\"220\" cy=\"45\" r=\"4\" fill=\"#223047\" stroke=\"#223047\" stroke-width=\"2\"/></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Samma pendel har samma längd, så jämför periodformlerna genom en kvot.</p></li><li><div class=\"facit-matte\">\\[T\\propto\\frac{1}{\\sqrt g}\\quad\\Longrightarrow\\quad \\frac{T_2}{T_1}=\\sqrt{\\frac{g_1}{g_2}}\\]\\[g_2=g_1\\left(\\frac{T_1}{T_2}\\right)^2=9{,}82\\left(\\frac{2{,}00}{2{,}40}\\right)^2=6{,}82\\ \\mathrm{m/s^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tyngdaccelerationen är ungefär \\(6{,}82\\ \\mathrm{m/s^2}\\).</p><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\">Pendellängden är densamma på båda platserna och försvinner därför när perioderna kvoteras.</p></li><li><p class=\"facit-not\">Den längre perioden måste motsvara den mindre tyngdaccelerationen.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pendelns längd är densamma: \\(l=\\dfrac{gT^2}{4\\pi^2}\\)</p><p>Produkten \\(gT^2\\) är alltså lika stor på båda himlakropparna.</p><div class=\"facit-matte\">\\[\\begin{aligned}&g\\cdot2{,}40^2=9{,}82\\cdot2{,}00^2\\\\&g=\\frac{9{,}82\\cdot2{,}00^2}{2{,}40^2}\\approx6{,}82\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tyngdaccelerationen är 6,82 m/s².</p></div>",
     "familj": "Tyngdacceleration, energi och pendelförsök",
     "formaga": [
       "procedur"
@@ -9917,7 +9919,7 @@ window.BANK2 = [
     "svarFormat": "numeriskt",
     "svarEnhet": "m/s²",
     "familjNyckelTidigare": "pendlar__matematisk_pendel_period",
-    "ledtrad": "<p>Samma pendel har samma längd, så jämför periodformlerna genom en kvot.</p>",
+    "ledtrad": "<p>Vilken storhet är densamma för pendeln på båda himlakropparna? Hur beror periodtiden på \\(g\\)?</p>",
     "familjTidigare": [
       "Matematisk och konisk pendel"
     ],
@@ -9965,7 +9967,7 @@ window.BANK2 = [
     "typ": "beräkna periodtid för en pendel i en accelererande hiss, ur text, sökt tid",
     "poang": "(0/3/0)",
     "t": "<p>En 1,0 m lång pendel hänger i en hiss. Bestäm periodtiden när hissen accelererar 2,0 m/s² uppåt och när den accelererar lika mycket nedåt.</p><span class=\"fig smal\"><svg viewBox=\"5.660 2.277 307.535 211.560\" width=\"380\" height=\"261\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Pendel i en hiss som accelererar uppåt respektive nedåt.\" xmlns=\"http://www.w3.org/2000/svg\"><title>Pendel i en hiss som accelererar uppåt respektive nedåt.</title><g transform=\"translate(-2.6,-1.59)\"><rect x=\"32\" y=\"32\" width=\"104\" height=\"136\" rx=\"5\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"2.2\"/><line x1=\"50\" y1=\"46\" x2=\"118\" y2=\"46\" stroke=\"#2B2527\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"54\" y1=\"44.4\" x2=\"47\" y2=\"37.4\" stroke=\"#9A959C\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"69\" y1=\"44.4\" x2=\"62\" y2=\"37.4\" stroke=\"#9A959C\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"84\" y1=\"44.4\" x2=\"77\" y2=\"37.4\" stroke=\"#9A959C\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"99\" y1=\"44.4\" x2=\"92\" y2=\"37.4\" stroke=\"#9A959C\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"114\" y1=\"44.4\" x2=\"107\" y2=\"37.4\" stroke=\"#9A959C\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"84\" y1=\"46\" x2=\"84\" y2=\"130\" stroke=\"#2B2527\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"84\" cy=\"130\" r=\"11\" fill=\"#EDEEF1\" stroke=\"#2B2527\" stroke-width=\"2.2\"/><circle cx=\"84\" cy=\"46\" r=\"3.4\" fill=\"#2B2527\"/><line x1=\"122\" y1=\"148\" x2=\"122\" y2=\"114.1\" stroke=\"#B43123\" stroke-width=\"2.3\" stroke-linecap=\"round\"/><polygon points=\"122,104 126.4,113.5 117.6,113.5\" fill=\"#B43123\"/><text x=\"84\" y=\"184\" text-anchor=\"middle\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9.5\" font-weight=\"600\" fill=\"#B43123\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">a = 2,0 m/s²</text><text x=\"84\" y=\"22\" text-anchor=\"middle\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9.5\" font-weight=\"600\" fill=\"#2B2527\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">hissen accelererar uppåt</text><rect x=\"188\" y=\"32\" width=\"104\" height=\"136\" rx=\"5\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"2.2\"/><line x1=\"206\" y1=\"46\" x2=\"274\" y2=\"46\" stroke=\"#2B2527\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"210\" y1=\"44.4\" x2=\"203\" y2=\"37.4\" stroke=\"#9A959C\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"225\" y1=\"44.4\" x2=\"218\" y2=\"37.4\" stroke=\"#9A959C\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"240\" y1=\"44.4\" x2=\"233\" y2=\"37.4\" stroke=\"#9A959C\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"255\" y1=\"44.4\" x2=\"248\" y2=\"37.4\" stroke=\"#9A959C\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"270\" y1=\"44.4\" x2=\"263\" y2=\"37.4\" stroke=\"#9A959C\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"240\" y1=\"46\" x2=\"240\" y2=\"130\" stroke=\"#2B2527\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"240\" cy=\"130\" r=\"11\" fill=\"#EDEEF1\" stroke=\"#2B2527\" stroke-width=\"2.2\"/><circle cx=\"240\" cy=\"46\" r=\"3.4\" fill=\"#2B2527\"/><line x1=\"278\" y1=\"104\" x2=\"278\" y2=\"137.9\" stroke=\"#B43123\" stroke-width=\"2.3\" stroke-linecap=\"round\"/><polygon points=\"278,148 273.6,138.5 282.4,138.5\" fill=\"#B43123\"/><text x=\"240\" y=\"184\" text-anchor=\"middle\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9.5\" font-weight=\"600\" fill=\"#B43123\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">a = 2,0 m/s²</text><text x=\"240\" y=\"22\" text-anchor=\"middle\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9.5\" font-weight=\"600\" fill=\"#2B2527\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">hissen accelererar nedåt</text><text x=\"162\" y=\"206\" text-anchor=\"middle\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"10\" font-weight=\"600\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">l = 1,0 m i båda fallen</text></g></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Räkna som om tyngdaccelerationen i hissen har ett annat värde.</p></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">↑</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Vid acceleration uppåt är</p><div class=\"facit-matte\">\\[g_{\\mathrm{eff}}=g+a\\].</div></div></li><li><div class=\"facit-matte\">\\[g_{\\mathrm{eff}}=9{,}82+2{,}0=11{,}82\\ \\mathrm{m/s^2}\\]\\[T=2\\pi\\sqrt{\\frac{1{,}0}{11{,}82}}=1{,}83\\ \\mathrm s\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Uppåt blir periodtiden \\(1{,}83\\ \\mathrm s\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">↓</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Vid acceleration nedåt är</p><div class=\"facit-matte\">\\[g_{\\mathrm{eff}}=g-a\\].</div></div></li><li><div class=\"facit-matte\">\\[g_{\\mathrm{eff}}=9{,}82-2{,}0=7{,}82\\ \\mathrm{m/s^2}\\]\\[T=2\\pi\\sqrt{\\frac{1{,}0}{7{,}82}}=2{,}25\\ \\mathrm s\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nedåt blir periodtiden \\(2{,}25\\ \\mathrm s\\).</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hissen accelererar uppåt: större tyngdacceleration i hissen</p><p>Pendeln svänger som om tyngdaccelerationen vore</p><div class=\"facit-matte\">\\[g+a=9{,}82+2{,}0=11{,}82\\ \\mathrm{m/s^2}\\]</div><div class=\"facit-matte\">\\[T=2\\pi\\sqrt{\\frac{1{,}0}{11{,}82}}\\approx1{,}8\\ \\mathrm{s}\\]</div></li><li><p class=\"facit-rubrik\">Hissen accelererar nedåt: mindre tyngdacceleration i hissen</p><div class=\"facit-matte\">\\[g-a=9{,}82-2{,}0=7{,}82\\ \\mathrm{m/s^2}\\]</div><div class=\"facit-matte\">\\[T=2\\pi\\sqrt{\\frac{1{,}0}{7{,}82}}\\approx2{,}2\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Periodtiden är 1,8 s när accelerationen är uppåt och 2,2 s när den är nedåt.</p></div>",
     "familj": "Pendelns period",
     "formaga": [
       "procedur"
@@ -9976,7 +9978,7 @@ window.BANK2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckelTidigare": "pendlar__matematisk_pendel_period",
-    "ledtrad": "<p>Räkna som om tyngdaccelerationen i hissen har ett annat värde.</p>",
+    "ledtrad": "<p>Känner du dig tyngre eller lättare när hissen accelererar uppåt? Vilken tyngdacceleration märker pendeln av?</p>",
     "familjTidigare": [
       "Matematisk och konisk pendel"
     ],
@@ -9992,20 +9994,20 @@ window.BANK2 = [
     "typ": "bestämma en planets radie ur en pendelmätning och en satellits omloppstid, ur text, sökt radie",
     "poang": "(0/1/3)",
     "t": "<p>På en planet har en 0,64 m lång pendel perioden 1,50 s. En satellit precis ovanför ytan har omloppstiden 2,0 h. Bestäm planetens radie.</p><span class=\"fig smal\"><svg viewBox=\"3.027 6.561 254.814 248.849\" width=\"380\" height=\"371\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Pendelmätning på en planet och en satellit strax ovanför ytan.\" xmlns=\"http://www.w3.org/2000/svg\"><title>Pendelmätning på en planet och en satellit strax ovanför ytan.</title><g transform=\"translate(-35,-7.59)\"><circle cx=\"148\" cy=\"150\" r=\"82\" fill=\"#EDEEF1\" stroke=\"#2B2527\" stroke-width=\"2.4\"/><circle cx=\"148\" cy=\"150\" r=\"3.8\" fill=\"#FFFFFF\" stroke=\"#2B2527\" stroke-width=\"1.6\"/><circle cx=\"148\" cy=\"150\" r=\"1.9\" fill=\"#2B2527\"/><circle cx=\"148\" cy=\"150\" r=\"100\" fill=\"none\" stroke=\"#9A959C\" stroke-width=\"1.4\" stroke-dasharray=\"6 5\"/><rect x=\"202.07\" y=\"65.7\" width=\"15\" height=\"11\" rx=\"2.4\" fill=\"#EDEEF1\" stroke=\"#2B2527\" stroke-width=\"1.7\"/><rect x=\"191.07\" y=\"68.45\" width=\"11\" height=\"5.5\" rx=\"1.4\" fill=\"#FFFFFF\" stroke=\"#2B2527\" stroke-width=\"1.3\"/><rect x=\"217.07\" y=\"68.45\" width=\"11\" height=\"5.5\" rx=\"1.4\" fill=\"#FFFFFF\" stroke=\"#2B2527\" stroke-width=\"1.3\"/><text x=\"235.57\" y=\"63.2\" text-anchor=\"start\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9.5\" font-weight=\"400\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">satellit</text><text x=\"235.57\" y=\"76.2\" text-anchor=\"start\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9.5\" font-weight=\"600\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">T = 2,0 h</text><line x1=\"126\" y1=\"34\" x2=\"170\" y2=\"34\" stroke=\"#2B2527\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"148\" y1=\"34\" x2=\"155\" y2=\"60\" stroke=\"#2B2527\" stroke-width=\"1.9\" stroke-linecap=\"round\"/><circle cx=\"155\" cy=\"60\" r=\"7\" fill=\"#FFFFFF\" stroke=\"#2B2527\" stroke-width=\"1.9\"/><text x=\"118\" y=\"28\" text-anchor=\"end\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9.5\" font-weight=\"600\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">l = 0,64 m</text><text x=\"118\" y=\"40\" text-anchor=\"end\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9.5\" font-weight=\"600\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">T = 1,50 s</text><line x1=\"142\" y1=\"68\" x2=\"142\" y2=\"150\" stroke=\"#9A959C\" stroke-width=\"1.2\"/><line x1=\"137\" y1=\"68\" x2=\"147\" y2=\"68\" stroke=\"#9A959C\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"137\" y1=\"150\" x2=\"147\" y2=\"150\" stroke=\"#9A959C\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"133\" y=\"113\" text-anchor=\"end\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"10.5\" font-weight=\"600\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">R = ?</text></g></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Pendeln ger tyngdaccelerationen vid ytan.</p></li><li><p class=\"facit-metod\">Satellitens omloppstid kopplar sedan \\(g\\) till planetens radie.</p></li><li><div class=\"facit-matte\">\\[g=\\frac{4\\pi^2l}{T^2}=\\frac{4\\pi^2\\cdot0{,}64}{1{,}50^2}=11{,}23\\ \\mathrm{m/s^2}\\]</div></li><li><p>För en satellit precis ovanför ytan gäller \\(g=v^2/R\\) och \\(v=2\\pi R/P\\).</p></li><li><div class=\"facit-matte\">\\[g=\\frac{4\\pi^2R}{P^2}\\quad\\Longrightarrow\\quad R=\\frac{gP^2}{4\\pi^2}\\]\\[P=2{,}0\\ \\mathrm h=7200\\ \\mathrm s\\]\\[R=\\frac{11{,}23\\cdot7200^2}{4\\pi^2}=1{,}47\\cdot10^7\\ \\mathrm m=1{,}47\\cdot10^4\\ \\mathrm{km}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Planetens radie är ungefär \\(1{,}5\\cdot10^4\\ \\mathrm{km}\\).</p><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\">Lösningen är en kedja: pendeln ger \\(g\\) vid ytan och satellitens omloppstid kopplar sedan detta \\(g\\) till planetens radie.</p></li><li><p class=\"facit-not\">Antagandet ”precis ovanför ytan” gör att satellitens banradie kan sättas lika med planetens radie.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pendeln ger tyngdaccelerationen: \\(g=\\dfrac{4\\pi^2l}{T^2}\\)</p><div class=\"facit-matte\">\\[g=\\frac{4\\pi^2\\cdot0{,}64}{1{,}50^2}\\approx11{,}23\\ \\mathrm{m/s^2}\\]</div></li><li><p class=\"facit-rubrik\">Satellitens centripetalacceleration är \\(g\\): \\(g=\\dfrac{4\\pi^2r}{T^2}\\)</p><p>Satelliten är precis ovanför ytan, så banans radie är planetens radie. Omloppstiden är 2,0 h = 7 200 s.</p><div class=\"facit-matte\">\\[r=\\frac{gT^2}{4\\pi^2}\\]</div><div class=\"facit-matte\">\\[r=\\frac{11{,}23\\cdot7\\,200^2}{4\\pi^2}\\approx1{,}47\\cdot10^7\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Planetens radie är cirka 15 000 km.</p></div>",
     "familj": "Tyngdacceleration, energi och pendelförsök",
     "formaga": [
       "problemlösning"
     ],
     "familjNyckel": "pendlar__matematisk_och_konisk_pendel",
     "svarstyp": "numeriskt",
-    "rättSvar": 15000,
-    "tolerans": 225,
+    "rättSvar": 14745.6,
+    "tolerans": 510.0,
     "självrättning": true,
     "svarFormat": "numeriskt",
     "svarEnhet": "km",
     "familjNyckelTidigare": "pendlar__matematisk_pendel_period",
-    "ledtrad": "<p>Pendeln ger tyngdaccelerationen vid ytan. Satellitens omloppstid kopplar sedan \\(g\\) till planetens radie.</p>",
+    "ledtrad": "<p>Vad kan du bestämma med pendeln? Vilken centripetalacceleration har satelliten precis ovanför ytan?</p>",
     "familjTidigare": [
       "Matematisk och konisk pendel"
     ],
@@ -29625,7 +29627,7 @@ window.BANK2 = [
     "typ": "beräkna sammanlagd fjäderkonstant vid parallell- och seriekoppling, ur text, sökt fjäderkonstant",
     "poang": "(2/0/0)",
     "t": "<p>Två fjädrar har fjäderkonstanterna 150 N/m och 250 N/m.</p><ol type=\"a\"><li>Bestäm den totala fjäderkonstanten om de kopplas parallellt.</li><li>Bestäm den totala fjäderkonstanten om de i stället kopplas i serie.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Parallella fjädrar dras ut lika mycket och krafterna adderas.</p></li><li><div class=\"facit-matte\">\\[k=k_1+k_2=150+250=400\\ \\mathrm{N/m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(400\\ \\mathrm{N/m}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">I serie bär båda fjädrarna samma kraft och förlängningarna adderas.</p></li><li><div class=\"facit-matte\">\\[\\frac1k=\\frac1{150}+\\frac1{250}\\]\\[k=93{,}8\\ \\mathrm{N/m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(93{,}8\\ \\mathrm{N/m}\\).</p></div></div><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\">Parallellkoppling ger alltid en styvare fjäder än den styvaste enskilda, seriekoppling alltid en vekare än den vekaste.</p></li><li><p class=\"facit-not\">Det är samma matematik som för resistorer, fast omvänt.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parallellkoppling: \\(k=k_1+k_2\\)</p><p>Fjädrarna förlängs lika mycket och krafterna läggs ihop.</p><div class=\"facit-matte\">\\[k=150+250=400\\ \\mathrm{N/m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den totala fjäderkonstanten är 400 N/m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Seriekoppling: \\(\\dfrac{1}{k}=\\dfrac{1}{k_1}+\\dfrac{1}{k_2}\\)</p><p>Kraften är lika stor i fjädrarna och förlängningarna läggs ihop.</p><div class=\"facit-matte\">\\[\\frac{1}{k}=\\frac{1}{150}+\\frac{1}{250}=\\frac{8}{750}\\]</div><div class=\"facit-matte\">\\[k=\\frac{750}{8}\\approx94\\ \\mathrm{N/m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den totala fjäderkonstanten är cirka 94 N/m.</p></div></div></div>",
     "familj": "Fjädrar i serie och parallellt",
     "formaga": [
       "procedur"
@@ -29641,14 +29643,14 @@ window.BANK2 = [
       "Hookes lag, fjäderenergi och kopplingar"
     ],
     "familjNyckelFöreHierarki": "fjadrar__fjadrar_hookes_lag_energi_och_kopplingar",
-    "ledtrad": "<p>Parallella fjädrar dras ut lika mycket och krafterna adderas.</p>",
+    "ledtrad": "<p>Vad är lika för fjädrarna när de sitter parallellt, och vad är lika när de sitter i serie?</p>",
     "spelDelning": "deluppgifter",
     "spelDelar": [
       {
         "etikett": "a",
         "t": "<p>Två fjädrar har fjäderkonstanterna 150 N/m och 250 N/m.</p><div class=\"spel-en-del\"><p>Bestäm den totala fjäderkonstanten om de kopplas parallellt.</p></div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Parallella fjädrar dras ut lika mycket och krafterna adderas.</p></li><li><div class=\"facit-matte\">\\[k=k_1+k_2=150+250=400\\ \\mathrm{N/m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(400\\ \\mathrm{N/m}\\).</p></div></div>",
-        "ledtrad": "<p>Parallella fjädrar dras ut lika mycket och krafterna adderas.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parallellkoppling: \\(k=k_1+k_2\\)</p><p>Fjädrarna förlängs lika mycket och krafterna läggs ihop.</p><div class=\"facit-matte\">\\[k=150+250=400\\ \\mathrm{N/m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den totala fjäderkonstanten är 400 N/m.</p></div>",
+        "ledtrad": "<p>Hur mycket förlängs varje fjäder? Vad händer med krafterna?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1
@@ -29656,8 +29658,8 @@ window.BANK2 = [
       {
         "etikett": "b",
         "t": "<p>Två fjädrar har fjäderkonstanterna 150 N/m och 250 N/m.</p><div class=\"spel-en-del\"><p>Bestäm den totala fjäderkonstanten om de i stället kopplas i serie.</p></div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">I serie bär båda fjädrarna samma kraft och förlängningarna adderas.</p></li><li><div class=\"facit-matte\">\\[\\frac1k=\\frac1{150}+\\frac1{250}\\]\\[k=93{,}8\\ \\mathrm{N/m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(93{,}8\\ \\mathrm{N/m}\\).</p></div></div>",
-        "ledtrad": "<p>Parallella fjädrar dras ut lika mycket och krafterna adderas.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Seriekoppling: \\(\\dfrac{1}{k}=\\dfrac{1}{k_1}+\\dfrac{1}{k_2}\\)</p><p>Kraften är lika stor i fjädrarna och förlängningarna läggs ihop.</p><div class=\"facit-matte\">\\[\\frac{1}{k}=\\frac{1}{150}+\\frac{1}{250}=\\frac{8}{750}\\]</div><div class=\"facit-matte\">\\[k=\\frac{750}{8}\\approx94\\ \\mathrm{N/m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den totala fjäderkonstanten är cirka 94 N/m.</p></div>",
+        "ledtrad": "<p>Hur stor kraft verkar i varje fjäder? Vad händer med förlängningarna?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
@@ -29675,7 +29677,7 @@ window.BANK2 = [
     "typ": "beräkna elastisk energi i fjäder",
     "poang": "(2/0/0)",
     "t": "<p>En fjäder med fjäderkonstanten 180 N/m sträcks 12 cm.</p><p>Hur mycket elastisk energi lagras?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Den elastiska energin är</p><div class=\"facit-matte\">\\[E=\\tfrac12kx^2\\].</div></div></li><li><p class=\"facit-metod\">Sträckningen måste anges i meter.</p></li><li><div class=\"facit-matte\">\\[E=\\frac12\\cdot180\\cdot(0{,}12)^2=1{,}2960\\ \\mathrm J\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den lagrade energin är cirka \\(1{,}296\\ \\mathrm J\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin i en fjäder: \\(E=\\dfrac{kx^2}{2}\\)</p><p>Förlängningen är 12 cm = 0,12 m.</p><div class=\"facit-matte\">\\[E=\\frac{180\\cdot0{,}12^2}{2}\\approx1{,}3\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Energin är cirka 1,3 J.</p></div>",
     "familj": "Fjäderenergi",
     "familjNyckel": "fjadrar__hookes_lag_fjaderenergi_och_kopplingar",
     "formaga": [
@@ -29693,7 +29695,7 @@ window.BANK2 = [
       "Hookes lag, fjäderenergi och kopplingar"
     ],
     "familjNyckelFöreHierarki": "fjadrar__fjadrar_hookes_lag_energi_och_kopplingar",
-    "ledtrad": "<p>Den elastiska energin är \\(E=\\tfrac12kx^2\\). Sträckningen måste anges i meter.</p>",
+    "ledtrad": "<p>Vilket samband ger energin i en fjäder? Vilken enhet ska förlängningen ha?</p>",
     "traningsniva": 1
   },
   {
@@ -29706,7 +29708,7 @@ window.BANK2 = [
     "typ": "beräkna elastisk energi i fjäder",
     "poang": "(2/0/0)",
     "t": "<p>En fjäder med fjäderkonstanten 650 N/m sträcks 4,5 cm.</p><p>Hur mycket elastisk energi lagras?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Den elastiska energin är</p><div class=\"facit-matte\">\\[E=\\tfrac12kx^2\\].</div></div></li><li><p class=\"facit-metod\">Sträckningen måste anges i meter.</p></li><li><div class=\"facit-matte\">\\[E=\\frac12\\cdot650\\cdot(0{,}045)^2=0{,}6581\\ \\mathrm J\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den lagrade energin är cirka \\(0{,}6581\\ \\mathrm J\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin i en fjäder: \\(E=\\dfrac{kx^2}{2}\\)</p><p>Förlängningen är 4,5 cm = 0,045 m.</p><div class=\"facit-matte\">\\[E=\\frac{650\\cdot0{,}045^2}{2}\\approx0{,}66\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Energin är cirka 0,66 J.</p></div>",
     "familj": "Fjäderenergi",
     "familjNyckel": "fjadrar__hookes_lag_fjaderenergi_och_kopplingar",
     "formaga": [
@@ -29724,7 +29726,7 @@ window.BANK2 = [
       "Hookes lag, fjäderenergi och kopplingar"
     ],
     "familjNyckelFöreHierarki": "fjadrar__fjadrar_hookes_lag_energi_och_kopplingar",
-    "ledtrad": "<p>Den elastiska energin är \\(E=\\tfrac12kx^2\\). Sträckningen måste anges i meter.</p>",
+    "ledtrad": "<p>Vilket samband ger energin i en fjäder? Vilken enhet ska förlängningen ha?</p>",
     "traningsniva": 1
   },
   {
@@ -29737,7 +29739,7 @@ window.BANK2 = [
     "typ": "bestäm fjäderutsträckning från lagrad energi",
     "poang": "(1/2/0)",
     "t": "<p>En fjäder med fjäderkonstanten 420 N/m lagrar 3,0 J elastisk energi.</p><p>Hur långt är fjädern utdragen från sin obelastade längd?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Lös ut \\(x\\) ur \\(E=\\tfrac12kx^2\\).</p></li><li><div class=\"facit-matte\">\\[x=\\sqrt{\\frac{2E}{k}}=\\sqrt{\\frac{2\\cdot3{,}0}{420}}=0{,}1195\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Utsträckningen är cirka \\(11{,}95\\ \\mathrm{cm}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin i en fjäder: \\(E=\\dfrac{kx^2}{2}\\), lös ut \\(x\\)</p><div class=\"facit-matte\">\\[x=\\sqrt{\\frac{2E}{k}}\\]</div><div class=\"facit-matte\">\\[x=\\sqrt{\\frac{2\\cdot3{,}0}{420}}\\approx0{,}12\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fjädern är utdragen cirka 12 cm.</p></div>",
     "familj": "Fjäderenergi",
     "familjNyckel": "fjadrar__hookes_lag_fjaderenergi_och_kopplingar",
     "formaga": [
@@ -29755,7 +29757,7 @@ window.BANK2 = [
       "Hookes lag, fjäderenergi och kopplingar"
     ],
     "familjNyckelFöreHierarki": "fjadrar__fjadrar_hookes_lag_energi_och_kopplingar",
-    "ledtrad": "<p>Lös ut \\(x\\) ur \\(E=\\tfrac12kx^2\\). Identifiera om uppgiften handlar om kraft, förlängning eller energi.</p>",
+    "ledtrad": "<p>I vilket samband finns energi, fjäderkonstant och förlängning? Hur löser du ut förlängningen?</p>",
     "traningsniva": 2
   },
   {
@@ -29768,7 +29770,7 @@ window.BANK2 = [
     "typ": "bestäm effektiv fjäderkonstant för fjädrar i serie",
     "poang": "(2/0/0)",
     "t": "<p>Två fjädrar med fjäderkonstanterna 120 N/m och 180 N/m kopplas i serie.</p><p>Bestäm den totala fjäderkonstanten.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">För seriekoppling gäller \\(1/k=1/k_1+1/k_2\\); för parallellkoppling gäller \\(k=k_1+k_2\\).</p></li><li><div class=\"facit-matte\">\\[k=\\frac{120\\cdot180}{120+180}=72{,}0\\ \\mathrm{N/m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den effektiva fjäderkonstanten är \\(72\\ \\mathrm{N/m}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Seriekoppling: \\(\\dfrac{1}{k}=\\dfrac{1}{k_1}+\\dfrac{1}{k_2}\\)</p><div class=\"facit-matte\">\\[\\frac{1}{k}=\\frac{1}{120}+\\frac{1}{180}=\\frac{5}{360}\\]</div><div class=\"facit-matte\">\\[k=\\frac{360}{5}=72\\ \\mathrm{N/m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den totala fjäderkonstanten är 72 N/m.</p></div>",
     "familj": "Fjädrar i serie och parallellt",
     "familjNyckel": "fjadrar__hookes_lag_fjaderenergi_och_kopplingar",
     "formaga": [
@@ -29787,7 +29789,7 @@ window.BANK2 = [
       "Hookes lag, fjäderenergi och kopplingar"
     ],
     "familjNyckelFöreHierarki": "fjadrar__fjadrar_hookes_lag_energi_och_kopplingar",
-    "ledtrad": "<p>För seriekoppling gäller \\(1/k=1/k_1+1/k_2\\); för parallellkoppling gäller \\(k=k_1+k_2\\).</p>",
+    "ledtrad": "<p>Fjädrarna sitter i rad. Vad är lika för dem, och vad läggs ihop?</p>",
     "traningsniva": 2
   },
   {
@@ -29799,8 +29801,8 @@ window.BANK2 = [
     "niva": "E",
     "typ": "bestäm effektiv fjäderkonstant för fjädrar i parallell",
     "poang": "(2/0/0)",
-    "t": "<p>Två fjädrar med fjäderkonstanterna 150 N/m och 250 N/m kopplas parallellt.</p><p>Bestäm den totala fjäderkonstanten.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">För seriekoppling gäller \\(1/k=1/k_1+1/k_2\\); för parallellkoppling gäller \\(k=k_1+k_2\\).</p></li><li><div class=\"facit-matte\">\\[k=150+250=400\\ \\mathrm{N/m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den effektiva fjäderkonstanten är \\(400\\ \\mathrm{N/m}\\).</p></div>",
+    "t": "<p>Två fjädrar med fjäderkonstanterna 240 N/m och 360 N/m kopplas parallellt.</p><p>Bestäm den totala fjäderkonstanten.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parallellkoppling: \\(k=k_1+k_2\\)</p><p>Fjädrarna förlängs lika mycket och krafterna läggs ihop.</p><div class=\"facit-matte\">\\[k=240+360=600\\ \\mathrm{N/m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den totala fjäderkonstanten är 600 N/m.</p></div>",
     "familj": "Fjädrar i serie och parallellt",
     "familjNyckel": "fjadrar__hookes_lag_fjaderenergi_och_kopplingar",
     "formaga": [
@@ -29808,7 +29810,7 @@ window.BANK2 = [
       "begrepp"
     ],
     "svarstyp": "numeriskt",
-    "rättSvar": 400,
+    "rättSvar": 600,
     "tolerans": 0.1,
     "självrättning": true,
     "svarFormat": "numeriskt",
@@ -29819,7 +29821,7 @@ window.BANK2 = [
       "Hookes lag, fjäderenergi och kopplingar"
     ],
     "familjNyckelFöreHierarki": "fjadrar__fjadrar_hookes_lag_energi_och_kopplingar",
-    "ledtrad": "<p>För seriekoppling gäller \\(1/k=1/k_1+1/k_2\\); för parallellkoppling gäller \\(k=k_1+k_2\\).</p>",
+    "ledtrad": "<p>Fjädrarna sitter bredvid varandra. Vad är lika för dem, och vad läggs ihop?</p>",
     "traningsniva": 1
   },
   {
@@ -29832,7 +29834,7 @@ window.BANK2 = [
     "typ": "bestäm total utsträckning för seriekopplade fjädrar",
     "poang": "(1/2/0)",
     "t": "<p>Fjädrar på 200 N/m och 300 N/m kopplas i serie och belastas med en vikt med massan 1,5 kg.</p><p>Bestäm den totala förlängningen i jämvikt.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Beräkna först seriekopplingens effektiva fjäderkonstant och använd sedan</p><div class=\"facit-matte\">\\[mg=kx\\].</div></div></li><li><div class=\"facit-matte\">\\[k=\\frac{200\\cdot300}{200+300}=120\\ \\mathrm{N/m}\\]\\[x=\\frac{1{,}5\\cdot9{,}82}{120}=0{,}1227\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Utsträckningen är cirka \\(12{,}28\\ \\mathrm{cm}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Seriekopplade fjädrar har samma kraft</p><div class=\"facit-matte\">\\[F=1{,}5\\cdot9{,}82=14{,}73\\ \\mathrm{N}\\]</div></li><li><p class=\"facit-rubrik\">Förlängningen av varje fjäder: \\(x=\\dfrac{F}{k}\\)</p><div class=\"facit-matte\">\\[x_1=\\frac{14{,}73}{200}\\approx0{,}0737\\ \\mathrm{m}\\]</div><div class=\"facit-matte\">\\[x_2=\\frac{14{,}73}{300}=0{,}0491\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop förlängningarna</p><div class=\"facit-matte\">\\[x=0{,}0737+0{,}0491=0{,}1228\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den totala förlängningen är cirka 12 cm.</p></div>",
     "familj": "Fjädrar i serie och parallellt",
     "familjNyckel": "fjadrar__hookes_lag_fjaderenergi_och_kopplingar",
     "formaga": [
@@ -29850,7 +29852,7 @@ window.BANK2 = [
       "Hookes lag, fjäderenergi och kopplingar"
     ],
     "familjNyckelFöreHierarki": "fjadrar__fjadrar_hookes_lag_energi_och_kopplingar",
-    "ledtrad": "<p>Beräkna först seriekopplingens effektiva fjäderkonstant och använd sedan \\(mg=kx\\).</p>",
+    "ledtrad": "<p>Hur stor kraft verkar i varje fjäder? Vad händer med förlängningarna?</p>",
     "traningsniva": 3
   },
   {
@@ -29860,7 +29862,7 @@ window.BANK2 = [
     "typ": "handtränare",
     "poang": "(1/0/0)",
     "t": "<p>För att trycka ihop fjädern i en handtränare 1,91 cm krävs kraften 89,0 N. Vilken kraft krävs för att trycka ihop den 5,08 cm?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kraften är proportionell mot hoptryckningen: \\(89{,}0\\cdot\\dfrac{5{,}08}{1{,}91}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(237\\) N</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kraften är proportionell mot hoptryckningen: \\(F=kx\\)</p><p>Kvoten \\(\\dfrac{F}{x}\\) är lika stor i båda fallen.</p><div class=\"facit-matte\">\\[\\frac{F}{5{,}08}=\\frac{89{,}0}{1{,}91}\\]</div><div class=\"facit-matte\">\\[F=\\frac{89{,}0\\cdot5{,}08}{1{,}91}\\approx237\\ \\mathrm{N}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det krävs kraften 237 N.</p></div>",
     "id": "2.437",
     "miniräknare": true,
     "geogebra": false,
@@ -29874,7 +29876,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Hookes lag.</p>",
+    "ledtrad": "<p>Hur förändras kraften när hoptryckningen blir större? Vilken kvot är konstant?</p>",
     "traningsniva": 1,
     "svarEnhet": "N",
     "familjNyckel": "fjadrar__hookes_lag_och_fjaderkonstant"
@@ -29886,7 +29888,7 @@ window.BANK2 = [
     "typ": "bräda i fjäder",
     "poang": "(0/1/0)",
     "t": "<p>En 30 cm lång fjäder hänger i taket i ett rum som är 2,44 m högt. I fjädern hängs en 1,98 m lång bräda med massan 11,0 kg. Brädans nedre ände snuddar precis golvet. Beräkna fjäderkonstanten.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Fjäderns längd blir \\(2{,}44-1{,}98=0{,}46\\) m, alltså förlängningen 0,16 m.</p></li><li><div class=\"facit-matte\">\\[k=\\dfrac{11{,}0\\cdot9{,}82}{0{,}16}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(675\\) N/m</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fjäderns förlängning</p><p>Fjädern får längden \\(2{,}44-1{,}98=0{,}46\\) m.</p><div class=\"facit-matte\">\\[x=0{,}46-0{,}30=0{,}16\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Brädan hänger stilla: \\(kx=mg\\)</p><div class=\"facit-matte\">\\[k=\\frac{mg}{x}\\]</div><div class=\"facit-matte\">\\[k=\\frac{11{,}0\\cdot9{,}82}{0{,}16}\\approx675\\ \\mathrm{N/m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fjäderkonstanten är cirka 680 N/m.</p></div>",
     "id": "2.438",
     "miniräknare": true,
     "geogebra": false,
@@ -29900,7 +29902,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Bestäm förlängningen.</p>",
+    "ledtrad": "<p>Hur lång är fjädern när brädan snuddar golvet? Hur mycket har den då förlängts?</p>",
     "traningsniva": 3,
     "svarEnhet": "N/m",
     "familjNyckel": "fjadrar__hookes_lag_och_fjaderkonstant"
@@ -29938,7 +29940,7 @@ window.BANK2 = [
     "typ": "personvåg",
     "poang": "(2/1/0)",
     "t": "<p>En personvåg är en fjäder. Oskar har tyngden 670 N och trycker ihop fjädern 0,79 cm.</p><ol type=\"a\"><li>Beräkna fjäderkonstanten.</li><li>Stina trycker ihop fjädern 0,34 cm. Vilken massa har hon?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[k=\\dfrac{670}{0{,}0079}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(84\\,810\\) N/m</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[m=\\dfrac{kx}{g}=\\dfrac{670}{0{,}79}\\cdot\\dfrac{0{,}34}{9{,}82}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(29\\) kg</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hookes lag: \\(F=kx\\), lös ut \\(k\\)</p><p>Hoptryckningen är 0,79 cm = 0,0079 m.</p><div class=\"facit-matte\">\\[k=\\frac{670}{0{,}0079}\\approx84\\,800\\ \\mathrm{N/m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fjäderkonstanten är cirka 85 000 N/m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fjäderkonstanten: \\(k=\\dfrac{F}{x}\\)</p><div class=\"facit-matte\">\\[k=\\frac{670}{0{,}0079}\\approx84\\,800\\ \\mathrm{N/m}\\]</div></li><li><p class=\"facit-rubrik\">Stinas tyngd är lika stor som fjäderkraften: \\(mg=kx\\)</p><div class=\"facit-matte\">\\[m=\\frac{kx}{g}\\]</div><div class=\"facit-matte\">\\[m=\\frac{84\\,800\\cdot0{,}0034}{9{,}82}\\approx29\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stina har massan 29 kg.</p></div></div></div>",
     "id": "2.440",
     "miniräknare": true,
     "geogebra": false,
@@ -29976,8 +29978,8 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "Beräkna fjäderkonstanten.",
         "t": "<p>En personvåg är en fjäder. Oskar har tyngden 670 N och trycker ihop fjädern 0,79 cm.</p><p>Beräkna fjäderkonstanten.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[k=\\dfrac{670}{0{,}0079}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(84\\,810\\) N/m</p></div>",
-        "ledtrad": "<p>\\(F=kx\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hookes lag: \\(F=kx\\), lös ut \\(k\\)</p><p>Hoptryckningen är 0,79 cm = 0,0079 m.</p><div class=\"facit-matte\">\\[k=\\frac{670}{0{,}0079}\\approx84\\,800\\ \\mathrm{N/m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fjäderkonstanten är cirka 85 000 N/m.</p></div>",
+        "ledtrad": "<p>Vilken kraft trycker ihop fjädern? Vilken enhet ska hoptryckningen ha?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
@@ -29986,14 +29988,14 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "Stina trycker ihop fjädern 0,34 cm. Vilken massa har hon?",
         "t": "<p>En personvåg är en fjäder. Oskar har tyngden 670 N och trycker ihop fjädern 0,79 cm.</p>Fjäderkonstanten är \\(8{,}5\\cdot10^4\\) N/m.<p>Stina trycker ihop fjädern 0,34 cm. Vilken massa har hon?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[m=\\dfrac{kx}{g}=\\dfrac{670}{0{,}79}\\cdot\\dfrac{0{,}34}{9{,}82}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(29\\) kg</p></div>",
-        "ledtrad": "<p>Bestäm kraften och dela med \\(g\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fjäderkonstanten: \\(k=\\dfrac{F}{x}\\)</p><div class=\"facit-matte\">\\[k=\\frac{670}{0{,}0079}\\approx84\\,800\\ \\mathrm{N/m}\\]</div></li><li><p class=\"facit-rubrik\">Stinas tyngd är lika stor som fjäderkraften: \\(mg=kx\\)</p><div class=\"facit-matte\">\\[m=\\frac{kx}{g}\\]</div><div class=\"facit-matte\">\\[m=\\frac{84\\,800\\cdot0{,}0034}{9{,}82}\\approx29\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stina har massan 29 kg.</p></div>",
+        "ledtrad": "<p>Vilken fjäderkonstant har vågen? Hur stor kraft motsvarar hoptryckningen 0,34 cm?</p>",
         "niva": "E",
         "poang": "(1/1/0)",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>\\(F=kx\\).</p>",
+    "ledtrad": "<p>Hur hör kraft och hoptryckning ihop för en fjäder? Vilken kraft ger Stina?</p>",
     "traningsniva": 2,
     "familjNyckel": "fjadrar__hookes_lag_och_fjaderkonstant"
   },
@@ -30030,7 +30032,7 @@ window.BANK2 = [
     "typ": "tre gånger förlängningen",
     "poang": "(1/0/0)",
     "t": "<p>En vikt med massan 0,70 kg hängs i en fjäder. En andra vikt hängs under den första, och då blir förlängningen tre gånger så stor. Vilken massa har den andra vikten?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Tre gånger förlängningen kräver tre gånger tyngden: totalt 2,1 kg, alltså \\(2{,}1-0{,}70\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}4\\) kg</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förlängningen är proportionell mot massan</p><p>Tre gånger så stor förlängning kräver tre gånger så stor massa.</p><div class=\"facit-matte\">\\[3\\cdot0{,}70=2{,}1\\ \\mathrm{kg}\\]</div></li><li><p class=\"facit-rubrik\">Dra bort den första vikten</p><div class=\"facit-matte\">\\[2{,}1-0{,}70=1{,}4\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den andra vikten har massan 1,4 kg.</p></div>",
     "id": "2.442",
     "miniräknare": true,
     "geogebra": false,
@@ -30043,7 +30045,7 @@ window.BANK2 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Förlängningen är proportionell mot tyngden.</p>",
+    "ledtrad": "<p>Hur förändras förlängningen när tyngden blir större?</p>",
     "traningsniva": 2,
     "svarEnhet": "kg",
     "familjNyckel": "fjadrar__hookes_lag_och_fjaderkonstant"
@@ -30055,7 +30057,7 @@ window.BANK2 = [
     "typ": "fjädrar i serie och parallellt",
     "poang": "(1/3/0)",
     "t": "<p>En vikt med massan 0,100 kg förlänger en fjäder 5,00 cm.</p><ol type=\"a\"><li>Beräkna fjäderkonstanten.</li><li>Två likadana fjädrar seriekopplas och vikten hängs i dem. Hur stor blir den totala förlängningen?</li><li>Hur stor är den totala fjäderkonstanten för de seriekopplade fjädrarna?</li><li>Fjädrarna kopplas i stället parallellt. Hur stor blir förlängningen?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[k=\\dfrac{0{,}100\\cdot9{,}82}{0{,}0500}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(19{,}6\\) N/m</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>Båda fjädrarna bär hela tyngden och förlängs 5,00 cm var.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}100\\) m</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[k_s=\\dfrac{0{,}982}{0{,}100}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(9{,}82\\) N/m</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>Varje fjäder bär halva tyngden: \\(\\dfrac{5{,}00}{2}\\) cm.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}0250\\) m</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vikten hänger stilla: \\(kx=mg\\)</p><p>Förlängningen är 5,00 cm = 0,0500 m.</p><div class=\"facit-matte\">\\[k=\\frac{0{,}100\\cdot9{,}82}{0{,}0500}\\approx19{,}6\\ \\mathrm{N/m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fjäderkonstanten är 19,6 N/m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Seriekopplade fjädrar har samma kraft</p><p>Varje fjäder bär hela tyngden och förlängs därför 5,00 cm.</p><div class=\"facit-matte\">\\[2\\cdot5{,}00=10{,}0\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den totala förlängningen är 0,100 m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den totala förlängningen i serie</p><p>Varje fjäder bär hela tyngden och förlängs 5,00 cm. Den totala förlängningen är 10,0 cm = 0,100 m.</p></li><li><p class=\"facit-rubrik\">Total fjäderkonstant: \\(k=\\dfrac{mg}{x}\\)</p><div class=\"facit-matte\">\\[k=\\frac{0{,}100\\cdot9{,}82}{0{,}100}=9{,}82\\ \\mathrm{N/m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den totala fjäderkonstanten är 9,82 N/m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parallella fjädrar delar på kraften</p><p>Varje fjäder bär halva tyngden och förlängs därför hälften så mycket som när den bär hela.</p><div class=\"facit-matte\">\\[\\frac{5{,}00}{2}=2{,}50\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Förlängningen är 0,0250 m.</p></div></div></div>",
     "id": "2.443",
     "miniräknare": true,
     "geogebra": false,
@@ -30104,8 +30106,8 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "Beräkna fjäderkonstanten.",
         "t": "<p>En vikt med massan 0,100 kg förlänger en fjäder 5,00 cm.</p><p>Beräkna fjäderkonstanten.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[k=\\dfrac{0{,}100\\cdot9{,}82}{0{,}0500}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(19{,}6\\) N/m</p></div>",
-        "ledtrad": "<p>\\(F=kx\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vikten hänger stilla: \\(kx=mg\\)</p><p>Förlängningen är 5,00 cm = 0,0500 m.</p><div class=\"facit-matte\">\\[k=\\frac{0{,}100\\cdot9{,}82}{0{,}0500}\\approx19{,}6\\ \\mathrm{N/m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fjäderkonstanten är 19,6 N/m.</p></div>",
+        "ledtrad": "<p>Vikten hänger stilla. Vad vet du då om de två krafterna på den?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
@@ -30114,8 +30116,8 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "Två likadana fjädrar seriekopplas och vikten hängs i dem. Hur stor blir den totala förlängningen?",
         "t": "<p>En vikt med massan 0,100 kg förlänger en fjäder 5,00 cm.</p><p>Två likadana fjädrar seriekopplas och vikten hängs i dem. Hur stor blir den totala förlängningen?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Båda fjädrarna bär hela tyngden och förlängs 5,00 cm var.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}100\\) m</p></div>",
-        "ledtrad": "<p>Vilken kraft verkar i varje fjäder?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Seriekopplade fjädrar har samma kraft</p><p>Varje fjäder bär hela tyngden och förlängs därför 5,00 cm.</p><div class=\"facit-matte\">\\[2\\cdot5{,}00=10{,}0\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den totala förlängningen är 0,100 m.</p></div>",
+        "ledtrad": "<p>Hur stor kraft verkar i varje fjäder när de sitter i serie?</p>",
         "niva": "C",
         "poang": "(0/1/0)",
         "traningsniva": 2
@@ -30124,8 +30126,8 @@ window.BANK2 = [
         "etikett": "c",
         "fraga": "Hur stor är den totala fjäderkonstanten för de seriekopplade fjädrarna?",
         "t": "<p>En vikt med massan 0,100 kg förlänger en fjäder 5,00 cm.</p>Den totala förlängningen är 10,0 cm.<p>Hur stor är den totala fjäderkonstanten för de seriekopplade fjädrarna?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[k_s=\\dfrac{0{,}982}{0{,}100}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(9{,}82\\) N/m</p></div>",
-        "ledtrad": "<p>Dela kraften med den totala förlängningen.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den totala förlängningen i serie</p><p>Varje fjäder bär hela tyngden och förlängs 5,00 cm. Den totala förlängningen är 10,0 cm = 0,100 m.</p></li><li><p class=\"facit-rubrik\">Total fjäderkonstant: \\(k=\\dfrac{mg}{x}\\)</p><div class=\"facit-matte\">\\[k=\\frac{0{,}100\\cdot9{,}82}{0{,}100}=9{,}82\\ \\mathrm{N/m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den totala fjäderkonstanten är 9,82 N/m.</p></div>",
+        "ledtrad": "<p>Hur stor är den totala förlängningen i serie? Vilken kraft orsakar den?</p>",
         "niva": "C",
         "poang": "(0/1/0)",
         "traningsniva": 2
@@ -30134,14 +30136,14 @@ window.BANK2 = [
         "etikett": "d",
         "fraga": "Fjädrarna kopplas i stället parallellt. Hur stor blir förlängningen?",
         "t": "<p>En vikt med massan 0,100 kg förlänger en fjäder 5,00 cm.</p><p>Fjädrarna kopplas i stället parallellt. Hur stor blir förlängningen?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Varje fjäder bär halva tyngden: \\(\\dfrac{5{,}00}{2}\\) cm.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}0250\\) m</p></div>",
-        "ledtrad": "<p>Hur fördelas tyngden?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parallella fjädrar delar på kraften</p><p>Varje fjäder bär halva tyngden och förlängs därför hälften så mycket som när den bär hela.</p><div class=\"facit-matte\">\\[\\frac{5{,}00}{2}=2{,}50\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Förlängningen är 0,0250 m.</p></div>",
+        "ledtrad": "<p>Hur stor del av tyngden bär varje fjäder när de sitter parallellt?</p>",
         "niva": "C",
         "poang": "(0/1/0)",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>I serie: samma kraft i varje fjäder. Parallellt: samma förlängning.</p>",
+    "ledtrad": "<p>Vad är lika för fjädrarna när de sitter i serie, och vad är lika när de sitter parallellt?</p>",
     "traningsniva": 2,
     "familjNyckel": "fjadrar__fjadrar_i_serie_och_parallellt"
   },
@@ -30152,7 +30154,7 @@ window.BANK2 = [
     "typ": "delad fjäder",
     "poang": "(0/1/1)",
     "t": "<p>En vikt förlänger en fjäder 0,160 m. Fjädern delas i två lika långa bitar, och vikten hängs i båda bitarna bredvid varandra. Hur mycket förlängs varje bit?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En halv fjäder har dubbla fjäderkonstanten.</p></li><li><p>Två halvor parallellt ger \\(4k\\), så förlängningen blir \\(\\dfrac{0{,}160}{4}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}040\\) m</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En halv fjäder förlängs hälften så mycket</p><p>Med samma kraft förlängs halva fjädern</p><div class=\"facit-matte\">\\[\\frac{0{,}160}{2}=0{,}080\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Varje bit bär halva vikten</p><p>Bitarna sitter bredvid varandra. Halva kraften ger halva förlängningen.</p><div class=\"facit-matte\">\\[\\frac{0{,}080}{2}=0{,}040\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Varje bit förlängs 0,040 m.</p></div>",
     "id": "2.444",
     "miniräknare": true,
     "geogebra": false,
@@ -30166,7 +30168,7 @@ window.BANK2 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Vilken fjäderkonstant har en halv fjäder?</p>",
+    "ledtrad": "<p>Hur mycket förlängs en halv fjäder om den bär hela vikten? Hur mycket bär varje bit när de är två?</p>",
     "traningsniva": 4,
     "svarEnhet": "m",
     "familjNyckel": "fjadrar__fjadrar_i_serie_och_parallellt"
@@ -30179,7 +30181,7 @@ window.BANK2 = [
     "poang": "(0/2/0)",
     "t": "<p>Ett järnklot hängs i en fjäder med fjäderkonstanten 47,5 N/m som då förlängs 5,00 cm. Vilken radie har klotet?</p>",
     "kgInstruktion": "Järn har densiteten 7,87 g/cm³.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(m=\\dfrac{kx}{g}\\approx0{,}242\\) kg.</p></li><li><p>\\(V=\\dfrac{m}{\\rho}\\approx3{,}07\\cdot10^{-5}\\) m³.</p></li><li><div class=\"facit-matte\">\\[r=\\sqrt[3]{\\dfrac{3V}{4\\pi}}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}0194\\) m</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Klotet hänger stilla: \\(mg=kx\\)</p><div class=\"facit-matte\">\\[m=\\frac{kx}{g}=\\frac{47{,}5\\cdot0{,}0500}{9{,}82}\\approx0{,}2419\\ \\mathrm{kg}\\]</div></li><li><p class=\"facit-rubrik\">Volymen: \\(V=\\dfrac{m}{\\rho}\\)</p><p>Densiteten är 7,87 g/cm³ = 7 870 kg/m³.</p><div class=\"facit-matte\">\\[V=\\frac{0{,}2419}{7\\,870}\\approx3{,}07\\cdot10^{-5}\\ \\mathrm{m^3}\\]</div></li><li><p class=\"facit-rubrik\">Klotets volym: \\(V=\\dfrac{4\\pi r^3}{3}\\), lös ut \\(r\\)</p><div class=\"facit-matte\">\\[r=\\sqrt[3]{\\frac{3V}{4\\pi}}\\]</div><div class=\"facit-matte\">\\[r=\\sqrt[3]{\\frac{3\\cdot3{,}07\\cdot10^{-5}}{4\\pi}}\\approx0{,}0194\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Klotets radie är 0,0194 m, alltså 1,94 cm.</p></div>",
     "id": "2.445",
     "miniräknare": true,
     "geogebra": false,
@@ -30193,7 +30195,7 @@ window.BANK2 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Bestäm massan och sedan volymen.</p>",
+    "ledtrad": "<p>Vilken massa har klotet? Hur får du volymen ur massan, och radien ur volymen?</p>",
     "traningsniva": 3,
     "svarEnhet": "m",
     "familjNyckel": "fjadrar__hookes_lag_och_fjaderkonstant"
@@ -30205,7 +30207,7 @@ window.BANK2 = [
     "typ": "bilens fjädring",
     "poang": "(2/0/0)",
     "t": "<p>En familj med den totala massan 200 kg sätter sig i en bil, och fjädringen trycks ihop 3,0 cm. Se fjädringen som en enda fjäder.</p><ol type=\"a\"><li>Beräkna fjäderkonstanten.</li><li>Hur mycket mer trycks fjädringen ihop om de även lastar 100 kg bagage?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[k=\\dfrac{200\\cdot9{,}82}{0{,}030}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(65\\,467\\) N/m</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>Halva familjens massa ger halva hoptryckningen: \\(\\dfrac{3{,}0}{2}\\) cm.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}015\\) m</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bilen är i vila: \\(kx=mg\\)</p><p>Hoptryckningen är 3,0 cm = 0,030 m.</p><div class=\"facit-matte\">\\[k=\\frac{200\\cdot9{,}82}{0{,}030}\\approx65\\,500\\ \\mathrm{N/m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fjäderkonstanten är cirka 65 000 N/m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hoptryckningen är proportionell mot massan</p><p>Bagaget har halva familjens massa och ger halva hoptryckningen.</p><div class=\"facit-matte\">\\[\\frac{3{,}0}{2}=1{,}5\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fjädringen trycks ihop 0,015 m till.</p></div></div></div>",
     "id": "2.446",
     "miniräknare": true,
     "geogebra": false,
@@ -30243,8 +30245,8 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "Beräkna fjäderkonstanten.",
         "t": "<p>En familj med den totala massan 200 kg sätter sig i en bil, och fjädringen trycks ihop 3,0 cm. Se fjädringen som en enda fjäder.</p><p>Beräkna fjäderkonstanten.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[k=\\dfrac{200\\cdot9{,}82}{0{,}030}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(65\\,467\\) N/m</p></div>",
-        "ledtrad": "<p>Det är familjens tyngd som ger hoptryckningen.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bilen är i vila: \\(kx=mg\\)</p><p>Hoptryckningen är 3,0 cm = 0,030 m.</p><div class=\"facit-matte\">\\[k=\\frac{200\\cdot9{,}82}{0{,}030}\\approx65\\,500\\ \\mathrm{N/m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fjäderkonstanten är cirka 65 000 N/m.</p></div>",
+        "ledtrad": "<p>Vilken kraft trycker ihop fjädringen? Vilken enhet ska hoptryckningen ha?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
@@ -30253,14 +30255,14 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "Hur mycket mer trycks fjädringen ihop om de även lastar 100 kg bagage?",
         "t": "<p>En familj med den totala massan 200 kg sätter sig i en bil, och fjädringen trycks ihop 3,0 cm. Se fjädringen som en enda fjäder.</p><p>Hur mycket mer trycks fjädringen ihop om de även lastar 100 kg bagage?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Halva familjens massa ger halva hoptryckningen: \\(\\dfrac{3{,}0}{2}\\) cm.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}015\\) m</p></div>",
-        "ledtrad": "<p>Hookes lag är linjär.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hoptryckningen är proportionell mot massan</p><p>Bagaget har halva familjens massa och ger halva hoptryckningen.</p><div class=\"facit-matte\">\\[\\frac{3{,}0}{2}=1{,}5\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fjädringen trycks ihop 0,015 m till.</p></div>",
+        "ledtrad": "<p>Hur stor är bagagets massa jämfört med familjens?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
       }
     ],
-    "ledtrad": "<p>\\(F=kx\\).</p>",
+    "ledtrad": "<p>Hur hör belastning och hoptryckning ihop? Hur stor är bagagets massa jämfört med familjens?</p>",
     "traningsniva": 1,
     "familjNyckel": "fjadrar__hookes_lag_och_fjaderkonstant"
   },
@@ -30271,7 +30273,7 @@ window.BANK2 = [
     "typ": "förlängning ur lagrad energi",
     "poang": "(1/1/0)",
     "t": "<p>En 12,0 cm lång fjäder blir 13,40 cm lång när en vikt med massan 3,15 kg hängs i den. Hur mycket är fjädern förlängd när den lagrar energin 10,0 J?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(k=\\dfrac{3{,}15\\cdot9{,}82}{0{,}0140}\\approx2\\,210\\) N/m.</p></li><li><div class=\"facit-matte\">\\[x=\\sqrt{\\dfrac{2E}{k}}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}0951\\) m</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vikten hänger stilla: \\(kx=mg\\)</p><p>Förlängningen är \\(13{,}40-12{,}0=1{,}40\\) cm = 0,0140 m.</p><div class=\"facit-matte\">\\[k=\\frac{3{,}15\\cdot9{,}82}{0{,}0140}\\approx2\\,210\\ \\mathrm{N/m}\\]</div></li><li><p class=\"facit-rubrik\">Energin i en fjäder: \\(E=\\dfrac{kx^2}{2}\\), lös ut \\(x\\)</p><div class=\"facit-matte\">\\[x=\\sqrt{\\frac{2E}{k}}\\]</div><div class=\"facit-matte\">\\[x=\\sqrt{\\frac{2\\cdot10{,}0}{2\\,210}}\\approx0{,}0951\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fjädern är förlängd 0,0951 m, alltså 9,51 cm.</p></div>",
     "id": "2.447",
     "miniräknare": true,
     "geogebra": false,
@@ -30285,7 +30287,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Bestäm fjäderkonstanten först.</p>",
+    "ledtrad": "<p>Vad kan du bestämma med vikten och förlängningen? Hur hör energin ihop med förlängningen?</p>",
     "traningsniva": 3,
     "svarEnhet": "m",
     "familjNyckel": "fjadrar__fjaderenergi"
@@ -30297,7 +30299,7 @@ window.BANK2 = [
     "typ": "energi i utdragen fjäder",
     "poang": "(2/0/0)",
     "t": "<p>En fjäder förlängs 0,200 m av kraften 800 N.</p><ol type=\"a\"><li>Hur stor energi är lagrad i fjädern?</li><li>Hur stor energi lagras om fjädern i stället trycks ihop 5,00 cm?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[E=\\dfrac{Fx}{2}=\\dfrac{800\\cdot0{,}200}{2}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(80\\) J</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(k=4\\,000\\) N/m.</p></li><li><div class=\"facit-matte\">\\[E=\\dfrac{4\\,000\\cdot0{,}0500^2}{2}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5{,}0\\) J</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hookes lag: \\(F=kx\\), lös ut \\(k\\)</p><div class=\"facit-matte\">\\[k=\\frac{800}{0{,}200}=4\\,000\\ \\mathrm{N/m}\\]</div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin i en fjäder: \\(E=\\dfrac{kx^2}{2}\\)</p><div class=\"facit-matte\">\\[E=\\frac{4\\,000\\cdot0{,}200^2}{2}=80{,}0\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Energin är 80,0 J.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin i en fjäder: \\(E=\\dfrac{kx^2}{2}\\)</p><p>Hoptryckningen är 5,00 cm = 0,0500 m. Sambandet är detsamma när fjädern trycks ihop.</p><div class=\"facit-matte\">\\[E=\\frac{4\\,000\\cdot0{,}0500^2}{2}=5{,}00\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Energin är 5,00 J.</p></div></div></div>",
     "id": "2.448",
     "miniräknare": true,
     "geogebra": false,
@@ -30335,8 +30337,8 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "Hur stor energi är lagrad i fjädern?",
         "t": "<p>En fjäder förlängs 0,200 m av kraften 800 N.</p><p>Hur stor energi är lagrad i fjädern?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[E=\\dfrac{Fx}{2}=\\dfrac{800\\cdot0{,}200}{2}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(80\\) J</p></div>",
-        "ledtrad": "<p>\\(E_p=\\dfrac{kx^2}{2}=\\dfrac{Fx}{2}\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hookes lag: \\(F=kx\\), lös ut \\(k\\)</p><div class=\"facit-matte\">\\[k=\\frac{800}{0{,}200}=4\\,000\\ \\mathrm{N/m}\\]</div></li><li><p class=\"facit-rubrik\">Energin i en fjäder: \\(E=\\dfrac{kx^2}{2}\\)</p><div class=\"facit-matte\">\\[E=\\frac{4\\,000\\cdot0{,}200^2}{2}=80{,}0\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Energin är 80,0 J.</p></div>",
+        "ledtrad": "<p>Vilken fjäderkonstant har fjädern?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
@@ -30345,14 +30347,14 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "Hur stor energi lagras om fjädern i stället trycks ihop 5,00 cm?",
         "t": "<p>En fjäder förlängs 0,200 m av kraften 800 N.</p><p>Hur stor energi lagras om fjädern i stället trycks ihop 5,00 cm?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(k=4\\,000\\) N/m.</p></li><li><div class=\"facit-matte\">\\[E=\\dfrac{4\\,000\\cdot0{,}0500^2}{2}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5{,}0\\) J</p></div>",
-        "ledtrad": "<p>Bestäm fjäderkonstanten.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hookes lag: \\(F=kx\\), lös ut \\(k\\)</p><div class=\"facit-matte\">\\[k=\\frac{800}{0{,}200}=4\\,000\\ \\mathrm{N/m}\\]</div></li><li><p class=\"facit-rubrik\">Energin i en fjäder: \\(E=\\dfrac{kx^2}{2}\\)</p><p>Hoptryckningen är 5,00 cm = 0,0500 m. Sambandet är detsamma när fjädern trycks ihop.</p><div class=\"facit-matte\">\\[E=\\frac{4\\,000\\cdot0{,}0500^2}{2}=5{,}00\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Energin är 5,00 J.</p></div>",
+        "ledtrad": "<p>Vilken fjäderkonstant har fjädern? Spelar det roll om den dras ut eller trycks ihop?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>\\(E_p=\\dfrac{kx^2}{2}\\).</p>",
+    "ledtrad": "<p>Vad behöver du veta om fjädern för att bestämma energin? Spelar det roll om den dras ut eller trycks ihop?</p>",
     "traningsniva": 2,
     "familjNyckel": "fjadrar__fjaderenergi"
   },
@@ -30363,7 +30365,7 @@ window.BANK2 = [
     "typ": "sena som fjäder",
     "poang": "(3/0/0)",
     "t": "<p>En sena kan ses som en fjäder. En vikt med massan 250 g förlänger en sena 1,23 cm.</p><ol type=\"a\"><li>Beräkna senans fjäderkonstant.</li><li>En sena tål högst 138 N. Hur långt förlängs den innan den går av?</li><li>Hur mycket energi är då lagrad i senan?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[k=\\dfrac{0{,}250\\cdot9{,}82}{0{,}0123}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(200\\) N/m</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[x=\\dfrac{138}{200}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}691\\) m</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[E=\\dfrac{Fx}{2}=\\dfrac{138\\cdot0{,}691}{2}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(47{,}7\\) J</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vikten hänger stilla: \\(kx=mg\\)</p><p>Förlängningen är 1,23 cm = 0,0123 m.</p><div class=\"facit-matte\">\\[k=\\frac{0{,}250\\cdot9{,}82}{0{,}0123}\\approx199{,}6\\ \\mathrm{N/m}\\]</div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><p class=\"facit-svar\"><strong>Svar:</strong> Senans fjäderkonstant är 200 N/m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hookes lag: \\(F=kx\\), lös ut \\(x\\)</p><div class=\"facit-matte\">\\[x=\\frac{138}{199{,}6}\\approx0{,}691\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Senan förlängs 0,691 m innan den går av.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förlängningen vid 138 N: \\(x=\\dfrac{F}{k}\\)</p><div class=\"facit-matte\">\\[x=\\frac{138}{199{,}6}\\approx0{,}691\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Energin i en fjäder: \\(E=\\dfrac{kx^2}{2}\\)</p><div class=\"facit-matte\">\\[E=\\frac{199{,}6\\cdot0{,}691^2}{2}\\approx47{,}7\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Energin är 47,7 J.</p></div></div></div>",
     "id": "2.449",
     "miniräknare": true,
     "geogebra": false,
@@ -30407,8 +30409,8 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "Beräkna senans fjäderkonstant.",
         "t": "<p>En sena kan ses som en fjäder. En vikt med massan 250 g förlänger en sena 1,23 cm.</p><p>Beräkna senans fjäderkonstant.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[k=\\dfrac{0{,}250\\cdot9{,}82}{0{,}0123}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(200\\) N/m</p></div>",
-        "ledtrad": "<p>\\(F=kx\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vikten hänger stilla: \\(kx=mg\\)</p><p>Förlängningen är 1,23 cm = 0,0123 m.</p><div class=\"facit-matte\">\\[k=\\frac{0{,}250\\cdot9{,}82}{0{,}0123}\\approx199{,}6\\ \\mathrm{N/m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Senans fjäderkonstant är 200 N/m.</p></div>",
+        "ledtrad": "<p>Vikten hänger stilla. Vad vet du då om de två krafterna på den?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
@@ -30417,8 +30419,8 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "En sena tål högst 138 N. Hur långt förlängs den innan den går av?",
         "t": "<p>En sena kan ses som en fjäder. En vikt med massan 250 g förlänger en sena 1,23 cm.</p>Senans fjäderkonstant är 200 N/m.<p>En sena tål högst 138 N. Hur långt förlängs den innan den går av?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[x=\\dfrac{138}{200}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}691\\) m</p></div>",
-        "ledtrad": "<p>\\(x=\\dfrac Fk\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vikten hänger stilla: \\(kx=mg\\)</p><p>Förlängningen är 1,23 cm = 0,0123 m.</p><div class=\"facit-matte\">\\[k=\\frac{0{,}250\\cdot9{,}82}{0{,}0123}\\approx199{,}6\\ \\mathrm{N/m}\\]</div></li><li><p class=\"facit-rubrik\">Hookes lag: \\(F=kx\\), lös ut \\(x\\)</p><div class=\"facit-matte\">\\[x=\\frac{138}{199{,}6}\\approx0{,}691\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Senan förlängs 0,691 m innan den går av.</p></div>",
+        "ledtrad": "<p>Vilken fjäderkonstant har senan? Hur hör kraft och förlängning ihop?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
@@ -30427,14 +30429,14 @@ window.BANK2 = [
         "etikett": "c",
         "fraga": "Hur mycket energi är då lagrad i senan?",
         "t": "<p>En sena kan ses som en fjäder. En vikt med massan 250 g förlänger en sena 1,23 cm.</p>Senans fjäderkonstant är 200 N/m.<p>Hur mycket energi är då lagrad i senan?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[E=\\dfrac{Fx}{2}=\\dfrac{138\\cdot0{,}691}{2}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(47{,}7\\) J</p></div>",
-        "ledtrad": "<p>\\(E_p=\\dfrac{kx^2}{2}\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vikten hänger stilla: \\(kx=mg\\)</p><p>Förlängningen är 1,23 cm = 0,0123 m.</p><div class=\"facit-matte\">\\[k=\\frac{0{,}250\\cdot9{,}82}{0{,}0123}\\approx199{,}6\\ \\mathrm{N/m}\\]</div></li><li><p class=\"facit-rubrik\">Förlängningen vid 138 N: \\(x=\\dfrac{F}{k}\\)</p><div class=\"facit-matte\">\\[x=\\frac{138}{199{,}6}\\approx0{,}691\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Energin i en fjäder: \\(E=\\dfrac{kx^2}{2}\\)</p><div class=\"facit-matte\">\\[E=\\frac{199{,}6\\cdot0{,}691^2}{2}\\approx47{,}7\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Energin är 47,7 J.</p></div>",
+        "ledtrad": "<p>Hur mycket är senan förlängd precis innan den går av? Vilket samband ger energin?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>\\(F=kx\\).</p>",
+    "ledtrad": "<p>Vilken kraft verkar i senan när vikten hänger stilla? Vad vet du om kraften precis innan senan går av?</p>",
     "traningsniva": 2,
     "familjNyckel": "fjadrar__fjaderenergi"
   },
@@ -30445,7 +30447,7 @@ window.BANK2 = [
     "typ": "slangbella",
     "poang": "(2/0/0)",
     "t": "<p>Oskar skjuter en sten som väger 20,0 g rakt upp med en slangbella. Stenen når 22,0 m över slangbellan. Se slangbellan som en fjäder.</p><ol type=\"a\"><li>Hur stor energi var lagrad i slangbellan?</li><li>Han drar ut slangbellan lika mycket men skjuter en sten som väger 25,0 g. Hur högt når den?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[E=mgh=0{,}0200\\cdot9{,}82\\cdot22{,}0\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4{,}32\\) J</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[h=\\dfrac{E}{mg}=22{,}0\\cdot\\dfrac{20{,}0}{25{,}0}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(17{,}6\\) m</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fjäderenergin blir lägesenergi: \\(E=mgh\\)</p><div class=\"facit-matte\">\\[E=0{,}0200\\cdot9{,}82\\cdot22{,}0\\approx4{,}32\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Energin i slangbellan var 4,32 J.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin är lika stor i båda skotten</p><p>Slangbellan dras ut lika mycket, så \\(mgh\\) är lika stor.</p><div class=\"facit-matte\">\\[\\begin{aligned}&25{,}0\\cdot h=20{,}0\\cdot22{,}0\\\\&h=\\frac{440}{25{,}0}=17{,}6\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stenen når 17,6 m.</p></div></div></div>",
     "id": "2.450",
     "miniräknare": true,
     "geogebra": false,
@@ -30484,8 +30486,8 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "Hur stor energi var lagrad i slangbellan?",
         "t": "<p>Oskar skjuter en sten som väger 20,0 g rakt upp med en slangbella. Stenen når 22,0 m över slangbellan. Se slangbellan som en fjäder.</p><p>Hur stor energi var lagrad i slangbellan?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[E=mgh=0{,}0200\\cdot9{,}82\\cdot22{,}0\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4{,}32\\) J</p></div>",
-        "ledtrad": "<p>All fjäderenergi blir lägesenergi.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fjäderenergin blir lägesenergi: \\(E=mgh\\)</p><div class=\"facit-matte\">\\[E=0{,}0200\\cdot9{,}82\\cdot22{,}0\\approx4{,}32\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Energin i slangbellan var 4,32 J.</p></div>",
+        "ledtrad": "<p>Vilken energi har stenen när den är som högst?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
@@ -30494,14 +30496,14 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "Han drar ut slangbellan lika mycket men skjuter en sten som väger 25,0 g. Hur högt når den?",
         "t": "<p>Oskar skjuter en sten som väger 20,0 g rakt upp med en slangbella. Stenen når 22,0 m över slangbellan. Se slangbellan som en fjäder.</p><p>Han drar ut slangbellan lika mycket men skjuter en sten som väger 25,0 g. Hur högt når den?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[h=\\dfrac{E}{mg}=22{,}0\\cdot\\dfrac{20{,}0}{25{,}0}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(17{,}6\\) m</p></div>",
-        "ledtrad": "<p>Samma energi.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin är lika stor i båda skotten</p><p>Slangbellan dras ut lika mycket, så \\(mgh\\) är lika stor.</p><div class=\"facit-matte\">\\[\\begin{aligned}&25{,}0\\cdot h=20{,}0\\cdot22{,}0\\\\&h=\\frac{440}{25{,}0}=17{,}6\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stenen når 17,6 m.</p></div>",
+        "ledtrad": "<p>Slangbellan dras ut lika mycket. Vad är då lika i de två skotten?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>Energiprincipen.</p>",
+    "ledtrad": "<p>Vilken energi har stenen när den är som högst? Vad är lika i de två skotten?</p>",
     "traningsniva": 2,
     "familjNyckel": "fjadrar__fjaderenergi"
   },
@@ -30512,7 +30514,7 @@ window.BANK2 = [
     "typ": "vikt på bord med fjäder",
     "poang": "(3/1/0)",
     "t": "<p>En vikt med massan 0,60 kg ligger på ett friktionsfritt bord och är fäst i en fjäder med fjäderkonstanten 130 N/m. Fjädern dras ut 13 cm och vikten släpps.</p><ol type=\"a\"><li>Hur stor är fjäderns energi precis innan vikten släpps?</li><li>Hur stor är accelerationen när vikten släpps?</li><li>Vilken fart har vikten när den passerar jämviktsläget?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[E=\\dfrac{130\\cdot0{,}13^2}{2}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}1\\) J</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(F=kx=130\\cdot0{,}13\\approx16{,}9\\) N.</p></li><li><div class=\"facit-matte\">\\[a=\\dfrac{F}{m}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(28\\) m/s²</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\dfrac{mv^2}{2}=1{,}1\\) J \\(\\iff v=\\sqrt{\\dfrac{2\\cdot1{,}1}{0{,}60}}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}9\\) m/s</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin i en fjäder: \\(E=\\dfrac{kx^2}{2}\\)</p><div class=\"facit-matte\">\\[E=\\frac{130\\cdot0{,}13^2}{2}\\approx1{,}1\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fjäderns energi är cirka 1,1 J.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hookes lag: \\(F=kx\\)</p><div class=\"facit-matte\">\\[F=130\\cdot0{,}13=16{,}9\\ \\mathrm{N}\\]</div></li><li><p class=\"facit-rubrik\">Newtons andra lag: \\(a=\\dfrac{F}{m}\\)</p><p>Fjäderkraften är den enda vågräta kraften på vikten.</p><div class=\"facit-matte\">\\[a=\\frac{16{,}9}{0{,}60}\\approx28\\ \\mathrm{m/s^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Accelerationen är cirka 28 m/s².</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fjäderenergin blir rörelseenergi: \\(\\dfrac{kx^2}{2}=\\dfrac{mv^2}{2}\\)</p><div class=\"facit-matte\">\\[v=\\sqrt{\\frac{kx^2}{m}}\\]</div><div class=\"facit-matte\">\\[v=\\sqrt{\\frac{130\\cdot0{,}13^2}{0{,}60}}\\approx1{,}9\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Farten är cirka 1,9 m/s.</p></div></div></div>",
     "id": "2.451",
     "miniräknare": true,
     "geogebra": false,
@@ -30556,8 +30558,8 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "Hur stor är fjäderns energi precis innan vikten släpps?",
         "t": "<p>En vikt med massan 0,60 kg ligger på ett friktionsfritt bord och är fäst i en fjäder med fjäderkonstanten 130 N/m. Fjädern dras ut 13 cm och vikten släpps.</p><p>Hur stor är fjäderns energi precis innan vikten släpps?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[E=\\dfrac{130\\cdot0{,}13^2}{2}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}1\\) J</p></div>",
-        "ledtrad": "<p>\\(E_p=\\dfrac{kx^2}{2}\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin i en fjäder: \\(E=\\dfrac{kx^2}{2}\\)</p><div class=\"facit-matte\">\\[E=\\frac{130\\cdot0{,}13^2}{2}\\approx1{,}1\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fjäderns energi är cirka 1,1 J.</p></div>",
+        "ledtrad": "<p>Vilket samband ger energin i en fjäder? Vilken enhet ska förlängningen ha?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
@@ -30566,8 +30568,8 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "Hur stor är accelerationen när vikten släpps?",
         "t": "<p>En vikt med massan 0,60 kg ligger på ett friktionsfritt bord och är fäst i en fjäder med fjäderkonstanten 130 N/m. Fjädern dras ut 13 cm och vikten släpps.</p><p>Hur stor är accelerationen när vikten släpps?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(F=kx=130\\cdot0{,}13\\approx16{,}9\\) N.</p></li><li><div class=\"facit-matte\">\\[a=\\dfrac{F}{m}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(28\\) m/s²</p></div>",
-        "ledtrad": "<p>Newtons andra lag.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hookes lag: \\(F=kx\\)</p><div class=\"facit-matte\">\\[F=130\\cdot0{,}13=16{,}9\\ \\mathrm{N}\\]</div></li><li><p class=\"facit-rubrik\">Newtons andra lag: \\(a=\\dfrac{F}{m}\\)</p><p>Fjäderkraften är den enda vågräta kraften på vikten.</p><div class=\"facit-matte\">\\[a=\\frac{16{,}9}{0{,}60}\\approx28\\ \\mathrm{m/s^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Accelerationen är cirka 28 m/s².</p></div>",
+        "ledtrad": "<p>Hur stor är fjäderkraften när vikten släpps?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
@@ -30576,14 +30578,14 @@ window.BANK2 = [
         "etikett": "c",
         "fraga": "Vilken fart har vikten när den passerar jämviktsläget?",
         "t": "<p>En vikt med massan 0,60 kg ligger på ett friktionsfritt bord och är fäst i en fjäder med fjäderkonstanten 130 N/m. Fjädern dras ut 13 cm och vikten släpps.</p>Den lagrade energin är 1,1 J.<p>Vilken fart har vikten när den passerar jämviktsläget?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\dfrac{mv^2}{2}=1{,}1\\) J \\(\\iff v=\\sqrt{\\dfrac{2\\cdot1{,}1}{0{,}60}}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}9\\) m/s</p></div>",
-        "ledtrad": "<p>All fjäderenergi blir rörelseenergi.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fjäderenergin blir rörelseenergi: \\(\\dfrac{kx^2}{2}=\\dfrac{mv^2}{2}\\)</p><div class=\"facit-matte\">\\[v=\\sqrt{\\frac{kx^2}{m}}\\]</div><div class=\"facit-matte\">\\[v=\\sqrt{\\frac{130\\cdot0{,}13^2}{0{,}60}}\\approx1{,}9\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Farten är cirka 1,9 m/s.</p></div>",
+        "ledtrad": "<p>Hur stor energi har fjädern från början? Vad har den blivit i jämviktsläget?</p>",
         "niva": "E",
         "poang": "(1/1/0)",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>Mekanisk energi bevaras.</p>",
+    "ledtrad": "<p>Vilken kraft verkar på vikten när den släpps? Vad har fjäderns energi blivit i jämviktsläget?</p>",
     "traningsniva": 2,
     "familjNyckel": "fjadrar__fjaderenergi"
   },
@@ -30594,7 +30596,7 @@ window.BANK2 = [
     "typ": "leksakspistol",
     "poang": "(1/1/0)",
     "t": "<p>En leksakspistol skjuter pilar som väger 100 g. Fjädern med fjäderkonstanten 250 N/m trycks ihop 6,0 cm. Verkningsgraden är 80 %. Vilken fart får pilen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(E=\\dfrac{250\\cdot0{,}060^2}{2}=0{,}45\\) J.</p></li><li><div class=\"facit-matte\">\\[0{,}80\\cdot0{,}45=\\dfrac{0{,}100v^2}{2}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}7\\) m/s</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin i en fjäder: \\(E=\\dfrac{kx^2}{2}\\)</p><div class=\"facit-matte\">\\[E=\\frac{250\\cdot0{,}060^2}{2}=0{,}45\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Pilen får 80 % av energin</p><div class=\"facit-matte\">\\[0{,}80\\cdot0{,}45=0{,}36\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Rörelseenergi: \\(E=\\dfrac{mv^2}{2}\\), lös ut \\(v\\)</p><div class=\"facit-matte\">\\[v=\\sqrt{\\frac{2E}{m}}\\]</div><div class=\"facit-matte\">\\[v=\\sqrt{\\frac{2\\cdot0{,}36}{0{,}100}}\\approx2{,}7\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Pilen får farten 2,7 m/s.</p></div>",
     "id": "2.452",
     "miniräknare": true,
     "geogebra": false,
@@ -30608,7 +30610,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>80 % av fjäderenergin blir rörelseenergi.</p>",
+    "ledtrad": "<p>Hur mycket energi lagras i fjädern? Hur stor del av den får pilen?</p>",
     "traningsniva": 2,
     "svarEnhet": "m/s",
     "familjNyckel": "fjadrar__fjaderenergi"
@@ -30620,7 +30622,7 @@ window.BANK2 = [
     "typ": "pilbåge",
     "poang": "(3/1/0)",
     "t": "<p>En pilbåge följer Hookes lag. Det krävs kraften 300 N för att spänna den 0,60 m.</p><ol type=\"a\"><li>Hur stor fjäderkonstant har bågen?</li><li>Hur stort arbete krävs för att spänna bågen?</li><li>En pil med massan 30 g får 75 % av den lagrade energin. Vilken fart får pilen?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[k=\\dfrac{300}{0{,}60}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(500\\) N/m</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[W=\\dfrac{kx^2}{2}=\\dfrac{500\\cdot0{,}60^2}{2}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(90\\) J</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[0{,}75\\cdot90=\\dfrac{0{,}030v^2}{2}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(67\\) m/s</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hookes lag: \\(F=kx\\), lös ut \\(k\\)</p><div class=\"facit-matte\">\\[k=\\frac{300}{0{,}60}=500\\ \\mathrm{N/m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fjäderkonstanten är 500 N/m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fjäderkonstanten: \\(k=\\dfrac{F}{x}\\)</p><div class=\"facit-matte\">\\[k=\\frac{300}{0{,}60}=500\\ \\mathrm{N/m}\\]</div></li><li><p class=\"facit-rubrik\">Arbetet blir energi i bågen: \\(W=\\dfrac{kx^2}{2}\\)</p><div class=\"facit-matte\">\\[W=\\frac{500\\cdot0{,}60^2}{2}=90\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det krävs arbetet 90 J.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin i bågen: \\(E=\\dfrac{kx^2}{2}\\)</p><p>Fjäderkonstanten är \\(\\dfrac{300}{0{,}60}=500\\) N/m.</p><div class=\"facit-matte\">\\[E=\\frac{500\\cdot0{,}60^2}{2}=90\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Pilen får 75 % av energin</p><div class=\"facit-matte\">\\[0{,}75\\cdot90=67{,}5\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Rörelseenergi: \\(E=\\dfrac{mv^2}{2}\\), lös ut \\(v\\)</p><div class=\"facit-matte\">\\[v=\\sqrt{\\frac{2\\cdot67{,}5}{0{,}030}}\\approx67\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Pilen får farten 67 m/s.</p></div></div></div>",
     "id": "2.453",
     "miniräknare": true,
     "geogebra": false,
@@ -30663,8 +30665,8 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "Hur stor fjäderkonstant har bågen?",
         "t": "<p>En pilbåge följer Hookes lag. Det krävs kraften 300 N för att spänna den 0,60 m.</p><p>Hur stor fjäderkonstant har bågen?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[k=\\dfrac{300}{0{,}60}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(500\\) N/m</p></div>",
-        "ledtrad": "<p>\\(F=kx\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hookes lag: \\(F=kx\\), lös ut \\(k\\)</p><div class=\"facit-matte\">\\[k=\\frac{300}{0{,}60}=500\\ \\mathrm{N/m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fjäderkonstanten är 500 N/m.</p></div>",
+        "ledtrad": "<p>Hur hör kraft och sträcka ihop enligt Hookes lag?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
@@ -30673,8 +30675,8 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "Hur stort arbete krävs för att spänna bågen?",
         "t": "<p>En pilbåge följer Hookes lag. Det krävs kraften 300 N för att spänna den 0,60 m.</p><p>Hur stort arbete krävs för att spänna bågen?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[W=\\dfrac{kx^2}{2}=\\dfrac{500\\cdot0{,}60^2}{2}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(90\\) J</p></div>",
-        "ledtrad": "<p>Arbetet blir lagrad energi.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fjäderkonstanten: \\(k=\\dfrac{F}{x}\\)</p><div class=\"facit-matte\">\\[k=\\frac{300}{0{,}60}=500\\ \\mathrm{N/m}\\]</div></li><li><p class=\"facit-rubrik\">Arbetet blir energi i bågen: \\(W=\\dfrac{kx^2}{2}\\)</p><div class=\"facit-matte\">\\[W=\\frac{500\\cdot0{,}60^2}{2}=90\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det krävs arbetet 90 J.</p></div>",
+        "ledtrad": "<p>Vilken fjäderkonstant har bågen? Vilket samband ger energin?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
@@ -30683,14 +30685,14 @@ window.BANK2 = [
         "etikett": "c",
         "fraga": "En pil med massan 30 g får 75 % av den lagrade energin. Vilken fart får pilen?",
         "t": "<p>En pilbåge följer Hookes lag. Det krävs kraften 300 N för att spänna den 0,60 m.</p>Den lagrade energin är 90 J.<p>En pil med massan 30 g får 75 % av den lagrade energin. Vilken fart får pilen?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[0{,}75\\cdot90=\\dfrac{0{,}030v^2}{2}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(67\\) m/s</p></div>",
-        "ledtrad": "<p>Energiprincipen.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin i bågen: \\(E=\\dfrac{kx^2}{2}\\)</p><p>Fjäderkonstanten är \\(\\dfrac{300}{0{,}60}=500\\) N/m.</p><div class=\"facit-matte\">\\[E=\\frac{500\\cdot0{,}60^2}{2}=90\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Pilen får 75 % av energin</p><div class=\"facit-matte\">\\[0{,}75\\cdot90=67{,}5\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Rörelseenergi: \\(E=\\dfrac{mv^2}{2}\\), lös ut \\(v\\)</p><div class=\"facit-matte\">\\[v=\\sqrt{\\frac{2\\cdot67{,}5}{0{,}030}}\\approx67\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Pilen får farten 67 m/s.</p></div>",
+        "ledtrad": "<p>Hur mycket energi lagras i bågen? Hur stor del får pilen?</p>",
         "niva": "E",
         "poang": "(1/1/0)",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>\\(E_p=\\dfrac{kx^2}{2}\\).</p>",
+    "ledtrad": "<p>Hur beror energin på hur långt bågen spänns? Hur mycket av den får pilen?</p>",
     "traningsniva": 2,
     "familjNyckel": "fjadrar__fjaderenergi"
   },
@@ -30701,7 +30703,7 @@ window.BANK2 = [
     "typ": "fart vid olika lägen",
     "poang": "(1/2/0)",
     "t": "<p>En vikt med massan 0,200 kg ligger på ett friktionsfritt bord, fäst i en fjäder med fjäderkonstanten 5,00 N/m. Fjädern dras ut 0,100 m från jämviktsläget och vikten släpps.</p><ol type=\"a\"><li>Vilken fart har vikten 0,080 m från jämviktsläget?</li><li>Vilken fart har vikten i jämviktsläget?</li><li>Hur långt skulle vikten ha dragits ut för att få farten 2,50 m/s i jämviktsläget?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\dfrac{k(A^2-x^2)}{2}=\\dfrac{mv^2}{2}\\iff v=\\sqrt{\\dfrac{5{,}00(0{,}100^2-0{,}080^2)}{0{,}200}}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}30\\) m/s</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v=\\sqrt{\\dfrac{5{,}00\\cdot0{,}100^2}{0{,}200}}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}50\\) m/s</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[A=v\\sqrt{\\dfrac mk}=2{,}50\\sqrt{\\dfrac{0{,}200}{5{,}00}}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}50\\) m</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin bevaras: \\(\\dfrac{kA^2}{2}=\\dfrac{kx^2}{2}+\\dfrac{mv^2}{2}\\)</p><p>Fjädern är utdragen \\(A=0{,}100\\) m från början.</p><div class=\"facit-matte\">\\[v=\\sqrt{\\frac{k(A^2-x^2)}{m}}\\]</div><div class=\"facit-matte\">\\[v=\\sqrt{\\frac{5{,}00(0{,}100^2-0{,}080^2)}{0{,}200}}=0{,}30\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Farten är 0,30 m/s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin bevaras: \\(\\dfrac{kA^2}{2}=\\dfrac{mv^2}{2}\\)</p><p>I jämviktsläget är fjäderns energi noll.</p><div class=\"facit-matte\">\\[v=\\sqrt{\\frac{kA^2}{m}}\\]</div><div class=\"facit-matte\">\\[v=\\sqrt{\\frac{5{,}00\\cdot0{,}100^2}{0{,}200}}=0{,}50\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Farten är 0,50 m/s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin bevaras: \\(\\dfrac{kA^2}{2}=\\dfrac{mv^2}{2}\\), lös ut \\(A\\)</p><div class=\"facit-matte\">\\[A=\\sqrt{\\frac{mv^2}{k}}\\]</div><div class=\"facit-matte\">\\[A=\\sqrt{\\frac{0{,}200\\cdot2{,}50^2}{5{,}00}}=0{,}50\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vikten skulle ha dragits ut 0,50 m.</p></div></div></div>",
     "id": "2.454",
     "miniräknare": true,
     "geogebra": false,
@@ -30745,8 +30747,8 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "Vilken fart har vikten 0,080 m från jämviktsläget?",
         "t": "<p>En vikt med massan 0,200 kg ligger på ett friktionsfritt bord, fäst i en fjäder med fjäderkonstanten 5,00 N/m. Fjädern dras ut 0,100 m från jämviktsläget och vikten släpps.</p><p>Vilken fart har vikten 0,080 m från jämviktsläget?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\dfrac{k(A^2-x^2)}{2}=\\dfrac{mv^2}{2}\\iff v=\\sqrt{\\dfrac{5{,}00(0{,}100^2-0{,}080^2)}{0{,}200}}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}30\\) m/s</p></div>",
-        "ledtrad": "<p>Skillnaden i fjäderenergi blir rörelseenergi.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin bevaras: \\(\\dfrac{kA^2}{2}=\\dfrac{kx^2}{2}+\\dfrac{mv^2}{2}\\)</p><p>Fjädern är utdragen \\(A=0{,}100\\) m från början.</p><div class=\"facit-matte\">\\[v=\\sqrt{\\frac{k(A^2-x^2)}{m}}\\]</div><div class=\"facit-matte\">\\[v=\\sqrt{\\frac{5{,}00(0{,}100^2-0{,}080^2)}{0{,}200}}=0{,}30\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Farten är 0,30 m/s.</p></div>",
+        "ledtrad": "<p>Hur stor är energin från början? Hur mycket finns kvar i fjädern 0,080 m från jämviktsläget?</p>",
         "niva": "C",
         "poang": "(0/1/0)",
         "traningsniva": 3
@@ -30755,8 +30757,8 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "Vilken fart har vikten i jämviktsläget?",
         "t": "<p>En vikt med massan 0,200 kg ligger på ett friktionsfritt bord, fäst i en fjäder med fjäderkonstanten 5,00 N/m. Fjädern dras ut 0,100 m från jämviktsläget och vikten släpps.</p><p>Vilken fart har vikten i jämviktsläget?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v=\\sqrt{\\dfrac{5{,}00\\cdot0{,}100^2}{0{,}200}}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}50\\) m/s</p></div>",
-        "ledtrad": "<p>All fjäderenergi blir rörelseenergi.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin bevaras: \\(\\dfrac{kA^2}{2}=\\dfrac{mv^2}{2}\\)</p><p>I jämviktsläget är fjäderns energi noll.</p><div class=\"facit-matte\">\\[v=\\sqrt{\\frac{kA^2}{m}}\\]</div><div class=\"facit-matte\">\\[v=\\sqrt{\\frac{5{,}00\\cdot0{,}100^2}{0{,}200}}=0{,}50\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Farten är 0,50 m/s.</p></div>",
+        "ledtrad": "<p>Hur mycket energi finns i fjädern när vikten är i jämviktsläget?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
@@ -30765,14 +30767,14 @@ window.BANK2 = [
         "etikett": "c",
         "fraga": "Hur långt skulle vikten ha dragits ut för att få farten 2,50 m/s i jämviktsläget?",
         "t": "<p>En vikt med massan 0,200 kg ligger på ett friktionsfritt bord, fäst i en fjäder med fjäderkonstanten 5,00 N/m. Fjädern dras ut 0,100 m från jämviktsläget och vikten släpps.</p><p>Hur långt skulle vikten ha dragits ut för att få farten 2,50 m/s i jämviktsläget?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[A=v\\sqrt{\\dfrac mk}=2{,}50\\sqrt{\\dfrac{0{,}200}{5{,}00}}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}50\\) m</p></div>",
-        "ledtrad": "<p>Lös ut utdragningen ur energiekvationen.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin bevaras: \\(\\dfrac{kA^2}{2}=\\dfrac{mv^2}{2}\\), lös ut \\(A\\)</p><div class=\"facit-matte\">\\[A=\\sqrt{\\frac{mv^2}{k}}\\]</div><div class=\"facit-matte\">\\[A=\\sqrt{\\frac{0{,}200\\cdot2{,}50^2}{5{,}00}}=0{,}50\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vikten skulle ha dragits ut 0,50 m.</p></div>",
+        "ledtrad": "<p>Vilken energi har vikten när farten är 2,50 m/s? Hur långt måste fjädern dras ut för att lagra den?</p>",
         "niva": "C",
         "poang": "(0/1/0)",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>Mekanisk energi bevaras.</p>",
+    "ledtrad": "<p>Hur stor är energin från början? Hur är den fördelad mellan fjädern och vikten i varje läge?</p>",
     "traningsniva": 3,
     "familjNyckel": "fjadrar__fjaderenergi"
   },
@@ -30783,7 +30785,7 @@ window.BANK2 = [
     "typ": "största fart och acceleration",
     "poang": "(1/1/0)",
     "t": "<p>En vikt med massan 2,5 kg pressas mot en fjäder med fjäderkonstanten 2 500 N/m på ett friktionsfritt bord. Fjädern lagrar energin 11,5 J när vikten släpps.</p><ol type=\"a\"><li>Bestäm viktens största fart.</li><li>Bestäm viktens största acceleration.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v=\\sqrt{\\dfrac{2\\cdot11{,}5}{2{,}5}}\\].</div></li><li><p>Den nås när fjädern har sin naturliga längd.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}0\\) m/s</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(x=\\sqrt{\\dfrac{2\\cdot11{,}5}{2\\,500}}\\approx0{,}096\\) m.</p></li><li><p>\\(a=\\dfrac{kx}{m}\\), precis när vikten släpps.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(96\\) m/s²</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hela energin blir rörelseenergi: \\(E=\\dfrac{mv^2}{2}\\)</p><p>Farten är störst när fjädern har sin naturliga längd.</p><div class=\"facit-matte\">\\[v=\\sqrt{\\frac{2E}{m}}\\]</div><div class=\"facit-matte\">\\[v=\\sqrt{\\frac{2\\cdot11{,}5}{2{,}5}}\\approx3{,}0\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den största farten är cirka 3,0 m/s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fjäderns största hoptryckning: \\(E=\\dfrac{kx^2}{2}\\)</p><div class=\"facit-matte\">\\[x=\\sqrt{\\frac{2E}{k}}\\]</div><div class=\"facit-matte\">\\[x=\\sqrt{\\frac{2\\cdot11{,}5}{2\\,500}}\\approx0{,}0959\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Newtons andra lag: \\(a=\\dfrac{kx}{m}\\)</p><p>Fjäderkraften är störst när vikten släpps.</p><div class=\"facit-matte\">\\[a=\\frac{2\\,500\\cdot0{,}0959}{2{,}5}\\approx96\\ \\mathrm{m/s^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den största accelerationen är cirka 96 m/s².</p></div></div></div>",
     "id": "2.455",
     "miniräknare": true,
     "geogebra": false,
@@ -30822,8 +30824,8 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "Bestäm viktens största fart.",
         "t": "<p>En vikt med massan 2,5 kg pressas mot en fjäder med fjäderkonstanten 2 500 N/m på ett friktionsfritt bord. Fjädern lagrar energin 11,5 J när vikten släpps.</p><p>Bestäm viktens största fart.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v=\\sqrt{\\dfrac{2\\cdot11{,}5}{2{,}5}}\\].</div></li><li><p>Den nås när fjädern har sin naturliga längd.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}0\\) m/s</p></div>",
-        "ledtrad": "<p>All energi blir rörelseenergi.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hela energin blir rörelseenergi: \\(E=\\dfrac{mv^2}{2}\\)</p><p>Farten är störst när fjädern har sin naturliga längd.</p><div class=\"facit-matte\">\\[v=\\sqrt{\\frac{2E}{m}}\\]</div><div class=\"facit-matte\">\\[v=\\sqrt{\\frac{2\\cdot11{,}5}{2{,}5}}\\approx3{,}0\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den största farten är cirka 3,0 m/s.</p></div>",
+        "ledtrad": "<p>Vad har fjäderns energi blivit när farten är som störst?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
@@ -30832,14 +30834,14 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "Bestäm viktens största acceleration.",
         "t": "<p>En vikt med massan 2,5 kg pressas mot en fjäder med fjäderkonstanten 2 500 N/m på ett friktionsfritt bord. Fjädern lagrar energin 11,5 J när vikten släpps.</p><p>Bestäm viktens största acceleration.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(x=\\sqrt{\\dfrac{2\\cdot11{,}5}{2\\,500}}\\approx0{,}096\\) m.</p></li><li><p>\\(a=\\dfrac{kx}{m}\\), precis när vikten släpps.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(96\\) m/s²</p></div>",
-        "ledtrad": "<p>Accelerationen är störst där fjäderkraften är störst.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fjäderns största hoptryckning: \\(E=\\dfrac{kx^2}{2}\\)</p><div class=\"facit-matte\">\\[x=\\sqrt{\\frac{2E}{k}}\\]</div><div class=\"facit-matte\">\\[x=\\sqrt{\\frac{2\\cdot11{,}5}{2\\,500}}\\approx0{,}0959\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Newtons andra lag: \\(a=\\dfrac{kx}{m}\\)</p><p>Fjäderkraften är störst när vikten släpps.</p><div class=\"facit-matte\">\\[a=\\frac{2\\,500\\cdot0{,}0959}{2{,}5}\\approx96\\ \\mathrm{m/s^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den största accelerationen är cirka 96 m/s².</p></div>",
+        "ledtrad": "<p>I vilket läge är fjäderkraften som störst? Hur mycket är fjädern hoptryckt då?</p>",
         "niva": "C",
         "poang": "(0/1/0)",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Mekanisk energi bevaras.</p>",
+    "ledtrad": "<p>När är hela energin rörelseenergi? När är fjäderkraften som störst?</p>",
     "traningsniva": 3,
     "familjNyckel": "fjadrar__fjaderenergi"
   },
@@ -30850,7 +30852,7 @@ window.BANK2 = [
     "typ": "bok på fjäder",
     "poang": "(1/1/1)",
     "t": "<p>En fjäder som väger nästan ingenting har fjäderkonstanten 1 600 N/m.</p><ol type=\"a\"><li>Hur mycket ska den tryckas ihop för att lagra energin 3,20 J?</li><li>Fjädern står vertikalt på golvet. En bok med massan 1,20 kg släpps 0,80 m ovanför fjäderns topp. Hur mycket trycks fjädern ihop som mest?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[x=\\sqrt{\\dfrac{2\\cdot3{,}20}{1\\,600}}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}0632\\) m</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>Boken faller \\(0{,}80+x\\): \\(1{,}20\\cdot9{,}82(0{,}80+x)=\\dfrac{1\\,600x^2}{2}\\).</p></li><li><p>Andragradsekvationen ger den positiva roten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}116\\) m</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin i en fjäder: \\(E=\\dfrac{kx^2}{2}\\), lös ut \\(x\\)</p><div class=\"facit-matte\">\\[x=\\sqrt{\\frac{2E}{k}}\\]</div><div class=\"facit-matte\">\\[x=\\sqrt{\\frac{2\\cdot3{,}20}{1\\,600}}\\approx0{,}0632\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fjädern ska tryckas ihop 0,0632 m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägesenergin blir fjäderenergi: \\(mgh=\\dfrac{kx^2}{2}\\)</p><p>Boken faller \\(0{,}80+x\\) meter innan den stannar.</p><div class=\"facit-matte\">\\[\\begin{aligned}&1{,}20\\cdot9{,}82(0{,}80+x)=\\frac{1\\,600x^2}{2}\\\\&800x^2-11{,}784x-9{,}427=0\\\\&x^2-0{,}01473x-0{,}01178=0\\\\&x=0{,}00737\\pm\\sqrt{0{,}00737^2+0{,}01178}\\end{aligned}\\]</div><p>Hoptryckningen är positiv, så \\(x\\approx0{,}116\\) m.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fjädern trycks ihop 0,12 m som mest.</p></div></div></div>",
     "id": "2.456",
     "miniräknare": true,
     "geogebra": false,
@@ -30889,8 +30891,8 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "Hur mycket ska den tryckas ihop för att lagra energin 3,20 J?",
         "t": "<p>En fjäder som väger nästan ingenting har fjäderkonstanten 1 600 N/m.</p><p>Hur mycket ska den tryckas ihop för att lagra energin 3,20 J?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[x=\\sqrt{\\dfrac{2\\cdot3{,}20}{1\\,600}}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}0632\\) m</p></div>",
-        "ledtrad": "<p>\\(E_p=\\dfrac{kx^2}{2}\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin i en fjäder: \\(E=\\dfrac{kx^2}{2}\\), lös ut \\(x\\)</p><div class=\"facit-matte\">\\[x=\\sqrt{\\frac{2E}{k}}\\]</div><div class=\"facit-matte\">\\[x=\\sqrt{\\frac{2\\cdot3{,}20}{1\\,600}}\\approx0{,}0632\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fjädern ska tryckas ihop 0,0632 m.</p></div>",
+        "ledtrad": "<p>I vilket samband finns energi, fjäderkonstant och hoptryckning?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
@@ -30899,14 +30901,14 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "Fjädern står vertikalt på golvet. En bok med massan 1,20 kg släpps 0,80 m ovanför fjäderns topp. Hur mycket trycks fjädern ihop som mest?",
         "t": "<p>En fjäder som väger nästan ingenting har fjäderkonstanten 1 600 N/m.</p><p>Fjädern står vertikalt på golvet. En bok med massan 1,20 kg släpps 0,80 m ovanför fjäderns topp. Hur mycket trycks fjädern ihop som mest?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Boken faller \\(0{,}80+x\\): \\(1{,}20\\cdot9{,}82(0{,}80+x)=\\dfrac{1\\,600x^2}{2}\\).</p></li><li><p>Andragradsekvationen ger den positiva roten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}116\\) m</p></div>",
-        "ledtrad": "<p>Glöm inte att boken faller även medan fjädern trycks ihop.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägesenergin blir fjäderenergi: \\(mgh=\\dfrac{kx^2}{2}\\)</p><p>Boken faller \\(0{,}80+x\\) meter innan den stannar.</p><div class=\"facit-matte\">\\[\\begin{aligned}&1{,}20\\cdot9{,}82(0{,}80+x)=\\frac{1\\,600x^2}{2}\\\\&800x^2-11{,}784x-9{,}427=0\\\\&x^2-0{,}01473x-0{,}01178=0\\\\&x=0{,}00737\\pm\\sqrt{0{,}00737^2+0{,}01178}\\end{aligned}\\]</div><p>Hoptryckningen är positiv, så \\(x\\approx0{,}116\\) m.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fjädern trycks ihop 0,12 m som mest.</p></div>",
+        "ledtrad": "<p>Hur långt har boken fallit när fjädern är som mest hoptryckt?</p>",
         "niva": "A",
         "poang": "(0/1/1)",
         "traningsniva": 4
       }
     ],
-    "ledtrad": "<p>Energiprincipen.</p>",
+    "ledtrad": "<p>Vilken energi har boken från början? Hur långt har den fallit när fjädern är som mest hoptryckt?</p>",
     "traningsniva": 4,
     "familjNyckel": "fjadrar__fjaderenergi"
   },
@@ -30917,7 +30919,7 @@ window.BANK2 = [
     "typ": "friktionstal mot vägg",
     "poang": "(0/2/0)",
     "t": "<p>En kloss med massan 1,60 kg pressas mot en vertikal vägg med en fjäder (fjäderkonstanten 510 N/m) som är vinkelrät mot väggen. Klossen slutar precis glida nedåt när fjädern är hoptryckt 3,9 cm. Bestäm friktionstalet.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Normalkraften är fjäderkraften \\(510\\cdot0{,}039\\approx19{,}9\\) N.</p></li><li><div class=\"facit-berakning\"><p>Friktionen ska bära tyngden:</p><div class=\"facit-matte\">\\[\\mu=\\dfrac{1{,}60\\cdot9{,}82}{19{,}9}\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}79\\) </p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Normalkraften är lika stor som fjäderkraften: \\(F_N=kx\\)</p><div class=\"facit-matte\">\\[F_N=510\\cdot0{,}039\\approx19{,}9\\ \\mathrm{N}\\]</div></li><li><p class=\"facit-rubrik\">Friktionskraften är lika stor som tyngdkraften: \\(\\mu F_N=mg\\)</p><div class=\"facit-matte\">\\[\\mu=\\frac{mg}{F_N}\\]</div><div class=\"facit-matte\">\\[\\mu=\\frac{1{,}60\\cdot9{,}82}{19{,}9}\\approx0{,}79\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Friktionstalet är 0,79.</p></div>",
     "id": "2.457",
     "miniräknare": true,
     "geogebra": false,
@@ -30931,7 +30933,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Vilken kraft är normalkraft här?</p>",
+    "ledtrad": "<p>Vilken kraft trycker klossen mot väggen? Vilken kraft håller den uppe?</p>",
     "traningsniva": 3,
     "familjNyckel": "fjadrar__hookes_lag_och_fjaderkonstant"
   },
@@ -30942,7 +30944,7 @@ window.BANK2 = [
     "typ": "leksaksgevär",
     "poang": "(2/0/0)",
     "t": "<p>Ett leksaksgevär har en fjäder med fjäderkonstanten 50,0 N/m som trycks ihop 15,0 cm. Det skjuter en kula med massan 2,0 g.</p><ol type=\"a\"><li>Hur stor energi är lagrad i fjädern?</li><li>Vilken fart får kulan? Bortse från friktion.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[E=\\dfrac{50{,}0\\cdot0{,}150^2}{2}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}562\\) J</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v=\\sqrt{\\dfrac{2\\cdot0{,}5625}{0{,}0020}}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(23{,}7\\) m/s</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin i en fjäder: \\(E=\\dfrac{kx^2}{2}\\)</p><div class=\"facit-matte\">\\[E=\\frac{50{,}0\\cdot0{,}150^2}{2}\\approx0{,}563\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Energin är 0,563 J.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fjäderenergin blir rörelseenergi: \\(\\dfrac{kx^2}{2}=\\dfrac{mv^2}{2}\\)</p><p>Kulans massa är 2,0 g = 0,0020 kg.</p><div class=\"facit-matte\">\\[v=\\sqrt{\\frac{kx^2}{m}}\\]</div><div class=\"facit-matte\">\\[v=\\sqrt{\\frac{50{,}0\\cdot0{,}150^2}{0{,}0020}}\\approx24\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kulan får farten 24 m/s.</p></div></div></div>",
     "id": "2.458",
     "miniräknare": true,
     "geogebra": false,
@@ -30980,8 +30982,8 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "Hur stor energi är lagrad i fjädern?",
         "t": "<p>Ett leksaksgevär har en fjäder med fjäderkonstanten 50,0 N/m som trycks ihop 15,0 cm. Det skjuter en kula med massan 2,0 g.</p><p>Hur stor energi är lagrad i fjädern?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[E=\\dfrac{50{,}0\\cdot0{,}150^2}{2}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}562\\) J</p></div>",
-        "ledtrad": "<p>\\(E_p=\\dfrac{kx^2}{2}\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin i en fjäder: \\(E=\\dfrac{kx^2}{2}\\)</p><div class=\"facit-matte\">\\[E=\\frac{50{,}0\\cdot0{,}150^2}{2}\\approx0{,}563\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Energin är 0,563 J.</p></div>",
+        "ledtrad": "<p>Vilket samband ger energin i fjädern? Vilken enhet ska hoptryckningen ha?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
@@ -30990,14 +30992,14 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "Vilken fart får kulan? Bortse från friktion.",
         "t": "<p>Ett leksaksgevär har en fjäder med fjäderkonstanten 50,0 N/m som trycks ihop 15,0 cm. Det skjuter en kula med massan 2,0 g.</p>Den lagrade energin är 0,563 J.<p>Vilken fart får kulan? Bortse från friktion.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v=\\sqrt{\\dfrac{2\\cdot0{,}5625}{0{,}0020}}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(23{,}7\\) m/s</p></div>",
-        "ledtrad": "<p>All energi blir rörelseenergi.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fjäderenergin blir rörelseenergi: \\(\\dfrac{kx^2}{2}=\\dfrac{mv^2}{2}\\)</p><p>Kulans massa är 2,0 g = 0,0020 kg.</p><div class=\"facit-matte\">\\[v=\\sqrt{\\frac{kx^2}{m}}\\]</div><div class=\"facit-matte\">\\[v=\\sqrt{\\frac{50{,}0\\cdot0{,}150^2}{0{,}0020}}\\approx24\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kulan får farten 24 m/s.</p></div>",
+        "ledtrad": "<p>Hur stor energi får kulan? Vilken enhet ska massan ha?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>Energiprincipen.</p>",
+    "ledtrad": "<p>Vilket samband ger energin i fjädern? Vad blir energin när kulan skjuts iväg?</p>",
     "traningsniva": 2,
     "familjNyckel": "fjadrar__fjaderenergi"
   },
@@ -31008,7 +31010,7 @@ window.BANK2 = [
     "typ": "kloss i vila med fjäder",
     "poang": "(0/1/0)",
     "t": "<p>En kloss med massan 0,80 kg ligger på ett bord och är fäst i en fjäder (59 N/m) som sitter i en vägg. Friktionstalet är 0,74. Hur långt kan man dra ut klossen så att den fortfarande ligger still när man släpper?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Fjäderkraften får högst vara lika stor som största friktionskraften:</p><div class=\"facit-matte\">\\[kx=\\mu mg\\iff x=\\dfrac{0{,}74\\cdot0{,}80\\cdot9{,}82}{59}\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}099\\) m</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I gränsfallet är krafterna lika stora: \\(kx=\\mu mg\\)</p><p>Fjäderkraften är då lika stor som den största friktionskraften.</p><div class=\"facit-matte\">\\[x=\\frac{\\mu mg}{k}\\]</div><div class=\"facit-matte\">\\[x=\\frac{0{,}74\\cdot0{,}80\\cdot9{,}82}{59}\\approx0{,}099\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Klossen kan dras ut högst 0,099 m, alltså 9,9 cm.</p></div>",
     "id": "2.459",
     "miniräknare": true,
     "geogebra": false,
@@ -31022,7 +31024,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Jämför fjäderkraften med största friktionskraften.</p>",
+    "ledtrad": "<p>Vilken kraft försöker flytta klossen? Hur stor kan friktionskraften högst bli?</p>",
     "traningsniva": 3,
     "svarEnhet": "m",
     "familjNyckel": "fjadrar__hookes_lag_och_fjaderkonstant"
@@ -31034,7 +31036,7 @@ window.BANK2 = [
     "typ": "dra låda med fjäder",
     "poang": "(0/2/0)",
     "t": "<p>En låda med massan 7,00 kg dras på friktionsfri is med en horisontell fjäder (415 N/m). Den startar från stillastående och flyttas 4,00 m på 0,750 s med konstant acceleration. Hur mycket är fjädern förlängd?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(a=\\dfrac{2s}{t^2}=\\dfrac{8{,}00}{0{,}750^2}\\approx14{,}2\\) m/s².</p></li><li><p>\\(F=ma\\approx99{,}6\\) N.</p></li><li><div class=\"facit-matte\">\\[x=\\dfrac{F}{k}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}240\\) m</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Accelerationen: \\(s=\\dfrac{at^2}{2}\\), lös ut \\(a\\)</p><div class=\"facit-matte\">\\[a=\\frac{2s}{t^2}\\]</div><div class=\"facit-matte\">\\[a=\\frac{2\\cdot4{,}00}{0{,}750^2}\\approx14{,}2\\ \\mathrm{m/s^2}\\]</div></li><li><p class=\"facit-rubrik\">Fjäderkraften ger accelerationen: \\(kx=ma\\)</p><div class=\"facit-matte\">\\[x=\\frac{ma}{k}\\]</div><div class=\"facit-matte\">\\[x=\\frac{7{,}00\\cdot14{,}22}{415}\\approx0{,}240\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fjädern är förlängd 0,240 m.</p></div>",
     "id": "2.460",
     "miniräknare": true,
     "geogebra": false,
@@ -31048,7 +31050,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Bestäm accelerationen först.</p>",
+    "ledtrad": "<p>Vilken acceleration har lådan? Vilken kraft ger den accelerationen?</p>",
     "traningsniva": 3,
     "svarEnhet": "m",
     "familjNyckel": "fjadrar__hookes_lag_och_fjaderkonstant"
@@ -31060,7 +31062,7 @@ window.BANK2 = [
     "typ": "kula fastnar i kloss med fjäder",
     "poang": "(1/2/0)",
     "t": "<p>En kula med massan 7,50 g och farten 495 m/s fastnar i en träkloss med massan 1,76 kg. Klossen ligger stilla på ett friktionsfritt underlag och är fäst i en fjäder med fjäderkonstanten 85,0 N/m.</p><ol type=\"a\"><li>Vilken fart har kula och kloss direkt efter träffen?</li><li>Hur mycket trycks fjädern ihop som mest?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Rörelsemängden bevaras:</p><div class=\"facit-matte\">\\[v=\\dfrac{0{,}00750\\cdot495}{1{,}7675}\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}10\\) m/s</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\dfrac{1{,}7675v^2}{2}=\\dfrac{85{,}0x^2}{2}\\iff x=v\\sqrt{\\dfrac{1{,}7675}{85{,}0}}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}303\\) m</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rörelsemängden bevaras: \\(m_1v_1=(m_1+m_2)v\\)</p><div class=\"facit-matte\">\\[v=\\frac{0{,}00750\\cdot495}{0{,}00750+1{,}76}\\approx2{,}10\\ \\mathrm{m/s}\\]</div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><p class=\"facit-svar\"><strong>Svar:</strong> Farten är 2,10 m/s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rörelseenergin blir fjäderenergi: \\(\\dfrac{mv^2}{2}=\\dfrac{kx^2}{2}\\)</p><p>Kulan och klossen har tillsammans massan 1,7675 kg.</p><div class=\"facit-matte\">\\[x=\\sqrt{\\frac{mv^2}{k}}\\]</div><div class=\"facit-matte\">\\[x=\\sqrt{\\frac{1{,}7675\\cdot2{,}10^2}{85{,}0}}\\approx0{,}303\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fjädern trycks ihop 0,303 m som mest.</p></div></div></div>",
     "id": "2.461",
     "miniräknare": true,
     "geogebra": false,
@@ -31099,8 +31101,8 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "Vilken fart har kula och kloss direkt efter träffen?",
         "t": "<p>En kula med massan 7,50 g och farten 495 m/s fastnar i en träkloss med massan 1,76 kg. Klossen ligger stilla på ett friktionsfritt underlag och är fäst i en fjäder med fjäderkonstanten 85,0 N/m.</p><p>Vilken fart har kula och kloss direkt efter träffen?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Rörelsemängden bevaras:</p><div class=\"facit-matte\">\\[v=\\dfrac{0{,}00750\\cdot495}{1{,}7675}\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}10\\) m/s</p></div>",
-        "ledtrad": "<p>Använd rörelsemängdens bevarande.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rörelsemängden bevaras: \\(m_1v_1=(m_1+m_2)v\\)</p><div class=\"facit-matte\">\\[v=\\frac{0{,}00750\\cdot495}{0{,}00750+1{,}76}\\approx2{,}10\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Farten är 2,10 m/s.</p></div>",
+        "ledtrad": "<p>Vad bevaras när kulan fastnar i klossen?</p>",
         "niva": "C",
         "poang": "(1/1/0)",
         "traningsniva": 3
@@ -31109,14 +31111,14 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "Hur mycket trycks fjädern ihop som mest?",
         "t": "<p>En kula med massan 7,50 g och farten 495 m/s fastnar i en träkloss med massan 1,76 kg. Klossen ligger stilla på ett friktionsfritt underlag och är fäst i en fjäder med fjäderkonstanten 85,0 N/m.</p>Direkt efter träffen är farten 2,10 m/s.<p>Hur mycket trycks fjädern ihop som mest?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\dfrac{1{,}7675v^2}{2}=\\dfrac{85{,}0x^2}{2}\\iff x=v\\sqrt{\\dfrac{1{,}7675}{85{,}0}}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}303\\) m</p></div>",
-        "ledtrad": "<p>Rörelseenergin blir fjäderenergi.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rörelsemängden bevaras: \\(m_1v_1=(m_1+m_2)v\\)</p><div class=\"facit-matte\">\\[v=\\frac{0{,}00750\\cdot495}{0{,}00750+1{,}76}\\approx2{,}10\\ \\mathrm{m/s}\\]</div></li><li><p class=\"facit-rubrik\">Rörelseenergin blir fjäderenergi: \\(\\dfrac{mv^2}{2}=\\dfrac{kx^2}{2}\\)</p><p>Kulan och klossen har tillsammans massan 1,7675 kg.</p><div class=\"facit-matte\">\\[x=\\sqrt{\\frac{mv^2}{k}}\\]</div><div class=\"facit-matte\">\\[x=\\sqrt{\\frac{1{,}7675\\cdot2{,}10^2}{85{,}0}}\\approx0{,}303\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fjädern trycks ihop 0,303 m som mest.</p></div>",
+        "ledtrad": "<p>Vilken fart har klossen direkt efter träffen? Vad blir rörelseenergin när klossen stannar?</p>",
         "niva": "C",
         "poang": "(0/1/0)",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Stöten är inte elastisk, men efteråt bevaras mekanisk energi.</p>",
+    "ledtrad": "<p>Vad bevaras när kulan fastnar i klossen? Vad bevaras när klossen sedan trycker ihop fjädern?</p>",
     "traningsniva": 3,
     "familjNyckel": "fjadrar__fjaderenergi"
   },
@@ -31127,7 +31129,7 @@ window.BANK2 = [
     "typ": "friktionstal ur glidsträcka",
     "poang": "(0/2/0)",
     "t": "<p>En kloss med massan 0,50 kg pressas mot en horisontell fjäder (100 N/m) så att den trycks ihop 0,20 m och släpps. Klossen glider 1,00 m från startpunkten innan den stannar. Bestäm friktionstalet.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\dfrac{100\\cdot0{,}20^2}{2}=2{,}0\\) J \\(=\\mu mgs\\iff\\mu=\\dfrac{2{,}0}{0{,}50\\cdot9{,}82\\cdot1{,}00}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}41\\) </p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin i en fjäder: \\(E=\\dfrac{kx^2}{2}\\)</p><div class=\"facit-matte\">\\[E=\\frac{100\\cdot0{,}20^2}{2}=2{,}0\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Energin blir friktionsarbete: \\(E=\\mu mg\\cdot s\\)</p><div class=\"facit-matte\">\\[\\mu=\\frac{E}{mgs}\\]</div><div class=\"facit-matte\">\\[\\mu=\\frac{2{,}0}{0{,}50\\cdot9{,}82\\cdot1{,}00}\\approx0{,}41\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Friktionstalet är 0,41.</p></div>",
     "id": "2.462",
     "miniräknare": true,
     "geogebra": false,
@@ -31141,7 +31143,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Fjäderenergin går åt till friktionsarbete.</p>",
+    "ledtrad": "<p>Hur mycket energi finns i fjädern? Vad går den åt till medan klossen glider?</p>",
     "traningsniva": 3,
     "familjNyckel": "fjadrar__fjaderenergi"
   },
@@ -31152,7 +31154,7 @@ window.BANK2 = [
     "typ": "fjäder i hisschakt",
     "poang": "(0/1/2)",
     "t": "<p>Kabeln till en hiss med massan 2 000 kg går av. Nödbromsarna ger den konstanta bromskraften 17 kN. Hissen träffar en fjäder i botten med farten 4,00 m/s och stannar när fjädern tryckts ihop 2,00 m. Hur stor är fjäderkonstanten?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\dfrac{mv^2}{2}+mgx=F_bx+\\dfrac{kx^2}{2}\\].</div></li><li><div class=\"facit-matte\">\\[16\\,000+39\\,280=34\\,000+2k\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(10\\,640\\) N/m</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin bevaras medan fjädern trycks ihop</p><p>Rörelseenergin och lägesenergin blir bromsarbete och fjäderenergi. Hissen rör sig sträckan \\(x=2{,}00\\) m.</p><div class=\"facit-matte\">\\[\\frac{mv^2}{2}+mgx=F_\\text{broms}\\cdot x+\\frac{kx^2}{2}\\]</div></li><li><p class=\"facit-rubrik\">Beräkna energierna</p><div class=\"facit-matte\">\\[\\frac{2\\,000\\cdot4{,}00^2}{2}=16\\,000\\ \\mathrm{J}\\]</div><div class=\"facit-matte\">\\[2\\,000\\cdot9{,}82\\cdot2{,}00=39\\,280\\ \\mathrm{J}\\]</div><div class=\"facit-matte\">\\[17\\,000\\cdot2{,}00=34\\,000\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Lös ut fjäderkonstanten</p><div class=\"facit-matte\">\\[\\begin{aligned}&16\\,000+39\\,280=34\\,000+\\frac{k\\cdot2{,}00^2}{2}\\\\&21\\,280=2{,}00k\\\\&k=10\\,640\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fjäderkonstanten är cirka 11 000 N/m.</p></div>",
     "id": "2.463",
     "miniräknare": true,
     "geogebra": false,
@@ -31166,7 +31168,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Ställ upp energin för inbromsningssträckan.</p>",
+    "ledtrad": "<p>Vilken energi har hissen när den träffar fjädern? Vad har den energin blivit när hissen står stilla?</p>",
     "traningsniva": 5,
     "svarEnhet": "N/m",
     "familjNyckel": "fjadrar__fjaderenergi"
@@ -31178,7 +31180,7 @@ window.BANK2 = [
     "typ": "kulans fart ur fjäderpendel",
     "poang": "(0/1/2)",
     "t": "<p>Åke skjuter en kula med massan 7,870 g in i ett träblock med massan 4,148 kg som är fäst i en fjäder med fjäderkonstanten 162,7 N/m. Kulan fastnar och fjädern trycks ihop högst 9,460 cm. Vilken fart hade kulan? Bortse från friktion.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Efter stöten: \\(v=x\\sqrt{\\dfrac kM}=0{,}09460\\sqrt{\\dfrac{162{,}7}{4{,}156}}\\approx0{,}592\\) m/s.</p></li><li><div class=\"facit-berakning\"><p>Rörelsemängd:</p><div class=\"facit-matte\">\\[v_0=\\dfrac{4{,}156\\cdot0{,}592}{0{,}00787}\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(313\\) m/s</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rörelseenergin blir fjäderenergi: \\(\\dfrac{mv^2}{2}=\\dfrac{kx^2}{2}\\)</p><p>Blocket och kulan har tillsammans massan 4,15587 kg.</p><div class=\"facit-matte\">\\[v=\\sqrt{\\frac{kx^2}{m}}\\]</div><div class=\"facit-matte\">\\[v=\\sqrt{\\frac{162{,}7\\cdot0{,}09460^2}{4{,}15587}}\\approx0{,}5919\\ \\mathrm{m/s}\\]</div></li><li><p class=\"facit-rubrik\">Rörelsemängden bevaras: \\(m_\\text{kula}v_0=mv\\)</p><div class=\"facit-matte\">\\[v_0=\\frac{4{,}15587\\cdot0{,}5919}{0{,}007870}\\approx312{,}6\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kulans fart var 312,6 m/s.</p></div>",
     "id": "2.464",
     "miniräknare": true,
     "geogebra": false,
@@ -31192,7 +31194,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Arbeta baklänges: först energi, sedan rörelsemängd.</p>",
+    "ledtrad": "<p>Börja från slutet. Vilken fart hade blocket och kulan direkt efter träffen? Vad bevarades i själva träffen?</p>",
     "traningsniva": 5,
     "svarEnhet": "m/s",
     "familjNyckel": "fjadrar__fjaderenergi"
@@ -31795,7 +31797,7 @@ window.BANK2 = [
     "typ": "beräkna farten i pendelns lägsta läge med energiprincipen, ur text, sökt fart",
     "poang": "(2/0/0)",
     "t": "<p>En pendelkula lyfts 12 cm över sitt lägsta läge och släpps. Bortse från luftmotståndet.</p><p>Bestäm kulans fart när den passerar det lägsta läget.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">All lägesenergi omvandlas till rörelseenergi.</p></li><li><div class=\"facit-matte\">\\[mgh=\\tfrac12mv^2\\quad\\Longrightarrow\\quad v=\\sqrt{2gh}\\]\\[v=\\sqrt{2\\cdot9{,}82\\cdot0{,}12}=1{,}54\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Farten är \\(1{,}5\\ \\mathrm{m/s}\\).</p><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\">Massan faller bort, och snörets längd spelar ingen roll.</p></li><li><p class=\"facit-not\">Det är bara fallhöjden som avgör farten i lägsta läget.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin bevaras: \\(mgh=\\dfrac{mv^2}{2}\\)</p><p>Massan förkortas bort. Höjden är 12 cm = 0,12 m.</p><div class=\"facit-matte\">\\[v=\\sqrt{2gh}\\]</div><div class=\"facit-matte\">\\[v=\\sqrt{2\\cdot9{,}82\\cdot0{,}12}\\approx1{,}54\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Farten är cirka 1,5 m/s.</p></div>",
     "familj": "Tyngdacceleration, energi och pendelförsök",
     "formaga": [
       "procedur"
@@ -31808,7 +31810,7 @@ window.BANK2 = [
     "svarFormat": "numeriskt",
     "svarEnhet": "m/s",
     "familjNyckelTidigare": "pendlar__pendel_och_energi",
-    "ledtrad": "<p>All lägesenergi omvandlas till rörelseenergi. För små utslag hos en matematisk pendel gäller \\(T=2\\pi\\sqrt{l/g}\\).</p>",
+    "ledtrad": "<p>Vilken energi har kulan när den släpps? Vad har den blivit i det lägsta läget?</p>",
     "familjTidigare": [
       "Matematisk och konisk pendel"
     ],
@@ -55883,7 +55885,7 @@ window.BANK2 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>En grupp bestämmer \\(g\\) med en pendel. De mäter \\(L=(0{,}800\\pm0{,}004)\\ \\mathrm m\\) och \\(T=(1{,}79\\pm0{,}02)\\ \\mathrm s\\). Bedöm vilken mätning som bidrar mest till den relativa osäkerheten i \\(g\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Längden förekommer i första potens, så dess relativa bidrag är ungefär</p></li><li><p>\\[\\frac{\\Delta L}{L}=\\frac{0{,}004}{0{,}800}=0{,}5\\,\\%.\\]</p></li><li><p>Perioden är kvadrerad i nämnaren, så dess relativa bidrag blir ungefär</p></li><li><p>\\[2\\frac{\\Delta T}{T}=2\\frac{0{,}02}{1{,}79}\\approx2{,}2\\,\\%.\\]</p></li><li><p>Periodmätningen dominerar.</p></li><li><p>Fler perioder bör därför tidtas tillsammans för att minska reaktionstidens relativa betydelse.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Så beräknas \\(g\\): \\(g=\\dfrac{4\\pi^2L}{T^2}\\)</p><p>Längden är upphöjd till 1 och perioden till 2. Den relativa osäkerheten i perioden räknas därför dubbelt.</p></li><li><p class=\"facit-rubrik\">Längdens bidrag till osäkerheten</p><div class=\"facit-matte\">\\[\\frac{\\Delta L}{L}=\\frac{0{,}004}{0{,}800}=0{,}005=0{,}5\\ \\%\\]</div></li><li><p class=\"facit-rubrik\">Periodens bidrag till osäkerheten</p><div class=\"facit-matte\">\\[2\\cdot\\frac{\\Delta T}{T}=\\frac{2\\cdot0{,}02}{1{,}79}\\approx0{,}022=2{,}2\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Periodmätningen bidrar mest, cirka 2,2 % mot 0,5 %. Osäkerheten blir mindre om många perioder mäts i följd.</p></div>",
     "familj": "Tyngdacceleration, energi och pendelförsök",
     "formaga": [
       "begrepp",
@@ -55895,7 +55897,7 @@ window.BANK2 = [
     "självrättning": false,
     "miniräknare": true,
     "geogebra": false,
-    "ledtrad": "<p>Jämför \\(\\Delta L/L\\) med \\(2\\Delta T/T\\), eftersom perioden är upphöjd till två.</p>",
+    "ledtrad": "<p>Vilken exponent har längden respektive perioden i formeln för \\(g\\)? Hur påverkar exponenten den relativa osäkerheten?</p>",
     "familjTidigare": [
       "Experiment, felberäkning och modellprövning"
     ],
@@ -55974,7 +55976,7 @@ window.BANK2 = [
     "typ": "lampor som svänger",
     "poang": "(2/0/0)",
     "t": "<p>Lampor hänger i 1,50 m långa sladdar och sätts i svängning av en sprängning.</p><ol type=\"a\"><li>Beräkna perioden.</li><li>Beräkna frekvensen.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[T=2\\pi\\sqrt{\\dfrac{1{,}50}{9{,}82}}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}46\\) s</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[f=\\dfrac1T\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}407\\) Hz</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pendelns period: \\(T=2\\pi\\sqrt{\\dfrac{l}{g}}\\)</p><div class=\"facit-matte\">\\[T=2\\pi\\sqrt{\\frac{1{,}50}{9{,}82}}\\approx2{,}46\\ \\mathrm{s}\\]</div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><p class=\"facit-svar\"><strong>Svar:</strong> Perioden är 2,46 s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Frekvens: \\(f=\\dfrac{1}{T}\\)</p><div class=\"facit-matte\">\\[f=\\frac{1}{2{,}456}\\approx0{,}407\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Frekvensen är 0,407 Hz.</p></div></div></div>",
     "id": "2.488",
     "miniräknare": true,
     "geogebra": false,
@@ -56012,8 +56014,8 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "Beräkna perioden.",
         "t": "<p>Lampor hänger i 1,50 m långa sladdar och sätts i svängning av en sprängning.</p><p>Beräkna perioden.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[T=2\\pi\\sqrt{\\dfrac{1{,}50}{9{,}82}}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}46\\) s</p></div>",
-        "ledtrad": "<p>Plan pendel.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pendelns period: \\(T=2\\pi\\sqrt{\\dfrac{l}{g}}\\)</p><div class=\"facit-matte\">\\[T=2\\pi\\sqrt{\\frac{1{,}50}{9{,}82}}\\approx2{,}46\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perioden är 2,46 s.</p></div>",
+        "ledtrad": "<p>Lamporna svänger som pendlar. Vilka storheter bestämmer perioden?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
@@ -56022,14 +56024,14 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "Beräkna frekvensen.",
         "t": "<p>Lampor hänger i 1,50 m långa sladdar och sätts i svängning av en sprängning.</p>Perioden är 2,46 s.<p>Beräkna frekvensen.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[f=\\dfrac1T\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}407\\) Hz</p></div>",
-        "ledtrad": "<p>\\(f=\\dfrac1T\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pendelns period: \\(T=2\\pi\\sqrt{\\dfrac{l}{g}}\\)</p><div class=\"facit-matte\">\\[T=2\\pi\\sqrt{\\frac{1{,}50}{9{,}82}}\\approx2{,}46\\ \\mathrm{s}\\]</div></li><li><p class=\"facit-rubrik\">Frekvens: \\(f=\\dfrac{1}{T}\\)</p><div class=\"facit-matte\">\\[f=\\frac{1}{2{,}456}\\approx0{,}407\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Frekvensen är 0,407 Hz.</p></div>",
+        "ledtrad": "<p>Hur lång tid tar en svängning? Hur många hinns med på en sekund?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
       }
     ],
-    "ledtrad": "<p>\\(T=2\\pi\\sqrt{\\dfrac lg}\\).</p>",
+    "ledtrad": "<p>Lamporna svänger som pendlar. Vilka storheter bestämmer perioden?</p>",
     "traningsniva": 1,
     "familjNyckel": "pendlar__pendelns_period"
   },
@@ -56040,7 +56042,7 @@ window.BANK2 = [
     "typ": "pendel i kyrktorn",
     "poang": "(1/0/0)",
     "t": "<p>En liten vikt hänger i ett 10,0 m långt snöre i ett kyrktorn och svänger med små utslag. Vilken frekvens har svängningen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(T=2\\pi\\sqrt{\\dfrac{10{,}0}{9{,}82}}\\approx6{,}34\\) s.</p></li><li><div class=\"facit-matte\">\\[f=\\dfrac1T\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}158\\) Hz</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pendelns period: \\(T=2\\pi\\sqrt{\\dfrac{l}{g}}\\)</p><div class=\"facit-matte\">\\[T=2\\pi\\sqrt{\\frac{10{,}0}{9{,}82}}\\approx6{,}34\\ \\mathrm{s}\\]</div></li><li><p class=\"facit-rubrik\">Frekvens: \\(f=\\dfrac{1}{T}\\)</p><div class=\"facit-matte\">\\[f=\\frac{1}{6{,}34}\\approx0{,}158\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Frekvensen är 0,158 Hz.</p></div>",
     "id": "2.489",
     "miniräknare": true,
     "geogebra": false,
@@ -56054,7 +56056,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Bestäm perioden först.</p>",
+    "ledtrad": "<p>Vad behöver du veta om svängningen för att få frekvensen?</p>",
     "traningsniva": 2,
     "svarEnhet": "Hz",
     "familjNyckel": "pendlar__pendelns_period"
@@ -56092,7 +56094,7 @@ window.BANK2 = [
     "typ": "period vid ekvator och pol",
     "poang": "(0/1/0)",
     "t": "<p>Tyngdaccelerationen är 9,78 m/s² vid ekvatorn och 9,83 m/s² vid polerna. Hur mycket längre är perioden för en 2,00 m lång pendel vid ekvatorn?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\Delta T=2\\pi\\sqrt{2{,}00}\\left(\\dfrac1{\\sqrt{9{,}78}}-\\dfrac1{\\sqrt{9{,}83}}\\right)\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7{,}24\\) ms</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pendelns period vid ekvatorn: \\(T=2\\pi\\sqrt{\\dfrac{l}{g}}\\)</p><div class=\"facit-matte\">\\[T=2\\pi\\sqrt{\\frac{2{,}00}{9{,}78}}\\approx2{,}841348\\ \\mathrm{s}\\]</div></li><li><p class=\"facit-rubrik\">Pendelns period vid polerna</p><div class=\"facit-matte\">\\[T=2\\pi\\sqrt{\\frac{2{,}00}{9{,}83}}\\approx2{,}834113\\ \\mathrm{s}\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden</p><div class=\"facit-matte\">\\[2{,}841348-2{,}834113=0{,}007235\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perioden är 7,2 ms längre vid ekvatorn.</p></div>",
     "id": "2.491",
     "miniräknare": true,
     "geogebra": false,
@@ -56106,7 +56108,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Räkna med många decimaler.</p>",
+    "ledtrad": "<p>Hur stor är perioden på varje plats? Hur många decimaler behövs för att se skillnaden?</p>",
     "traningsniva": 3,
     "svarEnhet": "ms",
     "familjNyckel": "pendlar__tyngdacceleration_energi_och_pendelforsok"
@@ -56118,7 +56120,7 @@ window.BANK2 = [
     "typ": "pendellängd ur svängningar",
     "poang": "(2/0/0)",
     "t": "<p>En plan pendel gör 25 hela svängningar på 32 s.</p><ol type=\"a\"><li>Bestäm perioden.</li><li>Bestäm pendelns längd.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[T=\\dfrac{32}{25}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}3\\) s</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[l=\\dfrac{9{,}82\\cdot1{,}28^2}{4\\pi^2}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}41\\) m</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Perioden är tiden för en hel svängning</p><div class=\"facit-matte\">\\[T=\\frac{32}{25}=1{,}28\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perioden är cirka 1,3 s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Perioden är tiden för en hel svängning</p><div class=\"facit-matte\">\\[T=\\frac{32}{25}=1{,}28\\ \\mathrm{s}\\]</div></li><li><p class=\"facit-rubrik\">Pendelns period: \\(T=2\\pi\\sqrt{\\dfrac{l}{g}}\\), lös ut \\(l\\)</p><div class=\"facit-matte\">\\[l=\\frac{gT^2}{4\\pi^2}\\]</div><div class=\"facit-matte\">\\[l=\\frac{9{,}82\\cdot1{,}28^2}{4\\pi^2}\\approx0{,}41\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Pendeln är cirka 0,41 m lång.</p></div></div></div>",
     "id": "2.492",
     "miniräknare": true,
     "geogebra": false,
@@ -56156,8 +56158,8 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "Bestäm perioden.",
         "t": "<p>En plan pendel gör 25 hela svängningar på 32 s.</p><p>Bestäm perioden.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[T=\\dfrac{32}{25}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}3\\) s</p></div>",
-        "ledtrad": "<p>Tiden delat med antal svängningar.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Perioden är tiden för en hel svängning</p><div class=\"facit-matte\">\\[T=\\frac{32}{25}=1{,}28\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perioden är cirka 1,3 s.</p></div>",
+        "ledtrad": "<p>Hur lång tid tar en enda svängning?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
@@ -56166,14 +56168,14 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "Bestäm pendelns längd.",
         "t": "<p>En plan pendel gör 25 hela svängningar på 32 s.</p>Perioden är 1,28 s.<p>Bestäm pendelns längd.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[l=\\dfrac{9{,}82\\cdot1{,}28^2}{4\\pi^2}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}41\\) m</p></div>",
-        "ledtrad": "<p>Lös ut \\(l\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Perioden är tiden för en hel svängning</p><div class=\"facit-matte\">\\[T=\\frac{32}{25}=1{,}28\\ \\mathrm{s}\\]</div></li><li><p class=\"facit-rubrik\">Pendelns period: \\(T=2\\pi\\sqrt{\\dfrac{l}{g}}\\), lös ut \\(l\\)</p><div class=\"facit-matte\">\\[l=\\frac{gT^2}{4\\pi^2}\\]</div><div class=\"facit-matte\">\\[l=\\frac{9{,}82\\cdot1{,}28^2}{4\\pi^2}\\approx0{,}41\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Pendeln är cirka 0,41 m lång.</p></div>",
+        "ledtrad": "<p>Vilken period har pendeln? Hur löser du ut längden ur formeln för perioden?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>\\(T=2\\pi\\sqrt{\\dfrac lg}\\).</p>",
+    "ledtrad": "<p>Hur lång tid tar en svängning? I vilket samband finns period och längd?</p>",
     "traningsniva": 2,
     "familjNyckel": "pendlar__pendelns_period"
   },
@@ -56210,7 +56212,7 @@ window.BANK2 = [
     "typ": "vad påverkar pendelns period",
     "poang": "(3/0/0)",
     "t": "<p>En plan pendel har perioden 4,00 s.</p><ol type=\"a\"><li>Vilken blir perioden om massan fördubblas?</li><li>Vilken blir perioden om längden fördubblas?</li><li>Vilken blir perioden om längden halveras?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><p>Perioden beror inte på massan.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4{,}00\\) s</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[4{,}00\\sqrt2\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5{,}66\\) s</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\dfrac{4{,}00}{\\sqrt2}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}83\\) s</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pendelns period: \\(T=2\\pi\\sqrt{\\dfrac{l}{g}}\\)</p><p>Massan finns inte med i formeln.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perioden är fortfarande 4,00 s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Perioden är proportionell mot \\(\\sqrt{l}\\)</p><p>Dubbla längden ger faktorn \\(\\sqrt{2}\\).</p><div class=\"facit-matte\">\\[T=4{,}00\\cdot\\sqrt{2}\\approx5{,}66\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perioden blir 5,66 s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Perioden är proportionell mot \\(\\sqrt{l}\\)</p><p>Halva längden ger faktorn \\(\\dfrac{1}{\\sqrt{2}}\\).</p><div class=\"facit-matte\">\\[T=\\frac{4{,}00}{\\sqrt{2}}\\approx2{,}83\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perioden blir 2,83 s.</p></div></div></div>",
     "id": "2.494",
     "miniräknare": true,
     "geogebra": false,
@@ -56253,8 +56255,8 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "Vilken blir perioden om massan fördubblas?",
         "t": "<p>En plan pendel har perioden 4,00 s.</p><p>Vilken blir perioden om massan fördubblas?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Perioden beror inte på massan.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4{,}00\\) s</p></div>",
-        "ledtrad": "<p>Finns massan i formeln?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pendelns period: \\(T=2\\pi\\sqrt{\\dfrac{l}{g}}\\)</p><p>Massan finns inte med i formeln.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perioden är fortfarande 4,00 s.</p></div>",
+        "ledtrad": "<p>Finns massan med i formeln för perioden?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
@@ -56263,8 +56265,8 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "Vilken blir perioden om längden fördubblas?",
         "t": "<p>En plan pendel har perioden 4,00 s.</p><p>Vilken blir perioden om längden fördubblas?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[4{,}00\\sqrt2\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5{,}66\\) s</p></div>",
-        "ledtrad": "<p>\\(T\\sim\\sqrt l\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Perioden är proportionell mot \\(\\sqrt{l}\\)</p><p>Dubbla längden ger faktorn \\(\\sqrt{2}\\).</p><div class=\"facit-matte\">\\[T=4{,}00\\cdot\\sqrt{2}\\approx5{,}66\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perioden blir 5,66 s.</p></div>",
+        "ledtrad": "<p>Var i formeln för perioden står längden? Vad händer med roten när längden fördubblas?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
@@ -56273,14 +56275,14 @@ window.BANK2 = [
         "etikett": "c",
         "fraga": "Vilken blir perioden om längden halveras?",
         "t": "<p>En plan pendel har perioden 4,00 s.</p><p>Vilken blir perioden om längden halveras?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\dfrac{4{,}00}{\\sqrt2}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}83\\) s</p></div>",
-        "ledtrad": "<p>\\(T\\sim\\sqrt l\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Perioden är proportionell mot \\(\\sqrt{l}\\)</p><p>Halva längden ger faktorn \\(\\dfrac{1}{\\sqrt{2}}\\).</p><div class=\"facit-matte\">\\[T=\\frac{4{,}00}{\\sqrt{2}}\\approx2{,}83\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perioden blir 2,83 s.</p></div>",
+        "ledtrad": "<p>Var i formeln för perioden står längden? Vad händer med roten när längden halveras?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
       }
     ],
-    "ledtrad": "<p>\\(T=2\\pi\\sqrt{\\dfrac lg}\\).</p>",
+    "ledtrad": "<p>Vilka storheter finns i formeln för perioden? Hur står längden i den?</p>",
     "traningsniva": 1,
     "familjNyckel": "pendlar__pendelns_period"
   },
@@ -56342,7 +56344,7 @@ window.BANK2 = [
     "typ": "tyngdacceleration på Mars",
     "poang": "(0/1/0)",
     "t": "<p>En plan pendel har perioden 1,500 s på jorden och 2,450 s på Mars. Bestäm tyngdaccelerationen på Mars.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(g\\sim\\dfrac{1}{T^2}\\): \\(g_M=9{,}82\\left(\\dfrac{1{,}500}{2{,}450}\\right)^2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}68\\) m/s²</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pendelns längd är densamma: \\(l=\\dfrac{gT^2}{4\\pi^2}\\)</p><p>Produkten \\(gT^2\\) är alltså lika stor på båda planeterna.</p><div class=\"facit-matte\">\\[\\begin{aligned}&g\\cdot2{,}450^2=9{,}82\\cdot1{,}500^2\\\\&g=\\frac{9{,}82\\cdot1{,}500^2}{2{,}450^2}\\approx3{,}68\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tyngdaccelerationen på Mars är 3,68 m/s².</p></div>",
     "id": "2.497",
     "miniräknare": true,
     "geogebra": false,
@@ -56356,7 +56358,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Samma längd.</p>",
+    "ledtrad": "<p>Vilken storhet är densamma för pendeln på jorden och på Mars?</p>",
     "traningsniva": 2,
     "svarEnhet": "m/s²",
     "familjNyckel": "pendlar__tyngdacceleration_energi_och_pendelforsok"
@@ -56368,7 +56370,8 @@ window.BANK2 = [
     "typ": "pendel och fjäder på månen",
     "poang": "(2/1/0)",
     "t": "<p>En plan pendel och en vikt som svänger i en fjäder flyttas från jorden till månen. Utslagen är små.</p><ol type=\"a\"><li>Hur lång ska pendeln vara för att få perioden 1,0 s på jorden?</li><li>Hur lång ska pendeln vara för att få perioden 1,0 s på månen?</li><li>Vilken massa ger perioden 1,0 s i en fjäder med fjäderkonstanten 10 N/m på månen?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[l=\\dfrac{9{,}82\\cdot1{,}0^2}{4\\pi^2}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}249\\) m</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[l=\\dfrac{1{,}62\\cdot1{,}0^2}{4\\pi^2}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}0410\\) m</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(m=\\dfrac{kT^2}{4\\pi^2}=\\dfrac{10\\cdot1{,}0^2}{4\\pi^2}\\), samma som på jorden.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}253\\) kg</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pendelns period: \\(T=2\\pi\\sqrt{\\dfrac{l}{g}}\\), lös ut \\(l\\)</p><div class=\"facit-matte\">\\[l=\\frac{gT^2}{4\\pi^2}\\]</div><div class=\"facit-matte\">\\[l=\\frac{9{,}82\\cdot1{,}0^2}{4\\pi^2}\\approx0{,}25\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Pendeln ska vara 0,25 m lång.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pendelns period: \\(T=2\\pi\\sqrt{\\dfrac{l}{g}}\\), lös ut \\(l\\)</p><div class=\"facit-matte\">\\[l=\\frac{gT^2}{4\\pi^2}\\]</div><div class=\"facit-matte\">\\[l=\\frac{1{,}62\\cdot1{,}0^2}{4\\pi^2}\\approx0{,}041\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Pendeln ska vara 0,041 m lång.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Period i en fjäder: \\(T=2\\pi\\sqrt{\\dfrac{m}{k}}\\), lös ut \\(m\\)</p><p>Tyngdaccelerationen finns inte med. Massan är därför densamma som på jorden.</p><div class=\"facit-matte\">\\[m=\\frac{kT^2}{4\\pi^2}\\]</div><div class=\"facit-matte\">\\[m=\\frac{10\\cdot1{,}0^2}{4\\pi^2}\\approx0{,}25\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Massan ska vara 0,25 kg.</p></div></div></div>",
+    "kgInstruktion": "Tyngdaccelerationen på månen är 1,62 m/s².",
     "id": "2.498",
     "miniräknare": true,
     "geogebra": false,
@@ -56412,8 +56415,8 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "Hur lång ska pendeln vara för att få perioden 1,0 s på jorden?",
         "t": "<p>En plan pendel och en vikt som svänger i en fjäder flyttas från jorden till månen. Utslagen är små.</p><p>Hur lång ska pendeln vara för att få perioden 1,0 s på jorden?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[l=\\dfrac{9{,}82\\cdot1{,}0^2}{4\\pi^2}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}249\\) m</p></div>",
-        "ledtrad": "<p>Lös ut \\(l\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pendelns period: \\(T=2\\pi\\sqrt{\\dfrac{l}{g}}\\), lös ut \\(l\\)</p><div class=\"facit-matte\">\\[l=\\frac{gT^2}{4\\pi^2}\\]</div><div class=\"facit-matte\">\\[l=\\frac{9{,}82\\cdot1{,}0^2}{4\\pi^2}\\approx0{,}25\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Pendeln ska vara 0,25 m lång.</p></div>",
+        "ledtrad": "<p>I vilket samband finns period, längd och tyngdacceleration?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
@@ -56422,8 +56425,8 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "Hur lång ska pendeln vara för att få perioden 1,0 s på månen?",
         "t": "<p>En plan pendel och en vikt som svänger i en fjäder flyttas från jorden till månen. Utslagen är små.</p><p>Hur lång ska pendeln vara för att få perioden 1,0 s på månen?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[l=\\dfrac{1{,}62\\cdot1{,}0^2}{4\\pi^2}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}0410\\) m</p></div>",
-        "ledtrad": "<p>Lös ut \\(l\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pendelns period: \\(T=2\\pi\\sqrt{\\dfrac{l}{g}}\\), lös ut \\(l\\)</p><div class=\"facit-matte\">\\[l=\\frac{gT^2}{4\\pi^2}\\]</div><div class=\"facit-matte\">\\[l=\\frac{1{,}62\\cdot1{,}0^2}{4\\pi^2}\\approx0{,}041\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Pendeln ska vara 0,041 m lång.</p></div>",
+        "ledtrad": "<p>Vilken storhet i formeln för pendelns period ändras på månen?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
@@ -56432,14 +56435,14 @@ window.BANK2 = [
         "etikett": "c",
         "fraga": "Vilken massa ger perioden 1,0 s i en fjäder med fjäderkonstanten 10 N/m på månen?",
         "t": "<p>En plan pendel och en vikt som svänger i en fjäder flyttas från jorden till månen. Utslagen är små.</p><p>Vilken massa ger perioden 1,0 s i en fjäder med fjäderkonstanten 10 N/m på månen?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(m=\\dfrac{kT^2}{4\\pi^2}=\\dfrac{10\\cdot1{,}0^2}{4\\pi^2}\\), samma som på jorden.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}253\\) kg</p></div>",
-        "ledtrad": "<p>Beror fjäderns period på \\(g\\)?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Period i en fjäder: \\(T=2\\pi\\sqrt{\\dfrac{m}{k}}\\), lös ut \\(m\\)</p><p>Tyngdaccelerationen finns inte med. Massan är därför densamma som på jorden.</p><div class=\"facit-matte\">\\[m=\\frac{kT^2}{4\\pi^2}\\]</div><div class=\"facit-matte\">\\[m=\\frac{10\\cdot1{,}0^2}{4\\pi^2}\\approx0{,}25\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Massan ska vara 0,25 kg.</p></div>",
+        "ledtrad": "<p>Finns tyngdaccelerationen med i formeln för en vikt som svänger i en fjäder?</p>",
         "niva": "C",
         "poang": "(0/1/0)",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>Pendelns period beror på \\(g\\), fjäderns inte.</p>",
+    "ledtrad": "<p>Vilken av svängningarna beror på tyngdaccelerationen? Var i formlerna syns det?</p>",
     "traningsniva": 2,
     "familjNyckel": "pendlar__tyngdacceleration_energi_och_pendelforsok"
   },
@@ -56450,7 +56453,7 @@ window.BANK2 = [
     "typ": "apa i lian",
     "poang": "(1/0/0)",
     "t": "<p>En apa med massan 38 kg svänger i en lian med perioden 4,1 s. Hur lång är lianen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[l=\\dfrac{9{,}82\\cdot4{,}1^2}{4\\pi^2}\\].</div></li><li><p>En tyngre apa ger samma period.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4{,}2\\) m</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pendelns period: \\(T=2\\pi\\sqrt{\\dfrac{l}{g}}\\), lös ut \\(l\\)</p><p>Apans massa påverkar inte perioden.</p><div class=\"facit-matte\">\\[l=\\frac{gT^2}{4\\pi^2}\\]</div><div class=\"facit-matte\">\\[l=\\frac{9{,}82\\cdot4{,}1^2}{4\\pi^2}\\approx4{,}2\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lianen är cirka 4,2 m lång.</p></div>",
     "id": "2.499",
     "miniräknare": true,
     "geogebra": false,
@@ -56464,7 +56467,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Lös ut \\(l\\).</p>",
+    "ledtrad": "<p>Lianen med apan är en pendel. Vilka av uppgifterna i texten påverkar perioden?</p>",
     "traningsniva": 2,
     "svarEnhet": "m",
     "familjNyckel": "pendlar__pendelns_period"
@@ -56502,7 +56505,7 @@ window.BANK2 = [
     "typ": "pendelur som går för sakta",
     "poang": "(0/1/2)",
     "t": "<p>Ett pendelur flyttar visaren en sekund per hel svängning. Med pendellängden 0,9930 m går uret 21 s för sakta per dygn. Hur mycket ska pendeln kortas?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Antalet svängningar är omvänt proportionellt mot \\(T\\sim\\sqrt l\\).</p></li><li><div class=\"facit-matte\">\\[l=0{,}9930\\left(\\dfrac{86\\,400}{86\\,421}\\right)^2\\].</div></li><li><p>Kortning: \\(0{,}9930-l\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}48\\) mm</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Perioden nu och perioden när uret går rätt</p><p>Uret visar en sekund per svängning och går 21 s för sakta. Pendeln gör alltså 86 379 svängningar på ett dygn, men ska göra 86 400.</p><div class=\"facit-matte\">\\[\\frac{T_\\text{rätt}}{T_\\text{nu}}=\\frac{86\\,379}{86\\,400}\\]</div></li><li><p class=\"facit-rubrik\">Längden är proportionell mot \\(T^2\\)</p><div class=\"facit-matte\">\\[l=0{,}9930\\cdot(\\frac{86\\,379}{86\\,400})^2\\approx0{,}992517\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Så mycket ska pendeln kortas</p><div class=\"facit-matte\">\\[0{,}9930-0{,}992517=0{,}000483\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Pendeln ska kortas 0,48 mm.</p></div>",
     "id": "2.501",
     "miniräknare": true,
     "geogebra": false,
@@ -56516,7 +56519,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Hur många svängningar ska pendeln göra per dygn?</p>",
+    "ledtrad": "<p>Hur många svängningar gör pendeln per dygn nu, och hur många ska den göra? Hur beror perioden på längden?</p>",
     "traningsniva": 5,
     "svarEnhet": "mm",
     "familjNyckel": "pendlar__tyngdacceleration_energi_och_pendelforsok"
@@ -56528,7 +56531,7 @@ window.BANK2 = [
     "typ": "pendelur i varmt rum",
     "poang": "(0/1/1)",
     "t": "<p>Ett pendelur går exakt rätt i ett kylrum. I ett varmare rum blir pendeln 50 ppm (miljondelar) längre. Hur många sekunder för sakta går uret per dygn?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(T\\sim\\sqrt l\\) ökar med faktorn \\(\\sqrt{1{,}000050}\\).</p></li><li><p>Uret visar \\(\\dfrac{86\\,400}{\\sqrt{1{,}000050}}\\) s per dygn.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}2\\) s</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Perioden är proportionell mot \\(\\sqrt{l}\\)</p><p>Pendeln blir 1,000050 gånger så lång.</p><div class=\"facit-matte\">\\[\\sqrt{1{,}000050}\\approx1{,}000025\\]</div></li><li><p class=\"facit-rubrik\">Tiden som uret visar på ett dygn</p><p>Uret går långsammare när perioden är längre.</p><div class=\"facit-matte\">\\[\\frac{86\\,400}{1{,}000025}\\approx86\\,397{,}84\\ \\mathrm{s}\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden på ett dygn</p><div class=\"facit-matte\">\\[86\\,400-86\\,397{,}84=2{,}16\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Uret går 2,2 s för sakta per dygn.</p></div>",
     "id": "2.502",
     "miniräknare": true,
     "geogebra": false,
@@ -56542,7 +56545,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Uret visar en sekund per svängning.</p>",
+    "ledtrad": "<p>Hur ändras perioden när pendeln blir längre? Hur många svängningar hinner den med på ett dygn?</p>",
     "traningsniva": 4,
     "svarEnhet": "s",
     "familjNyckel": "pendlar__tyngdacceleration_energi_och_pendelforsok"
@@ -56554,7 +56557,7 @@ window.BANK2 = [
     "typ": "pendelur flyttas från Rio",
     "poang": "(0/1/1)",
     "t": "<p>Ett pendelur går exakt rätt i Rio de Janeiro (\\(g=9{,}788\\) m/s²). Det flyttas till Amsterdam (\\(g=9{,}813\\) m/s²). Hur många sekunder för fort går uret per dygn?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(T\\sim\\dfrac1{\\sqrt g}\\) blir kortare.</p></li><li><p>Uret visar \\(86\\,400\\sqrt{\\dfrac{9{,}813}{9{,}788}}\\) s per dygn.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(110\\) s</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Perioden är proportionell mot \\(\\dfrac{1}{\\sqrt{g}}\\)</p><p>I Amsterdam är \\(g\\) större och perioden kortare. Uret går därför fortare.</p><div class=\"facit-matte\">\\[\\sqrt{\\frac{9{,}813}{9{,}788}}\\approx1{,}0012762\\]</div></li><li><p class=\"facit-rubrik\">Tiden som uret visar på ett dygn</p><div class=\"facit-matte\">\\[86\\,400\\cdot1{,}0012762\\approx86\\,510{,}3\\ \\mathrm{s}\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden på ett dygn</p><div class=\"facit-matte\">\\[86\\,510{,}3-86\\,400=110{,}3\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Uret går 110 s för fort per dygn.</p></div>",
     "id": "2.503",
     "miniräknare": true,
     "geogebra": false,
@@ -56568,7 +56571,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Uret visar en sekund per svängning.</p>",
+    "ledtrad": "<p>Hur ändras perioden när tyngdaccelerationen är större? Går uret då fortare eller långsammare?</p>",
     "traningsniva": 4,
     "svarEnhet": "s",
     "familjNyckel": "pendlar__tyngdacceleration_energi_och_pendelforsok"
@@ -56580,7 +56583,7 @@ window.BANK2 = [
     "typ": "pendelur flyttas till lägre g",
     "poang": "(0/1/1)",
     "t": "<p>Ett pendelur med perioden 1,0000 s går rätt där \\(g=9{,}82\\) m/s². Det flyttas till en plats där \\(g=9{,}80\\) m/s². Hur många sekunder för sakta går uret per dygn?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Ny period: \\(1{,}0000\\sqrt{\\dfrac{9{,}82}{9{,}80}}\\approx1{,}00102\\) s.</p></li><li><p>Svängningar per dygn: \\(\\dfrac{86\\,400}{1{,}00102}\\).</p></li><li><p>Skillnad mot 86 400.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(88\\) s</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Perioden är proportionell mot \\(\\dfrac{1}{\\sqrt{g}}\\)</p><div class=\"facit-matte\">\\[T=1{,}0000\\cdot\\sqrt{\\frac{9{,}82}{9{,}80}}\\approx1{,}0010199\\ \\mathrm{s}\\]</div></li><li><p class=\"facit-rubrik\">Antalet svängningar på ett dygn</p><p>Uret visar en sekund per svängning.</p><div class=\"facit-matte\">\\[\\frac{86\\,400}{1{,}0010199}\\approx86\\,312{,}0\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden på ett dygn</p><div class=\"facit-matte\">\\[86\\,400-86\\,312{,}0=88{,}0\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Uret går 88 s för sakta per dygn.</p></div>",
     "id": "2.504",
     "miniräknare": true,
     "geogebra": false,
@@ -56594,7 +56597,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Uret visar en sekund per svängning.</p>",
+    "ledtrad": "<p>Hur ändras perioden när tyngdaccelerationen är mindre? Hur många svängningar hinns med på ett dygn?</p>",
     "traningsniva": 4,
     "svarEnhet": "s",
     "familjNyckel": "pendlar__tyngdacceleration_energi_och_pendelforsok"
@@ -56605,8 +56608,8 @@ window.BANK2 = [
     "niva": "A",
     "typ": "krafter och fart i pendel",
     "poang": "(1/3/1)",
-    "t": "<p>En kula med massan 55 g hänger i ett 85 cm långt snöre. Den dras ut så att snöret bildar 12° med lodlinjen och släpps.</p><ol type=\"a\"><li>Beräkna perioden.</li><li>Beräkna accelerationen i ögonblicket kulan släpps.</li><li>Bestäm farten i banans lägsta punkt.</li><li>Bestäm spännkraften i snöret i lägsta punkten.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[T=2\\pi\\sqrt{\\dfrac{0{,}85}{9{,}82}}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}8\\) s</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Farten är noll, så bara tangentiell acceleration:</p><div class=\"facit-matte\">\\[a=g\\sin12^\\circ\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}0\\) m/s²</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>Höjdskillnad: \\(0{,}85(1-\\cos12^\\circ)\\).</p></li><li><div class=\"facit-matte\">\\[v=\\sqrt{2gh}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}60\\) m/s</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[F_s=m\\left(g+\\dfrac{v^2}{l}\\right)=0{,}055\\left(9{,}82+\\dfrac{0{,}60^2}{0{,}85}\\right)\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}56\\) N</p></li></ol></div>",
+    "t": "<p>En kula med massan 55 g hänger i ett 85 cm långt snöre. Den dras ut så att snöret bildar 12° med lodlinjen och släpps.</p><ol type=\"a\"><li>Beräkna perioden.</li><li>Beräkna accelerationen i ögonblicket kulan släpps.</li><li>Bestäm farten i banans lägsta punkt.</li><li>Bestäm snörkraften i lägsta punkten.</li></ol>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pendelns period: \\(T=2\\pi\\sqrt{\\dfrac{l}{g}}\\)</p><div class=\"facit-matte\">\\[T=2\\pi\\sqrt{\\frac{0{,}85}{9{,}82}}\\approx1{,}849\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perioden är cirka 1,8 s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tyngdkraftens komposant längs cirkelbågen: \\(ma=mg\\sin\\theta\\)</p><p>Kulan är stilla när den släpps. Snörkraften är vinkelrät mot cirkelbågen.</p><div class=\"facit-matte\">\\[a=9{,}82\\cdot\\sin12^\\circ\\approx2{,}0\\ \\mathrm{m/s^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Accelerationen är cirka 2,0 m/s².</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Höjden över lägsta punkten: \\(h=l-l\\cos\\theta\\)</p><div class=\"facit-matte\">\\[h=0{,}85-0{,}85\\cdot\\cos12^\\circ\\approx0{,}0186\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Energin bevaras: \\(mgh=\\dfrac{mv^2}{2}\\)</p><div class=\"facit-matte\">\\[v=\\sqrt{2gh}\\]</div><div class=\"facit-matte\">\\[v=\\sqrt{2\\cdot9{,}82\\cdot0{,}0186}\\approx0{,}60\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Farten är cirka 0,60 m/s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Farten i lägsta punkten</p><p>Höjden över lägsta punkten är \\(h=0{,}85-0{,}85\\cdot\\cos12^\\circ\\approx0{,}0186\\) m.</p><div class=\"facit-matte\">\\[v=\\sqrt{2\\cdot9{,}82\\cdot0{,}0186}\\approx0{,}604\\ \\mathrm{m/s}\\]</div></li><li><p class=\"facit-rubrik\">Newtons andra lag mot mitten: \\(F_s-mg=\\dfrac{mv^2}{l}\\)</p><div class=\"facit-matte\">\\[F_s=mg+\\frac{mv^2}{l}\\]</div><div class=\"facit-matte\">\\[F_s=0{,}055\\cdot9{,}82+\\frac{0{,}055\\cdot0{,}604^2}{0{,}85}\\approx0{,}56\\ \\mathrm{N}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Snörkraften är cirka 0,56 N.</p></div></div></div>",
     "id": "2.505",
     "miniräknare": true,
     "geogebra": false,
@@ -56655,8 +56658,8 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "Beräkna perioden.",
         "t": "<p>En kula med massan 55 g hänger i ett 85 cm långt snöre. Den dras ut så att snöret bildar 12° med lodlinjen och släpps.</p><p>Beräkna perioden.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[T=2\\pi\\sqrt{\\dfrac{0{,}85}{9{,}82}}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}8\\) s</p></div>",
-        "ledtrad": "<p>Plan pendel.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pendelns period: \\(T=2\\pi\\sqrt{\\dfrac{l}{g}}\\)</p><div class=\"facit-matte\">\\[T=2\\pi\\sqrt{\\frac{0{,}85}{9{,}82}}\\approx1{,}849\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perioden är cirka 1,8 s.</p></div>",
+        "ledtrad": "<p>Vilka storheter bestämmer perioden för en pendel med små utslag?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
@@ -56665,8 +56668,8 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "Beräkna accelerationen i ögonblicket kulan släpps.",
         "t": "<p>En kula med massan 55 g hänger i ett 85 cm långt snöre. Den dras ut så att snöret bildar 12° med lodlinjen och släpps.</p><p>Beräkna accelerationen i ögonblicket kulan släpps.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Farten är noll, så bara tangentiell acceleration:</p><div class=\"facit-matte\">\\[a=g\\sin12^\\circ\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}0\\) m/s²</p></div>",
-        "ledtrad": "<p>Dela upp tyngden i komposanter.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tyngdkraftens komposant längs cirkelbågen: \\(ma=mg\\sin\\theta\\)</p><p>Kulan är stilla när den släpps. Snörkraften är vinkelrät mot cirkelbågen.</p><div class=\"facit-matte\">\\[a=9{,}82\\cdot\\sin12^\\circ\\approx2{,}0\\ \\mathrm{m/s^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Accelerationen är cirka 2,0 m/s².</p></div>",
+        "ledtrad": "<p>Vilken komposant av tyngdkraften är riktad längs cirkelbågen?</p>",
         "niva": "C",
         "poang": "(0/1/0)",
         "traningsniva": 3
@@ -56675,24 +56678,24 @@ window.BANK2 = [
         "etikett": "c",
         "fraga": "Bestäm farten i banans lägsta punkt.",
         "t": "<p>En kula med massan 55 g hänger i ett 85 cm långt snöre. Den dras ut så att snöret bildar 12° med lodlinjen och släpps.</p><p>Bestäm farten i banans lägsta punkt.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Höjdskillnad: \\(0{,}85(1-\\cos12^\\circ)\\).</p></li><li><div class=\"facit-matte\">\\[v=\\sqrt{2gh}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}60\\) m/s</p></div>",
-        "ledtrad": "<p>Energiprincipen.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Höjden över lägsta punkten: \\(h=l-l\\cos\\theta\\)</p><div class=\"facit-matte\">\\[h=0{,}85-0{,}85\\cdot\\cos12^\\circ\\approx0{,}0186\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Energin bevaras: \\(mgh=\\dfrac{mv^2}{2}\\)</p><div class=\"facit-matte\">\\[v=\\sqrt{2gh}\\]</div><div class=\"facit-matte\">\\[v=\\sqrt{2\\cdot9{,}82\\cdot0{,}0186}\\approx0{,}60\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Farten är cirka 0,60 m/s.</p></div>",
+        "ledtrad": "<p>Hur mycket högre är kulan vid 12° än i den lägsta punkten?</p>",
         "niva": "C",
         "poang": "(0/1/0)",
         "traningsniva": 3
       },
       {
         "etikett": "d",
-        "fraga": "Bestäm spännkraften i snöret i lägsta punkten.",
-        "t": "<p>En kula med massan 55 g hänger i ett 85 cm långt snöre. Den dras ut så att snöret bildar 12° med lodlinjen och släpps.</p>Farten i lägsta punkten är 0,60 m/s.<p>Bestäm spännkraften i snöret i lägsta punkten.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[F_s=m\\left(g+\\dfrac{v^2}{l}\\right)=0{,}055\\left(9{,}82+\\dfrac{0{,}60^2}{0{,}85}\\right)\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}56\\) N</p></div>",
-        "ledtrad": "<p>I lägsta punkten behövs en centripetalkraft.</p>",
+        "fraga": "Bestäm snörkraften i lägsta punkten.",
+        "t": "<p>En kula med massan 55 g hänger i ett 85 cm långt snöre. Den dras ut så att snöret bildar 12° med lodlinjen och släpps.</p>Farten i lägsta punkten är 0,60 m/s.<p>Bestäm snörkraften i lägsta punkten.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Farten i lägsta punkten</p><p>Höjden över lägsta punkten är \\(h=0{,}85-0{,}85\\cdot\\cos12^\\circ\\approx0{,}0186\\) m.</p><div class=\"facit-matte\">\\[v=\\sqrt{2\\cdot9{,}82\\cdot0{,}0186}\\approx0{,}604\\ \\mathrm{m/s}\\]</div></li><li><p class=\"facit-rubrik\">Newtons andra lag mot mitten: \\(F_s-mg=\\dfrac{mv^2}{l}\\)</p><div class=\"facit-matte\">\\[F_s=mg+\\frac{mv^2}{l}\\]</div><div class=\"facit-matte\">\\[F_s=0{,}055\\cdot9{,}82+\\frac{0{,}055\\cdot0{,}604^2}{0{,}85}\\approx0{,}56\\ \\mathrm{N}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Snörkraften är cirka 0,56 N.</p></div>",
+        "ledtrad": "<p>Vilken fart har kulan i den lägsta punkten? Åt vilket håll är accelerationen riktad där?</p>",
         "niva": "A",
         "poang": "(0/1/1)",
         "traningsniva": 4
       }
     ],
-    "ledtrad": "<p>Kulan rör sig i en cirkelbåge.</p>",
+    "ledtrad": "<p>Kulan rör sig i en cirkelbåge. Vilken fart har den i vändläget och i den lägsta punkten?</p>",
     "traningsniva": 4,
     "familjNyckel": "pendlar__tyngdacceleration_energi_och_pendelforsok"
   },
@@ -56703,7 +56706,7 @@ window.BANK2 = [
     "typ": "takhöjd ur pendel",
     "poang": "(0/2/0)",
     "t": "<p>En järnkula med diametern 80,0 mm hänger i en tunn tråd från taket. Kulans lägsta punkt är 20,0 cm över golvet. Tio hela svängningar tar 34,3 s. Beräkna takhöjden.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(T=3{,}43\\) s ger \\(l=\\dfrac{9{,}82\\cdot3{,}43^2}{4\\pi^2}\\approx2{,}93\\) m till kulans mitt.</p></li><li><p>Takhöjd: \\(l+0{,}040+0{,}200\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}17\\) m</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Perioden är tiden för en hel svängning</p><div class=\"facit-matte\">\\[T=\\frac{34{,}3}{10}=3{,}43\\ \\mathrm{s}\\]</div></li><li><p class=\"facit-rubrik\">Pendelns period: \\(T=2\\pi\\sqrt{\\dfrac{l}{g}}\\), lös ut \\(l\\)</p><div class=\"facit-matte\">\\[l=\\frac{gT^2}{4\\pi^2}\\]</div><div class=\"facit-matte\">\\[l=\\frac{9{,}82\\cdot3{,}43^2}{4\\pi^2}\\approx2{,}926\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Takhöjden</p><p>Pendellängden mäts till kulans mitt. Lägg till kulans radie 0,040 m och avståndet till golvet 0,200 m.</p><div class=\"facit-matte\">\\[2{,}926+0{,}040+0{,}200=3{,}166\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Takhöjden är 3,17 m.</p></div>",
     "id": "2.506",
     "miniräknare": true,
     "geogebra": false,
@@ -56717,7 +56720,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Pendellängden räknas till kulans mittpunkt.</p>",
+    "ledtrad": "<p>Vilken period har pendeln? Till vilken punkt på kulan mäts pendelns längd?</p>",
     "traningsniva": 3,
     "svarEnhet": "m",
     "familjNyckel": "pendlar__tyngdacceleration_energi_och_pendelforsok"

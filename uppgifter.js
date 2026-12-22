@@ -197488,7 +197488,7 @@ window.BANK = [
     "niva": "E",
     "typ": "blomkruka på en balkong",
     "poang": "(1/0/0)",
-    "t": "<p>En blomkruka med massan 2,4 kg står på en balkong 6,5 m över marken. Hur stor lägesenergi har den i förhållande till marken?</p>",
+    "t": "<p>En blomkruka väger 2,4 kg och står på en balkong 6,5 m över marken. Hur stor är krukans lägesenergi om du väljer marken som nollnivå?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägesenergi: \\(E_p=mgh\\)</p><div class=\"facit-matte\">\\[E_p=2{,}4\\cdot9{,}82\\cdot6{,}5\\approx153\\ \\mathrm J\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 153 J.</p></div>",
     "familj": "Lägesenergi och lyftarbete",
     "familjNyckel": "arbete__lagesenergi_och_lyftarbete",

@@ -4,8 +4,8 @@ const load=f=>{const c={window:{}};vm.runInNewContext(fs.readFileSync(path.join(
 const banks={fy1:load('uppgifter.js'),ma2:load('uppgifterma2.js'),mato2:load('uppgiftermato2.js')},q=(b,id)=>banks[b].find(x=>x.id===id);
 test('Mars: beräknade tabellalternativ och uttryckligt lokalt g; månen har data',()=>{
  const a=q('fy1','4.190'),b=q('fy1','4.470');assert.equal(a.rättSvar[0],78*3.71);assert.equal(a.svarTabell[0][0],78*3.72);assert.equal(b.rättSvar,1025*3.71/1000);assert.equal(b.svarTabell[0][0],1025*3.72/1000);
- for(const id of ['4.190','4.470','4.503'])assert.match(q('fy1',id).t,/3,71 m\/s² på Mars/);
- for(const id of ['4.187','4.215','4.472','4.498','4.900','4.901'])assert.match(q('fy1',id).t,/1,62 m\/s² på månen/);
+ for(const id of ['4.190','4.470','4.503'])assert.match(q('fy1',id).t,/(3,71 m\/s² på Mars|på Mars är 3,71 m\/s²)/);
+ for(const id of ['4.187','4.215','4.472','4.498','4.900','4.901'])assert.match(q('fy1',id).t,/(1,62 m\/s² på månen|på månen är 1,62 m\/s²)/);
 });
 test('Positionstidsgrafernas tidsaxel ligger vid nollposition',()=>{
  for(const [id,y]of [['3.452','108.333'],['3.453','161.667']]){const t=q('fy1',id).t;assert.ok(t.includes(`M65 ${y}H390`));assert.ok(!t.includes('M65 45V215H380'));}

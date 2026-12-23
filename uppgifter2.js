@@ -4343,7 +4343,7 @@ window.BANK2 = [
     "typ": "djup på brunn med ljudets fördröjning",
     "poang": "(0/1/2)",
     "t": "<p>Du släpper en sten i en brunn och hör den slå i botten efter 3,20 s. Hur djup är brunnen?</p><p>Bortse från luftmotståndet.</p>",
-    "kgInstruktion": "Ljudets fart är 343 m/s.",
+    "kgInstruktion": "Ljudets fart i luft är 343 m/s.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stenens fall: \\(h=\\dfrac{gt^2}{2}\\)</p><p>Låt stenens falltid vara \\(t\\) sekunder.</p><div class=\"facit-matte\">\\[h=4{,}91t^2\\]</div></li><li><p class=\"facit-rubrik\">Ljudets väg upp: \\(h=vt\\)</p><p>Ljudet har resten av tiden på sig.</p><div class=\"facit-matte\">\\[h=343(3{,}20-t)\\]</div></li><li><p class=\"facit-rubrik\">Sträckorna är lika långa</p><div class=\"facit-matte\">\\[\\begin{aligned}&4{,}91t^2=343(3{,}20-t)\\\\&t^2+69{,}86t-223{,}5=0\\\\&t=-34{,}93\\pm\\sqrt{34{,}93^2+223{,}5}\\end{aligned}\\]</div><p>Tiden är positiv, så \\(t\\approx3{,}0655\\) s.</p></li><li><p class=\"facit-rubrik\">Brunnens djup</p><div class=\"facit-matte\">\\[h=4{,}91\\cdot3{,}0655^2\\approx46{,}1\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Brunnen är cirka 46 m djup.</p></div>",
     "id": "1.126",
     "miniräknare": true,
@@ -6388,7 +6388,7 @@ window.BANK2 = [
     "niva": "C",
     "typ": "amplitud ur läge och fart",
     "poang": "(0/3/0)",
-    "t": "<p>Ett föremål med massan 2,7 kg hänger i en fjäder med \\(k=310\\) N/m. När det är 0,020 m från jämviktsläget är farten 0,55 m/s.</p><ol type=\"a\"><li>Beräkna amplituden.</li><li>Beräkna den största farten.</li></ol>",
+    "t": "<p>En vikt med massan 2,7 kg hänger i en fjäder med \\(k=310\\) N/m. När den är 0,020 m från jämviktsläget är farten 0,55 m/s.</p><ol type=\"a\"><li>Beräkna amplituden.</li><li>Beräkna den största farten.</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin bevaras: \\(\\dfrac{kA^2}{2}=\\dfrac{ky^2}{2}+\\dfrac{mv^2}{2}\\)</p><div class=\"facit-matte\">\\[A=\\sqrt{y^2+\\frac{mv^2}{k}}\\]</div><div class=\"facit-matte\">\\[A=\\sqrt{0{,}020^2+\\frac{2{,}7\\cdot0{,}55^2}{310}}\\approx0{,}055\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Amplituden är cirka 0,055 m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin bevaras: \\(\\dfrac{mv_\\text{max}^2}{2}=\\dfrac{ky^2}{2}+\\dfrac{mv^2}{2}\\)</p><p>I jämviktsläget är hela energin rörelseenergi.</p><div class=\"facit-matte\">\\[v_\\text{max}=\\sqrt{v^2+\\frac{ky^2}{m}}\\]</div><div class=\"facit-matte\">\\[v_\\text{max}=\\sqrt{0{,}55^2+\\frac{310\\cdot0{,}020^2}{2{,}7}}\\approx0{,}59\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den största farten är cirka 0,59 m/s.</p></div></div></div>",
     "id": "2.314",
     "miniräknare": true,
@@ -6422,14 +6422,14 @@ window.BANK2 = [
       "m/s"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Ett föremål med massan 2,7 kg hänger i en fjäder med \\(k=310\\) N/m. När det är 0,020 m från jämviktsläget är farten 0,55 m/s.</p>",
+    "spelIntro": "<p>En vikt med massan 2,7 kg hänger i en fjäder med \\(k=310\\) N/m. När den är 0,020 m från jämviktsläget är farten 0,55 m/s.</p>",
     "spelDelar": [
       {
         "etikett": "a",
         "fraga": "Beräkna amplituden.",
-        "t": "<p>Ett föremål med massan 2,7 kg hänger i en fjäder med \\(k=310\\) N/m. När det är 0,020 m från jämviktsläget är farten 0,55 m/s.</p><p>Beräkna amplituden.</p>",
+        "t": "<p>En vikt med massan 2,7 kg hänger i en fjäder med \\(k=310\\) N/m. När den är 0,020 m från jämviktsläget är farten 0,55 m/s.</p><p>Beräkna amplituden.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin bevaras: \\(\\dfrac{kA^2}{2}=\\dfrac{ky^2}{2}+\\dfrac{mv^2}{2}\\)</p><div class=\"facit-matte\">\\[A=\\sqrt{y^2+\\frac{mv^2}{k}}\\]</div><div class=\"facit-matte\">\\[A=\\sqrt{0{,}020^2+\\frac{2{,}7\\cdot0{,}55^2}{310}}\\approx0{,}055\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Amplituden är cirka 0,055 m.</p></div>",
-        "ledtrad": "<p>Vilka två sorters energi har föremålet i det kända läget? Vilken har det i vändläget?</p>",
+        "ledtrad": "<p>Vilka två sorters energi har vikten i det kända läget? Vilken har det i vändläget?</p>",
         "niva": "C",
         "poang": "(0/2/0)",
         "traningsniva": 3
@@ -6437,15 +6437,15 @@ window.BANK2 = [
       {
         "etikett": "b",
         "fraga": "Beräkna den största farten.",
-        "t": "<p>Ett föremål med massan 2,7 kg hänger i en fjäder med \\(k=310\\) N/m. När det är 0,020 m från jämviktsläget är farten 0,55 m/s.</p><p>Amplituden är 5,5 cm.</p><p>Beräkna den största farten.</p>",
+        "t": "<p>En vikt med massan 2,7 kg hänger i en fjäder med \\(k=310\\) N/m. När den är 0,020 m från jämviktsläget är farten 0,55 m/s.</p><p>Amplituden är 5,5 cm.</p><p>Beräkna den största farten.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin bevaras: \\(\\dfrac{mv_\\text{max}^2}{2}=\\dfrac{ky^2}{2}+\\dfrac{mv^2}{2}\\)</p><p>I jämviktsläget är hela energin rörelseenergi.</p><div class=\"facit-matte\">\\[v_\\text{max}=\\sqrt{v^2+\\frac{ky^2}{m}}\\]</div><div class=\"facit-matte\">\\[v_\\text{max}=\\sqrt{0{,}55^2+\\frac{310\\cdot0{,}020^2}{2{,}7}}\\approx0{,}59\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den största farten är cirka 0,59 m/s.</p></div>",
-        "ledtrad": "<p>Vilken sorts energi har föremålet i jämviktsläget? Hur stor är den totala energin?</p>",
+        "ledtrad": "<p>Vilken sorts energi har vikten i jämviktsläget? Hur stor är den totala energin?</p>",
         "niva": "C",
         "poang": "(0/1/0)",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Vilka två sorters energi har föremålet i det kända läget? Vad är energin i vändläget och i jämviktsläget?</p>",
+    "ledtrad": "<p>Vilka två sorters energi har vikten i det kända läget? Vad är energin i vändläget och i jämviktsläget?</p>",
     "traningsniva": 3,
     "familjNyckel": "svangningar__fjaderoscillatorn"
   },
@@ -6957,8 +6957,8 @@ window.BANK2 = [
     "niva": "E",
     "typ": "massa ur frekvens",
     "poang": "(1/0/0)",
-    "t": "<p>Ett föremål i en fjäder med fjäderkonstanten 120 N/m svänger med frekvensen 6,00 Hz. Bestäm föremålets massa.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelfrekvens: \\(\\omega=2\\pi f\\)</p><div class=\"facit-matte\">\\[\\omega=2\\pi\\cdot6{,}00\\approx37{,}70\\ \\mathrm{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Vinkelfrekvens i en fjäder: \\(\\omega=\\sqrt{\\dfrac{k}{m}}\\), lös ut \\(m\\)</p><div class=\"facit-matte\">\\[m=\\frac{k}{\\omega^2}=\\frac{120}{37{,}70^2}\\approx0{,}0844\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Föremålets massa är 0,0844 kg, alltså 84,4 g.</p></div>",
+    "t": "<p>En liten metallkula i en fjäder med fjäderkonstanten 120 N/m svänger med frekvensen 6,00 Hz. Bestäm kulans massa.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelfrekvens: \\(\\omega=2\\pi f\\)</p><div class=\"facit-matte\">\\[\\omega=2\\pi\\cdot6{,}00\\approx37{,}70\\ \\mathrm{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Vinkelfrekvens i en fjäder: \\(\\omega=\\sqrt{\\dfrac{k}{m}}\\), lös ut \\(m\\)</p><div class=\"facit-matte\">\\[m=\\frac{k}{\\omega^2}=\\frac{120}{37{,}70^2}\\approx0{,}0844\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kulans massa är 0,0844 kg, alltså 84,4 g.</p></div>",
     "id": "2.473",
     "miniräknare": true,
     "geogebra": false,
@@ -8705,7 +8705,7 @@ window.BANK2 = [
     "niva": "C",
     "typ": "amplitud ur läge och fart",
     "poang": "(0/2/0)",
-    "t": "<p>Ett föremål med massan 1,8 kg hänger i en fjäder med fjäderkonstanten 250 N/m. När det är 0,030 m från jämviktsläget är farten 0,64 m/s.</p><ol type=\"a\"><li>Beräkna amplituden.</li><li>Beräkna största farten.</li></ol>",
+    "t": "<p>En blomkruka med massan 1,8 kg hänger i en fjäder med fjäderkonstanten 250 N/m. När den är 0,030 m från jämviktsläget är farten 0,64 m/s.</p><ol type=\"a\"><li>Beräkna amplituden.</li><li>Beräkna största farten.</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin bevaras: \\(\\dfrac{kA^2}{2}=\\dfrac{ky^2}{2}+\\dfrac{mv^2}{2}\\)</p><div class=\"facit-matte\">\\[A=\\sqrt{y^2+\\frac{mv^2}{k}}\\]</div><div class=\"facit-matte\">\\[A=\\sqrt{0{,}030^2+\\frac{1{,}8\\cdot0{,}64^2}{250}}\\approx0{,}062\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Amplituden är cirka 0,062 m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin bevaras: \\(\\dfrac{mv_\\text{max}^2}{2}=\\dfrac{ky^2}{2}+\\dfrac{mv^2}{2}\\)</p><p>I jämviktsläget är hela energin rörelseenergi.</p><div class=\"facit-matte\">\\[v_\\text{max}=\\sqrt{v^2+\\frac{ky^2}{m}}\\]</div><div class=\"facit-matte\">\\[v_\\text{max}=\\sqrt{0{,}64^2+\\frac{250\\cdot0{,}030^2}{1{,}8}}\\approx0{,}73\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den största farten är cirka 0,73 m/s.</p></div></div></div>",
     "id": "2.522",
     "miniräknare": true,
@@ -8739,14 +8739,14 @@ window.BANK2 = [
       "m/s"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Ett föremål med massan 1,8 kg hänger i en fjäder med fjäderkonstanten 250 N/m. När det är 0,030 m från jämviktsläget är farten 0,64 m/s.</p>",
+    "spelIntro": "<p>En blomkruka med massan 1,8 kg hänger i en fjäder med fjäderkonstanten 250 N/m. När den är 0,030 m från jämviktsläget är farten 0,64 m/s.</p>",
     "spelDelar": [
       {
         "etikett": "a",
         "fraga": "Beräkna amplituden.",
-        "t": "<p>Ett föremål med massan 1,8 kg hänger i en fjäder med fjäderkonstanten 250 N/m. När det är 0,030 m från jämviktsläget är farten 0,64 m/s.</p><p>Beräkna amplituden.</p>",
+        "t": "<p>En blomkruka med massan 1,8 kg hänger i en fjäder med fjäderkonstanten 250 N/m. När den är 0,030 m från jämviktsläget är farten 0,64 m/s.</p><p>Beräkna amplituden.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin bevaras: \\(\\dfrac{kA^2}{2}=\\dfrac{ky^2}{2}+\\dfrac{mv^2}{2}\\)</p><div class=\"facit-matte\">\\[A=\\sqrt{y^2+\\frac{mv^2}{k}}\\]</div><div class=\"facit-matte\">\\[A=\\sqrt{0{,}030^2+\\frac{1{,}8\\cdot0{,}64^2}{250}}\\approx0{,}062\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Amplituden är cirka 0,062 m.</p></div>",
-        "ledtrad": "<p>Vilka två sorters energi har föremålet i det kända läget? Vilken har det i vändläget?</p>",
+        "ledtrad": "<p>Vilka två sorters energi har krukan i det kända läget? Vilken har det i vändläget?</p>",
         "niva": "C",
         "poang": "(0/1/0)",
         "traningsniva": 3
@@ -8754,15 +8754,15 @@ window.BANK2 = [
       {
         "etikett": "b",
         "fraga": "Beräkna största farten.",
-        "t": "<p>Ett föremål med massan 1,8 kg hänger i en fjäder med fjäderkonstanten 250 N/m. När det är 0,030 m från jämviktsläget är farten 0,64 m/s.</p>Amplituden är 6,2 cm.<p>Beräkna största farten.</p>",
+        "t": "<p>En blomkruka med massan 1,8 kg hänger i en fjäder med fjäderkonstanten 250 N/m. När den är 0,030 m från jämviktsläget är farten 0,64 m/s.</p>Amplituden är 6,2 cm.<p>Beräkna största farten.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin bevaras: \\(\\dfrac{mv_\\text{max}^2}{2}=\\dfrac{ky^2}{2}+\\dfrac{mv^2}{2}\\)</p><p>I jämviktsläget är hela energin rörelseenergi.</p><div class=\"facit-matte\">\\[v_\\text{max}=\\sqrt{v^2+\\frac{ky^2}{m}}\\]</div><div class=\"facit-matte\">\\[v_\\text{max}=\\sqrt{0{,}64^2+\\frac{250\\cdot0{,}030^2}{1{,}8}}\\approx0{,}73\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den största farten är cirka 0,73 m/s.</p></div>",
-        "ledtrad": "<p>Vilken sorts energi har föremålet i jämviktsläget? Hur stor är den totala energin?</p>",
+        "ledtrad": "<p>Vilken sorts energi har krukan i jämviktsläget? Hur stor är den totala energin?</p>",
         "niva": "C",
         "poang": "(0/1/0)",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>Vilka två sorters energi har föremålet i det kända läget? Vad är energin i vändläget och i jämviktsläget?</p>",
+    "ledtrad": "<p>Vilka två sorters energi har krukan i det kända läget? Vad är energin i vändläget och i jämviktsläget?</p>",
     "traningsniva": 3,
     "familjNyckel": "svangningar__fjaderoscillatorn"
   },
@@ -10825,7 +10825,7 @@ window.BANK2 = [
   {
     "miniräknare": true,
     "geogebra": false,
-    "kgInstruktion": "Ljudhastigheten i luft är 340 m/s.",
+    "kgInstruktion": "Ljudets fart i luft är 340 m/s.",
     "id": "2.71",
     "kap": 2,
     "omr": "ljud_horsel",
@@ -10860,7 +10860,7 @@ window.BANK2 = [
   {
     "miniräknare": true,
     "geogebra": false,
-    "kgInstruktion": "Ljudhastigheten i luft är 340 m/s.",
+    "kgInstruktion": "Ljudets fart i luft är 340 m/s.",
     "id": "2.72",
     "kap": 2,
     "omr": "ljud_horsel",
@@ -10895,7 +10895,7 @@ window.BANK2 = [
   {
     "miniräknare": true,
     "geogebra": false,
-    "kgInstruktion": "Ljudhastigheten i luft är 340 m/s.",
+    "kgInstruktion": "Ljudets fart i luft är 340 m/s.",
     "id": "2.73",
     "kap": 2,
     "omr": "ljudvagor",
@@ -10924,7 +10924,7 @@ window.BANK2 = [
   {
     "miniräknare": true,
     "geogebra": false,
-    "kgInstruktion": "Ljudhastigheten i luft är 340 m/s.",
+    "kgInstruktion": "Ljudets fart i luft är 340 m/s.",
     "id": "2.74",
     "kap": 2,
     "omr": "ljudvagor",
@@ -11009,7 +11009,7 @@ window.BANK2 = [
   {
     "miniräknare": true,
     "geogebra": false,
-    "kgInstruktion": "Ljudhastigheten i luft är 340 m/s.",
+    "kgInstruktion": "Ljudets fart i luft är 340 m/s.",
     "id": "2.77",
     "kap": 2,
     "omr": "ljudvagor",
@@ -11035,7 +11035,7 @@ window.BANK2 = [
   },
   {
     "geogebra": false,
-    "kgInstruktion": "Ljudhastigheten i luft är 340 m/s.",
+    "kgInstruktion": "Ljudets fart i luft är 340 m/s.",
     "id": "2.78",
     "kap": 2,
     "omr": "interferens",
@@ -11068,7 +11068,7 @@ window.BANK2 = [
   {
     "miniräknare": true,
     "geogebra": false,
-    "kgInstruktion": "Ljudhastigheten i luft är 340 m/s.",
+    "kgInstruktion": "Ljudets fart i luft är 340 m/s.",
     "id": "2.79",
     "kap": 2,
     "omr": "ljudvagor",
@@ -11218,7 +11218,7 @@ window.BANK2 = [
   {
     "miniräknare": true,
     "geogebra": false,
-    "kgInstruktion": "Ljudhastigheten i luft är 340 m/s.",
+    "kgInstruktion": "Ljudets fart i luft är 340 m/s.",
     "id": "2.84",
     "kap": 2,
     "omr": "ljudvagor",
@@ -11245,7 +11245,7 @@ window.BANK2 = [
   {
     "miniräknare": true,
     "geogebra": false,
-    "kgInstruktion": "Ljudhastigheten i luft är 340 m/s.",
+    "kgInstruktion": "Ljudets fart i luft är 340 m/s.",
     "id": "2.85",
     "kap": 2,
     "omr": "interferens",
@@ -11463,7 +11463,7 @@ window.BANK2 = [
   {
     "miniräknare": true,
     "geogebra": false,
-    "kgInstruktion": "Ljudhastigheten i luft är 340 m/s.",
+    "kgInstruktion": "Ljudets fart i luft är 340 m/s.",
     "id": "2.92",
     "kap": 2,
     "omr": "ljudvagor",
@@ -11490,7 +11490,7 @@ window.BANK2 = [
   {
     "miniräknare": true,
     "geogebra": false,
-    "kgInstruktion": "Ljudhastigheten i luft är 340 m/s.",
+    "kgInstruktion": "Ljudets fart i luft är 340 m/s.",
     "id": "2.93",
     "kap": 2,
     "omr": "ljudvagor",
@@ -11517,7 +11517,7 @@ window.BANK2 = [
   {
     "miniräknare": true,
     "geogebra": false,
-    "kgInstruktion": "Ljudhastigheten i luft är 340 m/s.",
+    "kgInstruktion": "Ljudets fart i luft är 340 m/s.",
     "id": "2.94",
     "kap": 2,
     "omr": "ljudvagor",
@@ -11544,7 +11544,7 @@ window.BANK2 = [
   },
   {
     "geogebra": false,
-    "kgInstruktion": "Ljudhastigheten i luft är 340 m/s.",
+    "kgInstruktion": "Ljudets fart i luft är 340 m/s.",
     "id": "2.95",
     "kap": 2,
     "omr": "interferens",
@@ -12395,7 +12395,7 @@ window.BANK2 = [
   },
   {
     "geogebra": false,
-    "kgInstruktion": "Ljudhastigheten i luft är 340 m/s.",
+    "kgInstruktion": "Ljudets fart i luft är 340 m/s.",
     "id": "2.122",
     "kap": 2,
     "omr": "interferens",
@@ -13083,7 +13083,7 @@ window.BANK2 = [
   {
     "miniräknare": true,
     "geogebra": false,
-    "kgInstruktion": "Ljudhastigheten i luft är 340 m/s.",
+    "kgInstruktion": "Ljudets fart i luft är 340 m/s.",
     "id": "2.141",
     "omr": "ljudvagor",
     "niva": "C",
@@ -13110,7 +13110,7 @@ window.BANK2 = [
   {
     "miniräknare": true,
     "geogebra": false,
-    "kgInstruktion": "Ljudhastigheten i luft är 340 m/s.",
+    "kgInstruktion": "Ljudets fart i luft är 340 m/s.",
     "id": "2.142",
     "omr": "ljudvagor",
     "niva": "C",
@@ -13137,7 +13137,7 @@ window.BANK2 = [
   {
     "miniräknare": true,
     "geogebra": false,
-    "kgInstruktion": "Ljudhastigheten i luft är 340 m/s.",
+    "kgInstruktion": "Ljudets fart i luft är 340 m/s.",
     "id": "2.143",
     "omr": "ljudvagor",
     "niva": "C",
@@ -13351,7 +13351,7 @@ window.BANK2 = [
   {
     "miniräknare": true,
     "geogebra": false,
-    "kgInstruktion": "Ljudhastigheten i luft är 340 m/s.",
+    "kgInstruktion": "Ljudets fart i luft är 340 m/s.",
     "id": "2.149",
     "kap": 2,
     "omr": "interferens",
@@ -13381,7 +13381,7 @@ window.BANK2 = [
   },
   {
     "geogebra": false,
-    "kgInstruktion": "Ljudhastigheten i luft är 340 m/s.",
+    "kgInstruktion": "Ljudets fart i luft är 340 m/s.",
     "id": "2.150",
     "kap": 2,
     "omr": "interferens",
@@ -13756,7 +13756,7 @@ window.BANK2 = [
     "poang": "(2/2/0)",
     "typ": "beräkna vägskillnad med Pythagoras och avgöra ljudminimum",
     "t": "<p>I en teatersalong står två högtalare 3,0 m från varandra och spelar i fas med frekvensen 510 Hz. Platsen P ligger 4,0 m rakt framför den vänstra högtalaren.</p><span class=\"fig\"><svg viewBox=\"31.429 40.214 348.229 188.503\" width=\"500\" height=\"271\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Teatersalong med två högtalare tre meter från varandra och en plats fyra meter framför den vänstra.\" xmlns=\"http://www.w3.org/2000/svg\"><title>Teatersalong med två högtalare tre meter från varandra och en plats fyra meter framför den vänstra.</title><g transform=\"translate(75 165)\"><rect x=\"-18\" y=\"-25\" width=\"26\" height=\"50\" rx=\"3\" fill=\"#EDEEF1\" stroke=\"#2B2527\" stroke-width=\"2\"/><polygon points=\"8,-13 27,-23 27,23 8,13\" fill=\"#fff\" stroke=\"#2B2527\" stroke-width=\"2\"/><path d=\"M33,-14 Q47,0 33,14\" fill=\"none\" stroke=\"#2A5D9E\" stroke-width=\"1.8\"/><path d=\"M39,-21 Q60,0 39,21\" fill=\"none\" stroke=\"#2A5D9E\" stroke-width=\"1.4\"/><text x=\"-5\" y=\"20\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"11\" font-weight=\"600\" fill=\"#2B2527\">S₁</text></g><g transform=\"translate(315 165)\"><rect x=\"-18\" y=\"-25\" width=\"26\" height=\"50\" rx=\"3\" fill=\"#EDEEF1\" stroke=\"#2B2527\" stroke-width=\"2\"/><polygon points=\"8,-13 27,-23 27,23 8,13\" fill=\"#fff\" stroke=\"#2B2527\" stroke-width=\"2\"/><path d=\"M33,-14 Q47,0 33,14\" fill=\"none\" stroke=\"#2A5D9E\" stroke-width=\"1.8\"/><path d=\"M39,-21 Q60,0 39,21\" fill=\"none\" stroke=\"#2A5D9E\" stroke-width=\"1.4\"/><text x=\"-5\" y=\"20\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"11\" font-weight=\"600\" fill=\"#2B2527\">S₂</text></g><circle cx=\"75\" cy=\"55\" r=\"5\" fill=\"#B43123\"/><text x=\"87\" y=\"59\" text-anchor=\"start\" font-family=\"IBM Plex Mono\" font-size=\"11\" font-weight=\"600\" fill=\"#B43123\">P</text><line x1=\"75\" y1=\"55\" x2=\"75\" y2=\"140\" stroke=\"#2A5D9E\" stroke-width=\"2\"/><line x1=\"75\" y1=\"55\" x2=\"315\" y2=\"165\" stroke=\"#B43123\" stroke-width=\"2\"/><line x1=\"75\" y1=\"202\" x2=\"315\" y2=\"202\" stroke=\"#5C575E\"/><line x1=\"75\" y1=\"196\" x2=\"75\" y2=\"208\" stroke=\"#5C575E\"/><line x1=\"315\" y1=\"196\" x2=\"315\" y2=\"208\" stroke=\"#5C575E\"/><text x=\"195\" y=\"218\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"11\" fill=\"#5C575E\">3,0 m</text><text x=\"54\" y=\"112\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"11\" fill=\"#2A5D9E\" transform=\"rotate(-90 54 112)\">4,0 m</text><text x=\"220\" y=\"100\" font-family=\"IBM Plex Mono\" font-size=\"11\" fill=\"#B43123\">r₂</text></svg></span><ol type=\"a\"><li>Bestäm avståndet från varje högtalare till P och skillnaden mellan avstånden.</li><li>Avgör om P ligger i ett maximum eller minimum.</li></ol>",
-    "kgInstruktion": "Ljudhastigheten i luft är 340 m/s. Svara med maximum eller minimum.",
+    "kgInstruktion": "Ljudets fart i luft är 340 m/s. Svara med maximum eller minimum.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndet till den högra högtalaren med Pythagoras sats: \\(c^2=a^2+b^2\\)</p><div class=\"facit-matte\">\\[r_2=\\sqrt{4{,}0^2+3{,}0^2}=5{,}0\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Vägskillnaden: \\(\\Delta s=r_2-r_1\\)</p><div class=\"facit-matte\">\\[\\Delta s=5{,}0-4{,}0=1{,}0\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avstånden är 4,0 m och 5,0 m. Vägskillnaden är 1,0 m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ljudets hastighet: \\(v=f\\lambda\\), lös ut \\(\\lambda\\)</p><div class=\"facit-matte\">\\[\\lambda=\\frac{340}{510}\\approx0{,}667\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Jämför vägskillnaden med våglängden</p><div class=\"facit-matte\">\\[\\frac{\\Delta s}{\\lambda}=\\frac{1{,}0}{0{,}667}\\approx1{,}5\\]</div><p>Högtalarna spelar i fas. Med en och en halv våglängds vägskillnad möter en vågtopp en vågdal.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> P ligger i ett minimum.</p></div></div></div>",
     "familj": "Vägskillnad med Pythagoras sats",
     "formaga": [
@@ -13803,7 +13803,7 @@ window.BANK2 = [
       {
         "etikett": "b",
         "t": "<p>I en teatersalong står två högtalare 3,0 m från varandra och spelar i fas med frekvensen 510 Hz. Platsen P ligger 4,0 m rakt framför den vänstra högtalaren.</p><span class=\"fig\"><svg aria-label=\"Teatersalong med två högtalare tre meter från varandra och en plats fyra meter framför den vänstra.\" height=\"271\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" viewBox=\"31.429 40.214 348.229 188.503\" width=\"500\" xmlns=\"http://www.w3.org/2000/svg\"><title>Teatersalong med två högtalare tre meter från varandra och en plats fyra meter framför den vänstra.</title><g transform=\"translate(75 165)\"><rect fill=\"#EDEEF1\" height=\"50\" rx=\"3\" stroke=\"#2B2527\" stroke-width=\"2\" width=\"26\" x=\"-18\" y=\"-25\"></rect><polygon fill=\"#fff\" points=\"8,-13 27,-23 27,23 8,13\" stroke=\"#2B2527\" stroke-width=\"2\"></polygon><path d=\"M33,-14 Q47,0 33,14\" fill=\"none\" stroke=\"#2A5D9E\" stroke-width=\"1.8\"></path><path d=\"M39,-21 Q60,0 39,21\" fill=\"none\" stroke=\"#2A5D9E\" stroke-width=\"1.4\"></path><text fill=\"#2B2527\" font-family=\"IBM Plex Mono\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\" x=\"0\" y=\"42\">S₁</text></g><g transform=\"translate(315 165)\"><rect fill=\"#EDEEF1\" height=\"50\" rx=\"3\" stroke=\"#2B2527\" stroke-width=\"2\" width=\"26\" x=\"-18\" y=\"-25\"></rect><polygon fill=\"#fff\" points=\"8,-13 27,-23 27,23 8,13\" stroke=\"#2B2527\" stroke-width=\"2\"></polygon><path d=\"M33,-14 Q47,0 33,14\" fill=\"none\" stroke=\"#2A5D9E\" stroke-width=\"1.8\"></path><path d=\"M39,-21 Q60,0 39,21\" fill=\"none\" stroke=\"#2A5D9E\" stroke-width=\"1.4\"></path><text fill=\"#2B2527\" font-family=\"IBM Plex Mono\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\" x=\"0\" y=\"42\">S₂</text></g><circle cx=\"75\" cy=\"55\" fill=\"#B43123\" r=\"5\"></circle><text fill=\"#B43123\" font-family=\"IBM Plex Mono\" font-size=\"11\" font-weight=\"600\" text-anchor=\"start\" x=\"87\" y=\"59\">P</text><line stroke=\"#2A5D9E\" stroke-width=\"2\" x1=\"75\" x2=\"75\" y1=\"55\" y2=\"140\"></line><line stroke=\"#B43123\" stroke-width=\"2\" x1=\"75\" x2=\"315\" y1=\"55\" y2=\"165\"></line><line stroke=\"#5C575E\" x1=\"75\" x2=\"315\" y1=\"202\" y2=\"202\"></line><line stroke=\"#5C575E\" x1=\"75\" x2=\"75\" y1=\"196\" y2=\"208\"></line><line stroke=\"#5C575E\" x1=\"315\" x2=\"315\" y1=\"196\" y2=\"208\"></line><text fill=\"#5C575E\" font-family=\"IBM Plex Mono\" font-size=\"11\" text-anchor=\"middle\" x=\"195\" y=\"218\">3,0 m</text><text fill=\"#2A5D9E\" font-family=\"IBM Plex Mono\" font-size=\"11\" text-anchor=\"middle\" transform=\"rotate(-90 54 112)\" x=\"54\" y=\"112\">4,0 m</text><text fill=\"#B43123\" font-family=\"IBM Plex Mono\" font-size=\"11\" x=\"220\" y=\"100\">r₂</text></svg></span><div class=\"spel-en-del\"><p>Avgör om P ligger i ett maximum eller minimum.</p></div>",
-        "kgInstruktion": "Ljudhastigheten i luft är 340 m/s. Svara med maximum eller minimum.",
+        "kgInstruktion": "Ljudets fart i luft är 340 m/s. Svara med maximum eller minimum.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndet till den högra högtalaren med Pythagoras sats: \\(c^2=a^2+b^2\\)</p><div class=\"facit-matte\">\\[r_2=\\sqrt{4{,}0^2+3{,}0^2}=5{,}0\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Vägskillnaden: \\(\\Delta s=r_2-r_1\\)</p><div class=\"facit-matte\">\\[\\Delta s=5{,}0-4{,}0=1{,}0\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Ljudets hastighet: \\(v=f\\lambda\\), lös ut \\(\\lambda\\)</p><div class=\"facit-matte\">\\[\\lambda=\\frac{340}{510}\\approx0{,}667\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Jämför vägskillnaden med våglängden</p><div class=\"facit-matte\">\\[\\frac{\\Delta s}{\\lambda}=\\frac{1{,}0}{0{,}667}\\approx1{,}5\\]</div><p>Högtalarna spelar i fas. Med en och en halv våglängds vägskillnad möter en vågtopp en vågdal.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> P ligger i ett minimum.</p></div>",
         "ledtrad": "<p>Hur stor är vägskillnaden? Vilken våglängd har tonen?</p>",
         "niva": "C",
@@ -14257,7 +14257,7 @@ window.BANK2 = [
     "geogebra": false
   },
   {
-    "kgInstruktion": "Ljudhastigheten i luft är 340 m/s.",
+    "kgInstruktion": "Ljudets fart i luft är 340 m/s.",
     "id": "2.165",
     "kap": 2,
     "omr": "interferens",
@@ -14298,7 +14298,7 @@ window.BANK2 = [
     "geogebra": false
   },
   {
-    "kgInstruktion": "Ljudhastigheten i luft är 340 m/s.",
+    "kgInstruktion": "Ljudets fart i luft är 340 m/s.",
     "id": "2.166",
     "kap": 2,
     "omr": "interferens",
@@ -14340,7 +14340,7 @@ window.BANK2 = [
   },
   {
     "geogebra": false,
-    "kgInstruktion": "Ljudhastigheten i luft är 340 m/s.",
+    "kgInstruktion": "Ljudets fart i luft är 340 m/s.",
     "id": "2.167",
     "kap": 2,
     "omr": "interferens",
@@ -14392,7 +14392,7 @@ window.BANK2 = [
   },
   {
     "geogebra": false,
-    "kgInstruktion": "Ljudhastigheten i luft är 340 m/s.",
+    "kgInstruktion": "Ljudets fart i luft är 340 m/s.",
     "id": "2.168",
     "kap": 2,
     "omr": "interferens",
@@ -14451,7 +14451,7 @@ window.BANK2 = [
     "poang": "(2/2/0)",
     "typ": "bestämma vilket interferensmaximum en punkt ligger i",
     "t": "<p>I en lagerhall står två högtalare 4,0 m från varandra och spelar i fas med frekvensen 630 Hz. Mätlinjen ligger 5,0 m framför högtalarna och P ligger 1,5 m från M.</p><span class=\"fig bred\"><svg viewBox=\"0 0 440 255\" width=\"620\" height=\"359\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Mätlinje i en lagerhall framför två högtalare; punkten P ligger 1,5 meter från M.\" xmlns=\"http://www.w3.org/2000/svg\"><title>Mätlinje i en lagerhall framför två högtalare; punkten P ligger 1,5 meter från M.</title><rect x=\"20\" y=\"32\" width=\"400\" height=\"176\" rx=\"8\" fill=\"#FAFAFB\" stroke=\"#D5D2D7\" stroke-width=\"1.4\"/><line x1=\"42\" y1=\"48\" x2=\"408\" y2=\"48\" stroke=\"#5C575E\" stroke-width=\"1.7\"/><text x=\"405\" y=\"40\" text-anchor=\"end\" font-family=\"IBM Plex Mono\" font-size=\"9.5\" fill=\"#5C575E\">mätlinje</text><line x1=\"220\" y1=\"48\" x2=\"220\" y2=\"190\" stroke=\"#9A959C\" stroke-width=\"1.2\" stroke-dasharray=\"5 5\"/><g transform=\"translate(110 190)\"><rect x=\"-17\" y=\"-24\" width=\"34\" height=\"48\" rx=\"3\" fill=\"#EDEEF1\" stroke=\"#2B2527\" stroke-width=\"2\"/><circle cx=\"0\" cy=\"-7\" r=\"8\" fill=\"#C9CCD2\" stroke=\"#2B2527\" stroke-width=\"1.5\"/><circle cx=\"0\" cy=\"12\" r=\"4\" fill=\"#C9CCD2\" stroke=\"#2B2527\" stroke-width=\"1.3\"/><text font-size=\"15.9\" x=\"-24\" y=\"4\" text-anchor=\"end\" font-family=\"IBM Plex Mono\" font-weight=\"600\" fill=\"#2B2527\">S₁</text></g><g transform=\"translate(330 190)\"><rect x=\"-17\" y=\"-24\" width=\"34\" height=\"48\" rx=\"3\" fill=\"#EDEEF1\" stroke=\"#2B2527\" stroke-width=\"2\"/><circle cx=\"0\" cy=\"-7\" r=\"8\" fill=\"#C9CCD2\" stroke=\"#2B2527\" stroke-width=\"1.5\"/><circle cx=\"0\" cy=\"12\" r=\"4\" fill=\"#C9CCD2\" stroke=\"#2B2527\" stroke-width=\"1.3\"/><text font-size=\"15.9\" x=\"24\" y=\"4\" text-anchor=\"start\" font-family=\"IBM Plex Mono\" font-weight=\"600\" fill=\"#2B2527\">S₂</text></g><circle cx=\"220\" cy=\"48\" r=\"5\" fill=\"#2B2527\"/><text font-size=\"15.9\" x=\"210\" y=\"39\" text-anchor=\"end\" font-family=\"IBM Plex Mono\" font-weight=\"700\" fill=\"#2B2527\">M</text><circle cx=\"302.5\" cy=\"48\" r=\"5\" fill=\"#B43123\"/><text font-size=\"15.9\" x=\"312.5\" y=\"39\" font-family=\"IBM Plex Mono\" font-weight=\"700\" fill=\"#B43123\">P</text><line x1=\"110\" y1=\"190\" x2=\"302.5\" y2=\"48\" stroke=\"#B43123\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"/><line x1=\"330\" y1=\"190\" x2=\"302.5\" y2=\"48\" stroke=\"#2A5D9E\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"/><text font-size=\"14.45\" x=\"196.25\" y=\"129\" font-family=\"IBM Plex Mono\" font-weight=\"600\" fill=\"#B43123\" stroke=\"#fff\" stroke-width=\"3.2\" stroke-linejoin=\"round\" paint-order=\"stroke\">r₂</text><text font-size=\"14.45\" x=\"324.25\" y=\"111\" font-family=\"IBM Plex Mono\" font-weight=\"600\" fill=\"#2A5D9E\">r₁</text><line x1=\"220\" y1=\"72\" x2=\"302.5\" y2=\"72\" stroke=\"#B43123\" stroke-width=\"1.2\"/><line x1=\"220\" y1=\"67\" x2=\"220\" y2=\"77\" stroke=\"#B43123\" stroke-width=\"1.2\"/><line x1=\"302.5\" y1=\"67\" x2=\"302.5\" y2=\"77\" stroke=\"#B43123\" stroke-width=\"1.2\"/><text font-size=\"14.45\" x=\"261.25\" y=\"79\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-weight=\"600\" fill=\"#B43123\" stroke=\"#fff\" stroke-width=\"3.2\" stroke-linejoin=\"round\" paint-order=\"stroke\">1,5 m</text><line x1=\"58\" y1=\"48\" x2=\"58\" y2=\"190\" stroke=\"#5C575E\" stroke-width=\"1.2\"/><line x1=\"53\" y1=\"48\" x2=\"63\" y2=\"48\" stroke=\"#5C575E\" stroke-width=\"1.2\"/><line x1=\"53\" y1=\"190\" x2=\"63\" y2=\"190\" stroke=\"#5C575E\" stroke-width=\"1.2\"/><text font-size=\"14.45\" x=\"49\" y=\"119\" text-anchor=\"end\" font-family=\"IBM Plex Mono\" font-weight=\"600\" fill=\"#5C575E\">5 m</text><line x1=\"110\" y1=\"228\" x2=\"330\" y2=\"228\" stroke=\"#5C575E\" stroke-width=\"1.2\"/><line x1=\"110\" y1=\"223\" x2=\"110\" y2=\"233\" stroke=\"#5C575E\" stroke-width=\"1.2\"/><line x1=\"330\" y1=\"223\" x2=\"330\" y2=\"233\" stroke=\"#5C575E\" stroke-width=\"1.2\"/><text font-size=\"14.45\" x=\"220\" y=\"244\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-weight=\"600\" fill=\"#5C575E\">4 m</text></svg></span><p>Avgör om P ligger i ett maximum eller minimum. Ange också vilket maximum eller minimum det är räknat från M.</p>",
-    "kgInstruktion": "Ljudhastigheten i luft är 340 m/s. Svara med maximum eller minimum och ordningsnumret.",
+    "kgInstruktion": "Ljudets fart i luft är 340 m/s. Svara med maximum eller minimum och ordningsnumret.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avstånden i sidled till högtalarna</p><p>Högtalarna står 2,0 m från M, åt var sitt håll.</p><div class=\"facit-matte\">\\[2{,}0-1{,}5=0{,}5\\ \\mathrm{m}\\]</div><div class=\"facit-matte\">\\[2{,}0+1{,}5=3{,}5\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Avstånden till högtalarna med Pythagoras sats: \\(c^2=a^2+b^2\\)</p><div class=\"facit-matte\">\\[r_1=\\sqrt{5{,}0^2+0{,}5^2}\\approx5{,}025\\ \\mathrm{m}\\]</div><div class=\"facit-matte\">\\[r_2=\\sqrt{5{,}0^2+3{,}5^2}\\approx6{,}103\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Vägskillnaden: \\(\\Delta s=r_2-r_1\\)</p><div class=\"facit-matte\">\\[\\Delta s=6{,}103-5{,}025=1{,}078\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Ljudets hastighet: \\(v=f\\lambda\\), lös ut \\(\\lambda\\)</p><div class=\"facit-matte\">\\[\\lambda=\\frac{340}{630}\\approx0{,}540\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Jämför vägskillnaden med våglängden</p><div class=\"facit-matte\">\\[\\frac{\\Delta s}{\\lambda}=\\frac{1{,}078}{0{,}540}\\approx2{,}0\\]</div><p>Högtalarna spelar i fas och vägskillnaden är två hela våglängder.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> P ligger i det andra maximumet utanför M.</p></div>",
     "familj": "Vägskillnad med Pythagoras sats",
     "formaga": [
@@ -14493,7 +14493,7 @@ window.BANK2 = [
   {
     "miniräknare": true,
     "geogebra": true,
-    "kgInstruktion": "Ljudhastigheten i luft är 340 m/s.",
+    "kgInstruktion": "Ljudets fart i luft är 340 m/s.",
     "id": "2.170",
     "kap": 2,
     "omr": "interferens",
@@ -14524,7 +14524,7 @@ window.BANK2 = [
   {
     "miniräknare": true,
     "geogebra": true,
-    "kgInstruktion": "Ljudhastigheten i luft är 340 m/s.",
+    "kgInstruktion": "Ljudets fart i luft är 340 m/s.",
     "id": "2.171",
     "kap": 2,
     "omr": "interferens",
@@ -14565,7 +14565,7 @@ window.BANK2 = [
     "spelDelning": "deluppgifter",
     "spelDelar": [
       {
-        "kgInstruktion": "Ljudhastigheten i luft är 340 m/s.",
+        "kgInstruktion": "Ljudets fart i luft är 340 m/s.",
         "etikett": "a",
         "miniräknare": true,
         "geogebra": false,
@@ -15183,7 +15183,7 @@ window.BANK2 = [
     "typ": "dela upp jordens magnetfält i vågrät och lodrät komposant, ur figur, sökta komposanter",
     "poang": "(1/2/0)",
     "t": "<p>På en plats är jordens magnetfält 52 µT. Fältet lutar 68° nedåt under horisontalplanet, vilket kallas inklinationsvinkeln. Hur stora är fältets horisontella och vertikala komposanter?</p><span class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"245\" viewBox=\"0 0 420 245\" role=\"img\" aria-label=\"Magnetfältet B lutar 68° nedåt från horisontalplanet. Bₕ är horisontell och Bᵥ vertikal.\"><title>Magnetfältet B lutar 68° nedåt från horisontalplanet. Bₕ är horisontell och Bᵥ vertikal.</title><line x1=\"30\" y1=\"41\" x2=\"390\" y2=\"41\" stroke=\"#b3bfca\" stroke-width=\"2\"/><line x1=\"148\" y1=\"41\" x2=\"212.42\" y2=\"41.0\" stroke=\"#205c9d\" stroke-width=\"3\"/><polygon points=\"221.423,41 209.42,36.00 209.42,46.00\" fill=\"#205c9d\"/><line x1=\"221.423\" y1=\"41\" x2=\"221.42\" y2=\"213.73\" stroke=\"#205c9d\" stroke-width=\"3\"/><polygon points=\"221.423,222.728 226.42,210.73 216.42,210.73\" fill=\"#205c9d\"/><line x1=\"148\" y1=\"41\" x2=\"218.05\" y2=\"214.38\" stroke=\"#b63424\" stroke-width=\"3\"/><polygon points=\"221.423,222.728 221.56,209.73 212.29,213.47\" fill=\"#b63424\"/><path d=\"M188 41 A40 40 0 0 1 162.984 78.087\" fill=\"none\" stroke=\"#263748\" stroke-width=\"2\"/><text x=\"196\" y=\"83\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">68°</text><text x=\"185\" y=\"27\" fill=\"#205c9d\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Bₕ</text><text x=\"244.423\" y=\"145\" fill=\"#205c9d\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Bᵥ</text><text x=\"130\" y=\"153\" fill=\"#b63424\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">B</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Horisontell komposant: \\(B_h=B\\cos v\\)</p><div class=\"facit-matte\">\\[B_h=52\\cdot\\cos68^\\circ\\approx19~\\mu T\\]</div></li><li><p class=\"facit-rubrik\">Vertikal komposant: \\(B_v=B\\sin v\\)</p><div class=\"facit-matte\">\\[B_v=52\\cdot\\sin68^\\circ\\approx48~\\mu T\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den horisontella komposanten är 19 µT och den vertikala är 48 µT nedåt.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Horisontell komposant: \\(B_h=B\\cos v\\)</p><div class=\"facit-matte\">\\[B_h=52\\cdot\\cos68^\\circ\\approx19\\,\\mu\\mathrm T\\]</div></li><li><p class=\"facit-rubrik\">Vertikal komposant: \\(B_v=B\\sin v\\)</p><div class=\"facit-matte\">\\[B_v=52\\cdot\\sin68^\\circ\\approx48\\,\\mu\\mathrm T\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den horisontella komposanten är 19 µT och den vertikala är 48 µT nedåt.</p></div>",
     "familj": "Jordens magnetfält som vektor",
     "formaga": [
       "procedur"
@@ -15210,7 +15210,7 @@ window.BANK2 = [
     "typ": "addera magnetfält från ledare och jordfält som vektorer, ur figur, sökt resulterande fält",
     "poang": "(0/3/0)",
     "t": "<p>I en lång rak kraftledning går strömmen 900 A österut. En sensor står 12 m rakt under ledningen. Jordens horisontella magnetfält på platsen är 18 µT riktat mot norr. Vilket horisontellt magnetfält mäter sensorn? Ange ett positivt värde för norr och ett negativt för söder.</p><span class=\"fig bred\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"184\" viewBox=\"0 0 420 184\" role=\"img\" aria-label=\"Ledningen sedd från söder. Norr är in i bilden och öster åt höger.\"><title>Ledningen sedd från söder. Norr är in i bilden och öster åt höger.</title><line x1=\"30\" y1=\"40\" x2=\"385\" y2=\"40\" stroke=\"#263748\" stroke-width=\"5\"/><line x1=\"145\" y1=\"40\" x2=\"255.0\" y2=\"40.0\" stroke=\"#b63424\" stroke-width=\"3\"/><polygon points=\"264,40 252.00,35.00 252.00,45.00\" fill=\"#b63424\"/><text x=\"205\" y=\"25\" fill=\"#b63424\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">900 A</text><text x=\"359\" y=\"25\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Öster</text><line x1=\"90\" y1=\"40\" x2=\"90\" y2=\"140\" stroke=\"#263748\" stroke-width=\"2\"/><line x1=\"80\" y1=\"140\" x2=\"201\" y2=\"140\" stroke=\"#263748\" stroke-width=\"1\" stroke-dasharray=\"4 4\"/><text x=\"55\" y=\"96\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">12 m</text><circle cx=\"210\" cy=\"140\" r=\"12\" fill=\"white\" stroke=\"#263748\" stroke-width=\"2\"/><line x1=\"205\" y1=\"135\" x2=\"215\" y2=\"145\" stroke=\"#205c9d\" stroke-width=\"2\"/><line x1=\"205\" y1=\"145\" x2=\"215\" y2=\"135\" stroke=\"#205c9d\" stroke-width=\"2\"/><text x=\"295\" y=\"146\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">18 µT norrut</text><text x=\"210\" y=\"175\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Sensor</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fältet kring en lång rak ledare: \\(B=\\dfrac{\\mu_0I}{2\\pi r}\\)</p><div class=\"facit-matte\">\\[B=\\frac{4\\pi\\cdot10^{-7}\\cdot900}{2\\pi\\cdot12}=1{,}5\\cdot10^{-5}\\ \\mathrm{T}\\]</div></li><li><p class=\"facit-rubrik\">Högerhandsregeln</p><p>Tummen pekar mot öster längs strömmen. Under ledningen pekar fingrarna då mot norr.</p></li><li><p class=\"facit-rubrik\">Fälten har samma riktning</p><p>Ledningens fält är 15 µT mot norr och jordens fält 18 µT mot norr.</p><div class=\"facit-matte\">\\[B=15+18=33~\\mu T\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det resulterande fältet är 33 µT mot norr.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fältet kring en lång rak ledare: \\(B=\\dfrac{\\mu_0I}{2\\pi r}\\)</p><div class=\"facit-matte\">\\[B=\\frac{4\\pi\\cdot10^{-7}\\cdot900}{2\\pi\\cdot12}=1{,}5\\cdot10^{-5}\\ \\mathrm{T}\\]</div></li><li><p class=\"facit-rubrik\">Högerhandsregeln</p><p>Tummen pekar mot öster längs strömmen. Under ledningen pekar fingrarna då mot norr.</p></li><li><p class=\"facit-rubrik\">Fälten har samma riktning</p><p>Ledningens fält är 15 µT mot norr och jordens fält 18 µT mot norr.</p><div class=\"facit-matte\">\\[B=15+18=33\\,\\mu\\mathrm T\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det resulterande fältet är 33 µT mot norr.</p></div>",
     "familj": "Jordens magnetfält som vektor",
     "formaga": [
       "procedur"
@@ -15859,7 +15859,7 @@ window.BANK2 = [
     "poang": "(1/2/0)",
     "typ": "bestämma ström ur kompassnålens vinkelfel med vektoraddition, ur figur, sökt ström",
     "t": "<p>En lång rak ledning går i nord–sydlig riktning 5,0 cm rakt ovanför en kompass. När strömmen går mot norr vrider sig nålen 30° från nordriktningen. Jordens horisontella magnetfält på platsen är 17 µT. Hur stor är strömmen i ledningen?</p><span class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"280\" viewBox=\"0 0 420 280\" role=\"img\" aria-label=\"Kompass sedd uppifrån. Strömmen går norrut ovanför kompassen. Nålens nordände vrids 30° västerut.\"><title>Kompass sedd uppifrån. Strömmen går norrut ovanför kompassen. Nålens nordände vrids 30° västerut.</title><circle cx=\"210\" cy=\"146\" r=\"101\" fill=\"white\" stroke=\"#263748\" stroke-width=\"2\"/><line x1=\"210\" y1=\"10\" x2=\"210\" y2=\"270\" stroke=\"#85502f\" stroke-width=\"4\"/><line x1=\"210\" y1=\"54\" x2=\"210.0\" y2=\"18.0\" stroke=\"#85502f\" stroke-width=\"3\"/><polygon points=\"210,9 205.00,21.00 215.00,21.00\" fill=\"#85502f\"/><text x=\"232\" y=\"33\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">I</text><text x=\"188\" y=\"33\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">N</text><polygon points=\"164.500,67.192 200,142 220,150\" fill=\"#b63424\"/><polygon points=\"255.500,224.808 200,142 220,150\" fill=\"#728292\"/><circle cx=\"210\" cy=\"146\" r=\"5\" fill=\"#263748\"/><path d=\"M210 91 A55 55 0 0 0 182.500,98.369\" fill=\"none\" stroke=\"#205c9d\" stroke-width=\"2\"/><text x=\"190\" y=\"76\" fill=\"#205c9d\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\">30°</text><text x=\"85\" y=\"152\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">V</text><text x=\"335\" y=\"152\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Ö</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fälten är vinkelräta: \\(\\tan v=\\dfrac{B_{\\text{ledning}}}{B_{\\text{jord}}}\\)</p><p>Jordens horisontella fält pekar mot norr. Ledningens fält vid kompassen pekar västerut enligt högerhandsregeln.</p><div class=\"facit-matte\">\\[B_{\\text{ledning}}=17\\cdot\\tan30^\\circ\\approx9{,}81~\\mu T\\]</div></li><li><p class=\"facit-rubrik\">Fältet kring en lång rak ledare: \\(B=\\dfrac{\\mu_0I}{2\\pi r}\\), lös ut \\(I\\)</p><div class=\"facit-matte\">\\[I=\\frac{2\\pi\\cdot0{,}050\\cdot9{,}81\\cdot10^{-6}}{4\\pi\\cdot10^{-7}}\\approx2{,}5\\ \\mathrm{A}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Strömmen i ledningen är 2,5 A.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fälten är vinkelräta: \\(\\tan v=\\dfrac{B_{\\text{ledning}}}{B_{\\text{jord}}}\\)</p><p>Jordens horisontella fält pekar mot norr. Ledningens fält vid kompassen pekar västerut enligt högerhandsregeln.</p><div class=\"facit-matte\">\\[B_{\\text{ledning}}=17\\cdot\\tan30^\\circ\\approx9{,}81\\,\\mu\\mathrm T\\]</div></li><li><p class=\"facit-rubrik\">Fältet kring en lång rak ledare: \\(B=\\dfrac{\\mu_0I}{2\\pi r}\\), lös ut \\(I\\)</p><div class=\"facit-matte\">\\[I=\\frac{2\\pi\\cdot0{,}050\\cdot9{,}81\\cdot10^{-6}}{4\\pi\\cdot10^{-7}}\\approx2{,}5\\ \\mathrm{A}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Strömmen i ledningen är 2,5 A.</p></div>",
     "familj": "Jordens magnetfält som vektor",
     "formaga": [
       "procedur"
@@ -18431,7 +18431,7 @@ window.BANK2 = [
     "niva": "E",
     "typ": "avgöra magnetfältets riktning kring rak ledare",
     "poang": "(2/0/0)",
-    "t": "<p>En strömförande metalltråd är riktad in i pappret. Punkten P ligger till höger om tråden.</p><span class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"200\" viewBox=\"0 0 420 200\" role=\"img\" aria-label=\"Ström in i pappret. P ligger till höger om ledaren.\"><title>Ström in i pappret. P ligger till höger om ledaren.</title><line x1=\"210\" y1=\"100\" x2=\"290\" y2=\"100\" stroke=\"#8293a5\" stroke-width=\"1.5\" stroke-dasharray=\"5 5\"/><circle cx=\"210\" cy=\"100\" r=\"14\" fill=\"white\"/><circle cx=\"210\" cy=\"100\" r=\"11\" fill=\"none\" stroke=\"#205c9d\" stroke-width=\"2\"/><line x1=\"205\" y1=\"95\" x2=\"215\" y2=\"105\" stroke=\"#205c9d\" stroke-width=\"2\"/><line x1=\"205\" y1=\"105\" x2=\"215\" y2=\"95\" stroke=\"#205c9d\" stroke-width=\"2\"/><text x=\"236\" y=\"85\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"22\" text-anchor=\"middle\">I</text><circle cx=\"290\" cy=\"100\" r=\"5\" fill=\"#263748\"/><text x=\"312\" y=\"107\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"22\" text-anchor=\"middle\">P</text></svg></span><p>I vilken riktning verkar magnetfältet i punkten P?</p>",
+    "t": "<p>En strömförande metalltråd är riktad in i pappret. Punkten P ligger till höger om tråden.</p><span class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"200\" viewBox=\"0 0 420 200\" role=\"img\" aria-label=\"Ström in i pappret. P ligger till höger om ledaren.\"><title>Ström in i pappret. P ligger till höger om ledaren.</title><line x1=\"210\" y1=\"100\" x2=\"290\" y2=\"100\" stroke=\"#8293a5\" stroke-width=\"1.5\" stroke-dasharray=\"5 5\"/><circle cx=\"210\" cy=\"100\" r=\"14\" fill=\"white\"/><circle cx=\"210\" cy=\"100\" r=\"11\" fill=\"none\" stroke=\"#205c9d\" stroke-width=\"2\"/><line x1=\"205\" y1=\"95\" x2=\"215\" y2=\"105\" stroke=\"#205c9d\" stroke-width=\"2\"/><line x1=\"205\" y1=\"105\" x2=\"215\" y2=\"95\" stroke=\"#205c9d\" stroke-width=\"2\"/><text x=\"236\" y=\"85\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"22\" text-anchor=\"middle\">I</text><circle cx=\"290\" cy=\"100\" r=\"5\" fill=\"#263748\"/><text x=\"312\" y=\"107\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"22\" text-anchor=\"middle\">P</text></svg></span><p>I vilken riktning pekar magnetfältet i punkten P?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Högerhandsregeln</p><p>Tummen pekar in i pappret längs strömmen. Fingrarna böjer sig då medurs runt ledaren.</p></li><li><p class=\"facit-rubrik\">Fältet i punkten P</p><p>Till höger om ledaren går ett medurs fält nedåt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Magnetfältet i P pekar nedåt.</p></div>",
     "familj": "Riktningen på fältet kring en rak ledare",
     "familjNyckel": "magnetism__riktningsfragor_magnetfalt_kring_rak_ledare",
@@ -20594,7 +20594,7 @@ window.BANK2 = [
     "typ": "svävande koppartråd",
     "poang": "(0/1/2)",
     "t": "<p>En koppartråd med diametern 1,00 mm och längden 2,00 m kopplas till ett batteri med spänningen 1,5 V. Tråden ligger vinkelrätt mot ett homogent magnetfält och svävar precis. Bestäm flödestätheten.</p>",
-    "kgInstruktion": "Koppars resistivitet är \\(1{,}7\\cdot10^{-8}\\) Ωm och densiteten 8,96 g/cm³.",
+    "kgInstruktion": "Kopparns resistivitet är \\(1{,}7\\cdot10^{-8}\\) Ωm och densiteten 8,96 g/cm³.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Trådens tvärsnittsarea: \\(A=\\pi r^2\\)</p><div class=\"facit-matte\">\\[A=\\pi\\cdot(0{,}500\\cdot10^{-3})^2\\approx7{,}854\\cdot10^{-7}\\ \\mathrm{m^2}\\]</div></li><li><p class=\"facit-rubrik\">Trådens resistans: \\(R=\\dfrac{\\rho l}{A}\\)</p><div class=\"facit-matte\">\\[R=\\frac{1{,}7\\cdot10^{-8}\\cdot2{,}00}{7{,}854\\cdot10^{-7}}\\approx0{,}0433~\\Omega\\]</div></li><li><p class=\"facit-rubrik\">Ohms lag: \\(U=RI\\), lös ut \\(I\\)</p><div class=\"facit-matte\">\\[I=\\frac{1{,}5}{0{,}0433}\\approx34{,}6\\ \\mathrm{A}\\]</div></li><li><p class=\"facit-rubrik\">Trådens massa: \\(m=\\rho V\\) och \\(V=Al\\)</p><div class=\"facit-matte\">\\[m=8960\\cdot7{,}854\\cdot10^{-7}\\cdot2{,}00\\approx0{,}01407\\ \\mathrm{kg}\\]</div></li><li><p class=\"facit-rubrik\">Tråden svävar: \\(F_{\\text{upp}}=F_{\\text{ned}}\\)</p><div class=\"facit-matte\">\\[BIl=mg\\]</div><div class=\"facit-matte\">\\[B=\\frac{0{,}01407\\cdot9{,}82}{34{,}6\\cdot2{,}00}\\approx0{,}0020\\ \\mathrm{T}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Flödestätheten är 0,0020 T.</p></div>",
     "id": "3.365",
     "miniräknare": true,
@@ -29575,7 +29575,7 @@ window.BANK2 = [
     "typ": "beräkna laddning och undersöka hur kapacitans spänning och energi ändras när plattavståndet fördubblas, ur text, sökt laddning spänning och energi",
     "poang": "(1/2/0)",
     "t": "<p>En plattkondensator har kapacitansen 4,7 µF och laddas upp till spänningen 12 V.</p><ol type=\"a\"><li>Bestäm laddningen på plattorna.</li><li>Kondensatorn kopplas bort från spänningskällan och plattavståndet fördubblas. Bestäm den nya kapacitansen och den nya spänningen.</li><li>Jämför den lagrade energin före och efter. Varifrån kommer skillnaden?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kondensatorns laddning: \\(Q=CU\\)</p><div class=\"facit-matte\">\\[Q=4{,}7\\cdot10^{-6}\\cdot12=5{,}64\\cdot10^{-5}\\ \\mathrm{C}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Laddningen är 56 µC.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kapacitansen är omvänt proportionell mot plattavståndet</p><p>Dubbelt avstånd ger halva kapacitansen.</p><div class=\"facit-matte\">\\[C=\\frac{4{,}7}{2}=2{,}35~\\mu F\\]</div></li><li><p class=\"facit-rubrik\">Laddningen är oförändrad: \\(U=\\dfrac{Q}{C}\\)</p><p>Kondensatorn är bortkopplad, så laddningen kan inte lämna plattorna.</p><div class=\"facit-matte\">\\[Q=4{,}7\\cdot10^{-6}\\cdot12=5{,}64\\cdot10^{-5}\\ \\mathrm{C}\\]</div><div class=\"facit-matte\">\\[U=\\frac{5{,}64\\cdot10^{-5}}{2{,}35\\cdot10^{-6}}=24\\ \\mathrm{V}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kapacitansen blir 2,4 µF och spänningen 24 V.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kondensatorns energi: \\(W=\\dfrac{CU^2}{2}\\)</p><p>Efter ändringen är kapacitansen hälften så stor och spänningen dubbelt så stor.</p><div class=\"facit-matte\">\\[W_1=\\frac{4{,}7\\cdot10^{-6}\\cdot12^2}{2}\\approx3{,}4\\cdot10^{-4}\\ \\mathrm{J}\\]</div><div class=\"facit-matte\">\\[W_2=\\frac{2{,}35\\cdot10^{-6}\\cdot24^2}{2}\\approx6{,}8\\cdot10^{-4}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Plattorna dras mot varandra</p><p>De har olika laddning. Det krävs därför ett arbete för att dra isär dem, och det lagras i kondensatorn.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Energin fördubblas från 0,34 mJ till 0,68 mJ. Skillnaden är arbetet som uträttas när plattorna dras isär.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kondensatorns laddning: \\(Q=CU\\)</p><div class=\"facit-matte\">\\[Q=4{,}7\\cdot10^{-6}\\cdot12=5{,}64\\cdot10^{-5}\\ \\mathrm{C}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Laddningen är 56 µC.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kapacitansen är omvänt proportionell mot plattavståndet</p><p>Dubbelt avstånd ger halva kapacitansen.</p><div class=\"facit-matte\">\\[C=\\frac{4{,}7}{2}=2{,}35\\,\\mu\\mathrm F\\]</div></li><li><p class=\"facit-rubrik\">Laddningen är oförändrad: \\(U=\\dfrac{Q}{C}\\)</p><p>Kondensatorn är bortkopplad, så laddningen kan inte lämna plattorna.</p><div class=\"facit-matte\">\\[Q=4{,}7\\cdot10^{-6}\\cdot12=5{,}64\\cdot10^{-5}\\ \\mathrm{C}\\]</div><div class=\"facit-matte\">\\[U=\\frac{5{,}64\\cdot10^{-5}}{2{,}35\\cdot10^{-6}}=24\\ \\mathrm{V}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kapacitansen blir 2,4 µF och spänningen 24 V.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kondensatorns energi: \\(W=\\dfrac{CU^2}{2}\\)</p><p>Efter ändringen är kapacitansen hälften så stor och spänningen dubbelt så stor.</p><div class=\"facit-matte\">\\[W_1=\\frac{4{,}7\\cdot10^{-6}\\cdot12^2}{2}\\approx3{,}4\\cdot10^{-4}\\ \\mathrm{J}\\]</div><div class=\"facit-matte\">\\[W_2=\\frac{2{,}35\\cdot10^{-6}\\cdot24^2}{2}\\approx6{,}8\\cdot10^{-4}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Plattorna dras mot varandra</p><p>De har olika laddning. Det krävs därför ett arbete för att dra isär dem, och det lagras i kondensatorn.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Energin fördubblas från 0,34 mJ till 0,68 mJ. Skillnaden är arbetet som uträttas när plattorna dras isär.</p></div></div></div>",
     "familj": "Kondensatorer",
     "formaga": [
       "procedur",
@@ -29602,7 +29602,7 @@ window.BANK2 = [
       {
         "etikett": "b",
         "t": "<p>En plattkondensator har kapacitansen 4,7 µF och laddas upp till spänningen 12 V.</p><p>Kondensatorn kopplas bort från spänningskällan och plattavståndet fördubblas. Bestäm den nya kapacitansen och den nya spänningen.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kapacitansen är omvänt proportionell mot plattavståndet</p><p>Dubbelt avstånd ger halva kapacitansen.</p><div class=\"facit-matte\">\\[C=\\frac{4{,}7}{2}=2{,}35~\\mu F\\]</div></li><li><p class=\"facit-rubrik\">Laddningen är oförändrad: \\(U=\\dfrac{Q}{C}\\)</p><p>Kondensatorn är bortkopplad, så laddningen kan inte lämna plattorna.</p><div class=\"facit-matte\">\\[Q=4{,}7\\cdot10^{-6}\\cdot12=5{,}64\\cdot10^{-5}\\ \\mathrm{C}\\]</div><div class=\"facit-matte\">\\[U=\\frac{5{,}64\\cdot10^{-5}}{2{,}35\\cdot10^{-6}}=24\\ \\mathrm{V}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kapacitansen blir 2,4 µF och spänningen 24 V.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kapacitansen är omvänt proportionell mot plattavståndet</p><p>Dubbelt avstånd ger halva kapacitansen.</p><div class=\"facit-matte\">\\[C=\\frac{4{,}7}{2}=2{,}35\\,\\mu\\mathrm F\\]</div></li><li><p class=\"facit-rubrik\">Laddningen är oförändrad: \\(U=\\dfrac{Q}{C}\\)</p><p>Kondensatorn är bortkopplad, så laddningen kan inte lämna plattorna.</p><div class=\"facit-matte\">\\[Q=4{,}7\\cdot10^{-6}\\cdot12=5{,}64\\cdot10^{-5}\\ \\mathrm{C}\\]</div><div class=\"facit-matte\">\\[U=\\frac{5{,}64\\cdot10^{-5}}{2{,}35\\cdot10^{-6}}=24\\ \\mathrm{V}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kapacitansen blir 2,4 µF och spänningen 24 V.</p></div>",
         "ledtrad": "<p>Vad är konstant när kondensatorn är bortkopplad? Hur beror kapacitansen på plattavståndet?</p>",
         "niva": "C",
         "poang": "0/1/0",
@@ -31290,7 +31290,7 @@ window.BANK2 = [
     "typ": "järnklotets radie",
     "poang": "(0/2/0)",
     "t": "<p>Ett järnklot hängs i en fjäder med fjäderkonstanten 47,5 N/m som då förlängs 5,00 cm. Vilken radie har klotet?</p>",
-    "kgInstruktion": "Järn har densiteten 7,87 g/cm³.",
+    "kgInstruktion": "Järnets densitet är 7,87 g/cm³.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Klotet hänger stilla: \\(mg=kx\\)</p><div class=\"facit-matte\">\\[m=\\frac{kx}{g}=\\frac{47{,}5\\cdot0{,}0500}{9{,}82}\\approx0{,}2419\\ \\mathrm{kg}\\]</div></li><li><p class=\"facit-rubrik\">Volymen: \\(V=\\dfrac{m}{\\rho}\\)</p><p>Densiteten är 7,87 g/cm³ = 7 870 kg/m³.</p><div class=\"facit-matte\">\\[V=\\frac{0{,}2419}{7\\,870}\\approx3{,}07\\cdot10^{-5}\\ \\mathrm{m^3}\\]</div></li><li><p class=\"facit-rubrik\">Klotets volym: \\(V=\\dfrac{4\\pi r^3}{3}\\), lös ut \\(r\\)</p><div class=\"facit-matte\">\\[r=\\sqrt[3]{\\frac{3V}{4\\pi}}\\]</div><div class=\"facit-matte\">\\[r=\\sqrt[3]{\\frac{3\\cdot3{,}07\\cdot10^{-5}}{4\\pi}}\\approx0{,}0194\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Klotets radie är 0,0194 m, alltså 1,94 cm.</p></div>",
     "id": "2.445",
     "miniräknare": true,
@@ -32601,7 +32601,7 @@ window.BANK2 = [
     "poang": "(0/1/0)",
     "t": "<p>Två högtalare står på en \\(x\\)-axel och sänder i fas. Högtalare 1 står i origo och högtalare 2 flyttas längs axeln. En person längre bort på axeln hör ett maximum när högtalare 2 står vid \\(x=0{,}75\\) m och nästa maximum när den står vid \\(x=1{,}00\\) m. Beräkna frekvensen.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från ett maximum till nästa ändras vägskillnaden med en våglängd</p><p>Vägskillnaden ändras lika mycket som högtalaren flyttas.</p><div class=\"facit-matte\">\\[\\lambda=1{,}00-0{,}75=0{,}25\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Ljudets hastighet: \\(v=f\\lambda\\), lös ut \\(f\\)</p><div class=\"facit-matte\">\\[f=\\frac{340}{0{,}25}=1\\,360\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Frekvensen är 1 360 Hz.</p></div>",
-    "kgInstruktion": "Ljudhastigheten i luft är 340 m/s.",
+    "kgInstruktion": "Ljudets fart i luft är 340 m/s.",
     "id": "2.354",
     "miniräknare": true,
     "geogebra": false,
@@ -32628,7 +32628,7 @@ window.BANK2 = [
     "poang": "(0/1/1)",
     "t": "<p>Susanne står 5,0 m från den ena och 6,0 m från den andra av två högtalare som står på rad framför henne och sänder i fas. Med frekvensen 680 Hz hör hon ett maximum. Frekvensen höjs långsamt tills hon hör ett minimum. Vilken frekvens har tonen då?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vägskillnaden: \\(\\Delta s=r_2-r_1\\)</p><div class=\"facit-matte\">\\[\\Delta s=6{,}0-5{,}0=1{,}0\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Ljudets hastighet: \\(v=f\\lambda\\), lös ut \\(\\lambda\\)</p><div class=\"facit-matte\">\\[\\lambda=\\frac{340}{680}=0{,}50\\ \\mathrm{m}\\]</div><p>Vägskillnaden är alltså två våglängder.</p></li><li><p class=\"facit-rubrik\">Nästa minimum: \\(\\Delta s=2{,}5\\lambda\\)</p><p>När frekvensen höjs blir våglängden kortare, så fler våglängder ryms i vägskillnaden.</p><div class=\"facit-matte\">\\[\\lambda=\\frac{1{,}0}{2{,}5}=0{,}40\\ \\mathrm{m}\\]</div><div class=\"facit-matte\">\\[f=\\frac{340}{0{,}40}=850\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tonen har frekvensen 850 Hz.</p></div>",
-    "kgInstruktion": "Ljudhastigheten i luft är 340 m/s.",
+    "kgInstruktion": "Ljudets fart i luft är 340 m/s.",
     "id": "2.355",
     "miniräknare": true,
     "geogebra": false,
@@ -32654,7 +32654,7 @@ window.BANK2 = [
     "poang": "(0/1/2)",
     "t": "<p>Två högtalare 3,00 m från varandra sänder i fas en ton med frekvensen 474 Hz. En mikrofon står på mittpunktsnormalen, 3,20 m från linjen genom högtalarna, och registrerar ett maximum. Hur långt måste mikrofonen flyttas parallellt med linjen genom högtalarna för att registrera det första minimumet?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ljudets hastighet: \\(v=f\\lambda\\), lös ut \\(\\lambda\\)</p><div class=\"facit-matte\">\\[\\lambda=\\frac{340}{474}\\approx0{,}7173\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Första minimum när högtalarna är i fas: \\(\\Delta s=\\dfrac{\\lambda}{2}\\)</p><div class=\"facit-matte\">\\[\\Delta s=\\frac{0{,}7173}{2}\\approx0{,}3586\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Avstånden till högtalarna med Pythagoras sats: \\(c^2=a^2+b^2\\)</p><p>Högtalarna står 1,50 m från mittpunktsnormalen. När mikrofonen har flyttats sträckan \\(x\\) är avstånden i sidled \\(1{,}50-x\\) och \\(1{,}50+x\\).</p><div class=\"facit-matte\">\\[\\sqrt{3{,}20^2+(1{,}50+x)^2}-\\sqrt{3{,}20^2+(1{,}50-x)^2}=0{,}3586\\]</div></li><li><p class=\"facit-rubrik\">Lös ekvationen grafiskt eller med ett digitalt verktyg</p><div class=\"facit-matte\">\\[x\\approx0{,}425\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Mikrofonen måste flyttas 0,425 m.</p></div>",
-    "kgInstruktion": "Ljudhastigheten i luft är 340 m/s.",
+    "kgInstruktion": "Ljudets fart i luft är 340 m/s.",
     "id": "2.356",
     "miniräknare": true,
     "geogebra": true,
@@ -32763,7 +32763,7 @@ window.BANK2 = [
     "poang": "(0/2/0)",
     "t": "<p>Två högtalare sänder i fas. En person står 3,00 m från den ena och 3,50 m från den andra.</p><ol type=\"a\"><li>Vilken är den lägsta frekvens som ger destruktiv interferens hos personen?</li><li>Vilken är den näst lägsta frekvensen som ger destruktiv interferens?</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vägskillnaden: \\(\\Delta s=r_2-r_1\\)</p><div class=\"facit-matte\">\\[\\Delta s=3{,}50-3{,}00=0{,}50\\ \\mathrm{m}\\]</div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägsta frekvensen har längst våglängd: \\(\\Delta s=0{,}5\\lambda\\)</p><div class=\"facit-matte\">\\[\\lambda=\\frac{0{,}50}{0{,}5}=1{,}0\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Ljudets hastighet: \\(v=f\\lambda\\), lös ut \\(f\\)</p><div class=\"facit-matte\">\\[f=\\frac{340}{1{,}0}=340\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den lägsta frekvensen är 340 Hz.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nästa minimum: \\(\\Delta s=1{,}5\\lambda\\)</p><div class=\"facit-matte\">\\[\\lambda=\\frac{0{,}50}{1{,}5}\\approx0{,}3333\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Ljudets hastighet: \\(v=f\\lambda\\), lös ut \\(f\\)</p><div class=\"facit-matte\">\\[f=\\frac{340}{0{,}3333}\\approx1\\,020\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den näst lägsta frekvensen är 1 020 Hz.</p></div></div></div>",
-    "kgInstruktion": "Ljudhastigheten i luft är 340 m/s.",
+    "kgInstruktion": "Ljudets fart i luft är 340 m/s.",
     "id": "2.358",
     "miniräknare": true,
     "geogebra": false,
@@ -32799,7 +32799,7 @@ window.BANK2 = [
     "spelIntro": "<p>Två högtalare sänder i fas. En person står 3,00 m från den ena och 3,50 m från den andra.</p>",
     "spelDelar": [
       {
-        "kgInstruktion": "Ljudhastigheten i luft är 340 m/s.",
+        "kgInstruktion": "Ljudets fart i luft är 340 m/s.",
         "etikett": "a",
         "fraga": "Vilken är den lägsta frekvens som ger destruktiv interferens hos personen?",
         "t": "<p>Två högtalare sänder i fas. En person står 3,00 m från den ena och 3,50 m från den andra.</p><p>Vilken är den lägsta frekvens som ger destruktiv interferens hos personen?</p>",
@@ -32810,7 +32810,7 @@ window.BANK2 = [
         "traningsniva": 3
       },
       {
-        "kgInstruktion": "Ljudhastigheten i luft är 340 m/s.",
+        "kgInstruktion": "Ljudets fart i luft är 340 m/s.",
         "etikett": "b",
         "fraga": "Vilken är den näst lägsta frekvensen som ger destruktiv interferens?",
         "t": "<p>Två högtalare sänder i fas. En person står 3,00 m från den ena och 3,50 m från den andra.</p><p>Vilken är den näst lägsta frekvensen som ger destruktiv interferens?</p>",
@@ -32833,7 +32833,7 @@ window.BANK2 = [
     "poang": "(0/1/2)",
     "t": "<p>Du står 2,50 m rakt framför den ena av två högtalare som står 3,00 m från varandra och sänder 686 Hz i fas. Du går långsamt rakt bort från högtalaren. Hur långt har du gått när du hör det första minimumet?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ljudets hastighet: \\(v=f\\lambda\\), lös ut \\(\\lambda\\)</p><div class=\"facit-matte\">\\[\\lambda=\\frac{340}{686}\\approx0{,}4956\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Vägskillnaden från början med Pythagoras sats: \\(c^2=a^2+b^2\\)</p><div class=\"facit-matte\">\\[\\Delta s=\\sqrt{2{,}50^2+3{,}00^2}-2{,}50\\approx1{,}405\\ \\mathrm{m}\\]</div><div class=\"facit-matte\">\\[\\frac{\\Delta s}{\\lambda}=\\frac{1{,}405}{0{,}4956}\\approx2{,}8\\]</div></li><li><p class=\"facit-rubrik\">Vägskillnaden minskar när du går bort</p><p>Det första minimumet kommer därför när vägskillnaden är 2,5 våglängder.</p><div class=\"facit-matte\">\\[\\Delta s=2{,}5\\cdot0{,}4956=1{,}239\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Avståndet \\(x\\) till den närmaste högtalaren med Pythagoras sats</p><div class=\"facit-matte\">\\[(x+1{,}239)^2=x^2+3{,}00^2\\]</div><div class=\"facit-matte\">\\[2{,}478x+1{,}535=9{,}00\\]</div><div class=\"facit-matte\">\\[x=\\frac{9{,}00-1{,}535}{2{,}478}\\approx3{,}01\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Sträckan du har gått</p><div class=\"facit-matte\">\\[3{,}01-2{,}50=0{,}51\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Du har gått 0,51 m.</p></div>",
-    "kgInstruktion": "Ljudhastigheten i luft är 340 m/s.",
+    "kgInstruktion": "Ljudets fart i luft är 340 m/s.",
     "id": "2.359",
     "miniräknare": true,
     "geogebra": false,
@@ -32886,7 +32886,7 @@ window.BANK2 = [
     "poang": "(0/1/0)",
     "t": "<p>En maskin 5,0 m från en arbetare brummar med 80 Hz. En högtalare sänder samma ton i fas med maskinen. Högtalaren ska stå längre bort från arbetaren än maskinen och ge första minimumet hos arbetaren. Hur långt från arbetaren ska den stå?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ljudets hastighet: \\(v=f\\lambda\\), lös ut \\(\\lambda\\)</p><div class=\"facit-matte\">\\[\\lambda=\\frac{340}{80}=4{,}25\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Första minimum när källorna är i fas: \\(\\Delta s=\\dfrac{\\lambda}{2}\\)</p><div class=\"facit-matte\">\\[\\Delta s=\\frac{4{,}25}{2}\\approx2{,}1\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Högtalaren ska stå längre bort än maskinen</p><div class=\"facit-matte\">\\[5{,}0+2{,}1=7{,}1\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Högtalaren ska stå 7,1 m från arbetaren.</p></div>",
-    "kgInstruktion": "Ljudhastigheten i luft är 340 m/s.",
+    "kgInstruktion": "Ljudets fart i luft är 340 m/s.",
     "id": "2.361",
     "miniräknare": true,
     "geogebra": false,
@@ -34236,7 +34236,7 @@ window.BANK2 = [
     "typ": "beräkna vågrät och lodrät komposant av jordens magnetfält ur inklinationsvinkeln, ur text, sökta komposanter",
     "poang": "(2/0/0)",
     "t": "<p>Jordens magnetfält är 48 µT och lutar 70° nedåt från horisontalplanet.</p><p>Hur stora är fältets horisontella och vertikala komposanter?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Horisontell komposant: \\(B_h=B\\cos v\\)</p><div class=\"facit-matte\">\\[B_h=48\\cdot\\cos70^\\circ\\approx16~\\mu T\\]</div></li><li><p class=\"facit-rubrik\">Vertikal komposant: \\(B_v=B\\sin v\\)</p><div class=\"facit-matte\">\\[B_v=48\\cdot\\sin70^\\circ\\approx45~\\mu T\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den horisontella komposanten är 16 µT och den vertikala är 45 µT.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Horisontell komposant: \\(B_h=B\\cos v\\)</p><div class=\"facit-matte\">\\[B_h=48\\cdot\\cos70^\\circ\\approx16\\,\\mu\\mathrm T\\]</div></li><li><p class=\"facit-rubrik\">Vertikal komposant: \\(B_v=B\\sin v\\)</p><div class=\"facit-matte\">\\[B_v=48\\cdot\\sin70^\\circ\\approx45\\,\\mu\\mathrm T\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den horisontella komposanten är 16 µT och den vertikala är 45 µT.</p></div>",
     "familj": "Jordens magnetfält som vektor",
     "formaga": [
       "procedur"
@@ -34991,7 +34991,7 @@ window.BANK2 = [
     "niva": "A",
     "poang": "(0/1/2)",
     "t": "<p>I Stockholm är den horisontella komposanten av jordens magnetfält ungefär 15 µT. Fältet lutar \\(72^\\circ\\) under horisontalplanet (inklinationen).</p><p>Bestäm jordmagnetfältets totala styrka och dess vertikala komposant.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Horisontell komposant: \\(B_h=B\\cos v\\), lös ut \\(B\\)</p><div class=\"facit-matte\">\\[B=\\frac{15}{\\cos72^\\circ}\\approx48{,}5~\\mu T\\]</div></li><li><p class=\"facit-rubrik\">Vertikal komposant: \\(B_v=B\\sin v\\)</p><div class=\"facit-matte\">\\[B_v=48{,}5\\cdot\\sin72^\\circ\\approx46~\\mu T\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fältets totala styrka är 49 µT och den vertikala komposanten är 46 µT.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Horisontell komposant: \\(B_h=B\\cos v\\), lös ut \\(B\\)</p><div class=\"facit-matte\">\\[B=\\frac{15}{\\cos72^\\circ}\\approx48{,}5\\,\\mu\\mathrm T\\]</div></li><li><p class=\"facit-rubrik\">Vertikal komposant: \\(B_v=B\\sin v\\)</p><div class=\"facit-matte\">\\[B_v=48{,}5\\cdot\\sin72^\\circ\\approx46\\,\\mu\\mathrm T\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fältets totala styrka är 49 µT och den vertikala komposanten är 46 µT.</p></div>",
     "familj": "Jordens magnetfält som vektor",
     "formaga": [
       "procedur",
@@ -35211,7 +35211,7 @@ window.BANK2 = [
     "typ": "sammanslagna oljedroppar",
     "poang": "(0/2/0)",
     "t": "<p>Två oljedroppar finns i ett fält med styrkan 4,5 kV/m mellan två plattor. Den ena påverkas av kraften 1,6 µN mot den positiva plattan och den andra av 2,4 µN mot den negativa. Dropparna slås ihop. Hur stor kraft verkar på den nya droppen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Laddningarnas tecken</p><p>Den första droppen dras mot den positiva plattan och är negativ. Den andra är positiv.</p></li><li><p class=\"facit-rubrik\">Kraften är proportionell mot laddningen: \\(F=qE\\)</p><p>Laddningen bevaras när dropparna slås ihop. Laddningarna tar delvis ut varandra, och det gör krafterna också.</p><div class=\"facit-matte\">\\[F=2{,}4-1{,}6=0{,}8~\\mu N\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kraften är 8,0·10⁻⁷ N, riktad mot den negativa plattan.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Laddningarnas tecken</p><p>Den första droppen dras mot den positiva plattan och är negativ. Den andra är positiv.</p></li><li><p class=\"facit-rubrik\">Kraften är proportionell mot laddningen: \\(F=qE\\)</p><p>Laddningen bevaras när dropparna slås ihop. Laddningarna tar delvis ut varandra, och det gör krafterna också.</p><div class=\"facit-matte\">\\[F=2{,}4-1{,}6=0{,}8\\,\\mu\\mathrm N\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kraften är 8,0·10⁻⁷ N, riktad mot den negativa plattan.</p></div>",
     "id": "3.352",
     "miniräknare": true,
     "geogebra": false,
@@ -40644,7 +40644,7 @@ window.BANK2 = [
     "typ": "Alfa Centauris absoluta magnitud",
     "poang": "(1/0/0)",
     "t": "<p>Alfa Centauri har parallaxen 0,760″ och den apparenta magnituden −0,27. Vilken absolut magnitud har den?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avstånd ur parallax: \\(r=\\frac1p\\) (\\(r\\) i pc, \\(p\\) i bågsekunder)</p><div class=\"facit-matte\">\\[r=\\frac{1}{0{,}760}\\approx1{,}316\\ \\mathrm{pc}\\]</div></li><li><p class=\"facit-rubrik\">Avståndsformeln: \\(M=m+5-5\\lg r\\) (\\(r\\) i pc)</p><div class=\"facit-matte\">\\[M=-0{,}27+5-5\\lg1{,}316\\approx4{,}13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,13</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avstånd ur parallax: \\(r=\\frac1p\\) (\\(r\\) i pc, \\(p\\) i bågsekunder)</p><div class=\"facit-matte\">\\[r=\\frac{1}{0{,}760}\\approx1{,}316\\ \\mathrm{pc}\\]</div></li><li><p class=\"facit-rubrik\">Avståndsformeln: \\(M=m+5-5\\lg r\\) (\\(r\\) i pc)</p><div class=\"facit-matte\">\\[M=-0{,}27+5-5\\lg1{,}316\\approx4{,}13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den absoluta magnituden är 4,13.</p></div>",
     "id": "5.354",
     "miniräknare": true,
     "geogebra": false,
@@ -43769,7 +43769,7 @@ window.BANK2 = [
     "poang": "(2/0/0)",
     "t": "<p>Två pipor är båda 60 cm långa. Den ena är öppen i båda ändar, den andra är halvöppen.</p><ol type=\"a\"><li>Bestäm grundtonens frekvens i den öppna pipan.</li><li>Bestäm grundtonens frekvens i den halvöppna pipan.</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grundton i en öppen pipa: \\(L=\\dfrac{\\lambda}{2}\\)</p><div class=\"facit-matte\">\\[\\lambda=2\\cdot0{,}60=1{,}20\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Ljudets hastighet: \\(v=f\\lambda\\), lös ut \\(f\\)</p><div class=\"facit-matte\">\\[f=\\frac{340}{1{,}20}\\approx283\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Grundtonens frekvens är cirka 280 Hz.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grundton i en halvöppen pipa: \\(L=\\dfrac{\\lambda}{4}\\)</p><div class=\"facit-matte\">\\[\\lambda=4\\cdot0{,}60=2{,}40\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Ljudets hastighet: \\(v=f\\lambda\\), lös ut \\(f\\)</p><div class=\"facit-matte\">\\[f=\\frac{340}{2{,}40}\\approx142\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Grundtonens frekvens är cirka 140 Hz.</p></div></div></div>",
-    "kgInstruktion": "Ljudhastigheten i luft är 340 m/s.",
+    "kgInstruktion": "Ljudets fart i luft är 340 m/s.",
     "id": "2.362",
     "miniräknare": true,
     "geogebra": false,
@@ -43805,7 +43805,7 @@ window.BANK2 = [
     "spelIntro": "<p>Två pipor är båda 60 cm långa. Den ena är öppen i båda ändar, den andra är halvöppen.</p>",
     "spelDelar": [
       {
-        "kgInstruktion": "Ljudhastigheten i luft är 340 m/s.",
+        "kgInstruktion": "Ljudets fart i luft är 340 m/s.",
         "etikett": "a",
         "fraga": "Bestäm grundtonens frekvens i den öppna pipan.",
         "t": "<p>Två pipor är båda 60 cm långa. Den ena är öppen i båda ändar, den andra är halvöppen.</p><p>Bestäm grundtonens frekvens i den öppna pipan.</p>",
@@ -43816,7 +43816,7 @@ window.BANK2 = [
         "traningsniva": 1
       },
       {
-        "kgInstruktion": "Ljudhastigheten i luft är 340 m/s.",
+        "kgInstruktion": "Ljudets fart i luft är 340 m/s.",
         "etikett": "b",
         "fraga": "Bestäm grundtonens frekvens i den halvöppna pipan.",
         "t": "<p>Två pipor är båda 60 cm långa. Den ena är öppen i båda ändar, den andra är halvöppen.</p><p>Bestäm grundtonens frekvens i den halvöppna pipan.</p>",
@@ -43839,7 +43839,7 @@ window.BANK2 = [
     "poang": "(1/0/0)",
     "t": "<p>Ett tomt provrör är ungefär 15 cm långt. Man blåser över kanten och får en ton. Vilken frekvens bör grundtonen ha?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Provröret är slutet i botten: \\(L=\\dfrac{\\lambda}{4}\\)</p><div class=\"facit-matte\">\\[\\lambda=4\\cdot0{,}15=0{,}60\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Ljudets hastighet: \\(v=f\\lambda\\), lös ut \\(f\\)</p><div class=\"facit-matte\">\\[f=\\frac{340}{0{,}60}\\approx567\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Grundtonen bör ha frekvensen 570 Hz.</p></div>",
-    "kgInstruktion": "Ljudhastigheten i luft är 340 m/s.",
+    "kgInstruktion": "Ljudets fart i luft är 340 m/s.",
     "id": "2.363",
     "miniräknare": true,
     "geogebra": false,
@@ -43866,7 +43866,7 @@ window.BANK2 = [
     "poang": "(3/0/0)",
     "t": "<p>En tons frekvens fördubblas för varje oktav uppåt. En öppen orgelpipa ska ge grundtonen C med frekvensen 65,4 Hz.</p><ol type=\"a\"><li>Hur lång ska pipan vara?</li><li>Hur lång ska en öppen pipa vara för att ge C en oktav högre?</li><li>Hur lång ska en öppen pipa vara för att ge C en oktav lägre?</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vågens hastighet: \\(v=f\\lambda\\), lös ut \\(\\lambda\\)</p><div class=\"facit-matte\">\\[\\lambda=\\frac{340}{65{,}4}\\approx5{,}20\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Grundton i en öppen pipa: \\(L=\\dfrac{\\lambda}{2}\\)</p><div class=\"facit-matte\">\\[L=\\frac{5{,}20}{2}=2{,}60\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Pipan ska vara 2,60 m lång.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En oktav högre är dubbla frekvensen</p><div class=\"facit-matte\">\\[f=2\\cdot65{,}4=130{,}8\\ \\mathrm{Hz}\\]</div></li><li><p class=\"facit-rubrik\">Vågens hastighet: \\(v=f\\lambda\\), lös ut \\(\\lambda\\)</p><div class=\"facit-matte\">\\[\\lambda=\\frac{340}{130{,}8}\\approx2{,}60\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Grundton i en öppen pipa: \\(L=\\dfrac{\\lambda}{2}\\)</p><div class=\"facit-matte\">\\[L=\\frac{2{,}60}{2}=1{,}30\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Pipan ska vara 1,30 m lång.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En oktav lägre är halva frekvensen</p><div class=\"facit-matte\">\\[f=\\frac{65{,}4}{2}=32{,}7\\ \\mathrm{Hz}\\]</div></li><li><p class=\"facit-rubrik\">Vågens hastighet: \\(v=f\\lambda\\), lös ut \\(\\lambda\\)</p><div class=\"facit-matte\">\\[\\lambda=\\frac{340}{32{,}7}\\approx10{,}4\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Grundton i en öppen pipa: \\(L=\\dfrac{\\lambda}{2}\\)</p><div class=\"facit-matte\">\\[L=\\frac{10{,}4}{2}=5{,}20\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Pipan ska vara 5,20 m lång.</p></div></div></div>",
-    "kgInstruktion": "Ljudhastigheten i luft är 340 m/s.",
+    "kgInstruktion": "Ljudets fart i luft är 340 m/s.",
     "id": "2.364",
     "miniräknare": true,
     "geogebra": false,
@@ -43906,7 +43906,7 @@ window.BANK2 = [
     "spelIntro": "<p>En tons frekvens fördubblas för varje oktav uppåt. En öppen orgelpipa ska ge grundtonen C med frekvensen 65,4 Hz.</p>",
     "spelDelar": [
       {
-        "kgInstruktion": "Ljudhastigheten i luft är 340 m/s.",
+        "kgInstruktion": "Ljudets fart i luft är 340 m/s.",
         "etikett": "a",
         "fraga": "Hur lång ska pipan vara?",
         "t": "<p>En tons frekvens fördubblas för varje oktav uppåt. En öppen orgelpipa ska ge grundtonen C med frekvensen 65,4 Hz.</p><p>Hur lång ska pipan vara?</p>",
@@ -43917,7 +43917,7 @@ window.BANK2 = [
         "traningsniva": 1
       },
       {
-        "kgInstruktion": "Ljudhastigheten i luft är 340 m/s.",
+        "kgInstruktion": "Ljudets fart i luft är 340 m/s.",
         "etikett": "b",
         "fraga": "Hur lång ska en öppen pipa vara för att ge C en oktav högre?",
         "t": "<p>En tons frekvens fördubblas för varje oktav uppåt. En öppen orgelpipa ska ge grundtonen C med frekvensen 65,4 Hz.</p>Pipan för 65,4 Hz är 2,60 m lång.<p>Hur lång ska en öppen pipa vara för att ge C en oktav högre?</p>",
@@ -43928,7 +43928,7 @@ window.BANK2 = [
         "traningsniva": 1
       },
       {
-        "kgInstruktion": "Ljudhastigheten i luft är 340 m/s.",
+        "kgInstruktion": "Ljudets fart i luft är 340 m/s.",
         "etikett": "c",
         "fraga": "Hur lång ska en öppen pipa vara för att ge C en oktav lägre?",
         "t": "<p>En tons frekvens fördubblas för varje oktav uppåt. En öppen orgelpipa ska ge grundtonen C med frekvensen 65,4 Hz.</p>Pipan för 65,4 Hz är 2,60 m lång.<p>Hur lång ska en öppen pipa vara för att ge C en oktav lägre?</p>",
@@ -44055,7 +44055,7 @@ window.BANK2 = [
     "poang": "(2/0/0)",
     "t": "<p>Ett 70 cm långt rör är öppet i båda ändar.</p><ol type=\"a\"><li>Vilken är den lägsta frekvens som röret förstärker?</li><li>Vilken är den näst lägsta frekvensen?</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grundton i ett öppet rör: \\(L=\\dfrac{\\lambda}{2}\\)</p><div class=\"facit-matte\">\\[\\lambda=2\\cdot0{,}70=1{,}40\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Ljudets hastighet: \\(v=f\\lambda\\), lös ut \\(f\\)</p><div class=\"facit-matte\">\\[f_1=\\frac{340}{1{,}40}\\approx243\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den lägsta frekvensen är cirka 240 Hz.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett öppet rör har alla multipler av grundtonen: \\(f_n=n\\cdot f_1\\)</p><div class=\"facit-matte\">\\[f_2=2\\cdot243=486\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den näst lägsta frekvensen är cirka 490 Hz.</p></div></div></div>",
-    "kgInstruktion": "Ljudhastigheten i luft är 340 m/s.",
+    "kgInstruktion": "Ljudets fart i luft är 340 m/s.",
     "id": "2.369",
     "miniräknare": true,
     "geogebra": false,
@@ -44091,7 +44091,7 @@ window.BANK2 = [
     "spelIntro": "<p>Ett 70 cm långt rör är öppet i båda ändar.</p>",
     "spelDelar": [
       {
-        "kgInstruktion": "Ljudhastigheten i luft är 340 m/s.",
+        "kgInstruktion": "Ljudets fart i luft är 340 m/s.",
         "etikett": "a",
         "fraga": "Vilken är den lägsta frekvens som röret förstärker?",
         "t": "<p>Ett 70 cm långt rör är öppet i båda ändar.</p><p>Vilken är den lägsta frekvens som röret förstärker?</p>",
@@ -44102,7 +44102,7 @@ window.BANK2 = [
         "traningsniva": 1
       },
       {
-        "kgInstruktion": "Ljudhastigheten i luft är 340 m/s.",
+        "kgInstruktion": "Ljudets fart i luft är 340 m/s.",
         "etikett": "b",
         "fraga": "Vilken är den näst lägsta frekvensen?",
         "t": "<p>Ett 70 cm långt rör är öppet i båda ändar.</p>Grundtonen är 243 Hz.<p>Vilken är den näst lägsta frekvensen?</p>",
@@ -44125,7 +44125,7 @@ window.BANK2 = [
     "poang": "(0/2/0)",
     "t": "<p>Ett 34 cm långt glasrör är slutet i ena änden. En högtalare vid öppningen sveper frekvensen från 500 Hz till 1 500 Hz.</p><ol type=\"a\"><li>Vid vilken frekvens hörs den första resonansen i intervallet?</li><li>Vid vilken frekvens hörs den sista resonansen i intervallet?</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grundton i ett halvöppet rör: \\(L=\\dfrac{\\lambda}{4}\\)</p><div class=\"facit-matte\">\\[\\lambda=4\\cdot0{,}34=1{,}36\\ \\mathrm{m}\\]</div><div class=\"facit-matte\">\\[f_1=\\frac{340}{1{,}36}=250\\ \\mathrm{Hz}\\]</div></li><li><p class=\"facit-rubrik\">Ett halvöppet rör har bara udda multipler av grundtonen</p><div class=\"facit-matte\">\\[3f_1=3\\cdot250=750\\ \\mathrm{Hz}\\]</div><div class=\"facit-matte\">\\[5f_1=5\\cdot250=1\\,250\\ \\mathrm{Hz}\\]</div><div class=\"facit-matte\">\\[7f_1=7\\cdot250=1\\,750\\ \\mathrm{Hz}\\]</div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första resonansen i intervallet</p><p>Grundtonen 250 Hz ligger under 500 Hz. Nästa är 750 Hz.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den första resonansen hörs vid 750 Hz.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sista resonansen i intervallet</p><p>1 750 Hz ligger över 1 500 Hz. Den närmast före är 1 250 Hz.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den sista resonansen hörs vid 1 250 Hz.</p></div></div></div>",
-    "kgInstruktion": "Ljudhastigheten i luft är 340 m/s.",
+    "kgInstruktion": "Ljudets fart i luft är 340 m/s.",
     "id": "2.370",
     "miniräknare": true,
     "geogebra": false,
@@ -44161,7 +44161,7 @@ window.BANK2 = [
     "spelIntro": "<p>Ett 34 cm långt glasrör är slutet i ena änden. En högtalare vid öppningen sveper frekvensen från 500 Hz till 1 500 Hz.</p>",
     "spelDelar": [
       {
-        "kgInstruktion": "Ljudhastigheten i luft är 340 m/s.",
+        "kgInstruktion": "Ljudets fart i luft är 340 m/s.",
         "etikett": "a",
         "fraga": "Vid vilken frekvens hörs den första resonansen i intervallet?",
         "t": "<p>Ett 34 cm långt glasrör är slutet i ena änden. En högtalare vid öppningen sveper frekvensen från 500 Hz till 1 500 Hz.</p><p>Vid vilken frekvens hörs den första resonansen i intervallet?</p>",
@@ -44172,7 +44172,7 @@ window.BANK2 = [
         "traningsniva": 3
       },
       {
-        "kgInstruktion": "Ljudhastigheten i luft är 340 m/s.",
+        "kgInstruktion": "Ljudets fart i luft är 340 m/s.",
         "etikett": "b",
         "fraga": "Vid vilken frekvens hörs den sista resonansen i intervallet?",
         "t": "<p>Ett 34 cm långt glasrör är slutet i ena änden. En högtalare vid öppningen sveper frekvensen från 500 Hz till 1 500 Hz.</p>Grundtonen är 250 Hz.<p>Vid vilken frekvens hörs den sista resonansen i intervallet?</p>",
@@ -44195,7 +44195,7 @@ window.BANK2 = [
     "poang": "(1/1/0)",
     "t": "<p>Ett 45 cm långt glasrör är öppet i båda ändar. En högtalare sveper frekvensen från 200 Hz till 1 500 Hz.</p><ol type=\"a\"><li>Vid vilken frekvens hörs den lägsta resonansen?</li><li>Vid vilken frekvens hörs den högsta resonansen i intervallet?</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grundton i ett öppet rör: \\(L=\\dfrac{\\lambda}{2}\\)</p><div class=\"facit-matte\">\\[\\lambda=2\\cdot0{,}45=0{,}90\\ \\mathrm{m}\\]</div><div class=\"facit-matte\">\\[f_1=\\frac{340}{0{,}90}\\approx378\\ \\mathrm{Hz}\\]</div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grundtonen ligger i intervallet</p><p>378 Hz är mer än 200 Hz.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den lägsta resonansen hörs vid cirka 380 Hz.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett öppet rör har alla multipler av grundtonen: \\(f_n=n\\cdot f_1\\)</p><div class=\"facit-matte\">\\[f_3=3\\cdot378\\approx1\\,130\\ \\mathrm{Hz}\\]</div><div class=\"facit-matte\">\\[f_4=4\\cdot378\\approx1\\,510\\ \\mathrm{Hz}\\]</div><p>Den fjärde ligger över 1 500 Hz.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den högsta resonansen hörs vid cirka 1 130 Hz.</p></div></div></div>",
-    "kgInstruktion": "Ljudhastigheten i luft är 340 m/s.",
+    "kgInstruktion": "Ljudets fart i luft är 340 m/s.",
     "id": "2.371",
     "miniräknare": true,
     "geogebra": false,
@@ -44231,7 +44231,7 @@ window.BANK2 = [
     "spelIntro": "<p>Ett 45 cm långt glasrör är öppet i båda ändar. En högtalare sveper frekvensen från 200 Hz till 1 500 Hz.</p>",
     "spelDelar": [
       {
-        "kgInstruktion": "Ljudhastigheten i luft är 340 m/s.",
+        "kgInstruktion": "Ljudets fart i luft är 340 m/s.",
         "etikett": "a",
         "fraga": "Vid vilken frekvens hörs den lägsta resonansen?",
         "t": "<p>Ett 45 cm långt glasrör är öppet i båda ändar. En högtalare sveper frekvensen från 200 Hz till 1 500 Hz.</p><p>Vid vilken frekvens hörs den lägsta resonansen?</p>",
@@ -44242,7 +44242,7 @@ window.BANK2 = [
         "traningsniva": 2
       },
       {
-        "kgInstruktion": "Ljudhastigheten i luft är 340 m/s.",
+        "kgInstruktion": "Ljudets fart i luft är 340 m/s.",
         "etikett": "b",
         "fraga": "Vid vilken frekvens hörs den högsta resonansen i intervallet?",
         "t": "<p>Ett 45 cm långt glasrör är öppet i båda ändar. En högtalare sveper frekvensen från 200 Hz till 1 500 Hz.</p>Grundtonen är 378 Hz.<p>Vid vilken frekvens hörs den högsta resonansen i intervallet?</p>",
@@ -44265,7 +44265,7 @@ window.BANK2 = [
     "poang": "(1/0/0)",
     "t": "<p>Längden på ett öppet metallrör kan varieras mellan 20 cm och 90 cm. En ton med frekvensen 520 Hz sänds in. Vid vilken längd ger röret resonans för grundtonen?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pipa öppen i båda ändar (och sträng): grundtonen har \\(l=\\frac\\lambda2\\)</p><div class=\"facit-matte\">\\[l=\\frac{\\lambda}{2}=\\frac{v}{2f}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in ljudfarten i luft, cirka 340 m/s</p><div class=\"facit-matte\">\\[l=\\frac{340}{2\\cdot520}\\approx0{,}33\\ \\mathrm m\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera mot intervallet</p><p>0,33 m ligger mellan 20 och 90 cm.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,33 m</p></div>",
-    "kgInstruktion": "Ljudhastigheten i luft är 340 m/s.",
+    "kgInstruktion": "Ljudets fart i luft är 340 m/s.",
     "id": "2.372",
     "miniräknare": true,
     "geogebra": false,
@@ -44292,7 +44292,7 @@ window.BANK2 = [
     "poang": "(1/0/0)",
     "t": "<p>Ett glasrör är slutet i ena änden. Hur långt ska det vara för att ge grundtonen 352 Hz?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pipa sluten i ena änden: grundtonen har \\(l=\\frac\\lambda4\\)</p><div class=\"facit-matte\">\\[l=\\frac\\lambda4=\\frac{v}{4f}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in ljudfarten i luft, cirka 340 m/s</p><div class=\"facit-matte\">\\[l=\\frac{340}{4\\cdot352}\\approx0{,}241\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,241 m</p></div>",
-    "kgInstruktion": "Ljudhastigheten i luft är 340 m/s.",
+    "kgInstruktion": "Ljudets fart i luft är 340 m/s.",
     "id": "2.373",
     "miniräknare": true,
     "geogebra": false,
@@ -44386,7 +44386,7 @@ window.BANK2 = [
     "poang": "(1/0/0)",
     "t": "<p>En hundvissla kan ses som en öppen pipa. Hur lång ska den vara för att grundtonen ska bli 40 kHz?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pipa öppen i båda ändar (och sträng): grundtonen har \\(l=\\frac\\lambda2\\)</p><div class=\"facit-matte\">\\[l=\\frac{v}{2f}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in ljudfarten i luft, cirka 340 m/s</p><div class=\"facit-matte\">\\[l=\\frac{340}{2\\cdot40\\cdot10^3}\\approx4{,}3\\cdot10^{-3}\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,3 mm</p></div>",
-    "kgInstruktion": "Ljudhastigheten i luft är 340 m/s.",
+    "kgInstruktion": "Ljudets fart i luft är 340 m/s.",
     "id": "2.375",
     "miniräknare": true,
     "geogebra": false,
@@ -44506,7 +44506,7 @@ window.BANK2 = [
     "poang": "(0/2/1)",
     "t": "<p>En pipa har resonanser vid 234 Hz, 390 Hz och 546 Hz, och inga resonanser däremellan.</p><ol type=\"a\"><li>Vilken frekvens har grundtonen?</li><li>Hur lång är pipan?</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pröva en öppen pipa: \\(f_n=n\\cdot f_1\\)</p><p>Skillnaden mellan två resonanser är då \\(f_1\\).</p><div class=\"facit-matte\">\\[f_1=390-234=156\\ \\mathrm{Hz}\\]</div><div class=\"facit-matte\">\\[\\frac{234}{156}=1{,}5\\]</div><p>Kvoten är inte ett heltal, så pipan är inte öppen.</p></li><li><p class=\"facit-rubrik\">Pröva en halvöppen pipa: bara udda multipler av \\(f_1\\)</p><p>Skillnaden mellan två resonanser är då \\(2f_1\\).</p><div class=\"facit-matte\">\\[f_1=\\frac{156}{2}=78\\ \\mathrm{Hz}\\]</div><div class=\"facit-matte\">\\[\\frac{234}{78}=3\\]</div><div class=\"facit-matte\">\\[\\frac{390}{78}=5\\]</div><div class=\"facit-matte\">\\[\\frac{546}{78}=7\\]</div><p>Kvoterna är udda tal efter varandra, så pipan är halvöppen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Grundtonen har frekvensen 78 Hz.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vågens hastighet: \\(v=f\\lambda\\), lös ut \\(\\lambda\\)</p><div class=\"facit-matte\">\\[\\lambda=\\frac{340}{78}\\approx4{,}36\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Grundton i en halvöppen pipa: \\(L=\\dfrac{\\lambda}{4}\\)</p><div class=\"facit-matte\">\\[L=\\frac{4{,}36}{4}=1{,}09\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Pipan är 1,09 m lång.</p></div></div></div>",
-    "kgInstruktion": "Ljudhastigheten i luft är 340 m/s.",
+    "kgInstruktion": "Ljudets fart i luft är 340 m/s.",
     "id": "2.378",
     "miniräknare": true,
     "geogebra": false,
@@ -44552,7 +44552,7 @@ window.BANK2 = [
         "traningsniva": 3
       },
       {
-        "kgInstruktion": "Ljudhastigheten i luft är 340 m/s.",
+        "kgInstruktion": "Ljudets fart i luft är 340 m/s.",
         "etikett": "b",
         "fraga": "Hur lång är pipan?",
         "t": "<p>En pipa har resonanser vid 234 Hz, 390 Hz och 546 Hz, och inga resonanser däremellan.</p>Pipan är halvöppen med grundtonen 78 Hz.<p>Hur lång är pipan?</p>",
@@ -44626,7 +44626,7 @@ window.BANK2 = [
     "poang": "(1/0/0)",
     "t": "<p>En tubas lägsta ton har frekvensen 130,8 Hz. Anta att tuban fungerar som en öppen pipa. Hur lång är den?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pipa öppen i båda ändar (och sträng): grundtonen har \\(l=\\frac\\lambda2\\)</p><div class=\"facit-matte\">\\[l=\\frac{v}{2f}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in ljudfarten i luft, cirka 340 m/s</p><div class=\"facit-matte\">\\[l=\\frac{340}{2\\cdot130{,}8}\\approx1{,}30\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,30 m</p></div>",
-    "kgInstruktion": "Ljudhastigheten i luft är 340 m/s.",
+    "kgInstruktion": "Ljudets fart i luft är 340 m/s.",
     "id": "2.381",
     "miniräknare": true,
     "geogebra": false,
@@ -44653,7 +44653,7 @@ window.BANK2 = [
     "poang": "(1/0/0)",
     "t": "<p>Hörselgången kan liknas vid en halvöppen pipa med längden 2,8 cm. Örat är känsligast vid den frekvensen. Vilken grundton har den?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pipa sluten i ena änden: grundtonen har \\(l=\\frac\\lambda4\\)</p><div class=\"facit-matte\">\\[\\lambda=4l=4\\cdot0{,}028=0{,}112\\ \\mathrm m\\]</div></li><li><p class=\"facit-rubrik\">Vågekvationen: \\(v=f\\lambda\\)</p><div class=\"facit-matte\">\\[f=\\frac{340}{0{,}112}\\approx3{,}0\\cdot10^3\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 3,0 kHz</p></div>",
-    "kgInstruktion": "Ljudhastigheten i luft är 340 m/s.",
+    "kgInstruktion": "Ljudets fart i luft är 340 m/s.",
     "id": "2.382",
     "miniräknare": true,
     "geogebra": false,
@@ -44762,7 +44762,7 @@ window.BANK2 = [
     "poang": "(0/1/0)",
     "t": "<p>Ett öppet rör kan dras ut från 40 cm till 80 cm. Med en stämgaffel vid ena änden får man resonans vid längderna 42,5 cm, 56,7 cm och 70,9 cm. Vilken frekvens har stämgaffeln?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mellan två resonanser skiljer det en halv våglängd: \\(L_2-L_1=\\dfrac{\\lambda}{2}\\)</p><div class=\"facit-matte\">\\[\\frac{\\lambda}{2}=56{,}7-42{,}5=14{,}2\\ \\mathrm{cm}\\]</div><div class=\"facit-matte\">\\[\\lambda=2\\cdot14{,}2=28{,}4\\ \\mathrm{cm}\\]</div></li><li><p class=\"facit-rubrik\">Ljudets hastighet: \\(v=f\\lambda\\), lös ut \\(f\\)</p><div class=\"facit-matte\">\\[f=\\frac{340}{0{,}284}\\approx1\\,197\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stämgaffeln har frekvensen 1 200 Hz.</p></div>",
-    "kgInstruktion": "Ljudhastigheten i luft är 340 m/s.",
+    "kgInstruktion": "Ljudets fart i luft är 340 m/s.",
     "id": "2.384",
     "miniräknare": true,
     "geogebra": false,
@@ -44789,7 +44789,7 @@ window.BANK2 = [
     "poang": "(2/0/0)",
     "t": "<p>En piccolaflöjt kan ses som en öppen pipa.</p><ol type=\"a\"><li>Flöjten är 32,0 cm lång. Vilken är den lägsta ton som förstärks?</li><li>Genom hål i flöjten kan den effektiva längden kortas. Vilken effektiv längd ger tonen 4 000 Hz?</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grundton i en öppen pipa: \\(L=\\dfrac{\\lambda}{2}\\)</p><div class=\"facit-matte\">\\[\\lambda=2\\cdot0{,}320=0{,}640\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Ljudets hastighet: \\(v=f\\lambda\\), lös ut \\(f\\)</p><div class=\"facit-matte\">\\[f=\\frac{340}{0{,}640}\\approx531\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den lägsta tonen har frekvensen 531 Hz.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vågens hastighet: \\(v=f\\lambda\\), lös ut \\(\\lambda\\)</p><div class=\"facit-matte\">\\[\\lambda=\\frac{340}{4\\,000}=0{,}0850\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Grundton i en öppen pipa: \\(L=\\dfrac{\\lambda}{2}\\)</p><div class=\"facit-matte\">\\[L=\\frac{0{,}0850}{2}=0{,}0425\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den effektiva längden ska vara 0,0425 m.</p></div></div></div>",
-    "kgInstruktion": "Ljudhastigheten i luft är 340 m/s.",
+    "kgInstruktion": "Ljudets fart i luft är 340 m/s.",
     "id": "2.385",
     "miniräknare": true,
     "geogebra": false,
@@ -44824,7 +44824,7 @@ window.BANK2 = [
     "spelIntro": "<p>En piccolaflöjt kan ses som en öppen pipa.</p>",
     "spelDelar": [
       {
-        "kgInstruktion": "Ljudhastigheten i luft är 340 m/s.",
+        "kgInstruktion": "Ljudets fart i luft är 340 m/s.",
         "etikett": "a",
         "fraga": "Flöjten är 32,0 cm lång. Vilken är den lägsta ton som förstärks?",
         "t": "<p>En piccolaflöjt kan ses som en öppen pipa.</p><p>Flöjten är 32,0 cm lång. Vilken är den lägsta ton som förstärks?</p>",
@@ -44835,7 +44835,7 @@ window.BANK2 = [
         "traningsniva": 1
       },
       {
-        "kgInstruktion": "Ljudhastigheten i luft är 340 m/s.",
+        "kgInstruktion": "Ljudets fart i luft är 340 m/s.",
         "etikett": "b",
         "fraga": "Genom hål i flöjten kan den effektiva längden kortas. Vilken effektiv längd ger tonen 4 000 Hz?",
         "t": "<p>En piccolaflöjt kan ses som en öppen pipa.</p><p>Genom hål i flöjten kan den effektiva längden kortas. Vilken effektiv längd ger tonen 4 000 Hz?</p>",
@@ -44858,7 +44858,7 @@ window.BANK2 = [
     "poang": "(1/0/0)",
     "t": "<p>En tunnel under en flod är 2,00 km lång och öppen i båda ändar. Vilken är den lägsta frekvens som ger en stående ljudvåg i tunneln?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grundton i ett öppet rör: \\(L=\\dfrac{\\lambda}{2}\\)</p><div class=\"facit-matte\">\\[\\lambda=2\\cdot2000=4000\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Ljudets hastighet: \\(v=f\\lambda\\), lös ut \\(f\\)</p><div class=\"facit-matte\">\\[f=\\frac{340}{4000}=0{,}085\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den lägsta frekvensen är 0,085 Hz.</p></div>",
-    "kgInstruktion": "Ljudhastigheten i luft är 340 m/s.",
+    "kgInstruktion": "Ljudets fart i luft är 340 m/s.",
     "id": "2.386",
     "miniräknare": true,
     "geogebra": false,
@@ -48841,7 +48841,7 @@ window.BANK2 = [
     "niva": "A",
     "poang": "(0/1/3)",
     "t": "<p>En lång spole har 2 000 varv per meter. Den placeras med axeln i öst–västlig riktning. En liten kompass inne i spolen pekar mot norr när ingen ström går, eftersom jordfältets horisontella komposant är 15 µT.</p><p>När en ström sluts vrids kompassnålen \\(60^\\circ\\) från norr. Hur stor är strömmen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kompassnålen följer det totala fältet</p><p>Jordens fält pekar mot norr. Spolens fält är vinkelrätt mot det. Vinkeln mellan norr och det totala fältet är 60°.</p><div class=\"facit-matte\">\\[\\tan60^\\circ=\\frac{B_{\\text{spole}}}{15}\\]</div><div class=\"facit-matte\">\\[B_{\\text{spole}}=15\\cdot\\tan60^\\circ\\approx25{,}98~\\mu T\\]</div></li><li><p class=\"facit-rubrik\">Fältet i en lång spole: \\(B=\\dfrac{\\mu_0NI}{l}\\), lös ut \\(I\\)</p><p>Antalet varv per meter är \\(\\dfrac{N}{l}=2\\,000\\).</p><div class=\"facit-matte\">\\[I=\\frac{25{,}98\\cdot10^{-6}}{4\\pi\\cdot10^{-7}\\cdot2\\,000}\\approx0{,}0103\\ \\mathrm{A}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Strömmen är 10,3 mA.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kompassnålen följer det totala fältet</p><p>Jordens fält pekar mot norr. Spolens fält är vinkelrätt mot det. Vinkeln mellan norr och det totala fältet är 60°.</p><div class=\"facit-matte\">\\[\\tan60^\\circ=\\frac{B_{\\text{spole}}}{15}\\]</div><div class=\"facit-matte\">\\[B_{\\text{spole}}=15\\cdot\\tan60^\\circ\\approx25{,}98\\,\\mu\\mathrm T\\]</div></li><li><p class=\"facit-rubrik\">Fältet i en lång spole: \\(B=\\dfrac{\\mu_0NI}{l}\\), lös ut \\(I\\)</p><p>Antalet varv per meter är \\(\\dfrac{N}{l}=2\\,000\\).</p><div class=\"facit-matte\">\\[I=\\frac{25{,}98\\cdot10^{-6}}{4\\pi\\cdot10^{-7}\\cdot2\\,000}\\approx0{,}0103\\ \\mathrm{A}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Strömmen är 10,3 mA.</p></div>",
     "familj": "Magnetfält i en spole",
     "formaga": [
       "problemlösning",
@@ -49596,7 +49596,7 @@ window.BANK2 = [
     "typ": "bilfjäder som spole",
     "poang": "(0/1/2)",
     "t": "<p>Ett bilbatteri med spänningen 12 V och inre resistansen 20 mΩ kopplas till en bilfjäder av koppar. Fjädern har radien 4,0 cm och 30 tätt packade varv i ett lager, och tråden har diametern 5,0 mm. Hur stor blir flödestätheten i mitten av fjädern?</p>",
-    "kgInstruktion": "Koppars resistivitet är \\(1{,}7\\cdot10^{-8}\\) Ωm.",
+    "kgInstruktion": "Kopparns resistivitet är \\(1{,}7\\cdot10^{-8}\\) Ωm.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Trådens längd och tvärsnittsarea</p><div class=\"facit-matte\">\\[l_{\\text{tråd}}=30\\cdot2\\pi\\cdot0{,}040\\approx7{,}540\\ \\mathrm{m}\\]</div><div class=\"facit-matte\">\\[A=\\pi\\cdot(2{,}5\\cdot10^{-3})^2\\approx1{,}963\\cdot10^{-5}\\ \\mathrm{m^2}\\]</div></li><li><p class=\"facit-rubrik\">Trådens resistans: \\(R=\\dfrac{\\rho l}{A}\\)</p><div class=\"facit-matte\">\\[R=\\frac{1{,}7\\cdot10^{-8}\\cdot7{,}540}{1{,}963\\cdot10^{-5}}\\approx6{,}53\\cdot10^{-3}~\\Omega\\]</div></li><li><p class=\"facit-rubrik\">Ohms lag med batteriets inre resistans: \\(\\mathcal{E}=(R_i+R)I\\), lös ut \\(I\\)</p><div class=\"facit-matte\">\\[I=\\frac{12}{20\\cdot10^{-3}+6{,}53\\cdot10^{-3}}\\approx452{,}3\\ \\mathrm{A}\\]</div></li><li><p class=\"facit-rubrik\">Fjäderns längd</p><p>Varje varv tar lika stor plats som trådens diameter.</p><div class=\"facit-matte\">\\[l=30\\cdot5{,}0\\cdot10^{-3}=0{,}15\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Fältet i en lång spole: \\(B=\\dfrac{\\mu_0NI}{l}\\)</p><div class=\"facit-matte\">\\[B=\\frac{4\\pi\\cdot10^{-7}\\cdot30\\cdot452{,}3}{0{,}15}\\approx0{,}114\\ \\mathrm{T}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Flödestätheten blir 0,11 T.</p></div>",
     "id": "3.398",
     "miniräknare": true,
@@ -49623,7 +49623,7 @@ window.BANK2 = [
     "typ": "effekt för att driva en spole",
     "poang": "(0/1/2)",
     "t": "<p>En lång spole med längden 75,0 cm och diametern 10,0 cm är tätt lindad i ett lager med koppartråd med diametern 1,00 mm. Hur stor elektrisk effekt krävs för att flödestätheten mitt i spolen ska bli 8,00 mT?</p>",
-    "kgInstruktion": "Koppars resistivitet är \\(1{,}7\\cdot10^{-8}\\) Ωm.",
+    "kgInstruktion": "Kopparns resistivitet är \\(1{,}7\\cdot10^{-8}\\) Ωm.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antalet varv som får plats på spolens längd</p><div class=\"facit-matte\">\\[N=\\frac{0{,}750}{1{,}00\\cdot10^{-3}}=750\\]</div></li><li><p class=\"facit-rubrik\">Fältet i en lång spole: \\(B=\\dfrac{\\mu_0NI}{l}\\), lös ut \\(I\\)</p><div class=\"facit-matte\">\\[I=\\frac{8{,}00\\cdot10^{-3}\\cdot0{,}750}{4\\pi\\cdot10^{-7}\\cdot750}\\approx6{,}366\\ \\mathrm{A}\\]</div></li><li><p class=\"facit-rubrik\">Trådens längd och tvärsnittsarea</p><div class=\"facit-matte\">\\[l_{\\text{tråd}}=750\\cdot\\pi\\cdot0{,}100\\approx235{,}6\\ \\mathrm{m}\\]</div><div class=\"facit-matte\">\\[A=\\pi\\cdot(0{,}500\\cdot10^{-3})^2\\approx7{,}854\\cdot10^{-7}\\ \\mathrm{m^2}\\]</div></li><li><p class=\"facit-rubrik\">Trådens resistans: \\(R=\\dfrac{\\rho l}{A}\\)</p><div class=\"facit-matte\">\\[R=\\frac{1{,}7\\cdot10^{-8}\\cdot235{,}6}{7{,}854\\cdot10^{-7}}\\approx5{,}100~\\Omega\\]</div></li><li><p class=\"facit-rubrik\">Elektrisk effekt: \\(P=RI^2\\)</p><div class=\"facit-matte\">\\[P=5{,}100\\cdot6{,}366^2\\approx207\\ \\mathrm{W}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det krävs effekten 207 W.</p></div>",
     "id": "3.399",
     "miniräknare": true,
@@ -53772,7 +53772,7 @@ window.BANK2 = [
     "typ": "generator driver en lampa",
     "poang": "(1/2/2)",
     "t": "<p>En generator har en kvadratisk spole med sidan 6,0 cm och 85 varv koppartråd med diametern 0,59 mm. Spolen roterar i ett magnetfält med flödestätheten 0,65 T och driver en lampa märkt 12,0 V och 25,0 W. Lampan ska få effektivspänningen 12,0 V.</p><ol type=\"a\"><li>Hur många varv per sekund ska spolen rotera om man bortser från spolens resistans?</li><li>Hur många varv per sekund krävs om spolens resistans tas med?</li></ol>",
-    "kgInstruktion": "Koppars resistivitet är \\(1{,}7\\cdot10^{-8}\\) Ωm.",
+    "kgInstruktion": "Kopparns resistivitet är \\(1{,}7\\cdot10^{-8}\\) Ωm.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Toppvärdet är \\(\\sqrt2\\) gånger effektivvärdet: \\(\\hat u=\\sqrt2\\,U\\)</p><div class=\"facit-matte\">\\[\\hat u=\\sqrt2\\cdot12{,}0\\approx16{,}97\\ \\mathrm{V}\\]</div></li><li><p class=\"facit-rubrik\">Toppvärdet för en roterande spole: \\(\\hat u=NBA\\omega\\), lös ut \\(\\omega\\)</p><div class=\"facit-matte\">\\[\\omega=\\frac{16{,}97}{85\\cdot0{,}65\\cdot0{,}060^2}\\approx85{,}3\\ \\mathrm{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Vinkelhastigheten: \\(\\omega=2\\pi f\\), lös ut \\(f\\)</p><div class=\"facit-matte\">\\[f=\\frac{85{,}3}{2\\pi}\\approx13{,}6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Spolen ska rotera 14 varv per sekund.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Strömmen genom lampan: \\(P=UI\\), lös ut \\(I\\)</p><div class=\"facit-matte\">\\[I=\\frac{25{,}0}{12{,}0}\\approx2{,}083\\ \\mathrm{A}\\]</div></li><li><p class=\"facit-rubrik\">Trådens längd och tvärsnittsarea</p><div class=\"facit-matte\">\\[l=85\\cdot4\\cdot0{,}060=20{,}4\\ \\mathrm{m}\\]</div><div class=\"facit-matte\">\\[A=\\pi\\cdot(0{,}295\\cdot10^{-3})^2\\approx2{,}734\\cdot10^{-7}\\ \\mathrm{m^2}\\]</div></li><li><p class=\"facit-rubrik\">Spolens resistans: \\(R=\\dfrac{\\rho l}{A}\\)</p><div class=\"facit-matte\">\\[R=\\frac{1{,}7\\cdot10^{-8}\\cdot20{,}4}{2{,}734\\cdot10^{-7}}\\approx1{,}268~\\Omega\\]</div></li><li><p class=\"facit-rubrik\">Den inducerade spänningen ska räcka till både spolen och lampan</p><div class=\"facit-matte\">\\[U=12{,}0+1{,}268\\cdot2{,}083\\approx14{,}64\\ \\mathrm{V}\\]</div><div class=\"facit-matte\">\\[\\hat u=\\sqrt2\\cdot14{,}64\\approx20{,}70\\ \\mathrm{V}\\]</div></li><li><p class=\"facit-rubrik\">Toppvärdet för en roterande spole: \\(\\hat u=NBA\\omega\\), lös ut \\(\\omega\\)</p><div class=\"facit-matte\">\\[\\omega=\\frac{20{,}70}{85\\cdot0{,}65\\cdot0{,}060^2}\\approx104\\ \\mathrm{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Vinkelhastigheten: \\(\\omega=2\\pi f\\), lös ut \\(f\\)</p><div class=\"facit-matte\">\\[f=\\frac{104}{2\\pi}\\approx16{,}6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det krävs 17 varv per sekund.</p></div></div></div>",
     "id": "3.406",
     "miniräknare": true,
@@ -53807,7 +53807,8 @@ window.BANK2 = [
     ],
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>En generator har en kvadratisk spole med sidan 6,0 cm och 85 varv koppartråd med diametern 0,59 mm. Spolen roterar i ett magnetfält med flödestätheten 0,65 T och driver en lampa märkt 12,0 V och 25,0 W. Lampan ska få effektivspänningen 12,0 V.</p>",
-    "spelDelar": [{
+    "spelDelar": [
+      {
         "etikett": "a",
         "fraga": "Hur många varv per sekund ska spolen rotera om man bortser från spolens resistans?",
         "t": "<p>En generator har en kvadratisk spole med sidan 6,0 cm och 85 varv koppartråd med diametern 0,59 mm. Spolen roterar i ett magnetfält med flödestätheten 0,65 T och driver en lampa märkt 12,0 V och 25,0 W. Lampan ska få effektivspänningen 12,0 V.</p><p>Hur många varv per sekund ska spolen rotera om man bortser från spolens resistans?</p>",
@@ -53818,7 +53819,7 @@ window.BANK2 = [
         "traningsniva": 3
       },
       {
-        "kgInstruktion": "Koppars resistivitet är \\(1{,}7\\cdot10^{-8}\\) Ωm.",
+        "kgInstruktion": "Kopparns resistivitet är \\(1{,}7\\cdot10^{-8}\\) Ωm.",
         "etikett": "b",
         "fraga": "Hur många varv per sekund krävs om spolens resistans tas med?",
         "t": "<p>En generator har en kvadratisk spole med sidan 6,0 cm och 85 varv koppartråd med diametern 0,59 mm. Spolen roterar i ett magnetfält med flödestätheten 0,65 T och driver en lampa märkt 12,0 V och 25,0 W. Lampan ska få effektivspänningen 12,0 V.</p><p>Hur många varv per sekund krävs om spolens resistans tas med?</p>",
@@ -53827,7 +53828,8 @@ window.BANK2 = [
         "niva": "A",
         "poang": "(0/1/2)",
         "traningsniva": 5
-      }],
+      }
+    ],
     "ledtrad": "<p>Vilket toppvärde måste spänningen ha? Hur mycket spänning går förlorad i spolens egen resistans?</p>",
     "traningsniva": 5,
     "familjNyckel": "vaxelstrom__generatorn"
@@ -55686,7 +55688,7 @@ window.BANK2 = [
     "typ": "svartkroppar med olika emittans",
     "poang": "(0/2/0)",
     "t": "<p>En svartkropp strålar starkast vid 28 µm. En annan svartkropp strålar ut 16 gånger så stor effekt per kvadratmeter. Vid vilken våglängd strålar den andra kroppen starkast?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stefan–Boltzmanns lag: \\(M=\\sigma T^4\\)</p><p>Eftersom \\(2^4=16\\) har den andra kroppen dubbelt så hög temperatur.</p></li><li><p class=\"facit-rubrik\">Wiens förskjutningslag: \\(\\lambda_{\\text{max}}T=2{,}898\\cdot10^{-3}\\)</p><p>Dubbelt så hög temperatur ger halva våglängden.</p><div class=\"facit-matte\">\\[\\lambda_{\\text{max}}=\\frac{28}{2}=14~\\mu m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den andra kroppen har sitt maximum vid 1,4·10⁻⁵ m.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stefan–Boltzmanns lag: \\(M=\\sigma T^4\\)</p><p>Eftersom \\(2^4=16\\) har den andra kroppen dubbelt så hög temperatur.</p></li><li><p class=\"facit-rubrik\">Wiens förskjutningslag: \\(\\lambda_{\\text{max}}T=2{,}898\\cdot10^{-3}\\)</p><p>Dubbelt så hög temperatur ger halva våglängden.</p><div class=\"facit-matte\">\\[\\lambda_{\\text{max}}=\\frac{28}{2}=14\\,\\mu\\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den andra kroppen har sitt maximum vid 1,4·10⁻⁵ m.</p></div>",
     "id": "4.477",
     "miniräknare": true,
     "geogebra": false,
@@ -56132,7 +56134,7 @@ window.BANK2 = [
     "typ": "ljusets tid genom glas",
     "poang": "(1/1/0)",
     "t": "<p>En glasskiva är 3,0 mm tjock och har brytningsindex 1,47.</p><ol type=\"a\"><li>Hur lång tid tar ljuset på sig att gå genom glasskivan?</li><li>Hur långt skulle ljuset gå i vatten på samma tid?</li></ol>",
-    "kgInstruktion": "Vatten har brytningsindex 1,33.",
+    "kgInstruktion": "Vattnets brytningsindex är 1,33.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ljusets fart i glaset: \\(n=\\dfrac{c}{v}\\), lös ut \\(v\\)</p><div class=\"facit-matte\">\\[v=\\frac{3{,}00\\cdot10^8}{1{,}47}\\approx2{,}041\\cdot10^8\\ \\mathrm{m/s}\\]</div></li><li><p class=\"facit-rubrik\">Tiden genom glaset: \\(s=vt\\), lös ut \\(t\\)</p><div class=\"facit-matte\">\\[t=\\frac{3{,}0\\cdot10^{-3}}{2{,}041\\cdot10^8}\\approx1{,}47\\cdot10^{-11}\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ljuset behöver 14,7 ps.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ljusets fart i vatten: \\(n=\\dfrac{c}{v}\\), lös ut \\(v\\)</p><div class=\"facit-matte\">\\[v=\\frac{3{,}00\\cdot10^8}{1{,}33}\\approx2{,}256\\cdot10^8\\ \\mathrm{m/s}\\]</div></li><li><p class=\"facit-rubrik\">Sträckan i vatten: \\(s=vt\\)</p><div class=\"facit-matte\">\\[s=2{,}256\\cdot10^8\\cdot1{,}47\\cdot10^{-11}\\approx3{,}3\\cdot10^{-3}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ljuset skulle gå 3,3 mm.</p></div></div></div>",
     "id": "4.368",
     "miniräknare": true,
@@ -56392,7 +56394,7 @@ window.BANK2 = [
     "typ": "tid genom vatten",
     "poang": "(1/0/0)",
     "t": "<p>En ljuspuls går genom 150 m vatten. Hur lång tid tar det?</p>",
-    "kgInstruktion": "Vatten har brytningsindex 1,33.",
+    "kgInstruktion": "Vattnets brytningsindex är 1,33.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Brytningsindex: \\(n=\\frac cv\\)</p><div class=\"facit-matte\">\\[v=\\frac cn=\\frac{3{,}00\\cdot10^8}{1{,}33}\\]</div></li><li><p class=\"facit-rubrik\">Tiden</p><div class=\"facit-matte\">\\[t=\\frac sv=\\frac{1{,}33\\cdot150}{3{,}00\\cdot10^8}\\approx6{,}65\\cdot10^{-7}\\ \\mathrm s\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,665 µs</p></div>",
     "id": "4.372",
     "miniräknare": true,
@@ -56669,7 +56671,7 @@ window.BANK2 = [
     "typ": "ljushastighet ur brytningsvinklar",
     "poang": "(1/1/0)",
     "t": "<p>En ljusstråle går från vatten till en okänd vätska. Infallsvinkeln är 37,0° och brytningsvinkeln 25,0°. Beräkna ljusets hastighet i vätskan.</p>",
-    "kgInstruktion": "Vatten har brytningsindex 1,33.",
+    "kgInstruktion": "Vattnets brytningsindex är 1,33.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Brytningslagen: \\(n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\), lös ut \\(n_2\\)</p><div class=\"facit-matte\">\\[n_2=\\frac{1{,}33\\cdot\\sin37{,}0^\\circ}{\\sin25{,}0^\\circ}\\approx1{,}894\\]</div></li><li><p class=\"facit-rubrik\">Brytningsindex: \\(n=\\dfrac{c}{v}\\), lös ut \\(v\\)</p><div class=\"facit-matte\">\\[v=\\frac{3{,}00\\cdot10^8}{1{,}894}\\approx1{,}58\\cdot10^8\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ljusets hastighet i vätskan är 1,58·10⁸ m/s.</p></div>",
     "id": "4.379",
     "miniräknare": true,
@@ -57072,7 +57074,7 @@ window.BANK2 = [
     "typ": "solljus i vattentank",
     "poang": "(0/2/0)",
     "t": "<p>En cylindrisk tank med radien 1,50 m är fylld till kanten med vatten. När solen står 28,0° över horisonten når solljuset precis ned till tankens botten, i hörnet längst bort från solen. Hur djup är tanken?</p>",
-    "kgInstruktion": "Vatten har brytningsindex 1,33.",
+    "kgInstruktion": "Vattnets brytningsindex är 1,33.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Infallsvinkeln mäts från normalen</p><p>Normalen till vattenytan är lodrät.</p><div class=\"facit-matte\">\\[\\alpha_1=90^\\circ-28{,}0^\\circ=62{,}0^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Brytningslagen: \\(n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\), lös ut \\(\\sin\\alpha_2\\)</p><div class=\"facit-matte\">\\[\\sin\\alpha_2=\\frac{1{,}00\\cdot\\sin62{,}0^\\circ}{1{,}33}\\approx0{,}6639\\]</div><div class=\"facit-matte\">\\[\\alpha_2\\approx41{,}60^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Strålen går från ena kanten till hörnet på andra sidan: \\(\\tan\\alpha_2=\\dfrac{2r}{h}\\), lös ut \\(h\\)</p><div class=\"facit-matte\">\\[h=\\frac{2\\cdot1{,}50}{\\tan41{,}60^\\circ}\\approx3{,}38\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tanken är 3,38 m djup.</p></div>",
     "id": "4.386",
     "miniräknare": true,
@@ -57099,7 +57101,7 @@ window.BANK2 = [
     "typ": "brytningsindex ur olja till vätska",
     "poang": "(1/0/0)",
     "t": "<p>Olja med brytningsindex 1,45 flyter på en okänd vätska. En stråle går från oljan ned i vätskan med infallsvinkeln 64,0° och brytningsvinkeln 53,0°. Bestäm vätskans brytningsindex.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Brytningslagen: \\(n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\)</p><div class=\"facit-matte\">\\[n_2=\\frac{1{,}45\\sin64{,}0^\\circ}{\\sin53{,}0^\\circ}\\approx1{,}63\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,63</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Brytningslagen: \\(n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\)</p><div class=\"facit-matte\">\\[n_2=\\frac{1{,}45\\sin64{,}0^\\circ}{\\sin53{,}0^\\circ}\\approx1{,}63\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vätskans brytningsindex är 1,63.</p></div>",
     "id": "4.387",
     "miniräknare": true,
     "geogebra": false,
@@ -57151,7 +57153,7 @@ window.BANK2 = [
     "typ": "laser mot sjöbotten",
     "poang": "(2/1/0)",
     "t": "<p>En laser riktas mot en sjö med infallsvinkeln 55° mot punkten A på ytan. Sjön är 3,0 m djup. Punkten B ligger på botten rakt under A.</p><ol type=\"a\"><li>Hur långt från B skulle strålen träffa om den inte bröts?</li><li>Hur långt från B träffar strålen när brytningen tas med?</li></ol>",
-    "kgInstruktion": "Vatten har brytningsindex 1,33.",
+    "kgInstruktion": "Vattnets brytningsindex är 1,33.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Strålen, normalen och bottnen bildar en rätvinklig triangel: \\(\\tan\\alpha=\\dfrac{x}{h}\\), lös ut \\(x\\)</p><div class=\"facit-matte\">\\[x=3{,}0\\cdot\\tan55^\\circ\\approx4{,}3\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Strålen skulle träffa 4,3 m från B.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Brytningslagen: \\(n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\), lös ut \\(\\sin\\alpha_2\\)</p><div class=\"facit-matte\">\\[\\sin\\alpha_2=\\frac{1{,}00\\cdot\\sin55^\\circ}{1{,}33}\\approx0{,}6159\\]</div><div class=\"facit-matte\">\\[\\alpha_2\\approx38{,}02^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Strålen, normalen och bottnen bildar en rätvinklig triangel: \\(\\tan\\alpha_2=\\dfrac{x}{h}\\), lös ut \\(x\\)</p><div class=\"facit-matte\">\\[x=3{,}0\\cdot\\tan38{,}02^\\circ\\approx2{,}3\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Strålen träffar 2,3 m från B.</p></div></div></div>",
     "id": "4.389",
     "miniräknare": true,
@@ -57186,7 +57188,8 @@ window.BANK2 = [
     ],
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>En laser riktas mot en sjö med infallsvinkeln 55° mot punkten A på ytan. Sjön är 3,0 m djup. Punkten B ligger på botten rakt under A.</p>",
-    "spelDelar": [{
+    "spelDelar": [
+      {
         "etikett": "a",
         "fraga": "Hur långt från B skulle strålen träffa om den inte bröts?",
         "t": "<p>En laser riktas mot en sjö med infallsvinkeln 55° mot punkten A på ytan. Sjön är 3,0 m djup. Punkten B ligger på botten rakt under A.</p><p>Hur långt från B skulle strålen träffa om den inte bröts?</p>",
@@ -57206,7 +57209,8 @@ window.BANK2 = [
         "niva": "E",
         "poang": "(1/1/0)",
         "traningsniva": 3
-      }],
+      }
+    ],
     "ledtrad": "<p>Rita normalen genom A. Vilken vinkel har strålen mot den över och under ytan?</p>",
     "traningsniva": 3,
     "familjNyckel": "straloptik__snells_brytningslag"
@@ -57285,7 +57289,7 @@ window.BANK2 = [
     "typ": "brytningsindex ur vinklar",
     "poang": "(1/0/0)",
     "t": "<p>En ljusstråle går från luft in i ett okänt medium. Infallsvinkeln är 63,0° och brytningsvinkeln 47,0°. Beräkna mediets brytningsindex.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Brytningslagen: \\(n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\)</p><p>Luften har brytningsindex 1,00.</p><div class=\"facit-matte\">\\[n=\\frac{\\sin63{,}0^\\circ}{\\sin47{,}0^\\circ}\\approx1{,}22\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,22</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Brytningslagen: \\(n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\)</p><p>Luften har brytningsindex 1,00.</p><div class=\"facit-matte\">\\[n=\\frac{\\sin63{,}0^\\circ}{\\sin47{,}0^\\circ}\\approx1{,}22\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Mediets brytningsindex är 1,22.</p></div>",
     "id": "4.391",
     "miniräknare": true,
     "geogebra": false,
@@ -57453,7 +57457,7 @@ window.BANK2 = [
     "typ": "gasens brytningsindex i tank",
     "poang": "(0/1/1)",
     "t": "<p>En liggande cylindrisk tank med diametern 2,20 m är halvfull med vatten. Ovanför vattnet finns en gas. En laser på tankens vägg skickar en stråle genom vattnet mot tankens mittpunkt, mitt på vattenytan. Lasern flyttas längs väggen från tankens lägsta punkt. När den har flyttats sträckan \\(S=1{,}09\\) m (längs cirkelbågen) börjar strålen totalreflekteras. Bestäm gasens brytningsindex.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"252\" viewBox=\"0 0 420 252\" role=\"img\" aria-label=\"Lasern har flyttats längs bågen S från tankens botten och lyser mot vattenytans mitt.\"><title>Lasern har flyttats längs bågen S från tankens botten och lyser mot vattenytans mitt.</title><path d=\"M118 120 A92 92 0 0 0 302 120Z\" fill=\"#dfeff9\"/><circle cx=\"210\" cy=\"120\" r=\"92\" stroke=\"#263748\" stroke-width=\"2\" fill=\"none\"/><line x1=\"118\" y1=\"120\" x2=\"302\" y2=\"120\" stroke=\"#205c9d\" stroke-width=\"2\"/><line x1=\"210\" y1=\"90\" x2=\"210\" y2=\"231\" stroke=\"#263748\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><line x1=\"133.04\" y1=\"170.41\" x2=\"210\" y2=\"120\" stroke=\"#b63424\" stroke-width=\"2.7\"/><line x1=\"159.976\" y1=\"152.7665\" x2=\"172.46\" y2=\"144.59\" stroke=\"#b63424\" stroke-width=\"3\"/><polygon points=\"179.9856,139.6599 167.21,142.05 172.69,150.42\" fill=\"#b63424\"/><circle cx=\"133.04\" cy=\"170.41\" r=\"5\" fill=\"#b63424\"/><circle cx=\"210\" cy=\"120\" r=\"4\" fill=\"#263748\"/><path d=\"M210.000 226.000 A106 106 0 0 1 121.328 178.081\" stroke=\"#263748\" stroke-width=\"1.7\" fill=\"none\"/><text x=\"149\" y=\"235\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">S</text><text x=\"210\" y=\"72\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Gas</text><text x=\"253\" y=\"154\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Vatten</text><text x=\"88\" y=\"190\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Laser</text></svg></span>",
-    "kgInstruktion": "Vatten har brytningsindex 1,33.",
+    "kgInstruktion": "Vattnets brytningsindex är 1,33.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Medelpunktsvinkeln i radianer: \\(\\alpha=\\dfrac{S}{r}\\)</p><p>Strålen går längs en radie, och normalen till vattenytan är lodrät. Medelpunktsvinkeln är därför infallsvinkeln.</p><div class=\"facit-matte\">\\[\\alpha=\\frac{1{,}09}{1{,}10}\\approx0{,}9909\\]</div></li><li><p class=\"facit-rubrik\">Räkna om till grader</p><div class=\"facit-matte\">\\[0{,}9909\\cdot\\frac{180}{\\pi}\\approx56{,}77\\]</div></li><li><p class=\"facit-rubrik\">Vid gränsvinkeln är brytningsvinkeln 90°: \\(n_1\\sin\\alpha_g=n_2\\sin90^\\circ\\)</p><div class=\"facit-matte\">\\[n_2=\\frac{1{,}33\\cdot\\sin56{,}77^\\circ}{\\sin90^\\circ}\\approx1{,}11\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Gasens brytningsindex är 1,11.</p></div>",
     "id": "4.396",
     "miniräknare": true,
@@ -57617,7 +57621,7 @@ window.BANK2 = [
     "typ": "höjd på glasskål",
     "poang": "(0/1/2)",
     "t": "<p>En låg cylindrisk skål har diametern 4,0 cm. En betraktare tittar snett över skålens närmaste kant och ser precis bortre kanten av den tomma skålens botten. När skålen fylls med vatten till kanten ser betraktaren i stället precis mitten av bottnen, utan att flytta ögonen. Hur hög är skålen?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"215\" viewBox=\"0 0 420 215\" role=\"img\" aria-label=\"Samma ögonläge. I den tomma skålen syns bortre bottenkanten, i den vattenfyllda syns mitten av bottnen.\"><title>Samma ögonläge. I den tomma skålen syns bortre bottenkanten, i den vattenfyllda syns mitten av bottnen.</title><path d=\"M70 83v72.794h124v-72.794\" fill=\"none\" stroke=\"#263748\" stroke-width=\"3\"/><text x=\"115\" y=\"24\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Tom skål</text><line x1=\"194\" y1=\"155.79399999999998\" x2=\"70\" y2=\"83\" stroke=\"#b63424\" stroke-width=\"2.7\"/><line x1=\"150.6\" y1=\"130.3161\" x2=\"126.12\" y2=\"115.95\" stroke=\"#b63424\" stroke-width=\"3\"/><polygon points=\"118.36,111.38965999999999 126.18,121.78 131.24,113.15\" fill=\"#b63424\"/><line x1=\"70\" y1=\"83\" x2=\"22\" y2=\"54.82167741935484\" stroke=\"#b63424\" stroke-width=\"2.7\"/><line x1=\"53.2\" y1=\"73.1375870967742\" x2=\"48.48\" y2=\"70.37\" stroke=\"#b63424\" stroke-width=\"3\"/><polygon points=\"40.72,65.81122322580646 48.54,76.20 53.60,67.57\" fill=\"#b63424\"/><circle cx=\"194\" cy=\"155.79399999999998\" r=\"4\" fill=\"#b63424\"/><ellipse cx=\"22\" cy=\"54.82167741935484\" rx=\"12\" ry=\"7\" stroke=\"#263748\" fill=\"white\" stroke-width=\"2\"/><circle cx=\"22\" cy=\"54.82167741935484\" r=\"4\" fill=\"#263748\"/><line x1=\"70\" y1=\"177\" x2=\"194\" y2=\"177\" stroke=\"#263748\" stroke-width=\"2\"/><line x1=\"70\" y1=\"172\" x2=\"70\" y2=\"182\" stroke=\"#263748\" stroke-width=\"2\"/><line x1=\"194\" y1=\"172\" x2=\"194\" y2=\"182\" stroke=\"#263748\" stroke-width=\"2\"/><text x=\"132\" y=\"201\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">4,0 cm</text><line x1=\"48\" y1=\"83\" x2=\"48\" y2=\"155.79399999999998\" stroke=\"#263748\" stroke-width=\"2\"/><line x1=\"43\" y1=\"83\" x2=\"53\" y2=\"83\" stroke=\"#263748\" stroke-width=\"2\"/><line x1=\"43\" y1=\"155.79399999999998\" x2=\"53\" y2=\"155.79399999999998\" stroke=\"#263748\" stroke-width=\"2\"/><text x=\"30\" y=\"126\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">h</text><rect x=\"278\" y=\"83\" width=\"124\" height=\"72.794\" fill=\"#dfeff9\"/><line x1=\"278\" y1=\"83\" x2=\"402\" y2=\"83\" stroke=\"#205c9d\" stroke-width=\"2\"/><line x1=\"278\" y1=\"49\" x2=\"278\" y2=\"155.79399999999998\" stroke=\"#263748\" stroke-width=\"1\" stroke-dasharray=\"4 4\"/><path d=\"M278 83v72.794h124v-72.794\" fill=\"none\" stroke=\"#263748\" stroke-width=\"3\"/><text x=\"323\" y=\"24\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Med vatten</text><line x1=\"340\" y1=\"155.79399999999998\" x2=\"278\" y2=\"83\" stroke=\"#b63424\" stroke-width=\"2.7\"/><line x1=\"318.3\" y1=\"130.3161\" x2=\"308.02\" y2=\"118.24\" stroke=\"#b63424\" stroke-width=\"3\"/><polygon points=\"302.18,111.38965999999999 306.15,123.77 313.77,117.28\" fill=\"#b63424\"/><line x1=\"278\" y1=\"83\" x2=\"230\" y2=\"54.82167741935484\" stroke=\"#b63424\" stroke-width=\"2.7\"/><line x1=\"261.2\" y1=\"73.1375870967742\" x2=\"256.48\" y2=\"70.37\" stroke=\"#b63424\" stroke-width=\"3\"/><polygon points=\"248.72,65.81122322580646 256.54,76.20 261.60,67.57\" fill=\"#b63424\"/><circle cx=\"340\" cy=\"155.79399999999998\" r=\"4\" fill=\"#b63424\"/><ellipse cx=\"230\" cy=\"54.82167741935484\" rx=\"12\" ry=\"7\" stroke=\"#263748\" fill=\"white\" stroke-width=\"2\"/><circle cx=\"230\" cy=\"54.82167741935484\" r=\"4\" fill=\"#263748\"/><line x1=\"278\" y1=\"177\" x2=\"402\" y2=\"177\" stroke=\"#263748\" stroke-width=\"2\"/><line x1=\"278\" y1=\"172\" x2=\"278\" y2=\"182\" stroke=\"#263748\" stroke-width=\"2\"/><line x1=\"402\" y1=\"172\" x2=\"402\" y2=\"182\" stroke=\"#263748\" stroke-width=\"2\"/><text x=\"340\" y=\"201\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">4,0 cm</text></svg></span>",
-    "kgInstruktion": "Vatten har brytningsindex 1,33.",
+    "kgInstruktion": "Vattnets brytningsindex är 1,33.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinklarna mot normalen: \\(\\sin\\alpha=\\dfrac{\\text{motstående katet}}{\\text{hypotenusa}}\\)</p><p>Siktlinjen i luften går mot bottnens bortre kant, 4,0 cm i sidled. Strålen i vattnet kommer från mitten, 2,0 cm i sidled.</p><div class=\"facit-matte\">\\[\\sin\\alpha_1=\\frac{4{,}0}{\\sqrt{4{,}0^2+h^2}}\\]</div><div class=\"facit-matte\">\\[\\sin\\alpha_2=\\frac{2{,}0}{\\sqrt{2{,}0^2+h^2}}\\]</div></li><li><p class=\"facit-rubrik\">Brytningslagen: \\(n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\)</p><div class=\"facit-matte\">\\[\\frac{4{,}0}{\\sqrt{16+h^2}}=\\frac{1{,}33\\cdot2{,}0}{\\sqrt{4{,}0+h^2}}\\]</div></li><li><p class=\"facit-rubrik\">Kvadrera båda leden och lös ut \\(h\\)</p><div class=\"facit-matte\">\\[16(4{,}0+h^2)=7{,}0756(16+h^2)\\]</div><div class=\"facit-matte\">\\[8{,}9244h^2=49{,}21\\]</div><div class=\"facit-matte\">\\[h=\\sqrt{\\frac{49{,}21}{8{,}9244}}\\approx2{,}348\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Skålen är 2,3 cm hög.</p></div>",
     "id": "4.399",
     "miniräknare": true,
@@ -57644,7 +57648,7 @@ window.BANK2 = [
     "typ": "solens verkliga höjd",
     "poang": "(0/2/0)",
     "t": "<p>En dykare under vattnet tycker att solen står 45,0° över horisonten. Hur högt över horisonten står solen egentligen?</p>",
-    "kgInstruktion": "Vatten har brytningsindex 1,33.",
+    "kgInstruktion": "Vattnets brytningsindex är 1,33.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkeln i vattnet mäts från normalen</p><div class=\"facit-matte\">\\[\\alpha_1=90^\\circ-45{,}0^\\circ=45{,}0^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Brytningslagen: \\(n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\), lös ut \\(\\sin\\alpha_2\\)</p><div class=\"facit-matte\">\\[\\sin\\alpha_2=\\frac{1{,}33\\cdot\\sin45{,}0^\\circ}{1{,}00}\\approx0{,}9405\\]</div><div class=\"facit-matte\">\\[\\alpha_2\\approx70{,}1^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Solens höjd över horisonten</p><div class=\"facit-matte\">\\[90^\\circ-70{,}1^\\circ=19{,}9^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Solen står 19,9° över horisonten.</p></div>",
     "id": "4.400",
     "miniräknare": true,
@@ -57671,7 +57675,7 @@ window.BANK2 = [
     "typ": "skenbart djup",
     "poang": "(0/1/1)",
     "t": "<p>Nycklar ligger på botten av en 2,0 m djup bassäng. Du tittar nästan rakt ned på dem. Hur djupt ser de ut att ligga?</p>",
-    "kgInstruktion": "Vatten har brytningsindex 1,33.",
+    "kgInstruktion": "Vattnets brytningsindex är 1,33.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Brytningslagen: \\(n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\) för små vinklar</p><p>För små vinklar är sinus och tangens nästan lika stora. Strålen når ytan sträckan \\(x\\) i sidled från nycklarna.</p><div class=\"facit-matte\">\\[1{,}33\\cdot\\frac{x}{2{,}0}=1{,}00\\cdot\\frac{x}{h}\\]</div></li><li><p class=\"facit-rubrik\">Lös ut det skenbara djupet \\(h\\)</p><div class=\"facit-matte\">\\[h=\\frac{2{,}0}{1{,}33}\\approx1{,}50\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nycklarna ser ut att ligga 1,50 m djupt.</p></div>",
     "id": "4.401",
     "miniräknare": true,
@@ -57751,7 +57755,7 @@ window.BANK2 = [
     "typ": "infallsvinkel ur deviation",
     "poang": "(0/1/1)",
     "t": "<p>En stråle går från luft ned i vatten. Vinkeln mellan den brutna strålen och den infallande strålens förlängning (deviationen) är 10,0°. Hur stor är infallsvinkeln?</p>",
-    "kgInstruktion": "Vatten har brytningsindex 1,33.",
+    "kgInstruktion": "Vattnets brytningsindex är 1,33.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Brytningsvinkeln</p><p>Vatten har större brytningsindex än luft, så strålen bryts mot normalen. Brytningsvinkeln är \\(\\alpha-10{,}0^\\circ\\).</p></li><li><p class=\"facit-rubrik\">Brytningslagen: \\(n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\)</p><div class=\"facit-matte\">\\[1{,}00\\cdot\\sin\\alpha=1{,}33\\cdot\\sin(\\alpha-10{,}0^\\circ)\\]</div></li><li><p class=\"facit-rubrik\">Lös ekvationen grafiskt med räknaren</p><div class=\"facit-matte\">\\[\\alpha\\approx36{,}7^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Infallsvinkeln är 36,7°.</p></div>",
     "id": "4.404",
     "miniräknare": true,
@@ -58142,7 +58146,7 @@ window.BANK2 = [
     "typ": "vätska som ger totalreflektion",
     "poang": "(0/1/0)",
     "t": "<p>En ljusstråle i glas (brytningsindex 1,50) träffar gränsytan mot en vätska med infallsvinkeln 58,0°. Vilket är det största brytningsindex vätskan kan ha om strålen ska totalreflekteras?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Totalreflexion: \\(\\sin\\alpha\\ge\\frac{n_2}{n_1}\\)</p><p>Strålen totalreflekteras om infallsvinkeln är minst gränsvinkeln.</p></li><li><p class=\"facit-rubrik\">Lös ut det största brytningsindexet</p><div class=\"facit-matte\">\\[n_2\\le1{,}50\\sin58{,}0^\\circ\\approx1{,}27\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,27</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Totalreflexion: \\(\\sin\\alpha\\ge\\frac{n_2}{n_1}\\)</p><p>Strålen totalreflekteras om infallsvinkeln är minst gränsvinkeln.</p></li><li><p class=\"facit-rubrik\">Lös ut det största brytningsindexet</p><div class=\"facit-matte\">\\[n_2\\le1{,}50\\sin58{,}0^\\circ\\approx1{,}27\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vätskans brytningsindex är högst 1,27.</p></div>",
     "id": "4.411",
     "miniräknare": true,
     "geogebra": false,
@@ -58725,7 +58729,7 @@ window.BANK2 = [
     "typ": "sekundpendel i Tokyo och Cambridge",
     "poang": "(0/1/0)",
     "t": "<p>En sekundpendel har perioden 2,00 s. Den är 0,9927 m lång i Tokyo och 0,9942 m lång i Cambridge. Bestäm kvoten \\(\\dfrac{g_{\\text{Tokyo}}}{g_{\\text{Cambridge}}}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pendelns period: \\(T=2\\pi\\sqrt{\\dfrac{l}{g}}\\)</p><p>Med samma period ger \\(g=\\frac{4\\pi^2l}{T^2}\\) att \\(g\\) är proportionell mot \\(l\\).</p></li><li><p class=\"facit-rubrik\">Kvoten mellan tyngdaccelerationerna</p><div class=\"facit-matte\">\\[\\frac{g_{\\text{Tokyo}}}{g_{\\text{Cambridge}}}=\\frac{0{,}9927}{0{,}9942}\\approx0{,}9985\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,9985</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pendelns period: \\(T=2\\pi\\sqrt{\\dfrac{l}{g}}\\)</p><p>Med samma period ger \\(g=\\frac{4\\pi^2l}{T^2}\\) att \\(g\\) är proportionell mot \\(l\\).</p></li><li><p class=\"facit-rubrik\">Kvoten mellan tyngdaccelerationerna</p><div class=\"facit-matte\">\\[\\frac{g_{\\text{Tokyo}}}{g_{\\text{Cambridge}}}=\\frac{0{,}9927}{0{,}9942}\\approx0{,}9985\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kvoten är 0,9985.</p></div>",
     "id": "2.495",
     "miniräknare": true,
     "geogebra": false,
@@ -60039,7 +60043,7 @@ window.BANK2 = [
     "typ": "AM-fotoner mot FM-foton",
     "poang": "(0/1/0)",
     "t": "<p>En AM-sändare sänder på 665 kHz och en FM-sändare på 91,9 MHz. Hur många AM-fotoner har tillsammans lika mycket energi som en FM-foton?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=hf=\\frac{hc}{\\lambda}\\)</p><div class=\"facit-matte\">\\[\\frac{hf_{\\text{FM}}}{hf_{\\text{AM}}}=\\frac{91{,}9\\cdot10^6}{665\\cdot10^3}\\approx138\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 138</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=hf=\\frac{hc}{\\lambda}\\)</p><div class=\"facit-matte\">\\[\\frac{hf_{\\text{FM}}}{hf_{\\text{AM}}}=\\frac{91{,}9\\cdot10^6}{665\\cdot10^3}\\approx138\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 138 AM-fotoner.</p></div>",
     "id": "4.485",
     "miniräknare": true,
     "geogebra": false,
@@ -62823,7 +62827,7 @@ window.BANK2 = [
   "poang": "(1/0/0)",
   "typ": "vågrät komposant ur inklination",
   "t": "<p>På en plats är jordmagnetfältet 54 µT och lutar 70° under horisontalplanet. Hur stor är den horisontella komposanten, som styr en kompass?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"245\" viewBox=\"0 0 420 245\" role=\"img\" aria-label=\"Magnetfältet B lutar 70° nedåt från horisontalplanet. Bₕ är horisontell och Bᵥ vertikal.\"><title>Magnetfältet B lutar 70° nedåt från horisontalplanet. Bₕ är horisontell och Bᵥ vertikal.</title><line x1=\"30\" y1=\"41\" x2=\"390\" y2=\"41\" stroke=\"#b3bfca\" stroke-width=\"2\"/><line x1=\"148\" y1=\"41\" x2=\"206.04\" y2=\"41.0\" stroke=\"#205c9d\" stroke-width=\"3\"/><polygon points=\"215.036,41 203.04,36.00 203.04,46.00\" fill=\"#205c9d\"/><line x1=\"215.036\" y1=\"41\" x2=\"215.04\" y2=\"216.18\" stroke=\"#205c9d\" stroke-width=\"3\"/><polygon points=\"215.036,225.18 220.04,213.18 210.04,213.18\" fill=\"#205c9d\"/><line x1=\"148\" y1=\"41\" x2=\"211.96\" y2=\"216.72\" stroke=\"#b63424\" stroke-width=\"3\"/><polygon points=\"215.036,225.18 215.63,212.19 206.23,215.61\" fill=\"#b63424\"/><path d=\"M188 41 A40 40 0 0 1 161.681 78.588\" fill=\"none\" stroke=\"#263748\" stroke-width=\"2\"/><text x=\"196\" y=\"83\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">70°</text><text x=\"185\" y=\"27\" fill=\"#205c9d\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Bₕ</text><text x=\"238.036\" y=\"145\" fill=\"#205c9d\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Bᵥ</text><text x=\"130\" y=\"153\" fill=\"#b63424\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">B</text></svg></span>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Horisontell komposant: \\(B_h=B\\cos v\\)</p><div class=\"facit-matte\">\\[B_h=54\\cdot\\cos70^\\circ\\approx18{,}5~\\mu T\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den horisontella komposanten är 18,5 µT.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Horisontell komposant: \\(B_h=B\\cos v\\)</p><div class=\"facit-matte\">\\[B_h=54\\cdot\\cos70^\\circ\\approx18{,}5\\,\\mu\\mathrm T\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den horisontella komposanten är 18,5 µT.</p></div>",
   "familj": "Jordens magnetfält i praktiken",
   "formaga": [
     "procedur"
@@ -65883,7 +65887,7 @@ window.BANK2 = [
   "niva": "E",
   "poang": "(1/0/0)",
   "t": "<p>I Sverige är jordens magnetfält ungefär 50 µT. Fältet lutar 70° nedåt mot markytan (inklinationen är 70°).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 330\" role=\"img\" aria-label=\"Jordfältets vektor med vågrät och lodrät komposant. Vinkeln mäts från markytan till den snett nedåtriktade fältvektorn.\" style=\"width:100%;max-width:480px\"><rect width=\"480\" height=\"330\" fill=\"white\"/><path d=\"M30 75L450 75\" fill=\"none\" stroke=\"#8596a8\" stroke-width=\"1\"/><text x=\"445\" y=\"63\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"end\" fill=\"#243447\">markytan</text><path d=\"M105 75L183.66463296490383 75\" fill=\"none\" stroke=\"#2b67a2\" stroke-width=\"3\"/><path d=\"M175.68 79.16L183.66463296490383 75L175.68 70.84\" fill=\"none\" stroke=\"#2b67a2\" stroke-width=\"3\"/><path d=\"M183.66463296490383 75L183.66463296490383 291.1293027807589\" fill=\"none\" stroke=\"#2b67a2\" stroke-width=\"3\"/><path d=\"M179.51 283.15L183.66463296490383 291.1293027807589L187.82 283.15\" fill=\"none\" stroke=\"#2b67a2\" stroke-width=\"3\"/><path d=\"M105 75L183.66463296490383 291.1293027807589\" fill=\"none\" stroke=\"#b74738\" stroke-width=\"3\"/><path d=\"M177.03 285.05L183.66463296490383 291.1293027807589L184.84 282.21\" fill=\"none\" stroke=\"#b74738\" stroke-width=\"3\"/><path data-angle=\"70\" d=\"M145 75 A40 40 0 0 1 118.681 112.588\" fill=\"none\" stroke=\"#087f8c\" stroke-width=\"2\"/><text x=\"154.9682747016285\" y=\"114.9881626174138\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#087f8c\">70°</text><text x=\"144.33231648245192\" y=\"62\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#2b67a2\">Bₕ = ?</text><text x=\"200.66463296490383\" y=\"183.06465139037945\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"start\" fill=\"#2b67a2\">Bᵥ</text><text x=\"99\" y=\"203.06465139037945\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"end\" fill=\"#b74738\">B = 50 µT</text><path d=\"M171.66463296490383 75L171.66463296490383 87\" fill=\"none\" stroke=\"#243447\" stroke-width=\"1\"/><path d=\"M171.66463296490383 87L183.66463296490383 87\" fill=\"none\" stroke=\"#243447\" stroke-width=\"1\"/></svg></span><p>Hur stor är den horisontella komposanten?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Horisontell komposant: \\(B_h=B\\cos v\\)</p><div class=\"facit-matte\">\\[B_h=50\\cdot\\cos70^\\circ\\approx17~\\mu T\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den horisontella komposanten är 17 µT.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Horisontell komposant: \\(B_h=B\\cos v\\)</p><div class=\"facit-matte\">\\[B_h=50\\cdot\\cos70^\\circ\\approx17\\,\\mu\\mathrm T\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den horisontella komposanten är 17 µT.</p></div>",
   "familj": "Jordens magnetfält som vektor",
   "formaga": [
     "procedur"
@@ -65911,7 +65915,7 @@ window.BANK2 = [
   "niva": "E",
   "poang": "(1/0/0)",
   "t": "<p>Jordens magnetfält är 50 µT och lutar 70° nedåt mot markytan.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 330\" role=\"img\" aria-label=\"Jordfältets vektor med vågrät och lodrät komposant. Vinkeln mäts från markytan till den snett nedåtriktade fältvektorn.\" style=\"width:100%;max-width:480px\"><rect width=\"480\" height=\"330\" fill=\"white\"/><path d=\"M30 75L450 75\" fill=\"none\" stroke=\"#8596a8\" stroke-width=\"1\"/><text x=\"445\" y=\"63\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"end\" fill=\"#243447\">markytan</text><path d=\"M105 75L183.66463296490383 75\" fill=\"none\" stroke=\"#2b67a2\" stroke-width=\"3\"/><path d=\"M175.68 79.16L183.66463296490383 75L175.68 70.84\" fill=\"none\" stroke=\"#2b67a2\" stroke-width=\"3\"/><path d=\"M183.66463296490383 75L183.66463296490383 291.1293027807589\" fill=\"none\" stroke=\"#2b67a2\" stroke-width=\"3\"/><path d=\"M179.51 283.15L183.66463296490383 291.1293027807589L187.82 283.15\" fill=\"none\" stroke=\"#2b67a2\" stroke-width=\"3\"/><path d=\"M105 75L183.66463296490383 291.1293027807589\" fill=\"none\" stroke=\"#b74738\" stroke-width=\"3\"/><path d=\"M177.03 285.05L183.66463296490383 291.1293027807589L184.84 282.21\" fill=\"none\" stroke=\"#b74738\" stroke-width=\"3\"/><path data-angle=\"70\" d=\"M145 75 A40 40 0 0 1 118.681 112.588\" fill=\"none\" stroke=\"#087f8c\" stroke-width=\"2\"/><text x=\"154.9682747016285\" y=\"114.9881626174138\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#087f8c\">70°</text><text x=\"144.33231648245192\" y=\"62\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#2b67a2\">Bₕ</text><text x=\"200.66463296490383\" y=\"183.06465139037945\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"start\" fill=\"#2b67a2\">Bᵥ = ?</text><text x=\"99\" y=\"203.06465139037945\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"end\" fill=\"#b74738\">B = 50 µT</text><path d=\"M171.66463296490383 75L171.66463296490383 87\" fill=\"none\" stroke=\"#243447\" stroke-width=\"1\"/><path d=\"M171.66463296490383 87L183.66463296490383 87\" fill=\"none\" stroke=\"#243447\" stroke-width=\"1\"/></svg></span><p>Hur stor är den vertikala komposanten?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vertikal komposant: \\(B_v=B\\sin v\\)</p><div class=\"facit-matte\">\\[B_v=50\\cdot\\sin70^\\circ\\approx47~\\mu T\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den vertikala komposanten är 47 µT.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vertikal komposant: \\(B_v=B\\sin v\\)</p><div class=\"facit-matte\">\\[B_v=50\\cdot\\sin70^\\circ\\approx47\\,\\mu\\mathrm T\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den vertikala komposanten är 47 µT.</p></div>",
   "familj": "Jordens magnetfält som vektor",
   "formaga": [
     "procedur"
@@ -66452,7 +66456,7 @@ window.BANK2 = [
   "familjNyckel": "interferens__maximum_eller_minimum_ur_vagskillnaden"
 },
 {
-  "kgInstruktion": "Ljudhastigheten i luft är 340 m/s.",
+  "kgInstruktion": "Ljudets fart i luft är 340 m/s.",
   "id": "2.610",
   "kap": 2,
   "omr": "interferens",
@@ -66564,7 +66568,7 @@ window.BANK2 = [
   "niva": "E",
   "poang": "(2/0/0)",
   "t": "<p>På ett museum står två högtalare H₁ och H₂ 2,4 m från varandra och spelar samma ton i fas med frekvensen 850 Hz. En besökare går längs en gång 7,0 m från högtalarna, från mittpunktsnormalen till en punkt rakt framför H₁.</p><span class=\"fig bred\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"510\" height=\"247\" viewBox=\"0 0 510 247\" role=\"img\" aria-label=\"Besökaren går från mittpunktsnormalen till punkten P rakt framför H1\"><title>Besökaren går från mittpunktsnormalen till punkten P rakt framför H1</title><rect x=\"1\" y=\"1\" width=\"508\" height=\"245\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"130\" y1=\"113.4\" x2=\"460.0\" y2=\"113.4\" stroke=\"#b8c2cc\" stroke-width=\"1.4\" stroke-dasharray=\"3 5\"/><line x1=\"430.0\" y1=\"40.0\" x2=\"430.0\" y2=\"176.9\" stroke=\"#b8c2cc\" stroke-width=\"1.2\"/><line x1=\"138\" y1=\"62.0\" x2=\"430.0\" y2=\"62.0\" stroke=\"#216d87\" stroke-width=\"2\" stroke-dasharray=\"7 5\"/><line x1=\"138\" y1=\"164.9\" x2=\"430.0\" y2=\"62.0\" stroke=\"#c2410c\" stroke-width=\"2\" stroke-dasharray=\"7 5\"/><circle cx=\"430.0\" cy=\"113.4\" r=\"6\" fill=\"#fff\" stroke=\"#5b6773\" stroke-width=\"1.5\" stroke-dasharray=\"2 2\"/><line x1=\"446.0\" y1=\"105.4\" x2=\"446.0\" y2=\"72.0\" stroke=\"#172b3a\" stroke-width=\"1.8\"/><polygon points=\"446.0,72.0 449.9,80.1 442.1,80.1\" fill=\"#172b3a\"/><rect x=\"115\" y=\"54\" width=\"10\" height=\"16\" fill=\"#e8edf2\" stroke=\"#172b3a\" stroke-width=\"1.8\"/><polygon points=\"125,54 137,46 137,78 125,70\" fill=\"#e8edf2\" stroke=\"#172b3a\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><rect x=\"115\" y=\"156.85714285714283\" width=\"10\" height=\"16\" fill=\"#e8edf2\" stroke=\"#172b3a\" stroke-width=\"1.8\"/><polygon points=\"125,156.85714285714283 137,148.85714285714283 137,180.85714285714283 125,172.85714285714283\" fill=\"#e8edf2\" stroke=\"#172b3a\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><rect x=\"113.7\" y=\"23.0\" width=\"28.6\" height=\"21.0\" rx=\"3\" fill=\"#fff\"/><text x=\"128.0\" y=\"38.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">H₁</text><rect x=\"113.7\" y=\"183.9\" width=\"28.6\" height=\"21.0\" rx=\"3\" fill=\"#fff\"/><text x=\"128.0\" y=\"198.9\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">H₂</text><circle cx=\"430.0\" cy=\"62.0\" r=\"6.5\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2.2\"/><rect x=\"437.0\" y=\"34.0\" width=\"19.9\" height=\"22.4\" rx=\"3\" fill=\"#fff\"/><text x=\"442.0\" y=\"50.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">P</text><line x1=\"88\" y1=\"62.0\" x2=\"88\" y2=\"164.9\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"82\" y1=\"62.0\" x2=\"94\" y2=\"62.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"82\" y1=\"164.9\" x2=\"94\" y2=\"164.9\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"30.6\" y=\"104.4\" width=\"53.4\" height=\"19.6\" rx=\"3\" fill=\"#fff\"/><text x=\"79.0\" y=\"118.4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#5b6773\" font-weight=\"bold\">2,4 m</text><line x1=\"138.0\" y1=\"212.85714285714283\" x2=\"430.0\" y2=\"212.85714285714283\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"138.0\" y1=\"206.85714285714283\" x2=\"138.0\" y2=\"218.85714285714283\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"430.0\" y1=\"206.85714285714283\" x2=\"430.0\" y2=\"218.85714285714283\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"257.3\" y=\"218.9\" width=\"53.4\" height=\"19.6\" rx=\"3\" fill=\"#fff\"/><text x=\"284.0\" y=\"232.9\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">7,0 m</text></svg></span><p>Bestäm vägskillnaden i P och avgör om besökaren hör ett maximum eller ett minimum där.</p>",
-  "kgInstruktion": "Ljudhastigheten i luft är 340 m/s. Svara med vägskillnaden i m och ordet maximum eller minimum.",
+  "kgInstruktion": "Ljudets fart i luft är 340 m/s. Svara med vägskillnaden i m och ordet maximum eller minimum.",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndet till H₂ med Pythagoras sats: \\(c^2=a^2+b^2\\)</p><div class=\"facit-matte\">\\[r_2=\\sqrt{7{,}0^2+2{,}4^2}=7{,}4\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Vägskillnaden: \\(\\Delta s=r_2-r_1\\)</p><div class=\"facit-matte\">\\[\\Delta s=7{,}4-7{,}0=0{,}40\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Ljudets hastighet: \\(v=f\\lambda\\), lös ut \\(\\lambda\\)</p><div class=\"facit-matte\">\\[\\lambda=\\frac{340}{850}=0{,}40\\ \\mathrm{m}\\]</div><p>Högtalarna spelar i fas och vägskillnaden är en hel våglängd.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vägskillnaden är 0,40 m och besökaren hör ett maximum.</p></div>",
   "familj": "Vägskillnad med Pythagoras sats",
   "formaga": [
@@ -66608,7 +66612,7 @@ window.BANK2 = [
   "familjNyckel": "interferens__vagskillnad_med_pythagoras_sats"
 },
 {
-  "kgInstruktion": "Ljudhastigheten i luft är 340 m/s.",
+  "kgInstruktion": "Ljudets fart i luft är 340 m/s.",
   "id": "2.614",
   "kap": 2,
   "omr": "interferens",
@@ -66637,7 +66641,7 @@ window.BANK2 = [
   "familjNyckel": "interferens__maximum_eller_minimum_ur_vagskillnaden"
 },
 {
-  "kgInstruktion": "Ljudhastigheten i luft är 340 m/s.",
+  "kgInstruktion": "Ljudets fart i luft är 340 m/s.",
   "id": "2.615",
   "kap": 2,
   "omr": "interferens",
@@ -66665,7 +66669,7 @@ window.BANK2 = [
   "familjNyckel": "interferens__bestamma_vaglangd_och_frekvens"
 },
 {
-  "kgInstruktion": "Ljudhastigheten i luft är 340 m/s.",
+  "kgInstruktion": "Ljudets fart i luft är 340 m/s.",
   "id": "2.616",
   "kap": 2,
   "omr": "interferens",
@@ -66720,7 +66724,7 @@ window.BANK2 = [
   "familjNyckel": "interferens__vagskillnad_med_pythagoras_sats"
 },
 {
-  "kgInstruktion": "Ljudhastigheten i luft är 340 m/s.",
+  "kgInstruktion": "Ljudets fart i luft är 340 m/s.",
   "id": "2.618",
   "kap": 2,
   "omr": "interferens",
@@ -66782,7 +66786,7 @@ window.BANK2 = [
   "niva": "C",
   "poang": "(0/2/0)",
   "t": "<p>Två högtalare H₁ och H₂ står 1,6 m från varandra och spelar samma ton med frekvensen 425 Hz, men i motfas. En person går från mittpunktsnormalen, 1,2 m från högtalarna, och stannar i P rakt framför H₂.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"380\" height=\"354\" viewBox=\"0 0 380 354\" role=\"img\" aria-label=\"Personen går från mittpunktsnormalen till P rakt framför H2. Högtalarna är i motfas.\"><title>Personen går från mittpunktsnormalen till P rakt framför H2. Högtalarna är i motfas.</title><rect x=\"1\" y=\"1\" width=\"378\" height=\"352\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"130\" y1=\"167.0\" x2=\"330.0\" y2=\"167.0\" stroke=\"#b8c2cc\" stroke-width=\"1.4\" stroke-dasharray=\"3 5\"/><line x1=\"300.0\" y1=\"40.0\" x2=\"300.0\" y2=\"284.0\" stroke=\"#b8c2cc\" stroke-width=\"1.2\"/><line x1=\"138\" y1=\"62.0\" x2=\"300.0\" y2=\"272.0\" stroke=\"#216d87\" stroke-width=\"2\" stroke-dasharray=\"7 5\"/><line x1=\"138\" y1=\"272.0\" x2=\"300.0\" y2=\"272.0\" stroke=\"#c2410c\" stroke-width=\"2\" stroke-dasharray=\"7 5\"/><circle cx=\"300.0\" cy=\"167.0\" r=\"6\" fill=\"#fff\" stroke=\"#5b6773\" stroke-width=\"1.5\" stroke-dasharray=\"2 2\"/><line x1=\"316.0\" y1=\"175.0\" x2=\"316.0\" y2=\"262.0\" stroke=\"#172b3a\" stroke-width=\"1.8\"/><polygon points=\"316.0,262.0 312.1,253.9 319.9,253.9\" fill=\"#172b3a\"/><rect x=\"115\" y=\"54\" width=\"10\" height=\"16\" fill=\"#e8edf2\" stroke=\"#172b3a\" stroke-width=\"1.8\"/><polygon points=\"125,54 137,46 137,78 125,70\" fill=\"#e8edf2\" stroke=\"#172b3a\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><rect x=\"115\" y=\"264.0\" width=\"10\" height=\"16\" fill=\"#e8edf2\" stroke=\"#172b3a\" stroke-width=\"1.8\"/><polygon points=\"125,264.0 137,256.0 137,288.0 125,280.0\" fill=\"#e8edf2\" stroke=\"#172b3a\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><rect x=\"113.7\" y=\"23.0\" width=\"28.6\" height=\"21.0\" rx=\"3\" fill=\"#fff\"/><text x=\"128.0\" y=\"38.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">H₁</text><rect x=\"113.7\" y=\"291.0\" width=\"28.6\" height=\"21.0\" rx=\"3\" fill=\"#fff\"/><text x=\"128.0\" y=\"306.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">H₂</text><circle cx=\"300.0\" cy=\"272.0\" r=\"6.5\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2.2\"/><rect x=\"307.0\" y=\"278.0\" width=\"19.9\" height=\"22.4\" rx=\"3\" fill=\"#fff\"/><text x=\"312.0\" y=\"294.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">P</text><line x1=\"88\" y1=\"62.0\" x2=\"88\" y2=\"272.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"82\" y1=\"62.0\" x2=\"94\" y2=\"62.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"82\" y1=\"272.0\" x2=\"94\" y2=\"272.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"30.6\" y=\"158.0\" width=\"53.4\" height=\"19.6\" rx=\"3\" fill=\"#fff\"/><text x=\"79.0\" y=\"172.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#5b6773\" font-weight=\"bold\">1,6 m</text><line x1=\"138.0\" y1=\"320.0\" x2=\"300.0\" y2=\"320.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"138.0\" y1=\"314.0\" x2=\"138.0\" y2=\"326.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"300.0\" y1=\"314.0\" x2=\"300.0\" y2=\"326.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"192.3\" y=\"326.0\" width=\"53.4\" height=\"19.6\" rx=\"3\" fill=\"#fff\"/><text x=\"219.0\" y=\"340.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">1,2 m</text></svg></span><p>Bestäm vägskillnaden i P och avgör om personen hör ett maximum eller ett minimum.</p>",
-  "kgInstruktion": "Ljudhastigheten i luft är 340 m/s. Svara med vägskillnaden i m och ordet maximum eller minimum.",
+  "kgInstruktion": "Ljudets fart i luft är 340 m/s. Svara med vägskillnaden i m och ordet maximum eller minimum.",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndet till H₁ med Pythagoras sats: \\(c^2=a^2+b^2\\)</p><div class=\"facit-matte\">\\[r_1=\\sqrt{1{,}2^2+1{,}6^2}=2{,}0\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Vägskillnaden: \\(\\Delta s=r_1-r_2\\)</p><div class=\"facit-matte\">\\[\\Delta s=2{,}0-1{,}2=0{,}80\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Ljudets hastighet: \\(v=f\\lambda\\), lös ut \\(\\lambda\\)</p><div class=\"facit-matte\">\\[\\lambda=\\frac{340}{425}=0{,}80\\ \\mathrm{m}\\]</div><p>Vägskillnaden är en hel våglängd. Högtalarna är i motfas, så en vågtopp möter en vågdal.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vägskillnaden är 0,80 m och personen hör ett minimum.</p></div>",
   "familj": "Vägskillnad med Pythagoras sats",
   "formaga": [
@@ -66826,7 +66830,7 @@ window.BANK2 = [
   "familjNyckel": "interferens__vagskillnad_med_pythagoras_sats"
 },
 {
-  "kgInstruktion": "Ljudhastigheten i luft är 340 m/s.",
+  "kgInstruktion": "Ljudets fart i luft är 340 m/s.",
   "id": "2.621",
   "kap": 2,
   "omr": "interferens",
@@ -66861,7 +66865,7 @@ window.BANK2 = [
   "niva": "C",
   "poang": "(0/2/0)",
   "t": "<p>Två högtalare H₁ och H₂ står 2,1 m från varandra och spelar samma ton i fas med frekvensen 1700 Hz. En person går från mittpunktsnormalen längs en linje 2,0 m från högtalarna och stannar i P rakt framför H₂.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"410\" height=\"354\" viewBox=\"0 0 410 354\" role=\"img\" aria-label=\"Personen går från mittpunktsnormalen till P rakt framför H2\"><title>Personen går från mittpunktsnormalen till P rakt framför H2</title><rect x=\"1\" y=\"1\" width=\"408\" height=\"352\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"130\" y1=\"167.0\" x2=\"360.0\" y2=\"167.0\" stroke=\"#b8c2cc\" stroke-width=\"1.4\" stroke-dasharray=\"3 5\"/><line x1=\"330.0\" y1=\"40.0\" x2=\"330.0\" y2=\"284.0\" stroke=\"#b8c2cc\" stroke-width=\"1.2\"/><line x1=\"138\" y1=\"62.0\" x2=\"330.0\" y2=\"272.0\" stroke=\"#216d87\" stroke-width=\"2\" stroke-dasharray=\"7 5\"/><line x1=\"138\" y1=\"272.0\" x2=\"330.0\" y2=\"272.0\" stroke=\"#c2410c\" stroke-width=\"2\" stroke-dasharray=\"7 5\"/><circle cx=\"330.0\" cy=\"167.0\" r=\"6\" fill=\"#fff\" stroke=\"#5b6773\" stroke-width=\"1.5\" stroke-dasharray=\"2 2\"/><line x1=\"346.0\" y1=\"175.0\" x2=\"346.0\" y2=\"262.0\" stroke=\"#172b3a\" stroke-width=\"1.8\"/><polygon points=\"346.0,262.0 342.1,253.9 349.9,253.9\" fill=\"#172b3a\"/><rect x=\"115\" y=\"54\" width=\"10\" height=\"16\" fill=\"#e8edf2\" stroke=\"#172b3a\" stroke-width=\"1.8\"/><polygon points=\"125,54 137,46 137,78 125,70\" fill=\"#e8edf2\" stroke=\"#172b3a\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><rect x=\"115\" y=\"264.0\" width=\"10\" height=\"16\" fill=\"#e8edf2\" stroke=\"#172b3a\" stroke-width=\"1.8\"/><polygon points=\"125,264.0 137,256.0 137,288.0 125,280.0\" fill=\"#e8edf2\" stroke=\"#172b3a\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><rect x=\"113.7\" y=\"23.0\" width=\"28.6\" height=\"21.0\" rx=\"3\" fill=\"#fff\"/><text x=\"128.0\" y=\"38.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">H₁</text><rect x=\"113.7\" y=\"291.0\" width=\"28.6\" height=\"21.0\" rx=\"3\" fill=\"#fff\"/><text x=\"128.0\" y=\"306.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">H₂</text><circle cx=\"330.0\" cy=\"272.0\" r=\"6.5\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2.2\"/><rect x=\"337.0\" y=\"278.0\" width=\"19.9\" height=\"22.4\" rx=\"3\" fill=\"#fff\"/><text x=\"342.0\" y=\"294.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">P</text><line x1=\"88\" y1=\"62.0\" x2=\"88\" y2=\"272.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"82\" y1=\"62.0\" x2=\"94\" y2=\"62.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"82\" y1=\"272.0\" x2=\"94\" y2=\"272.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"30.6\" y=\"158.0\" width=\"53.4\" height=\"19.6\" rx=\"3\" fill=\"#fff\"/><text x=\"79.0\" y=\"172.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#5b6773\" font-weight=\"bold\">2,1 m</text><line x1=\"138.0\" y1=\"320.0\" x2=\"330.0\" y2=\"320.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"138.0\" y1=\"314.0\" x2=\"138.0\" y2=\"326.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"330.0\" y1=\"314.0\" x2=\"330.0\" y2=\"326.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"207.3\" y=\"326.0\" width=\"53.4\" height=\"19.6\" rx=\"3\" fill=\"#fff\"/><text x=\"234.0\" y=\"340.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">2,0 m</text></svg></span><p>Hör personen ett maximum eller ett minimum i P, och vilket i ordningen räknat från mittpunktsnormalen är det?</p>",
-  "kgInstruktion": "Ljudhastigheten i luft är 340 m/s. Svara med maximum eller minimum och ordningsnumret.",
+  "kgInstruktion": "Ljudets fart i luft är 340 m/s. Svara med maximum eller minimum och ordningsnumret.",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndet till H₁ med Pythagoras sats: \\(c^2=a^2+b^2\\)</p><div class=\"facit-matte\">\\[r_1=\\sqrt{2{,}0^2+2{,}1^2}=2{,}9\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Vägskillnaden: \\(\\Delta s=r_1-r_2\\)</p><div class=\"facit-matte\">\\[\\Delta s=2{,}9-2{,}0=0{,}90\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Ljudets hastighet: \\(v=f\\lambda\\), lös ut \\(\\lambda\\)</p><div class=\"facit-matte\">\\[\\lambda=\\frac{340}{1700}=0{,}20\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Jämför med våglängden</p><div class=\"facit-matte\">\\[\\frac{\\Delta s}{\\lambda}=\\frac{0{,}90}{0{,}20}=4{,}5\\]</div><p>Högtalarna spelar i fas. Minimum finns vid 0,5, 1,5, 2,5, 3,5 och 4,5 våglängder, så P är det femte.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Personen hör det femte minimumet.</p></div>",
   "familj": "Maximum eller minimum ur vägskillnaden",
   "formaga": [
@@ -66987,7 +66991,7 @@ window.BANK2 = [
   "familjNyckel": "interferens__vagskillnad_med_pythagoras_sats"
 },
 {
-  "kgInstruktion": "Ljudhastigheten i luft är 340 m/s.",
+  "kgInstruktion": "Ljudets fart i luft är 340 m/s.",
   "id": "2.626",
   "kap": 2,
   "omr": "interferens",
@@ -67038,7 +67042,7 @@ window.BANK2 = [
   "familjNyckel": "interferens__bestamma_vaglangd_och_frekvens"
 },
 {
-  "kgInstruktion": "Ljudhastigheten i luft är 340 m/s.",
+  "kgInstruktion": "Ljudets fart i luft är 340 m/s.",
   "id": "2.627",
   "kap": 2,
   "omr": "interferens",
@@ -70372,7 +70376,7 @@ window.BANK2 = [
   "typ": "ström ur kompassens utslag",
   "poang": "(0/1/0)",
   "t": "<p>En lång rak ledning går i nord–sydlig riktning 5,0 cm rakt ovanför en kompass. Jordfältets horisontella komposant är 15 µT. När strömmen går mot norr vrids kompassnålen 25° från norr.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"280\" viewBox=\"0 0 420 280\" role=\"img\" aria-label=\"Kompass sedd uppifrån. Strömmen går norrut ovanför kompassen. Nålens nordände vrids 25° västerut.\"><title>Kompass sedd uppifrån. Strömmen går norrut ovanför kompassen. Nålens nordände vrids 25° västerut.</title><circle cx=\"210\" cy=\"146\" r=\"101\" fill=\"white\" stroke=\"#263748\" stroke-width=\"2\"/><line x1=\"210\" y1=\"10\" x2=\"210\" y2=\"270\" stroke=\"#85502f\" stroke-width=\"4\"/><line x1=\"210\" y1=\"54\" x2=\"210.0\" y2=\"18.0\" stroke=\"#85502f\" stroke-width=\"3\"/><polygon points=\"210,9 205.00,21.00 215.00,21.00\" fill=\"#85502f\"/><text x=\"232\" y=\"33\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">I</text><text x=\"188\" y=\"33\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">N</text><polygon points=\"171.542,63.526 200,142 220,150\" fill=\"#b63424\"/><polygon points=\"248.458,228.474 200,142 220,150\" fill=\"#728292\"/><circle cx=\"210\" cy=\"146\" r=\"5\" fill=\"#263748\"/><path d=\"M210 91 A55 55 0 0 0 186.756,96.153\" fill=\"none\" stroke=\"#205c9d\" stroke-width=\"2\"/><text x=\"193\" y=\"75\" fill=\"#205c9d\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\">25°</text><text x=\"85\" y=\"152\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">V</text><text x=\"335\" y=\"152\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Ö</text></svg></span><p>Hur stor är strömmen?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fälten är vinkelräta: \\(\\tan v=\\dfrac{B_{\\text{ledning}}}{B_{\\text{jord}}}\\)</p><p>Jordens horisontella fält pekar mot norr. Ledningens fält vid kompassen pekar västerut enligt högerhandsregeln.</p><div class=\"facit-matte\">\\[B_{\\text{ledning}}=15\\cdot\\tan25^\\circ\\approx6{,}995~\\mu T\\]</div></li><li><p class=\"facit-rubrik\">Fältet kring en lång rak ledare: \\(B=\\dfrac{\\mu_0I}{2\\pi r}\\), lös ut \\(I\\)</p><div class=\"facit-matte\">\\[I=\\frac{2\\pi\\cdot0{,}050\\cdot6{,}995\\cdot10^{-6}}{4\\pi\\cdot10^{-7}}\\approx1{,}749\\ \\mathrm{A}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Strömmen i ledningen är 1,7 A.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fälten är vinkelräta: \\(\\tan v=\\dfrac{B_{\\text{ledning}}}{B_{\\text{jord}}}\\)</p><p>Jordens horisontella fält pekar mot norr. Ledningens fält vid kompassen pekar västerut enligt högerhandsregeln.</p><div class=\"facit-matte\">\\[B_{\\text{ledning}}=15\\cdot\\tan25^\\circ\\approx6{,}995\\,\\mu\\mathrm T\\]</div></li><li><p class=\"facit-rubrik\">Fältet kring en lång rak ledare: \\(B=\\dfrac{\\mu_0I}{2\\pi r}\\), lös ut \\(I\\)</p><div class=\"facit-matte\">\\[I=\\frac{2\\pi\\cdot0{,}050\\cdot6{,}995\\cdot10^{-6}}{4\\pi\\cdot10^{-7}}\\approx1{,}749\\ \\mathrm{A}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Strömmen i ledningen är 1,7 A.</p></div>",
   "familj": "Magneter och kompass",
   "formaga": [
     "procedur",

@@ -8662,7 +8662,7 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Vad är 400 delat med 20?</p>",
+    "ledtrad": "<p>Vad blir 398 avrundat till hundratal? Vad blir 19 avrundat till tiotal?</p>",
     "svarFormat": "numeriskt",
     "traningsniva": 1,
     "arbetsinsats": 1,
@@ -24352,7 +24352,7 @@ window.BANKMA1 = [
     "poang": "0/3/0",
     "t": "<p>Proxima Centauri är den stjärna som ligger närmast solen. Den är 4,24 ljusår bort, och ett ljusår är \\(9{,}46\\cdot10^{15}\\) m. Rymdsonden Voyager 1 färdas med ungefär 17 km/s.</p><p>Hur många år skulle det ta för Voyager 1 att nå Proxima Centauri, om sonden färdades rakt mot stjärnan? Ett år är ungefär \\(3{,}16\\cdot10^7\\) s.</p>",
     "kgInstruktion": "Svara i grundpotensform med två värdesiffror.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna avståndet i meter</p><div class=\"facit-matte\">\\[s=4{,}24\\cdot9{,}46\\cdot10^{15}=4{,}01104\\cdot10^{16}\\,\\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Skriv hastigheten i meter per sekund</p><div class=\"facit-matte\">\\[17\\,\\mathrm{km/s}=1{,}7\\cdot10^4\\,\\mathrm{m/s}\\]</div></li><li><p class=\"facit-rubrik\">Beräkna restiden i sekunder</p><p>För konstant fart gäller tid = sträcka / hastighet:</p><div class=\"facit-matte\">\\[t=\\frac{4{,}01104\\cdot10^{16}}{1{,}7\\cdot10^4}\\approx2{,}35944\\cdot10^{12}\\,\\mathrm{s}\\]</div></li><li><p class=\"facit-rubrik\">Omvandla till år och avrunda först på slutet</p><div class=\"facit-matte\">\\[\\frac{4{,}01104\\cdot10^{16}}{1{,}7\\cdot10^4\\cdot3{,}16\\cdot10^7}\\approx7{,}46657\\cdot10^4\\,\\text{år}\\approx7{,}5\\cdot10^4\\,\\text{år}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka \\(7{,}5\\cdot10^4\\) år, alltså 75 000 år.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna avståndet i meter</p><div class=\"facit-matte\">\\[s=4{,}24\\cdot9{,}46\\cdot10^{15}=4{,}01104\\cdot10^{16}\\,\\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Skriv hastigheten i meter per sekund</p><div class=\"facit-matte\">\\[17\\,\\mathrm{km/s}=1{,}7\\cdot10^4\\,\\mathrm{m/s}\\]</div></li><li><p class=\"facit-rubrik\">Beräkna restiden i sekunder</p><p>För konstant fart gäller tid = sträcka / hastighet:</p><div class=\"facit-matte\">\\[t=\\frac{4{,}01104\\cdot10^{16}}{1{,}7\\cdot10^4}\\approx2{,}36\\cdot10^{12}\\,\\mathrm{s}\\]</div></li><li><p class=\"facit-rubrik\">Omvandla till år och avrunda först på slutet</p><div class=\"facit-matte\">\\[\\frac{4{,}01104\\cdot10^{16}}{1{,}7\\cdot10^4\\cdot3{,}16\\cdot10^7}\\approx7{,}47\\cdot10^4\\,\\text{år}\\approx7{,}5\\cdot10^4\\,\\text{år}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka \\(7{,}5\\cdot10^4\\) år, alltså 75 000 år.</p></div>",
     "familj": "Skriva tal i grundpotensform",
     "formaga": [
       "problemlösning",
@@ -24523,7 +24523,7 @@ window.BANKMA1 = [
     "poang": "0/3/0",
     "t": "<p>Ljuset färdas med hastigheten 300 Mm/s, alltså 300 megameter per sekund.</p><p><strong>a)</strong> Hur många nanosekunder tar det för ljuset att färdas 1 m?</p><p><strong>b)</strong> En processor arbetar med klockfrekvensen 3 GHz, alltså 3 miljarder klockcykler per sekund. Hur många centimeter hinner ljuset färdas under en klockcykel?</p>",
     "kgInstruktion": "Svara med två decimaler i a.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Omvandla ljusets hastighet</p><div class=\"facit-matte\">\\[300\\,\\mathrm{Mm/s}=3\\cdot10^8\\,\\mathrm{m/s}\\]</div></li><li><p class=\"facit-rubrik\">Beräkna tiden för en meter</p><div class=\"facit-matte\">\\[t=\\frac{1}{3\\cdot10^8}\\,\\mathrm{s}\\approx3{,}33333\\cdot10^{-9}\\,\\mathrm{s}\\]</div></li><li><p class=\"facit-rubrik\">Omvandla till nanosekunder</p><p>En nanosekund är \\(10^{-9}\\) sekunder:</p><div class=\"facit-matte\">\\[t\\approx3{,}33\\,\\mathrm{ns}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}33\\,\\mathrm{ns}\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm längden av en klockcykel</p><p>3 GHz betyder \\(3\\cdot10^9\\) klockcykler per sekund. En cykel tar därför</p><div class=\"facit-matte\">\\[T=\\frac1{3\\cdot10^9}\\,\\mathrm{s}\\]</div></li><li><p class=\"facit-rubrik\">Beräkna ljusets sträcka under en cykel</p><div class=\"facit-matte\">\\[s=vT=3\\cdot10^8\\cdot\\frac1{3\\cdot10^9}=0{,}1\\,\\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Omvandla till centimeter</p><div class=\"facit-matte\">\\[0{,}1\\,\\mathrm{m}=10\\,\\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(10\\,\\mathrm{cm}\\).</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Omvandla ljusets hastighet</p><div class=\"facit-matte\">\\[300\\,\\mathrm{Mm/s}=3\\cdot10^8\\,\\mathrm{m/s}\\]</div></li><li><p class=\"facit-rubrik\">Beräkna tiden för en meter</p><div class=\"facit-matte\">\\[t=\\frac{1}{3\\cdot10^8}\\,\\mathrm{s}\\approx3{,}333\\cdot10^{-9}\\,\\mathrm{s}\\]</div></li><li><p class=\"facit-rubrik\">Omvandla till nanosekunder</p><p>En nanosekund är \\(10^{-9}\\) sekunder:</p><div class=\"facit-matte\">\\[t\\approx3{,}33\\,\\mathrm{ns}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}33\\,\\mathrm{ns}\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm längden av en klockcykel</p><p>3 GHz betyder \\(3\\cdot10^9\\) klockcykler per sekund. En cykel tar därför</p><div class=\"facit-matte\">\\[T=\\frac1{3\\cdot10^9}\\,\\mathrm{s}\\]</div></li><li><p class=\"facit-rubrik\">Beräkna ljusets sträcka under en cykel</p><div class=\"facit-matte\">\\[s=vT=3\\cdot10^8\\cdot\\frac1{3\\cdot10^9}=0{,}1\\,\\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Omvandla till centimeter</p><div class=\"facit-matte\">\\[0{,}1\\,\\mathrm{m}=10\\,\\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(10\\,\\mathrm{cm}\\).</p></div></div></div></div>",
     "familj": "Prefix i tillämpningar",
     "formaga": [
       "problemlösning",
@@ -30419,7 +30419,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>En cylinder har volymen \\(V=\\pi r^2h\\). Volymen är 500 cm³ och diametern är 8,0 cm.</p>\n<p>a) Bestäm höjden.<br>b) Radien ökas sedan med 25 % medan höjden är oförändrad. Hur många procent ökar volymen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna radien från diametern</p><div class=\"facit-matte\">\\[r=\\frac{8{,}0}{2}=4{,}0\\,\\mathrm{cm}\\]</div></li><li><p class=\"facit-rubrik\">Lös ut höjden och sätt in värdena</p><div class=\"facit-matte\">\\[h=\\frac{V}{\\pi r^2}=\\frac{500}{\\pi\\cdot4^2}\\,\\mathrm{cm}\\]</div><div class=\"facit-matte\">\\[h\\approx9{,}94718\\,\\mathrm{cm}\\]</div></li><li><p class=\"facit-rubrik\">Avrunda direkt till en decimal</p><p>Nästa siffra efter tiondelen 9 är 4. Avrunda det oavrundade värdet, utan att först avrunda till hundradelar:</p><div class=\"facit-matte\">\\[h\\approx9{,}9\\,\\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(9{,}9\\,\\mathrm{cm}\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm radiefaktorn</p><div class=\"facit-matte\">\\[1+\\frac{25}{100}=1{,}25\\]</div></li><li><p class=\"facit-rubrik\">Beräkna volymfaktorn</p><p>Volymen är proportionell mot radien i kvadrat när höjden är oförändrad:</p><div class=\"facit-matte\">\\[\\frac{V_\\mathrm{ny}}{V_\\mathrm{gammal}}=\\frac{\\pi(1{,}25r)^2h}{\\pi r^2h}\\]</div><div class=\"facit-matte\">\\[\\frac{V_\\mathrm{ny}}{V_\\mathrm{gammal}}=1{,}25^2=1{,}5625\\]</div></li><li><p class=\"facit-rubrik\">Skilj ökning från hela den nya volymen</p><div class=\"facit-matte\">\\[(1{,}5625-1)\\cdot100=56{,}25\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Volymen ökar med \\(56{,}25\\,\\%\\).</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna radien från diametern</p><div class=\"facit-matte\">\\[r=\\frac{8{,}0}{2}=4{,}0\\,\\mathrm{cm}\\]</div></li><li><p class=\"facit-rubrik\">Lös ut höjden och sätt in värdena</p><div class=\"facit-matte\">\\[h=\\frac{V}{\\pi r^2}=\\frac{500}{\\pi\\cdot4^2}\\,\\mathrm{cm}\\]</div><div class=\"facit-matte\">\\[h\\approx9{,}947\\,\\mathrm{cm}\\]</div></li><li><p class=\"facit-rubrik\">Avrunda direkt till en decimal</p><p>Nästa siffra efter tiondelen 9 är 4. Avrunda det oavrundade värdet, utan att först avrunda till hundradelar:</p><div class=\"facit-matte\">\\[h\\approx9{,}9\\,\\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(9{,}9\\,\\mathrm{cm}\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm radiefaktorn</p><div class=\"facit-matte\">\\[1+\\frac{25}{100}=1{,}25\\]</div></li><li><p class=\"facit-rubrik\">Beräkna volymfaktorn</p><p>Volymen är proportionell mot radien i kvadrat när höjden är oförändrad:</p><div class=\"facit-matte\">\\[\\frac{V_\\mathrm{ny}}{V_\\mathrm{gammal}}=\\frac{\\pi(1{,}25r)^2h}{\\pi r^2h}\\]</div><div class=\"facit-matte\">\\[\\frac{V_\\mathrm{ny}}{V_\\mathrm{gammal}}=1{,}25^2=1{,}5625\\]</div></li><li><p class=\"facit-rubrik\">Skilj ökning från hela den nya volymen</p><div class=\"facit-matte\">\\[(1{,}5625-1)\\cdot100=56{,}25\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Volymen ökar med \\(56{,}25\\,\\%\\).</p></div></div></div></div>",
     "ledtrad": "<p><strong>a)</strong> Skilj på radie och diameter. Vilken potens av radien finns i formeln?</p><p><strong>b)</strong> Höjden är oförändrad. Hur påverkar förändringen av radien uttrycket \\(r^2\\)?</p>",
     "niva": "C",
     "poang": "1/1/0",
@@ -30459,7 +30459,7 @@ window.BANKMA1 = [
         "etikett": "a",
         "t": "<p>En cylinder har volymen \\(V=\\pi r^2h\\). Volymen är 500 cm³ och diametern är 8,0 cm.</p><p>Bestäm höjden.</p>",
         "kgInstruktion": "Svara med en decimal.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna radien från diametern</p><div class=\"facit-matte\">\\[r=\\frac{8{,}0}{2}=4{,}0\\,\\mathrm{cm}\\]</div></li><li><p class=\"facit-rubrik\">Lös ut höjden och sätt in värdena</p><div class=\"facit-matte\">\\[h=\\frac{V}{\\pi r^2}=\\frac{500}{\\pi\\cdot4^2}\\,\\mathrm{cm}\\]</div><div class=\"facit-matte\">\\[h\\approx9{,}94718\\,\\mathrm{cm}\\]</div></li><li><p class=\"facit-rubrik\">Avrunda direkt till en decimal</p><p>Nästa siffra efter tiondelen 9 är 4. Avrunda det oavrundade värdet, utan att först avrunda till hundradelar:</p><div class=\"facit-matte\">\\[h\\approx9{,}9\\,\\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(9{,}9\\,\\mathrm{cm}\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna radien från diametern</p><div class=\"facit-matte\">\\[r=\\frac{8{,}0}{2}=4{,}0\\,\\mathrm{cm}\\]</div></li><li><p class=\"facit-rubrik\">Lös ut höjden och sätt in värdena</p><div class=\"facit-matte\">\\[h=\\frac{V}{\\pi r^2}=\\frac{500}{\\pi\\cdot4^2}\\,\\mathrm{cm}\\]</div><div class=\"facit-matte\">\\[h\\approx9{,}947\\,\\mathrm{cm}\\]</div></li><li><p class=\"facit-rubrik\">Avrunda direkt till en decimal</p><p>Nästa siffra efter tiondelen 9 är 4. Avrunda det oavrundade värdet, utan att först avrunda till hundradelar:</p><div class=\"facit-matte\">\\[h\\approx9{,}9\\,\\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(9{,}9\\,\\mathrm{cm}\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "ledtrad": "<p>Skilj på radie och diameter. Vilken potens av radien finns i formeln?</p>",
@@ -33299,7 +33299,7 @@ window.BANKMA1 = [
     "miniräknare": false,
     "t": "<p>Temperaturskalorna hänger ihop genom \\(F=1{,}8C+32\\). Vad visar Fahrenheitskalan när temperaturen är 20 °C?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in de kända värdena i formeln</p><div class=\"facit-matte\">\\[F=1{,}8\\cdot20+32=36+32=68\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 68 °F</p></div>",
-    "ledtrad": "<p>Vad är \\(1{,}8\\cdot20\\)? Vad ska du lägga till?</p>",
+    "ledtrad": "<p>Vilken bokstav i formeln står för 20 °C?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "arbetsinsats": 1,
@@ -38716,8 +38716,8 @@ window.BANKMA1 = [
     "miniräknare": true,
     "t": "<p>Kroppsmasseindex beräknas med \\(BMI=\\dfrac{m}{l^2}\\), där \\(m\\) är massan i kilogram och \\(l\\) längden i meter.</p><p>Beräkna BMI för en person som väger 68 kg och är 1,75 m lång.</p>",
     "kgInstruktion": "Svara med en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadrera längden</p><div class=\"facit-matte\">\\[l^2=1{,}75^2=3{,}0625\\]</div></li><li><p class=\"facit-rubrik\">Sätt in och avrunda först slutsvaret</p><div class=\"facit-matte\">\\[BMI=\\frac{68}{3{,}0625}\\approx22{,}20408\\]</div><p>Den andra decimalen är 0, så med en decimal blir svaret 22,2.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 22,2.</p></div>",
-    "ledtrad": "<p>Vad är \\(1{,}75\\cdot1{,}75\\)? Vad ska delas med det?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadrera längden</p><div class=\"facit-matte\">\\[l^2=1{,}75^2=3{,}0625\\]</div></li><li><p class=\"facit-rubrik\">Sätt in och avrunda först slutsvaret</p><div class=\"facit-matte\">\\[BMI=\\frac{68}{3{,}0625}\\approx22{,}204\\]</div><p>Den andra decimalen är 0, så med en decimal blir svaret 22,2.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 22,2.</p></div>",
+    "ledtrad": "<p>Vilket av måtten ska kvadreras? Vad ska massan sedan delas med?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "arbetsinsats": 2,
@@ -40883,7 +40883,7 @@ window.BANKMA1 = [
     "miniräknare": false,
     "t": "<p>Arean av en triangel är \\(A=\\dfrac{b\\cdot h}{2}\\).</p><p>Beräkna arean när \\(b=6\\) cm och \\(h=4\\) cm.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in de kända värdena i formeln</p><div class=\"facit-matte\">\\[A=\\frac{6\\cdot4}{2}=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 cm²</p></div>",
-    "ledtrad": "<p>Vad är \\(6\\cdot4\\)? Vad är hälften av det?</p>",
+    "ledtrad": "<p>Vad står \\(b\\) och \\(h\\) för i triangeln? Varför delar man med 2?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "arbetsinsats": 1,
@@ -48296,7 +48296,7 @@ window.BANKMA1 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pröva hela år nära gränsen</p><div class=\"facit-matte\">\\[P(6)=480\\cdot1{,}06^6\\approx681\\]</div><div class=\"facit-matte\">\\[P(7)=480\\cdot1{,}06^7\\approx722\\]</div></li><li><p class=\"facit-rubrik\">Populationen växer hela tiden</p><p>Efter 6 år är den under 700, och efter 7 år är den över 700.</p></li><li><p class=\"facit-rubrik\">Alternativ: lös grafiskt</p><p>Rita \\(y=480\\cdot1{,}06^x\\) och \\(y=700\\) i GeoGebra. Graferna skär varandra vid \\(x\\approx6{,}5\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7 hela år</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Vad är \\(480\\cdot1{,}06^6\\)? Är det mer eller mindre än 700?</p>",
+        "ledtrad": "<p>Pröva några hela år. När går populationen över 700 för första gången?</p>",
         "traningsniva": 3,
         "arbetsinsats": 2
       }
@@ -51233,7 +51233,7 @@ window.BANKMA1 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Priset vid 8 extra tillfällen</p><div class=\"facit-matte\">\\[y=59+12\\cdot8\\]</div><div class=\"facit-matte\">\\[y=59+96=155\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 155 kr.</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Vad är \\(12\\cdot8\\)? Vad ska du sedan lägga till?</p>",
+        "ledtrad": "<p>Vad står \\(x\\) för i formeln? Vilken del av priset betalar man alltid?</p>",
         "traningsniva": 2,
         "arbetsinsats": 2
       },
@@ -56855,7 +56855,7 @@ window.BANKMA1 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(t=5{,}5\\) i \\(K(t)=500t+350\\)</p><div class=\"facit-matte\">\\[K(5{,}5)=500\\cdot5{,}5+350\\]</div><div class=\"facit-matte\">\\[K(5{,}5)=2750+350=3100\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 100 kr</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Vad är \\(500\\cdot5{,}5\\)? Vad ska du sedan lägga till?</p>",
+        "ledtrad": "<p>Hur mycket kostar varje arbetstimme? Vilken avgift tillkommer alltid?</p>",
         "traningsniva": 2,
         "arbetsinsats": 2
       }
@@ -62354,7 +62354,7 @@ window.BANKMA1 = [
       "procedur",
       "begrepp"
     ],
-    "ledtrad": "<p>Vad är \\(8\\cdot4\\)? Vad är \\(1{,}15^4\\)?</p>",
+    "ledtrad": "<p>Hur höga är plantorna efter 4 veckor? Vilket tal ska stå i stället för \\(x\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -63192,7 +63192,7 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Vad är \\(1{,}5\\cdot1{,}5\\)?</p>",
+    "ledtrad": "<p>Pröva med \\(x=1\\) och \\(x=1{,}5\\). Hur många gånger större blir \\(y\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -64543,7 +64543,7 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Vad är \\(1{,}08\\cdot1{,}08\\)? Hur många procent mer än 1 är det?</p>",
+    "ledtrad": "<p>Hur många gånger används faktorn 1,08 när \\(x\\) ökar med 2?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
@@ -69453,7 +69453,7 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Vad är \\(60\\cdot4\\)? Vad är \\(1{,}07^4\\)?</p>",
+    "ledtrad": "<p>Vad ger varje modell när \\(x=4\\)? Vilken del av uttrycket räknar du först?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -69541,7 +69541,7 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Vad är \\(45\\cdot4\\)? Vad är \\(1{,}12^4\\)?</p>",
+    "ledtrad": "<p>Vilket tal ska stå i stället för \\(x\\) i båda modellerna? Vad räknar du först i modell B?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -70510,7 +70510,7 @@ window.BANKMA1 = [
   "niva": "C",
   "poang": "0/2/0",
   "t": "<p>Två modeller för energibehov är \\(E_1=65x^{0{,}75}\\) och \\(E_2=28x+80\\), där \\(x\\) är vikt i kg.</p><p>Hur många procent lägre är \\(E_1\\) än \\(E_2\\) för \\(x=36\\)?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna båda energibehoven</p><div class=\"facit-matte\">\\[E_1=65\\cdot36^{0{,}75}\\approx955{,}30\\]</div><div class=\"facit-matte\">\\[E_2=28\\cdot36+80=1088\\]</div></li><li><p class=\"facit-rubrik\">Jämför skillnaden med det större värdet</p><div class=\"facit-matte\">\\[\\frac{1088-65\\cdot36^{0{,}75}}{1088}\\cdot100\\]</div><div class=\"facit-matte\">\\[\\approx12{,}1966\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(E_1\\) är cirka \\(12{,}2\\,\\%\\) lägre än \\(E_2\\).</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna båda energibehoven</p><div class=\"facit-matte\">\\[E_1=65\\cdot36^{0{,}75}\\approx955{,}30\\]</div><div class=\"facit-matte\">\\[E_2=28\\cdot36+80=1088\\]</div></li><li><p class=\"facit-rubrik\">Jämför skillnaden med det större värdet</p><div class=\"facit-matte\">\\[\\frac{1088-65\\cdot36^{0{,}75}}{1088}\\cdot100\\]</div><div class=\"facit-matte\">\\[\\approx12{,}20\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(E_1\\) är cirka \\(12{,}2\\,\\%\\) lägre än \\(E_2\\).</p></div>",
   "familj": "Procentuell ökning och minskning",
   "geogebra": false,
   "miniräknare": true,
@@ -71168,7 +71168,7 @@ window.BANKMA1 = [
   "niva": "C",
   "poang": "0/2/0",
   "t": "<p>Under en tvåårsperiod ökar en population först med 15 % och minskar året därpå med 15 %. Samma tvåårsmönster upprepas i totalt 40 år.</p><p>Med hur många procent har populationen minskat efter de 40 åren?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna faktorn för två år</p><div class=\"facit-matte\">\\[1{,}15\\cdot0{,}85=0{,}9775\\]</div></li><li><p class=\"facit-rubrik\">Upprepa tvåårsfaktorn 20 gånger</p><p>40 år består av 20 tvåårsperioder.</p><div class=\"facit-matte\">\\[q=0{,}9775^{20}\\approx0{,}6343593\\]</div></li><li><p class=\"facit-rubrik\">Jämför med ursprungspopulationen</p><div class=\"facit-matte\">\\[(1-0{,}9775^{20})\\cdot100\\]</div><div class=\"facit-matte\">\\[\\approx36{,}5641\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Populationen har minskat med cirka \\(36{,}6\\,\\%\\).</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna faktorn för två år</p><div class=\"facit-matte\">\\[1{,}15\\cdot0{,}85=0{,}9775\\]</div></li><li><p class=\"facit-rubrik\">Upprepa tvåårsfaktorn 20 gånger</p><p>40 år består av 20 tvåårsperioder.</p><div class=\"facit-matte\">\\[q=0{,}9775^{20}\\approx0{,}6344\\]</div></li><li><p class=\"facit-rubrik\">Jämför med ursprungspopulationen</p><div class=\"facit-matte\">\\[(1-0{,}9775^{20})\\cdot100\\]</div><div class=\"facit-matte\">\\[\\approx36{,}56\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Populationen har minskat med cirka \\(36{,}6\\,\\%\\).</p></div>",
   "familj": "Problemlösning med förändringar i flera steg",
   "geogebra": false,
   "miniräknare": true,
@@ -71294,7 +71294,7 @@ window.BANKMA1 = [
     "poang": "1/2/0",
     "t": "<p>Noor köper en bostad och betalar 99 000 kr i kontantinsats. Det motsvarar 18 % av priset.</p><p>a) Vad kostar bostaden?<br>b) Fyra år senare säljer Noor bostaden för 680 000 kr. Anta att värdet har ökat med lika många procent varje år. Hur stor är den årliga ökningen i procent?</p>",
     "kgInstruktion": "Avrunda svaret i b) till två decimaler.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">18 % av priset är 99 000 kr</p><div class=\"facit-matte\">\\[0{,}18\\cdot\\text{pris}=99\\,000\\]</div><div class=\"facit-matte\">\\[\\text{pris}=\\frac{99\\,000}{0{,}18}=550\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 550 000 kr</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hela förändringen som en faktor</p><div class=\"facit-matte\">\\[\\frac{680\\,000}{550\\,000}\\approx1{,}2364\\]</div></li><li><p class=\"facit-rubrik\">Fyra lika stora årsfaktorer: \\(q^4=1{,}2364\\)</p><div class=\"facit-matte\">\\[q=\\sqrt[4]{1{,}2364}\\approx1{,}05448\\]</div></li><li><p class=\"facit-rubrik\">Från faktor till procent</p><div class=\"facit-matte\">\\[1{,}05448-1\\approx5{,}45\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,45 % per år</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">18 % av priset är 99 000 kr</p><div class=\"facit-matte\">\\[0{,}18\\cdot\\text{pris}=99\\,000\\]</div><div class=\"facit-matte\">\\[\\text{pris}=\\frac{99\\,000}{0{,}18}=550\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 550 000 kr</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hela förändringen som en faktor</p><div class=\"facit-matte\">\\[\\frac{680\\,000}{550\\,000}\\approx1{,}2364\\]</div></li><li><p class=\"facit-rubrik\">Fyra lika stora årsfaktorer: \\(q^4=1{,}2364\\)</p><div class=\"facit-matte\">\\[q=\\sqrt[4]{1{,}2364}\\approx1{,}0545\\]</div></li><li><p class=\"facit-rubrik\">Från faktor till procent</p><div class=\"facit-matte\">\\[1{,}0545-1\\approx5{,}45\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,45 % per år</p></div></div></div></div>",
     "familj": "Genomsnittlig förändring i problem",
     "geogebra": false,
     "miniräknare": true,
@@ -71326,7 +71326,7 @@ window.BANKMA1 = [
         "etikett": "b",
         "t": "<p>Noor köper en bostad och betalar 99 000 kr i kontantinsats. Det motsvarar 18 % av priset.</p><p>Bostaden kostar 550 000 kr. Fyra år senare säljer Noor bostaden för 680 000 kr. Anta att värdet har ökat med lika många procent varje år. Hur stor är den årliga ökningen i procent?</p>",
         "kgInstruktion": "Avrunda till två decimaler.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hela förändringen som en faktor</p><div class=\"facit-matte\">\\[\\frac{680\\,000}{550\\,000}\\approx1{,}2364\\]</div></li><li><p class=\"facit-rubrik\">Fyra lika stora årsfaktorer: \\(q^4=1{,}2364\\)</p><div class=\"facit-matte\">\\[q=\\sqrt[4]{1{,}2364}\\approx1{,}05448\\]</div></li><li><p class=\"facit-rubrik\">Från faktor till procent</p><div class=\"facit-matte\">\\[1{,}05448-1\\approx5{,}45\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,45 % per år</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hela förändringen som en faktor</p><div class=\"facit-matte\">\\[\\frac{680\\,000}{550\\,000}\\approx1{,}2364\\]</div></li><li><p class=\"facit-rubrik\">Fyra lika stora årsfaktorer: \\(q^4=1{,}2364\\)</p><div class=\"facit-matte\">\\[q=\\sqrt[4]{1{,}2364}\\approx1{,}0545\\]</div></li><li><p class=\"facit-rubrik\">Från faktor till procent</p><div class=\"facit-matte\">\\[1{,}0545-1\\approx5{,}45\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,45 % per år</p></div>",
         "ledtrad": "<p>Hur många gånger större är 680 000 än 550 000? Vilket tal upphöjt till 4 ger det?</p>",
         "niva": "C"
       }
@@ -73521,7 +73521,7 @@ window.BANKMA1 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hyran efter tre år minus dagens hyra</p><div class=\"facit-matte\">\\[8\\,908{,}27-8\\,200=708{,}27\\]</div><p>Det är mer än 3 · 2,8 % · 8 200 = 688,80 kr, eftersom varje höjning räknas på den redan höjda hyran.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 708,27 kr</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Vad blir \\(8200\\cdot1{,}028^3\\)? Vad ska du dra bort?</p>",
+        "ledtrad": "<p>Vad är hyran efter tre höjningar? Vad ska du jämföra den med?</p>",
         "traningsniva": 2,
         "arbetsinsats": 2
       }
@@ -74347,7 +74347,7 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Vad blir \\(1{,}12\\cdot0{,}88\\)? Hur mycket mindre än 1 är det?</p>",
+    "ledtrad": "<p>Vilken förändringsfaktor har höjningen, och vilken har sänkningen? Vad händer med priset totalt?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -77036,7 +77036,7 @@ window.BANKMA1 = [
   "niva": "E",
   "poang": "2/0/0",
   "t": "<p>En hyra ökar med 3,5 % per år. Hur många procent har hyran ökat totalt efter 6 år?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna faktorn för sex år</p><p>Varje höjning räknas på den nya hyran. Därför multipliceras faktorn 1,035 sex gånger.</p><div class=\"facit-matte\">\\[q=1{,}035^6\\approx1{,}2292553\\]</div></li><li><p class=\"facit-rubrik\">Jämför med den ursprungliga hyran</p><div class=\"facit-matte\">\\[(1{,}035^6-1)\\cdot100\\approx22{,}9255\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Hyran har ökat med cirka \\(22{,}9\\,\\%\\).</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna faktorn för sex år</p><p>Varje höjning räknas på den nya hyran. Därför multipliceras faktorn 1,035 sex gånger.</p><div class=\"facit-matte\">\\[q=1{,}035^6\\approx1{,}2293\\]</div></li><li><p class=\"facit-rubrik\">Jämför med den ursprungliga hyran</p><div class=\"facit-matte\">\\[(1{,}035^6-1)\\cdot100\\approx22{,}93\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Hyran har ökat med cirka \\(22{,}9\\,\\%\\).</p></div>",
   "familj": "Upprepad procentuell förändring",
   "geogebra": false,
   "miniräknare": true,
@@ -77358,7 +77358,7 @@ window.BANKMA1 = [
   "niva": "C",
   "poang": "0/2/0",
   "t": "<p>En vara säljs med 65 % rabatt. Med hur många procent måste reapriset höjas för att komma tillbaka till det ordinarie priset?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utgå från ett ordinarie pris på 100 kr</p><p>Efter 65 % rabatt kostar varan 35 kr. För att nå 100 kr behöver priset höjas med 65 kr.</p></li><li><p class=\"facit-rubrik\">Jämför höjningen med reapriset</p><div class=\"facit-matte\">\\[\\frac{65}{35}\\cdot100=\\frac{1300}{7}\\]</div><div class=\"facit-matte\">\\[\\frac{1300}{7}\\approx185{,}7143\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Reapriset måste höjas med cirka \\(186\\,\\%\\).</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utgå från ett ordinarie pris på 100 kr</p><p>Efter 65 % rabatt kostar varan 35 kr. För att nå 100 kr behöver priset höjas med 65 kr.</p></li><li><p class=\"facit-rubrik\">Jämför höjningen med reapriset</p><div class=\"facit-matte\">\\[\\frac{65}{35}\\cdot100=\\frac{1300}{7}\\]</div><div class=\"facit-matte\">\\[\\frac{1300}{7}\\approx185{,}71\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Reapriset måste höjas med cirka \\(186\\,\\%\\).</p></div>",
   "familj": "Procentuell ökning och minskning",
   "geogebra": false,
   "miniräknare": true,
@@ -80742,7 +80742,7 @@ window.BANKMA1 = [
       "procedur"
     ],
     "familjTidigare": "Ränta och ränta på ränta",
-    "ledtrad": "<p>Vad är \\(1{,}02\\cdot1{,}02\\)?</p>",
+    "ledtrad": "<p>Hur många gånger på ett år läggs räntan på 2 % till? Vad blir den totala faktorn?</p>",
     "traningsniva": 3,
     "arbetsinsats": 1,
     "spel": true,
@@ -84271,7 +84271,7 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "procent",
-    "ledtrad": "<p>Vad är \\(1{,}10\\cdot0{,}95\\)? Hur många procent över 1 är det?</p>",
+    "ledtrad": "<p>Vilka två förändringsfaktorer hör till höjningen och sänkningen? Hur slår man ihop dem?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -84576,7 +84576,7 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "procent",
-    "ledtrad": "<p>Vad är \\(1{,}12\\cdot1{,}12\\)? Hur många procent över 1 är det?</p>",
+    "ledtrad": "<p>Vilken förändringsfaktor hör till 12 %? Hur många gånger används den?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -85075,7 +85075,7 @@ window.BANKMA1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Vad blir \\(1{,}10\\cdot1{,}10\\cdot1{,}10\\)? Är det en ökning med 30 %?</p>",
+    "ledtrad": "<p>Vad blir den totala faktorn om ökningen är 10 % varje år i tre år?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -85697,7 +85697,7 @@ window.BANKMA1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "kr",
-    "ledtrad": "<p>Vad är 120 000 delat med 8?</p>",
+    "ledtrad": "<p>Hur många lika stora delar ska lånet betalas i?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -87820,7 +87820,7 @@ window.BANKMA1 = [
       {
         "txt": "\\(\\tan65^\\circ\\)",
         "ratt": false,
-        "kommentar": "Tangens har inte samma komplementvinkelrelation som sinus och cosinus."
+        "kommentar": "\\(\\tan65^\\circ\\) är större än 1, och det kan sinus för en vinkel aldrig vara."
       },
       {
         "txt": "\\(\\sin65^\\circ\\)",
@@ -88903,7 +88903,7 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Vad är \\(9^2+12^2\\)? Vilken sida ger det?</p>",
+    "ledtrad": "<p>Är den tredje sidan en katet eller hypotenusan? Vilken sats hör till en rätvinklig triangel?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -89009,7 +89009,7 @@ window.BANKMA1 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båda kateterna är kända: \\(c^2=7^2+24^2\\)</p><div class=\"facit-matte\">\\[c=\\sqrt{49+576}=\\sqrt{625}=25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25 cm</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Vad är \\(7^2+24^2\\)?</p>",
+        "ledtrad": "<p>Vilken sats gäller mellan kateterna och hypotenusan?</p>",
         "traningsniva": 3,
         "arbetsinsats": 2
       },
@@ -90189,7 +90189,7 @@ window.BANKMA1 = [
       "procedur",
       "begrepp"
     ],
-    "ledtrad": "<p>Vad är \\(-1+6\\)? Vad är \\(4+(-3)\\)?</p>",
+    "ledtrad": "<p>Hur långt åt höger åker skidåkaren? Hur långt nedåt?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -91636,7 +91636,7 @@ window.BANKMA1 = [
       "procedur",
       "begrepp"
     ],
-    "ledtrad": "<p>Vad är \\(1{,}2^2+0{,}5^2\\)? Vad är roten ur det?</p>",
+    "ledtrad": "<p>Vilka två kateter bildar vektorns koordinater? Vilken sida är förflyttningen?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -92473,7 +92473,7 @@ window.BANKMA1 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Slutpunkten är startpunkten plus förflyttningen</p><div class=\"facit-matte\">\\[\\begin{aligned}&B=(5,\\ 1)+(-6,\\ 9)\\\\&=(-1,\\ 10)\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(B=(-1,\\ 10)\\)</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Vad är \\(5+(-6)\\)? Vad är \\(1+9\\)?</p>",
+        "ledtrad": "<p>Vilken vektor går du längs när riktningen är motsatt och längden tre gånger så stor?</p>",
         "traningsniva": 3,
         "arbetsinsats": 2
       },
@@ -92483,7 +92483,7 @@ window.BANKMA1 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vektorns längd: \\(|(x,\\ y)|=\\sqrt{x^2+y^2}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&AB=|(-6,\\ 9)|=\\sqrt{(-6)^2+9^2}\\\\&=\\sqrt{117}=3\\sqrt{13}\\approx10{,}8\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(AB=3\\sqrt{13}\\approx10{,}8\\)</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Vad är \\((-6)^2+9^2\\)?</p>",
+        "ledtrad": "<p>Vilken vektor motsvarar hela sträckan? Hur får man en vektors längd av koordinaterna?</p>",
         "traningsniva": 3,
         "arbetsinsats": 2
       }
@@ -93076,7 +93076,7 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Vad är \\(232^2+60^2\\)? Är roten ur det mer än 240?</p>",
+    "ledtrad": "<p>När garderoben reses är det diagonalen som måste få plats. Vilken triangel ger dess längd?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
@@ -93183,7 +93183,7 @@ window.BANKMA1 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tornet ligger mitt emot 41°: \\(\\tan41^\\circ=\\frac{h}{x}\\)</p><p>Låt \\(h\\) vara tornets höjd och \\(x\\) avståndet i meter från den närmaste punkten till tornet.</p><div class=\"facit-matte\">\\[h=x\\tan41^\\circ\\approx41{,}1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 41,1 m</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Vad är \\(47{,}3\\cdot\\tan41^\\circ\\)?</p>",
+        "ledtrad": "<p>Vilken sida i den lilla triangeln är tornet? Vilken trigonometrisk kvot innehåller den och avståndet?</p>",
         "traningsniva": 4,
         "arbetsinsats": 2
       }
@@ -94793,7 +94793,7 @@ window.BANKMA1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "m",
-    "ledtrad": "<p>Vad är \\(3{,}2^2+2{,}4^2\\)?</p>",
+    "ledtrad": "<p>Vilken sida i triangeln är stegen? Var finns den räta vinkeln?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -95523,7 +95523,7 @@ window.BANKMA1 = [
     "spel": true,
     "alternativ": [
       {
-        "txt": "Elevens lösning är korrekt.",
+        "txt": "Alex uträkning är rätt.",
         "ratt": false,
         "kommentar": "Sinus kräver hypotenusan, men 9 och 12 är båda kateter."
       },
@@ -95540,7 +95540,7 @@ window.BANKMA1 = [
       {
         "txt": "Använd \\(v=\\tan^{-1}\\left(\\dfrac{9}{12}\\right)\\), eftersom båda kända sidorna är kateter.",
         "ratt": true,
-        "kommentar": "De kända sidorna är båda kateter."
+        "kommentar": "Motstående katet delat med närliggande katet är tangens för vinkeln."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -95875,7 +95875,7 @@ window.BANKMA1 = [
       "x-komponent",
       "y-komponent"
     ],
-    "ledtrad": "<p>Vad är \\(4-3+2\\)? Vad är \\(-1+5+2\\)?</p>",
+    "ledtrad": "<p>Hur långt har man gått i sidled totalt? Hur långt uppåt?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -96048,7 +96048,7 @@ window.BANKMA1 = [
       "kort_text",
       "numeriskt"
     ],
-    "ledtrad": "<p>Vad är \\(9^2+12^2\\)? Vad är \\(10^2+11^2\\)?</p>",
+    "ledtrad": "<p>Vilken sats ger en rektangels diagonal? Vilka mått behövs för varje plåt?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -96356,7 +96356,7 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Vad är \\(28^2+21^2\\)?</p>",
+    "ledtrad": "<p>Vilken triangel bildar skolgårdens sidor och den sneda vägen?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -96389,7 +96389,7 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Vad är \\(24^2+7^2\\)? Vilken sida är vajern?</p>",
+    "ledtrad": "<p>Vilka sidor i triangeln är masten och avståndet på marken? Vilken sida är vajern?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -96661,7 +96661,7 @@ window.BANKMA1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "cm",
-    "ledtrad": "<p>Vad är \\(6^2+8^2\\)? Vad är roten ur det?</p>",
+    "ledtrad": "<p>Vilka två sidor är kända? Vilket samband gäller mellan sidorna i en rätvinklig triangel?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -96694,7 +96694,7 @@ window.BANKMA1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "cm",
-    "ledtrad": "<p>Vad är \\(5^2+12^2\\)? Vad är roten ur det?</p>",
+    "ledtrad": "<p>Är den okända sidan längst eller kortast? Hur hänger den ihop med kateterna?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -96728,7 +96728,7 @@ window.BANKMA1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "cm",
-    "ledtrad": "<p>Vad är \\(4^2+7^2\\)? Går roten jämnt ut?</p>",
+    "ledtrad": "<p>Vad säger Pythagoras sats om kateterna och hypotenusan? Går roten jämnt ut här?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -98451,7 +98451,7 @@ window.BANKMA1 = [
       "x-koordinat",
       "y-koordinat"
     ],
-    "ledtrad": "<p>Vad är hälften av \\(-6+0\\)? Vad är hälften av \\(-2+4\\)?</p>",
+    "ledtrad": "<p>Vad ligger mitt emellan ändpunkternas \\(x\\)-koordinater? Gör likadant med \\(y\\)-koordinaterna.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -99001,7 +99001,7 @@ window.BANKMA1 = [
       "x-koordinat",
       "y-koordinat"
     ],
-    "ledtrad": "<p>Vad är \\(2+3\\)? Vad är \\(1+4\\)?</p>",
+    "ledtrad": "<p>Hur många rutor flyttas pjäsen åt höger? Hur många uppåt?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -99262,7 +99262,7 @@ window.BANKMA1 = [
       "x-komponent",
       "y-komponent"
     ],
-    "ledtrad": "<p>Vad är \\(2+4\\)? Vad är \\(3+1\\)?</p>",
+    "ledtrad": "<p>Var hamnar du om du först går \\(\\vec u\\) och sedan \\(\\vec v\\)?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -99304,7 +99304,7 @@ window.BANKMA1 = [
       "x-komponent",
       "y-komponent"
     ],
-    "ledtrad": "<p>Vad är \\(5+(-1)\\)? Vad är \\(-2+6\\)?</p>",
+    "ledtrad": "<p>Vilka koordinater hör ihop när två vektorer adderas?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -100979,7 +100979,7 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Hur många kvadratmeter blir det på 4,5 gånger 2,0?</p>",
+    "ledtrad": "<p>Hur räknar man ut arean av rabatten när längden och bredden är kända?</p>",
     "svarFormat": "heltal",
     "svarEnhet": "m²",
     "traningsniva": 1,
@@ -101095,7 +101095,7 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Vad är medelvärdet av 1,8 och 0,8? Vad ska det multipliceras med?</p>",
+    "ledtrad": "<p>Hur räknar man ut arean av en parallelltrapets? Vilka mått är de parallella sidorna?</p>",
     "svarFormat": "decimalform",
     "svarEnhet": "m²",
     "traningsniva": 3,
@@ -104969,7 +104969,7 @@ window.BANKMA1 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Med återläggning finns 9 kulor vid båda dragen</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(\\text{R, B})=\\frac59\\cdot\\frac49=\\frac{20}{81}\\\\&P(\\text{B, R})=\\frac49\\cdot\\frac59=\\frac{20}{81}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Två ordningar ger händelsen: \\(P=P(\\text{väg 1})+P(\\text{väg 2})\\)</p><div class=\"facit-matte\">\\[\\frac{20}{81}+\\frac{20}{81}=\\frac{40}{81}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{40}{81}\\)</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Vad är \\(\\frac59\\cdot\\frac49\\)? Hur många ordningar ger olika färg?</p>",
+        "ledtrad": "<p>Vad är sannolikheten för först röd och sedan blå när kulan läggs tillbaka? Hur många ordningar ger olika färg?</p>",
         "traningsniva": 4,
         "arbetsinsats": 2
       },
@@ -108641,7 +108641,7 @@ window.BANKMA1 = [
         "etikett": "a",
         "t": "<p>Ett lyckohjul har 25 lika stora fält och ett av dem ger vinst.</p><div class=\"spel-en-del\">Hur stor är sannolikheten att vinna två gånger i rad?</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Oberoende snurr: \\(P(A\\text{ och }B)=P(A)\\cdot P(B)\\)</p><div class=\"facit-matte\">\\[\\frac1{25}\\cdot\\frac1{25}=\\frac1{625}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{1}{625}\\)</p></div>",
-        "ledtrad": "<p>Vad är \\(\\frac1{25}\\) gånger sig självt?</p>",
+        "ledtrad": "<p>Vad är sannolikheten att vinna en gång? Påverkar det första försöket det andra?</p>",
         "niva": "A"
       },
       {
@@ -113859,7 +113859,7 @@ window.BANKMA1 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alla tio låtar kan väljas båda gångerna</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(\\text{S, A})=\\frac4{10}\\cdot\\frac6{10}=\\frac{24}{100}\\\\&P(\\text{A, S})=\\frac6{10}\\cdot\\frac4{10}=\\frac{24}{100}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Två ordningar ger händelsen: \\(P=P(\\text{väg 1})+P(\\text{väg 2})\\)</p><div class=\"facit-matte\">\\[\\frac{24}{100}+\\frac{24}{100}=\\frac{48}{100}=\\frac{12}{25}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{12}{25}\\)</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Vad är \\(0{,}4\\cdot0{,}6\\)? I hur många ordningar kan det hända?</p>",
+        "ledtrad": "<p>Hur stor del av låtarna är svenska? I hur många ordningar kan en svensk och en annan låt komma?</p>",
         "traningsniva": 3,
         "arbetsinsats": 2
       }
@@ -114256,7 +114256,7 @@ window.BANKMA1 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ingen träff: två missar</p><div class=\"facit-matte\">\\[P(\\text{två missar})=0{,}65^2=0{,}4225\\]</div></li><li><p class=\"facit-rubrik\">Minst en: \\(P(\\text{minst en})=1-P(\\text{ingen})\\)</p><div class=\"facit-matte\">\\[1-0{,}4225=0{,}5775\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,5775</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Vad är \\(0{,}65\\cdot0{,}65\\)? Vad betyder det talet här?</p>",
+        "ledtrad": "<p>Vad är motsatsen till minst en träff? Hur stor är sannolikheten att missa ett försök?</p>",
         "traningsniva": 3,
         "arbetsinsats": 2
       },
@@ -114514,7 +114514,7 @@ window.BANKMA1 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera längs vägen: \\(P(A\\text{ och }B)=P(A)\\cdot P(B)\\)</p><div class=\"facit-matte\">\\[\\frac56\\cdot\\frac45=\\frac{20}{30}=\\frac23\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{2}{3}\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Vad är \\(\\frac56\\cdot\\frac45\\) när du förkortar?</p>",
+        "ledtrad": "<p>Hur kombinerar man sannolikheterna när båda ska inträffa och de inte påverkar varandra?</p>",
         "traningsniva": 2,
         "arbetsinsats": 2
       },
@@ -116202,7 +116202,7 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "sannolikhet",
-    "ledtrad": "<p>Vad är \\(0{,}7\\cdot0{,}7\\cdot0{,}7\\)?</p>",
+    "ledtrad": "<p>Hur kombinerar man sannolikheterna när hon ska sätta både det första, det andra och det tredje?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -132594,7 +132594,7 @@ window.BANKMA1 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Yta = antal liter · m² per liter</p><div class=\"facit-matte\">\\[18\\cdot7{,}5=135\\text{ m}^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 135 m²</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Vad är \\(18\\cdot7{,}5\\)?</p>",
+        "ledtrad": "<p>Hur stor yta räcker en liter till? Hur många liter har du?</p>",
         "traningsniva": 3,
         "arbetsinsats": 2
       },
@@ -133226,7 +133226,7 @@ window.BANKMA1 = [
         "etikett": "b",
         "t": "<p>En lyftögla är märkt med brottgränsen 2 500 N. Enligt arbetsplatsens regler får man högst belasta den till 65 % av brottgränsen.</p><p>En last väger 150 kg. Tyngdkraften är \\(F=mg\\), där \\(g=9{,}82\\) N/kg. Är lasten tillåten?</p><span class=\"fig\"><svg width=\"430\" height=\"175\" viewBox=\"0 0 430 175\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Mätare där tillåten last 1625 N markeras av maxlasten 2500 N\"><rect x=\"1\" y=\"1\" width=\"428\" height=\"173\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><rect x=\"62\" y=\"65\" width=\"326\" height=\"38\" rx=\"6\" fill=\"#F3EFEC\" stroke=\"#D9D3CE\"/><rect x=\"62\" y=\"65\" width=\"211.9\" height=\"38\" rx=\"6\" fill=\"#3F7A55\" opacity=\"0.28\"/><line x1=\"273.9\" y1=\"57\" x2=\"273.9\" y2=\"111\" stroke=\"#3F7A55\" stroke-width=\"3.5\"/><line x1=\"388\" y1=\"57\" x2=\"388\" y2=\"111\" stroke=\"#A6432F\" stroke-width=\"3.5\"/><text x=\"273.9\" y=\"48\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14.11\" fill=\"#3F7A55\" font-weight=\"700\">tillåten gräns</text><text x=\"388\" y=\"131\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14.11\" fill=\"#A6432F\" font-weight=\"700\">max 2500 N</text><text x=\"62\" y=\"131\" font-family=\"sans-serif\" font-size=\"14.11\" fill=\"#50494B\">0</text><text x=\"215\" y=\"158\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14.11\" fill=\"#50494B\">65 % av maxlasten</text></svg></span>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tillåten kraft: 65 % av brottgränsen</p><div class=\"facit-matte\">\\[0{,}65\\cdot2\\,500=1\\,625\\text{ N}\\]</div></li><li><p class=\"facit-rubrik\">Lastens tyngd: \\(F=mg\\)</p><div class=\"facit-matte\">\\[150\\cdot9{,}82=1\\,473\\text{ N}\\]</div><p>1 473 N är mindre än 1 625 N, så lasten är tillåten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, 1 473 N är mindre än 1 625 N.</p></div>",
-        "ledtrad": "<p>Vad är \\(150\\cdot9{,}82\\)? Är det mer än regeln tillåter?</p>",
+        "ledtrad": "<p>Hur stor kraft ger lasten? Är den större än regeln tillåter?</p>",
         "niva": "E",
         "poang": "1/0/0"
       },
@@ -134526,7 +134526,7 @@ window.BANKMA1 = [
     "miniräknare": true,
     "t": "<p>Ett snett stag är hypotenusan i en rätvinklig triangel med kateterna 30 cm och 40 cm. Använd \\(c=\\sqrt{a^2+b^2}\\) för att bestämma stagets längd.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pythagoras sats: \\(c=\\sqrt{a^2+b^2}\\)</p><div class=\"facit-matte\">\\[c=\\sqrt{30^2+40^2}=\\sqrt{900+1\\,600}\\]</div><div class=\"facit-matte\">\\[c=\\sqrt{2\\,500}=50\\text{ cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 50 cm</p></div>",
-    "ledtrad": "<p>Vad är \\(30^2+40^2\\)?</p>",
+    "ledtrad": "<p>Vilka värden ska stå i stället för \\(a\\) och \\(b\\) i formeln?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "arbetsinsats": 2,
@@ -134995,7 +134995,7 @@ window.BANKMA1 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Formeln: \\(E=1{,}16\\cdot V\\cdot\\Delta T\\)</p><div class=\"facit-matte\">\\[E=1{,}16\\cdot150\\cdot45=7\\,830\\text{ Wh}\\]</div></li><li><p class=\"facit-rubrik\">1 kWh = 1 000 Wh</p><div class=\"facit-matte\">\\[7\\,830\\text{ Wh}=7{,}83\\text{ kWh}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7,83 kWh</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Vad är \\(1{,}16\\cdot150\\cdot45\\)? Hur många Wh är en kWh?</p>",
+        "ledtrad": "<p>Vilket värde har \\(\\Delta T\\)? Hur många Wh är en kWh?</p>",
         "traningsniva": 2,
         "arbetsinsats": 2
       },
@@ -135113,7 +135113,7 @@ window.BANKMA1 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kortaste benet: båda bitarna så korta som möjligt</p><div class=\"facit-matte\">\\[41{,}8+17{,}9=59{,}7\\text{ cm}\\]</div></li><li><p class=\"facit-rubrik\">Längsta benet: båda bitarna så långa som möjligt</p><div class=\"facit-matte\">\\[42{,}2+18{,}1=60{,}3\\text{ cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Mellan 59,7 cm och 60,3 cm.</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Vad är \\(41{,}8+17{,}9\\)? Vilka två tal ger det längsta benet?</p>",
+        "ledtrad": "<p>Hur kort kan varje bit vara? Hur lång kan den vara?</p>",
         "traningsniva": 3,
         "arbetsinsats": 2,
         "svarsstruktur": "ordnad",
@@ -136471,7 +136471,7 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Vad är 7 gånger 50?</p>",
+    "ledtrad": "<p>Vilka runda tal ligger nära 6,9 och 51?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -139869,7 +139869,7 @@ window.BANKMA1 = [
       "begrepp",
       "procedur"
     ],
-    "ledtrad": "<p>Vad är \\(80\\cdot25\\)? Är det exakta svaret lite större eller lite mindre?</p>",
+    "ledtrad": "<p>Vilka runda tal ligger nära 82 och 24,5? Är det exakta svaret större eller mindre än överslaget?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -141036,7 +141036,7 @@ window.BANKMA1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "m",
-    "ledtrad": "<p>Vad är \\(6{,}5\\cdot200\\)? Vilken enhet har svaret?</p>",
+    "ledtrad": "<p>Hur många centimeter i verkligheten motsvarar 1 cm på ritningen?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -141230,7 +141230,7 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Vad är \\(0{,}5\\cdot0{,}5\\)?</p>",
+    "ledtrad": "<p>Rita en rektangel och halvera båda sidorna. Hur stor del av arean är kvar?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -142367,7 +142367,7 @@ window.BANKMA1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "m",
-    "ledtrad": "<p>Vad är 45 cm gånger 20? Hur många meter är det?</p>",
+    "ledtrad": "<p>Hur många gånger längre än modellen är båten? Hur många meter blir det?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -143228,7 +143228,7 @@ window.BANKMA1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "kr",
-    "ledtrad": "<p>Vad får var och en om 6 000 kr delas på 10 personer?</p>",
+    "ledtrad": "<p>Vilka runda tal ligger nära 6 070 och 11?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -146035,7 +146035,7 @@ window.BANKMA1 = [
     "miniräknare": false,
     "geogebra": false,
     "självrättning": true,
-    "ledtrad": "<p>Hur mycket är 3 600 kg delat med 6?</p>",
+    "ledtrad": "<p>Hur räknar man ut en sjättedel av brottlasten?</p>",
     "spel": true,
     "traningsniva": 3,
     "arbetsinsats": 2,
@@ -150965,7 +150965,7 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Vad är 20 kWh gånger 2 kr? Hur många dagar är ett år?</p>",
+    "ledtrad": "<p>Vilka runda tal ligger nära 18 och 1,95? Hur många dagar är ett år?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
@@ -153561,7 +153561,7 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Vad är \\(0{,}125\\cdot67\\)? Vilken siffra står på andra decimalplatsen?</p>",
+    "ledtrad": "<p>Hur många milligram går det på varje kilogram? Vilken siffra avgör avrundningen till tiondelar?</p>",
     "svarFormat": "decimalform",
     "svarEnhet": "mg",
     "traningsniva": 2,
@@ -163340,7 +163340,7 @@ window.BANKMA1 = [
   "självrättning": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Vad är \\(1{,}2^2+1{,}6^2\\)? Vilken sida är avståndet mellan märkena?</p>",
+  "ledtrad": "<p>Väggarna möts i en rät vinkel. Vilken sida i triangeln är avståndet mellan märkena?</p>",
   "svarstyp": "numeriskt",
   "rättSvar": 2.0,
   "tolerans": 0.005,
@@ -167933,7 +167933,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Vad är \\(25\\cdot10\\)? Hur djup är bassängen?</p>",
+    "ledtrad": "<p>Vilken form har bassängen? Vilka tre mått bestämmer volymen?</p>",
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 375,
@@ -170884,7 +170884,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "traningsniva": 3,
     "arbetsinsats": 2,
-    "ledtrad": "<p>Vad blir \\(1{,}12\\cdot1{,}04\\)? Vilket tal gånger sig självt ger det?</p>",
+    "ledtrad": "<p>Vad är den totala förändringsfaktorn för båda åren? Vilken årlig faktor ger samma resultat om den används två gånger?</p>",
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 7.925900505856331,
@@ -171040,7 +171040,7 @@ window.BANKMA1 = [
     "poang": "0/1/0",
     "t": "<p>Lönerna i ett yrke ökade från 26 000 kr till 31 000 kr per månad på sex år.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"230\" height=\"250\" viewBox=\"0 0 230 250\" role=\"img\" aria-label=\"Stapeldiagram: lönen var 26 000 kr år 2018 och 31 000 kr år 2024.\"><title>Stapeldiagram: lönen var 26 000 kr år 2018 och 31 000 kr år 2024.</title><rect x=\"1\" y=\"1\" width=\"228\" height=\"248\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"60.0\" y1=\"210.0\" x2=\"210.0\" y2=\"210.0\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><line x1=\"60.0\" y1=\"210.0\" x2=\"60.0\" y2=\"30.0\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><text x=\"56.0\" y=\"24.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"start\" fill=\"#5b6773\">lön (kr/mån)</text><rect x=\"85\" y=\"86.0\" width=\"40\" height=\"124.0\" rx=\"3\" fill=\"#2f6fca\" opacity=\"0.85\"/><text x=\"105.0\" y=\"228.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">2018</text><rect x=\"77.6\" y=\"66.0\" width=\"54.8\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"105.0\" y=\"78.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">26 000</text><rect x=\"155\" y=\"62.2\" width=\"40\" height=\"147.8\" rx=\"3\" fill=\"#2f6fca\" opacity=\"0.85\"/><text x=\"175.0\" y=\"228.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">2024</text><rect x=\"147.6\" y=\"42.2\" width=\"54.8\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"175.0\" y=\"54.2\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">31 000</text></svg></span><p>Hur stor var den genomsnittliga årliga ökningen?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av diagrammet</p><p>26 000 kr år 2018 och 31 000 kr år 2024. Det är sex år.</p></li><li><p class=\"facit-rubrik\">Sex år: \\(q^6=\\frac{31\\,000}{26\\,000}\\approx1{,}19231\\)</p><div class=\"facit-matte\">\\[q=\\sqrt[6]{1{,}19231}\\approx1{,}0298\\]</div></li><li><p class=\"facit-rubrik\">Ökningen per år</p><div class=\"facit-matte\">\\[1{,}0298-1\\approx3{,}0\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 3,0 % per år</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av diagrammet</p><p>26 000 kr år 2018 och 31 000 kr år 2024. Det är sex år.</p></li><li><p class=\"facit-rubrik\">Sex år: \\(q^6=\\frac{31\\,000}{26\\,000}\\approx1{,}1923\\)</p><div class=\"facit-matte\">\\[q=\\sqrt[6]{1{,}1923}\\approx1{,}0298\\]</div></li><li><p class=\"facit-rubrik\">Ökningen per år</p><div class=\"facit-matte\">\\[1{,}0298-1\\approx3{,}0\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 3,0 % per år</p></div>",
     "familj": "Beräkna genomsnittlig procentuell förändring",
     "formaga": [
       "procedur"
@@ -173501,7 +173501,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Vad är \\(1{,}30\\cdot0{,}70\\)?</p>",
+    "ledtrad": "<p>Vilken förändringsfaktor hör till varje år? Hur slår man ihop dem?</p>",
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 0.91,
@@ -175330,7 +175330,7 @@ window.BANKMA1 = [
       {
         "txt": "C",
         "ratt": false,
-        "kommentar": "C skär \\(y\\)-axeln \\(i-3\\)."
+        "kommentar": "C skär \\(y\\)-axeln i −3."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -178057,7 +178057,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Vad blir \\(1{,}8\\cdot(-10)\\)? Vad ska du sedan lägga till?</p>",
+    "ledtrad": "<p>Vilket värde har \\(C\\)? Vad händer med tecknet när du multiplicerar?</p>",
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 14,
@@ -178931,7 +178931,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Vad är \\(-2+5\\)? Vad är \\(-1+4\\)?</p>",
+    "ledtrad": "<p>Hur långt åt höger och hur långt uppåt ligger karusellen från entrén?</p>",
     "svarstyp": "flera_delar",
     "rättSvar": [
       3,
@@ -179186,7 +179186,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "traningsniva": 3,
     "arbetsinsats": 2,
-    "ledtrad": "<p>Vad är \\(4+2\\)? Vad är \\(-2+5\\)?</p>",
+    "ledtrad": "<p>Vilka två vektorer tar dig från A till C, via B?</p>",
     "svarstyp": "flera_delar",
     "rättSvar": [
       6,
@@ -183737,7 +183737,7 @@ window.BANKMA1 = [
     ],
     "traningsniva": 3,
     "arbetsinsats": 2,
-    "ledtrad": "<p>Vad är \\(-2+7\\)? Vad är \\(5+(-3)\\)?</p>",
+    "ledtrad": "<p>Var hamnar du om du startar i A och följer vektorn?</p>",
     "svarstyp": "flera_delar",
     "rättSvar": [
       5,
@@ -204719,7 +204719,7 @@ window.BANKMA1 = [
         "etikett": "a",
         "t": "<p>Elkostnaden \\(K\\) (kr) för en värmepump under en månad ges av \\(K=1{,}5E+49\\), där \\(E\\) är förbrukningen i kWh.</p><p>Beräkna kostnaden vid 300 kWh.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(E=300\\)</p><div class=\"facit-matte\">\\[K=1{,}5\\cdot 300+49\\]</div></li><li><p class=\"facit-rubrik\">\\(1{,}5\\cdot 300=450\\)</p><div class=\"facit-matte\">\\[K=450+49=499\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 499 kr</p></div>",
-        "ledtrad": "<p>Vad är \\(1{,}5\\cdot300\\)? Vad är den fasta delen?</p>",
+        "ledtrad": "<p>Vilket värde har \\(E\\)? Vilken del av kostnaden är fast?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
@@ -204801,7 +204801,7 @@ window.BANKMA1 = [
         "etikett": "b",
         "t": "<p>Ett VVS-företag tar 500 kr i startavgift och 700 kr per arbetstimme.</p><p>Beräkna kostnaden för 3,5 timmar.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(t=3{,}5\\)</p><div class=\"facit-matte\">\\[K=500+700\\cdot 3{,}5\\]</div></li><li><p class=\"facit-rubrik\">\\(700\\cdot 3{,}5=2450\\)</p><div class=\"facit-matte\">\\[K=500+2450=2950\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 950 kr</p></div>",
-        "ledtrad": "<p>Vad är \\(700\\cdot3{,}5\\)? Vad ska du lägga till?</p>",
+        "ledtrad": "<p>Vad står \\(t\\) för? Vilken del av kostnaden beror inte på tiden?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
@@ -204965,7 +204965,7 @@ window.BANKMA1 = [
         "etikett": "b",
         "t": "<p>Till en golvvärmeslinga går det åt 6 m rör per m² golvyta plus 8 m anslutningsrör.</p><p>Beräkna rörlängden för 20 m².</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(A=20\\)</p><div class=\"facit-matte\">\\[L=6\\cdot 20+8=128\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 128 m</p></div>",
-        "ledtrad": "<p>Vad är \\(6\\cdot20\\)? Vad tillkommer?</p>",
+        "ledtrad": "<p>Hur mycket rör går åt till ytan? Vad tillkommer?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
@@ -210274,7 +210274,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>En funktion beskrivs med formeln \\(y=4x-8\\). Bestäm följande värden utan att rita grafen.</p><p>a) Vilket är \\(y\\)-värdet där grafen skär \\(y\\)-axeln?</p><p>b) Vilket är \\(x\\)-värdet där grafen skär \\(x\\)-axeln?</p>",
+    "t": "<p>En funktion beskrivs med formeln \\(y=4x-8\\). Räkna med formeln, utan att rita grafen.</p><p>a) Vilket är \\(y\\)-värdet där grafen skär \\(y\\)-axeln?</p><p>b) Vilket är \\(x\\)-värdet där grafen skär \\(x\\)-axeln?</p>",
     "ledtrad": "<p><strong>a)</strong> På \\(y\\)-axeln är \\(x=0\\). Vad blir \\(4\\cdot0-8\\)?</p><p><strong>b)</strong> På \\(x\\)-axeln är \\(y=0\\). När är \\(4x-8=0\\)?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(x=0\\)</p><div class=\"facit-matte\">\\[y=4\\cdot 0-8=-8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=-8\\). Skärningspunkten är \\((0,-8)\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(y=0\\)</p><p>\\(4x-8=0\\) ger \\(4x=8\\). Därför är \\(x=2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=2\\). Skärningspunkten är \\((2,0)\\).</p></div></div></div>",
     "svarstyp": "flera_delar",
@@ -210296,11 +210296,11 @@ window.BANKMA1 = [
       "numeriskt"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>En funktion beskrivs med formeln \\(y=4x-8\\). Bestäm följande värden utan att rita grafen.</p>",
+    "spelIntro": "<p>En funktion beskrivs med formeln \\(y=4x-8\\). Räkna med formeln, utan att rita grafen.</p>",
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>En funktion beskrivs med formeln \\(y=4x-8\\). Bestäm följande värden utan att rita grafen.</p><p>Vilket är \\(y\\)-värdet där grafen skär \\(y\\)-axeln?</p>",
+        "t": "<p>En funktion beskrivs med formeln \\(y=4x-8\\). Räkna med formeln, utan att rita grafen.</p><p>Vilket är \\(y\\)-värdet där grafen skär \\(y\\)-axeln?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(x=0\\)</p><div class=\"facit-matte\">\\[y=4\\cdot 0-8=-8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=-8\\). Skärningspunkten är \\((0,-8)\\).</p></div>",
         "ledtrad": "<p>På \\(y\\)-axeln är \\(x=0\\). Vad blir \\(4\\cdot0-8\\)?</p>",
         "traningsniva": 3,
@@ -210312,7 +210312,7 @@ window.BANKMA1 = [
       },
       {
         "etikett": "b",
-        "t": "<p>En funktion beskrivs med formeln \\(y=4x-8\\). Bestäm följande värden utan att rita grafen.</p><p>Vilket är \\(x\\)-värdet där grafen skär \\(x\\)-axeln?</p>",
+        "t": "<p>En funktion beskrivs med formeln \\(y=4x-8\\). Räkna med formeln, utan att rita grafen.</p><p>Vilket är \\(x\\)-värdet där grafen skär \\(x\\)-axeln?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(y=0\\)</p><p>\\(4x-8=0\\) ger \\(4x=8\\). Därför är \\(x=2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=2\\). Skärningspunkten är \\((2,0)\\).</p></div>",
         "ledtrad": "<p>På \\(x\\)-axeln är \\(y=0\\). När är \\(4x-8=0\\)?</p>",
         "traningsniva": 3,
@@ -212365,7 +212365,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>Beräkna de båda värdena med hjälp av formeln \\(y=-2x-6\\).</p><p>a) Vilket är \\(y\\)-värdet där grafen skär \\(y\\)-axeln?</p><p>b) Vilket är \\(x\\)-värdet där grafen skär \\(x\\)-axeln?</p>",
+    "t": "<p>Räkna med hjälp av formeln \\(y=-2x-6\\).</p><p>a) Vilket är \\(y\\)-värdet där grafen skär \\(y\\)-axeln?</p><p>b) Vilket är \\(x\\)-värdet där grafen skär \\(x\\)-axeln?</p>",
     "ledtrad": "<p><strong>a)</strong> Sätt in \\(x=0\\) i \\(-2x-6\\).</p><p><strong>b)</strong> Vilket \\(x\\) gör att \\(-2x-6\\) blir 0?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(x=0\\)</p><div class=\"facit-matte\">\\[y=-2\\cdot 0-6=-6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=-6\\). Skärningspunkten är \\((0,-6)\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(y=0\\)</p><p>\\(-2x-6=0\\) ger \\(-2x=6\\). Därför är \\(x=-3\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-3\\). Skärningspunkten är \\((-3,0)\\).</p></div></div></div>",
     "svarstyp": "flera_delar",
@@ -212387,11 +212387,11 @@ window.BANKMA1 = [
       "numeriskt"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Beräkna de båda värdena med hjälp av formeln \\(y=-2x-6\\).</p>",
+    "spelIntro": "<p>Räkna med hjälp av formeln \\(y=-2x-6\\).</p>",
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>Beräkna de båda värdena med hjälp av formeln \\(y=-2x-6\\).</p><p>Vilket är \\(y\\)-värdet där grafen skär \\(y\\)-axeln?</p>",
+        "t": "<p>Räkna med hjälp av formeln \\(y=-2x-6\\).</p><p>Vilket är \\(y\\)-värdet där grafen skär \\(y\\)-axeln?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(x=0\\)</p><div class=\"facit-matte\">\\[y=-2\\cdot 0-6=-6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=-6\\). Skärningspunkten är \\((0,-6)\\).</p></div>",
         "ledtrad": "<p>Vilket värde har \\(x\\) på \\(y\\)-axeln? Vad blir termen \\(-2x\\) då?</p>",
         "traningsniva": 3,
@@ -212403,7 +212403,7 @@ window.BANKMA1 = [
       },
       {
         "etikett": "b",
-        "t": "<p>Beräkna de båda värdena med hjälp av formeln \\(y=-2x-6\\).</p><p>Vilket är \\(x\\)-värdet där grafen skär \\(x\\)-axeln?</p>",
+        "t": "<p>Räkna med hjälp av formeln \\(y=-2x-6\\).</p><p>Vilket är \\(x\\)-värdet där grafen skär \\(x\\)-axeln?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(y=0\\)</p><p>\\(-2x-6=0\\) ger \\(-2x=6\\). Därför är \\(x=-3\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-3\\). Skärningspunkten är \\((-3,0)\\).</p></div>",
         "ledtrad": "<p>Vilket \\(x\\) gör att \\(-2x-6\\) blir 0?</p>",
         "traningsniva": 3,

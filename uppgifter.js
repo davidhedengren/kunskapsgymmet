@@ -77383,7 +77383,7 @@ window.BANK = [
       {
         "txt": "Avdunstning sker vid ytan, medan kokning sker i hela vätskan vid kokpunkten.",
         "ratt": true,
-        "kommentar": "Vid kokning bildas ångbubblor i vätskan. Avdunstning sker från ytan."
+        "kommentar": "En vattenpöl torkar långt under kokpunkten, eftersom molekyler lämnar ytan. Vid kokpunkten bildas bubblor med ånga också nere i vätskan."
       },
       {
         "txt": "Avdunstning minskar massan, medan kokning bara höjer vätskans temperatur.",
@@ -82096,7 +82096,7 @@ window.BANK = [
       {
         "txt": "Inre resistans påverkar inte polspänningen.",
         "ratt": false,
-        "kommentar": "Den ger spänningsfallet Ir."
+        "kommentar": "När det går ström blir det ett spänningsfall över den inre resistansen. Därför sjunker polspänningen."
       }
     ],
     "traningsniva": 1,
@@ -87062,7 +87062,7 @@ window.BANK = [
       {
         "txt": "Den byter alltid tecken.",
         "ratt": false,
-        "kommentar": "Det följer inte av batterimodellen."
+        "kommentar": "Spänningsfallet inne i batteriet ökar, så polspänningen sjunker. Den byter inte tecken för det."
       }
     ],
     "traningsniva": 2,
@@ -88554,7 +88554,7 @@ window.BANK = [
       {
         "txt": "Den blir fyra gånger större.",
         "ratt": false,
-        "kommentar": "Det är motsatt förändring."
+        "kommentar": "Kraften minskar när avståndet ökar. Den delas med 4 i stället för att multipliceras med 4."
       }
     ],
     "traningsniva": 1,
@@ -96861,7 +96861,7 @@ window.BANK = [
       {
         "txt": "A·s⁻¹",
         "ratt": false,
-        "kommentar": "Detta är inte enheten volt."
+        "kommentar": "A·s⁻¹ anger hur snabbt en ström ändras. Spänning är energi per laddning."
       }
     ],
     "traningsniva": 1,
@@ -104970,7 +104970,7 @@ window.BANK = [
       {
         "txt": "gray (Gy)",
         "ratt": true,
-        "kommentar": "Gray är enheten för absorberad dos."
+        "kommentar": "1 Gy betyder att 1 J strålningsenergi har absorberats per kilogram."
       },
       {
         "txt": "sievert (Sv)",
@@ -106159,7 +106159,7 @@ window.BANK = [
       {
         "txt": "De får alltid exakt samma ekvivalenta dos.",
         "ratt": false,
-        "kommentar": "Viktfaktorerna är olika."
+        "kommentar": "Den absorberade dosen multipliceras med viktfaktorn, och den är olika för gamma och alfa."
       },
       {
         "txt": "Det beror bara på vävnadens massa.",
@@ -106201,7 +106201,7 @@ window.BANK = [
       {
         "txt": "sievert (Sv)",
         "ratt": true,
-        "kommentar": "Sievert är enheten för ekvivalent dos."
+        "kommentar": "Dosen i sievert är den absorberade dosen i gray multiplicerad med strålningens viktfaktor."
       },
       {
         "txt": "gray (Gy)",
@@ -109016,17 +109016,17 @@ window.BANK = [
       {
         "txt": "En proton eller neutron i kärnan.",
         "ratt": true,
-        "kommentar": "Båda är nukleoner."
+        "kommentar": "Antalet nukleoner i en kärna är kärnans masstal."
       },
       {
         "txt": "En elektron i atomens elektronskal.",
         "ratt": false,
-        "kommentar": "Elektroner är inte nukleoner."
+        "kommentar": "Nukleonerna är kärnans partiklar. Elektronerna finns utanför kärnan."
       },
       {
         "txt": "En foton som lämnar kärnan.",
         "ratt": false,
-        "kommentar": "En foton är inte en nukleon."
+        "kommentar": "En foton är strålning. Kärnan är inte uppbyggd av fotoner."
       },
       {
         "txt": "En hel atom.",
@@ -110006,7 +110006,7 @@ window.BANK = [
       {
         "txt": "Efter en halveringstid återstår hälften av de radioaktiva kärnorna.",
         "ratt": true,
-        "kommentar": "Det är definitionen."
+        "kommentar": "Efter ännu en halveringstid återstår en fjärdedel."
       },
       {
         "txt": "Efter en halveringstid har alla kärnor sönderfallit.",
@@ -111178,7 +111178,7 @@ window.BANK = [
       {
         "txt": "Bq mäter aktivitet och Gy mäter absorberad dos.",
         "ratt": true,
-        "kommentar": "Det skiljer källa från absorberad energi."
+        "kommentar": "Bq beskriver källan. Gy beskriver hur mycket energi som tas upp per kilogram."
       },
       {
         "txt": "Bq och Gy är två namn på samma storhet.",
@@ -111188,7 +111188,7 @@ window.BANK = [
       {
         "txt": "Bq mäter energi och Gy mäter tid.",
         "ratt": false,
-        "kommentar": "Ingen av beskrivningarna stämmer."
+        "kommentar": "Bq är antalet sönderfall per sekund. Gy är absorberad energi per kilogram."
       },
       {
         "txt": "Gy mäter antal sönderfall per sekund.",
@@ -129149,7 +129149,7 @@ window.BANK = [
       {
         "txt": "Kondensation",
         "ratt": true,
-        "kommentar": "När vattenånga blir vatten kondenserar den."
+        "kommentar": "Det händer till exempel när imma bildas på ett kallt fönster."
       },
       {
         "txt": "Sublimering",
@@ -129189,7 +129189,7 @@ window.BANK = [
       {
         "txt": "Frysning",
         "ratt": true,
-        "kommentar": "Vatten som blir is fryser."
+        "kommentar": "Vatten fryser vid 0 °C. Då avger det energi till omgivningen."
       },
       {
         "txt": "Förångning",
@@ -141916,7 +141916,7 @@ window.BANK = [
     "typ": "bestämma acceleration hastighet eller tid vid konstant acceleration, ur text eller tabell",
     "poang": "(0/2/0)",
     "t": "<p>En sprinter startar från stillastående. Accelerationen är 2,3 m/s² under \\(t_1\\) sekunder och därefter 1,8 m/s² under \\(t_2\\) sekunder. Hela accelerationen varar 5,0 s och slutfarten är 10,2 m/s.</p><ol type=\"a\"><li>Bestäm \\(t_1\\).</li><li>Bestäm \\(t_2\\).</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tid och fartökning ger två ekvationer, Hastighetsformeln: \\(v=v_0+at\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&t_1+t_2=5{,}0\\\\&2{,}3t_1+1{,}8t_2=10{,}2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(t_2=5{,}0-t_1\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&2{,}3t_1+1{,}8(5{,}0-t_1)=10{,}2\\\\&\\Rightarrow\\  0{,}5t_1=1{,}2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(t_1\\)</p><div class=\"facit-matte\">\\[t_1=\\frac{1{,}2}{0{,}5}=2{,}4\\ \\mathrm s\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,4 s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tid och fartökning ger två ekvationer, Hastighetsformeln: \\(v=v_0+at\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&t_1+t_2=5{,}0\\\\&2{,}3t_1+1{,}8t_2=10{,}2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(t_1=5{,}0-t_2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&2{,}3(5{,}0-t_2)+1{,}8t_2=10{,}2\\\\&\\Rightarrow\\  0{,}5t_2=1{,}3\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(t_2\\)</p><div class=\"facit-matte\">\\[t_2=\\frac{1{,}3}{0{,}5}=2{,}6\\ \\mathrm s\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,6 s.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hastighetsformeln för de två delarna: \\(v=v_0+at\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&t_1+t_2=5{,}0\\\\&2{,}3t_1+1{,}8t_2=10{,}2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(t_2=5{,}0-t_1\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&2{,}3t_1+1{,}8(5{,}0-t_1)=10{,}2\\\\&\\Rightarrow\\  0{,}5t_1=1{,}2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(t_1\\)</p><div class=\"facit-matte\">\\[t_1=\\frac{1{,}2}{0{,}5}=2{,}4\\ \\mathrm s\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,4 s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hastighetsformeln för de två delarna: \\(v=v_0+at\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&t_1+t_2=5{,}0\\\\&2{,}3t_1+1{,}8t_2=10{,}2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(t_1=5{,}0-t_2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&2{,}3(5{,}0-t_2)+1{,}8t_2=10{,}2\\\\&\\Rightarrow\\  0{,}5t_2=1{,}3\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(t_2\\)</p><div class=\"facit-matte\">\\[t_2=\\frac{1{,}3}{0{,}5}=2{,}6\\ \\mathrm s\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,6 s.</p></div></div></div>",
     "familj": "Hastighet och tid vid konstant acceleration",
     "formaga": [
       "problemlösning",
@@ -141959,7 +141959,7 @@ window.BANK = [
         "etikett": "a",
         "fraga": "Bestäm \\(t_1\\).",
         "t": "<p>En sprinter startar från stillastående. Accelerationen är 2,3 m/s² under \\(t_1\\) sekunder och därefter 1,8 m/s² under \\(t_2\\) sekunder. Hela accelerationen varar 5,0 s och slutfarten är 10,2 m/s.</p><p>Bestäm \\(t_1\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tid och fartökning ger två ekvationer, Hastighetsformeln: \\(v=v_0+at\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&t_1+t_2=5{,}0\\\\&2{,}3t_1+1{,}8t_2=10{,}2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(t_2=5{,}0-t_1\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&2{,}3t_1+1{,}8(5{,}0-t_1)=10{,}2\\\\&\\Rightarrow\\  0{,}5t_1=1{,}2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(t_1\\)</p><div class=\"facit-matte\">\\[t_1=\\frac{1{,}2}{0{,}5}=2{,}4\\ \\mathrm s\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,4 s.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hastighetsformeln för de två delarna: \\(v=v_0+at\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&t_1+t_2=5{,}0\\\\&2{,}3t_1+1{,}8t_2=10{,}2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(t_2=5{,}0-t_1\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&2{,}3t_1+1{,}8(5{,}0-t_1)=10{,}2\\\\&\\Rightarrow\\  0{,}5t_1=1{,}2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(t_1\\)</p><div class=\"facit-matte\">\\[t_1=\\frac{1{,}2}{0{,}5}=2{,}4\\ \\mathrm s\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,4 s.</p></div>",
         "ledtrad": "<p>Hur lång är \\(t_2\\) uttryckt i \\(t_1\\)? Vad ska de två fartökningarna bli tillsammans?</p>",
         "niva": "C",
         "traningsniva": 3,
@@ -141970,7 +141970,7 @@ window.BANK = [
         "etikett": "b",
         "fraga": "Bestäm \\(t_2\\).",
         "t": "<p>En sprinter startar från stillastående. Accelerationen är 2,3 m/s² under \\(t_1\\) sekunder och därefter 1,8 m/s² under \\(t_2\\) sekunder. Hela accelerationen varar 5,0 s och slutfarten är 10,2 m/s.</p><p>Bestäm \\(t_2\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tid och fartökning ger två ekvationer, Hastighetsformeln: \\(v=v_0+at\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&t_1+t_2=5{,}0\\\\&2{,}3t_1+1{,}8t_2=10{,}2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(t_1=5{,}0-t_2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&2{,}3(5{,}0-t_2)+1{,}8t_2=10{,}2\\\\&\\Rightarrow\\  0{,}5t_2=1{,}3\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(t_2\\)</p><div class=\"facit-matte\">\\[t_2=\\frac{1{,}3}{0{,}5}=2{,}6\\ \\mathrm s\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,6 s.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hastighetsformeln för de två delarna: \\(v=v_0+at\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&t_1+t_2=5{,}0\\\\&2{,}3t_1+1{,}8t_2=10{,}2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(t_1=5{,}0-t_2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&2{,}3(5{,}0-t_2)+1{,}8t_2=10{,}2\\\\&\\Rightarrow\\  0{,}5t_2=1{,}3\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(t_2\\)</p><div class=\"facit-matte\">\\[t_2=\\frac{1{,}3}{0{,}5}=2{,}6\\ \\mathrm s\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,6 s.</p></div>",
         "ledtrad": "<p>Hur stor vore slutfarten med bara 2,3 m/s² i 5,0 s? Hur mycket lägre är den?</p>",
         "niva": "C",
         "traningsniva": 3,
@@ -159677,8 +159677,8 @@ window.BANK = [
     "niva": "C",
     "typ": "friktionstal ur fart på plan",
     "poang": "(1/2/0)",
-    "t": "<p>Bortse från luftmotståndet.</p><ol type=\"a\"><li>En låda med massan 0,60 kg glider 15 m nedför ett plan som lutar 25°. Farten minskar från 8,0 m/s till 7,0 m/s. Hur mycket mekanisk energi omvandlas till andra energiformer?</li><li>En låda med massan 0,60 kg glider 15 m nedför ett plan som lutar 25°. Friktionen omvandlar 41,9 J mekanisk energi till andra energiformer. Hur stort är friktionstalet?</li><li>Ett föremål släpps och glider 10 m nedför ett plan. Planet lutar vinkeln \\(\\alpha\\), där \\(\\tan\\alpha=\\dfrac{4}{3}\\). Efter 10 m är farten 7,0 m/s. Hur stort är friktionstalet?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energiprincipen med förluster: \\(E_{\\text{start}}=E_{\\text{slut}}+E_{\\text{förlust}}\\)</p><div class=\"facit-matte\">\\[E_{\\text{förlust}}=\\Delta E_p-\\Delta E_k\\]</div><div class=\"facit-matte\">\\[mgs\\sin25^\\circ=0{,}60\\cdot9{,}82\\cdot15\\sin25^\\circ\\approx37{,}35\\ \\mathrm J\\]</div><div class=\"facit-matte\">\\[\\frac{0{,}60(8{,}0^2-7{,}0^2)}{2}=4{,}5\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Summera förlusterna</p><div class=\"facit-matte\">\\[E=37{,}35+4{,}5\\approx41{,}9\\ \\mathrm J\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 41,9 J.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Friktion på lutande plan: \\(f=\\mu mg\\cos\\alpha\\), förlusten är \\(f\\cdot s\\)</p><div class=\"facit-matte\">\\[\\mu=\\frac{41{,}9}{0{,}60\\cdot9{,}82\\cos25^\\circ\\cdot15}\\approx0{,}523\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,523.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelns sinus och cosinus: \\(\\tan\\alpha=\\dfrac43\\Rightarrow\\sin\\alpha=0{,}8,\\ \\cos\\alpha=0{,}6\\)</p></li><li><p class=\"facit-rubrik\">Energiprincipen med friktion: \\(\\dfrac{v^2}{2}=gs(\\sin\\alpha-\\mu\\cos\\alpha)\\)</p><div class=\"facit-matte\">\\[\\mu=\\frac{0{,}8-\\dfrac{7{,}0^2}{2\\cdot9{,}82\\cdot10}}{0{,}6}\\approx0{,}918\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,918.</p></div></div></div>",
+    "t": "<p>Bortse från luftmotståndet.</p><ol type=\"a\"><li>En låda med massan 0,60 kg glider 15 m nedför ett plan som lutar 25°. Farten minskar från 8,0 m/s till 7,0 m/s. Hur mycket mekanisk energi omvandlas till andra energiformer?</li><li>En låda med massan 0,60 kg glider 15 m nedför ett plan som lutar 25°. Friktionen omvandlar 41,9 J mekanisk energi till andra energiformer. Hur stort är friktionstalet?</li><li>Ett föremål släpps och glider 10 m nedför ett plan. Planet lutar vinkeln \\(\\alpha\\), där \\(\\tan\\alpha=\\dfrac{3}{4}\\). Efter 10 m är farten 8,0 m/s. Hur stort är friktionstalet?</li></ol>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energiprincipen med förluster: \\(E_{\\text{start}}=E_{\\text{slut}}+E_{\\text{förlust}}\\)</p><div class=\"facit-matte\">\\[E_{\\text{förlust}}=\\Delta E_p-\\Delta E_k\\]</div><div class=\"facit-matte\">\\[mgs\\sin25^\\circ=0{,}60\\cdot9{,}82\\cdot15\\sin25^\\circ\\approx37{,}35\\ \\mathrm J\\]</div><div class=\"facit-matte\">\\[\\frac{0{,}60(8{,}0^2-7{,}0^2)}{2}=4{,}5\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Summera förlusterna</p><div class=\"facit-matte\">\\[E=37{,}35+4{,}5\\approx41{,}9\\ \\mathrm J\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 41,9 J.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Friktion på lutande plan: \\(f=\\mu mg\\cos\\alpha\\), förlusten är \\(f\\cdot s\\)</p><div class=\"facit-matte\">\\[\\mu=\\frac{41{,}9}{0{,}60\\cdot9{,}82\\cos25^\\circ\\cdot15}\\approx0{,}523\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,523.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelns sinus och cosinus: \\(\\tan\\alpha=\\dfrac34\\Rightarrow\\sin\\alpha=0{,}6,\\ \\cos\\alpha=0{,}8\\)</p></li><li><p class=\"facit-rubrik\">Energiprincipen med friktion: \\(\\dfrac{v^2}{2}=gs(\\sin\\alpha-\\mu\\cos\\alpha)\\)</p><div class=\"facit-matte\">\\[\\mu=\\frac{0{,}6-\\dfrac{8{,}0^2}{2\\cdot9{,}82\\cdot10}}{0{,}8}\\approx0{,}343\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,343.</p></div></div></div>",
     "id": "5.542",
     "miniräknare": true,
     "geogebra": false,
@@ -159687,7 +159687,7 @@ window.BANK = [
     "rättSvar": [
       41.85100197264302,
       0.5230995112528671,
-      0.9175152749490836
+      0.34266802443991845
     ],
     "tolerans": [
       0.05,
@@ -159741,10 +159741,10 @@ window.BANK = [
       },
       {
         "etikett": "c",
-        "fraga": "Ett föremål släpps och glider 10 m nedför ett plan. Planet lutar vinkeln \\(\\alpha\\), där \\(\\tan\\alpha=\\dfrac{4}{3}\\). Efter 10 m är farten 7,0 m/s. Hur stort är friktionstalet?",
-        "t": "<p>Bortse från luftmotståndet.</p><p>Ett föremål släpps och glider 10 m nedför ett plan. Planet lutar vinkeln \\(\\alpha\\), där \\(\\tan\\alpha=\\dfrac{4}{3}\\). Efter 10 m är farten 7,0 m/s. Hur stort är friktionstalet?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelns sinus och cosinus: \\(\\tan\\alpha=\\dfrac43\\Rightarrow\\sin\\alpha=0{,}8,\\ \\cos\\alpha=0{,}6\\)</p></li><li><p class=\"facit-rubrik\">Energiprincipen med friktion: \\(\\dfrac{v^2}{2}=gs(\\sin\\alpha-\\mu\\cos\\alpha)\\)</p><div class=\"facit-matte\">\\[\\mu=\\frac{0{,}8-\\dfrac{7{,}0^2}{2\\cdot9{,}82\\cdot10}}{0{,}6}\\approx0{,}918\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,918.</p></div>",
-        "ledtrad": "<p>Vilka sidor har en triangel där tangens är \\(\\frac{4}{3}\\)? Vad blir sinus och cosinus då?</p>",
+        "fraga": "Ett föremål släpps och glider 10 m nedför ett plan. Planet lutar vinkeln \\(\\alpha\\), där \\(\\tan\\alpha=\\dfrac{3}{4}\\). Efter 10 m är farten 8,0 m/s. Hur stort är friktionstalet?",
+        "t": "<p>Bortse från luftmotståndet.</p><p>Ett föremål släpps och glider 10 m nedför ett plan. Planet lutar vinkeln \\(\\alpha\\), där \\(\\tan\\alpha=\\dfrac{3}{4}\\). Efter 10 m är farten 8,0 m/s. Hur stort är friktionstalet?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelns sinus och cosinus: \\(\\tan\\alpha=\\dfrac34\\Rightarrow\\sin\\alpha=0{,}6,\\ \\cos\\alpha=0{,}8\\)</p></li><li><p class=\"facit-rubrik\">Energiprincipen med friktion: \\(\\dfrac{v^2}{2}=gs(\\sin\\alpha-\\mu\\cos\\alpha)\\)</p><div class=\"facit-matte\">\\[\\mu=\\frac{0{,}6-\\dfrac{8{,}0^2}{2\\cdot9{,}82\\cdot10}}{0{,}8}\\approx0{,}343\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,343.</p></div>",
+        "ledtrad": "<p>Vilka sidor har en triangel där tangens är \\(\\frac{3}{4}\\)? Vad blir sinus och cosinus då?</p>",
         "niva": "C",
         "poang": "(0/1/0)",
         "traningsniva": 4,
@@ -160821,7 +160821,7 @@ window.BANK = [
       {
         "txt": "Atomkärnan.",
         "ratt": true,
-        "kommentar": "Kärnan innehåller protoner och neutroner."
+        "kommentar": "Kärnan är mycket liten men har nästan hela atomens massa."
       },
       {
         "txt": "Elektronskalen.",
@@ -161951,7 +161951,7 @@ window.BANK = [
       {
         "txt": "En tung kärna delas i mindre kärnor.",
         "ratt": true,
-        "kommentar": "Det är fission."
+        "kommentar": "Ett exempel är uran-235 som klyvs när kärnan fångar in en neutron."
       },
       {
         "txt": "Två lätta kärnor slås ihop.",
@@ -162946,7 +162946,7 @@ window.BANK = [
       {
         "txt": "becquerel (Bq)",
         "ratt": true,
-        "kommentar": "Bq är enheten för aktivitet."
+        "kommentar": "1 Bq är ett sönderfall per sekund."
       },
       {
         "txt": "gray (Gy)",
@@ -165057,7 +165057,7 @@ window.BANK = [
       {
         "txt": "Alfastrålning.",
         "ratt": true,
-        "kommentar": "Alfa stoppas lätt."
+        "kommentar": "Alfapartiklar har stor massa och laddningen +2e. De förlorar sin energi på en mycket kort sträcka."
       },
       {
         "txt": "Gammastrålning.",
@@ -165161,7 +165161,7 @@ window.BANK = [
       {
         "txt": "Öka avståndet till källan.",
         "ratt": true,
-        "kommentar": "Avstånd är en grundprincip i strålskydd."
+        "kommentar": "På dubbla avståndet från en liten källa blir strålningen ungefär en fjärdedel så stark."
       },
       {
         "txt": "Stå närmare källan.",
@@ -182531,7 +182531,7 @@ window.BANK = [
       {
         "txt": "Den är oförändrad.",
         "ratt": false,
-        "kommentar": "Den beror på lutningen."
+        "kommentar": "Normalkraften är lika stor som tyngdkraftens del vinkelrätt mot planet. Den delen ändras med lutningen."
       },
       {
         "txt": "Den blir lika stor som tyngdkraften.",
@@ -185650,7 +185650,7 @@ window.BANK = [
       {
         "txt": "Dammkornet består av halva atomer.",
         "ratt": false,
-        "kommentar": "Det förklarar inte laddningen."
+        "kommentar": "Laddningen beror på hur många hela elektroner som har flyttats, inte på delade atomer."
       }
     ],
     "ledtrad": "<p>Hur många elektroner skulle den uppmätta laddningen motsvara?</p>",
@@ -188138,7 +188138,7 @@ window.BANK = [
       {
         "txt": "Deuterium kan utvinnas ur vatten och finns i stora mängder.",
         "ratt": true,
-        "kommentar": "Deuterium är en väteisotop som finns i vatten."
+        "kommentar": "En liten del av allt väte i havsvattnet är deuterium. Därför räcker tillgången mycket länge."
       },
       {
         "txt": "Fusion är redan i dag billigare än fission i kommersiella kraftverk.",
@@ -188985,7 +188985,7 @@ window.BANK = [
       {
         "txt": "Gammastrålning gör bilden radioaktiv.",
         "ratt": false,
-        "kommentar": "Det gör den inte."
+        "kommentar": "Kameran registrerar bara strålningen. Bilden blir inte radioaktiv."
       }
     ],
     "ledtrad": "<p>Vilken strålning kan ta sig ut ur kroppen till en detektor?</p>",
@@ -189043,7 +189043,7 @@ window.BANK = [
       {
         "txt": "Aktiviteten minskar snabbt efter undersökningen.",
         "ratt": true,
-        "kommentar": "Aktiviteten avtar snabbt."
+        "kommentar": "Med halveringstiden 6 timmar är bara en sextondel av aktiviteten kvar efter ett dygn. Patienten bestrålas då under kortare tid."
       },
       {
         "txt": "Strålningen blir mer genomträngande.",
@@ -189058,7 +189058,7 @@ window.BANK = [
       {
         "txt": "Ämnet sönderfaller aldrig helt.",
         "ratt": false,
-        "kommentar": "Det säger inget om fördelen."
+        "kommentar": "Med några timmars halveringstid är nästan allt borta redan efter ett dygn."
       }
     ],
     "ledtrad": "<p>Vad händer med aktiviteten efter några halveringstider?</p>",
@@ -189205,7 +189205,7 @@ window.BANK = [
       {
         "txt": "Neutronstrålning från en reaktor",
         "ratt": false,
-        "kommentar": "Den används inte vid vanlig röntgen."
+        "kommentar": "En röntgenbild tas med elektromagnetisk strålning från ett röntgenrör, inte med neutroner."
       }
     ],
     "ledtrad": "<p>Vilken strålning går genom mjuka delar men stoppas mer av ben?</p>",
@@ -189570,7 +189570,7 @@ window.BANK = [
       {
         "txt": "Mobilen sänder inte elektromagnetisk strålning.",
         "ratt": false,
-        "kommentar": "Det gör den."
+        "kommentar": "Mobilen sänder radiovågor, och de är elektromagnetisk strålning."
       }
     ],
     "ledtrad": "<p>Vilken av strålningarna har mest energi i en enda foton?</p>",
@@ -192132,7 +192132,7 @@ window.BANK = [
       {
         "txt": "Den totala rörelseenergin är densamma före och efter stöten.",
         "ratt": true,
-        "kommentar": "Den totala rörelseenergin före och efter stöten är lika stor."
+        "kommentar": "Ingen rörelseenergi omvandlas till värme, ljud eller formförändring. Biljardbollar är hårda, så deras stötar är nästan elastiska."
       },
       {
         "txt": "Bollarna fastnar i varandra.",
@@ -192142,7 +192142,7 @@ window.BANK = [
       {
         "txt": "Bollarna har samma fart efter stöten.",
         "ratt": false,
-        "kommentar": "Det gäller inte i allmänhet."
+        "kommentar": "Farterna kan bli olika. Det är summan av rörelseenergierna som inte ändras."
       },
       {
         "txt": "Varje boll har samma rörelsemängd före och efter stöten.",
@@ -205802,7 +205802,7 @@ window.BANK = [
     {
       "txt": "Bild B",
       "ratt": true,
-      "kommentar": "Neutronen har kvarkinnehållet udd."
+      "kommentar": "udd ger laddningen \\(\\tfrac23e-\\tfrac13e-\\tfrac13e=0\\), så partikeln är oladdad."
     },
     {
       "txt": "Bild A",
@@ -210781,12 +210781,12 @@ window.BANK = [
     {
       "txt": "Handen trycker mobilen nedåt med 2 N",
       "ratt": false,
-      "kommentar": "Riktning och föremål är fel."
+      "kommentar": "Motkraften verkar på handen, inte på mobilen."
     },
     {
       "txt": "Jorden drar handen nedåt",
       "ratt": false,
-      "kommentar": "Det är en annan kraft."
+      "kommentar": "Det är tyngdkraften på handen. Motkraften ska vara en kraft från mobilen på handen."
     }
   ]
 },
@@ -214009,7 +214009,7 @@ window.BANK = [
     {
       "txt": "Handens momentarm är lång, så en liten kraft ger stort moment.",
       "ratt": true,
-      "kommentar": "Moment = kraft · momentarm."
+      "kommentar": "Momentet är kraften gånger momentarmen. Stenens tyngd har kort momentarm, så en liten kraft långt ut räcker för att väga upp den."
     },
     {
       "txt": "Ett långt spett väger mer och hjälper till att trycka.",
@@ -261808,7 +261808,7 @@ window.BANK = [
       {
         "txt": "Neutrinon",
         "ratt": true,
-        "kommentar": "Neutrinon är en lepton och är oladdad."
+        "kommentar": "Neutrinon består inte av kvarkar och påverkas inte av den elektriska kraften."
       }
     ],
     "visaAlternativ": true,

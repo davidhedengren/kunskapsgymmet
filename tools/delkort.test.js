@@ -359,7 +359,7 @@ test('Mato1:s reviderade tangent, exponentialfunktion och integral har korrekta 
  }
  assert.deepEqual(plain(cards('3.481').map(q=>q.manuellKomplettering)),[false,false]);
  assert.deepEqual(plain(cards('2.254').map(q=>q.rättSvar)),['6e^(2x)+5e^(-x)',11]);
- assert.deepEqual(plain(cards('2.309').map(q=>q.rättSvar)),[9,'y=9x-16']);
+ assert.deepEqual(plain(cards('2.309').map(q=>q.rättSvar)),[7,'y=7x-16']);
 });
 
 test('Namngivna fysikstorheter behåller ordning och etiketter efter delning',()=>{

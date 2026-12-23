@@ -120,7 +120,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "enhetscirkeln_trianglar__exakta_trigonometriska_varden_i_enhetscirkeln",
-    "ledtrad": "<p>I vilken kvadrant ligger varje vinkel? Vilken vinkel i första kvadranten har samma värde, bortsett från tecknet?</p>",
+    "ledtrad": "<p>I vilken kvadrant ligger vinkeln? Vilken vinkel i första kvadranten har samma värde, bortsett från tecknet?</p>",
     "spelIntro": "<p>Bestäm exakt.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -249,7 +249,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "enhetscirkeln_trianglar__exakta_trigonometriska_varden_i_enhetscirkeln",
-    "ledtrad": "<p>Hur långt från \\(x\\)-axeln ligger varje vinkel? Vilket tecken får värdet i den kvadranten?</p>",
+    "ledtrad": "<p>Hur stor är vinkeln till närmaste del av \\(x\\)-axeln? Vilket tecken får värdet i den kvadranten?</p>",
     "spelIntro": "<p>Bestäm exakt.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -347,7 +347,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "enhetscirkeln_trianglar__exakta_trigonometriska_varden_i_enhetscirkeln",
-    "ledtrad": "<p>I vilken kvadrant ligger varje vinkel? Vilken vinkel i första kvadranten har samma värde, bortsett från tecknet?</p>",
+    "ledtrad": "<p>I vilken kvadrant ligger vinkeln? Vilken vinkel i första kvadranten har samma värde, bortsett från tecknet?</p>",
     "spelIntro": "<p>Bestäm exakt.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -733,8 +733,8 @@ window.BANKMATO2 = [
     "poang": "1/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Bestäm exakt värdet av \\(\\tan 135^\\circ\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Placera \\(135^\\circ\\) i enhetscirkeln</p><p>\\(135^\\circ=180^\\circ-45^\\circ\\) ligger i andra kvadranten. Där är sinus positiv och cosinus negativ.</p></li><li><p class=\"facit-rubrik\">Tangens är kvoten: \\(\\tan v=\\dfrac{\\sin v}{\\cos v}\\)</p><div class=\"facit-matte\">\\[\\tan135^\\circ=\\frac{\\frac{\\sqrt2}{2}}{-\\frac{\\sqrt2}{2}}=-1\\]</div></li><li><p class=\"facit-rubrik\">Positivt delat med negativt ger negativt</p><p>Därför blir tangens negativ i andra kvadranten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-1\\)</p></div>",
+    "t": "<p>Bestäm exakt värdet av \\(\\tan 150^\\circ\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Placera \\(150^\\circ\\) i enhetscirkeln</p><p>\\(150^\\circ=180^\\circ-30^\\circ\\) ligger i andra kvadranten. Där är sinus positiv och cosinus negativ.</p></li><li><p class=\"facit-rubrik\">Tangens är kvoten: \\(\\tan v=\\dfrac{\\sin v}{\\cos v}\\)</p><div class=\"facit-matte\">\\[\\tan150^\\circ=\\frac{\\frac12}{-\\frac{\\sqrt3}{2}}=-\\frac{1}{\\sqrt3}=-\\frac{\\sqrt3}{3}\\]</div></li><li><p class=\"facit-rubrik\">Positivt delat med negativt ger negativt</p><p>Därför blir tangens negativ i andra kvadranten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-\\frac{\\sqrt3}{3}\\)</p></div>",
     "familj": "Exakta trigonometriska värden i enhetscirkeln",
     "formaga": [
       "procedur",
@@ -742,7 +742,7 @@ window.BANKMATO2 = [
     ],
     "familjNyckel": "enhetscirkeln_trianglar__exakta_trigonometriska_varden_i_enhetscirkeln",
     "svarstyp": "uttryck",
-    "rättSvar": "-1",
+    "rättSvar": "-sqrt(3)/3",
     "tolerans": null,
     "självrättning": true,
     "ledtrad": "<p>Hur hör tangens ihop med sinus och cosinus? Har de samma tecken i andra kvadranten?</p>",
@@ -764,8 +764,8 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Använd symmetrier i enhetscirkeln och bestäm exakt.</p><p>a) \\(\\sin 150^\\circ\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(\\cos 210^\\circ\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(\\sin 330^\\circ\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\cos 315^\\circ\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Symmetri i \\(y\\)-axeln: \\(\\sin(180^\\circ-v)=\\sin v\\)</p><div class=\"facit-matte\">\\[150^\\circ=180^\\circ-30^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Samma sinus som \\(30^\\circ\\)</p><div class=\"facit-matte\">\\[\\sin150^\\circ=\\sin30^\\circ=\\frac12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac12\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Symmetri genom origo: \\(\\cos(180^\\circ+v)=-\\cos v\\)</p><div class=\"facit-matte\">\\[210^\\circ=180^\\circ+30^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Motsatt cosinus mot \\(30^\\circ\\)</p><div class=\"facit-matte\">\\[\\cos210^\\circ=-\\cos30^\\circ=-\\frac{\\sqrt3}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-\\frac{\\sqrt3}{2}\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Symmetri i \\(x\\)-axeln: \\(\\sin(360^\\circ-v)=-\\sin v\\)</p><div class=\"facit-matte\">\\[330^\\circ=360^\\circ-30^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Motsatt sinus mot \\(30^\\circ\\)</p><div class=\"facit-matte\">\\[\\sin330^\\circ=-\\sin30^\\circ=-\\frac12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-\\frac12\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Symmetri i \\(x\\)-axeln: \\(\\cos(360^\\circ-v)=\\cos v\\)</p><div class=\"facit-matte\">\\[315^\\circ=360^\\circ-45^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Samma cosinus som \\(45^\\circ\\)</p><div class=\"facit-matte\">\\[\\cos315^\\circ=\\cos45^\\circ=\\frac{\\sqrt2}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{\\sqrt2}{2}\\)</p></div></div></div></div>",
+    "t": "<p>Använd symmetrier i enhetscirkeln och bestäm exakt.</p><p>a) \\(\\sin 135^\\circ\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(\\cos 225^\\circ\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(\\sin 330^\\circ\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\cos 315^\\circ\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Symmetri i \\(y\\)-axeln: \\(\\sin(180^\\circ-v)=\\sin v\\)</p><div class=\"facit-matte\">\\[135^\\circ=180^\\circ-45^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Samma sinus som \\(45^\\circ\\)</p><div class=\"facit-matte\">\\[\\sin135^\\circ=\\sin45^\\circ=\\frac{\\sqrt2}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{\\sqrt2}{2}\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Symmetri genom origo: \\(\\cos(180^\\circ+v)=-\\cos v\\)</p><div class=\"facit-matte\">\\[225^\\circ=180^\\circ+45^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Motsatt cosinus mot \\(45^\\circ\\)</p><div class=\"facit-matte\">\\[\\cos225^\\circ=-\\cos45^\\circ=-\\frac{\\sqrt2}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-\\frac{\\sqrt2}{2}\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Symmetri i \\(x\\)-axeln: \\(\\sin(360^\\circ-v)=-\\sin v\\)</p><div class=\"facit-matte\">\\[330^\\circ=360^\\circ-30^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Motsatt sinus mot \\(30^\\circ\\)</p><div class=\"facit-matte\">\\[\\sin330^\\circ=-\\sin30^\\circ=-\\frac12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-\\frac12\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Symmetri i \\(x\\)-axeln: \\(\\cos(360^\\circ-v)=\\cos v\\)</p><div class=\"facit-matte\">\\[315^\\circ=360^\\circ-45^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Samma cosinus som \\(45^\\circ\\)</p><div class=\"facit-matte\">\\[\\cos315^\\circ=\\cos45^\\circ=\\frac{\\sqrt2}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{\\sqrt2}{2}\\)</p></div></div></div></div>",
     "familj": "Symmetrier och periodicitet i enhetscirkeln",
     "formaga": [
       "procedur",
@@ -773,8 +773,8 @@ window.BANKMATO2 = [
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
-      "1/2",
-      "-sqrt(3)/2",
+      "sqrt(2)/2",
+      "-sqrt(2)/2",
       "-1/2",
       "sqrt(2)/2"
     ],
@@ -807,8 +807,8 @@ window.BANKMATO2 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "<p>\\(\\sin 150^\\circ\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Symmetri i \\(y\\)-axeln: \\(\\sin(180^\\circ-v)=\\sin v\\)</p><div class=\"facit-matte\">\\[150^\\circ=180^\\circ-30^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Samma sinus som \\(30^\\circ\\)</p><div class=\"facit-matte\">\\[\\sin150^\\circ=\\sin30^\\circ=\\frac12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac12\\)</p></div>",
+        "fraga": "<p>\\(\\sin 135^\\circ\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Symmetri i \\(y\\)-axeln: \\(\\sin(180^\\circ-v)=\\sin v\\)</p><div class=\"facit-matte\">\\[135^\\circ=180^\\circ-45^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Samma sinus som \\(45^\\circ\\)</p><div class=\"facit-matte\">\\[\\sin135^\\circ=\\sin45^\\circ=\\frac{\\sqrt2}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{\\sqrt2}{2}\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
@@ -816,8 +816,8 @@ window.BANKMATO2 = [
       },
       {
         "etikett": "b",
-        "fraga": "<p>\\(\\cos 210^\\circ\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Symmetri genom origo: \\(\\cos(180^\\circ+v)=-\\cos v\\)</p><div class=\"facit-matte\">\\[210^\\circ=180^\\circ+30^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Motsatt cosinus mot \\(30^\\circ\\)</p><div class=\"facit-matte\">\\[\\cos210^\\circ=-\\cos30^\\circ=-\\frac{\\sqrt3}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-\\frac{\\sqrt3}{2}\\)</p></div>",
+        "fraga": "<p>\\(\\cos 225^\\circ\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Symmetri genom origo: \\(\\cos(180^\\circ+v)=-\\cos v\\)</p><div class=\"facit-matte\">\\[225^\\circ=180^\\circ+45^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Motsatt cosinus mot \\(45^\\circ\\)</p><div class=\"facit-matte\">\\[\\cos225^\\circ=-\\cos45^\\circ=-\\frac{\\sqrt2}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-\\frac{\\sqrt2}{2}\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
@@ -843,7 +843,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "enhetscirkeln_formler__symmetrier_och_periodicitet_i_enhetscirkeln",
-    "ledtrad": "<p>Vilken vinkel i första kvadranten är en spegelbild av varje vinkel? Vilket tecken får värdet?</p>",
+    "ledtrad": "<p>Vilken vinkel i första kvadranten är en spegelbild av vinkeln? Vilket tecken får värdet?</p>",
     "spelIntro": "<p>Använd symmetrier i enhetscirkeln och bestäm exakt.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -1089,7 +1089,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "enhetscirkeln_trianglar__exakta_trigonometriska_varden_i_enhetscirkeln",
-    "ledtrad": "<p>Vilka av vinklarna har \\(45^\\circ\\) till närmaste del av \\(x\\)-axeln, och vilka har \\(60^\\circ\\)? Vilket tecken får värdet?</p>",
+    "ledtrad": "<p>Är det \\(45^\\circ\\) eller \\(60^\\circ\\) till närmaste del av \\(x\\)-axeln? Vilket tecken får värdet?</p>",
     "spelIntro": "<p>Bestäm exakt.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -1364,18 +1364,18 @@ window.BANKMATO2 = [
     "poang": "1/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Förenkla \\(\\sin(180^\\circ-x)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rita \\(x\\) och \\(180^\\circ-x\\) i enhetscirkeln</p><p>De två punkterna är speglingar av varandra i \\(y\\)-axeln.</p></li><li><p class=\"facit-rubrik\">Spegling i \\(y\\)-axeln ändrar inte \\(y\\)-koordinaten</p><p>Sinus är \\(y\\)-koordinaten, så sinusvärdet blir detsamma.</p></li><li><p class=\"facit-rubrik\">Symmetriregeln: \\(\\sin(180^\\circ-x)=\\sin x\\)</p><div class=\"facit-matte\">\\[\\sin(180^\\circ-x)=\\sin x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\sin x\\)</p></div>",
+    "t": "<p>Förenkla \\(\\tan(180^\\circ-x)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rita \\(x\\) och \\(180^\\circ-x\\) i enhetscirkeln</p><p>De två punkterna är speglingar av varandra i \\(y\\)-axeln.</p></li><li><p class=\"facit-rubrik\">Spegling i \\(y\\)-axeln byter bara tecken på \\(x\\)-koordinaten</p><p>Tangens är \\(y\\)-koordinaten delad med \\(x\\)-koordinaten, så tangensvärdet byter tecken.</p></li><li><p class=\"facit-rubrik\">Tangens är kvoten: \\(\\tan v=\\dfrac{\\sin v}{\\cos v}\\)</p><div class=\"facit-matte\">\\[\\tan(180^\\circ-x)=\\frac{\\sin x}{-\\cos x}=-\\tan x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-\\tan x\\)</p></div>",
     "familj": "Symmetrier och periodicitet i enhetscirkeln",
     "formaga": [
       "procedur"
     ],
     "svarstyp": "uttryck",
-    "rättSvar": "sin(x)",
+    "rättSvar": "-tan(x)",
     "tolerans": null,
     "självrättning": true,
     "familjNyckel": "enhetscirkeln_formler__symmetrier_och_periodicitet_i_enhetscirkeln",
-    "ledtrad": "<p>Tänk geometriskt: vad händer med en punkts \\(y\\)-koordinat när den speglas i \\(y\\)-axeln?</p>",
+    "ledtrad": "<p>Vad händer med en punkts koordinater när den speglas i \\(y\\)-axeln? Hur får du tangens ur koordinaterna?</p>",
     "svarFormat": "uttryck",
     "traningsniva": 2,
     "arbetsinsats": 1,
@@ -1630,8 +1630,8 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Förenkla med hjälp av symmetrier och funktionernas perioder.</p><p>a) \\(\\sin(180^\\circ-x)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(\\cos(-x)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(\\sin(x+360^\\circ)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\tan(x+180^\\circ)\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Spegling i \\(y\\)-axeln: \\(\\sin(180^\\circ-x)=\\sin x\\)</p><p>\\(x\\) och \\(180^\\circ-x\\) har samma \\(y\\)-koordinat.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\sin x\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cosinus är jämn: \\(\\cos(-x)=\\cos x\\)</p><p>\\(x\\) och \\(-x\\) är speglingar i \\(x\\)-axeln och har samma \\(x\\)-koordinat.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\cos x\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sinus har perioden \\(360^\\circ\\): \\(\\sin(x+360^\\circ)=\\sin x\\)</p><p>Ett helt varv till hamnar man på samma punkt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\sin x\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tangens har perioden \\(180^\\circ\\): \\(\\tan(x+180^\\circ)=\\tan x\\)</p><p>Ett halvt varv byter tecken på både sinus och cosinus, så kvoten blir densamma.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\tan x\\)</p></div></div></div></div>",
+    "t": "<p>Förenkla med hjälp av symmetrier och funktionernas perioder.</p><p>a) \\(\\sin(180^\\circ+x)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(\\cos(360^\\circ-x)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(\\sin(x+360^\\circ)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\tan(x+180^\\circ)\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett halvt varv till: \\(\\sin(180^\\circ+x)=-\\sin x\\)</p><p>Punkterna för \\(x\\) och \\(180^\\circ+x\\) ligger mitt emot varandra och har motsatta \\(y\\)-koordinater.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-\\sin x\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Spegling i \\(x\\)-axeln: \\(\\cos(360^\\circ-x)=\\cos x\\)</p><p>\\(x\\) och \\(360^\\circ-x\\) är speglingar i \\(x\\)-axeln och har samma \\(x\\)-koordinat.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\cos x\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sinus har perioden \\(360^\\circ\\): \\(\\sin(x+360^\\circ)=\\sin x\\)</p><p>Ett helt varv till hamnar man på samma punkt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\sin x\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tangens har perioden \\(180^\\circ\\): \\(\\tan(x+180^\\circ)=\\tan x\\)</p><p>Ett halvt varv byter tecken på både sinus och cosinus, så kvoten blir densamma.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\tan x\\)</p></div></div></div></div>",
     "familj": "Symmetrier och periodicitet i enhetscirkeln",
     "formaga": [
       "procedur",
@@ -1639,7 +1639,7 @@ window.BANKMATO2 = [
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
-      "sin(x)",
+      "-sin(x)",
       "cos(x)",
       "sin(x)",
       "tan(x)"
@@ -1673,23 +1673,23 @@ window.BANKMATO2 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "<p>\\(\\sin(180^\\circ-x)\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Spegling i \\(y\\)-axeln: \\(\\sin(180^\\circ-x)=\\sin x\\)</p><p>\\(x\\) och \\(180^\\circ-x\\) har samma \\(y\\)-koordinat.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\sin x\\)</p></div>",
+        "fraga": "<p>\\(\\sin(180^\\circ+x)\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett halvt varv till: \\(\\sin(180^\\circ+x)=-\\sin x\\)</p><p>Punkterna för \\(x\\) och \\(180^\\circ+x\\) ligger mitt emot varandra och har motsatta \\(y\\)-koordinater.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-\\sin x\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
         "arbetsinsats": 1,
-        "ledtrad": "<p>Vilken axel speglas punkten i? Vad händer med höjden över \\(x\\)-axeln?</p>"
+        "ledtrad": "<p>Var hamnar punkten när vinkeln ökar med ett halvt varv? Vad händer med höjden över \\(x\\)-axeln?</p>"
       },
       {
         "etikett": "b",
-        "fraga": "<p>\\(\\cos(-x)\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cosinus är jämn: \\(\\cos(-x)=\\cos x\\)</p><p>\\(x\\) och \\(-x\\) är speglingar i \\(x\\)-axeln och har samma \\(x\\)-koordinat.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\cos x\\)</p></div>",
+        "fraga": "<p>\\(\\cos(360^\\circ-x)\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Spegling i \\(x\\)-axeln: \\(\\cos(360^\\circ-x)=\\cos x\\)</p><p>\\(x\\) och \\(360^\\circ-x\\) är speglingar i \\(x\\)-axeln och har samma \\(x\\)-koordinat.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\cos x\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
         "arbetsinsats": 1,
-        "ledtrad": "<p>Åt vilket håll går vinkeln \\(-x\\)? Vad händer med \\(x\\)-koordinaten?</p>"
+        "ledtrad": "<p>Var ligger punkten för \\(360^\\circ-x\\)? Vad händer med \\(x\\)-koordinaten?</p>"
       },
       {
         "etikett": "c",
@@ -1927,7 +1927,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "enhetscirkeln_trianglar__koordinater_och_tecken_i_enhetscirkeln",
-    "ledtrad": "<p>Vilken av funktionerna ger \\(x\\)-koordinaten? Vilka tecken har koordinaterna i varje kvadrant?</p>",
+    "ledtrad": "<p>Ger sinus eller cosinus \\(x\\)-koordinaten? Vilka tecken har koordinaterna i den kvadranten?</p>",
     "spelIntro": "<p>Bestäm koordinaterna för punkten på enhetscirkeln som motsvarar vinkeln</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
@@ -2457,7 +2457,7 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Avgör utan räknare om uttrycken är positiva eller negativa.</p><p>a) \\(\\sin(210^\\circ)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(\\cos(225^\\circ)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(\\tan(120^\\circ)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\cos(330^\\circ)\\)</p>",
+    "t": "<p>Avgör utan räknare om uttrycket är positivt eller negativt.</p><p>a) \\(\\sin(210^\\circ)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(\\cos(225^\\circ)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(\\tan(120^\\circ)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\cos(330^\\circ)\\)</p>",
     "kgInstruktion": "Svara med + eller −.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(210^\\circ\\) ligger i tredje kvadranten (mellan \\(180^\\circ\\) och \\(270^\\circ\\))</p><p>Punkten ligger under \\(x\\)-axeln.</p></li><li><p class=\"facit-rubrik\">Sinus är \\(y\\)-koordinaten: \\(\\sin v=y\\)</p><p>Under \\(x\\)-axeln är \\(y\\) negativ, så \\(\\sin210^\\circ\\lt 0\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> −</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(225^\\circ\\) ligger i tredje kvadranten</p><p>Punkten ligger till vänster om \\(y\\)-axeln.</p></li><li><p class=\"facit-rubrik\">Cosinus är \\(x\\)-koordinaten: \\(\\cos v=x\\)</p><p>Till vänster om \\(y\\)-axeln är \\(x\\) negativ, så \\(\\cos225^\\circ\\lt 0\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> −</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(120^\\circ\\) ligger i andra kvadranten</p><p>Där är sinus positiv och cosinus negativ.</p></li><li><p class=\"facit-rubrik\">Tangens är kvoten: \\(\\tan v=\\dfrac{\\sin v}{\\cos v}\\)</p><p>Positivt delat med negativt ger negativt, så \\(\\tan120^\\circ\\lt 0\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> −</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(330^\\circ\\) ligger i fjärde kvadranten</p><p>Punkten ligger till höger om \\(y\\)-axeln.</p></li><li><p class=\"facit-rubrik\">Cosinus är \\(x\\)-koordinaten: \\(\\cos v=x\\)</p><p>Till höger om \\(y\\)-axeln är \\(x\\) positiv, så \\(\\cos330^\\circ\\gt 0\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> +</p></div></div></div></div>",
     "familj": "Koordinater och tecken i enhetscirkeln",
@@ -2542,7 +2542,7 @@ window.BANKMATO2 = [
     ],
     "familjNyckel": "enhetscirkeln_trianglar__koordinater_och_tecken_i_enhetscirkeln",
     "ledtrad": "<p>I vilken kvadrant ligger vinkeln? Vilka tecken har \\(x\\)- och \\(y\\)-koordinaten där?</p>",
-    "spelIntro": "<p>Avgör utan räknare om uttrycken är positiva eller negativa.</p>",
+    "spelIntro": "<p>Avgör utan räknare om uttrycket är positivt eller negativt.</p>",
     "traningsniva": 1,
     "arbetsinsats": 3,
     "omrTidigare": [
@@ -2639,7 +2639,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "enhetscirkeln_trianglar__exakta_trigonometriska_varden_i_enhetscirkeln",
-    "ledtrad": "<p>I vilken kvadrant ligger varje vinkel? Vilken vinkel i första kvadranten har samma värde, bortsett från tecknet?</p>",
+    "ledtrad": "<p>I vilken kvadrant ligger vinkeln? Vilken vinkel i första kvadranten har samma värde, bortsett från tecknet?</p>",
     "spelIntro": "<p>Bestäm exakt.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -2840,7 +2840,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "enhetscirkeln_trianglar__exakta_trigonometriska_varden_i_enhetscirkeln",
-    "ledtrad": "<p>Hur långt från \\(x\\)-axeln ligger varje vinkel? Vilket tecken får värdet i den kvadranten?</p>",
+    "ledtrad": "<p>Hur stor är vinkeln till närmaste del av \\(x\\)-axeln? Vilket tecken får värdet i den kvadranten?</p>",
     "spelIntro": "<p>Bestäm exakt.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -3531,20 +3531,20 @@ window.BANKMATO2 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Bestäm det exakta värdet av \\(\\cos 60^\\circ\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cosinus är \\(x\\)-koordinaten: \\(\\cos v=x\\)</p><p>Punkten vid \\(60^\\circ\\) på enhetscirkeln är \\(\\left(\\tfrac12,\\ \\tfrac{\\sqrt3}{2}\\right)\\).</p></li><li><p class=\"facit-rubrik\">Läs av \\(x\\)-koordinaten</p><div class=\"facit-matte\">\\[\\cos60^\\circ=\\frac12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac12\\)</p></div>",
+    "t": "<p>Bestäm det exakta värdet av \\(\\cos 45^\\circ\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cosinus är \\(x\\)-koordinaten: \\(\\cos v=x\\)</p><p>Punkten vid \\(45^\\circ\\) på enhetscirkeln är \\(\\left(\\tfrac{\\sqrt2}{2},\\ \\tfrac{\\sqrt2}{2}\\right)\\).</p></li><li><p class=\"facit-rubrik\">Läs av \\(x\\)-koordinaten</p><div class=\"facit-matte\">\\[\\cos45^\\circ=\\frac{\\sqrt2}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{\\sqrt2}{2}\\)</p></div>",
     "familj": "Exakta trigonometriska värden i enhetscirkeln",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "uttryck",
-    "rättSvar": "1/2",
+    "rättSvar": "sqrt(2)/2",
     "tolerans": null,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Vilken koordinat på enhetscirkeln är cosinus? Vilka sidor har en halv liksidig triangel?</p>",
+    "ledtrad": "<p>Vilken koordinat på enhetscirkeln är cosinus? Vilka sidor har en halv kvadrat?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -3562,20 +3562,20 @@ window.BANKMATO2 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Bestäm det exakta värdet av \\(\\tan 45^\\circ\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tangens är kvoten: \\(\\tan v=\\dfrac{\\sin v}{\\cos v}\\)</p><p>Vid \\(45^\\circ\\) är sinus och cosinus lika stora: båda är \\(\\tfrac{\\sqrt2}{2}\\).</p></li><li><p class=\"facit-rubrik\">Ett tal delat med sig självt är 1</p><div class=\"facit-matte\">\\[\\tan45^\\circ=\\frac{\\frac{\\sqrt2}{2}}{\\frac{\\sqrt2}{2}}=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1</p></div>",
+    "t": "<p>Bestäm det exakta värdet av \\(\\tan 60^\\circ\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tangens är kvoten: \\(\\tan v=\\dfrac{\\sin v}{\\cos v}\\)</p><p>\\(\\sin60^\\circ=\\tfrac{\\sqrt3}{2}\\) och \\(\\cos60^\\circ=\\tfrac12\\).</p></li><li><p class=\"facit-rubrik\">Dela med \\(\\tfrac12\\): multiplicera med 2</p><div class=\"facit-matte\">\\[\\tan60^\\circ=\\frac{\\frac{\\sqrt3}{2}}{\\frac12}=\\sqrt3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\sqrt3\\)</p></div>",
     "familj": "Exakta trigonometriska värden i enhetscirkeln",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "uttryck",
-    "rättSvar": "1",
+    "rättSvar": "sqrt(3)",
     "tolerans": null,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Hur hör tangens ihop med sinus och cosinus? Vad vet du om sinus och cosinus för \\(45^\\circ\\)?</p>",
+    "ledtrad": "<p>Hur hör tangens ihop med sinus och cosinus? Vad vet du om sinus och cosinus för \\(60^\\circ\\)?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -3829,13 +3829,13 @@ window.BANKMATO2 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Bestäm det exakta värdet av \\(\\cos120^\\circ\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Symmetri i \\(y\\)-axeln: \\(\\cos(180^\\circ-v)=-\\cos v\\)</p><div class=\"facit-matte\">\\[120^\\circ=180^\\circ-60^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Motsatt \\(x\\)-koordinat mot \\(60^\\circ\\)</p><div class=\"facit-matte\">\\[\\cos120^\\circ=-\\cos60^\\circ=-\\frac12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-\\frac12\\)</p></div>",
+    "t": "<p>Bestäm det exakta värdet av \\(\\cos135^\\circ\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Symmetri i \\(y\\)-axeln: \\(\\cos(180^\\circ-v)=-\\cos v\\)</p><div class=\"facit-matte\">\\[135^\\circ=180^\\circ-45^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Motsatt \\(x\\)-koordinat mot \\(45^\\circ\\)</p><div class=\"facit-matte\">\\[\\cos135^\\circ=-\\cos45^\\circ=-\\frac{\\sqrt2}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-\\frac{\\sqrt2}{2}\\)</p></div>",
     "familj": "Symmetrier och periodicitet i enhetscirkeln",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "uttryck",
-    "rättSvar": "-1/2",
+    "rättSvar": "-sqrt(2)/2",
     "tolerans": null,
     "självrättning": true,
     "formaga": [
@@ -4417,15 +4417,15 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>a) \\(\\sin v=\\dfrac{3}{5}\\), \\(0^\\circ&lt;v&lt;90^\\circ\\). Bestäm \\(\\cos v\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(\\cos v=-\\dfrac{5}{13}\\), \\(90^\\circ&lt;v&lt;180^\\circ\\). Bestäm \\(\\sin v\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(\\sin v=-\\dfrac{8}{17}\\), \\(270^\\circ&lt;v&lt;360^\\circ\\). Bestäm \\(\\cos v\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\cos v=\\dfrac{7}{25}\\), \\(270^\\circ&lt;v&lt;360^\\circ\\). Bestäm \\(\\sin v\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Trigonometriska ettan: \\(\\sin^2v+\\cos^2v=1\\)</p><div class=\"facit-matte\">\\[\\cos^2v=1-\\frac{9}{25}=\\frac{16}{25}\\]</div></li><li><p class=\"facit-rubrik\">\\(0^\\circ\\lt v\\lt 90^\\circ\\): cosinus positiv</p><div class=\"facit-matte\">\\[\\cos v=\\frac45\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac45\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Trigonometriska ettan: \\(\\sin^2v+\\cos^2v=1\\)</p><div class=\"facit-matte\">\\[\\sin^2v=1-\\frac{25}{169}=\\frac{144}{169}\\]</div></li><li><p class=\"facit-rubrik\">\\(90^\\circ\\lt v\\lt 180^\\circ\\): sinus positiv</p><div class=\"facit-matte\">\\[\\sin v=\\frac{12}{13}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{12}{13}\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Trigonometriska ettan: \\(\\sin^2v+\\cos^2v=1\\)</p><div class=\"facit-matte\">\\[\\cos^2v=1-\\frac{64}{289}=\\frac{225}{289}\\]</div></li><li><p class=\"facit-rubrik\">\\(270^\\circ\\lt v\\lt 360^\\circ\\): cosinus positiv</p><div class=\"facit-matte\">\\[\\cos v=\\frac{15}{17}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{15}{17}\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Trigonometriska ettan: \\(\\sin^2v+\\cos^2v=1\\)</p><div class=\"facit-matte\">\\[\\sin^2v=1-\\frac{49}{625}=\\frac{576}{625}\\]</div></li><li><p class=\"facit-rubrik\">\\(270^\\circ\\lt v\\lt 360^\\circ\\): sinus negativ</p><div class=\"facit-matte\">\\[\\sin v=-\\frac{24}{25}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-\\frac{24}{25}\\)</p></div></div></div></div>",
+    "t": "<p>a) \\(\\sin v=\\dfrac{7}{25}\\), \\(0^\\circ&lt;v&lt;90^\\circ\\). Bestäm \\(\\cos v\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(\\cos v=-\\dfrac{5}{13}\\), \\(90^\\circ&lt;v&lt;180^\\circ\\). Bestäm \\(\\sin v\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(\\sin v=-\\dfrac{8}{17}\\), \\(270^\\circ&lt;v&lt;360^\\circ\\). Bestäm \\(\\cos v\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\cos v=\\dfrac{7}{25}\\), \\(270^\\circ&lt;v&lt;360^\\circ\\). Bestäm \\(\\sin v\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Trigonometriska ettan: \\(\\sin^2v+\\cos^2v=1\\)</p><div class=\"facit-matte\">\\[\\cos^2v=1-\\frac{49}{625}=\\frac{576}{625}\\]</div></li><li><p class=\"facit-rubrik\">\\(0^\\circ\\lt v\\lt 90^\\circ\\): cosinus positiv</p><div class=\"facit-matte\">\\[\\cos v=\\frac{24}{25}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{24}{25}\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Trigonometriska ettan: \\(\\sin^2v+\\cos^2v=1\\)</p><div class=\"facit-matte\">\\[\\sin^2v=1-\\frac{25}{169}=\\frac{144}{169}\\]</div></li><li><p class=\"facit-rubrik\">\\(90^\\circ\\lt v\\lt 180^\\circ\\): sinus positiv</p><div class=\"facit-matte\">\\[\\sin v=\\frac{12}{13}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{12}{13}\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Trigonometriska ettan: \\(\\sin^2v+\\cos^2v=1\\)</p><div class=\"facit-matte\">\\[\\cos^2v=1-\\frac{64}{289}=\\frac{225}{289}\\]</div></li><li><p class=\"facit-rubrik\">\\(270^\\circ\\lt v\\lt 360^\\circ\\): cosinus positiv</p><div class=\"facit-matte\">\\[\\cos v=\\frac{15}{17}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{15}{17}\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Trigonometriska ettan: \\(\\sin^2v+\\cos^2v=1\\)</p><div class=\"facit-matte\">\\[\\sin^2v=1-\\frac{49}{625}=\\frac{576}{625}\\]</div></li><li><p class=\"facit-rubrik\">\\(270^\\circ\\lt v\\lt 360^\\circ\\): sinus negativ</p><div class=\"facit-matte\">\\[\\sin v=-\\frac{24}{25}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-\\frac{24}{25}\\)</p></div></div></div></div>",
     "familj": "Trigonometriska ettan och identiteter",
     "formaga": [
       "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
-      "4/5",
+      "24/25",
       "12/13",
       "15/17",
       "-24/25"
@@ -4459,8 +4459,8 @@ window.BANKMATO2 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "<p>\\(\\sin v=\\dfrac{3}{5}\\), \\(0^\\circ&lt;v&lt;90^\\circ\\). Bestäm \\(\\cos v\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Trigonometriska ettan: \\(\\sin^2v+\\cos^2v=1\\)</p><div class=\"facit-matte\">\\[\\cos^2v=1-\\frac{9}{25}=\\frac{16}{25}\\]</div></li><li><p class=\"facit-rubrik\">\\(0^\\circ\\lt v\\lt 90^\\circ\\): cosinus positiv</p><div class=\"facit-matte\">\\[\\cos v=\\frac45\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac45\\)</p></div>",
+        "fraga": "<p>\\(\\sin v=\\dfrac{7}{25}\\), \\(0^\\circ&lt;v&lt;90^\\circ\\). Bestäm \\(\\cos v\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Trigonometriska ettan: \\(\\sin^2v+\\cos^2v=1\\)</p><div class=\"facit-matte\">\\[\\cos^2v=1-\\frac{49}{625}=\\frac{576}{625}\\]</div></li><li><p class=\"facit-rubrik\">\\(0^\\circ\\lt v\\lt 90^\\circ\\): cosinus positiv</p><div class=\"facit-matte\">\\[\\cos v=\\frac{24}{25}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{24}{25}\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
@@ -4654,8 +4654,8 @@ window.BANKMATO2 = [
     "poang": "2/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Bestäm \\(\\sin75^\\circ\\) exakt med en additionsformel.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv \\(75^\\circ=45^\\circ+30^\\circ\\)</p><p>Båda vinklarna har kända exakta värden.</p></li><li><p class=\"facit-rubrik\">Additionsformeln: \\(\\sin(u+v)=\\sin u\\cos v+\\cos u\\sin v\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}\\sin75^\\circ&=\\sin45^\\circ\\cos30^\\circ+\\cos45^\\circ\\sin30^\\circ\\\\&=\\frac{\\sqrt2}{2}\\cdot\\frac{\\sqrt3}{2}+\\frac{\\sqrt2}{2}\\cdot\\frac12\\\\&=\\frac{\\sqrt6+\\sqrt2}{4}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med miniräknare</p><p>\\(\\tfrac{\\sqrt6+\\sqrt2}{4}\\approx0{,}966\\) och \\(\\sin75^\\circ\\approx0{,}966\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{\\sqrt6+\\sqrt2}{4}\\)</p></div>",
+    "t": "<p>Bestäm \\(\\sin\\dfrac{\\pi}{12}\\) exakt med en subtraktionsformel.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv \\(\\frac{\\pi}{12}=\\frac{\\pi}{3}-\\frac{\\pi}{4}\\)</p><p>Båda vinklarna har kända exakta värden.</p></li><li><p class=\"facit-rubrik\">Subtraktionsformeln: \\(\\sin(u-v)=\\sin u\\cos v-\\cos u\\sin v\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}\\sin\\frac{\\pi}{12}&=\\sin\\frac{\\pi}{3}\\cos\\frac{\\pi}{4}-\\cos\\frac{\\pi}{3}\\sin\\frac{\\pi}{4}\\\\&=\\frac{\\sqrt3}{2}\\cdot\\frac{\\sqrt2}{2}-\\frac12\\cdot\\frac{\\sqrt2}{2}\\\\&=\\frac{\\sqrt6-\\sqrt2}{4}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med miniräknare</p><p>\\(\\tfrac{\\sqrt6-\\sqrt2}{4}\\approx0{,}259\\) och \\(\\sin\\tfrac{\\pi}{12}\\approx0{,}259\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{\\sqrt6-\\sqrt2}{4}\\)</p></div>",
     "familj": "Använda additionsformler för sinus och cosinus",
     "formaga": [
       "procedur",
@@ -4663,11 +4663,11 @@ window.BANKMATO2 = [
       "resonemang"
     ],
     "svarstyp": "uttryck",
-    "rättSvar": "(sqrt(6)+sqrt(2))/4",
+    "rättSvar": "(sqrt(6)-sqrt(2))/4",
     "tolerans": null,
     "självrättning": true,
     "familjNyckel": "additionsformler__anvanda_additionsformler_for_sinus_och_cosinus",
-    "ledtrad": "<p>Vilka två vinklar med kända exakta värden har summan \\(75^\\circ\\)?</p>",
+    "ledtrad": "<p>Vilka två vinklar med kända exakta värden har differensen \\(\\frac{\\pi}{12}\\)?</p>",
     "svarFormat": "uttryck",
     "traningsniva": 2,
     "arbetsinsats": 2,
@@ -4933,8 +4933,8 @@ window.BANKMATO2 = [
     "poang": "2/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Bestäm exakt \\(\\cos15^\\circ\\) med en additions- eller subtraktionsformel.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv \\(15^\\circ=45^\\circ-30^\\circ\\)</p><p>Båda vinklarna har kända exakta värden.</p></li><li><p class=\"facit-rubrik\">Subtraktionsformeln: \\(\\cos(u-v)=\\cos u\\cos v+\\sin u\\sin v\\)</p><div class=\"facit-matte\">\\[\\cos15^\\circ=\\cos45^\\circ\\cos30^\\circ+\\sin45^\\circ\\sin30^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Sätt in de exakta värdena</p><div class=\"facit-matte\">\\[=\\frac{\\sqrt2}{2}\\cdot\\frac{\\sqrt3}{2}+\\frac{\\sqrt2}{2}\\cdot\\frac12=\\frac{\\sqrt6+\\sqrt2}{4}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{\\sqrt6+\\sqrt2}{4}\\)</p></div>",
+    "t": "<p>Bestäm exakt \\(\\sin285^\\circ\\) med en additions- eller subtraktionsformel.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv \\(285^\\circ=330^\\circ-45^\\circ\\)</p><p>Båda vinklarna har kända exakta värden.</p></li><li><p class=\"facit-rubrik\">Subtraktionsformeln: \\(\\sin(u-v)=\\sin u\\cos v-\\cos u\\sin v\\)</p><div class=\"facit-matte\">\\[\\sin285^\\circ=\\sin330^\\circ\\cos45^\\circ-\\cos330^\\circ\\sin45^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Sätt in de exakta värdena</p><div class=\"facit-matte\">\\[=-\\frac12\\cdot\\frac{\\sqrt2}{2}-\\frac{\\sqrt3}{2}\\cdot\\frac{\\sqrt2}{2}=-\\frac{\\sqrt6+\\sqrt2}{4}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-\\frac{\\sqrt6+\\sqrt2}{4}\\)</p></div>",
     "familj": "Använda additionsformler för sinus och cosinus",
     "formaga": [
       "procedur",
@@ -4942,10 +4942,10 @@ window.BANKMATO2 = [
     ],
     "familjNyckel": "additionsformler__anvanda_additionsformler_for_sinus_och_cosinus",
     "svarstyp": "uttryck",
-    "rättSvar": "\\frac{\\sqrt6+\\sqrt2}{4}",
+    "rättSvar": "-\\frac{\\sqrt6+\\sqrt2}{4}",
     "tolerans": null,
     "självrättning": true,
-    "ledtrad": "<p>Vilka två standardvinklar har skillnaden \\(15^\\circ\\)?</p>",
+    "ledtrad": "<p>Vilka två standardvinklar har summan eller skillnaden \\(285^\\circ\\)?</p>",
     "svarFormat": "uttryck",
     "traningsniva": 2,
     "arbetsinsats": 2,
@@ -5045,7 +5045,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "additionsformler__anvanda_additionsformler_for_sinus_och_cosinus",
-    "ledtrad": "<p>Vilken additionsformel hör till uttrycket? Vilket tecken får den andra termen när funktionen är cosinus?</p>",
+    "ledtrad": "<p>Vilken additionsformel hör till uttrycket? Vilket tecken får den andra termen?</p>",
     "spelIntro": "<p>Utveckla.</p><p><small>I svarsrutan kan du skriva \\(\\sqrt{3}\\) som <strong>sqrt(3)</strong>. Skriv trigonometriska funktioner som <strong>sin(x)</strong> och <strong>cos(x)</strong>.</small></p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -5148,8 +5148,8 @@ window.BANKMATO2 = [
     "poang": "2/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Bestäm \\(\\cos15^\\circ\\) exakt.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv \\(15^\\circ=45^\\circ-30^\\circ\\)</p><p>Två standardvinklar med kända värden.</p></li><li><p class=\"facit-rubrik\">Subtraktionsformeln: \\(\\cos(u-v)=\\cos u\\cos v+\\sin u\\sin v\\)</p><div class=\"facit-matte\">\\[\\cos15^\\circ=\\cos45^\\circ\\cos30^\\circ+\\sin45^\\circ\\sin30^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Sätt in och lägg ihop</p><div class=\"facit-matte\">\\[=\\frac{\\sqrt6}{4}+\\frac{\\sqrt2}{4}=\\frac{\\sqrt6+\\sqrt2}{4}\\]</div></li><li><p class=\"facit-rubrik\">Teckenkontroll</p><p>För \\(\\cos(u-v)\\) är det plus mellan produkterna. Det är lätt att blanda ihop med sinusformeln.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{\\sqrt6+\\sqrt2}{4}\\)</p></div>",
+    "t": "<p>Bestäm \\(\\cos\\dfrac{7\\pi}{12}\\) exakt.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv \\(\\frac{7\\pi}{12}=\\frac{\\pi}{3}+\\frac{\\pi}{4}\\)</p><p>Två standardvinklar med kända värden.</p></li><li><p class=\"facit-rubrik\">Additionsformeln: \\(\\cos(u+v)=\\cos u\\cos v-\\sin u\\sin v\\)</p><div class=\"facit-matte\">\\[\\cos\\frac{7\\pi}{12}=\\cos\\frac{\\pi}{3}\\cos\\frac{\\pi}{4}-\\sin\\frac{\\pi}{3}\\sin\\frac{\\pi}{4}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in och förenkla</p><div class=\"facit-matte\">\\[=\\frac{\\sqrt2}{4}-\\frac{\\sqrt6}{4}=\\frac{\\sqrt2-\\sqrt6}{4}\\]</div></li><li><p class=\"facit-rubrik\">Teckenkontroll</p><p>För \\(\\cos(u+v)\\) är det minus mellan produkterna. Svaret är negativt, och det stämmer eftersom \\(\\frac{7\\pi}{12}\\) ligger i andra kvadranten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{\\sqrt2-\\sqrt6}{4}\\)</p></div>",
     "familj": "Använda additionsformler för sinus och cosinus",
     "formaga": [
       "procedur",
@@ -5157,11 +5157,11 @@ window.BANKMATO2 = [
       "resonemang"
     ],
     "svarstyp": "uttryck",
-    "rättSvar": "(sqrt(6)+sqrt(2))/4",
+    "rättSvar": "(sqrt(2)-sqrt(6))/4",
     "tolerans": null,
     "självrättning": true,
     "familjNyckel": "additionsformler__anvanda_additionsformler_for_sinus_och_cosinus",
-    "ledtrad": "<p>Vilka två vinklar med kända exakta värden har differensen \\(15^\\circ\\)?</p>",
+    "ledtrad": "<p>Vilka två vinklar med kända exakta värden har summan \\(\\frac{7\\pi}{12}\\)?</p>",
     "svarFormat": "uttryck",
     "traningsniva": 2,
     "arbetsinsats": 2,
@@ -5662,8 +5662,8 @@ window.BANKMATO2 = [
     "poang": "2/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>En vinkel \\(x\\) ligger i första kvadranten och \\(\\cos x=\\dfrac{12}{13}\\). Bestäm \\(\\cos2x\\) exakt.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Trigonometriska ettan ger \\(\\sin x\\)</p><div class=\"facit-matte\">\\[\\sin^2x=1-\\left(\\frac{12}{13}\\right)^2=\\frac{25}{169}\\]</div></li><li><p class=\"facit-rubrik\">Första kvadranten: sinus positiv</p><div class=\"facit-matte\">\\[\\sin x=\\frac{5}{13}\\]</div></li><li><p class=\"facit-rubrik\">Dubbla vinkeln för cosinus: \\(\\cos2x=\\cos^2x-\\sin^2x\\)</p><div class=\"facit-matte\">\\[\\cos2x=\\frac{144}{169}-\\frac{25}{169}=\\frac{119}{169}\\]</div></li><li><p class=\"facit-rubrik\">Alternativ: \\(\\cos2x=2\\cos^2x-1\\) behöver inte sinus</p><div class=\"facit-matte\">\\[2\\cdot\\frac{144}{169}-1=\\frac{288-169}{169}=\\frac{119}{169}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{119}{169}\\)</p></div>",
+    "t": "<p>En vinkel \\(x\\) ligger i första kvadranten och \\(\\cos x=\\dfrac{24}{25}\\). Bestäm \\(\\cos2x\\) exakt.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Trigonometriska ettan ger \\(\\sin x\\)</p><div class=\"facit-matte\">\\[\\sin^2x=1-\\left(\\frac{24}{25}\\right)^2=\\frac{49}{625}\\]</div></li><li><p class=\"facit-rubrik\">Första kvadranten: sinus positiv</p><div class=\"facit-matte\">\\[\\sin x=\\frac{7}{25}\\]</div></li><li><p class=\"facit-rubrik\">Dubbla vinkeln för cosinus: \\(\\cos2x=\\cos^2x-\\sin^2x\\)</p><div class=\"facit-matte\">\\[\\cos2x=\\frac{576}{625}-\\frac{49}{625}=\\frac{527}{625}\\]</div></li><li><p class=\"facit-rubrik\">Alternativ: \\(\\cos2x=2\\cos^2x-1\\) behöver inte sinus</p><div class=\"facit-matte\">\\[2\\cdot\\frac{576}{625}-1=\\frac{1\\,152-625}{625}=\\frac{527}{625}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{527}{625}\\)</p></div>",
     "familj": "Använda formler för dubbla vinkeln",
     "formaga": [
       "procedur",
@@ -5671,7 +5671,7 @@ window.BANKMATO2 = [
       "resonemang"
     ],
     "svarstyp": "uttryck",
-    "rättSvar": "119/169",
+    "rättSvar": "527/625",
     "tolerans": null,
     "självrättning": true,
     "familjNyckel": "dubbla_vinkeln__anvanda_formler_for_dubbla_vinkeln",
@@ -5903,8 +5903,8 @@ window.BANKMATO2 = [
     "poang": "2/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Om \\(\\sin v=\\dfrac{3}{5}\\) och \\(v\\) ligger i första kvadranten, bestäm \\(\\cos2v\\) exakt.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Formen \\(\\cos2v=1-2\\sin^2v\\) använder bara sinus</p><p>Då behövs inte \\(\\cos v\\) alls.</p></li><li><p class=\"facit-rubrik\">Sätt in \\(\\sin v=\\tfrac35\\)</p><div class=\"facit-matte\">\\[\\cos2v=1-2\\cdot\\left(\\frac35\\right)^2=1-\\frac{18}{25}=\\frac{7}{25}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med \\(\\cos v=\\tfrac45\\)</p><div class=\"facit-matte\">\\[\\cos^2v-\\sin^2v=\\frac{16}{25}-\\frac{9}{25}=\\frac{7}{25}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{7}{25}\\)</p></div>",
+    "t": "<p>Om \\(\\sin v=\\dfrac{8}{17}\\) och \\(v\\) ligger i första kvadranten, bestäm \\(\\cos2v\\) exakt.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Formen \\(\\cos2v=1-2\\sin^2v\\) använder bara sinus</p><p>Då behövs inte \\(\\cos v\\) alls.</p></li><li><p class=\"facit-rubrik\">Sätt in \\(\\sin v=\\tfrac{8}{17}\\)</p><div class=\"facit-matte\">\\[\\cos2v=1-2\\cdot\\left(\\frac{8}{17}\\right)^2=1-\\frac{128}{289}=\\frac{161}{289}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med \\(\\cos v=\\tfrac{15}{17}\\)</p><div class=\"facit-matte\">\\[\\cos^2v-\\sin^2v=\\frac{225}{289}-\\frac{64}{289}=\\frac{161}{289}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{161}{289}\\)</p></div>",
     "familj": "Använda formler för dubbla vinkeln",
     "formaga": [
       "procedur",
@@ -5912,7 +5912,7 @@ window.BANKMATO2 = [
     ],
     "familjNyckel": "dubbla_vinkeln__anvanda_formler_for_dubbla_vinkeln",
     "svarstyp": "uttryck",
-    "rättSvar": "7/25",
+    "rättSvar": "161/289",
     "tolerans": null,
     "självrättning": true,
     "ledtrad": "<p>Vilken form av \\(\\cos2v\\) innehåller bara sinus?</p>",
@@ -6273,8 +6273,8 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>Förenkla.</p>\n<p>a) \\(\\sin^2x+\\cos^2x\\)<br>\nb) \\(1-\\cos^2x\\)<br>\nc) \\(\\dfrac{\\sin^2x+\\cos^2x}{\\cos x}\\)<br>\nd) \\(\\dfrac{1-\\sin^2x}{\\cos x}\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Trigonometriska ettan: \\(\\sin^2x+\\cos^2x=1\\)</p><p>Uttrycket är precis vänsterledet i ettan.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ettan omskriven: flytta \\(\\cos^2x\\)</p><div class=\"facit-matte\">\\[1-\\cos^2x=\\sin^2x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\sin^2x\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Täljaren är trigonometriska ettan</p><div class=\"facit-matte\">\\[\\frac{\\sin^2x+\\cos^2x}{\\cos x}=\\frac{1}{\\cos x}\\]</div></li><li><p class=\"facit-rubrik\">Där uttrycket är definierat</p><p>Nämnaren kräver \\(\\cos x\\neq0\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{\\cos x}\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Täljaren: \\(1-\\sin^2x=\\cos^2x\\)</p><div class=\"facit-matte\">\\[\\frac{1-\\sin^2x}{\\cos x}=\\frac{\\cos^2x}{\\cos x}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med \\(\\cos x\\) (där \\(\\cos x\\neq0\\))</p><div class=\"facit-matte\">\\[\\frac{\\cos^2x}{\\cos x}=\\cos x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\cos x\\)</p></div></div></div></div>",
+    "t": "<p>Förenkla.</p>\n<p>a) \\(\\sin^2x+\\cos^2x\\)<br>\nb) \\(1-\\cos^2x\\)<br>\nc) \\(\\dfrac{\\sin^2x+\\cos^2x}{\\cos x}\\)<br>\nd) \\(\\dfrac{3-3\\sin^2x}{\\cos x}\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Trigonometriska ettan: \\(\\sin^2x+\\cos^2x=1\\)</p><p>Uttrycket är precis vänsterledet i ettan.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ettan omskriven: flytta \\(\\cos^2x\\)</p><div class=\"facit-matte\">\\[1-\\cos^2x=\\sin^2x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\sin^2x\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Täljaren är trigonometriska ettan</p><div class=\"facit-matte\">\\[\\frac{\\sin^2x+\\cos^2x}{\\cos x}=\\frac{1}{\\cos x}\\]</div></li><li><p class=\"facit-rubrik\">Där uttrycket är definierat</p><p>Nämnaren kräver \\(\\cos x\\neq0\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{\\cos x}\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Täljaren: \\(3(1-\\sin^2x)=3\\cos^2x\\)</p><div class=\"facit-matte\">\\[\\frac{3-3\\sin^2x}{\\cos x}=\\frac{3\\cos^2x}{\\cos x}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med \\(\\cos x\\) (där \\(\\cos x\\neq0\\))</p><div class=\"facit-matte\">\\[\\frac{3\\cos^2x}{\\cos x}=3\\cos x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3\\cos x\\)</p></div></div></div></div>",
     "familj": "Trigonometriska ettan och identiteter",
     "formaga": [
       "procedur"
@@ -6284,7 +6284,7 @@ window.BANKMATO2 = [
       1,
       "sin(x)^2",
       "(1)/(cos(x))",
-      "cos(x)"
+      "3*cos(x)"
     ],
     "tolerans": [
       null,
@@ -6345,8 +6345,8 @@ window.BANKMATO2 = [
       },
       {
         "etikett": "d",
-        "fraga": "<p>\\(\\dfrac{1-\\sin^2x}{\\cos x}\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Täljaren: \\(1-\\sin^2x=\\cos^2x\\)</p><div class=\"facit-matte\">\\[\\frac{1-\\sin^2x}{\\cos x}=\\frac{\\cos^2x}{\\cos x}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med \\(\\cos x\\) (där \\(\\cos x\\neq0\\))</p><div class=\"facit-matte\">\\[\\frac{\\cos^2x}{\\cos x}=\\cos x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\cos x\\)</p></div>",
+        "fraga": "<p>\\(\\dfrac{3-3\\sin^2x}{\\cos x}\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Täljaren: \\(3(1-\\sin^2x)=3\\cos^2x\\)</p><div class=\"facit-matte\">\\[\\frac{3-3\\sin^2x}{\\cos x}=\\frac{3\\cos^2x}{\\cos x}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med \\(\\cos x\\) (där \\(\\cos x\\neq0\\))</p><div class=\"facit-matte\">\\[\\frac{3\\cos^2x}{\\cos x}=3\\cos x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3\\cos x\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
@@ -6427,17 +6427,17 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>Förenkla.</p><p>a) \\(1-\\sin^2x\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(\\cos^2x-1\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(\\frac{1-\\cos^2x}{\\sin x}\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\sin^2x+2\\cos^2x-1\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ettan omskriven: \\(\\cos^2x=1-\\sin^2x\\)</p><p>Uttrycket \\(1-\\sin^2x\\) är högerledet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\cos^2x\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Trigonometriska ettan: \\(\\sin^2x+\\cos^2x=1\\)</p><p>Det ger \\(\\cos^2x=1-\\sin^2x\\).</p><div class=\"facit-matte\">\\[\\cos^2x-1=(1-\\sin^2x)-1=-\\sin^2x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-\\sin^2x\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Täljaren: \\(1-\\cos^2x=\\sin^2x\\)</p><div class=\"facit-matte\">\\[\\frac{1-\\cos^2x}{\\sin x}=\\frac{\\sin^2x}{\\sin x}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med \\(\\sin x\\) (där \\(\\sin x\\neq0\\))</p><div class=\"facit-matte\">\\[\\frac{\\sin^2x}{\\sin x}=\\sin x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\sin x\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela upp \\(2\\cos^2x\\) så att ettan syns</p><div class=\"facit-matte\">\\[\\sin^2x+2\\cos^2x-1=(\\sin^2x+\\cos^2x)+\\cos^2x-1\\]</div></li><li><p class=\"facit-rubrik\">Byt \\(\\sin^2x+\\cos^2x\\) mot 1</p><div class=\"facit-matte\">\\[1+\\cos^2x-1=\\cos^2x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\cos^2x\\)</p></div></div></div></div>",
+    "t": "<p>Förenkla.</p><p>a) \\(2-2\\sin^2x\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(\\cos^2x-1\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(\\frac{1-\\cos^2x}{2\\sin x}\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\sin^2x+2\\cos^2x-1\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ettan omskriven: \\(\\cos^2x=1-\\sin^2x\\)</p><p>Bryt ut 2: \\(2-2\\sin^2x=2(1-\\sin^2x)\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2\\cos^2x\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Trigonometriska ettan: \\(\\sin^2x+\\cos^2x=1\\)</p><p>Det ger \\(\\cos^2x=1-\\sin^2x\\).</p><div class=\"facit-matte\">\\[\\cos^2x-1=(1-\\sin^2x)-1=-\\sin^2x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-\\sin^2x\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Täljaren: \\(1-\\cos^2x=\\sin^2x\\)</p><div class=\"facit-matte\">\\[\\frac{1-\\cos^2x}{2\\sin x}=\\frac{\\sin^2x}{2\\sin x}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med \\(\\sin x\\) (där \\(\\sin x\\neq0\\))</p><div class=\"facit-matte\">\\[\\frac{\\sin^2x}{2\\sin x}=\\frac{\\sin x}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{\\sin x}{2}\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela upp \\(2\\cos^2x\\) så att ettan syns</p><div class=\"facit-matte\">\\[\\sin^2x+2\\cos^2x-1=(\\sin^2x+\\cos^2x)+\\cos^2x-1\\]</div></li><li><p class=\"facit-rubrik\">Byt \\(\\sin^2x+\\cos^2x\\) mot 1</p><div class=\"facit-matte\">\\[1+\\cos^2x-1=\\cos^2x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\cos^2x\\)</p></div></div></div></div>",
     "familj": "Trigonometriska ettan och identiteter",
     "formaga": [
       "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
-      "cos(x)^2",
+      "2*cos(x)^2",
       "-sin(x)^2",
-      "sin(x)",
+      "sin(x)/2",
       "cos(x)^2"
     ],
     "tolerans": [
@@ -6469,13 +6469,13 @@ window.BANKMATO2 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "<p>\\(1-\\sin^2x\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ettan omskriven: \\(\\cos^2x=1-\\sin^2x\\)</p><p>Uttrycket \\(1-\\sin^2x\\) är högerledet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\cos^2x\\)</p></div>",
+        "fraga": "<p>\\(2-2\\sin^2x\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ettan omskriven: \\(\\cos^2x=1-\\sin^2x\\)</p><p>Bryt ut 2: \\(2-2\\sin^2x=2(1-\\sin^2x)\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2\\cos^2x\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
         "arbetsinsats": 1,
-        "ledtrad": "<p>Hur kan 1 skrivas med sinus och cosinus?</p>"
+        "ledtrad": "<p>Vad kan du bryta ut? Hur kan 1 skrivas med sinus och cosinus?</p>"
       },
       {
         "etikett": "b",
@@ -6489,8 +6489,8 @@ window.BANKMATO2 = [
       },
       {
         "etikett": "c",
-        "fraga": "<p>\\(\\frac{1-\\cos^2x}{\\sin x}\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Täljaren: \\(1-\\cos^2x=\\sin^2x\\)</p><div class=\"facit-matte\">\\[\\frac{1-\\cos^2x}{\\sin x}=\\frac{\\sin^2x}{\\sin x}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med \\(\\sin x\\) (där \\(\\sin x\\neq0\\))</p><div class=\"facit-matte\">\\[\\frac{\\sin^2x}{\\sin x}=\\sin x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\sin x\\)</p></div>",
+        "fraga": "<p>\\(\\frac{1-\\cos^2x}{2\\sin x}\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Täljaren: \\(1-\\cos^2x=\\sin^2x\\)</p><div class=\"facit-matte\">\\[\\frac{1-\\cos^2x}{2\\sin x}=\\frac{\\sin^2x}{2\\sin x}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med \\(\\sin x\\) (där \\(\\sin x\\neq0\\))</p><div class=\"facit-matte\">\\[\\frac{\\sin^2x}{2\\sin x}=\\frac{\\sin x}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{\\sin x}{2}\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
@@ -6509,7 +6509,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "trig_identiteter__trigonometriska_ettan_och_identiteter",
-    "ledtrad": "<p>Hur kan 1 skrivas med sinus och cosinus? Vad blir kvar i uttrycket då?</p>",
+    "ledtrad": "<p>Vad kan du bryta ut? Hur kan 1 skrivas med sinus och cosinus? Vad blir kvar i uttrycket då?</p>",
     "spelIntro": "<p>Förenkla.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -7337,18 +7337,18 @@ window.BANKMATO2 = [
     "poang": "1/0/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>Skriv \\(\\cos^2x-\\sin^2x\\) med en enda trigonometrisk funktion.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dubbla vinkeln för cosinus: \\(\\cos2x=\\cos^2x-\\sin^2x\\)</p><p>Vänsterledet \\(\\cos^2x-\\sin^2x\\) är precis högerledet i formeln.</p></li><li><p class=\"facit-rubrik\">Läs formeln baklänges</p><div class=\"facit-matte\">\\[\\cos^2x-\\sin^2x=\\cos2x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\cos2x\\)</p></div>",
+    "t": "<p>Skriv \\(\\cos^25x-\\sin^25x\\) med en enda trigonometrisk funktion.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dubbla vinkeln för cosinus: \\(\\cos2x=\\cos^2x-\\sin^2x\\)</p><p>Uttrycket är formelns högerled med \\(5x\\) i stället för \\(x\\).</p></li><li><p class=\"facit-rubrik\">Läs formeln baklänges</p><div class=\"facit-matte\">\\[\\cos^25x-\\sin^25x=\\cos(2\\cdot5x)=\\cos10x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\cos10x\\)</p></div>",
     "familj": "Visa och förenkla med formler för dubbla vinkeln",
     "formaga": [
       "procedur"
     ],
     "svarstyp": "uttryck",
-    "rättSvar": "cos(2x)",
+    "rättSvar": "cos(10x)",
     "tolerans": null,
     "självrättning": true,
     "familjNyckel": "dubbla_vinkeln__visa_och_forenkla_med_formler_for_dubbla_vinkeln",
-    "ledtrad": "<p>Vilken av formlerna för \\(\\cos2x\\) har exakt detta vänsterled?</p>",
+    "ledtrad": "<p>Vilken av formlerna för \\(\\cos2x\\) är en skillnad mellan två kvadrater?</p>",
     "svarFormat": "uttryck",
     "traningsniva": 1,
     "arbetsinsats": 1,
@@ -8081,8 +8081,8 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>Förenkla.</p><p>a) \\(3-3\\sin^2x\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(2-2\\cos^2x\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(\\sin^2x+\\cos^2x+3\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(2\\sin x\\cos x\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Trigonometriska ettan: \\(\\sin^2x+\\cos^2x=1\\)</p><p>Det ger \\(1-\\sin^2x=\\cos^2x\\). Bryt först ut 3.</p><div class=\"facit-matte\">\\[3-3\\sin^2x=3(1-\\sin^2x)=3\\cos^2x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3\\cos^2x\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Trigonometriska ettan: \\(\\sin^2x+\\cos^2x=1\\)</p><p>Det ger \\(1-\\cos^2x=\\sin^2x\\). Bryt först ut 2.</p><div class=\"facit-matte\">\\[2-2\\cos^2x=2(1-\\cos^2x)=2\\sin^2x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2\\sin^2x\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Trigonometriska ettan: \\(\\sin^2x+\\cos^2x=1\\)</p><div class=\"facit-matte\">\\[\\sin^2x+\\cos^2x+3=1+3=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dubbla vinkeln för sinus: \\(\\sin2x=2\\sin x\\cos x\\)</p><p>Produkten \\(2\\sin x\\cos x\\) är högerledet i formeln.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\sin2x\\)</p></div></div></div></div>",
+    "t": "<p>Förenkla.</p><p>a) \\(3-3\\sin^2x\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(2-2\\cos^2x\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(\\sin^2x+\\cos^2x+3\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(8\\sin x\\cos x\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Trigonometriska ettan: \\(\\sin^2x+\\cos^2x=1\\)</p><p>Det ger \\(1-\\sin^2x=\\cos^2x\\). Bryt först ut 3.</p><div class=\"facit-matte\">\\[3-3\\sin^2x=3(1-\\sin^2x)=3\\cos^2x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3\\cos^2x\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Trigonometriska ettan: \\(\\sin^2x+\\cos^2x=1\\)</p><p>Det ger \\(1-\\cos^2x=\\sin^2x\\). Bryt först ut 2.</p><div class=\"facit-matte\">\\[2-2\\cos^2x=2(1-\\cos^2x)=2\\sin^2x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2\\sin^2x\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Trigonometriska ettan: \\(\\sin^2x+\\cos^2x=1\\)</p><div class=\"facit-matte\">\\[\\sin^2x+\\cos^2x+3=1+3=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dubbla vinkeln för sinus: \\(\\sin2x=2\\sin x\\cos x\\)</p><p>\\(8\\sin x\\cos x=4\\cdot2\\sin x\\cos x\\), alltså fyra gånger högerledet i formeln.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4\\sin2x\\)</p></div></div></div></div>",
     "familj": "Visa och förenkla med formler för dubbla vinkeln",
     "formaga": [
       "procedur"
@@ -8092,7 +8092,7 @@ window.BANKMATO2 = [
       "3*cos(x)^2",
       "2*sin(x)^2",
       4,
-      "sin(2x)"
+      "4*sin(2x)"
     ],
     "tolerans": [
       null,
@@ -8153,13 +8153,13 @@ window.BANKMATO2 = [
       },
       {
         "etikett": "d",
-        "fraga": "<p>\\(2\\sin x\\cos x\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dubbla vinkeln för sinus: \\(\\sin2x=2\\sin x\\cos x\\)</p><p>Produkten \\(2\\sin x\\cos x\\) är högerledet i formeln.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\sin2x\\)</p></div>",
+        "fraga": "<p>\\(8\\sin x\\cos x\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dubbla vinkeln för sinus: \\(\\sin2x=2\\sin x\\cos x\\)</p><p>\\(8\\sin x\\cos x=4\\cdot2\\sin x\\cos x\\), alltså fyra gånger högerledet i formeln.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4\\sin2x\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
         "arbetsinsats": 1,
-        "ledtrad": "<p>Vilken formel för dubbla vinkeln har samma form?</p>"
+        "ledtrad": "<p>Vilken formel för dubbla vinkeln innehåller produkten? Hur många gånger ryms den i uttrycket?</p>"
       }
     ],
     "familjNyckel": "dubbla_vinkeln__visa_och_forenkla_med_formler_for_dubbla_vinkeln",
@@ -8643,20 +8643,20 @@ window.BANKMATO2 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Skriv \\(2\\sin x\\cos x\\) som en enda trigonometrisk funktion.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dubbla vinkeln för sinus: \\(\\sin2x=2\\sin x\\cos x\\)</p><p>Produkten \\(2\\sin x\\cos x\\) är formelns högerled.</p></li><li><p class=\"facit-rubrik\">Läs formeln baklänges</p><div class=\"facit-matte\">\\[2\\sin x\\cos x=\\sin2x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\sin2x\\)</p></div>",
+    "t": "<p>Skriv \\(2\\sin3x\\cos3x\\) som en enda trigonometrisk funktion.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dubbla vinkeln för sinus: \\(\\sin2x=2\\sin x\\cos x\\)</p><p>Uttrycket är formelns högerled med \\(3x\\) i stället för \\(x\\).</p></li><li><p class=\"facit-rubrik\">Läs formeln baklänges</p><div class=\"facit-matte\">\\[2\\sin3x\\cos3x=\\sin(2\\cdot3x)=\\sin6x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\sin6x\\)</p></div>",
     "familj": "Använda formler för dubbla vinkeln",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "uttryck",
-    "rättSvar": "sin(2x)",
+    "rättSvar": "sin(6x)",
     "tolerans": null,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Vilken formel för dubbla vinkeln innehåller produkten \\(\\sin x\\cos x\\)?</p>",
+    "ledtrad": "<p>Vilken formel för dubbla vinkeln innehåller en produkt av sinus och cosinus?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -8674,13 +8674,13 @@ window.BANKMATO2 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Skriv \\(6\\sin x\\cos x\\) som en enda trigonometrisk funktion.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dubbla vinkeln för sinus: \\(\\sin2x=2\\sin x\\cos x\\)</p><p>Produkten av sinus och cosinus står i formelns högerled.</p></li><li><p class=\"facit-rubrik\">Bryt ut 3 så att \\(2\\sin x\\cos x\\) blir kvar</p><div class=\"facit-matte\">\\[\\begin{aligned}6\\sin x\\cos x&=3\\cdot2\\sin x\\cos x\\\\&=3\\sin2x\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3\\sin2x\\)</p></div>",
+    "t": "<p>Skriv \\(10\\sin x\\cos x\\) som en enda trigonometrisk funktion.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dubbla vinkeln för sinus: \\(\\sin2x=2\\sin x\\cos x\\)</p><p>Produkten av sinus och cosinus står i formelns högerled.</p></li><li><p class=\"facit-rubrik\">Bryt ut 5 så att \\(2\\sin x\\cos x\\) blir kvar</p><div class=\"facit-matte\">\\[\\begin{aligned}10\\sin x\\cos x&=5\\cdot2\\sin x\\cos x\\\\&=5\\sin2x\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5\\sin2x\\)</p></div>",
     "familj": "Använda formler för dubbla vinkeln",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "uttryck",
-    "rättSvar": "3*sin(2x)",
+    "rättSvar": "5*sin(2x)",
     "tolerans": null,
     "självrättning": true,
     "formaga": [
@@ -8768,13 +8768,13 @@ window.BANKMATO2 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Det gäller att \\(\\sin v=0{,}6\\) och \\(\\cos v=0{,}8\\). Bestäm \\(\\sin2v\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dubbla vinkeln: \\(\\sin2v=2\\sin v\\cos v\\)</p><p>Både sinus och cosinus är givna.</p></li><li><p class=\"facit-rubrik\">Sätt in \\(\\sin v=0{,}6\\) och \\(\\cos v=0{,}8\\)</p><div class=\"facit-matte\">\\[\\sin2v=2\\cdot0{,}6\\cdot0{,}8=0{,}96\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,96</p></div>",
+    "t": "<p>Det gäller att \\(\\sin v=0{,}28\\) och \\(\\cos v=0{,}96\\). Bestäm \\(\\sin2v\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dubbla vinkeln: \\(\\sin2v=2\\sin v\\cos v\\)</p><p>Både sinus och cosinus är givna.</p></li><li><p class=\"facit-rubrik\">Sätt in \\(\\sin v=0{,}28\\) och \\(\\cos v=0{,}96\\)</p><div class=\"facit-matte\">\\[\\sin2v=2\\cdot0{,}28\\cdot0{,}96=0{,}5376\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,5376</p></div>",
     "familj": "Använda formler för dubbla vinkeln",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "numeriskt",
-    "rättSvar": 0.96,
+    "rättSvar": 0.5376,
     "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
@@ -9063,8 +9063,8 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Lös ekvationerna. Ange alla lösningar.</p><p>a) \\(\\sin x=0\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(\\cos x=-1\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(\\tan x=\\sqrt3\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\sin x=\\frac12\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sinus är \\(y\\)-koordinaten: noll i \\((1,0)\\) och \\((-1,0)\\)</p><p>Det sker vid \\(0^\\circ\\) och \\(180^\\circ\\) under ett varv.</p></li><li><p class=\"facit-rubrik\">Nollställena kommer var \\(180^\\circ\\)</p><div class=\"facit-matte\">\\[x=180^\\circ n\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=180^\\circ n\\), där \\(n\\in\\mathbb Z\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cosinus är \\(x\\)-koordinaten: \\(-1\\) i punkten \\((-1,0)\\)</p><p>Det sker vid \\(180^\\circ\\), en gång per varv.</p></li><li><p class=\"facit-rubrik\">Cosinus har perioden \\(360^\\circ\\)</p><div class=\"facit-matte\">\\[x=180^\\circ+360^\\circ n\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=180^\\circ+360^\\circ n\\), där \\(n\\in\\mathbb Z\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grundlösning: \\(\\tan60^\\circ=\\sqrt3\\)</p><p>En grundlösning räcker för tangens.</p></li><li><p class=\"facit-rubrik\">Tangens har perioden \\(180^\\circ\\)</p><div class=\"facit-matte\">\\[x=60^\\circ+180^\\circ n\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=60^\\circ+180^\\circ n\\), där \\(n\\in\\mathbb Z\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Referensvinkel: \\(\\sin30^\\circ=\\tfrac12\\)</p><p>Sinus är positiv i första och andra kvadranten: \\(30^\\circ\\) och \\(150^\\circ\\).</p></li><li><p class=\"facit-rubrik\">Sinus har perioden \\(360^\\circ\\)</p><div class=\"facit-matte\">\\[x=30^\\circ+360^\\circ n\\quad\\text{eller}\\quad x=150^\\circ+360^\\circ n\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=30^\\circ+360^\\circ n\\) eller \\(x=150^\\circ+360^\\circ n\\), där \\(n\\in\\mathbb Z\\)</p></div></div></div></div>",
+    "t": "<p>Lös ekvationerna. Ange alla lösningar.</p><p>a) \\(\\sin x=0\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(\\cos x=-1\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(\\tan x=\\sqrt3\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\sin x=\\frac{\\sqrt2}{2}\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sinus är \\(y\\)-koordinaten: noll i \\((1,0)\\) och \\((-1,0)\\)</p><p>Det sker vid \\(0^\\circ\\) och \\(180^\\circ\\) under ett varv.</p></li><li><p class=\"facit-rubrik\">Nollställena kommer var \\(180^\\circ\\)</p><div class=\"facit-matte\">\\[x=180^\\circ n\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=180^\\circ n\\), där \\(n\\in\\mathbb Z\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cosinus är \\(x\\)-koordinaten: \\(-1\\) i punkten \\((-1,0)\\)</p><p>Det sker vid \\(180^\\circ\\), en gång per varv.</p></li><li><p class=\"facit-rubrik\">Cosinus har perioden \\(360^\\circ\\)</p><div class=\"facit-matte\">\\[x=180^\\circ+360^\\circ n\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=180^\\circ+360^\\circ n\\), där \\(n\\in\\mathbb Z\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grundlösning: \\(\\tan60^\\circ=\\sqrt3\\)</p><p>En grundlösning räcker för tangens.</p></li><li><p class=\"facit-rubrik\">Tangens har perioden \\(180^\\circ\\)</p><div class=\"facit-matte\">\\[x=60^\\circ+180^\\circ n\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=60^\\circ+180^\\circ n\\), där \\(n\\in\\mathbb Z\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Referensvinkel: \\(\\sin45^\\circ=\\frac{\\sqrt2}{2}\\)</p><p>Sinus är positiv i första och andra kvadranten: \\(45^\\circ\\) och \\(180^\\circ-45^\\circ=135^\\circ\\).</p></li><li><p class=\"facit-rubrik\">Sinus har perioden \\(360^\\circ\\)</p><div class=\"facit-matte\">\\[x=45^\\circ+360^\\circ n\\quad\\text{eller}\\quad x=135^\\circ+360^\\circ n\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=45^\\circ+360^\\circ n\\) eller \\(x=135^\\circ+360^\\circ n\\), där \\(n\\in\\mathbb Z\\)</p></div></div></div></div>",
     "familj": "Trigonometriska ekvationer med generell lösning",
     "formaga": [
       "procedur"
@@ -9135,8 +9135,8 @@ window.BANKMATO2 = [
       },
       {
         "etikett": "d",
-        "fraga": "<p>\\(\\sin x=\\frac12\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Referensvinkel: \\(\\sin30^\\circ=\\tfrac12\\)</p><p>Sinus är positiv i första och andra kvadranten: \\(30^\\circ\\) och \\(150^\\circ\\).</p></li><li><p class=\"facit-rubrik\">Sinus har perioden \\(360^\\circ\\)</p><div class=\"facit-matte\">\\[x=30^\\circ+360^\\circ n\\quad\\text{eller}\\quad x=150^\\circ+360^\\circ n\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=30^\\circ+360^\\circ n\\) eller \\(x=150^\\circ+360^\\circ n\\), där \\(n\\in\\mathbb Z\\)</p></div>",
+        "fraga": "<p>\\(\\sin x=\\frac{\\sqrt2}{2}\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Referensvinkel: \\(\\sin45^\\circ=\\frac{\\sqrt2}{2}\\)</p><p>Sinus är positiv i första och andra kvadranten: \\(45^\\circ\\) och \\(180^\\circ-45^\\circ=135^\\circ\\).</p></li><li><p class=\"facit-rubrik\">Sinus har perioden \\(360^\\circ\\)</p><div class=\"facit-matte\">\\[x=45^\\circ+360^\\circ n\\quad\\text{eller}\\quad x=135^\\circ+360^\\circ n\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=45^\\circ+360^\\circ n\\) eller \\(x=135^\\circ+360^\\circ n\\), där \\(n\\in\\mathbb Z\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
@@ -9643,8 +9643,8 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Ange alla lösningar i grader.</p><p>a) \\(\\sin x=0\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(\\cos x=0\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(\\tan x=\\sqrt3\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\cos x=1\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sinus (y-koordinaten) är noll vid \\(0^\\circ\\) och \\(180^\\circ\\)</p><p>Sedan upprepas nollställena varje halvt varv.</p></li><li><p class=\"facit-rubrik\">Avståndet mellan nollställena är \\(180^\\circ\\)</p><div class=\"facit-matte\">\\[x=180^\\circ n\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=180^\\circ n\\), där \\(n\\in\\mathbb Z\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cosinus (x-koordinaten) är noll vid \\(90^\\circ\\) och \\(270^\\circ\\)</p><p>Punkterna rakt upp och rakt ned på cirkeln.</p></li><li><p class=\"facit-rubrik\">Avståndet mellan nollställena är \\(180^\\circ\\)</p><div class=\"facit-matte\">\\[x=90^\\circ+180^\\circ n\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=90^\\circ+180^\\circ n\\), där \\(n\\in\\mathbb Z\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grundlösning: \\(\\tan60^\\circ=\\sqrt3\\)</p><p>Tangens upprepar sig efter ett halvt varv.</p></li><li><p class=\"facit-rubrik\">Tangens har perioden \\(180^\\circ\\)</p><div class=\"facit-matte\">\\[x=60^\\circ+180^\\circ n\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=60^\\circ+180^\\circ n\\), där \\(n\\in\\mathbb Z\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cosinus är 1 i punkten \\((1,0)\\)</p><p>Det sker vid \\(0^\\circ\\) och sedan efter varje helt varv.</p></li><li><p class=\"facit-rubrik\">Cosinus har perioden \\(360^\\circ\\)</p><div class=\"facit-matte\">\\[x=360^\\circ n\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=360^\\circ n\\), där \\(n\\in\\mathbb Z\\)</p></div></div></div></div>",
+    "t": "<p>Ange alla lösningar i grader.</p><p>a) \\(\\sin x=-1\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(\\cos x=0\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(\\tan x=-1\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\cos x=1\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sinus (\\(y\\)-koordinaten) är \\(-1\\) bara längst ned på enhetscirkeln</p><p>Där är vinkeln \\(270^\\circ\\).</p></li><li><p class=\"facit-rubrik\">Sinus har perioden \\(360^\\circ\\)</p><div class=\"facit-matte\">\\[x=270^\\circ+360^\\circ n\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=270^\\circ+360^\\circ n\\), där \\(n\\in\\mathbb Z\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cosinus (x-koordinaten) är noll vid \\(90^\\circ\\) och \\(270^\\circ\\)</p><p>Punkterna rakt upp och rakt ned på cirkeln.</p></li><li><p class=\"facit-rubrik\">Avståndet mellan nollställena är \\(180^\\circ\\)</p><div class=\"facit-matte\">\\[x=90^\\circ+180^\\circ n\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=90^\\circ+180^\\circ n\\), där \\(n\\in\\mathbb Z\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grundlösning: \\(\\tan135^\\circ=-1\\)</p><p>Tangens är \\(-1\\) där \\(y\\)-koordinaten och \\(x\\)-koordinaten är lika stora men har olika tecken.</p></li><li><p class=\"facit-rubrik\">Tangens har perioden \\(180^\\circ\\)</p><div class=\"facit-matte\">\\[x=135^\\circ+180^\\circ n\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=135^\\circ+180^\\circ n\\), där \\(n\\in\\mathbb Z\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cosinus är 1 i punkten \\((1,0)\\)</p><p>Det sker vid \\(0^\\circ\\) och sedan efter varje helt varv.</p></li><li><p class=\"facit-rubrik\">Cosinus har perioden \\(360^\\circ\\)</p><div class=\"facit-matte\">\\[x=360^\\circ n\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=360^\\circ n\\), där \\(n\\in\\mathbb Z\\)</p></div></div></div></div>",
     "familj": "Trigonometriska ekvationer med generell lösning",
     "formaga": [
       "procedur"
@@ -9669,19 +9669,19 @@ window.BANKMATO2 = [
       false
     ],
     "familjNyckel": "trig_grundekvationer__trigonometriska_ekvationer_med_generell_losning",
-    "ledtrad": "<p>Använd enhetscirkeln: var är \\(y\\)-koordinaten 0, \\(x\\)-koordinaten 0 och så vidare? Ange alla lösningar med perioden.</p>",
+    "ledtrad": "<p>Använd enhetscirkeln: var är \\(y\\)-koordinaten \\(-1\\), \\(x\\)-koordinaten 0 och så vidare? Ange alla lösningar med perioden.</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Ange alla lösningar i grader.</p>",
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "<p>\\(\\sin x=0\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sinus (y-koordinaten) är noll vid \\(0^\\circ\\) och \\(180^\\circ\\)</p><p>Sedan upprepas nollställena varje halvt varv.</p></li><li><p class=\"facit-rubrik\">Avståndet mellan nollställena är \\(180^\\circ\\)</p><div class=\"facit-matte\">\\[x=180^\\circ n\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=180^\\circ n\\), där \\(n\\in\\mathbb Z\\)</p></div>",
+        "fraga": "<p>\\(\\sin x=-1\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sinus (\\(y\\)-koordinaten) är \\(-1\\) bara längst ned på enhetscirkeln</p><p>Där är vinkeln \\(270^\\circ\\).</p></li><li><p class=\"facit-rubrik\">Sinus har perioden \\(360^\\circ\\)</p><div class=\"facit-matte\">\\[x=270^\\circ+360^\\circ n\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=270^\\circ+360^\\circ n\\), där \\(n\\in\\mathbb Z\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
         "arbetsinsats": 1,
-        "ledtrad": "<p>Var på enhetscirkeln är \\(y\\)-koordinaten 0?</p>"
+        "ledtrad": "<p>Var på enhetscirkeln är \\(y\\)-koordinaten \\(-1\\)? Hur långt är det tills du är där igen?</p>"
       },
       {
         "etikett": "b",
@@ -9695,13 +9695,13 @@ window.BANKMATO2 = [
       },
       {
         "etikett": "c",
-        "fraga": "<p>\\(\\tan x=\\sqrt3\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grundlösning: \\(\\tan60^\\circ=\\sqrt3\\)</p><p>Tangens upprepar sig efter ett halvt varv.</p></li><li><p class=\"facit-rubrik\">Tangens har perioden \\(180^\\circ\\)</p><div class=\"facit-matte\">\\[x=60^\\circ+180^\\circ n\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=60^\\circ+180^\\circ n\\), där \\(n\\in\\mathbb Z\\)</p></div>",
+        "fraga": "<p>\\(\\tan x=-1\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grundlösning: \\(\\tan135^\\circ=-1\\)</p><p>Tangens är \\(-1\\) där \\(y\\)-koordinaten och \\(x\\)-koordinaten är lika stora men har olika tecken.</p></li><li><p class=\"facit-rubrik\">Tangens har perioden \\(180^\\circ\\)</p><div class=\"facit-matte\">\\[x=135^\\circ+180^\\circ n\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=135^\\circ+180^\\circ n\\), där \\(n\\in\\mathbb Z\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
         "arbetsinsats": 1,
-        "ledtrad": "<p>Vilken standardvinkel har tangensvärdet \\(\\sqrt3\\)? Hur lång är perioden för tangens?</p>"
+        "ledtrad": "<p>Vad gäller för punktens koordinater när kvoten är \\(-1\\)? Hur lång är perioden för tangens?</p>"
       },
       {
         "etikett": "d",
@@ -9788,7 +9788,7 @@ window.BANKMATO2 = [
       true
     ],
     "familjNyckel": "trig_grundekvationer__grundlaggande_trigonometriska_ekvationer",
-    "ledtrad": "<p>Vilka kvadranter är möjliga med det tecknet? Vilken vinkel ligger i var och en av dem?</p>",
+    "ledtrad": "<p>I vilka kvadranter har funktionen det tecknet? Vilken vinkel ligger i var och en av dem?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Lös i intervallet \\(0^\\circ\\le x&lt;360^\\circ\\).</p>",
     "spelDelar": [
@@ -10573,8 +10573,8 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Lös i intervallet \\(0^\\circ\\le x&lt;360^\\circ\\).</p><p>a) \\(2\\sin x=\\sqrt3\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(3\\cos x=-\\frac32\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(\\tan x=-1\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(4\\cos x=0\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela med 2</p><div class=\"facit-matte\">\\[\\sin x=\\frac{\\sqrt3}{2}\\]</div></li><li><p class=\"facit-rubrik\">Referensvinkel \\(60^\\circ\\), sinus positiv i första och andra kvadranten</p><div class=\"facit-matte\">\\[x=60^\\circ,\\quad x=120^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=60^\\circ\\) eller \\(x=120^\\circ\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela med 3</p><div class=\"facit-matte\">\\[\\cos x=-\\frac12\\]</div></li><li><p class=\"facit-rubrik\">Referensvinkel \\(60^\\circ\\), cosinus negativ i andra och tredje kvadranten</p><div class=\"facit-matte\">\\[x=120^\\circ,\\quad x=240^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=120^\\circ\\) eller \\(x=240^\\circ\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Referensvinkel: \\(\\tan45^\\circ=1\\)</p><p>Tangens negativ: andra och fjärde kvadranten.</p></li><li><p class=\"facit-rubrik\">Vinklarna</p><div class=\"facit-matte\">\\[x=180^\\circ-45^\\circ=135^\\circ,\\quad x=360^\\circ-45^\\circ=315^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=135^\\circ\\) eller \\(x=315^\\circ\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela med 4</p><div class=\"facit-matte\">\\[\\cos x=0\\]</div></li><li><p class=\"facit-rubrik\">Cosinus är noll rakt upp och rakt ned</p><div class=\"facit-matte\">\\[x=90^\\circ,\\quad x=270^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=90^\\circ\\) eller \\(x=270^\\circ\\)</p></div></div></div></div>",
+    "t": "<p>Lös i intervallet \\(0^\\circ\\le x&lt;360^\\circ\\).</p><p>a) \\(2\\sin x=\\sqrt3\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(3\\cos x=-\\frac32\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(\\tan x=-1\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(4\\cos x=2\\sqrt2\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela med 2</p><div class=\"facit-matte\">\\[\\sin x=\\frac{\\sqrt3}{2}\\]</div></li><li><p class=\"facit-rubrik\">Referensvinkel \\(60^\\circ\\), sinus positiv i första och andra kvadranten</p><div class=\"facit-matte\">\\[x=60^\\circ,\\quad x=120^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=60^\\circ\\) eller \\(x=120^\\circ\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela med 3</p><div class=\"facit-matte\">\\[\\cos x=-\\frac12\\]</div></li><li><p class=\"facit-rubrik\">Referensvinkel \\(60^\\circ\\), cosinus negativ i andra och tredje kvadranten</p><div class=\"facit-matte\">\\[x=120^\\circ,\\quad x=240^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=120^\\circ\\) eller \\(x=240^\\circ\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Referensvinkel: \\(\\tan45^\\circ=1\\)</p><p>Tangens negativ: andra och fjärde kvadranten.</p></li><li><p class=\"facit-rubrik\">Vinklarna</p><div class=\"facit-matte\">\\[x=180^\\circ-45^\\circ=135^\\circ,\\quad x=360^\\circ-45^\\circ=315^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=135^\\circ\\) eller \\(x=315^\\circ\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela med 4</p><div class=\"facit-matte\">\\[\\cos x=\\frac{\\sqrt2}{2}\\]</div></li><li><p class=\"facit-rubrik\">Referensvinkel \\(45^\\circ\\), cosinus positiv i första och fjärde kvadranten</p><div class=\"facit-matte\">\\[x=45^\\circ,\\quad x=360^\\circ-45^\\circ=315^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=45^\\circ\\) eller \\(x=315^\\circ\\)</p></div></div></div></div>",
     "familj": "Grundläggande trigonometriska ekvationer",
     "formaga": [
       "procedur"
@@ -10594,8 +10594,8 @@ window.BANKMATO2 = [
         315
       ],
       [
-        90,
-        270
+        45,
+        315
       ]
     ],
     "tolerans": [
@@ -10647,8 +10647,8 @@ window.BANKMATO2 = [
       },
       {
         "etikett": "d",
-        "fraga": "<p>\\(4\\cos x=0\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela med 4</p><div class=\"facit-matte\">\\[\\cos x=0\\]</div></li><li><p class=\"facit-rubrik\">Cosinus är noll rakt upp och rakt ned</p><div class=\"facit-matte\">\\[x=90^\\circ,\\quad x=270^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=90^\\circ\\) eller \\(x=270^\\circ\\)</p></div>",
+        "fraga": "<p>\\(4\\cos x=2\\sqrt2\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela med 4</p><div class=\"facit-matte\">\\[\\cos x=\\frac{\\sqrt2}{2}\\]</div></li><li><p class=\"facit-rubrik\">Referensvinkel \\(45^\\circ\\), cosinus positiv i första och fjärde kvadranten</p><div class=\"facit-matte\">\\[x=45^\\circ,\\quad x=360^\\circ-45^\\circ=315^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=45^\\circ\\) eller \\(x=315^\\circ\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
@@ -11070,8 +11070,8 @@ window.BANKMATO2 = [
     "poang": "2/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Lös ekvationen \\(\\tan x=\\sqrt3\\) för \\(0^\\circ\\le x&lt;360^\\circ\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grundlösning: \\(\\tan60^\\circ=\\sqrt3\\)</p><p>Tangens är positiv i första och tredje kvadranten.</p></li><li><p class=\"facit-rubrik\">Tangens har perioden \\(180^\\circ\\)</p><div class=\"facit-matte\">\\[x=60^\\circ,\\quad x=60^\\circ+180^\\circ=240^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=60^\\circ\\) eller \\(x=240^\\circ\\)</p></div>",
+    "t": "<p>Lös ekvationen \\(\\tan x=\\sqrt3\\) för \\(-180^\\circ\\le x&lt;180^\\circ\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grundlösning: \\(\\tan60^\\circ=\\sqrt3\\)</p><p>Tangens är positiv i första och tredje kvadranten.</p></li><li><p class=\"facit-rubrik\">Tangens har perioden \\(180^\\circ\\)</p><p>Gå ett halvt varv bakåt för att hamna i tredje kvadranten.</p><div class=\"facit-matte\">\\[x=60^\\circ,\\quad x=60^\\circ-180^\\circ=-120^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-120^\\circ\\) eller \\(x=60^\\circ\\)</p></div>",
     "familj": "Grundläggande trigonometriska ekvationer",
     "formaga": [
       "procedur"
@@ -11099,31 +11099,25 @@ window.BANKMATO2 = [
     "poang": "2/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Lös ekvationen \\(\\sin 2x=0\\) för \\(0^\\circ\\le x&lt;360^\\circ\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(w=2x\\)</p><p>Då är \\(0^\\circ\\le w\\lt 720^\\circ\\). Vinkeln \\(2x\\) hinner gå två varv.</p></li><li><p class=\"facit-rubrik\">Sinus är noll varje halvt varv: \\(w=180^\\circ n\\)</p><div class=\"facit-matte\">\\[w=0^\\circ,\\ 180^\\circ,\\ 360^\\circ,\\ 540^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Dela med 2 för att få \\(x\\)</p><div class=\"facit-matte\">\\[x=0^\\circ,\\ 90^\\circ,\\ 180^\\circ,\\ 270^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=0^\\circ,\\ 90^\\circ,\\ 180^\\circ\\) och \\(270^\\circ\\)</p></div>",
+    "t": "<p>Lös ekvationen \\(\\sin 2x=-1\\) för \\(0^\\circ\\le x&lt;360^\\circ\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(w=2x\\)</p><p>Då är \\(0^\\circ\\le w\\lt 720^\\circ\\). Vinkeln \\(2x\\) hinner gå två varv.</p></li><li><p class=\"facit-rubrik\">Sinus är \\(-1\\) en gång per varv: \\(w=270^\\circ+360^\\circ n\\)</p><div class=\"facit-matte\">\\[w=270^\\circ,\\ 630^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Dela med 2 för att få \\(x\\)</p><div class=\"facit-matte\">\\[x=135^\\circ,\\ 315^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=135^\\circ\\) och \\(x=315^\\circ\\)</p></div>",
     "familj": "Grundläggande trigonometriska ekvationer",
     "formaga": [
       "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
-      0,
-      "90",
-      "180",
-      "270"
+      "135",
+      "315"
     ],
     "tolerans": [
-      null,
-      null,
       null,
       null
     ],
     "självrättning": true,
     "familjNyckel": "trig_grundekvationer__grundlaggande_trigonometriska_ekvationer",
-    "ledtrad": "<p>Sätt \\(w=2x\\). Var på enhetscirkeln är sinus noll, och hur många varv hinner \\(w\\) gå?</p>",
+    "ledtrad": "<p>Sätt \\(w=2x\\). Var på enhetscirkeln är sinus \\(-1\\), och hur många varv hinner \\(w\\) gå?</p>",
     "svarFormat": [
-      "uttryck",
-      "uttryck",
       "uttryck",
       "uttryck"
     ],
@@ -11222,16 +11216,16 @@ window.BANKMATO2 = [
     "poang": "2/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Lös \\(2\\cos x-1=0\\) för \\(0^\\circ\\le x&lt;360^\\circ\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Isolera cosinus</p><div class=\"facit-matte\">\\[2\\cos x=1\\ \\Rightarrow\\ \\cos x=\\frac12\\]</div></li><li><p class=\"facit-rubrik\">Referensvinkel \\(60^\\circ\\)</p><p>Cosinus är positiv i första och fjärde kvadranten.</p><div class=\"facit-matte\">\\[x=60^\\circ,\\quad x=360^\\circ-60^\\circ=300^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=60^\\circ\\) eller \\(x=300^\\circ\\)</p></div>",
+    "t": "<p>Lös \\(2\\cos x-\\sqrt2=0\\) för \\(0^\\circ\\le x&lt;360^\\circ\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Isolera cosinus</p><div class=\"facit-matte\">\\[2\\cos x=\\sqrt2\\ \\Rightarrow\\ \\cos x=\\frac{\\sqrt2}{2}\\]</div></li><li><p class=\"facit-rubrik\">Referensvinkel \\(45^\\circ\\)</p><p>Cosinus är positiv i första och fjärde kvadranten.</p><div class=\"facit-matte\">\\[x=45^\\circ,\\quad x=360^\\circ-45^\\circ=315^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=45^\\circ\\) eller \\(x=315^\\circ\\)</p></div>",
     "familj": "Grundläggande trigonometriska ekvationer",
     "formaga": [
       "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
-      "60",
-      "300"
+      "45",
+      "315"
     ],
     "tolerans": [
       null,
@@ -11670,8 +11664,8 @@ window.BANKMATO2 = [
     "poang": "0/2/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Lös ekvationen \\(\\sin2x=-\\sin x\\) för \\(0^\\circ\\le x&lt;360^\\circ\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dubbla vinkeln: \\(\\sin2x=2\\sin x\\cos x\\)</p><div class=\"facit-matte\">\\[2\\sin x\\cos x+\\sin x=0\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut \\(\\sin x\\)</p><div class=\"facit-matte\">\\[\\sin x\\,(2\\cos x+1)=0\\]</div></li><li><p class=\"facit-rubrik\">\\(\\sin x=0\\)</p><div class=\"facit-matte\">\\[x=0^\\circ,\\ 180^\\circ\\]</div></li><li><p class=\"facit-rubrik\">\\(\\cos x=-\\tfrac12\\): andra och tredje kvadranten</p><div class=\"facit-matte\">\\[x=120^\\circ,\\ 240^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=0^\\circ,\\ 120^\\circ,\\ 180^\\circ\\) och \\(240^\\circ\\)</p></div>",
+    "t": "<p>Lös ekvationen \\(\\sin2x=-\\sqrt2\\sin x\\) för \\(0^\\circ\\le x&lt;360^\\circ\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dubbla vinkeln: \\(\\sin2x=2\\sin x\\cos x\\)</p><div class=\"facit-matte\">\\[2\\sin x\\cos x+\\sqrt2\\sin x=0\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut \\(\\sin x\\)</p><div class=\"facit-matte\">\\[\\sin x\\,(2\\cos x+\\sqrt2)=0\\]</div></li><li><p class=\"facit-rubrik\">\\(\\sin x=0\\)</p><div class=\"facit-matte\">\\[x=0^\\circ,\\ 180^\\circ\\]</div></li><li><p class=\"facit-rubrik\">\\(\\cos x=-\\tfrac{\\sqrt2}{2}\\): andra och tredje kvadranten</p><div class=\"facit-matte\">\\[x=135^\\circ,\\ 225^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=0^\\circ,\\ 135^\\circ,\\ 180^\\circ\\) och \\(225^\\circ\\)</p></div>",
     "familj": "Trigonometriska ekvationer med identiteter och faktorisering",
     "formaga": [
       "procedur"
@@ -11679,9 +11673,9 @@ window.BANKMATO2 = [
     "svarstyp": "flera_delar",
     "rättSvar": [
       0,
-      "120",
+      "135",
       "180",
-      "240"
+      "225"
     ],
     "tolerans": [
       null,
@@ -12051,16 +12045,16 @@ window.BANKMATO2 = [
     "poang": "2/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Lös \\(\\tan x=-\\sqrt3\\) för \\(0^\\circ\\le x&lt;360^\\circ\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Referensvinkel: \\(\\tan60^\\circ=\\sqrt3\\)</p><p>Tangens negativ i andra och fjärde kvadranten.</p></li><li><p class=\"facit-rubrik\">Vinklarna</p><div class=\"facit-matte\">\\[x=180^\\circ-60^\\circ=120^\\circ,\\quad x=360^\\circ-60^\\circ=300^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=120^\\circ\\) eller \\(x=300^\\circ\\)</p></div>",
+    "t": "<p>Lös \\(\\sqrt3\\tan x+1=0\\) för \\(0^\\circ\\le x&lt;360^\\circ\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Isolera tangens</p><div class=\"facit-matte\">\\[\\tan x=-\\frac{1}{\\sqrt3}\\]</div></li><li><p class=\"facit-rubrik\">Referensvinkel: \\(\\tan30^\\circ=\\frac{1}{\\sqrt3}\\)</p><p>Tangens är negativ i andra och fjärde kvadranten.</p></li><li><p class=\"facit-rubrik\">Vinklarna</p><div class=\"facit-matte\">\\[x=180^\\circ-30^\\circ=150^\\circ,\\quad x=360^\\circ-30^\\circ=330^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=150^\\circ\\) eller \\(x=330^\\circ\\)</p></div>",
     "familj": "Grundläggande trigonometriska ekvationer",
     "formaga": [
       "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
-      "120",
-      "300"
+      "150",
+      "330"
     ],
     "tolerans": [
       null,
@@ -12068,7 +12062,7 @@ window.BANKMATO2 = [
     ],
     "självrättning": true,
     "familjNyckel": "trig_grundekvationer__grundlaggande_trigonometriska_ekvationer",
-    "ledtrad": "<p>Referensvinkeln är \\(60^\\circ\\). I vilka kvadranter är tangens negativ?</p>",
+    "ledtrad": "<p>Vad blir \\(\\tan x\\) när det står ensamt? I vilka kvadranter är tangens negativ?</p>",
     "svarFormat": [
       "uttryck",
       "uttryck"
@@ -12271,16 +12265,16 @@ window.BANKMATO2 = [
     "poang": "2/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Lös ekvationen</p><p>\\[2\\sin x-\\sqrt3=0\\]</p><p>för \\(0^\\circ\\le x&lt;360^\\circ\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Isolera sinus</p><div class=\"facit-matte\">\\[2\\sin x=\\sqrt3\\ \\Rightarrow\\ \\sin x=\\frac{\\sqrt3}{2}\\]</div></li><li><p class=\"facit-rubrik\">Referensvinkel \\(60^\\circ\\)</p><p>Sinus är positiv i första och andra kvadranten.</p><div class=\"facit-matte\">\\[x=60^\\circ,\\quad x=180^\\circ-60^\\circ=120^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=60^\\circ\\) eller \\(x=120^\\circ\\)</p></div>",
+    "t": "<p>Lös ekvationen</p><p>\\[2\\sin x+\\sqrt3=0\\]</p><p>för \\(0^\\circ\\le x&lt;360^\\circ\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Isolera sinus</p><div class=\"facit-matte\">\\[2\\sin x=-\\sqrt3\\ \\Rightarrow\\ \\sin x=-\\frac{\\sqrt3}{2}\\]</div></li><li><p class=\"facit-rubrik\">Referensvinkel \\(60^\\circ\\)</p><p>Sinus är negativ i tredje och fjärde kvadranten.</p><div class=\"facit-matte\">\\[x=180^\\circ+60^\\circ=240^\\circ,\\quad x=360^\\circ-60^\\circ=300^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=240^\\circ\\) eller \\(x=300^\\circ\\)</p></div>",
     "familj": "Grundläggande trigonometriska ekvationer",
     "formaga": [
       "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
-      "60",
-      "120"
+      "240",
+      "300"
     ],
     "tolerans": null,
     "självrättning": true,
@@ -12769,16 +12763,16 @@ window.BANKMATO2 = [
     "poang": "2/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Lös \\(2\\cos x+1=0\\) för \\(0^\\circ\\le x&lt;360^\\circ\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Isolera cosinus</p><div class=\"facit-matte\">\\[\\cos x=-\\frac12\\]</div></li><li><p class=\"facit-rubrik\">Referensvinkel \\(60^\\circ\\)</p><p>Cosinus är negativ i andra och tredje kvadranten.</p><div class=\"facit-matte\">\\[x=180^\\circ-60^\\circ=120^\\circ,\\quad x=180^\\circ+60^\\circ=240^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=120^\\circ\\) eller \\(x=240^\\circ\\)</p></div>",
+    "t": "<p>Lös \\(\\sqrt2\\cos x+1=0\\) för \\(0^\\circ\\le x&lt;360^\\circ\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Isolera cosinus</p><div class=\"facit-matte\">\\[\\cos x=-\\frac{1}{\\sqrt2}=-\\frac{\\sqrt2}{2}\\]</div></li><li><p class=\"facit-rubrik\">Referensvinkel \\(45^\\circ\\)</p><p>Cosinus är negativ i andra och tredje kvadranten.</p><div class=\"facit-matte\">\\[x=180^\\circ-45^\\circ=135^\\circ,\\quad x=180^\\circ+45^\\circ=225^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=135^\\circ\\) eller \\(x=225^\\circ\\)</p></div>",
     "familj": "Grundläggande trigonometriska ekvationer",
     "formaga": [
       "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
-      "120",
-      "240"
+      "135",
+      "225"
     ],
     "tolerans": null,
     "självrättning": true,
@@ -13208,8 +13202,8 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Lös ekvationerna. Ange alla lösningar i intervallet \\(0^\\circ\\le x&lt;360^\\circ\\).</p><p>a) \\(3\\sin x=\\frac32\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(2\\cos x+\\sqrt3=0\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(\\tan x=-1\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(4\\cos^2x=1\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela med 3</p><div class=\"facit-matte\">\\[\\sin x=\\frac12\\]</div></li><li><p class=\"facit-rubrik\">Referensvinkel \\(30^\\circ\\), sinus positiv i första och andra kvadranten</p><div class=\"facit-matte\">\\[x=30^\\circ,\\quad x=180^\\circ-30^\\circ=150^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=30^\\circ\\) eller \\(x=150^\\circ\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flytta över \\(\\sqrt3\\) och dela med 2</p><div class=\"facit-matte\">\\[\\cos x=-\\frac{\\sqrt3}{2}\\]</div></li><li><p class=\"facit-rubrik\">Referensvinkel \\(30^\\circ\\), cosinus negativ i andra och tredje kvadranten</p><div class=\"facit-matte\">\\[x=180^\\circ-30^\\circ=150^\\circ,\\quad x=180^\\circ+30^\\circ=210^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=150^\\circ\\) eller \\(x=210^\\circ\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Referensvinkel: \\(\\tan45^\\circ=1\\)</p><p>Tangens är negativ i andra och fjärde kvadranten.</p></li><li><p class=\"facit-rubrik\">Vinklarna i intervallet</p><div class=\"facit-matte\">\\[x=180^\\circ-45^\\circ=135^\\circ,\\quad x=360^\\circ-45^\\circ=315^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=135^\\circ\\) eller \\(x=315^\\circ\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela med 4 och dra roten ur: två tecken</p><div class=\"facit-matte\">\\[\\cos^2x=\\frac14\\ \\Rightarrow\\ \\cos x=\\pm\\frac12\\]</div></li><li><p class=\"facit-rubrik\">Referensvinkel \\(60^\\circ\\), en lösning i varje kvadrant</p><div class=\"facit-matte\">\\[x=60^\\circ,\\ 120^\\circ,\\ 240^\\circ,\\ 300^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=60^\\circ,\\ 120^\\circ,\\ 240^\\circ\\) eller \\(300^\\circ\\)</p></div></div></div></div>",
+    "t": "<p>Lös ekvationerna. Ange alla lösningar i intervallet \\(0^\\circ\\le x&lt;360^\\circ\\).</p><p>a) \\(3\\sin x=\\frac32\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(2\\cos x+\\sqrt2=0\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(\\tan x=-1\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(4\\cos^2x=1\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela med 3</p><div class=\"facit-matte\">\\[\\sin x=\\frac12\\]</div></li><li><p class=\"facit-rubrik\">Referensvinkel \\(30^\\circ\\), sinus positiv i första och andra kvadranten</p><div class=\"facit-matte\">\\[x=30^\\circ,\\quad x=180^\\circ-30^\\circ=150^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=30^\\circ\\) eller \\(x=150^\\circ\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flytta över \\(\\sqrt2\\) och dela med 2</p><div class=\"facit-matte\">\\[\\cos x=-\\frac{\\sqrt2}{2}\\]</div></li><li><p class=\"facit-rubrik\">Referensvinkel \\(45^\\circ\\), cosinus negativ i andra och tredje kvadranten</p><div class=\"facit-matte\">\\[x=180^\\circ-45^\\circ=135^\\circ,\\quad x=180^\\circ+45^\\circ=225^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=135^\\circ\\) eller \\(x=225^\\circ\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Referensvinkel: \\(\\tan45^\\circ=1\\)</p><p>Tangens är negativ i andra och fjärde kvadranten.</p></li><li><p class=\"facit-rubrik\">Vinklarna i intervallet</p><div class=\"facit-matte\">\\[x=180^\\circ-45^\\circ=135^\\circ,\\quad x=360^\\circ-45^\\circ=315^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=135^\\circ\\) eller \\(x=315^\\circ\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela med 4 och dra roten ur: två tecken</p><div class=\"facit-matte\">\\[\\cos^2x=\\frac14\\ \\Rightarrow\\ \\cos x=\\pm\\frac12\\]</div></li><li><p class=\"facit-rubrik\">Referensvinkel \\(60^\\circ\\), en lösning i varje kvadrant</p><div class=\"facit-matte\">\\[x=60^\\circ,\\ 120^\\circ,\\ 240^\\circ,\\ 300^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=60^\\circ,\\ 120^\\circ,\\ 240^\\circ\\) eller \\(300^\\circ\\)</p></div></div></div></div>",
     "familj": "Trigonometriska ekvationer med andragradssubstitution",
     "formaga": [
       "procedur"
@@ -13221,8 +13215,8 @@ window.BANKMATO2 = [
         "150"
       ],
       [
-        "150",
-        "210"
+        "135",
+        "225"
       ],
       [
         "135",
@@ -13302,8 +13296,8 @@ window.BANKMATO2 = [
       },
       {
         "etikett": "b",
-        "fraga": "<p>\\(2\\cos x+\\sqrt3=0\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flytta över \\(\\sqrt3\\) och dela med 2</p><div class=\"facit-matte\">\\[\\cos x=-\\frac{\\sqrt3}{2}\\]</div></li><li><p class=\"facit-rubrik\">Referensvinkel \\(30^\\circ\\), cosinus negativ i andra och tredje kvadranten</p><div class=\"facit-matte\">\\[x=180^\\circ-30^\\circ=150^\\circ,\\quad x=180^\\circ+30^\\circ=210^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=150^\\circ\\) eller \\(x=210^\\circ\\)</p></div>",
+        "fraga": "<p>\\(2\\cos x+\\sqrt2=0\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flytta över \\(\\sqrt2\\) och dela med 2</p><div class=\"facit-matte\">\\[\\cos x=-\\frac{\\sqrt2}{2}\\]</div></li><li><p class=\"facit-rubrik\">Referensvinkel \\(45^\\circ\\), cosinus negativ i andra och tredje kvadranten</p><div class=\"facit-matte\">\\[x=180^\\circ-45^\\circ=135^\\circ,\\quad x=180^\\circ+45^\\circ=225^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=135^\\circ\\) eller \\(x=225^\\circ\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
@@ -13474,8 +13468,8 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Lös. Ange alla lösningar i \\(0^\\circ\\le x&lt;360^\\circ\\).</p><p>a) \\(\\sin x=-\\dfrac{1}{2}\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(\\cos x=0\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(\\tan x=\\sqrt3\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(2\\sin x+\\sqrt2=0\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Referensvinkel \\(30^\\circ\\), sinus negativ</p><p>Tredje och fjärde kvadranten.</p></li><li><p class=\"facit-rubrik\">Vinklarna</p><div class=\"facit-matte\">\\[x=210^\\circ,\\quad x=330^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=210^\\circ\\) eller \\(x=330^\\circ\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cosinus är noll rakt upp och rakt ned</p><p>Punkterna \\((0,\\pm1)\\).</p></li><li><p class=\"facit-rubrik\">Vinklarna</p><div class=\"facit-matte\">\\[x=90^\\circ,\\quad x=270^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=90^\\circ\\) eller \\(x=270^\\circ\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grundlösning \\(\\tan60^\\circ=\\sqrt3\\)</p><p>Tangens positiv: första och tredje kvadranten.</p></li><li><p class=\"facit-rubrik\">Tangens har perioden \\(180^\\circ\\)</p><div class=\"facit-matte\">\\[x=60^\\circ,\\quad x=240^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=60^\\circ\\) eller \\(x=240^\\circ\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Isolera sinus</p><div class=\"facit-matte\">\\[2\\sin x=-\\sqrt2\\ \\Rightarrow\\ \\sin x=-\\frac{\\sqrt2}{2}\\]</div></li><li><p class=\"facit-rubrik\">Referensvinkel \\(45^\\circ\\), tredje och fjärde kvadranten</p><div class=\"facit-matte\">\\[x=225^\\circ,\\quad x=315^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=225^\\circ\\) eller \\(x=315^\\circ\\)</p></div></div></div></div>",
+    "t": "<p>Lös. Ange alla lösningar i \\(0^\\circ\\le x&lt;360^\\circ\\).</p><p>a) \\(2\\sin x+1=0\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(\\sqrt2\\cos x=1\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(3\\tan x=\\sqrt3\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(2\\sin x+\\sqrt2=0\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Isolera sinus</p><div class=\"facit-matte\">\\[\\sin x=-\\frac12\\]</div></li><li><p class=\"facit-rubrik\">Referensvinkel \\(30^\\circ\\), sinus negativ</p><p>Tredje och fjärde kvadranten.</p></li><li><p class=\"facit-rubrik\">Vinklarna</p><div class=\"facit-matte\">\\[x=210^\\circ,\\quad x=330^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=210^\\circ\\) eller \\(x=330^\\circ\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Exakt värde: \\(\\cos45^\\circ=\\frac1{\\sqrt2}\\)</p><div class=\"facit-matte\">\\[\\cos x=\\frac1{\\sqrt2}\\]</div><p>Cosinus är positiv i första och fjärde kvadranten.</p></li><li><p class=\"facit-rubrik\">Cosinus: \\(v\\) och \\(360^\\circ-v\\)</p><div class=\"facit-matte\">\\[x=45^\\circ,\\quad x=360^\\circ-45^\\circ=315^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=45^\\circ\\) eller \\(x=315^\\circ\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Exakt värde: \\(\\tan30^\\circ=\\frac{\\sqrt3}{3}\\)</p><div class=\"facit-matte\">\\[\\tan x=\\frac{\\sqrt3}{3}\\]</div><p>Tangens är positiv i första och tredje kvadranten.</p></li><li><p class=\"facit-rubrik\">Tangens har perioden \\(180^\\circ\\)</p><div class=\"facit-matte\">\\[x=30^\\circ,\\quad x=30^\\circ+180^\\circ=210^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=30^\\circ\\) eller \\(x=210^\\circ\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Isolera sinus</p><div class=\"facit-matte\">\\[2\\sin x=-\\sqrt2\\ \\Rightarrow\\ \\sin x=-\\frac{\\sqrt2}{2}\\]</div></li><li><p class=\"facit-rubrik\">Referensvinkel \\(45^\\circ\\), tredje och fjärde kvadranten</p><div class=\"facit-matte\">\\[x=225^\\circ,\\quad x=315^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=225^\\circ\\) eller \\(x=315^\\circ\\)</p></div></div></div></div>",
     "familj": "Trigonometriska ekvationer med generell lösning",
     "formaga": [
       "procedur"
@@ -13487,12 +13481,12 @@ window.BANKMATO2 = [
         "330"
       ],
       [
-        "90",
-        "270"
+        "45",
+        "315"
       ],
       [
-        "60",
-        "240"
+        "30",
+        "210"
       ],
       [
         "225",
@@ -13552,33 +13546,33 @@ window.BANKMATO2 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "<p>\\(\\sin x=-\\dfrac{1}{2}\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Referensvinkel \\(30^\\circ\\), sinus negativ</p><p>Tredje och fjärde kvadranten.</p></li><li><p class=\"facit-rubrik\">Vinklarna</p><div class=\"facit-matte\">\\[x=210^\\circ,\\quad x=330^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=210^\\circ\\) eller \\(x=330^\\circ\\)</p></div>",
+        "fraga": "<p>\\(2\\sin x+1=0\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Isolera sinus</p><div class=\"facit-matte\">\\[\\sin x=-\\frac12\\]</div></li><li><p class=\"facit-rubrik\">Referensvinkel \\(30^\\circ\\), sinus negativ</p><p>Tredje och fjärde kvadranten.</p></li><li><p class=\"facit-rubrik\">Vinklarna</p><div class=\"facit-matte\">\\[x=210^\\circ,\\quad x=330^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=210^\\circ\\) eller \\(x=330^\\circ\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
         "arbetsinsats": 1,
-        "ledtrad": "<p>I vilka kvadranter är sinus negativt? Vilken standardvinkel har sinusvärdet \\(\\frac12\\)?</p>"
+        "ledtrad": "<p>Vad blir \\(\\sin x\\) när det står ensamt? I vilka kvadranter ligger lösningarna?</p>"
       },
       {
         "etikett": "b",
-        "fraga": "<p>\\(\\cos x=0\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cosinus är noll rakt upp och rakt ned</p><p>Punkterna \\((0,\\pm1)\\).</p></li><li><p class=\"facit-rubrik\">Vinklarna</p><div class=\"facit-matte\">\\[x=90^\\circ,\\quad x=270^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=90^\\circ\\) eller \\(x=270^\\circ\\)</p></div>",
+        "fraga": "<p>\\(\\sqrt2\\cos x=1\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Exakt värde: \\(\\cos45^\\circ=\\frac1{\\sqrt2}\\)</p><div class=\"facit-matte\">\\[\\cos x=\\frac1{\\sqrt2}\\]</div><p>Cosinus är positiv i första och fjärde kvadranten.</p></li><li><p class=\"facit-rubrik\">Cosinus: \\(v\\) och \\(360^\\circ-v\\)</p><div class=\"facit-matte\">\\[x=45^\\circ,\\quad x=360^\\circ-45^\\circ=315^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=45^\\circ\\) eller \\(x=315^\\circ\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
         "arbetsinsats": 1,
-        "ledtrad": "<p>Var på enhetscirkeln är \\(x\\)-koordinaten 0?</p>"
+        "ledtrad": "<p>Vad blir \\(\\cos x\\) när det står ensamt? Vilken standardvinkel har det cosinusvärdet?</p>"
       },
       {
         "etikett": "c",
-        "fraga": "<p>\\(\\tan x=\\sqrt3\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grundlösning \\(\\tan60^\\circ=\\sqrt3\\)</p><p>Tangens positiv: första och tredje kvadranten.</p></li><li><p class=\"facit-rubrik\">Tangens har perioden \\(180^\\circ\\)</p><div class=\"facit-matte\">\\[x=60^\\circ,\\quad x=240^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=60^\\circ\\) eller \\(x=240^\\circ\\)</p></div>",
+        "fraga": "<p>\\(3\\tan x=\\sqrt3\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Exakt värde: \\(\\tan30^\\circ=\\frac{\\sqrt3}{3}\\)</p><div class=\"facit-matte\">\\[\\tan x=\\frac{\\sqrt3}{3}\\]</div><p>Tangens är positiv i första och tredje kvadranten.</p></li><li><p class=\"facit-rubrik\">Tangens har perioden \\(180^\\circ\\)</p><div class=\"facit-matte\">\\[x=30^\\circ,\\quad x=30^\\circ+180^\\circ=210^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=30^\\circ\\) eller \\(x=210^\\circ\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
         "arbetsinsats": 1,
-        "ledtrad": "<p>Vilken standardvinkel har tangensvärdet \\(\\sqrt3\\)? Hur långt är det till nästa lösning?</p>"
+        "ledtrad": "<p>Vad blir \\(\\tan x\\) när det står ensamt? Hur långt är det från den ena lösningen till nästa?</p>"
       },
       {
         "etikett": "d",
@@ -13592,7 +13586,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "trig_grundekvationer__trigonometriska_ekvationer_med_generell_losning",
-    "ledtrad": "<p>I vilka kvadranter ligger lösningarna till varje ekvation? Vilken ekvation ska skrivas om först?</p>",
+    "ledtrad": "<p>I vilka kvadranter ligger lösningarna till varje ekvation? Vilka ekvationer ska skrivas om först?</p>",
     "spelIntro": "<p>Lös. Ange alla lösningar i \\(0^\\circ\\le x&lt;360^\\circ\\).</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -13754,6 +13748,12 @@ window.BANKMATO2 = [
     "arbetsinsats": 3,
     "omrTidigare": [
       "trig_ekvationer"
+    ],
+    "svarEnhet": [
+      null,
+      "°",
+      null,
+      null
     ]
   },
   {
@@ -14808,15 +14808,15 @@ window.BANKMATO2 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Lös ekvationen \\(\\sin x=0\\) för \\(0^\\circ\\le x\\lt360^\\circ\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sinus är \\(y\\)-koordinaten på enhetscirkeln, och den är 0 på \\(x\\)-axeln</p><div class=\"facit-matte\">\\[x=0^\\circ\\quad\\text{och}\\quad x=180^\\circ\\]</div><p>\\(360^\\circ\\) ingår inte i intervallet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=0^\\circ\\) och \\(x=180^\\circ\\)</p></div>",
+    "t": "<p>Lös ekvationen \\(\\sin x=0\\) för \\(180^\\circ\\le x\\lt540^\\circ\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sinus är \\(y\\)-koordinaten på enhetscirkeln, och den är 0 på \\(x\\)-axeln</p><div class=\"facit-matte\">\\[x=180^\\circ\\quad\\text{och}\\quad x=360^\\circ\\]</div><p>\\(540^\\circ\\) ingår inte i intervallet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=180^\\circ\\) och \\(x=360^\\circ\\)</p></div>",
     "familj": "Grundläggande trigonometriska ekvationer",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "flera_delar",
     "rättSvar": [
-      0,
-      180
+      180,
+      360
     ],
     "tolerans": [
       1e-09,
@@ -14832,7 +14832,7 @@ window.BANKMATO2 = [
       "grader"
     ],
     "svarEnhet": "°",
-    "ledtrad": "<p>Var på enhetscirkeln är \\(y\\)-koordinaten 0?</p>",
+    "ledtrad": "<p>Var på enhetscirkeln är \\(y\\)-koordinaten 0? Vilka av de vinklarna ligger i intervallet?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -14887,7 +14887,7 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": true,
     "geogebra": true,
-    "t": "<p>Funktionen \\(f\\) ges av \\(f(x)=-5\\cos(4x)+2\\). Vinkeln \\(x\\) mäts i radianer.</p><p>a) Bestäm amplituden.</p><p>b) Bestäm perioden.</p><p>c) Ange medellinjens \\(y\\)-värde.</p><p>d) Bestäm största och minsta funktionsvärdet.</p>",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=-5\\cos(4x)+2\\). Vinkeln \\(x\\) mäts i radianer.</p><p>a) Bestäm amplituden.</p><p>b) Bestäm perioden.</p><p>c) Ange medellinjens \\(y\\)-värde.</p><p>d) Bestäm största och minsta funktionsvärdet.</p>",
     "kgInstruktion": "Svara med största värdet först. Svara exakt i radianer.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Amplituden är beloppet av faktorn framför cosinus</p><div class=\"facit-matte\">\\[|-5|=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Amplituden är 5.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Perioden för \\(\\sin(kx)\\) och \\(\\cos(kx)\\) är \\(\\frac{2\\pi}{k}\\)</p><div class=\"facit-matte\">\\[\\frac{2\\pi}{4}=\\frac{\\pi}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perioden är \\(\\frac\\pi2\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Medellinjen är den konstanta termen</p><p>Grafen svänger kring linjen \\(y=2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=2\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Medellinjen plus och minus amplituden</p><div class=\"facit-matte\">\\[2+5=7\\]</div><div class=\"facit-matte\">\\[2-5=-3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det största värdet är 7 och det minsta är \\(-3\\).</p></div></div></div>",
     "familj": "Amplitud, period och medellinje för trigonometriska funktioner",
@@ -14988,7 +14988,7 @@ window.BANKMATO2 = [
     ],
     "familjNyckel": "kurvor_radianer__amplitud_period_och_medellinje_for_trigonometriska_funktioner",
     "ledtrad": "<p>Vilken konstant bestämmer hur högt grafen svänger? Vilken bestämmer hur lång en svängning är?</p>",
-    "spelIntro": "<p>Funktionen \\(f\\) ges av \\(f(x)=-5\\cos(4x)+2\\). Vinkeln \\(x\\) mäts i radianer.</p>",
+    "spelIntro": "<p>För funktionen \\(f\\) gäller att \\(f(x)=-5\\cos(4x)+2\\). Vinkeln \\(x\\) mäts i radianer.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
     "omrTidigare": [
@@ -15254,7 +15254,7 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": true,
     "geogebra": true,
-    "t": "<p>Funktionen \\(f\\) ges av \\(f(x)=2\\sin\\left(3\\left(x-\\dfrac{\\pi}{6}\\right)\\right)+1\\). Vinkeln \\(x\\) mäts i radianer.</p><p>a) Bestäm amplituden.</p><p>b) Bestäm perioden.</p><p>c) Hur långt är grafen förskjuten åt höger jämfört med \\(2\\sin(3x)+1\\)?</p><p>d) Bestäm en ekvation för medellinjen.</p>",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=2\\sin\\left(3\\left(x-\\dfrac{\\pi}{6}\\right)\\right)+1\\). Vinkeln \\(x\\) mäts i radianer.</p><p>a) Bestäm amplituden.</p><p>b) Bestäm perioden.</p><p>c) Hur långt är grafen förskjuten åt höger jämfört med \\(2\\sin(3x)+1\\)?</p><p>d) Bestäm en ekvation för medellinjen.</p>",
     "kgInstruktion": "Svara exakt i radianer.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Amplituden är beloppet av faktorn framför sinus</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Amplituden är 2.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Perioden för \\(\\sin(kx)\\) och \\(\\cos(kx)\\) är \\(\\frac{2\\pi}{k}\\)</p><p>Här är \\(k=3\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perioden är \\(\\frac{2\\pi}{3}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(\\sin(k(x-c))\\) är förskjuten \\(c\\) åt höger</p><p>Vinkeln är \\(3\\left(x-\\frac\\pi6\\right)\\), så \\(c=\\frac\\pi6\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac\\pi6\\) åt höger.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Medellinjen är den konstanta termen</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=1\\).</p></div></div></div>",
     "familj": "Fasförskjutning i trigonometriska funktioner",
@@ -15341,7 +15341,7 @@ window.BANKMATO2 = [
     ],
     "familjNyckel": "kurvor_radianer__fasforskjutning_i_trigonometriska_funktioner",
     "ledtrad": "<p>Vad betyder var och en av konstanterna i formeln? Vad måste du göra i parentesen innan förskjutningen kan läsas av?</p>",
-    "spelIntro": "<p>Funktionen \\(f\\) ges av \\(f(x)=2\\sin\\left(3\\left(x-\\dfrac{\\pi}{6}\\right)\\right)+1\\). Vinkeln \\(x\\) mäts i radianer.</p>",
+    "spelIntro": "<p>För funktionen \\(f\\) gäller att \\(f(x)=2\\sin\\left(3\\left(x-\\dfrac{\\pi}{6}\\right)\\right)+1\\). Vinkeln \\(x\\) mäts i radianer.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
     "omrTidigare": [
@@ -15479,7 +15479,7 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": true,
     "geogebra": true,
-    "t": "<p>Funktionen ges av \\(y=\\tan(2x)\\).</p><p>a) Bestäm perioden i radianer.<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Bestäm ett nollställe.<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) Bestäm de två lodräta asymptoter som ligger närmast origo.<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) Är funktionen udda, jämn eller varken eller?</p>",
+    "t": "<p>För en funktion gäller att \\(y=\\tan(2x)\\).</p><p>a) Bestäm perioden i radianer.<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Bestäm ett nollställe.<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) Bestäm de två lodräta asymptoter som ligger närmast origo.<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) Är funktionen udda, jämn eller varken eller?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Perioden för \\(\\tan(kx)\\) är \\(\\frac{\\pi}{k}\\)</p><p>Här är \\(k=2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perioden är \\(\\frac\\pi2\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tangens är noll där vinkeln är \\(n\\pi\\)</p><div class=\"facit-matte\">\\[2x=n\\pi\\quad\\Leftrightarrow\\quad x=n\\cdot\\frac\\pi2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Till exempel \\(x=0\\). Alla nollställen är \\(x=n\\cdot\\frac\\pi2\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Asymptoter där vinkeln är \\(\\frac\\pi2+n\\pi\\)</p><div class=\"facit-matte\">\\[2x=\\frac\\pi2+n\\pi\\quad\\Leftrightarrow\\quad x=\\frac\\pi4+n\\cdot\\frac\\pi2\\]</div><p>\\(n=-1\\) och \\(n=0\\) ger de två närmast origo.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-\\frac\\pi4\\) och \\(x=\\frac\\pi4\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Udda funktion: \\(f(-x)=-f(x)\\)</p><div class=\"facit-matte\">\\[\\tan(2\\cdot(-x))=\\tan(-2x)=-\\tan(2x)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Funktionen är udda.</p></div></div></div>",
     "familj": "Period och asymptoter för tangensfunktioner",
     "formaga": [
@@ -15572,7 +15572,7 @@ window.BANKMATO2 = [
     ],
     "familjNyckel": "kurvor_radianer__period_och_asymptoter_for_tangensfunktioner",
     "ledtrad": "<p>Hur lång period har \\(\\tan x\\), och vad gör faktorn 2 med den? Vad händer med funktionsvärdet när \\(x\\) byter tecken?</p>",
-    "spelIntro": "<p>Funktionen ges av \\(y=\\tan(2x)\\).</p>",
+    "spelIntro": "<p>För en funktion gäller att \\(y=\\tan(2x)\\).</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
     "omrTidigare": [
@@ -15591,19 +15591,19 @@ window.BANKMATO2 = [
     "poang": "1/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Bestäm perioden i radianer för \\(f(x)=\\tan(2x)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Perioden för \\(\\tan(kx)\\) är \\(\\frac{\\pi}{k}\\)</p><p>Tangens upprepar sig när vinkeln ökar med \\(\\pi\\). Vinkeln är \\(2x\\), så \\(x\\) behöver bara öka hälften så mycket.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perioden är \\(\\frac\\pi2\\).</p></div>",
+    "t": "<p>Bestäm perioden i radianer för \\(f(x)=\\tan\\left(\\dfrac{x}{3}\\right)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Perioden för \\(\\tan(kx)\\) är \\(\\frac{\\pi}{k}\\)</p><p>Tangens upprepar sig när vinkeln ökar med \\(\\pi\\). Vinkeln är \\(\\frac{x}{3}\\), så \\(x\\) måste öka tre gånger så mycket.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perioden är \\(3\\pi\\).</p></div>",
     "familj": "Period och asymptoter för tangensfunktioner",
     "formaga": [
       "procedur",
       "begrepp"
     ],
     "svarstyp": "uttryck",
-    "rättSvar": "pi/2",
+    "rättSvar": "3*pi",
     "tolerans": null,
     "självrättning": true,
     "familjNyckel": "kurvor_radianer__period_och_asymptoter_for_tangensfunktioner",
-    "ledtrad": "<p>Hur lång är perioden för \\(\\tan x\\)? Hur mycket fortare går vinkeln \\(2x\\) ett varv?</p>",
+    "ledtrad": "<p>Hur lång är perioden för \\(\\tan x\\)? Hur mycket måste \\(x\\) öka för att \\(\\frac{x}{3}\\) ska öka lika mycket?</p>",
     "svarFormat": "uttryck",
     "traningsniva": 2,
     "arbetsinsats": 1,
@@ -15740,7 +15740,7 @@ window.BANKMATO2 = [
     "poang": "2/0/0",
     "miniräknare": true,
     "geogebra": true,
-    "t": "<p>Funktionen ges av \\(f(x)=-1+4\\sin\\left(\\dfrac{x}{2}\\right)\\).</p><p>a) Ange funktionens period i radianer.<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Ange funktionens minsta värde.</p>",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=-1+4\\sin\\left(\\dfrac{x}{2}\\right)\\).</p><p>a) Ange funktionens period i radianer.<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Ange funktionens minsta värde.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Perioden för \\(\\sin(kx)\\) och \\(\\cos(kx)\\) är \\(\\frac{2\\pi}{k}\\)</p><div class=\"facit-matte\">\\[\\frac{2\\pi}{\\frac12}=4\\pi\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perioden är \\(4\\pi\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sinus är minst \\(-1\\)</p><div class=\"facit-matte\">\\[-1+4\\cdot(-1)=-5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det minsta värdet är \\(-5\\).</p></div></div></div>",
     "familj": "Amplitud, period och medellinje för trigonometriska funktioner",
     "formaga": [
@@ -15794,7 +15794,7 @@ window.BANKMATO2 = [
     ],
     "familjNyckel": "kurvor_radianer__amplitud_period_och_medellinje_for_trigonometriska_funktioner",
     "ledtrad": "<p>Hur långt måste \\(x\\) gå för att \\(\\frac x2\\) ska gå ett helt varv? Vilket är det minsta värde sinus kan ha?</p>",
-    "spelIntro": "<p>Funktionen ges av \\(f(x)=-1+4\\sin\\left(\\dfrac{x}{2}\\right)\\).</p>",
+    "spelIntro": "<p>För funktionen \\(f\\) gäller att \\(f(x)=-1+4\\sin\\left(\\dfrac{x}{2}\\right)\\).</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -15812,7 +15812,7 @@ window.BANKMATO2 = [
     "poang": "2/0/0",
     "miniräknare": true,
     "geogebra": true,
-    "t": "<p>Funktionen ges av \\(f(x)=1+6\\sin(4x)\\).</p><p>a) Ange funktionens period i radianer.<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Ange funktionens minsta värde.</p>",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=1+6\\sin(4x)\\).</p><p>a) Ange funktionens period i radianer.<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Ange funktionens minsta värde.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Perioden för \\(\\sin(kx)\\) och \\(\\cos(kx)\\) är \\(\\frac{2\\pi}{k}\\)</p><div class=\"facit-matte\">\\[\\frac{2\\pi}{4}=\\frac\\pi2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perioden är \\(\\frac\\pi2\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sinus är minst \\(-1\\)</p><div class=\"facit-matte\">\\[1+6\\cdot(-1)=-5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det minsta värdet är \\(-5\\).</p></div></div></div>",
     "familj": "Amplitud, period och medellinje för trigonometriska funktioner",
     "formaga": [
@@ -15866,7 +15866,7 @@ window.BANKMATO2 = [
     ],
     "familjNyckel": "kurvor_radianer__amplitud_period_och_medellinje_for_trigonometriska_funktioner",
     "ledtrad": "<p>Hur många hela svängningar hinner grafen med på \\(2\\pi\\)? Vilket är det minsta värde sinus kan ha?</p>",
-    "spelIntro": "<p>Funktionen ges av \\(f(x)=1+6\\sin(4x)\\).</p>",
+    "spelIntro": "<p>För funktionen \\(f\\) gäller att \\(f(x)=1+6\\sin(4x)\\).</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -16027,16 +16027,16 @@ window.BANKMATO2 = [
     "poang": "1/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Hur är grafen till \\(y=\\sin\\left(x-\\dfrac{\\pi}{3}\\right)\\) förskjuten horisontellt jämfört med \\(y=\\sin x\\)?</p>",
-    "kgInstruktion": "En förskjutning åt höger skrivs som ett positivt tal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(\\sin(x-c)\\) är förskjuten \\(c\\) åt höger</p><p>\\(\\sin x\\) är 0 för \\(x=0\\). \\(\\sin\\left(x-\\frac\\pi3\\right)\\) är 0 först när \\(x=\\frac\\pi3\\). Alla punkter hamnar \\(\\frac\\pi3\\) längre åt höger.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Grafen är förskjuten \\(\\frac\\pi3\\) åt höger.</p></div>",
+    "t": "<p>Hur är grafen till \\(y=\\sin\\left(x+\\dfrac{\\pi}{6}\\right)\\) förskjuten horisontellt jämfört med \\(y=\\sin x\\)?</p>",
+    "kgInstruktion": "Skriv en förskjutning åt höger som ett positivt tal och en förskjutning åt vänster som ett negativt tal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(\\sin(x+c)\\) är förskjuten \\(c\\) åt vänster</p><p>\\(\\sin x\\) är 0 för \\(x=0\\). \\(\\sin\\left(x+\\frac\\pi6\\right)\\) är 0 redan när \\(x=-\\frac\\pi6\\). Alla punkter hamnar \\(\\frac\\pi6\\) längre åt vänster.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Grafen är förskjuten \\(\\frac\\pi6\\) åt vänster.</p></div>",
     "familj": "Fasförskjutning i trigonometriska funktioner",
     "formaga": [
       "procedur",
       "begrepp"
     ],
     "svarstyp": "uttryck",
-    "rättSvar": "pi/3",
+    "rättSvar": "-pi/6",
     "tolerans": null,
     "självrättning": true,
     "familjNyckel": "kurvor_radianer__fasforskjutning_i_trigonometriska_funktioner",
@@ -16121,7 +16121,7 @@ window.BANKMATO2 = [
     "poang": "0/3/0",
     "miniräknare": true,
     "geogebra": true,
-    "t": "<p>Funktionerna ges av</p><p>\\[f(x)=2\\sin(1{,}4x)+1\\qquad\\text{och}\\qquad g(x)=0{,}35x+0{,}5.\\]</p><p>Bestäm alla skärningspunkters \\(x\\)-koordinater för \\(0\\le x\\le8\\).</p>",
+    "t": "<p>För funktionerna \\(f\\) och \\(g\\) gäller att</p><p>\\[f(x)=2\\sin(1{,}4x)+1\\qquad\\text{och}\\qquad g(x)=0{,}35x+0{,}5.\\]</p><p>Bestäm alla skärningspunkters \\(x\\)-koordinater för \\(0\\le x\\le8\\).</p>",
     "kgInstruktion": "Avrunda till tre decimaler.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rita \\(y=2\\sin(1{,}4x)+1\\) och \\(y=0{,}35x+0{,}5\\)</p><p>Rita graferna för \\(0\\le x\\le8\\) och läs av alla skärningspunkter.</p><div class=\"facit-matte\">\\[x_1\\approx2{,}153\\]</div><div class=\"facit-matte\">\\[x_2\\approx4{,}965\\]</div><div class=\"facit-matte\">\\[x_3\\approx6{,}058\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera att det inte finns fler skärningar</p><p>\\(f(x)\\) är högst 3. Linjen når höjden 3 när \\(x\\approx7{,}14\\), och mellan 6,058 och 7,14 ligger linjen över kurvan.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\approx2{,}153\\), \\(x\\approx4{,}965\\) och \\(x\\approx6{,}058\\).</p></div>",
     "familj": "Bestäm trigonometrisk funktion från graf och egenskaper",
@@ -16392,9 +16392,9 @@ window.BANKMATO2 = [
     "poang": "3/0/0",
     "miniräknare": true,
     "geogebra": true,
-    "t": "<p>Funktionen \\(f\\) ges av \\(f(x)=\\tan(2x)\\), där \\(x\\) mäts i radianer.</p><p>a) Bestäm perioden.</p><p>b) Ange de två lodräta asymptoterna närmast origo.</p><p>c) Beräkna \\(f\\left(\\dfrac{\\pi}{8}\\right)\\).</p>",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=\\tan(4x)\\), där \\(x\\) mäts i radianer.</p><p>a) Bestäm perioden.</p><p>b) Ange de två lodräta asymptoterna närmast origo.</p><p>c) Beräkna \\(f\\left(\\dfrac{\\pi}{12}\\right)\\).</p>",
     "kgInstruktion": "a) Svara exakt i radianer. b) Svara med asymptoternas \\(x\\)-värden i radianer. Ordningen spelar ingen roll.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Perioden för \\(\\tan(kx)\\) är \\(\\frac{\\pi}{k}\\)</p><p>Här är \\(k=2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perioden är \\(\\frac\\pi2\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Asymptoter där vinkeln är \\(\\frac\\pi2+n\\pi\\)</p><div class=\"facit-matte\">\\[2x=\\frac\\pi2+n\\pi\\quad\\Leftrightarrow\\quad x=\\frac\\pi4+n\\cdot\\frac\\pi2\\]</div><p>\\(n=-1\\) och \\(n=0\\) ger de två närmast origo.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-\\frac\\pi4\\) och \\(x=\\frac\\pi4\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=\\frac\\pi8\\)</p><div class=\"facit-matte\">\\[f\\left(\\frac\\pi8\\right)=\\tan\\left(2\\cdot\\frac\\pi8\\right)=\\tan\\frac\\pi4=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f\\left(\\frac\\pi8\\right)=1\\).</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Perioden för \\(\\tan(kx)\\) är \\(\\frac{\\pi}{k}\\)</p><p>Här är \\(k=4\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perioden är \\(\\frac\\pi4\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Asymptoter där vinkeln är \\(\\frac\\pi2+n\\pi\\)</p><div class=\"facit-matte\">\\[4x=\\frac\\pi2+n\\pi\\quad\\Leftrightarrow\\quad x=\\frac\\pi8+n\\cdot\\frac\\pi4\\]</div><p>\\(n=-1\\) och \\(n=0\\) ger de två närmast origo.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-\\frac\\pi8\\) och \\(x=\\frac\\pi8\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=\\frac\\pi{12}\\)</p><div class=\"facit-matte\">\\[f\\left(\\frac\\pi{12}\\right)=\\tan\\left(4\\cdot\\frac\\pi{12}\\right)=\\tan\\frac\\pi3=\\sqrt3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f\\left(\\frac\\pi{12}\\right)=\\sqrt3\\).</p></div></div></div>",
     "familj": "Period och asymptoter för tangensfunktioner",
     "formaga": [
       "procedur",
@@ -16402,12 +16402,12 @@ window.BANKMATO2 = [
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
-      "pi/2",
+      "pi/4",
       [
-        "-pi/4",
-        "pi/4"
+        "-pi/8",
+        "pi/8"
       ],
-      1
+      "sqrt(3)"
     ],
     "tolerans": [
       null,
@@ -16425,39 +16425,39 @@ window.BANKMATO2 = [
     "familjNyckel": "kurvor_radianer__period_och_asymptoter_for_tangensfunktioner",
     "ledtrad": "<p>Hur lång är perioden för \\(\\tan x\\)? För vilka vinklar är cosinus noll?</p>",
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Funktionen \\(f\\) ges av \\(f(x)=\\tan(2x)\\), där \\(x\\) mäts i radianer.</p>",
+    "spelIntro": "<p>För funktionen \\(f\\) gäller att \\(f(x)=\\tan(4x)\\), där \\(x\\) mäts i radianer.</p>",
     "spelDelar": [
       {
         "etikett": "a",
         "fraga": "<p>Bestäm perioden.</p>",
         "kgInstruktion": "Svara exakt i radianer.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Perioden för \\(\\tan(kx)\\) är \\(\\frac{\\pi}{k}\\)</p><p>Här är \\(k=2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perioden är \\(\\frac\\pi2\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Perioden för \\(\\tan(kx)\\) är \\(\\frac{\\pi}{k}\\)</p><p>Här är \\(k=4\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perioden är \\(\\frac\\pi4\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
         "arbetsinsats": 1,
-        "ledtrad": "<p>Hur lång är perioden för \\(\\tan x\\)? Vad gör faktorn 2 med den?</p>"
+        "ledtrad": "<p>Hur lång är perioden för \\(\\tan x\\)? Vad gör faktorn 4 med den?</p>"
       },
       {
         "etikett": "b",
         "fraga": "<p>Ange de två lodräta asymptoterna närmast origo.</p>",
         "kgInstruktion": "Svara med asymptoternas \\(x\\)-värden i radianer. Ordningen spelar ingen roll.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Asymptoter där vinkeln är \\(\\frac\\pi2+n\\pi\\)</p><div class=\"facit-matte\">\\[2x=\\frac\\pi2+n\\pi\\quad\\Leftrightarrow\\quad x=\\frac\\pi4+n\\cdot\\frac\\pi2\\]</div><p>\\(n=-1\\) och \\(n=0\\) ger de två närmast origo.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-\\frac\\pi4\\) och \\(x=\\frac\\pi4\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Asymptoter där vinkeln är \\(\\frac\\pi2+n\\pi\\)</p><div class=\"facit-matte\">\\[4x=\\frac\\pi2+n\\pi\\quad\\Leftrightarrow\\quad x=\\frac\\pi8+n\\cdot\\frac\\pi4\\]</div><p>\\(n=-1\\) och \\(n=0\\) ger de två närmast origo.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-\\frac\\pi8\\) och \\(x=\\frac\\pi8\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
         "arbetsinsats": 1,
-        "ledtrad": "<p>För vilka vinklar är cosinus noll? Vad ska \\(2x\\) alltså vara?</p>"
+        "ledtrad": "<p>För vilka vinklar är cosinus noll? Vad ska \\(4x\\) alltså vara?</p>"
       },
       {
         "etikett": "c",
-        "fraga": "<p>Beräkna \\(f\\left(\\dfrac{\\pi}{8}\\right)\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=\\frac\\pi8\\)</p><div class=\"facit-matte\">\\[f\\left(\\frac\\pi8\\right)=\\tan\\left(2\\cdot\\frac\\pi8\\right)=\\tan\\frac\\pi4=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f\\left(\\frac\\pi8\\right)=1\\).</p></div>",
+        "fraga": "<p>Beräkna \\(f\\left(\\dfrac{\\pi}{12}\\right)\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=\\frac\\pi{12}\\)</p><div class=\"facit-matte\">\\[f\\left(\\frac\\pi{12}\\right)=\\tan\\left(4\\cdot\\frac\\pi{12}\\right)=\\tan\\frac\\pi3=\\sqrt3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f\\left(\\frac\\pi{12}\\right)=\\sqrt3\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
         "arbetsinsats": 1,
-        "ledtrad": "<p>Vad blir \\(2x\\) när \\(x=\\frac{\\pi}{8}\\)? Vad är tangens för den vinkeln?</p>"
+        "ledtrad": "<p>Vad blir \\(4x\\) när \\(x=\\frac{\\pi}{12}\\)? Vad är tangens för den vinkeln?</p>"
       }
     ],
     "svarFormat": [
@@ -16466,7 +16466,7 @@ window.BANKMATO2 = [
         "uttryck",
         "uttryck"
       ],
-      "numeriskt"
+      "uttryck"
     ],
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
@@ -16611,7 +16611,7 @@ window.BANKMATO2 = [
     "poang": "2/0/0",
     "miniräknare": true,
     "geogebra": true,
-    "t": "<p>Funktionen ges av \\(f(x)=-3+2\\cos\\left(\\dfrac{\\pi x}{4}\\right)\\).</p><p>a) Ange funktionens period.<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Ange funktionens minsta värde.</p>",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=-3+2\\cos\\left(\\dfrac{\\pi x}{4}\\right)\\).</p><p>a) Ange funktionens period.<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Ange funktionens minsta värde.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Perioden för \\(\\sin(kx)\\) och \\(\\cos(kx)\\) är \\(\\frac{2\\pi}{k}\\)</p><div class=\"facit-matte\">\\[\\frac{2\\pi}{\\frac\\pi4}=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perioden är 8.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cosinus är minst \\(-1\\)</p><div class=\"facit-matte\">\\[-3+2\\cdot(-1)=-5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det minsta värdet är \\(-5\\).</p></div></div></div>",
     "familj": "Amplitud, period och medellinje för trigonometriska funktioner",
     "formaga": [
@@ -16665,7 +16665,7 @@ window.BANKMATO2 = [
     ],
     "familjNyckel": "kurvor_radianer__amplitud_period_och_medellinje_for_trigonometriska_funktioner",
     "ledtrad": "<p>Hur mycket måste \\(x\\) öka för att argumentet ska öka med ett helt varv? Vilket är det minsta värde cosinus kan ha?</p>",
-    "spelIntro": "<p>Funktionen ges av \\(f(x)=-3+2\\cos\\left(\\dfrac{\\pi x}{4}\\right)\\).</p>",
+    "spelIntro": "<p>För funktionen \\(f\\) gäller att \\(f(x)=-3+2\\cos\\left(\\dfrac{\\pi x}{4}\\right)\\).</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -16683,7 +16683,7 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": true,
     "geogebra": true,
-    "t": "<p>Funktionen \\(f\\) ges av \\(f(x)=3\\sin(2x)-4\\). Vinkeln \\(x\\) mäts i radianer.</p><p>a) Bestäm amplituden.</p><p>b) Bestäm perioden.</p><p>c) Ange medellinjens \\(y\\)-värde.</p><p>d) Bestäm största och minsta funktionsvärdet.</p>",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=3\\sin(2x)-4\\). Vinkeln \\(x\\) mäts i radianer.</p><p>a) Bestäm amplituden.</p><p>b) Bestäm perioden.</p><p>c) Ange medellinjens \\(y\\)-värde.</p><p>d) Bestäm största och minsta funktionsvärdet.</p>",
     "kgInstruktion": "Svara med största värdet först. Svara exakt i radianer.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Amplituden är beloppet av faktorn framför sinus</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Amplituden är 3.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Perioden för \\(\\sin(kx)\\) och \\(\\cos(kx)\\) är \\(\\frac{2\\pi}{k}\\)</p><div class=\"facit-matte\">\\[\\frac{2\\pi}{2}=\\pi\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perioden är \\(\\pi\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Medellinjen är den konstanta termen</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=-4\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Medellinjen plus och minus amplituden</p><div class=\"facit-matte\">\\[-4+3=-1\\]</div><div class=\"facit-matte\">\\[-4-3=-7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det största värdet är \\(-1\\) och det minsta är \\(-7\\).</p></div></div></div>",
     "familj": "Amplitud, period och medellinje för trigonometriska funktioner",
@@ -16706,7 +16706,7 @@ window.BANKMATO2 = [
     "familjNyckel": "kurvor_radianer__amplitud_period_och_medellinje_for_trigonometriska_funktioner",
     "ledtrad": "<p>Vilken konstant bestämmer hur högt grafen svänger? Vilken bestämmer hur lång en svängning är?</p>",
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Funktionen \\(f\\) ges av \\(f(x)=3\\sin(2x)-4\\). Vinkeln \\(x\\) mäts i radianer.</p>",
+    "spelIntro": "<p>För funktionen \\(f\\) gäller att \\(f(x)=3\\sin(2x)-4\\). Vinkeln \\(x\\) mäts i radianer.</p>",
     "spelDelar": [
       {
         "etikett": "a",
@@ -16789,8 +16789,8 @@ window.BANKMATO2 = [
     "poang": "3/0/0",
     "miniräknare": true,
     "geogebra": true,
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=\\tan(2x)\\).</p><p>a) Bestäm perioden i radianer.<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Bestäm två lodräta asymptoter närmast origo.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Perioden för \\(\\tan(kx)\\) är \\(\\frac{\\pi}{k}\\)</p><p>Här är \\(k=2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perioden är \\(\\frac\\pi2\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Asymptoter där vinkeln är \\(\\frac\\pi2+n\\pi\\)</p><div class=\"facit-matte\">\\[2x=\\frac\\pi2+n\\pi\\quad\\Leftrightarrow\\quad x=\\frac\\pi4+n\\cdot\\frac\\pi2\\]</div><p>\\(n=-1\\) och \\(n=0\\) ger de två närmast origo.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-\\frac\\pi4\\) och \\(x=\\frac\\pi4\\).</p></div></div></div>",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=\\tan(3x)\\).</p><p>a) Bestäm perioden i radianer.<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Bestäm de två lodräta asymptoterna närmast origo.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Perioden för \\(\\tan(kx)\\) är \\(\\frac{\\pi}{k}\\)</p><p>Här är \\(k=3\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perioden är \\(\\frac\\pi3\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Asymptoter där vinkeln är \\(\\frac\\pi2+n\\pi\\)</p><div class=\"facit-matte\">\\[3x=\\frac\\pi2+n\\pi\\quad\\Leftrightarrow\\quad x=\\frac\\pi6+n\\cdot\\frac\\pi3\\]</div><p>\\(n=-1\\) och \\(n=0\\) ger de två närmast origo.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-\\frac\\pi6\\) och \\(x=\\frac\\pi6\\).</p></div></div></div>",
     "familj": "Period och asymptoter för tangensfunktioner",
     "formaga": [
       "procedur",
@@ -16798,36 +16798,36 @@ window.BANKMATO2 = [
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
-      "pi/2",
+      "pi/3",
       [
-        "-pi/4",
-        "pi/4"
+        "-pi/6",
+        "pi/6"
       ]
     ],
     "tolerans": null,
     "självrättning": true,
     "familjNyckel": "kurvor_radianer__period_och_asymptoter_for_tangensfunktioner",
-    "ledtrad": "<p>Hur lång period har \\(\\tan x\\), och vad gör faktorn 2 med den? För vilka vinklar är tangens inte definierad?</p>",
+    "ledtrad": "<p>Hur lång period har \\(\\tan x\\), och vad gör faktorn 3 med den? För vilka vinklar är tangens inte definierad?</p>",
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>För funktionen \\(f\\) gäller att \\(f(x)=\\tan(2x)\\).</p>",
+    "spelIntro": "<p>För funktionen \\(f\\) gäller att \\(f(x)=\\tan(3x)\\).</p>",
     "spelDelar": [
       {
         "etikett": "a",
         "fraga": "<p>Bestäm perioden i radianer.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Perioden för \\(\\tan(kx)\\) är \\(\\frac{\\pi}{k}\\)</p><p>Här är \\(k=2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perioden är \\(\\frac\\pi2\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Perioden för \\(\\tan(kx)\\) är \\(\\frac{\\pi}{k}\\)</p><p>Här är \\(k=3\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perioden är \\(\\frac\\pi3\\).</p></div>",
         "niva": "E",
         "traningsniva": 2,
         "arbetsinsats": 1,
-        "ledtrad": "<p>Hur lång period har \\(\\tan x\\)? Vad gör faktorn 2 med den?</p>"
+        "ledtrad": "<p>Hur lång period har \\(\\tan x\\)? Vad gör faktorn 3 med den?</p>"
       },
       {
         "etikett": "b",
-        "fraga": "<p>Bestäm två lodräta asymptoter närmast origo.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Asymptoter där vinkeln är \\(\\frac\\pi2+n\\pi\\)</p><div class=\"facit-matte\">\\[2x=\\frac\\pi2+n\\pi\\quad\\Leftrightarrow\\quad x=\\frac\\pi4+n\\cdot\\frac\\pi2\\]</div><p>\\(n=-1\\) och \\(n=0\\) ger de två närmast origo.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-\\frac\\pi4\\) och \\(x=\\frac\\pi4\\).</p></div>",
+        "fraga": "<p>Bestäm de två lodräta asymptoterna närmast origo.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Asymptoter där vinkeln är \\(\\frac\\pi2+n\\pi\\)</p><div class=\"facit-matte\">\\[3x=\\frac\\pi2+n\\pi\\quad\\Leftrightarrow\\quad x=\\frac\\pi6+n\\cdot\\frac\\pi3\\]</div><p>\\(n=-1\\) och \\(n=0\\) ger de två närmast origo.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-\\frac\\pi6\\) och \\(x=\\frac\\pi6\\).</p></div>",
         "niva": "E",
         "traningsniva": 2,
         "arbetsinsats": 1,
-        "ledtrad": "<p>För vilka vinklar är tangens inte definierad? Vad ska \\(2x\\) alltså vara?</p>"
+        "ledtrad": "<p>För vilka vinklar är tangens inte definierad? Vad ska \\(3x\\) alltså vara?</p>"
       }
     ],
     "svarFormat": [
@@ -17284,7 +17284,7 @@ window.BANKMATO2 = [
     "poang": "2/0/0",
     "miniräknare": true,
     "geogebra": true,
-    "t": "<p>Funktionen ges av \\(f(x)=2+3\\cos(2x)\\).</p><p>a) Ange funktionens period i radianer.<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Ange funktionens minsta värde.</p>",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=2+3\\cos(2x)\\).</p><p>a) Ange funktionens period i radianer.<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Ange funktionens minsta värde.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Perioden för \\(\\cos(kx)\\): \\(T=\\dfrac{2\\pi}{k}\\)</p><p>Här är \\(k=2\\), eftersom funktionen innehåller \\(\\cos(2x)\\).</p><div class=\"facit-matte\">\\[T=\\frac{2\\pi}{2}=\\pi\\]</div><p>I grader skulle det motsvara 180°, men här räknas \\(x\\) i radianer.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\pi\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cosinus är som minst \\(-1\\)</p><p>Funktionen är minst när \\(\\cos(2x)=-1\\).</p><div class=\"facit-matte\">\\[f_{\\min}=2+3\\cdot(-1)=-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-1\\)</p></div></div></div>",
     "familj": "Amplitud, period och medellinje för trigonometriska funktioner",
     "formaga": [
@@ -17338,7 +17338,7 @@ window.BANKMATO2 = [
     ],
     "familjNyckel": "kurvor_radianer__amplitud_period_och_medellinje_for_trigonometriska_funktioner",
     "ledtrad": "<p>a) Hur mycket måste \\(x\\) öka för att \\(2x\\) ska öka med ett helt varv, \\(2\\pi\\)?</p><p>b) Vilket är det minsta värde som \\(\\cos(2x)\\) kan få?</p>",
-    "spelIntro": "<p>Funktionen ges av \\(f(x)=2+3\\cos(2x)\\).</p>",
+    "spelIntro": "<p>För funktionen \\(f\\) gäller att \\(f(x)=2+3\\cos(2x)\\).</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -17356,7 +17356,7 @@ window.BANKMATO2 = [
     "poang": "2/0/0",
     "miniräknare": true,
     "geogebra": true,
-    "t": "<p>Funktionen ges av \\(f(x)=5-2\\cos(3x)\\).</p><p>a) Ange funktionens period i radianer.<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Ange funktionens minsta värde.</p>",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=5-2\\cos(3x)\\).</p><p>a) Ange funktionens period i radianer.<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Ange funktionens minsta värde.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Perioden för \\(\\sin(kx)\\) och \\(\\cos(kx)\\) är \\(\\frac{2\\pi}{k}\\)</p><p>Här är \\(k=3\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perioden är \\(\\frac{2\\pi}{3}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minst värde när \\(\\cos(3x)\\) är störst</p><p>Det står minus framför cosinus, så det minsta värdet fås när \\(\\cos(3x)=1\\).</p><div class=\"facit-matte\">\\[5-2\\cdot1=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det minsta värdet är 3.</p></div></div></div>",
     "familj": "Amplitud, period och medellinje för trigonometriska funktioner",
     "formaga": [
@@ -17410,7 +17410,7 @@ window.BANKMATO2 = [
     ],
     "familjNyckel": "kurvor_radianer__amplitud_period_och_medellinje_for_trigonometriska_funktioner",
     "ledtrad": "<p>Hur många hela svängningar hinner grafen med på \\(2\\pi\\)? Vilket cosinusvärde gör uttrycket så litet som möjligt?</p>",
-    "spelIntro": "<p>Funktionen ges av \\(f(x)=5-2\\cos(3x)\\).</p>",
+    "spelIntro": "<p>För funktionen \\(f\\) gäller att \\(f(x)=5-2\\cos(3x)\\).</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -17459,7 +17459,7 @@ window.BANKMATO2 = [
     "poang": "0/2/0",
     "miniräknare": true,
     "geogebra": true,
-    "t": "<p>Funktionen ges av</p><p>\\[f(x)=3\\cos(0{,}8x-0{,}6)-1.\\]</p><p>Bestäm de intervall i \\(0\\le x\\le10\\) där \\(f(x)&gt;1{,}5\\).</p>",
+    "t": "<p>För funktionen \\(f\\) gäller att</p><p>\\[f(x)=3\\cos(0{,}8x-0{,}6)-1.\\]</p><p>Bestäm de intervall i \\(0\\le x\\le10\\) där \\(f(x)&gt;1{,}5\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös \\(3\\cos(0{,}8x-0{,}6)-1=1{,}5\\) grafiskt</p><p>Rita grafen till \\(f\\) och linjen \\(y=1{,}5\\) för \\(0\\le x\\le10\\). De skär varandra fyra gånger.</p><div class=\"facit-matte\">\\[x\\approx0{,}018\\]</div><div class=\"facit-matte\">\\[x\\approx1{,}482\\]</div><div class=\"facit-matte\">\\[x\\approx7{,}872\\]</div><div class=\"facit-matte\">\\[x\\approx9{,}336\\]</div></li><li><p class=\"facit-rubrik\">Läs av var grafen ligger över linjen</p><p>Grafen ligger över linjen mellan den första och den andra skärningen och mellan den tredje och den fjärde.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}018\\lt x\\lt1{,}482\\) eller \\(7{,}872\\lt x\\lt9{,}336\\).</p></div>",
     "familj": "Bestäm trigonometrisk funktion från graf och egenskaper",
     "formaga": [
@@ -17586,7 +17586,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "kurvor_radianer__bestam_trigonometrisk_funktion_fran_graf_och_egenskaper",
-    "ledtrad": "<p>Vilka av talen läser du direkt ur villkoren? Hur många svängningar ska rymmas på \\(2\\pi\\)?</p>",
+    "ledtrad": "<p>Vilka tal läser du direkt ur villkoren? Hur många svängningar ska rymmas på \\(2\\pi\\)?</p>",
     "spelIntro": "<p>Skriv en möjlig funktion av formen \\(y=A\\sin(kx)+B\\).</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
@@ -17605,7 +17605,7 @@ window.BANKMATO2 = [
     "poang": "3/0/0",
     "miniräknare": true,
     "geogebra": true,
-    "t": "<p>Funktionen \\(f\\) ges av \\(f(x)=4\\sin(3x)-2\\). Vinkeln \\(x\\) mäts i radianer.</p><p>a) Bestäm amplituden.</p><p>b) Bestäm perioden.</p><p>c) Bestäm största och minsta funktionsvärdet.</p>",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=4\\sin(3x)-2\\). Vinkeln \\(x\\) mäts i radianer.</p><p>a) Bestäm amplituden.</p><p>b) Bestäm perioden.</p><p>c) Bestäm största och minsta funktionsvärdet.</p>",
     "kgInstruktion": "Svara med största värdet först. Svara exakt i radianer.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Amplituden är beloppet av faktorn framför sinus</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Amplituden är 4.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Perioden för \\(\\sin(kx)\\) och \\(\\cos(kx)\\) är \\(\\frac{2\\pi}{k}\\)</p><p>Här är \\(k=3\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perioden är \\(\\frac{2\\pi}{3}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Medellinjen plus och minus amplituden</p><p>Medellinjen är \\(y=-2\\).</p><div class=\"facit-matte\">\\[-2+4=2\\]</div><div class=\"facit-matte\">\\[-2-4=-6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det största värdet är 2 och det minsta är \\(-6\\).</p></div></div></div>",
     "familj": "Amplitud, period och medellinje för trigonometriska funktioner",
@@ -17627,7 +17627,7 @@ window.BANKMATO2 = [
     "familjNyckel": "kurvor_radianer__amplitud_period_och_medellinje_for_trigonometriska_funktioner",
     "ledtrad": "<p>Vilket tal bestämmer amplituden och vilket bestämmer perioden? Vad händer med grafen när 2 dras bort?</p>",
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Funktionen \\(f\\) ges av \\(f(x)=4\\sin(3x)-2\\). Vinkeln \\(x\\) mäts i radianer.</p>",
+    "spelIntro": "<p>För funktionen \\(f\\) gäller att \\(f(x)=4\\sin(3x)-2\\). Vinkeln \\(x\\) mäts i radianer.</p>",
     "spelDelar": [
       {
         "etikett": "a",
@@ -18288,7 +18288,7 @@ window.BANKMATO2 = [
     "poang": "0/2/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>Funktionen \\(f\\) ges av \\(f(x)=-2\\tan\\left(3x+\\dfrac{\\pi}{6}\\right)\\). Bestäm det största öppna intervallet som innehåller \\(x=0\\) och där funktionen är definierad och sammanhängande.</p>",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=-2\\tan\\left(3x+\\dfrac{\\pi}{6}\\right)\\). Bestäm det största öppna intervallet som innehåller \\(x=0\\) och där funktionen är definierad och sammanhängande.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Asymptoter där vinkeln är \\(\\frac\\pi2+n\\pi\\)</p><div class=\"facit-matte\">\\[3x+\\frac\\pi6=\\frac\\pi2+n\\pi\\]</div><div class=\"facit-matte\">\\[3x=\\frac\\pi3+n\\pi\\]</div><div class=\"facit-matte\">\\[x=\\frac\\pi9+n\\cdot\\frac\\pi3\\]</div></li><li><p class=\"facit-rubrik\">Välj asymptoterna på varsin sida om \\(x=0\\)</p><div class=\"facit-matte\">\\[n=0:\\quad x=\\frac\\pi9\\]</div><div class=\"facit-matte\">\\[n=-1:\\quad x=\\frac\\pi9-\\frac\\pi3=-\\frac{2\\pi}{9}\\]</div><p>Mellan dem är funktionen definierad och sammanhängande.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-\\frac{2\\pi}{9}\\lt x\\lt\\frac\\pi9\\).</p></div>",
     "familj": "Period och asymptoter för tangensfunktioner",
     "formaga": [
@@ -18702,7 +18702,7 @@ window.BANKMATO2 = [
     "poang": "0/2/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Funktionen \\(f\\) ges av \\(f(x)=\\sin x-\\cos x\\).</p><p>a) Bestäm funktionens största möjliga värde.<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Bestäm det minsta \\(x\\ge0\\) där detta största värde antas.</p>",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=\\sin x-\\cos x\\).</p><p>a) Bestäm funktionens största möjliga värde.<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Bestäm det minsta \\(x\\ge0\\) där detta största värde antas.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv som \\(R\\sin(x-v)\\) med additionsformeln</p><div class=\"facit-matte\">\\[R\\cos v=1\\]</div><div class=\"facit-matte\">\\[R\\sin v=1\\]</div><div class=\"facit-matte\">\\[R=\\sqrt{1^2+1^2}=\\sqrt2\\]</div><div class=\"facit-matte\">\\[\\tan v=1\\quad\\Rightarrow\\quad v=\\frac\\pi4\\]</div><div class=\"facit-matte\">\\[f(x)=\\sqrt2\\sin\\left(x-\\frac\\pi4\\right)\\]</div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sinus är störst 1</p><div class=\"facit-matte\">\\[\\sqrt2\\cdot1=\\sqrt2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det största värdet är \\(\\sqrt2\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sinus är 1 där vinkeln är \\(\\frac\\pi2\\)</p><div class=\"facit-matte\">\\[x-\\frac\\pi4=\\frac\\pi2\\quad\\Leftrightarrow\\quad x=\\frac{3\\pi}{4}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=\\frac{3\\pi}{4}\\).</p></div></div></div>",
     "familj": "Skriva om kombinationer av sinus och cosinus",
     "formaga": [
@@ -18729,7 +18729,7 @@ window.BANKMATO2 = [
       "första x"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Funktionen \\(f\\) ges av \\(f(x)=\\sin x-\\cos x\\).</p>",
+    "spelIntro": "<p>För funktionen \\(f\\) gäller att \\(f(x)=\\sin x-\\cos x\\).</p>",
     "spelDelar": [
       {
         "etikett": "a",
@@ -18802,7 +18802,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": true,
     "familjNyckel": "kurvor_radianer__amplitud_period_och_medellinje_for_trigonometriska_funktioner",
-    "ledtrad": "<p>Vilket tal i varje formel ändrar höjden på svängningen, vilket ändrar längden och vilket flyttar grafen i höjdled?</p>",
+    "ledtrad": "<p>Vilket tal i formeln ändrar höjden på svängningen, vilket ändrar längden och vilket flyttar grafen i höjdled?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Ange funktionens amplitud, period och medellinje.</p>",
     "spelDelar": [
@@ -21050,7 +21050,7 @@ window.BANKMATO2 = [
     "poang": "0/3/0",
     "miniräknare": true,
     "geogebra": true,
-    "t": "<p>En funktion ges av \\(f(x)=a+b\\sin\\left(\\dfrac{\\pi x}{6}\\right)\\). Det största värdet är 11 och det minsta värdet är 3.</p><p>Bestäm \\(a\\) och \\(|b|\\). Ange också funktionens period.</p>",
+    "t": "<p>För en funktion gäller att \\(f(x)=a+b\\sin\\left(\\dfrac{\\pi x}{6}\\right)\\). Det största värdet är 11 och det minsta värdet är 3.</p><p>Bestäm \\(a\\) och \\(|b|\\). Ange också funktionens period.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Medellinjen ligger mitt emellan max och min</p><div class=\"facit-matte\">\\[a=\\frac{11+3}{2}=7\\]</div></li><li><p class=\"facit-rubrik\">Amplituden är halva skillnaden mellan max och min</p><div class=\"facit-matte\">\\[|b|=\\frac{11-3}{2}=4\\]</div></li><li><p class=\"facit-rubrik\">Perioden för \\(\\sin(kx)\\) och \\(\\cos(kx)\\) är \\(\\frac{2\\pi}{k}\\)</p><div class=\"facit-matte\">\\[\\frac{2\\pi}{\\frac\\pi6}=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=7\\) och \\(|b|=4\\). Perioden är 12.</p></div>",
     "familj": "Bestäm trigonometrisk funktion från graf och egenskaper",
     "formaga": [
@@ -21589,6 +21589,10 @@ window.BANKMATO2 = [
     "arbetsinsats": 2,
     "omrTidigare": [
       "radianer"
+    ],
+    "svarEnhet": [
+      "rad",
+      null
     ]
   },
   {
@@ -22087,6 +22091,10 @@ window.BANKMATO2 = [
     "arbetsinsats": 2,
     "omrTidigare": [
       "radianer"
+    ],
+    "svarEnhet": [
+      "cm",
+      "cm²"
     ]
   },
   {
@@ -22220,6 +22228,12 @@ window.BANKMATO2 = [
     "arbetsinsats": 3,
     "omrTidigare": [
       "radianer"
+    ],
+    "svarEnhet": [
+      null,
+      null,
+      "°",
+      "°"
     ]
   },
   {
@@ -22494,6 +22508,11 @@ window.BANKMATO2 = [
     "arbetsinsats": 2,
     "omrTidigare": [
       "radianer"
+    ],
+    "svarEnhet": [
+      "cm",
+      "cm²",
+      "rad"
     ]
   },
   {
@@ -22524,7 +22543,8 @@ window.BANKMATO2 = [
     "arbetsinsats": 1,
     "omrTidigare": [
       "radianer"
-    ]
+    ],
+    "svarEnhet": "°"
   },
   {
     "id": "1.166",
@@ -22866,6 +22886,12 @@ window.BANKMATO2 = [
     "arbetsinsats": 3,
     "omrTidigare": [
       "radianer"
+    ],
+    "svarEnhet": [
+      "°",
+      "°",
+      null,
+      null
     ]
   },
   {
@@ -23109,7 +23135,8 @@ window.BANKMATO2 = [
     "arbetsinsats": 1,
     "omrTidigare": [
       "radianer"
-    ]
+    ],
+    "svarEnhet": "cm"
   },
   {
     "id": "1.259",
@@ -23244,19 +23271,19 @@ window.BANKMATO2 = [
     "poang": "1/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Skriv \\(210^\\circ\\) i radianer.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från grader till radianer: multiplicera med \\(\\frac{\\pi}{180^\\circ}\\)</p><div class=\"facit-matte\">\\[210^\\circ\\cdot\\frac{\\pi}{180^\\circ}=\\frac{210}{180}\\pi=\\frac{7\\pi}{6}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{7\\pi}{6}\\)</p></div>",
+    "t": "<p>Skriv \\(140^\\circ\\) i radianer.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från grader till radianer: multiplicera med \\(\\frac{\\pi}{180^\\circ}\\)</p><div class=\"facit-matte\">\\[140^\\circ\\cdot\\frac{\\pi}{180^\\circ}=\\frac{140}{180}\\pi=\\frac{7\\pi}{9}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{7\\pi}{9}\\)</p></div>",
     "familj": "Omvandling mellan grader och radianer",
     "formaga": [
       "procedur"
     ],
     "svarstyp": "uttryck",
-    "rättSvar": "7*pi/6",
+    "rättSvar": "7*pi/9",
     "tolerans": null,
     "självrättning": true,
     "svarFormat": "uttryck",
     "familjNyckel": "radianbegreppet__omvandling_mellan_grader_och_radianer",
-    "ledtrad": "<p>Är vinkeln större eller mindre än ett halvt varv? Hur många gånger ryms \\(30^\\circ\\) i den?</p>",
+    "ledtrad": "<p>Är vinkeln större eller mindre än ett halvt varv? Hur många gånger ryms \\(20^\\circ\\) i den?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "omrTidigare": [
@@ -23305,19 +23332,19 @@ window.BANKMATO2 = [
     "poang": "1/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Skriv \\(330^\\circ\\) i radianer.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från grader till radianer: multiplicera med \\(\\frac{\\pi}{180^\\circ}\\)</p><div class=\"facit-matte\">\\[330^\\circ\\cdot\\frac{\\pi}{180^\\circ}=\\frac{330}{180}\\pi=\\frac{11\\pi}{6}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{11\\pi}{6}\\)</p></div>",
+    "t": "<p>Skriv \\(340^\\circ\\) i radianer.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från grader till radianer: multiplicera med \\(\\frac{\\pi}{180^\\circ}\\)</p><div class=\"facit-matte\">\\[340^\\circ\\cdot\\frac{\\pi}{180^\\circ}=\\frac{340}{180}\\pi=\\frac{17\\pi}{9}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{17\\pi}{9}\\)</p></div>",
     "familj": "Omvandling mellan grader och radianer",
     "formaga": [
       "procedur"
     ],
     "svarstyp": "uttryck",
-    "rättSvar": "11*pi/6",
+    "rättSvar": "17*pi/9",
     "tolerans": null,
     "självrättning": true,
     "svarFormat": "uttryck",
     "familjNyckel": "radianbegreppet__omvandling_mellan_grader_och_radianer",
-    "ledtrad": "<p>Hur mycket fattas till ett helt varv? Hur många gånger ryms \\(30^\\circ\\) i vinkeln?</p>",
+    "ledtrad": "<p>Hur mycket fattas till ett helt varv? Hur många gånger ryms \\(20^\\circ\\) i vinkeln?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "omrTidigare": [
@@ -23522,7 +23549,8 @@ window.BANKMATO2 = [
     "arbetsinsats": 1,
     "omrTidigare": [
       "radianer"
-    ]
+    ],
+    "svarEnhet": "cm²"
   },
   {
     "id": "1.280",
@@ -23535,24 +23563,25 @@ window.BANKMATO2 = [
     "poang": "2/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Skriv \\(\\dfrac{5\\pi}{12}\\) radianer i grader.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från radianer till grader: multiplicera med \\(\\frac{180^\\circ}{\\pi}\\)</p><div class=\"facit-matte\">\\[\\frac{5\\pi}{12}\\cdot\\frac{180^\\circ}{\\pi}=75^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(75^\\circ\\)</p></div>",
+    "t": "<p>Skriv \\(\\dfrac{7\\pi}{18}\\) radianer i grader.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från radianer till grader: multiplicera med \\(\\frac{180^\\circ}{\\pi}\\)</p><div class=\"facit-matte\">\\[\\frac{7\\pi}{18}\\cdot\\frac{180^\\circ}{\\pi}=70^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(70^\\circ\\)</p></div>",
     "familj": "Omvandling mellan grader och radianer",
     "formaga": [
       "procedur"
     ],
     "svarstyp": "numeriskt",
-    "rättSvar": 75,
+    "rättSvar": 70,
     "tolerans": null,
     "självrättning": true,
     "svarFormat": "numeriskt",
     "familjNyckel": "radianbegreppet__omvandling_mellan_grader_och_radianer",
-    "ledtrad": "<p>Hur många grader är \\(\\pi\\) radianer? Vad är en tolftedel av det?</p>",
+    "ledtrad": "<p>Hur många grader är \\(\\pi\\) radianer? Vad är en artondel av det?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
       "radianer"
-    ]
+    ],
+    "svarEnhet": "°"
   },
   {
     "id": "1.471",
@@ -23716,6 +23745,12 @@ window.BANKMATO2 = [
     "arbetsinsats": 3,
     "omrTidigare": [
       "radianer"
+    ],
+    "svarEnhet": [
+      null,
+      null,
+      "°",
+      "°"
     ]
   },
   {
@@ -23818,6 +23853,10 @@ window.BANKMATO2 = [
     "arbetsinsats": 2,
     "omrTidigare": [
       "radianer"
+    ],
+    "svarEnhet": [
+      null,
+      "cm²"
     ]
   },
   {
@@ -23848,7 +23887,8 @@ window.BANKMATO2 = [
     "arbetsinsats": 1,
     "omrTidigare": [
       "radianer"
-    ]
+    ],
+    "svarEnhet": "m/s"
   },
   {
     "id": "1.306",
@@ -24989,7 +25029,13 @@ window.BANKMATO2 = [
       "2c"
     ],
     "familjNyckel": "radianbegreppet__omvandling_mellan_grader_och_radianer",
-    "arbetsinsats": 3
+    "arbetsinsats": 3,
+    "svarEnhet": [
+      null,
+      null,
+      "°",
+      "°"
+    ]
   },
   {
     "id": "1.02",
@@ -25073,6 +25119,13 @@ window.BANKMATO2 = [
     "arbetsinsats": 2,
     "omrTidigare": [
       "trig_modeller"
+    ],
+    "svarEnhet": [
+      [
+        "m",
+        "m"
+      ],
+      "min"
     ]
   },
   {
@@ -27323,6 +27376,10 @@ window.BANKMATO2 = [
     "arbetsinsats": 2,
     "omrTidigare": [
       "trig_modeller"
+    ],
+    "svarEnhet": [
+      null,
+      "s"
     ]
   },
   {
@@ -27440,6 +27497,11 @@ window.BANKMATO2 = [
     "arbetsinsats": 2,
     "omrTidigare": [
       "trig_modeller"
+    ],
+    "svarEnhet": [
+      null,
+      "°C",
+      "°C"
     ]
   },
   {
@@ -27661,7 +27723,8 @@ window.BANKMATO2 = [
     "arbetsinsats": 1,
     "omrTidigare": [
       "trig_modeller"
-    ]
+    ],
+    "svarEnhet": "h"
   },
   {
     "id": "1.314",
@@ -28677,7 +28740,7 @@ window.BANKMATO2 = [
     "poang": "0/2/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>Funktionen \\(f\\) ges av \\(f(x)=x^2\\sin(3x)\\).</p><p>a) Bestäm \\(f'(x)\\).<br>b) Bestäm \\(f'\\left(\\dfrac{\\pi}{3}\\right)\\) exakt.</p>",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^2\\sin(3x)\\).</p><p>a) Bestäm \\(f'(x)\\).<br>b) Bestäm \\(f'\\left(\\dfrac{\\pi}{3}\\right)\\) exakt.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktregeln: \\((uv)'=u'v+uv'\\)</p><div class=\"facit-matte\">\\[u=x^2\\qquad u'=2x\\]</div><div class=\"facit-matte\">\\[v=\\sin(3x)\\qquad v'=3\\cos(3x)\\]</div><div class=\"facit-matte\">\\[f'(x)=2x\\sin(3x)+3x^2\\cos(3x)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=2x\\sin 3x+3x^2\\cos 3x\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=\\frac\\pi3\\) i \\(f'(x)=2x\\sin(3x)+3x^2\\cos(3x)\\)</p><div class=\"facit-matte\">\\[f'\\left(\\frac\\pi3\\right)=\\frac{2\\pi}{3}\\cdot\\sin\\pi+3\\cdot\\frac{\\pi^2}{9}\\cdot\\cos\\pi\\]</div></li><li><p class=\"facit-rubrik\">Använd att \\(\\sin\\pi=0\\) och \\(\\cos\\pi=-1\\)</p><div class=\"facit-matte\">\\[f'\\left(\\frac\\pi3\\right)=-\\frac{\\pi^2}{3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'\\left(\\frac\\pi3\\right)=-\\frac{\\pi^2}{3}\\).</p></div></div></div>",
     "familj": "Derivering med produktregeln",
     "formaga": [
@@ -28708,7 +28771,7 @@ window.BANKMATO2 = [
       "värde"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>\\(f(x)=x^2\\sin(3x)\\)</p>",
+    "spelIntro": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^2\\sin(3x)\\).</p>",
     "spelDelar": [
       {
         "etikett": "derivata",
@@ -28969,7 +29032,7 @@ window.BANKMATO2 = [
     "poang": "0/2/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>Funktionen \\(f\\) ges av \\(f(x)=(x-1)e^{-x}\\).</p><p>Bestäm det \\(x\\)-värde där grafen har en horisontell tangent.</p>",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=(x-1)e^{-x}\\).</p><p>Bestäm det \\(x\\)-värde där grafen har en horisontell tangent.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktregeln: \\((uv)'=u'v+uv'\\)</p><div class=\"facit-matte\">\\[f'(x)=1\\cdot e^{-x}+(x-1)\\cdot(-e^{-x})\\]</div><div class=\"facit-matte\">\\[f'(x)=(2-x)e^{-x}\\]</div></li><li><p class=\"facit-rubrik\">En horisontell tangent har lutningen 0</p><p>Eftersom \\(e^{-x}\\gt0\\) är derivatan 0 bara när \\(2-x=0\\).</p><div class=\"facit-matte\">\\[x=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=2\\).</p></div>",
     "familj": "Derivering med produktregeln",
     "formaga": [
@@ -29812,7 +29875,7 @@ window.BANKMATO2 = [
     "poang": "0/2/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>Funktionen \\(f\\) ges av \\(f(x)=xe^{-x}\\).</p><p>a) Bestäm \\(f'(x)\\).<br>b) Visa genom ditt resultat att tangenten vid \\(x=1\\) är horisontell och bestäm tangentens ekvation.</p>",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=xe^{-x}\\).</p><p>a) Bestäm \\(f'(x)\\).<br>b) Visa genom ditt resultat att tangenten vid \\(x=1\\) är horisontell och bestäm tangentens ekvation.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktregeln: \\((uv)'=u'v+uv'\\)</p><div class=\"facit-matte\">\\[f'(x)=1\\cdot e^{-x}+x\\cdot(-e^{-x})\\]</div><div class=\"facit-matte\">\\[f'(x)=e^{-x}(1-x)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=e^{-x}(1-x)\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lutningen är \\(f'(1)\\), där \\(f'(x)=e^{-x}(1-x)\\)</p><div class=\"facit-matte\">\\[f'(1)=e^{-1}(1-1)=0\\]</div><p>Lutningen är 0, så tangenten är horisontell.</p></li><li><p class=\"facit-rubrik\">Bestäm tangentpunktens \\(y\\)-koordinat</p><div class=\"facit-matte\">\\[f(1)=1\\cdot e^{-1}=\\frac1e\\]</div></li><li><p class=\"facit-rubrik\">En horisontell linje har ekvationen \\(y=\\) konstant</p><div class=\"facit-matte\">\\[y=\\frac1e\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(1)=0\\), så tangenten är horisontell. Den har ekvationen \\(y=\\frac1e\\).</p></div></div></div>",
     "familj": "Derivering med produktregeln",
     "formaga": [
@@ -29845,7 +29908,7 @@ window.BANKMATO2 = [
       "tangent"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>\\(f(x)=xe^{-x}\\)</p>",
+    "spelIntro": "<p>För funktionen \\(f\\) gäller att \\(f(x)=xe^{-x}\\).</p>",
     "spelDelar": [
       {
         "etikett": "derivata",
@@ -29987,7 +30050,7 @@ window.BANKMATO2 = [
       true
     ],
     "familjNyckel": "kvotregeln__derivering_med_kvotregeln",
-    "ledtrad": "<p>Vad är \\(u\\), \\(u'\\), \\(v\\) och \\(v'\\) i varje uttryck?</p>",
+    "ledtrad": "<p>Vad är \\(u\\), \\(u'\\), \\(v\\) och \\(v'\\)?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Derivera.</p>",
     "spelDelar": [
@@ -30605,7 +30668,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "kvotregeln__derivering_med_kvotregeln",
-    "ledtrad": "<p>Vad är \\(u\\), \\(u'\\), \\(v\\) och \\(v'\\) i varje uttryck?</p>",
+    "ledtrad": "<p>Vad är \\(u\\), \\(u'\\), \\(v\\) och \\(v'\\)?</p>",
     "spelIntro": "<p>Derivera.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -30837,7 +30900,7 @@ window.BANKMATO2 = [
       true
     ],
     "familjNyckel": "kvotregeln__derivering_med_kvotregeln",
-    "ledtrad": "<p>Vilka är täljaren och nämnaren i varje funktion? Vilken faktor kan brytas ut och förkortas efter deriveringen?</p>",
+    "ledtrad": "<p>Vad är täljaren och nämnaren? Vilken faktor kan brytas ut och förkortas efter deriveringen?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Derivera och förenkla så långt som möjligt.</p>",
     "spelDelar": [
@@ -31030,7 +31093,7 @@ window.BANKMATO2 = [
     "poang": "0/2/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>Funktionen \\(f\\) ges av \\(f(x)=(ax+b)e^x\\). Det gäller att \\(f(0)=2\\) och \\(f'(0)=5\\).</p><p>Bestäm \\(a\\) och \\(b\\).</p>",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=(ax+b)e^x\\). Det gäller att \\(f(0)=2\\) och \\(f'(0)=5\\).</p><p>Bestäm \\(a\\) och \\(b\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Funktionsvärdet \\(f(0)=2\\) ger \\(b\\)</p><div class=\"facit-matte\">\\[f(0)=(a\\cdot0+b)e^0=b=2\\]</div></li><li><p class=\"facit-rubrik\">Produktregeln: \\((uv)'=u'v+uv'\\)</p><div class=\"facit-matte\">\\[f'(x)=a\\,e^x+(ax+b)e^x\\]</div></li><li><p class=\"facit-rubrik\">Derivatavärdet \\(f'(0)=5\\) ger \\(a\\)</p><div class=\"facit-matte\">\\[f'(0)=a+b=5\\quad\\Rightarrow\\quad a=5-2=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=3\\) och \\(b=2\\).</p></div>",
     "familj": "Derivering med produktregeln",
     "formaga": [
@@ -31061,7 +31124,7 @@ window.BANKMATO2 = [
       "b"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Funktionen \\(f\\) ges av \\(f(x)=(ax+b)e^x\\). Det gäller att \\(f(0)=2\\) och \\(f'(0)=5\\).</p>",
+    "spelIntro": "<p>För funktionen \\(f\\) gäller att \\(f(x)=(ax+b)e^x\\). Det gäller att \\(f(0)=2\\) och \\(f'(0)=5\\).</p>",
     "spelDelar": [
       {
         "etikett": "a",
@@ -31404,7 +31467,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "produktregeln__derivering_med_produktregeln",
-    "ledtrad": "<p>Vilka är de två faktorerna i varje funktion? Derivera dem var för sig.</p>",
+    "ledtrad": "<p>Vilka är de två faktorerna? Vad är derivatan av var och en?</p>",
     "spelIntro": "<p>Derivera.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
@@ -31573,7 +31636,7 @@ window.BANKMATO2 = [
     "poang": "2/0/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>Granska följande kvotderivering.</p><p>\\[f(x)=\\frac{x^2+1}{x}.\\]</p><p>a) Bestäm korrekt derivata.<br>b) Förklara varför man inte får derivera täljare och nämnare var för sig och sedan dividera.</p>",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=\\frac{x^2+1}{x}\\). Noah försöker derivera täljare och nämnare var för sig.</p><p>a) Bestäm korrekt derivata.<br>b) Förklara varför man inte får derivera täljare och nämnare var för sig och sedan dividera.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv kvoten som två termer</p><div class=\"facit-matte\">\\[f(x)=\\frac{x^2}{x}+\\frac1x=x+x^{-1}\\]</div></li><li><p class=\"facit-rubrik\">Derivera: \\(\\left(x^n\\right)'=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[f'(x)=1-x^{-2}=1-\\frac{1}{x^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=1-\\frac{1}{x^2}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför med att dela derivatorna</p><div class=\"facit-matte\">\\[\\frac{(x^2+1)'}{(x)'}=\\frac{2x}{1}=2x\\]</div><p>Det är inte samma sak som derivatan \\(1-\\frac{1}{x^2}\\).</p></li><li><p class=\"facit-rubrik\">Kvotregeln: \\(\\left(\\frac uv\\right)'=\\frac{u'v-uv'}{v^2}\\)</p><p>Både täljaren och nämnaren ändras när \\(x\\) ändras. Därför behövs båda termerna \\(u'v\\) och \\(uv'\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det finns ingen regel \\(\\left(\\frac uv\\right)'=\\frac{u'}{v'}\\). Kvotregeln ger \\(\\frac{u'v-uv'}{v^2}\\).</p></div></div></div>",
     "familj": "Derivering med kvotregeln",
     "formaga": [
@@ -31609,7 +31672,7 @@ window.BANKMATO2 = [
       true
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Funktionen \\(f\\) ges av \\(f(x)=\\frac{x^2+1}{x}\\). Noah försöker derivera täljare och nämnare var för sig.</p>",
+    "spelIntro": "<p>För funktionen \\(f\\) gäller att \\(f(x)=\\frac{x^2+1}{x}\\). Noah försöker derivera täljare och nämnare var för sig.</p>",
     "spelDelar": [
       {
         "etikett": "derivata",
@@ -31945,7 +32008,7 @@ window.BANKMATO2 = [
     "poang": "2/0/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>Funktionen \\(f\\) ges av \\(f(x)=x^4-2x^2+1\\). Bestäm \\(f''(x)\\).</p>",
+    "t": "<p>Bestäm \\(f''(x)\\) då \\(f(x)=x^4-2x^2+1\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera term för term: \\(D\\,x^n=nx^{n-1}\\), och en konstant har derivatan 0</p><div class=\"facit-matte\">\\[f'(x)=4x^3-4x\\]</div></li><li><p class=\"facit-rubrik\">Andraderivatan får du genom att derivera en gång till</p><div class=\"facit-matte\">\\[f''(x)=12x^2-4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f''(x)=12x^2-4\\)</p></div>",
     "familj": "Grundläggande deriveringsregler",
     "formaga": [
@@ -32008,7 +32071,7 @@ window.BANKMATO2 = [
     "poang": "1/1/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>Funktionen \\(f\\) ges av \\(f(x)=\\frac{x^2-1}{x-1}\\), \\(x\\ne1\\).</p><p>a) Förenkla och bestäm derivatan.<br>b) Förklara varför funktionen fortfarande inte är definierad vid \\(x=1\\).</p>",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=\\frac{x^2-1}{x-1}\\), \\(x\\ne1\\).</p><p>a) Förenkla och bestäm derivatan.<br>b) Förklara varför funktionen fortfarande inte är definierad vid \\(x=1\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorisera täljaren och förkorta</p><div class=\"facit-matte\">\\[f(x)=\\frac{(x-1)(x+1)}{x-1}=x+1,\\qquad x\\ne1\\]</div></li><li><p class=\"facit-rubrik\">Derivera</p><div class=\"facit-matte\">\\[f'(x)=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=1\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Undersök nämnaren i den ursprungliga funktionen</p><p>För \\(x=1\\) är nämnaren \\(1-1=0\\), och division med 0 är inte definierad. Uttrycket \\(x+1\\) är bara lika med \\(f(x)\\) när \\(x\\ne1\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Uttrycket kräver \\(x\\ne1\\), eftersom man inte kan dividera med \\(x-1=0\\). Förenklingen gäller bara där den ursprungliga funktionen är definierad.</p></div></div></div>",
     "familj": "Derivering med kvotregeln",
     "formaga": [
@@ -32045,7 +32108,7 @@ window.BANKMATO2 = [
       true
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Funktionen \\(f\\) ges av \\(f(x)=\\frac{x^2-1}{x-1}\\), där \\(x\\ne1\\).</p>",
+    "spelIntro": "<p>För funktionen \\(f\\) gäller att \\(f(x)=\\frac{x^2-1}{x-1}\\), där \\(x\\ne1\\).</p>",
     "spelDelar": [
       {
         "etikett": "derivata",
@@ -32148,7 +32211,7 @@ window.BANKMATO2 = [
     "poang": "0/3/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>Funktionen ges av</p><p>\\[f(x)=\\frac{ax+b}{x+1}.\\]</p><p>Bestäm \\(a\\) och \\(b\\) så att \\(f(1)=4\\) och \\(f'(1)=3\\).</p>",
+    "t": "<p>För funktionen \\(f\\) gäller att</p><p>\\[f(x)=\\frac{ax+b}{x+1}.\\]</p><p>Bestäm \\(a\\) och \\(b\\) så att \\(f(1)=4\\) och \\(f'(1)=3\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd villkoret \\(f(1)=4\\)</p><div class=\"facit-matte\">\\[\\frac{a+b}{2}=4\\]</div><div class=\"facit-matte\">\\[a+b=8\\]</div></li><li><p class=\"facit-rubrik\">Kvotregeln: \\(\\left(\\frac uv\\right)'=\\frac{u'v-uv'}{v^2}\\)</p><div class=\"facit-matte\">\\[f'(x)=\\frac{a(x+1)-(ax+b)\\cdot1}{(x+1)^2}=\\frac{a-b}{(x+1)^2}\\]</div></li><li><p class=\"facit-rubrik\">Använd villkoret \\(f'(1)=3\\)</p><div class=\"facit-matte\">\\[\\frac{a-b}{4}=3\\]</div><div class=\"facit-matte\">\\[a-b=12\\]</div></li><li><p class=\"facit-rubrik\">Addera ekvationerna och lös ut \\(a\\) och \\(b\\)</p><div class=\"facit-matte\">\\[2a=20\\]</div><div class=\"facit-matte\">\\[a=10\\]</div><div class=\"facit-matte\">\\[b=8-10=-2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=10\\) och \\(b=-2\\).</p></div>",
     "familj": "Derivering med kvotregeln",
     "formaga": [
@@ -32179,7 +32242,7 @@ window.BANKMATO2 = [
       "b"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Funktionen ges av \\[f(x)=\\frac{ax+b}{x+1}.\\]</p><p>Det gäller att \\(f(1)=4\\) och \\(f'(1)=3\\).</p>",
+    "spelIntro": "<p>För funktionen \\(f\\) gäller att \\[f(x)=\\frac{ax+b}{x+1}.\\]</p><p>Det gäller att \\(f(1)=4\\) och \\(f'(1)=3\\).</p>",
     "spelDelar": [
       {
         "etikett": "a",
@@ -32323,7 +32386,7 @@ window.BANKMATO2 = [
     "poang": "1/1/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>Funktionen \\(f\\) ges av \\(f(x)=\\frac{x^2}{x^2+1}\\).</p><p>a) Bestäm \\(f'(x)\\).<br>b) Avgör med hjälp av derivatan om \\(f\\) är växande för \\(x&gt;0\\).</p>",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=\\frac{x^2}{x^2+1}\\).</p><p>a) Bestäm \\(f'(x)\\).<br>b) Avgör med hjälp av derivatan om \\(f\\) är växande för \\(x&gt;0\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvotregeln: \\(\\left(\\frac uv\\right)'=\\frac{u'v-uv'}{v^2}\\)</p><div class=\"facit-matte\">\\[f'(x)=\\frac{2x(x^2+1)-x^2\\cdot2x}{(x^2+1)^2}\\]</div><div class=\"facit-matte\">\\[f'(x)=\\frac{2x}{(x^2+1)^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=\\frac{2x}{(x^2+1)^2}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Funktionen är växande där \\(f'(x)\\gt0\\)</p><div class=\"facit-matte\">\\[f'(x)=\\frac{2x}{(x^2+1)^2}\\]</div><p>För \\(x\\gt0\\) är \\(2x\\) positivt. Nämnaren är en kvadrat och alltid positiv.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja. \\(f'(x)\\gt0\\) för \\(x\\gt0\\), så \\(f\\) är växande där.</p></div></div></div>",
     "familj": "Derivering med kvotregeln",
     "formaga": [
@@ -32359,7 +32422,7 @@ window.BANKMATO2 = [
       true
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Funktionen \\(f\\) ges av \\(f(x)=\\frac{x^2}{x^2+1}\\).</p>",
+    "spelIntro": "<p>För funktionen \\(f\\) gäller att \\(f(x)=\\frac{x^2}{x^2+1}\\).</p>",
     "spelDelar": [
       {
         "etikett": "derivata",
@@ -32402,7 +32465,7 @@ window.BANKMATO2 = [
     "poang": "1/0/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>Funktionen \\(f\\) ges av \\(f(x)=x^2 e^x\\).</p><p>Bestäm \\(f'(1)\\).</p>",
+    "t": "<p>Bestäm \\(f'(1)\\) då \\(f(x)=x^2 e^x\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktregeln: \\(D(f\\cdot g)=f'g+fg'\\)</p><div class=\"facit-matte\">\\[f'(x)=2xe^x+x^2e^x\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=1\\)</p><div class=\"facit-matte\">\\[f'(1)=2e+e=3e\\approx8{,}15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3e\\approx8{,}15\\)</p></div>",
     "familj": "Derivering med produktregeln",
     "formaga": [
@@ -32435,7 +32498,7 @@ window.BANKMATO2 = [
     "poang": "1/0/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>Funktionen \\(f\\) ges av \\(f(x)=x^2\\cos x\\). Bestäm \\(f'(\\pi)\\) exakt.</p>",
+    "t": "<p>Bestäm det exakta värdet av \\(f'(\\pi)\\) då \\(f(x)=x^2\\cos x\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktregeln: \\((uv)'=u'v+uv'\\)</p><div class=\"facit-matte\">\\[f'(x)=2x\\cdot\\cos x+x^2\\cdot(-\\sin x)\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=\\pi\\), där \\(\\cos\\pi=-1\\) och \\(\\sin\\pi=0\\)</p><div class=\"facit-matte\">\\[f'(\\pi)=2\\pi\\cdot(-1)-\\pi^2\\cdot0=-2\\pi\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(\\pi)=-2\\pi\\).</p></div>",
     "familj": "Derivering med produktregeln",
     "formaga": [
@@ -32468,7 +32531,7 @@ window.BANKMATO2 = [
     "poang": "1/0/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>Funktionen \\(f\\) ges av \\(f(x)=\\frac{x^2+5}{x+1}\\).</p><p>Bestäm \\(f'(1)\\).</p>",
+    "t": "<p>Bestäm \\(f'(1)\\) då \\(f(x)=\\frac{x^2+5}{x+1}\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvotregeln: \\(\\left(\\frac uv\\right)'=\\frac{u'v-uv'}{v^2}\\)</p><div class=\"facit-matte\">\\[f'(x)=\\frac{2x(x+1)-(x^2+5)\\cdot1}{(x+1)^2}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=1\\)</p><div class=\"facit-matte\">\\[f'(1)=\\frac{2\\cdot2-6}{2^2}=-\\frac24=-\\frac12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(1)=-\\frac12\\).</p></div>",
     "familj": "Derivering med kvotregeln",
     "formaga": [
@@ -32716,7 +32779,7 @@ window.BANKMATO2 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Funktionen \\(f\\) ges av \\(f(x)=x^3\\). Bestäm \\(f'(2)\\).</p>",
+    "t": "<p>Bestäm \\(f'(2)\\) då \\(f(x)=x^3\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av en potens: \\(D\\,x^n=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[f'(x)=3x^2\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=2\\)</p><div class=\"facit-matte\">\\[f'(2)=3\\cdot2^2=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12</p></div>",
     "familj": "Grundläggande deriveringsregler",
     "geogebra": false,
@@ -33557,7 +33620,7 @@ window.BANKMATO2 = [
     "poang": "0/3/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>Funktionerna \\(f\\) och \\(g\\) ges av \\(f(x)=x^2-4x\\) och \\(g(x)=x+1\\).</p><p>Bestäm alla \\(x\\) som uppfyller \\(f(g(x))=5\\).</p>",
+    "t": "<p>För funktionerna \\(f\\) och \\(g\\) gäller att \\(f(x)=x^2-4x\\) och \\(g(x)=x+1\\).</p><p>Bestäm alla \\(x\\) som uppfyller \\(f(g(x))=5\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(g(x)=x+1\\) i \\(f\\)</p><div class=\"facit-matte\">\\[f(g(x))=(x+1)^2-4(x+1)=x^2-2x-3\\]</div></li><li><p class=\"facit-rubrik\">Sätt \\(f(g(x))=5\\) och använd pq-formeln</p><div class=\"facit-matte\">\\[x^2-2x-8=0\\]</div><div class=\"facit-matte\">\\[x=1\\pm\\sqrt{1+8}=1\\pm3\\]</div><div class=\"facit-matte\">\\[x_1=-2,\\qquad x_2=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-2\\) eller \\(x=4\\).</p></div>",
     "familj": "Beräkna sammansatta funktioner",
     "formaga": [
@@ -33732,8 +33795,8 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>Derivera.</p><p>a) \\(e^{3x}\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(e^{x^2}\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(e^{2x-5}\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(5e^{-2x}\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(e^{kx}\\): \\(ke^{kx}\\)</p><div class=\"facit-matte\">\\[3e^{3x}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3e^{3x}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: \\(\\left(e^u\\right)'=e^u\\cdot u'\\)</p><div class=\"facit-matte\">\\[e^{x^2}\\cdot2x=2xe^{x^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2xe^{x^2}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: \\(\\left(e^u\\right)'=e^u\\cdot u'\\)</p><div class=\"facit-matte\">\\[e^{2x-5}\\cdot2=2e^{2x-5}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2e^{2x-5}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(e^{kx}\\): \\(ke^{kx}\\)</p><div class=\"facit-matte\">\\[5\\cdot(-2)e^{-2x}=-10e^{-2x}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-10e^{-2x}\\).</p></div></div></div>",
+    "t": "<p>Derivera.</p><p>a) \\(e^{3x}\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(e^{x^4}\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(e^{2x-5}\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(5e^{-2x}\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(e^{kx}\\): \\(ke^{kx}\\)</p><div class=\"facit-matte\">\\[3e^{3x}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3e^{3x}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: \\(\\left(e^u\\right)'=e^u\\cdot u'\\)</p><div class=\"facit-matte\">\\[e^{x^4}\\cdot4x^3=4x^3e^{x^4}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4x^3e^{x^4}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: \\(\\left(e^u\\right)'=e^u\\cdot u'\\)</p><div class=\"facit-matte\">\\[e^{2x-5}\\cdot2=2e^{2x-5}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2e^{2x-5}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(e^{kx}\\): \\(ke^{kx}\\)</p><div class=\"facit-matte\">\\[5\\cdot(-2)e^{-2x}=-10e^{-2x}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-10e^{-2x}\\).</p></div></div></div>",
     "familj": "Derivering med kedjeregeln",
     "formaga": [
       "procedur"
@@ -33741,7 +33804,7 @@ window.BANKMATO2 = [
     "svarstyp": "flera_delar",
     "rättSvar": [
       "3*e^(3x)",
-      "2x*e^(x^2)",
+      "4x^3*e^(x^4)",
       "2*e^(2x-5)",
       "-10*e^(-2x)"
     ],
@@ -33783,8 +33846,8 @@ window.BANKMATO2 = [
       },
       {
         "etikett": "b",
-        "fraga": "<p>\\(e^{x^2}\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: \\(\\left(e^u\\right)'=e^u\\cdot u'\\)</p><div class=\"facit-matte\">\\[e^{x^2}\\cdot2x=2xe^{x^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2xe^{x^2}\\).</p></div>",
+        "fraga": "<p>\\(e^{x^4}\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: \\(\\left(e^u\\right)'=e^u\\cdot u'\\)</p><div class=\"facit-matte\">\\[e^{x^4}\\cdot4x^3=4x^3e^{x^4}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4x^3e^{x^4}\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
@@ -33810,7 +33873,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "derivata_sammansatta__derivering_med_kedjeregeln",
-    "ledtrad": "<p>Vad är exponentens derivata i varje uttryck? Var hamnar den?</p>",
+    "ledtrad": "<p>Vad är exponentens derivata? Var hamnar den?</p>",
     "spelIntro": "<p>Derivera.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -34076,8 +34139,8 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>Derivera och förenkla.</p><p>a) \\((1+e^x)^4\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(e^{\\sin x}\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(\\sin^3x\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\((\\ln x)^5\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: \\(\\left(u^n\\right)'=nu^{n-1}\\cdot u'\\)</p><div class=\"facit-matte\">\\[4(1+e^x)^3\\cdot e^x=4e^x(1+e^x)^3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4e^x(1+e^x)^3\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: \\(\\left(e^u\\right)'=e^u\\cdot u'\\)</p><div class=\"facit-matte\">\\[e^{\\sin x}\\cdot(\\sin x)'=e^{\\sin x}\\cos x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(e^{\\sin x}\\cos x\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv \\(\\sin^3x=(\\sin x)^3\\) och använd kedjeregeln</p><div class=\"facit-matte\">\\[3(\\sin x)^2\\cdot(\\sin x)'=3\\sin^2x\\cos x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3\\sin^2x\\cos x\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den yttre funktionen är \\(u^5\\) och den inre \\(\\ln x\\)</p><div class=\"facit-matte\">\\[5(\\ln x)^4\\cdot(\\ln x)'=5(\\ln x)^4\\cdot\\frac1x=\\frac{5(\\ln x)^4}{x}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{5(\\ln x)^4}{x}\\).</p></div></div></div>",
+    "t": "<p>Derivera och förenkla.</p><p>a) \\((1+e^x)^4\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(e^{\\sin x}\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(\\cos^3x\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\((\\ln x)^5\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: \\(\\left(u^n\\right)'=nu^{n-1}\\cdot u'\\)</p><div class=\"facit-matte\">\\[4(1+e^x)^3\\cdot e^x=4e^x(1+e^x)^3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4e^x(1+e^x)^3\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: \\(\\left(e^u\\right)'=e^u\\cdot u'\\)</p><div class=\"facit-matte\">\\[e^{\\sin x}\\cdot(\\sin x)'=e^{\\sin x}\\cos x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(e^{\\sin x}\\cos x\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv \\(\\cos^3x=(\\cos x)^3\\) och använd kedjeregeln</p><div class=\"facit-matte\">\\[3(\\cos x)^2\\cdot(\\cos x)'=-3\\cos^2x\\sin x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-3\\cos^2x\\sin x\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den yttre funktionen är \\(u^5\\) och den inre \\(\\ln x\\)</p><div class=\"facit-matte\">\\[5(\\ln x)^4\\cdot(\\ln x)'=5(\\ln x)^4\\cdot\\frac1x=\\frac{5(\\ln x)^4}{x}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{5(\\ln x)^4}{x}\\).</p></div></div></div>",
     "familj": "Kedjeregeln med logaritmfunktioner",
     "formaga": [
       "procedur"
@@ -34086,7 +34149,7 @@ window.BANKMATO2 = [
     "rättSvar": [
       "4e^x(1+e^x)^3",
       "e^{\\sin x}\\cos x",
-      "3*sin(x)^2*cos(x)",
+      "-3*cos(x)^2*sin(x)",
       "\\frac{5(\\ln x)^4}{x}"
     ],
     "tolerans": [
@@ -34138,13 +34201,13 @@ window.BANKMATO2 = [
       },
       {
         "etikett": "c",
-        "fraga": "<p>\\(\\sin^3x\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv \\(\\sin^3x=(\\sin x)^3\\) och använd kedjeregeln</p><div class=\"facit-matte\">\\[3(\\sin x)^2\\cdot(\\sin x)'=3\\sin^2x\\cos x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3\\sin^2x\\cos x\\).</p></div>",
+        "fraga": "<p>\\(\\cos^3x\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv \\(\\cos^3x=(\\cos x)^3\\) och använd kedjeregeln</p><div class=\"facit-matte\">\\[3(\\cos x)^2\\cdot(\\cos x)'=-3\\cos^2x\\sin x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-3\\cos^2x\\sin x\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
         "arbetsinsats": 1,
-        "ledtrad": "<p>Hur kan \\(\\sin^3x\\) skrivas med en parentes? Vad är då den inre funktionen?</p>"
+        "ledtrad": "<p>Hur kan \\(\\cos^3x\\) skrivas med en parentes? Vad är då den inre funktionen?</p>"
       },
       {
         "etikett": "d",
@@ -34857,7 +34920,7 @@ window.BANKMATO2 = [
     "poang": "1/1/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>Funktionen \\(f\\) ges av \\(f(x)=(x^2-4x)^3\\).</p><p>a) Bestäm \\(f'(x)\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Bestäm tangentens ekvation i punkten där \\(x=1\\).</p>",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=(x^2-4x)^3\\).</p><p>a) Bestäm \\(f'(x)\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Bestäm tangentens ekvation i punkten där \\(x=1\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: \\(\\left(u^n\\right)'=nu^{n-1}\\cdot u'\\)</p><div class=\"facit-matte\">\\[f'(x)=3(x^2-4x)^2\\cdot(2x-4)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=3(x^2-4x)^2(2x-4)\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm tangentpunktens \\(y\\)-koordinat</p><div class=\"facit-matte\">\\[f(1)=(1-4)^3=(-3)^3=-27\\]</div></li><li><p class=\"facit-rubrik\">Bestäm tangentens lutning med derivatan</p><div class=\"facit-matte\">\\[f'(1)=3\\cdot(-3)^2\\cdot(-2)=-54\\]</div></li><li><p class=\"facit-rubrik\">Tangentens ekvation: \\(y-y_1=k(x-x_1)\\)</p><div class=\"facit-matte\">\\[y+27=-54(x-1)\\]</div><div class=\"facit-matte\">\\[y=-54x+27\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=-54x+27\\).</p></div></div></div>",
     "familj": "Derivering med kedjeregeln",
     "formaga": [
@@ -34910,7 +34973,7 @@ window.BANKMATO2 = [
     ],
     "familjNyckel": "derivata_sammansatta__derivering_med_kedjeregeln",
     "ledtrad": "<p>Vilken är den inre funktionen, och vad är dess derivata? Vilken punkt och lutning behöver tangenten?</p>",
-    "spelIntro": "<p>Funktionen \\(f\\) ges av \\(f(x)=(x^2-4x)^3\\).</p>",
+    "spelIntro": "<p>För funktionen \\(f\\) gäller att \\(f(x)=(x^2-4x)^3\\).</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -34928,15 +34991,15 @@ window.BANKMATO2 = [
     "poang": "1/0/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>Derivera \\(f(x)=e^{\\sin x}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: \\(f'(x)=g'(h(x))\\cdot h'(x)\\)</p><div class=\"facit-matte\">\\[\\begin{gathered}g(u)=e^u,\\ g'(u)=e^u\\\\h(x)=\\sin x,\\ h'(x)=\\cos x\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Derivera den yttre funktionen och multiplicera med den inre derivatan</p><div class=\"facit-matte\">\\[f'(x)=e^{\\sin x}\\cdot\\cos x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=e^{\\sin x}\\cos x\\)</p></div>",
+    "t": "<p>Derivera \\(f(x)=e^{\\cos x}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: \\(f'(x)=g'(h(x))\\cdot h'(x)\\)</p><div class=\"facit-matte\">\\[\\begin{gathered}g(u)=e^u,\\ g'(u)=e^u\\\\h(x)=\\cos x,\\ h'(x)=-\\sin x\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Derivera den yttre funktionen och multiplicera med den inre derivatan</p><div class=\"facit-matte\">\\[f'(x)=e^{\\cos x}\\cdot(-\\sin x)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=-e^{\\cos x}\\sin x\\)</p></div>",
     "familj": "Derivering med kedjeregeln",
     "formaga": [
       "procedur"
     ],
     "familjNyckel": "derivata_sammansatta__derivering_med_kedjeregeln",
     "svarstyp": "uttryck",
-    "rättSvar": "e^(sin(x))*cos(x)",
+    "rättSvar": "-e^(cos(x))*sin(x)",
     "tolerans": null,
     "självrättning": true,
     "ledtrad": "<p>Vad blir en exponentialfunktion när den deriveras? Vad är exponentens derivata?</p>",
@@ -35263,7 +35326,7 @@ window.BANKMATO2 = [
     "poang": "0/2/0",
     "miniräknare": true,
     "geogebra": true,
-    "t": "<p>Funktionen ges av</p><p>\\[h(x)=\\ln(2+e^{-x^2}).\\]</p><p>Bestäm alla \\(x\\)-värden där \\(h(x)=0{,}8\\).</p>",
+    "t": "<p>För funktionen \\(h\\) gäller att</p><p>\\[h(x)=\\ln(2+e^{-x^2}).\\]</p><p>Bestäm alla \\(x\\)-värden där \\(h(x)=0{,}8\\).</p>",
     "kgInstruktion": "Avrunda till tre decimaler och förklara varför lösningarna är symmetriska.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv om logaritmen: \\(\\ln a=b\\) betyder \\(a=e^b\\)</p><div class=\"facit-matte\">\\[2+e^{-x^2}=e^{0{,}8}\\]</div><div class=\"facit-matte\">\\[e^{-x^2}=e^{0{,}8}-2\\approx0{,}22554\\]</div></li><li><p class=\"facit-rubrik\">Ta den naturliga logaritmen av båda leden</p><div class=\"facit-matte\">\\[-x^2=\\ln(e^{0{,}8}-2)\\approx-1{,}4893\\]</div><div class=\"facit-matte\">\\[x\\approx\\pm1{,}220\\]</div></li><li><p class=\"facit-rubrik\">Symmetrin: \\(h(-x)=h(x)\\)</p><div class=\"facit-matte\">\\[h(-x)=\\ln\\left(2+e^{-(-x)^2}\\right)=\\ln\\left(2+e^{-x^2}\\right)=h(x)\\]</div><p>Om \\(x\\) är en lösning är därför även \\(-x\\) en lösning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\approx-1{,}220\\) och \\(x\\approx1{,}220\\). Lösningarna är symmetriska eftersom \\(h(-x)=h(x)\\).</p></div>",
     "familj": "Kedjeregeln med logaritmfunktioner",
@@ -35307,7 +35370,7 @@ window.BANKMATO2 = [
       true
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Funktionen ges av \\[h(x)=\\ln(2+e^{-x^2}).\\]</p><p>Lös \\(h(x)=0{,}8\\).</p>",
+    "spelIntro": "<p>För funktionen \\(h\\) gäller att \\[h(x)=\\ln(2+e^{-x^2}).\\]</p><p>Lös \\(h(x)=0{,}8\\).</p>",
     "spelDelar": [
       {
         "kgInstruktion": "Avrunda till tre decimaler.",
@@ -35922,7 +35985,7 @@ window.BANKMATO2 = [
     "poang": "0/1/2",
     "miniräknare": true,
     "geogebra": true,
-    "t": "<p>Funktionen ges av</p><p>\\[h(x)=\\sin\\left(e^{0{,}4x}\\right),\\qquad x\\ge0.\\]</p><p>Bestäm den första maximipunkten och den första minimipunkten för \\(x&gt;0\\).</p>",
+    "t": "<p>För funktionen \\(h\\) gäller att</p><p>\\[h(x)=\\sin\\left(e^{0{,}4x}\\right),\\qquad x\\ge0.\\]</p><p>Bestäm den första maximipunkten och den första minimipunkten för \\(x&gt;0\\).</p>",
     "kgInstruktion": "Avrunda till tre decimaler.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: \\(\\left(\\sin u\\right)'=\\cos u\\cdot u'\\)</p><div class=\"facit-matte\">\\[h'(x)=\\cos\\left(e^{0{,}4x}\\right)\\cdot0{,}4e^{0{,}4x}\\]</div></li><li><p class=\"facit-rubrik\">Sätt \\(h'(x)=0\\): \\(0{,}4e^{0{,}4x}\\) är aldrig 0</p><div class=\"facit-matte\">\\[\\cos\\left(e^{0{,}4x}\\right)=0\\]</div><p>Vid \\(x=0\\) är \\(e^{0{,}4x}=1\\). Därefter växer uttrycket och når först \\(\\frac{\\pi}{2}\\) och sedan \\(\\frac{3\\pi}{2}\\).</p></li><li><p class=\"facit-rubrik\">Maximipunkten: \\(\\sin\\frac{\\pi}{2}=1\\)</p><div class=\"facit-matte\">\\[e^{0{,}4x}=\\frac{\\pi}{2}\\]</div><div class=\"facit-matte\">\\[x=\\frac{\\ln\\frac{\\pi}{2}}{0{,}4}\\approx1{,}129\\]</div></li><li><p class=\"facit-rubrik\">Minimipunkten: \\(\\sin\\frac{3\\pi}{2}=-1\\)</p><div class=\"facit-matte\">\\[e^{0{,}4x}=\\frac{3\\pi}{2}\\]</div><div class=\"facit-matte\">\\[x=\\frac{\\ln\\frac{3\\pi}{2}}{0{,}4}\\approx3{,}875\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den första maximipunkten är cirka \\((1{,}129;\\ 1)\\) och den första minimipunkten cirka \\((3{,}875;\\ -1)\\).</p></div>",
     "familj": "Derivering med kedjeregeln",
@@ -36573,7 +36636,7 @@ window.BANKMATO2 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Funktionen \\(f\\) ges av \\(f(x)=(5-x)^3\\). Bestäm \\(f'(4)\\).</p>",
+    "t": "<p>Bestäm \\(f'(4)\\) då \\(f(x)=(5-x)^3\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: \\(D\\,f(g(x))=f'(g(x))\\cdot g'(x)\\)</p><div class=\"facit-matte\">\\[f'(x)=3(5-x)^2\\cdot(-1)=-3(5-x)^2\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=4\\)</p><div class=\"facit-matte\">\\[f'(4)=-3\\cdot1^2=-3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-3\\)</p></div>",
     "familj": "Derivering med kedjeregeln",
     "geogebra": false,
@@ -36605,7 +36668,7 @@ window.BANKMATO2 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Funktionerna \\(f\\) och \\(g\\) ges av \\(f(x)=x^2\\) och \\(g(x)=x+3\\). Beräkna \\(f(g(1))\\).</p>",
+    "t": "<p>För funktionerna \\(f\\) och \\(g\\) gäller att \\(f(x)=x^2\\) och \\(g(x)=x+3\\). Beräkna \\(f(g(1))\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna den inre funktionen \\(g(1)\\) först</p><div class=\"facit-matte\">\\[g(1)=1+3=4\\]</div></li><li><p class=\"facit-rubrik\">Sätt in resultatet i \\(f\\)</p><div class=\"facit-matte\">\\[f(g(1))=f(4)=4^2=16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 16</p></div>",
     "familj": "Beräkna sammansatta funktioner",
     "geogebra": false,
@@ -36636,7 +36699,7 @@ window.BANKMATO2 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Funktionerna \\(f\\) och \\(g\\) ges av \\(f(x)=x^2\\) och \\(g(x)=x+3\\). Beräkna \\(g(f(2))\\).</p>",
+    "t": "<p>För funktionerna \\(f\\) och \\(g\\) gäller att \\(f(x)=x^2\\) och \\(g(x)=x+3\\). Beräkna \\(g(f(2))\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna den inre funktionen \\(f(2)\\) först</p><div class=\"facit-matte\">\\[f(2)=2^2=4\\]</div></li><li><p class=\"facit-rubrik\">Sätt in resultatet i \\(g\\)</p><div class=\"facit-matte\">\\[g(f(2))=g(4)=4+3=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7</p></div>",
     "familj": "Beräkna sammansatta funktioner",
     "geogebra": false,
@@ -37422,18 +37485,18 @@ window.BANKMATO2 = [
     "poang": "1/0/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>Derivera \\(f(x)=5e^{2x}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(e^{kx}\\) är \\(ke^{kx}\\)</p><div class=\"facit-matte\">\\[\\frac{d}{dx}e^{2x}=2e^{2x}\\]</div></li><li><p class=\"facit-rubrik\">Konstanten 5 står kvar</p><div class=\"facit-matte\">\\[f'(x)=5\\cdot2e^{2x}=10e^{2x}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=10e^{2x}\\)</p></div>",
+    "t": "<p>Derivera \\(f(x)=4e^{3x}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(e^{kx}\\) är \\(ke^{kx}\\)</p><div class=\"facit-matte\">\\[\\frac{d}{dx}e^{3x}=3e^{3x}\\]</div></li><li><p class=\"facit-rubrik\">Konstanten 4 står kvar</p><div class=\"facit-matte\">\\[f'(x)=4\\cdot3e^{3x}=12e^{3x}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=12e^{3x}\\)</p></div>",
     "familj": "Derivering av specialfunktioner",
     "formaga": [
       "procedur"
     ],
     "familjNyckel": "exp_log_derivata__derivering_av_specialfunktioner",
     "svarstyp": "uttryck",
-    "rättSvar": "10*e^(2x)",
+    "rättSvar": "12*e^(3x)",
     "tolerans": null,
     "självrättning": true,
-    "ledtrad": "<p>Vad är derivatan av \\(e^{kx}\\)? Konstanten 5 står kvar.</p>",
+    "ledtrad": "<p>Vad är derivatan av \\(e^{kx}\\)? Konstanten 4 står kvar.</p>",
     "svarFormat": "uttryck",
     "traningsniva": 1,
     "arbetsinsats": 1,
@@ -37452,7 +37515,7 @@ window.BANKMATO2 = [
     "poang": "0/3/0",
     "miniräknare": true,
     "geogebra": true,
-    "t": "<p>Funktionen ges av</p><p>\\[f(x)=\\ln x+0{,}4x^2,\\qquad x&gt;0.\\]</p><p>Bestäm de punkter på kurvan där tangenten har lutningen 2. Ange även tangenternas ekvationer.</p>",
+    "t": "<p>För funktionen \\(f\\) gäller att</p><p>\\[f(x)=\\ln x+0{,}4x^2,\\qquad x&gt;0.\\]</p><p>Bestäm de punkter på kurvan där tangenten har lutningen 2. Ange även tangenternas ekvationer.</p>",
     "kgInstruktion": "Avrunda till tre decimaler.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera: \\((\\ln x)'=\\frac1x\\)</p><div class=\"facit-matte\">\\[f'(x)=\\frac1x+0{,}8x\\]</div></li><li><p class=\"facit-rubrik\">Tangentens lutning är 2: \\(f'(x)=2\\)</p><div class=\"facit-matte\">\\[\\frac1x+0{,}8x=2\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med \\(x\\) och lös andragradsekvationen</p><div class=\"facit-matte\">\\[0{,}8x^2-2x+1=0\\]</div><div class=\"facit-matte\">\\[x^2-2{,}5x+1{,}25=0\\]</div><div class=\"facit-matte\">\\[x=1{,}25\\pm\\sqrt{1{,}25^2-1{,}25}=1{,}25\\pm\\sqrt{0{,}3125}\\]</div><div class=\"facit-matte\">\\[x_1\\approx0{,}691,\\qquad x_2\\approx1{,}809\\]</div></li><li><p class=\"facit-rubrik\">Beräkna \\(y\\)-koordinaterna</p><div class=\"facit-matte\">\\[f(x_1)\\approx-0{,}179,\\qquad f(x_2)\\approx1{,}902\\]</div></li><li><p class=\"facit-rubrik\">Tangentens ekvation: \\(y-y_1=k(x-x_1)\\)</p><p>Lutningen är 2. Räkna med oavrundade värden:</p><div class=\"facit-matte\">\\[m_1=f(x_1)-2x_1\\approx-1{,}561\\]</div><div class=\"facit-matte\">\\[m_2=f(x_2)-2x_2\\approx-1{,}716\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Punkterna är cirka \\((0{,}691;\\ -0{,}179)\\) och \\((1{,}809;\\ 1{,}902)\\). Tangenterna är \\(y\\approx2x-1{,}561\\) och \\(y\\approx2x-1{,}716\\).</p></div>",
     "familj": "Tangentproblem med specialfunktioner",
@@ -38059,8 +38122,8 @@ window.BANKMATO2 = [
     "poang": "1/0/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>Derivera \\(f(x)=\\ln(3x)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Logaritmlagen: \\(\\ln(ab)=\\ln a+\\ln b\\)</p><div class=\"facit-matte\">\\[f(x)=\\ln3+\\ln x\\]</div></li><li><p class=\"facit-rubrik\">Derivera: \\(\\ln3\\) är en konstant</p><div class=\"facit-matte\">\\[f'(x)=0+\\frac1x=\\frac1x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=\\frac1x\\).</p></div>",
+    "t": "<p>Derivera \\(f(x)=\\ln\\dfrac{x}{3}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Logaritmlagen: \\(\\ln\\frac{a}{b}=\\ln a-\\ln b\\)</p><div class=\"facit-matte\">\\[f(x)=\\ln x-\\ln3\\]</div></li><li><p class=\"facit-rubrik\">Derivera: \\(\\ln3\\) är en konstant</p><div class=\"facit-matte\">\\[f'(x)=\\frac1x-0=\\frac1x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=\\frac1x\\).</p></div>",
     "familj": "Derivering av specialfunktioner",
     "formaga": [
       "procedur"
@@ -38070,7 +38133,7 @@ window.BANKMATO2 = [
     "rättSvar": "1/x",
     "tolerans": null,
     "självrättning": true,
-    "ledtrad": "<p>Vad händer med uttrycket om du använder logaritmlagen för en produkt?</p>",
+    "ledtrad": "<p>Vad händer med uttrycket om du använder logaritmlagen för en kvot?</p>",
     "svarFormat": "uttryck",
     "traningsniva": 1,
     "arbetsinsats": 1,
@@ -38436,7 +38499,7 @@ window.BANKMATO2 = [
     "poang": "1/1/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>Funktionen ges av \\(f(x)=x\\ln x\\), där \\(x&gt;0\\).</p><p>a) Bestäm \\(f'(x)\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Bestäm ekvationen för tangenten till grafen i punkten där \\(x=e\\).</p>",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x\\ln x\\), där \\(x&gt;0\\).</p><p>a) Bestäm \\(f'(x)\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Bestäm ekvationen för tangenten till grafen i punkten där \\(x=e\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktregeln: \\((uv)'=u'v+uv'\\)</p><div class=\"facit-matte\">\\[f'(x)=1\\cdot\\ln x+x\\cdot\\frac1x=\\ln x+1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=\\ln x+1\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm tangentpunktens \\(y\\)-koordinat</p><div class=\"facit-matte\">\\[f(e)=e\\ln e=e\\]</div></li><li><p class=\"facit-rubrik\">Bestäm tangentens lutning med derivatan</p><div class=\"facit-matte\">\\[f'(e)=\\ln e+1=2\\]</div></li><li><p class=\"facit-rubrik\">Tangentens ekvation: \\(y-y_1=k(x-x_1)\\)</p><div class=\"facit-matte\">\\[y-e=2(x-e)\\]</div><div class=\"facit-matte\">\\[y=2x-2e+e=2x-e\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=2x-e\\).</p></div></div></div>",
     "familj": "Tangentproblem med specialfunktioner",
     "formaga": [
@@ -38489,7 +38552,7 @@ window.BANKMATO2 = [
     ],
     "familjNyckel": "exp_log_derivata__tangentproblem_med_specialfunktioner",
     "ledtrad": "<p>Vilka är de två faktorerna, och vad är deras derivator? Vad är \\(\\ln e\\)?</p>",
-    "spelIntro": "<p>Funktionen ges av \\(f(x)=x\\ln x\\), där \\(x&gt;0\\).</p>",
+    "spelIntro": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x\\ln x\\), där \\(x&gt;0\\).</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -38670,7 +38733,7 @@ window.BANKMATO2 = [
     "poang": "0/2/0",
     "miniräknare": true,
     "geogebra": true,
-    "t": "<p>Funktionen ges av</p><p>\\[f(x)=e^{0{,}2x}-\\ln(x+2),\\qquad x&gt;-2.\\]</p><p>Bestäm funktionens extrempunkt och avgör om den är en maximi- eller minimipunkt.</p>",
+    "t": "<p>För funktionen \\(f\\) gäller att</p><p>\\[f(x)=e^{0{,}2x}-\\ln(x+2),\\qquad x&gt;-2.\\]</p><p>Bestäm funktionens extrempunkt och avgör om den är en maximi- eller minimipunkt.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera: \\(\\left(e^{kx}\\right)'=ke^{kx}\\) och \\(\\left(\\ln u\\right)'=\\frac{u'}{u}\\)</p><div class=\"facit-matte\">\\[f'(x)=0{,}2e^{0{,}2x}-\\frac{1}{x+2}\\]</div></li><li><p class=\"facit-rubrik\">Lös \\(f'(x)=0\\) med ett digitalt verktyg</p><div class=\"facit-matte\">\\[x\\approx1{,}618\\]</div></li><li><p class=\"facit-rubrik\">Avgör typen: derivatans tecken på båda sidor</p><div class=\"facit-matte\">\\[f'(1)\\approx-0{,}09,\\qquad f'(2)\\approx0{,}05\\]</div><p>Derivatan går från negativ till positiv, så det är en minimipunkt.</p></li><li><p class=\"facit-rubrik\">Beräkna \\(y\\)-koordinaten</p><div class=\"facit-matte\">\\[f(1{,}618)=e^{0{,}2\\cdot1{,}618}-\\ln(1{,}618+2)\\approx0{,}096\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Extrempunkten är en minimipunkt, cirka \\((1{,}618;\\ 0{,}096)\\).</p></div>",
     "familj": "Tangentproblem med specialfunktioner",
     "formaga": [
@@ -38700,15 +38763,15 @@ window.BANKMATO2 = [
     "poang": "1/0/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>Derivera \\(f(x)=e^{x}\\sin x\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktregeln: \\((uv)'=u'v+uv'\\)</p><div class=\"facit-matte\">\\[\\begin{gathered}u=e^x,\\ u'=e^x\\\\v=\\sin x,\\ v'=\\cos x\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in i produktregeln</p><div class=\"facit-matte\">\\[f'(x)=e^x\\sin x+e^x\\cos x\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut \\(e^x\\)</p><div class=\"facit-matte\">\\[f'(x)=e^x(\\sin x+\\cos x)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=e^x(\\sin x+\\cos x)\\)</p></div>",
+    "t": "<p>Derivera \\(f(x)=e^{x}\\sin2x\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktregeln: \\((uv)'=u'v+uv'\\)</p><div class=\"facit-matte\">\\[\\begin{gathered}u=e^x,\\ u'=e^x\\\\v=\\sin2x,\\ v'=2\\cos2x\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in i produktregeln</p><div class=\"facit-matte\">\\[f'(x)=e^x\\sin2x+e^x\\cdot2\\cos2x\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut \\(e^x\\)</p><div class=\"facit-matte\">\\[f'(x)=e^x(\\sin2x+2\\cos2x)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=e^x(\\sin2x+2\\cos2x)\\)</p></div>",
     "familj": "Derivering av specialfunktioner",
     "formaga": [
       "procedur"
     ],
     "familjNyckel": "exp_log_derivata__derivering_av_specialfunktioner",
     "svarstyp": "uttryck",
-    "rättSvar": "e^x*(sin(x)+cos(x))",
+    "rättSvar": "e^x*(sin(2x)+2*cos(2x))",
     "tolerans": null,
     "självrättning": true,
     "ledtrad": "<p>Funktionen är en produkt. Vilka är faktorerna, och vad är deras derivator?</p>",
@@ -39185,7 +39248,7 @@ window.BANKMATO2 = [
     "poang": "2/0/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>Funktionen \\(f\\) ges av \\(f(x)=\\sin x+\\cos x\\).</p><p>Bestäm tangentens lutning vid \\(x=\\dfrac{\\pi}{4}\\).</p>",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=\\sin x+\\cos x\\).</p><p>Bestäm tangentens lutning vid \\(x=\\dfrac{\\pi}{4}\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera: \\((\\sin x)'=\\cos x\\) och \\((\\cos x)'=-\\sin x\\)</p><div class=\"facit-matte\">\\[f'(x)=\\cos x-\\sin x\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=\\frac{\\pi}{4}\\)</p><div class=\"facit-matte\">\\[f'\\left(\\frac{\\pi}{4}\\right)=\\frac{\\sqrt2}{2}-\\frac{\\sqrt2}{2}=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lutningen är 0.</p></div>",
     "familj": "Tangenter och optimering med trigonometriska funktioner",
     "formaga": [
@@ -39444,15 +39507,15 @@ window.BANKMATO2 = [
     "poang": "1/0/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>Derivera \\(f(x)=\\ln(x^2+1)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: \\(f'(x)=g'(h(x))\\cdot h'(x)\\)</p><div class=\"facit-matte\">\\[\\begin{gathered}g(u)=\\ln u,\\ g'(u)=\\frac1u\\\\h(x)=x^2+1,\\ h'(x)=2x\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Derivera den yttre funktionen och multiplicera med den inre derivatan</p><div class=\"facit-matte\">\\[f'(x)=\\frac{1}{x^2+1}\\cdot2x=\\frac{2x}{x^2+1}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=\\frac{2x}{x^2+1}\\)</p></div>",
+    "t": "<p>Derivera \\(f(x)=\\ln(x^3+2)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: \\(f'(x)=g'(h(x))\\cdot h'(x)\\)</p><div class=\"facit-matte\">\\[\\begin{gathered}g(u)=\\ln u,\\ g'(u)=\\frac1u\\\\h(x)=x^3+2,\\ h'(x)=3x^2\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Derivera den yttre funktionen och multiplicera med den inre derivatan</p><div class=\"facit-matte\">\\[f'(x)=\\frac{1}{x^3+2}\\cdot3x^2=\\frac{3x^2}{x^3+2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=\\frac{3x^2}{x^3+2}\\)</p></div>",
     "familj": "Derivering av specialfunktioner",
     "formaga": [
       "procedur"
     ],
     "familjNyckel": "exp_log_derivata__derivering_av_specialfunktioner",
     "svarstyp": "uttryck",
-    "rättSvar": "2*x/(x^2+1)",
+    "rättSvar": "3*x^2/(x^3+2)",
     "tolerans": null,
     "självrättning": true,
     "ledtrad": "<p>Vad är den inre funktionen? Hur deriveras en logaritm?</p>",
@@ -39979,18 +40042,18 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>Derivera.</p><p>a) \\(\\sin(3x)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(\\cos(5x)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(e^{2x}\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\ln(4x)\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: \\(\\left(\\sin u\\right)'=\\cos u\\cdot u'\\)</p><div class=\"facit-matte\">\\[\\cos(3x)\\cdot3=3\\cos(3x)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3\\cos 3x\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: \\(\\left(\\cos u\\right)'=-\\sin u\\cdot u'\\)</p><div class=\"facit-matte\">\\[-\\sin(5x)\\cdot5=-5\\sin(5x)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-5\\sin 5x\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(e^{kx}\\): \\(ke^{kx}\\)</p><div class=\"facit-matte\">\\[2e^{2x}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2e^{2x}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: \\(\\left(\\ln u\\right)'=\\frac{u'}{u}\\)</p><div class=\"facit-matte\">\\[\\frac{(4x)'}{4x}=\\frac{4}{4x}=\\frac1x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac1x\\).</p></div></div></div>",
+    "t": "<p>Derivera.</p><p>a) \\(\\sin(8x)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(\\cos(5x)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(e^{7x}\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\ln(5x+2)\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: \\(\\left(\\sin u\\right)'=\\cos u\\cdot u'\\)</p><div class=\"facit-matte\">\\[\\cos(8x)\\cdot8=8\\cos(8x)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8\\cos 8x\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: \\(\\left(\\cos u\\right)'=-\\sin u\\cdot u'\\)</p><div class=\"facit-matte\">\\[-\\sin(5x)\\cdot5=-5\\sin(5x)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-5\\sin 5x\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(e^{kx}\\): \\(ke^{kx}\\)</p><div class=\"facit-matte\">\\[7e^{7x}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7e^{7x}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: \\(\\left(\\ln u\\right)'=\\frac{u'}{u}\\)</p><div class=\"facit-matte\">\\[\\frac{(5x+2)'}{5x+2}=\\frac{5}{5x+2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{5}{5x+2}\\).</p></div></div></div>",
     "familj": "Derivering av specialfunktioner",
     "formaga": [
       "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
-      "3*cos(3x)",
+      "8*cos(8x)",
       "-5*sin(5x)",
-      "2*e^(2x)",
-      "1/x"
+      "7*e^(7x)",
+      "5/(5x+2)"
     ],
     "tolerans": [
       null,
@@ -40021,8 +40084,8 @@ window.BANKMATO2 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "<p>\\(\\sin(3x)\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: \\(\\left(\\sin u\\right)'=\\cos u\\cdot u'\\)</p><div class=\"facit-matte\">\\[\\cos(3x)\\cdot3=3\\cos(3x)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3\\cos 3x\\).</p></div>",
+        "fraga": "<p>\\(\\sin(8x)\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: \\(\\left(\\sin u\\right)'=\\cos u\\cdot u'\\)</p><div class=\"facit-matte\">\\[\\cos(8x)\\cdot8=8\\cos(8x)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8\\cos 8x\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
@@ -40039,8 +40102,8 @@ window.BANKMATO2 = [
       },
       {
         "etikett": "c",
-        "fraga": "<p>\\(e^{2x}\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(e^{kx}\\): \\(ke^{kx}\\)</p><div class=\"facit-matte\">\\[2e^{2x}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2e^{2x}\\).</p></div>",
+        "fraga": "<p>\\(e^{7x}\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(e^{kx}\\): \\(ke^{kx}\\)</p><div class=\"facit-matte\">\\[7e^{7x}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7e^{7x}\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
@@ -40048,8 +40111,8 @@ window.BANKMATO2 = [
       },
       {
         "etikett": "d",
-        "fraga": "<p>\\(\\ln(4x)\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: \\(\\left(\\ln u\\right)'=\\frac{u'}{u}\\)</p><div class=\"facit-matte\">\\[\\frac{(4x)'}{4x}=\\frac{4}{4x}=\\frac1x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac1x\\).</p></div>",
+        "fraga": "<p>\\(\\ln(5x+2)\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: \\(\\left(\\ln u\\right)'=\\frac{u'}{u}\\)</p><div class=\"facit-matte\">\\[\\frac{(5x+2)'}{5x+2}=\\frac{5}{5x+2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{5}{5x+2}\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
@@ -40235,7 +40298,7 @@ window.BANKMATO2 = [
     "poang": "0/1/2",
     "miniräknare": true,
     "geogebra": true,
-    "t": "<p>Funktionen ges av</p><p>\\[f(x)=x^2e^{-x/2},\\qquad x\\ge0.\\]</p><p>Bestäm alla positiva \\(x\\)-värden där tangentens lutning är \\(0{,}5\\). Förklara med hjälp av grafens form varför det finns två sådana punkter.</p>",
+    "t": "<p>För funktionen \\(f\\) gäller att</p><p>\\[f(x)=x^2e^{-x/2},\\qquad x\\ge0.\\]</p><p>Bestäm alla positiva \\(x\\)-värden där tangentens lutning är \\(0{,}5\\). Förklara med hjälp av grafens form varför det finns två sådana punkter.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktregeln: \\((uv)'=u'v+uv'\\)</p><div class=\"facit-matte\">\\[f'(x)=2xe^{-x/2}+x^2\\cdot\\left(-\\frac12e^{-x/2}\\right)\\]</div><div class=\"facit-matte\">\\[f'(x)=e^{-x/2}\\left(2x-\\frac{x^2}{2}\\right)\\]</div></li><li><p class=\"facit-rubrik\">Tangentens lutning är 0,5: \\(f'(x)=0{,}5\\)</p><div class=\"facit-matte\">\\[e^{-x/2}\\left(2x-\\frac{x^2}{2}\\right)=0{,}5\\]</div></li><li><p class=\"facit-rubrik\">Rita \\(y=f'(x)\\) och \\(y=0{,}5\\) och läs av skärningspunkterna</p><p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 276\" role=\"img\" aria-label=\"Grafen till f′ och linjen y = 0,5. De skär varandra två gånger.\" style=\"width:100%;max-width:380px;height:auto\"><rect x=\"1\" y=\"1\" width=\"378\" height=\"274\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><line x1=\"48.0\" y1=\"34\" x2=\"48.0\" y2=\"250\" stroke=\"#E4E3E6\"/><text x=\"48.0\" y=\"267\" text-anchor=\"middle\" font-size=\"12\" fill=\"#6B6670\">0</text><line x1=\"108.4\" y1=\"34\" x2=\"108.4\" y2=\"250\" stroke=\"#E4E3E6\"/><text x=\"108.4\" y=\"267\" text-anchor=\"middle\" font-size=\"12\" fill=\"#6B6670\">1</text><line x1=\"168.8\" y1=\"34\" x2=\"168.8\" y2=\"250\" stroke=\"#E4E3E6\"/><text x=\"168.8\" y=\"267\" text-anchor=\"middle\" font-size=\"12\" fill=\"#6B6670\">2</text><line x1=\"229.2\" y1=\"34\" x2=\"229.2\" y2=\"250\" stroke=\"#E4E3E6\"/><text x=\"229.2\" y=\"267\" text-anchor=\"middle\" font-size=\"12\" fill=\"#6B6670\">3</text><line x1=\"289.6\" y1=\"34\" x2=\"289.6\" y2=\"250\" stroke=\"#E4E3E6\"/><text x=\"289.6\" y=\"267\" text-anchor=\"middle\" font-size=\"12\" fill=\"#6B6670\">4</text><line x1=\"350.0\" y1=\"34\" x2=\"350.0\" y2=\"250\" stroke=\"#E4E3E6\"/><text x=\"350.0\" y=\"267\" text-anchor=\"middle\" font-size=\"12\" fill=\"#6B6670\">5</text><line x1=\"48\" y1=\"250.0\" x2=\"350\" y2=\"250.0\" stroke=\"#E4E3E6\"/><text x=\"41\" y=\"254.0\" text-anchor=\"end\" font-size=\"12\" fill=\"#6B6670\">−0,25</text><line x1=\"48\" y1=\"206.8\" x2=\"350\" y2=\"206.8\" stroke=\"#E4E3E6\"/><text x=\"41\" y=\"210.8\" text-anchor=\"end\" font-size=\"12\" fill=\"#6B6670\">0</text><line x1=\"48\" y1=\"163.6\" x2=\"350\" y2=\"163.6\" stroke=\"#E4E3E6\"/><text x=\"41\" y=\"167.6\" text-anchor=\"end\" font-size=\"12\" fill=\"#6B6670\">0,25</text><line x1=\"48\" y1=\"120.4\" x2=\"350\" y2=\"120.4\" stroke=\"#E4E3E6\"/><text x=\"41\" y=\"124.4\" text-anchor=\"end\" font-size=\"12\" fill=\"#6B6670\">0,5</text><line x1=\"48\" y1=\"77.2\" x2=\"350\" y2=\"77.2\" stroke=\"#E4E3E6\"/><text x=\"41\" y=\"81.2\" text-anchor=\"end\" font-size=\"12\" fill=\"#6B6670\">0,75</text><line x1=\"48\" y1=\"34.0\" x2=\"350\" y2=\"34.0\" stroke=\"#E4E3E6\"/><text x=\"41\" y=\"38.0\" text-anchor=\"end\" font-size=\"12\" fill=\"#6B6670\">1</text><line x1=\"48\" y1=\"206.8\" x2=\"350\" y2=\"206.8\" stroke=\"#2B2527\" stroke-width=\"1.5\"/><line x1=\"48.0\" y1=\"34\" x2=\"48.0\" y2=\"250\" stroke=\"#2B2527\" stroke-width=\"1.5\"/><text x=\"360\" y=\"210.8\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" fill=\"#2B2527\">x</text><text x=\"48.0\" y=\"22\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" fill=\"#2B2527\">y</text><path d=\"M 48.0 206.8 49.3 199.7 50.5 192.8 51.8 186.2 53.0 179.8 54.3 173.5 55.5 167.5 56.8 161.7 58.1 156.0 59.3 150.6 60.6 145.3 61.8 140.2 63.1 135.3 64.4 130.6 65.6 126.0 66.9 121.6 68.1 117.4 69.4 113.3 70.7 109.4 71.9 105.7 73.2 102.1 74.4 98.6 75.7 95.3 76.9 92.1 78.2 89.0 79.5 86.1 80.7 83.3 82.0 80.7 83.2 78.2 84.5 75.8 85.8 73.5 87.0 71.3 88.3 69.2 89.5 67.3 90.8 65.4 92.0 63.7 93.3 62.1 94.6 60.5 95.8 59.1 97.1 57.7 98.3 56.5 99.6 55.3 100.8 54.3 102.1 53.3 103.4 52.4 104.6 51.6 105.9 50.8 107.1 50.2 108.4 49.6 109.7 49.1 110.9 48.6 112.2 48.3 113.4 48.0 114.7 47.7 116.0 47.6 117.2 47.5 118.5 47.4 119.7 47.4 121.0 47.5 122.2 47.6 123.5 47.8 124.8 48.1 126.0 48.4 127.3 48.7 128.5 49.1 129.8 49.5 131.1 50.0 132.3 50.5 133.6 51.1 134.8 51.7 136.1 52.3 137.3 53.0 138.6 53.8 139.9 54.5 141.1 55.3 142.4 56.1 143.6 57.0 144.9 57.9 146.2 58.8 147.4 59.8 148.7 60.8 149.9 61.8 151.2 62.8 152.4 63.9 153.7 65.0 155.0 66.1 156.2 67.2 157.5 68.4 158.7 69.6 160.0 70.8 161.2 72.0 162.5 73.2 163.8 74.5 165.0 75.8 166.3 77.0 167.5 78.3 168.8 79.7 170.1 81.0 171.3 82.3 172.6 83.7 173.8 85.1 175.1 86.4 176.3 87.8 177.6 89.2 178.9 90.6 180.1 92.1 181.4 93.5 182.6 94.9 183.9 96.4 185.2 97.8 186.4 99.3 187.7 100.7 188.9 102.2 190.2 103.6 191.4 105.1 192.7 106.6 194.0 108.1 195.2 109.5 196.5 111.0 197.7 112.5 199.0 114.0 200.3 115.5 201.5 116.9 202.8 118.4 204.0 119.9 205.3 121.4 206.6 122.9 207.8 124.3 209.1 125.8 210.3 127.3 211.6 128.8 212.8 130.2 214.1 131.7 215.4 133.2 216.6 134.6 217.9 136.1 219.1 137.5 220.4 139.0 221.6 140.4 222.9 141.9 224.2 143.3 225.4 144.7 226.7 146.1 227.9 147.6 229.2 149.0 230.5 150.4 231.7 151.8 233.0 153.2 234.2 154.5 235.5 155.9 236.8 157.3 238.0 158.6 239.3 160.0 240.5 161.3 241.8 162.7 243.0 164.0 244.3 165.3 245.6 166.6 246.8 168.0 248.1 169.2 249.3 170.5 250.6 171.8 251.9 173.1 253.1 174.3 254.4 175.6 255.6 176.8 256.9 178.1 258.1 179.3 259.4 180.5 260.7 181.7 261.9 182.9 263.2 184.1 264.4 185.3 265.7 186.5 266.9 187.6 268.2 188.8 269.5 189.9 270.7 191.0 272.0 192.2 273.2 193.3 274.5 194.4 275.8 195.5 277.0 196.5 278.3 197.6 279.5 198.7 280.8 199.7 282.1 200.8 283.3 201.8 284.6 202.8 285.8 203.8 287.1 204.8 288.3 205.8 289.6 206.8 290.9 207.8 292.1 208.7 293.4 209.7 294.6 210.6 295.9 211.5 297.1 212.5 298.4 213.4 299.7 214.3 300.9 215.2 302.2 216.0 303.4 216.9 304.7 217.8 306.0 218.6 307.2 219.5 308.5 220.3 309.7 221.1 311.0 221.9 312.2 222.7 313.5 223.5 314.8 224.3 316.0 225.0 317.3 225.8 318.5 226.5 319.8 227.3 321.1 228.0 322.3 228.7 323.6 229.5 324.8 230.2 326.1 230.8 327.4 231.5 328.6 232.2 329.9 232.9 331.1 233.5 332.4 234.2 333.6 234.8 334.9 235.4 336.2 236.0 337.4 236.7 338.7 237.3 339.9 237.8 341.2 238.4 342.4 239.0 343.7 239.6 345.0 240.1 346.2 240.7 347.5 241.2 348.7 241.7 350.0 242.3\" fill=\"none\" stroke=\"#C74440\" stroke-width=\"2.5\"/><text x=\"214.1\" y=\"68.6\" text-anchor=\"middle\" font-size=\"13\" fill=\"#C74440\">y = f′(x)</text><path d=\"M 48.0 120.4 350.0 120.4\" fill=\"none\" stroke=\"#2D70B3\" stroke-width=\"2.5\"/><text x=\"301.7\" y=\"110.0\" text-anchor=\"middle\" font-size=\"13\" fill=\"#2D70B3\">y = 0,5</text></svg></span></p><div class=\"facit-matte\">\\[x\\approx0{,}319\\quad\\text{och}\\quad x\\approx2{,}590\\]</div></li><li><p class=\"facit-rubrik\">Tolka formen på grafen till \\(f\\)</p><p>Grafen till \\(f\\) börjar vågrätt, blir brantare och planar sedan ut mot maximipunkten vid \\(x=4\\). Därför passerar lutningen 0,5 en gång på väg upp och en gång på väg ner.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\approx0{,}319\\) och \\(x\\approx2{,}590\\). Lutningen ökar från 0 till över 0,5 och minskar sedan igen, så den är 0,5 i två punkter.</p></div>",
     "familj": "Tangentproblem med specialfunktioner",
     "formaga": [
@@ -40295,8 +40358,8 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>Derivera.</p><p>a) \\(e^{4x}\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(\\ln(3x+1)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(\\sin5x\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\cos2x\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(e^{kx}\\) är \\(ke^{kx}\\)</p><div class=\"facit-matte\">\\[D\\,e^{4x}=4e^{4x}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4e^{4x}\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln med \\(D\\ln u=\\frac{u'}{u}\\)</p><div class=\"facit-matte\">\\[D\\ln(3x+1)=\\frac{3}{3x+1}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{3}{3x+1}\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(\\sin kx\\) är \\(k\\cos kx\\)</p><div class=\"facit-matte\">\\[D\\sin5x=5\\cos5x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5\\cos5x\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(\\cos kx\\) är \\(-k\\sin kx\\)</p><div class=\"facit-matte\">\\[D\\cos2x=-2\\sin2x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-2\\sin2x\\)</p></div></div></div>",
+    "t": "<p>Derivera.</p><p>a) \\(e^{4x}\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(\\ln(3x+1)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(\\sin7x\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\cos2x\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(e^{kx}\\) är \\(ke^{kx}\\)</p><div class=\"facit-matte\">\\[D\\,e^{4x}=4e^{4x}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4e^{4x}\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln med \\(D\\ln u=\\frac{u'}{u}\\)</p><div class=\"facit-matte\">\\[D\\ln(3x+1)=\\frac{3}{3x+1}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{3}{3x+1}\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(\\sin kx\\) är \\(k\\cos kx\\)</p><div class=\"facit-matte\">\\[D\\sin7x=7\\cos7x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7\\cos7x\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(\\cos kx\\) är \\(-k\\sin kx\\)</p><div class=\"facit-matte\">\\[D\\cos2x=-2\\sin2x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-2\\sin2x\\)</p></div></div></div>",
     "familj": "Derivering av specialfunktioner",
     "formaga": [
       "procedur"
@@ -40305,7 +40368,7 @@ window.BANKMATO2 = [
     "rättSvar": [
       "4*e^(4x)",
       "3/(3x+1)",
-      "5*cos(5x)",
+      "7*cos(7x)",
       "-2*sin(2x)"
     ],
     "tolerans": [
@@ -40357,13 +40420,13 @@ window.BANKMATO2 = [
       },
       {
         "etikett": "c",
-        "fraga": "<p>\\(\\sin5x\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(\\sin kx\\) är \\(k\\cos kx\\)</p><div class=\"facit-matte\">\\[D\\sin5x=5\\cos5x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5\\cos5x\\)</p></div>",
+        "fraga": "<p>\\(\\sin7x\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(\\sin kx\\) är \\(k\\cos kx\\)</p><div class=\"facit-matte\">\\[D\\sin7x=7\\cos7x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7\\cos7x\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
         "arbetsinsats": 1,
-        "ledtrad": "<p>Vad är derivatan av \\(5x\\)?</p>"
+        "ledtrad": "<p>Vad är derivatan av \\(7x\\)?</p>"
       },
       {
         "etikett": "d",
@@ -40944,7 +41007,7 @@ window.BANKMATO2 = [
     "poang": "1/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Funktionen \\(f\\) ges av \\(f(x)=\\sin(e^x)\\). Bestäm tangentens lutning vid \\(x=0\\).</p>",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=\\sin(e^x)\\). Bestäm tangentens lutning vid \\(x=0\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: \\(\\left(\\sin u\\right)'=\\cos u\\cdot u'\\)</p><div class=\"facit-matte\">\\[f'(x)=\\cos(e^x)\\cdot e^x\\]</div></li><li><p class=\"facit-rubrik\">Tangentens lutning är derivatans värde i \\(x=0\\)</p><div class=\"facit-matte\">\\[f'(0)=\\cos(e^0)\\cdot e^0=\\cos1\\]</div><p>Vinkeln 1 är i radianer.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lutningen är \\(\\cos 1\\approx0{,}540\\).</p></div>",
     "familj": "Kedjeregeln för trigonometriska och exponentiella funktioner",
     "formaga": [
@@ -40976,16 +41039,16 @@ window.BANKMATO2 = [
     "poang": "1/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Funktionen \\(f\\) ges av \\(f(x)=e^{2x+1}\\).</p><p>Bestäm \\(f'(0)\\).</p>",
+    "t": "<p>Bestäm \\(f'(0)\\) då \\(f(x)=e^{3x+1}\\).</p>",
     "kgInstruktion": "Svara exakt.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: \\(D\\,f(g(x))=f'(g(x))\\cdot g'(x)\\)</p><div class=\"facit-matte\">\\[f'(x)=e^{2x+1}\\cdot2=2e^{2x+1}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=0\\)</p><div class=\"facit-matte\">\\[f'(0)=2e^{1}=2e\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2e\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: \\(D\\,f(g(x))=f'(g(x))\\cdot g'(x)\\)</p><div class=\"facit-matte\">\\[f'(x)=e^{3x+1}\\cdot3=3e^{3x+1}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=0\\)</p><div class=\"facit-matte\">\\[f'(0)=3e^{1}=3e\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3e\\)</p></div>",
     "familj": "Kedjeregeln för trigonometriska och exponentiella funktioner",
     "formaga": [
       "procedur",
       "begrepp"
     ],
     "svarstyp": "uttryck",
-    "rättSvar": "2*e",
+    "rättSvar": "3*e",
     "tolerans": null,
     "självrättning": true,
     "svarFormat": "uttryck",
@@ -41008,7 +41071,7 @@ window.BANKMATO2 = [
     "poang": "1/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Funktionen \\(g\\) ges av \\(g(x)=\\sin\\left(3x-\\dfrac{\\pi}{2}\\right)\\).</p><p>Bestäm \\(g'\\left(\\dfrac{\\pi}{6}\\right)\\).</p>",
+    "t": "<p>Bestäm \\(g'\\left(\\dfrac{\\pi}{6}\\right)\\) då \\(g(x)=\\sin\\left(3x-\\dfrac{\\pi}{2}\\right)\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: \\(\\left(\\sin u\\right)'=\\cos u\\cdot u'\\)</p><div class=\"facit-matte\">\\[g'(x)=3\\cos\\left(3x-\\frac{\\pi}{2}\\right)\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=\\frac{\\pi}{6}\\) och använd \\(\\cos0=1\\)</p><div class=\"facit-matte\">\\[g'\\left(\\frac{\\pi}{6}\\right)=3\\cos\\left(\\frac{\\pi}{2}-\\frac{\\pi}{2}\\right)=3\\cos0=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(g'\\left(\\frac{\\pi}{6}\\right)=3\\).</p></div>",
     "familj": "Kedjeregeln för trigonometriska och exponentiella funktioner",
     "formaga": [
@@ -41039,7 +41102,7 @@ window.BANKMATO2 = [
     "poang": "1/0/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>Funktionen \\(f\\) ges av \\(f(x)=\\sin(3x)\\).</p><p>Bestäm \\(f'(0)\\).</p>",
+    "t": "<p>Bestäm \\(f'(0)\\) då \\(f(x)=\\sin(3x)\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: \\(\\left(\\sin u\\right)'=\\cos u\\cdot u'\\)</p><div class=\"facit-matte\">\\[f'(x)=\\cos(3x)\\cdot3=3\\cos(3x)\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=0\\) och använd \\(\\cos0=1\\)</p><div class=\"facit-matte\">\\[f'(0)=3\\cos0=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(0)=3\\).</p></div>",
     "familj": "Kedjeregeln för trigonometriska och exponentiella funktioner",
     "formaga": [
@@ -41102,7 +41165,7 @@ window.BANKMATO2 = [
     "poang": "1/0/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>Funktionen \\(f\\) ges av \\(f(x)=e^{2x-1}\\).</p><p>Bestäm \\(f'(0)\\).</p>",
+    "t": "<p>Bestäm \\(f'(0)\\) då \\(f(x)=e^{2x-1}\\).</p>",
     "kgInstruktion": "Svara exakt eller med tre decimaler.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: \\(\\left(e^u\\right)'=e^u\\cdot u'\\)</p><div class=\"facit-matte\">\\[f'(x)=e^{2x-1}\\cdot2=2e^{2x-1}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=0\\)</p><div class=\"facit-matte\">\\[f'(0)=2e^{-1}=\\frac2e\\approx0{,}736\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(0)=\\frac2e\\approx0{,}736\\).</p></div>",
     "familj": "Kedjeregeln för trigonometriska och exponentiella funktioner",
@@ -41133,7 +41196,7 @@ window.BANKMATO2 = [
     "poang": "1/0/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>Funktionen \\(f\\) ges av \\(f(x)=\\cos(x^2)\\).</p><p>Bestäm \\(f'(1{,}25331)\\).</p>",
+    "t": "<p>Bestäm \\(f'(1{,}25331)\\) då \\(f(x)=\\cos(x^2)\\).</p>",
     "kgInstruktion": "Avrunda till tre decimaler.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: \\(\\left(\\cos u\\right)'=-\\sin u\\cdot u'\\)</p><div class=\"facit-matte\">\\[f'(x)=-\\sin(x^2)\\cdot2x=-2x\\sin(x^2)\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=1{,}25331\\) och räkna i radianer</p><div class=\"facit-matte\">\\[f'(1{,}25331)=-2\\cdot1{,}25331\\cdot\\sin(1{,}25331^2)\\approx-2{,}507\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(1{,}25331)\\approx-2{,}507\\).</p></div>",
     "familj": "Kedjeregeln för trigonometriska och exponentiella funktioner",
@@ -41411,7 +41474,7 @@ window.BANKMATO2 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Funktionen \\(f\\) ges av \\(f(x)=e^x\\). Bestäm \\(f'(0)\\).</p>",
+    "t": "<p>Bestäm \\(f'(0)\\) då \\(f(x)=e^x\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(e^x\\) är \\(e^x\\)</p><div class=\"facit-matte\">\\[f'(x)=e^x\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=0\\)</p><div class=\"facit-matte\">\\[f'(0)=e^0=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1</p></div>",
     "familj": "Derivering av specialfunktioner",
     "geogebra": false,
@@ -41844,7 +41907,8 @@ window.BANKMATO2 = [
     "arbetsinsats": 3,
     "omrTidigare": [
       "tillampningar_derivata"
-    ]
+    ],
+    "svarEnhet": "km"
   },
   {
     "id": "2.455",
@@ -41889,6 +41953,10 @@ window.BANKMATO2 = [
     "arbetsinsats": 2,
     "omrTidigare": [
       "tillampningar_derivata"
+    ],
+    "svarEnhet": [
+      "cm",
+      "cm"
     ]
   },
   {
@@ -42372,7 +42440,8 @@ window.BANKMATO2 = [
     "arbetsinsats": 2,
     "omrTidigare": [
       "tillampningar_derivata"
-    ]
+    ],
+    "svarEnhet": "cm"
   },
   {
     "id": "2.270",
@@ -42899,7 +42968,8 @@ window.BANKMATO2 = [
     "arbetsinsats": 3,
     "omrTidigare": [
       "tillampningar_derivata"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "2.181",
@@ -43351,7 +43421,8 @@ window.BANKMATO2 = [
     "arbetsinsats": 2,
     "omrTidigare": [
       "tillampningar_derivata"
-    ]
+    ],
+    "svarEnhet": "m²"
   },
   {
     "id": "2.205",
@@ -43384,7 +43455,8 @@ window.BANKMATO2 = [
     "arbetsinsats": 2,
     "omrTidigare": [
       "tillampningar_derivata"
-    ]
+    ],
+    "svarEnhet": "cm"
   },
   {
     "id": "2.272",
@@ -43669,7 +43741,8 @@ window.BANKMATO2 = [
     "arbetsinsats": 2,
     "omrTidigare": [
       "tillampningar_derivata"
-    ]
+    ],
+    "svarEnhet": "cm"
   },
   {
     "id": "2.231",
@@ -43902,8 +43975,8 @@ window.BANKMATO2 = [
     ],
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
-      "Bredd (m)",
-      "Höjd (m)"
+      "Bredd",
+      "Höjd"
     ],
     "svarEnhet": [
       "m",
@@ -44321,7 +44394,8 @@ window.BANKMATO2 = [
     "omrTidigare": [
       "tillampningar_derivata"
     ],
-    "kgInstruktion": "Avrunda till två decimaler."
+    "kgInstruktion": "Avrunda till två decimaler.",
+    "svarEnhet": "°C/min"
   },
   {
     "id": "2.406",
@@ -44364,7 +44438,7 @@ window.BANKMATO2 = [
     "poang": "1/0/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>Funktionen \\(s\\) ges av \\(s(t)=t^3-6t^2+9t\\).</p><p>Bestäm tangentens lutning vid \\(t=1\\).</p>",
+    "t": "<p>För funktionen \\(s\\) gäller att \\(s(t)=t^3-6t^2+9t\\).</p><p>Bestäm tangentens lutning vid \\(t=1\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera term för term</p><div class=\"facit-matte\">\\[s'(t)=3t^2-12t+9\\]</div></li><li><p class=\"facit-rubrik\">Tangentens lutning är derivatans värde i \\(t=1\\)</p><div class=\"facit-matte\">\\[s'(1)=3-12+9=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lutningen är 0.</p></div>",
     "familj": "Tangentproblem i tillämpningar",
     "formaga": [
@@ -44395,7 +44469,7 @@ window.BANKMATO2 = [
     "poang": "1/0/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>Funktionen \\(h\\) ges av \\(h(x)=\\ln x+x\\), där \\(x\\gt0\\).</p><p>Bestäm tangentens lutning vid \\(x=1\\).</p>",
+    "t": "<p>För funktionen \\(h\\) gäller att \\(h(x)=\\ln x+x\\), där \\(x\\gt0\\).</p><p>Bestäm tangentens lutning vid \\(x=1\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera: \\((\\ln x)'=\\frac1x\\)</p><div class=\"facit-matte\">\\[h'(x)=\\frac1x+1\\]</div></li><li><p class=\"facit-rubrik\">Tangentens lutning är derivatans värde i \\(x=1\\)</p><div class=\"facit-matte\">\\[h'(1)=1+1=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lutningen är 2.</p></div>",
     "familj": "Tangentproblem i tillämpningar",
     "formaga": [
@@ -44426,7 +44500,7 @@ window.BANKMATO2 = [
     "poang": "1/0/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>Funktionen \\(A\\) ges av \\(A(r)=\\pi r^2\\).</p><p>Bestäm tangentens lutning vid \\(r=3\\).</p>",
+    "t": "<p>För funktionen \\(A\\) gäller att \\(A(r)=\\pi r^2\\).</p><p>Bestäm tangentens lutning vid \\(r=3\\).</p>",
     "kgInstruktion": "Svara exakt eller med två decimaler.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera: \\(\\pi\\) är en konstant</p><div class=\"facit-matte\">\\[A'(r)=2\\pi r\\]</div></li><li><p class=\"facit-rubrik\">Tangentens lutning är derivatans värde i \\(r=3\\)</p><div class=\"facit-matte\">\\[A'(3)=2\\pi\\cdot3=6\\pi\\approx18{,}85\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lutningen är \\(6\\pi\\approx18{,}85\\).</p></div>",
     "familj": "Tangentproblem i tillämpningar",
@@ -45172,7 +45246,7 @@ window.BANKMATO2 = [
     "poang": "1/2/0",
     "miniräknare": true,
     "geogebra": true,
-    "t": "<p>Funktionen ges av</p><p>\\[f(x)=2x-1+\\frac{4}{x+1}.\\]</p><p>a) Ange funktionens asymptoter.<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Bestäm funktionens maximi- och minimipunkt.<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) Har funktionen några reella nollställen?</p>",
+    "t": "<p>För funktionen \\(f\\) gäller att</p><p>\\[f(x)=2x-1+\\frac{4}{x+1}.\\]</p><p>a) Ange funktionens asymptoter.<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Bestäm funktionens maximi- och minimipunkt.<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) Har funktionen några reella nollställen?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lodrät asymptot: nämnaren är 0 men inte täljaren</p><div class=\"facit-matte\">\\[x+1=0\\]</div><div class=\"facit-matte\">\\[x=-1\\]</div></li><li><p class=\"facit-rubrik\">Sned asymptot: bråktermen går mot 0 när \\(|x|\\) är stort</p><div class=\"facit-matte\">\\[\\frac{4}{x+1}\\to0\\]</div><p>Grafen närmar sig linjen \\(y=2x-1\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-1\\) och \\(y=2x-1\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera och sätt derivatan lika med 0</p><div class=\"facit-matte\">\\[f'(x)=2-\\frac{4}{(x+1)^2}=0\\]</div><div class=\"facit-matte\">\\[(x+1)^2=2\\]</div><div class=\"facit-matte\">\\[x=-1\\pm\\sqrt2\\]</div></li><li><p class=\"facit-rubrik\">Undersök derivatans tecken</p><p>Derivatan är positiv när \\((x+1)^2\\gt2\\) och negativ när \\((x+1)^2\\lt2\\). Den byter från plus till minus i \\(-1-\\sqrt2\\) och från minus till plus i \\(-1+\\sqrt2\\).</p></li><li><p class=\"facit-rubrik\">Bestäm \\(y\\)-koordinaterna</p><div class=\"facit-matte\">\\[f(-1-\\sqrt2)=-3-2\\sqrt2-\\frac{4}{\\sqrt2}=-3-4\\sqrt2\\approx-8{,}657\\]</div><div class=\"facit-matte\">\\[f(-1+\\sqrt2)=-3+2\\sqrt2+\\frac{4}{\\sqrt2}=-3+4\\sqrt2\\approx2{,}657\\]</div><p><svg style=\"width:100%;max-width:430px\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 270\" role=\"img\" aria-label=\"Graf till funktionen i lösningen\"><rect x=\"1\" y=\"1\" width=\"428\" height=\"268\" fill=\"white\"/><path d=\"M55.0 40V220M55 220.0H385\" stroke=\"#d5dce3\"/><text x=\"55.0\" y=\"242\" text-anchor=\"middle\" fill=\"#172033\" font-size=\"13\">−5</text><text x=\"45\" y=\"224.0\" text-anchor=\"end\" fill=\"#172033\" font-size=\"13\">−15</text><path d=\"M121.0 40V220M55 184.0H385\" stroke=\"#d5dce3\"/><text x=\"121.0\" y=\"242\" text-anchor=\"middle\" fill=\"#172033\" font-size=\"13\">−3</text><text x=\"45\" y=\"188.0\" text-anchor=\"end\" fill=\"#172033\" font-size=\"13\">−9</text><path d=\"M187.0 40V220M55 148.0H385\" stroke=\"#d5dce3\"/><text x=\"187.0\" y=\"242\" text-anchor=\"middle\" fill=\"#172033\" font-size=\"13\">−1</text><text x=\"45\" y=\"152.0\" text-anchor=\"end\" fill=\"#172033\" font-size=\"13\">−3</text><path d=\"M253.0 40V220M55 112.0H385\" stroke=\"#d5dce3\"/><text x=\"253.0\" y=\"242\" text-anchor=\"middle\" fill=\"#172033\" font-size=\"13\">1</text><text x=\"45\" y=\"116.0\" text-anchor=\"end\" fill=\"#172033\" font-size=\"13\">3</text><path d=\"M319.0 40V220M55 76.0H385\" stroke=\"#d5dce3\"/><text x=\"319.0\" y=\"242\" text-anchor=\"middle\" fill=\"#172033\" font-size=\"13\">3</text><text x=\"45\" y=\"80.0\" text-anchor=\"end\" fill=\"#172033\" font-size=\"13\">9</text><path d=\"M385.0 40V220M55 40.0H385\" stroke=\"#d5dce3\"/><text x=\"385.0\" y=\"242\" text-anchor=\"middle\" fill=\"#172033\" font-size=\"13\">5</text><text x=\"45\" y=\"44.0\" text-anchor=\"end\" fill=\"#172033\" font-size=\"13\">15</text><path d=\"M220.0 40V220\" stroke=\"#172033\"/><path d=\"M55 130.0H385\" stroke=\"#172033\"/><polyline points=\"55.00,202.00 55.21,201.93 55.41,201.87 55.62,201.80 55.83,201.74 56.03,201.67 56.24,201.61 56.44,201.54 56.65,201.48 56.86,201.41 57.06,201.35 57.27,201.28 57.48,201.21 57.68,201.15 57.89,201.08 58.09,201.02 58.30,200.95 58.51,200.89 58.71,200.82 58.92,200.76 59.12,200.69 59.33,200.63 59.54,200.56 59.74,200.50 59.95,200.43 60.16,200.37 60.36,200.30 60.57,200.24 60.77,200.17 60.98,200.11 61.19,200.05 61.39,199.98 61.60,199.92 61.81,199.85 62.01,199.79 62.22,199.72 62.42,199.66 62.63,199.59 62.84,199.53 63.04,199.46 63.25,199.40 63.46,199.34 63.66,199.27 63.87,199.21 64.08,199.14 64.28,199.08 64.49,199.01 64.69,198.95 64.90,198.89 65.11,198.82 65.31,198.76 65.52,198.69 65.73,198.63 65.93,198.57 66.14,198.50 66.34,198.44 66.55,198.38 66.76,198.31 66.96,198.25 67.17,198.18 67.38,198.12 67.58,198.06 67.79,197.99 67.99,197.93 68.20,197.87 68.41,197.80 68.61,197.74 68.82,197.68 69.02,197.61 69.23,197.55 69.44,197.49 69.64,197.42 69.85,197.36 70.06,197.30 70.26,197.23 70.47,197.17 70.67,197.11 70.88,197.05 71.09,196.98 71.29,196.92 71.50,196.86 71.71,196.79 71.91,196.73 72.12,196.67 72.33,196.61 72.53,196.54 72.74,196.48 72.94,196.42 73.15,196.36 73.36,196.29 73.56,196.23 73.77,196.17 73.98,196.11 74.18,196.05 74.39,195.98 74.59,195.92 74.80,195.86 75.01,195.80 75.21,195.73 75.42,195.67 75.62,195.61 75.83,195.55 76.04,195.49 76.24,195.43 76.45,195.36 76.66,195.30 76.86,195.24 77.07,195.18 77.27,195.12 77.48,195.06 77.69,195.00 77.89,194.93 78.10,194.87 78.31,194.81 78.51,194.75 78.72,194.69 78.92,194.63 79.13,194.57 79.34,194.51 79.54,194.45 79.75,194.38 79.96,194.32 80.16,194.26 80.37,194.20 80.58,194.14 80.78,194.08 80.99,194.02 81.19,193.96 81.40,193.90 81.61,193.84 81.81,193.78 82.02,193.72 82.23,193.66 82.43,193.60 82.64,193.54 82.84,193.48 83.05,193.42 83.26,193.36 83.46,193.30 83.67,193.24 83.88,193.18 84.08,193.12 84.29,193.06 84.49,193.00 84.70,192.94 84.91,192.88 85.11,192.82 85.32,192.76 85.52,192.70 85.73,192.65 85.94,192.59 86.14,192.53 86.35,192.47 86.56,192.41 86.76,192.35 86.97,192.29 87.17,192.23 87.38,192.18 87.59,192.12 87.79,192.06 88.00,192.00 88.21,191.94 88.41,191.88 88.62,191.83 88.82,191.77 89.03,191.71 89.24,191.65 89.44,191.59 89.65,191.54 89.86,191.48 90.06,191.42 90.27,191.36 90.48,191.31 90.68,191.25 90.89,191.19 91.09,191.13 91.30,191.08 91.51,191.02 91.71,190.96 91.92,190.90 92.12,190.85 92.33,190.79 92.54,190.73 92.74,190.68 92.95,190.62 93.16,190.56 93.36,190.51 93.57,190.45 93.77,190.40 93.98,190.34 94.19,190.28 94.39,190.23 94.60,190.17 94.81,190.12 95.01,190.06 95.22,190.00 95.43,189.95 95.63,189.89 95.84,189.84 96.04,189.78 96.25,189.73 96.46,189.67 96.66,189.62 96.87,189.56 97.07,189.51 97.28,189.45 97.49,189.40 97.69,189.34 97.90,189.29 98.11,189.23 98.31,189.18 98.52,189.13 98.73,189.07 98.93,189.02 99.14,188.96 99.34,188.91 99.55,188.86 99.76,188.80 99.96,188.75 100.17,188.70 100.38,188.64 100.58,188.59 100.79,188.54 100.99,188.48 101.20,188.43 101.41,188.38 101.61,188.33 101.82,188.27 102.02,188.22 102.23,188.17 102.44,188.12 102.64,188.06 102.85,188.01 103.06,187.96 103.26,187.91 103.47,187.86 103.68,187.80 103.88,187.75 104.09,187.70 104.29,187.65 104.50,187.60 104.71,187.55 104.91,187.50 105.12,187.45 105.32,187.40 105.53,187.35 105.74,187.30 105.94,187.25 106.15,187.20 106.36,187.15 106.56,187.10 106.77,187.05 106.98,187.00 107.18,186.95 107.39,186.90 107.59,186.85 107.80,186.80 108.01,186.75 108.21,186.70 108.42,186.65 108.62,186.61 108.83,186.56 109.04,186.51 109.24,186.46 109.45,186.41 109.66,186.37 109.86,186.32 110.07,186.27 110.27,186.22 110.48,186.18 110.69,186.13 110.89,186.08 111.10,186.03 111.31,185.99 111.51,185.94 111.72,185.90 111.92,185.85 112.13,185.80 112.34,185.76 112.54,185.71 112.75,185.67 112.96,185.62 113.16,185.58 113.37,185.53 113.58,185.49 113.78,185.44 113.99,185.40 114.19,185.35 114.40,185.31 114.61,185.27 114.81,185.22 115.02,185.18 115.23,185.13 115.43,185.09 115.64,185.05 115.84,185.01 116.05,184.96 116.26,184.92 116.46,184.88 116.67,184.84 116.88,184.79 117.08,184.75 117.29,184.71 117.49,184.67 117.70,184.63 117.91,184.59 118.11,184.55 118.32,184.51 118.52,184.47 118.73,184.43 118.94,184.39 119.14,184.35 119.35,184.31 119.56,184.27 119.76,184.23 119.97,184.19 120.17,184.15 120.38,184.11 120.59,184.08 120.79,184.04 121.00,184.00 121.21,183.96 121.41,183.93 121.62,183.89 121.83,183.85 122.03,183.82 122.24,183.78 122.44,183.74 122.65,183.71 122.86,183.67 123.06,183.64 123.27,183.60 123.48,183.57 123.68,183.53 123.89,183.50 124.09,183.47 124.30,183.43 124.51,183.40 124.71,183.37 124.92,183.33 125.12,183.30 125.33,183.27 125.54,183.24 125.74,183.20 125.95,183.17 126.16,183.14 126.36,183.11 126.57,183.08 126.77,183.05 126.98,183.02 127.19,182.99 127.39,182.96 127.60,182.93 127.81,182.90 128.01,182.88 128.22,182.85 128.43,182.82 128.63,182.79 128.84,182.77 129.04,182.74 129.25,182.71 129.46,182.69 129.66,182.66 129.87,182.64 130.07,182.61 130.28,182.59 130.49,182.56 130.69,182.54 130.90,182.52 131.11,182.49 131.31,182.47 131.52,182.45 131.73,182.43 131.93,182.41 132.14,182.39 132.34,182.37 132.55,182.35 132.76,182.33 132.96,182.31 133.17,182.29 133.38,182.27 133.58,182.25 133.79,182.23 133.99,182.22 134.20,182.20 134.41,182.18 134.61,182.17 134.82,182.15 135.02,182.14 135.23,182.12 135.44,182.11 135.64,182.10 135.85,182.08 136.06,182.07 136.26,182.06 136.47,182.05 136.68,182.04 136.88,182.03 137.09,182.02 137.29,182.01 137.50,182.00 137.71,181.99 137.91,181.98 138.12,181.98 138.32,181.97 138.53,181.97 138.74,181.96 138.94,181.96 139.15,181.95 139.36,181.95 139.56,181.95 139.77,181.94 139.98,181.94 140.18,181.94 140.39,181.94 140.59,181.94 140.80,181.94 141.01,181.94 141.21,181.95 141.42,181.95 141.62,181.95 141.83,181.96 142.04,181.96 142.24,181.97 142.45,181.98 142.66,181.99 142.86,181.99 143.07,182.00 143.27,182.01 143.48,182.02 143.69,182.04 143.89,182.05 144.10,182.06 144.31,182.08 144.51,182.09 144.72,182.11 144.93,182.12 145.13,182.14 145.34,182.16 145.54,182.18 145.75,182.20 145.96,182.22 146.16,182.24 146.37,182.27 146.57,182.29 146.78,182.32 146.99,182.34 147.19,182.37 147.40,182.40 147.61,182.43 147.81,182.46 148.02,182.49 148.23,182.53 148.43,182.56 148.64,182.60 148.84,182.63 149.05,182.67 149.26,182.71 149.46,182.75 149.67,182.79 149.88,182.83 150.08,182.88 150.29,182.92 150.49,182.97 150.70,183.02 150.91,183.07 151.11,183.12 151.32,183.17 151.52,183.23 151.73,183.28 151.94,183.34 152.14,183.40 152.35,183.46 152.56,183.52 152.76,183.58 152.97,183.65 153.18,183.71 153.38,183.78 153.59,183.85 153.79,183.93 154.00,184.00 154.21,184.08 154.41,184.15 154.62,184.23 154.82,184.32 155.03,184.40 155.24,184.49 155.44,184.57 155.65,184.66 155.86,184.76 156.06,184.85 156.27,184.95 156.48,185.05 156.68,185.15 156.89,185.25 157.09,185.36 157.30,185.47 157.51,185.58 157.71,185.69 157.92,185.81 158.12,185.93 158.33,186.05 158.54,186.18 158.74,186.30 158.95,186.44 159.16,186.57 159.36,186.71 159.57,186.85 159.78,186.99 159.98,187.14 160.19,187.29 160.39,187.44 160.60,187.60 160.81,187.76 161.01,187.93 161.22,188.09 161.43,188.27 161.63,188.44 161.84,188.63 162.04,188.81 162.25,189.00 162.46,189.19 162.66,189.39 162.87,189.60 163.07,189.80 163.28,190.02 163.49,190.23 163.69,190.46 163.90,190.69 164.11,190.92 164.31,191.16 164.52,191.40 164.72,191.66 164.93,191.91 165.14,192.18 165.34,192.45 165.55,192.72 165.76,193.01 165.96,193.30 166.17,193.59 166.38,193.90 166.58,194.21 166.79,194.53 166.99,194.86 167.20,195.20 167.41,195.55 167.61,195.90 167.82,196.27 168.03,196.64 168.23,197.02 168.44,197.42 168.64,197.82 168.85,198.24 169.06,198.66 169.26,199.10 169.47,199.55 169.68,200.01 169.88,200.49 170.09,200.98 170.29,201.48 170.50,202.00 170.71,202.53 170.91,203.08 171.12,203.65 171.32,204.23 171.53,204.82 171.74,205.44 171.94,206.08 172.15,206.73 172.36,207.41 172.56,208.11 172.77,208.83 172.97,209.57 173.18,210.34 173.39,211.13 173.59,211.95 173.80,212.80 174.01,213.68 174.21,214.59 174.42,215.53 174.62,216.50 174.83,217.51 175.04,218.56 175.24,219.64\" fill=\"none\" stroke=\"#246b91\" stroke-width=\"2\"/><polyline points=\"194.63,41.44 194.84,44.10 195.04,46.61 195.25,49.00 195.46,51.27 195.66,53.42 195.87,55.47 196.08,57.43 196.28,59.29 196.49,61.07 196.69,62.77 196.90,64.40 197.11,65.96 197.31,67.45 197.52,68.88 197.72,70.25 197.93,71.57 198.14,72.84 198.34,74.06 198.55,75.23 198.76,76.36 198.96,77.44 199.17,78.49 199.38,79.50 199.58,80.47 199.79,81.41 199.99,82.32 200.20,83.20 200.41,84.05 200.61,84.87 200.82,85.66 201.03,86.43 201.23,87.17 201.44,87.89 201.64,88.59 201.85,89.27 202.06,89.92 202.26,90.56 202.47,91.18 202.67,91.77 202.88,92.35 203.09,92.92 203.29,93.47 203.50,94.00 203.71,94.52 203.91,95.02 204.12,95.51 204.33,95.99 204.53,96.45 204.74,96.90 204.94,97.34 205.15,97.76 205.36,98.18 205.56,98.58 205.77,98.98 205.97,99.36 206.18,99.73 206.39,100.10 206.59,100.45 206.80,100.80 207.01,101.14 207.21,101.47 207.42,101.79 207.62,102.10 207.83,102.41 208.04,102.70 208.24,102.99 208.45,103.28 208.66,103.55 208.86,103.82 209.07,104.09 209.28,104.34 209.48,104.60 209.69,104.84 209.89,105.08 210.10,105.31 210.31,105.54 210.51,105.77 210.72,105.98 210.92,106.20 211.13,106.40 211.34,106.61 211.54,106.81 211.75,107.00 211.96,107.19 212.16,107.37 212.37,107.56 212.58,107.73 212.78,107.90 212.99,108.07 213.19,108.24 213.40,108.40 213.61,108.56 213.81,108.71 214.02,108.86 214.22,109.01 214.43,109.15 214.64,109.29 214.84,109.43 215.05,109.56 215.26,109.70 215.46,109.82 215.67,109.95 215.88,110.07 216.08,110.19 216.29,110.31 216.49,110.42 216.70,110.53 216.91,110.64 217.11,110.75 217.32,110.85 217.53,110.95 217.73,111.05 217.94,111.15 218.14,111.24 218.35,111.34 218.56,111.43 218.76,111.51 218.97,111.60 219.17,111.68 219.38,111.77 219.59,111.85 219.79,111.92 220.00,112.00 220.21,112.07 220.41,112.15 220.62,112.22 220.83,112.29 221.03,112.35 221.24,112.42 221.44,112.48 221.65,112.54 221.86,112.60 222.06,112.66 222.27,112.72 222.47,112.77 222.68,112.83 222.89,112.88 223.09,112.93 223.30,112.98 223.51,113.03 223.71,113.08 223.92,113.12 224.12,113.17 224.33,113.21 224.54,113.25 224.74,113.29 224.95,113.33 225.16,113.37 225.36,113.40 225.57,113.44 225.78,113.47 225.98,113.51 226.19,113.54 226.39,113.57 226.60,113.60 226.81,113.63 227.01,113.66 227.22,113.68 227.42,113.71 227.63,113.73 227.84,113.76 228.04,113.78 228.25,113.80 228.46,113.82 228.66,113.84 228.87,113.86 229.08,113.88 229.28,113.89 229.49,113.91 229.69,113.92 229.90,113.94 230.11,113.95 230.31,113.96 230.52,113.98 230.72,113.99 230.93,114.00 231.14,114.01 231.34,114.01 231.55,114.02 231.76,114.03 231.96,114.04 232.17,114.04 232.38,114.05 232.58,114.05 232.79,114.05 232.99,114.06 233.20,114.06 233.41,114.06 233.61,114.06 233.82,114.06 234.03,114.06 234.23,114.06 234.44,114.05 234.64,114.05 234.85,114.05 235.06,114.04 235.26,114.04 235.47,114.03 235.67,114.03 235.88,114.02 236.09,114.02 236.29,114.01 236.50,114.00 236.71,113.99 236.91,113.98 237.12,113.97 237.33,113.96 237.53,113.95 237.74,113.94 237.94,113.93 238.15,113.92 238.36,113.90 238.56,113.89 238.77,113.88 238.97,113.86 239.18,113.85 239.39,113.83 239.59,113.82 239.80,113.80 240.01,113.78 240.21,113.77 240.42,113.75 240.62,113.73 240.83,113.71 241.04,113.69 241.24,113.67 241.45,113.65 241.66,113.63 241.86,113.61 242.07,113.59 242.28,113.57 242.48,113.55 242.69,113.53 242.89,113.51 243.10,113.48 243.31,113.46 243.51,113.44 243.72,113.41 243.92,113.39 244.13,113.36 244.34,113.34 244.54,113.31 244.75,113.29 244.96,113.26 245.16,113.23 245.37,113.21 245.58,113.18 245.78,113.15 245.99,113.12 246.19,113.10 246.40,113.07 246.61,113.04 246.81,113.01 247.02,112.98 247.22,112.95 247.43,112.92 247.64,112.89 247.84,112.86 248.05,112.83 248.26,112.80 248.46,112.76 248.67,112.73 248.88,112.70 249.08,112.67 249.29,112.63 249.49,112.60 249.70,112.57 249.91,112.53 250.11,112.50 250.32,112.47 250.53,112.43 250.73,112.40 250.94,112.36 251.14,112.33 251.35,112.29 251.56,112.26 251.76,112.22 251.97,112.18 252.17,112.15 252.38,112.11 252.59,112.07 252.79,112.04 253.00,112.00 253.21,111.96 253.41,111.92 253.62,111.89 253.83,111.85 254.03,111.81 254.24,111.77 254.44,111.73 254.65,111.69 254.86,111.65 255.06,111.61 255.27,111.57 255.47,111.53 255.68,111.49 255.89,111.45 256.09,111.41 256.30,111.37 256.51,111.33 256.71,111.29 256.92,111.25 257.12,111.21 257.33,111.16 257.54,111.12 257.74,111.08 257.95,111.04 258.16,110.99 258.36,110.95 258.57,110.91 258.77,110.87 258.98,110.82 259.19,110.78 259.39,110.73 259.60,110.69 259.81,110.65 260.01,110.60 260.22,110.56 260.43,110.51 260.63,110.47 260.84,110.42 261.04,110.38 261.25,110.33 261.46,110.29 261.66,110.24 261.87,110.20 262.07,110.15 262.28,110.10 262.49,110.06 262.69,110.01 262.90,109.97 263.11,109.92 263.31,109.87 263.52,109.82 263.73,109.78 263.93,109.73 264.14,109.68 264.34,109.63 264.55,109.59 264.76,109.54 264.96,109.49 265.17,109.44 265.38,109.39 265.58,109.35 265.79,109.30 265.99,109.25 266.20,109.20 266.41,109.15 266.61,109.10 266.82,109.05 267.02,109.00 267.23,108.95 267.44,108.90 267.64,108.85 267.85,108.80 268.06,108.75 268.26,108.70 268.47,108.65 268.68,108.60 268.88,108.55 269.09,108.50 269.29,108.45 269.50,108.40 269.71,108.35 269.91,108.30 270.12,108.25 270.32,108.20 270.53,108.14 270.74,108.09 270.94,108.04 271.15,107.99 271.36,107.94 271.56,107.88 271.77,107.83 271.98,107.78 272.18,107.73 272.39,107.67 272.59,107.62 272.80,107.57 273.01,107.52 273.21,107.46 273.42,107.41 273.62,107.36 273.83,107.30 274.04,107.25 274.24,107.20 274.45,107.14 274.66,107.09 274.86,107.04 275.07,106.98 275.27,106.93 275.48,106.87 275.69,106.82 275.89,106.77 276.10,106.71 276.31,106.66 276.51,106.60 276.72,106.55 276.93,106.49 277.13,106.44 277.34,106.38 277.54,106.33 277.75,106.27 277.96,106.22 278.16,106.16 278.37,106.11 278.57,106.05 278.78,106.00 278.99,105.94 279.19,105.88 279.40,105.83 279.61,105.77 279.81,105.72 280.02,105.66 280.23,105.60 280.43,105.55 280.64,105.49 280.84,105.44 281.05,105.38 281.26,105.32 281.46,105.27 281.67,105.21 281.88,105.15 282.08,105.10 282.29,105.04 282.49,104.98 282.70,104.92 282.91,104.87 283.11,104.81 283.32,104.75 283.52,104.69 283.73,104.64 283.94,104.58 284.14,104.52 284.35,104.46 284.56,104.41 284.76,104.35 284.97,104.29 285.18,104.23 285.38,104.17 285.59,104.12 285.79,104.06 286.00,104.00 286.21,103.94 286.41,103.88 286.62,103.82 286.82,103.77 287.03,103.71 287.24,103.65 287.44,103.59 287.65,103.53 287.86,103.47 288.06,103.41 288.27,103.35 288.48,103.30 288.68,103.24 288.89,103.18 289.09,103.12 289.30,103.06 289.51,103.00 289.71,102.94 289.92,102.88 290.12,102.82 290.33,102.76 290.54,102.70 290.74,102.64 290.95,102.58 291.16,102.52 291.36,102.46 291.57,102.40 291.77,102.34 291.98,102.28 292.19,102.22 292.39,102.16 292.60,102.10 292.81,102.04 293.01,101.98 293.22,101.92 293.43,101.86 293.63,101.80 293.84,101.74 294.04,101.68 294.25,101.62 294.46,101.55 294.66,101.49 294.87,101.43 295.07,101.37 295.28,101.31 295.49,101.25 295.69,101.19 295.90,101.13 296.11,101.07 296.31,101.00 296.52,100.94 296.73,100.88 296.93,100.82 297.14,100.76 297.34,100.70 297.55,100.64 297.76,100.57 297.96,100.51 298.17,100.45 298.38,100.39 298.58,100.33 298.79,100.27 298.99,100.20 299.20,100.14 299.41,100.08 299.61,100.02 299.82,99.95 300.02,99.89 300.23,99.83 300.44,99.77 300.64,99.71 300.85,99.64 301.06,99.58 301.26,99.52 301.47,99.46 301.68,99.39 301.88,99.33 302.09,99.27 302.29,99.21 302.50,99.14 302.71,99.08 302.91,99.02 303.12,98.95 303.32,98.89 303.53,98.83 303.74,98.77 303.94,98.70 304.15,98.64 304.36,98.58 304.56,98.51 304.77,98.45 304.98,98.39 305.18,98.32 305.39,98.26 305.59,98.20 305.80,98.13 306.01,98.07 306.21,98.01 306.42,97.94 306.62,97.88 306.83,97.82 307.04,97.75 307.24,97.69 307.45,97.62 307.66,97.56 307.86,97.50 308.07,97.43 308.27,97.37 308.48,97.31 308.69,97.24 308.89,97.18 309.10,97.11 309.31,97.05 309.51,96.99 309.72,96.92 309.93,96.86 310.13,96.79 310.34,96.73 310.54,96.66 310.75,96.60 310.96,96.54 311.16,96.47 311.37,96.41 311.57,96.34 311.78,96.28 311.99,96.21 312.19,96.15 312.40,96.08 312.61,96.02 312.81,95.95 313.02,95.89 313.23,95.83 313.43,95.76 313.64,95.70 313.84,95.63 314.05,95.57 314.26,95.50 314.46,95.44 314.67,95.37 314.88,95.31 315.08,95.24 315.29,95.18 315.49,95.11 315.70,95.05 315.91,94.98 316.11,94.92 316.32,94.85 316.52,94.79 316.73,94.72 316.94,94.65 317.14,94.59 317.35,94.52 317.56,94.46 317.76,94.39 317.97,94.33 318.18,94.26 318.38,94.20 318.59,94.13 318.79,94.07 319.00,94.00 319.21,93.93 319.41,93.87 319.62,93.80 319.82,93.74 320.03,93.67 320.24,93.61 320.44,93.54 320.65,93.47 320.86,93.41 321.06,93.34 321.27,93.28 321.47,93.21 321.68,93.14 321.89,93.08 322.09,93.01 322.30,92.95 322.51,92.88 322.71,92.81 322.92,92.75 323.12,92.68 323.33,92.62 323.54,92.55 323.74,92.48 323.95,92.42 324.16,92.35 324.36,92.28 324.57,92.22 324.78,92.15 324.98,92.09 325.19,92.02 325.39,91.95 325.60,91.89 325.81,91.82 326.01,91.75 326.22,91.69 326.43,91.62 326.63,91.55 326.84,91.49 327.04,91.42 327.25,91.35 327.46,91.29 327.66,91.22 327.87,91.15 328.07,91.09 328.28,91.02 328.49,90.95 328.69,90.89 328.90,90.82 329.11,90.75 329.31,90.68 329.52,90.62 329.72,90.55 329.93,90.48 330.14,90.42 330.34,90.35 330.55,90.28 330.76,90.22 330.96,90.15 331.17,90.08 331.38,90.01 331.58,89.95 331.79,89.88 331.99,89.81 332.20,89.75 332.41,89.68 332.61,89.61 332.82,89.54 333.03,89.48 333.23,89.41 333.44,89.34 333.64,89.27 333.85,89.21 334.06,89.14 334.26,89.07 334.47,89.00 334.68,88.94 334.88,88.87 335.09,88.80 335.29,88.73 335.50,88.67 335.71,88.60 335.91,88.53 336.12,88.46 336.32,88.40 336.53,88.33 336.74,88.26 336.94,88.19 337.15,88.13 337.36,88.06 337.56,87.99 337.77,87.92 337.97,87.85 338.18,87.79 338.39,87.72 338.59,87.65 338.80,87.58 339.01,87.51 339.21,87.45 339.42,87.38 339.62,87.31 339.83,87.24 340.04,87.17 340.24,87.11 340.45,87.04 340.66,86.97 340.86,86.90 341.07,86.83 341.28,86.77 341.48,86.70 341.69,86.63 341.89,86.56 342.10,86.49 342.31,86.43 342.51,86.36 342.72,86.29 342.93,86.22 343.13,86.15 343.34,86.08 343.54,86.02 343.75,85.95 343.96,85.88 344.16,85.81 344.37,85.74 344.57,85.67 344.78,85.61 344.99,85.54 345.19,85.47 345.40,85.40 345.61,85.33 345.81,85.26 346.02,85.19 346.22,85.13 346.43,85.06 346.64,84.99 346.84,84.92 347.05,84.85 347.26,84.78 347.46,84.71 347.67,84.65 347.88,84.58 348.08,84.51 348.29,84.44 348.49,84.37 348.70,84.30 348.91,84.23 349.11,84.16 349.32,84.10 349.53,84.03 349.73,83.96 349.94,83.89 350.14,83.82 350.35,83.75 350.56,83.68 350.76,83.61 350.97,83.54 351.18,83.48 351.38,83.41 351.59,83.34 351.79,83.27 352.00,83.20 352.21,83.13 352.41,83.06 352.62,82.99 352.82,82.92 353.03,82.85 353.24,82.79 353.44,82.72 353.65,82.65 353.86,82.58 354.06,82.51 354.27,82.44 354.47,82.37 354.68,82.30 354.89,82.23 355.09,82.16 355.30,82.09 355.51,82.02 355.71,81.96 355.92,81.89 356.12,81.82 356.33,81.75 356.54,81.68 356.74,81.61 356.95,81.54 357.16,81.47 357.36,81.40 357.57,81.33 357.78,81.26 357.98,81.19 358.19,81.12 358.39,81.05 358.60,80.98 358.81,80.92 359.01,80.85 359.22,80.78 359.43,80.71 359.63,80.64 359.84,80.57 360.04,80.50 360.25,80.43 360.46,80.36 360.66,80.29 360.87,80.22 361.07,80.15 361.28,80.08 361.49,80.01 361.69,79.94 361.90,79.87 362.11,79.80 362.31,79.73 362.52,79.66 362.72,79.59 362.93,79.52 363.14,79.45 363.34,79.38 363.55,79.31 363.76,79.24 363.96,79.17 364.17,79.10 364.38,79.03 364.58,78.97 364.79,78.90 364.99,78.83 365.20,78.76 365.41,78.69 365.61,78.62 365.82,78.55 366.03,78.48 366.23,78.41 366.44,78.34 366.64,78.27 366.85,78.20 367.06,78.13 367.26,78.06 367.47,77.99 367.68,77.92 367.88,77.85 368.09,77.78 368.29,77.71 368.50,77.64 368.71,77.57 368.91,77.50 369.12,77.43 369.32,77.36 369.53,77.29 369.74,77.22 369.94,77.15 370.15,77.08 370.36,77.01 370.56,76.94 370.77,76.87 370.97,76.80 371.18,76.72 371.39,76.65 371.59,76.58 371.80,76.51 372.01,76.44 372.21,76.37 372.42,76.30 372.62,76.23 372.83,76.16 373.04,76.09 373.24,76.02 373.45,75.95 373.66,75.88 373.86,75.81 374.07,75.74 374.28,75.67 374.48,75.60 374.69,75.53 374.89,75.46 375.10,75.39 375.31,75.32 375.51,75.25 375.72,75.18 375.93,75.11 376.13,75.04 376.34,74.97 376.54,74.90 376.75,74.83 376.96,74.76 377.16,74.69 377.37,74.61 377.57,74.54 377.78,74.47 377.99,74.40 378.19,74.33 378.40,74.26 378.61,74.19 378.81,74.12 379.02,74.05 379.22,73.98 379.43,73.91 379.64,73.84 379.84,73.77 380.05,73.70 380.26,73.63 380.46,73.56 380.67,73.49 380.88,73.41 381.08,73.34 381.29,73.27 381.49,73.20 381.70,73.13 381.91,73.06 382.11,72.99 382.32,72.92 382.53,72.85 382.73,72.78 382.94,72.71 383.14,72.64 383.35,72.57 383.56,72.50 383.76,72.42 383.97,72.35 384.18,72.28 384.38,72.21 384.59,72.14 384.79,72.07 385.00,72.00\" fill=\"none\" stroke=\"#246b91\" stroke-width=\"2\"/><text x=\"400\" y=\"242\" fill=\"#172033\" font-size=\"14\">x</text><text x=\"30\" y=\"25\" fill=\"#172033\" font-size=\"14\">y</text></svg></p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Maximipunkten är cirka \\((-2{,}414;\\ -8{,}657)\\) och minimipunkten är cirka \\((0{,}414;\\ 2{,}657)\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(f(x)=0\\) och multiplicera med \\(x+1\\)</p><div class=\"facit-matte\">\\[(2x-1)(x+1)+4=0\\]</div><div class=\"facit-matte\">\\[2x^2+x+3=0\\]</div><div class=\"facit-matte\">\\[x^2+\\frac x2+\\frac32=0\\]</div></li><li><p class=\"facit-rubrik\">Använd pq-formeln</p><div class=\"facit-matte\">\\[x=-\\frac14\\pm\\sqrt{\\frac{1}{16}-\\frac32}\\]</div><p>Uttrycket under rottecknet är negativt, så ekvationen saknar reella lösningar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, grafen skär inte \\(x\\)-axeln.</p></div></div></div>",
     "familj": "Grafanalys av specialfunktioner",
     "formaga": [
@@ -45214,7 +45288,7 @@ window.BANKMATO2 = [
     "familjNyckel": "olika_grafer__grafanalys_av_specialfunktioner",
     "ledtrad": "<p>För vilket \\(x\\) blir nämnaren 0? Var är derivatan 0? Vilken ekvation ger nollställena i c)?</p>",
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Funktionen ges av</p><p>\\[f(x)=2x-1+\\frac{4}{x+1}.\\]</p>",
+    "spelIntro": "<p>För funktionen \\(f\\) gäller att</p><p>\\[f(x)=2x-1+\\frac{4}{x+1}.\\]</p>",
     "spelDelar": [
       {
         "etikett": "a",
@@ -45573,7 +45647,7 @@ window.BANKMATO2 = [
     "poang": "0/3/0",
     "miniräknare": true,
     "geogebra": true,
-    "t": "<p>Funktionen \\(f\\) ges av</p><p>\\[f(x)=\\ln x-\\frac{x}{2},\\qquad x&gt;0.\\]</p>\n<span class=\"fig\"><svg width=\"510\" height=\"340\" viewBox=\"0 0 510 340\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Graderat koordinatsystem för att skissa f(x) = ln x − x/2\"><rect x=\"1\" y=\"1\" width=\"508\" height=\"338\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><line x1=\"46.0\" y1=\"30.0\" x2=\"46.0\" y2=\"302.0\" stroke=\"#EEF1F3\" stroke-width=\"1\"/><line x1=\"92.4\" y1=\"30.0\" x2=\"92.4\" y2=\"302.0\" stroke=\"#EEF1F3\" stroke-width=\"1\"/><line x1=\"138.9\" y1=\"30.0\" x2=\"138.9\" y2=\"302.0\" stroke=\"#EEF1F3\" stroke-width=\"1\"/><line x1=\"185.3\" y1=\"30.0\" x2=\"185.3\" y2=\"302.0\" stroke=\"#EEF1F3\" stroke-width=\"1\"/><line x1=\"231.8\" y1=\"30.0\" x2=\"231.8\" y2=\"302.0\" stroke=\"#EEF1F3\" stroke-width=\"1\"/><line x1=\"278.2\" y1=\"30.0\" x2=\"278.2\" y2=\"302.0\" stroke=\"#EEF1F3\" stroke-width=\"1\"/><line x1=\"324.7\" y1=\"30.0\" x2=\"324.7\" y2=\"302.0\" stroke=\"#EEF1F3\" stroke-width=\"1\"/><line x1=\"371.1\" y1=\"30.0\" x2=\"371.1\" y2=\"302.0\" stroke=\"#EEF1F3\" stroke-width=\"1\"/><line x1=\"417.6\" y1=\"30.0\" x2=\"417.6\" y2=\"302.0\" stroke=\"#EEF1F3\" stroke-width=\"1\"/><line x1=\"464.0\" y1=\"30.0\" x2=\"464.0\" y2=\"302.0\" stroke=\"#EEF1F3\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"302.0\" x2=\"464.0\" y2=\"302.0\" stroke=\"#EEF1F3\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"263.1\" x2=\"464.0\" y2=\"263.1\" stroke=\"#EEF1F3\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"224.3\" x2=\"464.0\" y2=\"224.3\" stroke=\"#EEF1F3\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"185.4\" x2=\"464.0\" y2=\"185.4\" stroke=\"#EEF1F3\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"146.6\" x2=\"464.0\" y2=\"146.6\" stroke=\"#EEF1F3\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"107.7\" x2=\"464.0\" y2=\"107.7\" stroke=\"#EEF1F3\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"68.9\" x2=\"464.0\" y2=\"68.9\" stroke=\"#EEF1F3\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"30.0\" x2=\"464.0\" y2=\"30.0\" stroke=\"#EEF1F3\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"107.7\" x2=\"464.0\" y2=\"107.7\" stroke=\"#2B2527\" stroke-width=\"1.7\"/><line x1=\"92.4\" y1=\"302.0\" x2=\"92.4\" y2=\"30.0\" stroke=\"#2B2527\" stroke-width=\"1.7\"/><path d=\"M464.0 107.7 l-8 -4 v8 z\" fill=\"#2B2527\"/><path d=\"M92.4 30.0 l-4 8 h8 z\" fill=\"#2B2527\"/><text x=\"468.0\" y=\"98.7\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"18\" fill=\"#2B2527\">x</text><text x=\"101.4\" y=\"41.0\" font-family=\"sans-serif\" font-size=\"18\" fill=\"#2B2527\">y</text><line x1=\"46.0\" y1=\"104.2\" x2=\"46.0\" y2=\"111.2\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text x=\"46.0\" y=\"122.7\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linejoin=\"round\" fill=\"#fff\">−1</text><text x=\"46.0\" y=\"122.7\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#5C575E\">−1</text><line x1=\"138.9\" y1=\"104.2\" x2=\"138.9\" y2=\"111.2\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text x=\"138.9\" y=\"122.7\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linejoin=\"round\" fill=\"#fff\">1</text><text x=\"138.9\" y=\"122.7\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#5C575E\">1</text><line x1=\"185.3\" y1=\"104.2\" x2=\"185.3\" y2=\"111.2\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text x=\"185.3\" y=\"122.7\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linejoin=\"round\" fill=\"#fff\">2</text><text x=\"185.3\" y=\"122.7\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#5C575E\">2</text><line x1=\"231.8\" y1=\"104.2\" x2=\"231.8\" y2=\"111.2\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text x=\"231.8\" y=\"122.7\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linejoin=\"round\" fill=\"#fff\">3</text><text x=\"231.8\" y=\"122.7\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#5C575E\">3</text><line x1=\"278.2\" y1=\"104.2\" x2=\"278.2\" y2=\"111.2\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text x=\"278.2\" y=\"122.7\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linejoin=\"round\" fill=\"#fff\">4</text><text x=\"278.2\" y=\"122.7\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#5C575E\">4</text><line x1=\"324.7\" y1=\"104.2\" x2=\"324.7\" y2=\"111.2\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text x=\"324.7\" y=\"122.7\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linejoin=\"round\" fill=\"#fff\">5</text><text x=\"324.7\" y=\"122.7\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#5C575E\">5</text><line x1=\"371.1\" y1=\"104.2\" x2=\"371.1\" y2=\"111.2\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text x=\"371.1\" y=\"122.7\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linejoin=\"round\" fill=\"#fff\">6</text><text x=\"371.1\" y=\"122.7\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#5C575E\">6</text><line x1=\"417.6\" y1=\"104.2\" x2=\"417.6\" y2=\"111.2\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text x=\"417.6\" y=\"122.7\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linejoin=\"round\" fill=\"#fff\">7</text><text x=\"417.6\" y=\"122.7\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#5C575E\">7</text><line x1=\"464.0\" y1=\"104.2\" x2=\"464.0\" y2=\"111.2\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><line x1=\"88.9\" y1=\"302.0\" x2=\"95.9\" y2=\"302.0\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text x=\"84.4\" y=\"305.5\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linejoin=\"round\" fill=\"#fff\">−5</text><text x=\"84.4\" y=\"305.5\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#5C575E\">−5</text><line x1=\"88.9\" y1=\"263.1\" x2=\"95.9\" y2=\"263.1\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text x=\"84.4\" y=\"266.6\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linejoin=\"round\" fill=\"#fff\">−4</text><text x=\"84.4\" y=\"266.6\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#5C575E\">−4</text><line x1=\"88.9\" y1=\"224.3\" x2=\"95.9\" y2=\"224.3\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text x=\"84.4\" y=\"227.8\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linejoin=\"round\" fill=\"#fff\">−3</text><text x=\"84.4\" y=\"227.8\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#5C575E\">−3</text><line x1=\"88.9\" y1=\"185.4\" x2=\"95.9\" y2=\"185.4\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text x=\"84.4\" y=\"188.9\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linejoin=\"round\" fill=\"#fff\">−2</text><text x=\"84.4\" y=\"188.9\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#5C575E\">−2</text><line x1=\"88.9\" y1=\"146.6\" x2=\"95.9\" y2=\"146.6\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text x=\"84.4\" y=\"150.1\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linejoin=\"round\" fill=\"#fff\">−1</text><text x=\"84.4\" y=\"150.1\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#5C575E\">−1</text><line x1=\"88.9\" y1=\"68.9\" x2=\"95.9\" y2=\"68.9\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text x=\"84.4\" y=\"72.4\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linejoin=\"round\" fill=\"#fff\">1</text><text x=\"84.4\" y=\"72.4\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#5C575E\">1</text><line x1=\"88.9\" y1=\"30.0\" x2=\"95.9\" y2=\"30.0\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text x=\"84.4\" y=\"33.5\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linejoin=\"round\" fill=\"#fff\">2</text><text x=\"84.4\" y=\"33.5\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#5C575E\">2</text></svg></span>\n<p>a) Bestäm funktionens eventuella extrempunkt och ange om den är maximi- eller minimipunkt.<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Beskriv grafens beteende då \\(x\\to0^+\\) och då \\(x\\to\\infty\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) Visa att ekvationen \\(f(x)=0\\) saknar lösning och skissa därefter grafen.</p>",
+    "t": "<p>För funktionen \\(f\\) gäller att</p><p>\\[f(x)=\\ln x-\\frac{x}{2},\\qquad x&gt;0.\\]</p>\n<span class=\"fig\"><svg width=\"510\" height=\"340\" viewBox=\"0 0 510 340\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Graderat koordinatsystem för att skissa f(x) = ln x − x/2\"><rect x=\"1\" y=\"1\" width=\"508\" height=\"338\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><line x1=\"46.0\" y1=\"30.0\" x2=\"46.0\" y2=\"302.0\" stroke=\"#EEF1F3\" stroke-width=\"1\"/><line x1=\"92.4\" y1=\"30.0\" x2=\"92.4\" y2=\"302.0\" stroke=\"#EEF1F3\" stroke-width=\"1\"/><line x1=\"138.9\" y1=\"30.0\" x2=\"138.9\" y2=\"302.0\" stroke=\"#EEF1F3\" stroke-width=\"1\"/><line x1=\"185.3\" y1=\"30.0\" x2=\"185.3\" y2=\"302.0\" stroke=\"#EEF1F3\" stroke-width=\"1\"/><line x1=\"231.8\" y1=\"30.0\" x2=\"231.8\" y2=\"302.0\" stroke=\"#EEF1F3\" stroke-width=\"1\"/><line x1=\"278.2\" y1=\"30.0\" x2=\"278.2\" y2=\"302.0\" stroke=\"#EEF1F3\" stroke-width=\"1\"/><line x1=\"324.7\" y1=\"30.0\" x2=\"324.7\" y2=\"302.0\" stroke=\"#EEF1F3\" stroke-width=\"1\"/><line x1=\"371.1\" y1=\"30.0\" x2=\"371.1\" y2=\"302.0\" stroke=\"#EEF1F3\" stroke-width=\"1\"/><line x1=\"417.6\" y1=\"30.0\" x2=\"417.6\" y2=\"302.0\" stroke=\"#EEF1F3\" stroke-width=\"1\"/><line x1=\"464.0\" y1=\"30.0\" x2=\"464.0\" y2=\"302.0\" stroke=\"#EEF1F3\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"302.0\" x2=\"464.0\" y2=\"302.0\" stroke=\"#EEF1F3\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"263.1\" x2=\"464.0\" y2=\"263.1\" stroke=\"#EEF1F3\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"224.3\" x2=\"464.0\" y2=\"224.3\" stroke=\"#EEF1F3\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"185.4\" x2=\"464.0\" y2=\"185.4\" stroke=\"#EEF1F3\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"146.6\" x2=\"464.0\" y2=\"146.6\" stroke=\"#EEF1F3\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"107.7\" x2=\"464.0\" y2=\"107.7\" stroke=\"#EEF1F3\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"68.9\" x2=\"464.0\" y2=\"68.9\" stroke=\"#EEF1F3\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"30.0\" x2=\"464.0\" y2=\"30.0\" stroke=\"#EEF1F3\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"107.7\" x2=\"464.0\" y2=\"107.7\" stroke=\"#2B2527\" stroke-width=\"1.7\"/><line x1=\"92.4\" y1=\"302.0\" x2=\"92.4\" y2=\"30.0\" stroke=\"#2B2527\" stroke-width=\"1.7\"/><path d=\"M464.0 107.7 l-8 -4 v8 z\" fill=\"#2B2527\"/><path d=\"M92.4 30.0 l-4 8 h8 z\" fill=\"#2B2527\"/><text x=\"468.0\" y=\"98.7\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"18\" fill=\"#2B2527\">x</text><text x=\"101.4\" y=\"41.0\" font-family=\"sans-serif\" font-size=\"18\" fill=\"#2B2527\">y</text><line x1=\"46.0\" y1=\"104.2\" x2=\"46.0\" y2=\"111.2\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text x=\"46.0\" y=\"122.7\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linejoin=\"round\" fill=\"#fff\">−1</text><text x=\"46.0\" y=\"122.7\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#5C575E\">−1</text><line x1=\"138.9\" y1=\"104.2\" x2=\"138.9\" y2=\"111.2\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text x=\"138.9\" y=\"122.7\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linejoin=\"round\" fill=\"#fff\">1</text><text x=\"138.9\" y=\"122.7\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#5C575E\">1</text><line x1=\"185.3\" y1=\"104.2\" x2=\"185.3\" y2=\"111.2\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text x=\"185.3\" y=\"122.7\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linejoin=\"round\" fill=\"#fff\">2</text><text x=\"185.3\" y=\"122.7\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#5C575E\">2</text><line x1=\"231.8\" y1=\"104.2\" x2=\"231.8\" y2=\"111.2\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text x=\"231.8\" y=\"122.7\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linejoin=\"round\" fill=\"#fff\">3</text><text x=\"231.8\" y=\"122.7\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#5C575E\">3</text><line x1=\"278.2\" y1=\"104.2\" x2=\"278.2\" y2=\"111.2\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text x=\"278.2\" y=\"122.7\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linejoin=\"round\" fill=\"#fff\">4</text><text x=\"278.2\" y=\"122.7\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#5C575E\">4</text><line x1=\"324.7\" y1=\"104.2\" x2=\"324.7\" y2=\"111.2\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text x=\"324.7\" y=\"122.7\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linejoin=\"round\" fill=\"#fff\">5</text><text x=\"324.7\" y=\"122.7\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#5C575E\">5</text><line x1=\"371.1\" y1=\"104.2\" x2=\"371.1\" y2=\"111.2\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text x=\"371.1\" y=\"122.7\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linejoin=\"round\" fill=\"#fff\">6</text><text x=\"371.1\" y=\"122.7\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#5C575E\">6</text><line x1=\"417.6\" y1=\"104.2\" x2=\"417.6\" y2=\"111.2\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text x=\"417.6\" y=\"122.7\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linejoin=\"round\" fill=\"#fff\">7</text><text x=\"417.6\" y=\"122.7\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#5C575E\">7</text><line x1=\"464.0\" y1=\"104.2\" x2=\"464.0\" y2=\"111.2\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><line x1=\"88.9\" y1=\"302.0\" x2=\"95.9\" y2=\"302.0\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text x=\"84.4\" y=\"305.5\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linejoin=\"round\" fill=\"#fff\">−5</text><text x=\"84.4\" y=\"305.5\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#5C575E\">−5</text><line x1=\"88.9\" y1=\"263.1\" x2=\"95.9\" y2=\"263.1\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text x=\"84.4\" y=\"266.6\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linejoin=\"round\" fill=\"#fff\">−4</text><text x=\"84.4\" y=\"266.6\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#5C575E\">−4</text><line x1=\"88.9\" y1=\"224.3\" x2=\"95.9\" y2=\"224.3\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text x=\"84.4\" y=\"227.8\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linejoin=\"round\" fill=\"#fff\">−3</text><text x=\"84.4\" y=\"227.8\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#5C575E\">−3</text><line x1=\"88.9\" y1=\"185.4\" x2=\"95.9\" y2=\"185.4\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text x=\"84.4\" y=\"188.9\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linejoin=\"round\" fill=\"#fff\">−2</text><text x=\"84.4\" y=\"188.9\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#5C575E\">−2</text><line x1=\"88.9\" y1=\"146.6\" x2=\"95.9\" y2=\"146.6\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text x=\"84.4\" y=\"150.1\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linejoin=\"round\" fill=\"#fff\">−1</text><text x=\"84.4\" y=\"150.1\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#5C575E\">−1</text><line x1=\"88.9\" y1=\"68.9\" x2=\"95.9\" y2=\"68.9\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text x=\"84.4\" y=\"72.4\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linejoin=\"round\" fill=\"#fff\">1</text><text x=\"84.4\" y=\"72.4\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#5C575E\">1</text><line x1=\"88.9\" y1=\"30.0\" x2=\"95.9\" y2=\"30.0\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text x=\"84.4\" y=\"33.5\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linejoin=\"round\" fill=\"#fff\">2</text><text x=\"84.4\" y=\"33.5\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#5C575E\">2</text></svg></span>\n<p>a) Bestäm funktionens eventuella extrempunkt och ange om den är maximi- eller minimipunkt.<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Beskriv grafens beteende då \\(x\\to0^+\\) och då \\(x\\to\\infty\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) Visa att ekvationen \\(f(x)=0\\) saknar lösning och skissa därefter grafen.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera och sätt derivatan lika med 0</p><div class=\"facit-matte\">\\[f'(x)=\\frac1x-\\frac12=0\\]</div><div class=\"facit-matte\">\\[x=2\\]</div></li><li><p class=\"facit-rubrik\">Teckentabell för \\(x\\gt0\\)</p><div class=\"facit-matte\">\\[\\begin{array}{c|ccc}x &  & 2 & \\\\ \\hline f'(x) & + & 0 & -\\\\ f(x) & \\nearrow & \\text{max} & \\searrow\\end{array}\\]</div><div class=\"facit-matte\">\\[f(2)=\\ln2-1\\approx-0{,}31\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Maximipunkten är \\((2,\\,\\ln2-1)\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Undersök \\(\\ln x\\) nära 0</p><p>När \\(x\\) närmar sig 0 från höger går \\(\\ln x\\) mot \\(-\\infty\\), medan \\(\\frac x2\\) går mot 0.</p></li><li><p class=\"facit-rubrik\">För stora \\(x\\) växer \\(\\frac x2\\) snabbare än \\(\\ln x\\)</p><div class=\"facit-matte\">\\[\\ln x-\\frac x2\\to-\\infty\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)\\to-\\infty\\) både när \\(x\\to0^+\\) och när \\(x\\to\\infty\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Funktionens största värde är negativt</p><div class=\"facit-matte\">\\[f(x)\\le\\ln2-1\\lt0\\]</div><p>Hela grafen ligger under \\(x\\)-axeln.</p><p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 276\" role=\"img\" aria-label=\"Grafen till f ligger under x-axeln. Maximipunkten är (2, ln 2 − 1) och y-axeln är asymptot.\" style=\"width:100%;max-width:380px;height:auto\"><rect x=\"1\" y=\"1\" width=\"378\" height=\"274\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><line x1=\"48.0\" y1=\"34\" x2=\"48.0\" y2=\"250\" stroke=\"#E4E3E6\"/><text paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" x=\"48.0\" y=\"267\" text-anchor=\"middle\" font-size=\"12\" fill=\"#6B6670\">0</text><line x1=\"85.8\" y1=\"34\" x2=\"85.8\" y2=\"250\" stroke=\"#E4E3E6\"/><text paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" x=\"85.8\" y=\"267\" text-anchor=\"middle\" font-size=\"12\" fill=\"#6B6670\">1</text><line x1=\"123.5\" y1=\"34\" x2=\"123.5\" y2=\"250\" stroke=\"#E4E3E6\"/><text paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" x=\"123.5\" y=\"267\" text-anchor=\"middle\" font-size=\"12\" fill=\"#6B6670\">2</text><line x1=\"161.2\" y1=\"34\" x2=\"161.2\" y2=\"250\" stroke=\"#E4E3E6\"/><text paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" x=\"161.2\" y=\"267\" text-anchor=\"middle\" font-size=\"12\" fill=\"#6B6670\">3</text><line x1=\"199.0\" y1=\"34\" x2=\"199.0\" y2=\"250\" stroke=\"#E4E3E6\"/><text paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" x=\"199.0\" y=\"267\" text-anchor=\"middle\" font-size=\"12\" fill=\"#6B6670\">4</text><line x1=\"236.8\" y1=\"34\" x2=\"236.8\" y2=\"250\" stroke=\"#E4E3E6\"/><text paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" x=\"236.8\" y=\"267\" text-anchor=\"middle\" font-size=\"12\" fill=\"#6B6670\">5</text><line x1=\"274.5\" y1=\"34\" x2=\"274.5\" y2=\"250\" stroke=\"#E4E3E6\"/><text paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" x=\"274.5\" y=\"267\" text-anchor=\"middle\" font-size=\"12\" fill=\"#6B6670\">6</text><line x1=\"312.2\" y1=\"34\" x2=\"312.2\" y2=\"250\" stroke=\"#E4E3E6\"/><text paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" x=\"312.2\" y=\"267\" text-anchor=\"middle\" font-size=\"12\" fill=\"#6B6670\">7</text><line x1=\"350.0\" y1=\"34\" x2=\"350.0\" y2=\"250\" stroke=\"#E4E3E6\"/><text paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" x=\"350.0\" y=\"267\" text-anchor=\"middle\" font-size=\"12\" fill=\"#6B6670\">8</text><line x1=\"48\" y1=\"250.0\" x2=\"350\" y2=\"250.0\" stroke=\"#E4E3E6\"/><text paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" x=\"41\" y=\"254.0\" text-anchor=\"end\" font-size=\"12\" fill=\"#6B6670\">−4</text><line x1=\"48\" y1=\"206.8\" x2=\"350\" y2=\"206.8\" stroke=\"#E4E3E6\"/><text paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" x=\"41\" y=\"210.8\" text-anchor=\"end\" font-size=\"12\" fill=\"#6B6670\">−3</text><line x1=\"48\" y1=\"163.6\" x2=\"350\" y2=\"163.6\" stroke=\"#E4E3E6\"/><text paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" x=\"41\" y=\"167.6\" text-anchor=\"end\" font-size=\"12\" fill=\"#6B6670\">−2</text><line x1=\"48\" y1=\"120.4\" x2=\"350\" y2=\"120.4\" stroke=\"#E4E3E6\"/><text paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" x=\"41\" y=\"124.4\" text-anchor=\"end\" font-size=\"12\" fill=\"#6B6670\">−1</text><line x1=\"48\" y1=\"77.2\" x2=\"350\" y2=\"77.2\" stroke=\"#E4E3E6\"/><text paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" x=\"41\" y=\"81.2\" text-anchor=\"end\" font-size=\"12\" fill=\"#6B6670\">0</text><line x1=\"48\" y1=\"34.0\" x2=\"350\" y2=\"34.0\" stroke=\"#E4E3E6\"/><text paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" x=\"41\" y=\"38.0\" text-anchor=\"end\" font-size=\"12\" fill=\"#6B6670\">1</text><line x1=\"48\" y1=\"77.2\" x2=\"350\" y2=\"77.2\" stroke=\"#2B2527\" stroke-width=\"1.5\"/><line x1=\"48.0\" y1=\"34\" x2=\"48.0\" y2=\"250\" stroke=\"#2B2527\" stroke-width=\"1.5\"/><text paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" x=\"360\" y=\"81.2\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" fill=\"#2B2527\">x</text><text paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" x=\"48.0\" y=\"22\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" fill=\"#2B2527\">y</text><path d=\"M 48.0 250.0 48.0 34.0\" fill=\"none\" stroke=\"#2D70B3\" stroke-width=\"2\" stroke-dasharray=\"6 5\"/><path d=\"M 48.8 246.6 50.3 200.0 51.8 178.8 53.3 165.2 54.8 155.2 56.3 147.4 57.8 141.0 59.3 135.7 60.8 131.1 62.3 127.2 63.9 123.7 65.4 120.7 66.9 117.9 68.4 115.5 69.9 113.3 71.4 111.2 72.9 109.4 74.4 107.7 75.9 106.2 77.4 104.8 79.0 103.5 80.5 102.3 82.0 101.2 83.5 100.2 85.0 99.2 86.5 98.4 88.0 97.6 89.5 96.8 91.0 96.2 92.5 95.5 94.1 95.0 95.6 94.4 97.1 93.9 98.6 93.5 100.1 93.1 101.6 92.7 103.1 92.4 104.6 92.1 106.1 91.8 107.6 91.6 109.2 91.4 110.7 91.2 112.2 91.0 113.7 90.9 115.2 90.7 116.7 90.6 118.2 90.6 119.7 90.5 121.2 90.5 122.7 90.5 124.3 90.5 125.8 90.5 127.3 90.5 128.8 90.6 130.3 90.6 131.8 90.7 133.3 90.8 134.8 90.9 136.3 91.0 137.8 91.1 139.4 91.3 140.9 91.4 142.4 91.6 143.9 91.8 145.4 92.0 146.9 92.2 148.4 92.4 149.9 92.6 151.4 92.8 152.9 93.1 154.5 93.3 156.0 93.6 157.5 93.8 159.0 94.1 160.5 94.4 162.0 94.7 163.5 95.0 165.0 95.3 166.5 95.6 168.0 95.9 169.6 96.2 171.1 96.6 172.6 96.9 174.1 97.2 175.6 97.6 177.1 98.0 178.6 98.3 180.1 98.7 181.6 99.1 183.1 99.4 184.7 99.8 186.2 100.2 187.7 100.6 189.2 101.0 190.7 101.4 192.2 101.8 193.7 102.2 195.2 102.6 196.7 103.1 198.2 103.5 199.8 103.9 201.3 104.4 202.8 104.8 204.3 105.2 205.8 105.7 207.3 106.2 208.8 106.6 210.3 107.1 211.8 107.5 213.3 108.0 214.9 108.5 216.4 108.9 217.9 109.4 219.4 109.9 220.9 110.4 222.4 110.9 223.9 111.4 225.4 111.9 226.9 112.4 228.4 112.9 230.0 113.4 231.5 113.9 233.0 114.4 234.5 114.9 236.0 115.4 237.5 115.9 239.0 116.5 240.5 117.0 242.0 117.5 243.5 118.0 245.1 118.6 246.6 119.1 248.1 119.6 249.6 120.2 251.1 120.7 252.6 121.3 254.1 121.8 255.6 122.4 257.1 122.9 258.6 123.5 260.2 124.0 261.7 124.6 263.2 125.1 264.7 125.7 266.2 126.3 267.7 126.8 269.2 127.4 270.7 128.0 272.2 128.5 273.7 129.1 275.3 129.7 276.8 130.3 278.3 130.8 279.8 131.4 281.3 132.0 282.8 132.6 284.3 133.2 285.8 133.8 287.3 134.4 288.8 135.0 290.4 135.5 291.9 136.1 293.4 136.7 294.9 137.3 296.4 137.9 297.9 138.5 299.4 139.1 300.9 139.7 302.4 140.4 303.9 141.0 305.5 141.6 307.0 142.2 308.5 142.8 310.0 143.4 311.5 144.0 313.0 144.6 314.5 145.3 316.0 145.9 317.5 146.5 319.0 147.1 320.6 147.8 322.1 148.4 323.6 149.0 325.1 149.6 326.6 150.3 328.1 150.9 329.6 151.5 331.1 152.2 332.6 152.8 334.1 153.4 335.7 154.1 337.2 154.7 338.7 155.3 340.2 156.0 341.7 156.6 343.2 157.3 344.7 157.9 346.2 158.6 347.7 159.2 349.2 159.8 349.7 160.1\" fill=\"none\" stroke=\"#C74440\" stroke-width=\"2.5\"/><circle cx=\"123.5\" cy=\"90.5\" r=\"4\" fill=\"#C74440\"/><text paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" x=\"93.5\" y=\"112.5\" text-anchor=\"start\" font-size=\"13\" fill=\"#C74440\">(2, ln 2 − 1)</text></svg></span></p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Funktionens största värde är \\(\\ln2-1\\approx-0{,}31\\). Därför är \\(f(x)\\) aldrig 0.</p></div></div></div>",
     "familj": "Grafanalys med derivata",
     "formaga": [
@@ -46798,7 +46872,7 @@ window.BANKMATO2 = [
     "poang": "1/2/0",
     "miniräknare": true,
     "geogebra": true,
-    "t": "<p>Funktionen ges av</p><p>\\[f(x)=e^{-x}+0{,}5x.\\]</p><p>a) Bestäm minimipunktens koordinater.<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Bestäm alla lösningar till \\(f(x)=1\\).</p>",
+    "t": "<p>För funktionen \\(f\\) gäller att</p><p>\\[f(x)=e^{-x}+0{,}5x.\\]</p><p>a) Bestäm minimipunktens koordinater.<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Bestäm alla lösningar till \\(f(x)=1\\).</p>",
     "kgInstruktion": "a) Ange x först och y sedan. Svara exakt eller med tre decimaler. b) Avrunda till tre decimaler.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera och sätt derivatan lika med 0</p><div class=\"facit-matte\">\\[f'(x)=-e^{-x}+0{,}5=0\\]</div><div class=\"facit-matte\">\\[e^{-x}=\\frac12\\]</div><div class=\"facit-matte\">\\[x=\\ln2\\approx0{,}693\\]</div></li><li><p class=\"facit-rubrik\">Undersök derivatans tecken</p><p>Derivatan är negativ för \\(x\\lt\\ln2\\) och positiv för \\(x\\gt\\ln2\\), så punkten är en minimipunkt.</p></li><li><p class=\"facit-rubrik\">Bestäm \\(y\\)-koordinaten</p><div class=\"facit-matte\">\\[f(\\ln2)=\\frac12+\\frac{\\ln2}{2}\\approx0{,}847\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka \\((0{,}693;\\ 0{,}847)\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(f(x)=1\\)</p><div class=\"facit-matte\">\\[e^{-x}+0{,}5x=1\\]</div></li><li><p class=\"facit-rubrik\">Bestäm skärningspunkterna med ett digitalt verktyg</p><p>Rita \\(y=f(x)\\) och \\(y=1\\). Graferna skär varandra i \\(x=0\\) och \\(x\\approx1{,}594\\).</p><p><svg style=\"width:100%;max-width:430px\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 270\" role=\"img\" aria-label=\"Grafen och den vågräta linjen i lösningen\"><rect x=\"1\" y=\"1\" width=\"428\" height=\"268\" fill=\"white\"/><path d=\"M50.00 40V210\" stroke=\"#d5dce3\"/><text x=\"50.00\" y=\"233\" text-anchor=\"middle\" fill=\"#172033\" font-size=\"13\">0</text><path d=\"M163.33 40V210\" stroke=\"#d5dce3\"/><text x=\"163.33\" y=\"233\" text-anchor=\"middle\" fill=\"#172033\" font-size=\"13\">1</text><path d=\"M276.67 40V210\" stroke=\"#d5dce3\"/><text x=\"276.67\" y=\"233\" text-anchor=\"middle\" fill=\"#172033\" font-size=\"13\">2</text><path d=\"M390.00 40V210\" stroke=\"#d5dce3\"/><text x=\"390.00\" y=\"233\" text-anchor=\"middle\" fill=\"#172033\" font-size=\"13\">3</text><path d=\"M50 210.00H390\" stroke=\"#d5dce3\"/><text x=\"40\" y=\"214.00\" text-anchor=\"end\" fill=\"#172033\" font-size=\"13\">0</text><path d=\"M50 125.00H390\" stroke=\"#d5dce3\"/><text x=\"40\" y=\"129.00\" text-anchor=\"end\" fill=\"#172033\" font-size=\"13\">1</text><path d=\"M50 40.00H390\" stroke=\"#d5dce3\"/><text x=\"40\" y=\"44.00\" text-anchor=\"end\" fill=\"#172033\" font-size=\"13\">2</text><path d=\"M50 40V210H400\" fill=\"none\" stroke=\"#172033\" stroke-width=\"1.5\"/><polyline points=\"50.00,125.00 50.21,125.08 50.42,125.16 50.64,125.24 50.85,125.32 51.06,125.39 51.27,125.47 51.49,125.55 51.70,125.63 51.91,125.71 52.12,125.78 52.34,125.86 52.55,125.93 52.76,126.01 52.98,126.09 53.19,126.16 53.40,126.24 53.61,126.31 53.83,126.39 54.04,126.46 54.25,126.53 54.46,126.61 54.67,126.68 54.89,126.75 55.10,126.83 55.31,126.90 55.52,126.97 55.74,127.04 55.95,127.12 56.16,127.19 56.38,127.26 56.59,127.33 56.80,127.40 57.01,127.47 57.23,127.54 57.44,127.61 57.65,127.68 57.86,127.75 58.08,127.82 58.29,127.89 58.50,127.95 58.71,128.02 58.92,128.09 59.14,128.16 59.35,128.22 59.56,128.29 59.77,128.36 59.99,128.42 60.20,128.49 60.41,128.56 60.62,128.62 60.84,128.69 61.05,128.75 61.26,128.82 61.48,128.88 61.69,128.95 61.90,129.01 62.11,129.07 62.33,129.14 62.54,129.20 62.75,129.26 62.96,129.33 63.17,129.39 63.39,129.45 63.60,129.51 63.81,129.57 64.03,129.63 64.24,129.70 64.45,129.76 64.66,129.82 64.88,129.88 65.09,129.94 65.30,130.00 65.51,130.06 65.72,130.12 65.94,130.17 66.15,130.23 66.36,130.29 66.58,130.35 66.79,130.41 67.00,130.46 67.21,130.52 67.42,130.58 67.64,130.64 67.85,130.69 68.06,130.75 68.28,130.81 68.49,130.86 68.70,130.92 68.91,130.97 69.12,131.03 69.34,131.08 69.55,131.14 69.76,131.19 69.97,131.24 70.19,131.30 70.40,131.35 70.61,131.41 70.83,131.46 71.04,131.51 71.25,131.56 71.46,131.62 71.67,131.67 71.89,131.72 72.10,131.77 72.31,131.82 72.53,131.87 72.74,131.92 72.95,131.98 73.16,132.03 73.38,132.08 73.59,132.13 73.80,132.18 74.01,132.22 74.22,132.27 74.44,132.32 74.65,132.37 74.86,132.42 75.08,132.47 75.29,132.52 75.50,132.56 75.71,132.61 75.92,132.66 76.14,132.71 76.35,132.75 76.56,132.80 76.78,132.84 76.99,132.89 77.20,132.94 77.41,132.98 77.62,133.03 77.84,133.07 78.05,133.12 78.26,133.16 78.47,133.21 78.69,133.25 78.90,133.29 79.11,133.34 79.33,133.38 79.54,133.43 79.75,133.47 79.96,133.51 80.17,133.55 80.39,133.60 80.60,133.64 80.81,133.68 81.03,133.72 81.24,133.76 81.45,133.80 81.66,133.84 81.88,133.89 82.09,133.93 82.30,133.97 82.51,134.01 82.72,134.05 82.94,134.09 83.15,134.13 83.36,134.16 83.58,134.20 83.79,134.24 84.00,134.28 84.21,134.32 84.43,134.36 84.64,134.39 84.85,134.43 85.06,134.47 85.28,134.51 85.49,134.54 85.70,134.58 85.91,134.62 86.12,134.65 86.34,134.69 86.55,134.73 86.76,134.76 86.97,134.80 87.19,134.83 87.40,134.87 87.61,134.90 87.82,134.94 88.04,134.97 88.25,135.00 88.46,135.04 88.68,135.07 88.89,135.11 89.10,135.14 89.31,135.17 89.53,135.20 89.74,135.24 89.95,135.27 90.16,135.30 90.38,135.33 90.59,135.37 90.80,135.40 91.01,135.43 91.22,135.46 91.44,135.49 91.65,135.52 91.86,135.55 92.08,135.58 92.29,135.61 92.50,135.64 92.71,135.67 92.93,135.70 93.14,135.73 93.35,135.76 93.56,135.79 93.78,135.82 93.99,135.85 94.20,135.88 94.41,135.90 94.62,135.93 94.84,135.96 95.05,135.99 95.26,136.01 95.47,136.04 95.69,136.07 95.90,136.09 96.11,136.12 96.32,136.15 96.54,136.17 96.75,136.20 96.96,136.23 97.18,136.25 97.39,136.28 97.60,136.30 97.81,136.33 98.03,136.35 98.24,136.38 98.45,136.40 98.66,136.42 98.88,136.45 99.09,136.47 99.30,136.50 99.51,136.52 99.72,136.54 99.94,136.56 100.15,136.59 100.36,136.61 100.57,136.63 100.79,136.65 101.00,136.68 101.21,136.70 101.43,136.72 101.64,136.74 101.85,136.76 102.06,136.78 102.28,136.80 102.49,136.83 102.70,136.85 102.91,136.87 103.12,136.89 103.34,136.91 103.55,136.93 103.76,136.95 103.97,136.97 104.19,136.98 104.40,137.00 104.61,137.02 104.82,137.04 105.04,137.06 105.25,137.08 105.46,137.10 105.68,137.11 105.89,137.13 106.10,137.15 106.31,137.17 106.53,137.18 106.74,137.20 106.95,137.22 107.16,137.23 107.38,137.25 107.59,137.27 107.80,137.28 108.01,137.30 108.22,137.31 108.44,137.33 108.65,137.35 108.86,137.36 109.07,137.38 109.29,137.39 109.50,137.41 109.71,137.42 109.93,137.43 110.14,137.45 110.35,137.46 110.56,137.48 110.78,137.49 110.99,137.50 111.20,137.52 111.41,137.53 111.62,137.54 111.84,137.56 112.05,137.57 112.26,137.58 112.47,137.59 112.69,137.60 112.90,137.62 113.11,137.63 113.32,137.64 113.54,137.65 113.75,137.66 113.96,137.67 114.17,137.68 114.39,137.69 114.60,137.71 114.81,137.72 115.02,137.73 115.24,137.74 115.45,137.75 115.66,137.76 115.88,137.76 116.09,137.77 116.30,137.78 116.51,137.79 116.73,137.80 116.94,137.81 117.15,137.82 117.36,137.83 117.58,137.84 117.79,137.84 118.00,137.85 118.21,137.86 118.42,137.87 118.64,137.87 118.85,137.88 119.06,137.89 119.27,137.89 119.49,137.90 119.70,137.91 119.91,137.91 120.12,137.92 120.34,137.93 120.55,137.93 120.76,137.94 120.97,137.94 121.19,137.95 121.40,137.95 121.61,137.96 121.83,137.96 122.04,137.97 122.25,137.97 122.46,137.98 122.67,137.98 122.89,137.99 123.10,137.99 123.31,138.00 123.53,138.00 123.74,138.00 123.95,138.01 124.16,138.01 124.38,138.01 124.59,138.01 124.80,138.02 125.01,138.02 125.22,138.02 125.44,138.02 125.65,138.03 125.86,138.03 126.08,138.03 126.29,138.03 126.50,138.03 126.71,138.04 126.92,138.04 127.14,138.04 127.35,138.04 127.56,138.04 127.78,138.04 127.99,138.04 128.20,138.04 128.41,138.04 128.62,138.04 128.84,138.04 129.05,138.04 129.26,138.04 129.48,138.04 129.69,138.04 129.90,138.04 130.11,138.04 130.32,138.04 130.54,138.03 130.75,138.03 130.96,138.03 131.18,138.03 131.39,138.03 131.60,138.03 131.81,138.02 132.02,138.02 132.24,138.02 132.45,138.02 132.66,138.01 132.88,138.01 133.09,138.01 133.30,138.00 133.51,138.00 133.73,138.00 133.94,137.99 134.15,137.99 134.36,137.99 134.57,137.98 134.79,137.98 135.00,137.97 135.21,137.97 135.43,137.96 135.64,137.96 135.85,137.96 136.06,137.95 136.27,137.94 136.49,137.94 136.70,137.93 136.91,137.93 137.12,137.92 137.34,137.92 137.55,137.91 137.76,137.90 137.98,137.90 138.19,137.89 138.40,137.89 138.61,137.88 138.82,137.87 139.04,137.86 139.25,137.86 139.46,137.85 139.68,137.84 139.89,137.84 140.10,137.83 140.31,137.82 140.52,137.81 140.74,137.80 140.95,137.80 141.16,137.79 141.38,137.78 141.59,137.77 141.80,137.76 142.01,137.75 142.23,137.74 142.44,137.74 142.65,137.73 142.86,137.72 143.07,137.71 143.29,137.70 143.50,137.69 143.71,137.68 143.93,137.67 144.14,137.66 144.35,137.65 144.56,137.64 144.77,137.63 144.99,137.62 145.20,137.60 145.41,137.59 145.62,137.58 145.84,137.57 146.05,137.56 146.26,137.55 146.48,137.54 146.69,137.53 146.90,137.51 147.11,137.50 147.32,137.49 147.54,137.48 147.75,137.46 147.96,137.45 148.18,137.44 148.39,137.43 148.60,137.41 148.81,137.40 149.02,137.39 149.24,137.37 149.45,137.36 149.66,137.35 149.88,137.33 150.09,137.32 150.30,137.31 150.51,137.29 150.73,137.28 150.94,137.26 151.15,137.25 151.36,137.24 151.57,137.22 151.79,137.21 152.00,137.19 152.21,137.18 152.43,137.16 152.64,137.15 152.85,137.13 153.06,137.12 153.27,137.10 153.49,137.08 153.70,137.07 153.91,137.05 154.12,137.04 154.34,137.02 154.55,137.00 154.76,136.99 154.98,136.97 155.19,136.95 155.40,136.94 155.61,136.92 155.82,136.90 156.04,136.89 156.25,136.87 156.46,136.85 156.68,136.83 156.89,136.82 157.10,136.80 157.31,136.78 157.52,136.76 157.74,136.75 157.95,136.73 158.16,136.71 158.38,136.69 158.59,136.67 158.80,136.65 159.01,136.64 159.23,136.62 159.44,136.60 159.65,136.58 159.86,136.56 160.07,136.54 160.29,136.52 160.50,136.50 160.71,136.48 160.93,136.46 161.14,136.44 161.35,136.42 161.56,136.40 161.77,136.38 161.99,136.36 162.20,136.34 162.41,136.32 162.62,136.30 162.84,136.28 163.05,136.26 163.26,136.24 163.48,136.22 163.69,136.20 163.90,136.17 164.11,136.15 164.32,136.13 164.54,136.11 164.75,136.09 164.96,136.07 165.18,136.04 165.39,136.02 165.60,136.00 165.81,135.98 166.02,135.95 166.24,135.93 166.45,135.91 166.66,135.89 166.88,135.86 167.09,135.84 167.30,135.82 167.51,135.80 167.73,135.77 167.94,135.75 168.15,135.73 168.36,135.70 168.57,135.68 168.79,135.65 169.00,135.63 169.21,135.61 169.43,135.58 169.64,135.56 169.85,135.53 170.06,135.51 170.27,135.48 170.49,135.46 170.70,135.44 170.91,135.41 171.12,135.39 171.34,135.36 171.55,135.34 171.76,135.31 171.97,135.29 172.19,135.26 172.40,135.23 172.61,135.21 172.82,135.18 173.04,135.16 173.25,135.13 173.46,135.11 173.68,135.08 173.89,135.05 174.10,135.03 174.31,135.00 174.52,134.97 174.74,134.95 174.95,134.92 175.16,134.89 175.38,134.87 175.59,134.84 175.80,134.81 176.01,134.79 176.23,134.76 176.44,134.73 176.65,134.70 176.86,134.68 177.07,134.65 177.29,134.62 177.50,134.59 177.71,134.56 177.93,134.54 178.14,134.51 178.35,134.48 178.56,134.45 178.78,134.42 178.99,134.39 179.20,134.37 179.41,134.34 179.62,134.31 179.84,134.28 180.05,134.25 180.26,134.22 180.47,134.19 180.69,134.16 180.90,134.13 181.11,134.10 181.32,134.07 181.54,134.04 181.75,134.01 181.96,133.98 182.17,133.95 182.39,133.92 182.60,133.89 182.81,133.86 183.03,133.83 183.24,133.80 183.45,133.77 183.66,133.74 183.87,133.71 184.09,133.68 184.30,133.65 184.51,133.62 184.72,133.59 184.94,133.56 185.15,133.52 185.36,133.49 185.58,133.46 185.79,133.43 186.00,133.40 186.21,133.37 186.43,133.33 186.64,133.30 186.85,133.27 187.06,133.24 187.28,133.21 187.49,133.17 187.70,133.14 187.91,133.11 188.12,133.08 188.34,133.04 188.55,133.01 188.76,132.98 188.97,132.95 189.19,132.91 189.40,132.88 189.61,132.85 189.82,132.81 190.04,132.78 190.25,132.75 190.46,132.71 190.67,132.68 190.89,132.65 191.10,132.61 191.31,132.58 191.53,132.54 191.74,132.51 191.95,132.48 192.16,132.44 192.38,132.41 192.59,132.37 192.80,132.34 193.01,132.30 193.22,132.27 193.44,132.24 193.65,132.20 193.86,132.17 194.08,132.13 194.29,132.10 194.50,132.06 194.71,132.03 194.93,131.99 195.14,131.96 195.35,131.92 195.56,131.88 195.78,131.85 195.99,131.81 196.20,131.78 196.41,131.74 196.62,131.71 196.84,131.67 197.05,131.63 197.26,131.60 197.47,131.56 197.69,131.52 197.90,131.49 198.11,131.45 198.33,131.41 198.54,131.38 198.75,131.34 198.96,131.30 199.17,131.27 199.39,131.23 199.60,131.19 199.81,131.16 200.03,131.12 200.24,131.08 200.45,131.04 200.66,131.01 200.88,130.97 201.09,130.93 201.30,130.89 201.51,130.86 201.72,130.82 201.94,130.78 202.15,130.74 202.36,130.70 202.57,130.67 202.79,130.63 203.00,130.59 203.21,130.55 203.42,130.51 203.64,130.47 203.85,130.44 204.06,130.40 204.28,130.36 204.49,130.32 204.70,130.28 204.91,130.24 205.12,130.20 205.34,130.16 205.55,130.12 205.76,130.08 205.97,130.04 206.19,130.01 206.40,129.97 206.61,129.93 206.83,129.89 207.04,129.85 207.25,129.81 207.46,129.77 207.68,129.73 207.89,129.69 208.10,129.65 208.31,129.61 208.53,129.57 208.74,129.53 208.95,129.49 209.16,129.44 209.38,129.40 209.59,129.36 209.80,129.32 210.01,129.28 210.22,129.24 210.44,129.20 210.65,129.16 210.86,129.12 211.07,129.08 211.29,129.04 211.50,128.99 211.71,128.95 211.92,128.91 212.14,128.87 212.35,128.83 212.56,128.79 212.78,128.74 212.99,128.70 213.20,128.66 213.41,128.62 213.63,128.58 213.84,128.54 214.05,128.49 214.26,128.45 214.47,128.41 214.69,128.37 214.90,128.32 215.11,128.28 215.33,128.24 215.54,128.20 215.75,128.15 215.96,128.11 216.18,128.07 216.39,128.02 216.60,127.98 216.81,127.94 217.03,127.90 217.24,127.85 217.45,127.81 217.66,127.77 217.88,127.72 218.09,127.68 218.30,127.63 218.51,127.59 218.72,127.55 218.94,127.50 219.15,127.46 219.36,127.42 219.58,127.37 219.79,127.33 220.00,127.28 220.21,127.24 220.42,127.20 220.64,127.15 220.85,127.11 221.06,127.06 221.28,127.02 221.49,126.97 221.70,126.93 221.91,126.88 222.12,126.84 222.34,126.79 222.55,126.75 222.76,126.70 222.98,126.66 223.19,126.61 223.40,126.57 223.61,126.52 223.83,126.48 224.04,126.43 224.25,126.39 224.46,126.34 224.67,126.30 224.89,126.25 225.10,126.21 225.31,126.16 225.53,126.11 225.74,126.07 225.95,126.02 226.16,125.98 226.38,125.93 226.59,125.88 226.80,125.84 227.01,125.79 227.22,125.75 227.44,125.70 227.65,125.65 227.86,125.61 228.08,125.56 228.29,125.51 228.50,125.47 228.71,125.42 228.92,125.37 229.14,125.33 229.35,125.28 229.56,125.23 229.77,125.19 229.99,125.14 230.20,125.09 230.41,125.04 230.62,125.00 230.84,124.95 231.05,124.90 231.26,124.85 231.48,124.81 231.69,124.76 231.90,124.71 232.11,124.66 232.33,124.62 232.54,124.57 232.75,124.52 232.96,124.47 233.17,124.42 233.39,124.38 233.60,124.33 233.81,124.28 234.03,124.23 234.24,124.18 234.45,124.14 234.66,124.09 234.88,124.04 235.09,123.99 235.30,123.94 235.51,123.89 235.72,123.84 235.94,123.80 236.15,123.75 236.36,123.70 236.58,123.65 236.79,123.60 237.00,123.55 237.21,123.50 237.42,123.45 237.64,123.40 237.85,123.35 238.06,123.30 238.27,123.26 238.49,123.21 238.70,123.16 238.91,123.11 239.12,123.06 239.34,123.01 239.55,122.96 239.76,122.91 239.97,122.86 240.19,122.81 240.40,122.76 240.61,122.71 240.83,122.66 241.04,122.61 241.25,122.56 241.46,122.51 241.67,122.46 241.89,122.41 242.10,122.36 242.31,122.31 242.53,122.26 242.74,122.21 242.95,122.15 243.16,122.10 243.38,122.05 243.59,122.00 243.80,121.95 244.01,121.90 244.23,121.85 244.44,121.80 244.65,121.75 244.86,121.70 245.08,121.65 245.29,121.59 245.50,121.54 245.71,121.49 245.92,121.44 246.14,121.39 246.35,121.34 246.56,121.29 246.78,121.23 246.99,121.18 247.20,121.13 247.41,121.08 247.62,121.03 247.84,120.98 248.05,120.92 248.26,120.87 248.47,120.82 248.69,120.77 248.90,120.72 249.11,120.66 249.33,120.61 249.54,120.56 249.75,120.51 249.96,120.45 250.17,120.40 250.39,120.35 250.60,120.30 250.81,120.24 251.02,120.19 251.24,120.14 251.45,120.09 251.66,120.03 251.88,119.98 252.09,119.93 252.30,119.87 252.51,119.82 252.73,119.77 252.94,119.72 253.15,119.66 253.36,119.61 253.58,119.56 253.79,119.50 254.00,119.45 254.21,119.40 254.42,119.34 254.64,119.29 254.85,119.24 255.06,119.18 255.28,119.13 255.49,119.07 255.70,119.02 255.91,118.97 256.12,118.91 256.34,118.86 256.55,118.81 256.76,118.75 256.98,118.70 257.19,118.64 257.40,118.59 257.61,118.54 257.83,118.48 258.04,118.43 258.25,118.37 258.46,118.32 258.67,118.26 258.89,118.21 259.10,118.16 259.31,118.10 259.52,118.05 259.74,117.99 259.95,117.94 260.16,117.88 260.38,117.83 260.59,117.77 260.80,117.72 261.01,117.66 261.23,117.61 261.44,117.55 261.65,117.50 261.86,117.44 262.08,117.39 262.29,117.33 262.50,117.28 262.71,117.22 262.92,117.17 263.14,117.11 263.35,117.06 263.56,117.00 263.77,116.95 263.99,116.89 264.20,116.83 264.41,116.78 264.62,116.72 264.84,116.67 265.05,116.61 265.26,116.56 265.48,116.50 265.69,116.44 265.90,116.39 266.11,116.33 266.33,116.28 266.54,116.22 266.75,116.16 266.96,116.11 267.17,116.05 267.39,115.99 267.60,115.94 267.81,115.88 268.02,115.83 268.24,115.77 268.45,115.71 268.66,115.66 268.88,115.60 269.09,115.54 269.30,115.49 269.51,115.43 269.73,115.37 269.94,115.32 270.15,115.26 270.36,115.20 270.58,115.15 270.79,115.09 271.00,115.03 271.21,114.97 271.42,114.92 271.64,114.86 271.85,114.80 272.06,114.75 272.27,114.69 272.49,114.63 272.70,114.57 272.91,114.52 273.12,114.46 273.34,114.40 273.55,114.34 273.76,114.29 273.98,114.23 274.19,114.17 274.40,114.11 274.61,114.06 274.83,114.00 275.04,113.94 275.25,113.88 275.46,113.83 275.67,113.77 275.89,113.71 276.10,113.65 276.31,113.59 276.52,113.54 276.74,113.48 276.95,113.42 277.16,113.36 277.38,113.30 277.59,113.24 277.80,113.19 278.01,113.13 278.23,113.07 278.44,113.01 278.65,112.95 278.86,112.89 279.08,112.84 279.29,112.78 279.50,112.72 279.71,112.66 279.92,112.60 280.14,112.54 280.35,112.48 280.56,112.42 280.77,112.37 280.99,112.31 281.20,112.25 281.41,112.19 281.62,112.13 281.84,112.07 282.05,112.01 282.26,111.95 282.48,111.89 282.69,111.83 282.90,111.77 283.11,111.72 283.32,111.66 283.54,111.60 283.75,111.54 283.96,111.48 284.18,111.42 284.39,111.36 284.60,111.30 284.81,111.24 285.02,111.18 285.24,111.12 285.45,111.06 285.66,111.00 285.88,110.94 286.09,110.88 286.30,110.82 286.51,110.76 286.73,110.70 286.94,110.64 287.15,110.58 287.36,110.52 287.58,110.46 287.79,110.40 288.00,110.34 288.21,110.28 288.42,110.22 288.64,110.16 288.85,110.10 289.06,110.04 289.27,109.98 289.49,109.92 289.70,109.86 289.91,109.80 290.12,109.74 290.34,109.68 290.55,109.62 290.76,109.56 290.98,109.50 291.19,109.43 291.40,109.37 291.61,109.31 291.83,109.25 292.04,109.19 292.25,109.13 292.46,109.07 292.67,109.01 292.89,108.95 293.10,108.89 293.31,108.83 293.52,108.76 293.74,108.70 293.95,108.64 294.16,108.58 294.38,108.52 294.59,108.46 294.80,108.40 295.01,108.34 295.23,108.27 295.44,108.21 295.65,108.15 295.86,108.09 296.08,108.03 296.29,107.97 296.50,107.91 296.71,107.84 296.92,107.78 297.14,107.72 297.35,107.66 297.56,107.60 297.77,107.54 297.99,107.47 298.20,107.41 298.41,107.35 298.62,107.29 298.84,107.23 299.05,107.16 299.26,107.10 299.48,107.04 299.69,106.98 299.90,106.92 300.11,106.85 300.33,106.79 300.54,106.73 300.75,106.67 300.96,106.61 301.17,106.54 301.39,106.48 301.60,106.42 301.81,106.36 302.02,106.29 302.24,106.23 302.45,106.17 302.66,106.11 302.88,106.04 303.09,105.98 303.30,105.92 303.51,105.86 303.73,105.79 303.94,105.73 304.15,105.67 304.36,105.60 304.57,105.54 304.79,105.48 305.00,105.42 305.21,105.35 305.43,105.29 305.64,105.23 305.85,105.16 306.06,105.10 306.28,105.04 306.49,104.98 306.70,104.91 306.91,104.85 307.12,104.79 307.34,104.72 307.55,104.66 307.76,104.60 307.98,104.53 308.19,104.47 308.40,104.41 308.61,104.34 308.82,104.28 309.04,104.22 309.25,104.15 309.46,104.09 309.68,104.02 309.89,103.96 310.10,103.90 310.31,103.83 310.53,103.77 310.74,103.71 310.95,103.64 311.16,103.58 311.38,103.52 311.59,103.45 311.80,103.39 312.01,103.32 312.23,103.26 312.44,103.20 312.65,103.13 312.86,103.07 313.07,103.00 313.29,102.94 313.50,102.88 313.71,102.81 313.93,102.75 314.14,102.68 314.35,102.62 314.56,102.56 314.78,102.49 314.99,102.43 315.20,102.36 315.41,102.30 315.62,102.23 315.84,102.17 316.05,102.10 316.26,102.04 316.47,101.98 316.69,101.91 316.90,101.85 317.11,101.78 317.32,101.72 317.54,101.65 317.75,101.59 317.96,101.52 318.18,101.46 318.39,101.39 318.60,101.33 318.81,101.26 319.02,101.20 319.24,101.13 319.45,101.07 319.66,101.00 319.88,100.94 320.09,100.87 320.30,100.81 320.51,100.74 320.72,100.68 320.94,100.61 321.15,100.55 321.36,100.48 321.57,100.42 321.79,100.35 322.00,100.29 322.21,100.22 322.43,100.16 322.64,100.09 322.85,100.03 323.06,99.96 323.27,99.90 323.49,99.83 323.70,99.77 323.91,99.70 324.13,99.64 324.34,99.57 324.55,99.50 324.76,99.44 324.97,99.37 325.19,99.31 325.40,99.24 325.61,99.18 325.82,99.11 326.04,99.04 326.25,98.98 326.46,98.91 326.68,98.85 326.89,98.78 327.10,98.72 327.31,98.65 327.53,98.58 327.74,98.52 327.95,98.45 328.16,98.39 328.37,98.32 328.59,98.25 328.80,98.19 329.01,98.12 329.23,98.06 329.44,97.99 329.65,97.92 329.86,97.86 330.07,97.79 330.29,97.72 330.50,97.66 330.71,97.59 330.93,97.53 331.14,97.46 331.35,97.39 331.56,97.33 331.78,97.26 331.99,97.19 332.20,97.13 332.41,97.06 332.62,96.99 332.84,96.93 333.05,96.86 333.26,96.79 333.48,96.73 333.69,96.66 333.90,96.60 334.11,96.53 334.32,96.46 334.54,96.39 334.75,96.33 334.96,96.26 335.18,96.19 335.39,96.13 335.60,96.06 335.81,95.99 336.03,95.93 336.24,95.86 336.45,95.79 336.66,95.73 336.88,95.66 337.09,95.59 337.30,95.53 337.51,95.46 337.72,95.39 337.94,95.32 338.15,95.26 338.36,95.19 338.57,95.12 338.79,95.06 339.00,94.99 339.21,94.92 339.43,94.85 339.64,94.79 339.85,94.72 340.06,94.65 340.27,94.58 340.49,94.52 340.70,94.45 340.91,94.38 341.12,94.31 341.34,94.25 341.55,94.18 341.76,94.11 341.97,94.04 342.19,93.98 342.40,93.91 342.61,93.84 342.82,93.77 343.04,93.71 343.25,93.64 343.46,93.57 343.68,93.50 343.89,93.44 344.10,93.37 344.31,93.30 344.52,93.23 344.74,93.16 344.95,93.10 345.16,93.03 345.38,92.96 345.59,92.89 345.80,92.82 346.01,92.76 346.22,92.69 346.44,92.62 346.65,92.55 346.86,92.48 347.07,92.42 347.29,92.35 347.50,92.28 347.71,92.21 347.93,92.14 348.14,92.08 348.35,92.01 348.56,91.94 348.78,91.87 348.99,91.80 349.20,91.73 349.41,91.67 349.62,91.60 349.84,91.53 350.05,91.46 350.26,91.39 350.48,91.32 350.69,91.26 350.90,91.19 351.11,91.12 351.32,91.05 351.54,90.98 351.75,90.91 351.96,90.84 352.18,90.78 352.39,90.71 352.60,90.64 352.81,90.57 353.03,90.50 353.24,90.43 353.45,90.36 353.66,90.30 353.88,90.23 354.09,90.16 354.30,90.09 354.51,90.02 354.73,89.95 354.94,89.88 355.15,89.81 355.36,89.74 355.57,89.68 355.79,89.61 356.00,89.54 356.21,89.47 356.43,89.40 356.64,89.33 356.85,89.26 357.06,89.19 357.28,89.12 357.49,89.05 357.70,88.99 357.91,88.92 358.12,88.85 358.34,88.78 358.55,88.71 358.76,88.64 358.97,88.57 359.19,88.50 359.40,88.43 359.61,88.36 359.82,88.29 360.04,88.22 360.25,88.15 360.46,88.08 360.68,88.02 360.89,87.95 361.10,87.88 361.31,87.81 361.52,87.74 361.74,87.67 361.95,87.60 362.16,87.53 362.38,87.46 362.59,87.39 362.80,87.32 363.01,87.25 363.22,87.18 363.44,87.11 363.65,87.04 363.86,86.97 364.07,86.90 364.29,86.83 364.50,86.76 364.71,86.69 364.93,86.62 365.14,86.55 365.35,86.48 365.56,86.41 365.77,86.34 365.99,86.27 366.20,86.20 366.41,86.13 366.63,86.06 366.84,85.99 367.05,85.92 367.26,85.85 367.47,85.78 367.69,85.71 367.90,85.64 368.11,85.57 368.32,85.50 368.54,85.43 368.75,85.36 368.96,85.29 369.18,85.22 369.39,85.15 369.60,85.08 369.81,85.01 370.03,84.94 370.24,84.87 370.45,84.80 370.66,84.73 370.87,84.66 371.09,84.59 371.30,84.52 371.51,84.45 371.73,84.38 371.94,84.31 372.15,84.24 372.36,84.17 372.57,84.10 372.79,84.03 373.00,83.96 373.21,83.89 373.43,83.82 373.64,83.75 373.85,83.68 374.06,83.61 374.28,83.54 374.49,83.46 374.70,83.39 374.91,83.32 375.12,83.25 375.34,83.18 375.55,83.11 375.76,83.04 375.98,82.97 376.19,82.90 376.40,82.83 376.61,82.76 376.82,82.69 377.04,82.62 377.25,82.55 377.46,82.47 377.68,82.40 377.89,82.33 378.10,82.26 378.31,82.19 378.53,82.12 378.74,82.05 378.95,81.98 379.16,81.91 379.38,81.84 379.59,81.77 379.80,81.69 380.01,81.62 380.22,81.55 380.44,81.48 380.65,81.41 380.86,81.34 381.07,81.27 381.29,81.20 381.50,81.13 381.71,81.05 381.93,80.98 382.14,80.91 382.35,80.84 382.56,80.77 382.77,80.70 382.99,80.63 383.20,80.56 383.41,80.49 383.62,80.41 383.84,80.34 384.05,80.27 384.26,80.20 384.47,80.13 384.69,80.06 384.90,79.99 385.11,79.91 385.32,79.84 385.54,79.77 385.75,79.70 385.96,79.63 386.18,79.56 386.39,79.49 386.60,79.41 386.81,79.34 387.02,79.27 387.24,79.20 387.45,79.13 387.66,79.06 387.88,78.98 388.09,78.91 388.30,78.84 388.51,78.77 388.72,78.70 388.94,78.63 389.15,78.55 389.36,78.48 389.57,78.41 389.79,78.34 390.00,78.27\" fill=\"none\" stroke=\"#246b91\" stroke-width=\"2\"/><path d=\"M50 125.00H390\" stroke=\"#b45309\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><text x=\"400\" y=\"233\" fill=\"#172033\" font-size=\"14\">x</text><text x=\"30\" y=\"25\" fill=\"#172033\" font-size=\"14\">y</text><text x=\"215\" y=\"258\" text-anchor=\"middle\" fill=\"#172033\" font-size=\"13\">Blå: f(x). Streckad: y = 1.</text></svg></p></li><li><p class=\"facit-rubrik\">Kontrollera den exakta lösningen</p><div class=\"facit-matte\">\\[f(0)=e^0+0=1\\]</div><p>Funktionen avtar fram till minimipunkten och växer sedan, så det finns inga fler lösningar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=0\\) och \\(x\\approx1{,}594\\).</p></div></div></div>",
     "familj": "Grafanalys av specialfunktioner",
@@ -46847,7 +46921,8 @@ window.BANKMATO2 = [
       ]
     ],
     "spelDelning": "deluppgifter",
-    "spelDelar": [{
+    "spelDelar": [
+      {
         "etikett": "a",
         "fraga": "<p>Bestäm minimipunktens koordinater.</p>",
         "kgInstruktion": "Ange x först och y sedan. Svara exakt eller med tre decimaler.",
@@ -46874,10 +46949,11 @@ window.BANKMATO2 = [
         "arbetsinsats": 1,
         "svarsstruktur": "mängd",
         "ledtrad": "<p>Vilken linje kan du rita tillsammans med grafen? Hur många skärningar ser du?</p>"
-      }],
+      }
+    ],
     "familjNyckel": "olika_grafer__grafanalys_av_specialfunktioner",
     "ledtrad": "<p>Var är derivatan 0? I b) kan du rita grafen och en vågrät linje i ett digitalt verktyg.</p>",
-    "spelIntro": "<p>Funktionen ges av</p><p>\\[f(x)=e^{-x}+0{,}5x.\\]</p>",
+    "spelIntro": "<p>För funktionen \\(f\\) gäller att</p><p>\\[f(x)=e^{-x}+0{,}5x.\\]</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -47177,7 +47253,7 @@ window.BANKMATO2 = [
     "poang": "2/0/0",
     "miniräknare": true,
     "geogebra": true,
-    "t": "<p>Funktionen \\(f\\) ges av</p><p>\\[f(x)=\\frac{2x^2-3}{x-2}.\\]</p><span class=\"fig\"><svg preserveAspectRatio=\"xMidYMid meet\" width=\"480\" height=\"290\" viewBox=\"0 0 480 290\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Graf till rationell funktion\"><rect x=\"1\" y=\"1\" width=\"478\" height=\"288\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><line x1=\"87.9\" y1=\"25\" x2=\"87.9\" y2=\"250\" stroke=\"#E8ECEF\"/><text x=\"87.9\" y=\"268\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15.75\">−4</text><line x1=\"153.8\" y1=\"25\" x2=\"153.8\" y2=\"250\" stroke=\"#E8ECEF\"/><text x=\"153.8\" y=\"268\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15.75\">−2</text><line x1=\"219.6\" y1=\"25\" x2=\"219.6\" y2=\"250\" stroke=\"#E8ECEF\"/><text x=\"219.6\" y=\"268\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15.75\">0</text><line x1=\"285.4\" y1=\"25\" x2=\"285.4\" y2=\"250\" stroke=\"#E8ECEF\"/><text x=\"285.4\" y=\"268\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15.75\">2</text><line x1=\"351.2\" y1=\"25\" x2=\"351.2\" y2=\"250\" stroke=\"#E8ECEF\"/><text x=\"351.2\" y=\"268\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15.75\">4</text><line x1=\"417.1\" y1=\"25\" x2=\"417.1\" y2=\"250\" stroke=\"#E8ECEF\"/><text x=\"417.1\" y=\"268\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15.75\">6</text><line x1=\"55\" y1=\"250.0\" x2=\"450\" y2=\"250.0\" stroke=\"#E8ECEF\"/><text x=\"47\" y=\"254.0\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15.75\">−20</text><line x1=\"55\" y1=\"200.0\" x2=\"450\" y2=\"200.0\" stroke=\"#E8ECEF\"/><text x=\"47\" y=\"204.0\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15.75\">−10</text><line x1=\"55\" y1=\"150.0\" x2=\"450\" y2=\"150.0\" stroke=\"#E8ECEF\"/><text x=\"47\" y=\"154.0\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15.75\">0</text><line x1=\"55\" y1=\"100.0\" x2=\"450\" y2=\"100.0\" stroke=\"#E8ECEF\"/><text x=\"47\" y=\"104.0\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15.75\">10</text><line x1=\"55\" y1=\"50.0\" x2=\"450\" y2=\"50.0\" stroke=\"#E8ECEF\"/><text x=\"47\" y=\"54.0\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15.75\">20</text><line x1=\"55\" y1=\"150.0\" x2=\"450\" y2=\"150.0\" stroke=\"#2B2527\" stroke-width=\"1.6\"/><line x1=\"219.6\" y1=\"25\" x2=\"219.6\" y2=\"250\" stroke=\"#2B2527\" stroke-width=\"1.6\"/><line x1=\"285.4\" y1=\"25\" x2=\"285.4\" y2=\"250\" stroke=\"#268FA3\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/><line x1=\"55.0\" y1=\"180.0\" x2=\"450.0\" y2=\"60.0\" stroke=\"#268FA3\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/><polyline points=\"55.0,183.6 56.0,183.3 56.9,183.0 57.9,182.7 58.8,182.5 59.8,182.2 60.7,181.9 61.7,181.6 62.6,181.4 63.6,181.1 64.6,180.8 65.5,180.5 66.5,180.3 67.4,180.0 68.4,179.7 69.3,179.5 70.3,179.2 71.2,178.9 72.2,178.6 73.2,178.4 74.1,178.1 75.1,177.8 76.0,177.5 77.0,177.3 77.9,177.0 78.9,176.7 79.9,176.5 80.8,176.2 81.8,175.9 82.7,175.6 83.7,175.4 84.6,175.1 85.6,174.8 86.5,174.6 87.5,174.3 88.5,174.0 89.4,173.7 90.4,173.5 91.3,173.2 92.3,172.9 93.2,172.7 94.2,172.4 95.1,172.1 96.1,171.9 97.1,171.6 98.0,171.3 99.0,171.1 99.9,170.8 100.9,170.5 101.8,170.3 102.8,170.0 103.7,169.7 104.7,169.5 105.7,169.2 106.6,168.9 107.6,168.7 108.5,168.4 109.5,168.1 110.4,167.9 111.4,167.6 112.3,167.3 113.3,167.1 114.3,166.8 115.2,166.5 116.2,166.3 117.1,166.0 118.1,165.8 119.0,165.5 120.0,165.2 121.0,165.0 121.9,164.7 122.9,164.4 123.8,164.2 124.8,163.9 125.7,163.7 126.7,163.4 127.6,163.1 128.6,162.9 129.6,162.6 130.5,162.4 131.5,162.1 132.4,161.9 133.4,161.6 134.3,161.3 135.3,161.1 136.2,160.8 137.2,160.6 138.2,160.3 139.1,160.1 140.1,159.8 141.0,159.6 142.0,159.3 142.9,159.1 143.9,158.8 144.8,158.6 145.8,158.3 146.8,158.1 147.7,157.8 148.7,157.6 149.6,157.3 150.6,157.1 151.5,156.8 152.5,156.6 153.4,156.3 154.4,156.1 155.4,155.8 156.3,155.6 157.3,155.4 158.2,155.1 159.2,154.9 160.1,154.6 161.1,154.4 162.1,154.1 163.0,153.9 164.0,153.7 164.9,153.4 165.9,153.2 166.8,153.0 167.8,152.7 168.7,152.5 169.7,152.3 170.7,152.0 171.6,151.8 172.6,151.6 173.5,151.3 174.5,151.1 175.4,150.9 176.4,150.7 177.3,150.4 178.3,150.2 179.3,150.0 180.2,149.8 181.2,149.6 182.1,149.3 183.1,149.1 184.0,148.9 185.0,148.7 185.9,148.5 186.9,148.3 187.9,148.1 188.8,147.9 189.8,147.7 190.7,147.5 191.7,147.3 192.6,147.1 193.6,146.9 194.6,146.7 195.5,146.5 196.5,146.3 197.4,146.1 198.4,145.9 199.3,145.7 200.3,145.5 201.2,145.3 202.2,145.2 203.2,145.0 204.1,144.8 205.1,144.7 206.0,144.5 207.0,144.3 207.9,144.2 208.9,144.0 209.8,143.8 210.8,143.7 211.8,143.5 212.7,143.4 213.7,143.3 214.6,143.1 215.6,143.0 216.5,142.9 217.5,142.8 218.4,142.6 219.4,142.5 220.4,142.4 221.3,142.3 222.3,142.2 223.2,142.1 224.2,142.0 225.1,142.0 226.1,141.9 227.0,141.8 228.0,141.8 229.0,141.7 229.9,141.7 230.9,141.7 231.8,141.6 232.8,141.6 233.7,141.6 234.7,141.6 235.7,141.7 236.6,141.7 237.6,141.7 238.5,141.8 239.5,141.9 240.4,142.0 241.4,142.1 242.3,142.2 243.3,142.3 244.3,142.5 245.2,142.7 246.2,142.9 247.1,143.1 248.1,143.4 249.0,143.7 250.0,144.0 250.9,144.3 251.9,144.7 252.9,145.2 253.8,145.6 254.8,146.2 255.7,146.7 256.7,147.4 257.6,148.1 258.6,148.8 259.5,149.7 260.5,150.6 261.5,151.6 262.4,152.8 263.4,154.0 264.3,155.4 265.3,157.0 266.2,158.7 267.2,160.7 268.1,162.9 269.1,165.4 270.1,168.3 271.0,171.5 272.0,175.3 272.9,179.7 273.9,184.9 274.8,191.0 275.8,198.5 276.8,207.6 277.7,219.1 278.7,233.9\" fill=\"none\" stroke=\"#B43123\" stroke-width=\"2.3\"/><polyline points=\"295.6,25.8 296.2,30.7 296.9,34.9 297.6,38.7 298.3,42.1 299.0,45.1 299.6,47.8 300.3,50.3 301.0,52.5 301.7,54.5 302.4,56.3 303.0,58.0 303.7,59.5 304.4,60.9 305.1,62.2 305.8,63.4 306.4,64.5 307.1,65.5 307.8,66.4 308.5,67.3 309.2,68.1 309.8,68.9 310.5,69.6 311.2,70.3 311.9,70.9 312.6,71.4 313.2,72.0 313.9,72.5 314.6,72.9 315.3,73.4 316.0,73.8 316.6,74.2 317.3,74.5 318.0,74.8 318.7,75.2 319.4,75.4 320.0,75.7 320.7,76.0 321.4,76.2 322.1,76.4 322.8,76.6 323.5,76.8 324.1,77.0 324.8,77.1 325.5,77.3 326.2,77.4 326.9,77.6 327.5,77.7 328.2,77.8 328.9,77.9 329.6,77.9 330.3,78.0 330.9,78.1 331.6,78.2 332.3,78.2 333.0,78.2 333.7,78.3 334.3,78.3 335.0,78.3 335.7,78.4 336.4,78.4 337.1,78.4 337.7,78.4 338.4,78.4 339.1,78.4 339.8,78.3 340.5,78.3 341.1,78.3 341.8,78.3 342.5,78.2 343.2,78.2 343.9,78.2 344.5,78.1 345.2,78.1 345.9,78.0 346.6,78.0 347.3,77.9 347.9,77.8 348.6,77.8 349.3,77.7 350.0,77.6 350.7,77.6 351.3,77.5 352.0,77.4 352.7,77.3 353.4,77.2 354.1,77.2 354.7,77.1 355.4,77.0 356.1,76.9 356.8,76.8 357.5,76.7 358.2,76.6 358.8,76.5 359.5,76.4 360.2,76.3 360.9,76.2 361.6,76.1 362.2,76.0 362.9,75.8 363.6,75.7 364.3,75.6 365.0,75.5 365.6,75.4 366.3,75.3 367.0,75.1 367.7,75.0 368.4,74.9 369.0,74.8 369.7,74.6 370.4,74.5 371.1,74.4 371.8,74.2 372.4,74.1 373.1,74.0 373.8,73.8 374.5,73.7 375.2,73.6 375.8,73.4 376.5,73.3 377.2,73.2 377.9,73.0 378.6,72.9 379.2,72.7 379.9,72.6 380.6,72.4 381.3,72.3 382.0,72.1 382.6,72.0 383.3,71.9 384.0,71.7 384.7,71.6 385.4,71.4 386.0,71.3 386.7,71.1 387.4,70.9 388.1,70.8 388.8,70.6 389.4,70.5 390.1,70.3 390.8,70.2 391.5,70.0 392.2,69.9 392.8,69.7 393.5,69.5 394.2,69.4 394.9,69.2 395.6,69.1 396.3,68.9 396.9,68.7 397.6,68.6 398.3,68.4 399.0,68.3 399.7,68.1 400.3,67.9 401.0,67.8 401.7,67.6 402.4,67.4 403.1,67.3 403.7,67.1 404.4,66.9 405.1,66.8 405.8,66.6 406.5,66.4 407.1,66.3 407.8,66.1 408.5,65.9 409.2,65.8 409.9,65.6 410.5,65.4 411.2,65.2 411.9,65.1 412.6,64.9 413.3,64.7 413.9,64.6 414.6,64.4 415.3,64.2 416.0,64.0 416.7,63.9 417.3,63.7 418.0,63.5 418.7,63.3 419.4,63.2 420.1,63.0 420.7,62.8 421.4,62.6 422.1,62.5 422.8,62.3 423.5,62.1 424.1,61.9 424.8,61.7 425.5,61.6 426.2,61.4 426.9,61.2 427.5,61.0 428.2,60.9 428.9,60.7 429.6,60.5 430.3,60.3 430.9,60.1 431.6,60.0 432.3,59.8 433.0,59.6 433.7,59.4 434.4,59.2 435.0,59.0 435.7,58.9 436.4,58.7 437.1,58.5 437.8,58.3 438.4,58.1 439.1,58.0 439.8,57.8 440.5,57.6 441.2,57.4 441.8,57.2 442.5,57.0 443.2,56.9 443.9,56.7 444.6,56.5 445.2,56.3 445.9,56.1 446.6,55.9 447.3,55.7 448.0,55.6 448.6,55.4 449.3,55.2 450.0,55.0\" fill=\"none\" stroke=\"#B43123\" stroke-width=\"2.3\"/><text x=\"445\" y=\"142.0\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"16.5\">x</text><text x=\"227.6\" y=\"37\" font-family=\"sans-serif\" font-size=\"16.5\">y</text></svg></span><p>a) Ange den lodräta asymptoten.<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Bestäm den linjära asymptoten med polynomdivision.</p>",
+    "t": "<p>För funktionen \\(f\\) gäller att</p><p>\\[f(x)=\\frac{2x^2-3}{x-2}.\\]</p><span class=\"fig\"><svg preserveAspectRatio=\"xMidYMid meet\" width=\"480\" height=\"290\" viewBox=\"0 0 480 290\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Graf till rationell funktion\"><rect x=\"1\" y=\"1\" width=\"478\" height=\"288\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><line x1=\"87.9\" y1=\"25\" x2=\"87.9\" y2=\"250\" stroke=\"#E8ECEF\"/><text x=\"87.9\" y=\"268\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15.75\">−4</text><line x1=\"153.8\" y1=\"25\" x2=\"153.8\" y2=\"250\" stroke=\"#E8ECEF\"/><text x=\"153.8\" y=\"268\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15.75\">−2</text><line x1=\"219.6\" y1=\"25\" x2=\"219.6\" y2=\"250\" stroke=\"#E8ECEF\"/><text x=\"219.6\" y=\"268\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15.75\">0</text><line x1=\"285.4\" y1=\"25\" x2=\"285.4\" y2=\"250\" stroke=\"#E8ECEF\"/><text x=\"285.4\" y=\"268\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15.75\">2</text><line x1=\"351.2\" y1=\"25\" x2=\"351.2\" y2=\"250\" stroke=\"#E8ECEF\"/><text x=\"351.2\" y=\"268\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15.75\">4</text><line x1=\"417.1\" y1=\"25\" x2=\"417.1\" y2=\"250\" stroke=\"#E8ECEF\"/><text x=\"417.1\" y=\"268\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15.75\">6</text><line x1=\"55\" y1=\"250.0\" x2=\"450\" y2=\"250.0\" stroke=\"#E8ECEF\"/><text x=\"47\" y=\"254.0\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15.75\">−20</text><line x1=\"55\" y1=\"200.0\" x2=\"450\" y2=\"200.0\" stroke=\"#E8ECEF\"/><text x=\"47\" y=\"204.0\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15.75\">−10</text><line x1=\"55\" y1=\"150.0\" x2=\"450\" y2=\"150.0\" stroke=\"#E8ECEF\"/><text x=\"47\" y=\"154.0\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15.75\">0</text><line x1=\"55\" y1=\"100.0\" x2=\"450\" y2=\"100.0\" stroke=\"#E8ECEF\"/><text x=\"47\" y=\"104.0\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15.75\">10</text><line x1=\"55\" y1=\"50.0\" x2=\"450\" y2=\"50.0\" stroke=\"#E8ECEF\"/><text x=\"47\" y=\"54.0\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15.75\">20</text><line x1=\"55\" y1=\"150.0\" x2=\"450\" y2=\"150.0\" stroke=\"#2B2527\" stroke-width=\"1.6\"/><line x1=\"219.6\" y1=\"25\" x2=\"219.6\" y2=\"250\" stroke=\"#2B2527\" stroke-width=\"1.6\"/><line x1=\"285.4\" y1=\"25\" x2=\"285.4\" y2=\"250\" stroke=\"#268FA3\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/><line x1=\"55.0\" y1=\"180.0\" x2=\"450.0\" y2=\"60.0\" stroke=\"#268FA3\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/><polyline points=\"55.0,183.6 56.0,183.3 56.9,183.0 57.9,182.7 58.8,182.5 59.8,182.2 60.7,181.9 61.7,181.6 62.6,181.4 63.6,181.1 64.6,180.8 65.5,180.5 66.5,180.3 67.4,180.0 68.4,179.7 69.3,179.5 70.3,179.2 71.2,178.9 72.2,178.6 73.2,178.4 74.1,178.1 75.1,177.8 76.0,177.5 77.0,177.3 77.9,177.0 78.9,176.7 79.9,176.5 80.8,176.2 81.8,175.9 82.7,175.6 83.7,175.4 84.6,175.1 85.6,174.8 86.5,174.6 87.5,174.3 88.5,174.0 89.4,173.7 90.4,173.5 91.3,173.2 92.3,172.9 93.2,172.7 94.2,172.4 95.1,172.1 96.1,171.9 97.1,171.6 98.0,171.3 99.0,171.1 99.9,170.8 100.9,170.5 101.8,170.3 102.8,170.0 103.7,169.7 104.7,169.5 105.7,169.2 106.6,168.9 107.6,168.7 108.5,168.4 109.5,168.1 110.4,167.9 111.4,167.6 112.3,167.3 113.3,167.1 114.3,166.8 115.2,166.5 116.2,166.3 117.1,166.0 118.1,165.8 119.0,165.5 120.0,165.2 121.0,165.0 121.9,164.7 122.9,164.4 123.8,164.2 124.8,163.9 125.7,163.7 126.7,163.4 127.6,163.1 128.6,162.9 129.6,162.6 130.5,162.4 131.5,162.1 132.4,161.9 133.4,161.6 134.3,161.3 135.3,161.1 136.2,160.8 137.2,160.6 138.2,160.3 139.1,160.1 140.1,159.8 141.0,159.6 142.0,159.3 142.9,159.1 143.9,158.8 144.8,158.6 145.8,158.3 146.8,158.1 147.7,157.8 148.7,157.6 149.6,157.3 150.6,157.1 151.5,156.8 152.5,156.6 153.4,156.3 154.4,156.1 155.4,155.8 156.3,155.6 157.3,155.4 158.2,155.1 159.2,154.9 160.1,154.6 161.1,154.4 162.1,154.1 163.0,153.9 164.0,153.7 164.9,153.4 165.9,153.2 166.8,153.0 167.8,152.7 168.7,152.5 169.7,152.3 170.7,152.0 171.6,151.8 172.6,151.6 173.5,151.3 174.5,151.1 175.4,150.9 176.4,150.7 177.3,150.4 178.3,150.2 179.3,150.0 180.2,149.8 181.2,149.6 182.1,149.3 183.1,149.1 184.0,148.9 185.0,148.7 185.9,148.5 186.9,148.3 187.9,148.1 188.8,147.9 189.8,147.7 190.7,147.5 191.7,147.3 192.6,147.1 193.6,146.9 194.6,146.7 195.5,146.5 196.5,146.3 197.4,146.1 198.4,145.9 199.3,145.7 200.3,145.5 201.2,145.3 202.2,145.2 203.2,145.0 204.1,144.8 205.1,144.7 206.0,144.5 207.0,144.3 207.9,144.2 208.9,144.0 209.8,143.8 210.8,143.7 211.8,143.5 212.7,143.4 213.7,143.3 214.6,143.1 215.6,143.0 216.5,142.9 217.5,142.8 218.4,142.6 219.4,142.5 220.4,142.4 221.3,142.3 222.3,142.2 223.2,142.1 224.2,142.0 225.1,142.0 226.1,141.9 227.0,141.8 228.0,141.8 229.0,141.7 229.9,141.7 230.9,141.7 231.8,141.6 232.8,141.6 233.7,141.6 234.7,141.6 235.7,141.7 236.6,141.7 237.6,141.7 238.5,141.8 239.5,141.9 240.4,142.0 241.4,142.1 242.3,142.2 243.3,142.3 244.3,142.5 245.2,142.7 246.2,142.9 247.1,143.1 248.1,143.4 249.0,143.7 250.0,144.0 250.9,144.3 251.9,144.7 252.9,145.2 253.8,145.6 254.8,146.2 255.7,146.7 256.7,147.4 257.6,148.1 258.6,148.8 259.5,149.7 260.5,150.6 261.5,151.6 262.4,152.8 263.4,154.0 264.3,155.4 265.3,157.0 266.2,158.7 267.2,160.7 268.1,162.9 269.1,165.4 270.1,168.3 271.0,171.5 272.0,175.3 272.9,179.7 273.9,184.9 274.8,191.0 275.8,198.5 276.8,207.6 277.7,219.1 278.7,233.9\" fill=\"none\" stroke=\"#B43123\" stroke-width=\"2.3\"/><polyline points=\"295.6,25.8 296.2,30.7 296.9,34.9 297.6,38.7 298.3,42.1 299.0,45.1 299.6,47.8 300.3,50.3 301.0,52.5 301.7,54.5 302.4,56.3 303.0,58.0 303.7,59.5 304.4,60.9 305.1,62.2 305.8,63.4 306.4,64.5 307.1,65.5 307.8,66.4 308.5,67.3 309.2,68.1 309.8,68.9 310.5,69.6 311.2,70.3 311.9,70.9 312.6,71.4 313.2,72.0 313.9,72.5 314.6,72.9 315.3,73.4 316.0,73.8 316.6,74.2 317.3,74.5 318.0,74.8 318.7,75.2 319.4,75.4 320.0,75.7 320.7,76.0 321.4,76.2 322.1,76.4 322.8,76.6 323.5,76.8 324.1,77.0 324.8,77.1 325.5,77.3 326.2,77.4 326.9,77.6 327.5,77.7 328.2,77.8 328.9,77.9 329.6,77.9 330.3,78.0 330.9,78.1 331.6,78.2 332.3,78.2 333.0,78.2 333.7,78.3 334.3,78.3 335.0,78.3 335.7,78.4 336.4,78.4 337.1,78.4 337.7,78.4 338.4,78.4 339.1,78.4 339.8,78.3 340.5,78.3 341.1,78.3 341.8,78.3 342.5,78.2 343.2,78.2 343.9,78.2 344.5,78.1 345.2,78.1 345.9,78.0 346.6,78.0 347.3,77.9 347.9,77.8 348.6,77.8 349.3,77.7 350.0,77.6 350.7,77.6 351.3,77.5 352.0,77.4 352.7,77.3 353.4,77.2 354.1,77.2 354.7,77.1 355.4,77.0 356.1,76.9 356.8,76.8 357.5,76.7 358.2,76.6 358.8,76.5 359.5,76.4 360.2,76.3 360.9,76.2 361.6,76.1 362.2,76.0 362.9,75.8 363.6,75.7 364.3,75.6 365.0,75.5 365.6,75.4 366.3,75.3 367.0,75.1 367.7,75.0 368.4,74.9 369.0,74.8 369.7,74.6 370.4,74.5 371.1,74.4 371.8,74.2 372.4,74.1 373.1,74.0 373.8,73.8 374.5,73.7 375.2,73.6 375.8,73.4 376.5,73.3 377.2,73.2 377.9,73.0 378.6,72.9 379.2,72.7 379.9,72.6 380.6,72.4 381.3,72.3 382.0,72.1 382.6,72.0 383.3,71.9 384.0,71.7 384.7,71.6 385.4,71.4 386.0,71.3 386.7,71.1 387.4,70.9 388.1,70.8 388.8,70.6 389.4,70.5 390.1,70.3 390.8,70.2 391.5,70.0 392.2,69.9 392.8,69.7 393.5,69.5 394.2,69.4 394.9,69.2 395.6,69.1 396.3,68.9 396.9,68.7 397.6,68.6 398.3,68.4 399.0,68.3 399.7,68.1 400.3,67.9 401.0,67.8 401.7,67.6 402.4,67.4 403.1,67.3 403.7,67.1 404.4,66.9 405.1,66.8 405.8,66.6 406.5,66.4 407.1,66.3 407.8,66.1 408.5,65.9 409.2,65.8 409.9,65.6 410.5,65.4 411.2,65.2 411.9,65.1 412.6,64.9 413.3,64.7 413.9,64.6 414.6,64.4 415.3,64.2 416.0,64.0 416.7,63.9 417.3,63.7 418.0,63.5 418.7,63.3 419.4,63.2 420.1,63.0 420.7,62.8 421.4,62.6 422.1,62.5 422.8,62.3 423.5,62.1 424.1,61.9 424.8,61.7 425.5,61.6 426.2,61.4 426.9,61.2 427.5,61.0 428.2,60.9 428.9,60.7 429.6,60.5 430.3,60.3 430.9,60.1 431.6,60.0 432.3,59.8 433.0,59.6 433.7,59.4 434.4,59.2 435.0,59.0 435.7,58.9 436.4,58.7 437.1,58.5 437.8,58.3 438.4,58.1 439.1,58.0 439.8,57.8 440.5,57.6 441.2,57.4 441.8,57.2 442.5,57.0 443.2,56.9 443.9,56.7 444.6,56.5 445.2,56.3 445.9,56.1 446.6,55.9 447.3,55.7 448.0,55.6 448.6,55.4 449.3,55.2 450.0,55.0\" fill=\"none\" stroke=\"#B43123\" stroke-width=\"2.3\"/><text x=\"445\" y=\"142.0\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"16.5\">x</text><text x=\"227.6\" y=\"37\" font-family=\"sans-serif\" font-size=\"16.5\">y</text></svg></span><p>a) Ange den lodräta asymptoten.<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Bestäm den linjära asymptoten med polynomdivision.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lodrät asymptot: nämnaren är 0 men inte täljaren</p><div class=\"facit-matte\">\\[x-2=0\\]</div><div class=\"facit-matte\">\\[x=2\\]</div><p>Täljaren är \\(2\\cdot2^2-3=5\\), alltså inte 0.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=2\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dividera täljaren med nämnaren</p><div class=\"facit-matte\">\\[2x^2-3=(x-2)(2x+4)+5\\]</div><div class=\"facit-matte\">\\[f(x)=2x+4+\\frac{5}{x-2}\\]</div></li><li><p class=\"facit-rubrik\">Sned asymptot: bråktermen går mot 0 när \\(|x|\\) är stort</p><div class=\"facit-matte\">\\[\\frac{5}{x-2}\\to0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=2x+4\\).</p></div></div></div>",
     "familj": "Asymptoter med polynomdivision",
     "formaga": [
@@ -47231,7 +47307,7 @@ window.BANKMATO2 = [
     ],
     "familjNyckel": "sneda_asymptoter__asymptoter_med_polynomdivision",
     "ledtrad": "<p>För vilket \\(x\\) blir nämnaren 0? Vad händer med resttermen när \\(|x|\\) blir stort?</p>",
-    "spelIntro": "<p>Funktionen \\(f\\) ges av</p><p>\\[f(x)=\\frac{2x^2-3}{x-2}.\\]</p><span class=\"fig\"><svg preserveAspectRatio=\"xMidYMid meet\" width=\"480\" height=\"290\" viewBox=\"0 0 480 290\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Graf till rationell funktion\"><rect x=\"1\" y=\"1\" width=\"478\" height=\"288\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><line x1=\"87.9\" y1=\"25\" x2=\"87.9\" y2=\"250\" stroke=\"#E8ECEF\"/><text x=\"87.9\" y=\"268\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15.75\">−4</text><line x1=\"153.8\" y1=\"25\" x2=\"153.8\" y2=\"250\" stroke=\"#E8ECEF\"/><text x=\"153.8\" y=\"268\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15.75\">−2</text><line x1=\"219.6\" y1=\"25\" x2=\"219.6\" y2=\"250\" stroke=\"#E8ECEF\"/><text x=\"219.6\" y=\"268\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15.75\">0</text><line x1=\"285.4\" y1=\"25\" x2=\"285.4\" y2=\"250\" stroke=\"#E8ECEF\"/><text x=\"285.4\" y=\"268\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15.75\">2</text><line x1=\"351.2\" y1=\"25\" x2=\"351.2\" y2=\"250\" stroke=\"#E8ECEF\"/><text x=\"351.2\" y=\"268\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15.75\">4</text><line x1=\"417.1\" y1=\"25\" x2=\"417.1\" y2=\"250\" stroke=\"#E8ECEF\"/><text x=\"417.1\" y=\"268\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15.75\">6</text><line x1=\"55\" y1=\"250.0\" x2=\"450\" y2=\"250.0\" stroke=\"#E8ECEF\"/><text x=\"47\" y=\"254.0\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15.75\">−20</text><line x1=\"55\" y1=\"200.0\" x2=\"450\" y2=\"200.0\" stroke=\"#E8ECEF\"/><text x=\"47\" y=\"204.0\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15.75\">−10</text><line x1=\"55\" y1=\"150.0\" x2=\"450\" y2=\"150.0\" stroke=\"#E8ECEF\"/><text x=\"47\" y=\"154.0\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15.75\">0</text><line x1=\"55\" y1=\"100.0\" x2=\"450\" y2=\"100.0\" stroke=\"#E8ECEF\"/><text x=\"47\" y=\"104.0\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15.75\">10</text><line x1=\"55\" y1=\"50.0\" x2=\"450\" y2=\"50.0\" stroke=\"#E8ECEF\"/><text x=\"47\" y=\"54.0\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15.75\">20</text><line x1=\"55\" y1=\"150.0\" x2=\"450\" y2=\"150.0\" stroke=\"#2B2527\" stroke-width=\"1.6\"/><line x1=\"219.6\" y1=\"25\" x2=\"219.6\" y2=\"250\" stroke=\"#2B2527\" stroke-width=\"1.6\"/><line x1=\"285.4\" y1=\"25\" x2=\"285.4\" y2=\"250\" stroke=\"#268FA3\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/><line x1=\"55.0\" y1=\"180.0\" x2=\"450.0\" y2=\"60.0\" stroke=\"#268FA3\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/><polyline points=\"55.0,183.6 56.0,183.3 56.9,183.0 57.9,182.7 58.8,182.5 59.8,182.2 60.7,181.9 61.7,181.6 62.6,181.4 63.6,181.1 64.6,180.8 65.5,180.5 66.5,180.3 67.4,180.0 68.4,179.7 69.3,179.5 70.3,179.2 71.2,178.9 72.2,178.6 73.2,178.4 74.1,178.1 75.1,177.8 76.0,177.5 77.0,177.3 77.9,177.0 78.9,176.7 79.9,176.5 80.8,176.2 81.8,175.9 82.7,175.6 83.7,175.4 84.6,175.1 85.6,174.8 86.5,174.6 87.5,174.3 88.5,174.0 89.4,173.7 90.4,173.5 91.3,173.2 92.3,172.9 93.2,172.7 94.2,172.4 95.1,172.1 96.1,171.9 97.1,171.6 98.0,171.3 99.0,171.1 99.9,170.8 100.9,170.5 101.8,170.3 102.8,170.0 103.7,169.7 104.7,169.5 105.7,169.2 106.6,168.9 107.6,168.7 108.5,168.4 109.5,168.1 110.4,167.9 111.4,167.6 112.3,167.3 113.3,167.1 114.3,166.8 115.2,166.5 116.2,166.3 117.1,166.0 118.1,165.8 119.0,165.5 120.0,165.2 121.0,165.0 121.9,164.7 122.9,164.4 123.8,164.2 124.8,163.9 125.7,163.7 126.7,163.4 127.6,163.1 128.6,162.9 129.6,162.6 130.5,162.4 131.5,162.1 132.4,161.9 133.4,161.6 134.3,161.3 135.3,161.1 136.2,160.8 137.2,160.6 138.2,160.3 139.1,160.1 140.1,159.8 141.0,159.6 142.0,159.3 142.9,159.1 143.9,158.8 144.8,158.6 145.8,158.3 146.8,158.1 147.7,157.8 148.7,157.6 149.6,157.3 150.6,157.1 151.5,156.8 152.5,156.6 153.4,156.3 154.4,156.1 155.4,155.8 156.3,155.6 157.3,155.4 158.2,155.1 159.2,154.9 160.1,154.6 161.1,154.4 162.1,154.1 163.0,153.9 164.0,153.7 164.9,153.4 165.9,153.2 166.8,153.0 167.8,152.7 168.7,152.5 169.7,152.3 170.7,152.0 171.6,151.8 172.6,151.6 173.5,151.3 174.5,151.1 175.4,150.9 176.4,150.7 177.3,150.4 178.3,150.2 179.3,150.0 180.2,149.8 181.2,149.6 182.1,149.3 183.1,149.1 184.0,148.9 185.0,148.7 185.9,148.5 186.9,148.3 187.9,148.1 188.8,147.9 189.8,147.7 190.7,147.5 191.7,147.3 192.6,147.1 193.6,146.9 194.6,146.7 195.5,146.5 196.5,146.3 197.4,146.1 198.4,145.9 199.3,145.7 200.3,145.5 201.2,145.3 202.2,145.2 203.2,145.0 204.1,144.8 205.1,144.7 206.0,144.5 207.0,144.3 207.9,144.2 208.9,144.0 209.8,143.8 210.8,143.7 211.8,143.5 212.7,143.4 213.7,143.3 214.6,143.1 215.6,143.0 216.5,142.9 217.5,142.8 218.4,142.6 219.4,142.5 220.4,142.4 221.3,142.3 222.3,142.2 223.2,142.1 224.2,142.0 225.1,142.0 226.1,141.9 227.0,141.8 228.0,141.8 229.0,141.7 229.9,141.7 230.9,141.7 231.8,141.6 232.8,141.6 233.7,141.6 234.7,141.6 235.7,141.7 236.6,141.7 237.6,141.7 238.5,141.8 239.5,141.9 240.4,142.0 241.4,142.1 242.3,142.2 243.3,142.3 244.3,142.5 245.2,142.7 246.2,142.9 247.1,143.1 248.1,143.4 249.0,143.7 250.0,144.0 250.9,144.3 251.9,144.7 252.9,145.2 253.8,145.6 254.8,146.2 255.7,146.7 256.7,147.4 257.6,148.1 258.6,148.8 259.5,149.7 260.5,150.6 261.5,151.6 262.4,152.8 263.4,154.0 264.3,155.4 265.3,157.0 266.2,158.7 267.2,160.7 268.1,162.9 269.1,165.4 270.1,168.3 271.0,171.5 272.0,175.3 272.9,179.7 273.9,184.9 274.8,191.0 275.8,198.5 276.8,207.6 277.7,219.1 278.7,233.9\" fill=\"none\" stroke=\"#B43123\" stroke-width=\"2.3\"/><polyline points=\"295.6,25.8 296.2,30.7 296.9,34.9 297.6,38.7 298.3,42.1 299.0,45.1 299.6,47.8 300.3,50.3 301.0,52.5 301.7,54.5 302.4,56.3 303.0,58.0 303.7,59.5 304.4,60.9 305.1,62.2 305.8,63.4 306.4,64.5 307.1,65.5 307.8,66.4 308.5,67.3 309.2,68.1 309.8,68.9 310.5,69.6 311.2,70.3 311.9,70.9 312.6,71.4 313.2,72.0 313.9,72.5 314.6,72.9 315.3,73.4 316.0,73.8 316.6,74.2 317.3,74.5 318.0,74.8 318.7,75.2 319.4,75.4 320.0,75.7 320.7,76.0 321.4,76.2 322.1,76.4 322.8,76.6 323.5,76.8 324.1,77.0 324.8,77.1 325.5,77.3 326.2,77.4 326.9,77.6 327.5,77.7 328.2,77.8 328.9,77.9 329.6,77.9 330.3,78.0 330.9,78.1 331.6,78.2 332.3,78.2 333.0,78.2 333.7,78.3 334.3,78.3 335.0,78.3 335.7,78.4 336.4,78.4 337.1,78.4 337.7,78.4 338.4,78.4 339.1,78.4 339.8,78.3 340.5,78.3 341.1,78.3 341.8,78.3 342.5,78.2 343.2,78.2 343.9,78.2 344.5,78.1 345.2,78.1 345.9,78.0 346.6,78.0 347.3,77.9 347.9,77.8 348.6,77.8 349.3,77.7 350.0,77.6 350.7,77.6 351.3,77.5 352.0,77.4 352.7,77.3 353.4,77.2 354.1,77.2 354.7,77.1 355.4,77.0 356.1,76.9 356.8,76.8 357.5,76.7 358.2,76.6 358.8,76.5 359.5,76.4 360.2,76.3 360.9,76.2 361.6,76.1 362.2,76.0 362.9,75.8 363.6,75.7 364.3,75.6 365.0,75.5 365.6,75.4 366.3,75.3 367.0,75.1 367.7,75.0 368.4,74.9 369.0,74.8 369.7,74.6 370.4,74.5 371.1,74.4 371.8,74.2 372.4,74.1 373.1,74.0 373.8,73.8 374.5,73.7 375.2,73.6 375.8,73.4 376.5,73.3 377.2,73.2 377.9,73.0 378.6,72.9 379.2,72.7 379.9,72.6 380.6,72.4 381.3,72.3 382.0,72.1 382.6,72.0 383.3,71.9 384.0,71.7 384.7,71.6 385.4,71.4 386.0,71.3 386.7,71.1 387.4,70.9 388.1,70.8 388.8,70.6 389.4,70.5 390.1,70.3 390.8,70.2 391.5,70.0 392.2,69.9 392.8,69.7 393.5,69.5 394.2,69.4 394.9,69.2 395.6,69.1 396.3,68.9 396.9,68.7 397.6,68.6 398.3,68.4 399.0,68.3 399.7,68.1 400.3,67.9 401.0,67.8 401.7,67.6 402.4,67.4 403.1,67.3 403.7,67.1 404.4,66.9 405.1,66.8 405.8,66.6 406.5,66.4 407.1,66.3 407.8,66.1 408.5,65.9 409.2,65.8 409.9,65.6 410.5,65.4 411.2,65.2 411.9,65.1 412.6,64.9 413.3,64.7 413.9,64.6 414.6,64.4 415.3,64.2 416.0,64.0 416.7,63.9 417.3,63.7 418.0,63.5 418.7,63.3 419.4,63.2 420.1,63.0 420.7,62.8 421.4,62.6 422.1,62.5 422.8,62.3 423.5,62.1 424.1,61.9 424.8,61.7 425.5,61.6 426.2,61.4 426.9,61.2 427.5,61.0 428.2,60.9 428.9,60.7 429.6,60.5 430.3,60.3 430.9,60.1 431.6,60.0 432.3,59.8 433.0,59.6 433.7,59.4 434.4,59.2 435.0,59.0 435.7,58.9 436.4,58.7 437.1,58.5 437.8,58.3 438.4,58.1 439.1,58.0 439.8,57.8 440.5,57.6 441.2,57.4 441.8,57.2 442.5,57.0 443.2,56.9 443.9,56.7 444.6,56.5 445.2,56.3 445.9,56.1 446.6,55.9 447.3,55.7 448.0,55.6 448.6,55.4 449.3,55.2 450.0,55.0\" fill=\"none\" stroke=\"#B43123\" stroke-width=\"2.3\"/><text x=\"445\" y=\"142.0\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"16.5\">x</text><text x=\"227.6\" y=\"37\" font-family=\"sans-serif\" font-size=\"16.5\">y</text></svg></span>",
+    "spelIntro": "<p>För funktionen \\(f\\) gäller att</p><p>\\[f(x)=\\frac{2x^2-3}{x-2}.\\]</p><span class=\"fig\"><svg preserveAspectRatio=\"xMidYMid meet\" width=\"480\" height=\"290\" viewBox=\"0 0 480 290\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Graf till rationell funktion\"><rect x=\"1\" y=\"1\" width=\"478\" height=\"288\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><line x1=\"87.9\" y1=\"25\" x2=\"87.9\" y2=\"250\" stroke=\"#E8ECEF\"/><text x=\"87.9\" y=\"268\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15.75\">−4</text><line x1=\"153.8\" y1=\"25\" x2=\"153.8\" y2=\"250\" stroke=\"#E8ECEF\"/><text x=\"153.8\" y=\"268\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15.75\">−2</text><line x1=\"219.6\" y1=\"25\" x2=\"219.6\" y2=\"250\" stroke=\"#E8ECEF\"/><text x=\"219.6\" y=\"268\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15.75\">0</text><line x1=\"285.4\" y1=\"25\" x2=\"285.4\" y2=\"250\" stroke=\"#E8ECEF\"/><text x=\"285.4\" y=\"268\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15.75\">2</text><line x1=\"351.2\" y1=\"25\" x2=\"351.2\" y2=\"250\" stroke=\"#E8ECEF\"/><text x=\"351.2\" y=\"268\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15.75\">4</text><line x1=\"417.1\" y1=\"25\" x2=\"417.1\" y2=\"250\" stroke=\"#E8ECEF\"/><text x=\"417.1\" y=\"268\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15.75\">6</text><line x1=\"55\" y1=\"250.0\" x2=\"450\" y2=\"250.0\" stroke=\"#E8ECEF\"/><text x=\"47\" y=\"254.0\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15.75\">−20</text><line x1=\"55\" y1=\"200.0\" x2=\"450\" y2=\"200.0\" stroke=\"#E8ECEF\"/><text x=\"47\" y=\"204.0\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15.75\">−10</text><line x1=\"55\" y1=\"150.0\" x2=\"450\" y2=\"150.0\" stroke=\"#E8ECEF\"/><text x=\"47\" y=\"154.0\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15.75\">0</text><line x1=\"55\" y1=\"100.0\" x2=\"450\" y2=\"100.0\" stroke=\"#E8ECEF\"/><text x=\"47\" y=\"104.0\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15.75\">10</text><line x1=\"55\" y1=\"50.0\" x2=\"450\" y2=\"50.0\" stroke=\"#E8ECEF\"/><text x=\"47\" y=\"54.0\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15.75\">20</text><line x1=\"55\" y1=\"150.0\" x2=\"450\" y2=\"150.0\" stroke=\"#2B2527\" stroke-width=\"1.6\"/><line x1=\"219.6\" y1=\"25\" x2=\"219.6\" y2=\"250\" stroke=\"#2B2527\" stroke-width=\"1.6\"/><line x1=\"285.4\" y1=\"25\" x2=\"285.4\" y2=\"250\" stroke=\"#268FA3\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/><line x1=\"55.0\" y1=\"180.0\" x2=\"450.0\" y2=\"60.0\" stroke=\"#268FA3\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/><polyline points=\"55.0,183.6 56.0,183.3 56.9,183.0 57.9,182.7 58.8,182.5 59.8,182.2 60.7,181.9 61.7,181.6 62.6,181.4 63.6,181.1 64.6,180.8 65.5,180.5 66.5,180.3 67.4,180.0 68.4,179.7 69.3,179.5 70.3,179.2 71.2,178.9 72.2,178.6 73.2,178.4 74.1,178.1 75.1,177.8 76.0,177.5 77.0,177.3 77.9,177.0 78.9,176.7 79.9,176.5 80.8,176.2 81.8,175.9 82.7,175.6 83.7,175.4 84.6,175.1 85.6,174.8 86.5,174.6 87.5,174.3 88.5,174.0 89.4,173.7 90.4,173.5 91.3,173.2 92.3,172.9 93.2,172.7 94.2,172.4 95.1,172.1 96.1,171.9 97.1,171.6 98.0,171.3 99.0,171.1 99.9,170.8 100.9,170.5 101.8,170.3 102.8,170.0 103.7,169.7 104.7,169.5 105.7,169.2 106.6,168.9 107.6,168.7 108.5,168.4 109.5,168.1 110.4,167.9 111.4,167.6 112.3,167.3 113.3,167.1 114.3,166.8 115.2,166.5 116.2,166.3 117.1,166.0 118.1,165.8 119.0,165.5 120.0,165.2 121.0,165.0 121.9,164.7 122.9,164.4 123.8,164.2 124.8,163.9 125.7,163.7 126.7,163.4 127.6,163.1 128.6,162.9 129.6,162.6 130.5,162.4 131.5,162.1 132.4,161.9 133.4,161.6 134.3,161.3 135.3,161.1 136.2,160.8 137.2,160.6 138.2,160.3 139.1,160.1 140.1,159.8 141.0,159.6 142.0,159.3 142.9,159.1 143.9,158.8 144.8,158.6 145.8,158.3 146.8,158.1 147.7,157.8 148.7,157.6 149.6,157.3 150.6,157.1 151.5,156.8 152.5,156.6 153.4,156.3 154.4,156.1 155.4,155.8 156.3,155.6 157.3,155.4 158.2,155.1 159.2,154.9 160.1,154.6 161.1,154.4 162.1,154.1 163.0,153.9 164.0,153.7 164.9,153.4 165.9,153.2 166.8,153.0 167.8,152.7 168.7,152.5 169.7,152.3 170.7,152.0 171.6,151.8 172.6,151.6 173.5,151.3 174.5,151.1 175.4,150.9 176.4,150.7 177.3,150.4 178.3,150.2 179.3,150.0 180.2,149.8 181.2,149.6 182.1,149.3 183.1,149.1 184.0,148.9 185.0,148.7 185.9,148.5 186.9,148.3 187.9,148.1 188.8,147.9 189.8,147.7 190.7,147.5 191.7,147.3 192.6,147.1 193.6,146.9 194.6,146.7 195.5,146.5 196.5,146.3 197.4,146.1 198.4,145.9 199.3,145.7 200.3,145.5 201.2,145.3 202.2,145.2 203.2,145.0 204.1,144.8 205.1,144.7 206.0,144.5 207.0,144.3 207.9,144.2 208.9,144.0 209.8,143.8 210.8,143.7 211.8,143.5 212.7,143.4 213.7,143.3 214.6,143.1 215.6,143.0 216.5,142.9 217.5,142.8 218.4,142.6 219.4,142.5 220.4,142.4 221.3,142.3 222.3,142.2 223.2,142.1 224.2,142.0 225.1,142.0 226.1,141.9 227.0,141.8 228.0,141.8 229.0,141.7 229.9,141.7 230.9,141.7 231.8,141.6 232.8,141.6 233.7,141.6 234.7,141.6 235.7,141.7 236.6,141.7 237.6,141.7 238.5,141.8 239.5,141.9 240.4,142.0 241.4,142.1 242.3,142.2 243.3,142.3 244.3,142.5 245.2,142.7 246.2,142.9 247.1,143.1 248.1,143.4 249.0,143.7 250.0,144.0 250.9,144.3 251.9,144.7 252.9,145.2 253.8,145.6 254.8,146.2 255.7,146.7 256.7,147.4 257.6,148.1 258.6,148.8 259.5,149.7 260.5,150.6 261.5,151.6 262.4,152.8 263.4,154.0 264.3,155.4 265.3,157.0 266.2,158.7 267.2,160.7 268.1,162.9 269.1,165.4 270.1,168.3 271.0,171.5 272.0,175.3 272.9,179.7 273.9,184.9 274.8,191.0 275.8,198.5 276.8,207.6 277.7,219.1 278.7,233.9\" fill=\"none\" stroke=\"#B43123\" stroke-width=\"2.3\"/><polyline points=\"295.6,25.8 296.2,30.7 296.9,34.9 297.6,38.7 298.3,42.1 299.0,45.1 299.6,47.8 300.3,50.3 301.0,52.5 301.7,54.5 302.4,56.3 303.0,58.0 303.7,59.5 304.4,60.9 305.1,62.2 305.8,63.4 306.4,64.5 307.1,65.5 307.8,66.4 308.5,67.3 309.2,68.1 309.8,68.9 310.5,69.6 311.2,70.3 311.9,70.9 312.6,71.4 313.2,72.0 313.9,72.5 314.6,72.9 315.3,73.4 316.0,73.8 316.6,74.2 317.3,74.5 318.0,74.8 318.7,75.2 319.4,75.4 320.0,75.7 320.7,76.0 321.4,76.2 322.1,76.4 322.8,76.6 323.5,76.8 324.1,77.0 324.8,77.1 325.5,77.3 326.2,77.4 326.9,77.6 327.5,77.7 328.2,77.8 328.9,77.9 329.6,77.9 330.3,78.0 330.9,78.1 331.6,78.2 332.3,78.2 333.0,78.2 333.7,78.3 334.3,78.3 335.0,78.3 335.7,78.4 336.4,78.4 337.1,78.4 337.7,78.4 338.4,78.4 339.1,78.4 339.8,78.3 340.5,78.3 341.1,78.3 341.8,78.3 342.5,78.2 343.2,78.2 343.9,78.2 344.5,78.1 345.2,78.1 345.9,78.0 346.6,78.0 347.3,77.9 347.9,77.8 348.6,77.8 349.3,77.7 350.0,77.6 350.7,77.6 351.3,77.5 352.0,77.4 352.7,77.3 353.4,77.2 354.1,77.2 354.7,77.1 355.4,77.0 356.1,76.9 356.8,76.8 357.5,76.7 358.2,76.6 358.8,76.5 359.5,76.4 360.2,76.3 360.9,76.2 361.6,76.1 362.2,76.0 362.9,75.8 363.6,75.7 364.3,75.6 365.0,75.5 365.6,75.4 366.3,75.3 367.0,75.1 367.7,75.0 368.4,74.9 369.0,74.8 369.7,74.6 370.4,74.5 371.1,74.4 371.8,74.2 372.4,74.1 373.1,74.0 373.8,73.8 374.5,73.7 375.2,73.6 375.8,73.4 376.5,73.3 377.2,73.2 377.9,73.0 378.6,72.9 379.2,72.7 379.9,72.6 380.6,72.4 381.3,72.3 382.0,72.1 382.6,72.0 383.3,71.9 384.0,71.7 384.7,71.6 385.4,71.4 386.0,71.3 386.7,71.1 387.4,70.9 388.1,70.8 388.8,70.6 389.4,70.5 390.1,70.3 390.8,70.2 391.5,70.0 392.2,69.9 392.8,69.7 393.5,69.5 394.2,69.4 394.9,69.2 395.6,69.1 396.3,68.9 396.9,68.7 397.6,68.6 398.3,68.4 399.0,68.3 399.7,68.1 400.3,67.9 401.0,67.8 401.7,67.6 402.4,67.4 403.1,67.3 403.7,67.1 404.4,66.9 405.1,66.8 405.8,66.6 406.5,66.4 407.1,66.3 407.8,66.1 408.5,65.9 409.2,65.8 409.9,65.6 410.5,65.4 411.2,65.2 411.9,65.1 412.6,64.9 413.3,64.7 413.9,64.6 414.6,64.4 415.3,64.2 416.0,64.0 416.7,63.9 417.3,63.7 418.0,63.5 418.7,63.3 419.4,63.2 420.1,63.0 420.7,62.8 421.4,62.6 422.1,62.5 422.8,62.3 423.5,62.1 424.1,61.9 424.8,61.7 425.5,61.6 426.2,61.4 426.9,61.2 427.5,61.0 428.2,60.9 428.9,60.7 429.6,60.5 430.3,60.3 430.9,60.1 431.6,60.0 432.3,59.8 433.0,59.6 433.7,59.4 434.4,59.2 435.0,59.0 435.7,58.9 436.4,58.7 437.1,58.5 437.8,58.3 438.4,58.1 439.1,58.0 439.8,57.8 440.5,57.6 441.2,57.4 441.8,57.2 442.5,57.0 443.2,56.9 443.9,56.7 444.6,56.5 445.2,56.3 445.9,56.1 446.6,55.9 447.3,55.7 448.0,55.6 448.6,55.4 449.3,55.2 450.0,55.0\" fill=\"none\" stroke=\"#B43123\" stroke-width=\"2.3\"/><text x=\"445\" y=\"142.0\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"16.5\">x</text><text x=\"227.6\" y=\"37\" font-family=\"sans-serif\" font-size=\"16.5\">y</text></svg></span>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -47612,7 +47688,7 @@ window.BANKMATO2 = [
     "poang": "1/2/0",
     "miniräknare": true,
     "geogebra": true,
-    "t": "<p>Funktionen ges av</p><p>\\[f(x)=\\frac{x^2+1}{x-2}.\\]</p><p>a) Bestäm funktionens lodräta och sneda asymptot.<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Bestäm funktionens två extrempunkter.</p>",
+    "t": "<p>För funktionen \\(f\\) gäller att</p><p>\\[f(x)=\\frac{x^2+1}{x-2}.\\]</p><p>a) Bestäm funktionens lodräta och sneda asymptot.<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Bestäm funktionens två extrempunkter.</p>",
     "kgInstruktion": "Avrunda till tre decimaler.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dividera täljaren med nämnaren</p><div class=\"facit-matte\">\\[x^2+1=(x-2)(x+2)+5\\]</div><div class=\"facit-matte\">\\[f(x)=x+2+\\frac{5}{x-2}\\]</div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lodrät asymptot: nämnaren är 0 men inte täljaren</p><div class=\"facit-matte\">\\[x-2=0\\]</div><div class=\"facit-matte\">\\[x=2\\]</div></li><li><p class=\"facit-rubrik\">Sned asymptot: bråktermen går mot 0 när \\(|x|\\) är stort</p><div class=\"facit-matte\">\\[\\frac{5}{x-2}\\to0\\]</div><p>Grafen närmar sig linjen \\(y=x+2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=2\\) och \\(y=x+2\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera och sätt derivatan lika med 0</p><div class=\"facit-matte\">\\[f'(x)=1-\\frac{5}{(x-2)^2}=0\\]</div><div class=\"facit-matte\">\\[(x-2)^2=5\\]</div><div class=\"facit-matte\">\\[x=2\\pm\\sqrt5\\]</div></li><li><p class=\"facit-rubrik\">Undersök derivatans tecken</p><p>Derivatan byter från plus till minus i \\(2-\\sqrt5\\) och från minus till plus i \\(2+\\sqrt5\\).</p></li><li><p class=\"facit-rubrik\">Bestäm \\(y\\)-koordinaterna</p><div class=\"facit-matte\">\\[f(2-\\sqrt5)=4-\\sqrt5-\\frac{5}{\\sqrt5}=4-2\\sqrt5\\approx-0{,}472\\]</div><div class=\"facit-matte\">\\[f(2+\\sqrt5)=4+\\sqrt5+\\frac{5}{\\sqrt5}=4+2\\sqrt5\\approx8{,}472\\]</div><p><svg style=\"width:100%;max-width:430px\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 270\" role=\"img\" aria-label=\"Graf till funktionen i lösningen\"><rect x=\"1\" y=\"1\" width=\"428\" height=\"268\" fill=\"white\"/><path d=\"M55.0 40V220M55 220.0H385\" stroke=\"#d5dce3\"/><text x=\"55.0\" y=\"242\" text-anchor=\"middle\" fill=\"#172033\" font-size=\"13\">−4</text><text x=\"45\" y=\"224.0\" text-anchor=\"end\" fill=\"#172033\" font-size=\"13\">−6</text><path d=\"M121.0 40V220M55 184.0H385\" stroke=\"#d5dce3\"/><text x=\"121.0\" y=\"242\" text-anchor=\"middle\" fill=\"#172033\" font-size=\"13\">−2</text><text x=\"45\" y=\"188.0\" text-anchor=\"end\" fill=\"#172033\" font-size=\"13\">−2</text><path d=\"M187.0 40V220M55 148.0H385\" stroke=\"#d5dce3\"/><text x=\"187.0\" y=\"242\" text-anchor=\"middle\" fill=\"#172033\" font-size=\"13\">0</text><text x=\"45\" y=\"152.0\" text-anchor=\"end\" fill=\"#172033\" font-size=\"13\">2</text><path d=\"M253.0 40V220M55 112.0H385\" stroke=\"#d5dce3\"/><text x=\"253.0\" y=\"242\" text-anchor=\"middle\" fill=\"#172033\" font-size=\"13\">2</text><text x=\"45\" y=\"116.0\" text-anchor=\"end\" fill=\"#172033\" font-size=\"13\">6</text><path d=\"M319.0 40V220M55 76.0H385\" stroke=\"#d5dce3\"/><text x=\"319.0\" y=\"242\" text-anchor=\"middle\" fill=\"#172033\" font-size=\"13\">4</text><text x=\"45\" y=\"80.0\" text-anchor=\"end\" fill=\"#172033\" font-size=\"13\">10</text><path d=\"M385.0 40V220M55 40.0H385\" stroke=\"#d5dce3\"/><text x=\"385.0\" y=\"242\" text-anchor=\"middle\" fill=\"#172033\" font-size=\"13\">6</text><text x=\"45\" y=\"44.0\" text-anchor=\"end\" fill=\"#172033\" font-size=\"13\">14</text><path d=\"M187.0 40V220\" stroke=\"#172033\"/><path d=\"M55 166.0H385\" stroke=\"#172033\"/><polyline points=\"55.00,191.50 55.21,191.45 55.41,191.40 55.62,191.35 55.82,191.31 56.03,191.26 56.24,191.21 56.44,191.16 56.65,191.11 56.86,191.06 57.06,191.02 57.27,190.97 57.48,190.92 57.68,190.87 57.89,190.82 58.09,190.78 58.30,190.73 58.51,190.68 58.71,190.63 58.92,190.58 59.12,190.53 59.33,190.49 59.54,190.44 59.74,190.39 59.95,190.34 60.16,190.29 60.36,190.25 60.57,190.20 60.77,190.15 60.98,190.10 61.19,190.05 61.39,190.01 61.60,189.96 61.81,189.91 62.01,189.86 62.22,189.82 62.43,189.77 62.63,189.72 62.84,189.67 63.04,189.62 63.25,189.58 63.46,189.53 63.66,189.48 63.87,189.43 64.08,189.39 64.28,189.34 64.49,189.29 64.69,189.24 64.90,189.19 65.11,189.15 65.31,189.10 65.52,189.05 65.73,189.00 65.93,188.96 66.14,188.91 66.34,188.86 66.55,188.81 66.76,188.77 66.96,188.72 67.17,188.67 67.38,188.62 67.58,188.58 67.79,188.53 67.99,188.48 68.20,188.44 68.41,188.39 68.61,188.34 68.82,188.29 69.02,188.25 69.23,188.20 69.44,188.15 69.64,188.11 69.85,188.06 70.06,188.01 70.26,187.96 70.47,187.92 70.67,187.87 70.88,187.82 71.09,187.78 71.29,187.73 71.50,187.68 71.71,187.63 71.91,187.59 72.12,187.54 72.32,187.49 72.53,187.45 72.74,187.40 72.94,187.35 73.15,187.31 73.36,187.26 73.56,187.21 73.77,187.17 73.98,187.12 74.18,187.07 74.39,187.03 74.59,186.98 74.80,186.93 75.01,186.89 75.21,186.84 75.42,186.79 75.62,186.75 75.83,186.70 76.04,186.65 76.24,186.61 76.45,186.56 76.66,186.51 76.86,186.47 77.07,186.42 77.27,186.38 77.48,186.33 77.69,186.28 77.89,186.24 78.10,186.19 78.31,186.14 78.51,186.10 78.72,186.05 78.93,186.01 79.13,185.96 79.34,185.91 79.54,185.87 79.75,185.82 79.96,185.78 80.16,185.73 80.37,185.68 80.57,185.64 80.78,185.59 80.99,185.55 81.19,185.50 81.40,185.45 81.61,185.41 81.81,185.36 82.02,185.32 82.23,185.27 82.43,185.22 82.64,185.18 82.84,185.13 83.05,185.09 83.26,185.04 83.46,185.00 83.67,184.95 83.88,184.91 84.08,184.86 84.29,184.81 84.49,184.77 84.70,184.72 84.91,184.68 85.11,184.63 85.32,184.59 85.52,184.54 85.73,184.50 85.94,184.45 86.14,184.41 86.35,184.36 86.56,184.32 86.76,184.27 86.97,184.23 87.18,184.18 87.38,184.14 87.59,184.09 87.79,184.05 88.00,184.00 88.21,183.96 88.41,183.91 88.62,183.87 88.82,183.82 89.03,183.78 89.24,183.73 89.44,183.69 89.65,183.64 89.86,183.60 90.06,183.55 90.27,183.51 90.48,183.46 90.68,183.42 90.89,183.37 91.09,183.33 91.30,183.28 91.51,183.24 91.71,183.19 91.92,183.15 92.12,183.11 92.33,183.06 92.54,183.02 92.74,182.97 92.95,182.93 93.16,182.88 93.36,182.84 93.57,182.80 93.77,182.75 93.98,182.71 94.19,182.66 94.39,182.62 94.60,182.57 94.81,182.53 95.01,182.49 95.22,182.44 95.43,182.40 95.63,182.36 95.84,182.31 96.04,182.27 96.25,182.22 96.46,182.18 96.66,182.14 96.87,182.09 97.07,182.05 97.28,182.01 97.49,181.96 97.69,181.92 97.90,181.87 98.11,181.83 98.31,181.79 98.52,181.74 98.73,181.70 98.93,181.66 99.14,181.61 99.34,181.57 99.55,181.53 99.76,181.48 99.96,181.44 100.17,181.40 100.38,181.35 100.58,181.31 100.79,181.27 100.99,181.23 101.20,181.18 101.41,181.14 101.61,181.10 101.82,181.05 102.02,181.01 102.23,180.97 102.44,180.93 102.64,180.88 102.85,180.84 103.06,180.80 103.26,180.75 103.47,180.71 103.68,180.67 103.88,180.63 104.09,180.58 104.29,180.54 104.50,180.50 104.71,180.46 104.91,180.42 105.12,180.37 105.32,180.33 105.53,180.29 105.74,180.25 105.94,180.20 106.15,180.16 106.36,180.12 106.56,180.08 106.77,180.04 106.98,179.99 107.18,179.95 107.39,179.91 107.59,179.87 107.80,179.83 108.01,179.79 108.21,179.74 108.42,179.70 108.62,179.66 108.83,179.62 109.04,179.58 109.24,179.54 109.45,179.49 109.66,179.45 109.86,179.41 110.07,179.37 110.27,179.33 110.48,179.29 110.69,179.25 110.89,179.21 111.10,179.17 111.31,179.12 111.51,179.08 111.72,179.04 111.92,179.00 112.13,178.96 112.34,178.92 112.54,178.88 112.75,178.84 112.96,178.80 113.16,178.76 113.37,178.72 113.58,178.68 113.78,178.64 113.99,178.59 114.19,178.55 114.40,178.51 114.61,178.47 114.81,178.43 115.02,178.39 115.23,178.35 115.43,178.31 115.64,178.27 115.84,178.23 116.05,178.19 116.26,178.15 116.46,178.11 116.67,178.07 116.88,178.03 117.08,177.99 117.29,177.95 117.49,177.92 117.70,177.88 117.91,177.84 118.11,177.80 118.32,177.76 118.52,177.72 118.73,177.68 118.94,177.64 119.14,177.60 119.35,177.56 119.56,177.52 119.76,177.48 119.97,177.44 120.17,177.41 120.38,177.37 120.59,177.33 120.79,177.29 121.00,177.25 121.21,177.21 121.41,177.17 121.62,177.13 121.83,177.10 122.03,177.06 122.24,177.02 122.44,176.98 122.65,176.94 122.86,176.90 123.06,176.87 123.27,176.83 123.48,176.79 123.68,176.75 123.89,176.71 124.09,176.68 124.30,176.64 124.51,176.60 124.71,176.56 124.92,176.53 125.12,176.49 125.33,176.45 125.54,176.41 125.74,176.38 125.95,176.34 126.16,176.30 126.36,176.26 126.57,176.23 126.77,176.19 126.98,176.15 127.19,176.12 127.39,176.08 127.60,176.04 127.81,176.01 128.01,175.97 128.22,175.93 128.43,175.90 128.63,175.86 128.84,175.82 129.04,175.79 129.25,175.75 129.46,175.71 129.66,175.68 129.87,175.64 130.07,175.61 130.28,175.57 130.49,175.53 130.69,175.50 130.90,175.46 131.11,175.43 131.31,175.39 131.52,175.36 131.73,175.32 131.93,175.28 132.14,175.25 132.34,175.21 132.55,175.18 132.76,175.14 132.96,175.11 133.17,175.07 133.38,175.04 133.58,175.00 133.79,174.97 133.99,174.93 134.20,174.90 134.41,174.87 134.61,174.83 134.82,174.80 135.02,174.76 135.23,174.73 135.44,174.69 135.64,174.66 135.85,174.63 136.06,174.59 136.26,174.56 136.47,174.52 136.68,174.49 136.88,174.46 137.09,174.42 137.29,174.39 137.50,174.36 137.71,174.32 137.91,174.29 138.12,174.26 138.32,174.22 138.53,174.19 138.74,174.16 138.94,174.13 139.15,174.09 139.36,174.06 139.56,174.03 139.77,174.00 139.98,173.96 140.18,173.93 140.39,173.90 140.59,173.87 140.80,173.84 141.01,173.80 141.21,173.77 141.42,173.74 141.62,173.71 141.83,173.68 142.04,173.65 142.24,173.61 142.45,173.58 142.66,173.55 142.86,173.52 143.07,173.49 143.27,173.46 143.48,173.43 143.69,173.40 143.89,173.37 144.10,173.34 144.31,173.31 144.51,173.28 144.72,173.25 144.93,173.22 145.13,173.19 145.34,173.16 145.54,173.13 145.75,173.10 145.96,173.07 146.16,173.04 146.37,173.01 146.57,172.98 146.78,172.95 146.99,172.92 147.19,172.89 147.40,172.86 147.61,172.83 147.81,172.81 148.02,172.78 148.23,172.75 148.43,172.72 148.64,172.69 148.84,172.66 149.05,172.64 149.26,172.61 149.46,172.58 149.67,172.55 149.88,172.52 150.08,172.50 150.29,172.47 150.49,172.44 150.70,172.42 150.91,172.39 151.11,172.36 151.32,172.34 151.52,172.31 151.73,172.28 151.94,172.26 152.14,172.23 152.35,172.20 152.56,172.18 152.76,172.15 152.97,172.13 153.18,172.10 153.38,172.08 153.59,172.05 153.79,172.03 154.00,172.00 154.21,171.98 154.41,171.95 154.62,171.93 154.82,171.90 155.03,171.88 155.24,171.85 155.44,171.83 155.65,171.80 155.86,171.78 156.06,171.76 156.27,171.73 156.48,171.71 156.68,171.69 156.89,171.66 157.09,171.64 157.30,171.62 157.51,171.59 157.71,171.57 157.92,171.55 158.12,171.53 158.33,171.51 158.54,171.48 158.74,171.46 158.95,171.44 159.16,171.42 159.36,171.40 159.57,171.38 159.78,171.35 159.98,171.33 160.19,171.31 160.39,171.29 160.60,171.27 160.81,171.25 161.01,171.23 161.22,171.21 161.43,171.19 161.63,171.17 161.84,171.15 162.04,171.13 162.25,171.11 162.46,171.09 162.66,171.08 162.87,171.06 163.07,171.04 163.28,171.02 163.49,171.00 163.69,170.98 163.90,170.97 164.11,170.95 164.31,170.93 164.52,170.91 164.72,170.90 164.93,170.88 165.14,170.86 165.34,170.85 165.55,170.83 165.76,170.82 165.96,170.80 166.17,170.78 166.38,170.77 166.58,170.75 166.79,170.74 166.99,170.72 167.20,170.71 167.41,170.69 167.61,170.68 167.82,170.66 168.03,170.65 168.23,170.64 168.44,170.62 168.64,170.61 168.85,170.60 169.06,170.58 169.26,170.57 169.47,170.56 169.68,170.55 169.88,170.53 170.09,170.52 170.29,170.51 170.50,170.50 170.71,170.49 170.91,170.48 171.12,170.47 171.32,170.46 171.53,170.45 171.74,170.44 171.94,170.43 172.15,170.42 172.36,170.41 172.56,170.40 172.77,170.39 172.97,170.38 173.18,170.37 173.39,170.37 173.59,170.36 173.80,170.35 174.01,170.34 174.21,170.34 174.42,170.33 174.62,170.32 174.83,170.32 175.04,170.31 175.24,170.30 175.45,170.30 175.66,170.29 175.86,170.29 176.07,170.28 176.28,170.28 176.48,170.28 176.69,170.27 176.89,170.27 177.10,170.27 177.31,170.26 177.51,170.26 177.72,170.26 177.93,170.26 178.13,170.25 178.34,170.25 178.54,170.25 178.75,170.25 178.96,170.25 179.16,170.25 179.37,170.25 179.57,170.25 179.78,170.25 179.99,170.25 180.19,170.25 180.40,170.25 180.61,170.26 180.81,170.26 181.02,170.26 181.22,170.26 181.43,170.27 181.64,170.27 181.84,170.28 182.05,170.28 182.26,170.29 182.46,170.29 182.67,170.30 182.88,170.30 183.08,170.31 183.29,170.31 183.49,170.32 183.70,170.33 183.91,170.34 184.11,170.34 184.32,170.35 184.53,170.36 184.73,170.37 184.94,170.38 185.14,170.39 185.35,170.40 185.56,170.41 185.76,170.42 185.97,170.44 186.18,170.45 186.38,170.46 186.59,170.47 186.79,170.49 187.00,170.50 187.21,170.51 187.41,170.53 187.62,170.54 187.83,170.56 188.03,170.58 188.24,170.59 188.44,170.61 188.65,170.63 188.86,170.64 189.06,170.66 189.27,170.68 189.47,170.70 189.68,170.72 189.89,170.74 190.09,170.76 190.30,170.78 190.51,170.81 190.71,170.83 190.92,170.85 191.12,170.88 191.33,170.90 191.54,170.92 191.74,170.95 191.95,170.97 192.16,171.00 192.36,171.03 192.57,171.05 192.78,171.08 192.98,171.11 193.19,171.14 193.39,171.17 193.60,171.20 193.81,171.23 194.01,171.26 194.22,171.29 194.42,171.33 194.63,171.36 194.84,171.39 195.04,171.43 195.25,171.46 195.46,171.50 195.66,171.54 195.87,171.57 196.08,171.61 196.28,171.65 196.49,171.69 196.69,171.73 196.90,171.77 197.11,171.81 197.31,171.85 197.52,171.90 197.72,171.94 197.93,171.99 198.14,172.03 198.34,172.08 198.55,172.12 198.76,172.17 198.96,172.22 199.17,172.27 199.38,172.32 199.58,172.37 199.79,172.42 199.99,172.47 200.20,172.53 200.41,172.58 200.61,172.63 200.82,172.69 201.03,172.75 201.23,172.80 201.44,172.86 201.64,172.92 201.85,172.98 202.06,173.04 202.26,173.11 202.47,173.17 202.67,173.23 202.88,173.30 203.09,173.36 203.29,173.43 203.50,173.50 203.71,173.57 203.91,173.64 204.12,173.71 204.33,173.78 204.53,173.86 204.74,173.93 204.94,174.01 205.15,174.08 205.36,174.16 205.56,174.24 205.77,174.32 205.97,174.40 206.18,174.49 206.39,174.57 206.59,174.66 206.80,174.74 207.01,174.83 207.21,174.92 207.42,175.01 207.62,175.10 207.83,175.20 208.04,175.29 208.24,175.39 208.45,175.48 208.66,175.58 208.86,175.68 209.07,175.78 209.28,175.89 209.48,175.99 209.69,176.10 209.89,176.21 210.10,176.32 210.31,176.43 210.51,176.54 210.72,176.65 210.92,176.77 211.13,176.89 211.34,177.01 211.54,177.13 211.75,177.25 211.96,177.37 212.16,177.50 212.37,177.63 212.58,177.76 212.78,177.89 212.99,178.03 213.19,178.16 213.40,178.30 213.61,178.44 213.81,178.58 214.02,178.73 214.22,178.87 214.43,179.02 214.64,179.17 214.84,179.33 215.05,179.48 215.26,179.64 215.46,179.80 215.67,179.96 215.88,180.12 216.08,180.29 216.29,180.46 216.49,180.63 216.70,180.81 216.91,180.99 217.11,181.17 217.32,181.35 217.53,181.54 217.73,181.72 217.94,181.92 218.14,182.11 218.35,182.31 218.56,182.51 218.76,182.71 218.97,182.92 219.17,183.13 219.38,183.34 219.59,183.56 219.79,183.78 220.00,184.00 220.21,184.23 220.41,184.46 220.62,184.69 220.83,184.93 221.03,185.17 221.24,185.42 221.44,185.67 221.65,185.92 221.86,186.18 222.06,186.44 222.27,186.70 222.47,186.97 222.68,187.25 222.89,187.53 223.09,187.81 223.30,188.10 223.51,188.39 223.71,188.69 223.92,189.00 224.12,189.30 224.33,189.62 224.54,189.94 224.74,190.26 224.95,190.59 225.16,190.93 225.36,191.27 225.57,191.62 225.78,191.97 225.98,192.33 226.19,192.70 226.39,193.07 226.60,193.45 226.81,193.84 227.01,194.23 227.22,194.63 227.42,195.04 227.63,195.46 227.84,195.88 228.04,196.31 228.25,196.75 228.46,197.20 228.66,197.65 228.87,198.12 229.08,198.59 229.28,199.08 229.49,199.57 229.69,200.07 229.90,200.59 230.11,201.11 230.31,201.64 230.52,202.19 230.72,202.74 230.93,203.31 231.14,203.89 231.34,204.48 231.55,205.08 231.76,205.70 231.96,206.33 232.17,206.97 232.38,207.62 232.58,208.30 232.79,208.98 232.99,209.68 233.20,210.40 233.41,211.13 233.61,211.88 233.82,212.65 234.03,213.44 234.23,214.24 234.44,215.06 234.64,215.91 234.85,216.77 235.06,217.65 235.26,218.56 235.47,219.49\" fill=\"none\" stroke=\"#246b91\" stroke-width=\"2\"/><polyline points=\"270.53,40.51 270.74,41.44 270.94,42.35 271.15,43.23 271.36,44.09 271.56,44.94 271.77,45.76 271.98,46.56 272.18,47.35 272.39,48.12 272.59,48.87 272.80,49.60 273.01,50.32 273.21,51.02 273.42,51.70 273.62,52.38 273.83,53.03 274.04,53.67 274.24,54.30 274.45,54.92 274.66,55.52 274.86,56.11 275.07,56.69 275.27,57.26 275.48,57.81 275.69,58.36 275.89,58.89 276.10,59.41 276.31,59.93 276.51,60.43 276.72,60.92 276.93,61.41 277.13,61.88 277.34,62.35 277.54,62.80 277.75,63.25 277.96,63.69 278.16,64.12 278.37,64.54 278.57,64.96 278.78,65.37 278.99,65.77 279.19,66.16 279.40,66.55 279.61,66.93 279.81,67.30 280.02,67.67 280.23,68.03 280.43,68.38 280.64,68.73 280.84,69.07 281.05,69.41 281.26,69.74 281.46,70.06 281.67,70.38 281.88,70.70 282.08,71.00 282.29,71.31 282.49,71.61 282.70,71.90 282.91,72.19 283.11,72.47 283.32,72.75 283.52,73.03 283.73,73.30 283.94,73.56 284.14,73.82 284.35,74.08 284.56,74.33 284.76,74.58 284.97,74.83 285.18,75.07 285.38,75.31 285.59,75.54 285.79,75.77 286.00,76.00 286.21,76.22 286.41,76.44 286.62,76.66 286.82,76.87 287.03,77.08 287.24,77.29 287.44,77.49 287.65,77.69 287.86,77.89 288.06,78.08 288.27,78.28 288.48,78.46 288.68,78.65 288.89,78.83 289.09,79.01 289.30,79.19 289.51,79.37 289.71,79.54 289.92,79.71 290.12,79.88 290.33,80.04 290.54,80.20 290.74,80.36 290.95,80.52 291.16,80.67 291.36,80.83 291.57,80.98 291.77,81.13 291.98,81.27 292.19,81.42 292.39,81.56 292.60,81.70 292.81,81.84 293.01,81.97 293.22,82.11 293.43,82.24 293.63,82.37 293.84,82.50 294.04,82.63 294.25,82.75 294.46,82.87 294.66,82.99 294.87,83.11 295.07,83.23 295.28,83.35 295.49,83.46 295.69,83.57 295.90,83.68 296.11,83.79 296.31,83.90 296.52,84.01 296.73,84.11 296.93,84.22 297.14,84.32 297.34,84.42 297.55,84.52 297.76,84.61 297.96,84.71 298.17,84.80 298.38,84.90 298.58,84.99 298.79,85.08 298.99,85.17 299.20,85.26 299.41,85.34 299.61,85.43 299.82,85.51 300.02,85.60 300.23,85.68 300.44,85.76 300.64,85.84 300.85,85.92 301.06,85.99 301.26,86.07 301.47,86.14 301.68,86.22 301.88,86.29 302.09,86.36 302.29,86.43 302.50,86.50 302.71,86.57 302.91,86.64 303.12,86.70 303.32,86.77 303.53,86.83 303.74,86.89 303.94,86.96 304.15,87.02 304.36,87.08 304.56,87.14 304.77,87.20 304.98,87.25 305.18,87.31 305.39,87.37 305.59,87.42 305.80,87.47 306.01,87.53 306.21,87.58 306.42,87.63 306.62,87.68 306.83,87.73 307.04,87.78 307.24,87.83 307.45,87.88 307.66,87.92 307.86,87.97 308.07,88.01 308.27,88.06 308.48,88.10 308.69,88.15 308.89,88.19 309.10,88.23 309.31,88.27 309.51,88.31 309.72,88.35 309.93,88.39 310.13,88.43 310.34,88.46 310.54,88.50 310.75,88.54 310.96,88.57 311.16,88.61 311.37,88.64 311.57,88.67 311.78,88.71 311.99,88.74 312.19,88.77 312.40,88.80 312.61,88.83 312.81,88.86 313.02,88.89 313.23,88.92 313.43,88.95 313.64,88.97 313.84,89.00 314.05,89.03 314.26,89.05 314.46,89.08 314.67,89.10 314.88,89.12 315.08,89.15 315.29,89.17 315.49,89.19 315.70,89.22 315.91,89.24 316.11,89.26 316.32,89.28 316.52,89.30 316.73,89.32 316.94,89.34 317.14,89.36 317.35,89.37 317.56,89.39 317.76,89.41 317.97,89.42 318.18,89.44 318.38,89.46 318.59,89.47 318.79,89.49 319.00,89.50 319.21,89.51 319.41,89.53 319.62,89.54 319.82,89.55 320.03,89.56 320.24,89.58 320.44,89.59 320.65,89.60 320.86,89.61 321.06,89.62 321.27,89.63 321.47,89.64 321.68,89.65 321.89,89.66 322.09,89.66 322.30,89.67 322.51,89.68 322.71,89.69 322.92,89.69 323.12,89.70 323.33,89.70 323.54,89.71 323.74,89.71 323.95,89.72 324.16,89.72 324.36,89.73 324.57,89.73 324.78,89.74 324.98,89.74 325.19,89.74 325.39,89.74 325.60,89.75 325.81,89.75 326.01,89.75 326.22,89.75 326.43,89.75 326.63,89.75 326.84,89.75 327.04,89.75 327.25,89.75 327.46,89.75 327.66,89.75 327.87,89.75 328.07,89.74 328.28,89.74 328.49,89.74 328.69,89.74 328.90,89.73 329.11,89.73 329.31,89.73 329.52,89.72 329.72,89.72 329.93,89.72 330.14,89.71 330.34,89.71 330.55,89.70 330.76,89.70 330.96,89.69 331.17,89.68 331.38,89.68 331.58,89.67 331.79,89.66 331.99,89.66 332.20,89.65 332.41,89.64 332.61,89.63 332.82,89.63 333.03,89.62 333.23,89.61 333.44,89.60 333.64,89.59 333.85,89.58 334.06,89.57 334.26,89.56 334.47,89.55 334.68,89.54 334.88,89.53 335.09,89.52 335.29,89.51 335.50,89.50 335.71,89.49 335.91,89.48 336.12,89.47 336.32,89.45 336.53,89.44 336.74,89.43 336.94,89.42 337.15,89.40 337.36,89.39 337.56,89.38 337.77,89.36 337.97,89.35 338.18,89.34 338.39,89.32 338.59,89.31 338.80,89.29 339.01,89.28 339.21,89.26 339.42,89.25 339.62,89.23 339.83,89.22 340.04,89.20 340.24,89.18 340.45,89.17 340.66,89.15 340.86,89.14 341.07,89.12 341.28,89.10 341.48,89.09 341.69,89.07 341.89,89.05 342.10,89.03 342.31,89.02 342.51,89.00 342.72,88.98 342.93,88.96 343.13,88.94 343.34,88.92 343.54,88.91 343.75,88.89 343.96,88.87 344.16,88.85 344.37,88.83 344.57,88.81 344.78,88.79 344.99,88.77 345.19,88.75 345.40,88.73 345.61,88.71 345.81,88.69 346.02,88.67 346.22,88.65 346.43,88.62 346.64,88.60 346.84,88.58 347.05,88.56 347.26,88.54 347.46,88.52 347.67,88.49 347.88,88.47 348.08,88.45 348.29,88.43 348.49,88.41 348.70,88.38 348.91,88.36 349.11,88.34 349.32,88.31 349.53,88.29 349.73,88.27 349.94,88.24 350.14,88.22 350.35,88.20 350.56,88.17 350.76,88.15 350.97,88.12 351.18,88.10 351.38,88.07 351.59,88.05 351.79,88.02 352.00,88.00 352.21,87.97 352.41,87.95 352.62,87.92 352.82,87.90 353.03,87.87 353.24,87.85 353.44,87.82 353.65,87.80 353.86,87.77 354.06,87.74 354.27,87.72 354.47,87.69 354.68,87.66 354.89,87.64 355.09,87.61 355.30,87.58 355.51,87.56 355.71,87.53 355.92,87.50 356.12,87.47 356.33,87.45 356.54,87.42 356.74,87.39 356.95,87.36 357.16,87.34 357.36,87.31 357.57,87.28 357.78,87.25 357.98,87.22 358.19,87.19 358.39,87.17 358.60,87.14 358.81,87.11 359.01,87.08 359.22,87.05 359.43,87.02 359.63,86.99 359.84,86.96 360.04,86.93 360.25,86.90 360.46,86.87 360.66,86.84 360.87,86.81 361.07,86.78 361.28,86.75 361.49,86.72 361.69,86.69 361.90,86.66 362.11,86.63 362.31,86.60 362.52,86.57 362.72,86.54 362.93,86.51 363.14,86.48 363.34,86.45 363.55,86.42 363.76,86.39 363.96,86.35 364.17,86.32 364.38,86.29 364.58,86.26 364.79,86.23 364.99,86.20 365.20,86.16 365.41,86.13 365.61,86.10 365.82,86.07 366.03,86.04 366.23,86.00 366.44,85.97 366.64,85.94 366.85,85.91 367.06,85.87 367.26,85.84 367.47,85.81 367.68,85.78 367.88,85.74 368.09,85.71 368.29,85.68 368.50,85.64 368.71,85.61 368.91,85.58 369.12,85.54 369.32,85.51 369.53,85.48 369.74,85.44 369.94,85.41 370.15,85.37 370.36,85.34 370.56,85.31 370.77,85.27 370.97,85.24 371.18,85.20 371.39,85.17 371.59,85.13 371.80,85.10 372.01,85.07 372.21,85.03 372.42,85.00 372.62,84.96 372.83,84.93 373.04,84.89 373.24,84.86 373.45,84.82 373.66,84.79 373.86,84.75 374.07,84.72 374.28,84.68 374.48,84.64 374.69,84.61 374.89,84.57 375.10,84.54 375.31,84.50 375.51,84.47 375.72,84.43 375.93,84.39 376.13,84.36 376.34,84.32 376.54,84.29 376.75,84.25 376.96,84.21 377.16,84.18 377.37,84.14 377.57,84.10 377.78,84.07 377.99,84.03 378.19,83.99 378.40,83.96 378.61,83.92 378.81,83.88 379.02,83.85 379.22,83.81 379.43,83.77 379.64,83.74 379.84,83.70 380.05,83.66 380.26,83.62 380.46,83.59 380.67,83.55 380.88,83.51 381.08,83.47 381.29,83.44 381.49,83.40 381.70,83.36 381.91,83.32 382.11,83.29 382.32,83.25 382.53,83.21 382.73,83.17 382.94,83.13 383.14,83.10 383.35,83.06 383.56,83.02 383.76,82.98 383.97,82.94 384.18,82.90 384.38,82.87 384.59,82.83 384.79,82.79 385.00,82.75\" fill=\"none\" stroke=\"#246b91\" stroke-width=\"2\"/><text x=\"400\" y=\"242\" fill=\"#172033\" font-size=\"14\">x</text><text x=\"30\" y=\"25\" fill=\"#172033\" font-size=\"14\">y</text></svg></p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Maximipunkten är cirka \\((-0{,}236;\\ -0{,}472)\\) och minimipunkten är cirka \\((4{,}236;\\ 8{,}472)\\).</p></div></div></div>",
     "familj": "Grafanalys av specialfunktioner",
@@ -47652,7 +47728,7 @@ window.BANKMATO2 = [
     "familjNyckel": "olika_grafer__grafanalys_av_specialfunktioner",
     "ledtrad": "<p>Vad blir funktionen när du har delat täljaren med nämnaren? Hur hjälper den formen dig i båda uppgifterna?</p>",
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Funktionen ges av</p><p>\\[f(x)=\\frac{x^2+1}{x-2}.\\]</p>",
+    "spelIntro": "<p>För funktionen \\(f\\) gäller att</p><p>\\[f(x)=\\frac{x^2+1}{x-2}.\\]</p>",
     "spelDelar": [
       {
         "etikett": "a",
@@ -47753,7 +47829,7 @@ window.BANKMATO2 = [
     "poang": "0/3/0",
     "miniräknare": true,
     "geogebra": true,
-    "t": "<p>Funktionen \\(f\\) ges av</p><p>\\[f(x)=x+\\frac1{x-1}.\\]</p><p>Bestäm asymptoter och eventuella extrempunkter. Beskriv sedan hur grafens två grenar ser ut.</p><span class=\"fig\"><svg width=\"510\" height=\"340\" viewBox=\"0 0 510 340\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Graderat koordinatsystem för att skissa f(x) = x + 1/(x − 1)\"><rect x=\"1\" y=\"1\" width=\"508\" height=\"338\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><line x1=\"46.0\" y1=\"30.0\" x2=\"46.0\" y2=\"302.0\" stroke=\"#EEF1F3\" stroke-width=\"1\"/><line x1=\"87.8\" y1=\"30.0\" x2=\"87.8\" y2=\"302.0\" stroke=\"#EEF1F3\" stroke-width=\"1\"/><line x1=\"129.6\" y1=\"30.0\" x2=\"129.6\" y2=\"302.0\" stroke=\"#EEF1F3\" stroke-width=\"1\"/><line x1=\"171.4\" y1=\"30.0\" x2=\"171.4\" y2=\"302.0\" stroke=\"#EEF1F3\" stroke-width=\"1\"/><line x1=\"213.2\" y1=\"30.0\" x2=\"213.2\" y2=\"302.0\" stroke=\"#EEF1F3\" stroke-width=\"1\"/><line x1=\"255.0\" y1=\"30.0\" x2=\"255.0\" y2=\"302.0\" stroke=\"#EEF1F3\" stroke-width=\"1\"/><line x1=\"296.8\" y1=\"30.0\" x2=\"296.8\" y2=\"302.0\" stroke=\"#EEF1F3\" stroke-width=\"1\"/><line x1=\"338.6\" y1=\"30.0\" x2=\"338.6\" y2=\"302.0\" stroke=\"#EEF1F3\" stroke-width=\"1\"/><line x1=\"380.4\" y1=\"30.0\" x2=\"380.4\" y2=\"302.0\" stroke=\"#EEF1F3\" stroke-width=\"1\"/><line x1=\"422.2\" y1=\"30.0\" x2=\"422.2\" y2=\"302.0\" stroke=\"#EEF1F3\" stroke-width=\"1\"/><line x1=\"464.0\" y1=\"30.0\" x2=\"464.0\" y2=\"302.0\" stroke=\"#EEF1F3\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"302.0\" x2=\"464.0\" y2=\"302.0\" stroke=\"#EEF1F3\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"282.6\" x2=\"464.0\" y2=\"282.6\" stroke=\"#EEF1F3\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"263.1\" x2=\"464.0\" y2=\"263.1\" stroke=\"#EEF1F3\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"243.7\" x2=\"464.0\" y2=\"243.7\" stroke=\"#EEF1F3\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"224.3\" x2=\"464.0\" y2=\"224.3\" stroke=\"#EEF1F3\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"204.9\" x2=\"464.0\" y2=\"204.9\" stroke=\"#EEF1F3\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"185.4\" x2=\"464.0\" y2=\"185.4\" stroke=\"#EEF1F3\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"166.0\" x2=\"464.0\" y2=\"166.0\" stroke=\"#EEF1F3\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"146.6\" x2=\"464.0\" y2=\"146.6\" stroke=\"#EEF1F3\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"127.1\" x2=\"464.0\" y2=\"127.1\" stroke=\"#EEF1F3\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"107.7\" x2=\"464.0\" y2=\"107.7\" stroke=\"#EEF1F3\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"88.3\" x2=\"464.0\" y2=\"88.3\" stroke=\"#EEF1F3\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"68.9\" x2=\"464.0\" y2=\"68.9\" stroke=\"#EEF1F3\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"49.4\" x2=\"464.0\" y2=\"49.4\" stroke=\"#EEF1F3\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"30.0\" x2=\"464.0\" y2=\"30.0\" stroke=\"#EEF1F3\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"185.4\" x2=\"464.0\" y2=\"185.4\" stroke=\"#2B2527\" stroke-width=\"1.7\"/><line x1=\"213.2\" y1=\"302.0\" x2=\"213.2\" y2=\"30.0\" stroke=\"#2B2527\" stroke-width=\"1.7\"/><path d=\"M464.0 185.4 l-8 -4 v8 z\" fill=\"#2B2527\"/><path d=\"M213.2 30.0 l-4 8 h8 z\" fill=\"#2B2527\"/><text x=\"468.0\" y=\"176.4\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"18\" fill=\"#2B2527\">x</text><text x=\"222.2\" y=\"41.0\" font-family=\"sans-serif\" font-size=\"18\" fill=\"#2B2527\">y</text><line x1=\"46.0\" y1=\"181.9\" x2=\"46.0\" y2=\"188.9\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text x=\"46.0\" y=\"200.4\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linejoin=\"round\" fill=\"#fff\">−4</text><text x=\"46.0\" y=\"200.4\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#5C575E\">−4</text><line x1=\"87.8\" y1=\"181.9\" x2=\"87.8\" y2=\"188.9\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text x=\"87.8\" y=\"200.4\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linejoin=\"round\" fill=\"#fff\">−3</text><text x=\"87.8\" y=\"200.4\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#5C575E\">−3</text><line x1=\"129.6\" y1=\"181.9\" x2=\"129.6\" y2=\"188.9\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text x=\"129.6\" y=\"200.4\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linejoin=\"round\" fill=\"#fff\">−2</text><text x=\"129.6\" y=\"200.4\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#5C575E\">−2</text><line x1=\"171.4\" y1=\"181.9\" x2=\"171.4\" y2=\"188.9\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text x=\"171.4\" y=\"200.4\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linejoin=\"round\" fill=\"#fff\">−1</text><text x=\"171.4\" y=\"200.4\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#5C575E\">−1</text><line x1=\"255.0\" y1=\"181.9\" x2=\"255.0\" y2=\"188.9\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text x=\"255.0\" y=\"200.4\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linejoin=\"round\" fill=\"#fff\">1</text><text x=\"255.0\" y=\"200.4\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#5C575E\">1</text><line x1=\"296.8\" y1=\"181.9\" x2=\"296.8\" y2=\"188.9\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text x=\"296.8\" y=\"200.4\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linejoin=\"round\" fill=\"#fff\">2</text><text x=\"296.8\" y=\"200.4\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#5C575E\">2</text><line x1=\"338.6\" y1=\"181.9\" x2=\"338.6\" y2=\"188.9\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text x=\"338.6\" y=\"200.4\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linejoin=\"round\" fill=\"#fff\">3</text><text x=\"338.6\" y=\"200.4\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#5C575E\">3</text><line x1=\"380.4\" y1=\"181.9\" x2=\"380.4\" y2=\"188.9\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text x=\"380.4\" y=\"200.4\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linejoin=\"round\" fill=\"#fff\">4</text><text x=\"380.4\" y=\"200.4\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#5C575E\">4</text><line x1=\"422.2\" y1=\"181.9\" x2=\"422.2\" y2=\"188.9\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text x=\"422.2\" y=\"200.4\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linejoin=\"round\" fill=\"#fff\">5</text><text x=\"422.2\" y=\"200.4\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#5C575E\">5</text><line x1=\"464.0\" y1=\"181.9\" x2=\"464.0\" y2=\"188.9\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><line x1=\"209.7\" y1=\"302.0\" x2=\"216.7\" y2=\"302.0\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text x=\"205.2\" y=\"305.5\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linejoin=\"round\" fill=\"#fff\">−6</text><text x=\"205.2\" y=\"305.5\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#5C575E\">−6</text><line x1=\"209.7\" y1=\"282.6\" x2=\"216.7\" y2=\"282.6\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text x=\"205.2\" y=\"286.1\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linejoin=\"round\" fill=\"#fff\">−5</text><text x=\"205.2\" y=\"286.1\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#5C575E\">−5</text><line x1=\"209.7\" y1=\"263.1\" x2=\"216.7\" y2=\"263.1\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text x=\"205.2\" y=\"266.6\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linejoin=\"round\" fill=\"#fff\">−4</text><text x=\"205.2\" y=\"266.6\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#5C575E\">−4</text><line x1=\"209.7\" y1=\"243.7\" x2=\"216.7\" y2=\"243.7\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text x=\"205.2\" y=\"247.2\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linejoin=\"round\" fill=\"#fff\">−3</text><text x=\"205.2\" y=\"247.2\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#5C575E\">−3</text><line x1=\"209.7\" y1=\"224.3\" x2=\"216.7\" y2=\"224.3\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text x=\"205.2\" y=\"227.8\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linejoin=\"round\" fill=\"#fff\">−2</text><text x=\"205.2\" y=\"227.8\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#5C575E\">−2</text><line x1=\"209.7\" y1=\"204.9\" x2=\"216.7\" y2=\"204.9\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text x=\"205.2\" y=\"208.4\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linejoin=\"round\" fill=\"#fff\">−1</text><text x=\"205.2\" y=\"208.4\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#5C575E\">−1</text><line x1=\"209.7\" y1=\"166.0\" x2=\"216.7\" y2=\"166.0\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text x=\"205.2\" y=\"169.5\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linejoin=\"round\" fill=\"#fff\">1</text><text x=\"205.2\" y=\"169.5\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#5C575E\">1</text><line x1=\"209.7\" y1=\"146.6\" x2=\"216.7\" y2=\"146.6\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text x=\"205.2\" y=\"150.1\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linejoin=\"round\" fill=\"#fff\">2</text><text x=\"205.2\" y=\"150.1\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#5C575E\">2</text><line x1=\"209.7\" y1=\"127.1\" x2=\"216.7\" y2=\"127.1\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text x=\"205.2\" y=\"130.6\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linejoin=\"round\" fill=\"#fff\">3</text><text x=\"205.2\" y=\"130.6\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#5C575E\">3</text><line x1=\"209.7\" y1=\"107.7\" x2=\"216.7\" y2=\"107.7\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text x=\"205.2\" y=\"111.2\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linejoin=\"round\" fill=\"#fff\">4</text><text x=\"205.2\" y=\"111.2\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#5C575E\">4</text><line x1=\"209.7\" y1=\"88.3\" x2=\"216.7\" y2=\"88.3\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text x=\"205.2\" y=\"91.8\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linejoin=\"round\" fill=\"#fff\">5</text><text x=\"205.2\" y=\"91.8\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#5C575E\">5</text><line x1=\"209.7\" y1=\"68.9\" x2=\"216.7\" y2=\"68.9\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text x=\"205.2\" y=\"72.4\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linejoin=\"round\" fill=\"#fff\">6</text><text x=\"205.2\" y=\"72.4\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#5C575E\">6</text><line x1=\"209.7\" y1=\"49.4\" x2=\"216.7\" y2=\"49.4\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text x=\"205.2\" y=\"52.9\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linejoin=\"round\" fill=\"#fff\">7</text><text x=\"205.2\" y=\"52.9\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#5C575E\">7</text><line x1=\"209.7\" y1=\"30.0\" x2=\"216.7\" y2=\"30.0\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text x=\"205.2\" y=\"33.5\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linejoin=\"round\" fill=\"#fff\">8</text><text x=\"205.2\" y=\"33.5\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#5C575E\">8</text></svg></span>",
+    "t": "<p>För funktionen \\(f\\) gäller att</p><p>\\[f(x)=x+\\frac1{x-1}.\\]</p><p>Bestäm asymptoter och eventuella extrempunkter. Beskriv sedan hur grafens två grenar ser ut.</p><span class=\"fig\"><svg width=\"510\" height=\"340\" viewBox=\"0 0 510 340\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Graderat koordinatsystem för att skissa f(x) = x + 1/(x − 1)\"><rect x=\"1\" y=\"1\" width=\"508\" height=\"338\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><line x1=\"46.0\" y1=\"30.0\" x2=\"46.0\" y2=\"302.0\" stroke=\"#EEF1F3\" stroke-width=\"1\"/><line x1=\"87.8\" y1=\"30.0\" x2=\"87.8\" y2=\"302.0\" stroke=\"#EEF1F3\" stroke-width=\"1\"/><line x1=\"129.6\" y1=\"30.0\" x2=\"129.6\" y2=\"302.0\" stroke=\"#EEF1F3\" stroke-width=\"1\"/><line x1=\"171.4\" y1=\"30.0\" x2=\"171.4\" y2=\"302.0\" stroke=\"#EEF1F3\" stroke-width=\"1\"/><line x1=\"213.2\" y1=\"30.0\" x2=\"213.2\" y2=\"302.0\" stroke=\"#EEF1F3\" stroke-width=\"1\"/><line x1=\"255.0\" y1=\"30.0\" x2=\"255.0\" y2=\"302.0\" stroke=\"#EEF1F3\" stroke-width=\"1\"/><line x1=\"296.8\" y1=\"30.0\" x2=\"296.8\" y2=\"302.0\" stroke=\"#EEF1F3\" stroke-width=\"1\"/><line x1=\"338.6\" y1=\"30.0\" x2=\"338.6\" y2=\"302.0\" stroke=\"#EEF1F3\" stroke-width=\"1\"/><line x1=\"380.4\" y1=\"30.0\" x2=\"380.4\" y2=\"302.0\" stroke=\"#EEF1F3\" stroke-width=\"1\"/><line x1=\"422.2\" y1=\"30.0\" x2=\"422.2\" y2=\"302.0\" stroke=\"#EEF1F3\" stroke-width=\"1\"/><line x1=\"464.0\" y1=\"30.0\" x2=\"464.0\" y2=\"302.0\" stroke=\"#EEF1F3\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"302.0\" x2=\"464.0\" y2=\"302.0\" stroke=\"#EEF1F3\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"282.6\" x2=\"464.0\" y2=\"282.6\" stroke=\"#EEF1F3\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"263.1\" x2=\"464.0\" y2=\"263.1\" stroke=\"#EEF1F3\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"243.7\" x2=\"464.0\" y2=\"243.7\" stroke=\"#EEF1F3\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"224.3\" x2=\"464.0\" y2=\"224.3\" stroke=\"#EEF1F3\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"204.9\" x2=\"464.0\" y2=\"204.9\" stroke=\"#EEF1F3\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"185.4\" x2=\"464.0\" y2=\"185.4\" stroke=\"#EEF1F3\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"166.0\" x2=\"464.0\" y2=\"166.0\" stroke=\"#EEF1F3\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"146.6\" x2=\"464.0\" y2=\"146.6\" stroke=\"#EEF1F3\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"127.1\" x2=\"464.0\" y2=\"127.1\" stroke=\"#EEF1F3\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"107.7\" x2=\"464.0\" y2=\"107.7\" stroke=\"#EEF1F3\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"88.3\" x2=\"464.0\" y2=\"88.3\" stroke=\"#EEF1F3\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"68.9\" x2=\"464.0\" y2=\"68.9\" stroke=\"#EEF1F3\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"49.4\" x2=\"464.0\" y2=\"49.4\" stroke=\"#EEF1F3\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"30.0\" x2=\"464.0\" y2=\"30.0\" stroke=\"#EEF1F3\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"185.4\" x2=\"464.0\" y2=\"185.4\" stroke=\"#2B2527\" stroke-width=\"1.7\"/><line x1=\"213.2\" y1=\"302.0\" x2=\"213.2\" y2=\"30.0\" stroke=\"#2B2527\" stroke-width=\"1.7\"/><path d=\"M464.0 185.4 l-8 -4 v8 z\" fill=\"#2B2527\"/><path d=\"M213.2 30.0 l-4 8 h8 z\" fill=\"#2B2527\"/><text x=\"468.0\" y=\"176.4\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"18\" fill=\"#2B2527\">x</text><text x=\"222.2\" y=\"41.0\" font-family=\"sans-serif\" font-size=\"18\" fill=\"#2B2527\">y</text><line x1=\"46.0\" y1=\"181.9\" x2=\"46.0\" y2=\"188.9\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text x=\"46.0\" y=\"200.4\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linejoin=\"round\" fill=\"#fff\">−4</text><text x=\"46.0\" y=\"200.4\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#5C575E\">−4</text><line x1=\"87.8\" y1=\"181.9\" x2=\"87.8\" y2=\"188.9\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text x=\"87.8\" y=\"200.4\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linejoin=\"round\" fill=\"#fff\">−3</text><text x=\"87.8\" y=\"200.4\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#5C575E\">−3</text><line x1=\"129.6\" y1=\"181.9\" x2=\"129.6\" y2=\"188.9\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text x=\"129.6\" y=\"200.4\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linejoin=\"round\" fill=\"#fff\">−2</text><text x=\"129.6\" y=\"200.4\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#5C575E\">−2</text><line x1=\"171.4\" y1=\"181.9\" x2=\"171.4\" y2=\"188.9\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text x=\"171.4\" y=\"200.4\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linejoin=\"round\" fill=\"#fff\">−1</text><text x=\"171.4\" y=\"200.4\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#5C575E\">−1</text><line x1=\"255.0\" y1=\"181.9\" x2=\"255.0\" y2=\"188.9\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text x=\"255.0\" y=\"200.4\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linejoin=\"round\" fill=\"#fff\">1</text><text x=\"255.0\" y=\"200.4\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#5C575E\">1</text><line x1=\"296.8\" y1=\"181.9\" x2=\"296.8\" y2=\"188.9\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text x=\"296.8\" y=\"200.4\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linejoin=\"round\" fill=\"#fff\">2</text><text x=\"296.8\" y=\"200.4\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#5C575E\">2</text><line x1=\"338.6\" y1=\"181.9\" x2=\"338.6\" y2=\"188.9\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text x=\"338.6\" y=\"200.4\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linejoin=\"round\" fill=\"#fff\">3</text><text x=\"338.6\" y=\"200.4\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#5C575E\">3</text><line x1=\"380.4\" y1=\"181.9\" x2=\"380.4\" y2=\"188.9\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text x=\"380.4\" y=\"200.4\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linejoin=\"round\" fill=\"#fff\">4</text><text x=\"380.4\" y=\"200.4\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#5C575E\">4</text><line x1=\"422.2\" y1=\"181.9\" x2=\"422.2\" y2=\"188.9\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text x=\"422.2\" y=\"200.4\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linejoin=\"round\" fill=\"#fff\">5</text><text x=\"422.2\" y=\"200.4\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#5C575E\">5</text><line x1=\"464.0\" y1=\"181.9\" x2=\"464.0\" y2=\"188.9\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><line x1=\"209.7\" y1=\"302.0\" x2=\"216.7\" y2=\"302.0\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text x=\"205.2\" y=\"305.5\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linejoin=\"round\" fill=\"#fff\">−6</text><text x=\"205.2\" y=\"305.5\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#5C575E\">−6</text><line x1=\"209.7\" y1=\"282.6\" x2=\"216.7\" y2=\"282.6\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text x=\"205.2\" y=\"286.1\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linejoin=\"round\" fill=\"#fff\">−5</text><text x=\"205.2\" y=\"286.1\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#5C575E\">−5</text><line x1=\"209.7\" y1=\"263.1\" x2=\"216.7\" y2=\"263.1\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text x=\"205.2\" y=\"266.6\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linejoin=\"round\" fill=\"#fff\">−4</text><text x=\"205.2\" y=\"266.6\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#5C575E\">−4</text><line x1=\"209.7\" y1=\"243.7\" x2=\"216.7\" y2=\"243.7\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text x=\"205.2\" y=\"247.2\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linejoin=\"round\" fill=\"#fff\">−3</text><text x=\"205.2\" y=\"247.2\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#5C575E\">−3</text><line x1=\"209.7\" y1=\"224.3\" x2=\"216.7\" y2=\"224.3\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text x=\"205.2\" y=\"227.8\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linejoin=\"round\" fill=\"#fff\">−2</text><text x=\"205.2\" y=\"227.8\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#5C575E\">−2</text><line x1=\"209.7\" y1=\"204.9\" x2=\"216.7\" y2=\"204.9\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text x=\"205.2\" y=\"208.4\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linejoin=\"round\" fill=\"#fff\">−1</text><text x=\"205.2\" y=\"208.4\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#5C575E\">−1</text><line x1=\"209.7\" y1=\"166.0\" x2=\"216.7\" y2=\"166.0\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text x=\"205.2\" y=\"169.5\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linejoin=\"round\" fill=\"#fff\">1</text><text x=\"205.2\" y=\"169.5\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#5C575E\">1</text><line x1=\"209.7\" y1=\"146.6\" x2=\"216.7\" y2=\"146.6\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text x=\"205.2\" y=\"150.1\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linejoin=\"round\" fill=\"#fff\">2</text><text x=\"205.2\" y=\"150.1\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#5C575E\">2</text><line x1=\"209.7\" y1=\"127.1\" x2=\"216.7\" y2=\"127.1\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text x=\"205.2\" y=\"130.6\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linejoin=\"round\" fill=\"#fff\">3</text><text x=\"205.2\" y=\"130.6\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#5C575E\">3</text><line x1=\"209.7\" y1=\"107.7\" x2=\"216.7\" y2=\"107.7\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text x=\"205.2\" y=\"111.2\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linejoin=\"round\" fill=\"#fff\">4</text><text x=\"205.2\" y=\"111.2\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#5C575E\">4</text><line x1=\"209.7\" y1=\"88.3\" x2=\"216.7\" y2=\"88.3\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text x=\"205.2\" y=\"91.8\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linejoin=\"round\" fill=\"#fff\">5</text><text x=\"205.2\" y=\"91.8\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#5C575E\">5</text><line x1=\"209.7\" y1=\"68.9\" x2=\"216.7\" y2=\"68.9\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text x=\"205.2\" y=\"72.4\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linejoin=\"round\" fill=\"#fff\">6</text><text x=\"205.2\" y=\"72.4\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#5C575E\">6</text><line x1=\"209.7\" y1=\"49.4\" x2=\"216.7\" y2=\"49.4\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text x=\"205.2\" y=\"52.9\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linejoin=\"round\" fill=\"#fff\">7</text><text x=\"205.2\" y=\"52.9\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#5C575E\">7</text><line x1=\"209.7\" y1=\"30.0\" x2=\"216.7\" y2=\"30.0\" stroke=\"#2B2527\" stroke-width=\"1.2\"/><text x=\"205.2\" y=\"33.5\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linejoin=\"round\" fill=\"#fff\">8</text><text x=\"205.2\" y=\"33.5\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#5C575E\">8</text></svg></span>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lodrät asymptot: nämnaren är 0 men inte täljaren</p><div class=\"facit-matte\">\\[x-1=0\\]</div><div class=\"facit-matte\">\\[x=1\\]</div></li><li><p class=\"facit-rubrik\">Sned asymptot: bråktermen går mot 0 när \\(|x|\\) är stort</p><div class=\"facit-matte\">\\[\\frac{1}{x-1}\\to0\\]</div><p>Grafen närmar sig linjen \\(y=x\\).</p></li><li><p class=\"facit-rubrik\">Derivera och sätt derivatan lika med 0</p><div class=\"facit-matte\">\\[f'(x)=1-\\frac{1}{(x-1)^2}\\]</div><div class=\"facit-matte\">\\[(x-1)^2=1\\]</div><div class=\"facit-matte\">\\[x_1=0\\qquad x_2=2\\]</div></li><li><p class=\"facit-rubrik\">Undersök derivatans tecken</p><p>Derivatan är positiv när \\((x-1)^2\\gt1\\) och negativ när \\((x-1)^2\\lt1\\). Den byter från plus till minus i \\(x=0\\) och från minus till plus i \\(x=2\\).</p></li><li><p class=\"facit-rubrik\">Bestäm \\(y\\)-koordinaterna</p><div class=\"facit-matte\">\\[f(0)=0+\\frac{1}{-1}=-1\\]</div><div class=\"facit-matte\">\\[f(2)=2+\\frac11=3\\]</div><p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 276\" role=\"img\" aria-label=\"Grafen till f med asymptoterna x = 1 och y = x, maximipunkten (0, −1) och minimipunkten (2, 3).\" style=\"width:100%;max-width:380px;height:auto\"><rect x=\"1\" y=\"1\" width=\"378\" height=\"274\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><line x1=\"48.0\" y1=\"34\" x2=\"48.0\" y2=\"250\" stroke=\"#E4E3E6\"/><text paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" x=\"48.0\" y=\"267\" text-anchor=\"middle\" font-size=\"12\" fill=\"#6B6670\">−4</text><line x1=\"78.2\" y1=\"34\" x2=\"78.2\" y2=\"250\" stroke=\"#E4E3E6\"/><text paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" x=\"78.2\" y=\"267\" text-anchor=\"middle\" font-size=\"12\" fill=\"#6B6670\">−3</text><line x1=\"108.4\" y1=\"34\" x2=\"108.4\" y2=\"250\" stroke=\"#E4E3E6\"/><text paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" x=\"108.4\" y=\"267\" text-anchor=\"middle\" font-size=\"12\" fill=\"#6B6670\">−2</text><line x1=\"138.6\" y1=\"34\" x2=\"138.6\" y2=\"250\" stroke=\"#E4E3E6\"/><text paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" x=\"138.6\" y=\"267\" text-anchor=\"middle\" font-size=\"12\" fill=\"#6B6670\">−1</text><line x1=\"168.8\" y1=\"34\" x2=\"168.8\" y2=\"250\" stroke=\"#E4E3E6\"/><text paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" x=\"168.8\" y=\"267\" text-anchor=\"middle\" font-size=\"12\" fill=\"#6B6670\">0</text><line x1=\"199.0\" y1=\"34\" x2=\"199.0\" y2=\"250\" stroke=\"#E4E3E6\"/><text paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" x=\"199.0\" y=\"267\" text-anchor=\"middle\" font-size=\"12\" fill=\"#6B6670\">1</text><line x1=\"229.2\" y1=\"34\" x2=\"229.2\" y2=\"250\" stroke=\"#E4E3E6\"/><text paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" x=\"229.2\" y=\"267\" text-anchor=\"middle\" font-size=\"12\" fill=\"#6B6670\">2</text><line x1=\"259.4\" y1=\"34\" x2=\"259.4\" y2=\"250\" stroke=\"#E4E3E6\"/><text paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" x=\"259.4\" y=\"267\" text-anchor=\"middle\" font-size=\"12\" fill=\"#6B6670\">3</text><line x1=\"289.6\" y1=\"34\" x2=\"289.6\" y2=\"250\" stroke=\"#E4E3E6\"/><text paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" x=\"289.6\" y=\"267\" text-anchor=\"middle\" font-size=\"12\" fill=\"#6B6670\">4</text><line x1=\"319.8\" y1=\"34\" x2=\"319.8\" y2=\"250\" stroke=\"#E4E3E6\"/><text paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" x=\"319.8\" y=\"267\" text-anchor=\"middle\" font-size=\"12\" fill=\"#6B6670\">5</text><line x1=\"350.0\" y1=\"34\" x2=\"350.0\" y2=\"250\" stroke=\"#E4E3E6\"/><text paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" x=\"350.0\" y=\"267\" text-anchor=\"middle\" font-size=\"12\" fill=\"#6B6670\">6</text><line x1=\"48\" y1=\"250.0\" x2=\"350\" y2=\"250.0\" stroke=\"#E4E3E6\"/><text paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" x=\"41\" y=\"254.0\" text-anchor=\"end\" font-size=\"12\" fill=\"#6B6670\">−6</text><line x1=\"48\" y1=\"219.1\" x2=\"350\" y2=\"219.1\" stroke=\"#E4E3E6\"/><text paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" x=\"41\" y=\"223.1\" text-anchor=\"end\" font-size=\"12\" fill=\"#6B6670\">−4</text><line x1=\"48\" y1=\"188.3\" x2=\"350\" y2=\"188.3\" stroke=\"#E4E3E6\"/><text paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" x=\"41\" y=\"192.3\" text-anchor=\"end\" font-size=\"12\" fill=\"#6B6670\">−2</text><line x1=\"48\" y1=\"157.4\" x2=\"350\" y2=\"157.4\" stroke=\"#E4E3E6\"/><text paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" x=\"41\" y=\"161.4\" text-anchor=\"end\" font-size=\"12\" fill=\"#6B6670\">0</text><line x1=\"48\" y1=\"126.6\" x2=\"350\" y2=\"126.6\" stroke=\"#E4E3E6\"/><text paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" x=\"41\" y=\"130.6\" text-anchor=\"end\" font-size=\"12\" fill=\"#6B6670\">2</text><line x1=\"48\" y1=\"95.7\" x2=\"350\" y2=\"95.7\" stroke=\"#E4E3E6\"/><text paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" x=\"41\" y=\"99.7\" text-anchor=\"end\" font-size=\"12\" fill=\"#6B6670\">4</text><line x1=\"48\" y1=\"64.9\" x2=\"350\" y2=\"64.9\" stroke=\"#E4E3E6\"/><text paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" x=\"41\" y=\"68.9\" text-anchor=\"end\" font-size=\"12\" fill=\"#6B6670\">6</text><line x1=\"48\" y1=\"34.0\" x2=\"350\" y2=\"34.0\" stroke=\"#E4E3E6\"/><text paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" x=\"41\" y=\"38.0\" text-anchor=\"end\" font-size=\"12\" fill=\"#6B6670\">8</text><line x1=\"48\" y1=\"157.4\" x2=\"350\" y2=\"157.4\" stroke=\"#2B2527\" stroke-width=\"1.5\"/><line x1=\"168.8\" y1=\"34\" x2=\"168.8\" y2=\"250\" stroke=\"#2B2527\" stroke-width=\"1.5\"/><text paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" x=\"360\" y=\"161.4\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" fill=\"#2B2527\">x</text><text paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" x=\"168.8\" y=\"22\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" fill=\"#2B2527\">y</text><path d=\"M 199.0 250.0 199.0 34.0\" fill=\"none\" stroke=\"#2D70B3\" stroke-width=\"2\" stroke-dasharray=\"6 5\"/><path d=\"M 48.0 219.1 350.0 64.9\" fill=\"none\" stroke=\"#2D70B3\" stroke-width=\"2\" stroke-dasharray=\"6 5\"/><path d=\"M 48.1 222.2 48.9 221.8 49.6 221.4 50.4 221.1 51.1 220.7 51.9 220.3 52.7 219.9 53.4 219.6 54.2 219.2 54.9 218.8 55.7 218.5 56.4 218.1 57.2 217.7 57.9 217.4 58.7 217.0 59.5 216.6 60.2 216.3 61.0 215.9 61.7 215.5 62.5 215.2 63.2 214.8 64.0 214.4 64.7 214.1 65.5 213.7 66.2 213.3 67.0 213.0 67.8 212.6 68.5 212.2 69.3 211.9 70.0 211.5 70.8 211.1 71.5 210.8 72.3 210.4 73.0 210.0 73.8 209.7 74.6 209.3 75.3 209.0 76.1 208.6 76.8 208.2 77.6 207.9 78.3 207.5 79.1 207.1 79.8 206.8 80.6 206.4 81.3 206.1 82.1 205.7 82.9 205.3 83.6 205.0 84.4 204.6 85.1 204.3 85.9 203.9 86.6 203.6 87.4 203.2 88.1 202.8 88.9 202.5 89.7 202.1 90.4 201.8 91.2 201.4 91.9 201.1 92.7 200.7 93.4 200.3 94.2 200.0 94.9 199.6 95.7 199.3 96.4 198.9 97.2 198.6 98.0 198.2 98.7 197.9 99.5 197.5 100.2 197.2 101.0 196.8 101.7 196.5 102.5 196.1 103.2 195.8 104.0 195.4 104.8 195.1 105.5 194.7 106.3 194.4 107.0 194.1 107.8 193.7 108.5 193.4 109.3 193.0 110.0 192.7 110.8 192.3 111.5 192.0 112.3 191.7 113.1 191.3 113.8 191.0 114.6 190.7 115.3 190.3 116.1 190.0 116.8 189.6 117.6 189.3 118.3 189.0 119.1 188.7 119.9 188.3 120.6 188.0 121.4 187.7 122.1 187.3 122.9 187.0 123.6 186.7 124.4 186.4 125.1 186.0 125.9 185.7 126.6 185.4 127.4 185.1 128.2 184.8 128.9 184.5 129.7 184.1 130.4 183.8 131.2 183.5 131.9 183.2 132.7 182.9 133.4 182.6 134.2 182.3 135.0 182.0 135.7 181.7 136.5 181.4 137.2 181.1 138.0 180.8 138.7 180.5 139.5 180.2 140.2 180.0 141.0 179.7 141.7 179.4 142.5 179.1 143.3 178.8 144.0 178.6 144.8 178.3 145.5 178.0 146.3 177.8 147.0 177.5 147.8 177.3 148.5 177.0 149.3 176.8 150.1 176.5 150.8 176.3 151.6 176.1 152.3 175.8 153.1 175.6 153.8 175.4 154.6 175.2 155.3 175.0 156.1 174.8 156.8 174.6 157.6 174.4 158.4 174.2 159.1 174.1 159.9 173.9 160.6 173.7 161.4 173.6 162.1 173.5 162.9 173.4 163.6 173.2 164.4 173.1 165.2 173.1 165.9 173.0 166.7 172.9 167.4 172.9 168.2 172.9 168.9 172.9 169.7 172.9 170.4 172.9 171.2 173.0 171.9 173.0 172.7 173.2 173.5 173.3 174.2 173.5 175.0 173.7 175.7 173.9 176.5 174.2 177.2 174.5 178.0 174.9 178.7 175.3 179.5 175.9 180.3 176.4 181.0 177.1 181.8 177.8 182.5 178.7 183.3 179.7 184.0 180.8 184.8 182.0 185.5 183.5 186.3 185.2 187.0 187.1 187.8 189.3 188.6 191.9 189.3 195.0 190.1 198.7 190.8 203.1 191.6 208.6 192.3 215.3 193.1 223.8 193.8 234.9 194.5 247.2\" fill=\"none\" stroke=\"#C74440\" stroke-width=\"2.5\"/><path d=\"M 203.5 36.8 204.3 51.1 205.0 61.8 205.8 70.0 206.6 76.4 207.3 81.7 208.1 85.9 208.8 89.5 209.6 92.5 210.3 95.1 211.1 97.3 211.8 99.1 212.6 100.8 213.3 102.2 214.1 103.4 214.9 104.5 215.6 105.5 216.4 106.3 217.1 107.0 217.9 107.7 218.6 108.2 219.4 108.7 220.1 109.2 220.9 109.5 221.6 109.9 222.4 110.1 223.2 110.4 223.9 110.6 224.7 110.7 225.4 110.9 226.2 111.0 226.9 111.0 227.7 111.1 228.4 111.1 229.2 111.1 230.0 111.1 230.7 111.1 231.5 111.1 232.2 111.0 233.0 110.9 233.7 110.8 234.5 110.7 235.2 110.6 236.0 110.5 236.8 110.4 237.5 110.2 238.3 110.1 239.0 109.9 239.8 109.7 240.5 109.6 241.3 109.4 242.0 109.2 242.8 109.0 243.5 108.8 244.3 108.6 245.1 108.4 245.8 108.1 246.6 107.9 247.3 107.7 248.1 107.4 248.8 107.2 249.6 106.9 250.3 106.7 251.1 106.4 251.9 106.2 252.6 105.9 253.4 105.7 254.1 105.4 254.9 105.1 255.6 104.8 256.4 104.6 257.1 104.3 257.9 104.0 258.6 103.7 259.4 103.4 260.2 103.1 260.9 102.8 261.7 102.6 262.4 102.3 263.2 102.0 263.9 101.7 264.7 101.3 265.4 101.0 266.2 100.7 266.9 100.4 267.7 100.1 268.5 99.8 269.2 99.5 270.0 99.2 270.7 98.9 271.5 98.5 272.2 98.2 273.0 97.9 273.7 97.6 274.5 97.3 275.3 96.9 276.0 96.6 276.8 96.3 277.5 96.0 278.3 95.6 279.0 95.3 279.8 95.0 280.5 94.6 281.3 94.3 282.1 94.0 282.8 93.6 283.6 93.3 284.3 93.0 285.1 92.6 285.8 92.3 286.6 91.9 287.3 91.6 288.1 91.3 288.8 90.9 289.6 90.6 290.4 90.2 291.1 89.9 291.9 89.5 292.6 89.2 293.4 88.8 294.1 88.5 294.9 88.2 295.6 87.8 296.4 87.5 297.1 87.1 297.9 86.8 298.7 86.4 299.4 86.1 300.2 85.7 300.9 85.4 301.7 85.0 302.4 84.7 303.2 84.3 303.9 83.9 304.7 83.6 305.5 83.2 306.2 82.9 307.0 82.5 307.7 82.2 308.5 81.8 309.2 81.5 310.0 81.1 310.7 80.7 311.5 80.4 312.2 80.0 313.0 79.7 313.8 79.3 314.5 79.0 315.3 78.6 316.0 78.2 316.8 77.9 317.5 77.5 318.3 77.2 319.0 76.8 319.8 76.4 320.6 76.1 321.3 75.7 322.1 75.3 322.8 75.0 323.6 74.6 324.3 74.3 325.1 73.9 325.8 73.5 326.6 73.2 327.4 72.8 328.1 72.4 328.9 72.1 329.6 71.7 330.4 71.3 331.1 71.0 331.9 70.6 332.6 70.2 333.4 69.9 334.1 69.5 334.9 69.1 335.7 68.8 336.4 68.4 337.2 68.0 337.9 67.7 338.7 67.3 339.4 66.9 340.2 66.6 340.9 66.2 341.7 65.8 342.4 65.5 343.2 65.1 344.0 64.7 344.7 64.4 345.5 64.0 346.2 63.6 347.0 63.3 347.7 62.9 348.5 62.5 349.2 62.1 349.9 61.8\" fill=\"none\" stroke=\"#C74440\" stroke-width=\"2.5\"/><circle cx=\"168.8\" cy=\"172.9\" r=\"4\" fill=\"#C74440\"/><text paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" x=\"118.80000000000001\" y=\"166.9\" text-anchor=\"start\" font-size=\"13\" fill=\"#C74440\">(0, −1)</text><circle cx=\"229.2\" cy=\"111.1\" r=\"4\" fill=\"#C74440\"/><text paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" x=\"229.2\" y=\"131.1\" text-anchor=\"start\" font-size=\"13\" fill=\"#C74440\">(2, 3)</text></svg></span></p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Asymptoterna är \\(x=1\\) och \\(y=x\\). Maximipunkten är \\((0, -1)\\) och minimipunkten är \\((2, 3)\\). Vänster gren ligger under linjen \\(y=x\\) och går mot \\(-\\infty\\) nära \\(x=1\\). Höger gren ligger över linjen och går mot \\(\\infty\\) nära \\(x=1\\).</p></div>",
     "familj": "Asymptoter för rationella funktioner",
     "formaga": [
@@ -47815,7 +47891,7 @@ window.BANKMATO2 = [
     "poang": "3/0/0",
     "miniräknare": true,
     "geogebra": true,
-    "t": "<p>Funktionen ges av</p><p>\\[f(x)=2x-1+\\frac{6}{x+3}.\\]</p><p>a) Bestäm funktionens vertikala asymptot.<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Bestäm funktionens linjära asymptot.<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) Förklara hur uttryckets form gör att asymptoterna kan läsas av.</p>",
+    "t": "<p>För funktionen \\(f\\) gäller att</p><p>\\[f(x)=2x-1+\\frac{6}{x+3}.\\]</p><p>a) Bestäm funktionens vertikala asymptot.<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Bestäm funktionens linjära asymptot.<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) Förklara hur uttryckets form gör att asymptoterna kan läsas av.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lodrät asymptot: nämnaren är 0 men inte täljaren</p><div class=\"facit-matte\">\\[x+3=0\\]</div><div class=\"facit-matte\">\\[x=-3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-3\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sned asymptot: bråktermen går mot 0 när \\(|x|\\) är stort</p><div class=\"facit-matte\">\\[\\frac{6}{x+3}\\to0\\]</div><p>Grafen närmar sig linjen \\(y=2x-1\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=2x-1\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Uttrycket är en linje plus en bråkterm</p><p>Bråktermen växer obegränsat nära \\(x=-3\\) och går mot 0 när \\(|x|\\) är stort. Då är bara linjen \\(2x-1\\) kvar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Uttrycket är en linjär del plus en term som går mot 0 för stora \\(|x|\\). Bråkets nämnare visar var den lodräta asymptoten finns.</p></div></div></div>",
     "familj": "Asymptoter för rationella funktioner",
     "formaga": [
@@ -48275,7 +48351,7 @@ window.BANKMATO2 = [
     "poang": "3/0/0",
     "miniräknare": true,
     "geogebra": true,
-    "t": "<p>Funktionen ges av</p><p>\\[f(x)=2x-3+\\frac{5}{x+2}.\\]</p><p>a) Ange funktionens lodräta asymptot.<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Ange den sneda asymptoten.<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) Förklara varför dessa asymptoter fås.</p>",
+    "t": "<p>För funktionen \\(f\\) gäller att</p><p>\\[f(x)=2x-3+\\frac{5}{x+2}.\\]</p><p>a) Ange funktionens lodräta asymptot.<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Ange den sneda asymptoten.<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) Förklara varför dessa asymptoter fås.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lodrät asymptot: nämnaren är 0 men inte täljaren</p><div class=\"facit-matte\">\\[x+2=0\\]</div><div class=\"facit-matte\">\\[x=-2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-2\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sned asymptot: bråktermen går mot 0 när \\(|x|\\) är stort</p><div class=\"facit-matte\">\\[\\frac{5}{x+2}\\to0\\]</div><p>Grafen närmar sig linjen \\(y=2x-3\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=2x-3\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Undersök bråktermen nära \\(x=-2\\) och för stora \\(|x|\\)</p><p>Nära \\(x=-2\\) är nämnaren nästan 0, så bråket växer obegränsat. För stora \\(|x|\\) är nämnaren stor, så bråket går mot 0.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bråket \\(\\frac{5}{x+2}\\) växer obegränsat nära \\(x=-2\\) och går mot 0 för stora \\(|x|\\).</p></div></div></div>",
     "familj": "Asymptoter för rationella funktioner",
     "formaga": [
@@ -48675,7 +48751,7 @@ window.BANKMATO2 = [
     "poang": "3/0/0",
     "miniräknare": true,
     "geogebra": true,
-    "t": "<p>Funktionen ges av</p><p>\\[f(x)=3x+2+\\frac{7}{x-5}.\\]</p><p>Bestäm funktionens asymptoter och förklara kort varför de är asymptoter.</p>",
+    "t": "<p>För funktionen \\(f\\) gäller att</p><p>\\[f(x)=3x+2+\\frac{7}{x-5}.\\]</p><p>Bestäm funktionens asymptoter och förklara kort varför de är asymptoter.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lodrät asymptot: nämnaren är 0 men inte täljaren</p><div class=\"facit-matte\">\\[x-5=0\\]</div><div class=\"facit-matte\">\\[x=5\\]</div></li><li><p class=\"facit-rubrik\">Sned asymptot: bråktermen går mot 0 när \\(|x|\\) är stort</p><div class=\"facit-matte\">\\[\\frac{7}{x-5}\\to0\\]</div><p>Grafen närmar sig linjen \\(y=3x+2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Asymptoterna är \\(x=5\\), där nämnaren är 0, och \\(y=3x+2\\), eftersom bråket går mot 0 för stora \\(|x|\\).</p></div>",
     "familj": "Asymptoter för rationella funktioner",
     "formaga": [
@@ -48842,7 +48918,7 @@ window.BANKMATO2 = [
     "poang": "1/0/0",
     "miniräknare": true,
     "geogebra": true,
-    "t": "<p>Funktionen \\(f\\) ges av \\(f(x)=\\frac{x^2+7x+5}{x+3}\\).</p><p>Den sneda asymptoten har formen \\(y=kx+m\\). Bestäm \\(m\\).</p>",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=\\frac{x^2+7x+5}{x+3}\\).</p><p>Den sneda asymptoten har formen \\(y=kx+m\\). Bestäm \\(m\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dividera täljaren med nämnaren</p><div class=\"facit-matte\">\\[x^2+7x+5=(x+3)(x+4)-7\\]</div><div class=\"facit-matte\">\\[f(x)=x+4-\\frac{7}{x+3}\\]</div></li><li><p class=\"facit-rubrik\">Sned asymptot: bråktermen går mot 0 när \\(|x|\\) är stort</p><p>Asymptoten är \\(y=x+4\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(m=4\\).</p></div>",
     "familj": "Asymptoter med polynomdivision",
     "formaga": [
@@ -48873,7 +48949,7 @@ window.BANKMATO2 = [
     "poang": "1/0/0",
     "miniräknare": true,
     "geogebra": true,
-    "t": "<p>Funktionen \\(f\\) ges av \\(f(x)=\\frac{3x^2-x+2}{x-2}\\).</p><p>Den sneda asymptoten har formen \\(y=kx+m\\). Bestäm \\(m\\).</p>",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=\\frac{3x^2-x+2}{x-2}\\).</p><p>Den sneda asymptoten har formen \\(y=kx+m\\). Bestäm \\(m\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dividera täljaren med nämnaren</p><div class=\"facit-matte\">\\[3x^2-x+2=(x-2)(3x+5)+12\\]</div><div class=\"facit-matte\">\\[f(x)=3x+5+\\frac{12}{x-2}\\]</div></li><li><p class=\"facit-rubrik\">Sned asymptot: bråktermen går mot 0 när \\(|x|\\) är stort</p><p>Asymptoten är \\(y=3x+5\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(m=5\\).</p></div>",
     "familj": "Asymptoter med polynomdivision",
     "formaga": [
@@ -48904,7 +48980,7 @@ window.BANKMATO2 = [
     "poang": "1/0/0",
     "miniräknare": true,
     "geogebra": true,
-    "t": "<p>Funktionen \\(f\\) ges av \\(f(x)=\\frac{-x^2+4x+1}{x+3}\\).</p><p>Den sneda asymptoten har formen \\(y=kx+m\\). Bestäm \\(m\\).</p>",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=\\frac{-x^2+4x+1}{x+3}\\).</p><p>Den sneda asymptoten har formen \\(y=kx+m\\). Bestäm \\(m\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dividera täljaren med nämnaren</p><div class=\"facit-matte\">\\[-x^2+4x+1=(x+3)(-x+7)-20\\]</div><div class=\"facit-matte\">\\[f(x)=-x+7-\\frac{20}{x+3}\\]</div></li><li><p class=\"facit-rubrik\">Sned asymptot: bråktermen går mot 0 när \\(|x|\\) är stort</p><p>Asymptoten är \\(y=-x+7\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(m=7\\).</p></div>",
     "familj": "Asymptoter med polynomdivision",
     "formaga": [
@@ -48980,7 +49056,7 @@ window.BANKMATO2 = [
     "poang": "1/0/0",
     "miniräknare": true,
     "geogebra": true,
-    "t": "<p>Funktionen \\(f\\) ges av \\(f(x)=e^x-3\\). Grafen skär \\(x\\)-axeln i en punkt.</p><p>Bestäm punktens \\(x\\)-koordinat.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 320\" width=\"430\" height=\"320\" role=\"img\" aria-label=\"Funktionsgraf med rutnät och koordinataxlar\" style=\"color:#243447\" font-family=\"sans-serif\" font-size=\"15\"><rect x=\"1\" y=\"1\" width=\"428\" height=\"318\" rx=\"10\" fill=\"#fff\" stroke=\"#d4dce4\"/><line x1=\"55.00\" x2=\"55.00\" y1=\"24\" y2=\"244\" stroke=\"#e0e7ee\"/><text x=\"55.0\" y=\"264\" text-anchor=\"middle\" fill=\"#243447\">−1</text><line x1=\"163.33\" x2=\"163.33\" y1=\"24\" y2=\"244\" stroke=\"#e0e7ee\"/><line x1=\"271.67\" x2=\"271.67\" y1=\"24\" y2=\"244\" stroke=\"#e0e7ee\"/><text x=\"271.67\" y=\"264\" text-anchor=\"middle\" fill=\"#243447\">1</text><line x1=\"380.00\" x2=\"380.00\" y1=\"24\" y2=\"244\" stroke=\"#e0e7ee\"/><text x=\"380.0\" y=\"264\" text-anchor=\"middle\" fill=\"#243447\">2</text><line x1=\"55\" x2=\"380\" y1=\"244.00\" y2=\"244.00\" stroke=\"#e0e7ee\"/><text x=\"45\" y=\"249.0\" text-anchor=\"end\" fill=\"#243447\">−4</text><line x1=\"55\" x2=\"380\" y1=\"219.56\" y2=\"219.56\" stroke=\"#e0e7ee\"/><text x=\"45\" y=\"224.56\" text-anchor=\"end\" fill=\"#243447\">−3</text><line x1=\"55\" x2=\"380\" y1=\"195.11\" y2=\"195.11\" stroke=\"#e0e7ee\"/><text x=\"45\" y=\"200.11\" text-anchor=\"end\" fill=\"#243447\">−2</text><line x1=\"55\" x2=\"380\" y1=\"170.67\" y2=\"170.67\" stroke=\"#e0e7ee\"/><text x=\"45\" y=\"175.67\" text-anchor=\"end\" fill=\"#243447\">−1</text><line x1=\"55\" x2=\"380\" y1=\"146.22\" y2=\"146.22\" stroke=\"#e0e7ee\"/><line x1=\"55\" x2=\"380\" y1=\"121.78\" y2=\"121.78\" stroke=\"#e0e7ee\"/><text x=\"45\" y=\"126.78\" text-anchor=\"end\" fill=\"#243447\">1</text><line x1=\"55\" x2=\"380\" y1=\"97.33\" y2=\"97.33\" stroke=\"#e0e7ee\"/><text x=\"45\" y=\"102.33\" text-anchor=\"end\" fill=\"#243447\">2</text><line x1=\"55\" x2=\"380\" y1=\"72.89\" y2=\"72.89\" stroke=\"#e0e7ee\"/><text x=\"45\" y=\"77.89\" text-anchor=\"end\" fill=\"#243447\">3</text><line x1=\"55\" x2=\"380\" y1=\"48.44\" y2=\"48.44\" stroke=\"#e0e7ee\"/><text x=\"45\" y=\"53.44\" text-anchor=\"end\" fill=\"#243447\">4</text><line x1=\"55\" x2=\"380\" y1=\"24.00\" y2=\"24.00\" stroke=\"#e0e7ee\"/><text x=\"45\" y=\"29.0\" text-anchor=\"end\" fill=\"#243447\">5</text><path d=\"M55 146.22H380 M163.33 244V24\" fill=\"none\" stroke=\"#243447\" stroke-width=\"1.8\"/><path d=\"M55.00 210.56 L55.81 210.50 L56.62 210.43 L57.44 210.36 L58.25 210.29 L59.06 210.22 L59.88 210.15 L60.69 210.08 L61.50 210.01 L62.31 209.93 L63.12 209.86 L63.94 209.79 L64.75 209.72 L65.56 209.64 L66.38 209.57 L67.19 209.49 L68.00 209.42 L68.81 209.34 L69.62 209.26 L70.44 209.19 L71.25 209.11 L72.06 209.03 L72.88 208.95 L73.69 208.87 L74.50 208.79 L75.31 208.71 L76.12 208.63 L76.94 208.54 L77.75 208.46 L78.56 208.38 L79.38 208.29 L80.19 208.21 L81.00 208.12 L81.81 208.04 L82.62 207.95 L83.44 207.86 L84.25 207.78 L85.06 207.69 L85.88 207.60 L86.69 207.51 L87.50 207.42 L88.31 207.33 L89.12 207.23 L89.94 207.14 L90.75 207.05 L91.56 206.95 L92.38 206.86 L93.19 206.76 L94.00 206.67 L94.81 206.57 L95.62 206.47 L96.44 206.37 L97.25 206.27 L98.06 206.17 L98.88 206.07 L99.69 205.97 L100.50 205.87 L101.31 205.77 L102.12 205.66 L102.94 205.56 L103.75 205.45 L104.56 205.35 L105.38 205.24 L106.19 205.13 L107.00 205.02 L107.81 204.91 L108.62 204.80 L109.44 204.69 L110.25 204.58 L111.06 204.47 L111.88 204.35 L112.69 204.24 L113.50 204.12 L114.31 204.01 L115.12 203.89 L115.94 203.77 L116.75 203.65 L117.56 203.53 L118.38 203.41 L119.19 203.29 L120.00 203.17 L120.81 203.05 L121.62 202.92 L122.44 202.80 L123.25 202.67 L124.06 202.54 L124.88 202.42 L125.69 202.29 L126.50 202.16 L127.31 202.03 L128.12 201.89 L128.94 201.76 L129.75 201.63 L130.56 201.49 L131.38 201.36 L132.19 201.22 L133.00 201.08 L133.81 200.94 L134.62 200.80 L135.44 200.66 L136.25 200.52 L137.06 200.37 L137.88 200.23 L138.69 200.09 L139.50 199.94 L140.31 199.79 L141.12 199.64 L141.94 199.49 L142.75 199.34 L143.56 199.19 L144.38 199.04 L145.19 198.88 L146.00 198.73 L146.81 198.57 L147.62 198.41 L148.44 198.25 L149.25 198.09 L150.06 197.93 L150.88 197.77 L151.69 197.60 L152.50 197.44 L153.31 197.27 L154.12 197.10 L154.94 196.93 L155.75 196.76 L156.56 196.59 L157.38 196.42 L158.19 196.25 L159.00 196.07 L159.81 195.89 L160.62 195.71 L161.44 195.54 L162.25 195.35 L163.06 195.17 L163.88 194.99 L164.69 194.80 L165.50 194.62 L166.31 194.43 L167.12 194.24 L167.94 194.05 L168.75 193.86 L169.56 193.66 L170.38 193.47 L171.19 193.27 L172.00 193.08 L172.81 192.88 L173.62 192.68 L174.44 192.47 L175.25 192.27 L176.06 192.06 L176.88 191.86 L177.69 191.65 L178.50 191.44 L179.31 191.23 L180.12 191.01 L180.94 190.80 L181.75 190.58 L182.56 190.36 L183.38 190.14 L184.19 189.92 L185.00 189.70 L185.81 189.47 L186.62 189.25 L187.44 189.02 L188.25 188.79 L189.06 188.56 L189.88 188.32 L190.69 188.09 L191.50 187.85 L192.31 187.61 L193.12 187.37 L193.94 187.13 L194.75 186.89 L195.56 186.64 L196.38 186.39 L197.19 186.14 L198.00 185.89 L198.81 185.64 L199.62 185.38 L200.44 185.13 L201.25 184.87 L202.06 184.61 L202.88 184.34 L203.69 184.08 L204.50 183.81 L205.31 183.54 L206.12 183.27 L206.94 183.00 L207.75 182.72 L208.56 182.44 L209.38 182.17 L210.19 181.88 L211.00 181.60 L211.81 181.31 L212.62 181.03 L213.44 180.74 L214.25 180.44 L215.06 180.15 L215.88 179.85 L216.69 179.55 L217.50 179.25 L218.31 178.95 L219.12 178.64 L219.94 178.34 L220.75 178.03 L221.56 177.71 L222.38 177.40 L223.19 177.08 L224.00 176.76 L224.81 176.44 L225.62 176.11 L226.44 175.79 L227.25 175.46 L228.06 175.13 L228.88 174.79 L229.69 174.45 L230.50 174.12 L231.31 173.77 L232.12 173.43 L232.94 173.08 L233.75 172.73 L234.56 172.38 L235.38 172.02 L236.19 171.67 L237.00 171.31 L237.81 170.94 L238.63 170.58 L239.44 170.21 L240.25 169.84 L241.06 169.46 L241.88 169.08 L242.69 168.70 L243.50 168.32 L244.31 167.94 L245.12 167.55 L245.94 167.16 L246.75 166.76 L247.56 166.36 L248.38 165.96 L249.19 165.56 L250.00 165.15 L250.81 164.74 L251.62 164.33 L252.44 163.92 L253.25 163.50 L254.06 163.07 L254.88 162.65 L255.69 162.22 L256.50 161.79 L257.31 161.35 L258.12 160.92 L258.94 160.47 L259.75 160.03 L260.56 159.58 L261.38 159.13 L262.19 158.68 L263.00 158.22 L263.81 157.76 L264.62 157.29 L265.44 156.82 L266.25 156.35 L267.06 155.87 L267.88 155.39 L268.69 154.91 L269.50 154.42 L270.31 153.93 L271.12 153.44 L271.94 152.94 L272.75 152.44 L273.56 151.94 L274.38 151.43 L275.19 150.91 L276.00 150.40 L276.81 149.88 L277.62 149.35 L278.44 148.82 L279.25 148.29 L280.06 147.75 L280.88 147.21 L281.69 146.67 L282.50 146.12 L283.31 145.57 L284.12 145.01 L284.94 144.45 L285.75 143.88 L286.56 143.31 L287.38 142.74 L288.19 142.16 L289.00 141.58 L289.81 140.99 L290.62 140.40 L291.44 139.81 L292.25 139.20 L293.06 138.60 L293.88 137.99 L294.69 137.38 L295.50 136.76 L296.31 136.13 L297.12 135.51 L297.94 134.87 L298.75 134.24 L299.56 133.59 L300.38 132.95 L301.19 132.29 L302.00 131.64 L302.81 130.98 L303.62 130.31 L304.44 129.64 L305.25 128.96 L306.06 128.28 L306.88 127.59 L307.69 126.90 L308.50 126.20 L309.31 125.50 L310.12 124.79 L310.94 124.08 L311.75 123.36 L312.56 122.63 L313.38 121.90 L314.19 121.17 L315.00 120.43 L315.81 119.68 L316.62 118.93 L317.44 118.17 L318.25 117.41 L319.06 116.64 L319.88 115.87 L320.69 115.09 L321.50 114.30 L322.31 113.51 L323.12 112.71 L323.94 111.90 L324.75 111.09 L325.56 110.28 L326.38 109.45 L327.19 108.63 L328.00 107.79 L328.81 106.95 L329.62 106.10 L330.44 105.25 L331.25 104.39 L332.06 103.52 L332.88 102.65 L333.69 101.77 L334.50 100.88 L335.31 99.99 L336.13 99.09 L336.94 98.18 L337.75 97.26 L338.56 96.34 L339.38 95.42 L340.19 94.48 L341.00 93.54 L341.81 92.59 L342.62 91.64 L343.44 90.67 L344.25 89.70 L345.06 88.73 L345.88 87.74 L346.69 86.75 L347.50 85.75 L348.31 84.74 L349.12 83.73 L349.94 82.70 L350.75 81.67 L351.56 80.63 L352.38 79.59 L353.19 78.54 L354.00 77.47 L354.81 76.40 L355.62 75.33 L356.44 74.24 L357.25 73.15 L358.06 72.04 L358.88 70.93 L359.69 69.82 L360.50 68.69 L361.31 67.55 L362.12 66.41 L362.94 65.25 L363.75 64.09 L364.56 62.92 L365.38 61.74 L366.19 60.56 L367.00 59.36 L367.81 58.15 L368.62 56.94 L369.44 55.71 L370.25 54.48 L371.06 53.24 L371.88 51.99 L372.69 50.72 L373.50 49.45 L374.31 48.17 L375.12 46.88 L375.94 45.58 L376.75 44.27 L377.56 42.95 L378.38 41.62 L379.19 40.28 L380.00 38.93\" fill=\"none\" stroke=\"#246b91\" stroke-width=\"2.5\"/><text x=\"398\" y=\"151.22\" text-anchor=\"middle\" fill=\"#243447\">x</text><text x=\"176.33\" y=\"16\" text-anchor=\"middle\" fill=\"#243447\">y</text><text x=\"215\" y=\"300\" text-anchor=\"middle\" fill=\"#243447\">f(x) = eˣ − 3</text></svg></span>",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=e^x-3\\). Grafen skär \\(x\\)-axeln i en punkt.</p><p>Bestäm punktens \\(x\\)-koordinat.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 320\" width=\"430\" height=\"320\" role=\"img\" aria-label=\"Funktionsgraf med rutnät och koordinataxlar\" style=\"color:#243447\" font-family=\"sans-serif\" font-size=\"15\"><rect x=\"1\" y=\"1\" width=\"428\" height=\"318\" rx=\"10\" fill=\"#fff\" stroke=\"#d4dce4\"/><line x1=\"55.00\" x2=\"55.00\" y1=\"24\" y2=\"244\" stroke=\"#e0e7ee\"/><text x=\"55.0\" y=\"264\" text-anchor=\"middle\" fill=\"#243447\">−1</text><line x1=\"163.33\" x2=\"163.33\" y1=\"24\" y2=\"244\" stroke=\"#e0e7ee\"/><line x1=\"271.67\" x2=\"271.67\" y1=\"24\" y2=\"244\" stroke=\"#e0e7ee\"/><text x=\"271.67\" y=\"264\" text-anchor=\"middle\" fill=\"#243447\">1</text><line x1=\"380.00\" x2=\"380.00\" y1=\"24\" y2=\"244\" stroke=\"#e0e7ee\"/><text x=\"380.0\" y=\"264\" text-anchor=\"middle\" fill=\"#243447\">2</text><line x1=\"55\" x2=\"380\" y1=\"244.00\" y2=\"244.00\" stroke=\"#e0e7ee\"/><text x=\"45\" y=\"249.0\" text-anchor=\"end\" fill=\"#243447\">−4</text><line x1=\"55\" x2=\"380\" y1=\"219.56\" y2=\"219.56\" stroke=\"#e0e7ee\"/><text x=\"45\" y=\"224.56\" text-anchor=\"end\" fill=\"#243447\">−3</text><line x1=\"55\" x2=\"380\" y1=\"195.11\" y2=\"195.11\" stroke=\"#e0e7ee\"/><text x=\"45\" y=\"200.11\" text-anchor=\"end\" fill=\"#243447\">−2</text><line x1=\"55\" x2=\"380\" y1=\"170.67\" y2=\"170.67\" stroke=\"#e0e7ee\"/><text x=\"45\" y=\"175.67\" text-anchor=\"end\" fill=\"#243447\">−1</text><line x1=\"55\" x2=\"380\" y1=\"146.22\" y2=\"146.22\" stroke=\"#e0e7ee\"/><line x1=\"55\" x2=\"380\" y1=\"121.78\" y2=\"121.78\" stroke=\"#e0e7ee\"/><text x=\"45\" y=\"126.78\" text-anchor=\"end\" fill=\"#243447\">1</text><line x1=\"55\" x2=\"380\" y1=\"97.33\" y2=\"97.33\" stroke=\"#e0e7ee\"/><text x=\"45\" y=\"102.33\" text-anchor=\"end\" fill=\"#243447\">2</text><line x1=\"55\" x2=\"380\" y1=\"72.89\" y2=\"72.89\" stroke=\"#e0e7ee\"/><text x=\"45\" y=\"77.89\" text-anchor=\"end\" fill=\"#243447\">3</text><line x1=\"55\" x2=\"380\" y1=\"48.44\" y2=\"48.44\" stroke=\"#e0e7ee\"/><text x=\"45\" y=\"53.44\" text-anchor=\"end\" fill=\"#243447\">4</text><line x1=\"55\" x2=\"380\" y1=\"24.00\" y2=\"24.00\" stroke=\"#e0e7ee\"/><text x=\"45\" y=\"29.0\" text-anchor=\"end\" fill=\"#243447\">5</text><path d=\"M55 146.22H380 M163.33 244V24\" fill=\"none\" stroke=\"#243447\" stroke-width=\"1.8\"/><path d=\"M55.00 210.56 L55.81 210.50 L56.62 210.43 L57.44 210.36 L58.25 210.29 L59.06 210.22 L59.88 210.15 L60.69 210.08 L61.50 210.01 L62.31 209.93 L63.12 209.86 L63.94 209.79 L64.75 209.72 L65.56 209.64 L66.38 209.57 L67.19 209.49 L68.00 209.42 L68.81 209.34 L69.62 209.26 L70.44 209.19 L71.25 209.11 L72.06 209.03 L72.88 208.95 L73.69 208.87 L74.50 208.79 L75.31 208.71 L76.12 208.63 L76.94 208.54 L77.75 208.46 L78.56 208.38 L79.38 208.29 L80.19 208.21 L81.00 208.12 L81.81 208.04 L82.62 207.95 L83.44 207.86 L84.25 207.78 L85.06 207.69 L85.88 207.60 L86.69 207.51 L87.50 207.42 L88.31 207.33 L89.12 207.23 L89.94 207.14 L90.75 207.05 L91.56 206.95 L92.38 206.86 L93.19 206.76 L94.00 206.67 L94.81 206.57 L95.62 206.47 L96.44 206.37 L97.25 206.27 L98.06 206.17 L98.88 206.07 L99.69 205.97 L100.50 205.87 L101.31 205.77 L102.12 205.66 L102.94 205.56 L103.75 205.45 L104.56 205.35 L105.38 205.24 L106.19 205.13 L107.00 205.02 L107.81 204.91 L108.62 204.80 L109.44 204.69 L110.25 204.58 L111.06 204.47 L111.88 204.35 L112.69 204.24 L113.50 204.12 L114.31 204.01 L115.12 203.89 L115.94 203.77 L116.75 203.65 L117.56 203.53 L118.38 203.41 L119.19 203.29 L120.00 203.17 L120.81 203.05 L121.62 202.92 L122.44 202.80 L123.25 202.67 L124.06 202.54 L124.88 202.42 L125.69 202.29 L126.50 202.16 L127.31 202.03 L128.12 201.89 L128.94 201.76 L129.75 201.63 L130.56 201.49 L131.38 201.36 L132.19 201.22 L133.00 201.08 L133.81 200.94 L134.62 200.80 L135.44 200.66 L136.25 200.52 L137.06 200.37 L137.88 200.23 L138.69 200.09 L139.50 199.94 L140.31 199.79 L141.12 199.64 L141.94 199.49 L142.75 199.34 L143.56 199.19 L144.38 199.04 L145.19 198.88 L146.00 198.73 L146.81 198.57 L147.62 198.41 L148.44 198.25 L149.25 198.09 L150.06 197.93 L150.88 197.77 L151.69 197.60 L152.50 197.44 L153.31 197.27 L154.12 197.10 L154.94 196.93 L155.75 196.76 L156.56 196.59 L157.38 196.42 L158.19 196.25 L159.00 196.07 L159.81 195.89 L160.62 195.71 L161.44 195.54 L162.25 195.35 L163.06 195.17 L163.88 194.99 L164.69 194.80 L165.50 194.62 L166.31 194.43 L167.12 194.24 L167.94 194.05 L168.75 193.86 L169.56 193.66 L170.38 193.47 L171.19 193.27 L172.00 193.08 L172.81 192.88 L173.62 192.68 L174.44 192.47 L175.25 192.27 L176.06 192.06 L176.88 191.86 L177.69 191.65 L178.50 191.44 L179.31 191.23 L180.12 191.01 L180.94 190.80 L181.75 190.58 L182.56 190.36 L183.38 190.14 L184.19 189.92 L185.00 189.70 L185.81 189.47 L186.62 189.25 L187.44 189.02 L188.25 188.79 L189.06 188.56 L189.88 188.32 L190.69 188.09 L191.50 187.85 L192.31 187.61 L193.12 187.37 L193.94 187.13 L194.75 186.89 L195.56 186.64 L196.38 186.39 L197.19 186.14 L198.00 185.89 L198.81 185.64 L199.62 185.38 L200.44 185.13 L201.25 184.87 L202.06 184.61 L202.88 184.34 L203.69 184.08 L204.50 183.81 L205.31 183.54 L206.12 183.27 L206.94 183.00 L207.75 182.72 L208.56 182.44 L209.38 182.17 L210.19 181.88 L211.00 181.60 L211.81 181.31 L212.62 181.03 L213.44 180.74 L214.25 180.44 L215.06 180.15 L215.88 179.85 L216.69 179.55 L217.50 179.25 L218.31 178.95 L219.12 178.64 L219.94 178.34 L220.75 178.03 L221.56 177.71 L222.38 177.40 L223.19 177.08 L224.00 176.76 L224.81 176.44 L225.62 176.11 L226.44 175.79 L227.25 175.46 L228.06 175.13 L228.88 174.79 L229.69 174.45 L230.50 174.12 L231.31 173.77 L232.12 173.43 L232.94 173.08 L233.75 172.73 L234.56 172.38 L235.38 172.02 L236.19 171.67 L237.00 171.31 L237.81 170.94 L238.63 170.58 L239.44 170.21 L240.25 169.84 L241.06 169.46 L241.88 169.08 L242.69 168.70 L243.50 168.32 L244.31 167.94 L245.12 167.55 L245.94 167.16 L246.75 166.76 L247.56 166.36 L248.38 165.96 L249.19 165.56 L250.00 165.15 L250.81 164.74 L251.62 164.33 L252.44 163.92 L253.25 163.50 L254.06 163.07 L254.88 162.65 L255.69 162.22 L256.50 161.79 L257.31 161.35 L258.12 160.92 L258.94 160.47 L259.75 160.03 L260.56 159.58 L261.38 159.13 L262.19 158.68 L263.00 158.22 L263.81 157.76 L264.62 157.29 L265.44 156.82 L266.25 156.35 L267.06 155.87 L267.88 155.39 L268.69 154.91 L269.50 154.42 L270.31 153.93 L271.12 153.44 L271.94 152.94 L272.75 152.44 L273.56 151.94 L274.38 151.43 L275.19 150.91 L276.00 150.40 L276.81 149.88 L277.62 149.35 L278.44 148.82 L279.25 148.29 L280.06 147.75 L280.88 147.21 L281.69 146.67 L282.50 146.12 L283.31 145.57 L284.12 145.01 L284.94 144.45 L285.75 143.88 L286.56 143.31 L287.38 142.74 L288.19 142.16 L289.00 141.58 L289.81 140.99 L290.62 140.40 L291.44 139.81 L292.25 139.20 L293.06 138.60 L293.88 137.99 L294.69 137.38 L295.50 136.76 L296.31 136.13 L297.12 135.51 L297.94 134.87 L298.75 134.24 L299.56 133.59 L300.38 132.95 L301.19 132.29 L302.00 131.64 L302.81 130.98 L303.62 130.31 L304.44 129.64 L305.25 128.96 L306.06 128.28 L306.88 127.59 L307.69 126.90 L308.50 126.20 L309.31 125.50 L310.12 124.79 L310.94 124.08 L311.75 123.36 L312.56 122.63 L313.38 121.90 L314.19 121.17 L315.00 120.43 L315.81 119.68 L316.62 118.93 L317.44 118.17 L318.25 117.41 L319.06 116.64 L319.88 115.87 L320.69 115.09 L321.50 114.30 L322.31 113.51 L323.12 112.71 L323.94 111.90 L324.75 111.09 L325.56 110.28 L326.38 109.45 L327.19 108.63 L328.00 107.79 L328.81 106.95 L329.62 106.10 L330.44 105.25 L331.25 104.39 L332.06 103.52 L332.88 102.65 L333.69 101.77 L334.50 100.88 L335.31 99.99 L336.13 99.09 L336.94 98.18 L337.75 97.26 L338.56 96.34 L339.38 95.42 L340.19 94.48 L341.00 93.54 L341.81 92.59 L342.62 91.64 L343.44 90.67 L344.25 89.70 L345.06 88.73 L345.88 87.74 L346.69 86.75 L347.50 85.75 L348.31 84.74 L349.12 83.73 L349.94 82.70 L350.75 81.67 L351.56 80.63 L352.38 79.59 L353.19 78.54 L354.00 77.47 L354.81 76.40 L355.62 75.33 L356.44 74.24 L357.25 73.15 L358.06 72.04 L358.88 70.93 L359.69 69.82 L360.50 68.69 L361.31 67.55 L362.12 66.41 L362.94 65.25 L363.75 64.09 L364.56 62.92 L365.38 61.74 L366.19 60.56 L367.00 59.36 L367.81 58.15 L368.62 56.94 L369.44 55.71 L370.25 54.48 L371.06 53.24 L371.88 51.99 L372.69 50.72 L373.50 49.45 L374.31 48.17 L375.12 46.88 L375.94 45.58 L376.75 44.27 L377.56 42.95 L378.38 41.62 L379.19 40.28 L380.00 38.93\" fill=\"none\" stroke=\"#246b91\" stroke-width=\"2.5\"/><text x=\"398\" y=\"151.22\" text-anchor=\"middle\" fill=\"#243447\">x</text><text x=\"176.33\" y=\"16\" text-anchor=\"middle\" fill=\"#243447\">y</text><text x=\"215\" y=\"300\" text-anchor=\"middle\" fill=\"#243447\">f(x) = eˣ − 3</text></svg></span>",
     "kgInstruktion": "Svara exakt eller med två decimaler.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(f(x)=0\\)</p><div class=\"facit-matte\">\\[e^x-3=0\\]</div><div class=\"facit-matte\">\\[e^x=3\\]</div></li><li><p class=\"facit-rubrik\">Ta den naturliga logaritmen av båda leden</p><div class=\"facit-matte\">\\[x=\\ln3\\approx1{,}10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\)-koordinaten är \\(\\ln3\\approx1{,}10\\).</p></div>",
     "familj": "Grafanalys av specialfunktioner",
@@ -49015,7 +49091,7 @@ window.BANKMATO2 = [
     "poang": "1/0/0",
     "miniräknare": true,
     "geogebra": true,
-    "t": "<p>Funktionen \\(f\\) ges av \\(f(x)=\\ln(x-2)\\). Grafen skär \\(x\\)-axeln i en punkt.</p><p>Bestäm punktens \\(x\\)-koordinat.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 320\" width=\"430\" height=\"320\" role=\"img\" aria-label=\"Funktionsgraf med rutnät och koordinataxlar\" style=\"color:#243447\" font-family=\"sans-serif\" font-size=\"15\"><rect x=\"1\" y=\"1\" width=\"428\" height=\"318\" rx=\"10\" fill=\"#fff\" stroke=\"#d4dce4\"/><line x1=\"55.00\" x2=\"55.00\" y1=\"24\" y2=\"244\" stroke=\"#e0e7ee\"/><line x1=\"109.17\" x2=\"109.17\" y1=\"24\" y2=\"244\" stroke=\"#e0e7ee\"/><text x=\"109.17\" y=\"264\" text-anchor=\"middle\" fill=\"#243447\">1</text><line x1=\"163.33\" x2=\"163.33\" y1=\"24\" y2=\"244\" stroke=\"#e0e7ee\"/><text x=\"163.33\" y=\"264\" text-anchor=\"middle\" fill=\"#243447\">2</text><line x1=\"217.50\" x2=\"217.50\" y1=\"24\" y2=\"244\" stroke=\"#e0e7ee\"/><text x=\"217.5\" y=\"264\" text-anchor=\"middle\" fill=\"#243447\">3</text><line x1=\"271.67\" x2=\"271.67\" y1=\"24\" y2=\"244\" stroke=\"#e0e7ee\"/><text x=\"271.67\" y=\"264\" text-anchor=\"middle\" fill=\"#243447\">4</text><line x1=\"325.83\" x2=\"325.83\" y1=\"24\" y2=\"244\" stroke=\"#e0e7ee\"/><text x=\"325.83\" y=\"264\" text-anchor=\"middle\" fill=\"#243447\">5</text><line x1=\"380.00\" x2=\"380.00\" y1=\"24\" y2=\"244\" stroke=\"#e0e7ee\"/><text x=\"380.0\" y=\"264\" text-anchor=\"middle\" fill=\"#243447\">6</text><line x1=\"55\" x2=\"380\" y1=\"244.00\" y2=\"244.00\" stroke=\"#e0e7ee\"/><text x=\"45\" y=\"249.0\" text-anchor=\"end\" fill=\"#243447\">−3</text><line x1=\"55\" x2=\"380\" y1=\"200.00\" y2=\"200.00\" stroke=\"#e0e7ee\"/><text x=\"45\" y=\"205.0\" text-anchor=\"end\" fill=\"#243447\">−2</text><line x1=\"55\" x2=\"380\" y1=\"156.00\" y2=\"156.00\" stroke=\"#e0e7ee\"/><text x=\"45\" y=\"161.0\" text-anchor=\"end\" fill=\"#243447\">−1</text><line x1=\"55\" x2=\"380\" y1=\"112.00\" y2=\"112.00\" stroke=\"#e0e7ee\"/><line x1=\"55\" x2=\"380\" y1=\"68.00\" y2=\"68.00\" stroke=\"#e0e7ee\"/><text x=\"45\" y=\"73.0\" text-anchor=\"end\" fill=\"#243447\">1</text><line x1=\"55\" x2=\"380\" y1=\"24.00\" y2=\"24.00\" stroke=\"#e0e7ee\"/><text x=\"45\" y=\"29.0\" text-anchor=\"end\" fill=\"#243447\">2</text><path d=\"M55 112.00H380 M55.00 244V24\" fill=\"none\" stroke=\"#243447\" stroke-width=\"1.8\"/><path d=\"M166.31 239.62 L167.12 229.01 L167.94 220.46 L168.75 213.31 L169.56 207.16 L170.38 201.77 L171.19 196.96 L172.00 192.63 L172.81 188.69 L173.62 185.07 L174.44 181.73 L175.25 178.62 L176.06 175.72 L176.88 173.00 L177.69 170.43 L178.50 168.01 L179.31 165.71 L180.12 163.53 L180.94 161.45 L181.75 159.47 L182.56 157.57 L183.38 155.75 L184.19 154.00 L185.00 152.32 L185.81 150.70 L186.62 149.13 L187.44 147.63 L188.25 146.17 L189.06 144.76 L189.88 143.39 L190.69 142.06 L191.50 140.77 L192.31 139.52 L193.12 138.30 L193.94 137.12 L194.75 135.97 L195.56 134.84 L196.38 133.75 L197.19 132.68 L198.00 131.64 L198.81 130.62 L199.62 129.62 L200.44 128.65 L201.25 127.69 L202.06 126.76 L202.88 125.85 L203.69 124.95 L204.50 124.08 L205.31 123.22 L206.12 122.37 L206.94 121.54 L207.75 120.73 L208.56 119.93 L209.38 119.15 L210.19 118.38 L211.00 117.62 L211.81 116.88 L212.62 116.15 L213.44 115.43 L214.25 114.72 L215.06 114.03 L215.88 113.34 L216.69 112.67 L217.50 112.00 L218.31 111.34 L219.12 110.70 L219.94 110.06 L220.75 109.44 L221.56 108.82 L222.38 108.21 L223.19 107.61 L224.00 107.01 L224.81 106.43 L225.62 105.85 L226.44 105.28 L227.25 104.72 L228.06 104.16 L228.88 103.61 L229.69 103.07 L230.50 102.54 L231.31 102.01 L232.12 101.48 L232.94 100.97 L233.75 100.46 L234.56 99.95 L235.38 99.45 L236.19 98.96 L237.00 98.47 L237.81 97.99 L238.63 97.51 L239.44 97.04 L240.25 96.57 L241.06 96.11 L241.88 95.65 L242.69 95.20 L243.50 94.75 L244.31 94.31 L245.12 93.87 L245.94 93.43 L246.75 93.00 L247.56 92.58 L248.38 92.15 L249.19 91.73 L250.00 91.32 L250.81 90.91 L251.62 90.50 L252.44 90.10 L253.25 89.70 L254.06 89.30 L254.88 88.91 L255.69 88.52 L256.50 88.14 L257.31 87.76 L258.12 87.38 L258.94 87.00 L259.75 86.63 L260.56 86.26 L261.38 85.89 L262.19 85.53 L263.00 85.17 L263.81 84.81 L264.62 84.46 L265.44 84.11 L266.25 83.76 L267.06 83.41 L267.88 83.07 L268.69 82.73 L269.50 82.39 L270.31 82.05 L271.12 81.72 L271.94 81.39 L272.75 81.06 L273.56 80.74 L274.38 80.42 L275.19 80.09 L276.00 79.78 L276.81 79.46 L277.62 79.15 L278.44 78.83 L279.25 78.52 L280.06 78.22 L280.88 77.91 L281.69 77.61 L282.50 77.31 L283.31 77.01 L284.12 76.71 L284.94 76.42 L285.75 76.12 L286.56 75.83 L287.38 75.54 L288.19 75.26 L289.00 74.97 L289.81 74.69 L290.62 74.41 L291.44 74.13 L292.25 73.85 L293.06 73.57 L293.88 73.30 L294.69 73.02 L295.50 72.75 L296.31 72.48 L297.12 72.21 L297.94 71.95 L298.75 71.68 L299.56 71.42 L300.38 71.16 L301.19 70.90 L302.00 70.64 L302.81 70.38 L303.62 70.13 L304.44 69.87 L305.25 69.62 L306.06 69.37 L306.88 69.12 L307.69 68.87 L308.50 68.62 L309.31 68.38 L310.12 68.13 L310.94 67.89 L311.75 67.65 L312.56 67.41 L313.38 67.17 L314.19 66.93 L315.00 66.70 L315.81 66.46 L316.62 66.23 L317.44 66.00 L318.25 65.76 L319.06 65.53 L319.88 65.30 L320.69 65.08 L321.50 64.85 L322.31 64.62 L323.12 64.40 L323.94 64.18 L324.75 63.96 L325.56 63.73 L326.38 63.51 L327.19 63.30 L328.00 63.08 L328.81 62.86 L329.62 62.65 L330.44 62.43 L331.25 62.22 L332.06 62.01 L332.88 61.79 L333.69 61.58 L334.50 61.37 L335.31 61.17 L336.13 60.96 L336.94 60.75 L337.75 60.55 L338.56 60.34 L339.38 60.14 L340.19 59.94 L341.00 59.73 L341.81 59.53 L342.62 59.33 L343.44 59.14 L344.25 58.94 L345.06 58.74 L345.88 58.54 L346.69 58.35 L347.50 58.15 L348.31 57.96 L349.12 57.77 L349.94 57.58 L350.75 57.38 L351.56 57.19 L352.38 57.00 L353.19 56.82 L354.00 56.63 L354.81 56.44 L355.62 56.25 L356.44 56.07 L357.25 55.88 L358.06 55.70 L358.88 55.52 L359.69 55.33 L360.50 55.15 L361.31 54.97 L362.12 54.79 L362.94 54.61 L363.75 54.43 L364.56 54.26 L365.38 54.08 L366.19 53.90 L367.00 53.73 L367.81 53.55 L368.62 53.38 L369.44 53.20 L370.25 53.03 L371.06 52.86 L371.88 52.68 L372.69 52.51 L373.50 52.34 L374.31 52.17 L375.12 52.00 L375.94 51.84 L376.75 51.67 L377.56 51.50 L378.38 51.33 L379.19 51.17 L380.00 51.00\" fill=\"none\" stroke=\"#246b91\" stroke-width=\"2.5\"/><text x=\"398\" y=\"117.0\" text-anchor=\"middle\" fill=\"#243447\">x</text><text x=\"68.0\" y=\"16\" text-anchor=\"middle\" fill=\"#243447\">y</text><text x=\"215\" y=\"300\" text-anchor=\"middle\" fill=\"#243447\">f(x) = ln(x − 2)</text></svg></span>",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=\\ln(x-2)\\). Grafen skär \\(x\\)-axeln i en punkt.</p><p>Bestäm punktens \\(x\\)-koordinat.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 320\" width=\"430\" height=\"320\" role=\"img\" aria-label=\"Funktionsgraf med rutnät och koordinataxlar\" style=\"color:#243447\" font-family=\"sans-serif\" font-size=\"15\"><rect x=\"1\" y=\"1\" width=\"428\" height=\"318\" rx=\"10\" fill=\"#fff\" stroke=\"#d4dce4\"/><line x1=\"55.00\" x2=\"55.00\" y1=\"24\" y2=\"244\" stroke=\"#e0e7ee\"/><line x1=\"109.17\" x2=\"109.17\" y1=\"24\" y2=\"244\" stroke=\"#e0e7ee\"/><text x=\"109.17\" y=\"264\" text-anchor=\"middle\" fill=\"#243447\">1</text><line x1=\"163.33\" x2=\"163.33\" y1=\"24\" y2=\"244\" stroke=\"#e0e7ee\"/><text x=\"163.33\" y=\"264\" text-anchor=\"middle\" fill=\"#243447\">2</text><line x1=\"217.50\" x2=\"217.50\" y1=\"24\" y2=\"244\" stroke=\"#e0e7ee\"/><text x=\"217.5\" y=\"264\" text-anchor=\"middle\" fill=\"#243447\">3</text><line x1=\"271.67\" x2=\"271.67\" y1=\"24\" y2=\"244\" stroke=\"#e0e7ee\"/><text x=\"271.67\" y=\"264\" text-anchor=\"middle\" fill=\"#243447\">4</text><line x1=\"325.83\" x2=\"325.83\" y1=\"24\" y2=\"244\" stroke=\"#e0e7ee\"/><text x=\"325.83\" y=\"264\" text-anchor=\"middle\" fill=\"#243447\">5</text><line x1=\"380.00\" x2=\"380.00\" y1=\"24\" y2=\"244\" stroke=\"#e0e7ee\"/><text x=\"380.0\" y=\"264\" text-anchor=\"middle\" fill=\"#243447\">6</text><line x1=\"55\" x2=\"380\" y1=\"244.00\" y2=\"244.00\" stroke=\"#e0e7ee\"/><text x=\"45\" y=\"249.0\" text-anchor=\"end\" fill=\"#243447\">−3</text><line x1=\"55\" x2=\"380\" y1=\"200.00\" y2=\"200.00\" stroke=\"#e0e7ee\"/><text x=\"45\" y=\"205.0\" text-anchor=\"end\" fill=\"#243447\">−2</text><line x1=\"55\" x2=\"380\" y1=\"156.00\" y2=\"156.00\" stroke=\"#e0e7ee\"/><text x=\"45\" y=\"161.0\" text-anchor=\"end\" fill=\"#243447\">−1</text><line x1=\"55\" x2=\"380\" y1=\"112.00\" y2=\"112.00\" stroke=\"#e0e7ee\"/><line x1=\"55\" x2=\"380\" y1=\"68.00\" y2=\"68.00\" stroke=\"#e0e7ee\"/><text x=\"45\" y=\"73.0\" text-anchor=\"end\" fill=\"#243447\">1</text><line x1=\"55\" x2=\"380\" y1=\"24.00\" y2=\"24.00\" stroke=\"#e0e7ee\"/><text x=\"45\" y=\"29.0\" text-anchor=\"end\" fill=\"#243447\">2</text><path d=\"M55 112.00H380 M55.00 244V24\" fill=\"none\" stroke=\"#243447\" stroke-width=\"1.8\"/><path d=\"M166.31 239.62 L167.12 229.01 L167.94 220.46 L168.75 213.31 L169.56 207.16 L170.38 201.77 L171.19 196.96 L172.00 192.63 L172.81 188.69 L173.62 185.07 L174.44 181.73 L175.25 178.62 L176.06 175.72 L176.88 173.00 L177.69 170.43 L178.50 168.01 L179.31 165.71 L180.12 163.53 L180.94 161.45 L181.75 159.47 L182.56 157.57 L183.38 155.75 L184.19 154.00 L185.00 152.32 L185.81 150.70 L186.62 149.13 L187.44 147.63 L188.25 146.17 L189.06 144.76 L189.88 143.39 L190.69 142.06 L191.50 140.77 L192.31 139.52 L193.12 138.30 L193.94 137.12 L194.75 135.97 L195.56 134.84 L196.38 133.75 L197.19 132.68 L198.00 131.64 L198.81 130.62 L199.62 129.62 L200.44 128.65 L201.25 127.69 L202.06 126.76 L202.88 125.85 L203.69 124.95 L204.50 124.08 L205.31 123.22 L206.12 122.37 L206.94 121.54 L207.75 120.73 L208.56 119.93 L209.38 119.15 L210.19 118.38 L211.00 117.62 L211.81 116.88 L212.62 116.15 L213.44 115.43 L214.25 114.72 L215.06 114.03 L215.88 113.34 L216.69 112.67 L217.50 112.00 L218.31 111.34 L219.12 110.70 L219.94 110.06 L220.75 109.44 L221.56 108.82 L222.38 108.21 L223.19 107.61 L224.00 107.01 L224.81 106.43 L225.62 105.85 L226.44 105.28 L227.25 104.72 L228.06 104.16 L228.88 103.61 L229.69 103.07 L230.50 102.54 L231.31 102.01 L232.12 101.48 L232.94 100.97 L233.75 100.46 L234.56 99.95 L235.38 99.45 L236.19 98.96 L237.00 98.47 L237.81 97.99 L238.63 97.51 L239.44 97.04 L240.25 96.57 L241.06 96.11 L241.88 95.65 L242.69 95.20 L243.50 94.75 L244.31 94.31 L245.12 93.87 L245.94 93.43 L246.75 93.00 L247.56 92.58 L248.38 92.15 L249.19 91.73 L250.00 91.32 L250.81 90.91 L251.62 90.50 L252.44 90.10 L253.25 89.70 L254.06 89.30 L254.88 88.91 L255.69 88.52 L256.50 88.14 L257.31 87.76 L258.12 87.38 L258.94 87.00 L259.75 86.63 L260.56 86.26 L261.38 85.89 L262.19 85.53 L263.00 85.17 L263.81 84.81 L264.62 84.46 L265.44 84.11 L266.25 83.76 L267.06 83.41 L267.88 83.07 L268.69 82.73 L269.50 82.39 L270.31 82.05 L271.12 81.72 L271.94 81.39 L272.75 81.06 L273.56 80.74 L274.38 80.42 L275.19 80.09 L276.00 79.78 L276.81 79.46 L277.62 79.15 L278.44 78.83 L279.25 78.52 L280.06 78.22 L280.88 77.91 L281.69 77.61 L282.50 77.31 L283.31 77.01 L284.12 76.71 L284.94 76.42 L285.75 76.12 L286.56 75.83 L287.38 75.54 L288.19 75.26 L289.00 74.97 L289.81 74.69 L290.62 74.41 L291.44 74.13 L292.25 73.85 L293.06 73.57 L293.88 73.30 L294.69 73.02 L295.50 72.75 L296.31 72.48 L297.12 72.21 L297.94 71.95 L298.75 71.68 L299.56 71.42 L300.38 71.16 L301.19 70.90 L302.00 70.64 L302.81 70.38 L303.62 70.13 L304.44 69.87 L305.25 69.62 L306.06 69.37 L306.88 69.12 L307.69 68.87 L308.50 68.62 L309.31 68.38 L310.12 68.13 L310.94 67.89 L311.75 67.65 L312.56 67.41 L313.38 67.17 L314.19 66.93 L315.00 66.70 L315.81 66.46 L316.62 66.23 L317.44 66.00 L318.25 65.76 L319.06 65.53 L319.88 65.30 L320.69 65.08 L321.50 64.85 L322.31 64.62 L323.12 64.40 L323.94 64.18 L324.75 63.96 L325.56 63.73 L326.38 63.51 L327.19 63.30 L328.00 63.08 L328.81 62.86 L329.62 62.65 L330.44 62.43 L331.25 62.22 L332.06 62.01 L332.88 61.79 L333.69 61.58 L334.50 61.37 L335.31 61.17 L336.13 60.96 L336.94 60.75 L337.75 60.55 L338.56 60.34 L339.38 60.14 L340.19 59.94 L341.00 59.73 L341.81 59.53 L342.62 59.33 L343.44 59.14 L344.25 58.94 L345.06 58.74 L345.88 58.54 L346.69 58.35 L347.50 58.15 L348.31 57.96 L349.12 57.77 L349.94 57.58 L350.75 57.38 L351.56 57.19 L352.38 57.00 L353.19 56.82 L354.00 56.63 L354.81 56.44 L355.62 56.25 L356.44 56.07 L357.25 55.88 L358.06 55.70 L358.88 55.52 L359.69 55.33 L360.50 55.15 L361.31 54.97 L362.12 54.79 L362.94 54.61 L363.75 54.43 L364.56 54.26 L365.38 54.08 L366.19 53.90 L367.00 53.73 L367.81 53.55 L368.62 53.38 L369.44 53.20 L370.25 53.03 L371.06 52.86 L371.88 52.68 L372.69 52.51 L373.50 52.34 L374.31 52.17 L375.12 52.00 L375.94 51.84 L376.75 51.67 L377.56 51.50 L378.38 51.33 L379.19 51.17 L380.00 51.00\" fill=\"none\" stroke=\"#246b91\" stroke-width=\"2.5\"/><text x=\"398\" y=\"117.0\" text-anchor=\"middle\" fill=\"#243447\">x</text><text x=\"68.0\" y=\"16\" text-anchor=\"middle\" fill=\"#243447\">y</text><text x=\"215\" y=\"300\" text-anchor=\"middle\" fill=\"#243447\">f(x) = ln(x − 2)</text></svg></span>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(f(x)=0\\)</p><div class=\"facit-matte\">\\[\\ln(x-2)=0\\]</div></li><li><p class=\"facit-rubrik\">Använd att \\(\\ln1=0\\)</p><div class=\"facit-matte\">\\[x-2=1\\]</div><div class=\"facit-matte\">\\[x=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\)-koordinaten är 3.</p></div>",
     "familj": "Grafanalys av specialfunktioner",
     "formaga": [
@@ -49049,7 +49125,7 @@ window.BANKMATO2 = [
     "poang": "1/0/0",
     "miniräknare": true,
     "geogebra": true,
-    "t": "<p>Funktionen \\(f\\) ges av \\(f(x)=\\dfrac{1}{x-4}+2\\).</p><p>Den lodräta asymptoten har ekvationen \\(x=a\\). Bestäm \\(a\\).</p>",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=\\dfrac{1}{x-4}+2\\).</p><p>Den lodräta asymptoten har ekvationen \\(x=a\\). Bestäm \\(a\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lodrät asymptot: nämnaren är 0 men inte täljaren</p><div class=\"facit-matte\">\\[x-4=0\\]</div><div class=\"facit-matte\">\\[x=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=4\\).</p></div>",
     "familj": "Grafanalys av specialfunktioner",
     "formaga": [
@@ -49356,7 +49432,7 @@ window.BANKMATO2 = [
     "niva": "C",
     "typ": "asymptoter till förskjuten hyperbel",
     "poang": "2/1/0",
-    "t": "<p>Funktionen ges av \\(y=\\dfrac{4}{x-1}+1\\).</p><ol type=\"a\"><li>Ange den lodräta asymptoten.</li><li>Ange den vågräta asymptoten.</li><li>Vilket värde kan \\(y\\) aldrig anta?</li></ol>",
+    "t": "<p>För en funktion gäller att \\(y=\\dfrac{4}{x-1}+1\\).</p><ol type=\"a\"><li>Ange den lodräta asymptoten.</li><li>Ange den vågräta asymptoten.</li><li>Vilket värde kan \\(y\\) aldrig anta?</li></ol>",
     "kgInstruktion": "a) Svara på formen \\(x=a\\). b) Svara på formen \\(y=b\\).",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lodrät asymptot: nämnaren är 0 men inte täljaren</p><div class=\"facit-matte\">\\[x-1=0\\]</div><div class=\"facit-matte\">\\[x=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=1\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vågrät asymptot: bråktermen går mot 0 när \\(|x|\\) är stort</p><div class=\"facit-matte\">\\[\\frac{4}{x-1}\\to0\\]</div><p>Grafen närmar sig linjen \\(y=1\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=1\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett bråk är 0 bara om täljaren är 0</p><p>Täljaren är 4, så \\(\\frac{4}{x-1}\\) är aldrig 0.</p><div class=\"facit-matte\">\\[y=\\frac{4}{x-1}+1\\ne1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y\\) kan aldrig anta värdet 1.</p></div></div></div>",
     "id": "3.523",
@@ -49390,11 +49466,12 @@ window.BANKMATO2 = [
       "c"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Funktionen ges av \\(y=\\dfrac{4}{x-1}+1\\).</p>",
-    "spelDelar": [{
+    "spelIntro": "<p>För en funktion gäller att \\(y=\\dfrac{4}{x-1}+1\\).</p>",
+    "spelDelar": [
+      {
         "etikett": "a",
         "fraga": "Ange den lodräta asymptoten.",
-        "t": "<p>Funktionen ges av \\(y=\\dfrac{4}{x-1}+1\\).</p><p>Ange den lodräta asymptoten.</p>",
+        "t": "<p>För en funktion gäller att \\(y=\\dfrac{4}{x-1}+1\\).</p><p>Ange den lodräta asymptoten.</p>",
         "kgInstruktion": "Svara på formen \\(x=a\\).",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lodrät asymptot: nämnaren är 0 men inte täljaren</p><div class=\"facit-matte\">\\[x-1=0\\]</div><div class=\"facit-matte\">\\[x=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=1\\).</p></div>",
         "ledtrad": "<p>Var är funktionen inte definierad?</p>",
@@ -49406,7 +49483,7 @@ window.BANKMATO2 = [
       {
         "etikett": "b",
         "fraga": "Ange den vågräta asymptoten.",
-        "t": "<p>Funktionen ges av \\(y=\\dfrac{4}{x-1}+1\\).</p><p>Ange den vågräta asymptoten.</p>",
+        "t": "<p>För en funktion gäller att \\(y=\\dfrac{4}{x-1}+1\\).</p><p>Ange den vågräta asymptoten.</p>",
         "kgInstruktion": "Svara på formen \\(y=b\\).",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vågrät asymptot: bråktermen går mot 0 när \\(|x|\\) är stort</p><div class=\"facit-matte\">\\[\\frac{4}{x-1}\\to0\\]</div><p>Grafen närmar sig linjen \\(y=1\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=1\\).</p></div>",
         "ledtrad": "<p>Vad händer med bråket när \\(x\\) blir mycket stort?</p>",
@@ -49418,14 +49495,15 @@ window.BANKMATO2 = [
       {
         "etikett": "c",
         "fraga": "Vilket värde kan \\(y\\) aldrig anta?",
-        "t": "<p>Funktionen ges av \\(y=\\dfrac{4}{x-1}+1\\).</p><p>Vilket värde kan \\(y\\) aldrig anta?</p>",
+        "t": "<p>För en funktion gäller att \\(y=\\dfrac{4}{x-1}+1\\).</p><p>Vilket värde kan \\(y\\) aldrig anta?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett bråk är 0 bara om täljaren är 0</p><p>Täljaren är 4, så \\(\\frac{4}{x-1}\\) är aldrig 0.</p><div class=\"facit-matte\">\\[y=\\frac{4}{x-1}+1\\ne1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y\\) kan aldrig anta värdet 1.</p></div>",
         "ledtrad": "<p>Kan bråket \\(\\dfrac4{x-1}\\) bli noll?</p>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 3,
         "arbetsinsats": 2
-      }],
+      }
+    ],
     "ledtrad": "<p>För vilket \\(x\\) blir nämnaren 0? Vad händer med bråktermen när \\(|x|\\) blir stort? Kan bråktermen bli 0?</p>",
     "traningsniva": 3,
     "kurs": [
@@ -49440,7 +49518,7 @@ window.BANKMATO2 = [
     "niva": "E",
     "typ": "asymptoter och definitionsmängd",
     "poang": "2/0/0",
-    "t": "<p>Funktionen ges av \\(y=-\\dfrac{3}{x+1}-2\\).</p><ol type=\"a\"><li>Ange den lodräta asymptoten.</li><li>Ange den vågräta asymptoten.</li></ol>",
+    "t": "<p>För en funktion gäller att \\(y=-\\dfrac{3}{x+1}-2\\).</p><ol type=\"a\"><li>Ange den lodräta asymptoten.</li><li>Ange den vågräta asymptoten.</li></ol>",
     "kgInstruktion": "a) Svara på formen \\(x=a\\). b) Svara på formen \\(y=b\\).",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lodrät asymptot: nämnaren är 0 men inte täljaren</p><div class=\"facit-matte\">\\[x+1=0\\]</div><div class=\"facit-matte\">\\[x=-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-1\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vågrät asymptot: bråktermen går mot 0 när \\(|x|\\) är stort</p><div class=\"facit-matte\">\\[-\\frac{3}{x+1}\\to0\\]</div><p>Grafen närmar sig linjen \\(y=-2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=-2\\).</p></div></div></div>",
     "id": "3.524",
@@ -49470,11 +49548,12 @@ window.BANKMATO2 = [
       "b"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Funktionen ges av \\(y=-\\dfrac{3}{x+1}-2\\).</p>",
-    "spelDelar": [{
+    "spelIntro": "<p>För en funktion gäller att \\(y=-\\dfrac{3}{x+1}-2\\).</p>",
+    "spelDelar": [
+      {
         "etikett": "a",
         "fraga": "Ange den lodräta asymptoten.",
-        "t": "<p>Funktionen ges av \\(y=-\\dfrac{3}{x+1}-2\\).</p><p>Ange den lodräta asymptoten.</p>",
+        "t": "<p>För en funktion gäller att \\(y=-\\dfrac{3}{x+1}-2\\).</p><p>Ange den lodräta asymptoten.</p>",
         "kgInstruktion": "Svara på formen \\(x=a\\).",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lodrät asymptot: nämnaren är 0 men inte täljaren</p><div class=\"facit-matte\">\\[x+1=0\\]</div><div class=\"facit-matte\">\\[x=-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-1\\).</p></div>",
         "ledtrad": "<p>När är nämnaren noll?</p>",
@@ -49486,7 +49565,7 @@ window.BANKMATO2 = [
       {
         "etikett": "b",
         "fraga": "Ange den vågräta asymptoten.",
-        "t": "<p>Funktionen ges av \\(y=-\\dfrac{3}{x+1}-2\\).</p><p>Ange den vågräta asymptoten.</p>",
+        "t": "<p>För en funktion gäller att \\(y=-\\dfrac{3}{x+1}-2\\).</p><p>Ange den vågräta asymptoten.</p>",
         "kgInstruktion": "Svara på formen \\(y=b\\).",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vågrät asymptot: bråktermen går mot 0 när \\(|x|\\) är stort</p><div class=\"facit-matte\">\\[-\\frac{3}{x+1}\\to0\\]</div><p>Grafen närmar sig linjen \\(y=-2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=-2\\).</p></div>",
         "ledtrad": "<p>Vad går bråket mot när \\(x\\) blir stort?</p>",
@@ -49494,7 +49573,8 @@ window.BANKMATO2 = [
         "poang": "1/0/0",
         "traningsniva": 1,
         "arbetsinsats": 1
-      }],
+      }
+    ],
     "ledtrad": "<p>För vilket \\(x\\) blir nämnaren 0? Vad händer med bråktermen när \\(|x|\\) blir stort?</p>",
     "traningsniva": 1,
     "kurs": [
@@ -50453,17 +50533,17 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Beräkna exakt.</p><p>a) \\(\\int_0^1 e^x\\,dx\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(\\int_1^e\\frac{1}{x}\\,dx\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(\\int_0^{\\pi/2}\\cos x\\,dx\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\int_0^{\\pi}\\sin x\\,dx\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\int_0^1e^x\\,dx=\\left[e^x\\right]_0^1=e^1-e^0=e-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(e-1\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\int_1^e\\frac1x\\,dx=\\left[\\ln x\\right]_1^e=\\ln e-\\ln1=1-0=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\int_0^{\\pi/2}\\cos x\\,dx=\\left[\\sin x\\right]_0^{\\pi/2}=1-0=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\int_0^{\\pi}\\sin x\\,dx=\\left[-\\cos x\\right]_0^{\\pi}=1-(-1)=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div></div></div>",
+    "t": "<p>Beräkna exakt.</p><p>a) \\(\\int_1^3 e^x\\,dx\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(\\int_1^{e^5}\\frac{1}{x}\\,dx\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(\\int_0^{\\pi/6}\\cos x\\,dx\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\int_0^{\\pi}\\sin x\\,dx\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\int_1^3e^x\\,dx=\\left[e^x\\right]_1^3=e^3-e^1=e^3-e\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(e^3-e\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\int_1^{e^5}\\frac1x\\,dx=\\left[\\ln x\\right]_1^{e^5}=\\ln e^5-\\ln1=5-0=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\int_0^{\\pi/6}\\cos x\\,dx=\\left[\\sin x\\right]_0^{\\pi/6}=\\frac12-0=\\frac12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac12\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\int_0^{\\pi}\\sin x\\,dx=\\left[-\\cos x\\right]_0^{\\pi}=1-(-1)=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div></div></div>",
     "familj": "Bestämda integraler med trigonometriska funktioner",
     "formaga": [
       "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
-      "e-1",
-      1,
-      1,
+      "e^3-e",
+      5,
+      "1/2",
       2
     ],
     "tolerans": [
@@ -50481,7 +50561,7 @@ window.BANKMATO2 = [
     "svarFormat": [
       "uttryck",
       "numeriskt",
-      "numeriskt",
+      "uttryck",
       "numeriskt"
     ],
     "svarsstruktur": "ordnad",
@@ -50495,28 +50575,28 @@ window.BANKMATO2 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "<p>\\(\\int_0^1 e^x\\,dx\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\int_0^1e^x\\,dx=\\left[e^x\\right]_0^1=e^1-e^0=e-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(e-1\\).</p></div>",
+        "fraga": "<p>\\(\\int_1^3 e^x\\,dx\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\int_1^3e^x\\,dx=\\left[e^x\\right]_1^3=e^3-e^1=e^3-e\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(e^3-e\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
         "arbetsinsats": 1,
-        "ledtrad": "<p>Vilken funktion är sin egen derivata? Vad är \\(e^0\\)?</p>"
+        "ledtrad": "<p>Vilken funktion är sin egen derivata? Vad är \\(e^1\\)?</p>"
       },
       {
         "etikett": "b",
-        "fraga": "<p>\\(\\int_1^e\\frac{1}{x}\\,dx\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\int_1^e\\frac1x\\,dx=\\left[\\ln x\\right]_1^e=\\ln e-\\ln1=1-0=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1.</p></div>",
+        "fraga": "<p>\\(\\int_1^{e^5}\\frac{1}{x}\\,dx\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\int_1^{e^5}\\frac1x\\,dx=\\left[\\ln x\\right]_1^{e^5}=\\ln e^5-\\ln1=5-0=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5.</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
         "arbetsinsats": 1,
-        "ledtrad": "<p>Vilken funktion har derivatan \\(\\dfrac1x\\)? Vad är \\(\\ln e\\) och \\(\\ln1\\)?</p>"
+        "ledtrad": "<p>Vilken funktion har derivatan \\(\\dfrac1x\\)? Vad är \\(\\ln e^5\\) och \\(\\ln1\\)?</p>"
       },
       {
         "etikett": "c",
-        "fraga": "<p>\\(\\int_0^{\\pi/2}\\cos x\\,dx\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\int_0^{\\pi/2}\\cos x\\,dx=\\left[\\sin x\\right]_0^{\\pi/2}=1-0=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1.</p></div>",
+        "fraga": "<p>\\(\\int_0^{\\pi/6}\\cos x\\,dx\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\int_0^{\\pi/6}\\cos x\\,dx=\\left[\\sin x\\right]_0^{\\pi/6}=\\frac12-0=\\frac12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac12\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
@@ -50878,18 +50958,18 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>Bestäm en primitiv funktion \\(F\\) till \\(f\\).</p>\n<p>a) \\(f(x)=6x^2-4x+3\\)<br>\nb) \\(f(x)=5e^{2x}\\)<br>\nc) \\(f(x)=4\\cos3x\\)<br>\nd) \\(f(x)=\\dfrac3x\\) för \\(x&gt;0\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(x^n\\): \\(\\frac{x^{n+1}}{n+1}\\)</p><div class=\"facit-matte\">\\[F(x)=\\frac{6x^3}{3}-\\frac{4x^2}{2}+3x=2x^3-2x^2+3x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=2x^3-2x^2+3x\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(e^{kx}\\): \\(\\frac{e^{kx}}{k}\\)</p><div class=\"facit-matte\">\\[F(x)=5\\cdot\\frac{e^{2x}}{2}=\\frac52e^{2x}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=\\frac52e^{2x}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\cos(kx)\\): \\(\\frac{\\sin(kx)}{k}\\)</p><div class=\"facit-matte\">\\[F(x)=4\\cdot\\frac{\\sin(3x)}{3}=\\frac43\\sin(3x)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=\\frac43\\sin(3x)\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\frac1x\\): \\(\\ln x\\)</p><p>Faktorn 3 följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=3\\ln x\\).</p></div></div></div>",
+    "t": "<p>Bestäm en primitiv funktion \\(F\\) till \\(f\\).</p>\n<p>a) \\(f(x)=12x^2+2x-7\\)<br>\nb) \\(f(x)=5e^{2x}\\)<br>\nc) \\(f(x)=4\\cos3x\\)<br>\nd) \\(f(x)=\\dfrac{10}x\\) för \\(x&gt;0\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(x^n\\): \\(\\frac{x^{n+1}}{n+1}\\)</p><div class=\"facit-matte\">\\[F(x)=\\frac{12x^3}{3}+\\frac{2x^2}{2}-7x=4x^3+x^2-7x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=4x^3+x^2-7x\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(e^{kx}\\): \\(\\frac{e^{kx}}{k}\\)</p><div class=\"facit-matte\">\\[F(x)=5\\cdot\\frac{e^{2x}}{2}=\\frac52e^{2x}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=\\frac52e^{2x}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\cos(kx)\\): \\(\\frac{\\sin(kx)}{k}\\)</p><div class=\"facit-matte\">\\[F(x)=4\\cdot\\frac{\\sin(3x)}{3}=\\frac43\\sin(3x)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=\\frac43\\sin(3x)\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\frac1x\\): \\(\\ln x\\)</p><p>Faktorn 10 följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=10\\ln x\\).</p></div></div></div>",
     "familj": "Bestäm primitiva funktioner",
     "formaga": [
       "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
-      "2x^3-2x^2+3x",
+      "4x^3+x^2-7x",
       "\\frac52e^{2x}",
       "\\frac43\\sin3x",
-      "3\\ln x"
+      "10\\ln x"
     ],
     "tolerans": [
       null,
@@ -50910,13 +50990,13 @@ window.BANKMATO2 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "<p>\\(f(x)=6x^2-4x+3\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(x^n\\): \\(\\frac{x^{n+1}}{n+1}\\)</p><div class=\"facit-matte\">\\[F(x)=\\frac{6x^3}{3}-\\frac{4x^2}{2}+3x=2x^3-2x^2+3x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=2x^3-2x^2+3x\\).</p></div>",
+        "fraga": "<p>\\(f(x)=12x^2+2x-7\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(x^n\\): \\(\\frac{x^{n+1}}{n+1}\\)</p><div class=\"facit-matte\">\\[F(x)=\\frac{12x^3}{3}+\\frac{2x^2}{2}-7x=4x^3+x^2-7x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=4x^3+x^2-7x\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
         "arbetsinsats": 1,
-        "ledtrad": "<p>Vilka funktioner har derivatorna \\(6x^2\\), \\(-4x\\) och 3?</p>"
+        "ledtrad": "<p>Vilka funktioner har derivatorna \\(12x^2\\), \\(2x\\) och \\(-7\\)?</p>"
       },
       {
         "etikett": "b",
@@ -50940,8 +51020,8 @@ window.BANKMATO2 = [
       },
       {
         "etikett": "d",
-        "fraga": "<p>\\(f(x)=\\dfrac3x\\) för \\(x&gt;0\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\frac1x\\): \\(\\ln x\\)</p><p>Faktorn 3 följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=3\\ln x\\).</p></div>",
+        "fraga": "<p>\\(f(x)=\\dfrac{10}x\\) för \\(x&gt;0\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\frac1x\\): \\(\\ln x\\)</p><p>Faktorn 10 följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=10\\ln x\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
@@ -51334,8 +51414,8 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>Bestäm \\(F(x)\\) om \\(F'\\) och ett funktionsvärde är givna.</p><p>a) \\(F'(x)=2x\\), \\(F(0)=3\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(F'(x)=3x^2\\), \\(F(1)=5\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(F'(x)=e^x\\), \\(F(0)=0\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(F'(x)=\\cos x\\), \\(F\\left(\\dfrac{\\pi}{2}\\right)=4\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alla primitiva funktioner: lägg till \\(C\\)</p><div class=\"facit-matte\">\\[F(x)=x^2+C\\]</div></li><li><p class=\"facit-rubrik\">Villkoret \\(F(0)=3\\) ger \\(C\\)</p><div class=\"facit-matte\">\\[0^2+C=3\\quad\\Leftrightarrow\\quad C=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=x^2+3\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alla primitiva funktioner: lägg till \\(C\\)</p><div class=\"facit-matte\">\\[F(x)=x^3+C\\]</div></li><li><p class=\"facit-rubrik\">Villkoret \\(F(1)=5\\) ger \\(C\\)</p><div class=\"facit-matte\">\\[1^3+C=5\\quad\\Leftrightarrow\\quad C=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=x^3+4\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alla primitiva funktioner: lägg till \\(C\\)</p><div class=\"facit-matte\">\\[F(x)=e^x+C\\]</div></li><li><p class=\"facit-rubrik\">Villkoret \\(F(0)=0\\) ger \\(C\\)</p><div class=\"facit-matte\">\\[e^0+C=0\\quad\\Leftrightarrow\\quad C=-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=e^x-1\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alla primitiva funktioner: lägg till \\(C\\)</p><div class=\"facit-matte\">\\[F(x)=\\sin x+C\\]</div></li><li><p class=\"facit-rubrik\">Villkoret \\(F\\left(\\frac\\pi2\\right)=4\\) ger \\(C\\)</p><div class=\"facit-matte\">\\[\\sin\\frac\\pi2+C=4\\quad\\Leftrightarrow\\quad C=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=\\sin x+3\\).</p></div></div></div>",
+    "t": "<p>Bestäm \\(F(x)\\) om \\(F'\\) och ett funktionsvärde är givna.</p><p>a) \\(F'(x)=2x\\), \\(F(0)=3\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(F'(x)=3x^2\\), \\(F(1)=5\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(F'(x)=e^x\\), \\(F(0)=0\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(F'(x)=\\cos x\\), \\(F(\\pi)=2\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alla primitiva funktioner: lägg till \\(C\\)</p><div class=\"facit-matte\">\\[F(x)=x^2+C\\]</div></li><li><p class=\"facit-rubrik\">Villkoret \\(F(0)=3\\) ger \\(C\\)</p><div class=\"facit-matte\">\\[0^2+C=3\\quad\\Leftrightarrow\\quad C=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=x^2+3\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alla primitiva funktioner: lägg till \\(C\\)</p><div class=\"facit-matte\">\\[F(x)=x^3+C\\]</div></li><li><p class=\"facit-rubrik\">Villkoret \\(F(1)=5\\) ger \\(C\\)</p><div class=\"facit-matte\">\\[1^3+C=5\\quad\\Leftrightarrow\\quad C=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=x^3+4\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alla primitiva funktioner: lägg till \\(C\\)</p><div class=\"facit-matte\">\\[F(x)=e^x+C\\]</div></li><li><p class=\"facit-rubrik\">Villkoret \\(F(0)=0\\) ger \\(C\\)</p><div class=\"facit-matte\">\\[e^0+C=0\\quad\\Leftrightarrow\\quad C=-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=e^x-1\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alla primitiva funktioner: lägg till \\(C\\)</p><div class=\"facit-matte\">\\[F(x)=\\sin x+C\\]</div></li><li><p class=\"facit-rubrik\">Villkoret \\(F(\\pi)=2\\) ger \\(C\\)</p><div class=\"facit-matte\">\\[\\sin\\pi+C=2\\quad\\Leftrightarrow\\quad C=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=\\sin x+2\\).</p></div></div></div>",
     "familj": "Bestäm primitiva funktioner",
     "formaga": [
       "procedur"
@@ -51345,7 +51425,7 @@ window.BANKMATO2 = [
       "x^2+3",
       "x^3+4",
       "e^x-1",
-      "sin(x)+3"
+      "sin(x)+2"
     ],
     "tolerans": [
       null,
@@ -51406,13 +51486,13 @@ window.BANKMATO2 = [
       },
       {
         "etikett": "d",
-        "fraga": "<p>\\(F'(x)=\\cos x\\), \\(F\\left(\\dfrac{\\pi}{2}\\right)=4\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alla primitiva funktioner: lägg till \\(C\\)</p><div class=\"facit-matte\">\\[F(x)=\\sin x+C\\]</div></li><li><p class=\"facit-rubrik\">Villkoret \\(F\\left(\\frac\\pi2\\right)=4\\) ger \\(C\\)</p><div class=\"facit-matte\">\\[\\sin\\frac\\pi2+C=4\\quad\\Leftrightarrow\\quad C=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=\\sin x+3\\).</p></div>",
+        "fraga": "<p>\\(F'(x)=\\cos x\\), \\(F(\\pi)=2\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alla primitiva funktioner: lägg till \\(C\\)</p><div class=\"facit-matte\">\\[F(x)=\\sin x+C\\]</div></li><li><p class=\"facit-rubrik\">Villkoret \\(F(\\pi)=2\\) ger \\(C\\)</p><div class=\"facit-matte\">\\[\\sin\\pi+C=2\\quad\\Leftrightarrow\\quad C=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=\\sin x+2\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
         "arbetsinsats": 1,
-        "ledtrad": "<p>Vilka funktioner har derivatan \\(\\cos x\\)? Vad är sinus för \\(\\frac\\pi2\\)?</p>"
+        "ledtrad": "<p>Vilka funktioner har derivatan \\(\\cos x\\)? Vad är sinus för \\(\\pi\\)?</p>"
       }
     ],
     "familjNyckel": "integraler_primitiva__bestam_primitiva_funktioner",
@@ -51567,15 +51647,15 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Beräkna exakt.</p><p>a) \\(\\int_0^1 e^{2x}\\,dx\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(\\int_0^{\\pi/4}\\sin(2x)\\,dx\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(\\int_0^{\\pi/6}\\cos(3x)\\,dx\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\int_0^1(3x+1)^2\\,dx\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(e^{kx}\\): \\(\\frac{e^{kx}}{k}\\)</p><div class=\"facit-matte\">\\[\\int_0^1e^{2x}\\,dx=\\left[\\frac{e^{2x}}{2}\\right]_0^1=\\frac{e^2}{2}-\\frac12=\\frac{e^2-1}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{e^2-1}{2}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\sin(kx)\\): \\(-\\frac{\\cos(kx)}{k}\\)</p><div class=\"facit-matte\">\\[\\int_0^{\\pi/4}\\sin(2x)\\,dx=\\left[-\\frac{\\cos(2x)}{2}\\right]_0^{\\pi/4}=0-\\left(-\\frac12\\right)=\\frac12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac12\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\cos(kx)\\): \\(\\frac{\\sin(kx)}{k}\\)</p><div class=\"facit-matte\">\\[\\int_0^{\\pi/6}\\cos(3x)\\,dx=\\left[\\frac{\\sin(3x)}{3}\\right]_0^{\\pi/6}=\\frac13-0=\\frac13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac13\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\((kx+m)^n\\): \\(\\frac{(kx+m)^{n+1}}{k(n+1)}\\)</p><div class=\"facit-matte\">\\[\\int_0^1(3x+1)^2\\,dx=\\left[\\frac{(3x+1)^3}{9}\\right]_0^1=\\frac{64}{9}-\\frac19=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7.</p></div></div></div>",
+    "t": "<p>Beräkna exakt.</p><p>a) \\(\\int_0^1 e^{3x}\\,dx\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(\\int_0^{\\pi/4}\\sin(2x)\\,dx\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(\\int_0^{\\pi/6}\\cos(3x)\\,dx\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\int_0^1(3x+1)^2\\,dx\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(e^{kx}\\): \\(\\frac{e^{kx}}{k}\\)</p><div class=\"facit-matte\">\\[\\int_0^1e^{3x}\\,dx=\\left[\\frac{e^{3x}}{3}\\right]_0^1=\\frac{e^3}{3}-\\frac13=\\frac{e^3-1}{3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{e^3-1}{3}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\sin(kx)\\): \\(-\\frac{\\cos(kx)}{k}\\)</p><div class=\"facit-matte\">\\[\\int_0^{\\pi/4}\\sin(2x)\\,dx=\\left[-\\frac{\\cos(2x)}{2}\\right]_0^{\\pi/4}=0-\\left(-\\frac12\\right)=\\frac12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac12\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\cos(kx)\\): \\(\\frac{\\sin(kx)}{k}\\)</p><div class=\"facit-matte\">\\[\\int_0^{\\pi/6}\\cos(3x)\\,dx=\\left[\\frac{\\sin(3x)}{3}\\right]_0^{\\pi/6}=\\frac13-0=\\frac13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac13\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\((kx+m)^n\\): \\(\\frac{(kx+m)^{n+1}}{k(n+1)}\\)</p><div class=\"facit-matte\">\\[\\int_0^1(3x+1)^2\\,dx=\\left[\\frac{(3x+1)^3}{9}\\right]_0^1=\\frac{64}{9}-\\frac19=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7.</p></div></div></div>",
     "familj": "Bestämda integraler med trigonometriska funktioner",
     "formaga": [
       "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
-      "(e^2-1)/(2)",
+      "(e^3-1)/(3)",
       "1/2",
       "1/3",
       7
@@ -51609,13 +51689,13 @@ window.BANKMATO2 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "<p>\\(\\int_0^1 e^{2x}\\,dx\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(e^{kx}\\): \\(\\frac{e^{kx}}{k}\\)</p><div class=\"facit-matte\">\\[\\int_0^1e^{2x}\\,dx=\\left[\\frac{e^{2x}}{2}\\right]_0^1=\\frac{e^2}{2}-\\frac12=\\frac{e^2-1}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{e^2-1}{2}\\).</p></div>",
+        "fraga": "<p>\\(\\int_0^1 e^{3x}\\,dx\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(e^{kx}\\): \\(\\frac{e^{kx}}{k}\\)</p><div class=\"facit-matte\">\\[\\int_0^1e^{3x}\\,dx=\\left[\\frac{e^{3x}}{3}\\right]_0^1=\\frac{e^3}{3}-\\frac13=\\frac{e^3-1}{3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{e^3-1}{3}\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
         "arbetsinsats": 1,
-        "ledtrad": "<p>Vilken faktor kommer fram när \\(e^{2x}\\) deriveras? Vad ska du alltså dela med?</p>"
+        "ledtrad": "<p>Vilken faktor kommer fram när \\(e^{3x}\\) deriveras? Vad ska du alltså dela med?</p>"
       },
       {
         "etikett": "b",
@@ -51800,8 +51880,8 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>Bestäm en primitiv funktion.</p><p>a) \\(f(x)=4\\cos x\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(g(x)=3\\sin x\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(h(x)=2e^{2x}\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(p(x)=\\dfrac{5}{x}\\) för \\(x&gt;0\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\cos x\\): \\(\\sin x\\)</p><p>Faktorn 4 följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=4\\sin x\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\sin x\\): \\(-\\cos x\\)</p><p>Faktorn 3 följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(G(x)=-3\\cos x\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(e^{kx}\\): \\(\\frac{e^{kx}}{k}\\)</p><div class=\"facit-matte\">\\[H(x)=2\\cdot\\frac{e^{2x}}{2}=e^{2x}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(H(x)=e^{2x}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\frac1x\\): \\(\\ln x\\)</p><p>Faktorn 5 följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(P(x)=5\\ln x\\).</p></div></div></div>",
+    "t": "<p>Bestäm en primitiv funktion.</p><p>a) \\(f(x)=4\\cos x\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(g(x)=3\\sin x\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(h(x)=2e^{2x}\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(p(x)=\\dfrac{12}{x}\\) för \\(x&gt;0\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\cos x\\): \\(\\sin x\\)</p><p>Faktorn 4 följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=4\\sin x\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\sin x\\): \\(-\\cos x\\)</p><p>Faktorn 3 följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(G(x)=-3\\cos x\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(e^{kx}\\): \\(\\frac{e^{kx}}{k}\\)</p><div class=\"facit-matte\">\\[H(x)=2\\cdot\\frac{e^{2x}}{2}=e^{2x}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(H(x)=e^{2x}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\frac1x\\): \\(\\ln x\\)</p><p>Faktorn 12 följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(P(x)=12\\ln x\\).</p></div></div></div>",
     "familj": "Bestäm primitiva funktioner",
     "formaga": [
       "procedur"
@@ -51811,7 +51891,7 @@ window.BANKMATO2 = [
       "4\\sin x",
       "-3\\cos x",
       "e^{2x}",
-      "5\\ln x"
+      "12\\ln x"
     ],
     "tolerans": [
       null,
@@ -51872,8 +51952,8 @@ window.BANKMATO2 = [
       },
       {
         "etikett": "d",
-        "fraga": "<p>\\(p(x)=\\dfrac{5}{x}\\) för \\(x&gt;0\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\frac1x\\): \\(\\ln x\\)</p><p>Faktorn 5 följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(P(x)=5\\ln x\\).</p></div>",
+        "fraga": "<p>\\(p(x)=\\dfrac{12}{x}\\) för \\(x&gt;0\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\frac1x\\): \\(\\ln x\\)</p><p>Faktorn 12 följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(P(x)=12\\ln x\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
@@ -52153,8 +52233,8 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>Bestäm en primitiv funktion.</p><p>a) \\(f(x)=12x^2-6x+1\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(g(x)=5e^x\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(h(x)=4\\cos x\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(p(x)=\\dfrac{3}{x}\\) för \\(x&gt;0\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(x^n\\): \\(\\frac{x^{n+1}}{n+1}\\)</p><div class=\"facit-matte\">\\[F(x)=\\frac{12x^3}{3}-\\frac{6x^2}{2}+x=4x^3-3x^2+x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=4x^3-3x^2+x\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(e^x\\) är en primitiv funktion till sig själv</p><p>Faktorn 5 följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(G(x)=5e^x\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\cos x\\): \\(\\sin x\\)</p><p>Faktorn 4 följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(H(x)=4\\sin x\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\frac1x\\): \\(\\ln x\\)</p><p>Faktorn 3 följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(P(x)=3\\ln x\\).</p></div></div></div>",
+    "t": "<p>Bestäm en primitiv funktion.</p><p>a) \\(f(x)=12x^2-6x+1\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(g(x)=5e^x\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(h(x)=7\\cos x\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(p(x)=\\dfrac{6}{x}\\) för \\(x&gt;0\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(x^n\\): \\(\\frac{x^{n+1}}{n+1}\\)</p><div class=\"facit-matte\">\\[F(x)=\\frac{12x^3}{3}-\\frac{6x^2}{2}+x=4x^3-3x^2+x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=4x^3-3x^2+x\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(e^x\\) är en primitiv funktion till sig själv</p><p>Faktorn 5 följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(G(x)=5e^x\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\cos x\\): \\(\\sin x\\)</p><p>Faktorn 7 följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(H(x)=7\\sin x\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\frac1x\\): \\(\\ln x\\)</p><p>Faktorn 6 följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(P(x)=6\\ln x\\).</p></div></div></div>",
     "familj": "Bestäm primitiva funktioner",
     "formaga": [
       "procedur"
@@ -52163,8 +52243,8 @@ window.BANKMATO2 = [
     "rättSvar": [
       "4x^3-3x^2+x",
       "5e^x",
-      "4\\sin x",
-      "3\\ln x"
+      "7\\sin x",
+      "6\\ln x"
     ],
     "tolerans": [
       null,
@@ -52205,8 +52285,8 @@ window.BANKMATO2 = [
       },
       {
         "etikett": "c",
-        "fraga": "<p>\\(h(x)=4\\cos x\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\cos x\\): \\(\\sin x\\)</p><p>Faktorn 4 följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(H(x)=4\\sin x\\).</p></div>",
+        "fraga": "<p>\\(h(x)=7\\cos x\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\cos x\\): \\(\\sin x\\)</p><p>Faktorn 7 följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(H(x)=7\\sin x\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
@@ -52215,8 +52295,8 @@ window.BANKMATO2 = [
       },
       {
         "etikett": "d",
-        "fraga": "<p>\\(p(x)=\\dfrac{3}{x}\\) för \\(x&gt;0\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\frac1x\\): \\(\\ln x\\)</p><p>Faktorn 3 följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(P(x)=3\\ln x\\).</p></div>",
+        "fraga": "<p>\\(p(x)=\\dfrac{6}{x}\\) för \\(x&gt;0\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\frac1x\\): \\(\\ln x\\)</p><p>Faktorn 6 följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(P(x)=6\\ln x\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
@@ -52254,18 +52334,18 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Beräkna exakt.</p><p>a) \\(\\int_{-1}^{1}x^2\\,dx\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(\\int_{-2}^{2}x^3\\,dx\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(\\int_1^4\\frac1{\\sqrt{x}}\\,dx\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\int_1^e\\frac{3}{x}\\,dx\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\int_{-1}^{1}x^2\\,dx=\\left[\\frac{x^3}{3}\\right]_{-1}^{1}=\\frac13-\\left(-\\frac13\\right)=\\frac23\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac23\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(x^3\\) är en udda funktion</p><p>Intervallet är symmetriskt kring 0. Arean under \\(x\\)-axeln är lika stor som arean över den, så integralen är 0.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv \\(\\frac{1}{\\sqrt x}\\) som \\(x^{-1/2}\\)</p><div class=\"facit-matte\">\\[\\int_1^4x^{-1/2}\\,dx=\\left[2\\sqrt x\\right]_1^4=4-2=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\int_1^e\\frac3x\\,dx=\\left[3\\ln x\\right]_1^e=3-0=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3.</p></div></div></div>",
+    "t": "<p>Beräkna exakt.</p><p>a) \\(\\int_{-2}^{2}x^2\\,dx\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(\\int_{-2}^{2}x^3\\,dx\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(\\int_1^4\\frac1{\\sqrt{x}}\\,dx\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\int_e^{e^3}\\frac{2}{x}\\,dx\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\int_{-2}^{2}x^2\\,dx=\\left[\\frac{x^3}{3}\\right]_{-2}^{2}=\\frac83-\\left(-\\frac83\\right)=\\frac{16}3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{16}3\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(x^3\\) är en udda funktion</p><p>Intervallet är symmetriskt kring 0. Arean under \\(x\\)-axeln är lika stor som arean över den, så integralen är 0.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv \\(\\frac{1}{\\sqrt x}\\) som \\(x^{-1/2}\\)</p><div class=\"facit-matte\">\\[\\int_1^4x^{-1/2}\\,dx=\\left[2\\sqrt x\\right]_1^4=4-2=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\int_e^{e^3}\\frac2x\\,dx=\\left[2\\ln x\\right]_e^{e^3}=2\\cdot3-2\\cdot1=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4.</p></div></div></div>",
     "familj": "Beräkna bestämda integraler",
     "formaga": [
       "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
-      "2/3",
+      "16/3",
       0,
       2,
-      3
+      4
     ],
     "tolerans": [
       null,
@@ -52296,13 +52376,13 @@ window.BANKMATO2 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "<p>\\(\\int_{-1}^{1}x^2\\,dx\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\int_{-1}^{1}x^2\\,dx=\\left[\\frac{x^3}{3}\\right]_{-1}^{1}=\\frac13-\\left(-\\frac13\\right)=\\frac23\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac23\\).</p></div>",
+        "fraga": "<p>\\(\\int_{-2}^{2}x^2\\,dx\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\int_{-2}^{2}x^2\\,dx=\\left[\\frac{x^3}{3}\\right]_{-2}^{2}=\\frac83-\\left(-\\frac83\\right)=\\frac{16}3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{16}3\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
         "arbetsinsats": 1,
-        "ledtrad": "<p>Vad blir \\((-1)^3\\)? Hur ligger området på var sida om \\(y\\)-axeln?</p>"
+        "ledtrad": "<p>Vad blir \\((-2)^3\\)? Hur ligger området på var sida om \\(y\\)-axeln?</p>"
       },
       {
         "etikett": "b",
@@ -52326,13 +52406,13 @@ window.BANKMATO2 = [
       },
       {
         "etikett": "d",
-        "fraga": "<p>\\(\\int_1^e\\frac{3}{x}\\,dx\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\int_1^e\\frac3x\\,dx=\\left[3\\ln x\\right]_1^e=3-0=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3.</p></div>",
+        "fraga": "<p>\\(\\int_e^{e^3}\\frac{2}{x}\\,dx\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\int_e^{e^3}\\frac2x\\,dx=\\left[2\\ln x\\right]_e^{e^3}=2\\cdot3-2\\cdot1=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4.</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
         "arbetsinsats": 1,
-        "ledtrad": "<p>Vilken funktion har derivatan \\(\\frac1x\\)? Vad är \\(\\ln e\\) och \\(\\ln1\\)?</p>"
+        "ledtrad": "<p>Vilken funktion har derivatan \\(\\frac1x\\)? Vad är \\(\\ln e^3\\) och \\(\\ln e\\)?</p>"
       }
     ],
     "familjNyckel": "integraler_primitiva__berakna_bestamda_integraler",
@@ -52441,8 +52521,8 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>Bestäm en primitiv funktion.</p><p>a) \\(3x^2\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(e^{2x}\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(\\cos3x\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\dfrac{1}{x}\\) för \\(x&gt;0\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(x^n\\): \\(\\frac{x^{n+1}}{n+1}\\)</p><div class=\"facit-matte\">\\[F(x)=\\frac{3x^3}{3}=x^3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=x^3\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(e^{kx}\\): \\(\\frac{e^{kx}}{k}\\)</p><div class=\"facit-matte\">\\[F(x)=\\frac{e^{2x}}{2}=\\frac12e^{2x}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=\\frac12e^{2x}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\cos(kx)\\): \\(\\frac{\\sin(kx)}{k}\\)</p><div class=\"facit-matte\">\\[F(x)=\\frac{\\sin(3x)}{3}=\\frac13\\sin(3x)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=\\frac13\\sin(3x)\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\frac1x\\): \\(\\ln x\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=\\ln x\\).</p></div></div></div>",
+    "t": "<p>Bestäm en primitiv funktion.</p><p>a) \\(3x^2\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(e^{4x}\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(\\cos3x\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\dfrac{2}{3x}\\) för \\(x&gt;0\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(x^n\\): \\(\\frac{x^{n+1}}{n+1}\\)</p><div class=\"facit-matte\">\\[F(x)=\\frac{3x^3}{3}=x^3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=x^3\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(e^{kx}\\): \\(\\frac{e^{kx}}{k}\\)</p><div class=\"facit-matte\">\\[F(x)=\\frac{e^{4x}}{4}=\\frac14e^{4x}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=\\frac14e^{4x}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\cos(kx)\\): \\(\\frac{\\sin(kx)}{k}\\)</p><div class=\"facit-matte\">\\[F(x)=\\frac{\\sin(3x)}{3}=\\frac13\\sin(3x)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=\\frac13\\sin(3x)\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\frac1x\\): \\(\\ln x\\)</p><p>Faktorn \\(\\frac23\\) följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=\\frac23\\ln x\\).</p></div></div></div>",
     "familj": "Bestäm primitiva funktioner",
     "formaga": [
       "procedur"
@@ -52450,9 +52530,9 @@ window.BANKMATO2 = [
     "svarstyp": "flera_delar",
     "rättSvar": [
       "x^3",
-      "\\frac12e^{2x}",
+      "\\frac14e^{4x}",
       "\\frac13\\sin3x",
-      "\\ln x"
+      "\\frac23\\ln x"
     ],
     "tolerans": [
       null,
@@ -52493,13 +52573,13 @@ window.BANKMATO2 = [
       },
       {
         "etikett": "b",
-        "fraga": "<p>\\(e^{2x}\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(e^{kx}\\): \\(\\frac{e^{kx}}{k}\\)</p><div class=\"facit-matte\">\\[F(x)=\\frac{e^{2x}}{2}=\\frac12e^{2x}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=\\frac12e^{2x}\\).</p></div>",
+        "fraga": "<p>\\(e^{4x}\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(e^{kx}\\): \\(\\frac{e^{kx}}{k}\\)</p><div class=\"facit-matte\">\\[F(x)=\\frac{e^{4x}}{4}=\\frac14e^{4x}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=\\frac14e^{4x}\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
         "arbetsinsats": 1,
-        "ledtrad": "<p>Vad får du om du deriverar \\(e^{2x}\\)? Vad måste du kompensera för?</p>"
+        "ledtrad": "<p>Vad får du om du deriverar \\(e^{4x}\\)? Vad måste du kompensera för?</p>"
       },
       {
         "etikett": "c",
@@ -52513,13 +52593,13 @@ window.BANKMATO2 = [
       },
       {
         "etikett": "d",
-        "fraga": "<p>\\(\\dfrac{1}{x}\\) för \\(x&gt;0\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\frac1x\\): \\(\\ln x\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=\\ln x\\).</p></div>",
+        "fraga": "<p>\\(\\dfrac{2}{3x}\\) för \\(x&gt;0\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\frac1x\\): \\(\\ln x\\)</p><p>Faktorn \\(\\frac23\\) följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=\\frac23\\ln x\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
         "arbetsinsats": 1,
-        "ledtrad": "<p>Vilken funktion har derivatan \\(\\frac1x\\)?</p>"
+        "ledtrad": "<p>Vilken faktor kan du skriva framför \\(\\frac1x\\)? Vilken funktion har derivatan \\(\\frac1x\\)?</p>"
       }
     ],
     "familjNyckel": "integraler_primitiva__bestam_primitiva_funktioner",
@@ -53211,8 +53291,8 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>Bestäm en primitiv funktion till varje funktion.</p><p>a) \\(3x^2+2x\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(5e^x\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(2\\cos x\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\dfrac{4}{x}\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(x^n\\): \\(\\frac{x^{n+1}}{n+1}\\)</p><div class=\"facit-matte\">\\[F(x)=\\frac{3x^3}{3}+\\frac{2x^2}{2}=x^3+x^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=x^3+x^2\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(e^x\\) är en primitiv funktion till sig själv</p><p>Faktorn 5 följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=5e^x\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\cos x\\): \\(\\sin x\\)</p><p>Faktorn 2 följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=2\\sin x\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\frac1x\\): \\(\\ln x\\)</p><p>Faktorn 4 följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=4\\ln x\\).</p></div></div></div>",
+    "t": "<p>Bestäm en primitiv funktion till varje funktion.</p><p>a) \\(3x^2+2x\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(5e^x\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(6\\cos x\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\dfrac{4}{x}\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(x^n\\): \\(\\frac{x^{n+1}}{n+1}\\)</p><div class=\"facit-matte\">\\[F(x)=\\frac{3x^3}{3}+\\frac{2x^2}{2}=x^3+x^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=x^3+x^2\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(e^x\\) är en primitiv funktion till sig själv</p><p>Faktorn 5 följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=5e^x\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\cos x\\): \\(\\sin x\\)</p><p>Faktorn 6 följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=6\\sin x\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\frac1x\\): \\(\\ln x\\)</p><p>Faktorn 4 följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=4\\ln x\\).</p></div></div></div>",
     "familj": "Bestäm primitiva funktioner",
     "formaga": [
       "procedur"
@@ -53221,7 +53301,7 @@ window.BANKMATO2 = [
     "rättSvar": [
       "x^3+x^2",
       "5e^x",
-      "2\\sin x",
+      "6\\sin x",
       "4\\ln x"
     ],
     "tolerans": [
@@ -53273,13 +53353,13 @@ window.BANKMATO2 = [
       },
       {
         "etikett": "c",
-        "fraga": "<p>\\(2\\cos x\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\cos x\\): \\(\\sin x\\)</p><p>Faktorn 2 följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=2\\sin x\\).</p></div>",
+        "fraga": "<p>\\(6\\cos x\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\cos x\\): \\(\\sin x\\)</p><p>Faktorn 6 följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=6\\sin x\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
         "arbetsinsats": 1,
-        "ledtrad": "<p>Vilken funktion har derivatan \\(\\cos x\\)? Vad händer med tvåan?</p>"
+        "ledtrad": "<p>Vilken funktion har derivatan \\(\\cos x\\)? Vad händer med sexan?</p>"
       },
       {
         "etikett": "d",
@@ -53514,8 +53594,8 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>Bestäm en primitiv funktion till varje funktion.</p><p>a) \\(2\\sin x\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(3\\cos x\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(4e^x\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\frac5x\\), \\(x&gt;0\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\sin x\\): \\(-\\cos x\\)</p><p>Faktorn 2 följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=-2\\cos x\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\cos x\\): \\(\\sin x\\)</p><p>Faktorn 3 följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=3\\sin x\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(e^x\\) är en primitiv funktion till sig själv</p><p>Faktorn 4 följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=4e^x\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\frac1x\\): \\(\\ln x\\)</p><p>Faktorn 5 följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=5\\ln x\\).</p></div></div></div>",
+    "t": "<p>Bestäm en primitiv funktion till varje funktion.</p><p>a) \\(2\\sin x\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(3\\cos x\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(4e^x\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\frac9x\\), \\(x&gt;0\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\sin x\\): \\(-\\cos x\\)</p><p>Faktorn 2 följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=-2\\cos x\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\cos x\\): \\(\\sin x\\)</p><p>Faktorn 3 följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=3\\sin x\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(e^x\\) är en primitiv funktion till sig själv</p><p>Faktorn 4 följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=4e^x\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\frac1x\\): \\(\\ln x\\)</p><p>Faktorn 9 följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=9\\ln x\\).</p></div></div></div>",
     "familj": "Bestäm primitiva funktioner",
     "formaga": [
       "procedur"
@@ -53525,7 +53605,7 @@ window.BANKMATO2 = [
       "-2\\cos x",
       "3\\sin x",
       "4e^x",
-      "5\\ln x"
+      "9\\ln x"
     ],
     "tolerans": [
       null,
@@ -53586,8 +53666,8 @@ window.BANKMATO2 = [
       },
       {
         "etikett": "d",
-        "fraga": "<p>\\(\\frac5x\\), \\(x&gt;0\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\frac1x\\): \\(\\ln x\\)</p><p>Faktorn 5 följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=5\\ln x\\).</p></div>",
+        "fraga": "<p>\\(\\frac9x\\), \\(x&gt;0\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\frac1x\\): \\(\\ln x\\)</p><p>Faktorn 9 följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=9\\ln x\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
@@ -53716,8 +53796,8 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>Bestäm en primitiv funktion till varje funktion.</p><p>a) \\((3x-2)^2\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(e^{2x}\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(\\sin(4x)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\frac1{2x+3}\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\((kx+m)^n\\): \\(\\frac{(kx+m)^{n+1}}{k(n+1)}\\)</p><div class=\"facit-matte\">\\[F(x)=\\frac{(3x-2)^3}{3\\cdot3}=\\frac{(3x-2)^3}{9}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=\\frac{(3x-2)^3}{9}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(e^{kx}\\): \\(\\frac{e^{kx}}{k}\\)</p><p>Här är \\(k=2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=\\frac12e^{2x}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\sin(kx)\\): \\(-\\frac{\\cos(kx)}{k}\\)</p><p>Här är \\(k=4\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=-\\frac14\\cos(4x)\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\frac{1}{kx+m}\\): \\(\\frac{\\ln(kx+m)}{k}\\)</p><p>Här är \\(k=2\\) och \\(m=3\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=\\frac12\\ln(2x+3)\\).</p></div></div></div>",
+    "t": "<p>Bestäm en primitiv funktion till varje funktion.</p><p>a) \\((3x-2)^2\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(e^{-5x}\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(\\sin(4x)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\frac1{2x+3}\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\((kx+m)^n\\): \\(\\frac{(kx+m)^{n+1}}{k(n+1)}\\)</p><div class=\"facit-matte\">\\[F(x)=\\frac{(3x-2)^3}{3\\cdot3}=\\frac{(3x-2)^3}{9}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=\\frac{(3x-2)^3}{9}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(e^{kx}\\): \\(\\frac{e^{kx}}{k}\\)</p><p>Här är \\(k=-5\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=-\\frac15e^{-5x}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\sin(kx)\\): \\(-\\frac{\\cos(kx)}{k}\\)</p><p>Här är \\(k=4\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=-\\frac14\\cos(4x)\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\frac{1}{kx+m}\\): \\(\\frac{\\ln(kx+m)}{k}\\)</p><p>Här är \\(k=2\\) och \\(m=3\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=\\frac12\\ln(2x+3)\\).</p></div></div></div>",
     "familj": "Bestäm primitiva funktioner",
     "formaga": [
       "procedur"
@@ -53725,7 +53805,7 @@ window.BANKMATO2 = [
     "svarstyp": "flera_delar",
     "rättSvar": [
       "\\frac{(3x-2)^3}{9}",
-      "\\frac12e^{2x}",
+      "-\\frac15e^{-5x}",
       "-\\frac14\\cos(4x)",
       "\\frac12\\ln(2x+3)"
     ],
@@ -53768,13 +53848,13 @@ window.BANKMATO2 = [
       },
       {
         "etikett": "b",
-        "fraga": "<p>\\(e^{2x}\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(e^{kx}\\): \\(\\frac{e^{kx}}{k}\\)</p><p>Här är \\(k=2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=\\frac12e^{2x}\\).</p></div>",
+        "fraga": "<p>\\(e^{-5x}\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(e^{kx}\\): \\(\\frac{e^{kx}}{k}\\)</p><p>Här är \\(k=-5\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=-\\frac15e^{-5x}\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
         "arbetsinsats": 1,
-        "ledtrad": "<p>Vad får du om du deriverar \\(e^{2x}\\)? Vad måste du kompensera för?</p>"
+        "ledtrad": "<p>Vad får du om du deriverar \\(e^{-5x}\\)? Vad måste du kompensera för?</p>"
       },
       {
         "etikett": "c",
@@ -54019,8 +54099,8 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>Bestäm en primitiv funktion till varje funktion.</p><p>a) \\(4x^3+x\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(6x^5-2\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(2e^x+3\\cos x\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\frac4x\\), \\(x&gt;0\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(x^n\\): \\(\\frac{x^{n+1}}{n+1}\\)</p><div class=\"facit-matte\">\\[F(x)=\\frac{4x^4}{4}+\\frac{x^2}{2}=x^4+\\frac12x^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=x^4+\\frac12x^2\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(x^n\\): \\(\\frac{x^{n+1}}{n+1}\\)</p><div class=\"facit-matte\">\\[F(x)=\\frac{6x^6}{6}-2x=x^6-2x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=x^6-2x\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ta en term i taget</p><p>\\(e^x\\) är en primitiv funktion till sig själv, och \\(\\cos x\\) ger \\(\\sin x\\).</p><div class=\"facit-matte\">\\[F(x)=2e^x+3\\sin x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=2e^x+3\\sin x\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\frac1x\\): \\(\\ln x\\)</p><p>Faktorn 4 följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=4\\ln x\\).</p></div></div></div>",
+    "t": "<p>Bestäm en primitiv funktion till varje funktion.</p><p>a) \\(4x^3+x\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(6x^5-2\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(2e^x+3\\cos x\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\frac{1}{2x}\\), \\(x&gt;0\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(x^n\\): \\(\\frac{x^{n+1}}{n+1}\\)</p><div class=\"facit-matte\">\\[F(x)=\\frac{4x^4}{4}+\\frac{x^2}{2}=x^4+\\frac12x^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=x^4+\\frac12x^2\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(x^n\\): \\(\\frac{x^{n+1}}{n+1}\\)</p><div class=\"facit-matte\">\\[F(x)=\\frac{6x^6}{6}-2x=x^6-2x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=x^6-2x\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ta en term i taget</p><p>\\(e^x\\) är en primitiv funktion till sig själv, och \\(\\cos x\\) ger \\(\\sin x\\).</p><div class=\"facit-matte\">\\[F(x)=2e^x+3\\sin x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=2e^x+3\\sin x\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\frac1x\\): \\(\\ln x\\)</p><p>Faktorn \\(\\frac12\\) följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=\\frac12\\ln x\\).</p></div></div></div>",
     "familj": "Bestäm primitiva funktioner",
     "formaga": [
       "procedur"
@@ -54030,7 +54110,7 @@ window.BANKMATO2 = [
       "x^4+\\frac12x^2",
       "x^6-2x",
       "2e^x+3\\sin x",
-      "4\\ln x"
+      "\\frac12\\ln x"
     ],
     "tolerans": [
       null,
@@ -54091,8 +54171,8 @@ window.BANKMATO2 = [
       },
       {
         "etikett": "d",
-        "fraga": "<p>\\(\\frac4x\\), \\(x&gt;0\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\frac1x\\): \\(\\ln x\\)</p><p>Faktorn 4 följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=4\\ln x\\).</p></div>",
+        "fraga": "<p>\\(\\frac{1}{2x}\\), \\(x&gt;0\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\frac1x\\): \\(\\ln x\\)</p><p>Faktorn \\(\\frac12\\) följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=\\frac12\\ln x\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
@@ -54478,8 +54558,8 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>Bestäm en primitiv funktion.</p><p>a) \\(f(x)=6x^5-4x\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(g(x)=\\dfrac{3}{x}\\), \\(x&gt;0\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(h(x)=5e^{2x}\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(p(x)=4\\cos x-2\\sin x\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(x^n\\): \\(\\frac{x^{n+1}}{n+1}\\)</p><div class=\"facit-matte\">\\[F(x)=\\frac{6x^6}{6}-\\frac{4x^2}{2}=x^6-2x^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=x^6-2x^2\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\frac1x\\): \\(\\ln x\\)</p><p>Faktorn 3 följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(G(x)=3\\ln x\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(e^{kx}\\): \\(\\frac{e^{kx}}{k}\\)</p><div class=\"facit-matte\">\\[H(x)=5\\cdot\\frac{e^{2x}}{2}=\\frac52e^{2x}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(H(x)=\\frac52e^{2x}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(\\sin x\\) ger \\(-\\cos x\\) och \\(\\cos x\\) ger \\(\\sin x\\)</p><div class=\"facit-matte\">\\[P(x)=4\\sin x-2\\cdot(-\\cos x)=4\\sin x+2\\cos x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(P(x)=4\\sin x+2\\cos x\\).</p></div></div></div>",
+    "t": "<p>Bestäm en primitiv funktion.</p><p>a) \\(f(x)=6x^5-4x\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(g(x)=\\dfrac{8}{x}\\), \\(x&gt;0\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(h(x)=6e^{3x}\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(p(x)=5\\cos x+3\\sin x\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(x^n\\): \\(\\frac{x^{n+1}}{n+1}\\)</p><div class=\"facit-matte\">\\[F(x)=\\frac{6x^6}{6}-\\frac{4x^2}{2}=x^6-2x^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=x^6-2x^2\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\frac1x\\): \\(\\ln x\\)</p><p>Faktorn 8 följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(G(x)=8\\ln x\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(e^{kx}\\): \\(\\frac{e^{kx}}{k}\\)</p><div class=\"facit-matte\">\\[H(x)=6\\cdot\\frac{e^{3x}}{3}=2e^{3x}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(H(x)=2e^{3x}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(\\sin x\\) ger \\(-\\cos x\\) och \\(\\cos x\\) ger \\(\\sin x\\)</p><div class=\"facit-matte\">\\[P(x)=5\\sin x+3\\cdot(-\\cos x)=5\\sin x-3\\cos x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(P(x)=5\\sin x-3\\cos x\\).</p></div></div></div>",
     "familj": "Bestäm primitiva funktioner",
     "formaga": [
       "procedur"
@@ -54487,9 +54567,9 @@ window.BANKMATO2 = [
     "svarstyp": "flera_delar",
     "rättSvar": [
       "x^6-2x^2",
-      "3\\ln x",
-      "\\frac52e^{2x}",
-      "4\\sin x+2\\cos x"
+      "8\\ln x",
+      "2e^{3x}",
+      "5\\sin x-3\\cos x"
     ],
     "tolerans": [
       null,
@@ -54530,8 +54610,8 @@ window.BANKMATO2 = [
       },
       {
         "etikett": "b",
-        "fraga": "<p>\\(g(x)=\\dfrac{3}{x}\\), \\(x&gt;0\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\frac1x\\): \\(\\ln x\\)</p><p>Faktorn 3 följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(G(x)=3\\ln x\\).</p></div>",
+        "fraga": "<p>\\(g(x)=\\dfrac{8}{x}\\), \\(x&gt;0\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\frac1x\\): \\(\\ln x\\)</p><p>Faktorn 8 följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(G(x)=8\\ln x\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
@@ -54540,23 +54620,23 @@ window.BANKMATO2 = [
       },
       {
         "etikett": "c",
-        "fraga": "<p>\\(h(x)=5e^{2x}\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(e^{kx}\\): \\(\\frac{e^{kx}}{k}\\)</p><div class=\"facit-matte\">\\[H(x)=5\\cdot\\frac{e^{2x}}{2}=\\frac52e^{2x}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(H(x)=\\frac52e^{2x}\\).</p></div>",
+        "fraga": "<p>\\(h(x)=6e^{3x}\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(e^{kx}\\): \\(\\frac{e^{kx}}{k}\\)</p><div class=\"facit-matte\">\\[H(x)=6\\cdot\\frac{e^{3x}}{3}=2e^{3x}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(H(x)=2e^{3x}\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
         "arbetsinsats": 1,
-        "ledtrad": "<p>Vilken faktor kommer fram när \\(e^{2x}\\) deriveras? Hur tar du hänsyn till den?</p>"
+        "ledtrad": "<p>Vilken faktor kommer fram när \\(e^{3x}\\) deriveras? Hur tar du hänsyn till den?</p>"
       },
       {
         "etikett": "d",
-        "fraga": "<p>\\(p(x)=4\\cos x-2\\sin x\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(\\sin x\\) ger \\(-\\cos x\\) och \\(\\cos x\\) ger \\(\\sin x\\)</p><div class=\"facit-matte\">\\[P(x)=4\\sin x-2\\cdot(-\\cos x)=4\\sin x+2\\cos x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(P(x)=4\\sin x+2\\cos x\\).</p></div>",
+        "fraga": "<p>\\(p(x)=5\\cos x+3\\sin x\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(\\sin x\\) ger \\(-\\cos x\\) och \\(\\cos x\\) ger \\(\\sin x\\)</p><div class=\"facit-matte\">\\[P(x)=5\\sin x+3\\cdot(-\\cos x)=5\\sin x-3\\cos x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(P(x)=5\\sin x-3\\cos x\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
         "arbetsinsats": 1,
-        "ledtrad": "<p>Vilken funktion har derivatan \\(\\cos x\\)? Vilken har derivatan \\(-\\sin x\\)?</p>"
+        "ledtrad": "<p>Vilken funktion har derivatan \\(\\cos x\\)? Vilken har derivatan \\(\\sin x\\)?</p>"
       }
     ],
     "familjNyckel": "integraler_primitiva__bestam_primitiva_funktioner",
@@ -54579,15 +54659,15 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Beräkna integralerna.</p><p>a) \\(\\int_0^2(3x^2+1)\\,dx\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(\\int_1^e\\frac{2}{x}\\,dx\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(\\int_0^{\\pi/2}3\\cos x\\,dx\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\int_0^1 4e^{2x}\\,dx\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\int_0^2(3x^2+1)\\,dx=\\left[x^3+x\\right]_0^2=(8+2)-0=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\int_1^e\\frac2x\\,dx=\\left[2\\ln x\\right]_1^e=2-0=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\int_0^{\\pi/2}3\\cos x\\,dx=\\left[3\\sin x\\right]_0^{\\pi/2}=3-0=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(e^{kx}\\): \\(\\frac{e^{kx}}{k}\\)</p><div class=\"facit-matte\">\\[\\int_0^14e^{2x}\\,dx=\\left[2e^{2x}\\right]_0^1=2e^2-2=2(e^2-1)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2(e^2-1)\\).</p></div></div></div>",
+    "t": "<p>Beräkna integralerna.</p><p>a) \\(\\int_0^3(x^2+2)\\,dx\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(\\int_1^e\\frac{2}{x}\\,dx\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(\\int_0^{\\pi/2}3\\cos x\\,dx\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\int_0^1 4e^{2x}\\,dx\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\int_0^3(x^2+2)\\,dx=\\left[\\frac{x^3}{3}+2x\\right]_0^3=(9+6)-0=15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\int_1^e\\frac2x\\,dx=\\left[2\\ln x\\right]_1^e=2-0=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\int_0^{\\pi/2}3\\cos x\\,dx=\\left[3\\sin x\\right]_0^{\\pi/2}=3-0=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(e^{kx}\\): \\(\\frac{e^{kx}}{k}\\)</p><div class=\"facit-matte\">\\[\\int_0^14e^{2x}\\,dx=\\left[2e^{2x}\\right]_0^1=2e^2-2=2(e^2-1)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2(e^2-1)\\).</p></div></div></div>",
     "familj": "Bestämda integraler med trigonometriska funktioner",
     "formaga": [
       "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
-      10,
+      15,
       2,
       3,
       "2*(e^2-1)"
@@ -54621,13 +54701,13 @@ window.BANKMATO2 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "<p>\\(\\int_0^2(3x^2+1)\\,dx\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\int_0^2(3x^2+1)\\,dx=\\left[x^3+x\\right]_0^2=(8+2)-0=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10.</p></div>",
+        "fraga": "<p>\\(\\int_0^3(x^2+2)\\,dx\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\int_0^3(x^2+2)\\,dx=\\left[\\frac{x^3}{3}+2x\\right]_0^3=(9+6)-0=15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15.</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
         "arbetsinsats": 1,
-        "ledtrad": "<p>Vilken funktion har derivatan \\(3x^2+1\\)?</p>"
+        "ledtrad": "<p>Vilken funktion har derivatan \\(x^2+2\\)?</p>"
       },
       {
         "etikett": "b",
@@ -58953,6 +59033,10 @@ window.BANKMATO2 = [
     "arbetsinsats": 2,
     "omrTidigare": [
       "integral_tillampningar"
+    ],
+    "svarEnhet": [
+      "h",
+      "kWh"
     ]
   },
   {
@@ -58983,7 +59067,8 @@ window.BANKMATO2 = [
     "arbetsinsats": 2,
     "omrTidigare": [
       "integral_tillampningar"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "3.27",
@@ -59014,7 +59099,8 @@ window.BANKMATO2 = [
     "arbetsinsats": 3,
     "omrTidigare": [
       "integral_tillampningar"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "3.35",
@@ -59162,6 +59248,11 @@ window.BANKMATO2 = [
     "arbetsinsats": 2,
     "omrTidigare": [
       "integral_tillampningar"
+    ],
+    "svarEnhet": [
+      "h",
+      "m³",
+      "m³"
     ]
   },
   {
@@ -59193,7 +59284,8 @@ window.BANKMATO2 = [
     "arbetsinsats": 1,
     "omrTidigare": [
       "integral_tillampningar"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "3.244",
@@ -59223,7 +59315,8 @@ window.BANKMATO2 = [
     "arbetsinsats": 2,
     "omrTidigare": [
       "integral_tillampningar"
-    ]
+    ],
+    "svarEnhet": "mm"
   },
   {
     "id": "3.469",
@@ -59325,6 +59418,10 @@ window.BANKMATO2 = [
     "arbetsinsats": 2,
     "omrTidigare": [
       "integral_tillampningar"
+    ],
+    "svarEnhet": [
+      "m",
+      "m"
     ]
   },
   {
@@ -59355,7 +59452,8 @@ window.BANKMATO2 = [
     "arbetsinsats": 2,
     "omrTidigare": [
       "integral_tillampningar"
-    ]
+    ],
+    "svarEnhet": "liter"
   },
   {
     "id": "3.69",
@@ -59417,7 +59515,8 @@ window.BANKMATO2 = [
     "arbetsinsats": 2,
     "omrTidigare": [
       "integral_tillampningar"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "3.76",
@@ -59506,14 +59605,14 @@ window.BANKMATO2 = [
     "poang": "1/0/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>En maskins effekt är \\(P(t)=200+50t\\) W under \\(0\\le t\\le4\\) s. Hur mycket energi tillförs?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin är integralen av effekten</p><div class=\"facit-matte\">\\[E=\\int_0^4(200+50t)\\,dt=\\left[200t+25t^2\\right]_0^4\\]</div></li><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[E=800+400-0=1200\\]</div><p>Effekt i W och tid i s ger energin i J.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1200 J.</p></div>",
+    "t": "<p>En maskins effekt är \\(P(t)=300+20t\\) W under \\(0\\le t\\le5\\) s. Hur mycket energi tillförs?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin är integralen av effekten</p><div class=\"facit-matte\">\\[E=\\int_0^5(300+20t)\\,dt=\\left[300t+10t^2\\right]_0^5\\]</div></li><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[E=1\\,500+250-0=1\\,750\\]</div><p>Effekt i W och tid i s ger energin i J.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 750 J.</p></div>",
     "familj": "Energi som integral av effekt",
     "formaga": [
       "procedur"
     ],
     "svarstyp": "numeriskt",
-    "rättSvar": 1200,
+    "rättSvar": 1750,
     "tolerans": 0,
     "självrättning": true,
     "familjNyckel": "integraler_storheter__energi_som_integral_av_effekt",
@@ -59655,6 +59754,10 @@ window.BANKMATO2 = [
     "arbetsinsats": 2,
     "omrTidigare": [
       "integral_tillampningar"
+    ],
+    "svarEnhet": [
+      null,
+      "liter"
     ]
   },
   {
@@ -59686,7 +59789,8 @@ window.BANKMATO2 = [
     "arbetsinsats": 1,
     "omrTidigare": [
       "integral_tillampningar"
-    ]
+    ],
+    "svarEnhet": "liter"
   },
   {
     "id": "3.245",
@@ -59781,7 +59885,8 @@ window.BANKMATO2 = [
     "arbetsinsats": 2,
     "omrTidigare": [
       "integral_tillampningar"
-    ]
+    ],
+    "svarEnhet": "liter"
   },
   {
     "id": "3.89",
@@ -59897,6 +60002,11 @@ window.BANKMATO2 = [
     "arbetsinsats": 2,
     "omrTidigare": [
       "integral_tillampningar"
+    ],
+    "svarEnhet": [
+      "m",
+      "m",
+      "m"
     ]
   },
   {
@@ -59989,7 +60099,8 @@ window.BANKMATO2 = [
     "arbetsinsats": 2,
     "omrTidigare": [
       "integral_tillampningar"
-    ]
+    ],
+    "svarEnhet": "min"
   },
   {
     "id": "3.425",
@@ -60050,7 +60161,8 @@ window.BANKMATO2 = [
     "arbetsinsats": 2,
     "omrTidigare": [
       "integral_tillampningar"
-    ]
+    ],
+    "svarEnhet": "kg"
   },
   {
     "id": "3.470",
@@ -60237,7 +60349,8 @@ window.BANKMATO2 = [
     "arbetsinsats": 2,
     "omrTidigare": [
       "integral_tillampningar"
-    ]
+    ],
+    "svarEnhet": "liter"
   },
   {
     "id": "3.123",
@@ -60307,6 +60420,10 @@ window.BANKMATO2 = [
     "arbetsinsats": 2,
     "omrTidigare": [
       "integral_tillampningar"
+    ],
+    "svarEnhet": [
+      "m",
+      "m"
     ]
   },
   {
@@ -60494,7 +60611,8 @@ window.BANKMATO2 = [
     "arbetsinsats": 2,
     "omrTidigare": [
       "integral_tillampningar"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "3.137",
@@ -60644,6 +60762,11 @@ window.BANKMATO2 = [
     "arbetsinsats": 2,
     "omrTidigare": [
       "integral_tillampningar"
+    ],
+    "svarEnhet": [
+      "m",
+      "m/s",
+      "m"
     ]
   },
   {
@@ -60714,6 +60837,10 @@ window.BANKMATO2 = [
     "arbetsinsats": 2,
     "omrTidigare": [
       "integral_tillampningar"
+    ],
+    "svarEnhet": [
+      null,
+      "m"
     ]
   },
   {
@@ -60784,6 +60911,10 @@ window.BANKMATO2 = [
     "arbetsinsats": 2,
     "omrTidigare": [
       "integral_tillampningar"
+    ],
+    "svarEnhet": [
+      "mg",
+      "h"
     ]
   },
   {
@@ -60934,7 +61065,8 @@ window.BANKMATO2 = [
     "arbetsinsats": 2,
     "omrTidigare": [
       "integral_tillampningar"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "3.183",
@@ -60964,7 +61096,8 @@ window.BANKMATO2 = [
     "arbetsinsats": 2,
     "omrTidigare": [
       "integral_tillampningar"
-    ]
+    ],
+    "svarEnhet": "liter"
   },
   {
     "id": "3.184",
@@ -61056,7 +61189,8 @@ window.BANKMATO2 = [
     "arbetsinsats": 2,
     "omrTidigare": [
       "integral_tillampningar"
-    ]
+    ],
+    "svarEnhet": "liter"
   },
   {
     "id": "3.195",
@@ -61086,7 +61220,8 @@ window.BANKMATO2 = [
     "arbetsinsats": 2,
     "omrTidigare": [
       "integral_tillampningar"
-    ]
+    ],
+    "svarEnhet": "J"
   },
   {
     "id": "3.196",
@@ -61240,7 +61375,8 @@ window.BANKMATO2 = [
     "arbetsinsats": 2,
     "omrTidigare": [
       "integral_tillampningar"
-    ]
+    ],
+    "svarEnhet": "min"
   },
   {
     "id": "3.209",
@@ -61375,7 +61511,8 @@ window.BANKMATO2 = [
     "arbetsinsats": 2,
     "omrTidigare": [
       "integral_tillampningar"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "3.428",
@@ -61499,7 +61636,8 @@ window.BANKMATO2 = [
     "arbetsinsats": 2,
     "omrTidigare": [
       "integral_tillampningar"
-    ]
+    ],
+    "svarEnhet": "m/s"
   },
   {
     "id": "3.231",
@@ -61603,7 +61741,8 @@ window.BANKMATO2 = [
     "arbetsinsats": 1,
     "omrTidigare": [
       "integral_tillampningar"
-    ]
+    ],
+    "svarEnhet": "J"
   },
   {
     "id": "3.402",
@@ -61633,7 +61772,8 @@ window.BANKMATO2 = [
     "arbetsinsats": 2,
     "omrTidigare": [
       "integral_tillampningar"
-    ]
+    ],
+    "svarEnhet": "J"
   },
   {
     "id": "3.403",
@@ -61899,13 +62039,13 @@ window.BANKMATO2 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Bestäm medelvärdet av \\(f(x)=x^2\\) på intervallet \\(0\\le x\\le3\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Medelvärdet: \\(\\frac{1}{b-a}\\int_a^bf(x)\\,dx\\)</p><div class=\"facit-matte\">\\[\\frac{1}{3}\\int_0^3x^2\\,dx\\]</div></li><li><p class=\"facit-rubrik\">Beräkna integralen</p><div class=\"facit-matte\">\\[\\frac13\\Big[\\frac{x^3}{3}\\Big]_0^3=\\frac13\\cdot9=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3</p></div>",
+    "t": "<p>Bestäm medelvärdet av \\(f(x)=x^2\\) på intervallet \\(1\\le x\\le4\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Medelvärdet: \\(\\frac{1}{b-a}\\int_a^bf(x)\\,dx\\)</p><div class=\"facit-matte\">\\[\\frac{1}{3}\\int_1^4x^2\\,dx\\]</div></li><li><p class=\"facit-rubrik\">Beräkna integralen</p><div class=\"facit-matte\">\\[\\frac13\\Big[\\frac{x^3}{3}\\Big]_1^4=\\frac13\\cdot21=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7</p></div>",
     "familj": "Tillämpa integraler i modeller",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 3,
+    "rättSvar": 7,
     "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
@@ -63926,7 +64066,8 @@ window.BANKMATO2 = [
     "arbetsinsats": 2,
     "omrTidigare": [
       "sannolikhetsintegraler"
-    ]
+    ],
+    "svarEnhet": "%"
   },
   {
     "id": "3.257",
@@ -64839,7 +64980,8 @@ window.BANKMATO2 = [
     "arbetsinsats": 2,
     "omrTidigare": [
       "sannolikhetsintegraler"
-    ]
+    ],
+    "svarEnhet": "%"
   },
   {
     "id": "3.406",
@@ -65892,7 +66034,8 @@ window.BANKMATO2 = [
     ],
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Livslängden \\(t\\) år hos ett batteri är exponentialfördelad med medelvärdet 5 år, \\(f(t)=\\dfrac15e^{-t/5}\\) för \\(t\\ge0\\).</p>",
-    "spelDelar": [{
+    "spelDelar": [
+      {
         "etikett": "a",
         "fraga": "Hur stor är sannolikheten att batteriet håller mer än 8 år?",
         "t": "<p>Livslängden \\(t\\) år hos ett batteri är exponentialfördelad med medelvärdet 5 år, \\(f(t)=\\dfrac15e^{-t/5}\\) för \\(t\\ge0\\).</p><p>Hur stor är sannolikheten att batteriet håller mer än 8 år?</p>",
@@ -65915,14 +66058,19 @@ window.BANKMATO2 = [
         "poang": "0/2/0",
         "traningsniva": 3,
         "arbetsinsats": 2
-      }],
+      }
+    ],
     "ledtrad": "<p>Vilken area under täthetsfunktionen hör till frågan? Är det lättare att räkna ut arean på andra sidan?</p>",
     "traningsniva": 3,
     "kurs": [
       "2c"
     ],
     "familjNyckel": "sannolikhetsfordelning__sannolikhet_och_kvantiler_fran_tathetsfunktion",
-    "arbetsinsats": 2
+    "arbetsinsats": 2,
+    "svarEnhet": [
+      null,
+      "år"
+    ]
   },
   {
     "kap": 4,
@@ -65952,7 +66100,8 @@ window.BANKMATO2 = [
       "2c"
     ],
     "familjNyckel": "sannolikhetsfordelning__normalisera_tathetsfunktion_och_bestam_parameter",
-    "arbetsinsats": 2
+    "arbetsinsats": 2,
+    "svarEnhet": "m"
   },
   {
     "kap": 4,
@@ -66229,7 +66378,12 @@ window.BANKMATO2 = [
       "2c"
     ],
     "familjNyckel": "sannolikhetsfordelning__sannolikhet_och_kvantiler_fran_tathetsfunktion",
-    "arbetsinsats": 2
+    "arbetsinsats": 2,
+    "svarEnhet": [
+      null,
+      null,
+      "år"
+    ]
   },
   {
     "kap": 4,
@@ -66327,7 +66481,8 @@ window.BANKMATO2 = [
       "2c"
     ],
     "familjNyckel": "sannolikhetsfordelning__normalisera_tathetsfunktion_och_bestam_parameter",
-    "arbetsinsats": 2
+    "arbetsinsats": 2,
+    "svarEnhet": "h"
   },
   {
     "kap": 4,
@@ -66356,7 +66511,8 @@ window.BANKMATO2 = [
       "2c"
     ],
     "familjNyckel": "sannolikhetsfordelning__normalisera_tathetsfunktion_och_bestam_parameter",
-    "arbetsinsats": 2
+    "arbetsinsats": 2,
+    "svarEnhet": "cm"
   },
   {
     "id": "3.21",
@@ -70094,15 +70250,15 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Beräkna.</p><p>a) \\(i^{18}\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(i^{35}\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(i^{100}\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(i^{1002}\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Potenserna av \\(i\\) upprepas med perioden 4: \\(i\\), \\(-1\\), \\(-i\\), \\(1\\)</p><p>Resten när exponenten delas med 4 avgör värdet.</p></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela exponenten med 4</p><div class=\"facit-matte\">\\[18=4\\cdot4+2\\]</div><div class=\"facit-matte\">\\[i^{18}=i^2=-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-1\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela exponenten med 4</p><div class=\"facit-matte\">\\[35=4\\cdot8+3\\]</div><div class=\"facit-matte\">\\[i^{35}=i^3=-i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela exponenten med 4</p><div class=\"facit-matte\">\\[100=4\\cdot25\\]</div><div class=\"facit-matte\">\\[i^{100}=\\left(i^4\\right)^{25}=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela exponenten med 4</p><div class=\"facit-matte\">\\[1002=4\\cdot250+2\\]</div><div class=\"facit-matte\">\\[i^{1002}=i^2=-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-1\\).</p></div></div></div>",
+    "t": "<p>Beräkna.</p><p>a) \\(i^{29}\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(i^{35}\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(i^{100}\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(i^{1002}\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Potenserna av \\(i\\) upprepas med perioden 4: \\(i\\), \\(-1\\), \\(-i\\), \\(1\\)</p><p>Resten när exponenten delas med 4 avgör värdet.</p></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela exponenten med 4</p><div class=\"facit-matte\">\\[29=4\\cdot7+1\\]</div><div class=\"facit-matte\">\\[i^{29}=i^1=i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela exponenten med 4</p><div class=\"facit-matte\">\\[35=4\\cdot8+3\\]</div><div class=\"facit-matte\">\\[i^{35}=i^3=-i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela exponenten med 4</p><div class=\"facit-matte\">\\[100=4\\cdot25\\]</div><div class=\"facit-matte\">\\[i^{100}=\\left(i^4\\right)^{25}=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela exponenten med 4</p><div class=\"facit-matte\">\\[1002=4\\cdot250+2\\]</div><div class=\"facit-matte\">\\[i^{1002}=i^2=-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-1\\).</p></div></div></div>",
     "familj": "Imaginära tal och potenser av i",
     "formaga": [
       "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
-      -1,
+      "i",
       "-i",
       1,
       -1
@@ -70120,7 +70276,7 @@ window.BANKMATO2 = [
       true
     ],
     "svarFormat": [
-      "numeriskt",
+      "uttryck",
       "uttryck",
       "numeriskt",
       "numeriskt"
@@ -70136,8 +70292,8 @@ window.BANKMATO2 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "<p>\\(i^{18}\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Potenserna av \\(i\\) upprepas med perioden 4: \\(i\\), \\(-1\\), \\(-i\\), \\(1\\)</p><p>Resten när exponenten delas med 4 avgör värdet.</p></li><li><p class=\"facit-rubrik\">Dela exponenten med 4</p><div class=\"facit-matte\">\\[18=4\\cdot4+2\\]</div><div class=\"facit-matte\">\\[i^{18}=i^2=-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-1\\).</p></div>",
+        "fraga": "<p>\\(i^{29}\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Potenserna av \\(i\\) upprepas med perioden 4: \\(i\\), \\(-1\\), \\(-i\\), \\(1\\)</p><p>Resten när exponenten delas med 4 avgör värdet.</p></li><li><p class=\"facit-rubrik\">Dela exponenten med 4</p><div class=\"facit-matte\">\\[29=4\\cdot7+1\\]</div><div class=\"facit-matte\">\\[i^{29}=i^1=i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(i\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
@@ -70523,18 +70679,18 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Beräkna och svara på formen \\(a+bi\\).</p><p>a) \\((3+2i)+(5-7i)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\((4-i)(2+3i)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(i(6-2i)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\((1+i)^2\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(3+2i)+(5-7i)=(3+5)+(2-7)i=8-5i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8-5i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(4-i)(2+3i)=8+12i-2i-3i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[8+10i+3=11+10i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(11+10i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in \\(i\\)</p><div class=\"facit-matte\">\\[i(6-2i)=6i-2i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[6i+2=2+6i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2+6i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utveckla med kvadreringsregeln</p><div class=\"facit-matte\">\\[(1+i)^2=1^2+2\\cdot 1\\cdot i+i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[1+2i-1=2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2i\\).</p></div></div></div>",
+    "t": "<p>Beräkna och svara på formen \\(a+bi\\).</p><p>a) \\((-1+6i)+(4-2i)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\((4-i)(2+3i)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(i(6-2i)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\((3+i)^2\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(-1+6i)+(4-2i)=(-1+4)+(6-2)i=3+4i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3+4i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(4-i)(2+3i)=8+12i-2i-3i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[8+10i+3=11+10i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(11+10i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in \\(i\\)</p><div class=\"facit-matte\">\\[i(6-2i)=6i-2i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[6i+2=2+6i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2+6i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utveckla med kvadreringsregeln</p><div class=\"facit-matte\">\\[(3+i)^2=3^2+2\\cdot 3\\cdot i+i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[9+6i-1=8+6i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8+6i\\).</p></div></div></div>",
     "familj": "Räkna med komplexa tal",
     "formaga": [
       "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
-      "8-5*i",
+      "3+4*i",
       "11+10*i",
       "2+6*i",
-      "2*i"
+      "8+6*i"
     ],
     "tolerans": [
       null,
@@ -70565,8 +70721,8 @@ window.BANKMATO2 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "<p>\\((3+2i)+(5-7i)\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(3+2i)+(5-7i)=(3+5)+(2-7)i=8-5i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8-5i\\).</p></div>",
+        "fraga": "<p>\\((-1+6i)+(4-2i)\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(-1+6i)+(4-2i)=(-1+4)+(6-2)i=3+4i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3+4i\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
@@ -70595,8 +70751,8 @@ window.BANKMATO2 = [
       },
       {
         "etikett": "d",
-        "fraga": "<p>\\((1+i)^2\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utveckla med kvadreringsregeln</p><div class=\"facit-matte\">\\[(1+i)^2=1^2+2\\cdot 1\\cdot i+i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[1+2i-1=2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2i\\).</p></div>",
+        "fraga": "<p>\\((3+i)^2\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utveckla med kvadreringsregeln</p><div class=\"facit-matte\">\\[(3+i)^2=3^2+2\\cdot 3\\cdot i+i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[9+6i-1=8+6i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8+6i\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
@@ -70890,8 +71046,8 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Lös ekvationerna och skriv svaret på formen \\(a+bi\\).</p><p>a) \\(z+(2-i)=5+3i\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(2z=6-4i\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\((1+i)z=4\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\frac{z}{2-i}=1+2i\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera \\(2-i\\) från båda leden</p><div class=\"facit-matte\">\\[z=(5+3i)-(2-i)=(5-2)+(3+1)i=3+4i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(z=3+4i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela båda leden med \\(2\\)</p><div class=\"facit-matte\">\\[z=\\frac{6-4i}{2}=3-2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(z=3-2i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela med \\(1+i\\) och förläng med konjugatet \\(1-i\\)</p><div class=\"facit-matte\">\\[z=\\frac{4}{1+i}=\\frac{4(1-i)}{(1+i)(1-i)}=\\frac{4-4i}{1^2+1^2}\\]</div></li><li><p class=\"facit-rubrik\">Dividera realdelen och imaginärdelen var för sig</p><div class=\"facit-matte\">\\[z=\\frac{4-4i}{2}=2-2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(z=2-2i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera båda leden med \\(2-i\\)</p><div class=\"facit-matte\">\\[z=(2-i)(1+2i)=2+4i-i-2i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[z=2+3i+2=4+3i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(z=4+3i\\).</p></div></div></div>",
+    "t": "<p>Lös ekvationerna och skriv svaret på formen \\(a+bi\\).</p><p>a) \\(z+(2-i)=5+3i\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(2z=6-4i\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\((1+i)z=6\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\frac{z}{2-i}=1+2i\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera \\(2-i\\) från båda leden</p><div class=\"facit-matte\">\\[z=(5+3i)-(2-i)=(5-2)+(3+1)i=3+4i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(z=3+4i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela båda leden med \\(2\\)</p><div class=\"facit-matte\">\\[z=\\frac{6-4i}{2}=3-2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(z=3-2i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela med \\(1+i\\) och förläng med konjugatet \\(1-i\\)</p><div class=\"facit-matte\">\\[z=\\frac{6}{1+i}=\\frac{6(1-i)}{(1+i)(1-i)}=\\frac{6-6i}{1^2+1^2}\\]</div></li><li><p class=\"facit-rubrik\">Dividera realdelen och imaginärdelen var för sig</p><div class=\"facit-matte\">\\[z=\\frac{6-6i}{2}=3-3i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(z=3-3i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera båda leden med \\(2-i\\)</p><div class=\"facit-matte\">\\[z=(2-i)(1+2i)=2+4i-i-2i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[z=2+3i+2=4+3i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(z=4+3i\\).</p></div></div></div>",
     "familj": "Räkna med komplexa tal",
     "formaga": [
       "procedur"
@@ -70900,7 +71056,7 @@ window.BANKMATO2 = [
     "rättSvar": [
       "3+4*i",
       "3-2*i",
-      "2-2*i",
+      "3-3*i",
       "4+3*i"
     ],
     "tolerans": [
@@ -70952,8 +71108,8 @@ window.BANKMATO2 = [
       },
       {
         "etikett": "c",
-        "fraga": "<p>\\((1+i)z=4\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela med \\(1+i\\) och förläng med konjugatet \\(1-i\\)</p><div class=\"facit-matte\">\\[z=\\frac{4}{1+i}=\\frac{4(1-i)}{(1+i)(1-i)}=\\frac{4-4i}{1^2+1^2}\\]</div></li><li><p class=\"facit-rubrik\">Dividera realdelen och imaginärdelen var för sig</p><div class=\"facit-matte\">\\[z=\\frac{4-4i}{2}=2-2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(z=2-2i\\).</p></div>",
+        "fraga": "<p>\\((1+i)z=6\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela med \\(1+i\\) och förläng med konjugatet \\(1-i\\)</p><div class=\"facit-matte\">\\[z=\\frac{6}{1+i}=\\frac{6(1-i)}{(1+i)(1-i)}=\\frac{6-6i}{1^2+1^2}\\]</div></li><li><p class=\"facit-rubrik\">Dividera realdelen och imaginärdelen var för sig</p><div class=\"facit-matte\">\\[z=\\frac{6-6i}{2}=3-3i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(z=3-3i\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
@@ -71853,15 +72009,15 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Beräkna och skriv svaret på formen \\(a+bi\\).</p><p>a) \\((3+2i)+(5-7i)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\((7-2i)-(3+6i)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\((-2+5i)+(7+i)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\((6+i)-(9-4i)\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(3+2i)+(5-7i)=(3+5)+(2-7)i=8-5i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8-5i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(7-2i)-(3+6i)=(7-3)+(-2-6)i=4-8i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4-8i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(-2+5i)+(7+i)=(-2+7)+(5+1)i=5+6i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5+6i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(6+i)-(9-4i)=(6-9)+(1+4)i=-3+5i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-3+5i\\).</p></div></div></div>",
+    "t": "<p>Beräkna och skriv svaret på formen \\(a+bi\\).</p><p>a) \\((4-3i)+(2+5i)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\((7-2i)-(3+6i)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\((-2+5i)+(7+i)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\((6+i)-(9-4i)\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(4-3i)+(2+5i)=(4+2)+(-3+5)i=6+2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6+2i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(7-2i)-(3+6i)=(7-3)+(-2-6)i=4-8i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4-8i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(-2+5i)+(7+i)=(-2+7)+(5+1)i=5+6i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5+6i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(6+i)-(9-4i)=(6-9)+(1+4)i=-3+5i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-3+5i\\).</p></div></div></div>",
     "familj": "Räkna med komplexa tal",
     "formaga": [
       "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
-      "8-5*i",
+      "6+2*i",
       "4-8*i",
       "5+6*i",
       "-3+5*i"
@@ -71895,8 +72051,8 @@ window.BANKMATO2 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "<p>\\((3+2i)+(5-7i)\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(3+2i)+(5-7i)=(3+5)+(2-7)i=8-5i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8-5i\\).</p></div>",
+        "fraga": "<p>\\((4-3i)+(2+5i)\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(4-3i)+(2+5i)=(4+2)+(-3+5)i=6+2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6+2i\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
@@ -71954,15 +72110,15 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Multiplicera och skriv svaret på formen \\(a+bi\\).</p><p>a) \\((2+i)(3-2i)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\((1+3i)(2+i)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\((4-i)(1-2i)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\((2-3i)^2\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(2+i)(3-2i)=6-4i+3i-2i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[6-i+2=8-i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8-i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(1+3i)(2+i)=2+i+6i+3i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[2+7i-3=-1+7i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-1+7i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(4-i)(1-2i)=4-8i-i+2i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[4-9i-2=2-9i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2-9i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utveckla med andra kvadreringsregeln</p><div class=\"facit-matte\">\\[(2-3i)^2=2^2-2\\cdot 2\\cdot 3i+(3i)^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[4-12i-9=-5-12i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-5-12i\\).</p></div></div></div>",
+    "t": "<p>Multiplicera och skriv svaret på formen \\(a+bi\\).</p><p>a) \\((1+4i)(2-i)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\((1+3i)(2+i)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\((4-i)(1-2i)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\((2-3i)^2\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(1+4i)(2-i)=2-i+8i-4i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[2+7i+4=6+7i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6+7i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(1+3i)(2+i)=2+i+6i+3i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[2+7i-3=-1+7i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-1+7i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(4-i)(1-2i)=4-8i-i+2i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[4-9i-2=2-9i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2-9i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utveckla med andra kvadreringsregeln</p><div class=\"facit-matte\">\\[(2-3i)^2=2^2-2\\cdot 2\\cdot 3i+(3i)^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[4-12i-9=-5-12i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-5-12i\\).</p></div></div></div>",
     "familj": "Räkna med komplexa tal",
     "formaga": [
       "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
-      "8-i",
+      "6+7*i",
       "-1+7*i",
       "2-9*i",
       "-5-12*i"
@@ -71996,8 +72152,8 @@ window.BANKMATO2 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "<p>\\((2+i)(3-2i)\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(2+i)(3-2i)=6-4i+3i-2i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[6-i+2=8-i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8-i\\).</p></div>",
+        "fraga": "<p>\\((1+4i)(2-i)\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(1+4i)(2-i)=2-i+8i-4i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[2+7i+4=6+7i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6+7i\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
@@ -72153,15 +72309,15 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Beräkna och skriv svaret på formen \\(a+bi\\).</p><p>a) \\(\\frac{3+i}{1-i}\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(\\frac{5-3i}{2+i}\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(\\frac{4+2i}{1+2i}\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\frac{1-5i}{2-i}\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förläng med nämnarens konjugat \\(1+i\\)</p><div class=\"facit-matte\">\\[\\frac{3+i}{1-i}=\\frac{(3+i)(1+i)}{(1-i)(1+i)}=\\frac{3+3i+i+i^2}{1^2+1^2}\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\) och förenkla</p><div class=\"facit-matte\">\\[\\frac{2+4i}{2}=1+2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1+2i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förläng med nämnarens konjugat \\(2-i\\)</p><div class=\"facit-matte\">\\[\\frac{5-3i}{2+i}=\\frac{(5-3i)(2-i)}{(2+i)(2-i)}=\\frac{10-5i-6i+3i^2}{2^2+1^2}\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\) och förenkla</p><div class=\"facit-matte\">\\[\\frac{7-11i}{5}=\\frac{7}{5}-\\frac{11}{5}i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac75-\\frac{11}{5}i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förläng med nämnarens konjugat \\(1-2i\\)</p><div class=\"facit-matte\">\\[\\frac{4+2i}{1+2i}=\\frac{(4+2i)(1-2i)}{(1+2i)(1-2i)}=\\frac{4-8i+2i-4i^2}{1^2+2^2}\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\) och förenkla</p><div class=\"facit-matte\">\\[\\frac{8-6i}{5}=\\frac{8}{5}-\\frac{6}{5}i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac85-\\frac65i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förläng med nämnarens konjugat \\(2+i\\)</p><div class=\"facit-matte\">\\[\\frac{1-5i}{2-i}=\\frac{(1-5i)(2+i)}{(2-i)(2+i)}=\\frac{2+i-10i-5i^2}{2^2+1^2}\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\) och förenkla</p><div class=\"facit-matte\">\\[\\frac{7-9i}{5}=\\frac{7}{5}-\\frac{9}{5}i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac75-\\frac95i\\).</p></div></div></div>",
+    "t": "<p>Beräkna och skriv svaret på formen \\(a+bi\\).</p><p>a) \\(\\frac{1+5i}{1-i}\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(\\frac{5-3i}{2+i}\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(\\frac{4+2i}{1+2i}\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\frac{1-5i}{2-i}\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förläng med nämnarens konjugat \\(1+i\\)</p><div class=\"facit-matte\">\\[\\frac{1+5i}{1-i}=\\frac{(1+5i)(1+i)}{(1-i)(1+i)}=\\frac{1+i+5i+5i^2}{1^2+1^2}\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\) och förenkla</p><div class=\"facit-matte\">\\[\\frac{-4+6i}{2}=-2+3i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-2+3i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förläng med nämnarens konjugat \\(2-i\\)</p><div class=\"facit-matte\">\\[\\frac{5-3i}{2+i}=\\frac{(5-3i)(2-i)}{(2+i)(2-i)}=\\frac{10-5i-6i+3i^2}{2^2+1^2}\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\) och förenkla</p><div class=\"facit-matte\">\\[\\frac{7-11i}{5}=\\frac{7}{5}-\\frac{11}{5}i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac75-\\frac{11}{5}i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förläng med nämnarens konjugat \\(1-2i\\)</p><div class=\"facit-matte\">\\[\\frac{4+2i}{1+2i}=\\frac{(4+2i)(1-2i)}{(1+2i)(1-2i)}=\\frac{4-8i+2i-4i^2}{1^2+2^2}\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\) och förenkla</p><div class=\"facit-matte\">\\[\\frac{8-6i}{5}=\\frac{8}{5}-\\frac{6}{5}i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac85-\\frac65i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förläng med nämnarens konjugat \\(2+i\\)</p><div class=\"facit-matte\">\\[\\frac{1-5i}{2-i}=\\frac{(1-5i)(2+i)}{(2-i)(2+i)}=\\frac{2+i-10i-5i^2}{2^2+1^2}\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\) och förenkla</p><div class=\"facit-matte\">\\[\\frac{7-9i}{5}=\\frac{7}{5}-\\frac{9}{5}i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac75-\\frac95i\\).</p></div></div></div>",
     "familj": "Division av komplexa tal",
     "formaga": [
       "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
-      "1+2*i",
+      "-2+3*i",
       "(7)/(5)-(11)/(5)*i",
       "(8)/(5)-(6)/(5)i",
       "(7)/(5)-(9)/(5)i"
@@ -72195,8 +72351,8 @@ window.BANKMATO2 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "<p>\\(\\frac{3+i}{1-i}\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förläng med nämnarens konjugat \\(1+i\\)</p><div class=\"facit-matte\">\\[\\frac{3+i}{1-i}=\\frac{(3+i)(1+i)}{(1-i)(1+i)}=\\frac{3+3i+i+i^2}{1^2+1^2}\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\) och förenkla</p><div class=\"facit-matte\">\\[\\frac{2+4i}{2}=1+2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1+2i\\).</p></div>",
+        "fraga": "<p>\\(\\frac{1+5i}{1-i}\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förläng med nämnarens konjugat \\(1+i\\)</p><div class=\"facit-matte\">\\[\\frac{1+5i}{1-i}=\\frac{(1+5i)(1+i)}{(1-i)(1+i)}=\\frac{1+i+5i+5i^2}{1^2+1^2}\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\) och förenkla</p><div class=\"facit-matte\">\\[\\frac{-4+6i}{2}=-2+3i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-2+3i\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
@@ -72282,8 +72438,8 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Förenkla.</p><p>a) \\(3i^2-2i+5\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(4-2i^3+i^2\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\((1+i)^2\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\((1-i)(1+i)\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd att \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[3\\cdot(-1)-2i+5=2-2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2-2i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd att \\(i^3=-i\\) och \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[4-2\\cdot(-i)+(-1)=3+2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3+2i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadreringsregeln: \\((a+b)^2=a^2+2ab+b^2\\)</p><div class=\"facit-matte\">\\[(1+i)^2=1+2i+i^2=1+2i-1=2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln: \\((a-b)(a+b)=a^2-b^2\\)</p><div class=\"facit-matte\">\\[(1-i)(1+i)=1-i^2=1+1=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div></div></div>",
+    "t": "<p>Förenkla.</p><p>a) \\(3i^2-2i+5\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(4-2i^3+i^2\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\((1+4i)^2\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\((1-i)(1+i)\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd att \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[3\\cdot(-1)-2i+5=2-2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2-2i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd att \\(i^3=-i\\) och \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[4-2\\cdot(-i)+(-1)=3+2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3+2i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadreringsregeln: \\((a+b)^2=a^2+2ab+b^2\\)</p><div class=\"facit-matte\">\\[(1+4i)^2=1+8i+16i^2=1+8i-16=-15+8i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-15+8i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln: \\((a-b)(a+b)=a^2-b^2\\)</p><div class=\"facit-matte\">\\[(1-i)(1+i)=1-i^2=1+1=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div></div></div>",
     "familj": "Imaginära tal och potenser av i",
     "formaga": [
       "procedur"
@@ -72292,7 +72448,7 @@ window.BANKMATO2 = [
     "rättSvar": [
       "2-2*i",
       "3+2*i",
-      "2*i",
+      "-15+8*i",
       2
     ],
     "tolerans": [
@@ -72344,13 +72500,13 @@ window.BANKMATO2 = [
       },
       {
         "etikett": "c",
-        "fraga": "<p>\\((1+i)^2\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadreringsregeln: \\((a+b)^2=a^2+2ab+b^2\\)</p><div class=\"facit-matte\">\\[(1+i)^2=1+2i+i^2=1+2i-1=2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2i\\).</p></div>",
+        "fraga": "<p>\\((1+4i)^2\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadreringsregeln: \\((a+b)^2=a^2+2ab+b^2\\)</p><div class=\"facit-matte\">\\[(1+4i)^2=1+8i+16i^2=1+8i-16=-15+8i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-15+8i\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
         "arbetsinsats": 1,
-        "ledtrad": "<p>Vilken kvadreringsregel kan du använda? Vilka termer tar ut varandra?</p>"
+        "ledtrad": "<p>Vilken kvadreringsregel kan du använda? Vad blir \\((4i)^2\\)?</p>"
       },
       {
         "etikett": "d",
@@ -72386,8 +72542,8 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Bestäm \\(z\\).</p><p>a) \\(z+(3-2i)=7+i\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(z-(1+4i)=-2+i\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(2z=6-8i\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(-3z=9+6i\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera \\(3-2i\\) från båda leden</p><div class=\"facit-matte\">\\[z=(7+i)-(3-2i)=(7-3)+(1+2)i=4+3i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(z=4+3i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera \\(1+4i\\) till båda leden</p><div class=\"facit-matte\">\\[z=(-2+i)+(1+4i)=(-2+1)+(1+4)i=-1+5i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(z=-1+5i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela båda leden med \\(2\\)</p><div class=\"facit-matte\">\\[z=\\frac{6-8i}{2}=3-4i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(z=3-4i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela båda leden med \\(-3\\)</p><div class=\"facit-matte\">\\[z=\\frac{9+6i}{-3}=-3-2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(z=-3-2i\\).</p></div></div></div>",
+    "t": "<p>Bestäm \\(z\\).</p><p>a) \\(z+(3-2i)=7+i\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(z-(1+4i)=-2+i\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(3z=12-6i\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(-3z=9+6i\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera \\(3-2i\\) från båda leden</p><div class=\"facit-matte\">\\[z=(7+i)-(3-2i)=(7-3)+(1+2)i=4+3i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(z=4+3i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera \\(1+4i\\) till båda leden</p><div class=\"facit-matte\">\\[z=(-2+i)+(1+4i)=(-2+1)+(1+4)i=-1+5i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(z=-1+5i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela båda leden med \\(3\\)</p><div class=\"facit-matte\">\\[z=\\frac{12-6i}{3}=4-2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(z=4-2i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela båda leden med \\(-3\\)</p><div class=\"facit-matte\">\\[z=\\frac{9+6i}{-3}=-3-2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(z=-3-2i\\).</p></div></div></div>",
     "familj": "Räkna med komplexa tal",
     "formaga": [
       "procedur"
@@ -72396,7 +72552,7 @@ window.BANKMATO2 = [
     "rättSvar": [
       "4+3*i",
       "-1+5*i",
-      "3-4*i",
+      "4-2*i",
       "-3-2*i"
     ],
     "tolerans": [
@@ -72448,8 +72604,8 @@ window.BANKMATO2 = [
       },
       {
         "etikett": "c",
-        "fraga": "<p>\\(2z=6-8i\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela båda leden med \\(2\\)</p><div class=\"facit-matte\">\\[z=\\frac{6-8i}{2}=3-4i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(z=3-4i\\).</p></div>",
+        "fraga": "<p>\\(3z=12-6i\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela båda leden med \\(3\\)</p><div class=\"facit-matte\">\\[z=\\frac{12-6i}{3}=4-2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(z=4-2i\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
@@ -75166,8 +75322,8 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Beräkna och skriv svaret på formen \\(a+bi\\).</p><p>a) \\((3-2i)+(5+4i)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\((2+i)(4-3i)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\((1+2i)^2\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\frac{5+i}{1-i}\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(3-2i)+(5+4i)=(3+5)+(-2+4)i=8+2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8+2i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(2+i)(4-3i)=8-6i+4i-3i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[8-2i+3=11-2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(11-2i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utveckla med kvadreringsregeln</p><div class=\"facit-matte\">\\[(1+2i)^2=1^2+2\\cdot 1\\cdot 2i+(2i)^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[1+4i-4=-3+4i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-3+4i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förläng med nämnarens konjugat \\(1+i\\)</p><div class=\"facit-matte\">\\[\\frac{5+i}{1-i}=\\frac{(5+i)(1+i)}{(1-i)(1+i)}=\\frac{5+5i+i+i^2}{1^2+1^2}\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\) och förenkla</p><div class=\"facit-matte\">\\[\\frac{4+6i}{2}=2+3i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2+3i\\).</p></div></div></div>",
+    "t": "<p>Beräkna och skriv svaret på formen \\(a+bi\\).</p><p>a) \\((3-2i)+(5+4i)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\((2+i)(4-3i)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\((1+2i)^2\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\frac{9+i}{1+i}\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(3-2i)+(5+4i)=(3+5)+(-2+4)i=8+2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8+2i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(2+i)(4-3i)=8-6i+4i-3i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[8-2i+3=11-2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(11-2i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utveckla med kvadreringsregeln</p><div class=\"facit-matte\">\\[(1+2i)^2=1^2+2\\cdot 1\\cdot 2i+(2i)^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[1+4i-4=-3+4i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-3+4i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förläng med nämnarens konjugat \\(1-i\\)</p><div class=\"facit-matte\">\\[\\frac{9+i}{1+i}=\\frac{(9+i)(1-i)}{(1+i)(1-i)}=\\frac{9-9i+i-i^2}{1^2+1^2}\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\) och förenkla</p><div class=\"facit-matte\">\\[\\frac{10-8i}{2}=5-4i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5-4i\\).</p></div></div></div>",
     "familj": "Räkna med komplexa tal",
     "formaga": [
       "procedur"
@@ -75177,7 +75333,7 @@ window.BANKMATO2 = [
       "8+2*i",
       "11-2*i",
       "-3+4*i",
-      "2+3*i"
+      "5-4*i"
     ],
     "tolerans": [
       null,
@@ -75207,7 +75363,8 @@ window.BANKMATO2 = [
     "spelDelning": "deluppgifter",
     "spelDelar": [
       {
-        "ledtrad": "<p>Vilka delar hör ihop, och vad är summan av var och en?</p>", "etikett": "a",
+        "ledtrad": "<p>Vilka delar hör ihop, och vad är summan av var och en?</p>",
+        "etikett": "a",
         "fraga": "<p>\\((3-2i)+(5+4i)\\)</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(3-2i)+(5+4i)=(3+5)+(-2+4)i=8+2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8+2i\\).</p></div>",
         "niva": "E",
@@ -75216,7 +75373,8 @@ window.BANKMATO2 = [
         "arbetsinsats": 1
       },
       {
-        "ledtrad": "<p>Hur många produkter blir det? Vad är \\(i^2\\)?</p>", "etikett": "b",
+        "ledtrad": "<p>Hur många produkter blir det? Vad är \\(i^2\\)?</p>",
+        "etikett": "b",
         "fraga": "<p>\\((2+i)(4-3i)\\)</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(2+i)(4-3i)=8-6i+4i-3i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[8-2i+3=11-2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(11-2i\\).</p></div>",
         "niva": "E",
@@ -75225,7 +75383,8 @@ window.BANKMATO2 = [
         "arbetsinsats": 1
       },
       {
-        "ledtrad": "<p>Vilka tre termer ger kvadraten? Vad är \\(i^2\\)?</p>", "etikett": "c",
+        "ledtrad": "<p>Vilka tre termer ger kvadraten? Vad är \\(i^2\\)?</p>",
+        "etikett": "c",
         "fraga": "<p>\\((1+2i)^2\\)</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utveckla med kvadreringsregeln</p><div class=\"facit-matte\">\\[(1+2i)^2=1^2+2\\cdot 1\\cdot 2i+(2i)^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[1+4i-4=-3+4i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-3+4i\\).</p></div>",
         "niva": "E",
@@ -75234,9 +75393,10 @@ window.BANKMATO2 = [
         "arbetsinsats": 1
       },
       {
-        "ledtrad": "<p>Vilket tal har nämnaren som konjugat? Vad händer när du förlänger med det?</p>", "etikett": "d",
-        "fraga": "<p>\\(\\frac{5+i}{1-i}\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förläng med nämnarens konjugat \\(1+i\\)</p><div class=\"facit-matte\">\\[\\frac{5+i}{1-i}=\\frac{(5+i)(1+i)}{(1-i)(1+i)}=\\frac{5+5i+i+i^2}{1^2+1^2}\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\) och förenkla</p><div class=\"facit-matte\">\\[\\frac{4+6i}{2}=2+3i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2+3i\\).</p></div>",
+        "ledtrad": "<p>Vilket tal har nämnaren som konjugat? Vad händer när du förlänger med det?</p>",
+        "etikett": "d",
+        "fraga": "<p>\\(\\frac{9+i}{1+i}\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förläng med nämnarens konjugat \\(1-i\\)</p><div class=\"facit-matte\">\\[\\frac{9+i}{1+i}=\\frac{(9+i)(1-i)}{(1+i)(1-i)}=\\frac{9-9i+i-i^2}{1^2+1^2}\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\) och förenkla</p><div class=\"facit-matte\">\\[\\frac{10-8i}{2}=5-4i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5-4i\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
@@ -75401,8 +75561,8 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Beräkna och skriv på formen \\(a+bi\\).</p><p>a) \\((4+3i)-(1-5i)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\((3-2i)(1+4i)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\((2-i)^2\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\dfrac{6+2i}{1+i}\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(4+3i)-(1-5i)=(4-1)+(3+5)i=3+8i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3+8i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(3-2i)(1+4i)=3+12i-2i-8i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[3+10i+8=11+10i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(11+10i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utveckla med andra kvadreringsregeln</p><div class=\"facit-matte\">\\[(2-i)^2=2^2-2\\cdot 2\\cdot i+i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[4-4i-1=3-4i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3-4i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förläng med nämnarens konjugat \\(1-i\\)</p><div class=\"facit-matte\">\\[\\frac{6+2i}{1+i}=\\frac{(6+2i)(1-i)}{(1+i)(1-i)}=\\frac{6-6i+2i-2i^2}{1^2+1^2}\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\) och förenkla</p><div class=\"facit-matte\">\\[\\frac{8-4i}{2}=4-2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4-2i\\).</p></div></div></div>",
+    "t": "<p>Beräkna och skriv på formen \\(a+bi\\).</p><p>a) \\((4+3i)-(1-5i)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\((3-2i)(1+4i)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\((5-i)^2\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\dfrac{6+2i}{1+i}\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(4+3i)-(1-5i)=(4-1)+(3+5)i=3+8i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3+8i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(3-2i)(1+4i)=3+12i-2i-8i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[3+10i+8=11+10i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(11+10i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utveckla med andra kvadreringsregeln</p><div class=\"facit-matte\">\\[(5-i)^2=5^2-2\\cdot 5\\cdot i+i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[25-10i-1=24-10i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(24-10i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förläng med nämnarens konjugat \\(1-i\\)</p><div class=\"facit-matte\">\\[\\frac{6+2i}{1+i}=\\frac{(6+2i)(1-i)}{(1+i)(1-i)}=\\frac{6-6i+2i-2i^2}{1^2+1^2}\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\) och förenkla</p><div class=\"facit-matte\">\\[\\frac{8-4i}{2}=4-2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4-2i\\).</p></div></div></div>",
     "familj": "Räkna med komplexa tal",
     "formaga": [
       "procedur"
@@ -75411,7 +75571,7 @@ window.BANKMATO2 = [
     "rättSvar": [
       "3+8*i",
       "11+10*i",
-      "3-4*i",
+      "24-10*i",
       "4-2*i"
     ],
     "tolerans": [
@@ -75464,8 +75624,8 @@ window.BANKMATO2 = [
       {
         "ledtrad": "<p>Vilka tre termer ger kvadraten? Vad är \\(i^2\\)?</p>",
         "etikett": "c",
-        "fraga": "<p>\\((2-i)^2\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utveckla med andra kvadreringsregeln</p><div class=\"facit-matte\">\\[(2-i)^2=2^2-2\\cdot 2\\cdot i+i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[4-4i-1=3-4i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3-4i\\).</p></div>",
+        "fraga": "<p>\\((5-i)^2\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utveckla med andra kvadreringsregeln</p><div class=\"facit-matte\">\\[(5-i)^2=5^2-2\\cdot 5\\cdot i+i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[25-10i-1=24-10i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(24-10i\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
@@ -75502,8 +75662,8 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Beräkna.</p><p>a) \\((1+i)+(2-3i)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\((4-i)-(2+5i)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\((1-i)(1+i)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\dfrac{3+3i}{1+i}\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(1+i)+(2-3i)=(1+2)+(1-3)i=3-2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3-2i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(4-i)-(2+5i)=(4-2)+(-1-5)i=2-6i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2-6i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln: \\((a+bi)(a-bi)=a^2+b^2\\)</p><div class=\"facit-matte\">\\[(1-i)(1+i)=1^2+1^2=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut 3 och förkorta med \\(1+i\\)</p><div class=\"facit-matte\">\\[\\frac{3+3i}{1+i}=\\frac{3(1+i)}{1+i}=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3.</p></div></div></div>",
+    "t": "<p>Beräkna.</p><p>a) \\((1+i)+(2-3i)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\((4-i)-(2+5i)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\((3-i)(3+i)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\dfrac{3+3i}{1+i}\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(1+i)+(2-3i)=(1+2)+(1-3)i=3-2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3-2i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(4-i)-(2+5i)=(4-2)+(-1-5)i=2-6i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2-6i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln: \\((a+bi)(a-bi)=a^2+b^2\\)</p><div class=\"facit-matte\">\\[(3-i)(3+i)=3^2+1^2=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut 3 och förkorta med \\(1+i\\)</p><div class=\"facit-matte\">\\[\\frac{3+3i}{1+i}=\\frac{3(1+i)}{1+i}=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3.</p></div></div></div>",
     "familj": "Räkna med komplexa tal",
     "formaga": [
       "procedur"
@@ -75512,7 +75672,7 @@ window.BANKMATO2 = [
     "rättSvar": [
       "3-2*i",
       "2-6*i",
-      2,
+      10,
       3
     ],
     "tolerans": [
@@ -75564,8 +75724,8 @@ window.BANKMATO2 = [
       },
       {
         "etikett": "c",
-        "fraga": "<p>\\((1-i)(1+i)\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln: \\((a+bi)(a-bi)=a^2+b^2\\)</p><div class=\"facit-matte\">\\[(1-i)(1+i)=1^2+1^2=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div>",
+        "fraga": "<p>\\((3-i)(3+i)\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln: \\((a+bi)(a-bi)=a^2+b^2\\)</p><div class=\"facit-matte\">\\[(3-i)(3+i)=3^2+1^2=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10.</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
@@ -79761,7 +79921,7 @@ window.BANKMATO2 = [
       true
     ],
     "familjNyckel": "polar_form__vaxla_mellan_former_for_komplexa_tal",
-    "ledtrad": "<p>Vilka värden har cosinus och sinus för varje vinkel? Vad ska de multipliceras med?</p>",
+    "ledtrad": "<p>Vilka värden har cosinus och sinus för vinkeln? Vad ska de multipliceras med?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Skriv på formen \\(a+bi\\).</p>",
     "spelDelar": [
@@ -81803,7 +81963,7 @@ window.BANKMATO2 = [
       true
     ],
     "familjNyckel": "polar_form__vaxla_mellan_former_for_komplexa_tal",
-    "ledtrad": "<p>På vilken axel ligger varje tal? Åt vilket håll pekar det från origo?</p>",
+    "ledtrad": "<p>På vilken axel ligger talet? Åt vilket håll pekar det från origo?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Skriv i polär form.</p>",
     "spelDelar": [
@@ -81900,7 +82060,7 @@ window.BANKMATO2 = [
       true
     ],
     "familjNyckel": "polar_form__vaxla_mellan_former_for_komplexa_tal",
-    "ledtrad": "<p>Åt vilket håll pekar varje vinkel? Vilka värden har cosinus och sinus där?</p>",
+    "ledtrad": "<p>Åt vilket håll pekar vinkeln? Vilka värden har cosinus och sinus där?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Skriv på formen \\(a+bi\\).</p>",
     "spelDelar": [
@@ -82390,7 +82550,7 @@ window.BANKMATO2 = [
       true
     ],
     "familjNyckel": "polar_form__vaxla_mellan_former_for_komplexa_tal",
-    "ledtrad": "<p>Vilket belopp och vilket argument har varje tal? Var hamnar de i den exponentiella formen?</p>",
+    "ledtrad": "<p>Vilket belopp och vilket argument har talet? Var hamnar de i den exponentiella formen?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Skriv i exponentiell form.</p>",
     "spelDelar": [
@@ -83708,7 +83868,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "polar_form__vaxla_mellan_former_for_komplexa_tal",
-    "ledtrad": "<p>Åt vilket håll pekar varje vinkel? Vilken av delarna blir noll?</p>",
+    "ledtrad": "<p>Åt vilket håll pekar vinkeln? Vilken av delarna blir noll?</p>",
     "spelIntro": "<p>Skriv i rektangulär form.</p>",
     "traningsniva": 1,
     "arbetsinsats": 3,
@@ -84472,20 +84632,20 @@ window.BANKMATO2 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Beräkna \\(e^{i\\pi}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Eulers formel: \\(e^{iv}=\\cos v+i\\sin v\\)</p><div class=\"facit-matte\">\\[e^{i\\pi}=\\cos\\pi+i\\sin\\pi=-1+0i=-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-1\\)</p></div>",
+    "t": "<p>Beräkna \\(e^{i\\frac{3\\pi}{2}}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Eulers formel: \\(e^{iv}=\\cos v+i\\sin v\\)</p><div class=\"facit-matte\">\\[e^{i\\frac{3\\pi}{2}}=\\cos\\frac{3\\pi}{2}+i\\sin\\frac{3\\pi}{2}=0+i\\cdot(-1)=-i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-i\\)</p></div>",
     "familj": "Eulers formel",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "uttryck",
-    "rättSvar": "-1",
+    "rättSvar": "-i",
     "tolerans": null,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Var på enhetscirkeln ligger talet när vinkeln är \\(\\pi\\)?</p>",
+    "ledtrad": "<p>Var på enhetscirkeln ligger talet när vinkeln är \\(\\frac{3\\pi}{2}\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -87677,7 +87837,7 @@ window.BANKMATO2 = [
     "poang": "2/0/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>Polynomet \\(p\\) ges av</p><p>\\[p(x)=x^3-2x^2-5x+6.\\]</p><p>a) Visa med faktorsatsen att \\(x-1\\) är en faktor.<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Faktorisera polynomet fullständigt och lös \\(p(x)=0\\).</p>",
+    "t": "<p>För polynomet \\(p\\) gäller att</p><p>\\[p(x)=x^3-2x^2-5x+6.\\]</p><p>a) Visa med faktorsatsen att \\(x-1\\) är en faktor.<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Faktorisera polynomet fullständigt och lös \\(p(x)=0\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorsatsen: \\(x-a\\) är en faktor när \\(p(a)=0\\)</p><div class=\"facit-matte\">\\[p(1)=1^3-2\\cdot1^2-5\\cdot1+6=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p(1)=0\\), så \\(x-1\\) är en faktor.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dividera \\(p(x)\\) med faktorn \\(x-1\\)</p><div class=\"facit-matte\">\\[p(x)=(x-1)(x^2-x-6)\\]</div></li><li><p class=\"facit-rubrik\">Lös \\(x^2-x-6=0\\) med pq-formeln</p><div class=\"facit-matte\">\\[x=\\frac12\\pm\\sqrt{\\frac14+6}=\\frac12\\pm\\frac52\\]</div><div class=\"facit-matte\">\\[x_1=3\\qquad x_2=-2\\]</div></li><li><p class=\"facit-rubrik\">Varje nollställe \\(r\\) ger faktorn \\(x-r\\)</p><div class=\"facit-matte\">\\[p(x)=(x-1)(x-3)(x+2)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p(x)=(x-1)(x-3)(x+2)\\). Rötterna är \\(x=-2\\), \\(x=1\\) och \\(x=3\\).</p></div></div></div>",
     "familj": "Faktorsatsen och faktorisering",
     "formaga": [
@@ -87700,7 +87860,7 @@ window.BANKMATO2 = [
     "familjNyckel": "faktorsatsen__faktorsatsen_och_faktorisering",
     "ledtrad": "<p>Vad ska \\(p(1)\\) vara om \\(x-1\\) är en faktor? Dividera sedan bort faktorn.</p>",
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Polynomet \\(p\\) ges av</p><p>\\[p(x)=x^3-2x^2-5x+6.\\]</p>",
+    "spelIntro": "<p>För polynomet \\(p\\) gäller att</p><p>\\[p(x)=x^3-2x^2-5x+6.\\]</p>",
     "spelDelar": [
       {
         "etikett": "a",
@@ -87787,7 +87947,7 @@ window.BANKMATO2 = [
     "miniräknare": true,
     "geogebra": false,
     "t": "<p>Utför polynomdivisionen</p><p>\\[\\frac{x^3+2x^2-5x-6}{x-2}.\\]</p><p>Kontrollera svaret genom multiplikation.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nästa term i kvoten är \\(x^2\\)</p><div class=\"facit-matte\">\\[x^2(x-2)=x^3-2x^2\\quad\\Rightarrow\\quad\\text{kvar: }4x^2-5x-6\\]</div></li><li><p class=\"facit-rubrik\">Nästa term i kvoten är \\(4x\\)</p><div class=\"facit-matte\">\\[4x(x-2)=4x^2-8x\\quad\\Rightarrow\\quad\\text{kvar: }3x-6\\]</div></li><li><p class=\"facit-rubrik\">Nästa term i kvoten är \\(3\\)</p><div class=\"facit-matte\">\\[3(x-2)=3x-6\\quad\\Rightarrow\\quad\\text{kvar: }0\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera genom att multiplicera</p><div class=\"facit-matte\">\\[(x-2)(x^2+4x+3)=x^3+4x^2+3x-2x^2-8x-6=x^3+2x^2-5x-6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2+4x+3\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första termen i kvoten är \\(x^2\\)</p><div class=\"facit-matte\">\\[x^2(x-2)=x^3-2x^2\\quad\\Rightarrow\\quad\\text{kvar: }4x^2-5x-6\\]</div></li><li><p class=\"facit-rubrik\">Nästa term i kvoten är \\(4x\\)</p><div class=\"facit-matte\">\\[4x(x-2)=4x^2-8x\\quad\\Rightarrow\\quad\\text{kvar: }3x-6\\]</div></li><li><p class=\"facit-rubrik\">Nästa term i kvoten är \\(3\\)</p><div class=\"facit-matte\">\\[3(x-2)=3x-6\\quad\\Rightarrow\\quad\\text{kvar: }0\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera genom att multiplicera</p><div class=\"facit-matte\">\\[(x-2)(x^2+4x+3)=x^3+4x^2+3x-2x^2-8x-6=x^3+2x^2-5x-6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2+4x+3\\)</p></div>",
     "familj": "Polynomdivision",
     "formaga": [
       "procedur"
@@ -87939,7 +88099,7 @@ window.BANKMATO2 = [
     "poang": "2/0/0",
     "miniräknare": true,
     "geogebra": true,
-    "t": "<p>Polynomet ges av</p><p>\\[P(x)=x^5-2x^4-5x^3+8x^2+4x-6.\\]</p><p>Bestäm alla reella nollställen.</p>",
+    "t": "<p>För polynomet \\(P\\) gäller att</p><p>\\[P(x)=x^5-2x^4-5x^3+8x^2+4x-6.\\]</p><p>Bestäm alla reella nollställen.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rita grafen i ett digitalt verktyg</p><p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 276\" role=\"img\" aria-label=\"Grafen till P skär x-axeln i fem punkter.\" style=\"width:100%;max-width:380px;height:auto\"><rect x=\"1\" y=\"1\" width=\"378\" height=\"274\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><line x1=\"48.0\" y1=\"34\" x2=\"48.0\" y2=\"250\" stroke=\"#E4E3E6\"/><text x=\"48.0\" y=\"267\" text-anchor=\"middle\" font-size=\"12\" fill=\"#6B6670\">−3</text><line x1=\"98.3\" y1=\"34\" x2=\"98.3\" y2=\"250\" stroke=\"#E4E3E6\"/><text x=\"98.3\" y=\"267\" text-anchor=\"middle\" font-size=\"12\" fill=\"#6B6670\">−2</text><line x1=\"148.7\" y1=\"34\" x2=\"148.7\" y2=\"250\" stroke=\"#E4E3E6\"/><text x=\"148.7\" y=\"267\" text-anchor=\"middle\" font-size=\"12\" fill=\"#6B6670\">−1</text><line x1=\"199.0\" y1=\"34\" x2=\"199.0\" y2=\"250\" stroke=\"#E4E3E6\"/><text x=\"199.0\" y=\"267\" text-anchor=\"middle\" font-size=\"12\" fill=\"#6B6670\">0</text><line x1=\"249.3\" y1=\"34\" x2=\"249.3\" y2=\"250\" stroke=\"#E4E3E6\"/><text x=\"249.3\" y=\"267\" text-anchor=\"middle\" font-size=\"12\" fill=\"#6B6670\">1</text><line x1=\"299.7\" y1=\"34\" x2=\"299.7\" y2=\"250\" stroke=\"#E4E3E6\"/><text x=\"299.7\" y=\"267\" text-anchor=\"middle\" font-size=\"12\" fill=\"#6B6670\">2</text><line x1=\"350.0\" y1=\"34\" x2=\"350.0\" y2=\"250\" stroke=\"#E4E3E6\"/><text x=\"350.0\" y=\"267\" text-anchor=\"middle\" font-size=\"12\" fill=\"#6B6670\">3</text><line x1=\"48\" y1=\"250.0\" x2=\"350\" y2=\"250.0\" stroke=\"#E4E3E6\"/><text x=\"41\" y=\"254.0\" text-anchor=\"end\" font-size=\"12\" fill=\"#6B6670\">−12</text><line x1=\"48\" y1=\"206.8\" x2=\"350\" y2=\"206.8\" stroke=\"#E4E3E6\"/><text x=\"41\" y=\"210.8\" text-anchor=\"end\" font-size=\"12\" fill=\"#6B6670\">−8</text><line x1=\"48\" y1=\"163.6\" x2=\"350\" y2=\"163.6\" stroke=\"#E4E3E6\"/><text x=\"41\" y=\"167.6\" text-anchor=\"end\" font-size=\"12\" fill=\"#6B6670\">−4</text><line x1=\"48\" y1=\"120.4\" x2=\"350\" y2=\"120.4\" stroke=\"#E4E3E6\"/><text x=\"41\" y=\"124.4\" text-anchor=\"end\" font-size=\"12\" fill=\"#6B6670\">0</text><line x1=\"48\" y1=\"77.2\" x2=\"350\" y2=\"77.2\" stroke=\"#E4E3E6\"/><text x=\"41\" y=\"81.2\" text-anchor=\"end\" font-size=\"12\" fill=\"#6B6670\">4</text><line x1=\"48\" y1=\"34.0\" x2=\"350\" y2=\"34.0\" stroke=\"#E4E3E6\"/><text x=\"41\" y=\"38.0\" text-anchor=\"end\" font-size=\"12\" fill=\"#6B6670\">8</text><line x1=\"48\" y1=\"120.4\" x2=\"350\" y2=\"120.4\" stroke=\"#2B2527\" stroke-width=\"1.5\"/><line x1=\"199.0\" y1=\"34\" x2=\"199.0\" y2=\"250\" stroke=\"#2B2527\" stroke-width=\"1.5\"/><text x=\"360\" y=\"124.4\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" fill=\"#2B2527\">x</text><text x=\"199.0\" y=\"22\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" fill=\"#2B2527\">y</text><path d=\"M 93.3 256.0 94.1 242.8 95.0 230.3 95.8 218.3 96.6 206.9 97.5 196.1 98.3 185.8 99.1 176.1 99.9 166.8 100.8 158.1 101.6 149.8 102.4 142.1 103.3 134.8 104.1 127.9 104.9 121.5 105.8 115.4 106.6 109.8 107.4 104.6 108.2 99.8 109.1 95.3 109.9 91.2 110.7 87.4 111.6 84.0 112.4 80.8 113.2 78.0 114.1 75.5 114.9 73.3 115.7 71.3 116.6 69.7 117.4 68.2 118.2 67.1 119.0 66.1 119.9 65.4 120.7 64.9 121.5 64.6 122.4 64.5 123.2 64.6 124.0 64.9 124.9 65.4 125.7 66.0 126.5 66.8 127.4 67.7 128.2 68.7 129.0 69.9 129.8 71.2 130.7 72.7 131.5 74.2 132.3 75.9 133.2 77.6 134.0 79.5 134.8 81.4 135.7 83.4 136.5 85.4 137.3 87.6 138.1 89.8 139.0 92.0 139.8 94.3 140.6 96.6 141.5 99.0 142.3 101.4 143.1 103.8 144.0 106.3 144.8 108.8 145.6 111.2 146.5 113.7 147.3 116.2 148.1 118.7 148.9 121.2 149.8 123.7 150.6 126.2 151.4 128.7 152.3 131.1 153.1 133.5 153.9 135.9 154.8 138.3 155.6 140.6 156.4 143.0 157.2 145.2 158.1 147.5 158.9 149.7 159.7 151.8 160.6 153.9 161.4 156.0 162.2 158.0 163.1 160.0 163.9 161.9 164.7 163.7 165.6 165.5 166.4 167.3 167.2 168.9 168.0 170.6 168.9 172.1 169.7 173.6 170.5 175.1 171.4 176.4 172.2 177.8 173.0 179.0 173.9 180.2 174.7 181.3 175.5 182.3 176.3 183.3 177.2 184.2 178.0 185.1 178.8 185.8 179.7 186.6 180.5 187.2 181.3 187.8 182.2 188.3 183.0 188.7 183.8 189.1 184.7 189.4 185.5 189.7 186.3 189.8 187.1 190.0 188.0 190.0 188.8 190.0 189.6 189.9 190.5 189.8 191.3 189.6 192.1 189.4 193.0 189.1 193.8 188.7 194.6 188.3 195.5 187.8 196.3 187.3 197.1 186.7 197.9 186.1 198.8 185.4 199.6 184.7 200.4 183.9 201.3 183.1 202.1 182.2 202.9 181.3 203.8 180.4 204.6 179.4 205.4 178.4 206.2 177.4 207.1 176.3 207.9 175.2 208.7 174.0 209.6 172.9 210.4 171.7 211.2 170.4 212.1 169.2 212.9 167.9 213.7 166.7 214.6 165.4 215.4 164.0 216.2 162.7 217.0 161.4 217.9 160.0 218.7 158.7 219.5 157.3 220.4 156.0 221.2 154.6 222.0 153.3 222.9 151.9 223.7 150.5 224.5 149.2 225.3 147.9 226.2 146.5 227.0 145.2 227.8 143.9 228.7 142.6 229.5 141.3 230.3 140.1 231.2 138.9 232.0 137.6 232.8 136.5 233.7 135.3 234.5 134.2 235.3 133.1 236.1 132.0 237.0 131.0 237.8 130.0 238.6 129.0 239.5 128.1 240.3 127.2 241.1 126.3 242.0 125.5 242.8 124.8 243.6 124.1 244.5 123.4 245.3 122.8 246.1 122.2 246.9 121.6 247.8 121.2 248.6 120.7 249.4 120.4 250.3 120.0 251.1 119.8 251.9 119.5 252.8 119.4 253.6 119.3 254.4 119.2 255.2 119.3 256.1 119.3 256.9 119.4 257.7 119.6 258.6 119.9 259.4 120.2 260.2 120.5 261.1 121.0 261.9 121.4 262.7 122.0 263.6 122.6 264.4 123.2 265.2 123.9 266.0 124.7 266.9 125.5 267.7 126.4 268.5 127.3 269.4 128.3 270.2 129.4 271.0 130.5 271.9 131.6 272.7 132.8 273.5 134.1 274.3 135.3 275.2 136.7 276.0 138.1 276.8 139.5 277.7 141.0 278.5 142.5 279.3 144.0 280.2 145.6 281.0 147.2 281.8 148.8 282.7 150.5 283.5 152.2 284.3 153.9 285.1 155.6 286.0 157.4 286.8 159.1 287.6 160.9 288.5 162.7 289.3 164.5 290.1 166.2 291.0 168.0 291.8 169.8 292.6 171.5 293.5 173.2 294.3 175.0 295.1 176.6 295.9 178.3 296.8 179.9 297.6 181.5 298.4 183.0 299.3 184.5 300.1 185.9 300.9 187.3 301.8 188.6 302.6 189.8 303.4 190.9 304.2 192.0 305.1 193.0 305.9 193.8 306.7 194.6 307.6 195.3 308.4 195.8 309.2 196.2 310.1 196.5 310.9 196.6 311.7 196.6 312.6 196.4 313.4 196.1 314.2 195.6 315.0 194.9 315.9 194.0 316.7 192.9 317.5 191.6 318.4 190.1 319.2 188.4 320.0 186.5 320.9 184.3 321.7 181.8 322.5 179.1 323.3 176.1 324.2 172.8 325.0 169.2 325.8 165.3 326.7 161.1 327.5 156.6 328.3 151.7 329.2 146.5 330.0 140.9 330.8 135.0 331.7 128.6 332.5 121.9 333.3 114.7 334.1 107.1 335.0 99.1 335.8 90.6 336.6 81.6 337.5 72.2 338.3 62.3 339.1 51.8 340.0 40.9 340.8 29.4 341.6 17.3 342.4 4.7\" fill=\"none\" stroke=\"#C74440\" stroke-width=\"2.5\"/><text x=\"153.7\" y=\"66.4\" text-anchor=\"middle\" font-size=\"13\" fill=\"#C74440\">y = P(x)</text></svg></span></p><p>Femtegradskurvan skär \\(x\\)-axeln i fem punkter.</p></li><li><p class=\"facit-rubrik\">Bestäm grafens nollställen med verktyget</p><div class=\"facit-matte\">\\[x_1\\approx-1{,}866\\qquad x_2=-1\\qquad x_3=1\\]</div><div class=\"facit-matte\">\\[x_4\\approx1{,}211\\qquad x_5\\approx2{,}655\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\approx-1{,}866\\), \\(x=-1\\), \\(x=1\\), \\(x\\approx1{,}211\\) och \\(x\\approx2{,}655\\).</p></div>",
     "familj": "Polynomekvationer och komplexa rötter",
     "formaga": [
@@ -88203,7 +88363,7 @@ window.BANKMATO2 = [
     "poang": "3/0/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>Polynomet \\(p\\) ges av</p><p>\\[p(x)=x^3-4x^2+x+6.\\]</p><p>a) Visa att \\(x-2\\) är en faktor.<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Faktorisera polynomet fullständigt.<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) Lös \\(p(x)=0\\).</p>",
+    "t": "<p>För polynomet \\(p\\) gäller att</p><p>\\[p(x)=x^3-4x^2+x+6.\\]</p><p>a) Visa att \\(x-2\\) är en faktor.<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Faktorisera polynomet fullständigt.<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) Lös \\(p(x)=0\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorsatsen: \\(x-a\\) är en faktor när \\(p(a)=0\\)</p><div class=\"facit-matte\">\\[p(2)=8-16+2+6=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p(2)=0\\), så \\(x-2\\) är en faktor.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dividera \\(p(x)\\) med faktorn \\(x-2\\)</p><div class=\"facit-matte\">\\[p(x)=(x-2)(x^2-2x-3)\\]</div></li><li><p class=\"facit-rubrik\">Lös \\(x^2-2x-3=0\\) med pq-formeln</p><div class=\"facit-matte\">\\[x=1\\pm\\sqrt{1+3}=1\\pm2\\]</div><div class=\"facit-matte\">\\[x_1=3\\qquad x_2=-1\\]</div></li><li><p class=\"facit-rubrik\">Varje nollställe \\(r\\) ger faktorn \\(x-r\\)</p><div class=\"facit-matte\">\\[p(x)=(x+1)(x-2)(x-3)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p(x)=(x+1)(x-2)(x-3)\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nollproduktmetoden på \\(p(x)=(x+1)(x-2)(x-3)\\)</p><div class=\"facit-matte\">\\[x_1=-1\\qquad x_2=2\\qquad x_3=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-1\\), \\(x=2\\) eller \\(x=3\\).</p></div></div></div>",
     "familj": "Faktorsatsen och faktorisering",
     "formaga": [
@@ -88790,7 +88950,7 @@ window.BANKMATO2 = [
     "poang": "0/3/0",
     "miniräknare": true,
     "geogebra": true,
-    "t": "<p>Polynomet ges av</p><p>\\[P(x)=x^5-4x^3+x+1.\\]</p><p>a) Bestäm de reella nollställena.<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Bestäm därefter de två komplexa rötterna på rektangulär form.</p>",
+    "t": "<p>För polynomet \\(P\\) gäller att</p><p>\\[P(x)=x^5-4x^3+x+1.\\]</p><p>a) Bestäm de reella nollställena.<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Bestäm därefter de två komplexa rötterna på rektangulär form.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rita grafen i ett digitalt verktyg</p><p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 276\" role=\"img\" aria-label=\"Grafen till P skär x-axeln i tre punkter.\" style=\"width:100%;max-width:380px;height:auto\"><rect x=\"1\" y=\"1\" width=\"378\" height=\"274\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><line x1=\"48.0\" y1=\"34\" x2=\"48.0\" y2=\"250\" stroke=\"#E4E3E6\"/><text x=\"48.0\" y=\"267\" text-anchor=\"middle\" font-size=\"12\" fill=\"#6B6670\">−3</text><line x1=\"98.3\" y1=\"34\" x2=\"98.3\" y2=\"250\" stroke=\"#E4E3E6\"/><text x=\"98.3\" y=\"267\" text-anchor=\"middle\" font-size=\"12\" fill=\"#6B6670\">−2</text><line x1=\"148.7\" y1=\"34\" x2=\"148.7\" y2=\"250\" stroke=\"#E4E3E6\"/><text x=\"148.7\" y=\"267\" text-anchor=\"middle\" font-size=\"12\" fill=\"#6B6670\">−1</text><line x1=\"199.0\" y1=\"34\" x2=\"199.0\" y2=\"250\" stroke=\"#E4E3E6\"/><text x=\"199.0\" y=\"267\" text-anchor=\"middle\" font-size=\"12\" fill=\"#6B6670\">0</text><line x1=\"249.3\" y1=\"34\" x2=\"249.3\" y2=\"250\" stroke=\"#E4E3E6\"/><text x=\"249.3\" y=\"267\" text-anchor=\"middle\" font-size=\"12\" fill=\"#6B6670\">1</text><line x1=\"299.7\" y1=\"34\" x2=\"299.7\" y2=\"250\" stroke=\"#E4E3E6\"/><text x=\"299.7\" y=\"267\" text-anchor=\"middle\" font-size=\"12\" fill=\"#6B6670\">2</text><line x1=\"350.0\" y1=\"34\" x2=\"350.0\" y2=\"250\" stroke=\"#E4E3E6\"/><text x=\"350.0\" y=\"267\" text-anchor=\"middle\" font-size=\"12\" fill=\"#6B6670\">3</text><line x1=\"48\" y1=\"250.0\" x2=\"350\" y2=\"250.0\" stroke=\"#E4E3E6\"/><text x=\"41\" y=\"254.0\" text-anchor=\"end\" font-size=\"12\" fill=\"#6B6670\">−8</text><line x1=\"48\" y1=\"223.0\" x2=\"350\" y2=\"223.0\" stroke=\"#E4E3E6\"/><text x=\"41\" y=\"227.0\" text-anchor=\"end\" font-size=\"12\" fill=\"#6B6670\">−6</text><line x1=\"48\" y1=\"196.0\" x2=\"350\" y2=\"196.0\" stroke=\"#E4E3E6\"/><text x=\"41\" y=\"200.0\" text-anchor=\"end\" font-size=\"12\" fill=\"#6B6670\">−4</text><line x1=\"48\" y1=\"169.0\" x2=\"350\" y2=\"169.0\" stroke=\"#E4E3E6\"/><text x=\"41\" y=\"173.0\" text-anchor=\"end\" font-size=\"12\" fill=\"#6B6670\">−2</text><line x1=\"48\" y1=\"142.0\" x2=\"350\" y2=\"142.0\" stroke=\"#E4E3E6\"/><text x=\"41\" y=\"146.0\" text-anchor=\"end\" font-size=\"12\" fill=\"#6B6670\">0</text><line x1=\"48\" y1=\"115.0\" x2=\"350\" y2=\"115.0\" stroke=\"#E4E3E6\"/><text x=\"41\" y=\"119.0\" text-anchor=\"end\" font-size=\"12\" fill=\"#6B6670\">2</text><line x1=\"48\" y1=\"88.0\" x2=\"350\" y2=\"88.0\" stroke=\"#E4E3E6\"/><text x=\"41\" y=\"92.0\" text-anchor=\"end\" font-size=\"12\" fill=\"#6B6670\">4</text><line x1=\"48\" y1=\"61.0\" x2=\"350\" y2=\"61.0\" stroke=\"#E4E3E6\"/><text x=\"41\" y=\"65.0\" text-anchor=\"end\" font-size=\"12\" fill=\"#6B6670\">6</text><line x1=\"48\" y1=\"34.0\" x2=\"350\" y2=\"34.0\" stroke=\"#E4E3E6\"/><text x=\"41\" y=\"38.0\" text-anchor=\"end\" font-size=\"12\" fill=\"#6B6670\">8</text><line x1=\"48\" y1=\"142.0\" x2=\"350\" y2=\"142.0\" stroke=\"#2B2527\" stroke-width=\"1.5\"/><line x1=\"199.0\" y1=\"34\" x2=\"199.0\" y2=\"250\" stroke=\"#2B2527\" stroke-width=\"1.5\"/><text x=\"360\" y=\"146.0\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" fill=\"#2B2527\">x</text><text x=\"199.0\" y=\"22\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" fill=\"#2B2527\">y</text><path d=\"M 90.8 241.0 91.5 231.1 92.2 221.6 92.9 212.4 93.7 203.7 94.4 195.3 95.1 187.2 95.8 179.6 96.6 172.2 97.3 165.2 98.0 158.5 98.7 152.1 99.4 146.1 100.2 140.3 100.9 134.8 101.6 129.6 102.3 124.7 103.0 120.0 103.8 115.6 104.5 111.5 105.2 107.5 105.9 103.9 106.7 100.4 107.4 97.2 108.1 94.2 108.8 91.4 109.5 88.7 110.3 86.3 111.0 84.1 111.7 82.0 112.4 80.2 113.1 78.5 113.9 76.9 114.6 75.5 115.3 74.3 116.0 73.2 116.8 72.2 117.5 71.4 118.2 70.7 118.9 70.1 119.6 69.7 120.4 69.3 121.1 69.1 121.8 69.0 122.5 68.9 123.2 69.0 124.0 69.1 124.7 69.4 125.4 69.7 126.1 70.0 126.9 70.5 127.6 71.0 128.3 71.6 129.0 72.3 129.7 73.0 130.5 73.7 131.2 74.6 131.9 75.4 132.6 76.3 133.3 77.2 134.1 78.2 134.8 79.2 135.5 80.3 136.2 81.3 137.0 82.4 137.7 83.5 138.4 84.7 139.1 85.8 139.8 87.0 140.6 88.1 141.3 89.3 142.0 90.5 142.7 91.7 143.4 92.9 144.2 94.1 144.9 95.3 145.6 96.5 146.3 97.7 147.1 98.9 147.8 100.1 148.5 101.2 149.2 102.4 149.9 103.5 150.7 104.7 151.4 105.8 152.1 106.9 152.8 108.0 153.5 109.0 154.3 110.1 155.0 111.1 155.7 112.1 156.4 113.1 157.2 114.1 157.9 115.0 158.6 115.9 159.3 116.8 160.0 117.7 160.8 118.5 161.5 119.3 162.2 120.1 162.9 120.9 163.6 121.6 164.4 122.3 165.1 123.0 165.8 123.6 166.5 124.2 167.3 124.8 168.0 125.4 168.7 125.9 169.4 126.4 170.1 126.9 170.9 127.4 171.6 127.8 172.3 128.2 173.0 128.5 173.7 128.9 174.5 129.2 175.2 129.5 175.9 129.8 176.6 130.0 177.4 130.2 178.1 130.4 178.8 130.6 179.5 130.7 180.2 130.8 181.0 130.9 181.7 131.0 182.4 131.1 183.1 131.1 183.8 131.1 184.6 131.1 185.3 131.1 186.0 131.1 186.7 131.0 187.5 131.0 188.2 130.9 188.9 130.8 189.6 130.7 190.3 130.5 191.1 130.4 191.8 130.3 192.5 130.1 193.2 130.0 193.9 129.8 194.7 129.6 195.4 129.4 196.1 129.3 196.8 129.1 197.6 128.9 198.3 128.7 199.0 128.5 199.7 128.3 200.4 128.1 201.2 127.9 201.9 127.7 202.6 127.6 203.3 127.4 204.1 127.2 204.8 127.0 205.5 126.9 206.2 126.7 206.9 126.6 207.7 126.5 208.4 126.3 209.1 126.2 209.8 126.1 210.5 126.0 211.3 126.0 212.0 125.9 212.7 125.9 213.4 125.9 214.2 125.9 214.9 125.9 215.6 125.9 216.3 126.0 217.0 126.1 217.8 126.2 218.5 126.3 219.2 126.4 219.9 126.6 220.6 126.8 221.4 127.0 222.1 127.2 222.8 127.5 223.5 127.8 224.3 128.1 225.0 128.5 225.7 128.8 226.4 129.2 227.1 129.6 227.9 130.1 228.6 130.6 229.3 131.1 230.0 131.6 230.7 132.2 231.5 132.8 232.2 133.4 232.9 134.0 233.6 134.7 234.4 135.4 235.1 136.1 235.8 136.9 236.5 137.7 237.2 138.5 238.0 139.3 238.7 140.2 239.4 141.1 240.1 142.0 240.8 142.9 241.6 143.9 242.3 144.9 243.0 145.9 243.7 146.9 244.5 148.0 245.2 149.0 245.9 150.1 246.6 151.2 247.3 152.3 248.1 153.5 248.8 154.6 249.5 155.8 250.2 156.9 250.9 158.1 251.7 159.3 252.4 160.5 253.1 161.7 253.8 162.9 254.6 164.1 255.3 165.3 256.0 166.5 256.7 167.7 257.4 168.9 258.2 170.0 258.9 171.2 259.6 172.3 260.3 173.5 261.0 174.6 261.8 175.7 262.5 176.7 263.2 177.8 263.9 178.8 264.7 179.8 265.4 180.7 266.1 181.6 266.8 182.4 267.5 183.3 268.3 184.0 269.0 184.7 269.7 185.4 270.4 186.0 271.1 186.5 271.9 187.0 272.6 187.3 273.3 187.6 274.0 187.9 274.8 188.0 275.5 188.1 276.2 188.0 276.9 187.9 277.6 187.7 278.4 187.3 279.1 186.9 279.8 186.3 280.5 185.6 281.2 184.8 282.0 183.8 282.7 182.7 283.4 181.5 284.1 180.1 284.9 178.5 285.6 176.8 286.3 175.0 287.0 172.9 287.7 170.7 288.5 168.3 289.2 165.6 289.9 162.8 290.6 159.8 291.3 156.6 292.1 153.1 292.8 149.5 293.5 145.5 294.2 141.4 295.0 137.0 295.7 132.3 296.4 127.4 297.1 122.2 297.8 116.7 298.6 110.9 299.3 104.9 300.0 98.5 300.7 91.8 301.4 84.8 302.2 77.4 302.9 69.8 303.6 61.7 304.3 53.3 305.1 44.6 305.8 35.4 306.5 25.9 307.2 16.0\" fill=\"none\" stroke=\"#C74440\" stroke-width=\"2.5\"/><text x=\"244.3\" y=\"74.5\" text-anchor=\"middle\" font-size=\"13\" fill=\"#C74440\">y = P(x)</text></svg></span></p></li><li><p class=\"facit-rubrik\">Bestäm grafens nollställen med verktyget</p><div class=\"facit-matte\">\\[x_1\\approx-1{,}968\\qquad x_2\\approx0{,}817\\qquad x_3\\approx1{,}890\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\approx-1{,}968\\), \\(x\\approx0{,}817\\) och \\(x\\approx1{,}890\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">De tre reella nollställena ger en tredjegradsfaktor</p><p>Räkna med fler decimaler än de som visas.</p><div class=\"facit-matte\">\\[(x+1{,}968)(x-0{,}817)(x-1{,}890)\\approx x^3-0{,}739x^2-3{,}783x+3{,}039\\]</div></li><li><p class=\"facit-rubrik\">Dividera \\(P(x)\\) med tredjegradsfaktorn</p><div class=\"facit-matte\">\\[\\frac{P(x)}{x^3-0{,}739x^2-3{,}783x+3{,}039}\\approx x^2+0{,}739x+0{,}329\\]</div></li><li><p class=\"facit-rubrik\">Lös andragradsekvationen som är kvar</p><div class=\"facit-matte\">\\[x^2+0{,}739x+0{,}329=0\\]</div><div class=\"facit-matte\">\\[x=-0{,}369\\pm\\sqrt{0{,}136-0{,}329}\\]</div><div class=\"facit-matte\">\\[x\\approx-0{,}369\\pm0{,}439i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(z\\approx-0{,}369+0{,}439i\\) och \\(z\\approx-0{,}369-0{,}439i\\).</p></div></div></div>",
     "familj": "Polynomekvationer och komplexa rötter",
     "formaga": [
@@ -88833,7 +88993,7 @@ window.BANKMATO2 = [
     "familjNyckel": "polynomekv_hogre__polynomekvationer_och_komplexa_rotter",
     "ledtrad": "<p>Hur kan du hitta de reella nollställena med en graf? Vad blir kvar när deras faktorer har dividerats bort?</p>",
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Polynomet ges av</p><p>\\[P(x)=x^5-4x^3+x+1.\\]</p>",
+    "spelIntro": "<p>För polynomet \\(P\\) gäller att</p><p>\\[P(x)=x^5-4x^3+x+1.\\]</p>",
     "spelDelar": [
       {
         "etikett": "a",
@@ -89917,8 +90077,8 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Lös andragradsekvationen.</p><p>a) \\(x^2+16=0\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(x^2-4x+13=0\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(2x^2+8x+10=0\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(x^2+6x+25=0\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös ut \\(x^2\\) och använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[x^2=-16\\]</div><div class=\"facit-matte\">\\[x=\\pm\\sqrt{16}\\,i=\\pm4i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=\\pm4i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd pq-formeln</p><div class=\"facit-matte\">\\[x=2\\pm\\sqrt{4-13}\\]</div><div class=\"facit-matte\">\\[x=2\\pm\\sqrt{-9}=2\\pm3i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=2\\pm3i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dividera båda leden med 2</p><div class=\"facit-matte\">\\[x^2+4x+5=0\\]</div></li><li><p class=\"facit-rubrik\">Använd pq-formeln</p><div class=\"facit-matte\">\\[x=-2\\pm\\sqrt{4-5}\\]</div><div class=\"facit-matte\">\\[x=-2\\pm\\sqrt{-1}=-2\\pm i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-2\\pm i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd pq-formeln</p><div class=\"facit-matte\">\\[x=-3\\pm\\sqrt{9-25}\\]</div><div class=\"facit-matte\">\\[x=-3\\pm\\sqrt{-16}=-3\\pm4i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-3\\pm4i\\).</p></div></div></div>",
+    "t": "<p>Lös andragradsekvationen.</p><p>a) \\(x^2+16=0\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(x^2-4x+13=0\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(2x^2+8x+10=0\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(x^2+8x+25=0\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös ut \\(x^2\\) och använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[x^2=-16\\]</div><div class=\"facit-matte\">\\[x=\\pm\\sqrt{16}\\,i=\\pm4i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=\\pm4i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd pq-formeln</p><div class=\"facit-matte\">\\[x=2\\pm\\sqrt{4-13}\\]</div><div class=\"facit-matte\">\\[x=2\\pm\\sqrt{-9}=2\\pm3i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=2\\pm3i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dividera båda leden med 2</p><div class=\"facit-matte\">\\[x^2+4x+5=0\\]</div></li><li><p class=\"facit-rubrik\">Använd pq-formeln</p><div class=\"facit-matte\">\\[x=-2\\pm\\sqrt{4-5}\\]</div><div class=\"facit-matte\">\\[x=-2\\pm\\sqrt{-1}=-2\\pm i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-2\\pm i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd pq-formeln</p><div class=\"facit-matte\">\\[x=-4\\pm\\sqrt{16-25}\\]</div><div class=\"facit-matte\">\\[x=-4\\pm\\sqrt{-9}=-4\\pm3i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-4\\pm3i\\).</p></div></div></div>",
     "familj": "Polynomekvationer och komplexa rötter",
     "formaga": [
       "procedur"
@@ -89938,8 +90098,8 @@ window.BANKMATO2 = [
         "-2-i"
       ],
       [
-        "-3+4*i",
-        "-3-4*i"
+        "-4+3*i",
+        "-4-3*i"
       ]
     ],
     "tolerans": [
@@ -90003,8 +90163,8 @@ window.BANKMATO2 = [
       },
       {
         "etikett": "d",
-        "fraga": "<p>\\(x^2+6x+25=0\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd pq-formeln</p><div class=\"facit-matte\">\\[x=-3\\pm\\sqrt{9-25}\\]</div><div class=\"facit-matte\">\\[x=-3\\pm\\sqrt{-16}=-3\\pm4i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-3\\pm4i\\).</p></div>",
+        "fraga": "<p>\\(x^2+8x+25=0\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd pq-formeln</p><div class=\"facit-matte\">\\[x=-4\\pm\\sqrt{16-25}\\]</div><div class=\"facit-matte\">\\[x=-4\\pm\\sqrt{-9}=-4\\pm3i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-4\\pm3i\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
@@ -90409,7 +90569,7 @@ window.BANKMATO2 = [
     "poang": "3/0/0",
     "miniräknare": true,
     "geogebra": true,
-    "t": "<p>Polynomet \\(P\\) ges av</p><p>\\[P(x)=x^3-3x^2-4x+12.\\]</p><p>Undersök med polynomdivision vilka av \\(x-2\\), \\(x+1\\) och \\(x-3\\) som är faktorer till \\(P(x)\\).</p>",
+    "t": "<p>För polynomet \\(P\\) gäller att</p><p>\\[P(x)=x^3-3x^2-4x+12.\\]</p><p>Undersök med polynomdivision vilka av \\(x-2\\), \\(x+1\\) och \\(x-3\\) som är faktorer till \\(P(x)\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(x-a\\) är en faktor om resten blir 0</p><p>Dividera med ett uttryck i taget och se vad resten blir.</p></li><li><p class=\"facit-rubrik\">Dividera med \\(x-2\\)</p><div class=\"facit-matte\">\\[x^3-3x^2-4x+12=(x-2)(x^2-x-6)\\]</div><p>Resten är 0, så \\(x-2\\) är en faktor.</p></li><li><p class=\"facit-rubrik\">Dividera med \\(x+1\\)</p><div class=\"facit-matte\">\\[x^3-3x^2-4x+12=(x+1)(x^2-4x)+12\\]</div><p>Resten är 12, så \\(x+1\\) är inte en faktor.</p></li><li><p class=\"facit-rubrik\">Dividera med \\(x-3\\)</p><div class=\"facit-matte\">\\[x^3-3x^2-4x+12=(x-3)(x^2-4)\\]</div><p>Resten är 0, så \\(x-3\\) är en faktor.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x-2\\) och \\(x-3\\) är faktorer, men inte \\(x+1\\).</p></div>",
     "familj": "Polynomdivision",
     "formaga": [
@@ -90583,7 +90743,7 @@ window.BANKMATO2 = [
     "miniräknare": true,
     "geogebra": false,
     "t": "<p>Fyll i de tre tomma rutorna i polynomdivisionen.</p><span class=\"fig\"><svg preserveAspectRatio=\"xMidYMid meet\" width=\"660\" height=\"385\" viewBox=\"0 0 660 385\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Polynomdivision med tydligt uppradade termer\">\n<rect x=\"1\" y=\"1\" width=\"658\" height=\"383\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/>\n<!-- kvot -->\n<g font-family=\"serif\" font-size=\"21.66\">\n  <text x=\"76\" y=\"60\">x² +</text>\n  <text x=\"138\" y=\"37\" font-family=\"sans-serif\" font-size=\"11.97\" fill=\"#5C575E\">A</text><rect x=\"126\" y=\"43\" width=\"50\" height=\"30\" rx=\"4\" fill=\"#fff\" stroke=\"#268FA3\" stroke-width=\"1.5\"/>\n  <text x=\"186\" y=\"60\">x +</text>\n  <text x=\"236\" y=\"37\" font-family=\"sans-serif\" font-size=\"11.97\" fill=\"#5C575E\">B</text><rect x=\"224\" y=\"43\" width=\"50\" height=\"30\" rx=\"4\" fill=\"#fff\" stroke=\"#268FA3\" stroke-width=\"1.5\"/>\n</g>\n<!-- divisionsstreck -->\n<line x1=\"58\" y1=\"82\" x2=\"350\" y2=\"82\" stroke=\"#2B2527\" stroke-width=\"1.8\"/>\n<line x1=\"350\" y1=\"82\" x2=\"350\" y2=\"124\" stroke=\"#2B2527\" stroke-width=\"1.8\"/>\n<line x1=\"350\" y1=\"124\" x2=\"438\" y2=\"124\" stroke=\"#2B2527\" stroke-width=\"1.8\"/>\n<text x=\"372\" y=\"109\" font-family=\"serif\" font-size=\"21.66\">x − 2</text>\n<!-- arbetsuppställning med tydliga kolumner -->\n<g font-family=\"serif\" font-size=\"21.66\">\n  <text x=\"78\" y=\"109\">x³</text>\n  <text x=\"152\" y=\"109\">+ 2x²</text>\n  <text x=\"240\" y=\"109\">− 5x</text>\n  <text x=\"308\" y=\"109\">+ 1</text>\n\n  <text x=\"60\" y=\"152\">−</text>\n  <text x=\"78\" y=\"152\">x³</text>\n  <text x=\"152\" y=\"152\">− 2x²</text>\n  <line x1=\"72\" y1=\"162\" x2=\"286\" y2=\"162\" stroke=\"#5C575E\" stroke-width=\"1\"/>\n\n  <text x=\"152\" y=\"191\">4x²</text>\n  <text x=\"240\" y=\"191\">− 5x</text>\n\n  <text x=\"134\" y=\"234\">−</text>\n  <text x=\"152\" y=\"234\">4x²</text>\n  <text x=\"240\" y=\"234\">− 8x</text>\n  <line x1=\"146\" y1=\"244\" x2=\"286\" y2=\"244\" stroke=\"#5C575E\" stroke-width=\"1\"/>\n\n  <text x=\"240\" y=\"273\">3x</text>\n  <text x=\"308\" y=\"273\">+ 1</text>\n\n  <text x=\"222\" y=\"316\">−</text>\n  <text x=\"240\" y=\"316\">3x</text>\n  <text x=\"308\" y=\"316\">− 6</text>\n  <line x1=\"234\" y1=\"326\" x2=\"350\" y2=\"326\" stroke=\"#5C575E\" stroke-width=\"1\"/>\n\n  <text x=\"241\" y=\"358\">rest =</text>\n  <text x=\"311\" y=\"353\" font-family=\"sans-serif\" font-size=\"11.97\" fill=\"#5C575E\">C</text><rect x=\"300\" y=\"341\" width=\"50\" height=\"30\" rx=\"4\" fill=\"#fff\" stroke=\"#268FA3\" stroke-width=\"1.5\"/>\n</g>\n</svg></span><p>Ange sedan kvot och rest.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nästa term i kvoten är \\(\\frac{4x^2}{x}=4x\\)</p><p>Efter den första subtraktionen är \\(4x^2-5x\\) kvar. I ruta A står alltså 4.</p><div class=\"facit-matte\">\\[4x(x-2)=4x^2-8x\\]</div><div class=\"facit-matte\">\\[\\text{Kvar: }3x+1\\]</div></li><li><p class=\"facit-rubrik\">Nästa term i kvoten är \\(\\frac{3x}{x}=3\\)</p><p>I ruta B står 3.</p><div class=\"facit-matte\">\\[3(x-2)=3x-6\\]</div><div class=\"facit-matte\">\\[\\text{Kvar: }7\\]</div><p>Resten är 7, och det står i ruta C.</p><p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 348 244\" role=\"img\" aria-label=\"Uppställd polynomdivision: x³ + 2x² − 5x + 1 delat med x − 2\" style=\"width:100%;max-width:348px;height:auto\"><rect x=\"1\" y=\"1\" width=\"346\" height=\"242\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><text x=\"58\" y=\"62\" text-anchor=\"middle\" font-size=\"16\" fill=\"#2B2527\">x³</text><text x=\"116\" y=\"62\" text-anchor=\"middle\" font-size=\"16\" fill=\"#2B2527\">+ 2x²</text><text x=\"174\" y=\"62\" text-anchor=\"middle\" font-size=\"16\" fill=\"#2B2527\">− 5x</text><text x=\"232\" y=\"62\" text-anchor=\"middle\" font-size=\"16\" fill=\"#2B2527\">+ 1</text><path d=\"M 24 41 H 264 V 70 H 334\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"1.5\"/><text x=\"300\" y=\"62\" text-anchor=\"middle\" font-size=\"16\" fill=\"#2B2527\">x − 2</text><text x=\"58\" y=\"89\" text-anchor=\"middle\" font-size=\"16\" fill=\"#C74440\">x³</text><text x=\"116\" y=\"89\" text-anchor=\"middle\" font-size=\"16\" fill=\"#C74440\">− 2x²</text><text x=\"31\" y=\"89\" text-anchor=\"middle\" font-size=\"16\" fill=\"#2B2527\">−(</text><text x=\"139\" y=\"89\" text-anchor=\"middle\" font-size=\"16\" fill=\"#2B2527\">)</text><line x1=\"24\" y1=\"97\" x2=\"146\" y2=\"97\" stroke=\"#8E8993\"/><text x=\"116\" y=\"116\" text-anchor=\"middle\" font-size=\"16\" fill=\"#2B2527\">4x²</text><text x=\"174\" y=\"116\" text-anchor=\"middle\" font-size=\"16\" fill=\"#2B2527\">− 5x</text><text x=\"116\" y=\"143\" text-anchor=\"middle\" font-size=\"16\" fill=\"#C74440\">4x²</text><text x=\"174\" y=\"143\" text-anchor=\"middle\" font-size=\"16\" fill=\"#C74440\">− 8x</text><text x=\"89\" y=\"143\" text-anchor=\"middle\" font-size=\"16\" fill=\"#2B2527\">−(</text><text x=\"197\" y=\"143\" text-anchor=\"middle\" font-size=\"16\" fill=\"#2B2527\">)</text><line x1=\"82\" y1=\"151\" x2=\"204\" y2=\"151\" stroke=\"#8E8993\"/><text x=\"174\" y=\"170\" text-anchor=\"middle\" font-size=\"16\" fill=\"#2B2527\">3x</text><text x=\"232\" y=\"170\" text-anchor=\"middle\" font-size=\"16\" fill=\"#2B2527\">+ 1</text><text x=\"174\" y=\"197\" text-anchor=\"middle\" font-size=\"16\" fill=\"#C74440\">3x</text><text x=\"232\" y=\"197\" text-anchor=\"middle\" font-size=\"16\" fill=\"#C74440\">− 6</text><text x=\"147\" y=\"197\" text-anchor=\"middle\" font-size=\"16\" fill=\"#2B2527\">−(</text><text x=\"255\" y=\"197\" text-anchor=\"middle\" font-size=\"16\" fill=\"#2B2527\">)</text><line x1=\"140\" y1=\"205\" x2=\"262\" y2=\"205\" stroke=\"#8E8993\"/><text x=\"232\" y=\"224\" text-anchor=\"middle\" font-size=\"16\" fill=\"#2B2527\">7</text><text x=\"116\" y=\"34\" text-anchor=\"middle\" font-size=\"16\" fill=\"#2D70B3\">x²</text><text x=\"174\" y=\"34\" text-anchor=\"middle\" font-size=\"16\" fill=\"#2D70B3\">+ 4x</text><text x=\"232\" y=\"34\" text-anchor=\"middle\" font-size=\"16\" fill=\"#2D70B3\">+ 3</text></svg></span></p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> I rutorna står \\(A=4\\), \\(B=3\\) och \\(C=7\\). Kvoten är \\(x^2+4x+3\\) och resten är 7.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första termen i kvoten är \\(\\frac{4x^2}{x}=4x\\)</p><p>Efter den första subtraktionen är \\(4x^2-5x\\) kvar. I ruta A står alltså 4.</p><div class=\"facit-matte\">\\[4x(x-2)=4x^2-8x\\]</div><div class=\"facit-matte\">\\[\\text{Kvar: }3x+1\\]</div></li><li><p class=\"facit-rubrik\">Nästa term i kvoten är \\(\\frac{3x}{x}=3\\)</p><p>I ruta B står 3.</p><div class=\"facit-matte\">\\[3(x-2)=3x-6\\]</div><div class=\"facit-matte\">\\[\\text{Kvar: }7\\]</div><p>Resten är 7, och det står i ruta C.</p><p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 348 244\" role=\"img\" aria-label=\"Uppställd polynomdivision: x³ + 2x² − 5x + 1 delat med x − 2\" style=\"width:100%;max-width:348px;height:auto\"><rect x=\"1\" y=\"1\" width=\"346\" height=\"242\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><text x=\"58\" y=\"62\" text-anchor=\"middle\" font-size=\"16\" fill=\"#2B2527\">x³</text><text x=\"116\" y=\"62\" text-anchor=\"middle\" font-size=\"16\" fill=\"#2B2527\">+ 2x²</text><text x=\"174\" y=\"62\" text-anchor=\"middle\" font-size=\"16\" fill=\"#2B2527\">− 5x</text><text x=\"232\" y=\"62\" text-anchor=\"middle\" font-size=\"16\" fill=\"#2B2527\">+ 1</text><path d=\"M 24 41 H 264 V 70 H 334\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"1.5\"/><text x=\"300\" y=\"62\" text-anchor=\"middle\" font-size=\"16\" fill=\"#2B2527\">x − 2</text><text x=\"58\" y=\"89\" text-anchor=\"middle\" font-size=\"16\" fill=\"#C74440\">x³</text><text x=\"116\" y=\"89\" text-anchor=\"middle\" font-size=\"16\" fill=\"#C74440\">− 2x²</text><text x=\"31\" y=\"89\" text-anchor=\"middle\" font-size=\"16\" fill=\"#2B2527\">−(</text><text x=\"139\" y=\"89\" text-anchor=\"middle\" font-size=\"16\" fill=\"#2B2527\">)</text><line x1=\"24\" y1=\"97\" x2=\"146\" y2=\"97\" stroke=\"#8E8993\"/><text x=\"116\" y=\"116\" text-anchor=\"middle\" font-size=\"16\" fill=\"#2B2527\">4x²</text><text x=\"174\" y=\"116\" text-anchor=\"middle\" font-size=\"16\" fill=\"#2B2527\">− 5x</text><text x=\"116\" y=\"143\" text-anchor=\"middle\" font-size=\"16\" fill=\"#C74440\">4x²</text><text x=\"174\" y=\"143\" text-anchor=\"middle\" font-size=\"16\" fill=\"#C74440\">− 8x</text><text x=\"89\" y=\"143\" text-anchor=\"middle\" font-size=\"16\" fill=\"#2B2527\">−(</text><text x=\"197\" y=\"143\" text-anchor=\"middle\" font-size=\"16\" fill=\"#2B2527\">)</text><line x1=\"82\" y1=\"151\" x2=\"204\" y2=\"151\" stroke=\"#8E8993\"/><text x=\"174\" y=\"170\" text-anchor=\"middle\" font-size=\"16\" fill=\"#2B2527\">3x</text><text x=\"232\" y=\"170\" text-anchor=\"middle\" font-size=\"16\" fill=\"#2B2527\">+ 1</text><text x=\"174\" y=\"197\" text-anchor=\"middle\" font-size=\"16\" fill=\"#C74440\">3x</text><text x=\"232\" y=\"197\" text-anchor=\"middle\" font-size=\"16\" fill=\"#C74440\">− 6</text><text x=\"147\" y=\"197\" text-anchor=\"middle\" font-size=\"16\" fill=\"#2B2527\">−(</text><text x=\"255\" y=\"197\" text-anchor=\"middle\" font-size=\"16\" fill=\"#2B2527\">)</text><line x1=\"140\" y1=\"205\" x2=\"262\" y2=\"205\" stroke=\"#8E8993\"/><text x=\"232\" y=\"224\" text-anchor=\"middle\" font-size=\"16\" fill=\"#2B2527\">7</text><text x=\"116\" y=\"34\" text-anchor=\"middle\" font-size=\"16\" fill=\"#2D70B3\">x²</text><text x=\"174\" y=\"34\" text-anchor=\"middle\" font-size=\"16\" fill=\"#2D70B3\">+ 4x</text><text x=\"232\" y=\"34\" text-anchor=\"middle\" font-size=\"16\" fill=\"#2D70B3\">+ 3</text></svg></span></p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> I rutorna står \\(A=4\\), \\(B=3\\) och \\(C=7\\). Kvoten är \\(x^2+4x+3\\) och resten är 7.</p></div>",
     "familj": "Polynomdivision",
     "formaga": [
       "procedur"
@@ -91489,7 +91649,7 @@ window.BANKMATO2 = [
     "miniräknare": true,
     "geogebra": false,
     "t": "<p>Utför polynomdivision.</p><p>a) \\(\\dfrac{x^2-9}{x-3}\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(\\dfrac{x^3+1}{x+1}\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(\\dfrac{x^3-3x^2-4x+12}{x-3}\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln: \\(a^2-b^2=(a+b)(a-b)\\)</p><div class=\"facit-matte\">\\[\\frac{x^2-9}{x-3}=\\frac{(x+3)(x-3)}{x-3}=x+3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x+3\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nästa term i kvoten är \\(x^2\\)</p><div class=\"facit-matte\">\\[x^2(x+1)=x^3+x^2\\quad\\Rightarrow\\quad\\text{kvar: }-x^2+1\\]</div></li><li><p class=\"facit-rubrik\">Nästa term i kvoten är \\(-x\\)</p><div class=\"facit-matte\">\\[-x(x+1)=-x^2-x\\quad\\Rightarrow\\quad\\text{kvar: }x+1\\]</div></li><li><p class=\"facit-rubrik\">Nästa term i kvoten är \\(1\\)</p><div class=\"facit-matte\">\\[1\\cdot(x+1)=x+1\\quad\\Rightarrow\\quad\\text{kvar: }0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2-x+1\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorisera genom att gruppera termerna</p><div class=\"facit-matte\">\\[x^3-3x^2-4x+12=x^2(x-3)-4(x-3)=(x^2-4)(x-3)\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med \\(x-3\\)</p><div class=\"facit-matte\">\\[\\frac{(x^2-4)(x-3)}{x-3}=x^2-4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2-4\\)</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln: \\(a^2-b^2=(a+b)(a-b)\\)</p><div class=\"facit-matte\">\\[\\frac{x^2-9}{x-3}=\\frac{(x+3)(x-3)}{x-3}=x+3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x+3\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första termen i kvoten är \\(x^2\\)</p><div class=\"facit-matte\">\\[x^2(x+1)=x^3+x^2\\quad\\Rightarrow\\quad\\text{kvar: }-x^2+1\\]</div></li><li><p class=\"facit-rubrik\">Nästa term i kvoten är \\(-x\\)</p><div class=\"facit-matte\">\\[-x(x+1)=-x^2-x\\quad\\Rightarrow\\quad\\text{kvar: }x+1\\]</div></li><li><p class=\"facit-rubrik\">Nästa term i kvoten är \\(1\\)</p><div class=\"facit-matte\">\\[1\\cdot(x+1)=x+1\\quad\\Rightarrow\\quad\\text{kvar: }0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2-x+1\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorisera genom att gruppera termerna</p><div class=\"facit-matte\">\\[x^3-3x^2-4x+12=x^2(x-3)-4(x-3)=(x^2-4)(x-3)\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med \\(x-3\\)</p><div class=\"facit-matte\">\\[\\frac{(x^2-4)(x-3)}{x-3}=x^2-4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2-4\\)</p></div></div></div>",
     "familj": "Polynomdivision",
     "formaga": [
       "procedur"
@@ -91536,7 +91696,7 @@ window.BANKMATO2 = [
       {
         "etikett": "b",
         "fraga": "<p>\\(\\dfrac{x^3+1}{x+1}\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nästa term i kvoten är \\(x^2\\)</p><div class=\"facit-matte\">\\[x^2(x+1)=x^3+x^2\\quad\\Rightarrow\\quad\\text{kvar: }-x^2+1\\]</div></li><li><p class=\"facit-rubrik\">Nästa term i kvoten är \\(-x\\)</p><div class=\"facit-matte\">\\[-x(x+1)=-x^2-x\\quad\\Rightarrow\\quad\\text{kvar: }x+1\\]</div></li><li><p class=\"facit-rubrik\">Nästa term i kvoten är \\(1\\)</p><div class=\"facit-matte\">\\[1\\cdot(x+1)=x+1\\quad\\Rightarrow\\quad\\text{kvar: }0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2-x+1\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första termen i kvoten är \\(x^2\\)</p><div class=\"facit-matte\">\\[x^2(x+1)=x^3+x^2\\quad\\Rightarrow\\quad\\text{kvar: }-x^2+1\\]</div></li><li><p class=\"facit-rubrik\">Nästa term i kvoten är \\(-x\\)</p><div class=\"facit-matte\">\\[-x(x+1)=-x^2-x\\quad\\Rightarrow\\quad\\text{kvar: }x+1\\]</div></li><li><p class=\"facit-rubrik\">Nästa term i kvoten är \\(1\\)</p><div class=\"facit-matte\">\\[1\\cdot(x+1)=x+1\\quad\\Rightarrow\\quad\\text{kvar: }0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2-x+1\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
@@ -92067,7 +92227,7 @@ window.BANKMATO2 = [
     "miniräknare": true,
     "geogebra": false,
     "t": "<p>Utför polynomdivision.</p><p>a) \\(\\dfrac{x^3-4x^2+x+6}{x-2}\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(\\dfrac{2x^3+x^2-13x+6}{x+3}\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nästa term i kvoten är \\(x^2\\)</p><div class=\"facit-matte\">\\[x^2(x-2)=x^3-2x^2\\quad\\Rightarrow\\quad\\text{kvar: }-2x^2+x+6\\]</div></li><li><p class=\"facit-rubrik\">Nästa term i kvoten är \\(-2x\\)</p><div class=\"facit-matte\">\\[-2x(x-2)=-2x^2+4x\\quad\\Rightarrow\\quad\\text{kvar: }-3x+6\\]</div></li><li><p class=\"facit-rubrik\">Nästa term i kvoten är \\(-3\\)</p><div class=\"facit-matte\">\\[-3(x-2)=-3x+6\\quad\\Rightarrow\\quad\\text{kvar: }0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kvoten \\(x^2-2x-3\\), rest 0</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nästa term i kvoten är \\(2x^2\\)</p><div class=\"facit-matte\">\\[2x^2(x+3)=2x^3+6x^2\\quad\\Rightarrow\\quad\\text{kvar: }-5x^2-13x+6\\]</div></li><li><p class=\"facit-rubrik\">Nästa term i kvoten är \\(-5x\\)</p><div class=\"facit-matte\">\\[-5x(x+3)=-5x^2-15x\\quad\\Rightarrow\\quad\\text{kvar: }2x+6\\]</div></li><li><p class=\"facit-rubrik\">Nästa term i kvoten är \\(2\\)</p><div class=\"facit-matte\">\\[2(x+3)=2x+6\\quad\\Rightarrow\\quad\\text{kvar: }0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kvoten \\(2x^2-5x+2\\), rest 0</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första termen i kvoten är \\(x^2\\)</p><div class=\"facit-matte\">\\[x^2(x-2)=x^3-2x^2\\quad\\Rightarrow\\quad\\text{kvar: }-2x^2+x+6\\]</div></li><li><p class=\"facit-rubrik\">Nästa term i kvoten är \\(-2x\\)</p><div class=\"facit-matte\">\\[-2x(x-2)=-2x^2+4x\\quad\\Rightarrow\\quad\\text{kvar: }-3x+6\\]</div></li><li><p class=\"facit-rubrik\">Nästa term i kvoten är \\(-3\\)</p><div class=\"facit-matte\">\\[-3(x-2)=-3x+6\\quad\\Rightarrow\\quad\\text{kvar: }0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kvoten \\(x^2-2x-3\\), rest 0</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första termen i kvoten är \\(2x^2\\)</p><div class=\"facit-matte\">\\[2x^2(x+3)=2x^3+6x^2\\quad\\Rightarrow\\quad\\text{kvar: }-5x^2-13x+6\\]</div></li><li><p class=\"facit-rubrik\">Nästa term i kvoten är \\(-5x\\)</p><div class=\"facit-matte\">\\[-5x(x+3)=-5x^2-15x\\quad\\Rightarrow\\quad\\text{kvar: }2x+6\\]</div></li><li><p class=\"facit-rubrik\">Nästa term i kvoten är \\(2\\)</p><div class=\"facit-matte\">\\[2(x+3)=2x+6\\quad\\Rightarrow\\quad\\text{kvar: }0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kvoten \\(2x^2-5x+2\\), rest 0</p></div></div></div>",
     "familj": "Polynomdivision",
     "formaga": [
       "procedur"
@@ -92117,7 +92277,7 @@ window.BANKMATO2 = [
       {
         "etikett": "a",
         "fraga": "<p>\\(\\dfrac{x^3-4x^2+x+6}{x-2}\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nästa term i kvoten är \\(x^2\\)</p><div class=\"facit-matte\">\\[x^2(x-2)=x^3-2x^2\\quad\\Rightarrow\\quad\\text{kvar: }-2x^2+x+6\\]</div></li><li><p class=\"facit-rubrik\">Nästa term i kvoten är \\(-2x\\)</p><div class=\"facit-matte\">\\[-2x(x-2)=-2x^2+4x\\quad\\Rightarrow\\quad\\text{kvar: }-3x+6\\]</div></li><li><p class=\"facit-rubrik\">Nästa term i kvoten är \\(-3\\)</p><div class=\"facit-matte\">\\[-3(x-2)=-3x+6\\quad\\Rightarrow\\quad\\text{kvar: }0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> kvoten \\(x^2-2x-3\\), rest 0</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första termen i kvoten är \\(x^2\\)</p><div class=\"facit-matte\">\\[x^2(x-2)=x^3-2x^2\\quad\\Rightarrow\\quad\\text{kvar: }-2x^2+x+6\\]</div></li><li><p class=\"facit-rubrik\">Nästa term i kvoten är \\(-2x\\)</p><div class=\"facit-matte\">\\[-2x(x-2)=-2x^2+4x\\quad\\Rightarrow\\quad\\text{kvar: }-3x+6\\]</div></li><li><p class=\"facit-rubrik\">Nästa term i kvoten är \\(-3\\)</p><div class=\"facit-matte\">\\[-3(x-2)=-3x+6\\quad\\Rightarrow\\quad\\text{kvar: }0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> kvoten \\(x^2-2x-3\\), rest 0</p></div>",
         "svarsstruktur": "ordnad",
         "svarEtiketter": [
           "kvot",
@@ -92131,7 +92291,7 @@ window.BANKMATO2 = [
       {
         "etikett": "b",
         "fraga": "<p>\\(\\dfrac{2x^3+x^2-13x+6}{x+3}\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nästa term i kvoten är \\(2x^2\\)</p><div class=\"facit-matte\">\\[2x^2(x+3)=2x^3+6x^2\\quad\\Rightarrow\\quad\\text{kvar: }-5x^2-13x+6\\]</div></li><li><p class=\"facit-rubrik\">Nästa term i kvoten är \\(-5x\\)</p><div class=\"facit-matte\">\\[-5x(x+3)=-5x^2-15x\\quad\\Rightarrow\\quad\\text{kvar: }2x+6\\]</div></li><li><p class=\"facit-rubrik\">Nästa term i kvoten är \\(2\\)</p><div class=\"facit-matte\">\\[2(x+3)=2x+6\\quad\\Rightarrow\\quad\\text{kvar: }0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> kvoten \\(2x^2-5x+2\\), rest 0</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första termen i kvoten är \\(2x^2\\)</p><div class=\"facit-matte\">\\[2x^2(x+3)=2x^3+6x^2\\quad\\Rightarrow\\quad\\text{kvar: }-5x^2-13x+6\\]</div></li><li><p class=\"facit-rubrik\">Nästa term i kvoten är \\(-5x\\)</p><div class=\"facit-matte\">\\[-5x(x+3)=-5x^2-15x\\quad\\Rightarrow\\quad\\text{kvar: }2x+6\\]</div></li><li><p class=\"facit-rubrik\">Nästa term i kvoten är \\(2\\)</p><div class=\"facit-matte\">\\[2(x+3)=2x+6\\quad\\Rightarrow\\quad\\text{kvar: }0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> kvoten \\(2x^2-5x+2\\), rest 0</p></div>",
         "svarsstruktur": "ordnad",
         "svarEtiketter": [
           "kvot",
@@ -92425,7 +92585,7 @@ window.BANKMATO2 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Polynomet \\(P\\) ges av \\(P(x)=2x^3-3x+5\\).</p><p>Bestäm resten när \\(P(x)\\) divideras med \\(x-2\\).</p>",
+    "t": "<p>För polynomet \\(P\\) gäller att \\(P(x)=2x^3-3x+5\\).</p><p>Bestäm resten när \\(P(x)\\) divideras med \\(x-2\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Restsatsen: resten vid division med \\(x-a\\) är \\(P(a)\\)</p><div class=\"facit-matte\">\\[P(2)=2\\cdot2^3-3\\cdot2+5=16-6+5=15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15</p></div>",
     "familj": "Restsatsen",
     "geogebra": false,
@@ -92457,7 +92617,7 @@ window.BANKMATO2 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>Polynomet \\(P\\) ges av</p><p>\\[P(x)=x^3+6x^2+5x-12.\\]</p><p>Visa att \\(x=1\\) är ett nollställe och faktorisera därefter \\(P(x)\\) fullständigt.</p>",
+    "t": "<p>För polynomet \\(P\\) gäller att</p><p>\\[P(x)=x^3+6x^2+5x-12.\\]</p><p>Visa att \\(x=1\\) är ett nollställe och faktorisera därefter \\(P(x)\\) fullständigt.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorsatsen: \\(x-a\\) är en faktor när \\(p(a)=0\\)</p><div class=\"facit-matte\">\\[P(1)=1+6+5-12=0\\]</div><p>Alltså är \\(x=1\\) ett nollställe och \\(x-1\\) en faktor.</p></li><li><p class=\"facit-rubrik\">Dividera \\(P(x)\\) med faktorn \\(x-1\\)</p><div class=\"facit-matte\">\\[P(x)=(x-1)(x^2+7x+12)\\]</div></li><li><p class=\"facit-rubrik\">Lös \\(x^2+7x+12=0\\) med pq-formeln</p><div class=\"facit-matte\">\\[x=-\\frac72\\pm\\sqrt{\\frac{49}{4}-12}=-\\frac72\\pm\\frac12\\]</div><div class=\"facit-matte\">\\[x_1=-3\\qquad x_2=-4\\]</div></li><li><p class=\"facit-rubrik\">Varje nollställe \\(r\\) ger faktorn \\(x-r\\)</p><div class=\"facit-matte\">\\[P(x)=(x-1)(x+3)(x+4)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(P(1)=0\\), så \\(x=1\\) är ett nollställe. \\(P(x)=(x-1)(x+3)(x+4)\\).</p></div>",
     "familj": "Faktorsatsen och faktorisering",
     "geogebra": false,
@@ -92822,7 +92982,7 @@ window.BANKMATO2 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Polynomet \\(p\\) ges av \\(p(x)=x^3-2x+1\\). Beräkna \\(p(1)\\).</p>",
+    "t": "<p>För polynomet \\(p\\) gäller att \\(p(x)=x^3-2x+1\\). Beräkna \\(p(1)\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=1\\)</p><div class=\"facit-matte\">\\[p(1)=1^3-2\\cdot1+1=0\\]</div></li><li><p class=\"facit-rubrik\">Faktorsatsen: \\(x=a\\) är ett nollställe precis när \\(x-a\\) är en faktor, det vill säga \\(p(a)=0\\)</p><p>Eftersom \\(p(1)=0\\) är \\(x=1\\) ett nollställe.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0</p></div>",
     "familj": "Faktorsatsen och faktorisering",
     "geogebra": false,
@@ -93190,13 +93350,13 @@ window.BANKMATO2 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Förenkla \\(\\frac{x^2-1}{x-1}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln: \\(a^2-b^2=(a+b)(a-b)\\)</p><div class=\"facit-matte\">\\[\\frac{x^2-1}{x-1}=\\frac{(x+1)(x-1)}{x-1}=x+1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x+1\\)</p></div>",
+    "t": "<p>Förenkla \\(\\frac{x^2-9}{x+3}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln: \\(a^2-b^2=(a+b)(a-b)\\)</p><div class=\"facit-matte\">\\[\\frac{x^2-9}{x+3}=\\frac{(x+3)(x-3)}{x+3}=x-3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x-3\\)</p></div>",
     "familj": "Polynomdivision",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "uttryck",
-    "rättSvar": "x+1",
+    "rättSvar": "x-3",
     "tolerans": null,
     "självrättning": true,
     "formaga": [
@@ -93221,13 +93381,13 @@ window.BANKMATO2 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Utför divisionen \\(\\frac{x^3-8}{x-2}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nästa term i kvoten är \\(x^2\\)</p><div class=\"facit-matte\">\\[x^2(x-2)=x^3-2x^2\\quad\\Rightarrow\\quad\\text{kvar: }2x^2-8\\]</div></li><li><p class=\"facit-rubrik\">Nästa term i kvoten är \\(2x\\)</p><div class=\"facit-matte\">\\[2x(x-2)=2x^2-4x\\quad\\Rightarrow\\quad\\text{kvar: }4x-8\\]</div></li><li><p class=\"facit-rubrik\">Nästa term i kvoten är \\(4\\)</p><div class=\"facit-matte\">\\[4(x-2)=4x-8\\quad\\Rightarrow\\quad\\text{kvar: }0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2+2x+4\\)</p></div>",
+    "t": "<p>Utför divisionen \\(\\frac{x^3+64}{x+4}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första termen i kvoten är \\(x^2\\)</p><div class=\"facit-matte\">\\[x^2(x+4)=x^3+4x^2\\quad\\Rightarrow\\quad\\text{kvar: }-4x^2+64\\]</div></li><li><p class=\"facit-rubrik\">Nästa term i kvoten är \\(-4x\\)</p><div class=\"facit-matte\">\\[-4x(x+4)=-4x^2-16x\\quad\\Rightarrow\\quad\\text{kvar: }16x+64\\]</div></li><li><p class=\"facit-rubrik\">Nästa term i kvoten är \\(16\\)</p><div class=\"facit-matte\">\\[16(x+4)=16x+64\\quad\\Rightarrow\\quad\\text{kvar: }0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2-4x+16\\)</p></div>",
     "familj": "Polynomdivision",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "uttryck",
-    "rättSvar": "x^2+2x+4",
+    "rättSvar": "x^2-4x+16",
     "tolerans": null,
     "självrättning": true,
     "formaga": [
@@ -93235,7 +93395,7 @@ window.BANKMATO2 = [
       "begrepp"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Vilka termer saknas i täljaren? Vad får du om du multiplicerar \\(x-2\\) med din kvot?</p>",
+    "ledtrad": "<p>Vilka termer saknas i täljaren? Vad får du om du multiplicerar \\(x+4\\) med din kvot?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -95027,20 +95187,20 @@ window.BANKMATO2 = [
     "poang": "1/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Hur många lösningar har ekvationen \\(\\sin x=0{,}4\\) i intervallet \\(0^\\circ\\le x\\lt 360^\\circ\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rita \\(y=\\sin x\\) och linjen \\(y=0{,}4\\)</p><p>Under ett varv går sinuskurvan från 0 upp till 1, ned till \\(-1\\) och tillbaka.</p></li><li><p class=\"facit-rubrik\">Linjen skärs en gång på väg upp och en gång på väg ned</p><p>Med räknare: \\(x\\approx23{,}6^\\circ\\) och \\(x\\approx180^\\circ-23{,}6^\\circ=156{,}4^\\circ\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 lösningar</p></div>",
+    "t": "<p>Hur många lösningar har ekvationen \\(\\sin x=1{,}4\\) i intervallet \\(0^\\circ\\le x\\lt 360^\\circ\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rita \\(y=\\sin x\\) och linjen \\(y=1{,}4\\)</p><p>Sinuskurvan ligger hela tiden mellan \\(-1\\) och 1.</p></li><li><p class=\"facit-rubrik\">Linjen ligger ovanför hela kurvan</p><p>Den skär aldrig kurvan, så ingen vinkel har sinusvärdet 1,4.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0 lösningar</p></div>",
     "familj": "Grundläggande trigonometriska ekvationer",
     "formaga": [
       "begrepp"
     ],
     "svarstyp": "numeriskt",
-    "rättSvar": 2,
+    "rättSvar": 0,
     "tolerans": 1e-09,
     "självrättning": true,
     "svarFormat": "numeriskt",
     "spel": true,
     "familjNyckel": "trig_grundekvationer__grundlaggande_trigonometriska_ekvationer",
-    "ledtrad": "<p>Rita linjen \\(y=0{,}4\\) i samma figur som \\(y=\\sin x\\). Hur många skärningspunkter blir det under ett varv?</p>",
+    "ledtrad": "<p>Hur ligger linjen \\(y=1{,}4\\) jämfört med kurvan \\(y=\\sin x\\)? Vilket är det största värde som sinus kan ha?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "omrTidigare": [
@@ -96593,7 +96753,7 @@ window.BANKMATO2 = [
     "poang": "1/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Funktionen \\(f\\) ges av \\(f(x)=\\sin x\\). Bestäm \\(f'(0)\\).</p>",
+    "t": "<p>Bestäm \\(f'(0)\\) då \\(f(x)=\\sin x\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(\\sin x\\): \\(\\cos x\\)</p><div class=\"facit-matte\">\\[f'(x)=\\cos x\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=0\\)</p><div class=\"facit-matte\">\\[f'(0)=\\cos0=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(0)=1\\)</p></div>",
     "familj": "Derivering av trigonometriska funktioner",
     "formaga": [
@@ -97081,7 +97241,7 @@ window.BANKMATO2 = [
     "poang": "1/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Funktionen \\(f\\) ges av \\(f(x)=x\\,e^x\\). Bestäm \\(f'(0)\\).</p>",
+    "t": "<p>Bestäm \\(f'(0)\\) då \\(f(x)=x\\,e^x\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktregeln: \\((uv)'=u'v+uv'\\)</p><div class=\"facit-matte\">\\[f'(x)=1\\cdot e^x+x\\cdot e^x=(x+1)e^x\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=0\\)</p><div class=\"facit-matte\">\\[f'(0)=(0+1)e^0=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(0)=1\\).</p></div>",
     "familj": "Derivering med produktregeln",
     "formaga": [
@@ -97427,7 +97587,7 @@ window.BANKMATO2 = [
     "poang": "1/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Funktionen \\(f\\) ges av \\(f(x)=\\dfrac{x}{x+1}\\). Bestäm \\(f'(0)\\).</p>",
+    "t": "<p>Bestäm \\(f'(0)\\) då \\(f(x)=\\dfrac{x}{x+1}\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvotregeln: \\(\\left(\\frac uv\\right)'=\\frac{u'v-uv'}{v^2}\\)</p><div class=\"facit-matte\">\\[u=x\\qquad u'=1\\]</div><div class=\"facit-matte\">\\[v=x+1\\qquad v'=1\\]</div><div class=\"facit-matte\">\\[f'(x)=\\frac{1\\cdot(x+1)-x\\cdot1}{(x+1)^2}=\\frac{1}{(x+1)^2}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=0\\)</p><div class=\"facit-matte\">\\[f'(0)=\\frac{1}{1^2}=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(0)=1\\)</p></div>",
     "familj": "Derivering med kvotregeln",
     "formaga": [
@@ -97561,15 +97721,15 @@ window.BANKMATO2 = [
     "niva": "C",
     "typ": "derivera med kvotregeln",
     "poang": "2/2/0",
-    "t": "<p>Derivera funktionen med kvotregeln. Förenkla så långt som möjligt.</p><ol type=\"a\"><li>\\(f(x)=\\dfrac{x+1}{x-1}\\)</li><li>\\(f(x)=\\dfrac{x^2}{2x+1}\\)</li><li>\\(f(x)=\\dfrac{x+1}{x^2+1}\\)</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvotregeln \\(\\left(\\frac uv\\right)'=\\frac{u'v-uv'}{v^2}\\)</p><div class=\"facit-matte\">\\[f'(x)=\\frac{1\\cdot(x-1)-(x+1)\\cdot1}{(x-1)^2}\\]</div></li><li><p class=\"facit-rubrik\">Byt tecken i den andra parentesen</p><div class=\"facit-matte\">\\[x-1-x-1=-2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(x)=-\\dfrac{2}{(x-1)^2}\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvotregeln \\(\\left(\\frac uv\\right)'=\\frac{u'v-uv'}{v^2}\\)</p><div class=\"facit-matte\">\\[f'(x)=\\frac{2x(2x+1)-x^2\\cdot2}{(2x+1)^2}\\]</div></li><li><p class=\"facit-rubrik\">Samla termerna i täljaren</p><div class=\"facit-matte\">\\[4x^2+2x-2x^2=2x^2+2x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(x)=\\dfrac{2x^2+2x}{(2x+1)^2}\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvotregeln \\(\\left(\\frac uv\\right)'=\\frac{u'v-uv'}{v^2}\\)</p><div class=\"facit-matte\">\\[f'(x)=\\frac{1\\cdot(x^2+1)-(x+1)\\cdot2x}{(x^2+1)^2}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera in \\(-2x\\) i täljaren</p><div class=\"facit-matte\">\\[x^2+1-2x^2-2x=1-2x-x^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(x)=\\dfrac{1-2x-x^2}{(x^2+1)^2}\\)</p></div></div></div>",
+    "t": "<p>Derivera funktionen med kvotregeln. Förenkla så långt som möjligt.</p><ol type=\"a\"><li>\\(f(x)=\\dfrac{3x+2}{x-4}\\)</li><li>\\(f(x)=\\dfrac{x^2}{2x+1}\\)</li><li>\\(f(x)=\\dfrac{x+1}{x^2+1}\\)</li></ol>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvotregeln \\(\\left(\\frac uv\\right)'=\\frac{u'v-uv'}{v^2}\\)</p><div class=\"facit-matte\">\\[f'(x)=\\frac{3\\cdot(x-4)-(3x+2)\\cdot1}{(x-4)^2}\\]</div></li><li><p class=\"facit-rubrik\">Byt tecken i den andra parentesen</p><div class=\"facit-matte\">\\[3x-12-3x-2=-14\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(x)=-\\dfrac{14}{(x-4)^2}\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvotregeln \\(\\left(\\frac uv\\right)'=\\frac{u'v-uv'}{v^2}\\)</p><div class=\"facit-matte\">\\[f'(x)=\\frac{2x(2x+1)-x^2\\cdot2}{(2x+1)^2}\\]</div></li><li><p class=\"facit-rubrik\">Samla termerna i täljaren</p><div class=\"facit-matte\">\\[4x^2+2x-2x^2=2x^2+2x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(x)=\\dfrac{2x^2+2x}{(2x+1)^2}\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvotregeln \\(\\left(\\frac uv\\right)'=\\frac{u'v-uv'}{v^2}\\)</p><div class=\"facit-matte\">\\[f'(x)=\\frac{1\\cdot(x^2+1)-(x+1)\\cdot2x}{(x^2+1)^2}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera in \\(-2x\\) i täljaren</p><div class=\"facit-matte\">\\[x^2+1-2x^2-2x=1-2x-x^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(x)=\\dfrac{1-2x-x^2}{(x^2+1)^2}\\)</p></div></div></div>",
     "id": "2.586",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Derivering med kvotregeln",
     "svarstyp": "flera_delar",
     "rättSvar": [
-      "-2/(x-1)^2",
+      "-14/(x-4)^2",
       "(2x^2+2x)/(2x+1)^2",
       "(1-2x-x^2)/(x^2+1)^2"
     ],
@@ -97598,9 +97758,9 @@ window.BANKMATO2 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "\\(f(x)=\\dfrac{x+1}{x-1}\\)",
-        "t": "<p>Derivera funktionen med kvotregeln. Förenkla så långt som möjligt.</p><p>\\(f(x)=\\dfrac{x+1}{x-1}\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvotregeln \\(\\left(\\frac uv\\right)'=\\frac{u'v-uv'}{v^2}\\)</p><div class=\"facit-matte\">\\[f'(x)=\\frac{1\\cdot(x-1)-(x+1)\\cdot1}{(x-1)^2}\\]</div></li><li><p class=\"facit-rubrik\">Byt tecken i den andra parentesen</p><div class=\"facit-matte\">\\[x-1-x-1=-2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(x)=-\\dfrac{2}{(x-1)^2}\\)</p></div>",
+        "fraga": "\\(f(x)=\\dfrac{3x+2}{x-4}\\)",
+        "t": "<p>Derivera funktionen med kvotregeln. Förenkla så långt som möjligt.</p><p>\\(f(x)=\\dfrac{3x+2}{x-4}\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvotregeln \\(\\left(\\frac uv\\right)'=\\frac{u'v-uv'}{v^2}\\)</p><div class=\"facit-matte\">\\[f'(x)=\\frac{3\\cdot(x-4)-(3x+2)\\cdot1}{(x-4)^2}\\]</div></li><li><p class=\"facit-rubrik\">Byt tecken i den andra parentesen</p><div class=\"facit-matte\">\\[3x-12-3x-2=-14\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(x)=-\\dfrac{14}{(x-4)^2}\\)</p></div>",
         "ledtrad": "<p>Vad blir derivatan av täljaren och av nämnaren?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -97649,7 +97809,7 @@ window.BANKMATO2 = [
     "poang": "1/0/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>Funktionen \\(f\\) ges av \\(f(x)=2x-3+\\dfrac{5}{x-1}\\). Bestäm den sneda asymptoten.</p>",
+    "t": "<p>Bestäm den sneda asymptoten till \\(f(x)=2x-3+\\dfrac{5}{x-1}\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sned asymptot: bråktermen går mot 0 när \\(|x|\\) är stort</p><div class=\"facit-matte\">\\[\\frac{5}{x-1}\\to0\\]</div><p>Kvar blir \\(2x-3\\), så grafen närmar sig linjen \\(y=2x-3\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=2x-3\\)</p></div>",
     "familj": "Asymptoter med polynomdivision",
     "formaga": [
@@ -97680,7 +97840,7 @@ window.BANKMATO2 = [
     "poang": "1/0/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>Funktionen \\(f\\) ges av \\(f(x)=\\dfrac{x^2+1}{x}\\). Dela varje term i täljaren med \\(x\\) och bestäm sedan den sneda asymptoten.</p>",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=\\dfrac{x^2+1}{x}\\). Dela varje term i täljaren med \\(x\\) och bestäm sedan den sneda asymptoten.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela varje term i täljaren med \\(x\\)</p><div class=\"facit-matte\">\\[f(x)=\\frac{x^2}{x}+\\frac1x=x+\\frac1x\\]</div></li><li><p class=\"facit-rubrik\">Sned asymptot: bråktermen går mot 0 när \\(|x|\\) är stort</p><div class=\"facit-matte\">\\[\\frac1x\\to0\\]</div><p>Grafen närmar sig linjen \\(y=x\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=x\\)</p></div>",
     "familj": "Asymptoter med polynomdivision",
     "formaga": [
@@ -102638,8 +102798,8 @@ window.BANKMATO2 = [
   "niva": "E",
   "poang": "1/0/0",
   "typ": "minsta värde för x + 9/x",
-  "t": "<p>Bestäm det minsta värdet av \\(f(x)=x+\\dfrac9x\\) för \\(x\\gt0\\).</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera och sätt derivatan lika med 0</p><div class=\"facit-matte\">\\[f'(x)=1-\\frac{9}{x^2}=0\\]</div><div class=\"facit-matte\">\\[x^2=9\\]</div><p>Eftersom \\(x\\gt0\\) är \\(x=3\\).</p></li><li><p class=\"facit-rubrik\">Teckentabell för \\(x\\gt0\\)</p><div class=\"facit-matte\">\\[\\begin{array}{c|ccc}x &  & 3 & \\\\ \\hline f'(x) & - & 0 & +\\\\ f(x) & \\searrow & \\text{min} & \\nearrow\\end{array}\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det minsta värdet</p><div class=\"facit-matte\">\\[f(3)=3+\\frac93=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det minsta värdet är 6.</p></div>",
+  "t": "<p>Bestäm det minsta värdet av \\(f(x)=x+\\dfrac{16}x\\) för \\(x\\gt0\\).</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera och sätt derivatan lika med 0</p><div class=\"facit-matte\">\\[f'(x)=1-\\frac{16}{x^2}=0\\]</div><div class=\"facit-matte\">\\[x^2=16\\]</div><p>Eftersom \\(x\\gt0\\) är \\(x=4\\).</p></li><li><p class=\"facit-rubrik\">Teckentabell för \\(x\\gt0\\)</p><div class=\"facit-matte\">\\[\\begin{array}{c|ccc}x &  & 4 & \\\\ \\hline f'(x) & - & 0 & +\\\\ f(x) & \\searrow & \\text{min} & \\nearrow\\end{array}\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det minsta värdet</p><div class=\"facit-matte\">\\[f(4)=4+\\frac{16}4=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det minsta värdet är 8.</p></div>",
   "familj": "Extrempunkter, terrasspunkter och inflexion",
   "formaga": [
     "procedur"
@@ -102652,7 +102812,7 @@ window.BANKMATO2 = [
   "arbetsinsats": 1,
   "ledtrad": "<p>Vad är derivatan där funktionen är som minst? Vilka lösningar tillåter definitionsmängden?</p>",
   "svarstyp": "numeriskt",
-  "rättSvar": 6,
+  "rättSvar": 8,
   "tolerans": 0,
   "svarFormat": "numeriskt"
 },
@@ -103405,7 +103565,7 @@ window.BANKMATO2 = [
     {
       "txt": "A",
       "ratt": true,
-      "kommentar": "Argumentet 120°."
+      "kommentar": "Argumentet multipliceras med 3: \\(3\\cdot40^\\circ=120^\\circ\\)."
     },
     {
       "txt": "B",
@@ -103456,7 +103616,7 @@ window.BANKMATO2 = [
     {
       "txt": "\\(\\cos2v=\\cos^2v-\\sin^2v\\)",
       "ratt": true,
-      "kommentar": "Realdelarna i båda uttrycken."
+      "kommentar": "\\((\\cos v+i\\sin v)^2\\) har realdelen \\(\\cos^2v-\\sin^2v\\), eftersom \\(i^2=-1\\)."
     },
     {
       "txt": "\\(\\cos2v=2\\cos v\\)",
@@ -104251,7 +104411,7 @@ window.BANKMATO2 = [
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>Funktionen \\(f\\) ges av \\(f(x)=(2x+1)^3\\). Bestäm \\(f''(1)\\).</p>",
+    "t": "<p>Bestäm \\(f''(1)\\) då \\(f(x)=(2x+1)^3\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: derivatan av \\(u^n\\) är \\(nu^{n-1}\\cdot u^{\\prime}\\)</p><div class=\"facit-matte\">\\[f'(x)=3(2x+1)^2\\cdot2=6(2x+1)^2\\]</div></li><li><p class=\"facit-rubrik\">Derivera en gång till</p><div class=\"facit-matte\">\\[f''(x)=12(2x+1)\\cdot2=24(2x+1)\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=1\\)</p><div class=\"facit-matte\">\\[f''(1)=24\\cdot3=72\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 72</p></div>",
     "ledtrad": "<p>Vad blir \\(f'(x)\\)? Vilken inre derivata får du när du deriverar en gång till?</p>",
     "rättSvar": 72,
@@ -106769,8 +106929,8 @@ window.BANKMATO2 = [
     ],
     "niva": "C",
     "poang": "1/1/0",
-    "t": "<p>Lös ekvationen \\(\\sin x=\\frac12\\) för alla reella vinklar \\(x\\), angivna i grader.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Exakt värde: \\(\\sin30^\\circ=\\frac12\\)</p><div class=\"facit-matte\">\\[x=30^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Sinus: \\(v\\) och \\(180^\\circ-v\\)</p><div class=\"facit-matte\">\\[x=180^\\circ-30^\\circ=150^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Lägg till hela varv</p><div class=\"facit-matte\">\\[x=30^\\circ+n\\cdot360^\\circ\\quad\\text{eller}\\quad x=150^\\circ+n\\cdot360^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=30^\\circ+n\\cdot360^\\circ\\) eller \\(x=150^\\circ+n\\cdot360^\\circ\\), där \\(n\\) är ett heltal.</p></div>",
+    "t": "<p>Lös ekvationen \\(2\\sin x+\\sqrt3=0\\) för alla reella vinklar \\(x\\), angivna i grader.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Exakt värde: \\(\\sin60^\\circ=\\frac{\\sqrt3}{2}\\)</p><div class=\"facit-matte\">\\[\\sin x=-\\frac{\\sqrt3}{2}\\]</div><p>Sinus är negativ i tredje och fjärde kvadranten.</p></li><li><p class=\"facit-rubrik\">Vinklar med samma avstånd till \\(x\\)-axeln: \\(180^\\circ+v\\) och \\(360^\\circ-v\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x=180^\\circ+60^\\circ=240^\\circ\\\\&x=360^\\circ-60^\\circ=300^\\circ\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Lägg till hela varv</p><div class=\"facit-matte\">\\[x=240^\\circ+n\\cdot360^\\circ\\quad\\text{eller}\\quad x=300^\\circ+n\\cdot360^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=240^\\circ+n\\cdot360^\\circ\\) eller \\(x=300^\\circ+n\\cdot360^\\circ\\), där \\(n\\) är ett heltal.</p></div>",
     "familj": "Trigonometriska ekvationer med generell lösning",
     "geogebra": false,
     "miniräknare": false,
@@ -106782,7 +106942,7 @@ window.BANKMATO2 = [
       "procedur",
       "begrepp"
     ],
-    "ledtrad": "<p>Vilka två vinklar på ett varv har sinusvärdet \\(\\frac12\\)? Hur får du med alla varv?</p>",
+    "ledtrad": "<p>Vad blir \\(\\sin x\\) när det står ensamt? I vilka kvadranter är sinus negativ, och hur får du med alla varv?</p>",
     "traningsniva": 3,
     "arbetsinsats": 3,
     "spel": false,
@@ -106925,7 +107085,8 @@ window.BANKMATO2 = [
     "familjTidigare": [
       "Lösa trigonometriska ekvationer"
     ],
-    "idTidigare": "mato1 4.410"
+    "idTidigare": "mato1 4.410",
+    "svarEnhet": "°"
   },
   {
     "id": "1.703",
@@ -107719,7 +107880,8 @@ window.BANKMATO2 = [
       "Rörelse och hastighet"
     ],
     "familjNyckel": "produktregeln__derivering_med_produktregeln",
-    "idTidigare": "mato1 3.530"
+    "idTidigare": "mato1 3.530",
+    "svarEnhet": "h"
   },
   {
     "id": "3.536",
@@ -107767,13 +107929,13 @@ window.BANKMATO2 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Bestäm</p><p>\\[\\int_0^{\\pi}\\sin x\\,dx.\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\sin x\\): \\(-\\cos x\\)</p><div class=\"facit-matte\">\\[\\int_0^{\\pi}\\sin x\\,dx=\\left[-\\cos x\\right]_0^{\\pi}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[-\\cos\\pi-(-\\cos0)=1-(-1)=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div>",
+    "t": "<p>Bestäm</p><p>\\[\\int_{\\pi/3}^{\\pi}\\sin x\\,dx.\\]</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\sin x\\): \\(-\\cos x\\)</p><div class=\"facit-matte\">\\[\\int_{\\pi/3}^{\\pi}\\sin x\\,dx=\\left[-\\cos x\\right]_{\\pi/3}^{\\pi}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[-\\cos\\pi-\\left(-\\cos\\frac\\pi3\\right)=1+\\frac12=\\frac32\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac32\\).</p></div>",
     "familj": "Bestämda integraler med trigonometriska funktioner",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "numeriskt",
-    "rättSvar": 2,
+    "rättSvar": 1.5,
     "tolerans": 0,
     "självrättning": true,
     "formaga": [
@@ -108140,7 +108302,8 @@ window.BANKMATO2 = [
       "Integraler med digitalt verktyg"
     ],
     "familjNyckel": "integraler_storheter__stracka_som_integral_av_hastighet",
-    "idTidigare": "mato1 3.589"
+    "idTidigare": "mato1 3.589",
+    "svarEnhet": "m"
   },
   {
     "id": "4.630",
@@ -108214,7 +108377,8 @@ window.BANKMATO2 = [
       "Tolka integraler i tillämpningar"
     ],
     "familjNyckel": "integraler_storheter__energi_som_integral_av_effekt",
-    "idTidigare": "mato1 3.548"
+    "idTidigare": "mato1 3.548",
+    "svarEnhet": "kWh"
   },
   {
     "id": "4.632",
@@ -108309,7 +108473,7 @@ window.BANKMATO2 = [
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>Funktionen \\(f\\) ges av \\(f(x)=\\ln(3x-2)\\). Bestäm det \\(x\\)-värde som uppfyller \\(f(f(x))=0\\).</p>",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=\\ln(3x-2)\\). Bestäm det \\(x\\)-värde som uppfyller \\(f(f(x))=0\\).</p>",
     "kgInstruktion": "Svara exakt.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det yttre logaritmargumentet ska vara ett</p><p>Börja med den yttre funktionen. \\(\\ln(3f(x)-2)=0\\) betyder att argumentet är 1.</p><div class=\"facit-matte\">\\[3f(x)-2=1\\Rightarrow f(x)=1\\]</div></li><li><p class=\"facit-rubrik\">Bestäm \\(x\\) ur villkoret \\(f(x)=1\\)</p><p>Lös sedan den inre ekvationen.</p><div class=\"facit-matte\">\\[\\ln(3x-2)=1\\]</div><div class=\"facit-matte\">\\[3x-2=e\\Rightarrow x=\\frac{e+2}{3}\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera båda logaritmargumenten</p><p>Vid detta \\(x\\) är det inre argumentet \\(e\\) och det yttre 1. Båda är positiva.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=\\frac{e+2}{3}\\).</p></div>",
     "ledtrad": "<p>Vilket värde måste \\(f(x)\\) ha för att den yttre funktionen ska ge 0?</p>",
@@ -111972,7 +112136,7 @@ window.BANKMATO2 = [
     "niva": "E",
     "poang": "1/0/0",
     "typ": "båda asymptoterna när funktionen redan är uppdelad",
-    "t": "<p>Funktionen \\(f\\) ges av</p><p>\\[f(x)=3x-2+\\frac{6}{x+4}.\\]</p><p>Bestäm grafens sneda och lodräta asymptot.</p>",
+    "t": "<p>För funktionen \\(f\\) gäller att</p><p>\\[f(x)=3x-2+\\frac{6}{x+4}.\\]</p><p>Bestäm grafens sneda och lodräta asymptot.</p>",
     "kgInstruktion": "Skriv asymptoterna som y = … och x = ….",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sned asymptot: \\(y=kx+m\\) om \\(f(x)-(kx+m)\\to0\\) när \\(x\\to\\pm\\infty\\)</p><p>När \\(x\\) blir mycket stort eller mycket negativt går \\(\\dfrac{6}{x+4}\\) mot 0.</p><div class=\"facit-matte\">\\[y=3x-2\\]</div></li><li><p class=\"facit-rubrik\">Lodrät asymptot där nämnaren är noll</p><div class=\"facit-matte\">\\[x+4=0\\ \\Rightarrow\\ x=-4\\]</div><p>Täljaren är 6 och inte 0 där, så \\(f(x)\\) växer obegränsat nära \\(x=-4\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sned asymptot \\(y=3x-2\\), lodrät asymptot \\(x=-4\\).</p></div>",
     "familj": "Asymptoter med polynomdivision",
@@ -112305,7 +112469,7 @@ window.BANKMATO2 = [
     "niva": "E",
     "poang": "1/0/0",
     "typ": "f′(π/2) för 3 cos x",
-    "t": "<p>Funktionen \\(f\\) ges av \\(f(x)=3\\cos x\\).</p><p>Bestäm \\(f'\\!\\left(\\dfrac\\pi2\\right)\\).</p>",
+    "t": "<p>Bestäm \\(f'\\!\\left(\\dfrac\\pi2\\right)\\) då \\(f(x)=3\\cos x\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av cosinus: \\(D\\,\\cos x=-\\sin x\\)</p><div class=\"facit-matte\">\\[f'(x)=-3\\sin x\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=\\dfrac\\pi2\\)</p><div class=\"facit-matte\">\\[f'\\!\\left(\\frac\\pi2\\right)=-3\\sin\\frac\\pi2=-3\\cdot1=-3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'\\!\\left(\\dfrac\\pi2\\right)=-3\\).</p></div>",
     "familj": "Derivering av trigonometriska funktioner",
     "formaga": [
@@ -112448,7 +112612,7 @@ window.BANKMATO2 = [
     "niva": "E",
     "poang": "1/0/0",
     "typ": "f′(π/6) med inre derivata",
-    "t": "<p>Funktionen \\(f\\) ges av \\(f(x)=\\sin3x+\\cos2x\\).</p><p>Bestäm \\(f'\\!\\left(\\dfrac\\pi6\\right)\\) exakt.</p>",
+    "t": "<p>Bestäm det exakta värdet av \\(f'\\!\\left(\\dfrac\\pi6\\right)\\) då \\(f(x)=\\sin3x+\\cos2x\\).</p>",
     "kgInstruktion": "Svara exakt. Skriv sqrt(3) för √3.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Inre derivata: \\(D\\,\\sin kx=k\\cos kx\\) och \\(D\\,\\cos kx=-k\\sin kx\\)</p><div class=\"facit-matte\">\\[f'(x)=3\\cos3x-2\\sin2x\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=\\dfrac\\pi6\\)</p><div class=\"facit-matte\">\\[f'\\!\\left(\\frac\\pi6\\right)=3\\cos\\frac\\pi2-2\\sin\\frac\\pi3\\]</div></li><li><p class=\"facit-rubrik\">Exakta värden</p><div class=\"facit-matte\">\\[=3\\cdot0-2\\cdot\\frac{\\sqrt3}{2}=-\\sqrt3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'\\!\\left(\\dfrac\\pi6\\right)=-\\sqrt3\\).</p></div>",
     "familj": "Derivering av trigonometriska funktioner",
@@ -112478,7 +112642,7 @@ window.BANKMATO2 = [
     "niva": "E",
     "poang": "1/0/0",
     "typ": "var x + 2 cos x har derivatan noll",
-    "t": "<p>Funktionen \\(f\\) ges av \\(f(x)=x+2\\cos x\\).</p><p>För vilka \\(x\\) i intervallet \\(0\\le x\\le\\pi\\) är \\(f'(x)=0\\)?</p>",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x+2\\cos x\\).</p><p>För vilka \\(x\\) i intervallet \\(0\\le x\\le\\pi\\) är \\(f'(x)=0\\)?</p>",
     "kgInstruktion": "Svara exakt i radianer. Skriv pi för π och en lösning i varje fält.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av cosinus: \\(D\\,\\cos x=-\\sin x\\)</p><div class=\"facit-matte\">\\[f'(x)=1-2\\sin x\\]</div></li><li><p class=\"facit-rubrik\">Lös \\(f'(x)=0\\)</p><div class=\"facit-matte\">\\[1-2\\sin x=0\\ \\Rightarrow\\ \\sin x=\\frac12\\]</div></li><li><p class=\"facit-rubrik\">Båda lösningarna i intervallet</p><p>Enhetscirkeln ger en lösning i första och en i andra kvadranten.</p><div class=\"facit-matte\">\\[x=\\frac\\pi6\\quad\\text{eller}\\quad x=\\pi-\\frac\\pi6=\\frac{5\\pi}6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=\\dfrac\\pi6\\) och \\(x=\\dfrac{5\\pi}6\\).</p></div>",
     "familj": "Derivering av trigonometriska funktioner",
@@ -113004,9 +113168,9 @@ window.BANKMATO2 = [
     "niva": "E",
     "poang": "1/0/0",
     "typ": "i upphöjt till −1",
-    "t": "<p>Förenkla \\(i^{-1}\\).</p>",
+    "t": "<p>Förenkla \\(i^{-3}\\).</p>",
     "kgInstruktion": "Skriv i för den imaginära enheten.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Negativ exponent: \\(a^{-1}=\\frac1a\\)</p><div class=\"facit-matte\">\\[i^{-1}=\\frac1i\\]</div></li><li><p class=\"facit-rubrik\">Förläng med \\(i\\) så att nämnaren blir \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[\\frac1i=\\frac{i}{i\\cdot i}=\\frac{i}{i^2}=\\frac{i}{-1}=-i\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: \\(i\\cdot i^{-1}\\) ska bli 1</p><div class=\"facit-matte\">\\[i\\cdot(-i)=-i^2=-(-1)=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(i^{-1}=-i\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Negativ exponent: \\(a^{-n}=\\frac{1}{a^n}\\)</p><div class=\"facit-matte\">\\[i^{-3}=\\frac{1}{i^3}=\\frac{1}{-i}\\]</div></li><li><p class=\"facit-rubrik\">Förläng med \\(i\\) så att nämnaren blir \\(-i^2=1\\)</p><div class=\"facit-matte\">\\[\\frac{1}{-i}=\\frac{i}{-i\\cdot i}=\\frac{i}{-i^2}=\\frac{i}{1}=i\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: \\(i^3\\cdot i^{-3}\\) ska bli 1</p><div class=\"facit-matte\">\\[i^3\\cdot i=i^4=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(i^{-3}=i\\).</p></div>",
     "familj": "Imaginära tal och potenser av i",
     "formaga": [
       "procedur",
@@ -113018,11 +113182,11 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarstyp": "uttryck",
     "svarFormat": "uttryck",
-    "rättSvar": "-i",
+    "rättSvar": "i",
     "tolerans": null,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Hur skrivs \\(i^{-1}\\) som ett bråk? Vad kan du förlänga med?</p>",
+    "ledtrad": "<p>Hur skrivs \\(i^{-3}\\) som ett bråk? Vad kan du förlänga med?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -113595,7 +113759,7 @@ window.BANKMATO2 = [
     "niva": "E",
     "poang": "1/0/0",
     "typ": "nollställen till en rationell funktion",
-    "t": "<p>Funktionen \\(f\\) ges av</p><p>\\[f(x)=\\frac{x^2-4}{x-1}.\\]</p><p>Bestäm funktionens nollställen.</p>",
+    "t": "<p>För funktionen \\(f\\) gäller att</p><p>\\[f(x)=\\frac{x^2-4}{x-1}.\\]</p><p>Bestäm funktionens nollställen.</p>",
     "kgInstruktion": "Skriv ett nollställe i varje fält.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett bråk är 0 när täljaren är 0 och nämnaren inte är 0</p><div class=\"facit-matte\">\\[x^2-4=0\\ \\Rightarrow\\ x^2=4\\ \\Rightarrow\\ x=\\pm2\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera nämnaren</p><p>Nämnaren \\(x-1\\) är 2 − 1 = 1 och −2 − 1 = −3, alltså inte 0. Båda värdena är nollställen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nollställena är \\(x=-2\\) och \\(x=2\\).</p></div>",
     "familj": "Grafanalys av specialfunktioner",
@@ -118222,8 +118386,8 @@ window.BANKMATO2 = [
     "niva": "E",
     "poang": "1/0/0",
     "typ": "cos²x − sin²x = 0",
-    "t": "<p>Lös ekvationen \\(\\cos^2x-\\sin^2x=0\\) för \\(0^\\circ\\le x&lt;360^\\circ\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dubbla vinkeln för cosinus: \\(\\cos2x=\\cos^2x-\\sin^2x\\)</p><div class=\"facit-matte\">\\[\\cos^2x-\\sin^2x=0\\ \\Leftrightarrow\\ \\cos2x=0\\]</div></li><li><p class=\"facit-rubrik\">Cosinus är noll vid \\(90^\\circ\\) plus halva varv</p><div class=\"facit-matte\">\\[2x=90^\\circ+n\\cdot180^\\circ\\]</div><div class=\"facit-matte\">\\[x=45^\\circ+n\\cdot90^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Välj lösningarna i intervallet</p><div class=\"facit-matte\">\\[x=45^\\circ,\\ 135^\\circ,\\ 225^\\circ,\\ 315^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med \\(x=135^\\circ\\)</p><div class=\"facit-matte\">\\[\\cos^2135^\\circ=\\sin^2135^\\circ=\\frac12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lösningarna är \\(x=45^\\circ\\), \\(135^\\circ\\), \\(225^\\circ\\) och \\(315^\\circ\\).</p></div>",
+    "t": "<p>Lös ekvationen \\(\\cos^2x-\\sin^2x=\\dfrac12\\) för \\(0^\\circ\\le x&lt;360^\\circ\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dubbla vinkeln för cosinus: \\(\\cos2x=\\cos^2x-\\sin^2x\\)</p><div class=\"facit-matte\">\\[\\cos^2x-\\sin^2x=\\frac12\\ \\Leftrightarrow\\ \\cos2x=\\frac12\\]</div></li><li><p class=\"facit-rubrik\">Cosinus är \\(\\tfrac12\\) vid \\(\\pm60^\\circ\\) plus hela varv</p><div class=\"facit-matte\">\\[2x=\\pm60^\\circ+n\\cdot360^\\circ\\]</div><div class=\"facit-matte\">\\[x=\\pm30^\\circ+n\\cdot180^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Välj lösningarna i intervallet</p><div class=\"facit-matte\">\\[x=30^\\circ,\\ 150^\\circ,\\ 210^\\circ,\\ 330^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med \\(x=150^\\circ\\)</p><div class=\"facit-matte\">\\[\\cos^2150^\\circ-\\sin^2150^\\circ=\\frac34-\\frac14=\\frac12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lösningarna är \\(x=30^\\circ\\), \\(150^\\circ\\), \\(210^\\circ\\) och \\(330^\\circ\\).</p></div>",
     "familj": "Trigonometriska ekvationer med identiteter och faktorisering",
     "formaga": [
       "procedur"
@@ -118245,10 +118409,10 @@ window.BANKMATO2 = [
       "grader"
     ],
     "rättSvar": [
-      45,
-      135,
-      225,
-      315
+      30,
+      150,
+      210,
+      330
     ],
     "tolerans": [
       1e-09,

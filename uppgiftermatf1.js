@@ -8988,7 +8988,8 @@ window.BANKMATF1 = [
     ],
     "familjTidigare": [
       "Delbarhet, primtalsfaktorisering och SGD/MGM"
-    ]
+    ],
+    "svarEnhet": "cm"
   },
   {
     "kap": 2,
@@ -9371,7 +9372,8 @@ window.BANKMATF1 = [
     ],
     "familjTidigare": [
       "Delbarhet, primtalsfaktorisering och SGD/MGM"
-    ]
+    ],
+    "svarEnhet": "min"
   },
   {
     "id": "2.216",
@@ -9466,7 +9468,7 @@ window.BANKMATF1 = [
     ],
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
-      "sidlängd (cm)",
+      "sidlängd",
       "antal plattor"
     ],
     "omrTidigare": [
@@ -9474,6 +9476,10 @@ window.BANKMATF1 = [
     ],
     "familjTidigare": [
       "Delbarhet, primtalsfaktorisering och SGD/MGM"
+    ],
+    "svarEnhet": [
+      "cm",
+      null
     ]
   },
   {
@@ -13246,7 +13252,8 @@ window.BANKMATF1 = [
     ],
     "familjTidigare": [
       "Aritmetiska och geometriska talföljder och summor"
-    ]
+    ],
+    "svarEnhet": "kr"
   },
   {
     "kap": 2,
@@ -13436,7 +13443,8 @@ window.BANKMATF1 = [
     ],
     "familjTidigare": [
       "Aritmetiska och geometriska talföljder och summor"
-    ]
+    ],
+    "svarEnhet": "år"
   },
   {
     "kap": 2,
@@ -13781,7 +13789,8 @@ window.BANKMATF1 = [
     ],
     "familjTidigare": [
       "Aritmetiska och geometriska talföljder och summor"
-    ]
+    ],
+    "svarEnhet": "mg"
   },
   {
     "kap": 2,
@@ -13812,7 +13821,8 @@ window.BANKMATF1 = [
     ],
     "familjTidigare": [
       "Aritmetiska och geometriska talföljder och summor"
-    ]
+    ],
+    "svarEnhet": "mg"
   },
   {
     "kap": 2,
@@ -14231,7 +14241,8 @@ window.BANKMATF1 = [
     ],
     "familjTidigare": [
       "Aritmetiska och geometriska talföljder och summor"
-    ]
+    ],
+    "svarEnhet": "kr"
   },
   {
     "kap": 2,
@@ -14260,7 +14271,8 @@ window.BANKMATF1 = [
     ],
     "familjTidigare": [
       "Aritmetiska och geometriska talföljder och summor"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "2.582",
@@ -15749,11 +15761,12 @@ window.BANKMATF1 = [
     ],
     "svarEnhet": [
       "kr",
-      null
+      "år"
     ],
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Olga fick 100 kr av sin farfar när hon fyllde 1 år. Varje födelsedag därefter ökade beloppet med 20 % jämfört med året före.</p>",
-    "spelDelar": [{
+    "spelDelar": [
+      {
         "etikett": "a",
         "fraga": "Hur mycket fick Olga på sin 10-årsdag?",
         "t": "<p>Olga fick 100 kr av sin farfar när hon fyllde 1 år. Varje födelsedag därefter ökade beloppet med 20 % jämfört med året före.</p><p>Hur mycket fick Olga på sin 10-årsdag?</p>",
@@ -15773,7 +15786,8 @@ window.BANKMATF1 = [
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 3
-      }],
+      }
+    ],
     "ledtrad": "<p>Vilken förändringsfaktor hör till ökningen? Vilken sorts talföljd bildar beloppen?</p>",
     "traningsniva": 3
   },
@@ -17804,7 +17818,11 @@ window.BANKMATF1 = [
     "omrTidigare": [
       "rekursiva_talfoljder"
     ],
-    "spelIntro": "<p>Ett konto innehåller från början 10 000 kr. I slutet av varje år läggs först 3 % ränta till och därefter sätts 2 000 kr in. Låt \\(a_n\\) vara saldot efter \\(n\\) år.</p>"
+    "spelIntro": "<p>Ett konto innehåller från början 10 000 kr. I slutet av varje år läggs först 3 % ränta till och därefter sätts 2 000 kr in. Låt \\(a_n\\) vara saldot efter \\(n\\) år.</p>",
+    "svarEnhet": [
+      null,
+      "kr"
+    ]
   },
   {
     "kap": 2,
@@ -18193,7 +18211,11 @@ window.BANKMATF1 = [
     "omrTidigare": [
       "rekursiva_talfoljder"
     ],
-    "spelIntro": "<p>Ett sparkonto innehåller 5000 kr. I slutet av varje år får kontot 4 % ränta och därefter sätts 1200 kr in.</p><p>Låt \\(S_n\\) vara saldot efter \\(n\\) år.</p>"
+    "spelIntro": "<p>Ett sparkonto innehåller 5000 kr. I slutet av varje år får kontot 4 % ränta och därefter sätts 1200 kr in.</p><p>Låt \\(S_n\\) vara saldot efter \\(n\\) år.</p>",
+    "svarEnhet": [
+      null,
+      "kr"
+    ]
   },
   {
     "kap": 2,
@@ -21911,7 +21933,8 @@ window.BANKMATF1 = [
     "traningsniva": 1,
     "omrTidigare": [
       "derivata_tillampningar"
-    ]
+    ],
+    "svarEnhet": "cm²/s"
   },
   {
     "kap": 3,
@@ -22469,7 +22492,8 @@ window.BANKMATF1 = [
     "traningsniva": 1,
     "omrTidigare": [
       "derivata_tillampningar"
-    ]
+    ],
+    "svarEnhet": "cm³/s"
   },
   {
     "kap": 3,
@@ -22525,7 +22549,8 @@ window.BANKMATF1 = [
     "traningsniva": 3,
     "omrTidigare": [
       "derivata_tillampningar"
-    ]
+    ],
+    "svarEnhet": "dm/s"
   },
   {
     "kap": 3,
@@ -26073,7 +26098,8 @@ window.BANKMATF1 = [
     "typ": "beräkna temperatur från Newtonmodell",
     "omrTidigare": [
       "forsta_ordningen"
-    ]
+    ],
+    "svarEnhet": "°C"
   },
   {
     "id": "4.485",
@@ -26251,7 +26277,12 @@ window.BANKMATF1 = [
     "omrTidigare": [
       "forsta_ordningen"
     ],
-    "spelIntro": "<p>Mängden alger i en damm betecknas med \\(A(t)\\) kg, där \\(t\\) är tiden i dygn. Från början finns det 60 kg alger.</p>"
+    "spelIntro": "<p>Mängden alger i en damm betecknas med \\(A(t)\\) kg, där \\(t\\) är tiden i dygn. Från början finns det 60 kg alger.</p>",
+    "svarEnhet": [
+      null,
+      "kg",
+      "kg"
+    ]
   },
   {
     "id": "4.488",
@@ -29673,7 +29704,8 @@ window.BANKMATF1 = [
     "traningsniva": 3,
     "omrTidigare": [
       "modellering_digitalt"
-    ]
+    ],
+    "svarEnhet": "°C"
   },
   {
     "kap": 4,
@@ -29786,7 +29818,8 @@ window.BANKMATF1 = [
     "traningsniva": 2,
     "omrTidigare": [
       "modellering_digitalt"
-    ]
+    ],
+    "svarEnhet": "m/s"
   },
   {
     "kap": 4,
@@ -30403,7 +30436,8 @@ window.BANKMATF1 = [
     "traningsniva": 1,
     "omrTidigare": [
       "modellering_digitalt"
-    ]
+    ],
+    "svarEnhet": "mg"
   },
   {
     "kap": 4,
@@ -45142,7 +45176,7 @@ window.BANKMATF1 = [
     "niva": "C",
     "typ": "SGD och MGM för uttryck",
     "poang": "1/2/0",
-    "t": "<p>Bestäm SGD och MGM för uttrycken. Variablerna är positiva heltal.</p><ol type=\"a\"><li>MGM\\((12x, 18x)\\)</li><li>MGM\\((4a^2, 6ab)\\)</li><li>SGD\\((4a^2, 6ab)\\)</li></ol>",
+    "t": "<p>Bestäm den minsta gemensamma multipeln (MGM) eller den största gemensamma delaren (SGD). Variablerna är positiva heltal.</p><ol type=\"a\"><li>MGM\\((12x, 18x)\\)</li><li>MGM\\((4a^2, 6ab)\\)</li><li>SGD\\((4a^2, 6ab)\\)</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorisera uttrycken</p><div class=\"facit-matte\">\\[12x=2^2\\cdot3\\cdot x\\]</div><div class=\"facit-matte\">\\[18x=2\\cdot3^2\\cdot x\\]</div></li><li><p class=\"facit-rubrik\">MGM: alla faktorer med största exponenten</p><div class=\"facit-matte\">\\[2^2\\cdot3^2\\cdot x=36x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(36x\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorisera uttrycken</p><div class=\"facit-matte\">\\[4a^2=2^2\\cdot a^2\\]</div><div class=\"facit-matte\">\\[6ab=2\\cdot3\\cdot a\\cdot b\\]</div></li><li><p class=\"facit-rubrik\">MGM: alla faktorer med största exponenten</p><div class=\"facit-matte\">\\[2^2\\cdot3\\cdot a^2\\cdot b=12a^2b\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(12a^2b\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorisera uttrycken</p><div class=\"facit-matte\">\\[4a^2=2^2\\cdot a^2\\]</div><div class=\"facit-matte\">\\[6ab=2\\cdot3\\cdot a\\cdot b\\]</div></li><li><p class=\"facit-rubrik\">SGD: gemensamma faktorer med minsta exponenten</p><div class=\"facit-matte\">\\[2\\cdot a=2a\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2a\\).</p></div></div></div>",
     "id": "2.651",
     "miniräknare": false,
@@ -45176,12 +45210,12 @@ window.BANKMATF1 = [
       "c"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Bestäm SGD och MGM för uttrycken. Variablerna är positiva heltal.</p>",
+    "spelIntro": "<p>Bestäm den minsta gemensamma multipeln (MGM) eller den största gemensamma delaren (SGD). Variablerna är positiva heltal.</p>",
     "spelDelar": [
       {
         "etikett": "a",
         "fraga": "MGM\\((12x, 18x)\\)",
-        "t": "<p>Bestäm SGD och MGM för uttrycken. Variablerna är positiva heltal.</p><p>MGM\\((12x, 18x)\\)</p>",
+        "t": "<p>Bestäm den minsta gemensamma multipeln (MGM) eller den största gemensamma delaren (SGD). Variablerna är positiva heltal.</p><p>MGM\\((12x, 18x)\\)</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorisera uttrycken</p><div class=\"facit-matte\">\\[12x=2^2\\cdot3\\cdot x\\]</div><div class=\"facit-matte\">\\[18x=2\\cdot3^2\\cdot x\\]</div></li><li><p class=\"facit-rubrik\">MGM: alla faktorer med största exponenten</p><div class=\"facit-matte\">\\[2^2\\cdot3^2\\cdot x=36x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(36x\\).</p></div>",
         "ledtrad": "<p>Vilken är den minsta gemensamma multipeln av 12 och 18? Hur många faktorer \\(x\\) behövs?</p>",
         "niva": "E",
@@ -45191,7 +45225,7 @@ window.BANKMATF1 = [
       {
         "etikett": "b",
         "fraga": "MGM\\((4a^2, 6ab)\\)",
-        "t": "<p>Bestäm SGD och MGM för uttrycken. Variablerna är positiva heltal.</p><p>MGM\\((4a^2, 6ab)\\)</p>",
+        "t": "<p>Bestäm den minsta gemensamma multipeln (MGM) eller den största gemensamma delaren (SGD). Variablerna är positiva heltal.</p><p>MGM\\((4a^2, 6ab)\\)</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorisera uttrycken</p><div class=\"facit-matte\">\\[4a^2=2^2\\cdot a^2\\]</div><div class=\"facit-matte\">\\[6ab=2\\cdot3\\cdot a\\cdot b\\]</div></li><li><p class=\"facit-rubrik\">MGM: alla faktorer med största exponenten</p><div class=\"facit-matte\">\\[2^2\\cdot3\\cdot a^2\\cdot b=12a^2b\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(12a^2b\\).</p></div>",
         "ledtrad": "<p>Vilken är den högsta exponenten för varje faktor?</p>",
         "niva": "C",
@@ -45201,7 +45235,7 @@ window.BANKMATF1 = [
       {
         "etikett": "c",
         "fraga": "SGD\\((4a^2, 6ab)\\)",
-        "t": "<p>Bestäm SGD och MGM för uttrycken. Variablerna är positiva heltal.</p><p>SGD\\((4a^2, 6ab)\\)</p>",
+        "t": "<p>Bestäm den minsta gemensamma multipeln (MGM) eller den största gemensamma delaren (SGD). Variablerna är positiva heltal.</p><p>SGD\\((4a^2, 6ab)\\)</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorisera uttrycken</p><div class=\"facit-matte\">\\[4a^2=2^2\\cdot a^2\\]</div><div class=\"facit-matte\">\\[6ab=2\\cdot3\\cdot a\\cdot b\\]</div></li><li><p class=\"facit-rubrik\">SGD: gemensamma faktorer med minsta exponenten</p><div class=\"facit-matte\">\\[2\\cdot a=2a\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2a\\).</p></div>",
         "ledtrad": "<p>Vilka faktorer finns säkert i båda uttrycken?</p>",
         "niva": "C",
@@ -45516,7 +45550,8 @@ window.BANKMATF1 = [
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Vad måste gälla för avståndet om det ska stå en stolpe i varje hörn?</p>",
-    "traningsniva": 3
+    "traningsniva": 3,
+    "svarEnhet": "m"
   },
   {
     "kap": 2,
@@ -46261,18 +46296,18 @@ window.BANKMATF1 = [
     "niva": "C",
     "typ": "räkneregler för kongruenser",
     "poang": "3/1/0",
-    "t": "<p>För heltalen \\(a\\) och \\(b\\) gäller \\(a\\equiv2\\pmod 7\\) och \\(b\\equiv3\\pmod 7\\). Bestäm resten vid division med 7.</p><ol type=\"a\"><li>\\(a+b\\)</li><li>\\(ab\\)</li><li>\\(3a+b^2\\)</li><li>\\(a^{10}\\)</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera resterna</p><p>Summan har samma rest som \\(2+3\\) vid division med 7. Eftersom \\(5\\lt7\\) är 5 redan den sökta resten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera resterna</p><p>Produkten \\(ab\\) har samma rest som \\(2\\cdot3=6\\) vid division med 7. Talet 6 är mindre än 7 och är därför den sökta resten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Byt \\(a\\) och \\(b\\) mot resterna</p><div class=\"facit-matte\">\\[3a+b^2\\equiv3\\cdot2+3^2=15\\pmod 7\\]</div></li><li><p class=\"facit-rubrik\">Räkna ut resten av 15</p><div class=\"facit-matte\">\\[15=2\\cdot7+1\\ \\Rightarrow\\ 15\\equiv1\\pmod 7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hitta en potens av 2 som har resten 1</p><div class=\"facit-matte\">\\[2^3=8\\equiv1\\pmod 7\\]</div></li><li><p class=\"facit-rubrik\">Dela upp exponenten: \\(10=3\\cdot3+1\\)</p><div class=\"facit-matte\">\\[2^{10}=\\left(2^3\\right)^3\\cdot2\\equiv1^3\\cdot2=2\\pmod 7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2</p></div></div></div></div>",
+    "t": "<p>För heltalen \\(a\\) och \\(b\\) gäller \\(a\\equiv4\\pmod{11}\\) och \\(b\\equiv6\\pmod{11}\\). Bestäm resten vid division med 11.</p><ol type=\"a\"><li>\\(a+b\\)</li><li>\\(ab\\)</li><li>\\(3a+b^2\\)</li><li>\\(a^{12}\\)</li></ol>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera resterna</p><p>Summan har samma rest som \\(4+6\\) vid division med 11. Eftersom \\(10\\lt11\\) är 10 redan den sökta resten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera resterna</p><p>Produkten \\(ab\\) har samma rest som \\(4\\cdot6=24\\) vid division med 11. Eftersom \\(24=2\\cdot11+2\\) är resten 2.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Byt \\(a\\) och \\(b\\) mot resterna</p><div class=\"facit-matte\">\\[3a+b^2\\equiv3\\cdot4+6^2=48\\pmod{11}\\]</div></li><li><p class=\"facit-rubrik\">Räkna ut resten av 48</p><div class=\"facit-matte\">\\[48=4\\cdot11+4\\ \\Rightarrow\\ 48\\equiv4\\pmod{11}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hitta en potens av 4 som har resten 1</p><div class=\"facit-matte\">\\[4^5=1\\,024=93\\cdot11+1\\equiv1\\pmod{11}\\]</div></li><li><p class=\"facit-rubrik\">Dela upp exponenten: \\(12=2\\cdot5+2\\)</p><div class=\"facit-matte\">\\[4^{12}=\\left(4^5\\right)^2\\cdot4^2\\equiv1^2\\cdot16\\equiv5\\pmod{11}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5</p></div></div></div></div>",
     "id": "2.682",
     "miniräknare": false,
     "geogebra": false,
     "familj": "Räkna med modularitet och kongruenser",
     "svarstyp": "flera_delar",
     "rättSvar": [
-      5,
-      6,
-      1,
-      2
+      10,
+      2,
+      4,
+      5
     ],
     "tolerans": [
       0,
@@ -46298,13 +46333,13 @@ window.BANKMATF1 = [
       "d"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>För heltalen \\(a\\) och \\(b\\) gäller \\(a\\equiv2\\pmod 7\\) och \\(b\\equiv3\\pmod 7\\). Bestäm resten vid division med 7.</p>",
+    "spelIntro": "<p>För heltalen \\(a\\) och \\(b\\) gäller \\(a\\equiv4\\pmod{11}\\) och \\(b\\equiv6\\pmod{11}\\). Bestäm resten vid division med 11.</p>",
     "spelDelar": [
       {
         "etikett": "a",
         "fraga": "\\(a+b\\)",
-        "t": "<p>För heltalen \\(a\\) och \\(b\\) gäller \\(a\\equiv2\\pmod 7\\) och \\(b\\equiv3\\pmod 7\\). Bestäm resten vid division med 7.</p><p>\\(a+b\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera resterna</p><p>Summan har samma rest som \\(2+3\\) vid division med 7. Eftersom \\(5\\lt7\\) är 5 redan den sökta resten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5.</p></div>",
+        "t": "<p>För heltalen \\(a\\) och \\(b\\) gäller \\(a\\equiv4\\pmod{11}\\) och \\(b\\equiv6\\pmod{11}\\). Bestäm resten vid division med 11.</p><p>\\(a+b\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera resterna</p><p>Summan har samma rest som \\(4+6\\) vid division med 11. Eftersom \\(10\\lt11\\) är 10 redan den sökta resten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10.</p></div>",
         "ledtrad": "<p>Vad blir summan av resterna?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -46313,9 +46348,9 @@ window.BANKMATF1 = [
       {
         "etikett": "b",
         "fraga": "\\(ab\\)",
-        "t": "<p>För heltalen \\(a\\) och \\(b\\) gäller \\(a\\equiv2\\pmod 7\\) och \\(b\\equiv3\\pmod 7\\). Bestäm resten vid division med 7.</p><p>\\(ab\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera resterna</p><p>Produkten \\(ab\\) har samma rest som \\(2\\cdot3=6\\) vid division med 7. Talet 6 är mindre än 7 och är därför den sökta resten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6.</p></div>",
-        "ledtrad": "<p>Vad blir produkten av resterna? Är den mindre än 7?</p>",
+        "t": "<p>För heltalen \\(a\\) och \\(b\\) gäller \\(a\\equiv4\\pmod{11}\\) och \\(b\\equiv6\\pmod{11}\\). Bestäm resten vid division med 11.</p><p>\\(ab\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera resterna</p><p>Produkten \\(ab\\) har samma rest som \\(4\\cdot6=24\\) vid division med 11. Eftersom \\(24=2\\cdot11+2\\) är resten 2.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div>",
+        "ledtrad": "<p>Vad blir produkten av resterna? Är den mindre än 11?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1
@@ -46323,8 +46358,8 @@ window.BANKMATF1 = [
       {
         "etikett": "c",
         "fraga": "\\(3a+b^2\\)",
-        "t": "<p>För heltalen \\(a\\) och \\(b\\) gäller \\(a\\equiv2\\pmod 7\\) och \\(b\\equiv3\\pmod 7\\). Bestäm resten vid division med 7.</p><p>\\(3a+b^2\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Byt \\(a\\) och \\(b\\) mot resterna</p><div class=\"facit-matte\">\\[3a+b^2\\equiv3\\cdot2+3^2=15\\pmod 7\\]</div></li><li><p class=\"facit-rubrik\">Räkna ut resten av 15</p><div class=\"facit-matte\">\\[15=2\\cdot7+1\\ \\Rightarrow\\ 15\\equiv1\\pmod 7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1</p></div>",
+        "t": "<p>För heltalen \\(a\\) och \\(b\\) gäller \\(a\\equiv4\\pmod{11}\\) och \\(b\\equiv6\\pmod{11}\\). Bestäm resten vid division med 11.</p><p>\\(3a+b^2\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Byt \\(a\\) och \\(b\\) mot resterna</p><div class=\"facit-matte\">\\[3a+b^2\\equiv3\\cdot4+6^2=48\\pmod{11}\\]</div></li><li><p class=\"facit-rubrik\">Räkna ut resten av 48</p><div class=\"facit-matte\">\\[48=4\\cdot11+4\\ \\Rightarrow\\ 48\\equiv4\\pmod{11}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4</p></div>",
         "ledtrad": "<p>Vad blir uttrycket när \\(a\\) och \\(b\\) byts mot sina rester?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -46332,10 +46367,10 @@ window.BANKMATF1 = [
       },
       {
         "etikett": "d",
-        "fraga": "\\(a^{10}\\)",
-        "t": "<p>För heltalen \\(a\\) och \\(b\\) gäller \\(a\\equiv2\\pmod 7\\) och \\(b\\equiv3\\pmod 7\\). Bestäm resten vid division med 7.</p><p>\\(a^{10}\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hitta en potens av 2 som har resten 1</p><div class=\"facit-matte\">\\[2^3=8\\equiv1\\pmod 7\\]</div></li><li><p class=\"facit-rubrik\">Dela upp exponenten: \\(10=3\\cdot3+1\\)</p><div class=\"facit-matte\">\\[2^{10}=\\left(2^3\\right)^3\\cdot2\\equiv1^3\\cdot2=2\\pmod 7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2</p></div>",
-        "ledtrad": "<p>Vilken potens av 2 ger resten 1 vid division med 7?</p>",
+        "fraga": "\\(a^{12}\\)",
+        "t": "<p>För heltalen \\(a\\) och \\(b\\) gäller \\(a\\equiv4\\pmod{11}\\) och \\(b\\equiv6\\pmod{11}\\). Bestäm resten vid division med 11.</p><p>\\(a^{12}\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hitta en potens av 4 som har resten 1</p><div class=\"facit-matte\">\\[4^5=1\\,024=93\\cdot11+1\\equiv1\\pmod{11}\\]</div></li><li><p class=\"facit-rubrik\">Dela upp exponenten: \\(12=2\\cdot5+2\\)</p><div class=\"facit-matte\">\\[4^{12}=\\left(4^5\\right)^2\\cdot4^2\\equiv1^2\\cdot16\\equiv5\\pmod{11}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5</p></div>",
+        "ledtrad": "<p>Vilken potens av 4 ger resten 1 vid division med 11?</p>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 3
@@ -50303,7 +50338,8 @@ window.BANKMATF1 = [
     ],
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>En bakterieodling har från början 500 bakterier och kan som mest rymma 10 000. Tillväxten är logistisk med \\(k=0{,}085\\ \\text{h}^{-1}\\).</p>",
-    "spelDelar": [{
+    "spelDelar": [
+      {
         "etikett": "a",
         "fraga": "Hur många bakterier finns efter 50 timmar?",
         "t": "<p>En bakterieodling har från början 500 bakterier och kan som mest rymma 10 000. Tillväxten är logistisk med \\(k=0{,}085\\ \\text{h}^{-1}\\).</p><p>Hur många bakterier finns efter 50 timmar?</p>",
@@ -50335,9 +50371,15 @@ window.BANKMATF1 = [
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 3
-      }],
+      }
+    ],
     "ledtrad": "<p>Vilken lösning har den logistiska ekvationen? Hur bestämmer startvärdet konstanten?</p>",
-    "traningsniva": 3
+    "traningsniva": 3,
+    "svarEnhet": [
+      null,
+      "h",
+      null
+    ]
   },
   {
     "kap": 4,
@@ -50723,7 +50765,12 @@ window.BANKMATF1 = [
       }
     ],
     "ledtrad": "<p>Vilken lösning har den logistiska ekvationen? Hur bestämmer startvärdet konstanten?</p>",
-    "traningsniva": 3
+    "traningsniva": 3,
+    "svarEnhet": [
+      null,
+      null,
+      "veckor"
+    ]
   },
   {
     "kap": 4,
@@ -53013,7 +53060,7 @@ window.BANKMATF1 = [
   "poang": "2/0/0",
   "traningsniva": 2,
   "typ": "Funktionen är \\(f(x)=\\ln(1+x^2)\\)",
-  "t": "<p>Funktionen \\(f\\) ges av \\(f(x)=\\ln(1+x^2)\\). Bestäm tangentens lutning vid \\(x=1\\).</p>",
+  "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=\\ln(1+x^2)\\). Bestäm tangentens lutning vid \\(x=1\\).</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera den yttre och inre funktionen</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=\\frac1{1+x^2}\\cdot2x\\]</div><div class=\"facit-matte\">\\[=\\frac{2x}{1+x^2}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in tangentpunktens \\(x\\)-värde</p><div class=\"facit-matte\">\\[f^{\\prime}(1)=\\frac{2\\cdot1}{1+1^2}=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tangentens lutning är \\(1\\).</p></div>",
   "ledtrad": "<p>Logaritmens argument är en funktion av \\(x\\). Vilken extra faktor ger kedjeregeln?</p>",
   "formaga": [
@@ -53038,7 +53085,7 @@ window.BANKMATF1 = [
   "poang": "2/0/0",
   "traningsniva": 2,
   "typ": "Funktionen är \\(f(x)=x^3-3x^2\\)",
-  "t": "<p>Funktionen \\(f\\) ges av \\(f(x)=x^3-3x^2\\). Bestäm \\(f^{\\prime\\prime}(2)\\).</p>",
+  "t": "<p>Bestäm \\(f^{\\prime\\prime}(2)\\) då \\(f(x)=x^3-3x^2\\).</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera två gånger</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=3x^2-6x\\]</div><div class=\"facit-matte\">\\[f^{\\prime\\prime}(x)=6x-6\\]</div></li><li><p class=\"facit-rubrik\">Beräkna andraderivatans värde</p><div class=\"facit-matte\">\\[f^{\\prime\\prime}(2)=6\\cdot2-6=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime\\prime}(2)=6\\).</p></div>",
   "ledtrad": "<p>Vad är \\(f'(x)\\)? Vad får du när du deriverar en gång till?</p>",
   "formaga": [
@@ -53122,7 +53169,7 @@ window.BANKMATF1 = [
   "poang": "2/0/0",
   "traningsniva": 2,
   "typ": "Funktionen är \\(f(x)=x^3-3x^2\\)",
-  "t": "<p>Funktionen \\(f\\) ges av \\(f(x)=x^3-3x^2\\). Bestäm \\(x\\)-koordinaten för den lokala maximipunkten.</p>",
+  "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^3-3x^2\\). Bestäm \\(x\\)-koordinaten för den lokala maximipunkten.</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm de stationära punkternas \\(x\\)-värden</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=3x^2-6x=3x(x-2)\\]</div><div class=\"facit-matte\">\\[3x(x-2)=0\\]</div><div class=\"facit-matte\">\\[x=0\\quad\\text{eller}\\quad x=2\\]</div></li><li><p class=\"facit-rubrik\">Undersök andraderivatans tecken</p><div class=\"facit-matte\">\\[f^{\\prime\\prime}(x)=6x-6\\]</div><div class=\"facit-matte\">\\[f^{\\prime\\prime}(0)=-6\\lt0\\]</div><p>Det ger ett lokalt maximum vid \\(x=0\\). Vid \\(x=2\\) är andraderivatan 6 &gt; 0, vilket i stället ger ett lokalt minimum.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den lokala maximipunktens \\(x\\)-koordinat är \\(0\\).</p></div>",
   "ledtrad": "<p>Var är derivatan noll? Hur avgör du vilken av punkterna som är ett maximum?</p>",
   "formaga": [
@@ -53147,7 +53194,7 @@ window.BANKMATF1 = [
   "poang": "2/0/0",
   "traningsniva": 2,
   "typ": "Funktionen är \\(f(x)=x^2+ax\\)",
-  "t": "<p>Funktionen \\(f\\) ges av \\(f(x)=x^2+ax\\). Tangenten vid \\(x=2\\) har lutningen 1. Bestäm \\(a\\).</p>",
+  "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^2+ax\\). Tangenten vid \\(x=2\\) har lutningen 1. Bestäm \\(a\\).</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera med \\(a\\) som konstant</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=2x+a\\]</div></li><li><p class=\"facit-rubrik\">Använd tangentens givna lutning</p><div class=\"facit-matte\">\\[f^{\\prime}(2)=1\\quad\\Rightarrow\\quad4+a=1\\]</div><div class=\"facit-matte\">\\[a=1-4=-3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=-3\\).</p></div>",
   "ledtrad": "<p>Behandla \\(a\\) som en konstant när du deriverar. Vad ska derivatans värde vara vid \\(x=2\\)?</p>",
   "formaga": [
@@ -54470,7 +54517,7 @@ window.BANKMATF1 = [
   "niva": "E",
   "poang": "1/0/0",
   "typ": "kedjeregeln i en punkt",
-  "t": "<p>Funktionen \\(f\\) ges av \\(f(x)=(2x+1)^3\\). Bestäm \\(f^{\\prime}(1)\\).</p>",
+  "t": "<p>Bestäm \\(f^{\\prime}(1)\\) då \\(f(x)=(2x+1)^3\\).</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd kedjeregeln</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=3(2x+1)^2\\cdot2\\]</div><div class=\"facit-matte\">\\[=6(2x+1)^2\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=1\\) efter deriveringen</p><div class=\"facit-matte\">\\[f^{\\prime}(1)=6(2\\cdot1+1)^2\\]</div><div class=\"facit-matte\">\\[=6\\cdot9=54\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(1)=54\\).</p></div>",
   "familj": "Deriveringsregler med grafer och tabeller",
   "formaga": [
@@ -54495,7 +54542,7 @@ window.BANKMATF1 = [
   "niva": "E",
   "poang": "1/0/0",
   "typ": "produktregeln i en punkt",
-  "t": "<p>Funktionen \\(f\\) ges av \\(f(x)=x^2e^{x}\\). Bestäm \\(f^{\\prime}(1)\\).</p>",
+  "t": "<p>Bestäm \\(f^{\\prime}(1)\\) då \\(f(x)=x^2e^{x}\\).</p>",
   "kgInstruktion": "Svara exakt eller med två decimaler.",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd produktregeln</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=2xe^x+x^2e^x\\]</div><div class=\"facit-matte\">\\[=(2x+x^2)e^x\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=1\\) och behåll exakt värde</p><div class=\"facit-matte\">\\[f^{\\prime}(1)=(2+1)e=3e\\]</div></li><li><p class=\"facit-rubrik\">Avrunda om du väljer decimalsvar</p><div class=\"facit-matte\">\\[3e=8{,}154845485\\ldots\\approx8{,}15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3e\\), eller \\(8{,}15\\) med två decimaler.</p></div>",
   "familj": "Deriveringsregler med grafer och tabeller",
@@ -54521,7 +54568,7 @@ window.BANKMATF1 = [
   "niva": "E",
   "poang": "1/0/0",
   "typ": "kvotregeln i en punkt",
-  "t": "<p>Funktionen \\(f\\) ges av \\(f(x)=\\dfrac{x}{x^2+1}\\). Bestäm \\(f^{\\prime}(0)\\).</p>",
+  "t": "<p>Bestäm \\(f^{\\prime}(0)\\) då \\(f(x)=\\dfrac{x}{x^2+1}\\).</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera täljare och nämnare</p><p>Täljaren \\(x\\) har derivatan 1. Nämnaren \\(x^2+1\\) har derivatan \\(2x\\).</p></li><li><p class=\"facit-rubrik\">Använd kvotregeln</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=\\frac{1\\cdot(x^2+1)-x\\cdot2x}{(x^2+1)^2}\\]</div><div class=\"facit-matte\">\\[=\\frac{1-x^2}{(x^2+1)^2}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=0\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(0)=\\frac{1-0^2}{(0^2+1)^2}=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(0)=1\\).</p></div>",
   "familj": "Deriveringsregler med grafer och tabeller",
   "formaga": [
@@ -57193,7 +57240,7 @@ window.BANKMATF1 = [
     {
       "txt": "\\(y'=ky\\)",
       "ratt": false,
-      "kommentar": "Obegränsad exponentiell tillväxt."
+      "kommentar": "Det ger exponentiell tillväxt utan någon övre gräns."
     },
     {
       "txt": "\\(y'=k(K-y)\\)",
@@ -57208,7 +57255,7 @@ window.BANKMATF1 = [
     {
       "txt": "\\(y'=ky+K\\)",
       "ratt": false,
-      "kommentar": "Ger obegränsad tillväxt."
+      "kommentar": "Här växer \\(y\\) allt snabbare. Ingen term bromsar tillväxten nära \\(K\\)."
     }
   ]
 },

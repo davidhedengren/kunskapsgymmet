@@ -5426,17 +5426,17 @@ window.BANKMATO1 = [
     ],
     "niva": "C",
     "poang": "1/2/0",
-    "t": "<p>Lös ekvationen. Sätt till exempel \\(u=x^2\\).</p><p>\\[x^{4} - 13 x^{2} + 36=0.\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Med \\(u=x^2\\) blir \\(x^4=u^2\\)</p><div class=\"facit-matte\">\\[u^2-13u+36=0\\]</div></li><li><p class=\"facit-rubrik\">Två tal med produkten 36 och summan \\(-13\\): \\(-4\\) och \\(-9\\)</p><div class=\"facit-matte\">\\[(u-4)(u-9)=0\\quad\\Rightarrow\\quad u=4\\ \\text{eller}\\ u=9\\]</div></li><li><p class=\"facit-rubrik\">Tillbaka till \\(x\\): varje positivt \\(u\\) ger två \\(x\\)</p><div class=\"facit-matte\">\\[x^2=4\\Rightarrow x=\\pm2,\\qquad x^2=9\\Rightarrow x=\\pm3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-3,\\ -2,\\ 2,\\ 3\\)</p></div>",
+    "t": "<p>Lös ekvationen. Sätt till exempel \\(u=x^2\\).</p><p>\\[x^{4} - 26 x^{2} + 25=0.\\]</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Med \\(u=x^2\\) blir \\(x^4=u^2\\)</p><div class=\"facit-matte\">\\[u^2-26u+25=0\\]</div></li><li><p class=\"facit-rubrik\">Två tal med produkten 25 och summan \\(-26\\): \\(-1\\) och \\(-25\\)</p><div class=\"facit-matte\">\\[(u-1)(u-25)=0\\quad\\Rightarrow\\quad u=1\\ \\text{eller}\\ u=25\\]</div></li><li><p class=\"facit-rubrik\">Tillbaka till \\(x\\): varje positivt \\(u\\) ger två \\(x\\)</p><div class=\"facit-matte\">\\[x^2=1\\Rightarrow x=\\pm1,\\qquad x^2=25\\Rightarrow x=\\pm5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-5,\\ -1,\\ 1,\\ 5\\)</p></div>",
     "familj": "Lösa polynomekvationer",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "uttryck",
     "rättSvar": [
-      -3,
-      -2,
-      2,
-      3
+      -5,
+      -1,
+      1,
+      5
     ],
     "tolerans": null,
     "självrättning": true,
@@ -12132,7 +12132,8 @@ window.BANKMATO1 = [
     "spel": true,
     "omrTidigare": [
       "rationella_uttryck"
-    ]
+    ],
+    "svarEnhet": "h"
   },
   {
     "id": "1.416",
@@ -12682,7 +12683,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Gränsvärde i kostnadsmodell"
-    ]
+    ],
+    "svarEnhet": "kr"
   },
   {
     "id": "1.433",
@@ -13218,7 +13220,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna och tolka förändringskvot"
-    ]
+    ],
+    "svarEnhet": "cm/vecka"
   },
   {
     "id": "2.02",
@@ -14671,7 +14674,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^{4} - 2 x^{2}\\).</p><p>Beräkna \\(f^{\\prime}(-1)\\).</p>",
+    "t": "<p>Beräkna \\(f^{\\prime}(-1)\\) då \\(f(x)=x^{4} - 2 x^{2}\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera term för term</p><div class=\"facit-matte\">\\[f'(x)=4x^3-4x\\]</div></li><li><p class=\"facit-rubrik\">Värdet i \\(x=-1\\)</p><div class=\"facit-matte\">\\[f'(-1)=4\\cdot(-1)-4\\cdot(-1)=-4+4=0\\]</div><p>Tangenten är horisontell där.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0</p></div>",
     "familj": "Beräkna derivatans värde",
     "geogebra": false,
@@ -16556,7 +16559,8 @@ window.BANKMATO1 = [
     "spel": true,
     "omrTidigare": [
       "exponential_ln_derivata"
-    ]
+    ],
+    "svarEnhet": "år"
   },
   {
     "id": "2.77",
@@ -17663,7 +17667,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^3-3x\\).</p><p>Bestäm \\(f'(2)\\).</p>",
+    "t": "<p>Bestäm \\(f'(2)\\) då \\(f(x)=x^3-3x\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Potensregeln: \\((ax^n)'=anx^{n-1}\\)</p><div class=\"facit-matte\">\\[f'(x)=3x^2-3\\]</div></li><li><p class=\"facit-rubrik\">Vid \\(x=2\\)</p><div class=\"facit-matte\">\\[f'(2)=12-3=9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9</p></div>",
     "familj": "Beräkna derivatans värde",
     "geogebra": false,
@@ -19016,7 +19020,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Derivata som momentan förändringshastighet"
-    ]
+    ],
+    "svarEnhet": "m/s"
   },
   {
     "id": "2.132",
@@ -19194,7 +19199,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^{2} \\left(x^{2} - 4\\right)\\).</p><p>Beräkna \\(f^{\\prime}(1)\\).</p>",
+    "t": "<p>Beräkna \\(f^{\\prime}(1)\\) då \\(f(x)=x^{2} \\left(x^{2} - 4\\right)\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv som summa</p><div class=\"facit-matte\">\\[f(x)=x^4-4x^2\\]</div></li><li><p class=\"facit-rubrik\">Potensregeln på båda termerna</p><div class=\"facit-matte\">\\[f'(x)=4x^3-8x\\]</div></li><li><p class=\"facit-rubrik\">Vid \\(x=1\\)</p><div class=\"facit-matte\">\\[f'(1)=4-8=-4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-4\\)</p></div>",
     "familj": "Beräkna derivatans värde",
     "geogebra": false,
@@ -19246,7 +19251,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Derivata i rörelseproblem"
-    ]
+    ],
+    "svarEnhet": "m/s"
   },
   {
     "id": "2.139",
@@ -19691,7 +19697,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x \\left(x^{2} + 6\\right)\\).</p><p>Beräkna \\(f^{\\prime}(0)\\).</p>",
+    "t": "<p>Beräkna \\(f^{\\prime}(0)\\) då \\(f(x)=x \\left(x^{2} + 6\\right)\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv som summa</p><div class=\"facit-matte\">\\[f(x)=x^3+6x\\]</div></li><li><p class=\"facit-rubrik\">Derivatan och värdet i 0</p><div class=\"facit-matte\">\\[f'(x)=3x^2+6\\quad\\Rightarrow\\quad f'(0)=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6</p></div>",
     "familj": "Beräkna derivatans värde",
     "geogebra": false,
@@ -20189,7 +20195,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=\\frac{1}{x}\\).</p><p>Beräkna \\(f^{\\prime}(2)\\).</p>",
+    "t": "<p>Beräkna \\(f^{\\prime}(2)\\) då \\(f(x)=\\frac{1}{x}\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(\\tfrac1x=x^{-1}\\)</p><div class=\"facit-matte\">\\[f'(x)=-x^{-2}=-\\frac1{x^2}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=2\\)</p><div class=\"facit-matte\">\\[f'(2)=-\\frac14\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-\\tfrac14\\)</p></div>",
     "familj": "Beräkna derivatans värde",
     "geogebra": false,
@@ -20766,7 +20772,7 @@ window.BANKMATO1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^{5/2}-5x^{1/2}\\).</p><p>Beräkna \\(f^{\\prime}(4)\\).</p>",
+    "t": "<p>Beräkna \\(f^{\\prime}(4)\\) då \\(f(x)=x^{5/2}-5x^{1/2}\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Potensregeln: \\(x^n\\) har derivatan \\(nx^{n-1}\\)</p><div class=\"facit-matte\">\\[f'(x)=\\frac52x^{3/2}-\\frac52x^{-1/2}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=4\\)</p><div class=\"facit-matte\">\\[4^{3/2}=\\left(\\sqrt4\\right)^3=8\\]</div><div class=\"facit-matte\">\\[4^{-1/2}=\\frac{1}{\\sqrt4}=\\frac12\\]</div><div class=\"facit-matte\">\\[f'(4)=\\frac52\\cdot8-\\frac52\\cdot\\frac12=20-\\frac54=\\frac{75}{4}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(4)=\\frac{75}{4}=18{,}75\\).</p></div>",
     "familj": "Beräkna derivatans värde",
     "geogebra": false,
@@ -22895,7 +22901,8 @@ window.BANKMATO1 = [
     "spel": true,
     "omrTidigare": [
       "exponential_ln_derivata"
-    ]
+    ],
+    "svarEnhet": "år"
   },
   {
     "id": "2.241",
@@ -25444,15 +25451,15 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^3-3x\\).</p><ol type=\"a\"><li>Bestäm \\(f'(2)\\).</li><li>Bestäm tangentens ekvation vid \\(x=2\\). Skriv ekvationen som \\(y=\\ldots\\).</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Potensregeln på båda termerna</p><div class=\"facit-matte\">\\[f'(x)=3x^2-3\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=2\\)</p><div class=\"facit-matte\">\\[f'(2)=3\\cdot4-3=9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Punkt–riktningsformen: \\(y-y_1=k(x-x_1)\\)</p><p>Punkten är \\((2,2)\\) och lutningen är 9.</p><div class=\"facit-matte\">\\[y-2=9(x-2)\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(y\\)</p><div class=\"facit-matte\">\\[y=9x-18+2=9x-16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=9x-16\\)</p></div></div></div></div>",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^3-5x\\).</p><ol type=\"a\"><li>Bestäm \\(f'(2)\\).</li><li>Bestäm tangentens ekvation vid \\(x=2\\). Skriv ekvationen som \\(y=\\ldots\\).</li></ol>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Potensregeln på båda termerna</p><div class=\"facit-matte\">\\[f'(x)=3x^2-5\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=2\\)</p><div class=\"facit-matte\">\\[f'(2)=3\\cdot4-5=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Punkt–riktningsformen: \\(y-y_1=k(x-x_1)\\)</p><p>Punkten är \\((2,-2)\\) och lutningen är 7.</p><div class=\"facit-matte\">\\[y+2=7(x-2)\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(y\\)</p><div class=\"facit-matte\">\\[y=7x-14-2=7x-16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=7x-16\\)</p></div></div></div></div>",
     "familj": "Numerisk derivering och tangenter med digitalt verktyg",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "flera_delar",
     "rättSvar": [
-      9,
-      "y=9x-16"
+      7,
+      "y=7x-16"
     ],
     "tolerans": [
       0,
@@ -25488,15 +25495,15 @@ window.BANKMATO1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>Bestäm \\(f'(2)\\) då \\(f(x)=x^3-3x\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Potensregeln på båda termerna</p><div class=\"facit-matte\">\\[f'(x)=3x^2-3\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=2\\)</p><div class=\"facit-matte\">\\[f'(2)=3\\cdot4-3=9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9</p></div>",
+        "t": "<p>Bestäm \\(f'(2)\\) då \\(f(x)=x^3-5x\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Potensregeln på båda termerna</p><div class=\"facit-matte\">\\[f'(x)=3x^2-5\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=2\\)</p><div class=\"facit-matte\">\\[f'(2)=3\\cdot4-5=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7</p></div>",
         "ledtrad": "<p>Vad är derivatan av varje term? Vad blir den när \\(x=2\\)?</p>",
         "traningsniva": 2
       },
       {
         "etikett": "b",
-        "t": "<p>En tangent går genom punkten \\((2,2)\\) och har lutningen 9. Bestäm tangentens ekvation. Skriv \\(y=\\ldots\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Punkt–riktningsformen: \\(y-y_1=k(x-x_1)\\)</p><p>Punkten är \\((2,2)\\) och lutningen är 9.</p><div class=\"facit-matte\">\\[y-2=9(x-2)\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(y\\)</p><div class=\"facit-matte\">\\[y=9x-18+2=9x-16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=9x-16\\)</p></div>",
+        "t": "<p>En tangent går genom punkten \\((2,-2)\\) och har lutningen 7. Bestäm tangentens ekvation. Skriv \\(y=\\ldots\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Punkt–riktningsformen: \\(y-y_1=k(x-x_1)\\)</p><p>Punkten är \\((2,-2)\\) och lutningen är 7.</p><div class=\"facit-matte\">\\[y+2=7(x-2)\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(y\\)</p><div class=\"facit-matte\">\\[y=7x-14-2=7x-16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=7x-16\\)</p></div>",
         "ledtrad": "<p>Vilken \\(y\\)-koordinat har punkten? Vad behöver du mer än lutningen?</p>",
         "traningsniva": 2
       }
@@ -25535,7 +25542,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Tolka derivata som hastighet"
-    ]
+    ],
+    "svarEnhet": "m/s"
   },
   {
     "id": "2.311",
@@ -26439,7 +26447,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^{4}-8x^{2}+3\\). Bestäm koordinaterna för alla punkter där grafen har en horisontell tangent.</p>",
+    "t": "<p>Bestäm koordinaterna för alla punkter där grafen till \\(f(x)=x^{4}-8x^{2}+3\\) har en horisontell tangent.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Horisontell tangent: \\(f'(x)=0\\)</p><div class=\"facit-matte\">\\[f'(x)=4x^3-16x=4x(x^2-4)\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: \\(4x=0\\) eller \\(x^2-4=0\\)</p><div class=\"facit-matte\">\\[x=0\\ \\text{ eller }\\ x=\\pm2\\]</div></li><li><p class=\"facit-rubrik\">Beräkna \\(y\\)-koordinaterna med \\(f(x)\\)</p><div class=\"facit-matte\">\\[f(0)=3\\]</div><div class=\"facit-matte\">\\[f(\\pm2)=16-32+3=-13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((-2, -13)\\), \\((0, 3)\\) och \\((2, -13)\\).</p></div>",
     "familj": "Numerisk derivering och tangenter med digitalt verktyg",
     "geogebra": false,
@@ -27936,7 +27944,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna och tolka förändringskvot"
-    ]
+    ],
+    "svarEnhet": "m/s"
   },
   {
     "id": "2.386",
@@ -28084,20 +28093,20 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Derivera</p><p>\\[f(x)=3 x^{4} - 5 x^{2} + 7.\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Potensregeln: \\((ax^n)'=anx^{n-1}\\)</p><div class=\"facit-matte\">\\[(3x^4)'=12x^3,\\qquad (-5x^2)'=-10x\\]</div></li><li><p class=\"facit-rubrik\">Konstanten 7 har derivatan 0</p><div class=\"facit-matte\">\\[f'(x)=12x^3-10x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(12x^3-10x\\)</p></div>",
+    "t": "<p>Derivera</p><p>\\[f(x)=5 x^{4} - 2 x^{2} + 9.\\]</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Potensregeln: \\((ax^n)'=anx^{n-1}\\)</p><div class=\"facit-matte\">\\[(5x^4)'=20x^3,\\qquad (-2x^2)'=-4x\\]</div></li><li><p class=\"facit-rubrik\">Konstanten 9 har derivatan 0</p><div class=\"facit-matte\">\\[f'(x)=20x^3-4x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(20x^3-4x\\)</p></div>",
     "familj": "Negativa exponenter",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "uttryck",
-    "rättSvar": "12x^(3)-10x",
+    "rättSvar": "20x^(3)-4x",
     "tolerans": null,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Konstanten 7 försvinner. Vad blir derivatan av \\(-5x^2\\)?</p>",
+    "ledtrad": "<p>Konstanten 9 försvinner. Vad blir derivatan av \\(-2x^2\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -29794,7 +29803,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^2-4x+1\\).</p><p>Lös ekvationen \\(f'(x)=0\\).</p>",
+    "t": "<p>Lös ekvationen \\(f'(x)=0\\) då \\(f(x)=x^2-4x+1\\).</p>",
     "kgInstruktion": "Om inget positivt nollställe finns, svara 0.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera \\(x^2-4x+1\\)</p><div class=\"facit-matte\">\\[f'(x)=2x-4\\]</div></li><li><p class=\"facit-rubrik\">Sätt derivatan lika med 0</p><div class=\"facit-matte\">\\[2x-4=0\\quad\\Rightarrow\\quad x=2\\]</div><p>Det enda nollstället är positivt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2</p></div>",
     "familj": "Derivatans tecken",
@@ -29831,7 +29840,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^3-3x\\).</p><p>Lös ekvationen \\(f'(x)=0\\).</p>",
+    "t": "<p>Lös ekvationen \\(f'(x)=0\\) då \\(f(x)=x^3-3x\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera och faktorisera med konjugatregeln</p><div class=\"facit-matte\">\\[f'(x)=3x^2-3=3(x-1)(x+1)\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: en produkt är 0 när någon faktor är 0</p><div class=\"facit-matte\">\\[x=-1\\quad\\text{och}\\quad x=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-1\\) och \\(x=1\\)</p></div>",
     "familj": "Derivatans tecken",
     "geogebra": false,
@@ -29880,16 +29889,16 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^4-8x^2\\).</p><p>Lös ekvationen \\(f'(x)=0\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera och bryt ut \\(4x\\)</p><div class=\"facit-matte\">\\[f'(x)=4x^3-16x=4x(x^2-4)=4x(x-2)(x+2)\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: en produkt är 0 när någon faktor är 0</p><div class=\"facit-matte\">\\[x=-2,\\quad x=0,\\quad x=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-2\\), \\(x=0\\) och \\(x=2\\)</p></div>",
+    "t": "<p>Lös ekvationen \\(f'(x)=0\\) då \\(f(x)=x^4-32x^2\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera och bryt ut \\(4x\\)</p><div class=\"facit-matte\">\\[f'(x)=4x^3-64x=4x(x^2-16)=4x(x-4)(x+4)\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: en produkt är 0 när någon faktor är 0</p><div class=\"facit-matte\">\\[x=-4,\\quad x=0,\\quad x=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-4\\), \\(x=0\\) och \\(x=4\\)</p></div>",
     "familj": "Derivatans tecken",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "flera_delar",
     "rättSvar": [
-      -2,
+      -4,
       0,
-      2
+      4
     ],
     "tolerans": [
       1e-09,
@@ -29990,7 +29999,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^4-4x^3\\).</p><p>Lös ekvationen \\(f'(x)=0\\).</p>",
+    "t": "<p>Lös ekvationen \\(f'(x)=0\\) då \\(f(x)=x^4-4x^3\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera \\(x^4-4x^3\\)</p><div class=\"facit-matte\">\\[f'(x)=4x^3-12x^2\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut \\(4x^2\\)</p><div class=\"facit-matte\">\\[f'(x)=4x^2(x-3)\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: en produkt är 0 när någon faktor är 0</p><div class=\"facit-matte\">\\[x=0\\quad\\text{och}\\quad x=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=0\\) och \\(x=3\\)</p></div>",
     "familj": "Derivatans tecken",
     "geogebra": false,
@@ -30786,7 +30795,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Exponentialmodell och logaritm"
-    ]
+    ],
+    "svarEnhet": "månader"
   },
   {
     "id": "2.565",
@@ -31125,7 +31135,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna sträcka och förflyttning från hastighet"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "3.07",
@@ -31370,7 +31381,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna sträcka och förflyttning från hastighet"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "3.13",
@@ -31614,7 +31626,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna ackumulerad mängd från en förändringshastighet"
-    ]
+    ],
+    "svarEnhet": "m³"
   },
   {
     "id": "3.19",
@@ -31684,7 +31697,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Geometrisk optimering med derivata"
-    ]
+    ],
+    "svarEnhet": "cm²"
   },
   {
     "id": "3.21",
@@ -31902,7 +31916,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Geometrisk optimering med derivata"
-    ]
+    ],
+    "svarEnhet": "cm"
   },
   {
     "id": "3.27",
@@ -32049,7 +32064,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna förändring från hastighet med integral"
-    ]
+    ],
+    "svarEnhet": "liter"
   },
   {
     "id": "3.31",
@@ -32120,7 +32136,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Geometrisk optimering med derivata"
-    ]
+    ],
+    "svarEnhet": "cm"
   },
   {
     "id": "3.33",
@@ -32256,7 +32273,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna ackumulerad mängd från en förändringshastighet"
-    ]
+    ],
+    "svarEnhet": "m³"
   },
   {
     "id": "3.37",
@@ -32335,7 +32353,11 @@ window.BANKMATO1 = [
     ],
     "svarEtiketter": [
       "x",
-      "maximal intäkt (kr)"
+      "maximal intäkt"
+    ],
+    "svarEnhet": [
+      null,
+      "kr"
     ]
   },
   {
@@ -33115,7 +33137,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna sträcka och förflyttning från hastighet"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "3.61",
@@ -33319,7 +33342,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna sträcka och förflyttning från hastighet"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "3.67",
@@ -33530,7 +33554,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna sträcka och förflyttning från hastighet"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "3.73",
@@ -33601,7 +33626,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Geometrisk optimering med derivata"
-    ]
+    ],
+    "svarEnhet": "cm"
   },
   {
     "id": "3.75",
@@ -34168,7 +34194,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna ackumulerad mängd från en förändringshastighet"
-    ]
+    ],
+    "svarEnhet": "mm"
   },
   {
     "id": "3.91",
@@ -34404,6 +34431,10 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna sträcka och förflyttning från hastighet"
+    ],
+    "svarEnhet": [
+      "m",
+      "m"
     ]
   },
   {
@@ -34675,7 +34706,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Geometrisk optimering med derivata"
-    ]
+    ],
+    "svarEnhet": "cm"
   },
   {
     "id": "3.105",
@@ -34820,7 +34852,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna sträcka och förflyttning från hastighet"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "3.109",
@@ -35043,7 +35076,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna förändring från hastighet med integral"
-    ]
+    ],
+    "svarEnhet": "mg"
   },
   {
     "id": "3.115",
@@ -35398,7 +35432,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna sträcka och förflyttning från hastighet"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "3.125",
@@ -35531,7 +35566,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna ackumulerad mängd från en förändringshastighet"
-    ]
+    ],
+    "svarEnhet": "liter"
   },
   {
     "id": "3.129",
@@ -35739,8 +35775,12 @@ window.BANKMATO1 = [
       "Geometrisk optimering med derivata"
     ],
     "svarEtiketter": [
-      "längden x (m)",
-      "kortsidan y (m)"
+      "längden x",
+      "kortsidan y"
+    ],
+    "svarEnhet": [
+      "m",
+      "m"
     ]
   },
   {
@@ -35973,7 +36013,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna förändring från hastighet med integral"
-    ]
+    ],
+    "svarEnhet": "mg"
   },
   {
     "id": "3.141",
@@ -36144,8 +36185,12 @@ window.BANKMATO1 = [
       "Geometrisk optimering med kostnadsvillkor"
     ],
     "svarEtiketter": [
-      "kortsidan (m)",
-      "sidan längs floden (m)"
+      "kortsidan",
+      "sidan längs floden"
+    ],
+    "svarEnhet": [
+      "m",
+      "m"
     ]
   },
   {
@@ -37190,7 +37235,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna förändring från hastighet med integral"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "3.177",
@@ -37327,7 +37373,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna förändring från hastighet med integral"
-    ]
+    ],
+    "svarEnhet": "m/s"
   },
   {
     "id": "3.181",
@@ -38053,19 +38100,19 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^2+3x\\).</p><p>Bestäm \\(f^{\\prime}(2)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera \\(x^2+3x\\) term för term</p><div class=\"facit-matte\">\\[f'(x)=2x+3\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=2\\)</p><div class=\"facit-matte\">\\[f'(2)=4+3=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7</p></div>",
+    "t": "<p>Bestäm \\(f^{\\prime}(8)\\) då \\(f(x)=x^2+7x\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera \\(x^2+7x\\) term för term</p><div class=\"facit-matte\">\\[f'(x)=2x+7\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=8\\)</p><div class=\"facit-matte\">\\[f'(8)=16+7=23\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 23</p></div>",
     "familj": "Beräkna derivatans värde",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "numeriskt",
-    "rättSvar": 7,
+    "rättSvar": 23,
     "tolerans": null,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Vad är derivatan? Vad blir den när \\(x=2\\)?</p>",
+    "ledtrad": "<p>Vad är derivatan? Vad blir den när \\(x=8\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true
@@ -38891,7 +38938,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Geometrisk optimering med derivata"
-    ]
+    ],
+    "svarEnhet": "kr"
   },
   {
     "id": "3.227",
@@ -39670,7 +39718,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna sträcka och förflyttning från hastighet"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "3.249",
@@ -39838,7 +39887,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna förändring från hastighet med integral"
-    ]
+    ],
+    "svarEnhet": "liter"
   },
   {
     "id": "3.253",
@@ -40047,7 +40097,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Geometrisk optimering med derivata"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "3.259",
@@ -40118,7 +40169,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna förändring från hastighet med integral"
-    ]
+    ],
+    "svarEnhet": "m/s"
   },
   {
     "id": "3.261",
@@ -40265,8 +40317,12 @@ window.BANKMATO1 = [
       "Beräkna ackumulerad mängd från en förändringshastighet"
     ],
     "svarEtiketter": [
-      "tid t (min)",
-      "största vattenmängd (liter)"
+      "tid t",
+      "största vattenmängd"
+    ],
+    "svarEnhet": [
+      "min",
+      "liter"
     ]
   },
   {
@@ -40476,7 +40532,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna förändring från hastighet med integral"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "3.271",
@@ -40510,7 +40567,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Geometrisk optimering med derivata"
-    ]
+    ],
+    "svarEnhet": "dm³"
   },
   {
     "id": "3.272",
@@ -40544,7 +40602,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Geometrisk optimering med derivata"
-    ]
+    ],
+    "svarEnhet": "cm"
   },
   {
     "id": "3.273",
@@ -41436,7 +41495,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Maximera area med ett enkelt villkor"
-    ]
+    ],
+    "svarEnhet": "cm²"
   },
   {
     "id": "3.297",
@@ -42446,7 +42506,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna sträcka och förflyttning från hastighet"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "3.326",
@@ -42480,7 +42541,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna förändring från hastighet med integral"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "3.327",
@@ -42515,7 +42577,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Ackumulerad förändring från graf"
-    ]
+    ],
+    "svarEnhet": "%"
   },
   {
     "id": "3.328",
@@ -42550,8 +42613,8 @@ window.BANKMATO1 = [
     "spel": true,
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
-      "a) förflyttning (m)",
-      "b) sträcka (m)"
+      "a) förflyttning",
+      "b) sträcka"
     ],
     "svarFormat": [
       "numeriskt",
@@ -42562,6 +42625,10 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Förflyttning och sträcka från hastighetsgraf"
+    ],
+    "svarEnhet": [
+      "m",
+      "m"
     ]
   },
   {
@@ -42596,7 +42663,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna ackumulerad mängd från en förändringshastighet"
-    ]
+    ],
+    "svarEnhet": "liter"
   },
   {
     "id": "3.330",
@@ -42667,14 +42735,18 @@ window.BANKMATO1 = [
     "spel": true,
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
-      "löpare 1 (m)",
-      "löpare 2 (m)"
+      "löpare 1",
+      "löpare 2"
     ],
     "omrTidigare": [
       "integraltillampningar"
     ],
     "familjTidigare": [
       "Beräkna sträcka från hastighetsfunktion"
+    ],
+    "svarEnhet": [
+      "m",
+      "m"
     ]
   },
   {
@@ -42710,7 +42782,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna sträcka och förflyttning från hastighet"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "3.333",
@@ -43070,7 +43143,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Geometrisk optimering med derivata"
-    ]
+    ],
+    "svarEnhet": "cm²"
   },
   {
     "id": "3.342",
@@ -43104,7 +43178,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Minimera omkrets vid given area"
-    ]
+    ],
+    "svarEnhet": "cm"
   },
   {
     "id": "3.343",
@@ -43194,7 +43269,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Maximera triangelarea"
-    ]
+    ],
+    "svarEnhet": "cm²"
   },
   {
     "id": "3.345",
@@ -43229,7 +43305,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Geometrisk optimering med derivata"
-    ]
+    ],
+    "svarEnhet": "m²"
   },
   {
     "id": "3.346",
@@ -43263,8 +43340,8 @@ window.BANKMATO1 = [
     "spel": true,
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
-      "djup x (m)",
-      "total bredd y (m)"
+      "djup x",
+      "total bredd y"
     ],
     "svarFormat": [
       "numeriskt",
@@ -43275,6 +43352,10 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Två hagar mot vägg"
+    ],
+    "svarEnhet": [
+      "m",
+      "m"
     ]
   },
   {
@@ -43309,8 +43390,8 @@ window.BANKMATO1 = [
     "spel": true,
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
-      "djup x (m)",
-      "sida längs stranden y (m)"
+      "djup x",
+      "sida längs stranden y"
     ],
     "svarFormat": [
       "numeriskt",
@@ -43321,6 +43402,10 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Minimera stängsel vid given area"
+    ],
+    "svarEnhet": [
+      "m",
+      "m"
     ]
   },
   {
@@ -43388,8 +43473,8 @@ window.BANKMATO1 = [
     "spel": true,
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
-      "tid (s)",
-      "största höjd (m)"
+      "tid",
+      "största höjd"
     ],
     "svarFormat": [
       "numeriskt",
@@ -43400,6 +43485,10 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Optimera tillämpade andragradsmodeller"
+    ],
+    "svarEnhet": [
+      "s",
+      "m"
     ]
   },
   {
@@ -44311,14 +44400,18 @@ window.BANKMATO1 = [
     "spel": true,
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
-      "största höjd (m)",
-      "tid (s)"
+      "största höjd",
+      "tid"
     ],
     "omrTidigare": [
       "extremvardesproblem"
     ],
     "familjTidigare": [
       "Optimera tillämpade andragradsmodeller"
+    ],
+    "svarEnhet": [
+      "m",
+      "s"
     ]
   },
   {
@@ -44435,7 +44528,7 @@ window.BANKMATO1 = [
     "spel": true,
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
-      "temperatur (°C)",
+      "temperatur",
       "klockslag (timme)"
     ],
     "omrTidigare": [
@@ -44443,6 +44536,10 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Optimera tillämpade andragradsmodeller"
+    ],
+    "svarEnhet": [
+      "°C",
+      null
     ]
   },
   {
@@ -44477,7 +44574,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Geometrisk optimering med derivata"
-    ]
+    ],
+    "svarEnhet": "m²"
   },
   {
     "id": "3.376",
@@ -44546,7 +44644,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Optimera tillämpade andragradsmodeller"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "3.378",
@@ -44649,7 +44748,8 @@ window.BANKMATO1 = [
     "spel": true,
     "omrTidigare": [
       "extremvardesproblem"
-    ]
+    ],
+    "svarEnhet": "km/h"
   },
   {
     "id": "3.381",
@@ -44683,7 +44783,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Optimera tillämpade andragradsmodeller"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "3.382",
@@ -44877,8 +44978,8 @@ window.BANKMATO1 = [
     "spel": true,
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
-      "djup x (m)",
-      "total bredd y (m)"
+      "djup x",
+      "total bredd y"
     ],
     "svarFormat": [
       "numeriskt",
@@ -44889,6 +44990,10 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Flera hagar mot vägg"
+    ],
+    "svarEnhet": [
+      "m",
+      "m"
     ]
   },
   {
@@ -44927,14 +45032,18 @@ window.BANKMATO1 = [
     "spel": true,
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
-      "djup x (m)",
-      "total bredd (m)"
+      "djup x",
+      "total bredd"
     ],
     "omrTidigare": [
       "extremvardesproblem"
     ],
     "familjTidigare": [
       "Geometrisk optimering med derivata"
+    ],
+    "svarEnhet": [
+      "m",
+      "m"
     ]
   },
   {
@@ -44972,8 +45081,8 @@ window.BANKMATO1 = [
     "spel": true,
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
-      "bredd (cm)",
-      "höjd (cm)"
+      "bredd",
+      "höjd"
     ],
     "svarFormat": [
       "numeriskt",
@@ -44984,6 +45093,10 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Geometrisk optimering med derivata"
+    ],
+    "svarEnhet": [
+      "cm",
+      "cm"
     ]
   },
   {
@@ -45019,7 +45132,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Geometrisk optimering med derivata"
-    ]
+    ],
+    "svarEnhet": "cm"
   },
   {
     "id": "3.390",
@@ -45056,7 +45170,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Geometrisk optimering med linjevillkor"
-    ]
+    ],
+    "svarEnhet": "cm"
   },
   {
     "id": "3.391",
@@ -45093,8 +45208,8 @@ window.BANKMATO1 = [
     "spel": true,
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
-      "radie (cm)",
-      "höjd (cm)"
+      "radie",
+      "höjd"
     ],
     "svarFormat": [
       "numeriskt",
@@ -45105,6 +45220,10 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Geometrisk optimering med derivata"
+    ],
+    "svarEnhet": [
+      "cm",
+      "cm"
     ]
   },
   {
@@ -45142,8 +45261,8 @@ window.BANKMATO1 = [
     "spel": true,
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
-      "radie (cm)",
-      "höjd (cm)"
+      "radie",
+      "höjd"
     ],
     "svarFormat": [
       "numeriskt",
@@ -45154,6 +45273,10 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Geometrisk optimering med derivata"
+    ],
+    "svarEnhet": [
+      "cm",
+      "cm"
     ]
   },
   {
@@ -45395,7 +45518,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Maximera rektangelarea vid given omkrets"
-    ]
+    ],
+    "svarEnhet": "cm²"
   },
   {
     "id": "3.399",
@@ -45430,7 +45554,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Ekonomisk optimering med derivata"
-    ]
+    ],
+    "svarEnhet": "kr"
   },
   {
     "id": "3.400",
@@ -45648,8 +45773,12 @@ window.BANKMATO1 = [
       "Geometrisk optimering med derivata"
     ],
     "svarEtiketter": [
-      "djup (m)",
-      "bredd (m)"
+      "djup",
+      "bredd"
+    ],
+    "svarEnhet": [
+      "m",
+      "m"
     ]
   },
   {
@@ -45772,7 +45901,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Geometrisk optimering med derivata"
-    ]
+    ],
+    "svarEnhet": "m²"
   },
   {
     "id": "3.409",
@@ -45887,8 +46017,12 @@ window.BANKMATO1 = [
       "Maximera intäkt från linjär efterfrågemodell"
     ],
     "svarEtiketter": [
-      "biljettpris (kr)",
-      "största intäkt (kr)"
+      "biljettpris",
+      "största intäkt"
+    ],
+    "svarEnhet": [
+      "kr",
+      "kr"
     ]
   },
   {
@@ -46639,7 +46773,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Bestäm tillförd volym från flöde"
-    ]
+    ],
+    "svarEnhet": "liter"
   },
   {
     "id": "3.432",
@@ -46674,7 +46809,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Bestäm sträcka från hastighetsfunktion"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "3.433",
@@ -46743,7 +46879,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna sträcka och förflyttning från hastighet"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "3.435",
@@ -46777,7 +46914,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna ackumulerad mängd från en förändringshastighet"
-    ]
+    ],
+    "svarEnhet": "liter"
   },
   {
     "id": "3.436",
@@ -46822,6 +46960,10 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Ekonomisk optimering med derivata"
+    ],
+    "svarEnhet": [
+      "kr",
+      "kr"
     ]
   },
   {
@@ -46856,7 +46998,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Optimera geometriska tillämpningar med derivata"
-    ]
+    ],
+    "svarEnhet": "cm²"
   },
   {
     "id": "3.438",
@@ -47003,6 +47146,10 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Optimera given modell med derivata"
+    ],
+    "svarEnhet": [
+      "h",
+      "W"
     ]
   },
   {
@@ -47221,6 +47368,10 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Analysera rörelse och förändringshastighet med derivata"
+    ],
+    "svarEnhet": [
+      "s",
+      "m"
     ]
   },
   {
@@ -47256,7 +47407,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Maximera tvärsnittsarea för vikt plåt"
-    ]
+    ],
+    "svarEnhet": "cm"
   },
   {
     "id": "3.449",
@@ -47360,7 +47512,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Maximera rektangel i halvcirkel"
-    ]
+    ],
+    "svarEnhet": "cm²"
   },
   {
     "id": "3.452",
@@ -47531,7 +47684,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Maximera area i rätvinklig triangel"
-    ]
+    ],
+    "svarEnhet": "cm²"
   },
   {
     "id": "3.456",
@@ -47575,6 +47729,10 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Optimera given modell med derivata"
+    ],
+    "svarEnhet": [
+      "km/h",
+      null
     ]
   },
   {
@@ -47610,7 +47768,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Optimera geometriska tillämpningar med derivata"
-    ]
+    ],
+    "svarEnhet": "cm²"
   },
   {
     "id": "3.458",
@@ -47645,7 +47804,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Optimera geometriska tillämpningar med derivata"
-    ]
+    ],
+    "svarEnhet": "m²"
   },
   {
     "id": "3.459",
@@ -47680,7 +47840,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Tolka derivata i ekonomisk modell"
-    ]
+    ],
+    "svarEnhet": "kr"
   },
   {
     "id": "3.460",
@@ -47725,7 +47886,11 @@ window.BANKMATO1 = [
     "familjTidigare": [
       "Tillämpad optimering med derivata"
     ],
-    "kgInstruktion": "Svara på b) med två decimaler."
+    "kgInstruktion": "Svara på b) med två decimaler.",
+    "svarEnhet": [
+      "°C",
+      "°C"
+    ]
   },
   {
     "id": "3.461",
@@ -48267,13 +48432,13 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Grafen till en icke-negativ funktion \\(f\\) består av räta linjesegment genom punkterna \\((0,0)\\), \\((2,4)\\) och \\((5,4)\\).</p><p>Bestäm</p><p>\\[\\int_0^5 f(x)\\,dx\\]</p><p>utan att först bestämma ett funktionsuttryck.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Triangel från 0 till 2</p><div class=\"facit-matte\">\\[\\frac{2\\cdot4}{2}=4\\]</div></li><li><p class=\"facit-rubrik\">Rektangel från 2 till 5</p><div class=\"facit-matte\">\\[3\\cdot4=12\\]</div></li><li><p class=\"facit-rubrik\">Integralen är den totala arean</p><div class=\"facit-matte\">\\[\\int_0^5f(x)\\,dx=4+12=16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 16</p></div>",
+    "t": "<p>Grafen till en icke-negativ funktion \\(f\\) består av räta linjesegment genom punkterna \\((0,0)\\), \\((3,6)\\) och \\((5,6)\\).</p><p>Bestäm</p><p>\\[\\int_0^5 f(x)\\,dx\\]</p><p>utan att först bestämma ett funktionsuttryck.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Triangel från 0 till 3</p><div class=\"facit-matte\">\\[\\frac{3\\cdot6}{2}=9\\]</div></li><li><p class=\"facit-rubrik\">Rektangel från 3 till 5</p><div class=\"facit-matte\">\\[2\\cdot6=12\\]</div></li><li><p class=\"facit-rubrik\">Integralen är den totala arean</p><div class=\"facit-matte\">\\[\\int_0^5f(x)\\,dx=9+12=21\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 21</p></div>",
     "familj": "Integral som area under en graf",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 16,
+    "rättSvar": 21,
     "tolerans": null,
     "självrättning": true,
     "formaga": [
@@ -48727,7 +48892,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna förändring från hastighet med integral"
-    ]
+    ],
+    "svarEnhet": "liter"
   },
   {
     "id": "3.483",
@@ -48795,7 +48961,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna ackumulerad mängd från en förändringshastighet"
-    ]
+    ],
+    "svarEnhet": "cm³"
   },
   {
     "id": "3.485",
@@ -48829,7 +48996,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Tolka och använda integraler i tillämpningar"
-    ]
+    ],
+    "svarEnhet": "J"
   },
   {
     "id": "3.486",
@@ -48898,7 +49066,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Tolka och använda integraler i tillämpningar"
-    ]
+    ],
+    "svarEnhet": "V"
   },
   {
     "id": "3.488",
@@ -48932,7 +49101,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna sträcka och förflyttning från hastighet"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "3.489",
@@ -49001,7 +49171,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna ackumulerad mängd från en förändringshastighet"
-    ]
+    ],
+    "svarEnhet": "liter"
   },
   {
     "id": "3.491",
@@ -49035,7 +49206,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Tolka och använda integraler i tillämpningar"
-    ]
+    ],
+    "svarEnhet": "kWh"
   },
   {
     "id": "3.492",
@@ -49103,7 +49275,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna ackumulerad mängd från en förändringshastighet"
-    ]
+    ],
+    "svarEnhet": "mm"
   },
   {
     "id": "3.494",
@@ -49204,7 +49377,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna förändring från hastighet med integral"
-    ]
+    ],
+    "svarEnhet": "ml"
   },
   {
     "id": "3.497",
@@ -49272,7 +49446,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna ackumulerad mängd från en förändringshastighet"
-    ]
+    ],
+    "svarEnhet": "liter"
   },
   {
     "id": "3.499",
@@ -49306,7 +49481,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna förändring från hastighet med integral"
-    ]
+    ],
+    "svarEnhet": "m/s"
   },
   {
     "id": "3.500",
@@ -49870,8 +50046,8 @@ window.BANKMATO1 = [
     "spel": true,
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
-      "biljettpris (kr)",
-      "största intäkt (kr)"
+      "biljettpris",
+      "största intäkt"
     ],
     "svarFormat": [
       "numeriskt",
@@ -49882,6 +50058,10 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Ekonomisk optimering med derivata"
+    ],
+    "svarEnhet": [
+      "kr",
+      "kr"
     ]
   },
   {
@@ -49992,13 +50172,17 @@ window.BANKMATO1 = [
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
       "tid \\(t\\)",
-      "största effekt (W)"
+      "största effekt"
     ],
     "omrTidigare": [
       "derivata_tillampningar"
     ],
     "familjTidigare": [
       "Tillämpad optimering med derivata"
+    ],
+    "svarEnhet": [
+      null,
+      "W"
     ]
   },
   {
@@ -50033,7 +50217,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Ekonomisk optimering med derivata"
-    ]
+    ],
+    "svarEnhet": "kr/enhet"
   },
   {
     "id": "3.522",
@@ -50069,8 +50254,8 @@ window.BANKMATO1 = [
     "spel": true,
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
-      "tid (s)",
-      "största höjd (m)"
+      "tid",
+      "största höjd"
     ],
     "svarFormat": [
       "numeriskt",
@@ -50081,6 +50266,10 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Analysera rörelse och förändringshastighet med derivata"
+    ],
+    "svarEnhet": [
+      "s",
+      "m"
     ]
   },
   {
@@ -50203,8 +50392,8 @@ window.BANKMATO1 = [
     "spel": true,
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
-      "bredd (cm)",
-      "höjd (cm)"
+      "bredd",
+      "höjd"
     ],
     "svarFormat": [
       "numeriskt",
@@ -50215,6 +50404,10 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Minimera omkrets vid given area"
+    ],
+    "svarEnhet": [
+      "cm",
+      "cm"
     ]
   },
   {
@@ -50282,7 +50475,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Ekonomisk optimering med derivata"
-    ]
+    ],
+    "svarEnhet": "kr"
   },
   {
     "id": "3.528",
@@ -50572,7 +50766,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna sträcka och förflyttning från hastighet"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "3.542",
@@ -50607,7 +50802,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna ackumulerad mängd från en förändringshastighet"
-    ]
+    ],
+    "svarEnhet": "liter"
   },
   {
     "id": "3.543",
@@ -50677,7 +50873,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Sträcka från hastighetsgraf"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "3.545",
@@ -50712,7 +50909,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Ackumulerad mängd från flödesgraf"
-    ]
+    ],
+    "svarEnhet": "liter"
   },
   {
     "id": "3.546",
@@ -50746,7 +50944,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna ackumulerad mängd från en förändringshastighet"
-    ]
+    ],
+    "svarEnhet": "liter"
   },
   {
     "id": "3.549",
@@ -50781,7 +50980,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna förändring från hastighet med integral"
-    ]
+    ],
+    "svarEnhet": "J"
   },
   {
     "id": "3.550",
@@ -51075,6 +51275,10 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Förflyttning och sträcka från hastighetsgraf"
+    ],
+    "svarEnhet": [
+      "m",
+      "m"
     ]
   },
   {
@@ -51278,7 +51482,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Hitta maximum med derivata"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "3.563",
@@ -51414,7 +51619,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Koppla hastighet och acceleration med derivata"
-    ]
+    ],
+    "svarEnhet": "s"
   },
   {
     "id": "3.567",
@@ -51601,7 +51807,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Optimera geometriska tillämpningar med derivata"
-    ]
+    ],
+    "svarEnhet": "cm²"
   },
   {
     "id": "3.572",
@@ -51740,8 +51947,8 @@ window.BANKMATO1 = [
     "spel": true,
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
-      "bottenkant (cm)",
-      "höjd (cm)"
+      "bottenkant",
+      "höjd"
     ],
     "svarFormat": [
       "numeriskt",
@@ -51752,6 +51959,10 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Minimera material för låda"
+    ],
+    "svarEnhet": [
+      "cm",
+      "cm"
     ]
   },
   {
@@ -51973,13 +52184,13 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Beräkna utan räknare</p><p>\\[\\int_{-2}^{2}\\sqrt{4-x^2}\\,dx.\\]</p><p>Tolka integralen geometriskt.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadrera: \\(y^2=4-x^2\\), alltså \\(x^2+y^2=4\\)</p><p>Grafen är den övre halvan av en cirkel med radien 2.</p></li><li><p class=\"facit-rubrik\">Halvcirkelns area med radien 2</p><div class=\"facit-matte\">\\[\\frac{\\pi\\cdot2^2}{2}=2\\pi\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2\\pi\\)</p></div>",
+    "t": "<p>Beräkna utan räknare</p><p>\\[\\int_{-3}^{3}\\sqrt{9-x^2}\\,dx.\\]</p><p>Tolka integralen geometriskt.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadrera: \\(y^2=9-x^2\\), alltså \\(x^2+y^2=9\\)</p><p>Grafen är den övre halvan av en cirkel med radien 3.</p></li><li><p class=\"facit-rubrik\">Halvcirkelns area med radien 3</p><div class=\"facit-matte\">\\[\\frac{\\pi\\cdot3^2}{2}=\\frac{9\\pi}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{9\\pi}{2}\\)</p></div>",
     "familj": "Integral som area under en graf",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "uttryck",
-    "rättSvar": "2*pi",
+    "rättSvar": "9*pi/2",
     "tolerans": null,
     "självrättning": true,
     "formaga": [
@@ -51987,7 +52198,7 @@ window.BANKMATO1 = [
       "procedur"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Vilken kurva är grafen till \\(y=\\sqrt{4-x^2}\\)? Hur kan du se det om du får bort rottecknet?</p>",
+    "ledtrad": "<p>Vilken kurva är grafen till \\(y=\\sqrt{9-x^2}\\)? Hur kan du se det om du får bort rottecknet?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -52207,7 +52418,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna förändring från hastighet med integral"
-    ]
+    ],
+    "svarEnhet": "liter"
   },
   {
     "id": "3.594",
@@ -52241,7 +52453,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Bestäm position från hastighet och startvärde"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "3.595",
@@ -52343,7 +52556,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna ackumulerad mängd från en förändringshastighet"
-    ]
+    ],
+    "svarEnhet": "liter"
   },
   {
     "id": "3.598",
@@ -52377,7 +52591,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna förändring från hastighet med integral"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "3.599",
@@ -52467,7 +52682,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna ackumulerad mängd från en förändringshastighet"
-    ]
+    ],
+    "svarEnhet": "mg"
   },
   {
     "id": "3.601",
@@ -52501,7 +52717,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna sträcka och förflyttning från hastighet"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "3.602",
@@ -52605,7 +52822,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna ackumulerad mängd från en förändringshastighet"
-    ]
+    ],
+    "svarEnhet": "liter"
   },
   {
     "id": "3.605",
@@ -52798,8 +53016,8 @@ window.BANKMATO1 = [
       "Beräkna sträcka och förflyttning från hastighet"
     ],
     "svarEtiketter": [
-      "tid (s)",
-      "sträcka (m)"
+      "tid",
+      "sträcka"
     ]
   },
   {
@@ -55455,7 +55673,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Integral som ackumulerad förbrukning"
-    ]
+    ],
+    "svarEnhet": "mil"
   },
   {
     "id": "3.730",
@@ -55663,8 +55882,12 @@ window.BANKMATO1 = [
       "Bestäm värdemängd för derivata"
     ],
     "svarEtiketter": [
-      "minsta hastighet (kg/år)",
-      "största hastighet (kg/år)"
+      "minsta hastighet",
+      "största hastighet"
+    ],
+    "svarEnhet": [
+      "kg/år",
+      "kg/år"
     ]
   },
   {
@@ -55701,7 +55924,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Ackumulera förändringshastighet med integral"
-    ]
+    ],
+    "svarEnhet": "min"
   },
   {
     "id": "3.736",
@@ -56094,7 +56318,8 @@ window.BANKMATO1 = [
     "spel": true,
     "omrTidigare": [
       "triangelsatser"
-    ]
+    ],
+    "svarEnhet": "cm"
   },
   {
     "id": "4.03",
@@ -56133,14 +56358,18 @@ window.BANKMATO1 = [
     ],
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
-      "A till masten (m)",
-      "B till masten (m)"
+      "A till masten",
+      "B till masten"
     ],
     "omrTidigare": [
       "trig_tillampningar_bevis"
     ],
     "familjTidigare": [
       "Triangulering med sinussatsen"
+    ],
+    "svarEnhet": [
+      "m",
+      "m"
     ]
   },
   {
@@ -56354,14 +56583,18 @@ window.BANKMATO1 = [
     ],
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
-      "A till bojen (m)",
-      "B till bojen (m)"
+      "A till bojen",
+      "B till bojen"
     ],
     "omrTidigare": [
       "trig_tillampningar_bevis"
     ],
     "familjTidigare": [
       "Triangulering med sinussatsen"
+    ],
+    "svarEnhet": [
+      "m",
+      "m"
     ]
   },
   {
@@ -56536,7 +56769,8 @@ window.BANKMATO1 = [
     "spel": true,
     "omrTidigare": [
       "triangelsatser"
-    ]
+    ],
+    "svarEnhet": "cm"
   },
   {
     "id": "4.13",
@@ -56569,7 +56803,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna areor i trigonometriska tillämpningar"
-    ]
+    ],
+    "svarEnhet": "m²"
   },
   {
     "id": "4.14",
@@ -56728,7 +56963,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna triangelarea med två sidor och mellanliggande vinkel"
-    ]
+    ],
+    "svarEnhet": "cm²"
   },
   {
     "id": "4.18",
@@ -56762,7 +56998,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Trigonometrisk problemlösning i rätvinkliga trianglar"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "4.19",
@@ -56923,7 +57160,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Trigonometrisk problemlösning och metodval"
-    ]
+    ],
+    "svarEnhet": "km"
   },
   {
     "id": "4.24",
@@ -57168,7 +57406,8 @@ window.BANKMATO1 = [
     "spel": true,
     "familjTidigare": [
       "Använda geometriska summor i tillämpningar"
-    ]
+    ],
+    "svarEnhet": "kr"
   },
   {
     "id": "4.31",
@@ -57239,7 +57478,8 @@ window.BANKMATO1 = [
     "svarFormat": "numeriskt",
     "omrTidigare": [
       "triangelsatser"
-    ]
+    ],
+    "svarEnhet": "cm"
   },
   {
     "id": "4.33",
@@ -57333,7 +57573,8 @@ window.BANKMATO1 = [
     "spel": true,
     "familjTidigare": [
       "Använda geometriska summor i tillämpningar"
-    ]
+    ],
+    "svarEnhet": "kr"
   },
   {
     "id": "4.36",
@@ -57572,7 +57813,8 @@ window.BANKMATO1 = [
     "svarFormat": "numeriskt",
     "omrTidigare": [
       "triangelsatser"
-    ]
+    ],
+    "svarEnhet": "cm"
   },
   {
     "id": "4.43",
@@ -57605,7 +57847,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Trigonometrisk problemlösning i rätvinkliga trianglar"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "4.44",
@@ -57775,7 +58018,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Trigonometrisk problemlösning i rätvinkliga trianglar"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "4.49",
@@ -57903,6 +58147,10 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Trigonometrisk problemlösning i rätvinkliga trianglar"
+    ],
+    "svarEnhet": [
+      "cm",
+      "cm"
     ]
   },
   {
@@ -58106,7 +58354,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Trigonometrisk problemlösning i rätvinkliga trianglar"
-    ]
+    ],
+    "svarEnhet": "cm"
   },
   {
     "id": "4.57",
@@ -58146,13 +58395,17 @@ window.BANKMATO1 = [
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
       "största vinkel",
-      "area (cm²)"
+      "area"
     ],
     "omrTidigare": [
       "triangelsatser"
     ],
     "familjTidigare": [
       "Beräkna triangelarea med två sidor och mellanliggande vinkel"
+    ],
+    "svarEnhet": [
+      null,
+      "cm²"
     ]
   },
   {
@@ -58186,7 +58439,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Triangulering med sinussatsen"
-    ]
+    ],
+    "svarEnhet": "km"
   },
   {
     "id": "4.59",
@@ -58478,7 +58732,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Bestämma koordinater och vinklar i enhetscirkeln"
-    ]
+    ],
+    "svarEnhet": "°"
   },
   {
     "id": "4.67",
@@ -58508,7 +58763,8 @@ window.BANKMATO1 = [
     "spel": true,
     "omrTidigare": [
       "triangelsatser"
-    ]
+    ],
+    "svarEnhet": "cm"
   },
   {
     "id": "4.68",
@@ -58541,7 +58797,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Rätvinklig trigonometri i sammansatta figurer"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "4.69",
@@ -58580,9 +58837,9 @@ window.BANKMATO1 = [
     ],
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
-      "X (kg)",
-      "Y (kg)",
-      "kostnad (kr)"
+      "X",
+      "Y",
+      "kostnad"
     ],
     "ledtrad": "<p>Vilket villkor ger proteinet, och vilket ger mineralen? Vad kostar blandningen i varje hörnpunkt?</p>",
     "traningsniva": 4,
@@ -58590,6 +58847,11 @@ window.BANKMATO1 = [
     "spel": true,
     "familjTidigare": [
       "Ställa upp och lösa linjära optimeringsproblem"
+    ],
+    "svarEnhet": [
+      "kg",
+      "kg",
+      "kr"
     ]
   },
   {
@@ -58707,7 +58969,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Trigonometrisk problemlösning och metodval"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "4.74",
@@ -58869,7 +59132,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna areor i trigonometriska tillämpningar"
-    ]
+    ],
+    "svarEnhet": "km²"
   },
   {
     "id": "4.79",
@@ -59203,7 +59467,8 @@ window.BANKMATO1 = [
     "spel": true,
     "omrTidigare": [
       "triangelsatser"
-    ]
+    ],
+    "svarEnhet": "cm"
   },
   {
     "id": "4.88",
@@ -59549,7 +59814,8 @@ window.BANKMATO1 = [
     "spel": true,
     "omrTidigare": [
       "triangelsatser"
-    ]
+    ],
+    "svarEnhet": "cm"
   },
   {
     "id": "4.98",
@@ -59673,7 +59939,8 @@ window.BANKMATO1 = [
     "spel": true,
     "omrTidigare": [
       "triangelsatser"
-    ]
+    ],
+    "svarEnhet": "cm"
   },
   {
     "id": "4.102",
@@ -59802,7 +60069,8 @@ window.BANKMATO1 = [
     "spel": true,
     "omrTidigare": [
       "triangelsatser"
-    ]
+    ],
+    "svarEnhet": "cm"
   },
   {
     "id": "4.106",
@@ -59834,7 +60102,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Bestämma avstånd och sidor i trianglar"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "4.107",
@@ -59900,7 +60169,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Trigonometrisk problemlösning och metodval"
-    ]
+    ],
+    "svarEnhet": "°"
   },
   {
     "id": "4.109",
@@ -59930,7 +60200,8 @@ window.BANKMATO1 = [
     "spel": true,
     "omrTidigare": [
       "triangelsatser"
-    ]
+    ],
+    "svarEnhet": "cm"
   },
   {
     "id": "4.110",
@@ -59963,7 +60234,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna areor i trigonometriska tillämpningar"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "4.111",
@@ -59993,7 +60265,8 @@ window.BANKMATO1 = [
     "spel": true,
     "omrTidigare": [
       "triangelsatser"
-    ]
+    ],
+    "svarEnhet": "cm"
   },
   {
     "id": "4.112",
@@ -60056,7 +60329,8 @@ window.BANKMATO1 = [
     "spel": true,
     "omrTidigare": [
       "triangelsatser"
-    ]
+    ],
+    "svarEnhet": "cm"
   },
   {
     "id": "4.114",
@@ -60120,7 +60394,8 @@ window.BANKMATO1 = [
     "spel": true,
     "omrTidigare": [
       "triangelsatser"
-    ]
+    ],
+    "svarEnhet": "cm"
   },
   {
     "id": "4.116",
@@ -60152,7 +60427,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Bestämma avstånd och sidor i trianglar"
-    ]
+    ],
+    "svarEnhet": "km"
   },
   {
     "id": "4.117",
@@ -60181,7 +60457,8 @@ window.BANKMATO1 = [
     "spel": true,
     "omrTidigare": [
       "triangelsatser"
-    ]
+    ],
+    "svarEnhet": "cm"
   },
   {
     "id": "4.118",
@@ -60388,7 +60665,8 @@ window.BANKMATO1 = [
     "spel": true,
     "omrTidigare": [
       "triangelsatser"
-    ]
+    ],
+    "svarEnhet": "°"
   },
   {
     "id": "4.124",
@@ -60455,7 +60733,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna triangelarea med två sidor och mellanliggande vinkel"
-    ]
+    ],
+    "svarEnhet": "cm"
   },
   {
     "id": "4.126",
@@ -60487,7 +60766,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Bestämma avstånd och sidor i trianglar"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "4.127",
@@ -62174,7 +62454,8 @@ window.BANKMATO1 = [
     "spel": true,
     "familjTidigare": [
       "Använda geometriska summor i tillämpningar"
-    ]
+    ],
+    "svarEnhet": "kr"
   },
   {
     "id": "4.171",
@@ -63349,7 +63630,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna triangelarea med två sidor och mellanliggande vinkel"
-    ]
+    ],
+    "svarEnhet": "cm²"
   },
   {
     "id": "4.205",
@@ -63740,6 +64022,10 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Lösa trigonometriska ekvationer med enhetscirkeln"
+    ],
+    "svarEnhet": [
+      "°",
+      "°"
     ]
   },
   {
@@ -63870,6 +64156,10 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Lösa trigonometriska ekvationer med enhetscirkeln"
+    ],
+    "svarEnhet": [
+      "°",
+      "°"
     ]
   },
   {
@@ -64087,7 +64377,8 @@ window.BANKMATO1 = [
     "spel": true,
     "familjTidigare": [
       "Ställa upp och lösa linjära optimeringsproblem"
-    ]
+    ],
+    "svarEnhet": "kr"
   },
   {
     "id": "4.221",
@@ -64148,7 +64439,8 @@ window.BANKMATO1 = [
     "spel": true,
     "familjTidigare": [
       "Ställa upp och lösa linjära optimeringsproblem"
-    ]
+    ],
+    "svarEnhet": "kr"
   },
   {
     "id": "4.223",
@@ -64399,7 +64691,8 @@ window.BANKMATO1 = [
     "spel": true,
     "familjTidigare": [
       "Använda geometriska summor i tillämpningar"
-    ]
+    ],
+    "svarEnhet": "kr"
   },
   {
     "id": "4.231",
@@ -64583,7 +64876,8 @@ window.BANKMATO1 = [
     "spel": true,
     "familjTidigare": [
       "Använda geometriska summor i tillämpningar"
-    ]
+    ],
+    "svarEnhet": "kr"
   },
   {
     "id": "4.237",
@@ -65312,7 +65606,8 @@ window.BANKMATO1 = [
     "svarFormat": "numeriskt",
     "familjTidigare": [
       "Ställa upp och lösa linjära optimeringsproblem"
-    ]
+    ],
+    "svarEnhet": "kr"
   },
   {
     "id": "4.259",
@@ -65569,7 +65864,8 @@ window.BANKMATO1 = [
     "spel": true,
     "familjTidigare": [
       "Ställa upp och lösa linjära optimeringsproblem"
-    ]
+    ],
+    "svarEnhet": "kr"
   },
   {
     "id": "4.267",
@@ -65697,7 +65993,8 @@ window.BANKMATO1 = [
     "svarFormat": "numeriskt",
     "omrTidigare": [
       "trig_tillampningar_bevis"
-    ]
+    ],
+    "svarEnhet": "cm"
   },
   {
     "id": "4.271",
@@ -65728,7 +66025,8 @@ window.BANKMATO1 = [
     "svarFormat": "numeriskt",
     "omrTidigare": [
       "trig_tillampningar_bevis"
-    ]
+    ],
+    "svarEnhet": "cm"
   },
   {
     "id": "4.272",
@@ -65758,7 +66056,8 @@ window.BANKMATO1 = [
     "svarFormat": "numeriskt",
     "omrTidigare": [
       "trig_tillampningar_bevis"
-    ]
+    ],
+    "svarEnhet": "cm"
   },
   {
     "id": "4.273",
@@ -65788,7 +66087,8 @@ window.BANKMATO1 = [
     "svarFormat": "numeriskt",
     "omrTidigare": [
       "trig_tillampningar_bevis"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "4.274",
@@ -65821,7 +66121,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna areor i trigonometriska tillämpningar"
-    ]
+    ],
+    "svarEnhet": "m²"
   },
   {
     "id": "4.275",
@@ -65854,7 +66155,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Bestämma avstånd och sidor i trianglar"
-    ]
+    ],
+    "svarEnhet": "km"
   },
   {
     "id": "4.276",
@@ -65953,15 +66255,15 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Figuren visar en punkt på enhetscirkeln.</p><span class=\"fig bred\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"370\" height=\"310\" viewBox=\"0 0 370 310\" style=\"max-width:100%;height:auto\" role=\"img\" aria-label=\"Enhetscirkel med vinkeln 225 grader\"><rect x=\"1\" y=\"1\" width=\"368\" height=\"308\" rx=\"10\" fill=\"#fff\" stroke=\"#e4e3e6\" /><line x1=\"45\" y1=\"155\" x2=\"330\" y2=\"155\" stroke=\"#222\" stroke-width=\"2\" /><polygon points=\"330,155 319,150 319,160\" fill=\"#222\" /><line x1=\"175\" y1=\"285\" x2=\"175\" y2=\"35\" stroke=\"#222\" stroke-width=\"2\" /><polygon points=\"175,35 170,46 180,46\" fill=\"#222\" /><circle cx=\"175\" cy=\"155\" r=\"105\" fill=\"none\" stroke=\"#333\" stroke-width=\"2\" /><line x1=\"175\" y1=\"155\" x2=\"100.8\" y2=\"229.2\" stroke=\"#555\" stroke-width=\"2\" /><circle cx=\"100.8\" cy=\"229.2\" r=\"5\" fill=\"#222\" /><path d=\"M 213.0 155.0 L 212.9 151.7 L 212.4 148.4 L 211.7 145.2 L 210.7 142.0 L 209.4 138.9 L 207.9 136.0 L 206.1 133.2 L 204.1 130.6 L 201.9 128.1 L 199.4 125.9 L 196.8 123.9 L 194.0 122.1 L 191.1 120.6 L 188.0 119.3 L 184.8 118.3 L 181.6 117.6 L 178.3 117.1 L 175.0 117.0 L 171.7 117.1 L 168.4 117.6 L 165.2 118.3 L 162.0 119.3 L 158.9 120.6 L 156.0 122.1 L 153.2 123.9 L 150.6 125.9 L 148.1 128.1 L 145.9 130.6 L 143.9 133.2 L 142.1 136.0 L 140.6 138.9 L 139.3 142.0 L 138.3 145.2 L 137.6 148.4 L 137.1 151.7 L 137.0 155.0 L 137.1 158.3 L 137.6 161.6 L 138.3 164.8 L 139.3 168.0 L 140.6 171.1 L 142.1 174.0 L 143.9 176.8 L 145.9 179.4 L 148.1 181.9\" fill=\"none\" stroke=\"#555\" stroke-width=\"1.8\" /><text x=\"155.9\" y=\"113.8\" font-size=\"14\" stroke=\"#fff\" stroke-width=\"3.1\" stroke-linejoin=\"round\" paint-order=\"stroke\">225°</text><text x=\"337\" y=\"161\" font-size=\"14\" font-style=\"italic\">x</text><text x=\"164\" y=\"28\" font-size=\"14\" font-style=\"italic\">y</text></svg></span><p>Bestäm \\(\\cos 225^\\circ\\) och \\(\\sin 225^\\circ\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(225^\\circ\\) ligger i tredje kvadranten, referensvinkel \\(45^\\circ\\)</p><p>Både \\(x\\) och \\(y\\) negativa.</p></li><li><p class=\"facit-rubrik\">Värdena för \\(45^\\circ\\) med minustecken</p><div class=\"facit-matte\">\\[\\cos225^\\circ=\\sin225^\\circ=-\\frac{\\sqrt2}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\cos225^\\circ=-\\tfrac{\\sqrt2}{2}\\), \\(\\sin225^\\circ=-\\tfrac{\\sqrt2}{2}\\)</p></div>",
+    "t": "<p>Figuren visar en punkt på enhetscirkeln.</p><span class=\"fig bred\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"370\" height=\"310\" viewBox=\"0 0 370 310\" style=\"max-width:100%;height:auto\" role=\"img\" aria-label=\"Enhetscirkel med vinkeln 240 grader\"><rect x=\"1\" y=\"1\" width=\"368\" height=\"308\" rx=\"10\" fill=\"#fff\" stroke=\"#e4e3e6\" /><line x1=\"45\" y1=\"155\" x2=\"330\" y2=\"155\" stroke=\"#222\" stroke-width=\"2\" /><polygon points=\"330,155 319,150 319,160\" fill=\"#222\" /><line x1=\"175\" y1=\"285\" x2=\"175\" y2=\"35\" stroke=\"#222\" stroke-width=\"2\" /><polygon points=\"175,35 170,46 180,46\" fill=\"#222\" /><circle cx=\"175\" cy=\"155\" r=\"105\" fill=\"none\" stroke=\"#333\" stroke-width=\"2\" /><line x1=\"175\" y1=\"155\" x2=\"122.5\" y2=\"245.9\" stroke=\"#555\" stroke-width=\"2\" /><circle cx=\"122.5\" cy=\"245.9\" r=\"5\" fill=\"#222\" /><path d=\"M 213.0 155.0 L 212.9 151.7 L 212.4 148.4 L 211.7 145.2 L 210.7 142.0 L 209.4 138.9 L 207.9 136.0 L 206.1 133.2 L 204.1 130.6 L 201.9 128.1 L 199.4 125.9 L 196.8 123.9 L 194.0 122.1 L 191.1 120.6 L 188.0 119.3 L 184.8 118.3 L 181.6 117.6 L 178.3 117.1 L 175.0 117.0 L 171.7 117.1 L 168.4 117.6 L 165.2 118.3 L 162.0 119.3 L 158.9 120.6 L 156.0 122.1 L 153.2 123.9 L 150.6 125.9 L 148.1 128.1 L 145.9 130.6 L 143.9 133.2 L 142.1 136.0 L 140.6 138.9 L 139.3 142.0 L 138.3 145.2 L 137.6 148.4 L 137.1 151.7 L 137.0 155.0 L 137.1 158.3 L 137.6 161.6 L 138.3 164.8 L 139.3 168.0 L 140.6 171.1 L 142.1 174.0 L 143.9 176.8 L 145.9 179.4 L 148.1 181.9 L 150.6 184.1 L 153.2 186.1 L 156.0 187.9\" fill=\"none\" stroke=\"#555\" stroke-width=\"1.8\" /><text x=\"146.0\" y=\"109.8\" text-anchor=\"middle\" font-size=\"14\" stroke=\"#fff\" stroke-width=\"3.1\" stroke-linejoin=\"round\" paint-order=\"stroke\">240°</text><text x=\"337\" y=\"161\" font-size=\"14\" font-style=\"italic\">x</text><text x=\"164\" y=\"28\" font-size=\"14\" font-style=\"italic\">y</text></svg></span><p>Bestäm \\(\\cos 240^\\circ\\) och \\(\\sin 240^\\circ\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(240^\\circ\\) ligger i tredje kvadranten, referensvinkel \\(60^\\circ\\)</p><p>Både \\(x\\) och \\(y\\) negativa.</p></li><li><p class=\"facit-rubrik\">Värdena för \\(60^\\circ\\) med minustecken</p><div class=\"facit-matte\">\\[\\cos240^\\circ=-\\frac12,\\qquad\\sin240^\\circ=-\\frac{\\sqrt3}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\cos240^\\circ=-\\tfrac12\\), \\(\\sin240^\\circ=-\\tfrac{\\sqrt3}{2}\\)</p></div>",
     "familj": "Koordinater och vinklar i enhetscirkeln",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "flera_delar",
     "rättSvar": [
-      "-sqrt(2)/2",
-      "-sqrt(2)/2"
+      "-1/2",
+      "-sqrt(3)/2"
     ],
     "tolerans": [
       null,
@@ -65997,15 +66299,15 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Figuren visar en punkt på enhetscirkeln.</p><span class=\"fig bred\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"370\" height=\"310\" viewBox=\"0 0 370 310\" style=\"max-width:100%;height:auto\" role=\"img\" aria-label=\"Enhetscirkel med vinkeln 330 grader\"><rect x=\"1\" y=\"1\" width=\"368\" height=\"308\" rx=\"10\" fill=\"#fff\" stroke=\"#e4e3e6\" /><line x1=\"45\" y1=\"155\" x2=\"330\" y2=\"155\" stroke=\"#222\" stroke-width=\"2\" /><polygon points=\"330,155 319,150 319,160\" fill=\"#222\" /><line x1=\"175\" y1=\"285\" x2=\"175\" y2=\"35\" stroke=\"#222\" stroke-width=\"2\" /><polygon points=\"175,35 170,46 180,46\" fill=\"#222\" /><circle cx=\"175\" cy=\"155\" r=\"105\" fill=\"none\" stroke=\"#333\" stroke-width=\"2\" /><line x1=\"175\" y1=\"155\" x2=\"265.9\" y2=\"207.5\" stroke=\"#555\" stroke-width=\"2\" /><circle cx=\"265.9\" cy=\"207.5\" r=\"5\" fill=\"#222\" /><path d=\"M 213.0 155.0 L 212.9 151.7 L 212.4 148.4 L 211.7 145.2 L 210.7 142.0 L 209.4 138.9 L 207.9 136.0 L 206.1 133.2 L 204.1 130.6 L 201.9 128.1 L 199.4 125.9 L 196.8 123.9 L 194.0 122.1 L 191.1 120.6 L 188.0 119.3 L 184.8 118.3 L 181.6 117.6 L 178.3 117.1 L 175.0 117.0 L 171.7 117.1 L 168.4 117.6 L 165.2 118.3 L 162.0 119.3 L 158.9 120.6 L 156.0 122.1 L 153.2 123.9 L 150.6 125.9 L 148.1 128.1 L 145.9 130.6 L 143.9 133.2 L 142.1 136.0 L 140.6 138.9 L 139.3 142.0 L 138.3 145.2 L 137.6 148.4 L 137.1 151.7 L 137.0 155.0 L 137.1 158.3 L 137.6 161.6 L 138.3 164.8 L 139.3 168.0 L 140.6 171.1 L 142.1 174.0 L 143.9 176.8 L 145.9 179.4 L 148.1 181.9 L 150.6 184.1 L 153.2 186.1 L 156.0 187.9 L 158.9 189.4 L 162.0 190.7 L 165.2 191.7 L 168.4 192.4 L 171.7 192.9 L 175.0 193.0 L 178.3 192.9 L 181.6 192.4 L 184.8 191.7 L 188.0 190.7 L 191.1 189.4 L 194.0 187.9 L 196.8 186.1 L 199.4 184.1 L 201.9 181.9 L 204.1 179.4 L 206.1 176.8 L 207.9 174.0\" fill=\"none\" stroke=\"#555\" stroke-width=\"1.8\" /><text x=\"126.7\" y=\"147.1\" font-size=\"14\" stroke=\"#fff\" stroke-width=\"3.1\" stroke-linejoin=\"round\" paint-order=\"stroke\">330°</text><text x=\"337\" y=\"161\" font-size=\"14\" font-style=\"italic\">x</text><text x=\"164\" y=\"28\" font-size=\"14\" font-style=\"italic\">y</text></svg></span><p>Bestäm \\(\\cos 330^\\circ\\) och \\(\\sin 330^\\circ\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(330^\\circ\\) ligger i fjärde kvadranten, referensvinkel \\(30^\\circ\\)</p><p>\\(x\\) positiv, \\(y\\) negativ.</p></li><li><p class=\"facit-rubrik\">Värdena för \\(30^\\circ\\) med rätt tecken</p><div class=\"facit-matte\">\\[\\cos330^\\circ=\\frac{\\sqrt3}{2},\\qquad\\sin330^\\circ=-\\frac12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\cos330^\\circ=\\tfrac{\\sqrt3}{2}\\), \\(\\sin330^\\circ=-\\tfrac12\\)</p></div>",
+    "t": "<p>Figuren visar en punkt på enhetscirkeln.</p><span class=\"fig bred\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"370\" height=\"310\" viewBox=\"0 0 370 310\" style=\"max-width:100%;height:auto\" role=\"img\" aria-label=\"Enhetscirkel med vinkeln 300 grader\"><rect x=\"1\" y=\"1\" width=\"368\" height=\"308\" rx=\"10\" fill=\"#fff\" stroke=\"#e4e3e6\" /><line x1=\"45\" y1=\"155\" x2=\"330\" y2=\"155\" stroke=\"#222\" stroke-width=\"2\" /><polygon points=\"330,155 319,150 319,160\" fill=\"#222\" /><line x1=\"175\" y1=\"285\" x2=\"175\" y2=\"35\" stroke=\"#222\" stroke-width=\"2\" /><polygon points=\"175,35 170,46 180,46\" fill=\"#222\" /><circle cx=\"175\" cy=\"155\" r=\"105\" fill=\"none\" stroke=\"#333\" stroke-width=\"2\" /><line x1=\"175\" y1=\"155\" x2=\"227.5\" y2=\"245.9\" stroke=\"#555\" stroke-width=\"2\" /><circle cx=\"227.5\" cy=\"245.9\" r=\"5\" fill=\"#222\" /><path d=\"M 213.0 155.0 L 212.9 151.7 L 212.4 148.4 L 211.7 145.2 L 210.7 142.0 L 209.4 138.9 L 207.9 136.0 L 206.1 133.2 L 204.1 130.6 L 201.9 128.1 L 199.4 125.9 L 196.8 123.9 L 194.0 122.1 L 191.1 120.6 L 188.0 119.3 L 184.8 118.3 L 181.6 117.6 L 178.3 117.1 L 175.0 117.0 L 171.7 117.1 L 168.4 117.6 L 165.2 118.3 L 162.0 119.3 L 158.9 120.6 L 156.0 122.1 L 153.2 123.9 L 150.6 125.9 L 148.1 128.1 L 145.9 130.6 L 143.9 133.2 L 142.1 136.0 L 140.6 138.9 L 139.3 142.0 L 138.3 145.2 L 137.6 148.4 L 137.1 151.7 L 137.0 155.0 L 137.1 158.3 L 137.6 161.6 L 138.3 164.8 L 139.3 168.0 L 140.6 171.1 L 142.1 174.0 L 143.9 176.8 L 145.9 179.4 L 148.1 181.9 L 150.6 184.1 L 153.2 186.1 L 156.0 187.9 L 158.9 189.4 L 162.0 190.7 L 165.2 191.7 L 168.4 192.4 L 171.7 192.9 L 175.0 193.0 L 178.3 192.9 L 181.6 192.4 L 184.8 191.7 L 188.0 190.7 L 191.1 189.4 L 194.0 187.9\" fill=\"none\" stroke=\"#555\" stroke-width=\"1.8\" /><text x=\"124.8\" y=\"131.0\" text-anchor=\"middle\" font-size=\"14\" stroke=\"#fff\" stroke-width=\"3.1\" stroke-linejoin=\"round\" paint-order=\"stroke\">300°</text><text x=\"337\" y=\"161\" font-size=\"14\" font-style=\"italic\">x</text><text x=\"164\" y=\"28\" font-size=\"14\" font-style=\"italic\">y</text></svg></span><p>Bestäm \\(\\cos 300^\\circ\\) och \\(\\sin 300^\\circ\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(300^\\circ\\) ligger i fjärde kvadranten, referensvinkel \\(60^\\circ\\)</p><p>\\(x\\) positiv, \\(y\\) negativ.</p></li><li><p class=\"facit-rubrik\">Värdena för \\(60^\\circ\\) med rätt tecken</p><div class=\"facit-matte\">\\[\\cos300^\\circ=\\frac12,\\qquad\\sin300^\\circ=-\\frac{\\sqrt3}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\cos300^\\circ=\\tfrac12\\), \\(\\sin300^\\circ=-\\tfrac{\\sqrt3}{2}\\)</p></div>",
     "familj": "Koordinater och vinklar i enhetscirkeln",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "flera_delar",
     "rättSvar": [
-      "sqrt(3)/2",
-      "-1/2"
+      "1/2",
+      "-sqrt(3)/2"
     ],
     "tolerans": [
       null,
@@ -66075,20 +66377,20 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Bestäm exakt med hjälp av enhetscirkeln:</p><p>\\[\\cos 135^\\circ.\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(135^\\circ\\) ligger i andra kvadranten, referensvinkel \\(45^\\circ\\)</p><p>Cosinus (x-koordinaten) är negativ.</p></li><li><p class=\"facit-rubrik\">Cosinus för \\(45^\\circ\\) med minustecken</p><div class=\"facit-matte\">\\[\\cos135^\\circ=-\\frac{\\sqrt2}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-\\dfrac{\\sqrt2}{2}\\)</p></div>",
+    "t": "<p>Bestäm exakt med hjälp av enhetscirkeln:</p><p>\\[\\sin 135^\\circ.\\]</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(135^\\circ\\) ligger i andra kvadranten, referensvinkel \\(45^\\circ\\)</p><p>Sinus (\\(y\\)-koordinaten) är positiv.</p></li><li><p class=\"facit-rubrik\">Sinus för \\(135^\\circ\\) är lika med sinus för \\(45^\\circ\\)</p><div class=\"facit-matte\">\\[\\sin135^\\circ=\\frac{\\sqrt2}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{\\sqrt2}{2}\\)</p></div>",
     "familj": "Koordinater och vinklar i enhetscirkeln",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "uttryck",
-    "rättSvar": "-sqrt(2)/2",
+    "rättSvar": "sqrt(2)/2",
     "tolerans": null,
     "självrättning": true,
     "formaga": [
       "procedur",
       "begrepp"
     ],
-    "ledtrad": "<p>Vilken vinkel i första kvadranten har sin punkt speglad i \\(y\\)-axeln här? Vilket tecken har \\(x\\)-koordinaten i andra kvadranten?</p>",
+    "ledtrad": "<p>Vilken vinkel i första kvadranten har sin punkt speglad i \\(y\\)-axeln här? Vilket tecken har \\(y\\)-koordinaten i andra kvadranten?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -66196,7 +66498,8 @@ window.BANKMATO1 = [
     "svarFormat": "numeriskt",
     "omrTidigare": [
       "triangelsatser"
-    ]
+    ],
+    "svarEnhet": "cm"
   },
   {
     "id": "4.285",
@@ -66226,7 +66529,8 @@ window.BANKMATO1 = [
     "svarFormat": "numeriskt",
     "omrTidigare": [
       "triangelsatser"
-    ]
+    ],
+    "svarEnhet": "cm"
   },
   {
     "id": "4.286",
@@ -66256,7 +66560,8 @@ window.BANKMATO1 = [
     "svarFormat": "numeriskt",
     "omrTidigare": [
       "triangelsatser"
-    ]
+    ],
+    "svarEnhet": "cm"
   },
   {
     "id": "4.287",
@@ -66318,7 +66623,8 @@ window.BANKMATO1 = [
     "svarFormat": "numeriskt",
     "omrTidigare": [
       "triangelsatser"
-    ]
+    ],
+    "svarEnhet": "°"
   },
   {
     "id": "4.289",
@@ -66349,7 +66655,8 @@ window.BANKMATO1 = [
     "svarFormat": "numeriskt",
     "omrTidigare": [
       "triangelsatser"
-    ]
+    ],
+    "svarEnhet": "°"
   },
   {
     "id": "4.290",
@@ -66379,7 +66686,8 @@ window.BANKMATO1 = [
     "svarFormat": "numeriskt",
     "omrTidigare": [
       "triangelsatser"
-    ]
+    ],
+    "svarEnhet": "cm"
   },
   {
     "id": "4.291",
@@ -66409,7 +66717,8 @@ window.BANKMATO1 = [
     "svarFormat": "numeriskt",
     "omrTidigare": [
       "triangelsatser"
-    ]
+    ],
+    "svarEnhet": "cm"
   },
   {
     "id": "4.292",
@@ -66442,7 +66751,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna triangelarea med två sidor och mellanliggande vinkel"
-    ]
+    ],
+    "svarEnhet": "cm²"
   },
   {
     "id": "4.293",
@@ -66707,6 +67017,10 @@ window.BANKMATO1 = [
     "spel": true,
     "familjTidigare": [
       "Använda geometriska summor i tillämpningar"
+    ],
+    "svarEnhet": [
+      null,
+      "cm"
     ]
   },
   {
@@ -66958,10 +67272,15 @@ window.BANKMATO1 = [
     "svarEtiketter": [
       "antal A",
       "antal B",
-      "maximal vinst (kr)"
+      "maximal vinst"
     ],
     "familjTidigare": [
       "Optimera en målfunktion grafiskt"
+    ],
+    "svarEnhet": [
+      null,
+      null,
+      "kr"
     ]
   },
   {
@@ -67393,7 +67712,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Bestämma avstånd och sidor i trianglar"
-    ]
+    ],
+    "svarEnhet": "km"
   },
   {
     "id": "4.404",
@@ -67948,7 +68268,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Triangelsatser i indirekt avståndsmätning"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "4.422",
@@ -68509,7 +68830,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Lösa exponentialmodell"
-    ]
+    ],
+    "svarEnhet": "år"
   },
   {
     "id": "2.544",
@@ -68544,7 +68866,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Tolka derivata i exponentialmodell"
-    ]
+    ],
+    "svarEnhet": "cm/år"
   },
   {
     "id": "2.545",
@@ -69003,7 +69326,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Genomsnittlig förändringshastighet i modell"
-    ]
+    ],
+    "svarEnhet": "g"
   },
   {
     "id": "2.552",
@@ -69085,7 +69409,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=3x^4-12x\\). Bestäm det \\(x\\)-värde där grafen har en horisontell tangent.</p>",
+    "t": "<p>Bestäm det \\(x\\)-värde där grafen till \\(f(x)=3x^4-12x\\) har en horisontell tangent.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Horisontell tangent betyder \\(f'(x)=0\\)</p><div class=\"facit-matte\">\\[f'(x)=12x^3-12\\]</div></li><li><p class=\"facit-rubrik\">Dela med 12 och dra kubikroten</p><div class=\"facit-matte\">\\[12x^3=12\\quad\\Rightarrow\\quad x^3=1\\quad\\Rightarrow\\quad x=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=1\\)</p></div>",
     "familj": "Lösa ekvationer med derivata",
     "geogebra": false,
@@ -69518,7 +69842,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Exponentialmodell"
-    ]
+    ],
+    "svarEnhet": "°C"
   },
   {
     "id": "2.571",
@@ -71075,7 +71400,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Från acceleration till sträcka med startvillkor"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "3.784",
@@ -71219,6 +71545,10 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Optimera rektangel med omkretsvillkor"
+    ],
+    "svarEnhet": [
+      "cm",
+      "cm"
     ]
   },
   {
@@ -71518,7 +71848,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=2x+2\\). För vilket \\(x\\) gäller \\(f(x)=8\\)?</p>",
+    "t": "<p>För vilket \\(x\\) gäller \\(f(x)=8\\) då \\(f(x)=2x+2\\)?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(f(x)=8\\) ger en ekvation</p><div class=\"facit-matte\">\\[2x+2=8\\]</div></li><li><p class=\"facit-rubrik\">Dra bort 2 från båda leden</p><div class=\"facit-matte\">\\[2x=6\\]</div></li><li><p class=\"facit-rubrik\">Dela båda leden med 2</p><div class=\"facit-matte\">\\[x=3\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: \\(f(3)\\) ska bli 8</p><div class=\"facit-matte\">\\[f(3)=2\\cdot3+2=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3\\)</p></div>",
     "familj": "Funktionsvärden",
     "geogebra": false,
@@ -72024,7 +72354,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=-(x-3)^2+7\\). Bestäm funktionens största värde.</p>",
+    "t": "<p>Bestäm det största värdet av \\(f(x)=-(x-3)^2+7\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(-(x-3)^2\\) är aldrig positivt</p><div class=\"facit-matte\">\\[-(x-3)^2\\le0\\]</div></li><li><p class=\"facit-rubrik\">Största värdet när kvadraten är 0</p><div class=\"facit-matte\">\\[x=3:\\quad f(3)=-0+7=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7</p></div>",
     "familj": "Andragradsfunktioner och extremvärden",
     "geogebra": false,
@@ -72575,7 +72905,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna och tolka gränsvärden"
-    ]
+    ],
+    "svarEnhet": "kr"
   },
   {
     "id": "1.516",
@@ -72692,7 +73023,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=3x+5\\). För vilket \\(x\\) är \\(f(x)=11\\)?</p>",
+    "t": "<p>För vilket \\(x\\) är \\(f(x)=11\\) då \\(f(x)=3x+5\\)?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(f(x)=11\\) ger en ekvation</p><div class=\"facit-matte\">\\[3x+5=11\\]</div></li><li><p class=\"facit-rubrik\">Dra bort 5 från båda leden</p><div class=\"facit-matte\">\\[3x=6\\]</div></li><li><p class=\"facit-rubrik\">Dela båda leden med 3</p><div class=\"facit-matte\">\\[x=2\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: \\(f(2)\\) ska bli 11</p><div class=\"facit-matte\">\\[f(2)=3\\cdot2+5=11\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=2\\)</p></div>",
     "familj": "Funktionsvärden",
     "geogebra": false,
@@ -73392,7 +73723,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^2\\). Bestäm förändringskvoten mellan \\(x=1\\) och \\(x=3\\).</p>",
+    "t": "<p>Bestäm förändringskvoten för \\(f(x)=x^2\\) mellan \\(x=1\\) och \\(x=3\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadrera ändpunkterna</p><div class=\"facit-matte\">\\[f(1)=1,\\qquad f(3)=9\\]</div></li><li><p class=\"facit-rubrik\">Ändringskvot: \\(\\dfrac{\\Delta y}{\\Delta x}=\\dfrac{f(b)-f(a)}{b-a}\\)</p><div class=\"facit-matte\">\\[\\frac{9-1}{3-1}=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4</p></div>",
     "familj": "Förändringskvot och sekantens lutning",
     "geogebra": false,
@@ -73595,7 +73926,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=3x^2\\). Bestäm den momentana förändringshastigheten vid \\(x=2\\).</p>",
+    "t": "<p>Bestäm den momentana förändringshastigheten för \\(f(x)=3x^2\\) vid \\(x=2\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Momentan förändringshastighet är \\(f'(x)\\)</p><div class=\"facit-matte\">\\[f'(x)=6x\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=2\\)</p><div class=\"facit-matte\">\\[f'(2)=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12</p></div>",
     "familj": "Derivata som tangentens lutning",
     "geogebra": false,
@@ -73787,7 +74118,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Analysera rörelse och förändringshastighet med derivata"
-    ]
+    ],
+    "svarEnhet": "m/s"
   },
   {
     "id": "2.590",
@@ -73822,7 +74154,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Analysera rörelse och förändringshastighet med derivata"
-    ]
+    ],
+    "svarEnhet": "m/s"
   },
   {
     "id": "2.591",
@@ -73967,7 +74300,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=ax^3\\). Bestäm \\(a\\) om \\(f'(2)=24\\).</p>",
+    "t": "<p>Bestäm \\(a\\) om \\(f(x)=ax^3\\) och \\(f'(2)=24\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera med \\(a\\) kvar</p><div class=\"facit-matte\">\\[f'(x)=3ax^2\\quad\\Rightarrow\\quad f'(2)=12a\\]</div></li><li><p class=\"facit-rubrik\">Sätt lika med 24</p><div class=\"facit-matte\">\\[12a=24\\quad\\Rightarrow\\quad a=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=2\\)</p></div>",
     "familj": "Parameterproblem med derivata",
     "geogebra": false,
@@ -73998,7 +74331,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^3+ax\\). Bestäm \\(a\\) om \\(f'(1)=7\\).</p>",
+    "t": "<p>Bestäm \\(a\\) om \\(f(x)=x^3+ax\\) och \\(f'(1)=7\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(a\\) är en konstant koefficient till \\(x\\)</p><div class=\"facit-matte\">\\[f'(x)=3x^2+a\\quad\\Rightarrow\\quad f'(1)=3+a\\]</div></li><li><p class=\"facit-rubrik\">Sätt lika med 7</p><div class=\"facit-matte\">\\[3+a=7\\quad\\Rightarrow\\quad a=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=4\\)</p></div>",
     "familj": "Parameterproblem med derivata",
     "geogebra": false,
@@ -74097,7 +74430,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=ax^2+3\\). Bestäm \\(a\\) om \\(f'(2)=12\\).</p>",
+    "t": "<p>Bestäm \\(a\\) om \\(f(x)=ax^2+3\\) och \\(f'(2)=12\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konstanten 3 försvinner</p><div class=\"facit-matte\">\\[f'(x)=2ax\\quad\\Rightarrow\\quad f'(2)=4a\\]</div></li><li><p class=\"facit-rubrik\">Sätt lika med 12</p><div class=\"facit-matte\">\\[4a=12\\quad\\Rightarrow\\quad a=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=3\\)</p></div>",
     "familj": "Parameterproblem med derivata",
     "geogebra": false,
@@ -74128,7 +74461,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^3+ax^2\\). Bestäm \\(a\\) om \\(f'(1)=7\\).</p>",
+    "t": "<p>Bestäm \\(a\\) om \\(f(x)=x^3+ax^2\\) och \\(f'(1)=7\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera med \\(a\\) kvar</p><div class=\"facit-matte\">\\[f'(x)=3x^2+2ax\\quad\\Rightarrow\\quad f'(1)=3+2a\\]</div></li><li><p class=\"facit-rubrik\">Sätt lika med 7</p><div class=\"facit-matte\">\\[3+2a=7\\quad\\Rightarrow\\quad a=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=2\\)</p></div>",
     "familj": "Parameterproblem med derivata",
     "geogebra": false,
@@ -74181,7 +74514,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Analysera rörelse och förändringshastighet med derivata"
-    ]
+    ],
+    "svarEnhet": "m/s"
   },
   {
     "id": "2.602",
@@ -74738,7 +75072,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^2-2x\\). Bestäm den genomsnittliga förändringshastigheten från \\(x=1\\) till \\(x=4\\).</p>",
+    "t": "<p>Bestäm den genomsnittliga förändringshastigheten för \\(f(x)=x^2-2x\\) från \\(x=1\\) till \\(x=4\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna \\(f(1)\\) och \\(f(4)\\)</p><div class=\"facit-matte\">\\[f(1)=1-2=-1,\\qquad f(4)=16-8=8\\]</div></li><li><p class=\"facit-rubrik\">Dela ändringen i f med ändringen i \\(x\\)</p><div class=\"facit-matte\">\\[\\frac{8-(-1)}{4-1}=\\frac93=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3</p></div>",
     "familj": "Förändringskvot och sekantens lutning",
     "geogebra": false,
@@ -74838,7 +75172,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Analysera rörelse och förändringshastighet med derivata"
-    ]
+    ],
+    "svarEnhet": "m/s"
   },
   {
     "id": "2.621",
@@ -75540,7 +75875,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^3-3x\\). Vid vilket \\(x\\)-värde har \\(f\\) en lokal maximipunkt?</p>",
+    "t": "<p>Vid vilket \\(x\\)-värde har \\(f(x)=x^3-3x\\) en lokal maximipunkt?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera, bryt ut 3 och använd konjugatregeln</p><div class=\"facit-matte\">\\[f'(x)=3x^2-3=3(x-1)(x+1)\\]</div></li><li><p class=\"facit-rubrik\">Teckentabell: \\(f'\\) är negativ mellan \\(-1\\) och 1</p><div class=\"facit-matte\">\\[\\begin{array}{c|ccccc}x &  & -1 &  & 1 & \\\\ \\hline f'(x) & + & 0 & - & 0 & +\\\\ f(x) & \\nearrow & \\text{max} & \\searrow & \\text{min} & \\nearrow\\end{array}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-1\\)</p></div>",
     "familj": "Bestämma extrempunkter",
     "geogebra": false,
@@ -75574,7 +75909,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^3-12x\\). Vid vilket positivt \\(x\\)-värde har \\(f\\) en lokal minimipunkt?</p>",
+    "t": "<p>Vid vilket positivt \\(x\\)-värde har \\(f(x)=x^3-12x\\) en lokal minimipunkt?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera, bryt ut 3 och använd konjugatregeln</p><div class=\"facit-matte\">\\[f'(x)=3x^2-12=3(x-2)(x+2)\\]</div></li><li><p class=\"facit-rubrik\">Teckentabell: \\(f'\\) är negativ mellan \\(-2\\) och 2</p><div class=\"facit-matte\">\\[\\begin{array}{c|ccccc}x &  & -2 &  & 2 & \\\\ \\hline f'(x) & + & 0 & - & 0 & +\\\\ f(x) & \\nearrow & \\text{max} & \\searrow & \\text{min} & \\nearrow\\end{array}\\]</div><p>Från − till + vid \\(x=2\\): minimipunkt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=2\\)</p></div>",
     "familj": "Bestämma extrempunkter",
     "geogebra": false,
@@ -76110,7 +76445,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Derivata som förändringshastighet och tangentlutning"
-    ]
+    ],
+    "svarEnhet": "°C/h"
   },
   {
     "id": "2.658",
@@ -77074,7 +77410,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Derivata som förändringshastighet och tangentlutning"
-    ]
+    ],
+    "svarEnhet": "m/s"
   },
   {
     "id": "2.683",
@@ -77121,15 +77458,15 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^3-3x^2-9x\\).</p><p>Lös ekvationen \\(f'(x)=0\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm derivatan med verktyget</p><div class=\"facit-matte\">\\[f'(x)=3x^2-6x-9\\]</div></li><li><p class=\"facit-rubrik\">Lös \\(f'(x)=0\\) med verktyget</p><div class=\"facit-matte\">\\[3x^2-6x-9=0\\quad\\Rightarrow\\quad x=-1\\ \\text{eller}\\ x=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-1\\) och \\(x=3\\)</p></div>",
+    "t": "<p>Lös ekvationen \\(f'(x)=0\\) då \\(f(x)=x^3-6x^2-15x\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm derivatan med verktyget</p><div class=\"facit-matte\">\\[f'(x)=3x^2-12x-15\\]</div></li><li><p class=\"facit-rubrik\">Lös \\(f'(x)=0\\) med verktyget</p><div class=\"facit-matte\">\\[3x^2-12x-15=0\\quad\\Rightarrow\\quad x=-1\\ \\text{eller}\\ x=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-1\\) och \\(x=5\\)</p></div>",
     "familj": "Analysera funktioner med digitalt verktyg",
     "geogebra": true,
     "miniräknare": true,
     "svarstyp": "flera_delar",
     "rättSvar": [
       -1,
-      3
+      5
     ],
     "tolerans": [
       1e-09,
@@ -77272,7 +77609,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=2-(x+3)^2\\). Bestäm funktionens största värde.</p>",
+    "t": "<p>Bestäm det största värdet av \\(f(x)=2-(x+3)^2\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En kvadrat är minst 0: \\((x+3)^2\\ge0\\)</p><p>Uttrycket \\(2-(x+3)^2\\) blir störst när kvadraten är 0, alltså vid \\(x=-3\\).</p></li><li><p class=\"facit-rubrik\">Största värdet när \\(x=-3\\)</p><div class=\"facit-matte\">\\[f(-3)=2-0=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2</p></div>",
     "familj": "Största och minsta värde på ett intervall",
     "geogebra": false,
@@ -77329,7 +77666,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Optimera geometriska tillämpningar med derivata"
-    ]
+    ],
+    "svarEnhet": "cm"
   },
   {
     "id": "2.690",
@@ -77968,7 +78306,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=2^x\\). Bestäm \\(f'(0)\\) exakt.</p>",
+    "t": "<p>Bestäm \\(f'(0)\\) exakt då \\(f(x)=2^x\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(a^x\\): \\((a^x)'=a^x\\ln a\\)</p><div class=\"facit-matte\">\\[f'(x)=2^x\\ln2\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=0\\): \\(2^0=1\\)</p><div class=\"facit-matte\">\\[f'(0)=\\ln2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\ln2\\)</p></div>",
     "familj": "Derivera a^x",
     "geogebra": false,
@@ -78127,7 +78465,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna och tolka förändringskvot"
-    ]
+    ],
+    "svarEnhet": "m/s"
   },
   {
     "id": "2.709",
@@ -78610,7 +78949,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Derivata i sönderfallsmodell"
-    ]
+    ],
+    "svarEnhet": "g/h"
   },
   {
     "id": "2.721",
@@ -78645,7 +78985,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Derivata i sönderfallsmodell"
-    ]
+    ],
+    "svarEnhet": "mg/dygn"
   },
   {
     "id": "2.722",
@@ -79201,7 +79542,8 @@ window.BANKMATO1 = [
     "svarFormat": "numeriskt",
     "omrTidigare": [
       "exponential_ln_derivata"
-    ]
+    ],
+    "svarEnhet": "år"
   },
   {
     "id": "2.735",
@@ -79263,7 +79605,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Hastighet som derivata"
-    ]
+    ],
+    "svarEnhet": "m/s"
   },
   {
     "id": "2.737",
@@ -79723,7 +80066,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna sträcka och förflyttning från hastighet"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "3.795",
@@ -79826,7 +80170,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Optimera tillämpade andragradsmodeller"
-    ]
+    ],
+    "svarEnhet": "s"
   },
   {
     "id": "3.798",
@@ -81461,7 +81806,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Hastighet som derivata och riktningsbyte"
-    ]
+    ],
+    "svarEnhet": "m/s"
   },
   {
     "id": "3.842",
@@ -81495,7 +81841,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Hastighet som derivata och riktningsbyte"
-    ]
+    ],
+    "svarEnhet": "m/s"
   },
   {
     "id": "3.843",
@@ -81576,7 +81923,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=-(x-18)^2+5\\). Vid vilket \\(x\\)-värde får funktionen sitt största värde?</p>",
+    "t": "<p>Vid vilket \\(x\\)-värde har \\(f(x)=-(x-18)^2+5\\) sitt största värde?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En kvadrat är aldrig negativ, så \\(-(x-h)^2\\le0\\)</p><p>\\(-(x-18)^2\\) är 0 när \\(x=18\\) och negativ annars.</p></li><li><p class=\"facit-rubrik\">Största värdet vid \\(x=18\\)</p><div class=\"facit-matte\">\\[f(18)=0+5=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 18</p></div>",
     "familj": "Extremvärden och värdemängd",
     "geogebra": false,
@@ -81678,7 +82025,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=-(x-16)^2+17\\). Vid vilket \\(x\\)-värde får funktionen sitt största värde?</p>",
+    "t": "<p>Vid vilket \\(x\\)-värde har \\(f(x)=-(x-16)^2+17\\) sitt största värde?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En kvadrat är aldrig negativ, så \\(-(x-h)^2\\le0\\)</p><p>\\(-(x-16)^2\\) är 0 när \\(x=16\\) och negativ annars.</p></li><li><p class=\"facit-rubrik\">Största värdet vid \\(x=16\\)</p><div class=\"facit-matte\">\\[f(16)=0+17=17\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 16</p></div>",
     "familj": "Extremvärden och värdemängd",
     "geogebra": false,
@@ -81762,7 +82109,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Tolka derivatan i en modell"
-    ]
+    ],
+    "svarEnhet": "m/s"
   },
   {
     "id": "3.851",
@@ -82334,7 +82682,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=-(x-10)^2+8\\). Vid vilket \\(x\\)-värde får funktionen sitt största värde?</p>",
+    "t": "<p>Vid vilket \\(x\\)-värde har \\(f(x)=-(x-10)^2+8\\) sitt största värde?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En kvadrat är aldrig negativ, så \\(-(x-h)^2\\le0\\)</p><p>\\(-(x-10)^2\\) är 0 när \\(x=10\\) och negativ annars.</p></li><li><p class=\"facit-rubrik\">Största värdet vid \\(x=10\\)</p><div class=\"facit-matte\">\\[f(10)=0+8=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10</p></div>",
     "familj": "Extremvärden och värdemängd",
     "geogebra": false,
@@ -82750,7 +83098,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=-(x-4)^2+5\\). Vilket är funktionens största värde?</p>",
+    "t": "<p>Vilket är det största värdet av \\(f(x)=-(x-4)^2+5\\)?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En kvadrat är aldrig negativ, så \\(-(x-h)^2\\le0\\): \\(f(x)\\le5\\)</p><p>Likhet när kvadraten är 0, alltså vid \\(x=4\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5</p></div>",
     "familj": "Extremvärden och värdemängd",
     "geogebra": false,
@@ -83301,7 +83649,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=(x-2)^2+6\\). Vid vilket \\(x\\)-värde får funktionen sitt minsta värde?</p>",
+    "t": "<p>Vid vilket \\(x\\)-värde har \\(f(x)=(x-2)^2+6\\) sitt minsta värde?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En kvadrat är minst 0: \\((x-2)^2\\ge0\\)</p><p>Kvadraten är 0 när \\(x=2\\), och då är \\(f\\) minst.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2</p></div>",
     "familj": "Extremvärden och värdemängd",
     "geogebra": false,
@@ -83689,7 +84037,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Förflyttning och sträcka från hastighetsgraf"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "3.904",
@@ -83735,7 +84084,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=-(x-3)^2+12\\). Vilket är funktionens största värde?</p>",
+    "t": "<p>Vilket är det största värdet av \\(f(x)=-(x-3)^2+12\\)?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En kvadrat är aldrig negativ, så \\(-(x-h)^2\\le0\\): \\(f(x)\\le12\\)</p><p>Likhet när \\(x=3\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12</p></div>",
     "familj": "Extremvärden och värdemängd",
     "geogebra": false,
@@ -84251,7 +84600,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=(x-3)^2+6\\). Vid vilket \\(x\\)-värde får funktionen sitt minsta värde?</p>",
+    "t": "<p>Vid vilket \\(x\\)-värde har \\(f(x)=(x-3)^2+6\\) sitt minsta värde?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En kvadrat är minst 0: \\((x-3)^2\\ge0\\)</p><p>Kvadraten är 0 när \\(x=3\\), och då är \\(f\\) minst.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3</p></div>",
     "familj": "Extremvärden och värdemängd",
     "geogebra": false,
@@ -84285,7 +84634,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=(x-12)^2+29\\). Vid vilket \\(x\\)-värde får funktionen sitt minsta värde?</p>",
+    "t": "<p>Vid vilket \\(x\\)-värde har \\(f(x)=(x-12)^2+29\\) sitt minsta värde?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En kvadrat är minst 0: \\((x-12)^2\\ge0\\)</p><p>Kvadraten är 0 när \\(x=12\\), och då är \\(f\\) minst.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12</p></div>",
     "familj": "Extremvärden och värdemängd",
     "geogebra": false,
@@ -84753,7 +85102,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=-(x-6)^2+12\\). Vilket är funktionens största värde?</p>",
+    "t": "<p>Vilket är det största värdet av \\(f(x)=-(x-6)^2+12\\)?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En kvadrat är aldrig negativ, så \\(-(x-h)^2\\le0\\): \\(f(x)\\le12\\)</p><p>Likhet när \\(x=6\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12</p></div>",
     "familj": "Extremvärden och värdemängd",
     "geogebra": false,
@@ -84877,7 +85226,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Geometrisk optimering med linjevillkor"
-    ]
+    ],
+    "svarEnhet": "cm²"
   },
   {
     "id": "3.936",
@@ -84889,7 +85239,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=-(x-4)^2+3\\). Vilket är funktionens största värde?</p>",
+    "t": "<p>Vilket är det största värdet av \\(f(x)=-(x-4)^2+3\\)?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En kvadrat är aldrig negativ, så \\(-(x-h)^2\\le0\\): \\(f(x)\\le3\\)</p><p>Likhet när \\(x=4\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3</p></div>",
     "familj": "Extremvärden och värdemängd",
     "geogebra": false,
@@ -85013,7 +85363,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Maximera intäkt från linjär efterfrågemodell"
-    ]
+    ],
+    "svarEnhet": "m/s"
   },
   {
     "id": "3.940",
@@ -85047,7 +85398,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Maximera intäkt från linjär efterfrågemodell"
-    ]
+    ],
+    "svarEnhet": "m/s"
   },
   {
     "id": "3.941",
@@ -85081,7 +85433,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Optimera geometriska tillämpningar med derivata"
-    ]
+    ],
+    "svarEnhet": "m/s"
   },
   {
     "id": "3.942",
@@ -85460,7 +85813,8 @@ window.BANKMATO1 = [
     "svarstyp": "numeriskt",
     "rättSvar": 2,
     "tolerans": null,
-    "svarFormat": "numeriskt"
+    "svarFormat": "numeriskt",
+    "svarEnhet": "°C/h"
   },
   {
     "id": "3.953",
@@ -85529,7 +85883,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Maximera rektangel i halvcirkel"
-    ]
+    ],
+    "svarEnhet": "m/s"
   },
   {
     "id": "3.955",
@@ -86582,7 +86937,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Två odlingsrutor mot mur"
-    ]
+    ],
+    "svarEnhet": "m/s"
   },
   {
     "id": "3.984",
@@ -86686,7 +87042,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Minimera material för cylinder utan lock"
-    ]
+    ],
+    "svarEnhet": "m/s"
   },
   {
     "id": "3.987",
@@ -86755,7 +87112,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Minimera avstånd till parabel"
-    ]
+    ],
+    "svarEnhet": "m/s"
   },
   {
     "id": "3.989",
@@ -86789,7 +87147,8 @@ window.BANKMATO1 = [
     "svarstyp": "numeriskt",
     "rättSvar": 2,
     "tolerans": null,
-    "svarFormat": "numeriskt"
+    "svarFormat": "numeriskt",
+    "svarEnhet": "°C/h"
   },
   {
     "id": "3.990",
@@ -88641,7 +89000,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Tolka integral av hastighet"
-    ]
+    ],
+    "svarEnhet": "mm"
   },
   {
     "id": "3.1042",
@@ -88843,7 +89203,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Ackumulera förändringshastighet med integral"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "3.1048",
@@ -89024,7 +89385,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=-(x-5)^2+10\\). Vilket är funktionens största värde?</p>",
+    "t": "<p>Vilket är det största värdet av \\(f(x)=-(x-5)^2+10\\)?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En kvadrat är aldrig negativ, så \\(-(x-h)^2\\le0\\): \\(f(x)\\le10\\)</p><p>Likhet när \\(x=5\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10</p></div>",
     "familj": "Extremvärden och värdemängd",
     "geogebra": false,
@@ -89332,7 +89693,8 @@ window.BANKMATO1 = [
     "svarFormat": "numeriskt",
     "omrTidigare": [
       "triangelsatser"
-    ]
+    ],
+    "svarEnhet": "cm"
   },
   {
     "id": "4.431",
@@ -89524,7 +89886,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna areor i trigonometriska tillämpningar"
-    ]
+    ],
+    "svarEnhet": "cm²"
   },
   {
     "id": "4.437",
@@ -89622,7 +89985,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Trigonometrisk problemlösning och metodval"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "4.480",
@@ -89788,7 +90152,8 @@ window.BANKMATO1 = [
     "svarFormat": "numeriskt",
     "omrTidigare": [
       "triangelsatser"
-    ]
+    ],
+    "svarEnhet": "cm"
   },
   {
     "id": "4.481",
@@ -90016,7 +90381,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Analysera det tvetydiga fallet i sinussatsen"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "4.482",
@@ -90127,7 +90493,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Generalisera areasatsen"
-    ]
+    ],
+    "svarEnhet": "cm²"
   },
   {
     "id": "4.452",
@@ -90871,7 +91238,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=3e^x\\). Bestäm \\(f'(1)\\).</p>",
+    "t": "<p>Bestäm \\(f'(1)\\) då \\(f(x)=3e^x\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\((e^x)'=e^x\\)</p><div class=\"facit-matte\">\\[f'(x)=3e^x\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=1\\)</p><div class=\"facit-matte\">\\[f'(1)=3e\\approx8{,}15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8,15</p></div>",
     "familj": "Derivera e^kx",
     "geogebra": false,
@@ -91551,7 +91918,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=2e^x\\). Bestäm \\(f'(1)\\).</p>",
+    "t": "<p>Bestäm \\(f'(1)\\) då \\(f(x)=2e^x\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(f'(x)=2e^x\\)</p><div class=\"facit-matte\">\\[f'(1)=2e\\approx5{,}44\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,44</p></div>",
     "familj": "Derivera e^kx",
     "geogebra": false,
@@ -91928,7 +92295,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=2x+7\\). Bestäm förändringskvoten mellan \\(x=3\\) och \\(x=9\\).</p>",
+    "t": "<p>Bestäm förändringskvoten för \\(f(x)=2x+7\\) mellan \\(x=3\\) och \\(x=9\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Funktionsvärden i \\(x=3\\) och \\(x=9\\)</p><div class=\"facit-matte\">\\[f(3)=13,\\qquad f(9)=25\\]</div></li><li><p class=\"facit-rubrik\">Ändringskvoten är linjens lutning</p><div class=\"facit-matte\">\\[\\frac{25-13}{9-3}=\\frac{12}{6}=2\\]</div><p>För en rät linje är ändringskvoten alltid lika med riktningskoefficienten 2.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2</p></div>",
     "familj": "Genomsnittlig förändringshastighet i sammanhang",
     "geogebra": false,
@@ -92104,7 +92471,8 @@ window.BANKMATO1 = [
     "svarstyp": "numeriskt",
     "rättSvar": 3,
     "tolerans": null,
-    "svarFormat": "numeriskt"
+    "svarFormat": "numeriskt",
+    "svarEnhet": "°C/h"
   },
   {
     "id": "2.764",
@@ -97313,6 +97681,11 @@ window.BANKMATO1 = [
     ],
     "omrTidigare": [
       "exponential_ln_derivata"
+    ],
+    "svarEnhet": [
+      "kr",
+      "kr/år",
+      null
     ]
   },
   {
@@ -97509,6 +97882,11 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Exponentialmodeller med gränsvärde"
+    ],
+    "svarEnhet": [
+      "°C",
+      "°C/min",
+      null
     ]
   },
   {
@@ -97604,6 +97982,11 @@ window.BANKMATO1 = [
     ],
     "omrTidigare": [
       "exponential_ln_derivata"
+    ],
+    "svarEnhet": [
+      "kr",
+      null,
+      null
     ]
   },
   {
@@ -97812,7 +98195,15 @@ window.BANKMATO1 = [
     "familjTidigare": [
       "Tolka derivata i exponentialmodell"
     ],
-    "kgInstruktion": "Svara i timmar. Avrunda till två decimaler."
+    "kgInstruktion": "Svara i timmar. Avrunda till två decimaler.",
+    "svarEnhet": [
+      null,
+      null,
+      [
+        "h",
+        "h"
+      ]
+    ]
   },
   {
     "id": "2.786",
@@ -98009,6 +98400,11 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Exponentialmodeller med gränsvärde"
+    ],
+    "svarEnhet": [
+      null,
+      "°C/min",
+      null
     ]
   },
   {
@@ -98809,6 +99205,11 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Tolka derivata i exponentialmodell"
+    ],
+    "svarEnhet": [
+      "g",
+      null,
+      null
     ]
   },
   {
@@ -99100,7 +99501,14 @@ window.BANKMATO1 = [
     "familjTidigare": [
       "Villkor och jämförelser i exponentialmodeller"
     ],
-    "kgInstruktion": "Svara i minuter, med den nedre gränsen först. Avrunda till två decimaler."
+    "kgInstruktion": "Svara i minuter, med den nedre gränsen först. Avrunda till två decimaler.",
+    "svarEnhet": [
+      [
+        "min",
+        "min"
+      ],
+      null
+    ]
   },
   {
     "id": "2.799",
@@ -110147,7 +110555,7 @@ window.BANKMATO1 = [
   "niva": "E",
   "poang": "1/0/0",
   "typ": "derivatan lika med noll, linjär",
-  "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^2+6x\\). Lös ekvationen \\(f'(x)=0\\).</p>",
+  "t": "<p>Lös ekvationen \\(f'(x)=0\\) då \\(f(x)=x^2+6x\\).</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera term för term</p><div class=\"facit-matte\">\\[f'(x)=2x+6\\]</div></li><li><p class=\"facit-rubrik\">Sätt derivatan lika med 0</p><div class=\"facit-matte\">\\[2x+6=0\\quad\\Rightarrow\\quad x=-3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-3\\)</p></div>",
   "familj": "Lösa ekvationer med derivata",
   "formaga": [
@@ -116898,7 +117306,7 @@ window.BANKMATO1 = [
   "niva": "C",
   "poang": "0/1/0",
   "typ": "x-värden där derivatan har ett givet värde",
-  "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^3-3x^2+2\\). För vilka \\(x\\) är \\(f'(x)=9\\)?</p>",
+  "t": "<p>För vilka \\(x\\) är \\(f'(x)=9\\) då \\(f(x)=x^3-3x^2+2\\)?</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera term för term</p><div class=\"facit-matte\">\\[f'(x)=3x^2-6x\\]</div><p>Konstanten 2 har derivatan 0.</p></li><li><p class=\"facit-rubrik\">Sätt derivatan lika med 9 och samla allt i ena ledet</p><div class=\"facit-matte\">\\[3x^2-6x=9\\quad\\Rightarrow\\quad x^2-2x-3=0\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln ger två \\(x\\)-värden</p><div class=\"facit-matte\">\\[x=1\\pm\\sqrt{1+3}=1\\pm2\\]</div><p>Lösningarna är \\(x=3\\) och \\(x=-1\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3\\) eller \\(x=-1\\)</p></div>",
   "familj": "Beräkna derivatans värde",
   "formaga": [
@@ -117050,12 +117458,16 @@ window.BANKMATO1 = [
   ],
   "svarsstruktur": "ordnad",
   "svarEtiketter": [
-    "a) ökning (liter/min)",
-    "b) tid (min)"
+    "a) ökning",
+    "b) tid"
   ],
   "svarFormat": [
     "numeriskt",
     "numeriskt"
+  ],
+  "svarEnhet": [
+    "liter/min",
+    "min"
   ]
 },
 {
@@ -117373,12 +117785,16 @@ window.BANKMATO1 = [
   ],
   "svarsstruktur": "ordnad",
   "svarEtiketter": [
-    "a) kr/år",
-    "b) kr"
+    "a) förändringshastighet",
+    "b) ökning"
   ],
   "svarFormat": [
     "numeriskt",
     "numeriskt"
+  ],
+  "svarEnhet": [
+    "kr/år",
+    "kr"
   ]
 },
 {
@@ -117966,12 +118382,16 @@ window.BANKMATO1 = [
   ],
   "svarsstruktur": "ordnad",
   "svarEtiketter": [
-    "tid (s)",
-    "hastighet (m/s)"
+    "tid",
+    "hastighet"
   ],
   "svarFormat": [
     "numeriskt",
     "numeriskt"
+  ],
+  "svarEnhet": [
+    "s",
+    "m/s"
   ]
 },
 {
@@ -118137,12 +118557,16 @@ window.BANKMATO1 = [
   ],
   "svarsstruktur": "ordnad",
   "svarEtiketter": [
-    "tid (s)",
-    "sträcka (m)"
+    "tid",
+    "sträcka"
   ],
   "svarFormat": [
     "numeriskt",
     "numeriskt"
+  ],
+  "svarEnhet": [
+    "s",
+    "m"
   ]
 },
 {
@@ -119054,12 +119478,16 @@ window.BANKMATO1 = [
   ],
   "svarsstruktur": "ordnad",
   "svarEtiketter": [
-    "vinkel (°)",
-    "höjd (m)"
+    "vinkel",
+    "höjd"
   ],
   "svarFormat": [
     "numeriskt",
     "numeriskt"
+  ],
+  "svarEnhet": [
+    "°",
+    "m"
   ]
 },
 {
@@ -119205,12 +119633,16 @@ window.BANKMATO1 = [
   ],
   "svarsstruktur": "ordnad",
   "svarEtiketter": [
-    "a) vinkel (°)",
-    "b) höjd (m)"
+    "a) vinkel",
+    "b) höjd"
   ],
   "svarFormat": [
     "numeriskt",
     "numeriskt"
+  ],
+  "svarEnhet": [
+    "°",
+    "m"
   ]
 },
 {
@@ -119340,6 +119772,10 @@ window.BANKMATO1 = [
   "svarFormat": [
     "numeriskt",
     "numeriskt"
+  ],
+  "svarEnhet": [
+    "cm",
+    "cm"
   ]
 },
 {
@@ -119628,12 +120064,16 @@ window.BANKMATO1 = [
   ],
   "svarsstruktur": "ordnad",
   "svarEtiketter": [
-    "tid (min)",
-    "volym (liter)"
+    "tid",
+    "volym"
   ],
   "svarFormat": [
     "numeriskt",
     "numeriskt"
+  ],
+  "svarEnhet": [
+    "min",
+    "liter"
   ]
 },
 {
@@ -119726,12 +120166,16 @@ window.BANKMATO1 = [
   ],
   "svarsstruktur": "ordnad",
   "svarEtiketter": [
-    "x (cm)",
-    "volym (cm³)"
+    "x",
+    "volym"
   ],
   "svarFormat": [
     "numeriskt",
     "numeriskt"
+  ],
+  "svarEnhet": [
+    "cm",
+    "cm³"
   ]
 },
 {
@@ -123911,7 +124355,7 @@ window.BANKMATO1 = [
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>Skriv polynomen i faktorform.</p><p>a) \\(10x^2+15x\\)</p><p>b) \\(9x^2-4\\)</p><p>c) \\(3x^3-12x\\)</p>",
+    "t": "<p>Skriv polynomet i faktorform.</p><p>a) \\(10x^2+15x\\)</p><p>b) \\(9x^2-4\\)</p><p>c) \\(3x^3-12x\\)</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn är \\(5x\\)</p><p>Både koefficienterna och \\(x\\)-potenserna delas av \\(5x\\).</p></li><li><p class=\"facit-rubrik\">Bryt ut \\(5x\\): dela varje term med \\(5x\\)</p><div class=\"facit-matte\">\\[10x^2+15x=5x(2x+3)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in igen</p><div class=\"facit-matte\">\\[5x(2x+3)=10x^2+15x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5x(2x+3)\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln baklänges: \\(a^2-b^2=(a+b)(a-b)\\)</p><p>Båda termerna är kvadrater: \\(9x^2=(3x)^2\\) och \\(4=2^2\\).</p></li><li><p class=\"facit-rubrik\">Skriv som produkt</p><div class=\"facit-matte\">\\[\\begin{aligned}&9x^2-4\\\\&=(3x)^2-2^2\\\\&=(3x+2)(3x-2)\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((3x+2)(3x-2)\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut den gemensamma faktorn \\(3x\\)</p><div class=\"facit-matte\">\\[3x^3-12x=3x(x^2-4)\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln: \\(a^2-b^2=(a+b)(a-b)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x^2-4\\\\&=x^2-2^2\\\\&=(x+2)(x-2)\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt ihop faktorerna</p><div class=\"facit-matte\">\\[\\begin{aligned}&3x^3-12x\\\\&=3x(x+2)(x-2)\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3x(x+2)(x-2)\\)</p></div></div></div></div>",
     "ledtrad": "<p>Vilken är den största faktorn som både talen och \\(x\\)-potenserna har gemensamt?</p>",
     "rättSvar": [
@@ -123937,7 +124381,7 @@ window.BANKMATO1 = [
       "c"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Skriv polynomen i faktorform.</p>",
+    "spelIntro": "<p>Skriv polynomet i faktorform.</p>",
     "spelDelar": [
       {
         "etikett": "a",
@@ -124259,7 +124703,7 @@ window.BANKMATO1 = [
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>Skriv polynomen i faktorform.</p><p>a) \\(9x^5+6x^3\\)</p><p>b) \\(36x^2-1\\)</p><p>c) \\(3x^3-27x\\)</p>",
+    "t": "<p>Skriv polynomet i faktorform.</p><p>a) \\(9x^5+6x^3\\)</p><p>b) \\(36x^2-1\\)</p><p>c) \\(3x^3-27x\\)</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn är \\(3x^3\\)</p><p>Både koefficienterna och \\(x\\)-potenserna delas av \\(3x^3\\).</p></li><li><p class=\"facit-rubrik\">Bryt ut \\(3x^3\\): dela varje term med \\(3x^3\\)</p><div class=\"facit-matte\">\\[9x^5+6x^3=3x^3(3x^2+2)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in igen</p><div class=\"facit-matte\">\\[3x^3(3x^2+2)=9x^5+6x^3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3x^3(3x^2+2)\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln baklänges: \\(a^2-b^2=(a+b)(a-b)\\)</p><p>Båda termerna är kvadrater: \\(36x^2=(6x)^2\\) och \\(1=1^2\\).</p></li><li><p class=\"facit-rubrik\">Skriv som produkt</p><div class=\"facit-matte\">\\[\\begin{aligned}&36x^2-1\\\\&=(6x)^2-1^2\\\\&=(6x+1)(6x-1)\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((6x+1)(6x-1)\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut den gemensamma faktorn \\(3x\\)</p><div class=\"facit-matte\">\\[3x^3-27x=3x(x^2-9)\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln: \\(a^2-b^2=(a+b)(a-b)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x^2-9\\\\&=x^2-3^2\\\\&=(x+3)(x-3)\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt ihop faktorerna</p><div class=\"facit-matte\">\\[\\begin{aligned}&3x^3-27x\\\\&=3x(x+3)(x-3)\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3x(x+3)(x-3)\\)</p></div></div></div></div>",
     "ledtrad": "<p>Vilken är den största faktorn som både talen och \\(x\\)-potenserna har gemensamt?</p>",
     "rättSvar": [
@@ -124285,7 +124729,7 @@ window.BANKMATO1 = [
       "c"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Skriv polynomen i faktorform.</p>",
+    "spelIntro": "<p>Skriv polynomet i faktorform.</p>",
     "spelDelar": [
       {
         "etikett": "a",
@@ -125587,7 +126031,7 @@ window.BANKMATO1 = [
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>För vilka värden på \\(x\\) är uttrycken inte definierade?</p><p>a) \\(\\dfrac{3}{(x-2)(x+7)}\\)</p><p>b) \\(\\dfrac{x+1}{x^2-16}\\)</p><p>c) \\(\\dfrac{x-3}{x^2+2x-15}\\)</p><p>d) \\(\\dfrac{2x}{x^3-9x}\\)</p>",
+    "t": "<p>För vilka värden på \\(x\\) är uttrycket inte definierat?</p><p>a) \\(\\dfrac{3}{(x-2)(x+7)}\\)</p><p>b) \\(\\dfrac{x+1}{x^2-16}\\)</p><p>c) \\(\\dfrac{x-3}{x^2+2x-15}\\)</p><p>d) \\(\\dfrac{2x}{x^3-9x}\\)</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett bråk är inte definierat när nämnaren är noll</p><div class=\"facit-matte\">\\[(x-2)(x+7)=0\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden</p><div class=\"facit-matte\">\\[\\begin{aligned}&x-2=0\\;\\Rightarrow\\;x=2\\\\&x+7=0\\;\\Rightarrow\\;x=-7\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-7\\), \\(x=2\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nämnaren får inte vara noll</p><div class=\"facit-matte\">\\[x^2-16=0\\;\\Rightarrow\\;x^2=16\\]</div></li><li><p class=\"facit-rubrik\">Dra roten ur båda leden</p><p>Det finns både en positiv och en negativ lösning.</p><div class=\"facit-matte\">\\[x=\\pm4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-4\\), \\(x=4\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nämnaren får inte vara noll</p><div class=\"facit-matte\">\\[x^2+2x-15=0\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(x=-\\tfrac p2\\pm\\sqrt{\\left(\\tfrac p2\\right)^2-q}\\)</p><p>Här är \\(p=2\\) och \\(q=-15\\).</p><div class=\"facit-matte\">\\[x=-1\\pm\\sqrt{1+15}=-1\\pm4\\]</div><p>Det ger \\(x=-5\\) och \\(x=3\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-5\\), \\(x=3\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nämnaren får inte vara noll</p><div class=\"facit-matte\">\\[x^3-9x=0\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut \\(x\\)</p><div class=\"facit-matte\">\\[x(x^2-9)=0\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden</p><div class=\"facit-matte\">\\[\\begin{aligned}&x=0\\\\&\\text{eller}\\\\&x^2=9\\;\\Rightarrow\\;x=\\pm3\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-3\\), \\(x=0\\), \\(x=3\\)</p></div></div></div></div>",
     "ledtrad": "<p>När är ett bråk inte definierat? Sätt nämnaren lika med noll.</p>",
     "rättSvar": [
@@ -125656,7 +126100,7 @@ window.BANKMATO1 = [
       "d"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>För vilka värden på \\(x\\) är uttrycken inte definierade?</p>",
+    "spelIntro": "<p>För vilka värden på \\(x\\) är uttrycket inte definierat?</p>",
     "spelDelar": [
       {
         "etikett": "a",
@@ -125989,7 +126433,7 @@ window.BANKMATO1 = [
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>För vilka värden på \\(x\\) är uttrycken inte definierade?</p><p>a) \\(\\dfrac{4}{(x+2)(x+9)}\\)</p><p>b) \\(\\dfrac{x}{x^2-36}\\)</p><p>c) \\(\\dfrac{x+4}{x^2-4x-21}\\)</p><p>d) \\(\\dfrac{x+3}{x^3-16x}\\)</p>",
+    "t": "<p>För vilka värden på \\(x\\) är uttrycket inte definierat?</p><p>a) \\(\\dfrac{4}{(x+2)(x+9)}\\)</p><p>b) \\(\\dfrac{x}{x^2-36}\\)</p><p>c) \\(\\dfrac{x+4}{x^2-4x-21}\\)</p><p>d) \\(\\dfrac{x+3}{x^3-16x}\\)</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett bråk är inte definierat när nämnaren är noll</p><div class=\"facit-matte\">\\[(x+2)(x+9)=0\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden</p><div class=\"facit-matte\">\\[\\begin{aligned}&x+2=0\\;\\Rightarrow\\;x=-2\\\\&x+9=0\\;\\Rightarrow\\;x=-9\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-9\\), \\(x=-2\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nämnaren får inte vara noll</p><div class=\"facit-matte\">\\[x^2-36=0\\;\\Rightarrow\\;x^2=36\\]</div></li><li><p class=\"facit-rubrik\">Dra roten ur båda leden</p><p>Det finns både en positiv och en negativ lösning.</p><div class=\"facit-matte\">\\[x=\\pm6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-6\\), \\(x=6\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nämnaren får inte vara noll</p><div class=\"facit-matte\">\\[x^2-4x-21=0\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(x=-\\tfrac p2\\pm\\sqrt{\\left(\\tfrac p2\\right)^2-q}\\)</p><p>Här är \\(p=-4\\) och \\(q=-21\\).</p><div class=\"facit-matte\">\\[x=2\\pm\\sqrt{4+21}=2\\pm5\\]</div><p>Det ger \\(x=-3\\) och \\(x=7\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-3\\), \\(x=7\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nämnaren får inte vara noll</p><div class=\"facit-matte\">\\[x^3-16x=0\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut \\(x\\)</p><div class=\"facit-matte\">\\[x(x^2-16)=0\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden</p><div class=\"facit-matte\">\\[\\begin{aligned}&x=0\\\\&\\text{eller}\\\\&x^2=16\\;\\Rightarrow\\;x=\\pm4\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-4\\), \\(x=0\\), \\(x=4\\)</p></div></div></div></div>",
     "ledtrad": "<p>När är ett bråk inte definierat? Sätt nämnaren lika med noll.</p>",
     "rättSvar": [
@@ -126058,7 +126502,7 @@ window.BANKMATO1 = [
       "d"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>För vilka värden på \\(x\\) är uttrycken inte definierade?</p>",
+    "spelIntro": "<p>För vilka värden på \\(x\\) är uttrycket inte definierat?</p>",
     "spelDelar": [
       {
         "etikett": "a",
@@ -127986,11 +128430,11 @@ window.BANKMATO1 = [
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>Förkorta så långt som möjligt.</p><p>a) \\(\\dfrac{x^2-9}{x+3}\\)</p><p>b) \\(\\dfrac{x^2+2x-15}{x^2-25}\\)</p><p>c) \\(\\dfrac{2x^2-6x}{x^2-6x+9}\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorisera täljaren med konjugatregeln: \\(a^2-b^2=(a+b)(a-b)\\)</p><div class=\"facit-matte\">\\[x^2-9=(x+3)(x-3)\\]</div></li><li><p class=\"facit-rubrik\">Stryk den gemensamma faktorn \\((x+3)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\dfrac{(x+3)(x-3)}{x+3}\\\\&=x-3\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x-3\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorisera täljaren med hjälp av nollställena</p><p>Täljaren är noll när \\(x=-5\\) och när \\(x=3\\).</p><div class=\"facit-matte\">\\[\\begin{aligned}&x^2+2x-15\\\\&=(x+5)(x-3)\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Faktorisera nämnaren med konjugatregeln: \\(a^2-b^2=(a+b)(a-b)\\)</p><div class=\"facit-matte\">\\[x^2-25=(x+5)(x-5)\\]</div></li><li><p class=\"facit-rubrik\">Stryk den gemensamma faktorn \\((x+5)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\dfrac{(x+5)(x-3)}{(x+5)(x-5)}\\\\&=\\dfrac{x-3}{x-5}\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{x-3}{x-5}\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut \\(2x\\) ur täljaren</p><div class=\"facit-matte\">\\[2x^2-6x=2x(x-3)\\]</div></li><li><p class=\"facit-rubrik\">Faktorisera nämnaren med kvadreringsregeln: \\((a-b)^2=a^2-2ab+b^2\\)</p><div class=\"facit-matte\">\\[x^2-6x+9=(x-3)^2\\]</div></li><li><p class=\"facit-rubrik\">Stryk den gemensamma faktorn \\((x-3)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\dfrac{2x(x-3)}{(x-3)^2}\\\\&=\\dfrac{2x}{x-3}\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{2x}{x-3}\\)</p></div></div></div></div>",
+    "t": "<p>Förkorta så långt som möjligt.</p><p>a) \\(\\dfrac{x^2-36}{x-6}\\)</p><p>b) \\(\\dfrac{x^2+2x-15}{x^2-25}\\)</p><p>c) \\(\\dfrac{2x^2-6x}{x^2-6x+9}\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorisera täljaren med konjugatregeln: \\(a^2-b^2=(a+b)(a-b)\\)</p><div class=\"facit-matte\">\\[x^2-36=(x+6)(x-6)\\]</div></li><li><p class=\"facit-rubrik\">Stryk den gemensamma faktorn \\((x-6)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\dfrac{(x+6)(x-6)}{x-6}\\\\&=x+6\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x+6\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorisera täljaren med hjälp av nollställena</p><p>Täljaren är noll när \\(x=-5\\) och när \\(x=3\\).</p><div class=\"facit-matte\">\\[\\begin{aligned}&x^2+2x-15\\\\&=(x+5)(x-3)\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Faktorisera nämnaren med konjugatregeln: \\(a^2-b^2=(a+b)(a-b)\\)</p><div class=\"facit-matte\">\\[x^2-25=(x+5)(x-5)\\]</div></li><li><p class=\"facit-rubrik\">Stryk den gemensamma faktorn \\((x+5)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\dfrac{(x+5)(x-3)}{(x+5)(x-5)}\\\\&=\\dfrac{x-3}{x-5}\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{x-3}{x-5}\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut \\(2x\\) ur täljaren</p><div class=\"facit-matte\">\\[2x^2-6x=2x(x-3)\\]</div></li><li><p class=\"facit-rubrik\">Faktorisera nämnaren med kvadreringsregeln: \\((a-b)^2=a^2-2ab+b^2\\)</p><div class=\"facit-matte\">\\[x^2-6x+9=(x-3)^2\\]</div></li><li><p class=\"facit-rubrik\">Stryk den gemensamma faktorn \\((x-3)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\dfrac{2x(x-3)}{(x-3)^2}\\\\&=\\dfrac{2x}{x-3}\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{2x}{x-3}\\)</p></div></div></div></div>",
     "ledtrad": "<p>Kan täljaren faktoriseras med konjugatregeln?</p>",
     "rättSvar": [
-      "x-3",
+      "x+6",
       "(x-3)/(x-5)",
       "2x/(x-3)"
     ],
@@ -128016,8 +128460,8 @@ window.BANKMATO1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "\\(\\dfrac{x^2-9}{x+3}\\)",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorisera täljaren med konjugatregeln: \\(a^2-b^2=(a+b)(a-b)\\)</p><div class=\"facit-matte\">\\[x^2-9=(x+3)(x-3)\\]</div></li><li><p class=\"facit-rubrik\">Stryk den gemensamma faktorn \\((x+3)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\dfrac{(x+3)(x-3)}{x+3}\\\\&=x-3\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x-3\\)</p></div>",
+        "fraga": "\\(\\dfrac{x^2-36}{x-6}\\)",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorisera täljaren med konjugatregeln: \\(a^2-b^2=(a+b)(a-b)\\)</p><div class=\"facit-matte\">\\[x^2-36=(x+6)(x-6)\\]</div></li><li><p class=\"facit-rubrik\">Stryk den gemensamma faktorn \\((x-6)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\dfrac{(x+6)(x-6)}{x-6}\\\\&=x+6\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x+6\\)</p></div>",
         "ledtrad": "<p>Kan täljaren faktoriseras med konjugatregeln?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -130396,7 +130840,7 @@ window.BANKMATO1 = [
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^2-4x+1\\). Förenkla ändringskvoten \\(\\dfrac{f(3+h)-f(3)}{h}\\) så långt som möjligt. Anta att \\(h\\ne0\\).</p>",
+    "t": "<p>Förenkla ändringskvoten \\(\\dfrac{f(3+h)-f(3)}{h}\\) så långt som möjligt då \\(f(x)=x^2-4x+1\\). Anta att \\(h\\ne0\\).</p>",
     "ledtrad": "<p>Börja med \\(f(3)\\). Vilka termer blir kvar när du drar bort det värdet från \\(f(3+h)\\)?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna \\(f(3)\\) och \\(f(3+h)\\)</p><div class=\"facit-matte\">\\[f(3)=9-12+1=-2\\]</div><p>Vid den andra punkten får du</p><div class=\"facit-matte\">\\[\\begin{aligned}f(3+h)&=9+6h+h^2-12-4h+1\\\\&=h^2+2h-2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut \\(h\\) i förändringen</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(3+h)-f(3)\\\\&=h^2+2h-2-(-2)\\\\&=h(h+2)\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med \\(h\\)</p><p>Eftersom \\(h\\ne0\\) får du \\(\\frac{h(h+2)}{h}=h+2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(h+2\\).</p></div>",
     "rättSvar": "h+2",
@@ -130723,7 +131167,7 @@ window.BANKMATO1 = [
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^2-4x\\). För vilka \\(x\\) gäller \\(f(x+3)=f(-x)\\)?</p>",
+    "t": "<p>För vilka \\(x\\) gäller \\(f(x+3)=f(-x)\\) då \\(f(x)=x^2-4x\\)?</p>",
     "ledtrad": "<p>Sätt in \\(x+3\\) i det ena ledet och \\(-x\\) i det andra. Vilka termer finns i båda leden?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utveckla \\(f(x+3)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&(x+3)^2-4(x+3)\\\\&=x^2+6x+9-4x-12\\\\&=x^2+2x-3\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Byt tecken på argumentet i \\(f(-x)\\)</p><p>\\((-x)^2-4(-x)=x^2+4x\\).</p></li><li><p class=\"facit-rubrik\">Ta bort \\(x^2\\) ur båda leden</p><p>Likheten blir \\(2x-3=4x\\). Det ger \\(2x=-3\\), så det finns en enda lösning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-\\frac32\\).</p></div>",
     "rättSvar": "-3/2",
@@ -131084,7 +131528,7 @@ window.BANKMATO1 = [
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=\\frac6x\\). Förenkla ändringskvoten \\(\\frac{f(2+h)-f(2)}h\\) så långt som möjligt. Utgå från att \\(h\\ne0\\) och \\(h\\ne-2\\).</p>",
+    "t": "<p>Förenkla ändringskvoten \\(\\frac{f(2+h)-f(2)}h\\) så långt som möjligt då \\(f(x)=\\frac6x\\). Utgå från att \\(h\\ne0\\) och \\(h\\ne-2\\).</p>",
     "ledtrad": "<p>Vad är \\(f(2)\\)? Hur skriver du \\(\\frac6{2+h}-3\\) som ett enda bråk?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(f(2+h)-f(2)=\\frac6{2+h}-3\\)</p><p>Skriv \\(3\\) som \\(\\frac{3(2+h)}{2+h}\\). Differensen blir \\(\\frac{6-3(2+h)}{2+h}=\\frac{-3h}{2+h}\\).</p></li><li><p class=\"facit-rubrik\">Dela differensen med \\(h\\)</p><p>Då får du \\(\\frac{-3h}{h(2+h)}=-\\frac3{2+h}\\). Förkortningen kräver \\(h\\ne0\\). Vid \\(h=-2\\) skulle \\(f(2+h)\\) sakna värde.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-\\frac3{2+h}\\) för \\(h\\ne0\\) och \\(h\\ne-2\\).</p></div>",
     "rättSvar": "-3/(2+h)",
@@ -131256,7 +131700,7 @@ window.BANKMATO1 = [
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=4x+1\\). Förenkla \\(f(x+h)-f(x)\\).</p>",
+    "t": "<p>Förenkla \\(f(x+h)-f(x)\\) då \\(f(x)=4x+1\\).</p>",
     "ledtrad": "<p>Byt ut varje \\(x\\) mot \\(x+h\\). Vad blir kvar när du drar bort \\(f(x)\\)?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ersätt \\(x\\) med \\(x+h\\) i \\(f(x)=4x+1\\)</p><div class=\"facit-matte\">\\[f(x+h)=4(x+h)+1\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera in i parentesen</p><div class=\"facit-matte\">\\[f(x+h)=4x+4h+1\\]</div></li><li><p class=\"facit-rubrik\">Dra bort \\(f(x)=4x+1\\): \\(4x\\) och \\(1\\) tar ut varandra</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(x+h)-f(x)\\\\&=(4x+4h+1)\\\\&\\quad-(4x+1)\\\\&=4h\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4h\\).</p></div>",
     "rättSvar": "4h",
@@ -131312,7 +131756,7 @@ window.BANKMATO1 = [
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^2\\). Förenkla \\(f(x+h)-f(x)\\) så långt som möjligt.</p>",
+    "t": "<p>Förenkla \\(f(x+h)-f(x)\\) så långt som möjligt då \\(f(x)=x^2\\).</p>",
     "ledtrad": "<p>Vad blir \\((x+h)^2\\)? Vilken term försvinner när du drar bort \\(x^2\\)?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ersätt \\(x\\) med \\(x+h\\) i \\(f(x)=x^2\\)</p><div class=\"facit-matte\">\\[f(x+h)=(x+h)^2\\]</div></li><li><p class=\"facit-rubrik\">Kvadreringsregeln: \\((x+h)^2=x^2+2xh+h^2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(x+h)=(x^2+2xh+h^2)\\\\&=x^2+2xh+h^2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Dra bort \\(f(x)=x^2\\): \\(x^2\\) tar ut varandra</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(x+h)-f(x)\\\\&=(x^2+2xh+h^2)\\\\&\\quad-(x^2)\\\\&=2xh+h^2\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2xh+h^2\\).</p></div>",
     "rättSvar": "2xh+h^2",
@@ -131340,7 +131784,7 @@ window.BANKMATO1 = [
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=3x^2\\). Förenkla \\(f(x+h)-f(x)\\).</p>",
+    "t": "<p>Förenkla \\(f(x+h)-f(x)\\) då \\(f(x)=3x^2\\).</p>",
     "ledtrad": "<p>Vad blir \\(3(x+h)^2\\) utvecklat? Vilken term försvinner när du drar bort \\(3x^2\\)?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ersätt \\(x\\) med \\(x+h\\) i \\(f(x)=3x^2\\)</p><div class=\"facit-matte\">\\[f(x+h)=3(x+h)^2\\]</div></li><li><p class=\"facit-rubrik\">Kvadreringsregeln: \\((x+h)^2=x^2+2xh+h^2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(x+h)=3(x^2+2xh+h^2)\\\\&=3x^2+6xh+3h^2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Dra bort \\(f(x)=3x^2\\): \\(3x^2\\) tar ut varandra</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(x+h)-f(x)\\\\&=(3x^2+6xh+3h^2)\\\\&\\quad-(3x^2)\\\\&=6xh+3h^2\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6xh+3h^2\\).</p></div>",
     "rättSvar": "6xh+3h^2",
@@ -131368,7 +131812,7 @@ window.BANKMATO1 = [
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=2x^2+3x\\). Förenkla \\(f(x+h)-f(x)\\).</p>",
+    "t": "<p>Förenkla \\(f(x+h)-f(x)\\) då \\(f(x)=2x^2+3x\\).</p>",
     "ledtrad": "<p>Ersätt \\(x\\) med \\(x+h\\) i båda termerna. Vilka termer tar ut varandra när du drar bort \\(f(x)\\)?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ersätt \\(x\\) med \\(x+h\\) i \\(f(x)=2x^2+3x\\)</p><div class=\"facit-matte\">\\[f(x+h)=2(x+h)^2+3(x+h)\\]</div></li><li><p class=\"facit-rubrik\">Kvadreringsregeln: \\((x+h)^2=x^2+2xh+h^2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(x+h)=2(x^2+2xh+h^2)\\\\&\\quad+3x+3h\\\\&=2x^2+4xh+2h^2+3x+3h\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Dra bort \\(f(x)=2x^2+3x\\): \\(2x^2\\) och \\(3x\\) tar ut varandra</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(x+h)-f(x)\\\\&=(2x^2+4xh+2h^2+3x+3h)\\\\&\\quad-(2x^2+3x)\\\\&=4xh+2h^2+3h\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4xh+2h^2+3h\\).</p></div>",
     "rättSvar": "4xh+2h^2+3h",
@@ -131480,7 +131924,7 @@ window.BANKMATO1 = [
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=6-x^2\\). Förenkla \\(f(x+h)-f(x)\\).</p>",
+    "t": "<p>Förenkla \\(f(x+h)-f(x)\\) då \\(f(x)=6-x^2\\).</p>",
     "ledtrad": "<p>Vad blir \\((x+h)^2\\)? Vad händer med tecknen när det dras från 6?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ersätt \\(x\\) med \\(x+h\\) i \\(f(x)=-x^2+6\\)</p><div class=\"facit-matte\">\\[f(x+h)=-(x+h)^2+6\\]</div></li><li><p class=\"facit-rubrik\">Kvadreringsregeln: \\((x+h)^2=x^2+2xh+h^2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(x+h)=-(x^2+2xh+h^2)\\\\&\\quad+6\\\\&=-x^2-2xh-h^2+6\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Dra bort \\(f(x)=-x^2+6\\): \\(-x^2\\) och \\(6\\) tar ut varandra</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(x+h)-f(x)\\\\&=(-x^2-2xh-h^2+6)\\\\&\\quad-(-x^2+6)\\\\&=-2xh-h^2\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-2xh-h^2\\).</p></div>",
     "rättSvar": "-2xh-h^2",
@@ -131536,7 +131980,7 @@ window.BANKMATO1 = [
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=-3x^2+2x-1\\). Förenkla ändringskvoten \\(\\dfrac{f(x+h)-f(x)}{h}\\) så långt som möjligt. Anta att \\(h\\ne0\\).</p>",
+    "t": "<p>Förenkla ändringskvoten \\(\\dfrac{f(x+h)-f(x)}{h}\\) så långt som möjligt då \\(f(x)=-3x^2+2x-1\\). Anta att \\(h\\ne0\\).</p>",
     "ledtrad": "<p>Vad blir \\(-3(x+h)^2\\) utvecklat? Vad kan du bryta ut när du har dragit bort \\(f(x)\\)?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ersätt \\(x\\) med \\(x+h\\) i \\(f(x)=-3x^2+2x-1\\)</p><div class=\"facit-matte\">\\[f(x+h)=-3(x+h)^2+2(x+h)-1\\]</div></li><li><p class=\"facit-rubrik\">Kvadreringsregeln: \\((x+h)^2=x^2+2xh+h^2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(x+h)=-3(x^2+2xh+h^2)\\\\&\\quad+2x+2h-1\\\\&=-3x^2-6xh-3h^2+2x+2h-1\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Dra bort \\(f(x)=-3x^2+2x-1\\): \\(-3x^2\\), \\(2x\\) och \\(-1\\) tar ut varandra</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(x+h)-f(x)\\\\&=(-3x^2-6xh-3h^2+2x+2h-1)\\\\&\\quad-(-3x^2+2x-1)\\\\&=-6xh-3h^2+2h\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Dela varje term med \\(h\\)</p><div class=\"facit-matte\">\\[\\frac{-6xh-3h^2+2h}{h}=-6x-3h+2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-6x-3h+2\\).</p></div>",
     "rättSvar": "-6x-3h+2",
@@ -131564,7 +132008,7 @@ window.BANKMATO1 = [
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=0{,}5x^2+2x\\). Förenkla \\(f(x+h)-f(x)\\).</p>",
+    "t": "<p>Förenkla \\(f(x+h)-f(x)\\) då \\(f(x)=0{,}5x^2+2x\\).</p>",
     "ledtrad": "<p>Vad blir \\(0{,}5(x+h)^2\\) utvecklat? Vilka termer försvinner när du drar bort \\(f(x)\\)?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ersätt \\(x\\) med \\(x+h\\) i \\(f(x)=0{,}5x^2+2x\\)</p><div class=\"facit-matte\">\\[f(x+h)=0{,}5(x+h)^2+2(x+h)\\]</div></li><li><p class=\"facit-rubrik\">Kvadreringsregeln: \\((x+h)^2=x^2+2xh+h^2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(x+h)=0{,}5(x^2+2xh+h^2)\\\\&\\quad+2x+2h\\\\&=0{,}5x^2+xh+0{,}5h^2+2x+2h\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Dra bort \\(f(x)=0{,}5x^2+2x\\): \\(0{,}5x^2\\) och \\(2x\\) tar ut varandra</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(x+h)-f(x)\\\\&=(0{,}5x^2+xh+0{,}5h^2+2x+2h)\\\\&\\quad-(0{,}5x^2+2x)\\\\&=xh+0{,}5h^2+2h\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(xh+0{,}5h^2+2h\\).</p></div>",
     "rättSvar": "xh+0.5h^2+2h",
@@ -131592,7 +132036,7 @@ window.BANKMATO1 = [
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^2+3x\\). Förenkla \\(f(2+h)-f(2)\\).</p>",
+    "t": "<p>Förenkla \\(f(2+h)-f(2)\\) då \\(f(x)=x^2+3x\\).</p>",
     "ledtrad": "<p>Vad är \\(f(2)\\)? Vad blir \\((2+h)^2+3(2+h)\\)?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna \\(f(2)\\)</p><div class=\"facit-matte\">\\[f(2)=2^2+3\\cdot 2=10\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(2+h\\) och använd kvadreringsregeln \\((2+h)^2=4+4h+h^2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(2+h)=(2+h)^2+3(2+h)\\\\&=h^2+7h+10\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Dra bort \\(f(2)=10\\), så blir bara termerna med \\(h\\) kvar</p><div class=\"facit-matte\">\\[f(2+h)-f(2)=h^2+7h\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(h^2+7h\\).</p></div>",
     "rättSvar": "h^2+7h",
@@ -131648,7 +132092,7 @@ window.BANKMATO1 = [
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=4x^2-3x\\). Förenkla ändringskvoten \\(\\dfrac{f(x+h)-f(x)}{h}\\). Anta att \\(h\\ne0\\).</p>",
+    "t": "<p>Förenkla ändringskvoten \\(\\dfrac{f(x+h)-f(x)}{h}\\) då \\(f(x)=4x^2-3x\\). Anta att \\(h\\ne0\\).</p>",
     "ledtrad": "<p>Vad blir \\(4(x+h)^2\\) utvecklat? Vad kan du bryta ut när du har dragit bort \\(f(x)\\)?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ersätt \\(x\\) med \\(x+h\\) i \\(f(x)=4x^2-3x\\)</p><div class=\"facit-matte\">\\[f(x+h)=4(x+h)^2-3(x+h)\\]</div></li><li><p class=\"facit-rubrik\">Kvadreringsregeln: \\((x+h)^2=x^2+2xh+h^2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(x+h)=4(x^2+2xh+h^2)\\\\&\\quad-3x-3h\\\\&=4x^2+8xh+4h^2-3x-3h\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Dra bort \\(f(x)=4x^2-3x\\): \\(4x^2\\) och \\(-3x\\) tar ut varandra</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(x+h)-f(x)\\\\&=(4x^2+8xh+4h^2-3x-3h)\\\\&\\quad-(4x^2-3x)\\\\&=8xh+4h^2-3h\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Dela varje term med \\(h\\)</p><div class=\"facit-matte\">\\[\\frac{8xh+4h^2-3h}{h}=8x+4h-3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8x+4h-3\\).</p></div>",
     "rättSvar": "8x+4h-3",
@@ -134293,7 +134737,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^2-6x\\).</p><p>Bestäm det \\(x\\) där tangenten till grafen har lutningen 0.</p>",
+    "t": "<p>Bestäm det \\(x\\) där tangenten till grafen till \\(f(x)=x^2-6x\\) har lutningen 0.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tangentens lutning är derivatan: \\(\\dfrac{d}{dx}x^n=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[f\\,'(x)=2x-6\\]</div></li><li><p class=\"facit-rubrik\">Lutningen 0: \\(f\\,'(x)=0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&2x-6=0\\\\&x=3\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Det är parabelns minimipunkt</p><p>Grafen är en parabel som vänder där \\(x=3\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3\\)</p></div>",
     "familj": "Funktionens graf och derivatans graf",
     "formaga": [
@@ -136699,8 +137143,8 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En butik får vinsten \\(V(x)=-2x^2+80x-300\\) kr när den säljer \\(x\\) varor. Derivatan är \\(V'(x)=-4x+80\\).</p><p>Hur många varor ska butiken sälja för att vinsten ska bli så stor som möjligt?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinsten är störst där \\(V'(x)=0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&-4x+80=0\\\\&4x=80\\\\&x=20\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Grafen till \\(V\\) är en parabel med negativ \\(x^2\\)-term</p><p>Den har en topp, så \\(x=20\\) ger största vinsten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 varor.</p></div>",
+    "t": "<p>En butik får vinsten \\(V(x)=-2x^2+100x-400\\) kr när den säljer \\(x\\) varor. Derivatan är \\(V'(x)=-4x+100\\).</p><p>Hur många varor ska butiken sälja för att vinsten ska bli så stor som möjligt?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinsten är störst där \\(V'(x)=0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&-4x+100=0\\\\&4x=100\\\\&x=25\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Grafen till \\(V\\) är en parabel med negativ \\(x^2\\)-term</p><p>Den har en topp, så \\(x=25\\) ger största vinsten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25 varor.</p></div>",
     "familj": "Ekonomisk optimering",
     "formaga": [
       "procedur"
@@ -136708,7 +137152,7 @@ window.BANKMATO1 = [
     "miniräknare": false,
     "geogebra": false,
     "svarstyp": "numeriskt",
-    "rättSvar": 20,
+    "rättSvar": 25,
     "tolerans": 1e-09,
     "svarFormat": "numeriskt",
     "svarEnhet": "varor",
@@ -136729,8 +137173,8 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En boll kastas uppåt. Höjden efter \\(t\\) sekunder är \\(h(t)=20t-5t^2\\) meter.</p><p>Efter hur många sekunder är bollen som högst?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera term för term: \\(D(x^n)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[h'(t)=20-10t\\]</div></li><li><p class=\"facit-rubrik\">Bollen är högst när den slutar stiga: \\(h'(t)=0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&20-10t=0\\\\&t=2\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter 2 s.</p></div>",
+    "t": "<p>En boll kastas uppåt. Höjden efter \\(t\\) sekunder är \\(h(t)=15t-5t^2\\) meter.</p><p>Efter hur många sekunder är bollen som högst?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera term för term: \\(D(x^n)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[h'(t)=15-10t\\]</div></li><li><p class=\"facit-rubrik\">Bollen är högst när den slutar stiga: \\(h'(t)=0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&15-10t=0\\\\&t=1{,}5\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter 1,5 s.</p></div>",
     "familj": "Optimering i givna modeller",
     "formaga": [
       "procedur"
@@ -136738,7 +137182,7 @@ window.BANKMATO1 = [
     "miniräknare": false,
     "geogebra": false,
     "svarstyp": "numeriskt",
-    "rättSvar": 2,
+    "rättSvar": 1.5,
     "tolerans": 1e-09,
     "svarFormat": "numeriskt",
     "svarEnhet": "s",
@@ -139538,7 +139982,8 @@ window.BANKMATO1 = [
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Hur stor är skillnaden mellan vattnets och rummets temperatur? Vad blir \\(D'(t)\\) då?</p>",
-    "tillagd": "ma3 derivata exponential 2026-12-07"
+    "tillagd": "ma3 derivata exponential 2026-12-07",
+    "svarEnhet": "°C/min"
   },
   {
     "id": "2.1335",
@@ -139884,7 +140329,8 @@ window.BANKMATO1 = [
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Hur mycket alger finns det just nu? Hur mycket finns det efter ökningen?</p>",
-    "tillagd": "ma3 derivata exponential 2026-12-07"
+    "tillagd": "ma3 derivata exponential 2026-12-07",
+    "svarEnhet": "ton/vecka"
   },
   {
     "id": "2.1344",
@@ -140224,7 +140670,8 @@ window.BANKMATO1 = [
     "arbetsinsats": 1,
     "spel": true,
     "ledtrad": "<p>På vilken av de två sträckorna ligger \\(t=30\\)? Vilken lutning har den?</p>",
-    "tillagd": "ma3 deriverbarhet 2026-12-07"
+    "tillagd": "ma3 deriverbarhet 2026-12-07",
+    "svarEnhet": "cm/min"
   },
   {
     "id": "3.1388",
@@ -140967,7 +141414,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^4\\). Bestäm \\(f^{\\prime\\prime}(1)\\).</p>",
+    "t": "<p>Bestäm \\(f^{\\prime\\prime}(1)\\) då \\(f(x)=x^4\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera två gånger med \\(\\frac{d}{dx}x^n=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&f^{\\prime}(x)=4x^3\\\\&f^{\\prime\\prime}(x)=12x^2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=1\\)</p><div class=\"facit-matte\">\\[f^{\\prime\\prime}(1)=12\\cdot1^2=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime\\prime}(1)=12\\)</p></div>",
     "familj": "Andraderivatan och funktionens graf",
     "formaga": [
@@ -140996,7 +141443,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=5x^2-3x+2\\). Bestäm \\(f^{\\prime\\prime}(7)\\).</p>",
+    "t": "<p>Bestäm \\(f^{\\prime\\prime}(7)\\) då \\(f(x)=5x^2-3x+2\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första derivatan med \\(\\frac{d}{dx}x^n=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=10x-3\\]</div></li><li><p class=\"facit-rubrik\">Andraderivatan: derivatan av \\(10x-3\\)</p><div class=\"facit-matte\">\\[f^{\\prime\\prime}(x)=10\\]</div></li><li><p class=\"facit-rubrik\">\\(f^{\\prime\\prime}(x)\\) är 10 för alla \\(x\\)</p><div class=\"facit-matte\">\\[f^{\\prime\\prime}(7)=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime\\prime}(7)=10\\)</p></div>",
     "familj": "Andraderivatan och funktionens graf",
     "formaga": [
@@ -141025,7 +141472,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^3-6x\\).</p><p>Bestäm \\(f^{\\prime\\prime}(-1)\\).</p>",
+    "t": "<p>Bestäm \\(f^{\\prime\\prime}(-1)\\) då \\(f(x)=x^3-6x\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera två gånger med \\(\\frac{d}{dx}x^n=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&f^{\\prime}(x)=3x^2-6\\\\&f^{\\prime\\prime}(x)=6x\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=-1\\)</p><div class=\"facit-matte\">\\[f^{\\prime\\prime}(-1)=6\\cdot(-1)=-6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime\\prime}(-1)=-6\\)</p></div>",
     "familj": "Andraderivatan och funktionens graf",
     "formaga": [
@@ -141303,7 +141750,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=7x-3\\). Bestäm \\(f^{\\prime\\prime}(5)\\).</p>",
+    "t": "<p>Bestäm \\(f^{\\prime\\prime}(5)\\) då \\(f(x)=7x-3\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(7x-3\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=7\\]</div></li><li><p class=\"facit-rubrik\">Derivatan av en konstant är 0</p><div class=\"facit-matte\">\\[f^{\\prime\\prime}(x)=0\\]</div></li><li><p class=\"facit-rubrik\">Tolka</p><p>En rät linje har samma lutning överallt, så lutningen ändras inte.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime\\prime}(5)=0\\)</p></div>",
     "familj": "Andraderivatan och funktionens graf",
     "formaga": [
@@ -141551,7 +141998,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=4\\sqrt{x}\\). Bestäm \\(f^{\\prime\\prime}(4)\\).</p>",
+    "t": "<p>Bestäm \\(f^{\\prime\\prime}(4)\\) då \\(f(x)=4\\sqrt{x}\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv som potens: \\(4\\sqrt{x}=4x^{1/2}\\), och derivera med \\(\\frac{d}{dx}x^n=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&f^{\\prime}(x)=2x^{-1/2}\\\\&f^{\\prime\\prime}(x)=-x^{-3/2}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=4\\): \\(4^{3/2}=8\\)</p><div class=\"facit-matte\">\\[f^{\\prime\\prime}(4)=-\\frac{1}{8}=-0{,}125\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime\\prime}(4)=-0{,}125\\)</p></div>",
     "familj": "Andraderivatan och funktionens graf",
     "formaga": [
@@ -141981,7 +142428,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=(x-4)(x+2)\\).</p><p>Bestäm funktionens nollställen.</p>",
+    "t": "<p>Bestäm nollställena till \\(f(x)=(x-4)(x+2)\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nollproduktmetoden: \\(a\\cdot b=0\\) när \\(a=0\\) eller \\(b=0\\)</p><p>Sätt varje faktor lika med noll.</p></li><li><p class=\"facit-rubrik\">Lös de två ekvationerna</p><div class=\"facit-matte\">\\[\\begin{aligned}&x-4=0\\quad\\Rightarrow\\quad x=4\\\\&x+2=0\\quad\\Rightarrow\\quad x=-2\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nollställena är \\(x=-2\\) och \\(x=4\\).</p></div>",
     "familj": "Bestämma polynomfunktion från villkor",
     "formaga": [
@@ -142230,7 +142677,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=-2x^3+x+1\\).</p><p>Vilket påstående om grafen är sant?</p>",
+    "t": "<p>Vilket påstående om grafen till \\(f(x)=-2x^3+x+1\\) är sant?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">När \\(x\\) ligger långt från 0 bestämmer termen \\(-2x^3\\) tecknet</p><p>De andra termerna blir små i jämförelse.</p></li><li><p class=\"facit-rubrik\">Tecknet på \\(-2x^3\\)</p><p>För stora positiva \\(x\\) är \\(-2x^3\\) negativ, så grafen går nedåt till höger. För stora negativa \\(x\\) är \\(-2x^3\\) positiv, så grafen går uppåt till vänster.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Grafen går uppåt till vänster och nedåt till höger.</p></div>",
     "familj": "Bestämma polynomfunktion från villkor",
     "formaga": [
@@ -144899,7 +145346,7 @@ window.BANKMATO1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Vilka uppgifter räcker inte för att bestämma alla sidor i en triangel?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tre vinklar bestämmer bara triangelns form</p><p>En triangel med vinklarna 50°, 60° och 70° kan vara stor eller liten. Alla sådana trianglar är likformiga.</p></li><li><p class=\"facit-rubrik\">De andra fallen bestäms av Cosinussatsen: \\(c^2=a^2+b^2-2ab\\cos C\\) eller sinussatsen</p><p>Tre sidor, två sidor med vinkeln mellan, och en sida med två vinklar ger alltid en enda triangel.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tre vinklar</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tre vinklar bestämmer bara triangelns form</p><p>En triangel med vinklarna 50°, 60° och 70° kan vara stor eller liten. Alla sådana trianglar är likformiga.</p></li><li><p class=\"facit-rubrik\">De andra fallen bestäms av cosinussatsen: \\(c^2=a^2+b^2-2ab\\cos C\\) eller sinussatsen</p><p>Tre sidor, två sidor med vinkeln mellan, och en sida med två vinklar ger alltid en enda triangel.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tre vinklar</p></div>",
     "familj": "Välja metod",
     "formaga": [
       "begrepp"
@@ -146873,7 +147320,7 @@ window.BANKMATO1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Förenkla \\(x(x+2)-(x-1)(x+1)\\) så långt som möjligt.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in och använd Konjugatregeln: \\((a+b)(a-b)=a^2-b^2\\)</p><div class=\"facit-matte\">\\[x^2+2x-(x^2-1)\\]</div></li><li><p class=\"facit-rubrik\">Minustecknet byter tecken på båda termerna: \\(x^2+2x-x^2+1\\)</p><div class=\"facit-matte\">\\[2x+1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2x+1\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in och använd konjugatregeln: \\((a+b)(a-b)=a^2-b^2\\)</p><div class=\"facit-matte\">\\[x^2+2x-(x^2-1)\\]</div></li><li><p class=\"facit-rubrik\">Minustecknet byter tecken på båda termerna: \\(x^2+2x-x^2+1\\)</p><div class=\"facit-matte\">\\[2x+1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2x+1\\)</p></div>",
     "familj": "Förenkla, utveckla och räkna med potenser",
     "formaga": [
       "procedur"
@@ -148763,7 +149210,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=4-2x\\).</p><p>Bestäm \\(f'(1)\\) med hjälp av derivatans definition.</p>",
+    "t": "<p>Bestäm \\(f'(1)\\) med hjälp av derivatans definition då \\(f(x)=4-2x\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatans definition: \\(f'(a)=\\lim\\limits_{h\\to0}\\frac{f(a+h)-f(a)}{h}\\)</p><p>Här är \\(a=1\\).</p></li><li><p class=\"facit-rubrik\">Sätt in \\(1+h\\) och \\(1\\) i \\(f(x)=4-2x\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(1+h)=4-2(1+h)=2-2h\\\\&f(1)=4-2=2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med \\(h\\) och låt \\(h\\to0\\)</p><div class=\"facit-matte\">\\[f'(1)=\\lim_{h\\to0}\\frac{2-2h-2}{h}=\\lim_{h\\to0}\\frac{-2h}{h}=-2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(1)=-2\\)</p></div>",
     "familj": "Derivatans definition",
     "formaga": [
@@ -148851,7 +149298,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^2+4\\).</p><p>Bestäm \\(f'(0)\\) med hjälp av derivatans definition.</p>",
+    "t": "<p>Bestäm \\(f'(0)\\) med hjälp av derivatans definition då \\(f(x)=x^2+4\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatans definition: \\(f'(a)=\\lim\\limits_{h\\to0}\\frac{f(a+h)-f(a)}{h}\\)</p><p>Här är \\(a=0\\), så \\(f(a+h)=f(h)\\).</p></li><li><p class=\"facit-rubrik\">Sätt in: \\(f(h)=h^2+4\\) och \\(f(0)=4\\)</p><div class=\"facit-matte\">\\[\\frac{f(h)-f(0)}{h}=\\frac{h^2+4-4}{h}=\\frac{h^2}{h}=h\\]</div></li><li><p class=\"facit-rubrik\">Låt \\(h\\to0\\)</p><div class=\"facit-matte\">\\[f'(0)=\\lim_{h\\to0}h=0\\]</div></li><li><p class=\"facit-rubrik\">Grafen har sin lägsta punkt i \\(x=0\\)</p><p>Tangenten i botten av parabeln är parallell med \\(x\\)-axeln och har lutningen 0.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(0)=0\\)</p></div>",
     "familj": "Derivatans definition",
     "formaga": [
@@ -149094,7 +149541,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^2-4x\\).</p><p>Bestäm \\(f'(3)\\) med hjälp av derivatans definition.</p>",
+    "t": "<p>Bestäm \\(f'(3)\\) med hjälp av derivatans definition då \\(f(x)=x^2-4x\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatans definition: \\(f'(a)=\\lim\\limits_{h\\to0}\\frac{f(a+h)-f(a)}{h}\\)</p><p>Här är \\(a=3\\).</p></li><li><p class=\"facit-rubrik\">Räkna ut \\(f(3+h)\\) och \\(f(3)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(3+h)=(3+h)^2-4(3+h)=9+6h+h^2-12-4h=-3+2h+h^2\\\\&f(3)=9-12=-3\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med \\(h\\)</p><div class=\"facit-matte\">\\[\\frac{f(3+h)-f(3)}{h}=\\frac{2h+h^2}{h}=2+h\\]</div></li><li><p class=\"facit-rubrik\">Låt \\(h\\to0\\)</p><div class=\"facit-matte\">\\[f'(3)=\\lim_{h\\to0}(2+h)=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(3)=2\\)</p></div>",
     "familj": "Derivatans definition",
     "formaga": [
@@ -149123,7 +149570,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=3x^2\\).</p><p>Bestäm \\(f'(-1)\\) med hjälp av derivatans definition.</p>",
+    "t": "<p>Bestäm \\(f'(-1)\\) med hjälp av derivatans definition då \\(f(x)=3x^2\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatans definition: \\(f'(a)=\\lim\\limits_{h\\to0}\\frac{f(a+h)-f(a)}{h}\\)</p><p>Här är \\(a=-1\\), så \\(a+h=-1+h\\).</p></li><li><p class=\"facit-rubrik\">Kvadreringsregeln: \\((-1+h)^2=1-2h+h^2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(-1+h)=3(1-2h+h^2)=3-6h+3h^2\\\\&f(-1)=3\\cdot(-1)^2=3\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med \\(h\\) och låt \\(h\\to0\\)</p><div class=\"facit-matte\">\\[f'(-1)=\\lim_{h\\to0}\\frac{-6h+3h^2}{h}=\\lim_{h\\to0}(-6+3h)=-6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(-1)=-6\\)</p></div>",
     "familj": "Derivatans definition",
     "formaga": [
@@ -149234,7 +149681,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=5-x^2\\).</p><p>Bestäm \\(f'(2)\\) med hjälp av derivatans definition.</p>",
+    "t": "<p>Bestäm \\(f'(2)\\) med hjälp av derivatans definition då \\(f(x)=5-x^2\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatans definition: \\(f'(a)=\\lim\\limits_{h\\to0}\\frac{f(a+h)-f(a)}{h}\\)</p><p>Här är \\(a=2\\).</p></li><li><p class=\"facit-rubrik\">Minustecknet gäller hela \\((2+h)^2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(2+h)=5-(4+4h+h^2)=1-4h-h^2\\\\&f(2)=5-4=1\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med \\(h\\) och låt \\(h\\to0\\)</p><div class=\"facit-matte\">\\[f'(2)=\\lim_{h\\to0}\\frac{-4h-h^2}{h}=\\lim_{h\\to0}(-4-h)=-4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(2)=-4\\)</p></div>",
     "familj": "Derivatans definition",
     "formaga": [
@@ -149292,7 +149739,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^2+3\\).</p><p>Förenkla differenskvoten \\(\\dfrac{f(1+h)-f(1)}{h}\\) så långt som möjligt.</p>",
+    "t": "<p>Förenkla differenskvoten \\(\\dfrac{f(1+h)-f(1)}{h}\\) så långt som möjligt då \\(f(x)=x^2+3\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in: \\(f(1+h)=(1+h)^2+3\\) och \\(f(1)=4\\)</p><div class=\"facit-matte\">\\[f(1+h)=1+2h+h^2+3=4+2h+h^2\\]</div></li><li><p class=\"facit-rubrik\">Dra bort \\(f(1)\\) och förkorta med \\(h\\)</p><div class=\"facit-matte\">\\[\\frac{4+2h+h^2-4}{h}=\\frac{2h+h^2}{h}=2+h\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2+h\\)</p></div>",
     "familj": "Tolka differenskvoter och gränsvärden",
     "formaga": [
@@ -149493,7 +149940,7 @@ window.BANKMATO1 = [
     ],
     "niva": "C",
     "poang": "1/1/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^2-6x\\).</p><p>Bestäm \\(f'(x)\\) med hjälp av derivatans definition.</p>",
+    "t": "<p>Bestäm \\(f'(x)\\) med hjälp av derivatans definition då \\(f(x)=x^2-6x\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatans definition: \\(f'(x)=\\lim\\limits_{h\\to0}\\frac{f(x+h)-f(x)}{h}\\)</p><div class=\"facit-matte\">\\[f(x+h)=(x+h)^2-6(x+h)=x^2+2xh+h^2-6x-6h\\]</div></li><li><p class=\"facit-rubrik\">Dra bort \\(f(x)=x^2-6x\\)</p><div class=\"facit-matte\">\\[f(x+h)-f(x)=2xh+h^2-6h\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med \\(h\\) och låt \\(h\\to0\\)</p><div class=\"facit-matte\">\\[f'(x)=\\lim_{h\\to0}(2x+h-6)=2x-6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=2x-6\\)</p></div>",
     "familj": "Derivatans definition",
     "formaga": [
@@ -149523,7 +149970,7 @@ window.BANKMATO1 = [
     ],
     "niva": "C",
     "poang": "1/1/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^3-x\\).</p><p>Bestäm \\(f'(2)\\) med hjälp av derivatans definition.</p>",
+    "t": "<p>Bestäm \\(f'(2)\\) med hjälp av derivatans definition då \\(f(x)=x^3-x\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kubregeln: \\((a+b)^3=a^3+3a^2b+3ab^2+b^3\\)</p><div class=\"facit-matte\">\\[(2+h)^3=8+12h+6h^2+h^3\\]</div></li><li><p class=\"facit-rubrik\">Räkna ut \\(f(2+h)\\) och \\(f(2)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(2+h)=8+12h+6h^2+h^3-2-h=6+11h+6h^2+h^3\\\\&f(2)=8-2=6\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med \\(h\\) och låt \\(h\\to0\\)</p><div class=\"facit-matte\">\\[f'(2)=\\lim_{h\\to0}\\frac{11h+6h^2+h^3}{h}=\\lim_{h\\to0}(11+6h+h^2)=11\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(2)=11\\)</p></div>",
     "familj": "Derivatans definition",
     "formaga": [
@@ -149613,7 +150060,7 @@ window.BANKMATO1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=\\dfrac{2}{x}\\).</p><p>Bestäm \\(f'(1)\\) med hjälp av derivatans definition.</p>",
+    "t": "<p>Bestäm \\(f'(1)\\) med hjälp av derivatans definition då \\(f(x)=\\dfrac{2}{x}\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatans definition: \\(f'(a)=\\lim\\limits_{h\\to0}\\frac{f(a+h)-f(a)}{h}\\)</p><div class=\"facit-matte\">\\[\\frac{f(1+h)-f(1)}{h}=\\frac{\\frac{2}{1+h}-2}{h}\\]</div></li><li><p class=\"facit-rubrik\">Gemensam nämnare \\(1+h\\) i täljaren</p><div class=\"facit-matte\">\\[\\frac{2}{1+h}-2=\\frac{2-2(1+h)}{1+h}=\\frac{-2h}{1+h}\\]</div></li><li><p class=\"facit-rubrik\">Dela med \\(h\\) och låt \\(h\\to0\\)</p><div class=\"facit-matte\">\\[f'(1)=\\lim_{h\\to0}\\frac{-2h}{h(1+h)}=\\lim_{h\\to0}\\frac{-2}{1+h}=-2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(1)=-2\\)</p></div>",
     "familj": "Derivatans definition",
     "formaga": [
@@ -149643,7 +150090,7 @@ window.BANKMATO1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^3\\).</p><p>Bestäm \\(f'(x)\\) med hjälp av derivatans definition.</p>",
+    "t": "<p>Bestäm \\(f'(x)\\) med hjälp av derivatans definition då \\(f(x)=x^3\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kubregeln: \\((x+h)^3=x^3+3x^2h+3xh^2+h^3\\)</p><div class=\"facit-matte\">\\[f(x+h)-f(x)=3x^2h+3xh^2+h^3\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med \\(h\\)</p><div class=\"facit-matte\">\\[\\frac{f(x+h)-f(x)}{h}=3x^2+3xh+h^2\\]</div></li><li><p class=\"facit-rubrik\">Låt \\(h\\to0\\)</p><div class=\"facit-matte\">\\[f'(x)=\\lim_{h\\to0}(3x^2+3xh+h^2)=3x^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=3x^2\\)</p></div>",
     "familj": "Derivatans definition",
     "formaga": [
@@ -157488,7 +157935,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=8^x\\).</p><p>Bestäm \\(f^{\\prime}(0)\\) exakt.</p>",
+    "t": "<p>Bestäm \\(f^{\\prime}(0)\\) exakt då \\(f(x)=8^x\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av en exponentialfunktion: \\(D(a^x)=a^x\\ln a\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=8^x\\ln8\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=0\\) och använd \\(8^0=1\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(0)=1\\cdot\\ln8=\\ln8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(0)=\\ln8\\)</p></div>",
     "familj": "Derivera a^x",
     "formaga": [
@@ -157604,7 +158051,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=2^x\\).</p><p>Beräkna \\(f^{\\prime}(3)\\).</p>",
+    "t": "<p>Beräkna \\(f^{\\prime}(3)\\) då \\(f(x)=2^x\\).</p>",
     "kgInstruktion": "Svara med två decimaler.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av en exponentialfunktion: \\(D(a^x)=a^x\\ln a\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=2^x\\ln2\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=3\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(3)=2^3\\ln2=8\\ln2\\approx5{,}55\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(3)=8\\ln2\\approx5{,}55\\)</p></div>",
     "familj": "Derivera a^x",
@@ -157826,7 +158273,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=5^x\\).</p><p>Bestäm \\(f^{\\prime}(2)\\) exakt.</p>",
+    "t": "<p>Bestäm \\(f^{\\prime}(2)\\) exakt då \\(f(x)=5^x\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av en exponentialfunktion: \\(D(a^x)=a^x\\ln a\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=5^x\\ln5\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=2\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(2)=5^2\\ln5=25\\ln5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(2)=25\\ln5\\)</p></div>",
     "familj": "Derivera a^x",
     "formaga": [
@@ -159166,10 +159613,14 @@ window.BANKMATO1 = [
     "tillagd": "ma3 andringskvoter 2026-12-08",
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
-      "0–4 min (liter/min)",
-      "4–10 min (liter/min)"
+      "0–4 min",
+      "4–10 min"
     ],
-    "antalSvar": 2
+    "antalSvar": 2,
+    "svarEnhet": [
+      "liter/min",
+      "liter/min"
+    ]
   },
   {
     "id": "2.1464",
@@ -159807,7 +160258,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=e^x+5\\).</p><p>Bestäm \\(f(x)-f^{\\prime}(x)\\).</p>",
+    "t": "<p>Bestäm \\(f(x)-f^{\\prime}(x)\\) då \\(f(x)=e^x+5\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(e^x\\): \\(D(e^x)=e^x\\) och konstanten 5 har derivatan 0</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=e^x\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera derivatan från funktionen</p><div class=\"facit-matte\">\\[f(x)-f^{\\prime}(x)=e^x+5-e^x=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5</p></div>",
     "familj": "Derivera e^kx",
     "formaga": [
@@ -164956,8 +165407,8 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En sten släpps från en bro. Efter \\(t\\) sekunder har den fallit \\(s(t)=4{,}9t^2\\) meter.</p><p>Hur stor är stenens fart efter 2 sekunder?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Farten är \\(s^{\\prime}(t)\\)</p><div class=\"facit-matte\">\\[s^{\\prime}(t)=2\\cdot4{,}9t=9{,}8t\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(t=2\\)</p><div class=\"facit-matte\">\\[s^{\\prime}(2)=9{,}8\\cdot2=19{,}6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 19,6 m/s</p></div>",
+    "t": "<p>En sten släpps från en bro. Efter \\(t\\) sekunder har den fallit \\(s(t)=4{,}9t^2\\) meter.</p><p>Hur stor är stenens fart efter 3 sekunder?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Farten är \\(s^{\\prime}(t)\\)</p><div class=\"facit-matte\">\\[s^{\\prime}(t)=2\\cdot4{,}9t=9{,}8t\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(t=3\\)</p><div class=\"facit-matte\">\\[s^{\\prime}(3)=9{,}8\\cdot3=29{,}4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 29,4 m/s</p></div>",
     "familj": "Rörelse och hastighet",
     "formaga": [
       "procedur"
@@ -164965,7 +165416,7 @@ window.BANKMATO1 = [
     "miniräknare": false,
     "geogebra": false,
     "svarstyp": "numeriskt",
-    "rättSvar": 19.6,
+    "rättSvar": 29.4,
     "tolerans": 0.05,
     "svarFormat": "numeriskt",
     "svarEnhet": "m/s",
@@ -164973,7 +165424,7 @@ window.BANKMATO1 = [
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
-    "ledtrad": "<p>Hur får du farten av sträckan? Vad blir den när \\(t=2\\)?</p>",
+    "ledtrad": "<p>Hur får du farten av sträckan? Vad blir den när \\(t=3\\)?</p>",
     "tillagd": "ma3 problemlosning_derivata 2026-12-08"
   },
   {
@@ -165414,7 +165865,8 @@ window.BANKMATO1 = [
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Vilket värde ska \\(T^{\\prime}(t)\\) ha när temperaturen sjunker med 1 °C per timme?</p>",
-    "tillagd": "ma3 problemlosning_derivata 2026-12-08"
+    "tillagd": "ma3 problemlosning_derivata 2026-12-08",
+    "svarEnhet": "h"
   },
   {
     "id": "3.1454",
@@ -166224,7 +166676,7 @@ window.BANKMATO1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>För \\(x\\neq-2\\) är \\(f(x)=\\dfrac{2x^2-8}{x+2}\\).</p><p>Vilket värde ska \\(f(-2)\\) ha för att funktionen ska bli kontinuerlig?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut 2 och använd Konjugatregeln: \\(x^2-a^2=(x+a)(x-a)\\)</p><div class=\"facit-matte\">\\[2x^2-8=2(x^2-4)=2(x+2)(x-2)\\]</div></li><li><p class=\"facit-rubrik\">Förkorta bort \\(x+2\\)</p><div class=\"facit-matte\">\\[f(x)=2(x-2)\\qquad x\\neq-2\\]</div></li><li><p class=\"facit-rubrik\">Gränsvärdet när \\(x\\) går mot \\(-2\\)</p><div class=\"facit-matte\">\\[\\lim_{x\\to-2}2(x-2)=2\\cdot(-4)=-8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(-2)=-8\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut 2 och använd konjugatregeln: \\(x^2-a^2=(x+a)(x-a)\\)</p><div class=\"facit-matte\">\\[2x^2-8=2(x^2-4)=2(x+2)(x-2)\\]</div></li><li><p class=\"facit-rubrik\">Förkorta bort \\(x+2\\)</p><div class=\"facit-matte\">\\[f(x)=2(x-2)\\qquad x\\neq-2\\]</div></li><li><p class=\"facit-rubrik\">Gränsvärdet när \\(x\\) går mot \\(-2\\)</p><div class=\"facit-matte\">\\[\\lim_{x\\to-2}2(x-2)=2\\cdot(-4)=-8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(-2)=-8\\)</p></div>",
     "familj": "Bestämma parametrar för kontinuitet",
     "formaga": [
       "procedur"
@@ -166515,7 +166967,7 @@ window.BANKMATO1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Funktionen \\(f(x)=\\dfrac{x+2}{x^2-4}\\) är inte definierad för \\(x=2\\) och \\(x=-2\\). För ett av \\(x\\)-värdena kan man välja ett funktionsvärde så att \\(f\\) blir kontinuerlig där.</p><p>Vilket av \\(x\\)-värdena är det?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorisera nämnaren med Konjugatregeln: \\(x^2-a^2=(x+a)(x-a)\\)</p><div class=\"facit-matte\">\\[\\frac{x+2}{x^2-4}=\\frac{x+2}{(x+2)(x-2)}=\\frac{1}{x-2}\\qquad x\\neq\\pm2\\]</div></li><li><p class=\"facit-rubrik\">Vid \\(x=-2\\)</p><div class=\"facit-matte\">\\[\\lim_{x\\to-2}\\frac{1}{x-2}=-\\frac{1}{4}\\]</div></li><li><p class=\"facit-rubrik\">Vid \\(x=2\\)</p><p>Nämnaren \\(x-2\\) går mot 0 men täljaren är 1, så \\(f(x)\\) växer utan gräns. Där kan inget värde hjälpa.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-2\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorisera nämnaren med konjugatregeln: \\(x^2-a^2=(x+a)(x-a)\\)</p><div class=\"facit-matte\">\\[\\frac{x+2}{x^2-4}=\\frac{x+2}{(x+2)(x-2)}=\\frac{1}{x-2}\\qquad x\\neq\\pm2\\]</div></li><li><p class=\"facit-rubrik\">Vid \\(x=-2\\)</p><div class=\"facit-matte\">\\[\\lim_{x\\to-2}\\frac{1}{x-2}=-\\frac{1}{4}\\]</div></li><li><p class=\"facit-rubrik\">Vid \\(x=2\\)</p><p>Nämnaren \\(x-2\\) går mot 0 men täljaren är 1, så \\(f(x)\\) växer utan gräns. Där kan inget värde hjälpa.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-2\\)</p></div>",
     "familj": "Kontinuitet och hål i grafer",
     "formaga": [
       "begrepp"
@@ -166860,7 +167312,7 @@ window.BANKMATO1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>För \\(x\\neq\\pm1\\) är \\(f(x)=\\dfrac{x^2-3x+2}{x^2-1}\\).</p><p>Vilket värde ska \\(f(1)\\) få för att \\(f\\) ska bli kontinuerlig vid \\(x=1\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Täljaren: lös \\(x^2-3x+2=0\\) med pq-formeln</p><div class=\"facit-matte\">\\[x=\\frac{3}{2}\\pm\\sqrt{\\frac{9}{4}-2}=\\frac{3}{2}\\pm\\frac{1}{2}\\]</div><div class=\"facit-matte\">\\[x^2-3x+2=(x-1)(x-2)\\]</div></li><li><p class=\"facit-rubrik\">Nämnaren med Konjugatregeln: \\(x^2-a^2=(x+a)(x-a)\\)</p><div class=\"facit-matte\">\\[x^2-1=(x+1)(x-1)\\]</div></li><li><p class=\"facit-rubrik\">Förkorta bort \\(x-1\\) och låt \\(x\\) gå mot 1</p><div class=\"facit-matte\">\\[\\lim_{x\\to1}\\frac{x-2}{x+1}=\\frac{1-2}{1+1}=-\\frac{1}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(1)=-\\frac{1}{2}\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Täljaren: lös \\(x^2-3x+2=0\\) med pq-formeln</p><div class=\"facit-matte\">\\[x=\\frac{3}{2}\\pm\\sqrt{\\frac{9}{4}-2}=\\frac{3}{2}\\pm\\frac{1}{2}\\]</div><div class=\"facit-matte\">\\[x^2-3x+2=(x-1)(x-2)\\]</div></li><li><p class=\"facit-rubrik\">Nämnaren med konjugatregeln: \\(x^2-a^2=(x+a)(x-a)\\)</p><div class=\"facit-matte\">\\[x^2-1=(x+1)(x-1)\\]</div></li><li><p class=\"facit-rubrik\">Förkorta bort \\(x-1\\) och låt \\(x\\) gå mot 1</p><div class=\"facit-matte\">\\[\\lim_{x\\to1}\\frac{x-2}{x+1}=\\frac{1-2}{1+1}=-\\frac{1}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(1)=-\\frac{1}{2}\\)</p></div>",
     "familj": "Kontinuitet och hål i grafer",
     "formaga": [
       "problemlösning"
@@ -167628,7 +168080,8 @@ window.BANKMATO1 = [
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Andelen 0,25 är en fjärdedel. Hur stor ska hela blandningen \\(2+x\\) vara?</p>",
-    "tillagd": "ma3 rationella_ekvationer 2026-12-08"
+    "tillagd": "ma3 rationella_ekvationer 2026-12-08",
+    "svarEnhet": "dl"
   },
   {
     "id": "1.1484",
@@ -167804,7 +168257,8 @@ window.BANKMATO1 = [
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Hur mycket ren saft och hur mycket blandning finns det när du har hällt i \\(x\\) dl?</p>",
-    "tillagd": "ma3 rationella_ekvationer 2026-12-08"
+    "tillagd": "ma3 rationella_ekvationer 2026-12-08",
+    "svarEnhet": "dl"
   },
   {
     "id": "1.1490",
@@ -173379,7 +173833,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=2x^2-16x\\).</p><p>Lös ekvationen \\(f^{\\prime}(x)=0\\).</p>",
+    "t": "<p>Lös ekvationen \\(f^{\\prime}(x)=0\\) då \\(f(x)=2x^2-16x\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera med \\(D(x^n)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=4x-16\\]</div></li><li><p class=\"facit-rubrik\">Sätt derivatan lika med noll</p><div class=\"facit-matte\">\\[\\begin{aligned}&4x-16=0\\\\&x=4\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=4\\)</p></div>",
     "familj": "Lösa ekvationer med derivata",
     "formaga": [
@@ -173408,7 +173862,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=3x^2+12x\\).</p><p>För vilket \\(x\\) har grafen en horisontell tangent?</p>",
+    "t": "<p>För vilket \\(x\\) har grafen till \\(f(x)=3x^2+12x\\) en horisontell tangent?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Horisontell tangent: \\(f^{\\prime}(x)=0\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=6x+12\\]</div></li><li><p class=\"facit-rubrik\">Sätt \\(6x+12=0\\) och lös ut \\(x\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&6x+12=0\\\\&6x=-12\\\\&x=-2\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-2\\)</p></div>",
     "familj": "Lösa ekvationer med derivata",
     "formaga": [
@@ -173488,7 +173942,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^2-10x\\).</p><p>Bestäm \\(f^{\\prime}(2)\\).</p>",
+    "t": "<p>Bestäm \\(f^{\\prime}(2)\\) då \\(f(x)=x^2-10x\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera med \\(D(x^n)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=2x-10\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=2\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(2)=4-10=-6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(2)=-6\\)</p></div>",
     "familj": "Derivatans tecken",
     "formaga": [
@@ -173575,7 +174029,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^3-12x\\).</p><p>Lös ekvationen \\(f^{\\prime}(x)=0\\).</p>",
+    "t": "<p>Lös ekvationen \\(f^{\\prime}(x)=0\\) då \\(f(x)=x^3-12x\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera med \\(D(x^n)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=3x^2-12\\]</div></li><li><p class=\"facit-rubrik\">Sätt \\(3x^2-12=0\\) och lös ut \\(x^2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&3x^2-12=0\\\\&x^2=4\\\\&x=\\pm2\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-2\\) och \\(x=2\\)</p></div>",
     "familj": "Lösa ekvationer med derivata",
     "formaga": [
@@ -173670,7 +174124,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=5x^2-20x+3\\).</p><p>För vilket \\(x\\) har grafen en horisontell tangent?</p>",
+    "t": "<p>För vilket \\(x\\) har grafen till \\(f(x)=5x^2-20x+3\\) en horisontell tangent?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Horisontell tangent: \\(f^{\\prime}(x)=0\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=10x-20\\]</div></li><li><p class=\"facit-rubrik\">Sätt \\(10x-20=0\\) och lös ut \\(x\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&10x-20=0\\\\&x=2\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=2\\)</p></div>",
     "familj": "Lösa ekvationer med derivata",
     "formaga": [
@@ -173699,7 +174153,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^2+kx\\).</p><p>Bestäm \\(k\\) om \\(f^{\\prime}(0)=5\\).</p>",
+    "t": "<p>Bestäm \\(k\\) om \\(f(x)=x^2+kx\\) och \\(f^{\\prime}(0)=5\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera med \\(D(x^n)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=2x+k\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&f^{\\prime}(0)=0+k=5\\\\&k=5\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=5\\)</p></div>",
     "familj": "Parameterproblem med derivata",
     "formaga": [
@@ -173757,7 +174211,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^3-3x\\).</p><p>I vilken av punkterna är grafen varken växande eller avtagande?</p>",
+    "t": "<p>I vilken av punkterna är grafen till \\(f(x)=x^3-3x\\) varken växande eller avtagande?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera med \\(D(x^n)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=3x^2-3\\]</div></li><li><p class=\"facit-rubrik\">Pröva punkterna</p><div class=\"facit-matte\">\\[\\begin{aligned}&f^{\\prime}(0)=-3\\\\&f^{\\prime}(1)=0\\\\&f^{\\prime}(2)=9\\\\&f^{\\prime}(-2)=9\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Där \\(f^{\\prime}(x)=0\\) är tangenten horisontell</p><p>Det gäller där \\(x=1\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Där \\(x=1\\).</p></div>",
     "familj": "Derivatans tecken",
     "formaga": [
@@ -173808,7 +174262,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^3-3x^2-24x\\).</p><p>Lös ekvationen \\(f^{\\prime}(x)=0\\).</p>",
+    "t": "<p>Lös ekvationen \\(f^{\\prime}(x)=0\\) då \\(f(x)=x^3-3x^2-24x\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera med \\(D(x^n)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=3x^2-6x-24\\]</div></li><li><p class=\"facit-rubrik\">Dela med 3 och använd pq-formeln</p><div class=\"facit-matte\">\\[\\begin{aligned}&x^2-2x-8=0\\\\&x=1\\pm\\sqrt{1+8}=1\\pm3\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Lösningarna</p><div class=\"facit-matte\">\\[x_1=-2,\\qquad x_2=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-2\\) och \\(x=4\\)</p></div>",
     "familj": "Lösa ekvationer med derivata",
     "formaga": [
@@ -173852,7 +174306,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=2x^3+3x^2-36x\\).</p><p>Bestäm de \\(x\\)-värden där grafen har en horisontell tangent.</p>",
+    "t": "<p>Bestäm de \\(x\\)-värden där grafen till \\(f(x)=2x^3+3x^2-36x\\) har en horisontell tangent.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Horisontell tangent: \\(f^{\\prime}(x)=0\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=6x^2+6x-36\\]</div></li><li><p class=\"facit-rubrik\">Dela med 6 och använd pq-formeln</p><div class=\"facit-matte\">\\[\\begin{aligned}&x^2+x-6=0\\\\&x=-\\tfrac12\\pm\\sqrt{\\tfrac14+6}=-\\tfrac12\\pm\\tfrac52\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Lösningarna</p><div class=\"facit-matte\">\\[x_1=-3,\\qquad x_2=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-3\\) och \\(x=2\\)</p></div>",
     "familj": "Lösa ekvationer med derivata",
     "formaga": [
@@ -173896,7 +174350,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^4-18x^2\\).</p><p>Lös ekvationen \\(f^{\\prime}(x)=0\\).</p>",
+    "t": "<p>Lös ekvationen \\(f^{\\prime}(x)=0\\) då \\(f(x)=x^4-18x^2\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera med \\(D(x^n)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=4x^3-36x\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut \\(4x\\)</p><div class=\"facit-matte\">\\[4x(x^2-9)=0\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden</p><div class=\"facit-matte\">\\[x=0\\quad\\text{eller}\\quad x^2=9\\;\\Rightarrow\\;x=\\pm3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-3\\), \\(x=0\\) och \\(x=3\\)</p></div>",
     "familj": "Lösa ekvationer med derivata",
     "formaga": [
@@ -174120,7 +174574,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^3-3x\\).</p><p>I vilka punkter har grafen lutningen 24? Ange \\(x\\)-värdena.</p>",
+    "t": "<p>I vilka punkter har grafen till \\(f(x)=x^3-3x\\) lutningen 24? Ange \\(x\\)-värdena.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lutningen är \\(f^{\\prime}(x)\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=3x^2-3\\]</div></li><li><p class=\"facit-rubrik\">Sätt \\(3x^2-3=24\\) och lös ut \\(x^2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&3x^2-3=24\\\\&3x^2=27\\\\&x^2=9\\\\&x=\\pm3\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-3\\) och \\(x=3\\)</p></div>",
     "familj": "Lösa ekvationer med derivata",
     "formaga": [
@@ -174379,7 +174833,7 @@ window.BANKMATO1 = [
     ],
     "niva": "C",
     "poang": "1/1/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^3-6x^2+9x\\).</p><p>I vilken punkt har grafen lutningen \\(-3\\)? Ange \\(x\\)-värdet.</p>",
+    "t": "<p>I vilken punkt har grafen till \\(f(x)=x^3-6x^2+9x\\) lutningen \\(-3\\)? Ange \\(x\\)-värdet.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lutningen är \\(f^{\\prime}(x)\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=3x^2-12x+9\\]</div></li><li><p class=\"facit-rubrik\">Sätt \\(f^{\\prime}(x)=-3\\) och dela med 3</p><div class=\"facit-matte\">\\[\\begin{aligned}&3x^2-12x+12=0\\\\&x^2-4x+4=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kvadreringsregeln: \\((x-2)^2=x^2-4x+4\\)</p><div class=\"facit-matte\">\\[(x-2)^2=0\\quad\\Rightarrow\\quad x=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=2\\)</p></div>",
     "familj": "Lösa ekvationer med derivata",
     "formaga": [
@@ -176934,7 +177388,7 @@ window.BANKMATO1 = [
     ],
     "niva": "C",
     "poang": "1/1/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^2-7x\\).</p><p>Bestäm \\(\\displaystyle\\lim_{h\\to0}\\frac{f(2+h)-f(2)}{h}\\).</p>",
+    "t": "<p>Bestäm \\(\\displaystyle\\lim_{h\\to0}\\frac{f(2+h)-f(2)}{h}\\) då \\(f(x)=x^2-7x\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna \\(f(2+h)\\) och \\(f(2)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(2+h)=(2+h)^2-7(2+h)\\\\&=4+4h+h^2-14-7h\\\\&=h^2-3h-10\\\\&f(2)=4-14=-10\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med \\(h\\)</p><p>Konstanterna tar ut varandra.</p><div class=\"facit-matte\">\\[\\frac{h^2-3h-10-(-10)}{h}=\\frac{h^2-3h}{h}=h-3\\]</div></li><li><p class=\"facit-rubrik\">Låt \\(h\\to0\\)</p><div class=\"facit-matte\">\\[\\lim_{h\\to0}(h-3)=-3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-3\\)</p></div>",
     "familj": "Beräkna gränsvärden",
     "formaga": [
@@ -178978,11 +179432,11 @@ window.BANKMATO1 = [
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>Lös ekvationen för \\(90^\\circ\\le x\\le270^\\circ\\).</p><p>a) \\(\\sin x=\\dfrac12\\)</p><p>b) \\(\\sin x=-\\dfrac{\\sqrt3}{2}\\)</p><p>c) \\(2\\sin x+1=0\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Exakt värde: \\(\\sin30^\\circ=\\frac12\\)</p><p>\\(30^\\circ\\) ligger inte i intervallet.</p></li><li><p class=\"facit-rubrik\">Enhetscirkeln: \\(\\sin v\\) är \\(y\\)-koordinaten, och \\(\\sin(180^\\circ-v)=\\sin v\\)</p><div class=\"facit-matte\">\\[x=180^\\circ-30^\\circ=150^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=150^\\circ\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Exakt värde: \\(\\sin60^\\circ=\\frac{\\sqrt3}{2}\\)</p><p>Sinus är negativt under \\(x\\)-axeln. I intervallet betyder det tredje kvadranten.</p></li><li><p class=\"facit-rubrik\">Tredje kvadranten: \\(\\sin(180^\\circ+v)=-\\sin v\\)</p><div class=\"facit-matte\">\\[x=180^\\circ+60^\\circ=240^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=240^\\circ\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera 1 och dela med 2</p><div class=\"facit-matte\">\\[\\sin x=-\\frac12\\]</div></li><li><p class=\"facit-rubrik\">Tredje kvadranten: \\(\\sin(180^\\circ+v)=-\\sin v\\)</p><div class=\"facit-matte\">\\[x=180^\\circ+30^\\circ=210^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=210^\\circ\\)</p></div></div></div></div>",
+    "t": "<p>Lös ekvationen för \\(90^\\circ\\le x\\le270^\\circ\\).</p><p>a) \\(\\sin x=\\dfrac{\\sqrt2}{2}\\)</p><p>b) \\(\\sin x=-\\dfrac{\\sqrt3}{2}\\)</p><p>c) \\(2\\sin x+1=0\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Exakt värde: \\(\\sin45^\\circ=\\frac{\\sqrt2}{2}\\)</p><p>\\(45^\\circ\\) ligger inte i intervallet.</p></li><li><p class=\"facit-rubrik\">Enhetscirkeln: \\(\\sin v\\) är \\(y\\)-koordinaten, och \\(\\sin(180^\\circ-v)=\\sin v\\)</p><div class=\"facit-matte\">\\[x=180^\\circ-45^\\circ=135^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=135^\\circ\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Exakt värde: \\(\\sin60^\\circ=\\frac{\\sqrt3}{2}\\)</p><p>Sinus är negativt under \\(x\\)-axeln. I intervallet betyder det tredje kvadranten.</p></li><li><p class=\"facit-rubrik\">Tredje kvadranten: \\(\\sin(180^\\circ+v)=-\\sin v\\)</p><div class=\"facit-matte\">\\[x=180^\\circ+60^\\circ=240^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=240^\\circ\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera 1 och dela med 2</p><div class=\"facit-matte\">\\[\\sin x=-\\frac12\\]</div></li><li><p class=\"facit-rubrik\">Tredje kvadranten: \\(\\sin(180^\\circ+v)=-\\sin v\\)</p><div class=\"facit-matte\">\\[x=180^\\circ+30^\\circ=210^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=210^\\circ\\)</p></div></div></div></div>",
     "ledtrad": "<p>Vad blir \\(\\sin x\\) i var och en av ekvationerna? Hur många vinklar på vänstra halvan av cirkeln har det värdet?</p>",
     "rättSvar": [
-      150,
+      135,
       240,
       210
     ],
@@ -179008,9 +179462,9 @@ window.BANKMATO1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "\\(\\sin x=\\dfrac12\\)",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Exakt värde: \\(\\sin30^\\circ=\\frac12\\)</p><p>\\(30^\\circ\\) ligger inte i intervallet.</p></li><li><p class=\"facit-rubrik\">Enhetscirkeln: \\(\\sin v\\) är \\(y\\)-koordinaten, och \\(\\sin(180^\\circ-v)=\\sin v\\)</p><div class=\"facit-matte\">\\[x=180^\\circ-30^\\circ=150^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=150^\\circ\\)</p></div>",
-        "ledtrad": "<p>Vilken vinkel med sinusvärdet \\(\\frac{1}{2}\\) ligger mellan 90° och 270°?</p>",
+        "fraga": "\\(\\sin x=\\dfrac{\\sqrt2}{2}\\)",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Exakt värde: \\(\\sin45^\\circ=\\frac{\\sqrt2}{2}\\)</p><p>\\(45^\\circ\\) ligger inte i intervallet.</p></li><li><p class=\"facit-rubrik\">Enhetscirkeln: \\(\\sin v\\) är \\(y\\)-koordinaten, och \\(\\sin(180^\\circ-v)=\\sin v\\)</p><div class=\"facit-matte\">\\[x=180^\\circ-45^\\circ=135^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=135^\\circ\\)</p></div>",
+        "ledtrad": "<p>Vilken vinkel med sinusvärdet \\(\\frac{\\sqrt2}{2}\\) ligger mellan 90° och 270°?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
@@ -181794,7 +182248,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=3x-x^2\\).</p><p>Bestäm \\(f'(5)\\) med hjälp av derivatans definition.</p>",
+    "t": "<p>Bestäm \\(f'(5)\\) med hjälp av derivatans definition då \\(f(x)=3x-x^2\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(5+h\\) och \\(5\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(5+h)=15+3h-(25+10h+h^2)=-10-7h-h^2\\\\&f(5)=15-25=-10\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med \\(h\\) och låt \\(h\\to0\\)</p><div class=\"facit-matte\">\\[f'(5)=\\lim_{h\\to0}\\frac{-7h-h^2}{h}=\\lim_{h\\to0}(-7-h)=-7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(5)=-7\\)</p></div>",
     "familj": "Derivatans definition",
     "formaga": [
@@ -182076,7 +182530,7 @@ window.BANKMATO1 = [
     ],
     "niva": "C",
     "poang": "1/1/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^3+x\\).</p><p>Bestäm \\(f'(3)\\) med hjälp av derivatans definition.</p>",
+    "t": "<p>Bestäm \\(f'(3)\\) med hjälp av derivatans definition då \\(f(x)=x^3+x\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kubregeln: \\((a+h)^3=a^3+3a^2h+3ah^2+h^3\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(3+h)=27+27h+9h^2+h^3+3+h=30+28h+9h^2+h^3\\\\&f(3)=27+3=30\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med \\(h\\) och låt \\(h\\to0\\)</p><div class=\"facit-matte\">\\[f'(3)=\\lim_{h\\to0}(28+9h+h^2)=28\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(3)=28\\)</p></div>",
     "familj": "Derivatans definition",
     "formaga": [
@@ -182105,7 +182559,7 @@ window.BANKMATO1 = [
     ],
     "niva": "C",
     "poang": "1/1/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^2+5x\\).</p><p>Bestäm \\(f'(x)\\) med hjälp av derivatans definition.</p>",
+    "t": "<p>Bestäm \\(f'(x)\\) med hjälp av derivatans definition då \\(f(x)=x^2+5x\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatans definition: \\(f'(x)=\\lim\\limits_{h\\to0}\\frac{f(x+h)-f(x)}{h}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(x+h)=x^2+2xh+h^2+5x+5h\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Dra bort \\(f(x)=x^2+5x\\)</p><div class=\"facit-matte\">\\[f(x+h)-f(x)=2xh+h^2+5h\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med \\(h\\) och låt \\(h\\to0\\)</p><div class=\"facit-matte\">\\[f'(x)=\\lim_{h\\to0}(2x+h+5)=2x+5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=2x+5\\)</p></div>",
     "familj": "Derivatans definition",
     "formaga": [
@@ -182319,7 +182773,8 @@ window.BANKMATO1 = [
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Vad blir \\(T(10+h)-T(10)\\)? Vilka termer tar ut varandra?</p>",
-    "tillagd": "ma3 derivatans_definition 2026-12-09"
+    "tillagd": "ma3 derivatans_definition 2026-12-09",
+    "svarEnhet": "°C/min"
   },
   {
     "id": "2.1661",
@@ -182331,7 +182786,7 @@ window.BANKMATO1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=\\dfrac{3}{x}\\).</p><p>Bestäm \\(f'(-1)\\) med hjälp av derivatans definition.</p>",
+    "t": "<p>Bestäm \\(f'(-1)\\) med hjälp av derivatans definition då \\(f(x)=\\dfrac{3}{x}\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatans definition: \\(f'(a)=\\lim\\limits_{h\\to0}\\frac{f(a+h)-f(a)}{h}\\)</p><div class=\"facit-matte\">\\[f(-1+h)-f(-1)=\\frac{3}{-1+h}+3=\\frac{3+3(-1+h)}{-1+h}=\\frac{3h}{-1+h}\\]</div></li><li><p class=\"facit-rubrik\">Dela med \\(h\\)</p><div class=\"facit-matte\">\\[\\frac{f(-1+h)-f(-1)}{h}=\\frac{3}{-1+h}\\]</div></li><li><p class=\"facit-rubrik\">Låt \\(h\\to0\\)</p><div class=\"facit-matte\">\\[f'(-1)=\\frac{3}{-1}=-3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(-1)=-3\\)</p></div>",
     "familj": "Derivatans definition",
     "formaga": [
@@ -182361,7 +182816,7 @@ window.BANKMATO1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=2x^3\\).</p><p>Bestäm \\(f'(x)\\) med hjälp av derivatans definition.</p>",
+    "t": "<p>Bestäm \\(f'(x)\\) med hjälp av derivatans definition då \\(f(x)=2x^3\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kubregeln: \\((x+h)^3=x^3+3x^2h+3xh^2+h^3\\)</p><div class=\"facit-matte\">\\[f(x+h)=2x^3+6x^2h+6xh^2+2h^3\\]</div></li><li><p class=\"facit-rubrik\">Dra bort \\(f(x)=2x^3\\) och förkorta med \\(h\\)</p><div class=\"facit-matte\">\\[\\frac{f(x+h)-f(x)}{h}=6x^2+6xh+2h^2\\]</div></li><li><p class=\"facit-rubrik\">Låt \\(h\\to0\\)</p><div class=\"facit-matte\">\\[f'(x)=6x^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=6x^2\\)</p></div>",
     "familj": "Derivatans definition",
     "formaga": [
@@ -183778,7 +184233,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=4\\cdot2^x\\). Bestäm \\(f^{\\prime}(0)\\) exakt.</p>",
+    "t": "<p>Bestäm \\(f^{\\prime}(0)\\) exakt då \\(f(x)=4\\cdot2^x\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(C\\cdot a^x\\): \\(D(C\\cdot a^x)=C\\cdot a^x\\ln a\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=4\\cdot2^x\\ln2\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=0\\) och använd \\(2^0=1\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(0)=4\\cdot1\\cdot\\ln2=4\\ln2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(0)=4\\ln2\\)</p></div>",
     "familj": "Derivera a^x",
     "formaga": [
@@ -183977,7 +184432,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=10^x\\). Bestäm \\(f^{\\prime}(2)\\) exakt.</p>",
+    "t": "<p>Bestäm \\(f^{\\prime}(2)\\) exakt då \\(f(x)=10^x\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av en exponentialfunktion: \\(D(a^x)=a^x\\ln a\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=10^x\\ln10\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=2\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(2)=10^2\\ln10=100\\ln10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(2)=100\\ln10\\)</p></div>",
     "familj": "Derivera a^x",
     "formaga": [
@@ -184352,7 +184807,7 @@ window.BANKMATO1 = [
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
       "k",
-      "Halveringstid (år)"
+      "Halveringstid"
     ],
     "antalSvar": 2,
     "självrättning": true,
@@ -184360,7 +184815,11 @@ window.BANKMATO1 = [
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Vilken förändringsfaktor per år ger minskningen? Vad är \\(e^{kt}\\) när hälften är kvar?</p>",
-    "tillagd": "ma3 derivata_a_x 2026-12-09"
+    "tillagd": "ma3 derivata_a_x 2026-12-09",
+    "svarEnhet": [
+      null,
+      "år"
+    ]
   },
   {
     "id": "2.1688",
@@ -184997,7 +185456,7 @@ window.BANKMATO1 = [
     "svarEnhet": [
       "cm",
       "cm",
-      null
+      "cm²"
     ],
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Figuren visar en rätvinklig triangel med hypotenusan 15 cm och vinkeln 28°.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 177\" width=\"320\" height=\"177\" role=\"img\" aria-label=\"Rätvinklig triangel med hypotenusan 15 cm, vinkeln 28 grader, kateten a mitt emot och kateten b intill vinkeln\" style=\"max-width:100%;height:auto\"><title>Rätvinklig triangel med hypotenusan 15 cm, vinkeln 28 grader, kateten a mitt emot och kateten b intill vinkeln</title><rect width=\"320\" height=\"177\" fill=\"#fff\"/><polygon points=\"40.0,142.0 270.0,142.0 270.0,20.1\" fill=\"#edf4f8\" stroke=\"#203746\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"258.0\" y1=\"142.0\" x2=\"258.0\" y2=\"130.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"258.0\" y1=\"130.0\" x2=\"270.0\" y2=\"130.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><polyline points=\"80.0,142.0 80.0,141.4 80.0,140.7 80.0,140.1 79.9,139.4 79.9,138.8 79.8,138.1 79.7,137.5 79.7,136.8 79.6,136.2 79.5,135.5 79.4,134.9 79.2,134.3 79.1,133.6 79.0,133.0 78.8,132.3 78.7,131.7 78.5,131.1 78.3,130.5 78.1,129.8 77.9,129.2 77.7,128.6 77.5,128.0 77.2,127.4 77.0,126.8 76.7,126.2 76.5,125.6 76.2,125.0 75.9,124.4 75.6,123.8 75.3,123.3\" fill=\"none\" stroke=\"#203746\" stroke-width=\"1.6\"/><text x=\"92.0\" y=\"136.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\">28°</text><text x=\"147.0\" y=\"71.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"end\">15 cm</text><text x=\"280.0\" y=\"86.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" font-style=\"italic\">a</text><text x=\"155.0\" y=\"164.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-style=\"italic\">b</text></svg></span>",
@@ -185330,7 +185789,8 @@ window.BANKMATO1 = [
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Dra höjden från toppen. Vilken vinkel får du i varje halva?</p>",
-    "tillagd": "ma3 trig_ratvinkliga 2026-12-09"
+    "tillagd": "ma3 trig_ratvinkliga 2026-12-09",
+    "svarEnhet": "cm²"
   },
   {
     "id": "4.974",
@@ -185679,7 +186139,8 @@ window.BANKMATO1 = [
     "arbetsinsats": 3,
     "spel": true,
     "ledtrad": "<p>Vilka fem trianglar får du från medelpunkten? Hur stor är vinkeln där, och hur hög är en triangel?</p>",
-    "tillagd": "ma3 trig_ratvinkliga 2026-12-09"
+    "tillagd": "ma3 trig_ratvinkliga 2026-12-09",
+    "svarEnhet": "cm²"
   },
   {
     "id": "4.985",
@@ -193586,7 +194047,8 @@ window.BANKMATO1 = [
     "arbetsinsats": 1,
     "spel": true,
     "ledtrad": "<p>Hur mycket ändras vattennivån från \\(t=11\\) till \\(t=13\\)? Stiger eller sjunker den?</p>",
-    "tillagd": "ma3 numerisk derivering 2 2026-12-10"
+    "tillagd": "ma3 numerisk derivering 2 2026-12-10",
+    "svarEnhet": "cm/h"
   },
   {
     "id": "2.1836",
@@ -193598,8 +194060,8 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Bestäm \\(f^{\\prime}(4)\\) för \\(f(x)=\\sqrt x\\) med räknare eller digitalt verktyg.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan i en punkt med digitalt verktyg: \\(f^{\\prime}(a)\\)</p><p>Räknarens derivatafunktion eller GeoGebra ger värdet direkt, till exempel med kommandot f′(4).</p></li><li><p class=\"facit-rubrik\">Kontroll med symmetrisk differenskvot</p><div class=\"facit-matte\">\\[\\frac{\\sqrt{4{,}01}-\\sqrt{3{,}99}}{0{,}02}\\approx0{,}25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(4)=0{,}25\\)</p></div>",
+    "t": "<p>Bestäm \\(f^{\\prime}(16)\\) för \\(f(x)=\\sqrt x\\) med räknare eller digitalt verktyg.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan i en punkt med digitalt verktyg: \\(f^{\\prime}(a)\\)</p><p>Räknarens derivatafunktion eller GeoGebra ger värdet direkt, till exempel med kommandot f′(16).</p></li><li><p class=\"facit-rubrik\">Kontroll med symmetrisk differenskvot</p><div class=\"facit-matte\">\\[\\frac{\\sqrt{16{,}01}-\\sqrt{15{,}99}}{0{,}02}\\approx0{,}125\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(16)=0{,}125\\)</p></div>",
     "familj": "Numerisk derivering och tangenter med digitalt verktyg",
     "formaga": [
       "procedur"
@@ -193607,14 +194069,14 @@ window.BANKMATO1 = [
     "miniräknare": true,
     "geogebra": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 0.25,
+    "rättSvar": 0.125,
     "tolerans": 1e-09,
     "svarFormat": "numeriskt",
     "självrättning": true,
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
-    "ledtrad": "<p>Hur beräknar din räknare derivatan i en punkt? Vad visar den för \\(x=4\\)?</p>",
+    "ledtrad": "<p>Hur beräknar din räknare derivatan i en punkt? Vad visar den för \\(x=16\\)?</p>",
     "tillagd": "ma3 numerisk derivering 2 2026-12-10"
   },
   {
@@ -193888,7 +194350,11 @@ window.BANKMATO1 = [
       "framåtkvot",
       "bakåtkvot"
     ],
-    "antalSvar": 2
+    "antalSvar": 2,
+    "svarEnhet": [
+      "m/s",
+      "m/s"
+    ]
   },
   {
     "id": "2.1845",
@@ -194353,7 +194819,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=4x^2+2x\\). Lös ekvationen \\(f^{\\prime}(x)=0\\).</p>",
+    "t": "<p>Lös ekvationen \\(f^{\\prime}(x)=0\\) då \\(f(x)=4x^2+2x\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Deriveringsregeln: \\(D\\,x^n=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=8x+2\\]</div></li><li><p class=\"facit-rubrik\">Lös ekvationen \\(8x+2=0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&8x+2=0\\\\&x=-\\frac28=-0{,}25\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-0{,}25\\)</p></div>",
     "familj": "Lösa ekvationer med derivata",
     "formaga": [
@@ -194382,7 +194848,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^3-75x\\). Lös ekvationen \\(f^{\\prime}(x)=0\\).</p>",
+    "t": "<p>Lös ekvationen \\(f^{\\prime}(x)=0\\) då \\(f(x)=x^3-75x\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Deriveringsregeln: \\(D\\,x^n=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=3x^2-75\\]</div></li><li><p class=\"facit-rubrik\">Lös ekvationen \\(3x^2=75\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&3x^2=75\\\\&x^2=25\\\\&x=\\pm5\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-5\\) eller \\(x=5\\)</p></div>",
     "familj": "Lösa ekvationer med derivata",
     "formaga": [
@@ -194501,7 +194967,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=0{,}5x^2-3x\\). Var har grafen lutningen 7?</p>",
+    "t": "<p>Var har grafen till \\(f(x)=0{,}5x^2-3x\\) lutningen 7?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Deriveringsregeln: \\(D\\,x^n=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=x-3\\]</div></li><li><p class=\"facit-rubrik\">Sätt derivatan lika med 7</p><div class=\"facit-matte\">\\[\\begin{aligned}&x-3=7\\\\&x=10\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Där \\(x=10\\).</p></div>",
     "familj": "Lösa ekvationer med derivata",
     "formaga": [
@@ -194672,7 +195138,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^2+5x\\). Var har grafen en horisontell tangent?</p>",
+    "t": "<p>Var har grafen till \\(f(x)=x^2+5x\\) en horisontell tangent?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Horisontell tangent där \\(f^{\\prime}(x)=0\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=2x+5\\]</div></li><li><p class=\"facit-rubrik\">Lös ekvationen \\(2x+5=0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&2x+5=0\\\\&x=-2{,}5\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Där \\(x=-2{,}5\\).</p></div>",
     "familj": "Lösa ekvationer med derivata",
     "formaga": [
@@ -194730,7 +195196,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=6x-x^3\\). Bestäm \\(x\\)-värdena där grafen har horisontell tangent.</p>",
+    "t": "<p>Bestäm \\(x\\)-värdena där grafen till \\(f(x)=6x-x^3\\) har horisontell tangent.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Horisontell tangent där \\(f^{\\prime}(x)=0\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=6-3x^2\\]</div></li><li><p class=\"facit-rubrik\">Lös ekvationen \\(3x^2=6\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&3x^2=6\\\\&x^2=2\\\\&x=\\pm\\sqrt2\\approx\\pm1{,}41\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-\\sqrt2\\) eller \\(x=\\sqrt2\\)</p></div>",
     "familj": "Lösa ekvationer med derivata",
     "formaga": [
@@ -194774,7 +195240,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^3-9x^2+5\\). Lös ekvationen \\(f^{\\prime}(x)=0\\).</p>",
+    "t": "<p>Lös ekvationen \\(f^{\\prime}(x)=0\\) då \\(f(x)=x^3-9x^2+5\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Deriveringsregeln: \\(D\\,x^n=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=3x^2-18x\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut \\(3x\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&3x(x-6)=0\\\\&x=0\\ \\text{eller}\\ x=6\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=0\\) eller \\(x=6\\)</p></div>",
     "familj": "Lösa ekvationer med derivata",
     "formaga": [
@@ -194818,7 +195284,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=2x^3-3x^2-12x\\). Bestäm de \\(x\\)-värden där grafen har horisontell tangent.</p>",
+    "t": "<p>Bestäm de \\(x\\)-värden där grafen till \\(f(x)=2x^3-3x^2-12x\\) har horisontell tangent.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Horisontell tangent där \\(f^{\\prime}(x)=0\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=6x^2-6x-12\\]</div></li><li><p class=\"facit-rubrik\">Dela med 6 och lös med pq-formeln</p><div class=\"facit-matte\">\\[\\begin{aligned}&x^2-x-2=0\\\\&x=\\frac12\\pm\\sqrt{\\frac14+2}=\\frac12\\pm\\frac32\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Lösningar</p><div class=\"facit-matte\">\\[x=-1\\ \\text{eller}\\ x=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-1\\) eller \\(x=2\\)</p></div>",
     "familj": "Lösa ekvationer med derivata",
     "formaga": [
@@ -195499,8 +195965,8 @@ window.BANKMATO1 = [
     ],
     "niva": "A",
     "poang": "0/1/2",
-    "t": "<p>Två tangenter till kurvan \\(y=x^2\\) går genom punkten \\((1,\\,-3)\\), som ligger under kurvan. Bestäm tangenternas lutningar.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En tangent i punkten \\((a,\\,a^2)\\) har lutningen \\(2a\\)</p><div class=\"facit-matte\">\\[y=a^2+2a(x-a)\\]</div></li><li><p class=\"facit-rubrik\">Tangenten går genom \\((1,\\,-3)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&-3=a^2+2a(1-a)\\\\&-3=2a-a^2\\\\&a^2-2a-3=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Lös med pq-formeln</p><div class=\"facit-matte\">\\[\\begin{aligned}&a=1\\pm\\sqrt{1+3}=1\\pm2\\\\&a=-1\\ \\text{eller}\\ a=3\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Lutningarna</p><p>\\(k=2a\\), så \\(k=-2\\) eller \\(k=6\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lutningarna är \\(-2\\) och \\(6\\).</p></div>",
+    "t": "<p>Två tangenter till kurvan \\(y=x^2\\) går genom punkten \\((2,\\,-5)\\), som ligger under kurvan. Bestäm tangenternas lutningar.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En tangent i punkten \\((a,\\,a^2)\\) har lutningen \\(2a\\)</p><div class=\"facit-matte\">\\[y=a^2+2a(x-a)\\]</div></li><li><p class=\"facit-rubrik\">Tangenten går genom \\((2,\\,-5)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&-5=a^2+2a(2-a)\\\\&-5=4a-a^2\\\\&a^2-4a-5=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Lös med pq-formeln</p><div class=\"facit-matte\">\\[\\begin{aligned}&a=2\\pm\\sqrt{4+5}=2\\pm3\\\\&a=-1\\ \\text{eller}\\ a=5\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Lutningarna</p><p>\\(k=2a\\), så \\(k=-2\\) eller \\(k=10\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lutningarna är \\(-2\\) och \\(10\\).</p></div>",
     "familj": "Parameterproblem med derivata",
     "formaga": [
       "problemlösning",
@@ -195511,7 +195977,7 @@ window.BANKMATO1 = [
     "svarstyp": "flera_delar",
     "rättSvar": [
       -2,
-      6
+      10
     ],
     "svarFormat": [
       "numeriskt",
@@ -195531,7 +195997,7 @@ window.BANKMATO1 = [
     "traningsniva": 5,
     "arbetsinsats": 3,
     "spel": true,
-    "ledtrad": "<p>Vilken ekvation har tangenten i punkten \\((a,a^2)\\)? Vad krävs för att den ska gå genom \\((1,-3)\\)?</p>",
+    "ledtrad": "<p>Vilken ekvation har tangenten i punkten \\((a,a^2)\\)? Vad krävs för att den ska gå genom \\((2,-5)\\)?</p>",
     "tillagd": "ma3 derivata polynom 2 2026-12-11"
   },
   {
@@ -195589,7 +196055,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=\\dfrac6x\\). Bestäm \\(f^{\\prime}(3)\\).</p>",
+    "t": "<p>Bestäm \\(f^{\\prime}(3)\\) då \\(f(x)=\\dfrac6x\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Negativ exponent: \\(\\dfrac{1}{x^n}=x^{-n}\\)</p><div class=\"facit-matte\">\\[f(x)=6x^{-1}\\]</div></li><li><p class=\"facit-rubrik\">Potensregeln: \\(D\\,x^n=nx^{n-1}\\), även för negativa och bråkiga \\(n\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=-6x^{-2}=-\\frac{6}{x^2}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=3\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(3)=-\\frac69=-\\frac23\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(3)=-\\dfrac23\\)</p></div>",
     "familj": "Negativa exponenter",
     "formaga": [
@@ -195618,7 +196084,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=12\\sqrt x\\). Bestäm \\(f^{\\prime}(16)\\).</p>",
+    "t": "<p>Bestäm \\(f^{\\prime}(16)\\) då \\(f(x)=12\\sqrt x\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Roten som potens: \\(\\sqrt x=x^{1/2}\\)</p><div class=\"facit-matte\">\\[f(x)=12x^{1/2}\\]</div></li><li><p class=\"facit-rubrik\">Potensregeln: \\(D\\,x^n=nx^{n-1}\\), även för negativa och bråkiga \\(n\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=12\\cdot\\frac12x^{-1/2}=\\frac{6}{\\sqrt x}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=16\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(16)=\\frac64=1{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(16)=1{,}5\\)</p></div>",
     "familj": "Rötter och bråkexponenter",
     "formaga": [
@@ -195838,8 +196304,8 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=\\dfrac{1}{x^2}\\). Bestäm \\(f^{\\prime}(0{,}5)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Negativ exponent: \\(\\dfrac{1}{x^n}=x^{-n}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(x)=x^{-2}\\\\&f^{\\prime}(x)=-2x^{-3}=-\\frac{2}{x^3}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=0{,}5\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(0{,}5)=-\\frac{2}{0{,}125}=-16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(0{,}5)=-16\\)</p></div>",
+    "t": "<p>Bestäm \\(f^{\\prime}(5)\\) då \\(f(x)=\\dfrac{1}{x^2}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Negativ exponent: \\(\\dfrac{1}{x^n}=x^{-n}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(x)=x^{-2}\\\\&f^{\\prime}(x)=-2x^{-3}=-\\frac{2}{x^3}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=5\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(5)=-\\frac{2}{125}=-0{,}016\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(5)=-0{,}016\\)</p></div>",
     "familj": "Negativa exponenter",
     "formaga": [
       "procedur"
@@ -195847,14 +196313,14 @@ window.BANKMATO1 = [
     "miniräknare": false,
     "geogebra": false,
     "svarstyp": "numeriskt",
-    "rättSvar": -16,
+    "rättSvar": -0.016,
     "tolerans": 1e-09,
     "svarFormat": "numeriskt",
     "självrättning": true,
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
-    "ledtrad": "<p>Hur skriver du \\(\\frac1{x^2}\\) som en potens? Vad är \\(0{,}5^3\\)?</p>",
+    "ledtrad": "<p>Hur skriver du \\(\\frac1{x^2}\\) som en potens? Vad är \\(5^3\\)?</p>",
     "tillagd": "ma3 derivata potens 2 2026-12-11"
   },
   {
@@ -195978,7 +196444,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^{1{,}5}\\). Bestäm \\(f^{\\prime}(9)\\).</p>",
+    "t": "<p>Bestäm \\(f^{\\prime}(9)\\) då \\(f(x)=x^{1{,}5}\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Potensregeln: \\(D\\,x^n=nx^{n-1}\\), även för negativa och bråkiga \\(n\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=1{,}5x^{0{,}5}=1{,}5\\sqrt x\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=9\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(9)=1{,}5\\cdot3=4{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(9)=4{,}5\\)</p></div>",
     "familj": "Rötter och bråkexponenter",
     "formaga": [
@@ -198082,10 +198548,14 @@ window.BANKMATO1 = [
     "tillagd": "ma3 tangent_sekant 3 2026-12-15",
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
-      "medelförändring (m³/h)",
-      "tidpunkt t (h)"
+      "medelförändring",
+      "tidpunkt t"
     ],
-    "antalSvar": 2
+    "antalSvar": 2,
+    "svarEnhet": [
+      "m³/h",
+      "h"
+    ]
   },
   {
     "id": "1.1659",
@@ -198142,8 +198612,8 @@ window.BANKMATO1 = [
     ],
     "niva": "A",
     "poang": "0/1/2",
-    "t": "<p>Två tangenter till grafen till \\(f(x)=x^2\\) går genom punkten \\((1,\\,-3)\\), som ligger under grafen.</p><p>Bestäm de två tangenternas lutningar.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tangentens lutning är ett gränsvärde: \\(k=\\lim\\limits_{h\\to0}\\dfrac{f(a+h)-f(a)}{h}\\)</p><div class=\"facit-matte\">\\[\\frac{(a+h)^2-a^2}{h}=\\frac{2ah+h^2}{h}=2a+h\\to2a\\]</div><p>I punkten \\((a,\\,a^2)\\) har tangenten lutningen \\(2a\\).</p></li><li><p class=\"facit-rubrik\">Räta linjens ekvation: \\(y=kx+m\\) genom \\((a,\\,a^2)\\)</p><div class=\"facit-matte\">\\[y=2a(x-a)+a^2=2ax-a^2\\]</div></li><li><p class=\"facit-rubrik\">Tangenten ska gå genom \\((1,\\,-3)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&-3=2a\\cdot1-a^2\\\\&a^2-2a-3=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(a=-\\dfrac p2\\pm\\sqrt{\\left(\\dfrac p2\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[a=1\\pm\\sqrt{1+3}=1\\pm2\\]</div><p>\\(a=3\\) eller \\(a=-1\\).</p></li><li><p class=\"facit-rubrik\">Lutningarna är \\(2a\\)</p><div class=\"facit-matte\">\\[2\\cdot3=6\\qquad2\\cdot(-1)=-2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tangenternas lutningar är 6 och −2.</p></div>",
+    "t": "<p>Två tangenter till grafen till \\(f(x)=x^2\\) går genom punkten \\((3,\\,5)\\), som ligger under grafen.</p><p>Bestäm de två tangenternas lutningar.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tangentens lutning är ett gränsvärde: \\(k=\\lim\\limits_{h\\to0}\\dfrac{f(a+h)-f(a)}{h}\\)</p><div class=\"facit-matte\">\\[\\frac{(a+h)^2-a^2}{h}=\\frac{2ah+h^2}{h}=2a+h\\to2a\\]</div><p>I punkten \\((a,\\,a^2)\\) har tangenten lutningen \\(2a\\).</p></li><li><p class=\"facit-rubrik\">Räta linjens ekvation: \\(y=kx+m\\) genom \\((a,\\,a^2)\\)</p><div class=\"facit-matte\">\\[y=2a(x-a)+a^2=2ax-a^2\\]</div></li><li><p class=\"facit-rubrik\">Tangenten ska gå genom \\((3,\\,5)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&5=2a\\cdot3-a^2\\\\&a^2-6a+5=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(a=-\\dfrac p2\\pm\\sqrt{\\left(\\dfrac p2\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[a=3\\pm\\sqrt{9-5}=3\\pm2\\]</div><p>\\(a=5\\) eller \\(a=1\\).</p></li><li><p class=\"facit-rubrik\">Lutningarna är \\(2a\\)</p><div class=\"facit-matte\">\\[2\\cdot5=10\\qquad2\\cdot1=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tangenternas lutningar är 10 och 2.</p></div>",
     "familj": "Sekant, tangent och gränsvärde",
     "formaga": [
       "problemlösning",
@@ -198153,8 +198623,8 @@ window.BANKMATO1 = [
     "geogebra": false,
     "svarstyp": "flera_delar",
     "rättSvar": [
-      -2,
-      6
+      2,
+      10
     ],
     "svarFormat": [
       "numeriskt",
@@ -198174,7 +198644,7 @@ window.BANKMATO1 = [
     "traningsniva": 5,
     "arbetsinsats": 3,
     "spel": true,
-    "ledtrad": "<p>Ta fram tangentens lutning i punkten \\((a,\\,a^2)\\) som ett gränsvärde. Vilken ekvation får \\(a\\) om tangenten ska gå genom \\((1,\\,-3)\\)?</p>",
+    "ledtrad": "<p>Ta fram tangentens lutning i punkten \\((a,\\,a^2)\\) som ett gränsvärde. Vilken ekvation får \\(a\\) om tangenten ska gå genom \\((3,\\,5)\\)?</p>",
     "tillagd": "ma3 tangent_sekant 3 2026-12-15"
   },
   {

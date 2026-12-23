@@ -5735,7 +5735,7 @@ window.BANK2 = [
     "niva": "C",
     "typ": "energi i fjädersvängning",
     "poang": "(2/4/0)",
-    "t": "<p>En vikt med massan 1,15 kg svänger i en fjäder med \\(y(t)=0{,}650\\sin(8{,}40t)\\) (meter, sekunder).</p><p>Räkna i radianer.</p><ol type=\"a\"><li>Bestäm frekvensen.</li><li>Skriv hastigheten \\(v(t)\\) som funktion av tiden.</li><li>Beräkna den totala energin.</li><li>Beräkna rörelseenergin när elongationen är 0,360 m.</li><li>Beräkna accelerationen i det nedre vändläget.</li></ol>",
+    "t": "<p>En vikt med massan 1,15 kg svänger i en fjäder med \\(y(t)=0{,}650\\sin(8{,}40t)\\), med \\(y\\) i meter och \\(t\\) i sekunder.</p><p>Räkna i radianer.</p><ol type=\"a\"><li>Bestäm frekvensen.</li><li>Skriv hastigheten \\(v(t)\\) som funktion av tiden.</li><li>Beräkna den totala energin.</li><li>Beräkna rörelseenergin när elongationen är 0,360 m.</li><li>Beräkna accelerationen i det nedre vändläget.</li></ol>",
     "kgInstruktion": "Uppåt räknas som positiv riktning.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelfrekvens: \\(\\omega=2\\pi f\\), lös ut \\(f\\)</p><p>Jämför med \\(y=A\\sin\\omega t\\). Här är \\(\\omega=8{,}40\\) rad/s.</p><div class=\"facit-matte\">\\[f=\\frac{8{,}40}{2\\pi}\\approx1{,}34\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Frekvensen är 1,34 Hz.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hastigheten är lägets derivata: \\(v(t)=y'(t)\\)</p><div class=\"facit-matte\">\\[v(t)=0{,}650\\cdot8{,}40\\cos(8{,}40t)=5{,}46\\cos(8{,}40t)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Hastigheten är \\(v(t)=5{,}46\\cos(8{,}40t)\\) m/s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största farten: \\(v_\\text{max}=A\\omega\\)</p><div class=\"facit-matte\">\\[v_\\text{max}=0{,}650\\cdot8{,}40=5{,}46\\ \\mathrm{m/s}\\]</div></li><li><p class=\"facit-rubrik\">I jämviktsläget är hela energin rörelseenergi: \\(E=\\dfrac{mv_\\text{max}^2}{2}\\)</p><div class=\"facit-matte\">\\[E=\\frac{1{,}15\\cdot5{,}46^2}{2}\\approx17{,}1\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den totala energin är 17,1 J.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den totala energin: \\(E=\\dfrac{mv_\\text{max}^2}{2}\\)</p><p>Den största farten är</p><div class=\"facit-matte\">\\[A\\omega=0{,}650\\cdot8{,}40=5{,}46\\ \\mathrm{m/s}\\]</div><div class=\"facit-matte\">\\[E=\\frac{1{,}15\\cdot5{,}46^2}{2}\\approx17{,}14\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Fjäderkonstanten: \\(k=m\\omega^2\\)</p><div class=\"facit-matte\">\\[k=1{,}15\\cdot8{,}40^2\\approx81{,}1\\ \\mathrm{N/m}\\]</div></li><li><p class=\"facit-rubrik\">Rörelseenergin är resten av energin: \\(E_k=E-\\dfrac{ky^2}{2}\\)</p><div class=\"facit-matte\">\\[E_k=17{,}14-\\frac{81{,}1\\cdot0{,}360^2}{2}\\approx11{,}9\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Rörelseenergin är 11,9 J.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">e)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Acceleration i en harmonisk svängning: \\(a=-\\omega^2y\\)</p><p>I det nedre vändläget är \\(y=-0{,}650\\) m.</p><div class=\"facit-matte\">\\[a=-8{,}40^2\\cdot(-0{,}650)\\approx45{,}9\\ \\mathrm{m/s^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Accelerationen är 45,9 m/s², riktad uppåt.</p></div></div></div>",
     "id": "2.304",
@@ -5785,12 +5785,12 @@ window.BANK2 = [
       "m/s²"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>En vikt med massan 1,15 kg svänger i en fjäder med \\(y(t)=0{,}650\\sin(8{,}40t)\\) (meter, sekunder).</p><p>Räkna i radianer.</p>",
+    "spelIntro": "<p>En vikt med massan 1,15 kg svänger i en fjäder med \\(y(t)=0{,}650\\sin(8{,}40t)\\), med \\(y\\) i meter och \\(t\\) i sekunder.</p><p>Räkna i radianer.</p>",
     "spelDelar": [
       {
         "etikett": "a",
         "fraga": "Bestäm frekvensen.",
-        "t": "<p>En vikt med massan 1,15 kg svänger i en fjäder med \\(y(t)=0{,}650\\sin(8{,}40t)\\) (meter, sekunder).</p><p>Räkna i radianer.</p><p>Bestäm frekvensen.</p>",
+        "t": "<p>En vikt med massan 1,15 kg svänger i en fjäder med \\(y(t)=0{,}650\\sin(8{,}40t)\\), med \\(y\\) i meter och \\(t\\) i sekunder.</p><p>Räkna i radianer.</p><p>Bestäm frekvensen.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelfrekvens: \\(\\omega=2\\pi f\\), lös ut \\(f\\)</p><p>Jämför med \\(y=A\\sin\\omega t\\). Här är \\(\\omega=8{,}40\\) rad/s.</p><div class=\"facit-matte\">\\[f=\\frac{8{,}40}{2\\pi}\\approx1{,}34\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Frekvensen är 1,34 Hz.</p></div>",
         "ledtrad": "<p>Vilket tal i funktionen är \\(\\omega\\)? Hur hör det ihop med frekvensen?</p>",
         "niva": "E",
@@ -5801,7 +5801,7 @@ window.BANK2 = [
         "kgInstruktion": "Uppåt räknas som positiv riktning.",
         "etikett": "b",
         "fraga": "Skriv hastigheten \\(v(t)\\) som funktion av tiden.",
-        "t": "<p>En vikt med massan 1,15 kg svänger i en fjäder med \\(y(t)=0{,}650\\sin(8{,}40t)\\) (meter, sekunder).</p><p>Räkna i radianer.</p><p>Skriv hastigheten \\(v(t)\\) som funktion av tiden.</p>",
+        "t": "<p>En vikt med massan 1,15 kg svänger i en fjäder med \\(y(t)=0{,}650\\sin(8{,}40t)\\), med \\(y\\) i meter och \\(t\\) i sekunder.</p><p>Räkna i radianer.</p><p>Skriv hastigheten \\(v(t)\\) som funktion av tiden.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hastigheten är lägets derivata: \\(v(t)=y'(t)\\)</p><div class=\"facit-matte\">\\[v(t)=0{,}650\\cdot8{,}40\\cos(8{,}40t)=5{,}46\\cos(8{,}40t)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Hastigheten är \\(v(t)=5{,}46\\cos(8{,}40t)\\) m/s.</p></div>",
         "ledtrad": "<p>Hur får du hastigheten ur en funktion för läget?</p>",
         "niva": "E",
@@ -5811,7 +5811,7 @@ window.BANK2 = [
       {
         "etikett": "c",
         "fraga": "Beräkna den totala energin.",
-        "t": "<p>En vikt med massan 1,15 kg svänger i en fjäder med \\(y(t)=0{,}650\\sin(8{,}40t)\\) (meter, sekunder).</p><p>Räkna i radianer.</p><p>Beräkna den totala energin.</p>",
+        "t": "<p>En vikt med massan 1,15 kg svänger i en fjäder med \\(y(t)=0{,}650\\sin(8{,}40t)\\), med \\(y\\) i meter och \\(t\\) i sekunder.</p><p>Räkna i radianer.</p><p>Beräkna den totala energin.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största farten: \\(v_\\text{max}=A\\omega\\)</p><div class=\"facit-matte\">\\[v_\\text{max}=0{,}650\\cdot8{,}40=5{,}46\\ \\mathrm{m/s}\\]</div></li><li><p class=\"facit-rubrik\">I jämviktsläget är hela energin rörelseenergi: \\(E=\\dfrac{mv_\\text{max}^2}{2}\\)</p><div class=\"facit-matte\">\\[E=\\frac{1{,}15\\cdot5{,}46^2}{2}\\approx17{,}1\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den totala energin är 17,1 J.</p></div>",
         "ledtrad": "<p>I vilket läge är hela energin rörelseenergi? Hur stor är farten där?</p>",
         "niva": "C",
@@ -5821,7 +5821,7 @@ window.BANK2 = [
       {
         "etikett": "d",
         "fraga": "Beräkna rörelseenergin när elongationen är 0,360 m.",
-        "t": "<p>En vikt med massan 1,15 kg svänger i en fjäder med \\(y(t)=0{,}650\\sin(8{,}40t)\\) (meter, sekunder).</p><p>Räkna i radianer.</p><p>Beräkna rörelseenergin när elongationen är 0,360 m.</p>",
+        "t": "<p>En vikt med massan 1,15 kg svänger i en fjäder med \\(y(t)=0{,}650\\sin(8{,}40t)\\), med \\(y\\) i meter och \\(t\\) i sekunder.</p><p>Räkna i radianer.</p><p>Beräkna rörelseenergin när elongationen är 0,360 m.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den totala energin: \\(E=\\dfrac{mv_\\text{max}^2}{2}\\)</p><p>Den största farten är</p><div class=\"facit-matte\">\\[A\\omega=0{,}650\\cdot8{,}40=5{,}46\\ \\mathrm{m/s}\\]</div><div class=\"facit-matte\">\\[E=\\frac{1{,}15\\cdot5{,}46^2}{2}\\approx17{,}14\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Fjäderkonstanten: \\(k=m\\omega^2\\)</p><div class=\"facit-matte\">\\[k=1{,}15\\cdot8{,}40^2\\approx81{,}1\\ \\mathrm{N/m}\\]</div></li><li><p class=\"facit-rubrik\">Rörelseenergin är resten av energin: \\(E_k=E-\\dfrac{ky^2}{2}\\)</p><div class=\"facit-matte\">\\[E_k=17{,}14-\\frac{81{,}1\\cdot0{,}360^2}{2}\\approx11{,}9\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Rörelseenergin är 11,9 J.</p></div>",
         "ledtrad": "<p>Hur mycket av energin finns i fjädern när elongationen är 0,360 m?</p>",
         "niva": "C",
@@ -5832,7 +5832,7 @@ window.BANK2 = [
         "kgInstruktion": "Uppåt räknas som positiv riktning.",
         "etikett": "e",
         "fraga": "Beräkna accelerationen i det nedre vändläget.",
-        "t": "<p>En vikt med massan 1,15 kg svänger i en fjäder med \\(y(t)=0{,}650\\sin(8{,}40t)\\) (meter, sekunder).</p><p>Räkna i radianer.</p><p>Beräkna accelerationen i det nedre vändläget.</p>",
+        "t": "<p>En vikt med massan 1,15 kg svänger i en fjäder med \\(y(t)=0{,}650\\sin(8{,}40t)\\), med \\(y\\) i meter och \\(t\\) i sekunder.</p><p>Räkna i radianer.</p><p>Beräkna accelerationen i det nedre vändläget.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Acceleration i en harmonisk svängning: \\(a=-\\omega^2y\\)</p><p>I det nedre vändläget är \\(y=-0{,}650\\) m.</p><div class=\"facit-matte\">\\[a=-8{,}40^2\\cdot(-0{,}650)\\approx45{,}9\\ \\mathrm{m/s^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Accelerationen är 45,9 m/s², riktad uppåt.</p></div>",
         "ledtrad": "<p>Vilken elongation har vikten i det nedre vändläget? Hur hör accelerationen ihop med elongationen?</p>",
         "niva": "C",
@@ -5850,7 +5850,7 @@ window.BANK2 = [
     "niva": "E",
     "typ": "svängning ur hastighetsfunktion",
     "poang": "(3/0/0)",
-    "t": "<p>En vikt med massan 0,50 kg svänger i en fjäder. Hastigheten är \\(v(t)=0{,}036\\cos(4{,}71t)\\) (m/s, s).</p><p>Räkna i radianer.</p><ol type=\"a\"><li>Bestäm perioden.</li><li>Bestäm amplituden.</li><li>Bestäm fjäderkonstanten.</li></ol>",
+    "t": "<p>En vikt med massan 0,50 kg svänger i en fjäder. Hastigheten är \\(v(t)=0{,}036\\cos(4{,}71t)\\), med \\(v\\) i m/s och \\(t\\) i sekunder.</p><p>Räkna i radianer.</p><ol type=\"a\"><li>Bestäm perioden.</li><li>Bestäm amplituden.</li><li>Bestäm fjäderkonstanten.</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelfrekvens: \\(\\omega=\\dfrac{2\\pi}{T}\\), lös ut \\(T\\)</p><p>Jämför med \\(v=A\\omega\\cos\\omega t\\). Här är \\(\\omega=4{,}71\\) rad/s.</p><div class=\"facit-matte\">\\[T=\\frac{2\\pi}{4{,}71}\\approx1{,}33\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perioden är cirka 1,3 s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största hastigheten: \\(v_\\text{max}=A\\omega\\), lös ut \\(A\\)</p><p>Jämför med \\(v=A\\omega\\cos\\omega t\\). Här är \\(v_\\text{max}=0{,}036\\) m/s och \\(\\omega=4{,}71\\) rad/s.</p><div class=\"facit-matte\">\\[A=\\frac{0{,}036}{4{,}71}\\approx0{,}0076\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Amplituden är cirka 0,0076 m, alltså 7,6 mm.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelfrekvens i en fjäder: \\(\\omega=\\sqrt{\\dfrac{k}{m}}\\), lös ut \\(k\\)</p><p>Jämför med \\(v=A\\omega\\cos\\omega t\\). Här är \\(\\omega=4{,}71\\) rad/s.</p><div class=\"facit-matte\">\\[k=m\\omega^2=0{,}50\\cdot4{,}71^2\\approx11\\ \\mathrm{N/m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fjäderkonstanten är cirka 11 N/m.</p></div></div></div>",
     "id": "2.305",
     "miniräknare": true,
@@ -5888,12 +5888,12 @@ window.BANK2 = [
       "N/m"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>En vikt med massan 0,50 kg svänger i en fjäder. Hastigheten är \\(v(t)=0{,}036\\cos(4{,}71t)\\) (m/s, s).</p><p>Räkna i radianer.</p>",
+    "spelIntro": "<p>En vikt med massan 0,50 kg svänger i en fjäder. Hastigheten är \\(v(t)=0{,}036\\cos(4{,}71t)\\), med \\(v\\) i m/s och \\(t\\) i sekunder.</p><p>Räkna i radianer.</p>",
     "spelDelar": [
       {
         "etikett": "a",
         "fraga": "Bestäm perioden.",
-        "t": "<p>En vikt med massan 0,50 kg svänger i en fjäder. Hastigheten är \\(v(t)=0{,}036\\cos(4{,}71t)\\) (m/s, s).</p><p>Räkna i radianer.</p><p>Bestäm perioden.</p>",
+        "t": "<p>En vikt med massan 0,50 kg svänger i en fjäder. Hastigheten är \\(v(t)=0{,}036\\cos(4{,}71t)\\), med \\(v\\) i m/s och \\(t\\) i sekunder.</p><p>Räkna i radianer.</p><p>Bestäm perioden.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelfrekvens: \\(\\omega=\\dfrac{2\\pi}{T}\\), lös ut \\(T\\)</p><p>Jämför med \\(v=A\\omega\\cos\\omega t\\). Här är \\(\\omega=4{,}71\\) rad/s.</p><div class=\"facit-matte\">\\[T=\\frac{2\\pi}{4{,}71}\\approx1{,}33\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perioden är cirka 1,3 s.</p></div>",
         "ledtrad": "<p>Vilket tal i funktionen är \\(\\omega\\)? Hur många radianer är en hel svängning?</p>",
         "niva": "E",
@@ -5903,7 +5903,7 @@ window.BANK2 = [
       {
         "etikett": "b",
         "fraga": "Bestäm amplituden.",
-        "t": "<p>En vikt med massan 0,50 kg svänger i en fjäder. Hastigheten är \\(v(t)=0{,}036\\cos(4{,}71t)\\) (m/s, s).</p><p>Räkna i radianer.</p><p>Bestäm amplituden.</p>",
+        "t": "<p>En vikt med massan 0,50 kg svänger i en fjäder. Hastigheten är \\(v(t)=0{,}036\\cos(4{,}71t)\\), med \\(v\\) i m/s och \\(t\\) i sekunder.</p><p>Räkna i radianer.</p><p>Bestäm amplituden.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största hastigheten: \\(v_\\text{max}=A\\omega\\), lös ut \\(A\\)</p><p>Jämför med \\(v=A\\omega\\cos\\omega t\\). Här är \\(v_\\text{max}=0{,}036\\) m/s och \\(\\omega=4{,}71\\) rad/s.</p><div class=\"facit-matte\">\\[A=\\frac{0{,}036}{4{,}71}\\approx0{,}0076\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Amplituden är cirka 0,0076 m, alltså 7,6 mm.</p></div>",
         "ledtrad": "<p>Vilket tal i funktionen är den största hastigheten? Hur hör den ihop med amplituden?</p>",
         "niva": "E",
@@ -5913,7 +5913,7 @@ window.BANK2 = [
       {
         "etikett": "c",
         "fraga": "Bestäm fjäderkonstanten.",
-        "t": "<p>En vikt med massan 0,50 kg svänger i en fjäder. Hastigheten är \\(v(t)=0{,}036\\cos(4{,}71t)\\) (m/s, s).</p><p>Räkna i radianer.</p><p>Bestäm fjäderkonstanten.</p>",
+        "t": "<p>En vikt med massan 0,50 kg svänger i en fjäder. Hastigheten är \\(v(t)=0{,}036\\cos(4{,}71t)\\), med \\(v\\) i m/s och \\(t\\) i sekunder.</p><p>Räkna i radianer.</p><p>Bestäm fjäderkonstanten.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelfrekvens i en fjäder: \\(\\omega=\\sqrt{\\dfrac{k}{m}}\\), lös ut \\(k\\)</p><p>Jämför med \\(v=A\\omega\\cos\\omega t\\). Här är \\(\\omega=4{,}71\\) rad/s.</p><div class=\"facit-matte\">\\[k=m\\omega^2=0{,}50\\cdot4{,}71^2\\approx11\\ \\mathrm{N/m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fjäderkonstanten är cirka 11 N/m.</p></div>",
         "ledtrad": "<p>Vilket samband finns mellan \\(\\omega\\), massan och fjäderkonstanten?</p>",
         "niva": "E",
@@ -5931,7 +5931,7 @@ window.BANK2 = [
     "niva": "C",
     "typ": "fasförskjuten svängning",
     "poang": "(1/4/0)",
-    "t": "<p>En vikt svänger med elongationen \\(y(t)=0{,}074\\sin(4{,}16t-2{,}42)\\) (meter, sekunder) räknat från att mätningen startar.</p><p>Räkna i radianer.</p><ol type=\"a\"><li>Var är vikten när mätningen startar?</li><li>Vilken hastighet har vikten när mätningen startar?</li><li>När når vikten jämviktsläget första gången?</li><li>När når vikten det övre vändläget första gången?</li></ol>",
+    "t": "<p>En vikt svänger med elongationen \\(y(t)=0{,}074\\sin(4{,}16t-2{,}42)\\), med \\(y\\) i meter och \\(t\\) i sekunder. Mätningen startar vid \\(t=0\\).</p><p>Räkna i radianer.</p><ol type=\"a\"><li>Var är vikten när mätningen startar?</li><li>Vilken hastighet har vikten när mätningen startar?</li><li>När når vikten jämviktsläget första gången?</li><li>När når vikten det övre vändläget första gången?</li></ol>",
     "kgInstruktion": "Ett negativt värde betyder under jämviktsläget.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(t=0\\)</p><div class=\"facit-matte\">\\[y(0)=0{,}074\\sin(-2{,}42)\\approx-0{,}049\\]</div><p>Elongationen är negativ.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vikten är 0,049 m under jämviktsläget.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hastigheten är lägets derivata: \\(v(t)=y'(t)\\)</p><div class=\"facit-matte\">\\[v(t)=0{,}074\\cdot4{,}16\\cos(4{,}16t-2{,}42)\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(t=0\\)</p><div class=\"facit-matte\">\\[v(0)=0{,}074\\cdot4{,}16\\cos(-2{,}42)\\approx-0{,}23\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Hastigheten är −0,23 m/s. Vikten är alltså på väg nedåt.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I jämviktsläget är \\(y=0\\)</p><p>Vinkeln \\(4{,}16t-2{,}42\\) är \\(-2{,}42\\) från början och växer. Den når först nollstället 0.</p><div class=\"facit-matte\">\\[\\begin{aligned}&4{,}16t-2{,}42=0\\\\&t=\\frac{2{,}42}{4{,}16}\\approx0{,}58\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vikten når jämviktsläget efter 0,58 s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I det övre vändläget är sinus 1</p><p>Vinkeln \\(4{,}16t-2{,}42\\) är \\(-2{,}42\\) från början och växer. Den når först \\(\\dfrac{\\pi}{2}\\).</p><div class=\"facit-matte\">\\[\\begin{aligned}&4{,}16t-2{,}42=\\frac{\\pi}{2}\\\\&t=\\frac{2{,}42+1{,}571}{4{,}16}\\approx0{,}96\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vikten når det övre vändläget efter 0,96 s.</p></div></div></div>",
     "id": "2.306",
@@ -5976,12 +5976,12 @@ window.BANK2 = [
       "s"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>En vikt svänger med elongationen \\(y(t)=0{,}074\\sin(4{,}16t-2{,}42)\\) (meter, sekunder) räknat från att mätningen startar.</p><p>Räkna i radianer.</p>",
+    "spelIntro": "<p>En vikt svänger med elongationen \\(y(t)=0{,}074\\sin(4{,}16t-2{,}42)\\), med \\(y\\) i meter och \\(t\\) i sekunder. Mätningen startar vid \\(t=0\\).</p><p>Räkna i radianer.</p>",
     "spelDelar": [
       {
         "etikett": "a",
         "fraga": "Var är vikten när mätningen startar?",
-        "t": "<p>En vikt svänger med elongationen \\(y(t)=0{,}074\\sin(4{,}16t-2{,}42)\\) (meter, sekunder) räknat från att mätningen startar.</p><p>Räkna i radianer.</p><p>Var är vikten när mätningen startar?</p>",
+        "t": "<p>En vikt svänger med elongationen \\(y(t)=0{,}074\\sin(4{,}16t-2{,}42)\\), med \\(y\\) i meter och \\(t\\) i sekunder. Mätningen startar vid \\(t=0\\).</p><p>Räkna i radianer.</p><p>Var är vikten när mätningen startar?</p>",
         "kgInstruktion": "Ett negativt värde betyder under jämviktsläget.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(t=0\\)</p><div class=\"facit-matte\">\\[y(0)=0{,}074\\sin(-2{,}42)\\approx-0{,}049\\]</div><p>Elongationen är negativ.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vikten är 0,049 m under jämviktsläget.</p></div>",
         "ledtrad": "<p>Vilken tid gäller när mätningen startar? Vilken vinkelenhet ska räknaren vara inställd på?</p>",
@@ -5993,7 +5993,7 @@ window.BANK2 = [
         "kgInstruktion": "Uppåt räknas som positiv riktning.",
         "etikett": "b",
         "fraga": "Vilken hastighet har vikten när mätningen startar?",
-        "t": "<p>En vikt svänger med elongationen \\(y(t)=0{,}074\\sin(4{,}16t-2{,}42)\\) (meter, sekunder) räknat från att mätningen startar.</p><p>Räkna i radianer.</p><p>Vilken hastighet har vikten när mätningen startar?</p>",
+        "t": "<p>En vikt svänger med elongationen \\(y(t)=0{,}074\\sin(4{,}16t-2{,}42)\\), med \\(y\\) i meter och \\(t\\) i sekunder. Mätningen startar vid \\(t=0\\).</p><p>Räkna i radianer.</p><p>Vilken hastighet har vikten när mätningen startar?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hastigheten är lägets derivata: \\(v(t)=y'(t)\\)</p><div class=\"facit-matte\">\\[v(t)=0{,}074\\cdot4{,}16\\cos(4{,}16t-2{,}42)\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(t=0\\)</p><div class=\"facit-matte\">\\[v(0)=0{,}074\\cdot4{,}16\\cos(-2{,}42)\\approx-0{,}23\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Hastigheten är −0,23 m/s. Vikten är alltså på väg nedåt.</p></div>",
         "ledtrad": "<p>Hur får du hastigheten ur funktionen för läget?</p>",
         "niva": "C",
@@ -6003,7 +6003,7 @@ window.BANK2 = [
       {
         "etikett": "c",
         "fraga": "När når vikten jämviktsläget första gången?",
-        "t": "<p>En vikt svänger med elongationen \\(y(t)=0{,}074\\sin(4{,}16t-2{,}42)\\) (meter, sekunder) räknat från att mätningen startar.</p><p>Räkna i radianer.</p><p>När når vikten jämviktsläget första gången?</p>",
+        "t": "<p>En vikt svänger med elongationen \\(y(t)=0{,}074\\sin(4{,}16t-2{,}42)\\), med \\(y\\) i meter och \\(t\\) i sekunder. Mätningen startar vid \\(t=0\\).</p><p>Räkna i radianer.</p><p>När når vikten jämviktsläget första gången?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I jämviktsläget är \\(y=0\\)</p><p>Vinkeln \\(4{,}16t-2{,}42\\) är \\(-2{,}42\\) från början och växer. Den når först nollstället 0.</p><div class=\"facit-matte\">\\[\\begin{aligned}&4{,}16t-2{,}42=0\\\\&t=\\frac{2{,}42}{4{,}16}\\approx0{,}58\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vikten når jämviktsläget efter 0,58 s.</p></div>",
         "ledtrad": "<p>Vilken elongation har vikten i jämviktsläget? Vilken vinkel når funktionen då först?</p>",
         "niva": "C",
@@ -6013,7 +6013,7 @@ window.BANK2 = [
       {
         "etikett": "d",
         "fraga": "När når vikten det övre vändläget första gången?",
-        "t": "<p>En vikt svänger med elongationen \\(y(t)=0{,}074\\sin(4{,}16t-2{,}42)\\) (meter, sekunder) räknat från att mätningen startar.</p><p>Räkna i radianer.</p><p>När når vikten det övre vändläget första gången?</p>",
+        "t": "<p>En vikt svänger med elongationen \\(y(t)=0{,}074\\sin(4{,}16t-2{,}42)\\), med \\(y\\) i meter och \\(t\\) i sekunder. Mätningen startar vid \\(t=0\\).</p><p>Räkna i radianer.</p><p>När når vikten det övre vändläget första gången?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I det övre vändläget är sinus 1</p><p>Vinkeln \\(4{,}16t-2{,}42\\) är \\(-2{,}42\\) från början och växer. Den når först \\(\\dfrac{\\pi}{2}\\).</p><div class=\"facit-matte\">\\[\\begin{aligned}&4{,}16t-2{,}42=\\frac{\\pi}{2}\\\\&t=\\frac{2{,}42+1{,}571}{4{,}16}\\approx0{,}96\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vikten når det övre vändläget efter 0,96 s.</p></div>",
         "ledtrad": "<p>Vilket värde har sinus i det övre vändläget? Vilken vinkel når funktionen då först?</p>",
         "niva": "C",
@@ -7720,7 +7720,7 @@ window.BANK2 = [
     "niva": "C",
     "typ": "kula med given svängningsekvation",
     "poang": "(3/2/0)",
-    "t": "<p>En kula med massan 80 g svänger i en fjäder enligt \\(y=0{,}035\\sin(12t)\\) (meter, sekunder).</p><ol type=\"a\"><li>Beräkna perioden.</li><li>Beräkna fjäderkonstanten.</li><li>Beräkna kulans totala energi.</li><li>Beräkna elongationen vid \\(t=0{,}30\\) s.</li><li>Beräkna hastigheten vid \\(t=0{,}30\\) s.</li></ol>",
+    "t": "<p>En kula med massan 80 g svänger i en fjäder enligt \\(y=0{,}035\\sin(12t)\\), med \\(y\\) i meter och \\(t\\) i sekunder.</p><ol type=\"a\"><li>Beräkna perioden.</li><li>Beräkna fjäderkonstanten.</li><li>Beräkna kulans totala energi.</li><li>Beräkna elongationen vid \\(t=0{,}30\\) s.</li><li>Beräkna hastigheten vid \\(t=0{,}30\\) s.</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelfrekvens: \\(\\omega=\\dfrac{2\\pi}{T}\\), lös ut \\(T\\)</p><p>Jämför med \\(y=A\\sin\\omega t\\). Här är \\(\\omega=12\\) rad/s.</p><div class=\"facit-matte\">\\[T=\\frac{2\\pi}{12}\\approx0{,}52\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perioden är cirka 0,52 s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelfrekvens i en fjäder: \\(\\omega=\\sqrt{\\dfrac{k}{m}}\\), lös ut \\(k\\)</p><p>Jämför med \\(y=A\\sin\\omega t\\). Här är \\(\\omega=12\\) rad/s.</p><div class=\"facit-matte\">\\[k=m\\omega^2=0{,}080\\cdot12^2\\approx11{,}5\\ \\mathrm{N/m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fjäderkonstanten är cirka 12 N/m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fjäderkonstanten: \\(k=m\\omega^2\\)</p><div class=\"facit-matte\">\\[k=0{,}080\\cdot12^2=11{,}52\\ \\mathrm{N/m}\\]</div></li><li><p class=\"facit-rubrik\">I vändläget är hela energin fjäderenergi: \\(E=\\dfrac{kA^2}{2}\\)</p><p>Amplituden är 0,035 m.</p><div class=\"facit-matte\">\\[E=\\frac{11{,}52\\cdot0{,}035^2}{2}\\approx0{,}0071\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kulans totala energi är cirka 0,0071 J.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in tiden i funktionen</p><p>Räknaren ska vara inställd på radianer.</p><div class=\"facit-matte\">\\[y(0{,}30)=0{,}035\\sin(12\\cdot0{,}30)=0{,}035\\sin3{,}6\\approx-0{,}015\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elongationen är −0,015 m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">e)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hastigheten är lägets derivata: \\(v(t)=y'(t)\\)</p><div class=\"facit-matte\">\\[v(t)=0{,}035\\cdot12\\cos(12t)\\]</div></li><li><p class=\"facit-rubrik\">Sätt in tiden</p><p>Räknaren ska vara inställd på radianer.</p><div class=\"facit-matte\">\\[v(0{,}30)=0{,}42\\cos3{,}6\\approx-0{,}38\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Hastigheten är −0,38 m/s.</p></div></div></div>",
     "id": "2.507",
     "miniräknare": true,
@@ -7768,12 +7768,12 @@ window.BANK2 = [
       "m/s"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>En kula med massan 80 g svänger i en fjäder enligt \\(y=0{,}035\\sin(12t)\\) (meter, sekunder).</p>",
+    "spelIntro": "<p>En kula med massan 80 g svänger i en fjäder enligt \\(y=0{,}035\\sin(12t)\\), med \\(y\\) i meter och \\(t\\) i sekunder.</p>",
     "spelDelar": [
       {
         "etikett": "a",
         "fraga": "Beräkna perioden.",
-        "t": "<p>En kula med massan 80 g svänger i en fjäder enligt \\(y=0{,}035\\sin(12t)\\) (meter, sekunder).</p><p>Beräkna perioden.</p>",
+        "t": "<p>En kula med massan 80 g svänger i en fjäder enligt \\(y=0{,}035\\sin(12t)\\), med \\(y\\) i meter och \\(t\\) i sekunder.</p><p>Beräkna perioden.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelfrekvens: \\(\\omega=\\dfrac{2\\pi}{T}\\), lös ut \\(T\\)</p><p>Jämför med \\(y=A\\sin\\omega t\\). Här är \\(\\omega=12\\) rad/s.</p><div class=\"facit-matte\">\\[T=\\frac{2\\pi}{12}\\approx0{,}52\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perioden är cirka 0,52 s.</p></div>",
         "ledtrad": "<p>Vilket tal i funktionen är \\(\\omega\\)? Hur många radianer är en hel svängning?</p>",
         "niva": "E",
@@ -7783,7 +7783,7 @@ window.BANK2 = [
       {
         "etikett": "b",
         "fraga": "Beräkna fjäderkonstanten.",
-        "t": "<p>En kula med massan 80 g svänger i en fjäder enligt \\(y=0{,}035\\sin(12t)\\) (meter, sekunder).</p><p>Beräkna fjäderkonstanten.</p>",
+        "t": "<p>En kula med massan 80 g svänger i en fjäder enligt \\(y=0{,}035\\sin(12t)\\), med \\(y\\) i meter och \\(t\\) i sekunder.</p><p>Beräkna fjäderkonstanten.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelfrekvens i en fjäder: \\(\\omega=\\sqrt{\\dfrac{k}{m}}\\), lös ut \\(k\\)</p><p>Jämför med \\(y=A\\sin\\omega t\\). Här är \\(\\omega=12\\) rad/s.</p><div class=\"facit-matte\">\\[k=m\\omega^2=0{,}080\\cdot12^2\\approx11{,}5\\ \\mathrm{N/m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fjäderkonstanten är cirka 12 N/m.</p></div>",
         "ledtrad": "<p>Vilket samband finns mellan \\(\\omega\\), massan och fjäderkonstanten?</p>",
         "niva": "E",
@@ -7793,7 +7793,7 @@ window.BANK2 = [
       {
         "etikett": "c",
         "fraga": "Beräkna kulans totala energi.",
-        "t": "<p>En kula med massan 80 g svänger i en fjäder enligt \\(y=0{,}035\\sin(12t)\\) (meter, sekunder).</p>Fjäderkonstanten är 11,5 N/m.<p>Beräkna kulans totala energi.</p>",
+        "t": "<p>En kula med massan 80 g svänger i en fjäder enligt \\(y=0{,}035\\sin(12t)\\), med \\(y\\) i meter och \\(t\\) i sekunder.</p>Fjäderkonstanten är 11,5 N/m.<p>Beräkna kulans totala energi.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fjäderkonstanten: \\(k=m\\omega^2\\)</p><div class=\"facit-matte\">\\[k=0{,}080\\cdot12^2=11{,}52\\ \\mathrm{N/m}\\]</div></li><li><p class=\"facit-rubrik\">I vändläget är hela energin fjäderenergi: \\(E=\\dfrac{kA^2}{2}\\)</p><p>Amplituden är 0,035 m.</p><div class=\"facit-matte\">\\[E=\\frac{11{,}52\\cdot0{,}035^2}{2}\\approx0{,}0071\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kulans totala energi är cirka 0,0071 J.</p></div>",
         "ledtrad": "<p>I vilket läge är hela energin fjäderenergi?</p>",
         "niva": "E",
@@ -7803,7 +7803,7 @@ window.BANK2 = [
       {
         "etikett": "d",
         "fraga": "Beräkna elongationen vid \\(t=0{,}30\\) s.",
-        "t": "<p>En kula med massan 80 g svänger i en fjäder enligt \\(y=0{,}035\\sin(12t)\\) (meter, sekunder).</p><p>Beräkna elongationen vid \\(t=0{,}30\\) s.</p>",
+        "t": "<p>En kula med massan 80 g svänger i en fjäder enligt \\(y=0{,}035\\sin(12t)\\), med \\(y\\) i meter och \\(t\\) i sekunder.</p><p>Beräkna elongationen vid \\(t=0{,}30\\) s.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in tiden i funktionen</p><p>Räknaren ska vara inställd på radianer.</p><div class=\"facit-matte\">\\[y(0{,}30)=0{,}035\\sin(12\\cdot0{,}30)=0{,}035\\sin3{,}6\\approx-0{,}015\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elongationen är −0,015 m.</p></div>",
         "ledtrad": "<p>Vilken vinkelenhet ska räknaren vara inställd på?</p>",
         "niva": "C",
@@ -7813,7 +7813,7 @@ window.BANK2 = [
       {
         "etikett": "e",
         "fraga": "Beräkna hastigheten vid \\(t=0{,}30\\) s.",
-        "t": "<p>En kula med massan 80 g svänger i en fjäder enligt \\(y=0{,}035\\sin(12t)\\) (meter, sekunder).</p><p>Beräkna hastigheten vid \\(t=0{,}30\\) s.</p>",
+        "t": "<p>En kula med massan 80 g svänger i en fjäder enligt \\(y=0{,}035\\sin(12t)\\), med \\(y\\) i meter och \\(t\\) i sekunder.</p><p>Beräkna hastigheten vid \\(t=0{,}30\\) s.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hastigheten är lägets derivata: \\(v(t)=y'(t)\\)</p><div class=\"facit-matte\">\\[v(t)=0{,}035\\cdot12\\cos(12t)\\]</div></li><li><p class=\"facit-rubrik\">Sätt in tiden</p><p>Räknaren ska vara inställd på radianer.</p><div class=\"facit-matte\">\\[v(0{,}30)=0{,}42\\cos3{,}6\\approx-0{,}38\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Hastigheten är −0,38 m/s.</p></div>",
         "ledtrad": "<p>Hur får du hastigheten ur funktionen för läget?</p>",
         "niva": "C",
@@ -7831,7 +7831,7 @@ window.BANK2 = [
     "niva": "C",
     "typ": "energi i svängande vikt",
     "poang": "(3/2/0)",
-    "t": "<p>En vikt med massan 0,250 kg svänger i en fjäder enligt \\(y=0{,}120\\sin(9{,}50t)\\) (meter, sekunder).</p><ol type=\"a\"><li>Bestäm frekvensen.</li><li>Beräkna viktens totala energi.</li><li>Beräkna rörelseenergin när elongationen är 0,0700 m.</li><li>Beräkna accelerationen i nedre vändläget.</li></ol>",
+    "t": "<p>En vikt med massan 0,250 kg svänger i en fjäder enligt \\(y=0{,}120\\sin(9{,}50t)\\), med \\(y\\) i meter och \\(t\\) i sekunder.</p><ol type=\"a\"><li>Bestäm frekvensen.</li><li>Beräkna viktens totala energi.</li><li>Beräkna rörelseenergin när elongationen är 0,0700 m.</li><li>Beräkna accelerationen i nedre vändläget.</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelfrekvens: \\(\\omega=2\\pi f\\), lös ut \\(f\\)</p><p>Jämför med \\(y=A\\sin\\omega t\\). Här är \\(\\omega=9{,}50\\) rad/s.</p><div class=\"facit-matte\">\\[f=\\frac{9{,}50}{2\\pi}\\approx1{,}51\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Frekvensen är 1,51 Hz.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största farten: \\(v_\\text{max}=A\\omega\\)</p><div class=\"facit-matte\">\\[v_\\text{max}=0{,}120\\cdot9{,}50=1{,}14\\ \\mathrm{m/s}\\]</div></li><li><p class=\"facit-rubrik\">I jämviktsläget är hela energin rörelseenergi: \\(E=\\dfrac{mv_\\text{max}^2}{2}\\)</p><div class=\"facit-matte\">\\[E=\\frac{0{,}250\\cdot1{,}14^2}{2}\\approx0{,}162\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Viktens totala energi är 0,162 J.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den totala energin: \\(E=\\dfrac{mv_\\text{max}^2}{2}\\)</p><p>Den största farten är</p><div class=\"facit-matte\">\\[A\\omega=0{,}120\\cdot9{,}50=1{,}14\\ \\mathrm{m/s}\\]</div><div class=\"facit-matte\">\\[E=\\frac{0{,}250\\cdot1{,}14^2}{2}\\approx0{,}162\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Fjäderkonstanten: \\(k=m\\omega^2\\)</p><div class=\"facit-matte\">\\[k=0{,}250\\cdot9{,}50^2\\approx22{,}56\\ \\mathrm{N/m}\\]</div></li><li><p class=\"facit-rubrik\">Rörelseenergin är resten av energin: \\(E_k=E-\\dfrac{ky^2}{2}\\)</p><div class=\"facit-matte\">\\[E_k=0{,}162-\\frac{22{,}56\\cdot0{,}0700^2}{2}\\approx0{,}107\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Rörelseenergin är 0,107 J.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största accelerationen: \\(a_\\text{max}=A\\omega^2\\)</p><p>I vändläget är avståndet till jämviktsläget lika med amplituden.</p><div class=\"facit-matte\">\\[a_\\text{max}=0{,}120\\cdot9{,}50^2\\approx10{,}8\\ \\mathrm{m/s^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Accelerationen är 10,8 m/s², riktad uppåt.</p></div></div></div>",
     "id": "2.508",
     "miniräknare": true,
@@ -7875,12 +7875,12 @@ window.BANK2 = [
       "m/s²"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>En vikt med massan 0,250 kg svänger i en fjäder enligt \\(y=0{,}120\\sin(9{,}50t)\\) (meter, sekunder).</p>",
+    "spelIntro": "<p>En vikt med massan 0,250 kg svänger i en fjäder enligt \\(y=0{,}120\\sin(9{,}50t)\\), med \\(y\\) i meter och \\(t\\) i sekunder.</p>",
     "spelDelar": [
       {
         "etikett": "a",
         "fraga": "Bestäm frekvensen.",
-        "t": "<p>En vikt med massan 0,250 kg svänger i en fjäder enligt \\(y=0{,}120\\sin(9{,}50t)\\) (meter, sekunder).</p><p>Bestäm frekvensen.</p>",
+        "t": "<p>En vikt med massan 0,250 kg svänger i en fjäder enligt \\(y=0{,}120\\sin(9{,}50t)\\), med \\(y\\) i meter och \\(t\\) i sekunder.</p><p>Bestäm frekvensen.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelfrekvens: \\(\\omega=2\\pi f\\), lös ut \\(f\\)</p><p>Jämför med \\(y=A\\sin\\omega t\\). Här är \\(\\omega=9{,}50\\) rad/s.</p><div class=\"facit-matte\">\\[f=\\frac{9{,}50}{2\\pi}\\approx1{,}51\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Frekvensen är 1,51 Hz.</p></div>",
         "ledtrad": "<p>Vilket tal i funktionen är \\(\\omega\\)? Hur hör det ihop med frekvensen?</p>",
         "niva": "E",
@@ -7890,7 +7890,7 @@ window.BANK2 = [
       {
         "etikett": "b",
         "fraga": "Beräkna viktens totala energi.",
-        "t": "<p>En vikt med massan 0,250 kg svänger i en fjäder enligt \\(y=0{,}120\\sin(9{,}50t)\\) (meter, sekunder).</p><p>Beräkna viktens totala energi.</p>",
+        "t": "<p>En vikt med massan 0,250 kg svänger i en fjäder enligt \\(y=0{,}120\\sin(9{,}50t)\\), med \\(y\\) i meter och \\(t\\) i sekunder.</p><p>Beräkna viktens totala energi.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största farten: \\(v_\\text{max}=A\\omega\\)</p><div class=\"facit-matte\">\\[v_\\text{max}=0{,}120\\cdot9{,}50=1{,}14\\ \\mathrm{m/s}\\]</div></li><li><p class=\"facit-rubrik\">I jämviktsläget är hela energin rörelseenergi: \\(E=\\dfrac{mv_\\text{max}^2}{2}\\)</p><div class=\"facit-matte\">\\[E=\\frac{0{,}250\\cdot1{,}14^2}{2}\\approx0{,}162\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Viktens totala energi är 0,162 J.</p></div>",
         "ledtrad": "<p>I vilket läge är hela energin rörelseenergi? Hur stor är farten där?</p>",
         "niva": "E",
@@ -7900,7 +7900,7 @@ window.BANK2 = [
       {
         "etikett": "c",
         "fraga": "Beräkna rörelseenergin när elongationen är 0,0700 m.",
-        "t": "<p>En vikt med massan 0,250 kg svänger i en fjäder enligt \\(y=0{,}120\\sin(9{,}50t)\\) (meter, sekunder).</p>Den totala energin är 0,162 J.<p>Beräkna rörelseenergin när elongationen är 0,0700 m.</p>",
+        "t": "<p>En vikt med massan 0,250 kg svänger i en fjäder enligt \\(y=0{,}120\\sin(9{,}50t)\\), med \\(y\\) i meter och \\(t\\) i sekunder.</p>Den totala energin är 0,162 J.<p>Beräkna rörelseenergin när elongationen är 0,0700 m.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den totala energin: \\(E=\\dfrac{mv_\\text{max}^2}{2}\\)</p><p>Den största farten är</p><div class=\"facit-matte\">\\[A\\omega=0{,}120\\cdot9{,}50=1{,}14\\ \\mathrm{m/s}\\]</div><div class=\"facit-matte\">\\[E=\\frac{0{,}250\\cdot1{,}14^2}{2}\\approx0{,}162\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Fjäderkonstanten: \\(k=m\\omega^2\\)</p><div class=\"facit-matte\">\\[k=0{,}250\\cdot9{,}50^2\\approx22{,}56\\ \\mathrm{N/m}\\]</div></li><li><p class=\"facit-rubrik\">Rörelseenergin är resten av energin: \\(E_k=E-\\dfrac{ky^2}{2}\\)</p><div class=\"facit-matte\">\\[E_k=0{,}162-\\frac{22{,}56\\cdot0{,}0700^2}{2}\\approx0{,}107\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Rörelseenergin är 0,107 J.</p></div>",
         "ledtrad": "<p>Hur mycket av energin finns i fjädern när elongationen är 0,0700 m?</p>",
         "niva": "C",
@@ -7910,7 +7910,7 @@ window.BANK2 = [
       {
         "etikett": "d",
         "fraga": "Beräkna accelerationen i nedre vändläget.",
-        "t": "<p>En vikt med massan 0,250 kg svänger i en fjäder enligt \\(y=0{,}120\\sin(9{,}50t)\\) (meter, sekunder).</p><p>Beräkna accelerationen i nedre vändläget.</p>",
+        "t": "<p>En vikt med massan 0,250 kg svänger i en fjäder enligt \\(y=0{,}120\\sin(9{,}50t)\\), med \\(y\\) i meter och \\(t\\) i sekunder.</p><p>Beräkna accelerationen i nedre vändläget.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största accelerationen: \\(a_\\text{max}=A\\omega^2\\)</p><p>I vändläget är avståndet till jämviktsläget lika med amplituden.</p><div class=\"facit-matte\">\\[a_\\text{max}=0{,}120\\cdot9{,}50^2\\approx10{,}8\\ \\mathrm{m/s^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Accelerationen är 10,8 m/s², riktad uppåt.</p></div>",
         "ledtrad": "<p>Hur långt från jämviktsläget är vikten? Hur hör accelerationen ihop med det avståndet?</p>",
         "niva": "E",
@@ -7928,7 +7928,7 @@ window.BANK2 = [
     "niva": "E",
     "typ": "svängning ur hastighetsekvation",
     "poang": "(4/0/0)",
-    "t": "<p>En vikt med massan 0,20 kg svänger i en fjäder. Hastigheten är \\(v=0{,}45\\cos(6{,}0t)\\) (m/s, s).</p><ol type=\"a\"><li>Bestäm perioden.</li><li>Bestäm amplituden.</li><li>Bestäm största accelerationen.</li><li>Bestäm fjäderkonstanten.</li></ol>",
+    "t": "<p>En vikt med massan 0,20 kg svänger i en fjäder. Hastigheten är \\(v=0{,}45\\cos(6{,}0t)\\), med \\(v\\) i m/s och \\(t\\) i sekunder.</p><ol type=\"a\"><li>Bestäm perioden.</li><li>Bestäm amplituden.</li><li>Bestäm största accelerationen.</li><li>Bestäm fjäderkonstanten.</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelfrekvens: \\(\\omega=\\dfrac{2\\pi}{T}\\), lös ut \\(T\\)</p><p>Jämför med \\(v=A\\omega\\cos\\omega t\\). Här är \\(\\omega=6{,}0\\) rad/s.</p><div class=\"facit-matte\">\\[T=\\frac{2\\pi}{6{,}0}\\approx1{,}047\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perioden är cirka 1,0 s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största hastigheten: \\(v_\\text{max}=A\\omega\\), lös ut \\(A\\)</p><p>Jämför med \\(v=A\\omega\\cos\\omega t\\). Här är \\(v_\\text{max}=0{,}45\\) m/s och \\(\\omega=6{,}0\\) rad/s.</p><div class=\"facit-matte\">\\[A=\\frac{0{,}45}{6{,}0}=0{,}075\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Amplituden är 0,075 m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Accelerationen är hastighetens derivata: \\(a(t)=v'(t)\\)</p><div class=\"facit-matte\">\\[a(t)=-0{,}45\\cdot6{,}0\\sin(6{,}0t)=-2{,}7\\sin(6{,}0t)\\]</div><p>Sinus är som minst \\(-1\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den största accelerationen är 2,7 m/s².</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelfrekvens i en fjäder: \\(\\omega=\\sqrt{\\dfrac{k}{m}}\\), lös ut \\(k\\)</p><p>Jämför med \\(v=A\\omega\\cos\\omega t\\). Här är \\(\\omega=6{,}0\\) rad/s.</p><div class=\"facit-matte\">\\[k=m\\omega^2=0{,}20\\cdot6{,}0^2=7{,}2\\ \\mathrm{N/m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fjäderkonstanten är 7,2 N/m.</p></div></div></div>",
     "id": "2.509",
     "miniräknare": true,
@@ -7971,12 +7971,12 @@ window.BANK2 = [
       "N/m"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>En vikt med massan 0,20 kg svänger i en fjäder. Hastigheten är \\(v=0{,}45\\cos(6{,}0t)\\) (m/s, s).</p>",
+    "spelIntro": "<p>En vikt med massan 0,20 kg svänger i en fjäder. Hastigheten är \\(v=0{,}45\\cos(6{,}0t)\\), med \\(v\\) i m/s och \\(t\\) i sekunder.</p>",
     "spelDelar": [
       {
         "etikett": "a",
         "fraga": "Bestäm perioden.",
-        "t": "<p>En vikt med massan 0,20 kg svänger i en fjäder. Hastigheten är \\(v=0{,}45\\cos(6{,}0t)\\) (m/s, s).</p><p>Bestäm perioden.</p>",
+        "t": "<p>En vikt med massan 0,20 kg svänger i en fjäder. Hastigheten är \\(v=0{,}45\\cos(6{,}0t)\\), med \\(v\\) i m/s och \\(t\\) i sekunder.</p><p>Bestäm perioden.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelfrekvens: \\(\\omega=\\dfrac{2\\pi}{T}\\), lös ut \\(T\\)</p><p>Jämför med \\(v=A\\omega\\cos\\omega t\\). Här är \\(\\omega=6{,}0\\) rad/s.</p><div class=\"facit-matte\">\\[T=\\frac{2\\pi}{6{,}0}\\approx1{,}047\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perioden är cirka 1,0 s.</p></div>",
         "ledtrad": "<p>Vilket tal i funktionen är \\(\\omega\\)? Hur många radianer är en hel svängning?</p>",
         "niva": "E",
@@ -7986,7 +7986,7 @@ window.BANK2 = [
       {
         "etikett": "b",
         "fraga": "Bestäm amplituden.",
-        "t": "<p>En vikt med massan 0,20 kg svänger i en fjäder. Hastigheten är \\(v=0{,}45\\cos(6{,}0t)\\) (m/s, s).</p><p>Bestäm amplituden.</p>",
+        "t": "<p>En vikt med massan 0,20 kg svänger i en fjäder. Hastigheten är \\(v=0{,}45\\cos(6{,}0t)\\), med \\(v\\) i m/s och \\(t\\) i sekunder.</p><p>Bestäm amplituden.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största hastigheten: \\(v_\\text{max}=A\\omega\\), lös ut \\(A\\)</p><p>Jämför med \\(v=A\\omega\\cos\\omega t\\). Här är \\(v_\\text{max}=0{,}45\\) m/s och \\(\\omega=6{,}0\\) rad/s.</p><div class=\"facit-matte\">\\[A=\\frac{0{,}45}{6{,}0}=0{,}075\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Amplituden är 0,075 m.</p></div>",
         "ledtrad": "<p>Vilket tal i funktionen är den största hastigheten? Hur hör den ihop med amplituden?</p>",
         "niva": "E",
@@ -7996,7 +7996,7 @@ window.BANK2 = [
       {
         "etikett": "c",
         "fraga": "Bestäm största accelerationen.",
-        "t": "<p>En vikt med massan 0,20 kg svänger i en fjäder. Hastigheten är \\(v=0{,}45\\cos(6{,}0t)\\) (m/s, s).</p><p>Bestäm största accelerationen.</p>",
+        "t": "<p>En vikt med massan 0,20 kg svänger i en fjäder. Hastigheten är \\(v=0{,}45\\cos(6{,}0t)\\), med \\(v\\) i m/s och \\(t\\) i sekunder.</p><p>Bestäm största accelerationen.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Accelerationen är hastighetens derivata: \\(a(t)=v'(t)\\)</p><div class=\"facit-matte\">\\[a(t)=-0{,}45\\cdot6{,}0\\sin(6{,}0t)=-2{,}7\\sin(6{,}0t)\\]</div><p>Sinus är som minst \\(-1\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den största accelerationen är 2,7 m/s².</p></div>",
         "ledtrad": "<p>Hur får du accelerationen ur funktionen för hastigheten?</p>",
         "niva": "E",
@@ -8006,7 +8006,7 @@ window.BANK2 = [
       {
         "etikett": "d",
         "fraga": "Bestäm fjäderkonstanten.",
-        "t": "<p>En vikt med massan 0,20 kg svänger i en fjäder. Hastigheten är \\(v=0{,}45\\cos(6{,}0t)\\) (m/s, s).</p><p>Bestäm fjäderkonstanten.</p>",
+        "t": "<p>En vikt med massan 0,20 kg svänger i en fjäder. Hastigheten är \\(v=0{,}45\\cos(6{,}0t)\\), med \\(v\\) i m/s och \\(t\\) i sekunder.</p><p>Bestäm fjäderkonstanten.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelfrekvens i en fjäder: \\(\\omega=\\sqrt{\\dfrac{k}{m}}\\), lös ut \\(k\\)</p><p>Jämför med \\(v=A\\omega\\cos\\omega t\\). Här är \\(\\omega=6{,}0\\) rad/s.</p><div class=\"facit-matte\">\\[k=m\\omega^2=0{,}20\\cdot6{,}0^2=7{,}2\\ \\mathrm{N/m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fjäderkonstanten är 7,2 N/m.</p></div>",
         "ledtrad": "<p>Vilket samband finns mellan \\(\\omega\\), massan och fjäderkonstanten?</p>",
         "niva": "E",
@@ -8024,7 +8024,7 @@ window.BANK2 = [
     "niva": "C",
     "typ": "svängning med fasförskjutning",
     "poang": "(1/3/2)",
-    "t": "<p>En vikt svänger enligt \\(y=0{,}052\\sin(3{,}20t-1{,}90)\\) (meter, sekunder). Räkna i radianer. Mätningen startar vid \\(t=0\\).</p><ol type=\"a\"><li>Var är vikten när mätningen startar?</li><li>Vilken hastighet har vikten när mätningen startar?</li><li>När når vikten jämviktsläget första gången?</li><li>När når vikten övre vändläget första gången?</li></ol>",
+    "t": "<p>En vikt svänger enligt \\(y=0{,}052\\sin(3{,}20t-1{,}90)\\), med \\(y\\) i meter och \\(t\\) i sekunder. Räkna i radianer. Mätningen startar vid \\(t=0\\).</p><ol type=\"a\"><li>Var är vikten när mätningen startar?</li><li>Vilken hastighet har vikten när mätningen startar?</li><li>När når vikten jämviktsläget första gången?</li><li>När når vikten övre vändläget första gången?</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(t=0\\)</p><div class=\"facit-matte\">\\[y(0)=0{,}052\\sin(-1{,}90)\\approx-0{,}049\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elongationen är −0,049 m. Vikten är alltså under jämviktsläget.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hastigheten är lägets derivata: \\(v(t)=y'(t)\\)</p><div class=\"facit-matte\">\\[v(t)=0{,}052\\cdot3{,}20\\cos(3{,}20t-1{,}90)\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(t=0\\)</p><div class=\"facit-matte\">\\[v(0)=0{,}052\\cdot3{,}20\\cos(-1{,}90)\\approx-0{,}054\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Hastigheten är −0,054 m/s. Vikten är alltså på väg nedåt.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I jämviktsläget är \\(y=0\\)</p><p>Vinkeln \\(3{,}20t-1{,}90\\) är \\(-1{,}90\\) från början och växer. Den når först nollstället 0.</p><div class=\"facit-matte\">\\[\\begin{aligned}&3{,}20t-1{,}90=0\\\\&t=\\frac{1{,}90}{3{,}20}\\approx0{,}59\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vikten når jämviktsläget efter 0,59 s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I det övre vändläget är sinus 1</p><p>Vinkeln \\(3{,}20t-1{,}90\\) är \\(-1{,}90\\) från början och växer. Den når först \\(\\dfrac{\\pi}{2}\\).</p><div class=\"facit-matte\">\\[\\begin{aligned}&3{,}20t-1{,}90=\\frac{\\pi}{2}\\\\&t=\\frac{1{,}90+1{,}571}{3{,}20}\\approx1{,}08\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vikten når det övre vändläget efter 1,1 s.</p></div></div></div>",
     "kgInstruktion": "Ett negativt värde betyder under jämviktsläget.",
     "id": "2.510",
@@ -8069,13 +8069,13 @@ window.BANK2 = [
       "s"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>En vikt svänger enligt \\(y=0{,}052\\sin(3{,}20t-1{,}90)\\) (meter, sekunder). Räkna i radianer. Mätningen startar vid \\(t=0\\).</p>",
+    "spelIntro": "<p>En vikt svänger enligt \\(y=0{,}052\\sin(3{,}20t-1{,}90)\\), med \\(y\\) i meter och \\(t\\) i sekunder. Räkna i radianer. Mätningen startar vid \\(t=0\\).</p>",
     "spelDelar": [
       {
         "kgInstruktion": "Ett negativt värde betyder under jämviktsläget.",
         "etikett": "a",
         "fraga": "Var är vikten när mätningen startar?",
-        "t": "<p>En vikt svänger enligt \\(y=0{,}052\\sin(3{,}20t-1{,}90)\\) (meter, sekunder). Räkna i radianer. Mätningen startar vid \\(t=0\\).</p><p>Var är vikten när mätningen startar?</p>",
+        "t": "<p>En vikt svänger enligt \\(y=0{,}052\\sin(3{,}20t-1{,}90)\\), med \\(y\\) i meter och \\(t\\) i sekunder. Räkna i radianer. Mätningen startar vid \\(t=0\\).</p><p>Var är vikten när mätningen startar?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(t=0\\)</p><div class=\"facit-matte\">\\[y(0)=0{,}052\\sin(-1{,}90)\\approx-0{,}049\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elongationen är −0,049 m. Vikten är alltså under jämviktsläget.</p></div>",
         "ledtrad": "<p>Vilken tid gäller när mätningen startar?</p>",
         "niva": "E",
@@ -8085,7 +8085,7 @@ window.BANK2 = [
       {
         "etikett": "b",
         "fraga": "Vilken hastighet har vikten när mätningen startar?",
-        "t": "<p>En vikt svänger enligt \\(y=0{,}052\\sin(3{,}20t-1{,}90)\\) (meter, sekunder). Räkna i radianer. Mätningen startar vid \\(t=0\\).</p><p>Vilken hastighet har vikten när mätningen startar?</p>",
+        "t": "<p>En vikt svänger enligt \\(y=0{,}052\\sin(3{,}20t-1{,}90)\\), med \\(y\\) i meter och \\(t\\) i sekunder. Räkna i radianer. Mätningen startar vid \\(t=0\\).</p><p>Vilken hastighet har vikten när mätningen startar?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hastigheten är lägets derivata: \\(v(t)=y'(t)\\)</p><div class=\"facit-matte\">\\[v(t)=0{,}052\\cdot3{,}20\\cos(3{,}20t-1{,}90)\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(t=0\\)</p><div class=\"facit-matte\">\\[v(0)=0{,}052\\cdot3{,}20\\cos(-1{,}90)\\approx-0{,}054\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Hastigheten är −0,054 m/s. Vikten är alltså på väg nedåt.</p></div>",
         "ledtrad": "<p>Hur får du hastigheten ur funktionen för läget?</p>",
         "niva": "C",
@@ -8095,7 +8095,7 @@ window.BANK2 = [
       {
         "etikett": "c",
         "fraga": "När når vikten jämviktsläget första gången?",
-        "t": "<p>En vikt svänger enligt \\(y=0{,}052\\sin(3{,}20t-1{,}90)\\) (meter, sekunder). Räkna i radianer. Mätningen startar vid \\(t=0\\).</p><p>När når vikten jämviktsläget första gången?</p>",
+        "t": "<p>En vikt svänger enligt \\(y=0{,}052\\sin(3{,}20t-1{,}90)\\), med \\(y\\) i meter och \\(t\\) i sekunder. Räkna i radianer. Mätningen startar vid \\(t=0\\).</p><p>När når vikten jämviktsläget första gången?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I jämviktsläget är \\(y=0\\)</p><p>Vinkeln \\(3{,}20t-1{,}90\\) är \\(-1{,}90\\) från början och växer. Den når först nollstället 0.</p><div class=\"facit-matte\">\\[\\begin{aligned}&3{,}20t-1{,}90=0\\\\&t=\\frac{1{,}90}{3{,}20}\\approx0{,}59\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vikten når jämviktsläget efter 0,59 s.</p></div>",
         "ledtrad": "<p>Vilken elongation har vikten i jämviktsläget? Vilken vinkel når funktionen då först?</p>",
         "niva": "C",
@@ -8105,7 +8105,7 @@ window.BANK2 = [
       {
         "etikett": "d",
         "fraga": "När når vikten övre vändläget första gången?",
-        "t": "<p>En vikt svänger enligt \\(y=0{,}052\\sin(3{,}20t-1{,}90)\\) (meter, sekunder). Räkna i radianer. Mätningen startar vid \\(t=0\\).</p><p>När når vikten övre vändläget första gången?</p>",
+        "t": "<p>En vikt svänger enligt \\(y=0{,}052\\sin(3{,}20t-1{,}90)\\), med \\(y\\) i meter och \\(t\\) i sekunder. Räkna i radianer. Mätningen startar vid \\(t=0\\).</p><p>När når vikten övre vändläget första gången?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I det övre vändläget är sinus 1</p><p>Vinkeln \\(3{,}20t-1{,}90\\) är \\(-1{,}90\\) från början och växer. Den når först \\(\\dfrac{\\pi}{2}\\).</p><div class=\"facit-matte\">\\[\\begin{aligned}&3{,}20t-1{,}90=\\frac{\\pi}{2}\\\\&t=\\frac{1{,}90+1{,}571}{3{,}20}\\approx1{,}08\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vikten når det övre vändläget efter 1,1 s.</p></div>",
         "ledtrad": "<p>Vilket värde har sinus i det övre vändläget? Vilken vinkel når funktionen då först?</p>",
         "niva": "C",

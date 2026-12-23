@@ -164,7 +164,7 @@ window.BANKAI = [
     "spelDelar": [
       {
         "fraga": "<p>”Koka upp vatten. Lägg i pastan. Koka i 10 minuter. Häll av vattnet.” Är det en algoritm?</p>",
-        "ledtrad": "<p>En algoritm har entydiga steg och tar slut.</p>",
+        "ledtrad": "<p>Gå igenom stegen. Vet du exakt vad du ska göra i varje steg, och finns det ett sista steg?</p>",
         "alternativ": [
           {
             "txt": "Ja, det är en algoritm",
@@ -201,7 +201,7 @@ window.BANKAI = [
       },
       {
         "fraga": "<p>”Laga något gott till middag.” Är det en algoritm?</p>",
-        "ledtrad": "<p>En algoritm har entydiga steg och tar slut.</p>",
+        "ledtrad": "<p>Vad betyder ”något gott”? Skulle två personer göra samma sak efter den här instruktionen?</p>",
         "alternativ": [
           {
             "txt": "Ja, det är en algoritm",
@@ -238,7 +238,7 @@ window.BANKAI = [
       },
       {
         "fraga": "<p>”Skriv talet 1. Lägg till 1 och skriv det nya talet. Gör om från andra steget.” Är det en algoritm?</p>",
-        "ledtrad": "<p>En algoritm har entydiga steg och tar slut.</p>",
+        "ledtrad": "<p>Följ instruktionen några varv. Finns det något steg som säger att du ska sluta?</p>",
         "alternativ": [
           {
             "txt": "Ja, det är en algoritm",
@@ -326,7 +326,7 @@ window.BANKAI = [
     "spelDelar": [
       {
         "fraga": "<p>”Ta den första boken. Jämför titeln med nästa bok och byt plats om den kommer senare i alfabetet. Gör samma sak med nästa par. Börja om tills inga byten behövs.” Är det en algoritm?</p>",
-        "ledtrad": "<p>En algoritm har entydiga steg och tar slut.</p>",
+        "ledtrad": "<p>Robotens steg säger exakt vad som ska jämföras och när den är klar. Kontrollera båda delarna.</p>",
         "alternativ": [
           {
             "txt": "Ja, det är en algoritm",
@@ -363,7 +363,7 @@ window.BANKAI = [
       },
       {
         "fraga": "<p>”Ställ böckerna så att det ser snyggt ut.” Är det en algoritm?</p>",
-        "ledtrad": "<p>En algoritm har entydiga steg och tar slut.</p>",
+        "ledtrad": "<p>Vad betyder ”snyggt” för en robot? Kan den avgöra det utan att gissa?</p>",
         "alternativ": [
           {
             "txt": "Ja, det är en algoritm",
@@ -400,7 +400,7 @@ window.BANKAI = [
       },
       {
         "fraga": "<p>”Flytta den första boken sist. Gör om.” Är det en algoritm?</p>",
-        "ledtrad": "<p>En algoritm har entydiga steg och tar slut.</p>",
+        "ledtrad": "<p>Följ instruktionen med tre böcker. Står det någonstans när roboten ska sluta flytta?</p>",
         "alternativ": [
           {
             "txt": "Ja, det är en algoritm",
@@ -1092,7 +1092,7 @@ window.BANKAI = [
     "spelDelar": [
       {
         "fraga": "<p>Mikrofonen i en röstassistent. Är det en sensor eller en aktuator?</p>",
-        "ledtrad": "<p>Tar delen in information, eller gör den något i miljön?</p>",
+        "ledtrad": "<p>Vad gör mikrofonen med ljudet: tar den in det eller skickar den ut det?</p>",
         "alternativ": [
           {
             "txt": "Sensor",
@@ -1124,7 +1124,7 @@ window.BANKAI = [
       },
       {
         "fraga": "<p>Högtalaren i en röstassistent. Är det en sensor eller en aktuator?</p>",
-        "ledtrad": "<p>Tar delen in information, eller gör den något i miljön?</p>",
+        "ledtrad": "<p>Högtalaren gör något som människorna i rummet märker. Tar den in information eller påverkar den omgivningen?</p>",
         "alternativ": [
           {
             "txt": "Sensor",
@@ -1156,7 +1156,7 @@ window.BANKAI = [
       },
       {
         "fraga": "<p>Termometern i en smart termostat. Är det en sensor eller en aktuator?</p>",
-        "ledtrad": "<p>Tar delen in information, eller gör den något i miljön?</p>",
+        "ledtrad": "<p>Termometern ändrar inte temperaturen. Vad gör den då?</p>",
         "alternativ": [
           {
             "txt": "Sensor",
@@ -1188,7 +1188,7 @@ window.BANKAI = [
       },
       {
         "fraga": "<p>Gripklon på en lagerrobot. Är det en sensor eller en aktuator?</p>",
-        "ledtrad": "<p>Tar delen in information, eller gör den något i miljön?</p>",
+        "ledtrad": "<p>Gripklon flyttar varor. Mäter den något, eller utför den en handling?</p>",
         "alternativ": [
           {
             "txt": "Sensor",
@@ -1400,7 +1400,7 @@ window.BANKAI = [
     "spelDelar": [
       {
         "fraga": "<p>Är miljön fullt eller delvis observerbar?</p>",
-        "ledtrad": "<p>Kan agenten uppfatta allt som behövs för att välja nästa handling?</p>",
+        "ledtrad": "<p>Programmet ser hela rutnätet. Är något som behövs för nästa siffra dolt?</p>",
         "alternativ": [
           {
             "txt": "Fullt observerbar",
@@ -1432,7 +1432,7 @@ window.BANKAI = [
       },
       {
         "fraga": "<p>Är miljön deterministisk eller stokastisk?</p>",
-        "ledtrad": "<p>Ger samma handling i samma läge alltid samma resultat?</p>",
+        "ledtrad": "<p>Om programmet skriver samma siffra i samma ruta, kan resultatet bli olika från gång till gång?</p>",
         "alternativ": [
           {
             "txt": "Deterministisk",
@@ -1464,7 +1464,7 @@ window.BANKAI = [
       },
       {
         "fraga": "<p>Är miljön statisk eller dynamisk?</p>",
-        "ledtrad": "<p>Kan miljön ändras medan agenten tänker?</p>",
+        "ledtrad": "<p>Ändras rutnätet om programmet väntar med nästa siffra?</p>",
         "alternativ": [
           {
             "txt": "Statisk",
@@ -1547,7 +1547,7 @@ window.BANKAI = [
     "spelDelar": [
       {
         "fraga": "<p>Är miljön deterministisk eller stokastisk?</p>",
-        "ledtrad": "<p>Ger samma handling i samma läge alltid samma resultat?</p>",
+        "ledtrad": "<p>Kan bilen veta säkert vad fotgängare och andra bilar gör när den svänger?</p>",
         "alternativ": [
           {
             "txt": "Deterministisk",
@@ -1579,7 +1579,7 @@ window.BANKAI = [
       },
       {
         "fraga": "<p>Är miljön statisk eller dynamisk?</p>",
-        "ledtrad": "<p>Kan miljön ändras medan agenten tänker?</p>",
+        "ledtrad": "<p>Står trafiken still medan bilen räknar ut vad den ska göra?</p>",
         "alternativ": [
           {
             "txt": "Statisk",
@@ -1611,7 +1611,7 @@ window.BANKAI = [
       },
       {
         "fraga": "<p>Är miljön diskret eller kontinuerlig?</p>",
-        "ledtrad": "<p>Finns det ett begränsat antal lägen och handlingar, eller kan värdena ändras steglöst?</p>",
+        "ledtrad": "<p>Bilens fart och position: ändras de i hela steg eller steglöst?</p>",
         "alternativ": [
           {
             "txt": "Diskret",
@@ -1694,7 +1694,7 @@ window.BANKAI = [
     "spelDelar": [
       {
         "fraga": "<p>Är miljön episodisk eller sekventiell?</p>",
-        "ledtrad": "<p>Påverkar ett beslut nu de beslut som kommer senare?</p>",
+        "ledtrad": "<p>Påverkar beslutet om en kaka hur nästa kaka ska bedömas?</p>",
         "alternativ": [
           {
             "txt": "Episodisk",
@@ -1726,7 +1726,7 @@ window.BANKAI = [
       },
       {
         "fraga": "<p>Är miljön fullt eller delvis observerbar?</p>",
-        "ledtrad": "<p>Kan agenten uppfatta allt som behövs för att välja nästa handling?</p>",
+        "ledtrad": "<p>Kameran ser kakan på bandet. Behöver den veta något mer som är dolt?</p>",
         "alternativ": [
           {
             "txt": "Fullt observerbar",
@@ -1758,7 +1758,7 @@ window.BANKAI = [
       },
       {
         "fraga": "<p>Finns det en agent eller flera agenter i miljön?</p>",
-        "ledtrad": "<p>Finns det andra som väljer egna handlingar för att nå sina mål?</p>",
+        "ledtrad": "<p>Finns det någon annan som fattar egna beslut vid bandet, eller bara kameran?</p>",
         "alternativ": [
           {
             "txt": "En agent",
@@ -1841,7 +1841,7 @@ window.BANKAI = [
     "spelDelar": [
       {
         "fraga": "<p>Är miljön fullt eller delvis observerbar?</p>",
-        "ledtrad": "<p>Kan agenten uppfatta allt som behövs för att välja nästa handling?</p>",
+        "ledtrad": "<p>Kan pokerboten se motspelarnas kort?</p>",
         "alternativ": [
           {
             "txt": "Fullt observerbar",
@@ -1873,7 +1873,7 @@ window.BANKAI = [
       },
       {
         "fraga": "<p>Är miljön deterministisk eller stokastisk?</p>",
-        "ledtrad": "<p>Ger samma handling i samma läge alltid samma resultat?</p>",
+        "ledtrad": "<p>Vet boten vilket kort som delas ut härnäst?</p>",
         "alternativ": [
           {
             "txt": "Deterministisk",
@@ -1905,7 +1905,7 @@ window.BANKAI = [
       },
       {
         "fraga": "<p>Finns det en agent eller flera agenter i miljön?</p>",
-        "ledtrad": "<p>Finns det andra som väljer egna handlingar för att nå sina mål?</p>",
+        "ledtrad": "<p>Fem människor sitter vid bordet. Väljer de egna drag för att vinna?</p>",
         "alternativ": [
           {
             "txt": "En agent",
@@ -1988,7 +1988,7 @@ window.BANKAI = [
     "spelDelar": [
       {
         "fraga": "<p>Är miljön fullt eller delvis observerbar?</p>",
-        "ledtrad": "<p>Kan agenten uppfatta allt som behövs för att välja nästa handling?</p>",
+        "ledtrad": "<p>Ser dammsugaren hela lägenheten, även bakom soffan och i andra rum?</p>",
         "alternativ": [
           {
             "txt": "Fullt observerbar",
@@ -2020,7 +2020,7 @@ window.BANKAI = [
       },
       {
         "fraga": "<p>Är miljön statisk eller dynamisk?</p>",
-        "ledtrad": "<p>Kan miljön ändras medan agenten tänker?</p>",
+        "ledtrad": "<p>Kan katten eller barnen flytta saker medan dammsugaren planerar?</p>",
         "alternativ": [
           {
             "txt": "Statisk",
@@ -2052,7 +2052,7 @@ window.BANKAI = [
       },
       {
         "fraga": "<p>Är miljön diskret eller kontinuerlig?</p>",
-        "ledtrad": "<p>Finns det ett begränsat antal lägen och handlingar, eller kan värdena ändras steglöst?</p>",
+        "ledtrad": "<p>Rör sig dammsugaren i hela rutor eller steglöst över golvet?</p>",
         "alternativ": [
           {
             "txt": "Diskret",
@@ -2135,7 +2135,7 @@ window.BANKAI = [
     "spelDelar": [
       {
         "fraga": "<p>Är miljön episodisk eller sekventiell?</p>",
-        "ledtrad": "<p>Påverkar ett beslut nu de beslut som kommer senare?</p>",
+        "ledtrad": "<p>Ett ord som skrivs in ger bokstäver till orden som korsar det. Vad betyder det för senare beslut?</p>",
         "alternativ": [
           {
             "txt": "Episodisk",
@@ -2167,7 +2167,7 @@ window.BANKAI = [
       },
       {
         "fraga": "<p>Är miljön deterministisk eller stokastisk?</p>",
-        "ledtrad": "<p>Ger samma handling i samma läge alltid samma resultat?</p>",
+        "ledtrad": "<p>Om programmet skriver samma ord i samma rutor, kan det sluta på olika sätt?</p>",
         "alternativ": [
           {
             "txt": "Deterministisk",
@@ -2199,7 +2199,7 @@ window.BANKAI = [
       },
       {
         "fraga": "<p>Är miljön diskret eller kontinuerlig?</p>",
-        "ledtrad": "<p>Finns det ett begränsat antal lägen och handlingar, eller kan värdena ändras steglöst?</p>",
+        "ledtrad": "<p>Finns det ett begränsat antal rutor och bokstäver att välja mellan?</p>",
         "alternativ": [
           {
             "txt": "Diskret",
@@ -2282,7 +2282,7 @@ window.BANKAI = [
     "spelDelar": [
       {
         "fraga": "<p>Är miljön fullt eller delvis observerbar?</p>",
-        "ledtrad": "<p>Kan agenten uppfatta allt som behövs för att välja nästa handling?</p>",
+        "ledtrad": "<p>Programmet ser hela spelplanen och biten som faller. Är något som behövs för draget dolt?</p>",
         "alternativ": [
           {
             "txt": "Fullt observerbar",
@@ -2314,7 +2314,7 @@ window.BANKAI = [
       },
       {
         "fraga": "<p>Är miljön deterministisk eller stokastisk?</p>",
-        "ledtrad": "<p>Ger samma handling i samma läge alltid samma resultat?</p>",
+        "ledtrad": "<p>Vet programmet vilken bit som kommer efter den här?</p>",
         "alternativ": [
           {
             "txt": "Deterministisk",
@@ -2346,7 +2346,7 @@ window.BANKAI = [
       },
       {
         "fraga": "<p>Är miljön statisk eller dynamisk?</p>",
-        "ledtrad": "<p>Kan miljön ändras medan agenten tänker?</p>",
+        "ledtrad": "<p>Vad händer med biten medan programmet funderar?</p>",
         "alternativ": [
           {
             "txt": "Statisk",
@@ -2429,7 +2429,7 @@ window.BANKAI = [
     "spelDelar": [
       {
         "fraga": "<p>Är miljön fullt eller delvis observerbar?</p>",
-        "ledtrad": "<p>Kan agenten uppfatta allt som behövs för att välja nästa handling?</p>",
+        "ledtrad": "<p>Korten ligger med baksidan upp. Ser programmet allt som behövs för att välja kort?</p>",
         "alternativ": [
           {
             "txt": "Fullt observerbar",
@@ -2461,7 +2461,7 @@ window.BANKAI = [
       },
       {
         "fraga": "<p>Är miljön deterministisk eller stokastisk?</p>",
-        "ledtrad": "<p>Ger samma handling i samma läge alltid samma resultat?</p>",
+        "ledtrad": "<p>Om programmet vänder samma kort i samma läge, kan kortet visa olika bilder?</p>",
         "alternativ": [
           {
             "txt": "Deterministisk",
@@ -2493,7 +2493,7 @@ window.BANKAI = [
       },
       {
         "fraga": "<p>Är miljön episodisk eller sekventiell?</p>",
-        "ledtrad": "<p>Påverkar ett beslut nu de beslut som kommer senare?</p>",
+        "ledtrad": "<p>Programmet minns korten det har vänt. Påverkar ett drag nu vilka drag som är bra senare?</p>",
         "alternativ": [
           {
             "txt": "Episodisk",
@@ -2576,7 +2576,7 @@ window.BANKAI = [
     "spelDelar": [
       {
         "fraga": "<p>Är miljön fullt eller delvis observerbar?</p>",
-        "ledtrad": "<p>Kan agenten uppfatta allt som behövs för att välja nästa handling?</p>",
+        "ledtrad": "<p>Ser datorn hela spelplanen och alla pjäser?</p>",
         "alternativ": [
           {
             "txt": "Fullt observerbar",
@@ -2608,7 +2608,7 @@ window.BANKAI = [
       },
       {
         "fraga": "<p>Är miljön deterministisk eller stokastisk?</p>",
-        "ledtrad": "<p>Ger samma handling i samma läge alltid samma resultat?</p>",
+        "ledtrad": "<p>Tärningen slås före varje drag. Vet datorn vad den visar?</p>",
         "alternativ": [
           {
             "txt": "Deterministisk",
@@ -2640,7 +2640,7 @@ window.BANKAI = [
       },
       {
         "fraga": "<p>Finns det en agent eller flera agenter i miljön?</p>",
-        "ledtrad": "<p>Finns det andra som väljer egna handlingar för att nå sina mål?</p>",
+        "ledtrad": "<p>Tre personer spelar mot datorn. Väljer de egna drag?</p>",
         "alternativ": [
           {
             "txt": "En agent",
@@ -2723,7 +2723,7 @@ window.BANKAI = [
     "spelDelar": [
       {
         "fraga": "<p>Är miljön episodisk eller sekventiell?</p>",
-        "ledtrad": "<p>Påverkar ett beslut nu de beslut som kommer senare?</p>",
+        "ledtrad": "<p>Påverkar bedömningen av en bild hur nästa bild ska bedömas?</p>",
         "alternativ": [
           {
             "txt": "Episodisk",
@@ -2755,7 +2755,7 @@ window.BANKAI = [
       },
       {
         "fraga": "<p>Är miljön statisk eller dynamisk?</p>",
-        "ledtrad": "<p>Kan miljön ändras medan agenten tänker?</p>",
+        "ledtrad": "<p>Ändras röntgenbilden medan programmet tittar på den?</p>",
         "alternativ": [
           {
             "txt": "Statisk",
@@ -2787,7 +2787,7 @@ window.BANKAI = [
       },
       {
         "fraga": "<p>Finns det en agent eller flera agenter i miljön?</p>",
-        "ledtrad": "<p>Finns det andra som väljer egna handlingar för att nå sina mål?</p>",
+        "ledtrad": "<p>Finns det någon annan i situationen som väljer handlingar som påverkar programmet?</p>",
         "alternativ": [
           {
             "txt": "En agent",
@@ -2870,7 +2870,7 @@ window.BANKAI = [
     "spelDelar": [
       {
         "fraga": "<p>Är miljön deterministisk eller stokastisk?</p>",
-        "ledtrad": "<p>Ger samma handling i samma läge alltid samma resultat?</p>",
+        "ledtrad": "<p>Vinden blåser i byar. Hamnar drönaren alltid på samma ställe efter samma styrning?</p>",
         "alternativ": [
           {
             "txt": "Deterministisk",
@@ -2902,7 +2902,7 @@ window.BANKAI = [
       },
       {
         "fraga": "<p>Är miljön statisk eller dynamisk?</p>",
-        "ledtrad": "<p>Kan miljön ändras medan agenten tänker?</p>",
+        "ledtrad": "<p>Ändras vinden och omgivningen medan drönaren räknar?</p>",
         "alternativ": [
           {
             "txt": "Statisk",
@@ -2934,7 +2934,7 @@ window.BANKAI = [
       },
       {
         "fraga": "<p>Är miljön diskret eller kontinuerlig?</p>",
-        "ledtrad": "<p>Finns det ett begränsat antal lägen och handlingar, eller kan värdena ändras steglöst?</p>",
+        "ledtrad": "<p>Position, höjd och fart: ändras de steglöst eller i hela steg?</p>",
         "alternativ": [
           {
             "txt": "Diskret",
@@ -3017,7 +3017,7 @@ window.BANKAI = [
     "spelDelar": [
       {
         "fraga": "<p>Är miljön fullt eller delvis observerbar?</p>",
-        "ledtrad": "<p>Kan agenten uppfatta allt som behövs för att välja nästa handling?</p>",
+        "ledtrad": "<p>Varje robot har en kamera. Ser en robot hela lagret och alla andra robotar?</p>",
         "alternativ": [
           {
             "txt": "Fullt observerbar",
@@ -3049,7 +3049,7 @@ window.BANKAI = [
       },
       {
         "fraga": "<p>Är miljön episodisk eller sekventiell?</p>",
-        "ledtrad": "<p>Påverkar ett beslut nu de beslut som kommer senare?</p>",
+        "ledtrad": "<p>En robot hämtar en vara nu. Påverkar det vad roboten kan göra senare?</p>",
         "alternativ": [
           {
             "txt": "Episodisk",
@@ -3081,7 +3081,7 @@ window.BANKAI = [
       },
       {
         "fraga": "<p>Finns det en agent eller flera agenter i miljön?</p>",
-        "ledtrad": "<p>Finns det andra som väljer egna handlingar för att nå sina mål?</p>",
+        "ledtrad": "<p>Tjugo robotar kör samtidigt. Väljer de egna handlingar som påverkar varandra?</p>",
         "alternativ": [
           {
             "txt": "En agent",
@@ -3164,7 +3164,7 @@ window.BANKAI = [
     "spelDelar": [
       {
         "fraga": "<p>Är miljön fullt eller delvis observerbar?</p>",
-        "ledtrad": "<p>Kan agenten uppfatta allt som behövs för att välja nästa handling?</p>",
+        "ledtrad": "<p>Alla lärare, salar och önskemål är kända från början. Är något dolt för programmet?</p>",
         "alternativ": [
           {
             "txt": "Fullt observerbar",
@@ -3196,7 +3196,7 @@ window.BANKAI = [
       },
       {
         "fraga": "<p>Är miljön episodisk eller sekventiell?</p>",
-        "ledtrad": "<p>Påverkar ett beslut nu de beslut som kommer senare?</p>",
+        "ledtrad": "<p>När en lektion får en sal och en tid, vad händer med de val som är kvar?</p>",
         "alternativ": [
           {
             "txt": "Episodisk",
@@ -3228,7 +3228,7 @@ window.BANKAI = [
       },
       {
         "fraga": "<p>Är miljön diskret eller kontinuerlig?</p>",
-        "ledtrad": "<p>Finns det ett begränsat antal lägen och handlingar, eller kan värdena ändras steglöst?</p>",
+        "ledtrad": "<p>Finns det ett begränsat antal salar, tider och klasser att välja mellan?</p>",
         "alternativ": [
           {
             "txt": "Diskret",
@@ -3311,7 +3311,7 @@ window.BANKAI = [
     "spelDelar": [
       {
         "fraga": "<p>Är miljön fullt eller delvis observerbar?</p>",
-        "ledtrad": "<p>Kan agenten uppfatta allt som behövs för att välja nästa handling?</p>",
+        "ledtrad": "<p>AI:n mäter bara temperaturen. Vet den allt som påverkar värmen, till exempel om ett fönster är öppet?</p>",
         "alternativ": [
           {
             "txt": "Fullt observerbar",
@@ -3343,7 +3343,7 @@ window.BANKAI = [
       },
       {
         "fraga": "<p>Är miljön statisk eller dynamisk?</p>",
-        "ledtrad": "<p>Kan miljön ändras medan agenten tänker?</p>",
+        "ledtrad": "<p>Ändras temperaturen ute och inne medan AI:n räknar?</p>",
         "alternativ": [
           {
             "txt": "Statisk",
@@ -3375,7 +3375,7 @@ window.BANKAI = [
       },
       {
         "fraga": "<p>Är miljön diskret eller kontinuerlig?</p>",
-        "ledtrad": "<p>Finns det ett begränsat antal lägen och handlingar, eller kan värdena ändras steglöst?</p>",
+        "ledtrad": "<p>Elementen ställs in steglöst. Vad betyder det för antalet möjliga handlingar?</p>",
         "alternativ": [
           {
             "txt": "Diskret",
@@ -3458,7 +3458,7 @@ window.BANKAI = [
     "spelDelar": [
       {
         "fraga": "<p>Är miljön fullt eller delvis observerbar?</p>",
-        "ledtrad": "<p>Kan agenten uppfatta allt som behövs för att välja nästa handling?</p>",
+        "ledtrad": "<p>Ser en robot hela planen, även bakom sig och bakom andra spelare?</p>",
         "alternativ": [
           {
             "txt": "Fullt observerbar",
@@ -3490,7 +3490,7 @@ window.BANKAI = [
       },
       {
         "fraga": "<p>Är miljön diskret eller kontinuerlig?</p>",
-        "ledtrad": "<p>Finns det ett begränsat antal lägen och handlingar, eller kan värdena ändras steglöst?</p>",
+        "ledtrad": "<p>Bollens och robotarnas läge: ändras det steglöst eller i hela rutor?</p>",
         "alternativ": [
           {
             "txt": "Diskret",
@@ -3522,7 +3522,7 @@ window.BANKAI = [
       },
       {
         "fraga": "<p>Finns det en agent eller flera agenter i miljön?</p>",
-        "ledtrad": "<p>Finns det andra som väljer egna handlingar för att nå sina mål?</p>",
+        "ledtrad": "<p>Tio robotar i två lag. Väljer de egna handlingar?</p>",
         "alternativ": [
           {
             "txt": "En agent",
@@ -3605,7 +3605,7 @@ window.BANKAI = [
     "spelDelar": [
       {
         "fraga": "<p>Är miljön fullt eller delvis observerbar?</p>",
-        "ledtrad": "<p>Kan agenten uppfatta allt som behövs för att välja nästa handling?</p>",
+        "ledtrad": "<p>Kamerorna ser alla sex sidor. Är något som behövs för nästa vridning dolt?</p>",
         "alternativ": [
           {
             "txt": "Fullt observerbar",
@@ -3637,7 +3637,7 @@ window.BANKAI = [
       },
       {
         "fraga": "<p>Är miljön deterministisk eller stokastisk?</p>",
-        "ledtrad": "<p>Ger samma handling i samma läge alltid samma resultat?</p>",
+        "ledtrad": "<p>Om roboten gör samma vridning i samma läge, kan kuben hamna olika?</p>",
         "alternativ": [
           {
             "txt": "Deterministisk",
@@ -3669,7 +3669,7 @@ window.BANKAI = [
       },
       {
         "fraga": "<p>Är miljön episodisk eller sekventiell?</p>",
-        "ledtrad": "<p>Påverkar ett beslut nu de beslut som kommer senare?</p>",
+        "ledtrad": "<p>Påverkar en vridning nu vilka vridningar som behövs senare?</p>",
         "alternativ": [
           {
             "txt": "Episodisk",
@@ -3862,7 +3862,7 @@ window.BANKAI = [
       },
       {
         "fraga": "<p>Vilka av miljöerna har flera agenter?</p>",
-        "ledtrad": "<p>Flera agenter betyder att flera aktörer väljer egna handlingar och påverkar varandra.</p>",
+        "ledtrad": "<p>Fundera för varje miljö om det finns en motspelare eller andra aktörer som väljer egna drag. Ett program som spelar ensamt har ingen.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 2,
@@ -3952,7 +3952,7 @@ window.BANKAI = [
       },
       {
         "fraga": "<p>Vilka av miljöerna har flera agenter?</p>",
-        "ledtrad": "<p>Flera agenter betyder att flera aktörer väljer egna handlingar och påverkar varandra.</p>",
+        "ledtrad": "<p>Fråga för varje miljö: finns det en motståndare eller andra robotar som väljer egna handlingar?</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 2,
@@ -4042,7 +4042,7 @@ window.BANKAI = [
       },
       {
         "fraga": "<p>Vilka av miljöerna är fullt observerbara?</p>",
-        "ledtrad": "<p>Fullt observerbar betyder att agenten kan uppfatta allt som behövs för att välja handling.</p>",
+        "ledtrad": "<p>Fråga för varje miljö: ser agenten allt som behövs, eller är något dolt, som korten i memory eller det som händer bakom ett hörn?</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 2,
@@ -4200,7 +4200,7 @@ window.BANKAI = [
     "spelDelar": [
       {
         "fraga": "<p>Vilka av miljöerna är fullt observerbara?</p>",
-        "ledtrad": "<p>Fullt observerbar betyder att agenten kan uppfatta allt som behövs för att välja handling.</p>",
+        "ledtrad": "<p>Fråga för varje miljö: finns det något dolt, som motspelarnas kort eller det som händer i ett annat rum? Om inget är dolt är miljön fullt observerbar.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 2,
@@ -4298,7 +4298,7 @@ window.BANKAI = [
     "spelDelar": [
       {
         "fraga": "<p>Vilken förklaring, A–D, hör till varje begrepp 1–4?</p>",
-        "ledtrad": "<p>Börja med det begrepp du är säkrast på.</p>",
+        "ledtrad": "<p>Leta efter nyckelord i förklaringarna: ”slump”, ”för sig”, ”ändras” och ”dolt”. Vilket begrepp passar till vart och ett?</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -4409,7 +4409,7 @@ window.BANKAI = [
     "spelDelar": [
       {
         "fraga": "<p>Vilken förklaring, A–D, hör till varje begrepp 1–4?</p>",
-        "ledtrad": "<p>Börja med det begrepp du är säkrast på.</p>",
+        "ledtrad": "<p>Leta efter nyckelord i förklaringarna: ”flera aktörer”, ”bestäms helt”, ”steglöst” och ”påverkar senare”. Vilket begrepp passar till vart och ett?</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -4520,7 +4520,7 @@ window.BANKAI = [
     "spelDelar": [
       {
         "fraga": "<p>Vilken beskrivning, A–D, passar bäst till varje situation 1–4?</p>",
-        "ledtrad": "<p>Leta först efter den egenskap som gör en situation speciell.</p>",
+        "ledtrad": "<p>Leta efter det som utmärker varje situation: något slumpmässigt, något dolt, steglös rörelse eller beslut som står för sig. Vilken beskrivning nämner just det?</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 2,
@@ -4631,7 +4631,7 @@ window.BANKAI = [
     "spelDelar": [
       {
         "fraga": "<p>Vilken beskrivning, A–D, passar bäst till varje situation 1–4?</p>",
-        "ledtrad": "<p>Leta först efter den egenskap som gör en situation speciell.</p>",
+        "ledtrad": "<p>Leta efter det som utmärker varje situation: motspelare och dolda kort, bitar som faller, bilder som bedöms en i taget eller ett rutnät som syns helt. Vilken beskrivning nämner just det?</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 2,
@@ -4742,7 +4742,7 @@ window.BANKAI = [
     "spelDelar": [
       {
         "fraga": "<p>Vilken beskrivning, A–D, passar bäst till varje situation 1–4?</p>",
-        "ledtrad": "<p>Leta först efter den egenskap som gör en situation speciell.</p>",
+        "ledtrad": "<p>Räkna först agenterna i varje situation: ingen motspelare, en motspelare eller två lag. Skilj sedan mellan steglösa värden och rutor eller lägen.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 2,
@@ -24732,7 +24732,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilken ruta tas ut härnäst med girig bäst först? (h(n) är Manhattanavståndet till målet)</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför h(n)</p><p>P: h(n) = 9, f(n) = 14; Q: h(n) = 7, f(n) = 18; R: h(n) = 11, f(n) = 14; S: h(n) = 13, f(n) = 14.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Rutan Q.</p><ul><li><strong>Rutan P:</strong> P har h(n) = 9, f(n) = 14. Girig bäst först jämför h(n).</li><li><strong>Rutan Q:</strong> Q har h(n) = 7, f(n) = 18. Rätt val.</li><li><strong>Rutan R:</strong> R har h(n) = 11, f(n) = 14. Girig bäst först jämför h(n).</li><li><strong>Rutan S:</strong> S har h(n) = 13, f(n) = 14. Girig bäst först jämför h(n). Lägst g(n) ensamt avgör inte valet här.</li></ul></div>",
-        "ledtrad": "<p>Jämför alla rutor i öppna listan.</p>",
+        "ledtrad": "<p>Girig bäst först tittar bara på kolumnen h(n) i tabellen. Vilken ruta i öppna listan ligger närmast målet?</p>",
         "alternativ": [
           {
             "txt": "Rutan P",
@@ -24775,7 +24775,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilken ruta tas ut härnäst med A*? (h(n) är Manhattanavståndet till målet)</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför f(n) = g(n) + h(n)</p><p>P: h(n) = 9, f(n) = 14; Q: h(n) = 7, f(n) = 18; R: h(n) = 11, f(n) = 14; S: h(n) = 13, f(n) = 14.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Rutan P.</p><ul><li><strong>Rutan P:</strong> P har h(n) = 9, f(n) = 14. Rätt val.</li><li><strong>Rutan Q:</strong> Q har h(n) = 7, f(n) = 18. A* jämför g(n) + h(n); vid lika värde väljs lägst h(n). Att bara välja lägst h(n) är girig bäst först.</li><li><strong>Rutan R:</strong> R har h(n) = 11, f(n) = 14. A* jämför g(n) + h(n); vid lika värde väljs lägst h(n).</li><li><strong>Rutan S:</strong> S har h(n) = 13, f(n) = 14. A* jämför g(n) + h(n); vid lika värde väljs lägst h(n). Lägst g(n) ensamt avgör inte valet här.</li></ul></div>",
-        "ledtrad": "<p>Jämför alla rutor i öppna listan.</p>",
+        "ledtrad": "<p>A* lägger ihop g(n) och h(n). Räkna f(n) för P, Q, R och S och jämför.</p>",
         "alternativ": [
           {
             "txt": "Rutan P",
@@ -26099,7 +26099,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Bestäm f(n) för varje ruta.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">f(n) = g(n) + h(n)</p><p>K: 4 + 6 = 10. L: 6 + 3 = 9. M: 3 + 8 = 11. N: 5 + 4 = 9.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> K: 10, L: 9, M: 11, N: 9.</p></div>",
-        "ledtrad": "<p>Lägg ihop kostnaden hittills och uppskattningen kvar.</p>",
+        "ledtrad": "<p>Lägg ihop de två talen på varje rad i tabellen: kostnaden hittills och uppskattningen kvar. Gör det för K, L, M och N.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -27490,7 +27490,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vad kostar vägen som girig bäst först hittar? (h(n) är Manhattanavståndet till målet)</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Girig bäst först jämför bara h(n)</p><p>C1 → D1 → E1 → E2 → E3 → E4 → D4 → D5 → D6 → E6.</p></li><li><p class=\"facit-rubrik\">Summera kostnaderna</p><p>4 + 1 + 1 + 1 + 4 + 1 + 1 + 1 + 1 = 15.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15.</p><figure class=\"labyrintvagar\" style=\"margin:0.65em 0;color:#162438;background:#fff;padding:0.6em\"><div style=\"display:flex;flex-wrap:wrap;gap:1em\"><div style=\"flex:1 1 155px;max-width:235px\"><strong style=\"display:block\">Girig bäst först</strong><span style=\"display:block\">9 steg · kostnad 15</span><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 154 132\" style=\"display:block;width:100%;height:auto\" role=\"img\" aria-label=\"Girig bäst först · 9 steg · kostnad 15\"><title>Girig bäst först · 9 steg · kostnad 15</title><text x=\"29\" y=\"12\" text-anchor=\"middle\" font-size=\"10\">1</text><text x=\"51\" y=\"12\" text-anchor=\"middle\" font-size=\"10\">2</text><text x=\"73\" y=\"12\" text-anchor=\"middle\" font-size=\"10\">3</text><text x=\"95\" y=\"12\" text-anchor=\"middle\" font-size=\"10\">4</text><text x=\"117\" y=\"12\" text-anchor=\"middle\" font-size=\"10\">5</text><text x=\"139\" y=\"12\" text-anchor=\"middle\" font-size=\"10\">6</text><text x=\"8\" y=\"33\" text-anchor=\"middle\" font-size=\"10\">A</text><rect x=\"18\" y=\"18\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"40\" y=\"18\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"62\" y=\"18\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"84\" y=\"18\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"106\" y=\"18\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"128\" y=\"18\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><text x=\"8\" y=\"55\" text-anchor=\"middle\" font-size=\"10\">B</text><rect x=\"18\" y=\"40\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"40\" y=\"40\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"62\" y=\"40\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"84\" y=\"40\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"106\" y=\"40\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"128\" y=\"40\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><text x=\"8\" y=\"77\" text-anchor=\"middle\" font-size=\"10\">C</text><rect x=\"18\" y=\"62\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#22a05a\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"40\" y=\"62\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"62\" y=\"62\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"84\" y=\"62\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#c4d7ef\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"106\" y=\"62\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"128\" y=\"62\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><text x=\"8\" y=\"99\" text-anchor=\"middle\" font-size=\"10\">D</text><rect x=\"18\" y=\"84\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#c4d7ef\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"40\" y=\"84\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"62\" y=\"84\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"84\" y=\"84\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"106\" y=\"84\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"128\" y=\"84\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><text x=\"8\" y=\"121\" text-anchor=\"middle\" font-size=\"10\">E</text><rect x=\"18\" y=\"106\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"40\" y=\"106\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"62\" y=\"106\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"84\" y=\"106\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#c4d7ef\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"106\" y=\"106\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"128\" y=\"106\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#d94343\" stroke=\"#64748b\" stroke-width=\".65\"/><polyline points=\"28,72 28,94 28,116 50,116 72,116 94,116 94,94 116,94 138,94 138,116\" fill=\"none\" stroke=\"#183659\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"101\" y=\"70\" text-anchor=\"middle\" font-size=\"8\" font-weight=\"bold\">4</text><text x=\"35\" y=\"92\" text-anchor=\"middle\" font-size=\"8\" font-weight=\"bold\">4</text><text x=\"101\" y=\"114\" text-anchor=\"middle\" font-size=\"8\" font-weight=\"bold\">4</text></svg></div><div style=\"flex:1 1 155px;max-width:235px\"><strong style=\"display:block\">A*</strong><span style=\"display:block\">11 steg · kostnad 11</span><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 154 132\" style=\"display:block;width:100%;height:auto\" role=\"img\" aria-label=\"A* · 11 steg · kostnad 11\"><title>A* · 11 steg · kostnad 11</title><text x=\"29\" y=\"12\" text-anchor=\"middle\" font-size=\"10\">1</text><text x=\"51\" y=\"12\" text-anchor=\"middle\" font-size=\"10\">2</text><text x=\"73\" y=\"12\" text-anchor=\"middle\" font-size=\"10\">3</text><text x=\"95\" y=\"12\" text-anchor=\"middle\" font-size=\"10\">4</text><text x=\"117\" y=\"12\" text-anchor=\"middle\" font-size=\"10\">5</text><text x=\"139\" y=\"12\" text-anchor=\"middle\" font-size=\"10\">6</text><text x=\"8\" y=\"33\" text-anchor=\"middle\" font-size=\"10\">A</text><rect x=\"18\" y=\"18\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"40\" y=\"18\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"62\" y=\"18\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"84\" y=\"18\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"106\" y=\"18\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"128\" y=\"18\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><text x=\"8\" y=\"55\" text-anchor=\"middle\" font-size=\"10\">B</text><rect x=\"18\" y=\"40\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"40\" y=\"40\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"62\" y=\"40\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"84\" y=\"40\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"106\" y=\"40\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"128\" y=\"40\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><text x=\"8\" y=\"77\" text-anchor=\"middle\" font-size=\"10\">C</text><rect x=\"18\" y=\"62\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#22a05a\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"40\" y=\"62\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"62\" y=\"62\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"84\" y=\"62\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#c4d7ef\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"106\" y=\"62\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"128\" y=\"62\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><text x=\"8\" y=\"99\" text-anchor=\"middle\" font-size=\"10\">D</text><rect x=\"18\" y=\"84\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#c4d7ef\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"40\" y=\"84\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"62\" y=\"84\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"84\" y=\"84\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"106\" y=\"84\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"128\" y=\"84\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><text x=\"8\" y=\"121\" text-anchor=\"middle\" font-size=\"10\">E</text><rect x=\"18\" y=\"106\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"40\" y=\"106\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"62\" y=\"106\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"84\" y=\"106\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#c4d7ef\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"106\" y=\"106\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"128\" y=\"106\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#d94343\" stroke=\"#64748b\" stroke-width=\".65\"/><polyline points=\"28,72 28,50 50,50 50,28 72,28 94,28 94,50 116,50 138,50 138,72 138,94 138,116\" fill=\"none\" stroke=\"#183659\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"101\" y=\"70\" text-anchor=\"middle\" font-size=\"8\" font-weight=\"bold\">4</text><text x=\"35\" y=\"92\" text-anchor=\"middle\" font-size=\"8\" font-weight=\"bold\">4</text><text x=\"101\" y=\"114\" text-anchor=\"middle\" font-size=\"8\" font-weight=\"bold\">4</text></svg></div></div><figcaption>Den mörka linjen visar vägen till mål. Siffrorna anger kostnaden för att gå in i terrängrutorna.</figcaption></figure></div>",
-        "ledtrad": "<p>Följ lägst h(n) från start och summera kostnaderna.</p>",
+        "ledtrad": "<p>Girig bäst först går mot målet nere till höger och ser inte kostnaderna. Följ rutan med lägst h(n) varje gång och lägg ihop kostnaden, även för rutorna som kostar 4.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 3,
@@ -27565,7 +27565,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Ange i vilken ordning rutorna tas ut ur öppna listan. (h(n) är Manhattanavståndet till målet)</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Uttag med g(n), h(n) och f(n)</p><table class=\"data\"><thead><tr><th style=\"text-align:left\">Tas ut</th><th style=\"text-align:left\">g(n)</th><th style=\"text-align:left\">h(n)</th><th style=\"text-align:left\">f(n)</th></tr></thead><tbody><tr><td style=\"text-align:left\">B1</td><td style=\"text-align:left\">0</td><td style=\"text-align:left\">5</td><td style=\"text-align:left\">5</td></tr><tr><td style=\"text-align:left\">A1</td><td style=\"text-align:left\">1</td><td style=\"text-align:left\">4</td><td style=\"text-align:left\">5</td></tr><tr><td style=\"text-align:left\">B2</td><td style=\"text-align:left\">1</td><td style=\"text-align:left\">4</td><td style=\"text-align:left\">5</td></tr><tr><td style=\"text-align:left\">C2</td><td style=\"text-align:left\">2</td><td style=\"text-align:left\">5</td><td style=\"text-align:left\">7</td></tr><tr><td style=\"text-align:left\">C3</td><td style=\"text-align:left\">3</td><td style=\"text-align:left\">4</td><td style=\"text-align:left\">7</td></tr><tr><td style=\"text-align:left\">C4</td><td style=\"text-align:left\">4</td><td style=\"text-align:left\">3</td><td style=\"text-align:left\">7</td></tr><tr><td style=\"text-align:left\">B4</td><td style=\"text-align:left\">5</td><td style=\"text-align:left\">2</td><td style=\"text-align:left\">7</td></tr><tr><td style=\"text-align:left\">A4</td><td style=\"text-align:left\">6</td><td style=\"text-align:left\">1</td><td style=\"text-align:left\">7</td></tr><tr><td style=\"text-align:left\">A5</td><td style=\"text-align:left\">7</td><td style=\"text-align:left\">0</td><td style=\"text-align:left\">7</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> B1, A1, B2, C2, C3, C4, B4, A4, A5.</p></div>",
-        "ledtrad": "<p>Räkna f(n) = g(n) + h(n) för grannarna till varje uttagen ruta.</p>",
+        "ledtrad": "<p>Börja med B1 och räkna f(n) för dess grannar. Väggarna i A2 och B3 stänger vägarna, så A* måste ned till rad C. Vid lika f(n) gäller regeln i uppgiften.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 3,
@@ -29160,7 +29160,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilken ruta tas ut ur öppna listan som fjärde ruta? (h(n) är Manhattanavståndet till målet)</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Uttag med g(n), h(n) och f(n)</p><table class=\"data\"><thead><tr><th style=\"text-align:left\">Tas ut</th><th style=\"text-align:left\">g(n)</th><th style=\"text-align:left\">h(n)</th><th style=\"text-align:left\">f(n)</th></tr></thead><tbody><tr><td style=\"text-align:left\">A1</td><td style=\"text-align:left\">0</td><td style=\"text-align:left\">5</td><td style=\"text-align:left\">5</td></tr><tr><td style=\"text-align:left\">A2</td><td style=\"text-align:left\">1</td><td style=\"text-align:left\">4</td><td style=\"text-align:left\">5</td></tr><tr><td style=\"text-align:left\">A3</td><td style=\"text-align:left\">2</td><td style=\"text-align:left\">3</td><td style=\"text-align:left\">5</td></tr><tr><td style=\"text-align:left\">B3</td><td style=\"text-align:left\">3</td><td style=\"text-align:left\">2</td><td style=\"text-align:left\">5</td></tr><tr><td style=\"text-align:left\">B4</td><td style=\"text-align:left\">4</td><td style=\"text-align:left\">1</td><td style=\"text-align:left\">5</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> B3.</p><ul><li><strong>A3:</strong> A3 tas ut som tredje ruta. Det är den ruta som BFS skulle ta som fjärde.</li><li><strong>B3:</strong> B3 tas ut som fjärde ruta.</li><li><strong>B4:</strong> B4 tas ut som femte ruta.</li><li><strong>C4:</strong> C4 tas ut som sjätte ruta.</li></ul></div>",
-        "ledtrad": "<p>Räkna f(n) = g(n) + h(n) för grannarna till varje uttagen ruta.</p>",
+        "ledtrad": "<p>Från A1 är både A2 och B1 öppna. Räkna f(n) för dem och fortsätt med den som har lägst värde. Skriv upp varje uttag.</p>",
         "alternativ": [
           {
             "txt": "A3",
@@ -29203,7 +29203,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Hur många rutor tas ut ur öppna listan, inklusive start och mål? (h(n) är Manhattanavståndet till målet)</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hela uttagsordningen</p><p>A1, A2, A3, B3, B4, C4.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6.</p></div>",
-        "ledtrad": "<p>Fortsätt tills målet tas ut.</p>",
+        "ledtrad": "<p>Fortsätt uttagen tills C4 tas ut. Finns det rutor nära start som aldrig får lägst f(n)?</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 3,
@@ -29225,7 +29225,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vad kostar vägen som A* hittar? (h(n) är Manhattanavståndet till målet)</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vägen</p><p>A1 → A2 → A3 → B3 → B4 → C4.</p></li><li><p class=\"facit-rubrik\">Kostnaden</p><p>Alla steg kostar 1, så kostnaden är 5.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5.</p></div>",
-        "ledtrad": "<p>Kostnaden är g(n) för målet.</p>",
+        "ledtrad": "<p>Väggen i A4 tvingar vägen ned till rad B. Räkna kostnaden fram till målet, där varje ruta kostar 1.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 2,
@@ -29298,7 +29298,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vad kostar vägen som girig bäst först hittar? (h(n) är Manhattanavståndet till målet)</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Girig bäst först jämför bara h(n)</p><p>B1 → A1 → A2 → A3 → B3 → C3 → C4 → C5 → C6 → C7 → B7 → A7.</p></li><li><p class=\"facit-rubrik\">Summera kostnaderna</p><p>1 + 3 + 1 + 3 + 1 + 3 + 1 + 1 + 1 + 1 + 1 = 17.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 17.</p></div>",
-        "ledtrad": "<p>Följ lägst h(n) från start och summera kostnaderna.</p>",
+        "ledtrad": "<p>Girig bäst först lockas mot rutorna närmast målet, även när de kostar 3. Spåra den och lägg ihop kostnaden för varje ruta den går in i.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 3,
@@ -29320,7 +29320,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vad kostar vägen som A* hittar? (h(n) är Manhattanavståndet till målet)</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A* jämför f(n) = g(n) + h(n)</p><p>B1 → C1 → C2 → C3 → C4 → C5 → C6 → C7 → B7 → A7.</p></li><li><p class=\"facit-rubrik\">Summera kostnaderna</p><p>1 + 1 + 1 + 3 + 1 + 1 + 1 + 1 + 1 = 11.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 11.</p><figure class=\"labyrintvagar\" style=\"margin:0.65em 0;color:#162438;background:#fff;padding:0.6em\"><div style=\"display:flex;flex-wrap:wrap;gap:1em\"><div style=\"flex:1 1 155px;max-width:235px\"><strong style=\"display:block\">Girig bäst först</strong><span style=\"display:block\">11 steg · kostnad 17</span><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 176 132\" style=\"display:block;width:100%;height:auto\" role=\"img\" aria-label=\"Girig bäst först · 11 steg · kostnad 17\"><title>Girig bäst först · 11 steg · kostnad 17</title><text x=\"29\" y=\"12\" text-anchor=\"middle\" font-size=\"10\">1</text><text x=\"51\" y=\"12\" text-anchor=\"middle\" font-size=\"10\">2</text><text x=\"73\" y=\"12\" text-anchor=\"middle\" font-size=\"10\">3</text><text x=\"95\" y=\"12\" text-anchor=\"middle\" font-size=\"10\">4</text><text x=\"117\" y=\"12\" text-anchor=\"middle\" font-size=\"10\">5</text><text x=\"139\" y=\"12\" text-anchor=\"middle\" font-size=\"10\">6</text><text x=\"161\" y=\"12\" text-anchor=\"middle\" font-size=\"10\">7</text><text x=\"8\" y=\"33\" text-anchor=\"middle\" font-size=\"10\">A</text><rect x=\"18\" y=\"18\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"40\" y=\"18\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#d6b98c\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"62\" y=\"18\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"84\" y=\"18\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"106\" y=\"18\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"128\" y=\"18\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"150\" y=\"18\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#d94343\" stroke=\"#64748b\" stroke-width=\".65\"/><text x=\"8\" y=\"55\" text-anchor=\"middle\" font-size=\"10\">B</text><rect x=\"18\" y=\"40\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#22a05a\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"40\" y=\"40\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"62\" y=\"40\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#d6b98c\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"84\" y=\"40\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"106\" y=\"40\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"128\" y=\"40\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"150\" y=\"40\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><text x=\"8\" y=\"77\" text-anchor=\"middle\" font-size=\"10\">C</text><rect x=\"18\" y=\"62\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"40\" y=\"62\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"62\" y=\"62\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"84\" y=\"62\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#d6b98c\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"106\" y=\"62\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"128\" y=\"62\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"150\" y=\"62\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><text x=\"8\" y=\"99\" text-anchor=\"middle\" font-size=\"10\">D</text><rect x=\"18\" y=\"84\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"40\" y=\"84\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"62\" y=\"84\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"84\" y=\"84\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"106\" y=\"84\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"128\" y=\"84\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"150\" y=\"84\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><text x=\"8\" y=\"121\" text-anchor=\"middle\" font-size=\"10\">E</text><rect x=\"18\" y=\"106\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"40\" y=\"106\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"62\" y=\"106\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"84\" y=\"106\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"106\" y=\"106\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"128\" y=\"106\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"150\" y=\"106\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><polyline points=\"28,50 28,28 50,28 72,28 72,50 72,72 94,72 116,72 138,72 160,72 160,50 160,28\" fill=\"none\" stroke=\"#183659\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"57\" y=\"26\" text-anchor=\"middle\" font-size=\"8\" font-weight=\"bold\">3</text><text x=\"79\" y=\"48\" text-anchor=\"middle\" font-size=\"8\" font-weight=\"bold\">3</text><text x=\"101\" y=\"70\" text-anchor=\"middle\" font-size=\"8\" font-weight=\"bold\">3</text></svg></div><div style=\"flex:1 1 155px;max-width:235px\"><strong style=\"display:block\">A*</strong><span style=\"display:block\">9 steg · kostnad 11</span><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 176 132\" style=\"display:block;width:100%;height:auto\" role=\"img\" aria-label=\"A* · 9 steg · kostnad 11\"><title>A* · 9 steg · kostnad 11</title><text x=\"29\" y=\"12\" text-anchor=\"middle\" font-size=\"10\">1</text><text x=\"51\" y=\"12\" text-anchor=\"middle\" font-size=\"10\">2</text><text x=\"73\" y=\"12\" text-anchor=\"middle\" font-size=\"10\">3</text><text x=\"95\" y=\"12\" text-anchor=\"middle\" font-size=\"10\">4</text><text x=\"117\" y=\"12\" text-anchor=\"middle\" font-size=\"10\">5</text><text x=\"139\" y=\"12\" text-anchor=\"middle\" font-size=\"10\">6</text><text x=\"161\" y=\"12\" text-anchor=\"middle\" font-size=\"10\">7</text><text x=\"8\" y=\"33\" text-anchor=\"middle\" font-size=\"10\">A</text><rect x=\"18\" y=\"18\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"40\" y=\"18\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#d6b98c\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"62\" y=\"18\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"84\" y=\"18\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"106\" y=\"18\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"128\" y=\"18\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"150\" y=\"18\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#d94343\" stroke=\"#64748b\" stroke-width=\".65\"/><text x=\"8\" y=\"55\" text-anchor=\"middle\" font-size=\"10\">B</text><rect x=\"18\" y=\"40\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#22a05a\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"40\" y=\"40\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"62\" y=\"40\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#d6b98c\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"84\" y=\"40\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"106\" y=\"40\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"128\" y=\"40\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"150\" y=\"40\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><text x=\"8\" y=\"77\" text-anchor=\"middle\" font-size=\"10\">C</text><rect x=\"18\" y=\"62\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"40\" y=\"62\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"62\" y=\"62\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"84\" y=\"62\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#d6b98c\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"106\" y=\"62\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"128\" y=\"62\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"150\" y=\"62\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><text x=\"8\" y=\"99\" text-anchor=\"middle\" font-size=\"10\">D</text><rect x=\"18\" y=\"84\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"40\" y=\"84\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"62\" y=\"84\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"84\" y=\"84\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"106\" y=\"84\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"128\" y=\"84\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"150\" y=\"84\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><text x=\"8\" y=\"121\" text-anchor=\"middle\" font-size=\"10\">E</text><rect x=\"18\" y=\"106\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"40\" y=\"106\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"62\" y=\"106\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"84\" y=\"106\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"106\" y=\"106\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"128\" y=\"106\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"150\" y=\"106\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><polyline points=\"28,50 28,72 50,72 72,72 94,72 116,72 138,72 160,72 160,50 160,28\" fill=\"none\" stroke=\"#183659\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"57\" y=\"26\" text-anchor=\"middle\" font-size=\"8\" font-weight=\"bold\">3</text><text x=\"79\" y=\"48\" text-anchor=\"middle\" font-size=\"8\" font-weight=\"bold\">3</text><text x=\"101\" y=\"70\" text-anchor=\"middle\" font-size=\"8\" font-weight=\"bold\">3</text></svg></div></div><figcaption>Den mörka linjen visar vägen till mål. Siffrorna anger kostnaden för att gå in i terrängrutorna.</figcaption></figure></div>",
-        "ledtrad": "<p>A* räknar med vad terrängen kostar.</p>",
+        "ledtrad": "<p>A* jämför g(n) + h(n) och tar en omväg om den är billigare än rutorna som kostar 3. Hitta den billigaste vägen till målet.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 3,
@@ -29391,7 +29391,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilken ruta tas ut ur öppna listan som femte ruta? (h(n) är Manhattanavståndet till målet)</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Uttag med g(n), h(n) och f(n)</p><table class=\"data\"><thead><tr><th style=\"text-align:left\">Tas ut</th><th style=\"text-align:left\">g(n)</th><th style=\"text-align:left\">h(n)</th><th style=\"text-align:left\">f(n)</th></tr></thead><tbody><tr><td style=\"text-align:left\">C1</td><td style=\"text-align:left\">0</td><td style=\"text-align:left\">5</td><td style=\"text-align:left\">5</td></tr><tr><td style=\"text-align:left\">B1</td><td style=\"text-align:left\">1</td><td style=\"text-align:left\">4</td><td style=\"text-align:left\">5</td></tr><tr><td style=\"text-align:left\">A1</td><td style=\"text-align:left\">2</td><td style=\"text-align:left\">3</td><td style=\"text-align:left\">5</td></tr><tr><td style=\"text-align:left\">A2</td><td style=\"text-align:left\">3</td><td style=\"text-align:left\">2</td><td style=\"text-align:left\">5</td></tr><tr><td style=\"text-align:left\">A3</td><td style=\"text-align:left\">4</td><td style=\"text-align:left\">1</td><td style=\"text-align:left\">5</td></tr><tr><td style=\"text-align:left\">A4</td><td style=\"text-align:left\">5</td><td style=\"text-align:left\">0</td><td style=\"text-align:left\">5</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A3.</p><ul><li><strong>A2:</strong> Starten C1 räknas som första uttag. Efter B1 och A1 kommer A2 på fjärde plats.</li><li><strong>A3:</strong> A3 tas ut som femte ruta.</li><li><strong>A4:</strong> För att nå A4 längs översta raden måste A3 tas ut först. A4 blir därför uttag nummer sex.</li><li><strong>C3:</strong> Sökningen når målet via översta raden innan C3 hinner tas ut. Titta på f-värdena längs den vägen.</li></ul></div>",
-        "ledtrad": "<p>Räkna f(n) = g(n) + h(n) för grannarna till varje uttagen ruta.</p>",
+        "ledtrad": "<p>Från C1 är B1 och C2 öppna. Räkna f(n) för grannarna efter varje uttag. Vid lika f(n) gäller regeln i uppgiften. Räkna fem uttag.</p>",
         "alternativ": [
           {
             "txt": "A2",
@@ -29434,7 +29434,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Hur många rutor tas ut ur öppna listan, inklusive start och mål? (h(n) är Manhattanavståndet till målet)</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hela uttagsordningen</p><p>C1, B1, A1, A2, A3, A4.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6.</p></div>",
-        "ledtrad": "<p>Fortsätt tills målet tas ut.</p>",
+        "ledtrad": "<p>Fortsätt tills A4 tas ut. Väggen i B4 gör att målet bara nås från A3. Räkna uttagen.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 3,
@@ -29456,7 +29456,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vad kostar vägen som A* hittar? (h(n) är Manhattanavståndet till målet)</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vägen</p><p>C1 → B1 → A1 → A2 → A3 → A4.</p></li><li><p class=\"facit-rubrik\">Kostnaden</p><p>Alla steg kostar 1, så kostnaden är 5.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5.</p></div>",
-        "ledtrad": "<p>Kostnaden är g(n) för målet.</p>",
+        "ledtrad": "<p>Hitta den kortaste vägen från C1 till A4, till exempel upp genom kolumn 1 eller kolumn 3. Vad blir g(n) för målet?</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 2,
@@ -29953,7 +29953,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilken ruta tar girig bäst först ut efter start? (h(n) är Manhattanavståndet till målet)</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Girig bäst först väljer lägst h(n)</p><p>h(D1) = 7, h(E2) = 5.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> E2.</p><ul><li><strong>D1:</strong> h(D1) = 7, högre än h(E2) = 5.</li><li><strong>E2:</strong> h(E2) = 5. Lägst h(n), så den tas ut först.</li><li><strong>F1:</strong> F1 är en vägg och läggs aldrig i öppna listan.</li></ul></div>",
-        "ledtrad": "<p>Jämför grannarnas Manhattanavstånd till målet.</p>",
+        "ledtrad": "<p>Från E1 är D1 och E2 öppna. Vilken av dem ligger närmast målet i nedre högra hörnet?</p>",
         "alternativ": [
           {
             "txt": "D1",
@@ -29990,7 +29990,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket h(n)-värde har ruta E2? (h(n) är Manhattanavståndet till målet)</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">h(n) = radskillnad + kolumnskillnad</p><p>E2 till målet F6: 1 + 4 = 5.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5.</p></div>",
-        "ledtrad": "<p>Räkna rader och kolumner till målet.</p>",
+        "ledtrad": "<p>Räkna raderna ned från E2 till rad F och kolumnerna åt höger till kolumn 6.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -30573,7 +30573,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilken ruta tas ut ur öppna listan som tredje ruta? (h(n) är Manhattanavståndet till målet)</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Uttag med g(n), h(n) och f(n)</p><table class=\"data\"><thead><tr><th style=\"text-align:left\">Tas ut</th><th style=\"text-align:left\">g(n)</th><th style=\"text-align:left\">h(n)</th><th style=\"text-align:left\">f(n)</th></tr></thead><tbody><tr><td style=\"text-align:left\">A1</td><td style=\"text-align:left\">0</td><td style=\"text-align:left\">6</td><td style=\"text-align:left\">6</td></tr><tr><td style=\"text-align:left\">A2</td><td style=\"text-align:left\">1</td><td style=\"text-align:left\">5</td><td style=\"text-align:left\">6</td></tr><tr><td style=\"text-align:left\">A3</td><td style=\"text-align:left\">2</td><td style=\"text-align:left\">4</td><td style=\"text-align:left\">6</td></tr><tr><td style=\"text-align:left\">B3</td><td style=\"text-align:left\">3</td><td style=\"text-align:left\">3</td><td style=\"text-align:left\">6</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A3.</p><ul><li><strong>A2:</strong> A2 tas ut som andra ruta.</li><li><strong>A3:</strong> A3 tas ut som tredje ruta.</li><li><strong>B1:</strong> B1 tas aldrig ut innan sökningen stoppar. Det är den ruta som BFS skulle ta som tredje.</li><li><strong>B3:</strong> B3 tas ut som fjärde ruta.</li></ul></div>",
-        "ledtrad": "<p>Räkna f(n) = g(n) + h(n) för grannarna till varje uttagen ruta.</p>",
+        "ledtrad": "<p>Från A1 är A2 och B1 öppna. Räkna f(n) för grannarna efter varje uttag och ta alltid den lägsta. Räkna tre uttag, med A1 som det första.</p>",
         "alternativ": [
           {
             "txt": "A2",
@@ -30616,7 +30616,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Hur många rutor tas ut ur öppna listan, inklusive start och mål? (h(n) är Manhattanavståndet till målet)</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hela uttagsordningen</p><p>A1, A2, A3, B3, B4, C4, D4.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7.</p></div>",
-        "ledtrad": "<p>Fortsätt tills målet tas ut.</p>",
+        "ledtrad": "<p>Fortsätt tills D4 tas ut. Om A* aldrig tar en omväg blir uttagen lika många som rutorna på vägen. Gör den det här?</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 3,
@@ -30638,7 +30638,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vad kostar vägen som A* hittar? (h(n) är Manhattanavståndet till målet)</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vägen</p><p>A1 → A2 → A3 → B3 → B4 → C4 → D4.</p></li><li><p class=\"facit-rubrik\">Kostnaden</p><p>Alla steg kostar 1, så kostnaden är 6.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6.</p></div>",
-        "ledtrad": "<p>Kostnaden är g(n) för målet.</p>",
+        "ledtrad": "<p>Väggen i A4 tvingar roboten ned till rad B. Räkna stegen till lådan längs den kortaste vägen.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 2,
@@ -30710,7 +30710,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilken av grannarna till start har lägst f(n)? (h(n) är Manhattanavståndet till målet)</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">f(n) = g(n) + h(n) för grannarna</p><p>f(A2) = 1 + 6 = 7, f(B1) = 1 + 6 = 7, f(C2) = 1 + 4 = 5.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> C2.</p><ul><li><strong>A2:</strong> f(A2) = 7, högre än f(C2) = 5.</li><li><strong>B1:</strong> f(B1) = 7, högre än f(C2) = 5.</li><li><strong>C2:</strong> f(C2) = 5. Det är lägst.</li></ul></div>",
-        "ledtrad": "<p>Alla grannar har g(n) = 1. Jämför h(n).</p>",
+        "ledtrad": "<p>Grannarna till B2 är A2, B1 och C2. Alla har g(n) = 1. Vilken av dem ligger närmast D5?</p>",
         "alternativ": [
           {
             "txt": "A2",
@@ -30858,7 +30858,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket h(n)-värde har A3? (h(n) är Manhattanavståndet till målet)</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">h(n) = radskillnad + kolumnskillnad</p><p>A3 och målet C4: 2 + 1 = 3.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3.</p></div>",
-        "ledtrad": "<p>Räkna rader och kolumner till målet.</p>",
+        "ledtrad": "<p>Räkna raderna från A3 ned till rad C och kolumnen åt höger till kolumn 4.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -33022,7 +33022,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilken ruta tas ut ur öppna listan som sjätte ruta? (h(n) är Manhattanavståndet till målet)</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Uttag med g(n), h(n) och f(n)</p><table class=\"data\"><thead><tr><th style=\"text-align:left\">Tas ut</th><th style=\"text-align:left\">g(n)</th><th style=\"text-align:left\">h(n)</th><th style=\"text-align:left\">f(n)</th></tr></thead><tbody><tr><td style=\"text-align:left\">A1</td><td style=\"text-align:left\">0</td><td style=\"text-align:left\">7</td><td style=\"text-align:left\">7</td></tr><tr><td style=\"text-align:left\">A2</td><td style=\"text-align:left\">1</td><td style=\"text-align:left\">6</td><td style=\"text-align:left\">7</td></tr><tr><td style=\"text-align:left\">A3</td><td style=\"text-align:left\">2</td><td style=\"text-align:left\">5</td><td style=\"text-align:left\">7</td></tr><tr><td style=\"text-align:left\">A4</td><td style=\"text-align:left\">3</td><td style=\"text-align:left\">4</td><td style=\"text-align:left\">7</td></tr><tr><td style=\"text-align:left\">A5</td><td style=\"text-align:left\">4</td><td style=\"text-align:left\">3</td><td style=\"text-align:left\">7</td></tr><tr><td style=\"text-align:left\">B5</td><td style=\"text-align:left\">5</td><td style=\"text-align:left\">2</td><td style=\"text-align:left\">7</td></tr><tr><td style=\"text-align:left\">C5</td><td style=\"text-align:left\">6</td><td style=\"text-align:left\">1</td><td style=\"text-align:left\">7</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> B5.</p><ul><li><strong>A4:</strong> A4 tas ut som fjärde ruta. Det är den ruta som BFS skulle ta som sjätte.</li><li><strong>A5:</strong> A5 tas ut som femte ruta.</li><li><strong>B5:</strong> B5 tas ut som sjätte ruta.</li><li><strong>C5:</strong> C5 tas ut som sjunde ruta.</li></ul></div>",
-        "ledtrad": "<p>Räkna f(n) = g(n) + h(n) för grannarna till varje uttagen ruta.</p>",
+        "ledtrad": "<p>Räkna f(n) för grannarna efter varje uttag. A2 och B1 får samma f(n) i början, så regeln vid lika värden avgör. Räkna sex uttag.</p>",
         "alternativ": [
           {
             "txt": "A4",
@@ -33065,7 +33065,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Hur många rutor tas ut ur öppna listan, inklusive start och mål? (h(n) är Manhattanavståndet till målet)</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hela uttagsordningen</p><p>A1, A2, A3, A4, A5, B5, C5, D5.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8.</p></div>",
-        "ledtrad": "<p>Fortsätt tills målet tas ut.</p>",
+        "ledtrad": "<p>Fortsätt tills D5 tas ut. Väggarna i kolumn 4 avgör vilka vägar som når målet.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 3,
@@ -33087,7 +33087,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vad kostar vägen som A* hittar? (h(n) är Manhattanavståndet till målet)</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vägen</p><p>A1 → A2 → A3 → A4 → A5 → B5 → C5 → D5.</p></li><li><p class=\"facit-rubrik\">Kostnaden</p><p>Alla steg kostar 1, så kostnaden är 7.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7.</p></div>",
-        "ledtrad": "<p>Kostnaden är g(n) för målet.</p>",
+        "ledtrad": "<p>Vägen kan gå längs rad A och ned i kolumn 5 eller genom mitten. Hur mycket kostar den kortaste?</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 2,
@@ -33182,7 +33182,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilken ruta tar girig bäst först ut efter start? (h(n) är Manhattanavståndet till målet)</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Girig bäst först väljer lägst h(n)</p><p>h(D2) = 8, h(D4) = 6, h(E3) = 8.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> D4.</p><ul><li><strong>C3:</strong> C3 är en vägg och läggs aldrig i öppna listan.</li><li><strong>D2:</strong> h(D2) = 8, högre än h(D4) = 6.</li><li><strong>D4:</strong> h(D4) = 6. Lägst h(n), så den tas ut först.</li><li><strong>E3:</strong> h(E3) = 8, högre än h(D4) = 6.</li></ul></div>",
-        "ledtrad": "<p>Jämför grannarnas Manhattanavstånd till målet.</p>",
+        "ledtrad": "<p>D3 har öppna grannar åt vänster, åt höger och nedåt. Vilken av dem ligger närmast målet uppe till höger?</p>",
         "alternativ": [
           {
             "txt": "C3",
@@ -33224,7 +33224,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket h(n)-värde har ruta D4? (h(n) är Manhattanavståndet till målet)</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">h(n) = radskillnad + kolumnskillnad</p><p>D4 till målet A7: 3 + 3 = 6.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6.</p></div>",
-        "ledtrad": "<p>Räkna rader och kolumner till målet.</p>",
+        "ledtrad": "<p>Räkna raderna upp från D4 till rad A och kolumnerna åt höger till kolumn 7.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -35835,7 +35835,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Start ligger i B1. Bestäm f(n) = g(n) + h(n) för var och en av grannarna A1 och C1. (h(n) är Manhattanavståndet till målet)</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grannarna ligger ett steg från start</p><p>Därför har alla g(n) = 1.</p></li><li><p class=\"facit-rubrik\">h(n) = radskillnad + kolumnskillnad till målet D6</p><p>A1: 1 + 8 = 9. C1: 1 + 6 = 7.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> f(A1) = 9, f(C1) = 7.</p></div>",
-        "ledtrad": "<p>g(n) är antalet steg från start, h(n) räknas rakt till målet.</p>",
+        "ledtrad": "<p>A1 och C1 ligger ett steg från B1, så g(n) = 1 för båda. Räkna h(n) från var och en till D6 och lägg ihop.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 2,
@@ -35874,7 +35874,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilken ruta tar A* ut ur öppna listan efter start? (h(n) är Manhattanavståndet till målet)</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägst f(n) vinner</p><p>A1 har f(n) = 9, C1 har f(n) = 7. C1 har lägst f(n).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Rutan C1.</p><ul><li><strong>Rutan A1:</strong> Från B1 till A1 går du bort från målet. Då blir summan 1 + 8, jämfört med 1 + 6 via C1.</li><li><strong>Rutan C1:</strong> C1 har f(n) = 7, det lägsta.</li><li><strong>Rutan D6:</strong> Roboten börjar i B1. D6 är målet, men det är bara A1 och C1 som har upptäckts efter första uttaget.</li></ul></div>",
-        "ledtrad": "<p>Jämför f(n) för grannarna.</p>",
+        "ledtrad": "<p>Jämför f(A1) och f(C1). Ligger rutan ovanför eller rutan under start närmast målet?</p>",
         "alternativ": [
           {
             "txt": "Rutan A1",
@@ -35912,7 +35912,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Hur många steg har vägen som A* hittar? (h(n) är Manhattanavståndet till målet)</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A* hittar en kortaste väg här</p><p>Alla steg kostar 1 och h(n) överskattar aldrig.</p></li><li><p class=\"facit-rubrik\">En kortaste väg</p><p>B1 → C1 → C2 → C3 → C4 → D4 → D5 → D6: 7 steg.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7.</p></div>",
-        "ledtrad": "<p>Räkna stegen längs den kortaste vägen genom gångarna.</p>",
+        "ledtrad": "<p>Följ gångarna från B1 ned till rad C och vidare mot D6. Hur många steg har den kortaste vägen?</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 2,
@@ -35994,7 +35994,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Start ligger i C1. Bestäm f(n) = g(n) + h(n) för var och en av grannarna B1 och C2. (h(n) är Manhattanavståndet till målet)</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grannarna ligger ett steg från start</p><p>Därför har alla g(n) = 1.</p></li><li><p class=\"facit-rubrik\">h(n) = radskillnad + kolumnskillnad till målet C6</p><p>B1: 1 + 6 = 7. C2: 1 + 4 = 5.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> f(B1) = 7, f(C2) = 5.</p></div>",
-        "ledtrad": "<p>g(n) är antalet steg från start, h(n) räknas rakt till målet.</p>",
+        "ledtrad": "<p>B1 och C2 ligger ett steg från C1. Räkna raderna och kolumnerna från var och en till stationen i C6.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 2,
@@ -36033,7 +36033,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilken ruta tar A* ut ur öppna listan efter start? (h(n) är Manhattanavståndet till målet)</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägst f(n) vinner</p><p>B1 har f(n) = 7, C2 har f(n) = 5. C2 har lägst f(n).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Rutan C2.</p><ul><li><strong>Rutan B1:</strong> B1 ligger en rad längre från stationen. Det kostar lika mycket att gå till C2, som ligger närmare stationen.</li><li><strong>Rutan C2:</strong> C2 har f(n) = 5, det lägsta.</li><li><strong>Rutan C6:</strong> Stationen är i C6. Från C1 kommer roboten bara ett steg i taget, så C6 ligger ännu inte i listan.</li></ul></div>",
-        "ledtrad": "<p>Jämför f(n) för grannarna.</p>",
+        "ledtrad": "<p>Jämför f(B1) och f(C2). Vilken av dem ligger i samma rad som stationen?</p>",
         "alternativ": [
           {
             "txt": "Rutan B1",
@@ -36071,7 +36071,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Hur många steg har vägen som A* hittar? (h(n) är Manhattanavståndet till målet)</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A* hittar en kortaste väg här</p><p>Alla steg kostar 1 och h(n) överskattar aldrig.</p></li><li><p class=\"facit-rubrik\">En kortaste väg</p><p>C1 → C2 → D2 → D3 → D4 → D5 → D6 → C6: 7 steg.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7.</p></div>",
-        "ledtrad": "<p>Räkna stegen längs den kortaste vägen genom gångarna.</p>",
+        "ledtrad": "<p>Väggen i C3 stänger rad C. Gräsklipparen måste ned i rad D eller upp i rad B. Räkna stegen på den kortaste vägen.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 2,
@@ -36155,7 +36155,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Start ligger i C1. Bestäm f(n) = g(n) + h(n) för var och en av grannarna B1, C2 och D1. (h(n) är Manhattanavståndet till målet)</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grannarna ligger ett steg från start</p><p>Därför har alla g(n) = 1.</p></li><li><p class=\"facit-rubrik\">h(n) = radskillnad + kolumnskillnad till målet C6</p><p>B1: 1 + 6 = 7. C2: 1 + 4 = 5. D1: 1 + 6 = 7.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> f(B1) = 7, f(C2) = 5, f(D1) = 7.</p></div>",
-        "ledtrad": "<p>g(n) är antalet steg från start, h(n) räknas rakt till målet.</p>",
+        "ledtrad": "<p>Alla tre grannarna har g(n) = 1. Räkna h(n) från B1, C2 och D1 till C6 och lägg till 1.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 2,
@@ -36199,7 +36199,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilken ruta tar A* ut ur öppna listan efter start? (h(n) är Manhattanavståndet till målet)</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägst f(n) vinner</p><p>B1 har f(n) = 7, C2 har f(n) = 5, D1 har f(n) = 7. C2 har lägst f(n).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Rutan C2.</p><ul><li><strong>Rutan B1:</strong> Via B1 tillkommer ett steg tillbaka till rad C. Då blir f(B1) = 7.</li><li><strong>Rutan C2:</strong> C2 har f(n) = 5, det lägsta.</li><li><strong>Rutan D1:</strong> D1 ligger lika långt från målet som B1. Båda ger ett högre f-värde än steget längs rad C.</li><li><strong>Rutan C6:</strong> Drönaren kan se målets position utan att ha upptäckt en väg dit. Hittills har bara B1, C2 och D1 lagts in.</li></ul></div>",
-        "ledtrad": "<p>Jämför f(n) för grannarna.</p>",
+        "ledtrad": "<p>Vilken av de tre grannarna ligger i samma rad som målet?</p>",
         "alternativ": [
           {
             "txt": "Rutan B1",
@@ -36242,7 +36242,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Hur många steg har vägen som A* hittar? (h(n) är Manhattanavståndet till målet)</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A* hittar en kortaste väg här</p><p>Alla steg kostar 1 och h(n) överskattar aldrig.</p></li><li><p class=\"facit-rubrik\">En kortaste väg</p><p>C1 → C2 → C3 → B3 → B4 → B5 → B6 → C6: 7 steg.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7.</p></div>",
-        "ledtrad": "<p>Räkna stegen längs den kortaste vägen genom gångarna.</p>",
+        "ledtrad": "<p>Väggarna i C4 och C5 stänger rad C. Drönaren flyger via rad B. Räkna stegen på den kortaste vägen.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 2,
@@ -36325,7 +36325,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Start ligger i C1. Bestäm f(n) = g(n) + h(n) för var och en av grannarna C2 och D1. (h(n) är Manhattanavståndet till målet)</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grannarna ligger ett steg från start</p><p>Därför har alla g(n) = 1.</p></li><li><p class=\"facit-rubrik\">h(n) = radskillnad + kolumnskillnad till målet A6</p><p>C2: 1 + 6 = 7. D1: 1 + 8 = 9.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> f(C2) = 7, f(D1) = 9.</p></div>",
-        "ledtrad": "<p>g(n) är antalet steg från start, h(n) räknas rakt till målet.</p>",
+        "ledtrad": "<p>C2 och D1 ligger ett steg från C1. Räkna raderna och kolumnerna från var och en till skattkistan i A6.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 2,
@@ -36364,7 +36364,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilken ruta tar A* ut ur öppna listan efter start? (h(n) är Manhattanavståndet till målet)</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägst f(n) vinner</p><p>C2 har f(n) = 7, D1 har f(n) = 9. C2 har lägst f(n).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Rutan C2.</p><ul><li><strong>Rutan C2:</strong> C2 har f(n) = 7, det lägsta.</li><li><strong>Rutan D1:</strong> D1 ligger på rad D medan skatten finns på rad A. Steget nedåt ökar därför radskillnaden.</li><li><strong>Rutan A6:</strong> A6 anger var skatten finns. Det första valet görs mellan C2 och D1 som båda gränsar till C1.</li></ul></div>",
-        "ledtrad": "<p>Jämför f(n) för grannarna.</p>",
+        "ledtrad": "<p>Jämför f(C2) och f(D1). Går den ena rutan mot skattkistan och den andra bort från den?</p>",
         "alternativ": [
           {
             "txt": "Rutan C2",
@@ -36402,7 +36402,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Hur många steg har vägen som A* hittar? (h(n) är Manhattanavståndet till målet)</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A* hittar en kortaste väg här</p><p>Alla steg kostar 1 och h(n) överskattar aldrig.</p></li><li><p class=\"facit-rubrik\">En kortaste väg</p><p>C1 → C2 → B2 → B3 → A3 → A4 → A5 → A6: 7 steg.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7.</p></div>",
-        "ledtrad": "<p>Räkna stegen längs den kortaste vägen genom gångarna.</p>",
+        "ledtrad": "<p>Väggen i C3 stänger rad C. Gå upp genom rad B till rad A. Räkna stegen på den kortaste vägen.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 2,
@@ -37592,7 +37592,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vad kostar vägen som girig bäst först hittar? (h(n) är Manhattanavståndet till målet)</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Girig bäst först jämför bara h(n)</p><p>B1 → A1 → A2 → A3 → A4 → B4 → B5 → B6 → B7 → A7.</p></li><li><p class=\"facit-rubrik\">Summera kostnaderna</p><p>1 + 3 + 1 + 1 + 3 + 1 + 3 + 1 + 1 = 15.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15.</p></div>",
-        "ledtrad": "<p>Följ lägst h(n) från start och summera kostnaderna.</p>",
+        "ledtrad": "<p>Girig bäst först går mot målet uppe till höger och tar rutorna som kostar 3 om de ligger närmare. Spåra den och lägg ihop kostnaderna.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 3,
@@ -37614,7 +37614,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vad kostar vägen som A* hittar? (h(n) är Manhattanavståndet till målet)</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A* jämför f(n) = g(n) + h(n)</p><p>B1 → C1 → D1 → D2 → D3 → D4 → D5 → C5 → B5 → B6 → B7 → A7.</p></li><li><p class=\"facit-rubrik\">Summera kostnaderna</p><p>1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 3 + 1 + 1 = 13.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 13.</p></div>",
-        "ledtrad": "<p>A* räknar med vad terrängen kostar.</p>",
+        "ledtrad": "<p>A* väger in kostnaden 3 i rutorna och tar en omväg om det lönar sig. Hitta den billigaste vägen till målet.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 3,
@@ -37636,7 +37636,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket påstående om girig bäst först stämmer i alla labyrinter, inte bara den här? (h(n) är Manhattanavståndet till målet)</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Girig bäst först jämför bara h(n)</p><p>Den bortser från vad vägen hittills har kostat, g(n).</p></li><li><p class=\"facit-rubrik\">Slutsats</p><p>Därför kan den hitta en dyrare väg än A*, men den behöver inte göra det.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den kan hitta en dyrare väg än A*, eftersom den bortser från g(n).</p><figure class=\"labyrintvagar\" style=\"margin:0.65em 0;color:#162438;background:#fff;padding:0.6em\"><div style=\"display:flex;flex-wrap:wrap;gap:1em\"><div style=\"flex:1 1 155px;max-width:235px\"><strong style=\"display:block\">Girig bäst först</strong><span style=\"display:block\">9 steg · kostnad 15</span><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 176 132\" style=\"display:block;width:100%;height:auto\" role=\"img\" aria-label=\"Girig bäst först · 9 steg · kostnad 15\"><title>Girig bäst först · 9 steg · kostnad 15</title><text x=\"29\" y=\"12\" text-anchor=\"middle\" font-size=\"10\">1</text><text x=\"51\" y=\"12\" text-anchor=\"middle\" font-size=\"10\">2</text><text x=\"73\" y=\"12\" text-anchor=\"middle\" font-size=\"10\">3</text><text x=\"95\" y=\"12\" text-anchor=\"middle\" font-size=\"10\">4</text><text x=\"117\" y=\"12\" text-anchor=\"middle\" font-size=\"10\">5</text><text x=\"139\" y=\"12\" text-anchor=\"middle\" font-size=\"10\">6</text><text x=\"161\" y=\"12\" text-anchor=\"middle\" font-size=\"10\">7</text><text x=\"8\" y=\"33\" text-anchor=\"middle\" font-size=\"10\">A</text><rect x=\"18\" y=\"18\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"40\" y=\"18\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#d6b98c\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"62\" y=\"18\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"84\" y=\"18\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"106\" y=\"18\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"128\" y=\"18\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"150\" y=\"18\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#d94343\" stroke=\"#64748b\" stroke-width=\".65\"/><text x=\"8\" y=\"55\" text-anchor=\"middle\" font-size=\"10\">B</text><rect x=\"18\" y=\"40\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#22a05a\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"40\" y=\"40\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"62\" y=\"40\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"84\" y=\"40\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#d6b98c\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"106\" y=\"40\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"128\" y=\"40\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#d6b98c\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"150\" y=\"40\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><text x=\"8\" y=\"77\" text-anchor=\"middle\" font-size=\"10\">C</text><rect x=\"18\" y=\"62\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"40\" y=\"62\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"62\" y=\"62\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"84\" y=\"62\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"106\" y=\"62\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"128\" y=\"62\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"150\" y=\"62\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><text x=\"8\" y=\"99\" text-anchor=\"middle\" font-size=\"10\">D</text><rect x=\"18\" y=\"84\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"40\" y=\"84\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"62\" y=\"84\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"84\" y=\"84\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"106\" y=\"84\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"128\" y=\"84\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"150\" y=\"84\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><text x=\"8\" y=\"121\" text-anchor=\"middle\" font-size=\"10\">E</text><rect x=\"18\" y=\"106\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"40\" y=\"106\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"62\" y=\"106\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"84\" y=\"106\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"106\" y=\"106\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"128\" y=\"106\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"150\" y=\"106\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><polyline points=\"28,50 28,28 50,28 72,28 94,28 94,50 116,50 138,50 160,50 160,28\" fill=\"none\" stroke=\"#183659\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"57\" y=\"26\" text-anchor=\"middle\" font-size=\"8\" font-weight=\"bold\">3</text><text x=\"101\" y=\"48\" text-anchor=\"middle\" font-size=\"8\" font-weight=\"bold\">3</text><text x=\"145\" y=\"48\" text-anchor=\"middle\" font-size=\"8\" font-weight=\"bold\">3</text></svg></div><div style=\"flex:1 1 155px;max-width:235px\"><strong style=\"display:block\">A*</strong><span style=\"display:block\">11 steg · kostnad 13</span><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 176 132\" style=\"display:block;width:100%;height:auto\" role=\"img\" aria-label=\"A* · 11 steg · kostnad 13\"><title>A* · 11 steg · kostnad 13</title><text x=\"29\" y=\"12\" text-anchor=\"middle\" font-size=\"10\">1</text><text x=\"51\" y=\"12\" text-anchor=\"middle\" font-size=\"10\">2</text><text x=\"73\" y=\"12\" text-anchor=\"middle\" font-size=\"10\">3</text><text x=\"95\" y=\"12\" text-anchor=\"middle\" font-size=\"10\">4</text><text x=\"117\" y=\"12\" text-anchor=\"middle\" font-size=\"10\">5</text><text x=\"139\" y=\"12\" text-anchor=\"middle\" font-size=\"10\">6</text><text x=\"161\" y=\"12\" text-anchor=\"middle\" font-size=\"10\">7</text><text x=\"8\" y=\"33\" text-anchor=\"middle\" font-size=\"10\">A</text><rect x=\"18\" y=\"18\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"40\" y=\"18\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#d6b98c\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"62\" y=\"18\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"84\" y=\"18\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"106\" y=\"18\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"128\" y=\"18\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"150\" y=\"18\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#d94343\" stroke=\"#64748b\" stroke-width=\".65\"/><text x=\"8\" y=\"55\" text-anchor=\"middle\" font-size=\"10\">B</text><rect x=\"18\" y=\"40\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#22a05a\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"40\" y=\"40\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"62\" y=\"40\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"84\" y=\"40\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#d6b98c\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"106\" y=\"40\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"128\" y=\"40\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#d6b98c\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"150\" y=\"40\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><text x=\"8\" y=\"77\" text-anchor=\"middle\" font-size=\"10\">C</text><rect x=\"18\" y=\"62\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"40\" y=\"62\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"62\" y=\"62\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"84\" y=\"62\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"106\" y=\"62\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"128\" y=\"62\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"150\" y=\"62\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><text x=\"8\" y=\"99\" text-anchor=\"middle\" font-size=\"10\">D</text><rect x=\"18\" y=\"84\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"40\" y=\"84\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"62\" y=\"84\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"84\" y=\"84\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"106\" y=\"84\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"128\" y=\"84\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"150\" y=\"84\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><text x=\"8\" y=\"121\" text-anchor=\"middle\" font-size=\"10\">E</text><rect x=\"18\" y=\"106\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"40\" y=\"106\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"62\" y=\"106\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"84\" y=\"106\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"106\" y=\"106\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"128\" y=\"106\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"150\" y=\"106\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><polyline points=\"28,50 28,72 28,94 50,94 72,94 94,94 116,94 116,72 116,50 138,50 160,50 160,28\" fill=\"none\" stroke=\"#183659\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"57\" y=\"26\" text-anchor=\"middle\" font-size=\"8\" font-weight=\"bold\">3</text><text x=\"101\" y=\"48\" text-anchor=\"middle\" font-size=\"8\" font-weight=\"bold\">3</text><text x=\"145\" y=\"48\" text-anchor=\"middle\" font-size=\"8\" font-weight=\"bold\">3</text></svg></div></div><figcaption>Den mörka linjen visar vägen till mål. Siffrorna anger kostnaden för att gå in i terrängrutorna.</figcaption></figure><ul><li><strong>Den kan hitta en dyrare väg än A*, eftersom den bortser från g(n):</strong> Här kostar dess väg 15 mot A*:s 13. I andra labyrinter kan vägarna bli lika billiga.</li><li><strong>Den hittar alltid en dyrare väg än A*:</strong> I en labyrint utan terräng och väggar hittar den ofta lika billig väg.</li><li><strong>Den hittar alltid en väg med färst steg:</strong> Den kan gå in i återvändsgränder och omvägar, eftersom den bara jämför h(n).</li><li><strong>Den tar alltid ut fler rutor än A*:</strong> Girig bäst först tar ofta ut färre rutor, eftersom den styr rakt mot målet.</li></ul></div>",
-        "ledtrad": "<p>Vad tar girig bäst först inte hänsyn till?</p>",
+        "ledtrad": "<p>Jämför vad de två metoderna räknar med. Vilken del av f(n) = g(n) + h(n) använder girig bäst först inte?</p>",
         "alternativ": [
           {
             "txt": "Den kan hitta en dyrare väg än A*, eftersom den bortser från g(n)",
@@ -37730,7 +37730,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Bestäm h(n) för startrutan C1. (h(n) är Manhattanavståndet till målet)</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rader och kolumner från C1 till målet B6</p><p>1 + 5 = 6.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6.</p></div>",
-        "ledtrad": "<p>Räkna rader och kolumner till målet. Väggar räknas inte.</p>",
+        "ledtrad": "<p>Stationen ligger i B6. Räkna raderna och kolumnerna från C1 dit, rakt igenom hindren.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -37752,7 +37752,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Bestäm f(n) för rutan B1, som ligger bredvid start. (h(n) är Manhattanavståndet till målet)</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">g(n) = 1</p><p>B1 ligger ett steg från start.</p></li><li><p class=\"facit-rubrik\">f(n) = g(n) + h(n) = 1 + 5</p><p>h(n) = 0 + 5 = 5, så f(n) = 6.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6.</p></div>",
-        "ledtrad": "<p>g(n) är antalet steg från start, h(n) räknas rakt till målet.</p>",
+        "ledtrad": "<p>B1 ligger ett steg från start. Lägg ihop g(B1) och avståndet från B1 till stationen.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -37774,7 +37774,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilken av grannarna till start har lägst f(n)? (h(n) är Manhattanavståndet till målet)</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">f(n) för grannarna</p><p>B1: 6, D1: 8. Lägst har B1.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Rutan B1.</p><ul><li><strong>Rutan B1:</strong> B1 har f(n) = 6, det lägsta.</li><li><strong>Rutan D1:</strong> D1 har f(n) = 8, mer än B1:s 6.</li></ul></div>",
-        "ledtrad": "<p>Alla grannar har g(n) = 1. Jämför h(n).</p>",
+        "ledtrad": "<p>Grannarna till C1 är B1 och D1. Vilken av dem ligger i samma rad som stationen?</p>",
         "alternativ": [
           {
             "txt": "Rutan B1",
@@ -37858,7 +37858,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Bestäm h(n) för startrutan C1. (h(n) är Manhattanavståndet till målet)</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rader och kolumner från C1 till målet A6</p><p>2 + 5 = 7.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7.</p></div>",
-        "ledtrad": "<p>Räkna rader och kolumner till målet. Väggar räknas inte.</p>",
+        "ledtrad": "<p>Målet ligger i A6. Räkna raderna upp och kolumnerna åt höger från C1.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -37880,7 +37880,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Bestäm f(n) för rutan B1, som ligger bredvid start. (h(n) är Manhattanavståndet till målet)</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">g(n) = 1</p><p>B1 ligger ett steg från start.</p></li><li><p class=\"facit-rubrik\">f(n) = g(n) + h(n) = 1 + 6</p><p>h(n) = 1 + 5 = 6, så f(n) = 7.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7.</p></div>",
-        "ledtrad": "<p>g(n) är antalet steg från start, h(n) räknas rakt till målet.</p>",
+        "ledtrad": "<p>B1 ligger ett steg från start. Lägg ihop g(B1) och avståndet från B1 till A6.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -37902,7 +37902,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilken av grannarna till start har lägst f(n)? (h(n) är Manhattanavståndet till målet)</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">f(n) för grannarna</p><p>B1: 7, D1: 9. Lägst har B1.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Rutan B1.</p><ul><li><strong>Rutan B1:</strong> B1 har f(n) = 7, det lägsta.</li><li><strong>Rutan D1:</strong> D1 har f(n) = 9, mer än B1:s 7.</li></ul></div>",
-        "ledtrad": "<p>Alla grannar har g(n) = 1. Jämför h(n).</p>",
+        "ledtrad": "<p>Grannarna till C1 är B1 och D1. Vilken av dem ligger närmast målet uppe till höger?</p>",
         "alternativ": [
           {
             "txt": "Rutan B1",
@@ -37986,7 +37986,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Bestäm h(n) för startrutan A1. (h(n) är Manhattanavståndet till målet)</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rader och kolumner från A1 till målet A6</p><p>0 + 5 = 5.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5.</p></div>",
-        "ledtrad": "<p>Räkna rader och kolumner till målet. Väggar räknas inte.</p>",
+        "ledtrad": "<p>Skattkistan ligger i samma rad som start. Hur många kolumner bort?</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -38008,7 +38008,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Bestäm f(n) för rutan A2, som ligger bredvid start. (h(n) är Manhattanavståndet till målet)</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">g(n) = 1</p><p>A2 ligger ett steg från start.</p></li><li><p class=\"facit-rubrik\">f(n) = g(n) + h(n) = 1 + 4</p><p>h(n) = 0 + 4 = 4, så f(n) = 5.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5.</p></div>",
-        "ledtrad": "<p>g(n) är antalet steg från start, h(n) räknas rakt till målet.</p>",
+        "ledtrad": "<p>A2 ligger ett steg från start. Lägg ihop g(A2) och avståndet från A2 till skattkistan.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -38030,7 +38030,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilken av grannarna till start har lägst f(n)? (h(n) är Manhattanavståndet till målet)</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">f(n) för grannarna</p><p>A2: 5, B1: 7. Lägst har A2.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Rutan A2.</p><ul><li><strong>Rutan A2:</strong> A2 har f(n) = 5, det lägsta.</li><li><strong>Rutan B1:</strong> B1 har f(n) = 7, mer än A2:s 5.</li></ul></div>",
-        "ledtrad": "<p>Alla grannar har g(n) = 1. Jämför h(n).</p>",
+        "ledtrad": "<p>Grannarna till A1 är A2 och B1. Vilken av dem ligger i samma rad som skattkistan?</p>",
         "alternativ": [
           {
             "txt": "Rutan A2",
@@ -38114,7 +38114,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Bestäm h(n) för startrutan D1. (h(n) är Manhattanavståndet till målet)</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rader och kolumner från D1 till målet D6</p><p>0 + 5 = 5.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5.</p></div>",
-        "ledtrad": "<p>Räkna rader och kolumner till målet. Väggar räknas inte.</p>",
+        "ledtrad": "<p>Laddstationen ligger i samma rad som start. Hur många kolumner bort, om väggen inte räknas?</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -38136,7 +38136,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Bestäm f(n) för rutan D2, som ligger bredvid start. (h(n) är Manhattanavståndet till målet)</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">g(n) = 1</p><p>D2 ligger ett steg från start.</p></li><li><p class=\"facit-rubrik\">f(n) = g(n) + h(n) = 1 + 4</p><p>h(n) = 0 + 4 = 4, så f(n) = 5.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5.</p></div>",
-        "ledtrad": "<p>g(n) är antalet steg från start, h(n) räknas rakt till målet.</p>",
+        "ledtrad": "<p>D2 ligger ett steg från start. Lägg ihop g(D2) och avståndet från D2 till stationen.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -38158,7 +38158,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilken av grannarna till start har lägst f(n)? (h(n) är Manhattanavståndet till målet)</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">f(n) för grannarna</p><p>C1: 7, D2: 5. Lägst har D2.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Rutan D2.</p><ul><li><strong>Rutan C1:</strong> C1 har f(n) = 7, mer än D2:s 5.</li><li><strong>Rutan D2:</strong> D2 har f(n) = 5, det lägsta.</li></ul></div>",
-        "ledtrad": "<p>Alla grannar har g(n) = 1. Jämför h(n).</p>",
+        "ledtrad": "<p>Grannarna till D1 är C1 och D2. Vilken av dem ligger närmast stationen?</p>",
         "alternativ": [
           {
             "txt": "Rutan C1",

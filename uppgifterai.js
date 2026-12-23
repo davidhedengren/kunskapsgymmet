@@ -23690,6 +23690,1598 @@ window.BANKAI = [
     ]
   },
   {
+    "id": "1.109",
+    "kap": 2,
+    "omr": "bfs",
+    "niva": "E",
+    "poang": "4/0/0",
+    "familj": "BFS i träd och grafer",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "B, C, G",
+      "Stationen C",
+      "S, A, B, C, G, D, E, F, M",
+      4
+    ],
+    "tolerans": [
+      null,
+      null,
+      null,
+      0
+    ],
+    "t": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 510 262\" role=\"img\" aria-label=\"Tunnelbanenät med S, A, B, C, D, E, F, G och målet M. Kanter: S–A, A–B, A–C, A–G, B–D, C–E, D–E, E–F, F–G, E–M.\" style=\"width:100%;max-width:510px;height:auto\"><title>Tunnelbanenät med S, A, B, C, D, E, F, G och målet M. Kanter: S–A, A–B, A–C, A–G, B–D, C–E, D–E, E–F, F–G, E–M.</title><line x1=\"40\" y1=\"116\" x2=\"130\" y2=\"116\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"130\" y1=\"116\" x2=\"200\" y2=\"26\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"130\" y1=\"116\" x2=\"260\" y2=\"116\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"130\" y1=\"116\" x2=\"200\" y2=\"206\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"200\" y1=\"26\" x2=\"320\" y2=\"26\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"260\" y1=\"116\" x2=\"390\" y2=\"116\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"320\" y1=\"26\" x2=\"390\" y2=\"116\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"390\" y1=\"116\" x2=\"320\" y2=\"206\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"320\" y1=\"206\" x2=\"200\" y2=\"206\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"390\" y1=\"116\" x2=\"480\" y2=\"116\" stroke=\"#64748b\" stroke-width=\"2\"/><circle cx=\"40\" cy=\"116\" r=\"18\" fill=\"#22a05a\" stroke=\"#14532d\" stroke-width=\"2\"/><text x=\"40\" y=\"122\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">S</text><circle cx=\"130\" cy=\"116\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"130\" y=\"122\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">A</text><circle cx=\"200\" cy=\"26\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"200\" y=\"32\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">B</text><circle cx=\"260\" cy=\"116\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"260\" y=\"122\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">C</text><circle cx=\"320\" cy=\"26\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"320\" y=\"32\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">D</text><circle cx=\"390\" cy=\"116\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"390\" y=\"122\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">E</text><circle cx=\"320\" cy=\"206\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"320\" y=\"212\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">F</text><circle cx=\"200\" cy=\"206\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"200\" y=\"212\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">G</text><circle cx=\"480\" cy=\"116\" r=\"18\" fill=\"#d94343\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><text x=\"480\" y=\"122\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">M</text><rect x=\"20\" y=\"238\" width=\"14\" height=\"14\" fill=\"#22a05a\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"41\" y=\"250\" font-size=\"14\" fill=\"#111827\">Start</text><rect x=\"110\" y=\"238\" width=\"14\" height=\"14\" fill=\"#d94343\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"131\" y=\"250\" font-size=\"14\" fill=\"#111827\">Mål</text></svg><p>Kartan visar ett tunnelbanenät. En reseapp söker en resa från S till M med så få delsträckor mellan intilliggande stationer som möjligt. Den använder BFS (grannar i bokstavsordning), och en station som redan har lagts in i kön läggs inte in igen.</p><p>a) Vilka stationer läggs in i kön när A tas ut?</p><p>b) När D tas ut ligger E redan i kön. Vilken station lade in E?</p><p>c) I vilken ordning tas stationerna ut ur kön, fram till och med M?</p><p>d) Hur många delsträckor har resan som BFS hittar?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A:s grannar är B, C, G och S</p><p>S har redan tagits ut. B, C och G är nya och läggs in i bokstavsordning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stationerna B, C och G.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kön efter A</p><p>Kön är B, C, G. B tas ut och lägger in D, så kön blir C, G, D.</p></li><li><p class=\"facit-rubrik\">C tas ut före D</p><p>C:s grannar är A och E. A har redan tagits ut, så C lägger in E.</p></li><li><p class=\"facit-rubrik\">När D tas ut</p><p>D:s grannar B och E finns redan i sökningen, så D lägger inte in något.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stationen C.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">S och A</p><p>S lägger in A. A lägger in B, C och G.</p></li><li><p class=\"facit-rubrik\">B, C och G</p><p>B lägger in D, C lägger in E och G lägger in F. Kön är nu D, E, F.</p></li><li><p class=\"facit-rubrik\">D, E och F</p><p>D har inga nya grannar. E lägger in M. F:s grannar E och G har redan varit i kön.</p></li><li><p class=\"facit-rubrik\">Sist M</p><p>M tas ut och sökningen stoppar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> S, A, B, C, G, D, E, F, M.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Följ vem som lade in vem, bakåt från M</p><p>M lades in av E, E av C, C av A och A av S. Resan är S → A → C → E → M.</p></li><li><p class=\"facit-rubrik\">Räkna delsträckorna</p><p>5 stationer ger 4 delsträckor.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4.</p></div></div></div></div>",
+    "ledtrad": "<p>Linjen genom C är en genväg. Håll reda på vilka stationer som redan har lagts in i kön.</p>",
+    "spelIntro": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 510 262\" role=\"img\" aria-label=\"Tunnelbanenät med S, A, B, C, D, E, F, G och målet M. Kanter: S–A, A–B, A–C, A–G, B–D, C–E, D–E, E–F, F–G, E–M.\" style=\"width:100%;max-width:510px;height:auto\"><title>Tunnelbanenät med S, A, B, C, D, E, F, G och målet M. Kanter: S–A, A–B, A–C, A–G, B–D, C–E, D–E, E–F, F–G, E–M.</title><line x1=\"40\" y1=\"116\" x2=\"130\" y2=\"116\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"130\" y1=\"116\" x2=\"200\" y2=\"26\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"130\" y1=\"116\" x2=\"260\" y2=\"116\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"130\" y1=\"116\" x2=\"200\" y2=\"206\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"200\" y1=\"26\" x2=\"320\" y2=\"26\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"260\" y1=\"116\" x2=\"390\" y2=\"116\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"320\" y1=\"26\" x2=\"390\" y2=\"116\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"390\" y1=\"116\" x2=\"320\" y2=\"206\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"320\" y1=\"206\" x2=\"200\" y2=\"206\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"390\" y1=\"116\" x2=\"480\" y2=\"116\" stroke=\"#64748b\" stroke-width=\"2\"/><circle cx=\"40\" cy=\"116\" r=\"18\" fill=\"#22a05a\" stroke=\"#14532d\" stroke-width=\"2\"/><text x=\"40\" y=\"122\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">S</text><circle cx=\"130\" cy=\"116\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"130\" y=\"122\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">A</text><circle cx=\"200\" cy=\"26\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"200\" y=\"32\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">B</text><circle cx=\"260\" cy=\"116\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"260\" y=\"122\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">C</text><circle cx=\"320\" cy=\"26\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"320\" y=\"32\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">D</text><circle cx=\"390\" cy=\"116\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"390\" y=\"122\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">E</text><circle cx=\"320\" cy=\"206\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"320\" y=\"212\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">F</text><circle cx=\"200\" cy=\"206\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"200\" y=\"212\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">G</text><circle cx=\"480\" cy=\"116\" r=\"18\" fill=\"#d94343\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><text x=\"480\" y=\"122\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">M</text><rect x=\"20\" y=\"238\" width=\"14\" height=\"14\" fill=\"#22a05a\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"41\" y=\"250\" font-size=\"14\" fill=\"#111827\">Start</text><rect x=\"110\" y=\"238\" width=\"14\" height=\"14\" fill=\"#d94343\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"131\" y=\"250\" font-size=\"14\" fill=\"#111827\">Mål</text></svg><p>Kartan visar ett tunnelbanenät. En reseapp söker en resa från S till M med så få delsträckor mellan intilliggande stationer som möjligt. Den använder BFS (grannar i bokstavsordning), och en station som redan har lagts in i kön läggs inte in igen.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Vilka stationer läggs in i kön när A tas ut?</p>",
+        "ledtrad": "<p>Vilka stationer ligger bredvid A, och vilken av dem har redan varit i kön?</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "kort_text",
+        "rättSvar": "B, C, G",
+        "tolerans": null,
+        "svarFormat": "namnmangd",
+        "svarEnhet": null,
+        "kgInstruktion": "Skriv bokstäverna, åtskilda med kommatecken.",
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A:s grannar är B, C, G och S</p><p>S har redan tagits ut. B, C och G är nya och läggs in i bokstavsordning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stationerna B, C och G.</p></div>"
+      },
+      {
+        "fraga": "<p>När D tas ut ligger E redan i kön. Vilken station lade in E?</p>",
+        "ledtrad": "<p>Skriv upp kön efter varje uttag. Vilken av E:s grannar tas ut först?</p>",
+        "alternativ": [
+          {
+            "txt": "Stationen C",
+            "ratt": true,
+            "kommentar": "C togs ut före D och lade in E, som var ny då."
+          },
+          {
+            "txt": "Stationen D",
+            "ratt": false,
+            "kommentar": "E fanns redan i kön när D togs ut, så D lägger inte in E en gång till."
+          },
+          {
+            "txt": "Stationen F",
+            "ratt": false,
+            "kommentar": "F tas ut först efter E, så F kan inte ha lagt in E."
+          },
+          {
+            "txt": "Stationen A",
+            "ratt": false,
+            "kommentar": "A ligger inte bredvid E. A lade in B, C och G."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Stationen C",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kön efter A</p><p>Kön är B, C, G. B tas ut och lägger in D, så kön blir C, G, D.</p></li><li><p class=\"facit-rubrik\">C tas ut före D</p><p>C:s grannar är A och E. A har redan tagits ut, så C lägger in E.</p></li><li><p class=\"facit-rubrik\">När D tas ut</p><p>D:s grannar B och E finns redan i sökningen, så D lägger inte in något.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stationen C.</p><ul><li><strong>Stationen C:</strong> C togs ut före D och lade in E, som var ny då.</li><li><strong>Stationen D:</strong> E fanns redan i kön när D togs ut, så D lägger inte in E en gång till.</li><li><strong>Stationen F:</strong> F tas ut först efter E, så F kan inte ha lagt in E.</li><li><strong>Stationen A:</strong> A ligger inte bredvid E. A lade in B, C och G.</li></ul></div>"
+      },
+      {
+        "fraga": "<p>I vilken ordning tas stationerna ut ur kön, fram till och med M?</p>",
+        "ledtrad": "<p>Ringen gör att flera stationer kan nås från två håll. Lägg bara in en station första gången den hittas.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "kort_text",
+        "rättSvar": "S, A, B, C, G, D, E, F, M",
+        "tolerans": null,
+        "svarFormat": "namnordning",
+        "svarEnhet": null,
+        "kgInstruktion": "Skriv bokstäverna i ordning, åtskilda med kommatecken.",
+        "etikett": "c",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">S och A</p><p>S lägger in A. A lägger in B, C och G.</p></li><li><p class=\"facit-rubrik\">B, C och G</p><p>B lägger in D, C lägger in E och G lägger in F. Kön är nu D, E, F.</p></li><li><p class=\"facit-rubrik\">D, E och F</p><p>D har inga nya grannar. E lägger in M. F:s grannar E och G har redan varit i kön.</p></li><li><p class=\"facit-rubrik\">Sist M</p><p>M tas ut och sökningen stoppar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> S, A, B, C, G, D, E, F, M.</p></div>"
+      },
+      {
+        "fraga": "<p>Hur många delsträckor har resan som BFS hittar?</p>",
+        "ledtrad": "<p>Vilken station lade in M i kön, och vilken lade in den stationen?</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "numeriskt",
+        "rättSvar": 4,
+        "tolerans": 0,
+        "svarFormat": "numeriskt",
+        "svarEnhet": null,
+        "etikett": "d",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Följ vem som lade in vem, bakåt från M</p><p>M lades in av E, E av C, C av A och A av S. Resan är S → A → C → E → M.</p></li><li><p class=\"facit-rubrik\">Räkna delsträckorna</p><p>5 stationer ger 4 delsträckor.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4.</p></div>"
+      }
+    ],
+    "svarFormat": [
+      "namnmangd",
+      null,
+      "namnordning",
+      "numeriskt"
+    ],
+    "svarEnhet": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ]
+  },
+  {
+    "id": "1.110",
+    "kap": 2,
+    "omr": "bfs",
+    "niva": "E",
+    "poang": "3/0/0",
+    "familj": "BFS i träd och grafer",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "D, E, F",
+      "Huset B",
+      3
+    ],
+    "tolerans": [
+      null,
+      null,
+      0
+    ],
+    "t": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 262\" role=\"img\" aria-label=\"Hus i en by med S, A, B, C, D, E, F och målet M. Kanter: S–A, S–B, S–C, A–B, A–D, B–E, C–E, C–F, D–M, E–M, F–M.\" style=\"width:100%;max-width:430px;height:auto\"><title>Hus i en by med S, A, B, C, D, E, F och målet M. Kanter: S–A, S–B, S–C, A–B, A–D, B–E, C–E, C–F, D–M, E–M, F–M.</title><line x1=\"50\" y1=\"116\" x2=\"160\" y2=\"26\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"50\" y1=\"116\" x2=\"160\" y2=\"116\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"50\" y1=\"116\" x2=\"160\" y2=\"206\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"160\" y1=\"26\" x2=\"160\" y2=\"116\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"160\" y1=\"26\" x2=\"280\" y2=\"26\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"160\" y1=\"116\" x2=\"280\" y2=\"116\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"160\" y1=\"206\" x2=\"280\" y2=\"116\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"160\" y1=\"206\" x2=\"280\" y2=\"206\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"280\" y1=\"26\" x2=\"400\" y2=\"116\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"280\" y1=\"116\" x2=\"400\" y2=\"116\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"280\" y1=\"206\" x2=\"400\" y2=\"116\" stroke=\"#64748b\" stroke-width=\"2\"/><circle cx=\"50\" cy=\"116\" r=\"18\" fill=\"#22a05a\" stroke=\"#14532d\" stroke-width=\"2\"/><text x=\"50\" y=\"122\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">S</text><circle cx=\"160\" cy=\"26\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"160\" y=\"32\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">A</text><circle cx=\"160\" cy=\"116\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"160\" y=\"122\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">B</text><circle cx=\"160\" cy=\"206\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"160\" y=\"212\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">C</text><circle cx=\"280\" cy=\"26\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"280\" y=\"32\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">D</text><circle cx=\"280\" cy=\"116\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"280\" y=\"122\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">E</text><circle cx=\"280\" cy=\"206\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"280\" y=\"212\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">F</text><circle cx=\"400\" cy=\"116\" r=\"18\" fill=\"#d94343\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><text x=\"400\" y=\"122\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">M</text><rect x=\"20\" y=\"238\" width=\"14\" height=\"14\" fill=\"#22a05a\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"41\" y=\"250\" font-size=\"14\" fill=\"#111827\">Start</text><rect x=\"110\" y=\"238\" width=\"14\" height=\"14\" fill=\"#d94343\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"131\" y=\"250\" font-size=\"14\" fill=\"#111827\">Mål</text></svg><p>Grafen visar vilka hus i en by som ligger granne med varandra. Familjen i S hör ett rykte på måndagen. Varje dag berättar alla som har hört ryktet för sina grannar. Spridningen följs med BFS (grannar i bokstavsordning), och ett hus som redan har lagts in i kön läggs inte in igen.</p><p>a) Vilka hus får höra ryktet på onsdagen?</p><p>b) Huset E ligger granne med både B och C. Vilket hus lägger in E i kön?</p><p>c) Hur många dagar efter måndagen får familjen i M höra ryktet?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tisdag</p><p>S:s grannar A, B och C hör ryktet.</p></li><li><p class=\"facit-rubrik\">Onsdag</p><p>A berättar för D, B för E och C för F. A och B är grannar, men båda har redan hört ryktet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Husen D, E och F.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kön efter S</p><p>S lägger in A, B och C i bokstavsordning.</p></li><li><p class=\"facit-rubrik\">B före C</p><p>B tas ut före C och lägger in E. När C tas ut ligger E redan i kön.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Huset B.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Följ ryktet bakåt från M</p><p>M lades in av D, D av A och A av S.</p></li><li><p class=\"facit-rubrik\">Räkna stegen</p><p>Vägen S → A → D → M har 3 steg. Varje steg tar en dag, så M hör ryktet på torsdagen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3.</p></div></div></div></div>",
+    "ledtrad": "<p>BFS undersöker husen lager för lager: först grannarna till S, sedan deras grannar.</p>",
+    "spelIntro": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 262\" role=\"img\" aria-label=\"Hus i en by med S, A, B, C, D, E, F och målet M. Kanter: S–A, S–B, S–C, A–B, A–D, B–E, C–E, C–F, D–M, E–M, F–M.\" style=\"width:100%;max-width:430px;height:auto\"><title>Hus i en by med S, A, B, C, D, E, F och målet M. Kanter: S–A, S–B, S–C, A–B, A–D, B–E, C–E, C–F, D–M, E–M, F–M.</title><line x1=\"50\" y1=\"116\" x2=\"160\" y2=\"26\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"50\" y1=\"116\" x2=\"160\" y2=\"116\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"50\" y1=\"116\" x2=\"160\" y2=\"206\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"160\" y1=\"26\" x2=\"160\" y2=\"116\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"160\" y1=\"26\" x2=\"280\" y2=\"26\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"160\" y1=\"116\" x2=\"280\" y2=\"116\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"160\" y1=\"206\" x2=\"280\" y2=\"116\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"160\" y1=\"206\" x2=\"280\" y2=\"206\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"280\" y1=\"26\" x2=\"400\" y2=\"116\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"280\" y1=\"116\" x2=\"400\" y2=\"116\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"280\" y1=\"206\" x2=\"400\" y2=\"116\" stroke=\"#64748b\" stroke-width=\"2\"/><circle cx=\"50\" cy=\"116\" r=\"18\" fill=\"#22a05a\" stroke=\"#14532d\" stroke-width=\"2\"/><text x=\"50\" y=\"122\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">S</text><circle cx=\"160\" cy=\"26\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"160\" y=\"32\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">A</text><circle cx=\"160\" cy=\"116\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"160\" y=\"122\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">B</text><circle cx=\"160\" cy=\"206\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"160\" y=\"212\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">C</text><circle cx=\"280\" cy=\"26\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"280\" y=\"32\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">D</text><circle cx=\"280\" cy=\"116\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"280\" y=\"122\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">E</text><circle cx=\"280\" cy=\"206\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"280\" y=\"212\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">F</text><circle cx=\"400\" cy=\"116\" r=\"18\" fill=\"#d94343\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><text x=\"400\" y=\"122\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">M</text><rect x=\"20\" y=\"238\" width=\"14\" height=\"14\" fill=\"#22a05a\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"41\" y=\"250\" font-size=\"14\" fill=\"#111827\">Start</text><rect x=\"110\" y=\"238\" width=\"14\" height=\"14\" fill=\"#d94343\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"131\" y=\"250\" font-size=\"14\" fill=\"#111827\">Mål</text></svg><p>Grafen visar vilka hus i en by som ligger granne med varandra. Familjen i S hör ett rykte på måndagen. Varje dag berättar alla som har hört ryktet för sina grannar. Spridningen följs med BFS (grannar i bokstavsordning), och ett hus som redan har lagts in i kön läggs inte in igen.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Vilka hus får höra ryktet på onsdagen?</p>",
+        "ledtrad": "<p>Vilka hus ligger två steg från S men inte ett steg?</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "kort_text",
+        "rättSvar": "D, E, F",
+        "tolerans": null,
+        "svarFormat": "namnmangd",
+        "svarEnhet": null,
+        "kgInstruktion": "Skriv bokstäverna, åtskilda med kommatecken.",
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tisdag</p><p>S:s grannar A, B och C hör ryktet.</p></li><li><p class=\"facit-rubrik\">Onsdag</p><p>A berättar för D, B för E och C för F. A och B är grannar, men båda har redan hört ryktet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Husen D, E och F.</p></div>"
+      },
+      {
+        "fraga": "<p>Huset E ligger granne med både B och C. Vilket hus lägger in E i kön?</p>",
+        "ledtrad": "<p>Vilket av husen B och C tas ut först ur kön?</p>",
+        "alternativ": [
+          {
+            "txt": "Huset B",
+            "ratt": true,
+            "kommentar": "B tas ut före C och lägger in E, som då är ny."
+          },
+          {
+            "txt": "Huset C",
+            "ratt": false,
+            "kommentar": "C tas ut efter B. Då finns E redan i kön."
+          },
+          {
+            "txt": "Både B och C",
+            "ratt": false,
+            "kommentar": "Ett hus läggs in i kön bara en gång. B hinner först."
+          },
+          {
+            "txt": "Huset S",
+            "ratt": false,
+            "kommentar": "S ligger inte granne med E."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Huset B",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kön efter S</p><p>S lägger in A, B och C i bokstavsordning.</p></li><li><p class=\"facit-rubrik\">B före C</p><p>B tas ut före C och lägger in E. När C tas ut ligger E redan i kön.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Huset B.</p><ul><li><strong>Huset B:</strong> B tas ut före C och lägger in E, som då är ny.</li><li><strong>Huset C:</strong> C tas ut efter B. Då finns E redan i kön.</li><li><strong>Både B och C:</strong> Ett hus läggs in i kön bara en gång. B hinner först.</li><li><strong>Huset S:</strong> S ligger inte granne med E.</li></ul></div>"
+      },
+      {
+        "fraga": "<p>Hur många dagar efter måndagen får familjen i M höra ryktet?</p>",
+        "ledtrad": "<p>Hur många grannsteg från S ligger M?</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "numeriskt",
+        "rättSvar": 3,
+        "tolerans": 0,
+        "svarFormat": "numeriskt",
+        "svarEnhet": null,
+        "etikett": "c",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Följ ryktet bakåt från M</p><p>M lades in av D, D av A och A av S.</p></li><li><p class=\"facit-rubrik\">Räkna stegen</p><p>Vägen S → A → D → M har 3 steg. Varje steg tar en dag, så M hör ryktet på torsdagen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3.</p></div>"
+      }
+    ],
+    "svarFormat": [
+      "namnmangd",
+      null,
+      "numeriskt"
+    ],
+    "svarEnhet": [
+      null,
+      null,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "1.111",
+    "kap": 2,
+    "omr": "bfs",
+    "niva": "C",
+    "poang": "2/1/0",
+    "familj": "BFS i träd och grafer",
+    "formaga": [
+      "procedur",
+      "resonemang"
+    ],
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "S, A, B, C, D, E, M",
+      "S, A, C, M",
+      4
+    ],
+    "tolerans": [
+      null,
+      null,
+      0
+    ],
+    "t": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 282\" role=\"img\" aria-label=\"Flyglinjer med S, A, B, C, D, E och målet M. Kanter: S–A, S–B, A–C, A–D, B–C, B–E, C–M, D–M, E–M.\" style=\"width:100%;max-width:500px;height:auto\"><title>Flyglinjer med S, A, B, C, D, E och målet M. Kanter: S–A, S–B, A–C, A–D, B–C, B–E, C–M, D–M, E–M.</title><line x1=\"50\" y1=\"136\" x2=\"150\" y2=\"46\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"50\" y1=\"136\" x2=\"150\" y2=\"226\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"150\" y1=\"46\" x2=\"270\" y2=\"136\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"150\" y1=\"46\" x2=\"270\" y2=\"26\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"150\" y1=\"226\" x2=\"270\" y2=\"136\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"150\" y1=\"226\" x2=\"380\" y2=\"226\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"270\" y1=\"136\" x2=\"470\" y2=\"106\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"270\" y1=\"26\" x2=\"470\" y2=\"106\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"380\" y1=\"226\" x2=\"470\" y2=\"106\" stroke=\"#64748b\" stroke-width=\"2\"/><circle cx=\"50\" cy=\"136\" r=\"18\" fill=\"#22a05a\" stroke=\"#14532d\" stroke-width=\"2\"/><text x=\"50\" y=\"142\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">S</text><circle cx=\"150\" cy=\"46\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"150\" y=\"52\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">A</text><circle cx=\"150\" cy=\"226\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"150\" y=\"232\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">B</text><circle cx=\"270\" cy=\"136\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"270\" y=\"142\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">C</text><circle cx=\"270\" cy=\"26\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"270\" y=\"32\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">D</text><circle cx=\"380\" cy=\"226\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"380\" y=\"232\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">E</text><circle cx=\"470\" cy=\"106\" r=\"18\" fill=\"#d94343\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><text x=\"470\" y=\"112\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">M</text><rect x=\"20\" y=\"258\" width=\"14\" height=\"14\" fill=\"#22a05a\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"41\" y=\"270\" font-size=\"14\" fill=\"#111827\">Start</text><rect x=\"110\" y=\"258\" width=\"14\" height=\"14\" fill=\"#d94343\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"131\" y=\"270\" font-size=\"14\" fill=\"#111827\">Mål</text></svg><p>Kartan visar flyglinjer mellan flygplatser. En resebyrå söker en resa från S till M med så få flygningar som möjligt. Den använder BFS (grannar i bokstavsordning), och en flygplats som redan har lagts in i kön läggs inte in igen.</p><p>a) I vilken ordning tas flygplatserna ut ur kön, fram till och med M?</p><p>b) Vilken resa hittar BFS?</p><p>c) Hur många olika resor från S till M har exakt tre flygningar?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">S lägger in A och B</p><p>A och B är S:s grannar i bokstavsordning.</p></li><li><p class=\"facit-rubrik\">A och B</p><p>A lägger in C och D. B lägger bara in E, eftersom C redan finns i kön.</p></li><li><p class=\"facit-rubrik\">C, D och E</p><p>C lägger in M. D och E har inga nya grannar, för M finns redan i kön.</p></li><li><p class=\"facit-rubrik\">Sist M</p><p>M tas ut och sökningen stoppar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> S, A, B, C, D, E, M.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Följ vem som lade in vem, bakåt från M</p><p>M lades in av C, C av A och A av S.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> S, A, C, M.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Resor via A</p><p>S → A → C → M och S → A → D → M.</p></li><li><p class=\"facit-rubrik\">Resor via B</p><p>S → B → C → M och S → B → E → M.</p></li><li><p class=\"facit-rubrik\">BFS hittar en av dem</p><p>Alla fyra är lika korta. BFS hittar den som går genom flygplatserna som kommer först i bokstavsordning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4.</p></div></div></div></div>",
+    "ledtrad": "<p>BFS undersöker alla flygplatser en flygning bort innan den går vidare till två flygningar bort.</p>",
+    "spelIntro": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 282\" role=\"img\" aria-label=\"Flyglinjer med S, A, B, C, D, E och målet M. Kanter: S–A, S–B, A–C, A–D, B–C, B–E, C–M, D–M, E–M.\" style=\"width:100%;max-width:500px;height:auto\"><title>Flyglinjer med S, A, B, C, D, E och målet M. Kanter: S–A, S–B, A–C, A–D, B–C, B–E, C–M, D–M, E–M.</title><line x1=\"50\" y1=\"136\" x2=\"150\" y2=\"46\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"50\" y1=\"136\" x2=\"150\" y2=\"226\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"150\" y1=\"46\" x2=\"270\" y2=\"136\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"150\" y1=\"46\" x2=\"270\" y2=\"26\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"150\" y1=\"226\" x2=\"270\" y2=\"136\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"150\" y1=\"226\" x2=\"380\" y2=\"226\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"270\" y1=\"136\" x2=\"470\" y2=\"106\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"270\" y1=\"26\" x2=\"470\" y2=\"106\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"380\" y1=\"226\" x2=\"470\" y2=\"106\" stroke=\"#64748b\" stroke-width=\"2\"/><circle cx=\"50\" cy=\"136\" r=\"18\" fill=\"#22a05a\" stroke=\"#14532d\" stroke-width=\"2\"/><text x=\"50\" y=\"142\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">S</text><circle cx=\"150\" cy=\"46\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"150\" y=\"52\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">A</text><circle cx=\"150\" cy=\"226\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"150\" y=\"232\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">B</text><circle cx=\"270\" cy=\"136\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"270\" y=\"142\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">C</text><circle cx=\"270\" cy=\"26\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"270\" y=\"32\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">D</text><circle cx=\"380\" cy=\"226\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"380\" y=\"232\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">E</text><circle cx=\"470\" cy=\"106\" r=\"18\" fill=\"#d94343\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><text x=\"470\" y=\"112\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">M</text><rect x=\"20\" y=\"258\" width=\"14\" height=\"14\" fill=\"#22a05a\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"41\" y=\"270\" font-size=\"14\" fill=\"#111827\">Start</text><rect x=\"110\" y=\"258\" width=\"14\" height=\"14\" fill=\"#d94343\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"131\" y=\"270\" font-size=\"14\" fill=\"#111827\">Mål</text></svg><p>Kartan visar flyglinjer mellan flygplatser. En resebyrå söker en resa från S till M med så få flygningar som möjligt. Den använder BFS (grannar i bokstavsordning), och en flygplats som redan har lagts in i kön läggs inte in igen.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>I vilken ordning tas flygplatserna ut ur kön, fram till och med M?</p>",
+        "ledtrad": "<p>C kan nås både från A och från B. Vem hinner lägga in C först?</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "kort_text",
+        "rättSvar": "S, A, B, C, D, E, M",
+        "tolerans": null,
+        "svarFormat": "namnordning",
+        "svarEnhet": null,
+        "kgInstruktion": "Skriv bokstäverna i ordning, åtskilda med kommatecken.",
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">S lägger in A och B</p><p>A och B är S:s grannar i bokstavsordning.</p></li><li><p class=\"facit-rubrik\">A och B</p><p>A lägger in C och D. B lägger bara in E, eftersom C redan finns i kön.</p></li><li><p class=\"facit-rubrik\">C, D och E</p><p>C lägger in M. D och E har inga nya grannar, för M finns redan i kön.</p></li><li><p class=\"facit-rubrik\">Sist M</p><p>M tas ut och sökningen stoppar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> S, A, B, C, D, E, M.</p></div>"
+      },
+      {
+        "fraga": "<p>Vilken resa hittar BFS?</p>",
+        "ledtrad": "<p>Vilken flygplats lade in M i kön?</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "kort_text",
+        "rättSvar": "S, A, C, M",
+        "tolerans": null,
+        "svarFormat": "namnordning",
+        "svarEnhet": null,
+        "kgInstruktion": "Skriv flygplatserna i ordning från S till M, åtskilda med kommatecken.",
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Följ vem som lade in vem, bakåt från M</p><p>M lades in av C, C av A och A av S.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> S, A, C, M.</p></div>"
+      },
+      {
+        "fraga": "<p>Hur många olika resor från S till M har exakt tre flygningar?</p>",
+        "ledtrad": "<p>Börja med S:s grannar A och B. Vilka vägar går vidare till M med två flygningar till?</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 3,
+        "arbetsinsats": 1,
+        "niva": "C",
+        "poang": "0/1/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "numeriskt",
+        "rättSvar": 4,
+        "tolerans": 0,
+        "svarFormat": "numeriskt",
+        "svarEnhet": null,
+        "etikett": "c",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Resor via A</p><p>S → A → C → M och S → A → D → M.</p></li><li><p class=\"facit-rubrik\">Resor via B</p><p>S → B → C → M och S → B → E → M.</p></li><li><p class=\"facit-rubrik\">BFS hittar en av dem</p><p>Alla fyra är lika korta. BFS hittar den som går genom flygplatserna som kommer först i bokstavsordning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4.</p></div>"
+      }
+    ],
+    "svarFormat": [
+      "namnordning",
+      "namnordning",
+      "numeriskt"
+    ],
+    "svarEnhet": [
+      null,
+      null,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "1.112",
+    "kap": 2,
+    "omr": "bfs",
+    "niva": "C",
+    "poang": "2/1/0",
+    "familj": "BFS i träd och grafer",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "Rummet B",
+      "C:s grannar S och D har redan lagts in i kön",
+      4
+    ],
+    "tolerans": [
+      null,
+      null,
+      0
+    ],
+    "t": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 212\" role=\"img\" aria-label=\"Rum i ett museum med S, A, B, C, D, E och målet M. Kanter: S–A, S–C, A–B, A–D, B–E, C–D, D–E, E–M.\" style=\"width:100%;max-width:440px;height:auto\"><title>Rum i ett museum med S, A, B, C, D, E och målet M. Kanter: S–A, S–C, A–B, A–D, B–E, C–D, D–E, E–M.</title><line x1=\"50\" y1=\"26\" x2=\"170\" y2=\"26\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"50\" y1=\"26\" x2=\"50\" y2=\"156\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"170\" y1=\"26\" x2=\"290\" y2=\"26\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"170\" y1=\"26\" x2=\"170\" y2=\"156\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"290\" y1=\"26\" x2=\"290\" y2=\"156\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"50\" y1=\"156\" x2=\"170\" y2=\"156\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"170\" y1=\"156\" x2=\"290\" y2=\"156\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"290\" y1=\"156\" x2=\"410\" y2=\"156\" stroke=\"#64748b\" stroke-width=\"2\"/><circle cx=\"50\" cy=\"26\" r=\"18\" fill=\"#22a05a\" stroke=\"#14532d\" stroke-width=\"2\"/><text x=\"50\" y=\"32\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">S</text><circle cx=\"170\" cy=\"26\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"170\" y=\"32\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">A</text><circle cx=\"290\" cy=\"26\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"290\" y=\"32\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">B</text><circle cx=\"50\" cy=\"156\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"50\" y=\"162\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">C</text><circle cx=\"170\" cy=\"156\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"170\" y=\"162\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">D</text><circle cx=\"290\" cy=\"156\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"290\" y=\"162\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">E</text><circle cx=\"410\" cy=\"156\" r=\"18\" fill=\"#d94343\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><text x=\"410\" y=\"162\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">M</text><rect x=\"20\" y=\"188\" width=\"14\" height=\"14\" fill=\"#22a05a\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"41\" y=\"200\" font-size=\"14\" fill=\"#111827\">Start</text><rect x=\"110\" y=\"188\" width=\"14\" height=\"14\" fill=\"#d94343\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"131\" y=\"200\" font-size=\"14\" fill=\"#111827\">Mål</text></svg><p>Bilden visar rummen i ett museum. Rummen är noder och dörrarna kanter. En guiderobot ska ta sig från entrén S till kaféet M genom så få dörrar som möjligt. Den söker med BFS (grannar i bokstavsordning), och ett rum som redan har lagts in i kön läggs inte in igen.</p><p>a) Vilket rum tas ut ur kön direkt efter C?</p><p>b) Varför lägger C inte in något rum i kön?</p><p>c) Hur många dörrar går roboten igenom på vägen som BFS hittar?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kön efter S och A</p><p>S lägger in A och C. A lägger in B och D. Kön är C, B, D.</p></li><li><p class=\"facit-rubrik\">C tas ut</p><p>Därefter står B först i kön.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Rummet B.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">C:s grannar</p><p>C har dörrar till S och D.</p></li><li><p class=\"facit-rubrik\">Båda finns redan</p><p>S var det första rummet, och D lades in av A innan C togs ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> C:s grannar S och D har redan lagts in i kön.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bakåt från M</p><p>M lades in av E, E av B, B av A och A av S. Vägen är S → A → B → E → M.</p></li><li><p class=\"facit-rubrik\">Räkna dörrarna</p><p>5 rum ger 4 dörrar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4.</p></div></div></div></div>",
+    "ledtrad": "<p>Två vägar leder runt till E. BFS tar ut rummen i den ordning de lades in i kön.</p>",
+    "spelIntro": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 212\" role=\"img\" aria-label=\"Rum i ett museum med S, A, B, C, D, E och målet M. Kanter: S–A, S–C, A–B, A–D, B–E, C–D, D–E, E–M.\" style=\"width:100%;max-width:440px;height:auto\"><title>Rum i ett museum med S, A, B, C, D, E och målet M. Kanter: S–A, S–C, A–B, A–D, B–E, C–D, D–E, E–M.</title><line x1=\"50\" y1=\"26\" x2=\"170\" y2=\"26\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"50\" y1=\"26\" x2=\"50\" y2=\"156\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"170\" y1=\"26\" x2=\"290\" y2=\"26\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"170\" y1=\"26\" x2=\"170\" y2=\"156\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"290\" y1=\"26\" x2=\"290\" y2=\"156\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"50\" y1=\"156\" x2=\"170\" y2=\"156\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"170\" y1=\"156\" x2=\"290\" y2=\"156\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"290\" y1=\"156\" x2=\"410\" y2=\"156\" stroke=\"#64748b\" stroke-width=\"2\"/><circle cx=\"50\" cy=\"26\" r=\"18\" fill=\"#22a05a\" stroke=\"#14532d\" stroke-width=\"2\"/><text x=\"50\" y=\"32\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">S</text><circle cx=\"170\" cy=\"26\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"170\" y=\"32\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">A</text><circle cx=\"290\" cy=\"26\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"290\" y=\"32\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">B</text><circle cx=\"50\" cy=\"156\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"50\" y=\"162\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">C</text><circle cx=\"170\" cy=\"156\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"170\" y=\"162\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">D</text><circle cx=\"290\" cy=\"156\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"290\" y=\"162\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">E</text><circle cx=\"410\" cy=\"156\" r=\"18\" fill=\"#d94343\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><text x=\"410\" y=\"162\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">M</text><rect x=\"20\" y=\"188\" width=\"14\" height=\"14\" fill=\"#22a05a\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"41\" y=\"200\" font-size=\"14\" fill=\"#111827\">Start</text><rect x=\"110\" y=\"188\" width=\"14\" height=\"14\" fill=\"#d94343\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"131\" y=\"200\" font-size=\"14\" fill=\"#111827\">Mål</text></svg><p>Bilden visar rummen i ett museum. Rummen är noder och dörrarna kanter. En guiderobot ska ta sig från entrén S till kaféet M genom så få dörrar som möjligt. Den söker med BFS (grannar i bokstavsordning), och ett rum som redan har lagts in i kön läggs inte in igen.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Vilket rum tas ut ur kön direkt efter C?</p>",
+        "ledtrad": "<p>Skriv upp kön efter varje uttag. Vad står först i kön när C har tagits ut?</p>",
+        "alternativ": [
+          {
+            "txt": "Rummet B",
+            "ratt": true,
+            "kommentar": "B lades in av A före D och står först i kön när C har tagits ut."
+          },
+          {
+            "txt": "Rummet D",
+            "ratt": false,
+            "kommentar": "D lades in efter B, så B tas ut först."
+          },
+          {
+            "txt": "Rummet E",
+            "ratt": false,
+            "kommentar": "E har ännu inte lagts in i kön. Det gör B när B tas ut."
+          },
+          {
+            "txt": "Rummet A",
+            "ratt": false,
+            "kommentar": "A har redan tagits ut, direkt efter S."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Rummet B",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kön efter S och A</p><p>S lägger in A och C. A lägger in B och D. Kön är C, B, D.</p></li><li><p class=\"facit-rubrik\">C tas ut</p><p>Därefter står B först i kön.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Rummet B.</p><ul><li><strong>Rummet B:</strong> B lades in av A före D och står först i kön när C har tagits ut.</li><li><strong>Rummet D:</strong> D lades in efter B, så B tas ut först.</li><li><strong>Rummet E:</strong> E har ännu inte lagts in i kön. Det gör B när B tas ut.</li><li><strong>Rummet A:</strong> A har redan tagits ut, direkt efter S.</li></ul></div>"
+      },
+      {
+        "fraga": "<p>Varför lägger C inte in något rum i kön?</p>",
+        "ledtrad": "<p>Vilka rum har dörr till C, och när lades de in i kön?</p>",
+        "alternativ": [
+          {
+            "txt": "C:s grannar S och D har redan lagts in i kön",
+            "ratt": true,
+            "kommentar": "S tas ut först och D läggs in av A. Därför är ingen av C:s grannar ny."
+          },
+          {
+            "txt": "C är en återvändsgränd",
+            "ratt": false,
+            "kommentar": "C har två dörrar, till S och till D. Rummet är ingen återvändsgränd."
+          },
+          {
+            "txt": "BFS lägger bara in grannar till rum på vägen till målet",
+            "ratt": false,
+            "kommentar": "BFS vet inte vilken väg som leder till målet. Den lägger in alla nya grannar."
+          },
+          {
+            "txt": "C ligger längre från kaféet än D",
+            "ratt": false,
+            "kommentar": "BFS bryr sig inte om avståndet till målet, bara om grannen redan har lagts in."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 3,
+        "arbetsinsats": 1,
+        "niva": "C",
+        "poang": "0/1/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "C:s grannar S och D har redan lagts in i kön",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">C:s grannar</p><p>C har dörrar till S och D.</p></li><li><p class=\"facit-rubrik\">Båda finns redan</p><p>S var det första rummet, och D lades in av A innan C togs ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> C:s grannar S och D har redan lagts in i kön.</p><ul><li><strong>C:s grannar S och D har redan lagts in i kön:</strong> S tas ut först och D läggs in av A. Därför är ingen av C:s grannar ny.</li><li><strong>C är en återvändsgränd:</strong> C har två dörrar, till S och till D. Rummet är ingen återvändsgränd.</li><li><strong>BFS lägger bara in grannar till rum på vägen till målet:</strong> BFS vet inte vilken väg som leder till målet. Den lägger in alla nya grannar.</li><li><strong>C ligger längre från kaféet än D:</strong> BFS bryr sig inte om avståndet till målet, bara om grannen redan har lagts in.</li></ul></div>"
+      },
+      {
+        "fraga": "<p>Hur många dörrar går roboten igenom på vägen som BFS hittar?</p>",
+        "ledtrad": "<p>Vilket rum lade in kaféet M i kön? Följ sedan kedjan bakåt till S.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "numeriskt",
+        "rättSvar": 4,
+        "tolerans": 0,
+        "svarFormat": "numeriskt",
+        "svarEnhet": null,
+        "etikett": "c",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bakåt från M</p><p>M lades in av E, E av B, B av A och A av S. Vägen är S → A → B → E → M.</p></li><li><p class=\"facit-rubrik\">Räkna dörrarna</p><p>5 rum ger 4 dörrar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4.</p></div>"
+      }
+    ],
+    "svarFormat": [
+      null,
+      null,
+      "numeriskt"
+    ],
+    "svarEnhet": [
+      null,
+      null,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "1.113",
+    "kap": 2,
+    "omr": "bfs",
+    "niva": "C",
+    "poang": "1/2/0",
+    "familj": "BFS i träd och grafer",
+    "formaga": [
+      "procedur",
+      "resonemang"
+    ],
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "B, C, S",
+      6,
+      "Ja, men samma noder läggs in och tas ut många gånger"
+    ],
+    "tolerans": [
+      null,
+      0,
+      null
+    ],
+    "t": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 242\" role=\"img\" aria-label=\"Graf med S, A, B, C och målet M. Kanter: S–A, S–B, A–B, A–C, B–C, C–M.\" style=\"width:100%;max-width:430px;height:auto\"><title>Graf med S, A, B, C och målet M. Kanter: S–A, S–B, A–B, A–C, B–C, C–M.</title><line x1=\"50\" y1=\"106\" x2=\"170\" y2=\"26\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"50\" y1=\"106\" x2=\"170\" y2=\"186\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"170\" y1=\"26\" x2=\"170\" y2=\"186\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"170\" y1=\"26\" x2=\"290\" y2=\"106\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"170\" y1=\"186\" x2=\"290\" y2=\"106\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"290\" y1=\"106\" x2=\"400\" y2=\"106\" stroke=\"#64748b\" stroke-width=\"2\"/><circle cx=\"50\" cy=\"106\" r=\"18\" fill=\"#22a05a\" stroke=\"#14532d\" stroke-width=\"2\"/><text x=\"50\" y=\"112\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">S</text><circle cx=\"170\" cy=\"26\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"170\" y=\"32\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">A</text><circle cx=\"170\" cy=\"186\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"170\" y=\"192\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">B</text><circle cx=\"290\" cy=\"106\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"290\" y=\"112\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">C</text><circle cx=\"400\" cy=\"106\" r=\"18\" fill=\"#d94343\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><text x=\"400\" y=\"112\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">M</text><rect x=\"20\" y=\"218\" width=\"14\" height=\"14\" fill=\"#22a05a\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"41\" y=\"230\" font-size=\"14\" fill=\"#111827\">Start</text><rect x=\"110\" y=\"218\" width=\"14\" height=\"14\" fill=\"#d94343\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"131\" y=\"230\" font-size=\"14\" fill=\"#111827\">Mål</text></svg><p>En elev har programmerat BFS (grannar i bokstavsordning) men glömt en kontroll. Programmet lägger in alla grannar i kön, även noder som redan har lagts in eller tagits ut.</p><p>a) Vilka noder läggs in i kön när A tas ut?</p><p>b) Hur många noder ligger i kön efter att S, A och B har tagits ut?</p><p>c) Hittar programmet ändå målet M? Motivera.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A:s grannar</p><p>A är granne med B, C och S. Utan kontrollen läggs alla tre in, även S som redan har tagits ut och B som redan ligger i kön.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Noderna B, C och S.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Efter S</p><p>Kön är A, B.</p></li><li><p class=\"facit-rubrik\">Efter A</p><p>A lägger in B, C och S. Kön är B, B, C, S.</p></li><li><p class=\"facit-rubrik\">Efter B</p><p>B lägger in A, C och S. Kön är B, C, S, A, C, S, alltså 6 noder.</p></li><li><p class=\"facit-rubrik\">Jämför med kontrollen</p><p>Med kontrollen hade bara C legat i kön.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lager för lager</p><p>Noderna tas ut i den ordning de lades in. M ligger tre kanter från S, så M läggs in när C tas ut första gången och tas ut lite senare.</p></li><li><p class=\"facit-rubrik\">Priset</p><p>Kön växer snabbt, och samma noder tas ut om och om igen. Kontrollen behövs för att slippa det onödiga arbetet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, men samma noder läggs in och tas ut många gånger.</p></div></div></div></div>",
+    "ledtrad": "<p>Jämför med vanlig BFS, där en nod som redan har lagts in i kön inte läggs in igen.</p>",
+    "spelIntro": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 242\" role=\"img\" aria-label=\"Graf med S, A, B, C och målet M. Kanter: S–A, S–B, A–B, A–C, B–C, C–M.\" style=\"width:100%;max-width:430px;height:auto\"><title>Graf med S, A, B, C och målet M. Kanter: S–A, S–B, A–B, A–C, B–C, C–M.</title><line x1=\"50\" y1=\"106\" x2=\"170\" y2=\"26\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"50\" y1=\"106\" x2=\"170\" y2=\"186\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"170\" y1=\"26\" x2=\"170\" y2=\"186\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"170\" y1=\"26\" x2=\"290\" y2=\"106\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"170\" y1=\"186\" x2=\"290\" y2=\"106\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"290\" y1=\"106\" x2=\"400\" y2=\"106\" stroke=\"#64748b\" stroke-width=\"2\"/><circle cx=\"50\" cy=\"106\" r=\"18\" fill=\"#22a05a\" stroke=\"#14532d\" stroke-width=\"2\"/><text x=\"50\" y=\"112\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">S</text><circle cx=\"170\" cy=\"26\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"170\" y=\"32\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">A</text><circle cx=\"170\" cy=\"186\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"170\" y=\"192\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">B</text><circle cx=\"290\" cy=\"106\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"290\" y=\"112\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">C</text><circle cx=\"400\" cy=\"106\" r=\"18\" fill=\"#d94343\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><text x=\"400\" y=\"112\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">M</text><rect x=\"20\" y=\"218\" width=\"14\" height=\"14\" fill=\"#22a05a\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"41\" y=\"230\" font-size=\"14\" fill=\"#111827\">Start</text><rect x=\"110\" y=\"218\" width=\"14\" height=\"14\" fill=\"#d94343\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"131\" y=\"230\" font-size=\"14\" fill=\"#111827\">Mål</text></svg><p>En elev har programmerat BFS (grannar i bokstavsordning) men glömt en kontroll. Programmet lägger in alla grannar i kön, även noder som redan har lagts in eller tagits ut.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Vilka noder läggs in i kön när A tas ut?</p>",
+        "ledtrad": "<p>Utan kontrollen läggs varje granne in. Vilka grannar har A?</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "kort_text",
+        "rättSvar": "B, C, S",
+        "tolerans": null,
+        "svarFormat": "namnmangd",
+        "svarEnhet": null,
+        "kgInstruktion": "Skriv bokstäverna, åtskilda med kommatecken.",
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A:s grannar</p><p>A är granne med B, C och S. Utan kontrollen läggs alla tre in, även S som redan har tagits ut och B som redan ligger i kön.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Noderna B, C och S.</p></div>"
+      },
+      {
+        "fraga": "<p>Hur många noder ligger i kön efter att S, A och B har tagits ut?</p>",
+        "ledtrad": "<p>Skriv upp hela kön efter varje uttag. Varje uttagen nod lägger in alla sina grannar sist.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 3,
+        "arbetsinsats": 1,
+        "niva": "C",
+        "poang": "0/1/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "numeriskt",
+        "rättSvar": 6,
+        "tolerans": 0,
+        "svarFormat": "numeriskt",
+        "svarEnhet": null,
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Efter S</p><p>Kön är A, B.</p></li><li><p class=\"facit-rubrik\">Efter A</p><p>A lägger in B, C och S. Kön är B, B, C, S.</p></li><li><p class=\"facit-rubrik\">Efter B</p><p>B lägger in A, C och S. Kön är B, C, S, A, C, S, alltså 6 noder.</p></li><li><p class=\"facit-rubrik\">Jämför med kontrollen</p><p>Med kontrollen hade bara C legat i kön.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6.</p></div>"
+      },
+      {
+        "fraga": "<p>Hittar programmet ändå målet M?</p>",
+        "ledtrad": "<p>Kön tas fortfarande i tur och ordning. Kommer M till slut först i kön?</p>",
+        "alternativ": [
+          {
+            "txt": "Ja, men samma noder läggs in och tas ut många gånger",
+            "ratt": true,
+            "kommentar": "BFS tar ut noderna i tur och ordning, så M nås till slut. Men kön växer, och arbetet blir onödigt stort."
+          },
+          {
+            "txt": "Nej, det fastnar i slingan mellan S, A och B",
+            "ratt": false,
+            "kommentar": "BFS följer inte en slinga på djupet. Kön tas i tur och ordning, och till slut står M först."
+          },
+          {
+            "txt": "Ja, och det gör lika mycket arbete som med kontrollen",
+            "ratt": false,
+            "kommentar": "Utan kontrollen läggs samma noder in flera gånger. Kön blir mycket längre."
+          },
+          {
+            "txt": "Nej, kön blir tom innan M hittas",
+            "ratt": false,
+            "kommentar": "Kön blir aldrig tom, eftersom varje uttag lägger in alla grannar igen."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 3,
+        "arbetsinsats": 1,
+        "niva": "C",
+        "poang": "0/1/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Ja, men samma noder läggs in och tas ut många gånger",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "c",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lager för lager</p><p>Noderna tas ut i den ordning de lades in. M ligger tre kanter från S, så M läggs in när C tas ut första gången och tas ut lite senare.</p></li><li><p class=\"facit-rubrik\">Priset</p><p>Kön växer snabbt, och samma noder tas ut om och om igen. Kontrollen behövs för att slippa det onödiga arbetet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, men samma noder läggs in och tas ut många gånger.</p><ul><li><strong>Ja, men samma noder läggs in och tas ut många gånger:</strong> BFS tar ut noderna i tur och ordning, så M nås till slut. Men kön växer, och arbetet blir onödigt stort.</li><li><strong>Nej, det fastnar i slingan mellan S, A och B:</strong> BFS följer inte en slinga på djupet. Kön tas i tur och ordning, och till slut står M först.</li><li><strong>Ja, och det gör lika mycket arbete som med kontrollen:</strong> Utan kontrollen läggs samma noder in flera gånger. Kön blir mycket längre.</li><li><strong>Nej, kön blir tom innan M hittas:</strong> Kön blir aldrig tom, eftersom varje uttag lägger in alla grannar igen.</li></ul></div>"
+      }
+    ],
+    "svarFormat": [
+      "namnmangd",
+      "numeriskt",
+      null
+    ],
+    "svarEnhet": [
+      null,
+      null,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "1.114",
+    "kap": 2,
+    "omr": "bfs",
+    "niva": "C",
+    "poang": "2/1/0",
+    "familj": "BFS i träd och grafer",
+    "formaga": [
+      "procedur",
+      "resonemang"
+    ],
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "D, E, F",
+      "S, B, E, M",
+      "Den har fyra cykelvägar, och BFS når M med tre"
+    ],
+    "tolerans": [
+      null,
+      null,
+      null
+    ],
+    "t": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 282\" role=\"img\" aria-label=\"Cykelvägar mellan byar med S, A, B, C, D, E, F och målet M. Kanter: S–A, S–B, A–C, A–D, B–C, B–E, C–F, D–F, E–M, F–M.\" style=\"width:100%;max-width:500px;height:auto\"><title>Cykelvägar mellan byar med S, A, B, C, D, E, F och målet M. Kanter: S–A, S–B, A–C, A–D, B–C, B–E, C–F, D–F, E–M, F–M.</title><line x1=\"50\" y1=\"136\" x2=\"150\" y2=\"46\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"50\" y1=\"136\" x2=\"150\" y2=\"226\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"150\" y1=\"46\" x2=\"260\" y2=\"136\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"150\" y1=\"46\" x2=\"260\" y2=\"26\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"150\" y1=\"226\" x2=\"260\" y2=\"136\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"150\" y1=\"226\" x2=\"370\" y2=\"226\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"260\" y1=\"136\" x2=\"370\" y2=\"46\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"260\" y1=\"26\" x2=\"370\" y2=\"46\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"370\" y1=\"226\" x2=\"470\" y2=\"136\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"370\" y1=\"46\" x2=\"470\" y2=\"136\" stroke=\"#64748b\" stroke-width=\"2\"/><circle cx=\"50\" cy=\"136\" r=\"18\" fill=\"#22a05a\" stroke=\"#14532d\" stroke-width=\"2\"/><text x=\"50\" y=\"142\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">S</text><circle cx=\"150\" cy=\"46\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"150\" y=\"52\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">A</text><circle cx=\"150\" cy=\"226\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"150\" y=\"232\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">B</text><circle cx=\"260\" cy=\"136\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"260\" y=\"142\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">C</text><circle cx=\"260\" cy=\"26\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"260\" y=\"32\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">D</text><circle cx=\"370\" cy=\"226\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"370\" y=\"232\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">E</text><circle cx=\"370\" cy=\"46\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"370\" y=\"52\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">F</text><circle cx=\"470\" cy=\"136\" r=\"18\" fill=\"#d94343\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><text x=\"470\" y=\"142\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">M</text><rect x=\"20\" y=\"258\" width=\"14\" height=\"14\" fill=\"#22a05a\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"41\" y=\"270\" font-size=\"14\" fill=\"#111827\">Start</text><rect x=\"110\" y=\"258\" width=\"14\" height=\"14\" fill=\"#d94343\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"131\" y=\"270\" font-size=\"14\" fill=\"#111827\">Mål</text></svg><p>Kartan visar cykelvägar mellan byar. Ett program söker en väg från S till M med så få cykelvägar som möjligt. Det använder BFS (grannar i bokstavsordning), och en by som redan har lagts in i kön läggs inte in igen.</p><p>a) Vilka byar ligger i kön precis efter att C har tagits ut? Skriv dem i den ordning de står i kön.</p><p>b) Vilken väg hittar BFS?</p><p>c) Vägen S → A → C → F → M undersöks också. Varför blir den inte BFS:s väg? Motivera.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fram till C</p><p>S lägger in A och B. A lägger in C och D. B lägger bara in E, eftersom C redan finns i kön. Kön är C, D, E.</p></li><li><p class=\"facit-rubrik\">C tas ut</p><p>C:s grannar är A, B och F. Bara F är ny och läggs sist i kön.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> D, E, F.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bakåt från M</p><p>M lades in av E, E av B och B av S.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> S, B, E, M.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lager för lager</p><p>E ligger två cykelvägar från S och F tre. E tas därför ut före F.</p></li><li><p class=\"facit-rubrik\">M läggs in av E</p><p>När F tas ut finns M redan i kön och läggs inte in igen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den har fyra cykelvägar, och BFS når M med tre.</p></div></div></div></div>",
+    "ledtrad": "<p>BFS tar ut byarna lager för lager. Den första vägen som når M har därför färst cykelvägar.</p>",
+    "spelIntro": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 282\" role=\"img\" aria-label=\"Cykelvägar mellan byar med S, A, B, C, D, E, F och målet M. Kanter: S–A, S–B, A–C, A–D, B–C, B–E, C–F, D–F, E–M, F–M.\" style=\"width:100%;max-width:500px;height:auto\"><title>Cykelvägar mellan byar med S, A, B, C, D, E, F och målet M. Kanter: S–A, S–B, A–C, A–D, B–C, B–E, C–F, D–F, E–M, F–M.</title><line x1=\"50\" y1=\"136\" x2=\"150\" y2=\"46\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"50\" y1=\"136\" x2=\"150\" y2=\"226\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"150\" y1=\"46\" x2=\"260\" y2=\"136\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"150\" y1=\"46\" x2=\"260\" y2=\"26\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"150\" y1=\"226\" x2=\"260\" y2=\"136\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"150\" y1=\"226\" x2=\"370\" y2=\"226\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"260\" y1=\"136\" x2=\"370\" y2=\"46\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"260\" y1=\"26\" x2=\"370\" y2=\"46\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"370\" y1=\"226\" x2=\"470\" y2=\"136\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"370\" y1=\"46\" x2=\"470\" y2=\"136\" stroke=\"#64748b\" stroke-width=\"2\"/><circle cx=\"50\" cy=\"136\" r=\"18\" fill=\"#22a05a\" stroke=\"#14532d\" stroke-width=\"2\"/><text x=\"50\" y=\"142\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">S</text><circle cx=\"150\" cy=\"46\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"150\" y=\"52\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">A</text><circle cx=\"150\" cy=\"226\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"150\" y=\"232\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">B</text><circle cx=\"260\" cy=\"136\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"260\" y=\"142\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">C</text><circle cx=\"260\" cy=\"26\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"260\" y=\"32\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">D</text><circle cx=\"370\" cy=\"226\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"370\" y=\"232\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">E</text><circle cx=\"370\" cy=\"46\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"370\" y=\"52\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">F</text><circle cx=\"470\" cy=\"136\" r=\"18\" fill=\"#d94343\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><text x=\"470\" y=\"142\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">M</text><rect x=\"20\" y=\"258\" width=\"14\" height=\"14\" fill=\"#22a05a\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"41\" y=\"270\" font-size=\"14\" fill=\"#111827\">Start</text><rect x=\"110\" y=\"258\" width=\"14\" height=\"14\" fill=\"#d94343\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"131\" y=\"270\" font-size=\"14\" fill=\"#111827\">Mål</text></svg><p>Kartan visar cykelvägar mellan byar. Ett program söker en väg från S till M med så få cykelvägar som möjligt. Det använder BFS (grannar i bokstavsordning), och en by som redan har lagts in i kön läggs inte in igen.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Vilka byar ligger i kön precis efter att C har tagits ut?</p>",
+        "ledtrad": "<p>Skriv upp kön efter varje uttag. Nya byar läggs sist i kön.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "kort_text",
+        "rättSvar": "D, E, F",
+        "tolerans": null,
+        "svarFormat": "namnordning",
+        "svarEnhet": null,
+        "kgInstruktion": "Skriv byarna i den ordning de står i kön, åtskilda med kommatecken.",
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fram till C</p><p>S lägger in A och B. A lägger in C och D. B lägger bara in E, eftersom C redan finns i kön. Kön är C, D, E.</p></li><li><p class=\"facit-rubrik\">C tas ut</p><p>C:s grannar är A, B och F. Bara F är ny och läggs sist i kön.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> D, E, F.</p></div>"
+      },
+      {
+        "fraga": "<p>Vilken väg hittar BFS?</p>",
+        "ledtrad": "<p>Vilken by lade in M i kön?</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "kort_text",
+        "rättSvar": "S, B, E, M",
+        "tolerans": null,
+        "svarFormat": "namnordning",
+        "svarEnhet": null,
+        "kgInstruktion": "Skriv byarna i ordning från S till M, åtskilda med kommatecken.",
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bakåt från M</p><p>M lades in av E, E av B och B av S.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> S, B, E, M.</p></div>"
+      },
+      {
+        "fraga": "<p>Vägen S → A → C → F → M undersöks också. Varför blir den inte BFS:s väg?</p>",
+        "ledtrad": "<p>Hur många cykelvägar från S ligger E och F?</p>",
+        "alternativ": [
+          {
+            "txt": "Den har fyra cykelvägar, och BFS når M med tre",
+            "ratt": true,
+            "kommentar": "BFS tar ut byarna lager för lager. M läggs in av E på tre cykelvägars avstånd innan F hinner tas ut."
+          },
+          {
+            "txt": "A kommer först i bokstavsordning",
+            "ratt": false,
+            "kommentar": "Bokstavsordningen avgör bara vem som läggs in först i varje lager. M nås ändå först via E."
+          },
+          {
+            "txt": "Cykelvägarna är längre i km",
+            "ratt": false,
+            "kommentar": "BFS räknar inte längden på vägarna, bara hur många de är."
+          },
+          {
+            "txt": "F läggs aldrig in i kön",
+            "ratt": false,
+            "kommentar": "F läggs in av C, men då har E redan lagt in M."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 3,
+        "arbetsinsats": 1,
+        "niva": "C",
+        "poang": "0/1/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Den har fyra cykelvägar, och BFS når M med tre",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "c",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lager för lager</p><p>E ligger två cykelvägar från S och F tre. E tas därför ut före F.</p></li><li><p class=\"facit-rubrik\">M läggs in av E</p><p>När F tas ut finns M redan i kön och läggs inte in igen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den har fyra cykelvägar, och BFS når M med tre.</p><ul><li><strong>Den har fyra cykelvägar, och BFS når M med tre:</strong> BFS tar ut byarna lager för lager. M läggs in av E på tre cykelvägars avstånd innan F hinner tas ut.</li><li><strong>A kommer först i bokstavsordning:</strong> Bokstavsordningen avgör bara vem som läggs in först i varje lager. M nås ändå först via E.</li><li><strong>Cykelvägarna är längre i km:</strong> BFS räknar inte längden på vägarna, bara hur många de är.</li><li><strong>F läggs aldrig in i kön:</strong> F läggs in av C, men då har E redan lagt in M.</li></ul></div>"
+      }
+    ],
+    "svarFormat": [
+      "namnordning",
+      "namnordning",
+      null
+    ],
+    "svarEnhet": [
+      null,
+      null,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "1.115",
+    "kap": 2,
+    "omr": "dfs",
+    "niva": "E",
+    "poang": "4/0/0",
+    "familj": "DFS i träd och grafer",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "Rummet F",
+      "S, A, B, F, D, C, E, M",
+      "C, D",
+      5
+    ],
+    "tolerans": [
+      null,
+      null,
+      null,
+      0
+    ],
+    "t": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 262\" role=\"img\" aria-label=\"Grotta med S, A, B, C, D, E, F och målet M. Kanter: S–A, S–C, A–B, A–D, B–F, C–D, C–E, D–E, E–M.\" style=\"width:100%;max-width:430px;height:auto\"><title>Grotta med S, A, B, C, D, E, F och målet M. Kanter: S–A, S–C, A–B, A–D, B–F, C–D, C–E, D–E, E–M.</title><line x1=\"50\" y1=\"116\" x2=\"160\" y2=\"26\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"50\" y1=\"116\" x2=\"160\" y2=\"206\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"160\" y1=\"26\" x2=\"280\" y2=\"26\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"160\" y1=\"26\" x2=\"280\" y2=\"116\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"280\" y1=\"26\" x2=\"400\" y2=\"26\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"160\" y1=\"206\" x2=\"280\" y2=\"116\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"160\" y1=\"206\" x2=\"280\" y2=\"206\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"280\" y1=\"116\" x2=\"280\" y2=\"206\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"280\" y1=\"206\" x2=\"400\" y2=\"206\" stroke=\"#64748b\" stroke-width=\"2\"/><circle cx=\"50\" cy=\"116\" r=\"18\" fill=\"#22a05a\" stroke=\"#14532d\" stroke-width=\"2\"/><text x=\"50\" y=\"122\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">S</text><circle cx=\"160\" cy=\"26\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"160\" y=\"32\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">A</text><circle cx=\"280\" cy=\"26\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"280\" y=\"32\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">B</text><circle cx=\"160\" cy=\"206\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"160\" y=\"212\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">C</text><circle cx=\"280\" cy=\"116\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"280\" y=\"122\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">D</text><circle cx=\"280\" cy=\"206\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"280\" y=\"212\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">E</text><circle cx=\"400\" cy=\"26\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"400\" y=\"32\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">F</text><circle cx=\"400\" cy=\"206\" r=\"18\" fill=\"#d94343\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><text x=\"400\" y=\"212\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">M</text><rect x=\"20\" y=\"238\" width=\"14\" height=\"14\" fill=\"#22a05a\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"41\" y=\"250\" font-size=\"14\" fill=\"#111827\">Start</text><rect x=\"110\" y=\"238\" width=\"14\" height=\"14\" fill=\"#d94343\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"131\" y=\"250\" font-size=\"14\" fill=\"#111827\">Mål</text></svg><p>En robot utforskar en grotta. Grottrummen är noder och gångarna kanter. Roboten letar efter M med DFS (grannar i bokstavsordning) och går aldrig in i ett rum den redan har besökt.</p><p>a) I vilket rum vänder roboten första gången och går tillbaka?</p><p>b) I vilken ordning besöker roboten rummen, fram till och med M?</p><p>c) När roboten kommer till E, vilka av E:s grannar har den redan besökt?</p><p>d) Hur många gångar har vägen som DFS hittar?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Djupet först</p><p>S → A → B → F. A kommer före C och B före D i bokstavsordning.</p></li><li><p class=\"facit-rubrik\">F är en återvändsgränd</p><p>F:s enda granne B är redan besökt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Rummet F.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från S till F</p><p>S → A → B → F.</p></li><li><p class=\"facit-rubrik\">Tillbaka till A</p><p>F och B har inga obesökta grannar. Roboten går tillbaka till A och vidare till D.</p></li><li><p class=\"facit-rubrik\">D, C och E</p><p>D:s grannar är A, C och E. C kommer först. Från C går roboten till E, eftersom D redan är besökt.</p></li><li><p class=\"facit-rubrik\">E till M</p><p>E:s grannar C och D är besökta, så roboten går till M.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> S, A, B, F, D, C, E, M.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">E:s grannar</p><p>E är granne med C, D och M.</p></li><li><p class=\"facit-rubrik\">Redan besökta</p><p>Roboten har varit i D och kom till E från C.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Rummen C och D.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vägen</p><p>B och F ingår inte, eftersom roboten vände där. Vägen är S → A → D → C → E → M.</p></li><li><p class=\"facit-rubrik\">Räkna gångarna</p><p>6 rum ger 5 gångar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5.</p></div></div></div></div>",
+    "ledtrad": "<p>Slingan A, D, C och S gör att samma rum kan nås från flera håll. Roboten hoppar över rum den redan har besökt.</p>",
+    "spelIntro": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 262\" role=\"img\" aria-label=\"Grotta med S, A, B, C, D, E, F och målet M. Kanter: S–A, S–C, A–B, A–D, B–F, C–D, C–E, D–E, E–M.\" style=\"width:100%;max-width:430px;height:auto\"><title>Grotta med S, A, B, C, D, E, F och målet M. Kanter: S–A, S–C, A–B, A–D, B–F, C–D, C–E, D–E, E–M.</title><line x1=\"50\" y1=\"116\" x2=\"160\" y2=\"26\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"50\" y1=\"116\" x2=\"160\" y2=\"206\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"160\" y1=\"26\" x2=\"280\" y2=\"26\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"160\" y1=\"26\" x2=\"280\" y2=\"116\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"280\" y1=\"26\" x2=\"400\" y2=\"26\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"160\" y1=\"206\" x2=\"280\" y2=\"116\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"160\" y1=\"206\" x2=\"280\" y2=\"206\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"280\" y1=\"116\" x2=\"280\" y2=\"206\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"280\" y1=\"206\" x2=\"400\" y2=\"206\" stroke=\"#64748b\" stroke-width=\"2\"/><circle cx=\"50\" cy=\"116\" r=\"18\" fill=\"#22a05a\" stroke=\"#14532d\" stroke-width=\"2\"/><text x=\"50\" y=\"122\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">S</text><circle cx=\"160\" cy=\"26\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"160\" y=\"32\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">A</text><circle cx=\"280\" cy=\"26\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"280\" y=\"32\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">B</text><circle cx=\"160\" cy=\"206\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"160\" y=\"212\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">C</text><circle cx=\"280\" cy=\"116\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"280\" y=\"122\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">D</text><circle cx=\"280\" cy=\"206\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"280\" y=\"212\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">E</text><circle cx=\"400\" cy=\"26\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"400\" y=\"32\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">F</text><circle cx=\"400\" cy=\"206\" r=\"18\" fill=\"#d94343\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><text x=\"400\" y=\"212\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">M</text><rect x=\"20\" y=\"238\" width=\"14\" height=\"14\" fill=\"#22a05a\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"41\" y=\"250\" font-size=\"14\" fill=\"#111827\">Start</text><rect x=\"110\" y=\"238\" width=\"14\" height=\"14\" fill=\"#d94343\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"131\" y=\"250\" font-size=\"14\" fill=\"#111827\">Mål</text></svg><p>En robot utforskar en grotta. Grottrummen är noder och gångarna kanter. Roboten letar efter M med DFS (grannar i bokstavsordning) och går aldrig in i ett rum den redan har besökt.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>I vilket rum vänder roboten första gången och går tillbaka?</p>",
+        "ledtrad": "<p>Följ den första grannen i bokstavsordning så långt det går. Var tar det stopp?</p>",
+        "alternativ": [
+          {
+            "txt": "Rummet F",
+            "ratt": true,
+            "kommentar": "F:s enda granne är B, som redan är besökt. Roboten måste vända."
+          },
+          {
+            "txt": "Rummet B",
+            "ratt": false,
+            "kommentar": "Roboten går tillbaka genom B, men först har den vänt i F."
+          },
+          {
+            "txt": "Rummet D",
+            "ratt": false,
+            "kommentar": "Från D finns obesökta grannar, C och E."
+          },
+          {
+            "txt": "Rummet C",
+            "ratt": false,
+            "kommentar": "Från C finns den obesökta grannen E."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Rummet F",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Djupet först</p><p>S → A → B → F. A kommer före C och B före D i bokstavsordning.</p></li><li><p class=\"facit-rubrik\">F är en återvändsgränd</p><p>F:s enda granne B är redan besökt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Rummet F.</p><ul><li><strong>Rummet F:</strong> F:s enda granne är B, som redan är besökt. Roboten måste vända.</li><li><strong>Rummet B:</strong> Roboten går tillbaka genom B, men först har den vänt i F.</li><li><strong>Rummet D:</strong> Från D finns obesökta grannar, C och E.</li><li><strong>Rummet C:</strong> Från C finns den obesökta grannen E.</li></ul></div>"
+      },
+      {
+        "fraga": "<p>I vilken ordning besöker roboten rummen, fram till och med M?</p>",
+        "ledtrad": "<p>När roboten vänder går den tillbaka till det senaste rummet som har en obesökt granne.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "kort_text",
+        "rättSvar": "S, A, B, F, D, C, E, M",
+        "tolerans": null,
+        "svarFormat": "namnordning",
+        "svarEnhet": null,
+        "kgInstruktion": "Skriv bokstäverna i ordning, åtskilda med kommatecken.",
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från S till F</p><p>S → A → B → F.</p></li><li><p class=\"facit-rubrik\">Tillbaka till A</p><p>F och B har inga obesökta grannar. Roboten går tillbaka till A och vidare till D.</p></li><li><p class=\"facit-rubrik\">D, C och E</p><p>D:s grannar är A, C och E. C kommer först. Från C går roboten till E, eftersom D redan är besökt.</p></li><li><p class=\"facit-rubrik\">E till M</p><p>E:s grannar C och D är besökta, så roboten går till M.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> S, A, B, F, D, C, E, M.</p></div>"
+      },
+      {
+        "fraga": "<p>När roboten kommer till E, vilka av E:s grannar har den redan besökt?</p>",
+        "ledtrad": "<p>Vilka rum har roboten varit i innan den når E?</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "kort_text",
+        "rättSvar": "C, D",
+        "tolerans": null,
+        "svarFormat": "namnmangd",
+        "svarEnhet": null,
+        "kgInstruktion": "Skriv bokstäverna, åtskilda med kommatecken.",
+        "etikett": "c",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">E:s grannar</p><p>E är granne med C, D och M.</p></li><li><p class=\"facit-rubrik\">Redan besökta</p><p>Roboten har varit i D och kom till E från C.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Rummen C och D.</p></div>"
+      },
+      {
+        "fraga": "<p>Hur många gångar har vägen som DFS hittar?</p>",
+        "ledtrad": "<p>Rummen där roboten vände ingår inte i vägen. Vilka rum blir kvar?</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "numeriskt",
+        "rättSvar": 5,
+        "tolerans": 0,
+        "svarFormat": "numeriskt",
+        "svarEnhet": null,
+        "etikett": "d",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vägen</p><p>B och F ingår inte, eftersom roboten vände där. Vägen är S → A → D → C → E → M.</p></li><li><p class=\"facit-rubrik\">Räkna gångarna</p><p>6 rum ger 5 gångar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5.</p></div>"
+      }
+    ],
+    "svarFormat": [
+      null,
+      "namnordning",
+      "namnmangd",
+      "numeriskt"
+    ],
+    "svarEnhet": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ]
+  },
+  {
+    "id": "1.116",
+    "kap": 2,
+    "omr": "dfs",
+    "niva": "C",
+    "poang": "2/1/0",
+    "familj": "DFS i träd och grafer",
+    "formaga": [
+      "procedur",
+      "resonemang"
+    ],
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "S, A, B, A, B, A",
+      "S, A, B, C, D, A, B, C, D",
+      "S, A, B, C, D, M"
+    ],
+    "tolerans": [
+      null,
+      null,
+      null
+    ],
+    "t": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 262\" role=\"img\" aria-label=\"Graf med S, A, B, C, D och målet M. Kanter: S–A, A–B, A–D, B–C, C–D, C–M.\" style=\"width:100%;max-width:500px;height:auto\"><title>Graf med S, A, B, C, D och målet M. Kanter: S–A, A–B, A–D, B–C, C–D, C–M.</title><line x1=\"50\" y1=\"116\" x2=\"160\" y2=\"116\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"160\" y1=\"116\" x2=\"260\" y2=\"26\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"160\" y1=\"116\" x2=\"260\" y2=\"206\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"260\" y1=\"26\" x2=\"360\" y2=\"116\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"360\" y1=\"116\" x2=\"260\" y2=\"206\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"360\" y1=\"116\" x2=\"470\" y2=\"116\" stroke=\"#64748b\" stroke-width=\"2\"/><circle cx=\"50\" cy=\"116\" r=\"18\" fill=\"#22a05a\" stroke=\"#14532d\" stroke-width=\"2\"/><text x=\"50\" y=\"122\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">S</text><circle cx=\"160\" cy=\"116\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"160\" y=\"122\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">A</text><circle cx=\"260\" cy=\"26\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"260\" y=\"32\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">B</text><circle cx=\"360\" cy=\"116\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"360\" y=\"122\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">C</text><circle cx=\"260\" cy=\"206\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"260\" y=\"212\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">D</text><circle cx=\"470\" cy=\"116\" r=\"18\" fill=\"#d94343\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><text x=\"470\" y=\"122\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">M</text><rect x=\"20\" y=\"238\" width=\"14\" height=\"14\" fill=\"#22a05a\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"41\" y=\"250\" font-size=\"14\" fill=\"#111827\">Start</text><rect x=\"110\" y=\"238\" width=\"14\" height=\"14\" fill=\"#d94343\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"131\" y=\"250\" font-size=\"14\" fill=\"#111827\">Mål</text></svg><p>Grafen söks igenom med DFS (grannar i bokstavsordning). Tre versioner av programmet minns olika mycket om var det har varit.</p><p>a) Version 1 minns ingenting och går alltid till sin första granne i bokstavsordning. Vilka är de sex första noderna den besöker?</p><p>b) Version 2 minns bara noden den nyss kom ifrån och går aldrig direkt tillbaka dit. Vilka är de nio första noderna den besöker?</p><p>c) Version 3 minns alla noder den har besökt och går aldrig till en besökt nod. I vilken ordning besöker den noderna, fram till och med M?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">S och A</p><p>S har bara grannen A. A:s grannar är B, D och S, och B kommer först.</p></li><li><p class=\"facit-rubrik\">Tillbaka till A</p><p>B:s grannar är A och C. A kommer först, så programmet går tillbaka till A och sedan till B igen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> S, A, B, A, B, A.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">S, A, B och C</p><p>Från B kan programmet inte gå tillbaka till A, så det går till C. C:s grannar är B, D och M. Programmet kom från B, och D kommer före M.</p></li><li><p class=\"facit-rubrik\">D och tillbaka till A</p><p>D:s grannar är A och C. Programmet kom från C och går därför till A.</p></li><li><p class=\"facit-rubrik\">Runt igen</p><p>Från A går det till B, eftersom det kom från D. Sedan följer C och D igen. Programmet går runt slingan A, B, C, D utan att nå M.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> S, A, B, C, D, A, B, C, D.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">S, A, B och C</p><p>A går till B, som kommer först i bokstavsordning. B går till C, eftersom A är besökt.</p></li><li><p class=\"facit-rubrik\">D</p><p>C:s första obesökta granne är D. D:s grannar A och C är besökta, så programmet går tillbaka till C.</p></li><li><p class=\"facit-rubrik\">M</p><p>C:s sista obesökta granne är M.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> S, A, B, C, D, M.</p></div></div></div></div>",
+    "ledtrad": "<p>Slingan A, B, C, D gör att ett program som glömmer var det har varit kan gå runt för alltid.</p>",
+    "spelIntro": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 262\" role=\"img\" aria-label=\"Graf med S, A, B, C, D och målet M. Kanter: S–A, A–B, A–D, B–C, C–D, C–M.\" style=\"width:100%;max-width:500px;height:auto\"><title>Graf med S, A, B, C, D och målet M. Kanter: S–A, A–B, A–D, B–C, C–D, C–M.</title><line x1=\"50\" y1=\"116\" x2=\"160\" y2=\"116\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"160\" y1=\"116\" x2=\"260\" y2=\"26\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"160\" y1=\"116\" x2=\"260\" y2=\"206\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"260\" y1=\"26\" x2=\"360\" y2=\"116\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"360\" y1=\"116\" x2=\"260\" y2=\"206\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"360\" y1=\"116\" x2=\"470\" y2=\"116\" stroke=\"#64748b\" stroke-width=\"2\"/><circle cx=\"50\" cy=\"116\" r=\"18\" fill=\"#22a05a\" stroke=\"#14532d\" stroke-width=\"2\"/><text x=\"50\" y=\"122\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">S</text><circle cx=\"160\" cy=\"116\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"160\" y=\"122\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">A</text><circle cx=\"260\" cy=\"26\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"260\" y=\"32\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">B</text><circle cx=\"360\" cy=\"116\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"360\" y=\"122\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">C</text><circle cx=\"260\" cy=\"206\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"260\" y=\"212\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">D</text><circle cx=\"470\" cy=\"116\" r=\"18\" fill=\"#d94343\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><text x=\"470\" y=\"122\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">M</text><rect x=\"20\" y=\"238\" width=\"14\" height=\"14\" fill=\"#22a05a\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"41\" y=\"250\" font-size=\"14\" fill=\"#111827\">Start</text><rect x=\"110\" y=\"238\" width=\"14\" height=\"14\" fill=\"#d94343\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"131\" y=\"250\" font-size=\"14\" fill=\"#111827\">Mål</text></svg><p>Grafen söks igenom med DFS (grannar i bokstavsordning). Tre versioner av programmet minns olika mycket om var det har varit.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Version 1 minns ingenting och går alltid till sin första granne i bokstavsordning. Vilka är de sex första noderna den besöker?</p>",
+        "ledtrad": "<p>Vilken är den första grannen i bokstavsordning till B?</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "kort_text",
+        "rättSvar": "S, A, B, A, B, A",
+        "tolerans": null,
+        "svarFormat": "namnordning",
+        "svarEnhet": null,
+        "kgInstruktion": "Skriv noderna i ordning, åtskilda med kommatecken. Samma nod kan stå flera gånger.",
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">S och A</p><p>S har bara grannen A. A:s grannar är B, D och S, och B kommer först.</p></li><li><p class=\"facit-rubrik\">Tillbaka till A</p><p>B:s grannar är A och C. A kommer först, så programmet går tillbaka till A och sedan till B igen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> S, A, B, A, B, A.</p></div>"
+      },
+      {
+        "fraga": "<p>Version 2 minns bara noden den nyss kom ifrån och går aldrig direkt tillbaka dit. Vilka är de nio första noderna den besöker?</p>",
+        "ledtrad": "<p>Vid varje nod: stryk noden programmet kom ifrån och ta den första av de andra grannarna.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 3,
+        "arbetsinsats": 1,
+        "niva": "C",
+        "poang": "0/1/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "kort_text",
+        "rättSvar": "S, A, B, C, D, A, B, C, D",
+        "tolerans": null,
+        "svarFormat": "namnordning",
+        "svarEnhet": null,
+        "kgInstruktion": "Skriv noderna i ordning, åtskilda med kommatecken. Samma nod kan stå flera gånger.",
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">S, A, B och C</p><p>Från B kan programmet inte gå tillbaka till A, så det går till C. C:s grannar är B, D och M. Programmet kom från B, och D kommer före M.</p></li><li><p class=\"facit-rubrik\">D och tillbaka till A</p><p>D:s grannar är A och C. Programmet kom från C och går därför till A.</p></li><li><p class=\"facit-rubrik\">Runt igen</p><p>Från A går det till B, eftersom det kom från D. Sedan följer C och D igen. Programmet går runt slingan A, B, C, D utan att nå M.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> S, A, B, C, D, A, B, C, D.</p></div>"
+      },
+      {
+        "fraga": "<p>Version 3 minns alla noder den har besökt och går aldrig till en besökt nod. I vilken ordning besöker den noderna, fram till och med M?</p>",
+        "ledtrad": "<p>När alla grannar till en nod är besökta går programmet tillbaka ett steg.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "kort_text",
+        "rättSvar": "S, A, B, C, D, M",
+        "tolerans": null,
+        "svarFormat": "namnordning",
+        "svarEnhet": null,
+        "kgInstruktion": "Skriv bokstäverna i ordning, åtskilda med kommatecken.",
+        "etikett": "c",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">S, A, B och C</p><p>A går till B, som kommer först i bokstavsordning. B går till C, eftersom A är besökt.</p></li><li><p class=\"facit-rubrik\">D</p><p>C:s första obesökta granne är D. D:s grannar A och C är besökta, så programmet går tillbaka till C.</p></li><li><p class=\"facit-rubrik\">M</p><p>C:s sista obesökta granne är M.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> S, A, B, C, D, M.</p></div>"
+      }
+    ],
+    "svarFormat": [
+      "namnordning",
+      "namnordning",
+      "namnordning"
+    ],
+    "svarEnhet": [
+      null,
+      null,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "1.117",
+    "kap": 2,
+    "omr": "dfs",
+    "niva": "C",
+    "poang": "2/1/0",
+    "familj": "DFS i träd och grafer",
+    "formaga": [
+      "procedur",
+      "resonemang"
+    ],
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "S, A, B, D, C",
+      "E, F, G",
+      "Ja, båda nås via A och C"
+    ],
+    "tolerans": [
+      null,
+      null,
+      null
+    ],
+    "t": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 550 242\" role=\"img\" aria-label=\"Datornätverk med S, A, B, C, D, E, F, G. Kanter: S–A, S–B, A–B, A–C, B–D, C–D, E–F, E–G, F–G.\" style=\"width:100%;max-width:550px;height:auto\"><title>Datornätverk med S, A, B, C, D, E, F, G. Kanter: S–A, S–B, A–B, A–C, B–D, C–D, E–F, E–G, F–G.</title><line x1=\"60\" y1=\"106\" x2=\"170\" y2=\"26\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"60\" y1=\"106\" x2=\"170\" y2=\"186\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"170\" y1=\"26\" x2=\"170\" y2=\"186\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"170\" y1=\"26\" x2=\"290\" y2=\"26\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"170\" y1=\"186\" x2=\"290\" y2=\"186\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"290\" y1=\"26\" x2=\"290\" y2=\"186\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"410\" y1=\"26\" x2=\"410\" y2=\"186\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"410\" y1=\"26\" x2=\"520\" y2=\"106\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"410\" y1=\"186\" x2=\"520\" y2=\"106\" stroke=\"#64748b\" stroke-width=\"2\"/><circle cx=\"60\" cy=\"106\" r=\"18\" fill=\"#22a05a\" stroke=\"#14532d\" stroke-width=\"2\"/><text x=\"60\" y=\"112\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">S</text><circle cx=\"170\" cy=\"26\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"170\" y=\"32\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">A</text><circle cx=\"170\" cy=\"186\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"170\" y=\"192\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">B</text><circle cx=\"290\" cy=\"26\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"290\" y=\"32\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">C</text><circle cx=\"290\" cy=\"186\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"290\" y=\"192\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">D</text><circle cx=\"410\" cy=\"26\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"410\" y=\"32\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">E</text><circle cx=\"410\" cy=\"186\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"410\" y=\"192\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">F</text><circle cx=\"520\" cy=\"106\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"520\" y=\"112\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">G</text><rect x=\"20\" y=\"218\" width=\"14\" height=\"14\" fill=\"#22a05a\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"41\" y=\"230\" font-size=\"14\" fill=\"#111827\">Start</text></svg><p>Grafen visar datorer och kablar i ett nätverk. Ett program kontrollerar vilka datorer som går att nå från servern S. Det söker med DFS (grannar i bokstavsordning), besöker varje dator bara en gång och fortsätter tills det inte finns fler datorer att nå.</p><p>a) I vilken ordning besöker programmet datorerna?</p><p>b) Vilka datorer går inte att nå från S?</p><p>c) Kabeln mellan B och D går sönder. Går C och D fortfarande att nå från S? Motivera.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">S, A och B</p><p>S:s första granne är A. A:s grannar är B, C och S, och B kommer först.</p></li><li><p class=\"facit-rubrik\">D och C</p><p>B:s obesökta granne är D. D:s obesökta granne är C.</p></li><li><p class=\"facit-rubrik\">Tillbaka</p><p>C:s grannar A och D är besökta. Programmet går tillbaka hela vägen till S utan att hitta fler obesökta datorer.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> S, A, B, D, C.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två delar</p><p>Ingen kabel går mellan datorerna S, A, B, C, D och datorerna E, F, G.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Datorerna E, F och G.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utan kabeln B–D</p><p>Datorerna nås via S → A → C → D.</p></li><li><p class=\"facit-rubrik\">Slingan ger en reservväg</p><p>S, A, C, D och B bildar en slinga. Om en kabel i slingan går sönder finns en annan väg runt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, båda nås via A och C.</p></div></div></div></div>",
+    "ledtrad": "<p>Programmet besöker bara datorer som är kopplade till S, direkt eller via andra datorer.</p>",
+    "spelIntro": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 550 242\" role=\"img\" aria-label=\"Datornätverk med S, A, B, C, D, E, F, G. Kanter: S–A, S–B, A–B, A–C, B–D, C–D, E–F, E–G, F–G.\" style=\"width:100%;max-width:550px;height:auto\"><title>Datornätverk med S, A, B, C, D, E, F, G. Kanter: S–A, S–B, A–B, A–C, B–D, C–D, E–F, E–G, F–G.</title><line x1=\"60\" y1=\"106\" x2=\"170\" y2=\"26\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"60\" y1=\"106\" x2=\"170\" y2=\"186\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"170\" y1=\"26\" x2=\"170\" y2=\"186\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"170\" y1=\"26\" x2=\"290\" y2=\"26\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"170\" y1=\"186\" x2=\"290\" y2=\"186\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"290\" y1=\"26\" x2=\"290\" y2=\"186\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"410\" y1=\"26\" x2=\"410\" y2=\"186\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"410\" y1=\"26\" x2=\"520\" y2=\"106\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"410\" y1=\"186\" x2=\"520\" y2=\"106\" stroke=\"#64748b\" stroke-width=\"2\"/><circle cx=\"60\" cy=\"106\" r=\"18\" fill=\"#22a05a\" stroke=\"#14532d\" stroke-width=\"2\"/><text x=\"60\" y=\"112\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">S</text><circle cx=\"170\" cy=\"26\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"170\" y=\"32\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">A</text><circle cx=\"170\" cy=\"186\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"170\" y=\"192\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">B</text><circle cx=\"290\" cy=\"26\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"290\" y=\"32\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">C</text><circle cx=\"290\" cy=\"186\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"290\" y=\"192\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">D</text><circle cx=\"410\" cy=\"26\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"410\" y=\"32\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">E</text><circle cx=\"410\" cy=\"186\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"410\" y=\"192\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">F</text><circle cx=\"520\" cy=\"106\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"520\" y=\"112\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">G</text><rect x=\"20\" y=\"218\" width=\"14\" height=\"14\" fill=\"#22a05a\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"41\" y=\"230\" font-size=\"14\" fill=\"#111827\">Start</text></svg><p>Grafen visar datorer och kablar i ett nätverk. Ett program kontrollerar vilka datorer som går att nå från servern S. Det söker med DFS (grannar i bokstavsordning), besöker varje dator bara en gång och fortsätter tills det inte finns fler datorer att nå.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>I vilken ordning besöker programmet datorerna?</p>",
+        "ledtrad": "<p>Från A finns kablar både till B och till C. Vilken tar programmet först, och hur långt kommer det innan det vänder?</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "kort_text",
+        "rättSvar": "S, A, B, D, C",
+        "tolerans": null,
+        "svarFormat": "namnordning",
+        "svarEnhet": null,
+        "kgInstruktion": "Skriv bokstäverna i ordning, åtskilda med kommatecken.",
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">S, A och B</p><p>S:s första granne är A. A:s grannar är B, C och S, och B kommer först.</p></li><li><p class=\"facit-rubrik\">D och C</p><p>B:s obesökta granne är D. D:s obesökta granne är C.</p></li><li><p class=\"facit-rubrik\">Tillbaka</p><p>C:s grannar A och D är besökta. Programmet går tillbaka hela vägen till S utan att hitta fler obesökta datorer.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> S, A, B, D, C.</p></div>"
+      },
+      {
+        "fraga": "<p>Vilka datorer går inte att nå från S?</p>",
+        "ledtrad": "<p>Finns det någon kabel som leder från S:s del av nätet till den högra delen?</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "kort_text",
+        "rättSvar": "E, F, G",
+        "tolerans": null,
+        "svarFormat": "namnmangd",
+        "svarEnhet": null,
+        "kgInstruktion": "Skriv bokstäverna, åtskilda med kommatecken.",
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två delar</p><p>Ingen kabel går mellan datorerna S, A, B, C, D och datorerna E, F, G.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Datorerna E, F och G.</p></div>"
+      },
+      {
+        "fraga": "<p>Kabeln mellan B och D går sönder. Går C och D fortfarande att nå från S?</p>",
+        "ledtrad": "<p>Leta efter en annan väg runt slingan som inte använder kabeln B–D.</p>",
+        "alternativ": [
+          {
+            "txt": "Ja, båda nås via A och C",
+            "ratt": true,
+            "kommentar": "Kablarna S–A, A–C och C–D finns kvar."
+          },
+          {
+            "txt": "Nej, ingen av dem",
+            "ratt": false,
+            "kommentar": "Kabeln A–C finns kvar, så C nås från A och D från C."
+          },
+          {
+            "txt": "Bara C",
+            "ratt": false,
+            "kommentar": "D är kopplad till C, så D nås också."
+          },
+          {
+            "txt": "Bara D",
+            "ratt": false,
+            "kommentar": "D nås nu bara via C, så C måste också gå att nå."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 3,
+        "arbetsinsats": 1,
+        "niva": "C",
+        "poang": "0/1/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Ja, båda nås via A och C",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "c",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utan kabeln B–D</p><p>Datorerna nås via S → A → C → D.</p></li><li><p class=\"facit-rubrik\">Slingan ger en reservväg</p><p>S, A, C, D och B bildar en slinga. Om en kabel i slingan går sönder finns en annan väg runt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, båda nås via A och C.</p><ul><li><strong>Ja, båda nås via A och C:</strong> Kablarna S–A, A–C och C–D finns kvar.</li><li><strong>Nej, ingen av dem:</strong> Kabeln A–C finns kvar, så C nås från A och D från C.</li><li><strong>Bara C:</strong> D är kopplad till C, så D nås också.</li><li><strong>Bara D:</strong> D nås nu bara via C, så C måste också gå att nå.</li></ul></div>"
+      }
+    ],
+    "svarFormat": [
+      "namnordning",
+      "namnmangd",
+      null
+    ],
+    "svarEnhet": [
+      null,
+      null,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "1.118",
+    "kap": 2,
+    "omr": "dfs",
+    "niva": "E",
+    "poang": "4/0/0",
+    "familj": "DFS i träd och grafer",
+    "formaga": [
+      "procedur",
+      "resonemang"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "S, A, B, C, F, E, D, M",
+      5,
+      4,
+      "BFS"
+    ],
+    "tolerans": [
+      null,
+      0,
+      0,
+      null
+    ],
+    "t": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 262\" role=\"img\" aria-label=\"Stigar i en park med S, A, B, C, D, E, F och målet M. Kanter: S–A, S–D, A–B, A–E, B–C, C–F, D–E, E–F, F–M.\" style=\"width:100%;max-width:520px;height:auto\"><title>Stigar i en park med S, A, B, C, D, E, F och målet M. Kanter: S–A, S–D, A–B, A–E, B–C, C–F, D–E, E–F, F–M.</title><line x1=\"50\" y1=\"116\" x2=\"150\" y2=\"26\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"50\" y1=\"116\" x2=\"150\" y2=\"206\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"150\" y1=\"26\" x2=\"270\" y2=\"26\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"150\" y1=\"26\" x2=\"270\" y2=\"206\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"270\" y1=\"26\" x2=\"390\" y2=\"26\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"390\" y1=\"26\" x2=\"390\" y2=\"206\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"150\" y1=\"206\" x2=\"270\" y2=\"206\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"270\" y1=\"206\" x2=\"390\" y2=\"206\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"390\" y1=\"206\" x2=\"490\" y2=\"116\" stroke=\"#64748b\" stroke-width=\"2\"/><circle cx=\"50\" cy=\"116\" r=\"18\" fill=\"#22a05a\" stroke=\"#14532d\" stroke-width=\"2\"/><text x=\"50\" y=\"122\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">S</text><circle cx=\"150\" cy=\"26\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"150\" y=\"32\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">A</text><circle cx=\"270\" cy=\"26\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"270\" y=\"32\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">B</text><circle cx=\"390\" cy=\"26\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"390\" y=\"32\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">C</text><circle cx=\"150\" cy=\"206\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"150\" y=\"212\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">D</text><circle cx=\"270\" cy=\"206\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"270\" y=\"212\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">E</text><circle cx=\"390\" cy=\"206\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"390\" y=\"212\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">F</text><circle cx=\"490\" cy=\"116\" r=\"18\" fill=\"#d94343\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><text x=\"490\" y=\"122\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">M</text><rect x=\"20\" y=\"238\" width=\"14\" height=\"14\" fill=\"#22a05a\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"41\" y=\"250\" font-size=\"14\" fill=\"#111827\">Start</text><rect x=\"110\" y=\"238\" width=\"14\" height=\"14\" fill=\"#d94343\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"131\" y=\"250\" font-size=\"14\" fill=\"#111827\">Mål</text></svg><p>Stigarna i en park bildar två slingor. En robotgräsklippare ska ta sig från S till M och söker med DFS (grannar i bokstavsordning). Den går aldrig till en plats den redan har besökt.</p><p>a) I vilken ordning besöker roboten platserna, fram till och med M?</p><p>b) Hur många stigar har vägen som DFS hittar?</p><p>c) Hur många stigar har den kortaste vägen från S till M?</p><p>d) Vilken sökmetod hade säkert hittat en väg med så få stigar som möjligt? Motivera.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Övre stigen</p><p>S → A → B → C → F. A kommer före D och B före E i bokstavsordning.</p></li><li><p class=\"facit-rubrik\">Från F till E och D</p><p>F:s grannar är C, E och M. E kommer före M, så roboten går till E och sedan till D.</p></li><li><p class=\"facit-rubrik\">Tillbaka till F och vidare till M</p><p>D:s grannar E och S är besökta, och E har inga fler obesökta grannar. Roboten går tillbaka till F och sedan till M.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> S, A, B, C, F, E, D, M.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vägen</p><p>D och E var en återvändsgränd och ingår inte. Vägen är S → A → B → C → F → M.</p></li><li><p class=\"facit-rubrik\">Räkna stigarna</p><p>6 platser ger 5 stigar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Genom mitten</p><p>S → A → E → F → M och S → D → E → F → M har 4 stigar var.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lager för lager</p><p>BFS undersöker platserna efter hur många stigar bort de ligger. Den hittar därför en väg med färst stigar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> BFS.</p></div></div></div></div>",
+    "ledtrad": "<p>DFS följer en stig så långt det går. Den väg den hittar först behöver inte vara den kortaste.</p>",
+    "spelIntro": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 262\" role=\"img\" aria-label=\"Stigar i en park med S, A, B, C, D, E, F och målet M. Kanter: S–A, S–D, A–B, A–E, B–C, C–F, D–E, E–F, F–M.\" style=\"width:100%;max-width:520px;height:auto\"><title>Stigar i en park med S, A, B, C, D, E, F och målet M. Kanter: S–A, S–D, A–B, A–E, B–C, C–F, D–E, E–F, F–M.</title><line x1=\"50\" y1=\"116\" x2=\"150\" y2=\"26\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"50\" y1=\"116\" x2=\"150\" y2=\"206\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"150\" y1=\"26\" x2=\"270\" y2=\"26\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"150\" y1=\"26\" x2=\"270\" y2=\"206\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"270\" y1=\"26\" x2=\"390\" y2=\"26\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"390\" y1=\"26\" x2=\"390\" y2=\"206\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"150\" y1=\"206\" x2=\"270\" y2=\"206\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"270\" y1=\"206\" x2=\"390\" y2=\"206\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"390\" y1=\"206\" x2=\"490\" y2=\"116\" stroke=\"#64748b\" stroke-width=\"2\"/><circle cx=\"50\" cy=\"116\" r=\"18\" fill=\"#22a05a\" stroke=\"#14532d\" stroke-width=\"2\"/><text x=\"50\" y=\"122\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">S</text><circle cx=\"150\" cy=\"26\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"150\" y=\"32\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">A</text><circle cx=\"270\" cy=\"26\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"270\" y=\"32\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">B</text><circle cx=\"390\" cy=\"26\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"390\" y=\"32\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">C</text><circle cx=\"150\" cy=\"206\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"150\" y=\"212\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">D</text><circle cx=\"270\" cy=\"206\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"270\" y=\"212\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">E</text><circle cx=\"390\" cy=\"206\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"390\" y=\"212\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">F</text><circle cx=\"490\" cy=\"116\" r=\"18\" fill=\"#d94343\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><text x=\"490\" y=\"122\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">M</text><rect x=\"20\" y=\"238\" width=\"14\" height=\"14\" fill=\"#22a05a\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"41\" y=\"250\" font-size=\"14\" fill=\"#111827\">Start</text><rect x=\"110\" y=\"238\" width=\"14\" height=\"14\" fill=\"#d94343\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"131\" y=\"250\" font-size=\"14\" fill=\"#111827\">Mål</text></svg><p>Stigarna i en park bildar två slingor. En robotgräsklippare ska ta sig från S till M och söker med DFS (grannar i bokstavsordning). Den går aldrig till en plats den redan har besökt.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>I vilken ordning besöker roboten platserna, fram till och med M?</p>",
+        "ledtrad": "<p>Vid F kommer E före M i bokstavsordning. Vad händer då?</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "kort_text",
+        "rättSvar": "S, A, B, C, F, E, D, M",
+        "tolerans": null,
+        "svarFormat": "namnordning",
+        "svarEnhet": null,
+        "kgInstruktion": "Skriv bokstäverna i ordning, åtskilda med kommatecken.",
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Övre stigen</p><p>S → A → B → C → F. A kommer före D och B före E i bokstavsordning.</p></li><li><p class=\"facit-rubrik\">Från F till E och D</p><p>F:s grannar är C, E och M. E kommer före M, så roboten går till E och sedan till D.</p></li><li><p class=\"facit-rubrik\">Tillbaka till F och vidare till M</p><p>D:s grannar E och S är besökta, och E har inga fler obesökta grannar. Roboten går tillbaka till F och sedan till M.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> S, A, B, C, F, E, D, M.</p></div>"
+      },
+      {
+        "fraga": "<p>Hur många stigar har vägen som DFS hittar?</p>",
+        "ledtrad": "<p>Platserna roboten gick tillbaka från ingår inte i vägen.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "numeriskt",
+        "rättSvar": 5,
+        "tolerans": 0,
+        "svarFormat": "numeriskt",
+        "svarEnhet": null,
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vägen</p><p>D och E var en återvändsgränd och ingår inte. Vägen är S → A → B → C → F → M.</p></li><li><p class=\"facit-rubrik\">Räkna stigarna</p><p>6 platser ger 5 stigar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5.</p></div>"
+      },
+      {
+        "fraga": "<p>Hur många stigar har den kortaste vägen från S till M?</p>",
+        "ledtrad": "<p>Leta efter en väg som går genom E i mitten av parken.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "numeriskt",
+        "rättSvar": 4,
+        "tolerans": 0,
+        "svarFormat": "numeriskt",
+        "svarEnhet": null,
+        "etikett": "c",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Genom mitten</p><p>S → A → E → F → M och S → D → E → F → M har 4 stigar var.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4.</p></div>"
+      },
+      {
+        "fraga": "<p>Vilken sökmetod hade säkert hittat en väg med så få stigar som möjligt?</p>",
+        "ledtrad": "<p>Vilken av metoderna undersöker platserna efter hur många stigar bort de ligger?</p>",
+        "alternativ": [
+          {
+            "txt": "BFS",
+            "ratt": true,
+            "kommentar": "BFS undersöker alla platser ett steg bort, sedan två steg bort och så vidare. Den första vägen till M har därför färst stigar."
+          },
+          {
+            "txt": "DFS med en annan grannordning",
+            "ratt": false,
+            "kommentar": "En annan ordning kan ge en kortare väg i just den här parken, men DFS ger ingen sådan garanti."
+          },
+          {
+            "txt": "Ingen metod kan garantera det",
+            "ratt": false,
+            "kommentar": "BFS hittar alltid en väg med så få kanter som möjligt."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "BFS",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "d",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lager för lager</p><p>BFS undersöker platserna efter hur många stigar bort de ligger. Den hittar därför en väg med färst stigar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> BFS.</p><ul><li><strong>BFS:</strong> BFS undersöker alla platser ett steg bort, sedan två steg bort och så vidare. Den första vägen till M har därför färst stigar.</li><li><strong>DFS med en annan grannordning:</strong> En annan ordning kan ge en kortare väg i just den här parken, men DFS ger ingen sådan garanti.</li><li><strong>Ingen metod kan garantera det:</strong> BFS hittar alltid en väg med så få kanter som möjligt.</li></ul></div>"
+      }
+    ],
+    "svarFormat": [
+      "namnordning",
+      "numeriskt",
+      "numeriskt",
+      null
+    ],
+    "svarEnhet": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ]
+  },
+  {
+    "id": "1.119",
+    "kap": 2,
+    "omr": "dfs",
+    "niva": "C",
+    "poang": "3/1/0",
+    "familj": "DFS i träd och grafer",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "Rummet B",
+      "B, E",
+      "S, A, C, E, B, D, M",
+      2
+    ],
+    "tolerans": [
+      null,
+      null,
+      null,
+      0
+    ],
+    "t": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 262\" role=\"img\" aria-label=\"Rum i ett spel med S, A, B, C, D, E och målet M. Kanter: S–A, S–B, A–C, B–D, B–E, C–E, D–E, E–M.\" style=\"width:100%;max-width:520px;height:auto\"><title>Rum i ett spel med S, A, B, C, D, E och målet M. Kanter: S–A, S–B, A–C, B–D, B–E, C–E, D–E, E–M.</title><line x1=\"50\" y1=\"116\" x2=\"160\" y2=\"26\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"50\" y1=\"116\" x2=\"160\" y2=\"206\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"160\" y1=\"26\" x2=\"280\" y2=\"26\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"160\" y1=\"206\" x2=\"280\" y2=\"206\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"160\" y1=\"206\" x2=\"390\" y2=\"116\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"280\" y1=\"26\" x2=\"390\" y2=\"116\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"280\" y1=\"206\" x2=\"390\" y2=\"116\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"390\" y1=\"116\" x2=\"490\" y2=\"116\" stroke=\"#64748b\" stroke-width=\"2\"/><circle cx=\"50\" cy=\"116\" r=\"18\" fill=\"#22a05a\" stroke=\"#14532d\" stroke-width=\"2\"/><text x=\"50\" y=\"122\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">S</text><circle cx=\"160\" cy=\"26\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"160\" y=\"32\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">A</text><circle cx=\"160\" cy=\"206\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"160\" y=\"212\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">B</text><circle cx=\"280\" cy=\"26\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"280\" y=\"32\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">C</text><circle cx=\"280\" cy=\"206\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"280\" y=\"212\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">D</text><circle cx=\"390\" cy=\"116\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"390\" y=\"122\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">E</text><circle cx=\"490\" cy=\"116\" r=\"18\" fill=\"#d94343\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><text x=\"490\" y=\"122\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">M</text><rect x=\"20\" y=\"238\" width=\"14\" height=\"14\" fill=\"#22a05a\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"41\" y=\"250\" font-size=\"14\" fill=\"#111827\">Start</text><rect x=\"110\" y=\"238\" width=\"14\" height=\"14\" fill=\"#d94343\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"131\" y=\"250\" font-size=\"14\" fill=\"#111827\">Mål</text></svg><p>I ett äventyrsspel går en figur mellan rum. Rummen är noder och dörrarna kanter. Figuren letar efter skatten i M med DFS (grannar i bokstavsordning) och går aldrig in i ett rum den redan har besökt.</p><p>a) Vilket rum besöker figuren direkt efter E?</p><p>b) När figuren kommer till D, vilka av D:s grannar har den redan besökt?</p><p>c) I vilken ordning besöker figuren rummen, fram till och med M?</p><p>d) Hur många av rummen som figuren besöker ligger inte på vägen till skatten?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fram till E</p><p>S → A → C → E. A kommer före B och C är A:s enda nya granne.</p></li><li><p class=\"facit-rubrik\">E:s grannar</p><p>B, C, D och M. C är besökt, och B kommer först av de andra.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Rummet B.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">D:s grannar</p><p>D är granne med B och E.</p></li><li><p class=\"facit-rubrik\">Båda är besökta</p><p>Figuren kom till D från B och var i E innan dess. D är en återvändsgränd.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Rummen B och E.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">S, A, C och E</p><p>Figuren följer den första grannen i bokstavsordning.</p></li><li><p class=\"facit-rubrik\">B och D</p><p>Från E går figuren till B och sedan till D. D:s grannar är besökta.</p></li><li><p class=\"facit-rubrik\">Tillbaka till E och vidare till M</p><p>Figuren går tillbaka genom B till E, vars sista obesökta granne är M.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> S, A, C, E, B, D, M.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vägen till skatten</p><p>S → A → C → E → M.</p></li><li><p class=\"facit-rubrik\">Rum utanför vägen</p><p>B och D besöktes men ledde inte till skatten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div></div></div></div>",
+    "ledtrad": "<p>Slingan genom B, D och E gör att figuren kan komma till E från två håll. Den hoppar över rum den redan har besökt.</p>",
+    "spelIntro": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 262\" role=\"img\" aria-label=\"Rum i ett spel med S, A, B, C, D, E och målet M. Kanter: S–A, S–B, A–C, B–D, B–E, C–E, D–E, E–M.\" style=\"width:100%;max-width:520px;height:auto\"><title>Rum i ett spel med S, A, B, C, D, E och målet M. Kanter: S–A, S–B, A–C, B–D, B–E, C–E, D–E, E–M.</title><line x1=\"50\" y1=\"116\" x2=\"160\" y2=\"26\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"50\" y1=\"116\" x2=\"160\" y2=\"206\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"160\" y1=\"26\" x2=\"280\" y2=\"26\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"160\" y1=\"206\" x2=\"280\" y2=\"206\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"160\" y1=\"206\" x2=\"390\" y2=\"116\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"280\" y1=\"26\" x2=\"390\" y2=\"116\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"280\" y1=\"206\" x2=\"390\" y2=\"116\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"390\" y1=\"116\" x2=\"490\" y2=\"116\" stroke=\"#64748b\" stroke-width=\"2\"/><circle cx=\"50\" cy=\"116\" r=\"18\" fill=\"#22a05a\" stroke=\"#14532d\" stroke-width=\"2\"/><text x=\"50\" y=\"122\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">S</text><circle cx=\"160\" cy=\"26\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"160\" y=\"32\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">A</text><circle cx=\"160\" cy=\"206\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"160\" y=\"212\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">B</text><circle cx=\"280\" cy=\"26\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"280\" y=\"32\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">C</text><circle cx=\"280\" cy=\"206\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"280\" y=\"212\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">D</text><circle cx=\"390\" cy=\"116\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"390\" y=\"122\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">E</text><circle cx=\"490\" cy=\"116\" r=\"18\" fill=\"#d94343\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><text x=\"490\" y=\"122\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">M</text><rect x=\"20\" y=\"238\" width=\"14\" height=\"14\" fill=\"#22a05a\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"41\" y=\"250\" font-size=\"14\" fill=\"#111827\">Start</text><rect x=\"110\" y=\"238\" width=\"14\" height=\"14\" fill=\"#d94343\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"131\" y=\"250\" font-size=\"14\" fill=\"#111827\">Mål</text></svg><p>I ett äventyrsspel går en figur mellan rum. Rummen är noder och dörrarna kanter. Figuren letar efter skatten i M med DFS (grannar i bokstavsordning) och går aldrig in i ett rum den redan har besökt.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Vilket rum besöker figuren direkt efter E?</p>",
+        "ledtrad": "<p>Vilka av E:s grannar är obesökta, och vilken kommer först i bokstavsordning?</p>",
+        "alternativ": [
+          {
+            "txt": "Rummet B",
+            "ratt": true,
+            "kommentar": "E:s grannar är B, C, D och M. B är den första obesökta i bokstavsordning."
+          },
+          {
+            "txt": "Rummet M",
+            "ratt": false,
+            "kommentar": "M kommer sist i bokstavsordning. Figuren går först till B, trots att skatten ligger bredvid."
+          },
+          {
+            "txt": "Rummet D",
+            "ratt": false,
+            "kommentar": "B kommer före D i bokstavsordning."
+          },
+          {
+            "txt": "Rummet C",
+            "ratt": false,
+            "kommentar": "Figuren kom till E från C, så C är redan besökt."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Rummet B",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fram till E</p><p>S → A → C → E. A kommer före B och C är A:s enda nya granne.</p></li><li><p class=\"facit-rubrik\">E:s grannar</p><p>B, C, D och M. C är besökt, och B kommer först av de andra.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Rummet B.</p><ul><li><strong>Rummet B:</strong> E:s grannar är B, C, D och M. B är den första obesökta i bokstavsordning.</li><li><strong>Rummet M:</strong> M kommer sist i bokstavsordning. Figuren går först till B, trots att skatten ligger bredvid.</li><li><strong>Rummet D:</strong> B kommer före D i bokstavsordning.</li><li><strong>Rummet C:</strong> Figuren kom till E från C, så C är redan besökt.</li></ul></div>"
+      },
+      {
+        "fraga": "<p>När figuren kommer till D, vilka av D:s grannar har den redan besökt?</p>",
+        "ledtrad": "<p>Hur kom figuren till D?</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "kort_text",
+        "rättSvar": "B, E",
+        "tolerans": null,
+        "svarFormat": "namnmangd",
+        "svarEnhet": null,
+        "kgInstruktion": "Skriv bokstäverna, åtskilda med kommatecken.",
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">D:s grannar</p><p>D är granne med B och E.</p></li><li><p class=\"facit-rubrik\">Båda är besökta</p><p>Figuren kom till D från B och var i E innan dess. D är en återvändsgränd.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Rummen B och E.</p></div>"
+      },
+      {
+        "fraga": "<p>I vilken ordning besöker figuren rummen, fram till och med M?</p>",
+        "ledtrad": "<p>Vid E finns flera obesökta dörrar. Ta dem i bokstavsordning och gå på djupet.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "kort_text",
+        "rättSvar": "S, A, C, E, B, D, M",
+        "tolerans": null,
+        "svarFormat": "namnordning",
+        "svarEnhet": null,
+        "kgInstruktion": "Skriv bokstäverna i ordning, åtskilda med kommatecken.",
+        "etikett": "c",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">S, A, C och E</p><p>Figuren följer den första grannen i bokstavsordning.</p></li><li><p class=\"facit-rubrik\">B och D</p><p>Från E går figuren till B och sedan till D. D:s grannar är besökta.</p></li><li><p class=\"facit-rubrik\">Tillbaka till E och vidare till M</p><p>Figuren går tillbaka genom B till E, vars sista obesökta granne är M.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> S, A, C, E, B, D, M.</p></div>"
+      },
+      {
+        "fraga": "<p>Hur många av rummen som figuren besöker ligger inte på vägen till skatten?</p>",
+        "ledtrad": "<p>Jämför alla besökta rum med rummen på vägen från S till M.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 3,
+        "arbetsinsats": 1,
+        "niva": "C",
+        "poang": "0/1/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "numeriskt",
+        "rättSvar": 2,
+        "tolerans": 0,
+        "svarFormat": "numeriskt",
+        "svarEnhet": null,
+        "etikett": "d",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vägen till skatten</p><p>S → A → C → E → M.</p></li><li><p class=\"facit-rubrik\">Rum utanför vägen</p><p>B och D besöktes men ledde inte till skatten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div>"
+      }
+    ],
+    "svarFormat": [
+      null,
+      "namnmangd",
+      "namnordning",
+      "numeriskt"
+    ],
+    "svarEnhet": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ]
+  },
+  {
     "id": "2.01",
     "kap": 2,
     "omr": "astar_varden",
@@ -48617,6 +50209,1509 @@ window.BANKAI = [
       "b",
       "c",
       "d"
+    ]
+  },
+  {
+    "id": "2.189",
+    "kap": 2,
+    "omr": "astar_sokning",
+    "niva": "C",
+    "poang": "1/3/0",
+    "familj": "A* steg för steg",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      114,
+      83,
+      [
+        "S, A, C, M",
+        123
+      ],
+      "S, A, B, C, M"
+    ],
+    "tolerans": [
+      0,
+      0,
+      [
+        null,
+        0
+      ],
+      null
+    ],
+    "t": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 482 321\" role=\"img\" aria-label=\"Vägkarta med S, A, B, C, D och målet M. Kanter: S–A 37, S–B 42, A–C 39, A–D 53, B–D 41, C–M 47, D–M 45. h: S 102, A 77, B 75, C 44, D 41, M 0.\" style=\"width:100%;max-width:482px;height:auto\"><title>Vägkarta med S, A, B, C, D och målet M. Kanter: S–A 37, S–B 42, A–C 39, A–D 53, B–D 41, C–M 47, D–M 45. h: S 102, A 77, B 75, C 44, D 41, M 0.</title><line x1=\"40\" y1=\"151\" x2=\"150\" y2=\"61\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"40\" y1=\"151\" x2=\"170\" y2=\"241\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"150\" y1=\"61\" x2=\"290\" y2=\"51\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"150\" y1=\"61\" x2=\"300\" y2=\"201\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"170\" y1=\"241\" x2=\"300\" y2=\"201\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"290\" y1=\"51\" x2=\"450\" y2=\"131\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"300\" y1=\"201\" x2=\"450\" y2=\"131\" stroke=\"#64748b\" stroke-width=\"2.5\"/><rect x=\"77\" y=\"93\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"95\" y=\"111\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">37</text><rect x=\"87\" y=\"183\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"105\" y=\"201\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">42</text><rect x=\"202\" y=\"43\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"220\" y=\"61\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">39</text><rect x=\"207\" y=\"118\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"225\" y=\"136\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">53</text><rect x=\"217\" y=\"208\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"235\" y=\"226\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">41</text><rect x=\"352\" y=\"78\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"370\" y=\"96\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">47</text><rect x=\"357\" y=\"153\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"375\" y=\"171\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">45</text><circle cx=\"40\" cy=\"151\" r=\"20\" fill=\"#22a05a\" stroke=\"#14532d\" stroke-width=\"2\"/><text x=\"40\" y=\"157\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">S</text><text x=\"40\" y=\"122\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 102</text><circle cx=\"150\" cy=\"61\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"150\" y=\"67\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">A</text><text x=\"150\" y=\"32\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 77</text><circle cx=\"170\" cy=\"241\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"170\" y=\"247\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">B</text><text x=\"170\" y=\"279\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 75</text><circle cx=\"290\" cy=\"51\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"290\" y=\"57\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">C</text><text x=\"290\" y=\"22\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 44</text><circle cx=\"300\" cy=\"201\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"300\" y=\"207\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">D</text><text x=\"300\" y=\"239\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 41</text><circle cx=\"450\" cy=\"131\" r=\"20\" fill=\"#d94343\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><text x=\"450\" y=\"137\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">M</text><text x=\"450\" y=\"102\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 0</text><rect x=\"20\" y=\"297\" width=\"14\" height=\"14\" fill=\"#22a05a\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"41\" y=\"309\" font-size=\"14\" fill=\"#111827\">Start</text><rect x=\"110\" y=\"297\" width=\"14\" height=\"14\" fill=\"#d94343\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"131\" y=\"309\" font-size=\"14\" fill=\"#111827\">Mål</text></svg><p>Kartan visar vägar mellan orter. Talen vid vägarna är längder i km, och vid varje ort står fågelvägen till målet M i km. En navigator söker den kortaste vägen från S till M med A*, med fågelvägen som h(n).</p><p>a) Vilket f(A) får A när A läggs in i kön?</p><p>b) D kan nås både via A och via B. Vilket g(D) har D när A* har hittat båda vägarna?</p><p>c) Vilken väg hittar A*, och hur lång är den?</p><p>d) I vilken ordning tas orterna ut ur kön, fram till och med M?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">f(n) = g(n) + h(n)</p><p>g(A) = 37 km, vägen från S. h(A) = 77 km. f(A) = 37 + 77 = 114.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 114.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Via A</p><p>g(D) = 37 + 53 = 90 km.</p></li><li><p class=\"facit-rubrik\">Via B</p><p>g(D) = 42 + 41 = 83 km.</p></li><li><p class=\"facit-rubrik\">A* sparar den kortare vägen</p><p>När A* hittar en kortare väg till en ort i kön ersätter den det gamla värdet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 83 km.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två vägar till M</p><p>Via C blir g(M) = 37 + 39 + 47 = 123 km. Via D blir den 42 + 41 + 45 = 128 km.</p></li><li><p class=\"facit-rubrik\">M tas ut före D</p><p>f(M) = 123 + 0 = 123 är lägre än f(D) = 83 + 41 = 124. A* tar ut M och stoppar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> S → A → C → M, 123 km.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från S</p><p>A får f(A) = 37 + 77 = 114 och B får f(B) = 42 + 75 = 117. A har lägst f(n).</p></li><li><p class=\"facit-rubrik\">A tas ut</p><p>C får f(C) = 76 + 44 = 120 och D får f(D) = 90 + 41 = 131. Nu har B lägst f(n), 117.</p></li><li><p class=\"facit-rubrik\">B tas ut</p><p>Via B blir g(D) = 83 och f(D) = 124. C har lägst f(n), 120.</p></li><li><p class=\"facit-rubrik\">C tas ut, sedan M</p><p>Via C får M f(M) = 123. Det är lägre än f(D) = 124, så M tas ut och sökningen stoppar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> S, A, B, C, M.</p></div></div></div></div>",
+    "ledtrad": "<p>f(n) är vägen hittills plus fågelvägen kvar. Ta alltid ut den ort som har lägst f(n).</p>",
+    "spelIntro": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 482 321\" role=\"img\" aria-label=\"Vägkarta med S, A, B, C, D och målet M. Kanter: S–A 37, S–B 42, A–C 39, A–D 53, B–D 41, C–M 47, D–M 45. h: S 102, A 77, B 75, C 44, D 41, M 0.\" style=\"width:100%;max-width:482px;height:auto\"><title>Vägkarta med S, A, B, C, D och målet M. Kanter: S–A 37, S–B 42, A–C 39, A–D 53, B–D 41, C–M 47, D–M 45. h: S 102, A 77, B 75, C 44, D 41, M 0.</title><line x1=\"40\" y1=\"151\" x2=\"150\" y2=\"61\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"40\" y1=\"151\" x2=\"170\" y2=\"241\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"150\" y1=\"61\" x2=\"290\" y2=\"51\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"150\" y1=\"61\" x2=\"300\" y2=\"201\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"170\" y1=\"241\" x2=\"300\" y2=\"201\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"290\" y1=\"51\" x2=\"450\" y2=\"131\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"300\" y1=\"201\" x2=\"450\" y2=\"131\" stroke=\"#64748b\" stroke-width=\"2.5\"/><rect x=\"77\" y=\"93\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"95\" y=\"111\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">37</text><rect x=\"87\" y=\"183\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"105\" y=\"201\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">42</text><rect x=\"202\" y=\"43\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"220\" y=\"61\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">39</text><rect x=\"207\" y=\"118\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"225\" y=\"136\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">53</text><rect x=\"217\" y=\"208\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"235\" y=\"226\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">41</text><rect x=\"352\" y=\"78\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"370\" y=\"96\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">47</text><rect x=\"357\" y=\"153\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"375\" y=\"171\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">45</text><circle cx=\"40\" cy=\"151\" r=\"20\" fill=\"#22a05a\" stroke=\"#14532d\" stroke-width=\"2\"/><text x=\"40\" y=\"157\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">S</text><text x=\"40\" y=\"122\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 102</text><circle cx=\"150\" cy=\"61\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"150\" y=\"67\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">A</text><text x=\"150\" y=\"32\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 77</text><circle cx=\"170\" cy=\"241\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"170\" y=\"247\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">B</text><text x=\"170\" y=\"279\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 75</text><circle cx=\"290\" cy=\"51\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"290\" y=\"57\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">C</text><text x=\"290\" y=\"22\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 44</text><circle cx=\"300\" cy=\"201\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"300\" y=\"207\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">D</text><text x=\"300\" y=\"239\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 41</text><circle cx=\"450\" cy=\"131\" r=\"20\" fill=\"#d94343\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><text x=\"450\" y=\"137\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">M</text><text x=\"450\" y=\"102\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 0</text><rect x=\"20\" y=\"297\" width=\"14\" height=\"14\" fill=\"#22a05a\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"41\" y=\"309\" font-size=\"14\" fill=\"#111827\">Start</text><rect x=\"110\" y=\"297\" width=\"14\" height=\"14\" fill=\"#d94343\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"131\" y=\"309\" font-size=\"14\" fill=\"#111827\">Mål</text></svg><p>Kartan visar vägar mellan orter. Talen vid vägarna är längder i km, och vid varje ort står fågelvägen till målet M i km. En navigator söker den kortaste vägen från S till M med A*, med fågelvägen som h(n).</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Vilket f(A) får A när A läggs in i kön?</p>",
+        "ledtrad": "<p>Lägg ihop vägen från S till A och fågelvägen från A till målet.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "numeriskt",
+        "rättSvar": 114,
+        "tolerans": 0,
+        "svarFormat": "numeriskt",
+        "svarEnhet": null,
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">f(n) = g(n) + h(n)</p><p>g(A) = 37 km, vägen från S. h(A) = 77 km. f(A) = 37 + 77 = 114.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 114.</p></div>"
+      },
+      {
+        "fraga": "<p>D kan nås både via A och via B. Vilket g(D) har D när A* har hittat båda vägarna?</p>",
+        "ledtrad": "<p>Räkna ut båda vägarna till D. Vilken sparar A*?</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 3,
+        "arbetsinsats": 1,
+        "niva": "C",
+        "poang": "0/1/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "numeriskt",
+        "rättSvar": 83,
+        "tolerans": 0,
+        "svarFormat": "numeriskt",
+        "svarEnhet": "km",
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Via A</p><p>g(D) = 37 + 53 = 90 km.</p></li><li><p class=\"facit-rubrik\">Via B</p><p>g(D) = 42 + 41 = 83 km.</p></li><li><p class=\"facit-rubrik\">A* sparar den kortare vägen</p><p>När A* hittar en kortare väg till en ort i kön ersätter den det gamla värdet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 83 km.</p></div>"
+      },
+      {
+        "fraga": "<p>Vilken väg hittar A*, och hur lång är den?</p>",
+        "ledtrad": "<p>Vilka två orter kan M nås ifrån? Jämför f(M) med f(n) för orterna som ligger kvar i kön.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 3,
+        "arbetsinsats": 1,
+        "niva": "C",
+        "poang": "0/1/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "flera_delar",
+        "rättSvar": [
+          "S, A, C, M",
+          123
+        ],
+        "tolerans": [
+          null,
+          0
+        ],
+        "svarFormat": [
+          "namnordning",
+          "numeriskt"
+        ],
+        "svarEnhet": [
+          null,
+          "km"
+        ],
+        "svarEtiketter": [
+          "Vägen",
+          "Längd (km)"
+        ],
+        "svarsstruktur": "ordnad",
+        "kgInstruktion": "Skriv vägen med bokstäverna i ordning, åtskilda med kommatecken, från start till mål.",
+        "etikett": "c",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två vägar till M</p><p>Via C blir g(M) = 37 + 39 + 47 = 123 km. Via D blir den 42 + 41 + 45 = 128 km.</p></li><li><p class=\"facit-rubrik\">M tas ut före D</p><p>f(M) = 123 + 0 = 123 är lägre än f(D) = 83 + 41 = 124. A* tar ut M och stoppar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> S → A → C → M, 123 km.</p></div>"
+      },
+      {
+        "fraga": "<p>I vilken ordning tas orterna ut ur kön, fram till och med M?</p>",
+        "ledtrad": "<p>Räkna f(n) för varje ort som läggs in, och ta alltid ut den med lägst f(n).</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 3,
+        "arbetsinsats": 1,
+        "niva": "C",
+        "poang": "0/1/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "kort_text",
+        "rättSvar": "S, A, B, C, M",
+        "tolerans": null,
+        "svarFormat": "namnordning",
+        "svarEnhet": null,
+        "kgInstruktion": "Skriv bokstäverna i ordning, åtskilda med kommatecken.",
+        "etikett": "d",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från S</p><p>A får f(A) = 37 + 77 = 114 och B får f(B) = 42 + 75 = 117. A har lägst f(n).</p></li><li><p class=\"facit-rubrik\">A tas ut</p><p>C får f(C) = 76 + 44 = 120 och D får f(D) = 90 + 41 = 131. Nu har B lägst f(n), 117.</p></li><li><p class=\"facit-rubrik\">B tas ut</p><p>Via B blir g(D) = 83 och f(D) = 124. C har lägst f(n), 120.</p></li><li><p class=\"facit-rubrik\">C tas ut, sedan M</p><p>Via C får M f(M) = 123. Det är lägre än f(D) = 124, så M tas ut och sökningen stoppar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> S, A, B, C, M.</p></div>"
+      }
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt",
+      [
+        "namnordning",
+        "numeriskt"
+      ],
+      "namnordning"
+    ],
+    "svarEnhet": [
+      null,
+      "km",
+      [
+        null,
+        "km"
+      ],
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ]
+  },
+  {
+    "id": "2.190",
+    "kap": 2,
+    "omr": "astar_sokning",
+    "niva": "C",
+    "poang": "1/2/0",
+    "familj": "A* steg för steg",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      25,
+      23,
+      [
+        "S, A, C, D, M",
+        31
+      ]
+    ],
+    "tolerans": [
+      0,
+      0,
+      [
+        null,
+        0
+      ]
+    ],
+    "t": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 482 316\" role=\"img\" aria-label=\"Vandringsleder med S, A, B, C, D och målet M. Kanter: S–A 10, S–B 7, A–C 6, B–D 18, C–D 7, C–M 16, D–M 8. h: S 20, A 14, B 15, C 9, D 7, M 0.\" style=\"width:100%;max-width:482px;height:auto\"><title>Vandringsleder med S, A, B, C, D och målet M. Kanter: S–A 10, S–B 7, A–C 6, B–D 18, C–D 7, C–M 16, D–M 8. h: S 20, A 14, B 15, C 9, D 7, M 0.</title><line x1=\"45\" y1=\"166\" x2=\"170\" y2=\"51\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"45\" y1=\"166\" x2=\"150\" y2=\"236\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"170\" y1=\"51\" x2=\"280\" y2=\"86\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"150\" y1=\"236\" x2=\"315\" y2=\"211\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"280\" y1=\"86\" x2=\"315\" y2=\"211\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"280\" y1=\"86\" x2=\"450\" y2=\"156\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"315\" y1=\"211\" x2=\"450\" y2=\"156\" stroke=\"#64748b\" stroke-width=\"2.5\"/><rect x=\"89.5\" y=\"95.5\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"107.5\" y=\"113.5\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">10</text><rect x=\"84\" y=\"188\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"97.5\" y=\"206\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">7</text><rect x=\"211.5\" y=\"55.5\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"225\" y=\"73.5\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">6</text><rect x=\"214.5\" y=\"210.5\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"232.5\" y=\"228.5\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">18</text><rect x=\"284\" y=\"135.5\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"297.5\" y=\"153.5\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">7</text><rect x=\"347\" y=\"108\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"365\" y=\"126\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">16</text><rect x=\"369\" y=\"170.5\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"382.5\" y=\"188.5\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">8</text><circle cx=\"45\" cy=\"166\" r=\"20\" fill=\"#22a05a\" stroke=\"#14532d\" stroke-width=\"2\"/><text x=\"45\" y=\"172\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">S</text><text x=\"45\" y=\"137\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 20</text><circle cx=\"170\" cy=\"51\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"170\" y=\"57\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">A</text><text x=\"170\" y=\"22\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 14</text><circle cx=\"150\" cy=\"236\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"150\" y=\"242\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">B</text><text x=\"150\" y=\"274\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 15</text><circle cx=\"280\" cy=\"86\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"280\" y=\"92\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">C</text><text x=\"280\" y=\"57\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 9</text><circle cx=\"315\" cy=\"211\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"315\" y=\"217\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">D</text><text x=\"315\" y=\"249\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 7</text><circle cx=\"450\" cy=\"156\" r=\"20\" fill=\"#d94343\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><text x=\"450\" y=\"162\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">M</text><text x=\"450\" y=\"127\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 0</text><rect x=\"20\" y=\"292\" width=\"14\" height=\"14\" fill=\"#22a05a\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"41\" y=\"304\" font-size=\"14\" fill=\"#111827\">Start</text><rect x=\"110\" y=\"292\" width=\"14\" height=\"14\" fill=\"#d94343\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"131\" y=\"304\" font-size=\"14\" fill=\"#111827\">Mål</text></svg><p>Kartan visar vandringsleder mellan fjällstugor. Talen vid lederna är längder i km, och vid varje stuga står fågelvägen till målet M i km. Leden mellan B och D går runt en sjö. En app söker den kortaste vägen från S till M med A*, med fågelvägen som h(n).</p><p>a) Vilket g(D) får D första gången D läggs in i kön?</p><p>b) Vilket g(D) har D när D tas ut?</p><p>c) Vilken väg hittar A*, och hur lång är den?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">B tas ut före A</p><p>f(B) = 7 + 15 = 22 och f(A) = 10 + 14 = 24. B har lägst f(n).</p></li><li><p class=\"facit-rubrik\">D läggs in via B</p><p>g(D) = 7 + 18 = 25 km.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25 km.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A och C tas ut</p><p>Efter B tas A ut, med f(A) = 24, och sedan C, med f(C) = 16 + 9 = 25.</p></li><li><p class=\"facit-rubrik\">Kortare väg via C</p><p>g(D) = 16 + 7 = 23 km, kortare än 25 km. Det nya värdet ersätter det gamla.</p></li><li><p class=\"facit-rubrik\">D tas ut</p><p>f(D) = 23 + 7 = 30 är lägst i kön.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 23 km.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">M läggs in via C</p><p>g(M) = 10 + 6 + 16 = 32 km.</p></li><li><p class=\"facit-rubrik\">Kortare via D</p><p>När D tas ut blir g(M) = 10 + 6 + 7 + 8 = 31 km. M tas sedan ut med f(M) = 31.</p></li><li><p class=\"facit-rubrik\">Bakåt från M</p><p>M fick sitt värde via D, D via C, C via A och A från S.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> S → A → C → D → M, 31 km.</p></div></div></div></div>",
+    "ledtrad": "<p>Leden runt sjön gör att den första vägen till D inte är den kortaste.</p>",
+    "spelIntro": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 482 316\" role=\"img\" aria-label=\"Vandringsleder med S, A, B, C, D och målet M. Kanter: S–A 10, S–B 7, A–C 6, B–D 18, C–D 7, C–M 16, D–M 8. h: S 20, A 14, B 15, C 9, D 7, M 0.\" style=\"width:100%;max-width:482px;height:auto\"><title>Vandringsleder med S, A, B, C, D och målet M. Kanter: S–A 10, S–B 7, A–C 6, B–D 18, C–D 7, C–M 16, D–M 8. h: S 20, A 14, B 15, C 9, D 7, M 0.</title><line x1=\"45\" y1=\"166\" x2=\"170\" y2=\"51\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"45\" y1=\"166\" x2=\"150\" y2=\"236\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"170\" y1=\"51\" x2=\"280\" y2=\"86\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"150\" y1=\"236\" x2=\"315\" y2=\"211\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"280\" y1=\"86\" x2=\"315\" y2=\"211\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"280\" y1=\"86\" x2=\"450\" y2=\"156\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"315\" y1=\"211\" x2=\"450\" y2=\"156\" stroke=\"#64748b\" stroke-width=\"2.5\"/><rect x=\"89.5\" y=\"95.5\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"107.5\" y=\"113.5\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">10</text><rect x=\"84\" y=\"188\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"97.5\" y=\"206\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">7</text><rect x=\"211.5\" y=\"55.5\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"225\" y=\"73.5\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">6</text><rect x=\"214.5\" y=\"210.5\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"232.5\" y=\"228.5\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">18</text><rect x=\"284\" y=\"135.5\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"297.5\" y=\"153.5\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">7</text><rect x=\"347\" y=\"108\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"365\" y=\"126\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">16</text><rect x=\"369\" y=\"170.5\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"382.5\" y=\"188.5\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">8</text><circle cx=\"45\" cy=\"166\" r=\"20\" fill=\"#22a05a\" stroke=\"#14532d\" stroke-width=\"2\"/><text x=\"45\" y=\"172\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">S</text><text x=\"45\" y=\"137\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 20</text><circle cx=\"170\" cy=\"51\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"170\" y=\"57\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">A</text><text x=\"170\" y=\"22\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 14</text><circle cx=\"150\" cy=\"236\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"150\" y=\"242\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">B</text><text x=\"150\" y=\"274\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 15</text><circle cx=\"280\" cy=\"86\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"280\" y=\"92\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">C</text><text x=\"280\" y=\"57\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 9</text><circle cx=\"315\" cy=\"211\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"315\" y=\"217\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">D</text><text x=\"315\" y=\"249\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 7</text><circle cx=\"450\" cy=\"156\" r=\"20\" fill=\"#d94343\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><text x=\"450\" y=\"162\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">M</text><text x=\"450\" y=\"127\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 0</text><rect x=\"20\" y=\"292\" width=\"14\" height=\"14\" fill=\"#22a05a\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"41\" y=\"304\" font-size=\"14\" fill=\"#111827\">Start</text><rect x=\"110\" y=\"292\" width=\"14\" height=\"14\" fill=\"#d94343\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"131\" y=\"304\" font-size=\"14\" fill=\"#111827\">Mål</text></svg><p>Kartan visar vandringsleder mellan fjällstugor. Talen vid lederna är längder i km, och vid varje stuga står fågelvägen till målet M i km. Leden mellan B och D går runt en sjö. En app söker den kortaste vägen från S till M med A*, med fågelvägen som h(n).</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Vilket g(D) får D första gången D läggs in i kön?</p>",
+        "ledtrad": "<p>Vilken av S:s grannar tas ut först? Därifrån läggs D in.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "numeriskt",
+        "rättSvar": 25,
+        "tolerans": 0,
+        "svarFormat": "numeriskt",
+        "svarEnhet": "km",
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">B tas ut före A</p><p>f(B) = 7 + 15 = 22 och f(A) = 10 + 14 = 24. B har lägst f(n).</p></li><li><p class=\"facit-rubrik\">D läggs in via B</p><p>g(D) = 7 + 18 = 25 km.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25 km.</p></div>"
+      },
+      {
+        "fraga": "<p>Vilket g(D) har D när D tas ut?</p>",
+        "ledtrad": "<p>Leden runt sjön är lång. Finns det en kortare väg till D via A och C?</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 3,
+        "arbetsinsats": 1,
+        "niva": "C",
+        "poang": "0/1/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "numeriskt",
+        "rättSvar": 23,
+        "tolerans": 0,
+        "svarFormat": "numeriskt",
+        "svarEnhet": "km",
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A och C tas ut</p><p>Efter B tas A ut, med f(A) = 24, och sedan C, med f(C) = 16 + 9 = 25.</p></li><li><p class=\"facit-rubrik\">Kortare väg via C</p><p>g(D) = 16 + 7 = 23 km, kortare än 25 km. Det nya värdet ersätter det gamla.</p></li><li><p class=\"facit-rubrik\">D tas ut</p><p>f(D) = 23 + 7 = 30 är lägst i kön.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 23 km.</p></div>"
+      },
+      {
+        "fraga": "<p>Vilken väg hittar A*, och hur lång är den?</p>",
+        "ledtrad": "<p>M kan nås både från C och från D. Vilken väg ger M det lägsta g(M)?</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 3,
+        "arbetsinsats": 1,
+        "niva": "C",
+        "poang": "0/1/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "flera_delar",
+        "rättSvar": [
+          "S, A, C, D, M",
+          31
+        ],
+        "tolerans": [
+          null,
+          0
+        ],
+        "svarFormat": [
+          "namnordning",
+          "numeriskt"
+        ],
+        "svarEnhet": [
+          null,
+          "km"
+        ],
+        "svarEtiketter": [
+          "Vägen",
+          "Längd (km)"
+        ],
+        "svarsstruktur": "ordnad",
+        "kgInstruktion": "Skriv vägen med bokstäverna i ordning, åtskilda med kommatecken, från start till mål.",
+        "etikett": "c",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">M läggs in via C</p><p>g(M) = 10 + 6 + 16 = 32 km.</p></li><li><p class=\"facit-rubrik\">Kortare via D</p><p>När D tas ut blir g(M) = 10 + 6 + 7 + 8 = 31 km. M tas sedan ut med f(M) = 31.</p></li><li><p class=\"facit-rubrik\">Bakåt från M</p><p>M fick sitt värde via D, D via C, C via A och A från S.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> S → A → C → D → M, 31 km.</p></div>"
+      }
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt",
+      [
+        "namnordning",
+        "numeriskt"
+      ]
+    ],
+    "svarEnhet": [
+      "km",
+      "km",
+      [
+        null,
+        "km"
+      ]
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "2.191",
+    "kap": 2,
+    "omr": "astar_sokning",
+    "niva": "C",
+    "poang": "1/3/0",
+    "familj": "A* steg för steg",
+    "formaga": [
+      "procedur",
+      "begrepp",
+      "resonemang"
+    ],
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "Då blir h(n) aldrig större än den verkliga restiden kvar",
+      79,
+      88,
+      "S, B, C, A, M"
+    ],
+    "tolerans": [
+      null,
+      0,
+      0,
+      null
+    ],
+    "t": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 497 331\" role=\"img\" aria-label=\"Tågsträckor med S, A, B, C, D och målet M. Kanter: S–A 34, S–B 27, A–D 29, A–C 30, B–C 31, C–M 30, D–M 32. h: S 72, A 50, B 52, C 25, D 29, M 0.\" style=\"width:100%;max-width:497px;height:auto\"><title>Tågsträckor med S, A, B, C, D och målet M. Kanter: S–A 34, S–B 27, A–D 29, A–C 30, B–C 31, C–M 30, D–M 32. h: S 72, A 50, B 52, C 25, D 29, M 0.</title><line x1=\"30\" y1=\"166\" x2=\"180\" y2=\"51\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"30\" y1=\"166\" x2=\"165\" y2=\"251\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"180\" y1=\"51\" x2=\"330\" y2=\"51\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"180\" y1=\"51\" x2=\"310\" y2=\"171\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"165\" y1=\"251\" x2=\"310\" y2=\"171\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"310\" y1=\"171\" x2=\"465\" y2=\"161\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"330\" y1=\"51\" x2=\"465\" y2=\"161\" stroke=\"#64748b\" stroke-width=\"2.5\"/><rect x=\"87\" y=\"95.5\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"105\" y=\"113.5\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">34</text><rect x=\"79.5\" y=\"195.5\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"97.5\" y=\"213.5\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">27</text><rect x=\"237\" y=\"38\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"255\" y=\"56\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">29</text><rect x=\"227\" y=\"98\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"245\" y=\"116\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">30</text><rect x=\"219.5\" y=\"198\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"237.5\" y=\"216\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">31</text><rect x=\"369.5\" y=\"153\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"387.5\" y=\"171\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">30</text><rect x=\"379.5\" y=\"93\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"397.5\" y=\"111\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">32</text><circle cx=\"30\" cy=\"166\" r=\"20\" fill=\"#22a05a\" stroke=\"#14532d\" stroke-width=\"2\"/><text x=\"30\" y=\"172\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">S</text><text x=\"30\" y=\"137\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 72</text><circle cx=\"180\" cy=\"51\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"180\" y=\"57\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">A</text><text x=\"180\" y=\"22\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 50</text><circle cx=\"165\" cy=\"251\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"165\" y=\"257\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">B</text><text x=\"165\" y=\"289\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 52</text><circle cx=\"310\" cy=\"171\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"310\" y=\"177\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">C</text><text x=\"310\" y=\"209\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 25</text><circle cx=\"330\" cy=\"51\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"330\" y=\"57\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">D</text><text x=\"330\" y=\"22\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 29</text><circle cx=\"465\" cy=\"161\" r=\"20\" fill=\"#d94343\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><text x=\"465\" y=\"167\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">M</text><text x=\"465\" y=\"132\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 0</text><rect x=\"20\" y=\"307\" width=\"14\" height=\"14\" fill=\"#22a05a\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"41\" y=\"319\" font-size=\"14\" fill=\"#111827\">Start</text><rect x=\"110\" y=\"307\" width=\"14\" height=\"14\" fill=\"#d94343\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"131\" y=\"319\" font-size=\"14\" fill=\"#111827\">Mål</text></svg><p>Kartan visar tågsträckor mellan städer. Talen vid sträckorna är restider i minuter. Vid varje stad står h(n): fågelvägen till målet M delad med tågens högsta fart. Det är restiden i minuter om ett tåg kunde åka rakt mot M i högsta fart hela vägen. En reseplanerare söker den snabbaste resan från S till M med A*.</p><p>a) Varför räknas h(n) med tågens högsta fart?</p><p>b) Vilket f(B) får B när B läggs in i kön?</p><p>c) Hur lång restid har resan som A* hittar?</p><p>d) I vilken ordning tas städerna ut ur kön, fram till och med M?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den kortaste tänkbara restiden</p><p>Rakt fram i högsta fart är det snabbaste ett tåg kan ta sig till M. Den verkliga restiden kan bara bli lika lång eller längre.</p></li><li><p class=\"facit-rubrik\">Därför fungerar A*</p><p>När h(n) aldrig överskattar restiden kvar hittar A* den snabbaste resan.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Då blir h(n) aldrig större än den verkliga restiden kvar.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">f(n) = g(n) + h(n)</p><p>g(B) = 27 min och h(B) = 52 min. f(B) = 27 + 52 = 79.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 79.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Resan via B och C</p><p>27 + 31 + 30 = 88 minuter.</p></li><li><p class=\"facit-rubrik\">Ingen snabbare resa</p><p>A* tar ut M med f(M) = g(M) = 88. Ingen stad i kön har lägre f(n) då, och h(n) överskattar aldrig. Det finns alltså ingen snabbare resa.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 88 min.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från S</p><p>f(A) = 34 + 50 = 84 och f(B) = 27 + 52 = 79. B tas ut.</p></li><li><p class=\"facit-rubrik\">B tas ut</p><p>C får f(C) = 58 + 25 = 83, som är lägre än f(A) = 84.</p></li><li><p class=\"facit-rubrik\">C tas ut</p><p>M får f(M) = 88 + 0 = 88. Nu har A lägst f(n), 84.</p></li><li><p class=\"facit-rubrik\">A tas ut, sedan M</p><p>D får f(D) = 63 + 29 = 92. M har lägst f(n) och tas ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> S, B, C, A, M.</p></div></div></div></div>",
+    "ledtrad": "<p>h(n) är den kortaste tänkbara restiden kvar. A* tar alltid ut staden med lägst f(n) = g(n) + h(n).</p>",
+    "spelIntro": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 497 331\" role=\"img\" aria-label=\"Tågsträckor med S, A, B, C, D och målet M. Kanter: S–A 34, S–B 27, A–D 29, A–C 30, B–C 31, C–M 30, D–M 32. h: S 72, A 50, B 52, C 25, D 29, M 0.\" style=\"width:100%;max-width:497px;height:auto\"><title>Tågsträckor med S, A, B, C, D och målet M. Kanter: S–A 34, S–B 27, A–D 29, A–C 30, B–C 31, C–M 30, D–M 32. h: S 72, A 50, B 52, C 25, D 29, M 0.</title><line x1=\"30\" y1=\"166\" x2=\"180\" y2=\"51\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"30\" y1=\"166\" x2=\"165\" y2=\"251\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"180\" y1=\"51\" x2=\"330\" y2=\"51\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"180\" y1=\"51\" x2=\"310\" y2=\"171\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"165\" y1=\"251\" x2=\"310\" y2=\"171\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"310\" y1=\"171\" x2=\"465\" y2=\"161\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"330\" y1=\"51\" x2=\"465\" y2=\"161\" stroke=\"#64748b\" stroke-width=\"2.5\"/><rect x=\"87\" y=\"95.5\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"105\" y=\"113.5\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">34</text><rect x=\"79.5\" y=\"195.5\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"97.5\" y=\"213.5\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">27</text><rect x=\"237\" y=\"38\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"255\" y=\"56\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">29</text><rect x=\"227\" y=\"98\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"245\" y=\"116\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">30</text><rect x=\"219.5\" y=\"198\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"237.5\" y=\"216\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">31</text><rect x=\"369.5\" y=\"153\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"387.5\" y=\"171\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">30</text><rect x=\"379.5\" y=\"93\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"397.5\" y=\"111\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">32</text><circle cx=\"30\" cy=\"166\" r=\"20\" fill=\"#22a05a\" stroke=\"#14532d\" stroke-width=\"2\"/><text x=\"30\" y=\"172\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">S</text><text x=\"30\" y=\"137\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 72</text><circle cx=\"180\" cy=\"51\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"180\" y=\"57\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">A</text><text x=\"180\" y=\"22\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 50</text><circle cx=\"165\" cy=\"251\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"165\" y=\"257\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">B</text><text x=\"165\" y=\"289\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 52</text><circle cx=\"310\" cy=\"171\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"310\" y=\"177\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">C</text><text x=\"310\" y=\"209\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 25</text><circle cx=\"330\" cy=\"51\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"330\" y=\"57\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">D</text><text x=\"330\" y=\"22\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 29</text><circle cx=\"465\" cy=\"161\" r=\"20\" fill=\"#d94343\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><text x=\"465\" y=\"167\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">M</text><text x=\"465\" y=\"132\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 0</text><rect x=\"20\" y=\"307\" width=\"14\" height=\"14\" fill=\"#22a05a\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"41\" y=\"319\" font-size=\"14\" fill=\"#111827\">Start</text><rect x=\"110\" y=\"307\" width=\"14\" height=\"14\" fill=\"#d94343\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"131\" y=\"319\" font-size=\"14\" fill=\"#111827\">Mål</text></svg><p>Kartan visar tågsträckor mellan städer. Talen vid sträckorna är restider i minuter. Vid varje stad står h(n): fågelvägen till målet M delad med tågens högsta fart. Det är restiden i minuter om ett tåg kunde åka rakt mot M i högsta fart hela vägen. En reseplanerare söker den snabbaste resan från S till M med A*.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Varför räknas h(n) med tågens högsta fart?</p>",
+        "ledtrad": "<p>Kan en verklig resa någonsin gå snabbare än rakt fram i högsta fart?</p>",
+        "alternativ": [
+          {
+            "txt": "Då blir h(n) aldrig större än den verkliga restiden kvar",
+            "ratt": true,
+            "kommentar": "Ingen resa går snabbare än rakt fram i högsta fart. h(n) överskattar aldrig, och då hittar A* den snabbaste resan."
+          },
+          {
+            "txt": "Då blir h(n) så stort som möjligt",
+            "ratt": false,
+            "kommentar": "Ett för stort h(n) kan få A* att missa den snabbaste resan. Den högsta farten ger tvärtom ett litet h(n)."
+          },
+          {
+            "txt": "Tågen kör alltid i högsta fart",
+            "ratt": false,
+            "kommentar": "Tågen stannar och saktar in. Den verkliga restiden är oftast längre än h(n)."
+          },
+          {
+            "txt": "Då behövs inte g(n)",
+            "ratt": false,
+            "kommentar": "A* använder alltid både g(n) och h(n)."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 3,
+        "arbetsinsats": 1,
+        "niva": "C",
+        "poang": "0/1/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Då blir h(n) aldrig större än den verkliga restiden kvar",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den kortaste tänkbara restiden</p><p>Rakt fram i högsta fart är det snabbaste ett tåg kan ta sig till M. Den verkliga restiden kan bara bli lika lång eller längre.</p></li><li><p class=\"facit-rubrik\">Därför fungerar A*</p><p>När h(n) aldrig överskattar restiden kvar hittar A* den snabbaste resan.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Då blir h(n) aldrig större än den verkliga restiden kvar.</p><ul><li><strong>Då blir h(n) aldrig större än den verkliga restiden kvar:</strong> Ingen resa går snabbare än rakt fram i högsta fart. h(n) överskattar aldrig, och då hittar A* den snabbaste resan.</li><li><strong>Då blir h(n) så stort som möjligt:</strong> Ett för stort h(n) kan få A* att missa den snabbaste resan. Den högsta farten ger tvärtom ett litet h(n).</li><li><strong>Tågen kör alltid i högsta fart:</strong> Tågen stannar och saktar in. Den verkliga restiden är oftast längre än h(n).</li><li><strong>Då behövs inte g(n):</strong> A* använder alltid både g(n) och h(n).</li></ul></div>"
+      },
+      {
+        "fraga": "<p>Vilket f(B) får B när B läggs in i kön?</p>",
+        "ledtrad": "<p>Lägg ihop restiden från S till B och h(B).</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "numeriskt",
+        "rättSvar": 79,
+        "tolerans": 0,
+        "svarFormat": "numeriskt",
+        "svarEnhet": null,
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">f(n) = g(n) + h(n)</p><p>g(B) = 27 min och h(B) = 52 min. f(B) = 27 + 52 = 79.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 79.</p></div>"
+      },
+      {
+        "fraga": "<p>Hur lång restid har resan som A* hittar?</p>",
+        "ledtrad": "<p>Följ resan som ger M lägst g(M), och lägg ihop restiderna.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 3,
+        "arbetsinsats": 1,
+        "niva": "C",
+        "poang": "0/1/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "numeriskt",
+        "rättSvar": 88,
+        "tolerans": 0,
+        "svarFormat": "numeriskt",
+        "svarEnhet": "min",
+        "etikett": "c",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Resan via B och C</p><p>27 + 31 + 30 = 88 minuter.</p></li><li><p class=\"facit-rubrik\">Ingen snabbare resa</p><p>A* tar ut M med f(M) = g(M) = 88. Ingen stad i kön har lägre f(n) då, och h(n) överskattar aldrig. Det finns alltså ingen snabbare resa.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 88 min.</p></div>"
+      },
+      {
+        "fraga": "<p>I vilken ordning tas städerna ut ur kön, fram till och med M?</p>",
+        "ledtrad": "<p>Jämför f(n) för alla städer i kön efter varje uttag, inte bara för grannarna till den senaste.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 3,
+        "arbetsinsats": 1,
+        "niva": "C",
+        "poang": "0/1/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "kort_text",
+        "rättSvar": "S, B, C, A, M",
+        "tolerans": null,
+        "svarFormat": "namnordning",
+        "svarEnhet": null,
+        "kgInstruktion": "Skriv bokstäverna i ordning, åtskilda med kommatecken.",
+        "etikett": "d",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från S</p><p>f(A) = 34 + 50 = 84 och f(B) = 27 + 52 = 79. B tas ut.</p></li><li><p class=\"facit-rubrik\">B tas ut</p><p>C får f(C) = 58 + 25 = 83, som är lägre än f(A) = 84.</p></li><li><p class=\"facit-rubrik\">C tas ut</p><p>M får f(M) = 88 + 0 = 88. Nu har A lägst f(n), 84.</p></li><li><p class=\"facit-rubrik\">A tas ut, sedan M</p><p>D får f(D) = 63 + 29 = 92. M har lägst f(n) och tas ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> S, B, C, A, M.</p></div>"
+      }
+    ],
+    "svarFormat": [
+      null,
+      "numeriskt",
+      "numeriskt",
+      "namnordning"
+    ],
+    "svarEnhet": [
+      null,
+      null,
+      "min",
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ]
+  },
+  {
+    "id": "2.192",
+    "kap": 2,
+    "omr": "astar_sokning",
+    "niva": "C",
+    "poang": "2/2/0",
+    "familj": "Girig bäst först jämfört med A*",
+    "formaga": [
+      "procedur",
+      "resonemang"
+    ],
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "S, A, B, M",
+      32,
+      "S, C, D, M",
+      "Den väljer efter fågelvägen kvar och räknar inte med hur lång vägen dit är"
+    ],
+    "tolerans": [
+      null,
+      0,
+      null,
+      null
+    ],
+    "t": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 492 331\" role=\"img\" aria-label=\"Cykelvägar runt en sjö med S, A, B, C, D och målet M. Kanter: S–A 10, S–C 8, A–B 9, B–M 13, C–D 9, D–M 12. h: S 21, A 14, B 8, C 15, D 8, M 0.\" style=\"width:100%;max-width:492px;height:auto\"><title>Cykelvägar runt en sjö med S, A, B, C, D och målet M. Kanter: S–A 10, S–C 8, A–B 9, B–M 13, C–D 9, D–M 12. h: S 21, A 14, B 8, C 15, D 8, M 0.</title><line x1=\"40\" y1=\"136\" x2=\"180\" y2=\"51\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"40\" y1=\"136\" x2=\"160\" y2=\"236\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"180\" y1=\"51\" x2=\"300\" y2=\"116\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"300\" y1=\"116\" x2=\"460\" y2=\"146\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"160\" y1=\"236\" x2=\"325\" y2=\"251\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"325\" y1=\"251\" x2=\"460\" y2=\"146\" stroke=\"#64748b\" stroke-width=\"2.5\"/><rect x=\"92\" y=\"80.5\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"110\" y=\"98.5\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">10</text><rect x=\"86.5\" y=\"173\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"100\" y=\"191\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">8</text><rect x=\"226.5\" y=\"70.5\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"240\" y=\"88.5\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">9</text><rect x=\"362\" y=\"118\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"380\" y=\"136\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">13</text><rect x=\"229\" y=\"230.5\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"242.5\" y=\"248.5\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">9</text><rect x=\"374.5\" y=\"185.5\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"392.5\" y=\"203.5\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">12</text><circle cx=\"40\" cy=\"136\" r=\"20\" fill=\"#22a05a\" stroke=\"#14532d\" stroke-width=\"2\"/><text x=\"40\" y=\"142\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">S</text><text x=\"40\" y=\"107\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 21</text><circle cx=\"180\" cy=\"51\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"180\" y=\"57\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">A</text><text x=\"180\" y=\"22\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 14</text><circle cx=\"300\" cy=\"116\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"300\" y=\"122\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">B</text><text x=\"300\" y=\"87\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 8</text><circle cx=\"160\" cy=\"236\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"160\" y=\"242\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">C</text><text x=\"160\" y=\"274\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 15</text><circle cx=\"325\" cy=\"251\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"325\" y=\"257\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">D</text><text x=\"325\" y=\"289\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 8</text><circle cx=\"460\" cy=\"146\" r=\"20\" fill=\"#d94343\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><text x=\"460\" y=\"152\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">M</text><text x=\"460\" y=\"117\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 0</text><rect x=\"20\" y=\"307\" width=\"14\" height=\"14\" fill=\"#22a05a\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"41\" y=\"319\" font-size=\"14\" fill=\"#111827\">Start</text><rect x=\"110\" y=\"307\" width=\"14\" height=\"14\" fill=\"#d94343\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"131\" y=\"319\" font-size=\"14\" fill=\"#111827\">Mål</text></svg><p>Kartan visar cykelvägar i en stad med en sjö i mitten. Talen vid vägarna är längder i km, och vid varje plats står fågelvägen till målet M i km. Ett cykelbud jämför två sökmetoder: girig bäst först, som tar ut den plats som har lägst h(n), och A*, som tar ut den plats som har lägst f(n) = g(n) + h(n).</p><p>a) Vilken väg hittar girig bäst först?</p><p>b) Hur lång är vägen som girig bäst först hittar?</p><p>c) Vilken väg hittar A*?</p><p>d) Varför hittar girig bäst först inte den kortaste vägen här? Motivera.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från S</p><p>h(A) = 14 och h(C) = 15. A verkar närmast målet.</p></li><li><p class=\"facit-rubrik\">Från A</p><p>B har h(B) = 8, lägre än h(C) = 15.</p></li><li><p class=\"facit-rubrik\">Från B</p><p>M har h(M) = 0 och tas ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> S, A, B, M.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägg ihop vägarna</p><p>S → A → B → M: 10 + 9 + 13 = 32 km.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 32 km.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från S</p><p>f(A) = 10 + 14 = 24 och f(C) = 8 + 15 = 23. C tas ut.</p></li><li><p class=\"facit-rubrik\">C och A</p><p>D får f(D) = 17 + 8 = 25. A har lägre f(n), 24, och tas ut. B får f(B) = 19 + 8 = 27.</p></li><li><p class=\"facit-rubrik\">D tas ut</p><p>M får f(M) = 29 + 0 = 29.</p></li><li><p class=\"facit-rubrik\">B och sedan M</p><p>B tas ut med f(B) = 27. Via B blir g(M) = 32, längre än 29. M tas ut med f(M) = 29.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> S, C, D, M.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bara h(n)</p><p>Girig bäst först går mot den plats som ser närmast ut, oavsett hur lång vägen blir.</p></li><li><p class=\"facit-rubrik\">Sjön</p><p>Vägen B–M är 13 km fast fågelvägen från B bara är 8 km. Det ser girig bäst först inte i förväg.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den väljer efter fågelvägen kvar och räknar inte med hur lång vägen dit är.</p></div></div></div></div>",
+    "ledtrad": "<p>Girig bäst först tittar bara på h(n). A* lägger också till g(n), vägen hittills.</p>",
+    "spelIntro": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 492 331\" role=\"img\" aria-label=\"Cykelvägar runt en sjö med S, A, B, C, D och målet M. Kanter: S–A 10, S–C 8, A–B 9, B–M 13, C–D 9, D–M 12. h: S 21, A 14, B 8, C 15, D 8, M 0.\" style=\"width:100%;max-width:492px;height:auto\"><title>Cykelvägar runt en sjö med S, A, B, C, D och målet M. Kanter: S–A 10, S–C 8, A–B 9, B–M 13, C–D 9, D–M 12. h: S 21, A 14, B 8, C 15, D 8, M 0.</title><line x1=\"40\" y1=\"136\" x2=\"180\" y2=\"51\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"40\" y1=\"136\" x2=\"160\" y2=\"236\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"180\" y1=\"51\" x2=\"300\" y2=\"116\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"300\" y1=\"116\" x2=\"460\" y2=\"146\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"160\" y1=\"236\" x2=\"325\" y2=\"251\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"325\" y1=\"251\" x2=\"460\" y2=\"146\" stroke=\"#64748b\" stroke-width=\"2.5\"/><rect x=\"92\" y=\"80.5\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"110\" y=\"98.5\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">10</text><rect x=\"86.5\" y=\"173\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"100\" y=\"191\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">8</text><rect x=\"226.5\" y=\"70.5\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"240\" y=\"88.5\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">9</text><rect x=\"362\" y=\"118\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"380\" y=\"136\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">13</text><rect x=\"229\" y=\"230.5\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"242.5\" y=\"248.5\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">9</text><rect x=\"374.5\" y=\"185.5\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"392.5\" y=\"203.5\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">12</text><circle cx=\"40\" cy=\"136\" r=\"20\" fill=\"#22a05a\" stroke=\"#14532d\" stroke-width=\"2\"/><text x=\"40\" y=\"142\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">S</text><text x=\"40\" y=\"107\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 21</text><circle cx=\"180\" cy=\"51\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"180\" y=\"57\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">A</text><text x=\"180\" y=\"22\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 14</text><circle cx=\"300\" cy=\"116\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"300\" y=\"122\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">B</text><text x=\"300\" y=\"87\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 8</text><circle cx=\"160\" cy=\"236\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"160\" y=\"242\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">C</text><text x=\"160\" y=\"274\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 15</text><circle cx=\"325\" cy=\"251\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"325\" y=\"257\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">D</text><text x=\"325\" y=\"289\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 8</text><circle cx=\"460\" cy=\"146\" r=\"20\" fill=\"#d94343\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><text x=\"460\" y=\"152\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">M</text><text x=\"460\" y=\"117\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 0</text><rect x=\"20\" y=\"307\" width=\"14\" height=\"14\" fill=\"#22a05a\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"41\" y=\"319\" font-size=\"14\" fill=\"#111827\">Start</text><rect x=\"110\" y=\"307\" width=\"14\" height=\"14\" fill=\"#d94343\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"131\" y=\"319\" font-size=\"14\" fill=\"#111827\">Mål</text></svg><p>Kartan visar cykelvägar i en stad med en sjö i mitten. Talen vid vägarna är längder i km, och vid varje plats står fågelvägen till målet M i km. Ett cykelbud jämför två sökmetoder: girig bäst först, som tar ut den plats som har lägst h(n), och A*, som tar ut den plats som har lägst f(n) = g(n) + h(n).</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Vilken väg hittar girig bäst först?</p>",
+        "ledtrad": "<p>Ta alltid ut platsen med lägst fågelväg kvar. Vägen hittills spelar ingen roll.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "kort_text",
+        "rättSvar": "S, A, B, M",
+        "tolerans": null,
+        "svarFormat": "namnordning",
+        "svarEnhet": null,
+        "kgInstruktion": "Skriv platserna i ordning från S till M, åtskilda med kommatecken.",
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från S</p><p>h(A) = 14 och h(C) = 15. A verkar närmast målet.</p></li><li><p class=\"facit-rubrik\">Från A</p><p>B har h(B) = 8, lägre än h(C) = 15.</p></li><li><p class=\"facit-rubrik\">Från B</p><p>M har h(M) = 0 och tas ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> S, A, B, M.</p></div>"
+      },
+      {
+        "fraga": "<p>Hur lång är vägen som girig bäst först hittar?</p>",
+        "ledtrad": "<p>Lägg ihop längderna längs vägen som girig bäst först valde.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "numeriskt",
+        "rättSvar": 32,
+        "tolerans": 0,
+        "svarFormat": "numeriskt",
+        "svarEnhet": "km",
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägg ihop vägarna</p><p>S → A → B → M: 10 + 9 + 13 = 32 km.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 32 km.</p></div>"
+      },
+      {
+        "fraga": "<p>Vilken väg hittar A*?</p>",
+        "ledtrad": "<p>Räkna f(n) = g(n) + h(n). Vilken väg runt sjön ger lägst f(M)?</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 3,
+        "arbetsinsats": 1,
+        "niva": "C",
+        "poang": "0/1/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "kort_text",
+        "rättSvar": "S, C, D, M",
+        "tolerans": null,
+        "svarFormat": "namnordning",
+        "svarEnhet": null,
+        "kgInstruktion": "Skriv platserna i ordning från S till M, åtskilda med kommatecken.",
+        "etikett": "c",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från S</p><p>f(A) = 10 + 14 = 24 och f(C) = 8 + 15 = 23. C tas ut.</p></li><li><p class=\"facit-rubrik\">C och A</p><p>D får f(D) = 17 + 8 = 25. A har lägre f(n), 24, och tas ut. B får f(B) = 19 + 8 = 27.</p></li><li><p class=\"facit-rubrik\">D tas ut</p><p>M får f(M) = 29 + 0 = 29.</p></li><li><p class=\"facit-rubrik\">B och sedan M</p><p>B tas ut med f(B) = 27. Via B blir g(M) = 32, längre än 29. M tas ut med f(M) = 29.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> S, C, D, M.</p></div>"
+      },
+      {
+        "fraga": "<p>Varför hittar girig bäst först inte den kortaste vägen här?</p>",
+        "ledtrad": "<p>Vad tar girig bäst först hänsyn till, och vad struntar den i?</p>",
+        "alternativ": [
+          {
+            "txt": "Den väljer efter fågelvägen kvar och räknar inte med hur lång vägen dit är",
+            "ratt": true,
+            "kommentar": "Girig bäst först tittar bara på h(n). Vägen från B till M går runt sjön och är mycket längre än fågelvägen."
+          },
+          {
+            "txt": "Fågelvägen är fel uppmätt",
+            "ratt": false,
+            "kommentar": "Fågelvägen är rätt, men den säger inget om att vägen från B går runt sjön."
+          },
+          {
+            "txt": "Den undersöker för många platser",
+            "ratt": false,
+            "kommentar": "Girig bäst först undersöker färre platser än A*. Problemet är att den inte jämför vägarnas längd."
+          },
+          {
+            "txt": "A* använder en annan karta",
+            "ratt": false,
+            "kommentar": "Båda metoderna använder samma karta. A* räknar också med g(n), vägen hittills."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 3,
+        "arbetsinsats": 1,
+        "niva": "C",
+        "poang": "0/1/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Den väljer efter fågelvägen kvar och räknar inte med hur lång vägen dit är",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "d",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bara h(n)</p><p>Girig bäst först går mot den plats som ser närmast ut, oavsett hur lång vägen blir.</p></li><li><p class=\"facit-rubrik\">Sjön</p><p>Vägen B–M är 13 km fast fågelvägen från B bara är 8 km. Det ser girig bäst först inte i förväg.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den väljer efter fågelvägen kvar och räknar inte med hur lång vägen dit är.</p><ul><li><strong>Den väljer efter fågelvägen kvar och räknar inte med hur lång vägen dit är:</strong> Girig bäst först tittar bara på h(n). Vägen från B till M går runt sjön och är mycket längre än fågelvägen.</li><li><strong>Fågelvägen är fel uppmätt:</strong> Fågelvägen är rätt, men den säger inget om att vägen från B går runt sjön.</li><li><strong>Den undersöker för många platser:</strong> Girig bäst först undersöker färre platser än A*. Problemet är att den inte jämför vägarnas längd.</li><li><strong>A* använder en annan karta:</strong> Båda metoderna använder samma karta. A* räknar också med g(n), vägen hittills.</li></ul></div>"
+      }
+    ],
+    "svarFormat": [
+      "namnordning",
+      "numeriskt",
+      "namnordning",
+      null
+    ],
+    "svarEnhet": [
+      null,
+      "km",
+      null,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ]
+  },
+  {
+    "id": "2.193",
+    "kap": 2,
+    "omr": "astar_sokning",
+    "niva": "C",
+    "poang": "2/1/0",
+    "familj": "A* steg för steg",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      [
+        26,
+        20,
+        27
+      ],
+      [
+        "S, B, D, M",
+        23
+      ],
+      "A, C, E"
+    ],
+    "tolerans": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        null,
+        0
+      ],
+      null
+    ],
+    "t": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 462 371\" role=\"img\" aria-label=\"Båtrutter med S, A, B, C, D, E och målet M. Kanter: S–A 12, S–B 7, S–C 13, A–D 11, B–D 8, B–E 12, C–E 10, D–M 8, E–M 8. h: S 20, A 14, B 13, C 14, D 6, E 7, M 0.\" style=\"width:100%;max-width:462px;height:auto\"><title>Båtrutter med S, A, B, C, D, E och målet M. Kanter: S–A 12, S–B 7, S–C 13, A–D 11, B–D 8, B–E 12, C–E 10, D–M 8, E–M 8. h: S 20, A 14, B 13, C 14, D 6, E 7, M 0.</title><line x1=\"30\" y1=\"166\" x2=\"160\" y2=\"51\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"30\" y1=\"166\" x2=\"165\" y2=\"171\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"30\" y1=\"166\" x2=\"160\" y2=\"291\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"160\" y1=\"51\" x2=\"300\" y2=\"111\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"165\" y1=\"171\" x2=\"300\" y2=\"111\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"165\" y1=\"171\" x2=\"315\" y2=\"261\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"160\" y1=\"291\" x2=\"315\" y2=\"261\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"300\" y1=\"111\" x2=\"430\" y2=\"161\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"315\" y1=\"261\" x2=\"430\" y2=\"161\" stroke=\"#64748b\" stroke-width=\"2.5\"/><rect x=\"77\" y=\"95.5\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"95\" y=\"113.5\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">12</text><rect x=\"84\" y=\"155.5\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"97.5\" y=\"173.5\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">7</text><rect x=\"77\" y=\"215.5\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"95\" y=\"233.5\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">13</text><rect x=\"212\" y=\"68\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"230\" y=\"86\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">11</text><rect x=\"219\" y=\"128\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"232.5\" y=\"146\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">8</text><rect x=\"222\" y=\"203\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"240\" y=\"221\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">12</text><rect x=\"219.5\" y=\"263\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"237.5\" y=\"281\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">10</text><rect x=\"351.5\" y=\"123\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"365\" y=\"141\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">8</text><rect x=\"359\" y=\"198\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"372.5\" y=\"216\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">8</text><circle cx=\"30\" cy=\"166\" r=\"20\" fill=\"#22a05a\" stroke=\"#14532d\" stroke-width=\"2\"/><text x=\"30\" y=\"172\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">S</text><text x=\"30\" y=\"137\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 20</text><circle cx=\"160\" cy=\"51\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"160\" y=\"57\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">A</text><text x=\"160\" y=\"22\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 14</text><circle cx=\"165\" cy=\"171\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"165\" y=\"177\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">B</text><text x=\"131\" y=\"145\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 13</text><circle cx=\"160\" cy=\"291\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"160\" y=\"297\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">C</text><text x=\"160\" y=\"329\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 14</text><circle cx=\"300\" cy=\"111\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"300\" y=\"117\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">D</text><text x=\"300\" y=\"82\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 6</text><circle cx=\"315\" cy=\"261\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"315\" y=\"267\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">E</text><text x=\"315\" y=\"299\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 7</text><circle cx=\"430\" cy=\"161\" r=\"20\" fill=\"#d94343\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><text x=\"430\" y=\"167\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">M</text><text x=\"430\" y=\"132\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 0</text><rect x=\"20\" y=\"347\" width=\"14\" height=\"14\" fill=\"#22a05a\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"41\" y=\"359\" font-size=\"14\" fill=\"#111827\">Start</text><rect x=\"110\" y=\"347\" width=\"14\" height=\"14\" fill=\"#d94343\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"131\" y=\"359\" font-size=\"14\" fill=\"#111827\">Mål</text></svg><p>Kartan visar båtrutter mellan öar i en skärgård. Talen vid rutterna är längder i km, och vid varje ö står fågelvägen till målet M i km. En båtapp söker den kortaste rutten från S till M med A*, med fågelvägen som h(n).</p><p>a) Vilka f(n) får A, B och C när S tas ut?</p><p>b) Vilken rutt hittar A*, och hur lång är den?</p><p>c) Vilka öar läggs in i kön men tas aldrig ut?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">f(n) = g(n) + h(n) för varje granne</p><p>f(A) = 12 + 14 = 26, f(B) = 7 + 13 = 20 och f(C) = 13 + 14 = 27.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> f(A) = 26, f(B) = 20, f(C) = 27.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">B tas ut</p><p>B har lägst f(n). Via B får D f(D) = 15 + 6 = 21 och E f(E) = 19 + 7 = 26.</p></li><li><p class=\"facit-rubrik\">D tas ut, sedan M</p><p>Via D får M f(M) = 23 + 0 = 23, lägst i kön.</p></li><li><p class=\"facit-rubrik\">Rutten</p><p>S → B → D → M: 7 + 8 + 8 = 23 km.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> S → B → D → M, 23 km.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kön när M tas ut</p><p>A med f(A) = 26, C med f(C) = 27 och E med f(E) = 26 ligger kvar. M har lägre f(n), 23.</p></li><li><p class=\"facit-rubrik\">Sökningen stoppar</p><p>När målet tas ut stoppar A*, så de tre öarna tas aldrig ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Öarna A, C och E.</p></div></div></div></div>",
+    "ledtrad": "<p>A* tar ut den ö som har lägst f(n) och stoppar när M tas ut. Öar med högre f(n) kan bli kvar i kön.</p>",
+    "spelIntro": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 462 371\" role=\"img\" aria-label=\"Båtrutter med S, A, B, C, D, E och målet M. Kanter: S–A 12, S–B 7, S–C 13, A–D 11, B–D 8, B–E 12, C–E 10, D–M 8, E–M 8. h: S 20, A 14, B 13, C 14, D 6, E 7, M 0.\" style=\"width:100%;max-width:462px;height:auto\"><title>Båtrutter med S, A, B, C, D, E och målet M. Kanter: S–A 12, S–B 7, S–C 13, A–D 11, B–D 8, B–E 12, C–E 10, D–M 8, E–M 8. h: S 20, A 14, B 13, C 14, D 6, E 7, M 0.</title><line x1=\"30\" y1=\"166\" x2=\"160\" y2=\"51\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"30\" y1=\"166\" x2=\"165\" y2=\"171\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"30\" y1=\"166\" x2=\"160\" y2=\"291\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"160\" y1=\"51\" x2=\"300\" y2=\"111\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"165\" y1=\"171\" x2=\"300\" y2=\"111\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"165\" y1=\"171\" x2=\"315\" y2=\"261\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"160\" y1=\"291\" x2=\"315\" y2=\"261\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"300\" y1=\"111\" x2=\"430\" y2=\"161\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"315\" y1=\"261\" x2=\"430\" y2=\"161\" stroke=\"#64748b\" stroke-width=\"2.5\"/><rect x=\"77\" y=\"95.5\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"95\" y=\"113.5\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">12</text><rect x=\"84\" y=\"155.5\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"97.5\" y=\"173.5\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">7</text><rect x=\"77\" y=\"215.5\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"95\" y=\"233.5\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">13</text><rect x=\"212\" y=\"68\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"230\" y=\"86\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">11</text><rect x=\"219\" y=\"128\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"232.5\" y=\"146\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">8</text><rect x=\"222\" y=\"203\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"240\" y=\"221\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">12</text><rect x=\"219.5\" y=\"263\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"237.5\" y=\"281\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">10</text><rect x=\"351.5\" y=\"123\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"365\" y=\"141\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">8</text><rect x=\"359\" y=\"198\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"372.5\" y=\"216\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">8</text><circle cx=\"30\" cy=\"166\" r=\"20\" fill=\"#22a05a\" stroke=\"#14532d\" stroke-width=\"2\"/><text x=\"30\" y=\"172\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">S</text><text x=\"30\" y=\"137\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 20</text><circle cx=\"160\" cy=\"51\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"160\" y=\"57\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">A</text><text x=\"160\" y=\"22\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 14</text><circle cx=\"165\" cy=\"171\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"165\" y=\"177\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">B</text><text x=\"131\" y=\"145\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 13</text><circle cx=\"160\" cy=\"291\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"160\" y=\"297\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">C</text><text x=\"160\" y=\"329\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 14</text><circle cx=\"300\" cy=\"111\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"300\" y=\"117\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">D</text><text x=\"300\" y=\"82\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 6</text><circle cx=\"315\" cy=\"261\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"315\" y=\"267\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">E</text><text x=\"315\" y=\"299\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 7</text><circle cx=\"430\" cy=\"161\" r=\"20\" fill=\"#d94343\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><text x=\"430\" y=\"167\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">M</text><text x=\"430\" y=\"132\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 0</text><rect x=\"20\" y=\"347\" width=\"14\" height=\"14\" fill=\"#22a05a\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"41\" y=\"359\" font-size=\"14\" fill=\"#111827\">Start</text><rect x=\"110\" y=\"347\" width=\"14\" height=\"14\" fill=\"#d94343\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"131\" y=\"359\" font-size=\"14\" fill=\"#111827\">Mål</text></svg><p>Kartan visar båtrutter mellan öar i en skärgård. Talen vid rutterna är längder i km, och vid varje ö står fågelvägen till målet M i km. En båtapp söker den kortaste rutten från S till M med A*, med fågelvägen som h(n).</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Vilka f(n) får A, B och C när S tas ut?</p>",
+        "ledtrad": "<p>g(n) är rutten från S, och h(n) står vid ön.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "flera_delar",
+        "rättSvar": [
+          26,
+          20,
+          27
+        ],
+        "tolerans": [
+          0,
+          0,
+          0
+        ],
+        "svarFormat": [
+          "numeriskt",
+          "numeriskt",
+          "numeriskt"
+        ],
+        "svarEnhet": [
+          null,
+          null,
+          null
+        ],
+        "svarEtiketter": [
+          "f(A)",
+          "f(B)",
+          "f(C)"
+        ],
+        "svarsstruktur": "ordnad",
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">f(n) = g(n) + h(n) för varje granne</p><p>f(A) = 12 + 14 = 26, f(B) = 7 + 13 = 20 och f(C) = 13 + 14 = 27.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> f(A) = 26, f(B) = 20, f(C) = 27.</p></div>"
+      },
+      {
+        "fraga": "<p>Vilken rutt hittar A*, och hur lång är den?</p>",
+        "ledtrad": "<p>Börja med ön som har lägst f(n), och räkna f(n) för dess grannar.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "flera_delar",
+        "rättSvar": [
+          "S, B, D, M",
+          23
+        ],
+        "tolerans": [
+          null,
+          0
+        ],
+        "svarFormat": [
+          "namnordning",
+          "numeriskt"
+        ],
+        "svarEnhet": [
+          null,
+          "km"
+        ],
+        "svarEtiketter": [
+          "Vägen",
+          "Längd (km)"
+        ],
+        "svarsstruktur": "ordnad",
+        "kgInstruktion": "Skriv vägen med bokstäverna i ordning, åtskilda med kommatecken, från start till mål.",
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">B tas ut</p><p>B har lägst f(n). Via B får D f(D) = 15 + 6 = 21 och E f(E) = 19 + 7 = 26.</p></li><li><p class=\"facit-rubrik\">D tas ut, sedan M</p><p>Via D får M f(M) = 23 + 0 = 23, lägst i kön.</p></li><li><p class=\"facit-rubrik\">Rutten</p><p>S → B → D → M: 7 + 8 + 8 = 23 km.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> S → B → D → M, 23 km.</p></div>"
+      },
+      {
+        "fraga": "<p>Vilka öar läggs in i kön men tas aldrig ut?</p>",
+        "ledtrad": "<p>Vilka öar ligger kvar i kön när M har lägst f(n)?</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 3,
+        "arbetsinsats": 1,
+        "niva": "C",
+        "poang": "0/1/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "kort_text",
+        "rättSvar": "A, C, E",
+        "tolerans": null,
+        "svarFormat": "namnmangd",
+        "svarEnhet": null,
+        "kgInstruktion": "Skriv bokstäverna, åtskilda med kommatecken.",
+        "etikett": "c",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kön när M tas ut</p><p>A med f(A) = 26, C med f(C) = 27 och E med f(E) = 26 ligger kvar. M har lägre f(n), 23.</p></li><li><p class=\"facit-rubrik\">Sökningen stoppar</p><p>När målet tas ut stoppar A*, så de tre öarna tas aldrig ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Öarna A, C och E.</p></div>"
+      }
+    ],
+    "svarFormat": [
+      [
+        "numeriskt",
+        "numeriskt",
+        "numeriskt"
+      ],
+      [
+        "namnordning",
+        "numeriskt"
+      ],
+      "namnmangd"
+    ],
+    "svarEnhet": [
+      [
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        "km"
+      ],
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "2.194",
+    "kap": 2,
+    "omr": "astar_sokning",
+    "niva": "E",
+    "poang": "3/0/0",
+    "familj": "A* steg för steg",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      17,
+      16,
+      "Platsen C"
+    ],
+    "tolerans": [
+      0,
+      0,
+      null
+    ],
+    "t": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 467 281\" role=\"img\" aria-label=\"Gångar i ett lager med S, A, B, C och målet M. Kanter: S–A 8, S–B 17, A–B 8, A–C 12, B–C 10, C–M 6. h: S 20, A 14, B 11, C 5, M 0.\" style=\"width:100%;max-width:467px;height:auto\"><title>Gångar i ett lager med S, A, B, C och målet M. Kanter: S–A 8, S–B 17, A–B 8, A–C 12, B–C 10, C–M 6. h: S 20, A 14, B 11, C 5, M 0.</title><line x1=\"30\" y1=\"126\" x2=\"170\" y2=\"51\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"30\" y1=\"126\" x2=\"210\" y2=\"201\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"170\" y1=\"51\" x2=\"210\" y2=\"201\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"170\" y1=\"51\" x2=\"330\" y2=\"101\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"210\" y1=\"201\" x2=\"330\" y2=\"101\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"330\" y1=\"101\" x2=\"435\" y2=\"151\" stroke=\"#64748b\" stroke-width=\"2.5\"/><rect x=\"86.5\" y=\"75.5\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"100\" y=\"93.5\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">8</text><rect x=\"102\" y=\"150.5\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"120\" y=\"168.5\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">17</text><rect x=\"176.5\" y=\"113\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"190\" y=\"131\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">8</text><rect x=\"232\" y=\"63\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"250\" y=\"81\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">12</text><rect x=\"252\" y=\"138\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"270\" y=\"156\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">10</text><rect x=\"369\" y=\"113\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"382.5\" y=\"131\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">6</text><circle cx=\"30\" cy=\"126\" r=\"20\" fill=\"#22a05a\" stroke=\"#14532d\" stroke-width=\"2\"/><text x=\"30\" y=\"132\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">S</text><text x=\"30\" y=\"97\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 20</text><circle cx=\"170\" cy=\"51\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"170\" y=\"57\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">A</text><text x=\"170\" y=\"22\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 14</text><circle cx=\"210\" cy=\"201\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"210\" y=\"207\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">B</text><text x=\"210\" y=\"239\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 11</text><circle cx=\"330\" cy=\"101\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"330\" y=\"107\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">C</text><text x=\"330\" y=\"72\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 5</text><circle cx=\"435\" cy=\"151\" r=\"20\" fill=\"#d94343\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><text x=\"435\" y=\"157\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">M</text><text x=\"435\" y=\"122\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 0</text><rect x=\"20\" y=\"257\" width=\"14\" height=\"14\" fill=\"#22a05a\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"41\" y=\"269\" font-size=\"14\" fill=\"#111827\">Start</text><rect x=\"110\" y=\"257\" width=\"14\" height=\"14\" fill=\"#d94343\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"131\" y=\"269\" font-size=\"14\" fill=\"#111827\">Mål</text></svg><p>Bilden visar gångar i ett lager. Talen vid gångarna är längder i meter, och vid varje plats står fågelvägen till målet M i meter. En lagerrobot söker den kortaste vägen från S till M med A*, med fågelvägen som h(n).</p><p>a) Vilket g(B) får B när S tas ut?</p><p>b) När A tas ut hittar roboten vägen S → A → B. Vilket g(B) sparar A* då?</p><p>c) Vilken plats tas ut direkt efter A?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Direkt från S</p><p>Gången S–B är 17 m, så g(B) = 17.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 17 m.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Via A</p><p>g(B) = 8 + 8 = 16 m.</p></li><li><p class=\"facit-rubrik\">Kortare än förut</p><p>16 m är kortare än 17 m, så A* ersätter det gamla värdet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 16 m.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kön efter A</p><p>B har g(B) = 16 och f(B) = 16 + 11 = 27. C har g(C) = 8 + 12 = 20 och f(C) = 20 + 5 = 25.</p></li><li><p class=\"facit-rubrik\">Lägst f(n)</p><p>C har lägst f(n) och tas ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Platsen C.</p></div></div></div></div>",
+    "ledtrad": "<p>g(n) kan bli mindre när A* hittar en kortare väg. Räkna alltid f(n) = g(n) + h(n) med det senaste g(n).</p>",
+    "spelIntro": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 467 281\" role=\"img\" aria-label=\"Gångar i ett lager med S, A, B, C och målet M. Kanter: S–A 8, S–B 17, A–B 8, A–C 12, B–C 10, C–M 6. h: S 20, A 14, B 11, C 5, M 0.\" style=\"width:100%;max-width:467px;height:auto\"><title>Gångar i ett lager med S, A, B, C och målet M. Kanter: S–A 8, S–B 17, A–B 8, A–C 12, B–C 10, C–M 6. h: S 20, A 14, B 11, C 5, M 0.</title><line x1=\"30\" y1=\"126\" x2=\"170\" y2=\"51\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"30\" y1=\"126\" x2=\"210\" y2=\"201\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"170\" y1=\"51\" x2=\"210\" y2=\"201\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"170\" y1=\"51\" x2=\"330\" y2=\"101\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"210\" y1=\"201\" x2=\"330\" y2=\"101\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"330\" y1=\"101\" x2=\"435\" y2=\"151\" stroke=\"#64748b\" stroke-width=\"2.5\"/><rect x=\"86.5\" y=\"75.5\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"100\" y=\"93.5\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">8</text><rect x=\"102\" y=\"150.5\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"120\" y=\"168.5\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">17</text><rect x=\"176.5\" y=\"113\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"190\" y=\"131\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">8</text><rect x=\"232\" y=\"63\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"250\" y=\"81\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">12</text><rect x=\"252\" y=\"138\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"270\" y=\"156\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">10</text><rect x=\"369\" y=\"113\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"382.5\" y=\"131\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">6</text><circle cx=\"30\" cy=\"126\" r=\"20\" fill=\"#22a05a\" stroke=\"#14532d\" stroke-width=\"2\"/><text x=\"30\" y=\"132\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">S</text><text x=\"30\" y=\"97\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 20</text><circle cx=\"170\" cy=\"51\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"170\" y=\"57\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">A</text><text x=\"170\" y=\"22\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 14</text><circle cx=\"210\" cy=\"201\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"210\" y=\"207\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">B</text><text x=\"210\" y=\"239\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 11</text><circle cx=\"330\" cy=\"101\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"330\" y=\"107\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">C</text><text x=\"330\" y=\"72\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 5</text><circle cx=\"435\" cy=\"151\" r=\"20\" fill=\"#d94343\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><text x=\"435\" y=\"157\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">M</text><text x=\"435\" y=\"122\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 0</text><rect x=\"20\" y=\"257\" width=\"14\" height=\"14\" fill=\"#22a05a\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"41\" y=\"269\" font-size=\"14\" fill=\"#111827\">Start</text><rect x=\"110\" y=\"257\" width=\"14\" height=\"14\" fill=\"#d94343\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"131\" y=\"269\" font-size=\"14\" fill=\"#111827\">Mål</text></svg><p>Bilden visar gångar i ett lager. Talen vid gångarna är längder i meter, och vid varje plats står fågelvägen till målet M i meter. En lagerrobot söker den kortaste vägen från S till M med A*, med fågelvägen som h(n).</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Vilket g(B) får B när S tas ut?</p>",
+        "ledtrad": "<p>g(n) är vägen från S. Hur lång är gången från S till B?</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "numeriskt",
+        "rättSvar": 17,
+        "tolerans": 0,
+        "svarFormat": "numeriskt",
+        "svarEnhet": "m",
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Direkt från S</p><p>Gången S–B är 17 m, så g(B) = 17.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 17 m.</p></div>"
+      },
+      {
+        "fraga": "<p>När A tas ut hittar roboten vägen S → A → B. Vilket g(B) sparar A* då?</p>",
+        "ledtrad": "<p>Räkna vägen via A och jämför med gången direkt från S.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "numeriskt",
+        "rättSvar": 16,
+        "tolerans": 0,
+        "svarFormat": "numeriskt",
+        "svarEnhet": "m",
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Via A</p><p>g(B) = 8 + 8 = 16 m.</p></li><li><p class=\"facit-rubrik\">Kortare än förut</p><p>16 m är kortare än 17 m, så A* ersätter det gamla värdet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 16 m.</p></div>"
+      },
+      {
+        "fraga": "<p>Vilken plats tas ut direkt efter A?</p>",
+        "ledtrad": "<p>Räkna f(n) för båda platserna i kön.</p>",
+        "alternativ": [
+          {
+            "txt": "Platsen C",
+            "ratt": true,
+            "kommentar": "f(C) = 20 + 5 = 25 är lägre än f(B) = 16 + 11 = 27."
+          },
+          {
+            "txt": "Platsen B",
+            "ratt": false,
+            "kommentar": "f(B) = 27 är högre än f(C) = 25, även med den kortare vägen."
+          },
+          {
+            "txt": "Platsen M",
+            "ratt": false,
+            "kommentar": "M har inte lagts in i kön än. Det sker när C tas ut."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Platsen C",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "c",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kön efter A</p><p>B har g(B) = 16 och f(B) = 16 + 11 = 27. C har g(C) = 8 + 12 = 20 och f(C) = 20 + 5 = 25.</p></li><li><p class=\"facit-rubrik\">Lägst f(n)</p><p>C har lägst f(n) och tas ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Platsen C.</p><ul><li><strong>Platsen C:</strong> f(C) = 20 + 5 = 25 är lägre än f(B) = 16 + 11 = 27.</li><li><strong>Platsen B:</strong> f(B) = 27 är högre än f(C) = 25, även med den kortare vägen.</li><li><strong>Platsen M:</strong> M har inte lagts in i kön än. Det sker när C tas ut.</li></ul></div>"
+      }
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt",
+      null
+    ],
+    "svarEnhet": [
+      "m",
+      "m",
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "2.195",
+    "kap": 2,
+    "omr": "astar_sokning",
+    "niva": "C",
+    "poang": "0/3/0",
+    "familj": "A* steg för steg",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      [
+        "S, B, C, M",
+        66
+      ],
+      "Platsen D",
+      6
+    ],
+    "tolerans": [
+      [
+        null,
+        0
+      ],
+      null,
+      0
+    ],
+    "t": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 472 361\" role=\"img\" aria-label=\"Vägar på landsbygden med S, A, B, C, D, E och målet M. Kanter: S–A 25, S–B 17, A–C 24, A–D 20, B–C 22, B–E 25, C–M 27, D–M 25, E–M 25. h: S 51, A 37, B 40, C 21, D 23, E 22, M 0.\" style=\"width:100%;max-width:472px;height:auto\"><title>Vägar på landsbygden med S, A, B, C, D, E och målet M. Kanter: S–A 25, S–B 17, A–C 24, A–D 20, B–C 22, B–E 25, C–M 27, D–M 25, E–M 25. h: S 51, A 37, B 40, C 21, D 23, E 22, M 0.</title><line x1=\"30\" y1=\"176\" x2=\"160\" y2=\"61\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"30\" y1=\"176\" x2=\"135\" y2=\"261\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"160\" y1=\"61\" x2=\"270\" y2=\"171\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"160\" y1=\"61\" x2=\"290\" y2=\"51\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"135\" y1=\"261\" x2=\"270\" y2=\"171\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"135\" y1=\"261\" x2=\"305\" y2=\"281\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"270\" y1=\"171\" x2=\"440\" y2=\"161\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"290\" y1=\"51\" x2=\"440\" y2=\"161\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"305\" y1=\"281\" x2=\"440\" y2=\"161\" stroke=\"#64748b\" stroke-width=\"2.5\"/><rect x=\"77\" y=\"105.5\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"95\" y=\"123.5\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">25</text><rect x=\"64.5\" y=\"205.5\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"82.5\" y=\"223.5\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">17</text><rect x=\"197\" y=\"103\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"215\" y=\"121\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">24</text><rect x=\"207\" y=\"43\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"225\" y=\"61\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">20</text><rect x=\"184.5\" y=\"203\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"202.5\" y=\"221\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">22</text><rect x=\"202\" y=\"258\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"220\" y=\"276\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">25</text><rect x=\"337\" y=\"153\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"355\" y=\"171\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">27</text><rect x=\"347\" y=\"93\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"365\" y=\"111\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">25</text><rect x=\"354.5\" y=\"208\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"372.5\" y=\"226\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">25</text><circle cx=\"30\" cy=\"176\" r=\"20\" fill=\"#22a05a\" stroke=\"#14532d\" stroke-width=\"2\"/><text x=\"30\" y=\"182\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">S</text><text x=\"30\" y=\"147\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 51</text><circle cx=\"160\" cy=\"61\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"160\" y=\"67\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">A</text><text x=\"160\" y=\"32\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 37</text><circle cx=\"135\" cy=\"261\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"135\" y=\"267\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">B</text><text x=\"135\" y=\"299\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 40</text><circle cx=\"270\" cy=\"171\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"270\" y=\"177\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">C</text><text x=\"270\" y=\"209\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 21</text><circle cx=\"290\" cy=\"51\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"290\" y=\"57\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">D</text><text x=\"290\" y=\"22\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 23</text><circle cx=\"305\" cy=\"281\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"305\" y=\"287\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">E</text><text x=\"305\" y=\"319\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 22</text><circle cx=\"440\" cy=\"161\" r=\"20\" fill=\"#d94343\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><text x=\"440\" y=\"167\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">M</text><text x=\"440\" y=\"132\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 0</text><rect x=\"20\" y=\"337\" width=\"14\" height=\"14\" fill=\"#22a05a\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"41\" y=\"349\" font-size=\"14\" fill=\"#111827\">Start</text><rect x=\"110\" y=\"337\" width=\"14\" height=\"14\" fill=\"#d94343\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"131\" y=\"349\" font-size=\"14\" fill=\"#111827\">Mål</text></svg><p>Kartan visar vägar mellan platser på landsbygden. Talen vid vägarna är längder i km, och vid varje plats står fågelvägen till sjukhuset M i km. En ambulans söker den kortaste vägen från S till sjukhuset med A*, med fågelvägen som h(n).</p><p>a) Vilken väg hittar A*, och hur lång är den?</p><p>b) Vilken plats läggs in i kön men tas aldrig ut?</p><p>c) Hur många platser tas ut ur kön, om man räknar med S och sjukhuset?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">B och C tas ut</p><p>f(B) = 17 + 40 = 57 är lägre än f(A) = 25 + 37 = 62. Via B får C f(C) = 39 + 21 = 60, som är lägst i kön.</p></li><li><p class=\"facit-rubrik\">M läggs in via C</p><p>g(M) = 17 + 22 + 27 = 66 km.</p></li><li><p class=\"facit-rubrik\">Ingen kortare väg</p><p>A och E tas ut innan M, men ingen av dem ger en kortare väg till M.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> S → B → C → M, 66 km.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">D läggs in sent</p><p>D läggs in när A tas ut, med g(D) = 25 + 20 = 45 och f(D) = 45 + 23 = 68.</p></li><li><p class=\"facit-rubrik\">Sjukhuset först</p><p>f(M) = 66 är lägre än 68, så sjukhuset tas ut och sökningen stoppar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Platsen D.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Uttagen i ordning</p><p>S (f(n) = 51), B (57), C (60), A (62), E (64) och M (66).</p></li><li><p class=\"facit-rubrik\">Räkna</p><p>6 platser.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6.</p></div></div></div></div>",
+    "ledtrad": "<p>A* tar ut platserna i ordning efter f(n) och stoppar först när sjukhuset tas ut.</p>",
+    "spelIntro": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 472 361\" role=\"img\" aria-label=\"Vägar på landsbygden med S, A, B, C, D, E och målet M. Kanter: S–A 25, S–B 17, A–C 24, A–D 20, B–C 22, B–E 25, C–M 27, D–M 25, E–M 25. h: S 51, A 37, B 40, C 21, D 23, E 22, M 0.\" style=\"width:100%;max-width:472px;height:auto\"><title>Vägar på landsbygden med S, A, B, C, D, E och målet M. Kanter: S–A 25, S–B 17, A–C 24, A–D 20, B–C 22, B–E 25, C–M 27, D–M 25, E–M 25. h: S 51, A 37, B 40, C 21, D 23, E 22, M 0.</title><line x1=\"30\" y1=\"176\" x2=\"160\" y2=\"61\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"30\" y1=\"176\" x2=\"135\" y2=\"261\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"160\" y1=\"61\" x2=\"270\" y2=\"171\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"160\" y1=\"61\" x2=\"290\" y2=\"51\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"135\" y1=\"261\" x2=\"270\" y2=\"171\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"135\" y1=\"261\" x2=\"305\" y2=\"281\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"270\" y1=\"171\" x2=\"440\" y2=\"161\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"290\" y1=\"51\" x2=\"440\" y2=\"161\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"305\" y1=\"281\" x2=\"440\" y2=\"161\" stroke=\"#64748b\" stroke-width=\"2.5\"/><rect x=\"77\" y=\"105.5\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"95\" y=\"123.5\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">25</text><rect x=\"64.5\" y=\"205.5\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"82.5\" y=\"223.5\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">17</text><rect x=\"197\" y=\"103\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"215\" y=\"121\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">24</text><rect x=\"207\" y=\"43\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"225\" y=\"61\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">20</text><rect x=\"184.5\" y=\"203\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"202.5\" y=\"221\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">22</text><rect x=\"202\" y=\"258\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"220\" y=\"276\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">25</text><rect x=\"337\" y=\"153\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"355\" y=\"171\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">27</text><rect x=\"347\" y=\"93\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"365\" y=\"111\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">25</text><rect x=\"354.5\" y=\"208\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"372.5\" y=\"226\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">25</text><circle cx=\"30\" cy=\"176\" r=\"20\" fill=\"#22a05a\" stroke=\"#14532d\" stroke-width=\"2\"/><text x=\"30\" y=\"182\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">S</text><text x=\"30\" y=\"147\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 51</text><circle cx=\"160\" cy=\"61\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"160\" y=\"67\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">A</text><text x=\"160\" y=\"32\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 37</text><circle cx=\"135\" cy=\"261\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"135\" y=\"267\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">B</text><text x=\"135\" y=\"299\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 40</text><circle cx=\"270\" cy=\"171\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"270\" y=\"177\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">C</text><text x=\"270\" y=\"209\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 21</text><circle cx=\"290\" cy=\"51\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"290\" y=\"57\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">D</text><text x=\"290\" y=\"22\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 23</text><circle cx=\"305\" cy=\"281\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"305\" y=\"287\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">E</text><text x=\"305\" y=\"319\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 22</text><circle cx=\"440\" cy=\"161\" r=\"20\" fill=\"#d94343\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><text x=\"440\" y=\"167\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">M</text><text x=\"440\" y=\"132\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 0</text><rect x=\"20\" y=\"337\" width=\"14\" height=\"14\" fill=\"#22a05a\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"41\" y=\"349\" font-size=\"14\" fill=\"#111827\">Start</text><rect x=\"110\" y=\"337\" width=\"14\" height=\"14\" fill=\"#d94343\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"131\" y=\"349\" font-size=\"14\" fill=\"#111827\">Mål</text></svg><p>Kartan visar vägar mellan platser på landsbygden. Talen vid vägarna är längder i km, och vid varje plats står fågelvägen till sjukhuset M i km. En ambulans söker den kortaste vägen från S till sjukhuset med A*, med fågelvägen som h(n).</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Vilken väg hittar A*, och hur lång är den?</p>",
+        "ledtrad": "<p>Ta ut platserna i ordning efter f(n). Vilken plats lägger in sjukhuset först?</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 3,
+        "arbetsinsats": 1,
+        "niva": "C",
+        "poang": "0/1/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "flera_delar",
+        "rättSvar": [
+          "S, B, C, M",
+          66
+        ],
+        "tolerans": [
+          null,
+          0
+        ],
+        "svarFormat": [
+          "namnordning",
+          "numeriskt"
+        ],
+        "svarEnhet": [
+          null,
+          "km"
+        ],
+        "svarEtiketter": [
+          "Vägen",
+          "Längd (km)"
+        ],
+        "svarsstruktur": "ordnad",
+        "kgInstruktion": "Skriv vägen med bokstäverna i ordning, åtskilda med kommatecken, från start till mål.",
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">B och C tas ut</p><p>f(B) = 17 + 40 = 57 är lägre än f(A) = 25 + 37 = 62. Via B får C f(C) = 39 + 21 = 60, som är lägst i kön.</p></li><li><p class=\"facit-rubrik\">M läggs in via C</p><p>g(M) = 17 + 22 + 27 = 66 km.</p></li><li><p class=\"facit-rubrik\">Ingen kortare väg</p><p>A och E tas ut innan M, men ingen av dem ger en kortare väg till M.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> S → B → C → M, 66 km.</p></div>"
+      },
+      {
+        "fraga": "<p>Vilken plats läggs in i kön men tas aldrig ut?</p>",
+        "ledtrad": "<p>Jämför f(n) för platserna i kön med f(M) = 66.</p>",
+        "alternativ": [
+          {
+            "txt": "Platsen D",
+            "ratt": true,
+            "kommentar": "D får f(D) = 45 + 23 = 68. Sjukhuset tas ut med f(M) = 66 innan D."
+          },
+          {
+            "txt": "Platsen E",
+            "ratt": false,
+            "kommentar": "E tas ut med f(E) = 42 + 22 = 64, före sjukhuset."
+          },
+          {
+            "txt": "Platsen A",
+            "ratt": false,
+            "kommentar": "A tas ut med f(A) = 25 + 37 = 62."
+          },
+          {
+            "txt": "Ingen plats",
+            "ratt": false,
+            "kommentar": "Sökningen stoppar när sjukhuset tas ut, och då ligger D kvar i kön."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 3,
+        "arbetsinsats": 1,
+        "niva": "C",
+        "poang": "0/1/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Platsen D",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">D läggs in sent</p><p>D läggs in när A tas ut, med g(D) = 25 + 20 = 45 och f(D) = 45 + 23 = 68.</p></li><li><p class=\"facit-rubrik\">Sjukhuset först</p><p>f(M) = 66 är lägre än 68, så sjukhuset tas ut och sökningen stoppar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Platsen D.</p><ul><li><strong>Platsen D:</strong> D får f(D) = 45 + 23 = 68. Sjukhuset tas ut med f(M) = 66 innan D.</li><li><strong>Platsen E:</strong> E tas ut med f(E) = 42 + 22 = 64, före sjukhuset.</li><li><strong>Platsen A:</strong> A tas ut med f(A) = 25 + 37 = 62.</li><li><strong>Ingen plats:</strong> Sökningen stoppar när sjukhuset tas ut, och då ligger D kvar i kön.</li></ul></div>"
+      },
+      {
+        "fraga": "<p>Hur många platser tas ut ur kön, om man räknar med S och sjukhuset?</p>",
+        "ledtrad": "<p>Skriv upp alla platser i kön med sina f(n) och ta ut dem från lägst till högst tills sjukhuset tas ut.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 3,
+        "arbetsinsats": 1,
+        "niva": "C",
+        "poang": "0/1/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "numeriskt",
+        "rättSvar": 6,
+        "tolerans": 0,
+        "svarFormat": "numeriskt",
+        "svarEnhet": null,
+        "etikett": "c",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Uttagen i ordning</p><p>S (f(n) = 51), B (57), C (60), A (62), E (64) och M (66).</p></li><li><p class=\"facit-rubrik\">Räkna</p><p>6 platser.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6.</p></div>"
+      }
+    ],
+    "svarFormat": [
+      [
+        "namnordning",
+        "numeriskt"
+      ],
+      null,
+      "numeriskt"
+    ],
+    "svarEnhet": [
+      [
+        null,
+        "km"
+      ],
+      null,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "2.196",
+    "kap": 2,
+    "omr": "astar_sokning",
+    "niva": "C",
+    "poang": "2/1/0",
+    "familj": "Girig bäst först jämfört med A*",
+    "formaga": [
+      "procedur",
+      "resonemang"
+    ],
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "S, E, M",
+      29,
+      7
+    ],
+    "tolerans": [
+      null,
+      0,
+      0
+    ],
+    "t": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 482 331\" role=\"img\" aria-label=\"Vägar runt ett berg med S, A, B, C, D, E och målet M. Kanter: S–A 13, S–B 9, S–E 24, A–C 11, B–D 8, C–M 11, D–M 11, E–M 11. h: S 21, A 14, B 14, C 7, D 8, E 5, M 0.\" style=\"width:100%;max-width:482px;height:auto\"><title>Vägar runt ett berg med S, A, B, C, D, E och målet M. Kanter: S–A 13, S–B 9, S–E 24, A–C 11, B–D 8, C–M 11, D–M 11, E–M 11. h: S 21, A 14, B 14, C 7, D 8, E 5, M 0.</title><line x1=\"30\" y1=\"166\" x2=\"180\" y2=\"51\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"30\" y1=\"166\" x2=\"175\" y2=\"241\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"30\" y1=\"166\" x2=\"335\" y2=\"161\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"180\" y1=\"51\" x2=\"320\" y2=\"81\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"175\" y1=\"241\" x2=\"320\" y2=\"251\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"320\" y1=\"81\" x2=\"450\" y2=\"141\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"320\" y1=\"251\" x2=\"450\" y2=\"141\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"335\" y1=\"161\" x2=\"450\" y2=\"141\" stroke=\"#64748b\" stroke-width=\"2.5\"/><rect x=\"87\" y=\"95.5\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"105\" y=\"113.5\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">13</text><rect x=\"89\" y=\"190.5\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"102.5\" y=\"208.5\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">9</text><rect x=\"164.5\" y=\"162.5\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"182.5\" y=\"180.5\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">24</text><rect x=\"232\" y=\"53\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"250\" y=\"71\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">11</text><rect x=\"234\" y=\"233\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"247.5\" y=\"251\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">8</text><rect x=\"367\" y=\"98\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"385\" y=\"116\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">11</text><rect x=\"367\" y=\"183\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"385\" y=\"201\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">11</text><rect x=\"374.5\" y=\"138\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"392.5\" y=\"156\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">11</text><circle cx=\"30\" cy=\"166\" r=\"20\" fill=\"#22a05a\" stroke=\"#14532d\" stroke-width=\"2\"/><text x=\"30\" y=\"172\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">S</text><text x=\"30\" y=\"137\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 21</text><circle cx=\"180\" cy=\"51\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"180\" y=\"57\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">A</text><text x=\"180\" y=\"22\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 14</text><circle cx=\"175\" cy=\"241\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"175\" y=\"247\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">B</text><text x=\"175\" y=\"279\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 14</text><circle cx=\"320\" cy=\"81\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"320\" y=\"87\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">C</text><text x=\"320\" y=\"52\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 7</text><circle cx=\"320\" cy=\"251\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"320\" y=\"257\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">D</text><text x=\"320\" y=\"289\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 8</text><circle cx=\"335\" cy=\"161\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"335\" y=\"167\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">E</text><text x=\"335\" y=\"199\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 5</text><circle cx=\"450\" cy=\"141\" r=\"20\" fill=\"#d94343\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><text x=\"450\" y=\"147\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">M</text><text x=\"450\" y=\"112\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 0</text><rect x=\"20\" y=\"307\" width=\"14\" height=\"14\" fill=\"#22a05a\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"41\" y=\"319\" font-size=\"14\" fill=\"#111827\">Start</text><rect x=\"110\" y=\"307\" width=\"14\" height=\"14\" fill=\"#d94343\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"131\" y=\"319\" font-size=\"14\" fill=\"#111827\">Mål</text></svg><p>Kartan visar vägar mellan platser. Talen vid vägarna är längder i km, och vid varje plats står fågelvägen till målet M i km. Vägen mellan S och E slingrar sig runt ett berg. Ett paketbud jämför girig bäst först, som tar ut den plats som har lägst h(n), med A*.</p><p>a) Vilken väg hittar girig bäst först?</p><p>b) Vilket f(E) får E när S tas ut i A*?</p><p>c) Hur många km längre är vägen som girig bäst först hittar än vägen som A* hittar?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägst h(n) från S</p><p>h(E) = 5 är lägre än h(A) = 14 och h(B) = 14.</p></li><li><p class=\"facit-rubrik\">Från E</p><p>M har h(M) = 0 och tas ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> S, E, M.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">f(n) = g(n) + h(n)</p><p>g(E) = 24 km och h(E) = 5 km. f(E) = 24 + 5 = 29.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 29.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Girig bäst först</p><p>S → E → M: 24 + 11 = 35 km.</p></li><li><p class=\"facit-rubrik\">A*</p><p>Från S: f(A) = 13 + 14 = 27, f(B) = 9 + 14 = 23 och f(E) = 29. B tas ut, och D får f(D) = 17 + 8 = 25. D tas ut, och M får f(M) = 28. A tas ut med f(A) = 27, och sedan M med f(M) = 28. Vägen är S → B → D → M, 28 km.</p></li><li><p class=\"facit-rubrik\">Skillnaden</p><p>35 − 28 = 7 km.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7 km.</p></div></div></div></div>",
+    "ledtrad": "<p>Girig bäst först ser bara fågelvägen kvar. Den ser inte att vägen till E går runt berget.</p>",
+    "spelIntro": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 482 331\" role=\"img\" aria-label=\"Vägar runt ett berg med S, A, B, C, D, E och målet M. Kanter: S–A 13, S–B 9, S–E 24, A–C 11, B–D 8, C–M 11, D–M 11, E–M 11. h: S 21, A 14, B 14, C 7, D 8, E 5, M 0.\" style=\"width:100%;max-width:482px;height:auto\"><title>Vägar runt ett berg med S, A, B, C, D, E och målet M. Kanter: S–A 13, S–B 9, S–E 24, A–C 11, B–D 8, C–M 11, D–M 11, E–M 11. h: S 21, A 14, B 14, C 7, D 8, E 5, M 0.</title><line x1=\"30\" y1=\"166\" x2=\"180\" y2=\"51\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"30\" y1=\"166\" x2=\"175\" y2=\"241\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"30\" y1=\"166\" x2=\"335\" y2=\"161\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"180\" y1=\"51\" x2=\"320\" y2=\"81\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"175\" y1=\"241\" x2=\"320\" y2=\"251\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"320\" y1=\"81\" x2=\"450\" y2=\"141\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"320\" y1=\"251\" x2=\"450\" y2=\"141\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"335\" y1=\"161\" x2=\"450\" y2=\"141\" stroke=\"#64748b\" stroke-width=\"2.5\"/><rect x=\"87\" y=\"95.5\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"105\" y=\"113.5\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">13</text><rect x=\"89\" y=\"190.5\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"102.5\" y=\"208.5\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">9</text><rect x=\"164.5\" y=\"162.5\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"182.5\" y=\"180.5\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">24</text><rect x=\"232\" y=\"53\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"250\" y=\"71\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">11</text><rect x=\"234\" y=\"233\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"247.5\" y=\"251\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">8</text><rect x=\"367\" y=\"98\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"385\" y=\"116\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">11</text><rect x=\"367\" y=\"183\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"385\" y=\"201\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">11</text><rect x=\"374.5\" y=\"138\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"392.5\" y=\"156\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">11</text><circle cx=\"30\" cy=\"166\" r=\"20\" fill=\"#22a05a\" stroke=\"#14532d\" stroke-width=\"2\"/><text x=\"30\" y=\"172\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">S</text><text x=\"30\" y=\"137\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 21</text><circle cx=\"180\" cy=\"51\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"180\" y=\"57\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">A</text><text x=\"180\" y=\"22\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 14</text><circle cx=\"175\" cy=\"241\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"175\" y=\"247\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">B</text><text x=\"175\" y=\"279\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 14</text><circle cx=\"320\" cy=\"81\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"320\" y=\"87\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">C</text><text x=\"320\" y=\"52\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 7</text><circle cx=\"320\" cy=\"251\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"320\" y=\"257\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">D</text><text x=\"320\" y=\"289\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 8</text><circle cx=\"335\" cy=\"161\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"335\" y=\"167\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">E</text><text x=\"335\" y=\"199\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 5</text><circle cx=\"450\" cy=\"141\" r=\"20\" fill=\"#d94343\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><text x=\"450\" y=\"147\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">M</text><text x=\"450\" y=\"112\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 0</text><rect x=\"20\" y=\"307\" width=\"14\" height=\"14\" fill=\"#22a05a\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"41\" y=\"319\" font-size=\"14\" fill=\"#111827\">Start</text><rect x=\"110\" y=\"307\" width=\"14\" height=\"14\" fill=\"#d94343\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"131\" y=\"319\" font-size=\"14\" fill=\"#111827\">Mål</text></svg><p>Kartan visar vägar mellan platser. Talen vid vägarna är längder i km, och vid varje plats står fågelvägen till målet M i km. Vägen mellan S och E slingrar sig runt ett berg. Ett paketbud jämför girig bäst först, som tar ut den plats som har lägst h(n), med A*.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Vilken väg hittar girig bäst först?</p>",
+        "ledtrad": "<p>Vilken av S:s grannar ligger närmast målet enligt fågelvägen?</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "kort_text",
+        "rättSvar": "S, E, M",
+        "tolerans": null,
+        "svarFormat": "namnordning",
+        "svarEnhet": null,
+        "kgInstruktion": "Skriv platserna i ordning från S till M, åtskilda med kommatecken.",
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägst h(n) från S</p><p>h(E) = 5 är lägre än h(A) = 14 och h(B) = 14.</p></li><li><p class=\"facit-rubrik\">Från E</p><p>M har h(M) = 0 och tas ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> S, E, M.</p></div>"
+      },
+      {
+        "fraga": "<p>Vilket f(E) får E när S tas ut i A*?</p>",
+        "ledtrad": "<p>Vägen till E är lång. Lägg ihop den och fågelvägen kvar från E.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "numeriskt",
+        "rättSvar": 29,
+        "tolerans": 0,
+        "svarFormat": "numeriskt",
+        "svarEnhet": null,
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">f(n) = g(n) + h(n)</p><p>g(E) = 24 km och h(E) = 5 km. f(E) = 24 + 5 = 29.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 29.</p></div>"
+      },
+      {
+        "fraga": "<p>Hur många km längre är vägen som girig bäst först hittar än vägen som A* hittar?</p>",
+        "ledtrad": "<p>Kör A* och ta alltid ut platsen med lägst f(n). Jämför längden med vägen runt berget.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 3,
+        "arbetsinsats": 1,
+        "niva": "C",
+        "poang": "0/1/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "numeriskt",
+        "rättSvar": 7,
+        "tolerans": 0,
+        "svarFormat": "numeriskt",
+        "svarEnhet": "km",
+        "etikett": "c",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Girig bäst först</p><p>S → E → M: 24 + 11 = 35 km.</p></li><li><p class=\"facit-rubrik\">A*</p><p>Från S: f(A) = 13 + 14 = 27, f(B) = 9 + 14 = 23 och f(E) = 29. B tas ut, och D får f(D) = 17 + 8 = 25. D tas ut, och M får f(M) = 28. A tas ut med f(A) = 27, och sedan M med f(M) = 28. Vägen är S → B → D → M, 28 km.</p></li><li><p class=\"facit-rubrik\">Skillnaden</p><p>35 − 28 = 7 km.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7 km.</p></div>"
+      }
+    ],
+    "svarFormat": [
+      "namnordning",
+      "numeriskt",
+      "numeriskt"
+    ],
+    "svarEnhet": [
+      null,
+      null,
+      "km"
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "2.197",
+    "kap": 2,
+    "omr": "astar_sokning",
+    "niva": "C",
+    "poang": "1/2/0",
+    "familj": "A* steg för steg",
+    "formaga": [
+      "procedur",
+      "resonemang"
+    ],
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      29,
+      26,
+      3
+    ],
+    "tolerans": [
+      0,
+      0,
+      0
+    ],
+    "t": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 462 311\" role=\"img\" aria-label=\"Vägar mellan sevärdheter med S, A, B, C och målet M. Kanter: S–A 8, S–B 11, A–M 21, B–C 7, C–M 8. h: S 20, A 14, B 13, C 7, M 0.\" style=\"width:100%;max-width:462px;height:auto\"><title>Vägar mellan sevärdheter med S, A, B, C och målet M. Kanter: S–A 8, S–B 11, A–M 21, B–C 7, C–M 8. h: S 20, A 14, B 13, C 7, M 0.</title><line x1=\"30\" y1=\"126\" x2=\"155\" y2=\"51\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"30\" y1=\"126\" x2=\"175\" y2=\"231\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"155\" y1=\"51\" x2=\"430\" y2=\"116\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"175\" y1=\"231\" x2=\"300\" y2=\"206\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"300\" y1=\"206\" x2=\"430\" y2=\"116\" stroke=\"#64748b\" stroke-width=\"2.5\"/><rect x=\"79\" y=\"75.5\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"92.5\" y=\"93.5\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">8</text><rect x=\"84.5\" y=\"165.5\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"102.5\" y=\"183.5\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">11</text><rect x=\"274.5\" y=\"70.5\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"292.5\" y=\"88.5\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">21</text><rect x=\"224\" y=\"205.5\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"237.5\" y=\"223.5\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">7</text><rect x=\"351.5\" y=\"148\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"365\" y=\"166\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">8</text><circle cx=\"30\" cy=\"126\" r=\"20\" fill=\"#22a05a\" stroke=\"#14532d\" stroke-width=\"2\"/><text x=\"30\" y=\"132\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">S</text><text x=\"30\" y=\"97\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 20</text><circle cx=\"155\" cy=\"51\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"155\" y=\"57\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">A</text><text x=\"155\" y=\"22\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 14</text><circle cx=\"175\" cy=\"231\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"175\" y=\"237\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">B</text><text x=\"175\" y=\"269\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 13</text><circle cx=\"300\" cy=\"206\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"300\" y=\"212\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">C</text><text x=\"300\" y=\"244\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 7</text><circle cx=\"430\" cy=\"116\" r=\"20\" fill=\"#d94343\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><text x=\"430\" y=\"122\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">M</text><text x=\"430\" y=\"87\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 0</text><rect x=\"20\" y=\"287\" width=\"14\" height=\"14\" fill=\"#22a05a\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"41\" y=\"299\" font-size=\"14\" fill=\"#111827\">Start</text><rect x=\"110\" y=\"287\" width=\"14\" height=\"14\" fill=\"#d94343\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"131\" y=\"299\" font-size=\"14\" fill=\"#111827\">Mål</text></svg><p>Kartan visar vägar mellan sevärdheter. Talen vid vägarna är längder i km, och vid varje plats står fågelvägen till målet M i km. Vägen mellan A och M går runt en vik. En turistbuss söker den kortaste vägen från S till M med A*, med fågelvägen som h(n).</p><p>a) Vilket f(M) får M första gången M läggs in i kön?</p><p>b) Hur lång är vägen som A* hittar?</p><p>c) Ett annat program stoppar så fort målet läggs in i kön. Hur många km längre blir vägen då?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A tas ut först</p><p>f(A) = 8 + 14 = 22 är lägre än f(B) = 11 + 13 = 24.</p></li><li><p class=\"facit-rubrik\">M läggs in via A</p><p>g(M) = 8 + 21 = 29 och f(M) = 29 + 0 = 29.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 29.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">B och C tas ut före M</p><p>f(B) = 24 och sedan f(C) = 18 + 7 = 25. Båda är lägre än f(M) = 29.</p></li><li><p class=\"facit-rubrik\">Kortare väg via C</p><p>g(M) = 11 + 7 + 8 = 26 km.</p></li><li><p class=\"facit-rubrik\">M tas ut</p><p>f(M) = 26 är nu lägst. Vägen är S → B → C → M.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 26 km.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stopp vid första insättningen</p><p>Programmet stoppar när M läggs in via A, med vägen S → A → M på 8 + 21 = 29 km.</p></li><li><p class=\"facit-rubrik\">Jämför med A*</p><p>A* väntar tills M tas ut och hittar 26 km. Skillnaden är 29 − 26 = 3 km.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 km.</p></div></div></div></div>",
+    "ledtrad": "<p>A* stoppar när målet tas ut, inte när det läggs in. Då hinner en kortare väg upptäckas.</p>",
+    "spelIntro": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 462 311\" role=\"img\" aria-label=\"Vägar mellan sevärdheter med S, A, B, C och målet M. Kanter: S–A 8, S–B 11, A–M 21, B–C 7, C–M 8. h: S 20, A 14, B 13, C 7, M 0.\" style=\"width:100%;max-width:462px;height:auto\"><title>Vägar mellan sevärdheter med S, A, B, C och målet M. Kanter: S–A 8, S–B 11, A–M 21, B–C 7, C–M 8. h: S 20, A 14, B 13, C 7, M 0.</title><line x1=\"30\" y1=\"126\" x2=\"155\" y2=\"51\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"30\" y1=\"126\" x2=\"175\" y2=\"231\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"155\" y1=\"51\" x2=\"430\" y2=\"116\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"175\" y1=\"231\" x2=\"300\" y2=\"206\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"300\" y1=\"206\" x2=\"430\" y2=\"116\" stroke=\"#64748b\" stroke-width=\"2.5\"/><rect x=\"79\" y=\"75.5\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"92.5\" y=\"93.5\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">8</text><rect x=\"84.5\" y=\"165.5\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"102.5\" y=\"183.5\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">11</text><rect x=\"274.5\" y=\"70.5\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"292.5\" y=\"88.5\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">21</text><rect x=\"224\" y=\"205.5\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"237.5\" y=\"223.5\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">7</text><rect x=\"351.5\" y=\"148\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"365\" y=\"166\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">8</text><circle cx=\"30\" cy=\"126\" r=\"20\" fill=\"#22a05a\" stroke=\"#14532d\" stroke-width=\"2\"/><text x=\"30\" y=\"132\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">S</text><text x=\"30\" y=\"97\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 20</text><circle cx=\"155\" cy=\"51\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"155\" y=\"57\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">A</text><text x=\"155\" y=\"22\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 14</text><circle cx=\"175\" cy=\"231\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"175\" y=\"237\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">B</text><text x=\"175\" y=\"269\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 13</text><circle cx=\"300\" cy=\"206\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"300\" y=\"212\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">C</text><text x=\"300\" y=\"244\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 7</text><circle cx=\"430\" cy=\"116\" r=\"20\" fill=\"#d94343\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><text x=\"430\" y=\"122\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">M</text><text x=\"430\" y=\"87\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 0</text><rect x=\"20\" y=\"287\" width=\"14\" height=\"14\" fill=\"#22a05a\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"41\" y=\"299\" font-size=\"14\" fill=\"#111827\">Start</text><rect x=\"110\" y=\"287\" width=\"14\" height=\"14\" fill=\"#d94343\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"131\" y=\"299\" font-size=\"14\" fill=\"#111827\">Mål</text></svg><p>Kartan visar vägar mellan sevärdheter. Talen vid vägarna är längder i km, och vid varje plats står fågelvägen till målet M i km. Vägen mellan A och M går runt en vik. En turistbuss söker den kortaste vägen från S till M med A*, med fågelvägen som h(n).</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Vilket f(M) får M första gången M läggs in i kön?</p>",
+        "ledtrad": "<p>Vilken av S:s grannar tas ut först, och hur lång blir vägen därifrån till M?</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "numeriskt",
+        "rättSvar": 29,
+        "tolerans": 0,
+        "svarFormat": "numeriskt",
+        "svarEnhet": null,
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A tas ut först</p><p>f(A) = 8 + 14 = 22 är lägre än f(B) = 11 + 13 = 24.</p></li><li><p class=\"facit-rubrik\">M läggs in via A</p><p>g(M) = 8 + 21 = 29 och f(M) = 29 + 0 = 29.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 29.</p></div>"
+      },
+      {
+        "fraga": "<p>Hur lång är vägen som A* hittar?</p>",
+        "ledtrad": "<p>M ligger redan i kön. Finns det platser med lägre f(n) som tas ut först?</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 3,
+        "arbetsinsats": 1,
+        "niva": "C",
+        "poang": "0/1/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "numeriskt",
+        "rättSvar": 26,
+        "tolerans": 0,
+        "svarFormat": "numeriskt",
+        "svarEnhet": "km",
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">B och C tas ut före M</p><p>f(B) = 24 och sedan f(C) = 18 + 7 = 25. Båda är lägre än f(M) = 29.</p></li><li><p class=\"facit-rubrik\">Kortare väg via C</p><p>g(M) = 11 + 7 + 8 = 26 km.</p></li><li><p class=\"facit-rubrik\">M tas ut</p><p>f(M) = 26 är nu lägst. Vägen är S → B → C → M.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 26 km.</p></div>"
+      },
+      {
+        "fraga": "<p>Ett annat program stoppar så fort målet läggs in i kön. Hur många km längre blir vägen då?</p>",
+        "ledtrad": "<p>Vilken väg har programmet hittat när M läggs in första gången?</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 3,
+        "arbetsinsats": 1,
+        "niva": "C",
+        "poang": "0/1/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "numeriskt",
+        "rättSvar": 3,
+        "tolerans": 0,
+        "svarFormat": "numeriskt",
+        "svarEnhet": "km",
+        "etikett": "c",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stopp vid första insättningen</p><p>Programmet stoppar när M läggs in via A, med vägen S → A → M på 8 + 21 = 29 km.</p></li><li><p class=\"facit-rubrik\">Jämför med A*</p><p>A* väntar tills M tas ut och hittar 26 km. Skillnaden är 29 − 26 = 3 km.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 km.</p></div>"
+      }
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt",
+      "numeriskt"
+    ],
+    "svarEnhet": [
+      null,
+      "km",
+      "km"
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "2.198",
+    "kap": 2,
+    "omr": "astar_sokning",
+    "niva": "C",
+    "poang": "1/2/0",
+    "familj": "A* steg för steg",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      [
+        "S, B, E, M",
+        27
+      ],
+      "D, F",
+      2
+    ],
+    "tolerans": [
+      [
+        null,
+        0
+      ],
+      null,
+      0
+    ],
+    "t": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 472 346\" role=\"img\" aria-label=\"Stigar i en skog med S, A, B, C, D, E, F och målet M. Kanter: S–A 11, S–B 9, S–C 10, A–D 8, B–D 13, B–E 8, C–F 9, D–M 10, E–F 9, E–M 10, F–M 13. h: S 19, A 15, B 14, C 15, D 9, E 7, F 9, M 0.\" style=\"width:100%;max-width:472px;height:auto\"><title>Stigar i en skog med S, A, B, C, D, E, F och målet M. Kanter: S–A 11, S–B 9, S–C 10, A–D 8, B–D 13, B–E 8, C–F 9, D–M 10, E–F 9, E–M 10, F–M 13. h: S 19, A 15, B 14, C 15, D 9, E 7, F 9, M 0.</title><line x1=\"50\" y1=\"161\" x2=\"145\" y2=\"51\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"50\" y1=\"161\" x2=\"150\" y2=\"151\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"50\" y1=\"161\" x2=\"155\" y2=\"266\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"145\" y1=\"51\" x2=\"290\" y2=\"51\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"150\" y1=\"151\" x2=\"290\" y2=\"51\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"150\" y1=\"151\" x2=\"285\" y2=\"161\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"155\" y1=\"266\" x2=\"285\" y2=\"266\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"290\" y1=\"51\" x2=\"440\" y2=\"156\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"285\" y1=\"161\" x2=\"285\" y2=\"266\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"285\" y1=\"161\" x2=\"440\" y2=\"156\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"285\" y1=\"266\" x2=\"440\" y2=\"156\" stroke=\"#64748b\" stroke-width=\"2.5\"/><rect x=\"79.5\" y=\"93\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"97.5\" y=\"111\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">11</text><rect x=\"86.5\" y=\"143\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"100\" y=\"161\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">9</text><rect x=\"84.5\" y=\"200.5\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"102.5\" y=\"218.5\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">10</text><rect x=\"204\" y=\"38\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"217.5\" y=\"56\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">8</text><rect x=\"202\" y=\"88\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"220\" y=\"106\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">13</text><rect x=\"204\" y=\"143\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"217.5\" y=\"161\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">8</text><rect x=\"206.5\" y=\"253\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"220\" y=\"271\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">9</text><rect x=\"347\" y=\"90.5\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"365\" y=\"108.5\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">10</text><rect x=\"271.5\" y=\"200.5\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"285\" y=\"218.5\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">9</text><rect x=\"344.5\" y=\"145.5\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"362.5\" y=\"163.5\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">10</text><rect x=\"344.5\" y=\"198\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"362.5\" y=\"216\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">13</text><circle cx=\"50\" cy=\"161\" r=\"20\" fill=\"#22a05a\" stroke=\"#14532d\" stroke-width=\"2\"/><text x=\"50\" y=\"167\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">S</text><text x=\"50\" y=\"132\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 19</text><circle cx=\"145\" cy=\"51\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"145\" y=\"57\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">A</text><text x=\"145\" y=\"22\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 15</text><circle cx=\"150\" cy=\"151\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"150\" y=\"157\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">B</text><text x=\"150\" y=\"189\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 14</text><circle cx=\"155\" cy=\"266\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"155\" y=\"272\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">C</text><text x=\"155\" y=\"304\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 15</text><circle cx=\"290\" cy=\"51\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"290\" y=\"57\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">D</text><text x=\"290\" y=\"22\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 9</text><circle cx=\"285\" cy=\"161\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"285\" y=\"167\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">E</text><text x=\"315\" y=\"137\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 7</text><circle cx=\"285\" cy=\"266\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"285\" y=\"272\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">F</text><text x=\"285\" y=\"304\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 9</text><circle cx=\"440\" cy=\"156\" r=\"20\" fill=\"#d94343\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><text x=\"440\" y=\"162\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">M</text><text x=\"440\" y=\"127\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 0</text><rect x=\"20\" y=\"322\" width=\"14\" height=\"14\" fill=\"#22a05a\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"41\" y=\"334\" font-size=\"14\" fill=\"#111827\">Start</text><rect x=\"110\" y=\"322\" width=\"14\" height=\"14\" fill=\"#d94343\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"131\" y=\"334\" font-size=\"14\" fill=\"#111827\">Mål</text></svg><p>Kartan visar stigar i ett skogsområde. Talen vid stigarna är längder i km, och vid varje plats står fågelvägen till stugan M i km. Ett räddningsteam söker den kortaste vägen från S till stugan med A*, med fågelvägen som h(n).</p><p>a) Vilken väg hittar A*, och hur lång är den?</p><p>b) Vilka platser läggs in i kön men tas aldrig ut?</p><p>c) Hur många gånger hittar A* en kortare väg till en plats som redan ligger i kön?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">B och E tas ut först</p><p>f(B) = 9 + 14 = 23 är lägst bland S:s grannar. Via B får E f(E) = 17 + 7 = 24, som är lägst i kön.</p></li><li><p class=\"facit-rubrik\">M läggs in via E</p><p>g(M) = 9 + 8 + 10 = 27 km.</p></li><li><p class=\"facit-rubrik\">M tas ut med f(M) = 27</p><p>C och A tas ut före M, med f(n) = 25 och 26, men ingen av dem ger en kortare väg till M.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> S → B → E → M, 27 km.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kön när M tas ut</p><p>D och F ligger kvar, båda med f(n) = 19 + 9 = 28. M har lägre f(n), 27.</p></li><li><p class=\"facit-rubrik\">Sökningen stoppar</p><p>När stugan tas ut stoppar A*, så D och F tas aldrig ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Platserna D och F.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">F</p><p>F läggs in via E med g(F) = 17 + 9 = 26. När C tas ut blir g(F) = 10 + 9 = 19.</p></li><li><p class=\"facit-rubrik\">D</p><p>D läggs in via B med g(D) = 9 + 13 = 22. När A tas ut blir g(D) = 11 + 8 = 19.</p></li><li><p class=\"facit-rubrik\">Räkna</p><p>2 gånger.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div></div></div></div>",
+    "ledtrad": "<p>Flera platser kan nås från två håll. Spara alltid det lägsta g(n) och ta ut platsen med lägst f(n).</p>",
+    "spelIntro": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 472 346\" role=\"img\" aria-label=\"Stigar i en skog med S, A, B, C, D, E, F och målet M. Kanter: S–A 11, S–B 9, S–C 10, A–D 8, B–D 13, B–E 8, C–F 9, D–M 10, E–F 9, E–M 10, F–M 13. h: S 19, A 15, B 14, C 15, D 9, E 7, F 9, M 0.\" style=\"width:100%;max-width:472px;height:auto\"><title>Stigar i en skog med S, A, B, C, D, E, F och målet M. Kanter: S–A 11, S–B 9, S–C 10, A–D 8, B–D 13, B–E 8, C–F 9, D–M 10, E–F 9, E–M 10, F–M 13. h: S 19, A 15, B 14, C 15, D 9, E 7, F 9, M 0.</title><line x1=\"50\" y1=\"161\" x2=\"145\" y2=\"51\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"50\" y1=\"161\" x2=\"150\" y2=\"151\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"50\" y1=\"161\" x2=\"155\" y2=\"266\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"145\" y1=\"51\" x2=\"290\" y2=\"51\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"150\" y1=\"151\" x2=\"290\" y2=\"51\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"150\" y1=\"151\" x2=\"285\" y2=\"161\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"155\" y1=\"266\" x2=\"285\" y2=\"266\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"290\" y1=\"51\" x2=\"440\" y2=\"156\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"285\" y1=\"161\" x2=\"285\" y2=\"266\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"285\" y1=\"161\" x2=\"440\" y2=\"156\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"285\" y1=\"266\" x2=\"440\" y2=\"156\" stroke=\"#64748b\" stroke-width=\"2.5\"/><rect x=\"79.5\" y=\"93\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"97.5\" y=\"111\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">11</text><rect x=\"86.5\" y=\"143\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"100\" y=\"161\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">9</text><rect x=\"84.5\" y=\"200.5\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"102.5\" y=\"218.5\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">10</text><rect x=\"204\" y=\"38\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"217.5\" y=\"56\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">8</text><rect x=\"202\" y=\"88\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"220\" y=\"106\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">13</text><rect x=\"204\" y=\"143\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"217.5\" y=\"161\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">8</text><rect x=\"206.5\" y=\"253\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"220\" y=\"271\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">9</text><rect x=\"347\" y=\"90.5\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"365\" y=\"108.5\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">10</text><rect x=\"271.5\" y=\"200.5\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"285\" y=\"218.5\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">9</text><rect x=\"344.5\" y=\"145.5\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"362.5\" y=\"163.5\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">10</text><rect x=\"344.5\" y=\"198\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"362.5\" y=\"216\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">13</text><circle cx=\"50\" cy=\"161\" r=\"20\" fill=\"#22a05a\" stroke=\"#14532d\" stroke-width=\"2\"/><text x=\"50\" y=\"167\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">S</text><text x=\"50\" y=\"132\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 19</text><circle cx=\"145\" cy=\"51\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"145\" y=\"57\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">A</text><text x=\"145\" y=\"22\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 15</text><circle cx=\"150\" cy=\"151\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"150\" y=\"157\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">B</text><text x=\"150\" y=\"189\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 14</text><circle cx=\"155\" cy=\"266\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"155\" y=\"272\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">C</text><text x=\"155\" y=\"304\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 15</text><circle cx=\"290\" cy=\"51\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"290\" y=\"57\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">D</text><text x=\"290\" y=\"22\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 9</text><circle cx=\"285\" cy=\"161\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"285\" y=\"167\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">E</text><text x=\"315\" y=\"137\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 7</text><circle cx=\"285\" cy=\"266\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"285\" y=\"272\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">F</text><text x=\"285\" y=\"304\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 9</text><circle cx=\"440\" cy=\"156\" r=\"20\" fill=\"#d94343\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><text x=\"440\" y=\"162\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">M</text><text x=\"440\" y=\"127\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 0</text><rect x=\"20\" y=\"322\" width=\"14\" height=\"14\" fill=\"#22a05a\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"41\" y=\"334\" font-size=\"14\" fill=\"#111827\">Start</text><rect x=\"110\" y=\"322\" width=\"14\" height=\"14\" fill=\"#d94343\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"131\" y=\"334\" font-size=\"14\" fill=\"#111827\">Mål</text></svg><p>Kartan visar stigar i ett skogsområde. Talen vid stigarna är längder i km, och vid varje plats står fågelvägen till stugan M i km. Ett räddningsteam söker den kortaste vägen från S till stugan med A*, med fågelvägen som h(n).</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Vilken väg hittar A*, och hur lång är den?</p>",
+        "ledtrad": "<p>Börja med den plats som har lägst f(n) bland S:s grannar.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "flera_delar",
+        "rättSvar": [
+          "S, B, E, M",
+          27
+        ],
+        "tolerans": [
+          null,
+          0
+        ],
+        "svarFormat": [
+          "namnordning",
+          "numeriskt"
+        ],
+        "svarEnhet": [
+          null,
+          "km"
+        ],
+        "svarEtiketter": [
+          "Vägen",
+          "Längd (km)"
+        ],
+        "svarsstruktur": "ordnad",
+        "kgInstruktion": "Skriv vägen med bokstäverna i ordning, åtskilda med kommatecken, från start till mål.",
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">B och E tas ut först</p><p>f(B) = 9 + 14 = 23 är lägst bland S:s grannar. Via B får E f(E) = 17 + 7 = 24, som är lägst i kön.</p></li><li><p class=\"facit-rubrik\">M läggs in via E</p><p>g(M) = 9 + 8 + 10 = 27 km.</p></li><li><p class=\"facit-rubrik\">M tas ut med f(M) = 27</p><p>C och A tas ut före M, med f(n) = 25 och 26, men ingen av dem ger en kortare väg till M.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> S → B → E → M, 27 km.</p></div>"
+      },
+      {
+        "fraga": "<p>Vilka platser läggs in i kön men tas aldrig ut?</p>",
+        "ledtrad": "<p>Skriv upp f(n) för alla platser som ligger kvar i kön när M har lägst f(n).</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 3,
+        "arbetsinsats": 1,
+        "niva": "C",
+        "poang": "0/1/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "kort_text",
+        "rättSvar": "D, F",
+        "tolerans": null,
+        "svarFormat": "namnmangd",
+        "svarEnhet": null,
+        "kgInstruktion": "Skriv bokstäverna, åtskilda med kommatecken.",
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kön när M tas ut</p><p>D och F ligger kvar, båda med f(n) = 19 + 9 = 28. M har lägre f(n), 27.</p></li><li><p class=\"facit-rubrik\">Sökningen stoppar</p><p>När stugan tas ut stoppar A*, så D och F tas aldrig ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Platserna D och F.</p></div>"
+      },
+      {
+        "fraga": "<p>Hur många gånger hittar A* en kortare väg till en plats som redan ligger i kön?</p>",
+        "ledtrad": "<p>Kontrollera för varje uttag om en granne i kön får ett lägre g(n) än förut.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 3,
+        "arbetsinsats": 1,
+        "niva": "C",
+        "poang": "0/1/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "numeriskt",
+        "rättSvar": 2,
+        "tolerans": 0,
+        "svarFormat": "numeriskt",
+        "svarEnhet": null,
+        "etikett": "c",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">F</p><p>F läggs in via E med g(F) = 17 + 9 = 26. När C tas ut blir g(F) = 10 + 9 = 19.</p></li><li><p class=\"facit-rubrik\">D</p><p>D läggs in via B med g(D) = 9 + 13 = 22. När A tas ut blir g(D) = 11 + 8 = 19.</p></li><li><p class=\"facit-rubrik\">Räkna</p><p>2 gånger.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div>"
+      }
+    ],
+    "svarFormat": [
+      [
+        "namnordning",
+        "numeriskt"
+      ],
+      "namnmangd",
+      "numeriskt"
+    ],
+    "svarEnhet": [
+      [
+        null,
+        "km"
+      ],
+      null,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c"
     ]
   },
   {

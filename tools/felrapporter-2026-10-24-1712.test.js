@@ -23,4 +23,4 @@ test('Delkort visar hela V-grafen utan beroende av en osynlig del',()=>{
  for(const t of ma4.filter(t=>['3.57','3.63','3.177','3.157','3.417'].includes(t.id)))assert.ok(!t.geogebra||t.miniräknare);
  assert.equal(q('3.57').miniräknare,false);assert.equal(q('3.417').geogebra,false);
 });
-test('Tankens bild visar situationen; funktionsmodell och svar är bevarade',()=>{const t=bank('ma1').find(q=>q.id==='8.02');assert.equal(t.rättSvar,24+3*6);assert.match(t.t,/vattenyta/);assert.match(t.t,/<ellipse/);assert.match(t.t,/3 l\/min/);assert.match(t.t,/24 liter från början/);assert.equal(t.svarEnhet,'l');});
+test('Tankens bild visar situationen; funktionsmodell och svar är bevarade',()=>{const t=bank('ma1').find(q=>q.id==='8.02');assert.equal(t.rättSvar,24+3*6);assert.match(t.t,/vattenyta/);assert.match(t.t,/<ellipse/);assert.match(t.t,/3 l\/min/);assert.match(t.t,/24 liter från början/);assert.equal(t.svarEnhet,'liter');});

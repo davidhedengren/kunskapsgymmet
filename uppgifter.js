@@ -6528,7 +6528,7 @@ window.BANK = [
     "svarsstruktur": "ordnad",
     "svarEnhet": [
       "m³",
-      "l"
+      "liter"
     ],
     "svarFormat": [
       "numeriskt",
@@ -6634,9 +6634,9 @@ window.BANK = [
     "svarsstruktur": "ordnad",
     "svarEnhet": [
       "m³/s",
-      "l/min",
+      "liter/min",
       "kg/s",
-      "l/h",
+      "liter/h",
       "ton/dygn"
     ],
     "svarFormat": [
@@ -7781,7 +7781,7 @@ window.BANK = [
     "spel": true,
     "svarEnhet": [
       "cm³",
-      "l"
+      "liter"
     ],
     "svarFormat": [
       "numeriskt",
@@ -149688,7 +149688,7 @@ window.BANK = [
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
-    "svarEnhet": "l",
+    "svarEnhet": "liter",
     "svarFormat": "numeriskt",
     "svarVardesiffror": 3
   },
@@ -151126,7 +151126,7 @@ window.BANK = [
     "traningsniva": 3,
     "arbetsinsats": 1,
     "spel": true,
-    "svarEnhet": "l",
+    "svarEnhet": "liter",
     "svarFormat": "numeriskt",
     "familjTidigare": [
       "Sammansatt densitet och ihåliga föremål"
@@ -174205,7 +174205,7 @@ window.BANK = [
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Trycket är konstant. Med vilken faktor ändras temperaturen i kelvin?</p>",
     "traningsniva": 3,
-    "svarEnhet": "l",
+    "svarEnhet": "liter",
     "familjNyckel": "gaslagen__tryck_volym_och_temperatur",
     "arbetsinsats": 2,
     "spel": true,

@@ -13938,7 +13938,7 @@ window.BANKMATF1 = [
     "niva": "C",
     "typ": "upprepad procentuell minskning",
     "poang": "0/2/0",
-    "t": "<p>En maskin är värd 240 000 kr. Värdet minskar med 18 % per år. Efter hur många hela år är värdet för första gången under 100 000 kr?</p><span class=\"fig\"><svg width=\"440\" height=\"285\" viewBox=\"0 0 450 290\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Maskinens värde år för år med en streckad linje vid 100 000 kronor\">\n<rect width=\"450\" height=\"290\" fill=\"white\"/>\n<text x=\"42\" y=\"34\" font-size=\"14.77\" fill=\"#777\">Värde (tusen kr)</text>\n<text x=\"425\" y=\"34\" font-size=\"14.2\" fill=\"#B23A2E\" text-anchor=\"end\">streckad linje: 100 000 kr</text>\n<rect x=\"72\" y=\"62.0\" width=\"40\" height=\"176.0\" fill=\"#2C62A8\" fill-opacity=\".16\" stroke=\"#2C62A8\" stroke-width=\"1.5\"/><text x=\"92\" y=\"54.0\" font-size=\"13.63\" text-anchor=\"middle\" fill=\"#333\">240</text><text x=\"92\" y=\"257\" font-size=\"14.77\" text-anchor=\"middle\">0</text><rect x=\"128\" y=\"93.7\" width=\"40\" height=\"144.3\" fill=\"#2C62A8\" fill-opacity=\".16\" stroke=\"#2C62A8\" stroke-width=\"1.5\"/><text x=\"148\" y=\"85.7\" font-size=\"13.63\" text-anchor=\"middle\" fill=\"#333\">197</text><text x=\"148\" y=\"257\" font-size=\"14.77\" text-anchor=\"middle\">1</text><rect x=\"184\" y=\"119.7\" width=\"40\" height=\"118.3\" fill=\"#2C62A8\" fill-opacity=\".16\" stroke=\"#2C62A8\" stroke-width=\"1.5\"/><text x=\"204\" y=\"111.7\" font-size=\"13.63\" text-anchor=\"middle\" fill=\"#333\">161</text><text x=\"204\" y=\"257\" font-size=\"14.77\" text-anchor=\"middle\">2</text><rect x=\"240\" y=\"141.0\" width=\"40\" height=\"97.0\" fill=\"#2C62A8\" fill-opacity=\".16\" stroke=\"#2C62A8\" stroke-width=\"1.5\"/><text x=\"260\" y=\"133.0\" font-size=\"13.63\" text-anchor=\"middle\" fill=\"#333\">132</text><text x=\"260\" y=\"257\" font-size=\"14.77\" text-anchor=\"middle\">3</text><rect x=\"296\" y=\"158.4\" width=\"40\" height=\"79.6\" fill=\"#2C62A8\" fill-opacity=\".16\" stroke=\"#2C62A8\" stroke-width=\"1.5\"/><text x=\"316\" y=\"150.4\" font-size=\"13.63\" text-anchor=\"middle\" fill=\"#333\">109</text><text x=\"316\" y=\"257\" font-size=\"14.77\" text-anchor=\"middle\">4</text><rect x=\"352\" y=\"172.7\" width=\"40\" height=\"65.3\" fill=\"#2C62A8\" fill-opacity=\".16\" stroke=\"#2C62A8\" stroke-width=\"1.5\"/><text x=\"372\" y=\"164.7\" font-size=\"13.63\" text-anchor=\"middle\" fill=\"#333\">89</text><text x=\"372\" y=\"257\" font-size=\"14.77\" text-anchor=\"middle\">5</text>\n<line x1=\"55\" y1=\"238\" x2=\"425\" y2=\"238\" stroke=\"#333\" stroke-width=\"2\"/>\n<line x1=\"55\" y1=\"164.7\" x2=\"425\" y2=\"164.7\" stroke=\"#B23A2E\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"/>\n<text x=\"55\" y=\"278\" font-size=\"14.77\" fill=\"#777\">Antal år</text>\n</svg></span>",
+    "t": "<p>En traktor är värd 240 000 kr. Värdet minskar med 18 % per år. Efter hur många hela år är värdet för första gången under 100 000 kr?</p><span class=\"fig\"><svg width=\"440\" height=\"285\" viewBox=\"0 0 450 290\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Traktorns värde år för år med en streckad linje vid 100 000 kronor\">\n<rect width=\"450\" height=\"290\" fill=\"white\"/>\n<text x=\"42\" y=\"34\" font-size=\"14.77\" fill=\"#777\">Värde (tusen kr)</text>\n<text x=\"425\" y=\"34\" font-size=\"14.2\" fill=\"#B23A2E\" text-anchor=\"end\">streckad linje: 100 000 kr</text>\n<rect x=\"72\" y=\"62.0\" width=\"40\" height=\"176.0\" fill=\"#2C62A8\" fill-opacity=\".16\" stroke=\"#2C62A8\" stroke-width=\"1.5\"/><text x=\"92\" y=\"54.0\" font-size=\"13.63\" text-anchor=\"middle\" fill=\"#333\">240</text><text x=\"92\" y=\"257\" font-size=\"14.77\" text-anchor=\"middle\">0</text><rect x=\"128\" y=\"93.7\" width=\"40\" height=\"144.3\" fill=\"#2C62A8\" fill-opacity=\".16\" stroke=\"#2C62A8\" stroke-width=\"1.5\"/><text x=\"148\" y=\"85.7\" font-size=\"13.63\" text-anchor=\"middle\" fill=\"#333\">197</text><text x=\"148\" y=\"257\" font-size=\"14.77\" text-anchor=\"middle\">1</text><rect x=\"184\" y=\"119.7\" width=\"40\" height=\"118.3\" fill=\"#2C62A8\" fill-opacity=\".16\" stroke=\"#2C62A8\" stroke-width=\"1.5\"/><text x=\"204\" y=\"111.7\" font-size=\"13.63\" text-anchor=\"middle\" fill=\"#333\">161</text><text x=\"204\" y=\"257\" font-size=\"14.77\" text-anchor=\"middle\">2</text><rect x=\"240\" y=\"141.0\" width=\"40\" height=\"97.0\" fill=\"#2C62A8\" fill-opacity=\".16\" stroke=\"#2C62A8\" stroke-width=\"1.5\"/><text x=\"260\" y=\"133.0\" font-size=\"13.63\" text-anchor=\"middle\" fill=\"#333\">132</text><text x=\"260\" y=\"257\" font-size=\"14.77\" text-anchor=\"middle\">3</text><rect x=\"296\" y=\"158.4\" width=\"40\" height=\"79.6\" fill=\"#2C62A8\" fill-opacity=\".16\" stroke=\"#2C62A8\" stroke-width=\"1.5\"/><text x=\"316\" y=\"150.4\" font-size=\"13.63\" text-anchor=\"middle\" fill=\"#333\">109</text><text x=\"316\" y=\"257\" font-size=\"14.77\" text-anchor=\"middle\">4</text><rect x=\"352\" y=\"172.7\" width=\"40\" height=\"65.3\" fill=\"#2C62A8\" fill-opacity=\".16\" stroke=\"#2C62A8\" stroke-width=\"1.5\"/><text x=\"372\" y=\"164.7\" font-size=\"13.63\" text-anchor=\"middle\" fill=\"#333\">89</text><text x=\"372\" y=\"257\" font-size=\"14.77\" text-anchor=\"middle\">5</text>\n<line x1=\"55\" y1=\"238\" x2=\"425\" y2=\"238\" stroke=\"#333\" stroke-width=\"2\"/>\n<line x1=\"55\" y1=\"164.7\" x2=\"425\" y2=\"164.7\" stroke=\"#B23A2E\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"/>\n<text x=\"55\" y=\"278\" font-size=\"14.77\" fill=\"#777\">Antal år</text>\n</svg></span>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Teckna värdet efter \\(n\\) år</p><p>En minskning med 18 % ger förändringsfaktorn 0,82.</p><div class=\"facit-matte\">\\[240\\,000\\cdot0{,}82^n\\lt100\\,000\\]</div><div class=\"facit-matte\">\\[0{,}82^n\\lt\\frac{100\\,000}{240\\,000}\\]</div></li><li><p class=\"facit-rubrik\">Logaritmera båda leden</p><p>\\(\\lg0{,}82\\) är negativt. Olikheten byter därför riktning vid divisionen.</p><div class=\"facit-matte\">\\[n\\gt\\frac{\\lg\\frac{100\\,000}{240\\,000}}{\\lg0{,}82}\\approx4{,}4\\]</div><p>Det minsta heltalet är \\(n=5\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter 5 år.</p></div>",
     "id": "2.104",
     "miniräknare": true,
@@ -16143,9 +16143,9 @@ window.BANKMATF1 = [
     "niva": "C",
     "typ": "avdunstning och upprepad påfyllning",
     "poang": "1/2/0",
-    "t": "<p>En behållare innehåller 250 liter av en vätska. Under varje månad avdunstar 10 % av den volym som fanns i början av månaden.</p><ol type=\"a\"><li>Hur mycket vätska finns i behållaren i slutet av den tolfte månaden?</li><li>I början av varje månad, under tolv månader, fylls en ny behållare med 250 liter av vätskan. Hur mycket vätska finns i de tolv behållarna tillsammans i slutet av den tolfte månaden?</li></ol>",
+    "t": "<p>En öppen tunna innehåller 250 liter av en vätska. Under varje månad avdunstar 10 % av den volym som fanns i början av månaden.</p><ol type=\"a\"><li>Hur mycket vätska finns i tunnan i slutet av den tolfte månaden?</li><li>I början av varje månad, under tolv månader, fylls en ny tunna med 250 liter av vätskan. Hur mycket vätska finns i de tolv tunnorna tillsammans i slutet av den tolfte månaden?</li></ol>",
     "kgInstruktion": "a) Avrunda till en decimal. b) Avrunda till hela liter.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Teckna volymen efter 12 månader</p><p>Varje månad finns 90 % kvar.</p><div class=\"facit-matte\">\\[250\\cdot0{,}9^{12}\\approx70{,}6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 70,6 liter.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vätskan i varje behållare har avdunstat olika länge</p><p>Behållaren från månad 12 har avdunstat i 1 månad. Behållaren från månad 1 har avdunstat i 12 månader.</p><div class=\"facit-matte\">\\[250\\cdot0{,}9+250\\cdot0{,}9^2+\\ldots+250\\cdot0{,}9^{12}\\]</div></li><li><p class=\"facit-rubrik\">Geometrisk summa: \\(S_n=\\frac{a_1(k^n-1)}{k-1}\\)</p><p>Här är \\(a_1=250\\cdot0{,}9=225\\), \\(k=0{,}9\\) och \\(n=12\\). Byt tecken i täljaren och nämnaren eftersom \\(k\\lt1\\).</p><div class=\"facit-matte\">\\[S_{12}=\\frac{225(1-0{,}9^{12})}{1-0{,}9}\\approx1\\,615\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 1 615 liter.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Teckna volymen efter 12 månader</p><p>Varje månad finns 90 % kvar.</p><div class=\"facit-matte\">\\[250\\cdot0{,}9^{12}\\approx70{,}6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 70,6 liter.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vätskan i varje tunna har avdunstat olika länge</p><p>Tunnan från månad 12 har avdunstat i 1 månad. Tunnan från månad 1 har avdunstat i 12 månader.</p><div class=\"facit-matte\">\\[250\\cdot0{,}9+250\\cdot0{,}9^2+\\ldots+250\\cdot0{,}9^{12}\\]</div></li><li><p class=\"facit-rubrik\">Geometrisk summa: \\(S_n=\\frac{a_1(k^n-1)}{k-1}\\)</p><p>Här är \\(a_1=250\\cdot0{,}9=225\\), \\(k=0{,}9\\) och \\(n=12\\). Byt tecken i täljaren och nämnaren eftersom \\(k\\lt1\\).</p><div class=\"facit-matte\">\\[S_{12}=\\frac{225(1-0{,}9^{12})}{1-0{,}9}\\approx1\\,615\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 1 615 liter.</p></div></div></div>",
     "id": "2.627",
     "miniräknare": true,
     "geogebra": false,
@@ -16177,11 +16177,12 @@ window.BANKMATF1 = [
       "liter"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>En behållare innehåller 250 liter av en vätska. Under varje månad avdunstar 10 % av den volym som fanns i början av månaden.</p>",
-    "spelDelar": [{
+    "spelIntro": "<p>En öppen tunna innehåller 250 liter av en vätska. Under varje månad avdunstar 10 % av den volym som fanns i början av månaden.</p>",
+    "spelDelar": [
+      {
         "etikett": "a",
-        "fraga": "Hur mycket vätska finns i behållaren i slutet av den tolfte månaden?",
-        "t": "<p>En behållare innehåller 250 liter av en vätska. Under varje månad avdunstar 10 % av den volym som fanns i början av månaden.</p><p>Hur mycket vätska finns i behållaren i slutet av den tolfte månaden?</p>",
+        "fraga": "Hur mycket vätska finns i tunnan i slutet av den tolfte månaden?",
+        "t": "<p>En öppen tunna innehåller 250 liter av en vätska. Under varje månad avdunstar 10 % av den volym som fanns i början av månaden.</p><p>Hur mycket vätska finns i tunnan i slutet av den tolfte månaden?</p>",
         "kgInstruktion": "Avrunda till en decimal.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Teckna volymen efter 12 månader</p><p>Varje månad finns 90 % kvar.</p><div class=\"facit-matte\">\\[250\\cdot0{,}9^{12}\\approx70{,}6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 70,6 liter.</p></div>",
         "ledtrad": "<p>Vilken förändringsfaktor gäller per månad, och hur många månader har gått?</p>",
@@ -16191,15 +16192,16 @@ window.BANKMATF1 = [
       },
       {
         "etikett": "b",
-        "fraga": "I början av varje månad, under tolv månader, fylls en ny behållare med 250 liter av vätskan. Hur mycket vätska finns i de tolv behållarna tillsammans i slutet av den tolfte månaden?",
-        "t": "<p>En behållare innehåller 250 liter av en vätska. Under varje månad avdunstar 10 % av den volym som fanns i början av månaden.</p><p>I början av varje månad, under tolv månader, fylls en ny behållare med 250 liter av vätskan. Hur mycket vätska finns i de tolv behållarna tillsammans i slutet av den tolfte månaden?</p>",
+        "fraga": "I början av varje månad, under tolv månader, fylls en ny tunna med 250 liter av vätskan. Hur mycket vätska finns i de tolv tunnorna tillsammans i slutet av den tolfte månaden?",
+        "t": "<p>En öppen tunna innehåller 250 liter av en vätska. Under varje månad avdunstar 10 % av den volym som fanns i början av månaden.</p><p>I början av varje månad, under tolv månader, fylls en ny tunna med 250 liter av vätskan. Hur mycket vätska finns i de tolv tunnorna tillsammans i slutet av den tolfte månaden?</p>",
         "kgInstruktion": "Avrunda till hela liter.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vätskan i varje behållare har avdunstat olika länge</p><p>Behållaren från månad 12 har avdunstat i 1 månad. Behållaren från månad 1 har avdunstat i 12 månader.</p><div class=\"facit-matte\">\\[250\\cdot0{,}9+250\\cdot0{,}9^2+\\ldots+250\\cdot0{,}9^{12}\\]</div></li><li><p class=\"facit-rubrik\">Geometrisk summa: \\(S_n=\\frac{a_1(k^n-1)}{k-1}\\)</p><p>Här är \\(a_1=250\\cdot0{,}9=225\\), \\(k=0{,}9\\) och \\(n=12\\). Byt tecken i täljaren och nämnaren eftersom \\(k\\lt1\\).</p><div class=\"facit-matte\">\\[S_{12}=\\frac{225(1-0{,}9^{12})}{1-0{,}9}\\approx1\\,615\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 1 615 liter.</p></div>",
-        "ledtrad": "<p>Hur mycket finns kvar i den behållare som fylldes sist? Och i den som fylldes först?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vätskan i varje tunna har avdunstat olika länge</p><p>Tunnan från månad 12 har avdunstat i 1 månad. Tunnan från månad 1 har avdunstat i 12 månader.</p><div class=\"facit-matte\">\\[250\\cdot0{,}9+250\\cdot0{,}9^2+\\ldots+250\\cdot0{,}9^{12}\\]</div></li><li><p class=\"facit-rubrik\">Geometrisk summa: \\(S_n=\\frac{a_1(k^n-1)}{k-1}\\)</p><p>Här är \\(a_1=250\\cdot0{,}9=225\\), \\(k=0{,}9\\) och \\(n=12\\). Byt tecken i täljaren och nämnaren eftersom \\(k\\lt1\\).</p><div class=\"facit-matte\">\\[S_{12}=\\frac{225(1-0{,}9^{12})}{1-0{,}9}\\approx1\\,615\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 1 615 liter.</p></div>",
+        "ledtrad": "<p>Hur mycket finns kvar i den tunna som fylldes sist? Och i den som fylldes först?</p>",
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 4
-      }],
+      }
+    ],
     "ledtrad": "<p>Hur stor andel av vätskan finns kvar efter en månad?</p>",
     "traningsniva": 4
   },
@@ -26053,7 +26055,7 @@ window.BANKMATF1 = [
     "omr": "forandringsmodeller",
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>En population beskrivs av \\(P'=0{,}08P\\) och \\(P(0)=250\\).</p><p>Bestäm \\(P(10)\\).</p>",
+    "t": "<p>Antalet kajor i en stad beskrivs av \\(P'=0{,}08P\\) och \\(P(0)=250\\), där \\(t\\) är tiden i år.</p><p>Hur många kajor finns det efter 10 år?</p>",
     "kgInstruktion": "Avrunda till närmaste heltal.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ekvationen \\(y'=ky\\) har lösningen \\(y=y(0)e^{kt}\\)</p><div class=\"facit-matte\">\\[P(t)=250e^{0{,}08t}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(t=10\\)</p><div class=\"facit-matte\">\\[P(10)=250e^{0{,}8}\\approx556\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 556.</p></div>",
     "miniräknare": true,
@@ -30752,7 +30754,7 @@ window.BANKMATF1 = [
     "omr": "tillvaxt_begransning",
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En population följer \\(P'=0{,}30P\\left(1-\\dfrac{P}{1\\,200}\\right)\\).</p><p>Bestäm den positiva jämviktsnivån.</p>",
+    "t": "<p>Antalet sälar i en skärgård följer \\(P'=0{,}30P\\left(1-\\dfrac{P}{1\\,200}\\right)\\).</p><p>Bestäm den positiva jämviktsnivån.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vid jämvikt är \\(P'=0\\)</p><div class=\"facit-matte\">\\[0{,}30P\\left(1-\\frac{P}{1\\,200}\\right)=0\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: en av faktorerna är 0</p><p>\\(P=0\\) eller</p><div class=\"facit-matte\">\\[1-\\frac{P}{1\\,200}=0\\]</div><div class=\"facit-matte\">\\[P=1\\,200\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den positiva jämvikten är \\(P=1\\,200\\).</p></div>",
     "id": "4.309",
     "miniräknare": false,
@@ -49949,7 +49951,7 @@ window.BANKMATF1 = [
     "niva": "C",
     "typ": "tillväxthastighet i logistisk modell",
     "poang": "1/3/0",
-    "t": "<p>En population växer enligt den logistiska ekvationen \\[y^{\\prime}=2{,}0\\,y\\left(1-\\frac{y}{160}\\right),\\] där \\(y\\) är antalet individer efter \\(t\\) år.</p><ol type=\"a\"><li>Hur stor är tillväxthastigheten när \\(y=30\\)?</li><li>Vid vilken annan populationsstorlek är tillväxthastigheten densamma som vid \\(y=30\\)?</li><li>Hur stor är den största möjliga tillväxthastigheten?</li></ol>",
+    "t": "<p>En ny fågelart har kommit till en ö. Antalet fåglar växer enligt den logistiska ekvationen \\[y^{\\prime}=2{,}0\\,y\\left(1-\\frac{y}{160}\\right),\\] där \\(y\\) är antalet individer efter \\(t\\) år.</p><ol type=\"a\"><li>Hur stor är tillväxthastigheten när \\(y=30\\)?</li><li>Vid vilken annan populationsstorlek är tillväxthastigheten densamma som vid \\(y=30\\)?</li><li>Hur stor är den största möjliga tillväxthastigheten?</li></ol>",
     "kgInstruktion": "a) Avrunda till en decimal.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(y=30\\) i differentialekvationen</p><div class=\"facit-matte\">\\[y'=2{,}0\\cdot30\\cdot\\left(1-\\frac{30}{160}\\right)=48{,}75\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 48,75 individer per år, alltså cirka 48,8 individer per år.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tillväxthastigheten är symmetrisk kring \\(\\frac M2\\)</p><div class=\"facit-matte\">\\[\\frac M2=\\frac{160}{2}=80\\]</div><p>30 ligger 50 under 80. Den andra populationsstorleken ligger lika långt över 80.</p><div class=\"facit-matte\">\\[y=80+50=130\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 130 individer.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tillväxthastigheten är störst vid halva den största populationen</p><div class=\"facit-matte\">\\[y=\\frac{160}{2}=80\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(y=80\\) i differentialekvationen</p><div class=\"facit-matte\">\\[y'=2{,}0\\cdot80\\cdot\\left(1-\\frac{80}{160}\\right)=80\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 80 individer per år.</p></div></div></div>",
     "id": "4.523",
@@ -49984,12 +49986,12 @@ window.BANKMATF1 = [
       "c"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>En population växer enligt den logistiska ekvationen \\[y^{\\prime}=2{,}0\\,y\\left(1-\\frac{y}{160}\\right),\\] där \\(y\\) är antalet individer efter \\(t\\) år.</p>",
+    "spelIntro": "<p>En ny fågelart har kommit till en ö. Antalet fåglar växer enligt den logistiska ekvationen \\[y^{\\prime}=2{,}0\\,y\\left(1-\\frac{y}{160}\\right),\\] där \\(y\\) är antalet individer efter \\(t\\) år.</p>",
     "spelDelar": [
       {
         "etikett": "a",
         "fraga": "Hur stor är tillväxthastigheten när \\(y=30\\)?",
-        "t": "<p>En population växer enligt den logistiska ekvationen \\[y^{\\prime}=2{,}0\\,y\\left(1-\\frac{y}{160}\\right),\\] där \\(y\\) är antalet individer efter \\(t\\) år.</p><p>Hur stor är tillväxthastigheten när \\(y=30\\)?</p>",
+        "t": "<p>En ny fågelart har kommit till en ö. Antalet fåglar växer enligt den logistiska ekvationen \\[y^{\\prime}=2{,}0\\,y\\left(1-\\frac{y}{160}\\right),\\] där \\(y\\) är antalet individer efter \\(t\\) år.</p><p>Hur stor är tillväxthastigheten när \\(y=30\\)?</p>",
         "kgInstruktion": "Avrunda till en decimal.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(y=30\\) i differentialekvationen</p><div class=\"facit-matte\">\\[y'=2{,}0\\cdot30\\cdot\\left(1-\\frac{30}{160}\\right)=48{,}75\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 48,75 individer per år, alltså cirka 48,8 individer per år.</p></div>",
         "ledtrad": "<p>Vilket värde ska sättas in i högerledet?</p>",
@@ -50000,7 +50002,7 @@ window.BANKMATF1 = [
       {
         "etikett": "b",
         "fraga": "Tillväxthastigheten är 48,75 individer per år när \\(y=30\\). Vilket annat antal individer ger samma tillväxthastighet?",
-        "t": "<p>En population växer enligt den logistiska ekvationen \\[y^{\\prime}=2{,}0\\,y\\left(1-\\frac{y}{160}\\right),\\] där \\(y\\) är antalet individer efter \\(t\\) år.</p><p>Tillväxthastigheten är 48,75 individer per år när \\(y=30\\). Vilket annat antal individer ger samma tillväxthastighet?</p>",
+        "t": "<p>En ny fågelart har kommit till en ö. Antalet fåglar växer enligt den logistiska ekvationen \\[y^{\\prime}=2{,}0\\,y\\left(1-\\frac{y}{160}\\right),\\] där \\(y\\) är antalet individer efter \\(t\\) år.</p><p>Tillväxthastigheten är 48,75 individer per år när \\(y=30\\). Vilket annat antal individer ger samma tillväxthastighet?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tillväxthastigheten är symmetrisk kring \\(\\frac M2\\)</p><div class=\"facit-matte\">\\[\\frac M2=\\frac{160}{2}=80\\]</div><p>30 ligger 50 under 80. Den andra populationsstorleken ligger lika långt över 80.</p><div class=\"facit-matte\">\\[y=80+50=130\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 130 individer.</p></div>",
         "ledtrad": "<p>Kring vilket värde på \\(y\\) är tillväxthastigheten symmetrisk?</p>",
         "niva": "C",
@@ -50010,7 +50012,7 @@ window.BANKMATF1 = [
       {
         "etikett": "c",
         "fraga": "Hur stor är den största möjliga tillväxthastigheten?",
-        "t": "<p>En population växer enligt den logistiska ekvationen \\[y^{\\prime}=2{,}0\\,y\\left(1-\\frac{y}{160}\\right),\\] där \\(y\\) är antalet individer efter \\(t\\) år.</p><p>Hur stor är den största möjliga tillväxthastigheten?</p>",
+        "t": "<p>En ny fågelart har kommit till en ö. Antalet fåglar växer enligt den logistiska ekvationen \\[y^{\\prime}=2{,}0\\,y\\left(1-\\frac{y}{160}\\right),\\] där \\(y\\) är antalet individer efter \\(t\\) år.</p><p>Hur stor är den största möjliga tillväxthastigheten?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tillväxthastigheten är störst vid halva den största populationen</p><div class=\"facit-matte\">\\[y=\\frac{160}{2}=80\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(y=80\\) i differentialekvationen</p><div class=\"facit-matte\">\\[y'=2{,}0\\cdot80\\cdot\\left(1-\\frac{80}{160}\\right)=80\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 80 individer per år.</p></div>",
         "ledtrad": "<p>Vid vilken populationsstorlek är tillväxthastigheten störst?</p>",
         "niva": "C",
@@ -50180,7 +50182,7 @@ window.BANKMATF1 = [
     "niva": "C",
     "typ": "symmetri i logistisk tillväxthastighet",
     "poang": "1/2/0",
-    "t": "<p>En population växer enligt \\(y^{\\prime}=2y(1-0{,}002y)\\), där \\(y\\) är antalet individer efter \\(t\\) timmar. Vid \\(t=0\\) finns 50 individer.</p><ol type=\"a\"><li>Hur stor är tillväxthastigheten när \\(y=400\\)?</li><li>Bestäm lösningen \\(y(t)\\).</li></ol>",
+    "t": "<p>Toffeldjur odlas i en skål. Antalet växer enligt \\(y^{\\prime}=2y(1-0{,}002y)\\), där \\(y\\) är antalet individer efter \\(t\\) timmar. Vid \\(t=0\\) finns 50 individer.</p><ol type=\"a\"><li>Hur stor är tillväxthastigheten när \\(y=400\\)?</li><li>Bestäm lösningen \\(y(t)\\).</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(y=400\\) i differentialekvationen</p><div class=\"facit-matte\">\\[y'=2\\cdot400\\cdot(1-0{,}002\\cdot400)=800\\cdot0{,}2=160\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 160 individer per timme.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför med \\(y'=ky\\left(1-\\frac yM\\right)\\)</p><div class=\"facit-matte\">\\[k=2\\]</div><div class=\"facit-matte\">\\[M=\\frac{1}{0{,}002}=500\\]</div></li><li><p class=\"facit-rubrik\">Logistisk tillväxt</p><div class=\"facit-matte\">\\[y=\\frac{M}{1+Ce^{-kt}}\\]</div><div class=\"facit-matte\">\\[C=\\frac{M}{y(0)}-1\\]</div><div class=\"facit-matte\">\\[C=\\frac{500}{50}-1=9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=\\frac{500}{1+9e^{-2t}}\\).</p></div></div></div>",
     "id": "4.526",
     "miniräknare": true,
@@ -50210,12 +50212,12 @@ window.BANKMATF1 = [
       "b"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>En population växer enligt \\(y^{\\prime}=2y(1-0{,}002y)\\), där \\(y\\) är antalet individer efter \\(t\\) timmar. Vid \\(t=0\\) finns 50 individer.</p>",
+    "spelIntro": "<p>Toffeldjur odlas i en skål. Antalet växer enligt \\(y^{\\prime}=2y(1-0{,}002y)\\), där \\(y\\) är antalet individer efter \\(t\\) timmar. Vid \\(t=0\\) finns 50 individer.</p>",
     "spelDelar": [
       {
         "etikett": "a",
         "fraga": "Hur stor är tillväxthastigheten när \\(y=400\\)?",
-        "t": "<p>En population växer enligt \\(y^{\\prime}=2y(1-0{,}002y)\\), där \\(y\\) är antalet individer efter \\(t\\) timmar. Vid \\(t=0\\) finns 50 individer.</p><p>Hur stor är tillväxthastigheten när \\(y=400\\)?</p>",
+        "t": "<p>Toffeldjur odlas i en skål. Antalet växer enligt \\(y^{\\prime}=2y(1-0{,}002y)\\), där \\(y\\) är antalet individer efter \\(t\\) timmar. Vid \\(t=0\\) finns 50 individer.</p><p>Hur stor är tillväxthastigheten när \\(y=400\\)?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(y=400\\) i differentialekvationen</p><div class=\"facit-matte\">\\[y'=2\\cdot400\\cdot(1-0{,}002\\cdot400)=800\\cdot0{,}2=160\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 160 individer per timme.</p></div>",
         "ledtrad": "<p>Hur många individer finns det från början? Vad blir parentesen då?</p>",
         "niva": "E",
@@ -50225,7 +50227,7 @@ window.BANKMATF1 = [
       {
         "etikett": "b",
         "fraga": "Bestäm lösningen \\(y(t)\\).",
-        "t": "<p>En population växer enligt \\(y^{\\prime}=2y(1-0{,}002y)\\), där \\(y\\) är antalet individer efter \\(t\\) timmar. Vid \\(t=0\\) finns 50 individer.</p><p>Bestäm lösningen \\(y(t)\\).</p>",
+        "t": "<p>Toffeldjur odlas i en skål. Antalet växer enligt \\(y^{\\prime}=2y(1-0{,}002y)\\), där \\(y\\) är antalet individer efter \\(t\\) timmar. Vid \\(t=0\\) finns 50 individer.</p><p>Bestäm lösningen \\(y(t)\\).</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför med \\(y'=ky\\left(1-\\frac yM\\right)\\)</p><div class=\"facit-matte\">\\[k=2\\]</div><div class=\"facit-matte\">\\[M=\\frac{1}{0{,}002}=500\\]</div></li><li><p class=\"facit-rubrik\">Logistisk tillväxt</p><div class=\"facit-matte\">\\[y=\\frac{M}{1+Ce^{-kt}}\\]</div><div class=\"facit-matte\">\\[C=\\frac{M}{y(0)}-1\\]</div><div class=\"facit-matte\">\\[C=\\frac{500}{50}-1=9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=\\frac{500}{1+9e^{-2t}}\\).</p></div>",
         "ledtrad": "<p>Vilka värden har \\(k\\), \\(M\\) och \\(y(0)\\)?</p>",
         "niva": "C",
@@ -50242,9 +50244,9 @@ window.BANKMATF1 = [
     "niva": "C",
     "typ": "bestämma k ur tillväxthastighet",
     "poang": "1/3/0",
-    "t": "<p>En population växer logistiskt med bärförmågan 3 600 individer. Från början finns 400 individer, och då växer populationen med 20 individer per vecka.</p><ol type=\"a\"><li>Bestäm proportionalitetskonstanten \\(k\\).</li><li>Hur många individer finns efter ett år (52 veckor)?</li></ol>",
+    "t": "<p>Antalet möss på en ö växer logistiskt med bärförmågan 3 600 möss. Från början finns 400 möss, och då ökar antalet med 20 möss per vecka.</p><ol type=\"a\"><li>Bestäm proportionalitetskonstanten \\(k\\).</li><li>Hur många möss finns efter ett år (52 veckor)?</li></ol>",
     "kgInstruktion": "b) Avrunda till tiotal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in startvärdena i \\(y'=ky\\left(1-\\frac yM\\right)\\)</p><div class=\"facit-matte\">\\[20=k\\cdot400\\cdot\\left(1-\\frac{400}{3\\,600}\\right)\\]</div><div class=\"facit-matte\">\\[20=k\\cdot400\\cdot\\frac89\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(k\\)</p><div class=\"facit-matte\">\\[k=\\frac{20\\cdot9}{400\\cdot8}=0{,}05625\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=0{,}05625\\) per vecka.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm \\(k\\) ur startvärdena</p><div class=\"facit-matte\">\\[20=k\\cdot400\\cdot\\left(1-\\frac{400}{3\\,600}\\right)\\]</div><div class=\"facit-matte\">\\[k=0{,}05625\\]</div></li><li><p class=\"facit-rubrik\">Logistisk tillväxt</p><div class=\"facit-matte\">\\[y=\\frac{M}{1+Ce^{-kt}}\\]</div><div class=\"facit-matte\">\\[C=\\frac{M}{y(0)}-1\\]</div><div class=\"facit-matte\">\\[C=\\frac{3\\,600}{400}-1=8\\]</div><div class=\"facit-matte\">\\[y=\\frac{3\\,600}{1+8e^{-0{,}05625t}}\\]</div></li><li><p class=\"facit-rubrik\">Beräkna antalet efter 52 veckor</p><div class=\"facit-matte\">\\[y(52)=\\frac{3\\,600}{1+8e^{-0{,}05625\\cdot52}}\\approx2\\,520\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 2 520 individer.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in startvärdena i \\(y'=ky\\left(1-\\frac yM\\right)\\)</p><div class=\"facit-matte\">\\[20=k\\cdot400\\cdot\\left(1-\\frac{400}{3\\,600}\\right)\\]</div><div class=\"facit-matte\">\\[20=k\\cdot400\\cdot\\frac89\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(k\\)</p><div class=\"facit-matte\">\\[k=\\frac{20\\cdot9}{400\\cdot8}=0{,}05625\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=0{,}05625\\) per vecka.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm \\(k\\) ur startvärdena</p><div class=\"facit-matte\">\\[20=k\\cdot400\\cdot\\left(1-\\frac{400}{3\\,600}\\right)\\]</div><div class=\"facit-matte\">\\[k=0{,}05625\\]</div></li><li><p class=\"facit-rubrik\">Logistisk tillväxt</p><div class=\"facit-matte\">\\[y=\\frac{M}{1+Ce^{-kt}}\\]</div><div class=\"facit-matte\">\\[C=\\frac{M}{y(0)}-1\\]</div><div class=\"facit-matte\">\\[C=\\frac{3\\,600}{400}-1=8\\]</div><div class=\"facit-matte\">\\[y=\\frac{3\\,600}{1+8e^{-0{,}05625t}}\\]</div></li><li><p class=\"facit-rubrik\">Beräkna antalet efter 52 veckor</p><div class=\"facit-matte\">\\[y(52)=\\frac{3\\,600}{1+8e^{-0{,}05625\\cdot52}}\\approx2\\,520\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 2 520 möss.</p></div></div></div>",
     "id": "4.527",
     "miniräknare": true,
     "geogebra": false,
@@ -50272,11 +50274,12 @@ window.BANKMATF1 = [
       "b"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>En population växer logistiskt med bärförmågan 3 600 individer. Från början finns 400 individer, och då växer populationen med 20 individer per vecka.</p>",
-    "spelDelar": [{
+    "spelIntro": "<p>Antalet möss på en ö växer logistiskt med bärförmågan 3 600 möss. Från början finns 400 möss, och då ökar antalet med 20 möss per vecka.</p>",
+    "spelDelar": [
+      {
         "etikett": "a",
         "fraga": "Bestäm proportionalitetskonstanten \\(k\\).",
-        "t": "<p>En population växer logistiskt med bärförmågan 3 600 individer. Från början finns 400 individer, och då växer populationen med 20 individer per vecka.</p><p>Bestäm proportionalitetskonstanten \\(k\\).</p>",
+        "t": "<p>Antalet möss på en ö växer logistiskt med bärförmågan 3 600 möss. Från början finns 400 möss, och då ökar antalet med 20 möss per vecka.</p><p>Bestäm proportionalitetskonstanten \\(k\\).</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in startvärdena i \\(y'=ky\\left(1-\\frac yM\\right)\\)</p><div class=\"facit-matte\">\\[20=k\\cdot400\\cdot\\left(1-\\frac{400}{3\\,600}\\right)\\]</div><div class=\"facit-matte\">\\[20=k\\cdot400\\cdot\\frac89\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(k\\)</p><div class=\"facit-matte\">\\[k=\\frac{20\\cdot9}{400\\cdot8}=0{,}05625\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=0{,}05625\\) per vecka.</p></div>",
         "ledtrad": "<p>Vilka storheter i differentialekvationen är kända vid starten?</p>",
         "niva": "E",
@@ -50285,15 +50288,16 @@ window.BANKMATF1 = [
       },
       {
         "etikett": "b",
-        "fraga": "Hur många individer finns efter ett år (52 veckor)?",
-        "t": "<p>En population växer logistiskt med bärförmågan 3 600 individer. Från början finns 400 individer, och då växer populationen med 20 individer per vecka.</p><p>Hur många individer finns efter ett år (52 veckor)?</p>",
+        "fraga": "Hur många möss finns efter ett år (52 veckor)?",
+        "t": "<p>Antalet möss på en ö växer logistiskt med bärförmågan 3 600 möss. Från början finns 400 möss, och då ökar antalet med 20 möss per vecka.</p><p>Hur många möss finns efter ett år (52 veckor)?</p>",
         "kgInstruktion": "Avrunda till tiotal.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm \\(k\\) ur startvärdena</p><div class=\"facit-matte\">\\[20=k\\cdot400\\cdot\\left(1-\\frac{400}{3\\,600}\\right)\\]</div><div class=\"facit-matte\">\\[k=0{,}05625\\]</div></li><li><p class=\"facit-rubrik\">Logistisk tillväxt</p><div class=\"facit-matte\">\\[y=\\frac{M}{1+Ce^{-kt}}\\]</div><div class=\"facit-matte\">\\[C=\\frac{M}{y(0)}-1\\]</div><div class=\"facit-matte\">\\[C=\\frac{3\\,600}{400}-1=8\\]</div><div class=\"facit-matte\">\\[y=\\frac{3\\,600}{1+8e^{-0{,}05625t}}\\]</div></li><li><p class=\"facit-rubrik\">Beräkna antalet efter 52 veckor</p><div class=\"facit-matte\">\\[y(52)=\\frac{3\\,600}{1+8e^{-0{,}05625\\cdot52}}\\approx2\\,520\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 2 520 individer.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm \\(k\\) ur startvärdena</p><div class=\"facit-matte\">\\[20=k\\cdot400\\cdot\\left(1-\\frac{400}{3\\,600}\\right)\\]</div><div class=\"facit-matte\">\\[k=0{,}05625\\]</div></li><li><p class=\"facit-rubrik\">Logistisk tillväxt</p><div class=\"facit-matte\">\\[y=\\frac{M}{1+Ce^{-kt}}\\]</div><div class=\"facit-matte\">\\[C=\\frac{M}{y(0)}-1\\]</div><div class=\"facit-matte\">\\[C=\\frac{3\\,600}{400}-1=8\\]</div><div class=\"facit-matte\">\\[y=\\frac{3\\,600}{1+8e^{-0{,}05625t}}\\]</div></li><li><p class=\"facit-rubrik\">Beräkna antalet efter 52 veckor</p><div class=\"facit-matte\">\\[y(52)=\\frac{3\\,600}{1+8e^{-0{,}05625\\cdot52}}\\approx2\\,520\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 2 520 möss.</p></div>",
         "ledtrad": "<p>Hur bestäms \\(k\\) ur startvärdena? Vilken lösning har den logistiska ekvationen?</p>",
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 3
-      }],
+      }
+    ],
     "ledtrad": "<p>Vilka storheter i den logistiska ekvationen är kända från början?</p>",
     "traningsniva": 3
   },
@@ -57343,7 +57347,7 @@ window.BANKMATF1 = [
   "niva": "E",
   "poang": "1/0/0",
   "typ": "startvärde ur logistisk lösning",
-  "t": "<p>En population beskrivs av \\(P(t)=\\dfrac{1200}{1+11e^{-0{,}2t}}\\), där \\(t\\) är tiden i år. Hur stor är populationen vid \\(t=0\\)?</p>",
+  "t": "<p>Antalet rådjur i en nationalpark beskrivs av \\(P(t)=\\dfrac{1200}{1+11e^{-0{,}2t}}\\), där \\(t\\) är tiden i år. Hur många rådjur finns det vid \\(t=0\\)?</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(t=0\\)</p><div class=\"facit-matte\">\\[P(0)=\\frac{1200}{1+11e^{0}}=\\frac{1200}{12}=100\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 100</p></div>",
   "familj": "Logistiska kurvor och lösningar",
   "formaga": [
@@ -58194,7 +58198,7 @@ window.BANKMATF1 = [
   "omr": "vad_ar_diffekv",
   "familj": "Grundläggande analys av differentialekvationer",
   "t": "<p>I en tank finns från början 60 liter vatten. Inloppet ger 8 liter per minut. Utflödet, mätt i liter per minut, är vid varje tidpunkt 0,05 gånger volymen i liter. Hur snabbt ökar volymen vid starten?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringshastigheten är inflöde minus utflöde</p><p>Med volymen \\(V\\) i liter och tiden i minuter gäller \\(V^{\\prime}=8-0{,}05V\\).</p></li><li><p class=\"facit-rubrik\">Begynnelsevillkoret</p><p>\\(V(0)=60\\) ger</p><div class=\"facit-matte\">\\[V'(0)=8-3=5\\ \\text{l/min}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 l/min.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringshastigheten är inflöde minus utflöde</p><p>Med volymen \\(V\\) i liter och tiden i minuter gäller \\(V^{\\prime}=8-0{,}05V\\).</p></li><li><p class=\"facit-rubrik\">Begynnelsevillkoret</p><p>\\(V(0)=60\\) ger</p><div class=\"facit-matte\">\\[V'(0)=8-3=5\\ \\text{l/min}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 liter/min.</p></div>",
   "ledtrad": "<p>Vilka två flöden bidrar till förändringen av volymen?</p>",
   "niva": "C",
   "poang": "0/1/0",
@@ -58211,7 +58215,7 @@ window.BANKMATF1 = [
   "miniräknare": false,
   "självrättning": true,
   "rättSvar": 5,
-  "svarEnhet": "l/min"
+  "svarEnhet": "liter/min"
 },
 {
   "id": "1.809",
@@ -59053,7 +59057,7 @@ window.BANKMATF1 = [
   "miniräknare": false,
   "geogebra": false,
   "självrättning": true,
-  "t": "<p>En mängd avtar enligt \\(y'=-0{,}25y\\), där tiden mäts i timmar. Vid en mätning ritar en elev tangenten till lösningskurvan och följer tangenten till tidsaxeln. Hur många timmar efter mätningen skär tangenten tidsaxeln, om mängden vid mätningen är positiv?</p>",
+  "t": "<p>Mängden av ett läkemedel i kroppen avtar enligt \\(y'=-0{,}25y\\), där tiden mäts i timmar. Vid en mätning ritar en elev tangenten till lösningskurvan och följer tangenten till tidsaxeln. Hur många timmar efter mätningen skär tangenten tidsaxeln, om mängden vid mätningen är positiv?</p>",
   "ledtrad": "<p>Hur beror tangentens lutning på mängden vid mätningen? Behöver du veta hur stor mängden är?</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beskriv tangenten från mättillfället</p><p>Kalla mängden vid mätningen för \\(M\\). Då är lutningen \\(-0{,}25M\\) per timme. Efter \\(h\\) timmar ger tangenten värdet \\(M-0{,}25Mh\\).</p></li><li><p class=\"facit-rubrik\">Hitta tangentens nollställe</p><p>Sätt \\(M-0{,}25Mh=0\\). Eftersom \\(M\\) är positivt kan vi dividera med \\(M\\). Det ger \\(h=4\\) timmar. Lösningskurvan själv förblir positiv.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 timmar.</p></div>",
   "svarstyp": "numeriskt",

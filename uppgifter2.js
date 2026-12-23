@@ -24629,17 +24629,7 @@ window.BANK2 = [
     ],
     "ledtrad": "<p>Vilka krafter verkar på droppen, och åt vilka håll? Hur länge är den mellan plattorna?</p>",
     "traningsniva": 4,
-    "familjNyckel": "kast_elfalt__laddningar_som_accelereras_och_bojs_av_i_elektriska_falt",
-    "svarTabell": [
-      [
-        0.0006343050332383667,
-        0.0006343010826210827
-      ],
-      [
-        4.533391156203175,
-        4.533363038753338
-      ]
-    ]
+    "familjNyckel": "kast_elfalt__laddningar_som_accelereras_och_bojs_av_i_elektriska_falt"
   },
   {
     "miniräknare": true,

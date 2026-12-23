@@ -6905,7 +6905,7 @@ window.BANKMATF1 = [
     "geogebra": false,
     "familj": "Använda binomialsatsen",
     "svarstyp": "mängd",
-    "rättSvar": "-2,2",
+    "rättSvar": "{-2,2}",
     "tolerans": null,
     "självrättning": true,
     "formaga": [
@@ -8122,7 +8122,7 @@ window.BANKMATF1 = [
     "geogebra": false,
     "familj": "Delbarhet, delbarhetsregler och primtalsfaktorisering",
     "svarstyp": "mängd",
-    "rättSvar": "1,5,7,35",
+    "rättSvar": "{1,5,7,35}",
     "tolerans": null,
     "självrättning": true,
     "formaga": [
@@ -21915,7 +21915,7 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "relaterad förändringshastighet för cirkelarea",
     "poang": "2/0/0",
-    "t": "<p>Radien i en cirkel ökar med 0,5 cm/s. Bestäm hur snabbt arean ökar när radien är 4 cm.</p>",
+    "t": "<p>Radien i en cirkel ökar med 0,5 cm/s. Hur snabbt ökar arean när radien är 4 cm?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv arean som en funktion av radien</p><div class=\"facit-matte\">\\[A=\\pi r^2\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dA}{dt}=2\\pi r\\cdot\\frac{dr}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[\\frac{dA}{dt}=2\\pi\\cdot4\\cdot0{,}5=4\\pi\\approx12{,}6\\ \\mathrm{cm^2/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean ökar med \\(4\\pi\\) cm²/s, alltså cirka 12,6 cm²/s.</p></div>",
     "id": "3.191",
     "miniräknare": true,
@@ -22100,8 +22100,7 @@ window.BANKMATF1 = [
     "niva": "C",
     "typ": "relaterad förändringshastighet i kon med likformighet",
     "poang": "0/2/0",
-    "t": "<p>En konformad behållare har höjden 12 cm och toppradien 5 cm. Vätskans djup ökar med 0,6 cm/s.</p><p>Bestäm hur snabbt vätskans volym ökar när djupet är 6 cm.</p>",
-    "kgInstruktion": "Svara i cm³/s.",
+    "t": "<p>En konformad behållare har höjden 12 cm och toppradien 5 cm. Vätskans djup ökar med 0,6 cm/s.</p><p>Hur snabbt ökar vätskans volym när djupet är 6 cm?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Likformighet ger radien</p><div class=\"facit-matte\">\\[\\frac rh=\\frac5{12}\\]</div><div class=\"facit-matte\">\\[r=\\frac{5h}{12}\\]</div></li><li><p class=\"facit-rubrik\">Skriv volymen som en funktion av höjden</p><div class=\"facit-matte\">\\[V=\\frac{\\pi r^2h}{3}=\\frac\\pi3\\cdot\\left(\\frac{5h}{12}\\right)^2\\cdot h=\\frac{25\\pi h^3}{432}\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=\\frac{25\\pi h^2}{144}\\cdot\\frac{dh}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=\\frac{25\\pi\\cdot6^2}{144}\\cdot0{,}6=3{,}75\\pi\\approx11{,}8\\ \\mathrm{cm^3/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Volymen ökar med cirka 11,8 cm³/s.</p></div>",
     "id": "3.193",
     "miniräknare": true,
@@ -22121,7 +22120,8 @@ window.BANKMATF1 = [
     "traningsniva": 3,
     "omrTidigare": [
       "derivata_tillampningar"
-    ]
+    ],
+    "svarEnhet": "cm³/s"
   },
   {
     "kap": 3,
@@ -25615,7 +25615,7 @@ window.BANKMATF1 = [
     "typ": "linjär inhomogen första ordningens differentialekvation med polynom",
     "poang": "0/2/0",
     "t": "<p>Bestäm den allmänna lösningen till \\(y'=3y-x\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös ekvationen utan x-termen</p><div class=\"facit-matte\">\\[y_h^{\\prime}=3y_h\\quad\\Rightarrow\\quad y_h=Ce^{3x}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in en linjär partikulärlösning</p><div class=\"facit-matte\">\\[y_p=ax+b,\\qquad y_p^{\\prime}=a\\]</div><div class=\"facit-matte\">\\[a=3(ax+b)-x\\]</div><div class=\"facit-matte\">\\[a=(3a-1)x+3b\\]</div></li><li><p class=\"facit-rubrik\">Jämför \\(x\\)-termer och konstanter</p><div class=\"facit-matte\">\\[3a-1=0\\quad\\Rightarrow\\quad a=\\frac13\\]</div><div class=\"facit-matte\">\\[a=3b\\quad\\Rightarrow\\quad b=\\frac19\\]</div></li><li><p class=\"facit-rubrik\">Addera de två delarna</p><div class=\"facit-matte\">\\[y=Ce^{3x}+\\frac{x}{3}+\\frac19\\]</div><p>Kontroll: \\(y^{\\prime}=3Ce^{3x}+\\dfrac{1}{3}\\), vilket också fås av \\(3y-x\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=Ce^{3x}+\\dfrac{x}{3}+\\dfrac{1}{9}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös ekvationen utan \\(x\\)-termen</p><div class=\"facit-matte\">\\[y_h^{\\prime}=3y_h\\quad\\Rightarrow\\quad y_h=Ce^{3x}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in en linjär partikulärlösning</p><div class=\"facit-matte\">\\[y_p=ax+b,\\qquad y_p^{\\prime}=a\\]</div><div class=\"facit-matte\">\\[a=3(ax+b)-x\\]</div><div class=\"facit-matte\">\\[a=(3a-1)x+3b\\]</div></li><li><p class=\"facit-rubrik\">Jämför \\(x\\)-termer och konstanter</p><div class=\"facit-matte\">\\[3a-1=0\\quad\\Rightarrow\\quad a=\\frac13\\]</div><div class=\"facit-matte\">\\[a=3b\\quad\\Rightarrow\\quad b=\\frac19\\]</div></li><li><p class=\"facit-rubrik\">Addera de två delarna</p><div class=\"facit-matte\">\\[y=Ce^{3x}+\\frac{x}{3}+\\frac19\\]</div><p>Kontroll: \\(y^{\\prime}=3Ce^{3x}+\\dfrac{1}{3}\\), vilket också fås av \\(3y-x\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=Ce^{3x}+\\dfrac{x}{3}+\\dfrac{1}{9}\\).</p></div>",
     "id": "4.09",
     "miniräknare": true,
     "geogebra": false,
@@ -28694,7 +28694,7 @@ window.BANKMATF1 = [
     "omr": "inhomogena_forsta",
     "niva": "C",
     "poang": "0/3/0",
-    "t": "<p>En tank innehåller 100 liter rent vatten. Saltlösning med 0,2 kg salt per liter rinner in med 5 liter per minut, och den välblandade vätskan rinner ut med 5 liter per minut.</p><p>Saltmängden \\(y\\) kg uppfyller \\(y'=1-0{,}05y\\), \\(y(0)=0\\). Bestäm vilken saltmängd som nås i längden och när tanken innehåller 15 kg salt.</p>",
+    "t": "<p>En tank innehåller 100 liter rent vatten. Saltlösning med 0,2 kg salt per liter rinner in med 5 liter per minut, och den välblandade vätskan rinner ut med 5 liter per minut.</p><p>Saltmängden \\(y\\) kg uppfyller \\(y'=1-0{,}05y\\), \\(y(0)=0\\). Vilket värde närmar sig saltmängden i det långa loppet? När innehåller tanken 15 kg salt?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm mängden som nås i längden</p><div class=\"facit-matte\">\\[0=1-0{,}05y\\quad\\Rightarrow\\quad y=20\\text{ kg}\\]</div><p>Vid 20 kg är koncentrationen \\(\\frac{20}{100}=0{,}2\\) kg/l, samma som i inflödet.</p></li><li><p class=\"facit-rubrik\">Välj lösningen som börjar med rent vatten</p><div class=\"facit-matte\">\\[y=20+Ce^{-0{,}05t}\\]</div><div class=\"facit-matte\">\\[0=20+C\\quad\\Rightarrow\\quad C=-20\\]</div><div class=\"facit-matte\">\\[y=20(1-e^{-0{,}05t})\\]</div></li><li><p class=\"facit-rubrik\">Lös för tiden till 15 kg</p><div class=\"facit-matte\">\\[15=20(1-e^{-0{,}05t})\\]</div><div class=\"facit-matte\">\\[e^{-0{,}05t}=\\frac{1}{4}\\]</div><div class=\"facit-matte\">\\[t=\\frac{\\ln4}{0{,}05}\\approx27{,}73\\text{ min}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 kg i längden och 15 kg efter cirka 27,7 minuter.</p></div>",
     "familj": "Lösa inhomogena ekvationer av första ordningen",
     "formaga": [
@@ -28720,7 +28720,7 @@ window.BANKMATF1 = [
     "typ": "blandningsproblem",
     "svarFormat": ["numeriskt", "numeriskt"],
     "svarEnhet": ["kg", "min"],
-    "kgInstruktion": "Ange saltmängden i kg och tiden i minuter. Avrunda till en decimal."
+    "kgInstruktion": "Avrunda tiden till en decimal."
   },
   {
     "kap": 4,
@@ -29950,7 +29950,7 @@ window.BANKMATF1 = [
     "typ": "saltblandning och maxvärde",
     "poang": "0/1/3",
     "id": "4.59",
-    "t": "<p>I en tank finns från början 47,5 liter vatten och 2,5 kg salt väl blandat. En saltlösning tillförs med hastigheten 2,5 liter/minut. Den inkommande lösningen har koncentrationen 0,20 kg/l. Samtidigt rinner 5,0 liter/minut ut ur tanken.</p><p>Bestäm hur mycket salt tanken innehåller som mest och när detta sker.</p>",
+    "t": "<p>I en tank finns från början 47,5 liter vatten och 2,5 kg salt väl blandat. En saltlösning tillförs med hastigheten 2,5 liter/minut. Den inkommande lösningen har koncentrationen 0,20 kg/l. Samtidigt rinner 5,0 liter/minut ut ur tanken.</p><p>Hur mycket salt innehåller tanken som mest, och när sker det?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Volymen ändras med tiden</p><p>Det rinner in 2,5 liter/min och ut 5,0 liter/min.</p><div class=\"facit-matte\">\\[V(t)=47{,}5-2{,}5t\\]</div><p>Tanken är tom efter 19 minuter.</p></li><li><p class=\"facit-rubrik\">Förändringen är inflödet minus utflödet</p><p>Inflödet är \\(2{,}5\\cdot0{,}20=0{,}5\\) kg/min. Koncentrationen i tanken är \\(\\frac SV\\) kg/l.</p><div class=\"facit-matte\">\\[S'=0{,}5-5{,}0\\cdot\\frac{S}{47{,}5-2{,}5t}=0{,}5-\\frac{2S}{19-t}\\]</div></li><li><p class=\"facit-rubrik\">Sätt \\(u=19-t\\) och pröva \\(S=au+Cu^2\\)</p><p>Eftersom \\(u'=-1\\) är \\(S'=-a-2Cu\\).</p><div class=\"facit-matte\">\\[-a-2Cu=0{,}5-2a-2Cu\\]</div><div class=\"facit-matte\">\\[a=0{,}5\\]</div><div class=\"facit-matte\">\\[S=0{,}5u+Cu^2\\]</div></li><li><p class=\"facit-rubrik\">Bestäm konstanten med startvärdet</p><p>När \\(t=0\\) är \\(u=19\\) och \\(S=2{,}5\\).</p><div class=\"facit-matte\">\\[2{,}5=9{,}5+361C\\]</div><div class=\"facit-matte\">\\[C=-\\frac{7}{361}\\]</div></li><li><p class=\"facit-rubrik\">Sök andragradsfunktionens största värde</p><div class=\"facit-matte\">\\[0{,}5-\\frac{14u}{361}=0\\]</div><div class=\"facit-matte\">\\[u=\\frac{361}{28}\\approx12{,}89\\]</div><div class=\"facit-matte\">\\[t=19-12{,}89=6{,}11\\]</div><div class=\"facit-matte\">\\[S=0{,}5u-\\frac{7u^2}{361}=\\frac{361}{112}\\approx3{,}22\\]</div><p>Koefficienten framför \\(u^2\\) är negativ, så värdet är störst.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tanken innehåller som mest cirka 3,22 kg salt. Det sker efter cirka 6,1 min.</p></div>",
     "miniräknare": true,
     "geogebra": true,
@@ -43901,7 +43901,7 @@ window.BANKMATF1 = [
     "niva": "C",
     "typ": "parameter ur nollkoefficient",
     "poang": "0/2/0",
-    "t": "<p>Konstanten \\(p\\neq0\\). Bestäm \\(p\\) så att koefficienten framför \\(x^2\\) i \\((1-x)(1-px)^6\\) blir noll.</p>",
+    "t": "<p>För konstanten \\(p\\) gäller att \\(p\\neq0\\). Bestäm \\(p\\) så att koefficienten framför \\(x^2\\) i \\((1-x)(1-px)^6\\) blir noll.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv början av utvecklingen</p><div class=\"facit-matte\">\\[(1-px)^6=1-6px+15p^2x^2-\\cdots\\]</div></li><li><p class=\"facit-rubrik\">Samla termerna med \\(x^2\\) i produkten</p><div class=\"facit-matte\">\\[1\\cdot15p^2x^2+(-x)\\cdot(-6px)=(15p^2+6p)x^2\\]</div></li><li><p class=\"facit-rubrik\">Koefficienten ska vara noll</p><div class=\"facit-matte\">\\[15p^2+6p=0\\]</div><div class=\"facit-matte\">\\[3p(5p+2)=0\\]</div><div class=\"facit-matte\">\\[p=0\\quad\\text{eller}\\quad p=-\\frac25\\]</div><p>Enligt uppgiften är \\(p\\ne0\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p=-\\frac25\\).</p></div>",
     "id": "1.758",
     "miniräknare": true,
@@ -43949,7 +43949,7 @@ window.BANKMATF1 = [
     "niva": "C",
     "typ": "förhållande mellan koefficienter",
     "poang": "0/8/0",
-    "t": "<p>Konstanten \\(b\\neq0\\).</p><ol type=\"a\"><li>Bestäm \\(b\\) om koefficienten framför \\(x^2\\) i \\((3+bx)^5\\) är dubbelt så stor som koefficienten framför \\(x\\).</li><li>Bestäm \\(b\\) om koefficienten framför \\(x^2\\) i \\((2+bx)^7\\) är 6 gånger så stor som koefficienten framför \\(x\\).</li><li>Bestäm \\(b\\) om koefficienterna framför \\(x\\) och \\(x^2\\) i \\((1+bx)^6\\) är lika.</li><li>Bestäm \\(b\\) om koefficienten framför \\(x^3\\) i \\((1+bx)^{10}\\) är dubbelt så stor som koefficienten framför \\(x^2\\).</li></ol>",
+    "t": "<p>För konstanten \\(b\\) gäller att \\(b\\neq0\\).</p><ol type=\"a\"><li>Bestäm \\(b\\) om koefficienten framför \\(x^2\\) i \\((3+bx)^5\\) är dubbelt så stor som koefficienten framför \\(x\\).</li><li>Bestäm \\(b\\) om koefficienten framför \\(x^2\\) i \\((2+bx)^7\\) är 6 gånger så stor som koefficienten framför \\(x\\).</li><li>Bestäm \\(b\\) om koefficienterna framför \\(x\\) och \\(x^2\\) i \\((1+bx)^6\\) är lika.</li><li>Bestäm \\(b\\) om koefficienten framför \\(x^3\\) i \\((1+bx)^{10}\\) är dubbelt så stor som koefficienten framför \\(x^2\\).</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Uttryck koefficienterna i \\(b\\)</p><div class=\"facit-matte\">\\[x\\text{:}\\quad\\binom51\\cdot3^4\\cdot b=405b\\]</div><div class=\"facit-matte\">\\[x^2\\text{:}\\quad\\binom52\\cdot3^3\\cdot b^2=270b^2\\]</div></li><li><p class=\"facit-rubrik\">Koefficienten framför \\(x^2\\) är dubbelt så stor</p><div class=\"facit-matte\">\\[270b^2=2\\cdot405b\\]</div><p>Dividera med \\(270b\\).</p><div class=\"facit-matte\">\\[b=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=3\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Uttryck koefficienterna i \\(b\\)</p><div class=\"facit-matte\">\\[x\\text{:}\\quad\\binom71\\cdot2^6\\cdot b=448b\\]</div><div class=\"facit-matte\">\\[x^2\\text{:}\\quad\\binom72\\cdot2^5\\cdot b^2=672b^2\\]</div></li><li><p class=\"facit-rubrik\">Koefficienten framför \\(x^2\\) är 6 gånger så stor</p><div class=\"facit-matte\">\\[672b^2=6\\cdot448b\\]</div><p>Dividera med \\(672b\\).</p><div class=\"facit-matte\">\\[b=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=4\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Uttryck koefficienterna i \\(b\\)</p><div class=\"facit-matte\">\\[x\\text{:}\\quad\\binom61b=6b\\]</div><div class=\"facit-matte\">\\[x^2\\text{:}\\quad\\binom62b^2=15b^2\\]</div></li><li><p class=\"facit-rubrik\">Koefficienterna är lika</p><div class=\"facit-matte\">\\[15b^2=6b\\]</div><p>Dividera med \\(15b\\).</p><div class=\"facit-matte\">\\[b=\\frac6{15}=\\frac25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=\\frac25\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Uttryck koefficienterna i \\(b\\)</p><div class=\"facit-matte\">\\[x^2\\text{:}\\quad\\binom{10}2b^2=45b^2\\]</div><div class=\"facit-matte\">\\[x^3\\text{:}\\quad\\binom{10}3b^3=120b^3\\]</div></li><li><p class=\"facit-rubrik\">Koefficienten framför \\(x^3\\) är dubbelt så stor</p><div class=\"facit-matte\">\\[120b^3=2\\cdot45b^2\\]</div><p>Dividera med \\(120b^2\\).</p><div class=\"facit-matte\">\\[b=\\frac{90}{120}=\\frac34\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=\\frac34\\).</p></div></div></div>",
     "id": "1.760",
     "miniräknare": true,
@@ -43987,12 +43987,12 @@ window.BANKMATF1 = [
       "d"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Konstanten \\(b\\neq0\\).</p>",
+    "spelIntro": "<p>För konstanten \\(b\\) gäller att \\(b\\neq0\\).</p>",
     "spelDelar": [
       {
         "etikett": "a",
         "fraga": "Bestäm \\(b\\) om koefficienten framför \\(x^2\\) i \\((3+bx)^5\\) är dubbelt så stor som koefficienten framför \\(x\\).",
-        "t": "<p>Konstanten \\(b\\neq0\\).</p><p>Bestäm \\(b\\) om koefficienten framför \\(x^2\\) i \\((3+bx)^5\\) är dubbelt så stor som koefficienten framför \\(x\\).</p>",
+        "t": "<p>För konstanten \\(b\\) gäller att \\(b\\neq0\\).</p><p>Bestäm \\(b\\) om koefficienten framför \\(x^2\\) i \\((3+bx)^5\\) är dubbelt så stor som koefficienten framför \\(x\\).</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Uttryck koefficienterna i \\(b\\)</p><div class=\"facit-matte\">\\[x\\text{:}\\quad\\binom51\\cdot3^4\\cdot b=405b\\]</div><div class=\"facit-matte\">\\[x^2\\text{:}\\quad\\binom52\\cdot3^3\\cdot b^2=270b^2\\]</div></li><li><p class=\"facit-rubrik\">Koefficienten framför \\(x^2\\) är dubbelt så stor</p><div class=\"facit-matte\">\\[270b^2=2\\cdot405b\\]</div><p>Dividera med \\(270b\\).</p><div class=\"facit-matte\">\\[b=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=3\\).</p></div>",
         "ledtrad": "<p>Vilka koefficienter får \\(x\\) och \\(x^2\\), uttryckta i \\(b\\)? Vilken av dem ska vara störst?</p>",
         "niva": "C",
@@ -44002,7 +44002,7 @@ window.BANKMATF1 = [
       {
         "etikett": "b",
         "fraga": "Bestäm \\(b\\) om koefficienten framför \\(x^2\\) i \\((2+bx)^7\\) är 6 gånger så stor som koefficienten framför \\(x\\).",
-        "t": "<p>Konstanten \\(b\\neq0\\).</p><p>Bestäm \\(b\\) om koefficienten framför \\(x^2\\) i \\((2+bx)^7\\) är 6 gånger så stor som koefficienten framför \\(x\\).</p>",
+        "t": "<p>För konstanten \\(b\\) gäller att \\(b\\neq0\\).</p><p>Bestäm \\(b\\) om koefficienten framför \\(x^2\\) i \\((2+bx)^7\\) är 6 gånger så stor som koefficienten framför \\(x\\).</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Uttryck koefficienterna i \\(b\\)</p><div class=\"facit-matte\">\\[x\\text{:}\\quad\\binom71\\cdot2^6\\cdot b=448b\\]</div><div class=\"facit-matte\">\\[x^2\\text{:}\\quad\\binom72\\cdot2^5\\cdot b^2=672b^2\\]</div></li><li><p class=\"facit-rubrik\">Koefficienten framför \\(x^2\\) är 6 gånger så stor</p><div class=\"facit-matte\">\\[672b^2=6\\cdot448b\\]</div><p>Dividera med \\(672b\\).</p><div class=\"facit-matte\">\\[b=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=4\\).</p></div>",
         "ledtrad": "<p>Hur ser termerna med \\(x\\) och \\(x^2\\) ut? Vilken ekvation ger villkoret?</p>",
         "niva": "C",
@@ -44012,7 +44012,7 @@ window.BANKMATF1 = [
       {
         "etikett": "c",
         "fraga": "Bestäm \\(b\\) om koefficienterna framför \\(x\\) och \\(x^2\\) i \\((1+bx)^6\\) är lika.",
-        "t": "<p>Konstanten \\(b\\neq0\\).</p><p>Bestäm \\(b\\) om koefficienterna framför \\(x\\) och \\(x^2\\) i \\((1+bx)^6\\) är lika.</p>",
+        "t": "<p>För konstanten \\(b\\) gäller att \\(b\\neq0\\).</p><p>Bestäm \\(b\\) om koefficienterna framför \\(x\\) och \\(x^2\\) i \\((1+bx)^6\\) är lika.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Uttryck koefficienterna i \\(b\\)</p><div class=\"facit-matte\">\\[x\\text{:}\\quad\\binom61b=6b\\]</div><div class=\"facit-matte\">\\[x^2\\text{:}\\quad\\binom62b^2=15b^2\\]</div></li><li><p class=\"facit-rubrik\">Koefficienterna är lika</p><div class=\"facit-matte\">\\[15b^2=6b\\]</div><p>Dividera med \\(15b\\).</p><div class=\"facit-matte\">\\[b=\\frac6{15}=\\frac25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=\\frac25\\).</p></div>",
         "ledtrad": "<p>Vilka koefficienter får \\(x\\) och \\(x^2\\), uttryckta i \\(b\\)? Kan \\(b\\) vara noll?</p>",
         "niva": "C",
@@ -44022,7 +44022,7 @@ window.BANKMATF1 = [
       {
         "etikett": "d",
         "fraga": "Bestäm \\(b\\) om koefficienten framför \\(x^3\\) i \\((1+bx)^{10}\\) är dubbelt så stor som koefficienten framför \\(x^2\\).",
-        "t": "<p>Konstanten \\(b\\neq0\\).</p><p>Bestäm \\(b\\) om koefficienten framför \\(x^3\\) i \\((1+bx)^{10}\\) är dubbelt så stor som koefficienten framför \\(x^2\\).</p>",
+        "t": "<p>För konstanten \\(b\\) gäller att \\(b\\neq0\\).</p><p>Bestäm \\(b\\) om koefficienten framför \\(x^3\\) i \\((1+bx)^{10}\\) är dubbelt så stor som koefficienten framför \\(x^2\\).</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Uttryck koefficienterna i \\(b\\)</p><div class=\"facit-matte\">\\[x^2\\text{:}\\quad\\binom{10}2b^2=45b^2\\]</div><div class=\"facit-matte\">\\[x^3\\text{:}\\quad\\binom{10}3b^3=120b^3\\]</div></li><li><p class=\"facit-rubrik\">Koefficienten framför \\(x^3\\) är dubbelt så stor</p><div class=\"facit-matte\">\\[120b^3=2\\cdot45b^2\\]</div><p>Dividera med \\(120b^2\\).</p><div class=\"facit-matte\">\\[b=\\frac{90}{120}=\\frac34\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=\\frac34\\).</p></div>",
         "ledtrad": "<p>Vilka binomialkoefficienter hör till \\(x^2\\) och \\(x^3\\)? Vad kan förkortas bort i ekvationen?</p>",
         "niva": "C",
@@ -48528,7 +48528,7 @@ window.BANKMATF1 = [
     "niva": "C",
     "typ": "triangel med två varierande sidor",
     "poang": "0/4/0",
-    "t": "<p>I en rätvinklig triangel ändras kateternas längder. Den ena är 12 cm och ökar med 3,0 cm/h. Den andra är 16 cm och minskar med 3,0 cm/h.</p><ol type=\"a\"><li>Bestäm hur snabbt hypotenusan förändras. (Ett negativt svar betyder att den minskar.)</li><li>Bestäm hur snabbt triangelns area förändras.</li></ol>",
+    "t": "<p>I en rätvinklig triangel ändras kateternas längder. Den ena är 12 cm och ökar med 3,0 cm/h. Den andra är 16 cm och minskar med 3,0 cm/h.</p><ol type=\"a\"><li>Hur snabbt förändras hypotenusan? (Ett negativt svar betyder att den minskar.)</li><li>Hur snabbt förändras triangelns area?</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pythagoras sats</p><p>Låt \\(x\\) och \\(y\\) vara kateterna och \\(s\\) hypotenusan i centimeter.</p><div class=\"facit-matte\">\\[s^2=x^2+y^2\\]</div><div class=\"facit-matte\">\\[s=\\sqrt{12^2+16^2}=20\\ \\mathrm{cm}\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[2s\\cdot\\frac{ds}{dt}=2x\\cdot\\frac{dx}{dt}+2y\\cdot\\frac{dy}{dt}\\]</div><div class=\"facit-matte\">\\[s\\cdot\\frac{ds}{dt}=x\\cdot\\frac{dx}{dt}+y\\cdot\\frac{dy}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[20\\cdot\\frac{ds}{dt}=12\\cdot3{,}0+16\\cdot(-3{,}0)=-12\\]</div><div class=\"facit-matte\">\\[\\frac{ds}{dt}=-\\frac{12}{20}=-0{,}60\\ \\mathrm{cm/h}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-0{,}60\\) cm/h. Hypotenusan minskar.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv arean med kateterna</p><div class=\"facit-matte\">\\[A=\\frac{xy}{2}\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med produktregeln</p><div class=\"facit-matte\">\\[\\frac{dA}{dt}=\\frac12\\left(\\frac{dx}{dt}\\cdot y+x\\cdot\\frac{dy}{dt}\\right)\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[\\frac{dA}{dt}=\\frac12\\left(3{,}0\\cdot16+12\\cdot(-3{,}0)\\right)=6{,}0\\ \\mathrm{cm^2/h}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6,0 cm²/h. Arean ökar.</p></div></div></div>",
     "id": "3.306",
     "miniräknare": true,
@@ -48566,8 +48566,8 @@ window.BANKMATF1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "Bestäm hur snabbt hypotenusan förändras. (Ett negativt svar betyder att den minskar.)",
-        "t": "<p>I en rätvinklig triangel ändras kateternas längder. Den ena är 12 cm och ökar med 3,0 cm/h. Den andra är 16 cm och minskar med 3,0 cm/h.</p><p>Bestäm hur snabbt hypotenusan förändras. (Ett negativt svar betyder att den minskar.)</p>",
+        "fraga": "Hur snabbt förändras hypotenusan? (Ett negativt svar betyder att den minskar.)",
+        "t": "<p>I en rätvinklig triangel ändras kateternas längder. Den ena är 12 cm och ökar med 3,0 cm/h. Den andra är 16 cm och minskar med 3,0 cm/h.</p><p>Hur snabbt förändras hypotenusan? (Ett negativt svar betyder att den minskar.)</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pythagoras sats</p><p>Låt \\(x\\) och \\(y\\) vara kateterna och \\(s\\) hypotenusan i centimeter.</p><div class=\"facit-matte\">\\[s^2=x^2+y^2\\]</div><div class=\"facit-matte\">\\[s=\\sqrt{12^2+16^2}=20\\ \\mathrm{cm}\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[2s\\cdot\\frac{ds}{dt}=2x\\cdot\\frac{dx}{dt}+2y\\cdot\\frac{dy}{dt}\\]</div><div class=\"facit-matte\">\\[s\\cdot\\frac{ds}{dt}=x\\cdot\\frac{dx}{dt}+y\\cdot\\frac{dy}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[20\\cdot\\frac{ds}{dt}=12\\cdot3{,}0+16\\cdot(-3{,}0)=-12\\]</div><div class=\"facit-matte\">\\[\\frac{ds}{dt}=-\\frac{12}{20}=-0{,}60\\ \\mathrm{cm/h}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-0{,}60\\) cm/h. Hypotenusan minskar.</p></div>",
         "ledtrad": "<p>Vilket samband gäller mellan kateterna och hypotenusan?</p>",
         "niva": "C",
@@ -48576,8 +48576,8 @@ window.BANKMATF1 = [
       },
       {
         "etikett": "b",
-        "fraga": "Bestäm hur snabbt triangelns area förändras.",
-        "t": "<p>I en rätvinklig triangel ändras kateternas längder. Den ena är 12 cm och ökar med 3,0 cm/h. Den andra är 16 cm och minskar med 3,0 cm/h.</p><p>Bestäm hur snabbt triangelns area förändras.</p>",
+        "fraga": "Hur snabbt förändras triangelns area?",
+        "t": "<p>I en rätvinklig triangel ändras kateternas längder. Den ena är 12 cm och ökar med 3,0 cm/h. Den andra är 16 cm och minskar med 3,0 cm/h.</p><p>Hur snabbt förändras triangelns area?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv arean med kateterna</p><div class=\"facit-matte\">\\[A=\\frac{xy}{2}\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med produktregeln</p><div class=\"facit-matte\">\\[\\frac{dA}{dt}=\\frac12\\left(\\frac{dx}{dt}\\cdot y+x\\cdot\\frac{dy}{dt}\\right)\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[\\frac{dA}{dt}=\\frac12\\left(3{,}0\\cdot16+12\\cdot(-3{,}0)\\right)=6{,}0\\ \\mathrm{cm^2/h}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6,0 cm²/h. Arean ökar.</p></div>",
         "ledtrad": "<p>Vilken deriveringsregel behövs när båda kateterna ändras?</p>",
         "niva": "C",

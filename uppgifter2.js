@@ -2371,7 +2371,7 @@ window.BANK2 = [
     "niva": "A",
     "typ": "bestämma ett tillåtet intervall av kastvinklar från samtidiga hinder- och räckviddsvillkor",
     "poang": "(0/2/2)",
-    "t": "<p>En boll kastas från marknivå med den fasta farten 18,0 m/s. Den måste passera över ett 4,0 m högt hinder som står 12,0 m bort. Sedan ska den landa i en zon mellan 24,0 m och 28,0 m från kastpunkten. Start- och landningsnivån är densamma.</p><span class=\"fig bred\" style=\"max-width:430px\"><svg viewBox=\"9.200 105.863 441.600 110.466\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Kast över ett hinder mot en markerad landningszon.\" xmlns=\"http://www.w3.org/2000/svg\" width=\"620\" height=\"155\"><title>Kast över ett hinder mot en markerad landningszon.</title>\n<line x1=\"28\" y1=\"204\" x2=\"432\" y2=\"204\" stroke=\"#2B2527\" stroke-width=\"3\"/>\n<rect x=\"204\" y=\"128\" width=\"13\" height=\"76\" fill=\"#5C575E\"/>\n<rect x=\"330\" y=\"198\" width=\"72\" height=\"8\" fill=\"#2A5D9E\"/>\n\n<circle cx=\"58\" cy=\"204\" r=\"6\" fill=\"#2B2527\"/>\n<line x1=\"58\" y1=\"204\" x2=\"102\" y2=\"162\" stroke=\"#B43123\" stroke-width=\"2.4\"/>\n<polygon points=\"111,153 100,157 107,166\" fill=\"#B43123\"/>\n<path d=\"M 86 204 A 28 28 0 0 0 78 184\" fill=\"none\" stroke=\"#9A959C\" stroke-width=\"1.4\"/>\n<text x=\"89\" y=\"192\" font-family=\"IBM Plex Mono\" font-size=\"15.71\" fill=\"#5C575E\">θ</text>\n<text x=\"210\" y=\"121\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"14.5\" fill=\"#5C575E\">hinder</text>\n<text x=\"366\" y=\"190\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"14.5\" fill=\"#2A5D9E\">landningszon</text>\n</svg></span><ol type=\"a\"><li>Bestäm vilka vinkelintervall som enbart kravet på landningszonen tillåter.</li><li>Bestäm vilka vinklar som gör att bollen passerar över hindret.</li><li>Kombinera villkoren och ange hela det tillåtna intervallet för kastvinkeln.</li></ol>",
+    "t": "<p>En boll kastas från marknivå med den fasta farten 18,0 m/s. Den måste passera över ett 4,0 m högt hinder som står 12,0 m bort. Sedan ska den landa i en zon mellan 24,0 m och 28,0 m från kastpunkten. Start- och landningsnivån är densamma.</p><span class=\"fig bred\" style=\"max-width:430px\"><svg viewBox=\"9.200 105.863 441.600 110.466\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Kast över ett hinder mot en markerad landningszon.\" xmlns=\"http://www.w3.org/2000/svg\" width=\"620\" height=\"155\"><title>Kast över ett hinder mot en markerad landningszon.</title>\n<line x1=\"28\" y1=\"204\" x2=\"432\" y2=\"204\" stroke=\"#2B2527\" stroke-width=\"3\"/>\n<rect x=\"204\" y=\"128\" width=\"13\" height=\"76\" fill=\"#5C575E\"/>\n<rect x=\"330\" y=\"198\" width=\"72\" height=\"8\" fill=\"#2A5D9E\"/>\n\n<circle cx=\"58\" cy=\"204\" r=\"6\" fill=\"#2B2527\"/>\n<line x1=\"58\" y1=\"204\" x2=\"102\" y2=\"162\" stroke=\"#B43123\" stroke-width=\"2.4\"/>\n<polygon points=\"111,153 100,157 107,166\" fill=\"#B43123\"/>\n<path d=\"M 86 204 A 28 28 0 0 0 78 184\" fill=\"none\" stroke=\"#9A959C\" stroke-width=\"1.4\"/>\n<text x=\"89\" y=\"192\" font-family=\"IBM Plex Mono\" font-size=\"15.71\" fill=\"#5C575E\">θ</text>\n<text x=\"210\" y=\"121\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"14.5\" fill=\"#5C575E\">hinder</text>\n<text x=\"366\" y=\"190\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"14.5\" fill=\"#2A5D9E\">landningszon</text>\n</svg></span><ol type=\"a\"><li>Vilka kastvinklar gör att bollen landar i zonen, om man bortser från hindret?</li><li>Vilka kastvinklar gör att bollen passerar över hindret?</li><li>För vilka kastvinklar klarar bollen både hindret och zonen?</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kastlängden: \\(x=\\dfrac{v_0^2\\sin2\\theta}{g}\\)</p><p>Flygtiden är \\(t=\\dfrac{2v_0\\sin\\theta}{g}\\), och \\(x=v_0\\cos\\theta\\cdot t\\).</p></li><li><p class=\"facit-rubrik\">Vinklar för 24,0 m</p><div class=\"facit-matte\">\\[\\sin2\\theta=\\frac{9{,}82\\cdot24{,}0}{18{,}0^2}\\approx0{,}7274\\]</div><p>Vinkeln är 23,3° eller 66,7°.</p></li><li><p class=\"facit-rubrik\">Vinklar för 28,0 m</p><div class=\"facit-matte\">\\[\\sin2\\theta=\\frac{9{,}82\\cdot28{,}0}{18{,}0^2}\\approx0{,}8486\\]</div><p>Vinkeln är 29,0° eller 61,0°.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vinkeln ska vara mellan 23,3° och 29,0° eller mellan 61,0° och 66,7°.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv höjden utan tiden och sätt \\(u=\\tan\\theta\\)</p><p>Med \\(t=\\dfrac{x}{v_0\\cos\\theta}\\) och \\(\\dfrac{1}{\\cos^2\\theta}=1+u^2\\) blir höjden</p><div class=\"facit-matte\">\\[y=xu-\\frac{gx^2}{2v_0^2}(1+u^2)\\]</div></li><li><p class=\"facit-rubrik\">Bollen når precis hindrets höjd</p><div class=\"facit-matte\">\\[\\begin{aligned}&4{,}0=12{,}0u-\\frac{9{,}82\\cdot12{,}0^2}{2\\cdot18{,}0^2}(1+u^2)\\\\&2{,}182u^2-12{,}0u+6{,}182=0\\end{aligned}\\]</div><p>Rötterna är \\(u_1\\approx0{,}575\\) och \\(u_2\\approx4{,}92\\). Vinklarna är 29,9° och 78,5°. Mellan dem är bollen högre än hindret.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bollen passerar över hindret när vinkeln är mellan 29,9° och 78,5°.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinklar som klarar landningszonen</p><p>Med kastlängden \\(x=\\dfrac{v_0^2\\sin2\\theta}{g}\\) blir vinkeln 23,3°–29,0° eller 61,0°–66,7°.</p></li><li><p class=\"facit-rubrik\">Vinklar som klarar hindret</p><p>Höjden är minst 4,0 m vid hindret när vinkeln är 29,9°–78,5°.</p></li><li><p class=\"facit-rubrik\">Båda villkoren ska vara uppfyllda</p><p>Vinklarna 23,3°–29,0° är för små för att klara hindret. Hela intervallet 61,0°–66,7° klarar det.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kastvinkeln ska vara mellan 61,0° och 66,7°.</p></div></div></div>",
     "familj": "Kast mot ett mål",
     "formaga": [
@@ -2416,7 +2416,7 @@ window.BANK2 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>En boll kastas från marknivå med den fasta farten 18,0 m/s. Den måste passera över ett 4,0 m högt hinder som står 12,0 m bort. Sedan ska den landa i en zon mellan 24,0 m och 28,0 m från kastpunkten. Start- och landningsnivån är densamma.</p><span class=\"fig bred\" style=\"max-width:430px\"><svg aria-label=\"Kast över ett hinder mot en markerad landningszon.\" height=\"155\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" viewBox=\"9.200 105.863 441.600 110.466\" width=\"620\" xmlns=\"http://www.w3.org/2000/svg\"><title>Kast över ett hinder mot en markerad landningszon.</title>\n<line stroke=\"#2B2527\" stroke-width=\"3\" x1=\"28\" x2=\"432\" y1=\"204\" y2=\"204\"></line>\n<rect fill=\"#5C575E\" height=\"76\" width=\"13\" x=\"204\" y=\"128\"></rect>\n<rect fill=\"#2A5D9E\" height=\"8\" width=\"72\" x=\"330\" y=\"198\"></rect>\n<circle cx=\"58\" cy=\"204\" fill=\"#2B2527\" r=\"6\"></circle>\n<line stroke=\"#B43123\" stroke-width=\"2.4\" x1=\"58\" x2=\"102\" y1=\"204\" y2=\"162\"></line>\n<polygon fill=\"#B43123\" points=\"111,153 100,157 107,166\"></polygon>\n<path d=\"M 86 204 A 28 28 0 0 0 78 184\" fill=\"none\" stroke=\"#9A959C\" stroke-width=\"1.4\"></path>\n<text fill=\"#5C575E\" font-family=\"IBM Plex Mono\" font-size=\"15.71\" x=\"89\" y=\"192\">θ</text>\n<text fill=\"#5C575E\" font-family=\"IBM Plex Mono\" font-size=\"14.5\" text-anchor=\"middle\" x=\"210\" y=\"121\">hinder</text>\n<text fill=\"#2A5D9E\" font-family=\"IBM Plex Mono\" font-size=\"14.5\" text-anchor=\"middle\" x=\"366\" y=\"190\">landningszon</text>\n</svg></span><div class=\"spel-en-del\"><p>Bestäm vilka vinkelintervall som enbart kravet på landningszonen tillåter.</p></div>",
+        "t": "<p>En boll kastas från marknivå med den fasta farten 18,0 m/s. Den måste passera över ett 4,0 m högt hinder som står 12,0 m bort. Sedan ska den landa i en zon mellan 24,0 m och 28,0 m från kastpunkten. Start- och landningsnivån är densamma.</p><span class=\"fig bred\" style=\"max-width:430px\"><svg aria-label=\"Kast över ett hinder mot en markerad landningszon.\" height=\"155\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" viewBox=\"9.200 105.863 441.600 110.466\" width=\"620\" xmlns=\"http://www.w3.org/2000/svg\"><title>Kast över ett hinder mot en markerad landningszon.</title>\n<line stroke=\"#2B2527\" stroke-width=\"3\" x1=\"28\" x2=\"432\" y1=\"204\" y2=\"204\"></line>\n<rect fill=\"#5C575E\" height=\"76\" width=\"13\" x=\"204\" y=\"128\"></rect>\n<rect fill=\"#2A5D9E\" height=\"8\" width=\"72\" x=\"330\" y=\"198\"></rect>\n<circle cx=\"58\" cy=\"204\" fill=\"#2B2527\" r=\"6\"></circle>\n<line stroke=\"#B43123\" stroke-width=\"2.4\" x1=\"58\" x2=\"102\" y1=\"204\" y2=\"162\"></line>\n<polygon fill=\"#B43123\" points=\"111,153 100,157 107,166\"></polygon>\n<path d=\"M 86 204 A 28 28 0 0 0 78 184\" fill=\"none\" stroke=\"#9A959C\" stroke-width=\"1.4\"></path>\n<text fill=\"#5C575E\" font-family=\"IBM Plex Mono\" font-size=\"15.71\" x=\"89\" y=\"192\">θ</text>\n<text fill=\"#5C575E\" font-family=\"IBM Plex Mono\" font-size=\"14.5\" text-anchor=\"middle\" x=\"210\" y=\"121\">hinder</text>\n<text fill=\"#2A5D9E\" font-family=\"IBM Plex Mono\" font-size=\"14.5\" text-anchor=\"middle\" x=\"366\" y=\"190\">landningszon</text>\n</svg></span><div class=\"spel-en-del\"><p>Vilka kastvinklar gör att bollen landar i zonen, om man bortser från hindret?</p></div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kastlängden: \\(x=\\dfrac{v_0^2\\sin2\\theta}{g}\\)</p><p>Flygtiden är \\(t=\\dfrac{2v_0\\sin\\theta}{g}\\), och \\(x=v_0\\cos\\theta\\cdot t\\).</p></li><li><p class=\"facit-rubrik\">Vinklar för 24,0 m</p><div class=\"facit-matte\">\\[\\sin2\\theta=\\frac{9{,}82\\cdot24{,}0}{18{,}0^2}\\approx0{,}7274\\]</div><p>Vinkeln är 23,3° eller 66,7°.</p></li><li><p class=\"facit-rubrik\">Vinklar för 28,0 m</p><div class=\"facit-matte\">\\[\\sin2\\theta=\\frac{9{,}82\\cdot28{,}0}{18{,}0^2}\\approx0{,}8486\\]</div><p>Vinkeln är 29,0° eller 61,0°.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vinkeln ska vara mellan 23,3° och 29,0° eller mellan 61,0° och 66,7°.</p></div>",
         "ledtrad": "<p>Skriv kastlängden med kastvinkeln. Vilka vinklar ger 24,0 m och vilka ger 28,0 m?</p>",
         "niva": "A",
@@ -2425,7 +2425,7 @@ window.BANK2 = [
       },
       {
         "etikett": "b",
-        "t": "<p>En boll kastas från marknivå med den fasta farten 18,0 m/s. Den måste passera över ett 4,0 m högt hinder som står 12,0 m bort. Sedan ska den landa i en zon mellan 24,0 m och 28,0 m från kastpunkten. Start- och landningsnivån är densamma.</p><span class=\"fig bred\" style=\"max-width:430px\"><svg aria-label=\"Kast över ett hinder mot en markerad landningszon.\" height=\"155\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" viewBox=\"9.200 105.863 441.600 110.466\" width=\"620\" xmlns=\"http://www.w3.org/2000/svg\"><title>Kast över ett hinder mot en markerad landningszon.</title>\n<line stroke=\"#2B2527\" stroke-width=\"3\" x1=\"28\" x2=\"432\" y1=\"204\" y2=\"204\"></line>\n<rect fill=\"#5C575E\" height=\"76\" width=\"13\" x=\"204\" y=\"128\"></rect>\n<rect fill=\"#2A5D9E\" height=\"8\" width=\"72\" x=\"330\" y=\"198\"></rect>\n<circle cx=\"58\" cy=\"204\" fill=\"#2B2527\" r=\"6\"></circle>\n<line stroke=\"#B43123\" stroke-width=\"2.4\" x1=\"58\" x2=\"102\" y1=\"204\" y2=\"162\"></line>\n<polygon fill=\"#B43123\" points=\"111,153 100,157 107,166\"></polygon>\n<path d=\"M 86 204 A 28 28 0 0 0 78 184\" fill=\"none\" stroke=\"#9A959C\" stroke-width=\"1.4\"></path>\n<text fill=\"#5C575E\" font-family=\"IBM Plex Mono\" font-size=\"15.71\" x=\"89\" y=\"192\">θ</text>\n<text fill=\"#5C575E\" font-family=\"IBM Plex Mono\" font-size=\"14.5\" text-anchor=\"middle\" x=\"210\" y=\"121\">hinder</text>\n<text fill=\"#2A5D9E\" font-family=\"IBM Plex Mono\" font-size=\"14.5\" text-anchor=\"middle\" x=\"366\" y=\"190\">landningszon</text>\n</svg></span><div class=\"spel-en-del\"><p>Bestäm vilka vinklar som gör att bollen passerar över hindret.</p></div>",
+        "t": "<p>En boll kastas från marknivå med den fasta farten 18,0 m/s. Den måste passera över ett 4,0 m högt hinder som står 12,0 m bort. Sedan ska den landa i en zon mellan 24,0 m och 28,0 m från kastpunkten. Start- och landningsnivån är densamma.</p><span class=\"fig bred\" style=\"max-width:430px\"><svg aria-label=\"Kast över ett hinder mot en markerad landningszon.\" height=\"155\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" viewBox=\"9.200 105.863 441.600 110.466\" width=\"620\" xmlns=\"http://www.w3.org/2000/svg\"><title>Kast över ett hinder mot en markerad landningszon.</title>\n<line stroke=\"#2B2527\" stroke-width=\"3\" x1=\"28\" x2=\"432\" y1=\"204\" y2=\"204\"></line>\n<rect fill=\"#5C575E\" height=\"76\" width=\"13\" x=\"204\" y=\"128\"></rect>\n<rect fill=\"#2A5D9E\" height=\"8\" width=\"72\" x=\"330\" y=\"198\"></rect>\n<circle cx=\"58\" cy=\"204\" fill=\"#2B2527\" r=\"6\"></circle>\n<line stroke=\"#B43123\" stroke-width=\"2.4\" x1=\"58\" x2=\"102\" y1=\"204\" y2=\"162\"></line>\n<polygon fill=\"#B43123\" points=\"111,153 100,157 107,166\"></polygon>\n<path d=\"M 86 204 A 28 28 0 0 0 78 184\" fill=\"none\" stroke=\"#9A959C\" stroke-width=\"1.4\"></path>\n<text fill=\"#5C575E\" font-family=\"IBM Plex Mono\" font-size=\"15.71\" x=\"89\" y=\"192\">θ</text>\n<text fill=\"#5C575E\" font-family=\"IBM Plex Mono\" font-size=\"14.5\" text-anchor=\"middle\" x=\"210\" y=\"121\">hinder</text>\n<text fill=\"#2A5D9E\" font-family=\"IBM Plex Mono\" font-size=\"14.5\" text-anchor=\"middle\" x=\"366\" y=\"190\">landningszon</text>\n</svg></span><div class=\"spel-en-del\"><p>Vilka kastvinklar gör att bollen passerar över hindret?</p></div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv höjden utan tiden och sätt \\(u=\\tan\\theta\\)</p><p>Med \\(t=\\dfrac{x}{v_0\\cos\\theta}\\) och \\(\\dfrac{1}{\\cos^2\\theta}=1+u^2\\) blir höjden</p><div class=\"facit-matte\">\\[y=xu-\\frac{gx^2}{2v_0^2}(1+u^2)\\]</div></li><li><p class=\"facit-rubrik\">Bollen når precis hindrets höjd</p><div class=\"facit-matte\">\\[\\begin{aligned}&4{,}0=12{,}0u-\\frac{9{,}82\\cdot12{,}0^2}{2\\cdot18{,}0^2}(1+u^2)\\\\&2{,}182u^2-12{,}0u+6{,}182=0\\end{aligned}\\]</div><p>Rötterna är \\(u_1\\approx0{,}575\\) och \\(u_2\\approx4{,}92\\). Vinklarna är 29,9° och 78,5°. Mellan dem är bollen högre än hindret.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bollen passerar över hindret när vinkeln är mellan 29,9° och 78,5°.</p></div>",
         "ledtrad": "<p>Vilken höjd har bollen när den är 12,0 m bort? Vilken ekvation får du för \\(u=\\tan\\theta\\)?</p>",
         "niva": "A",
@@ -2434,7 +2434,7 @@ window.BANK2 = [
       },
       {
         "etikett": "c",
-        "t": "<p>En boll kastas från marknivå med den fasta farten 18,0 m/s. Den måste passera över ett 4,0 m högt hinder som står 12,0 m bort. Sedan ska den landa i en zon mellan 24,0 m och 28,0 m från kastpunkten. Start- och landningsnivån är densamma.</p><span class=\"fig bred\" style=\"max-width:430px\"><svg aria-label=\"Kast över ett hinder mot en markerad landningszon.\" height=\"155\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" viewBox=\"9.200 105.863 441.600 110.466\" width=\"620\" xmlns=\"http://www.w3.org/2000/svg\"><title>Kast över ett hinder mot en markerad landningszon.</title>\n<line stroke=\"#2B2527\" stroke-width=\"3\" x1=\"28\" x2=\"432\" y1=\"204\" y2=\"204\"></line>\n<rect fill=\"#5C575E\" height=\"76\" width=\"13\" x=\"204\" y=\"128\"></rect>\n<rect fill=\"#2A5D9E\" height=\"8\" width=\"72\" x=\"330\" y=\"198\"></rect>\n<circle cx=\"58\" cy=\"204\" fill=\"#2B2527\" r=\"6\"></circle>\n<line stroke=\"#B43123\" stroke-width=\"2.4\" x1=\"58\" x2=\"102\" y1=\"204\" y2=\"162\"></line>\n<polygon fill=\"#B43123\" points=\"111,153 100,157 107,166\"></polygon>\n<path d=\"M 86 204 A 28 28 0 0 0 78 184\" fill=\"none\" stroke=\"#9A959C\" stroke-width=\"1.4\"></path>\n<text fill=\"#5C575E\" font-family=\"IBM Plex Mono\" font-size=\"15.71\" x=\"89\" y=\"192\">θ</text>\n<text fill=\"#5C575E\" font-family=\"IBM Plex Mono\" font-size=\"14.5\" text-anchor=\"middle\" x=\"210\" y=\"121\">hinder</text>\n<text fill=\"#2A5D9E\" font-family=\"IBM Plex Mono\" font-size=\"14.5\" text-anchor=\"middle\" x=\"366\" y=\"190\">landningszon</text>\n</svg></span><div class=\"spel-en-del\"><p>Kombinera villkoren och ange hela det tillåtna intervallet för kastvinkeln.</p></div>",
+        "t": "<p>En boll kastas från marknivå med den fasta farten 18,0 m/s. Den måste passera över ett 4,0 m högt hinder som står 12,0 m bort. Sedan ska den landa i en zon mellan 24,0 m och 28,0 m från kastpunkten. Start- och landningsnivån är densamma.</p><span class=\"fig bred\" style=\"max-width:430px\"><svg aria-label=\"Kast över ett hinder mot en markerad landningszon.\" height=\"155\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" viewBox=\"9.200 105.863 441.600 110.466\" width=\"620\" xmlns=\"http://www.w3.org/2000/svg\"><title>Kast över ett hinder mot en markerad landningszon.</title>\n<line stroke=\"#2B2527\" stroke-width=\"3\" x1=\"28\" x2=\"432\" y1=\"204\" y2=\"204\"></line>\n<rect fill=\"#5C575E\" height=\"76\" width=\"13\" x=\"204\" y=\"128\"></rect>\n<rect fill=\"#2A5D9E\" height=\"8\" width=\"72\" x=\"330\" y=\"198\"></rect>\n<circle cx=\"58\" cy=\"204\" fill=\"#2B2527\" r=\"6\"></circle>\n<line stroke=\"#B43123\" stroke-width=\"2.4\" x1=\"58\" x2=\"102\" y1=\"204\" y2=\"162\"></line>\n<polygon fill=\"#B43123\" points=\"111,153 100,157 107,166\"></polygon>\n<path d=\"M 86 204 A 28 28 0 0 0 78 184\" fill=\"none\" stroke=\"#9A959C\" stroke-width=\"1.4\"></path>\n<text fill=\"#5C575E\" font-family=\"IBM Plex Mono\" font-size=\"15.71\" x=\"89\" y=\"192\">θ</text>\n<text fill=\"#5C575E\" font-family=\"IBM Plex Mono\" font-size=\"14.5\" text-anchor=\"middle\" x=\"210\" y=\"121\">hinder</text>\n<text fill=\"#2A5D9E\" font-family=\"IBM Plex Mono\" font-size=\"14.5\" text-anchor=\"middle\" x=\"366\" y=\"190\">landningszon</text>\n</svg></span><div class=\"spel-en-del\"><p>För vilka kastvinklar klarar bollen både hindret och zonen?</p></div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinklar som klarar landningszonen</p><p>Med kastlängden \\(x=\\dfrac{v_0^2\\sin2\\theta}{g}\\) blir vinkeln 23,3°–29,0° eller 61,0°–66,7°.</p></li><li><p class=\"facit-rubrik\">Vinklar som klarar hindret</p><p>Höjden är minst 4,0 m vid hindret när vinkeln är 29,9°–78,5°.</p></li><li><p class=\"facit-rubrik\">Båda villkoren ska vara uppfyllda</p><p>Vinklarna 23,3°–29,0° är för små för att klara hindret. Hela intervallet 61,0°–66,7° klarar det.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kastvinkeln ska vara mellan 61,0° och 66,7°.</p></div>",
         "ledtrad": "<p>Vilka vinklar klarar landningszonen? Vilka av dem klarar även hindret?</p>",
         "niva": "A",
@@ -11104,7 +11104,7 @@ window.BANK2 = [
     "niva": "C",
     "typ": "jämföra uppmätt grundton med teoretisk och förklara avvikelsen, ur figur, sökt förklaring",
     "poang": "(1/2/0)",
-    "t": "<p>En öppen metallpipa är 0,650 m lång. Vid ett experiment mäts grundtonen till 270 Hz. Wilma använder standardvärdet 340 m/s och menar att mätningen måste vara fel. Anta i stället att ljudhastigheten ges av \\(v=331+0{,}60T\\), där \\(T\\) är lufttemperaturen i °C. Bestäm vilken temperatur mätningen motsvarar och bedöm om resultatet är fysiskt rimligt för ett vanligt klassrum.</p>",
+    "t": "<p>En öppen metallpipa är 0,650 m lång. Vid ett experiment mäts grundtonen till 270 Hz. Wilma använder standardvärdet 340 m/s och menar att mätningen måste vara fel. Anta i stället att ljudhastigheten ges av \\(v=331+0{,}60T\\), där \\(T\\) är lufttemperaturen i °C. Vilken temperatur motsvarar mätningen? Är den rimlig i ett vanligt klassrum?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grundton i ett öppet rör: \\(L=\\dfrac{\\lambda}{2}\\)</p><div class=\"facit-matte\">\\[\\lambda=2\\cdot0{,}650=1{,}30\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Ljudets hastighet: \\(v=f\\lambda\\)</p><div class=\"facit-matte\">\\[v=270\\cdot1{,}30=351\\ \\mathrm{m/s}\\]</div></li><li><p class=\"facit-rubrik\">Temperaturen: \\(v=331+0{,}60T\\)</p><div class=\"facit-matte\">\\[T=\\frac{351-331}{0{,}60}\\approx33\\ ^\\circ\\mathrm{C}\\]</div></li><li><p class=\"facit-rubrik\">Rimligheten</p><p>Så varmt är det sällan i ett klassrum. Ett litet fel i längden eller frekvensen ändrar temperaturen med flera grader.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Mätningen motsvarar 33 °C. Det är möjligt men ovanligt varmt för ett klassrum, så ett mätfel är troligare.</p></div>",
     "familj": "Resonansrör och Kundts rör",
     "formaga": [
@@ -15830,7 +15830,7 @@ window.BANK2 = [
     "niva": "A",
     "poang": "(0/2/2)",
     "typ": "visa att omloppstiden är oberoende av farten och beräkna cyklotronfrekvensen, ur figur, sökt frekvens",
-    "t": "<p>I en cyklotron går protoner i cirkelbanor i ett magnetfält på 1,5 T och får en energiknuff varje halvt varv, så att farten hela tiden ökar. Bortse från relativistiska effekter. Protonmassan är \\(1{,}67\\cdot10^{-27}\\) kg. Visa att omloppstiden är densamma oavsett hur fort protonen rör sig. Bestäm hur många varv protonen gör per sekund.</p><span class=\"fig smal\"><svg viewBox=\"13.426 15.965 227.149 136.069\" width=\"380\" height=\"228\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Proton som går i cirkelbana i en cyklotron.\" xmlns=\"http://www.w3.org/2000/svg\"><title>Proton som går i cirkelbana i en cyklotron.</title><g transform=\"translate(-33,-21)\"><path d=\"M 56.85 44.8 L 63.65 51.6 M 56.85 51.6 L 63.65 44.8\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 56.85 73.2 L 63.65 80 M 56.85 80 L 63.65 73.2\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 56.85 101.6 L 63.65 108.4 M 56.85 108.4 L 63.65 101.6\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 56.85 130 L 63.65 136.8 M 56.85 136.8 L 63.65 130\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 56.85 158.4 L 63.65 165.2 M 56.85 165.2 L 63.65 158.4\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 85.35 44.8 L 92.15 51.6 M 85.35 51.6 L 92.15 44.8\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 85.35 73.2 L 92.15 80 M 85.35 80 L 92.15 73.2\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 85.35 101.6 L 92.15 108.4 M 85.35 108.4 L 92.15 101.6\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 85.35 130 L 92.15 136.8 M 85.35 136.8 L 92.15 130\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 85.35 158.4 L 92.15 165.2 M 85.35 165.2 L 92.15 158.4\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 113.85 44.8 L 120.65 51.6 M 113.85 51.6 L 120.65 44.8\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 113.85 73.2 L 120.65 80 M 113.85 80 L 120.65 73.2\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 113.85 101.6 L 120.65 108.4 M 113.85 108.4 L 120.65 101.6\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 113.85 130 L 120.65 136.8 M 113.85 136.8 L 120.65 130\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 113.85 158.4 L 120.65 165.2 M 113.85 165.2 L 120.65 158.4\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 142.35 44.8 L 149.15 51.6 M 142.35 51.6 L 149.15 44.8\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 142.35 73.2 L 149.15 80 M 142.35 80 L 149.15 73.2\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 142.35 101.6 L 149.15 108.4 M 142.35 108.4 L 149.15 101.6\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 142.35 130 L 149.15 136.8 M 142.35 136.8 L 149.15 130\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 142.35 158.4 L 149.15 165.2 M 142.35 165.2 L 149.15 158.4\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 170.85 44.8 L 177.65 51.6 M 170.85 51.6 L 177.65 44.8\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 170.85 73.2 L 177.65 80 M 170.85 80 L 177.65 73.2\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 170.85 101.6 L 177.65 108.4 M 170.85 108.4 L 177.65 101.6\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 170.85 130 L 177.65 136.8 M 170.85 136.8 L 177.65 130\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 170.85 158.4 L 177.65 165.2 M 170.85 165.2 L 177.65 158.4\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 199.35 44.8 L 206.15 51.6 M 199.35 51.6 L 206.15 44.8\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 199.35 73.2 L 206.15 80 M 199.35 80 L 206.15 73.2\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 199.35 101.6 L 206.15 108.4 M 199.35 108.4 L 206.15 101.6\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 199.35 130 L 206.15 136.8 M 199.35 136.8 L 206.15 130\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 199.35 158.4 L 206.15 165.2 M 199.35 165.2 L 206.15 158.4\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 227.85 44.8 L 234.65 51.6 M 227.85 51.6 L 234.65 44.8\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 227.85 73.2 L 234.65 80 M 227.85 80 L 234.65 73.2\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 227.85 101.6 L 234.65 108.4 M 227.85 108.4 L 234.65 101.6\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 227.85 130 L 234.65 136.8 M 227.85 136.8 L 234.65 130\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 227.85 158.4 L 234.65 165.2 M 227.85 165.2 L 234.65 158.4\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 256.35 44.8 L 263.15 51.6 M 256.35 51.6 L 263.15 44.8\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 256.35 73.2 L 263.15 80 M 256.35 80 L 263.15 73.2\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 256.35 101.6 L 263.15 108.4 M 256.35 108.4 L 263.15 101.6\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 256.35 130 L 263.15 136.8 M 256.35 136.8 L 263.15 130\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 256.35 158.4 L 263.15 165.2 M 256.35 165.2 L 263.15 158.4\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><circle cx=\"160\" cy=\"104\" r=\"34\" fill=\"none\" stroke=\"#9A959C\" stroke-width=\"2.2\" stroke-dasharray=\"5 4\"/><circle cx=\"160\" cy=\"104\" r=\"58\" fill=\"none\" stroke=\"#B43123\" stroke-width=\"2.2\" stroke-dasharray=\"7 5\"/><circle cx=\"160\" cy=\"104\" r=\"3.4\" fill=\"#2B2527\"/><circle cx=\"218\" cy=\"104\" r=\"8\" fill=\"#C4736B\" stroke=\"#2B2527\" stroke-width=\"2\"/><text x=\"218\" y=\"108.4\" text-anchor=\"middle\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"13\" font-weight=\"700\" fill=\"#FFFFFF\">+</text></g></svg></span>",
+    "t": "<p>I en cyklotron går protoner i cirkelbanor i ett magnetfält på 1,5 T och får en energiknuff varje halvt varv, så att farten hela tiden ökar. Bortse från relativistiska effekter. Protonmassan är \\(1{,}67\\cdot10^{-27}\\) kg. Visa att omloppstiden är densamma oavsett hur fort protonen rör sig. Hur många varv gör protonen per sekund?</p><span class=\"fig smal\"><svg viewBox=\"13.426 15.965 227.149 136.069\" width=\"380\" height=\"228\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Proton som går i cirkelbana i en cyklotron.\" xmlns=\"http://www.w3.org/2000/svg\"><title>Proton som går i cirkelbana i en cyklotron.</title><g transform=\"translate(-33,-21)\"><path d=\"M 56.85 44.8 L 63.65 51.6 M 56.85 51.6 L 63.65 44.8\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 56.85 73.2 L 63.65 80 M 56.85 80 L 63.65 73.2\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 56.85 101.6 L 63.65 108.4 M 56.85 108.4 L 63.65 101.6\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 56.85 130 L 63.65 136.8 M 56.85 136.8 L 63.65 130\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 56.85 158.4 L 63.65 165.2 M 56.85 165.2 L 63.65 158.4\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 85.35 44.8 L 92.15 51.6 M 85.35 51.6 L 92.15 44.8\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 85.35 73.2 L 92.15 80 M 85.35 80 L 92.15 73.2\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 85.35 101.6 L 92.15 108.4 M 85.35 108.4 L 92.15 101.6\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 85.35 130 L 92.15 136.8 M 85.35 136.8 L 92.15 130\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 85.35 158.4 L 92.15 165.2 M 85.35 165.2 L 92.15 158.4\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 113.85 44.8 L 120.65 51.6 M 113.85 51.6 L 120.65 44.8\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 113.85 73.2 L 120.65 80 M 113.85 80 L 120.65 73.2\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 113.85 101.6 L 120.65 108.4 M 113.85 108.4 L 120.65 101.6\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 113.85 130 L 120.65 136.8 M 113.85 136.8 L 120.65 130\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 113.85 158.4 L 120.65 165.2 M 113.85 165.2 L 120.65 158.4\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 142.35 44.8 L 149.15 51.6 M 142.35 51.6 L 149.15 44.8\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 142.35 73.2 L 149.15 80 M 142.35 80 L 149.15 73.2\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 142.35 101.6 L 149.15 108.4 M 142.35 108.4 L 149.15 101.6\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 142.35 130 L 149.15 136.8 M 142.35 136.8 L 149.15 130\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 142.35 158.4 L 149.15 165.2 M 142.35 165.2 L 149.15 158.4\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 170.85 44.8 L 177.65 51.6 M 170.85 51.6 L 177.65 44.8\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 170.85 73.2 L 177.65 80 M 170.85 80 L 177.65 73.2\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 170.85 101.6 L 177.65 108.4 M 170.85 108.4 L 177.65 101.6\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 170.85 130 L 177.65 136.8 M 170.85 136.8 L 177.65 130\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 170.85 158.4 L 177.65 165.2 M 170.85 165.2 L 177.65 158.4\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 199.35 44.8 L 206.15 51.6 M 199.35 51.6 L 206.15 44.8\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 199.35 73.2 L 206.15 80 M 199.35 80 L 206.15 73.2\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 199.35 101.6 L 206.15 108.4 M 199.35 108.4 L 206.15 101.6\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 199.35 130 L 206.15 136.8 M 199.35 136.8 L 206.15 130\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 199.35 158.4 L 206.15 165.2 M 199.35 165.2 L 206.15 158.4\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 227.85 44.8 L 234.65 51.6 M 227.85 51.6 L 234.65 44.8\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 227.85 73.2 L 234.65 80 M 227.85 80 L 234.65 73.2\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 227.85 101.6 L 234.65 108.4 M 227.85 108.4 L 234.65 101.6\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 227.85 130 L 234.65 136.8 M 227.85 136.8 L 234.65 130\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 227.85 158.4 L 234.65 165.2 M 227.85 165.2 L 234.65 158.4\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 256.35 44.8 L 263.15 51.6 M 256.35 51.6 L 263.15 44.8\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 256.35 73.2 L 263.15 80 M 256.35 80 L 263.15 73.2\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 256.35 101.6 L 263.15 108.4 M 256.35 108.4 L 263.15 101.6\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 256.35 130 L 263.15 136.8 M 256.35 136.8 L 263.15 130\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 256.35 158.4 L 263.15 165.2 M 256.35 165.2 L 263.15 158.4\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><circle cx=\"160\" cy=\"104\" r=\"34\" fill=\"none\" stroke=\"#9A959C\" stroke-width=\"2.2\" stroke-dasharray=\"5 4\"/><circle cx=\"160\" cy=\"104\" r=\"58\" fill=\"none\" stroke=\"#B43123\" stroke-width=\"2.2\" stroke-dasharray=\"7 5\"/><circle cx=\"160\" cy=\"104\" r=\"3.4\" fill=\"#2B2527\"/><circle cx=\"218\" cy=\"104\" r=\"8\" fill=\"#C4736B\" stroke=\"#2B2527\" stroke-width=\"2\"/><text x=\"218\" y=\"108.4\" text-anchor=\"middle\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"13\" font-weight=\"700\" fill=\"#FFFFFF\">+</text></g></svg></span>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den magnetiska kraften är centripetalkraften: \\(evB=\\dfrac{mv^2}{r}\\), lös ut \\(r\\)</p><div class=\"facit-matte\">\\[r=\\frac{mv}{eB}\\]</div></li><li><p class=\"facit-rubrik\">Omloppstiden: \\(T=\\dfrac{2\\pi r}{v}\\)</p><div class=\"facit-matte\">\\[T=\\frac{2\\pi}{v}\\cdot\\frac{mv}{eB}=\\frac{2\\pi m}{eB}\\]</div><p>Farten förkortas bort. Omloppstiden är alltså densamma för alla farter.</p><div class=\"facit-matte\">\\[T=\\frac{2\\pi\\cdot1{,}67\\cdot10^{-27}}{1{,}602\\cdot10^{-19}\\cdot1{,}5}\\approx4{,}37\\cdot10^{-8}\\ \\mathrm{s}\\]</div></li><li><p class=\"facit-rubrik\">Antalet varv per sekund: \\(f=\\dfrac{1}{T}\\)</p><div class=\"facit-matte\">\\[f=\\frac{1}{4{,}37\\cdot10^{-8}}\\approx2{,}3\\cdot10^7\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Omloppstiden beror inte på farten. Protonen gör 2,3·10⁷ varv per sekund.</p></div>",
     "familj": "Magnetisk kraft och banradie",
     "formaga": [
@@ -30044,7 +30044,7 @@ window.BANK2 = [
     "niva": "E",
     "typ": "beräkna utstrålad effekt per kvadratmeter med Stefan-Boltzmanns lag, ur text, sökt effekt per area",
     "poang": "(2/0/0)",
-    "t": "<p>Solens yta har temperaturen 5800 K och kan behandlas som en svartkropp.</p><p>Bestäm hur stor effekt varje kvadratmeter av solytan strålar ut.</p>",
+    "t": "<p>Solens yta har temperaturen 5800 K och kan behandlas som en svartkropp.</p><p>Hur stor effekt strålar varje kvadratmeter av solytan ut?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stefan–Boltzmanns lag: \\(M=\\sigma T^4\\)</p><div class=\"facit-matte\">\\[M=5{,}67\\cdot10^{-8}\\cdot5800^4\\approx6{,}42\\cdot10^7\\ \\mathrm{W/m^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Varje kvadratmeter strålar ut 64 MW.</p></div>",
     "familj": "Stefan–Boltzmanns lag",
     "formaga": [
@@ -35123,8 +35123,8 @@ window.BANK2 = [
     "geogebra": false,
     "familj": "Elektrisk kraft och fältstyrka",
     "svarstyp": "numeriskt",
-    "rättSvar": 0.009,
-    "tolerans": 0.000135,
+    "rättSvar": 9.0,
+    "tolerans": 0.135,
     "självrättning": true,
     "formaga": [
       "procedur",
@@ -35133,7 +35133,7 @@ window.BANK2 = [
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Hur många volt faller spänningen för varje meter? Hur många meter behövs för 720 V?</p>",
     "traningsniva": 1,
-    "svarEnhet": "m",
+    "svarEnhet": "mm",
     "familjNyckel": "elektriska_falt__elektrisk_kraft_och_faltstyrka"
   },
   {
@@ -36620,14 +36620,14 @@ window.BANK2 = [
     "familj": "Krön, dalar, loopar och doserade kurvor",
     "svarstyp": "flera_delar",
     "rättSvar": [
-      11784.0,
-      2184.0000000000005,
-      21384.0
+      11.784,
+      2.184,
+      21.384
     ],
     "tolerans": [
-      510.0,
-      51.0,
-      510.0
+      0.51,
+      0.051,
+      0.51
     ],
     "självrättning": true,
     "formaga": [
@@ -36646,9 +36646,9 @@ window.BANK2 = [
       "c"
     ],
     "svarEnhet": [
-      "N",
-      "N",
-      "N"
+      "kN",
+      "kN",
+      "kN"
     ],
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>En bil med massan 1,2 ton kör i 72 km/h.</p>",
@@ -36821,11 +36821,11 @@ window.BANK2 = [
     "familj": "Krön, dalar, loopar och doserade kurvor",
     "svarstyp": "flera_delar",
     "rättSvar": [
-      4750.055555555557,
+      4.75005555555556,
       87.38439219906493
     ],
     "tolerans": [
-      71.3,
+      0.0713,
       1.31
     ],
     "självrättning": true,
@@ -36843,7 +36843,7 @@ window.BANK2 = [
       "b"
     ],
     "svarEnhet": [
-      "N",
+      "kN",
       "km/h"
     ],
     "spelDelning": "deluppgifter",
@@ -36956,13 +36956,13 @@ window.BANK2 = [
     "svarstyp": "flera_delar",
     "rättSvar": [
       924.0401297427773,
-      5361.72,
-      3829.8
+      5.36172,
+      3.8298
     ],
     "tolerans": [
       13.9,
-      80.4,
-      57.4
+      0.0804,
+      0.0574
     ],
     "självrättning": true,
     "formaga": [
@@ -36982,8 +36982,8 @@ window.BANK2 = [
     ],
     "svarEnhet": [
       "m",
-      "N",
-      "N"
+      "kN",
+      "kN"
     ],
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Ett jetplan flyger en vertikal loop med farten 840 km/h. Accelerationen får inte överstiga 6g. Piloten väger 78 kg.</p>",
@@ -37065,12 +37065,12 @@ window.BANK2 = [
     "rättSvar": [
       10.300303782261617,
       487.9200000000001,
-      1083.28
+      1.08328
     ],
     "tolerans": [
       0.51,
       7.32,
-      51.0
+      0.051
     ],
     "självrättning": true,
     "formaga": [
@@ -37091,7 +37091,7 @@ window.BANK2 = [
     "svarEnhet": [
       "s",
       "N",
-      "N"
+      "kN"
     ],
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Kalle, 80 kg, åker i ett pariserhjul med radien 10 m och den konstanta farten 6,1 m/s.</p>",
@@ -39729,12 +39729,12 @@ window.BANK2 = [
     "rättSvar": [
       12.603791558767075,
       756.3042682408845,
-      45378.25737400567
+      45.3782573740057
     ],
     "tolerans": [
       0.51,
       11.3,
-      681.0
+      0.681
     ],
     "självrättning": true,
     "formaga": [
@@ -39754,7 +39754,7 @@ window.BANK2 = [
     "svarEnhet": [
       "m",
       "m",
-      "m"
+      "km"
     ],
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>En fotboll har diametern 22 cm. Hur långt bort ska den vara för att synvinkeln ska bli</p>",
@@ -40187,7 +40187,7 @@ window.BANK2 = [
     "typ": "Barnards stjärna",
     "poang": "(1/0/0)",
     "t": "<p>Barnards stjärna har parallaxen 0,54831″. Hur långt bort är den i ljusår?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avstånd ur parallax: \\(r=\\frac1p\\) (r i pc, \\(p\\) i bågsekunder)</p><div class=\"facit-matte\">\\[r=\\frac{1}{0{,}54831}\\approx1{,}8238\\ \\mathrm{pc}\\]</div></li><li><p class=\"facit-rubrik\">Omvandling: \\(1\\ \\mathrm{pc}=3{,}26\\) ljusår</p><div class=\"facit-matte\">\\[1{,}8238\\cdot3{,}264\\approx5{,}953\\ \\text{ljusår}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,953 ljusår</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avstånd ur parallax: \\(r=\\frac1p\\) (\\(r\\) i pc, \\(p\\) i bågsekunder)</p><div class=\"facit-matte\">\\[r=\\frac{1}{0{,}54831}\\approx1{,}8238\\ \\mathrm{pc}\\]</div></li><li><p class=\"facit-rubrik\">Omvandling: \\(1\\ \\mathrm{pc}=3{,}26\\) ljusår</p><div class=\"facit-matte\">\\[1{,}8238\\cdot3{,}264\\approx5{,}953\\ \\text{ljusår}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,953 ljusår</p></div>",
     "id": "5.346",
     "miniräknare": true,
     "geogebra": false,
@@ -40213,7 +40213,7 @@ window.BANK2 = [
     "typ": "55 Cancri",
     "poang": "(1/0/0)",
     "t": "<p>Stjärnan 55 Cancri har parallaxen 0,07943″. Hur långt bort är den i ljusår?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avstånd ur parallax: \\(r=\\frac1p\\) (r i pc, \\(p\\) i bågsekunder)</p><div class=\"facit-matte\">\\[r=\\frac{1}{0{,}07943}\\approx12{,}59\\ \\mathrm{pc}\\]</div></li><li><p class=\"facit-rubrik\">Omvandling: \\(1\\ \\mathrm{pc}=3{,}26\\) ljusår</p><div class=\"facit-matte\">\\[12{,}59\\cdot3{,}264\\approx41{,}09\\ \\text{ljusår}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 41,09 ljusår</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avstånd ur parallax: \\(r=\\frac1p\\) (\\(r\\) i pc, \\(p\\) i bågsekunder)</p><div class=\"facit-matte\">\\[r=\\frac{1}{0{,}07943}\\approx12{,}59\\ \\mathrm{pc}\\]</div></li><li><p class=\"facit-rubrik\">Omvandling: \\(1\\ \\mathrm{pc}=3{,}26\\) ljusår</p><div class=\"facit-matte\">\\[12{,}59\\cdot3{,}264\\approx41{,}09\\ \\text{ljusår}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 41,09 ljusår</p></div>",
     "id": "5.347",
     "miniräknare": true,
     "geogebra": false,
@@ -40239,7 +40239,7 @@ window.BANK2 = [
     "typ": "parallax från avstånd i ljusår",
     "poang": "(1/0/0)",
     "t": "<p>En stjärna ligger 10,8 ljusår från jorden. Hur stor är dess parallax?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Omvandling: \\(1\\ \\mathrm{pc}=3{,}26\\) ljusår</p><div class=\"facit-matte\">\\[r=\\frac{10{,}8}{3{,}26}\\approx3{,}31\\ \\mathrm{pc}\\]</div></li><li><p class=\"facit-rubrik\">Avstånd ur parallax: \\(r=\\frac1p\\) (r i pc, \\(p\\) i bågsekunder)</p><div class=\"facit-matte\">\\[p=\\frac1r=\\frac{1}{3{,}31}\\approx0{,}302''\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,302″</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Omvandling: \\(1\\ \\mathrm{pc}=3{,}26\\) ljusår</p><div class=\"facit-matte\">\\[r=\\frac{10{,}8}{3{,}26}\\approx3{,}31\\ \\mathrm{pc}\\]</div></li><li><p class=\"facit-rubrik\">Avstånd ur parallax: \\(r=\\frac1p\\) (\\(r\\) i pc, \\(p\\) i bågsekunder)</p><div class=\"facit-matte\">\\[p=\\frac1r=\\frac{1}{3{,}31}\\approx0{,}302''\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,302″</p></div>",
     "id": "5.348",
     "miniräknare": true,
     "geogebra": false,
@@ -40628,7 +40628,7 @@ window.BANK2 = [
     "typ": "avstånd till Rigel",
     "poang": "(1/0/0)",
     "t": "<p>Rigel har den absoluta magnituden −7,0 och den apparenta magnituden +0,1. Hur långt bort är Rigel?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndsformeln: \\(M=m+5-5\\lg r\\) (r i pc)</p><div class=\"facit-matte\">\\[-7{,}0=0{,}1+5-5\\lg r\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(\\lg r\\)</p><div class=\"facit-matte\">\\[\\lg r=\\frac{0{,}1+7{,}0+5}{5}=2{,}42\\quad\\Rightarrow\\quad r=10^{2{,}42}\\approx263\\ \\mathrm{pc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 263 pc</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndsformeln: \\(M=m+5-5\\lg r\\) (\\(r\\) i pc)</p><div class=\"facit-matte\">\\[-7{,}0=0{,}1+5-5\\lg r\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(\\lg r\\)</p><div class=\"facit-matte\">\\[\\lg r=\\frac{0{,}1+7{,}0+5}{5}=2{,}42\\quad\\Rightarrow\\quad r=10^{2{,}42}\\approx263\\ \\mathrm{pc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 263 pc</p></div>",
     "id": "5.353",
     "miniräknare": true,
     "geogebra": false,
@@ -40654,7 +40654,7 @@ window.BANK2 = [
     "typ": "Alfa Centauris absoluta magnitud",
     "poang": "(1/0/0)",
     "t": "<p>Alfa Centauri har parallaxen 0,760″ och den apparenta magnituden −0,27. Vilken absolut magnitud har den?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avstånd ur parallax: \\(r=\\frac1p\\) (r i pc, \\(p\\) i bågsekunder)</p><div class=\"facit-matte\">\\[r=\\frac{1}{0{,}760}\\approx1{,}316\\ \\mathrm{pc}\\]</div></li><li><p class=\"facit-rubrik\">Avståndsformeln: \\(M=m+5-5\\lg r\\) (r i pc)</p><div class=\"facit-matte\">\\[M=-0{,}27+5-5\\lg1{,}316\\approx4{,}13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,13</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avstånd ur parallax: \\(r=\\frac1p\\) (\\(r\\) i pc, \\(p\\) i bågsekunder)</p><div class=\"facit-matte\">\\[r=\\frac{1}{0{,}760}\\approx1{,}316\\ \\mathrm{pc}\\]</div></li><li><p class=\"facit-rubrik\">Avståndsformeln: \\(M=m+5-5\\lg r\\) (\\(r\\) i pc)</p><div class=\"facit-matte\">\\[M=-0{,}27+5-5\\lg1{,}316\\approx4{,}13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,13</p></div>",
     "id": "5.354",
     "miniräknare": true,
     "geogebra": false,
@@ -41241,8 +41241,8 @@ window.BANK2 = [
     "geogebra": false,
     "familj": "Våghastighet och vågens form",
     "svarstyp": "numeriskt",
-    "rättSvar": 0.005666666666666667,
-    "tolerans": 8.5e-05,
+    "rättSvar": 5.66666666666667,
+    "tolerans": 0.085,
     "självrättning": true,
     "formaga": [
       "procedur",
@@ -41251,7 +41251,7 @@ window.BANK2 = [
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Hur hör våglängden ihop med frekvensen och ljudets hastighet?</p>",
     "traningsniva": 1,
-    "svarEnhet": "m",
+    "svarEnhet": "mm",
     "familjNyckel": "vagrorelser__vaghastighet_och_vagens_form"
   },
   {
@@ -44402,8 +44402,8 @@ window.BANK2 = [
     "geogebra": false,
     "familj": "Grundton och övertoner i öppna och halvöppna rör",
     "svarstyp": "numeriskt",
-    "rättSvar": 0.00425,
-    "tolerans": 6.38e-05,
+    "rättSvar": 4.25,
+    "tolerans": 0.0638,
     "självrättning": true,
     "formaga": [
       "procedur",
@@ -44412,7 +44412,7 @@ window.BANK2 = [
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Hur kort är våglängden vid 40 kHz? Hur stor del av den ryms i en öppen pipa vid grundtonen?</p>",
     "traningsniva": 1,
-    "svarEnhet": "m",
+    "svarEnhet": "mm",
     "familjNyckel": "ljudvagor__grundton_och_overtoner_i_oppna_och_halvoppna_ror"
   },
   {
@@ -44669,8 +44669,8 @@ window.BANK2 = [
     "geogebra": false,
     "familj": "Grundton och övertoner i öppna och halvöppna rör",
     "svarstyp": "numeriskt",
-    "rättSvar": 3035.714285714286,
-    "tolerans": 51.0,
+    "rättSvar": 3.03571428571429,
+    "tolerans": 0.051,
     "självrättning": true,
     "formaga": [
       "procedur",
@@ -44679,7 +44679,7 @@ window.BANK2 = [
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Vilken ände av hörselgången är sluten? Hur stor del av en våglängd ryms i den vid grundtonen?</p>",
     "traningsniva": 2,
-    "svarEnhet": "Hz",
+    "svarEnhet": "kHz",
     "familjNyckel": "ljudvagor__grundton_och_overtoner_i_oppna_och_halvoppna_ror"
   },
   {
@@ -49040,8 +49040,8 @@ window.BANK2 = [
     "geogebra": false,
     "familj": "Magnetfält i en spole",
     "svarstyp": "numeriskt",
-    "rättSvar": 0.10053096491487339,
-    "tolerans": 0.0051,
+    "rättSvar": 10.0530964914873,
+    "tolerans": 0.51,
     "självrättning": true,
     "formaga": [
       "procedur",
@@ -49050,7 +49050,7 @@ window.BANK2 = [
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Vilka storheter bestämmer fältet i en lång spole? Vilken av dem är okänd?</p>",
     "traningsniva": 2,
-    "svarEnhet": "m",
+    "svarEnhet": "cm",
     "familjNyckel": "spolar__magnetfalt_i_en_spole"
   },
   {
@@ -49533,12 +49533,12 @@ window.BANK2 = [
     "rättSvar": [
       663.1455962162306,
       208.33333333333337,
-      0.0015079644737231006
+      1.5079644737231
     ],
     "tolerans": [
       9.95,
       5.1,
-      5.1e-05
+      0.051
     ],
     "självrättning": true,
     "formaga": [
@@ -49559,7 +49559,7 @@ window.BANK2 = [
     "svarEnhet": [
       "varv",
       "m",
-      "m"
+      "mm"
     ],
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>En lång spole med diametern 10 cm och längden 1,0 m ska ge flödestätheten 25 mT när strömmen är 30 A. Spolen lindas med koppartråd i ett lager.</p>",
@@ -54644,8 +54644,8 @@ window.BANK2 = [
     "geogebra": false,
     "familj": "Stefan–Boltzmanns lag",
     "svarstyp": "numeriskt",
-    "rättSvar": 1490.908040960604,
-    "tolerans": 51.0,
+    "rättSvar": 1.4909080409606,
+    "tolerans": 0.051,
     "självrättning": true,
     "formaga": [
       "procedur",
@@ -54654,7 +54654,7 @@ window.BANK2 = [
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Hur stor är kulans begränsningsyta? Vilken radie har kulan?</p>",
     "traningsniva": 2,
-    "svarEnhet": "W",
+    "svarEnhet": "kW",
     "familjNyckel": "temperaturstralning__stefanboltzmanns_lag"
   },
   {
@@ -54882,8 +54882,8 @@ window.BANK2 = [
     "geogebra": false,
     "familj": "Stefan–Boltzmanns lag",
     "svarstyp": "numeriskt",
-    "rättSvar": 1745.5944883211616,
-    "tolerans": 51.0,
+    "rättSvar": 1.74559448832116,
+    "tolerans": 0.051,
     "självrättning": true,
     "formaga": [
       "procedur",
@@ -54892,7 +54892,7 @@ window.BANK2 = [
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Vilken temperatur har plåten i kelvin? Vad betyder emissionstalet?</p>",
     "traningsniva": 1,
-    "svarEnhet": "W",
+    "svarEnhet": "kW",
     "familjNyckel": "temperaturstralning__stefanboltzmanns_lag"
   },
   {
@@ -55052,8 +55052,8 @@ window.BANK2 = [
     "geogebra": false,
     "familj": "Stefan–Boltzmanns lag",
     "svarstyp": "numeriskt",
-    "rättSvar": 21773.214590792988,
-    "tolerans": 327.0,
+    "rättSvar": 21.773214590793,
+    "tolerans": 0.327,
     "självrättning": true,
     "formaga": [
       "procedur",
@@ -55062,7 +55062,7 @@ window.BANK2 = [
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Hur stor effekt strålar taket ut, och hur stor effekt tar det emot från omgivningen? Vad är temperaturerna i kelvin?</p>",
     "traningsniva": 2,
-    "svarEnhet": "W",
+    "svarEnhet": "kW",
     "familjNyckel": "temperaturstralning__stefanboltzmanns_lag"
   },
   {
@@ -55078,8 +55078,8 @@ window.BANK2 = [
     "geogebra": false,
     "familj": "Stefan–Boltzmanns lag",
     "svarstyp": "numeriskt",
-    "rättSvar": 17604.537976923075,
-    "tolerans": 264.0,
+    "rättSvar": 17.6045379769231,
+    "tolerans": 0.264,
     "självrättning": true,
     "formaga": [
       "procedur",
@@ -55088,7 +55088,7 @@ window.BANK2 = [
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Hur stor effekt strålar kolen ut, och hur stor effekt tar de emot från rummet? Vad är temperaturerna i kelvin?</p>",
     "traningsniva": 2,
-    "svarEnhet": "W",
+    "svarEnhet": "kW",
     "familjNyckel": "temperaturstralning__stefanboltzmanns_lag"
   },
   {
@@ -55438,11 +55438,11 @@ window.BANK2 = [
     "familj": "Stefan–Boltzmanns lag",
     "svarstyp": "flera_delar",
     "rättSvar": [
-      18048.28832199174,
+      18.0482883219917,
       2.7004612589106833e-06
     ],
     "tolerans": [
-      510.0,
+      0.51,
       5.1e-08
     ],
     "självrättning": true,
@@ -55459,7 +55459,7 @@ window.BANK2 = [
       "b"
     ],
     "svarEnhet": [
-      "W",
+      "kW",
       "m"
     ],
     "spelDelning": "deluppgifter",
@@ -60719,7 +60719,7 @@ window.BANK2 = [
     "omr": "induktion_ledare",
     "niva": "C",
     "poang": "(0/1/0)",
-    "t": "<p>En 0,50 m lång ledare rör sig med farten 4,0 m/s i ett homogent magnetfält på 0,80 T. Ledaren är vinkelrät mot fältet, men hastigheten bildar vinkeln 30° med fältets riktning.</p><p>Staven är också vinkelrät mot rörelseriktningen. Hur stor spänning induceras mellan ledarens ändar?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 300\" role=\"img\" aria-label=\"Staven är vinkelrät mot bilden. Hastigheten bildar 30 grader med magnetfältet.\" style=\"width:100%;max-width:480px\"><rect width=\"480\" height=\"300\" fill=\"white\"/><path d=\"M100 200L385 200\" fill=\"none\" stroke=\"#2b67a2\" stroke-width=\"3\"/><path d=\"M377.02 204.16L385 200L377.02 195.84\" fill=\"none\" stroke=\"#2b67a2\" stroke-width=\"3\"/><text x=\"385\" y=\"225\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#2b67a2\">B</text><path d=\"M100 200L273.205 100\" fill=\"none\" stroke=\"#b74738\" stroke-width=\"3\"/><path d=\"M268.37 107.59L273.205 100L264.21 100.39\" fill=\"none\" stroke=\"#b74738\" stroke-width=\"3\"/><text x=\"290\" y=\"98\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#b74738\">v</text><path d=\"M155 200 A55 55 0 0 0 147.631 172.5\" fill=\"none\" stroke=\"#087f8c\" stroke-width=\"2\"/><text x=\"179\" y=\"182\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#087f8c\">30°</text><circle cx=\"100\" cy=\"200\" r=\"12\" fill=\"#ead8bf\" stroke=\"#243447\" stroke-width=\"2\"/><circle cx=\"100\" cy=\"200\" r=\"2\" fill=\"#243447\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"240\" y=\"275\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#243447\">Staven ses från ena änden.</text></svg></span>",
+    "t": "<p>En 0,50 m lång ledare rör sig med farten 4,0 m/s i ett homogent magnetfält på 0,80 T. Ledaren är vinkelrät mot både fältet och rörelseriktningen, men hastigheten bildar vinkeln 30° med fältets riktning.</p><p>Hur stor spänning induceras mellan ledarens ändar?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 300\" role=\"img\" aria-label=\"Ledaren är vinkelrät mot bilden. Hastigheten bildar 30 grader med magnetfältet.\" style=\"width:100%;max-width:480px\"><rect width=\"480\" height=\"300\" fill=\"white\"/><path d=\"M100 200L385 200\" fill=\"none\" stroke=\"#2b67a2\" stroke-width=\"3\"/><path d=\"M377.02 204.16L385 200L377.02 195.84\" fill=\"none\" stroke=\"#2b67a2\" stroke-width=\"3\"/><text x=\"385\" y=\"225\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#2b67a2\">B</text><path d=\"M100 200L273.205 100\" fill=\"none\" stroke=\"#b74738\" stroke-width=\"3\"/><path d=\"M268.37 107.59L273.205 100L264.21 100.39\" fill=\"none\" stroke=\"#b74738\" stroke-width=\"3\"/><text x=\"290\" y=\"98\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#b74738\">v</text><path d=\"M155 200 A55 55 0 0 0 147.631 172.5\" fill=\"none\" stroke=\"#087f8c\" stroke-width=\"2\"/><text x=\"179\" y=\"182\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#087f8c\">30°</text><circle cx=\"100\" cy=\"200\" r=\"12\" fill=\"#ead8bf\" stroke=\"#243447\" stroke-width=\"2\"/><circle cx=\"100\" cy=\"200\" r=\"2\" fill=\"#243447\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"240\" y=\"275\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#243447\">Ledaren ses från ena änden.</text></svg></span>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bara den del av hastigheten som är vinkelrät mot fältet bidrar</p><div class=\"facit-matte\">\\[v_{\\text{vinkelrätt}}=4{,}0\\cdot\\sin30^\\circ=2{,}0\\ \\mathrm{m/s}\\]</div></li><li><p class=\"facit-rubrik\">Inducerad spänning i en rörlig ledare: \\(e=Blv\\)</p><div class=\"facit-matte\">\\[e=0{,}80\\cdot0{,}50\\cdot2{,}0=0{,}80\\ \\mathrm{V}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Spänningen mellan ledarens ändar är 0,80 V.</p></div>",
     "familj": "Inducerad spänning i en rörlig ledare",
     "formaga": [
@@ -68767,7 +68767,7 @@ window.BANK2 = [
   "typ": "avstånd ur parallax",
   "poang": "(1/0/0)",
   "t": "<p>En stjärna har parallaxen \\(p=0{,}50\\)″.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"211\" viewBox=\"0 0 420 211\" role=\"img\" aria-label=\"Skiss med förstorade vinklar. Jorden och stjärnan bildar en rät vinkel vid solen. Parallaxvinkeln p mäts vid stjärnan. Avståndet från solen till stjärnan är d.\"><title>Skiss med förstorade vinklar. Jorden och stjärnan bildar en rät vinkel vid solen. Parallaxvinkeln p mäts vid stjärnan. Avståndet från solen till stjärnan är d.</title><line x1=\"70\" y1=\"43\" x2=\"70\" y2=\"163\" stroke=\"#205c9d\" stroke-width=\"3\"/><line x1=\"70\" y1=\"163\" x2=\"350\" y2=\"163\" stroke=\"#263748\" stroke-width=\"2\"/><line x1=\"70\" y1=\"43\" x2=\"350\" y2=\"163\" stroke=\"#263748\" stroke-width=\"2\"/><line x1=\"70\" y1=\"144\" x2=\"89\" y2=\"144\" stroke=\"#263748\" stroke-width=\"2\"/><line x1=\"89\" y1=\"144\" x2=\"89\" y2=\"163\" stroke=\"#263748\" stroke-width=\"2\"/><path d=\"M274.000 163.000 A76 76 0 0 1 280.145 133.062\" stroke=\"#b63424\" fill=\"none\" stroke-width=\"2.4\"/><text x=\"249\" y=\"149\" fill=\"#b63424\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">p</text><circle cx=\"70\" cy=\"43\" r=\"7\" fill=\"#205c9d\"/><circle cx=\"70\" cy=\"163\" r=\"11\" fill=\"#aa6200\"/><circle cx=\"70\" cy=\"163\" r=\"9\" fill=\"#ffcb51\"/><circle cx=\"350\" cy=\"163\" r=\"7\" fill=\"#263748\"/><circle cx=\"350\" cy=\"163\" r=\"5\" fill=\"#ffdf89\"/><text x=\"70\" y=\"24\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Jorden</text><text x=\"70\" y=\"195\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Solen</text><text x=\"350\" y=\"195\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Stjärna</text><text x=\"36\" y=\"111\" fill=\"#205c9d\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">1 AU</text><text x=\"204\" y=\"186\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">d</text></svg></span><p>Hur långt bort är stjärnan?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avstånd ur parallax: \\(r=\\frac1p\\) (r i pc, \\(p\\) i bågsekunder)</p><div class=\"facit-matte\">\\[r=\\frac{1}{0{,}50}=2{,}0\\ \\mathrm{pc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,0 pc</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avstånd ur parallax: \\(r=\\frac1p\\) (\\(r\\) i pc, \\(p\\) i bågsekunder)</p><div class=\"facit-matte\">\\[r=\\frac{1}{0{,}50}=2{,}0\\ \\mathrm{pc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,0 pc</p></div>",
   "familj": "Synvinkel, parallax och avståndsenheter",
   "formaga": [
     "procedur"
@@ -68795,7 +68795,7 @@ window.BANK2 = [
   "typ": "parallax ur avstånd",
   "poang": "(1/0/0)",
   "t": "<p>En stjärna ligger 20 pc bort. Hur stor är dess parallax?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avstånd ur parallax: \\(r=\\frac1p\\) (r i pc, \\(p\\) i bågsekunder)</p><div class=\"facit-matte\">\\[p=\\frac{1}{20}=0{,}050''\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,050″</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avstånd ur parallax: \\(r=\\frac1p\\) (\\(r\\) i pc, \\(p\\) i bågsekunder)</p><div class=\"facit-matte\">\\[p=\\frac{1}{20}=0{,}050''\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,050″</p></div>",
   "familj": "Synvinkel, parallax och avståndsenheter",
   "formaga": [
     "procedur"
@@ -69095,7 +69095,7 @@ window.BANK2 = [
   "typ": "Gaia mäter i millibågsekunder",
   "poang": "(1/0/0)",
   "t": "<p>Rymdteleskopet Gaia mäter en stjärnas parallax till 2,5 millibågsekunder (mas), alltså 0,0025″. Hur långt bort är stjärnan?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avstånd ur parallax: \\(r=\\frac1p\\) (r i pc, \\(p\\) i bågsekunder)</p><div class=\"facit-matte\">\\[r=\\frac{1}{0{,}0025}=400\\ \\mathrm{pc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 400 pc</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avstånd ur parallax: \\(r=\\frac1p\\) (\\(r\\) i pc, \\(p\\) i bågsekunder)</p><div class=\"facit-matte\">\\[r=\\frac{1}{0{,}0025}=400\\ \\mathrm{pc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 400 pc</p></div>",
   "familj": "Synvinkel, parallax och avståndsenheter",
   "formaga": [
     "procedur"
@@ -76396,9 +76396,9 @@ window.BANK2 = [
     "självrättning": true,
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
-    "rättSvar": 2520.8333333333335,
-    "tolerans": 0.1,
-    "svarEnhet": "N",
+    "rättSvar": 2.52083333333333,
+    "tolerans": 0.0001,
+    "svarEnhet": "kN",
     "svarVardesiffror": 2,
     "traningsniva": 1,
     "arbetsinsats": 1,
@@ -76453,9 +76453,9 @@ window.BANK2 = [
     "självrättning": true,
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
-    "rättSvar": 5120.0,
-    "tolerans": 0.1,
-    "svarEnhet": "N",
+    "rättSvar": 5.12,
+    "tolerans": 0.0001,
+    "svarEnhet": "kN",
     "svarVardesiffror": 2,
     "traningsniva": 1,
     "arbetsinsats": 1,

@@ -5417,7 +5417,67 @@ function renderMath(root=app){
       ],
       throwOnError:false, strict:false, trust:false
     });
+    if(formelVakt) root.querySelectorAll(".katex-display").forEach(el=>formelVakt.observe(el));
   }catch(err){ console.warn("KaTeX:",err); }
+}
+
+/* En formel på egen rad som är bredare än sin ruta bryts före likhetstecken och pilar, så att eleven slipper rulla
+   i sidled på mobilen (2026-12-23). Vakten väntar tills formeln syns, eftersom facit ofta ritas medan det är dolt. */
+const formelVakt=typeof ResizeObserver==="function" ? new ResizeObserver(poster=>{
+  for(const {target:el} of poster){
+    if(!el.clientWidth) continue;
+    formelVakt.unobserve(el);
+    // Bredden mäts när typsnitten är laddade.
+    (document.fonts?.ready||Promise.resolve()).then(()=>brytBredFormel(el)).catch(err=>console.warn("Formelbrytning:",err));
+  }
+}) : null;
+
+/* Delar en formel vid tecken som inte står inne i en parentes, ett bråk eller ett index.
+   niva 0: komma eller kolon mellan formler, 1: pilar, 2: likhetstecken, 3: plus och minus, 4: gånger. */
+const FORMELDELARE=[/^$/,/^\\(Rightarrow|Leftrightarrow|iff|implies)$/,/^(=|\\approx)$/,/^[+-]$/,/^\\cdot$/];
+function delaFormel(tex,niva){
+  const bitar=[]; let bit="", klammer=0, left=0, par=0, efterTal=false;
+  const ny=()=>{ if(bit.trim()) bitar.push(bit); bit=""; };
+  const ord=tex.match(/\\[a-zA-Z]+|\\[\s\S]|[\s\S]/g)||[];
+  for(let i=0;i<ord.length;i++){
+    const o=ord[i];
+    if(o==="\\left"||o==="\\right"){ left+=o==="\\left"?1:-1; bit+=o+(ord[++i]||""); efterTal=true; continue; }
+    if(o==="{") klammer++; else if(o==="}") klammer--; else if(o==="(") par++; else if(o===")") par=Math.max(0,par-1);
+    if(!klammer&&!left&&!par&&o!=="}"&&o!==")"){
+      if(niva===0&&/^\\q?quad$/.test(o)&&/[,;:]\}?\s*$/.test(bit)){ ny(); continue; }
+      if(FORMELDELARE[niva].test(o)&&(niva!==3||efterTal)) ny();
+    }
+    bit+=o;
+    // Ett plus- eller minustecken räknas som räknesätt bara när det står efter ett tal, en bokstav eller en parentes.
+    if(o.trim()&&!/^\\(q?quad|[ ,;!])$/.test(o)) efterTal=!/^([=+\-<>,;(^_]|\\(approx|Rightarrow|Leftrightarrow|cdot|le|ge|lt|gt|pm|to|iff|implies))$/.test(o);
+  }
+  ny();
+  return bitar.map(b=>b.replace(/^(?:\s|\\q?quad(?![a-zA-Z])|\\ )+|(?:\s|\\q?quad(?![a-zA-Z])|\\ )+$/g,"")).filter(Boolean);
+}
+
+function brytBredFormel(el){
+  if(typeof katex==="undefined"||el.scrollWidth<=el.clientWidth+1) return;
+  let tex=el.querySelector('annotation[encoding="application/x-tex"]')?.textContent||"";
+  const stycke=tex.match(/^\s*\\begin\{(aligned|gathered)\}([\s\S]*)\\end\{\1\}\s*$/);
+  if(stycke) tex=stycke[2];
+  if(!tex||/\\begin|\\tag/.test(tex)||(!stycke&&/\\\\/.test(tex))) return;
+  const val={throwOnError:false,strict:false,trust:false}, plats=el.clientWidth-6;
+  const mat=document.createElement("span");
+  mat.style.cssText="position:absolute;visibility:hidden;white-space:nowrap";
+  el.append(mat);
+  const bredd=t=>{ katex.render("\\displaystyle "+t,mat,val); return mat.getBoundingClientRect().width; };
+  let rader=tex.split(/\\\\(?:\[[^\]]*\])?/).map(r=>r.replace(/&/g,"").trim()).filter(Boolean);
+  for(let niva=0;niva<FORMELDELARE.length;niva++) rader=rader.flatMap(rad=>bredd(rad)<=plats ? [rad]
+    : delaFormel(rad,niva).map((b,i)=>i&&niva>2?"{}"+b:b).reduce((ut,b)=>{
+        const ihop=ut.length ? ut[ut.length-1]+["\\quad ","\\; "," "," "," "][niva]+b : "";
+        if(ihop&&bredd(ihop)<=plats) ut[ut.length-1]=ihop; else ut.push(b);
+        return ut;
+      },[]));
+  mat.remove();
+  const ny=document.createElement("span");
+  katex.render("\\begin{aligned}"+rader.map(r=>"&"+r).join("\\\\")+"\\end{aligned}",ny,{...val,displayMode:true});
+  // Elementet behålls, eftersom framskrivningen (skrivFram) håller en referens till det.
+  el.replaceChildren(...ny.firstElementChild.childNodes);
 }
 
 const CHEV='<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>';

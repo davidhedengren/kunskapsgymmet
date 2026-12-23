@@ -2524,13 +2524,13 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Beräkna lutningen för sekanten till kurvan \\(y=x^2+1\\) mellan kurvans punkter där \\(x=1\\) respektive \\(x=3\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Funktionsvärdena i de två punkterna</p><div class=\"facit-matte\">\\[f(1)=1^2+1=2,\\qquad f(3)=3^2+1=10\\]</div></li><li><p class=\"facit-rubrik\">Sekantens lutning: \\(k=\\dfrac{\\Delta y}{\\Delta x}\\)</p><div class=\"facit-matte\">\\[k=\\frac{10-2}{3-1}=\\frac82=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4</p></div>",
+    "t": "<p>Beräkna lutningen för sekanten till kurvan \\(y=x^2+1\\) mellan kurvans punkter där \\(x=1\\) respektive \\(x=4\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Funktionsvärdena i de två punkterna</p><div class=\"facit-matte\">\\[f(1)=1^2+1=2,\\qquad f(4)=4^2+1=17\\]</div></li><li><p class=\"facit-rubrik\">Sekantens lutning: \\(k=\\dfrac{\\Delta y}{\\Delta x}\\)</p><div class=\"facit-matte\">\\[k=\\frac{17-2}{4-1}=\\frac{15}3=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5</p></div>",
     "familj": "Sekant, tangent och gränsvärde",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "numeriskt",
-    "rättSvar": 4,
+    "rättSvar": 5,
     "tolerans": 0,
     "självrättning": true,
     "formaga": [
@@ -2541,7 +2541,7 @@ window.BANKMATO1 = [
       "Förstå och beräkna gränsvärden",
       "Sekant och genomsnittlig förändringshastighet"
     ],
-    "ledtrad": "<p>Vilka \\(y\\)-värden har punkterna? Hur mycket ändras \\(y\\) när \\(x\\) går från 1 till 3?</p>",
+    "ledtrad": "<p>Vilka \\(y\\)-värden har punkterna? Hur mycket ändras \\(y\\) när \\(x\\) går från 1 till 4?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -4936,17 +4936,17 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Förenkla uttrycket:</p><p>\\[\\frac{x^2-4}{x+1}\\div\\frac{x-2}{x+1}.\\]</p><p>Ange för vilka \\(x\\) uttrycket inte är definierat.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vänd på bråket efter divisionstecknet och multiplicera</p><div class=\"facit-matte\">\\[\\frac{x^2-4}{x+1}\\cdot\\frac{x+1}{x-2}\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln: \\(x^2-4=(x-2)(x+2)\\)</p><div class=\"facit-matte\">\\[\\frac{(x-2)(x+2)}{x+1}\\cdot\\frac{x+1}{x-2}=x+2\\]</div></li><li><p class=\"facit-rubrik\">Två förbud</p><p>Nämnaren \\(x+1\\) ger \\(x\\ne-1\\). Divisorn \\(\\tfrac{x-2}{x+1}\\) får inte vara 0, vilket ger \\(x\\ne2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x+2\\); inte definierat för \\(x=-1\\) och \\(x=2\\)</p></div>",
+    "t": "<p>Förenkla uttrycket:</p><p>\\[\\frac{x^2-9}{x+2}\\div\\frac{x-3}{x+2}.\\]</p><p>Ange för vilka \\(x\\) uttrycket inte är definierat.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vänd på bråket efter divisionstecknet och multiplicera</p><div class=\"facit-matte\">\\[\\frac{x^2-9}{x+2}\\cdot\\frac{x+2}{x-3}\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln: \\(x^2-9=(x-3)(x+3)\\)</p><div class=\"facit-matte\">\\[\\frac{(x-3)(x+3)}{x+2}\\cdot\\frac{x+2}{x-3}=x+3\\]</div></li><li><p class=\"facit-rubrik\">Två förbud</p><p>Nämnaren \\(x+2\\) ger \\(x\\ne-2\\). Divisorn \\(\\tfrac{x-3}{x+2}\\) får inte vara 0, vilket ger \\(x\\ne3\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x+3\\); inte definierat för \\(x=-2\\) och \\(x=3\\)</p></div>",
     "familj": "Räkna med rationella uttryck",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "flera_delar",
     "rättSvar": [
-      "x+2",
+      "x+3",
       [
-        -1,
-        2
+        -2,
+        3
       ]
     ],
     "tolerans": null,
@@ -4966,7 +4966,7 @@ window.BANKMATO1 = [
       "förenklat uttryck",
       "uttrycket är inte definierat för x ="
     ],
-    "ledtrad": "<p>Vad blir bråket efter divisionstecknet när du inverterar det? Hur faktoriserar du \\(x^2-4\\)?</p>",
+    "ledtrad": "<p>Vad blir bråket efter divisionstecknet när du inverterar det? Hur faktoriserar du \\(x^2-9\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -27862,13 +27862,13 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Bestäm ändringskvoten för \\(f(x)=x^2+1\\) mellan \\(x=1\\) och \\(x=3\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Funktionsvärdena i \\(x=1\\) och \\(x=3\\)</p><div class=\"facit-matte\">\\[f(1)=2,\\qquad f(3)=10\\]</div></li><li><p class=\"facit-rubrik\">Ändringskvot: \\(\\dfrac{\\Delta y}{\\Delta x}=\\dfrac{f(b)-f(a)}{b-a}\\)</p><div class=\"facit-matte\">\\[\\frac{10-2}{3-1}=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4</p></div>",
+    "t": "<p>Bestäm ändringskvoten för \\(f(x)=x^2+1\\) mellan \\(x=2\\) och \\(x=5\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Funktionsvärdena i \\(x=2\\) och \\(x=5\\)</p><div class=\"facit-matte\">\\[f(2)=5,\\qquad f(5)=26\\]</div></li><li><p class=\"facit-rubrik\">Ändringskvot: \\(\\dfrac{\\Delta y}{\\Delta x}=\\dfrac{f(b)-f(a)}{b-a}\\)</p><div class=\"facit-matte\">\\[\\frac{26-5}{5-2}=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7</p></div>",
     "familj": "Förändringskvot och sekantens lutning",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "numeriskt",
-    "rättSvar": 4,
+    "rättSvar": 7,
     "tolerans": null,
     "självrättning": true,
     "formaga": [
@@ -27876,7 +27876,7 @@ window.BANKMATO1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Vad är \\(f(1)\\) och \\(f(3)\\)? Hur stor är skillnaden i \\(x\\)?</p>",
+    "ledtrad": "<p>Vad är \\(f(2)\\) och \\(f(5)\\)? Hur stor är skillnaden i \\(x\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -30841,19 +30841,19 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att</p><p>\\[f(x)=5x^2+3x.\\]</p><p>Bestäm det värde på \\(x\\) där grafen har lutningen 18.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lutningen är derivatans värde</p><div class=\"facit-matte\">\\[f'(x)=10x+3\\]</div></li><li><p class=\"facit-rubrik\">Sätt derivatan lika med 18</p><div class=\"facit-matte\">\\[10x+3=18\\quad\\Rightarrow\\quad10x=15\\quad\\Rightarrow\\quad x=1{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,5</p></div>",
+    "t": "<p>För funktionen \\(f\\) gäller att</p><p>\\[f(x)=5x^2+3x.\\]</p><p>Bestäm det värde på \\(x\\) där grafen har lutningen 23.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lutningen är derivatans värde</p><div class=\"facit-matte\">\\[f'(x)=10x+3\\]</div></li><li><p class=\"facit-rubrik\">Sätt derivatan lika med 23</p><div class=\"facit-matte\">\\[10x+3=23\\quad\\Rightarrow\\quad10x=20\\quad\\Rightarrow\\quad x=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=2\\)</p></div>",
     "familj": "Lösa ekvationer med derivata",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "numeriskt",
-    "rättSvar": 1.5,
+    "rättSvar": 2,
     "tolerans": 0,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Vad är derivatan? För vilket \\(x\\) är den 18?</p>",
+    "ledtrad": "<p>Vad är derivatan? För vilket \\(x\\) är den 23?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -35325,20 +35325,20 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Beräkna integralen algebraiskt:</p><p>\\[\\int_{0}^{3}(2 x + 1)\\,dx.\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion term för term</p><div class=\"facit-matte\">\\[F(x)=x^2+x\\]</div></li><li><p class=\"facit-rubrik\">Integralkalkylens huvudsats: \\(\\int_a^b f(x)\\,dx=F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[F(3)-F(0)=9+3-0=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12</p></div>",
+    "t": "<p>Beräkna integralen algebraiskt:</p><p>\\[\\int_{1}^{3}(4 x + 1)\\,dx.\\]</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion term för term</p><div class=\"facit-matte\">\\[F(x)=2x^2+x\\]</div></li><li><p class=\"facit-rubrik\">Integralkalkylens huvudsats: \\(\\int_a^b f(x)\\,dx=F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}F(3)-F(1)&=(18+3)-(2+1)\\\\&=18\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 18</p></div>",
     "familj": "Beräkna bestämda integraler",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "numeriskt",
-    "rättSvar": 12,
+    "rättSvar": 18,
     "tolerans": null,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Vilken funktion har derivatan \\(2x+1\\)? Vad är \\(F(3)\\) och \\(F(0)\\)?</p>",
+    "ledtrad": "<p>Vilken funktion har derivatan \\(4x+1\\)? Vad är \\(F(3)\\) och \\(F(1)\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -47710,20 +47710,20 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Bestäm integralen</p><p>\\[\\int_{0}^{2} e^{- x^{2}}\\,dx\\]</p><p>med tre decimaler.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Numerisk integral med verktyget</p><p>Skriv Integral(e^(-x^2), 0, 2). GeoGebra visar decimaltecknet som punkt.</p><div class=\"facit-matte\">\\[\\int_0^2e^{-x^2}\\,dx\\approx0{,}882\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,882</p></div>",
+    "t": "<p>Bestäm integralen</p><p>\\[\\int_{0}^{1} e^{x^{2}}\\,dx\\]</p><p>med tre decimaler.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Numerisk integral med verktyget</p><p>Skriv Integral(e^(x^2), 0, 1). GeoGebra visar decimaltecknet som punkt.</p><div class=\"facit-matte\">\\[\\int_0^1e^{x^2}\\,dx\\approx1{,}463\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,463</p></div>",
     "familj": "Integraler med digitalt verktyg",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 0.882,
+    "rättSvar": 1.463,
     "tolerans": 0.001,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Hur skriver du in exponenten \\(-x^2\\) i verktyget så att bara \\(x\\) kvadreras?</p>",
+    "ledtrad": "<p>Hur skriver du in exponenten \\(x^2\\) i verktyget? Vilka gränser har integralen?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -81285,8 +81285,8 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Beräkna \\(\\int_0^4(2x+3)\\,dx\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion term för term</p><div class=\"facit-matte\">\\[F(x)=x^2+3x\\]</div></li><li><p class=\"facit-rubrik\">Integralkalkylens huvudsats: \\(\\int_a^b f(x)\\,dx=F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[F(4)-F(0)=16+12=28\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 28</p></div>",
+    "t": "<p>Beräkna \\(\\int_0^5(2x+4)\\,dx\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion term för term</p><div class=\"facit-matte\">\\[F(x)=x^2+4x\\]</div></li><li><p class=\"facit-rubrik\">Integralkalkylens huvudsats: \\(\\int_a^b f(x)\\,dx=F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[F(5)-F(0)=25+20=45\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 45</p></div>",
     "familj": "Beräkna bestämda integraler",
     "geogebra": false,
     "miniräknare": false,
@@ -81294,7 +81294,7 @@ window.BANKMATO1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Vilken funktion har derivatan \\(2x+3\\)? Vad är \\(F(4)\\) och \\(F(0)\\)?</p>",
+    "ledtrad": "<p>Vilken funktion har derivatan \\(2x+4\\)? Vad är \\(F(5)\\) och \\(F(0)\\)?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -81305,7 +81305,7 @@ window.BANKMATO1 = [
       "Bestämd integral över intervall med negativ gräns"
     ],
     "svarstyp": "numeriskt",
-    "rättSvar": 28.0,
+    "rättSvar": 45,
     "tolerans": null,
     "svarFormat": "numeriskt"
   },
@@ -81524,8 +81524,8 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Beräkna \\(\\int_0^3 x^2\\,dx\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(x^n\\): \\(\\dfrac{x^{n+1}}{n+1}\\)</p><div class=\"facit-matte\">\\[F(x)=\\frac{x^3}{3}\\]</div></li><li><p class=\"facit-rubrik\">Integralkalkylens huvudsats: \\(\\int_a^b f(x)\\,dx=F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\frac{3^3}{3}-0=9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9</p></div>",
+    "t": "<p>Beräkna \\(\\int_3^6 x^2\\,dx\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(x^n\\): \\(\\dfrac{x^{n+1}}{n+1}\\)</p><div class=\"facit-matte\">\\[F(x)=\\frac{x^3}{3}\\]</div></li><li><p class=\"facit-rubrik\">Integralkalkylens huvudsats: \\(\\int_a^b f(x)\\,dx=F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\frac{6^3}{3}-\\frac{3^3}{3}=72-9=63\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 63</p></div>",
     "familj": "Beräkna bestämda integraler",
     "geogebra": false,
     "miniräknare": false,
@@ -81533,7 +81533,7 @@ window.BANKMATO1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Vilken funktion har derivatan \\(x^2\\)? Vad är \\(3^3\\)?</p>",
+    "ledtrad": "<p>Vilken funktion har derivatan \\(x^2\\)? Vad är \\(6^3\\) och \\(3^3\\)?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -81544,7 +81544,7 @@ window.BANKMATO1 = [
       "Bestäm parameter med integralvillkor"
     ],
     "svarstyp": "numeriskt",
-    "rättSvar": 9.0,
+    "rättSvar": 63,
     "tolerans": null,
     "svarFormat": "numeriskt"
   },
@@ -83748,8 +83748,8 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Bestäm det \\(x\\)-värde där \\(f(x)=-x^2+4x-1\\) har sitt största värde.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös \\(f'(x)=0\\)</p><div class=\"facit-matte\">\\[f'(x)=-2x+4=0\\quad\\Rightarrow\\quad x=2\\]</div></li><li><p class=\"facit-rubrik\">Konstanten −1 påverkar inte läget</p><p>Bara höjden ändras, inte var maximum ligger.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=2\\)</p></div>",
+    "t": "<p>Bestäm det \\(x\\)-värde där \\(f(x)=-x^2+8x-3\\) har sitt största värde.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös \\(f'(x)=0\\)</p><div class=\"facit-matte\">\\[f'(x)=-2x+8=0\\quad\\Rightarrow\\quad x=4\\]</div></li><li><p class=\"facit-rubrik\">Konstanten −3 påverkar inte läget</p><p>Bara höjden ändras, inte var maximum ligger.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=4\\)</p></div>",
     "familj": "Extremvärden och värdemängd",
     "geogebra": false,
     "miniräknare": false,
@@ -83768,7 +83768,7 @@ window.BANKMATO1 = [
       "Extremvärden på slutet intervall"
     ],
     "svarstyp": "numeriskt",
-    "rättSvar": 2,
+    "rättSvar": 4,
     "tolerans": null,
     "svarFormat": "numeriskt"
   },
@@ -84036,8 +84036,8 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Ange värdemängden till \\(f(x)=-(x-5)^2+5\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största värdet 5 vid \\(x=5\\)</p><p>\\(-(x-5)^2\\le0\\), så \\(f(x)\\le5\\).</p></li><li><p class=\"facit-rubrik\">Inget minsta värde</p><p>\\(f\\) kan bli hur negativ som helst, och värdet 5 antas.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y\\le 5\\)</p></div>",
+    "t": "<p>Ange värdemängden till \\(f(x)=(x-5)^2+3\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minsta värdet 3 vid \\(x=5\\)</p><p>\\((x-5)^2\\ge0\\), så \\(f(x)\\ge3\\).</p></li><li><p class=\"facit-rubrik\">Inget största värde</p><p>När \\(x\\) går långt från 5 blir \\(f\\) hur stor som helst.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y\\ge 3\\)</p></div>",
     "familj": "Extremvärden och värdemängd",
     "geogebra": false,
     "miniräknare": true,
@@ -84045,7 +84045,7 @@ window.BANKMATO1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Vilket är det största värdet? Finns något minsta värde?</p>",
+    "ledtrad": "<p>Vilket är det minsta värdet? Finns något största värde?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -84060,23 +84060,23 @@ window.BANKMATO1 = [
     "tolerans": null,
     "alternativ": [
       {
-        "txt": "\\(y\\le 5\\)",
+        "txt": "\\(y\\ge 3\\)",
         "ratt": true
+      },
+      {
+        "txt": "\\(y\\le 3\\)",
+        "ratt": false,
+        "kommentar": "Parabeln vänder uppåt, så 3 är det minsta värdet, inte det största."
       },
       {
         "txt": "\\(y\\ge 5\\)",
         "ratt": false,
-        "kommentar": "Parabeln vänder nedåt, så 5 är det största värdet, inte det minsta."
-      },
-      {
-        "txt": "\\(y\\lt 5\\)",
-        "ratt": false,
-        "kommentar": "Värdet 5 antas när \\(x=5\\), så det ska ingå."
+        "kommentar": "5 är \\(x\\)-värdet för den lägsta punkten, inte funktionsvärdet."
       },
       {
         "txt": "Alla reella tal",
         "ratt": false,
-        "kommentar": "\\(f\\) kan aldrig bli större än 5."
+        "kommentar": "\\(f\\) kan aldrig bli mindre än 3."
       }
     ]
   },
@@ -84571,8 +84571,8 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Funktionen \\(f\\) har derivatan \\(f'(x)=(x+4)(x+2)\\). För vilka \\(x\\) är \\(f\\) avtagande?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(f\\) är avtagande där \\(f'(x)\\lt0\\)</p><div class=\"facit-matte\">\\[\\begin{array}{c|ccccc}x &  & -4 &  & -2 & \\\\ \\hline f'(x) & + & 0 & - & 0 & +\\\\ f(x) & \\nearrow & \\text{max} & \\searrow & \\text{min} & \\nearrow\\end{array}\\]</div></li><li><p class=\"facit-rubrik\">Negativ derivata mellan nollställena</p><div class=\"facit-matte\">\\[-4\\lt x\\lt-2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-4\\lt x\\lt -2\\)</p></div>",
+    "t": "<p>Funktionen \\(f\\) har derivatan \\(f'(x)=-(x+4)(x+2)\\). För vilka \\(x\\) är \\(f\\) avtagande?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(f\\) är avtagande där \\(f'(x)\\lt0\\)</p><div class=\"facit-matte\">\\[\\begin{array}{c|ccccc}x & & -4 & & -2 & \\\\ \\hline f'(x) & - & 0 & + & 0 & -\\\\ f(x) & \\searrow & \\text{min} & \\nearrow & \\text{max} & \\searrow\\end{array}\\]</div></li><li><p class=\"facit-rubrik\">Minustecknet ger negativ derivata utanför nollställena</p><div class=\"facit-matte\">\\[x\\lt-4\\quad\\text{eller}\\quad x\\gt-2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\lt -4\\) eller \\(x\\gt -2\\)</p></div>",
     "familj": "Teckenstudium",
     "geogebra": false,
     "miniräknare": true,
@@ -84580,7 +84580,7 @@ window.BANKMATO1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Vilket tecken har derivatan där funktionen avtar? Mellan vilka nollställen är det så?</p>",
+    "ledtrad": "<p>Vilket tecken har derivatan där funktionen avtar? Hur påverkar minustecknet framför parenteserna?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -84595,23 +84595,23 @@ window.BANKMATO1 = [
     "tolerans": null,
     "alternativ": [
       {
-        "txt": "\\(-4\\lt x\\lt -2\\)",
+        "txt": "\\(x\\lt -4\\) eller \\(x\\gt -2\\)",
         "ratt": true
       },
       {
-        "txt": "\\(x\\lt -4\\) eller \\(x\\gt -2\\)",
+        "txt": "\\(-4\\lt x\\lt -2\\)",
         "ratt": false,
-        "kommentar": "Där är derivatan positiv, så \\(f\\) växer."
+        "kommentar": "Mellan nollställena är derivatan positiv, eftersom det står ett minustecken framför parenteserna."
       },
       {
         "txt": "\\(x\\gt -2\\)",
         "ratt": false,
-        "kommentar": "För \\(x\\gt-2\\) är derivatan positiv, så \\(f\\) växer där."
+        "kommentar": "Där avtar \\(f\\), men även för \\(x\\lt-4\\) är derivatan negativ."
       },
       {
         "txt": "\\(x\\lt -4\\)",
         "ratt": false,
-        "kommentar": "För \\(x\\lt-4\\) är derivatan positiv, så \\(f\\) växer där."
+        "kommentar": "Där avtar \\(f\\), men även för \\(x\\gt-2\\) är derivatan negativ."
       }
     ]
   },
@@ -86310,8 +86310,8 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>För en funktion \\(f\\) gäller \\(f'(x)=(x+4)^2\\). Vilken sorts punkt har grafen där \\(x=-4\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En kvadrat är aldrig negativ</p><div class=\"facit-matte\">\\[\\begin{array}{c|ccc}x &  & -4 & \\\\ \\hline f'(x) & + & 0 & +\\\\ f(x) & \\nearrow & \\text{terrass} & \\nearrow\\end{array}\\]</div></li><li><p class=\"facit-rubrik\">Inget teckenbyte vid \\(x=-4\\)</p><p>Funktionen växer på båda sidor, så punkten är en terrasspunkt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En terrasspunkt</p></div>",
+    "t": "<p>För en funktion \\(f\\) gäller \\(f'(x)=(x+4)^3\\). Vilken sorts punkt har grafen där \\(x=-4\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En udda exponent behåller tecknet</p><p>\\((x+4)^3\\) är negativ när \\(x\\lt-4\\) och positiv när \\(x\\gt-4\\).</p><div class=\"facit-matte\">\\[\\begin{array}{c|ccc}x & & -4 & \\\\ \\hline f'(x) & - & 0 & +\\\\ f(x) & \\searrow & \\text{min} & \\nearrow\\end{array}\\]</div></li><li><p class=\"facit-rubrik\">Derivatan går från − till +</p><p>Funktionen avtar före \\(x=-4\\) och växer efter, så punkten är en minimipunkt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En minimipunkt</p></div>",
     "familj": "Teckenstudium",
     "geogebra": false,
     "miniräknare": true,
@@ -86334,18 +86334,18 @@ window.BANKMATO1 = [
     "tolerans": null,
     "alternativ": [
       {
-        "txt": "En terrasspunkt",
+        "txt": "En minimipunkt",
         "ratt": true
       },
       {
         "txt": "En maximipunkt",
         "ratt": false,
-        "kommentar": "Derivatan är positiv på båda sidor, så den går inte från + till −."
+        "kommentar": "Derivatan går från − till +, inte från + till −."
       },
       {
-        "txt": "En minimipunkt",
+        "txt": "En terrasspunkt",
         "ratt": false,
-        "kommentar": "Derivatan är positiv på båda sidor, så den går inte från − till +."
+        "kommentar": "Med udda exponent byter derivatan tecken i \\(x=-4\\). I en terrasspunkt gör den inte det."
       }
     ]
   },
@@ -87066,8 +87066,8 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Funktionen \\(f\\) har derivatan \\(f'(x)=(x-3)(x-5)\\). För vilka \\(x\\) är \\(f\\) avtagande?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(f\\) är avtagande där \\(f'(x)\\lt0\\)</p><div class=\"facit-matte\">\\[\\begin{array}{c|ccccc}x &  & 3 &  & 5 & \\\\ \\hline f'(x) & + & 0 & - & 0 & +\\\\ f(x) & \\nearrow & \\text{max} & \\searrow & \\text{min} & \\nearrow\\end{array}\\]</div></li><li><p class=\"facit-rubrik\">Negativ derivata mellan nollställena</p><div class=\"facit-matte\">\\[3\\lt x\\lt5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3\\lt x\\lt 5\\)</p></div>",
+    "t": "<p>Funktionen \\(f\\) har derivatan \\(f'(x)=(x-3)(x-5)\\). För vilka \\(x\\) är \\(f\\) växande?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(f\\) är växande där \\(f'(x)\\gt0\\)</p><div class=\"facit-matte\">\\[\\begin{array}{c|ccccc}x & & 3 & & 5 & \\\\ \\hline f'(x) & + & 0 & - & 0 & +\\\\ f(x) & \\nearrow & \\text{max} & \\searrow & \\text{min} & \\nearrow\\end{array}\\]</div></li><li><p class=\"facit-rubrik\">Positiv derivata utanför nollställena</p><div class=\"facit-matte\">\\[x\\lt3\\quad\\text{eller}\\quad x\\gt5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\lt 3\\) eller \\(x\\gt 5\\)</p></div>",
     "familj": "Teckenstudium",
     "geogebra": false,
     "miniräknare": true,
@@ -87075,7 +87075,7 @@ window.BANKMATO1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Vilket tecken har derivatan där funktionen avtar? Mellan vilka nollställen är det så?</p>",
+    "ledtrad": "<p>Vilket tecken har derivatan där funktionen växer? Hur ser teckentabellen ut kring de två nollställena?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -87090,23 +87090,23 @@ window.BANKMATO1 = [
     "tolerans": null,
     "alternativ": [
       {
-        "txt": "\\(3\\lt x\\lt 5\\)",
+        "txt": "\\(x\\lt 3\\) eller \\(x\\gt 5\\)",
         "ratt": true
       },
       {
-        "txt": "\\(x\\lt 3\\) eller \\(x\\gt 5\\)",
+        "txt": "\\(3\\lt x\\lt 5\\)",
         "ratt": false,
-        "kommentar": "Där är derivatan positiv, så \\(f\\) växer."
+        "kommentar": "Mellan nollställena är derivatan negativ, så \\(f\\) avtar där."
       },
       {
         "txt": "\\(x\\gt 5\\)",
         "ratt": false,
-        "kommentar": "För \\(x\\gt5\\) är derivatan positiv, så \\(f\\) växer där."
+        "kommentar": "Där växer \\(f\\), men även för \\(x\\lt3\\) är derivatan positiv."
       },
       {
         "txt": "\\(x\\lt 3\\)",
         "ratt": false,
-        "kommentar": "För \\(x\\lt3\\) är derivatan positiv, så \\(f\\) växer där."
+        "kommentar": "Där växer \\(f\\), men även för \\(x\\gt5\\) är derivatan positiv."
       }
     ]
   },
@@ -95813,8 +95813,8 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Funktionen \\(f\\) har derivatan \\(f'(x)=(x-5)(x-6)\\). För vilka \\(x\\) är \\(f\\) avtagande?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(f\\) är avtagande där \\(f'(x)\\lt0\\)</p><div class=\"facit-matte\">\\[\\begin{array}{c|ccccc}x &  & 5 &  & 6 & \\\\ \\hline f'(x) & + & 0 & - & 0 & +\\\\ f(x) & \\nearrow & \\text{max} & \\searrow & \\text{min} & \\nearrow\\end{array}\\]</div></li><li><p class=\"facit-rubrik\">Negativ derivata mellan nollställena</p><div class=\"facit-matte\">\\[5\\lt x\\lt6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5\\lt x\\lt 6\\)</p></div>",
+    "t": "<p>Funktionen \\(f\\) har derivatan \\(f'(x)=(5-x)(x-6)\\). För vilka \\(x\\) är \\(f\\) växande?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(f\\) är växande där \\(f'(x)\\gt0\\)</p><div class=\"facit-matte\">\\[\\begin{array}{c|ccccc}x & & 5 & & 6 & \\\\ \\hline f'(x) & - & 0 & + & 0 & -\\\\ f(x) & \\searrow & \\text{min} & \\nearrow & \\text{max} & \\searrow\\end{array}\\]</div></li><li><p class=\"facit-rubrik\">Positiv derivata mellan nollställena</p><p>Pröva till exempel \\(x=5{,}5\\): \\(f'(5{,}5)=(-0{,}5)\\cdot(-0{,}5)=0{,}25\\gt0\\).</p><div class=\"facit-matte\">\\[5\\lt x\\lt6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5\\lt x\\lt 6\\)</p></div>",
     "familj": "Teckenstudium",
     "geogebra": false,
     "miniräknare": true,
@@ -95822,7 +95822,7 @@ window.BANKMATO1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Vilket tecken har derivatan där funktionen avtar? Mellan vilka nollställen är det så?</p>",
+    "ledtrad": "<p>Vilka tecken har \\(5-x\\) och \\(x-6\\) i de tre intervallen? Vad blir då tecknet på produkten?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -95843,17 +95843,17 @@ window.BANKMATO1 = [
       {
         "txt": "\\(x\\lt 5\\) eller \\(x\\gt 6\\)",
         "ratt": false,
-        "kommentar": "Där är derivatan positiv, så \\(f\\) växer."
+        "kommentar": "Där är derivatan negativ, så \\(f\\) avtar. Tänk på tecknet på \\(5-x\\)."
       },
       {
         "txt": "\\(x\\gt 6\\)",
         "ratt": false,
-        "kommentar": "För \\(x\\gt6\\) är derivatan positiv, så \\(f\\) växer där."
+        "kommentar": "För \\(x\\gt6\\) är \\(5-x\\) negativ och \\(x-6\\) positiv, så derivatan är negativ."
       },
       {
         "txt": "\\(x\\lt 5\\)",
         "ratt": false,
-        "kommentar": "För \\(x\\lt5\\) är derivatan positiv, så \\(f\\) växer där."
+        "kommentar": "För \\(x\\lt5\\) är \\(5-x\\) positiv och \\(x-6\\) negativ, så derivatan är negativ."
       }
     ]
   },
@@ -95867,8 +95867,8 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>För en funktion \\(f\\) gäller \\(f'(x)=(x+2)^2\\). Vilken sorts punkt har grafen där \\(x=-2\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En kvadrat är aldrig negativ: \\((x+2)^2\\ge0\\)</p><div class=\"facit-matte\">\\[\\begin{array}{c|ccc}x &  & -2 & \\\\ \\hline f'(x) & + & 0 & +\\\\ f(x) & \\nearrow & \\text{terrass} & \\nearrow\\end{array}\\]</div></li><li><p class=\"facit-rubrik\">Derivatan är 0 men byter inte tecken</p><p>Grafen planar ut i \\(x=-2\\) och fortsätter sedan uppåt: en terrasspunkt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En terrasspunkt</p></div>",
+    "t": "<p>För en funktion \\(f\\) gäller \\(f'(x)=-(x+2)^3\\). Vilken sorts punkt har grafen där \\(x=-2\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tecknet på \\(-(x+2)^3\\)</p><p>\\((x+2)^3\\) är negativ när \\(x\\lt-2\\) och positiv när \\(x\\gt-2\\). Minustecknet framför vänder på tecknen.</p><div class=\"facit-matte\">\\[\\begin{array}{c|ccc}x & & -2 & \\\\ \\hline f'(x) & + & 0 & -\\\\ f(x) & \\nearrow & \\text{max} & \\searrow\\end{array}\\]</div></li><li><p class=\"facit-rubrik\">Derivatan går från + till −</p><p>Funktionen växer före \\(x=-2\\) och avtar efter, så punkten är en maximipunkt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En maximipunkt</p></div>",
     "familj": "Teckenstudium",
     "geogebra": false,
     "miniräknare": true,
@@ -95891,18 +95891,18 @@ window.BANKMATO1 = [
     "tolerans": null,
     "alternativ": [
       {
-        "txt": "En terrasspunkt",
-        "ratt": true
-      },
-      {
         "txt": "En maximipunkt",
-        "ratt": false,
-        "kommentar": "Derivatan är positiv på båda sidor, så den går inte från + till −."
+        "ratt": true
       },
       {
         "txt": "En minimipunkt",
         "ratt": false,
-        "kommentar": "Derivatan är positiv på båda sidor, så den går inte från − till +."
+        "kommentar": "Minustecknet framför parentesen gör att derivatan går från + till −."
+      },
+      {
+        "txt": "En terrasspunkt",
+        "ratt": false,
+        "kommentar": "Med udda exponent byter derivatan tecken i \\(x=-2\\). I en terrasspunkt gör den inte det."
       }
     ]
   },
@@ -95916,8 +95916,8 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Ange värdemängden till \\(f(x)=-(x-6)^2+8\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största värdet 8 vid \\(x=6\\)</p><p>\\(-(x-6)^2\\le0\\), så \\(f(x)\\le8\\).</p></li><li><p class=\"facit-rubrik\">Inget minsta värde</p><p>\\(f\\) kan bli hur negativ som helst.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y\\le 8\\)</p></div>",
+    "t": "<p>Ange värdemängden till \\(f(x)=(x-6)^2+8\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minsta värdet 8 vid \\(x=6\\)</p><p>\\((x-6)^2\\ge0\\), så \\(f(x)\\ge8\\).</p></li><li><p class=\"facit-rubrik\">Inget största värde</p><p>När \\(x\\) går långt från 6 blir \\(f\\) hur stor som helst.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y\\ge 8\\)</p></div>",
     "familj": "Extremvärden och värdemängd",
     "geogebra": false,
     "miniräknare": true,
@@ -95925,7 +95925,7 @@ window.BANKMATO1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Vilket är det största värdet? Finns något minsta värde?</p>",
+    "ledtrad": "<p>Vilket är det minsta värdet? Finns något största värde?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -95940,23 +95940,23 @@ window.BANKMATO1 = [
     "tolerans": null,
     "alternativ": [
       {
-        "txt": "\\(y\\le 8\\)",
+        "txt": "\\(y\\ge 8\\)",
         "ratt": true
       },
       {
-        "txt": "\\(y\\ge 8\\)",
+        "txt": "\\(y\\le 8\\)",
         "ratt": false,
-        "kommentar": "Parabeln vänder nedåt, så 8 är det största värdet, inte det minsta."
+        "kommentar": "Parabeln vänder uppåt, så 8 är det minsta värdet, inte det största."
       },
       {
-        "txt": "\\(y\\le 6\\)",
+        "txt": "\\(y\\ge 6\\)",
         "ratt": false,
-        "kommentar": "6 är \\(x\\)-värdet för toppen, inte funktionsvärdet."
+        "kommentar": "6 är \\(x\\)-värdet för den lägsta punkten, inte funktionsvärdet."
       },
       {
         "txt": "Alla reella tal",
         "ratt": false,
-        "kommentar": "\\(f\\) kan aldrig bli större än 8."
+        "kommentar": "\\(f\\) kan aldrig bli mindre än 8."
       }
     ]
   },
@@ -96538,13 +96538,13 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Grafen till \\(f(x)=4-x\\) ligger ovanför \\(x\\)-axeln för \\(0\\le x\\le4\\). Bestäm arean mellan grafen och \\(x\\)-axeln.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grafen ligger ovanför \\(x\\)-axeln</p><div class=\"facit-matte\">\\[A=\\int_0^4(4-x)\\,dx\\]</div></li><li><p class=\"facit-rubrik\">Primitiv funktion och gränserna</p><div class=\"facit-matte\">\\[\\left[4x-\\frac{x^2}{2}\\right]_0^4=16-8=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 areaenheter</p></div>",
+    "t": "<p>Grafen till \\(f(x)=6-x\\) ligger ovanför \\(x\\)-axeln för \\(0\\le x\\lt6\\). Bestäm arean mellan grafen, \\(x\\)-axeln och \\(y\\)-axeln.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grafen ligger ovanför \\(x\\)-axeln</p><div class=\"facit-matte\">\\[A=\\int_0^6(6-x)\\,dx\\]</div></li><li><p class=\"facit-rubrik\">Primitiv funktion och gränserna</p><div class=\"facit-matte\">\\[\\left[6x-\\frac{x^2}{2}\\right]_0^6=36-18=18\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 18 areaenheter</p></div>",
     "familj": "Integral som area under en graf",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "numeriskt",
-    "rättSvar": 8,
+    "rättSvar": 18,
     "tolerans": null,
     "självrättning": true,
     "formaga": [
@@ -109723,9 +109723,9 @@ window.BANKMATO1 = [
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>I en triangel är \\(A=30^\\circ\\), sidan mitt emot \\(A\\) är 5 cm och sidan mitt emot \\(B\\) är 8 cm. Hur många olika trianglar kan uppfylla dessa villkor?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sinussatsen: \\(\\dfrac{\\sin A}{a}=\\dfrac{\\sin B}{b}\\)</p><div class=\"facit-matte\">\\[\\frac{\\sin B}{8}=\\frac{\\sin30^\\circ}{5}\\quad\\Rightarrow\\quad\\sin B=\\frac{8\\cdot0{,}5}{5}=0{,}8\\]</div></li><li><p class=\"facit-rubrik\">Två vinklar har detta sinusvärde</p><div class=\"facit-matte\">\\[B\\approx53{,}1^\\circ\\quad\\text{eller}\\quad B\\approx126{,}9^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Pröva vinkelsumman med den trubbiga vinkeln</p><div class=\"facit-matte\">\\[30^\\circ+126{,}9^\\circ=156{,}9^\\circ\\lt180^\\circ\\]</div><p>Även den trubbiga vinkeln ger en positiv tredje vinkel, så båda trianglarna finns.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2\\) trianglar</p></div>",
-    "ledtrad": "<p>Bestäm \\(\\sin B\\) med sinussatsen. Får både en spetsig och en trubbig vinkel plats tillsammans med \\(30^\\circ\\)?</p>",
+    "t": "<p>I en triangel är \\(A=35^\\circ\\), sidan mitt emot \\(A\\) är 6 cm och sidan mitt emot \\(B\\) är 9 cm. Hur många olika trianglar kan uppfylla dessa villkor?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sinussatsen: \\(\\dfrac{\\sin A}{a}=\\dfrac{\\sin B}{b}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\frac{\\sin B}{9}=\\frac{\\sin35^\\circ}{6}\\\\&\\sin B=\\frac{9\\sin35^\\circ}{6}\\approx0{,}860\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Två vinklar har detta sinusvärde</p><div class=\"facit-matte\">\\[B\\approx59{,}4^\\circ\\quad\\text{eller}\\quad B\\approx120{,}6^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Pröva vinkelsumman med den trubbiga vinkeln</p><div class=\"facit-matte\">\\[35^\\circ+120{,}6^\\circ=155{,}6^\\circ\\lt180^\\circ\\]</div><p>Även den trubbiga vinkeln ger en positiv tredje vinkel, så båda trianglarna finns.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2\\) trianglar</p></div>",
+    "ledtrad": "<p>Bestäm \\(\\sin B\\) med sinussatsen. Får både en spetsig och en trubbig vinkel plats tillsammans med \\(35^\\circ\\)?</p>",
     "rättSvar": 2,
     "svarFormat": "numeriskt",
     "svarstyp": "numeriskt",
@@ -141185,8 +141185,8 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Funktionen \\(f(x)=x^3-12x+1\\) har två extrempunkter.</p><p>Bestäm funktionens lokala maximivärde.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Extrempunkter där \\(f^{\\prime}(x)=0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&3x^2-12=0\\\\&x^2=4\\\\&x=\\pm2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Andraderivatan \\(f^{\\prime\\prime}(x)=6x\\) avgör karaktären</p><div class=\"facit-matte\">\\[\\begin{aligned}&f^{\\prime\\prime}(-2)=-12\\lt 0\\quad\\text{maximipunkt}\\\\&f^{\\prime\\prime}(2)=12\\gt 0\\quad\\text{minimipunkt}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Maximivärdet är \\(f(-2)\\)</p><div class=\"facit-matte\">\\[f(-2)=-8+24+1=17\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Maximivärdet är \\(17\\).</p></div>",
+    "t": "<p>Funktionen \\(f(x)=x^3-27x+1\\) har två extrempunkter.</p><p>Bestäm funktionens lokala maximivärde.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Extrempunkter där \\(f^{\\prime}(x)=0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&3x^2-27=0\\\\&x^2=9\\\\&x=\\pm3\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Andraderivatan \\(f^{\\prime\\prime}(x)=6x\\) avgör karaktären</p><div class=\"facit-matte\">\\[\\begin{aligned}&f^{\\prime\\prime}(-3)=-18\\lt 0\\quad\\text{maximipunkt}\\\\&f^{\\prime\\prime}(3)=18\\gt 0\\quad\\text{minimipunkt}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Maximivärdet är \\(f(-3)\\)</p><div class=\"facit-matte\">\\[f(-3)=-27+81+1=55\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Maximivärdet är \\(55\\).</p></div>",
     "familj": "Andraderivatan och funktionens graf",
     "formaga": [
       "procedur"
@@ -141194,7 +141194,7 @@ window.BANKMATO1 = [
     "miniräknare": false,
     "geogebra": false,
     "svarstyp": "numeriskt",
-    "rättSvar": 17,
+    "rättSvar": 55,
     "tolerans": 1e-09,
     "svarFormat": "numeriskt",
     "självrättning": true,
@@ -147006,9 +147006,9 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Ett företags vinst är \\(V(x)=-2x^2+40x-50\\) tusen kronor när företaget säljer \\(x\\) hundra produkter.</p><p>Hur stor är vinsten när företaget säljer 500 produkter?</p>",
+    "t": "<p>Ett företags vinst är \\(V(x)=-3x^2+48x-60\\) tusen kronor när företaget säljer \\(x\\) hundra produkter.</p><p>Hur stor är vinsten när företaget säljer 500 produkter?</p>",
     "kgInstruktion": "Svara i tusen kronor.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">500 produkter betyder \\(x=5\\)</p><p>\\(x\\) räknas i hundratal.</p></li><li><p class=\"facit-rubrik\">Sätt in: \\(V(5)=-2\\cdot5^2+40\\cdot5-50\\)</p><div class=\"facit-matte\">\\[V(5)=-50+200-50=100\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vinsten är 100 000 kr.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">500 produkter betyder \\(x=5\\)</p><p>\\(x\\) räknas i hundratal.</p></li><li><p class=\"facit-rubrik\">Sätt in: \\(V(5)=-3\\cdot5^2+48\\cdot5-60\\)</p><div class=\"facit-matte\">\\[V(5)=-75+240-60=105\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vinsten är 105 000 kr.</p></div>",
     "familj": "Polynom i figurer och begrepp",
     "formaga": [
       "procedur"
@@ -147016,7 +147016,7 @@ window.BANKMATO1 = [
     "miniräknare": false,
     "geogebra": false,
     "svarstyp": "numeriskt",
-    "rättSvar": 100,
+    "rättSvar": 105,
     "tolerans": 1e-09,
     "svarFormat": "numeriskt",
     "svarEnhet": "tkr",
@@ -158503,8 +158503,8 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Punkterna \\((-1,\\,4)\\) och \\((3,\\,-4)\\) ligger på grafen till en funktion \\(f\\).</p><p>Bestäm lutningen för sekanten genom punkterna.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sekantens lutning: \\(k=\\dfrac{\\Delta y}{\\Delta x}\\)</p><div class=\"facit-matte\">\\[k=\\frac{-4-4}{3-(-1)}=\\frac{-8}{4}=-2\\]</div></li><li><p class=\"facit-rubrik\">Tolkning</p><p>I genomsnitt minskar \\(f\\) med 2 per steg i \\(x\\) mellan punkterna.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-2\\)</p></div>",
+    "t": "<p>Punkterna \\((-2,\\,5)\\) och \\((2,\\,-7)\\) ligger på grafen till en funktion \\(f\\).</p><p>Bestäm lutningen för sekanten genom punkterna.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sekantens lutning: \\(k=\\dfrac{\\Delta y}{\\Delta x}\\)</p><div class=\"facit-matte\">\\[k=\\frac{-7-5}{2-(-2)}=\\frac{-12}{4}=-3\\]</div></li><li><p class=\"facit-rubrik\">Tolkning</p><p>I genomsnitt minskar \\(f\\) med 3 per steg i \\(x\\) mellan punkterna.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-3\\)</p></div>",
     "familj": "Förändringskvot och sekantens lutning",
     "formaga": [
       "procedur"
@@ -158512,14 +158512,14 @@ window.BANKMATO1 = [
     "miniräknare": false,
     "geogebra": false,
     "svarstyp": "numeriskt",
-    "rättSvar": -2,
+    "rättSvar": -3,
     "tolerans": 1e-09,
     "svarFormat": "numeriskt",
     "självrättning": true,
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
-    "ledtrad": "<p>Hur mycket ändras \\(y\\) när \\(x\\) går från \\(-1\\) till 3? Hur stor är ändringen i \\(x\\)?</p>",
+    "ledtrad": "<p>Hur mycket ändras \\(y\\) när \\(x\\) går från \\(-2\\) till 2? Hur stor är ändringen i \\(x\\)?</p>",
     "tillagd": "ma3 andringskvoter 2026-12-08"
   },
   {
@@ -161047,9 +161047,9 @@ window.BANKMATO1 = [
     ],
     "niva": "C",
     "poang": "1/1/0",
-    "t": "<p>En triangel har sidorna 5,0 cm, 7,0 cm och 8,0 cm.</p><p>Bestäm triangelns area.</p>",
+    "t": "<p>En triangel har sidorna 3,0 cm, 7,0 cm och 8,0 cm.</p><p>Bestäm triangelns area.</p>",
     "kgInstruktion": "Svara med en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cosinussatsen: \\(c^2=a^2+b^2-2ab\\cos C\\) med vinkeln \\(C\\) mitt emot sidan 7,0 cm</p><div class=\"facit-matte\">\\[7^2=5^2+8^2-2\\cdot5\\cdot8\\cos C\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(\\cos C\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&49=89-80\\cos C\\\\&\\cos C=0{,}5\\quad\\Rightarrow\\quad C=60^\\circ\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Areasatsen: \\(T=\\dfrac{ab\\sin C}{2}\\) med sidorna 5,0 och 8,0 cm kring \\(C\\)</p><div class=\"facit-matte\">\\[T=\\frac{5\\cdot8\\cdot\\sin60^\\circ}{2}=10\\sqrt3\\approx17{,}32\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean är 17,3 cm².</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cosinussatsen: \\(c^2=a^2+b^2-2ab\\cos C\\) med vinkeln \\(C\\) mitt emot sidan 7,0 cm</p><div class=\"facit-matte\">\\[7^2=3^2+8^2-2\\cdot3\\cdot8\\cos C\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(\\cos C\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&49=73-48\\cos C\\\\&\\cos C=0{,}5\\quad\\Rightarrow\\quad C=60^\\circ\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Areasatsen: \\(T=\\dfrac{ab\\sin C}{2}\\) med sidorna 3,0 och 8,0 cm kring \\(C\\)</p><div class=\"facit-matte\">\\[T=\\frac{3\\cdot8\\cdot\\sin60^\\circ}{2}=6\\sqrt3\\approx10{,}39\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean är 10,4 cm².</p></div>",
     "familj": "Areasatsen i sammansatta figurer och omvända problem",
     "formaga": [
       "problemlösning",
@@ -161058,7 +161058,7 @@ window.BANKMATO1 = [
     "miniräknare": true,
     "geogebra": false,
     "svarstyp": "numeriskt",
-    "rättSvar": 17.3,
+    "rättSvar": 10.4,
     "tolerans": 0.05,
     "svarFormat": "numeriskt",
     "svarEnhet": "cm²",
@@ -162473,8 +162473,8 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Beräkna \\(p(3)\\) då \\(p(x)=x^2-4x+1\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=3\\) i varje term</p><div class=\"facit-matte\">\\[p(3)=3^2-4\\cdot3+1\\]</div></li><li><p class=\"facit-rubrik\">Beräkna potensen först, sedan produkten</p><div class=\"facit-matte\">\\[p(3)=9-12+1=-2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p(3)=-2\\)</p></div>",
+    "t": "<p>Beräkna \\(p(4)\\) då \\(p(x)=x^2-5x+3\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=4\\) i varje term</p><div class=\"facit-matte\">\\[p(4)=4^2-5\\cdot4+3\\]</div></li><li><p class=\"facit-rubrik\">Beräkna potensen först, sedan produkten</p><div class=\"facit-matte\">\\[p(4)=16-20+3=-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p(4)=-1\\)</p></div>",
     "familj": "Polynombegrepp, grad och värden",
     "formaga": [
       "procedur"
@@ -162482,14 +162482,14 @@ window.BANKMATO1 = [
     "miniräknare": false,
     "geogebra": false,
     "svarstyp": "numeriskt",
-    "rättSvar": -2,
+    "rättSvar": -1,
     "tolerans": 1e-09,
     "svarFormat": "numeriskt",
     "självrättning": true,
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
-    "ledtrad": "<p>Vad är \\(3^2\\)? Vad blir \\(-4\\cdot3\\)?</p>",
+    "ledtrad": "<p>Vad är \\(4^2\\)? Vad blir \\(-5\\cdot4\\)?</p>",
     "tillagd": "ma3 polynom 2026-12-08"
   },
   {
@@ -164569,8 +164569,8 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Grafen till \\(f(x)=x^2-6x\\) har en tangent som är parallell med \\(x\\)-axeln.</p><p>Bestäm \\(x\\)-koordinaten för punkten där tangenten nuddar grafen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En tangent parallell med \\(x\\)-axeln har lutningen 0: \\(f^{\\prime}(x)=0\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=2x-6\\]</div></li><li><p class=\"facit-rubrik\">Lös \\(2x-6=0\\)</p><div class=\"facit-matte\">\\[x=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3\\)</p></div>",
+    "t": "<p>Grafen till \\(f(x)=x^2-10x\\) har en tangent som är parallell med \\(x\\)-axeln.</p><p>Bestäm \\(x\\)-koordinaten för punkten där tangenten nuddar grafen.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En tangent parallell med \\(x\\)-axeln har lutningen 0: \\(f^{\\prime}(x)=0\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=2x-10\\]</div></li><li><p class=\"facit-rubrik\">Lös \\(2x-10=0\\)</p><div class=\"facit-matte\">\\[x=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=5\\)</p></div>",
     "familj": "Tangenter och bevis",
     "formaga": [
       "procedur"
@@ -164578,7 +164578,7 @@ window.BANKMATO1 = [
     "miniräknare": false,
     "geogebra": false,
     "svarstyp": "numeriskt",
-    "rättSvar": 3,
+    "rättSvar": 5,
     "tolerans": 1e-09,
     "svarFormat": "numeriskt",
     "självrättning": true,
@@ -165472,8 +165472,8 @@ window.BANKMATO1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>En rektangel har två hörn på \\(x\\)-axeln och två hörn på parabeln \\(y=12-x^2\\). Rektangeln ligger symmetriskt kring \\(y\\)-axeln.</p><span class=\"fig\"><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 300\" width=\"360\" height=\"300\" role=\"img\" aria-label=\"Parabeln y = 12 minus x i kvadrat och en rektangel under den med två hörn på x-axeln och två hörn på parabeln\" style=\"max-width:100%;height:auto\"><title>Parabeln y = 12 minus x i kvadrat och en rektangel under den med två hörn på x-axeln och två hörn på parabeln</title><rect width=\"360\" height=\"300\" fill=\"#fff\"/><line x1=\"46.0\" y1=\"242.7\" x2=\"343.0\" y2=\"242.7\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"352.0,242.7 343.0,246.8 343.0,238.7\" fill=\"#203746\"/><line x1=\"194.0\" y1=\"260.0\" x2=\"194.0\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"194.0,8.0 198.1,17.0 189.9,17.0\" fill=\"#203746\"/><text x=\"350.0\" y=\"233.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"203.0\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><line x1=\"138.5\" y1=\"242.7\" x2=\"138.5\" y2=\"74.2\" stroke=\"#b25c17\" stroke-width=\"2.2\"/><line x1=\"249.5\" y1=\"242.7\" x2=\"249.5\" y2=\"74.2\" stroke=\"#b25c17\" stroke-width=\"2.2\"/><line x1=\"138.5\" y1=\"74.2\" x2=\"249.5\" y2=\"74.2\" stroke=\"#b25c17\" stroke-width=\"2.2\"/><polyline points=\"60.8,259.3 62.0,255.2 63.3,251.1 64.5,247.0 65.7,243.0 67.0,239.0 68.2,235.1 69.4,231.2 70.7,227.3 71.9,223.5 73.1,219.7 74.4,216.0 75.6,212.3 76.8,208.6 78.1,205.0 79.3,201.4 80.5,197.8 81.8,194.3 83.0,190.9 84.2,187.4 85.5,184.0 86.7,180.7 87.9,177.3 89.2,174.1 90.4,170.8 91.6,167.6 92.9,164.4 94.1,161.3 95.3,158.2 96.6,155.2 97.8,152.1 99.0,149.2 100.3,146.2 101.5,143.3 102.7,140.5 104.0,137.6 105.2,134.9 106.4,132.1 107.7,129.4 108.9,126.7 110.1,124.1 111.4,121.5 112.6,118.9 113.8,116.4 115.1,114.0 116.3,111.5 117.5,109.1 118.8,106.8 120.0,104.4 121.2,102.1 122.5,99.9 123.7,97.7 124.9,95.5 126.2,93.4 127.4,91.3 128.6,89.2 129.9,87.2 131.1,85.2 132.3,83.3 133.6,81.4 134.8,79.5 136.0,77.7 137.3,75.9 138.5,74.2 139.7,72.5 141.0,70.8 142.2,69.2 143.4,67.6 144.7,66.0 145.9,64.5 147.1,63.0 148.4,61.6 149.6,60.2 150.8,58.8 152.1,57.5 153.3,56.2 154.5,55.0 155.8,53.7 157.0,52.6 158.2,51.4 159.5,50.3 160.7,49.3 161.9,48.3 163.2,47.3 164.4,46.3 165.6,45.4 166.9,44.6 168.1,43.8 169.3,43.0 170.6,42.2 171.8,41.5 173.0,40.8 174.3,40.2 175.5,39.6 176.7,39.1 178.0,38.5 179.2,38.1 180.4,37.6 181.7,37.2 182.9,36.8 184.1,36.5 185.4,36.2 186.6,36.0 187.8,35.8 189.1,35.6 190.3,35.5 191.5,35.4 192.8,35.3 194.0,35.3 195.2,35.3 196.5,35.4 197.7,35.5 198.9,35.6 200.2,35.8 201.4,36.0 202.6,36.2 203.9,36.5 205.1,36.8 206.3,37.2 207.6,37.6 208.8,38.1 210.0,38.5 211.3,39.1 212.5,39.6 213.7,40.2 215.0,40.8 216.2,41.5 217.4,42.2 218.7,43.0 219.9,43.8 221.1,44.6 222.4,45.4 223.6,46.3 224.8,47.3 226.1,48.3 227.3,49.3 228.5,50.3 229.8,51.4 231.0,52.6 232.2,53.7 233.5,55.0 234.7,56.2 235.9,57.5 237.2,58.8 238.4,60.2 239.6,61.6 240.9,63.0 242.1,64.5 243.3,66.0 244.6,67.6 245.8,69.2 247.0,70.8 248.3,72.5 249.5,74.2 250.7,75.9 252.0,77.7 253.2,79.5 254.4,81.4 255.7,83.3 256.9,85.2 258.1,87.2 259.4,89.2 260.6,91.3 261.8,93.4 263.1,95.5 264.3,97.7 265.5,99.9 266.8,102.1 268.0,104.4 269.2,106.8 270.5,109.1 271.7,111.5 272.9,114.0 274.2,116.4 275.4,118.9 276.6,121.5 277.9,124.1 279.1,126.7 280.3,129.4 281.6,132.1 282.8,134.9 284.0,137.6 285.3,140.5 286.5,143.3 287.7,146.2 289.0,149.2 290.2,152.1 291.4,155.2 292.7,158.2 293.9,161.3 295.1,164.4 296.4,167.6 297.6,170.8 298.8,174.1 300.1,177.3 301.3,180.7 302.5,184.0 303.8,187.4 305.0,190.9 306.2,194.3 307.5,197.8 308.7,201.4 309.9,205.0 311.2,208.6 312.4,212.3 313.6,216.0 314.9,219.7 316.1,223.5 317.3,227.3 318.6,231.2 319.8,235.1 321.0,239.0 322.3,243.0 323.5,247.0 324.7,251.1 326.0,255.2 327.2,259.3\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"249.5\" cy=\"74.2\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"259.5\" y=\"70.2\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">(x, 12 − x²)</text></svg></span></span><p>Hur stor area kan rektangeln få som störst?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rektangeln har bredden \\(2x\\) och höjden \\(12-x^2\\)</p><div class=\"facit-matte\">\\[A(x)=2x(12-x^2)=24x-2x^3,\\qquad x\\gt0\\]</div></li><li><p class=\"facit-rubrik\">Störst area där \\(A^{\\prime}(x)=0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&A^{\\prime}(x)&=24-6x^2\\\\&x^2&=4\\\\&x&=2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera att det är ett maximum</p><p>\\(A^{\\prime}(x)\\gt0\\) för \\(0\\lt x\\lt2\\) och \\(A^{\\prime}(x)\\lt0\\) för \\(x\\gt2\\).</p></li><li><p class=\"facit-rubrik\">Beräkna arean</p><div class=\"facit-matte\">\\[A(2)=4\\cdot(12-4)=32\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean är 32 areaenheter.</p></div>",
+    "t": "<p>En rektangel har två hörn på \\(x\\)-axeln och två hörn på parabeln \\(y=27-x^2\\). Rektangeln ligger symmetriskt kring \\(y\\)-axeln.</p><span class=\"fig\"><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 300\" width=\"360\" height=\"300\" role=\"img\" aria-label=\"Parabeln y = 27 minus x i kvadrat och en rektangel under den med två hörn på x-axeln och två hörn på parabeln\" style=\"max-width:100%;height:auto\"><title>Parabeln y = 27 minus x i kvadrat och en rektangel under den med två hörn på x-axeln och två hörn på parabeln</title><rect width=\"360\" height=\"300\" fill=\"#fff\"/><line x1=\"46.0\" y1=\"242.7\" x2=\"343.0\" y2=\"242.7\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"352.0,242.7 343.0,246.8 343.0,238.7\" fill=\"#203746\"/><line x1=\"194.0\" y1=\"260.0\" x2=\"194.0\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"194.0,8.0 198.1,17.0 189.9,17.0\" fill=\"#203746\"/><text x=\"350.0\" y=\"233.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"203.0\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><line x1=\"138.5\" y1=\"242.7\" x2=\"138.5\" y2=\"74.2\" stroke=\"#b25c17\" stroke-width=\"2.2\"/><line x1=\"249.5\" y1=\"242.7\" x2=\"249.5\" y2=\"74.2\" stroke=\"#b25c17\" stroke-width=\"2.2\"/><line x1=\"138.5\" y1=\"74.2\" x2=\"249.5\" y2=\"74.2\" stroke=\"#b25c17\" stroke-width=\"2.2\"/><polyline points=\"60.8,259.3 62.0,255.2 63.3,251.1 64.5,247.0 65.7,243.0 67.0,239.0 68.2,235.1 69.4,231.2 70.7,227.3 71.9,223.5 73.1,219.7 74.4,216.0 75.6,212.3 76.8,208.6 78.1,205.0 79.3,201.4 80.5,197.8 81.8,194.3 83.0,190.9 84.2,187.4 85.5,184.0 86.7,180.7 87.9,177.3 89.2,174.1 90.4,170.8 91.6,167.6 92.9,164.4 94.1,161.3 95.3,158.2 96.6,155.2 97.8,152.1 99.0,149.2 100.3,146.2 101.5,143.3 102.7,140.5 104.0,137.6 105.2,134.9 106.4,132.1 107.7,129.4 108.9,126.7 110.1,124.1 111.4,121.5 112.6,118.9 113.8,116.4 115.1,114.0 116.3,111.5 117.5,109.1 118.8,106.8 120.0,104.4 121.2,102.1 122.5,99.9 123.7,97.7 124.9,95.5 126.2,93.4 127.4,91.3 128.6,89.2 129.9,87.2 131.1,85.2 132.3,83.3 133.6,81.4 134.8,79.5 136.0,77.7 137.3,75.9 138.5,74.2 139.7,72.5 141.0,70.8 142.2,69.2 143.4,67.6 144.7,66.0 145.9,64.5 147.1,63.0 148.4,61.6 149.6,60.2 150.8,58.8 152.1,57.5 153.3,56.2 154.5,55.0 155.8,53.7 157.0,52.6 158.2,51.4 159.5,50.3 160.7,49.3 161.9,48.3 163.2,47.3 164.4,46.3 165.6,45.4 166.9,44.6 168.1,43.8 169.3,43.0 170.6,42.2 171.8,41.5 173.0,40.8 174.3,40.2 175.5,39.6 176.7,39.1 178.0,38.5 179.2,38.1 180.4,37.6 181.7,37.2 182.9,36.8 184.1,36.5 185.4,36.2 186.6,36.0 187.8,35.8 189.1,35.6 190.3,35.5 191.5,35.4 192.8,35.3 194.0,35.3 195.2,35.3 196.5,35.4 197.7,35.5 198.9,35.6 200.2,35.8 201.4,36.0 202.6,36.2 203.9,36.5 205.1,36.8 206.3,37.2 207.6,37.6 208.8,38.1 210.0,38.5 211.3,39.1 212.5,39.6 213.7,40.2 215.0,40.8 216.2,41.5 217.4,42.2 218.7,43.0 219.9,43.8 221.1,44.6 222.4,45.4 223.6,46.3 224.8,47.3 226.1,48.3 227.3,49.3 228.5,50.3 229.8,51.4 231.0,52.6 232.2,53.7 233.5,55.0 234.7,56.2 235.9,57.5 237.2,58.8 238.4,60.2 239.6,61.6 240.9,63.0 242.1,64.5 243.3,66.0 244.6,67.6 245.8,69.2 247.0,70.8 248.3,72.5 249.5,74.2 250.7,75.9 252.0,77.7 253.2,79.5 254.4,81.4 255.7,83.3 256.9,85.2 258.1,87.2 259.4,89.2 260.6,91.3 261.8,93.4 263.1,95.5 264.3,97.7 265.5,99.9 266.8,102.1 268.0,104.4 269.2,106.8 270.5,109.1 271.7,111.5 272.9,114.0 274.2,116.4 275.4,118.9 276.6,121.5 277.9,124.1 279.1,126.7 280.3,129.4 281.6,132.1 282.8,134.9 284.0,137.6 285.3,140.5 286.5,143.3 287.7,146.2 289.0,149.2 290.2,152.1 291.4,155.2 292.7,158.2 293.9,161.3 295.1,164.4 296.4,167.6 297.6,170.8 298.8,174.1 300.1,177.3 301.3,180.7 302.5,184.0 303.8,187.4 305.0,190.9 306.2,194.3 307.5,197.8 308.7,201.4 309.9,205.0 311.2,208.6 312.4,212.3 313.6,216.0 314.9,219.7 316.1,223.5 317.3,227.3 318.6,231.2 319.8,235.1 321.0,239.0 322.3,243.0 323.5,247.0 324.7,251.1 326.0,255.2 327.2,259.3\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"249.5\" cy=\"74.2\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"259.5\" y=\"70.2\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">(x, 27 − x²)</text></svg></span></span><p>Hur stor area kan rektangeln få som störst?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rektangeln har bredden \\(2x\\) och höjden \\(27-x^2\\)</p><div class=\"facit-matte\">\\[A(x)=2x(27-x^2)=54x-2x^3\\]</div><p>Här är \\(x\\gt0\\).</p></li><li><p class=\"facit-rubrik\">Störst area där \\(A^{\\prime}(x)=0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&A^{\\prime}(x)=54-6x^2=0\\\\&x^2=9\\\\&x=3\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera att det är ett maximum</p><p>\\(A^{\\prime}(x)\\gt0\\) för \\(0\\lt x\\lt3\\) och \\(A^{\\prime}(x)\\lt0\\) för \\(x\\gt3\\).</p></li><li><p class=\"facit-rubrik\">Beräkna arean</p><div class=\"facit-matte\">\\[A(3)=6\\cdot(27-9)=108\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean är 108 areaenheter.</p></div>",
     "familj": "Tolka derivata i modeller",
     "formaga": [
       "problemlösning"
@@ -165481,7 +165481,7 @@ window.BANKMATO1 = [
     "miniräknare": false,
     "geogebra": false,
     "svarstyp": "numeriskt",
-    "rättSvar": 32,
+    "rättSvar": 108,
     "tolerans": 1e-09,
     "svarFormat": "numeriskt",
     "självrättning": true,
@@ -170410,8 +170410,8 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>En rektangulär hage ska byggas mot en husvägg. Mot väggen behövs inget staket, och det finns 40 m staket till de tre andra sidorna.</p><p>Om sidorna vinkelräta mot väggen är \\(x\\) m blir arean \\(A(x)=x(40-2x)\\) m².</p><p>Hur stor kan arean högst bli?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Deriveringsregeln: \\(D(x^n)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[A(x)=40x-2x^2\\quad\\Rightarrow\\quad A^{\\prime}(x)=40-4x\\]</div></li><li><p class=\"facit-rubrik\">Största eller minsta värde där \\(f^{\\prime}(x)=0\\)</p><div class=\"facit-matte\">\\[40-4x=0\\quad\\Rightarrow\\quad x=10\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=10\\)</p><div class=\"facit-matte\">\\[A(10)=10\\cdot20=200\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean kan högst bli 200 m².</p></div>",
+    "t": "<p>En rektangulär hage ska byggas mot en husvägg. Mot väggen behövs inget staket, och det finns 48 m staket till de tre andra sidorna.</p><p>Om sidorna vinkelräta mot väggen är \\(x\\) m blir arean \\(A(x)=x(48-2x)\\) m².</p><p>Hur stor kan arean högst bli?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Deriveringsregeln: \\(D(x^n)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[A(x)=48x-2x^2\\quad\\Rightarrow\\quad A^{\\prime}(x)=48-4x\\]</div></li><li><p class=\"facit-rubrik\">Största eller minsta värde där \\(A^{\\prime}(x)=0\\)</p><div class=\"facit-matte\">\\[48-4x=0\\quad\\Rightarrow\\quad x=12\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=12\\)</p><div class=\"facit-matte\">\\[A(12)=12\\cdot24=288\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean kan högst bli 288 m².</p></div>",
     "familj": "Optimering i givna modeller",
     "formaga": [
       "procedur"
@@ -170419,7 +170419,7 @@ window.BANKMATO1 = [
     "miniräknare": false,
     "geogebra": false,
     "svarstyp": "numeriskt",
-    "rättSvar": 200,
+    "rättSvar": 288,
     "tolerans": 0,
     "svarFormat": "numeriskt",
     "svarEnhet": "m²",
@@ -170850,8 +170850,8 @@ window.BANKMATO1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>En rektangel har två hörn på \\(x\\)-axeln och två hörn på parabeln \\(y=12-x^2\\). Rektangeln är symmetrisk kring \\(y\\)-axeln.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 300\" width=\"340\" height=\"300\" role=\"img\" aria-label=\"Parabeln y = 12 − x² med en rektangel under. Rektangeln har två hörn på x-axeln och två på parabeln\" style=\"max-width:100%;height:auto\"><title>Parabeln y = 12 − x² med en rektangel under. Rektangeln har två hörn på x-axeln och två på parabeln</title><rect width=\"340\" height=\"300\" fill=\"#fff\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"46.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"80.5\" y1=\"260.0\" x2=\"80.5\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"115.0\" y1=\"260.0\" x2=\"115.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"149.5\" y1=\"260.0\" x2=\"149.5\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"184.0\" y1=\"260.0\" x2=\"184.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"218.5\" y1=\"260.0\" x2=\"218.5\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"253.0\" y1=\"260.0\" x2=\"253.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"287.5\" y1=\"260.0\" x2=\"287.5\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"322.0\" y1=\"260.0\" x2=\"322.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"211.6\" x2=\"322.0\" y2=\"211.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"179.3\" x2=\"322.0\" y2=\"179.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"147.1\" x2=\"322.0\" y2=\"147.1\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"114.8\" x2=\"322.0\" y2=\"114.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"82.5\" x2=\"322.0\" y2=\"82.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"243.9\" x2=\"323.0\" y2=\"243.9\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"332.0,243.9 323.0,247.9 323.0,239.8\" fill=\"#203746\"/><line x1=\"184.0\" y1=\"260.0\" x2=\"184.0\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"184.0,8.0 188.1,17.0 179.9,17.0\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"239.9\" x2=\"46.0\" y2=\"247.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"46.0\" y=\"261.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−4</text><line x1=\"80.5\" y1=\"239.9\" x2=\"80.5\" y2=\"247.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"80.5\" y=\"261.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−3</text><line x1=\"115.0\" y1=\"239.9\" x2=\"115.0\" y2=\"247.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"115.0\" y=\"261.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><line x1=\"149.5\" y1=\"239.9\" x2=\"149.5\" y2=\"247.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"149.5\" y=\"261.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><line x1=\"184.0\" y1=\"239.9\" x2=\"184.0\" y2=\"247.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"218.5\" y1=\"239.9\" x2=\"218.5\" y2=\"247.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"218.5\" y=\"261.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"253.0\" y1=\"239.9\" x2=\"253.0\" y2=\"247.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"253.0\" y=\"261.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"287.5\" y1=\"239.9\" x2=\"287.5\" y2=\"247.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"287.5\" y=\"261.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><line x1=\"322.0\" y1=\"239.9\" x2=\"322.0\" y2=\"247.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"322.0\" y=\"261.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><line x1=\"180.0\" y1=\"211.6\" x2=\"188.0\" y2=\"211.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"176.0\" y=\"216.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"180.0\" y1=\"179.3\" x2=\"188.0\" y2=\"179.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"176.0\" y=\"183.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><line x1=\"180.0\" y1=\"147.1\" x2=\"188.0\" y2=\"147.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"176.0\" y=\"151.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><line x1=\"180.0\" y1=\"114.8\" x2=\"188.0\" y2=\"114.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"176.0\" y=\"119.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">8</text><line x1=\"180.0\" y1=\"82.5\" x2=\"188.0\" y2=\"82.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"176.0\" y=\"87.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">10</text><text x=\"330.0\" y=\"234.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"193.0\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><polygon points=\"115.0,243.9 253.0,243.9 253.0,114.8 115.0,114.8\" fill=\"#b25c17\" fill-opacity=\"0.25\" stroke=\"#b25c17\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polyline points=\"60.6,256.7 61.7,253.1 62.7,249.6 63.8,246.1 64.9,242.7 65.9,239.2 67.0,235.9 68.1,232.5 69.1,229.2 70.2,225.9 71.2,222.6 72.3,219.4 73.4,216.2 74.4,213.0 75.5,209.8 76.6,206.7 77.6,203.6 78.7,200.6 79.8,197.6 80.8,194.6 81.9,191.6 82.9,188.7 84.0,185.8 85.1,182.9 86.1,180.1 87.2,177.3 88.3,174.5 89.3,171.8 90.4,169.0 91.5,166.4 92.5,163.7 93.6,161.1 94.6,158.5 95.7,155.9 96.8,153.4 97.8,150.9 98.9,148.4 100.0,146.0 101.0,143.6 102.1,141.2 103.2,138.9 104.2,136.5 105.3,134.3 106.3,132.0 107.4,129.8 108.5,127.6 109.5,125.4 110.6,123.3 111.7,121.2 112.7,119.1 113.8,117.1 114.9,115.1 115.9,113.1 117.0,111.1 118.0,109.2 119.1,107.3 120.2,105.5 121.2,103.7 122.3,101.9 123.4,100.1 124.4,98.4 125.5,96.7 126.6,95.0 127.6,93.4 128.7,91.7 129.7,90.2 130.8,88.6 131.9,87.1 132.9,85.6 134.0,84.1 135.1,82.7 136.1,81.3 137.2,80.0 138.3,78.6 139.3,77.3 140.4,76.0 141.4,74.8 142.5,73.6 143.6,72.4 144.6,71.3 145.7,70.1 146.8,69.1 147.8,68.0 148.9,67.0 150.0,66.0 151.0,65.0 152.1,64.1 153.2,63.2 154.2,62.3 155.3,61.4 156.3,60.6 157.4,59.9 158.5,59.1 159.5,58.4 160.6,57.7 161.7,57.0 162.7,56.4 163.8,55.8 164.9,55.2 165.9,54.7 167.0,54.2 168.0,53.7 169.1,53.3 170.2,52.9 171.2,52.5 172.3,52.1 173.4,51.8 174.4,51.5 175.5,51.2 176.6,51.0 177.6,50.8 178.7,50.7 179.7,50.5 180.8,50.4 181.9,50.3 182.9,50.3 184.0,50.3 185.1,50.3 186.1,50.3 187.2,50.4 188.3,50.5 189.3,50.7 190.4,50.8 191.4,51.0 192.5,51.2 193.6,51.5 194.6,51.8 195.7,52.1 196.8,52.5 197.8,52.9 198.9,53.3 200.0,53.7 201.0,54.2 202.1,54.7 203.1,55.2 204.2,55.8 205.3,56.4 206.3,57.0 207.4,57.7 208.5,58.4 209.5,59.1 210.6,59.9 211.7,60.6 212.7,61.4 213.8,62.3 214.8,63.2 215.9,64.1 217.0,65.0 218.0,66.0 219.1,67.0 220.2,68.0 221.2,69.1 222.3,70.1 223.4,71.3 224.4,72.4 225.5,73.6 226.6,74.8 227.6,76.0 228.7,77.3 229.7,78.6 230.8,80.0 231.9,81.3 232.9,82.7 234.0,84.1 235.1,85.6 236.1,87.1 237.2,88.6 238.3,90.2 239.3,91.7 240.4,93.4 241.4,95.0 242.5,96.7 243.6,98.4 244.6,100.1 245.7,101.9 246.8,103.7 247.8,105.5 248.9,107.3 250.0,109.2 251.0,111.1 252.1,113.1 253.1,115.1 254.2,117.1 255.3,119.1 256.3,121.2 257.4,123.3 258.5,125.4 259.5,127.6 260.6,129.8 261.7,132.0 262.7,134.3 263.8,136.5 264.8,138.9 265.9,141.2 267.0,143.6 268.0,146.0 269.1,148.4 270.2,150.9 271.2,153.4 272.3,155.9 273.4,158.5 274.4,161.1 275.5,163.7 276.5,166.4 277.6,169.0 278.7,171.8 279.7,174.5 280.8,177.3 281.9,180.1 282.9,182.9 284.0,185.8 285.1,188.7 286.1,191.6 287.2,194.6 288.2,197.6 289.3,200.6 290.4,203.6 291.4,206.7 292.5,209.8 293.6,213.0 294.6,216.2 295.7,219.4 296.8,222.6 297.8,225.9 298.9,229.2 299.9,232.5 301.0,235.9 302.1,239.2 303.1,242.7 304.2,246.1 305.3,249.6 306.3,253.1 307.4,256.7\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"270.2\" y=\"58.3\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">y = 12 − x²</text></svg></span><p>Hur stor kan rektangelns area högst bli?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hörnet \\((x,\\,12-x^2)\\) ger bredden \\(2x\\) och höjden \\(12-x^2\\)</p><div class=\"facit-matte\">\\[A(x)=2x(12-x^2)=24x-2x^3,\\quad 0\\lt x\\lt\\sqrt{12}\\]</div></li><li><p class=\"facit-rubrik\">Deriveringsregeln: \\(D(x^n)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[A^{\\prime}(x)=24-6x^2=0\\quad\\Rightarrow\\quad x=2\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=2\\)</p><div class=\"facit-matte\">\\[A(2)=4\\cdot8=32\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den största arean är 32.</p></div>",
+    "t": "<p>En rektangel har två hörn på \\(x\\)-axeln och två hörn på parabeln \\(y=3-x^2\\). Rektangeln är symmetrisk kring \\(y\\)-axeln.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 300\" width=\"340\" height=\"300\" role=\"img\" aria-label=\"Parabeln y = 3 − x² med en rektangel under. Rektangeln har två hörn på x-axeln och två på parabeln\" style=\"max-width:100%;height:auto\"><title>Parabeln y = 3 − x² med en rektangel under. Rektangeln har två hörn på x-axeln och två på parabeln</title><rect width=\"340\" height=\"300\" fill=\"#fff\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"46.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"115.0\" y1=\"260.0\" x2=\"115.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"184.0\" y1=\"260.0\" x2=\"184.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"253.0\" y1=\"260.0\" x2=\"253.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"322.0\" y1=\"260.0\" x2=\"322.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"179.3\" x2=\"322.0\" y2=\"179.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"114.8\" x2=\"322.0\" y2=\"114.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"243.9\" x2=\"323.0\" y2=\"243.9\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"332.0,243.9 323.0,247.9 323.0,239.8\" fill=\"#203746\"/><line x1=\"184.0\" y1=\"260.0\" x2=\"184.0\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"184.0,8.0 188.1,17.0 179.9,17.0\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"239.9\" x2=\"46.0\" y2=\"247.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"46.0\" y=\"261.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><line x1=\"115.0\" y1=\"239.9\" x2=\"115.0\" y2=\"247.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"115.0\" y=\"261.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><line x1=\"184.0\" y1=\"239.9\" x2=\"184.0\" y2=\"247.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"253.0\" y1=\"239.9\" x2=\"253.0\" y2=\"247.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"253.0\" y=\"261.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"322.0\" y1=\"239.9\" x2=\"322.0\" y2=\"247.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"322.0\" y=\"261.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"180.0\" y1=\"179.3\" x2=\"188.0\" y2=\"179.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"176.0\" y=\"183.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"180.0\" y1=\"114.8\" x2=\"188.0\" y2=\"114.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"176.0\" y=\"119.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"330.0\" y=\"234.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"193.0\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><polygon points=\"87.4,243.9 280.6,243.9 280.6,176.8 87.4,176.8\" fill=\"#b25c17\" fill-opacity=\"0.25\" stroke=\"#b25c17\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polyline points=\"60.6,256.7 61.7,253.1 62.7,249.6 63.8,246.1 64.9,242.7 65.9,239.2 67.0,235.9 68.1,232.5 69.1,229.2 70.2,225.9 71.2,222.6 72.3,219.4 73.4,216.2 74.4,213.0 75.5,209.8 76.6,206.7 77.6,203.6 78.7,200.6 79.8,197.6 80.8,194.6 81.9,191.6 82.9,188.7 84.0,185.8 85.1,182.9 86.1,180.1 87.2,177.3 88.3,174.5 89.3,171.8 90.4,169.0 91.5,166.4 92.5,163.7 93.6,161.1 94.6,158.5 95.7,155.9 96.8,153.4 97.8,150.9 98.9,148.4 100.0,146.0 101.0,143.6 102.1,141.2 103.2,138.9 104.2,136.5 105.3,134.3 106.3,132.0 107.4,129.8 108.5,127.6 109.5,125.4 110.6,123.3 111.7,121.2 112.7,119.1 113.8,117.1 114.9,115.1 115.9,113.1 117.0,111.1 118.0,109.2 119.1,107.3 120.2,105.5 121.2,103.7 122.3,101.9 123.4,100.1 124.4,98.4 125.5,96.7 126.6,95.0 127.6,93.4 128.7,91.7 129.7,90.2 130.8,88.6 131.9,87.1 132.9,85.6 134.0,84.1 135.1,82.7 136.1,81.3 137.2,80.0 138.3,78.6 139.3,77.3 140.4,76.0 141.4,74.8 142.5,73.6 143.6,72.4 144.6,71.3 145.7,70.1 146.8,69.1 147.8,68.0 148.9,67.0 150.0,66.0 151.0,65.0 152.1,64.1 153.2,63.2 154.2,62.3 155.3,61.4 156.3,60.6 157.4,59.9 158.5,59.1 159.5,58.4 160.6,57.7 161.7,57.0 162.7,56.4 163.8,55.8 164.9,55.2 165.9,54.7 167.0,54.2 168.0,53.7 169.1,53.3 170.2,52.9 171.2,52.5 172.3,52.1 173.4,51.8 174.4,51.5 175.5,51.2 176.6,51.0 177.6,50.8 178.7,50.7 179.7,50.5 180.8,50.4 181.9,50.3 182.9,50.3 184.0,50.3 185.1,50.3 186.1,50.3 187.2,50.4 188.3,50.5 189.3,50.7 190.4,50.8 191.4,51.0 192.5,51.2 193.6,51.5 194.6,51.8 195.7,52.1 196.8,52.5 197.8,52.9 198.9,53.3 200.0,53.7 201.0,54.2 202.1,54.7 203.1,55.2 204.2,55.8 205.3,56.4 206.3,57.0 207.4,57.7 208.5,58.4 209.5,59.1 210.6,59.9 211.7,60.6 212.7,61.4 213.8,62.3 214.8,63.2 215.9,64.1 217.0,65.0 218.0,66.0 219.1,67.0 220.2,68.0 221.2,69.1 222.3,70.1 223.4,71.3 224.4,72.4 225.5,73.6 226.6,74.8 227.6,76.0 228.7,77.3 229.7,78.6 230.8,80.0 231.9,81.3 232.9,82.7 234.0,84.1 235.1,85.6 236.1,87.1 237.2,88.6 238.3,90.2 239.3,91.7 240.4,93.4 241.4,95.0 242.5,96.7 243.6,98.4 244.6,100.1 245.7,101.9 246.8,103.7 247.8,105.5 248.9,107.3 250.0,109.2 251.0,111.1 252.1,113.1 253.1,115.1 254.2,117.1 255.3,119.1 256.3,121.2 257.4,123.3 258.5,125.4 259.5,127.6 260.6,129.8 261.7,132.0 262.7,134.3 263.8,136.5 264.8,138.9 265.9,141.2 267.0,143.6 268.0,146.0 269.1,148.4 270.2,150.9 271.2,153.4 272.3,155.9 273.4,158.5 274.4,161.1 275.5,163.7 276.5,166.4 277.6,169.0 278.7,171.8 279.7,174.5 280.8,177.3 281.9,180.1 282.9,182.9 284.0,185.8 285.1,188.7 286.1,191.6 287.2,194.6 288.2,197.6 289.3,200.6 290.4,203.6 291.4,206.7 292.5,209.8 293.6,213.0 294.6,216.2 295.7,219.4 296.8,222.6 297.8,225.9 298.9,229.2 299.9,232.5 301.0,235.9 302.1,239.2 303.1,242.7 304.2,246.1 305.3,249.6 306.3,253.1 307.4,256.7\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"270.2\" y=\"58.3\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">y = 3 − x²</text></svg></span><p>Hur stor kan rektangelns area högst bli?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hörnet \\((x,\\,3-x^2)\\) ger bredden \\(2x\\) och höjden \\(3-x^2\\)</p><div class=\"facit-matte\">\\[A(x)=2x(3-x^2)=6x-2x^3\\]</div><p>Här är \\(0\\lt x\\lt\\sqrt3\\).</p></li><li><p class=\"facit-rubrik\">Deriveringsregeln: \\(D(x^n)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[A^{\\prime}(x)=6-6x^2=0\\quad\\Rightarrow\\quad x=1\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=1\\)</p><div class=\"facit-matte\">\\[A(1)=2\\cdot2=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den största arean är 4.</p></div>",
     "familj": "Optimering i givna modeller",
     "formaga": [
       "problemlösning",
@@ -170860,14 +170860,14 @@ window.BANKMATO1 = [
     "miniräknare": false,
     "geogebra": false,
     "svarstyp": "numeriskt",
-    "rättSvar": 32,
+    "rättSvar": 4,
     "tolerans": 0,
     "svarFormat": "numeriskt",
     "självrättning": true,
     "traningsniva": 4,
     "arbetsinsats": 3,
     "spel": true,
-    "ledtrad": "<p>Kalla hörnet till höger på parabeln \\((x,\\,12-x^2)\\). Hur bred och hur hög är rektangeln?</p>",
+    "ledtrad": "<p>Kalla hörnet till höger på parabeln \\((x,\\,3-x^2)\\). Hur bred och hur hög är rektangeln?</p>",
     "tillagd": "ma3 fler_extremvarde 2026-12-08"
   },
   {
@@ -172441,8 +172441,8 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Lös ekvationen \\(\\sin v=\\dfrac12\\) för \\(0^\\circ\\le v\\lt360^\\circ\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En lösning: \\(\\sin30^\\circ=\\frac12\\)</p><div class=\"facit-matte\">\\[v_1=30^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Symmetri i \\(y\\)-axeln: \\(\\sin(180^\\circ-v)=\\sin v\\)</p><div class=\"facit-matte\">\\[v_2=180^\\circ-30^\\circ=150^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(v=30^\\circ\\) eller \\(v=150^\\circ\\)</p></div>",
+    "t": "<p>Lös ekvationen \\(\\sin v=-\\dfrac{\\sqrt3}{2}\\) för \\(0^\\circ\\le v\\lt360^\\circ\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Exakt värde: \\(\\sin60^\\circ=\\frac{\\sqrt3}{2}\\)</p><p>Sinusvärdet är negativt, så punkterna ligger under \\(x\\)-axeln.</p></li><li><p class=\"facit-rubrik\">Tredje kvadranten</p><div class=\"facit-matte\">\\[v_1=180^\\circ+60^\\circ=240^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Fjärde kvadranten, symmetriskt i \\(y\\)-axeln</p><div class=\"facit-matte\">\\[v_2=360^\\circ-60^\\circ=300^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(v=240^\\circ\\) eller \\(v=300^\\circ\\)</p></div>",
     "familj": "Symmetri och exakta värden i enhetscirkeln",
     "formaga": [
       "procedur"
@@ -172451,8 +172451,8 @@ window.BANKMATO1 = [
     "geogebra": false,
     "svarstyp": "flera_delar",
     "rättSvar": [
-      30,
-      150
+      240,
+      300
     ],
     "tolerans": [
       1e-09,
@@ -172466,7 +172466,7 @@ window.BANKMATO1 = [
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
-    "ledtrad": "<p>Vilka två punkter på enhetscirkeln har \\(y\\)-koordinaten \\(\\frac12\\)?</p>",
+    "ledtrad": "<p>Vilka två punkter på enhetscirkeln har \\(y\\)-koordinaten \\(-\\frac{\\sqrt3}{2}\\)?</p>",
     "tillagd": "ma3 enhetscirkeln 2026-12-08",
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
@@ -173101,8 +173101,8 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^2-6x\\).</p><p>Lös ekvationen \\(f^{\\prime}(x)=0\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera med \\(D(x^n)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=2x-6\\]</div></li><li><p class=\"facit-rubrik\">Sätt derivatan lika med noll</p><div class=\"facit-matte\">\\[\\begin{aligned}&2x-6=0\\\\&x=3\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3\\)</p></div>",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=2x^2-16x\\).</p><p>Lös ekvationen \\(f^{\\prime}(x)=0\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera med \\(D(x^n)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=4x-16\\]</div></li><li><p class=\"facit-rubrik\">Sätt derivatan lika med noll</p><div class=\"facit-matte\">\\[\\begin{aligned}&4x-16=0\\\\&x=4\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=4\\)</p></div>",
     "familj": "Lösa ekvationer med derivata",
     "formaga": [
       "procedur"
@@ -173110,7 +173110,7 @@ window.BANKMATO1 = [
     "miniräknare": false,
     "geogebra": false,
     "svarstyp": "numeriskt",
-    "rättSvar": 3,
+    "rättSvar": 4,
     "tolerans": 0,
     "svarFormat": "numeriskt",
     "självrättning": true,
@@ -178346,8 +178346,8 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Vilka vinklar \\(x\\) i intervallet \\(0^\\circ\\le x\\lt360^\\circ\\) uppfyller ekvationen \\(\\cos x=-\\dfrac{\\sqrt2}{2}\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Exakt värde: \\(\\cos45^\\circ=\\frac{\\sqrt2}{2}\\)</p><p>Cosinusvärdet är negativt, så vinklarna ligger i andra och tredje kvadranten.</p></li><li><p class=\"facit-rubrik\">Andra kvadranten: \\(\\cos(180^\\circ-v)=-\\cos v\\)</p><div class=\"facit-matte\">\\[x=180^\\circ-45^\\circ=135^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Enhetscirkeln: \\(\\cos v\\) är \\(x\\)-koordinaten, och \\(\\cos(360^\\circ-v)=\\cos v\\)</p><div class=\"facit-matte\">\\[x=360^\\circ-135^\\circ=225^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=135^\\circ\\) och \\(x=225^\\circ\\)</p></div>",
+    "t": "<p>Vilka vinklar \\(x\\) i intervallet \\(-180^\\circ\\le x\\le180^\\circ\\) uppfyller ekvationen \\(\\cos x=-\\dfrac{\\sqrt2}{2}\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Exakt värde: \\(\\cos45^\\circ=\\frac{\\sqrt2}{2}\\)</p><p>Cosinusvärdet är negativt, så vinklarna ligger i andra och tredje kvadranten.</p></li><li><p class=\"facit-rubrik\">Andra kvadranten: \\(\\cos(180^\\circ-v)=-\\cos v\\)</p><div class=\"facit-matte\">\\[x=180^\\circ-45^\\circ=135^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Symmetri i \\(x\\)-axeln: \\(\\cos(-v)=\\cos v\\)</p><div class=\"facit-matte\">\\[x=-135^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-135^\\circ\\) och \\(x=135^\\circ\\)</p></div>",
     "familj": "Lösa trigonometriska ekvationer",
     "formaga": [
       "procedur"
@@ -178356,8 +178356,8 @@ window.BANKMATO1 = [
     "geogebra": false,
     "svarstyp": "flera_delar",
     "rättSvar": [
-      135,
-      225
+      -135,
+      135
     ],
     "svarFormat": [
       "grader",
@@ -186154,8 +186154,8 @@ window.BANKMATO1 = [
     ],
     "niva": "C",
     "poang": "0/1/0",
-    "t": "<p>För vilka \\(x\\) är \\(f'(x)=0\\) om \\(f(x)=x^3-12x\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera term för term: \\(f(x)=ax^n+bx^m\\ \\Rightarrow\\ f'(x)=anx^{n-1}+bmx^{m-1}\\)</p><div class=\"facit-matte\">\\[f'(x)=3x^2-12\\]</div></li><li><p class=\"facit-rubrik\">Lös ekvationen \\(f'(x)=0\\)</p><div class=\"facit-matte\">\\[3x^2-12=0\\quad\\Rightarrow\\quad x^2=4\\quad\\Rightarrow\\quad x=\\pm2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-2\\) eller \\(x=2\\)</p></div>",
+    "t": "<p>För vilka \\(x\\) är \\(f'(x)=0\\) om \\(f(x)=x^3-48x\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera term för term: \\(f(x)=ax^n+bx^m\\ \\Rightarrow\\ f'(x)=anx^{n-1}+bmx^{m-1}\\)</p><div class=\"facit-matte\">\\[f'(x)=3x^2-48\\]</div></li><li><p class=\"facit-rubrik\">Lös ekvationen \\(f'(x)=0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&3x^2-48=0\\\\&x^2=16\\\\&x=\\pm4\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-4\\) eller \\(x=4\\)</p></div>",
     "familj": "Beräkna derivatans värde",
     "formaga": [
       "procedur",
@@ -186165,8 +186165,8 @@ window.BANKMATO1 = [
     "geogebra": false,
     "svarstyp": "flera_delar",
     "rättSvar": [
-      -2,
-      2
+      -4,
+      4
     ],
     "svarFormat": [
       "numeriskt",
@@ -195280,8 +195280,8 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=10\\sqrt x\\). Bestäm \\(f^{\\prime}(4)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Roten som potens: \\(\\sqrt x=x^{1/2}\\)</p><div class=\"facit-matte\">\\[f(x)=10x^{1/2}\\]</div></li><li><p class=\"facit-rubrik\">Potensregeln: \\(D\\,x^n=nx^{n-1}\\), även för negativa och bråkiga \\(n\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=10\\cdot\\frac12x^{-1/2}=\\frac{5}{\\sqrt x}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=4\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(4)=\\frac52=2{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(4)=2{,}5\\)</p></div>",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=12\\sqrt x\\). Bestäm \\(f^{\\prime}(16)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Roten som potens: \\(\\sqrt x=x^{1/2}\\)</p><div class=\"facit-matte\">\\[f(x)=12x^{1/2}\\]</div></li><li><p class=\"facit-rubrik\">Potensregeln: \\(D\\,x^n=nx^{n-1}\\), även för negativa och bråkiga \\(n\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=12\\cdot\\frac12x^{-1/2}=\\frac{6}{\\sqrt x}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=16\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(16)=\\frac64=1{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(16)=1{,}5\\)</p></div>",
     "familj": "Rötter och bråkexponenter",
     "formaga": [
       "procedur"
@@ -195289,14 +195289,14 @@ window.BANKMATO1 = [
     "miniräknare": false,
     "geogebra": false,
     "svarstyp": "numeriskt",
-    "rättSvar": 2.5,
+    "rättSvar": 1.5,
     "tolerans": 1e-09,
     "svarFormat": "numeriskt",
     "självrättning": true,
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
-    "ledtrad": "<p>Hur skriver du \\(\\sqrt x\\) som en potens? Vad blir derivatan när \\(x=4\\)?</p>",
+    "ledtrad": "<p>Hur skriver du \\(\\sqrt x\\) som en potens? Vad blir derivatan när \\(x=16\\)?</p>",
     "tillagd": "ma3 derivata potens 2 2026-12-11"
   },
   {

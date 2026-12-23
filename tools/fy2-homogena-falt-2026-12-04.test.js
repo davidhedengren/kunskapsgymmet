@@ -35,8 +35,8 @@ test('Fält i pappersplanet visas med likriktade, genomgående och jämnt förde
 });
 
 test('Vinkelräta fält fyller hela ytan med ett regelbundet rutnät av kryss eller punkter', () => {
-  const inward = new Set([165,166,461,464,466]);
-  for (const id of [161,162,163,164,165,166,460,461,463,464,466,467]) {
+  const inward = new Set([165,166,461,466]);
+  for (const id of [161,162,163,164,165,166,460,461,463,466,467]) {
     const svg = figures.get('3.' + id);
     const marks = [...svg.matchAll(/<circle cx="(\d+)" cy="(\d+)" r="8" fill="none" stroke="#2867a8"/g)];
     const xs=equallySpaced(marks.map(m=>Number(m[1]))), ys=equallySpaced(marks.map(m=>Number(m[2])));

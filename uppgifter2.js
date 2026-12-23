@@ -8613,15 +8613,15 @@ window.BANK2 = [
     "niva": "C",
     "typ": "frekvens ur elongation och acceleration",
     "poang": "(0/1/0)",
-    "t": "<p>När elongationen är 0,280 m är accelerationen −5,30 m/s². Bestäm frekvensen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Harmonisk svängning: \\(a=-\\omega^2x\\)</p><div class=\"facit-matte\">\\[\\omega^2=\\frac{5{,}30}{0{,}280}\\approx18{,}9\\quad\\Rightarrow\\quad\\omega\\approx4{,}35\\ \\mathrm{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Frekvensen: \\(f=\\frac{\\omega}{2\\pi}\\)</p><div class=\"facit-matte\">\\[f=\\frac{4{,}35}{2\\pi}\\approx0{,}692\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,692 Hz</p></div>",
+    "t": "<p>När elongationen är 0,150 m är accelerationen −6,00 m/s². Bestäm frekvensen.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Harmonisk svängning: \\(a=-\\omega^2x\\)</p><div class=\"facit-matte\">\\[\\omega^2=\\frac{6{,}00}{0{,}150}=40{,}0\\quad\\Rightarrow\\quad\\omega\\approx6{,}32\\ \\mathrm{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Frekvensen: \\(f=\\frac{\\omega}{2\\pi}\\)</p><div class=\"facit-matte\">\\[f=\\frac{6{,}32}{2\\pi}\\approx1{,}01\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,01 Hz</p></div>",
     "id": "2.520",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Amplitud, period, fart och acceleration",
     "svarstyp": "numeriskt",
-    "rättSvar": 0.6924350622624106,
-    "tolerans": 0.0104,
+    "rättSvar": 1.0065842420897,
+    "tolerans": 0.0151,
     "självrättning": true,
     "formaga": [
       "procedur",
@@ -18493,8 +18493,8 @@ window.BANK2 = [
     "niva": "E",
     "typ": "avgöra magnetfältets riktning kring rak ledare",
     "poang": "(2/0/0)",
-    "t": "<p>En vertikal genomskärning visar en ledare där strömmen går ut ur pappret. Punkten P är markerad ovanför.</p><span class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"200\" viewBox=\"0 0 420 200\" role=\"img\" aria-label=\"Ström ut ur pappret. P ligger ovanför ledaren.\"><title>Ström ut ur pappret. P ligger ovanför ledaren.</title><line x1=\"210\" y1=\"100\" x2=\"210\" y2=\"30\" stroke=\"#8293a5\" stroke-width=\"1.5\" stroke-dasharray=\"5 5\"/><circle cx=\"210\" cy=\"100\" r=\"14\" fill=\"white\"/><circle cx=\"210\" cy=\"100\" r=\"11\" fill=\"none\" stroke=\"#205c9d\" stroke-width=\"2\"/><circle cx=\"210\" cy=\"100\" r=\"4\" fill=\"#205c9d\"/><text x=\"236\" y=\"85\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"22\" text-anchor=\"middle\">I</text><circle cx=\"210\" cy=\"30\" r=\"5\" fill=\"#263748\"/><text x=\"232\" y=\"37\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"22\" text-anchor=\"middle\">P</text></svg></span><p>Bestäm riktningen på magnetfältet i P.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Högerhandsregeln</p><p>Tummen pekar ut ur pappret längs strömmen. Fingrarna böjer sig då moturs runt ledaren.</p></li><li><p class=\"facit-rubrik\">Fältet i punkten P</p><p>Ovanför ledaren går ett moturs fält åt vänster.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Magnetfältet i P pekar åt vänster.</p></div>",
+    "t": "<p>Du ser en rak ledare från änden. Punkten P ligger ovanför ledaren. Där pekar magnetfältet åt vänster.</p><span class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"200\" viewBox=\"0 0 420 200\" role=\"img\" aria-label=\"Ledare sedd från änden, strömmen är okänd. I punkten P ovanför ledaren pekar magnetfältet åt vänster.\"><title>Ledare sedd från änden, strömmen är okänd. I punkten P ovanför ledaren pekar magnetfältet åt vänster.</title><line x1=\"210\" y1=\"100\" x2=\"210\" y2=\"38\" stroke=\"#8293a5\" stroke-width=\"1.5\" stroke-dasharray=\"5 5\"/><circle cx=\"210\" cy=\"100\" r=\"15\" fill=\"white\"/><circle cx=\"210\" cy=\"100\" r=\"12\" fill=\"none\" stroke=\"#205c9d\" stroke-width=\"2\"/><text x=\"210\" y=\"107\" fill=\"#205c9d\" font-family=\"Arial,sans-serif\" font-size=\"20\" text-anchor=\"middle\">?</text><line x1=\"210\" y1=\"38\" x2=\"170\" y2=\"38\" stroke=\"#b5453c\" stroke-width=\"3\"/><polygon points=\"158,38 170,32 170,44\" fill=\"#b5453c\"/><text x=\"144\" y=\"45\" fill=\"#b5453c\" font-family=\"Arial,sans-serif\" font-size=\"20\" text-anchor=\"middle\" font-style=\"italic\">B</text><circle cx=\"210\" cy=\"38\" r=\"5\" fill=\"#263748\"/><text x=\"232\" y=\"42\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"20\" text-anchor=\"middle\">P</text></svg></span><p>Åt vilket håll går strömmen i ledaren?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fältet går moturs runt ledaren</p><p>Ovanför ledaren pekar ett moturs fält åt vänster.</p></li><li><p class=\"facit-rubrik\">Högerhandsregeln</p><p>När fingrarna böjer sig moturs runt ledaren pekar tummen ut ur pappret. Tummen visar strömmens riktning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Strömmen går ut ur pappret.</p></div>",
     "familj": "Riktningen på fältet kring en rak ledare",
     "familjNyckel": "magnetism__riktningsfragor_magnetfalt_kring_rak_ledare",
     "formaga": [
@@ -18505,14 +18505,34 @@ window.BANK2 = [
     "rättSvar": null,
     "tolerans": null,
     "självrättning": true,
-    "ledtrad": "<p>Går strömmen mot dig eller bort från dig? Åt vilket håll går fältet då runt ledaren?</p>",
+    "ledtrad": "<p>Går fältet medurs eller moturs runt ledaren? Vart pekar då höger tumme?</p>",
     "omrTidigare": [
       "magnetism"
     ],
     "familjTidigare": [
       "Riktningsfrågor: magnetfält kring rak ledare"
     ],
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Det är motsatt riktning. Med strömmen ut ur pappret går fältet moturs runt ledaren."}, {"txt": "vänster", "ratt": true}, {"txt": "uppåt", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen ut ur pappret går fältet moturs runt ledaren."}, {"txt": "nedåt", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen ut ur pappret går fältet moturs runt ledaren."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}],
+    "alternativ": [
+      {
+        "txt": "ut ur pappret",
+        "ratt": true
+      },
+      {
+        "txt": "in i pappret",
+        "ratt": false,
+        "kommentar": "Då går fältet medurs runt ledaren, och i P pekar det åt motsatt håll."
+      },
+      {
+        "txt": "uppåt",
+        "ratt": false,
+        "kommentar": "Ledaren är vinkelrät mot pappret, så strömmen kan bara gå in i eller ut ur pappret."
+      },
+      {
+        "txt": "nedåt",
+        "ratt": false,
+        "kommentar": "Ledaren är vinkelrät mot pappret, så strömmen kan bara gå in i eller ut ur pappret."
+      }
+    ],
     "traningsniva": 1
   },
   {
@@ -18524,8 +18544,8 @@ window.BANK2 = [
     "niva": "E",
     "typ": "avgöra magnetfältets riktning kring rak ledare",
     "poang": "(2/0/0)",
-    "t": "<p>En rak tråd leder ström in i pappret. Punkterna runt tråden påverkas av ett cirkelformat magnetfält. P ligger under tråden.</p><span class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"200\" viewBox=\"0 0 420 200\" role=\"img\" aria-label=\"Ström in i pappret. P ligger under ledaren.\"><title>Ström in i pappret. P ligger under ledaren.</title><line x1=\"210\" y1=\"100\" x2=\"210\" y2=\"170\" stroke=\"#8293a5\" stroke-width=\"1.5\" stroke-dasharray=\"5 5\"/><circle cx=\"210\" cy=\"100\" r=\"14\" fill=\"white\"/><circle cx=\"210\" cy=\"100\" r=\"11\" fill=\"none\" stroke=\"#205c9d\" stroke-width=\"2\"/><line x1=\"205\" y1=\"95\" x2=\"215\" y2=\"105\" stroke=\"#205c9d\" stroke-width=\"2\"/><line x1=\"205\" y1=\"105\" x2=\"215\" y2=\"95\" stroke=\"#205c9d\" stroke-width=\"2\"/><text x=\"236\" y=\"85\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"22\" text-anchor=\"middle\">I</text><circle cx=\"210\" cy=\"170\" r=\"5\" fill=\"#263748\"/><text x=\"232\" y=\"177\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"22\" text-anchor=\"middle\">P</text></svg></span><p>Åt vilket håll pekar magnetfältet i P?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Högerhandsregeln</p><p>Tummen pekar in i pappret längs strömmen. Fingrarna böjer sig då medurs runt ledaren.</p></li><li><p class=\"facit-rubrik\">Fältet i punkten P</p><p>Under ledaren går ett medurs fält åt vänster.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Magnetfältet i P pekar åt vänster.</p></div>",
+    "t": "<p>En rak tråd leder ström in i pappret. Punkterna A, B, C och D ligger runt ledaren.</p><span class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"200\" viewBox=\"0 0 420 200\" role=\"img\" aria-label=\"Ledare med ström in i pappret. A ligger ovanför, B till höger om, C under och D till vänster om ledaren.\"><title>Ledare med ström in i pappret. A ligger ovanför, B till höger om, C under och D till vänster om ledaren.</title><line x1=\"210\" y1=\"100\" x2=\"210\" y2=\"38\" stroke=\"#8293a5\" stroke-width=\"1.5\" stroke-dasharray=\"5 5\"/><line x1=\"210\" y1=\"100\" x2=\"290\" y2=\"100\" stroke=\"#8293a5\" stroke-width=\"1.5\" stroke-dasharray=\"5 5\"/><line x1=\"210\" y1=\"100\" x2=\"210\" y2=\"162\" stroke=\"#8293a5\" stroke-width=\"1.5\" stroke-dasharray=\"5 5\"/><line x1=\"210\" y1=\"100\" x2=\"130\" y2=\"100\" stroke=\"#8293a5\" stroke-width=\"1.5\" stroke-dasharray=\"5 5\"/><circle cx=\"210\" cy=\"100\" r=\"15\" fill=\"white\"/><circle cx=\"210\" cy=\"100\" r=\"12\" fill=\"none\" stroke=\"#205c9d\" stroke-width=\"2\"/><line x1=\"205\" y1=\"95\" x2=\"215\" y2=\"105\" stroke=\"#205c9d\" stroke-width=\"2\"/><line x1=\"205\" y1=\"105\" x2=\"215\" y2=\"95\" stroke=\"#205c9d\" stroke-width=\"2\"/><text x=\"234\" y=\"82\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"20\" text-anchor=\"middle\" font-style=\"italic\">I</text><circle cx=\"210\" cy=\"38\" r=\"5\" fill=\"#263748\"/><text x=\"232\" y=\"42\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"20\" text-anchor=\"middle\">A</text><circle cx=\"290\" cy=\"100\" r=\"5\" fill=\"#263748\"/><text x=\"312\" y=\"107\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"20\" text-anchor=\"middle\">B</text><circle cx=\"210\" cy=\"162\" r=\"5\" fill=\"#263748\"/><text x=\"232\" y=\"174\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"20\" text-anchor=\"middle\">C</text><circle cx=\"130\" cy=\"100\" r=\"5\" fill=\"#263748\"/><text x=\"108\" y=\"107\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"20\" text-anchor=\"middle\">D</text></svg></span><p>I vilken av punkterna pekar magnetfältet uppåt?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Högerhandsregeln</p><p>Tummen pekar in i pappret längs strömmen. Fingrarna böjer sig då medurs runt ledaren.</p></li><li><p class=\"facit-rubrik\">Följ fältet runt ledaren</p><p>Till vänster om ledaren går ett medurs fält uppåt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> I punkten D.</p></div>",
     "familj": "Riktningen på fältet kring en rak ledare",
     "familjNyckel": "magnetism__riktningsfragor_magnetfalt_kring_rak_ledare",
     "formaga": [
@@ -18536,14 +18556,34 @@ window.BANK2 = [
     "rättSvar": null,
     "tolerans": null,
     "självrättning": true,
-    "ledtrad": "<p>Går strömmen mot dig eller bort från dig? Åt vilket håll går fältet då runt ledaren?</p>",
+    "ledtrad": "<p>Åt vilket håll går fältet runt ledaren, medurs eller moturs? Vilken väg pekar det i var och en av punkterna?</p>",
     "omrTidigare": [
       "magnetism"
     ],
     "familjTidigare": [
       "Riktningsfrågor: magnetfält kring rak ledare"
     ],
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Det är motsatt riktning. Med strömmen in i pappret går fältet medurs runt ledaren."}, {"txt": "vänster", "ratt": true}, {"txt": "uppåt", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen in i pappret går fältet medurs runt ledaren."}, {"txt": "nedåt", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen in i pappret går fältet medurs runt ledaren."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}],
+    "alternativ": [
+      {
+        "txt": "A",
+        "ratt": false,
+        "kommentar": "I A pekar fältet åt höger. Med strömmen in i pappret går fältet medurs runt ledaren."
+      },
+      {
+        "txt": "B",
+        "ratt": false,
+        "kommentar": "I B pekar fältet nedåt. Med strömmen in i pappret går fältet medurs runt ledaren."
+      },
+      {
+        "txt": "C",
+        "ratt": false,
+        "kommentar": "I C pekar fältet åt vänster. Med strömmen in i pappret går fältet medurs runt ledaren."
+      },
+      {
+        "txt": "D",
+        "ratt": true
+      }
+    ],
     "traningsniva": 1
   },
   {
@@ -18555,8 +18595,8 @@ window.BANK2 = [
     "niva": "E",
     "typ": "avgöra magnetfältets riktning kring rak ledare",
     "poang": "(2/0/0)",
-    "t": "<p>En laboratorietråd för ström ut ur pappret. Punkten P ligger till vänster.</p><span class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"200\" viewBox=\"0 0 420 200\" role=\"img\" aria-label=\"Ström ut ur pappret. P ligger till vänster om ledaren.\"><title>Ström ut ur pappret. P ligger till vänster om ledaren.</title><line x1=\"210\" y1=\"100\" x2=\"130\" y2=\"100\" stroke=\"#8293a5\" stroke-width=\"1.5\" stroke-dasharray=\"5 5\"/><circle cx=\"210\" cy=\"100\" r=\"14\" fill=\"white\"/><circle cx=\"210\" cy=\"100\" r=\"11\" fill=\"none\" stroke=\"#205c9d\" stroke-width=\"2\"/><circle cx=\"210\" cy=\"100\" r=\"4\" fill=\"#205c9d\"/><text x=\"236\" y=\"85\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"22\" text-anchor=\"middle\">I</text><circle cx=\"130\" cy=\"100\" r=\"5\" fill=\"#263748\"/><text x=\"108\" y=\"107\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"22\" text-anchor=\"middle\">P</text></svg></span><p>Vilken riktning får magnetfältet i P?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Högerhandsregeln</p><p>Tummen pekar ut ur pappret längs strömmen. Fingrarna böjer sig då moturs runt ledaren.</p></li><li><p class=\"facit-rubrik\">Fältet i punkten P</p><p>Till vänster om ledaren går ett moturs fält nedåt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Magnetfältet i P pekar nedåt.</p></div>",
+    "t": "<p>En rak tråd leder ström ut ur pappret. Punkten P ligger till vänster om ledaren och punkten Q lika långt till höger om ledaren.</p><span class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"200\" viewBox=\"0 0 420 200\" role=\"img\" aria-label=\"Ledare med ström ut ur pappret. P ligger till vänster om ledaren och Q till höger om ledaren.\"><title>Ledare med ström ut ur pappret. P ligger till vänster om ledaren och Q till höger om ledaren.</title><line x1=\"210\" y1=\"100\" x2=\"130\" y2=\"100\" stroke=\"#8293a5\" stroke-width=\"1.5\" stroke-dasharray=\"5 5\"/><line x1=\"210\" y1=\"100\" x2=\"290\" y2=\"100\" stroke=\"#8293a5\" stroke-width=\"1.5\" stroke-dasharray=\"5 5\"/><circle cx=\"210\" cy=\"100\" r=\"15\" fill=\"white\"/><circle cx=\"210\" cy=\"100\" r=\"12\" fill=\"none\" stroke=\"#205c9d\" stroke-width=\"2\"/><circle cx=\"210\" cy=\"100\" r=\"4\" fill=\"#205c9d\"/><text x=\"234\" y=\"82\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"20\" text-anchor=\"middle\" font-style=\"italic\">I</text><circle cx=\"130\" cy=\"100\" r=\"5\" fill=\"#263748\"/><text x=\"108\" y=\"107\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"20\" text-anchor=\"middle\">P</text><circle cx=\"290\" cy=\"100\" r=\"5\" fill=\"#263748\"/><text x=\"312\" y=\"107\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"20\" text-anchor=\"middle\">Q</text></svg></span><p>Åt vilket håll pekar magnetfältet i P och i Q?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Högerhandsregeln</p><p>Tummen pekar ut ur pappret längs strömmen. Fingrarna böjer sig då moturs runt ledaren.</p></li><li><p class=\"facit-rubrik\">Fältet i punkterna P och Q</p><p>I P går ett moturs fält nedåt. På andra sidan av ledaren, i Q, går det uppåt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Magnetfältet pekar nedåt i P och uppåt i Q.</p></div>",
     "familj": "Riktningen på fältet kring en rak ledare",
     "familjNyckel": "magnetism__riktningsfragor_magnetfalt_kring_rak_ledare",
     "formaga": [
@@ -18567,14 +18607,34 @@ window.BANK2 = [
     "rättSvar": null,
     "tolerans": null,
     "självrättning": true,
-    "ledtrad": "<p>Går strömmen mot dig eller bort från dig? Åt vilket håll går fältet då runt ledaren?</p>",
+    "ledtrad": "<p>Åt vilket håll går fältet runt ledaren? Kan det peka åt samma håll på båda sidor?</p>",
     "omrTidigare": [
       "magnetism"
     ],
     "familjTidigare": [
       "Riktningsfrågor: magnetfält kring rak ledare"
     ],
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen ut ur pappret går fältet moturs runt ledaren."}, {"txt": "vänster", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen ut ur pappret går fältet moturs runt ledaren."}, {"txt": "uppåt", "ratt": false, "kommentar": "Det är motsatt riktning. Med strömmen ut ur pappret går fältet moturs runt ledaren."}, {"txt": "nedåt", "ratt": true}, {"txt": "in i pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}],
+    "alternativ": [
+      {
+        "txt": "nedåt i P och uppåt i Q",
+        "ratt": true
+      },
+      {
+        "txt": "uppåt i P och nedåt i Q",
+        "ratt": false,
+        "kommentar": "Det är motsatta riktningar. Med strömmen ut ur pappret går fältet moturs runt ledaren."
+      },
+      {
+        "txt": "nedåt i både P och Q",
+        "ratt": false,
+        "kommentar": "Fältet går runt ledaren. På motsatta sidor av ledaren pekar det därför åt motsatta håll."
+      },
+      {
+        "txt": "uppåt i både P och Q",
+        "ratt": false,
+        "kommentar": "Fältet går runt ledaren. På motsatta sidor av ledaren pekar det därför åt motsatta håll."
+      }
+    ],
     "traningsniva": 1
   },
   {
@@ -18586,8 +18646,8 @@ window.BANK2 = [
     "niva": "E",
     "typ": "avgöra magnetfältets riktning kring rak ledare",
     "poang": "(2/0/0)",
-    "t": "<p>Du tittar rakt mot en ledare där strömmen går in i pappret. Punkten P ligger till höger om ledaren.</p><span class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"200\" viewBox=\"0 0 420 200\" role=\"img\" aria-label=\"Ström in i pappret. P ligger till höger om ledaren.\"><title>Ström in i pappret. P ligger till höger om ledaren.</title><line x1=\"210\" y1=\"100\" x2=\"290\" y2=\"100\" stroke=\"#8293a5\" stroke-width=\"1.5\" stroke-dasharray=\"5 5\"/><circle cx=\"210\" cy=\"100\" r=\"14\" fill=\"white\"/><circle cx=\"210\" cy=\"100\" r=\"11\" fill=\"none\" stroke=\"#205c9d\" stroke-width=\"2\"/><line x1=\"205\" y1=\"95\" x2=\"215\" y2=\"105\" stroke=\"#205c9d\" stroke-width=\"2\"/><line x1=\"205\" y1=\"105\" x2=\"215\" y2=\"95\" stroke=\"#205c9d\" stroke-width=\"2\"/><text x=\"236\" y=\"85\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"22\" text-anchor=\"middle\">I</text><circle cx=\"290\" cy=\"100\" r=\"5\" fill=\"#263748\"/><text x=\"312\" y=\"107\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"22\" text-anchor=\"middle\">P</text></svg></span><p>Åt vilket håll pekar magnetfältet där?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Högerhandsregeln</p><p>Tummen pekar in i pappret längs strömmen. Fingrarna böjer sig då medurs runt ledaren.</p></li><li><p class=\"facit-rubrik\">Fältet i punkten P</p><p>Till höger om ledaren går ett medurs fält nedåt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Magnetfältet i P pekar nedåt.</p></div>",
+    "t": "<p>En rak ledare går vinkelrätt genom pappret. Punkten P ligger till höger om ledaren. Där pekar magnetfältet nedåt.</p><span class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"200\" viewBox=\"0 0 420 200\" role=\"img\" aria-label=\"Ledare sedd från änden, strömmen är okänd. I punkten P till höger om ledaren pekar magnetfältet nedåt.\"><title>Ledare sedd från änden, strömmen är okänd. I punkten P till höger om ledaren pekar magnetfältet nedåt.</title><line x1=\"210\" y1=\"100\" x2=\"290\" y2=\"100\" stroke=\"#8293a5\" stroke-width=\"1.5\" stroke-dasharray=\"5 5\"/><circle cx=\"210\" cy=\"100\" r=\"15\" fill=\"white\"/><circle cx=\"210\" cy=\"100\" r=\"12\" fill=\"none\" stroke=\"#205c9d\" stroke-width=\"2\"/><text x=\"210\" y=\"107\" fill=\"#205c9d\" font-family=\"Arial,sans-serif\" font-size=\"20\" text-anchor=\"middle\">?</text><line x1=\"290\" y1=\"100\" x2=\"290\" y2=\"140\" stroke=\"#b5453c\" stroke-width=\"3\"/><polygon points=\"290,152 296,140 284,140\" fill=\"#b5453c\"/><text x=\"306\" y=\"150\" fill=\"#b5453c\" font-family=\"Arial,sans-serif\" font-size=\"20\" text-anchor=\"middle\" font-style=\"italic\">B</text><circle cx=\"290\" cy=\"100\" r=\"5\" fill=\"#263748\"/><text x=\"312\" y=\"107\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"20\" text-anchor=\"middle\">P</text></svg></span><p>Åt vilket håll går strömmen i ledaren?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fältet går medurs runt ledaren</p><p>Till höger om ledaren pekar ett medurs fält nedåt.</p></li><li><p class=\"facit-rubrik\">Högerhandsregeln</p><p>När fingrarna böjer sig medurs runt ledaren pekar tummen in i pappret. Tummen visar strömmens riktning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Strömmen går in i pappret.</p></div>",
     "familj": "Riktningen på fältet kring en rak ledare",
     "familjNyckel": "magnetism__riktningsfragor_magnetfalt_kring_rak_ledare",
     "formaga": [
@@ -18598,14 +18658,34 @@ window.BANK2 = [
     "rättSvar": null,
     "tolerans": null,
     "självrättning": true,
-    "ledtrad": "<p>Går strömmen mot dig eller bort från dig? Åt vilket håll går fältet då runt ledaren?</p>",
+    "ledtrad": "<p>Går fältet medurs eller moturs runt ledaren? Vart pekar då höger tumme?</p>",
     "omrTidigare": [
       "magnetism"
     ],
     "familjTidigare": [
       "Riktningsfrågor: magnetfält kring rak ledare"
     ],
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen in i pappret går fältet medurs runt ledaren."}, {"txt": "vänster", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen in i pappret går fältet medurs runt ledaren."}, {"txt": "uppåt", "ratt": false, "kommentar": "Det är motsatt riktning. Med strömmen in i pappret går fältet medurs runt ledaren."}, {"txt": "nedåt", "ratt": true}, {"txt": "in i pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}],
+    "alternativ": [
+      {
+        "txt": "in i pappret",
+        "ratt": true
+      },
+      {
+        "txt": "ut ur pappret",
+        "ratt": false,
+        "kommentar": "Då går fältet moturs runt ledaren, och i P pekar det åt motsatt håll."
+      },
+      {
+        "txt": "uppåt",
+        "ratt": false,
+        "kommentar": "Ledaren är vinkelrät mot pappret, så strömmen kan bara gå in i eller ut ur pappret."
+      },
+      {
+        "txt": "nedåt",
+        "ratt": false,
+        "kommentar": "Ledaren är vinkelrät mot pappret, så strömmen kan bara gå in i eller ut ur pappret."
+      }
+    ],
     "traningsniva": 1
   },
   {
@@ -18617,8 +18697,8 @@ window.BANK2 = [
     "niva": "E",
     "typ": "avgöra magnetfältets riktning kring rak ledare",
     "poang": "(2/0/0)",
-    "t": "<p>En strömförande kabel har ström ut ur pappret. Punkten P ligger nedanför ledaren.</p><span class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"200\" viewBox=\"0 0 420 200\" role=\"img\" aria-label=\"Ström ut ur pappret. P ligger under ledaren.\"><title>Ström ut ur pappret. P ligger under ledaren.</title><line x1=\"210\" y1=\"100\" x2=\"210\" y2=\"170\" stroke=\"#8293a5\" stroke-width=\"1.5\" stroke-dasharray=\"5 5\"/><circle cx=\"210\" cy=\"100\" r=\"14\" fill=\"white\"/><circle cx=\"210\" cy=\"100\" r=\"11\" fill=\"none\" stroke=\"#205c9d\" stroke-width=\"2\"/><circle cx=\"210\" cy=\"100\" r=\"4\" fill=\"#205c9d\"/><text x=\"236\" y=\"85\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"22\" text-anchor=\"middle\">I</text><circle cx=\"210\" cy=\"170\" r=\"5\" fill=\"#263748\"/><text x=\"232\" y=\"177\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"22\" text-anchor=\"middle\">P</text></svg></span><p>Bestäm magnetfältets riktning i P.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Högerhandsregeln</p><p>Tummen pekar ut ur pappret längs strömmen. Fingrarna böjer sig då moturs runt ledaren.</p></li><li><p class=\"facit-rubrik\">Fältet i punkten P</p><p>Under ledaren går ett moturs fält åt höger.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Magnetfältet i P pekar åt höger.</p></div>",
+    "t": "<p>En kabel leder ström ut ur pappret. Punkterna A, B, C och D ligger runt ledaren.</p><span class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"200\" viewBox=\"0 0 420 200\" role=\"img\" aria-label=\"Ledare med ström ut ur pappret. A ligger ovanför, B till höger om, C under och D till vänster om ledaren.\"><title>Ledare med ström ut ur pappret. A ligger ovanför, B till höger om, C under och D till vänster om ledaren.</title><line x1=\"210\" y1=\"100\" x2=\"210\" y2=\"38\" stroke=\"#8293a5\" stroke-width=\"1.5\" stroke-dasharray=\"5 5\"/><line x1=\"210\" y1=\"100\" x2=\"290\" y2=\"100\" stroke=\"#8293a5\" stroke-width=\"1.5\" stroke-dasharray=\"5 5\"/><line x1=\"210\" y1=\"100\" x2=\"210\" y2=\"162\" stroke=\"#8293a5\" stroke-width=\"1.5\" stroke-dasharray=\"5 5\"/><line x1=\"210\" y1=\"100\" x2=\"130\" y2=\"100\" stroke=\"#8293a5\" stroke-width=\"1.5\" stroke-dasharray=\"5 5\"/><circle cx=\"210\" cy=\"100\" r=\"15\" fill=\"white\"/><circle cx=\"210\" cy=\"100\" r=\"12\" fill=\"none\" stroke=\"#205c9d\" stroke-width=\"2\"/><circle cx=\"210\" cy=\"100\" r=\"4\" fill=\"#205c9d\"/><text x=\"234\" y=\"82\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"20\" text-anchor=\"middle\" font-style=\"italic\">I</text><circle cx=\"210\" cy=\"38\" r=\"5\" fill=\"#263748\"/><text x=\"232\" y=\"42\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"20\" text-anchor=\"middle\">A</text><circle cx=\"290\" cy=\"100\" r=\"5\" fill=\"#263748\"/><text x=\"312\" y=\"107\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"20\" text-anchor=\"middle\">B</text><circle cx=\"210\" cy=\"162\" r=\"5\" fill=\"#263748\"/><text x=\"232\" y=\"174\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"20\" text-anchor=\"middle\">C</text><circle cx=\"130\" cy=\"100\" r=\"5\" fill=\"#263748\"/><text x=\"108\" y=\"107\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"20\" text-anchor=\"middle\">D</text></svg></span><p>I vilken av punkterna pekar magnetfältet åt höger?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Högerhandsregeln</p><p>Tummen pekar ut ur pappret längs strömmen. Fingrarna böjer sig då moturs runt ledaren.</p></li><li><p class=\"facit-rubrik\">Följ fältet runt ledaren</p><p>Under ledaren går ett moturs fält åt höger.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> I punkten C.</p></div>",
     "familj": "Riktningen på fältet kring en rak ledare",
     "familjNyckel": "magnetism__riktningsfragor_magnetfalt_kring_rak_ledare",
     "formaga": [
@@ -18629,14 +18709,34 @@ window.BANK2 = [
     "rättSvar": null,
     "tolerans": null,
     "självrättning": true,
-    "ledtrad": "<p>Går strömmen mot dig eller bort från dig? Åt vilket håll går fältet då runt ledaren?</p>",
+    "ledtrad": "<p>Åt vilket håll går fältet runt ledaren, medurs eller moturs? Vilken väg pekar det i var och en av punkterna?</p>",
     "omrTidigare": [
       "magnetism"
     ],
     "familjTidigare": [
       "Riktningsfrågor: magnetfält kring rak ledare"
     ],
-    "alternativ": [{"txt": "höger", "ratt": true}, {"txt": "vänster", "ratt": false, "kommentar": "Det är motsatt riktning. Med strömmen ut ur pappret går fältet moturs runt ledaren."}, {"txt": "uppåt", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen ut ur pappret går fältet moturs runt ledaren."}, {"txt": "nedåt", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen ut ur pappret går fältet moturs runt ledaren."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}],
+    "alternativ": [
+      {
+        "txt": "A",
+        "ratt": false,
+        "kommentar": "I A pekar fältet åt vänster. Med strömmen ut ur pappret går fältet moturs runt ledaren."
+      },
+      {
+        "txt": "B",
+        "ratt": false,
+        "kommentar": "I B pekar fältet uppåt. Med strömmen ut ur pappret går fältet moturs runt ledaren."
+      },
+      {
+        "txt": "C",
+        "ratt": true
+      },
+      {
+        "txt": "D",
+        "ratt": false,
+        "kommentar": "I D pekar fältet nedåt. Med strömmen ut ur pappret går fältet moturs runt ledaren."
+      }
+    ],
     "traningsniva": 1
   },
   {
@@ -18648,9 +18748,9 @@ window.BANK2 = [
     "niva": "E",
     "typ": "avgöra magnetfältets riktning kring rak ledare",
     "poang": "(2/0/0)",
-    "t": "<p>En rak ledare i ett kretskort leder ström in i pappret. Punkten P ligger till vänster om ledaren.</p><span class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"200\" viewBox=\"0 0 420 200\" role=\"img\" aria-label=\"Ström in i pappret. P ligger till vänster om ledaren.\"><title>Ström in i pappret. P ligger till vänster om ledaren.</title><line x1=\"210\" y1=\"100\" x2=\"130\" y2=\"100\" stroke=\"#8293a5\" stroke-width=\"1.5\" stroke-dasharray=\"5 5\"/><circle cx=\"210\" cy=\"100\" r=\"14\" fill=\"white\"/><circle cx=\"210\" cy=\"100\" r=\"11\" fill=\"none\" stroke=\"#205c9d\" stroke-width=\"2\"/><line x1=\"205\" y1=\"95\" x2=\"215\" y2=\"105\" stroke=\"#205c9d\" stroke-width=\"2\"/><line x1=\"205\" y1=\"105\" x2=\"215\" y2=\"95\" stroke=\"#205c9d\" stroke-width=\"2\"/><text x=\"236\" y=\"85\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"22\" text-anchor=\"middle\">I</text><circle cx=\"130\" cy=\"100\" r=\"5\" fill=\"#263748\"/><text x=\"108\" y=\"107\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"22\" text-anchor=\"middle\">P</text></svg></span><p>Åt vilket håll pekar magnetfältet i P?</p>",
+    "t": "<p>En rak ledare leder ström in i pappret. Punkten P ligger ovanför ledaren och punkten Q lika långt under ledaren.</p><span class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"200\" viewBox=\"0 0 420 200\" role=\"img\" aria-label=\"Ledare med ström in i pappret. P ligger ovanför ledaren och Q under ledaren.\"><title>Ledare med ström in i pappret. P ligger ovanför ledaren och Q under ledaren.</title><line x1=\"210\" y1=\"100\" x2=\"210\" y2=\"38\" stroke=\"#8293a5\" stroke-width=\"1.5\" stroke-dasharray=\"5 5\"/><line x1=\"210\" y1=\"100\" x2=\"210\" y2=\"162\" stroke=\"#8293a5\" stroke-width=\"1.5\" stroke-dasharray=\"5 5\"/><circle cx=\"210\" cy=\"100\" r=\"15\" fill=\"white\"/><circle cx=\"210\" cy=\"100\" r=\"12\" fill=\"none\" stroke=\"#205c9d\" stroke-width=\"2\"/><line x1=\"205\" y1=\"95\" x2=\"215\" y2=\"105\" stroke=\"#205c9d\" stroke-width=\"2\"/><line x1=\"205\" y1=\"105\" x2=\"215\" y2=\"95\" stroke=\"#205c9d\" stroke-width=\"2\"/><text x=\"234\" y=\"82\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"20\" text-anchor=\"middle\" font-style=\"italic\">I</text><circle cx=\"210\" cy=\"38\" r=\"5\" fill=\"#263748\"/><text x=\"232\" y=\"42\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"20\" text-anchor=\"middle\">P</text><circle cx=\"210\" cy=\"162\" r=\"5\" fill=\"#263748\"/><text x=\"232\" y=\"174\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"20\" text-anchor=\"middle\">Q</text></svg></span><p>Åt vilket håll pekar magnetfältet i P och i Q?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Högerhandsregeln</p><p>Tummen pekar in i pappret längs strömmen. Fingrarna böjer sig då medurs runt ledaren.</p></li><li><p class=\"facit-rubrik\">Fältet i punkten P</p><p>Till vänster om ledaren går ett medurs fält uppåt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Magnetfältet i P pekar uppåt.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Högerhandsregeln</p><p>Tummen pekar in i pappret längs strömmen. Fingrarna böjer sig då medurs runt ledaren.</p></li><li><p class=\"facit-rubrik\">Fältet i punkterna P och Q</p><p>I P går ett medurs fält åt höger. På andra sidan av ledaren, i Q, går det åt vänster.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Magnetfältet pekar åt höger i P och åt vänster i Q.</p></div>",
     "familj": "Riktningen på fältet kring en rak ledare",
     "familjNyckel": "magnetism__riktningsfragor_magnetfalt_kring_rak_ledare",
     "formaga": [
@@ -18661,14 +18761,34 @@ window.BANK2 = [
     "rättSvar": null,
     "tolerans": null,
     "självrättning": true,
-    "ledtrad": "<p>Går strömmen mot dig eller bort från dig? Åt vilket håll går fältet då runt ledaren?</p>",
+    "ledtrad": "<p>Åt vilket håll går fältet runt ledaren? Kan det peka åt samma håll på båda sidor?</p>",
     "omrTidigare": [
       "magnetism"
     ],
     "familjTidigare": [
       "Riktningsfrågor: magnetfält kring rak ledare"
     ],
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen in i pappret går fältet medurs runt ledaren."}, {"txt": "vänster", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen in i pappret går fältet medurs runt ledaren."}, {"txt": "uppåt", "ratt": true}, {"txt": "nedåt", "ratt": false, "kommentar": "Det är motsatt riktning. Med strömmen in i pappret går fältet medurs runt ledaren."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}],
+    "alternativ": [
+      {
+        "txt": "åt höger i P och åt vänster i Q",
+        "ratt": true
+      },
+      {
+        "txt": "åt vänster i P och åt höger i Q",
+        "ratt": false,
+        "kommentar": "Det är motsatta riktningar. Med strömmen in i pappret går fältet medurs runt ledaren."
+      },
+      {
+        "txt": "åt höger i både P och Q",
+        "ratt": false,
+        "kommentar": "Fältet går runt ledaren. På motsatta sidor av ledaren pekar det därför åt motsatta håll."
+      },
+      {
+        "txt": "åt vänster i både P och Q",
+        "ratt": false,
+        "kommentar": "Fältet går runt ledaren. På motsatta sidor av ledaren pekar det därför åt motsatta håll."
+      }
+    ],
     "traningsniva": 1
   },
   {
@@ -18680,8 +18800,8 @@ window.BANK2 = [
     "niva": "E",
     "typ": "avgöra magnetfältets riktning kring rak ledare",
     "poang": "(2/0/0)",
-    "t": "<p>En metalltråd leder ström ut ur pappret. Punkten P ligger till höger om ledaren.</p><span class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"200\" viewBox=\"0 0 420 200\" role=\"img\" aria-label=\"Ström ut ur pappret. P ligger till höger om ledaren.\"><title>Ström ut ur pappret. P ligger till höger om ledaren.</title><line x1=\"210\" y1=\"100\" x2=\"290\" y2=\"100\" stroke=\"#8293a5\" stroke-width=\"1.5\" stroke-dasharray=\"5 5\"/><circle cx=\"210\" cy=\"100\" r=\"14\" fill=\"white\"/><circle cx=\"210\" cy=\"100\" r=\"11\" fill=\"none\" stroke=\"#205c9d\" stroke-width=\"2\"/><circle cx=\"210\" cy=\"100\" r=\"4\" fill=\"#205c9d\"/><text x=\"236\" y=\"85\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"22\" text-anchor=\"middle\">I</text><circle cx=\"290\" cy=\"100\" r=\"5\" fill=\"#263748\"/><text x=\"312\" y=\"107\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"22\" text-anchor=\"middle\">P</text></svg></span><p>I vilken riktning pekar magnetfältet i P?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Högerhandsregeln</p><p>Tummen pekar ut ur pappret längs strömmen. Fingrarna böjer sig då moturs runt ledaren.</p></li><li><p class=\"facit-rubrik\">Fältet i punkten P</p><p>Till höger om ledaren går ett moturs fält uppåt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Magnetfältet i P pekar uppåt.</p></div>",
+    "t": "<p>En metalltråd går vinkelrätt genom pappret. Punkten P ligger till vänster om ledaren. Där pekar magnetfältet nedåt.</p><span class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"200\" viewBox=\"0 0 420 200\" role=\"img\" aria-label=\"Ledare sedd från änden, strömmen är okänd. I punkten P till vänster om ledaren pekar magnetfältet nedåt.\"><title>Ledare sedd från änden, strömmen är okänd. I punkten P till vänster om ledaren pekar magnetfältet nedåt.</title><line x1=\"210\" y1=\"100\" x2=\"130\" y2=\"100\" stroke=\"#8293a5\" stroke-width=\"1.5\" stroke-dasharray=\"5 5\"/><circle cx=\"210\" cy=\"100\" r=\"15\" fill=\"white\"/><circle cx=\"210\" cy=\"100\" r=\"12\" fill=\"none\" stroke=\"#205c9d\" stroke-width=\"2\"/><text x=\"210\" y=\"107\" fill=\"#205c9d\" font-family=\"Arial,sans-serif\" font-size=\"20\" text-anchor=\"middle\">?</text><line x1=\"130\" y1=\"100\" x2=\"130\" y2=\"140\" stroke=\"#b5453c\" stroke-width=\"3\"/><polygon points=\"130,152 136,140 124,140\" fill=\"#b5453c\"/><text x=\"146\" y=\"150\" fill=\"#b5453c\" font-family=\"Arial,sans-serif\" font-size=\"20\" text-anchor=\"middle\" font-style=\"italic\">B</text><circle cx=\"130\" cy=\"100\" r=\"5\" fill=\"#263748\"/><text x=\"108\" y=\"107\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"20\" text-anchor=\"middle\">P</text></svg></span><p>Åt vilket håll går strömmen i ledaren?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fältet går moturs runt ledaren</p><p>Till vänster om ledaren pekar ett moturs fält nedåt.</p></li><li><p class=\"facit-rubrik\">Högerhandsregeln</p><p>När fingrarna böjer sig moturs runt ledaren pekar tummen ut ur pappret. Tummen visar strömmens riktning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Strömmen går ut ur pappret.</p></div>",
     "familj": "Riktningen på fältet kring en rak ledare",
     "familjNyckel": "magnetism__riktningsfragor_magnetfalt_kring_rak_ledare",
     "formaga": [
@@ -18692,14 +18812,34 @@ window.BANK2 = [
     "rättSvar": null,
     "tolerans": null,
     "självrättning": true,
-    "ledtrad": "<p>Går strömmen mot dig eller bort från dig? Åt vilket håll går fältet då runt ledaren?</p>",
+    "ledtrad": "<p>Går fältet medurs eller moturs runt ledaren? Vart pekar då höger tumme?</p>",
     "omrTidigare": [
       "magnetism"
     ],
     "familjTidigare": [
       "Riktningsfrågor: magnetfält kring rak ledare"
     ],
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen ut ur pappret går fältet moturs runt ledaren."}, {"txt": "vänster", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen ut ur pappret går fältet moturs runt ledaren."}, {"txt": "uppåt", "ratt": true}, {"txt": "nedåt", "ratt": false, "kommentar": "Det är motsatt riktning. Med strömmen ut ur pappret går fältet moturs runt ledaren."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}],
+    "alternativ": [
+      {
+        "txt": "ut ur pappret",
+        "ratt": true
+      },
+      {
+        "txt": "in i pappret",
+        "ratt": false,
+        "kommentar": "Då går fältet medurs runt ledaren, och i P pekar det åt motsatt håll."
+      },
+      {
+        "txt": "uppåt",
+        "ratt": false,
+        "kommentar": "Ledaren är vinkelrät mot pappret, så strömmen kan bara gå in i eller ut ur pappret."
+      },
+      {
+        "txt": "nedåt",
+        "ratt": false,
+        "kommentar": "Ledaren är vinkelrät mot pappret, så strömmen kan bara gå in i eller ut ur pappret."
+      }
+    ],
     "traningsniva": 1
   },
   {
@@ -18711,8 +18851,8 @@ window.BANK2 = [
     "niva": "E",
     "typ": "avgöra magnetfältets riktning kring rak ledare",
     "poang": "(2/0/0)",
-    "t": "<p>I en försöksuppställning går strömmen in i pappret i en rak ledare. Punkten P ligger ovanför.</p><span class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"200\" viewBox=\"0 0 420 200\" role=\"img\" aria-label=\"Ström in i pappret. P ligger ovanför ledaren.\"><title>Ström in i pappret. P ligger ovanför ledaren.</title><line x1=\"210\" y1=\"100\" x2=\"210\" y2=\"30\" stroke=\"#8293a5\" stroke-width=\"1.5\" stroke-dasharray=\"5 5\"/><circle cx=\"210\" cy=\"100\" r=\"14\" fill=\"white\"/><circle cx=\"210\" cy=\"100\" r=\"11\" fill=\"none\" stroke=\"#205c9d\" stroke-width=\"2\"/><line x1=\"205\" y1=\"95\" x2=\"215\" y2=\"105\" stroke=\"#205c9d\" stroke-width=\"2\"/><line x1=\"205\" y1=\"105\" x2=\"215\" y2=\"95\" stroke=\"#205c9d\" stroke-width=\"2\"/><text x=\"236\" y=\"85\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"22\" text-anchor=\"middle\">I</text><circle cx=\"210\" cy=\"30\" r=\"5\" fill=\"#263748\"/><text x=\"232\" y=\"37\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"22\" text-anchor=\"middle\">P</text></svg></span><p>Vilken riktning har magnetfältet i punkten P?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Högerhandsregeln</p><p>Tummen pekar in i pappret längs strömmen. Fingrarna böjer sig då medurs runt ledaren.</p></li><li><p class=\"facit-rubrik\">Fältet i punkten P</p><p>Ovanför ledaren går ett medurs fält åt höger.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Magnetfältet i P pekar åt höger.</p></div>",
+    "t": "<p>En rak ledare leder ström in i pappret. Punkten P ligger ovanför ledaren. Sedan vänds strömmen, så att den går ut ur pappret i stället.</p><span class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"200\" viewBox=\"0 0 420 200\" role=\"img\" aria-label=\"Ledare med ström in i pappret innan strömmen vänds. P ligger ovanför ledaren.\"><title>Ledare med ström in i pappret innan strömmen vänds. P ligger ovanför ledaren.</title><line x1=\"210\" y1=\"100\" x2=\"210\" y2=\"38\" stroke=\"#8293a5\" stroke-width=\"1.5\" stroke-dasharray=\"5 5\"/><circle cx=\"210\" cy=\"100\" r=\"15\" fill=\"white\"/><circle cx=\"210\" cy=\"100\" r=\"12\" fill=\"none\" stroke=\"#205c9d\" stroke-width=\"2\"/><line x1=\"205\" y1=\"95\" x2=\"215\" y2=\"105\" stroke=\"#205c9d\" stroke-width=\"2\"/><line x1=\"205\" y1=\"105\" x2=\"215\" y2=\"95\" stroke=\"#205c9d\" stroke-width=\"2\"/><text x=\"234\" y=\"82\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"20\" text-anchor=\"middle\" font-style=\"italic\">I</text><circle cx=\"210\" cy=\"38\" r=\"5\" fill=\"#263748\"/><text x=\"232\" y=\"42\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"20\" text-anchor=\"middle\">P</text></svg></span><p>Vad händer med magnetfältet i P när strömmen vänds?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Före: strömmen in i pappret</p><p>Med tummen in i pappret böjer sig fingrarna medurs. Ovanför ledaren pekar fältet då åt höger.</p></li><li><p class=\"facit-rubrik\">Efter: strömmen ut ur pappret</p><p>Med tummen ut ur pappret böjer sig fingrarna moturs. Ovanför ledaren pekar fältet då åt vänster.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Magnetfältet byter riktning, från höger till vänster.</p></div>",
     "familj": "Riktningen på fältet kring en rak ledare",
     "familjNyckel": "magnetism__riktningsfragor_magnetfalt_kring_rak_ledare",
     "formaga": [
@@ -18723,14 +18863,34 @@ window.BANK2 = [
     "rättSvar": null,
     "tolerans": null,
     "självrättning": true,
-    "ledtrad": "<p>Går strömmen mot dig eller bort från dig? Åt vilket håll går fältet då runt ledaren?</p>",
+    "ledtrad": "<p>Åt vilket håll pekar fältet i P innan strömmen vänds? Vad händer när höger tumme pekar åt andra hållet?</p>",
     "omrTidigare": [
       "magnetism"
     ],
     "familjTidigare": [
       "Riktningsfrågor: magnetfält kring rak ledare"
     ],
-    "alternativ": [{"txt": "höger", "ratt": true}, {"txt": "vänster", "ratt": false, "kommentar": "Det är motsatt riktning. Med strömmen in i pappret går fältet medurs runt ledaren."}, {"txt": "uppåt", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen in i pappret går fältet medurs runt ledaren."}, {"txt": "nedåt", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen in i pappret går fältet medurs runt ledaren."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}],
+    "alternativ": [
+      {
+        "txt": "Det ändras från höger till vänster.",
+        "ratt": true
+      },
+      {
+        "txt": "Det ändras från vänster till höger.",
+        "ratt": false,
+        "kommentar": "Med strömmen in i pappret går fältet medurs runt ledaren. Då pekar det åt höger ovanför ledaren från början."
+      },
+      {
+        "txt": "Det pekar åt höger hela tiden.",
+        "ratt": false,
+        "kommentar": "När strömmen vänds byter även fältet riktning. Tummen pekar då åt andra hållet."
+      },
+      {
+        "txt": "Det ändras från uppåt till nedåt.",
+        "ratt": false,
+        "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Ovanför ledaren pekar det åt sidan."
+      }
+    ],
     "traningsniva": 1
   },
   {
@@ -28029,8 +28189,8 @@ window.BANK2 = [
     "niva": "E",
     "typ": "beräkna längdkontraktion",
     "poang": "(2/0/0)",
-    "t": "<p>Ett rymdskepp har egenlängden 100 m och passerar jorden med farten 0,6c.</p><p>Vilken längd mäts från jorden?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">100 m är skeppets längd i vila</p><p>Jorden mäter längden hos ett skepp som passerar med 0,6c.</p></li><li><p class=\"facit-rubrik\">Längdkontraktion: \\(L=L_0\\sqrt{1-\\dfrac{v^2}{c^2}}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}L&=100\\sqrt{1-0{,}6^2}\\\\&=100\\cdot0{,}8=80\\ \\mathrm m\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Från jorden mäts längden till 80 m.</p></div>",
+    "t": "<p>Ett rymdskepp har egenlängden 150 m och passerar jorden med farten 0,8c.</p><p>Vilken längd mäts från jorden?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">150 m är skeppets längd i vila</p><p>Jorden mäter längden hos ett skepp som passerar med 0,8c.</p></li><li><p class=\"facit-rubrik\">Längdkontraktion: \\(L=L_0\\sqrt{1-\\dfrac{v^2}{c^2}}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}L&=150\\sqrt{1-0{,}8^2}\\\\&=150\\cdot0{,}6=90\\ \\mathrm m\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Från jorden mäts längden till 90 m.</p></div>",
     "familj": "Längdkontraktion och egenlängd",
     "familjNyckel": "langdkontraktion__langdkontraktion_och_egenlangd",
     "formaga": [
@@ -28038,12 +28198,12 @@ window.BANK2 = [
       "begrepp"
     ],
     "svarstyp": "numeriskt",
-    "rättSvar": 80,
+    "rättSvar": 90,
     "tolerans": 0.5,
     "självrättning": true,
     "svarFormat": "numeriskt",
     "svarEnhet": "m",
-    "ledtrad": "<p>I vilket system är skeppet 100 m långt? Blir det längre eller kortare när det rör sig?</p>",
+    "ledtrad": "<p>I vilket system är skeppet 150 m långt? Blir det längre eller kortare när det rör sig?</p>",
     "miniräknare": true,
     "geogebra": false,
     "traningsniva": 1
@@ -62029,8 +62189,8 @@ window.BANK2 = [
   "omr": "magnetism",
   "niva": "E",
   "poang": "(1/0/0)",
-  "t": "<p>En ledare för ström åt höger i ett magnetfält som är riktat in i pappret.</p><span class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 280\" width=\"480\" height=\"280\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Ledare med strömmen åt höger i ett magnetfält in i pappret\" style=\"max-width:100%;height:auto\"><title>Ledare med strömmen åt höger i ett magnetfält in i pappret</title><rect width=\"480\" height=\"280\" fill=\"white\"/><rect x=\"25\" y=\"25\" width=\"430\" height=\"230\" rx=\"3\" fill=\"#f8fafc\" stroke=\"#d9e2eb\" stroke-width=\"2\"/><circle cx=\"60\" cy=\"40\" r=\"8\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><path d=\"M55.5 35.5 l9 9 m0 -9 l-9 9\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><circle cx=\"100\" cy=\"40\" r=\"8\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><path d=\"M95.5 35.5 l9 9 m0 -9 l-9 9\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><circle cx=\"140\" cy=\"40\" r=\"8\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><path d=\"M135.5 35.5 l9 9 m0 -9 l-9 9\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><circle cx=\"180\" cy=\"40\" r=\"8\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><path d=\"M175.5 35.5 l9 9 m0 -9 l-9 9\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><circle cx=\"220\" cy=\"40\" r=\"8\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><path d=\"M215.5 35.5 l9 9 m0 -9 l-9 9\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><circle cx=\"260\" cy=\"40\" r=\"8\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><path d=\"M255.5 35.5 l9 9 m0 -9 l-9 9\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><circle cx=\"300\" cy=\"40\" r=\"8\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><path d=\"M295.5 35.5 l9 9 m0 -9 l-9 9\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><circle cx=\"340\" cy=\"40\" r=\"8\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><path d=\"M335.5 35.5 l9 9 m0 -9 l-9 9\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><circle cx=\"380\" cy=\"40\" r=\"8\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><path d=\"M375.5 35.5 l9 9 m0 -9 l-9 9\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><circle cx=\"420\" cy=\"40\" r=\"8\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><path d=\"M415.5 35.5 l9 9 m0 -9 l-9 9\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><circle cx=\"60\" cy=\"80\" r=\"8\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><path d=\"M55.5 75.5 l9 9 m0 -9 l-9 9\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><circle cx=\"100\" cy=\"80\" r=\"8\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><path d=\"M95.5 75.5 l9 9 m0 -9 l-9 9\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><circle cx=\"140\" cy=\"80\" r=\"8\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><path d=\"M135.5 75.5 l9 9 m0 -9 l-9 9\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><circle cx=\"180\" cy=\"80\" r=\"8\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><path d=\"M175.5 75.5 l9 9 m0 -9 l-9 9\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><circle cx=\"220\" cy=\"80\" r=\"8\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><path d=\"M215.5 75.5 l9 9 m0 -9 l-9 9\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><circle cx=\"260\" cy=\"80\" r=\"8\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><path d=\"M255.5 75.5 l9 9 m0 -9 l-9 9\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><circle cx=\"300\" cy=\"80\" r=\"8\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><path d=\"M295.5 75.5 l9 9 m0 -9 l-9 9\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><circle cx=\"340\" cy=\"80\" r=\"8\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><path d=\"M335.5 75.5 l9 9 m0 -9 l-9 9\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><circle cx=\"380\" cy=\"80\" r=\"8\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><path d=\"M375.5 75.5 l9 9 m0 -9 l-9 9\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><circle cx=\"420\" cy=\"80\" r=\"8\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><path d=\"M415.5 75.5 l9 9 m0 -9 l-9 9\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><circle cx=\"60\" cy=\"120\" r=\"8\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><path d=\"M55.5 115.5 l9 9 m0 -9 l-9 9\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><circle cx=\"100\" cy=\"120\" r=\"8\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><path d=\"M95.5 115.5 l9 9 m0 -9 l-9 9\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><circle cx=\"140\" cy=\"120\" r=\"8\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><path d=\"M135.5 115.5 l9 9 m0 -9 l-9 9\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><circle cx=\"180\" cy=\"120\" r=\"8\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><path d=\"M175.5 115.5 l9 9 m0 -9 l-9 9\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><circle cx=\"220\" cy=\"120\" r=\"8\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><path d=\"M215.5 115.5 l9 9 m0 -9 l-9 9\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><circle cx=\"260\" cy=\"120\" r=\"8\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><path d=\"M255.5 115.5 l9 9 m0 -9 l-9 9\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><circle cx=\"300\" cy=\"120\" r=\"8\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><path d=\"M295.5 115.5 l9 9 m0 -9 l-9 9\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><circle cx=\"340\" cy=\"120\" r=\"8\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><path d=\"M335.5 115.5 l9 9 m0 -9 l-9 9\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><circle cx=\"380\" cy=\"120\" r=\"8\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><path d=\"M375.5 115.5 l9 9 m0 -9 l-9 9\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><circle cx=\"420\" cy=\"120\" r=\"8\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><path d=\"M415.5 115.5 l9 9 m0 -9 l-9 9\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><circle cx=\"60\" cy=\"160\" r=\"8\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><path d=\"M55.5 155.5 l9 9 m0 -9 l-9 9\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><circle cx=\"100\" cy=\"160\" r=\"8\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><path d=\"M95.5 155.5 l9 9 m0 -9 l-9 9\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><circle cx=\"140\" cy=\"160\" r=\"8\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><path d=\"M135.5 155.5 l9 9 m0 -9 l-9 9\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><circle cx=\"180\" cy=\"160\" r=\"8\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><path d=\"M175.5 155.5 l9 9 m0 -9 l-9 9\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><circle cx=\"220\" cy=\"160\" r=\"8\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><path d=\"M215.5 155.5 l9 9 m0 -9 l-9 9\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><circle cx=\"260\" cy=\"160\" r=\"8\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><path d=\"M255.5 155.5 l9 9 m0 -9 l-9 9\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><circle cx=\"300\" cy=\"160\" r=\"8\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><path d=\"M295.5 155.5 l9 9 m0 -9 l-9 9\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><circle cx=\"340\" cy=\"160\" r=\"8\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><path d=\"M335.5 155.5 l9 9 m0 -9 l-9 9\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><circle cx=\"380\" cy=\"160\" r=\"8\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><path d=\"M375.5 155.5 l9 9 m0 -9 l-9 9\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><circle cx=\"420\" cy=\"160\" r=\"8\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><path d=\"M415.5 155.5 l9 9 m0 -9 l-9 9\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><circle cx=\"60\" cy=\"200\" r=\"8\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><path d=\"M55.5 195.5 l9 9 m0 -9 l-9 9\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><circle cx=\"100\" cy=\"200\" r=\"8\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><path d=\"M95.5 195.5 l9 9 m0 -9 l-9 9\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><circle cx=\"140\" cy=\"200\" r=\"8\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><path d=\"M135.5 195.5 l9 9 m0 -9 l-9 9\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><circle cx=\"180\" cy=\"200\" r=\"8\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><path d=\"M175.5 195.5 l9 9 m0 -9 l-9 9\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><circle cx=\"220\" cy=\"200\" r=\"8\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><path d=\"M215.5 195.5 l9 9 m0 -9 l-9 9\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><circle cx=\"260\" cy=\"200\" r=\"8\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><path d=\"M255.5 195.5 l9 9 m0 -9 l-9 9\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><circle cx=\"300\" cy=\"200\" r=\"8\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><path d=\"M295.5 195.5 l9 9 m0 -9 l-9 9\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><circle cx=\"340\" cy=\"200\" r=\"8\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><path d=\"M335.5 195.5 l9 9 m0 -9 l-9 9\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><circle cx=\"380\" cy=\"200\" r=\"8\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><path d=\"M375.5 195.5 l9 9 m0 -9 l-9 9\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><circle cx=\"420\" cy=\"200\" r=\"8\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><path d=\"M415.5 195.5 l9 9 m0 -9 l-9 9\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><circle cx=\"60\" cy=\"240\" r=\"8\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><path d=\"M55.5 235.5 l9 9 m0 -9 l-9 9\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><circle cx=\"100\" cy=\"240\" r=\"8\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><path d=\"M95.5 235.5 l9 9 m0 -9 l-9 9\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><circle cx=\"140\" cy=\"240\" r=\"8\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><path d=\"M135.5 235.5 l9 9 m0 -9 l-9 9\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><circle cx=\"180\" cy=\"240\" r=\"8\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><path d=\"M175.5 235.5 l9 9 m0 -9 l-9 9\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><circle cx=\"220\" cy=\"240\" r=\"8\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><path d=\"M215.5 235.5 l9 9 m0 -9 l-9 9\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><circle cx=\"260\" cy=\"240\" r=\"8\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><path d=\"M255.5 235.5 l9 9 m0 -9 l-9 9\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><circle cx=\"300\" cy=\"240\" r=\"8\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><path d=\"M295.5 235.5 l9 9 m0 -9 l-9 9\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><circle cx=\"340\" cy=\"240\" r=\"8\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><path d=\"M335.5 235.5 l9 9 m0 -9 l-9 9\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><circle cx=\"380\" cy=\"240\" r=\"8\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><path d=\"M375.5 235.5 l9 9 m0 -9 l-9 9\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><circle cx=\"420\" cy=\"240\" r=\"8\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><path d=\"M415.5 235.5 l9 9 m0 -9 l-9 9\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"1.6\"/><text x=\"46\" y=\"20\" font-family=\"Arial, sans-serif\" font-size=\"20\" font-weight=\"bold\" fill=\"#2867a8\" text-anchor=\"middle\">B</text><line x1=\"65\" y1=\"140\" x2=\"415\" y2=\"140\" stroke=\"#b87333\" stroke-width=\"11\" stroke-linecap=\"round\"/><line x1=\"65\" y1=\"140\" x2=\"415\" y2=\"140\" stroke=\"#e0a370\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"170.2,140.0 149.2,151.6 149.2,128.4\" fill=\"#b54b42\"/><polygon points=\"327.8,140.0 306.8,151.6 306.8,128.4\" fill=\"#b54b42\"/><text x=\"318.8\" y=\"172.0\" font-family=\"Arial, sans-serif\" font-size=\"20\" font-weight=\"bold\" fill=\"#b54b42\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">I</text></svg></span><p>Åt vilket håll verkar kraften på ledaren?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Högerhandsregeln</p><p>Tummen pekar åt höger längs strömmen och fingrarna in i pappret längs fältet. Handflatan är då vänd uppåt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kraften verkar uppåt.</p></div>",
+  "t": "<p>En ledare för ström åt höger. Den ligger i ett magnetfält som är vinkelrätt mot pappret. Den magnetiska kraften på ledaren pekar nedåt i figuren.</p><span class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"200\" viewBox=\"0 0 420 200\" role=\"img\" aria-label=\"Ledare med strömmen åt höger. Den magnetiska kraften på ledaren pekar nedåt.\"><title>Ledare med strömmen åt höger. Den magnetiska kraften på ledaren pekar nedåt.</title><line x1=\"70\" y1=\"80\" x2=\"350\" y2=\"80\" stroke=\"#b87333\" stroke-width=\"8\" stroke-linecap=\"round\"/><polygon points=\"142,80 124,70 124,90\" fill=\"#7a2f1d\"/><polygon points=\"308,80 290,70 290,90\" fill=\"#7a2f1d\"/><text x=\"300\" y=\"58\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"20\" text-anchor=\"middle\" font-style=\"italic\">I</text><line x1=\"210\" y1=\"84\" x2=\"210\" y2=\"142\" stroke=\"#b5453c\" stroke-width=\"4\"/><polygon points=\"210,154 216,142 204,142\" fill=\"#b5453c\"/><text x=\"230\" y=\"146\" fill=\"#b5453c\" font-family=\"Arial,sans-serif\" font-size=\"20\" text-anchor=\"middle\" font-style=\"italic\">F</text></svg></span><p>Vilken riktning har magnetfältet?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pröva fält in i pappret med högerhandsregeln</p><p>Med tummen åt höger och fingrarna in i pappret är handflatan vänd uppåt. Kraften skulle då peka uppåt.</p></li><li><p class=\"facit-rubrik\">Kraften pekar nedåt, så fältet har motsatt riktning</p><p>Med tummen åt höger och fingrarna ut ur pappret är handflatan vänd nedåt. Det stämmer med figuren.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Magnetfältet är riktat ut ur pappret.</p></div>",
   "familj": "Riktningen på kraften på en ledare",
   "formaga": [
     "begrepp"
@@ -62038,7 +62198,7 @@ window.BANK2 = [
   "miniräknare": true,
   "geogebra": false,
   "självrättning": true,
-  "ledtrad": "<p>Vad betyder kryssen? Rikta höger tumme längs strömmen och de andra fingrarna längs magnetfältet.</p>",
+  "ledtrad": "<p>Pröva med högerhandsregeln. Åt vilket håll skulle kraften peka om fältet gick in i pappret?</p>",
   "spel": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
@@ -62047,34 +62207,24 @@ window.BANK2 = [
   "tolerans": null,
   "alternativ": [
     {
-      "txt": "uppåt",
+      "txt": "ut ur pappret",
       "ratt": true,
-      "kommentar": "Håll höger tumme åt höger längs strömpilen. När fingrarna pekar in i papperet är handflatan vänd uppåt."
-    },
-    {
-      "txt": "nedåt",
-      "ratt": false,
-      "kommentar": "Nedåt skulle stämma om fältet gick ut ur papperet. Kryssen visar att det går in i papperet."
-    },
-    {
-      "txt": "åt höger",
-      "ratt": false,
-      "kommentar": "Pilen åt höger visar strömmen. Kraften ska vara vinkelrät mot ledaren."
-    },
-    {
-      "txt": "åt vänster",
-      "ratt": false,
-      "kommentar": "Åt vänster är längs ledaren, mot strömmen. Kraften verkar tvärs över ledaren."
+      "kommentar": "Tummen följer strömmen åt höger. När fingrarna pekar ut mot dig är handflatan vänd nedåt, precis som kraften i figuren."
     },
     {
       "txt": "in i pappret",
       "ratt": false,
-      "kommentar": "Kryssen visar magnetfältets riktning. Kraften måste vara vinkelrät mot fältet."
+      "kommentar": "Med fältet in i pappret pekar kraften uppåt när strömmen går åt höger."
     },
     {
-      "txt": "ut ur pappret",
+      "txt": "uppåt",
       "ratt": false,
-      "kommentar": "En kraft ut ur papperet skulle vara riktad rakt mot fältet. Här måste kraften ligga i papperets plan."
+      "kommentar": "Magnetfältet är vinkelrätt mot pappret. Det kan bara vara riktat in i eller ut ur pappret."
+    },
+    {
+      "txt": "nedåt",
+      "ratt": false,
+      "kommentar": "Kraften är vinkelrät mot magnetfältet. De kan inte ha samma riktning."
     }
   ],
   "typ": "avgöra kraftens riktning på ledare, sökt riktning",

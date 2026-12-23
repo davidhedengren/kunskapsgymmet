@@ -230460,14 +230460,14 @@ window.BANK = [
     "niva": "E",
     "typ": "massa och tyngd på månen",
     "poang": "(1/0/0)",
-    "t": "<p>En astronaut reser från jorden till månen. Vad händer med astronautens massa och tyngd?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massan är mängden materia</p><p>Den är densamma var astronauten än befinner sig.</p></li><li><p class=\"facit-rubrik\">Tyngdkraft: \\(F_g=mg\\)</p><p>Tyngdaccelerationen är mindre på månen, så tyngden blir mindre.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Massan är densamma men tyngden blir mindre.</p></div>",
+    "t": "<p>En astronaut har massan 80 kg på jorden och reser till månen.</p><p>Vilken massa och vilken tyngd har astronauten på månen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massan är mängden materia</p><p>Den är densamma var astronauten än befinner sig, 80 kg.</p></li><li><p class=\"facit-rubrik\">Tyngdkraft: \\(F_g=mg\\)</p><div class=\"facit-matte\">\\[F_g=80\\cdot1{,}62\\approx130\\ \\mathrm N\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Massan är 80 kg och tyngden är 130 N.</p></div>",
     "familj": "Massa och tyngd",
     "familjNyckel": "tyngdkraft__massa_och_tyngd",
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Vilken av storheterna beror på var man är?</p>",
+    "ledtrad": "<p>Vilken av storheterna beror på var man är? Vilken formel ger tyngden?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "miniräknare": true,
@@ -230478,28 +230478,29 @@ window.BANK = [
     "svarstyp": "alternativ",
     "alternativ": [
       {
-        "txt": "Både massan och tyngden blir mindre",
-        "ratt": false,
-        "kommentar": "Massan ändras inte."
-      },
-      {
-        "txt": "Massan blir mindre men tyngden är densamma",
-        "ratt": false,
-        "kommentar": "Du har bytt plats på massa och tyngd. Det är tyngden som beror på var astronauten befinner sig."
-      },
-      {
-        "txt": "Massan är densamma men tyngden blir mindre",
+        "txt": "80 kg och 130 N",
         "ratt": true,
-        "kommentar": "Massan är mängden materia och är densamma överallt. Tyngden \\(F_g=mg\\) blir mindre på månen, eftersom tyngdaccelerationen är mindre där."
+        "kommentar": "Mängden materia är lika stor överallt. På månen är tyngdkraften \\(80\\cdot1{,}62\\approx130\\ \\mathrm N\\), ungefär en sjättedel av värdet på jorden."
       },
       {
-        "txt": "Båda är desamma som på jorden",
+        "txt": "13 kg och 130 N",
         "ratt": false,
-        "kommentar": "Tyngden beror på tyngdaccelerationen, som är mindre på månen."
+        "kommentar": "Tyngden stämmer, men massan ändras inte när man reser till månen."
+      },
+      {
+        "txt": "80 kg och 790 N",
+        "ratt": false,
+        "kommentar": "Massan stämmer, men 790 N är tyngden på jorden. På månen är tyngdaccelerationen mindre."
+      },
+      {
+        "txt": "13 kg och 790 N",
+        "ratt": false,
+        "kommentar": "Du har bytt plats på massa och tyngd. Det är tyngden som blir mindre på månen."
       }
     ],
     "rättSvar": null,
-    "tolerans": null
+    "tolerans": null,
+    "kgInstruktion": "Tyngdaccelerationen på månen är 1,62 m/s²."
   },
   {
     "id": "4.1053",
@@ -238689,9 +238690,9 @@ window.BANK = [
     "niva": "E",
     "typ": "vattenånga som kondenserar",
     "poang": "(1/0/0)",
-    "t": "<p>I en ångkokare kokas potatis. Under tillagningen kondenserar 0,40 kg ånga med temperaturen 100 °C mot potatisen. Hur mycket energi avger ångan när den kondenserar?</p>",
+    "t": "<p>I en ångkokare kokas potatis. Under tillagningen kondenserar 0,25 kg ånga med temperaturen 100 °C mot potatisen. Hur mycket energi avger ångan när den kondenserar?</p>",
     "kgInstruktion": "Vattnets ångbildningsvärme är 2260 kJ/kg.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förångning: \\(E=l_{\\text{å}} m\\)</p><div class=\"facit-matte\">\\[E=2\\,260\\cdot0{,}40=904\\ \\mathrm{kJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 904 kJ.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förångning: \\(E=l_{\\text{å}} m\\)</p><div class=\"facit-matte\">\\[E=2\\,260\\cdot0{,}25=565\\ \\mathrm{kJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 565 kJ.</p></div>",
     "familj": "Latent värme",
     "familjNyckel": "fasandring__latent_varme",
     "formaga": [
@@ -238706,8 +238707,8 @@ window.BANK = [
     "självrättning": true,
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
-    "rättSvar": 904.0,
-    "tolerans": 9.04,
+    "rättSvar": 565,
+    "tolerans": 5.65,
     "svarVardesiffror": 2,
     "svarEnhet": "kJ"
   },
@@ -245088,38 +245089,38 @@ window.BANK = [
     ],
     "familjNyckel": "kraftvektorer__resultantbestamning_utan_trigonometri",
     "familjNyckelTidigare": "kraftvektorer__resultant_langs_en_linje",
-    "ledtrad": "<p>Vilka krafter är riktade åt vänster? Hur mycket är kvar av Alis kraft?</p>",
+    "ledtrad": "<p>Vilka krafter är riktade åt vänster? Hur stora är de tillsammans jämfört med Alis kraft?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "miniräknare": true,
     "geogebra": false,
     "spel": true,
-    "t": "<p>En låda glider åt höger på golvet. Ali skjuter på åt höger och Bea trycker emot från höger. Golvet bromsar lådan.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 185\" width=\"480\" height=\"185\" role=\"img\" aria-label=\"Vågräta krafter: Ali 120 N åt höger, Bea 50 N åt vänster, friktion 45 N åt vänster.\" data-figur=\"kraft-4.918\" style=\"max-width:100%;height:auto\"><title>Vågräta krafter: Ali 120 N åt höger, Bea 50 N åt vänster, friktion 45 N åt vänster.</title><rect width=\"480\" height=\"185\" fill=\"#fff\"/><path d=\"M18 142 H462\" fill=\"none\" stroke=\"#8c9d9f\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"169\" y=\"66\" width=\"142\" height=\"75\" rx=\"2\" fill=\"#d8b488\" stroke=\"#253e49\" stroke-width=\"2\"/><path d=\"M178 74 H302 V132 H178 Z M178 92 H302 M178 111 H302\" fill=\"none\" stroke=\"#96774f\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M177 125 L293 73 H303 V80 L187 132 H177 Z\" fill=\"#e6c9a0\" stroke=\"#253e49\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"175\" cy=\"73\" r=\"1.9\" fill=\"#785f41\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"175\" cy=\"134\" r=\"1.9\" fill=\"#785f41\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"305\" cy=\"73\" r=\"1.9\" fill=\"#785f41\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"305\" cy=\"134\" r=\"1.9\" fill=\"#785f41\" stroke=\"none\" stroke-width=\"1.5\"/><g class=\"kraftpil\"><path d=\"M169 102 L250.0 102\" stroke=\"white\" stroke-width=\"7\"/><path d=\"M259.0 102 L250.0 97 L250.0 107 Z\" fill=\"#165e9b\" stroke=\"white\" stroke-width=\"2\" paint-order=\"stroke\"/><line x1=\"169\" y1=\"102\" x2=\"250.0\" y2=\"102\" stroke=\"#165e9b\" stroke-width=\"3.5\"/><circle cx=\"169\" cy=\"102\" r=\"3.5\" fill=\"#165e9b\"/></g><text x=\"178\" y=\"51\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#165e9b\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">Ali 120 N</text><g class=\"kraftpil\"><path d=\"M311 102 L282.5 102\" stroke=\"white\" stroke-width=\"7\"/><path d=\"M273.5 102 L282.5 97 L282.5 107 Z\" fill=\"#b73720\" stroke=\"white\" stroke-width=\"2\" paint-order=\"stroke\"/><line x1=\"311\" y1=\"102\" x2=\"282.5\" y2=\"102\" stroke=\"#b73720\" stroke-width=\"3.5\"/><circle cx=\"311\" cy=\"102\" r=\"3.5\" fill=\"#b73720\"/></g><text x=\"307\" y=\"51\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#b73720\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">Bea 50 N</text><g class=\"kraftpil\"><path d=\"M240 142 L215.25 142\" stroke=\"white\" stroke-width=\"7\"/><path d=\"M206.25 142 L215.25 137 L215.25 147 Z\" fill=\"#b73720\" stroke=\"white\" stroke-width=\"2\" paint-order=\"stroke\"/><line x1=\"240\" y1=\"142\" x2=\"215.25\" y2=\"142\" stroke=\"#b73720\" stroke-width=\"3.5\"/><circle cx=\"240\" cy=\"142\" r=\"3.5\" fill=\"#b73720\"/></g><text x=\"219\" y=\"168\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#b73720\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">friktion 45 N</text></svg></span><p>Hur stor är resultanten och åt vilket håll pekar den?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Välj höger som positiv riktning</p><div class=\"facit-matte\">\\[\\begin{aligned}&F_{1}=120\\ \\mathrm N\\quad(\\text{Ali, åt höger})\\\\&F_{2}=-50\\ \\mathrm N\\quad(\\text{Bea, åt vänster})\\\\&F_{3}=-45\\ \\mathrm N\\quad(\\text{friktion, åt vänster})\\end{aligned}\\]</div><p>Krafter åt vänster får minustecken.</p></li><li><p class=\"facit-rubrik\">Resulterande kraft: \\(F_R=F_1+F_2+\\dots\\)</p><div class=\"facit-matte\">\\[F_R=120+(-50)+(-45)=25\\ \\mathrm N\\]</div></li><li><p class=\"facit-rubrik\">Tecknet ger riktningen</p><p>Positivt tecken betyder att resultanten pekar åt höger.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25 N åt höger.</p></div>",
+    "t": "<p>En låda glider åt höger på golvet. Ali skjuter på åt höger och Bea trycker emot från höger. Golvet bromsar lådan.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 185\" width=\"480\" height=\"185\" role=\"img\" aria-label=\"Vågräta krafter: Ali 100 N åt höger, Bea 80 N åt vänster, friktion 45 N åt vänster.\" data-figur=\"kraft-4.918\" style=\"max-width:100%;height:auto\"><title>Vågräta krafter: Ali 100 N åt höger, Bea 80 N åt vänster, friktion 45 N åt vänster.</title><rect width=\"480\" height=\"185\" fill=\"#fff\"/><path d=\"M18 142 H462\" fill=\"none\" stroke=\"#8c9d9f\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"169\" y=\"66\" width=\"142\" height=\"75\" rx=\"2\" fill=\"#d8b488\" stroke=\"#253e49\" stroke-width=\"2\"/><path d=\"M178 74 H302 V132 H178 Z M178 92 H302 M178 111 H302\" fill=\"none\" stroke=\"#96774f\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M177 125 L293 73 H303 V80 L187 132 H177 Z\" fill=\"#e6c9a0\" stroke=\"#253e49\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"175\" cy=\"73\" r=\"1.9\" fill=\"#785f41\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"175\" cy=\"134\" r=\"1.9\" fill=\"#785f41\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"305\" cy=\"73\" r=\"1.9\" fill=\"#785f41\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"305\" cy=\"134\" r=\"1.9\" fill=\"#785f41\" stroke=\"none\" stroke-width=\"1.5\"/><g class=\"kraftpil\"><path d=\"M169 102 L235 102\" stroke=\"white\" stroke-width=\"7\"/><path d=\"M244 102 L235 97 L235 107 Z\" fill=\"#165e9b\" stroke=\"white\" stroke-width=\"2\" paint-order=\"stroke\"/><line x1=\"169\" y1=\"102\" x2=\"235\" y2=\"102\" stroke=\"#165e9b\" stroke-width=\"3.5\"/><circle cx=\"169\" cy=\"102\" r=\"3.5\" fill=\"#165e9b\"/></g><text x=\"178\" y=\"51\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#165e9b\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">Ali 100 N</text><g class=\"kraftpil\"><path d=\"M311 102 L260 102\" stroke=\"white\" stroke-width=\"7\"/><path d=\"M251 102 L260 97 L260 107 Z\" fill=\"#b73720\" stroke=\"white\" stroke-width=\"2\" paint-order=\"stroke\"/><line x1=\"311\" y1=\"102\" x2=\"260\" y2=\"102\" stroke=\"#b73720\" stroke-width=\"3.5\"/><circle cx=\"311\" cy=\"102\" r=\"3.5\" fill=\"#b73720\"/></g><text x=\"307\" y=\"51\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#b73720\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">Bea 80 N</text><g class=\"kraftpil\"><path d=\"M240 142 L215.25 142\" stroke=\"white\" stroke-width=\"7\"/><path d=\"M206.25 142 L215.25 137 L215.25 147 Z\" fill=\"#b73720\" stroke=\"white\" stroke-width=\"2\" paint-order=\"stroke\"/><line x1=\"240\" y1=\"142\" x2=\"215.25\" y2=\"142\" stroke=\"#b73720\" stroke-width=\"3.5\"/><circle cx=\"240\" cy=\"142\" r=\"3.5\" fill=\"#b73720\"/></g><text x=\"219\" y=\"168\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#b73720\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">friktion 45 N</text></svg></span><p>Hur stor är resultanten och åt vilket håll pekar den?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Välj höger som positiv riktning</p><div class=\"facit-matte\">\\[\\begin{aligned}&F_{1}=100\\ \\mathrm N\\quad(\\text{Ali, åt höger})\\\\&F_{2}=-80\\ \\mathrm N\\quad(\\text{Bea, åt vänster})\\\\&F_{3}=-45\\ \\mathrm N\\quad(\\text{friktion, åt vänster})\\end{aligned}\\]</div><p>Krafter åt vänster får minustecken.</p></li><li><p class=\"facit-rubrik\">Resulterande kraft: \\(F_R=F_1+F_2+\\dots\\)</p><div class=\"facit-matte\">\\[F_R=100+(-80)+(-45)=-25\\ \\mathrm N\\]</div></li><li><p class=\"facit-rubrik\">Tecknet ger riktningen</p><p>Negativt tecken betyder att resultanten pekar åt vänster. Lådan glider åt höger, så den bromsas.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25 N åt vänster.</p></div>",
     "svarstyp": "alternativ",
     "rättSvar": null,
     "tolerans": null,
     "självrättning": true,
     "alternativ": [
       {
-        "txt": "25 N åt höger",
-        "ratt": true,
-        "kommentar": "Rätt. Med höger som positiv riktning blir \\(F_R=120+(-50)+(-45)=25\\ \\mathrm N\\)."
-      },
-      {
         "txt": "25 N åt vänster",
-        "ratt": false,
-        "kommentar": "Storleken stämmer men inte riktningen. Krafterna åt höger är störst tillsammans (120 N mot 95 N)."
+        "ratt": true,
+        "kommentar": "Med höger som positiv riktning blir \\(F_R=100+(-80)+(-45)=-25\\ \\mathrm N\\). Minustecknet betyder åt vänster."
       },
       {
-        "txt": "215 N åt höger",
+        "txt": "25 N åt höger",
         "ratt": false,
-        "kommentar": "Du har adderat alla krafter utan tecken. Krafter åt motsatta håll motverkar varandra och ska subtraheras."
+        "kommentar": "Storleken stämmer men inte riktningen. Krafterna åt vänster är störst tillsammans (125 N mot 100 N). Att lådan glider åt höger betyder inte att resultanten pekar dit."
+      },
+      {
+        "txt": "20 N åt höger",
+        "ratt": false,
+        "kommentar": "Du har glömt friktionen. Den verkar också åt vänster."
       },
       {
         "txt": "0 N, krafterna tar ut varandra",
         "ratt": false,
-        "kommentar": "Krafterna åt höger (120 N) och åt vänster (95 N) är inte lika stora, så resultanten är inte noll."
+        "kommentar": "Krafterna åt höger (100 N) och åt vänster (125 N) är inte lika stora, så resultanten är inte noll."
       }
     ]
   },

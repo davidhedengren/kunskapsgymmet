@@ -56,7 +56,7 @@ test('talsvar och lösningar', () => {
   const fel = [['2.1706', '21'], ['2.1707', '-10'], ['2.1714', '18'], ['2.1715', '5'], ['2.1716', '6'], ['2.1717', '8'],
     ['2.1722', '7'], ['2.1723', '2'], ['2.1724', '45'], ['2.1727', '5'], ['2.1729', '9']];
   for (const [id, v] of fel) assert.equal(grade(Q(id), v), false, id + ' ' + v);
-  for (const [id, r] of [['2.1721', [-2, 2]], ['2.1725', [3, -2]], ['2.1726', [5, 6]], ['2.1728', [3, -9]]]) {
+  for (const [id, r] of [['2.1721', [-4, 4]], ['2.1725', [3, -2]], ['2.1726', [5, 6]], ['2.1728', [3, -9]]]) {
     assert.equal(JSON.stringify(Q(id).rättSvar), JSON.stringify(r), id);
     r.forEach((v, i) => assert.equal(grade(Q(id), String(v), i), true, id + ' ' + v));
   }

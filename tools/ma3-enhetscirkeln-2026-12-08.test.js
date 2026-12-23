@@ -56,7 +56,7 @@ test('uttryckssvar med rötter', () => {
 });
 
 test('ordnade svar', () => {
-  for (const [id, v] of [['4.872', [30, 150]], ['4.873', [135, 225]], ['4.876', [0.42, -0.42]], ['4.883', [120, 240]], ['4.886', [70, 110]], ['4.890', [60, 240]]]) {
+  for (const [id, v] of [['4.872', [240, 300]], ['4.873', [135, 225]], ['4.876', [0.42, -0.42]], ['4.883', [120, 240]], ['4.886', [70, 110]], ['4.890', [60, 240]]]) {
     assert.equal(grade(Q(id), String(v[0]).replace('.', ','), 0), true, id); assert.equal(grade(Q(id), String(v[1]).replace('.', ','), 1), true, id);
     assert.equal(grade(Q(id), String(v[1]).replace('.', ','), 0), false, id);
   }

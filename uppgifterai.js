@@ -5613,7 +5613,7 @@ window.BANKAI = [
       },
       {
         "fraga": "<p>Vilket av tillstånden är ett måltillstånd?</p>",
-        "ledtrad": "<p>Vad kontrollerar måltestet?</p>",
+        "ledtrad": "<p>Måltestet frågar bara om en av hinkarna innehåller 4 liter. Vilken hink kan rymma 4 liter?</p>",
         "alternativ": [
           {
             "txt": "(4, 3)",
@@ -5817,7 +5817,7 @@ window.BANKAI = [
     "spelDelar": [
       {
         "fraga": "<p>Vilket av tillstånden är ett måltillstånd?</p>",
-        "ledtrad": "<p>Vad kontrollerar måltestet?</p>",
+        "ledtrad": "<p>Målet gäller mängden i en av hinkarna. Vilket tillstånd har 5 liter i den hink som kan rymma det?</p>",
         "alternativ": [
           {
             "txt": "(5, 0)",
@@ -6189,7 +6189,7 @@ window.BANKAI = [
       },
       {
         "fraga": "<p>Hur lång tid tar den snabbaste lösningen?</p>",
-        "ledtrad": "<p>Jämför att låta den snabbaste följa med varje gång med att låta de två långsammaste gå tillsammans.</p>",
+        "ledtrad": "<p>Pröva två planer: Ali följer med var och en och går tillbaka, eller Ali och Bea går först så att Cem och Dina kan gå tillsammans. Räkna minuterna för båda.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 3,
@@ -6260,7 +6260,7 @@ window.BANKAI = [
     "spelDelar": [
       {
         "fraga": "<p>Hur lång tid tar den snabbaste lösningen?</p>",
-        "ledtrad": "<p>Jämför att låta den snabbaste följa med varje gång med att låta de två långsammaste gå tillsammans.</p>",
+        "ledtrad": "<p>Räkna två planer: Emil följer med var och en och går tillbaka, eller Emil och Fia går först så att Gus och Hana kan gå tillsammans. Vilken går fortast?</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 3,
@@ -6366,7 +6366,7 @@ window.BANKAI = [
     "spelDelar": [
       {
         "fraga": "<p>Hur många drag finns när den tomma rutan ligger i mitten?</p>",
-        "ledtrad": "<p>Hur många brickor ligger bredvid den tomma rutan?</p>",
+        "ledtrad": "<p>Räkna brickorna som ligger direkt ovanför, under, till vänster och till höger om mitten.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -6387,7 +6387,7 @@ window.BANKAI = [
       },
       {
         "fraga": "<p>Hur många drag finns när den tomma rutan ligger i ett hörn?</p>",
-        "ledtrad": "<p>Hur många brickor ligger bredvid den tomma rutan?</p>",
+        "ledtrad": "<p>I ett hörn saknas grannar åt två håll. Räkna brickorna som ligger direkt bredvid hörnet.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -6408,7 +6408,7 @@ window.BANKAI = [
       },
       {
         "fraga": "<p>Hur många drag finns när den tomma rutan ligger mitt på en kant?</p>",
-        "ledtrad": "<p>Hur många brickor ligger bredvid den tomma rutan?</p>",
+        "ledtrad": "<p>Mitt på en kant saknas en granne åt ett håll. Räkna brickorna som ligger direkt bredvid.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -6709,7 +6709,7 @@ window.BANKAI = [
     "spelDelar": [
       {
         "fraga": "<p>Vilket exempel, A–D, hör till varje begrepp 1–4?</p>",
-        "ledtrad": "<p>Ett tillstånd beskriver ett läge, en handling ändrar läget, måltestet avgör om man är framme och vägkostnaden mäter vad vägen kostar.</p>",
+        "ledtrad": "<p>Tänk på bilresan: var bilen är, vad föraren gör, frågan om resan är slut och vad hela resan kostar i tid.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -6820,7 +6820,7 @@ window.BANKAI = [
     "spelDelar": [
       {
         "fraga": "<p>Vilket exempel, A–D, hör till varje begrepp 1–4?</p>",
-        "ledtrad": "<p>Ett tillstånd beskriver ett läge, en handling ändrar läget, måltestet avgör om man är framme och vägkostnaden mäter vad vägen kostar.</p>",
+        "ledtrad": "<p>Tänk på pusslet: hur brickorna ligger, vad ett drag gör, frågan om pusslet är löst och vad hela lösningen kostar.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -8195,7 +8195,7 @@ window.BANKAI = [
     "spelDelar": [
       {
         "fraga": "<p>I vilken ordning ska raderna stå?</p>",
-        "ledtrad": "<p>Vad måste finnas innan något kan tas ut? Vad görs med noden som tas ut?</p>",
+        "ledtrad": "<p>Kön måste ha en nod innan något kan tas ut. Vad händer med den uttagna noden: kontrolleras den först, eller läggs grannarna in först?</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 2,
@@ -8259,7 +8259,7 @@ window.BANKAI = [
     "spelDelar": [
       {
         "fraga": "<p>I vilken ordning ska raderna stå?</p>",
-        "ledtrad": "<p>Vad måste finnas innan något kan tas ut? Vad görs med noden som tas ut?</p>",
+        "ledtrad": "<p>Stacken måste ha startnoden innan något kan tas ut. Sedan tas den översta ut och kontrolleras. Vad händer sist i varje varv?</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 2,
@@ -13038,7 +13038,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilken nod tas ut som tredje nod med stacken?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första uttaget tar R</p><p>R ligger överst. Sedan läggs S in överst.</p></li><li><p class=\"facit-rubrik\">De tre sista uttagen</p><p>S, sedan Q och sist P.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Noden Q.</p><ul><li><strong>Noden P:</strong> P ligger nederst och tas ut sist.</li><li><strong>Noden Q:</strong> Efter R och S ligger Q överst.</li><li><strong>Noden R:</strong> R låg överst vid det första uttaget och togs ut först.</li><li><strong>Noden S:</strong> S tas ut som andra nod.</li></ul></div>",
-        "ledtrad": "<p>Skriv upp stacken efter varje steg.</p>",
+        "ledtrad": "<p>Skriv upp stacken efter varje steg. Den översta noden tas ut först. Räkna uttagen från början av stegen.</p>",
         "alternativ": [
           {
             "txt": "Noden P",
@@ -18985,7 +18985,7 @@ window.BANKAI = [
         "fraga": "<p>I vilken ordning tas noderna ut?</p>",
         "kgInstruktion": "Skriv noderna i ordning, åtskilda med kommatecken.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den nod som står först tas ut vid varje uttag</p><table class=\"data\"><thead><tr><th style=\"text-align:left\">Steg</th><th style=\"text-align:left\">Kön, först till vänster</th></tr></thead><tbody><tr><td style=\"text-align:left\">Lägg in D</td><td style=\"text-align:left\">Q, E, G, D</td></tr><tr><td style=\"text-align:left\">Ta ut (Q)</td><td style=\"text-align:left\">E, G, D</td></tr><tr><td style=\"text-align:left\">Lägg in X</td><td style=\"text-align:left\">E, G, D, X</td></tr><tr><td style=\"text-align:left\">Ta ut (E)</td><td style=\"text-align:left\">G, D, X</td></tr><tr><td style=\"text-align:left\">Ta ut (G)</td><td style=\"text-align:left\">D, X</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Q, E, G.</p></div>",
-        "ledtrad": "<p>Skriv upp kön efter varje steg.</p>",
+        "ledtrad": "<p>Q står först i skrivarkön. Nya utskrifter ställs sist. Skriv upp kön efter varje steg.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -19006,7 +19006,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilken nod står först i kön när stegen är gjorda?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvar i kön</p><p>D, X (först till vänster).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Noden D.</p><ul><li><strong>Noden D:</strong> D ligger först bland noderna som är kvar: D, X.</li><li><strong>Noden E:</strong> E har redan tagits ut och finns inte kvar i kön.</li><li><strong>Noden Q:</strong> Q har redan tagits ut och finns inte kvar i kön.</li><li><strong>Noden X:</strong> X finns kvar, men efter D.</li></ul></div>",
-        "ledtrad": "<p>Vilka noder är kvar efter alla steg?</p>",
+        "ledtrad": "<p>Efter alla steg är tre utskrifter borta. Vilka två är kvar, och vilken lades in först?</p>",
         "alternativ": [
           {
             "txt": "Noden D",
@@ -19095,7 +19095,7 @@ window.BANKAI = [
         "fraga": "<p>I vilken ordning tas noderna ut?</p>",
         "kgInstruktion": "Skriv noderna i ordning, åtskilda med kommatecken.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den översta noden tas ut vid varje uttag</p><table class=\"data\"><thead><tr><th style=\"text-align:left\">Steg</th><th style=\"text-align:left\">Stacken nerifrån och upp</th></tr></thead><tbody><tr><td style=\"text-align:left\">Lägg in J</td><td style=\"text-align:left\">U, Z, C, J</td></tr><tr><td style=\"text-align:left\">Ta ut (J)</td><td style=\"text-align:left\">U, Z, C</td></tr><tr><td style=\"text-align:left\">Lägg in X</td><td style=\"text-align:left\">U, Z, C, X</td></tr><tr><td style=\"text-align:left\">Lägg in N</td><td style=\"text-align:left\">U, Z, C, X, N</td></tr><tr><td style=\"text-align:left\">Ta ut (N)</td><td style=\"text-align:left\">U, Z, C, X</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> J, N.</p></div>",
-        "ledtrad": "<p>Skriv upp stacken efter varje steg.</p>",
+        "ledtrad": "<p>J läggs överst i ångrastacken och tas ut direkt. Fortsätt och skriv upp stacken efter varje steg.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -19116,7 +19116,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilken nod ligger överst i stacken när stegen är gjorda?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvar i stacken</p><p>U, Z, C, X (nerifrån och upp).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Noden X.</p><ul><li><strong>Noden C:</strong> C finns kvar, men under X.</li><li><strong>Noden U:</strong> U finns kvar, men under X.</li><li><strong>Noden X:</strong> X ligger överst bland noderna som är kvar: U, Z, C, X.</li><li><strong>Noden Z:</strong> Z finns kvar, men under X.</li></ul></div>",
-        "ledtrad": "<p>Vilka noder är kvar efter alla steg?</p>",
+        "ledtrad": "<p>C, Z och U ligger kvar under de nya stegen. Vilket steg lades in senast och togs inte ut?</p>",
         "alternativ": [
           {
             "txt": "Noden C",
@@ -19205,7 +19205,7 @@ window.BANKAI = [
         "fraga": "<p>I vilken ordning tas noderna ut?</p>",
         "kgInstruktion": "Skriv noderna i ordning, åtskilda med kommatecken.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den nod som står först tas ut vid varje uttag</p><table class=\"data\"><thead><tr><th style=\"text-align:left\">Steg</th><th style=\"text-align:left\">Kön, först till vänster</th></tr></thead><tbody><tr><td style=\"text-align:left\">Lägg in G</td><td style=\"text-align:left\">S, N, P, G</td></tr><tr><td style=\"text-align:left\">Ta ut (S)</td><td style=\"text-align:left\">N, P, G</td></tr><tr><td style=\"text-align:left\">Lägg in A</td><td style=\"text-align:left\">N, P, G, A</td></tr><tr><td style=\"text-align:left\">Ta ut (N)</td><td style=\"text-align:left\">P, G, A</td></tr><tr><td style=\"text-align:left\">Lägg in Y</td><td style=\"text-align:left\">P, G, A, Y</td></tr><tr><td style=\"text-align:left\">Ta ut (P)</td><td style=\"text-align:left\">G, A, Y</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> S, N, P.</p></div>",
-        "ledtrad": "<p>Skriv upp kön efter varje steg.</p>",
+        "ledtrad": "<p>S står först vid kassan. Nya kunder ställer sig sist. Skriv upp kön efter varje steg.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -19226,7 +19226,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilken nod står först i kön när stegen är gjorda?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvar i kön</p><p>G, A, Y (först till vänster).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Noden G.</p><ul><li><strong>Noden A:</strong> A finns kvar, men efter G.</li><li><strong>Noden G:</strong> G ligger först bland noderna som är kvar: G, A, Y.</li><li><strong>Noden P:</strong> P har redan tagits ut och finns inte kvar i kön.</li><li><strong>Noden S:</strong> S har redan tagits ut och finns inte kvar i kön.</li></ul></div>",
-        "ledtrad": "<p>Vilka noder är kvar efter alla steg?</p>",
+        "ledtrad": "<p>Tre kunder har gått. Vilka står kvar, och vem kom först av dem?</p>",
         "alternativ": [
           {
             "txt": "Noden A",
@@ -19315,7 +19315,7 @@ window.BANKAI = [
         "fraga": "<p>I vilken ordning tas noderna ut?</p>",
         "kgInstruktion": "Skriv noderna i ordning, åtskilda med kommatecken.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den översta noden tas ut vid varje uttag</p><table class=\"data\"><thead><tr><th style=\"text-align:left\">Steg</th><th style=\"text-align:left\">Stacken nerifrån och upp</th></tr></thead><tbody><tr><td style=\"text-align:left\">Lägg in U</td><td style=\"text-align:left\">D, V, M, U</td></tr><tr><td style=\"text-align:left\">Lägg in P</td><td style=\"text-align:left\">D, V, M, U, P</td></tr><tr><td style=\"text-align:left\">Ta ut (P)</td><td style=\"text-align:left\">D, V, M, U</td></tr><tr><td style=\"text-align:left\">Lägg in X</td><td style=\"text-align:left\">D, V, M, U, X</td></tr><tr><td style=\"text-align:left\">Ta ut (X)</td><td style=\"text-align:left\">D, V, M, U</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> P, X.</p></div>",
-        "ledtrad": "<p>Skriv upp stacken efter varje steg.</p>",
+        "ledtrad": "<p>U och P läggs överst i stapeln. Den låda som ligger överst tas ut först. Skriv upp stacken efter varje steg.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -19336,7 +19336,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilken nod ligger överst i stacken när stegen är gjorda?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvar i stacken</p><p>D, V, M, U (nerifrån och upp).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Noden U.</p><ul><li><strong>Noden M:</strong> M finns kvar, men under U.</li><li><strong>Noden P:</strong> P har redan tagits ut och finns inte kvar i stacken.</li><li><strong>Noden U:</strong> U ligger överst bland noderna som är kvar: D, V, M, U.</li><li><strong>Noden X:</strong> X har redan tagits ut och finns inte kvar i stacken.</li></ul></div>",
-        "ledtrad": "<p>Vilka noder är kvar efter alla steg?</p>",
+        "ledtrad": "<p>Vilka nya lådor har lagts in men inte tagits ut? Den som lades in sist av dem ligger överst.</p>",
         "alternativ": [
           {
             "txt": "Noden M",
@@ -19425,7 +19425,7 @@ window.BANKAI = [
         "fraga": "<p>I vilken ordning tas noderna ut?</p>",
         "kgInstruktion": "Skriv noderna i ordning, åtskilda med kommatecken.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den nod som står först tas ut vid varje uttag</p><table class=\"data\"><thead><tr><th style=\"text-align:left\">Steg</th><th style=\"text-align:left\">Kön, först till vänster</th></tr></thead><tbody><tr><td style=\"text-align:left\">Lägg in S</td><td style=\"text-align:left\">J, Y, U, S</td></tr><tr><td style=\"text-align:left\">Ta ut (J)</td><td style=\"text-align:left\">Y, U, S</td></tr><tr><td style=\"text-align:left\">Lägg in N</td><td style=\"text-align:left\">Y, U, S, N</td></tr><tr><td style=\"text-align:left\">Lägg in W</td><td style=\"text-align:left\">Y, U, S, N, W</td></tr><tr><td style=\"text-align:left\">Ta ut (Y)</td><td style=\"text-align:left\">U, S, N, W</td></tr><tr><td style=\"text-align:left\">Ta ut (U)</td><td style=\"text-align:left\">S, N, W</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> J, Y, U.</p></div>",
-        "ledtrad": "<p>Skriv upp kön efter varje steg.</p>",
+        "ledtrad": "<p>J står först i serverns kö. Nya meddelanden ställs sist. Skriv upp kön efter varje steg.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -19446,7 +19446,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilken nod står först i kön när stegen är gjorda?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvar i kön</p><p>S, N, W (först till vänster).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Noden S.</p><ul><li><strong>Noden S:</strong> S ligger först bland noderna som är kvar: S, N, W.</li><li><strong>Noden U:</strong> U har redan tagits ut och finns inte kvar i kön.</li><li><strong>Noden W:</strong> W finns kvar, men efter S.</li><li><strong>Noden Y:</strong> Y har redan tagits ut och finns inte kvar i kön.</li></ul></div>",
-        "ledtrad": "<p>Vilka noder är kvar efter alla steg?</p>",
+        "ledtrad": "<p>Tre meddelanden har hanterats. Vilka står kvar, och vilket kom in först av dem?</p>",
         "alternativ": [
           {
             "txt": "Noden S",
@@ -19535,7 +19535,7 @@ window.BANKAI = [
         "fraga": "<p>I vilken ordning tas noderna ut?</p>",
         "kgInstruktion": "Skriv noderna i ordning, åtskilda med kommatecken.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den översta noden tas ut vid varje uttag</p><table class=\"data\"><thead><tr><th style=\"text-align:left\">Steg</th><th style=\"text-align:left\">Stacken nerifrån och upp</th></tr></thead><tbody><tr><td style=\"text-align:left\">Lägg in K</td><td style=\"text-align:left\">G, H, W, K</td></tr><tr><td style=\"text-align:left\">Ta ut (K)</td><td style=\"text-align:left\">G, H, W</td></tr><tr><td style=\"text-align:left\">Lägg in A</td><td style=\"text-align:left\">G, H, W, A</td></tr><tr><td style=\"text-align:left\">Lägg in U</td><td style=\"text-align:left\">G, H, W, A, U</td></tr><tr><td style=\"text-align:left\">Ta ut (U)</td><td style=\"text-align:left\">G, H, W, A</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> K, U.</p></div>",
-        "ledtrad": "<p>Skriv upp stacken efter varje steg.</p>",
+        "ledtrad": "<p>Bakåtknappen tar alltid den senast sparade sidan. Skriv upp stacken efter varje steg, med början på K.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -19556,7 +19556,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilken nod ligger överst i stacken när stegen är gjorda?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvar i stacken</p><p>G, H, W, A (nerifrån och upp).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Noden A.</p><ul><li><strong>Noden A:</strong> A ligger överst bland noderna som är kvar: G, H, W, A.</li><li><strong>Noden G:</strong> G finns kvar, men under A.</li><li><strong>Noden K:</strong> K har redan tagits ut och finns inte kvar i stacken.</li><li><strong>Noden U:</strong> U har redan tagits ut och finns inte kvar i stacken.</li></ul></div>",
-        "ledtrad": "<p>Vilka noder är kvar efter alla steg?</p>",
+        "ledtrad": "<p>Vilka nya sidor har sparats men inte tagits ut? Den som sparades sist av dem ligger överst.</p>",
         "alternativ": [
           {
             "txt": "Noden A",
@@ -27746,7 +27746,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vägen D1 → C1 → B1 → B2 → B3 → B4 → C4 → C5 → C6 → D6 → E6 → E7 har lika många steg som den billigaste vägen. Vad kostar den?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Summera kostnaderna längs vägen</p><p>1 + 1 + 1 + 3 + 1 + 1 + 3 + 3 + 1 + 1 + 1 = 17.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 17.</p><figure class=\"labyrintvagar\" style=\"margin:0.65em 0;color:#162438;background:#fff;padding:0.6em\"><div style=\"display:flex;flex-wrap:wrap;gap:1em\"><div style=\"flex:1 1 155px;max-width:235px\"><strong style=\"display:block\">Girig bäst först</strong><span style=\"display:block\">11 steg · kostnad 17</span><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 176 132\" style=\"display:block;width:100%;height:auto\" role=\"img\" aria-label=\"Girig bäst först · 11 steg · kostnad 17\"><title>Girig bäst först · 11 steg · kostnad 17</title><text x=\"29\" y=\"12\" text-anchor=\"middle\" font-size=\"10\">1</text><text x=\"51\" y=\"12\" text-anchor=\"middle\" font-size=\"10\">2</text><text x=\"73\" y=\"12\" text-anchor=\"middle\" font-size=\"10\">3</text><text x=\"95\" y=\"12\" text-anchor=\"middle\" font-size=\"10\">4</text><text x=\"117\" y=\"12\" text-anchor=\"middle\" font-size=\"10\">5</text><text x=\"139\" y=\"12\" text-anchor=\"middle\" font-size=\"10\">6</text><text x=\"161\" y=\"12\" text-anchor=\"middle\" font-size=\"10\">7</text><text x=\"8\" y=\"33\" text-anchor=\"middle\" font-size=\"10\">A</text><rect x=\"18\" y=\"18\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"40\" y=\"18\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"62\" y=\"18\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"84\" y=\"18\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"106\" y=\"18\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"128\" y=\"18\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#d6b98c\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"150\" y=\"18\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><text x=\"8\" y=\"55\" text-anchor=\"middle\" font-size=\"10\">B</text><rect x=\"18\" y=\"40\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"40\" y=\"40\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"62\" y=\"40\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#d6b98c\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"84\" y=\"40\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"106\" y=\"40\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"128\" y=\"40\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"150\" y=\"40\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><text x=\"8\" y=\"77\" text-anchor=\"middle\" font-size=\"10\">C</text><rect x=\"18\" y=\"62\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"40\" y=\"62\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"62\" y=\"62\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"84\" y=\"62\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"106\" y=\"62\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#d6b98c\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"128\" y=\"62\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#d6b98c\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"150\" y=\"62\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><text x=\"8\" y=\"99\" text-anchor=\"middle\" font-size=\"10\">D</text><rect x=\"18\" y=\"84\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#22a05a\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"40\" y=\"84\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"62\" y=\"84\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"84\" y=\"84\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"106\" y=\"84\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"128\" y=\"84\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"150\" y=\"84\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><text x=\"8\" y=\"121\" text-anchor=\"middle\" font-size=\"10\">E</text><rect x=\"18\" y=\"106\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"40\" y=\"106\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"62\" y=\"106\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"84\" y=\"106\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"106\" y=\"106\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"128\" y=\"106\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"150\" y=\"106\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#d94343\" stroke=\"#64748b\" stroke-width=\".65\"/><polyline points=\"28,94 28,72 28,50 50,50 72,50 94,50 94,72 116,72 138,72 138,94 138,116 160,116\" fill=\"none\" stroke=\"#183659\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"145\" y=\"26\" text-anchor=\"middle\" font-size=\"8\" font-weight=\"bold\">3</text><text x=\"79\" y=\"48\" text-anchor=\"middle\" font-size=\"8\" font-weight=\"bold\">3</text><text x=\"123\" y=\"70\" text-anchor=\"middle\" font-size=\"8\" font-weight=\"bold\">3</text><text x=\"145\" y=\"70\" text-anchor=\"middle\" font-size=\"8\" font-weight=\"bold\">3</text></svg></div><div style=\"flex:1 1 155px;max-width:235px\"><strong style=\"display:block\">A*</strong><span style=\"display:block\">11 steg · kostnad 13</span><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 176 132\" style=\"display:block;width:100%;height:auto\" role=\"img\" aria-label=\"A* · 11 steg · kostnad 13\"><title>A* · 11 steg · kostnad 13</title><text x=\"29\" y=\"12\" text-anchor=\"middle\" font-size=\"10\">1</text><text x=\"51\" y=\"12\" text-anchor=\"middle\" font-size=\"10\">2</text><text x=\"73\" y=\"12\" text-anchor=\"middle\" font-size=\"10\">3</text><text x=\"95\" y=\"12\" text-anchor=\"middle\" font-size=\"10\">4</text><text x=\"117\" y=\"12\" text-anchor=\"middle\" font-size=\"10\">5</text><text x=\"139\" y=\"12\" text-anchor=\"middle\" font-size=\"10\">6</text><text x=\"161\" y=\"12\" text-anchor=\"middle\" font-size=\"10\">7</text><text x=\"8\" y=\"33\" text-anchor=\"middle\" font-size=\"10\">A</text><rect x=\"18\" y=\"18\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"40\" y=\"18\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"62\" y=\"18\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"84\" y=\"18\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"106\" y=\"18\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"128\" y=\"18\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#d6b98c\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"150\" y=\"18\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><text x=\"8\" y=\"55\" text-anchor=\"middle\" font-size=\"10\">B</text><rect x=\"18\" y=\"40\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"40\" y=\"40\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"62\" y=\"40\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#d6b98c\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"84\" y=\"40\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"106\" y=\"40\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"128\" y=\"40\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"150\" y=\"40\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><text x=\"8\" y=\"77\" text-anchor=\"middle\" font-size=\"10\">C</text><rect x=\"18\" y=\"62\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"40\" y=\"62\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"62\" y=\"62\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"84\" y=\"62\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"106\" y=\"62\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#d6b98c\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"128\" y=\"62\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#d6b98c\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"150\" y=\"62\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><text x=\"8\" y=\"99\" text-anchor=\"middle\" font-size=\"10\">D</text><rect x=\"18\" y=\"84\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#22a05a\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"40\" y=\"84\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"62\" y=\"84\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"84\" y=\"84\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"106\" y=\"84\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"128\" y=\"84\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"150\" y=\"84\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><text x=\"8\" y=\"121\" text-anchor=\"middle\" font-size=\"10\">E</text><rect x=\"18\" y=\"106\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"40\" y=\"106\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"62\" y=\"106\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"84\" y=\"106\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"106\" y=\"106\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"128\" y=\"106\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"150\" y=\"106\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#d94343\" stroke=\"#64748b\" stroke-width=\".65\"/><polyline points=\"28,94 28,72 28,50 50,50 72,50 94,50 94,72 94,94 94,116 116,116 138,116 160,116\" fill=\"none\" stroke=\"#183659\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"145\" y=\"26\" text-anchor=\"middle\" font-size=\"8\" font-weight=\"bold\">3</text><text x=\"79\" y=\"48\" text-anchor=\"middle\" font-size=\"8\" font-weight=\"bold\">3</text><text x=\"123\" y=\"70\" text-anchor=\"middle\" font-size=\"8\" font-weight=\"bold\">3</text><text x=\"145\" y=\"70\" text-anchor=\"middle\" font-size=\"8\" font-weight=\"bold\">3</text></svg></div></div><figcaption>Den mörka linjen visar vägen till mål. Siffrorna anger kostnaden för att gå in i terrängrutorna.</figcaption></figure><ul><li><strong>11:</strong> Det är antalet steg. Lerrutorna kostar mer än 1.</li><li><strong>13:</strong> Det är den billigaste vägens kostnad, men den här vägen går genom dyr terräng.</li><li><strong>17:</strong> Rätt: 1 + 1 + 1 + 3 + 1 + 1 + 3 + 3 + 1 + 1 + 1 = 17.</li><li><strong>18:</strong> Räkna kostnaden för varje ruta du går in i en gång till.</li></ul></div>",
-        "ledtrad": "<p>Lägg ihop kostnaden för varje ruta du går in i.</p>",
+        "ledtrad": "<p>Markera vägen i figuren och leta upp rutorna med talet 3 längs den, till exempel B3. Start räknas inte, och övriga rutor kostar 1.</p>",
         "alternativ": [
           {
             "txt": "11",
@@ -28636,7 +28636,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket f(n)-värde har ruta Q?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">f(n) = g(n) + h(n)</p><p>Q: 6 + 3 = 9.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9.</p></div>",
-        "ledtrad": "<p>Lägg ihop g(n) och h(n).</p>",
+        "ledtrad": "<p>f(n) = g(n) + h(n). Läs Q:s två värden i tabellen.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -30503,7 +30503,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vad kostar vägen D1 → C1 → B1 → B2 → B3 → A3 → A4 → A5 → A6 → B6 → C6?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Summera kostnaderna</p><p>1 + 1 + 1 + 1 + 1 + 3 + 1 + 1 + 1 + 1 = 12.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12.</p></div>",
-        "ledtrad": "<p>Lägg ihop kostnaden för varje ruta du går in i.</p>",
+        "ledtrad": "<p>Följ vägen upp i kolumn 1 och över rad A. Vilken ruta i rad A har ett tal? Start räknas inte.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 3,
@@ -31575,7 +31575,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vad kostar väg 1?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Summera kostnaderna</p><p>1 + 1 + 1 + 1 + 1 + 1 + 1 + 4 + 1 + 1 + 1 = 14.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 14.</p></div>",
-        "ledtrad": "<p>Lägg ihop kostnaden för varje ruta du går in i.</p>",
+        "ledtrad": "<p>Väg 1 går genom rad D åt höger. Vilken av dess rutor har ett tal? Räkna resten som 1.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 3,
@@ -34500,7 +34500,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket f(n)-värde har noden B?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">f(n) = g(n) + h(n)</p><p>f(n) = 5 + 3 = 8.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8.</p></div>",
-        "ledtrad": "<p>Lägg ihop g(n) och h(n).</p>",
+        "ledtrad": "<p>Läs B:s värden i tabellen och använd f(n) = g(n) + h(n).</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -34914,7 +34914,7 @@ window.BANKAI = [
         "fraga": "<p>I vilken ordning tas de tre noderna ut?</p>",
         "kgInstruktion": "Skriv noderna i ordning, åtskilda med kommatecken.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägst värde vid varje uttag</p><table class=\"data\"><thead><tr><th style=\"text-align:left\">Tas ut</th><th style=\"text-align:left\">Kvar i kön</th></tr></thead><tbody><tr><td style=\"text-align:left\">U(3)</td><td style=\"text-align:left\">V(4), C(7)</td></tr><tr><td style=\"text-align:left\">A(1)</td><td style=\"text-align:left\">N(2), V(4), C(7)</td></tr><tr><td style=\"text-align:left\">N(2)</td><td style=\"text-align:left\">V(4), C(7)</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> U, A, N.</p></div>",
-        "ledtrad": "<p>Vid varje uttag: leta upp lägst värde bland noderna som finns i kön just då.</p>",
+        "ledtrad": "<p>Vid varje uttag tas beställningen med minst antal dagar kvar bland dem som ligger i kön just då. N och A läggs in först efter det första uttaget.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -34935,7 +34935,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket värde har den nod som tas ut sist?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tredje uttaget</p><p>N har värdet 2.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div>",
-        "ledtrad": "<p>Vilken nod tas ut vid det tredje uttaget?</p>",
+        "ledtrad": "<p>Vilken beställning tas ut vid det tredje uttaget? Läs talet inom parentes.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -34956,7 +34956,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket är det lägsta värdet bland noderna som är kvar efter alla steg?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvar i kön</p><p>V(4), C(7). Lägst är 4.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4.</p></div>",
-        "ledtrad": "<p>Vilka två noder har inte tagits ut?</p>",
+        "ledtrad": "<p>Två beställningar är kvar i tvätteriet efter stegen. Vilken av dem har minst antal dagar kvar?</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -35029,7 +35029,7 @@ window.BANKAI = [
         "fraga": "<p>I vilken ordning tas de tre noderna ut?</p>",
         "kgInstruktion": "Skriv noderna i ordning, åtskilda med kommatecken.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägst värde vid varje uttag</p><table class=\"data\"><thead><tr><th style=\"text-align:left\">Tas ut</th><th style=\"text-align:left\">Kvar i kön</th></tr></thead><tbody><tr><td style=\"text-align:left\">Q(2)</td><td style=\"text-align:left\">E(8), Z(9)</td></tr><tr><td style=\"text-align:left\">N(4)</td><td style=\"text-align:left\">T(6), E(8), Z(9)</td></tr><tr><td style=\"text-align:left\">T(6)</td><td style=\"text-align:left\">E(8), Z(9)</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Q, N, T.</p></div>",
-        "ledtrad": "<p>Vid varje uttag: leta upp lägst värde bland noderna som finns i kön just då.</p>",
+        "ledtrad": "<p>Den patient som har lägst tal tas först, men bara bland dem som redan väntar. N och T kommer först efter det första uttaget.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -35050,7 +35050,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket värde har den nod som tas ut sist?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tredje uttaget</p><p>T har värdet 6.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6.</p></div>",
-        "ledtrad": "<p>Vilken nod tas ut vid det tredje uttaget?</p>",
+        "ledtrad": "<p>Vilken patient tas in vid det tredje uttaget hos tandläkaren? Läs talet inom parentes.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -35071,7 +35071,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket är det lägsta värdet bland noderna som är kvar efter alla steg?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvar i kön</p><p>E(8), Z(9). Lägst är 8.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8.</p></div>",
-        "ledtrad": "<p>Vilka två noder har inte tagits ut?</p>",
+        "ledtrad": "<p>Två patienter väntar kvar efter stegen. Vilken av dem har lägst tal?</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -35144,7 +35144,7 @@ window.BANKAI = [
         "fraga": "<p>I vilken ordning tas de tre noderna ut?</p>",
         "kgInstruktion": "Skriv noderna i ordning, åtskilda med kommatecken.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägst värde vid varje uttag</p><table class=\"data\"><thead><tr><th style=\"text-align:left\">Tas ut</th><th style=\"text-align:left\">Kvar i kön</th></tr></thead><tbody><tr><td style=\"text-align:left\">J(4)</td><td style=\"text-align:left\">C(7), H(9)</td></tr><tr><td style=\"text-align:left\">F(2)</td><td style=\"text-align:left\">D(6), C(7), H(9)</td></tr><tr><td style=\"text-align:left\">D(6)</td><td style=\"text-align:left\">C(7), H(9)</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> J, F, D.</p></div>",
-        "ledtrad": "<p>Vid varje uttag: leta upp lägst värde bland noderna som finns i kön just då.</p>",
+        "ledtrad": "<p>Roboten laddar det batteri som har minst laddning bland dem som väntar just då. F och D läggs in först efter det första uttaget.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -35165,7 +35165,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket värde har den nod som tas ut sist?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tredje uttaget</p><p>D har värdet 6.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6.</p></div>",
-        "ledtrad": "<p>Vilken nod tas ut vid det tredje uttaget?</p>",
+        "ledtrad": "<p>Vilket batteri laddas vid det tredje uttaget? Läs talet inom parentes.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -35186,7 +35186,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket är det lägsta värdet bland noderna som är kvar efter alla steg?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvar i kön</p><p>C(7), H(9). Lägst är 7.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7.</p></div>",
-        "ledtrad": "<p>Vilka två noder har inte tagits ut?</p>",
+        "ledtrad": "<p>Två batterier väntar kvar efter stegen. Vilket av dem har minst laddning?</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -35259,7 +35259,7 @@ window.BANKAI = [
         "fraga": "<p>I vilken ordning tas de tre noderna ut?</p>",
         "kgInstruktion": "Skriv noderna i ordning, åtskilda med kommatecken.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägst värde vid varje uttag</p><table class=\"data\"><thead><tr><th style=\"text-align:left\">Tas ut</th><th style=\"text-align:left\">Kvar i kön</th></tr></thead><tbody><tr><td style=\"text-align:left\">Y(2)</td><td style=\"text-align:left\">U(5), J(6)</td></tr><tr><td style=\"text-align:left\">H(4)</td><td style=\"text-align:left\">U(5), J(6), K(8)</td></tr><tr><td style=\"text-align:left\">U(5)</td><td style=\"text-align:left\">J(6), K(8)</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Y, H, U.</p></div>",
-        "ledtrad": "<p>Vid varje uttag: leta upp lägst värde bland noderna som finns i kön just då.</p>",
+        "ledtrad": "<p>Patienten med lägst prioritetstal tas först, bland dem som väntar just då. K och H kommer först efter det första uttaget.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -35280,7 +35280,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket värde har den nod som tas ut sist?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tredje uttaget</p><p>U har värdet 5.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5.</p></div>",
-        "ledtrad": "<p>Vilken nod tas ut vid det tredje uttaget?</p>",
+        "ledtrad": "<p>Vem på vårdcentralen tas in vid det tredje uttaget, och vilket prioritetstal har den personen?</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -35301,7 +35301,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket är det lägsta värdet bland noderna som är kvar efter alla steg?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvar i kön</p><p>J(6), K(8). Lägst är 6.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6.</p></div>",
-        "ledtrad": "<p>Vilka två noder har inte tagits ut?</p>",
+        "ledtrad": "<p>Två patienter väntar kvar på vårdcentralen. Vilken av dem har lägst prioritetstal?</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -36478,7 +36478,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vad kostar vägen B1 → A1 → A2 → A3 → A4 → A5 → A6?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lerrutor på vägen</p><p>A1, A3 kostar 3 var, 2 · 3 = 6.</p></li><li><p class=\"facit-rubrik\">Övriga rutor</p><p>4 rutor kostar 1 var. Totalt 10.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10.</p></div>",
-        "ledtrad": "<p>Start räknas inte. Varje ruta du går in i kostar 1 eller 3.</p>",
+        "ledtrad": "<p>Vägen går upp till A1 och längs hela rad A. Vilka av rutorna i rad A har talet 3? Start räknas inte.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 3,
@@ -36499,7 +36499,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vad kostar den billigaste vägen från start till mål?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En väg som undviker så mycket lera som möjligt</p><p>B1 → A1 → A2 → A3 → A4 → A5 → A6.</p></li><li><p class=\"facit-rubrik\">Summera rutorna: 10</p><p>Ingen annan väg kostar mindre.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10.</p></div>",
-        "ledtrad": "<p>Pröva vägar som går runt lerrutorna och jämför kostnaderna.</p>",
+        "ledtrad": "<p>Jämför vägen längs rad A med vägen ned genom kolumn 1 och längs rad D. Vilka lerrutor går var och en in i?</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 3,
@@ -36520,7 +36520,7 @@ window.BANKAI = [
       {
         "fraga": "<p>De kortaste vägarna i antal steg har 6 steg. Kostar någon av dem lika lite som den billigaste vägen?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Billigast bland de kortaste vägarna</p><p>Den billigaste vägen med 6 steg kostar 10.</p></li><li><p class=\"facit-rubrik\">Den billigaste vägen totalt kostar 10</p><p>Det är lika mycket, så en av de kortaste vägarna är också billigast.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, en av de kortaste vägarna är också billigast.</p><ul><li><strong>Ja, en av de kortaste vägarna är också billigast:</strong> En väg med 6 steg kostar 10, lika mycket som den billigaste.</li><li><strong>Nej, den billigaste vägen går en omväg runt leran:</strong> Ingen omväg behövs, en väg med 6 steg kostar redan 10.</li></ul></div>",
-        "ledtrad": "<p>Jämför kostnaden för den billigaste vägen med kostnaden för vägarna med färst steg.</p>",
+        "ledtrad": "<p>Vägen längs rad A är en av de kortaste. Jämför dess kostnad med den billigaste vägen.</p>",
         "alternativ": [
           {
             "txt": "Ja, en av de kortaste vägarna är också billigast",
@@ -36603,7 +36603,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vad kostar vägen C1 → C2 → C3 → C4 → B4 → A4 → A5 → A6?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lerrutor på vägen</p><p>A5 kostar 3 var, 1 · 3 = 3.</p></li><li><p class=\"facit-rubrik\">Övriga rutor</p><p>6 rutor kostar 1 var. Totalt 9.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9.</p></div>",
-        "ledtrad": "<p>Start räknas inte. Varje ruta du går in i kostar 1 eller 3.</p>",
+        "ledtrad": "<p>Vägen går längs rad C och upp genom kolumn 4. Vilken ruta i rad A kostar 3? Start räknas inte.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 3,
@@ -36624,7 +36624,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vad kostar den billigaste vägen från start till mål?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En väg som undviker så mycket lera som möjligt</p><p>C1 → C2 → C3 → C4 → C5 → C6 → B6 → A6.</p></li><li><p class=\"facit-rubrik\">Summera rutorna: 7</p><p>Ingen annan väg kostar mindre.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7.</p></div>",
-        "ledtrad": "<p>Pröva vägar som går runt lerrutorna och jämför kostnaderna.</p>",
+        "ledtrad": "<p>Lerrutorna ligger i A1, A5 och D6. Finns det en väg från C1 till A6 som inte går in i någon av dem?</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 3,
@@ -36645,7 +36645,7 @@ window.BANKAI = [
       {
         "fraga": "<p>De kortaste vägarna i antal steg har 7 steg. Kostar någon av dem lika lite som den billigaste vägen?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Billigast bland de kortaste vägarna</p><p>Den billigaste vägen med 7 steg kostar 7.</p></li><li><p class=\"facit-rubrik\">Den billigaste vägen totalt kostar 7</p><p>Det är lika mycket, så en av de kortaste vägarna är också billigast.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, en av de kortaste vägarna är också billigast.</p><figure class=\"labyrintvagar\" style=\"margin:0.65em 0;color:#162438;background:#fff;padding:0.6em\"><div style=\"display:flex;flex-wrap:wrap;gap:1em\"><div style=\"flex:1 1 155px;max-width:235px\"><strong style=\"display:block\">Girig bäst först</strong><span style=\"display:block\">7 steg · kostnad 9</span><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 154 110\" style=\"display:block;width:100%;height:auto\" role=\"img\" aria-label=\"Girig bäst först · 7 steg · kostnad 9\"><title>Girig bäst först · 7 steg · kostnad 9</title><text x=\"29\" y=\"12\" text-anchor=\"middle\" font-size=\"10\">1</text><text x=\"51\" y=\"12\" text-anchor=\"middle\" font-size=\"10\">2</text><text x=\"73\" y=\"12\" text-anchor=\"middle\" font-size=\"10\">3</text><text x=\"95\" y=\"12\" text-anchor=\"middle\" font-size=\"10\">4</text><text x=\"117\" y=\"12\" text-anchor=\"middle\" font-size=\"10\">5</text><text x=\"139\" y=\"12\" text-anchor=\"middle\" font-size=\"10\">6</text><text x=\"8\" y=\"33\" text-anchor=\"middle\" font-size=\"10\">A</text><rect x=\"18\" y=\"18\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#d6b98c\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"40\" y=\"18\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"62\" y=\"18\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"84\" y=\"18\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"106\" y=\"18\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#d6b98c\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"128\" y=\"18\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#d94343\" stroke=\"#64748b\" stroke-width=\".65\"/><text x=\"8\" y=\"55\" text-anchor=\"middle\" font-size=\"10\">B</text><rect x=\"18\" y=\"40\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"40\" y=\"40\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"62\" y=\"40\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"84\" y=\"40\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"106\" y=\"40\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"128\" y=\"40\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><text x=\"8\" y=\"77\" text-anchor=\"middle\" font-size=\"10\">C</text><rect x=\"18\" y=\"62\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#22a05a\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"40\" y=\"62\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"62\" y=\"62\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"84\" y=\"62\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"106\" y=\"62\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"128\" y=\"62\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><text x=\"8\" y=\"99\" text-anchor=\"middle\" font-size=\"10\">D</text><rect x=\"18\" y=\"84\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"40\" y=\"84\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"62\" y=\"84\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"84\" y=\"84\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"106\" y=\"84\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"128\" y=\"84\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#d6b98c\" stroke=\"#64748b\" stroke-width=\".65\"/><polyline points=\"28,72 50,72 72,72 94,72 94,50 94,28 116,28 138,28\" fill=\"none\" stroke=\"#183659\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"35\" y=\"26\" text-anchor=\"middle\" font-size=\"8\" font-weight=\"bold\">3</text><text x=\"123\" y=\"26\" text-anchor=\"middle\" font-size=\"8\" font-weight=\"bold\">3</text><text x=\"145\" y=\"92\" text-anchor=\"middle\" font-size=\"8\" font-weight=\"bold\">3</text></svg></div><div style=\"flex:1 1 155px;max-width:235px\"><strong style=\"display:block\">A*</strong><span style=\"display:block\">7 steg · kostnad 7</span><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 154 110\" style=\"display:block;width:100%;height:auto\" role=\"img\" aria-label=\"A* · 7 steg · kostnad 7\"><title>A* · 7 steg · kostnad 7</title><text x=\"29\" y=\"12\" text-anchor=\"middle\" font-size=\"10\">1</text><text x=\"51\" y=\"12\" text-anchor=\"middle\" font-size=\"10\">2</text><text x=\"73\" y=\"12\" text-anchor=\"middle\" font-size=\"10\">3</text><text x=\"95\" y=\"12\" text-anchor=\"middle\" font-size=\"10\">4</text><text x=\"117\" y=\"12\" text-anchor=\"middle\" font-size=\"10\">5</text><text x=\"139\" y=\"12\" text-anchor=\"middle\" font-size=\"10\">6</text><text x=\"8\" y=\"33\" text-anchor=\"middle\" font-size=\"10\">A</text><rect x=\"18\" y=\"18\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#d6b98c\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"40\" y=\"18\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"62\" y=\"18\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"84\" y=\"18\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"106\" y=\"18\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#d6b98c\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"128\" y=\"18\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#d94343\" stroke=\"#64748b\" stroke-width=\".65\"/><text x=\"8\" y=\"55\" text-anchor=\"middle\" font-size=\"10\">B</text><rect x=\"18\" y=\"40\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"40\" y=\"40\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"62\" y=\"40\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"84\" y=\"40\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"106\" y=\"40\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"128\" y=\"40\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><text x=\"8\" y=\"77\" text-anchor=\"middle\" font-size=\"10\">C</text><rect x=\"18\" y=\"62\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#22a05a\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"40\" y=\"62\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"62\" y=\"62\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"84\" y=\"62\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"106\" y=\"62\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"128\" y=\"62\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><text x=\"8\" y=\"99\" text-anchor=\"middle\" font-size=\"10\">D</text><rect x=\"18\" y=\"84\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"40\" y=\"84\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"62\" y=\"84\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"84\" y=\"84\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"106\" y=\"84\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"128\" y=\"84\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#d6b98c\" stroke=\"#64748b\" stroke-width=\".65\"/><polyline points=\"28,72 50,72 72,72 94,72 116,72 138,72 138,50 138,28\" fill=\"none\" stroke=\"#183659\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"35\" y=\"26\" text-anchor=\"middle\" font-size=\"8\" font-weight=\"bold\">3</text><text x=\"123\" y=\"26\" text-anchor=\"middle\" font-size=\"8\" font-weight=\"bold\">3</text><text x=\"145\" y=\"92\" text-anchor=\"middle\" font-size=\"8\" font-weight=\"bold\">3</text></svg></div></div><figcaption>Den mörka linjen visar vägen till mål. Siffrorna anger kostnaden för att gå in i terrängrutorna.</figcaption></figure><ul><li><strong>Ja, en av de kortaste vägarna är också billigast:</strong> En väg med 7 steg kostar 7, lika mycket som den billigaste.</li><li><strong>Nej, den billigaste vägen går en omväg runt leran:</strong> Ingen omväg behövs, en väg med 7 steg kostar redan 7.</li></ul></div>",
-        "ledtrad": "<p>Jämför kostnaden för den billigaste vägen med kostnaden för vägarna med färst steg.</p>",
+        "ledtrad": "<p>De kortaste vägarna har 7 steg. Räkna kostnaden för en av dem som undviker lerrutorna och jämför med den billigaste.</p>",
         "alternativ": [
           {
             "txt": "Ja, en av de kortaste vägarna är också billigast",
@@ -36728,7 +36728,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vad kostar vägen B1 → B2 → B3 → B4 → B5 → B6 → A6?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lerrutor på vägen</p><p>B2, B4, B5 kostar 3 var, 3 · 3 = 9.</p></li><li><p class=\"facit-rubrik\">Övriga rutor</p><p>3 rutor kostar 1 var. Totalt 12.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12.</p></div>",
-        "ledtrad": "<p>Start räknas inte. Varje ruta du går in i kostar 1 eller 3.</p>",
+        "ledtrad": "<p>Vägen går längs hela rad B. Hur många av rutorna där kostar 3?</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 3,
@@ -36749,7 +36749,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vad kostar den billigaste vägen från start till mål?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En väg som undviker så mycket lera som möjligt</p><p>B1 → B2 → B3 → B4 → B5 → B6 → A6.</p></li><li><p class=\"facit-rubrik\">Summera rutorna: 12</p><p>Ingen annan väg kostar mindre.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12.</p></div>",
-        "ledtrad": "<p>Pröva vägar som går runt lerrutorna och jämför kostnaderna.</p>",
+        "ledtrad": "<p>Alla vägar måste gå in i B2 och B5. Lönar det sig att gå runt B4 via rad D?</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 3,
@@ -36770,7 +36770,7 @@ window.BANKAI = [
       {
         "fraga": "<p>De kortaste vägarna i antal steg har 6 steg. Kostar någon av dem lika lite som den billigaste vägen?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Billigast bland de kortaste vägarna</p><p>Den billigaste vägen med 6 steg kostar 12.</p></li><li><p class=\"facit-rubrik\">Den billigaste vägen totalt kostar 12</p><p>Det är lika mycket, så en av de kortaste vägarna är också billigast.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, en av de kortaste vägarna är också billigast.</p><ul><li><strong>Ja, en av de kortaste vägarna är också billigast:</strong> En väg med 6 steg kostar 12, lika mycket som den billigaste.</li><li><strong>Nej, den billigaste vägen går en omväg runt leran:</strong> Ingen omväg behövs, en väg med 6 steg kostar redan 12.</li></ul></div>",
-        "ledtrad": "<p>Jämför kostnaden för den billigaste vägen med kostnaden för vägarna med färst steg.</p>",
+        "ledtrad": "<p>Den raka vägen längs rad B har bara 6 steg. Finns det någon billigare väg, eller är det den?</p>",
         "alternativ": [
           {
             "txt": "Ja, en av de kortaste vägarna är också billigast",
@@ -36853,7 +36853,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vad kostar vägen D1 → D2 → D3 → C3 → B3 → B4 → B5 → B6?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lerrutor på vägen</p><p>D2, C3, B3 kostar 3 var, 3 · 3 = 9.</p></li><li><p class=\"facit-rubrik\">Övriga rutor</p><p>4 rutor kostar 1 var. Totalt 13.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 13.</p></div>",
-        "ledtrad": "<p>Start räknas inte. Varje ruta du går in i kostar 1 eller 3.</p>",
+        "ledtrad": "<p>Markera vägen. I kolumn 2 och 3 finns flera lerrutor. Lägg ihop kostnaden ruta för ruta, utan start.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 3,
@@ -36874,7 +36874,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vad kostar den billigaste vägen från start till mål?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En väg som undviker så mycket lera som möjligt</p><p>D1 → D2 → D3 → D4 → D5 → C5 → B5 → B6.</p></li><li><p class=\"facit-rubrik\">Summera rutorna: 11</p><p>Ingen annan väg kostar mindre.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 11.</p></div>",
-        "ledtrad": "<p>Pröva vägar som går runt lerrutorna och jämför kostnaderna.</p>",
+        "ledtrad": "<p>Från start måste roboten gå in i en lerruta, D2 eller C1. Jämför vägen längs rad D och upp genom C5 med vägen genom C3.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 3,
@@ -36895,7 +36895,7 @@ window.BANKAI = [
       {
         "fraga": "<p>De kortaste vägarna i antal steg har 7 steg. Kostar någon av dem lika lite som den billigaste vägen?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Billigast bland de kortaste vägarna</p><p>Den billigaste vägen med 7 steg kostar 11.</p></li><li><p class=\"facit-rubrik\">Den billigaste vägen totalt kostar 11</p><p>Det är lika mycket, så en av de kortaste vägarna är också billigast.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, en av de kortaste vägarna är också billigast.</p><figure class=\"labyrintvagar\" style=\"margin:0.65em 0;color:#162438;background:#fff;padding:0.6em\"><div style=\"display:flex;flex-wrap:wrap;gap:1em\"><div style=\"flex:1 1 155px;max-width:235px\"><strong style=\"display:block\">Girig bäst först</strong><span style=\"display:block\">9 steg · kostnad 13</span><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 154 110\" style=\"display:block;width:100%;height:auto\" role=\"img\" aria-label=\"Girig bäst först · 9 steg · kostnad 13\"><title>Girig bäst först · 9 steg · kostnad 13</title><text x=\"29\" y=\"12\" text-anchor=\"middle\" font-size=\"10\">1</text><text x=\"51\" y=\"12\" text-anchor=\"middle\" font-size=\"10\">2</text><text x=\"73\" y=\"12\" text-anchor=\"middle\" font-size=\"10\">3</text><text x=\"95\" y=\"12\" text-anchor=\"middle\" font-size=\"10\">4</text><text x=\"117\" y=\"12\" text-anchor=\"middle\" font-size=\"10\">5</text><text x=\"139\" y=\"12\" text-anchor=\"middle\" font-size=\"10\">6</text><text x=\"8\" y=\"33\" text-anchor=\"middle\" font-size=\"10\">A</text><rect x=\"18\" y=\"18\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"40\" y=\"18\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"62\" y=\"18\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"84\" y=\"18\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"106\" y=\"18\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"128\" y=\"18\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><text x=\"8\" y=\"55\" text-anchor=\"middle\" font-size=\"10\">B</text><rect x=\"18\" y=\"40\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"40\" y=\"40\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"62\" y=\"40\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#d6b98c\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"84\" y=\"40\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"106\" y=\"40\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"128\" y=\"40\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#d94343\" stroke=\"#64748b\" stroke-width=\".65\"/><text x=\"8\" y=\"77\" text-anchor=\"middle\" font-size=\"10\">C</text><rect x=\"18\" y=\"62\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#d6b98c\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"40\" y=\"62\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"62\" y=\"62\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#d6b98c\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"84\" y=\"62\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"106\" y=\"62\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#d6b98c\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"128\" y=\"62\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><text x=\"8\" y=\"99\" text-anchor=\"middle\" font-size=\"10\">D</text><rect x=\"18\" y=\"84\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#22a05a\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"40\" y=\"84\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#d6b98c\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"62\" y=\"84\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"84\" y=\"84\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"106\" y=\"84\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"128\" y=\"84\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><polyline points=\"28,94 28,72 28,50 28,28 50,28 72,28 72,50 94,50 116,50 138,50\" fill=\"none\" stroke=\"#183659\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"79\" y=\"48\" text-anchor=\"middle\" font-size=\"8\" font-weight=\"bold\">3</text><text x=\"35\" y=\"70\" text-anchor=\"middle\" font-size=\"8\" font-weight=\"bold\">3</text><text x=\"79\" y=\"70\" text-anchor=\"middle\" font-size=\"8\" font-weight=\"bold\">3</text><text x=\"123\" y=\"70\" text-anchor=\"middle\" font-size=\"8\" font-weight=\"bold\">3</text><text x=\"57\" y=\"92\" text-anchor=\"middle\" font-size=\"8\" font-weight=\"bold\">3</text></svg></div><div style=\"flex:1 1 155px;max-width:235px\"><strong style=\"display:block\">A*</strong><span style=\"display:block\">7 steg · kostnad 11</span><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 154 110\" style=\"display:block;width:100%;height:auto\" role=\"img\" aria-label=\"A* · 7 steg · kostnad 11\"><title>A* · 7 steg · kostnad 11</title><text x=\"29\" y=\"12\" text-anchor=\"middle\" font-size=\"10\">1</text><text x=\"51\" y=\"12\" text-anchor=\"middle\" font-size=\"10\">2</text><text x=\"73\" y=\"12\" text-anchor=\"middle\" font-size=\"10\">3</text><text x=\"95\" y=\"12\" text-anchor=\"middle\" font-size=\"10\">4</text><text x=\"117\" y=\"12\" text-anchor=\"middle\" font-size=\"10\">5</text><text x=\"139\" y=\"12\" text-anchor=\"middle\" font-size=\"10\">6</text><text x=\"8\" y=\"33\" text-anchor=\"middle\" font-size=\"10\">A</text><rect x=\"18\" y=\"18\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"40\" y=\"18\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"62\" y=\"18\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"84\" y=\"18\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"106\" y=\"18\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"128\" y=\"18\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><text x=\"8\" y=\"55\" text-anchor=\"middle\" font-size=\"10\">B</text><rect x=\"18\" y=\"40\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"40\" y=\"40\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"62\" y=\"40\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#d6b98c\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"84\" y=\"40\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"106\" y=\"40\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"128\" y=\"40\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#d94343\" stroke=\"#64748b\" stroke-width=\".65\"/><text x=\"8\" y=\"77\" text-anchor=\"middle\" font-size=\"10\">C</text><rect x=\"18\" y=\"62\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#d6b98c\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"40\" y=\"62\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"62\" y=\"62\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#d6b98c\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"84\" y=\"62\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"106\" y=\"62\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#d6b98c\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"128\" y=\"62\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#334155\" stroke=\"#64748b\" stroke-width=\".65\"/><text x=\"8\" y=\"99\" text-anchor=\"middle\" font-size=\"10\">D</text><rect x=\"18\" y=\"84\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#22a05a\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"40\" y=\"84\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#d6b98c\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"62\" y=\"84\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"84\" y=\"84\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"106\" y=\"84\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><rect x=\"128\" y=\"84\" width=\"21\" height=\"21\" rx=\"2\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\".65\"/><polyline points=\"28,94 50,94 72,94 94,94 116,94 116,72 116,50 138,50\" fill=\"none\" stroke=\"#183659\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"79\" y=\"48\" text-anchor=\"middle\" font-size=\"8\" font-weight=\"bold\">3</text><text x=\"35\" y=\"70\" text-anchor=\"middle\" font-size=\"8\" font-weight=\"bold\">3</text><text x=\"79\" y=\"70\" text-anchor=\"middle\" font-size=\"8\" font-weight=\"bold\">3</text><text x=\"123\" y=\"70\" text-anchor=\"middle\" font-size=\"8\" font-weight=\"bold\">3</text><text x=\"57\" y=\"92\" text-anchor=\"middle\" font-size=\"8\" font-weight=\"bold\">3</text></svg></div></div><figcaption>Den mörka linjen visar vägen till mål. Siffrorna anger kostnaden för att gå in i terrängrutorna.</figcaption></figure><ul><li><strong>Ja, en av de kortaste vägarna är också billigast:</strong> En väg med 7 steg kostar 11, lika mycket som den billigaste.</li><li><strong>Nej, den billigaste vägen går en omväg runt leran:</strong> Ingen omväg behövs, en väg med 7 steg kostar redan 11.</li></ul></div>",
-        "ledtrad": "<p>Jämför kostnaden för den billigaste vägen med kostnaden för vägarna med färst steg.</p>",
+        "ledtrad": "<p>De kortaste vägarna har 7 steg. Räkna kostnaden för den som går via C5 och jämför med den billigaste.</p>",
         "alternativ": [
           {
             "txt": "Ja, en av de kortaste vägarna är också billigast",
@@ -37456,7 +37456,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Anta att k = 4. Vad kostar vägen S → A → M?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två kanter som kostar k</p><p>4 + 4 = 8.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8.</p></div>",
-        "ledtrad": "<p>Lägg ihop kanternas kostnader.</p>",
+        "ledtrad": "<p>Vägen S → A → M går längs två kanter som båda kostar k. Sätt k = 4.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -37477,7 +37477,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vad kostar vägen S → B → C → M?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tre kanter som kostar 2</p><p>2 + 2 + 2 = 6.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6.</p></div>",
-        "ledtrad": "<p>Lägg ihop kanternas kostnader.</p>",
+        "ledtrad": "<p>Vägen S → B → C → M går längs tre kanter. Vad kostar var och en enligt figuren?</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -38242,7 +38242,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vad kostar vägen D1 → D2 → D3 → C3 → B3 → A3 → A4 → A5 → A6?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kostnad för varje ruta på vägen</p><p>D2: 3, D3: 4, C3: 1, B3: 1, A3: 1, A4: 1, A5: 1, A6: 1.</p></li><li><p class=\"facit-rubrik\">Summa: 13</p><p>Start räknas inte.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 13.</p></div>",
-        "ledtrad": "<p>Lägg ihop kostnaden för varje ruta du går in i.</p>",
+        "ledtrad": "<p>Vägen börjar med två dyra rutor i rad D. Lägg ihop dem och 1 för varje annan ruta.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 3,
@@ -38263,7 +38263,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vad kostar den billigaste vägen från start till mål?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En väg som undviker de dyraste rutorna</p><p>D1 → C1 → B1 → A1 → A2 → A3 → A4 → A5 → A6.</p></li><li><p class=\"facit-rubrik\">Summa: 8</p><p>C1: 1, B1: 1, A1: 1, A2: 1, A3: 1, A4: 1, A5: 1, A6: 1.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8.</p></div>",
-        "ledtrad": "<p>Jämför några vägar och leta efter en väg runt de dyraste rutorna.</p>",
+        "ledtrad": "<p>Rutorna nära start i rad D är dyra. Finns det en väg till A6 som bara går genom rutor som kostar 1?</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 3,
@@ -38356,7 +38356,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vad kostar vägen A1 → A2 → A3 → A4 → A5 → A6 → B6?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kostnad för varje ruta på vägen</p><p>A2: 5, A3: 1, A4: 5, A5: 1, A6: 4, B6: 1.</p></li><li><p class=\"facit-rubrik\">Summa: 17</p><p>Start räknas inte.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 17.</p></div>",
-        "ledtrad": "<p>Lägg ihop kostnaden för varje ruta du går in i.</p>",
+        "ledtrad": "<p>Rad A har tre dyra rutor. Lägg ihop dem och rutorna som kostar 1, även B6.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 3,
@@ -38377,7 +38377,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vad kostar den billigaste vägen från start till mål?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En väg som undviker de dyraste rutorna</p><p>A1 → B1 → C1 → C2 → C3 → C4 → D4 → D5 → D6 → C6 → B6.</p></li><li><p class=\"facit-rubrik\">Summa: 10</p><p>B1: 1, C1: 1, C2: 1, C3: 1, C4: 1, D4: 1, D5: 1, D6: 1, C6: 1, B6: 1.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10.</p></div>",
-        "ledtrad": "<p>Jämför några vägar och leta efter en väg runt de dyraste rutorna.</p>",
+        "ledtrad": "<p>Gå runt de dyra rutorna i rad A. Finns det en väg ned genom kolumn 1 som bara går genom rutor som kostar 1?</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 3,
@@ -38470,7 +38470,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vad kostar vägen B1 → B2 → B3 → A3 → A4 → A5 → A6?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kostnad för varje ruta på vägen</p><p>B2: 1, B3: 1, A3: 5, A4: 5, A5: 3, A6: 1.</p></li><li><p class=\"facit-rubrik\">Summa: 16</p><p>Start räknas inte.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 16.</p></div>",
-        "ledtrad": "<p>Lägg ihop kostnaden för varje ruta du går in i.</p>",
+        "ledtrad": "<p>Vägen går upp i rad A vid kolumn 3. Vilka rutor i rad A har tal? Lägg ihop dem och resten.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 3,
@@ -38491,7 +38491,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vad kostar den billigaste vägen från start till mål?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En väg som undviker de dyraste rutorna</p><p>B1 → B2 → B3 → C3 → C4 → C5 → B5 → A5 → A6.</p></li><li><p class=\"facit-rubrik\">Summa: 10</p><p>B2: 1, B3: 1, C3: 1, C4: 1, C5: 1, B5: 1, A5: 3, A6: 1.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10.</p></div>",
-        "ledtrad": "<p>Jämför några vägar och leta efter en väg runt de dyraste rutorna.</p>",
+        "ledtrad": "<p>Alla vägar måste gå in i A5. Hur kommer du dit utan att gå genom A3 och A4?</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 3,
@@ -38584,7 +38584,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vad kostar vägen C1 → C2 → B2 → A2 → A3 → A4 → A5 → A6?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kostnad för varje ruta på vägen</p><p>C2: 1, B2: 5, A2: 3, A3: 5, A4: 3, A5: 1, A6: 1.</p></li><li><p class=\"facit-rubrik\">Summa: 19</p><p>Start räknas inte.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 19.</p></div>",
-        "ledtrad": "<p>Lägg ihop kostnaden för varje ruta du går in i.</p>",
+        "ledtrad": "<p>Vägen går upp genom B2 och längs rad A. Nästan alla rutor där har tal. Lägg ihop dem.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 3,
@@ -38605,7 +38605,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vad kostar den billigaste vägen från start till mål?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En väg som undviker de dyraste rutorna</p><p>C1 → C2 → C3 → C4 → B4 → A4 → A5 → A6.</p></li><li><p class=\"facit-rubrik\">Summa: 9</p><p>C2: 1, C3: 1, C4: 1, B4: 1, A4: 3, A5: 1, A6: 1.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9.</p></div>",
-        "ledtrad": "<p>Jämför några vägar och leta efter en väg runt de dyraste rutorna.</p>",
+        "ledtrad": "<p>Jämför två vägar från C4: upp genom kolumn 4 eller vidare åt höger genom C5. Vilken går in i billigast rutor?</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 3,
@@ -71739,7 +71739,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Ett e-postprogram tränas på 50 000 mejl som användare har märkt som ”spam” eller ”inte spam”. Vilken sorts inlärning är det?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Märkta exempel där svaret är en kategori</p><p>Varje mejl har en etikett med rätt kategori.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Övervakad inlärning (klassificering).</p><ul><li><strong>Övervakad inlärning (klassificering):</strong> Varje mejl har en etikett med rätt kategori.</li><li><strong>Övervakad inlärning (regression):</strong> Antalet mejl är ett tal. Det du ska förutsäga för ett nytt mejl är däremot en av två kategorier.</li><li><strong>Oövervakad inlärning:</strong> Användarna har redan märkt varje mejl. Programmet får alltså veta vad som är spam under träningen.</li><li><strong>Förstärkningsinlärning:</strong> Användarnas markeringar beskriver mejlen. De är inga belöningar för handlingar som programmet provar.</li></ul></div>",
-        "ledtrad": "<p>Finns det kända svar? Är svaret en kategori eller ett tal? Finns det belöningar?</p>",
+        "ledtrad": "<p>Användarna har redan märkt varje mejl. Är svaret ett tal eller en av två kategorier?</p>",
         "alternativ": [
           {
             "txt": "Övervakad inlärning (klassificering)",
@@ -71781,7 +71781,7 @@ window.BANKAI = [
       {
         "fraga": "<p>En mäklarfirma tränar en modell på 3 000 sålda bostäder med yta, läge och slutpris för att kunna förutsäga priset på nya bostäder. Vilken sorts inlärning är det?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Märkta exempel där svaret är ett tal</p><p>Priset är ett tal, och de sålda bostäderna har kända priser.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Övervakad inlärning (regression).</p><ul><li><strong>Övervakad inlärning (klassificering):</strong> En prisklass som ”billig” eller ”dyr” hade varit en kategori. Mäklaren vill ha ett belopp i kronor.</li><li><strong>Övervakad inlärning (regression):</strong> Priset är ett tal, och de sålda bostäderna har kända priser.</li><li><strong>Oövervakad inlärning:</strong> För varje såld bostad finns ett slutpris som modellen kan jämföra sin gissning med.</li><li><strong>Förstärkningsinlärning:</strong> Modellen får se tidigare försäljningar. Den provar inga bud för att få en belöning.</li></ul></div>",
-        "ledtrad": "<p>Finns det kända svar? Är svaret en kategori eller ett tal? Finns det belöningar?</p>",
+        "ledtrad": "<p>Slutpriset är känt för de sålda bostäderna. Är det som modellen ska förutsäga en kategori eller ett tal?</p>",
         "alternativ": [
           {
             "txt": "Övervakad inlärning (klassificering)",
@@ -71916,7 +71916,7 @@ window.BANKAI = [
       {
         "fraga": "<p>En robotdammsugare får pluspoäng när den suger upp damm och minuspoäng när den krockar. Efter många körningar har den lärt sig städa effektivt. Vilken sorts inlärning är det?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En agent provar handlingar och får belöning</p><p>Roboten provar handlingar och lär sig av poängen den får.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Förstärkningsinlärning.</p><ul><li><strong>Övervakad inlärning (klassificering):</strong> Ingen visar roboten vilken sväng som är rätt vid varje hinder. Den får veta hur det gick efter att den svängt.</li><li><strong>Övervakad inlärning (regression):</strong> Poängen är visserligen tal, men roboten ska lära sig hur den ska köra för att få fler poäng.</li><li><strong>Oövervakad inlärning:</strong> Roboten får återkoppling varje gång den krockar. Den letar alltså inte bara efter mönster i en samling körningar.</li><li><strong>Förstärkningsinlärning:</strong> Roboten provar handlingar och lär sig av poängen den får.</li></ul></div>",
-        "ledtrad": "<p>Finns det kända svar? Är svaret en kategori eller ett tal? Finns det belöningar?</p>",
+        "ledtrad": "<p>Ingen har gett dammsugaren rätta svar. Vad får den i stället efter varje handling?</p>",
         "alternativ": [
           {
             "txt": "Övervakad inlärning (klassificering)",
@@ -71958,7 +71958,7 @@ window.BANKAI = [
       {
         "fraga": "<p>En nyhetssajt låter en algoritm dela in 10 000 artiklar i grupper med liknande innehåll, utan att någon har bestämt vilka ämnen som finns. Vilken sorts inlärning är det?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Inga givna svar, algoritmen hittar grupper själv</p><p>Ingen artikel har en given etikett. Grupperna hittas i datan.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Oövervakad inlärning.</p><ul><li><strong>Övervakad inlärning (klassificering):</strong> Vilken ämnesetikett skulle programmet jämföra sitt svar med? Nyhetssajten har ännu inte bestämt ämnena.</li><li><strong>Övervakad inlärning (regression):</strong> 10 000 anger hur många artiklar sajten har. Det finns inget mätvärde att förutsäga för nästa artikel.</li><li><strong>Oövervakad inlärning:</strong> Ingen artikel har en given etikett. Grupperna hittas i datan.</li><li><strong>Förstärkningsinlärning:</strong> Att två artiklar liknar varandra är ett sätt att bilda grupper. Algoritmen får inga poäng för sina val.</li></ul></div>",
-        "ledtrad": "<p>Finns det kända svar? Är svaret en kategori eller ett tal? Finns det belöningar?</p>",
+        "ledtrad": "<p>Ingen har bestämt ämnena i förväg. Finns det några kända svar att lära sig av?</p>",
         "alternativ": [
           {
             "txt": "Övervakad inlärning (klassificering)",
@@ -72093,7 +72093,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Ett sjukhus tränar en AI på röntgenbilder där läkare har markerat om det finns en tumör eller inte. Vilken sorts inlärning är det?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Märkta exempel där svaret är en kategori</p><p>Bilderna är märkta av läkare med kategorin tumör eller inte tumör.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Övervakad inlärning (klassificering).</p><ul><li><strong>Övervakad inlärning (klassificering):</strong> Bilderna är märkta av läkare med kategorin tumör eller inte tumör.</li><li><strong>Övervakad inlärning (regression):</strong> Läkarna har markerat om en tumör finns. Uppgiften hade gällt ett mätvärde om modellen skulle ange tumörens diameter.</li><li><strong>Oövervakad inlärning:</strong> Läkarnas markeringar ger modellen rätt svar för varje träningsbild.</li><li><strong>Förstärkningsinlärning:</strong> Modellen jämför sin bedömning med läkarens. Den får ingen belöning för en följd av handlingar.</li></ul></div>",
-        "ledtrad": "<p>Finns det kända svar? Är svaret en kategori eller ett tal? Finns det belöningar?</p>",
+        "ledtrad": "<p>Läkarna har markerat varje bild. Är svaret ett tal eller en kategori, tumör eller inte tumör?</p>",
         "alternativ": [
           {
             "txt": "Övervakad inlärning (klassificering)",
@@ -72135,7 +72135,7 @@ window.BANKAI = [
       {
         "fraga": "<p>En AI lär sig spela ett datorspel genom att spela tusentals gånger. Den får pluspoäng när den vinner och minuspoäng när den förlorar. Vilken sorts inlärning är det?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En agent provar handlingar och får belöning</p><p>AI:n lär sig av belöningen, vinst eller förlust, efter sina drag.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Förstärkningsinlärning.</p><ul><li><strong>Övervakad inlärning (klassificering):</strong> Vinst och förlust är två möjliga utfall, men målet är att välja drag som ger fler vinster. Ingen anger rätt drag på förhand.</li><li><strong>Övervakad inlärning (regression):</strong> Poängen används för att styra hur programmet spelar. Uppgiften är inte att förutsäga slutpoängen.</li><li><strong>Oövervakad inlärning:</strong> Spelet ger återkoppling efter varje omgång. Programmet kan använda den för att ändra hur det spelar.</li><li><strong>Förstärkningsinlärning:</strong> AI:n lär sig av belöningen, vinst eller förlust, efter sina drag.</li></ul></div>",
-        "ledtrad": "<p>Finns det kända svar? Är svaret en kategori eller ett tal? Finns det belöningar?</p>",
+        "ledtrad": "<p>AI:n får inga facit, bara poäng när den vinner eller förlorar. Vilken sorts inlärning bygger på det?</p>",
         "alternativ": [
           {
             "txt": "Övervakad inlärning (klassificering)",
@@ -72270,7 +72270,7 @@ window.BANKAI = [
       {
         "fraga": "<p>En väderapp tränas på tio års mätningar för att förutsäga hur många millimeter regn som faller i morgon. Vilken sorts inlärning är det?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Märkta exempel där svaret är ett tal</p><p>Regnmängden är ett tal, och de gamla mätningarna har kända värden.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Övervakad inlärning (regression).</p><ul><li><strong>Övervakad inlärning (klassificering):</strong> ”Regn” och ”uppehåll” är kategorier. Appen ska kunna skilja mellan exempelvis 2 och 2,5 millimeter.</li><li><strong>Övervakad inlärning (regression):</strong> Regnmängden är ett tal, och de gamla mätningarna har kända värden.</li><li><strong>Oövervakad inlärning:</strong> Mätningarna visar hur mycket det faktiskt regnade. De värdena kan appen använda som facit under träningen.</li><li><strong>Förstärkningsinlärning:</strong> Väderappen försöker förutsäga morgondagens regn. Den kan inte påverka regnet genom sina handlingar.</li></ul></div>",
-        "ledtrad": "<p>Finns det kända svar? Är svaret en kategori eller ett tal? Finns det belöningar?</p>",
+        "ledtrad": "<p>Regnmängden de tidigare dagarna är känd. Förutsäger appen ett antal millimeter eller en kategori?</p>",
         "alternativ": [
           {
             "txt": "Övervakad inlärning (klassificering)",
@@ -72447,7 +72447,7 @@ window.BANKAI = [
       {
         "fraga": "<p>En app känner igen vilken växtart en blomma tillhör. Den är tränad på 200 000 foton som botaniker har artbestämt. Vilken sorts inlärning är det?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Märkta exempel där svaret är en kategori</p><p>Fotona har etiketter, och svaret är en art, alltså en kategori.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Övervakad inlärning (klassificering).</p><ul><li><strong>Övervakad inlärning (klassificering):</strong> Fotona har etiketter, och svaret är en art, alltså en kategori.</li><li><strong>Övervakad inlärning (regression):</strong> 200 000 är antalet foton. För varje nytt foto ska appen ge ett artnamn.</li><li><strong>Oövervakad inlärning:</strong> Botanikerna har redan angett arten för varje foto. Därmed finns det ett facit att träna mot.</li><li><strong>Förstärkningsinlärning:</strong> Varje foto har ett artnamn redan innan modellen tränas. Appen behöver inte prova handlingar för att få poäng.</li></ul></div>",
-        "ledtrad": "<p>Finns det kända svar? Är svaret en kategori eller ett tal? Finns det belöningar?</p>",
+        "ledtrad": "<p>Botanikerna har artbestämt varje foto. Är svaret en art eller ett tal?</p>",
         "alternativ": [
           {
             "txt": "Övervakad inlärning (klassificering)",
@@ -72489,7 +72489,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Ett trafikljus styrs av en AI som får belöning när köerna blir korta och straff när bilar får vänta länge. Vilken sorts inlärning är det?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En agent provar handlingar och får belöning</p><p>Trafikljuset provar olika sätt att växla och lär sig av belöningen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Förstärkningsinlärning.</p><ul><li><strong>Övervakad inlärning (klassificering):</strong> Rött och grönt är möjliga val, men ingen har märkt varje trafiksituation med rätt val. Systemet får se hur köerna påverkas.</li><li><strong>Övervakad inlärning (regression):</strong> Kölängden går att mäta. Här ska systemet välja när ljuset ska slå om för att minska kön.</li><li><strong>Oövervakad inlärning:</strong> Det finns tydlig återkoppling. Långa väntetider ger straff som påverkar vilka val systemet gör framöver.</li><li><strong>Förstärkningsinlärning:</strong> Trafikljuset provar olika sätt att växla och lär sig av belöningen.</li></ul></div>",
-        "ledtrad": "<p>Finns det kända svar? Är svaret en kategori eller ett tal? Finns det belöningar?</p>",
+        "ledtrad": "<p>Trafikljuset får belöning och straff efter hur köerna blir. Har det några färdiga rätta svar?</p>",
         "alternativ": [
           {
             "txt": "Övervakad inlärning (klassificering)",
@@ -72624,7 +72624,7 @@ window.BANKAI = [
       {
         "fraga": "<p>En streamingtjänst grupperar låtar som låter lika, utan att ha några färdiga genrer att utgå från. Vilken sorts inlärning är det?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Inga givna svar, algoritmen hittar grupper själv</p><p>Låtarna har inga givna grupper. Algoritmen hittar likheterna själv.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Oövervakad inlärning.</p><ul><li><strong>Övervakad inlärning (klassificering):</strong> Det finns inga genrer angivna för låtarna. Tjänsten behöver först upptäcka vilka låtar som liknar varandra.</li><li><strong>Övervakad inlärning (regression):</strong> Tempot kan vara ett tal som beskriver en låt. Målet här är att hitta grupper av låtar som låter lika.</li><li><strong>Oövervakad inlärning:</strong> Låtarna har inga givna grupper. Algoritmen hittar likheterna själv.</li><li><strong>Förstärkningsinlärning:</strong> Ingen lyssnare ger poäng för vilka låtar tjänsten väljer. Den jämför låtarnas egenskaper direkt.</li></ul></div>",
-        "ledtrad": "<p>Finns det kända svar? Är svaret en kategori eller ett tal? Finns det belöningar?</p>",
+        "ledtrad": "<p>Det finns inga färdiga genrer. Har algoritmen några kända svar att jämföra med?</p>",
         "alternativ": [
           {
             "txt": "Övervakad inlärning (klassificering)",
@@ -72666,7 +72666,7 @@ window.BANKAI = [
       {
         "fraga": "<p>En kollektivtrafikapp tränas på gamla resor för att förutsäga hur många minuter en bussresa tar. Vilken sorts inlärning är det?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Märkta exempel där svaret är ett tal</p><p>Restiden är ett tal, och de gamla resorna har kända restider.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Övervakad inlärning (regression).</p><ul><li><strong>Övervakad inlärning (klassificering):</strong> ”I tid” och ”försenad” skulle vara två klasser. Här ska appen uppskatta antalet minuter.</li><li><strong>Övervakad inlärning (regression):</strong> Restiden är ett tal, och de gamla resorna har kända restider.</li><li><strong>Oövervakad inlärning:</strong> För gamla resor vet appen hur lång tid resan tog. Varje resa har alltså ett känt svar.</li><li><strong>Förstärkningsinlärning:</strong> Appen studerar redan genomförda resor. Den väljer inga körvägar som ger mer eller mindre belöning.</li></ul></div>",
-        "ledtrad": "<p>Finns det kända svar? Är svaret en kategori eller ett tal? Finns det belöningar?</p>",
+        "ledtrad": "<p>Restiden för gamla resor är känd. Ska appen förutsäga ett antal minuter eller en kategori?</p>",
         "alternativ": [
           {
             "txt": "Övervakad inlärning (klassificering)",
@@ -72801,7 +72801,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Elever har sorterat 5 000 kommentarer på sociala medier som ”vänlig” eller ”elak”. En modell tränas på dem för att flagga elaka kommentarer. Vilken sorts inlärning är det?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Märkta exempel där svaret är en kategori</p><p>Kommentarerna har en etikett, vänlig eller elak.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Övervakad inlärning (klassificering).</p><ul><li><strong>Övervakad inlärning (klassificering):</strong> Kommentarerna har en etikett, vänlig eller elak.</li><li><strong>Övervakad inlärning (regression):</strong> Det finns 5 000 exempel, men varje enskilt svar är en etikett som beskriver tonen i kommentaren.</li><li><strong>Oövervakad inlärning:</strong> Eleverna har gjort indelningen i förväg. Modellen får se etiketten som hör till varje kommentar.</li><li><strong>Förstärkningsinlärning:</strong> Orden ”vänlig” och ”elak” beskriver texten. De är inga omdömen om en handling som modellen just utfört.</li></ul></div>",
-        "ledtrad": "<p>Finns det kända svar? Är svaret en kategori eller ett tal? Finns det belöningar?</p>",
+        "ledtrad": "<p>Eleverna har märkt varje kommentar. Är svaret vänlig eller elak, eller är det ett tal?</p>",
         "alternativ": [
           {
             "txt": "Övervakad inlärning (klassificering)",
@@ -72843,7 +72843,7 @@ window.BANKAI = [
       {
         "fraga": "<p>En robothund lär sig gå. Den får belöning för varje meter den tar sig framåt utan att ramla. Vilken sorts inlärning är det?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En agent provar handlingar och får belöning</p><p>Robothunden lär sig genom att prova rörelser och få belöning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Förstärkningsinlärning.</p><ul><li><strong>Övervakad inlärning (klassificering):</strong> Ingen anger vilken rörelse som är rätt i varje läge. Hunden får prova sig fram och se hur långt den kommer.</li><li><strong>Övervakad inlärning (regression):</strong> Antalet meter avgör belöningen. Hunden ska lära sig röra benen så att den kommer längre.</li><li><strong>Oövervakad inlärning:</strong> Hunden får återkoppling på sina rörelser genom belöningen för varje meter.</li><li><strong>Förstärkningsinlärning:</strong> Robothunden lär sig genom att prova rörelser och få belöning.</li></ul></div>",
-        "ledtrad": "<p>Finns det kända svar? Är svaret en kategori eller ett tal? Finns det belöningar?</p>",
+        "ledtrad": "<p>Robothunden får belöning för varje meter. Lär den sig av färdiga svar eller av belöningar?</p>",
         "alternativ": [
           {
             "txt": "Övervakad inlärning (klassificering)",
@@ -72978,7 +72978,7 @@ window.BANKAI = [
       {
         "fraga": "<p>En klädbutik låter en algoritm dela in kunderna i grupper efter vad de köper, för att kunna skicka olika erbjudanden. Vilken sorts inlärning är det?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Inga givna svar, algoritmen hittar grupper själv</p><p>Kunderna har inga givna grupper. Algoritmen hittar grupperna i köpdatan.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Oövervakad inlärning.</p><ul><li><strong>Övervakad inlärning (klassificering):</strong> Butiken har inte gett kunderna några gruppnamn i förväg. Grupperna ska växa fram ur köpmönstren.</li><li><strong>Övervakad inlärning (regression):</strong> Inköpens belopp går att mäta, men butiken vill hitta kunder med liknande köpvanor.</li><li><strong>Oövervakad inlärning:</strong> Kunderna har inga givna grupper. Algoritmen hittar grupperna i köpdatan.</li><li><strong>Förstärkningsinlärning:</strong> Erbjudandena skickas senare. Vid själva grupperingen får algoritmen ingen belöning för en kunds reaktion.</li></ul></div>",
-        "ledtrad": "<p>Finns det kända svar? Är svaret en kategori eller ett tal? Finns det belöningar?</p>",
+        "ledtrad": "<p>Ingen har bestämt kundgrupperna i förväg. Finns det några kända svar i datan?</p>",
         "alternativ": [
           {
             "txt": "Övervakad inlärning (klassificering)",
@@ -73020,7 +73020,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Ett elbolag tränar en modell på gamla mätningar för att förutsäga hur många kilowattimmar en solpanel producerar i morgon. Vilken sorts inlärning är det?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Märkta exempel där svaret är ett tal</p><p>Elproduktionen är ett tal, och de gamla mätningarna har kända värden.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Övervakad inlärning (regression).</p><ul><li><strong>Övervakad inlärning (klassificering):</strong> ”Hög” eller ”låg” produktion skulle vara klasser. Elbolaget vill veta hur många kilowattimmar panelen ger.</li><li><strong>Övervakad inlärning (regression):</strong> Elproduktionen är ett tal, och de gamla mätningarna har kända värden.</li><li><strong>Oövervakad inlärning:</strong> Gamla mätningar visar den faktiska produktionen varje dag. De ger modellen kända svar att träna på.</li><li><strong>Förstärkningsinlärning:</strong> Modellen studerar tidigare produktion. Den provar inga inställningar på panelen för att få en belöning.</li></ul></div>",
-        "ledtrad": "<p>Finns det kända svar? Är svaret en kategori eller ett tal? Finns det belöningar?</p>",
+        "ledtrad": "<p>Produktionen de tidigare dagarna är känd. Förutsäger modellen ett antal kilowattimmar eller en kategori?</p>",
         "alternativ": [
           {
             "txt": "Övervakad inlärning (klassificering)",
@@ -73177,7 +73177,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Hur många exempel används för att testa modellen?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Testdatan är det som blir kvar</p><p>500 − 400 = 100.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 100.</p></div>",
-        "ledtrad": "<p>Det som inte används till träning används till test.</p>",
+        "ledtrad": "<p>80 % av de 500 eleverna används för träning. Hur stor andel blir kvar till test, och hur många elever är det?</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -73493,7 +73493,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Hur många exempel används för att testa modellen?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Testdatan är det som blir kvar</p><p>1200 − 900 = 300.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 300.</p></div>",
-        "ledtrad": "<p>Det som inte används till träning används till test.</p>",
+        "ledtrad": "<p>75 % av de 1 200 fotona används för träning. Hur många foton blir kvar till test?</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -73629,7 +73629,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Hur många exempel används för att testa modellen?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Testdatan är det som blir kvar</p><p>2500 − 1750 = 750.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 750.</p></div>",
-        "ledtrad": "<p>Det som inte används till träning används till test.</p>",
+        "ledtrad": "<p>70 % av de 2 500 recensionerna används för träning. Räkna ut resten, alltså 30 %.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -74396,7 +74396,7 @@ window.BANKAI = [
         "fraga": "<p>Beräkna träffsäkerheten.</p>",
         "kgInstruktion": "Svara i decimalform.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Träffsäkerhet = (TP + TN) / alla</p><p>(36 + 56) / 100 = 92/100 = 0,92.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,92.</p></div>",
-        "ledtrad": "<p>Rätt klassade fall finns på diagonalen.</p>",
+        "ledtrad": "<p>Rätt klassade är spam som förutsades som spam och vanliga mejl som förutsades som inte spam. Dela deras summa med alla 100 meddelanden.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 2,
@@ -74542,7 +74542,7 @@ window.BANKAI = [
         "fraga": "<p>Beräkna träffsäkerheten.</p>",
         "kgInstruktion": "Svara i decimalform.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Träffsäkerhet = (TP + TN) / alla</p><p>(18 + 150) / 200 = 168/200 = 0,84.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,84.</p></div>",
-        "ledtrad": "<p>Rätt klassade fall finns på diagonalen.</p>",
+        "ledtrad": "<p>Rätt klassade är cancerfallen som hittades och de friska som bedömdes som friska. Dela summan med alla 200 patienter.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 2,
@@ -74710,7 +74710,7 @@ window.BANKAI = [
         "fraga": "<p>Beräkna träffsäkerheten.</p>",
         "kgInstruktion": "Svara i decimalform.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Träffsäkerhet = (TP + TN) / alla</p><p>(45 + 35) / 100 = 80/100 = 0,8.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,8.</p></div>",
-        "ledtrad": "<p>Rätt klassade fall finns på diagonalen.</p>",
+        "ledtrad": "<p>Lägg ihop katterna som klassades som katt och hundarna som klassades som hund. Dela med de 100 bilderna.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 2,
@@ -74854,7 +74854,7 @@ window.BANKAI = [
         "fraga": "<p>Beräkna träffsäkerheten.</p>",
         "kgInstruktion": "Svara i decimalform.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Träffsäkerhet = (TP + TN) / alla</p><p>(8 + 978) / 1000 = 986/1000 = 0,986.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,986.</p></div>",
-        "ledtrad": "<p>Rätt klassade fall finns på diagonalen.</p>",
+        "ledtrad": "<p>Lägg ihop bedrägerierna som hittades och de äkta köp som godkändes. Dela med de 1 000 köpen.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 2,
@@ -75018,7 +75018,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Hur många gånger trodde mobilen att det var ägaren fast det egentligen var någon annan?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Falskt positiva (FP)</p><p>Raden ”Verkligt: någon annan” och kolumnen ”Förutsagt: ägaren”: 5.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5.</p></div>",
-        "ledtrad": "<p>Leta upp rätt rad och kolumn.</p>",
+        "ledtrad": "<p>Leta upp raden där det verkligen var någon annan och kolumnen där mobilen trodde att det var ägaren.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -75040,7 +75040,7 @@ window.BANKAI = [
         "fraga": "<p>Beräkna träffsäkerheten.</p>",
         "kgInstruktion": "Svara i decimalform.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Träffsäkerhet = (TP + TN) / alla</p><p>(95 + 95) / 200 = 190/200 = 0,95.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,95.</p></div>",
-        "ledtrad": "<p>Rätt klassade fall finns på diagonalen.</p>",
+        "ledtrad": "<p>Lägg ihop gångerna då mobilen hade rätt, både för ägaren och för andra. Dela med de 200 försöken.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 2,
@@ -75204,7 +75204,7 @@ window.BANKAI = [
         "fraga": "<p>Beräkna träffsäkerheten.</p>",
         "kgInstruktion": "Svara i decimalform.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Träffsäkerhet = (TP + TN) / alla</p><p>(72 + 152) / 250 = 224/250 = 0,896.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,896.</p></div>",
-        "ledtrad": "<p>Rätt klassade fall finns på diagonalen.</p>",
+        "ledtrad": "<p>Lägg ihop fotgängarna som upptäcktes och bilderna utan fotgängare som bedömdes rätt. Dela med de 250 bilderna.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 2,
@@ -75348,7 +75348,7 @@ window.BANKAI = [
         "fraga": "<p>Beräkna träffsäkerheten.</p>",
         "kgInstruktion": "Svara i decimalform.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Träffsäkerhet = (TP + TN) / alla</p><p>(192 + 152) / 400 = 344/400 = 0,86.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,86.</p></div>",
-        "ledtrad": "<p>Rätt klassade fall finns på diagonalen.</p>",
+        "ledtrad": "<p>Lägg ihop burkarna som klassades som burk och flaskorna som klassades som flaska. Dela med de 400 föremålen.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 2,
@@ -75470,7 +75470,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Hur många inlämningar klassades som fusk fast de egentligen inte var det?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Falskt positiva (FP)</p><p>Raden ”Verkligt: inte fusk” och kolumnen ”Förutsagt: fusk”: 4.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4.</p></div>",
-        "ledtrad": "<p>Leta upp rätt rad och kolumn.</p>",
+        "ledtrad": "<p>Leta upp raden för inlämningar som inte var fusk och kolumnen där AI:n sa fusk.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -75658,7 +75658,7 @@ window.BANKAI = [
         "fraga": "<p>Beräkna träffsäkerheten.</p>",
         "kgInstruktion": "Svara i decimalform.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Träffsäkerhet = (TP + TN) / alla</p><p>(48 + 138) / 200 = 186/200 = 0,93.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,93.</p></div>",
-        "ledtrad": "<p>Rätt klassade fall finns på diagonalen.</p>",
+        "ledtrad": "<p>Lägg ihop klippen där assistenten hade rätt, både när orden sades och när de inte sades. Dela med de 200 klippen.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 2,
@@ -75826,7 +75826,7 @@ window.BANKAI = [
         "fraga": "<p>Beräkna träffsäkerheten.</p>",
         "kgInstruktion": "Svara i decimalform.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Träffsäkerhet = (TP + TN) / alla</p><p>(70 + 90) / 200 = 160/200 = 0,8.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,8.</p></div>",
-        "ledtrad": "<p>Rätt klassade fall finns på diagonalen.</p>",
+        "ledtrad": "<p>Lägg ihop ogräset som roboten sprutade på och de nyttiga plantorna som den lät vara. Dela med de 200 plantorna.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 2,
@@ -79958,7 +79958,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vad klassas den nya frukten som med k = 3?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">De 3 närmaste grannarna</p><p>Avstånd i kvadrat: P2 (äpple, 1), P7 (päron, 2), P1 (äpple, 8).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Äpple.</p><ul><li><strong>Äpple:</strong> Två av de tre närmaste grannarna hör till klassen ”äpple”.</li><li><strong>Päron:</strong> P7 är ett päron. Kontrollera även P2 och P1, som har var sin röst.</li><li><strong>Det blir oavgjort:</strong> P2 och P7 ger en röst var. Vid k = 3 ska också P1 rösta.</li><li><strong>Det går inte att avgöra utan fler punkter:</strong> Du har redan sju märkta frukter. När P2, P7 och P1 har röstat är alla tre röster räknade.</li></ul></div>",
-        "ledtrad": "<p>Jämför avstånden i kvadrat och räkna klasserna bland de närmaste.</p>",
+        "ledtrad": "<p>Den nya frukten ligger i (3, 4). Räkna avståndet i kvadrat till punkterna runt den, välj de tre minsta och se vilken frukt som är vanligast bland dem.</p>",
         "alternativ": [
           {
             "txt": "Äpple",
@@ -80051,7 +80051,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Beräkna avståndet i kvadrat från den nya kunden till P2 (4, 5).</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avstånd i kvadrat: (Δx)² + (Δy)²</p><p>(4 − 5)² + (5 − 1)² = 1 + 16 = 17.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 17.</p></div>",
-        "ledtrad": "<p>Kvadrera skillnaden i x och i y och lägg ihop.</p>",
+        "ledtrad": "<p>Räkna skillnaden i x och i y mellan (5, 1) och (4, 5). Kvadrera skillnaderna och lägg ihop.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -80072,7 +80072,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vad blir klassen för den nya kunden med k = 1?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den närmaste grannen</p><p>Avstånd i kvadrat: P3 (stannar kvar, 1).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stannar kvar.</p><ul><li><strong>Stannar kvar:</strong> Den närmaste grannen hör till klassen ”stannar kvar”.</li><li><strong>Slutar:</strong> P4 hör till kunderna som slutar men ligger två enheter bort. P3 ligger bara en enhet bort.</li><li><strong>Det blir oavgjort:</strong> Vid k = 1 har bara den allra närmaste kunden rösträtt. Här är P3 ensam närmast.</li><li><strong>Det går inte att avgöra utan fler punkter:</strong> P3 ligger närmare än alla andra kunder i diagrammet. Det är allt du behöver veta vid k = 1.</li></ul></div>",
-        "ledtrad": "<p>Jämför avstånden i kvadrat och räkna klasserna bland de närmaste.</p>",
+        "ledtrad": "<p>Med k = 1 avgör bara den närmaste kunden. Räkna avståndet i kvadrat från (5, 1) till varje markerad kund.</p>",
         "alternativ": [
           {
             "txt": "Stannar kvar",
@@ -80114,7 +80114,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vad blir klassen för den nya kunden med k = 3?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">De 3 närmaste grannarna</p><p>Avstånd i kvadrat: P3 (stannar kvar, 1), P4 (slutar, 4), P1 (stannar kvar, 16).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stannar kvar.</p><ul><li><strong>Stannar kvar:</strong> Två av de tre närmaste grannarna hör till klassen ”stannar kvar”.</li><li><strong>Slutar:</strong> P4 är den enda som slutar bland P3, P4 och P1. Varje kund ger en röst oavsett avstånd.</li><li><strong>Det blir oavgjort:</strong> Efter P3 och P4 står det lika. P1 ger den tredje rösten.</li><li><strong>Det går inte att avgöra utan fler punkter:</strong> Fem kunder har känd klass. Vid k = 3 använder du bara P3, P4 och P1.</li></ul></div>",
-        "ledtrad": "<p>Jämför avstånden i kvadrat och räkna klasserna bland de närmaste.</p>",
+        "ledtrad": "<p>Ta de tre kunder som ligger närmast (5, 1). Vilken klass har flest av dem?</p>",
         "alternativ": [
           {
             "txt": "Stannar kvar",
@@ -80385,7 +80385,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Beräkna avståndet i kvadrat från den nya filmen till P4 (5, 2).</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avstånd i kvadrat: (Δx)² + (Δy)²</p><p>(5 − 4)² + (2 − 4)² = 1 + 4 = 5.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5.</p></div>",
-        "ledtrad": "<p>Kvadrera skillnaden i x och i y och lägg ihop.</p>",
+        "ledtrad": "<p>Jämför (4, 4) och (5, 2): skillnaden i biljakter och i kärleksscener. Kvadrera och lägg ihop.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -80406,7 +80406,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vad klassas den nya filmen som med k = 1?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den närmaste grannen</p><p>Avstånd i kvadrat: P7 (romantik, 2).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Romantik.</p><ul><li><strong>Romantik:</strong> Den närmaste grannen hör till klassen ”romantik”.</li><li><strong>Action:</strong> P4 är en actionfilm med avståndet √5. Jämför med P7 som ligger på avståndet √2.</li><li><strong>Det blir oavgjort:</strong> P7 ligger ensam närmast. Vid k = 1 kan ingen annan film rösta.</li><li><strong>Det går inte att avgöra utan fler punkter:</strong> Du behöver bara identifiera den närmaste filmen. Avståndet till P7 är mindre än till någon annan film.</li></ul></div>",
-        "ledtrad": "<p>Jämför avstånden i kvadrat och räkna klasserna bland de närmaste.</p>",
+        "ledtrad": "<p>Med k = 1 avgör bara den närmaste filmen. Vilken film ligger närmast (4, 4)?</p>",
         "alternativ": [
           {
             "txt": "Romantik",
@@ -80448,7 +80448,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vad klassas den nya filmen som med k = 3?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">De 3 närmaste grannarna</p><p>Avstånd i kvadrat: P7 (romantik, 2), P4 (action, 5), P3 (action, 9).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Action.</p><ul><li><strong>Action:</strong> Två av de tre närmaste grannarna hör till klassen ”action”.</li><li><strong>Romantik:</strong> P7 ligger närmast, men vid k = 3 väger rösten från P7 lika mycket som rösterna från P4 och P3 var för sig.</li><li><strong>Det blir oavgjort:</strong> P7 och P4 tillhör olika klasser. Kom ihåg att också räkna rösten från P3.</li><li><strong>Det går inte att avgöra utan fler punkter:</strong> De tre kortaste avstånden går till P7, P4 och P3. Alla tre filmerna har redan en genre.</li></ul></div>",
-        "ledtrad": "<p>Jämför avstånden i kvadrat och räkna klasserna bland de närmaste.</p>",
+        "ledtrad": "<p>Ta de tre filmer som ligger närmast (4, 4). Kan majoriteten bli en annan klass än den allra närmaste filmens?</p>",
         "alternativ": [
           {
             "txt": "Action",
@@ -80564,7 +80564,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vad klassas den nya svampen som med k = 3?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">De 3 närmaste grannarna</p><p>Avstånd i kvadrat: P5 (giftig, 1), P4 (ätlig, 2), P3 (ätlig, 4).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ätlig.</p><ul><li><strong>Ätlig:</strong> Två av de tre närmaste grannarna hör till klassen ”ätlig”.</li><li><strong>Giftig:</strong> P5 är giftig och ligger närmast. Modellen räknar även rösterna från P4 och P3. En sådan omröstning kan aldrig visa att en svamp är säker att äta.</li><li><strong>Det blir oavgjort:</strong> P5 och P4 röstar olika. P3 avgör vilken klass modellen väljer.</li><li><strong>Det går inte att avgöra utan fler punkter:</strong> P5, P4 och P3 har kända klasser. Det räcker för en förutsägelse, men ger ingen garanti för att svampen är säker.</li></ul></div>",
-        "ledtrad": "<p>Jämför avstånden i kvadrat och räkna klasserna bland de närmaste.</p>",
+        "ledtrad": "<p>Räkna avståndet i kvadrat från (4, 4) till svamparna runt den. Vilken klass har flest av de tre närmaste?</p>",
         "alternativ": [
           {
             "txt": "Ätlig",
@@ -80701,7 +80701,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Beräkna avståndet i kvadrat från den nya låten till P7 (6, 7).</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avstånd i kvadrat: (Δx)² + (Δy)²</p><p>(6 − 5)² + (7 − 4)² = 1 + 9 = 10.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10.</p></div>",
-        "ledtrad": "<p>Kvadrera skillnaden i x och i y och lägg ihop.</p>",
+        "ledtrad": "<p>Jämför (5, 4) och (6, 7): skillnaden i tempo och i ljudstyrka. Kvadrera och lägg ihop.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -80744,7 +80744,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vad klassas den nya låten som med k = 3?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">De 3 närmaste grannarna</p><p>Avstånd i kvadrat: P4 (lugn, 2), P3 (lugn, 9), P7 (energisk, 10).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lugn.</p><ul><li><strong>Lugn:</strong> Två av de tre närmaste grannarna hör till klassen ”lugn”.</li><li><strong>Energisk:</strong> P7 är energisk men står bara för en av tre röster. Vilken klass har P4 och P3?</li><li><strong>Det blir oavgjort:</strong> P4 och P3 röstar redan på samma klass. P7 har bara en röst.</li><li><strong>Det går inte att avgöra utan fler punkter:</strong> De tre kortaste kvadrerade avstånden är 2, 9 och 10. Läs av klasserna för de tre låtarna.</li></ul></div>",
-        "ledtrad": "<p>Jämför avstånden i kvadrat och räkna klasserna bland de närmaste.</p>",
+        "ledtrad": "<p>Ta de tre låtar som ligger närmast (5, 4). Är flest av dem lugna eller energiska?</p>",
         "alternativ": [
           {
             "txt": "Lugn",
@@ -80861,7 +80861,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Beräkna avståndet i kvadrat från det nya mejlet till P4 (1, 2).</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avstånd i kvadrat: (Δx)² + (Δy)²</p><p>(1 − 5)² + (2 − 4)² = 16 + 4 = 20.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20.</p></div>",
-        "ledtrad": "<p>Kvadrera skillnaden i x och i y och lägg ihop.</p>",
+        "ledtrad": "<p>Jämför (5, 4) och (1, 2): skillnaden i länkar och i utropstecken. Kvadrera och lägg ihop.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -80904,7 +80904,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vad klassas det nya mejlet som med k = 3?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">De 3 närmaste grannarna</p><p>Avstånd i kvadrat: P8 (spam, 1), P5 (spam, 2), P7 (spam, 8).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Spam.</p><ul><li><strong>Spam:</strong> Alla tre närmaste grannarna hör till klassen ”spam”.</li><li><strong>Inte spam:</strong> Ingen av de tre närmaste grannarna hör till klassen ”inte spam”.</li><li><strong>Det blir oavgjort:</strong> Alla tre grannarna har samma markering i diagrammet. Rösterna fördelas alltså 3–0.</li><li><strong>Det går inte att avgöra utan fler punkter:</strong> Både antalet länkar och antalet utropstecken är kända. De räcker för att hitta de tre närmaste mejlen i diagrammet.</li></ul></div>",
-        "ledtrad": "<p>Jämför avstånden i kvadrat och räkna klasserna bland de närmaste.</p>",
+        "ledtrad": "<p>Ta de tre mejl som ligger närmast (5, 4). Är flest av dem spam eller inte spam?</p>",
         "alternativ": [
           {
             "txt": "Spam",
@@ -82130,7 +82130,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Beräkna avståndet i kvadrat från P3 (3, 5) till C1.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avstånd i kvadrat: (Δx)² + (Δy)²</p><p>(3 − 1)² + (5 − 1)² = 4 + 16 = 20.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20.</p></div>",
-        "ledtrad": "<p>Kvadrera skillnaden i x och i y och lägg ihop.</p>",
+        "ledtrad": "<p>Jämför P3 (3, 5) med C1 (1, 1): skillnaden i x och i y. Kvadrera och lägg ihop.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -82673,7 +82673,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Beräkna z.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">z = w₁x₁ + w₂x₂ + b</p><p>1 · 4 + 3 · 2 + (−6) = 4 + 6 − 6 = 4.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4.</p></div>",
-        "ledtrad": "<p>Lägg ihop båda bidragen och bias.</p>",
+        "ledtrad": "<p>Multiplicera varje indata med sin vikt, lägg ihop och lägg till bias. Glöm inte att bias är negativt.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -82944,7 +82944,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Sex elever har önskat en bok som kostar 3 hundralappar. Beräkna z.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">z = w₁x₁ + w₂x₂ + b</p><p>0,5 · 6 + (−1) · 3 + 1 = 3 − 3 + 1 = 1.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1.</p></div>",
-        "ledtrad": "<p>Lägg ihop båda bidragen och bias.</p>",
+        "ledtrad": "<p>Vilket värde har x₁ och vilket har x₂ i den här frågan? Multiplicera med vikterna och lägg till bias.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -83173,7 +83173,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Beräkna den viktade summan w₁x₁ + w₂x₂.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Viktad summa: w₁x₁ + w₂x₂</p><p>2 · 3 + 1 · 4 = 6 + 4 = 10.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10.</p></div>",
-        "ledtrad": "<p>Multiplicera och lägg ihop.</p>",
+        "ledtrad": "<p>Bias behövs inte här. Multiplicera x₁ med w₁ och x₂ med w₂ och lägg ihop.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -83426,7 +83426,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vad skickar stegfunktionen ut när z = 3?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stegfunktionen: 1 om z ≥ 0, annars 0</p><p>3 ≥ 0, så utdata är 1.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1.</p></div>",
-        "ledtrad": "<p>Är z minst 0?</p>",
+        "ledtrad": "<p>Stegfunktionen skickar ut 1 när z är minst 0. Var ligger 3 i förhållande till 0?</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -83447,7 +83447,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vad skickar stegfunktionen ut när z = −2?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stegfunktionen: 1 om z ≥ 0, annars 0</p><p>−2 är mindre än 0, så utdata är 0.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0.</p></div>",
-        "ledtrad": "<p>Är z minst 0?</p>",
+        "ledtrad": "<p>Ett negativt z ger något annat än ett positivt. Var ligger −2 i förhållande till 0?</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -83590,7 +83590,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vad skickar ReLU ut när z = 5?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">ReLU: z om z är positivt, annars 0</p><p>5 är positivt, så utdata är 5.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5.</p></div>",
-        "ledtrad": "<p>Är z positivt?</p>",
+        "ledtrad": "<p>ReLU släpper igenom positiva värden oförändrade. Är 5 positivt?</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -83611,7 +83611,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vad skickar ReLU ut när z = −3?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">ReLU: z om z är positivt, annars 0</p><p>−3 är negativt, så utdata är 0.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0.</p></div>",
-        "ledtrad": "<p>Är z positivt?</p>",
+        "ledtrad": "<p>ReLU byter ut negativa värden. Vad händer med −3?</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -84185,7 +84185,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Det är molnigt men prognosen säger inte regn. Vad skickar neuronen ut?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stegfunktionen</p><p>z = −1 < 0, så utdata är 0. Appen säger inget om paraply.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0.</p></div>",
-        "ledtrad": "<p>Är z minst 0?</p>",
+        "ledtrad": "<p>Molnigt betyder x₁ = 1, och ingen regnprognos betyder x₂ = 0. Räkna z och jämför med 0.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -84324,7 +84324,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Beräkna den viktade summan när båda indata är 1.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Viktad summa: w₁x₁ + w₂x₂</p><p>2 · 1 + 2 · 1 = 4.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4.</p></div>",
-        "ledtrad": "<p>Multiplicera och lägg ihop.</p>",
+        "ledtrad": "<p>När båda indata är 1 blir den viktade summan w₁ + w₂. Läs vikterna i figuren.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,

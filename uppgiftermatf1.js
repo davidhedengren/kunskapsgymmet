@@ -13011,7 +13011,8 @@ window.BANKMATF1 = [
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Beräkna intäkterna ett år i taget. Vilka värden har \\(n\\)?</p>",
-    "traningsniva": 3
+    "traningsniva": 3,
+    "svarEnhet": "Mkr"
   },
   {
     "kap": 2,
@@ -19735,19 +19736,19 @@ window.BANKMATF1 = [
     ],
     "alternativ": [
       {
-        "txt": "Anta att 3 är jämnt.",
+        "txt": "Anta att \\(\\sqrt3\\) är ett heltal.",
         "ratt": false,
-        "kommentar": "Att 3 är udda har inget med beviset att göra."
+        "kommentar": "Motsatsen till irrationellt är rationellt. Talet behöver inte vara ett heltal."
       },
       {
-        "txt": "Anta att \\(\\sqrt3=3\\).",
+        "txt": "Anta att \\(\\sqrt3=1{,}73\\).",
         "ratt": false,
-        "kommentar": "\\(\\sqrt{3}\\) är inte 3, och antagandet ska vara motsatsen till påståendet."
+        "kommentar": "Det är ett närmevärde. Antagandet ska gälla alla rationella tal."
       },
       {
-        "txt": "Anta att alla rationella tal är heltal.",
+        "txt": "Anta att \\(\\sqrt3\\) är ett irrationellt tal.",
         "ratt": false,
-        "kommentar": "Rationella tal behöver inte vara heltal."
+        "kommentar": "Det är påståendet som ska bevisas. Antagandet ska vara motsatsen."
       },
       {
         "txt": "Anta att \\(\\sqrt3\\) är ett rationellt tal.",
@@ -19788,19 +19789,19 @@ window.BANKMATF1 = [
         "kommentar": "Det är motsatsen till påståendet, och den ska leda till en motsägelse."
       },
       {
-        "txt": "Att alla heltal är primtal.",
+        "txt": "Att det finns oändligt många primtal.",
         "ratt": false,
-        "kommentar": "Antagandet ska vara motsatsen till påståendet: att det bara finns ändligt många primtal."
+        "kommentar": "Det är påståendet som ska bevisas. Antagandet ska vara motsatsen."
       },
       {
-        "txt": "Att 1 är ett primtal.",
+        "txt": "Att det inte finns några primtal.",
         "ratt": false,
-        "kommentar": "1 är inget primtal, och det är inte motsatsen till påståendet."
+        "kommentar": "Motsatsen till oändligt många är ändligt många, inte noll."
       },
       {
-        "txt": "Att varje primtal är jämnt.",
+        "txt": "Att alla primtal är udda.",
         "ratt": false,
-        "kommentar": "2 är ett jämnt primtal, men övriga är udda."
+        "kommentar": "Det stämmer inte för 2, och det är inte motsatsen till påståendet."
       }
     ]
   },
@@ -19879,9 +19880,9 @@ window.BANKMATF1 = [
     ],
     "alternativ": [
       {
-        "txt": "Anta att alla heltal är positiva.",
+        "txt": "Anta att varje heltal är antingen jämnt eller udda.",
         "ratt": false,
-        "kommentar": "Påståendet handlar inte om positiva tal."
+        "kommentar": "Det är sant, men antagandet ska vara motsatsen till påståendet."
       },
       {
         "txt": "Anta att \\(n=0\\).",
@@ -19894,9 +19895,9 @@ window.BANKMATF1 = [
         "kommentar": "Det är motsatsen till påståendet, och den leder till en motsägelse."
       },
       {
-        "txt": "Anta att jämna tal inte finns.",
+        "txt": "Anta att inget heltal är både jämnt och udda.",
         "ratt": false,
-        "kommentar": "Jämna tal finns, till exempel 2."
+        "kommentar": "Det är påståendet som ska bevisas. Antagandet ska vara motsatsen."
       }
     ]
   },
@@ -19931,9 +19932,9 @@ window.BANKMATF1 = [
     ],
     "alternativ": [
       {
-        "txt": "Induktion över reella tal: visa steget från \\(n\\) till \\(n+1\\).",
+        "txt": "Induktion: visa steget från \\(n\\) till \\(n+1\\).",
         "ratt": false,
-        "kommentar": "Induktion används för heltal, inte reella tal."
+        "kommentar": "Att påståendet gäller för \\(n\\) hjälper inte när man ska visa det för \\(n+1\\)."
       },
       {
         "txt": "Indirekt bevis: visa att om \\(n\\) är udda så är \\(n^2\\) udda.",
@@ -19941,14 +19942,14 @@ window.BANKMATF1 = [
         "kommentar": "Då får du börja med \\(n\\), som är lättare att skriva om än \\(n^2\\)."
       },
       {
-        "txt": "Numerisk approximation: testa många värden på \\(n\\).",
+        "txt": "Exempel: testa många värden på \\(n\\).",
         "ratt": false,
-        "kommentar": "En numerisk beräkning bevisar inget för alla heltal."
+        "kommentar": "Exempel bevisar inget för alla heltal."
       },
       {
-        "txt": "Rita en graf: läs av var \\(n^2\\) är jämnt.",
+        "txt": "Direkt bevis: börja med \\(n^2=2k\\) och dra roten ur.",
         "ratt": false,
-        "kommentar": "En graf bevisar inget för alla heltal."
+        "kommentar": "Då är \\(n=\\sqrt{2k}\\), och det är svårt att se om det är jämnt."
       }
     ]
   },
@@ -22953,7 +22954,7 @@ window.BANKMATF1 = [
     "typ": "relaterade förändringshastigheter helikopter",
     "poang": "0/3/0",
     "t": "<p>En helikopter flyger horisontellt på höjden 1,2 km. När den är 1,6 km horisontellt från en observatör på marken ökar avståndet mellan observatören och helikoptern med 150 km/h.</p><span class=\"fig smal\"><svg width=\"360\" height=\"225\" viewBox=\"0 0 420 250\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Helikopter och observatör på marken\">\n<rect x=\"12\" y=\"12\" width=\"396\" height=\"226\" rx=\"8\" fill=\"white\" stroke=\"#d0d0d0\"/>\n<line x1=\"40\" y1=\"195\" x2=\"390\" y2=\"195\" stroke=\"#666\" stroke-width=\"2.5\"/>\n<circle cx=\"90\" cy=\"195\" r=\"4\" fill=\"#333\"/><text x=\"64\" y=\"212\" font-size=\"13\">O</text>\n<line x1=\"250\" y1=\"85\" x2=\"282\" y2=\"85\" stroke=\"#333\" stroke-width=\"3\"/>\n<rect x=\"250\" y=\"90\" width=\"34\" height=\"13\" rx=\"5\" fill=\"#5fa8dd\" stroke=\"#0e5d9e\"/>\n<line x1=\"267\" y1=\"85\" x2=\"267\" y2=\"72\" stroke=\"#333\" stroke-width=\"2\"/>\n<line x1=\"245\" y1=\"72\" x2=\"289\" y2=\"72\" stroke=\"#333\" stroke-width=\"2\"/>\n<line x1=\"250\" y1=\"195\" x2=\"250\" y2=\"98\" stroke=\"#8b1e3f\" stroke-width=\"2\"/>\n<line x1=\"90\" y1=\"195\" x2=\"250\" y2=\"195\" stroke=\"#0e5d9e\" stroke-width=\"2\"/>\n<line x1=\"90\" y1=\"195\" x2=\"267\" y2=\"96\" stroke=\"#b48a18\" stroke-width=\"2.2\"/>\n<text x=\"171\" y=\"188\" font-size=\"14\">x</text>\n<text x=\"254\" y=\"151\" font-size=\"14\">1,2 km</text>\n<text x=\"178\" y=\"136\" font-size=\"14\">s</text>\n</svg></span><p>Bestäm helikopterns hastighet.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pythagoras sats</p><p><svg width=\"360\" height=\"225\" viewBox=\"0 0 420 250\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Facitfigur till helikopter\">\n<rect x=\"12\" y=\"12\" width=\"396\" height=\"226\" rx=\"8\" fill=\"white\" stroke=\"#d0d0d0\"/>\n<line x1=\"40\" y1=\"195\" x2=\"390\" y2=\"195\" stroke=\"#666\" stroke-width=\"2.5\"/>\n<circle cx=\"90\" cy=\"195\" r=\"4\" fill=\"#333\"/><text x=\"64\" y=\"212\" font-size=\"13\">O</text>\n<line x1=\"250\" y1=\"85\" x2=\"282\" y2=\"85\" stroke=\"#333\" stroke-width=\"3\"/>\n<rect x=\"250\" y=\"90\" width=\"34\" height=\"13\" rx=\"5\" fill=\"#5fa8dd\" stroke=\"#0e5d9e\"/>\n<line x1=\"267\" y1=\"85\" x2=\"267\" y2=\"72\" stroke=\"#333\" stroke-width=\"2\"/>\n<line x1=\"245\" y1=\"72\" x2=\"289\" y2=\"72\" stroke=\"#333\" stroke-width=\"2\"/>\n<line x1=\"250\" y1=\"195\" x2=\"250\" y2=\"98\" stroke=\"#8b1e3f\" stroke-width=\"2\"/>\n<line x1=\"90\" y1=\"195\" x2=\"250\" y2=\"195\" stroke=\"#0e5d9e\" stroke-width=\"2\"/>\n<line x1=\"90\" y1=\"195\" x2=\"267\" y2=\"96\" stroke=\"#b48a18\" stroke-width=\"2.2\"/>\n<text x=\"171\" y=\"188\" font-size=\"14\">x</text>\n<text x=\"254\" y=\"151\" font-size=\"14\">1,2 km</text>\n<text x=\"178\" y=\"136\" font-size=\"14\">s</text>\n</svg></p><p>\\(x\\) är det vågräta avståndet och \\(s\\) är avståndet till helikoptern.</p><div class=\"facit-matte\">\\[s^2=x^2+1{,}2^2\\]</div><div class=\"facit-matte\">\\[s=\\sqrt{1{,}6^2+1{,}2^2}=2{,}0\\ \\mathrm{km}\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[2s\\cdot\\frac{ds}{dt}=2x\\cdot\\frac{dx}{dt}\\]</div><div class=\"facit-matte\">\\[s\\cdot\\frac{ds}{dt}=x\\cdot\\frac{dx}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[2{,}0\\cdot150=1{,}6\\cdot\\frac{dx}{dt}\\]</div><div class=\"facit-matte\">\\[\\frac{dx}{dt}=\\frac{300}{1{,}6}=187{,}5\\ \\mathrm{km/h}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Helikopterns hastighet är 187,5 km/h, alltså cirka 190 km/h.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pythagoras sats</p><p><svg width=\"360\" height=\"225\" viewBox=\"0 0 420 250\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Facitfigur till helikopter\">\n<rect x=\"12\" y=\"12\" width=\"396\" height=\"226\" rx=\"8\" fill=\"white\" stroke=\"#d0d0d0\"/>\n<line x1=\"40\" y1=\"195\" x2=\"390\" y2=\"195\" stroke=\"#666\" stroke-width=\"2.5\"/>\n<circle cx=\"90\" cy=\"195\" r=\"4\" fill=\"#333\"/><text x=\"64\" y=\"212\" font-size=\"13\">O</text>\n<line x1=\"250\" y1=\"85\" x2=\"282\" y2=\"85\" stroke=\"#333\" stroke-width=\"3\"/>\n<rect x=\"250\" y=\"90\" width=\"34\" height=\"13\" rx=\"5\" fill=\"#5fa8dd\" stroke=\"#0e5d9e\"/>\n<line x1=\"267\" y1=\"85\" x2=\"267\" y2=\"72\" stroke=\"#333\" stroke-width=\"2\"/>\n<line x1=\"245\" y1=\"72\" x2=\"289\" y2=\"72\" stroke=\"#333\" stroke-width=\"2\"/>\n<line x1=\"250\" y1=\"195\" x2=\"250\" y2=\"98\" stroke=\"#8b1e3f\" stroke-width=\"2\"/>\n<line x1=\"90\" y1=\"195\" x2=\"250\" y2=\"195\" stroke=\"#0e5d9e\" stroke-width=\"2\"/>\n<line x1=\"90\" y1=\"195\" x2=\"267\" y2=\"96\" stroke=\"#b48a18\" stroke-width=\"2.2\"/>\n<text x=\"171\" y=\"188\" font-size=\"14\">x</text>\n<text x=\"254\" y=\"151\" font-size=\"14\">1,2 km</text>\n<text x=\"178\" y=\"136\" font-size=\"14\">s</text>\n</svg></p><p>\\(x\\) är det horisontella avståndet och \\(s\\) är avståndet till helikoptern.</p><div class=\"facit-matte\">\\[s^2=x^2+1{,}2^2\\]</div><div class=\"facit-matte\">\\[s=\\sqrt{1{,}6^2+1{,}2^2}=2{,}0\\ \\mathrm{km}\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[2s\\cdot\\frac{ds}{dt}=2x\\cdot\\frac{dx}{dt}\\]</div><div class=\"facit-matte\">\\[s\\cdot\\frac{ds}{dt}=x\\cdot\\frac{dx}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[2{,}0\\cdot150=1{,}6\\cdot\\frac{dx}{dt}\\]</div><div class=\"facit-matte\">\\[\\frac{dx}{dt}=\\frac{300}{1{,}6}=187{,}5\\ \\mathrm{km/h}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Helikopterns hastighet är 187,5 km/h, alltså cirka 190 km/h.</p></div>",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Relaterade förändringshastigheter",
@@ -23947,7 +23948,7 @@ window.BANKMATF1 = [
     "typ": "numerisk lösning av logaritmisk ekvation",
     "poang": "2/0/0",
     "t": "<p>Lös \\(x+\\ln x=6\\) numeriskt för \\(x>0\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ange definitionsmängden och välj grafer</p><p>Logaritmen kräver x &gt; 0. Skriv in följande i GeoGebra och använd skärningsverktyget:</p><div class=\"facit-matte\">\\[f(x)=x+\\ln x,\\qquad g(x)=6\\]</div></li><li><p class=\"facit-rubrik\">Läs av lösningen och kontrollera den</p><div class=\"facit-matte\">\\[x\\approx4{,}496664173\\ldots\\]</div><div class=\"facit-matte\">\\[f(4{,}496664173)\\approx6\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera att det inte finns fler lösningar</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=1+\\frac1x\\gt0\\quad(x\\gt0)\\]</div><p>Funktionen är strängt växande i hela definitionsmängden och kan därför skära den vågräta linjen högst en gång.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\approx4{,}49666\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ange definitionsmängden och välj grafer</p><p>Logaritmen kräver \\(x\\gt0\\). Skriv in följande i GeoGebra och använd skärningsverktyget:</p><div class=\"facit-matte\">\\[f(x)=x+\\ln x,\\qquad g(x)=6\\]</div></li><li><p class=\"facit-rubrik\">Läs av lösningen och kontrollera den</p><div class=\"facit-matte\">\\[x\\approx4{,}496664173\\ldots\\]</div><div class=\"facit-matte\">\\[f(4{,}496664173)\\approx6\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera att det inte finns fler lösningar</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=1+\\frac1x\\gt0\\quad(x\\gt0)\\]</div><p>Funktionen är strängt växande i hela definitionsmängden och kan därför skära den vågräta linjen högst en gång.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\approx4{,}49666\\).</p></div>",
     "id": "3.227",
     "miniräknare": true,
     "geogebra": true,
@@ -24005,7 +24006,7 @@ window.BANKMATF1 = [
     "typ": "granska CAS-antagande",
     "poang": "0/2/0",
     "t": "<p>Ett CAS ger lösningarna \\(x=\\pm2\\) till ekvationen \\(\\sqrt{x^2}=2\\). Hugo påstår därför att \\(\\sqrt{x^2}=x\\) för alla reella \\(x\\). Förklara felet.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skilj en kvadratrot från lösningarna till en ekvation</p><p>Symbolen \\(\\sqrt{\\phantom{x}}\\) anger den icke-negativa kvadratroten. Därför gäller</p><div class=\"facit-matte\">\\[\\sqrt{x^2}=|x|\\]</div></li><li><p class=\"facit-rubrik\">Visa ett motexempel till Hugos påstående</p><div class=\"facit-matte\">\\[\\sqrt{(-2)^2}=\\sqrt4=2\\ne-2\\]</div><p>Påståendet \\(\\sqrt{x^2}=x\\) stämmer alltså inte för negativa \\(x\\).</p></li><li><p class=\"facit-rubrik\">Förklara varför CAS ändå ger två lösningar</p><div class=\"facit-matte\">\\[|x|=2\\]</div><div class=\"facit-matte\">\\[x=-2\\quad\\text{eller}\\quad x=2\\]</div><p>Båda x-värdena ger kvadratroten 2. CAS-resultatet innebär inte att kvadratroten själv kan vara −2.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Hugo blandar ihop \\(\\sqrt{x^2}=|x|\\) med \\(\\sqrt{x^2}=x\\). Det senare gäller bara för \\(x\\ge0\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skilj en kvadratrot från lösningarna till en ekvation</p><p>Symbolen \\(\\sqrt{\\phantom{x}}\\) anger den icke-negativa kvadratroten. Därför gäller</p><div class=\"facit-matte\">\\[\\sqrt{x^2}=|x|\\]</div></li><li><p class=\"facit-rubrik\">Visa ett motexempel till Hugos påstående</p><div class=\"facit-matte\">\\[\\sqrt{(-2)^2}=\\sqrt4=2\\ne-2\\]</div><p>Påståendet \\(\\sqrt{x^2}=x\\) stämmer alltså inte för negativa \\(x\\).</p></li><li><p class=\"facit-rubrik\">Förklara varför CAS ändå ger två lösningar</p><div class=\"facit-matte\">\\[|x|=2\\]</div><div class=\"facit-matte\">\\[x=-2\\quad\\text{eller}\\quad x=2\\]</div><p>Båda \\(x\\)-värdena ger kvadratroten 2. CAS-resultatet innebär inte att kvadratroten själv kan vara −2.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Hugo blandar ihop \\(\\sqrt{x^2}=|x|\\) med \\(\\sqrt{x^2}=x\\). Det senare gäller bara för \\(x\\ge0\\).</p></div>",
     "id": "3.54",
     "miniräknare": true,
     "geogebra": false,
@@ -24018,7 +24019,7 @@ window.BANKMATF1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Pröva elevens påstående med ett negativt tal. Kan en kvadratrot bli negativ?</p>",
+    "ledtrad": "<p>Pröva Hugos påstående med ett negativt tal. Kan en kvadratrot bli negativ?</p>",
     "traningsniva": 3,
     "spel": false,
     "omrTidigare": [
@@ -25763,7 +25764,7 @@ window.BANKMATF1 = [
     "typ": "begynnelsevillkor inhomogen",
     "poang": "2/0/0",
     "t": "<p>Lös \\(y'+2y=10\\), \\(y(0)=1\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös \\(y^{\\prime}+2y=10\\) utan startvillkor</p><p>Den konstanta lösningen uppfyller \\(2A=10\\), alltså \\(A=5\\). Den homogena delen är \\(Ce^{-2x}\\).</p><div class=\"facit-matte\">\\[y=5+Ce^{-2x}\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(y(0)=1\\)</p><div class=\"facit-matte\">\\[1=5+C\\quad\\Rightarrow\\quad C=-4\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera villkoret</p><div class=\"facit-matte\">\\[y(0)=5-4=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=5-4e^{-2x}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös \\(y^{\\prime}+2y=10\\) utan begynnelsevillkor</p><p>Den konstanta lösningen uppfyller \\(2A=10\\), alltså \\(A=5\\). Den homogena delen är \\(Ce^{-2x}\\).</p><div class=\"facit-matte\">\\[y=5+Ce^{-2x}\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(y(0)=1\\)</p><div class=\"facit-matte\">\\[1=5+C\\quad\\Rightarrow\\quad C=-4\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera villkoret</p><div class=\"facit-matte\">\\[y(0)=5-4=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=5-4e^{-2x}\\).</p></div>",
     "id": "4.71",
     "miniräknare": true,
     "geogebra": false,
@@ -26349,7 +26350,7 @@ window.BANKMATF1 = [
     "typ": "andra ordningens homogen med begynnelsevillkor",
     "poang": "1/0/0",
     "t": "<p>Bestäm den lösning till \\(y''+4y'-5y=0\\) som uppfyller \\(y(0)=0\\) och \\(y'(0)=6\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös den karakteristiska ekvationen</p><p>För \\(y=e^{rx}\\) blir differentialekvationen</p><div class=\"facit-matte\">\\[r^2+4r-5=(r-1)(r+5)=0\\]</div><p>De två olika rötterna ger den allmänna lösningen</p><div class=\"facit-matte\">\\[y=Ae^x+Be^{-5x}\\]</div></li><li><p class=\"facit-rubrik\">Använd startvillkoren</p><div class=\"facit-matte\">\\[y(0)=A+B=0\\]</div><div class=\"facit-matte\">\\[y'=Ae^x-5Be^{-5x}\\]</div><div class=\"facit-matte\">\\[y'(0)=A-5B=6\\]</div></li><li><p class=\"facit-rubrik\">Bestäm konstanterna</p><p>Första villkoret ger \\(B=-A\\). Sätt in i det andra:</p><div class=\"facit-matte\">\\[A-5(-A)=6\\quad\\Rightarrow\\quad6A=6\\]</div><div class=\"facit-matte\">\\[A=1,\\qquad B=-1\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera startvärdena</p><div class=\"facit-matte\">\\[y(0)=1-1=0\\]</div><div class=\"facit-matte\">\\[y'(0)=1+5=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=e^x-e^{-5x}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös den karakteristiska ekvationen</p><p>För \\(y=e^{rx}\\) blir differentialekvationen</p><div class=\"facit-matte\">\\[r^2+4r-5=(r-1)(r+5)=0\\]</div><p>De två olika rötterna ger den allmänna lösningen</p><div class=\"facit-matte\">\\[y=Ae^x+Be^{-5x}\\]</div></li><li><p class=\"facit-rubrik\">Använd begynnelsevillkoren</p><div class=\"facit-matte\">\\[y(0)=A+B=0\\]</div><div class=\"facit-matte\">\\[y'=Ae^x-5Be^{-5x}\\]</div><div class=\"facit-matte\">\\[y'(0)=A-5B=6\\]</div></li><li><p class=\"facit-rubrik\">Bestäm konstanterna</p><p>Första villkoret ger \\(B=-A\\). Sätt in i det andra:</p><div class=\"facit-matte\">\\[A-5(-A)=6\\quad\\Rightarrow\\quad6A=6\\]</div><div class=\"facit-matte\">\\[A=1,\\qquad B=-1\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera startvärdena</p><div class=\"facit-matte\">\\[y(0)=1-1=0\\]</div><div class=\"facit-matte\">\\[y'(0)=1+5=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=e^x-e^{-5x}\\).</p></div>",
     "id": "4.01",
     "miniräknare": true,
     "geogebra": false,
@@ -26379,7 +26380,7 @@ window.BANKMATF1 = [
     "typ": "bestäm funktion från andra ordningens begynnelsevärde",
     "poang": "1/0/0",
     "t": "<p>Funktionen \\(y=f(x)\\) löser \\(y''+7y'+10y=0\\) och uppfyller \\(y(0)=0\\), \\(y'(0)=3\\). Bestäm \\(y\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös den karakteristiska ekvationen</p><div class=\"facit-matte\">\\[r^2+7r+10=(r+2)(r+5)=0\\]</div><p>Rötterna \\(-2\\) och \\(-5\\) ger</p><div class=\"facit-matte\">\\[y=Ae^{-2x}+Be^{-5x}\\]</div></li><li><p class=\"facit-rubrik\">Använd startvillkoren</p><div class=\"facit-matte\">\\[A+B=0\\]</div><div class=\"facit-matte\">\\[-2A-5B=3\\]</div></li><li><p class=\"facit-rubrik\">Lös för konstanterna</p><p>Från \\(B=-A\\) får vi</p><div class=\"facit-matte\">\\[-2A+5A=3\\quad\\Rightarrow\\quad3A=3\\]</div><div class=\"facit-matte\">\\[A=1,\\qquad B=-1\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera startvärdena</p><div class=\"facit-matte\">\\[y(0)=1-1=0\\]</div><div class=\"facit-matte\">\\[y'(0)=-2+5=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=e^{-2x}-e^{-5x}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös den karakteristiska ekvationen</p><div class=\"facit-matte\">\\[r^2+7r+10=(r+2)(r+5)=0\\]</div><p>Rötterna \\(-2\\) och \\(-5\\) ger</p><div class=\"facit-matte\">\\[y=Ae^{-2x}+Be^{-5x}\\]</div></li><li><p class=\"facit-rubrik\">Använd begynnelsevillkoren</p><div class=\"facit-matte\">\\[A+B=0\\]</div><div class=\"facit-matte\">\\[-2A-5B=3\\]</div></li><li><p class=\"facit-rubrik\">Lös för konstanterna</p><p>Från \\(B=-A\\) får vi</p><div class=\"facit-matte\">\\[-2A+5A=3\\quad\\Rightarrow\\quad3A=3\\]</div><div class=\"facit-matte\">\\[A=1,\\qquad B=-1\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera startvärdena</p><div class=\"facit-matte\">\\[y(0)=1-1=0\\]</div><div class=\"facit-matte\">\\[y'(0)=-2+5=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=e^{-2x}-e^{-5x}\\).</p></div>",
     "id": "4.02",
     "miniräknare": true,
     "geogebra": false,
@@ -29003,7 +29004,7 @@ window.BANKMATF1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Vad anger högerledet i en punkt? Vad är lutningen för ett vågrätt streck?</p>",
+    "ledtrad": "<p>Vad anger högerledet i en punkt? Vad är lutningen för ett horisontellt streck?</p>",
     "traningsniva": 3,
     "spel": false
   },
@@ -37539,14 +37540,14 @@ window.BANKMATF1 = [
         "kommentar": "\\(2a+1\\) är ett udda tal."
       },
       {
-        "txt": "Anta att de är primtal.",
+        "txt": "Skriv båda som \\(2a\\).",
         "ratt": false,
-        "kommentar": "Primtal har inget med saken att göra."
+        "kommentar": "Då är talen lika. Två jämna tal kan också vara olika."
       },
       {
-        "txt": "Rita en graf.",
+        "txt": "Pröva med \\(2+4\\) och \\(6+10\\).",
         "ratt": false,
-        "kommentar": "En graf bevisar inget för alla heltal."
+        "kommentar": "Exempel bevisar inget för alla jämna tal."
       }
     ],
     "visaAlternativ": true
@@ -37609,8 +37610,8 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "bevismetod – grundidé",
     "poang": "1/0/0",
-    "t": "<p>För heltal gäller att om \\(n^2\\) är jämnt så är \\(n\\) jämnt. Vilket av alternativen ger ett bevis som fungerar för alla heltal?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bevisa kontrapositionen</p><p>Det räcker att visa att ett udda \\(n\\) alltid ger ett udda \\(n^2\\).</p></li><li><p class=\"facit-rubrik\">Skriv \\(n=2k+1\\)</p><p>Då är \\(n^2=2(2k^2+2k)+1\\) udda. Om kvadraten är jämn kan \\(n\\) därför bara vara jämnt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Visa att ett udda tal har en udda kvadrat.</p></div>",
+    "t": "<p>För heltal gäller att om \\(3n+2\\) är udda så är \\(n\\) udda. Vilket av alternativen ger ett bevis som fungerar för alla heltal?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bevisa kontrapositionen</p><p>Påståendet är: om \\(3n+2\\) är udda, så är \\(n\\) udda. Kontrapositionen är: om \\(n\\) är jämnt, så är \\(3n+2\\) jämnt.</p></li><li><p class=\"facit-rubrik\">Skriv \\(n=2k\\)</p><div class=\"facit-matte\">\\[3n+2=6k+2=2(3k+1)\\]</div><p>Talet är jämnt. Kontrapositionen gäller, och då gäller även påståendet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Anta att \\(n\\) är jämnt och visa att \\(3n+2\\) är jämnt.</p></div>",
     "id": "2.541",
     "miniräknare": true,
     "geogebra": false,
@@ -37624,7 +37625,7 @@ window.BANKMATF1 = [
       "resonemang"
     ],
     "traningsniva": 2,
-    "ledtrad": "<p>Det är svårt att gå direkt från \\(n^2\\) till \\(n\\). Kan du gå åt andra hållet?</p>",
+    "ledtrad": "<p>Vad är motsatsen till att \\(n\\) är udda? Vad kan du då säga om \\(3n+2\\)?</p>",
     "omrTidigare": [
       "bevismetoder"
     ],
@@ -37633,24 +37634,24 @@ window.BANKMATF1 = [
     ],
     "alternativ": [
       {
-        "txt": "Indirekt bevis: anta att \\(n\\) är udda och visa att \\(n^2\\) är udda.",
+        "txt": "Indirekt bevis: anta att \\(n\\) är jämnt och visa att \\(3n+2\\) är jämnt.",
         "ratt": true,
         "kommentar": "Kontrapositionen är likvärdig med påståendet och gäller alla heltal, inte bara några exempel."
       },
       {
-        "txt": "Lådprincipen: dela in heltalen i jämna och udda lådor.",
+        "txt": "Direkt bevis: anta att \\(n\\) är udda och visa att \\(3n+2\\) är udda.",
         "ratt": false,
-        "kommentar": "Lådprincipen används för att visa att två objekt hamnar i samma grupp."
+        "kommentar": "Det är omvändningen. Den säger inget om påståendet är sant."
       },
       {
-        "txt": "Numerisk approximation: testa många värden på \\(n\\).",
+        "txt": "Indirekt bevis: anta att \\(3n+2\\) är jämnt och visa att \\(n\\) är jämnt.",
         "ratt": false,
-        "kommentar": "En numerisk beräkning bevisar inget för alla heltal."
+        "kommentar": "Båda delarna har fått sin motsats, men de har inte bytt plats. Det är likvärdigt med omvändningen."
       },
       {
-        "txt": "Partiell integration: integrera \\(n^2\\) i flera steg.",
+        "txt": "Exempel: visa att det stämmer för \\(n=1\\), \\(n=3\\) och \\(n=5\\).",
         "ratt": false,
-        "kommentar": "Partiell integration används för integraler."
+        "kommentar": "Tre exempel bevisar inget för alla heltal."
       }
     ],
     "visaAlternativ": true
@@ -37738,19 +37739,19 @@ window.BANKMATF1 = [
         "kommentar": "Motsatsen till att det inte finns några är att det finns minst ett par."
       },
       {
-        "txt": "Anta att alla reella tal är heltal.",
+        "txt": "Anta att inga heltal \\(a,b\\) har egenskap P.",
         "ratt": false,
-        "kommentar": "Påståendet handlar om heltal \\(a\\) och \\(b\\), inte om alla reella tal."
+        "kommentar": "Det är påståendet som ska bevisas. Antagandet ska vara motsatsen."
       },
       {
-        "txt": "Testa bara ett exempel.",
+        "txt": "Anta att alla heltal \\(a,b\\) har egenskap P.",
         "ratt": false,
-        "kommentar": "Ett exempel bevisar inget."
+        "kommentar": "Det är för starkt. Motsatsen kräver bara ett par."
       },
       {
-        "txt": "Derivera P.",
+        "txt": "Pröva om \\(a=b=0\\) har egenskap P.",
         "ratt": false,
-        "kommentar": "Att derivera hör inte hemma i ett sådant bevis."
+        "kommentar": "Ett enda par räcker inte för att bevisa något om alla heltal."
       }
     ]
   },
@@ -37791,14 +37792,14 @@ window.BANKMATF1 = [
         "kommentar": "Utan ett första fall som stämmer har induktionen ingenting att utgå från."
       },
       {
-        "txt": "Motsägelsen.",
+        "txt": "Slutsatsen för alla \\(n\\).",
         "ratt": false,
-        "kommentar": "Ett induktionsbevis innehåller ingen motsägelse."
+        "kommentar": "Den kommer sist, när både basfallet och induktionssteget är klara."
       },
       {
-        "txt": "Lådprincipen.",
+        "txt": "Induktionsantagandet.",
         "ratt": false,
-        "kommentar": "Lådprincipen är en annan bevismetod."
+        "kommentar": "Det hör till induktionssteget, som kommer efter basfallet."
       }
     ]
   },
@@ -37834,9 +37835,9 @@ window.BANKMATF1 = [
         "kommentar": "Man ska gå framåt, från \\(k\\) till \\(k+1\\)."
       },
       {
-        "txt": "Att det gäller för alla reella tal direkt.",
+        "txt": "Att det gäller för \\(n=1\\).",
         "ratt": false,
-        "kommentar": "Induktion visar steg för steg för heltal, inte för alla reella tal."
+        "kommentar": "Det är ofta basfallet, och det visas för sig."
       },
       {
         "txt": "Att det gäller för \\(n=k+1\\).",
@@ -37844,9 +37845,9 @@ window.BANKMATF1 = [
         "kommentar": "Då följer varje heltal av det föregående, ett steg i taget."
       },
       {
-        "txt": "Att \\(k\\) är primtal.",
+        "txt": "Att det gäller för \\(n=2k\\).",
         "ratt": false,
-        "kommentar": "\\(k\\) behöver inte vara ett primtal."
+        "kommentar": "Då hoppar man över heltalen mellan \\(k\\) och \\(2k\\)."
       }
     ]
   },
@@ -37908,7 +37909,7 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "bevismetod – grundidé",
     "poang": "1/0/0",
-    "t": "<p>För att visa att ett påstående är falskt räcker det ofta att hitta …</p>",
+    "t": "<p>Vad räcker för att visa att ett påstående om alla heltal är falskt?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett motexempel räcker</p><p>Ett påstående som gäller alla fall är falskt om det finns ett enda fall där det inte stämmer.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ett motexempel.</p></div>",
     "id": "2.547",
     "miniräknare": true,
@@ -37932,24 +37933,24 @@ window.BANKMATF1 = [
     ],
     "alternativ": [
       {
-        "txt": "ett nytt bevis.",
+        "txt": "Ett nytt bevis.",
         "ratt": false,
         "kommentar": "Ett bevis visar att något är sant, inte falskt."
       },
       {
-        "txt": "ett motexempel.",
+        "txt": "Ett motexempel.",
         "ratt": true,
         "kommentar": "Ett enda fall där påståendet inte stämmer räcker."
       },
       {
-        "txt": "en derivata.",
+        "txt": "Ett exempel där det stämmer.",
         "ratt": false,
-        "kommentar": "En derivata visar inte att ett påstående är falskt."
+        "kommentar": "Ett sådant exempel visar inte att påståendet är falskt."
       },
       {
-        "txt": "en restklass.",
+        "txt": "Ett bevis av omvändningen.",
         "ratt": false,
-        "kommentar": "En restklass visar inte i sig att ett påstående är falskt."
+        "kommentar": "Omvändningen är ett annat påstående."
       }
     ]
   },
@@ -37990,9 +37991,9 @@ window.BANKMATF1 = [
         "kommentar": "Induktion används för påståenden om alla heltal \\(n\\)."
       },
       {
-        "txt": "Motsägelsebevis med kvadratrötter.",
+        "txt": "Motexempel.",
         "ratt": false,
-        "kommentar": "Kvadratrötter har inget med saken att göra."
+        "kommentar": "Ett motexempel visar att ett påstående är falskt. Det här påståendet är sant."
       },
       {
         "txt": "Lådprincipen.",
@@ -38000,9 +38001,9 @@ window.BANKMATF1 = [
         "kommentar": "Det finns bara tio entalssiffror men elva tal."
       },
       {
-        "txt": "Partiell integration.",
+        "txt": "Multiplikationsprincipen.",
         "ratt": false,
-        "kommentar": "Partiell integration används för integraler."
+        "kommentar": "Den räknar antalet möjligheter men visar inte att två tal måste ha samma entalssiffra."
       }
     ],
     "visaAlternativ": true
@@ -45322,7 +45323,6 @@ window.BANKMATF1 = [
     "typ": "SGD för lika långa bitar",
     "poang": "1/0/0",
     "t": "<p>Plankor som är 1,20 m och 2,10 m ska sågas i lika långa bitar, så få som möjligt och utan spill. Hur långa ska bitarna vara?</p>",
-    "kgInstruktion": "Svara i centimeter.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma delaren (SGD): den längsta bit som går jämnt upp i alla längder</p><p>Räkna i centimeter: \\(120=2^3\\cdot3\\cdot5\\) och \\(210=2\\cdot3\\cdot5\\cdot7\\) har \\(2\\cdot3\\cdot5=30\\) gemensamt.</p><div class=\"facit-matte\">\\[\\text{SGD}(120,210)=30\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 30 cm</p></div>",
     "id": "2.655",
     "miniräknare": false,
@@ -45337,7 +45337,8 @@ window.BANKMATF1 = [
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Hur många centimeter är plankorna? Vilken är den största längd som går jämnt upp i båda?</p>",
-    "traningsniva": 2
+    "traningsniva": 2,
+    "svarEnhet": "cm"
   },
   {
     "kap": 2,
@@ -47199,8 +47200,8 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "bevismetod – startsteg",
     "poang": "1/0/0",
-    "t": "<p>Du ska visa att summan av två jämna heltal är jämn. Vilket är bäst första steg?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv antagandet med variabler</p><p>Ett jämnt heltal är 2 gånger ett heltal. Talen kan därför skrivas \\(2a\\) och \\(2b\\).</p></li><li><p class=\"facit-rubrik\">Kontrollera att det leder fram</p><div class=\"facit-matte\">\\[2a+2b=2(a+b)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Skriv talen som \\(2a\\) och \\(2b\\).</p></div>",
+    "t": "<p>Du ska visa att summan av två heltal som båda är delbara med 3 också är delbar med 3. Vilket är bäst första steg?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv antagandet med variabler</p><p>Ett heltal som är delbart med 3 är 3 gånger ett heltal. Talen kan därför skrivas \\(3a\\) och \\(3b\\).</p></li><li><p class=\"facit-rubrik\">Kontrollera att det leder fram</p><div class=\"facit-matte\">\\[3a+3b=3(a+b)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Skriv talen som \\(3a\\) och \\(3b\\).</p></div>",
     "id": "2.569",
     "miniräknare": true,
     "geogebra": false,
@@ -47214,7 +47215,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "traningsniva": 1,
-    "ledtrad": "<p>Hur skrivs ett jämnt heltal med en variabel?</p>",
+    "ledtrad": "<p>Hur skrivs ett heltal som är delbart med 3 med hjälp av en variabel? Behöver de två talen vara lika?</p>",
     "omrTidigare": [
       "bevismetoder"
     ],
@@ -47223,24 +47224,24 @@ window.BANKMATF1 = [
     ],
     "alternativ": [
       {
-        "txt": "Skriv talen som \\(2a\\) och \\(2b\\).",
+        "txt": "Skriv talen som \\(3a\\) och \\(3b\\).",
         "ratt": true,
-        "kommentar": "Faktorn 2 kan sedan brytas ut ur summan."
+        "kommentar": "Faktorn 3 kan sedan brytas ut ur summan."
       },
       {
-        "txt": "Skriv talen som \\(2a+1\\) och \\(2b+1\\).",
+        "txt": "Skriv båda talen som \\(3a\\).",
         "ratt": false,
-        "kommentar": "\\(2a+1\\) och \\(2b+1\\) är udda tal."
+        "kommentar": "Då är talen lika. Beviset ska gälla även när de är olika."
       },
       {
-        "txt": "Anta att båda är primtal.",
+        "txt": "Skriv talen som \\(a+3\\) och \\(b+3\\).",
         "ratt": false,
-        "kommentar": "Primtal har inget med saken att göra."
+        "kommentar": "\\(a+3\\) är delbart med 3 bara när \\(a\\) är det."
       },
       {
-        "txt": "Derivera summan.",
+        "txt": "Skriv talen som \\(a\\) och \\(b\\).",
         "ratt": false,
-        "kommentar": "Att derivera hör inte hemma i ett sådant bevis."
+        "kommentar": "Då syns det inte att talen är delbara med 3."
       }
     ]
   },
@@ -47403,8 +47404,8 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "bevismetod – startsteg",
     "poang": "1/0/0",
-    "t": "<p>Du ska göra ett motsägelsebevis av påståendet ”det finns inga heltal \\(a,b\\) som uppfyller P”. Vad antar du först?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Motsägelsebevis: anta motsatsen till det som ska visas</p><p>Motsatsen till ”det finns inga” är ”det finns minst ett par”.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Att det finns heltal \\(a, b\\) som uppfyller P.</p></div>",
+    "t": "<p>Du ska göra ett motsägelsebevis av påståendet ”det finns inget största heltal”. Vad antar du först?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Motsägelsebevis: anta motsatsen till det som ska visas</p><p>Motsatsen till ”det finns inget största heltal” är ”det finns ett största heltal”. Kalla det \\(N\\).</p></li><li><p class=\"facit-rubrik\">Jämför \\(N\\) med \\(N+1\\)</p><p>\\(N+1\\) är också ett heltal, och det är större än \\(N\\). Det är en motsägelse.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Att det finns ett största heltal \\(N\\).</p></div>",
     "id": "2.573",
     "miniräknare": true,
     "geogebra": false,
@@ -47418,30 +47419,30 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "traningsniva": 2,
-    "ledtrad": "<p>Vad är motsatsen till att det inte finns några sådana heltal?</p>",
+    "ledtrad": "<p>Vad är motsatsen till att det inte finns något största heltal?</p>",
     "omrTidigare": [
       "bevismetoder"
     ],
     "alternativ": [
       {
-        "txt": "Att det finns heltal \\(a,b\\) som uppfyller P.",
+        "txt": "Att det finns ett största heltal \\(N\\).",
         "ratt": true,
-        "kommentar": "Motsatsen till ”det finns inga” är ”det finns minst ett par”."
+        "kommentar": "Då är \\(N+1\\) ett ännu större heltal, och det är en motsägelse."
       },
       {
-        "txt": "Att P alltid är falskt.",
+        "txt": "Att det inte finns något största heltal.",
         "ratt": false,
-        "kommentar": "Antagandet ska vara motsatsen till påståendet: att det finns sådana heltal."
+        "kommentar": "Det är påståendet som ska bevisas. Man får inte utgå från det."
       },
       {
-        "txt": "Att \\(a=b=0\\).",
+        "txt": "Att det finns ett minsta heltal.",
         "ratt": false,
-        "kommentar": "Antagandet ska gälla godtyckliga heltal, inte bara 0."
+        "kommentar": "Det är ett annat påstående. Antagandet ska vara motsatsen till det som ska bevisas."
       },
       {
-        "txt": "Att alla reella tal är heltal.",
+        "txt": "Att \\(N+1\\) är större än \\(N\\).",
         "ratt": false,
-        "kommentar": "Påståendet handlar om heltal, inte om alla reella tal."
+        "kommentar": "Det är sant och används senare i beviset, men det är inte antagandet."
       }
     ]
   },
@@ -47451,8 +47452,8 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "bevismetod – startsteg",
     "poang": "1/0/0",
-    "t": "<p>I ett direkt bevis vet du att \\(5\\mid n\\). Vilken skrivning följer direkt av definitionen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Definitionen av delbarhet</p><p>\\(5\\mid n\\) betyder att \\(n\\) är 5 gånger ett heltal.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(n=5k\\) för något heltal \\(k\\).</p></div>",
+    "t": "<p>I ett direkt bevis vet du att heltalet \\(n\\) ger resten 2 när det divideras med 5. Vilken skrivning kan du använda? I alternativen är \\(k\\) ett heltal.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Division med rest: \\(n=5k+r\\)</p><p>\\(k\\) är kvoten och \\(r\\) är resten. Här är \\(r=2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(n=5k+2\\)</p></div>",
     "id": "2.574",
     "miniräknare": true,
     "geogebra": false,
@@ -47466,7 +47467,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "traningsniva": 1,
-    "ledtrad": "<p>Vad betyder det att 5 går jämnt upp i \\(n\\)?</p>",
+    "ledtrad": "<p>Hur skrivs ett heltal som är delbart med 5? Vad ändras när det blir en rest?</p>",
     "omrTidigare": [
       "bevismetoder"
     ],
@@ -47475,24 +47476,24 @@ window.BANKMATF1 = [
     ],
     "alternativ": [
       {
-        "txt": "\\(n=5+k\\)",
+        "txt": "\\(n=5k\\)",
         "ratt": false,
-        "kommentar": "\\(5\\mid n\\) betyder att \\(n\\) är en multipel av 5, inte 5 plus något."
+        "kommentar": "Då går divisionen jämnt upp och resten är 0."
       },
       {
-        "txt": "\\(n=\\dfrac{k}{5}\\)",
+        "txt": "\\(n=2k+5\\)",
         "ratt": false,
-        "kommentar": "\\(\\dfrac{k}{5}\\) behöver inte vara ett heltal."
+        "kommentar": "Talen 2 och 5 har bytt plats. Med \\(k=0\\) blir \\(n=5\\), som ger resten 0."
       },
       {
-        "txt": "\\(n=5k\\) för något heltal \\(k\\)",
+        "txt": "\\(n=5k+2\\)",
         "ratt": true,
-        "kommentar": "Att 5 delar \\(n\\) betyder att \\(n\\) är 5 gånger ett heltal."
+        "kommentar": "Talet \\(5k\\) är delbart med 5, och sedan är det 2 kvar."
       },
       {
-        "txt": "\\(n=5^k\\)",
+        "txt": "\\(n=5(k+2)\\)",
         "ratt": false,
-        "kommentar": "\\(5^k\\) är en potens av 5, men \\(n\\) kan vara till exempel 10."
+        "kommentar": "Talet är 5 gånger ett heltal, så resten är 0."
       }
     ]
   },
@@ -47502,8 +47503,8 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "bevismetod – startsteg",
     "poang": "1/0/0",
-    "t": "<p>Vilken observation visar direkt att \\(n(n+1)\\) är jämnt för varje heltal \\(n\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Undersök faktorerna</p><p>\\(n\\) och \\(n+1\\) är två heltal i följd. Ett av dem är jämnt, så produkten innehåller faktorn 2.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Av två på varandra följande heltal är ett alltid jämnt.</p></div>",
+    "t": "<p>Vilken observation visar att produkten \\(n(n+1)(n+2)\\) är delbar med 3 för varje heltal \\(n\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Undersök faktorerna</p><p>När \\(n\\) divideras med 3 blir resten 0, 1 eller 2.</p><p>Om resten är 0 är \\(n\\) delbart med 3. Om resten är 1 är \\(n+2\\) delbart med 3. Om resten är 2 är \\(n+1\\) delbart med 3.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Av tre heltal i följd är ett alltid delbart med 3.</p></div>",
     "id": "2.575",
     "miniräknare": true,
     "geogebra": false,
@@ -47517,7 +47518,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "traningsniva": 2,
-    "ledtrad": "<p>Vad vet du om två heltal som följer direkt på varandra?</p>",
+    "ledtrad": "<p>Hur långt är det mellan två heltal som är delbara med 3?</p>",
     "omrTidigare": [
       "bevismetoder"
     ],
@@ -47526,24 +47527,24 @@ window.BANKMATF1 = [
     ],
     "alternativ": [
       {
-        "txt": "Alla heltal är jämna.",
+        "txt": "Summan av de tre talen är alltid delbar med 3.",
         "ratt": false,
-        "kommentar": "Alla heltal är inte jämna, till exempel 3."
+        "kommentar": "Det är sant, eftersom summan är \\(3n+3\\). Men det säger inget om produkten."
       },
       {
-        "txt": "Ett av talen \\(n\\) och \\(n+1\\) är alltid jämnt.",
+        "txt": "Ett av talen \\(n\\), \\(n+1\\) och \\(n+2\\) är alltid delbart med 3.",
         "ratt": true,
-        "kommentar": "En jämn faktor räcker för att hela produkten ska vara jämn."
+        "kommentar": "Vart tredje heltal är delbart med 3. En sådan faktor räcker för hela produkten."
       },
       {
-        "txt": "\\(n^2\\) är alltid jämnt.",
+        "txt": "Talet \\(n\\) är alltid delbart med 3.",
         "ratt": false,
-        "kommentar": "\\(n^2\\) är udda när \\(n\\) är udda."
+        "kommentar": "Det stämmer inte för till exempel \\(n=4\\)."
       },
       {
-        "txt": "\\(n+1\\) är alltid jämnt.",
+        "txt": "Minst ett av de tre talen är alltid jämnt.",
         "ratt": false,
-        "kommentar": "\\(n+1\\) är udda när \\(n\\) är jämnt."
+        "kommentar": "Det är sant, men det visar att produkten är delbar med 2, inte med 3."
       }
     ]
   },
@@ -47601,8 +47602,8 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "bevismetod – startsteg",
     "poang": "1/0/0",
-    "t": "<p>Ett påstående sägs gälla för alla heltal. Vad räcker för att motbevisa det?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pröva vad ordet ”alla” innebär</p><p>Påståendet kräver att varje heltal uppfyller villkoret. Om ett enda heltal bryter mot villkoret är påståendet falskt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ett enda motexempel.</p></div>",
+    "t": "<p>Viggo påstår att \\(n^2+n+11\\) är ett primtal för alla positiva heltal \\(n\\). Vilket värde på \\(n\\) är ett motexempel?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett motexempel är ett \\(n\\) där värdet inte är ett primtal</p><div class=\"facit-matte\">\\[10^2+10+11=121=11\\cdot11\\]</div><p>För \\(n=1\\), \\(n=4\\) och \\(n=9\\) blir värdet 13, 31 och 101. De är primtal.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(n=10\\)</p></div>",
     "id": "2.576",
     "miniräknare": true,
     "geogebra": false,
@@ -47616,7 +47617,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "traningsniva": 2,
-    "ledtrad": "<p>Vad skulle ett exempel behöva visa för att avgöra frågan?</p>",
+    "ledtrad": "<p>Hur kan du se om ett tal inte är ett primtal?</p>",
     "omrTidigare": [
       "bevismetoder"
     ],
@@ -47625,24 +47626,24 @@ window.BANKMATF1 = [
     ],
     "alternativ": [
       {
-        "txt": "Ett långt bevis.",
+        "txt": "\\(n=1\\)",
         "ratt": false,
-        "kommentar": "Ett bevis visar att något är sant, inte falskt."
+        "kommentar": "\\(1^2+1+11=13\\) är ett primtal, så påståendet stämmer här."
       },
       {
-        "txt": "Ett enda motexempel.",
+        "txt": "\\(n=10\\)",
         "ratt": true,
-        "kommentar": "Påståendet gäller alla heltal, så ett undantag räcker för att det ska vara falskt."
+        "kommentar": "\\(10^2+10+11=121=11\\cdot11\\), och det är inte ett primtal."
       },
       {
-        "txt": "Två slumpmässiga exempel.",
+        "txt": "\\(n=4\\)",
         "ratt": false,
-        "kommentar": "Exempel som fungerar visar inte att påståendet är falskt."
+        "kommentar": "\\(4^2+4+11=31\\) är ett primtal, så påståendet stämmer här."
       },
       {
-        "txt": "En graf.",
+        "txt": "\\(n=9\\)",
         "ratt": false,
-        "kommentar": "En graf visar bara några fall."
+        "kommentar": "\\(9^2+9+11=101\\) är ett primtal, så påståendet stämmer här."
       }
     ],
     "visaAlternativ": true
@@ -47735,9 +47736,9 @@ window.BANKMATF1 = [
         "kommentar": "Talet 0 är jämnt men inte udda."
       },
       {
-        "txt": "Påståendet är bara ungefär sant.",
+        "txt": "Påståendet som skulle bevisas är falskt.",
         "ratt": false,
-        "kommentar": "Ett bevis visar att något är sant. Det finns inget ”ungefär”."
+        "kommentar": "Det är antagandet som är falskt. Antagandet var motsatsen, så påståendet är sant."
       },
       {
         "txt": "Antagandet har lett till en motsägelse.",
@@ -53792,7 +53793,7 @@ window.BANKMATF1 = [
   "typ": "ställa upp en modell för avsvalning",
   "t": "<p>En kopp te svalnar i ett rum som håller 20 °C. Temperaturen \\(T\\) ändras med en hastighet som är proportionell mot skillnaden mellan \\(T\\) och rumstemperaturen, med proportionalitetskonstanten 0,1 per minut. Vilken differentialekvation beskriver förloppet?</p>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beskriv temperaturskillnaden</p><p>Skillnaden mellan teet och rummet är \\(T-20\\). Ändringshastigheten har storleken 0,1 gånger denna skillnad när teet är varmare.</p></li><li><p class=\"facit-rubrik\">Välj tecknet som ger avsvalning</p><p>När \\(T\\gt20\\) ska \\(T^{\\prime}\\) vara negativt. Därför behövs ett minustecken:</p><div class=\"facit-matte\">\\[T^{\\prime}=-0{,}1(T-20)\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera jämvikten</p><p>Vid \\(T=20\\) blir derivatan noll: temperaturen slutar ändras när teet har samma temperatur som rummet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(T^{\\prime}=-0{,}1(T-20)\\).</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beskriv temperaturskillnaden</p><p>Skillnaden mellan teet och rummet är \\(T-20\\). Förändringshastigheten har storleken 0,1 gånger denna skillnad när teet är varmare.</p></li><li><p class=\"facit-rubrik\">Välj tecknet som ger avsvalning</p><p>När \\(T\\gt20\\) ska \\(T^{\\prime}\\) vara negativt. Därför behövs ett minustecken:</p><div class=\"facit-matte\">\\[T^{\\prime}=-0{,}1(T-20)\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera jämvikten</p><p>Vid \\(T=20\\) blir derivatan noll: temperaturen slutar ändras när teet har samma temperatur som rummet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(T^{\\prime}=-0{,}1(T-20)\\).</p></div>",
   "familj": "Grundläggande analys av differentialekvationer",
   "formaga": [
     "modellering",
@@ -53840,7 +53841,7 @@ window.BANKMATF1 = [
   "typ": "välja lösningskurva ur graf",
   "t": "<p>Figuren visar tre kurvor som alla går genom \\((0,\\,2)\\). Vilken av dem kan vara lösningen till \\(y^{\\prime}=-y\\), \\(y(0)=2\\)?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 320\" role=\"img\" aria-label=\"Tre kurvor som alla börjar i (0, 2). A avtar och planar ut mot x-axeln, B växer allt snabbare och C är en rät linje med lutningen 1.\" style=\"width:100%;max-width:400px\"><rect x=\"1\" y=\"1\" width=\"398\" height=\"318\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"48.0\" y1=\"22\" x2=\"48.0\" y2=\"278\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"103.0\" y1=\"22\" x2=\"103.0\" y2=\"278\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"158.0\" y1=\"22\" x2=\"158.0\" y2=\"278\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"213.0\" y1=\"22\" x2=\"213.0\" y2=\"278\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"268.0\" y1=\"22\" x2=\"268.0\" y2=\"278\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"323.0\" y1=\"22\" x2=\"323.0\" y2=\"278\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"378.0\" y1=\"22\" x2=\"378.0\" y2=\"278\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"278.0\" x2=\"378\" y2=\"278.0\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"235.3\" x2=\"378\" y2=\"235.3\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"192.7\" x2=\"378\" y2=\"192.7\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"150.0\" x2=\"378\" y2=\"150.0\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"107.3\" x2=\"378\" y2=\"107.3\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"64.7\" x2=\"378\" y2=\"64.7\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"22.0\" x2=\"378\" y2=\"22.0\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"278.0\" x2=\"388\" y2=\"278.0\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><polygon points=\"392,278.0 382,273.0 382,283.0\" fill=\"#172b3a\"/><line x1=\"48.0\" y1=\"278\" x2=\"48.0\" y2=\"12\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><polygon points=\"48.0,8 43.0,18 53.0,18\" fill=\"#172b3a\"/><text x=\"390\" y=\"269.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" fill=\"#172b3a\" font-style=\"italic\" text-anchor=\"end\">x</text><text x=\"56.0\" y=\"20\" font-family=\"Arial,sans-serif\" font-size=\"15\" fill=\"#172b3a\" font-style=\"italic\">y</text><text x=\"158.0\" y=\"295.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">1</text><text x=\"268.0\" y=\"295.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">2</text><text x=\"378.0\" y=\"295.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">3</text><text x=\"42.0\" y=\"239.3\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">1</text><text x=\"42.0\" y=\"196.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">2</text><text x=\"42.0\" y=\"154.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">3</text><text x=\"42.0\" y=\"111.3\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">4</text><text x=\"42.0\" y=\"68.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">5</text><text x=\"42.0\" y=\"26.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">6</text><text x=\"42.0\" y=\"295.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">0</text><clipPath id=\"k4a2d3613\"><rect x=\"48\" y=\"22\" width=\"330\" height=\"256\"/></clipPath><polyline clip-path=\"url(#k4a2d3613)\" points=\"48.0,192.7 48.8,193.3 49.6,193.9 50.5,194.6 51.3,195.2 52.1,195.8 53.0,196.4 53.8,197.0 54.6,197.6 55.4,198.2 56.2,198.8 57.1,199.4 57.9,200.0 58.7,200.6 59.5,201.2 60.4,201.7 61.2,202.3 62.0,202.9 62.9,203.4 63.7,204.0 64.5,204.6 65.3,205.1 66.2,205.6 67.0,206.2 67.8,206.7 68.6,207.3 69.5,207.8 70.3,208.3 71.1,208.8 71.9,209.3 72.8,209.9 73.6,210.4 74.4,210.9 75.2,211.4 76.0,211.9 76.9,212.4 77.7,212.9 78.5,213.3 79.3,213.8 80.2,214.3 81.0,214.8 81.8,215.3 82.7,215.7 83.5,216.2 84.3,216.7 85.1,217.1 85.9,217.6 86.8,218.0 87.6,218.5 88.4,218.9 89.2,219.4 90.1,219.8 90.9,220.2 91.7,220.7 92.6,221.1 93.4,221.5 94.2,221.9 95.0,222.4 95.8,222.8 96.7,223.2 97.5,223.6 98.3,224.0 99.2,224.4 100.0,224.8 100.8,225.2 101.6,225.6 102.5,226.0 103.3,226.4 104.1,226.8 104.9,227.1 105.8,227.5 106.6,227.9 107.4,228.3 108.2,228.6 109.1,229.0 109.9,229.4 110.7,229.7 111.5,230.1 112.3,230.5 113.2,230.8 114.0,231.2 114.8,231.5 115.6,231.9 116.5,232.2 117.3,232.6 118.1,232.9 119.0,233.2 119.8,233.6 120.6,233.9 121.4,234.2 122.2,234.6 123.1,234.9 123.9,235.2 124.7,235.5 125.5,235.8 126.4,236.2 127.2,236.5 128.0,236.8 128.8,237.1 129.7,237.4 130.5,237.7 131.3,238.0 132.2,238.3 133.0,238.6 133.8,238.9 134.6,239.2 135.4,239.5 136.3,239.8 137.1,240.0 137.9,240.3 138.8,240.6 139.6,240.9 140.4,241.2 141.2,241.4 142.1,241.7 142.9,242.0 143.7,242.2 144.5,242.5 145.3,242.8 146.2,243.0 147.0,243.3 147.8,243.6 148.6,243.8 149.5,244.1 150.3,244.3 151.1,244.6 151.9,244.8 152.8,245.1 153.6,245.3 154.4,245.6 155.2,245.8 156.1,246.1 156.9,246.3 157.7,246.5 158.5,246.8 159.4,247.0 160.2,247.2 161.0,247.5 161.8,247.7 162.7,247.9 163.5,248.1 164.3,248.4 165.1,248.6 166.0,248.8 166.8,249.0 167.6,249.2 168.4,249.5 169.3,249.7 170.1,249.9 170.9,250.1 171.8,250.3 172.6,250.5 173.4,250.7 174.2,250.9 175.1,251.1 175.9,251.3 176.7,251.5 177.5,251.7 178.3,251.9 179.2,252.1 180.0,252.3 180.8,252.5 181.7,252.7 182.5,252.9 183.3,253.1 184.1,253.2 185.0,253.4 185.8,253.6 186.6,253.8 187.4,254.0 188.2,254.2 189.1,254.3 189.9,254.5 190.7,254.7 191.6,254.9 192.4,255.0 193.2,255.2 194.0,255.4 194.8,255.5 195.7,255.7 196.5,255.9 197.3,256.0 198.2,256.2 199.0,256.4 199.8,256.5 200.6,256.7 201.5,256.9 202.3,257.0 203.1,257.2 203.9,257.3 204.8,257.5 205.6,257.6 206.4,257.8 207.2,257.9 208.1,258.1 208.9,258.2 209.7,258.4 210.5,258.5 211.4,258.7 212.2,258.8 213.0,259.0 213.8,259.1 214.7,259.2 215.5,259.4 216.3,259.5 217.1,259.7 218.0,259.8 218.8,259.9 219.6,260.1 220.4,260.2 221.2,260.3 222.1,260.5 222.9,260.6 223.7,260.7 224.6,260.9 225.4,261.0 226.2,261.1 227.0,261.2 227.9,261.4 228.7,261.5 229.5,261.6 230.3,261.7 231.2,261.9 232.0,262.0 232.8,262.1 233.6,262.2 234.5,262.3 235.3,262.4 236.1,262.6 236.9,262.7 237.8,262.8 238.6,262.9 239.4,263.0 240.2,263.1 241.0,263.2 241.9,263.4 242.7,263.5 243.5,263.6 244.3,263.7 245.2,263.8 246.0,263.9 246.8,264.0 247.7,264.1 248.5,264.2 249.3,264.3 250.1,264.4 250.9,264.5 251.8,264.6 252.6,264.7 253.4,264.8 254.2,264.9 255.1,265.0 255.9,265.1 256.7,265.2 257.6,265.3 258.4,265.4 259.2,265.5 260.0,265.6 260.9,265.7 261.7,265.8 262.5,265.9 263.3,265.9 264.1,266.0 265.0,266.1 265.8,266.2 266.6,266.3 267.5,266.4 268.3,266.5 269.1,266.6 269.9,266.7 270.8,266.7 271.6,266.8 272.4,266.9 273.2,267.0 274.1,267.1 274.9,267.2 275.7,267.2 276.5,267.3 277.4,267.4 278.2,267.5 279.0,267.6 279.8,267.6 280.7,267.7 281.5,267.8 282.3,267.9 283.1,267.9 283.9,268.0 284.8,268.1 285.6,268.2 286.4,268.2 287.2,268.3 288.1,268.4 288.9,268.4 289.7,268.5 290.5,268.6 291.4,268.7 292.2,268.7 293.0,268.8 293.9,268.9 294.7,268.9 295.5,269.0 296.3,269.1 297.1,269.1 298.0,269.2 298.8,269.3 299.6,269.3 300.5,269.4 301.3,269.5 302.1,269.5 302.9,269.6 303.8,269.7 304.6,269.7 305.4,269.8 306.2,269.8 307.1,269.9 307.9,270.0 308.7,270.0 309.5,270.1 310.3,270.1 311.2,270.2 312.0,270.3 312.8,270.3 313.7,270.4 314.5,270.4 315.3,270.5 316.1,270.5 316.9,270.6 317.8,270.7 318.6,270.7 319.4,270.8 320.2,270.8 321.1,270.9 321.9,270.9 322.7,271.0 323.6,271.0 324.4,271.1 325.2,271.1 326.0,271.2 326.9,271.2 327.7,271.3 328.5,271.3 329.3,271.4 330.1,271.4 331.0,271.5 331.8,271.5 332.6,271.6 333.5,271.6 334.3,271.7 335.1,271.7 335.9,271.8 336.8,271.8 337.6,271.9 338.4,271.9 339.2,272.0 340.0,272.0 340.9,272.0 341.7,272.1 342.5,272.1 343.4,272.2 344.2,272.2 345.0,272.3 345.8,272.3 346.6,272.4 347.5,272.4 348.3,272.4 349.1,272.5 349.9,272.5 350.8,272.6 351.6,272.6 352.4,272.6 353.2,272.7 354.1,272.7 354.9,272.8 355.7,272.8 356.6,272.8 357.4,272.9 358.2,272.9 359.0,273.0 359.8,273.0 360.7,273.0 361.5,273.1 362.3,273.1 363.2,273.1 364.0,273.2 364.8,273.2 365.6,273.2 366.4,273.3 367.3,273.3 368.1,273.4 368.9,273.4 369.8,273.4 370.6,273.5 371.4,273.5 372.2,273.5 373.1,273.6 373.9,273.6 374.7,273.6 375.5,273.7 376.4,273.7 377.2,273.7 378.0,273.8\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"3\"/><text x=\"180.0\" y=\"237.5\" font-family=\"Arial,sans-serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#2f6fca\">A</text><polyline clip-path=\"url(#k4a2d3613)\" points=\"48.0,192.7 48.8,192.0 49.6,191.4 50.5,190.7 51.3,190.1 52.1,189.4 53.0,188.7 53.8,188.1 54.6,187.4 55.4,186.7 56.2,186.0 57.1,185.3 57.9,184.6 58.7,183.9 59.5,183.2 60.4,182.5 61.2,181.8 62.0,181.1 62.9,180.3 63.7,179.6 64.5,178.9 65.3,178.1 66.2,177.4 67.0,176.6 67.8,175.8 68.6,175.1 69.5,174.3 70.3,173.5 71.1,172.7 71.9,171.9 72.8,171.1 73.6,170.3 74.4,169.5 75.2,168.7 76.0,167.9 76.9,167.1 77.7,166.2 78.5,165.4 79.3,164.5 80.2,163.7 81.0,162.8 81.8,161.9 82.7,161.1 83.5,160.2 84.3,159.3 85.1,158.4 85.9,157.5 86.8,156.6 87.6,155.7 88.4,154.8 89.2,153.8 90.1,152.9 90.9,152.0 91.7,151.0 92.6,150.1 93.4,149.1 94.2,148.1 95.0,147.1 95.8,146.2 96.7,145.2 97.5,144.2 98.3,143.2 99.2,142.1 100.0,141.1 100.8,140.1 101.6,139.1 102.5,138.0 103.3,137.0 104.1,135.9 104.9,134.8 105.8,133.7 106.6,132.7 107.4,131.6 108.2,130.5 109.1,129.4 109.9,128.2 110.7,127.1 111.5,126.0 112.3,124.8 113.2,123.7 114.0,122.5 114.8,121.3 115.6,120.2 116.5,119.0 117.3,117.8 118.1,116.6 119.0,115.4 119.8,114.1 120.6,112.9 121.4,111.7 122.2,110.4 123.1,109.1 123.9,107.9 124.7,106.6 125.5,105.3 126.4,104.0 127.2,102.7 128.0,101.4 128.8,100.0 129.7,98.7 130.5,97.3 131.3,96.0 132.2,94.6 133.0,93.2 133.8,91.8 134.6,90.4 135.4,89.0 136.3,87.6 137.1,86.2 137.9,84.7 138.8,83.3 139.6,81.8 140.4,80.3 141.2,78.8 142.1,77.3 142.9,75.8 143.7,74.3 144.5,72.8 145.3,71.2 146.2,69.7 147.0,68.1 147.8,66.5 148.6,64.9 149.5,63.3 150.3,61.7 151.1,60.1 151.9,58.5 152.8,56.8 153.6,55.1 154.4,53.5 155.2,51.8 156.1,50.1 156.9,48.3 157.7,46.6 158.5,44.9 159.4,43.1 160.2,41.4 161.0,39.6 161.8,37.8 162.7,36.0 163.5,34.1 164.3,32.3 165.1,30.5 166.0,28.6 166.8,26.7 167.6,24.8 168.4,22.9 169.3,21.0 170.1,19.1 170.9,17.1 171.8,15.2 172.6,13.2 173.4,11.2 174.2,9.2 175.1,7.2 175.9,5.1 176.7,3.1 177.5,1.0 178.3,-1.1 179.2,-3.2 180.0,-5.3 180.8,-7.4 181.7,-9.6 182.5,-11.8 183.3,-13.9 184.1,-16.1 185.0,-18.4 185.8,-20.6 186.6,-22.8 187.4,-25.1 188.2,-27.4 189.1,-29.7 189.9,-32.0 190.7,-34.3 191.6,-36.7 192.4,-39.1 193.2,-41.4 194.0,-43.8 194.8,-46.3 195.7,-48.7 196.5,-51.2 197.3,-53.6 198.2,-56.1 199.0,-58.7 199.8,-61.2 200.6,-63.7 201.5,-66.3 202.3,-68.9 203.1,-71.5 203.9,-74.2 204.8,-76.8 205.6,-79.5 206.4,-82.2 207.2,-84.9 208.1,-87.6 208.9,-90.4 209.7,-93.1 210.5,-95.9 211.4,-98.7 212.2,-101.6 213.0,-104.4 213.8,-107.3 214.7,-110.2 215.5,-113.1 216.3,-116.1 217.1,-119.1 218.0,-122.0 218.8,-125.1 219.6,-128.1 220.4,-131.1 221.2,-134.2 222.1,-137.3 222.9,-140.5 223.7,-143.6 224.6,-146.8 225.4,-150.0 226.2,-153.2 227.0,-156.4 227.9,-159.7 228.7,-163.0 229.5,-166.3 230.3,-169.7 231.2,-173.0 232.0,-176.4 232.8,-179.9 233.6,-183.3 234.5,-186.8 235.3,-190.3 236.1,-193.8 236.9,-197.4 237.8,-200.9 238.6,-204.5 239.4,-208.2 240.2,-211.8 241.0,-215.5 241.9,-219.2 242.7,-223.0 243.5,-226.8 244.3,-230.6 245.2,-234.0 246.0,-234.0 246.8,-234.0 247.7,-234.0 248.5,-234.0 249.3,-234.0 250.1,-234.0 250.9,-234.0 251.8,-234.0 252.6,-234.0 253.4,-234.0 254.2,-234.0 255.1,-234.0 255.9,-234.0 256.7,-234.0 257.6,-234.0 258.4,-234.0 259.2,-234.0 260.0,-234.0 260.9,-234.0 261.7,-234.0 262.5,-234.0 263.3,-234.0 264.1,-234.0 265.0,-234.0 265.8,-234.0 266.6,-234.0 267.5,-234.0 268.3,-234.0 269.1,-234.0 269.9,-234.0 270.8,-234.0 271.6,-234.0 272.4,-234.0 273.2,-234.0 274.1,-234.0 274.9,-234.0 275.7,-234.0 276.5,-234.0 277.4,-234.0 278.2,-234.0 279.0,-234.0 279.8,-234.0 280.7,-234.0 281.5,-234.0 282.3,-234.0 283.1,-234.0 283.9,-234.0 284.8,-234.0 285.6,-234.0 286.4,-234.0 287.2,-234.0 288.1,-234.0 288.9,-234.0\" fill=\"none\" stroke=\"#d9622b\" stroke-width=\"3\"/><text x=\"97.5\" y=\"56.1\" font-family=\"Arial,sans-serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#d9622b\">B</text><polyline clip-path=\"url(#k4a2d3613)\" points=\"48.0,192.7 48.8,192.3 49.6,192.0 50.5,191.7 51.3,191.4 52.1,191.1 53.0,190.7 53.8,190.4 54.6,190.1 55.4,189.8 56.2,189.5 57.1,189.1 57.9,188.8 58.7,188.5 59.5,188.2 60.4,187.9 61.2,187.5 62.0,187.2 62.9,186.9 63.7,186.6 64.5,186.3 65.3,185.9 66.2,185.6 67.0,185.3 67.8,185.0 68.6,184.7 69.5,184.3 70.3,184.0 71.1,183.7 71.9,183.4 72.8,183.1 73.6,182.7 74.4,182.4 75.2,182.1 76.0,181.8 76.9,181.5 77.7,181.1 78.5,180.8 79.3,180.5 80.2,180.2 81.0,179.9 81.8,179.5 82.7,179.2 83.5,178.9 84.3,178.6 85.1,178.3 85.9,177.9 86.8,177.6 87.6,177.3 88.4,177.0 89.2,176.7 90.1,176.3 90.9,176.0 91.7,175.7 92.6,175.4 93.4,175.1 94.2,174.7 95.0,174.4 95.8,174.1 96.7,173.8 97.5,173.5 98.3,173.1 99.2,172.8 100.0,172.5 100.8,172.2 101.6,171.9 102.5,171.5 103.3,171.2 104.1,170.9 104.9,170.6 105.8,170.3 106.6,169.9 107.4,169.6 108.2,169.3 109.1,169.0 109.9,168.7 110.7,168.3 111.5,168.0 112.3,167.7 113.2,167.4 114.0,167.1 114.8,166.7 115.6,166.4 116.5,166.1 117.3,165.8 118.1,165.5 119.0,165.1 119.8,164.8 120.6,164.5 121.4,164.2 122.2,163.9 123.1,163.5 123.9,163.2 124.7,162.9 125.5,162.6 126.4,162.3 127.2,161.9 128.0,161.6 128.8,161.3 129.7,161.0 130.5,160.7 131.3,160.3 132.2,160.0 133.0,159.7 133.8,159.4 134.6,159.1 135.4,158.7 136.3,158.4 137.1,158.1 137.9,157.8 138.8,157.5 139.6,157.1 140.4,156.8 141.2,156.5 142.1,156.2 142.9,155.9 143.7,155.5 144.5,155.2 145.3,154.9 146.2,154.6 147.0,154.3 147.8,153.9 148.6,153.6 149.5,153.3 150.3,153.0 151.1,152.7 151.9,152.3 152.8,152.0 153.6,151.7 154.4,151.4 155.2,151.1 156.1,150.7 156.9,150.4 157.7,150.1 158.5,149.8 159.4,149.5 160.2,149.1 161.0,148.8 161.8,148.5 162.7,148.2 163.5,147.9 164.3,147.5 165.1,147.2 166.0,146.9 166.8,146.6 167.6,146.3 168.4,145.9 169.3,145.6 170.1,145.3 170.9,145.0 171.8,144.7 172.6,144.3 173.4,144.0 174.2,143.7 175.1,143.4 175.9,143.1 176.7,142.7 177.5,142.4 178.3,142.1 179.2,141.8 180.0,141.5 180.8,141.1 181.7,140.8 182.5,140.5 183.3,140.2 184.1,139.9 185.0,139.5 185.8,139.2 186.6,138.9 187.4,138.6 188.2,138.3 189.1,137.9 189.9,137.6 190.7,137.3 191.6,137.0 192.4,136.7 193.2,136.3 194.0,136.0 194.8,135.7 195.7,135.4 196.5,135.1 197.3,134.7 198.2,134.4 199.0,134.1 199.8,133.8 200.6,133.5 201.5,133.1 202.3,132.8 203.1,132.5 203.9,132.2 204.8,131.9 205.6,131.5 206.4,131.2 207.2,130.9 208.1,130.6 208.9,130.3 209.7,129.9 210.5,129.6 211.4,129.3 212.2,129.0 213.0,128.7 213.8,128.3 214.7,128.0 215.5,127.7 216.3,127.4 217.1,127.1 218.0,126.7 218.8,126.4 219.6,126.1 220.4,125.8 221.2,125.5 222.1,125.1 222.9,124.8 223.7,124.5 224.6,124.2 225.4,123.9 226.2,123.5 227.0,123.2 227.9,122.9 228.7,122.6 229.5,122.3 230.3,121.9 231.2,121.6 232.0,121.3 232.8,121.0 233.6,120.7 234.5,120.3 235.3,120.0 236.1,119.7 236.9,119.4 237.8,119.1 238.6,118.7 239.4,118.4 240.2,118.1 241.0,117.8 241.9,117.5 242.7,117.1 243.5,116.8 244.3,116.5 245.2,116.2 246.0,115.9 246.8,115.5 247.7,115.2 248.5,114.9 249.3,114.6 250.1,114.3 250.9,113.9 251.8,113.6 252.6,113.3 253.4,113.0 254.2,112.7 255.1,112.3 255.9,112.0 256.7,111.7 257.6,111.4 258.4,111.1 259.2,110.7 260.0,110.4 260.9,110.1 261.7,109.8 262.5,109.5 263.3,109.1 264.1,108.8 265.0,108.5 265.8,108.2 266.6,107.9 267.5,107.5 268.3,107.2 269.1,106.9 269.9,106.6 270.8,106.3 271.6,105.9 272.4,105.6 273.2,105.3 274.1,105.0 274.9,104.7 275.7,104.3 276.5,104.0 277.4,103.7 278.2,103.4 279.0,103.1 279.8,102.7 280.7,102.4 281.5,102.1 282.3,101.8 283.1,101.5 283.9,101.1 284.8,100.8 285.6,100.5 286.4,100.2 287.2,99.9 288.1,99.5 288.9,99.2 289.7,98.9 290.5,98.6 291.4,98.3 292.2,97.9 293.0,97.6 293.9,97.3 294.7,97.0 295.5,96.7 296.3,96.3 297.1,96.0 298.0,95.7 298.8,95.4 299.6,95.1 300.5,94.7 301.3,94.4 302.1,94.1 302.9,93.8 303.8,93.5 304.6,93.1 305.4,92.8 306.2,92.5 307.1,92.2 307.9,91.9 308.7,91.5 309.5,91.2 310.3,90.9 311.2,90.6 312.0,90.3 312.8,89.9 313.7,89.6 314.5,89.3 315.3,89.0 316.1,88.7 316.9,88.3 317.8,88.0 318.6,87.7 319.4,87.4 320.2,87.1 321.1,86.7 321.9,86.4 322.7,86.1 323.6,85.8 324.4,85.5 325.2,85.1 326.0,84.8 326.9,84.5 327.7,84.2 328.5,83.9 329.3,83.5 330.1,83.2 331.0,82.9 331.8,82.6 332.6,82.3 333.5,81.9 334.3,81.6 335.1,81.3 335.9,81.0 336.8,80.7 337.6,80.3 338.4,80.0 339.2,79.7 340.0,79.4 340.9,79.1 341.7,78.7 342.5,78.4 343.4,78.1 344.2,77.8 345.0,77.5 345.8,77.1 346.6,76.8 347.5,76.5 348.3,76.2 349.1,75.9 349.9,75.5 350.8,75.2 351.6,74.9 352.4,74.6 353.2,74.3 354.1,73.9 354.9,73.6 355.7,73.3 356.6,73.0 357.4,72.7 358.2,72.3 359.0,72.0 359.8,71.7 360.7,71.4 361.5,71.1 362.3,70.7 363.2,70.4 364.0,70.1 364.8,69.8 365.6,69.5 366.4,69.1 367.3,68.8 368.1,68.5 368.9,68.2 369.8,67.9 370.6,67.5 371.4,67.2 372.2,66.9 373.1,66.6 373.9,66.3 374.7,65.9 375.5,65.6 376.4,65.3 377.2,65.0 378.0,64.7\" fill=\"none\" stroke=\"#2e9b6f\" stroke-width=\"3\"/><text x=\"334.0\" y=\"100.9\" font-family=\"Arial,sans-serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#2e9b6f\">C</text></svg></span>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm lutningen i startpunkten</p><div class=\"facit-matte\">\\[y^{\\prime}(0)=-y(0)=-2\\]</div><p>Alla kurvor går genom (0,2), men bara A har negativ lutning där. B och C ökar och kan därför inte vara lösningen.</p></li><li><p class=\"facit-rubrik\">Kontrollera den valda kurvan</p><p>A är kurvan \\(y=2e^{-x}\\).</p><div class=\"facit-matte\">\\[y^{\\prime}=-2e^{-x}=-y\\]</div><div class=\"facit-matte\">\\[y(0)=2e^0=2\\]</div><p>Både differentialekvationen och startvillkoret stämmer.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kurva A.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm lutningen i startpunkten</p><div class=\"facit-matte\">\\[y^{\\prime}(0)=-y(0)=-2\\]</div><p>Alla kurvor går genom (0,2), men bara A har negativ lutning där. B och C ökar och kan därför inte vara lösningen.</p></li><li><p class=\"facit-rubrik\">Kontrollera den valda kurvan</p><p>A är kurvan \\(y=2e^{-x}\\).</p><div class=\"facit-matte\">\\[y^{\\prime}=-2e^{-x}=-y\\]</div><div class=\"facit-matte\">\\[y(0)=2e^0=2\\]</div><p>Både differentialekvationen och begynnelsevillkoret stämmer.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kurva A.</p></div>",
   "familj": "Pröva lösningar med grafer och flerval",
   "formaga": [
     "begrepp"
@@ -54001,7 +54002,7 @@ window.BANKMATF1 = [
   "poang": "1/0/0",
   "typ": "konstant ur begynnelsevillkor",
   "t": "<p>Alla funktioner \\(y=Ce^{2x}-1\\) löser \\(y^{\\prime}=2y+2\\). Bestäm \\(C\\) så att \\(y(0)=3\\).</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd startvillkoret</p><div class=\"facit-matte\">\\[y(0)=Ce^0-1=C-1\\]</div><div class=\"facit-matte\">\\[C-1=3\\quad\\Rightarrow\\quad C=4\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera startvärdet</p><div class=\"facit-matte\">\\[4e^0-1=4-1=3\\]</div><p>Det är redan givet att familjen löser differentialekvationen. Det som återstod var att välja rätt \\(C\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(C=4\\).</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd begynnelsevillkoret</p><div class=\"facit-matte\">\\[y(0)=Ce^0-1=C-1\\]</div><div class=\"facit-matte\">\\[C-1=3\\quad\\Rightarrow\\quad C=4\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera startvärdet</p><div class=\"facit-matte\">\\[4e^0-1=4-1=3\\]</div><p>Det är redan givet att familjen löser differentialekvationen. Det som återstod var att välja rätt \\(C\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(C=4\\).</p></div>",
   "familj": "Pröva lösningar med grafer och flerval",
   "formaga": [
     "procedur"
@@ -56075,7 +56076,7 @@ window.BANKMATF1 = [
   "poang": "1/0/0",
   "typ": "start i jämviktsläget",
   "t": "<p>Lös \\(y'+2y=10\\) med \\(y(0)=5\\).</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pröva en konstant lösning med startvärdet</p><p>För \\(y=5\\) är \\(y^{\\prime}=0\\).</p><div class=\"facit-matte\">\\[y^{\\prime}+2y=0+2\\cdot5=10\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera startvillkoret</p><p>Funktionen är 5 även vid \\(x=0\\). Båda kraven uppfylls: lösningen startar i jämviktsläget och stannar där.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=5\\).</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pröva en konstant lösning med startvärdet</p><p>För \\(y=5\\) är \\(y^{\\prime}=0\\).</p><div class=\"facit-matte\">\\[y^{\\prime}+2y=0+2\\cdot5=10\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera begynnelsevillkoret</p><p>Funktionen är 5 även vid \\(x=0\\). Båda kraven uppfylls: lösningen startar i jämviktsläget och stannar där.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=5\\).</p></div>",
   "familj": "Jämviktslösningar, ansatser och grafer",
   "formaga": [
     "begrepp",
@@ -56268,7 +56269,7 @@ window.BANKMATF1 = [
   "typ": "funktionsvärde ur lösning",
   "t": "<p>Lös \\(y'+2y=6\\) med \\(y(0)=0\\) och bestäm \\(y(1)\\).</p>",
   "kgInstruktion": "Avrunda till två decimaler.",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös \\(y^{\\prime}+2y=6\\) utan startvillkor</p><p>Den konstanta delen uppfyller \\(2A=6\\) och är 3. Den homogena delen är \\(Ce^{-2x}\\).</p><div class=\"facit-matte\">\\[y=3+Ce^{-2x}\\]</div></li><li><p class=\"facit-rubrik\">Använd att \\(y(0)=0\\)</p><div class=\"facit-matte\">\\[0=3+C\\quad\\Rightarrow\\quad C=-3\\]</div></li><li><p class=\"facit-rubrik\">Beräkna \\(y(1)\\)</p><div class=\"facit-matte\">\\[y(1)=3-3e^{-2}\\approx2{,}594\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y(1)\\approx2{,}59\\).</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös \\(y^{\\prime}+2y=6\\) utan begynnelsevillkor</p><p>Den konstanta delen uppfyller \\(2A=6\\) och är 3. Den homogena delen är \\(Ce^{-2x}\\).</p><div class=\"facit-matte\">\\[y=3+Ce^{-2x}\\]</div></li><li><p class=\"facit-rubrik\">Använd att \\(y(0)=0\\)</p><div class=\"facit-matte\">\\[0=3+C\\quad\\Rightarrow\\quad C=-3\\]</div></li><li><p class=\"facit-rubrik\">Beräkna \\(y(1)\\)</p><div class=\"facit-matte\">\\[y(1)=3-3e^{-2}\\approx2{,}594\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y(1)\\approx2{,}59\\).</p></div>",
   "familj": "Lösa inhomogena ekvationer av första ordningen",
   "formaga": [
     "procedur"
@@ -58122,7 +58123,7 @@ window.BANKMATF1 = [
   "omr": "vad_ar_diffekv",
   "familj": "Grundläggande analys av differentialekvationer",
   "t": "<p>Temperaturen \\(T\\) i en behållare ändras med tiden \\(t\\) enligt \\(T'=k(18-T)\\). När temperaturen är 10 °C stiger den med 2 °C per minut. Vilket värde har \\(k\\) när \\(t\\) mäts i minuter?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in både temperatur och förändringstakt</p><p>Vid mätningen är \\(T=10\\) och \\(T^{\\prime}=2\\). Då gäller \\(2=k(18-10)\\).</p></li><li><p class=\"facit-rubrik\">Bestäm konstanten</p><p>\\(k=\\dfrac{2}{8}=0{,}25\\) per minut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,25 per minut.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in både temperatur och förändringshastighet</p><p>Vid mätningen är \\(T=10\\) och \\(T^{\\prime}=2\\). Då gäller \\(2=k(18-10)\\).</p></li><li><p class=\"facit-rubrik\">Bestäm konstanten</p><p>\\(k=\\dfrac{2}{8}=0{,}25\\) per minut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,25 per minut.</p></div>",
   "ledtrad": "<p>Vad är funktionsvärdet och vad är derivatan vid mätningen?</p>",
   "niva": "E",
   "poang": "1/0/0",
@@ -58192,7 +58193,7 @@ window.BANKMATF1 = [
   "omr": "vad_ar_diffekv",
   "familj": "Grundläggande analys av differentialekvationer",
   "t": "<p>I en tank finns från början 60 liter vatten. Inloppet ger 8 liter per minut. Utflödet, mätt i liter per minut, är vid varje tidpunkt 0,05 gånger volymen i liter. Hur snabbt ökar volymen vid starten?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringstakten är inflöde minus utflöde</p><p>Med volymen \\(V\\) i liter och tiden i minuter gäller \\(V^{\\prime}=8-0{,}05V\\).</p></li><li><p class=\"facit-rubrik\">Begynnelsevillkoret</p><p>\\(V(0)=60\\) ger</p><div class=\"facit-matte\">\\[V'(0)=8-3=5\\ \\text{l/min}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 l/min.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringshastigheten är inflöde minus utflöde</p><p>Med volymen \\(V\\) i liter och tiden i minuter gäller \\(V^{\\prime}=8-0{,}05V\\).</p></li><li><p class=\"facit-rubrik\">Begynnelsevillkoret</p><p>\\(V(0)=60\\) ger</p><div class=\"facit-matte\">\\[V'(0)=8-3=5\\ \\text{l/min}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 l/min.</p></div>",
   "ledtrad": "<p>Vilka två flöden bidrar till förändringen av volymen?</p>",
   "niva": "C",
   "poang": "0/1/0",
@@ -58418,7 +58419,7 @@ window.BANKMATF1 = [
   "geogebra": false,
   "självrättning": true,
   "t": "<p>I en behållare med omrörning förändras saltmängden enligt \\(m'=a-0{,}06m\\), där \\(m\\) mäts i gram och \\(a\\) är tillförseln i gram per minut. Vilken tillförsel gör att saltmängden håller sig vid 150 g om den är 150 g från början?</p>",
-  "ledtrad": "<p>Vad är förändringstakten när mängden hålls konstant?</p>",
+  "ledtrad": "<p>Vad är förändringshastigheten när mängden hålls konstant?</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Villkoret för jämvikt</p><p>För att saltmängden ska vara konstant måste \\(m^{\\prime}\\) vara noll vid \\(m=150\\).</p></li><li><p class=\"facit-rubrik\">Bestäm tillförseln</p><p>\\(0=a-0{,}06\\cdot150\\) ger \\(a=9\\) g/min. Då tillförs lika mycket salt per minut som lämnar behållaren.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9 g/min.</p></div>",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
@@ -59753,7 +59754,7 @@ window.BANKMATF1 = [
     "poang": "1/0/0",
     "typ": "kaffets avsvalningshastighet",
     "t": "<p>Temperaturen \\(T\\) (°C) hos en kopp kaffe i ett rum ändras enligt</p><p>\\[T'=-0{,}1(T-20),\\]</p><p>där tiden mäts i minuter.</p><p>Hur snabbt ändras temperaturen när kaffet är 80 °C?</p>",
-    "kgInstruktion": "En temperatur som sjunker har negativ ändringstakt.",
+    "kgInstruktion": "En temperatur som sjunker har negativ förändringshastighet.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lutningen i en punkt: sätt in punktens koordinater i \\(y'\\)</p><div class=\"facit-matte\">\\[T'=-0{,}1\\cdot(80-20)=-0{,}1\\cdot60=-6\\]</div></li><li><p class=\"facit-rubrik\">Tolka tecknet</p><p>Temperaturen sjunker med 6 °C per minut just då. Ju närmare rummets 20 °C, desto långsammare svalnar kaffet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Temperaturen ändras med \\(-6\\) °C/min (den sjunker 6 °C per minut).</p></div>",
     "familj": "Tolka riktningsfält och lösningskurvor",
     "formaga": [

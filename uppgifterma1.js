@@ -17760,7 +17760,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Anna går med farten 0,8 m/s och Bertil med farten 3 km/h. De startar samtidigt. Hur många meter längre har den snabbare av dem gått efter 5 minuter?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna den första personens sträcka</p><div class=\"facit-matte\">\\[5\\,\\mathrm{min}=300\\,\\mathrm{s}\\]</div><div class=\"facit-matte\">\\[s_1=0{,}8\\cdot300=240\\,\\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Beräkna den andra personens sträcka</p><div class=\"facit-matte\">\\[5\\,\\mathrm{min}=\\frac5{60}\\,\\mathrm{h}\\]</div><div class=\"facit-matte\">\\[s_2=3\\cdot\\frac5{60}\\,\\mathrm{km}=0{,}25\\,\\mathrm{km}=250\\,\\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Jämför sträckorna</p><div class=\"facit-matte\">\\[250-240=10\\,\\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den andra personen kommer \\(10\\,\\mathrm{m}\\) längre.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna Annas sträcka</p><div class=\"facit-matte\">\\[5\\,\\mathrm{min}=300\\,\\mathrm{s}\\]</div><div class=\"facit-matte\">\\[s_1=0{,}8\\cdot300=240\\,\\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Beräkna Bertils sträcka</p><div class=\"facit-matte\">\\[5\\,\\mathrm{min}=\\frac5{60}\\,\\mathrm{h}\\]</div><div class=\"facit-matte\">\\[s_2=3\\cdot\\frac5{60}\\,\\mathrm{km}=0{,}25\\,\\mathrm{km}=250\\,\\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Jämför sträckorna</p><div class=\"facit-matte\">\\[250-240=10\\,\\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bertil har gått \\(10\\,\\mathrm{m}\\) längre.</p></div>",
     "ledtrad": "<p>Hur långt går var och en av dem på 5 minuter? Hur många meter är 3 km?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -23963,12 +23963,12 @@ window.BANKMA1 = [
       {
         "txt": "Svaret är orimligt. Det borde vara större än 810.",
         "ratt": false,
-        "kommentar": "Eftersom 0,52 är mindre än 1 är produkten mindre än 810, men ungefär hälften av 810."
+        "kommentar": "Eftersom 0,52 är mindre än 1 är produkten mindre än 810. Den är ungefär hälften av 810."
       },
       {
         "txt": "Svaret är orimligt. Ungefär hälften av 800 är 400.",
         "ratt": true,
-        "kommentar": "Svaret är ungefär tio gånger mindre än överslaget."
+        "kommentar": "Omars svar är bara ungefär en tiondel av överslaget."
       },
       {
         "txt": "Svaret är rimligt eftersom 0,52 är mindre än 1.",
@@ -31003,7 +31003,7 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": true,
-    "t": "<p>Variabeln x uppfyller \\(-1\\le x&lt;4\\). Beskriv med olikhetstecken alla möjliga värden av \\(y=3-2x\\). Finns ett minsta respektive största värde? Motivera.</p>",
+    "t": "<p>Variabeln \\(x\\) uppfyller \\(-1\\le x&lt;4\\). Beskriv med olikhetstecken alla möjliga värden av \\(y=3-2x\\). Finns ett minsta respektive största värde? Motivera.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(y\\) minskar när \\(x\\) ökar</p><p>I \\(y=3-2x\\) multipliceras \\(x\\) med −2, så ett större \\(x\\) ger ett mindre \\(y\\).</p></li><li><p class=\"facit-rubrik\">Den undre gränsen \\(x=-1\\) ingår</p><div class=\"facit-matte\">\\[y=3-2\\cdot(-1)=5\\]</div><p>Det största värdet 5 uppnås.</p></li><li><p class=\"facit-rubrik\">Den övre gränsen \\(x=4\\) ingår inte</p><div class=\"facit-matte\">\\[3-2\\cdot4=-5\\]</div><p>\\(y\\) kommer godtyckligt nära −5 men blir aldrig −5. Något minsta värde finns därför inte.</p></li><li><p class=\"facit-rubrik\">Alla möjliga \\(y\\)</p><div class=\"facit-matte\">\\[-5\\lt y\\le5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-5\\lt y\\le5\\). Största värdet är 5, men något minsta värde finns inte.</p></div>",
     "ledtrad": "<p>Vilken \\(x\\)-gräns ger lägst \\(y\\), och får \\(x\\) vara lika med den gränsen?</p>",
     "niva": "C",
@@ -37590,7 +37590,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Tre biljetter kostar \\(p\\) kr styck. Avgiften är 25 kr per bokning. Du jämför en gemensam bokning med tre separata bokningar. Hur många kronor sparar du på att boka gemensamt?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför bokningsavgifterna</p><p>Biljettkostnaden är \\(3p\\) kr i båda fallen. Vid en gemensam bokning betalas avgiften en gång. Vid tre separata bokningar betalas den tre gånger.</p><div class=\"facit-matte\">\\[K_{\\text{gemensam}}=3p+25\\]</div><div class=\"facit-matte\">\\[K_{\\text{separata}}=3p+75\\]</div></li><li><p class=\"facit-rubrik\">Beräkna besparingen</p><div class=\"facit-matte\">\\[(3p+75)-(3p+25)=50\\,\\mathrm{kr}\\]</div><p>Biljettpriset tar ut sig. Besparingen är två bokningsavgifter och beror därför inte på \\(p\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 50 kr.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför bokningsavgifterna</p><p>Biljettkostnaden är \\(3p\\) kr i båda fallen. Vid en gemensam bokning betalas avgiften en gång. Vid tre separata bokningar betalas den tre gånger.</p><div class=\"facit-matte\">\\[K_{\\text{gemensam}}=3p+25\\]</div><div class=\"facit-matte\">\\[K_{\\text{separata}}=3p+75\\]</div></li><li><p class=\"facit-rubrik\">Beräkna besparingen</p><div class=\"facit-matte\">\\[(3p+75)-(3p+25)=50\\,\\mathrm{kr}\\]</div><p>Biljettpriset försvinner i subtraktionen. Besparingen är två bokningsavgifter och beror därför inte på \\(p\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 50 kr.</p></div>",
     "ledtrad": "<p>Hur många gånger betalas bokningsavgiften i varje alternativ?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -39965,7 +39965,7 @@ window.BANKMA1 = [
     "miniräknare": true,
     "t": "<p>En båt kör 24 km medströms på 2 timmar och samma sträcka tillbaka, motströms, på 3 timmar.</p><p>Båtens fart i vattnet och strömmens fart är desamma under båda resorna. Hur fort går båten i stilla vatten, och hur fort rör sig strömmen?</p>",
     "kgInstruktion": "Skriv båtens fart först.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna farterna relativt land</p><div class=\"facit-matte\">\\[v_{\\text{med}}=\\frac{24}{2}=12\\,\\mathrm{km/h}\\]</div><div class=\"facit-matte\">\\[v_{\\text{mot}}=\\frac{24}{3}=8\\,\\mathrm{km/h}\\]</div></li><li><p class=\"facit-rubrik\">Koppla farterna till båt och ström</p><p>Låt \\(b\\) vara båtens fart i stilla vatten och \\(s\\) strömmens fart, båda i km/h. Medströms ökar strömmen farten, motströms minskar den:</p><div class=\"facit-matte\">\\[b+s=12\\]</div><div class=\"facit-matte\">\\[b-s=8\\]</div></li><li><p class=\"facit-rubrik\">Addera likheterna</p><p>Strömmens fart tar ut sig vid addition:</p><div class=\"facit-matte\">\\[2b=20\\quad\\Rightarrow\\quad b=10\\]</div><p>Sätt sedan in \\(b=10\\) i den första likheten:</p><div class=\"facit-matte\">\\[10+s=12\\quad\\Rightarrow\\quad s=2\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera restiderna</p><div class=\"facit-matte\">\\[\\frac{24}{10+2}=2\\,\\mathrm{h}\\]</div><div class=\"facit-matte\">\\[\\frac{24}{10-2}=3\\,\\mathrm{h}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Båtens fart i stilla vatten är 10 km/h och strömmens fart är 2 km/h.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna farterna relativt land</p><div class=\"facit-matte\">\\[v_{\\text{med}}=\\frac{24}{2}=12\\,\\mathrm{km/h}\\]</div><div class=\"facit-matte\">\\[v_{\\text{mot}}=\\frac{24}{3}=8\\,\\mathrm{km/h}\\]</div></li><li><p class=\"facit-rubrik\">Koppla farterna till båt och ström</p><p>Låt \\(b\\) vara båtens fart i stilla vatten och \\(s\\) strömmens fart, båda i km/h. Medströms ökar strömmen farten, motströms minskar den:</p><div class=\"facit-matte\">\\[b+s=12\\]</div><div class=\"facit-matte\">\\[b-s=8\\]</div></li><li><p class=\"facit-rubrik\">Addera likheterna</p><p>Strömmens fart försvinner vid additionen:</p><div class=\"facit-matte\">\\[2b=20\\quad\\Rightarrow\\quad b=10\\]</div><p>Sätt sedan in \\(b=10\\) i den första likheten:</p><div class=\"facit-matte\">\\[10+s=12\\quad\\Rightarrow\\quad s=2\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera restiderna</p><div class=\"facit-matte\">\\[\\frac{24}{10+2}=2\\,\\mathrm{h}\\]</div><div class=\"facit-matte\">\\[\\frac{24}{10-2}=3\\,\\mathrm{h}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Båtens fart i stilla vatten är 10 km/h och strömmens fart är 2 km/h.</p></div>",
     "ledtrad": "<p>Hur hänger de två uppmätta farterna ihop med båtens och strömmens fart?</p>",
     "niva": "C",
     "poang": "0/2/0",
@@ -42568,7 +42568,7 @@ window.BANKMA1 = [
     "arbetsinsats": 1,
     "t": "<p>Mira skriver \\(x^2+x=x\\cdot x\\). Hur mycket större är vänsterledet än högerledet när \\(x=7\\)?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Högerledet är \\(x\\cdot x=x^2\\)</p><div class=\"facit-matte\">\\[(x^2+x)-x^2=x\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=7\\)</p><div class=\"facit-matte\">\\[x=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7</p></div>",
-    "ledtrad": "<p>Vilken term har försvunnit i elevens förslag?</p>",
+    "ledtrad": "<p>Vilken term har försvunnit i Miras högerled?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Uttryck och identiteter med parenteser",
@@ -53282,7 +53282,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Två funktioner är \\(f(x)=2x+1\\) och \\(g(x)=8-x\\). Uppskatta grafernas skärningspunkt med hjälp av figuren.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"480\" height=\"330\" viewBox=\"0 0 480 330\" role=\"img\" aria-label=\"Koordinatsystem med graf och graderade axlar\"><rect width=\"480\" height=\"330\" rx=\"10\" fill=\"white\" stroke=\"#ddd\"/><defs><clipPath id=\"clip-2-138\"><rect x=\"65\" y=\"42\" width=\"370\" height=\"226\"/></clipPath></defs><line x1=\"65.000\" y1=\"42\" x2=\"65.000\" y2=\"268\" stroke=\"#e4e7ea\"/><text x=\"65.000\" y=\"288\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15.75\">0</text><line x1=\"139.000\" y1=\"42\" x2=\"139.000\" y2=\"268\" stroke=\"#e4e7ea\"/><text x=\"139.000\" y=\"288\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15.75\">1</text><line x1=\"213.000\" y1=\"42\" x2=\"213.000\" y2=\"268\" stroke=\"#e4e7ea\"/><text x=\"213.000\" y=\"288\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15.75\">2</text><line x1=\"287.000\" y1=\"42\" x2=\"287.000\" y2=\"268\" stroke=\"#e4e7ea\"/><text x=\"287.000\" y=\"288\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15.75\">3</text><line x1=\"361.000\" y1=\"42\" x2=\"361.000\" y2=\"268\" stroke=\"#e4e7ea\"/><text x=\"361.000\" y=\"288\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15.75\">4</text><line x1=\"435.000\" y1=\"42\" x2=\"435.000\" y2=\"268\" stroke=\"#e4e7ea\"/><text x=\"435.000\" y=\"288\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15.75\">5</text><line x1=\"65\" y1=\"268.000\" x2=\"435\" y2=\"268.000\" stroke=\"#e4e7ea\"/><text x=\"55\" y=\"272.000\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15.75\">0</text><line x1=\"65\" y1=\"249.167\" x2=\"435\" y2=\"249.167\" stroke=\"#e4e7ea\"/><text x=\"55\" y=\"253.167\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15.75\">1</text><line x1=\"65\" y1=\"230.333\" x2=\"435\" y2=\"230.333\" stroke=\"#e4e7ea\"/><text x=\"55\" y=\"234.333\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15.75\">2</text><line x1=\"65\" y1=\"211.500\" x2=\"435\" y2=\"211.500\" stroke=\"#e4e7ea\"/><text x=\"55\" y=\"215.500\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15.75\">3</text><line x1=\"65\" y1=\"192.667\" x2=\"435\" y2=\"192.667\" stroke=\"#e4e7ea\"/><text x=\"55\" y=\"196.667\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15.75\">4</text><line x1=\"65\" y1=\"173.833\" x2=\"435\" y2=\"173.833\" stroke=\"#e4e7ea\"/><text x=\"55\" y=\"177.833\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15.75\">5</text><line x1=\"65\" y1=\"155.000\" x2=\"435\" y2=\"155.000\" stroke=\"#e4e7ea\"/><text x=\"55\" y=\"159.000\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15.75\">6</text><line x1=\"65\" y1=\"136.167\" x2=\"435\" y2=\"136.167\" stroke=\"#e4e7ea\"/><text x=\"55\" y=\"140.167\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15.75\">7</text><line x1=\"65\" y1=\"117.333\" x2=\"435\" y2=\"117.333\" stroke=\"#e4e7ea\"/><text x=\"55\" y=\"121.333\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15.75\">8</text><line x1=\"65\" y1=\"98.500\" x2=\"435\" y2=\"98.500\" stroke=\"#e4e7ea\"/><text x=\"55\" y=\"102.500\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15.75\">9</text><line x1=\"65\" y1=\"79.667\" x2=\"435\" y2=\"79.667\" stroke=\"#e4e7ea\"/><text x=\"55\" y=\"83.667\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15.75\">10</text><line x1=\"65\" y1=\"60.833\" x2=\"435\" y2=\"60.833\" stroke=\"#e4e7ea\"/><text x=\"55\" y=\"64.833\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15.75\">11</text><line x1=\"65\" y1=\"42.000\" x2=\"435\" y2=\"42.000\" stroke=\"#e4e7ea\"/><text x=\"55\" y=\"46.000\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15.75\">12</text><line x1=\"65.000\" y1=\"42\" x2=\"65.000\" y2=\"268\" stroke=\"#444\" stroke-width=\"1.5\"/><line x1=\"65\" y1=\"268.000\" x2=\"435\" y2=\"268.000\" stroke=\"#444\" stroke-width=\"1.5\"/><text x=\"435\" y=\"313\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"17.06\">x</text><text x=\"18\" y=\"23\" font-family=\"sans-serif\" font-size=\"17.06\">y</text><polyline data-curve=\"f\" points=\"65.000,249.167 66.542,248.382 68.083,247.597 69.625,246.812 71.167,246.028 72.708,245.243 74.250,244.458 75.792,243.674 77.333,242.889 78.875,242.104 80.417,241.319 81.958,240.535 83.500,239.750 85.042,238.965 86.583,238.181 88.125,237.396 89.667,236.611 91.208,235.826 92.750,235.042 94.292,234.257 95.833,233.472 97.375,232.688 98.917,231.903 100.458,231.118 102.000,230.333 103.542,229.549 105.083,228.764 106.625,227.979 108.167,227.194 109.708,226.410 111.250,225.625 112.792,224.840 114.333,224.056 115.875,223.271 117.417,222.486 118.958,221.701 120.500,220.917 122.042,220.132 123.583,219.347 125.125,218.562 126.667,217.778 128.208,216.993 129.750,216.208 131.292,215.424 132.833,214.639 134.375,213.854 135.917,213.069 137.458,212.285 139.000,211.500 140.542,210.715 142.083,209.931 143.625,209.146 145.167,208.361 146.708,207.576 148.250,206.792 149.792,206.007 151.333,205.222 152.875,204.438 154.417,203.653 155.958,202.868 157.500,202.083 159.042,201.299 160.583,200.514 162.125,199.729 163.667,198.944 165.208,198.160 166.750,197.375 168.292,196.590 169.833,195.806 171.375,195.021 172.917,194.236 174.458,193.451 176.000,192.667 177.542,191.882 179.083,191.097 180.625,190.312 182.167,189.528 183.708,188.743 185.250,187.958 186.792,187.174 188.333,186.389 189.875,185.604 191.417,184.819 192.958,184.035 194.500,183.250 196.042,182.465 197.583,181.681 199.125,180.896 200.667,180.111 202.208,179.326 203.750,178.542 205.292,177.757 206.833,176.972 208.375,176.188 209.917,175.403 211.458,174.618 213.000,173.833 214.542,173.049 216.083,172.264 217.625,171.479 219.167,170.694 220.708,169.910 222.250,169.125 223.792,168.340 225.333,167.556 226.875,166.771 228.417,165.986 229.958,165.201 231.500,164.417 233.042,163.632 234.583,162.847 236.125,162.062 237.667,161.278 239.208,160.493 240.750,159.708 242.292,158.924 243.833,158.139 245.375,157.354 246.917,156.569 248.458,155.785 250.000,155.000 251.542,154.215 253.083,153.431 254.625,152.646 256.167,151.861 257.708,151.076 259.250,150.292 260.792,149.507 262.333,148.722 263.875,147.938 265.417,147.153 266.958,146.368 268.500,145.583 270.042,144.799 271.583,144.014 273.125,143.229 274.667,142.444 276.208,141.660 277.750,140.875 279.292,140.090 280.833,139.306 282.375,138.521 283.917,137.736 285.458,136.951 287.000,136.167 288.542,135.382 290.083,134.597 291.625,133.812 293.167,133.028 294.708,132.243 296.250,131.458 297.792,130.674 299.333,129.889 300.875,129.104 302.417,128.319 303.958,127.535 305.500,126.750 307.042,125.965 308.583,125.181 310.125,124.396 311.667,123.611 313.208,122.826 314.750,122.042 316.292,121.257 317.833,120.472 319.375,119.688 320.917,118.903 322.458,118.118 324.000,117.333 325.542,116.549 327.083,115.764 328.625,114.979 330.167,114.194 331.708,113.410 333.250,112.625 334.792,111.840 336.333,111.056 337.875,110.271 339.417,109.486 340.958,108.701 342.500,107.917 344.042,107.132 345.583,106.347 347.125,105.562 348.667,104.778 350.208,103.993 351.750,103.208 353.292,102.424 354.833,101.639 356.375,100.854 357.917,100.069 359.458,99.285 361.000,98.500 362.542,97.715 364.083,96.931 365.625,96.146 367.167,95.361 368.708,94.576 370.250,93.792 371.792,93.007 373.333,92.222 374.875,91.438 376.417,90.653 377.958,89.868 379.500,89.083 381.042,88.299 382.583,87.514 384.125,86.729 385.667,85.944 387.208,85.160 388.750,84.375 390.292,83.590 391.833,82.806 393.375,82.021 394.917,81.236 396.458,80.451 398.000,79.667 399.542,78.882 401.083,78.097 402.625,77.312 404.167,76.528 405.708,75.743 407.250,74.958 408.792,74.174 410.333,73.389 411.875,72.604 413.417,71.819 414.958,71.035 416.500,70.250 418.042,69.465 419.583,68.681 421.125,67.896 422.667,67.111 424.208,66.326 425.750,65.542 427.292,64.757 428.833,63.972 430.375,63.188 431.917,62.403 433.458,61.618 435.000,60.833\" fill=\"none\" stroke=\"#2166ac\" stroke-width=\"3\" stroke-linejoin=\"round\" clip-path=\"url(#clip-2-138)\"/><circle cx=\"65.000\" cy=\"249.167\" r=\"3\" fill=\"#2166ac\"/><circle cx=\"435.000\" cy=\"60.833\" r=\"3\" fill=\"#2166ac\"/><text x=\"170\" y=\"23\" fill=\"#2166ac\" font-family=\"sans-serif\" font-size=\"17.06\" font-weight=\"bold\">f</text><polyline data-curve=\"g\" points=\"65.000,117.333 66.542,117.726 68.083,118.118 69.625,118.510 71.167,118.903 72.708,119.295 74.250,119.688 75.792,120.080 77.333,120.472 78.875,120.865 80.417,121.257 81.958,121.649 83.500,122.042 85.042,122.434 86.583,122.826 88.125,123.219 89.667,123.611 91.208,124.003 92.750,124.396 94.292,124.788 95.833,125.181 97.375,125.573 98.917,125.965 100.458,126.358 102.000,126.750 103.542,127.142 105.083,127.535 106.625,127.927 108.167,128.319 109.708,128.712 111.250,129.104 112.792,129.497 114.333,129.889 115.875,130.281 117.417,130.674 118.958,131.066 120.500,131.458 122.042,131.851 123.583,132.243 125.125,132.635 126.667,133.028 128.208,133.420 129.750,133.812 131.292,134.205 132.833,134.597 134.375,134.990 135.917,135.382 137.458,135.774 139.000,136.167 140.542,136.559 142.083,136.951 143.625,137.344 145.167,137.736 146.708,138.128 148.250,138.521 149.792,138.913 151.333,139.306 152.875,139.698 154.417,140.090 155.958,140.483 157.500,140.875 159.042,141.267 160.583,141.660 162.125,142.052 163.667,142.444 165.208,142.837 166.750,143.229 168.292,143.622 169.833,144.014 171.375,144.406 172.917,144.799 174.458,145.191 176.000,145.583 177.542,145.976 179.083,146.368 180.625,146.760 182.167,147.153 183.708,147.545 185.250,147.938 186.792,148.330 188.333,148.722 189.875,149.115 191.417,149.507 192.958,149.899 194.500,150.292 196.042,150.684 197.583,151.076 199.125,151.469 200.667,151.861 202.208,152.253 203.750,152.646 205.292,153.038 206.833,153.431 208.375,153.823 209.917,154.215 211.458,154.608 213.000,155.000 214.542,155.392 216.083,155.785 217.625,156.177 219.167,156.569 220.708,156.962 222.250,157.354 223.792,157.747 225.333,158.139 226.875,158.531 228.417,158.924 229.958,159.316 231.500,159.708 233.042,160.101 234.583,160.493 236.125,160.885 237.667,161.278 239.208,161.670 240.750,162.062 242.292,162.455 243.833,162.847 245.375,163.240 246.917,163.632 248.458,164.024 250.000,164.417 251.542,164.809 253.083,165.201 254.625,165.594 256.167,165.986 257.708,166.378 259.250,166.771 260.792,167.163 262.333,167.556 263.875,167.948 265.417,168.340 266.958,168.733 268.500,169.125 270.042,169.517 271.583,169.910 273.125,170.302 274.667,170.694 276.208,171.087 277.750,171.479 279.292,171.872 280.833,172.264 282.375,172.656 283.917,173.049 285.458,173.441 287.000,173.833 288.542,174.226 290.083,174.618 291.625,175.010 293.167,175.403 294.708,175.795 296.250,176.188 297.792,176.580 299.333,176.972 300.875,177.365 302.417,177.757 303.958,178.149 305.500,178.542 307.042,178.934 308.583,179.326 310.125,179.719 311.667,180.111 313.208,180.503 314.750,180.896 316.292,181.288 317.833,181.681 319.375,182.073 320.917,182.465 322.458,182.858 324.000,183.250 325.542,183.642 327.083,184.035 328.625,184.427 330.167,184.819 331.708,185.212 333.250,185.604 334.792,185.997 336.333,186.389 337.875,186.781 339.417,187.174 340.958,187.566 342.500,187.958 344.042,188.351 345.583,188.743 347.125,189.135 348.667,189.528 350.208,189.920 351.750,190.312 353.292,190.705 354.833,191.097 356.375,191.490 357.917,191.882 359.458,192.274 361.000,192.667 362.542,193.059 364.083,193.451 365.625,193.844 367.167,194.236 368.708,194.628 370.250,195.021 371.792,195.413 373.333,195.806 374.875,196.198 376.417,196.590 377.958,196.983 379.500,197.375 381.042,197.767 382.583,198.160 384.125,198.552 385.667,198.944 387.208,199.337 388.750,199.729 390.292,200.122 391.833,200.514 393.375,200.906 394.917,201.299 396.458,201.691 398.000,202.083 399.542,202.476 401.083,202.868 402.625,203.260 404.167,203.653 405.708,204.045 407.250,204.438 408.792,204.830 410.333,205.222 411.875,205.615 413.417,206.007 414.958,206.399 416.500,206.792 418.042,207.184 419.583,207.576 421.125,207.969 422.667,208.361 424.208,208.753 425.750,209.146 427.292,209.538 428.833,209.931 430.375,210.323 431.917,210.715 433.458,211.108 435.000,211.500\" fill=\"none\" stroke=\"#b44327\" stroke-width=\"3\" stroke-linejoin=\"round\" clip-path=\"url(#clip-2-138)\"/><circle cx=\"65.000\" cy=\"117.333\" r=\"3\" fill=\"#b44327\"/><circle cx=\"435.000\" cy=\"211.500\" r=\"3\" fill=\"#b44327\"/><text x=\"300\" y=\"23\" fill=\"#b44327\" font-family=\"sans-serif\" font-size=\"17.06\" font-weight=\"bold\">g</text></svg></span>",
-    "kgInstruktion": "Skriv x och y avrundade till en decimal.",
+    "kgInstruktion": "Skriv \\(x\\) och \\(y\\) avrundade till en decimal.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av skärningspunkten i figuren</p><p>Den ligger lite till höger om \\(x=2\\) och strax under \\(y=6\\).</p><div class=\"facit-matte\">\\[x\\approx2{,}3\\]</div><div class=\"facit-matte\">\\[y\\approx5{,}7\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med \\(f(x)=g(x)\\)</p><div class=\"facit-matte\">\\[2x+1=8-x\\]</div><div class=\"facit-matte\">\\[3x=7\\]</div><div class=\"facit-matte\">\\[x=\\frac{7}{3}\\approx2{,}33\\]</div><div class=\"facit-matte\">\\[y=2\\cdot\\frac{7}{3}+1=\\frac{17}{3}\\approx5{,}67\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka \\((2{,}3;\\ 5{,}7)\\).</p></div>",
     "ledtrad": "<p>Vilket \\(x\\) och vilket \\(y\\) har punkten där linjerna möts?</p>",
     "niva": "E",
@@ -60766,7 +60766,7 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>En linjär funktion \\(f\\) uppfyller</p><p>\\[f(x+1)-f(x)=3\\]</p><p>för alla \\(x\\), och dessutom är \\(f(0)=2\\).</p><p>Bestäm ett funktionsuttryck för \\(f\\) och förklara hur villkoret ovan visar funktionens förändringstakt.</p>",
+    "t": "<p>En linjär funktion \\(f\\) uppfyller</p><p>\\[f(x+1)-f(x)=3\\]</p><p>för alla \\(x\\), och dessutom är \\(f(0)=2\\).</p><p>Bestäm ett funktionsuttryck för \\(f\\) och förklara hur villkoret ovan visar funktionens förändringshastighet.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(f(x+1)-f(x)=3\\): värdet ökar med 3 när \\(x\\) ökar med 1</p><p>För en linjär funktion är det lutningen.</p><div class=\"facit-matte\">\\[k=3\\]</div></li><li><p class=\"facit-rubrik\">\\(f(0)=2\\) ger konstanttermen</p><div class=\"facit-matte\">\\[m=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)=3x+2\\)</p></div>",
     "familj": "f(x) i grafer",
     "geogebra": false,
@@ -65296,7 +65296,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>En rät linje går genom punkterna \\((1,a)\\) och \\((5,a+10)\\).</p><p>Bestäm linjens riktningskoefficient och förklara varför den inte beror på \\(a\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Riktningskoefficienten: \\(k=\\dfrac{y_2-y_1}{x_2-x_1}\\)</p><div class=\"facit-matte\">\\[k=\\dfrac{(a+10)-a}{5-1}\\]</div><div class=\"facit-matte\">\\[k=\\dfrac{10}{4}=2{,}5\\]</div></li><li><p class=\"facit-rubrik\">\\(a\\) försvinner när \\(y\\)-värdena subtraheras</p><p>Båda punkterna har \\(a\\) i sitt \\(y\\)-värde. Ändras \\(a\\) flyttas båda punkterna lika mycket uppåt eller nedåt, så linjen flyttas utan att luta mer eller mindre.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=2{,}5\\). Den beror inte på \\(a\\), eftersom \\(a\\) tar ut sig i \\((a+10)-a\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Riktningskoefficienten: \\(k=\\dfrac{y_2-y_1}{x_2-x_1}\\)</p><div class=\"facit-matte\">\\[k=\\dfrac{(a+10)-a}{5-1}\\]</div><div class=\"facit-matte\">\\[k=\\dfrac{10}{4}=2{,}5\\]</div></li><li><p class=\"facit-rubrik\">\\(a\\) försvinner när \\(y\\)-värdena subtraheras</p><p>Båda punkterna har \\(a\\) i sitt \\(y\\)-värde. Ändras \\(a\\) flyttas båda punkterna lika mycket uppåt eller nedåt, så linjen flyttas utan att luta mer eller mindre.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=2{,}5\\). Den beror inte på \\(a\\), eftersom \\(a\\) försvinner i \\((a+10)-a\\).</p></div>",
     "familj": "Linjär funktion från två punkter",
     "geogebra": false,
     "miniräknare": true,
@@ -68360,7 +68360,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>En rektangulär hage byggs mot en lång vägg med 60 m staket på de tre andra sidorna. De två sidor som går ut från väggen är \\(x\\) m långa.</p><p>Hagens area är \\(A(x)=x(60-2x)\\).</p><p>Bestäm funktionens definitionsmängd och värdemängd i det här sammanhanget. Använd en graf eller en tabell.</p>",
-    "kgInstruktion": "Skriv det största x som definitionsmängden närmar sig och sedan den största arean.",
+    "kgInstruktion": "Skriv det största \\(x\\) som definitionsmängden närmar sig och sedan den största arean.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båda sidorna som går ut från väggen och sidan längs väggen ska vara positiva</p><div class=\"facit-matte\">\\[x\\gt0\\]</div><div class=\"facit-matte\">\\[60-2x\\gt0\\]</div><div class=\"facit-matte\">\\[x\\lt30\\]</div></li><li><p class=\"facit-rubrik\">Gör en värdetabell för \\(A(x)=x(60-2x)\\)</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>10</td><td>15</td><td>20</td></tr><tr><th scope=\"row\">A(x)</th><td>400</td><td>450</td><td>400</td></tr></tbody></table><p>Med \\(x=5\\) och \\(x=25\\) blir arean 250. Värdena är symmetriska kring \\(x=15\\).</p></li><li><p class=\"facit-rubrik\">Arean är störst mitt emellan 0 och 30, vid \\(x=15\\)</p><div class=\"facit-matte\">\\[A(15)=15\\cdot30=450\\]</div><p>Nära \\(x=0\\) och \\(x=30\\) blir arean nästan 0, men aldrig exakt 0.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Definitionsmängd \\(0\\lt x\\lt30\\), värdemängd \\(0\\lt A(x)\\le450\\) m².</p></div>",
     "familj": "Definitionsmängd i sammanhang",
     "formaga": [
@@ -88275,7 +88275,7 @@ window.BANKMA1 = [
     "poang": "2/0/0",
     "t": "<p>En väg stiger 6 m på en horisontell sträcka av 100 m. Lutningen är alltså 6 %. Hur många grader lutar vägen?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Höjden och den vågräta sträckan är kateter: \\(\\tan v=\\frac{6}{100}\\)</p><div class=\"facit-matte\">\\[v=\\tan^{-1}0{,}06\\approx3{,}4^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Jämför procent och grader</p><p>6 % lutning är bara 3,4°. Lutning i procent och vinkel i grader är olika mått.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 3,4°</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Höjden och den horisontella sträckan är kateter: \\(\\tan v=\\frac{6}{100}\\)</p><div class=\"facit-matte\">\\[v=\\tan^{-1}0{,}06\\approx3{,}4^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Jämför procent och grader</p><p>6 % lutning är bara 3,4°. Lutning i procent och vinkel i grader är olika mått.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 3,4°</p></div>",
     "familj": "Vinkel ur sidor och figurer",
     "geogebra": false,
     "miniräknare": true,
@@ -88286,7 +88286,7 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Vilken kvot är 6 % mellan höjden och den vågräta sträckan? Vilken vinkel har den som tangens?</p>",
+    "ledtrad": "<p>Vilken kvot är 6 % mellan höjden och den horisontella sträckan? Vilken vinkel har den som tangens?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -88339,7 +88339,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "1/2/0",
     "t": "<p>En vägskylt som visar 7 % betyder att höjdskillnaden är 7 m för varje 100 m i horisontell riktning.</p><p>a) En väg lutar 5 %. Hur många grader motsvarar det?<br>b) En mycket brant skidbacke lutar 47 grader. Hur många procents lutning motsvarar det?<br>c) En ramp lutar 12 %. Hur många grader är det?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">5 % betyder 5 m upp på 100 m vågrätt: \\(\\tan v=0{,}05\\)</p><div class=\"facit-matte\">\\[v=\\tan^{-1}0{,}05\\approx2{,}9^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 2,9°</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lutningen i procent är tangens för vinkeln: \\(\\tan47^\\circ\\approx1{,}072\\)</p><p>Backen stiger 1,072 m för varje meter vågrätt, alltså 107 m på 100 m.</p><div class=\"facit-matte\">\\[1{,}072=107\\ \\%\\]</div></li><li><p class=\"facit-rubrik\">Mer än 100 %</p><p>100 % lutning är 45°. En backe som är brantare än 45° lutar mer än 100 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 107 %</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">12 % betyder 12 m upp på 100 m vågrätt: \\(\\tan v=0{,}12\\)</p><div class=\"facit-matte\">\\[v=\\tan^{-1}0{,}12\\approx6{,}8^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 6,8°</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">5 % betyder 5 m upp på 100 m horisontellt: \\(\\tan v=0{,}05\\)</p><div class=\"facit-matte\">\\[v=\\tan^{-1}0{,}05\\approx2{,}9^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 2,9°</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lutningen i procent är tangens för vinkeln: \\(\\tan47^\\circ\\approx1{,}072\\)</p><p>Backen stiger 1,072 m för varje meter horisontellt, alltså 107 m på 100 m.</p><div class=\"facit-matte\">\\[1{,}072=107\\ \\%\\]</div></li><li><p class=\"facit-rubrik\">Mer än 100 %</p><p>100 % lutning är 45°. En backe som är brantare än 45° lutar mer än 100 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 107 %</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">12 % betyder 12 m upp på 100 m horisontellt: \\(\\tan v=0{,}12\\)</p><div class=\"facit-matte\">\\[v=\\tan^{-1}0{,}12\\approx6{,}8^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 6,8°</p></div></div></div></div>",
     "familj": "Vinkel ur sidor och figurer",
     "geogebra": false,
     "miniräknare": true,
@@ -88370,7 +88370,7 @@ window.BANKMA1 = [
         "etikett": "a",
         "t": "<p>En vägskylt som visar 7 % betyder att höjdskillnaden är 7 m för varje 100 m i horisontell riktning.</p><div class=\"spel-en-del\">En väg lutar 5 %. Hur många grader motsvarar det?</div>",
         "kgInstruktion": "Avrunda till en decimal.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">5 % betyder 5 m upp på 100 m vågrätt: \\(\\tan v=0{,}05\\)</p><div class=\"facit-matte\">\\[v=\\tan^{-1}0{,}05\\approx2{,}9^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 2,9°</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">5 % betyder 5 m upp på 100 m horisontellt: \\(\\tan v=0{,}05\\)</p><div class=\"facit-matte\">\\[v=\\tan^{-1}0{,}05\\approx2{,}9^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 2,9°</p></div>",
         "ledtrad": "<p>Vad är 5 % i decimalform? Vilken vinkel har det tangensvärdet?</p>",
         "niva": "E",
         "poang": "1/0/0"
@@ -88378,7 +88378,7 @@ window.BANKMA1 = [
       {
         "etikett": "b",
         "t": "<p>En vägskylt som visar 7 % betyder att höjdskillnaden är 7 m för varje 100 m i horisontell riktning.</p><div class=\"spel-en-del\">En mycket brant skidbacke lutar 47 grader. Hur många procents lutning motsvarar det?</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lutningen i procent är tangens för vinkeln: \\(\\tan47^\\circ\\approx1{,}072\\)</p><p>Backen stiger 1,072 m för varje meter vågrätt, alltså 107 m på 100 m.</p><div class=\"facit-matte\">\\[1{,}072=107\\ \\%\\]</div></li><li><p class=\"facit-rubrik\">Mer än 100 %</p><p>100 % lutning är 45°. En backe som är brantare än 45° lutar mer än 100 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 107 %</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lutningen i procent är tangens för vinkeln: \\(\\tan47^\\circ\\approx1{,}072\\)</p><p>Backen stiger 1,072 m för varje meter horisontellt, alltså 107 m på 100 m.</p><div class=\"facit-matte\">\\[1{,}072=107\\ \\%\\]</div></li><li><p class=\"facit-rubrik\">Mer än 100 %</p><p>100 % lutning är 45°. En backe som är brantare än 45° lutar mer än 100 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 107 %</p></div>",
         "ledtrad": "<p>Vad är \\(\\tan47^\\circ\\)? Hur många procent är det?</p>",
         "niva": "C",
         "poang": "0/1/0"
@@ -88387,7 +88387,7 @@ window.BANKMA1 = [
         "etikett": "c",
         "t": "<p>En vägskylt som visar 7 % betyder att höjdskillnaden är 7 m för varje 100 m i horisontell riktning.</p><div class=\"spel-en-del\">En ramp lutar 12 %. Hur många grader är det?</div>",
         "kgInstruktion": "Avrunda till en decimal.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">12 % betyder 12 m upp på 100 m vågrätt: \\(\\tan v=0{,}12\\)</p><div class=\"facit-matte\">\\[v=\\tan^{-1}0{,}12\\approx6{,}8^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 6,8°</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">12 % betyder 12 m upp på 100 m horisontellt: \\(\\tan v=0{,}12\\)</p><div class=\"facit-matte\">\\[v=\\tan^{-1}0{,}12\\approx6{,}8^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 6,8°</p></div>",
         "ledtrad": "<p>Vilken vinkel har tangensvärdet 0,12?</p>",
         "niva": "C",
         "poang": "0/1/0"
@@ -88812,7 +88812,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "2/2/0",
     "t": "<p>Ett tak har lutningen 1:2,5. Det stiger 1 m på 2,5 m horisontellt.</p><span class=\"fig\"><svg width=\"430\" height=\"230\" viewBox=\"0 0 430 230\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"taklutning som höjd genom horisontell sträcka\"><rect x=\"1\" y=\"1\" width=\"428\" height=\"228\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/>\n<line x1=\"75\" y1=\"175\" x2=\"212.5\" y2=\"175\" stroke=\"#2B2527\" stroke-width=\"3\"/>\n<line x1=\"212.5\" y1=\"175\" x2=\"212.5\" y2=\"120\" stroke=\"#2B2527\" stroke-width=\"3\"/>\n<line x1=\"75\" y1=\"175\" x2=\"212.5\" y2=\"120\" stroke=\"#B43123\" stroke-width=\"3\"/>\n<text x=\"143.75\" y=\"200\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"14.11\">2,5</text>\n<text x=\"230.5\" y=\"147.5\" font-family=\"monospace\" font-size=\"14.11\">1</text>\n<text x=\"129\" y=\"171\" font-family=\"monospace\" font-size=\"14.11\" text-anchor=\"middle\">v</text>\n</svg></span><p>a) Bestäm takvinkeln.<br>b) Om förhållandet ändras till 1:1,25, blir vinkeln då dubbelt så stor? Motivera ditt svar.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Höjden och den vågräta sträckan är kateter: \\(\\tan v=\\frac{1}{2{,}5}=0{,}4\\)</p><div class=\"facit-matte\">\\[v=\\tan^{-1}0{,}4\\approx21{,}8^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 21,8°</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den gamla lutningen: \\(\\tan v=\\dfrac{1}{2{,}5}=0{,}4\\)</p><div class=\"facit-matte\">\\[v=\\tan^{-1}0{,}4\\approx21{,}8^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Den nya lutningen: \\(\\tan v=\\frac{1}{1{,}25}=0{,}8\\)</p><div class=\"facit-matte\">\\[v=\\tan^{-1}0{,}8\\approx38{,}7^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Jämför</p><p>\\(2\\cdot21{,}8^\\circ=43{,}6^\\circ\\), men vinkeln blir bara 38,7°. Vinkeln växer inte i takt med kvoten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, vinkeln blir cirka 38,7°, inte 43,6°.</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Höjden och den horisontella sträckan är kateter: \\(\\tan v=\\frac{1}{2{,}5}=0{,}4\\)</p><div class=\"facit-matte\">\\[v=\\tan^{-1}0{,}4\\approx21{,}8^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 21,8°</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den gamla lutningen: \\(\\tan v=\\dfrac{1}{2{,}5}=0{,}4\\)</p><div class=\"facit-matte\">\\[v=\\tan^{-1}0{,}4\\approx21{,}8^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Den nya lutningen: \\(\\tan v=\\frac{1}{1{,}25}=0{,}8\\)</p><div class=\"facit-matte\">\\[v=\\tan^{-1}0{,}8\\approx38{,}7^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Jämför</p><p>\\(2\\cdot21{,}8^\\circ=43{,}6^\\circ\\), men vinkeln blir bara 38,7°. Vinkeln växer inte i takt med kvoten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, vinkeln blir cirka 38,7°, inte 43,6°.</p></div></div></div></div>",
     "familj": "Trigonometri i flera steg",
     "geogebra": false,
     "miniräknare": true,
@@ -88859,7 +88859,7 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Ett tak har lutningen 1:2,5. Det stiger 1 m på 2,5 m horisontellt.</p><span class=\"fig\"><svg width=\"430\" height=\"230\" viewBox=\"0 0 430 230\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"taklutning som höjd genom horisontell sträcka\"><rect x=\"1\" y=\"1\" width=\"428\" height=\"228\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/>\n<line x1=\"75\" y1=\"175\" x2=\"212.5\" y2=\"175\" stroke=\"#2B2527\" stroke-width=\"3\"/>\n<line x1=\"212.5\" y1=\"175\" x2=\"212.5\" y2=\"120\" stroke=\"#2B2527\" stroke-width=\"3\"/>\n<line x1=\"75\" y1=\"175\" x2=\"212.5\" y2=\"120\" stroke=\"#B43123\" stroke-width=\"3\"/>\n<text x=\"143.75\" y=\"200\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"14.11\">2,5</text>\n<text x=\"230.5\" y=\"147.5\" font-family=\"monospace\" font-size=\"14.11\">1</text>\n<text x=\"129\" y=\"171\" font-family=\"monospace\" font-size=\"14.11\" text-anchor=\"middle\">v</text>\n</svg></span><p>Bestäm takvinkeln.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Höjden och den vågräta sträckan är kateter: \\(\\tan v=\\frac{1}{2{,}5}=0{,}4\\)</p><div class=\"facit-matte\">\\[v=\\tan^{-1}0{,}4\\approx21{,}8^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 21,8°</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Höjden och den horisontella sträckan är kateter: \\(\\tan v=\\frac{1}{2{,}5}=0{,}4\\)</p><div class=\"facit-matte\">\\[v=\\tan^{-1}0{,}4\\approx21{,}8^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 21,8°</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "ledtrad": "<p>Vad är 1 delat med 2,5? Vilken vinkel har det tangensvärdet?</p>",
@@ -90939,7 +90939,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En gångväg stiger 1,4 m på 9,0 m horisontellt. Bestäm lutningsvinkeln.</p><span class=\"fig smal\"><svg width=\"430\" height=\"136\" viewBox=\"0 0 430 136\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Rätvinklig triangel med utsatta mått\"><rect x=\"1\" y=\"1\" width=\"428\" height=\"134\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><polygon points=\"46.0,90.5 332.0,90.5 332.0,46.0\" fill=\"#F7F5F3\" stroke=\"#315F91\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><polyline points=\"319.0,90.5 319.0,77.5 332.0,77.5\" fill=\"none\" stroke=\"#50494B\" stroke-width=\"1.6\"/><text x=\"189.0\" y=\"111.5\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\">9,0 m</text><text x=\"342.0\" y=\"73.2\" font-family=\"sans-serif\" font-size=\"13\">1,4 m</text><path d=\"M 72.0 90.5 A 26 26 0 0 0 71.7 86.5\" fill=\"none\" stroke=\"#50494B\" stroke-width=\"1.6\"/><text x=\"79.0\" y=\"69.7\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"600\">v</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Höjdökningen och den vågräta sträckan är kateter: \\(\\tan v=\\frac{1{,}4}{9{,}0}\\)</p><div class=\"facit-matte\">\\[v=\\tan^{-1}\\frac{1{,}4}{9{,}0}\\approx8{,}8^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 8,8°</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Höjdökningen och den horisontella sträckan är kateter: \\(\\tan v=\\frac{1{,}4}{9{,}0}\\)</p><div class=\"facit-matte\">\\[v=\\tan^{-1}\\frac{1{,}4}{9{,}0}\\approx8{,}8^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 8,8°</p></div>",
     "familj": "Vinkel ur sidor och figurer",
     "geogebra": false,
     "miniräknare": true,
@@ -93847,7 +93847,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>En skateramp lutar 18° mot marken. Det horisontella avståndet mellan rampens ändar är 7,5 m. Hur stor är höjdskillnaden?</p><span class=\"fig\"><svg width=\"380\" height=\"230\" viewBox=\"0 0 380 230\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"rätvinklig triangel med korrekt markerad vinkel\"><rect x=\"1\" y=\"1\" width=\"378\" height=\"228\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><path d=\"M60 180 L305.0 180 L305.0 100.4 Z\" fill=\"#F7F5F2\" stroke=\"#2B2527\" stroke-width=\"2\"/><rect x=\"290.0\" y=\"165\" width=\"15\" height=\"15\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"1.4\"/><text x=\"182.5\" y=\"202\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"12\">7,5 m</text><text x=\"316.0\" y=\"140.2\" font-family=\"IBM Plex Mono,monospace\" font-size=\"12\">h</text><polyline points=\"87.0,180.0 87.0,179.5 87.0,179.1 87.0,178.6 86.9,178.1 86.9,177.6 86.9,177.2 86.8,176.7 86.7,176.2 86.7,175.8 86.6,175.3 86.5,174.8 86.4,174.4 86.3,173.9 86.2,173.5 86.1,173.0 86.0,172.6 85.8,172.1 85.7,171.7\" fill=\"none\" stroke=\"#B43123\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"103.5\" y=\"177.1\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"12\" fill=\"#B43123\">18°</text></svg></span>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Höjden ligger mitt emot 18° och den vågräta sträckan intill: \\(\\tan18^\\circ=\\frac{h}{7{,}5}\\)</p><div class=\"facit-matte\">\\[h=7{,}5\\tan18^\\circ\\approx2{,}4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 2,4 m</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Höjden ligger mitt emot 18° och den horisontella sträckan intill: \\(\\tan18^\\circ=\\frac{h}{7{,}5}\\)</p><div class=\"facit-matte\">\\[h=7{,}5\\tan18^\\circ\\approx2{,}4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 2,4 m</p></div>",
     "familj": "Beräkna sidor med sinus, cosinus och tangens",
     "geogebra": false,
     "miniräknare": true,
@@ -98048,7 +98048,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>En väg stiger 60 m på en horisontell sträcka av 800 m. Vilken vinkel bildar vägen med horisontalplanet?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Höjden och den vågräta sträckan är kateter: \\(\\tan v=\\frac{60}{800}=0{,}075\\)</p></li><li><p class=\"facit-rubrik\">Vinkeln med inversen till tangens</p><div class=\"facit-matte\">\\[v=\\tan^{-1}0{,}075\\approx4{,}3^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 4,3°</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Höjden och den horisontella sträckan är kateter: \\(\\tan v=\\frac{60}{800}=0{,}075\\)</p></li><li><p class=\"facit-rubrik\">Vinkeln med inversen till tangens</p><div class=\"facit-matte\">\\[v=\\tan^{-1}0{,}075\\approx4{,}3^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 4,3°</p></div>",
     "familj": "Vinklar i tillämpningar",
     "geogebra": false,
     "miniräknare": true,
@@ -98080,7 +98080,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Du ser en båt från en utsiktsplats 25 m över vattnet. Siktlinjen till båten lutar 12° nedåt från horisontalplanet. Hur långt är det horisontellt från utsiktsplatsen till båten?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkeln vid båten är också 12°</p><p>Siktlinjen lutar lika mycket mot vattenytan som mot det vågräta planet vid utsiktsplatsen.</p></li><li><p class=\"facit-rubrik\">Höjden 25 m ligger mitt emot 12° och avståndet intill: \\(\\tan12^\\circ=\\frac{25}{x}\\)</p><p>Låt \\(x\\) vara det sökta avståndet i meter.</p></li><li><p class=\"facit-rubrik\">Lös ut den sökta sidan</p><div class=\"facit-matte\">\\[x=\\frac{25}{\\tan12^\\circ}\\approx118\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 118 m</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkeln vid båten är också 12°</p><p>Siktlinjen lutar lika mycket mot vattenytan som mot det horisontella planet vid utsiktsplatsen.</p></li><li><p class=\"facit-rubrik\">Höjden 25 m ligger mitt emot 12° och avståndet intill: \\(\\tan12^\\circ=\\frac{25}{x}\\)</p><p>Låt \\(x\\) vara det sökta avståndet i meter.</p></li><li><p class=\"facit-rubrik\">Lös ut den sökta sidan</p><div class=\"facit-matte\">\\[x=\\frac{25}{\\tan12^\\circ}\\approx118\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 118 m</p></div>",
     "familj": "Sträckor i tillämpningar",
     "geogebra": false,
     "miniräknare": true,
@@ -101673,7 +101673,7 @@ window.BANKMA1 = [
     "poang": "0/1/2",
     "t": "<p>Ett rep ligger sträckt runt jorden längs ekvatorn, en sträcka på ungefär 40 000 km. Repet förlängs med 1 meter och spänns så att det ligger lika högt över marken hela vägen.</p><p>Hur högt över marken ligger repet nu?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Omkretsen före och efter: \\(O=2\\pi r\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&O_1=2\\pi r\\\\&O_2=2\\pi(r+h)=2\\pi r+2\\pi h\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden är 1 m</p><div class=\"facit-matte\">\\[\\begin{aligned}&2\\pi h=1\\\\&h=\\frac{1}{2\\pi}\\approx0{,}159\\text{ m}\\approx15{,}9\\text{ cm}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Tolka</p><p>Radien \\(r\\) tar ut sig, så svaret beror inte på jordens storlek. Samma förlängning runt en fotboll ger samma höjd.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 15,9 cm</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Omkretsen före och efter: \\(O=2\\pi r\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&O_1=2\\pi r\\\\&O_2=2\\pi(r+h)=2\\pi r+2\\pi h\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden är 1 m</p><div class=\"facit-matte\">\\[\\begin{aligned}&2\\pi h=1\\\\&h=\\frac{1}{2\\pi}\\approx0{,}159\\text{ m}\\approx15{,}9\\text{ cm}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Tolka</p><p>Radien \\(r\\) försvinner i subtraktionen, så svaret beror inte på jordens storlek. Samma förlängning runt en fotboll ger samma höjd.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 15,9 cm</p></div>",
     "familj": "Cirkelns omkrets och area",
     "formaga": [
       "problemlösning",
@@ -105385,7 +105385,7 @@ window.BANKMA1 = [
         "kommentar": "Med bara 20 deltagare kan slumpen ensam ge en lika stor skillnad. Fler deltagare ger säkrare underlag."
       },
       {
-        "txt": "Båda ger alltid exakt lika starkt underlag",
+        "txt": "Båda är lika bra, eftersom skillnaden är lika stor",
         "ratt": false,
         "kommentar": "Samma skillnad är inte lika säker i ett litet stickprov, eftersom slumpvariationen är större där."
       },
@@ -105395,9 +105395,9 @@ window.BANKMA1 = [
         "kommentar": "I en stor grupp betyder enstaka ovanliga personer mindre."
       },
       {
-        "txt": "Det mindre stickprovet ger alltid mindre slumpvariation",
+        "txt": "Det går inte att säga, eftersom slumpen påverkar båda",
         "ratt": false,
-        "kommentar": "Det är tvärtom: ju mindre stickprov, desto större slumpvariation."
+        "kommentar": "Slumpen påverkar båda, men den påverkar medelvärdet mindre när deltagarna är många."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -106246,14 +106246,14 @@ window.BANKMA1 = [
     ],
     "alternativ": [
       {
-        "txt": "Antalet bokstäver i barnets namn",
+        "txt": "Hur ofta barnet får nya skor",
         "ratt": false,
-        "kommentar": "Antalet bokstäver i namnet påverkar varken skostorlek eller läsförmåga."
+        "kommentar": "Det påverkar inte läsförmågan."
       },
       {
-        "txt": "Färgen på skorna",
+        "txt": "Hur många böcker som finns hemma",
         "ratt": false,
-        "kommentar": "Skornas färg påverkar varken fotens storlek eller läsförmågan."
+        "kommentar": "Böcker hemma kan påverka läsningen men inte fötternas storlek."
       },
       {
         "txt": "Barnets ålder",
@@ -106261,9 +106261,9 @@ window.BANKMA1 = [
         "kommentar": "Äldre barn har större fötter och har läst längre."
       },
       {
-        "txt": "Veckodagen då lästestet görs",
+        "txt": "Barnets längd",
         "ratt": false,
-        "kommentar": "Veckodagen påverkar inte barnets skostorlek."
+        "kommentar": "Längden hänger ihop med skostorleken men gör inte att barnet läser bättre."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -106423,14 +106423,14 @@ window.BANKMA1 = [
     ],
     "alternativ": [
       {
-        "txt": "Antalet bussar",
+        "txt": "Blåst",
         "ratt": false,
-        "kommentar": "Antalet bussar gör inte att fler använder paraply eller att gatorna blir blöta."
+        "kommentar": "Blåst gör inte gatorna blöta."
       },
       {
-        "txt": "Paraplyernas färg",
+        "txt": "Kyla",
         "ratt": false,
-        "kommentar": "Paraplyernas färg påverkar inte om gatorna blir blöta."
+        "kommentar": "Kyla gör inte att fler använder paraply."
       },
       {
         "txt": "Regn",
@@ -106438,9 +106438,9 @@ window.BANKMA1 = [
         "kommentar": "Regn ger både fler paraplyer och blöta gator."
       },
       {
-        "txt": "Gatans längd",
+        "txt": "Mycket trafik",
         "ratt": false,
-        "kommentar": "Gatans längd påverkar inte om det används paraply."
+        "kommentar": "Trafiken gör varken att gatorna blir blöta eller att fler använder paraply."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -106559,7 +106559,7 @@ window.BANKMA1 = [
         "kommentar": "Skadornas storlek beror främst på hur stor branden är, inte bara på antalet brandmän."
       },
       {
-        "txt": "Sambandet visar att färre brandmän alltid minskar skadorna.",
+        "txt": "Sambandet visar att färre brandmän skulle ge mindre skador.",
         "ratt": false,
         "kommentar": "Sambandet säger inget om vad som händer om man skickar färre brandmän."
       }
@@ -106815,12 +106815,12 @@ window.BANKMA1 = [
     ],
     "alternativ": [
       {
-        "txt": "Skillnader mellan små grupper är alltid statistiskt signifikanta.",
+        "txt": "Skillnaden är statistiskt signifikant, eftersom grupperna är lika stora.",
         "ratt": false,
-        "kommentar": "Det är tvärtom: i små grupper är det svårare att visa att en skillnad är signifikant."
+        "kommentar": "Lika stora grupper gör inte en skillnad signifikant. I små grupper är det svårt att visa det."
       },
       {
-        "txt": "Små grupper gör att medelvärden aldrig kan beräknas.",
+        "txt": "Medelvärdet går bara att beräkna för grupper med minst tio elever.",
         "ratt": false,
         "kommentar": "Medelvärden kan beräknas även för små grupper. Problemet är att de är osäkra."
       },
@@ -106830,9 +106830,9 @@ window.BANKMA1 = [
         "kommentar": "Skillnaden kan ändras mycket om några få observationer byts ut."
       },
       {
-        "txt": "Stickprovsstorleken påverkar bara enheter och avrundning.",
+        "txt": "Medelvärdena 14 och 11 ligger för nära varandra för att jämföras.",
         "ratt": false,
-        "kommentar": "Stickprovets storlek påverkar hur säker slutsatsen är, inte vilken enhet eller avrundning som används."
+        "kommentar": "De går att jämföra. Frågan är om skillnaden kan bero på slumpen."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -107416,14 +107416,14 @@ window.BANKMA1 = [
     ],
     "alternativ": [
       {
-        "txt": "Problemet är bara att simhallen har för få omklädningsrum, inte vilka personer som väljs.",
+        "txt": "Simhallen har för få besökare för att det ska gå att göra en undersökning där.",
         "ratt": false,
-        "kommentar": "Problemet är vilka som tillfrågas. Simhallsbesökare motionerar troligen mer än andra."
+        "kommentar": "Antalet besökare är inte problemet. Problemet är vilka som tillfrågas."
       },
       {
-        "txt": "Simhallsbesökare är alltid exakt lika aktiva som övriga invånare, så urvalet blir slumpmässigt.",
+        "txt": "Simhallsbesökare kan vara mindre aktiva än andra invånare, så motion riskerar att underskattas.",
         "ratt": false,
-        "kommentar": "Simhallsbesökare motionerar troligen mer än andra invånare. Därför blir urvalet snedvridet."
+        "kommentar": "Den som besöker simhallen motionerar troligen mer än andra. Då överskattas motionen."
       },
       {
         "txt": "Simhallsbesökare kan vara mer fysiskt aktiva än invånare i genomsnitt, så motion riskerar att överskattas.",
@@ -107564,19 +107564,19 @@ window.BANKMA1 = [
         "kommentar": "Ordet säger redan att kundservicen är bra."
       },
       {
-        "txt": "Frågan har ett kalibreringsfel i en mätapparat.",
+        "txt": "Frågan är för kort för att ge säkra svar.",
         "ratt": false,
-        "kommentar": "Ingen mätapparat används här. Felet ligger i hur frågan är formulerad."
+        "kommentar": "En kort fråga är ofta tydligare. Felet är att ordet ”utmärkta” styr svaren."
       },
       {
-        "txt": "Frågan skapar bortfall eftersom ingen får svara.",
+        "txt": "Frågan ger bortfall, eftersom bara nöjda kunder får svara.",
         "ratt": false,
         "kommentar": "Alla får svara. Problemet är att ordet ”utmärkta” styr svaren."
       },
       {
-        "txt": "Frågan använder fel fysisk enhet.",
+        "txt": "Frågan ger ett urvalsfel, eftersom den handlar om kundservice.",
         "ratt": false,
-        "kommentar": "Frågan innehåller ingen fysisk enhet. Felet är att formuleringen är ledande."
+        "kommentar": "Urvalsfel handlar om vilka som får frågan, inte om vad den handlar om."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -107624,9 +107624,9 @@ window.BANKMA1 = [
         "kommentar": "Ett stort stickprov är inget problem. Felet ligger i frågans formulering."
       },
       {
-        "txt": "Enhetsfel",
+        "txt": "Bortfallsfel",
         "ratt": false,
-        "kommentar": "Frågan innehåller ingen enhet. Felet är att formuleringen är ledande."
+        "kommentar": "Bortfall betyder att personer inte svarar. Här är det frågans formulering som styr svaren."
       },
       {
         "txt": "Ledande formulering",
@@ -107669,9 +107669,9 @@ window.BANKMA1 = [
     ],
     "alternativ": [
       {
-        "txt": "Räknaren visar alltid ett konstant fel",
+        "txt": "De som bara tittar in en kort stund räknas inte",
         "ratt": false,
-        "kommentar": "Ingen räknare visar fel. Problemet är att samma person räknas flera gånger."
+        "kommentar": "Alla som går in räknas. Problemet är att samma person räknas flera gånger."
       },
       {
         "txt": "Antalet besökare blir för lågt",
@@ -110432,9 +110432,9 @@ window.BANKMA1 = [
         "kommentar": "Läsarna bestämmer själva om de svarar, och de som är emot har starkast skäl."
       },
       {
-        "txt": "Enhetsfel",
+        "txt": "Minnesfel",
         "ratt": false,
-        "kommentar": "Enhetsfel betyder att enheter blandas ihop. Här är problemet att de som är emot bygget svarar mest."
+        "kommentar": "Ingen behöver minnas något här. Problemet är att de som är emot bygget svarar mest."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -110622,9 +110622,9 @@ window.BANKMA1 = [
     ],
     "alternativ": [
       {
-        "txt": "Enhetsfel",
+        "txt": "Urvalsfel",
         "ratt": false,
-        "kommentar": "Enhetsfel betyder att enheter blandas ihop. Här är problemet att det är svårt att minnas."
+        "kommentar": "Urvalsfel handlar om vilka som får svara. Här är problemet att det är svårt att minnas."
       },
       {
         "txt": "Kalibreringsfel",
@@ -110672,9 +110672,9 @@ window.BANKMA1 = [
     ],
     "alternativ": [
       {
-        "txt": "Kausalitet",
+        "txt": "Bortfall",
         "ratt": false,
-        "kommentar": "Kausalitet betyder orsakssamband och har inget med avläsning av en skala att göra."
+        "kommentar": "Bortfall betyder att personer inte svarar. Här läser alla av skalan, men lite olika."
       },
       {
         "txt": "Urvalsfel",
@@ -110727,14 +110727,14 @@ window.BANKMA1 = [
         "kommentar": "De blev utvalda men lämnade inget svar."
       },
       {
-        "txt": "Skalfel",
+        "txt": "Självurval",
         "ratt": false,
-        "kommentar": "Skalfel gäller mätskalor. Här är problemet att personer inte svarar."
+        "kommentar": "Självurval betyder att personer själva anmäler sig. Här var medlemmarna slumpvis valda."
       },
       {
-        "txt": "Räknefel",
+        "txt": "Stickprov",
         "ratt": false,
-        "kommentar": "Ingen räknar fel. Problemet är att 100 av de utvalda inte svarar."
+        "kommentar": "Stickprovet är alla 250 som blev utvalda."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -110772,9 +110772,9 @@ window.BANKMA1 = [
     ],
     "alternativ": [
       {
-        "txt": "Korrelation",
+        "txt": "Systematiskt mätfel",
         "ratt": false,
-        "kommentar": "Korrelation beskriver samband mellan två variabler, inte hur noggrant något mäts."
+        "kommentar": "Ett systematiskt fel går åt samma håll varje gång. Här är problemet att svaret har för många decimaler."
       },
       {
         "txt": "Orimlig precision",
@@ -110782,9 +110782,9 @@ window.BANKMA1 = [
         "kommentar": "Skalan har bara hela centimeter, så fyra decimaler går inte att läsa av."
       },
       {
-        "txt": "Slumpmässigt urval",
+        "txt": "Avrundningsfel",
         "ratt": false,
-        "kommentar": "Ingen urvalsmetod beskrivs. Problemet är att svaret anges noggrannare än mätstickan klarar."
+        "kommentar": "Avrundningsfel uppstår när man tar bort decimaler. Här har man angett fler än mätstickan kan visa."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -110827,9 +110827,9 @@ window.BANKMA1 = [
         "kommentar": "De som redan simmar där är troligen mer positiva än andra invånare."
       },
       {
-        "txt": "Potensfel",
+        "txt": "Minnesfel",
         "ratt": false,
-        "kommentar": "Potensfel har med räkning med potenser att göra, inte med vilka som tillfrågas."
+        "kommentar": "Ingen behöver minnas något här. Problemet är vilka som får frågan."
       },
       {
         "txt": "Avrundningsfel",
@@ -110922,19 +110922,19 @@ window.BANKMA1 = [
     ],
     "alternativ": [
       {
-        "txt": "Löparskorna tvingar alla ägare att springa lika mycket.",
+        "txt": "Personer som köper löparskor blir inspirerade att springa mer.",
         "ratt": false,
-        "kommentar": "Skorna kan inte tvinga någon att springa. Omvänd kausalitet betyder att löpningen leder till köpet."
+        "kommentar": "Då är det skorna som leder till löpningen. Omvänd kausalitet betyder att löpningen leder till köpet."
       },
       {
-        "txt": "Skornas färg bestämmer både köpbeslut och löpmängd.",
+        "txt": "Personer som är intresserade av hälsa både köper löparskor och springer mer.",
         "ratt": false,
         "kommentar": "Det beskriver en bakomliggande variabel, inte omvänd kausalitet."
       },
       {
-        "txt": "Sambandet måste bero på slumpen eftersom två variabler aldrig kan påverka varandra.",
+        "txt": "Det är en slump att personerna i undersökningen både äger löparskor och springer mycket.",
         "ratt": false,
-        "kommentar": "Två variabler kan mycket väl påverka varandra. Sambandet behöver inte bero på slumpen."
+        "kommentar": "Då finns inget orsakssamband åt något håll."
       },
       {
         "txt": "Personer som redan springer mycket är mer benägna att köpa löparskor.",
@@ -111032,14 +111032,14 @@ window.BANKMA1 = [
         "kommentar": "Fler gäster kräver mer personal och ger fler som kan klaga."
       },
       {
-        "txt": "Färgen på personalens förkläden",
+        "txt": "Personalens löner",
         "ratt": false,
-        "kommentar": "Förklädenas färg påverkar varken antalet anställda eller klagomålen."
+        "kommentar": "Lönerna förklarar inte varför både personalen och klagomålen blir fler."
       },
       {
-        "txt": "Veckodag",
+        "txt": "Hur god maten är",
         "ratt": false,
-        "kommentar": "Veckodagen förklarar inte varför vissa restauranger har fler anställda än andra."
+        "kommentar": "Dålig mat kan ge fler klagomål men inte fler anställda."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -111088,7 +111088,7 @@ window.BANKMA1 = [
         "kommentar": "Observationen visar att de två variablerna samvarierar i studien."
       },
       {
-        "txt": "Högre provresultat orsakar alltid längre sömn.",
+        "txt": "Högre provresultat gör att eleverna sover längre.",
         "ratt": false,
         "kommentar": "Observationen fastslår inte orsak eller orsakens riktning."
       },
@@ -111283,14 +111283,14 @@ window.BANKMA1 = [
         "kommentar": "Fler invånare ger både fler poliser och fler brott."
       },
       {
-        "txt": "Månfas",
+        "txt": "Polisernas utbildning",
         "ratt": false,
-        "kommentar": "Månfasen är densamma i stora och små städer."
+        "kommentar": "Utbildningen förklarar inte varför det finns både fler poliser och fler brott."
       },
       {
-        "txt": "Stadens postnummer",
+        "txt": "Stadens ålder",
         "ratt": false,
-        "kommentar": "Postnumret påverkar inte antalet poliser eller brott."
+        "kommentar": "En gammal stad behöver inte ha många invånare."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -111329,7 +111329,7 @@ window.BANKMA1 = [
     ],
     "alternativ": [
       {
-        "txt": "Korrelation bevisar alltid orsak",
+        "txt": "En stark korrelation bevisar orsak",
         "ratt": false,
         "kommentar": "Två variabler kan samvariera utan att den ena orsakar den andra."
       },
@@ -111723,7 +111723,7 @@ window.BANKMA1 = [
         "kommentar": "Riktningen beror inte på enheterna. Den förblir positiv."
       },
       {
-        "txt": "Den försvinner alltid.",
+        "txt": "Den försvinner.",
         "ratt": false,
         "kommentar": "Sambandet finns kvar när axlarna byter plats."
       },
@@ -111931,7 +111931,7 @@ window.BANKMA1 = [
         "kommentar": "En enda avvikande punkt tar inte bort den tydliga trenden hos de andra punkterna."
       },
       {
-        "txt": "Den avvikande punkten ska alltid tas bort utan vidare kontroll.",
+        "txt": "Den avvikande punkten ska tas bort, eftersom den måste vara ett mätfel.",
         "ratt": false,
         "kommentar": "En avvikande punkt kan vara ett riktigt värde. Den ska undersökas innan man tar bort den."
       },
@@ -112905,7 +112905,7 @@ window.BANKMA1 = [
         "kommentar": "Det går också snabbare."
       },
       {
-        "txt": "Det ger alltid exakt resultat",
+        "txt": "Det ger samma resultat som om alla hade svarat",
         "ratt": false,
         "kommentar": "Ett stickprov ger ett ungefärligt resultat, eftersom bara en del av populationen undersöks."
       }
@@ -115322,7 +115322,7 @@ window.BANKMA1 = [
         "kommentar": "Fler svar minskar slumpen, men det är fortfarande samma slags personer som svarar."
       },
       {
-        "txt": "Fler svar ökar alltid den systematiska snedvridningen lika mycket som stickprovet ökar.",
+        "txt": "Den systematiska snedvridningen blir 20 gånger så stor när antalet svar blir det.",
         "ratt": false,
         "kommentar": "Snedvridningen beror på vilka som svarar, inte på hur många svaren är."
       },
@@ -116589,7 +116589,7 @@ window.BANKMA1 = [
     ],
     "alternativ": [
       {
-        "txt": "Att den ena alltid inträffar före den andra",
+        "txt": "Att den ena inträffar före den andra",
         "ratt": false,
         "kommentar": "Oberoende har inget med ordningen att göra."
       },
@@ -117206,9 +117206,9 @@ window.BANKMA1 = [
         "kommentar": "Antalet kulor spelar ingen roll om kulan läggs tillbaka."
       },
       {
-        "txt": "Aldrig",
+        "txt": "När alla kulor i påsen har olika färg",
         "ratt": false,
-        "kommentar": "Med återläggning är påsen likadan inför andra dragningen."
+        "kommentar": "Färgerna spelar ingen roll. Det avgörande är om påsen har samma innehåll vid andra dragningen."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -119191,9 +119191,9 @@ window.BANKMA1 = [
     "spel": true,
     "alternativ": [
       {
-        "txt": "Den ena variabeln är alltid noll",
+        "txt": "Den ena variabeln minskar när den andra ökar",
         "ratt": false,
-        "kommentar": "\\(r=0\\) säger inget om variablernas värden, bara att det saknas ett linjärt samband."
+        "kommentar": "Då är \\(r\\) negativt."
       },
       {
         "txt": "Det finns inget linjärt samband",
@@ -119581,9 +119581,9 @@ window.BANKMA1 = [
         "kommentar": "Säsongen är densamma för alla skidorter, så den förklarar inte skillnaden mellan dem."
       },
       {
-        "txt": "Förarnas ålder",
+        "txt": "Priset på liftkort",
         "ratt": false,
-        "kommentar": "Pistmaskinförarnas ålder påverkar inte hur många som skadar sig i backarna."
+        "kommentar": "Ett högt pris ger inte fler olyckor."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -119691,9 +119691,9 @@ window.BANKMA1 = [
         "kommentar": "Eleverna som äter frukost har högre betyg i genomsnitt. Det är ett samband."
       },
       {
-        "txt": "Frukost ger alltid högre betyg",
+        "txt": "Frukost ger högre betyg",
         "ratt": false,
-        "kommentar": "En korrelation bevisar inte orsaken, och ”alltid” stämmer inte för alla elever."
+        "kommentar": "Det är en möjlig förklaring, men en korrelation bevisar inte orsaken."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -119731,14 +119731,14 @@ window.BANKMA1 = [
     ],
     "alternativ": [
       {
-        "txt": "Fönstrens färg",
+        "txt": "Hur mycket solen skiner in",
         "ratt": false,
-        "kommentar": "Fönstrens färg påverkar varken antalet fönster eller elräkningen."
+        "kommentar": "Solen kan påverka elräkningen men inte antalet fönster."
       },
       {
-        "txt": "Gatans namn",
+        "txt": "Priset på el",
         "ratt": false,
-        "kommentar": "Gatans namn påverkar inte huset."
+        "kommentar": "Priset påverkar elräkningen men inte antalet fönster."
       },
       {
         "txt": "Husets storlek",
@@ -119746,9 +119746,9 @@ window.BANKMA1 = [
         "kommentar": "Ett stort hus har fler fönster och mer yta att värma."
       },
       {
-        "txt": "Antalet grannar",
+        "txt": "Fönstrens skick",
         "ratt": false,
-        "kommentar": "Grannarna påverkar inte hur många fönster huset har."
+        "kommentar": "Otäta fönster kan ge högre elräkning, men de förklarar inte varför huset har många fönster."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -119786,9 +119786,9 @@ window.BANKMA1 = [
     ],
     "alternativ": [
       {
-        "txt": "Om kaffet var varmt",
+        "txt": "Om sambandet är starkt",
         "ratt": false,
-        "kommentar": "Kaffets temperatur förklarar inte varför kaffedrickarna lever längre."
+        "kommentar": "Ett starkt samband kan ändå ha en bakomliggande förklaring."
       },
       {
         "txt": "Om fler personer drack te",
@@ -119801,9 +119801,9 @@ window.BANKMA1 = [
         "kommentar": "En sådan skillnad kan förklara resultatet i stället för kaffet."
       },
       {
-        "txt": "Om resultatet publicerats i en tidning",
+        "txt": "Om kaffedrickarna själva tror att kaffe är nyttigt",
         "ratt": false,
-        "kommentar": "Att resultatet publicerats gör det inte mer säkert som orsakssamband."
+        "kommentar": "Vad deltagarna tror visar inte vad som är orsaken."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -119903,9 +119903,9 @@ window.BANKMA1 = [
         "kommentar": "Korrelation är samvariation. Kausalitet handlar om orsak och verkan."
       },
       {
-        "txt": "Kausalitet kan aldrig undersökas",
+        "txt": "Om \\(r=0\\) är det bevisat att variablerna inte påverkar varandra",
         "ratt": false,
-        "kommentar": "Orsakssamband kan ibland undersökas genom välplanerade experiment."
+        "kommentar": "\\(r=0\\) visar bara att det inte finns något linjärt samband."
       },
       {
         "txt": "Om \\(r=0{,}9\\) är orsakssambandet bevisat",
@@ -119963,9 +119963,9 @@ window.BANKMA1 = [
         "kommentar": "Det är knappast mobilerna som förlänger livet. Både mobiler och livslängd hänger ihop med ländernas ekonomi."
       },
       {
-        "txt": "Sambandet är omöjligt",
+        "txt": "Sambandet beror på slumpen",
         "ratt": false,
-        "kommentar": "Sambandet är fullt möjligt. Det har en bakomliggande förklaring."
+        "kommentar": "Ett samband som syns i många länder beror knappast på slumpen. Det har en bakomliggande förklaring."
       },
       {
         "txt": "Långt liv gör att man köper mobiler",
@@ -120552,14 +120552,14 @@ window.BANKMA1 = [
     ],
     "alternativ": [
       {
-        "txt": "Stickprovet är alltid för stort",
+        "txt": "För många läsare röstar",
         "ratt": false,
         "kommentar": "Problemet är vilka som svarar, inte hur många."
       },
       {
-        "txt": "Omröstningar på webben är alltid exakta",
+        "txt": "Rösterna räknas av en dator",
         "ratt": false,
-        "kommentar": "Webbomröstningar är inte exakta. De som röstar har själva valt att delta."
+        "kommentar": "En dator räknar rösterna rätt. Problemet är vilka som har röstat."
       },
       {
         "txt": "Alla i befolkningen har samma chans att delta",
@@ -120617,14 +120617,14 @@ window.BANKMA1 = [
         "kommentar": "Stickprov kräver också beräkningar."
       },
       {
-        "txt": "Totalundersökningar är förbjudna",
+        "txt": "Alla röstberättigade har inte bestämt sig",
         "ratt": false,
-        "kommentar": "Totalundersökningar är tillåtna, till exempel en folkräkning."
+        "kommentar": "Det gäller även personerna i stickprovet."
       },
       {
-        "txt": "Stickprov ger alltid exakt samma resultat som en totalundersökning",
+        "txt": "Ett stickprov ger säkrare resultat än att fråga alla",
         "ratt": false,
-        "kommentar": "Ett stickprov ger ungefär samma resultat, men inte alltid exakt samma."
+        "kommentar": "Att fråga alla ger ett säkrare resultat, men det kostar mycket mer."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -120715,9 +120715,9 @@ window.BANKMA1 = [
     ],
     "alternativ": [
       {
-        "txt": "Att alla svarade ja",
+        "txt": "Att alla som valdes ut har svarat",
         "ratt": false,
-        "kommentar": "Hur personerna svarar har inget med representativitet att göra."
+        "kommentar": "Ett stickprov utan bortfall kan ändå vara snedvridet om fel personer valdes."
       },
       {
         "txt": "Att det bara innehåller experter",
@@ -121043,14 +121043,14 @@ window.BANKMA1 = [
     ],
     "alternativ": [
       {
-        "txt": "Korrelation",
+        "txt": "Självurval",
         "ratt": false,
-        "kommentar": "Korrelation beskriver samband mellan två variabler, inte personer som inte svarar."
+        "kommentar": "Självurval betyder att personer själva anmäler sig. Här valdes kunderna slumpvis."
       },
       {
-        "txt": "Kausalitet",
+        "txt": "Urvalsfel",
         "ratt": false,
-        "kommentar": "Kausalitet betyder orsakssamband och beskriver inte att personer låter bli att svara."
+        "kommentar": "Kunderna valdes slumpvis, så själva urvalet är rätt gjort. Problemet är att många inte svarar."
       },
       {
         "txt": "Mätfel",
@@ -121209,9 +121209,9 @@ window.BANKMA1 = [
     ],
     "alternativ": [
       {
-        "txt": "Bortfall påverkar aldrig resultatet",
+        "txt": "De som svarar är mindre ärliga",
         "ratt": false,
-        "kommentar": "Bortfall kan påverka resultatet om de som inte svarar tycker annorlunda."
+        "kommentar": "Bortfallet säger inget om hur ärliga svaren är. Problemet är att vissa grupper kan saknas."
       },
       {
         "txt": "De som inte svarar kan skilja sig från de andra",
@@ -121546,14 +121546,14 @@ window.BANKMA1 = [
         "kommentar": "Ett resultat är lättare att lita på när man vet vad som kan vara fel."
       },
       {
-        "txt": "Eftersom felkällor alltid gör resultatet oanvändbart",
+        "txt": "Eftersom felkällor gör resultatet oanvändbart",
         "ratt": false,
         "kommentar": "Felkällor gör inte resultatet oanvändbart. De visar hur försiktigt det ska tolkas."
       },
       {
-        "txt": "För att göra rapporten längre",
+        "txt": "För att visa att undersökningen saknar fel",
         "ratt": false,
-        "kommentar": "Syftet är inte en längre rapport, utan att läsaren ska kunna bedöma hur säkra slutsatserna är."
+        "kommentar": "De flesta undersökningar har felkällor. Att redovisa dem hjälper läsaren att bedöma resultatet."
       },
       {
         "txt": "För att dölja svaga resultat",
@@ -121762,9 +121762,9 @@ window.BANKMA1 = [
         "kommentar": "Ledande frågor ger systematiska fel, och dem fångar felmarginalen inte."
       },
       {
-        "txt": "Hur gammal undersökningen är",
+        "txt": "Hur många som har räknat fel",
         "ratt": false,
-        "kommentar": "Felmarginalen har inget med undersökningens ålder att göra."
+        "kommentar": "Räknefel ingår inte i felmarginalen. Den beskriver slumpen i urvalet."
       },
       {
         "txt": "Osäkerheten när bara ett urval undersöks",
@@ -121816,9 +121816,9 @@ window.BANKMA1 = [
         "kommentar": "Skillnaden 7 procentenheter är mycket större än felmarginalerna, så den beror knappast på slumpen."
       },
       {
-        "txt": "Det går aldrig att jämföra undersökningar",
+        "txt": "Stödet är lika stort, eftersom felmarginalerna är lika stora",
         "ratt": false,
-        "kommentar": "Undersökningar med kända felmarginaler går att jämföra, och det är just det man gör här."
+        "kommentar": "Felmarginalen visar hur säkert värdet är. Intervallen 40–44 % och 47–51 % överlappar inte."
       },
       {
         "txt": "Båda resultaten är felaktiga",
@@ -121876,9 +121876,9 @@ window.BANKMA1 = [
         "kommentar": "En signifikant skillnad kan vara oviktig om den är mycket liten."
       },
       {
-        "txt": "Signifikanta skillnader är alltid stora",
+        "txt": "Undersökningen har för många deltagare",
         "ratt": false,
-        "kommentar": "Signifikans säger inte att skillnaden är stor. Med stort stickprov kan även små skillnader bli signifikanta."
+        "kommentar": "Många deltagare gör resultatet säkrare. Men då kan även mycket små skillnader bli signifikanta."
       },
       {
         "txt": "Signifikans betyder att resultatet är fel",
@@ -122588,9 +122588,9 @@ window.BANKMA1 = [
         "kommentar": "Lyssnarna väljer själva om de ringer."
       },
       {
-        "txt": "Telefonsamtal är dyra.",
+        "txt": "Lyssnarna kan inte svara slumpmässigt.",
         "ratt": false,
-        "kommentar": "Kostnaden påverkar inte om resultatet blir rättvisande."
+        "kommentar": "Det är valet av personer som ska vara slumpmässigt, inte svaren."
       },
       {
         "txt": "Det blir för många svar.",
@@ -122753,9 +122753,9 @@ window.BANKMA1 = [
         "kommentar": "Fler svar minskar slumpen, men samma grupper saknas fortfarande."
       },
       {
-        "txt": "Ett större urval gör alltid resultatet sämre.",
+        "txt": "Resultatet blir osäkrare, eftersom fler svar ger mer slump.",
         "ratt": false,
-        "kommentar": "Fler svar kan minska den slumpmässiga osäkerheten, även om snedvridningen kan finnas kvar."
+        "kommentar": "Fler svar ger mindre slumpmässig osäkerhet, inte mer."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -123928,9 +123928,9 @@ window.BANKMA1 = [
         "kommentar": "Skillnaden är bara 4 enheter."
       },
       {
-        "txt": "Diagrammet är missvisande eftersom \\(y\\)-axlar alltid måste sluta vid 100.",
+        "txt": "Skillnaden ser mindre ut än den är, eftersom \\(y\\)-axeln inte börjar vid 0.",
         "ratt": false,
-        "kommentar": "Det finns ingen sådan regel. Problemet är att axeln inte börjar vid 0."
+        "kommentar": "Det är tvärtom. När axeln börjar vid 94 blir den ena stapeln tre gånger så hög som den andra."
       },
       {
         "txt": "Diagrammet visar ingen skillnad eftersom staplarna har samma bredd.",
@@ -124116,7 +124116,7 @@ window.BANKMA1 = [
         "kommentar": "Lutningen 0,35 är positiv, så modellen ger aldrig minskande höjd."
       },
       {
-        "txt": "Linjära modeller får aldrig användas för höjd.",
+        "txt": "Höjd går inte att beskriva med en linjär modell.",
         "ratt": false,
         "kommentar": "Linjära modeller kan fungera bra för höjd under en begränsad tid."
       },
@@ -124788,9 +124788,9 @@ window.BANKMA1 = [
     ],
     "alternativ": [
       {
-        "txt": "För att mätning gör positionssystem onödiga.",
+        "txt": "För att det inte fanns några tal innan man började mäta.",
         "ratt": false,
-        "kommentar": "Positionssystem handlar om hur tal skrivs, inte om mätning."
+        "kommentar": "Människor räknade föremål långt innan de hade gemensamma mått."
       },
       {
         "txt": "För att alla geometriska figurer måste ha heltalsmått.",
@@ -124803,9 +124803,9 @@ window.BANKMA1 = [
         "kommentar": "Köpare och säljare måste mena samma sak med ett mått."
       },
       {
-        "txt": "För att naturen alltid använder samma lokala måttenheter.",
+        "txt": "För att varje plats skulle kunna ha sina egna mått.",
         "ratt": false,
-        "kommentar": "Naturen har inga måttenheter. Det är människor som har bestämt dem."
+        "kommentar": "Då blir måtten svåra att jämföra. Standardiserade mått är lika överallt."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -125390,7 +125390,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/3/0",
     "t": "<p>Abonnemang A kostar 119 kr per månad plus 8 kr per GB. Abonnemang B kostar 199 kr per månad plus 3 kr per GB.</p><span class=\"fig\"><svg width=\"469\" height=\"302\" viewBox=\"0 0 469 302\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Kalkylblad\"><rect x=\"1\" y=\"1\" width=\"467\" height=\"300\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><text x=\"234.5\" y=\"22\" text-anchor=\"middle\" font-family=\"IBM Plex Sans,sans-serif\" font-size=\"19.05\" font-weight=\"600\" fill=\"#2B2527\">Mobilabonnemang</text><rect x=\"12\" y=\"42\" width=\"34\" height=\"30\" fill=\"#EEEFF2\" stroke=\"#C9C8CD\"/><rect x=\"46\" y=\"42\" width=\"65\" height=\"30\" fill=\"#EEEFF2\" stroke=\"#C9C8CD\"/><text x=\"78.5\" y=\"62\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"16.12\" fill=\"#50494B\">A</text><rect x=\"111\" y=\"42\" width=\"120\" height=\"30\" fill=\"#EEEFF2\" stroke=\"#C9C8CD\"/><text x=\"171.0\" y=\"62\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"16.12\" fill=\"#50494B\">B</text><rect x=\"231\" y=\"42\" width=\"120\" height=\"30\" fill=\"#EEEFF2\" stroke=\"#C9C8CD\"/><text x=\"291.0\" y=\"62\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"16.12\" fill=\"#50494B\">C</text><rect x=\"351\" y=\"42\" width=\"100\" height=\"30\" fill=\"#EEEFF2\" stroke=\"#C9C8CD\"/><text x=\"401.0\" y=\"62\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"16.12\" fill=\"#50494B\">D</text><rect x=\"12\" y=\"72\" width=\"34\" height=\"34\" fill=\"#EEEFF2\" stroke=\"#C9C8CD\"/><text x=\"29\" y=\"94\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"15.39\" fill=\"#50494B\">1</text><rect x=\"46\" y=\"72\" width=\"65\" height=\"34\" fill=\"#F7F7F9\" stroke=\"#C9C8CD\" stroke-width=\"1\"/><text x=\"52\" y=\"94\" font-family=\"IBM Plex Mono,monospace\" font-size=\"15.39\" fill=\"#2B2527\">GB</text><rect x=\"111\" y=\"72\" width=\"120\" height=\"34\" fill=\"#F7F7F9\" stroke=\"#C9C8CD\" stroke-width=\"1\"/><text x=\"117\" y=\"94\" font-family=\"IBM Plex Mono,monospace\" font-size=\"15.39\" fill=\"#2B2527\">Abonnemang A</text><rect x=\"231\" y=\"72\" width=\"120\" height=\"34\" fill=\"#F7F7F9\" stroke=\"#C9C8CD\" stroke-width=\"1\"/><text x=\"237\" y=\"94\" font-family=\"IBM Plex Mono,monospace\" font-size=\"15.39\" fill=\"#2B2527\">Abonnemang B</text><rect x=\"351\" y=\"72\" width=\"100\" height=\"34\" fill=\"#F7F7F9\" stroke=\"#C9C8CD\" stroke-width=\"1\"/><text x=\"357\" y=\"94\" font-family=\"IBM Plex Mono,monospace\" font-size=\"15.39\" fill=\"#2B2527\">Billigast</text><rect x=\"12\" y=\"106\" width=\"34\" height=\"34\" fill=\"#EEEFF2\" stroke=\"#C9C8CD\"/><text x=\"29\" y=\"128\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"15.39\" fill=\"#50494B\">2</text><rect x=\"46\" y=\"106\" width=\"65\" height=\"34\" fill=\"#FFFFFF\" stroke=\"#C9C8CD\" stroke-width=\"1\"/><text x=\"52\" y=\"128\" font-family=\"IBM Plex Mono,monospace\" font-size=\"15.39\" fill=\"#2B2527\">0</text><rect x=\"111\" y=\"106\" width=\"120\" height=\"34\" fill=\"#FFF4D6\" stroke=\"#B78116\" stroke-width=\"2\"/><text x=\"117\" y=\"128\" font-family=\"IBM Plex Mono,monospace\" font-size=\"15.39\" fill=\"#2B2527\"></text><rect x=\"231\" y=\"106\" width=\"120\" height=\"34\" fill=\"#FFF4D6\" stroke=\"#B78116\" stroke-width=\"2\"/><text x=\"237\" y=\"128\" font-family=\"IBM Plex Mono,monospace\" font-size=\"15.39\" fill=\"#2B2527\"></text><rect x=\"351\" y=\"106\" width=\"100\" height=\"34\" fill=\"#FFFFFF\" stroke=\"#C9C8CD\" stroke-width=\"1\"/><text x=\"357\" y=\"128\" font-family=\"IBM Plex Mono,monospace\" font-size=\"15.39\" fill=\"#2B2527\"></text><rect x=\"12\" y=\"140\" width=\"34\" height=\"34\" fill=\"#EEEFF2\" stroke=\"#C9C8CD\"/><text x=\"29\" y=\"162\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"15.39\" fill=\"#50494B\">3</text><rect x=\"46\" y=\"140\" width=\"65\" height=\"34\" fill=\"#FFFFFF\" stroke=\"#C9C8CD\" stroke-width=\"1\"/><text x=\"52\" y=\"162\" font-family=\"IBM Plex Mono,monospace\" font-size=\"15.39\" fill=\"#2B2527\">5</text><rect x=\"111\" y=\"140\" width=\"120\" height=\"34\" fill=\"#FFFFFF\" stroke=\"#C9C8CD\" stroke-width=\"1\"/><text x=\"117\" y=\"162\" font-family=\"IBM Plex Mono,monospace\" font-size=\"15.39\" fill=\"#2B2527\"></text><rect x=\"231\" y=\"140\" width=\"120\" height=\"34\" fill=\"#FFFFFF\" stroke=\"#C9C8CD\" stroke-width=\"1\"/><text x=\"237\" y=\"162\" font-family=\"IBM Plex Mono,monospace\" font-size=\"15.39\" fill=\"#2B2527\"></text><rect x=\"351\" y=\"140\" width=\"100\" height=\"34\" fill=\"#FFFFFF\" stroke=\"#C9C8CD\" stroke-width=\"1\"/><text x=\"357\" y=\"162\" font-family=\"IBM Plex Mono,monospace\" font-size=\"15.39\" fill=\"#2B2527\"></text><rect x=\"12\" y=\"174\" width=\"34\" height=\"34\" fill=\"#EEEFF2\" stroke=\"#C9C8CD\"/><text x=\"29\" y=\"196\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"15.39\" fill=\"#50494B\">4</text><rect x=\"46\" y=\"174\" width=\"65\" height=\"34\" fill=\"#FFFFFF\" stroke=\"#C9C8CD\" stroke-width=\"1\"/><text x=\"52\" y=\"196\" font-family=\"IBM Plex Mono,monospace\" font-size=\"15.39\" fill=\"#2B2527\">10</text><rect x=\"111\" y=\"174\" width=\"120\" height=\"34\" fill=\"#FFFFFF\" stroke=\"#C9C8CD\" stroke-width=\"1\"/><text x=\"117\" y=\"196\" font-family=\"IBM Plex Mono,monospace\" font-size=\"15.39\" fill=\"#2B2527\"></text><rect x=\"231\" y=\"174\" width=\"120\" height=\"34\" fill=\"#FFFFFF\" stroke=\"#C9C8CD\" stroke-width=\"1\"/><text x=\"237\" y=\"196\" font-family=\"IBM Plex Mono,monospace\" font-size=\"15.39\" fill=\"#2B2527\"></text><rect x=\"351\" y=\"174\" width=\"100\" height=\"34\" fill=\"#FFFFFF\" stroke=\"#C9C8CD\" stroke-width=\"1\"/><text x=\"357\" y=\"196\" font-family=\"IBM Plex Mono,monospace\" font-size=\"15.39\" fill=\"#2B2527\"></text><rect x=\"12\" y=\"208\" width=\"34\" height=\"34\" fill=\"#EEEFF2\" stroke=\"#C9C8CD\"/><text x=\"29\" y=\"230\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"15.39\" fill=\"#50494B\">5</text><rect x=\"46\" y=\"208\" width=\"65\" height=\"34\" fill=\"#FFFFFF\" stroke=\"#C9C8CD\" stroke-width=\"1\"/><text x=\"52\" y=\"230\" font-family=\"IBM Plex Mono,monospace\" font-size=\"15.39\" fill=\"#2B2527\">15</text><rect x=\"111\" y=\"208\" width=\"120\" height=\"34\" fill=\"#FFFFFF\" stroke=\"#C9C8CD\" stroke-width=\"1\"/><text x=\"117\" y=\"230\" font-family=\"IBM Plex Mono,monospace\" font-size=\"15.39\" fill=\"#2B2527\"></text><rect x=\"231\" y=\"208\" width=\"120\" height=\"34\" fill=\"#FFFFFF\" stroke=\"#C9C8CD\" stroke-width=\"1\"/><text x=\"237\" y=\"230\" font-family=\"IBM Plex Mono,monospace\" font-size=\"15.39\" fill=\"#2B2527\"></text><rect x=\"351\" y=\"208\" width=\"100\" height=\"34\" fill=\"#FFFFFF\" stroke=\"#C9C8CD\" stroke-width=\"1\"/><text x=\"357\" y=\"230\" font-family=\"IBM Plex Mono,monospace\" font-size=\"15.39\" fill=\"#2B2527\"></text><rect x=\"12\" y=\"242\" width=\"34\" height=\"34\" fill=\"#EEEFF2\" stroke=\"#C9C8CD\"/><text x=\"29\" y=\"264\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"15.39\" fill=\"#50494B\">6</text><rect x=\"46\" y=\"242\" width=\"65\" height=\"34\" fill=\"#FFFFFF\" stroke=\"#C9C8CD\" stroke-width=\"1\"/><text x=\"52\" y=\"264\" font-family=\"IBM Plex Mono,monospace\" font-size=\"15.39\" fill=\"#2B2527\">20</text><rect x=\"111\" y=\"242\" width=\"120\" height=\"34\" fill=\"#FFFFFF\" stroke=\"#C9C8CD\" stroke-width=\"1\"/><text x=\"117\" y=\"264\" font-family=\"IBM Plex Mono,monospace\" font-size=\"15.39\" fill=\"#2B2527\"></text><rect x=\"231\" y=\"242\" width=\"120\" height=\"34\" fill=\"#FFFFFF\" stroke=\"#C9C8CD\" stroke-width=\"1\"/><text x=\"237\" y=\"264\" font-family=\"IBM Plex Mono,monospace\" font-size=\"15.39\" fill=\"#2B2527\"></text><rect x=\"351\" y=\"242\" width=\"100\" height=\"34\" fill=\"#FFFFFF\" stroke=\"#C9C8CD\" stroke-width=\"1\"/><text x=\"357\" y=\"264\" font-family=\"IBM Plex Mono,monospace\" font-size=\"15.39\" fill=\"#2B2527\"></text></svg></span><p>a) Skriv formler i B2 och C2 som kan kopieras ned.<br>b) Bestäm med algebra exakt vid hur många GB abonnemangen kostar lika mycket.<br>c) En kund använder ett helt antal GB. Från och med vilket helt antal GB är B billigare än A? Förklara hur kalkylbladet kan användas för att kontrollera svaret.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kostnad = månadsavgift + pris per GB · antal GB</p><p>Antalet GB står i kolumn A.</p></li><li><p class=\"facit-rubrik\">Formler för rad 2</p><p>B2: <code>=119+8*A2</code></p><p>C2: <code>=199+3*A2</code></p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> B2: <code>=119+8*A2</code>, C2: <code>=199+3*A2</code></p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt kostnaderna lika</p><p>Låt \\(x\\) vara antalet GB per månad.</p><div class=\"facit-matte\">\\[119+8x=199+3x\\]</div></li><li><p class=\"facit-rubrik\">Samla x på ena sidan</p><div class=\"facit-matte\">\\[\\begin{aligned}&8x-3x=199-119\\\\&5x=80\\\\&x=16\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 16 GB</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">B är billigare efter brytpunkten</p><p>B har lägre pris per GB, så B blir billigare när antalet GB är större än 16.</p></li><li><p class=\"facit-rubrik\">Första hela antalet efter 16</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\text{A}(17)=119+8\\cdot17=255\\\\&\\text{B}(17)=199+3\\cdot17=250\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll i kalkylbladet</p><p>Skriv 16 och 17 i kolumn A och jämför kolumnerna B och C. Vid 16 GB kostar båda 247 kr, vid 17 GB är B billigast.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 17 GB</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kostnad = månadsavgift + pris per GB · antal GB</p><p>Antalet GB står i kolumn A.</p></li><li><p class=\"facit-rubrik\">Formler för rad 2</p><p>B2: <code>=119+8*A2</code></p><p>C2: <code>=199+3*A2</code></p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> B2: <code>=119+8*A2</code>, C2: <code>=199+3*A2</code></p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt kostnaderna lika</p><p>Låt \\(x\\) vara antalet GB per månad.</p><div class=\"facit-matte\">\\[119+8x=199+3x\\]</div></li><li><p class=\"facit-rubrik\">Samla \\(x\\) på ena sidan</p><div class=\"facit-matte\">\\[\\begin{aligned}&8x-3x=199-119\\\\&5x=80\\\\&x=16\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 16 GB</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">B är billigare efter brytpunkten</p><p>B har lägre pris per GB, så B blir billigare när antalet GB är större än 16.</p></li><li><p class=\"facit-rubrik\">Första hela antalet efter 16</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\text{A}(17)=119+8\\cdot17=255\\\\&\\text{B}(17)=199+3\\cdot17=250\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll i kalkylbladet</p><p>Skriv 16 och 17 i kolumn A och jämför kolumnerna B och C. Vid 16 GB kostar båda 247 kr, vid 17 GB är B billigast.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 17 GB</p></div></div></div></div>",
     "familj": "Formler i kalkylprogram",
     "geogebra": false,
     "miniräknare": true,
@@ -125463,7 +125463,7 @@ window.BANKMA1 = [
       {
         "etikett": "b",
         "t": "<p>Abonnemang A kostar 119 kr per månad plus 8 kr per GB. Abonnemang B kostar 199 kr per månad plus 3 kr per GB.</p><span class=\"fig\"><svg width=\"469\" height=\"302\" viewBox=\"0 0 469 302\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Kalkylblad\"><rect x=\"1\" y=\"1\" width=\"467\" height=\"300\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><text x=\"234.5\" y=\"22\" text-anchor=\"middle\" font-family=\"IBM Plex Sans,sans-serif\" font-size=\"19.05\" font-weight=\"600\" fill=\"#2B2527\">Mobilabonnemang</text><rect x=\"12\" y=\"42\" width=\"34\" height=\"30\" fill=\"#EEEFF2\" stroke=\"#C9C8CD\"/><rect x=\"46\" y=\"42\" width=\"65\" height=\"30\" fill=\"#EEEFF2\" stroke=\"#C9C8CD\"/><text x=\"78.5\" y=\"62\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"16.12\" fill=\"#50494B\">A</text><rect x=\"111\" y=\"42\" width=\"120\" height=\"30\" fill=\"#EEEFF2\" stroke=\"#C9C8CD\"/><text x=\"171.0\" y=\"62\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"16.12\" fill=\"#50494B\">B</text><rect x=\"231\" y=\"42\" width=\"120\" height=\"30\" fill=\"#EEEFF2\" stroke=\"#C9C8CD\"/><text x=\"291.0\" y=\"62\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"16.12\" fill=\"#50494B\">C</text><rect x=\"351\" y=\"42\" width=\"100\" height=\"30\" fill=\"#EEEFF2\" stroke=\"#C9C8CD\"/><text x=\"401.0\" y=\"62\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"16.12\" fill=\"#50494B\">D</text><rect x=\"12\" y=\"72\" width=\"34\" height=\"34\" fill=\"#EEEFF2\" stroke=\"#C9C8CD\"/><text x=\"29\" y=\"94\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"15.39\" fill=\"#50494B\">1</text><rect x=\"46\" y=\"72\" width=\"65\" height=\"34\" fill=\"#F7F7F9\" stroke=\"#C9C8CD\" stroke-width=\"1\"/><text x=\"52\" y=\"94\" font-family=\"IBM Plex Mono,monospace\" font-size=\"15.39\" fill=\"#2B2527\">GB</text><rect x=\"111\" y=\"72\" width=\"120\" height=\"34\" fill=\"#F7F7F9\" stroke=\"#C9C8CD\" stroke-width=\"1\"/><text x=\"117\" y=\"94\" font-family=\"IBM Plex Mono,monospace\" font-size=\"15.39\" fill=\"#2B2527\">Abonnemang A</text><rect x=\"231\" y=\"72\" width=\"120\" height=\"34\" fill=\"#F7F7F9\" stroke=\"#C9C8CD\" stroke-width=\"1\"/><text x=\"237\" y=\"94\" font-family=\"IBM Plex Mono,monospace\" font-size=\"15.39\" fill=\"#2B2527\">Abonnemang B</text><rect x=\"351\" y=\"72\" width=\"100\" height=\"34\" fill=\"#F7F7F9\" stroke=\"#C9C8CD\" stroke-width=\"1\"/><text x=\"357\" y=\"94\" font-family=\"IBM Plex Mono,monospace\" font-size=\"15.39\" fill=\"#2B2527\">Billigast</text><rect x=\"12\" y=\"106\" width=\"34\" height=\"34\" fill=\"#EEEFF2\" stroke=\"#C9C8CD\"/><text x=\"29\" y=\"128\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"15.39\" fill=\"#50494B\">2</text><rect x=\"46\" y=\"106\" width=\"65\" height=\"34\" fill=\"#FFFFFF\" stroke=\"#C9C8CD\" stroke-width=\"1\"/><text x=\"52\" y=\"128\" font-family=\"IBM Plex Mono,monospace\" font-size=\"15.39\" fill=\"#2B2527\">0</text><rect x=\"111\" y=\"106\" width=\"120\" height=\"34\" fill=\"#FFF4D6\" stroke=\"#B78116\" stroke-width=\"2\"/><text x=\"117\" y=\"128\" font-family=\"IBM Plex Mono,monospace\" font-size=\"15.39\" fill=\"#2B2527\"></text><rect x=\"231\" y=\"106\" width=\"120\" height=\"34\" fill=\"#FFF4D6\" stroke=\"#B78116\" stroke-width=\"2\"/><text x=\"237\" y=\"128\" font-family=\"IBM Plex Mono,monospace\" font-size=\"15.39\" fill=\"#2B2527\"></text><rect x=\"351\" y=\"106\" width=\"100\" height=\"34\" fill=\"#FFFFFF\" stroke=\"#C9C8CD\" stroke-width=\"1\"/><text x=\"357\" y=\"128\" font-family=\"IBM Plex Mono,monospace\" font-size=\"15.39\" fill=\"#2B2527\"></text><rect x=\"12\" y=\"140\" width=\"34\" height=\"34\" fill=\"#EEEFF2\" stroke=\"#C9C8CD\"/><text x=\"29\" y=\"162\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"15.39\" fill=\"#50494B\">3</text><rect x=\"46\" y=\"140\" width=\"65\" height=\"34\" fill=\"#FFFFFF\" stroke=\"#C9C8CD\" stroke-width=\"1\"/><text x=\"52\" y=\"162\" font-family=\"IBM Plex Mono,monospace\" font-size=\"15.39\" fill=\"#2B2527\">5</text><rect x=\"111\" y=\"140\" width=\"120\" height=\"34\" fill=\"#FFFFFF\" stroke=\"#C9C8CD\" stroke-width=\"1\"/><text x=\"117\" y=\"162\" font-family=\"IBM Plex Mono,monospace\" font-size=\"15.39\" fill=\"#2B2527\"></text><rect x=\"231\" y=\"140\" width=\"120\" height=\"34\" fill=\"#FFFFFF\" stroke=\"#C9C8CD\" stroke-width=\"1\"/><text x=\"237\" y=\"162\" font-family=\"IBM Plex Mono,monospace\" font-size=\"15.39\" fill=\"#2B2527\"></text><rect x=\"351\" y=\"140\" width=\"100\" height=\"34\" fill=\"#FFFFFF\" stroke=\"#C9C8CD\" stroke-width=\"1\"/><text x=\"357\" y=\"162\" font-family=\"IBM Plex Mono,monospace\" font-size=\"15.39\" fill=\"#2B2527\"></text><rect x=\"12\" y=\"174\" width=\"34\" height=\"34\" fill=\"#EEEFF2\" stroke=\"#C9C8CD\"/><text x=\"29\" y=\"196\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"15.39\" fill=\"#50494B\">4</text><rect x=\"46\" y=\"174\" width=\"65\" height=\"34\" fill=\"#FFFFFF\" stroke=\"#C9C8CD\" stroke-width=\"1\"/><text x=\"52\" y=\"196\" font-family=\"IBM Plex Mono,monospace\" font-size=\"15.39\" fill=\"#2B2527\">10</text><rect x=\"111\" y=\"174\" width=\"120\" height=\"34\" fill=\"#FFFFFF\" stroke=\"#C9C8CD\" stroke-width=\"1\"/><text x=\"117\" y=\"196\" font-family=\"IBM Plex Mono,monospace\" font-size=\"15.39\" fill=\"#2B2527\"></text><rect x=\"231\" y=\"174\" width=\"120\" height=\"34\" fill=\"#FFFFFF\" stroke=\"#C9C8CD\" stroke-width=\"1\"/><text x=\"237\" y=\"196\" font-family=\"IBM Plex Mono,monospace\" font-size=\"15.39\" fill=\"#2B2527\"></text><rect x=\"351\" y=\"174\" width=\"100\" height=\"34\" fill=\"#FFFFFF\" stroke=\"#C9C8CD\" stroke-width=\"1\"/><text x=\"357\" y=\"196\" font-family=\"IBM Plex Mono,monospace\" font-size=\"15.39\" fill=\"#2B2527\"></text><rect x=\"12\" y=\"208\" width=\"34\" height=\"34\" fill=\"#EEEFF2\" stroke=\"#C9C8CD\"/><text x=\"29\" y=\"230\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"15.39\" fill=\"#50494B\">5</text><rect x=\"46\" y=\"208\" width=\"65\" height=\"34\" fill=\"#FFFFFF\" stroke=\"#C9C8CD\" stroke-width=\"1\"/><text x=\"52\" y=\"230\" font-family=\"IBM Plex Mono,monospace\" font-size=\"15.39\" fill=\"#2B2527\">15</text><rect x=\"111\" y=\"208\" width=\"120\" height=\"34\" fill=\"#FFFFFF\" stroke=\"#C9C8CD\" stroke-width=\"1\"/><text x=\"117\" y=\"230\" font-family=\"IBM Plex Mono,monospace\" font-size=\"15.39\" fill=\"#2B2527\"></text><rect x=\"231\" y=\"208\" width=\"120\" height=\"34\" fill=\"#FFFFFF\" stroke=\"#C9C8CD\" stroke-width=\"1\"/><text x=\"237\" y=\"230\" font-family=\"IBM Plex Mono,monospace\" font-size=\"15.39\" fill=\"#2B2527\"></text><rect x=\"351\" y=\"208\" width=\"100\" height=\"34\" fill=\"#FFFFFF\" stroke=\"#C9C8CD\" stroke-width=\"1\"/><text x=\"357\" y=\"230\" font-family=\"IBM Plex Mono,monospace\" font-size=\"15.39\" fill=\"#2B2527\"></text><rect x=\"12\" y=\"242\" width=\"34\" height=\"34\" fill=\"#EEEFF2\" stroke=\"#C9C8CD\"/><text x=\"29\" y=\"264\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"15.39\" fill=\"#50494B\">6</text><rect x=\"46\" y=\"242\" width=\"65\" height=\"34\" fill=\"#FFFFFF\" stroke=\"#C9C8CD\" stroke-width=\"1\"/><text x=\"52\" y=\"264\" font-family=\"IBM Plex Mono,monospace\" font-size=\"15.39\" fill=\"#2B2527\">20</text><rect x=\"111\" y=\"242\" width=\"120\" height=\"34\" fill=\"#FFFFFF\" stroke=\"#C9C8CD\" stroke-width=\"1\"/><text x=\"117\" y=\"264\" font-family=\"IBM Plex Mono,monospace\" font-size=\"15.39\" fill=\"#2B2527\"></text><rect x=\"231\" y=\"242\" width=\"120\" height=\"34\" fill=\"#FFFFFF\" stroke=\"#C9C8CD\" stroke-width=\"1\"/><text x=\"237\" y=\"264\" font-family=\"IBM Plex Mono,monospace\" font-size=\"15.39\" fill=\"#2B2527\"></text><rect x=\"351\" y=\"242\" width=\"100\" height=\"34\" fill=\"#FFFFFF\" stroke=\"#C9C8CD\" stroke-width=\"1\"/><text x=\"357\" y=\"264\" font-family=\"IBM Plex Mono,monospace\" font-size=\"15.39\" fill=\"#2B2527\"></text></svg></span><p>Bestäm med algebra exakt vid hur många GB abonnemangen kostar lika mycket.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt kostnaderna lika</p><p>Låt \\(x\\) vara antalet GB per månad.</p><div class=\"facit-matte\">\\[119+8x=199+3x\\]</div></li><li><p class=\"facit-rubrik\">Samla x på ena sidan</p><div class=\"facit-matte\">\\[\\begin{aligned}&8x-3x=199-119\\\\&5x=80\\\\&x=16\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 16 GB</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt kostnaderna lika</p><p>Låt \\(x\\) vara antalet GB per månad.</p><div class=\"facit-matte\">\\[119+8x=199+3x\\]</div></li><li><p class=\"facit-rubrik\">Samla \\(x\\) på ena sidan</p><div class=\"facit-matte\">\\[\\begin{aligned}&8x-3x=199-119\\\\&5x=80\\\\&x=16\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 16 GB</p></div>",
         "niva": "C",
         "poang": "0/1/0",
         "ledtrad": "<p>Vilken ekvation får du om \\(119+8x\\) ska vara lika med priset för B?</p>",
@@ -125581,9 +125581,9 @@ window.BANKMA1 = [
         "kommentar": "\\(V(20)=180-300=-120\\) liter."
       },
       {
-        "txt": "Modellen går inte att beräkna när \\(t\\) är heltal.",
+        "txt": "Modellen säger att tanken fylls på igen när den blivit tom.",
         "ratt": false,
-        "kommentar": "Modellen går att räkna ut för \\(t=20\\)."
+        "kommentar": "I modellen minskar volymen med 15 liter varje minut. Den ökar aldrig."
       },
       {
         "txt": "Modellen ger för stor positiv volym.",
@@ -125591,9 +125591,9 @@ window.BANKMA1 = [
         "kommentar": "\\(V(20)=180-300=-120\\) liter, alltså negativ volym, inte för stor."
       },
       {
-        "txt": "Modellen är exponentiell och måste därför alltid vara positiv.",
+        "txt": "Modellen ger samma volym som vid start.",
         "ratt": false,
-        "kommentar": "Modellen är linjär, eftersom 15 liter dras av varje tidsenhet."
+        "kommentar": "\\(V(0)=180\\), men \\(V(20)=-120\\)."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -125686,14 +125686,14 @@ window.BANKMA1 = [
         "kommentar": "65 kr är startavgiften. Den har inget att göra med hur långt man åker."
       },
       {
-        "txt": "Negativa tal får aldrig användas i linjära funktioner.",
+        "txt": "Linjära funktioner är inte definierade för negativa tal.",
         "ratt": false,
         "kommentar": "Linjära funktioner kan ha negativa \\(x\\). Problemet är vad \\(x\\) betyder här."
       },
       {
-        "txt": "Taxikostnader måste alltid modelleras exponentiellt.",
+        "txt": "Priset per kilometer måste vara positivt.",
         "ratt": false,
-        "kommentar": "Kostnaden ökar lika mycket för varje kilometer, så en linjär modell passar."
+        "kommentar": "Priset är 18 kr per kilometer oavsett \\(x\\). Det är körsträckan som inte kan vara negativ."
       },
       {
         "txt": "\\(x\\) är en körsträcka och kan inte vara negativ.",
@@ -125815,14 +125815,14 @@ window.BANKMA1 = [
         "kommentar": "Modellen bygger bara på de tre timmar då temperaturen mättes."
       },
       {
-        "txt": "Modellen är ogiltig eftersom temperatur aldrig får vara positiv.",
+        "txt": "Modellen ger negativa temperaturer efter några timmar.",
         "ratt": false,
-        "kommentar": "Temperaturen kan mycket väl vara positiv."
+        "kommentar": "Temperaturen ökar i modellen, så den blir inte negativ."
       },
       {
-        "txt": "Tre mätningar gör att modellen automatiskt blir exponentiell.",
+        "txt": "Modellen gäller bara när temperaturen är över 8 °C.",
         "ratt": false,
-        "kommentar": "Antalet mätningar avgör inte vilken typ av modell som passar."
+        "kommentar": "8 °C är temperaturen vid starten. Det är tiden som begränsar modellen."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -125896,9 +125896,9 @@ window.BANKMA1 = [
     ],
     "alternativ": [
       {
-        "txt": "Modellen kan inte användas alls, eftersom bilar aldrig minskar i värde.",
+        "txt": "Modellen säger att värdet minskar mer och mer för varje år.",
         "ratt": false,
-        "kommentar": "Bilar minskar i värde, så modellen kan användas under en tid."
+        "kommentar": "I modellen minskar värdet lika mycket varje år."
       },
       {
         "txt": "Modellen fungerar för alla år, eftersom minskningen är lika stor varje år.",
@@ -125906,7 +125906,7 @@ window.BANKMA1 = [
         "kommentar": "Efter några år ger en lika stor minskning varje år noll och sedan negativa värden."
       },
       {
-        "txt": "Modellen är fel eftersom en värdeminskning alltid måste anges i procent.",
+        "txt": "Modellen är fel, eftersom en värdeminskning måste anges i procent.",
         "ratt": false,
         "kommentar": "En värdeminskning kan anges i kronor per år."
       },
@@ -128632,7 +128632,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Med abonnemang A betalar du 180 kr per månad plus 12 kr för varje gång du använder tjänsten. Abonnemang B kostar 360 kr per månad. Från hur många användningar per månad är B billigare?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kostnad med x användningar</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\text{A}=180+12x\\\\&\\text{B}=360\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">B billigare när A kostar mer än 360 kr</p><div class=\"facit-matte\">\\[\\begin{aligned}&180+12x\\gt360\\\\&12x\\gt180\\\\&x\\gt15\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Första heltalet över 15</p><p>Vid 15 användningar kostar båda 360 kr. Vid 16 kostar A 372 kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Från 16 användningar</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kostnad med \\(x\\) användningar</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\text{A}=180+12x\\\\&\\text{B}=360\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">B billigare när A kostar mer än 360 kr</p><div class=\"facit-matte\">\\[\\begin{aligned}&180+12x\\gt360\\\\&12x\\gt180\\\\&x\\gt15\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Första heltalet över 15</p><p>Vid 15 användningar kostar båda 360 kr. Vid 16 kostar A 372 kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Från 16 användningar</p></div>",
     "familj": "Privatekonomi",
     "geogebra": false,
     "miniräknare": true,
@@ -133061,7 +133061,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/3/0",
     "t": "<p>En yta på 180 m² ska beläggas med ett 25 µm tjockt skikt. Materialets densitet är 1,35 g/cm³.</p><p>a) Hur många kilogram material finns i skiktet?<br>b) Hur mycket bör beställas med 7 % spill?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tjockleken i meter: 1 µm = 10⁻⁶ \\(m\\)</p><div class=\"facit-matte\">\\[25\\ \\mu\\text{m}=25\\cdot10^{-6}\\text{ m}\\]</div></li><li><p class=\"facit-rubrik\">Skiktets volym = area · tjocklek</p><div class=\"facit-matte\">\\[180\\cdot25\\cdot10^{-6}=0{,}0045\\text{ m}^3\\]</div></li><li><p class=\"facit-rubrik\">Densiteten i kg/m³: 1 g/cm³ = 1 000 kg/m³</p><div class=\"facit-matte\">\\[1{,}35\\text{ g/cm}^3=1\\,350\\text{ kg/m}^3\\]</div></li><li><p class=\"facit-rubrik\">Massa = volym · densitet</p><div class=\"facit-matte\">\\[0{,}0045\\cdot1\\,350=6{,}075\\text{ kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Skiktet innehåller cirka 6,1 kg.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">7 % spill: multiplicera med 1,07</p><div class=\"facit-matte\">\\[6{,}075\\cdot1{,}07\\approx6{,}50\\text{ kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det bör beställas cirka 6,5 kg.</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tjockleken i meter: 1 µm = 10⁻⁶ m</p><div class=\"facit-matte\">\\[25\\ \\mu\\text{m}=25\\cdot10^{-6}\\text{ m}\\]</div></li><li><p class=\"facit-rubrik\">Skiktets volym = area · tjocklek</p><div class=\"facit-matte\">\\[180\\cdot25\\cdot10^{-6}=0{,}0045\\text{ m}^3\\]</div></li><li><p class=\"facit-rubrik\">Densiteten i kg/m³: 1 g/cm³ = 1 000 kg/m³</p><div class=\"facit-matte\">\\[1{,}35\\text{ g/cm}^3=1\\,350\\text{ kg/m}^3\\]</div></li><li><p class=\"facit-rubrik\">Massa = volym · densitet</p><div class=\"facit-matte\">\\[0{,}0045\\cdot1\\,350=6{,}075\\text{ kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Skiktet innehåller cirka 6,1 kg.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">7 % spill: multiplicera med 1,07</p><div class=\"facit-matte\">\\[6{,}075\\cdot1{,}07\\approx6{,}50\\text{ kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det bör beställas cirka 6,5 kg.</p></div></div></div></div>",
     "familj": "Mätning och enhetsomvandling",
     "geogebra": false,
     "miniräknare": true,
@@ -133088,7 +133088,7 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>En yta på 180 m² ska beläggas med ett 25 µm tjockt skikt. Materialets densitet är 1,35 g/cm³.</p><p>Hur många kilogram material finns i skiktet?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tjockleken i meter: 1 µm = 10⁻⁶ \\(m\\)</p><div class=\"facit-matte\">\\[25\\ \\mu\\text{m}=25\\cdot10^{-6}\\text{ m}\\]</div></li><li><p class=\"facit-rubrik\">Skiktets volym = area · tjocklek</p><div class=\"facit-matte\">\\[180\\cdot25\\cdot10^{-6}=0{,}0045\\text{ m}^3\\]</div></li><li><p class=\"facit-rubrik\">Densiteten i kg/m³: 1 g/cm³ = 1 000 kg/m³</p><div class=\"facit-matte\">\\[1{,}35\\text{ g/cm}^3=1\\,350\\text{ kg/m}^3\\]</div></li><li><p class=\"facit-rubrik\">Massa = volym · densitet</p><div class=\"facit-matte\">\\[0{,}0045\\cdot1\\,350=6{,}075\\text{ kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Skiktet innehåller cirka 6,1 kg.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tjockleken i meter: 1 µm = 10⁻⁶ m</p><div class=\"facit-matte\">\\[25\\ \\mu\\text{m}=25\\cdot10^{-6}\\text{ m}\\]</div></li><li><p class=\"facit-rubrik\">Skiktets volym = area · tjocklek</p><div class=\"facit-matte\">\\[180\\cdot25\\cdot10^{-6}=0{,}0045\\text{ m}^3\\]</div></li><li><p class=\"facit-rubrik\">Densiteten i kg/m³: 1 g/cm³ = 1 000 kg/m³</p><div class=\"facit-matte\">\\[1{,}35\\text{ g/cm}^3=1\\,350\\text{ kg/m}^3\\]</div></li><li><p class=\"facit-rubrik\">Massa = volym · densitet</p><div class=\"facit-matte\">\\[0{,}0045\\cdot1\\,350=6{,}075\\text{ kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Skiktet innehåller cirka 6,1 kg.</p></div>",
         "niva": "C",
         "poang": "0/1/0",
         "ledtrad": "<p>Hur många kubikmeter material är skiktet? Vad väger en kubikmeter?</p>",
@@ -133588,7 +133588,7 @@ window.BANKMA1 = [
       {
         "txt": "minuter/liter",
         "ratt": false,
-        "kommentar": "Det är enheten för \\(\\dfrac{q}{V}\\) upp och ned, alltså \\(\\dfrac{1}{q}\\) per liter. \\(\\dfrac{V}{q}\\) blir minuter."
+        "kommentar": "Det är enheten för \\(\\dfrac1q\\). När man multiplicerar med volymen i liter blir det minuter."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -135924,7 +135924,7 @@ window.BANKMA1 = [
     "miniräknare": true,
     "t": "<p>Två pumpar fyller lika stora tomma tankar. Pump A har flödet 18 liter/minut och B 12 liter/minut. Vilket påstående gäller oavsett tankarnas volym?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(\\text{Fylltid}=\\dfrac{\\text{volym}}{\\text{flöde}}\\)</p><div class=\"facit-matte\">\\[t_A=\\frac{V}{18}\\]</div><div class=\"facit-matte\">\\[t_B=\\frac{V}{12}\\]</div></li><li><p class=\"facit-rubrik\">Jämför tiderna med en kvot</p><div class=\"facit-matte\">\\[\\frac{t_A}{t_B}=\\frac{V/18}{V/12}=\\frac{12}{18}=\\frac{2}{3}\\]</div><p>Volymen tar ut sig, så påståendet gäller för alla tankar. En skillnad på 6 liter per minut ger ingen fast skillnad på 6 minuter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A tar \\(\\frac{2}{3}\\) av tiden som B behöver.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(\\text{Fylltid}=\\dfrac{\\text{volym}}{\\text{flöde}}\\)</p><div class=\"facit-matte\">\\[t_A=\\frac{V}{18}\\]</div><div class=\"facit-matte\">\\[t_B=\\frac{V}{12}\\]</div></li><li><p class=\"facit-rubrik\">Jämför tiderna med en kvot</p><div class=\"facit-matte\">\\[\\frac{t_A}{t_B}=\\frac{V/18}{V/12}=\\frac{12}{18}=\\frac{2}{3}\\]</div><p>Volymen förkortas bort, så påståendet gäller för alla tankar. En skillnad på 6 liter per minut ger ingen fast skillnad på 6 minuter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A tar \\(\\frac{2}{3}\\) av tiden som B behöver.</p></div>",
     "ledtrad": "<p>Hur påverkar större flöde den tid som behövs?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -136091,12 +136091,12 @@ window.BANKMA1 = [
         "kommentar": "Samma formel används varje gång, så bara indata behöver kontrolleras."
       },
       {
-        "txt": "Den ersätter behovet av enheter eftersom kolumner alltid betyder samma sak.",
+        "txt": "Den gör att man inte behöver tänka på enheterna.",
         "ratt": false,
         "kommentar": "Enheterna behövs fortfarande."
       },
       {
-        "txt": "Den gör uppskattningar onödiga eftersom rimlighetskontroll aldrig behövs.",
+        "txt": "Den gör att man inte behöver bedöma om svaren är rimliga.",
         "ratt": false,
         "kommentar": "En rimlighetskontroll behövs fortfarande, till exempel om något är fel inmatat."
       }
@@ -137086,7 +137086,7 @@ window.BANKMA1 = [
       "procedur",
       "resonemang"
     ],
-    "ledtrad": "<p>Vad är 10 % av 7,5 liter? Vad har eleven lagt till i stället?</p>",
+    "ledtrad": "<p>Vad är 10 % av 7,5 liter? Vad har lärlingen lagt till i stället?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "svarsstruktur": "ordnad",
@@ -140924,9 +140924,9 @@ window.BANKMA1 = [
         "kommentar": "Den kan mäta hundradels millimeter."
       },
       {
-        "txt": "Litermått",
+        "txt": "Tumstock",
         "ratt": false,
-        "kommentar": "Ett litermått mäter volym, inte längd."
+        "kommentar": "En tumstock mäter bara på millimetern när."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -140971,9 +140971,9 @@ window.BANKMA1 = [
         "kommentar": "Ett skjutmått används till små föremål."
       },
       {
-        "txt": "Termometer",
+        "txt": "Linjal på 30 cm",
         "ratt": false,
-        "kommentar": "En termometer mäter temperatur."
+        "kommentar": "Linjalen måste flyttas många gånger, och då blir felet stort."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -141065,9 +141065,9 @@ window.BANKMA1 = [
         "kommentar": "Det kan läsas av på tiondels millimeter när."
       },
       {
-        "txt": "Stoppur",
+        "txt": "Måttband",
         "ratt": false,
-        "kommentar": "Ett stoppur mäter tid."
+        "kommentar": "Ett måttband är svårt att läsa av noggrant på en så liten del."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -146296,14 +146296,14 @@ window.BANKMA1 = [
     ],
     "alternativ": [
       {
-        "txt": "Eftersom beräkningar alltid är fel",
+        "txt": "För att kunna använda svagare material",
         "ratt": false,
-        "kommentar": "Beräkningar är inte alltid fel, men det finns osäkerheter."
+        "kommentar": "Säkerhetsfaktorn gör att materialet måste tåla mer, inte mindre."
       },
       {
-        "txt": "För att göra byggnader dyrare",
+        "txt": "För att beräkningarna ska bli enklare",
         "ratt": false,
-        "kommentar": "Syftet är säkerhet, inte en högre kostnad."
+        "kommentar": "Beräkningen får ett steg till. Syftet är att byggnaden ska hålla även om lasten blir större än väntat."
       },
       {
         "txt": "För att slippa mäta",
@@ -147134,9 +147134,9 @@ window.BANKMA1 = [
     ],
     "alternativ": [
       {
-        "txt": "Arean ska alltid vara större än 1 000 m²",
+        "txt": "Formeln är rätt, eftersom ett kalkylblad inte räknar fel",
         "ratt": false,
-        "kommentar": "Det finns ingen sådan regel, och ett sovrum är oftast runt 10 m²."
+        "kommentar": "Kalkylbladet räknar rätt med de tal det får, men talen eller formeln kan vara fel."
       },
       {
         "txt": "Formeln eller indata innehåller troligen ett enhetsfel",
@@ -147803,7 +147803,8 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Dela en mängd i ett treledat förhållande"
     ],
-    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+    "ändrad": "kvalitetslyft fas 5 2026-12-16",
+    "svarEnhet": "kr"
   },
   {
     "id": "0.823",
@@ -148163,7 +148164,8 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Proportionalitet och skala"
     ],
-    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+    "ändrad": "kvalitetslyft fas 5 2026-12-16",
+    "svarEnhet": "km"
   },
   {
     "id": "0.833",
@@ -148312,7 +148314,8 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Proportionalitet med tid och antal"
     ],
-    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+    "ändrad": "kvalitetslyft fas 5 2026-12-16",
+    "svarEnhet": "s"
   },
   {
     "id": "0.837",
@@ -167240,7 +167243,7 @@ window.BANKMA1 = [
   "poang": "0/0/3",
   "typ": "två konstanter när alla x ska vara lösningar",
   "t": "<p>Talen \\(a\\) och \\(b\\) ska väljas så att ekvationen gäller för alla värden på \\(x\\).</p>\\[\\begin{aligned}&2a(x-3)+4(x+1)\\\\&\\quad=(a+9)(x-2)+b\\end{aligned}\\]<p>Vilket värde måste \\(b\\) ha?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vänsterledet: multiplicera in och samla \\(x\\)-termerna</p><div class=\"facit-matte\">\\[2a(x-3)+4(x+1)\\]</div><div class=\"facit-matte\">\\[=2ax-6a+4x+4\\]</div><div class=\"facit-matte\">\\[=(2a+4)x-6a+4\\]</div></li><li><p class=\"facit-rubrik\">Högerledet: multiplicera in och samla \\(x\\)-termerna</p><div class=\"facit-matte\">\\[(a+9)(x-2)+b\\]</div><div class=\"facit-matte\">\\[=(a+9)x-2a-18+b\\]</div></li><li><p class=\"facit-rubrik\">Talen framför \\(x\\) måste vara lika</p><div class=\"facit-matte\">\\[2a+4=a+9\\]</div><div class=\"facit-matte\">\\[a=5\\]</div></li><li><p class=\"facit-rubrik\">Termerna utan x måste också vara lika</p><div class=\"facit-matte\">\\[-6\\cdot5+4=-2\\cdot5-18+b\\]</div><div class=\"facit-matte\">\\[-26=-28+b\\]</div><div class=\"facit-matte\">\\[b=2\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: båda leden blir \\(14x-26\\)</p><p>Med \\(a=5\\) och \\(b=2\\) är vänsterledet \\(14x-30+4=14x-26\\) och högerledet \\(14x-28+2=14x-26\\), vilket \\(x\\) som än sätts in.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=2\\)</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vänsterledet: multiplicera in och samla \\(x\\)-termerna</p><div class=\"facit-matte\">\\[2a(x-3)+4(x+1)\\]</div><div class=\"facit-matte\">\\[=2ax-6a+4x+4\\]</div><div class=\"facit-matte\">\\[=(2a+4)x-6a+4\\]</div></li><li><p class=\"facit-rubrik\">Högerledet: multiplicera in och samla \\(x\\)-termerna</p><div class=\"facit-matte\">\\[(a+9)(x-2)+b\\]</div><div class=\"facit-matte\">\\[=(a+9)x-2a-18+b\\]</div></li><li><p class=\"facit-rubrik\">Talen framför \\(x\\) måste vara lika</p><div class=\"facit-matte\">\\[2a+4=a+9\\]</div><div class=\"facit-matte\">\\[a=5\\]</div></li><li><p class=\"facit-rubrik\">Termerna utan \\(x\\) måste också vara lika</p><div class=\"facit-matte\">\\[-6\\cdot5+4=-2\\cdot5-18+b\\]</div><div class=\"facit-matte\">\\[-26=-28+b\\]</div><div class=\"facit-matte\">\\[b=2\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: båda leden blir \\(14x-26\\)</p><p>Med \\(a=5\\) och \\(b=2\\) är vänsterledet \\(14x-30+4=14x-26\\) och högerledet \\(14x-28+2=14x-26\\), vilket \\(x\\) som än sätts in.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=2\\)</p></div>",
   "familj": "Ekvationer med parenteser",
   "formaga": [
     "procedur",
@@ -167999,12 +168002,12 @@ window.BANKMA1 = [
         "kommentar": "Enkäten visar ett samband i genomsnitt, inte att cykling påverkar alla elevers sömn."
       },
       {
-        "txt": "Mer sömn gör alltid att elever börjar cykla.",
+        "txt": "Mer sömn gör att elever börjar cykla.",
         "ratt": false,
-        "kommentar": "Enkäten visar inte orsakens riktning, och ”alltid” stämmer inte för alla elever."
+        "kommentar": "Enkäten visar inte orsakens riktning."
       },
       {
-        "txt": "Resvanor och sömn kan aldrig hänga ihop.",
+        "txt": "Det finns inget samband mellan resvanor och sömn.",
         "ratt": false,
         "kommentar": "Enkäten visar just ett samband mellan resvanor och sömn."
       },
@@ -176341,7 +176344,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Tre glas med saft och vatten blandas i olika förhållanden saft : vatten.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"350\" height=\"200\" viewBox=\"0 0 350 200\" role=\"img\" aria-label=\"Tre glas: A har saft och vatten i förhållandet 1 : 3, B i förhållandet 2 : 5 och C i förhållandet 3 : 8.\"><title>Tre glas: A har saft och vatten i förhållandet 1 : 3, B i förhållandet 2 : 5 och C i förhållandet 3 : 8.</title><rect x=\"1\" y=\"1\" width=\"348\" height=\"198\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"30\" y=\"130.0\" width=\"70\" height=\"30.0\" fill=\"#b03a6b\" stroke=\"none\"/><rect x=\"30\" y=\"40.0\" width=\"70\" height=\"90.0\" fill=\"#cfe6f7\" stroke=\"none\"/><line x1=\"30.0\" y1=\"130.0\" x2=\"100.0\" y2=\"130.0\" stroke=\"#ffffff\" stroke-width=\"1\"/><line x1=\"30.0\" y1=\"100.0\" x2=\"100.0\" y2=\"100.0\" stroke=\"#ffffff\" stroke-width=\"1\"/><line x1=\"30.0\" y1=\"70.0\" x2=\"100.0\" y2=\"70.0\" stroke=\"#ffffff\" stroke-width=\"1\"/><path d=\"M30 36 V160 H100 V36\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"65.0\" y=\"184.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">A: 1 : 3</text><rect x=\"140\" y=\"125.7\" width=\"70\" height=\"34.3\" fill=\"#b03a6b\" stroke=\"none\"/><rect x=\"140\" y=\"40.0\" width=\"70\" height=\"85.7\" fill=\"#cfe6f7\" stroke=\"none\"/><line x1=\"140.0\" y1=\"142.9\" x2=\"210.0\" y2=\"142.9\" stroke=\"#ffffff\" stroke-width=\"1\"/><line x1=\"140.0\" y1=\"125.7\" x2=\"210.0\" y2=\"125.7\" stroke=\"#ffffff\" stroke-width=\"1\"/><line x1=\"140.0\" y1=\"108.6\" x2=\"210.0\" y2=\"108.6\" stroke=\"#ffffff\" stroke-width=\"1\"/><line x1=\"140.0\" y1=\"91.4\" x2=\"210.0\" y2=\"91.4\" stroke=\"#ffffff\" stroke-width=\"1\"/><line x1=\"140.0\" y1=\"74.3\" x2=\"210.0\" y2=\"74.3\" stroke=\"#ffffff\" stroke-width=\"1\"/><line x1=\"140.0\" y1=\"57.1\" x2=\"210.0\" y2=\"57.1\" stroke=\"#ffffff\" stroke-width=\"1\"/><path d=\"M140 36 V160 H210 V36\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"175.0\" y=\"184.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">B: 2 : 5</text><rect x=\"250\" y=\"127.3\" width=\"70\" height=\"32.7\" fill=\"#b03a6b\" stroke=\"none\"/><rect x=\"250\" y=\"40.0\" width=\"70\" height=\"87.3\" fill=\"#cfe6f7\" stroke=\"none\"/><line x1=\"250.0\" y1=\"149.1\" x2=\"320.0\" y2=\"149.1\" stroke=\"#ffffff\" stroke-width=\"1\"/><line x1=\"250.0\" y1=\"138.2\" x2=\"320.0\" y2=\"138.2\" stroke=\"#ffffff\" stroke-width=\"1\"/><line x1=\"250.0\" y1=\"127.3\" x2=\"320.0\" y2=\"127.3\" stroke=\"#ffffff\" stroke-width=\"1\"/><line x1=\"250.0\" y1=\"116.4\" x2=\"320.0\" y2=\"116.4\" stroke=\"#ffffff\" stroke-width=\"1\"/><line x1=\"250.0\" y1=\"105.5\" x2=\"320.0\" y2=\"105.5\" stroke=\"#ffffff\" stroke-width=\"1\"/><line x1=\"250.0\" y1=\"94.5\" x2=\"320.0\" y2=\"94.5\" stroke=\"#ffffff\" stroke-width=\"1\"/><line x1=\"250.0\" y1=\"83.6\" x2=\"320.0\" y2=\"83.6\" stroke=\"#ffffff\" stroke-width=\"1\"/><line x1=\"250.0\" y1=\"72.7\" x2=\"320.0\" y2=\"72.7\" stroke=\"#ffffff\" stroke-width=\"1\"/><line x1=\"250.0\" y1=\"61.8\" x2=\"320.0\" y2=\"61.8\" stroke=\"#ffffff\" stroke-width=\"1\"/><line x1=\"250.0\" y1=\"50.9\" x2=\"320.0\" y2=\"50.9\" stroke=\"#ffffff\" stroke-width=\"1\"/><path d=\"M250 36 V160 H320 V36\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"285.0\" y=\"184.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">C: 3 : 8</text></svg></span><p>Vilket glas har starkast saft?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andelen saft är saft genom hela glaset</p><div class=\"facit-matte\">\\[\\text{A: }\\frac{1}{4}=0{,}25\\]</div><div class=\"facit-matte\">\\[\\text{B: }\\frac{2}{7}\\approx0{,}286\\]</div><div class=\"facit-matte\">\\[\\text{C: }\\frac{3}{11}\\approx0{,}273\\]</div></li><li><p class=\"facit-rubrik\">Störst andel saft</p><p>Glas B har störst andel saft.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> B</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andelen saft är saft genom hela glaset</p><div class=\"facit-matte\">\\[\\text{A: }\\frac{1}{4}=0{,}25\\]</div><div class=\"facit-matte\">\\[\\text{B: }\\frac{2}{7}\\approx0{,}286\\]</div><div class=\"facit-matte\">\\[\\text{C: }\\frac{3}{11}\\approx0{,}273\\]</div></li><li><p class=\"facit-rubrik\">Störst andel saft</p><p>0,286 är störst, och det är glas B.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> B</p></div>",
     "familj": "Blanda i ett givet förhållande",
     "formaga": [
       "begrepp",
@@ -180444,7 +180447,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>En ramp får luta högst 1 : 12. Den får alltså stiga högst 1 m på en horisontell sträcka av 12 m. Vilken är den största tillåtna lutningsvinkeln för rampen?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Höjden och den vågräta sträckan är kateter: \\(\\tan v=\\frac{1}{12}\\)</p><div class=\"facit-matte\">\\[v=\\tan^{-1}\\frac{1}{12}\\approx4{,}8^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 4,8°</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Höjden och den horisontella sträckan är kateter: \\(\\tan v=\\frac{1}{12}\\)</p><div class=\"facit-matte\">\\[v=\\tan^{-1}\\frac{1}{12}\\approx4{,}8^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 4,8°</p></div>",
     "familj": "Vinkel ur sidor och figurer",
     "formaga": [
       "procedur"
@@ -180455,7 +180458,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Rampen stiger 1 m på 12 m vågrätt. Vilka sidor i triangeln är det?</p>",
+    "ledtrad": "<p>Rampen stiger 1 m på 12 m horisontellt. Vilka sidor i triangeln är det?</p>",
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 4.8,
@@ -180583,7 +180586,7 @@ window.BANKMA1 = [
     "poang": "0/1/0",
     "t": "<p>Höjdskillnaden i en backe är 120 m. Det horisontella avståndet mellan backens början och slut är 0,8 km. Vilken lutningsvinkel har backen?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma enhet för båda sträckorna</p><div class=\"facit-matte\">\\[0{,}8\\ \\text{km}=800\\ \\text{m}\\]</div></li><li><p class=\"facit-rubrik\">Höjden och den vågräta sträckan är kateter: \\(\\tan v=\\frac{120}{800}\\)</p><div class=\"facit-matte\">\\[v=\\tan^{-1}0{,}15\\approx8{,}5^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 8,5°</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma enhet för båda sträckorna</p><div class=\"facit-matte\">\\[0{,}8\\ \\text{km}=800\\ \\text{m}\\]</div></li><li><p class=\"facit-rubrik\">Höjden och den horisontella sträckan är kateter: \\(\\tan v=\\frac{120}{800}\\)</p><div class=\"facit-matte\">\\[v=\\tan^{-1}0{,}15\\approx8{,}5^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 8,5°</p></div>",
     "familj": "Vinkel ur sidor och figurer",
     "formaga": [
       "procedur"
@@ -182518,7 +182521,7 @@ window.BANKMA1 = [
     "typ": "antal lösningar till 2^x = x²",
     "t": "<p>Figuren visar \\(y=2^x\\) och \\(y=x^2\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"440\" viewBox=\"0 0 420 440\" role=\"img\" aria-label=\"Kurvan y = 2^x och parabeln y = x². De skär varandra nära x = −0,8, i x = 2 och i x = 4.\"><title>Kurvan y = 2^x och parabeln y = x². De skär varandra nära x = −0,8, i x = 2 och i x = 4.</title><rect x=\"1\" y=\"1\" width=\"418\" height=\"438\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"40.0\" y1=\"26\" x2=\"40.0\" y2=\"405\" stroke=\"#e3e8ee\"/><line x1=\"83.2\" y1=\"26\" x2=\"83.2\" y2=\"405\" stroke=\"#e3e8ee\"/><line x1=\"126.5\" y1=\"26\" x2=\"126.5\" y2=\"405\" stroke=\"#e3e8ee\"/><line x1=\"169.8\" y1=\"26\" x2=\"169.8\" y2=\"405\" stroke=\"#e3e8ee\"/><line x1=\"213.0\" y1=\"26\" x2=\"213.0\" y2=\"405\" stroke=\"#e3e8ee\"/><line x1=\"256.2\" y1=\"26\" x2=\"256.2\" y2=\"405\" stroke=\"#e3e8ee\"/><line x1=\"299.5\" y1=\"26\" x2=\"299.5\" y2=\"405\" stroke=\"#e3e8ee\"/><line x1=\"342.8\" y1=\"26\" x2=\"342.8\" y2=\"405\" stroke=\"#e3e8ee\"/><line x1=\"386.0\" y1=\"26\" x2=\"386.0\" y2=\"405\" stroke=\"#e3e8ee\"/><line x1=\"40\" y1=\"405.0\" x2=\"386\" y2=\"405.0\" stroke=\"#e3e8ee\"/><line x1=\"40\" y1=\"385.1\" x2=\"386\" y2=\"385.1\" stroke=\"#e3e8ee\"/><line x1=\"40\" y1=\"365.1\" x2=\"386\" y2=\"365.1\" stroke=\"#e3e8ee\"/><line x1=\"40\" y1=\"345.2\" x2=\"386\" y2=\"345.2\" stroke=\"#e3e8ee\"/><line x1=\"40\" y1=\"325.2\" x2=\"386\" y2=\"325.2\" stroke=\"#e3e8ee\"/><line x1=\"40\" y1=\"305.3\" x2=\"386\" y2=\"305.3\" stroke=\"#e3e8ee\"/><line x1=\"40\" y1=\"285.3\" x2=\"386\" y2=\"285.3\" stroke=\"#e3e8ee\"/><line x1=\"40\" y1=\"265.4\" x2=\"386\" y2=\"265.4\" stroke=\"#e3e8ee\"/><line x1=\"40\" y1=\"245.4\" x2=\"386\" y2=\"245.4\" stroke=\"#e3e8ee\"/><line x1=\"40\" y1=\"225.5\" x2=\"386\" y2=\"225.5\" stroke=\"#e3e8ee\"/><line x1=\"40\" y1=\"205.5\" x2=\"386\" y2=\"205.5\" stroke=\"#e3e8ee\"/><line x1=\"40\" y1=\"185.6\" x2=\"386\" y2=\"185.6\" stroke=\"#e3e8ee\"/><line x1=\"40\" y1=\"165.6\" x2=\"386\" y2=\"165.6\" stroke=\"#e3e8ee\"/><line x1=\"40\" y1=\"145.7\" x2=\"386\" y2=\"145.7\" stroke=\"#e3e8ee\"/><line x1=\"40\" y1=\"125.7\" x2=\"386\" y2=\"125.7\" stroke=\"#e3e8ee\"/><line x1=\"40\" y1=\"105.8\" x2=\"386\" y2=\"105.8\" stroke=\"#e3e8ee\"/><line x1=\"40\" y1=\"85.8\" x2=\"386\" y2=\"85.8\" stroke=\"#e3e8ee\"/><line x1=\"40\" y1=\"65.9\" x2=\"386\" y2=\"65.9\" stroke=\"#e3e8ee\"/><line x1=\"40\" y1=\"45.9\" x2=\"386\" y2=\"45.9\" stroke=\"#e3e8ee\"/><line x1=\"40\" y1=\"26.0\" x2=\"386\" y2=\"26.0\" stroke=\"#e3e8ee\"/><line x1=\"40\" y1=\"385.1\" x2=\"394\" y2=\"385.1\" stroke=\"#34495e\" stroke-width=\"1.6\"/><line x1=\"169.8\" y1=\"405\" x2=\"169.8\" y2=\"18\" stroke=\"#34495e\" stroke-width=\"1.6\"/><polyline points=\"40.0,382.6 40.9,382.5 41.7,382.5 42.6,382.5 43.5,382.4 44.3,382.4 45.2,382.3 46.1,382.3 46.9,382.3 47.8,382.2 48.7,382.2 49.5,382.1 50.4,382.1 51.2,382.1 52.1,382.0 53.0,382.0 53.8,381.9 54.7,381.9 55.6,381.9 56.4,381.8 57.3,381.8 58.2,381.7 59.0,381.7 59.9,381.6 60.8,381.6 61.6,381.5 62.5,381.5 63.4,381.4 64.2,381.4 65.1,381.3 66.0,381.3 66.8,381.2 67.7,381.2 68.5,381.1 69.4,381.1 70.3,381.0 71.1,380.9 72.0,380.9 72.9,380.8 73.7,380.8 74.6,380.7 75.5,380.7 76.3,380.6 77.2,380.5 78.1,380.5 78.9,380.4 79.8,380.3 80.7,380.3 81.5,380.2 82.4,380.1 83.2,380.1 84.1,380.0 85.0,379.9 85.8,379.9 86.7,379.8 87.6,379.7 88.4,379.6 89.3,379.6 90.2,379.5 91.0,379.4 91.9,379.3 92.8,379.2 93.6,379.2 94.5,379.1 95.4,379.0 96.2,378.9 97.1,378.8 98.0,378.7 98.8,378.7 99.7,378.6 100.5,378.5 101.4,378.4 102.3,378.3 103.1,378.2 104.0,378.1 104.9,378.0 105.7,377.9 106.6,377.8 107.5,377.7 108.3,377.6 109.2,377.5 110.1,377.4 110.9,377.3 111.8,377.2 112.7,377.1 113.5,377.0 114.4,376.8 115.3,376.7 116.1,376.6 117.0,376.5 117.9,376.4 118.7,376.2 119.6,376.1 120.4,376.0 121.3,375.9 122.2,375.7 123.0,375.6 123.9,375.5 124.8,375.4 125.6,375.2 126.5,375.1 127.4,374.9 128.2,374.8 129.1,374.7 130.0,374.5 130.8,374.4 131.7,374.2 132.6,374.1 133.4,373.9 134.3,373.8 135.2,373.6 136.0,373.4 136.9,373.3 137.7,373.1 138.6,372.9 139.5,372.8 140.3,372.6 141.2,372.4 142.1,372.3 142.9,372.1 143.8,371.9 144.7,371.7 145.5,371.5 146.4,371.3 147.3,371.1 148.1,370.9 149.0,370.8 149.9,370.6 150.7,370.3 151.6,370.1 152.4,369.9 153.3,369.7 154.2,369.5 155.0,369.3 155.9,369.1 156.8,368.9 157.6,368.6 158.5,368.4 159.4,368.2 160.2,367.9 161.1,367.7 162.0,367.4 162.8,367.2 163.7,367.0 164.6,366.7 165.4,366.4 166.3,366.2 167.2,365.9 168.0,365.7 168.9,365.4 169.8,365.1 170.6,364.8 171.5,364.5 172.3,364.3 173.2,364.0 174.1,363.7 174.9,363.4 175.8,363.1 176.7,362.8 177.5,362.5 178.4,362.1 179.3,361.8 180.1,361.5 181.0,361.2 181.9,360.8 182.7,360.5 183.6,360.2 184.5,359.8 185.3,359.5 186.2,359.1 187.0,358.7 187.9,358.4 188.8,358.0 189.6,357.6 190.5,357.2 191.4,356.8 192.2,356.4 193.1,356.0 194.0,355.6 194.8,355.2 195.7,354.8 196.6,354.4 197.4,354.0 198.3,353.5 199.2,353.1 200.0,352.6 200.9,352.2 201.8,351.7 202.6,351.3 203.5,350.8 204.3,350.3 205.2,349.8 206.1,349.3 206.9,348.8 207.8,348.3 208.7,347.8 209.5,347.3 210.4,346.8 211.3,346.2 212.1,345.7 213.0,345.2 213.9,344.6 214.7,344.0 215.6,343.5 216.5,342.9 217.3,342.3 218.2,341.7 219.1,341.1 219.9,340.5 220.8,339.9 221.7,339.2 222.5,338.6 223.4,337.9 224.2,337.3 225.1,336.6 226.0,335.9 226.8,335.3 227.7,334.6 228.6,333.9 229.4,333.1 230.3,332.4 231.2,331.7 232.0,330.9 232.9,330.2 233.8,329.4 234.6,328.6 235.5,327.8 236.4,327.0 237.2,326.2 238.1,325.4 238.9,324.6 239.8,323.7 240.7,322.9 241.5,322.0 242.4,321.1 243.3,320.2 244.1,319.3 245.0,318.4 245.9,317.5 246.7,316.5 247.6,315.6 248.5,314.6 249.3,313.6 250.2,312.6 251.1,311.6 251.9,310.6 252.8,309.6 253.7,308.5 254.5,307.4 255.4,306.4 256.2,305.3 257.1,304.1 258.0,303.0 258.8,301.9 259.7,300.7 260.6,299.5 261.4,298.3 262.3,297.1 263.2,295.9 264.0,294.7 264.9,293.4 265.8,292.1 266.6,290.8 267.5,289.5 268.4,288.2 269.2,286.8 270.1,285.4 271.0,284.1 271.8,282.6 272.7,281.2 273.6,279.8 274.4,278.3 275.3,276.8 276.1,275.3 277.0,273.8 277.9,272.2 278.7,270.6 279.6,269.0 280.5,267.4 281.3,265.8 282.2,264.1 283.1,262.4 283.9,260.7 284.8,259.0 285.7,257.2 286.5,255.4 287.4,253.6 288.3,251.8 289.1,249.9 290.0,248.0 290.9,246.1 291.7,244.2 292.6,242.2 293.4,240.2 294.3,238.2 295.2,236.2 296.0,234.1 296.9,232.0 297.8,229.8 298.6,227.7 299.5,225.5 300.4,223.2 301.2,221.0 302.1,218.7 303.0,216.4 303.8,214.0 304.7,211.6 305.6,209.2 306.4,206.8 307.3,204.3 308.2,201.7 309.0,199.2 309.9,196.6 310.7,194.0 311.6,191.3 312.5,188.6 313.3,185.8 314.2,183.1 315.1,180.2 315.9,177.4 316.8,174.5 317.7,171.5 318.5,168.6 319.4,165.5 320.3,162.5 321.1,159.4 322.0,156.2 322.9,153.0 323.7,149.8 324.6,146.5 325.4,143.2 326.3,139.8 327.2,136.4 328.0,132.9 328.9,129.4 329.8,125.8 330.6,122.2 331.5,118.5 332.4,114.8 333.2,111.0 334.1,107.2 335.0,103.3 335.8,99.4 336.7,95.4 337.6,91.4 338.4,87.3 339.3,83.1 340.2,78.9 341.0,74.6 341.9,70.3 342.8,65.9 343.6,61.4 344.5,56.9 345.3,52.3 346.2,47.7 347.1,43.0 347.9,38.2 348.8,33.4 349.7,28.5\" fill=\"none\" stroke=\"#216d87\" stroke-width=\"2.6\"/><rect x=\"331.3\" y=\"140.2\" width=\"56.4\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"359.4\" y=\"153.2\" font-family=\"Arial,sans-serif\" font-size=\"14.64\" text-anchor=\"middle\" fill=\"#216d87\" font-weight=\"bold\">y = 2ˣ</text><polyline points=\"40.0,205.5 40.9,207.9 41.7,210.3 42.6,212.6 43.5,215.0 44.3,217.3 45.2,219.6 46.1,221.9 46.9,224.2 47.8,226.4 48.7,228.7 49.5,230.9 50.4,233.1 51.2,235.3 52.1,237.5 53.0,239.6 53.8,241.8 54.7,243.9 55.6,246.0 56.4,248.1 57.3,250.2 58.2,252.3 59.0,254.3 59.9,256.4 60.8,258.4 61.6,260.4 62.5,262.4 63.4,264.3 64.2,266.3 65.1,268.2 66.0,270.2 66.8,272.1 67.7,274.0 68.5,275.8 69.4,277.7 70.3,279.5 71.1,281.4 72.0,283.2 72.9,285.0 73.7,286.7 74.6,288.5 75.5,290.3 76.3,292.0 77.2,293.7 78.1,295.4 78.9,297.1 79.8,298.8 80.7,300.4 81.5,302.0 82.4,303.7 83.2,305.3 84.1,306.9 85.0,308.4 85.8,310.0 86.7,311.5 87.6,313.0 88.4,314.6 89.3,316.0 90.2,317.5 91.0,319.0 91.9,320.4 92.8,321.9 93.6,323.3 94.5,324.7 95.4,326.0 96.2,327.4 97.1,328.8 98.0,330.1 98.8,331.4 99.7,332.7 100.5,334.0 101.4,335.3 102.3,336.5 103.1,337.7 104.0,339.0 104.9,340.2 105.7,341.4 106.6,342.5 107.5,343.7 108.3,344.8 109.2,346.0 110.1,347.1 110.9,348.2 111.8,349.2 112.7,350.3 113.5,351.3 114.4,352.4 115.3,353.4 116.1,354.4 117.0,355.4 117.9,356.3 118.7,357.3 119.6,358.2 120.4,359.1 121.3,360.0 122.2,360.9 123.0,361.8 123.9,362.6 124.8,363.5 125.6,364.3 126.5,365.1 127.4,365.9 128.2,366.7 129.1,367.4 130.0,368.2 130.8,368.9 131.7,369.6 132.6,370.3 133.4,371.0 134.3,371.6 135.2,372.3 136.0,372.9 136.9,373.5 137.7,374.1 138.6,374.7 139.5,375.3 140.3,375.8 141.2,376.4 142.1,376.9 142.9,377.4 143.8,377.9 144.7,378.3 145.5,378.8 146.4,379.2 147.3,379.7 148.1,380.1 149.0,380.5 149.9,380.8 150.7,381.2 151.6,381.5 152.4,381.9 153.3,382.2 154.2,382.5 155.0,382.7 155.9,383.0 156.8,383.3 157.6,383.5 158.5,383.7 159.4,383.9 160.2,384.1 161.1,384.3 162.0,384.4 162.8,384.5 163.7,384.7 164.6,384.8 165.4,384.9 166.3,384.9 167.2,385.0 168.0,385.0 168.9,385.0 169.8,385.1 170.6,385.0 171.5,385.0 172.3,385.0 173.2,384.9 174.1,384.9 174.9,384.8 175.8,384.7 176.7,384.5 177.5,384.4 178.4,384.3 179.3,384.1 180.1,383.9 181.0,383.7 181.9,383.5 182.7,383.3 183.6,383.0 184.5,382.7 185.3,382.5 186.2,382.2 187.0,381.9 187.9,381.5 188.8,381.2 189.6,380.8 190.5,380.5 191.4,380.1 192.2,379.7 193.1,379.2 194.0,378.8 194.8,378.3 195.7,377.9 196.6,377.4 197.4,376.9 198.3,376.4 199.2,375.8 200.0,375.3 200.9,374.7 201.8,374.1 202.6,373.5 203.5,372.9 204.3,372.3 205.2,371.6 206.1,371.0 206.9,370.3 207.8,369.6 208.7,368.9 209.5,368.2 210.4,367.4 211.3,366.7 212.1,365.9 213.0,365.1 213.9,364.3 214.7,363.5 215.6,362.6 216.5,361.8 217.3,360.9 218.2,360.0 219.1,359.1 219.9,358.2 220.8,357.3 221.7,356.3 222.5,355.4 223.4,354.4 224.2,353.4 225.1,352.4 226.0,351.3 226.8,350.3 227.7,349.2 228.6,348.2 229.4,347.1 230.3,346.0 231.2,344.8 232.0,343.7 232.9,342.5 233.8,341.4 234.6,340.2 235.5,339.0 236.4,337.7 237.2,336.5 238.1,335.3 238.9,334.0 239.8,332.7 240.7,331.4 241.5,330.1 242.4,328.8 243.3,327.4 244.1,326.0 245.0,324.7 245.9,323.3 246.7,321.9 247.6,320.4 248.5,319.0 249.3,317.5 250.2,316.0 251.1,314.6 251.9,313.0 252.8,311.5 253.7,310.0 254.5,308.4 255.4,306.9 256.2,305.3 257.1,303.7 258.0,302.0 258.8,300.4 259.7,298.8 260.6,297.1 261.4,295.4 262.3,293.7 263.2,292.0 264.0,290.3 264.9,288.5 265.8,286.7 266.6,285.0 267.5,283.2 268.4,281.4 269.2,279.5 270.1,277.7 271.0,275.8 271.8,274.0 272.7,272.1 273.6,270.2 274.4,268.2 275.3,266.3 276.1,264.3 277.0,262.4 277.9,260.4 278.7,258.4 279.6,256.4 280.5,254.3 281.3,252.3 282.2,250.2 283.1,248.1 283.9,246.0 284.8,243.9 285.7,241.8 286.5,239.6 287.4,237.5 288.3,235.3 289.1,233.1 290.0,230.9 290.9,228.7 291.7,226.4 292.6,224.2 293.4,221.9 294.3,219.6 295.2,217.3 296.0,215.0 296.9,212.6 297.8,210.3 298.6,207.9 299.5,205.5 300.4,203.1 301.2,200.7 302.1,198.3 303.0,195.8 303.8,193.4 304.7,190.9 305.6,188.4 306.4,185.9 307.3,183.3 308.2,180.8 309.0,178.2 309.9,175.7 310.7,173.1 311.6,170.5 312.5,167.8 313.3,165.2 314.2,162.5 315.1,159.9 315.9,157.2 316.8,154.5 317.7,151.7 318.5,149.0 319.4,146.3 320.3,143.5 321.1,140.7 322.0,137.9 322.9,135.1 323.7,132.2 324.6,129.4 325.4,126.5 326.3,123.7 327.2,120.8 328.0,117.8 328.9,114.9 329.8,112.0 330.6,109.0 331.5,106.0 332.4,103.0 333.2,100.0 334.1,97.0 335.0,94.0 335.8,90.9 336.7,87.8 337.6,84.8 338.4,81.7 339.3,78.5 340.2,75.4 341.0,72.2 341.9,69.1 342.8,65.9 343.6,62.7 344.5,59.5 345.3,56.2 346.2,53.0 347.1,49.7 347.9,46.5 348.8,43.2 349.7,39.9 350.5,36.5 351.4,33.2 352.3,29.8 353.1,26.4\" fill=\"none\" stroke=\"#c2410c\" stroke-width=\"2.6\"/><rect x=\"50.5\" y=\"223.7\" width=\"56.4\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"78.7\" y=\"236.7\" font-family=\"Arial,sans-serif\" font-size=\"14.64\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\">y = x²</text><rect x=\"31.4\" y=\"391.1\" width=\"17.2\" height=\"14\" fill=\"#fff\"/><text x=\"40.0\" y=\"401.1\" font-family=\"Arial,sans-serif\" font-size=\"12.39\" text-anchor=\"middle\" fill=\"#5b6773\">−3</text><rect x=\"74.7\" y=\"391.1\" width=\"17.2\" height=\"14\" fill=\"#fff\"/><text x=\"83.2\" y=\"401.1\" font-family=\"Arial,sans-serif\" font-size=\"12.39\" text-anchor=\"middle\" fill=\"#5b6773\">−2</text><rect x=\"117.9\" y=\"391.1\" width=\"17.2\" height=\"14\" fill=\"#fff\"/><text x=\"126.5\" y=\"401.1\" font-family=\"Arial,sans-serif\" font-size=\"12.39\" text-anchor=\"middle\" fill=\"#5b6773\">−1</text><rect x=\"207.7\" y=\"391.1\" width=\"10.6\" height=\"14\" fill=\"#fff\"/><text x=\"213.0\" y=\"401.1\" font-family=\"Arial,sans-serif\" font-size=\"12.39\" text-anchor=\"middle\" fill=\"#5b6773\">1</text><rect x=\"250.9\" y=\"391.1\" width=\"10.6\" height=\"14\" fill=\"#fff\"/><text x=\"256.2\" y=\"401.1\" font-family=\"Arial,sans-serif\" font-size=\"12.39\" text-anchor=\"middle\" fill=\"#5b6773\">2</text><rect x=\"294.2\" y=\"391.1\" width=\"10.6\" height=\"14\" fill=\"#fff\"/><text x=\"299.5\" y=\"401.1\" font-family=\"Arial,sans-serif\" font-size=\"12.39\" text-anchor=\"middle\" fill=\"#5b6773\">3</text><rect x=\"337.4\" y=\"391.1\" width=\"10.6\" height=\"14\" fill=\"#fff\"/><text x=\"342.8\" y=\"401.1\" font-family=\"Arial,sans-serif\" font-size=\"12.39\" text-anchor=\"middle\" fill=\"#5b6773\">4</text><rect x=\"380.7\" y=\"391.1\" width=\"10.6\" height=\"14\" fill=\"#fff\"/><text x=\"386.0\" y=\"401.1\" font-family=\"Arial,sans-serif\" font-size=\"12.39\" text-anchor=\"middle\" fill=\"#5b6773\">5</text><rect x=\"148.6\" y=\"399.0\" width=\"17.2\" height=\"14\" fill=\"#fff\"/><text x=\"163.8\" y=\"409.0\" font-family=\"Arial,sans-serif\" font-size=\"12.39\" text-anchor=\"end\" fill=\"#5b6773\">−1</text><rect x=\"155.2\" y=\"359.1\" width=\"10.6\" height=\"14\" fill=\"#fff\"/><text x=\"163.8\" y=\"369.1\" font-family=\"Arial,sans-serif\" font-size=\"12.39\" text-anchor=\"end\" fill=\"#5b6773\">1</text><rect x=\"155.2\" y=\"339.2\" width=\"10.6\" height=\"14\" fill=\"#fff\"/><text x=\"163.8\" y=\"349.2\" font-family=\"Arial,sans-serif\" font-size=\"12.39\" text-anchor=\"end\" fill=\"#5b6773\">2</text><rect x=\"155.2\" y=\"319.2\" width=\"10.6\" height=\"14\" fill=\"#fff\"/><text x=\"163.8\" y=\"329.2\" font-family=\"Arial,sans-serif\" font-size=\"12.39\" text-anchor=\"end\" fill=\"#5b6773\">3</text><rect x=\"155.2\" y=\"299.3\" width=\"10.6\" height=\"14\" fill=\"#fff\"/><text x=\"163.8\" y=\"309.3\" font-family=\"Arial,sans-serif\" font-size=\"12.39\" text-anchor=\"end\" fill=\"#5b6773\">4</text><rect x=\"155.2\" y=\"279.3\" width=\"10.6\" height=\"14\" fill=\"#fff\"/><text x=\"163.8\" y=\"289.3\" font-family=\"Arial,sans-serif\" font-size=\"12.39\" text-anchor=\"end\" fill=\"#5b6773\">5</text><rect x=\"155.2\" y=\"259.4\" width=\"10.6\" height=\"14\" fill=\"#fff\"/><text x=\"163.8\" y=\"269.4\" font-family=\"Arial,sans-serif\" font-size=\"12.39\" text-anchor=\"end\" fill=\"#5b6773\">6</text><rect x=\"155.2\" y=\"239.4\" width=\"10.6\" height=\"14\" fill=\"#fff\"/><text x=\"163.8\" y=\"249.4\" font-family=\"Arial,sans-serif\" font-size=\"12.39\" text-anchor=\"end\" fill=\"#5b6773\">7</text><rect x=\"155.2\" y=\"219.5\" width=\"10.6\" height=\"14\" fill=\"#fff\"/><text x=\"163.8\" y=\"229.5\" font-family=\"Arial,sans-serif\" font-size=\"12.39\" text-anchor=\"end\" fill=\"#5b6773\">8</text><rect x=\"155.2\" y=\"199.5\" width=\"10.6\" height=\"14\" fill=\"#fff\"/><text x=\"163.8\" y=\"209.5\" font-family=\"Arial,sans-serif\" font-size=\"12.39\" text-anchor=\"end\" fill=\"#5b6773\">9</text><rect x=\"148.6\" y=\"179.6\" width=\"17.2\" height=\"14\" fill=\"#fff\"/><text x=\"163.8\" y=\"189.6\" font-family=\"Arial,sans-serif\" font-size=\"12.39\" text-anchor=\"end\" fill=\"#5b6773\">10</text><rect x=\"148.6\" y=\"159.6\" width=\"17.2\" height=\"14\" fill=\"#fff\"/><text x=\"163.8\" y=\"169.6\" font-family=\"Arial,sans-serif\" font-size=\"12.39\" text-anchor=\"end\" fill=\"#5b6773\">11</text><rect x=\"148.6\" y=\"139.7\" width=\"17.2\" height=\"14\" fill=\"#fff\"/><text x=\"163.8\" y=\"149.7\" font-family=\"Arial,sans-serif\" font-size=\"12.39\" text-anchor=\"end\" fill=\"#5b6773\">12</text><rect x=\"148.6\" y=\"119.7\" width=\"17.2\" height=\"14\" fill=\"#fff\"/><text x=\"163.8\" y=\"129.7\" font-family=\"Arial,sans-serif\" font-size=\"12.39\" text-anchor=\"end\" fill=\"#5b6773\">13</text><rect x=\"148.6\" y=\"99.8\" width=\"17.2\" height=\"14\" fill=\"#fff\"/><text x=\"163.8\" y=\"109.8\" font-family=\"Arial,sans-serif\" font-size=\"12.39\" text-anchor=\"end\" fill=\"#5b6773\">14</text><rect x=\"148.6\" y=\"79.8\" width=\"17.2\" height=\"14\" fill=\"#fff\"/><text x=\"163.8\" y=\"89.8\" font-family=\"Arial,sans-serif\" font-size=\"12.39\" text-anchor=\"end\" fill=\"#5b6773\">15</text><rect x=\"148.6\" y=\"59.9\" width=\"17.2\" height=\"14\" fill=\"#fff\"/><text x=\"163.8\" y=\"69.9\" font-family=\"Arial,sans-serif\" font-size=\"12.39\" text-anchor=\"end\" fill=\"#5b6773\">16</text><rect x=\"148.6\" y=\"39.9\" width=\"17.2\" height=\"14\" fill=\"#fff\"/><text x=\"163.8\" y=\"49.9\" font-family=\"Arial,sans-serif\" font-size=\"12.39\" text-anchor=\"end\" fill=\"#5b6773\">17</text><rect x=\"148.6\" y=\"20.0\" width=\"17.2\" height=\"14\" fill=\"#fff\"/><text x=\"163.8\" y=\"30.0\" font-family=\"Arial,sans-serif\" font-size=\"12.39\" text-anchor=\"end\" fill=\"#5b6773\">18</text><text x=\"398.0\" y=\"390.1\" font-family=\"Arial,sans-serif\" font-size=\"14.64\" text-anchor=\"start\" fill=\"#5b6773\">x</text><text x=\"176.8\" y=\"16.0\" font-family=\"Arial,sans-serif\" font-size=\"14.64\" text-anchor=\"start\" fill=\"#5b6773\">y</text></svg></span><p>Ekvationen \\(2^x=x^2\\) har lösningarna \\(x=2\\) och \\(x=4\\), men också en negativ lösning. Bestäm den.</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Graferna skär varandra i tre punkter</p><p>Graferna skär varandra i tre punkter: i \\(x=2\\), i \\(x=4\\) och nära \\(x=-0{,}8\\).</p></li><li><p class=\"facit-rubrik\">Zooma in på den negativa skärningen och kontrollera</p><div class=\"facit-matte\">\\[2^{-0{,}77}\\approx0{,}59,\\quad(-0{,}77)^2\\approx0{,}59\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\approx-0{,}8\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Graferna skär varandra i tre punkter</p><p>Två av dem har \\(x=2\\) och \\(x=4\\). Den tredje ligger nära \\(x=-0{,}8\\).</p></li><li><p class=\"facit-rubrik\">Zooma in på den negativa skärningen och kontrollera</p><div class=\"facit-matte\">\\[2^{-0{,}77}\\approx0{,}59,\\quad(-0{,}77)^2\\approx0{,}59\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\approx-0{,}8\\)</p></div>",
     "familj": "Ekvationslösning med digitalt verktyg",
     "formaga": [
       "procedur",
@@ -183081,7 +183084,7 @@ window.BANKMA1 = [
     "typ": "para ihop punktmoln och r",
     "t": "<p>De tre punktdiagrammen har korrelationskoefficienterna 0,97, −0,75 och 0,02 avrundade till två decimaler, men i blandad ordning.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"540\" height=\"200\" viewBox=\"0 0 540 200\" role=\"img\" aria-label=\"Tre punktdiagram. A: punkterna ligger tätt längs en stigande linje. B: punkterna faller med stor spridning. C: punkterna är utspridda utan trend.\"><title>Tre punktdiagram. A: punkterna ligger tätt längs en stigande linje. B: punkterna faller med stor spridning. C: punkterna är utspridda utan trend.</title><rect x=\"1\" y=\"1\" width=\"538\" height=\"198\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"34\" y1=\"175\" x2=\"180\" y2=\"175\" stroke=\"#34495e\" stroke-width=\"1.5\"/><line x1=\"34\" y1=\"175\" x2=\"34\" y2=\"34\" stroke=\"#34495e\" stroke-width=\"1.5\"/><text x=\"107.0\" y=\"26.0\" font-family=\"Arial,sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#216d87\" font-weight=\"bold\">Diagram A</text><circle cx=\"48.6\" cy=\"153.4\" r=\"4\" fill=\"#172b3a\"/><circle cx=\"63.2\" cy=\"135.8\" r=\"4\" fill=\"#172b3a\"/><circle cx=\"77.8\" cy=\"134.5\" r=\"4\" fill=\"#172b3a\"/><circle cx=\"92.4\" cy=\"108.8\" r=\"4\" fill=\"#172b3a\"/><circle cx=\"107.0\" cy=\"118.3\" r=\"4\" fill=\"#172b3a\"/><circle cx=\"121.6\" cy=\"81.8\" r=\"4\" fill=\"#172b3a\"/><circle cx=\"136.2\" cy=\"90.0\" r=\"4\" fill=\"#172b3a\"/><circle cx=\"150.8\" cy=\"65.7\" r=\"4\" fill=\"#172b3a\"/><circle cx=\"165.4\" cy=\"67.0\" r=\"4\" fill=\"#172b3a\"/><circle cx=\"180.0\" cy=\"48.1\" r=\"4\" fill=\"#172b3a\"/><line x1=\"209\" y1=\"175\" x2=\"355\" y2=\"175\" stroke=\"#34495e\" stroke-width=\"1.5\"/><line x1=\"209\" y1=\"175\" x2=\"209\" y2=\"34\" stroke=\"#34495e\" stroke-width=\"1.5\"/><text x=\"282.0\" y=\"26.0\" font-family=\"Arial,sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#216d87\" font-weight=\"bold\">Diagram B</text><circle cx=\"223.6\" cy=\"73.8\" r=\"4\" fill=\"#172b3a\"/><circle cx=\"238.2\" cy=\"53.5\" r=\"4\" fill=\"#172b3a\"/><circle cx=\"252.8\" cy=\"104.8\" r=\"4\" fill=\"#172b3a\"/><circle cx=\"267.4\" cy=\"69.7\" r=\"4\" fill=\"#172b3a\"/><circle cx=\"282.0\" cy=\"112.9\" r=\"4\" fill=\"#172b3a\"/><circle cx=\"296.6\" cy=\"81.8\" r=\"4\" fill=\"#172b3a\"/><circle cx=\"311.2\" cy=\"133.2\" r=\"4\" fill=\"#172b3a\"/><circle cx=\"325.8\" cy=\"102.1\" r=\"4\" fill=\"#172b3a\"/><circle cx=\"340.4\" cy=\"142.6\" r=\"4\" fill=\"#172b3a\"/><circle cx=\"355.0\" cy=\"121.0\" r=\"4\" fill=\"#172b3a\"/><line x1=\"384\" y1=\"175\" x2=\"530\" y2=\"175\" stroke=\"#34495e\" stroke-width=\"1.5\"/><line x1=\"384\" y1=\"175\" x2=\"384\" y2=\"34\" stroke=\"#34495e\" stroke-width=\"1.5\"/><text x=\"457.0\" y=\"26.0\" font-family=\"Arial,sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#216d87\" font-weight=\"bold\">Diagram C</text><circle cx=\"398.6\" cy=\"99.4\" r=\"4\" fill=\"#172b3a\"/><circle cx=\"413.2\" cy=\"145.3\" r=\"4\" fill=\"#172b3a\"/><circle cx=\"427.8\" cy=\"61.6\" r=\"4\" fill=\"#172b3a\"/><circle cx=\"442.4\" cy=\"112.9\" r=\"4\" fill=\"#172b3a\"/><circle cx=\"457.0\" cy=\"81.8\" r=\"4\" fill=\"#172b3a\"/><circle cx=\"471.6\" cy=\"150.7\" r=\"4\" fill=\"#172b3a\"/><circle cx=\"486.2\" cy=\"107.5\" r=\"4\" fill=\"#172b3a\"/><circle cx=\"500.8\" cy=\"56.2\" r=\"4\" fill=\"#172b3a\"/><circle cx=\"515.4\" cy=\"129.1\" r=\"4\" fill=\"#172b3a\"/><circle cx=\"530.0\" cy=\"104.8\" r=\"4\" fill=\"#172b3a\"/></svg></span><p>Vilken parning stämmer?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A: punkterna ligger tätt längs en stigande linje</p><p>I A ligger punkterna nästan på en stigande rät linje: \\(r=0{,}97\\).</p></li><li><p class=\"facit-rubrik\">B: fallande trend med stor spridning</p><p>I B faller punkterna, men med stor spridning: \\(r=-0{,}75\\).</p></li><li><p class=\"facit-rubrik\">C: ingen tydlig linjär trend</p><p>I C syns ingen tydlig stigande eller fallande trend: \\(r=0{,}02\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A: 0,97, B: −0,75, C: 0,02</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A: punkterna ligger tätt längs en stigande linje</p><p>Sambandet är starkt och positivt: \\(r=0{,}97\\).</p></li><li><p class=\"facit-rubrik\">B: fallande trend med stor spridning</p><p>Sambandet är negativt men svagare än i A: \\(r=-0{,}75\\).</p></li><li><p class=\"facit-rubrik\">C: ingen tydlig linjär trend</p><p>Då ligger \\(r\\) nära 0: \\(r=0{,}02\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A: 0,97, B: −0,75, C: 0,02</p></div>",
     "familj": "Tolka korrelation",
     "formaga": [
       "begrepp"
@@ -186873,11 +186876,11 @@ window.BANKMA1 = [
   "spelDelning": "deluppgifter",
   "spelDelar": [
     {
-      "t": "<p>Beräkna \\(\\frac{1}{3}+\\frac{1}{4}\\).</p>",
+      "t": "<p>Beräkna \\(\\frac{1}{4}+\\frac{1}{5}\\).</p>",
       "kgInstruktion": "Svara exakt.",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den minsta gemensamma nämnaren för 3 och 4 är 12</p><p>Båda talen kan skrivas som tolftedelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{1}{3}=\\frac{1\\cdot4}{3\\cdot4}=\\frac{4}{12}\\]</div><div class=\"facit-matte\">\\[\\frac{1}{4}=\\frac{1\\cdot3}{4\\cdot3}=\\frac{3}{12}\\]</div></li><li><p class=\"facit-rubrik\">Addera täljarna: \\(\\frac{a}{n}+\\frac{b}{n}=\\frac{a+b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{4+3}{12}=\\frac{7}{12}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{7}{12}\\).</p></div>",
-      "ledtrad": "<p>Vilket är det minsta tal som både 3 och 4 går jämnt upp i? Räkna ut \\(\\frac{1}{3}+\\frac{1}{4}\\) med den nämnaren.</p>",
-      "rättSvar": "7/12",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den minsta gemensamma nämnaren för 4 och 5 är 20</p><p>Båda talen kan skrivas som tjugondelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{1}{4}=\\frac{1\\cdot5}{4\\cdot5}=\\frac{5}{20}\\]</div><div class=\"facit-matte\">\\[\\frac{1}{5}=\\frac{1\\cdot4}{5\\cdot4}=\\frac{4}{20}\\]</div></li><li><p class=\"facit-rubrik\">Addera täljarna: \\(\\frac{a}{n}+\\frac{b}{n}=\\frac{a+b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{5+4}{20}=\\frac{9}{20}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{9}{20}\\).</p></div>",
+      "ledtrad": "<p>Vilket är det minsta tal som både 4 och 5 går jämnt upp i? Räkna ut \\(\\frac{1}{4}+\\frac{1}{5}\\) med den nämnaren.</p>",
+      "rättSvar": "9/20",
       "svarFormat": "bråk",
       "svarstyp": "bråk",
       "traningsniva": 2,
@@ -186928,7 +186931,7 @@ window.BANKMA1 = [
     }
   ],
   "rättSvar": [
-    "7/12",
+    "9/20",
     "11/15",
     "11/12"
   ],
@@ -186949,10 +186952,10 @@ window.BANKMA1 = [
   ],
   "geogebra": false,
   "miniräknare": false,
-  "t": "<p>Beräkna.</p><div class=\"deluppgifter\"><p>a) \\(\\frac{1}{3}+\\frac{1}{4}\\)</p><p>b) \\(\\frac{2}{5}+\\frac{1}{3}\\)</p><p>c) \\(\\frac{3}{4}+\\frac{1}{6}\\)</p></div>",
+  "t": "<p>Beräkna.</p><div class=\"deluppgifter\"><p>a) \\(\\frac{1}{4}+\\frac{1}{5}\\)</p><p>b) \\(\\frac{2}{5}+\\frac{1}{3}\\)</p><p>c) \\(\\frac{3}{4}+\\frac{1}{6}\\)</p></div>",
   "kgInstruktion": "Svara exakt.",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den minsta gemensamma nämnaren för 3 och 4 är 12</p><p>Båda talen kan skrivas som tolftedelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{1}{3}=\\frac{1\\cdot4}{3\\cdot4}=\\frac{4}{12}\\]</div><div class=\"facit-matte\">\\[\\frac{1}{4}=\\frac{1\\cdot3}{4\\cdot3}=\\frac{3}{12}\\]</div></li><li><p class=\"facit-rubrik\">Addera täljarna: \\(\\frac{a}{n}+\\frac{b}{n}=\\frac{a+b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{4+3}{12}=\\frac{7}{12}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{7}{12}\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den minsta gemensamma nämnaren för 5 och 3 är 15</p><p>Båda talen kan skrivas som femtondelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{2}{5}=\\frac{2\\cdot3}{5\\cdot3}=\\frac{6}{15}\\]</div><div class=\"facit-matte\">\\[\\frac{1}{3}=\\frac{1\\cdot5}{3\\cdot5}=\\frac{5}{15}\\]</div></li><li><p class=\"facit-rubrik\">Addera täljarna: \\(\\frac{a}{n}+\\frac{b}{n}=\\frac{a+b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{6+5}{15}=\\frac{11}{15}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{11}{15}\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den minsta gemensamma nämnaren för 4 och 6 är 12</p><p>Båda talen kan skrivas som tolftedelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{3}{4}=\\frac{3\\cdot3}{4\\cdot3}=\\frac{9}{12}\\]</div><div class=\"facit-matte\">\\[\\frac{1}{6}=\\frac{1\\cdot2}{6\\cdot2}=\\frac{2}{12}\\]</div></li><li><p class=\"facit-rubrik\">Addera täljarna: \\(\\frac{a}{n}+\\frac{b}{n}=\\frac{a+b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{9+2}{12}=\\frac{11}{12}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{11}{12}\\).</p></div></div></div></div>",
-  "ledtrad": "<p><strong>a)</strong> Vilket är det minsta tal som både 3 och 4 går jämnt upp i? Räkna ut \\(\\frac{1}{3}+\\frac{1}{4}\\) med den nämnaren.</p><p><strong>b)</strong> Vilket är det minsta tal som både 5 och 3 går jämnt upp i? Räkna ut \\(\\frac{2}{5}+\\frac{1}{3}\\) med den nämnaren.</p><p><strong>c)</strong> Vilket är det minsta tal som både 4 och 6 går jämnt upp i? Räkna ut \\(\\frac{3}{4}+\\frac{1}{6}\\) med den nämnaren.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den minsta gemensamma nämnaren för 4 och 5 är 20</p><p>Båda talen kan skrivas som tjugondelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{1}{4}=\\frac{1\\cdot5}{4\\cdot5}=\\frac{5}{20}\\]</div><div class=\"facit-matte\">\\[\\frac{1}{5}=\\frac{1\\cdot4}{5\\cdot4}=\\frac{4}{20}\\]</div></li><li><p class=\"facit-rubrik\">Addera täljarna: \\(\\frac{a}{n}+\\frac{b}{n}=\\frac{a+b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{5+4}{20}=\\frac{9}{20}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{9}{20}\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den minsta gemensamma nämnaren för 5 och 3 är 15</p><p>Båda talen kan skrivas som femtondelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{2}{5}=\\frac{2\\cdot3}{5\\cdot3}=\\frac{6}{15}\\]</div><div class=\"facit-matte\">\\[\\frac{1}{3}=\\frac{1\\cdot5}{3\\cdot5}=\\frac{5}{15}\\]</div></li><li><p class=\"facit-rubrik\">Addera täljarna: \\(\\frac{a}{n}+\\frac{b}{n}=\\frac{a+b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{6+5}{15}=\\frac{11}{15}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{11}{15}\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den minsta gemensamma nämnaren för 4 och 6 är 12</p><p>Båda talen kan skrivas som tolftedelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{3}{4}=\\frac{3\\cdot3}{4\\cdot3}=\\frac{9}{12}\\]</div><div class=\"facit-matte\">\\[\\frac{1}{6}=\\frac{1\\cdot2}{6\\cdot2}=\\frac{2}{12}\\]</div></li><li><p class=\"facit-rubrik\">Addera täljarna: \\(\\frac{a}{n}+\\frac{b}{n}=\\frac{a+b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{9+2}{12}=\\frac{11}{12}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{11}{12}\\).</p></div></div></div></div>",
+  "ledtrad": "<p><strong>a)</strong> Vilket är det minsta tal som både 4 och 5 går jämnt upp i? Räkna ut \\(\\frac{1}{4}+\\frac{1}{5}\\) med den nämnaren.</p><p><strong>b)</strong> Vilket är det minsta tal som både 5 och 3 går jämnt upp i? Räkna ut \\(\\frac{2}{5}+\\frac{1}{3}\\) med den nämnaren.</p><p><strong>c)</strong> Vilket är det minsta tal som både 4 och 6 går jämnt upp i? Räkna ut \\(\\frac{3}{4}+\\frac{1}{6}\\) med den nämnaren.</p>",
   "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
@@ -187403,11 +187406,11 @@ window.BANKMA1 = [
   "spelDelning": "deluppgifter",
   "spelDelar": [
     {
-      "t": "<p>Beräkna \\(1-\\frac{2}{5}\\).</p>",
+      "t": "<p>Beräkna \\(1-\\frac{2}{7}\\).</p>",
       "kgInstruktion": "Svara exakt.",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv heltalet 1 som femtedelar</p><p>Båda talen kan skrivas som femtedelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[1=\\frac{1\\cdot5}{1\\cdot5}=\\frac{5}{5}\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera täljarna: \\(\\frac{a}{n}-\\frac{b}{n}=\\frac{a-b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{5-2}{5}=\\frac{3}{5}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{3}{5}\\).</p></div>",
-      "ledtrad": "<p>Hur många femtedelar är heltalet 1? Skriv om det och räkna sedan med täljarna.</p>",
-      "rättSvar": "3/5",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv heltalet 1 som sjundedelar</p><p>Båda talen kan skrivas som sjundedelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[1=\\frac{1\\cdot7}{1\\cdot7}=\\frac{7}{7}\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera täljarna: \\(\\frac{a}{n}-\\frac{b}{n}=\\frac{a-b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{7-2}{7}=\\frac{5}{7}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{5}{7}\\).</p></div>",
+      "ledtrad": "<p>Hur många sjundedelar är heltalet 1? Skriv om det och räkna sedan med täljarna.</p>",
+      "rättSvar": "5/7",
       "svarFormat": "bråk",
       "svarstyp": "bråk",
       "traningsniva": 2,
@@ -187458,7 +187461,7 @@ window.BANKMA1 = [
     }
   ],
   "rättSvar": [
-    "3/5",
+    "5/7",
     "5/4",
     "3/8"
   ],
@@ -187479,10 +187482,10 @@ window.BANKMA1 = [
   ],
   "geogebra": false,
   "miniräknare": false,
-  "t": "<p>Beräkna.</p><div class=\"deluppgifter\"><p>a) \\(1-\\frac{2}{5}\\)</p><p>b) \\(2-\\frac{3}{4}\\)</p><p>c) \\(1-\\frac{5}{8}\\)</p></div>",
+  "t": "<p>Beräkna.</p><div class=\"deluppgifter\"><p>a) \\(1-\\frac{2}{7}\\)</p><p>b) \\(2-\\frac{3}{4}\\)</p><p>c) \\(1-\\frac{5}{8}\\)</p></div>",
   "kgInstruktion": "Svara exakt.",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv heltalet 1 som femtedelar</p><p>Båda talen kan skrivas som femtedelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[1=\\frac{1\\cdot5}{1\\cdot5}=\\frac{5}{5}\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera täljarna: \\(\\frac{a}{n}-\\frac{b}{n}=\\frac{a-b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{5-2}{5}=\\frac{3}{5}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{3}{5}\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv heltalet 2 som fjärdedelar</p><p>Båda talen kan skrivas som fjärdedelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[2=\\frac{2\\cdot4}{1\\cdot4}=\\frac{8}{4}\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera täljarna: \\(\\frac{a}{n}-\\frac{b}{n}=\\frac{a-b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{8-3}{4}=\\frac{5}{4}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{5}{4}\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv heltalet 1 som åttondelar</p><p>Båda talen kan skrivas som åttondelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[1=\\frac{1\\cdot8}{1\\cdot8}=\\frac{8}{8}\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera täljarna: \\(\\frac{a}{n}-\\frac{b}{n}=\\frac{a-b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{8-5}{8}=\\frac{3}{8}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{3}{8}\\).</p></div></div></div></div>",
-  "ledtrad": "<p><strong>a)</strong> Hur många femtedelar är heltalet 1? Skriv om det och räkna sedan med täljarna.</p><p><strong>b)</strong> Hur många fjärdedelar är heltalet 2? Skriv om det och räkna sedan med täljarna.</p><p><strong>c)</strong> Hur många åttondelar är heltalet 1? Skriv om det och räkna sedan med täljarna.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv heltalet 1 som sjundedelar</p><p>Båda talen kan skrivas som sjundedelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[1=\\frac{1\\cdot7}{1\\cdot7}=\\frac{7}{7}\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera täljarna: \\(\\frac{a}{n}-\\frac{b}{n}=\\frac{a-b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{7-2}{7}=\\frac{5}{7}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{5}{7}\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv heltalet 2 som fjärdedelar</p><p>Båda talen kan skrivas som fjärdedelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[2=\\frac{2\\cdot4}{1\\cdot4}=\\frac{8}{4}\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera täljarna: \\(\\frac{a}{n}-\\frac{b}{n}=\\frac{a-b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{8-3}{4}=\\frac{5}{4}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{5}{4}\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv heltalet 1 som åttondelar</p><p>Båda talen kan skrivas som åttondelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[1=\\frac{1\\cdot8}{1\\cdot8}=\\frac{8}{8}\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera täljarna: \\(\\frac{a}{n}-\\frac{b}{n}=\\frac{a-b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{8-5}{8}=\\frac{3}{8}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{3}{8}\\).</p></div></div></div></div>",
+  "ledtrad": "<p><strong>a)</strong> Hur många sjundedelar är heltalet 1? Skriv om det och räkna sedan med täljarna.</p><p><strong>b)</strong> Hur många fjärdedelar är heltalet 2? Skriv om det och räkna sedan med täljarna.</p><p><strong>c)</strong> Hur många åttondelar är heltalet 1? Skriv om det och räkna sedan med täljarna.</p>",
   "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
@@ -207696,8 +207699,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>Lös ut den variabel som anges.</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) \\(v=\\dfrac{s}{t}\\), lös ut \\(s\\).</div><div>b) \\(P=2(a+b)\\), lös ut \\(b\\).</div></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera båda leden med \\(t\\)</p><div class=\"facit-matte\">\\[v\\cdot t=s\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(s=v\\cdot t\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela båda leden med 2</p><div class=\"facit-matte\">\\[\\frac{P}{2}=a+b\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera \\(a\\)</p><div class=\"facit-matte\">\\[b=\\frac{P}{2}-a\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=\\dfrac{P}{2}-a\\)</p></div></div></div></div>",
+    "t": "<p>Lös ut den variabel som anges.</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) \\(v=\\dfrac{s}{t}\\), lös ut \\(s\\).</div><div>b) \\(K=3(a+b)\\), lös ut \\(b\\).</div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera båda leden med \\(t\\)</p><div class=\"facit-matte\">\\[v\\cdot t=s\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(s=v\\cdot t\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela båda leden med 3</p><div class=\"facit-matte\">\\[\\frac{K}{3}=a+b\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera \\(a\\)</p><div class=\"facit-matte\">\\[b=\\frac{K}{3}-a\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=\\dfrac{K}{3}-a\\)</p></div></div></div></div>",
     "familj": "Lösa ut ur formler",
     "geogebra": false,
     "miniräknare": false,
@@ -207712,7 +207715,7 @@ window.BANKMA1 = [
     "svarsstruktur": "ordnad",
     "rättSvar": [
       "v*t",
-      "P/2-a"
+      "K/3-a"
     ],
     "tolerans": [
       null,
@@ -207735,9 +207738,9 @@ window.BANKMA1 = [
       },
       {
         "etikett": "b",
-        "t": "<p>Lös ut den variabel som anges.</p><p>\\(P=2(a+b)\\), lös ut \\(b\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela båda leden med 2</p><div class=\"facit-matte\">\\[\\frac{P}{2}=a+b\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera \\(a\\)</p><div class=\"facit-matte\">\\[b=\\frac{P}{2}-a\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=\\dfrac{P}{2}-a\\)</p></div>",
-        "ledtrad": "<p>Vad är \\(a+b\\) om dubbla det är \\(P\\)?</p>",
+        "t": "<p>Lös ut den variabel som anges.</p><p>\\(K=3(a+b)\\), lös ut \\(b\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela båda leden med 3</p><div class=\"facit-matte\">\\[\\frac{K}{3}=a+b\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera \\(a\\)</p><div class=\"facit-matte\">\\[b=\\frac{K}{3}-a\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=\\dfrac{K}{3}-a\\)</p></div>",
+        "ledtrad": "<p>Vad är \\(a+b\\) om tre gånger det är \\(K\\)?</p>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 3

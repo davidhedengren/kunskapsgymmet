@@ -32,7 +32,7 @@ test('6.105: lufttrycket förklaras i frågan och facit följer mallen', () => {
   assert.doesNotMatch(q.t, /998|densitet/);
   assert.match(q.s, /facit-steglista/);
   assert.match(q.s, /facit-rubrik">Vätsketryck: \\\(\\Delta p=\\rho gh\\\)/);
-  assert.match(q.s, /Lufttrycket tar ut sig/);
+  assert.match(q.s, /Lufttrycket verkar både vid ytan och på djupet/);
   assert.ok(Math.abs(q.rättSvar - 700000 / (998 * 9.82)) < 1e-9);
 });
 

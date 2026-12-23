@@ -26751,7 +26751,7 @@ window.BANKMATO2 = [
     "miniräknare": true,
     "geogebra": true,
     "t": "<p>Höjden \\(h\\) meter för en gondol i ett pariserhjul modelleras av</p><p>\\[h(t)=18-14\\cos\\left(\\frac{\\pi}{20}t\\right),\\qquad 0\\le t\\le40,\\]</p><p>där \\(t\\) mäts i sekunder.</p><p>Bestäm de tider under det första varvet då gondolen är 25 m över marken.</p>",
-    "kgInstruktion": "Avrunda till en decimals noggrannhet.",
+    "kgInstruktion": "Avrunda till en decimal.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(h(t)=25\\) och lös ut cosinus</p><div class=\"facit-matte\">\\[18-14\\cos\\left(\\frac{\\pi t}{20}\\right)=25\\]</div><div class=\"facit-matte\">\\[\\cos\\left(\\frac{\\pi t}{20}\\right)=-\\frac12\\]</div></li><li><p class=\"facit-rubrik\">Cosinus är \\(-\\frac12\\) vid \\(\\frac{2\\pi}{3}\\) och \\(\\frac{4\\pi}{3}\\)</p><div class=\"facit-matte\">\\[\\frac{\\pi t}{20}=\\frac{2\\pi}{3}\\quad\\Leftrightarrow\\quad t=\\frac{40}{3}\\approx13{,}3\\]</div><div class=\"facit-matte\">\\[\\frac{\\pi t}{20}=\\frac{4\\pi}{3}\\quad\\Leftrightarrow\\quad t=\\frac{80}{3}\\approx26{,}7\\]</div><p>Båda tiderna ligger i första varvet, \\(0\\le t\\le40\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(t=\\frac{40}{3}\\approx13{,}3\\) s och \\(t=\\frac{80}{3}\\approx26{,}7\\) s.</p></div>",
     "familj": "Tolka och bestämma trigonometriska modeller",
     "formaga": [
@@ -32469,7 +32469,7 @@ window.BANKMATO2 = [
     "miniräknare": true,
     "geogebra": false,
     "t": "<p>Bestäm \\(f'(1)\\) då \\(f(x)=x^2 e^x\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktregeln: \\(D(f\\cdot g)=f'g+fg'\\)</p><div class=\"facit-matte\">\\[f'(x)=2xe^x+x^2e^x\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=1\\)</p><div class=\"facit-matte\">\\[f'(1)=2e+e=3e\\approx8{,}15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3e\\approx8{,}15\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktregeln: \\(D(f\\cdot g)=f'g+fg'\\)</p><div class=\"facit-matte\">\\[f'(x)=2xe^x+x^2e^x\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=1\\)</p><div class=\"facit-matte\">\\[f'(1)=2e+e=3e\\approx8{,}15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(1)=3e\\approx8{,}15\\)</p></div>",
     "familj": "Derivering med produktregeln",
     "formaga": [
       "procedur"
@@ -36672,7 +36672,7 @@ window.BANKMATO2 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>För funktionerna \\(f\\) och \\(g\\) gäller att \\(f(x)=x^2\\) och \\(g(x)=x+3\\). Beräkna \\(f(g(1))\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna den inre funktionen \\(g(1)\\) först</p><div class=\"facit-matte\">\\[g(1)=1+3=4\\]</div></li><li><p class=\"facit-rubrik\">Sätt in resultatet i \\(f\\)</p><div class=\"facit-matte\">\\[f(g(1))=f(4)=4^2=16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 16</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna den inre funktionen \\(g(1)\\) först</p><div class=\"facit-matte\">\\[g(1)=1+3=4\\]</div></li><li><p class=\"facit-rubrik\">Sätt in resultatet i \\(f\\)</p><div class=\"facit-matte\">\\[f(g(1))=f(4)=4^2=16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(g(1))=16\\)</p></div>",
     "familj": "Beräkna sammansatta funktioner",
     "geogebra": false,
     "miniräknare": false,
@@ -36703,7 +36703,7 @@ window.BANKMATO2 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>För funktionerna \\(f\\) och \\(g\\) gäller att \\(f(x)=x^2\\) och \\(g(x)=x+3\\). Beräkna \\(g(f(2))\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna den inre funktionen \\(f(2)\\) först</p><div class=\"facit-matte\">\\[f(2)=2^2=4\\]</div></li><li><p class=\"facit-rubrik\">Sätt in resultatet i \\(g\\)</p><div class=\"facit-matte\">\\[g(f(2))=g(4)=4+3=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna den inre funktionen \\(f(2)\\) först</p><div class=\"facit-matte\">\\[f(2)=2^2=4\\]</div></li><li><p class=\"facit-rubrik\">Sätt in resultatet i \\(g\\)</p><div class=\"facit-matte\">\\[g(f(2))=g(4)=4+3=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(g(f(2))=7\\)</p></div>",
     "familj": "Beräkna sammansatta funktioner",
     "geogebra": false,
     "miniräknare": false,
@@ -41044,7 +41044,7 @@ window.BANKMATO2 = [
     "geogebra": false,
     "t": "<p>Bestäm \\(f'(0)\\) då \\(f(x)=e^{3x+1}\\).</p>",
     "kgInstruktion": "Svara exakt.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: \\(D\\,f(g(x))=f'(g(x))\\cdot g'(x)\\)</p><div class=\"facit-matte\">\\[f'(x)=e^{3x+1}\\cdot3=3e^{3x+1}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=0\\)</p><div class=\"facit-matte\">\\[f'(0)=3e^{1}=3e\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3e\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: \\(D\\,f(g(x))=f'(g(x))\\cdot g'(x)\\)</p><div class=\"facit-matte\">\\[f'(x)=e^{3x+1}\\cdot3=3e^{3x+1}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=0\\)</p><div class=\"facit-matte\">\\[f'(0)=3e^{1}=3e\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(0)=3e\\)</p></div>",
     "familj": "Kedjeregeln för trigonometriska och exponentiella funktioner",
     "formaga": [
       "procedur",
@@ -43985,7 +43985,7 @@ window.BANKMATO2 = [
       "m",
       "m"
     ],
-    "kgInstruktion": "Bredden är över- och underkantens längd. Ange bredden och höjden i varsitt fält."
+    "kgInstruktion": "Bredden är över- och underkantens längd. Ange bredden och höjden i var sitt fält."
   },
   {
     "id": "2.248",
@@ -44348,7 +44348,7 @@ window.BANKMATO2 = [
     "miniräknare": false,
     "geogebra": false,
     "t": "<p>Tangenten till \\(y=e^x\\) i \\(x=0\\) har ekvationen \\(y=x+1\\). Bestäm tangentens \\(x\\)-skärning.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tangenten skär \\(x\\)-axeln där \\(y=0\\)</p><div class=\"facit-matte\">\\[0=x+1\\quad\\Rightarrow\\quad x=-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-1\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tangenten skär \\(x\\)-axeln där \\(y=0\\)</p><div class=\"facit-matte\">\\[0=x+1\\quad\\Rightarrow\\quad x=-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tangenten skär \\(x\\)-axeln i \\(x=-1\\).</p></div>",
     "familj": "Tangentproblem i tillämpningar",
     "formaga": [
       "procedur"
@@ -44411,7 +44411,7 @@ window.BANKMATO2 = [
     "miniräknare": true,
     "geogebra": false,
     "t": "<p>En kurva ges av \\(y=\\ln x\\). Bestäm tangentens lutning vid \\(x=e\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(\\ln x\\) är \\(\\frac1x\\)</p><div class=\"facit-matte\">\\[y'=\\frac1x\\]</div></li><li><p class=\"facit-rubrik\">Tangentens lutning vid \\(x=e\\) är \\(y'(e)\\)</p><div class=\"facit-matte\">\\[y'(e)=\\frac1e\\approx0{,}368\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac1e\\approx0{,}368\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(\\ln x\\) är \\(\\frac1x\\)</p><div class=\"facit-matte\">\\[y'=\\frac1x\\]</div></li><li><p class=\"facit-rubrik\">Tangentens lutning vid \\(x=e\\) är \\(y'(e)\\)</p><div class=\"facit-matte\">\\[y'(e)=\\frac1e\\approx0{,}368\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lutningen är \\(\\frac1e\\approx0{,}368\\).</p></div>",
     "familj": "Tangentproblem i tillämpningar",
     "formaga": [
       "procedur"
@@ -62446,7 +62446,7 @@ window.BANKMATO2 = [
     "miniräknare": true,
     "geogebra": false,
     "t": "<p>Täthetsfunktionen är \\(f(x)=2x\\) för \\(0\\le x\\le1\\). Bestäm \\(P(X&lt;0{,}6)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sannolikheten är arean under täthetsfunktionen: \\(P(a\\le X\\le b)=\\int_a^bf(x)\\,dx\\)</p><div class=\"facit-matte\">\\[P(X&lt;0{,}6)=\\int_0^{0{,}6}2x\\,dx\\]</div></li><li><p class=\"facit-rubrik\">Bestäm en primitiv funktion och sätt in gränserna</p><div class=\"facit-matte\">\\[\\Big[x^2\\Big]_0^{0{,}6}=0{,}36\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,36</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sannolikheten är arean under täthetsfunktionen: \\(P(a\\le X\\le b)=\\int_a^bf(x)\\,dx\\)</p><div class=\"facit-matte\">\\[P(X&lt;0{,}6)=\\int_0^{0{,}6}2x\\,dx\\]</div></li><li><p class=\"facit-rubrik\">Bestäm en primitiv funktion och sätt in gränserna</p><div class=\"facit-matte\">\\[\\Big[x^2\\Big]_0^{0{,}6}=0{,}36\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(P(X\\lt 0{,}6)=0{,}36\\)</p></div>",
     "familj": "Sannolikhet och kvantiler från täthetsfunktion",
     "formaga": [
       "procedur",
@@ -62704,7 +62704,7 @@ window.BANKMATO2 = [
     "miniräknare": true,
     "geogebra": false,
     "t": "<p>En slumpvariabel \\(X\\) är likformigt fördelad på intervallet \\(2\\le X\\le8\\). Bestäm \\(P(3\\le X\\le5)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Likformig fördelning: tätheten är konstant</p><div class=\"facit-matte\">\\[f(x)=\\frac{1}{8-2}=\\frac16\\]</div></li><li><p class=\"facit-rubrik\">Sannolikheten är arean under täthetsfunktionen: \\(P(a\\le X\\le b)=\\int_a^bf(x)\\,dx\\)</p><div class=\"facit-matte\">\\[P(3\\le X\\le5)=\\frac{5-3}{6}=\\frac13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac13\\approx0{,}33\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Likformig fördelning: tätheten är konstant</p><div class=\"facit-matte\">\\[f(x)=\\frac{1}{8-2}=\\frac16\\]</div></li><li><p class=\"facit-rubrik\">Sannolikheten är arean under täthetsfunktionen: \\(P(a\\le X\\le b)=\\int_a^bf(x)\\,dx\\)</p><div class=\"facit-matte\">\\[P(3\\le X\\le5)=\\frac{5-3}{6}=\\frac13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(P(3\\le X\\le5)=\\frac13\\approx0{,}33\\)</p></div>",
     "familj": "Sannolikhet och kvantiler från täthetsfunktion",
     "formaga": [
       "procedur",
@@ -62906,7 +62906,7 @@ window.BANKMATO2 = [
     "miniräknare": true,
     "geogebra": false,
     "t": "<p>Arean under en täthetsfunktion är 0,72 till vänster om \\(x=4\\). Bestäm \\(P(X\\gt4)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hela arean är 1, så resten ligger till höger om 4</p><div class=\"facit-matte\">\\[P(X>4)=1-0{,}72=0{,}28\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,28</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hela arean är 1, så resten ligger till höger om 4</p><div class=\"facit-matte\">\\[P(X>4)=1-0{,}72=0{,}28\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(P(X\\gt4)=0{,}28\\)</p></div>",
     "familj": "Sannolikhet och kvantiler från täthetsfunktion",
     "formaga": [
       "procedur",
@@ -62999,7 +62999,7 @@ window.BANKMATO2 = [
     "miniräknare": true,
     "geogebra": false,
     "t": "<p>En täthetsfunktion är symmetrisk kring 0. Bestäm \\(P(X\\lt0)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Symmetrin delar arean i två lika stora delar</p><div class=\"facit-matte\">\\[P(X<0)=\\frac12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,5</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Symmetrin delar arean i två lika stora delar</p><div class=\"facit-matte\">\\[P(X<0)=\\frac12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(P(X\\lt0)=0{,}5\\)</p></div>",
     "familj": "Sannolikhet och kvantiler från täthetsfunktion",
     "formaga": [
       "procedur",
@@ -63831,7 +63831,7 @@ window.BANKMATO2 = [
     "miniräknare": true,
     "geogebra": false,
     "t": "<p>En slumpvariabel \\(X\\) har täthetsfunktionen \\(f(x)=\\dfrac{x}{2}\\) för \\(0\\le x\\le2\\). Bestäm \\(P(X\\gt1)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sannolikheten är arean under täthetsfunktionen: \\(P(a\\le X\\le b)=\\int_a^bf(x)\\,dx\\)</p><div class=\"facit-matte\">\\[P(X>1)=\\int_1^2\\frac x2\\,dx\\]</div></li><li><p class=\"facit-rubrik\">Bestäm en primitiv funktion och sätt in gränserna</p><div class=\"facit-matte\">\\[\\Big[\\frac{x^2}{4}\\Big]_1^2=1-\\frac14=\\frac34\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,75</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sannolikheten är arean under täthetsfunktionen: \\(P(a\\le X\\le b)=\\int_a^bf(x)\\,dx\\)</p><div class=\"facit-matte\">\\[P(X>1)=\\int_1^2\\frac x2\\,dx\\]</div></li><li><p class=\"facit-rubrik\">Bestäm en primitiv funktion och sätt in gränserna</p><div class=\"facit-matte\">\\[\\Big[\\frac{x^2}{4}\\Big]_1^2=1-\\frac14=\\frac34\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(P(X\\gt1)=0{,}75\\)</p></div>",
     "familj": "Sannolikhet och kvantiler från täthetsfunktion",
     "formaga": [
       "procedur",
@@ -64933,7 +64933,7 @@ window.BANKMATO2 = [
     "miniräknare": true,
     "geogebra": false,
     "t": "<p>En täthetsfunktion är symmetrisk kring 3 och \\(P(X&lt;1)=0{,}10\\). Bestäm \\(P(X>5)\\) och motivera.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Symmetrin kring 3 speglar \\(x<1\\) på \\(x>5\\)</p><p>1 och 5 ligger lika långt från 3, så arean till vänster om 1 är lika stor som arean till höger om 5.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,10</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Symmetrin kring 3 speglar \\(x<1\\) på \\(x>5\\)</p><p>1 och 5 ligger lika långt från 3, så arean till vänster om 1 är lika stor som arean till höger om 5.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(P(X\\gt 5)=0{,}10\\)</p></div>",
     "familj": "Sannolikhet och kvantiler från täthetsfunktion",
     "formaga": [
       "procedur",
@@ -65120,7 +65120,7 @@ window.BANKMATO2 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En slumpvariabel \\(X\\) har täthetsfunktionen \\(f(x)=0{,}1\\) för \\(0\\le x\\le10\\). Bestäm \\(P(X\\le3)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sannolikheten är arean under täthetsfunktionen: \\(P(a\\le X\\le b)=\\int_a^bf(x)\\,dx\\)</p><div class=\"facit-matte\">\\[P(X\\le3)=\\int_0^{3}0{,}1\\,dx=0{,}1\\cdot3=0{,}3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,3</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sannolikheten är arean under täthetsfunktionen: \\(P(a\\le X\\le b)=\\int_a^bf(x)\\,dx\\)</p><div class=\"facit-matte\">\\[P(X\\le3)=\\int_0^{3}0{,}1\\,dx=0{,}1\\cdot3=0{,}3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(P(X\\le3)=0{,}3\\)</p></div>",
     "familj": "Sannolikhet och kvantiler från täthetsfunktion",
     "geogebra": false,
     "miniräknare": false,
@@ -65152,7 +65152,7 @@ window.BANKMATO2 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En slumpvariabel \\(X\\) har täthetsfunktionen \\(f(x)=0{,}1\\) för \\(0\\le x\\le10\\). Bestäm \\(P(2\\le X\\le6)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sannolikheten är arean under täthetsfunktionen: \\(P(a\\le X\\le b)=\\int_a^bf(x)\\,dx\\)</p><div class=\"facit-matte\">\\[P(2\\le X\\le6)=\\int_2^{6}0{,}1\\,dx=0{,}1\\cdot4=0{,}4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,4</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sannolikheten är arean under täthetsfunktionen: \\(P(a\\le X\\le b)=\\int_a^bf(x)\\,dx\\)</p><div class=\"facit-matte\">\\[P(2\\le X\\le6)=\\int_2^{6}0{,}1\\,dx=0{,}1\\cdot4=0{,}4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(P(2\\le X\\le6)=0{,}4\\)</p></div>",
     "familj": "Sannolikhet och kvantiler från täthetsfunktion",
     "geogebra": false,
     "miniräknare": false,
@@ -65216,7 +65216,7 @@ window.BANKMATO2 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En slumpvariabel har täthetsfunktionen \\(f(x)=2x\\) för \\(0\\le x\\le1\\). Bestäm \\(P(X\\le0{,}5)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sannolikheten är arean under täthetsfunktionen: \\(P(a\\le X\\le b)=\\int_a^bf(x)\\,dx\\)</p><div class=\"facit-matte\">\\[P(X\\le0{,}5)=\\int_0^{0{,}5}2x\\,dx\\]</div></li><li><p class=\"facit-rubrik\">Bestäm en primitiv funktion och sätt in gränserna</p><div class=\"facit-matte\">\\[\\Big[x^2\\Big]_0^{0{,}5}=0{,}25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,25</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sannolikheten är arean under täthetsfunktionen: \\(P(a\\le X\\le b)=\\int_a^bf(x)\\,dx\\)</p><div class=\"facit-matte\">\\[P(X\\le0{,}5)=\\int_0^{0{,}5}2x\\,dx\\]</div></li><li><p class=\"facit-rubrik\">Bestäm en primitiv funktion och sätt in gränserna</p><div class=\"facit-matte\">\\[\\Big[x^2\\Big]_0^{0{,}5}=0{,}25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(P(X\\le0{,}5)=0{,}25\\)</p></div>",
     "familj": "Sannolikhet och kvantiler från täthetsfunktion",
     "geogebra": false,
     "miniräknare": false,
@@ -79318,7 +79318,7 @@ window.BANKMATO2 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Multiplikation med \\(i\\) roterar en punkt \\(90^\\circ\\) moturs kring origo. Beräkna \\(i(2+i)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikation med \\(i\\): \\(i(a+bi)=ai+bi^2=-b+ai\\)</p><div class=\"facit-matte\">\\[i(2+i)=2i+i^2=-1+2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-1+2i\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikation med \\(i\\): \\(i(a+bi)=ai+bi^2=-b+ai\\)</p><div class=\"facit-matte\">\\[i(2+i)=2i+i^2=-1+2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(i(2+i)=-1+2i\\)</p></div>",
     "familj": "Avbildningar, rotation och skalning med komplexa tal",
     "geogebra": false,
     "miniräknare": false,

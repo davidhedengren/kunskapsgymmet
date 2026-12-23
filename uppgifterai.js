@@ -53163,6 +53163,1672 @@ window.BANKAI = [
     ]
   },
   {
+    "id": "2.206",
+    "kap": 2,
+    "omr": "viktade_vagar",
+    "niva": "C",
+    "poang": "2/1/0",
+    "familj": "Billigaste väg i grafer",
+    "formaga": [
+      "procedur"
+    ],
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      63,
+      [
+        "S, B, D, M",
+        55
+      ],
+      [
+        "S, A, C, M",
+        63
+      ]
+    ],
+    "tolerans": [
+      0,
+      [
+        null,
+        0
+      ],
+      [
+        null,
+        0
+      ]
+    ],
+    "t": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 472 266\" role=\"img\" aria-label=\"Vandringsleder med S, A, B, C, D och målet M. Kanter: S–A 25, S–B 15, A–C 20, B–D 30, A–B 12, C–M 18, D–M 10, C–D 14.\" style=\"width:100%;max-width:472px;height:auto\"><title>Vandringsleder med S, A, B, C, D och målet M. Kanter: S–A 25, S–B 15, A–C 20, B–D 30, A–B 12, C–M 18, D–M 10, C–D 14.</title><line x1=\"40\" y1=\"118\" x2=\"170\" y2=\"28\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"40\" y1=\"118\" x2=\"170\" y2=\"208\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"170\" y1=\"28\" x2=\"310\" y2=\"38\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"170\" y1=\"208\" x2=\"310\" y2=\"198\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"170\" y1=\"28\" x2=\"170\" y2=\"208\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"310\" y1=\"38\" x2=\"440\" y2=\"118\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"310\" y1=\"198\" x2=\"440\" y2=\"118\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"310\" y1=\"38\" x2=\"310\" y2=\"198\" stroke=\"#64748b\" stroke-width=\"2.5\"/><rect x=\"87\" y=\"60\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"105\" y=\"78\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">25</text><rect x=\"87\" y=\"150\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"105\" y=\"168\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">15</text><rect x=\"222\" y=\"20\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"240\" y=\"38\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">20</text><rect x=\"222\" y=\"190\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"240\" y=\"208\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">30</text><rect x=\"152\" y=\"105\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"170\" y=\"123\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">12</text><rect x=\"357\" y=\"65\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"375\" y=\"83\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">18</text><rect x=\"357\" y=\"145\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"375\" y=\"163\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">10</text><rect x=\"292\" y=\"105\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"310\" y=\"123\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">14</text><circle cx=\"40\" cy=\"118\" r=\"20\" fill=\"#22a05a\" stroke=\"#14532d\" stroke-width=\"2\"/><text x=\"40\" y=\"124\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">S</text><circle cx=\"170\" cy=\"28\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"170\" y=\"34\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">A</text><circle cx=\"170\" cy=\"208\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"170\" y=\"214\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">B</text><circle cx=\"310\" cy=\"38\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"310\" y=\"44\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">C</text><circle cx=\"310\" cy=\"198\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"310\" y=\"204\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">D</text><circle cx=\"440\" cy=\"118\" r=\"20\" fill=\"#d94343\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><text x=\"440\" y=\"124\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">M</text><rect x=\"20\" y=\"242\" width=\"14\" height=\"14\" fill=\"#22a05a\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"41\" y=\"254\" font-size=\"14\" fill=\"#111827\">Start</text><rect x=\"110\" y=\"242\" width=\"14\" height=\"14\" fill=\"#d94343\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"131\" y=\"254\" font-size=\"14\" fill=\"#111827\">Mål</text></svg><p>Kartan visar vandringsleder mellan rastplatser. Talen är gångtiden i minuter för varje led. Familjen Ek går från S till M.</p><p>a) Hur lång tid tar vägen S → A → C → M?</p><p>b) Vilken väg tar kortast tid, och hur lång tid tar den?</p><p>c) Leden mellan D och M är avstängd. Vilken väg tar nu kortast tid, och hur lång tid tar den?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägg ihop ledernas tider</p><p>25 + 20 + 18 = 63 minuter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 63 min.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför vägarna</p><p>S → A → C → M tar 63 min, S → B → D → M tar 15 + 30 + 10 = 55 min och S → B → A → C → M tar 15 + 12 + 20 + 18 = 65 min.</p></li><li><p class=\"facit-rubrik\">Den snabbaste</p><p>Vägar som går mellan A och B eller mellan C och D blir längre än 55 min. S → B → D → M är snabbast.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> S → B → D → M, 55 min.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vägar utan D–M</p><p>Till M kommer man nu bara via C.</p></li><li><p class=\"facit-rubrik\">Snabbast till C</p><p>S → A → C tar 45 min, S → B → A → C tar 47 min och S → B → D → C tar 59 min.</p></li><li><p class=\"facit-rubrik\">Hela vägen</p><p>S → A → C → M tar 45 + 18 = 63 min.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> S → A → C → M, 63 min.</p></div></div></div></div>",
+    "ledtrad": "<p>Lägg ihop tiderna längs varje väg och jämför.</p>",
+    "spelIntro": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 472 266\" role=\"img\" aria-label=\"Vandringsleder med S, A, B, C, D och målet M. Kanter: S–A 25, S–B 15, A–C 20, B–D 30, A–B 12, C–M 18, D–M 10, C–D 14.\" style=\"width:100%;max-width:472px;height:auto\"><title>Vandringsleder med S, A, B, C, D och målet M. Kanter: S–A 25, S–B 15, A–C 20, B–D 30, A–B 12, C–M 18, D–M 10, C–D 14.</title><line x1=\"40\" y1=\"118\" x2=\"170\" y2=\"28\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"40\" y1=\"118\" x2=\"170\" y2=\"208\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"170\" y1=\"28\" x2=\"310\" y2=\"38\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"170\" y1=\"208\" x2=\"310\" y2=\"198\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"170\" y1=\"28\" x2=\"170\" y2=\"208\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"310\" y1=\"38\" x2=\"440\" y2=\"118\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"310\" y1=\"198\" x2=\"440\" y2=\"118\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"310\" y1=\"38\" x2=\"310\" y2=\"198\" stroke=\"#64748b\" stroke-width=\"2.5\"/><rect x=\"87\" y=\"60\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"105\" y=\"78\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">25</text><rect x=\"87\" y=\"150\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"105\" y=\"168\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">15</text><rect x=\"222\" y=\"20\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"240\" y=\"38\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">20</text><rect x=\"222\" y=\"190\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"240\" y=\"208\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">30</text><rect x=\"152\" y=\"105\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"170\" y=\"123\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">12</text><rect x=\"357\" y=\"65\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"375\" y=\"83\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">18</text><rect x=\"357\" y=\"145\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"375\" y=\"163\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">10</text><rect x=\"292\" y=\"105\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"310\" y=\"123\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">14</text><circle cx=\"40\" cy=\"118\" r=\"20\" fill=\"#22a05a\" stroke=\"#14532d\" stroke-width=\"2\"/><text x=\"40\" y=\"124\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">S</text><circle cx=\"170\" cy=\"28\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"170\" y=\"34\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">A</text><circle cx=\"170\" cy=\"208\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"170\" y=\"214\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">B</text><circle cx=\"310\" cy=\"38\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"310\" y=\"44\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">C</text><circle cx=\"310\" cy=\"198\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"310\" y=\"204\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">D</text><circle cx=\"440\" cy=\"118\" r=\"20\" fill=\"#d94343\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><text x=\"440\" y=\"124\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">M</text><rect x=\"20\" y=\"242\" width=\"14\" height=\"14\" fill=\"#22a05a\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"41\" y=\"254\" font-size=\"14\" fill=\"#111827\">Start</text><rect x=\"110\" y=\"242\" width=\"14\" height=\"14\" fill=\"#d94343\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"131\" y=\"254\" font-size=\"14\" fill=\"#111827\">Mål</text></svg><p>Kartan visar vandringsleder mellan rastplatser. Talen är gångtiden i minuter för varje led. Familjen Ek går från S till M.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Hur lång tid tar vägen S → A → C → M?</p>",
+        "ledtrad": "<p>Leta upp de tre lederna på kartan och lägg ihop deras tider.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "numeriskt",
+        "rättSvar": 63,
+        "tolerans": 0,
+        "svarFormat": "numeriskt",
+        "svarEnhet": "min",
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägg ihop ledernas tider</p><p>25 + 20 + 18 = 63 minuter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 63 min.</p></div>"
+      },
+      {
+        "fraga": "<p>Vilken väg tar kortast tid, och hur lång tid tar den?</p>",
+        "ledtrad": "<p>Räkna tiden för vägen över kartans övre del och för vägen över den nedre. Lönar det sig att byta sida på vägen?</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "flera_delar",
+        "rättSvar": [
+          "S, B, D, M",
+          55
+        ],
+        "tolerans": [
+          null,
+          0
+        ],
+        "svarFormat": [
+          "namnordning",
+          "numeriskt"
+        ],
+        "svarEnhet": [
+          null,
+          "min"
+        ],
+        "svarEtiketter": [
+          "Vägen",
+          "Tid (min)"
+        ],
+        "svarsstruktur": "ordnad",
+        "kgInstruktion": "Skriv vägen med bokstäverna i ordning, åtskilda med kommatecken, från start till mål.",
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför vägarna</p><p>S → A → C → M tar 63 min, S → B → D → M tar 15 + 30 + 10 = 55 min och S → B → A → C → M tar 15 + 12 + 20 + 18 = 65 min.</p></li><li><p class=\"facit-rubrik\">Den snabbaste</p><p>Vägar som går mellan A och B eller mellan C och D blir längre än 55 min. S → B → D → M är snabbast.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> S → B → D → M, 55 min.</p></div>"
+      },
+      {
+        "fraga": "<p>Leden mellan D och M är avstängd. Vilken väg tar nu kortast tid, och hur lång tid tar den?</p>",
+        "ledtrad": "<p>Utan leden D–M måste man gå in i M från C. Vilken väg till C är snabbast?</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 3,
+        "arbetsinsats": 1,
+        "niva": "C",
+        "poang": "0/1/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "flera_delar",
+        "rättSvar": [
+          "S, A, C, M",
+          63
+        ],
+        "tolerans": [
+          null,
+          0
+        ],
+        "svarFormat": [
+          "namnordning",
+          "numeriskt"
+        ],
+        "svarEnhet": [
+          null,
+          "min"
+        ],
+        "svarEtiketter": [
+          "Vägen",
+          "Tid (min)"
+        ],
+        "svarsstruktur": "ordnad",
+        "kgInstruktion": "Skriv vägen med bokstäverna i ordning, åtskilda med kommatecken, från start till mål.",
+        "etikett": "c",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vägar utan D–M</p><p>Till M kommer man nu bara via C.</p></li><li><p class=\"facit-rubrik\">Snabbast till C</p><p>S → A → C tar 45 min, S → B → A → C tar 47 min och S → B → D → C tar 59 min.</p></li><li><p class=\"facit-rubrik\">Hela vägen</p><p>S → A → C → M tar 45 + 18 = 63 min.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> S → A → C → M, 63 min.</p></div>"
+      }
+    ],
+    "svarFormat": [
+      "numeriskt",
+      [
+        "namnordning",
+        "numeriskt"
+      ],
+      [
+        "namnordning",
+        "numeriskt"
+      ]
+    ],
+    "svarEnhet": [
+      "min",
+      [
+        null,
+        "min"
+      ],
+      [
+        null,
+        "min"
+      ]
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "2.207",
+    "kap": 2,
+    "omr": "viktade_vagar",
+    "niva": "E",
+    "poang": "3/0/0",
+    "familj": "Billigaste väg i grafer",
+    "formaga": [
+      "procedur"
+    ],
+    "traningsniva": 1,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "Väg 2",
+      12,
+      3
+    ],
+    "tolerans": [
+      null,
+      0,
+      0
+    ],
+    "t": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 472 276\" role=\"img\" aria-label=\"Vägar för en elbil med S, A, B, C och målet M. Kanter: S–A 6, A–M 9, S–B 4, B–C 3, C–M 5, S–C 9.\" style=\"width:100%;max-width:472px;height:auto\"><title>Vägar för en elbil med S, A, B, C och målet M. Kanter: S–A 6, A–M 9, S–B 4, B–C 3, C–M 5, S–C 9.</title><line x1=\"40\" y1=\"128\" x2=\"220\" y2=\"28\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"220\" y1=\"28\" x2=\"440\" y2=\"108\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"40\" y1=\"128\" x2=\"150\" y2=\"218\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"150\" y1=\"218\" x2=\"300\" y2=\"168\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"300\" y1=\"168\" x2=\"440\" y2=\"108\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"40\" y1=\"128\" x2=\"300\" y2=\"168\" stroke=\"#64748b\" stroke-width=\"2.5\"/><rect x=\"116.5\" y=\"65\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"130\" y=\"83\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">6</text><rect x=\"316.5\" y=\"55\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"330\" y=\"73\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">9</text><rect x=\"81.5\" y=\"160\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"95\" y=\"178\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">4</text><rect x=\"211.5\" y=\"180\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"225\" y=\"198\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">3</text><rect x=\"356.5\" y=\"125\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"370\" y=\"143\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">5</text><rect x=\"156.5\" y=\"135\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"170\" y=\"153\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">9</text><circle cx=\"40\" cy=\"128\" r=\"20\" fill=\"#22a05a\" stroke=\"#14532d\" stroke-width=\"2\"/><text x=\"40\" y=\"134\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">S</text><circle cx=\"220\" cy=\"28\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"220\" y=\"34\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">A</text><circle cx=\"150\" cy=\"218\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"150\" y=\"224\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">B</text><circle cx=\"300\" cy=\"168\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"300\" y=\"174\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">C</text><circle cx=\"440\" cy=\"108\" r=\"20\" fill=\"#d94343\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><text x=\"440\" y=\"114\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">M</text><rect x=\"20\" y=\"252\" width=\"14\" height=\"14\" fill=\"#22a05a\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"41\" y=\"264\" font-size=\"14\" fill=\"#111827\">Start</text><rect x=\"110\" y=\"252\" width=\"14\" height=\"14\" fill=\"#d94343\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"131\" y=\"264\" font-size=\"14\" fill=\"#111827\">Mål</text></svg><p>Talen vid vägarna är hur många kWh en elbil förbrukar på varje sträcka. Tabellen visar tre vägar från S till M.</p><table class=\"data\"><thead><tr><th style=\"text-align:left\">Väg</th><th style=\"text-align:left\">Platser</th></tr></thead><tbody><tr><td style=\"text-align:left\">Väg 1</td><td style=\"text-align:left\">S → A → M</td></tr><tr><td style=\"text-align:left\">Väg 2</td><td style=\"text-align:left\">S → B → C → M</td></tr><tr><td style=\"text-align:left\">Väg 3</td><td style=\"text-align:left\">S → C → M</td></tr></tbody></table><p>a) Vilken av de tre vägarna förbrukar minst energi?</p><p>b) Hur många kWh förbrukar bilen på den väg som förbrukar minst?</p><p>c) Hur många kWh mindre förbrukar väg 2 än väg 1?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förbrukningen för varje väg</p><p>Väg 1: 6 + 9 = 15 kWh. Väg 2: 4 + 3 + 5 = 12 kWh. Väg 3: 9 + 5 = 14 kWh.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Väg 2.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Väg 2</p><p>4 + 3 + 5 = 12 kWh.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 kWh.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skillnaden</p><p>15 − 12 = 3 kWh.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 kWh.</p></div></div></div></div>",
+    "ledtrad": "<p>Summan längs en väg är vägens kostnad.</p>",
+    "spelIntro": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 472 276\" role=\"img\" aria-label=\"Vägar för en elbil med S, A, B, C och målet M. Kanter: S–A 6, A–M 9, S–B 4, B–C 3, C–M 5, S–C 9.\" style=\"width:100%;max-width:472px;height:auto\"><title>Vägar för en elbil med S, A, B, C och målet M. Kanter: S–A 6, A–M 9, S–B 4, B–C 3, C–M 5, S–C 9.</title><line x1=\"40\" y1=\"128\" x2=\"220\" y2=\"28\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"220\" y1=\"28\" x2=\"440\" y2=\"108\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"40\" y1=\"128\" x2=\"150\" y2=\"218\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"150\" y1=\"218\" x2=\"300\" y2=\"168\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"300\" y1=\"168\" x2=\"440\" y2=\"108\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"40\" y1=\"128\" x2=\"300\" y2=\"168\" stroke=\"#64748b\" stroke-width=\"2.5\"/><rect x=\"116.5\" y=\"65\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"130\" y=\"83\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">6</text><rect x=\"316.5\" y=\"55\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"330\" y=\"73\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">9</text><rect x=\"81.5\" y=\"160\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"95\" y=\"178\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">4</text><rect x=\"211.5\" y=\"180\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"225\" y=\"198\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">3</text><rect x=\"356.5\" y=\"125\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"370\" y=\"143\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">5</text><rect x=\"156.5\" y=\"135\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"170\" y=\"153\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">9</text><circle cx=\"40\" cy=\"128\" r=\"20\" fill=\"#22a05a\" stroke=\"#14532d\" stroke-width=\"2\"/><text x=\"40\" y=\"134\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">S</text><circle cx=\"220\" cy=\"28\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"220\" y=\"34\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">A</text><circle cx=\"150\" cy=\"218\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"150\" y=\"224\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">B</text><circle cx=\"300\" cy=\"168\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"300\" y=\"174\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">C</text><circle cx=\"440\" cy=\"108\" r=\"20\" fill=\"#d94343\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><text x=\"440\" y=\"114\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">M</text><rect x=\"20\" y=\"252\" width=\"14\" height=\"14\" fill=\"#22a05a\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"41\" y=\"264\" font-size=\"14\" fill=\"#111827\">Start</text><rect x=\"110\" y=\"252\" width=\"14\" height=\"14\" fill=\"#d94343\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"131\" y=\"264\" font-size=\"14\" fill=\"#111827\">Mål</text></svg><p>Talen vid vägarna är hur många kWh en elbil förbrukar på varje sträcka. Tabellen visar tre vägar från S till M.</p><table class=\"data\"><thead><tr><th style=\"text-align:left\">Väg</th><th style=\"text-align:left\">Platser</th></tr></thead><tbody><tr><td style=\"text-align:left\">Väg 1</td><td style=\"text-align:left\">S → A → M</td></tr><tr><td style=\"text-align:left\">Väg 2</td><td style=\"text-align:left\">S → B → C → M</td></tr><tr><td style=\"text-align:left\">Väg 3</td><td style=\"text-align:left\">S → C → M</td></tr></tbody></table>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Vilken av de tre vägarna förbrukar minst energi?</p>",
+        "ledtrad": "<p>Lägg ihop talen längs varje väg i tabellen.</p>",
+        "alternativ": [
+          {
+            "txt": "Väg 2",
+            "ratt": true,
+            "kommentar": "Väg 2 förbrukar 4 + 3 + 5 = 12 kWh, minst av de tre."
+          },
+          {
+            "txt": "Väg 1",
+            "ratt": false,
+            "kommentar": "Väg 1 förbrukar 6 + 9 = 15 kWh, mer än väg 2."
+          },
+          {
+            "txt": "Väg 3",
+            "ratt": false,
+            "kommentar": "Väg 3 förbrukar 9 + 5 = 14 kWh, mer än väg 2."
+          },
+          {
+            "txt": "Alla förbrukar lika mycket",
+            "ratt": false,
+            "kommentar": "Vägarna förbrukar 15, 12 och 14 kWh."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Väg 2",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förbrukningen för varje väg</p><p>Väg 1: 6 + 9 = 15 kWh. Väg 2: 4 + 3 + 5 = 12 kWh. Väg 3: 9 + 5 = 14 kWh.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Väg 2.</p><ul><li><strong>Väg 2:</strong> Väg 2 förbrukar 4 + 3 + 5 = 12 kWh, minst av de tre.</li><li><strong>Väg 1:</strong> Väg 1 förbrukar 6 + 9 = 15 kWh, mer än väg 2.</li><li><strong>Väg 3:</strong> Väg 3 förbrukar 9 + 5 = 14 kWh, mer än väg 2.</li><li><strong>Alla förbrukar lika mycket:</strong> Vägarna förbrukar 15, 12 och 14 kWh.</li></ul></div>"
+      },
+      {
+        "fraga": "<p>Hur många kWh förbrukar bilen på den väg som förbrukar minst?</p>",
+        "ledtrad": "<p>Det är summan för den väg du valde nyss.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "numeriskt",
+        "rättSvar": 12,
+        "tolerans": 0,
+        "svarFormat": "numeriskt",
+        "svarEnhet": "kWh",
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Väg 2</p><p>4 + 3 + 5 = 12 kWh.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 kWh.</p></div>"
+      },
+      {
+        "fraga": "<p>Hur många kWh mindre förbrukar väg 2 än väg 1?</p>",
+        "ledtrad": "<p>Räkna ut förbrukningen för väg 1 och dra bort förbrukningen för väg 2.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "numeriskt",
+        "rättSvar": 3,
+        "tolerans": 0,
+        "svarFormat": "numeriskt",
+        "svarEnhet": "kWh",
+        "etikett": "c",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skillnaden</p><p>15 − 12 = 3 kWh.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 kWh.</p></div>"
+      }
+    ],
+    "svarFormat": [
+      null,
+      "numeriskt",
+      "numeriskt"
+    ],
+    "svarEnhet": [
+      null,
+      "kWh",
+      "kWh"
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "2.208",
+    "kap": 2,
+    "omr": "viktade_vagar",
+    "niva": "E",
+    "poang": "3/0/0",
+    "familj": "Billigaste väg i grafer",
+    "formaga": [
+      "procedur"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      16,
+      15,
+      3
+    ],
+    "tolerans": [
+      0,
+      0,
+      0
+    ],
+    "t": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 472 266\" role=\"img\" aria-label=\"Datornätverk med S, A, C, B, D och målet M. Kanter: S–A 4, S–C 10, A–B 7, A–C 3, B–M 5, C–D 2, D–M 6, B–D 4.\" style=\"width:100%;max-width:472px;height:auto\"><title>Datornätverk med S, A, C, B, D och målet M. Kanter: S–A 4, S–C 10, A–B 7, A–C 3, B–M 5, C–D 2, D–M 6, B–D 4.</title><line x1=\"40\" y1=\"128\" x2=\"160\" y2=\"38\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"40\" y1=\"128\" x2=\"170\" y2=\"208\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"160\" y1=\"38\" x2=\"310\" y2=\"28\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"160\" y1=\"38\" x2=\"170\" y2=\"208\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"310\" y1=\"28\" x2=\"440\" y2=\"108\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"170\" y1=\"208\" x2=\"310\" y2=\"188\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"310\" y1=\"188\" x2=\"440\" y2=\"108\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"310\" y1=\"28\" x2=\"310\" y2=\"188\" stroke=\"#64748b\" stroke-width=\"2.5\"/><rect x=\"86.5\" y=\"70\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"100\" y=\"88\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">4</text><rect x=\"87\" y=\"155\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"105\" y=\"173\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">10</text><rect x=\"221.5\" y=\"20\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"235\" y=\"38\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">7</text><rect x=\"151.5\" y=\"110\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"165\" y=\"128\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">3</text><rect x=\"361.5\" y=\"55\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"375\" y=\"73\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">5</text><rect x=\"226.5\" y=\"185\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"240\" y=\"203\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">2</text><rect x=\"361.5\" y=\"135\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"375\" y=\"153\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">6</text><rect x=\"296.5\" y=\"95\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"310\" y=\"113\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">4</text><circle cx=\"40\" cy=\"128\" r=\"20\" fill=\"#22a05a\" stroke=\"#14532d\" stroke-width=\"2\"/><text x=\"40\" y=\"134\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">S</text><circle cx=\"160\" cy=\"38\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"160\" y=\"44\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">A</text><circle cx=\"170\" cy=\"208\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"170\" y=\"214\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">C</text><circle cx=\"310\" cy=\"28\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"310\" y=\"34\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">B</text><circle cx=\"310\" cy=\"188\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"310\" y=\"194\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">D</text><circle cx=\"440\" cy=\"108\" r=\"20\" fill=\"#d94343\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><text x=\"440\" y=\"114\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">M</text><rect x=\"20\" y=\"242\" width=\"14\" height=\"14\" fill=\"#22a05a\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"41\" y=\"254\" font-size=\"14\" fill=\"#111827\">Start</text><rect x=\"110\" y=\"242\" width=\"14\" height=\"14\" fill=\"#d94343\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"131\" y=\"254\" font-size=\"14\" fill=\"#111827\">Mål</text></svg><p>Bilden visar routrar i ett datornätverk. Talen är fördröjningen i millisekunder (ms) mellan två routrar. Ett meddelande skickas från S till M.</p><p>a) Hur stor är fördröjningen längs S → A → B → M?</p><p>b) Hur stor är den minsta fördröjningen från S till M?</p><p>c) Hur många routrar passerar meddelandet på den snabbaste vägen, utan S och M?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägg ihop fördröjningarna</p><p>4 + 7 + 5 = 16 ms.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 16 ms.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Via C och D</p><p>S → A → C → D → M ger 4 + 3 + 2 + 6 = 15 ms.</p></li><li><p class=\"facit-rubrik\">Jämför</p><p>S → A → B → M ger 16 ms och S → C → D → M ger 10 + 2 + 6 = 18 ms. 15 ms är minst.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 ms.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Routrarna på vägen</p><p>S → A → C → D → M passerar A, C och D, alltså 3 routrar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3.</p></div></div></div></div>",
+    "ledtrad": "<p>Den snabbaste vägen är den med minst sammanlagd fördröjning, inte den med färst routrar.</p>",
+    "spelIntro": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 472 266\" role=\"img\" aria-label=\"Datornätverk med S, A, C, B, D och målet M. Kanter: S–A 4, S–C 10, A–B 7, A–C 3, B–M 5, C–D 2, D–M 6, B–D 4.\" style=\"width:100%;max-width:472px;height:auto\"><title>Datornätverk med S, A, C, B, D och målet M. Kanter: S–A 4, S–C 10, A–B 7, A–C 3, B–M 5, C–D 2, D–M 6, B–D 4.</title><line x1=\"40\" y1=\"128\" x2=\"160\" y2=\"38\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"40\" y1=\"128\" x2=\"170\" y2=\"208\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"160\" y1=\"38\" x2=\"310\" y2=\"28\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"160\" y1=\"38\" x2=\"170\" y2=\"208\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"310\" y1=\"28\" x2=\"440\" y2=\"108\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"170\" y1=\"208\" x2=\"310\" y2=\"188\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"310\" y1=\"188\" x2=\"440\" y2=\"108\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"310\" y1=\"28\" x2=\"310\" y2=\"188\" stroke=\"#64748b\" stroke-width=\"2.5\"/><rect x=\"86.5\" y=\"70\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"100\" y=\"88\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">4</text><rect x=\"87\" y=\"155\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"105\" y=\"173\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">10</text><rect x=\"221.5\" y=\"20\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"235\" y=\"38\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">7</text><rect x=\"151.5\" y=\"110\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"165\" y=\"128\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">3</text><rect x=\"361.5\" y=\"55\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"375\" y=\"73\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">5</text><rect x=\"226.5\" y=\"185\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"240\" y=\"203\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">2</text><rect x=\"361.5\" y=\"135\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"375\" y=\"153\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">6</text><rect x=\"296.5\" y=\"95\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"310\" y=\"113\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">4</text><circle cx=\"40\" cy=\"128\" r=\"20\" fill=\"#22a05a\" stroke=\"#14532d\" stroke-width=\"2\"/><text x=\"40\" y=\"134\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">S</text><circle cx=\"160\" cy=\"38\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"160\" y=\"44\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">A</text><circle cx=\"170\" cy=\"208\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"170\" y=\"214\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">C</text><circle cx=\"310\" cy=\"28\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"310\" y=\"34\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">B</text><circle cx=\"310\" cy=\"188\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"310\" y=\"194\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">D</text><circle cx=\"440\" cy=\"108\" r=\"20\" fill=\"#d94343\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><text x=\"440\" y=\"114\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">M</text><rect x=\"20\" y=\"242\" width=\"14\" height=\"14\" fill=\"#22a05a\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"41\" y=\"254\" font-size=\"14\" fill=\"#111827\">Start</text><rect x=\"110\" y=\"242\" width=\"14\" height=\"14\" fill=\"#d94343\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"131\" y=\"254\" font-size=\"14\" fill=\"#111827\">Mål</text></svg><p>Bilden visar routrar i ett datornätverk. Talen är fördröjningen i millisekunder (ms) mellan två routrar. Ett meddelande skickas från S till M.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Hur stor är fördröjningen längs S → A → B → M?</p>",
+        "ledtrad": "<p>Följ vägen S → A → B → M och lägg ihop de tre talen.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "numeriskt",
+        "rättSvar": 16,
+        "tolerans": 0,
+        "svarFormat": "numeriskt",
+        "svarEnhet": "ms",
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägg ihop fördröjningarna</p><p>4 + 7 + 5 = 16 ms.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 16 ms.</p></div>"
+      },
+      {
+        "fraga": "<p>Hur stor är den minsta fördröjningen från S till M?</p>",
+        "ledtrad": "<p>En väg med fler routrar kan ändå gå fortare. Pröva vägen som går ned via C.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "numeriskt",
+        "rättSvar": 15,
+        "tolerans": 0,
+        "svarFormat": "numeriskt",
+        "svarEnhet": "ms",
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Via C och D</p><p>S → A → C → D → M ger 4 + 3 + 2 + 6 = 15 ms.</p></li><li><p class=\"facit-rubrik\">Jämför</p><p>S → A → B → M ger 16 ms och S → C → D → M ger 10 + 2 + 6 = 18 ms. 15 ms är minst.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 ms.</p></div>"
+      },
+      {
+        "fraga": "<p>Hur många routrar passerar meddelandet på den snabbaste vägen, utan S och M?</p>",
+        "ledtrad": "<p>Räkna bokstäverna mellan S och M på den snabbaste vägen.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "numeriskt",
+        "rättSvar": 3,
+        "tolerans": 0,
+        "svarFormat": "numeriskt",
+        "svarEnhet": null,
+        "etikett": "c",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Routrarna på vägen</p><p>S → A → C → D → M passerar A, C och D, alltså 3 routrar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3.</p></div>"
+      }
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt",
+      "numeriskt"
+    ],
+    "svarEnhet": [
+      "ms",
+      "ms",
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "2.209",
+    "kap": 2,
+    "omr": "viktade_vagar",
+    "niva": "E",
+    "poang": "3/0/0",
+    "familj": "Billigaste väg i grafer",
+    "formaga": [
+      "procedur",
+      "resonemang"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      55,
+      [
+        "S, B, C, D, M",
+        45
+      ],
+      "Nej, den billigaste vägen går över fyra broar"
+    ],
+    "tolerans": [
+      0,
+      [
+        null,
+        0
+      ],
+      null
+    ],
+    "t": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 482 306\" role=\"img\" aria-label=\"Broar mellan öar med S, A, B, C, D och målet M. Kanter: S–A 30, S–B 10, A–M 25, B–C 10, C–D 10, D–M 15, B–A 40, C–M 50.\" style=\"width:100%;max-width:482px;height:auto\"><title>Broar mellan öar med S, A, B, C, D och målet M. Kanter: S–A 30, S–B 10, A–M 25, B–C 10, C–D 10, D–M 15, B–A 40, C–M 50.</title><line x1=\"40\" y1=\"128\" x2=\"240\" y2=\"28\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"40\" y1=\"128\" x2=\"140\" y2=\"218\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"240\" y1=\"28\" x2=\"450\" y2=\"88\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"140\" y1=\"218\" x2=\"270\" y2=\"228\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"270\" y1=\"228\" x2=\"380\" y2=\"248\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"380\" y1=\"248\" x2=\"450\" y2=\"88\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"140\" y1=\"218\" x2=\"240\" y2=\"28\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"270\" y1=\"228\" x2=\"450\" y2=\"88\" stroke=\"#64748b\" stroke-width=\"2.5\"/><rect x=\"122\" y=\"65\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"140\" y=\"83\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">30</text><rect x=\"72\" y=\"160\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"90\" y=\"178\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">10</text><rect x=\"327\" y=\"45\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"345\" y=\"63\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">25</text><rect x=\"187\" y=\"210\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"205\" y=\"228\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">10</text><rect x=\"307\" y=\"225\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"325\" y=\"243\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">10</text><rect x=\"397\" y=\"155\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"415\" y=\"173\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">15</text><rect x=\"172\" y=\"110\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"190\" y=\"128\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">40</text><rect x=\"342\" y=\"145\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"360\" y=\"163\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">50</text><circle cx=\"40\" cy=\"128\" r=\"20\" fill=\"#22a05a\" stroke=\"#14532d\" stroke-width=\"2\"/><text x=\"40\" y=\"134\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">S</text><circle cx=\"240\" cy=\"28\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"240\" y=\"34\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">A</text><circle cx=\"140\" cy=\"218\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"140\" y=\"224\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">B</text><circle cx=\"270\" cy=\"228\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"270\" y=\"234\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">C</text><circle cx=\"380\" cy=\"248\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"380\" y=\"254\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">D</text><circle cx=\"450\" cy=\"88\" r=\"20\" fill=\"#d94343\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><text x=\"450\" y=\"94\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">M</text><rect x=\"20\" y=\"282\" width=\"14\" height=\"14\" fill=\"#22a05a\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"41\" y=\"294\" font-size=\"14\" fill=\"#111827\">Start</text><rect x=\"110\" y=\"282\" width=\"14\" height=\"14\" fill=\"#d94343\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"131\" y=\"294\" font-size=\"14\" fill=\"#111827\">Mål</text></svg><p>Bilden visar öar i en skärgård och broarna mellan dem. Talen är avgiften i kronor för att köra över bron. Lisa kör från ön S till ön M.</p><p>a) Vad kostar den väg som har färst broar?</p><p>b) Vilken väg är billigast, och vad kostar den?</p><p>c) Är den billigaste vägen också vägen med färst broar? Motivera.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Färst broar</p><p>S → A → M går över bara två broar.</p></li><li><p class=\"facit-rubrik\">Avgiften</p><p>30 + 25 = 55 kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 55 kr.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Över de små öarna</p><p>S → B → C → D → M kostar 10 + 10 + 10 + 15 = 45 kr.</p></li><li><p class=\"facit-rubrik\">Jämför</p><p>S → A → M kostar 55 kr och S → B → C → M kostar 70 kr. 45 kr är billigast.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> S → B → C → D → M, 45 kr.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför vägarna</p><p>Färst broar: S → A → M, 2 broar och 55 kr. Billigast: S → B → C → D → M, 4 broar och 45 kr.</p></li><li><p class=\"facit-rubrik\">Slutsats</p><p>När broarna kostar olika mycket behöver vägen med färst broar inte vara billigast.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, den billigaste vägen går över fyra broar.</p></div></div></div></div>",
+    "ledtrad": "<p>Räkna avgiften för hela vägen, inte antalet broar.</p>",
+    "spelIntro": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 482 306\" role=\"img\" aria-label=\"Broar mellan öar med S, A, B, C, D och målet M. Kanter: S–A 30, S–B 10, A–M 25, B–C 10, C–D 10, D–M 15, B–A 40, C–M 50.\" style=\"width:100%;max-width:482px;height:auto\"><title>Broar mellan öar med S, A, B, C, D och målet M. Kanter: S–A 30, S–B 10, A–M 25, B–C 10, C–D 10, D–M 15, B–A 40, C–M 50.</title><line x1=\"40\" y1=\"128\" x2=\"240\" y2=\"28\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"40\" y1=\"128\" x2=\"140\" y2=\"218\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"240\" y1=\"28\" x2=\"450\" y2=\"88\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"140\" y1=\"218\" x2=\"270\" y2=\"228\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"270\" y1=\"228\" x2=\"380\" y2=\"248\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"380\" y1=\"248\" x2=\"450\" y2=\"88\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"140\" y1=\"218\" x2=\"240\" y2=\"28\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"270\" y1=\"228\" x2=\"450\" y2=\"88\" stroke=\"#64748b\" stroke-width=\"2.5\"/><rect x=\"122\" y=\"65\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"140\" y=\"83\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">30</text><rect x=\"72\" y=\"160\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"90\" y=\"178\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">10</text><rect x=\"327\" y=\"45\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"345\" y=\"63\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">25</text><rect x=\"187\" y=\"210\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"205\" y=\"228\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">10</text><rect x=\"307\" y=\"225\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"325\" y=\"243\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">10</text><rect x=\"397\" y=\"155\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"415\" y=\"173\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">15</text><rect x=\"172\" y=\"110\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"190\" y=\"128\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">40</text><rect x=\"342\" y=\"145\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"360\" y=\"163\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">50</text><circle cx=\"40\" cy=\"128\" r=\"20\" fill=\"#22a05a\" stroke=\"#14532d\" stroke-width=\"2\"/><text x=\"40\" y=\"134\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">S</text><circle cx=\"240\" cy=\"28\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"240\" y=\"34\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">A</text><circle cx=\"140\" cy=\"218\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"140\" y=\"224\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">B</text><circle cx=\"270\" cy=\"228\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"270\" y=\"234\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">C</text><circle cx=\"380\" cy=\"248\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"380\" y=\"254\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">D</text><circle cx=\"450\" cy=\"88\" r=\"20\" fill=\"#d94343\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><text x=\"450\" y=\"94\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">M</text><rect x=\"20\" y=\"282\" width=\"14\" height=\"14\" fill=\"#22a05a\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"41\" y=\"294\" font-size=\"14\" fill=\"#111827\">Start</text><rect x=\"110\" y=\"282\" width=\"14\" height=\"14\" fill=\"#d94343\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"131\" y=\"294\" font-size=\"14\" fill=\"#111827\">Mål</text></svg><p>Bilden visar öar i en skärgård och broarna mellan dem. Talen är avgiften i kronor för att köra över bron. Lisa kör från ön S till ön M.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Vad kostar den väg som har färst broar?</p>",
+        "ledtrad": "<p>Hitta en väg till M med bara två broar och lägg ihop avgifterna.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "numeriskt",
+        "rättSvar": 55,
+        "tolerans": 0,
+        "svarFormat": "numeriskt",
+        "svarEnhet": "kr",
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Färst broar</p><p>S → A → M går över bara två broar.</p></li><li><p class=\"facit-rubrik\">Avgiften</p><p>30 + 25 = 55 kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 55 kr.</p></div>"
+      },
+      {
+        "fraga": "<p>Vilken väg är billigast, och vad kostar den?</p>",
+        "ledtrad": "<p>Många billiga broar kan kosta mindre än få dyra. Pröva vägen längs de små öarna.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "flera_delar",
+        "rättSvar": [
+          "S, B, C, D, M",
+          45
+        ],
+        "tolerans": [
+          null,
+          0
+        ],
+        "svarFormat": [
+          "namnordning",
+          "numeriskt"
+        ],
+        "svarEnhet": [
+          null,
+          "kr"
+        ],
+        "svarEtiketter": [
+          "Vägen",
+          "Avgift (kr)"
+        ],
+        "svarsstruktur": "ordnad",
+        "kgInstruktion": "Skriv vägen med bokstäverna i ordning, åtskilda med kommatecken, från start till mål.",
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Över de små öarna</p><p>S → B → C → D → M kostar 10 + 10 + 10 + 15 = 45 kr.</p></li><li><p class=\"facit-rubrik\">Jämför</p><p>S → A → M kostar 55 kr och S → B → C → M kostar 70 kr. 45 kr är billigast.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> S → B → C → D → M, 45 kr.</p></div>"
+      },
+      {
+        "fraga": "<p>Är den billigaste vägen också vägen med färst broar?</p>",
+        "ledtrad": "<p>Jämför antalet broar och avgiften för de två vägarna du har hittat.</p>",
+        "alternativ": [
+          {
+            "txt": "Nej, den billigaste vägen går över fyra broar",
+            "ratt": true,
+            "kommentar": "Den billigaste vägen S → B → C → D → M har fyra broar, men vägen med färst broar har två."
+          },
+          {
+            "txt": "Ja, de är alltid samma väg",
+            "ratt": false,
+            "kommentar": "Här kostar vägen med två broar 55 kr, men vägen med fyra broar bara 45 kr."
+          },
+          {
+            "txt": "Ja, eftersom varje bro kostar lika mycket",
+            "ratt": false,
+            "kommentar": "Broarna kostar olika mycket, från 10 till 50 kr."
+          },
+          {
+            "txt": "Nej, den billigaste vägen har tre broar",
+            "ratt": false,
+            "kommentar": "S → B → C → D → M har fyra broar."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Nej, den billigaste vägen går över fyra broar",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "c",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför vägarna</p><p>Färst broar: S → A → M, 2 broar och 55 kr. Billigast: S → B → C → D → M, 4 broar och 45 kr.</p></li><li><p class=\"facit-rubrik\">Slutsats</p><p>När broarna kostar olika mycket behöver vägen med färst broar inte vara billigast.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, den billigaste vägen går över fyra broar.</p><ul><li><strong>Nej, den billigaste vägen går över fyra broar:</strong> Den billigaste vägen S → B → C → D → M har fyra broar, men vägen med färst broar har två.</li><li><strong>Ja, de är alltid samma väg:</strong> Här kostar vägen med två broar 55 kr, men vägen med fyra broar bara 45 kr.</li><li><strong>Ja, eftersom varje bro kostar lika mycket:</strong> Broarna kostar olika mycket, från 10 till 50 kr.</li><li><strong>Nej, den billigaste vägen har tre broar:</strong> S → B → C → D → M har fyra broar.</li></ul></div>"
+      }
+    ],
+    "svarFormat": [
+      "numeriskt",
+      [
+        "namnordning",
+        "numeriskt"
+      ],
+      null
+    ],
+    "svarEnhet": [
+      "kr",
+      [
+        null,
+        "kr"
+      ],
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "2.210",
+    "kap": 2,
+    "omr": "viktade_vagar",
+    "niva": "E",
+    "poang": "2/0/0",
+    "familj": "Billigaste väg i grafer",
+    "formaga": [
+      "procedur"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      12,
+      [
+        "S, A, C, D, M",
+        21
+      ]
+    ],
+    "tolerans": [
+      0,
+      [
+        null,
+        0
+      ]
+    ],
+    "t": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 472 266\" role=\"img\" aria-label=\"Skidspår med S, A, B, C, D och målet M. Kanter: S–A 8, S–B 5, A–C 4, B–C 9, B–D 12, C–D 3, C–M 15, D–M 6.\" style=\"width:100%;max-width:472px;height:auto\"><title>Skidspår med S, A, B, C, D och målet M. Kanter: S–A 8, S–B 5, A–C 4, B–C 9, B–D 12, C–D 3, C–M 15, D–M 6.</title><line x1=\"40\" y1=\"118\" x2=\"170\" y2=\"28\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"40\" y1=\"118\" x2=\"170\" y2=\"208\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"170\" y1=\"28\" x2=\"310\" y2=\"38\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"170\" y1=\"208\" x2=\"310\" y2=\"38\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"170\" y1=\"208\" x2=\"310\" y2=\"198\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"310\" y1=\"38\" x2=\"310\" y2=\"198\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"310\" y1=\"38\" x2=\"440\" y2=\"118\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"310\" y1=\"198\" x2=\"440\" y2=\"118\" stroke=\"#64748b\" stroke-width=\"2.5\"/><rect x=\"91.5\" y=\"60\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"105\" y=\"78\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">8</text><rect x=\"91.5\" y=\"150\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"105\" y=\"168\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">5</text><rect x=\"226.5\" y=\"20\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"240\" y=\"38\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">4</text><rect x=\"226.5\" y=\"110\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"240\" y=\"128\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">9</text><rect x=\"222\" y=\"190\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"240\" y=\"208\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">12</text><rect x=\"296.5\" y=\"105\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"310\" y=\"123\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">3</text><rect x=\"357\" y=\"65\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"375\" y=\"83\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">15</text><rect x=\"361.5\" y=\"145\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"375\" y=\"163\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">6</text><circle cx=\"40\" cy=\"118\" r=\"20\" fill=\"#22a05a\" stroke=\"#14532d\" stroke-width=\"2\"/><text x=\"40\" y=\"124\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">S</text><circle cx=\"170\" cy=\"28\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"170\" y=\"34\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">A</text><circle cx=\"170\" cy=\"208\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"170\" y=\"214\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">B</text><circle cx=\"310\" cy=\"38\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"310\" y=\"44\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">C</text><circle cx=\"310\" cy=\"198\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"310\" y=\"204\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">D</text><circle cx=\"440\" cy=\"118\" r=\"20\" fill=\"#d94343\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><text x=\"440\" y=\"124\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">M</text><rect x=\"20\" y=\"242\" width=\"14\" height=\"14\" fill=\"#22a05a\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"41\" y=\"254\" font-size=\"14\" fill=\"#111827\">Start</text><rect x=\"110\" y=\"242\" width=\"14\" height=\"14\" fill=\"#d94343\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"131\" y=\"254\" font-size=\"14\" fill=\"#111827\">Mål</text></svg><p>Kartan visar skidspår mellan stugor. Talen är hur många minuter det tar att åka varje spår. Amir startar vid stugan S.</p><p>a) Hur många minuter tar den snabbaste vägen från S till C?</p><p>b) Vilken väg från S till M är snabbast, och hur lång tid tar den?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två vägar till C</p><p>S → A → C tar 8 + 4 = 12 min och S → B → C tar 5 + 9 = 14 min.</p></li><li><p class=\"facit-rubrik\">Den snabbaste</p><p>12 min via A.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 min.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bygg vidare från C</p><p>Från C tar C → M 15 min, men C → D → M bara 3 + 6 = 9 min.</p></li><li><p class=\"facit-rubrik\">Hela vägen</p><p>S → A → C → D → M tar 12 + 9 = 21 min.</p></li><li><p class=\"facit-rubrik\">Jämför</p><p>S → B → D → M tar 5 + 12 + 6 = 23 min och S → A → C → M tar 27 min.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> S → A → C → D → M, 21 min.</p></div></div></div></div>",
+    "ledtrad": "<p>Den snabbaste vägen till en stuga kan användas som en del av den snabbaste vägen längre fram.</p>",
+    "spelIntro": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 472 266\" role=\"img\" aria-label=\"Skidspår med S, A, B, C, D och målet M. Kanter: S–A 8, S–B 5, A–C 4, B–C 9, B–D 12, C–D 3, C–M 15, D–M 6.\" style=\"width:100%;max-width:472px;height:auto\"><title>Skidspår med S, A, B, C, D och målet M. Kanter: S–A 8, S–B 5, A–C 4, B–C 9, B–D 12, C–D 3, C–M 15, D–M 6.</title><line x1=\"40\" y1=\"118\" x2=\"170\" y2=\"28\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"40\" y1=\"118\" x2=\"170\" y2=\"208\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"170\" y1=\"28\" x2=\"310\" y2=\"38\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"170\" y1=\"208\" x2=\"310\" y2=\"38\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"170\" y1=\"208\" x2=\"310\" y2=\"198\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"310\" y1=\"38\" x2=\"310\" y2=\"198\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"310\" y1=\"38\" x2=\"440\" y2=\"118\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"310\" y1=\"198\" x2=\"440\" y2=\"118\" stroke=\"#64748b\" stroke-width=\"2.5\"/><rect x=\"91.5\" y=\"60\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"105\" y=\"78\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">8</text><rect x=\"91.5\" y=\"150\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"105\" y=\"168\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">5</text><rect x=\"226.5\" y=\"20\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"240\" y=\"38\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">4</text><rect x=\"226.5\" y=\"110\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"240\" y=\"128\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">9</text><rect x=\"222\" y=\"190\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"240\" y=\"208\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">12</text><rect x=\"296.5\" y=\"105\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"310\" y=\"123\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">3</text><rect x=\"357\" y=\"65\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"375\" y=\"83\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">15</text><rect x=\"361.5\" y=\"145\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"375\" y=\"163\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">6</text><circle cx=\"40\" cy=\"118\" r=\"20\" fill=\"#22a05a\" stroke=\"#14532d\" stroke-width=\"2\"/><text x=\"40\" y=\"124\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">S</text><circle cx=\"170\" cy=\"28\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"170\" y=\"34\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">A</text><circle cx=\"170\" cy=\"208\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"170\" y=\"214\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">B</text><circle cx=\"310\" cy=\"38\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"310\" y=\"44\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">C</text><circle cx=\"310\" cy=\"198\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"310\" y=\"204\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">D</text><circle cx=\"440\" cy=\"118\" r=\"20\" fill=\"#d94343\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><text x=\"440\" y=\"124\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">M</text><rect x=\"20\" y=\"242\" width=\"14\" height=\"14\" fill=\"#22a05a\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"41\" y=\"254\" font-size=\"14\" fill=\"#111827\">Start</text><rect x=\"110\" y=\"242\" width=\"14\" height=\"14\" fill=\"#d94343\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"131\" y=\"254\" font-size=\"14\" fill=\"#111827\">Mål</text></svg><p>Kartan visar skidspår mellan stugor. Talen är hur många minuter det tar att åka varje spår. Amir startar vid stugan S.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Hur många minuter tar den snabbaste vägen från S till C?</p>",
+        "ledtrad": "<p>Det finns två vägar till C med två spår var. Jämför dem.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "numeriskt",
+        "rättSvar": 12,
+        "tolerans": 0,
+        "svarFormat": "numeriskt",
+        "svarEnhet": "min",
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två vägar till C</p><p>S → A → C tar 8 + 4 = 12 min och S → B → C tar 5 + 9 = 14 min.</p></li><li><p class=\"facit-rubrik\">Den snabbaste</p><p>12 min via A.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 min.</p></div>"
+      },
+      {
+        "fraga": "<p>Vilken väg från S till M är snabbast, och hur lång tid tar den?</p>",
+        "ledtrad": "<p>Använd den snabbaste vägen till C. Är det snabbare att åka C → M direkt eller via D?</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "flera_delar",
+        "rättSvar": [
+          "S, A, C, D, M",
+          21
+        ],
+        "tolerans": [
+          null,
+          0
+        ],
+        "svarFormat": [
+          "namnordning",
+          "numeriskt"
+        ],
+        "svarEnhet": [
+          null,
+          "min"
+        ],
+        "svarEtiketter": [
+          "Vägen",
+          "Tid (min)"
+        ],
+        "svarsstruktur": "ordnad",
+        "kgInstruktion": "Skriv vägen med bokstäverna i ordning, åtskilda med kommatecken, från start till mål.",
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bygg vidare från C</p><p>Från C tar C → M 15 min, men C → D → M bara 3 + 6 = 9 min.</p></li><li><p class=\"facit-rubrik\">Hela vägen</p><p>S → A → C → D → M tar 12 + 9 = 21 min.</p></li><li><p class=\"facit-rubrik\">Jämför</p><p>S → B → D → M tar 5 + 12 + 6 = 23 min och S → A → C → M tar 27 min.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> S → A → C → D → M, 21 min.</p></div>"
+      }
+    ],
+    "svarFormat": [
+      "numeriskt",
+      [
+        "namnordning",
+        "numeriskt"
+      ]
+    ],
+    "svarEnhet": [
+      "min",
+      [
+        null,
+        "min"
+      ]
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b"
+    ]
+  },
+  {
+    "id": "2.211",
+    "kap": 2,
+    "omr": "viktade_vagar",
+    "niva": "E",
+    "poang": "3/0/0",
+    "familj": "Billigaste väg i grafer",
+    "formaga": [
+      "procedur"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      65,
+      [
+        "S, B, C, M",
+        57
+      ],
+      43
+    ],
+    "tolerans": [
+      0,
+      [
+        null,
+        0
+      ],
+      0
+    ],
+    "t": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 472 296\" role=\"img\" aria-label=\"Flygsträckor för en drönare med S, A, B, C och målet M. Kanter: S–A 30, A–M 35, S–B 20, B–C 15, C–M 22, A–C 10, S–C 45.\" style=\"width:100%;max-width:472px;height:auto\"><title>Flygsträckor för en drönare med S, A, B, C och målet M. Kanter: S–A 30, A–M 35, S–B 20, B–C 15, C–M 22, A–C 10, S–C 45.</title><line x1=\"40\" y1=\"138\" x2=\"200\" y2=\"28\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"200\" y1=\"28\" x2=\"440\" y2=\"98\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"40\" y1=\"138\" x2=\"150\" y2=\"238\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"150\" y1=\"238\" x2=\"290\" y2=\"158\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"290\" y1=\"158\" x2=\"440\" y2=\"98\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"200\" y1=\"28\" x2=\"290\" y2=\"158\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"40\" y1=\"138\" x2=\"290\" y2=\"158\" stroke=\"#64748b\" stroke-width=\"2.5\"/><rect x=\"102\" y=\"70\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"120\" y=\"88\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">30</text><rect x=\"302\" y=\"50\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"320\" y=\"68\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">35</text><rect x=\"77\" y=\"175\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"95\" y=\"193\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">20</text><rect x=\"202\" y=\"185\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"220\" y=\"203\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">15</text><rect x=\"347\" y=\"115\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"365\" y=\"133\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">22</text><rect x=\"227\" y=\"80\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"245\" y=\"98\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">10</text><rect x=\"147\" y=\"135\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"165\" y=\"153\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">45</text><circle cx=\"40\" cy=\"138\" r=\"20\" fill=\"#22a05a\" stroke=\"#14532d\" stroke-width=\"2\"/><text x=\"40\" y=\"144\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">S</text><circle cx=\"200\" cy=\"28\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"200\" y=\"34\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">A</text><circle cx=\"150\" cy=\"238\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"150\" y=\"244\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">B</text><circle cx=\"290\" cy=\"158\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"290\" y=\"164\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">C</text><circle cx=\"440\" cy=\"98\" r=\"20\" fill=\"#d94343\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><text x=\"440\" y=\"104\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">M</text><rect x=\"20\" y=\"272\" width=\"14\" height=\"14\" fill=\"#22a05a\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"41\" y=\"284\" font-size=\"14\" fill=\"#111827\">Start</text><rect x=\"110\" y=\"272\" width=\"14\" height=\"14\" fill=\"#d94343\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"131\" y=\"284\" font-size=\"14\" fill=\"#111827\">Mål</text></svg><p>En drönare ska leverera ett paket från S till M. Talen är hur många procent av batteriet den använder på varje sträcka. Den startar med fulladdat batteri.</p><p>a) Hur många procent av batteriet använder drönaren på vägen S → A → M?</p><p>b) Vilken väg använder minst batteri, och hur många procent?</p><p>c) Hur många procent av batteriet har drönaren kvar när den kommer fram den väg som använder minst?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägg ihop</p><p>30 + 35 = 65 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 65 %.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vägarna</p><p>S → A → M: 65 %. S → C → M: 45 + 22 = 67 %. S → A → C → M: 30 + 10 + 22 = 62 %. S → B → C → M: 20 + 15 + 22 = 57 %.</p></li><li><p class=\"facit-rubrik\">Minst</p><p>S → B → C → M använder 57 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> S → B → C → M, 57 %.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvar</p><p>Drönaren började på 100 %. 100 − 57 = 43 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 43 %.</p></div></div></div></div>",
+    "ledtrad": "<p>Lägg ihop procenten längs varje väg och välj den minsta summan.</p>",
+    "spelIntro": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 472 296\" role=\"img\" aria-label=\"Flygsträckor för en drönare med S, A, B, C och målet M. Kanter: S–A 30, A–M 35, S–B 20, B–C 15, C–M 22, A–C 10, S–C 45.\" style=\"width:100%;max-width:472px;height:auto\"><title>Flygsträckor för en drönare med S, A, B, C och målet M. Kanter: S–A 30, A–M 35, S–B 20, B–C 15, C–M 22, A–C 10, S–C 45.</title><line x1=\"40\" y1=\"138\" x2=\"200\" y2=\"28\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"200\" y1=\"28\" x2=\"440\" y2=\"98\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"40\" y1=\"138\" x2=\"150\" y2=\"238\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"150\" y1=\"238\" x2=\"290\" y2=\"158\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"290\" y1=\"158\" x2=\"440\" y2=\"98\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"200\" y1=\"28\" x2=\"290\" y2=\"158\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"40\" y1=\"138\" x2=\"290\" y2=\"158\" stroke=\"#64748b\" stroke-width=\"2.5\"/><rect x=\"102\" y=\"70\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"120\" y=\"88\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">30</text><rect x=\"302\" y=\"50\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"320\" y=\"68\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">35</text><rect x=\"77\" y=\"175\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"95\" y=\"193\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">20</text><rect x=\"202\" y=\"185\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"220\" y=\"203\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">15</text><rect x=\"347\" y=\"115\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"365\" y=\"133\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">22</text><rect x=\"227\" y=\"80\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"245\" y=\"98\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">10</text><rect x=\"147\" y=\"135\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"165\" y=\"153\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">45</text><circle cx=\"40\" cy=\"138\" r=\"20\" fill=\"#22a05a\" stroke=\"#14532d\" stroke-width=\"2\"/><text x=\"40\" y=\"144\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">S</text><circle cx=\"200\" cy=\"28\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"200\" y=\"34\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">A</text><circle cx=\"150\" cy=\"238\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"150\" y=\"244\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">B</text><circle cx=\"290\" cy=\"158\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"290\" y=\"164\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">C</text><circle cx=\"440\" cy=\"98\" r=\"20\" fill=\"#d94343\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><text x=\"440\" y=\"104\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">M</text><rect x=\"20\" y=\"272\" width=\"14\" height=\"14\" fill=\"#22a05a\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"41\" y=\"284\" font-size=\"14\" fill=\"#111827\">Start</text><rect x=\"110\" y=\"272\" width=\"14\" height=\"14\" fill=\"#d94343\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"131\" y=\"284\" font-size=\"14\" fill=\"#111827\">Mål</text></svg><p>En drönare ska leverera ett paket från S till M. Talen är hur många procent av batteriet den använder på varje sträcka. Den startar med fulladdat batteri.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Hur många procent av batteriet använder drönaren på vägen S → A → M?</p>",
+        "ledtrad": "<p>Lägg ihop talen på sträckorna S–A och A–M.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "numeriskt",
+        "rättSvar": 65,
+        "tolerans": 0,
+        "svarFormat": "numeriskt",
+        "svarEnhet": "%",
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägg ihop</p><p>30 + 35 = 65 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 65 %.</p></div>"
+      },
+      {
+        "fraga": "<p>Vilken väg använder minst batteri, och hur många procent?</p>",
+        "ledtrad": "<p>Alla vägar till M går in via A eller C. Vilken väg till C är billigast?</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "flera_delar",
+        "rättSvar": [
+          "S, B, C, M",
+          57
+        ],
+        "tolerans": [
+          null,
+          0
+        ],
+        "svarFormat": [
+          "namnordning",
+          "numeriskt"
+        ],
+        "svarEnhet": [
+          null,
+          "%"
+        ],
+        "svarEtiketter": [
+          "Vägen",
+          "Batteri (%)"
+        ],
+        "svarsstruktur": "ordnad",
+        "kgInstruktion": "Skriv vägen med bokstäverna i ordning, åtskilda med kommatecken, från start till mål.",
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vägarna</p><p>S → A → M: 65 %. S → C → M: 45 + 22 = 67 %. S → A → C → M: 30 + 10 + 22 = 62 %. S → B → C → M: 20 + 15 + 22 = 57 %.</p></li><li><p class=\"facit-rubrik\">Minst</p><p>S → B → C → M använder 57 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> S → B → C → M, 57 %.</p></div>"
+      },
+      {
+        "fraga": "<p>Hur många procent av batteriet har drönaren kvar när den kommer fram den väg som använder minst?</p>",
+        "ledtrad": "<p>Fulladdat är 100 %. Dra bort det som vägen använder.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "numeriskt",
+        "rättSvar": 43,
+        "tolerans": 0,
+        "svarFormat": "numeriskt",
+        "svarEnhet": "%",
+        "etikett": "c",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvar</p><p>Drönaren började på 100 %. 100 − 57 = 43 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 43 %.</p></div>"
+      }
+    ],
+    "svarFormat": [
+      "numeriskt",
+      [
+        "namnordning",
+        "numeriskt"
+      ],
+      "numeriskt"
+    ],
+    "svarEnhet": [
+      "%",
+      [
+        null,
+        "%"
+      ],
+      "%"
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "2.212",
+    "kap": 2,
+    "omr": "viktade_vagar",
+    "niva": "C",
+    "poang": "1/1/0",
+    "familj": "Billigaste väg i grafer",
+    "formaga": [
+      "procedur"
+    ],
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      [
+        "S, B, M",
+        7
+      ],
+      [
+        "S, B, C, M",
+        8
+      ]
+    ],
+    "tolerans": [
+      [
+        null,
+        0
+      ],
+      [
+        null,
+        0
+      ]
+    ],
+    "t": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 472 266\" role=\"img\" aria-label=\"Rum i ett spel med S, A, B, C och målet M. Kanter: S–A 3, S–B 2, A–C 4, B–M 5, B–C 2, C–M 4, A–M 9.\" style=\"width:100%;max-width:472px;height:auto\"><title>Rum i ett spel med S, A, B, C och målet M. Kanter: S–A 3, S–B 2, A–C 4, B–M 5, B–C 2, C–M 4, A–M 9.</title><line x1=\"40\" y1=\"118\" x2=\"170\" y2=\"28\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"40\" y1=\"118\" x2=\"170\" y2=\"208\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"170\" y1=\"28\" x2=\"300\" y2=\"118\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"170\" y1=\"208\" x2=\"440\" y2=\"118\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"170\" y1=\"208\" x2=\"300\" y2=\"118\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"300\" y1=\"118\" x2=\"440\" y2=\"118\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"170\" y1=\"28\" x2=\"440\" y2=\"118\" stroke=\"#64748b\" stroke-width=\"2.5\"/><rect x=\"91.5\" y=\"60\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"105\" y=\"78\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">3</text><rect x=\"91.5\" y=\"150\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"105\" y=\"168\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">2</text><rect x=\"221.5\" y=\"60\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"235\" y=\"78\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">4</text><rect x=\"291.5\" y=\"150\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"305\" y=\"168\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">5</text><rect x=\"221.5\" y=\"150\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"235\" y=\"168\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">2</text><rect x=\"356.5\" y=\"105\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"370\" y=\"123\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">4</text><rect x=\"291.5\" y=\"60\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"305\" y=\"78\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">9</text><circle cx=\"40\" cy=\"118\" r=\"20\" fill=\"#22a05a\" stroke=\"#14532d\" stroke-width=\"2\"/><text x=\"40\" y=\"124\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">S</text><circle cx=\"170\" cy=\"28\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"170\" y=\"34\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">A</text><circle cx=\"170\" cy=\"208\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"170\" y=\"214\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">B</text><circle cx=\"300\" cy=\"118\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"300\" y=\"124\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">C</text><circle cx=\"440\" cy=\"118\" r=\"20\" fill=\"#d94343\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><text x=\"440\" y=\"124\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">M</text><rect x=\"20\" y=\"242\" width=\"14\" height=\"14\" fill=\"#22a05a\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"41\" y=\"254\" font-size=\"14\" fill=\"#111827\">Start</text><rect x=\"110\" y=\"242\" width=\"14\" height=\"14\" fill=\"#d94343\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"131\" y=\"254\" font-size=\"14\" fill=\"#111827\">Mål</text></svg><p>En spelfigur ska ta sig från rummet S till skatten i M. Talen är hur många energipoäng det kostar att gå genom varje gång.</p><p>a) Vilken väg kostar minst energi, och hur många poäng kostar den?</p><p>b) En fälla gör gången mellan B och M 6 poäng dyrare. Vilken väg kostar nu minst, och hur många poäng kostar den?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför vägarna</p><p>S → B → M: 2 + 5 = 7. S → B → C → M: 2 + 2 + 4 = 8. S → A → C → M: 3 + 4 + 4 = 11. S → A → M: 3 + 9 = 12.</p></li><li><p class=\"facit-rubrik\">Billigast</p><p>S → B → M kostar 7 poäng.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> S → B → M, 7 poäng.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den nya kostnaden</p><p>B–M kostar nu 5 + 6 = 11, så S → B → M kostar 2 + 11 = 13.</p></li><li><p class=\"facit-rubrik\">Andra vägar</p><p>S → B → C → M kostar fortfarande 8, och S → A → C → M kostar 11.</p></li><li><p class=\"facit-rubrik\">Billigast nu</p><p>S → B → C → M med 8 poäng.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> S → B → C → M, 8 poäng.</p></div></div></div></div>",
+    "ledtrad": "<p>När en gång blir dyrare kan en annan väg bli billigast.</p>",
+    "spelIntro": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 472 266\" role=\"img\" aria-label=\"Rum i ett spel med S, A, B, C och målet M. Kanter: S–A 3, S–B 2, A–C 4, B–M 5, B–C 2, C–M 4, A–M 9.\" style=\"width:100%;max-width:472px;height:auto\"><title>Rum i ett spel med S, A, B, C och målet M. Kanter: S–A 3, S–B 2, A–C 4, B–M 5, B–C 2, C–M 4, A–M 9.</title><line x1=\"40\" y1=\"118\" x2=\"170\" y2=\"28\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"40\" y1=\"118\" x2=\"170\" y2=\"208\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"170\" y1=\"28\" x2=\"300\" y2=\"118\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"170\" y1=\"208\" x2=\"440\" y2=\"118\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"170\" y1=\"208\" x2=\"300\" y2=\"118\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"300\" y1=\"118\" x2=\"440\" y2=\"118\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"170\" y1=\"28\" x2=\"440\" y2=\"118\" stroke=\"#64748b\" stroke-width=\"2.5\"/><rect x=\"91.5\" y=\"60\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"105\" y=\"78\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">3</text><rect x=\"91.5\" y=\"150\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"105\" y=\"168\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">2</text><rect x=\"221.5\" y=\"60\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"235\" y=\"78\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">4</text><rect x=\"291.5\" y=\"150\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"305\" y=\"168\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">5</text><rect x=\"221.5\" y=\"150\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"235\" y=\"168\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">2</text><rect x=\"356.5\" y=\"105\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"370\" y=\"123\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">4</text><rect x=\"291.5\" y=\"60\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"305\" y=\"78\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">9</text><circle cx=\"40\" cy=\"118\" r=\"20\" fill=\"#22a05a\" stroke=\"#14532d\" stroke-width=\"2\"/><text x=\"40\" y=\"124\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">S</text><circle cx=\"170\" cy=\"28\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"170\" y=\"34\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">A</text><circle cx=\"170\" cy=\"208\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"170\" y=\"214\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">B</text><circle cx=\"300\" cy=\"118\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"300\" y=\"124\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">C</text><circle cx=\"440\" cy=\"118\" r=\"20\" fill=\"#d94343\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><text x=\"440\" y=\"124\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">M</text><rect x=\"20\" y=\"242\" width=\"14\" height=\"14\" fill=\"#22a05a\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"41\" y=\"254\" font-size=\"14\" fill=\"#111827\">Start</text><rect x=\"110\" y=\"242\" width=\"14\" height=\"14\" fill=\"#d94343\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"131\" y=\"254\" font-size=\"14\" fill=\"#111827\">Mål</text></svg><p>En spelfigur ska ta sig från rummet S till skatten i M. Talen är hur många energipoäng det kostar att gå genom varje gång.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Vilken väg kostar minst energi, och hur många poäng kostar den?</p>",
+        "ledtrad": "<p>Räkna energin för de vägar som går via B och jämför med vägarna via A.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "flera_delar",
+        "rättSvar": [
+          "S, B, M",
+          7
+        ],
+        "tolerans": [
+          null,
+          0
+        ],
+        "svarFormat": [
+          "namnordning",
+          "numeriskt"
+        ],
+        "svarEnhet": [
+          null,
+          "poäng"
+        ],
+        "svarEtiketter": [
+          "Vägen",
+          "Energi (poäng)"
+        ],
+        "svarsstruktur": "ordnad",
+        "kgInstruktion": "Skriv vägen med bokstäverna i ordning, åtskilda med kommatecken, från start till mål.",
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför vägarna</p><p>S → B → M: 2 + 5 = 7. S → B → C → M: 2 + 2 + 4 = 8. S → A → C → M: 3 + 4 + 4 = 11. S → A → M: 3 + 9 = 12.</p></li><li><p class=\"facit-rubrik\">Billigast</p><p>S → B → M kostar 7 poäng.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> S → B → M, 7 poäng.</p></div>"
+      },
+      {
+        "fraga": "<p>En fälla gör gången mellan B och M 6 poäng dyrare. Vilken väg kostar nu minst, och hur många poäng kostar den?</p>",
+        "ledtrad": "<p>Bara vägar som använder gången B–M blir dyrare. Vilken väg var näst billigast förut?</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 3,
+        "arbetsinsats": 1,
+        "niva": "C",
+        "poang": "0/1/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "flera_delar",
+        "rättSvar": [
+          "S, B, C, M",
+          8
+        ],
+        "tolerans": [
+          null,
+          0
+        ],
+        "svarFormat": [
+          "namnordning",
+          "numeriskt"
+        ],
+        "svarEnhet": [
+          null,
+          "poäng"
+        ],
+        "svarEtiketter": [
+          "Vägen",
+          "Energi (poäng)"
+        ],
+        "svarsstruktur": "ordnad",
+        "kgInstruktion": "Skriv vägen med bokstäverna i ordning, åtskilda med kommatecken, från start till mål.",
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den nya kostnaden</p><p>B–M kostar nu 5 + 6 = 11, så S → B → M kostar 2 + 11 = 13.</p></li><li><p class=\"facit-rubrik\">Andra vägar</p><p>S → B → C → M kostar fortfarande 8, och S → A → C → M kostar 11.</p></li><li><p class=\"facit-rubrik\">Billigast nu</p><p>S → B → C → M med 8 poäng.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> S → B → C → M, 8 poäng.</p></div>"
+      }
+    ],
+    "svarFormat": [
+      [
+        "namnordning",
+        "numeriskt"
+      ],
+      [
+        "namnordning",
+        "numeriskt"
+      ]
+    ],
+    "svarEnhet": [
+      [
+        null,
+        "poäng"
+      ],
+      [
+        null,
+        "poäng"
+      ]
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b"
+    ]
+  },
+  {
+    "id": "2.213",
+    "kap": 2,
+    "omr": "viktade_vagar",
+    "niva": "E",
+    "poang": "3/0/0",
+    "familj": "Billigaste väg i grafer",
+    "formaga": [
+      "procedur"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      2100,
+      1700,
+      2
+    ],
+    "tolerans": [
+      0,
+      0,
+      0
+    ],
+    "t": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 482 306\" role=\"img\" aria-label=\"Flyglinjer med S, A, B, C, D och målet M. Kanter: S–A 900, S–C 600, A–M 1100, B–M 500, C–A 500, C–D 700, D–M 800, A–B 300.\" style=\"width:100%;max-width:482px;height:auto\"><title>Flyglinjer med S, A, B, C, D och målet M. Kanter: S–A 900, S–C 600, A–M 1100, B–M 500, C–A 500, C–D 700, D–M 800, A–B 300.</title><line x1=\"40\" y1=\"148\" x2=\"180\" y2=\"38\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"40\" y1=\"148\" x2=\"160\" y2=\"248\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"180\" y1=\"38\" x2=\"450\" y2=\"148\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"330\" y1=\"28\" x2=\"450\" y2=\"148\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"160\" y1=\"248\" x2=\"180\" y2=\"38\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"160\" y1=\"248\" x2=\"320\" y2=\"248\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"320\" y1=\"248\" x2=\"450\" y2=\"148\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"180\" y1=\"38\" x2=\"330\" y2=\"28\" stroke=\"#64748b\" stroke-width=\"2.5\"/><rect x=\"87.5\" y=\"80\" width=\"45\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"110\" y=\"98\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">900</text><rect x=\"77.5\" y=\"185\" width=\"45\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"100\" y=\"203\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">600</text><rect x=\"288\" y=\"80\" width=\"54\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"315\" y=\"98\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">1100</text><rect x=\"367.5\" y=\"75\" width=\"45\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"390\" y=\"93\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">500</text><rect x=\"147.5\" y=\"130\" width=\"45\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"170\" y=\"148\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">500</text><rect x=\"217.5\" y=\"235\" width=\"45\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"240\" y=\"253\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">700</text><rect x=\"362.5\" y=\"185\" width=\"45\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"385\" y=\"203\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">800</text><rect x=\"232.5\" y=\"20\" width=\"45\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"255\" y=\"38\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">300</text><circle cx=\"40\" cy=\"148\" r=\"20\" fill=\"#22a05a\" stroke=\"#14532d\" stroke-width=\"2\"/><text x=\"40\" y=\"154\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">S</text><circle cx=\"180\" cy=\"38\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"180\" y=\"44\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">A</text><circle cx=\"330\" cy=\"28\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"330\" y=\"34\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">B</text><circle cx=\"160\" cy=\"248\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"160\" y=\"254\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">C</text><circle cx=\"320\" cy=\"248\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"320\" y=\"254\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">D</text><circle cx=\"450\" cy=\"148\" r=\"20\" fill=\"#d94343\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><text x=\"450\" y=\"154\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">M</text><rect x=\"20\" y=\"282\" width=\"14\" height=\"14\" fill=\"#22a05a\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"41\" y=\"294\" font-size=\"14\" fill=\"#111827\">Start</text><rect x=\"110\" y=\"282\" width=\"14\" height=\"14\" fill=\"#d94343\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"131\" y=\"294\" font-size=\"14\" fill=\"#111827\">Mål</text></svg><p>Kartan visar flyglinjer mellan städer. Talen är biljettpriset i kronor för varje flygning. En resa med byten kostar summan av biljetterna.</p><p>a) Vad kostar resan S → C → D → M?</p><p>b) Vad kostar den billigaste resan från S till M?</p><p>c) Hur många byten har den billigaste resan?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tre biljetter</p><p>600 + 700 + 800 = 2 100 kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2100 kr.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Via A och B</p><p>S → A → B → M kostar 900 + 300 + 500 = 1 700 kr.</p></li><li><p class=\"facit-rubrik\">Jämför</p><p>S → A → M kostar 2 000 kr, S → C → A → B → M 1 900 kr och S → C → D → M 2 100 kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1700 kr.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bytena</p><p>S → A → B → M byter flyg i A och i B, alltså 2 byten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div></div></div></div>",
+    "ledtrad": "<p>Lägg ihop biljettpriserna längs varje resa.</p>",
+    "spelIntro": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 482 306\" role=\"img\" aria-label=\"Flyglinjer med S, A, B, C, D och målet M. Kanter: S–A 900, S–C 600, A–M 1100, B–M 500, C–A 500, C–D 700, D–M 800, A–B 300.\" style=\"width:100%;max-width:482px;height:auto\"><title>Flyglinjer med S, A, B, C, D och målet M. Kanter: S–A 900, S–C 600, A–M 1100, B–M 500, C–A 500, C–D 700, D–M 800, A–B 300.</title><line x1=\"40\" y1=\"148\" x2=\"180\" y2=\"38\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"40\" y1=\"148\" x2=\"160\" y2=\"248\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"180\" y1=\"38\" x2=\"450\" y2=\"148\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"330\" y1=\"28\" x2=\"450\" y2=\"148\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"160\" y1=\"248\" x2=\"180\" y2=\"38\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"160\" y1=\"248\" x2=\"320\" y2=\"248\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"320\" y1=\"248\" x2=\"450\" y2=\"148\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"180\" y1=\"38\" x2=\"330\" y2=\"28\" stroke=\"#64748b\" stroke-width=\"2.5\"/><rect x=\"87.5\" y=\"80\" width=\"45\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"110\" y=\"98\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">900</text><rect x=\"77.5\" y=\"185\" width=\"45\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"100\" y=\"203\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">600</text><rect x=\"288\" y=\"80\" width=\"54\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"315\" y=\"98\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">1100</text><rect x=\"367.5\" y=\"75\" width=\"45\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"390\" y=\"93\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">500</text><rect x=\"147.5\" y=\"130\" width=\"45\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"170\" y=\"148\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">500</text><rect x=\"217.5\" y=\"235\" width=\"45\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"240\" y=\"253\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">700</text><rect x=\"362.5\" y=\"185\" width=\"45\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"385\" y=\"203\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">800</text><rect x=\"232.5\" y=\"20\" width=\"45\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"255\" y=\"38\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">300</text><circle cx=\"40\" cy=\"148\" r=\"20\" fill=\"#22a05a\" stroke=\"#14532d\" stroke-width=\"2\"/><text x=\"40\" y=\"154\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">S</text><circle cx=\"180\" cy=\"38\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"180\" y=\"44\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">A</text><circle cx=\"330\" cy=\"28\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"330\" y=\"34\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">B</text><circle cx=\"160\" cy=\"248\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"160\" y=\"254\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">C</text><circle cx=\"320\" cy=\"248\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"320\" y=\"254\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">D</text><circle cx=\"450\" cy=\"148\" r=\"20\" fill=\"#d94343\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><text x=\"450\" y=\"154\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">M</text><rect x=\"20\" y=\"282\" width=\"14\" height=\"14\" fill=\"#22a05a\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"41\" y=\"294\" font-size=\"14\" fill=\"#111827\">Start</text><rect x=\"110\" y=\"282\" width=\"14\" height=\"14\" fill=\"#d94343\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"131\" y=\"294\" font-size=\"14\" fill=\"#111827\">Mål</text></svg><p>Kartan visar flyglinjer mellan städer. Talen är biljettpriset i kronor för varje flygning. En resa med byten kostar summan av biljetterna.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Vad kostar resan S → C → D → M?</p>",
+        "ledtrad": "<p>Resan har tre flygningar. Lägg ihop deras priser.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "numeriskt",
+        "rättSvar": 2100,
+        "tolerans": 0,
+        "svarFormat": "numeriskt",
+        "svarEnhet": "kr",
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tre biljetter</p><p>600 + 700 + 800 = 2 100 kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2100 kr.</p></div>"
+      },
+      {
+        "fraga": "<p>Vad kostar den billigaste resan från S till M?</p>",
+        "ledtrad": "<p>Det kan löna sig att byta flyg en gång extra. Jämför resorna som går via A.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "numeriskt",
+        "rättSvar": 1700,
+        "tolerans": 0,
+        "svarFormat": "numeriskt",
+        "svarEnhet": "kr",
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Via A och B</p><p>S → A → B → M kostar 900 + 300 + 500 = 1 700 kr.</p></li><li><p class=\"facit-rubrik\">Jämför</p><p>S → A → M kostar 2 000 kr, S → C → A → B → M 1 900 kr och S → C → D → M 2 100 kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1700 kr.</p></div>"
+      },
+      {
+        "fraga": "<p>Hur många byten har den billigaste resan?</p>",
+        "ledtrad": "<p>Ett byte görs i varje stad mellan S och M.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "numeriskt",
+        "rättSvar": 2,
+        "tolerans": 0,
+        "svarFormat": "numeriskt",
+        "svarEnhet": null,
+        "etikett": "c",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bytena</p><p>S → A → B → M byter flyg i A och i B, alltså 2 byten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div>"
+      }
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt",
+      "numeriskt"
+    ],
+    "svarEnhet": [
+      "kr",
+      "kr",
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "2.214",
+    "kap": 2,
+    "omr": "viktade_vagar",
+    "niva": "E",
+    "poang": "2/0/0",
+    "familj": "Billigaste väg i grafer",
+    "formaga": [
+      "procedur"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      [
+        5,
+        3,
+        10
+      ],
+      14
+    ],
+    "tolerans": [
+      [
+        0,
+        0,
+        0
+      ],
+      0
+    ],
+    "t": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 482 266\" role=\"img\" aria-label=\"Vägar för en lastbil med S, A, B, C och målet M. Kanter: S–A 7, S–B 3, A–B 2, A–C 5, B–C 9, C–M 4, A–M 12.\" style=\"width:100%;max-width:482px;height:auto\"><title>Vägar för en lastbil med S, A, B, C och målet M. Kanter: S–A 7, S–B 3, A–B 2, A–C 5, B–C 9, C–M 4, A–M 12.</title><line x1=\"40\" y1=\"118\" x2=\"200\" y2=\"28\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"40\" y1=\"118\" x2=\"150\" y2=\"208\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"200\" y1=\"28\" x2=\"150\" y2=\"208\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"200\" y1=\"28\" x2=\"320\" y2=\"178\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"150\" y1=\"208\" x2=\"320\" y2=\"178\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"320\" y1=\"178\" x2=\"450\" y2=\"68\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"200\" y1=\"28\" x2=\"450\" y2=\"68\" stroke=\"#64748b\" stroke-width=\"2.5\"/><rect x=\"106.5\" y=\"60\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"120\" y=\"78\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">7</text><rect x=\"81.5\" y=\"150\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"95\" y=\"168\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">3</text><rect x=\"161.5\" y=\"105\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"175\" y=\"123\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">2</text><rect x=\"246.5\" y=\"90\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"260\" y=\"108\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">5</text><rect x=\"221.5\" y=\"180\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"235\" y=\"198\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">9</text><rect x=\"371.5\" y=\"110\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"385\" y=\"128\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">4</text><rect x=\"307\" y=\"35\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"325\" y=\"53\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">12</text><circle cx=\"40\" cy=\"118\" r=\"20\" fill=\"#22a05a\" stroke=\"#14532d\" stroke-width=\"2\"/><text x=\"40\" y=\"124\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">S</text><circle cx=\"200\" cy=\"28\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"200\" y=\"34\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">A</text><circle cx=\"150\" cy=\"208\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"150\" y=\"214\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">B</text><circle cx=\"320\" cy=\"178\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"320\" y=\"184\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">C</text><circle cx=\"450\" cy=\"68\" r=\"20\" fill=\"#d94343\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><text x=\"450\" y=\"74\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">M</text><rect x=\"20\" y=\"242\" width=\"14\" height=\"14\" fill=\"#22a05a\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"41\" y=\"254\" font-size=\"14\" fill=\"#111827\">Start</text><rect x=\"110\" y=\"242\" width=\"14\" height=\"14\" fill=\"#d94343\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"131\" y=\"254\" font-size=\"14\" fill=\"#111827\">Mål</text></svg><p>Talen vid vägarna är hur många liter diesel en lastbil gör av med på varje sträcka. Lastbilen startar i S.</p><p>a) Hur många liter går det åt på den billigaste vägen till A, till B och till C?</p><p>b) Hur många liter går det åt på den billigaste vägen till M?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Till B</p><p>Direkt S → B kostar 3 liter.</p></li><li><p class=\"facit-rubrik\">Till A</p><p>Direkt S → A kostar 7 liter, men S → B → A kostar bara 3 + 2 = 5 liter.</p></li><li><p class=\"facit-rubrik\">Till C</p><p>Via A: 5 + 5 = 10 liter. Via B: 3 + 9 = 12 liter. Den billigaste är 10 liter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Till A 5 liter, till B 3 liter, till C 10 liter.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två sätt att komma in i M</p><p>Via C: 10 + 4 = 14 liter. Via A: 5 + 12 = 17 liter.</p></li><li><p class=\"facit-rubrik\">Billigast</p><p>14 liter, längs S → B → A → C → M.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 14 liter.</p></div></div></div></div>",
+    "ledtrad": "<p>Den billigaste vägen till en plats kan gå via en annan plats, fast det finns en direkt väg.</p>",
+    "spelIntro": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 482 266\" role=\"img\" aria-label=\"Vägar för en lastbil med S, A, B, C och målet M. Kanter: S–A 7, S–B 3, A–B 2, A–C 5, B–C 9, C–M 4, A–M 12.\" style=\"width:100%;max-width:482px;height:auto\"><title>Vägar för en lastbil med S, A, B, C och målet M. Kanter: S–A 7, S–B 3, A–B 2, A–C 5, B–C 9, C–M 4, A–M 12.</title><line x1=\"40\" y1=\"118\" x2=\"200\" y2=\"28\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"40\" y1=\"118\" x2=\"150\" y2=\"208\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"200\" y1=\"28\" x2=\"150\" y2=\"208\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"200\" y1=\"28\" x2=\"320\" y2=\"178\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"150\" y1=\"208\" x2=\"320\" y2=\"178\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"320\" y1=\"178\" x2=\"450\" y2=\"68\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"200\" y1=\"28\" x2=\"450\" y2=\"68\" stroke=\"#64748b\" stroke-width=\"2.5\"/><rect x=\"106.5\" y=\"60\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"120\" y=\"78\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">7</text><rect x=\"81.5\" y=\"150\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"95\" y=\"168\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">3</text><rect x=\"161.5\" y=\"105\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"175\" y=\"123\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">2</text><rect x=\"246.5\" y=\"90\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"260\" y=\"108\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">5</text><rect x=\"221.5\" y=\"180\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"235\" y=\"198\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">9</text><rect x=\"371.5\" y=\"110\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"385\" y=\"128\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">4</text><rect x=\"307\" y=\"35\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"325\" y=\"53\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">12</text><circle cx=\"40\" cy=\"118\" r=\"20\" fill=\"#22a05a\" stroke=\"#14532d\" stroke-width=\"2\"/><text x=\"40\" y=\"124\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">S</text><circle cx=\"200\" cy=\"28\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"200\" y=\"34\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">A</text><circle cx=\"150\" cy=\"208\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"150\" y=\"214\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">B</text><circle cx=\"320\" cy=\"178\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"320\" y=\"184\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">C</text><circle cx=\"450\" cy=\"68\" r=\"20\" fill=\"#d94343\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><text x=\"450\" y=\"74\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">M</text><rect x=\"20\" y=\"242\" width=\"14\" height=\"14\" fill=\"#22a05a\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"41\" y=\"254\" font-size=\"14\" fill=\"#111827\">Start</text><rect x=\"110\" y=\"242\" width=\"14\" height=\"14\" fill=\"#d94343\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"131\" y=\"254\" font-size=\"14\" fill=\"#111827\">Mål</text></svg><p>Talen vid vägarna är hur många liter diesel en lastbil gör av med på varje sträcka. Lastbilen startar i S.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Hur många liter går det åt på den billigaste vägen till A, till B och till C?</p>",
+        "ledtrad": "<p>Börja med den plats som är billigast att nå. Kan den vägen göra en annan plats billigare?</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "flera_delar",
+        "rättSvar": [
+          5,
+          3,
+          10
+        ],
+        "tolerans": [
+          0,
+          0,
+          0
+        ],
+        "svarFormat": [
+          "numeriskt",
+          "numeriskt",
+          "numeriskt"
+        ],
+        "svarEnhet": [
+          "liter",
+          "liter",
+          "liter"
+        ],
+        "svarEtiketter": [
+          "Till A (liter)",
+          "Till B (liter)",
+          "Till C (liter)"
+        ],
+        "svarsstruktur": "ordnad",
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Till B</p><p>Direkt S → B kostar 3 liter.</p></li><li><p class=\"facit-rubrik\">Till A</p><p>Direkt S → A kostar 7 liter, men S → B → A kostar bara 3 + 2 = 5 liter.</p></li><li><p class=\"facit-rubrik\">Till C</p><p>Via A: 5 + 5 = 10 liter. Via B: 3 + 9 = 12 liter. Den billigaste är 10 liter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Till A 5 liter, till B 3 liter, till C 10 liter.</p></div>"
+      },
+      {
+        "fraga": "<p>Hur många liter går det åt på den billigaste vägen till M?</p>",
+        "ledtrad": "<p>Använd kostnaderna till A och C och lägg till den sista sträckan in i M.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "numeriskt",
+        "rättSvar": 14,
+        "tolerans": 0,
+        "svarFormat": "numeriskt",
+        "svarEnhet": "liter",
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två sätt att komma in i M</p><p>Via C: 10 + 4 = 14 liter. Via A: 5 + 12 = 17 liter.</p></li><li><p class=\"facit-rubrik\">Billigast</p><p>14 liter, längs S → B → A → C → M.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 14 liter.</p></div>"
+      }
+    ],
+    "svarFormat": [
+      [
+        "numeriskt",
+        "numeriskt",
+        "numeriskt"
+      ],
+      "numeriskt"
+    ],
+    "svarEnhet": [
+      [
+        "liter",
+        "liter",
+        "liter"
+      ],
+      "liter"
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b"
+    ]
+  },
+  {
+    "id": "2.215",
+    "kap": 2,
+    "omr": "viktade_vagar",
+    "niva": "C",
+    "poang": "2/1/0",
+    "familj": "Billigaste väg i grafer",
+    "formaga": [
+      "procedur"
+    ],
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      23,
+      [
+        "S, B, C, D, M",
+        16
+      ],
+      14
+    ],
+    "tolerans": [
+      0,
+      [
+        null,
+        0
+      ],
+      0
+    ],
+    "t": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 482 326\" role=\"img\" aria-label=\"Stigar mellan kontroller med S, A, B, C, D och målet M. Kanter: S–A 9, A–M 14, S–B 4, B–C 5, C–D 3, D–M 4, B–A 8, C–M 11.\" style=\"width:100%;max-width:482px;height:auto\"><title>Stigar mellan kontroller med S, A, B, C, D och målet M. Kanter: S–A 9, A–M 14, S–B 4, B–C 5, C–D 3, D–M 4, B–A 8, C–M 11.</title><line x1=\"40\" y1=\"148\" x2=\"230\" y2=\"28\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"230\" y1=\"28\" x2=\"450\" y2=\"108\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"40\" y1=\"148\" x2=\"140\" y2=\"238\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"140\" y1=\"238\" x2=\"260\" y2=\"238\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"260\" y1=\"238\" x2=\"360\" y2=\"268\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"360\" y1=\"268\" x2=\"450\" y2=\"108\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"140\" y1=\"238\" x2=\"230\" y2=\"28\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"260\" y1=\"238\" x2=\"450\" y2=\"108\" stroke=\"#64748b\" stroke-width=\"2.5\"/><rect x=\"121.5\" y=\"75\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"135\" y=\"93\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">9</text><rect x=\"322\" y=\"55\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"340\" y=\"73\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">14</text><rect x=\"76.5\" y=\"180\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"90\" y=\"198\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">4</text><rect x=\"186.5\" y=\"225\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"200\" y=\"243\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">5</text><rect x=\"296.5\" y=\"240\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"310\" y=\"258\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">3</text><rect x=\"391.5\" y=\"175\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"405\" y=\"193\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">4</text><rect x=\"171.5\" y=\"120\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"185\" y=\"138\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">8</text><rect x=\"337\" y=\"160\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"355\" y=\"178\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">11</text><circle cx=\"40\" cy=\"148\" r=\"20\" fill=\"#22a05a\" stroke=\"#14532d\" stroke-width=\"2\"/><text x=\"40\" y=\"154\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">S</text><circle cx=\"230\" cy=\"28\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"230\" y=\"34\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">A</text><circle cx=\"140\" cy=\"238\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"140\" y=\"244\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">B</text><circle cx=\"260\" cy=\"238\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"260\" y=\"244\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">C</text><circle cx=\"360\" cy=\"268\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"360\" y=\"274\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">D</text><circle cx=\"450\" cy=\"108\" r=\"20\" fill=\"#d94343\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><text x=\"450\" y=\"114\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">M</text><rect x=\"20\" y=\"302\" width=\"14\" height=\"14\" fill=\"#22a05a\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"41\" y=\"314\" font-size=\"14\" fill=\"#111827\">Start</text><rect x=\"110\" y=\"302\" width=\"14\" height=\"14\" fill=\"#d94343\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"131\" y=\"314\" font-size=\"14\" fill=\"#111827\">Mål</text></svg><p>Kartan visar stigar i en orienteringsbana. Talen är hur många minuter det tar att springa varje stig.</p><p>a) Hur lång tid tar vägen S → A → M?</p><p>b) Vilken väg från S till M är snabbast, och hur lång tid tar den?</p><p>c) En ny stig mellan S och D tar 10 minuter. Hur lång tid tar den snabbaste vägen från S till M nu?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägg ihop</p><p>9 + 14 = 23 min.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 23 min.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Längs södra delen</p><p>S → B → C → D → M tar 4 + 5 + 3 + 4 = 16 min.</p></li><li><p class=\"facit-rubrik\">Jämför</p><p>S → B → C → M tar 20 min och S → A → M tar 23 min.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> S → B → C → D → M, 16 min.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den nya vägen</p><p>S → D → M tar 10 + 4 = 14 min.</p></li><li><p class=\"facit-rubrik\">Jämför</p><p>Den gamla snabbaste vägen tog 16 min. 14 min är snabbare.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 14 min.</p></div></div></div></div>",
+    "ledtrad": "<p>En ny väg kan ge en snabbare väg till målet.</p>",
+    "spelIntro": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 482 326\" role=\"img\" aria-label=\"Stigar mellan kontroller med S, A, B, C, D och målet M. Kanter: S–A 9, A–M 14, S–B 4, B–C 5, C–D 3, D–M 4, B–A 8, C–M 11.\" style=\"width:100%;max-width:482px;height:auto\"><title>Stigar mellan kontroller med S, A, B, C, D och målet M. Kanter: S–A 9, A–M 14, S–B 4, B–C 5, C–D 3, D–M 4, B–A 8, C–M 11.</title><line x1=\"40\" y1=\"148\" x2=\"230\" y2=\"28\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"230\" y1=\"28\" x2=\"450\" y2=\"108\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"40\" y1=\"148\" x2=\"140\" y2=\"238\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"140\" y1=\"238\" x2=\"260\" y2=\"238\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"260\" y1=\"238\" x2=\"360\" y2=\"268\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"360\" y1=\"268\" x2=\"450\" y2=\"108\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"140\" y1=\"238\" x2=\"230\" y2=\"28\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"260\" y1=\"238\" x2=\"450\" y2=\"108\" stroke=\"#64748b\" stroke-width=\"2.5\"/><rect x=\"121.5\" y=\"75\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"135\" y=\"93\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">9</text><rect x=\"322\" y=\"55\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"340\" y=\"73\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">14</text><rect x=\"76.5\" y=\"180\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"90\" y=\"198\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">4</text><rect x=\"186.5\" y=\"225\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"200\" y=\"243\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">5</text><rect x=\"296.5\" y=\"240\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"310\" y=\"258\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">3</text><rect x=\"391.5\" y=\"175\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"405\" y=\"193\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">4</text><rect x=\"171.5\" y=\"120\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"185\" y=\"138\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">8</text><rect x=\"337\" y=\"160\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"355\" y=\"178\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">11</text><circle cx=\"40\" cy=\"148\" r=\"20\" fill=\"#22a05a\" stroke=\"#14532d\" stroke-width=\"2\"/><text x=\"40\" y=\"154\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">S</text><circle cx=\"230\" cy=\"28\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"230\" y=\"34\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">A</text><circle cx=\"140\" cy=\"238\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"140\" y=\"244\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">B</text><circle cx=\"260\" cy=\"238\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"260\" y=\"244\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">C</text><circle cx=\"360\" cy=\"268\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"360\" y=\"274\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">D</text><circle cx=\"450\" cy=\"108\" r=\"20\" fill=\"#d94343\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><text x=\"450\" y=\"114\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">M</text><rect x=\"20\" y=\"302\" width=\"14\" height=\"14\" fill=\"#22a05a\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"41\" y=\"314\" font-size=\"14\" fill=\"#111827\">Start</text><rect x=\"110\" y=\"302\" width=\"14\" height=\"14\" fill=\"#d94343\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"131\" y=\"314\" font-size=\"14\" fill=\"#111827\">Mål</text></svg><p>Kartan visar stigar i en orienteringsbana. Talen är hur många minuter det tar att springa varje stig.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Hur lång tid tar vägen S → A → M?</p>",
+        "ledtrad": "<p>Två stigar. Lägg ihop deras tider.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "numeriskt",
+        "rättSvar": 23,
+        "tolerans": 0,
+        "svarFormat": "numeriskt",
+        "svarEnhet": "min",
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägg ihop</p><p>9 + 14 = 23 min.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 23 min.</p></div>"
+      },
+      {
+        "fraga": "<p>Vilken väg från S till M är snabbast, och hur lång tid tar den?</p>",
+        "ledtrad": "<p>Stigarna i kartans nedre del är korta. Hur lång tid tar det att springa hela vägen där?</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "flera_delar",
+        "rättSvar": [
+          "S, B, C, D, M",
+          16
+        ],
+        "tolerans": [
+          null,
+          0
+        ],
+        "svarFormat": [
+          "namnordning",
+          "numeriskt"
+        ],
+        "svarEnhet": [
+          null,
+          "min"
+        ],
+        "svarEtiketter": [
+          "Vägen",
+          "Tid (min)"
+        ],
+        "svarsstruktur": "ordnad",
+        "kgInstruktion": "Skriv vägen med bokstäverna i ordning, åtskilda med kommatecken, från start till mål.",
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Längs södra delen</p><p>S → B → C → D → M tar 4 + 5 + 3 + 4 = 16 min.</p></li><li><p class=\"facit-rubrik\">Jämför</p><p>S → B → C → M tar 20 min och S → A → M tar 23 min.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> S → B → C → D → M, 16 min.</p></div>"
+      },
+      {
+        "fraga": "<p>En ny stig mellan S och D tar 10 minuter. Hur lång tid tar den snabbaste vägen från S till M nu?</p>",
+        "ledtrad": "<p>Räkna tiden för en väg som använder den nya stigen och jämför med den snabbaste vägen förut.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 3,
+        "arbetsinsats": 1,
+        "niva": "C",
+        "poang": "0/1/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "numeriskt",
+        "rättSvar": 14,
+        "tolerans": 0,
+        "svarFormat": "numeriskt",
+        "svarEnhet": "min",
+        "etikett": "c",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den nya vägen</p><p>S → D → M tar 10 + 4 = 14 min.</p></li><li><p class=\"facit-rubrik\">Jämför</p><p>Den gamla snabbaste vägen tog 16 min. 14 min är snabbare.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 14 min.</p></div>"
+      }
+    ],
+    "svarFormat": [
+      "numeriskt",
+      [
+        "namnordning",
+        "numeriskt"
+      ],
+      "numeriskt"
+    ],
+    "svarEnhet": [
+      "min",
+      [
+        null,
+        "min"
+      ],
+      "min"
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "2.216",
+    "kap": 2,
+    "omr": "viktade_vagar",
+    "niva": "E",
+    "poang": "3/0/0",
+    "familj": "Billigaste väg i grafer",
+    "formaga": [
+      "procedur"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      19,
+      "S → B → C → M",
+      [
+        "S, B, D, M",
+        17
+      ]
+    ],
+    "tolerans": [
+      0,
+      null,
+      [
+        null,
+        0
+      ]
+    ],
+    "t": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 472 266\" role=\"img\" aria-label=\"Korridorer på ett sjukhus med S, A, B, C, D och målet M. Kanter: S–A 5, S–B 7, A–C 6, B–C 3, C–M 8, B–D 4, D–M 6, A–B 4.\" style=\"width:100%;max-width:472px;height:auto\"><title>Korridorer på ett sjukhus med S, A, B, C, D och målet M. Kanter: S–A 5, S–B 7, A–C 6, B–C 3, C–M 8, B–D 4, D–M 6, A–B 4.</title><line x1=\"40\" y1=\"118\" x2=\"170\" y2=\"28\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"40\" y1=\"118\" x2=\"170\" y2=\"208\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"170\" y1=\"28\" x2=\"310\" y2=\"38\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"170\" y1=\"208\" x2=\"310\" y2=\"38\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"310\" y1=\"38\" x2=\"440\" y2=\"118\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"170\" y1=\"208\" x2=\"310\" y2=\"198\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"310\" y1=\"198\" x2=\"440\" y2=\"118\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"170\" y1=\"28\" x2=\"170\" y2=\"208\" stroke=\"#64748b\" stroke-width=\"2.5\"/><rect x=\"91.5\" y=\"60\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"105\" y=\"78\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">5</text><rect x=\"91.5\" y=\"150\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"105\" y=\"168\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">7</text><rect x=\"226.5\" y=\"20\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"240\" y=\"38\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">6</text><rect x=\"226.5\" y=\"110\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"240\" y=\"128\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">3</text><rect x=\"361.5\" y=\"65\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"375\" y=\"83\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">8</text><rect x=\"226.5\" y=\"190\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"240\" y=\"208\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">4</text><rect x=\"361.5\" y=\"145\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"375\" y=\"163\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">6</text><rect x=\"156.5\" y=\"105\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"170\" y=\"123\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">4</text><circle cx=\"40\" cy=\"118\" r=\"20\" fill=\"#22a05a\" stroke=\"#14532d\" stroke-width=\"2\"/><text x=\"40\" y=\"124\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">S</text><circle cx=\"170\" cy=\"28\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"170\" y=\"34\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">A</text><circle cx=\"170\" cy=\"208\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"170\" y=\"214\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">B</text><circle cx=\"310\" cy=\"38\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"310\" y=\"44\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">C</text><circle cx=\"310\" cy=\"198\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"310\" y=\"204\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">D</text><circle cx=\"440\" cy=\"118\" r=\"20\" fill=\"#d94343\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><text x=\"440\" y=\"124\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">M</text><rect x=\"20\" y=\"242\" width=\"14\" height=\"14\" fill=\"#22a05a\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"41\" y=\"254\" font-size=\"14\" fill=\"#111827\">Start</text><rect x=\"110\" y=\"242\" width=\"14\" height=\"14\" fill=\"#d94343\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"131\" y=\"254\" font-size=\"14\" fill=\"#111827\">Mål</text></svg><p>En robot kör mediciner från förrådet S till avdelningen M. Talen är hur många minuter det tar att köra genom varje korridor.</p><p>a) Hur lång tid tar vägen S → A → C → M?</p><p>b) Vilken av vägarna S → A → C → M och S → B → C → M går fortast?</p><p>c) Vilken väg från S till M går allra fortast, och hur lång tid tar den?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägg ihop</p><p>5 + 6 + 8 = 19 min.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 19 min.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båda vägarna</p><p>S → A → C → M tar 19 min och S → B → C → M tar 7 + 3 + 8 = 18 min.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> S → B → C → M.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vägen via D</p><p>S → B → D → M tar 7 + 4 + 6 = 17 min.</p></li><li><p class=\"facit-rubrik\">Jämför</p><p>Vägarna via C tar 18 och 19 min, och S → A → B → D → M tar 19 min.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> S → B → D → M, 17 min.</p></div></div></div></div>",
+    "ledtrad": "<p>Jämför den sammanlagda tiden för alla vägar, även de som inte nämns i frågan.</p>",
+    "spelIntro": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 472 266\" role=\"img\" aria-label=\"Korridorer på ett sjukhus med S, A, B, C, D och målet M. Kanter: S–A 5, S–B 7, A–C 6, B–C 3, C–M 8, B–D 4, D–M 6, A–B 4.\" style=\"width:100%;max-width:472px;height:auto\"><title>Korridorer på ett sjukhus med S, A, B, C, D och målet M. Kanter: S–A 5, S–B 7, A–C 6, B–C 3, C–M 8, B–D 4, D–M 6, A–B 4.</title><line x1=\"40\" y1=\"118\" x2=\"170\" y2=\"28\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"40\" y1=\"118\" x2=\"170\" y2=\"208\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"170\" y1=\"28\" x2=\"310\" y2=\"38\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"170\" y1=\"208\" x2=\"310\" y2=\"38\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"310\" y1=\"38\" x2=\"440\" y2=\"118\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"170\" y1=\"208\" x2=\"310\" y2=\"198\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"310\" y1=\"198\" x2=\"440\" y2=\"118\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"170\" y1=\"28\" x2=\"170\" y2=\"208\" stroke=\"#64748b\" stroke-width=\"2.5\"/><rect x=\"91.5\" y=\"60\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"105\" y=\"78\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">5</text><rect x=\"91.5\" y=\"150\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"105\" y=\"168\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">7</text><rect x=\"226.5\" y=\"20\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"240\" y=\"38\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">6</text><rect x=\"226.5\" y=\"110\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"240\" y=\"128\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">3</text><rect x=\"361.5\" y=\"65\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"375\" y=\"83\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">8</text><rect x=\"226.5\" y=\"190\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"240\" y=\"208\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">4</text><rect x=\"361.5\" y=\"145\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"375\" y=\"163\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">6</text><rect x=\"156.5\" y=\"105\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"170\" y=\"123\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">4</text><circle cx=\"40\" cy=\"118\" r=\"20\" fill=\"#22a05a\" stroke=\"#14532d\" stroke-width=\"2\"/><text x=\"40\" y=\"124\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">S</text><circle cx=\"170\" cy=\"28\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"170\" y=\"34\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">A</text><circle cx=\"170\" cy=\"208\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"170\" y=\"214\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">B</text><circle cx=\"310\" cy=\"38\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"310\" y=\"44\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">C</text><circle cx=\"310\" cy=\"198\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"310\" y=\"204\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">D</text><circle cx=\"440\" cy=\"118\" r=\"20\" fill=\"#d94343\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><text x=\"440\" y=\"124\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">M</text><rect x=\"20\" y=\"242\" width=\"14\" height=\"14\" fill=\"#22a05a\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"41\" y=\"254\" font-size=\"14\" fill=\"#111827\">Start</text><rect x=\"110\" y=\"242\" width=\"14\" height=\"14\" fill=\"#d94343\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"131\" y=\"254\" font-size=\"14\" fill=\"#111827\">Mål</text></svg><p>En robot kör mediciner från förrådet S till avdelningen M. Talen är hur många minuter det tar att köra genom varje korridor.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Hur lång tid tar vägen S → A → C → M?</p>",
+        "ledtrad": "<p>Lägg ihop tiderna för korridorerna S–A, A–C och C–M.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "numeriskt",
+        "rättSvar": 19,
+        "tolerans": 0,
+        "svarFormat": "numeriskt",
+        "svarEnhet": "min",
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägg ihop</p><p>5 + 6 + 8 = 19 min.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 19 min.</p></div>"
+      },
+      {
+        "fraga": "<p>Vilken av vägarna S → A → C → M och S → B → C → M går fortast?</p>",
+        "ledtrad": "<p>Räkna ut tiden för vägen via B och jämför med vägen via A.</p>",
+        "alternativ": [
+          {
+            "txt": "S → B → C → M",
+            "ratt": true,
+            "kommentar": "Den tar 7 + 3 + 8 = 18 min, en minut mindre än vägen via A."
+          },
+          {
+            "txt": "S → A → C → M",
+            "ratt": false,
+            "kommentar": "Den tar 19 min, men S → B → C → M tar 18 min."
+          },
+          {
+            "txt": "De tar lika lång tid",
+            "ratt": false,
+            "kommentar": "Vägarna tar 19 och 18 min."
+          },
+          {
+            "txt": "Det går inte att avgöra",
+            "ratt": false,
+            "kommentar": "Lägg ihop tiderna längs vägarna: 19 och 18 min."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "S → B → C → M",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båda vägarna</p><p>S → A → C → M tar 19 min och S → B → C → M tar 7 + 3 + 8 = 18 min.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> S → B → C → M.</p><ul><li><strong>S → B → C → M:</strong> Den tar 7 + 3 + 8 = 18 min, en minut mindre än vägen via A.</li><li><strong>S → A → C → M:</strong> Den tar 19 min, men S → B → C → M tar 18 min.</li><li><strong>De tar lika lång tid:</strong> Vägarna tar 19 och 18 min.</li><li><strong>Det går inte att avgöra:</strong> Lägg ihop tiderna längs vägarna: 19 och 18 min.</li></ul></div>"
+      },
+      {
+        "fraga": "<p>Vilken väg från S till M går allra fortast, och hur lång tid tar den?</p>",
+        "ledtrad": "<p>Alla vägar till M går in via C eller via D. Pröva också vägen via D.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "flera_delar",
+        "rättSvar": [
+          "S, B, D, M",
+          17
+        ],
+        "tolerans": [
+          null,
+          0
+        ],
+        "svarFormat": [
+          "namnordning",
+          "numeriskt"
+        ],
+        "svarEnhet": [
+          null,
+          "min"
+        ],
+        "svarEtiketter": [
+          "Vägen",
+          "Tid (min)"
+        ],
+        "svarsstruktur": "ordnad",
+        "kgInstruktion": "Skriv vägen med bokstäverna i ordning, åtskilda med kommatecken, från start till mål.",
+        "etikett": "c",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vägen via D</p><p>S → B → D → M tar 7 + 4 + 6 = 17 min.</p></li><li><p class=\"facit-rubrik\">Jämför</p><p>Vägarna via C tar 18 och 19 min, och S → A → B → D → M tar 19 min.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> S → B → D → M, 17 min.</p></div>"
+      }
+    ],
+    "svarFormat": [
+      "numeriskt",
+      null,
+      [
+        "namnordning",
+        "numeriskt"
+      ]
+    ],
+    "svarEnhet": [
+      "min",
+      null,
+      [
+        null,
+        "min"
+      ]
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "2.217",
+    "kap": 2,
+    "omr": "viktade_vagar",
+    "niva": "E",
+    "poang": "2/0/0",
+    "familj": "Billigaste väg i grafer",
+    "formaga": [
+      "procedur"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      70,
+      [
+        "S, B, A, M",
+        65
+      ]
+    ],
+    "tolerans": [
+      0,
+      [
+        null,
+        0
+      ]
+    ],
+    "t": "<p>Ett företag skickar paket mellan sina lager. Tabellen visar priset i kronor för att skicka ett paket mellan två lager. Ett paket ska skickas från lagret S till lagret M, och det får gå via andra lager.</p><table class=\"data\"><thead><tr><th style=\"text-align:left\">Mellan</th><th style=\"text-align:left\">Pris (kr)</th></tr></thead><tbody><tr><td style=\"text-align:left\">S och A</td><td style=\"text-align:left\">40</td></tr><tr><td style=\"text-align:left\">S och B</td><td style=\"text-align:left\">25</td></tr><tr><td style=\"text-align:left\">A och M</td><td style=\"text-align:left\">30</td></tr><tr><td style=\"text-align:left\">B och A</td><td style=\"text-align:left\">10</td></tr><tr><td style=\"text-align:left\">B och M</td><td style=\"text-align:left\">60</td></tr></tbody></table><p>a) Vad kostar det att skicka paketet S → A → M?</p><p>b) Vilken väg är billigast, och vad kostar den?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägg ihop</p><p>40 + 30 = 70 kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 70 kr.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rita gärna en graf</p><p>Lagren är noder och raderna i tabellen är kanter med priser.</p></li><li><p class=\"facit-rubrik\">Jämför vägarna</p><p>S → A → M: 70 kr. S → B → M: 25 + 60 = 85 kr. S → B → A → M: 25 + 10 + 30 = 65 kr. S → A → B → M: 40 + 10 + 60 = 110 kr.</p></li><li><p class=\"facit-rubrik\">Billigast</p><p>S → B → A → M kostar 65 kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> S → B → A → M, 65 kr.</p></div></div></div></div>",
+    "ledtrad": "<p>En tabell med priser mellan platser kan ritas som en graf.</p>",
+    "spelIntro": "<p>Ett företag skickar paket mellan sina lager. Tabellen visar priset i kronor för att skicka ett paket mellan två lager. Ett paket ska skickas från lagret S till lagret M, och det får gå via andra lager.</p><table class=\"data\"><thead><tr><th style=\"text-align:left\">Mellan</th><th style=\"text-align:left\">Pris (kr)</th></tr></thead><tbody><tr><td style=\"text-align:left\">S och A</td><td style=\"text-align:left\">40</td></tr><tr><td style=\"text-align:left\">S och B</td><td style=\"text-align:left\">25</td></tr><tr><td style=\"text-align:left\">A och M</td><td style=\"text-align:left\">30</td></tr><tr><td style=\"text-align:left\">B och A</td><td style=\"text-align:left\">10</td></tr><tr><td style=\"text-align:left\">B och M</td><td style=\"text-align:left\">60</td></tr></tbody></table>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Vad kostar det att skicka paketet S → A → M?</p>",
+        "ledtrad": "<p>Leta upp priserna för S och A och för A och M i tabellen.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "numeriskt",
+        "rättSvar": 70,
+        "tolerans": 0,
+        "svarFormat": "numeriskt",
+        "svarEnhet": "kr",
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägg ihop</p><p>40 + 30 = 70 kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 70 kr.</p></div>"
+      },
+      {
+        "fraga": "<p>Vilken väg är billigast, och vad kostar den?</p>",
+        "ledtrad": "<p>Rita lagren som punkter och raderna i tabellen som linjer. Kan det löna sig att gå via två lager?</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "flera_delar",
+        "rättSvar": [
+          "S, B, A, M",
+          65
+        ],
+        "tolerans": [
+          null,
+          0
+        ],
+        "svarFormat": [
+          "namnordning",
+          "numeriskt"
+        ],
+        "svarEnhet": [
+          null,
+          "kr"
+        ],
+        "svarEtiketter": [
+          "Vägen",
+          "Pris (kr)"
+        ],
+        "svarsstruktur": "ordnad",
+        "kgInstruktion": "Skriv vägen med bokstäverna i ordning, åtskilda med kommatecken, från start till mål.",
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rita gärna en graf</p><p>Lagren är noder och raderna i tabellen är kanter med priser.</p></li><li><p class=\"facit-rubrik\">Jämför vägarna</p><p>S → A → M: 70 kr. S → B → M: 25 + 60 = 85 kr. S → B → A → M: 25 + 10 + 30 = 65 kr. S → A → B → M: 40 + 10 + 60 = 110 kr.</p></li><li><p class=\"facit-rubrik\">Billigast</p><p>S → B → A → M kostar 65 kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> S → B → A → M, 65 kr.</p></div>"
+      }
+    ],
+    "svarFormat": [
+      "numeriskt",
+      [
+        "namnordning",
+        "numeriskt"
+      ]
+    ],
+    "svarEnhet": [
+      "kr",
+      [
+        null,
+        "kr"
+      ]
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b"
+    ]
+  },
+  {
     "id": "3.01",
     "kap": 2,
     "omr": "minimax",

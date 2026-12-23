@@ -58,7 +58,7 @@ window.BANK2 = [
     "typ": "beräkna centripetalacceleration ur fart och radie, ur diagram, sökt acceleration",
     "poang": "(2/0/0)",
     "t": "<p>En gokart kör med farten 14 m/s genom en kurva. Kurvans radie är 28 m.</p>\n<p>Hur stor är gokartens centripetalacceleration?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 280\" width=\"480\" height=\"280\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Cirkelbana med radie och tangentiell hastighet\" style=\"max-width:100%;height:auto\"><title>Cirkelbana med radie och tangentiell hastighet</title><rect width=\"480\" height=\"280\" fill=\"white\"/><circle cx=\"230\" cy=\"140\" r=\"83\" fill=\"none\" stroke=\"#7b8797\" stroke-width=\"2\"/><circle cx=\"230\" cy=\"140\" r=\"3\" fill=\"#223047\" stroke=\"#223047\" stroke-width=\"2\"/><line x1=\"230.000\" y1=\"140.000\" x2=\"313.000\" y2=\"140.000\" stroke=\"#7b8797\" stroke-width=\"1.5\" stroke-dasharray=\"5 5\"/><text x=\"270.00\" y=\"128.00\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#223047\" text-anchor=\"middle\">28 m</text><circle cx=\"313\" cy=\"140\" r=\"8\" fill=\"#2867a8\" stroke=\"#2867a8\" stroke-width=\"2\"/><line x1=\"313.000\" y1=\"140.000\" x2=\"313.000\" y2=\"64.300\" stroke=\"#2867a8\" stroke-width=\"2.4\"/><polygon points=\"313,58 309.0,67.0 317.0,67.0\" fill=\"#2867a8\"/><text x=\"380\" y=\"65.00\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#223047\" text-anchor=\"middle\">14 m/s</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Välj sambandet för cirkelrörelse</p><p>Centripetalaccelerationen beskriver hur hastighetens riktning ändras och pekar in mot kurvans mitt:</p><div class=\"facit-matte\">\\[a_c=\\frac{v^2}{r}.\\]</div></li><li><p class=\"facit-rubrik\">Sätt in fart och radie</p><div class=\"facit-matte\">\\[a_c=\\frac{14^2}{28}=\\frac{196}{28}=7{,}0\\,\\text{m/s}^2.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7{,}0\\,\\text{m/s}^2\\), in mot kurvans mitt.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Välj sambandet för cirkelrörelse</p><p>Centripetalaccelerationen beskriver hur hastighetens riktning ändras och pekar in mot kurvans mitt:</p><div class=\"facit-matte\">\\[a_c=\\frac{v^2}{r}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in fart och radie</p><div class=\"facit-matte\">\\[a_c=\\frac{14^2}{28}=\\frac{196}{28}=7{,}0\\,\\text{m/s}^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7{,}0\\,\\text{m/s}^2\\), in mot kurvans mitt.</p></div>",
     "familj": "Fart, varvtal och centripetalacceleration",
     "formaga": [
       "procedur"
@@ -4801,7 +4801,7 @@ window.BANK2 = [
     "typ": "bestämma fjäderkonstant ur kraft och förlängning, ur text, sökt fjäderkonstant",
     "poang": "(2/0/0)",
     "t": "<p>En kraft på 3,6 N förlänger en fjäder 4,5 cm. Bestäm fjäderkonstanten.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 280\" width=\"480\" height=\"280\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Fjäder och massa; förlängning från referensläge\" style=\"max-width:100%;height:auto\"><title>Fjäder och massa; förlängning från referensläge</title><rect width=\"480\" height=\"280\" fill=\"white\"/><line x1=\"60.000\" y1=\"65.000\" x2=\"60.000\" y2=\"205.000\" stroke=\"#223047\" stroke-width=\"2\"/><line x1=\"50.000\" y1=\"205.000\" x2=\"440.000\" y2=\"205.000\" stroke=\"#7b8797\" stroke-width=\"2\"/><polyline points=\"60.000,170.000 75.000,170.000 75.000,177.000 82.750,163.000 90.500,177.000 98.250,163.000 106.000,177.000 113.750,163.000 121.500,177.000 129.250,163.000 137.000,177.000 144.750,163.000 152.500,177.000 160.250,163.000 168.000,177.000 175.750,163.000 183.500,177.000 191.250,163.000 199.000,177.000 206.750,163.000 214.500,177.000 222.250,163.000 230.000,177.000 230.000,170.000 245.000,170.000\" fill=\"none\" stroke=\"#223047\" stroke-width=\"2\"/><rect x=\"245\" y=\"145\" width=\"60\" height=\"60\" rx=\"3\" fill=\"#eaf2f8\" stroke=\"#223047\" stroke-width=\"2\"/><text x=\"275.00\" y=\"180.00\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#223047\" text-anchor=\"middle\">m</text><text x=\"153.00\" y=\"148.00\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#223047\" text-anchor=\"middle\">k</text><line x1=\"225.000\" y1=\"120.000\" x2=\"225.000\" y2=\"225.000\" stroke=\"#7b8797\" stroke-width=\"1\" stroke-dasharray=\"5 5\"/><line x1=\"225.000\" y1=\"240.000\" x2=\"275.000\" y2=\"240.000\" stroke=\"#7b8797\" stroke-width=\"1.2\"/><line x1=\"225.000\" y1=\"245.000\" x2=\"225.000\" y2=\"235.000\" stroke=\"#7b8797\" stroke-width=\"1.2\"/><line x1=\"275.000\" y1=\"245.000\" x2=\"275.000\" y2=\"235.000\" stroke=\"#7b8797\" stroke-width=\"1.2\"/><text x=\"250.00\" y=\"230.00\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#223047\" text-anchor=\"middle\">x</text><text x=\"225.00\" y=\"103.00\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#7b8797\" text-anchor=\"middle\">x = 0</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Omvandla förlängningen</p><p>Fjäderkonstanten ska anges i N/m. Skriv därför förlängningen i meter:</p><div class=\"facit-matte\">\\[x=4{,}5\\,\\text{cm}=0{,}045\\,\\text{m}.\\]</div></li><li><p class=\"facit-rubrik\">Lös ut fjäderkonstanten</p><p>Hookes lag kopplar kraftens storlek till förlängningen:</p><div class=\"facit-matte\">\\[F=kx\\quad\\Rightarrow\\quad k=\\frac Fx.\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[k=\\frac{3{,}6}{0{,}045}=80\\,\\text{N/m}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(80\\,\\text{N/m}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Omvandla förlängningen</p><p>Fjäderkonstanten ska anges i N/m. Skriv därför förlängningen i meter:</p><div class=\"facit-matte\">\\[x=4{,}5\\,\\text{cm}=0{,}045\\,\\text{m}\\]</div></li><li><p class=\"facit-rubrik\">Lös ut fjäderkonstanten</p><p>Hookes lag kopplar kraftens storlek till förlängningen:</p><div class=\"facit-matte\">\\[F=kx\\quad\\Rightarrow\\quad k=\\frac Fx\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[k=\\frac{3{,}6}{0{,}045}=80\\,\\text{N/m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(80\\,\\text{N/m}\\).</p></div>",
     "familj": "Hookes lag och fjäderkonstant",
     "formaga": [
       "procedur"
@@ -14634,7 +14634,7 @@ window.BANK2 = [
     "typ": "beräkna fältstyrka mellan plattor och acceleration hos en proton, ur text, sökt E och a",
     "poang": "(1/2/0)",
     "t": "<p>Två parallella plattor har spänningsskillnaden 2,4 kV och avståndet 3,0 cm. Mellan plattorna finns ett homogent elektriskt fält.</p><ol type=\"a\"><li>Bestäm fältstyrkan.</li><li>Bestäm accelerationen för en proton i fältet.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Omvandla till SI-enheter</p><div class=\"facit-matte\">\\[U=2{,}4\\,\\text{kV}=2400\\,\\text{V},\\qquad d=3{,}0\\,\\text{cm}=0{,}030\\,\\text{m}.\\]</div></li><li><p class=\"facit-rubrik\">Bestäm fältstyrkan</p><p>Fältet mellan plattorna är homogent:</p><div class=\"facit-matte\">\\[E=\\frac Ud=\\frac{2400}{0{,}030}=8{,}0\\cdot10^4\\,\\text{N/C}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8{,}0\\cdot10^4\\,\\text{N/C}\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Omvandla till SI-enheter</p><div class=\"facit-matte\">\\[U=2{,}4\\,\\text{kV}=2400\\,\\text{V},\\qquad d=3{,}0\\,\\text{cm}=0{,}030\\,\\text{m}.\\]</div></li><li><p class=\"facit-rubrik\">Bestäm fältstyrkan</p><p>Fältet mellan plattorna är homogent:</p><div class=\"facit-matte\">\\[E=\\frac Ud=\\frac{2400}{0{,}030}=8{,}0\\cdot10^4\\,\\text{N/C}.\\]</div></li><li><p class=\"facit-rubrik\">Beräkna kraften på protonen</p><p>Protonens laddning är positiv och har beloppet \\(e=1{,}602\\cdot10^{-19}\\,\\text{C}\\). Kraften verkar i fältets riktning:</p><div class=\"facit-matte\">\\[F=eE=1{,}602\\cdot10^{-19}\\cdot8{,}0\\cdot10^4=1{,}2816\\cdot10^{-14}\\,\\text{N}.\\]</div></li><li><p class=\"facit-rubrik\">Använd Newtons andra lag</p><div class=\"facit-matte\">\\[a=\\frac F{m_p}=\\frac{1{,}2816\\cdot10^{-14}}{1{,}67\\cdot10^{-27}}\\approx7{,}674\\cdot10^{12}\\,\\text{m/s}^2.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka \\(7{,}7\\cdot10^{12}\\,\\text{m/s}^2\\), i fältets riktning.</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Omvandla till SI-enheter</p><div class=\"facit-matte\">\\[U=2{,}4\\,\\text{kV}=2400\\,\\text{V},\\qquad d=3{,}0\\,\\text{cm}=0{,}030\\,\\text{m}\\]</div></li><li><p class=\"facit-rubrik\">Bestäm fältstyrkan</p><p>Fältet mellan plattorna är homogent:</p><div class=\"facit-matte\">\\[E=\\frac Ud=\\frac{2400}{0{,}030}=8{,}0\\cdot10^4\\,\\text{N/C}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8{,}0\\cdot10^4\\,\\text{N/C}\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Omvandla till SI-enheter</p><div class=\"facit-matte\">\\[U=2{,}4\\,\\text{kV}=2400\\,\\text{V},\\qquad d=3{,}0\\,\\text{cm}=0{,}030\\,\\text{m}\\]</div></li><li><p class=\"facit-rubrik\">Bestäm fältstyrkan</p><p>Fältet mellan plattorna är homogent:</p><div class=\"facit-matte\">\\[E=\\frac Ud=\\frac{2400}{0{,}030}=8{,}0\\cdot10^4\\,\\text{N/C}\\]</div></li><li><p class=\"facit-rubrik\">Beräkna kraften på protonen</p><p>Protonens laddning är positiv och har beloppet \\(e=1{,}602\\cdot10^{-19}\\,\\text{C}\\). Kraften verkar i fältets riktning:</p><div class=\"facit-matte\">\\[F=eE=1{,}602\\cdot10^{-19}\\cdot8{,}0\\cdot10^4=1{,}2816\\cdot10^{-14}\\,\\text{N}\\]</div></li><li><p class=\"facit-rubrik\">Använd Newtons andra lag</p><div class=\"facit-matte\">\\[a=\\frac F{m_p}=\\frac{1{,}2816\\cdot10^{-14}}{1{,}67\\cdot10^{-27}}\\approx7{,}674\\cdot10^{12}\\,\\text{m/s}^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka \\(7{,}7\\cdot10^{12}\\,\\text{m/s}^2\\), i fältets riktning.</p></div></div></div></div>",
     "familj": "Elektrisk kraft och fältstyrka",
     "formaga": [
       "procedur"
@@ -14675,7 +14675,7 @@ window.BANK2 = [
       {
         "etikett": "a",
         "t": "<p>Två parallella plattor har spänningsskillnaden 2,4 kV och avståndet 3,0 cm. Mellan plattorna finns ett homogent elektriskt fält.</p><div class=\"spel-en-del\"><p>Bestäm fältstyrkan.</p></div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Omvandla till SI-enheter</p><div class=\"facit-matte\">\\[U=2{,}4\\,\\text{kV}=2400\\,\\text{V},\\qquad d=3{,}0\\,\\text{cm}=0{,}030\\,\\text{m}.\\]</div></li><li><p class=\"facit-rubrik\">Bestäm fältstyrkan</p><p>Fältet mellan plattorna är homogent:</p><div class=\"facit-matte\">\\[E=\\frac Ud=\\frac{2400}{0{,}030}=8{,}0\\cdot10^4\\,\\text{N/C}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8{,}0\\cdot10^4\\,\\text{N/C}\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Omvandla till SI-enheter</p><div class=\"facit-matte\">\\[U=2{,}4\\,\\text{kV}=2400\\,\\text{V},\\qquad d=3{,}0\\,\\text{cm}=0{,}030\\,\\text{m}\\]</div></li><li><p class=\"facit-rubrik\">Bestäm fältstyrkan</p><p>Fältet mellan plattorna är homogent:</p><div class=\"facit-matte\">\\[E=\\frac Ud=\\frac{2400}{0{,}030}=8{,}0\\cdot10^4\\,\\text{N/C}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8{,}0\\cdot10^4\\,\\text{N/C}\\).</p></div>",
         "ledtrad": "<p>Hur många volt faller spänningen för varje meter mellan plattorna?</p>",
         "niva": "C",
         "poang": "0/1/0",
@@ -14684,7 +14684,7 @@ window.BANK2 = [
       {
         "etikett": "b",
         "t": "<p>Två parallella plattor har spänningsskillnaden 2,4 kV och avståndet 3,0 cm. Mellan plattorna finns ett homogent elektriskt fält.</p><div class=\"spel-en-del\"><p>Bestäm accelerationen för en proton i fältet.</p></div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Omvandla till SI-enheter</p><div class=\"facit-matte\">\\[U=2{,}4\\,\\text{kV}=2400\\,\\text{V},\\qquad d=3{,}0\\,\\text{cm}=0{,}030\\,\\text{m}.\\]</div></li><li><p class=\"facit-rubrik\">Bestäm fältstyrkan</p><p>Fältet mellan plattorna är homogent:</p><div class=\"facit-matte\">\\[E=\\frac Ud=\\frac{2400}{0{,}030}=8{,}0\\cdot10^4\\,\\text{N/C}.\\]</div></li><li><p class=\"facit-rubrik\">Beräkna kraften på protonen</p><p>Protonens laddning är positiv och har beloppet \\(e=1{,}602\\cdot10^{-19}\\,\\text{C}\\). Kraften verkar i fältets riktning:</p><div class=\"facit-matte\">\\[F=eE=1{,}602\\cdot10^{-19}\\cdot8{,}0\\cdot10^4=1{,}2816\\cdot10^{-14}\\,\\text{N}.\\]</div></li><li><p class=\"facit-rubrik\">Använd Newtons andra lag</p><div class=\"facit-matte\">\\[a=\\frac F{m_p}=\\frac{1{,}2816\\cdot10^{-14}}{1{,}67\\cdot10^{-27}}\\approx7{,}674\\cdot10^{12}\\,\\text{m/s}^2.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka \\(7{,}7\\cdot10^{12}\\,\\text{m/s}^2\\), i fältets riktning.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Omvandla till SI-enheter</p><div class=\"facit-matte\">\\[U=2{,}4\\,\\text{kV}=2400\\,\\text{V},\\qquad d=3{,}0\\,\\text{cm}=0{,}030\\,\\text{m}\\]</div></li><li><p class=\"facit-rubrik\">Bestäm fältstyrkan</p><p>Fältet mellan plattorna är homogent:</p><div class=\"facit-matte\">\\[E=\\frac Ud=\\frac{2400}{0{,}030}=8{,}0\\cdot10^4\\,\\text{N/C}\\]</div></li><li><p class=\"facit-rubrik\">Beräkna kraften på protonen</p><p>Protonens laddning är positiv och har beloppet \\(e=1{,}602\\cdot10^{-19}\\,\\text{C}\\). Kraften verkar i fältets riktning:</p><div class=\"facit-matte\">\\[F=eE=1{,}602\\cdot10^{-19}\\cdot8{,}0\\cdot10^4=1{,}2816\\cdot10^{-14}\\,\\text{N}\\]</div></li><li><p class=\"facit-rubrik\">Använd Newtons andra lag</p><div class=\"facit-matte\">\\[a=\\frac F{m_p}=\\frac{1{,}2816\\cdot10^{-14}}{1{,}67\\cdot10^{-27}}\\approx7{,}674\\cdot10^{12}\\,\\text{m/s}^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka \\(7{,}7\\cdot10^{12}\\,\\text{m/s}^2\\), i fältets riktning.</p></div>",
         "ledtrad": "<p>Hur stor kraft får protonen av fältet? Vilken massa har den?</p>",
         "niva": "C",
         "poang": "0/1/0",
@@ -19380,7 +19380,38 @@ window.BANK2 = [
     "familjTidigare": [
       "Riktningsfrågor: kraft på ledare i magnetfält"
     ],
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Pilen åt höger visar hur strömmen går. Den magnetiska kraften verkar tvärs över ledaren."}, {"txt": "vänster", "ratt": false, "kommentar": "Åt vänster skulle kraften verka längs ledaren, fast mot strömmen. Här ska den bilda rät vinkel med ledaren."}, {"txt": "uppåt", "ratt": false, "kommentar": "Uppåt skulle kraften peka om fältet gick in i papperet. Punkterna visar att det kommer mot dig."}, {"txt": "nedåt", "ratt": true, "kommentar": "Rikta höger tumme åt höger och fingrarna ut ur papperet, mot dig. Handflatan visar att kraften är riktad nedåt."}, {"txt": "in i pappret", "ratt": false, "kommentar": "En kraft in i papperet skulle vara motriktad fältet. Kraften ska stå vinkelrätt mot fältet."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Punkterna visar magnetfältet. Eftersom det pekar mot dig måste kraften ligga i papperets plan."}],
+    "alternativ": [
+      {
+        "txt": "höger",
+        "ratt": false,
+        "kommentar": "Pilen åt höger visar hur strömmen går. Den magnetiska kraften verkar tvärs över ledaren."
+      },
+      {
+        "txt": "vänster",
+        "ratt": false,
+        "kommentar": "Åt vänster skulle kraften verka längs ledaren, fast mot strömmen. Här ska den bilda rät vinkel med ledaren."
+      },
+      {
+        "txt": "uppåt",
+        "ratt": false,
+        "kommentar": "Uppåt skulle kraften peka om fältet gick in i pappret. Punkterna visar att det kommer mot dig."
+      },
+      {
+        "txt": "nedåt",
+        "ratt": true,
+        "kommentar": "Rikta höger tumme åt höger och fingrarna ut ur pappret, mot dig. Handflatan visar att kraften är riktad nedåt."
+      },
+      {
+        "txt": "in i pappret",
+        "ratt": false,
+        "kommentar": "En kraft in i pappret skulle vara motriktad fältet. Kraften ska stå vinkelrätt mot fältet."
+      },
+      {
+        "txt": "ut ur pappret",
+        "ratt": false,
+        "kommentar": "Punkterna visar magnetfältet. Eftersom det pekar mot dig måste kraften ligga i papprets plan."
+      }
+    ],
     "traningsniva": 1,
     "miniräknare": true,
     "geogebra": false
@@ -19408,7 +19439,38 @@ window.BANK2 = [
     "familjTidigare": [
       "Riktningsfrågor: kraft på ledare i magnetfält"
     ],
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Höger och vänster ligger båda längs staven. Kraften ska vara vinkelrät mot den."}, {"txt": "vänster", "ratt": false, "kommentar": "Åt vänster går strömmen. Titta på vart handflatan är vänd när tummen pekar åt vänster."}, {"txt": "uppåt", "ratt": true, "kommentar": "Punkterna visar att fältet går mot dig. Med höger tumme åt vänster och fingrarna mot dig vänds handflatan uppåt."}, {"txt": "nedåt", "ratt": false, "kommentar": "Nedåt stämmer för ström åt höger i det här fältet. Titta på åt vilket håll pilen på staven pekar."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Då skulle kraften peka rakt mot magnetfältet. Tänk på att vinkeln mellan dem ska vara 90°."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Fältet pekar ut ur papperet. En kraft i samma riktning skulle sakna den räta vinkeln mot fältet."}],
+    "alternativ": [
+      {
+        "txt": "höger",
+        "ratt": false,
+        "kommentar": "Höger och vänster ligger båda längs staven. Kraften ska vara vinkelrät mot den."
+      },
+      {
+        "txt": "vänster",
+        "ratt": false,
+        "kommentar": "Åt vänster går strömmen. Titta på vart handflatan är vänd när tummen pekar åt vänster."
+      },
+      {
+        "txt": "uppåt",
+        "ratt": true,
+        "kommentar": "Punkterna visar att fältet går mot dig. Med höger tumme åt vänster och fingrarna mot dig vänds handflatan uppåt."
+      },
+      {
+        "txt": "nedåt",
+        "ratt": false,
+        "kommentar": "Nedåt stämmer för ström åt höger i det här fältet. Titta på åt vilket håll pilen på staven pekar."
+      },
+      {
+        "txt": "in i pappret",
+        "ratt": false,
+        "kommentar": "Då skulle kraften peka rakt mot magnetfältet. Tänk på att vinkeln mellan dem ska vara 90°."
+      },
+      {
+        "txt": "ut ur pappret",
+        "ratt": false,
+        "kommentar": "Fältet pekar ut ur pappret. En kraft i samma riktning skulle sakna den räta vinkeln mot fältet."
+      }
+    ],
     "traningsniva": 1,
     "miniräknare": true,
     "geogebra": false
@@ -19436,7 +19498,38 @@ window.BANK2 = [
     "familjTidigare": [
       "Riktningsfrågor: kraft på ledare i magnetfält"
     ],
-    "alternativ": [{"txt": "höger", "ratt": true, "kommentar": "Håll höger tumme uppåt längs ledaren. När fingrarna pekar mot dig är handflatan vänd åt höger."}, {"txt": "vänster", "ratt": false, "kommentar": "Med strömmen uppåt skulle ett fält in i papperet ge kraft åt vänster. Här visar punkterna motsatt fältriktning."}, {"txt": "uppåt", "ratt": false, "kommentar": "Tummen pekar uppåt i strömmens riktning. Handflatan visar kraftens riktning."}, {"txt": "nedåt", "ratt": false, "kommentar": "Nedåt är motsatt strömriktningen. Kraften verkar i stället åt sidan, vinkelrätt mot ledaren."}, {"txt": "in i pappret", "ratt": false, "kommentar": "En kraft bort från dig skulle vara parallell med fältlinjerna och riktad mot fältet."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Ut ur papperet är magnetfältets riktning. Den magnetiska kraften är vinkelrät mot den."}],
+    "alternativ": [
+      {
+        "txt": "höger",
+        "ratt": true,
+        "kommentar": "Håll höger tumme uppåt längs ledaren. När fingrarna pekar mot dig är handflatan vänd åt höger."
+      },
+      {
+        "txt": "vänster",
+        "ratt": false,
+        "kommentar": "Med strömmen uppåt skulle ett fält in i pappret ge kraft åt vänster. Här visar punkterna motsatt fältriktning."
+      },
+      {
+        "txt": "uppåt",
+        "ratt": false,
+        "kommentar": "Tummen pekar uppåt i strömmens riktning. Handflatan visar kraftens riktning."
+      },
+      {
+        "txt": "nedåt",
+        "ratt": false,
+        "kommentar": "Nedåt är motsatt strömriktningen. Kraften verkar i stället åt sidan, vinkelrätt mot ledaren."
+      },
+      {
+        "txt": "in i pappret",
+        "ratt": false,
+        "kommentar": "En kraft bort från dig skulle vara parallell med fältlinjerna och riktad mot fältet."
+      },
+      {
+        "txt": "ut ur pappret",
+        "ratt": false,
+        "kommentar": "Ut ur pappret är magnetfältets riktning. Den magnetiska kraften är vinkelrät mot den."
+      }
+    ],
     "traningsniva": 1,
     "miniräknare": true,
     "geogebra": false
@@ -19464,7 +19557,38 @@ window.BANK2 = [
     "familjTidigare": [
       "Riktningsfrågor: kraft på ledare i magnetfält"
     ],
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "En kraft åt höger får man om strömmen går uppåt i det här fältet. Följ pilen på staven med tummen."}, {"txt": "vänster", "ratt": true, "kommentar": "Följ strömpilen nedåt med höger tumme. Låt fingrarna peka ut ur papperet. Då visar handflatan åt vänster."}, {"txt": "uppåt", "ratt": false, "kommentar": "Rakt uppåt är längs staven. Fältet ger en kraft tvärs över den."}, {"txt": "nedåt", "ratt": false, "kommentar": "Strömpilen pekar nedåt. Använd den för att placera tummen och läs sedan av handflatans riktning."}, {"txt": "in i pappret", "ratt": false, "kommentar": "In i papperet är motsatt fältets riktning. En vinkelrät kraft måste här ligga i papperets plan."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Punkterna visar vart de övriga fingrarna ska peka. Det är handflatan som visar kraftens riktning."}],
+    "alternativ": [
+      {
+        "txt": "höger",
+        "ratt": false,
+        "kommentar": "En kraft åt höger får man om strömmen går uppåt i det här fältet. Följ pilen på staven med tummen."
+      },
+      {
+        "txt": "vänster",
+        "ratt": true,
+        "kommentar": "Följ strömpilen nedåt med höger tumme. Låt fingrarna peka ut ur pappret. Då visar handflatan åt vänster."
+      },
+      {
+        "txt": "uppåt",
+        "ratt": false,
+        "kommentar": "Rakt uppåt är längs staven. Fältet ger en kraft tvärs över den."
+      },
+      {
+        "txt": "nedåt",
+        "ratt": false,
+        "kommentar": "Strömpilen pekar nedåt. Använd den för att placera tummen och läs sedan av handflatans riktning."
+      },
+      {
+        "txt": "in i pappret",
+        "ratt": false,
+        "kommentar": "In i pappret är motsatt fältets riktning. En vinkelrät kraft måste här ligga i papprets plan."
+      },
+      {
+        "txt": "ut ur pappret",
+        "ratt": false,
+        "kommentar": "Punkterna visar vart de övriga fingrarna ska peka. Det är handflatan som visar kraftens riktning."
+      }
+    ],
     "traningsniva": 1,
     "miniräknare": true,
     "geogebra": false
@@ -19492,7 +19616,38 @@ window.BANK2 = [
     "familjTidigare": [
       "Riktningsfrågor: kraft på ledare i magnetfält"
     ],
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Strömmen går åt höger genom kopparstaven. Vilka riktningar är vinkelräta mot staven?"}, {"txt": "vänster", "ratt": false, "kommentar": "En kraft åt vänster skulle ligga i stavens längdriktning. Magnetfältet trycker staven åt sidan."}, {"txt": "uppåt", "ratt": true, "kommentar": "Kryssen visar att fältet går bort från dig. Pekar höger tumme åt höger och fingrarna bort från dig, blir kraften riktad uppåt."}, {"txt": "nedåt", "ratt": false, "kommentar": "Om kryssen byttes mot punkter skulle kraften bli riktad nedåt. Ett byte av fältriktning vänder kraften."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Kryssen visar magnetfältets riktning in i papperet. Kraften ska bilda 90° med den riktningen."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Ut ur papperet skulle ge 180° mellan kraften och fältet. Vinkeln ska vara 90°."}],
+    "alternativ": [
+      {
+        "txt": "höger",
+        "ratt": false,
+        "kommentar": "Strömmen går åt höger genom kopparstaven. Vilka riktningar är vinkelräta mot staven?"
+      },
+      {
+        "txt": "vänster",
+        "ratt": false,
+        "kommentar": "En kraft åt vänster skulle ligga i stavens längdriktning. Magnetfältet trycker staven åt sidan."
+      },
+      {
+        "txt": "uppåt",
+        "ratt": true,
+        "kommentar": "Kryssen visar att fältet går bort från dig. Pekar höger tumme åt höger och fingrarna bort från dig, blir kraften riktad uppåt."
+      },
+      {
+        "txt": "nedåt",
+        "ratt": false,
+        "kommentar": "Om kryssen byttes mot punkter skulle kraften bli riktad nedåt. Ett byte av fältriktning vänder kraften."
+      },
+      {
+        "txt": "in i pappret",
+        "ratt": false,
+        "kommentar": "Kryssen visar magnetfältets riktning in i pappret. Kraften ska bilda 90° med den riktningen."
+      },
+      {
+        "txt": "ut ur pappret",
+        "ratt": false,
+        "kommentar": "Ut ur pappret skulle ge 180° mellan kraften och fältet. Vinkeln ska vara 90°."
+      }
+    ],
     "traningsniva": 1,
     "miniräknare": true,
     "geogebra": false
@@ -19520,7 +19675,38 @@ window.BANK2 = [
     "familjTidigare": [
       "Riktningsfrågor: kraft på ledare i magnetfält"
     ],
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Åt höger vore rätt om fältet pekade mot dig. Ett kryss visar bakänden av en pil som går bort från dig."}, {"txt": "vänster", "ratt": true, "kommentar": "Med höger tumme uppåt och fingrarna in i papperet pekar handflatan åt vänster. Det är åt det hållet ledaren trycks."}, {"txt": "uppåt", "ratt": false, "kommentar": "Strömmen följer ledaren uppåt. Kraften måste verka tvärs över den."}, {"txt": "nedåt", "ratt": false, "kommentar": "Nedåt skulle kraften verka rakt mot strömmen. Pröva en riktning som bildar 90° med strömpilen."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Det är fältet som pekar in i papperet. Kraften är vinkelrät mot fältet och syns därför som en pil i papperets plan."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "En kraft mot dig skulle ligga längs en fältlinje. Den magnetiska kraften verkar tvärs mot fältlinjerna."}],
+    "alternativ": [
+      {
+        "txt": "höger",
+        "ratt": false,
+        "kommentar": "Åt höger vore rätt om fältet pekade mot dig. Ett kryss visar bakänden av en pil som går bort från dig."
+      },
+      {
+        "txt": "vänster",
+        "ratt": true,
+        "kommentar": "Med höger tumme uppåt och fingrarna in i pappret pekar handflatan åt vänster. Det är åt det hållet ledaren trycks."
+      },
+      {
+        "txt": "uppåt",
+        "ratt": false,
+        "kommentar": "Strömmen följer ledaren uppåt. Kraften måste verka tvärs över den."
+      },
+      {
+        "txt": "nedåt",
+        "ratt": false,
+        "kommentar": "Nedåt skulle kraften verka rakt mot strömmen. Pröva en riktning som bildar 90° med strömpilen."
+      },
+      {
+        "txt": "in i pappret",
+        "ratt": false,
+        "kommentar": "Det är fältet som pekar in i pappret. Kraften är vinkelrät mot fältet och syns därför som en pil i papprets plan."
+      },
+      {
+        "txt": "ut ur pappret",
+        "ratt": false,
+        "kommentar": "En kraft mot dig skulle ligga längs en fältlinje. Den magnetiska kraften verkar tvärs mot fältlinjerna."
+      }
+    ],
     "traningsniva": 1,
     "miniräknare": true,
     "geogebra": false
@@ -19548,7 +19734,38 @@ window.BANK2 = [
     "familjTidigare": [
       "Riktningsfrågor: kraft på ledare i magnetfält"
     ],
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Pilarna åt höger visar fältet. Kraften ska stå vinkelrätt mot dessa pilar."}, {"txt": "vänster", "ratt": false, "kommentar": "Åt vänster är rakt mot fältpilarna. Kraften måste vara vinkelrät mot dem."}, {"txt": "uppåt", "ratt": true, "kommentar": "Här visar punkten strömmen. Rikta höger tumme mot dig och fingrarna åt höger längs fältet. Handflatan är då vänd uppåt."}, {"txt": "nedåt", "ratt": false, "kommentar": "Nedåt får du om tummen pekar in i papperet. Punkten i ledarens mitt visar att strömmen går ut ur papperet."}, {"txt": "in i pappret", "ratt": false, "kommentar": "En kraft in i papperet skulle ligga längs ledaren och peka mot strömmen."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Punkten visar strömmen mot dig. Kraften ska bilda rät vinkel med strömmen och ligger därför i papperets plan."}],
+    "alternativ": [
+      {
+        "txt": "höger",
+        "ratt": false,
+        "kommentar": "Pilarna åt höger visar fältet. Kraften ska stå vinkelrätt mot dessa pilar."
+      },
+      {
+        "txt": "vänster",
+        "ratt": false,
+        "kommentar": "Åt vänster är rakt mot fältpilarna. Kraften måste vara vinkelrät mot dem."
+      },
+      {
+        "txt": "uppåt",
+        "ratt": true,
+        "kommentar": "Här visar punkten strömmen. Rikta höger tumme mot dig och fingrarna åt höger längs fältet. Handflatan är då vänd uppåt."
+      },
+      {
+        "txt": "nedåt",
+        "ratt": false,
+        "kommentar": "Nedåt får du om tummen pekar in i pappret. Punkten i ledarens mitt visar att strömmen går ut ur pappret."
+      },
+      {
+        "txt": "in i pappret",
+        "ratt": false,
+        "kommentar": "En kraft in i pappret skulle ligga längs ledaren och peka mot strömmen."
+      },
+      {
+        "txt": "ut ur pappret",
+        "ratt": false,
+        "kommentar": "Punkten visar strömmen mot dig. Kraften ska bilda rät vinkel med strömmen och ligger därför i papprets plan."
+      }
+    ],
     "traningsniva": 2,
     "miniräknare": true,
     "geogebra": false
@@ -19577,7 +19794,38 @@ window.BANK2 = [
     "familjTidigare": [
       "Riktningsfrågor: kraft på ledare i magnetfält"
     ],
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "En kraft åt höger skulle peka rakt mot magnetfältet. Fältlinjerna och kraften ska bilda en rät vinkel."}, {"txt": "vänster", "ratt": false, "kommentar": "Fältpilarna pekar åt vänster. Den magnetiska kraften måste här gå antingen uppåt eller nedåt."}, {"txt": "uppåt", "ratt": true, "kommentar": "Strömmen går bort från dig. Rikta höger tumme in i papperet och följ fältpilarna åt vänster med fingrarna. Handflatan pekar då uppåt."}, {"txt": "nedåt", "ratt": false, "kommentar": "Om strömmen kom ut ur papperet skulle kraften peka nedåt. Krysset visar att strömmen går in i papperet."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Krysset visar att strömmen går in i papperet. Riktningen hör alltså till tummen i högerhandsregeln."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Ut ur papperet är rakt mot strömmen. Kraften måste ligga i det plan som är vinkelrätt mot ledaren."}],
+    "alternativ": [
+      {
+        "txt": "höger",
+        "ratt": false,
+        "kommentar": "En kraft åt höger skulle peka rakt mot magnetfältet. Fältlinjerna och kraften ska bilda en rät vinkel."
+      },
+      {
+        "txt": "vänster",
+        "ratt": false,
+        "kommentar": "Fältpilarna pekar åt vänster. Den magnetiska kraften måste här gå antingen uppåt eller nedåt."
+      },
+      {
+        "txt": "uppåt",
+        "ratt": true,
+        "kommentar": "Strömmen går bort från dig. Rikta höger tumme in i pappret och följ fältpilarna åt vänster med fingrarna. Handflatan pekar då uppåt."
+      },
+      {
+        "txt": "nedåt",
+        "ratt": false,
+        "kommentar": "Om strömmen kom ut ur pappret skulle kraften peka nedåt. Krysset visar att strömmen går in i pappret."
+      },
+      {
+        "txt": "in i pappret",
+        "ratt": false,
+        "kommentar": "Krysset visar att strömmen går in i pappret. Riktningen hör alltså till tummen i högerhandsregeln."
+      },
+      {
+        "txt": "ut ur pappret",
+        "ratt": false,
+        "kommentar": "Ut ur pappret är rakt mot strömmen. Kraften måste ligga i det plan som är vinkelrätt mot ledaren."
+      }
+    ],
     "traningsniva": 2,
     "miniräknare": true,
     "geogebra": false
@@ -19605,7 +19853,38 @@ window.BANK2 = [
     "familjTidigare": [
       "Riktningsfrågor: kraft på ledare i magnetfält"
     ],
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Strömmen går åt höger genom ledaren. Kraften verkar tvärs mot strömmen."}, {"txt": "vänster", "ratt": false, "kommentar": "Vänster är vinkelrätt mot fältet men längs ledaren. Kraften ska bilda en rät vinkel med båda."}, {"txt": "uppåt", "ratt": false, "kommentar": "Uppåt är fältets riktning. Håll fingrarna uppåt och använd handflatan för att hitta kraftens riktning."}, {"txt": "nedåt", "ratt": false, "kommentar": "Rakt nedåt skulle ge en kraft längs fältlinjerna. Kraften ska vara vinkelrät mot dem."}, {"txt": "in i pappret", "ratt": false, "kommentar": "En kraft in i papperet skulle man få med ström åt vänster. Här går strömmen åt höger."}, {"txt": "ut ur pappret", "ratt": true, "kommentar": "Strömmen går åt höger och fältet uppåt. Lägg höger hand så att tummen följer strömmen och fingrarna följer fältet. Handflatan vetter mot dig."}],
+    "alternativ": [
+      {
+        "txt": "höger",
+        "ratt": false,
+        "kommentar": "Strömmen går åt höger genom ledaren. Kraften verkar tvärs mot strömmen."
+      },
+      {
+        "txt": "vänster",
+        "ratt": false,
+        "kommentar": "Vänster är vinkelrätt mot fältet men längs ledaren. Kraften ska bilda en rät vinkel med båda."
+      },
+      {
+        "txt": "uppåt",
+        "ratt": false,
+        "kommentar": "Uppåt är fältets riktning. Håll fingrarna uppåt och använd handflatan för att hitta kraftens riktning."
+      },
+      {
+        "txt": "nedåt",
+        "ratt": false,
+        "kommentar": "Rakt nedåt skulle ge en kraft längs fältlinjerna. Kraften ska vara vinkelrät mot dem."
+      },
+      {
+        "txt": "in i pappret",
+        "ratt": false,
+        "kommentar": "En kraft in i pappret skulle man få med ström åt vänster. Här går strömmen åt höger."
+      },
+      {
+        "txt": "ut ur pappret",
+        "ratt": true,
+        "kommentar": "Strömmen går åt höger och fältet uppåt. Lägg höger hand så att tummen följer strömmen och fingrarna följer fältet. Handflatan vetter mot dig."
+      }
+    ],
     "traningsniva": 2,
     "miniräknare": true,
     "geogebra": false
@@ -19633,7 +19912,38 @@ window.BANK2 = [
     "familjTidigare": [
       "Riktningsfrågor: kraft på ledare i magnetfält"
     ],
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Åt höger är motsatt strömpilen. Även den riktningen ligger längs ledaren."}, {"txt": "vänster", "ratt": false, "kommentar": "Pilen åt vänster hör till strömmen. Kraften kan varken gå med eller mot strömmen."}, {"txt": "uppåt", "ratt": false, "kommentar": "En kraft uppåt skulle vara motriktad magnetfältet. Sök en riktning som bildar rät vinkel med fältpilarna."}, {"txt": "nedåt", "ratt": false, "kommentar": "Det är magnetfältet som är riktat nedåt. Kraften ska vara vinkelrät även mot det fältet."}, {"txt": "in i pappret", "ratt": false, "kommentar": "En kraft bort från dig skulle stämma om fältet pekade uppåt. Här pekar fältpilarna nedåt."}, {"txt": "ut ur pappret", "ratt": true, "kommentar": "Låt höger tumme peka åt vänster och fingrarna nedåt. Handflatan är vänd mot dig, så kraften går ut ur papperet."}],
+    "alternativ": [
+      {
+        "txt": "höger",
+        "ratt": false,
+        "kommentar": "Åt höger är motsatt strömpilen. Även den riktningen ligger längs ledaren."
+      },
+      {
+        "txt": "vänster",
+        "ratt": false,
+        "kommentar": "Pilen åt vänster hör till strömmen. Kraften kan varken gå med eller mot strömmen."
+      },
+      {
+        "txt": "uppåt",
+        "ratt": false,
+        "kommentar": "En kraft uppåt skulle vara motriktad magnetfältet. Sök en riktning som bildar rät vinkel med fältpilarna."
+      },
+      {
+        "txt": "nedåt",
+        "ratt": false,
+        "kommentar": "Det är magnetfältet som är riktat nedåt. Kraften ska vara vinkelrät även mot det fältet."
+      },
+      {
+        "txt": "in i pappret",
+        "ratt": false,
+        "kommentar": "En kraft bort från dig skulle stämma om fältet pekade uppåt. Här pekar fältpilarna nedåt."
+      },
+      {
+        "txt": "ut ur pappret",
+        "ratt": true,
+        "kommentar": "Låt höger tumme peka åt vänster och fingrarna nedåt. Handflatan är vänd mot dig, så kraften går ut ur pappret."
+      }
+    ],
     "traningsniva": 2,
     "miniräknare": true,
     "geogebra": false
@@ -19661,7 +19971,38 @@ window.BANK2 = [
     "familjTidigare": [
       "Riktningsfrågor: kraft på ledare i magnetfält"
     ],
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Pilarna åt höger visar fältets riktning. De anger hur du ska hålla fingrarna när tummen pekar nedåt."}, {"txt": "vänster", "ratt": false, "kommentar": "En kraft åt vänster skulle bilda 180° med fältet i stället för 90°."}, {"txt": "uppåt", "ratt": false, "kommentar": "Uppåt går längs ledaren från den nedre kontakten till den övre. Kraften ska stå vinkelrätt mot ledaren."}, {"txt": "nedåt", "ratt": false, "kommentar": "Strömmen går nedåt mellan kontakterna. Kraften kan därför inte gå nedåt längs samma ledare."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Pekar tummen uppåt blir kraften riktad in i papperet. Strömpilen mellan kontakterna pekar nedåt."}, {"txt": "ut ur pappret", "ratt": true, "kommentar": "Höger tumme ska följa strömmen nedåt. När fingrarna samtidigt pekar åt höger är handflatan vänd ut ur papperet."}],
+    "alternativ": [
+      {
+        "txt": "höger",
+        "ratt": false,
+        "kommentar": "Pilarna åt höger visar fältets riktning. De anger hur du ska hålla fingrarna när tummen pekar nedåt."
+      },
+      {
+        "txt": "vänster",
+        "ratt": false,
+        "kommentar": "En kraft åt vänster skulle bilda 180° med fältet i stället för 90°."
+      },
+      {
+        "txt": "uppåt",
+        "ratt": false,
+        "kommentar": "Uppåt går längs ledaren från den nedre kontakten till den övre. Kraften ska stå vinkelrätt mot ledaren."
+      },
+      {
+        "txt": "nedåt",
+        "ratt": false,
+        "kommentar": "Strömmen går nedåt mellan kontakterna. Kraften kan därför inte gå nedåt längs samma ledare."
+      },
+      {
+        "txt": "in i pappret",
+        "ratt": false,
+        "kommentar": "Pekar tummen uppåt blir kraften riktad in i pappret. Strömpilen mellan kontakterna pekar nedåt."
+      },
+      {
+        "txt": "ut ur pappret",
+        "ratt": true,
+        "kommentar": "Höger tumme ska följa strömmen nedåt. När fingrarna samtidigt pekar åt höger är handflatan vänd ut ur pappret."
+      }
+    ],
     "traningsniva": 2,
     "miniräknare": true,
     "geogebra": false
@@ -19689,7 +20030,38 @@ window.BANK2 = [
     "familjTidigare": [
       "Riktningsfrågor: kraft på ledare i magnetfält"
     ],
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Höger är motsatt fältets riktning. Leta efter en riktning vinkelrät mot både staven och fältet."}, {"txt": "vänster", "ratt": false, "kommentar": "Magnetfältet är riktat åt vänster. Kraften får du genom att se åt vilket håll handflatan är vänd."}, {"txt": "uppåt", "ratt": false, "kommentar": "Uppåt längs staven går strömmen. Kraften ska vara vinkelrät mot staven."}, {"txt": "nedåt", "ratt": false, "kommentar": "Då skulle kraften peka längs staven. Den magnetiska kraften måste vara vinkelrät mot strömpilen."}, {"txt": "in i pappret", "ratt": false, "kommentar": "En kraft in i papperet skulle passa om fältet gick åt höger. Följ fältpilarna åt vänster med fingrarna."}, {"txt": "ut ur pappret", "ratt": true, "kommentar": "Rikta höger tumme uppåt längs staven och fingrarna åt vänster. Handflatan visar att kraften är riktad mot dig."}],
+    "alternativ": [
+      {
+        "txt": "höger",
+        "ratt": false,
+        "kommentar": "Höger är motsatt fältets riktning. Leta efter en riktning vinkelrät mot både staven och fältet."
+      },
+      {
+        "txt": "vänster",
+        "ratt": false,
+        "kommentar": "Magnetfältet är riktat åt vänster. Kraften får du genom att se åt vilket håll handflatan är vänd."
+      },
+      {
+        "txt": "uppåt",
+        "ratt": false,
+        "kommentar": "Uppåt längs staven går strömmen. Kraften ska vara vinkelrät mot staven."
+      },
+      {
+        "txt": "nedåt",
+        "ratt": false,
+        "kommentar": "Då skulle kraften peka längs staven. Den magnetiska kraften måste vara vinkelrät mot strömpilen."
+      },
+      {
+        "txt": "in i pappret",
+        "ratt": false,
+        "kommentar": "En kraft in i pappret skulle passa om fältet gick åt höger. Följ fältpilarna åt vänster med fingrarna."
+      },
+      {
+        "txt": "ut ur pappret",
+        "ratt": true,
+        "kommentar": "Rikta höger tumme uppåt längs staven och fingrarna åt vänster. Handflatan visar att kraften är riktad mot dig."
+      }
+    ],
     "traningsniva": 2,
     "miniräknare": true,
     "geogebra": false
@@ -20953,7 +21325,7 @@ window.BANK2 = [
     "typ": "beräkna våglängd och avstånd med radarpuls, ur figur, sökt våglängd och avstånd",
     "poang": "(1/2/0)",
     "t": "<p>En radar sänder mikrovågor med frekvensen 24 GHz.</p><ol type=\"a\"><li>Bestäm våglängden.</li><li>En puls kommer tillbaka efter 80 μs. Hur långt bort är objektet?</li></ol><span class=\"fig bred\"><svg viewBox=\"2.824 7.621 275.090 81.927\" width=\"620\" height=\"185\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Radar som sänder ut en puls och tar emot ekot efter 80 μs.\" xmlns=\"http://www.w3.org/2000/svg\"><title>Radar som sänder ut en puls och tar emot ekot efter 80 μs.</title><g transform=\"translate(-28.75,-47.98)\"><path d=\"M 44 70 L 70 92 L 44 114 Z\" fill=\"#EDEEF1\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"56\" y=\"130\" text-anchor=\"middle\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9.5\" font-weight=\"600\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">radar</text><rect x=\"268\" y=\"70\" width=\"26\" height=\"44\" rx=\"4\" fill=\"#EDEEF1\" stroke=\"#2B2527\" stroke-width=\"2\"/><text x=\"281\" y=\"130\" text-anchor=\"middle\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9.5\" font-weight=\"600\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">objekt</text><path d=\"M 76 80 L 77.96 82.11 L 79.91 83.73 L 81.87 84.48 L 83.82 84.17 L 85.78 82.89 L 87.73 80.94 L 89.69 78.76 L 91.64 76.87 L 93.6 75.72 L 95.56 75.57 L 97.51 76.45 L 99.47 78.17 L 101.42 80.31 L 103.38 82.38 L 105.33 83.9 L 107.29 84.5 L 109.24 84.04 L 111.2 82.65 L 113.16 80.63 L 115.11 78.46 L 117.07 76.66 L 119.02 75.63 L 120.98 75.63 L 122.93 76.66 L 124.89 78.46 L 126.84 80.63 L 128.8 82.65 L 130.76 84.04 L 132.71 84.5 L 134.67 83.9 L 136.62 82.38 L 138.58 80.31 L 140.53 78.17 L 142.49 76.45 L 144.44 75.57 L 146.4 75.72 L 148.36 76.87 L 150.31 78.76 L 152.27 80.94 L 154.22 82.89 L 156.18 84.17 L 158.13 84.48 L 160.09 83.73 L 162.04 82.11 L 164 80 L 165.96 77.89 L 167.91 76.27 L 169.87 75.52 L 171.82 75.83 L 173.78 77.11 L 175.73 79.06 L 177.69 81.24 L 179.64 83.13 L 181.6 84.28 L 183.56 84.43 L 185.51 83.55 L 187.47 81.83 L 189.42 79.69 L 191.38 77.62 L 193.33 76.1 L 195.29 75.5 L 197.24 75.96 L 199.2 77.35 L 201.16 79.37 L 203.11 81.54 L 205.07 83.34 L 207.02 84.37 L 208.98 84.37 L 210.93 83.34 L 212.89 81.54 L 214.84 79.37 L 216.8 77.35 L 218.76 75.96 L 220.71 75.5 L 222.67 76.1 L 224.62 77.62 L 226.58 79.69 L 228.53 81.83 L 230.49 83.55 L 232.44 84.43 L 234.4 84.28 L 236.36 83.13 L 238.31 81.24 L 240.27 79.06 L 242.22 77.11 L 244.18 75.83 L 246.13 75.52 L 248.09 76.27 L 250.04 77.89 L 252 80\" fill=\"none\" stroke=\"#B43123\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"252\" y1=\"80\" x2=\"251.9\" y2=\"80\" stroke=\"#B43123\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"262,80 252.5,84.4 252.5,75.6\" fill=\"#B43123\"/><path d=\"M 262 106 L 260.04 103.89 L 258.09 102.27 L 256.13 101.52 L 254.18 101.83 L 252.22 103.11 L 250.27 105.06 L 248.31 107.24 L 246.36 109.13 L 244.4 110.28 L 242.44 110.43 L 240.49 109.55 L 238.53 107.83 L 236.58 105.69 L 234.62 103.62 L 232.67 102.1 L 230.71 101.5 L 228.76 101.96 L 226.8 103.35 L 224.84 105.37 L 222.89 107.54 L 220.93 109.34 L 218.98 110.37 L 217.02 110.37 L 215.07 109.34 L 213.11 107.54 L 211.16 105.37 L 209.2 103.35 L 207.24 101.96 L 205.29 101.5 L 203.33 102.1 L 201.38 103.62 L 199.42 105.69 L 197.47 107.83 L 195.51 109.55 L 193.56 110.43 L 191.6 110.28 L 189.64 109.13 L 187.69 107.24 L 185.73 105.06 L 183.78 103.11 L 181.82 101.83 L 179.87 101.52 L 177.91 102.27 L 175.96 103.89 L 174 106 L 172.04 108.11 L 170.09 109.73 L 168.13 110.48 L 166.18 110.17 L 164.22 108.89 L 162.27 106.94 L 160.31 104.76 L 158.36 102.87 L 156.4 101.72 L 154.44 101.57 L 152.49 102.45 L 150.53 104.17 L 148.58 106.31 L 146.62 108.38 L 144.67 109.9 L 142.71 110.5 L 140.76 110.04 L 138.8 108.65 L 136.84 106.63 L 134.89 104.46 L 132.93 102.66 L 130.98 101.63 L 129.02 101.63 L 127.07 102.66 L 125.11 104.46 L 123.16 106.63 L 121.2 108.65 L 119.24 110.04 L 117.29 110.5 L 115.33 109.9 L 113.38 108.38 L 111.42 106.31 L 109.47 104.17 L 107.51 102.45 L 105.56 101.57 L 103.6 101.72 L 101.64 102.87 L 99.69 104.76 L 97.73 106.94 L 95.78 108.89 L 93.82 110.17 L 91.87 110.48 L 89.91 109.73 L 87.96 108.11 L 86 106\" fill=\"none\" stroke=\"#5C575E\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"86\" y1=\"106\" x2=\"86.1\" y2=\"106\" stroke=\"#5C575E\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"76,106 85.5,101.6 85.5,110.4\" fill=\"#5C575E\"/><text x=\"162\" y=\"68\" text-anchor=\"middle\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"600\" fill=\"#B43123\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">puls</text><text x=\"162\" y=\"126\" text-anchor=\"middle\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"600\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">eko</text></g></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Omvandla frekvensen</p><div class=\"facit-matte\">\\[f=24\\,\\text{GHz}=24\\cdot10^9\\,\\text{Hz}.\\]</div></li><li><p class=\"facit-rubrik\">Använd vågsambandet</p><p>Elektromagnetiska vågor färdas med ljusfarten:</p><div class=\"facit-matte\">\\[c=f\\lambda\\quad\\Rightarrow\\quad\\lambda=\\frac cf.\\]</div></li><li><p class=\"facit-rubrik\">Beräkna och omvandla till centimeter</p><div class=\"facit-matte\">\\[\\lambda=\\frac{2{,}998\\cdot10^8}{24\\cdot10^9}\\approx0{,}01249\\,\\text{m}\\approx1{,}25\\,\\text{cm}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka \\(1{,}25\\,\\text{cm}\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Omvandla tiden</p><div class=\"facit-matte\">\\[t=80\\,\\mu\\text{s}=80\\cdot10^{-6}\\,\\text{s}.\\]</div></li><li><p class=\"facit-rubrik\">Ta hänsyn till tur och retur</p><p>Pulsen färdas från radarn till objektet och tillbaka. Den totala sträckan är därför dubbla avståndet till objektet:</p><div class=\"facit-matte\">\\[2d=ct\\quad\\Rightarrow\\quad d=\\frac{ct}{2}.\\]</div></li><li><p class=\"facit-rubrik\">Beräkna avståndet</p><div class=\"facit-matte\">\\[d=\\frac{2{,}998\\cdot10^8\\cdot80\\cdot10^{-6}}2=11992\\,\\text{m}\\approx12{,}0\\,\\text{km}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka \\(12{,}0\\,\\text{km}\\).</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Omvandla frekvensen</p><div class=\"facit-matte\">\\[f=24\\,\\text{GHz}=24\\cdot10^9\\,\\text{Hz}\\]</div></li><li><p class=\"facit-rubrik\">Använd vågsambandet</p><p>Elektromagnetiska vågor färdas med ljusfarten:</p><div class=\"facit-matte\">\\[c=f\\lambda\\quad\\Rightarrow\\quad\\lambda=\\frac cf\\]</div></li><li><p class=\"facit-rubrik\">Beräkna och omvandla till centimeter</p><div class=\"facit-matte\">\\[\\lambda=\\frac{2{,}998\\cdot10^8}{24\\cdot10^9}\\approx0{,}01249\\,\\text{m}\\approx1{,}25\\,\\text{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka \\(1{,}25\\,\\text{cm}\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Omvandla tiden</p><div class=\"facit-matte\">\\[t=80\\,\\mu\\text{s}=80\\cdot10^{-6}\\,\\text{s}\\]</div></li><li><p class=\"facit-rubrik\">Ta hänsyn till tur och retur</p><p>Pulsen färdas från radarn till objektet och tillbaka. Den totala sträckan är därför dubbla avståndet till objektet:</p><div class=\"facit-matte\">\\[2d=ct\\quad\\Rightarrow\\quad d=\\frac{ct}{2}\\]</div></li><li><p class=\"facit-rubrik\">Beräkna avståndet</p><div class=\"facit-matte\">\\[d=\\frac{2{,}998\\cdot10^8\\cdot80\\cdot10^{-6}}2=11992\\,\\text{m}\\approx12{,}0\\,\\text{km}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka \\(12{,}0\\,\\text{km}\\).</p></div></div></div></div>",
     "familj": "Spektrum och tillämpningar",
     "formaga": [
       "procedur"
@@ -20989,7 +21361,7 @@ window.BANK2 = [
       {
         "etikett": "a",
         "t": "<p>En radar sänder mikrovågor med frekvensen 24 GHz.</p><span class=\"fig bred\"><svg aria-label=\"Radar som sänder ut en puls och tar emot ekot efter 80 μs.\" height=\"185\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" viewBox=\"2.824 7.621 275.090 81.927\" width=\"620\" xmlns=\"http://www.w3.org/2000/svg\"><title>Radar som sänder ut en puls och tar emot ekot efter 80 μs.</title><g transform=\"translate(-28.75,-47.98)\"><path d=\"M 44 70 L 70 92 L 44 114 Z\" fill=\"#EDEEF1\" stroke=\"#2B2527\" stroke-linejoin=\"round\" stroke-width=\"2\"></path><text fill=\"#5C575E\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9.5\" font-weight=\"600\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-linejoin=\"round\" stroke-width=\"4\" text-anchor=\"middle\" x=\"56\" y=\"130\">radar</text><rect fill=\"#EDEEF1\" height=\"44\" rx=\"4\" stroke=\"#2B2527\" stroke-width=\"2\" width=\"26\" x=\"268\" y=\"70\"></rect><text fill=\"#5C575E\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9.5\" font-weight=\"600\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-linejoin=\"round\" stroke-width=\"4\" text-anchor=\"middle\" x=\"281\" y=\"130\">objekt</text><path d=\"M 76 80 L 77.96 82.11 L 79.91 83.73 L 81.87 84.48 L 83.82 84.17 L 85.78 82.89 L 87.73 80.94 L 89.69 78.76 L 91.64 76.87 L 93.6 75.72 L 95.56 75.57 L 97.51 76.45 L 99.47 78.17 L 101.42 80.31 L 103.38 82.38 L 105.33 83.9 L 107.29 84.5 L 109.24 84.04 L 111.2 82.65 L 113.16 80.63 L 115.11 78.46 L 117.07 76.66 L 119.02 75.63 L 120.98 75.63 L 122.93 76.66 L 124.89 78.46 L 126.84 80.63 L 128.8 82.65 L 130.76 84.04 L 132.71 84.5 L 134.67 83.9 L 136.62 82.38 L 138.58 80.31 L 140.53 78.17 L 142.49 76.45 L 144.44 75.57 L 146.4 75.72 L 148.36 76.87 L 150.31 78.76 L 152.27 80.94 L 154.22 82.89 L 156.18 84.17 L 158.13 84.48 L 160.09 83.73 L 162.04 82.11 L 164 80 L 165.96 77.89 L 167.91 76.27 L 169.87 75.52 L 171.82 75.83 L 173.78 77.11 L 175.73 79.06 L 177.69 81.24 L 179.64 83.13 L 181.6 84.28 L 183.56 84.43 L 185.51 83.55 L 187.47 81.83 L 189.42 79.69 L 191.38 77.62 L 193.33 76.1 L 195.29 75.5 L 197.24 75.96 L 199.2 77.35 L 201.16 79.37 L 203.11 81.54 L 205.07 83.34 L 207.02 84.37 L 208.98 84.37 L 210.93 83.34 L 212.89 81.54 L 214.84 79.37 L 216.8 77.35 L 218.76 75.96 L 220.71 75.5 L 222.67 76.1 L 224.62 77.62 L 226.58 79.69 L 228.53 81.83 L 230.49 83.55 L 232.44 84.43 L 234.4 84.28 L 236.36 83.13 L 238.31 81.24 L 240.27 79.06 L 242.22 77.11 L 244.18 75.83 L 246.13 75.52 L 248.09 76.27 L 250.04 77.89 L 252 80\" fill=\"none\" stroke=\"#B43123\" stroke-linecap=\"round\" stroke-width=\"2.2\"></path><line stroke=\"#B43123\" stroke-linecap=\"round\" stroke-width=\"2.2\" x1=\"252\" x2=\"251.9\" y1=\"80\" y2=\"80\"></line><polygon fill=\"#B43123\" points=\"262,80 252.5,84.4 252.5,75.6\"></polygon><path d=\"M 262 106 L 260.04 103.89 L 258.09 102.27 L 256.13 101.52 L 254.18 101.83 L 252.22 103.11 L 250.27 105.06 L 248.31 107.24 L 246.36 109.13 L 244.4 110.28 L 242.44 110.43 L 240.49 109.55 L 238.53 107.83 L 236.58 105.69 L 234.62 103.62 L 232.67 102.1 L 230.71 101.5 L 228.76 101.96 L 226.8 103.35 L 224.84 105.37 L 222.89 107.54 L 220.93 109.34 L 218.98 110.37 L 217.02 110.37 L 215.07 109.34 L 213.11 107.54 L 211.16 105.37 L 209.2 103.35 L 207.24 101.96 L 205.29 101.5 L 203.33 102.1 L 201.38 103.62 L 199.42 105.69 L 197.47 107.83 L 195.51 109.55 L 193.56 110.43 L 191.6 110.28 L 189.64 109.13 L 187.69 107.24 L 185.73 105.06 L 183.78 103.11 L 181.82 101.83 L 179.87 101.52 L 177.91 102.27 L 175.96 103.89 L 174 106 L 172.04 108.11 L 170.09 109.73 L 168.13 110.48 L 166.18 110.17 L 164.22 108.89 L 162.27 106.94 L 160.31 104.76 L 158.36 102.87 L 156.4 101.72 L 154.44 101.57 L 152.49 102.45 L 150.53 104.17 L 148.58 106.31 L 146.62 108.38 L 144.67 109.9 L 142.71 110.5 L 140.76 110.04 L 138.8 108.65 L 136.84 106.63 L 134.89 104.46 L 132.93 102.66 L 130.98 101.63 L 129.02 101.63 L 127.07 102.66 L 125.11 104.46 L 123.16 106.63 L 121.2 108.65 L 119.24 110.04 L 117.29 110.5 L 115.33 109.9 L 113.38 108.38 L 111.42 106.31 L 109.47 104.17 L 107.51 102.45 L 105.56 101.57 L 103.6 101.72 L 101.64 102.87 L 99.69 104.76 L 97.73 106.94 L 95.78 108.89 L 93.82 110.17 L 91.87 110.48 L 89.91 109.73 L 87.96 108.11 L 86 106\" fill=\"none\" stroke=\"#5C575E\" stroke-linecap=\"round\" stroke-width=\"2.2\"></path><line stroke=\"#5C575E\" stroke-linecap=\"round\" stroke-width=\"2.2\" x1=\"86\" x2=\"86.1\" y1=\"106\" y2=\"106\"></line><polygon fill=\"#5C575E\" points=\"76,106 85.5,101.6 85.5,110.4\"></polygon><text fill=\"#B43123\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"600\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-linejoin=\"round\" stroke-width=\"4\" text-anchor=\"middle\" x=\"162\" y=\"68\">puls</text><text fill=\"#5C575E\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"600\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-linejoin=\"round\" stroke-width=\"4\" text-anchor=\"middle\" x=\"162\" y=\"126\">eko</text></g></svg></span><div class=\"spel-en-del\"><p>Bestäm våglängden.</p></div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Omvandla frekvensen</p><div class=\"facit-matte\">\\[f=24\\,\\text{GHz}=24\\cdot10^9\\,\\text{Hz}.\\]</div></li><li><p class=\"facit-rubrik\">Använd vågsambandet</p><p>Elektromagnetiska vågor färdas med ljusfarten:</p><div class=\"facit-matte\">\\[c=f\\lambda\\quad\\Rightarrow\\quad\\lambda=\\frac cf.\\]</div></li><li><p class=\"facit-rubrik\">Beräkna och omvandla till centimeter</p><div class=\"facit-matte\">\\[\\lambda=\\frac{2{,}998\\cdot10^8}{24\\cdot10^9}\\approx0{,}01249\\,\\text{m}\\approx1{,}25\\,\\text{cm}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka \\(1{,}25\\,\\text{cm}\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Omvandla frekvensen</p><div class=\"facit-matte\">\\[f=24\\,\\text{GHz}=24\\cdot10^9\\,\\text{Hz}\\]</div></li><li><p class=\"facit-rubrik\">Använd vågsambandet</p><p>Elektromagnetiska vågor färdas med ljusfarten:</p><div class=\"facit-matte\">\\[c=f\\lambda\\quad\\Rightarrow\\quad\\lambda=\\frac cf\\]</div></li><li><p class=\"facit-rubrik\">Beräkna och omvandla till centimeter</p><div class=\"facit-matte\">\\[\\lambda=\\frac{2{,}998\\cdot10^8}{24\\cdot10^9}\\approx0{,}01249\\,\\text{m}\\approx1{,}25\\,\\text{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka \\(1{,}25\\,\\text{cm}\\).</p></div>",
         "ledtrad": "<p>Vilken fart har mikrovågor? Hur hör farten ihop med frekvensen och våglängden?</p>",
         "niva": "C",
         "poang": "0/1/0",
@@ -20998,7 +21370,7 @@ window.BANK2 = [
       {
         "etikett": "b",
         "t": "<p>En radar sänder mikrovågor med frekvensen 24 GHz.</p><span class=\"fig bred\"><svg aria-label=\"Radar som sänder ut en puls och tar emot ekot efter 80 μs.\" height=\"185\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" viewBox=\"2.824 7.621 275.090 81.927\" width=\"620\" xmlns=\"http://www.w3.org/2000/svg\"><title>Radar som sänder ut en puls och tar emot ekot efter 80 μs.</title><g transform=\"translate(-28.75,-47.98)\"><path d=\"M 44 70 L 70 92 L 44 114 Z\" fill=\"#EDEEF1\" stroke=\"#2B2527\" stroke-linejoin=\"round\" stroke-width=\"2\"></path><text fill=\"#5C575E\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9.5\" font-weight=\"600\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-linejoin=\"round\" stroke-width=\"4\" text-anchor=\"middle\" x=\"56\" y=\"130\">radar</text><rect fill=\"#EDEEF1\" height=\"44\" rx=\"4\" stroke=\"#2B2527\" stroke-width=\"2\" width=\"26\" x=\"268\" y=\"70\"></rect><text fill=\"#5C575E\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9.5\" font-weight=\"600\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-linejoin=\"round\" stroke-width=\"4\" text-anchor=\"middle\" x=\"281\" y=\"130\">objekt</text><path d=\"M 76 80 L 77.96 82.11 L 79.91 83.73 L 81.87 84.48 L 83.82 84.17 L 85.78 82.89 L 87.73 80.94 L 89.69 78.76 L 91.64 76.87 L 93.6 75.72 L 95.56 75.57 L 97.51 76.45 L 99.47 78.17 L 101.42 80.31 L 103.38 82.38 L 105.33 83.9 L 107.29 84.5 L 109.24 84.04 L 111.2 82.65 L 113.16 80.63 L 115.11 78.46 L 117.07 76.66 L 119.02 75.63 L 120.98 75.63 L 122.93 76.66 L 124.89 78.46 L 126.84 80.63 L 128.8 82.65 L 130.76 84.04 L 132.71 84.5 L 134.67 83.9 L 136.62 82.38 L 138.58 80.31 L 140.53 78.17 L 142.49 76.45 L 144.44 75.57 L 146.4 75.72 L 148.36 76.87 L 150.31 78.76 L 152.27 80.94 L 154.22 82.89 L 156.18 84.17 L 158.13 84.48 L 160.09 83.73 L 162.04 82.11 L 164 80 L 165.96 77.89 L 167.91 76.27 L 169.87 75.52 L 171.82 75.83 L 173.78 77.11 L 175.73 79.06 L 177.69 81.24 L 179.64 83.13 L 181.6 84.28 L 183.56 84.43 L 185.51 83.55 L 187.47 81.83 L 189.42 79.69 L 191.38 77.62 L 193.33 76.1 L 195.29 75.5 L 197.24 75.96 L 199.2 77.35 L 201.16 79.37 L 203.11 81.54 L 205.07 83.34 L 207.02 84.37 L 208.98 84.37 L 210.93 83.34 L 212.89 81.54 L 214.84 79.37 L 216.8 77.35 L 218.76 75.96 L 220.71 75.5 L 222.67 76.1 L 224.62 77.62 L 226.58 79.69 L 228.53 81.83 L 230.49 83.55 L 232.44 84.43 L 234.4 84.28 L 236.36 83.13 L 238.31 81.24 L 240.27 79.06 L 242.22 77.11 L 244.18 75.83 L 246.13 75.52 L 248.09 76.27 L 250.04 77.89 L 252 80\" fill=\"none\" stroke=\"#B43123\" stroke-linecap=\"round\" stroke-width=\"2.2\"></path><line stroke=\"#B43123\" stroke-linecap=\"round\" stroke-width=\"2.2\" x1=\"252\" x2=\"251.9\" y1=\"80\" y2=\"80\"></line><polygon fill=\"#B43123\" points=\"262,80 252.5,84.4 252.5,75.6\"></polygon><path d=\"M 262 106 L 260.04 103.89 L 258.09 102.27 L 256.13 101.52 L 254.18 101.83 L 252.22 103.11 L 250.27 105.06 L 248.31 107.24 L 246.36 109.13 L 244.4 110.28 L 242.44 110.43 L 240.49 109.55 L 238.53 107.83 L 236.58 105.69 L 234.62 103.62 L 232.67 102.1 L 230.71 101.5 L 228.76 101.96 L 226.8 103.35 L 224.84 105.37 L 222.89 107.54 L 220.93 109.34 L 218.98 110.37 L 217.02 110.37 L 215.07 109.34 L 213.11 107.54 L 211.16 105.37 L 209.2 103.35 L 207.24 101.96 L 205.29 101.5 L 203.33 102.1 L 201.38 103.62 L 199.42 105.69 L 197.47 107.83 L 195.51 109.55 L 193.56 110.43 L 191.6 110.28 L 189.64 109.13 L 187.69 107.24 L 185.73 105.06 L 183.78 103.11 L 181.82 101.83 L 179.87 101.52 L 177.91 102.27 L 175.96 103.89 L 174 106 L 172.04 108.11 L 170.09 109.73 L 168.13 110.48 L 166.18 110.17 L 164.22 108.89 L 162.27 106.94 L 160.31 104.76 L 158.36 102.87 L 156.4 101.72 L 154.44 101.57 L 152.49 102.45 L 150.53 104.17 L 148.58 106.31 L 146.62 108.38 L 144.67 109.9 L 142.71 110.5 L 140.76 110.04 L 138.8 108.65 L 136.84 106.63 L 134.89 104.46 L 132.93 102.66 L 130.98 101.63 L 129.02 101.63 L 127.07 102.66 L 125.11 104.46 L 123.16 106.63 L 121.2 108.65 L 119.24 110.04 L 117.29 110.5 L 115.33 109.9 L 113.38 108.38 L 111.42 106.31 L 109.47 104.17 L 107.51 102.45 L 105.56 101.57 L 103.6 101.72 L 101.64 102.87 L 99.69 104.76 L 97.73 106.94 L 95.78 108.89 L 93.82 110.17 L 91.87 110.48 L 89.91 109.73 L 87.96 108.11 L 86 106\" fill=\"none\" stroke=\"#5C575E\" stroke-linecap=\"round\" stroke-width=\"2.2\"></path><line stroke=\"#5C575E\" stroke-linecap=\"round\" stroke-width=\"2.2\" x1=\"86\" x2=\"86.1\" y1=\"106\" y2=\"106\"></line><polygon fill=\"#5C575E\" points=\"76,106 85.5,101.6 85.5,110.4\"></polygon><text fill=\"#B43123\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"600\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-linejoin=\"round\" stroke-width=\"4\" text-anchor=\"middle\" x=\"162\" y=\"68\">puls</text><text fill=\"#5C575E\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"600\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-linejoin=\"round\" stroke-width=\"4\" text-anchor=\"middle\" x=\"162\" y=\"126\">eko</text></g></svg></span><div class=\"spel-en-del\"><p>En puls kommer tillbaka efter 80 μs. Hur långt bort är objektet?</p></div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Omvandla tiden</p><div class=\"facit-matte\">\\[t=80\\,\\mu\\text{s}=80\\cdot10^{-6}\\,\\text{s}.\\]</div></li><li><p class=\"facit-rubrik\">Ta hänsyn till tur och retur</p><p>Pulsen färdas från radarn till objektet och tillbaka. Den totala sträckan är därför dubbla avståndet till objektet:</p><div class=\"facit-matte\">\\[2d=ct\\quad\\Rightarrow\\quad d=\\frac{ct}{2}.\\]</div></li><li><p class=\"facit-rubrik\">Beräkna avståndet</p><div class=\"facit-matte\">\\[d=\\frac{2{,}998\\cdot10^8\\cdot80\\cdot10^{-6}}2=11992\\,\\text{m}\\approx12{,}0\\,\\text{km}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka \\(12{,}0\\,\\text{km}\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Omvandla tiden</p><div class=\"facit-matte\">\\[t=80\\,\\mu\\text{s}=80\\cdot10^{-6}\\,\\text{s}\\]</div></li><li><p class=\"facit-rubrik\">Ta hänsyn till tur och retur</p><p>Pulsen färdas från radarn till objektet och tillbaka. Den totala sträckan är därför dubbla avståndet till objektet:</p><div class=\"facit-matte\">\\[2d=ct\\quad\\Rightarrow\\quad d=\\frac{ct}{2}\\]</div></li><li><p class=\"facit-rubrik\">Beräkna avståndet</p><div class=\"facit-matte\">\\[d=\\frac{2{,}998\\cdot10^8\\cdot80\\cdot10^{-6}}2=11992\\,\\text{m}\\approx12{,}0\\,\\text{km}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka \\(12{,}0\\,\\text{km}\\).</p></div>",
         "ledtrad": "<p>Hur långt hinner pulsen på 80 μs? Hur stor del av den vägen är avståndet till objektet?</p>",
         "niva": "C",
         "poang": "0/1/0",
@@ -23879,7 +24251,7 @@ window.BANK2 = [
     "typ": "beräkna luminositetsförhållande ur radie med Stefan-Boltzmanns lag, ur text, sökt förhållande",
     "poang": "(1/2/0)",
     "t": "<p>Stjärna A har samma yttemperatur som solen men radien 3,0 gånger solens.</p><ol type=\"a\"><li>Hur många gånger större luminositet har A än solen?</li><li>Om A och solen låg på samma avstånd, hur många gånger större flöde skulle vi då observera från A?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför stjärnornas luminositet</p><p>Stefan–Boltzmanns lag ger \\(L=4\\pi R^2\\sigma T^4\\). Temperaturerna är lika, så temperaturfaktorerna och konstanterna förkortas bort:</p><div class=\"facit-matte\">\\[\\frac{L_A}{L_\\odot}=\\left(\\frac{R_A}{R_\\odot}\\right)^2=3{,}0^2=9.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stjärna A har 9 gånger solens luminositet.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför stjärnornas luminositet</p><p>Stefan–Boltzmanns lag ger \\(L=4\\pi R^2\\sigma T^4\\). Temperaturerna är lika, så temperaturfaktorerna och konstanterna förkortas bort:</p><div class=\"facit-matte\">\\[\\frac{L_A}{L_\\odot}=\\left(\\frac{R_A}{R_\\odot}\\right)^2=3{,}0^2=9.\\]</div></li><li><p class=\"facit-rubrik\">Jämför flöden på samma avstånd</p><p>Det observerade flödet är luminositeten fördelad över en sfär med radien lika med avståndet till stjärnan:</p><div class=\"facit-matte\">\\[F=\\frac L{4\\pi d^2}.\\]</div><p>När avstånden är lika förkortas även avståndsfaktorerna bort:</p><div class=\"facit-matte\">\\[\\frac{F_A}{F_\\odot}=\\frac{L_A}{L_\\odot}=9.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A skulle ge 9 gånger större observerat flöde.</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför stjärnornas luminositet</p><p>Stefan–Boltzmanns lag ger \\(L=4\\pi R^2\\sigma T^4\\). Temperaturerna är lika, så temperaturfaktorerna och konstanterna förkortas bort:</p><div class=\"facit-matte\">\\[\\frac{L_A}{L_\\odot}=\\left(\\frac{R_A}{R_\\odot}\\right)^2=3{,}0^2=9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stjärna A har 9 gånger solens luminositet.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför stjärnornas luminositet</p><p>Stefan–Boltzmanns lag ger \\(L=4\\pi R^2\\sigma T^4\\). Temperaturerna är lika, så temperaturfaktorerna och konstanterna förkortas bort:</p><div class=\"facit-matte\">\\[\\frac{L_A}{L_\\odot}=\\left(\\frac{R_A}{R_\\odot}\\right)^2=3{,}0^2=9\\]</div></li><li><p class=\"facit-rubrik\">Jämför flöden på samma avstånd</p><p>Det observerade flödet är luminositeten fördelad över en sfär med radien lika med avståndet till stjärnan:</p><div class=\"facit-matte\">\\[F=\\frac L{4\\pi d^2}\\]</div><p>När avstånden är lika förkortas även avståndsfaktorerna bort:</p><div class=\"facit-matte\">\\[\\frac{F_A}{F_\\odot}=\\frac{L_A}{L_\\odot}=9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A skulle ge 9 gånger större observerat flöde.</p></div></div></div></div>",
     "familj": "Luminositet, radie och temperatur",
     "formaga": [
       "modellering",
@@ -23906,7 +24278,7 @@ window.BANK2 = [
       {
         "etikett": "a",
         "t": "<p>Stjärna A har samma yttemperatur som solen men radien 3,0 gånger solens.</p><div class=\"spel-en-del\"><p>Hur många gånger större luminositet har A än solen?</p></div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför stjärnornas luminositet</p><p>Stefan–Boltzmanns lag ger \\(L=4\\pi R^2\\sigma T^4\\). Temperaturerna är lika, så temperaturfaktorerna och konstanterna förkortas bort:</p><div class=\"facit-matte\">\\[\\frac{L_A}{L_\\odot}=\\left(\\frac{R_A}{R_\\odot}\\right)^2=3{,}0^2=9.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stjärna A har 9 gånger solens luminositet.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför stjärnornas luminositet</p><p>Stefan–Boltzmanns lag ger \\(L=4\\pi R^2\\sigma T^4\\). Temperaturerna är lika, så temperaturfaktorerna och konstanterna förkortas bort:</p><div class=\"facit-matte\">\\[\\frac{L_A}{L_\\odot}=\\left(\\frac{R_A}{R_\\odot}\\right)^2=3{,}0^2=9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stjärna A har 9 gånger solens luminositet.</p></div>",
         "ledtrad": "<p>Vad bestämmer en stjärnas luminositet? Vilken av storheterna skiljer stjärnorna åt?</p>",
         "niva": "C",
         "poang": "0/1/0"
@@ -23914,7 +24286,7 @@ window.BANK2 = [
       {
         "etikett": "b",
         "t": "<p>Stjärna A har samma yttemperatur som solen men radien 3,0 gånger solens.</p><div class=\"spel-en-del\"><p>Om A och solen låg på samma avstånd, hur många gånger större flöde skulle vi då observera från A?</p></div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför stjärnornas luminositet</p><p>Stefan–Boltzmanns lag ger \\(L=4\\pi R^2\\sigma T^4\\). Temperaturerna är lika, så temperaturfaktorerna och konstanterna förkortas bort:</p><div class=\"facit-matte\">\\[\\frac{L_A}{L_\\odot}=\\left(\\frac{R_A}{R_\\odot}\\right)^2=3{,}0^2=9.\\]</div></li><li><p class=\"facit-rubrik\">Jämför flöden på samma avstånd</p><p>Det observerade flödet är luminositeten fördelad över en sfär med radien lika med avståndet till stjärnan:</p><div class=\"facit-matte\">\\[F=\\frac L{4\\pi d^2}.\\]</div><p>När avstånden är lika förkortas även avståndsfaktorerna bort:</p><div class=\"facit-matte\">\\[\\frac{F_A}{F_\\odot}=\\frac{L_A}{L_\\odot}=9.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A skulle ge 9 gånger större observerat flöde.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför stjärnornas luminositet</p><p>Stefan–Boltzmanns lag ger \\(L=4\\pi R^2\\sigma T^4\\). Temperaturerna är lika, så temperaturfaktorerna och konstanterna förkortas bort:</p><div class=\"facit-matte\">\\[\\frac{L_A}{L_\\odot}=\\left(\\frac{R_A}{R_\\odot}\\right)^2=3{,}0^2=9\\]</div></li><li><p class=\"facit-rubrik\">Jämför flöden på samma avstånd</p><p>Det observerade flödet är luminositeten fördelad över en sfär med radien lika med avståndet till stjärnan:</p><div class=\"facit-matte\">\\[F=\\frac L{4\\pi d^2}\\]</div><p>När avstånden är lika förkortas även avståndsfaktorerna bort:</p><div class=\"facit-matte\">\\[\\frac{F_A}{F_\\odot}=\\frac{L_A}{L_\\odot}=9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A skulle ge 9 gånger större observerat flöde.</p></div>",
         "ledtrad": "<p>Avståndet är lika stort. Vad avgör då skillnaden i flöde?</p>",
         "niva": "C",
         "poang": "0/1/0"
@@ -24201,7 +24573,7 @@ window.BANK2 = [
     "niva": "E",
     "typ": "tolka rödförskjutning som rörelse bort från oss, ur figur, sökt tolkning",
     "poang": "(2/0/0)",
-    "t": "<span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"238\" viewBox=\"0 0 420 238\" role=\"img\" aria-label=\"Samma tre spektrallinjer ligger vid 400, 500 och 600 nm i laboratoriet och vid 440, 550 och 660 nm i ljuset från en galax.\"><title>Samma tre spektrallinjer ligger vid 400, 500 och 600 nm i laboratoriet och vid 440, 550 och 660 nm i ljuset från en galax.</title><text x=\"30\" y=\"33\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"start\">Laboratoriet</text><rect x=\"30\" y=\"44\" width=\"360\" height=\"33\" rx=\"4\" fill=\"#dbeaf3\"/><line x1=\"75.0\" y1=\"44\" x2=\"75.0\" y2=\"77\" stroke=\"#263748\" stroke-width=\"4\"/><line x1=\"165.0\" y1=\"44\" x2=\"165.0\" y2=\"77\" stroke=\"#263748\" stroke-width=\"4\"/><line x1=\"255.0\" y1=\"44\" x2=\"255.0\" y2=\"77\" stroke=\"#263748\" stroke-width=\"4\"/><text x=\"30\" y=\"111\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"start\">Galaxen</text><rect x=\"30\" y=\"122\" width=\"360\" height=\"33\" rx=\"4\" fill=\"#dbeaf3\"/><line x1=\"111.0\" y1=\"122\" x2=\"111.0\" y2=\"155\" stroke=\"#263748\" stroke-width=\"4\"/><line x1=\"210.0\" y1=\"122\" x2=\"210.0\" y2=\"155\" stroke=\"#263748\" stroke-width=\"4\"/><line x1=\"309.0\" y1=\"122\" x2=\"309.0\" y2=\"155\" stroke=\"#263748\" stroke-width=\"4\"/><line x1=\"30\" y1=\"170\" x2=\"390\" y2=\"170\" stroke=\"#263748\" stroke-width=\"2\"/><line x1=\"75.0\" y1=\"170\" x2=\"75.0\" y2=\"177\" stroke=\"#263748\" stroke-width=\"2\"/><text x=\"75.0\" y=\"197\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">400</text><line x1=\"165.0\" y1=\"170\" x2=\"165.0\" y2=\"177\" stroke=\"#263748\" stroke-width=\"2\"/><text x=\"165.0\" y=\"197\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">500</text><line x1=\"255.0\" y1=\"170\" x2=\"255.0\" y2=\"177\" stroke=\"#263748\" stroke-width=\"2\"/><text x=\"255.0\" y=\"197\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">600</text><line x1=\"345.0\" y1=\"170\" x2=\"345.0\" y2=\"177\" stroke=\"#263748\" stroke-width=\"2\"/><text x=\"345.0\" y=\"197\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">700</text><text x=\"210\" y=\"225\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Våglängd (nm)</text></svg></span><p>Jämför spektrallinjerna. Vad säger förskjutningen om hur galaxen rör sig i förhållande till oss?</p>",
+    "t": "<p>Jämför spektrallinjerna. Vad säger förskjutningen om hur galaxen rör sig i förhållande till oss?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"238\" viewBox=\"0 0 420 238\" role=\"img\" aria-label=\"Samma tre spektrallinjer ligger vid 400, 500 och 600 nm i laboratoriet och vid 440, 550 och 660 nm i ljuset från en galax.\"><title>Samma tre spektrallinjer ligger vid 400, 500 och 600 nm i laboratoriet och vid 440, 550 och 660 nm i ljuset från en galax.</title><text x=\"30\" y=\"33\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"start\">Laboratoriet</text><rect x=\"30\" y=\"44\" width=\"360\" height=\"33\" rx=\"4\" fill=\"#dbeaf3\"/><line x1=\"75.0\" y1=\"44\" x2=\"75.0\" y2=\"77\" stroke=\"#263748\" stroke-width=\"4\"/><line x1=\"165.0\" y1=\"44\" x2=\"165.0\" y2=\"77\" stroke=\"#263748\" stroke-width=\"4\"/><line x1=\"255.0\" y1=\"44\" x2=\"255.0\" y2=\"77\" stroke=\"#263748\" stroke-width=\"4\"/><text x=\"30\" y=\"111\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"start\">Galaxen</text><rect x=\"30\" y=\"122\" width=\"360\" height=\"33\" rx=\"4\" fill=\"#dbeaf3\"/><line x1=\"111.0\" y1=\"122\" x2=\"111.0\" y2=\"155\" stroke=\"#263748\" stroke-width=\"4\"/><line x1=\"210.0\" y1=\"122\" x2=\"210.0\" y2=\"155\" stroke=\"#263748\" stroke-width=\"4\"/><line x1=\"309.0\" y1=\"122\" x2=\"309.0\" y2=\"155\" stroke=\"#263748\" stroke-width=\"4\"/><line x1=\"30\" y1=\"170\" x2=\"390\" y2=\"170\" stroke=\"#263748\" stroke-width=\"2\"/><line x1=\"75.0\" y1=\"170\" x2=\"75.0\" y2=\"177\" stroke=\"#263748\" stroke-width=\"2\"/><text x=\"75.0\" y=\"197\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">400</text><line x1=\"165.0\" y1=\"170\" x2=\"165.0\" y2=\"177\" stroke=\"#263748\" stroke-width=\"2\"/><text x=\"165.0\" y=\"197\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">500</text><line x1=\"255.0\" y1=\"170\" x2=\"255.0\" y2=\"177\" stroke=\"#263748\" stroke-width=\"2\"/><text x=\"255.0\" y=\"197\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">600</text><line x1=\"345.0\" y1=\"170\" x2=\"345.0\" y2=\"177\" stroke=\"#263748\" stroke-width=\"2\"/><text x=\"345.0\" y=\"197\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">700</text><text x=\"210\" y=\"225\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Våglängd (nm)</text></svg></span>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rödförskjutning betyder längre våglängd</p><p>Alla tre linjerna ligger vid längre våglängder i ljuset från galaxen. Den första har gått från 400 till 440 nm. Även de andra två våglängderna har ökat med 10 %. Det kallas rödförskjutning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Galaxen rör sig bort från oss.</p></div>",
     "familj": "Rödförskjutning och universums ålder",
     "formaga": [
@@ -24348,7 +24720,7 @@ window.BANK2 = [
     "niva": "E",
     "typ": "ange vilken komponent som driver accelerationen, ur figur, sökt komponent",
     "poang": "(2/0/0)",
-    "t": "<span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"246\" viewBox=\"0 0 420 246\" role=\"img\" aria-label=\"Universums skalfaktor ökar allt snabbare med tiden.\"><title>Universums skalfaktor ökar allt snabbare med tiden.</title><line x1=\"51\" y1=\"207\" x2=\"385.0\" y2=\"207.0\" stroke=\"#263748\" stroke-width=\"3\"/><polygon points=\"394,207 382.00,202.00 382.00,212.00\" fill=\"#263748\"/><line x1=\"51\" y1=\"207\" x2=\"51.0\" y2=\"26.0\" stroke=\"#263748\" stroke-width=\"3\"/><polygon points=\"51,17 46.00,29.00 56.00,29.00\" fill=\"#263748\"/><text x=\"359\" y=\"234\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Tid</text><text x=\"26\" y=\"115\" transform=\"rotate(-90 26 115)\" text-anchor=\"middle\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\">Skalfaktor</text><path d=\"M51 185 Q235 167 377 30\" stroke=\"#205c9d\" stroke-width=\"4\" fill=\"none\"/></svg></span><p>Universums expansion accelererar. Vad kallas det som förklarar accelerationen i dagens standardmodell?</p>",
+    "t": "<p>Universums expansion accelererar. Vad kallas det som förklarar accelerationen i dagens standardmodell?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"246\" viewBox=\"0 0 420 246\" role=\"img\" aria-label=\"Universums skalfaktor ökar allt snabbare med tiden.\"><title>Universums skalfaktor ökar allt snabbare med tiden.</title><line x1=\"51\" y1=\"207\" x2=\"385.0\" y2=\"207.0\" stroke=\"#263748\" stroke-width=\"3\"/><polygon points=\"394,207 382.00,202.00 382.00,212.00\" fill=\"#263748\"/><line x1=\"51\" y1=\"207\" x2=\"51.0\" y2=\"26.0\" stroke=\"#263748\" stroke-width=\"3\"/><polygon points=\"51,17 46.00,29.00 56.00,29.00\" fill=\"#263748\"/><text x=\"359\" y=\"234\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Tid</text><text x=\"26\" y=\"115\" transform=\"rotate(-90 26 115)\" text-anchor=\"middle\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\">Skalfaktor</text><path d=\"M51 185 Q235 167 377 30\" stroke=\"#205c9d\" stroke-width=\"4\" fill=\"none\"/></svg></span>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Materia bromsar expansionen</p><p>Kurvan blir brantare med tiden. Gravitationen från vanlig materia och mörk materia bromsar expansionen. I standardmodellen förklarar mörk energi varför expansionen ändå accelererar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Effekten beskrivs med mörk energi.</p></div>",
     "familj": "Universums framtid",
     "formaga": [
@@ -24399,7 +24771,7 @@ window.BANK2 = [
     "niva": "C",
     "typ": "jämföra två framtidsscenarier för expansionen, ur figur, sökt jämförelse",
     "poang": "(1/2/0)",
-    "t": "<span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"246\" viewBox=\"0 0 420 246\" role=\"img\" aria-label=\"Två modeller börjar i dag med samma skalfaktor och lutning. I A växer skalfaktorn allt snabbare. I B når den ett maximum och minskar sedan.\"><title>Två modeller börjar i dag med samma skalfaktor och lutning. I A växer skalfaktorn allt snabbare. I B når den ett maximum och minskar sedan.</title><line x1=\"51\" y1=\"207\" x2=\"385.0\" y2=\"207.0\" stroke=\"#263748\" stroke-width=\"3\"/><polygon points=\"394,207 382.00,202.00 382.00,212.00\" fill=\"#263748\"/><line x1=\"51\" y1=\"207\" x2=\"51.0\" y2=\"26.0\" stroke=\"#263748\" stroke-width=\"3\"/><polygon points=\"51,17 46.00,29.00 56.00,29.00\" fill=\"#263748\"/><text x=\"359\" y=\"234\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Tid</text><text x=\"26\" y=\"115\" transform=\"rotate(-90 26 115)\" text-anchor=\"middle\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\">Skalfaktor</text><path d=\"M51 161 C156 139 263 101 360 26\" stroke=\"#205c9d\" stroke-width=\"4\" fill=\"none\"/><path d=\"M51 161 C156 139 263 74 360 162\" stroke=\"#b63424\" stroke-width=\"4\" fill=\"none\"/><circle cx=\"51\" cy=\"161\" r=\"5\" fill=\"#263748\"/><text x=\"51\" y=\"234\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Nu</text><text x=\"378\" y=\"31\" fill=\"#205c9d\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">A</text><text x=\"378\" y=\"168\" fill=\"#b63424\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">B</text></svg></span><p>I modell A fortsätter expansionen att accelerera. I modell B börjar universum så småningom krympa. Vad avgör vilken utveckling vi får?</p>",
+    "t": "<p>I modell A fortsätter expansionen att accelerera. I modell B börjar universum så småningom krympa. Vad avgör vilken utveckling vi får?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"246\" viewBox=\"0 0 420 246\" role=\"img\" aria-label=\"Två modeller börjar i dag med samma skalfaktor och lutning. I A växer skalfaktorn allt snabbare. I B når den ett maximum och minskar sedan.\"><title>Två modeller börjar i dag med samma skalfaktor och lutning. I A växer skalfaktorn allt snabbare. I B når den ett maximum och minskar sedan.</title><line x1=\"51\" y1=\"207\" x2=\"385.0\" y2=\"207.0\" stroke=\"#263748\" stroke-width=\"3\"/><polygon points=\"394,207 382.00,202.00 382.00,212.00\" fill=\"#263748\"/><line x1=\"51\" y1=\"207\" x2=\"51.0\" y2=\"26.0\" stroke=\"#263748\" stroke-width=\"3\"/><polygon points=\"51,17 46.00,29.00 56.00,29.00\" fill=\"#263748\"/><text x=\"359\" y=\"234\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Tid</text><text x=\"26\" y=\"115\" transform=\"rotate(-90 26 115)\" text-anchor=\"middle\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\">Skalfaktor</text><path d=\"M51 161 C156 139 263 101 360 26\" stroke=\"#205c9d\" stroke-width=\"4\" fill=\"none\"/><path d=\"M51 161 C156 139 263 74 360 162\" stroke=\"#b63424\" stroke-width=\"4\" fill=\"none\"/><circle cx=\"51\" cy=\"161\" r=\"5\" fill=\"#263748\"/><text x=\"51\" y=\"234\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Nu</text><text x=\"378\" y=\"31\" fill=\"#205c9d\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">A</text><text x=\"378\" y=\"168\" fill=\"#b63424\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">B</text></svg></span>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför hur skalfaktorn ändras</p><p>I A blir kurvan allt brantare. Det väntas om den mörka energins täthet är konstant. I B vänder kurvan nedåt. Då måste expansionen först bromsas till stillastående och sedan övergå i en sammandragning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Med ungefär konstant mörk energi fortsätter accelerationen. En kontraktion kräver att dess effekt avtar.</p></div>",
     "familj": "Universums framtid",
     "formaga": [
@@ -55463,7 +55835,7 @@ window.BANK2 = [
     "niva": "A",
     "typ": "gasens brytningsindex i tank",
     "poang": "(0/1/1)",
-    "t": "<span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"252\" viewBox=\"0 0 420 252\" role=\"img\" aria-label=\"Lasern har flyttats längs bågen S från tankens botten och lyser mot vattenytans mitt.\"><title>Lasern har flyttats längs bågen S från tankens botten och lyser mot vattenytans mitt.</title><path d=\"M118 120 A92 92 0 0 0 302 120Z\" fill=\"#dfeff9\"/><circle cx=\"210\" cy=\"120\" r=\"92\" stroke=\"#263748\" stroke-width=\"2\" fill=\"none\"/><line x1=\"118\" y1=\"120\" x2=\"302\" y2=\"120\" stroke=\"#205c9d\" stroke-width=\"2\"/><line x1=\"210\" y1=\"90\" x2=\"210\" y2=\"231\" stroke=\"#263748\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><line x1=\"133.04\" y1=\"170.41\" x2=\"210\" y2=\"120\" stroke=\"#b63424\" stroke-width=\"2.7\"/><line x1=\"159.976\" y1=\"152.7665\" x2=\"172.46\" y2=\"144.59\" stroke=\"#b63424\" stroke-width=\"3\"/><polygon points=\"179.9856,139.6599 167.21,142.05 172.69,150.42\" fill=\"#b63424\"/><circle cx=\"133.04\" cy=\"170.41\" r=\"5\" fill=\"#b63424\"/><circle cx=\"210\" cy=\"120\" r=\"4\" fill=\"#263748\"/><path d=\"M210.000 226.000 A106 106 0 0 1 121.328 178.081\" stroke=\"#263748\" stroke-width=\"1.7\" fill=\"none\"/><text x=\"149\" y=\"235\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">S</text><text x=\"210\" y=\"72\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Gas</text><text x=\"253\" y=\"154\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Vatten</text><text x=\"88\" y=\"190\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Laser</text></svg></span><p>En liggande cylindrisk tank med diametern 2,20 m är halvfull med vatten. Ovanför vattnet finns en gas. En laser på tankens vägg skickar en stråle genom vattnet mot tankens mittpunkt, mitt på vattenytan. Lasern flyttas längs väggen från tankens lägsta punkt. När den har flyttats sträckan \\(S=1{,}09\\) m (längs cirkelbågen) börjar strålen totalreflekteras. Bestäm gasens brytningsindex.</p>",
+    "t": "<p>En liggande cylindrisk tank med diametern 2,20 m är halvfull med vatten. Ovanför vattnet finns en gas. En laser på tankens vägg skickar en stråle genom vattnet mot tankens mittpunkt, mitt på vattenytan. Lasern flyttas längs väggen från tankens lägsta punkt. När den har flyttats sträckan \\(S=1{,}09\\) m (längs cirkelbågen) börjar strålen totalreflekteras. Bestäm gasens brytningsindex.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"252\" viewBox=\"0 0 420 252\" role=\"img\" aria-label=\"Lasern har flyttats längs bågen S från tankens botten och lyser mot vattenytans mitt.\"><title>Lasern har flyttats längs bågen S från tankens botten och lyser mot vattenytans mitt.</title><path d=\"M118 120 A92 92 0 0 0 302 120Z\" fill=\"#dfeff9\"/><circle cx=\"210\" cy=\"120\" r=\"92\" stroke=\"#263748\" stroke-width=\"2\" fill=\"none\"/><line x1=\"118\" y1=\"120\" x2=\"302\" y2=\"120\" stroke=\"#205c9d\" stroke-width=\"2\"/><line x1=\"210\" y1=\"90\" x2=\"210\" y2=\"231\" stroke=\"#263748\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><line x1=\"133.04\" y1=\"170.41\" x2=\"210\" y2=\"120\" stroke=\"#b63424\" stroke-width=\"2.7\"/><line x1=\"159.976\" y1=\"152.7665\" x2=\"172.46\" y2=\"144.59\" stroke=\"#b63424\" stroke-width=\"3\"/><polygon points=\"179.9856,139.6599 167.21,142.05 172.69,150.42\" fill=\"#b63424\"/><circle cx=\"133.04\" cy=\"170.41\" r=\"5\" fill=\"#b63424\"/><circle cx=\"210\" cy=\"120\" r=\"4\" fill=\"#263748\"/><path d=\"M210.000 226.000 A106 106 0 0 1 121.328 178.081\" stroke=\"#263748\" stroke-width=\"1.7\" fill=\"none\"/><text x=\"149\" y=\"235\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">S</text><text x=\"210\" y=\"72\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Gas</text><text x=\"253\" y=\"154\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Vatten</text><text x=\"88\" y=\"190\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Laser</text></svg></span>",
     "kgInstruktion": "Vatten har brytningsindex 1,33.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Medelpunktsvinkeln i radianer: \\(\\alpha=\\dfrac{S}{r}\\)</p><p>Strålen går längs en radie, och normalen till vattenytan är lodrät. Medelpunktsvinkeln är därför infallsvinkeln.</p><div class=\"facit-matte\">\\[\\alpha=\\frac{1{,}09}{1{,}10}\\approx0{,}9909\\]</div></li><li><p class=\"facit-rubrik\">Räkna om till grader</p><div class=\"facit-matte\">\\[0{,}9909\\cdot\\frac{180}{\\pi}\\approx56{,}77\\]</div></li><li><p class=\"facit-rubrik\">Vid gränsvinkeln är brytningsvinkeln 90°: \\(n_1\\sin\\alpha_g=n_2\\sin90^\\circ\\)</p><div class=\"facit-matte\">\\[n_2=\\frac{1{,}33\\cdot\\sin56{,}77^\\circ}{\\sin90^\\circ}\\approx1{,}11\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Gasens brytningsindex är 1,11.</p></div>",
     "id": "4.396",
@@ -55627,7 +55999,7 @@ window.BANK2 = [
     "niva": "A",
     "typ": "höjd på glasskål",
     "poang": "(0/1/2)",
-    "t": "<span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"215\" viewBox=\"0 0 420 215\" role=\"img\" aria-label=\"Samma ögonläge. I den tomma skålen syns bortre bottenkanten, i den vattenfyllda syns mitten av bottnen.\"><title>Samma ögonläge. I den tomma skålen syns bortre bottenkanten, i den vattenfyllda syns mitten av bottnen.</title><path d=\"M70 83v72.794h124v-72.794\" fill=\"none\" stroke=\"#263748\" stroke-width=\"3\"/><text x=\"115\" y=\"24\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Tom skål</text><line x1=\"194\" y1=\"155.79399999999998\" x2=\"70\" y2=\"83\" stroke=\"#b63424\" stroke-width=\"2.7\"/><line x1=\"150.6\" y1=\"130.3161\" x2=\"126.12\" y2=\"115.95\" stroke=\"#b63424\" stroke-width=\"3\"/><polygon points=\"118.36,111.38965999999999 126.18,121.78 131.24,113.15\" fill=\"#b63424\"/><line x1=\"70\" y1=\"83\" x2=\"22\" y2=\"54.82167741935484\" stroke=\"#b63424\" stroke-width=\"2.7\"/><line x1=\"53.2\" y1=\"73.1375870967742\" x2=\"48.48\" y2=\"70.37\" stroke=\"#b63424\" stroke-width=\"3\"/><polygon points=\"40.72,65.81122322580646 48.54,76.20 53.60,67.57\" fill=\"#b63424\"/><circle cx=\"194\" cy=\"155.79399999999998\" r=\"4\" fill=\"#b63424\"/><ellipse cx=\"22\" cy=\"54.82167741935484\" rx=\"12\" ry=\"7\" stroke=\"#263748\" fill=\"white\" stroke-width=\"2\"/><circle cx=\"22\" cy=\"54.82167741935484\" r=\"4\" fill=\"#263748\"/><line x1=\"70\" y1=\"177\" x2=\"194\" y2=\"177\" stroke=\"#263748\" stroke-width=\"2\"/><line x1=\"70\" y1=\"172\" x2=\"70\" y2=\"182\" stroke=\"#263748\" stroke-width=\"2\"/><line x1=\"194\" y1=\"172\" x2=\"194\" y2=\"182\" stroke=\"#263748\" stroke-width=\"2\"/><text x=\"132\" y=\"201\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">4,0 cm</text><line x1=\"48\" y1=\"83\" x2=\"48\" y2=\"155.79399999999998\" stroke=\"#263748\" stroke-width=\"2\"/><line x1=\"43\" y1=\"83\" x2=\"53\" y2=\"83\" stroke=\"#263748\" stroke-width=\"2\"/><line x1=\"43\" y1=\"155.79399999999998\" x2=\"53\" y2=\"155.79399999999998\" stroke=\"#263748\" stroke-width=\"2\"/><text x=\"30\" y=\"126\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">h</text><rect x=\"278\" y=\"83\" width=\"124\" height=\"72.794\" fill=\"#dfeff9\"/><line x1=\"278\" y1=\"83\" x2=\"402\" y2=\"83\" stroke=\"#205c9d\" stroke-width=\"2\"/><line x1=\"278\" y1=\"49\" x2=\"278\" y2=\"155.79399999999998\" stroke=\"#263748\" stroke-width=\"1\" stroke-dasharray=\"4 4\"/><path d=\"M278 83v72.794h124v-72.794\" fill=\"none\" stroke=\"#263748\" stroke-width=\"3\"/><text x=\"323\" y=\"24\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Med vatten</text><line x1=\"340\" y1=\"155.79399999999998\" x2=\"278\" y2=\"83\" stroke=\"#b63424\" stroke-width=\"2.7\"/><line x1=\"318.3\" y1=\"130.3161\" x2=\"308.02\" y2=\"118.24\" stroke=\"#b63424\" stroke-width=\"3\"/><polygon points=\"302.18,111.38965999999999 306.15,123.77 313.77,117.28\" fill=\"#b63424\"/><line x1=\"278\" y1=\"83\" x2=\"230\" y2=\"54.82167741935484\" stroke=\"#b63424\" stroke-width=\"2.7\"/><line x1=\"261.2\" y1=\"73.1375870967742\" x2=\"256.48\" y2=\"70.37\" stroke=\"#b63424\" stroke-width=\"3\"/><polygon points=\"248.72,65.81122322580646 256.54,76.20 261.60,67.57\" fill=\"#b63424\"/><circle cx=\"340\" cy=\"155.79399999999998\" r=\"4\" fill=\"#b63424\"/><ellipse cx=\"230\" cy=\"54.82167741935484\" rx=\"12\" ry=\"7\" stroke=\"#263748\" fill=\"white\" stroke-width=\"2\"/><circle cx=\"230\" cy=\"54.82167741935484\" r=\"4\" fill=\"#263748\"/><line x1=\"278\" y1=\"177\" x2=\"402\" y2=\"177\" stroke=\"#263748\" stroke-width=\"2\"/><line x1=\"278\" y1=\"172\" x2=\"278\" y2=\"182\" stroke=\"#263748\" stroke-width=\"2\"/><line x1=\"402\" y1=\"172\" x2=\"402\" y2=\"182\" stroke=\"#263748\" stroke-width=\"2\"/><text x=\"340\" y=\"201\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">4,0 cm</text></svg></span><p>En låg cylindrisk skål har diametern 4,0 cm. En betraktare tittar snett över skålens närmaste kant och ser precis bortre kanten av den tomma skålens botten. När skålen fylls med vatten till kanten ser betraktaren i stället precis mitten av bottnen, utan att flytta ögonen. Hur hög är skålen?</p>",
+    "t": "<p>En låg cylindrisk skål har diametern 4,0 cm. En betraktare tittar snett över skålens närmaste kant och ser precis bortre kanten av den tomma skålens botten. När skålen fylls med vatten till kanten ser betraktaren i stället precis mitten av bottnen, utan att flytta ögonen. Hur hög är skålen?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"215\" viewBox=\"0 0 420 215\" role=\"img\" aria-label=\"Samma ögonläge. I den tomma skålen syns bortre bottenkanten, i den vattenfyllda syns mitten av bottnen.\"><title>Samma ögonläge. I den tomma skålen syns bortre bottenkanten, i den vattenfyllda syns mitten av bottnen.</title><path d=\"M70 83v72.794h124v-72.794\" fill=\"none\" stroke=\"#263748\" stroke-width=\"3\"/><text x=\"115\" y=\"24\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Tom skål</text><line x1=\"194\" y1=\"155.79399999999998\" x2=\"70\" y2=\"83\" stroke=\"#b63424\" stroke-width=\"2.7\"/><line x1=\"150.6\" y1=\"130.3161\" x2=\"126.12\" y2=\"115.95\" stroke=\"#b63424\" stroke-width=\"3\"/><polygon points=\"118.36,111.38965999999999 126.18,121.78 131.24,113.15\" fill=\"#b63424\"/><line x1=\"70\" y1=\"83\" x2=\"22\" y2=\"54.82167741935484\" stroke=\"#b63424\" stroke-width=\"2.7\"/><line x1=\"53.2\" y1=\"73.1375870967742\" x2=\"48.48\" y2=\"70.37\" stroke=\"#b63424\" stroke-width=\"3\"/><polygon points=\"40.72,65.81122322580646 48.54,76.20 53.60,67.57\" fill=\"#b63424\"/><circle cx=\"194\" cy=\"155.79399999999998\" r=\"4\" fill=\"#b63424\"/><ellipse cx=\"22\" cy=\"54.82167741935484\" rx=\"12\" ry=\"7\" stroke=\"#263748\" fill=\"white\" stroke-width=\"2\"/><circle cx=\"22\" cy=\"54.82167741935484\" r=\"4\" fill=\"#263748\"/><line x1=\"70\" y1=\"177\" x2=\"194\" y2=\"177\" stroke=\"#263748\" stroke-width=\"2\"/><line x1=\"70\" y1=\"172\" x2=\"70\" y2=\"182\" stroke=\"#263748\" stroke-width=\"2\"/><line x1=\"194\" y1=\"172\" x2=\"194\" y2=\"182\" stroke=\"#263748\" stroke-width=\"2\"/><text x=\"132\" y=\"201\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">4,0 cm</text><line x1=\"48\" y1=\"83\" x2=\"48\" y2=\"155.79399999999998\" stroke=\"#263748\" stroke-width=\"2\"/><line x1=\"43\" y1=\"83\" x2=\"53\" y2=\"83\" stroke=\"#263748\" stroke-width=\"2\"/><line x1=\"43\" y1=\"155.79399999999998\" x2=\"53\" y2=\"155.79399999999998\" stroke=\"#263748\" stroke-width=\"2\"/><text x=\"30\" y=\"126\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">h</text><rect x=\"278\" y=\"83\" width=\"124\" height=\"72.794\" fill=\"#dfeff9\"/><line x1=\"278\" y1=\"83\" x2=\"402\" y2=\"83\" stroke=\"#205c9d\" stroke-width=\"2\"/><line x1=\"278\" y1=\"49\" x2=\"278\" y2=\"155.79399999999998\" stroke=\"#263748\" stroke-width=\"1\" stroke-dasharray=\"4 4\"/><path d=\"M278 83v72.794h124v-72.794\" fill=\"none\" stroke=\"#263748\" stroke-width=\"3\"/><text x=\"323\" y=\"24\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Med vatten</text><line x1=\"340\" y1=\"155.79399999999998\" x2=\"278\" y2=\"83\" stroke=\"#b63424\" stroke-width=\"2.7\"/><line x1=\"318.3\" y1=\"130.3161\" x2=\"308.02\" y2=\"118.24\" stroke=\"#b63424\" stroke-width=\"3\"/><polygon points=\"302.18,111.38965999999999 306.15,123.77 313.77,117.28\" fill=\"#b63424\"/><line x1=\"278\" y1=\"83\" x2=\"230\" y2=\"54.82167741935484\" stroke=\"#b63424\" stroke-width=\"2.7\"/><line x1=\"261.2\" y1=\"73.1375870967742\" x2=\"256.48\" y2=\"70.37\" stroke=\"#b63424\" stroke-width=\"3\"/><polygon points=\"248.72,65.81122322580646 256.54,76.20 261.60,67.57\" fill=\"#b63424\"/><circle cx=\"340\" cy=\"155.79399999999998\" r=\"4\" fill=\"#b63424\"/><ellipse cx=\"230\" cy=\"54.82167741935484\" rx=\"12\" ry=\"7\" stroke=\"#263748\" fill=\"white\" stroke-width=\"2\"/><circle cx=\"230\" cy=\"54.82167741935484\" r=\"4\" fill=\"#263748\"/><line x1=\"278\" y1=\"177\" x2=\"402\" y2=\"177\" stroke=\"#263748\" stroke-width=\"2\"/><line x1=\"278\" y1=\"172\" x2=\"278\" y2=\"182\" stroke=\"#263748\" stroke-width=\"2\"/><line x1=\"402\" y1=\"172\" x2=\"402\" y2=\"182\" stroke=\"#263748\" stroke-width=\"2\"/><text x=\"340\" y=\"201\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">4,0 cm</text></svg></span>",
     "kgInstruktion": "Vatten har brytningsindex 1,33.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinklarna mot normalen: \\(\\sin\\alpha=\\dfrac{\\text{motstående katet}}{\\text{hypotenusa}}\\)</p><p>Siktlinjen i luften går mot bottnens bortre kant, 4,0 cm i sidled. Strålen i vattnet kommer från mitten, 2,0 cm i sidled.</p><div class=\"facit-matte\">\\[\\sin\\alpha_1=\\frac{4{,}0}{\\sqrt{4{,}0^2+h^2}}\\]</div><div class=\"facit-matte\">\\[\\sin\\alpha_2=\\frac{2{,}0}{\\sqrt{2{,}0^2+h^2}}\\]</div></li><li><p class=\"facit-rubrik\">Brytningslagen: \\(n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\)</p><div class=\"facit-matte\">\\[\\frac{4{,}0}{\\sqrt{16+h^2}}=\\frac{1{,}33\\cdot2{,}0}{\\sqrt{4{,}0+h^2}}\\]</div></li><li><p class=\"facit-rubrik\">Kvadrera båda leden och lös ut \\(h\\)</p><div class=\"facit-matte\">\\[16(4{,}0+h^2)=7{,}0756(16+h^2)\\]</div><div class=\"facit-matte\">\\[8{,}9244h^2=49{,}21\\]</div><div class=\"facit-matte\">\\[h=\\sqrt{\\frac{49{,}21}{8{,}9244}}\\approx2{,}35\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Skålen är 2,3 cm hög.</p></div>",
     "id": "4.399",
@@ -55787,7 +56159,7 @@ window.BANK2 = [
     "niva": "A",
     "typ": "stråle genom liksidigt prisma",
     "poang": "(2/1/1)",
-    "t": "<span class=\"fig\"><svg width=\"360\" height=\"215\" viewBox=\"0 0 360 215\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Ett liksidigt prisma med toppvinkeln 60°. En ljusstråle i luft träffar den vänstra ytan med infallsvinkeln 30,0° mot normalen, bryts in i prismat och går ut genom den högra ytan.\"><polygon points=\"60.0,190.0 260.0,190.0 160.0,16.8\" fill=\"#5aa0e6\" fill-opacity=\"0.18\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"62.4\" y1=\"75.9\" x2=\"149.0\" y2=\"125.9\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"15.0\" y1=\"103.4\" x2=\"110.0\" y2=\"103.4\" stroke=\"#d9480f\" stroke-width=\"2\"/><polygon points=\"70.0,99.4 80.0,103.4 70.0,107.4\" fill=\"#d9480f\"/><line x1=\"110.0\" y1=\"103.4\" x2=\"221.1\" y2=\"122.6\" stroke=\"#d9480f\" stroke-width=\"2\"/><line x1=\"221.1\" y1=\"122.6\" x2=\"284.0\" y2=\"172.2\" stroke=\"#d9480f\" stroke-width=\"2\"/><path d=\"M82.3,87.4 A32,32 0 0,0 78.0,103.4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"48.0\" y=\"93.4\" font-size=\"12\" fill=\"currentColor\">30,0°</text><text x=\"160.0\" y=\"46.8\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">60°</text><text x=\"160.0\" y=\"205\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">n = 1,45</text></svg></span><p>En ljusstråle i luft träffar ett liksidigt prisma (toppvinkel 60°) med infallsvinkeln 30,0°. Prismat har brytningsindex 1,45.</p><ol type=\"a\"><li>Beräkna brytningsvinkeln vid första ytan.</li><li>Beräkna infallsvinkeln vid andra ytan.</li><li>Beräkna brytningsvinkeln vid andra ytan.</li><li>Beräkna deviationen, alltså vinkeln mellan den infallande och den utgående strålen.</li></ol>",
+    "t": "<p>En ljusstråle i luft träffar ett liksidigt prisma (toppvinkel 60°) med infallsvinkeln 30,0°. Prismat har brytningsindex 1,45.</p><span class=\"fig\"><svg width=\"360\" height=\"215\" viewBox=\"0 0 360 215\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Ett liksidigt prisma med toppvinkeln 60°. En ljusstråle i luft träffar den vänstra ytan med infallsvinkeln 30,0° mot normalen, bryts in i prismat och går ut genom den högra ytan.\"><polygon points=\"60.0,190.0 260.0,190.0 160.0,16.8\" fill=\"#5aa0e6\" fill-opacity=\"0.18\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"62.4\" y1=\"75.9\" x2=\"149.0\" y2=\"125.9\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"15.0\" y1=\"103.4\" x2=\"110.0\" y2=\"103.4\" stroke=\"#d9480f\" stroke-width=\"2\"/><polygon points=\"70.0,99.4 80.0,103.4 70.0,107.4\" fill=\"#d9480f\"/><line x1=\"110.0\" y1=\"103.4\" x2=\"221.1\" y2=\"122.6\" stroke=\"#d9480f\" stroke-width=\"2\"/><line x1=\"221.1\" y1=\"122.6\" x2=\"284.0\" y2=\"172.2\" stroke=\"#d9480f\" stroke-width=\"2\"/><path d=\"M82.3,87.4 A32,32 0 0,0 78.0,103.4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"48.0\" y=\"93.4\" font-size=\"12\" fill=\"currentColor\">30,0°</text><text x=\"160.0\" y=\"46.8\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">60°</text><text x=\"160.0\" y=\"205\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">n = 1,45</text></svg></span><ol type=\"a\"><li>Beräkna brytningsvinkeln vid första ytan.</li><li>Beräkna infallsvinkeln vid andra ytan.</li><li>Beräkna brytningsvinkeln vid andra ytan.</li><li>Beräkna deviationen, alltså vinkeln mellan den infallande och den utgående strålen.</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Brytningslagen: \\(n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\), lös ut \\(\\sin\\alpha_2\\)</p><div class=\"facit-matte\">\\[\\sin\\alpha_2=\\frac{1{,}00\\cdot\\sin30{,}0^\\circ}{1{,}45}\\approx0{,}3448\\]</div><div class=\"facit-matte\">\\[\\alpha_2\\approx20{,}2^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Brytningsvinkeln vid första ytan är 20,2°.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Brytningen vid första ytan: \\(n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\)</p><div class=\"facit-matte\">\\[\\sin\\alpha_2=\\frac{1{,}00\\cdot\\sin30{,}0^\\circ}{1{,}45}\\approx0{,}3448\\]</div><div class=\"facit-matte\">\\[\\alpha_2\\approx20{,}2^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Vinklarna mot normalerna inne i prismat är tillsammans lika stora som toppvinkeln</p><div class=\"facit-matte\">\\[60^\\circ-20{,}2^\\circ=39{,}8^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Infallsvinkeln vid andra ytan är 39,8°.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Brytningen vid första ytan: \\(n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\)</p><div class=\"facit-matte\">\\[\\sin\\alpha_2=\\frac{1{,}00\\cdot\\sin30{,}0^\\circ}{1{,}45}\\approx0{,}3448\\]</div><div class=\"facit-matte\">\\[\\alpha_2\\approx20{,}2^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Infallsvinkeln vid andra ytan: vinklarna inne i prismat är tillsammans 60°</p><div class=\"facit-matte\">\\[60^\\circ-20{,}2^\\circ=39{,}8^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Brytningslagen vid andra ytan: \\(n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\), lös ut \\(\\sin\\alpha_2\\)</p><div class=\"facit-matte\">\\[\\sin\\alpha_2=\\frac{1{,}45\\cdot\\sin39{,}8^\\circ}{1{,}00}\\approx0{,}9282\\]</div><div class=\"facit-matte\">\\[\\alpha_2\\approx68{,}2^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Brytningsvinkeln vid andra ytan är 68,2°.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Brytningen vid första ytan: \\(n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\)</p><div class=\"facit-matte\">\\[\\sin\\alpha_2=\\frac{1{,}00\\cdot\\sin30{,}0^\\circ}{1{,}45}\\approx0{,}3448\\]</div><div class=\"facit-matte\">\\[\\alpha_2\\approx20{,}2^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Infallsvinkeln vid andra ytan: vinklarna inne i prismat är tillsammans 60°</p><div class=\"facit-matte\">\\[60^\\circ-20{,}2^\\circ=39{,}8^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Riktningsändringen vid första ytan</p><div class=\"facit-matte\">\\[30{,}0^\\circ-20{,}2^\\circ=9{,}8^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Riktningsändringen vid andra ytan, där brytningsvinkeln är 68,2°</p><div class=\"facit-matte\">\\[68{,}2^\\circ-39{,}8^\\circ=28{,}4^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Strålen svänger åt samma håll vid båda ytorna</p><div class=\"facit-matte\">\\[9{,}8^\\circ+28{,}4^\\circ=38{,}2^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Deviationen är 38,2°.</p></div></div></div>",
     "id": "4.405",
     "miniräknare": true,
@@ -55831,12 +56203,12 @@ window.BANK2 = [
       "°"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<span class=\"fig\"><svg width=\"360\" height=\"215\" viewBox=\"0 0 360 215\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Ett liksidigt prisma med toppvinkeln 60°. En ljusstråle i luft träffar den vänstra ytan med infallsvinkeln 30,0° mot normalen, bryts in i prismat och går ut genom den högra ytan.\"><polygon points=\"60.0,190.0 260.0,190.0 160.0,16.8\" fill=\"#5aa0e6\" fill-opacity=\"0.18\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"62.4\" y1=\"75.9\" x2=\"149.0\" y2=\"125.9\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"15.0\" y1=\"103.4\" x2=\"110.0\" y2=\"103.4\" stroke=\"#d9480f\" stroke-width=\"2\"/><polygon points=\"70.0,99.4 80.0,103.4 70.0,107.4\" fill=\"#d9480f\"/><line x1=\"110.0\" y1=\"103.4\" x2=\"221.1\" y2=\"122.6\" stroke=\"#d9480f\" stroke-width=\"2\"/><line x1=\"221.1\" y1=\"122.6\" x2=\"284.0\" y2=\"172.2\" stroke=\"#d9480f\" stroke-width=\"2\"/><path d=\"M82.3,87.4 A32,32 0 0,0 78.0,103.4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"48.0\" y=\"93.4\" font-size=\"12\" fill=\"currentColor\">30,0°</text><text x=\"160.0\" y=\"46.8\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">60°</text><text x=\"160.0\" y=\"205\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">n = 1,45</text></svg></span><p>En ljusstråle i luft träffar ett liksidigt prisma (toppvinkel 60°) med infallsvinkeln 30,0°. Prismat har brytningsindex 1,45.</p>",
+    "spelIntro": "<p>En ljusstråle i luft träffar ett liksidigt prisma (toppvinkel 60°) med infallsvinkeln 30,0°. Prismat har brytningsindex 1,45.</p><span class=\"fig\"><svg width=\"360\" height=\"215\" viewBox=\"0 0 360 215\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Ett liksidigt prisma med toppvinkeln 60°. En ljusstråle i luft träffar den vänstra ytan med infallsvinkeln 30,0° mot normalen, bryts in i prismat och går ut genom den högra ytan.\"><polygon points=\"60.0,190.0 260.0,190.0 160.0,16.8\" fill=\"#5aa0e6\" fill-opacity=\"0.18\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"62.4\" y1=\"75.9\" x2=\"149.0\" y2=\"125.9\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"15.0\" y1=\"103.4\" x2=\"110.0\" y2=\"103.4\" stroke=\"#d9480f\" stroke-width=\"2\"/><polygon points=\"70.0,99.4 80.0,103.4 70.0,107.4\" fill=\"#d9480f\"/><line x1=\"110.0\" y1=\"103.4\" x2=\"221.1\" y2=\"122.6\" stroke=\"#d9480f\" stroke-width=\"2\"/><line x1=\"221.1\" y1=\"122.6\" x2=\"284.0\" y2=\"172.2\" stroke=\"#d9480f\" stroke-width=\"2\"/><path d=\"M82.3,87.4 A32,32 0 0,0 78.0,103.4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"48.0\" y=\"93.4\" font-size=\"12\" fill=\"currentColor\">30,0°</text><text x=\"160.0\" y=\"46.8\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">60°</text><text x=\"160.0\" y=\"205\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">n = 1,45</text></svg></span>",
     "spelDelar": [
       {
         "etikett": "a",
         "fraga": "Beräkna brytningsvinkeln vid första ytan.",
-        "t": "<span class=\"fig\"><svg width=\"360\" height=\"215\" viewBox=\"0 0 360 215\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Ett liksidigt prisma med toppvinkeln 60°. En ljusstråle i luft träffar den vänstra ytan med infallsvinkeln 30,0° mot normalen, bryts in i prismat och går ut genom den högra ytan.\"><polygon points=\"60.0,190.0 260.0,190.0 160.0,16.8\" fill=\"#5aa0e6\" fill-opacity=\"0.18\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"62.4\" y1=\"75.9\" x2=\"149.0\" y2=\"125.9\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"15.0\" y1=\"103.4\" x2=\"110.0\" y2=\"103.4\" stroke=\"#d9480f\" stroke-width=\"2\"/><polygon points=\"70.0,99.4 80.0,103.4 70.0,107.4\" fill=\"#d9480f\"/><line x1=\"110.0\" y1=\"103.4\" x2=\"221.1\" y2=\"122.6\" stroke=\"#d9480f\" stroke-width=\"2\"/><line x1=\"221.1\" y1=\"122.6\" x2=\"284.0\" y2=\"172.2\" stroke=\"#d9480f\" stroke-width=\"2\"/><path d=\"M82.3,87.4 A32,32 0 0,0 78.0,103.4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"48.0\" y=\"93.4\" font-size=\"12\" fill=\"currentColor\">30,0°</text><text x=\"160.0\" y=\"46.8\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">60°</text><text x=\"160.0\" y=\"205\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">n = 1,45</text></svg></span><p>En ljusstråle i luft träffar ett liksidigt prisma (toppvinkel 60°) med infallsvinkeln 30,0°. Prismat har brytningsindex 1,45.</p><p>Beräkna brytningsvinkeln vid första ytan.</p>",
+        "t": "<p>En ljusstråle i luft träffar ett liksidigt prisma (toppvinkel 60°) med infallsvinkeln 30,0°. Prismat har brytningsindex 1,45.</p><span class=\"fig\"><svg width=\"360\" height=\"215\" viewBox=\"0 0 360 215\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Ett liksidigt prisma med toppvinkeln 60°. En ljusstråle i luft träffar den vänstra ytan med infallsvinkeln 30,0° mot normalen, bryts in i prismat och går ut genom den högra ytan.\"><polygon points=\"60.0,190.0 260.0,190.0 160.0,16.8\" fill=\"#5aa0e6\" fill-opacity=\"0.18\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"62.4\" y1=\"75.9\" x2=\"149.0\" y2=\"125.9\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"15.0\" y1=\"103.4\" x2=\"110.0\" y2=\"103.4\" stroke=\"#d9480f\" stroke-width=\"2\"/><polygon points=\"70.0,99.4 80.0,103.4 70.0,107.4\" fill=\"#d9480f\"/><line x1=\"110.0\" y1=\"103.4\" x2=\"221.1\" y2=\"122.6\" stroke=\"#d9480f\" stroke-width=\"2\"/><line x1=\"221.1\" y1=\"122.6\" x2=\"284.0\" y2=\"172.2\" stroke=\"#d9480f\" stroke-width=\"2\"/><path d=\"M82.3,87.4 A32,32 0 0,0 78.0,103.4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"48.0\" y=\"93.4\" font-size=\"12\" fill=\"currentColor\">30,0°</text><text x=\"160.0\" y=\"46.8\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">60°</text><text x=\"160.0\" y=\"205\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">n = 1,45</text></svg></span><p>Beräkna brytningsvinkeln vid första ytan.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Brytningslagen: \\(n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\), lös ut \\(\\sin\\alpha_2\\)</p><div class=\"facit-matte\">\\[\\sin\\alpha_2=\\frac{1{,}00\\cdot\\sin30{,}0^\\circ}{1{,}45}\\approx0{,}3448\\]</div><div class=\"facit-matte\">\\[\\alpha_2\\approx20{,}2^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Brytningsvinkeln vid första ytan är 20,2°.</p></div>",
         "ledtrad": "<p>Vilket brytningsindex hör till varje vinkel?</p>",
         "niva": "E",
@@ -55846,7 +56218,7 @@ window.BANK2 = [
       {
         "etikett": "b",
         "fraga": "Beräkna infallsvinkeln vid andra ytan.",
-        "t": "<span class=\"fig\"><svg width=\"360\" height=\"215\" viewBox=\"0 0 360 215\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Ett liksidigt prisma med toppvinkeln 60°. En ljusstråle i luft träffar den vänstra ytan med infallsvinkeln 30,0° mot normalen, bryts in i prismat och går ut genom den högra ytan.\"><polygon points=\"60.0,190.0 260.0,190.0 160.0,16.8\" fill=\"#5aa0e6\" fill-opacity=\"0.18\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"62.4\" y1=\"75.9\" x2=\"149.0\" y2=\"125.9\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"15.0\" y1=\"103.4\" x2=\"110.0\" y2=\"103.4\" stroke=\"#d9480f\" stroke-width=\"2\"/><polygon points=\"70.0,99.4 80.0,103.4 70.0,107.4\" fill=\"#d9480f\"/><line x1=\"110.0\" y1=\"103.4\" x2=\"221.1\" y2=\"122.6\" stroke=\"#d9480f\" stroke-width=\"2\"/><line x1=\"221.1\" y1=\"122.6\" x2=\"284.0\" y2=\"172.2\" stroke=\"#d9480f\" stroke-width=\"2\"/><path d=\"M82.3,87.4 A32,32 0 0,0 78.0,103.4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"48.0\" y=\"93.4\" font-size=\"12\" fill=\"currentColor\">30,0°</text><text x=\"160.0\" y=\"46.8\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">60°</text><text x=\"160.0\" y=\"205\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">n = 1,45</text></svg></span><p>En ljusstråle i luft träffar ett liksidigt prisma (toppvinkel 60°) med infallsvinkeln 30,0°. Prismat har brytningsindex 1,45.</p>Brytningsvinkeln vid första ytan är 20,2°.<p>Beräkna infallsvinkeln vid andra ytan.</p>",
+        "t": "<p>En ljusstråle i luft träffar ett liksidigt prisma (toppvinkel 60°) med infallsvinkeln 30,0°. Prismat har brytningsindex 1,45.</p><span class=\"fig\"><svg width=\"360\" height=\"215\" viewBox=\"0 0 360 215\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Ett liksidigt prisma med toppvinkeln 60°. En ljusstråle i luft träffar den vänstra ytan med infallsvinkeln 30,0° mot normalen, bryts in i prismat och går ut genom den högra ytan.\"><polygon points=\"60.0,190.0 260.0,190.0 160.0,16.8\" fill=\"#5aa0e6\" fill-opacity=\"0.18\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"62.4\" y1=\"75.9\" x2=\"149.0\" y2=\"125.9\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"15.0\" y1=\"103.4\" x2=\"110.0\" y2=\"103.4\" stroke=\"#d9480f\" stroke-width=\"2\"/><polygon points=\"70.0,99.4 80.0,103.4 70.0,107.4\" fill=\"#d9480f\"/><line x1=\"110.0\" y1=\"103.4\" x2=\"221.1\" y2=\"122.6\" stroke=\"#d9480f\" stroke-width=\"2\"/><line x1=\"221.1\" y1=\"122.6\" x2=\"284.0\" y2=\"172.2\" stroke=\"#d9480f\" stroke-width=\"2\"/><path d=\"M82.3,87.4 A32,32 0 0,0 78.0,103.4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"48.0\" y=\"93.4\" font-size=\"12\" fill=\"currentColor\">30,0°</text><text x=\"160.0\" y=\"46.8\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">60°</text><text x=\"160.0\" y=\"205\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">n = 1,45</text></svg></span>Brytningsvinkeln vid första ytan är 20,2°.<p>Beräkna infallsvinkeln vid andra ytan.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Brytningen vid första ytan: \\(n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\)</p><div class=\"facit-matte\">\\[\\sin\\alpha_2=\\frac{1{,}00\\cdot\\sin30{,}0^\\circ}{1{,}45}\\approx0{,}3448\\]</div><div class=\"facit-matte\">\\[\\alpha_2\\approx20{,}2^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Vinklarna mot normalerna inne i prismat är tillsammans lika stora som toppvinkeln</p><div class=\"facit-matte\">\\[60^\\circ-20{,}2^\\circ=39{,}8^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Infallsvinkeln vid andra ytan är 39,8°.</p></div>",
         "ledtrad": "<p>Rita normalerna vid båda ytorna. Vad är summan av vinklarna inne i prismat?</p>",
         "niva": "C",
@@ -55856,7 +56228,7 @@ window.BANK2 = [
       {
         "etikett": "c",
         "fraga": "Beräkna brytningsvinkeln vid andra ytan.",
-        "t": "<span class=\"fig\"><svg width=\"360\" height=\"215\" viewBox=\"0 0 360 215\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Ett liksidigt prisma med toppvinkeln 60°. En ljusstråle i luft träffar den vänstra ytan med infallsvinkeln 30,0° mot normalen, bryts in i prismat och går ut genom den högra ytan.\"><polygon points=\"60.0,190.0 260.0,190.0 160.0,16.8\" fill=\"#5aa0e6\" fill-opacity=\"0.18\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"62.4\" y1=\"75.9\" x2=\"149.0\" y2=\"125.9\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"15.0\" y1=\"103.4\" x2=\"110.0\" y2=\"103.4\" stroke=\"#d9480f\" stroke-width=\"2\"/><polygon points=\"70.0,99.4 80.0,103.4 70.0,107.4\" fill=\"#d9480f\"/><line x1=\"110.0\" y1=\"103.4\" x2=\"221.1\" y2=\"122.6\" stroke=\"#d9480f\" stroke-width=\"2\"/><line x1=\"221.1\" y1=\"122.6\" x2=\"284.0\" y2=\"172.2\" stroke=\"#d9480f\" stroke-width=\"2\"/><path d=\"M82.3,87.4 A32,32 0 0,0 78.0,103.4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"48.0\" y=\"93.4\" font-size=\"12\" fill=\"currentColor\">30,0°</text><text x=\"160.0\" y=\"46.8\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">60°</text><text x=\"160.0\" y=\"205\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">n = 1,45</text></svg></span><p>En ljusstråle i luft träffar ett liksidigt prisma (toppvinkel 60°) med infallsvinkeln 30,0°. Prismat har brytningsindex 1,45.</p>Infallsvinkeln vid andra ytan är 39,8°.<p>Beräkna brytningsvinkeln vid andra ytan.</p>",
+        "t": "<p>En ljusstråle i luft träffar ett liksidigt prisma (toppvinkel 60°) med infallsvinkeln 30,0°. Prismat har brytningsindex 1,45.</p><span class=\"fig\"><svg width=\"360\" height=\"215\" viewBox=\"0 0 360 215\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Ett liksidigt prisma med toppvinkeln 60°. En ljusstråle i luft träffar den vänstra ytan med infallsvinkeln 30,0° mot normalen, bryts in i prismat och går ut genom den högra ytan.\"><polygon points=\"60.0,190.0 260.0,190.0 160.0,16.8\" fill=\"#5aa0e6\" fill-opacity=\"0.18\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"62.4\" y1=\"75.9\" x2=\"149.0\" y2=\"125.9\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"15.0\" y1=\"103.4\" x2=\"110.0\" y2=\"103.4\" stroke=\"#d9480f\" stroke-width=\"2\"/><polygon points=\"70.0,99.4 80.0,103.4 70.0,107.4\" fill=\"#d9480f\"/><line x1=\"110.0\" y1=\"103.4\" x2=\"221.1\" y2=\"122.6\" stroke=\"#d9480f\" stroke-width=\"2\"/><line x1=\"221.1\" y1=\"122.6\" x2=\"284.0\" y2=\"172.2\" stroke=\"#d9480f\" stroke-width=\"2\"/><path d=\"M82.3,87.4 A32,32 0 0,0 78.0,103.4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"48.0\" y=\"93.4\" font-size=\"12\" fill=\"currentColor\">30,0°</text><text x=\"160.0\" y=\"46.8\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">60°</text><text x=\"160.0\" y=\"205\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">n = 1,45</text></svg></span>Infallsvinkeln vid andra ytan är 39,8°.<p>Beräkna brytningsvinkeln vid andra ytan.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Brytningen vid första ytan: \\(n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\)</p><div class=\"facit-matte\">\\[\\sin\\alpha_2=\\frac{1{,}00\\cdot\\sin30{,}0^\\circ}{1{,}45}\\approx0{,}3448\\]</div><div class=\"facit-matte\">\\[\\alpha_2\\approx20{,}2^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Infallsvinkeln vid andra ytan: vinklarna inne i prismat är tillsammans 60°</p><div class=\"facit-matte\">\\[60^\\circ-20{,}2^\\circ=39{,}8^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Brytningslagen vid andra ytan: \\(n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\), lös ut \\(\\sin\\alpha_2\\)</p><div class=\"facit-matte\">\\[\\sin\\alpha_2=\\frac{1{,}45\\cdot\\sin39{,}8^\\circ}{1{,}00}\\approx0{,}9282\\]</div><div class=\"facit-matte\">\\[\\alpha_2\\approx68{,}2^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Brytningsvinkeln vid andra ytan är 68,2°.</p></div>",
         "ledtrad": "<p>Vilket brytningsindex har prismat, och vilket har luften utanför?</p>",
         "niva": "E",
@@ -55866,7 +56238,7 @@ window.BANK2 = [
       {
         "etikett": "d",
         "fraga": "Beräkna deviationen, alltså vinkeln mellan den infallande och den utgående strålen.",
-        "t": "<span class=\"fig\"><svg width=\"360\" height=\"215\" viewBox=\"0 0 360 215\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Ett liksidigt prisma med toppvinkeln 60°. En ljusstråle i luft träffar den vänstra ytan med infallsvinkeln 30,0° mot normalen, bryts in i prismat och går ut genom den högra ytan.\"><polygon points=\"60.0,190.0 260.0,190.0 160.0,16.8\" fill=\"#5aa0e6\" fill-opacity=\"0.18\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"62.4\" y1=\"75.9\" x2=\"149.0\" y2=\"125.9\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"15.0\" y1=\"103.4\" x2=\"110.0\" y2=\"103.4\" stroke=\"#d9480f\" stroke-width=\"2\"/><polygon points=\"70.0,99.4 80.0,103.4 70.0,107.4\" fill=\"#d9480f\"/><line x1=\"110.0\" y1=\"103.4\" x2=\"221.1\" y2=\"122.6\" stroke=\"#d9480f\" stroke-width=\"2\"/><line x1=\"221.1\" y1=\"122.6\" x2=\"284.0\" y2=\"172.2\" stroke=\"#d9480f\" stroke-width=\"2\"/><path d=\"M82.3,87.4 A32,32 0 0,0 78.0,103.4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"48.0\" y=\"93.4\" font-size=\"12\" fill=\"currentColor\">30,0°</text><text x=\"160.0\" y=\"46.8\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">60°</text><text x=\"160.0\" y=\"205\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">n = 1,45</text></svg></span><p>En ljusstråle i luft träffar ett liksidigt prisma (toppvinkel 60°) med infallsvinkeln 30,0°. Prismat har brytningsindex 1,45.</p>Brytningsvinkeln vid andra ytan är 68,2°.<p>Beräkna deviationen, alltså vinkeln mellan den infallande och den utgående strålen.</p>",
+        "t": "<p>En ljusstråle i luft träffar ett liksidigt prisma (toppvinkel 60°) med infallsvinkeln 30,0°. Prismat har brytningsindex 1,45.</p><span class=\"fig\"><svg width=\"360\" height=\"215\" viewBox=\"0 0 360 215\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Ett liksidigt prisma med toppvinkeln 60°. En ljusstråle i luft träffar den vänstra ytan med infallsvinkeln 30,0° mot normalen, bryts in i prismat och går ut genom den högra ytan.\"><polygon points=\"60.0,190.0 260.0,190.0 160.0,16.8\" fill=\"#5aa0e6\" fill-opacity=\"0.18\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"62.4\" y1=\"75.9\" x2=\"149.0\" y2=\"125.9\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"15.0\" y1=\"103.4\" x2=\"110.0\" y2=\"103.4\" stroke=\"#d9480f\" stroke-width=\"2\"/><polygon points=\"70.0,99.4 80.0,103.4 70.0,107.4\" fill=\"#d9480f\"/><line x1=\"110.0\" y1=\"103.4\" x2=\"221.1\" y2=\"122.6\" stroke=\"#d9480f\" stroke-width=\"2\"/><line x1=\"221.1\" y1=\"122.6\" x2=\"284.0\" y2=\"172.2\" stroke=\"#d9480f\" stroke-width=\"2\"/><path d=\"M82.3,87.4 A32,32 0 0,0 78.0,103.4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"48.0\" y=\"93.4\" font-size=\"12\" fill=\"currentColor\">30,0°</text><text x=\"160.0\" y=\"46.8\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">60°</text><text x=\"160.0\" y=\"205\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">n = 1,45</text></svg></span>Brytningsvinkeln vid andra ytan är 68,2°.<p>Beräkna deviationen, alltså vinkeln mellan den infallande och den utgående strålen.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Brytningen vid första ytan: \\(n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\)</p><div class=\"facit-matte\">\\[\\sin\\alpha_2=\\frac{1{,}00\\cdot\\sin30{,}0^\\circ}{1{,}45}\\approx0{,}3448\\]</div><div class=\"facit-matte\">\\[\\alpha_2\\approx20{,}2^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Infallsvinkeln vid andra ytan: vinklarna inne i prismat är tillsammans 60°</p><div class=\"facit-matte\">\\[60^\\circ-20{,}2^\\circ=39{,}8^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Riktningsändringen vid första ytan</p><div class=\"facit-matte\">\\[30{,}0^\\circ-20{,}2^\\circ=9{,}8^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Riktningsändringen vid andra ytan, där brytningsvinkeln är 68,2°</p><div class=\"facit-matte\">\\[68{,}2^\\circ-39{,}8^\\circ=28{,}4^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Strålen svänger åt samma håll vid båda ytorna</p><div class=\"facit-matte\">\\[9{,}8^\\circ+28{,}4^\\circ=38{,}2^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Deviationen är 38,2°.</p></div>",
         "ledtrad": "<p>Hur mycket ändrar strålen riktning vid varje yta?</p>",
         "niva": "A",
@@ -58930,7 +59302,7 @@ window.BANK2 = [
     "omr": "stjarnornas_utveckling",
     "niva": "C",
     "poang": "(0/1/0)",
-    "t": "<p>När solen blir en röd jätte väntas luminositeten bli cirka 2 000 gånger dagens och yttemperaturen cirka 3 500 K.</p><p>Hur många gånger större än idag blir solens radie?</p>",
+    "t": "<p>När solen blir en röd jätte väntas luminositeten bli cirka 2 000 gånger dagens och yttemperaturen cirka 3 500 K.</p><p>Hur många gånger större än i dag blir solens radie?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stefan–Boltzmanns lag jämfört med solen, lös ut radien: \\(\\dfrac{R}{R_\\odot}=\\sqrt{\\dfrac{L}{L_\\odot}}\\cdot\\left(\\dfrac{T_\\odot}{T}\\right)^2\\)</p><div class=\"facit-matte\">\\[\\frac{R}{R_\\odot}=\\sqrt{2000}\\cdot\\left(\\frac{5772}{3500}\\right)^2\\approx122\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Solens radie blir cirka 120 gånger större än i dag.</p></div>",
     "familj": "Stjärnors livslängd och slutstadier",
     "formaga": [
@@ -61764,7 +62136,7 @@ window.BANK2 = [
   "omr": "relativistisk_energi",
   "niva": "E",
   "poang": "(1/0/0)",
-  "t": "<div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"234\" viewBox=\"0 0 420 234\" role=\"img\" aria-label=\"En våg visar 1,0 g.\"><title>En våg visar 1,0 g.</title><path d=\"M270 65 H135 A38 38 0 0 0 135 141 H279 A29 29 0 0 0 279 83 H141 A20 20 0 0 0 141 123 H257\" fill=\"none\" stroke=\"#466078\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"76\" y=\"144\" width=\"268\" height=\"16\" rx=\"6\" fill=\"#92aabd\" stroke=\"#263748\" stroke-width=\"2\"/><rect x=\"86\" y=\"160\" width=\"248\" height=\"62\" rx=\"9\" fill=\"#e1eaf2\" stroke=\"#263748\" stroke-width=\"2\"/><rect x=\"145\" y=\"171\" width=\"130\" height=\"39\" rx=\"3\" fill=\"#fff\" stroke=\"#263748\" stroke-width=\"2\"/><text x=\"210\" y=\"197\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">1,0 g</text></svg></div><p>Hur stor är gemets viloenergi?</p>",
+  "t": "<p>Hur stor är gemets viloenergi?</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"234\" viewBox=\"0 0 420 234\" role=\"img\" aria-label=\"En våg visar 1,0 g.\"><title>En våg visar 1,0 g.</title><path d=\"M270 65 H135 A38 38 0 0 0 135 141 H279 A29 29 0 0 0 279 83 H141 A20 20 0 0 0 141 123 H257\" fill=\"none\" stroke=\"#466078\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"76\" y=\"144\" width=\"268\" height=\"16\" rx=\"6\" fill=\"#92aabd\" stroke=\"#263748\" stroke-width=\"2\"/><rect x=\"86\" y=\"160\" width=\"248\" height=\"62\" rx=\"9\" fill=\"#e1eaf2\" stroke=\"#263748\" stroke-width=\"2\"/><rect x=\"145\" y=\"171\" width=\"130\" height=\"39\" rx=\"3\" fill=\"#fff\" stroke=\"#263748\" stroke-width=\"2\"/><text x=\"210\" y=\"197\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">1,0 g</text></svg></div>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gemets massa i SI: \\(m=1{,}0\\cdot10^{-3}\\) kg</p><p>Frågan gäller energin i vilomassan, inte energin hos ett gem i rörelse.</p></li><li><p class=\"facit-rubrik\">Viloenergi: \\(E_0=mc^2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}E_0&=10^{-3}(2{,}998\\cdot10^8)^2\\\\&\\approx8{,}99\\cdot10^{13}\\ \\mathrm J\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Gemets viloenergi är cirka \\(9{,}0\\cdot10^{13}\\) J.</p></div>",
   "familj": "Viloenergi och E = mc²",
   "formaga": [
@@ -61792,7 +62164,7 @@ window.BANK2 = [
   "omr": "relativistisk_energi",
   "niva": "E",
   "poang": "(1/0/0)",
-  "t": "<div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"234\" viewBox=\"0 0 420 234\" role=\"img\" aria-label=\"En våg visar 2,0 kg.\"><title>En våg visar 2,0 kg.</title><path d=\"M190 26 H230 V40 Q248 48 248 62 V135 Q248 144 239 144 H181 Q172 144 172 135 V62 Q172 48 190 40Z\" stroke=\"#205c9d\" stroke-width=\"2\" fill=\"#ecf8ff\"/><path d=\"M174 63 Q191 56 210 63 T246 63 V135 Q246 142 238 142 H182 Q174 142 174 135Z\" fill=\"#74c1ed\"/><rect x=\"187\" y=\"9\" width=\"46\" height=\"19\" rx=\"3\" fill=\"#205c9d\" stroke=\"#263748\" stroke-width=\"2\"/><rect x=\"76\" y=\"144\" width=\"268\" height=\"16\" rx=\"6\" fill=\"#92aabd\" stroke=\"#263748\" stroke-width=\"2\"/><rect x=\"86\" y=\"160\" width=\"248\" height=\"62\" rx=\"9\" fill=\"#e1eaf2\" stroke=\"#263748\" stroke-width=\"2\"/><rect x=\"145\" y=\"171\" width=\"130\" height=\"39\" rx=\"3\" fill=\"#fff\" stroke=\"#263748\" stroke-width=\"2\"/><text x=\"210\" y=\"197\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">2,0 kg</text></svg></div><p>Hur stor är viloenergin för flaskan och vattnet tillsammans?</p>",
+  "t": "<p>Hur stor är viloenergin för flaskan och vattnet tillsammans?</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"234\" viewBox=\"0 0 420 234\" role=\"img\" aria-label=\"En våg visar 2,0 kg.\"><title>En våg visar 2,0 kg.</title><path d=\"M190 26 H230 V40 Q248 48 248 62 V135 Q248 144 239 144 H181 Q172 144 172 135 V62 Q172 48 190 40Z\" stroke=\"#205c9d\" stroke-width=\"2\" fill=\"#ecf8ff\"/><path d=\"M174 63 Q191 56 210 63 T246 63 V135 Q246 142 238 142 H182 Q174 142 174 135Z\" fill=\"#74c1ed\"/><rect x=\"187\" y=\"9\" width=\"46\" height=\"19\" rx=\"3\" fill=\"#205c9d\" stroke=\"#263748\" stroke-width=\"2\"/><rect x=\"76\" y=\"144\" width=\"268\" height=\"16\" rx=\"6\" fill=\"#92aabd\" stroke=\"#263748\" stroke-width=\"2\"/><rect x=\"86\" y=\"160\" width=\"248\" height=\"62\" rx=\"9\" fill=\"#e1eaf2\" stroke=\"#263748\" stroke-width=\"2\"/><rect x=\"145\" y=\"171\" width=\"130\" height=\"39\" rx=\"3\" fill=\"#fff\" stroke=\"#263748\" stroke-width=\"2\"/><text x=\"210\" y=\"197\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">2,0 kg</text></svg></div>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flaskans och vattnets gemensamma massa är \\(m=2{,}0\\) kg</p><p>Hela den angivna massan används.</p></li><li><p class=\"facit-rubrik\">Viloenergi: \\(E_0=mc^2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}E_0&=2{,}0(2{,}998\\cdot10^8)^2\\\\&\\approx1{,}80\\cdot10^{17}\\ \\mathrm J\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka \\(1{,}8\\cdot10^{17}\\) J.</p></div>",
   "familj": "Viloenergi och E = mc²",
   "formaga": [
@@ -62344,7 +62716,7 @@ window.BANK2 = [
     {
       "txt": "åt höger",
       "ratt": false,
-      "kommentar": "En kraft åt höger skulle kräva att fältet gick in i papperet. Punkterna visar ett fält som kommer mot dig."
+      "kommentar": "En kraft åt höger skulle kräva att fältet gick in i pappret. Punkterna visar ett fält som kommer mot dig."
     },
     {
       "txt": "åt vänster",
@@ -62354,12 +62726,12 @@ window.BANK2 = [
     {
       "txt": "in i pappret",
       "ratt": false,
-      "kommentar": "En pil in i papperet skulle peka rakt mot fältet. Kraften ska bilda rät vinkel med det."
+      "kommentar": "En pil in i pappret skulle peka rakt mot fältet. Kraften ska bilda rät vinkel med det."
     },
     {
       "txt": "ut ur pappret",
       "ratt": false,
-      "kommentar": "Punkterna visar att magnetfältet är riktat mot dig. Kraften ligger därför i papperets plan."
+      "kommentar": "Punkterna visar att magnetfältet är riktat mot dig. Kraften ligger därför i papprets plan."
     }
   ],
   "typ": "avgöra kraftens riktning på ledare, sökt riktning",
@@ -63824,7 +64196,7 @@ window.BANK2 = [
   "miniräknare": true,
   "geogebra": false,
   "självrättning": true,
-  "ledtrad": "<p>Vilken katet i den rätvinkliga triangeln ligger mittemot vinkeln 70°?</p>",
+  "ledtrad": "<p>Vilken katet i den rätvinkliga triangeln ligger mitt emot vinkeln 70°?</p>",
   "spel": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
@@ -70587,12 +70959,12 @@ window.BANK2 = [
     {
       "txt": "A uppåt, B snett nedåt åt höger",
       "ratt": true,
-      "kommentar": "I A ger högerhandsregeln en kraft uppåt. I B går fältet ut ur papperet. Vrid strömpilen ett kvarts varv medurs för att få kraftens riktning där."
+      "kommentar": "I A ger högerhandsregeln en kraft uppåt. I B går fältet ut ur pappret. Vrid strömpilen ett kvarts varv medurs för att få kraftens riktning där."
     },
     {
       "txt": "A nedåt, B snett uppåt åt vänster",
       "ratt": false,
-      "kommentar": "Kryssen i A visar fält in i papperet och punkterna i B visar fält ut ur papperet. Byter man plats på dem vänder båda krafterna."
+      "kommentar": "Kryssen i A visar fält in i pappret och punkterna i B visar fält ut ur pappret. Byter man plats på dem vänder båda krafterna."
     },
     {
       "txt": "A uppåt, B snett uppåt åt höger",
@@ -70851,7 +71223,7 @@ window.BANK2 = [
     {
       "txt": "0,10 mN nedåt",
       "ratt": false,
-      "kommentar": "Storleken stämmer. En ström åt höger i ett fält in i papperet ger kraft uppåt."
+      "kommentar": "Storleken stämmer. En ström åt höger i ett fält in i pappret ger kraft uppåt."
     },
     {
       "txt": "0,10 mN uppåt",
@@ -71072,7 +71444,7 @@ window.BANK2 = [
     {
       "txt": "6,0 mN nedåt",
       "ratt": false,
-      "kommentar": "Kryssen i vänstra zonen visar fält in i papperet. Med ström åt höger pekar kraften i den zonen uppåt."
+      "kommentar": "Kryssen i vänstra zonen visar fält in i pappret. Med ström åt höger pekar kraften i den zonen uppåt."
     },
     {
       "txt": "16 mN uppåt",
@@ -71144,7 +71516,7 @@ window.BANK2 = [
   "typ": "jämför två möjliga vinklar i ett magnetfält",
   "poang": "(2/0/0)",
   "t": "<p>En ledare i ett homogent fält kan vridas genom 180°. När vinkeln mellan strömmen och fältet är 40° visar en givare kraftens storlek. Vid vilken annan vinkel i samma intervall visar givaren lika stor kraft?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför vinkelräta komponenter, \\(F=BI\\ell\\sin\\alpha\\)</p><p>Strömmen, ledarlängden och flödestätheten är oförändrade. Sinus är lika stor för två vinklar som ligger lika långt från 90°.</p></li><li><p class=\"facit-rubrik\">Den andra vinkeln, \\(\\alpha_2=180^\\circ-\\alpha_1\\)</p><p>180° − 40° = 140°.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 140°.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför vinkelräta komponenter, \\(F=BI\\ell\\sin\\alpha\\)</p><p>Strömmen, ledarlängden och flödestätheten är oförändrade. Sinus är lika stor för två vinklar som ligger lika långt från 90°.</p></li><li><p class=\"facit-rubrik\">Den andra vinkeln, \\(\\alpha_2=180^\\circ-\\alpha_1\\)</p><p>\\(180^\\circ-40^\\circ=140^\\circ\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 140°.</p></div>",
   "familj": "Kraft på en strömförande ledare",
   "familjNyckel": "magnetism__kraft_pa_en_stromforande_ledare",
   "formaga": [
@@ -71227,7 +71599,7 @@ window.BANK2 = [
     {
       "txt": "A snett nedåt åt vänster, B åt vänster, C uppåt",
       "ratt": false,
-      "kommentar": "En nordpol ger fält bort från polen. En ström in i papperet ger medurs fält."
+      "kommentar": "En nordpol ger fält bort från polen. En ström in i pappret ger medurs fält."
     }
   ]
 },
@@ -71269,7 +71641,7 @@ window.BANK2 = [
     {
       "txt": "15 mT snett nedåt åt höger",
       "ratt": false,
-      "kommentar": "För en ström in i papperet går fältet medurs runt ledaren."
+      "kommentar": "För en ström in i pappret går fältet medurs runt ledaren."
     },
     {
       "txt": "45 mT snett uppåt åt vänster",
@@ -72075,7 +72447,7 @@ window.BANK2 = [
     "poang": "1/0/0",
     "typ": "samma tåg vid två farter",
     "t": "<p>I ett tankeexperiment mäts ett tåg till 160 m när det kör förbi med farten \\(0{,}60c\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 175\" role=\"img\" aria-label=\"Ett tåg i ett tankeexperiment som mäts till 160 meter när det rör sig med farten 0,60c.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"173\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"20.0\" y1=\"120.0\" x2=\"400.0\" y2=\"120.0\" stroke=\"#172b3a\" stroke-width=\"3\" stroke-linecap=\"round\"/><rect x=\"80\" y=\"70\" width=\"220\" height=\"44\" rx=\"10\" fill=\"#f6d9a8\" stroke=\"#172b3a\" stroke-width=\"2\"/><rect x=\"95\" y=\"80\" width=\"26\" height=\"16\" fill=\"#fff\" stroke=\"#172b3a\"/><rect x=\"135\" y=\"80\" width=\"26\" height=\"16\" fill=\"#fff\" stroke=\"#172b3a\"/><rect x=\"175\" y=\"80\" width=\"26\" height=\"16\" fill=\"#fff\" stroke=\"#172b3a\"/><rect x=\"215\" y=\"80\" width=\"26\" height=\"16\" fill=\"#fff\" stroke=\"#172b3a\"/><rect x=\"255\" y=\"80\" width=\"26\" height=\"16\" fill=\"#fff\" stroke=\"#172b3a\"/><line x1=\"310.0\" y1=\"92.0\" x2=\"370.0\" y2=\"92.0\" stroke=\"#c8372d\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><path d=\"M360.8 95.9 L370.0 92.0 L360.8 88.1\" fill=\"none\" stroke=\"#c8372d\" stroke-width=\"2.2\"/><text x=\"340.0\" y=\"80.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">v</text><line x1=\"80.0\" y1=\"148.0\" x2=\"300.0\" y2=\"148.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"80.0\" y1=\"142.0\" x2=\"80.0\" y2=\"154.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"300.0\" y1=\"142.0\" x2=\"300.0\" y2=\"154.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"190.0\" y=\"140.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\">160 m vid 0,60c</text></svg></span><p>Hur långt mäts samma tåg om det i stället kör med farten \\(0{,}80c\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(L=160\\) m vid \\(0{,}60c\\). Sökt: \\(L\\) vid \\(0{,}80c\\).</p></li><li><p class=\"facit-rubrik\">Längdkontraktion: \\(L=L_0\\sqrt{1-\\dfrac{v^2}{c^2}}\\): först egenlängden</p><div class=\"facit-matte\">\\[L_0=\\frac{160}{\\sqrt{1-0{,}60^2}}=\\frac{160}{0{,}80}=200\\ \\text{m}\\]</div></li><li><p class=\"facit-rubrik\">Sedan längden vid \\(0{,}80c\\)</p><div class=\"facit-matte\">\\[L=200\\cdot\\sqrt{1-0{,}80^2}=200\\cdot0{,}60=120\\ \\text{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tåget mäts till 120 m vid \\(0{,}80c\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(L=160\\) m vid \\(0{,}60c\\). Sökt: \\(L\\) vid \\(0{,}80c\\).</p></li><li><p class=\"facit-rubrik\">Längdkontraktion: \\(L=L_0\\sqrt{1-\\dfrac{v^2}{c^2}}\\)</p><p>Beräkna först egenlängden:</p><div class=\"facit-matte\">\\[L_0=\\frac{160}{\\sqrt{1-0{,}60^2}}=\\frac{160}{0{,}80}=200\\ \\text{m}\\]</div></li><li><p class=\"facit-rubrik\">Sedan längden vid \\(0{,}80c\\)</p><div class=\"facit-matte\">\\[L=200\\cdot\\sqrt{1-0{,}80^2}=200\\cdot0{,}60=120\\ \\text{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tåget mäts till 120 m vid \\(0{,}80c\\).</p></div>",
     "familj": "Längdkontraktion och egenlängd",
     "formaga": [
       "procedur",
@@ -72104,7 +72476,7 @@ window.BANK2 = [
     "poang": "1/0/0",
     "typ": "sondens tid för att passera en station",
     "t": "<p>En sond passerar en rymdstation med farten \\(0{,}60c\\). Stationen är 2,0 km lång i sitt eget vilosystem.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 155\" role=\"img\" aria-label=\"En sond som passerar en rymdstation som är 2,0 kilometer lång i sitt vilosystem. Sonden har farten 0,60c.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"153\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"60\" y=\"70\" width=\"300\" height=\"30\" rx=\"6\" fill=\"#e8edf2\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"60.0\" y1=\"130.0\" x2=\"360.0\" y2=\"130.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"124.0\" x2=\"60.0\" y2=\"136.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"360.0\" y1=\"124.0\" x2=\"360.0\" y2=\"136.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"210.0\" y=\"122.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\">2,0 km i stationens vilosystem</text><path d=\"M20 25 L54 25 L70 33.0 L54 41 L20 41 Z\" fill=\"#dbe9f7\" stroke=\"#c8372d\" stroke-width=\"2.2\"/><line x1=\"76.0\" y1=\"33.0\" x2=\"120.0\" y2=\"33.0\" stroke=\"#c8372d\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><path d=\"M110.8 36.9 L120.0 33.0 L110.8 29.1\" fill=\"none\" stroke=\"#c8372d\" stroke-width=\"2.2\"/><text x=\"140.0\" y=\"38.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#c8372d\" font-weight=\"bold\">0,60c</text></svg></span><p>Sonden flyger längs stationen. Hur lång tid går på sondens klocka från det att nosen passerar stationens ena ände tills nosen passerar den andra?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(L_0=2{,}0\\) km, \\(v=0{,}60c\\). Sökt: tiden för passagen i sondens system.</p></li><li><p class=\"facit-rubrik\">Längdkontraktion: \\(L=L_0\\sqrt{1-\\dfrac{v^2}{c^2}}\\): stationens längd enligt sonden</p><div class=\"facit-matte\">\\[L=2{,}0\\cdot\\sqrt{1-0{,}60^2}=1{,}6\\ \\text{km}\\]</div></li><li><p class=\"facit-rubrik\">Tid med konstant fart: \\(t=\\dfrac{L}{v}\\)</p><div class=\"facit-matte\">\\[t=\\frac{1{,}6\\cdot10^3\\ \\text{m}}{0{,}60\\cdot3{,}00\\cdot10^8\\ \\text{m/s}}\\approx8{,}9\\cdot10^{-6}\\ \\text{s}\\]</div><p>Det är 8,9 µs. Från stationen sett tar passagen \\(\\dfrac{2{,}0\\ \\text{km}}{0{,}60c}\\approx11\\) µs.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Passagen tar cirka 8,9 µs enligt sonden.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(L_0=2{,}0\\) km, \\(v=0{,}60c\\). Sökt: tiden för passagen i sondens system.</p></li><li><p class=\"facit-rubrik\">Längdkontraktion: \\(L=L_0\\sqrt{1-\\dfrac{v^2}{c^2}}\\)</p><p>Beräkna stationens längd enligt sonden:</p><div class=\"facit-matte\">\\[L=2{,}0\\cdot\\sqrt{1-0{,}60^2}=1{,}6\\ \\text{km}\\]</div></li><li><p class=\"facit-rubrik\">Tid med konstant fart: \\(t=\\dfrac{L}{v}\\)</p><div class=\"facit-matte\">\\[t=\\frac{1{,}6\\cdot10^3\\ \\text{m}}{0{,}60\\cdot3{,}00\\cdot10^8\\ \\text{m/s}}\\approx8{,}9\\cdot10^{-6}\\ \\text{s}\\]</div><p>Det är 8,9 µs. Från stationen sett tar passagen \\(\\dfrac{2{,}0\\ \\text{km}}{0{,}60c}\\approx11\\) µs.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Passagen tar cirka 8,9 µs enligt sonden.</p></div>",
     "familj": "Resor, myoner och paradoxer",
     "formaga": [
       "procedur",

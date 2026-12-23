@@ -25282,6 +25282,1515 @@ window.BANKAI = [
     ]
   },
   {
+    "id": "1.120",
+    "kap": 2,
+    "omr": "ko_stack",
+    "niva": "E",
+    "poang": "3/0/0",
+    "familj": "Kö och stack steg för steg",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "Pannkaka D",
+      "E, C",
+      "Pannkaka A"
+    ],
+    "tolerans": [
+      null,
+      null,
+      null
+    ],
+    "t": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 238\" role=\"img\" aria-label=\"Tallrik med pannkakorna A, B, C och D nerifrån och upp.\" style=\"width:100%;max-width:330px;height:auto\"><title>Tallrik med pannkakorna A, B, C och D nerifrån och upp.</title><rect x=\"60\" y=\"34\" width=\"70\" height=\"46\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"95\" y=\"65\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">D</text><rect x=\"60\" y=\"80\" width=\"70\" height=\"46\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"95\" y=\"111\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">C</text><rect x=\"60\" y=\"126\" width=\"70\" height=\"46\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"95\" y=\"157\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">B</text><rect x=\"60\" y=\"172\" width=\"70\" height=\"46\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"95\" y=\"203\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">A</text><path d=\"M52,28 V222 H138 V28\" fill=\"none\" stroke=\"#111827\" stroke-width=\"2.5\"/><line x1=\"200\" y1=\"57\" x2=\"146\" y2=\"57\" stroke=\"#111827\" stroke-width=\"2\"/><polygon points=\"138,57 150,51 150,63\" fill=\"#111827\"/><text x=\"206\" y=\"54\" font-size=\"14\" fill=\"#111827\">överst: läggs in</text><text x=\"206\" y=\"72\" font-size=\"14\" fill=\"#111827\">och tas ut här</text><text x=\"150\" y=\"204\" font-size=\"14\" fill=\"#111827\">nederst</text></svg><p>Pappa steker pannkakor och lägger varje ny pannkaka överst på tallriken. Pannkakorna heter A, B, C och D i den ordning de stektes. Barnen tar alltid den översta pannkakan.</p><p>a) Ali tar den första pannkakan. Vilken får han?</p><p>b) Sedan steker pappa pannkakan E, och Bea och Cleo tar var sin pannkaka. Vilka pannkakor får de, i ordning?</p><p>c) Vilken pannkaka äts sist, om pappa inte steker fler?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Överst ligger den som stektes sist</p><p>D lades sist på tallriken och tas därför först.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Pannkaka D.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">E läggs överst</p><p>Tallriken har nu A, B, C och E nerifrån och upp.</p></li><li><p class=\"facit-rubrik\">Två uttag</p><p>Bea tar E och Cleo tar C.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bea får E och Cleo får C.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvar på tallriken</p><p>A och B ligger kvar, med B överst.</p></li><li><p class=\"facit-rubrik\">Sist</p><p>B tas före A, så A äts sist. Den som läggs in först tas ut sist i en stack.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Pannkaka A.</p></div></div></div></div>",
+    "ledtrad": "<p>Tallriken fungerar som en stack: den som läggs på sist tas först.</p>",
+    "spelIntro": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 238\" role=\"img\" aria-label=\"Tallrik med pannkakorna A, B, C och D nerifrån och upp.\" style=\"width:100%;max-width:330px;height:auto\"><title>Tallrik med pannkakorna A, B, C och D nerifrån och upp.</title><rect x=\"60\" y=\"34\" width=\"70\" height=\"46\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"95\" y=\"65\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">D</text><rect x=\"60\" y=\"80\" width=\"70\" height=\"46\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"95\" y=\"111\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">C</text><rect x=\"60\" y=\"126\" width=\"70\" height=\"46\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"95\" y=\"157\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">B</text><rect x=\"60\" y=\"172\" width=\"70\" height=\"46\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"95\" y=\"203\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">A</text><path d=\"M52,28 V222 H138 V28\" fill=\"none\" stroke=\"#111827\" stroke-width=\"2.5\"/><line x1=\"200\" y1=\"57\" x2=\"146\" y2=\"57\" stroke=\"#111827\" stroke-width=\"2\"/><polygon points=\"138,57 150,51 150,63\" fill=\"#111827\"/><text x=\"206\" y=\"54\" font-size=\"14\" fill=\"#111827\">överst: läggs in</text><text x=\"206\" y=\"72\" font-size=\"14\" fill=\"#111827\">och tas ut här</text><text x=\"150\" y=\"204\" font-size=\"14\" fill=\"#111827\">nederst</text></svg><p>Pappa steker pannkakor och lägger varje ny pannkaka överst på tallriken. Pannkakorna heter A, B, C och D i den ordning de stektes. Barnen tar alltid den översta pannkakan.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Ali tar den första pannkakan. Vilken får han?</p>",
+        "ledtrad": "<p>Vilken pannkaka lades sist på tallriken?</p>",
+        "alternativ": [
+          {
+            "txt": "Pannkaka D",
+            "ratt": true,
+            "kommentar": "D stektes sist och ligger överst, så den tas först."
+          },
+          {
+            "txt": "Pannkaka A",
+            "ratt": false,
+            "kommentar": "A stektes först och ligger längst ned. Den tas sist."
+          },
+          {
+            "txt": "Pannkaka B",
+            "ratt": false,
+            "kommentar": "B ligger näst längst ned under C och D."
+          },
+          {
+            "txt": "Pannkaka C",
+            "ratt": false,
+            "kommentar": "C ligger under D, så D måste tas först."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Pannkaka D",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Överst ligger den som stektes sist</p><p>D lades sist på tallriken och tas därför först.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Pannkaka D.</p><ul><li><strong>Pannkaka D:</strong> D stektes sist och ligger överst, så den tas först.</li><li><strong>Pannkaka A:</strong> A stektes först och ligger längst ned. Den tas sist.</li><li><strong>Pannkaka B:</strong> B ligger näst längst ned under C och D.</li><li><strong>Pannkaka C:</strong> C ligger under D, så D måste tas först.</li></ul></div>"
+      },
+      {
+        "fraga": "<p>Sedan steker pappa pannkakan E, och Bea och Cleo tar var sin pannkaka. Vilka pannkakor får de, i ordning?</p>",
+        "ledtrad": "<p>Lägg E överst på tallriken och ta sedan de två översta.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "kort_text",
+        "rättSvar": "E, C",
+        "tolerans": null,
+        "svarFormat": "namnordning",
+        "svarEnhet": null,
+        "kgInstruktion": "Skriv bokstäverna i ordning, åtskilda med kommatecken.",
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">E läggs överst</p><p>Tallriken har nu A, B, C och E nerifrån och upp.</p></li><li><p class=\"facit-rubrik\">Två uttag</p><p>Bea tar E och Cleo tar C.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bea får E och Cleo får C.</p></div>"
+      },
+      {
+        "fraga": "<p>Vilken pannkaka äts sist, om pappa inte steker fler?</p>",
+        "ledtrad": "<p>Vilka pannkakor ligger kvar, och vilken av dem ligger längst ned?</p>",
+        "alternativ": [
+          {
+            "txt": "Pannkaka A",
+            "ratt": true,
+            "kommentar": "A stektes först och ligger längst ned, under alla andra."
+          },
+          {
+            "txt": "Pannkaka B",
+            "ratt": false,
+            "kommentar": "B ligger ovanpå A och tas före A."
+          },
+          {
+            "txt": "Pannkaka E",
+            "ratt": false,
+            "kommentar": "E har redan ätits av Bea."
+          },
+          {
+            "txt": "Pannkaka D",
+            "ratt": false,
+            "kommentar": "D åt Ali redan först."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Pannkaka A",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "c",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvar på tallriken</p><p>A och B ligger kvar, med B överst.</p></li><li><p class=\"facit-rubrik\">Sist</p><p>B tas före A, så A äts sist. Den som läggs in först tas ut sist i en stack.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Pannkaka A.</p><ul><li><strong>Pannkaka A:</strong> A stektes först och ligger längst ned, under alla andra.</li><li><strong>Pannkaka B:</strong> B ligger ovanpå A och tas före A.</li><li><strong>Pannkaka E:</strong> E har redan ätits av Bea.</li><li><strong>Pannkaka D:</strong> D åt Ali redan först.</li></ul></div>"
+      }
+    ],
+    "svarFormat": [
+      null,
+      "namnordning",
+      null
+    ],
+    "svarEnhet": [
+      null,
+      null,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "1.121",
+    "kap": 2,
+    "omr": "ko_stack",
+    "niva": "E",
+    "poang": "3/0/0",
+    "familj": "Kö, stack och sökning i teorin",
+    "formaga": [
+      "begrepp"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "Bollen C",
+      "Bollen A",
+      "Rör 1"
+    ],
+    "tolerans": [
+      null,
+      null,
+      null
+    ],
+    "t": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 240\" role=\"img\" aria-label=\"Rör 1 är stängt nertill. Rör 2 har en spärr nertill. Bollarna A, B och C nerifrån och upp.\" style=\"width:100%;max-width:400px;height:auto\"><title>Rör 1 är stängt nertill. Rör 2 har en spärr nertill. Bollarna A, B och C nerifrån och upp.</title><text x=\"90\" y=\"18\" text-anchor=\"middle\" font-size=\"14\" fill=\"#111827\">Rör 1</text><line x1=\"60\" y1=\"30\" x2=\"60\" y2=\"200\" stroke=\"#334155\" stroke-width=\"3\"/><line x1=\"120\" y1=\"30\" x2=\"120\" y2=\"200\" stroke=\"#334155\" stroke-width=\"3\"/><line x1=\"59\" y1=\"200\" x2=\"121\" y2=\"200\" stroke=\"#334155\" stroke-width=\"3\"/><circle cx=\"90\" cy=\"174\" r=\"24\" fill=\"#fde68a\" stroke=\"#a16207\" stroke-width=\"2\"/><text x=\"90\" y=\"181\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"bold\" fill=\"#111827\">A</text><circle cx=\"90\" cy=\"122\" r=\"24\" fill=\"#fde68a\" stroke=\"#a16207\" stroke-width=\"2\"/><text x=\"90\" y=\"129\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"bold\" fill=\"#111827\">B</text><circle cx=\"90\" cy=\"70\" r=\"24\" fill=\"#fde68a\" stroke=\"#a16207\" stroke-width=\"2\"/><text x=\"90\" y=\"77\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"bold\" fill=\"#111827\">C</text><text x=\"280\" y=\"18\" text-anchor=\"middle\" font-size=\"14\" fill=\"#111827\">Rör 2</text><line x1=\"250\" y1=\"30\" x2=\"250\" y2=\"200\" stroke=\"#334155\" stroke-width=\"3\"/><line x1=\"310\" y1=\"30\" x2=\"310\" y2=\"200\" stroke=\"#334155\" stroke-width=\"3\"/><circle cx=\"280\" cy=\"174\" r=\"24\" fill=\"#fde68a\" stroke=\"#a16207\" stroke-width=\"2\"/><text x=\"280\" y=\"181\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"bold\" fill=\"#111827\">A</text><circle cx=\"280\" cy=\"122\" r=\"24\" fill=\"#fde68a\" stroke=\"#a16207\" stroke-width=\"2\"/><text x=\"280\" y=\"129\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"bold\" fill=\"#111827\">B</text><circle cx=\"280\" cy=\"70\" r=\"24\" fill=\"#fde68a\" stroke=\"#a16207\" stroke-width=\"2\"/><text x=\"280\" y=\"77\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"bold\" fill=\"#111827\">C</text><text x=\"134\" y=\"60\" font-size=\"13\" fill=\"#111827\">in och ut</text><text x=\"324\" y=\"60\" font-size=\"13\" fill=\"#111827\">in</text><line x1=\"246\" y1=\"201\" x2=\"314\" y2=\"201\" stroke=\"#dc2626\" stroke-width=\"4\"/><text x=\"218\" y=\"206\" text-anchor=\"end\" font-size=\"13\" fill=\"#dc2626\">spärr</text><text x=\"324\" y=\"214\" font-size=\"13\" fill=\"#111827\">ut</text><line x1=\"314\" y1=\"200\" x2=\"314\" y2=\"224\" stroke=\"#111827\" stroke-width=\"2\"/><polygon points=\"314,232 308,222 320,222\" fill=\"#111827\"/></svg><p>Bollarna A, B och C har lagts i två rör i den ordningen. Rör 1 är stängt nertill, så bollarna tas ut uppifrån. Rör 2 är öppet nertill, men en spärr håller bollarna kvar tills den öppnas, och då kommer en boll ut.</p><p>a) Vilken boll kommer ut först ur rör 1?</p><p>b) Vilken boll kommer ut först ur rör 2?</p><p>c) Vilket rör fungerar som en stack, och vilket fungerar som en FIFO-kö?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Uppifrån</p><p>I rör 1 tas bollarna ut åt samma håll som de läggs in. Den översta, C, kommer först.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bollen C.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nertill</p><p>I rör 2 läggs bollarna in uppe och kommer ut nere. A ligger längst ned och kommer först.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bollen A.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rör 1</p><p>Sist in, först ut: en stack.</p></li><li><p class=\"facit-rubrik\">Rör 2</p><p>Först in, först ut: en FIFO-kö.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Rör 1.</p></div></div></div></div>",
+    "ledtrad": "<p>Jämför vilken ände bollarna läggs in i och vilken ände de tas ut från.</p>",
+    "spelIntro": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 240\" role=\"img\" aria-label=\"Rör 1 är stängt nertill. Rör 2 har en spärr nertill. Bollarna A, B och C nerifrån och upp.\" style=\"width:100%;max-width:400px;height:auto\"><title>Rör 1 är stängt nertill. Rör 2 har en spärr nertill. Bollarna A, B och C nerifrån och upp.</title><text x=\"90\" y=\"18\" text-anchor=\"middle\" font-size=\"14\" fill=\"#111827\">Rör 1</text><line x1=\"60\" y1=\"30\" x2=\"60\" y2=\"200\" stroke=\"#334155\" stroke-width=\"3\"/><line x1=\"120\" y1=\"30\" x2=\"120\" y2=\"200\" stroke=\"#334155\" stroke-width=\"3\"/><line x1=\"59\" y1=\"200\" x2=\"121\" y2=\"200\" stroke=\"#334155\" stroke-width=\"3\"/><circle cx=\"90\" cy=\"174\" r=\"24\" fill=\"#fde68a\" stroke=\"#a16207\" stroke-width=\"2\"/><text x=\"90\" y=\"181\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"bold\" fill=\"#111827\">A</text><circle cx=\"90\" cy=\"122\" r=\"24\" fill=\"#fde68a\" stroke=\"#a16207\" stroke-width=\"2\"/><text x=\"90\" y=\"129\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"bold\" fill=\"#111827\">B</text><circle cx=\"90\" cy=\"70\" r=\"24\" fill=\"#fde68a\" stroke=\"#a16207\" stroke-width=\"2\"/><text x=\"90\" y=\"77\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"bold\" fill=\"#111827\">C</text><text x=\"280\" y=\"18\" text-anchor=\"middle\" font-size=\"14\" fill=\"#111827\">Rör 2</text><line x1=\"250\" y1=\"30\" x2=\"250\" y2=\"200\" stroke=\"#334155\" stroke-width=\"3\"/><line x1=\"310\" y1=\"30\" x2=\"310\" y2=\"200\" stroke=\"#334155\" stroke-width=\"3\"/><circle cx=\"280\" cy=\"174\" r=\"24\" fill=\"#fde68a\" stroke=\"#a16207\" stroke-width=\"2\"/><text x=\"280\" y=\"181\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"bold\" fill=\"#111827\">A</text><circle cx=\"280\" cy=\"122\" r=\"24\" fill=\"#fde68a\" stroke=\"#a16207\" stroke-width=\"2\"/><text x=\"280\" y=\"129\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"bold\" fill=\"#111827\">B</text><circle cx=\"280\" cy=\"70\" r=\"24\" fill=\"#fde68a\" stroke=\"#a16207\" stroke-width=\"2\"/><text x=\"280\" y=\"77\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"bold\" fill=\"#111827\">C</text><text x=\"134\" y=\"60\" font-size=\"13\" fill=\"#111827\">in och ut</text><text x=\"324\" y=\"60\" font-size=\"13\" fill=\"#111827\">in</text><line x1=\"246\" y1=\"201\" x2=\"314\" y2=\"201\" stroke=\"#dc2626\" stroke-width=\"4\"/><text x=\"218\" y=\"206\" text-anchor=\"end\" font-size=\"13\" fill=\"#dc2626\">spärr</text><text x=\"324\" y=\"214\" font-size=\"13\" fill=\"#111827\">ut</text><line x1=\"314\" y1=\"200\" x2=\"314\" y2=\"224\" stroke=\"#111827\" stroke-width=\"2\"/><polygon points=\"314,232 308,222 320,222\" fill=\"#111827\"/></svg><p>Bollarna A, B och C har lagts i två rör i den ordningen. Rör 1 är stängt nertill, så bollarna tas ut uppifrån. Rör 2 är öppet nertill, men en spärr håller bollarna kvar tills den öppnas, och då kommer en boll ut.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Vilken boll kommer ut först ur rör 1?</p>",
+        "ledtrad": "<p>Bollarna i rör 1 tas ut från samma ände som de läggs in.</p>",
+        "alternativ": [
+          {
+            "txt": "Bollen C",
+            "ratt": true,
+            "kommentar": "C lades i sist och ligger överst, där bollarna tas ut."
+          },
+          {
+            "txt": "Bollen A",
+            "ratt": false,
+            "kommentar": "A ligger i botten av rör 1 och kommer ut sist."
+          },
+          {
+            "txt": "Bollen B",
+            "ratt": false,
+            "kommentar": "B ligger under C, så C måste ut först."
+          },
+          {
+            "txt": "Alla kommer ut samtidigt",
+            "ratt": false,
+            "kommentar": "Röret är så smalt att bollarna kommer ut en i taget."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Bollen C",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Uppifrån</p><p>I rör 1 tas bollarna ut åt samma håll som de läggs in. Den översta, C, kommer först.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bollen C.</p><ul><li><strong>Bollen C:</strong> C lades i sist och ligger överst, där bollarna tas ut.</li><li><strong>Bollen A:</strong> A ligger i botten av rör 1 och kommer ut sist.</li><li><strong>Bollen B:</strong> B ligger under C, så C måste ut först.</li><li><strong>Alla kommer ut samtidigt:</strong> Röret är så smalt att bollarna kommer ut en i taget.</li></ul></div>"
+      },
+      {
+        "fraga": "<p>Vilken boll kommer ut först ur rör 2?</p>",
+        "ledtrad": "<p>I rör 2 läggs bollarna in i ena änden och kommer ut i den andra.</p>",
+        "alternativ": [
+          {
+            "txt": "Bollen A",
+            "ratt": true,
+            "kommentar": "A lades i först och ligger längst ned, där rör 2 släpper ut bollarna."
+          },
+          {
+            "txt": "Bollen C",
+            "ratt": false,
+            "kommentar": "C ligger överst, men rör 2 släpper ut bollarna nertill."
+          },
+          {
+            "txt": "Bollen B",
+            "ratt": false,
+            "kommentar": "B ligger mellan A och C, så A kommer ut före B."
+          },
+          {
+            "txt": "Ingen boll kommer ut",
+            "ratt": false,
+            "kommentar": "Rör 2 är öppet nertill, så en boll kommer ut när spärren öppnas."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Bollen A",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nertill</p><p>I rör 2 läggs bollarna in uppe och kommer ut nere. A ligger längst ned och kommer först.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bollen A.</p><ul><li><strong>Bollen A:</strong> A lades i först och ligger längst ned, där rör 2 släpper ut bollarna.</li><li><strong>Bollen C:</strong> C ligger överst, men rör 2 släpper ut bollarna nertill.</li><li><strong>Bollen B:</strong> B ligger mellan A och C, så A kommer ut före B.</li><li><strong>Ingen boll kommer ut:</strong> Rör 2 är öppet nertill, så en boll kommer ut när spärren öppnas.</li></ul></div>"
+      },
+      {
+        "fraga": "<p>Vilket rör fungerar som en stack?</p>",
+        "ledtrad": "<p>I vilket rör kommer den senast inlagda bollen ut först?</p>",
+        "alternativ": [
+          {
+            "txt": "Rör 1",
+            "ratt": true,
+            "kommentar": "Den boll som läggs in sist tas ut först, precis som i en stack."
+          },
+          {
+            "txt": "Rör 2",
+            "ratt": false,
+            "kommentar": "I rör 2 kommer den boll ut först som lades in först. Det är en FIFO-kö."
+          },
+          {
+            "txt": "Båda rören",
+            "ratt": false,
+            "kommentar": "Bara rör 1 ger ut den senast inlagda bollen först."
+          },
+          {
+            "txt": "Inget av rören",
+            "ratt": false,
+            "kommentar": "Rör 1 ger ut den senast inlagda bollen först, och det är en stack."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Rör 1",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "c",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rör 1</p><p>Sist in, först ut: en stack.</p></li><li><p class=\"facit-rubrik\">Rör 2</p><p>Först in, först ut: en FIFO-kö.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Rör 1.</p><ul><li><strong>Rör 1:</strong> Den boll som läggs in sist tas ut först, precis som i en stack.</li><li><strong>Rör 2:</strong> I rör 2 kommer den boll ut först som lades in först. Det är en FIFO-kö.</li><li><strong>Båda rören:</strong> Bara rör 1 ger ut den senast inlagda bollen först.</li><li><strong>Inget av rören:</strong> Rör 1 ger ut den senast inlagda bollen först, och det är en stack.</li></ul></div>"
+      }
+    ],
+    "svarFormat": [
+      null,
+      null,
+      null
+    ],
+    "svarEnhet": [
+      null,
+      null,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "1.122",
+    "kap": 2,
+    "omr": "ko_stack",
+    "niva": "E",
+    "poang": "3/0/0",
+    "familj": "Kö och stack steg för steg",
+    "formaga": [
+      "procedur"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      4,
+      4,
+      5
+    ],
+    "tolerans": [
+      0,
+      0,
+      0
+    ],
+    "t": "<p>Du ringer till kundtjänst och får höra att du är nummer 6 i kön. Samtalen besvaras i den ordning de kom in.</p><p>a) Två samtal besvaras. Vilket nummer i kön är du nu?</p><p>b) Sedan ringer tre personer till. Vilket nummer i kön är du då?</p><p>c) Hur många samtal besvaras sammanlagt innan ditt samtal besvaras, räknat från när du ringde?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två före dig försvinner</p><p>De två samtal som besvaras stod först i kön, före dig. 6 − 2 = 4.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nya samtal hamnar sist</p><p>I en FIFO-kö läggs nya samtal in sist, bakom dig.</p></li><li><p class=\"facit-rubrik\">Din plats</p><p>Ingen hamnar före dig, så du är fortfarande nummer 4.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Före dig</p><p>Som nummer 6 hade du 5 samtal före dig.</p></li><li><p class=\"facit-rubrik\">Nya samtal</p><p>De som ringer senare hamnar bakom dig och påverkar inte. Svaret är 5.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5.</p></div></div></div></div>",
+    "ledtrad": "<p>I en FIFO-kö hamnar nya samtal sist, så din plats påverkas bara av samtalen före dig.</p>",
+    "spelIntro": "<p>Du ringer till kundtjänst och får höra att du är nummer 6 i kön. Samtalen besvaras i den ordning de kom in.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Två samtal besvaras. Vilket nummer i kön är du nu?</p>",
+        "ledtrad": "<p>Samtalen som besvaras tas från början av kön, där du inte står.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "numeriskt",
+        "rättSvar": 4,
+        "tolerans": 0,
+        "svarFormat": "numeriskt",
+        "svarEnhet": null,
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två före dig försvinner</p><p>De två samtal som besvaras stod först i kön, före dig. 6 − 2 = 4.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4.</p></div>"
+      },
+      {
+        "fraga": "<p>Sedan ringer tre personer till. Vilket nummer i kön är du då?</p>",
+        "ledtrad": "<p>Var i kön hamnar de som ringer efter dig?</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "numeriskt",
+        "rättSvar": 4,
+        "tolerans": 0,
+        "svarFormat": "numeriskt",
+        "svarEnhet": null,
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nya samtal hamnar sist</p><p>I en FIFO-kö läggs nya samtal in sist, bakom dig.</p></li><li><p class=\"facit-rubrik\">Din plats</p><p>Ingen hamnar före dig, så du är fortfarande nummer 4.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4.</p></div>"
+      },
+      {
+        "fraga": "<p>Hur många samtal besvaras sammanlagt innan ditt samtal besvaras, räknat från när du ringde?</p>",
+        "ledtrad": "<p>Hur många stod före dig när du ringde, och kan någon hamna före dig senare?</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "numeriskt",
+        "rättSvar": 5,
+        "tolerans": 0,
+        "svarFormat": "numeriskt",
+        "svarEnhet": null,
+        "etikett": "c",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Före dig</p><p>Som nummer 6 hade du 5 samtal före dig.</p></li><li><p class=\"facit-rubrik\">Nya samtal</p><p>De som ringer senare hamnar bakom dig och påverkar inte. Svaret är 5.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5.</p></div>"
+      }
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt",
+      "numeriskt"
+    ],
+    "svarEnhet": [
+      null,
+      null,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "1.123",
+    "kap": 2,
+    "omr": "ko_stack",
+    "niva": "E",
+    "poang": "3/0/0",
+    "familj": "Kö och stack steg för steg",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "TOBOR",
+      "KAJAK",
+      "ROBOT"
+    ],
+    "tolerans": [
+      null,
+      null,
+      null
+    ],
+    "t": "<p>Ett program lägger in bokstäverna i ett ord i en stack, en i taget från vänster. Sedan tar det ut alla bokstäverna och skriver dem i den ordning de tas ut.</p><p>a) Vad skriver programmet för ordet ROBOT?</p><p>b) Vilket av orden KAJAK, ROBOT och STACK blir samma ord efter programmet?</p><p>c) Programmet använder i stället en FIFO-kö. Vad skriver det för ordet ROBOT?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stacken</p><p>R ligger längst ned och T överst.</p></li><li><p class=\"facit-rubrik\">Uttagen</p><p>T tas ut först, sedan O, B, O och R. Programmet skriver TOBOR.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> TOBOR.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Programmet vänder ordet</p><p>Stacken ger ut bokstäverna i omvänd ordning.</p></li><li><p class=\"facit-rubrik\">Samma baklänges</p><p>KAJAK läses likadant baklänges. ROBOT blir TOBOR och STACK blir KCATS.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> KAJAK.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Först in, först ut</p><p>R läggs in först och tas ut först. Ordningen ändras inte.</p></li><li><p class=\"facit-rubrik\">Svaret</p><p>Programmet skriver ROBOT.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> ROBOT.</p></div></div></div></div>",
+    "ledtrad": "<p>En stack vänder ordningen, men en FIFO-kö behåller den.</p>",
+    "spelIntro": "<p>Ett program lägger in bokstäverna i ett ord i en stack, en i taget från vänster. Sedan tar det ut alla bokstäverna och skriver dem i den ordning de tas ut.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Vad skriver programmet för ordet ROBOT?</p>",
+        "ledtrad": "<p>Den bokstav som läggs in sist tas ut först. Vilken bokstav i ROBOT läggs in sist?</p>",
+        "alternativ": [
+          {
+            "txt": "TOBOR",
+            "ratt": true,
+            "kommentar": "T lades in sist och tas ut först, och R lades in först och tas ut sist."
+          },
+          {
+            "txt": "ROBOT",
+            "ratt": false,
+            "kommentar": "Så blir det med en FIFO-kö. En stack vänder ordningen."
+          },
+          {
+            "txt": "RTOBO",
+            "ratt": false,
+            "kommentar": "T tas ut först, eftersom den lades in sist. R kommer sist."
+          },
+          {
+            "txt": "TOBRO",
+            "ratt": false,
+            "kommentar": "Efter T kommer O, B, O och R, alltså hela ordet baklänges."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "TOBOR",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stacken</p><p>R ligger längst ned och T överst.</p></li><li><p class=\"facit-rubrik\">Uttagen</p><p>T tas ut först, sedan O, B, O och R. Programmet skriver TOBOR.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> TOBOR.</p><ul><li><strong>TOBOR:</strong> T lades in sist och tas ut först, och R lades in först och tas ut sist.</li><li><strong>ROBOT:</strong> Så blir det med en FIFO-kö. En stack vänder ordningen.</li><li><strong>RTOBO:</strong> T tas ut först, eftersom den lades in sist. R kommer sist.</li><li><strong>TOBRO:</strong> Efter T kommer O, B, O och R, alltså hela ordet baklänges.</li></ul></div>"
+      },
+      {
+        "fraga": "<p>Vilket av orden blir samma ord efter programmet?</p>",
+        "ledtrad": "<p>Programmet skriver ordet baklänges. Vilket ord stavas likadant åt båda hållen?</p>",
+        "alternativ": [
+          {
+            "txt": "KAJAK",
+            "ratt": true,
+            "kommentar": "KAJAK stavas likadant baklänges, så programmet skriver KAJAK."
+          },
+          {
+            "txt": "ROBOT",
+            "ratt": false,
+            "kommentar": "ROBOT blir TOBOR."
+          },
+          {
+            "txt": "STACK",
+            "ratt": false,
+            "kommentar": "STACK blir KCATS."
+          },
+          {
+            "txt": "Inget av dem",
+            "ratt": false,
+            "kommentar": "KAJAK stavas likadant baklänges och blir därför samma ord."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "KAJAK",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Programmet vänder ordet</p><p>Stacken ger ut bokstäverna i omvänd ordning.</p></li><li><p class=\"facit-rubrik\">Samma baklänges</p><p>KAJAK läses likadant baklänges. ROBOT blir TOBOR och STACK blir KCATS.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> KAJAK.</p><ul><li><strong>KAJAK:</strong> KAJAK stavas likadant baklänges, så programmet skriver KAJAK.</li><li><strong>ROBOT:</strong> ROBOT blir TOBOR.</li><li><strong>STACK:</strong> STACK blir KCATS.</li><li><strong>Inget av dem:</strong> KAJAK stavas likadant baklänges och blir därför samma ord.</li></ul></div>"
+      },
+      {
+        "fraga": "<p>Programmet använder i stället en FIFO-kö. Vad skriver det för ordet ROBOT?</p>",
+        "ledtrad": "<p>I en FIFO-kö tas bokstäverna ut i samma ordning som de läggs in.</p>",
+        "alternativ": [
+          {
+            "txt": "ROBOT",
+            "ratt": true,
+            "kommentar": "R läggs in först och tas ut först, så ordningen ändras inte."
+          },
+          {
+            "txt": "TOBOR",
+            "ratt": false,
+            "kommentar": "Så blir det med en stack. En FIFO-kö behåller ordningen."
+          },
+          {
+            "txt": "OBOTR",
+            "ratt": false,
+            "kommentar": "R läggs in först och tas därför ut först."
+          },
+          {
+            "txt": "TROBO",
+            "ratt": false,
+            "kommentar": "En FIFO-kö flyttar inte den sista bokstaven först."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "ROBOT",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "c",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Först in, först ut</p><p>R läggs in först och tas ut först. Ordningen ändras inte.</p></li><li><p class=\"facit-rubrik\">Svaret</p><p>Programmet skriver ROBOT.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> ROBOT.</p><ul><li><strong>ROBOT:</strong> R läggs in först och tas ut först, så ordningen ändras inte.</li><li><strong>TOBOR:</strong> Så blir det med en stack. En FIFO-kö behåller ordningen.</li><li><strong>OBOTR:</strong> R läggs in först och tas därför ut först.</li><li><strong>TROBO:</strong> En FIFO-kö flyttar inte den sista bokstaven först.</li></ul></div>"
+      }
+    ],
+    "svarFormat": [
+      null,
+      null,
+      null
+    ],
+    "svarEnhet": [
+      null,
+      null,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "1.124",
+    "kap": 2,
+    "omr": "ko_stack",
+    "niva": "A",
+    "poang": "1/1/1",
+    "familj": "Kö, stack och sökning i teorin",
+    "formaga": [
+      "procedur",
+      "resonemang"
+    ],
+    "traningsniva": 4,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "Den runda parentesen (",
+      "Vid det tredje tecknet, )",
+      "Den parentes som öppnades senast måste stängas först"
+    ],
+    "tolerans": [
+      null,
+      null,
+      null
+    ],
+    "t": "<p>Ett program kontrollerar att parenteserna i en formel står rätt. Det läser tecknen från vänster. En vänsterparentes ( eller [ läggs i en stack. Vid en högerparentes tas den översta parentesen ut, och den måste vara av samma sort. Annars har programmet hittat ett fel.</p><p>a) Programmet läser ( [ ( ) ] ). Vilken parentes ligger överst i stacken efter de tre första tecknen?</p><p>b) Programmet läser ( [ ) ]. Vid vilket tecken hittar det felet?</p><p>c) Varför använder programmet en stack och inte en FIFO-kö? Motivera.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tre vänsterparenteser</p><p>(, [ och ( läggs in i den ordningen.</p></li><li><p class=\"facit-rubrik\">Överst</p><p>Den senast inlagda, (, ligger överst.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den runda parentesen (.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två vänsterparenteser</p><p>( och [ läggs i stacken. [ ligger överst.</p></li><li><p class=\"facit-rubrik\">Det tredje tecknet</p><p>) tar ut [, som inte är samma sort. Felet hittas vid det tredje tecknet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vid det tredje tecknet, ).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hur parenteser stängs</p><p>I ( [ ] ) stängs [ först, fast den öppnades sist.</p></li><li><p class=\"facit-rubrik\">Stacken passar</p><p>En stack ger alltid ut den senast inlagda parentesen. En FIFO-kö skulle ge ut (, och då skulle programmet säga att den korrekta formeln är fel.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den parentes som öppnades senast måste stängas först.</p></div></div></div></div>",
+    "ledtrad": "<p>Den senast öppnade parentesen ska stängas först. Det är samma ordning som i en stack.</p>",
+    "spelIntro": "<p>Ett program kontrollerar att parenteserna i en formel står rätt. Det läser tecknen från vänster. En vänsterparentes ( eller [ läggs i en stack. Vid en högerparentes tas den översta parentesen ut, och den måste vara av samma sort. Annars har programmet hittat ett fel.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Programmet läser ( [ ( ) ] ). Vilken parentes ligger överst i stacken efter de tre första tecknen?</p>",
+        "ledtrad": "<p>Alla tre tecknen är vänsterparenteser. Vilken lades in sist?</p>",
+        "alternativ": [
+          {
+            "txt": "Den runda parentesen (",
+            "ratt": true,
+            "kommentar": "Stacken innehåller ( [ ( nerifrån och upp, så den tredje, (, ligger överst."
+          },
+          {
+            "txt": "Hakparentesen [",
+            "ratt": false,
+            "kommentar": "[ ligger i mitten. Den tredje parentesen, (, lades ovanpå."
+          },
+          {
+            "txt": "Stacken är tom",
+            "ratt": false,
+            "kommentar": "Alla tre tecknen är vänsterparenteser, så alla ligger kvar i stacken."
+          },
+          {
+            "txt": "Högerparentesen )",
+            "ratt": false,
+            "kommentar": "Högerparenteser läggs aldrig i stacken."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Den runda parentesen (",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tre vänsterparenteser</p><p>(, [ och ( läggs in i den ordningen.</p></li><li><p class=\"facit-rubrik\">Överst</p><p>Den senast inlagda, (, ligger överst.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den runda parentesen (.</p><ul><li><strong>Den runda parentesen (:</strong> Stacken innehåller ( [ ( nerifrån och upp, så den tredje, (, ligger överst.</li><li><strong>Hakparentesen [:</strong> [ ligger i mitten. Den tredje parentesen, (, lades ovanpå.</li><li><strong>Stacken är tom:</strong> Alla tre tecknen är vänsterparenteser, så alla ligger kvar i stacken.</li><li><strong>Högerparentesen ):</strong> Högerparenteser läggs aldrig i stacken.</li></ul></div>"
+      },
+      {
+        "fraga": "<p>Programmet läser ( [ ) ]. Vid vilket tecken hittar det felet?</p>",
+        "ledtrad": "<p>Vilken parentes ligger överst när programmet kommer till den första högerparentesen?</p>",
+        "alternativ": [
+          {
+            "txt": "Vid det tredje tecknet, )",
+            "ratt": true,
+            "kommentar": "Överst ligger [, men ) behöver en (. Sorterna stämmer inte."
+          },
+          {
+            "txt": "Vid det fjärde tecknet, ]",
+            "ratt": false,
+            "kommentar": "Felet upptäcks redan vid ), eftersom [ ligger överst."
+          },
+          {
+            "txt": "Vid det andra tecknet, [",
+            "ratt": false,
+            "kommentar": "En vänsterparentes läggs bara i stacken och ger aldrig fel."
+          },
+          {
+            "txt": "Formeln står rätt",
+            "ratt": false,
+            "kommentar": "Parenteserna stängs i fel ordning: [ öppnades sist och måste stängas före (."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 3,
+        "arbetsinsats": 1,
+        "niva": "C",
+        "poang": "0/1/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Vid det tredje tecknet, )",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två vänsterparenteser</p><p>( och [ läggs i stacken. [ ligger överst.</p></li><li><p class=\"facit-rubrik\">Det tredje tecknet</p><p>) tar ut [, som inte är samma sort. Felet hittas vid det tredje tecknet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vid det tredje tecknet, ).</p><ul><li><strong>Vid det tredje tecknet, ):</strong> Överst ligger [, men ) behöver en (. Sorterna stämmer inte.</li><li><strong>Vid det fjärde tecknet, ]:</strong> Felet upptäcks redan vid ), eftersom [ ligger överst.</li><li><strong>Vid det andra tecknet, [:</strong> En vänsterparentes läggs bara i stacken och ger aldrig fel.</li><li><strong>Formeln står rätt:</strong> Parenteserna stängs i fel ordning: [ öppnades sist och måste stängas före (.</li></ul></div>"
+      },
+      {
+        "fraga": "<p>Varför använder programmet en stack och inte en FIFO-kö?</p>",
+        "ledtrad": "<p>Tänk på formeln ( [ ] ). Vilken parentes måste stängas först, den som öppnades först eller sist?</p>",
+        "alternativ": [
+          {
+            "txt": "Den parentes som öppnades senast måste stängas först",
+            "ratt": true,
+            "kommentar": "En stack ger ut den senast inlagda parentesen, och det är just den som nästa högerparentes ska stänga."
+          },
+          {
+            "txt": "En stack rymmer fler tecken än en FIFO-kö",
+            "ratt": false,
+            "kommentar": "Båda kan rymma lika många tecken. Skillnaden är i vilken ordning de tas ut."
+          },
+          {
+            "txt": "En FIFO-kö kan inte innehålla parenteser",
+            "ratt": false,
+            "kommentar": "En FIFO-kö kan innehålla vilka tecken som helst."
+          },
+          {
+            "txt": "Den parentes som öppnades först måste stängas först",
+            "ratt": false,
+            "kommentar": "I ( [ ] ) stängs [ före (, fast ( öppnades först. Det är den senast öppnade som stängs först."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 4,
+        "arbetsinsats": 1,
+        "niva": "A",
+        "poang": "0/0/1",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Den parentes som öppnades senast måste stängas först",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "c",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hur parenteser stängs</p><p>I ( [ ] ) stängs [ först, fast den öppnades sist.</p></li><li><p class=\"facit-rubrik\">Stacken passar</p><p>En stack ger alltid ut den senast inlagda parentesen. En FIFO-kö skulle ge ut (, och då skulle programmet säga att den korrekta formeln är fel.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den parentes som öppnades senast måste stängas först.</p><ul><li><strong>Den parentes som öppnades senast måste stängas först:</strong> En stack ger ut den senast inlagda parentesen, och det är just den som nästa högerparentes ska stänga.</li><li><strong>En stack rymmer fler tecken än en FIFO-kö:</strong> Båda kan rymma lika många tecken. Skillnaden är i vilken ordning de tas ut.</li><li><strong>En FIFO-kö kan inte innehålla parenteser:</strong> En FIFO-kö kan innehålla vilka tecken som helst.</li><li><strong>Den parentes som öppnades först måste stängas först:</strong> I ( [ ] ) stängs [ före (, fast ( öppnades först. Det är den senast öppnade som stängs först.</li></ul></div>"
+      }
+    ],
+    "svarFormat": [
+      null,
+      null,
+      null
+    ],
+    "svarEnhet": [
+      null,
+      null,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "1.125",
+    "kap": 2,
+    "omr": "ko_stack",
+    "niva": "C",
+    "poang": "2/1/0",
+    "familj": "Kö och stack steg för steg",
+    "formaga": [
+      "procedur"
+    ],
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "A, B, C",
+      "Sidan B",
+      "Ingenting, den är tom"
+    ],
+    "tolerans": [
+      null,
+      null,
+      null
+    ],
+    "t": "<p>En webbläsare sparar sidorna i två stackar. När du går till en ny sida läggs sidan du lämnar i bakåtstacken, och framåtstacken töms. När du trycker på bakåtknappen läggs sidan du lämnar i framåtstacken, och den översta sidan i bakåtstacken tas ut och visas. Du besöker sidorna A, B, C och D i den ordningen.</p><p>a) Vilka sidor ligger i bakåtstacken när D visas? Skriv dem nerifrån och upp.</p><p>b) Du trycker på bakåtknappen två gånger. Vilken sida visas då?</p><p>c) Sedan klickar du på en länk till sidan E. Vad finns då i framåtstacken?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje ny sida</p><p>När du går till B läggs A i bakåtstacken, sedan B och sedan C.</p></li><li><p class=\"facit-rubrik\">Bakåtstacken</p><p>A, B och C nerifrån och upp. D visas och ligger inte i någon stack.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A, B, C.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första trycket</p><p>D läggs i framåtstacken, och C tas ut ur bakåtstacken och visas.</p></li><li><p class=\"facit-rubrik\">Andra trycket</p><p>C läggs i framåtstacken, och B tas ut och visas.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sidan B.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Före klicket</p><p>Framåtstacken innehöll D och C, och bakåtstacken innehöll A.</p></li><li><p class=\"facit-rubrik\">En ny sida</p><p>B läggs i bakåtstacken, och framåtstacken töms. Den är tom.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ingenting, den är tom.</p></div></div></div></div>",
+    "ledtrad": "<p>Bakåt- och framåtknappen fungerar med två stackar, en för varje håll.</p>",
+    "spelIntro": "<p>En webbläsare sparar sidorna i två stackar. När du går till en ny sida läggs sidan du lämnar i bakåtstacken, och framåtstacken töms. När du trycker på bakåtknappen läggs sidan du lämnar i framåtstacken, och den översta sidan i bakåtstacken tas ut och visas. Du besöker sidorna A, B, C och D i den ordningen.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Vilka sidor ligger i bakåtstacken när D visas? Skriv dem nerifrån och upp.</p>",
+        "ledtrad": "<p>Vilka sidor har du lämnat när du kommer till D?</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "kort_text",
+        "rättSvar": "A, B, C",
+        "tolerans": null,
+        "svarFormat": "namnordning",
+        "svarEnhet": null,
+        "kgInstruktion": "Skriv bokstäverna nerifrån och upp, åtskilda med kommatecken.",
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje ny sida</p><p>När du går till B läggs A i bakåtstacken, sedan B och sedan C.</p></li><li><p class=\"facit-rubrik\">Bakåtstacken</p><p>A, B och C nerifrån och upp. D visas och ligger inte i någon stack.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A, B, C.</p></div>"
+      },
+      {
+        "fraga": "<p>Du trycker på bakåtknappen två gånger. Vilken sida visas då?</p>",
+        "ledtrad": "<p>Varje tryck tar ut den översta sidan i bakåtstacken.</p>",
+        "alternativ": [
+          {
+            "txt": "Sidan B",
+            "ratt": true,
+            "kommentar": "Första trycket visar C och det andra B."
+          },
+          {
+            "txt": "Sidan C",
+            "ratt": false,
+            "kommentar": "C visas efter det första trycket. Det andra trycket går till B."
+          },
+          {
+            "txt": "Sidan A",
+            "ratt": false,
+            "kommentar": "A ligger längst ned i bakåtstacken och visas först efter tre tryck."
+          },
+          {
+            "txt": "Sidan D",
+            "ratt": false,
+            "kommentar": "D lämnas vid det första trycket och läggs i framåtstacken."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Sidan B",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första trycket</p><p>D läggs i framåtstacken, och C tas ut ur bakåtstacken och visas.</p></li><li><p class=\"facit-rubrik\">Andra trycket</p><p>C läggs i framåtstacken, och B tas ut och visas.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sidan B.</p><ul><li><strong>Sidan B:</strong> Första trycket visar C och det andra B.</li><li><strong>Sidan C:</strong> C visas efter det första trycket. Det andra trycket går till B.</li><li><strong>Sidan A:</strong> A ligger längst ned i bakåtstacken och visas först efter tre tryck.</li><li><strong>Sidan D:</strong> D lämnas vid det första trycket och läggs i framåtstacken.</li></ul></div>"
+      },
+      {
+        "fraga": "<p>Sedan klickar du på en länk till sidan E. Vad finns då i framåtstacken?</p>",
+        "ledtrad": "<p>Läs regeln för vad som händer när du går till en ny sida.</p>",
+        "alternativ": [
+          {
+            "txt": "Ingenting, den är tom",
+            "ratt": true,
+            "kommentar": "När du går till en ny sida töms framåtstacken."
+          },
+          {
+            "txt": "Sidorna D och C",
+            "ratt": false,
+            "kommentar": "D och C låg där före klicket, men en ny sida tömmer framåtstacken."
+          },
+          {
+            "txt": "Sidan B",
+            "ratt": false,
+            "kommentar": "B läggs i bakåtstacken när du lämnar den, inte i framåtstacken."
+          },
+          {
+            "txt": "Sidan E",
+            "ratt": false,
+            "kommentar": "E är sidan som visas och ligger inte i någon stack."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 3,
+        "arbetsinsats": 1,
+        "niva": "C",
+        "poang": "0/1/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Ingenting, den är tom",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "c",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Före klicket</p><p>Framåtstacken innehöll D och C, och bakåtstacken innehöll A.</p></li><li><p class=\"facit-rubrik\">En ny sida</p><p>B läggs i bakåtstacken, och framåtstacken töms. Den är tom.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ingenting, den är tom.</p><ul><li><strong>Ingenting, den är tom:</strong> När du går till en ny sida töms framåtstacken.</li><li><strong>Sidorna D och C:</strong> D och C låg där före klicket, men en ny sida tömmer framåtstacken.</li><li><strong>Sidan B:</strong> B läggs i bakåtstacken när du lämnar den, inte i framåtstacken.</li><li><strong>Sidan E:</strong> E är sidan som visas och ligger inte i någon stack.</li></ul></div>"
+      }
+    ],
+    "svarFormat": [
+      "namnordning",
+      null,
+      null
+    ],
+    "svarEnhet": [
+      null,
+      null,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "1.126",
+    "kap": 2,
+    "omr": "ko_stack",
+    "niva": "E",
+    "poang": "3/0/0",
+    "familj": "Kö, stack och sökning i teorin",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "C, B, A",
+      2,
+      "En FIFO-kö"
+    ],
+    "tolerans": [
+      null,
+      0,
+      null
+    ],
+    "t": "<p>En budbil har bara en dörr, längst bak. Paketen står i en rad från förarhytten till dörren, och ett paket kan bara tas ut om inget annat paket står i vägen. Bilen lämnar ett paket i A, sedan ett i B och sist ett i C.</p><p>a) I vilken ordning ska paketen lastas, så att inget paket behöver flyttas?</p><p>b) Föraren lastar i ordningen A, B, C. Hur många paket måste flyttas undan vid det första stoppet?</p><p>c) En annan bil har dörrar både fram och bak. Paketen lastas bak och tas ut fram. Vilken datastruktur liknar den bilen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Närmast dörren</p><p>A:s paket tas ut först och måste stå närmast dörren. Det lastas sist.</p></li><li><p class=\"facit-rubrik\">Lastordningen</p><p>C:s paket lastas först, sedan B:s och sist A:s.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> C, B, A.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Innerst</p><p>A:s paket lastades först och står längst in.</p></li><li><p class=\"facit-rubrik\">Ivägen</p><p>B:s och C:s paket står mellan A:s paket och dörren. 2 paket måste flyttas.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två dörrar</p><p>Paketen läggs in i ena änden och tas ut i den andra.</p></li><li><p class=\"facit-rubrik\">Först in, först ut</p><p>Det är en FIFO-kö. Då ska paketen lastas i ordningen A, B, C.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En FIFO-kö.</p></div></div></div></div>",
+    "ledtrad": "<p>En bil med en dörr fungerar som en stack: det som lastas sist tas ut först.</p>",
+    "spelIntro": "<p>En budbil har bara en dörr, längst bak. Paketen står i en rad från förarhytten till dörren, och ett paket kan bara tas ut om inget annat paket står i vägen. Bilen lämnar ett paket i A, sedan ett i B och sist ett i C.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>I vilken ordning ska paketen lastas, så att inget paket behöver flyttas?</p>",
+        "ledtrad": "<p>Det paket som ska ut först måste lastas sist.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "kort_text",
+        "rättSvar": "C, B, A",
+        "tolerans": null,
+        "svarFormat": "namnordning",
+        "svarEnhet": null,
+        "kgInstruktion": "Skriv bokstäverna i den ordning paketen lastas, åtskilda med kommatecken.",
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Närmast dörren</p><p>A:s paket tas ut först och måste stå närmast dörren. Det lastas sist.</p></li><li><p class=\"facit-rubrik\">Lastordningen</p><p>C:s paket lastas först, sedan B:s och sist A:s.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> C, B, A.</p></div>"
+      },
+      {
+        "fraga": "<p>Föraren lastar i ordningen A, B, C. Hur många paket måste flyttas undan vid det första stoppet?</p>",
+        "ledtrad": "<p>Var står A:s paket om det lastades först?</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "numeriskt",
+        "rättSvar": 2,
+        "tolerans": 0,
+        "svarFormat": "numeriskt",
+        "svarEnhet": null,
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Innerst</p><p>A:s paket lastades först och står längst in.</p></li><li><p class=\"facit-rubrik\">Ivägen</p><p>B:s och C:s paket står mellan A:s paket och dörren. 2 paket måste flyttas.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div>"
+      },
+      {
+        "fraga": "<p>En annan bil har dörrar både fram och bak. Paketen lastas bak och tas ut fram. Vilken datastruktur liknar den bilen?</p>",
+        "ledtrad": "<p>Tas det först lastade eller det sist lastade paketet ut först?</p>",
+        "alternativ": [
+          {
+            "txt": "En FIFO-kö",
+            "ratt": true,
+            "kommentar": "Paketet som lastas först kommer ut först, i andra änden."
+          },
+          {
+            "txt": "En stack",
+            "ratt": false,
+            "kommentar": "I en stack tas den senast inlagda ut först. Här tas den först inlagda ut först."
+          },
+          {
+            "txt": "En prioritetskö",
+            "ratt": false,
+            "kommentar": "Paketen tas ut i lastordning, inte efter något värde."
+          },
+          {
+            "txt": "Ingen datastruktur",
+            "ratt": false,
+            "kommentar": "Bilen fungerar precis som en FIFO-kö: först in, först ut."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "En FIFO-kö",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "c",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två dörrar</p><p>Paketen läggs in i ena änden och tas ut i den andra.</p></li><li><p class=\"facit-rubrik\">Först in, först ut</p><p>Det är en FIFO-kö. Då ska paketen lastas i ordningen A, B, C.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En FIFO-kö.</p><ul><li><strong>En FIFO-kö:</strong> Paketet som lastas först kommer ut först, i andra änden.</li><li><strong>En stack:</strong> I en stack tas den senast inlagda ut först. Här tas den först inlagda ut först.</li><li><strong>En prioritetskö:</strong> Paketen tas ut i lastordning, inte efter något värde.</li><li><strong>Ingen datastruktur:</strong> Bilen fungerar precis som en FIFO-kö: först in, först ut.</li></ul></div>"
+      }
+    ],
+    "svarFormat": [
+      "namnordning",
+      "numeriskt",
+      null
+    ],
+    "svarEnhet": [
+      null,
+      null,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "1.127",
+    "kap": 2,
+    "omr": "ko_stack",
+    "niva": "A",
+    "poang": "0/2/1",
+    "familj": "Kö och stack steg för steg",
+    "formaga": [
+      "procedur",
+      "resonemang"
+    ],
+    "traningsniva": 4,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "A, B, C",
+      "A, B, C, D",
+      "En FIFO-kö"
+    ],
+    "tolerans": [
+      null,
+      null,
+      null
+    ],
+    "t": "<p>Ett program har två stackar, IN och UT. Lägg in: noden läggs överst i IN. Ta ut: om UT är tom flyttas först alla noder från IN till UT, en i taget med den översta först. Sedan tas den översta noden i UT ut. Programmet gör stegen: lägg in A, B och C → ta ut en nod → lägg in D → ta ut tre noder.</p><p>a) Vilka noder ligger i UT direkt efter den första flytten? Skriv dem uppifrån och ned.</p><p>b) I vilken ordning tas de fyra noderna ut?</p><p>c) Vilken datastruktur beter sig programmet som, sett utifrån? Motivera.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Före flytten</p><p>IN har A, B och C nerifrån och upp. UT är tom.</p></li><li><p class=\"facit-rubrik\">Flytten</p><p>C flyttas först och hamnar längst ned i UT, sedan B och sist A överst. UT har A, B och C uppifrån och ned.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A, B, C.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första uttaget</p><p>A ligger överst i UT och tas ut.</p></li><li><p class=\"facit-rubrik\">D läggs i IN</p><p>UT har fortfarande B och C, så B och sedan C tas ut därifrån.</p></li><li><p class=\"facit-rubrik\">Sista uttaget</p><p>UT är tom. D flyttas från IN till UT och tas ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A, B, C, D.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ordningen</p><p>Noderna lades in A, B, C, D och togs ut A, B, C, D.</p></li><li><p class=\"facit-rubrik\">Varför</p><p>Varje stack vänder ordningen. Två vändningar ger tillbaka den ursprungliga ordningen, så programmet fungerar som en FIFO-kö.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En FIFO-kö.</p></div></div></div></div>",
+    "ledtrad": "<p>Två stackar efter varandra vänder ordningen två gånger.</p>",
+    "spelIntro": "<p>Ett program har två stackar, IN och UT. Lägg in: noden läggs överst i IN. Ta ut: om UT är tom flyttas först alla noder från IN till UT, en i taget med den översta först. Sedan tas den översta noden i UT ut. Programmet gör stegen: lägg in A, B och C → ta ut en nod → lägg in D → ta ut tre noder.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Vilka noder ligger i UT direkt efter den första flytten? Skriv dem uppifrån och ned.</p>",
+        "ledtrad": "<p>Den översta noden i IN flyttas först och hamnar längst ned i UT.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 3,
+        "arbetsinsats": 1,
+        "niva": "C",
+        "poang": "0/1/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "kort_text",
+        "rättSvar": "A, B, C",
+        "tolerans": null,
+        "svarFormat": "namnordning",
+        "svarEnhet": null,
+        "kgInstruktion": "Skriv bokstäverna uppifrån och ned, åtskilda med kommatecken.",
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Före flytten</p><p>IN har A, B och C nerifrån och upp. UT är tom.</p></li><li><p class=\"facit-rubrik\">Flytten</p><p>C flyttas först och hamnar längst ned i UT, sedan B och sist A överst. UT har A, B och C uppifrån och ned.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A, B, C.</p></div>"
+      },
+      {
+        "fraga": "<p>I vilken ordning tas de fyra noderna ut?</p>",
+        "ledtrad": "<p>Flytta bara när UT är tom. Var ligger D när B och C tas ut?</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 3,
+        "arbetsinsats": 1,
+        "niva": "C",
+        "poang": "0/1/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "kort_text",
+        "rättSvar": "A, B, C, D",
+        "tolerans": null,
+        "svarFormat": "namnordning",
+        "svarEnhet": null,
+        "kgInstruktion": "Skriv bokstäverna i ordning, åtskilda med kommatecken.",
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första uttaget</p><p>A ligger överst i UT och tas ut.</p></li><li><p class=\"facit-rubrik\">D läggs i IN</p><p>UT har fortfarande B och C, så B och sedan C tas ut därifrån.</p></li><li><p class=\"facit-rubrik\">Sista uttaget</p><p>UT är tom. D flyttas från IN till UT och tas ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A, B, C, D.</p></div>"
+      },
+      {
+        "fraga": "<p>Vilken datastruktur beter sig programmet som, sett utifrån?</p>",
+        "ledtrad": "<p>Jämför ordningen när noderna läggs in med ordningen när de tas ut. Vad gör varje stack med ordningen?</p>",
+        "alternativ": [
+          {
+            "txt": "En FIFO-kö",
+            "ratt": true,
+            "kommentar": "Noderna tas ut i samma ordning som de lades in: A, B, C, D."
+          },
+          {
+            "txt": "En stack",
+            "ratt": false,
+            "kommentar": "En stack skulle ge ut C först. Flytten vänder ordningen en gång till."
+          },
+          {
+            "txt": "En prioritetskö",
+            "ratt": false,
+            "kommentar": "Noderna har inga värden. De tas ut i den ordning de lades in."
+          },
+          {
+            "txt": "Ingen av dem",
+            "ratt": false,
+            "kommentar": "Noderna kommer ut i den ordning de lades in, precis som i en FIFO-kö."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 4,
+        "arbetsinsats": 1,
+        "niva": "A",
+        "poang": "0/0/1",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "En FIFO-kö",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "c",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ordningen</p><p>Noderna lades in A, B, C, D och togs ut A, B, C, D.</p></li><li><p class=\"facit-rubrik\">Varför</p><p>Varje stack vänder ordningen. Två vändningar ger tillbaka den ursprungliga ordningen, så programmet fungerar som en FIFO-kö.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En FIFO-kö.</p><ul><li><strong>En FIFO-kö:</strong> Noderna tas ut i samma ordning som de lades in: A, B, C, D.</li><li><strong>En stack:</strong> En stack skulle ge ut C först. Flytten vänder ordningen en gång till.</li><li><strong>En prioritetskö:</strong> Noderna har inga värden. De tas ut i den ordning de lades in.</li><li><strong>Ingen av dem:</strong> Noderna kommer ut i den ordning de lades in, precis som i en FIFO-kö.</li></ul></div>"
+      }
+    ],
+    "svarFormat": [
+      "namnordning",
+      "namnordning",
+      null
+    ],
+    "svarEnhet": [
+      null,
+      null,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "1.128",
+    "kap": 2,
+    "omr": "ko_stack",
+    "niva": "E",
+    "poang": "3/0/0",
+    "familj": "Kö, stack och sökning i teorin",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "Noden C",
+      "D, E, F, G",
+      "Noden G"
+    ],
+    "tolerans": [
+      null,
+      null,
+      null
+    ],
+    "t": "<p><strong>BFS</strong></p><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 392 130\" role=\"img\" aria-label=\"FIFO-kö med C, D och E, där C står först.\" style=\"width:100%;max-width:392px;height:auto\"><title>FIFO-kö med C, D och E, där C står först.</title><rect x=\"110\" y=\"40\" width=\"54\" height=\"50\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"137\" y=\"73\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">C</text><rect x=\"164\" y=\"40\" width=\"54\" height=\"50\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"191\" y=\"73\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">D</text><rect x=\"218\" y=\"40\" width=\"54\" height=\"50\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"245\" y=\"73\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">E</text><line x1=\"98\" y1=\"65\" x2=\"40\" y2=\"65\" stroke=\"#111827\" stroke-width=\"2.5\"/><polygon points=\"30,65 44,58 44,72\" fill=\"#111827\"/><text x=\"65\" y=\"116\" text-anchor=\"middle\" font-size=\"14\" fill=\"#111827\">tas ut</text><line x1=\"352\" y1=\"65\" x2=\"294\" y2=\"65\" stroke=\"#111827\" stroke-width=\"2.5\"/><polygon points=\"284,65 298,58 298,72\" fill=\"#111827\"/><text x=\"322\" y=\"116\" text-anchor=\"middle\" font-size=\"14\" fill=\"#111827\">läggs in</text><text x=\"110\" y=\"28\" font-size=\"14\" fill=\"#111827\">först i kön</text><text x=\"272\" y=\"28\" text-anchor=\"end\" font-size=\"14\" fill=\"#111827\">sist i kön</text></svg><p><strong>DFS</strong></p><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 192\" role=\"img\" aria-label=\"Stack med C, D och E nerifrån och upp.\" style=\"width:100%;max-width:330px;height:auto\"><title>Stack med C, D och E nerifrån och upp.</title><rect x=\"60\" y=\"34\" width=\"70\" height=\"46\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"95\" y=\"65\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">E</text><rect x=\"60\" y=\"80\" width=\"70\" height=\"46\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"95\" y=\"111\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">D</text><rect x=\"60\" y=\"126\" width=\"70\" height=\"46\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"95\" y=\"157\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">C</text><path d=\"M52,28 V176 H138 V28\" fill=\"none\" stroke=\"#111827\" stroke-width=\"2.5\"/><line x1=\"200\" y1=\"57\" x2=\"146\" y2=\"57\" stroke=\"#111827\" stroke-width=\"2\"/><polygon points=\"138,57 150,51 150,63\" fill=\"#111827\"/><text x=\"206\" y=\"54\" font-size=\"14\" fill=\"#111827\">överst: läggs in</text><text x=\"206\" y=\"72\" font-size=\"14\" fill=\"#111827\">och tas ut här</text><text x=\"150\" y=\"158\" font-size=\"14\" fill=\"#111827\">nederst</text></svg><p>Bilderna visar kön mitt i en BFS och stacken mitt i en DFS. Nästa nod tas ut, och den har två grannar, F och G, som inte är besökta. Grannarna läggs in i bokstavsordning.</p><p>a) Vilken nod tar BFS ut?</p><p>b) Hur ser BFS-kön ut när F och G har lagts in? Skriv noderna från den första i kön.</p><p>c) Vilken nod tar DFS ut efter den nod som har grannarna F och G?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Först i kön</p><p>BFS tar ut den nod som står först, C.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Noden C.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">C tas ut</p><p>Kvar i kön: D och E.</p></li><li><p class=\"facit-rubrik\">F och G läggs sist</p><p>Kön blir D, E, F, G.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> D, E, F, G.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första uttaget</p><p>E ligger överst och tas ut.</p></li><li><p class=\"facit-rubrik\">F och G läggs in</p><p>F och sedan G läggs överst. G ligger överst och tas ut härnäst.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Noden G.</p></div></div></div></div>",
+    "ledtrad": "<p>BFS tar ut den nod som har väntat längst, och DFS tar ut den som lades in senast.</p>",
+    "spelIntro": "<p><strong>BFS</strong></p><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 392 130\" role=\"img\" aria-label=\"FIFO-kö med C, D och E, där C står först.\" style=\"width:100%;max-width:392px;height:auto\"><title>FIFO-kö med C, D och E, där C står först.</title><rect x=\"110\" y=\"40\" width=\"54\" height=\"50\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"137\" y=\"73\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">C</text><rect x=\"164\" y=\"40\" width=\"54\" height=\"50\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"191\" y=\"73\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">D</text><rect x=\"218\" y=\"40\" width=\"54\" height=\"50\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"245\" y=\"73\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">E</text><line x1=\"98\" y1=\"65\" x2=\"40\" y2=\"65\" stroke=\"#111827\" stroke-width=\"2.5\"/><polygon points=\"30,65 44,58 44,72\" fill=\"#111827\"/><text x=\"65\" y=\"116\" text-anchor=\"middle\" font-size=\"14\" fill=\"#111827\">tas ut</text><line x1=\"352\" y1=\"65\" x2=\"294\" y2=\"65\" stroke=\"#111827\" stroke-width=\"2.5\"/><polygon points=\"284,65 298,58 298,72\" fill=\"#111827\"/><text x=\"322\" y=\"116\" text-anchor=\"middle\" font-size=\"14\" fill=\"#111827\">läggs in</text><text x=\"110\" y=\"28\" font-size=\"14\" fill=\"#111827\">först i kön</text><text x=\"272\" y=\"28\" text-anchor=\"end\" font-size=\"14\" fill=\"#111827\">sist i kön</text></svg><p><strong>DFS</strong></p><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 192\" role=\"img\" aria-label=\"Stack med C, D och E nerifrån och upp.\" style=\"width:100%;max-width:330px;height:auto\"><title>Stack med C, D och E nerifrån och upp.</title><rect x=\"60\" y=\"34\" width=\"70\" height=\"46\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"95\" y=\"65\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">E</text><rect x=\"60\" y=\"80\" width=\"70\" height=\"46\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"95\" y=\"111\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">D</text><rect x=\"60\" y=\"126\" width=\"70\" height=\"46\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"95\" y=\"157\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">C</text><path d=\"M52,28 V176 H138 V28\" fill=\"none\" stroke=\"#111827\" stroke-width=\"2.5\"/><line x1=\"200\" y1=\"57\" x2=\"146\" y2=\"57\" stroke=\"#111827\" stroke-width=\"2\"/><polygon points=\"138,57 150,51 150,63\" fill=\"#111827\"/><text x=\"206\" y=\"54\" font-size=\"14\" fill=\"#111827\">överst: läggs in</text><text x=\"206\" y=\"72\" font-size=\"14\" fill=\"#111827\">och tas ut här</text><text x=\"150\" y=\"158\" font-size=\"14\" fill=\"#111827\">nederst</text></svg><p>Bilderna visar kön mitt i en BFS och stacken mitt i en DFS. Nästa nod tas ut, och den har två grannar, F och G, som inte är besökta. Grannarna läggs in i bokstavsordning.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Vilken nod tar BFS ut?</p>",
+        "ledtrad": "<p>BFS tar ut noden som har väntat längst.</p>",
+        "alternativ": [
+          {
+            "txt": "Noden C",
+            "ratt": true,
+            "kommentar": "C står först i kön och tas ut först."
+          },
+          {
+            "txt": "Noden E",
+            "ratt": false,
+            "kommentar": "E står sist i kön. Den tas ut sist av de tre."
+          },
+          {
+            "txt": "Noden F",
+            "ratt": false,
+            "kommentar": "F är inte inlagd än. Den läggs in när C tas ut."
+          },
+          {
+            "txt": "Noden D",
+            "ratt": false,
+            "kommentar": "D står efter C i kön."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Noden C",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Först i kön</p><p>BFS tar ut den nod som står först, C.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Noden C.</p><ul><li><strong>Noden C:</strong> C står först i kön och tas ut först.</li><li><strong>Noden E:</strong> E står sist i kön. Den tas ut sist av de tre.</li><li><strong>Noden F:</strong> F är inte inlagd än. Den läggs in när C tas ut.</li><li><strong>Noden D:</strong> D står efter C i kön.</li></ul></div>"
+      },
+      {
+        "fraga": "<p>Hur ser BFS-kön ut när F och G har lagts in? Skriv noderna från den första i kön.</p>",
+        "ledtrad": "<p>Grannarna läggs sist i kön, efter de noder som redan väntar.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "kort_text",
+        "rättSvar": "D, E, F, G",
+        "tolerans": null,
+        "svarFormat": "namnordning",
+        "svarEnhet": null,
+        "kgInstruktion": "Skriv bokstäverna från den första i kön, åtskilda med kommatecken.",
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">C tas ut</p><p>Kvar i kön: D och E.</p></li><li><p class=\"facit-rubrik\">F och G läggs sist</p><p>Kön blir D, E, F, G.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> D, E, F, G.</p></div>"
+      },
+      {
+        "fraga": "<p>Vilken nod tar DFS ut efter den nod som har grannarna F och G?</p>",
+        "ledtrad": "<p>Vilken nod lades in sist i stacken?</p>",
+        "alternativ": [
+          {
+            "txt": "Noden G",
+            "ratt": true,
+            "kommentar": "E tas ut först. Sedan läggs F och G in, och G hamnar överst."
+          },
+          {
+            "txt": "Noden F",
+            "ratt": false,
+            "kommentar": "F läggs in före G och hamnar under G."
+          },
+          {
+            "txt": "Noden D",
+            "ratt": false,
+            "kommentar": "D ligger under F och G och får vänta."
+          },
+          {
+            "txt": "Noden C",
+            "ratt": false,
+            "kommentar": "C ligger längst ned i stacken."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Noden G",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "c",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första uttaget</p><p>E ligger överst och tas ut.</p></li><li><p class=\"facit-rubrik\">F och G läggs in</p><p>F och sedan G läggs överst. G ligger överst och tas ut härnäst.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Noden G.</p><ul><li><strong>Noden G:</strong> E tas ut först. Sedan läggs F och G in, och G hamnar överst.</li><li><strong>Noden F:</strong> F läggs in före G och hamnar under G.</li><li><strong>Noden D:</strong> D ligger under F och G och får vänta.</li><li><strong>Noden C:</strong> C ligger längst ned i stacken.</li></ul></div>"
+      }
+    ],
+    "svarFormat": [
+      null,
+      "namnordning",
+      null
+    ],
+    "svarEnhet": [
+      null,
+      null,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "1.129",
+    "kap": 2,
+    "omr": "ko_stack",
+    "niva": "E",
+    "poang": "3/0/0",
+    "familj": "Kö och stack steg för steg",
+    "formaga": [
+      "procedur"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      2,
+      4,
+      6
+    ],
+    "tolerans": [
+      0,
+      0,
+      0
+    ],
+    "t": "<p>Kunderna vid en kassa står i en FIFO-kö. Tabellen visar hur många nya kunder som kommer och hur många som betjänas varje minut. Kön är tom från början. Kunderna får nummer 1, 2, 3 … i den ordning de kommer, och varje minut kommer de nya kunderna innan några betjänas.</p><table class=\"data\"><thead><tr><th style=\"text-align:left\">Minut</th><th style=\"text-align:left\">Nya</th><th style=\"text-align:left\">Betjänade</th></tr></thead><tbody><tr><td style=\"text-align:left\">1</td><td style=\"text-align:left\">3</td><td style=\"text-align:left\">1</td></tr><tr><td style=\"text-align:left\">2</td><td style=\"text-align:left\">2</td><td style=\"text-align:left\">2</td></tr><tr><td style=\"text-align:left\">3</td><td style=\"text-align:left\">0</td><td style=\"text-align:left\">1</td></tr><tr><td style=\"text-align:left\">4</td><td style=\"text-align:left\">1</td><td style=\"text-align:left\">2</td></tr></tbody></table><p>a) Hur många kunder står i kön efter minut 2?</p><p>b) Vilket nummer har kunden som betjänas under minut 3?</p><p>c) Vilket nummer har den sista kunden som betjänas under minut 4?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minut 1</p><p>Kund 1, 2 och 3 kommer. Kund 1 betjänas. Kvar: 2 och 3.</p></li><li><p class=\"facit-rubrik\">Minut 2</p><p>Kund 4 och 5 kommer. Kund 2 och 3 betjänas. Kvar: 4 och 5, alltså 2 kunder.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Först i kön</p><p>Efter minut 2 står kund 4 först och kund 5 bakom.</p></li><li><p class=\"facit-rubrik\">Minut 3</p><p>En kund betjänas, och det är den som står först: kund 4.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minut 4</p><p>Kund 6 kommer, så kön är 5, 6. Två kunder betjänas: först 5 och sedan 6.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6.</p></div></div></div></div>",
+    "ledtrad": "<p>I en FIFO-kö betjänas kunderna i den ordning de kom.</p>",
+    "spelIntro": "<p>Kunderna vid en kassa står i en FIFO-kö. Tabellen visar hur många nya kunder som kommer och hur många som betjänas varje minut. Kön är tom från början. Kunderna får nummer 1, 2, 3 … i den ordning de kommer, och varje minut kommer de nya kunderna innan några betjänas.</p><table class=\"data\"><thead><tr><th style=\"text-align:left\">Minut</th><th style=\"text-align:left\">Nya</th><th style=\"text-align:left\">Betjänade</th></tr></thead><tbody><tr><td style=\"text-align:left\">1</td><td style=\"text-align:left\">3</td><td style=\"text-align:left\">1</td></tr><tr><td style=\"text-align:left\">2</td><td style=\"text-align:left\">2</td><td style=\"text-align:left\">2</td></tr><tr><td style=\"text-align:left\">3</td><td style=\"text-align:left\">0</td><td style=\"text-align:left\">1</td></tr><tr><td style=\"text-align:left\">4</td><td style=\"text-align:left\">1</td><td style=\"text-align:left\">2</td></tr></tbody></table>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Hur många kunder står i kön efter minut 2?</p>",
+        "ledtrad": "<p>Räkna minut för minut: lägg till de nya kunderna och dra bort de betjänade.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "numeriskt",
+        "rättSvar": 2,
+        "tolerans": 0,
+        "svarFormat": "numeriskt",
+        "svarEnhet": null,
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minut 1</p><p>Kund 1, 2 och 3 kommer. Kund 1 betjänas. Kvar: 2 och 3.</p></li><li><p class=\"facit-rubrik\">Minut 2</p><p>Kund 4 och 5 kommer. Kund 2 och 3 betjänas. Kvar: 4 och 5, alltså 2 kunder.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div>"
+      },
+      {
+        "fraga": "<p>Vilket nummer har kunden som betjänas under minut 3?</p>",
+        "ledtrad": "<p>Vilken kund har väntat längst när minut 3 börjar?</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "numeriskt",
+        "rättSvar": 4,
+        "tolerans": 0,
+        "svarFormat": "numeriskt",
+        "svarEnhet": null,
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Först i kön</p><p>Efter minut 2 står kund 4 först och kund 5 bakom.</p></li><li><p class=\"facit-rubrik\">Minut 3</p><p>En kund betjänas, och det är den som står först: kund 4.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4.</p></div>"
+      },
+      {
+        "fraga": "<p>Vilket nummer har den sista kunden som betjänas under minut 4?</p>",
+        "ledtrad": "<p>Vilka står i kön under minut 4, och i vilken ordning betjänas de?</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "numeriskt",
+        "rättSvar": 6,
+        "tolerans": 0,
+        "svarFormat": "numeriskt",
+        "svarEnhet": null,
+        "etikett": "c",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minut 4</p><p>Kund 6 kommer, så kön är 5, 6. Två kunder betjänas: först 5 och sedan 6.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6.</p></div>"
+      }
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt",
+      "numeriskt"
+    ],
+    "svarEnhet": [
+      null,
+      null,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
     "id": "2.01",
     "kap": 2,
     "omr": "astar_varden",

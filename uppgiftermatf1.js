@@ -23402,7 +23402,7 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "lösa transcendental ekvation numeriskt",
     "poang": "2/0/0",
-    "t": "<p>Lös ekvationen \\(xe^x=8\\) numeriskt. Ange lösningen med tre decimaler.</p>",
+    "t": "<p>Lös ekvationen \\(xe^x=8\\) numeriskt.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Välj två grafer att jämföra</p><p>Skriv in funktionerna i GeoGebra:</p>\\[f(x)=xe^x,\\qquad g(x)=8\\]<p>Använd verktyget för skärning mellan graferna.</p></li><li><p class=\"facit-rubrik\">Läs av och avrunda \\(x\\)-koordinaten</p>\\[x\\approx1{,}605811996\\ldots\\]<p>Den fjärde decimalen är 8, så tre decimaler ger 1,606.</p></li><li><p class=\"facit-rubrik\">Kontrollera lösningen och att ingen saknas</p>\\[1{,}605811996\\,e^{1{,}605811996}\\approx8\\]<p>För \\(x\\le0\\) är vänsterledet högst noll. För \\(x\\gt0\\) är derivatan \\(e^x(1+x)\\) positiv. Därför finns bara en lösning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\approx1{,}606\\).</p></div>",
     "id": "3.209",
     "miniräknare": true,
@@ -23421,7 +23421,8 @@ window.BANKMATF1 = [
     ],
     "familjTidigare": [
       "Fördjupad analys med derivata och integral"
-    ]
+    ],
+    "kgInstruktion": "Avrunda till tre decimaler."
   },
   {
     "kap": 3,
@@ -28638,7 +28639,7 @@ window.BANKMATF1 = [
     "omr": "inhomogena_forsta",
     "niva": "C",
     "poang": "0/3/0",
-    "t": "<p>En tank innehåller 100 liter rent vatten. Saltlösning med 0,2 kg salt per liter rinner in med 5 liter per minut, och den välblandade vätskan rinner ut med 5 liter per minut.</p><p>Saltmängden \\(y\\) kg uppfyller \\(y'=1-0{,}05y\\), \\(y(0)=0\\). Bestäm vilken saltmängd som nås i längden och när tanken innehåller 15 kg salt. Ange saltmängden i kg och tiden i minuter med en decimal.</p>",
+    "t": "<p>En tank innehåller 100 liter rent vatten. Saltlösning med 0,2 kg salt per liter rinner in med 5 liter per minut, och den välblandade vätskan rinner ut med 5 liter per minut.</p><p>Saltmängden \\(y\\) kg uppfyller \\(y'=1-0{,}05y\\), \\(y(0)=0\\). Bestäm vilken saltmängd som nås i längden och när tanken innehåller 15 kg salt.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm mängden som nås i längden</p>\\[0=1-0{,}05y\\quad\\Rightarrow\\quad y=20\\text{ kg}\\]<p>Vid 20 kg är koncentrationen \\(\\frac{20}{100}=0{,}2\\) kg/l, samma som i inflödet.</p></li><li><p class=\"facit-rubrik\">Välj lösningen som börjar med rent vatten</p>\\[y=20+Ce^{-0{,}05t}\\]\\[0=20+C\\quad\\Rightarrow\\quad C=-20\\]\\[y=20(1-e^{-0{,}05t})\\]</li><li><p class=\"facit-rubrik\">Lös för tiden till 15 kg</p>\\[15=20(1-e^{-0{,}05t})\\]\\[e^{-0{,}05t}=\\frac{1}{4}\\]\\[t=\\frac{\\ln4}{0{,}05}\\approx27{,}7259\\text{ min}\\]</li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 kg i längden; 15 kg efter cirka 27,7 minuter.</p></div>",
     "familj": "Lösa inhomogena ekvationer av första ordningen",
     "formaga": [
@@ -28663,7 +28664,8 @@ window.BANKMATF1 = [
     "svarsstruktur": "ordnad",
     "typ": "blandningsproblem",
     "svarFormat": ["numeriskt", "numeriskt"],
-    "svarEnhet": ["kg", "min"]
+    "svarEnhet": ["kg", "min"],
+    "kgInstruktion": "Ange saltmängden i kg och tiden i minuter. Avrunda till en decimal."
   },
   {
     "kap": 4,
@@ -53041,7 +53043,7 @@ window.BANKMATF1 = [
   "poang": "2/0/0",
   "traningsniva": 2,
   "typ": "Ekvationen \\(e^x=3x\\) har två reella lösningar",
-  "t": "<p>Ekvationen \\(e^x=3x\\) har två reella lösningar. Bestäm den större lösningen med tre decimaler.</p>",
+  "t": "<p>Ekvationen \\(e^x=3x\\) har två reella lösningar. Bestäm den större lösningen.</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm båda skärningarna digitalt</p><p>Skriv in y=eˣ och y=3x i GeoGebra. Skärningsverktyget ger</p>\\[x\\approx0{,}619061\\]\\[x\\approx1{,}512135\\]</li><li><p class=\"facit-rubrik\">Välj den större lösningen och avrunda</p><p>Den större \\(x\\)-koordinaten är 1,512134551… Fjärde decimalen är 1, så tre decimaler ger 1,512.</p></li><li><p class=\"facit-rubrik\">Kontrollera med det oavrundade värdet</p>\\[e^{1{,}512134552}\\approx4{,}536404\\]\\[3\\cdot1{,}512134552\\approx4{,}536404\\]</li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\approx1{,}512\\).</p></div>",
   "ledtrad": "<p>Rita båda leden som funktioner. Vilken av skärningspunkterna har störst \\(x\\)-koordinat?</p>",
   "formaga": [
@@ -53055,7 +53057,8 @@ window.BANKMATF1 = [
   "svarstyp": "numeriskt",
   "rättSvar": 1.5121345516578424,
   "svarFormat": "numeriskt",
-  "tolerans": 0.0005
+  "tolerans": 0.0005,
+  "kgInstruktion": "Avrunda till tre decimaler."
 },
 {
   "id": "3.339",

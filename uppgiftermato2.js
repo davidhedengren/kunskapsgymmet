@@ -35305,7 +35305,7 @@ window.BANKMATO2 = [
       {
         "kgInstruktion": "Avrunda till tre decimaler.",
         "etikett": "negativ",
-        "fraga": "<p>Ange den negativa lösningen med tre decimaler.</p>",
+        "fraga": "<p>Vilken är den negativa lösningen?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv om logaritmen: \\(\\ln a=b\\) betyder \\(a=e^b\\)</p><div class=\"facit-matte\">\\[2+e^{-x^2}=e^{0{,}8}\\]</div><div class=\"facit-matte\">\\[e^{-x^2}=e^{0{,}8}-2\\approx0{,}22554\\]</div></li><li><p class=\"facit-rubrik\">Ta den naturliga logaritmen av båda leden</p><div class=\"facit-matte\">\\[-x^2=\\ln(e^{0{,}8}-2)\\approx-1{,}4893\\]</div><div class=\"facit-matte\">\\[x\\approx\\pm1{,}220\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\approx-1{,}220\\).</p></div>",
         "niva": "C",
         "poang": "0/1/0",
@@ -35316,7 +35316,7 @@ window.BANKMATO2 = [
       {
         "kgInstruktion": "Avrunda till tre decimaler.",
         "etikett": "positiv",
-        "fraga": "<p>Ange den positiva lösningen med tre decimaler.</p>",
+        "fraga": "<p>Vilken är den positiva lösningen?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv om logaritmen: \\(\\ln a=b\\) betyder \\(a=e^b\\)</p><div class=\"facit-matte\">\\[2+e^{-x^2}=e^{0{,}8}\\]</div><div class=\"facit-matte\">\\[e^{-x^2}=e^{0{,}8}-2\\approx0{,}22554\\]</div></li><li><p class=\"facit-rubrik\">Ta den naturliga logaritmen av båda leden</p><div class=\"facit-matte\">\\[-x^2=\\ln(e^{0{,}8}-2)\\approx-1{,}4893\\]</div><div class=\"facit-matte\">\\[x\\approx\\pm1{,}220\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\approx1{,}220\\).</p></div>",
         "niva": "C",
         "poang": "0/1/0",
@@ -42118,7 +42118,7 @@ window.BANKMATO2 = [
     "poang": "1/0/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>En population modelleras av \\(N(t)=1000e^{0{,}2t}\\), där \\(t\\) är tiden i år. Bestäm den momentana tillväxthastigheten vid \\(t=5\\), avrundad till heltal.</p>",
+    "t": "<p>En population modelleras av \\(N(t)=1000e^{0{,}2t}\\), där \\(t\\) är tiden i år. Bestäm den momentana tillväxthastigheten vid \\(t=5\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera: \\(\\left(e^{kt}\\right)'=ke^{kt}\\)</p><div class=\"facit-matte\">\\[N'(t)=1000\\cdot0{,}2e^{0{,}2t}=200e^{0{,}2t}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(t=5\\)</p><div class=\"facit-matte\">\\[N'(5)=200e^{0{,}2\\cdot5}=200e\\approx544\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Populationen växer med cirka 544 individer per år.</p></div>",
     "familj": "Tangentproblem i tillämpningar",
     "formaga": [
@@ -42136,7 +42136,8 @@ window.BANKMATO2 = [
     "arbetsinsats": 1,
     "omrTidigare": [
       "tillampningar_derivata"
-    ]
+    ],
+    "kgInstruktion": "Avrunda till heltal."
   },
   {
     "id": "2.84",
@@ -61668,7 +61669,7 @@ window.BANKMATO2 = [
     "poang": "2/0/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>En laddare levererar effekten \\(P(t)=1000e^{-0{,}5t}\\) W. Bestäm energin som levereras under de första 4 sekunderna, avrundat till heltal joule.</p>",
+    "t": "<p>En laddare levererar effekten \\(P(t)=1000e^{-0{,}5t}\\) W. Bestäm energin som levereras under de första 4 sekunderna.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin är integralen av effekten</p><div class=\"facit-matte\">\\[E=\\int_0^41000e^{-0{,}5t}\\,dt\\]</div></li><li><p class=\"facit-rubrik\">Primitiv funktion till \\(e^{kx}\\): \\(\\frac{e^{kx}}{k}\\)</p><div class=\"facit-matte\">\\[E=\\left[-2000e^{-0{,}5t}\\right]_0^4\\]</div></li><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[E=-2000e^{-2}+2000\\approx1729\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 1 729 J.</p></div>",
     "familj": "Energi som integral av effekt",
     "formaga": [
@@ -61686,7 +61687,8 @@ window.BANKMATO2 = [
     "arbetsinsats": 2,
     "omrTidigare": [
       "integral_tillampningar"
-    ]
+    ],
+    "kgInstruktion": "Svara i hela joule."
   },
   {
     "id": "3.495",
@@ -108668,7 +108670,7 @@ window.BANKMATO2 = [
   "självrättning": true,
   "t": "<p>Ett roterande hjul filmas när det gör 150 varv per minut. Hjulet får vrida sig högst \\(\\dfrac{\\pi}{12}\\) radianer mellan två bilder. Hur många bilder per sekund måste kameran minst ta om tiden mellan bilderna är konstant?</p>",
   "ledtrad": "<p>Hur många radianer vrids hjulet på en sekund? Hur många steg på \\(\\frac\\pi{12}\\) ryms i det?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkel per sekund</p><p>150 varv/min är 2,5 varv/s, alltså 5π rad/s.</p></li><li><p class=\"facit-rubrik\">Dela en sekund i tillräckligt många intervall</p><p>Antalet intervall per sekund måste vara minst 5π/(π/12) = 60. Vid 60 bilder/s vrids hjulet precis π/12 mellan bilderna.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60 bilder per sekund.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkel per sekund</p><p>150 varv/min är 2,5 varv/s. Ett varv är \\(2\\pi\\) radianer.</p><div class=\"facit-matte\">\\[2{,}5\\cdot2\\pi=5\\pi\\ \\mathrm{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Dela en sekund i tillräckligt många intervall</p><p>Varje intervall får vara högst \\(\\frac{\\pi}{12}\\) radianer.</p><div class=\"facit-matte\">\\[\\frac{5\\pi}{\\pi/12}=5\\cdot12=60\\]</div><p>Vid 60 bilder per sekund vrids hjulet precis \\(\\frac{\\pi}{12}\\) radianer mellan bilderna.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60 bilder per sekund.</p></div>",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 60,

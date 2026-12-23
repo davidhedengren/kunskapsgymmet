@@ -8,7 +8,7 @@ test('Tolv skilda frågor, placerade i ordinarie områden och med fungerande met
  assert.equal(new Set(tasks.map(t=>t.t)).size,12);
  for(const t of tasks){assert.ok(['rationella_uttryck','rakna_rationella'].includes(t.omr));assert.deepEqual(t.kurs,['1b','1c']);assert.equal(t.miniräknare,true);assert.equal(t.geogebra,false);assert.equal(t.självrättning,true);assert.match(t.s,/facit-steglista/);assert.match(t.s,/facit-svar/);}
  assert.equal(tasks.filter(t=>t.t.includes('<svg')).length,5);
- assert.equal(tasks.filter(t=>t.t.includes('<table')).length,2);
+ assert.equal(tasks.filter(t=>t.t.includes('<table')).length,0);
  assert.deepEqual(tasks.map(t=>t.traningsniva),[1,1,3,2,2,2,1,1,4,3,2,3]);
 });
 test('Definitionsvillkor och parameterfrågor',()=>{

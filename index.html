@@ -12850,6 +12850,20 @@ function namnListaRatt(anv,facit,format){
     return a.every((v,i)=>v===f[i]);
   });
 }
+/* Rätt tal med fel prefix ("4 cm" när svaret är 4 m, "15 000 tkr" när det är 15 000 kr) är fel svar.
+   Formatet "numeriskt" räknar alltid om enheten. I övriga format kunde enheten strykas innan talet
+   jämfördes. Spärren gäller bara när talet ensamt är rätt, dimensionen är densamma och svaret inte
+   stämmer när prefixet räknas in; "400 cm" för 4 m påverkas inte. */
+function rattTalFelPrefix(anv,facit,enhet,tol,t,idx,format){
+  if(typeof anv!=="string" || !enhet || typeof enhet!=="string" || format==="numeriskt") return false;
+  if(!(typeof facit==="number" || numerisktSvar(facit))) return false;
+  const raw=enhetMedOrd(anv), svar=delaTalEnhet(raw);
+  if(!Number.isFinite(svar.tal) || !svar.enhet) return false;
+  const egen=tolkaEnhet(svar.enhet), mal=tolkaEnhet(enhet);
+  if(!egen || !mal || egen.f===mal.f || !sammaDimension(egen,mal)) return false;
+  if(enhetsJamforelse(raw,facit,enhet,tol)) return false;
+  return delSvarRattBas(String(svar.tal),facit,enhet,tol,t,idx,format);
+}
 function delSvarRatt(anv,facit,enhet,tol,t,idx,format){
   if(format==="namnordning" || format==="namnmangd") return namnListaRatt(anv,facit,format);
   /* Ett utskrivet litet antal är samma svar som siffran. Avgränsa till
@@ -12873,6 +12887,7 @@ function delSvarRatt(anv,facit,enhet,tol,t,idx,format){
       anv=String(Math.round(sek/{h:3600,min:60,s:1}[e2]*1e9)/1e9).replace(".",",")+" "+e2;
     }
   }
+  if(typeof rattTalFelPrefix==="function" && rattTalFelPrefix(anv,facit,enhet,tol,t,idx,format)) return false;
   if(format==="diffekv_losning")return diffekvFamiljRatt(anv,facit);
   if(format==="diffekvation")return diffekvationRatt(anv,facit);
   if(format==="antal_satt")return antalSattRatt(anv,facit);

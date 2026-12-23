@@ -48664,7 +48664,7 @@ window.BANKAI = [
         "etikett": "a",
         "fraga": "<p>Bestäm värdena i A, B och C.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Arbeta nedifrån: MIN väljer minsta, MAX största</p><p>Beräkna först noderna närmast löven och fortsätt sedan uppåt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A=2, B=4, C=1.</p></div>",
-        "ledtrad": "<p>Triangelns riktning visar vilket värde du ska välja.</p>",
+        "ledtrad": "<p>A, B och C är MIN-noder med tre löv var. Ta det minsta lövet under varje nod.</p>",
         "traningsniva": 1,
         "arbetsinsats": 1,
         "niva": "E",
@@ -48705,7 +48705,7 @@ window.BANKAI = [
         "etikett": "b",
         "fraga": "<p>Vilket värde får roten?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Roten väljer maximum</p><p>Barnens värden är 2, 4 och 1.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4.</p></div>",
-        "ledtrad": "<p>Jämför rotens barn. Den här delen kan lösas direkt från trädet.</p>",
+        "ledtrad": "<p>Roten är MAX. Välj det största av värdena i A, B och C.</p>",
         "traningsniva": 1,
         "arbetsinsats": 1,
         "niva": "E",
@@ -48725,7 +48725,7 @@ window.BANKAI = [
         "fraga": "<p>Vilket barn ska roten välja?</p>",
         "kgInstruktion": "Svara med nodens namn.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Välj det bästa garanterade utfallet</p><p>Barn B ger det största minimaxvärdet, 4.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> B.</p></div>",
-        "ledtrad": "<p>Beräkna barnens minimaxvärden och jämför dem.</p>",
+        "ledtrad": "<p>Draget som roten väljer leder till det barn som gav roten dess värde.</p>",
         "traningsniva": 1,
         "arbetsinsats": 1,
         "niva": "E",
@@ -48815,7 +48815,7 @@ window.BANKAI = [
         "etikett": "a",
         "fraga": "<p>Bestäm värdena i C, D, E, F, A och B.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Arbeta nedifrån: MIN väljer minsta, MAX största</p><p>Beräkna först noderna närmast löven och fortsätt sedan uppåt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> C=5, D=9, E=4, F=8; A=5, B=4.</p></div>",
-        "ledtrad": "<p>Triangelns riktning visar vilket värde du ska välja.</p>",
+        "ledtrad": "<p>Börja längst ned: C, D, E och F är MAX och tar sitt största löv. Sedan tar A och B, som är MIN, det minsta av sina två barn.</p>",
         "traningsniva": 2,
         "arbetsinsats": 1,
         "niva": "E",
@@ -48871,7 +48871,7 @@ window.BANKAI = [
         "etikett": "b",
         "fraga": "<p>Vilket värde får roten?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Roten väljer maximum</p><p>Barnens värden är 5 och 4.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5.</p></div>",
-        "ledtrad": "<p>Jämför rotens barn. Den här delen kan lösas direkt från trädet.</p>",
+        "ledtrad": "<p>Roten är MAX och väljer mellan A och B.</p>",
         "traningsniva": 2,
         "arbetsinsats": 1,
         "niva": "E",
@@ -48891,7 +48891,7 @@ window.BANKAI = [
         "fraga": "<p>Vilket barn ska roten välja?</p>",
         "kgInstruktion": "Svara med nodens namn.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Välj det bästa garanterade utfallet</p><p>Barn A ger det största minimaxvärdet, 5.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A.</p></div>",
-        "ledtrad": "<p>Beräkna barnens minimaxvärden och jämför dem.</p>",
+        "ledtrad": "<p>Följ rotens värde ett steg nedåt. Vilket av A och B har samma värde som roten?</p>",
         "traningsniva": 2,
         "arbetsinsats": 1,
         "niva": "E",
@@ -49114,7 +49114,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Bestäm rotens minimaxvärde.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Arbeta nedifrån</p><p>MAX väljer största barnvärdet och MIN minsta.</p></li><li><p class=\"facit-rubrik\">Jämför rotens barn</p><p>Barnen har värdena 3 och 0.</p></li><li><p class=\"facit-rubrik\">Nodvärden från löven till roten</p><p>B = max(4, 1) = 4.</p><p>C = max(3, −2) = 3.</p><p>A = min(4, 3) = 3.</p><p>E = max(0, −3) = 0.</p><p>F = max(−8, 8) = 8.</p><p>D = min(0, 8) = 0.</p><p>R = max(3, 0) = 3.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3.</p></div>",
-        "ledtrad": "<p>Var uppmärksam på rotens triangel.</p>",
+        "ledtrad": "<p>Roten är MAX och har två MIN-barn, A och D. Bestäm först B och C och sedan A. Gör likadant i D:s gren.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 2,
@@ -49136,7 +49136,7 @@ window.BANKAI = [
         "fraga": "<p>Vilka löv beskärs med alfa–beta?</p>",
         "kgInstruktion": "Skriv beteckningarna på löven, åtskilda med kommatecken.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beskär när α ≥ β</p><p>D: α=3, β=0; beskär L7, L8.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> L7, L8.</p></div>",
-        "ledtrad": "<p>Uppdatera gränserna efter varje utvärderat barn.</p>",
+        "ledtrad": "<p>När A är klar vet roten vad den minst får. Undersök sedan E. Kan D, som är MIN, därefter bli bättre för roten än A?</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 4,
@@ -49158,7 +49158,7 @@ window.BANKAI = [
         "fraga": "<p>Ange α och β precis när respektive beskärning sker.</p>",
         "kgInstruktion": "Ange noden där beskärningen sker och α och β där.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gränserna i noden där sökningen avbryts</p><p>D: α=3, β=0; beskär L7, L8.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> D: α=3, β=0.</p></div>",
-        "ledtrad": "<p>Ange gränserna efter uppdateringen som utlöser beskärningen.</p>",
+        "ledtrad": "<p>Beskärningen sker i en MIN-nod under roten. Där kommer α från A:s värde och β från värdet i nodens första barn.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 5,
@@ -49278,7 +49278,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket värde får roten?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Arbeta nedifrån</p><p>MAX väljer största barnvärdet och MIN minsta.</p></li><li><p class=\"facit-rubrik\">Jämför rotens barn</p><p>Barnen har värdena 6 och 11.</p></li><li><p class=\"facit-rubrik\">Nodvärden från löven till roten</p><p>C = max(4, 2) = 4.</p><p>D = max(−6, 16) = 16.</p><p>B = min(4, 16) = 4.</p><p>F = max(6, −3) = 6.</p><p>G = max(8, −2) = 8.</p><p>E = min(6, 8) = 6.</p><p>A = max(4, 6) = 6.</p><p>J = max(−16, 11) = 11.</p><p>K = max(18, −12) = 18.</p><p>I = min(11, 18) = 11.</p><p>M = max(−8, −5) = −5.</p><p>N = max(−10, 20) = 20.</p><p>L = min(−5, 20) = −5.</p><p>H = max(11, −5) = 11.</p><p>R = min(6, 11) = 6.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6.</p></div>",
-        "ledtrad": "<p>Var uppmärksam på rotens triangel.</p>",
+        "ledtrad": "<p>Roten är MIN och väljer mellan A och H, som båda är MAX. Räkna nerifrån: först MAX-noderna närmast löven, sedan MIN-noderna B, E, I och L, och sist A och H.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 3,
@@ -49300,7 +49300,7 @@ window.BANKAI = [
         "fraga": "<p>Vilka löv beskärs med alfa–beta?</p>",
         "kgInstruktion": "Skriv beteckningarna på löven, åtskilda med kommatecken.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beskär när α ≥ β</p><p>G: α=8, β=6; beskär L8. K: α=18, β=6; beskär L12. H: α=11, β=6; beskär L13, L14, L15, L16.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> L8, L12, L13, L14, L15, L16.</p></div>",
-        "ledtrad": "<p>Uppdatera gränserna efter varje utvärderat barn.</p>",
+        "ledtrad": "<p>Fyll i värdena från vänster och skriv α och β vid varje nod. En MAX-nod kan sluta tidigt när dess värde redan är minst lika stort som β från roten.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 5,
@@ -49321,7 +49321,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Ange α och β precis när respektive beskärning sker.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gränserna i noden där sökningen avbryts</p><p>G: α=8, β=6; beskär L8. K: α=18, β=6; beskär L12. H: α=11, β=6; beskär L13, L14, L15, L16.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> G: α=8, β=6; K: α=18, β=6; H: α=11, β=6.</p></div>",
-        "ledtrad": "<p>Ange gränserna efter uppdateringen som utlöser beskärningen.</p>",
+        "ledtrad": "<p>Roten är MIN, så β i trädets högra del kommer från A:s värde. Skriv α och β vid varje nod och notera noden varje gång α ≥ β innan alla barn är undersökta.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 5,
@@ -49479,7 +49479,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket värde får roten R?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A, B och C är MAX-noder</p><p>A = max(3, 8) = 8. B = max(5, 2, 4) = 5. C = max(6, 7) = 7.</p></li><li><p class=\"facit-rubrik\">Roten är en MIN-nod</p><p>R = min(8, 5, 7) = 5.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5.</p></div>",
-        "ledtrad": "<p>Bestäm först värdena i A, B och C.</p>",
+        "ledtrad": "<p>A, B och C är MAX och tar sitt största löv. Roten R är MIN och tar det minsta av de tre.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -49977,7 +49977,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Hur många löv utvärderas?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna de löv som inte beskärs</p><p>L1, L2, L3, L4, L7 och L8 utvärderas.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 löv.</p><ul><li><strong>9:</strong> Det är alla löv. Vanlig minimax utvärderar alla, men alfa–beta beskär tre av dem.</li><li><strong>7:</strong> C kan också avbrytas: efter L8 = 3 är β = 3 ≤ α = 5, så L9 beskärs.</li><li><strong>6:</strong> Tre löv beskärs, L5, L6 och L9, så 9 − 3 = 6 löv utvärderas.</li><li><strong>3:</strong> A måste undersökas helt för att roten ska få gränsen α = 5. B och C måste också undersökas med minst ett löv var.</li></ul></div>",
-        "ledtrad": "<p>Utgå från vilka löv som beskärs.</p>",
+        "ledtrad": "<p>Trädet har nio löv. Dra bort de löv i B och C som beskärs.</p>",
         "alternativ": [
           {
             "txt": "9",
@@ -50073,7 +50073,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket värde har α i roten när sökningen går vidare till B?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A undersöks först</p><p>A är en MIN-nod: A = min(6, 9) = 6.</p></li><li><p class=\"facit-rubrik\">α är det bästa roten är säker på</p><p>Roten kan alltid välja A och få 6, så α = 6.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> α = 6.</p></div>",
-        "ledtrad": "<p>Vilket värde får A?</p>",
+        "ledtrad": "<p>Roten är MAX, så α i roten är det värde roten säkert har efter A. Vilket värde får A, som är MIN, av L1 och L2?</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 4,
@@ -50217,7 +50217,7 @@ window.BANKAI = [
         "fraga": "<p>Vilket värde får roten, och vilket drag väljer den?</p>",
         "kgInstruktion": "Svara med rotens värde och namnet på noden den väljer.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A, B och C är MIN-noder</p><p>A = min(3, 7) = 3. B = min(5, 6) = 5. C = min(2, 9) = 2.</p></li><li><p class=\"facit-rubrik\">Roten är en MAX-nod</p><p>R = max(3, 5, 2) = 5, via B.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Värdet 5, draget till B.</p></div>",
-        "ledtrad": "<p>Bestäm först värdena i A, B och C.</p>",
+        "ledtrad": "<p>A, B och C är MIN-noder med två löv var. Ta det minsta i varje och låt roten ta det största. Draget är det barn som ger det värdet.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -50535,7 +50535,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket värde har β i roten när sökningen går vidare till B?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A undersöks först</p><p>A är en MAX-nod: A = max(3, 5) = 5.</p></li><li><p class=\"facit-rubrik\">β är det bästa MIN i roten är säker på</p><p>Roten kan alltid välja A och få 5, så β = 5.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> β = 5.</p></div>",
-        "ledtrad": "<p>Vilket värde får A?</p>",
+        "ledtrad": "<p>Roten är MIN, så β är det värde roten säkert har efter A. A är MAX och väljer mellan L1 och L2.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 4,
@@ -50769,7 +50769,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket värde får roten?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grenen till A undersöks helt: A = 3</p><p>A = min(3, 7) = 3.</p></li><li><p class=\"facit-rubrik\">Grenen till B avbryts: B blir högst 2</p><p>B: efter L3 är α = 3 och β = 2, alltså α ≥ β. L4 beskärs. B blir högst 2.</p></li><li><p class=\"facit-rubrik\">Roten är en MAX-nod</p><p>R: barnen ger 3, högst 2. R = 3.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3.</p></div>",
-        "ledtrad": "<p>Arbeta från vänster. Bestäm först värdet i rotens första barn.</p>",
+        "ledtrad": "<p>A och B är MIN-noder med två löv var. Ta det minsta i varje och låt sedan roten, som är MAX, välja.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -50791,7 +50791,7 @@ window.BANKAI = [
         "fraga": "<p>Vilka grenar kan beskäras? Ange de löv som aldrig behöver utvärderas.</p>",
         "kgInstruktion": "Skriv beteckningarna på löven, åtskilda med kommatecken.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I B efter L3: α = 3 ≥ β = 2</p><p>B är en MIN-nod och blir högst 2. MAX ovanför är redan säker på minst 3 och väljer aldrig B.</p><p>Därför beskärs L4.</p></li><li><p class=\"facit-rubrik\">Alla beskurna löv</p><p>L4, totalt 1 av 4 löv.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> L4.</p></div>",
-        "ledtrad": "<p>Jämför efter varje utvärderat barn nodens gräns med α eller β ovanför.</p>",
+        "ledtrad": "<p>Efter A vet roten vad den minst får. B:s första löv är L3. Kan B efter det bli bättre för roten än A?</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 4,
@@ -50813,7 +50813,7 @@ window.BANKAI = [
         "fraga": "<p>Vilket drag väljer roten?</p>",
         "kgInstruktion": "Svara med nodens namn.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Roten väljer det största värdet</p><p>A ger 3, B ger högst 2.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Draget till A.</p></div>",
-        "ledtrad": "<p>Vilket av rotens barn ger rotens värde?</p>",
+        "ledtrad": "<p>Roten är MAX. Vilket av barnen A och B har det högsta värdet?</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 4,
@@ -50887,7 +50887,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket värde får roten?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grenen till A undersöks helt: A = 6</p><p>A = min(6, 8) = 6.</p></li><li><p class=\"facit-rubrik\">Grenen till B undersöks helt: B = 7</p><p>B = min(7, 9) = 7.</p></li><li><p class=\"facit-rubrik\">Grenen till C avbryts: C blir högst 4</p><p>C: efter L5 är α = 7 och β = 4, alltså α ≥ β. L6 beskärs. C blir högst 4.</p></li><li><p class=\"facit-rubrik\">Roten är en MAX-nod</p><p>R: barnen ger 6, 7, högst 4. R = 7.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7.</p></div>",
-        "ledtrad": "<p>Arbeta från vänster. Bestäm först värdet i rotens första barn.</p>",
+        "ledtrad": "<p>A, B och C är MIN-noder. Ta det minsta lövet under var och en och låt roten välja det största.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -50909,7 +50909,7 @@ window.BANKAI = [
         "fraga": "<p>Vilka grenar kan beskäras? Ange de löv som aldrig behöver utvärderas.</p>",
         "kgInstruktion": "Skriv beteckningarna på löven, åtskilda med kommatecken.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I C efter L5: α = 7 ≥ β = 4</p><p>C är en MIN-nod och blir högst 4. MAX ovanför är redan säker på minst 7 och väljer aldrig C.</p><p>Därför beskärs L6.</p></li><li><p class=\"facit-rubrik\">Alla beskurna löv</p><p>L6, totalt 1 av 6 löv.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> L6.</p></div>",
-        "ledtrad": "<p>Jämför efter varje utvärderat barn nodens gräns med α eller β ovanför.</p>",
+        "ledtrad": "<p>Både A och B undersöks helt. Hur bra kan C bli för roten efter sitt första löv, jämfört med det bästa roten redan har?</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 4,
@@ -50930,7 +50930,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Hur många löv utvärderas?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna löven som inte beskärs</p><p>L1, L2, L3, L4, L5 utvärderas.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 av 6 löv.</p></div>",
-        "ledtrad": "<p>Utgå från vilka löv som beskärs.</p>",
+        "ledtrad": "<p>Trädet har sex löv. Hur många av dem beskärs?</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 4,
@@ -51004,7 +51004,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket värde får roten?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grenen till A undersöks helt: A = 6</p><p>A = max(4, 6) = 6.</p></li><li><p class=\"facit-rubrik\">Grenen till B avbryts: B blir minst 7</p><p>B: efter L3 är α = 7 och β = 6, alltså α ≥ β. L4 och L5 beskärs. B blir minst 7.</p></li><li><p class=\"facit-rubrik\">Roten är en MIN-nod</p><p>R: barnen ger 6, minst 7. R = 6.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6.</p></div>",
-        "ledtrad": "<p>Arbeta från vänster. Bestäm först värdet i rotens första barn.</p>",
+        "ledtrad": "<p>A och B är MAX-noder. Ta det största lövet under var och en och låt roten, som är MIN, välja.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -51026,7 +51026,7 @@ window.BANKAI = [
         "fraga": "<p>Vilka grenar kan beskäras? Ange de löv som aldrig behöver utvärderas.</p>",
         "kgInstruktion": "Skriv beteckningarna på löven, åtskilda med kommatecken.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I B efter L3: α = 7 ≥ β = 6</p><p>B är en MAX-nod och blir minst 7. MIN ovanför är redan säker på högst 6 och väljer aldrig B.</p><p>Därför beskärs L4 och L5.</p></li><li><p class=\"facit-rubrik\">Alla beskurna löv</p><p>L4, L5, totalt 2 av 5 löv.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> L4; L5.</p></div>",
-        "ledtrad": "<p>Jämför efter varje utvärderat barn nodens gräns med α eller β ovanför.</p>",
+        "ledtrad": "<p>Efter A vet roten att den får högst A:s värde. B är MAX och börjar med L3. Kan B efter det bli bättre för roten?</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 4,
@@ -51121,7 +51121,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket värde får roten?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grenen till A undersöks helt: A = 5</p><p>A = max(2, 5, 3) = 5.</p></li><li><p class=\"facit-rubrik\">Grenen till B undersöks helt: B = 4</p><p>B = max(4, 1) = 4.</p></li><li><p class=\"facit-rubrik\">Grenen till C avbryts: C blir minst 6</p><p>C: efter L6 är α = 6 och β = 4, alltså α ≥ β. L7 beskärs. C blir minst 6.</p></li><li><p class=\"facit-rubrik\">Roten är en MIN-nod</p><p>R: barnen ger 5, 4, minst 6. R = 4.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4.</p></div>",
-        "ledtrad": "<p>Arbeta från vänster. Bestäm först värdet i rotens första barn.</p>",
+        "ledtrad": "<p>A, B och C är MAX-noder. Bestäm vars och ens största löv och låt roten ta det minsta.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -51143,7 +51143,7 @@ window.BANKAI = [
         "fraga": "<p>Vilka grenar kan beskäras? Ange de löv som aldrig behöver utvärderas.</p>",
         "kgInstruktion": "Skriv beteckningarna på löven, åtskilda med kommatecken.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I C efter L6: α = 6 ≥ β = 4</p><p>C är en MAX-nod och blir minst 6. MIN ovanför är redan säker på högst 4 och väljer aldrig C.</p><p>Därför beskärs L7.</p></li><li><p class=\"facit-rubrik\">Alla beskurna löv</p><p>L7, totalt 1 av 7 löv.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> L7.</p></div>",
-        "ledtrad": "<p>Jämför efter varje utvärderat barn nodens gräns med α eller β ovanför.</p>",
+        "ledtrad": "<p>A och B undersöks helt. C är MAX och börjar med L6. Jämför med det lägsta värde roten redan har.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 4,
@@ -51164,7 +51164,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket värde får B?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">B undersöks helt</p><p>B = max(4, 1) = 4.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4.</p></div>",
-        "ledtrad": "<p>Är B en MAX- eller en MIN-nod?</p>",
+        "ledtrad": "<p>Titta på triangeln vid B. Pekar den uppåt eller nedåt, och vad betyder det för valet mellan L4 och L5?</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -51238,7 +51238,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket värde får roten?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grenen till A undersöks helt: A = 6</p><p>A = min(6, 9, 8) = 6.</p></li><li><p class=\"facit-rubrik\">Grenen till B avbryts: B blir högst 3</p><p>B: efter L4 är α = 6 och β = 3, alltså α ≥ β. L5 och L6 beskärs. B blir högst 3.</p></li><li><p class=\"facit-rubrik\">Grenen till C avbryts: C blir högst 2</p><p>C: efter L8 är α = 6 och β = 2, alltså α ≥ β. L9 beskärs. C blir högst 2.</p></li><li><p class=\"facit-rubrik\">Roten är en MAX-nod</p><p>R: barnen ger 6, högst 3, högst 2. R = 6.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6.</p></div>",
-        "ledtrad": "<p>Arbeta från vänster. Bestäm först värdet i rotens första barn.</p>",
+        "ledtrad": "<p>Roten är MAX och har tre MIN-barn med tre löv var. Bestäm A, B och C och låt roten välja.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 2,
@@ -51260,7 +51260,7 @@ window.BANKAI = [
         "fraga": "<p>Vilka grenar kan beskäras? Ange de löv som aldrig behöver utvärderas.</p>",
         "kgInstruktion": "Skriv beteckningarna på löven, åtskilda med kommatecken.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I B efter L4: α = 6 ≥ β = 3</p><p>B är en MIN-nod och blir högst 3. MAX ovanför är redan säker på minst 6 och väljer aldrig B.</p><p>Därför beskärs L5 och L6.</p></li><li><p class=\"facit-rubrik\">I C efter L8: α = 6 ≥ β = 2</p><p>C är en MIN-nod och blir högst 2. MAX ovanför är redan säker på minst 6 och väljer aldrig C.</p><p>Därför beskärs L9.</p></li><li><p class=\"facit-rubrik\">Alla beskurna löv</p><p>L5, L6, L9, totalt 3 av 9 löv.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> L5; L6; L9.</p></div>",
-        "ledtrad": "<p>Jämför efter varje utvärderat barn nodens gräns med α eller β ovanför.</p>",
+        "ledtrad": "<p>Efter A vet roten vad den minst får. Pröva B:s och C:s löv ett i taget: när kan noden inte längre bli bättre än A för roten?</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 4,
@@ -51282,7 +51282,7 @@ window.BANKAI = [
         "fraga": "<p>I vilken nod sker den första beskärningen?</p>",
         "kgInstruktion": "Svara med nodens namn.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Följ sökningen från vänster</p><p>Den första nod där α ≥ β blir sant är B, efter L4: α = 6 och β = 3.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> I B.</p></div>",
-        "ledtrad": "<p>Gå igenom löven från vänster och uppdatera α och β efter varje löv.</p>",
+        "ledtrad": "<p>A undersöks alltid helt. Jämför sedan varje ny nods första löv med A:s värde.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 4,
@@ -51356,7 +51356,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket värde får roten?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grenen till A undersöks helt: A = 5</p><p>A = max(5, 2, 3) = 5.</p></li><li><p class=\"facit-rubrik\">Grenen till B avbryts: B blir minst 9</p><p>B: efter L4 är α = 9 och β = 5, alltså α ≥ β. L5 och L6 beskärs. B blir minst 9.</p></li><li><p class=\"facit-rubrik\">Grenen till C avbryts: C blir minst 6</p><p>C: efter L7 är α = 6 och β = 5, alltså α ≥ β. L8 och L9 beskärs. C blir minst 6.</p></li><li><p class=\"facit-rubrik\">Roten är en MIN-nod</p><p>R: barnen ger 5, minst 9, minst 6. R = 5.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5.</p></div>",
-        "ledtrad": "<p>Arbeta från vänster. Bestäm först värdet i rotens första barn.</p>",
+        "ledtrad": "<p>Roten är MIN och har tre MAX-barn. Ta det största lövet under A, B och C och låt roten välja det minsta.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 2,
@@ -51378,7 +51378,7 @@ window.BANKAI = [
         "fraga": "<p>Vilka grenar kan beskäras? Ange de löv som aldrig behöver utvärderas.</p>",
         "kgInstruktion": "Skriv beteckningarna på löven, åtskilda med kommatecken.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I B efter L4: α = 9 ≥ β = 5</p><p>B är en MAX-nod och blir minst 9. MIN ovanför är redan säker på högst 5 och väljer aldrig B.</p><p>Därför beskärs L5 och L6.</p></li><li><p class=\"facit-rubrik\">I C efter L7: α = 6 ≥ β = 5</p><p>C är en MAX-nod och blir minst 6. MIN ovanför är redan säker på högst 5 och väljer aldrig C.</p><p>Därför beskärs L8 och L9.</p></li><li><p class=\"facit-rubrik\">Alla beskurna löv</p><p>L5, L6, L8, L9, totalt 4 av 9 löv.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> L5; L6; L8; L9.</p></div>",
-        "ledtrad": "<p>Jämför efter varje utvärderat barn nodens gräns med α eller β ovanför.</p>",
+        "ledtrad": "<p>Efter A vet roten att den får högst A:s värde. Pröva B:s och C:s löv i tur och ordning: när blir en MAX-nod redan för stor för roten?</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 4,
@@ -51473,7 +51473,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket värde får roten?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grenen till A undersöks helt: A = 7</p><p>C = max(5, 7) = 7.</p><p>D: efter L3 är α = 9 och β = 7, alltså α ≥ β. L4 beskärs. D blir minst 9.</p><p>A: barnen ger 7, minst 9. A = 7.</p></li><li><p class=\"facit-rubrik\">Grenen till B avbryts: B blir högst 3</p><p>E = max(3, 2) = 3.</p><p>B: efter E är α = 7 och β = 3, alltså α ≥ β. Grenen till F (L7, L8) beskärs. B blir högst 3.</p></li><li><p class=\"facit-rubrik\">Roten är en MAX-nod</p><p>R: barnen ger 7, högst 3. R = 7.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7.</p></div>",
-        "ledtrad": "<p>Arbeta från vänster. Bestäm först värdet i rotens första barn.</p>",
+        "ledtrad": "<p>Räkna nerifrån. C, D, E och F är MAX-noder med två löv var, A och B är MIN och roten är MAX.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 2,
@@ -51495,7 +51495,7 @@ window.BANKAI = [
         "fraga": "<p>Vilka grenar kan beskäras? Ange de löv som aldrig behöver utvärderas.</p>",
         "kgInstruktion": "Skriv beteckningarna på löven, åtskilda med kommatecken.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I D efter L3: α = 9 ≥ β = 7</p><p>D är en MAX-nod och blir minst 9. MIN ovanför är redan säker på högst 7 och väljer aldrig D.</p><p>Därför beskärs L4.</p></li><li><p class=\"facit-rubrik\">I B efter E: α = 7 ≥ β = 3</p><p>B är en MIN-nod och blir högst 3. MAX ovanför är redan säker på minst 7 och väljer aldrig B.</p><p>Därför beskärs grenen till F (L7, L8).</p></li><li><p class=\"facit-rubrik\">Alla beskurna löv</p><p>L4, L7, L8, totalt 3 av 8 löv.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> L4; grenen till F (L7, L8).</p></div>",
-        "ledtrad": "<p>Jämför efter varje utvärderat barn nodens gräns med α eller β ovanför.</p>",
+        "ledtrad": "<p>Inne i A: när D har sett L3, kan A fortfarande vilja välja D? Högre upp: när E är klar, kan B bli bättre för roten än A?</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 4,
@@ -51617,7 +51617,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket värde får roten?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grenen till A undersöks helt: A = −1</p><p>C = min(4, −1) = −1.</p><p>D: efter L3 är α = −1 och β = −2, alltså α ≥ β. L4 beskärs. D blir högst −2.</p><p>A: barnen ger −1, högst −2. A = −1.</p></li><li><p class=\"facit-rubrik\">Grenen till B avbryts: B blir minst 1</p><p>E = min(5, 1) = 1.</p><p>B: efter E är α = 1 och β = −1, alltså α ≥ β. Grenen till F (L7, L8) beskärs. B blir minst 1.</p></li><li><p class=\"facit-rubrik\">Roten är en MIN-nod</p><p>R: barnen ger −1, minst 1. R = −1.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> −1.</p></div>",
-        "ledtrad": "<p>Arbeta från vänster. Bestäm först värdet i rotens första barn.</p>",
+        "ledtrad": "<p>Räkna nerifrån. C, D, E och F är MIN-noder med två löv var, A och B är MAX och roten är MIN. Se upp med de negativa talen.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 2,
@@ -51639,7 +51639,7 @@ window.BANKAI = [
         "fraga": "<p>Vilka grenar kan beskäras? Ange de löv som aldrig behöver utvärderas.</p>",
         "kgInstruktion": "Skriv beteckningarna på löven, åtskilda med kommatecken.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I D efter L3: α = −1 ≥ β = −2</p><p>D är en MIN-nod och blir högst −2. MAX ovanför är redan säker på minst −1 och väljer aldrig D.</p><p>Därför beskärs L4.</p></li><li><p class=\"facit-rubrik\">I B efter E: α = 1 ≥ β = −1</p><p>B är en MAX-nod och blir minst 1. MIN ovanför är redan säker på högst −1 och väljer aldrig B.</p><p>Därför beskärs grenen till F (L7, L8).</p></li><li><p class=\"facit-rubrik\">Alla beskurna löv</p><p>L4, L7, L8, totalt 3 av 8 löv.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> L4; grenen till F (L7, L8).</p></div>",
-        "ledtrad": "<p>Jämför efter varje utvärderat barn nodens gräns med α eller β ovanför.</p>",
+        "ledtrad": "<p>Gå igenom A:s gren och skriv α och β vid varje nod. D är MIN och jämförs med C. Sedan jämförs B, som är MAX, med det roten redan har från A.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 4,
@@ -51760,7 +51760,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket värde får roten?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grenen till A undersöks helt: A = 1</p><p>D = max(0, 1) = 1.</p><p>E: efter L3 är α = 3 och β = 1, alltså α ≥ β. L4 beskärs. E blir minst 3.</p><p>A: barnen ger 1, minst 3. A = 1.</p></li><li><p class=\"facit-rubrik\">Grenen till B avbryts: B blir högst 0</p><p>F = max(0, 0) = 0.</p><p>B: efter F är α = 1 och β = 0, alltså α ≥ β. Grenen till G (L7, L8) beskärs. B blir högst 0.</p></li><li><p class=\"facit-rubrik\">Grenen till C undersöks helt: C = 6</p><p>H = max(6, 5) = 6.</p><p>I: efter L11 är α = 8 och β = 6, alltså α ≥ β. L12 beskärs. I blir minst 8.</p><p>C: barnen ger 6, minst 8. C = 6.</p></li><li><p class=\"facit-rubrik\">Roten är en MAX-nod</p><p>R: barnen ger 1, högst 0, 6. R = 6.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6.</p></div>",
-        "ledtrad": "<p>Arbeta från vänster. Bestäm först värdet i rotens första barn.</p>",
+        "ledtrad": "<p>Roten är MAX och har tre MIN-barn, A, B och C. Varje MIN-nod har två MAX-barn med två löv var. Räkna nerifrån.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 3,
@@ -51782,7 +51782,7 @@ window.BANKAI = [
         "fraga": "<p>Vilka grenar kan beskäras? Ange de löv som aldrig behöver utvärderas.</p>",
         "kgInstruktion": "Skriv beteckningarna på löven, åtskilda med kommatecken.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I E efter L3: α = 3 ≥ β = 1</p><p>E är en MAX-nod och blir minst 3. MIN ovanför är redan säker på högst 1 och väljer aldrig E.</p><p>Därför beskärs L4.</p></li><li><p class=\"facit-rubrik\">I B efter F: α = 1 ≥ β = 0</p><p>B är en MIN-nod och blir högst 0. MAX ovanför är redan säker på minst 1 och väljer aldrig B.</p><p>Därför beskärs grenen till G (L7, L8).</p></li><li><p class=\"facit-rubrik\">I I efter L11: α = 8 ≥ β = 6</p><p>I är en MAX-nod och blir minst 8. MIN ovanför är redan säker på högst 6 och väljer aldrig I.</p><p>Därför beskärs L12.</p></li><li><p class=\"facit-rubrik\">Alla beskurna löv</p><p>L4, L7, L8, L12, totalt 4 av 12 löv.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> L4; grenen till G (L7, L8); L12.</p></div>",
-        "ledtrad": "<p>Jämför efter varje utvärderat barn nodens gräns med α eller β ovanför.</p>",
+        "ledtrad": "<p>Skriv α och β vid varje nod. Beskärningar kan ske både i MAX-noderna längst ned, när de blir för stora för sin MIN-förälder, och i MIN-noderna under roten.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 5,
@@ -51912,7 +51912,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket värde får roten?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grenen till A undersöks helt: A = 10</p><p>C = min(12, 10) = 10.</p><p>D: efter L3 är α = 10 och β = 5, alltså α ≥ β. L4 beskärs. D blir högst 5.</p><p>E = min(14, 7) = 7.</p><p>A: barnen ger 10, högst 5, 7. A = 10.</p></li><li><p class=\"facit-rubrik\">Grenen till B avbryts: B blir minst 11</p><p>F = min(11, 11) = 11.</p><p>B: efter F är α = 11 och β = 10, alltså α ≥ β. Grenen till G (L9, L10) och grenen till H (L11, L12) beskärs. B blir minst 11.</p></li><li><p class=\"facit-rubrik\">Roten är en MIN-nod</p><p>R: barnen ger 10, minst 11. R = 10.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10.</p></div>",
-        "ledtrad": "<p>Arbeta från vänster. Bestäm först värdet i rotens första barn.</p>",
+        "ledtrad": "<p>Roten är MIN och väljer mellan A och B, som är MAX. Under dem finns sex MIN-noder med två löv var. Räkna nerifrån.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 3,
@@ -51934,7 +51934,7 @@ window.BANKAI = [
         "fraga": "<p>Vilka grenar kan beskäras? Ange de löv som aldrig behöver utvärderas.</p>",
         "kgInstruktion": "Skriv beteckningarna på löven, åtskilda med kommatecken.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I D efter L3: α = 10 ≥ β = 5</p><p>D är en MIN-nod och blir högst 5. MAX ovanför är redan säker på minst 10 och väljer aldrig D.</p><p>Därför beskärs L4.</p></li><li><p class=\"facit-rubrik\">I B efter F: α = 11 ≥ β = 10</p><p>B är en MAX-nod och blir minst 11. MIN ovanför är redan säker på högst 10 och väljer aldrig B.</p><p>Därför beskärs grenen till G (L9, L10) och grenen till H (L11, L12).</p></li><li><p class=\"facit-rubrik\">Alla beskurna löv</p><p>L4, L9, L10, L11, L12, totalt 5 av 12 löv.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> L4; grenen till G (L9, L10); grenen till H (L11, L12).</p></div>",
-        "ledtrad": "<p>Jämför efter varje utvärderat barn nodens gräns med α eller β ovanför.</p>",
+        "ledtrad": "<p>Inne i A är α det bästa A redan har. Kan D eller E bli bättre efter sitt första löv? I B:s gren är β rotens gräns från A. Hur många av B:s barn behövs innan B blir för stor?</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 5,
@@ -52074,7 +52074,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket värde får roten?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grenen till A undersöks helt: A = 4</p><p>D = max(5, 9, −5) = 9.</p><p>E = max(4, −1) = 4.</p><p>A = min(9, 4) = 4.</p></li><li><p class=\"facit-rubrik\">Grenen till B avbryts: B blir högst 1</p><p>F = max(1, −6) = 1.</p><p>B: efter F är α = 4 och β = 1, alltså α ≥ β. Grenen till G (L8, L9, L10) beskärs. B blir högst 1.</p></li><li><p class=\"facit-rubrik\">Grenen till C avbryts: C blir högst −1</p><p>H = max(−1, −5) = −1.</p><p>C: efter H är α = 4 och β = −1, alltså α ≥ β. Grenen till I (L13, L14) beskärs. C blir högst −1.</p></li><li><p class=\"facit-rubrik\">Roten är en MAX-nod</p><p>R: barnen ger 4, högst 1, högst −1. R = 4.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4.</p></div>",
-        "ledtrad": "<p>Arbeta från vänster. Bestäm först värdet i rotens första barn.</p>",
+        "ledtrad": "<p>Räkna nerifrån. D–I är MAX-noder med två eller tre löv, A, B och C är MIN och roten är MAX. Se upp med de negativa talen.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 3,
@@ -52096,7 +52096,7 @@ window.BANKAI = [
         "fraga": "<p>Vilka grenar kan beskäras? Ange de löv som aldrig behöver utvärderas.</p>",
         "kgInstruktion": "Skriv beteckningarna på löven, åtskilda med kommatecken.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I B efter F: α = 4 ≥ β = 1</p><p>B är en MIN-nod och blir högst 1. MAX ovanför är redan säker på minst 4 och väljer aldrig B.</p><p>Därför beskärs grenen till G (L8, L9, L10).</p></li><li><p class=\"facit-rubrik\">I C efter H: α = 4 ≥ β = −1</p><p>C är en MIN-nod och blir högst −1. MAX ovanför är redan säker på minst 4 och väljer aldrig C.</p><p>Därför beskärs grenen till I (L13, L14).</p></li><li><p class=\"facit-rubrik\">Alla beskurna löv</p><p>L8, L9, L10, L13, L14, totalt 5 av 14 löv.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Grenen till G (L8, L9, L10); grenen till I (L13, L14).</p></div>",
-        "ledtrad": "<p>Jämför efter varje utvärderat barn nodens gräns med α eller β ovanför.</p>",
+        "ledtrad": "<p>Efter A har roten ett säkert värde, α. I B och C: när det första MAX-barnet är klart, kan MIN-noden då bli bättre än α för roten?</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 5,
@@ -52191,7 +52191,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket värde får roten?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grenen till A undersöks helt: A = 3</p><p>D = min(12, 3) = 3.</p><p>E: efter L3 är α = 3 och β = −1, alltså α ≥ β. L4 beskärs. E blir högst −1.</p><p>A: barnen ger 3, högst −1. A = 3.</p></li><li><p class=\"facit-rubrik\">Grenen till B avbryts: B blir minst 8</p><p>F = min(8, 10) = 8.</p><p>B: efter F är α = 8 och β = 3, alltså α ≥ β. Grenen till G (L7, L8, L9) beskärs. B blir minst 8.</p></li><li><p class=\"facit-rubrik\">Grenen till C undersöks helt: C = 3</p><p>H = min(−4, 2, −2) = −4.</p><p>I = min(3, 5) = 3.</p><p>C = max(−4, 3) = 3.</p></li><li><p class=\"facit-rubrik\">Roten är en MIN-nod</p><p>R: barnen ger 3, minst 8, 3. R = 3.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3.</p></div>",
-        "ledtrad": "<p>Arbeta från vänster. Bestäm först värdet i rotens första barn.</p>",
+        "ledtrad": "<p>Räkna nerifrån. D–I är MIN-noder, A, B och C är MAX och roten är MIN. Ta först det minsta lövet i varje MIN-nod.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 3,
@@ -52213,7 +52213,7 @@ window.BANKAI = [
         "fraga": "<p>Vilka grenar kan beskäras? Ange de löv som aldrig behöver utvärderas.</p>",
         "kgInstruktion": "Skriv beteckningarna på löven, åtskilda med kommatecken.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I E efter L3: α = 3 ≥ β = −1</p><p>E är en MIN-nod och blir högst −1. MAX ovanför är redan säker på minst 3 och väljer aldrig E.</p><p>Därför beskärs L4.</p></li><li><p class=\"facit-rubrik\">I B efter F: α = 8 ≥ β = 3</p><p>B är en MAX-nod och blir minst 8. MIN ovanför är redan säker på högst 3 och väljer aldrig B.</p><p>Därför beskärs grenen till G (L7, L8, L9).</p></li><li><p class=\"facit-rubrik\">Alla beskurna löv</p><p>L4, L7, L8, L9, totalt 4 av 14 löv.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> L4; grenen till G (L7, L8, L9).</p></div>",
-        "ledtrad": "<p>Jämför efter varje utvärderat barn nodens gräns med α eller β ovanför.</p>",
+        "ledtrad": "<p>Inne i A: när E har sett L3, kan A fortfarande vilja välja E? I B:s gren: när F är klar, kan B bli bättre än A för roten, som är MIN?</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 5,
@@ -52234,7 +52234,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket värde får C?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">C undersöks helt</p><p>C = max(−4, 3) = 3.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3.</p></div>",
-        "ledtrad": "<p>Är C en MAX- eller en MIN-nod?</p>",
+        "ledtrad": "<p>C är MAX och har barnen H och I, som är MIN. Bestäm H och I först.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 3,
@@ -52319,7 +52319,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilka värden får MAX-noderna A, B och C?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A, B och C är MAX-noder</p><p>A = max(4, 9) = 9.</p><p>B = max(6, 3) = 6.</p><p>C = max(8, 7) = 8.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A = 9, B = 6, C = 8.</p></div>",
-        "ledtrad": "<p>Börja på nivån närmast löven och arbeta uppåt.</p>",
+        "ledtrad": "<p>Uppåtriktade trianglar betyder MAX. Ta det största av de två löven under A, B och C.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -52363,7 +52363,7 @@ window.BANKAI = [
         "fraga": "<p>Vilket värde får roten, och vilket drag väljer den?</p>",
         "kgInstruktion": "Svara med rotens värde och namnet på noden den väljer.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Roten väljer det minsta värdet</p><p>R = min(9, 6, 8) = 6.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Värdet 6, draget till B.</p></div>",
-        "ledtrad": "<p>Jämför värdena i rotens barn.</p>",
+        "ledtrad": "<p>Roten är MIN och tar det minsta av A, B och C. Draget går till det barnet.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -52474,7 +52474,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Bestäm värdena i C, D, E och F.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">C, D, E och F är MAX-noder</p><p>C = max(3, −2) = 3.</p><p>D = max(5, 1) = 5.</p><p>E = max(−4, 6) = 6.</p><p>F = max(2, 0) = 2.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> C = 3, D = 5, E = 6, F = 2.</p></div>",
-        "ledtrad": "<p>Börja på nivån närmast löven och arbeta uppåt.</p>",
+        "ledtrad": "<p>C, D, E och F är MAX-noder med två löv var. Ta det största lövet i varje. Se upp med de negativa talen.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 2,
@@ -52522,7 +52522,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Bestäm värdena i A och B.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A och B är MIN-noder</p><p>A = min(3, 5) = 3.</p><p>B = min(6, 2) = 2.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A = 3, B = 2.</p></div>",
-        "ledtrad": "<p>Börja på nivån närmast löven och arbeta uppåt.</p>",
+        "ledtrad": "<p>A och B är MIN-noder. A väljer mellan C och D, B mellan E och F.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 2,
@@ -52561,7 +52561,7 @@ window.BANKAI = [
         "fraga": "<p>Ange vägen genom trädet när båda spelarna spelar så bra som möjligt (R → … → löv).</p>",
         "kgInstruktion": "Skriv nodernas namn längs vägen och avsluta med lövets beteckning.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Följ i varje nod det barn som ger nodens värde</p><p>R har värdet 3, som kommer från A.</p><p>A har värdet 3, som kommer från C.</p><p>C har värdet 3, som kommer från lövet 3 (L1).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> R → A → C → lövet 3 (L1).</p></div>",
-        "ledtrad": "<p>Börja i roten och gå hela tiden till det barn som har samma värde som noden.</p>",
+        "ledtrad": "<p>Börja i roten och gå hela tiden till det barn som har samma värde som noden du står i, ända ned till ett löv.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 2,
@@ -52671,7 +52671,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Bestäm värdena i MIN-noderna D–I.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">D, E, F, G, H och I är MIN-noder</p><p>D = min(2, 7) = 2.</p><p>E = min(5, 3) = 3.</p><p>F = min(6, 1) = 1.</p><p>G = min(4, 9) = 4.</p><p>H = min(8, 3) = 3.</p><p>I = min(5, 6) = 5.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> D = 2, E = 3, F = 1, G = 4, H = 3, I = 5.</p></div>",
-        "ledtrad": "<p>Börja på nivån närmast löven och arbeta uppåt.</p>",
+        "ledtrad": "<p>D–I är MIN-noder med två löv var. Ta det minsta lövet under var och en.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 2,
@@ -52729,7 +52729,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Bestäm värdena i A, B och C.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A, B och C är MAX-noder</p><p>A = max(2, 3) = 3.</p><p>B = max(1, 4) = 4.</p><p>C = max(3, 5) = 5.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A = 3, B = 4, C = 5.</p></div>",
-        "ledtrad": "<p>Börja på nivån närmast löven och arbeta uppåt.</p>",
+        "ledtrad": "<p>A, B och C är MAX. A väljer mellan D och E, B mellan F och G, C mellan H och I.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 2,
@@ -52773,7 +52773,7 @@ window.BANKAI = [
         "fraga": "<p>Vilket värde får roten, och vilket drag väljer den?</p>",
         "kgInstruktion": "Svara med rotens värde och namnet på noden den väljer.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Roten väljer det minsta värdet</p><p>R = min(3, 4, 5) = 3.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Värdet 3, draget till A.</p></div>",
-        "ledtrad": "<p>Jämför värdena i rotens barn.</p>",
+        "ledtrad": "<p>Roten är MIN. Vilket av A, B och C har lägst värde? Det ger både rotens värde och draget.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 2,
@@ -52892,7 +52892,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Bestäm värdena i C, D och E.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">C, D och E är MAX-noder</p><p>C = max(2, 7, 1) = 7.</p><p>D = max(5, 3) = 5.</p><p>E = max(−1, 8) = 8.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> C = 7, D = 5, E = 8.</p></div>",
-        "ledtrad": "<p>Börja på nivån närmast löven och arbeta uppåt.</p>",
+        "ledtrad": "<p>C, D och E är MAX-noder. Ta det största lövet under var och en. C har tre löv.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 2,
@@ -52935,7 +52935,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Bestäm värdena i A och B.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A och B är MIN-noder</p><p>A = min(4, 7) = 4.</p><p>B = min(5, 6, 8) = 5.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A = 4, B = 5.</p></div>",
-        "ledtrad": "<p>Börja på nivån närmast löven och arbeta uppåt.</p>",
+        "ledtrad": "<p>A och B är MIN-noder och har både löv och MAX-noder som barn. A väljer mellan L1 och C, B mellan D, L7 och E.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 2,
@@ -52974,7 +52974,7 @@ window.BANKAI = [
         "fraga": "<p>Ange vägen genom trädet när båda spelarna spelar så bra som möjligt (R → … → löv).</p>",
         "kgInstruktion": "Skriv nodernas namn längs vägen och avsluta med lövets beteckning.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Följ i varje nod det barn som ger nodens värde</p><p>R har värdet 5, som kommer från B.</p><p>B har värdet 5, som kommer från D.</p><p>D har värdet 5, som kommer från lövet 5 (L5).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> R → B → D → lövet 5 (L5).</p></div>",
-        "ledtrad": "<p>Börja i roten och gå hela tiden till det barn som har samma värde som noden.</p>",
+        "ledtrad": "<p>Gå från roten till det barn som ger rotens värde, därifrån till det barn som ger det värdet, och så vidare ned till ett löv.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 2,
@@ -53055,7 +53055,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket värde får B?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">B är en MIN-nod</p><p>B = min(5, 6) = 5.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5.</p></div>",
-        "ledtrad": "<p>Är B en MAX- eller en MIN-nod?</p>",
+        "ledtrad": "<p>B är en MIN-nod med två löv. Vilket av dem är minst?</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -53076,7 +53076,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket värde får roten?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från löven till roten</p><p>A = min(7, 3) = 3.</p><p>B = min(5, 6) = 5.</p><p>C = min(2, 8) = 2.</p><p>R = max(3, 5, 2) = 5.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5.</p></div>",
-        "ledtrad": "<p>Arbeta från löven och uppåt.</p>",
+        "ledtrad": "<p>Bestäm A, B och C, som är MIN-noder, och låt roten, som är MAX, ta det största.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 2,
@@ -53097,7 +53097,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket drag väljer roten?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Roten väljer det största värdet</p><p>A ger 3, B ger 5, C ger 2.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Draget till B.</p><ul><li><strong>Draget till A:</strong> A har värdet 3, men roten väljer det största värdet, 5.</li><li><strong>Draget till B:</strong> B har värdet 5, det största av rotens barn.</li><li><strong>Draget till C:</strong> C har värdet 2, men roten väljer det största värdet, 5.</li></ul></div>",
-        "ledtrad": "<p>Vilket av rotens barn ger rotens värde?</p>",
+        "ledtrad": "<p>Draget leder till det barn som gav roten dess värde. Vilket av A, B och C är det?</p>",
         "alternativ": [
           {
             "txt": "Draget till A",
@@ -53187,7 +53187,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket värde får D?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">D är en MIN-nod</p><p>D = min(6, 2) = 2.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div>",
-        "ledtrad": "<p>Är D en MAX- eller en MIN-nod?</p>",
+        "ledtrad": "<p>D är en MIN-nod. Ta det minsta av dess två löv.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 2,
@@ -53208,7 +53208,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket värde får roten?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från löven till roten</p><p>C = min(4, 1) = 1.</p><p>D = min(6, 2) = 2.</p><p>A = max(1, 2) = 2.</p><p>E = min(3, 9) = 3.</p><p>F = min(5, 0) = 0.</p><p>B = max(3, 0) = 3.</p><p>R = min(2, 3) = 2.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div>",
-        "ledtrad": "<p>Arbeta från löven och uppåt.</p>",
+        "ledtrad": "<p>Räkna nerifrån: C–F är MIN, A och B är MAX och roten är MIN.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 2,
@@ -53229,7 +53229,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket drag väljer roten?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Roten väljer det minsta värdet</p><p>A ger 2, B ger 3.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Draget till A.</p><ul><li><strong>Draget till A:</strong> A har värdet 2, det minsta av rotens barn.</li><li><strong>Draget till B:</strong> B har värdet 3, men roten väljer det minsta värdet, 2.</li></ul></div>",
-        "ledtrad": "<p>Vilket av rotens barn ger rotens värde?</p>",
+        "ledtrad": "<p>Roten är MIN och går till det barn som har lägst värde, A eller B.</p>",
         "alternativ": [
           {
             "txt": "Draget till A",
@@ -53314,7 +53314,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket värde får A?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A är en MIN-nod</p><p>A = min(2, 4, 1) = 1.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1.</p></div>",
-        "ledtrad": "<p>Är A en MAX- eller en MIN-nod?</p>",
+        "ledtrad": "<p>A är MIN och har tre barn: C, D och ett löv. Bestäm C och D, som är MAX, och jämför med lövet.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 2,
@@ -53335,7 +53335,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket värde får roten?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från löven till roten</p><p>C = max(2, −3) = 2.</p><p>D = max(−1, 4) = 4.</p><p>A = min(2, 4, 1) = 1.</p><p>E = max(5, −2) = 5.</p><p>F = max(0, 3) = 3.</p><p>B = min(5, 3) = 3.</p><p>R = max(1, 3) = 3.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3.</p></div>",
-        "ledtrad": "<p>Arbeta från löven och uppåt.</p>",
+        "ledtrad": "<p>Bestäm A och B. B får sitt värde via E och F. Roten är MAX och tar det största av A och B.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 2,
@@ -53356,7 +53356,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket drag väljer roten?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Roten väljer det största värdet</p><p>A ger 1, B ger 3.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Draget till B.</p><ul><li><strong>Draget till A:</strong> A har värdet 1, men roten väljer det största värdet, 3.</li><li><strong>Draget till B:</strong> B har värdet 3, det största av rotens barn.</li></ul></div>",
-        "ledtrad": "<p>Vilket av rotens barn ger rotens värde?</p>",
+        "ledtrad": "<p>Vilket av A och B har samma värde som roten? Draget går dit.</p>",
         "alternativ": [
           {
             "txt": "Draget till A",
@@ -53442,7 +53442,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket värde får roten?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gren för gren</p><p>A = min(5, 8) = 5.</p><p>B: efter L3 är α = 5 och β = 3, alltså α ≥ β. L4 beskärs. B blir högst 3.</p><p>C = min(6, 4) = 4.</p><p>R: barnen ger 5, högst 3, 4. R = 5.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5.</p></div>",
-        "ledtrad": "<p>Bestäm först rotens första barn helt.</p>",
+        "ledtrad": "<p>A, B och C är MIN-noder med två löv var. Bestäm dem och låt roten, som är MAX, välja det största.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -53463,7 +53463,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Hur många löv beskärs?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I B efter L3: α = 5 ≥ β = 3</p><p>L4 beskärs.</p></li><li><p class=\"facit-rubrik\">Räkna</p><p>L4: 1 löv.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1.</p></div>",
-        "ledtrad": "<p>Leta efter noder där α ≥ β innan alla barn är undersökta.</p>",
+        "ledtrad": "<p>Efter A vet roten vad den minst får. Gå igenom B och C och se om någon av dem kan avbrytas efter första lövet.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 4,
@@ -53579,7 +53579,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket värde får roten?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gren för gren</p><p>C = max(6, 1) = 6.</p><p>D: efter L3 är α = 7 och β = 6, alltså α ≥ β. L4 beskärs. D blir minst 7.</p><p>A: barnen ger 6, minst 7. A = 6.</p><p>E = max(4, 4) = 4.</p><p>B: efter E är α = 6 och β = 4, alltså α ≥ β. Grenen till F (L7, L8) beskärs. B blir högst 4.</p><p>R: barnen ger 6, högst 4. R = 6.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6.</p></div>",
-        "ledtrad": "<p>Bestäm först rotens första barn helt.</p>",
+        "ledtrad": "<p>Under roten finns två MIN-noder, A och B, som har två MAX-barn var. Bestäm C–F, sedan A och B och sist roten.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 2,
@@ -53600,7 +53600,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Hur många löv beskärs?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I D efter L3: α = 7 ≥ β = 6</p><p>L4 beskärs.</p></li><li><p class=\"facit-rubrik\">I B efter E: α = 6 ≥ β = 4</p><p>Grenen till F (L7, L8) beskärs.</p></li><li><p class=\"facit-rubrik\">Räkna</p><p>L4, L7, L8: 3 löv.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3.</p></div>",
-        "ledtrad": "<p>Leta efter noder där α ≥ β innan alla barn är undersökta.</p>",
+        "ledtrad": "<p>Kontrollera två ställen: när D har sett sitt första löv, kan A fortfarande välja D? När E är klar, kan B bli bättre än A för roten? Räkna sedan löven som hoppas över.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 4,
@@ -53695,7 +53695,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket värde får roten?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gren för gren</p><p>A = max(2, 6, 4) = 6.</p><p>B: efter L4 är α = 7 och β = 6, alltså α ≥ β. L5 beskärs. B blir minst 7.</p><p>C: efter L6 är α = 8 och β = 6, alltså α ≥ β. L7 och L8 beskärs. C blir minst 8.</p><p>R: barnen ger 6, minst 7, minst 8. R = 6.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6.</p></div>",
-        "ledtrad": "<p>Bestäm först rotens första barn helt.</p>",
+        "ledtrad": "<p>A, B och C är MAX-noder. Ta det största lövet i varje och låt roten, som är MIN, välja det minsta.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 2,
@@ -53716,7 +53716,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Hur många löv beskärs?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I B efter L4: α = 7 ≥ β = 6</p><p>L5 beskärs.</p></li><li><p class=\"facit-rubrik\">I C efter L6: α = 8 ≥ β = 6</p><p>L7 och L8 beskärs.</p></li><li><p class=\"facit-rubrik\">Räkna</p><p>L5, L7, L8: 3 löv.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3.</p></div>",
-        "ledtrad": "<p>Leta efter noder där α ≥ β innan alla barn är undersökta.</p>",
+        "ledtrad": "<p>Efter A vet roten att den får högst A:s värde. En MAX-nod kan avbrytas så fort ett löv är minst lika stort. Gå igenom B och C.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 4,
@@ -53737,7 +53737,7 @@ window.BANKAI = [
       {
         "fraga": "<p>I vilken nod sker den första beskärningen?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Följ sökningen från vänster</p><p>Första gången α ≥ β blir sant är i B, efter L4: α = 7 och β = 6.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Noden B.</p><ul><li><strong>Noden A:</strong> När A undersöks finns ännu inget tidigare drag vid roten att jämföra med. Alla löv under A behöver därför läsas.</li><li><strong>Noden B:</strong> Efter L4 är α ≥ β i B.</li><li><strong>Noden C:</strong> Vid C går det att hoppa över löv, men redan i B har gränserna mötts. Följ vad som händer direkt efter L4.</li></ul></div>",
-        "ledtrad": "<p>Gå igenom löven från vänster och uppdatera α och β efter varje löv.</p>",
+        "ledtrad": "<p>A undersöks alltid helt. I vilken nod är ett löv för första gången minst lika stort som A:s värde?</p>",
         "alternativ": [
           {
             "txt": "Noden A",
@@ -53826,7 +53826,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket värde får C?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">C är en MIN-nod</p><p>C = min(5, 7) = 5.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5.</p></div>",
-        "ledtrad": "<p>Är C en MAX- eller en MIN-nod?</p>",
+        "ledtrad": "<p>C är en MIN-nod längst till höger. Ta det minsta av dess två löv.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -53847,7 +53847,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket värde får roten?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från löven till roten</p><p>A = min(4, 8) = 4.</p><p>B = min(6, 2, 9) = 2.</p><p>C = min(5, 7) = 5.</p><p>R = max(4, 2, 5) = 5.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5.</p></div>",
-        "ledtrad": "<p>Arbeta från löven och uppåt.</p>",
+        "ledtrad": "<p>Bestäm A, B och C. B har tre löv. Roten, som är MAX, tar det största av de tre.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 2,
@@ -53868,7 +53868,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket drag väljer roten?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Roten väljer det största värdet</p><p>A ger 4, B ger 2, C ger 5.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Draget till C.</p><ul><li><strong>Draget till A:</strong> A har värdet 4, men roten väljer det största värdet, 5.</li><li><strong>Draget till B:</strong> B har värdet 2, men roten väljer det största värdet, 5.</li><li><strong>Draget till C:</strong> C har värdet 5, det största av rotens barn.</li></ul></div>",
-        "ledtrad": "<p>Vilket av rotens barn ger rotens värde?</p>",
+        "ledtrad": "<p>Roten väljer draget till det barn som har högst värde.</p>",
         "alternativ": [
           {
             "txt": "Draget till A",
@@ -53979,7 +53979,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket värde får roten?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från löven till roten</p><p>C = min(3, 7) = 3.</p><p>D = min(6, 1) = 1.</p><p>A = max(3, 1) = 3.</p><p>E = min(8, 2) = 2.</p><p>F = min(4, 5) = 4.</p><p>B = max(2, 4) = 4.</p><p>R = min(3, 4) = 3.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3.</p></div>",
-        "ledtrad": "<p>Arbeta från löven och uppåt.</p>",
+        "ledtrad": "<p>Börja med MIN-noderna C–F längst ned, sedan A och B, som är MAX. Roten är MIN.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 2,
@@ -54000,7 +54000,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket drag väljer roten?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Roten väljer det minsta värdet</p><p>A ger 3, B ger 4.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Draget till A.</p><ul><li><strong>Draget till A:</strong> A har värdet 3, det minsta av rotens barn.</li><li><strong>Draget till B:</strong> B har värdet 4, men roten väljer det minsta värdet, 3.</li></ul></div>",
-        "ledtrad": "<p>Vilket av rotens barn ger rotens värde?</p>",
+        "ledtrad": "<p>MIN i roten vill att MAX får så lite som möjligt. Gå till det av A och B som ger minst.</p>",
         "alternativ": [
           {
             "txt": "Draget till A",
@@ -54197,7 +54197,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket värde får roten?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gren för gren</p><p>A = min(4, 7) = 4.</p><p>B: efter L3 är α = 4 och β = 2, alltså α ≥ β. L4 beskärs. B blir högst 2.</p><p>C = min(5, 3) = 3.</p><p>D = min(6, 9) = 6.</p><p>R: barnen ger 4, högst 2, 3, 6. R = 6.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6.</p></div>",
-        "ledtrad": "<p>Bestäm först rotens första barn helt.</p>",
+        "ledtrad": "<p>Roten har fyra MIN-barn, A–D. Bestäm det minsta lövet i varje och låt roten välja det största. Glöm inte D längst till höger.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 2,
@@ -54218,7 +54218,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Hur många löv utvärderas inte?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I B efter L3: α = 4 ≥ β = 2</p><p>L4 beskärs.</p></li><li><p class=\"facit-rubrik\">Räkna</p><p>L4: 1 av 8 löv.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1.</p></div>",
-        "ledtrad": "<p>Leta efter noder där α ≥ β innan alla barn är undersökta.</p>",
+        "ledtrad": "<p>α i roten växer när ett nytt barn blir bättre. Jämför varje nods första löv med det bästa roten har hittills, inte bara med A.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 4,
@@ -54313,7 +54313,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket värde får roten?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gren för gren</p><p>A = max(3, 6) = 6.</p><p>B: efter L3 är α = 7 och β = 6, alltså α ≥ β. L4 beskärs. B blir minst 7.</p><p>C = max(2, 5) = 5.</p><p>R: barnen ger 6, minst 7, 5. R = 5.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5.</p></div>",
-        "ledtrad": "<p>Bestäm först rotens första barn helt.</p>",
+        "ledtrad": "<p>A, B och C är MAX-noder med två löv var. Ta det största i varje och låt roten välja det minsta. Det sista barnet kan ändra valet.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -54334,7 +54334,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Hur många löv utvärderas inte?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I B efter L3: α = 7 ≥ β = 6</p><p>L4 beskärs.</p></li><li><p class=\"facit-rubrik\">Räkna</p><p>L4: 1 av 6 löv.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1.</p></div>",
-        "ledtrad": "<p>Leta efter noder där α ≥ β innan alla barn är undersökta.</p>",
+        "ledtrad": "<p>β i roten sjunker när ett barn blir lägre. Jämför B:s och C:s första löv med det lägsta roten har hittills.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 4,
@@ -54450,7 +54450,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket värde får roten?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gren för gren</p><p>D = max(2, 5) = 5.</p><p>E: efter L3 är α = 6 och β = 5, alltså α ≥ β. L4 beskärs. E blir minst 6.</p><p>A: barnen ger 5, minst 6. A = 5.</p><p>F = max(7, 3) = 7.</p><p>G = max(4, 8) = 8.</p><p>B = min(7, 8) = 7.</p><p>H = max(1, 9) = 9.</p><p>I = max(6, 2) = 6.</p><p>C = min(9, 6) = 6.</p><p>R = max(5, 7, 6) = 7.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7.</p></div>",
-        "ledtrad": "<p>Bestäm först rotens första barn helt.</p>",
+        "ledtrad": "<p>Under roten finns tre MIN-noder, A, B och C, som har två MAX-barn var. Bestäm de sex MAX-noderna först.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 3,
@@ -54471,7 +54471,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Hur många löv utvärderas inte?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I E efter L3: α = 6 ≥ β = 5</p><p>L4 beskärs.</p></li><li><p class=\"facit-rubrik\">Räkna</p><p>L4: 1 av 12 löv.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1.</p></div>",
-        "ledtrad": "<p>Leta efter noder där α ≥ β innan alla barn är undersökta.</p>",
+        "ledtrad": "<p>Inne i A: när E har sett L3, kan A fortfarande vilja välja E? Gör samma kontroll i B och C med α från roten.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 5,
@@ -55055,7 +55055,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket värde får roten?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">MIN väljer i A och B</p><p>A = min(9, 1) = 1. B = min(4, 6) = 4.</p></li><li><p class=\"facit-rubrik\">MAX väljer i roten</p><p>R = max(1, 4) = 4.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4.</p></div>",
-        "ledtrad": "<p>Bestäm A och B först.</p>",
+        "ledtrad": "<p>A och B är MIN och tar sitt minsta löv. Lägg märke till att A har både det största och det minsta lövet. Roten är MAX.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -55189,7 +55189,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket värde får roten?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från löven till roten</p><p>D = max(3, −2) = 3.</p><p>E = max(4, 1) = 4.</p><p>A = min(3, 4) = 3.</p><p>F = max(−5, 6) = 6.</p><p>G = max(2, 0) = 2.</p><p>B = min(6, 2) = 2.</p><p>H = max(1, 7) = 7.</p><p>I = max(−3, 8) = 8.</p><p>C = min(7, 8) = 7.</p><p>R = max(3, 2, 7) = 7.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7.</p></div>",
-        "ledtrad": "<p>Arbeta från löven och uppåt.</p>",
+        "ledtrad": "<p>Börja med MAX-noderna D–I längst ned. A, B och C är MIN och tar det minsta av sina två barn. Roten är MAX.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 2,
@@ -55210,7 +55210,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket drag väljer roten?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Roten väljer det största värdet</p><p>A ger 3, B ger 2, C ger 7.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Draget till C.</p><ul><li><strong>Draget till A:</strong> A har värdet 3, men roten väljer det största värdet, 7.</li><li><strong>Draget till B:</strong> B har värdet 2, men roten väljer det största värdet, 7.</li><li><strong>Draget till C:</strong> C har värdet 7, det största av rotens barn.</li></ul></div>",
-        "ledtrad": "<p>Vilket av rotens barn ger rotens värde?</p>",
+        "ledtrad": "<p>Roten går till det av A, B och C som har högst värde.</p>",
         "alternativ": [
           {
             "txt": "Draget till A",
@@ -55321,7 +55321,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket värde får roten?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från löven till roten</p><p>C = min(5, 2) = 2.</p><p>D = min(1, 4) = 1.</p><p>A = max(2, 1) = 2.</p><p>E = min(3, 6) = 3.</p><p>F = min(7, 0) = 0.</p><p>B = max(3, 0) = 3.</p><p>R = min(2, 3) = 2.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div>",
-        "ledtrad": "<p>Arbeta från löven och uppåt.</p>",
+        "ledtrad": "<p>C–F är MIN-noder och tar sitt minsta löv. A och B är MAX och tar det största av sina barn. Roten är MIN.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 2,
@@ -55342,7 +55342,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket drag väljer roten?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Roten väljer det minsta värdet</p><p>A ger 2, B ger 3.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Draget till A.</p><ul><li><strong>Draget till A:</strong> A har värdet 2, det minsta av rotens barn.</li><li><strong>Draget till B:</strong> B har värdet 3, men roten väljer det minsta värdet, 2.</li></ul></div>",
-        "ledtrad": "<p>Vilket av rotens barn ger rotens värde?</p>",
+        "ledtrad": "<p>Vilket av A och B har lägst värde? Roten, som är MIN, väljer det draget.</p>",
         "alternativ": [
           {
             "txt": "Draget till A",
@@ -55467,7 +55467,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket värde har slutläget som spelet når, alltså rotens värde?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A och B</p><p>A = min(8, 6) = 6. B = min(7, 5) = 5.</p></li><li><p class=\"facit-rubrik\">Roten</p><p>R = max(6, 5) = 6.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6.</p></div>",
-        "ledtrad": "<p>Arbeta från löven och uppåt.</p>",
+        "ledtrad": "<p>Bestäm C–F (MAX), sedan A och B (MIN) och sist roten (MAX). Rotens värde är det slutläge som spelet når när båda spelar bra.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 2,
@@ -55560,7 +55560,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket värde får roten?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båda dragen ger −1</p><p>A = −1. B = −1, eftersom MIN tar den sista stickan.</p></li><li><p class=\"facit-rubrik\">Roten</p><p>R = max(−1, −1) = −1.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> −1.</p></div>",
-        "ledtrad": "<p>Bestäm A och B först.</p>",
+        "ledtrad": "<p>Följ trädet nerifrån. C är MAX:s tur med ett enda drag kvar, och A och B är MIN:s tur. Finns det ett drag för MAX där MIN inte kan vinna?</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 2,
@@ -55718,7 +55718,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket drag väljer roten?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Draget till B</p><p>B ger 6, mer än A (2), C (1) och D (3).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Draget till B.</p><ul><li><strong>Draget till A:</strong> A har värdet 2, eftersom MIN väljer 2 före 7.</li><li><strong>Draget till B:</strong> B har värdet 6, det största av de fyra.</li><li><strong>Draget till C:</strong> C har värdet 1, lägst av alla.</li><li><strong>Draget till D:</strong> D innehåller lövet 9, men MIN väljer 3.</li></ul></div>",
-        "ledtrad": "<p>Vilket av rotens barn ger rotens värde?</p>",
+        "ledtrad": "<p>Bestäm A, B, C och D, som är MIN. Roten väljer draget till det barn som har högst värde.</p>",
         "alternativ": [
           {
             "txt": "Draget till A",
@@ -55813,7 +55813,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket värde får roten?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">MIN-noderna</p><p>A = min(3, 6) = 3. B = min(5, 7) = 5.</p></li><li><p class=\"facit-rubrik\">Roten</p><p>R = max(3, 5) = 5.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5.</p></div>",
-        "ledtrad": "<p>Bestäm A och B först.</p>",
+        "ledtrad": "<p>A och B är MIN-noder. Ta det minsta lövet i var och en och sedan det största av dem.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -56077,7 +56077,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket värde får A?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A är en MIN-nod</p><p>A = min(4, 9) = 4.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4.</p></div>",
-        "ledtrad": "<p>MIN väljer minsta värdet.</p>",
+        "ledtrad": "<p>Titta på triangeln vid A: den pekar nedåt. Vilket av L1 och L2 väljer A då?</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -56438,7 +56438,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Kan B få ett värde som är större än 3?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">B är en MIN-nod och blir högst 3</p><p>B är en MIN-nod. MIN väljer 3 eller något ännu mindre, så B blir högst 3.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, B blir högst 3.</p><ul><li><strong>Nej, B blir högst 3:</strong> MIN väljer aldrig något större än det minsta värdet den redan har.</li><li><strong>Ja, om L4 är större än 3:</strong> Ett större L4 väljs inte av MIN, så B blir ändå 3.</li><li><strong>Ja, B blir 9:</strong> MIN väljer det minsta värdet, inte det största.</li><li><strong>Det går inte att säga:</strong> MIN kan bara välja 3 eller mindre.</li></ul></div>",
-        "ledtrad": "<p>Väljer MIN största eller minsta värdet?</p>",
+        "ledtrad": "<p>B är en MIN-nod och har redan sett L3. Kan det minsta värdet bli större när fler löv läggs till?</p>",
         "alternativ": [
           {
             "txt": "Nej, B blir högst 3",
@@ -56730,7 +56730,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket värde får A?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A är en MIN-nod</p><p>A = min(6, 7) = 6.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6.</p></div>",
-        "ledtrad": "<p>MIN väljer minsta värdet.</p>",
+        "ledtrad": "<p>A är MIN och har löven L1 och L2. Vilket väljer A?</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -56977,7 +56977,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket värde får A?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A är en MIN-nod</p><p>A = min(4, 6) = 4.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4.</p></div>",
-        "ledtrad": "<p>MIN väljer minsta värdet.</p>",
+        "ledtrad": "<p>Inledningen säger vad A får. Kontrollera själv med A:s två löv, L1 och L2.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -57068,7 +57068,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket värde får C?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">C är en MIN-nod</p><p>C = min(−1, 3) = −1.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> −1.</p></div>",
-        "ledtrad": "<p>Är C en MAX- eller en MIN-nod?</p>",
+        "ledtrad": "<p>C är motspelarens drag (MIN). Vilket av de två löven ger MAX minst poäng? Se upp med minustecknet.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -57089,7 +57089,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket värde får roten?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från löven till roten</p><p>A = min(8, −5) = −5.</p><p>B = min(6, −2) = −2.</p><p>C = min(−1, 3) = −1.</p><p>R = max(−5, −2, −1) = −1.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> −1.</p></div>",
-        "ledtrad": "<p>Arbeta från löven och uppåt.</p>",
+        "ledtrad": "<p>Bestäm A, B och C. MAX i roten tar det största värdet, även om alla är negativa.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 2,
@@ -57110,7 +57110,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket drag väljer roten?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Roten väljer det största värdet</p><p>A ger −5, B ger −2, C ger −1.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Draget till C.</p><ul><li><strong>Draget till A:</strong> A har värdet −5, men roten väljer det största värdet, −1.</li><li><strong>Draget till B:</strong> B har värdet −2, men roten väljer det största värdet, −1.</li><li><strong>Draget till C:</strong> C har värdet −1, det största av rotens barn.</li></ul></div>",
-        "ledtrad": "<p>Vilket av rotens barn ger rotens värde?</p>",
+        "ledtrad": "<p>MAX väljer draget som ger minst förlust. Vilket av A, B och C har det största värdet?</p>",
         "alternativ": [
           {
             "txt": "Draget till A",
@@ -57199,7 +57199,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket värde får A?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A är en MAX-nod</p><p>A = max(−5, −3, −2) = −2.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> −2.</p></div>",
-        "ledtrad": "<p>Är A en MAX- eller en MIN-nod?</p>",
+        "ledtrad": "<p>A är datorns drag (MAX) och har tre löv. Vilket av de negativa talen är störst?</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -57220,7 +57220,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket värde får roten?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från löven till roten</p><p>A = max(−5, −3, −2) = −2.</p><p>B = max(−9, −8, 7) = 7.</p><p>R = min(−2, 7) = −2.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> −2.</p></div>",
-        "ledtrad": "<p>Arbeta från löven och uppåt.</p>",
+        "ledtrad": "<p>Bestäm A och B, som är datorns drag. Roten är motståndarens drag (MIN) och tar det lägsta av dem.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 2,
@@ -57241,7 +57241,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket drag väljer roten?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Roten väljer det minsta värdet</p><p>A ger −2, B ger 7.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Draget till A.</p><ul><li><strong>Draget till A:</strong> A har värdet −2, det minsta av rotens barn.</li><li><strong>Draget till B:</strong> B har värdet 7, men roten väljer det minsta värdet, −2.</li></ul></div>",
-        "ledtrad": "<p>Vilket av rotens barn ger rotens värde?</p>",
+        "ledtrad": "<p>Motståndaren i roten vill att datorns bedömning blir så låg som möjligt. Vilket av A och B ger det?</p>",
         "alternativ": [
           {
             "txt": "Draget till A",
@@ -57325,7 +57325,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket värde får D?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">D är en MAX-nod</p><p>D = max(−8, −3) = −3.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> −3.</p></div>",
-        "ledtrad": "<p>Är D en MAX- eller en MIN-nod?</p>",
+        "ledtrad": "<p>D är MAX och har två negativa löv. Vilket av dem är störst?</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 2,
@@ -57346,7 +57346,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket värde får roten?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från löven till roten</p><p>C = max(5, 2) = 5.</p><p>D = max(−8, −3) = −3.</p><p>A = min(5, −3) = −3.</p><p>E = max(9, 4) = 9.</p><p>F = max(0, 1) = 1.</p><p>B = min(9, 1) = 1.</p><p>R = max(−3, 1) = 1.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1.</p></div>",
-        "ledtrad": "<p>Arbeta från löven och uppåt.</p>",
+        "ledtrad": "<p>Bestäm C, D, E och F, som är MAX. A och B är MIN och tar det minsta av sina barn. Roten är MAX.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 2,
@@ -57367,7 +57367,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket drag väljer roten?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Roten väljer det största värdet</p><p>A ger −3, B ger 1.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Draget till B.</p><ul><li><strong>Draget till A:</strong> A har värdet −3, men roten väljer det största värdet, 1.</li><li><strong>Draget till B:</strong> B har värdet 1, det största av rotens barn.</li></ul></div>",
-        "ledtrad": "<p>Vilket av rotens barn ger rotens värde?</p>",
+        "ledtrad": "<p>Roten väljer det av A och B som ger MAX flest poäng i kortspelet.</p>",
         "alternativ": [
           {
             "txt": "Draget till A",
@@ -57451,7 +57451,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket värde får D?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">D är en MIN-nod</p><p>D = min(3, −6) = −6.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> −6.</p></div>",
-        "ledtrad": "<p>Är D en MAX- eller en MIN-nod?</p>",
+        "ledtrad": "<p>D är MIN och tar det minsta av sina två löv. Ett negativt tal är mindre än ett positivt.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 2,
@@ -57472,7 +57472,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket värde får roten?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från löven till roten</p><p>C = min(8, −4) = −4.</p><p>D = min(3, −6) = −6.</p><p>A = max(−4, −6) = −4.</p><p>E = min(5, 2) = 2.</p><p>F = min(−2, −3) = −3.</p><p>B = max(2, −3) = 2.</p><p>R = min(−4, 2) = −4.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> −4.</p></div>",
-        "ledtrad": "<p>Arbeta från löven och uppåt.</p>",
+        "ledtrad": "<p>Bestäm C, D, E och F, som är MIN. A och B är MAX och roten är MIN.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 2,
@@ -57493,7 +57493,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket drag väljer roten?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Roten väljer det minsta värdet</p><p>A ger −4, B ger 2.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Draget till A.</p><ul><li><strong>Draget till A:</strong> A har värdet −4, det minsta av rotens barn.</li><li><strong>Draget till B:</strong> B har värdet 2, men roten väljer det minsta värdet, −4.</li></ul></div>",
-        "ledtrad": "<p>Vilket av rotens barn ger rotens värde?</p>",
+        "ledtrad": "<p>Roten är MIN, alltså spelagentens motspelare. Den går till det av A och B som är sämst för MAX.</p>",
         "alternativ": [
           {
             "txt": "Draget till A",
@@ -57578,7 +57578,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket värde får A?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A är en MIN-nod</p><p>A = min(7, 9) = 7.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7.</p></div>",
-        "ledtrad": "<p>Väljer MIN största eller minsta värdet?</p>",
+        "ledtrad": "<p>A är MIN, alltså den elev som vill att MAX vinner så lite som möjligt. Jämför L1 och L2.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -57599,7 +57599,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Behöver lövet L4 undersökas?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">B är en MIN-nod: B blir högst 6</p><p>MIN väljer 6 eller något mindre.</p></li><li><p class=\"facit-rubrik\">Jämför med A = 7</p><p>B kan inte bli bättre för MAX än A.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, roten väljer A vad L4 än är.</p><ul><li><strong>Nej, roten väljer A vad L4 än är:</strong> B blir högst 6, så B kan inte bli bättre för MAX än A = 7.</li><li><strong>Ja, L4 kan ändra vilket drag roten väljer:</strong> B blir högst 6, och det kan aldrig slå A = 7 för MAX. L4 behövs inte.</li></ul></div>",
-        "ledtrad": "<p>Jämför det bästa B kan ge MAX med A.</p>",
+        "ledtrad": "<p>B är MIN. Hur stort kan B bli när L3 = 6 redan finns? Jämför med A.</p>",
         "alternativ": [
           {
             "txt": "Nej, roten väljer A vad L4 än är",
@@ -57631,7 +57631,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket värde får roten?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rotens val</p><p>A = 7, B = 3. Roten får 7.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7.</p></div>",
-        "ledtrad": "<p>MAX väljer det största värdet.</p>",
+        "ledtrad": "<p>Roten är MAX och väljer mellan A och B. B ger aldrig mer än L3.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -57704,7 +57704,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket värde får A?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A är en MAX-nod</p><p>A = max(3, 7) = 7.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7.</p></div>",
-        "ledtrad": "<p>Väljer MAX största eller minsta värdet?</p>",
+        "ledtrad": "<p>A är MAX, alltså datorns drag. Datorn väljer den högsta bedömningen av L1 och L2.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -57725,7 +57725,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Behöver lövet L4 undersökas?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">B är en MAX-nod: B blir minst 9</p><p>MAX väljer 9 eller något större.</p></li><li><p class=\"facit-rubrik\">Jämför med A = 7</p><p>B kan inte bli bättre för MIN än A.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, roten väljer A vad L4 än är.</p><ul><li><strong>Nej, roten väljer A vad L4 än är:</strong> B blir minst 9, så B kan inte bli bättre för MIN än A = 7.</li><li><strong>Ja, L4 kan ändra vilket drag roten väljer:</strong> B blir minst 9, och det kan aldrig slå A = 7 för MIN. L4 behövs inte.</li></ul></div>",
-        "ledtrad": "<p>Jämför det bästa B kan ge MIN med A.</p>",
+        "ledtrad": "<p>B är MAX och har redan sett L3 = 9. Vill människan i roten, som är MIN, då någonsin välja B?</p>",
         "alternativ": [
           {
             "txt": "Nej, roten väljer A vad L4 än är",
@@ -57757,7 +57757,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket värde får roten?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rotens val</p><p>A = 7, B = 9. Roten får 7.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7.</p></div>",
-        "ledtrad": "<p>MIN väljer det minsta värdet.</p>",
+        "ledtrad": "<p>Roten är människans drag (MIN). Människan väljer det lägsta av A och B.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -57830,7 +57830,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket värde får A?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A är en MIN-nod</p><p>A = min(8, 5) = 5.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5.</p></div>",
-        "ledtrad": "<p>Väljer MIN största eller minsta värdet?</p>",
+        "ledtrad": "<p>A är motståndarens drag (MIN). Vilket av L1 och L2 ger MAX minst poäng?</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -57851,7 +57851,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Behöver lövet L4 undersökas?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">B är en MIN-nod: B blir högst 3</p><p>MIN väljer 3 eller något mindre.</p></li><li><p class=\"facit-rubrik\">Jämför med A = 5</p><p>B kan inte bli bättre för MAX än A.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, roten väljer A vad L4 än är.</p><ul><li><strong>Nej, roten väljer A vad L4 än är:</strong> B blir högst 3, så B kan inte bli bättre för MAX än A = 5.</li><li><strong>Ja, L4 kan ändra vilket drag roten väljer:</strong> B blir högst 3, och det kan aldrig slå A = 5 för MAX. L4 behövs inte.</li></ul></div>",
-        "ledtrad": "<p>Jämför det bästa B kan ge MAX med A.</p>",
+        "ledtrad": "<p>Efter L3 vet du att B ger MAX högst 3 poäng. Jämför med vad A ger.</p>",
         "alternativ": [
           {
             "txt": "Nej, roten väljer A vad L4 än är",
@@ -57883,7 +57883,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket värde får roten?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rotens val</p><p>A = 5, B = 2. Roten får 5.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5.</p></div>",
-        "ledtrad": "<p>MAX väljer det största värdet.</p>",
+        "ledtrad": "<p>Spelagenten i roten är MAX och tar det barn som ger flest poäng.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -57956,7 +57956,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket värde får A?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A är en MAX-nod</p><p>A = max(1, 3) = 3.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3.</p></div>",
-        "ledtrad": "<p>Väljer MAX största eller minsta värdet?</p>",
+        "ledtrad": "<p>A är MAX-robotens drag. Vilket av L1 och L2 ger flest poäng?</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -57977,7 +57977,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Behöver lövet L4 undersökas?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">B är en MAX-nod: B blir minst 4</p><p>MAX väljer 4 eller något större.</p></li><li><p class=\"facit-rubrik\">Jämför med A = 3</p><p>B kan inte bli bättre för MIN än A.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, roten väljer A vad L4 än är.</p><ul><li><strong>Nej, roten väljer A vad L4 än är:</strong> B blir minst 4, så B kan inte bli bättre för MIN än A = 3.</li><li><strong>Ja, L4 kan ändra vilket drag roten väljer:</strong> B blir minst 4, och det kan aldrig slå A = 3 för MIN. L4 behövs inte.</li></ul></div>",
-        "ledtrad": "<p>Jämför det bästa B kan ge MIN med A.</p>",
+        "ledtrad": "<p>Efter L3 vet du att B ger minst 4 poäng. Vill MIN-roboten i roten välja B då?</p>",
         "alternativ": [
           {
             "txt": "Nej, roten väljer A vad L4 än är",
@@ -58009,7 +58009,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket värde får roten?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rotens val</p><p>A = 3, B = 6. Roten får 3.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3.</p></div>",
-        "ledtrad": "<p>MIN väljer det minsta värdet.</p>",
+        "ledtrad": "<p>MIN-roboten i roten väljer det barn som ger MAX minst poäng.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -58082,7 +58082,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket värde får A?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A är en MIN-nod</p><p>A = min(3, 7) = 3.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3.</p></div>",
-        "ledtrad": "<p>Väljer MIN största eller minsta värdet?</p>",
+        "ledtrad": "<p>A är MIN och har löven L1 och L2. Spelagentens motståndare väljer det som är sämst för MAX.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -58103,7 +58103,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket värde får roten?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Barnens värden med minimax</p><p>A = 3, B = 2, C = 5.</p></li><li><p class=\"facit-rubrik\">MAX i roten</p><p>Roten = max av dem = 5. Alfa–beta ger samma värde.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5.</p></div>",
-        "ledtrad": "<p>Bestäm varje barns värde och välj sedan som roten.</p>",
+        "ledtrad": "<p>Bestäm A, B och C, de tre MIN-noderna, och låt roten, som är MAX, välja.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -58124,7 +58124,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Får roten samma värde med alfa–beta som med vanlig minimax?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beskärning ändrar inte rotens värde</p><p>Alfa–beta hoppar bara över grenar som inte kan påverka rotens val. Värdet blir detsamma som med minimax.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, beskärningen ändrar aldrig rotens värde.</p><ul><li><strong>Ja, beskärningen ändrar aldrig rotens värde:</strong> Bara grenar som inte kan påverka resultatet hoppas över.</li><li><strong>Nej, alfa–beta ger ett högre värde:</strong> Alfa–beta ger samma värde, men snabbare.</li><li><strong>Nej, alfa–beta ger ett lägre värde:</strong> Beskärningen tar inte bort något som kunde ha ändrat svaret.</li><li><strong>Det beror på hur många löv som beskärs:</strong> Värdet är detsamma oavsett hur mycket som beskärs.</li></ul></div>",
-        "ledtrad": "<p>Vad gör alfa–beta jämfört med vanlig minimax?</p>",
+        "ledtrad": "<p>Beskärningen hoppar bara över löv som inte kan påverka rotens val. Kan rotens värde då bli ett annat?</p>",
         "alternativ": [
           {
             "txt": "Ja, beskärningen ändrar aldrig rotens värde",
@@ -58220,7 +58220,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket värde får A?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A är en MAX-nod</p><p>A = max(4, 1) = 4.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4.</p></div>",
-        "ledtrad": "<p>Väljer MAX största eller minsta värdet?</p>",
+        "ledtrad": "<p>I kortspelet är A ett MAX-drag. Välj det största av L1 och L2.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -58241,7 +58241,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket värde får roten?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Barnens värden med minimax</p><p>A = 4, B = 6, C = 8.</p></li><li><p class=\"facit-rubrik\">MIN i roten</p><p>Roten = min av dem = 4. Alfa–beta ger samma värde.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4.</p></div>",
-        "ledtrad": "<p>Bestäm varje barns värde och välj sedan som roten.</p>",
+        "ledtrad": "<p>Bestäm A, B och C, de tre MAX-noderna, och låt roten, som är MIN, välja.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -58262,7 +58262,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vad är syftet med att beskära grenar?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Spara arbete</p><p>Grenar som inte kan ändra rotens val behöver inte undersökas. Sökningen blir snabbare med samma svar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Att slippa undersöka grenar som inte kan ändra rotens val.</p><ul><li><strong>Att slippa undersöka grenar som inte kan ändra rotens val:</strong> Det sparar tid utan att ändra svaret.</li><li><strong>Att hitta ett bättre värde än minimax:</strong> Värdet blir detsamma som med minimax.</li><li><strong>Att ta bort de drag som är sämst för MAX:</strong> Det är inte dragen som tas bort, utan undersökningen av dem.</li><li><strong>Att göra trädet mindre innan spelet börjar:</strong> Trädet är detsamma. Det är sökningen som hoppar över delar.</li></ul></div>",
-        "ledtrad": "<p>Vad gör alfa–beta jämfört med vanlig minimax?</p>",
+        "ledtrad": "<p>Tänk på B: efter L3 var det klart att roten inte väljer B. Vad vann sökningen på att hoppa över L4?</p>",
         "alternativ": [
           {
             "txt": "Att slippa undersöka grenar som inte kan ändra rotens val",
@@ -58356,7 +58356,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket värde får A?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A är en MIN-nod</p><p>A = min(5, 9, 6) = 5.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5.</p></div>",
-        "ledtrad": "<p>Väljer MIN största eller minsta värdet?</p>",
+        "ledtrad": "<p>A är MIN och har tre löv. Luffarschacksdatorns motståndare väljer det lägsta.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -58377,7 +58377,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket värde får roten?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Barnens värden med minimax</p><p>A = 5, B = 2.</p></li><li><p class=\"facit-rubrik\">MAX i roten</p><p>Roten = max av dem = 5. Alfa–beta ger samma värde.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5.</p></div>",
-        "ledtrad": "<p>Bestäm varje barns värde och välj sedan som roten.</p>",
+        "ledtrad": "<p>Bestäm A och B, som båda är MIN, och låt roten, som är MAX, välja det största.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -58398,7 +58398,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilken metod bygger alfa–beta-beskärning på?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alfa–beta är minimax med beskärning</p><p>Alfa–beta räknar samma värden som minimax, men hoppar över grenar som inte kan påverka resultatet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Minimax.</p><ul><li><strong>Minimax:</strong> Alfa–beta är minimax där onödiga grenar hoppas över.</li><li><strong>Bredden först (BFS):</strong> BFS är en sökning efter en väg, inte en metod för spelträd.</li><li><strong>A*:</strong> A* söker en väg med en heuristik och används inte för spelträd.</li><li><strong>Girig bäst först:</strong> Girig bäst först söker en väg med h(n), inte ett bästa drag i ett spel.</li></ul></div>",
-        "ledtrad": "<p>Vad gör alfa–beta jämfört med vanlig minimax?</p>",
+        "ledtrad": "<p>Alfa–beta räknar fram samma värde i roten som den vanliga metoden för spelträd, men hoppar över grenar. Vad heter den metoden?</p>",
         "alternativ": [
           {
             "txt": "Minimax",
@@ -58494,7 +58494,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket värde får A?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A är en MIN-nod</p><p>A = min(4, 7) = 4.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4.</p></div>",
-        "ledtrad": "<p>Väljer MIN största eller minsta värdet?</p>",
+        "ledtrad": "<p>I brädspelet är A motspelarens drag. Motspelaren vill att MAX får så få poäng som möjligt. Jämför L1 och L2.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -58515,7 +58515,7 @@ window.BANKAI = [
       {
         "fraga": "<p>A har värdet 4. B:s första löv är L3 = 2. Behöver lövet L4 undersökas?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">B är en MIN-nod: B blir högst 2</p><p>MIN väljer 2 eller något mindre.</p></li><li><p class=\"facit-rubrik\">Jämför med A = 4</p><p>B kan inte bli bättre för MAX än A, så L4 behövs inte.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej.</p><ul><li><strong>Ja:</strong> B blir högst 2, och det kan aldrig slå A = 4 för MAX.</li><li><strong>Nej:</strong> B blir högst 2, så B kan inte bli bättre för MAX än A = 4.</li></ul></div>",
-        "ledtrad": "<p>Vad är det bästa B kan ge MAX, och är det bättre än A?</p>",
+        "ledtrad": "<p>B är MIN. Hur stort kan B högst bli när L3 = 2? Är det mer än A:s 4?</p>",
         "alternativ": [
           {
             "txt": "Ja",
@@ -58547,7 +58547,7 @@ window.BANKAI = [
       {
         "fraga": "<p>B beskärs efter L3 och ger inget bättre än A. Sökningen kommer till C och utvärderar L5 = 6. Behöver lövet L6 undersökas?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det bästa MAX har hittills</p><p>Bästa av A och B för MAX: 4.</p></li><li><p class=\"facit-rubrik\">C blir högst 6</p><p>C kan fortfarande bli bättre än 4, så L6 måste undersökas.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja.</p><ul><li><strong>Ja:</strong> C kan bli bättre för MAX än 4, beroende på L6.</li><li><strong>Nej:</strong> 6 är bättre för MAX än 4, så C kan fortfarande vinna.</li></ul></div>",
-        "ledtrad": "<p>Jämför det bästa C kan ge med det bästa MAX redan har.</p>",
+        "ledtrad": "<p>C är MIN, så efter L5 = 6 kan C bli högst 6. Är det fortfarande mer än MAX redan har från A?</p>",
         "alternativ": [
           {
             "txt": "Ja",
@@ -58579,7 +58579,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket värde får roten?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Barnens värden med minimax</p><p>A = 4, B = 2, C = 5.</p></li><li><p class=\"facit-rubrik\">MAX i roten</p><p>Roten får 5.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5.</p></div>",
-        "ledtrad": "<p>MAX väljer det största värdet.</p>",
+        "ledtrad": "<p>Roten är MAX. Jämför A, det bästa B kan ge och C:s värde efter båda löven.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -58657,7 +58657,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket värde får A?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A är en MIN-nod</p><p>A = min(3, 8) = 3.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3.</p></div>",
-        "ledtrad": "<p>Väljer MIN största eller minsta värdet?</p>",
+        "ledtrad": "<p>A är kortspelsmotståndarens drag (MIN). Ta det lägsta av L1 och L2.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -58678,7 +58678,7 @@ window.BANKAI = [
       {
         "fraga": "<p>A har värdet 3. B:s första löv är L3 = 5. Behöver lövet L4 undersökas?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">B är en MIN-nod: B blir högst 5</p><p>MIN väljer 5 eller något mindre.</p></li><li><p class=\"facit-rubrik\">Jämför med A = 3</p><p>B kan fortfarande bli bättre för MAX än A, så L4 måste undersökas.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja.</p><ul><li><strong>Ja:</strong> B kan fortfarande bli bättre för MAX än A = 3, beroende på L4.</li><li><strong>Nej:</strong> 5 är bättre för MAX än A = 3, så B kan fortfarande vinna. L4 behövs.</li></ul></div>",
-        "ledtrad": "<p>Vad är det bästa B kan ge MAX, och är det bättre än A?</p>",
+        "ledtrad": "<p>B är MIN, så efter L3 = 5 blir B högst 5. Kan B fortfarande ge MAX mer än A:s 3?</p>",
         "alternativ": [
           {
             "txt": "Ja",
@@ -58710,7 +58710,7 @@ window.BANKAI = [
       {
         "fraga": "<p>B får värdet 5. Sökningen kommer till C och utvärderar L5 = 2. Behöver lövet L6 undersökas?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det bästa MAX har hittills</p><p>Bästa av A och B för MAX: 5.</p></li><li><p class=\"facit-rubrik\">C blir högst 2</p><p>C kan inte bli bättre än 5, så L6 behövs inte.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej.</p><ul><li><strong>Ja:</strong> C blir högst 2, och det slår inte 5 för MAX.</li><li><strong>Nej:</strong> C blir högst 2, och MAX har redan 5.</li></ul></div>",
-        "ledtrad": "<p>Jämför det bästa C kan ge med det bästa MAX redan har.</p>",
+        "ledtrad": "<p>C är MIN, så efter L5 = 2 blir C högst 2. Jämför med det bästa MAX har från A och B.</p>",
         "alternativ": [
           {
             "txt": "Ja",
@@ -58742,7 +58742,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket värde får roten?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Barnens värden med minimax</p><p>A = 3, B = 5, C = 2.</p></li><li><p class=\"facit-rubrik\">MAX i roten</p><p>Roten får 5.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5.</p></div>",
-        "ledtrad": "<p>MAX väljer det största värdet.</p>",
+        "ledtrad": "<p>Roten är MAX. Jämför A, B och det bästa C kan ge.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -58820,7 +58820,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket värde får A?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A är en MAX-nod</p><p>A = max(6, 2) = 6.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6.</p></div>",
-        "ledtrad": "<p>Väljer MAX största eller minsta värdet?</p>",
+        "ledtrad": "<p>MIN börjar, så A är MAX:s drag. Ta det största av L1 och L2.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -58905,7 +58905,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket värde får roten?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Barnens värden med minimax</p><p>A = 6, B = 8, C = 5.</p></li><li><p class=\"facit-rubrik\">MIN i roten</p><p>Roten får 5.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5.</p></div>",
-        "ledtrad": "<p>MIN väljer det minsta värdet.</p>",
+        "ledtrad": "<p>Roten är MIN. Jämför A, det minsta B kan ge och C:s värde efter båda löven.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 1,
@@ -59022,7 +59022,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket värde får roten?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Barnens värden med minimax</p><p>A = 5, B = 3, C = 6.</p></li><li><p class=\"facit-rubrik\">MAX i roten</p><p>Roten får 6. Alfa–beta ger samma värde som minimax.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6.</p></div>",
-        "ledtrad": "<p>Bestäm varje barns värde och välj sedan som roten.</p>",
+        "ledtrad": "<p>Roten är MAX och väljer mellan A, B och C. Bestäm C:s värde, och tänk på att B aldrig blir bättre än A.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 3,
@@ -59136,7 +59136,7 @@ window.BANKAI = [
       {
         "fraga": "<p>Vilket värde får roten?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Barnens värden med minimax</p><p>A = 6, B = 9, C = 8.</p></li><li><p class=\"facit-rubrik\">MIN i roten</p><p>Roten får 6. Alfa–beta ger samma värde som minimax.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6.</p></div>",
-        "ledtrad": "<p>Bestäm varje barns värde och välj sedan som roten.</p>",
+        "ledtrad": "<p>Roten är MIN och väljer mellan A, B och C. Jämför A:s värde med det minsta B och C kan bli.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 3,

@@ -4896,7 +4896,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "3/0/0",
     "t": "<p>Fyll i talet som saknas.</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) \\(0{,}37\\cdot\\square=3{,}7\\)</div><div>b) \\(\\frac{5{,}2}{\\square}=0{,}052\\)</div><div>c) \\(\\square\\cdot1000=46\\)</div></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">3,7 är tio gånger så stort som 0,37</p><div class=\"facit-matte\">\\[0{,}37\\cdot10=3{,}7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">0,052 är hundra gånger så litet som 5,2</p><div class=\"facit-matte\">\\[\\frac{5{,}2}{100}=0{,}052\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 100</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela 46 med 1 000</p><div class=\"facit-matte\">\\[46\\div1000=0{,}046\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: \\(0{,}046\\cdot1000\\)</p><div class=\"facit-matte\">\\[0{,}046\\cdot1000=46\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,046</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">3,7 är tio gånger så stort som 0,37</p><div class=\"facit-matte\">\\[0{,}37\\cdot10=3{,}7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">0,052 är en hundradel av 5,2</p><div class=\"facit-matte\">\\[\\frac{5{,}2}{100}=0{,}052\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 100</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela 46 med 1 000</p><div class=\"facit-matte\">\\[46\\div1000=0{,}046\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: \\(0{,}046\\cdot1000\\)</p><div class=\"facit-matte\">\\[0{,}046\\cdot1000=46\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,046</p></div></div></div></div>",
     "familj": "Positionsvärde och decimalform",
     "geogebra": false,
     "miniräknare": false,
@@ -4926,7 +4926,7 @@ window.BANKMA1 = [
       {
         "etikett": "b",
         "t": "<p>Fyll i talet som saknas.</p><div class=\"spel-en-del\">\\(\\frac{5{,}2}{\\square}=0{,}052\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">0,052 är hundra gånger så litet som 5,2</p><div class=\"facit-matte\">\\[\\frac{5{,}2}{100}=0{,}052\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 100</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">0,052 är en hundradel av 5,2</p><div class=\"facit-matte\">\\[\\frac{5{,}2}{100}=0{,}052\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 100</p></div>",
         "ledtrad": "<p>Hur många gånger mindre är 0,052 än 5,2?</p>",
         "niva": "E",
         "poang": "1/0/0"
@@ -34948,12 +34948,12 @@ window.BANKMA1 = [
       {
         "txt": "Ingen lösning.",
         "ratt": false,
-        "kommentar": "Vänsterledet blir \\(2x+8\\), precis som högerledet. Likheten stämmer för alla \\(x\\)."
+        "kommentar": "Pröva \\(x=0\\): båda leden blir 8. Det finns alltså minst en lösning."
       },
       {
         "txt": "Exakt en lösning.",
         "ratt": false,
-        "kommentar": "Vänsterledet blir \\(2x+8\\), precis som högerledet. Likheten stämmer för alla \\(x\\)."
+        "kommentar": "Både \\(x=0\\) och \\(x=1\\) stämmer, så det finns fler än en lösning."
       },
       {
         "txt": "Oändligt många lösningar.",
@@ -34963,7 +34963,7 @@ window.BANKMA1 = [
       {
         "txt": "Exakt två lösningar.",
         "ratt": false,
-        "kommentar": "Vänsterledet blir \\(2x+8\\), precis som högerledet. Likheten stämmer för alla \\(x\\)."
+        "kommentar": "Vänsterledet blir \\(2x+8\\), precis som högerledet. Då stämmer likheten för alla \\(x\\), inte bara för två."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -55099,7 +55099,7 @@ window.BANKMA1 = [
     "formaga": [
       "resonemang"
     ],
-    "ledtrad": "<p>Samla uttrycket som \\(y=a(x+1)+1\\). Finns det ett \\(x\\)-värde som gör termen med \\(a\\) lika med 0 oavsett vilket \\(a\\) är?</p>",
+    "ledtrad": "<p>Vilka termer innehåller \\(a\\), och vad kan du bryta ut? För vilket \\(x\\) spelar värdet på \\(a\\) ingen roll?</p>",
     "traningsniva": 5,
     "arbetsinsats": 3,
     "spel": false,
@@ -72147,7 +72147,7 @@ window.BANKMA1 = [
       {
         "txt": "Ekvationen saknar lösning",
         "ratt": true,
-        "kommentar": "\\(3^x\\) är alltid positivt, så \\(16\\cdot3^x\\) kan inte bli noll."
+        "kommentar": "Multiplicera med 5: \\(25\\cdot3^x=9\\cdot3^x\\), alltså \\(16\\cdot3^x=0\\). Men \\(3^x\\) är alltid positivt."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -72407,7 +72407,7 @@ window.BANKMA1 = [
       "procedur",
       "resonemang"
     ],
-    "ledtrad": "<p>Sätt \\(r=\\dfrac{p}{100}\\). Vilken tredjegradsfunktion får du av \\((1+r)^2(1-r)=1{,}152\\), och hur kan ett digitalt verktyg hjälpa dig undersöka rötterna i intervallet \\(0\\le r\\le1\\)?</p>",
+    "ledtrad": "<p>Vilken förändringsfaktor har varje steg? Vad ska produkten av de tre faktorerna vara?</p>",
     "traningsniva": 5,
     "arbetsinsats": 3,
     "spel": false,
@@ -72509,7 +72509,7 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Den totala förändringsfaktorn är 2. Vilken årlig faktor \\(q\\) uppfyller \\(q^{130}=2\\)?</p>",
+    "ledtrad": "<p>Hur många gånger större blev befolkningen? Vilken årlig förändringsfaktor ger det efter 130 år?</p>",
     "traningsniva": 3,
     "arbetsinsats": 1,
     "spel": true,
@@ -77912,7 +77912,7 @@ window.BANKMA1 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fördubblat betyder mer än 30 000 kr</p><p>Pröva antal år nära gränsen.</p></li><li><p class=\"facit-rubrik\">Efter 16 år</p><div class=\"facit-matte\">\\[K(16)=15\\,000\\cdot1{,}042^{16}\\approx28\\,972\\]</div><p>Ännu inte fördubblat.</p></li><li><p class=\"facit-rubrik\">Efter 17 år</p><div class=\"facit-matte\">\\[K(17)=15\\,000\\cdot1{,}042^{17}\\approx30\\,189\\]</div><p>Nu är kapitalet över 30 000 kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 17 år</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Modellen är \\(K(n)=15\\,000\\cdot1{,}042^n\\). När blir \\(K(n)\\) större än 30 000?</p>",
+        "ledtrad": "<p>Vilken förändringsfaktor har kontot? Hur stor ska den totala förändringsfaktorn bli för att beloppet ska fördubblas?</p>",
         "traningsniva": 4,
         "arbetsinsats": 2
       },
@@ -102324,12 +102324,12 @@ window.BANKMA1 = [
       {
         "txt": "Två",
         "ratt": false,
-        "kommentar": "Ett tal i kvadrat kan aldrig bli negativt."
+        "kommentar": "\\(x^2=4\\) har två lösningar. Men här är högerledet negativt, och ett tal i kvadrat blir aldrig negativt."
       },
       {
         "txt": "En",
         "ratt": false,
-        "kommentar": "Ett tal i kvadrat kan aldrig bli negativt."
+        "kommentar": "\\(x=-2\\) stämmer inte, eftersom \\((-2)^2=4\\)."
       },
       {
         "txt": "Ingen",
@@ -130830,7 +130830,7 @@ window.BANKMA1 = [
       {
         "txt": "\\(\\frac{x}{5}\\)",
         "ratt": false,
-        "kommentar": "Skriv om till tiondelar: \\(\\dfrac{4x}{10}-\\dfrac{x}{10}=\\dfrac{3x}{10}\\)."
+        "kommentar": "Bråken har olika nämnare. Skriv först \\(\\frac{2x}{5}\\) som \\(\\frac{4x}{10}\\)."
       },
       {
         "txt": "\\(\\frac{x}{-5}\\)",
@@ -130840,7 +130840,7 @@ window.BANKMA1 = [
       {
         "txt": "\\(\\frac{2x}{50}\\)",
         "ratt": false,
-        "kommentar": "Skriv om till tiondelar: \\(\\dfrac{4x}{10}-\\dfrac{x}{10}=\\dfrac{3x}{10}\\)."
+        "kommentar": "Nämnarna ska inte multipliceras med varandra när bråk subtraheras. Skriv om till tiondelar: \\(\\frac{4x}{10}-\\frac{x}{10}\\)."
       },
       {
         "txt": "\\(\\frac{3x}{10}\\)",
@@ -132889,12 +132889,12 @@ window.BANKMA1 = [
       {
         "txt": "\\(38{,}4\\text{ m}\\le P\\lt38{,}8\\text{ m}\\)",
         "ratt": false,
-        "kommentar": "Omkretsen med de avrundade måtten är 38,4 m. Varje mått kan vara högst 0,05 m fel, så omkretsen ligger mellan 38,2 och 38,6 m."
+        "kommentar": "Undre gränsen är omkretsen med de avrundade måtten. Den verkliga omkretsen kan också vara mindre än 38,4 m."
       },
       {
         "txt": "\\(38{,}0\\text{ m}\\le P\\lt38{,}4\\text{ m}\\)",
         "ratt": false,
-        "kommentar": "Omkretsen med de avrundade måtten är 38,4 m. Varje mått kan vara högst 0,05 m fel, så omkretsen ligger mellan 38,2 och 38,6 m."
+        "kommentar": "Övre gränsen är omkretsen med de avrundade måtten. Den verkliga omkretsen kan också vara större än 38,4 m."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -149923,7 +149923,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett tal multipliceras med 0,1, och resultatet blir 0,56. Vilket var talet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gånger 0,1 är samma sak som delat med 10</p><p>Talet blev tio gånger så litet.</p></li><li><p class=\"facit-rubrik\">Gör tvärtom: multiplicera 0,56 med 10</p><div class=\"facit-matte\">\\[0{,}56\\cdot10=5{,}6\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: \\(5{,}6\\cdot0{,}1\\)</p><div class=\"facit-matte\">\\[5{,}6\\cdot0{,}1=0{,}56\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,6</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gånger 0,1 är samma sak som delat med 10</p><p>Talet blev en tiondel så stort.</p></li><li><p class=\"facit-rubrik\">Gör tvärtom: multiplicera 0,56 med 10</p><div class=\"facit-matte\">\\[0{,}56\\cdot10=5{,}6\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: \\(5{,}6\\cdot0{,}1\\)</p><div class=\"facit-matte\">\\[5{,}6\\cdot0{,}1=0{,}56\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,6</p></div>",
     "familj": "Räkna med decimaltal",
     "geogebra": false,
     "miniräknare": false,
@@ -169792,7 +169792,7 @@ window.BANKMA1 = [
       {
         "txt": "30 gånger",
         "ratt": false,
-        "kommentar": "Skalan ska upphöjas, inte multipliceras med 3."
+        "kommentar": "Volymen blir \\(10\\cdot10\\cdot10\\) gånger så stor, inte \\(10+10+10\\)."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -210020,7 +210020,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "t": "<p>Funktionen \\(y=5-x\\) beskrivs också i värdetabellen. Vilka tal saknas?</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>0</td><td>1</td><td>2</td><td>5</td></tr><tr><th scope=\"row\">y</th><td>?</td><td>?</td><td>3</td><td>?</td></tr></tbody></table>",
     "ledtrad": "<p>Vad blir kvar av 5 när du drar bort \\(x\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=0\\)</p><div class=\"facit-matte\">\\[y=-0+5=5\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=1\\)</p><div class=\"facit-matte\">\\[y=-1+5=4\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=5\\)</p><div class=\"facit-matte\">\\[y=-5+5=0\\]</div></li><li><p class=\"facit-rubrik\">Alla kolumner stämmer med \\(y=5-x\\)</p><p>Varje kolumn visar ett talpar som hör till funktionen.</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>0</td><td>1</td><td>2</td><td>5</td></tr><tr><th scope=\"row\">y</th><td>5</td><td>4</td><td>3</td><td>0</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Från vänster blir talen 5, 4 och 0.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=0\\)</p><div class=\"facit-matte\">\\[y=5-0=5\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=1\\)</p><div class=\"facit-matte\">\\[y=5-1=4\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=5\\)</p><div class=\"facit-matte\">\\[y=5-5=0\\]</div></li><li><p class=\"facit-rubrik\">Alla kolumner stämmer med \\(y=5-x\\)</p><p>Varje kolumn visar ett talpar som hör till funktionen.</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>0</td><td>1</td><td>2</td><td>5</td></tr><tr><th scope=\"row\">y</th><td>5</td><td>4</td><td>3</td><td>0</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Från vänster blir talen 5, 4 och 0.</p></div>",
     "svarstyp": "flera_delar",
     "rättSvar": [
       5,

@@ -8390,7 +8390,7 @@ window.BANKMATF1 = [
       "resonemang",
       "problemlösning"
     ],
-    "ledtrad": "<p>Skriv \\(42=26\\cdot1+16\\). Varför måste \\(d\\) dela 16 om \\(d\\) delar både 42 och 26?</p>",
+    "ledtrad": "<p>Vad blir resten när 42 delas med 26? Varför måste \\(d\\) dela den resten om \\(d\\) delar både 42 och 26?</p>",
     "traningsniva": 4,
     "omrTidigare": [
       "delbarhet"
@@ -21961,7 +21961,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Använd \\(f(x)=\\dfrac{1}{x}\\). Vilket tecken har derivatan vid \\(x=2\\)?</p>",
+    "ledtrad": "<p>Vilken funktion ska du använda, och vad är dess värde när \\(x=2\\)? Vilket tecken har derivatan där?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "derivata_tillampningar"
@@ -29962,7 +29962,7 @@ window.BANKMATF1 = [
       "problemlösning"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>För \\(y'=y\\) ger varje steg i Eulers metod \\(y_{n+1}=y_n+h\\cdot y_n=(1+h)\\,y_n\\). Hur många steg behövs till \\(x=1\\) med varje steglängd?</p>",
+    "ledtrad": "<p>Varför blir \\(y\\) multiplicerat med \\((1+h)\\) i varje steg? Hur många steg behövs till \\(x=1\\) med varje steglängd?</p>",
     "traningsniva": 4,
     "omrTidigare": [
       "modellering_digitalt"
@@ -47348,12 +47348,12 @@ window.BANKMATF1 = [
       {
         "txt": "Om \\(n\\) är udda så är \\(n^2\\) jämnt.",
         "ratt": false,
-        "kommentar": "Det påståendet är falskt."
+        "kommentar": "Påståendet är falskt. Till exempel är 3 udda, och \\(3^2=9\\) är också udda."
       },
       {
         "txt": "Om \\(n^2\\) är udda så är \\(n\\) jämnt.",
         "ratt": false,
-        "kommentar": "Det påståendet är falskt."
+        "kommentar": "Påståendet är falskt. Till exempel är \\(n^2=9\\) udda, men \\(n=3\\) är inte jämnt."
       },
       {
         "txt": "Om \\(n^2\\) är udda så är \\(n\\) udda.",
@@ -54864,7 +54864,7 @@ window.BANKMATF1 = [
     {
       "txt": "Induktion kan inte användas på hästar.",
       "ratt": false,
-      "kommentar": "Induktion fungerar för alla påståenden om heltal, även antal hästar."
+      "kommentar": "Induktion går bra att använda för påståenden om ett antal, även antalet hästar."
     },
     {
       "txt": "Steget fallerar bara för mycket stora grupper.",

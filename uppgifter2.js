@@ -28999,7 +28999,7 @@ window.BANK2 = [
         "etikett": "b",
         "t": "<p>Myoner bildas 15,0 km över marken och rör sig rakt nedåt med konstant fart 0,995<em>c</em>. Halveringstiden är 1,50 µs i myonernas vilosystem.</p><span class=\"fig smal\"><svg viewBox=\"19.286 8.015 221.429 197.781\" width=\"380\" height=\"339\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Myon som bildas 15,0 km över marken och rör sig rakt nedåt mot marken.\" xmlns=\"http://www.w3.org/2000/svg\"><title>Myon som bildas 15,0 km över marken och rör sig rakt nedåt mot marken.</title><rect x=\"30\" y=\"175\" width=\"200\" height=\"13\" fill=\"#EDEEF1\"/><line x1=\"30\" y1=\"175\" x2=\"230\" y2=\"175\" stroke=\"#2B2527\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"92\" y1=\"32\" x2=\"230\" y2=\"32\" stroke=\"#9A959C\" stroke-width=\"1.2\" stroke-dasharray=\"6 5\"/><text x=\"161\" y=\"22\" text-anchor=\"middle\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"600\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">myonen bildas här</text><circle cx=\"150\" cy=\"32\" r=\"4.6\" fill=\"#2B2527\"/><line x1=\"150\" y1=\"45\" x2=\"150\" y2=\"150\" stroke=\"#2A5D9E\" stroke-width=\"2.3\" stroke-linecap=\"round\"/><polygon points=\"150,161 154.4,151.5 145.6,151.5\" fill=\"#2A5D9E\"/><text x=\"160\" y=\"104\" text-anchor=\"start\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"10\" font-weight=\"600\" fill=\"#2A5D9E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">v = 0,995c</text><line x1=\"70\" y1=\"32\" x2=\"70\" y2=\"175\" stroke=\"#9A959C\" stroke-width=\"1.2\"/><line x1=\"65\" y1=\"32\" x2=\"75\" y2=\"32\" stroke=\"#9A959C\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"65\" y1=\"175\" x2=\"75\" y2=\"175\" stroke=\"#9A959C\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"63\" y=\"107\" text-anchor=\"end\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"600\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">15,0 km</text><text x=\"130\" y=\"199\" text-anchor=\"middle\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"600\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">marken</text></svg></span><div class=\"spel-en-del\"><p>Hur stor andel når marken enligt relativitetsteorin? Visa att beräkningar i markens och myonernas vilosystem ger samma andel.</p></div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Myonens egentid från markens beskrivning: \\(\\tau=\\dfrac{t}{\\gamma}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}\\gamma&=\\frac{1}{\\sqrt{1-0{,}995^2}}\\approx10{,}01\\\\\\tau&=t\\sqrt{1-0{,}995^2}\\approx5{,}02\\ \\mathrm{\\mu s}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">I myonens system förkortas atmosfären: \\(L=\\dfrac{L_0}{\\gamma}\\)</p><p>Myonen står stilla medan marken rör sig mot den. Tiden tills marken når myonen blir</p><div class=\"facit-matte\">\\[\\tau=\\frac{L_0/\\gamma}{v}=\\frac{L_0/v}{\\gamma}=\\frac t\\gamma\\]</div></li><li><p class=\"facit-rubrik\">Samma egentid ger samma sönderfall: \\(f=2^{-\\tau/T_{1/2}}\\)</p><div class=\"facit-matte\">\\[f=2^{-5{,}02/1{,}50}\\approx0{,}098\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 9,8 % når marken. Båda referenssystemen ger samma egentid och samma andel.</p></div>",
-        "ledtrad": "<p>Vilken händelse börjar och vilken slutar tidsintervallet? I vilket system sker båda på samma plats?</p>",
+        "ledtrad": "<p>Hur lång är färdtiden i markens system? Hur lång är halveringstiden där?</p>",
         "niva": "A",
         "poang": "0/0/1",
         "traningsniva": 5
@@ -33986,7 +33986,7 @@ window.BANK2 = [
       {
         "txt": "Låt fältet minska dubbelt så snabbt.",
         "ratt": false,
-        "kommentar": "Det ger större ström i samma riktning."
+        "kommentar": "Det ger större inducerad spänning och större ström, men riktningen är densamma."
       },
       {
         "txt": "Halvera slingans resistans.",
@@ -36099,7 +36099,7 @@ window.BANK2 = [
         "fraga": "Beräkna farten för en punkt vid ytterkanten.",
         "t": "<p>En skiva spelas med 45 varv per minut. Den spelbara ytan har ytterradien 15 cm och innerradien 5,0 cm.</p><p>Beräkna farten för en punkt vid ytterkanten.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fart: \\(v=\\omega r\\)</p><p>Vinkelhastigheten är</p><div class=\"facit-matte\">\\[\\omega=2\\pi\\cdot\\frac{45}{60}\\approx4{,}71\\ \\mathrm{rad/s}\\]</div><div class=\"facit-matte\">\\[v=4{,}71\\cdot0{,}15\\approx0{,}71\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Farten är cirka 0,71 m/s.</p></div>",
-        "ledtrad": "<p>Hur beror farten på vinkelhastigheten och avståndet till mitten?</p>",
+        "ledtrad": "<p>Hur långt från mitten ligger ytterkanten? Hur hör farten ihop med vinkelhastigheten?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
@@ -36109,7 +36109,7 @@ window.BANK2 = [
         "fraga": "Beräkna farten för en punkt vid innerkanten.",
         "t": "<p>En skiva spelas med 45 varv per minut. Den spelbara ytan har ytterradien 15 cm och innerradien 5,0 cm.</p><p>Beräkna farten för en punkt vid innerkanten.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fart: \\(v=\\omega r\\)</p><p>Vinkelhastigheten är \\(\\omega=2\\pi\\cdot\\dfrac{45}{60}\\approx4{,}71\\) rad/s, lika stor som vid ytterkanten.</p><div class=\"facit-matte\">\\[v=4{,}71\\cdot0{,}050\\approx0{,}24\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Farten är cirka 0,24 m/s.</p></div>",
-        "ledtrad": "<p>Hur beror farten på vinkelhastigheten och avståndet till mitten?</p>",
+        "ledtrad": "<p>Hur långt från mitten ligger innerkanten? Blir farten större eller mindre där?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
@@ -44176,7 +44176,7 @@ window.BANK2 = [
         "fraga": "Vid vilken frekvens hörs den första resonansen i intervallet?",
         "t": "<p>Ett 34 cm långt glasrör är slutet i ena änden. En högtalare vid öppningen sveper frekvensen från 500 Hz till 1 500 Hz.</p><p>Vid vilken frekvens hörs den första resonansen i intervallet?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grundton i ett halvöppet rör: \\(L=\\dfrac{\\lambda}{4}\\)</p><div class=\"facit-matte\">\\[\\lambda=4\\cdot0{,}34=1{,}36\\ \\mathrm{m}\\]</div><div class=\"facit-matte\">\\[f_1=\\frac{340}{1{,}36}=250\\ \\mathrm{Hz}\\]</div></li><li><p class=\"facit-rubrik\">Ett halvöppet rör har bara udda multipler av grundtonen</p><div class=\"facit-matte\">\\[3f_1=3\\cdot250=750\\ \\mathrm{Hz}\\]</div><div class=\"facit-matte\">\\[5f_1=5\\cdot250=1250\\ \\mathrm{Hz}\\]</div><div class=\"facit-matte\">\\[7f_1=7\\cdot250=1750\\ \\mathrm{Hz}\\]</div></li><li><p class=\"facit-rubrik\">Första resonansen i intervallet</p><p>Grundtonen 250 Hz ligger under 500 Hz. Nästa är 750 Hz.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den första resonansen hörs vid 750 Hz.</p></div>",
-        "ledtrad": "<p>Vilken grundton har röret? Vilka multipler av den ligger mellan 500 Hz och 1 500 Hz?</p>",
+        "ledtrad": "<p>Vilken grundton har röret? Vilka multipler av den är möjliga, och vilken är den första över 500 Hz?</p>",
         "niva": "C",
         "poang": "(0/1/0)",
         "traningsniva": 3
@@ -44187,7 +44187,7 @@ window.BANK2 = [
         "fraga": "Vid vilken frekvens hörs den sista resonansen i intervallet?",
         "t": "<p>Ett 34 cm långt glasrör är slutet i ena änden. En högtalare vid öppningen sveper frekvensen från 500 Hz till 1 500 Hz.</p>Grundtonen är 250 Hz.<p>Vid vilken frekvens hörs den sista resonansen i intervallet?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grundton i ett halvöppet rör: \\(L=\\dfrac{\\lambda}{4}\\)</p><div class=\"facit-matte\">\\[\\lambda=4\\cdot0{,}34=1{,}36\\ \\mathrm{m}\\]</div><div class=\"facit-matte\">\\[f_1=\\frac{340}{1{,}36}=250\\ \\mathrm{Hz}\\]</div></li><li><p class=\"facit-rubrik\">Ett halvöppet rör har bara udda multipler av grundtonen</p><div class=\"facit-matte\">\\[3f_1=3\\cdot250=750\\ \\mathrm{Hz}\\]</div><div class=\"facit-matte\">\\[5f_1=5\\cdot250=1250\\ \\mathrm{Hz}\\]</div><div class=\"facit-matte\">\\[7f_1=7\\cdot250=1750\\ \\mathrm{Hz}\\]</div></li><li><p class=\"facit-rubrik\">Sista resonansen i intervallet</p><p>1 750 Hz ligger över 1 500 Hz. Den närmast före är 1 250 Hz.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den sista resonansen hörs vid 1 250 Hz.</p></div>",
-        "ledtrad": "<p>Vilken grundton har röret? Vilka multipler av den ligger mellan 500 Hz och 1 500 Hz?</p>",
+        "ledtrad": "<p>Vilken grundton har röret? Vilka multipler av den är möjliga, och vilken är den sista under 1 500 Hz?</p>",
         "niva": "C",
         "poang": "(0/1/0)",
         "traningsniva": 3
@@ -45026,7 +45026,7 @@ window.BANK2 = [
         "etikett": "a",
         "t": "<p>Två tvillingar är 25 år. En stannar på jorden. Den andra reser till en stjärna 8,0 ljusår bort i jordens system och vänder genast tillbaka. Farten är 0,80<em>c</em> relativt jorden på båda sträckorna.</p><div class=\"spel-en-del\"><p>Hur gamla är tvillingarna när de möts igen?</p></div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jordens tur och retur: \\(t=\\dfrac{2L_0}{v}\\)</p><div class=\"facit-matte\">\\[t=\\frac{2\\cdot8{,}0}{0{,}80}=20\\ \\mathrm{år}\\]</div></li><li><p class=\"facit-rubrik\">Resenärens egentid: \\(\\tau=t\\sqrt{1-\\dfrac{v^2}{c^2}}\\)</p><div class=\"facit-matte\">\\[\\tau=20\\sqrt{1-0{,}80^2}=12\\ \\mathrm{år}\\]</div></li><li><p class=\"facit-rubrik\">Lägg till startåldern 25 år</p><div class=\"facit-matte\">\\[\\begin{aligned}25+20&=45\\\\25+12&=37\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tvillingen på jorden är 45 år och resenären 37 år.</p></div>",
-        "ledtrad": "<p>Vilket avstånd och vilken tid mäter tvillingen på jorden? Vad är annorlunda för den som reser?</p>",
+        "ledtrad": "<p>Hur långt är det fram och tillbaka? Hur lång tid tar resan enligt den som stannar på jorden?</p>",
         "niva": "A",
         "poang": "0/0/1",
         "traningsniva": 3
@@ -45035,7 +45035,7 @@ window.BANK2 = [
         "etikett": "b",
         "t": "<p>Två tvillingar är 25 år. En stannar på jorden. Den andra reser till en stjärna 8,0 ljusår bort i jordens system och vänder genast tillbaka. Farten är 0,80<em>c</em> relativt jorden på båda sträckorna.</p><div class=\"spel-en-del\"><p>Beräkna restiden ombord med hjälp av längdkontraktion. Räkna på utresan och hemresan var för sig och lägg ihop tiderna.</p></div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">På varje reseetapp kontraheras sträckan: \\(L=L_0\\sqrt{1-\\dfrac{v^2}{c^2}}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}L&=8{,}0\\sqrt{1-0{,}80^2}\\\\&=4{,}8\\ \\mathrm{ljusår}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Tiden i de två skeppssystemen: \\(\\tau=\\dfrac{2L}{v}\\)</p><div class=\"facit-matte\">\\[\\tau=\\frac{2\\cdot4{,}8}{0{,}80}=12\\ \\mathrm{år}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Resan tar totalt 12 år ombord.</p></div>",
-        "ledtrad": "<p>Vilket avstånd och vilken tid mäter tvillingen på jorden? Vad är annorlunda för den som reser?</p>",
+        "ledtrad": "<p>Hur lång tid tar resan enligt jorden? Går den resande tvillingens klocka snabbare eller långsammare?</p>",
         "niva": "A",
         "poang": "0/0/1",
         "traningsniva": 4
@@ -45579,12 +45579,12 @@ window.BANK2 = [
       {
         "txt": "\\(n=3\\to2\\)",
         "ratt": false,
-        "kommentar": "Övergångar till \\(n=1\\) ger störst energi, eftersom de lägsta nivåerna ligger längst ifrån varandra."
+        "kommentar": "Avståndet mellan nivåerna är 1,89 eV, mindre än de 10,2 eV som skiljer nivå 2 från nivå 1."
       },
       {
         "txt": "\\(n=4\\to3\\)",
         "ratt": false,
-        "kommentar": "Övergångar till \\(n=1\\) ger störst energi, eftersom de lägsta nivåerna ligger längst ifrån varandra."
+        "kommentar": "Avståndet mellan nivåerna är bara 0,66 eV. Nivåerna ligger tätare ju högre \\(n\\) är."
       },
       {
         "txt": "\\(n=2\\to1\\)",
@@ -45594,7 +45594,7 @@ window.BANK2 = [
       {
         "txt": "\\(n=5\\to4\\)",
         "ratt": false,
-        "kommentar": "Övergångar till \\(n=1\\) ger störst energi, eftersom de lägsta nivåerna ligger längst ifrån varandra."
+        "kommentar": "Avståndet mellan nivåerna är bara 0,31 eV, minst av alternativen."
       }
     ],
     "traningsniva": 1
@@ -47915,12 +47915,12 @@ window.BANK2 = [
       {
         "txt": "Den är exakt konstant",
         "ratt": false,
-        "kommentar": "Massan är densamma men volymen växer, så tätheten minskar."
+        "kommentar": "Det är massan som är konstant. Volymen växer, så tätheten minskar."
       },
       {
         "txt": "Den ökar",
         "ratt": false,
-        "kommentar": "Massan är densamma men volymen växer, så tätheten minskar."
+        "kommentar": "Tätheten ökar bara om massan pressas ihop. Här blir volymen större."
       },
       {
         "txt": "Den blir alltid noll direkt",
@@ -50746,7 +50746,7 @@ window.BANK2 = [
         "fraga": "Beräkna våglängden för den första linjen i Lymanserien (\\(m=1\\), \\(n=2\\)).",
         "t": "<p>Vätets spektrallinjer ges av \\(\\dfrac1\\lambda=R_H\\left(\\dfrac1{m^2}-\\dfrac1{n^2}\\right)\\), där \\(R_H=1{,}0967758\\cdot10^7\\ \\text{m}^{-1}\\), \\(m\\) är slutnivån och \\(n\\) startnivån.</p><p>Beräkna våglängden för den första linjen i Lymanserien (\\(m=1\\), \\(n=2\\)).</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vätets spektrallinjer: \\(\\dfrac{1}{\\lambda}=R_H\\left(\\dfrac{1}{m^2}-\\dfrac{1}{n^2}\\right)\\)</p><div class=\"facit-matte\">\\[\\frac{1}{\\lambda}=1{,}0967758\\cdot10^7\\cdot\\left(\\frac{1}{1^2}-\\frac{1}{2^2}\\right)\\approx8{,}2258\\cdot10^6\\]</div><div class=\"facit-matte\">\\[\\lambda=\\frac{1}{8{,}2258\\cdot10^6}\\approx1{,}216\\cdot10^{-7}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Våglängden är 1,216·10⁻⁷ m.</p></div>",
-        "ledtrad": "<p>Vilka värden ska sättas in för start- och slutnivån?</p>",
+        "ledtrad": "<p>Hur stor är skillnaden mellan \\(\\frac{1}{1^2}\\) och \\(\\frac{1}{2^2}\\)? Vad ska den multipliceras med?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
@@ -50766,7 +50766,7 @@ window.BANK2 = [
         "fraga": "Beräkna våglängden för den första linjen i Balmerserien (\\(m=2\\), \\(n=3\\)).",
         "t": "<p>Vätets spektrallinjer ges av \\(\\dfrac1\\lambda=R_H\\left(\\dfrac1{m^2}-\\dfrac1{n^2}\\right)\\), där \\(R_H=1{,}0967758\\cdot10^7\\ \\text{m}^{-1}\\), \\(m\\) är slutnivån och \\(n\\) startnivån.</p><p>Beräkna våglängden för den första linjen i Balmerserien (\\(m=2\\), \\(n=3\\)).</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vätets spektrallinjer: \\(\\dfrac{1}{\\lambda}=R_H\\left(\\dfrac{1}{m^2}-\\dfrac{1}{n^2}\\right)\\)</p><div class=\"facit-matte\">\\[\\frac{1}{\\lambda}=1{,}0967758\\cdot10^7\\cdot\\left(\\frac{1}{2^2}-\\frac{1}{3^2}\\right)\\approx1{,}5233\\cdot10^6\\]</div><div class=\"facit-matte\">\\[\\lambda=\\frac{1}{1{,}5233\\cdot10^6}\\approx6{,}565\\cdot10^{-7}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Våglängden är 6,565·10⁻⁷ m.</p></div>",
-        "ledtrad": "<p>Vilka värden ska sättas in för start- och slutnivån?</p>",
+        "ledtrad": "<p>Hur stor är skillnaden mellan \\(\\frac{1}{2^2}\\) och \\(\\frac{1}{3^2}\\)? Är linjens våglängd längre än i Lymanserien?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
@@ -50776,7 +50776,7 @@ window.BANK2 = [
         "fraga": "Beräkna våglängden för den första linjen i Paschenserien (\\(m=3\\), \\(n=4\\)).",
         "t": "<p>Vätets spektrallinjer ges av \\(\\dfrac1\\lambda=R_H\\left(\\dfrac1{m^2}-\\dfrac1{n^2}\\right)\\), där \\(R_H=1{,}0967758\\cdot10^7\\ \\text{m}^{-1}\\), \\(m\\) är slutnivån och \\(n\\) startnivån.</p><p>Beräkna våglängden för den första linjen i Paschenserien (\\(m=3\\), \\(n=4\\)).</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vätets spektrallinjer: \\(\\dfrac{1}{\\lambda}=R_H\\left(\\dfrac{1}{m^2}-\\dfrac{1}{n^2}\\right)\\)</p><div class=\"facit-matte\">\\[\\frac{1}{\\lambda}=1{,}0967758\\cdot10^7\\cdot\\left(\\frac{1}{3^2}-\\frac{1}{4^2}\\right)\\approx5{,}3315\\cdot10^5\\]</div><div class=\"facit-matte\">\\[\\lambda=\\frac{1}{5{,}3315\\cdot10^5}\\approx1{,}876\\cdot10^{-6}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Våglängden är 1,876·10⁻⁶ m.</p></div>",
-        "ledtrad": "<p>Vilka värden ska sättas in för start- och slutnivån?</p>",
+        "ledtrad": "<p>Hur stor är skillnaden mellan \\(\\frac{1}{3^2}\\) och \\(\\frac{1}{4^2}\\)? Är fotonens energi större eller mindre än i Balmerserien?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
@@ -51779,7 +51779,7 @@ window.BANK2 = [
         "fraga": "Vilken är den längre av de två våglängderna?",
         "t": "<p>Ett gitter har 2 604 ritsor/cm. Det belyses med ljus med alla våglängder mellan 410 nm och 660 nm. Vid vinkeln 30,0° får man ett maximum. Två olika våglängder i intervallet ger maximum just där.</p><p>Vilken är den längre av de två våglängderna?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gitterkonstanten är avståndet mellan två ritsor</p><div class=\"facit-matte\">\\[d=\\frac{10^{-2}}{2604}\\approx3{,}840\\cdot10^{-6}\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Gitterekvationen: \\(n\\lambda=d\\sin\\alpha\\)</p><div class=\"facit-matte\">\\[n\\lambda=3{,}840\\cdot10^{-6}\\cdot\\sin30{,}0^\\circ=1{,}920\\cdot10^{-6}\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Pröva olika ordningar</p><p>Våglängden är 1 920 nm delat med ordningen. För \\(n=2\\) blir den 960 nm, som är för långt. För \\(n=5\\) blir den 384 nm, som är för kort. Bara \\(n=3\\) och \\(n=4\\) ger våglängder i intervallet.</p></li><li><p class=\"facit-rubrik\">Tredje ordningen ger den längre våglängden</p><div class=\"facit-matte\">\\[\\lambda=\\frac{1920}{3}=640\\ \\mathrm{nm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den längre våglängden är 640 nm.</p></div>",
-        "ledtrad": "<p>Hur stor är produkten \\(n\\lambda\\) vid 30,0°? Vilka ordningar ger en våglängd i intervallet?</p>",
+        "ledtrad": "<p>Hur stor är produkten \\(n\\lambda\\) vid 30,0°? Ger den lägre eller den högre ordningen den längre våglängden?</p>",
         "niva": "A",
         "poang": "(0/1/1)",
         "traningsniva": 4
@@ -51789,7 +51789,7 @@ window.BANK2 = [
         "fraga": "Vilken är den kortare av de två våglängderna?",
         "t": "<p>Ett gitter har 2 604 ritsor/cm. Det belyses med ljus med alla våglängder mellan 410 nm och 660 nm. Vid vinkeln 30,0° får man ett maximum. Två olika våglängder i intervallet ger maximum just där.</p><p>Vilken är den kortare av de två våglängderna?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gitterkonstanten är avståndet mellan två ritsor</p><div class=\"facit-matte\">\\[d=\\frac{10^{-2}}{2604}\\approx3{,}840\\cdot10^{-6}\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Gitterekvationen: \\(n\\lambda=d\\sin\\alpha\\)</p><div class=\"facit-matte\">\\[n\\lambda=3{,}840\\cdot10^{-6}\\cdot\\sin30{,}0^\\circ=1{,}920\\cdot10^{-6}\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Pröva olika ordningar</p><p>Våglängden är 1 920 nm delat med ordningen. För \\(n=2\\) blir den 960 nm, som är för långt. För \\(n=5\\) blir den 384 nm, som är för kort. Bara \\(n=3\\) och \\(n=4\\) ger våglängder i intervallet.</p></li><li><p class=\"facit-rubrik\">Fjärde ordningen ger den kortare våglängden</p><div class=\"facit-matte\">\\[\\lambda=\\frac{1920}{4}=480\\ \\mathrm{nm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den kortare våglängden är 480 nm.</p></div>",
-        "ledtrad": "<p>Hur stor är produkten \\(n\\lambda\\) vid 30,0°? Vilka ordningar ger en våglängd i intervallet?</p>",
+        "ledtrad": "<p>Hur stor är produkten \\(n\\lambda\\) vid 30,0°? Vilken ordning ger den kortaste våglängden som finns i ljuset?</p>",
         "niva": "A",
         "poang": "(0/1/1)",
         "traningsniva": 4
@@ -52333,7 +52333,7 @@ window.BANK2 = [
         "fraga": "Vid vilken vinkel börjar första ordningens spektrum (violett)?",
         "t": "<p>Vitt ljus med våglängder mellan 410 nm (violett) och 660 nm (rött) går genom ett gitter med 400 ritsor/mm.</p><p>Vid vilken vinkel börjar första ordningens spektrum (violett)?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gitterkonstanten är avståndet mellan två ritsor</p><div class=\"facit-matte\">\\[d=\\frac{10^{-3}}{400}=2{,}50\\cdot10^{-6}\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Gitterekvationen: \\(d\\sin\\alpha=n\\lambda\\), lös ut \\(\\sin\\alpha\\)</p><div class=\"facit-matte\">\\[\\sin\\alpha=\\frac{1\\cdot410\\cdot10^{-9}}{2{,}50\\cdot10^{-6}}=0{,}164\\]</div><div class=\"facit-matte\">\\[\\alpha\\approx9{,}44^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Spektrumet börjar vid 9,44°.</p></div>",
-        "ledtrad": "<p>Hur stor är gitterkonstanten? Vilket samband ger vinkeln?</p>",
+        "ledtrad": "<p>Hur stor är gitterkonstanten? Vilken våglängd har violett ljus?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
@@ -52343,7 +52343,7 @@ window.BANK2 = [
         "fraga": "Vid vilken vinkel slutar första ordningens spektrum (rött)?",
         "t": "<p>Vitt ljus med våglängder mellan 410 nm (violett) och 660 nm (rött) går genom ett gitter med 400 ritsor/mm.</p><p>Vid vilken vinkel slutar första ordningens spektrum (rött)?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gitterkonstanten är avståndet mellan två ritsor</p><div class=\"facit-matte\">\\[d=\\frac{10^{-3}}{400}=2{,}50\\cdot10^{-6}\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Gitterekvationen: \\(d\\sin\\alpha=n\\lambda\\), lös ut \\(\\sin\\alpha\\)</p><div class=\"facit-matte\">\\[\\sin\\alpha=\\frac{1\\cdot660\\cdot10^{-9}}{2{,}50\\cdot10^{-6}}=0{,}264\\]</div><div class=\"facit-matte\">\\[\\alpha\\approx15{,}3^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Spektrumet slutar vid 15,3°.</p></div>",
-        "ledtrad": "<p>Hur stor är gitterkonstanten? Vilket samband ger vinkeln?</p>",
+        "ledtrad": "<p>Hur stor är gitterkonstanten? Vilken våglängd har rött ljus, och böjs det av mer eller mindre än violett?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
@@ -55213,7 +55213,7 @@ window.BANK2 = [
         "fraga": "Med hur många procent ökar den utstrålade effekten om temperaturen höjs från 33,0 °C till 34,0 °C?",
         "t": "<p>Värmekameror mäter skillnader i utstrålad effekt.</p><p>Med hur många procent ökar den utstrålade effekten om temperaturen höjs från 33,0 °C till 34,0 °C?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stefan–Boltzmanns lag: \\(P=\\sigma AT^4\\)</p><p>Temperaturen ska vara i kelvin. Effekten är proportionell mot \\(T^4\\).</p><div class=\"facit-matte\">\\[\\left(\\frac{273{,}15+34{,}0}{273{,}15+33{,}0}\\right)^4\\approx1{,}0131\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Effekten ökar med 1,3 %.</p></div>",
-        "ledtrad": "<p>Hur många kelvin är temperaturerna? Hur beror effekten på dem?</p>",
+        "ledtrad": "<p>Hur många kelvin är temperaturerna? Vilken potens av temperaturen beror effekten på?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
@@ -55223,7 +55223,7 @@ window.BANK2 = [
         "fraga": "Hur många procent större är den utstrålade effekten vid 34,0 °C än vid 20,0 °C?",
         "t": "<p>Värmekameror mäter skillnader i utstrålad effekt.</p><p>Hur många procent större är den utstrålade effekten vid 34,0 °C än vid 20,0 °C?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stefan–Boltzmanns lag: \\(P=\\sigma AT^4\\)</p><p>Temperaturen ska vara i kelvin. Effekten är proportionell mot \\(T^4\\).</p><div class=\"facit-matte\">\\[\\left(\\frac{273{,}15+34{,}0}{273{,}15+20{,}0}\\right)^4\\approx1{,}205\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Effekten är 20,5 % större.</p></div>",
-        "ledtrad": "<p>Hur många kelvin är temperaturerna? Hur beror effekten på dem?</p>",
+        "ledtrad": "<p>Hur många gånger högre är 34,0 °C än 20,0 °C i kelvin? Vad blir det upphöjt till fyra?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
@@ -57578,7 +57578,7 @@ window.BANK2 = [
         "fraga": "Hur stor blir brytningsvinkeln om infallsvinkeln är 42,0°?",
         "t": "<p>En laserstråle med våglängden 632,8 nm går från luft ned i sirap. Med infallsvinkeln 30,0° blir brytningsvinkeln 19,24°.</p>Sirapen har brytningsindex 1,517.<p>Hur stor blir brytningsvinkeln om infallsvinkeln är 42,0°?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Brytningslagen: \\(n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\), lös ut \\(\\sin\\alpha_2\\)</p><div class=\"facit-matte\">\\[\\sin\\alpha_2=\\frac{1{,}00\\cdot\\sin42{,}0^\\circ}{1{,}517}\\approx0{,}4411\\]</div><div class=\"facit-matte\">\\[\\alpha_2\\approx26{,}2^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Brytningsvinkeln blir 26,2°.</p></div>",
-        "ledtrad": "<p>Vilken storhet är okänd i brytningslagen?</p>",
+        "ledtrad": "<p>Vilken sida av brytningslagen känner du? Blir vinkeln i sirapen större eller mindre än 42,0°?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
@@ -57588,7 +57588,7 @@ window.BANK2 = [
         "fraga": "Hur stor är infallsvinkeln om brytningsvinkeln är 9,80°?",
         "t": "<p>En laserstråle med våglängden 632,8 nm går från luft ned i sirap. Med infallsvinkeln 30,0° blir brytningsvinkeln 19,24°.</p>Sirapen har brytningsindex 1,517.<p>Hur stor är infallsvinkeln om brytningsvinkeln är 9,80°?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Brytningslagen: \\(n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\), lös ut \\(\\sin\\alpha_1\\)</p><div class=\"facit-matte\">\\[\\sin\\alpha_1=\\frac{1{,}517\\cdot\\sin9{,}80^\\circ}{1{,}00}\\approx0{,}2582\\]</div><div class=\"facit-matte\">\\[\\alpha_1\\approx15{,}0^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Infallsvinkeln är 15,0°.</p></div>",
-        "ledtrad": "<p>Vilken storhet är okänd i brytningslagen?</p>",
+        "ledtrad": "<p>Vilken vinkel ligger i luften? Är den större eller mindre än 9,80°?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
@@ -59944,7 +59944,7 @@ window.BANK2 = [
         "fraga": "Bestäm energin i eV hos en foton från lasern.",
         "t": "<p>En infraröd laser med effekten 200 W har våglängden \\(2{,}0\\cdot10^{-6}\\) m. En UV-lampa med effekten 200 W har våglängden \\(7{,}0\\cdot10^{-8}\\) m.</p><p>Bestäm energin i eV hos en foton från lasern.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\dfrac{hc}{\\lambda}\\)</p><div class=\"facit-matte\">\\[E=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{2{,}0\\cdot10^{-6}}\\approx9{,}932\\cdot10^{-20}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Räkna om till elektronvolt: \\(1~\\text{eV}=1{,}602\\cdot10^{-19}~\\text{J}\\)</p><div class=\"facit-matte\">\\[E=\\frac{9{,}932\\cdot10^{-20}}{1{,}602\\cdot10^{-19}}\\approx0{,}62\\ \\mathrm{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En foton från lasern har energin 0,62 eV.</p></div>",
-        "ledtrad": "<p>Hur hör en fotons energi ihop med våglängden?</p>",
+        "ledtrad": "<p>Hur hör en fotons energi ihop med våglängden? Hur många joule är en elektronvolt?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
@@ -59954,7 +59954,7 @@ window.BANK2 = [
         "fraga": "Bestäm energin i eV hos en foton från UV-lampan.",
         "t": "<p>En infraröd laser med effekten 200 W har våglängden \\(2{,}0\\cdot10^{-6}\\) m. En UV-lampa med effekten 200 W har våglängden \\(7{,}0\\cdot10^{-8}\\) m.</p><p>Bestäm energin i eV hos en foton från UV-lampan.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\dfrac{hc}{\\lambda}\\)</p><div class=\"facit-matte\">\\[E=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{7{,}0\\cdot10^{-8}}\\approx2{,}838\\cdot10^{-18}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Räkna om till elektronvolt: \\(1~\\text{eV}=1{,}602\\cdot10^{-19}~\\text{J}\\)</p><div class=\"facit-matte\">\\[E=\\frac{2{,}838\\cdot10^{-18}}{1{,}602\\cdot10^{-19}}\\approx18\\ \\mathrm{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En foton från UV-lampan har energin 18 eV.</p></div>",
-        "ledtrad": "<p>Hur hör en fotons energi ihop med våglängden?</p>",
+        "ledtrad": "<p>Hur många gånger kortare är UV-ljusets våglängd? Vad gör det med fotonens energi?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
@@ -60836,17 +60836,17 @@ window.BANK2 = [
       {
         "txt": "A",
         "ratt": false,
-        "kommentar": "Vita dvärgar är heta men ljussvaga. De ligger nere till vänster i diagrammet."
+        "kommentar": "A är huvudserien, där de flesta stjärnor finns."
       },
       {
         "txt": "B",
         "ratt": false,
-        "kommentar": "Vita dvärgar är heta men ljussvaga. De ligger nere till vänster i diagrammet."
+        "kommentar": "B ligger uppe till höger. Där finns svala men ljusstarka stjärnor, de röda jättarna."
       },
       {
         "txt": "C",
         "ratt": false,
-        "kommentar": "Vita dvärgar är heta men ljussvaga. De ligger nere till vänster i diagrammet."
+        "kommentar": "C ligger högst upp. Där finns de mest ljusstarka stjärnorna, superjättarna."
       },
       {
         "txt": "D",
@@ -64840,7 +64840,7 @@ window.BANK2 = [
     {
       "txt": "Den halveras",
       "ratt": false,
-      "kommentar": "Fler varv ger starkare fält."
+      "kommentar": "Fler varv ger starkare fält, inte svagare."
     },
     {
       "txt": "Den fyrdubblas",
@@ -64850,7 +64850,7 @@ window.BANK2 = [
     {
       "txt": "Den är oförändrad",
       "ratt": false,
-      "kommentar": "Fler varv ger starkare fält."
+      "kommentar": "Varje varv bidrar till fältet. Med fler varv på samma längd blir fältet starkare."
     }
   ],
   "typ": "varvtal och flödestäthet, begrepp",
@@ -65313,12 +65313,12 @@ window.BANK2 = [
     {
       "txt": "uppåt",
       "ratt": false,
-      "kommentar": "Kontrollera högerhandsregeln för en positiv laddning."
+      "kommentar": "Kraften är vinkelrät mot rörelseriktningen."
     },
     {
       "txt": "nedåt",
       "ratt": false,
-      "kommentar": "Kontrollera högerhandsregeln för en positiv laddning."
+      "kommentar": "Kraften är vinkelrät mot rörelseriktningen."
     },
     {
       "txt": "åt höger",
@@ -65328,17 +65328,17 @@ window.BANK2 = [
     {
       "txt": "åt vänster",
       "ratt": false,
-      "kommentar": "Kontrollera högerhandsregeln för en positiv laddning."
+      "kommentar": "Det är riktningen för en negativ laddning. Jonen är positiv."
     },
     {
       "txt": "in i pappret",
       "ratt": false,
-      "kommentar": "Kontrollera högerhandsregeln för en positiv laddning."
+      "kommentar": "Kraften är vinkelrät mot magnetfältet."
     },
     {
       "txt": "ut ur pappret",
       "ratt": false,
-      "kommentar": "Kontrollera högerhandsregeln för en positiv laddning."
+      "kommentar": "Kraften är vinkelrät mot magnetfältet."
     }
   ],
   "typ": "riktning på kraft på positiv laddning, sökt riktning",
@@ -65581,12 +65581,12 @@ window.BANK2 = [
     {
       "txt": "Den blir lika stor",
       "ratt": false,
-      "kommentar": "Snabbare ändring ger större spänning."
+      "kommentar": "Flödesändringen är lika stor, men den sker på halva tiden. Då blir spänningen större."
     },
     {
       "txt": "Den blir hälften så stor",
       "ratt": false,
-      "kommentar": "Snabbare ändring ger större spänning."
+      "kommentar": "Det är tiden som halveras. Halva tiden ger dubbelt så stor spänning."
     },
     {
       "txt": "Den blir noll",
@@ -71157,7 +71157,7 @@ window.BANK2 = [
   "niva": "C",
   "typ": "supernova som standardljus",
   "poang": "(0/1/0)",
-  "t": "<p>Supernovor av typ Ia har i sitt ljusaste läge den absoluta magnituden ungefär −19,3. En sådan supernova observeras med största apparenta magnituden +16,2. Hubblekonstanten är 70 km/(s·Mpc).</p><p>Hur långt bort är värdgalaxen, och hur snabbt rör den sig bort från oss?</p>",
+  "t": "<p>Supernovor av typ Ia har i sitt ljusaste läge den absoluta magnituden ungefär −19,3. En sådan supernova har den apparenta magnituden +16,2 när den är som ljusast. Hubblekonstanten är 70 km/(s·Mpc).</p><p>Hur långt bort är värdgalaxen, och hur snabbt rör den sig bort från oss?</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avstånd och magnitud: \\(m-M=5\\lg\\dfrac{d}{10}\\), lös ut \\(d\\)</p><div class=\"facit-matte\">\\[\\lg\\frac{d}{10}=\\frac{16{,}2-(-19{,}3)}{5}=7{,}1\\]</div><div class=\"facit-matte\">\\[d=10\\cdot10^{7{,}1}\\approx1{,}26\\cdot10^8\\ \\mathrm{pc}\\]</div><p>Avståndet är 126 Mpc.</p></li><li><p class=\"facit-rubrik\">Hubbles lag: \\(v=H_0d\\)</p><div class=\"facit-matte\">\\[v=70\\cdot126=8820\\ \\mathrm{km/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Galaxen ligger 126 Mpc bort och rör sig bort från oss med farten 8,8·10³ km/s.</p></div>",
   "familj": "Apparent och absolut magnitud",
   "formaga": [

@@ -509,7 +509,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "enhetscirkeln_formler__bestam_trigonometriska_varden_fran_ett_givet_varde",
-    "ledtrad": "<p>Använd trigonometriska ettan, \\(\\sin^2v+\\cos^2v=1\\), och kvadranten för att välja tecken. För b) och c): vad händer med sinus och cosinus vid speglingar i axlarna?</p>",
+    "ledtrad": "<p>Vilket samband gäller mellan sinus och cosinus för samma vinkel, och vilket tecken har cosinus här? Vad händer i b) och c) när vinkeln speglas i axlarna?</p>",
     "spelIntro": "<p>Vinkeln \\(\\alpha\\) ligger i andra kvadranten och \\(\\sin\\alpha=\\dfrac{3}{5}\\).</p><div class=\"fig smal\"><svg width=\"400\" height=\"360\" viewBox=\"0 0 400 360\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Enhetscirkeln med punkten P\"><rect x=\"1\" y=\"1\" width=\"398\" height=\"358\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><line x1=\"40\" y1=\"180\" x2=\"355\" y2=\"180\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M363 180 l-9 -4.5 v9 Z\" fill=\"#24262b\"/><line x1=\"200\" y1=\"335\" x2=\"200\" y2=\"30\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M200 22 l-4.5 9 h9 Z\" fill=\"#24262b\"/><text x=\"355\" y=\"172\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"15\" font-style=\"italic\">x</text><text x=\"214\" y=\"33\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"15\" font-style=\"italic\">y</text><circle cx=\"200\" cy=\"180\" r=\"125\" fill=\"none\" stroke=\"#6b7280\" stroke-width=\"1.8\"/><text x=\"333\" y=\"200\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"12\">1</text><text x=\"61\" y=\"200\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"2.6\" stroke-linejoin=\"round\" paint-order=\"stroke\">−1</text><text x=\"188\" y=\"65\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"12\">1</text><text x=\"184\" y=\"309\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"2.6\" stroke-linejoin=\"round\" paint-order=\"stroke\">−1</text><line x1=\"200\" y1=\"180\" x2=\"100.0\" y2=\"105.0\" stroke=\"#c0392b\" stroke-width=\"2.6\"/><line x1=\"100.0\" y1=\"105.0\" x2=\"100.0\" y2=\"180\" stroke=\"#c0392b\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\"/><line x1=\"100.0\" y1=\"105.0\" x2=\"200\" y2=\"105.0\" stroke=\"#c0392b\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\"/><path d=\"M228 180 A28 28 0 0 0 177.6 163.2\" fill=\"none\" stroke=\"#24262b\" stroke-width=\"1.5\"/><text x=\"213\" y=\"146\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"15\" font-style=\"italic\">α</text><circle cx=\"100.0\" cy=\"105.0\" r=\"5\" fill=\"#24262b\"/><text x=\"84\" y=\"97\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"16\">P</text><text x=\"221\" y=\"111\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">3/5</text></svg></div>",
     "traningsniva": 3,
     "arbetsinsats": 2,
@@ -1345,7 +1345,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "enhetscirkeln_formler__symmetrier_och_periodicitet_i_enhetscirkeln",
-    "ledtrad": "<p>\\(140^\\circ=180^\\circ-40^\\circ\\). Vad händer med sinus och cosinus när en vinkel speglas i \\(y\\)-axeln?</p>",
+    "ledtrad": "<p>Vilken vinkel får du om punkten speglas i \\(y\\)-axeln? Vilken av koordinaterna byter tecken då?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -3575,7 +3575,7 @@ window.BANKMATO2 = [
       "procedur"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>\\(\\tan v=\\frac{\\sin v}{\\cos v}\\). Vad vet du om sinus och cosinus för \\(45^\\circ\\)?</p>",
+    "ledtrad": "<p>Hur hör tangens ihop med sinus och cosinus? Vad vet du om sinus och cosinus för \\(45^\\circ\\)?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -3843,7 +3843,7 @@ window.BANKMATO2 = [
       "begrepp"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>\\(120^\\circ=180^\\circ-60^\\circ\\). Vilket tecken har cosinus i andra kvadranten?</p>",
+    "ledtrad": "<p>Vilken vinkel i första kvadranten har samma cosinus fast med ombytt tecken? Vilket tecken har cosinus i andra kvadranten?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -11645,7 +11645,7 @@ window.BANKMATO2 = [
     ],
     "självrättning": true,
     "familjNyckel": "trig_ekv_formler__trigonometriska_ekvationer_med_andragradssubstitution",
-    "ledtrad": "<p>Ta först kvadratroten: \\(\\sin x=\\pm\\dfrac{\\sqrt3}{2}\\). Vilka fyra vinklar ger dessa värden?</p>",
+    "ledtrad": "<p>Hur många värden kan \\(\\sin x\\) ha när kvadraten är \\(\\frac34\\)? I vilka kvadranter finns lösningarna?</p>",
     "svarFormat": [
       "uttryck",
       "uttryck",
@@ -13449,7 +13449,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": true,
     "familjNyckel": "trig_ekv_formler__trigonometriska_ekvationer_med_identiteter_och_faktorisering",
-    "ledtrad": "<p>Skriv ekvationen som \\(\\sin3x=\\sin(-x)\\). När är två sinusvärden lika?</p>",
+    "ledtrad": "<p>Hur kan \\(-\\sin x\\) skrivas som sinus för en annan vinkel? När är två sinusvärden lika?</p>",
     "svarsstruktur": "mängd",
     "svarFormat": [
       "uttryck",
@@ -39396,7 +39396,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "exp_log_derivata__derivering_av_logaritmfunktioner",
-    "ledtrad": "<p>Undersök \\(g(x)=x-1-\\ln x\\). Var har den sitt minsta värde, och hur stort är det?</p>",
+    "ledtrad": "<p>Vilken funktion får du om allt flyttas till samma led? Var har den sitt minsta värde, och hur stort är det?</p>",
     "traningsniva": 5,
     "arbetsinsats": 3,
     "omrTidigare": [
@@ -42172,7 +42172,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "derivata_problemlosning__geometrisk_optimering_med_derivata",
-    "ledtrad": "<p>Lådans volym är \\(V(x)=x(32-2x)(22-2x)\\). Derivera och sätt \\(V'(x)=0\\). Vilket \\(x\\) är möjligt?</p>",
+    "ledtrad": "<p>Hur långa blir lådans tre sidor när hörnen har klippts bort? Hur stort kan \\(x\\) vara?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -42367,7 +42367,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "familjNyckel": "derivata_problemlosning__tillampad_optimering_med_derivata",
-    "ledtrad": "<p>Lådans volym är \\(V(x)=x(30-2x)(20-2x)\\). Derivera och sätt \\(V'(x)=0\\). Vilket \\(x\\) är möjligt?</p>",
+    "ledtrad": "<p>Hur mycket kortare blir varje sida när två hörn klipps bort? Vad blir då lådans tre mått?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -58231,7 +58231,7 @@ window.BANKMATO2 = [
     "miniräknare": true,
     "geogebra": false,
     "självrättning": true,
-    "ledtrad": "<p>Kvadrera båda leden i \\(y=\\sqrt{4-x^2}\\). Vilken kurva är det?</p>",
+    "ledtrad": "<p>Vilken kurva är grafen till \\(y=\\sqrt{4-x^2}\\)? Hur kan du se det om du får bort rottecknet?</p>",
     "spel": true,
     "traningsniva": 5,
     "arbetsinsats": 3,
@@ -66369,7 +66369,7 @@ window.BANKMATO2 = [
     "poang": "0/2/0",
     "miniräknare": true,
     "geogebra": true,
-    "t": "<p>Området mellan \\(y=2\\) och \\(y=x\\) för \\(0\\le x\\le2\\) roteras kring \\(x\\)-axeln.</p><span class=\"fig\"><svg preserveAspectRatio=\"xMidYMid meet\" width=\"430\" height=\"270\" viewBox=\"0 0 430 270\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Området mellan linjerna y = 2 och y = x för 0 ≤ x ≤ 2.\"><rect x=\"1\" y=\"1\" width=\"428\" height=\"268\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><line x1=\"48.0\" y1=\"22\" x2=\"48.0\" y2=\"232\" stroke=\"#2B2527\" stroke-width=\"1.6\"/><line x1=\"166.0\" y1=\"22\" x2=\"166.0\" y2=\"232\" stroke=\"#D9DDE2\" stroke-width=\"0.7\"/><text x=\"166.0\" y=\"249.0\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14.11\" fill=\"#5C575E\">1</text><line x1=\"284.0\" y1=\"22\" x2=\"284.0\" y2=\"232\" stroke=\"#D9DDE2\" stroke-width=\"0.7\"/><text x=\"284.0\" y=\"249.0\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14.11\" fill=\"#5C575E\">2</text><line x1=\"402.0\" y1=\"22\" x2=\"402.0\" y2=\"232\" stroke=\"#D9DDE2\" stroke-width=\"0.7\"/><text x=\"402.0\" y=\"249.0\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14.11\" fill=\"#5C575E\">3</text><line x1=\"48\" y1=\"232.0\" x2=\"402\" y2=\"232.0\" stroke=\"#2B2527\" stroke-width=\"1.6\"/><line x1=\"48\" y1=\"162.0\" x2=\"402\" y2=\"162.0\" stroke=\"#D9DDE2\" stroke-width=\"0.7\"/><text x=\"40.0\" y=\"166.0\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14.11\" fill=\"#5C575E\">1</text><line x1=\"48\" y1=\"92.0\" x2=\"402\" y2=\"92.0\" stroke=\"#D9DDE2\" stroke-width=\"0.7\"/><text x=\"40.0\" y=\"96.0\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14.11\" fill=\"#5C575E\">2</text><line x1=\"48\" y1=\"22.0\" x2=\"402\" y2=\"22.0\" stroke=\"#D9DDE2\" stroke-width=\"0.7\"/><text x=\"40.0\" y=\"26.0\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14.11\" fill=\"#5C575E\">3</text><polygon points=\"48.0,232.0 48.0,92.0 284.0,92.0\" fill=\"#F6E8E5\" opacity=\"0.85\"/><polyline points=\"48.0,92.0 284.0,92.0\" fill=\"none\" stroke=\"#B43123\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"48.0\" y1=\"232.0\" x2=\"284.0\" y2=\"92.0\" stroke=\"#268FA3\" stroke-width=\"2.6\"/><text x=\"394\" y=\"38\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"16.93\" fill=\"#B43123\">y=2</text><text x=\"238\" y=\"142\" font-family=\"sans-serif\" font-size=\"16.93\" fill=\"#268FA3\">y=x</text></svg></span><p>Bestäm volymen av den kropp som motsvarar området mellan linjerna \\(y=2\\) och \\(y=x\\).</p>",
+    "t": "<p>Området mellan \\(y=2\\) och \\(y=x\\) för \\(0\\le x\\le2\\) roteras kring \\(x\\)-axeln.</p><span class=\"fig\"><svg preserveAspectRatio=\"xMidYMid meet\" width=\"430\" height=\"270\" viewBox=\"0 0 430 270\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Området mellan linjerna y = 2 och y = x för 0 ≤ x ≤ 2.\"><rect x=\"1\" y=\"1\" width=\"428\" height=\"268\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><line x1=\"48.0\" y1=\"22\" x2=\"48.0\" y2=\"232\" stroke=\"#2B2527\" stroke-width=\"1.6\"/><line x1=\"166.0\" y1=\"22\" x2=\"166.0\" y2=\"232\" stroke=\"#D9DDE2\" stroke-width=\"0.7\"/><text x=\"166.0\" y=\"249.0\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14.11\" fill=\"#5C575E\">1</text><line x1=\"284.0\" y1=\"22\" x2=\"284.0\" y2=\"232\" stroke=\"#D9DDE2\" stroke-width=\"0.7\"/><text x=\"284.0\" y=\"249.0\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14.11\" fill=\"#5C575E\">2</text><line x1=\"402.0\" y1=\"22\" x2=\"402.0\" y2=\"232\" stroke=\"#D9DDE2\" stroke-width=\"0.7\"/><text x=\"402.0\" y=\"249.0\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14.11\" fill=\"#5C575E\">3</text><line x1=\"48\" y1=\"232.0\" x2=\"402\" y2=\"232.0\" stroke=\"#2B2527\" stroke-width=\"1.6\"/><line x1=\"48\" y1=\"162.0\" x2=\"402\" y2=\"162.0\" stroke=\"#D9DDE2\" stroke-width=\"0.7\"/><text x=\"40.0\" y=\"166.0\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14.11\" fill=\"#5C575E\">1</text><line x1=\"48\" y1=\"92.0\" x2=\"402\" y2=\"92.0\" stroke=\"#D9DDE2\" stroke-width=\"0.7\"/><text x=\"40.0\" y=\"96.0\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14.11\" fill=\"#5C575E\">2</text><line x1=\"48\" y1=\"22.0\" x2=\"402\" y2=\"22.0\" stroke=\"#D9DDE2\" stroke-width=\"0.7\"/><text x=\"40.0\" y=\"26.0\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14.11\" fill=\"#5C575E\">3</text><polygon points=\"48.0,232.0 48.0,92.0 284.0,92.0\" fill=\"#F6E8E5\" opacity=\"0.85\"/><polyline points=\"48.0,92.0 284.0,92.0\" fill=\"none\" stroke=\"#B43123\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"48.0\" y1=\"232.0\" x2=\"284.0\" y2=\"92.0\" stroke=\"#268FA3\" stroke-width=\"2.6\"/><text x=\"394\" y=\"38\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"16.93\" fill=\"#B43123\">y=2</text><text x=\"238\" y=\"142\" font-family=\"sans-serif\" font-size=\"16.93\" fill=\"#268FA3\">y=x</text></svg></span><p>Bestäm rotationskroppens volym.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tvärsnittet är en cirkelring: \\(V=\\pi\\int_a^b\\left(R^2-r^2\\right)\\,dx\\)</p><p>Ytterradien är 2 och innerradien är \\(x\\).</p><div class=\"facit-matte\">\\[V=\\pi\\int_0^2\\left(2^2-x^2\\right)\\,dx=\\pi\\left[4x-\\frac{x^3}{3}\\right]_0^2\\]</div></li><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[V=\\pi\\left(8-\\frac83-0\\right)=\\frac{16\\pi}{3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{16\\pi}{3}\\) volymenheter.</p></div>",
     "familj": "Rotationsvolymer",
     "formaga": [
@@ -68484,7 +68484,7 @@ window.BANKMATO2 = [
       "procedur"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Vilken kropp bildas? Använd \\(V=\\pi\\int y^2\\,dx\\).</p>",
+    "ledtrad": "<p>Vilken kropp bildas? Vilken radie har varje tvärsnitt?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -69170,7 +69170,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "konjugat_raknesatt__konjugat_och_absolutbelopp_av_komplexa_tal",
-    "ledtrad": "<p>\\(|z|=\\sqrt{a^2+b^2}=5\\) med \\(a=4\\). Vilka värden kan \\(b\\) ha?</p>",
+    "ledtrad": "<p>Hur beräknas absolutbeloppet ur realdelen och imaginärdelen? Hur många värden kan \\(b\\) ha?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -72263,7 +72263,7 @@ window.BANKMATO2 = [
     "rättSvar": null,
     "tolerans": null,
     "självrättning": false,
-    "ledtrad": "<p>Sätt \\(z=a+bi\\). Vad blir \\(z-\\overline z\\)? Använd sedan \\(a^2+b^2=25\\).</p>",
+    "ledtrad": "<p>Vad händer med realdelen och imaginärdelen i \\(z-\\overline z\\)? Vad säger absolutbeloppet sedan om \\(a\\)?</p>",
     "spel": false,
     "traningsniva": 3,
     "arbetsinsats": 2,
@@ -78078,7 +78078,7 @@ window.BANKMATO2 = [
     "självrättning": false,
     "spel": false,
     "familjNyckel": "avlasa_rita__ortslinjer_och_omraden_i_komplexa_talplanet",
-    "ledtrad": "<p>\\(|z-z_0|=r\\) betyder att avståndet från \\(z\\) till punkten \\(z_0\\) är \\(r\\). Vilken figur bildar alla sådana punkter?</p>",
+    "ledtrad": "<p>Vad betyder \\(|z-2|\\) som ett avstånd i det komplexa talplanet? Vilken figur bildar alla punkter på samma avstånd från en punkt?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -92294,7 +92294,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "familjNyckel": "polynomekv_hogre__polynomekvationer_och_komplexa_rotter",
-    "ledtrad": "<p>Faktorisera \\(x^3-8=(x-2)(x^2+2x+4)\\). Har andragradsfaktorn reella rötter?</p>",
+    "ledtrad": "<p>Vilken reell rot har ekvationen? Vilken faktor blir kvar när den är utbruten, och har den reella nollställen?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "omrTidigare": [
@@ -96309,7 +96309,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "spel": true,
     "familjNyckel": "kurvor_radianer__fasforskjutning_i_trigonometriska_funktioner",
-    "ledtrad": "<p>Var hamnar maximipunkten \\((0,\\,1)\\) i respektive alternativ?</p>",
+    "ledtrad": "<p>Var hamnar maximipunkten \\((0,\\,1)\\) i varje alternativ?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "omrTidigare": [
@@ -105992,7 +105992,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>\\(\\tan x=\\dfrac{\\sin x}{\\cos x}\\). När blir nämnaren 0?</p>",
+    "ledtrad": "<p>Hur skrivs tangens med sinus och cosinus? När blir nämnaren 0?</p>",
     "svarstyp": "alternativ",
     "rättSvar": null,
     "tolerans": null,
@@ -109573,7 +109573,7 @@ window.BANKMATO2 = [
     "svarEnhet": "kPa/s",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Skriv \\(p=1200V^{-1}\\) och derivera. Vilket tecken har \\(\\dfrac{dV}{dt}\\)?</p>",
+    "ledtrad": "<p>Hur kan \\(p\\) skrivas som en potens av \\(V\\)? Vilket tecken har volymens förändringshastighet?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -115876,7 +115876,7 @@ window.BANKMATO2 = [
     "visaAlternativ": true,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Utgå från \\(\\cos2x=\\cos^2x-\\sin^2x\\). Vad kan \\(\\cos^2x\\) bytas mot?</p>",
+    "ledtrad": "<p>Vad är \\(\\cos2x\\) uttryckt i \\(\\sin x\\) och \\(\\cos x\\)? Vad kan \\(\\cos^2x\\) bytas mot?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -120727,7 +120727,7 @@ window.BANKMATO2 = [
     "tolerans": 0.005,
     "traningsniva": 3,
     "arbetsinsats": 2,
-    "ledtrad": "<p>Pröva \\(x=\\dfrac\\pi2\\) i båda funktionerna. Vilken graf ligger överst mellan skärningspunkterna?</p>",
+    "ledtrad": "<p>Vilket känt sinusvärde kan ge den andra skärningspunkten? Vilken graf ligger överst mellan skärningspunkterna?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {

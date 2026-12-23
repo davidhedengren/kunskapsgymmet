@@ -8432,7 +8432,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "uttryck",
     "familjNyckel": "dubbla_vinkeln__anvanda_formler_for_dubbla_vinkeln",
-    "ledtrad": "<p>\\(2v=60^\\circ\\). Vilket exakt värde har \\(\\sin60^\\circ\\)?</p>",
+    "ledtrad": "<p>Vilken vinkel är \\(2v\\)? Har sinus ett exakt värde för den?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "omrTidigare": [
@@ -51965,7 +51965,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "integraler_primitiva__bestam_primitiva_funktioner",
-    "ledtrad": "<p>Vilken funktion har derivatan \\(\\sin x\\)? I c) är \\(2e^{2x}\\) derivatan av \\(e^{2x}\\).</p>",
+    "ledtrad": "<p>Vilken funktion har derivatan \\(\\sin x\\)? Vad får du om du deriverar \\(e^{2x}\\)?</p>",
     "spelIntro": "<p>Bestäm en primitiv funktion.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -52606,7 +52606,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "integraler_primitiva__bestam_primitiva_funktioner",
-    "ledtrad": "<p>Vad får du om du deriverar \\(e^{2x}\\) och \\(\\sin3x\\)? Vad måste du då kompensera för?</p>",
+    "ledtrad": "<p>Vad får du om du deriverar \\(e^{4x}\\) och \\(\\sin3x\\)? Vad måste du då kompensera för?</p>",
     "spelIntro": "<p>Bestäm en primitiv funktion.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -66963,7 +66963,7 @@ window.BANKMATO2 = [
       "kort_text"
     ],
     "familjNyckel": "skivmetoden__rotationsvolymer",
-    "ledtrad": "<p>Varje tvärsnitt är en cirkelskiva med radien \\(y\\). Volymen är \\(\\pi\\int_a^by^2\\,dx\\). Vilken kropp får du när en rät linje genom origo roteras?</p>",
+    "ledtrad": "<p>Varje tvärsnitt är en cirkelskiva. Vilken radie har den? Vilken kropp får du när en rät linje genom origo roteras?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Området under \\(y=2x\\) från \\(x=0\\) till \\(x=3\\) roteras kring \\(x\\)-axeln.</p>",
     "spelDelar": [
@@ -68150,7 +68150,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "skivmetoden__rotationsvolymer",
-    "ledtrad": "<p>Varje tvärsnitt är en cirkelskiva med radien \\(y\\). Volymen är \\(\\pi\\int_a^by^2\\,dx\\). Vilken kropp bildas?</p>",
+    "ledtrad": "<p>Varje tvärsnitt är en cirkelskiva. Vilken radie har den? Vilken kropp bildas?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -68490,7 +68490,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "uttryck",
     "familjNyckel": "skivmetoden__rotationsvolymer",
-    "ledtrad": "<p>Varje tvärsnitt är en cirkelskiva med radien \\(y\\). Volymen är \\(\\pi\\int_a^by^2\\,dx\\). Vilken kropp bildas?</p>",
+    "ledtrad": "<p>Varje tvärsnitt är en cirkelskiva. Vilken radie har den? Vilken kropp bildas?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -92365,7 +92365,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": true,
     "familjNyckel": "andragradsekv_komplexa__andragradsekvationer_med_komplexa_losningar",
-    "ledtrad": "<p>\\(x^2=-4\\). Vilket tal i kvadrat blir −4?</p>",
+    "ledtrad": "<p>Vad måste \\(x^2\\) vara? Vilket imaginärt tal ger det i kvadrat?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "omrTidigare": [

@@ -10080,7 +10080,7 @@ window.BANK2 = [
       "Vågrörelsers fart, reflektion och brytning"
     ],
     "familjNyckelFöreHierarki": "vagrorelser__vagrorelser_fart_reflektion_och_brytning",
-    "ledtrad": "<p>Vilket samband finns mellan hastighet, frekvens och våglängd? Vilken storhet söks?</p>",
+    "ledtrad": "<p>Hur långt rör sig vågen på en sekund? Hur många våglängder ryms på den sträckan?</p>",
     "traningsniva": 1
   },
   {
@@ -10851,7 +10851,7 @@ window.BANK2 = [
       "Ljudvågors fart, grundton och övertoner"
     ],
     "familjNyckelFöreHierarki": "ljudvagor__ljudvagor_fart_grundton_och_overtoner",
-    "ledtrad": "<p>Vilket samband finns mellan hastighet, frekvens och våglängd?</p>",
+    "ledtrad": "<p>Hur långt når ljudet på en sekund? Hur många våglängder ryms på den sträckan?</p>",
     "omrTidigare": [
       "ljudvagor"
     ],
@@ -11871,7 +11871,7 @@ window.BANK2 = [
     "svarFormat": "numeriskt",
     "svarEnhet": "cm",
     "familjNyckelTidigare": "extrema_frekvenser__ultraljud",
-    "ledtrad": "<p>Vilket samband finns mellan hastighet, frekvens och våglängd? Hur många hertz är 50 kHz?</p>",
+    "ledtrad": "<p>Hur många hertz är 50 kHz? Hur långt hinner ljudet under en svängning?</p>",
     "omrTidigare": [
       "extrema_frekvenser"
     ],
@@ -11965,7 +11965,7 @@ window.BANK2 = [
     "svarFormat": "numeriskt",
     "svarEnhet": "m",
     "familjNyckelTidigare": "extrema_frekvenser__infraljud",
-    "ledtrad": "<p>Vilket samband finns mellan hastighet, frekvens och våglängd?</p>",
+    "ledtrad": "<p>Hur långt hinner ljudet under en hel svängning?</p>",
     "omrTidigare": [
       "extrema_frekvenser"
     ],
@@ -13597,7 +13597,7 @@ window.BANK2 = [
     "typ": "resonera om aktiv bullerdämpning med källor i motfas",
     "t": "<p>Ett system för aktiv bullerdämpning skapar ett motljud med samma frekvens och amplitud som fläktljudet, men i motfas. Det betyder att när fläktljudet skickar ut en vågtopp skickar högtalaren samtidigt ut en vågdal, och tvärtom. Ljudets våglängd är 0,60 m.</p><span class=\"fig bred\"><svg viewBox=\"4.400 66.000 431.200 98.686\" width=\"620\" height=\"142\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Principbild av aktiv bullerdämpning med huvudljud, motljud och en lyssnare.\" xmlns=\"http://www.w3.org/2000/svg\"><title>Principbild av aktiv bullerdämpning med huvudljud, motljud och en lyssnare.</title><rect x=\"22\" y=\"150\" width=\"396\" height=\"9\" fill=\"#EDEEF1\"/><g transform=\"translate(75 98)\"><circle cx=\"0\" cy=\"0\" r=\"22\" fill=\"#EDEEF1\" stroke=\"#2B2527\" stroke-width=\"2\"/><path d=\"M-8,-8 Q0,-18 8,-8 M-8,8 Q0,18 8,8\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"2\"/><text x=\"0\" y=\"39\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"12.86\">fläkt</text></g><g transform=\"translate(185 98)\"><rect x=\"-18\" y=\"-25\" width=\"26\" height=\"50\" rx=\"3\" fill=\"#EDEEF1\" stroke=\"#2B2527\" stroke-width=\"2\"/><polygon points=\"8,-13 27,-23 27,23 8,13\" fill=\"#fff\" stroke=\"#2B2527\" stroke-width=\"2\"/><path d=\"M33,-14 Q47,0 33,14\" fill=\"none\" stroke=\"#2A5D9E\" stroke-width=\"1.8\"/><path d=\"M39,-21 Q60,0 39,21\" fill=\"none\" stroke=\"#2A5D9E\" stroke-width=\"1.4\"/><text x=\"0\" y=\"42\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"14.15\" font-weight=\"600\" fill=\"#2B2527\">motljud</text></g><g transform=\"translate(360 98)\"><path d=\"M2,-17 C-15,-17 -17,1 -8,8 C-2,13 -6,19 2,19 C10,19 11,10 8,5 C5,1 12,-3 8,-9 C6,-13 1,-12 -1,-8\" fill=\"#fff\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M-1,-7 C5,-8 7,-2 3,2 C0,5 0,9 3,11\" fill=\"none\" stroke=\"#9A959C\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><text x=\"0\" y=\"38\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"14.15\" font-weight=\"600\" fill=\"#2B2527\">öra</text></g><path d=\"M100 90 Q135 65 160 90 T220 90 T280 90 T335 90\" fill=\"none\" stroke=\"#B43123\" stroke-width=\"2.3\"/><path d=\"M212 108 Q245 133 275 108 T335 108\" fill=\"none\" stroke=\"#2A5D9E\" stroke-width=\"2.3\"/></svg></span><ol type=\"a\"><li>Vad händer i en punkt som ligger lika långt från fläkten som från högtalaren?</li><li>Vad händer om motljudets väg i stället blir 0,30 m längre?</li></ol>",
     "kgInstruktion": "Svara med maximum eller minimum.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lika långa vägar: \\(\\Delta s=0\\)</p><p>Vågtoppen från fläkten kommer fram samtidigt som vågdalen från högtalaren. Ljuden släcker ut varandra.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Punkten ligger i ett minimum.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför vägskillnaden med våglängden</p><div class=\"facit-matte\">\\[\\frac{\\Delta s}{\\lambda}=\\frac{0{,}30}{0{,}60}=0{,}5\\]</div><p>Motljudet kommer en halv våglängd senare. Då möter vågtopp vågtopp, och ljuden förstärker varandra.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Punkten ligger i ett maximum.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lika långa vägar: \\(\\Delta s=0\\)</p><p>Vågtoppen från fläkten kommer fram samtidigt som vågdalen från högtalaren. Ljuden släcker ut varandra.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Punkten ligger i ett minimum.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför vägskillnaden med våglängden</p><div class=\"facit-matte\">\\[\\frac{\\Delta s}{\\lambda}=\\frac{0{,}30}{0{,}60}=0{,}5\\]</div><p>Motljudet kommer en halv våglängd senare. Då möts två vågtoppar, och ljuden förstärker varandra.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Punkten ligger i ett maximum.</p></div></div></div>",
     "familj": "Maximum eller minimum ur vägskillnaden",
     "formaga": [
       "begrepp",
@@ -13631,7 +13631,7 @@ window.BANK2 = [
         "etikett": "b",
         "t": "<p>Ett system för aktiv bullerdämpning skapar ett motljud med samma frekvens och amplitud som fläktljudet, men i motfas. Det betyder att när fläktljudet skickar ut en vågtopp skickar högtalaren samtidigt ut en vågdal, och tvärtom. Ljudets våglängd är 0,60 m.</p><span class=\"fig bred\"><svg aria-label=\"Principbild av aktiv bullerdämpning med huvudljud, motljud och en lyssnare.\" height=\"142\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" viewBox=\"4.400 66.000 431.200 98.686\" width=\"620\" xmlns=\"http://www.w3.org/2000/svg\"><title>Principbild av aktiv bullerdämpning med huvudljud, motljud och en lyssnare.</title><rect fill=\"#EDEEF1\" height=\"9\" width=\"396\" x=\"22\" y=\"150\"></rect><g transform=\"translate(75 98)\"><circle cx=\"0\" cy=\"0\" fill=\"#EDEEF1\" r=\"22\" stroke=\"#2B2527\" stroke-width=\"2\"></circle><path d=\"M-8,-8 Q0,-18 8,-8 M-8,8 Q0,18 8,8\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"2\"></path><text font-family=\"IBM Plex Mono\" font-size=\"12.86\" text-anchor=\"middle\" x=\"0\" y=\"39\">fläkt</text></g><g transform=\"translate(185 98)\"><rect fill=\"#EDEEF1\" height=\"50\" rx=\"3\" stroke=\"#2B2527\" stroke-width=\"2\" width=\"26\" x=\"-18\" y=\"-25\"></rect><polygon fill=\"#fff\" points=\"8,-13 27,-23 27,23 8,13\" stroke=\"#2B2527\" stroke-width=\"2\"></polygon><path d=\"M33,-14 Q47,0 33,14\" fill=\"none\" stroke=\"#2A5D9E\" stroke-width=\"1.8\"></path><path d=\"M39,-21 Q60,0 39,21\" fill=\"none\" stroke=\"#2A5D9E\" stroke-width=\"1.4\"></path><text fill=\"#2B2527\" font-family=\"IBM Plex Mono\" font-size=\"14.15\" font-weight=\"600\" text-anchor=\"middle\" x=\"0\" y=\"42\">motljud</text></g><g transform=\"translate(360 98)\"><path d=\"M2,-17 C-15,-17 -17,1 -8,8 C-2,13 -6,19 2,19 C10,19 11,10 8,5 C5,1 12,-3 8,-9 C6,-13 1,-12 -1,-8\" fill=\"#fff\" stroke=\"#2B2527\" stroke-linecap=\"round\" stroke-width=\"2\"></path><path d=\"M-1,-7 C5,-8 7,-2 3,2 C0,5 0,9 3,11\" fill=\"none\" stroke=\"#9A959C\" stroke-linecap=\"round\" stroke-width=\"1.5\"></path><text fill=\"#2B2527\" font-family=\"IBM Plex Mono\" font-size=\"14.15\" font-weight=\"600\" text-anchor=\"middle\" x=\"0\" y=\"38\">öra</text></g><path d=\"M100 90 Q135 65 160 90 T220 90 T280 90 T335 90\" fill=\"none\" stroke=\"#B43123\" stroke-width=\"2.3\"></path><path d=\"M212 108 Q245 133 275 108 T335 108\" fill=\"none\" stroke=\"#2A5D9E\" stroke-width=\"2.3\"></path></svg></span><div class=\"spel-en-del\"><p>Vad händer om motljudets väg i stället blir 0,30 m längre?</p></div>",
         "kgInstruktion": "Svara med maximum eller minimum.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför vägskillnaden med våglängden</p><div class=\"facit-matte\">\\[\\frac{\\Delta s}{\\lambda}=\\frac{0{,}30}{0{,}60}=0{,}5\\]</div><p>Motljudet kommer en halv våglängd senare. Då möter vågtopp vågtopp, och ljuden förstärker varandra.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Punkten ligger i ett maximum.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför vägskillnaden med våglängden</p><div class=\"facit-matte\">\\[\\frac{\\Delta s}{\\lambda}=\\frac{0{,}30}{0{,}60}=0{,}5\\]</div><p>Motljudet kommer en halv våglängd senare. Då möts två vågtoppar, och ljuden förstärker varandra.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Punkten ligger i ett maximum.</p></div>",
         "ledtrad": "<p>Hur stor del av en våglängd är 0,30 m? Vad möter en vågtopp från fläkten då?</p>",
         "niva": "C",
         "poang": "0/1/0"
@@ -14788,7 +14788,7 @@ window.BANK2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckelTidigare": "kondensatorer__kapacitans_laddning_och_spanning",
-    "ledtrad": "<p>Vilket samband finns mellan laddning, kapacitans och spänning?</p>",
+    "ledtrad": "<p>Hur stor laddning lagras för varje volt?</p>",
     "omrTidigare": [
       "kondensatorer"
     ],
@@ -14847,7 +14847,7 @@ window.BANK2 = [
         "etikett": "a",
         "t": "<p>En kondensator på 220 µF laddas till 9,0 V.</p><div class=\"spel-en-del\"><p>Bestäm den lagrade energin.</p></div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kondensatorns energi: \\(W=\\dfrac{CU^2}{2}\\)</p><div class=\"facit-matte\">\\[W=\\frac{220\\cdot10^{-6}\\cdot9{,}0^2}{2}\\approx8{,}9\\cdot10^{-3}\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Energin är 8,9 mJ.</p></div>",
-        "ledtrad": "<p>Vilket samband finns mellan energi, kapacitans och spänning?</p>",
+        "ledtrad": "<p>Hur många farad är 220 µF? Vad händer med energin om spänningen fördubblas?</p>",
         "niva": "C",
         "poang": "0/1/0"
       },
@@ -15642,7 +15642,7 @@ window.BANK2 = [
         "etikett": "b",
         "t": "<p>En kondensator på 47 µF ansluts till 230 V, 50 Hz.</p><div class=\"spel-en-del\"><p>Bestäm strömmens effektivvärde.</p></div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kondensatorns reaktans: \\(X_C=\\dfrac{1}{2\\pi fC}\\)</p><div class=\"facit-matte\">\\[X_C=\\frac{1}{2\\pi\\cdot50\\cdot47\\cdot10^{-6}}\\approx67{,}7~\\Omega\\]</div></li><li><p class=\"facit-rubrik\">Ohms lag med reaktansen: \\(U=X_CI\\), lös ut \\(I\\)</p><div class=\"facit-matte\">\\[I=\\frac{230}{67{,}7}\\approx3{,}40\\ \\mathrm{A}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Strömmens effektivvärde är 3,40 A.</p></div>",
-        "ledtrad": "<p>Hur stor är reaktansen? Vilket samband finns mellan spänning, reaktans och ström?</p>",
+        "ledtrad": "<p>Hur stor är reaktansen? Hur många volt behövs för varje ampere?</p>",
         "niva": "C",
         "poang": "0/1/0"
       }
@@ -28386,7 +28386,7 @@ window.BANK2 = [
     "svarFormat": "numeriskt",
     "svarEnhet": "MeV",
     "familjNyckelFöreHierarki": "massa_och_energi__massa_energi_ekvivalens",
-    "ledtrad": "<p>Utgå från elektronens vilomassa och \\(E_0=mc^2\\). Hur omvandlar du sedan joule till MeV?</p>",
+    "ledtrad": "<p>Hur stor är elektronens vilomassa? Hur omvandlar du joule till MeV?</p>",
     "omrTidigare": [
       "massa_och_energi"
     ],
@@ -28668,7 +28668,7 @@ window.BANK2 = [
     "svarFormat": "numeriskt",
     "svarEnhet": "kg",
     "familjNyckelFöreHierarki": "massa_och_energi__massa_energi_ekvivalens",
-    "ledtrad": "<p>Den levererade elenergin är 30 % av den frigjorda energin. Vilken energimängd ska du använda i \\(E=\\Delta m\\,c^2\\)?</p>",
+    "ledtrad": "<p>Elenergin är 30 % av den frigjorda energin. Vilken av dem hör ihop med massminskningen?</p>",
     "omrTidigare": [
       "massa_och_energi"
     ],
@@ -29604,7 +29604,7 @@ window.BANK2 = [
         "etikett": "a",
         "t": "<p>En plattkondensator har kapacitansen 4,7 µF och laddas upp till spänningen 12 V.</p><p>Bestäm laddningen på plattorna.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kondensatorns laddning: \\(Q=CU\\)</p><div class=\"facit-matte\">\\[Q=4{,}7\\cdot10^{-6}\\cdot12=5{,}64\\cdot10^{-5}\\ \\mathrm{C}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Laddningen är 56 µC.</p></div>",
-        "ledtrad": "<p>Vilket samband finns mellan laddning, kapacitans och spänning?</p>",
+        "ledtrad": "<p>Hur stor laddning lagras på plattorna för varje volt?</p>",
         "niva": "C",
         "poang": "0/1/0",
         "fraga": "Bestäm laddningen på plattorna."
@@ -32418,7 +32418,7 @@ window.BANK2 = [
         "fraga": "Bestäm våglängden.",
         "t": "<p>Två vågkällor A och B i en vattenbassäng svänger i fas med frekvensen 7,5 Hz. Vågorna har hastigheten 18 cm/s. En punkt P ligger på tredje nodlinjen.</p><p>Bestäm våglängden.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vågens hastighet: \\(v=f\\lambda\\), lös ut \\(\\lambda\\)</p><div class=\"facit-matte\">\\[\\lambda=\\frac{18}{7{,}5}=2{,}4\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Våglängden är 2,4 cm.</p></div>",
-        "ledtrad": "<p>Vilket samband finns mellan hastighet, frekvens och våglängd?</p>",
+        "ledtrad": "<p>Hur långt rör sig vågorna på en sekund? Hur många våglängder ryms på den sträckan?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
@@ -32966,7 +32966,7 @@ window.BANK2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckelTidigare": "kondensatorer__energi_i_kondensator",
-    "ledtrad": "<p>Vilket samband finns mellan energi, kapacitans och spänning?</p>",
+    "ledtrad": "<p>Hur många farad är 100 µF? Vad händer med energin om spänningen fördubblas?</p>",
     "omrTidigare": [
       "kondensatorer"
     ],
@@ -32996,7 +32996,7 @@ window.BANK2 = [
     "svarFormat": "numeriskt",
     "svarEnhet": "µC",
     "familjNyckelTidigare": "kondensatorer__kapacitans_laddning_och_spanning",
-    "ledtrad": "<p>Vilket samband finns mellan laddning, kapacitans och spänning?</p>",
+    "ledtrad": "<p>Hur stor laddning lagras för varje volt?</p>",
     "omrTidigare": [
       "kondensatorer"
     ],
@@ -33028,7 +33028,7 @@ window.BANK2 = [
     "svarFormat": "numeriskt",
     "svarEnhet": "µC",
     "familjNyckelTidigare": "kondensatorer__kapacitans_laddning_och_spanning",
-    "ledtrad": "<p>Vilket samband finns mellan laddning, kapacitans och spänning?</p>",
+    "ledtrad": "<p>Hur stor laddning tar kondensatorn emot för varje volt?</p>",
     "omrTidigare": [
       "kondensatorer"
     ],
@@ -33060,7 +33060,7 @@ window.BANK2 = [
     "svarFormat": "numeriskt",
     "svarEnhet": "µC",
     "familjNyckelTidigare": "kondensatorer__kapacitans_laddning_och_spanning",
-    "ledtrad": "<p>Vilket samband finns mellan laddning, kapacitans och spänning?</p>",
+    "ledtrad": "<p>Hur många coulomb lagras för varje volt?</p>",
     "omrTidigare": [
       "kondensatorer"
     ],
@@ -33092,7 +33092,7 @@ window.BANK2 = [
     "svarFormat": "numeriskt",
     "svarEnhet": "µF",
     "familjNyckelTidigare": "kondensatorer__kapacitans_laddning_och_spanning",
-    "ledtrad": "<p>Vilket samband finns mellan laddning, kapacitans och spänning?</p>",
+    "ledtrad": "<p>Vad säger kapacitansen om laddningen för varje volt?</p>",
     "omrTidigare": [
       "kondensatorer"
     ],
@@ -33124,7 +33124,7 @@ window.BANK2 = [
     "svarFormat": "numeriskt",
     "svarEnhet": "V",
     "familjNyckelTidigare": "kondensatorer__kapacitans_laddning_och_spanning",
-    "ledtrad": "<p>Vilket samband finns mellan laddning, kapacitans och spänning?</p>",
+    "ledtrad": "<p>Hur stor laddning lagras för varje volt? Hur många volt behövs då för 150 µC?</p>",
     "omrTidigare": [
       "kondensatorer"
     ],
@@ -33156,7 +33156,7 @@ window.BANK2 = [
     "svarFormat": "numeriskt",
     "svarEnhet": "mJ",
     "familjNyckelTidigare": "kondensatorer__energi_i_kondensator",
-    "ledtrad": "<p>Vilket samband finns mellan energi, kapacitans och spänning?</p>",
+    "ledtrad": "<p>Hur ändras energin om spänningen fördubblas? Hur stor är kapacitansen i farad?</p>",
     "omrTidigare": [
       "kondensatorer"
     ],
@@ -33188,7 +33188,7 @@ window.BANK2 = [
     "svarFormat": "numeriskt",
     "svarEnhet": "mJ",
     "familjNyckelTidigare": "kondensatorer__energi_i_kondensator",
-    "ledtrad": "<p>Vilket samband finns mellan energi, kapacitans och spänning?</p>",
+    "ledtrad": "<p>Hur många farad är 47 µF? Hur beror energin på spänningen?</p>",
     "omrTidigare": [
       "kondensatorer"
     ],
@@ -33221,7 +33221,7 @@ window.BANK2 = [
     "svarFormat": "numeriskt",
     "svarEnhet": "V",
     "familjNyckelTidigare": "kondensatorer__energi_i_kondensator",
-    "ledtrad": "<p>Vilket samband finns mellan energi, kapacitans och spänning?</p>",
+    "ledtrad": "<p>Hur många joule är 20 mJ? Får du först fram spänningen eller dess kvadrat?</p>",
     "omrTidigare": [
       "kondensatorer"
     ],
@@ -35829,14 +35829,14 @@ window.BANK2 = [
       true
     ],
     "familjNyckelTidigare": "exoplaneter__detektion_av_exoplaneter",
-    "ledtrad": "<p>Vilken storhet är okänd i sambandet?</p>",
+    "ledtrad": "<p>Vilken massa har stjärnan? Får du först fram banradien eller banradien upphöjd till 3?</p>",
     "spelDelning": "deluppgifter",
     "spelDelar": [
       {
         "etikett": "a",
         "t": "<p>Två planeter går i cirkelbanor runt en stjärna med massan 1,2 solmassor. Använd Keplers tredje lag \\(a^3=MT^2\\), där \\(a\\) anges i AU, \\(M\\) i solmassor och \\(T\\) i år.</p><div class=\"spel-en-del\"><p>Den första planetens omloppstid är 3,5 år. Hur stor är banradien?</p></div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Keplers tredje lag: \\(a^3=MT^2\\)</p><div class=\"facit-matte\">\\[a^3=1{,}2\\cdot3{,}5^2=14{,}7\\]</div><div class=\"facit-matte\">\\[a=14{,}7^{1/3}\\approx2{,}45\\ \\mathrm{AU}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Planetens banradie är 2,45 AU.</p></div>",
-        "ledtrad": "<p>Vilken storhet är okänd i sambandet?</p>",
+        "ledtrad": "<p>Får du först fram banradien eller banradien upphöjd till 3?</p>",
         "niva": "C",
         "poang": "0/1/0"
       },
@@ -35844,7 +35844,7 @@ window.BANK2 = [
         "etikett": "b",
         "t": "<p>Två planeter går i cirkelbanor runt en stjärna med massan 1,2 solmassor. Använd Keplers tredje lag \\(a^3=MT^2\\), där \\(a\\) anges i AU, \\(M\\) i solmassor och \\(T\\) i år.</p><div class=\"spel-en-del\"><p>Den andra planetens banradie är 1,0 AU. Hur lång är omloppstiden?</p></div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Keplers tredje lag: \\(a^3=MT^2\\), lös ut \\(T\\)</p><div class=\"facit-matte\">\\[T=\\sqrt{\\frac{1{,}0^3}{1{,}2}}\\approx0{,}913~\\text{år}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Planetens omloppstid är 0,91 år.</p></div>",
-        "ledtrad": "<p>Vilken massa har stjärnan? Vilken storhet är okänd nu?</p>",
+        "ledtrad": "<p>Vilken massa har stjärnan? Får du först fram omloppstiden eller dess kvadrat?</p>",
         "niva": "C",
         "poang": "0/1/0"
       }
@@ -38331,7 +38331,7 @@ window.BANK2 = [
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>Vilken kraft håller kvar protonen i cirkelbanan? Vilken storhet är okänd?</p>",
+    "ledtrad": "<p>Vilken kraft håller kvar protonen i cirkelbanan? Hur många meter är 5,5 cm?</p>",
     "traningsniva": 2,
     "familjNyckel": "laddade_partiklar__magnetisk_kraft_och_banradie"
   },
@@ -39562,7 +39562,7 @@ window.BANK2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "svarEnhet": "Mpc",
-    "ledtrad": "<p>Hur hör galaxens fart ihop med avståndet? Vilken storhet är okänd?</p>",
+    "ledtrad": "<p>Hur mycket ökar farten för varje megaparsec? Hur många sådana steg ger 3 500 km/s?</p>",
     "familjTidigare": [
       "Hubbles lag och rödförskjutning"
     ],
@@ -39591,7 +39591,7 @@ window.BANK2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "svarEnhet": "Mpc",
-    "ledtrad": "<p>Hur hör galaxens fart ihop med avståndet? Vilken storhet är okänd?</p>",
+    "ledtrad": "<p>Hur mycket ökar farten för varje megaparsec? Hur många sådana steg ger 14 000 km/s?</p>",
     "familjTidigare": [
       "Hubbles lag och rödförskjutning"
     ],
@@ -41286,7 +41286,7 @@ window.BANK2 = [
     "niva": "E",
     "typ": "vågor vid bryggan",
     "poang": "(2/0/0)",
-    "t": "<p>Betrice står i havet vid en lång brygga. Från första till sjätte vågtoppen som passerar hennes knän tar det 50,0 s. Avståndet mellan två vågtoppar är ungefär 32 m.</p><ol type=\"a\"><li>Bestäm vågens period.</li><li>Bestäm vågens hastighet.</li></ol>",
+    "t": "<p>Beatrice står i havet vid en lång brygga. Från första till sjätte vågtoppen som passerar hennes knän tar det 50,0 s. Avståndet mellan två vågtoppar är ungefär 32 m.</p><ol type=\"a\"><li>Bestäm vågens period.</li><li>Bestäm vågens hastighet.</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från den första till den sjätte vågtoppen är det fem perioder</p><div class=\"facit-matte\">\\[T=\\frac{50{,}0}{5}=10{,}0\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perioden är 10,0 s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vågens hastighet: \\(v=\\dfrac{\\lambda}{T}\\)</p><p>Avståndet mellan två vågtoppar är våglängden.</p><div class=\"facit-matte\">\\[v=\\frac{32}{10{,}0}=3{,}2\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Hastigheten är 3,2 m/s.</p></div></div></div>",
     "id": "2.428",
     "miniräknare": true,
@@ -41320,12 +41320,12 @@ window.BANK2 = [
       "m/s"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Betrice står i havet vid en lång brygga. Från första till sjätte vågtoppen som passerar hennes knän tar det 50,0 s. Avståndet mellan två vågtoppar är ungefär 32 m.</p>",
+    "spelIntro": "<p>Beatrice står i havet vid en lång brygga. Från första till sjätte vågtoppen som passerar hennes knän tar det 50,0 s. Avståndet mellan två vågtoppar är ungefär 32 m.</p>",
     "spelDelar": [
       {
         "etikett": "a",
         "fraga": "Bestäm vågens period.",
-        "t": "<p>Betrice står i havet vid en lång brygga. Från första till sjätte vågtoppen som passerar hennes knän tar det 50,0 s. Avståndet mellan två vågtoppar är ungefär 32 m.</p><p>Bestäm vågens period.</p>",
+        "t": "<p>Beatrice står i havet vid en lång brygga. Från första till sjätte vågtoppen som passerar hennes knän tar det 50,0 s. Avståndet mellan två vågtoppar är ungefär 32 m.</p><p>Bestäm vågens period.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från den första till den sjätte vågtoppen är det fem perioder</p><div class=\"facit-matte\">\\[T=\\frac{50{,}0}{5}=10{,}0\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perioden är 10,0 s.</p></div>",
         "ledtrad": "<p>Hur många perioder går det från den första vågtoppen till den sjätte?</p>",
         "niva": "E",
@@ -41335,7 +41335,7 @@ window.BANK2 = [
       {
         "etikett": "b",
         "fraga": "Bestäm vågens hastighet.",
-        "t": "<p>Betrice står i havet vid en lång brygga. Från första till sjätte vågtoppen som passerar hennes knän tar det 50,0 s. Avståndet mellan två vågtoppar är ungefär 32 m.</p>Perioden är 10 s.<p>Bestäm vågens hastighet.</p>",
+        "t": "<p>Beatrice står i havet vid en lång brygga. Från första till sjätte vågtoppen som passerar hennes knän tar det 50,0 s. Avståndet mellan två vågtoppar är ungefär 32 m.</p>Perioden är 10 s.<p>Bestäm vågens hastighet.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från den första till den sjätte vågtoppen är det fem perioder</p><div class=\"facit-matte\">\\[T=\\frac{50{,}0}{5}=10{,}0\\ \\mathrm{s}\\]</div></li><li><p class=\"facit-rubrik\">Vågens hastighet: \\(v=\\dfrac{\\lambda}{T}\\)</p><p>Avståndet mellan två vågtoppar är våglängden.</p><div class=\"facit-matte\">\\[v=\\frac{32}{10{,}0}=3{,}2\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Hastigheten är 3,2 m/s.</p></div>",
         "ledtrad": "<p>Vilken period har vågen? Hur långt kommer den på en period?</p>",
         "niva": "E",
@@ -41399,7 +41399,7 @@ window.BANK2 = [
         "fraga": "Bestäm vågens frekvens.",
         "t": "<p>En transversell våg i en sträng har hastigheten 450 m/s, våglängden 0,18 m och amplituden 2,0 mm.</p><p>Bestäm vågens frekvens.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vågens hastighet: \\(v=f\\lambda\\), lös ut \\(f\\)</p><div class=\"facit-matte\">\\[f=\\frac{450}{0{,}18}=2\\,500\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Frekvensen är 2 500 Hz.</p></div>",
-        "ledtrad": "<p>Vilket samband finns mellan hastighet, frekvens och våglängd?</p>",
+        "ledtrad": "<p>Hur långt rör sig vågen på en sekund? Hur många våglängder är det?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
@@ -45288,7 +45288,7 @@ window.BANK2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "miniräknare": true,
-    "ledtrad": "<p>Vilket brytningsindex har luft? Vilken storhet är okänd?</p>",
+    "ledtrad": "<p>Vilket brytningsindex har luft? Bryts strålen mot eller från normalen?</p>",
     "familjTidigare": [
       "Snells lag och brytning"
     ],
@@ -45438,7 +45438,7 @@ window.BANK2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "svarEnhet": "eV",
-    "ledtrad": "<p>Vilket värde ska sättas in i formeln för energinivåerna?</p>",
+    "ledtrad": "<p>Vilket tal ska 13,6 divideras med i nivån \\(n=4\\)?</p>",
     "familjTidigare": [
       "Bohrs atommodell"
     ],
@@ -45546,7 +45546,7 @@ window.BANK2 = [
     "tolerans": 0,
     "självrättning": true,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Vilken storhet är okänd i formeln för energinivåerna?</p>",
+    "ledtrad": "<p>Vad ska 13,6 divideras med för att ge 0,85? Är det \\(n\\) eller \\(n^2\\)?</p>",
     "familjTidigare": [
       "Bohrs atommodell"
     ],
@@ -48643,7 +48643,7 @@ window.BANK2 = [
     "svarFormat": "numeriskt",
     "svarEnhet": "Mpc",
     "miniräknare": true,
-    "ledtrad": "<p>Hur hör galaxens fart ihop med avståndet? Vilken storhet är okänd?</p>",
+    "ledtrad": "<p>Hur mycket ökar farten för varje megaparsec? Hur många sådana steg ger 7 000 km/s?</p>",
     "familjTidigare": [
       "Hubbles lag och rödförskjutning"
     ],
@@ -49702,7 +49702,7 @@ window.BANK2 = [
     "miniräknare": true,
     "geogebra": false,
     "svarEnhet": "A",
-    "ledtrad": "<p>Vilket samband finns mellan spänning, resistans och ström?</p>",
+    "ledtrad": "<p>Hur många volt behövs för varje ampere genom resistorn?</p>",
     "familjTidigare": [
       "Sinusformad växelström och effektivvärde"
     ],
@@ -50550,7 +50550,7 @@ window.BANK2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "svarEnhet": "eV",
-    "ledtrad": "<p>Vilket värde ska sättas in i formeln för energinivåerna?</p>",
+    "ledtrad": "<p>Vilket tal ska 13,6 divideras med i nivån \\(n=2\\)?</p>",
     "familjTidigare": [
       "Bohrs atommodell"
     ],
@@ -50577,7 +50577,7 @@ window.BANK2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "svarEnhet": "eV",
-    "ledtrad": "<p>Vilket värde ska sättas in i formeln för energinivåerna?</p>",
+    "ledtrad": "<p>Vilket tal ska 13,6 divideras med i nivån \\(n=5\\)?</p>",
     "familjTidigare": [
       "Bohrs atommodell"
     ],
@@ -51464,7 +51464,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Vilken ordning har maximumet? Vilken storhet är okänd i gitterekvationen?</p>",
+    "ledtrad": "<p>Vilken ordning har maximumet? Hur stor är vägskillnaden mellan två spalter intill varandra där?</p>",
     "traningsniva": 1,
     "svarEnhet": "µm",
     "familjNyckel": "vagrorelselara__gitterekvationen"
@@ -52189,7 +52189,7 @@ window.BANK2 = [
         "fraga": "Bestäm gitterkonstanten.",
         "t": "<p>Natriumljus med våglängden 589 nm ger första ordningens maximum vid vinkeln 14,5°.</p><p>Bestäm gitterkonstanten.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gitterekvationen: \\(d\\sin\\alpha=n\\lambda\\), lös ut \\(d\\)</p><div class=\"facit-matte\">\\[d=\\frac{1\\cdot589\\cdot10^{-9}}{\\sin14{,}5^\\circ}\\approx2{,}352\\cdot10^{-6}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Gitterkonstanten är 2,35 µm.</p></div>",
-        "ledtrad": "<p>Vilket samband finns mellan vinkeln, ordningen och våglängden?</p>",
+        "ledtrad": "<p>Hur stor är vägskillnaden mellan två spalter intill varandra i första ordningen?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
@@ -52199,7 +52199,7 @@ window.BANK2 = [
         "fraga": "Bestäm vinkeln till tredje ordningens maximum.",
         "t": "<p>Natriumljus med våglängden 589 nm ger första ordningens maximum vid vinkeln 14,5°.</p><p>Bestäm vinkeln till tredje ordningens maximum.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gitterekvationen: \\(d\\sin\\alpha=n\\lambda\\), lös ut \\(d\\)</p><div class=\"facit-matte\">\\[d=\\frac{1\\cdot589\\cdot10^{-9}}{\\sin14{,}5^\\circ}\\approx2{,}352\\cdot10^{-6}\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Gitterekvationen för tredje ordningen, lös ut \\(\\sin\\alpha\\)</p><div class=\"facit-matte\">\\[\\sin\\alpha=\\frac{3\\cdot589\\cdot10^{-9}}{2{,}352\\cdot10^{-6}}\\approx0{,}7513\\]</div><div class=\"facit-matte\">\\[\\alpha\\approx48{,}7^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vinkeln till tredje ordningens maximum är 48,7°.</p></div>",
-        "ledtrad": "<p>Hur stor är gitterkonstanten? Vilken storhet är okänd för tredje ordningen?</p>",
+        "ledtrad": "<p>Hur stor är gitterkonstanten? Hur många våglängder är vägskillnaden i tredje ordningen?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
@@ -53044,7 +53044,7 @@ window.BANK2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "svarEnhet": "Mpc",
-    "ledtrad": "<p>Hur hör galaxens fart ihop med avståndet? Vilken storhet är okänd?</p>",
+    "ledtrad": "<p>Hur mycket ökar farten för varje megaparsec? Hur många sådana steg ger 9 100 km/s?</p>",
     "familjTidigare": [
       "Hubbles lag och rödförskjutning"
     ],
@@ -53071,7 +53071,7 @@ window.BANK2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "svarEnhet": "Mpc",
-    "ledtrad": "<p>Hur hör galaxens fart ihop med avståndet? Vilken storhet är okänd?</p>",
+    "ledtrad": "<p>Hur mycket ökar farten för varje megaparsec? Hur många sådana steg ger 21 000 km/s?</p>",
     "familjTidigare": [
       "Hubbles lag och rödförskjutning"
     ],
@@ -57123,7 +57123,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Vilken vinkel och vilket brytningsindex hör till oljan? Vilken storhet är okänd?</p>",
+    "ledtrad": "<p>Vilken vinkel och vilket brytningsindex hör till oljan? Vad hör till den okända vätskan?</p>",
     "traningsniva": 2,
     "familjNyckel": "straloptik__snells_brytningslag"
   },
@@ -57309,7 +57309,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Vilket brytningsindex har luft? Vilken storhet är okänd i brytningslagen?</p>",
+    "ledtrad": "<p>Vilket brytningsindex har luft? Är mediet optiskt tätare än luft?</p>",
     "traningsniva": 1,
     "familjNyckel": "straloptik__snells_brytningslag"
   },
@@ -57570,7 +57570,7 @@ window.BANK2 = [
         "fraga": "Bestäm sirapens brytningsindex.",
         "t": "<p>En laserstråle med våglängden 632,8 nm går från luft ned i sirap. Med infallsvinkeln 30,0° blir brytningsvinkeln 19,24°.</p><p>Bestäm sirapens brytningsindex.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Brytningslagen: \\(n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\), lös ut \\(n_2\\)</p><div class=\"facit-matte\">\\[n_2=\\frac{1{,}00\\cdot\\sin30{,}0^\\circ}{\\sin19{,}24^\\circ}\\approx1{,}517\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sirapens brytningsindex är 1,52.</p></div>",
-        "ledtrad": "<p>Vilket brytningsindex har luft? Vilken storhet är okänd?</p>",
+        "ledtrad": "<p>Vilket brytningsindex har luft? Vad säger den mindre vinkeln om sirapen?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
@@ -58642,7 +58642,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Vilket samband finns mellan pendelns period och längd? Vilken storhet är okänd?</p>",
+    "ledtrad": "<p>Hur ändras perioden om pendeln blir fyra gånger så lång? Hur blir du av med rottecknet?</p>",
     "traningsniva": 1,
     "svarEnhet": "m",
     "familjNyckel": "pendlar__pendelns_period"
@@ -59748,7 +59748,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Hur hör en fotons energi ihop med våglängden? Vilken storhet är okänd?</p>",
+    "ledtrad": "<p>Har en foton med hög energi lång eller kort våglängd? Hur hör energin och våglängden ihop?</p>",
     "traningsniva": 1,
     "svarEnhet": "m",
     "familjNyckel": "ljus_partikelstrom__fotonens_energi"
@@ -61886,7 +61886,7 @@ window.BANK2 = [
   "arbetsinsats": 2,
   "ledtrad": "<p>I vilken enhet ger sambandet omloppstiden?</p>",
   "svarstyp": "numeriskt",
-  "rättSvar": 65,
+  "rättSvar": 64.53,
   "tolerans": 0.6,
   "svarFormat": "numeriskt",
   "svarEnhet": "dygn",
@@ -64233,7 +64233,7 @@ window.BANK2 = [
   "miniräknare": true,
   "geogebra": false,
   "självrättning": true,
-  "ledtrad": "<p>Vilket samband gäller för kraften på en ledare i ett magnetfält? Vilken storhet är okänd?</p>",
+  "ledtrad": "<p>Hur stor kraft verkar på varje meter av ledaren? Hur stor del av den ger varje ampere?</p>",
   "spel": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
@@ -65727,7 +65727,7 @@ window.BANK2 = [
   "miniräknare": true,
   "geogebra": false,
   "självrättning": true,
-  "ledtrad": "<p>Vilket samband finns mellan spänning, resistans och ström?</p>",
+  "ledtrad": "<p>Hur många volt behövs för strömmen 1 A genom motståndet?</p>",
   "spel": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
@@ -66304,7 +66304,7 @@ window.BANK2 = [
   "poang": "(1/0/0)",
   "t": "<p>Två vågkällor i en vågbassäng svänger i fas. Våglängden är 1,5 cm. Avståndet från K₁ till P är 9,0 cm och från K₂ till P 12,0 cm.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"340\" height=\"290\" viewBox=\"0 0 340 290\" role=\"img\" aria-label=\"Vågbassäng med källorna K1 och K2 och punkten P. Avstånden till P är 9,0 cm och 12,0 cm.\"><title>Vågbassäng med källorna K1 och K2 och punkten P. Avstånden till P är 9,0 cm och 12,0 cm.</title><rect x=\"1\" y=\"1\" width=\"338\" height=\"288\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"30\" y=\"22\" width=\"279.5\" height=\"246.0\" rx=\"8\" fill=\"#e6f1f7\" stroke=\"#7aa7c2\" stroke-width=\"1.4\"/><polyline points=\"156.5,233.4 156.4,232.7 156.4,232.0 156.4,231.3 156.3,230.6 156.2,229.9 156.1,229.2 156.0,228.5 155.9,227.9 155.7,227.2 155.5,226.5 155.4,225.8 155.1,225.2 154.9,224.5 154.7,223.8 154.4,223.2 154.2,222.6 153.9,221.9 153.6,221.3 153.2,220.7 152.9,220.1 152.5,219.5 152.2,218.9 151.8,218.3 151.4,217.7 151.0,217.2 150.5,216.6 150.1,216.1 149.6,215.6 149.1,215.1 148.7,214.6 148.2,214.1 147.6,213.6 147.1,213.2 146.6,212.7 146.0,212.3 145.5,211.9 144.9,211.5 144.3,211.1 143.7,210.7 143.1,210.3 142.5,210.0 141.9,209.7 141.3,209.4 140.7,209.1 140.0,208.8 139.4,208.5 138.7,208.3 138.1,208.1 137.4,207.9 136.7,207.7 136.1,207.5 135.4,207.4 134.7,207.2 134.0,207.1 133.3,207.0 132.6,206.9 131.9,206.9 131.2,206.8 130.5,206.8 129.8,206.8 129.1,206.8 128.4,206.8 127.8,206.9 127.1,206.9 126.4,207.0 125.7,207.1 125.0,207.2 124.3,207.4 123.6,207.5 123.0,207.7 122.3,207.9 121.6,208.1 121.0,208.3 120.3,208.5 119.7,208.8 119.0,209.1 118.4,209.4 117.8,209.7 117.1,210.0 116.5,210.3 115.9,210.7 115.3,211.1 114.8,211.5 114.2,211.9 113.6,212.3 113.1,212.7 112.6,213.2 112.0,213.6 111.5,214.1 111.0,214.6 110.5,215.1 110.1,215.6 109.6,216.1 109.2,216.6 108.7,217.2 108.3,217.7 107.9,218.3 107.5,218.9 107.1,219.5 106.8,220.1 106.5,220.7 106.1,221.3 105.8,221.9 105.5,222.6 105.3,223.2 105.0,223.8 104.8,224.5 104.5,225.2 104.3,225.8 104.1,226.5 104.0,227.2 103.8,227.9 103.7,228.5 103.6,229.2 103.5,229.9 103.4,230.6 103.3,231.3 103.3,232.0 103.2,232.7 103.2,233.4 103.2,234.1 103.3,234.8 103.3,235.5 103.4,236.2 103.5,236.9 103.6,237.6 103.7,238.2 103.8,238.9 104.0,239.6 104.1,240.3 104.3,240.9 104.5,241.6 104.8,242.3 105.0,242.9 105.3,243.6 105.5,244.2 105.8,244.8 106.1,245.5 106.5,246.1 106.8,246.7 107.1,247.3 107.5,247.9 107.9,248.5 108.3,249.0 108.7,249.6 109.2,250.1 109.6,250.7 110.1,251.2 110.5,251.7 111.0,252.2 111.5,252.7 112.0,253.2 112.6,253.6 113.1,254.1 113.6,254.5 114.2,254.9 114.8,255.3 115.3,255.7 115.9,256.1 116.5,256.4 117.1,256.8 117.8,257.1 118.4,257.4 119.0,257.7 119.7,258.0 120.3,258.2 121.0,258.5 121.6,258.7 122.3,258.9 123.0,259.1 123.6,259.3 124.3,259.4 125.0,259.6 125.7,259.7 126.4,259.8 127.1,259.9 127.8,259.9 128.4,260.0 129.1,260.0 129.8,260.0 130.5,260.0 131.2,260.0 131.9,259.9 132.6,259.9 133.3,259.8 134.0,259.7 134.7,259.6 135.4,259.4 136.1,259.3 136.7,259.1 137.4,258.9 138.1,258.7 138.7,258.5 139.4,258.2 140.0,258.0 140.7,257.7 141.3,257.4 141.9,257.1 142.5,256.8 143.1,256.4 143.7,256.1 144.3,255.7 144.9,255.3 145.5,254.9 146.0,254.5 146.6,254.1 147.1,253.6 147.6,253.2 148.2,252.7 148.7,252.2 149.1,251.7 149.6,251.2 150.1,250.7 150.5,250.1 151.0,249.6 151.4,249.0 151.8,248.5 152.2,247.9 152.5,247.3 152.9,246.7 153.2,246.1 153.6,245.5 153.9,244.8 154.2,244.2 154.4,243.6 154.7,242.9 154.9,242.3 155.1,241.6 155.4,240.9 155.5,240.3 155.7,239.6 155.9,238.9 156.0,238.2 156.1,237.6 156.2,236.9 156.3,236.2 156.4,235.5 156.4,234.8 156.4,234.1 156.5,233.4\" fill=\"none\" stroke=\"#b9d3e2\" stroke-width=\"1\"/><polyline points=\"183.1,233.4 183.0,232.0 183.0,230.6 182.9,229.2 182.8,227.8 182.6,226.4 182.4,225.1 182.2,223.7 181.9,222.3 181.6,221.0 181.3,219.6 180.9,218.3 180.5,216.9 180.0,215.6 179.5,214.3 179.0,213.0 178.5,211.7 177.9,210.5 177.3,209.2 176.6,208.0 175.9,206.8 175.2,205.6 174.5,204.4 173.7,203.2 172.9,202.1 172.1,201.0 171.2,199.9 170.3,198.8 169.4,197.8 168.4,196.7 167.5,195.8 166.5,194.8 165.5,193.8 164.4,192.9 163.3,192.0 162.2,191.2 161.1,190.3 160.0,189.5 158.8,188.7 157.6,188.0 156.5,187.3 155.2,186.6 154.0,186.0 152.8,185.3 151.5,184.8 150.2,184.2 148.9,183.7 147.6,183.2 146.3,182.8 145.0,182.4 143.6,182.0 142.3,181.6 140.9,181.3 139.5,181.1 138.2,180.8 136.8,180.6 135.4,180.5 134.0,180.3 132.6,180.2 131.2,180.2 129.8,180.2 128.4,180.2 127.1,180.2 125.7,180.3 124.3,180.5 122.9,180.6 121.5,180.8 120.1,181.1 118.8,181.3 117.4,181.6 116.1,182.0 114.7,182.4 113.4,182.8 112.1,183.2 110.8,183.7 109.5,184.2 108.2,184.8 106.9,185.3 105.7,186.0 104.4,186.6 103.2,187.3 102.0,188.0 100.8,188.7 99.7,189.5 98.6,190.3 97.4,191.2 96.3,192.0 95.3,192.9 94.2,193.8 93.2,194.8 92.2,195.8 91.2,196.7 90.3,197.8 89.4,198.8 88.5,199.9 87.6,201.0 86.8,202.1 86.0,203.2 85.2,204.4 84.5,205.6 83.7,206.8 83.1,208.0 82.4,209.2 81.8,210.5 81.2,211.7 80.7,213.0 80.1,214.3 79.7,215.6 79.2,216.9 78.8,218.3 78.4,219.6 78.1,221.0 77.8,222.3 77.5,223.7 77.3,225.1 77.1,226.4 76.9,227.8 76.8,229.2 76.7,230.6 76.6,232.0 76.6,233.4 76.6,234.8 76.7,236.2 76.8,237.6 76.9,239.0 77.1,240.3 77.3,241.7 77.5,243.1 77.8,244.5 78.1,245.8 78.4,247.2 78.8,248.5 79.2,249.8 79.7,251.2 80.1,252.5 80.7,253.8 81.2,255.0 81.8,256.3 82.4,257.6 83.1,258.8 83.7,260.0 84.5,261.2\" fill=\"none\" stroke=\"#b9d3e2\" stroke-width=\"1\"/><polyline points=\"175.2,261.2 175.9,260.0 176.6,258.8 177.3,257.6 177.9,256.3 178.5,255.0 179.0,253.8 179.5,252.5 180.0,251.2 180.5,249.8 180.9,248.5 181.3,247.2 181.6,245.8 181.9,244.5 182.2,243.1 182.4,241.7 182.6,240.3 182.8,239.0 182.9,237.6 183.0,236.2 183.0,234.8 183.1,233.4\" fill=\"none\" stroke=\"#b9d3e2\" stroke-width=\"1\"/><polyline points=\"209.7,233.4 209.7,231.3 209.6,229.2 209.4,227.1 209.2,225.0 209.0,223.0 208.7,220.9 208.3,218.8 207.9,216.8 207.5,214.7 207.0,212.7 206.4,210.7 205.8,208.7 205.1,206.7 204.4,204.8 203.6,202.8 202.8,200.9 201.9,199.0 201.0,197.1 200.0,195.3 199.0,193.5 197.9,191.7 196.8,189.9 195.6,188.2 194.4,186.5 193.2,184.8 191.9,183.1 190.5,181.5 189.2,180.0 187.8,178.4 186.3,176.9 184.8,175.5 183.3,174.1 181.7,172.7 180.1,171.3 178.4,170.0 176.8,168.8 175.1,167.6 173.3,166.4 171.6,165.3 169.8,164.2 167.9,163.2 166.1,162.3 164.2,161.3 162.3,160.5 160.4,159.6 158.5,158.9 156.5,158.1 154.5,157.5 152.5,156.8 150.5,156.3 148.5,155.8 146.4,155.3 144.4,154.9 142.3,154.5 140.3,154.2 138.2,154.0 136.1,153.8 134.0,153.7 131.9,153.6 129.8,153.5 127.7,153.6 125.7,153.7 123.6,153.8 121.5,154.0 119.4,154.2 117.3,154.5 115.3,154.9 113.2,155.3 111.2,155.8 109.2,156.3 107.2,156.8 105.2,157.5 103.2,158.1 101.2,158.9 99.3,159.6 97.4,160.5 95.5,161.3 93.6,162.3 91.7,163.2 89.9,164.2 88.1,165.3 86.4,166.4 84.6,167.6 82.9,168.8 81.2,170.0 79.6,171.3 78.0,172.7 76.4,174.1 74.9,175.5 73.4,176.9 71.9,178.4 70.5,180.0 69.1,181.5 67.8,183.1 66.5,184.8 65.2,186.5 64.0,188.2 62.9,189.9 61.8,191.7 60.7,193.5 59.7,195.3 58.7,197.1 57.8,199.0 56.9,200.9 56.1,202.8 55.3,204.8 54.6,206.7 53.9,208.7 53.3,210.7 52.7,212.7 52.2,214.7 51.7,216.8 51.3,218.8 51.0,220.9 50.7,223.0 50.4,225.0 50.2,227.1 50.1,229.2 50.0,231.3 50.0,233.4 50.0,235.5 50.1,237.6 50.2,239.7 50.4,241.7 50.7,243.8 51.0,245.9 51.3,247.9 51.7,250.0 52.2,252.0 52.7,254.1 53.3,256.1 53.9,258.1 54.6,260.0 55.3,262.0\" fill=\"none\" stroke=\"#b9d3e2\" stroke-width=\"1\"/><polyline points=\"204.4,262.0 205.1,260.0 205.8,258.1 206.4,256.1 207.0,254.1 207.5,252.0 207.9,250.0 208.3,247.9 208.7,245.9 209.0,243.8 209.2,241.7 209.4,239.7 209.6,237.6 209.7,235.5 209.7,233.4\" fill=\"none\" stroke=\"#b9d3e2\" stroke-width=\"1\"/><polyline points=\"236.3,233.4 236.3,230.6 236.1,227.8 236.0,225.0 235.7,222.3 235.4,219.5 235.0,216.7 234.5,214.0 234.0,211.3 233.3,208.5 232.7,205.8 231.9,203.2 231.1,200.5 230.2,197.9 229.2,195.2 228.2,192.6 227.1,190.1 225.9,187.6 224.7,185.1 223.4,182.6 222.0,180.2 220.6,177.8 219.1,175.4 217.6,173.1 216.0,170.8 214.3,168.6 212.6,166.4 210.8,164.3 208.9,162.2 207.1,160.1 205.1,158.1 203.1,156.2 201.1,154.3 199.0,152.4 196.8,150.7 194.6,148.9 192.4,147.3 190.1,145.7 187.8,144.1 185.5,142.6 183.1,141.2 180.6,139.8 178.2,138.5 175.7,137.3 173.1,136.1 170.6,135.0 168.0,134.0 165.4,133.0 162.7,132.1 160.1,131.3 157.4,130.6 154.7,129.9 152.0,129.3 149.2,128.7 146.5,128.2 143.7,127.8 141.0,127.5 138.2,127.3 135.4,127.1 132.6,127.0 129.8,126.9 127.1,127.0 124.3,127.1 121.5,127.3 118.7,127.5 115.9,127.8 113.2,128.2 110.4,128.7 107.7,129.3 105.0,129.9 102.3,130.6 99.6,131.3 96.9,132.1 94.3,133.0 91.7,134.0 89.1,135.0 86.5,136.1 84.0,137.3 81.5,138.5 79.0,139.8 76.6,141.2 74.2,142.6 71.9,144.1 69.5,145.7 67.3,147.3 65.0,148.9 62.8,150.7 60.7,152.4 58.6,154.3 56.6,156.2 54.6,158.1 52.6,160.1 50.7,162.2 48.9,164.3 47.1,166.4 45.4,168.6 43.7,170.8 42.1,173.1 40.6,175.4 39.1,177.8 37.6,180.2 36.3,182.6\" fill=\"none\" stroke=\"#b9d3e2\" stroke-width=\"1\"/><polyline points=\"232.7,260.9 233.3,258.2 234.0,255.5 234.5,252.8 235.0,250.0 235.4,247.3 235.7,244.5 236.0,241.7 236.1,239.0 236.3,236.2 236.3,233.4\" fill=\"none\" stroke=\"#b9d3e2\" stroke-width=\"1\"/><polyline points=\"262.9,233.4 262.9,229.9 262.7,226.4 262.5,222.9 262.2,219.5 261.8,216.0 261.3,212.6 260.7,209.1 260.0,205.7 259.2,202.3 258.4,198.9 257.4,195.6 256.4,192.3 255.3,189.0 254.1,185.7 252.8,182.5 251.4,179.3 249.9,176.1 248.4,173.0 246.8,169.9 245.1,166.9 243.3,163.9 241.4,160.9 239.5,158.0 237.5,155.2 235.4,152.4 233.2,149.6 231.0,147.0 228.7,144.3 226.4,141.8 223.9,139.3 221.4,136.9 218.9,134.5 216.3,132.2 213.6,130.0 210.8,127.8 208.1,125.7 205.2,123.7 202.3,121.8 199.4,119.9 196.4,118.1 193.3,116.4 190.2,114.8 187.1,113.3 184.0,111.8 180.8,110.5 177.5,109.2 174.3,108.0 171.0,106.8 167.6,105.8 164.3,104.9 160.9,104.0 157.5,103.2 154.1,102.6 150.7,102.0 147.2,101.5 143.7,101.1 140.3,100.7 136.8,100.5 133.3,100.4 129.8,100.3 126.4,100.4 122.9,100.5 119.4,100.7 115.9,101.1 112.5,101.5 109.0,102.0 105.6,102.6 102.2,103.2 98.8,104.0 95.4,104.9 92.0,105.8 88.7,106.8 85.4,108.0 82.2,109.2 78.9,110.5 75.7,111.8 72.6,113.3 69.4,114.8 66.3,116.4 63.3,118.1 60.3,119.9 57.4,121.8 54.5,123.7 51.6,125.7 48.8,127.8 46.1,130.0 43.4,132.2 40.8,134.5 38.2,136.9\" fill=\"none\" stroke=\"#b9d3e2\" stroke-width=\"1\"/><polyline points=\"260.0,261.1 260.7,257.6 261.3,254.2 261.8,250.8 262.2,247.3 262.5,243.8 262.7,240.4 262.9,236.9 262.9,233.4\" fill=\"none\" stroke=\"#b9d3e2\" stroke-width=\"1\"/><polyline points=\"289.5,233.4 289.5,229.2 289.3,225.0 289.0,220.9 288.6,216.7 288.2,212.5 287.6,208.4 286.8,204.3 286.0,200.2 285.1,196.1 284.1,192.1 282.9,188.0 281.7,184.0 280.4,180.1 278.9,176.2 277.4,172.3 275.7,168.4 274.0,164.6 272.1,160.9 270.2,157.2 268.1,153.5 266.0,150.0 263.8,146.4 261.4,142.9 259.0,139.5 256.5,136.2 253.9,132.9 251.3,129.7 248.5,126.5 245.7,123.5 242.7,120.5 239.8,117.6 236.7,114.7 233.5,112.0 230.3,109.3 227.0,106.7 223.7,104.2 220.3,101.8 216.8,99.5 213.3,97.2 209.7,95.1 206.0,93.1 202.3,91.1 198.6,89.3 194.8,87.5 190.9,85.9 187.1,84.3 183.1,82.9 179.2,81.5 175.2,80.3 171.2,79.2 167.1,78.1 163.0,77.2 158.9,76.4 154.8,75.7 150.7,75.1 146.5,74.6 142.4,74.2 138.2,73.9 134.0,73.8 129.8,73.7 125.7,73.8 121.5,73.9 117.3,74.2 113.1,74.6 109.0,75.1 104.9,75.7 100.7,76.4 96.6,77.2 92.6,78.1 88.5,79.2 84.5,80.3 80.5,81.5 76.5,82.9 72.6,84.3 68.7,85.9 64.9,87.5 61.1,89.3 57.3,91.1 53.6,93.1 50.0,95.1 46.4,97.2 42.9,99.5 39.4,101.8\" fill=\"none\" stroke=\"#b9d3e2\" stroke-width=\"1\"/><polyline points=\"287.6,258.4 288.2,254.2 288.6,250.1 289.0,245.9 289.3,241.7 289.5,237.6 289.5,233.4\" fill=\"none\" stroke=\"#b9d3e2\" stroke-width=\"1\"/><polyline points=\"301.9,162.1 300.0,157.6 298.0,153.2 295.8,148.8 293.6,144.5 291.2,140.2 288.7,136.1 286.1,131.9 283.4,127.9 280.6,123.9 277.6,120.0 274.6,116.2 271.5,112.4 268.3,108.7 265.0,105.2 261.6,101.7 258.1,98.3 254.5,94.9 250.8,91.7 247.1,88.6 243.2,85.6 239.3,82.7 235.4,79.9 231.3,77.2 227.2,74.5 223.0,72.1 218.7,69.7 214.4,67.4 210.0,65.2 205.6,63.2 201.1,61.3 196.6,59.5 192.0,57.8 187.4,56.2 182.7,54.8 178.1,53.4 173.3,52.2 168.6,51.2 163.8,50.2 159.0,49.4 154.2,48.7 149.3,48.1 144.5,47.7 139.6,47.4 134.7,47.2 129.8,47.1 125.0,47.2 120.1,47.4 115.2,47.7 110.4,48.1 105.5,48.7 100.7,49.4 95.9,50.2 91.1,51.2 86.4,52.2 81.6,53.4 76.9,54.8 72.3,56.2 67.7,57.8 63.1,59.5 58.5,61.3 54.1,63.2 49.6,65.2 45.3,67.4 40.9,69.7 36.7,72.1\" fill=\"none\" stroke=\"#b9d3e2\" stroke-width=\"1\"/><polyline points=\"302.1,108.2 298.7,103.8 295.3,99.4 291.7,95.1 288.1,90.9 284.3,86.8 280.4,82.8 276.4,79.0 272.3,75.2 268.1,71.5 263.8,67.9 259.4,64.5 255.0,61.1 250.4,57.9 245.8,54.8 241.1,51.9 236.3,49.0 231.4,46.3 226.5,43.7 221.5,41.2 216.4,38.9 211.3,36.7 206.1,34.6 200.9,32.7 195.6,30.9 190.3,29.3\" fill=\"none\" stroke=\"#b9d3e2\" stroke-width=\"1\"/><polyline points=\"69.4,29.3 64.0,30.9 58.8,32.7 53.5,34.6 48.4,36.7 43.2,38.9 38.2,41.2\" fill=\"none\" stroke=\"#b9d3e2\" stroke-width=\"1\"/><polyline points=\"299.2,64.0 294.7,59.6 290.1,55.4 285.4,51.3 280.6,47.2 275.6,43.4 270.6,39.6 265.5,36.0 260.3,32.5 255.0,29.2\" fill=\"none\" stroke=\"#b9d3e2\" stroke-width=\"1\"/><polyline points=\"262.9,233.4 262.9,232.7 262.9,232.0 262.8,231.3 262.8,230.6 262.7,229.9 262.6,229.2 262.5,228.5 262.3,227.9 262.2,227.2 262.0,226.5 261.8,225.8 261.6,225.2 261.4,224.5 261.1,223.8 260.9,223.2 260.6,222.6 260.3,221.9 260.0,221.3 259.7,220.7 259.3,220.1 259.0,219.5 258.6,218.9 258.2,218.3 257.8,217.7 257.4,217.2 257.0,216.6 256.5,216.1 256.1,215.6 255.6,215.1 255.1,214.6 254.6,214.1 254.1,213.6 253.6,213.2 253.0,212.7 252.5,212.3 251.9,211.9 251.4,211.5 250.8,211.1 250.2,210.7 249.6,210.3 249.0,210.0 248.4,209.7 247.7,209.4 247.1,209.1 246.5,208.8 245.8,208.5 245.2,208.3 244.5,208.1 243.8,207.9 243.2,207.7 242.5,207.5 241.8,207.4 241.1,207.2 240.5,207.1 239.8,207.0 239.1,206.9 238.4,206.9 237.7,206.8 237.0,206.8 236.3,206.8 235.6,206.8 234.9,206.8 234.2,206.9 233.5,206.9 232.8,207.0 232.1,207.1 231.4,207.2 230.8,207.4 230.1,207.5 229.4,207.7 228.7,207.9 228.1,208.1 227.4,208.3 226.8,208.5 226.1,208.8 225.5,209.1 224.8,209.4 224.2,209.7 223.6,210.0 223.0,210.3 222.4,210.7 221.8,211.1 221.2,211.5 220.6,211.9 220.1,212.3 219.5,212.7 219.0,213.2 218.5,213.6 218.0,214.1 217.5,214.6 217.0,215.1 216.5,215.6 216.1,216.1 215.6,216.6 215.2,217.2 214.8,217.7 214.4,218.3 214.0,218.9 213.6,219.5 213.2,220.1 212.9,220.7 212.6,221.3 212.3,221.9 212.0,222.6 211.7,223.2 211.4,223.8 211.2,224.5 211.0,225.2 210.8,225.8 210.6,226.5 210.4,227.2 210.3,227.9 210.1,228.5 210.0,229.2 209.9,229.9 209.8,230.6 209.8,231.3 209.7,232.0 209.7,232.7 209.7,233.4 209.7,234.1 209.7,234.8 209.8,235.5 209.8,236.2 209.9,236.9 210.0,237.6 210.1,238.2 210.3,238.9 210.4,239.6 210.6,240.3 210.8,240.9 211.0,241.6 211.2,242.3 211.4,242.9 211.7,243.6 212.0,244.2 212.3,244.8 212.6,245.5 212.9,246.1 213.2,246.7 213.6,247.3 214.0,247.9 214.4,248.5 214.8,249.0 215.2,249.6 215.6,250.1 216.1,250.7 216.5,251.2 217.0,251.7 217.5,252.2 218.0,252.7 218.5,253.2 219.0,253.6 219.5,254.1 220.1,254.5 220.6,254.9 221.2,255.3 221.8,255.7 222.4,256.1 223.0,256.4 223.6,256.8 224.2,257.1 224.8,257.4 225.5,257.7 226.1,258.0 226.8,258.2 227.4,258.5 228.1,258.7 228.7,258.9 229.4,259.1 230.1,259.3 230.8,259.4 231.4,259.6 232.1,259.7 232.8,259.8 233.5,259.9 234.2,259.9 234.9,260.0 235.6,260.0 236.3,260.0 237.0,260.0 237.7,260.0 238.4,259.9 239.1,259.9 239.8,259.8 240.5,259.7 241.1,259.6 241.8,259.4 242.5,259.3 243.2,259.1 243.8,258.9 244.5,258.7 245.2,258.5 245.8,258.2 246.5,258.0 247.1,257.7 247.7,257.4 248.4,257.1 249.0,256.8 249.6,256.4 250.2,256.1 250.8,255.7 251.4,255.3 251.9,254.9 252.5,254.5 253.0,254.1 253.6,253.6 254.1,253.2 254.6,252.7 255.1,252.2 255.6,251.7 256.1,251.2 256.5,250.7 257.0,250.1 257.4,249.6 257.8,249.0 258.2,248.5 258.6,247.9 259.0,247.3 259.3,246.7 259.7,246.1 260.0,245.5 260.3,244.8 260.6,244.2 260.9,243.6 261.1,242.9 261.4,242.3 261.6,241.6 261.8,240.9 262.0,240.3 262.2,239.6 262.3,238.9 262.5,238.2 262.6,237.6 262.7,236.9 262.8,236.2 262.8,235.5 262.9,234.8 262.9,234.1 262.9,233.4\" fill=\"none\" stroke=\"#b9d3e2\" stroke-width=\"1\"/><polyline points=\"289.5,233.4 289.5,232.0 289.4,230.6 289.4,229.2 289.2,227.8 289.1,226.4 288.9,225.1 288.6,223.7 288.4,222.3 288.0,221.0 287.7,219.6 287.3,218.3 286.9,216.9 286.5,215.6 286.0,214.3 285.5,213.0 284.9,211.7 284.3,210.5 283.7,209.2 283.1,208.0 282.4,206.8 281.7,205.6 280.9,204.4 280.2,203.2 279.4,202.1 278.5,201.0 277.7,199.9 276.8,198.8 275.8,197.8 274.9,196.7 273.9,195.8 272.9,194.8 271.9,193.8 270.9,192.9 269.8,192.0 268.7,191.2 267.6,190.3 266.4,189.5 265.3,188.7 264.1,188.0 262.9,187.3 261.7,186.6 260.5,186.0 259.2,185.3 257.9,184.8 256.7,184.2 255.4,183.7 254.1,183.2 252.7,182.8 251.4,182.4 250.1,182.0 248.7,181.6 247.4,181.3 246.0,181.1 244.6,180.8 243.2,180.6 241.9,180.5 240.5,180.3 239.1,180.2 237.7,180.2 236.3,180.2 234.9,180.2 233.5,180.2 232.1,180.3 230.7,180.5 229.3,180.6 228.0,180.8 226.6,181.1 225.2,181.3 223.9,181.6 222.5,182.0 221.2,182.4 219.8,182.8 218.5,183.2 217.2,183.7 215.9,184.2 214.6,184.8 213.4,185.3 212.1,186.0 210.9,186.6 209.7,187.3 208.5,188.0 207.3,188.7 206.1,189.5 205.0,190.3 203.9,191.2 202.8,192.0 201.7,192.9 200.7,193.8 199.7,194.8 198.7,195.8 197.7,196.7 196.7,197.8 195.8,198.8 194.9,199.9 194.1,201.0 193.2,202.1 192.4,203.2 191.7,204.4 190.9,205.6 190.2,206.8 189.5,208.0 188.9,209.2 188.2,210.5 187.7,211.7 187.1,213.0 186.6,214.3 186.1,215.6 185.7,216.9 185.3,218.3 184.9,219.6 184.5,221.0 184.2,222.3 184.0,223.7 183.7,225.1 183.5,226.4 183.4,227.8 183.2,229.2 183.1,230.6 183.1,232.0 183.1,233.4 183.1,234.8 183.1,236.2 183.2,237.6 183.4,239.0 183.5,240.3 183.7,241.7 184.0,243.1 184.2,244.5 184.5,245.8 184.9,247.2 185.3,248.5 185.7,249.8 186.1,251.2 186.6,252.5 187.1,253.8 187.7,255.0 188.2,256.3 188.9,257.6 189.5,258.8 190.2,260.0 190.9,261.2\" fill=\"none\" stroke=\"#b9d3e2\" stroke-width=\"1\"/><polyline points=\"281.7,261.2 282.4,260.0 283.1,258.8 283.7,257.6 284.3,256.3 284.9,255.0 285.5,253.8 286.0,252.5 286.5,251.2 286.9,249.8 287.3,248.5 287.7,247.2 288.0,245.8 288.4,244.5 288.6,243.1 288.9,241.7 289.1,240.3 289.2,239.0 289.4,237.6 289.4,236.2 289.5,234.8 289.5,233.4\" fill=\"none\" stroke=\"#b9d3e2\" stroke-width=\"1\"/><polyline points=\"303.2,189.9 302.1,188.2 300.9,186.5 299.6,184.8 298.3,183.1 297.0,181.5 295.6,180.0 294.2,178.4 292.7,176.9 291.2,175.5 289.7,174.1 288.1,172.7 286.5,171.3 284.9,170.0 283.2,168.8 281.5,167.6 279.8,166.4 278.0,165.3 276.2,164.2 274.4,163.2 272.5,162.3 270.7,161.3 268.8,160.5 266.8,159.6 264.9,158.9 262.9,158.1 261.0,157.5 259.0,156.8 257.0,156.3 254.9,155.8 252.9,155.3 250.8,154.9 248.8,154.5 246.7,154.2 244.6,154.0 242.6,153.8 240.5,153.7 238.4,153.6 236.3,153.5 234.2,153.6 232.1,153.7 230.0,153.8 227.9,154.0 225.9,154.2 223.8,154.5 221.7,154.9 219.7,155.3 217.7,155.8 215.6,156.3 213.6,156.8 211.6,157.5 209.6,158.1 207.7,158.9 205.7,159.6 203.8,160.5 201.9,161.3 200.0,162.3 198.2,163.2 196.4,164.2 194.6,165.3 192.8,166.4 191.1,167.6 189.4,168.8 187.7,170.0 186.0,171.3 184.4,172.7 182.9,174.1 181.3,175.5 179.8,176.9 178.4,178.4 177.0,180.0 175.6,181.5 174.2,183.1 173.0,184.8 171.7,186.5 170.5,188.2 169.3,189.9 168.2,191.7 167.1,193.5 166.1,195.3 165.2,197.1 164.2,199.0 163.4,200.9 162.5,202.8 161.8,204.8 161.0,206.7 160.4,208.7 159.7,210.7 159.2,212.7 158.7,214.7 158.2,216.8 157.8,218.8 157.4,220.9 157.1,223.0 156.9,225.0 156.7,227.1 156.6,229.2 156.5,231.3 156.5,233.4 156.5,235.5 156.6,237.6 156.7,239.7 156.9,241.7 157.1,243.8 157.4,245.9 157.8,247.9 158.2,250.0 158.7,252.0 159.2,254.1 159.7,256.1 160.4,258.1 161.0,260.0 161.8,262.0\" fill=\"none\" stroke=\"#b9d3e2\" stroke-width=\"1\"/><polyline points=\"303.3,150.7 301.1,148.9 298.9,147.3 296.6,145.7 294.3,144.1 291.9,142.6 289.5,141.2 287.1,139.8 284.6,138.5 282.1,137.3 279.6,136.1 277.0,135.0 274.4,134.0 271.8,133.0 269.2,132.1 266.5,131.3 263.8,130.6 261.1,129.9 258.4,129.3 255.7,128.7 252.9,128.2 250.2,127.8 247.4,127.5 244.6,127.3 241.9,127.1 239.1,127.0 236.3,126.9 233.5,127.0 230.7,127.1 227.9,127.3 225.2,127.5 222.4,127.8 219.6,128.2 216.9,128.7 214.2,129.3 211.4,129.9 208.7,130.6 206.1,131.3 203.4,132.1 200.8,133.0 198.1,134.0 195.6,135.0 193.0,136.1 190.5,137.3 188.0,138.5 185.5,139.8 183.1,141.2 180.7,142.6 178.3,144.1 176.0,145.7 173.7,147.3 171.5,148.9 169.3,150.7 167.2,152.4 165.1,154.3 163.0,156.2 161.0,158.1 159.1,160.1 157.2,162.2 155.3,164.3 153.6,166.4 151.8,168.6 150.2,170.8 148.6,173.1 147.0,175.4 145.5,177.8 144.1,180.2 142.7,182.6 141.4,185.1 140.2,187.6 139.0,190.1 137.9,192.6 136.9,195.2 135.9,197.9 135.0,200.5 134.2,203.2 133.5,205.8 132.8,208.5 132.2,211.3 131.6,214.0 131.1,216.7 130.7,219.5 130.4,222.3 130.2,225.0 130.0,227.8 129.9,230.6 129.8,233.4 129.9,236.2 130.0,239.0 130.2,241.7 130.4,244.5 130.7,247.3 131.1,250.0 131.6,252.8 132.2,255.5 132.8,258.2 133.5,260.9\" fill=\"none\" stroke=\"#b9d3e2\" stroke-width=\"1\"/><polyline points=\"302.8,118.1 299.8,116.4 296.7,114.8 293.6,113.3 290.4,111.8 287.2,110.5 284.0,109.2 280.7,108.0 277.4,106.8 274.1,105.8 270.7,104.9 267.4,104.0 264.0,103.2 260.5,102.6 257.1,102.0 253.7,101.5 250.2,101.1 246.7,100.7 243.3,100.5 239.8,100.4 236.3,100.3 232.8,100.4 229.3,100.5 225.9,100.7 222.4,101.1 218.9,101.5 215.5,102.0 212.0,102.6 208.6,103.2 205.2,104.0 201.9,104.9 198.5,105.8 195.2,106.8 191.9,108.0 188.6,109.2 185.4,110.5 182.2,111.8 179.0,113.3 175.9,114.8 172.8,116.4 169.8,118.1 166.8,119.9 163.8,121.8 160.9,123.7 158.1,125.7 155.3,127.8 152.6,130.0 149.9,132.2 147.3,134.5 144.7,136.9 142.2,139.3 139.8,141.8 137.4,144.3 135.1,147.0 132.9,149.6 130.7,152.4 128.6,155.2 126.6,158.0 124.7,160.9 122.8,163.9 121.1,166.9 119.4,169.9 117.7,173.0 116.2,176.1 114.7,179.3 113.4,182.5 112.1,185.7 110.9,189.0 109.7,192.3 108.7,195.6 107.8,198.9 106.9,202.3 106.1,205.7 105.5,209.1 104.9,212.6 104.4,216.0 104.0,219.5 103.6,222.9 103.4,226.4 103.3,229.9 103.2,233.4 103.3,236.9 103.4,240.4 103.6,243.8 104.0,247.3 104.4,250.8 104.9,254.2 105.5,257.6 106.1,261.1\" fill=\"none\" stroke=\"#b9d3e2\" stroke-width=\"1\"/><polyline points=\"301.2,87.5 297.4,85.9 293.5,84.3 289.6,82.9 285.6,81.5 281.6,80.3 277.6,79.2 273.6,78.1 269.5,77.2 265.4,76.4 261.3,75.7 257.1,75.1 253.0,74.6 248.8,74.2 244.6,73.9 240.5,73.8 236.3,73.7 232.1,73.8 227.9,73.9 223.8,74.2 219.6,74.6 215.4,75.1 211.3,75.7 207.2,76.4 203.1,77.2 199.0,78.1 195.0,79.2 190.9,80.3 186.9,81.5 183.0,82.9 179.1,84.3 175.2,85.9 171.3,87.5 167.5,89.3 163.8,91.1 160.1,93.1 156.5,95.1 152.9,97.2 149.3,99.5 145.8,101.8 142.4,104.2 139.1,106.7 135.8,109.3 132.6,112.0 129.4,114.7 126.4,117.6 123.4,120.5 120.5,123.5 117.6,126.5 114.9,129.7 112.2,132.9 109.6,136.2 107.1,139.5 104.7,142.9 102.4,146.4 100.1,150.0 98.0,153.5 96.0,157.2 94.0,160.9 92.2,164.6 90.4,168.4 88.8,172.3 87.2,176.2 85.8,180.1 84.4,184.0 83.2,188.0 82.1,192.1 81.0,196.1 80.1,200.2 79.3,204.3 78.6,208.4 78.0,212.5 77.5,216.7 77.1,220.9 76.8,225.0 76.7,229.2 76.6,233.4 76.7,237.6 76.8,241.7 77.1,245.9 77.5,250.1 78.0,254.2 78.6,258.4\" fill=\"none\" stroke=\"#b9d3e2\" stroke-width=\"1\"/><polyline points=\"303.1,59.5 298.5,57.8 293.9,56.2 289.2,54.8 284.5,53.4 279.8,52.2 275.0,51.2 270.2,50.2 265.4,49.4 260.6,48.7 255.8,48.1 250.9,47.7 246.0,47.4 241.2,47.2 236.3,47.1 231.4,47.2 226.5,47.4 221.7,47.7 216.8,48.1 212.0,48.7 207.1,49.4 202.3,50.2 197.6,51.2 192.8,52.2 188.1,53.4 183.4,54.8 178.7,56.2 174.1,57.8 169.5,59.5 165.0,61.3 160.5,63.2 156.1,65.2 151.7,67.4 147.4,69.7 143.1,72.1 139.0,74.5 134.8,77.2 130.8,79.9 126.8,82.7 122.9,85.6 119.1,88.6 115.3,91.7 111.6,94.9 108.1,98.3 104.6,101.7 101.2,105.2 97.8,108.7 94.6,112.4 91.5,116.2 88.5,120.0 85.6,123.9 82.8,127.9 80.1,131.9 77.5,136.1 75.0,140.2 72.6,144.5 70.3,148.8 68.1,153.2 66.1,157.6 64.2,162.1 62.4,166.6 60.7,171.2 59.1,175.8 57.7,180.5 56.3,185.2 55.1,189.9 54.1,194.7 53.1,199.4 52.3,204.2 51.6,209.1 51.0,213.9 50.6,218.8 50.3,223.6 50.1,228.5 50.0,233.4 50.1,238.3 50.3,243.1 50.6,248.0 51.0,252.9 51.6,257.7\" fill=\"none\" stroke=\"#b9d3e2\" stroke-width=\"1\"/><polyline points=\"302.1,30.9 296.8,29.3\" fill=\"none\" stroke=\"#b9d3e2\" stroke-width=\"1\"/><polyline points=\"175.8,29.3 170.5,30.9 165.2,32.7 160.0,34.6 154.8,36.7 149.7,38.9 144.6,41.2 139.6,43.7 134.7,46.3 129.8,49.0 125.0,51.9 120.3,54.8 115.7,57.9 111.1,61.1 106.7,64.5 102.3,67.9 98.0,71.5 93.8,75.2 89.7,79.0 85.7,82.8 81.9,86.8 78.1,90.9 74.4,95.1 70.8,99.4 67.4,103.8 64.0,108.2 60.8,112.8 57.7,117.4 54.8,122.1 51.9,126.9 49.2,131.8 46.6,136.7 44.1,141.7 41.8,146.8 39.6,151.9 37.5,157.1\" fill=\"none\" stroke=\"#b9d3e2\" stroke-width=\"1\"/><polyline points=\"111.1,29.2 105.8,32.5 100.6,36.0 95.5,39.6 90.5,43.4 85.6,47.2 80.7,51.3 76.0,55.4 71.4,59.6 66.9,64.0 62.6,68.5 58.3,73.1 54.2,77.8 50.2,82.7 46.3,87.6 42.5,92.6 38.9,97.7\" fill=\"none\" stroke=\"#b9d3e2\" stroke-width=\"1\"/><polyline points=\"63.5,31.0 58.2,35.6 53.1,40.3 48.1,45.2 43.2,50.2 38.5,55.3\" fill=\"none\" stroke=\"#b9d3e2\" stroke-width=\"1\"/><line x1=\"129.8\" y1=\"233.4\" x2=\"103.2\" y2=\"75.5\" stroke=\"#216d87\" stroke-width=\"2\" stroke-dasharray=\"7 5\"/><line x1=\"236.3\" y1=\"233.4\" x2=\"103.2\" y2=\"75.5\" stroke=\"#c2410c\" stroke-width=\"2\" stroke-dasharray=\"7 5\"/><circle cx=\"129.8\" cy=\"233.4\" r=\"6\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2.2\"/><rect x=\"115.5\" y=\"242.4\" width=\"28.6\" height=\"21.0\" rx=\"3\" fill=\"#fff\"/><text x=\"129.8\" y=\"257.4\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">K₁</text><circle cx=\"236.3\" cy=\"233.4\" r=\"6\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2.2\"/><rect x=\"222.0\" y=\"242.4\" width=\"28.6\" height=\"21.0\" rx=\"3\" fill=\"#fff\"/><text x=\"236.3\" y=\"257.4\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">K₂</text><circle cx=\"103.2\" cy=\"75.5\" r=\"5.5\" fill=\"#c2410c\"/><rect x=\"110.2\" y=\"51.5\" width=\"19.9\" height=\"22.4\" rx=\"3\" fill=\"#fff\"/><text x=\"115.2\" y=\"67.5\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"start\" fill=\"#c2410c\" font-weight=\"bold\">P</text><rect x=\"45.5\" y=\"132.4\" width=\"62.1\" height=\"19.6\" rx=\"3\" fill=\"#fff\"/><text x=\"102.5\" y=\"146.4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#216d87\" font-weight=\"bold\">9,0 cm</text><rect x=\"178.8\" y=\"158.4\" width=\"70.8\" height=\"19.6\" rx=\"3\" fill=\"#fff\"/><text x=\"183.8\" y=\"172.4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#c2410c\" font-weight=\"bold\">12,0 cm</text></svg></span><p>Ligger P i ett maximum eller ett minimum?</p>",
   "kgInstruktion": "Svara med maximum eller minimum.",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vägskillnaden: \\(\\Delta s=r_2-r_1\\)</p><div class=\"facit-matte\">\\[\\Delta s=12{,}0-9{,}0=3{,}0\\ \\mathrm{cm}\\]</div></li><li><p class=\"facit-rubrik\">Jämför med våglängden</p><div class=\"facit-matte\">\\[\\frac{\\Delta s}{\\lambda}=\\frac{3{,}0}{1{,}5}=2\\]</div><p>Källorna svänger i fas och vägskillnaden är två hela våglängder. Då möter vågtopp vågtopp.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> P ligger i ett maximum.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vägskillnaden: \\(\\Delta s=r_2-r_1\\)</p><div class=\"facit-matte\">\\[\\Delta s=12{,}0-9{,}0=3{,}0\\ \\mathrm{cm}\\]</div></li><li><p class=\"facit-rubrik\">Jämför med våglängden</p><div class=\"facit-matte\">\\[\\frac{\\Delta s}{\\lambda}=\\frac{3{,}0}{1{,}5}=2\\]</div><p>Källorna svänger i fas och vägskillnaden är två hela våglängder. Då möts två vågtoppar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> P ligger i ett maximum.</p></div>",
   "familj": "Maximum eller minimum ur vägskillnaden",
   "formaga": [
     "begrepp"
@@ -71219,7 +71219,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Vilket samband finns mellan spänning, reaktans och ström?</p>",
+  "ledtrad": "<p>Hur många volt behövs för strömmen 1 A genom spolen?</p>",
   "familjNyckel": "vaxelstrom_spole_kondensator__spole_kondensator_och_resonans_i_vaxelstrom",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
@@ -71359,7 +71359,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 2,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Vad gäller för de två reaktanserna vid resonans? Vilken storhet är okänd?</p>",
+  "ledtrad": "<p>Vad gäller för de två reaktanserna vid resonans? Hur stor är spolens reaktans?</p>",
   "familjNyckel": "vaxelstrom_spole_kondensator__spole_kondensator_och_resonans_i_vaxelstrom",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
@@ -71859,7 +71859,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 2,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Vilket samband finns mellan kraft, laddningar och avstånd?</p>",
+  "ledtrad": "<p>Hur beror kraften på avståndet? Får du först fram avståndet eller dess kvadrat?</p>",
   "familjNyckel": "elektriska_falt__elektriskt_falt_potential_och_kraft",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
@@ -71915,7 +71915,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Vilket samband finns mellan spänning, fältstyrka och avstånd i ett homogent fält?</p>",
+  "ledtrad": "<p>Hur många volt är det per meter längs fältlinjen? Hur många meter är 8,0 cm?</p>",
   "familjNyckel": "elektriska_falt__elektriskt_falt_potential_och_kraft",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
@@ -72394,7 +72394,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Vilket värde ska sättas in i formeln för energinivåerna?</p>",
+  "ledtrad": "<p>Vilket tal ska 13,6 divideras med i nivån \\(n=6\\)?</p>",
   "familjNyckel": "atomstruktur__bohrs_atommodell",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
@@ -74399,7 +74399,7 @@ window.BANK2 = [
     "svarVardesiffror": 2,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>All energi har massa. Vilket samband kopplar ihop energi och massa?</p>",
+    "ledtrad": "<p>All energi har massa. Hur stor energi motsvarar ett helt kilogram?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {
@@ -74846,7 +74846,7 @@ window.BANK2 = [
     "poang": "1/0/0",
     "typ": "dynamon när hjulet snurrar dubbelt så fort",
     "t": "<p>En cykeldynamo ger en växelspänning. Cyklisten ökar farten så att dynamon snurrar dubbelt så fort.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 210\" role=\"img\" aria-label=\"Ett cykelhjul med en dynamo som ligger an mot däcket.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"208\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><circle cx=\"120\" cy=\"110\" r=\"80\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"5\"/><line x1=\"120.0\" y1=\"110.0\" x2=\"198.0\" y2=\"110.0\" stroke=\"#9aa9b6\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"120.0\" y1=\"110.0\" x2=\"192.1\" y2=\"139.8\" stroke=\"#9aa9b6\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"120.0\" y1=\"110.0\" x2=\"175.2\" y2=\"165.2\" stroke=\"#9aa9b6\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"120.0\" y1=\"110.0\" x2=\"149.8\" y2=\"182.1\" stroke=\"#9aa9b6\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"120.0\" y1=\"110.0\" x2=\"120.0\" y2=\"188.0\" stroke=\"#9aa9b6\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"120.0\" y1=\"110.0\" x2=\"90.2\" y2=\"182.1\" stroke=\"#9aa9b6\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"120.0\" y1=\"110.0\" x2=\"64.8\" y2=\"165.2\" stroke=\"#9aa9b6\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"120.0\" y1=\"110.0\" x2=\"47.9\" y2=\"139.8\" stroke=\"#9aa9b6\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"120.0\" y1=\"110.0\" x2=\"42.0\" y2=\"110.0\" stroke=\"#9aa9b6\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"120.0\" y1=\"110.0\" x2=\"47.9\" y2=\"80.2\" stroke=\"#9aa9b6\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"120.0\" y1=\"110.0\" x2=\"64.8\" y2=\"54.8\" stroke=\"#9aa9b6\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"120.0\" y1=\"110.0\" x2=\"90.2\" y2=\"37.9\" stroke=\"#9aa9b6\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"120.0\" y1=\"110.0\" x2=\"120.0\" y2=\"32.0\" stroke=\"#9aa9b6\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"120.0\" y1=\"110.0\" x2=\"149.8\" y2=\"37.9\" stroke=\"#9aa9b6\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"120.0\" y1=\"110.0\" x2=\"175.2\" y2=\"54.8\" stroke=\"#9aa9b6\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"120.0\" y1=\"110.0\" x2=\"192.1\" y2=\"80.2\" stroke=\"#9aa9b6\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><rect x=\"196\" y=\"58\" width=\"22\" height=\"46\" rx=\"6\" fill=\"#dbe4ec\" stroke=\"#172b3a\" stroke-width=\"2\"/><circle cx=\"207\" cy=\"54\" r=\"7\" fill=\"#7d8b97\"/><text x=\"230.0\" y=\"86.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">dynamo</text><path d=\"M 60 30 A 95 95 0 0 1 180 30\" fill=\"none\" stroke=\"#c8372d\" stroke-width=\"2.4\"/><line x1=\"170.0\" y1=\"25.0\" x2=\"182.0\" y2=\"31.0\" stroke=\"#c8372d\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><path d=\"M172.0 30.4 L182.0 31.0 L175.5 23.4\" fill=\"none\" stroke=\"#c8372d\" stroke-width=\"2.2\"/><text x=\"300.0\" y=\"150.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">varvtalet fördubblas</text></svg></span><p>Vad händer med spänningens toppvärde och frekvens?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Generatorns toppvärde: \\(\\hat u=NBA\\omega\\)</p><p>\\(N\\), \\(B\\) och \\(A\\) är desamma. När \\(\\omega\\) fördubblas fördubblas \\(\\hat u\\).</p></li><li><p class=\"facit-rubrik\">Frekvens: \\(f=\\dfrac{\\omega}{2\\pi}\\)</p><p>Ett varv ger en period. Dubbelt så många varv per sekund ger dubbelt så hög frekvens.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Både toppvärdet och frekvensen fördubblas.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Generatorns toppvärde: \\(\\hat u=NBA\\omega\\)</p><p>\\(N\\), \\(B\\) och \\(A\\) är desamma. Dubbelt så stort \\(\\omega\\) ger därför dubbelt så stort \\(\\hat u\\).</p></li><li><p class=\"facit-rubrik\">Frekvens: \\(f=\\dfrac{\\omega}{2\\pi}\\)</p><p>Ett varv ger en period. Dubbelt så många varv per sekund ger dubbelt så hög frekvens.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Både toppvärdet och frekvensen fördubblas.</p></div>",
     "familj": "Generatorn",
     "formaga": [
       "begrepp"
@@ -77687,7 +77687,7 @@ window.BANK2 = [
     "svarVardesiffror": 2,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Hur hör spolens reaktans ihop med frekvensen? Vilken storhet är okänd?</p>",
+    "ledtrad": "<p>Hur hör spolens reaktans ihop med frekvensen? Vad är induktansen i henry?</p>",
     "tillagd": "mängdträning 2026-12-04"
   },
   {

@@ -51715,6 +51715,1454 @@ window.BANKAI = [
     ]
   },
   {
+    "id": "2.199",
+    "kap": 2,
+    "omr": "astar_varden",
+    "niva": "A",
+    "poang": "1/1/2",
+    "familj": "Heuristiken h",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "traningsniva": 4,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      17,
+      "Noden B",
+      [
+        "S, A, C, M",
+        30
+      ],
+      "h₂(B) är för stort, så B ser sämre ut än den är och tas inte ut före M"
+    ],
+    "tolerans": [
+      0,
+      null,
+      [
+        null,
+        0
+      ],
+      null
+    ],
+    "t": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 482 286\" role=\"img\" aria-label=\"Vägkarta med S, A, B, C, D och målet M. Kanter: S–A 10, S–B 9, A–C 9, B–D 8, C–M 11, D–M 9, A–D 15.\" style=\"width:100%;max-width:482px;height:auto\"><title>Vägkarta med S, A, B, C, D och målet M. Kanter: S–A 10, S–B 9, A–C 9, B–D 8, C–M 11, D–M 9, A–D 15.</title><line x1=\"40\" y1=\"128\" x2=\"170\" y2=\"28\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"40\" y1=\"128\" x2=\"170\" y2=\"228\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"170\" y1=\"28\" x2=\"310\" y2=\"38\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"170\" y1=\"228\" x2=\"310\" y2=\"218\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"310\" y1=\"38\" x2=\"450\" y2=\"128\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"310\" y1=\"218\" x2=\"450\" y2=\"128\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"170\" y1=\"28\" x2=\"310\" y2=\"218\" stroke=\"#64748b\" stroke-width=\"2.5\"/><rect x=\"87\" y=\"65\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"105\" y=\"83\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">10</text><rect x=\"91.5\" y=\"165\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"105\" y=\"183\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">9</text><rect x=\"226.5\" y=\"20\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"240\" y=\"38\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">9</text><rect x=\"226.5\" y=\"210\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"240\" y=\"228\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">8</text><rect x=\"362\" y=\"70\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"380\" y=\"88\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">11</text><rect x=\"366.5\" y=\"160\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"380\" y=\"178\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">9</text><rect x=\"222\" y=\"110\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"240\" y=\"128\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">15</text><circle cx=\"40\" cy=\"128\" r=\"20\" fill=\"#22a05a\" stroke=\"#14532d\" stroke-width=\"2\"/><text x=\"40\" y=\"134\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">S</text><circle cx=\"170\" cy=\"28\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"170\" y=\"34\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">A</text><circle cx=\"170\" cy=\"228\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"170\" y=\"234\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">B</text><circle cx=\"310\" cy=\"38\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"310\" y=\"44\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">C</text><circle cx=\"310\" cy=\"218\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"310\" y=\"224\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">D</text><circle cx=\"450\" cy=\"128\" r=\"20\" fill=\"#d94343\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><text x=\"450\" y=\"134\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">M</text><rect x=\"20\" y=\"262\" width=\"14\" height=\"14\" fill=\"#22a05a\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"41\" y=\"274\" font-size=\"14\" fill=\"#111827\">Start</text><rect x=\"110\" y=\"262\" width=\"14\" height=\"14\" fill=\"#d94343\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"131\" y=\"274\" font-size=\"14\" fill=\"#111827\">Mål</text></svg><p>Två navigeringsappar söker den kortaste vägen från S till M med A*. Talen vid vägarna är längder i km. Appen 1 använder fågelvägen till M som h₁(n). Appen 2 använder h₂(n), som är samma som h₁(n) utom i en nod.</p><table class=\"data\"><thead><tr><th style=\"text-align:left\">Nod</th><th style=\"text-align:left\">S</th><th style=\"text-align:left\">A</th><th style=\"text-align:left\">B</th><th style=\"text-align:left\">C</th><th style=\"text-align:left\">D</th><th style=\"text-align:left\">M</th></tr></thead><tbody><tr><td style=\"text-align:left\">h₁(n)</td><td style=\"text-align:left\">20</td><td style=\"text-align:left\">14</td><td style=\"text-align:left\">14</td><td style=\"text-align:left\">8</td><td style=\"text-align:left\">8</td><td style=\"text-align:left\">0</td></tr><tr><td style=\"text-align:left\">h₂(n)</td><td style=\"text-align:left\">20</td><td style=\"text-align:left\">14</td><td style=\"text-align:left\">22</td><td style=\"text-align:left\">8</td><td style=\"text-align:left\">8</td><td style=\"text-align:left\">0</td></tr></tbody></table><p>a) Hur lång är den kortaste vägen från B till M?</p><p>b) För vilken nod överskattar h₂(n) hur långt det är kvar till M?</p><p>c) Vilken väg hittar appen 2, och hur lång är den?</p><p>d) Appen 1 hittar en kortare väg via B. Varför missar appen 2 den? Motivera.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vägen via D</p><p>B → D → M är 8 + 9 = 17 km.</p></li><li><p class=\"facit-rubrik\">Vägen via S är längre</p><p>B:s andra väg går till S, bort från målet. Den blir längre än 17 km.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 17 km.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför h₂(n) med vägen kvar</p><p>Från B är det 17 km kvar, men h₂(B) = 22.</p></li><li><p class=\"facit-rubrik\">De andra noderna</p><p>För S, A, C och D är h₂(n) samma som fågelvägen, och den överskattar aldrig.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Noden B.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från S</p><p>f(A) = 10 + 14 = 24 och f(B) = 9 + 22 = 31. A tas ut.</p></li><li><p class=\"facit-rubrik\">A tas ut</p><p>C får f(C) = 19 + 8 = 27 och D får f(D) = 25 + 8 = 33.</p></li><li><p class=\"facit-rubrik\">C tas ut</p><p>M får f(M) = 30 + 0 = 30, lägre än f(B) = 31 och f(D) = 33.</p></li><li><p class=\"facit-rubrik\">M tas ut</p><p>A* stoppar. Vägen är S → A → C → M, 10 + 9 + 11 = 30 km.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> S → A → C → M, 30 km.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">h₂(B) överskattar</p><p>h₂(B) = 22, fast det bara är 17 km kvar från B.</p></li><li><p class=\"facit-rubrik\">B kommer för sent</p><p>Med h₂(n) får B f(B) = 31. M tas ut med f(M) = 30 innan B, och då stoppar A*.</p></li><li><p class=\"facit-rubrik\">Slutsats</p><p>En heuristik som överskattar kan få A* att missa den kortaste vägen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> h₂(B) är för stort, så B ser sämre ut än den är och tas inte ut före M.</p></div></div></div></div>",
+    "ledtrad": "<p>A* hittar den kortaste vägen bara om h(n) aldrig är större än vägen som faktiskt är kvar.</p>",
+    "spelIntro": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 482 286\" role=\"img\" aria-label=\"Vägkarta med S, A, B, C, D och målet M. Kanter: S–A 10, S–B 9, A–C 9, B–D 8, C–M 11, D–M 9, A–D 15.\" style=\"width:100%;max-width:482px;height:auto\"><title>Vägkarta med S, A, B, C, D och målet M. Kanter: S–A 10, S–B 9, A–C 9, B–D 8, C–M 11, D–M 9, A–D 15.</title><line x1=\"40\" y1=\"128\" x2=\"170\" y2=\"28\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"40\" y1=\"128\" x2=\"170\" y2=\"228\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"170\" y1=\"28\" x2=\"310\" y2=\"38\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"170\" y1=\"228\" x2=\"310\" y2=\"218\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"310\" y1=\"38\" x2=\"450\" y2=\"128\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"310\" y1=\"218\" x2=\"450\" y2=\"128\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"170\" y1=\"28\" x2=\"310\" y2=\"218\" stroke=\"#64748b\" stroke-width=\"2.5\"/><rect x=\"87\" y=\"65\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"105\" y=\"83\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">10</text><rect x=\"91.5\" y=\"165\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"105\" y=\"183\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">9</text><rect x=\"226.5\" y=\"20\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"240\" y=\"38\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">9</text><rect x=\"226.5\" y=\"210\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"240\" y=\"228\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">8</text><rect x=\"362\" y=\"70\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"380\" y=\"88\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">11</text><rect x=\"366.5\" y=\"160\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"380\" y=\"178\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">9</text><rect x=\"222\" y=\"110\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"240\" y=\"128\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">15</text><circle cx=\"40\" cy=\"128\" r=\"20\" fill=\"#22a05a\" stroke=\"#14532d\" stroke-width=\"2\"/><text x=\"40\" y=\"134\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">S</text><circle cx=\"170\" cy=\"28\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"170\" y=\"34\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">A</text><circle cx=\"170\" cy=\"228\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"170\" y=\"234\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">B</text><circle cx=\"310\" cy=\"38\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"310\" y=\"44\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">C</text><circle cx=\"310\" cy=\"218\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"310\" y=\"224\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">D</text><circle cx=\"450\" cy=\"128\" r=\"20\" fill=\"#d94343\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><text x=\"450\" y=\"134\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">M</text><rect x=\"20\" y=\"262\" width=\"14\" height=\"14\" fill=\"#22a05a\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"41\" y=\"274\" font-size=\"14\" fill=\"#111827\">Start</text><rect x=\"110\" y=\"262\" width=\"14\" height=\"14\" fill=\"#d94343\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"131\" y=\"274\" font-size=\"14\" fill=\"#111827\">Mål</text></svg><p>Två navigeringsappar söker den kortaste vägen från S till M med A*. Talen vid vägarna är längder i km. Appen 1 använder fågelvägen till M som h₁(n). Appen 2 använder h₂(n), som är samma som h₁(n) utom i en nod.</p><table class=\"data\"><thead><tr><th style=\"text-align:left\">Nod</th><th style=\"text-align:left\">S</th><th style=\"text-align:left\">A</th><th style=\"text-align:left\">B</th><th style=\"text-align:left\">C</th><th style=\"text-align:left\">D</th><th style=\"text-align:left\">M</th></tr></thead><tbody><tr><td style=\"text-align:left\">h₁(n)</td><td style=\"text-align:left\">20</td><td style=\"text-align:left\">14</td><td style=\"text-align:left\">14</td><td style=\"text-align:left\">8</td><td style=\"text-align:left\">8</td><td style=\"text-align:left\">0</td></tr><tr><td style=\"text-align:left\">h₂(n)</td><td style=\"text-align:left\">20</td><td style=\"text-align:left\">14</td><td style=\"text-align:left\">22</td><td style=\"text-align:left\">8</td><td style=\"text-align:left\">8</td><td style=\"text-align:left\">0</td></tr></tbody></table>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Hur lång är den kortaste vägen från B till M?</p>",
+        "ledtrad": "<p>B har bara två vägar. Vilken av dem leder närmast mot M?</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "numeriskt",
+        "rättSvar": 17,
+        "tolerans": 0,
+        "svarFormat": "numeriskt",
+        "svarEnhet": "km",
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vägen via D</p><p>B → D → M är 8 + 9 = 17 km.</p></li><li><p class=\"facit-rubrik\">Vägen via S är längre</p><p>B:s andra väg går till S, bort från målet. Den blir längre än 17 km.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 17 km.</p></div>"
+      },
+      {
+        "fraga": "<p>För vilken nod överskattar h₂(n) hur långt det är kvar till M?</p>",
+        "ledtrad": "<p>Jämför h₂(n) med den verkliga kortaste vägen kvar, nod för nod. h₁(n) och h₂(n) skiljer sig bara på ett ställe.</p>",
+        "alternativ": [
+          {
+            "txt": "Noden B",
+            "ratt": true,
+            "kommentar": "h₂(B) = 22, men vägen från B till M är bara 17 km."
+          },
+          {
+            "txt": "Noden A",
+            "ratt": false,
+            "kommentar": "h₂(A) = 14, och den kortaste vägen från A till M är 20 km."
+          },
+          {
+            "txt": "Noden S",
+            "ratt": false,
+            "kommentar": "h₂(S) = 20, och den kortaste vägen från S till M är 26 km."
+          },
+          {
+            "txt": "Ingen nod",
+            "ratt": false,
+            "kommentar": "h₂(B) = 22 är större än de 17 km som faktiskt är kvar från B."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 3,
+        "arbetsinsats": 1,
+        "niva": "C",
+        "poang": "0/1/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Noden B",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför h₂(n) med vägen kvar</p><p>Från B är det 17 km kvar, men h₂(B) = 22.</p></li><li><p class=\"facit-rubrik\">De andra noderna</p><p>För S, A, C och D är h₂(n) samma som fågelvägen, och den överskattar aldrig.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Noden B.</p><ul><li><strong>Noden B:</strong> h₂(B) = 22, men vägen från B till M är bara 17 km.</li><li><strong>Noden A:</strong> h₂(A) = 14, och den kortaste vägen från A till M är 20 km.</li><li><strong>Noden S:</strong> h₂(S) = 20, och den kortaste vägen från S till M är 26 km.</li><li><strong>Ingen nod:</strong> h₂(B) = 22 är större än de 17 km som faktiskt är kvar från B.</li></ul></div>"
+      },
+      {
+        "fraga": "<p>Vilken väg hittar appen 2, och hur lång är den?</p>",
+        "ledtrad": "<p>Kör A* med h₂(n). Vilket f(n) får B, och tas B någonsin ut?</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 4,
+        "arbetsinsats": 1,
+        "niva": "A",
+        "poang": "0/0/1",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "flera_delar",
+        "rättSvar": [
+          "S, A, C, M",
+          30
+        ],
+        "tolerans": [
+          null,
+          0
+        ],
+        "svarFormat": [
+          "namnordning",
+          "numeriskt"
+        ],
+        "svarEnhet": [
+          null,
+          "km"
+        ],
+        "svarEtiketter": [
+          "Vägen",
+          "Längd (km)"
+        ],
+        "svarsstruktur": "ordnad",
+        "kgInstruktion": "Skriv vägen med bokstäverna i ordning, åtskilda med kommatecken, från start till mål.",
+        "etikett": "c",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från S</p><p>f(A) = 10 + 14 = 24 och f(B) = 9 + 22 = 31. A tas ut.</p></li><li><p class=\"facit-rubrik\">A tas ut</p><p>C får f(C) = 19 + 8 = 27 och D får f(D) = 25 + 8 = 33.</p></li><li><p class=\"facit-rubrik\">C tas ut</p><p>M får f(M) = 30 + 0 = 30, lägre än f(B) = 31 och f(D) = 33.</p></li><li><p class=\"facit-rubrik\">M tas ut</p><p>A* stoppar. Vägen är S → A → C → M, 10 + 9 + 11 = 30 km.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> S → A → C → M, 30 km.</p></div>"
+      },
+      {
+        "fraga": "<p>Appen 1 hittar en kortare väg via B. Varför missar appen 2 den?</p>",
+        "ledtrad": "<p>Vad händer med f(B) när h(B) är större än vägen som faktiskt är kvar?</p>",
+        "alternativ": [
+          {
+            "txt": "h₂(B) är för stort, så B ser sämre ut än den är och tas inte ut före M",
+            "ratt": true,
+            "kommentar": "f(B) = 9 + 22 = 31 är högre än f(M) = 30 via C. A* stoppar innan vägen via B har undersökts."
+          },
+          {
+            "txt": "Appen 2 använder inte g(n)",
+            "ratt": false,
+            "kommentar": "Båda apparna räknar f(n) = g(n) + h(n). Skillnaden ligger i h(B)."
+          },
+          {
+            "txt": "Ett större h(n) gör alltid A* bättre",
+            "ratt": false,
+            "kommentar": "Ett större h(n) hjälper bara så länge det inte överskattar. h₂(B) gör det."
+          },
+          {
+            "txt": "Vägen via B är längre",
+            "ratt": false,
+            "kommentar": "Vägen via B är 9 + 8 + 9 = 26 km, kortare än 30 km."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 4,
+        "arbetsinsats": 1,
+        "niva": "A",
+        "poang": "0/0/1",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "h₂(B) är för stort, så B ser sämre ut än den är och tas inte ut före M",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "d",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">h₂(B) överskattar</p><p>h₂(B) = 22, fast det bara är 17 km kvar från B.</p></li><li><p class=\"facit-rubrik\">B kommer för sent</p><p>Med h₂(n) får B f(B) = 31. M tas ut med f(M) = 30 innan B, och då stoppar A*.</p></li><li><p class=\"facit-rubrik\">Slutsats</p><p>En heuristik som överskattar kan få A* att missa den kortaste vägen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> h₂(B) är för stort, så B ser sämre ut än den är och tas inte ut före M.</p><ul><li><strong>h₂(B) är för stort, så B ser sämre ut än den är och tas inte ut före M:</strong> f(B) = 9 + 22 = 31 är högre än f(M) = 30 via C. A* stoppar innan vägen via B har undersökts.</li><li><strong>Appen 2 använder inte g(n):</strong> Båda apparna räknar f(n) = g(n) + h(n). Skillnaden ligger i h(B).</li><li><strong>Ett större h(n) gör alltid A* bättre:</strong> Ett större h(n) hjälper bara så länge det inte överskattar. h₂(B) gör det.</li><li><strong>Vägen via B är längre:</strong> Vägen via B är 9 + 8 + 9 = 26 km, kortare än 30 km.</li></ul></div>"
+      }
+    ],
+    "svarFormat": [
+      "numeriskt",
+      null,
+      [
+        "namnordning",
+        "numeriskt"
+      ],
+      null
+    ],
+    "svarEnhet": [
+      "km",
+      null,
+      [
+        null,
+        "km"
+      ],
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ]
+  },
+  {
+    "id": "2.200",
+    "kap": 2,
+    "omr": "astar_varden",
+    "niva": "A",
+    "poang": "1/2/1",
+    "familj": "Heuristiken h",
+    "formaga": [
+      "procedur",
+      "begrepp",
+      "resonemang"
+    ],
+    "traningsniva": 4,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "Platsen A",
+      7,
+      4,
+      "Fågelvägen gör att A* slipper undersöka platser åt fel håll"
+    ],
+    "tolerans": [
+      null,
+      0,
+      0,
+      null
+    ],
+    "t": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 521 326\" role=\"img\" aria-label=\"Vägar runt start med S, A, B, C, D, E och målet M. Kanter: S–A 7, S–B 9, S–C 11, S–D 10, A–E 7, B–E 7, C–M 12, D–M 12. h: S 12, A 18, B 18, C 8, D 8, E 20, M 0.\" style=\"width:100%;max-width:521px;height:auto\"><title>Vägar runt start med S, A, B, C, D, E och målet M. Kanter: S–A 7, S–B 9, S–C 11, S–D 10, A–E 7, B–E 7, C–M 12, D–M 12. h: S 12, A 18, B 18, C 8, D 8, E 20, M 0.</title><line x1=\"244\" y1=\"146\" x2=\"144\" y2=\"51\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"244\" y1=\"146\" x2=\"114\" y2=\"221\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"244\" y1=\"146\" x2=\"344\" y2=\"71\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"244\" y1=\"146\" x2=\"334\" y2=\"246\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"144\" y1=\"51\" x2=\"74\" y2=\"136\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"114\" y1=\"221\" x2=\"74\" y2=\"136\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"344\" y1=\"71\" x2=\"489\" y2=\"166\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"334\" y1=\"246\" x2=\"489\" y2=\"166\" stroke=\"#64748b\" stroke-width=\"2.5\"/><rect x=\"180.5\" y=\"85.5\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"194\" y=\"103.5\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">7</text><rect x=\"165.5\" y=\"170.5\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"179\" y=\"188.5\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">9</text><rect x=\"276\" y=\"95.5\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"294\" y=\"113.5\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">11</text><rect x=\"271\" y=\"183\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"289\" y=\"201\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">10</text><rect x=\"95.5\" y=\"80.5\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"109\" y=\"98.5\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">7</text><rect x=\"80.5\" y=\"165.5\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"94\" y=\"183.5\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">7</text><rect x=\"398.5\" y=\"105.5\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"416.5\" y=\"123.5\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">12</text><rect x=\"393.5\" y=\"193\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"411.5\" y=\"211\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">12</text><circle cx=\"244\" cy=\"146\" r=\"20\" fill=\"#22a05a\" stroke=\"#14532d\" stroke-width=\"2\"/><text x=\"244\" y=\"152\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">S</text><text x=\"244\" y=\"117\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 12</text><circle cx=\"144\" cy=\"51\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"144\" y=\"57\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">A</text><text x=\"144\" y=\"22\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 18</text><circle cx=\"114\" cy=\"221\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"114\" y=\"227\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">B</text><text x=\"114\" y=\"259\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 18</text><circle cx=\"344\" cy=\"71\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"344\" y=\"77\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">C</text><text x=\"344\" y=\"42\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 8</text><circle cx=\"334\" cy=\"246\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"334\" y=\"252\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">D</text><text x=\"334\" y=\"284\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 8</text><circle cx=\"74\" cy=\"136\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"74\" y=\"142\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">E</text><text x=\"28\" y=\"140\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 20</text><circle cx=\"489\" cy=\"166\" r=\"20\" fill=\"#d94343\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><text x=\"489\" y=\"172\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">M</text><text x=\"489\" y=\"137\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 0</text><rect x=\"20\" y=\"302\" width=\"14\" height=\"14\" fill=\"#22a05a\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"41\" y=\"314\" font-size=\"14\" fill=\"#111827\">Start</text><rect x=\"110\" y=\"302\" width=\"14\" height=\"14\" fill=\"#d94343\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"131\" y=\"314\" font-size=\"14\" fill=\"#111827\">Mål</text></svg><p>Talen vid vägarna är längder i km, och vid platserna står fågelvägen till M i km. A* söker den kortaste vägen från S till M två gånger: med fågelvägen som h(n) och med h(n) = 0 för alla platser.</p><p>a) Med h(n) = 0 blir f(n) = g(n). Vilken plats tas ut direkt efter S?</p><p>b) Hur många platser tas ut med h(n) = 0, om man räknar med S och M?</p><p>c) Hur många platser tas ut med fågelvägen som h(n), om man räknar med S och M?</p><p>d) Båda körningarna hittar samma väg. Vad visar jämförelsen om hur bra en heuristik är? Motivera.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bara vägen hittills räknas</p><p>g(A) = 7, g(B) = 9, g(D) = 10 och g(C) = 11. A har lägst f(n).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Platsen A.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kortast väg först</p><p>S, sedan A (7), B (9), D (10) och C (11).</p></li><li><p class=\"facit-rubrik\">Bakom start</p><p>E får g(E) = 7 + 7 = 14 och tas ut före M, fast E ligger åt fel håll.</p></li><li><p class=\"facit-rubrik\">M sist</p><p>M har g(M) = 10 + 12 = 22 via D och tas ut sist. Det blir 7 platser.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från S</p><p>f(A) = 7 + 18 = 25, f(B) = 9 + 18 = 27, f(C) = 11 + 8 = 19 och f(D) = 10 + 8 = 18. D tas ut.</p></li><li><p class=\"facit-rubrik\">D och C</p><p>Via D får M f(M) = 22 + 0 = 22. C har f(C) = 19 och tas ut, men via C blir g(M) = 23.</p></li><li><p class=\"facit-rubrik\">M tas ut</p><p>f(M) = 22 är lägst. S, D, C och M är 4 platser.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma väg</p><p>Båda heuristikerna överskattar aldrig, så båda körningarna hittar den kortaste vägen.</p></li><li><p class=\"facit-rubrik\">Olika mycket arbete</p><p>Med fågelvägen tas 4 platser ut, med h(n) = 0 tas 7. En heuristik som ligger nära den verkliga vägen kvar, men aldrig över, sparar arbete.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fågelvägen gör att A* slipper undersöka platser åt fel håll.</p></div></div></div></div>",
+    "ledtrad": "<p>h(n) = 0 överskattar aldrig men hjälper inte heller. Fågelvägen visar åt vilket håll målet ligger.</p>",
+    "spelIntro": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 521 326\" role=\"img\" aria-label=\"Vägar runt start med S, A, B, C, D, E och målet M. Kanter: S–A 7, S–B 9, S–C 11, S–D 10, A–E 7, B–E 7, C–M 12, D–M 12. h: S 12, A 18, B 18, C 8, D 8, E 20, M 0.\" style=\"width:100%;max-width:521px;height:auto\"><title>Vägar runt start med S, A, B, C, D, E och målet M. Kanter: S–A 7, S–B 9, S–C 11, S–D 10, A–E 7, B–E 7, C–M 12, D–M 12. h: S 12, A 18, B 18, C 8, D 8, E 20, M 0.</title><line x1=\"244\" y1=\"146\" x2=\"144\" y2=\"51\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"244\" y1=\"146\" x2=\"114\" y2=\"221\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"244\" y1=\"146\" x2=\"344\" y2=\"71\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"244\" y1=\"146\" x2=\"334\" y2=\"246\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"144\" y1=\"51\" x2=\"74\" y2=\"136\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"114\" y1=\"221\" x2=\"74\" y2=\"136\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"344\" y1=\"71\" x2=\"489\" y2=\"166\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"334\" y1=\"246\" x2=\"489\" y2=\"166\" stroke=\"#64748b\" stroke-width=\"2.5\"/><rect x=\"180.5\" y=\"85.5\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"194\" y=\"103.5\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">7</text><rect x=\"165.5\" y=\"170.5\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"179\" y=\"188.5\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">9</text><rect x=\"276\" y=\"95.5\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"294\" y=\"113.5\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">11</text><rect x=\"271\" y=\"183\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"289\" y=\"201\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">10</text><rect x=\"95.5\" y=\"80.5\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"109\" y=\"98.5\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">7</text><rect x=\"80.5\" y=\"165.5\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"94\" y=\"183.5\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">7</text><rect x=\"398.5\" y=\"105.5\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"416.5\" y=\"123.5\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">12</text><rect x=\"393.5\" y=\"193\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"411.5\" y=\"211\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">12</text><circle cx=\"244\" cy=\"146\" r=\"20\" fill=\"#22a05a\" stroke=\"#14532d\" stroke-width=\"2\"/><text x=\"244\" y=\"152\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">S</text><text x=\"244\" y=\"117\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 12</text><circle cx=\"144\" cy=\"51\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"144\" y=\"57\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">A</text><text x=\"144\" y=\"22\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 18</text><circle cx=\"114\" cy=\"221\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"114\" y=\"227\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">B</text><text x=\"114\" y=\"259\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 18</text><circle cx=\"344\" cy=\"71\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"344\" y=\"77\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">C</text><text x=\"344\" y=\"42\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 8</text><circle cx=\"334\" cy=\"246\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"334\" y=\"252\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">D</text><text x=\"334\" y=\"284\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 8</text><circle cx=\"74\" cy=\"136\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"74\" y=\"142\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">E</text><text x=\"28\" y=\"140\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 20</text><circle cx=\"489\" cy=\"166\" r=\"20\" fill=\"#d94343\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><text x=\"489\" y=\"172\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">M</text><text x=\"489\" y=\"137\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 0</text><rect x=\"20\" y=\"302\" width=\"14\" height=\"14\" fill=\"#22a05a\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"41\" y=\"314\" font-size=\"14\" fill=\"#111827\">Start</text><rect x=\"110\" y=\"302\" width=\"14\" height=\"14\" fill=\"#d94343\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"131\" y=\"314\" font-size=\"14\" fill=\"#111827\">Mål</text></svg><p>Talen vid vägarna är längder i km, och vid platserna står fågelvägen till M i km. A* söker den kortaste vägen från S till M två gånger: med fågelvägen som h(n) och med h(n) = 0 för alla platser.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Med h(n) = 0 blir f(n) = g(n). Vilken plats tas ut direkt efter S?</p>",
+        "ledtrad": "<p>Med h(n) = 0 är det bara g(n) som avgör. Vilken väg från S är kortast?</p>",
+        "alternativ": [
+          {
+            "txt": "Platsen A",
+            "ratt": true,
+            "kommentar": "g(A) = 7 är lägst. Med h(n) = 0 spelar det ingen roll att A ligger åt fel håll."
+          },
+          {
+            "txt": "Platsen D",
+            "ratt": false,
+            "kommentar": "D ligger närmast målet, men med h(n) = 0 räknas bara g(n), och g(D) = 10."
+          },
+          {
+            "txt": "Platsen C",
+            "ratt": false,
+            "kommentar": "g(C) = 11 är högre än g(A) = 7."
+          },
+          {
+            "txt": "Platsen B",
+            "ratt": false,
+            "kommentar": "g(B) = 9 är högre än g(A) = 7."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Platsen A",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bara vägen hittills räknas</p><p>g(A) = 7, g(B) = 9, g(D) = 10 och g(C) = 11. A har lägst f(n).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Platsen A.</p><ul><li><strong>Platsen A:</strong> g(A) = 7 är lägst. Med h(n) = 0 spelar det ingen roll att A ligger åt fel håll.</li><li><strong>Platsen D:</strong> D ligger närmast målet, men med h(n) = 0 räknas bara g(n), och g(D) = 10.</li><li><strong>Platsen C:</strong> g(C) = 11 är högre än g(A) = 7.</li><li><strong>Platsen B:</strong> g(B) = 9 är högre än g(A) = 7.</li></ul></div>"
+      },
+      {
+        "fraga": "<p>Hur många platser tas ut med h(n) = 0, om man räknar med S och M?</p>",
+        "ledtrad": "<p>Ta ut platserna i ordning efter g(n), tills M har lägst g(n) av allt som ligger kvar i kön.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 3,
+        "arbetsinsats": 1,
+        "niva": "C",
+        "poang": "0/1/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "numeriskt",
+        "rättSvar": 7,
+        "tolerans": 0,
+        "svarFormat": "numeriskt",
+        "svarEnhet": null,
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kortast väg först</p><p>S, sedan A (7), B (9), D (10) och C (11).</p></li><li><p class=\"facit-rubrik\">Bakom start</p><p>E får g(E) = 7 + 7 = 14 och tas ut före M, fast E ligger åt fel håll.</p></li><li><p class=\"facit-rubrik\">M sist</p><p>M har g(M) = 10 + 12 = 22 via D och tas ut sist. Det blir 7 platser.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7.</p></div>"
+      },
+      {
+        "fraga": "<p>Hur många platser tas ut med fågelvägen som h(n), om man räknar med S och M?</p>",
+        "ledtrad": "<p>Räkna f(n) = g(n) + h(n) för S:s grannar. Platserna bakom start får stora f(n).</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 3,
+        "arbetsinsats": 1,
+        "niva": "C",
+        "poang": "0/1/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "numeriskt",
+        "rättSvar": 4,
+        "tolerans": 0,
+        "svarFormat": "numeriskt",
+        "svarEnhet": null,
+        "etikett": "c",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från S</p><p>f(A) = 7 + 18 = 25, f(B) = 9 + 18 = 27, f(C) = 11 + 8 = 19 och f(D) = 10 + 8 = 18. D tas ut.</p></li><li><p class=\"facit-rubrik\">D och C</p><p>Via D får M f(M) = 22 + 0 = 22. C har f(C) = 19 och tas ut, men via C blir g(M) = 23.</p></li><li><p class=\"facit-rubrik\">M tas ut</p><p>f(M) = 22 är lägst. S, D, C och M är 4 platser.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4.</p></div>"
+      },
+      {
+        "fraga": "<p>Båda körningarna hittar samma väg. Vad visar jämförelsen om hur bra en heuristik är?</p>",
+        "ledtrad": "<p>Jämför antalet uttag. Vilken av heuristikerna ligger närmast den verkliga vägen kvar?</p>",
+        "alternativ": [
+          {
+            "txt": "Fågelvägen gör att A* slipper undersöka platser åt fel håll",
+            "ratt": true,
+            "kommentar": "Fågelvägen ligger närmare den verkliga vägen kvar än 0, utan att överskatta. Då behöver A* ta ut färre platser."
+          },
+          {
+            "txt": "h(n) = 0 ger en längre väg",
+            "ratt": false,
+            "kommentar": "h(n) = 0 överskattar aldrig, så A* hittar den kortaste vägen även då. Den undersöker bara fler platser."
+          },
+          {
+            "txt": "Ju större h(n), desto bättre, vilket värde det än är",
+            "ratt": false,
+            "kommentar": "h(n) får inte överskatta. Då kan A* missa den kortaste vägen."
+          },
+          {
+            "txt": "Fågelvägen gör att A* behöver ta ut fler platser",
+            "ratt": false,
+            "kommentar": "Med fågelvägen tas 4 platser ut, med h(n) = 0 tas 7 ut."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 4,
+        "arbetsinsats": 1,
+        "niva": "A",
+        "poang": "0/0/1",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Fågelvägen gör att A* slipper undersöka platser åt fel håll",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "d",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma väg</p><p>Båda heuristikerna överskattar aldrig, så båda körningarna hittar den kortaste vägen.</p></li><li><p class=\"facit-rubrik\">Olika mycket arbete</p><p>Med fågelvägen tas 4 platser ut, med h(n) = 0 tas 7. En heuristik som ligger nära den verkliga vägen kvar, men aldrig över, sparar arbete.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fågelvägen gör att A* slipper undersöka platser åt fel håll.</p><ul><li><strong>Fågelvägen gör att A* slipper undersöka platser åt fel håll:</strong> Fågelvägen ligger närmare den verkliga vägen kvar än 0, utan att överskatta. Då behöver A* ta ut färre platser.</li><li><strong>h(n) = 0 ger en längre väg:</strong> h(n) = 0 överskattar aldrig, så A* hittar den kortaste vägen även då. Den undersöker bara fler platser.</li><li><strong>Ju större h(n), desto bättre, vilket värde det än är:</strong> h(n) får inte överskatta. Då kan A* missa den kortaste vägen.</li><li><strong>Fågelvägen gör att A* behöver ta ut fler platser:</strong> Med fågelvägen tas 4 platser ut, med h(n) = 0 tas 7 ut.</li></ul></div>"
+      }
+    ],
+    "svarFormat": [
+      null,
+      "numeriskt",
+      "numeriskt",
+      null
+    ],
+    "svarEnhet": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ]
+  },
+  {
+    "id": "2.201",
+    "kap": 2,
+    "omr": "astar_varden",
+    "niva": "A",
+    "poang": "0/2/2",
+    "familj": "Heuristiken h",
+    "formaga": [
+      "procedur",
+      "begrepp",
+      "resonemang"
+    ],
+    "traningsniva": 4,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      20,
+      "S, B, D, M",
+      7,
+      "För att räkna ut den måste man redan känna till den kortaste vägen från varje plats"
+    ],
+    "tolerans": [
+      0,
+      null,
+      0,
+      null
+    ],
+    "t": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 467 311\" role=\"img\" aria-label=\"Vägkarta med S, A, B, C, D, E och målet M. Kanter: S–A 9, S–B 7, S–C 11, A–D 11, B–D 9, B–E 11, C–E 9, D–M 11, E–M 10.\" style=\"width:100%;max-width:467px;height:auto\"><title>Vägkarta med S, A, B, C, D, E och målet M. Kanter: S–A 9, S–B 7, S–C 11, A–D 11, B–D 9, B–E 11, C–E 9, D–M 11, E–M 10.</title><line x1=\"30\" y1=\"148\" x2=\"155\" y2=\"28\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"30\" y1=\"148\" x2=\"155\" y2=\"128\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"30\" y1=\"148\" x2=\"155\" y2=\"253\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"155\" y1=\"28\" x2=\"305\" y2=\"68\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"155\" y1=\"128\" x2=\"305\" y2=\"68\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"155\" y1=\"128\" x2=\"300\" y2=\"213\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"155\" y1=\"253\" x2=\"300\" y2=\"213\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"305\" y1=\"68\" x2=\"435\" y2=\"143\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"300\" y1=\"213\" x2=\"435\" y2=\"143\" stroke=\"#64748b\" stroke-width=\"2.5\"/><rect x=\"79\" y=\"75\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"92.5\" y=\"93\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">9</text><rect x=\"79\" y=\"125\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"92.5\" y=\"143\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">7</text><rect x=\"74.5\" y=\"187.5\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"92.5\" y=\"205.5\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">11</text><rect x=\"212\" y=\"35\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"230\" y=\"53\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">11</text><rect x=\"216.5\" y=\"85\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"230\" y=\"103\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">9</text><rect x=\"209.5\" y=\"157.5\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"227.5\" y=\"175.5\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">11</text><rect x=\"214\" y=\"220\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"227.5\" y=\"238\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">9</text><rect x=\"352\" y=\"92.5\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"370\" y=\"110.5\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">11</text><rect x=\"349.5\" y=\"165\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"367.5\" y=\"183\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">10</text><circle cx=\"30\" cy=\"148\" r=\"20\" fill=\"#22a05a\" stroke=\"#14532d\" stroke-width=\"2\"/><text x=\"30\" y=\"154\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">S</text><circle cx=\"155\" cy=\"28\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"155\" y=\"34\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">A</text><circle cx=\"155\" cy=\"128\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"155\" y=\"134\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">B</text><circle cx=\"155\" cy=\"253\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"155\" y=\"259\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">C</text><circle cx=\"305\" cy=\"68\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"305\" y=\"74\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">D</text><circle cx=\"300\" cy=\"213\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"300\" y=\"219\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">E</text><circle cx=\"435\" cy=\"143\" r=\"20\" fill=\"#d94343\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><text x=\"435\" y=\"149\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">M</text><rect x=\"20\" y=\"287\" width=\"14\" height=\"14\" fill=\"#22a05a\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"41\" y=\"299\" font-size=\"14\" fill=\"#111827\">Start</text><rect x=\"110\" y=\"287\" width=\"14\" height=\"14\" fill=\"#d94343\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"131\" y=\"299\" font-size=\"14\" fill=\"#111827\">Mål</text></svg><p>Talen vid vägarna är längder i km. A* söker den kortaste vägen från S till M. Med den perfekta heuristiken är h(n) längden på den kortaste vägen kvar från n till M. Fågelvägen till M är S 20, A 15, B 14, C 15, D 7, E 7 och M 0 km.</p><p>a) Vilket värde får h(B) med den perfekta heuristiken?</p><p>b) Vilka platser tas ut med den perfekta heuristiken, i ordning fram till och med M?</p><p>c) Hur många platser tas ut med fågelvägen som h(n), om man räknar med S och M?</p><p>d) Varför används inte den perfekta heuristiken i en riktig navigator? Motivera.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vägarna från B</p><p>B → D → M är 9 + 11 = 20 km och B → E → M är 11 + 10 = 21 km.</p></li><li><p class=\"facit-rubrik\">Den kortaste</p><p>Den perfekta heuristiken ger den kortaste av dem, h(B) = 20.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 km.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">f(n) är hela vägens längd</p><p>Med perfekt h(n) är f(n) = g(n) + h(n) längden på den kortaste vägen från S till M genom n.</p></li><li><p class=\"facit-rubrik\">Från S</p><p>f(A) = 9 + 22 = 31, f(B) = 7 + 20 = 27 och f(C) = 11 + 19 = 30. B tas ut.</p></li><li><p class=\"facit-rubrik\">Från B</p><p>f(D) = 16 + 11 = 27 och f(E) = 18 + 10 = 28. D tas ut, och sedan M med f(M) = 27.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> S, B, D, M.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från S och B</p><p>f(B) = 7 + 14 = 21 är lägst. Via B får D f(D) = 16 + 7 = 23 och E f(E) = 18 + 7 = 25.</p></li><li><p class=\"facit-rubrik\">D tas ut</p><p>M får f(M) = 27 + 0 = 27.</p></li><li><p class=\"facit-rubrik\">A, E och C före M</p><p>f(A) = 9 + 15 = 24, f(E) = 25 och f(C) = 11 + 15 = 26 är lägre än 27. Alla tre tas ut innan M.</p></li><li><p class=\"facit-rubrik\">Räkna</p><p>S, B, D, A, E, C och M är 7 platser.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bäst men dyr</p><p>Med den perfekta heuristiken tas bara S, B, D och M ut. Men för att veta att h(B) = 20 måste man redan ha räknat ut den kortaste vägen från B.</p></li><li><p class=\"facit-rubrik\">En bra heuristik</p><p>En bra heuristik ligger nära den verkliga vägen kvar, överskattar aldrig och går snabbt att räkna ut, som fågelvägen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> För att räkna ut den måste man redan känna till den kortaste vägen från varje plats.</p></div></div></div></div>",
+    "ledtrad": "<p>Ju närmare den verkliga vägen kvar h(n) ligger, utan att överskatta, desto färre platser behöver A* ta ut.</p>",
+    "spelIntro": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 467 311\" role=\"img\" aria-label=\"Vägkarta med S, A, B, C, D, E och målet M. Kanter: S–A 9, S–B 7, S–C 11, A–D 11, B–D 9, B–E 11, C–E 9, D–M 11, E–M 10.\" style=\"width:100%;max-width:467px;height:auto\"><title>Vägkarta med S, A, B, C, D, E och målet M. Kanter: S–A 9, S–B 7, S–C 11, A–D 11, B–D 9, B–E 11, C–E 9, D–M 11, E–M 10.</title><line x1=\"30\" y1=\"148\" x2=\"155\" y2=\"28\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"30\" y1=\"148\" x2=\"155\" y2=\"128\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"30\" y1=\"148\" x2=\"155\" y2=\"253\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"155\" y1=\"28\" x2=\"305\" y2=\"68\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"155\" y1=\"128\" x2=\"305\" y2=\"68\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"155\" y1=\"128\" x2=\"300\" y2=\"213\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"155\" y1=\"253\" x2=\"300\" y2=\"213\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"305\" y1=\"68\" x2=\"435\" y2=\"143\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"300\" y1=\"213\" x2=\"435\" y2=\"143\" stroke=\"#64748b\" stroke-width=\"2.5\"/><rect x=\"79\" y=\"75\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"92.5\" y=\"93\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">9</text><rect x=\"79\" y=\"125\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"92.5\" y=\"143\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">7</text><rect x=\"74.5\" y=\"187.5\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"92.5\" y=\"205.5\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">11</text><rect x=\"212\" y=\"35\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"230\" y=\"53\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">11</text><rect x=\"216.5\" y=\"85\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"230\" y=\"103\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">9</text><rect x=\"209.5\" y=\"157.5\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"227.5\" y=\"175.5\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">11</text><rect x=\"214\" y=\"220\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"227.5\" y=\"238\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">9</text><rect x=\"352\" y=\"92.5\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"370\" y=\"110.5\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">11</text><rect x=\"349.5\" y=\"165\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"367.5\" y=\"183\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">10</text><circle cx=\"30\" cy=\"148\" r=\"20\" fill=\"#22a05a\" stroke=\"#14532d\" stroke-width=\"2\"/><text x=\"30\" y=\"154\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">S</text><circle cx=\"155\" cy=\"28\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"155\" y=\"34\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">A</text><circle cx=\"155\" cy=\"128\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"155\" y=\"134\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">B</text><circle cx=\"155\" cy=\"253\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"155\" y=\"259\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">C</text><circle cx=\"305\" cy=\"68\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"305\" y=\"74\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">D</text><circle cx=\"300\" cy=\"213\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"300\" y=\"219\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">E</text><circle cx=\"435\" cy=\"143\" r=\"20\" fill=\"#d94343\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><text x=\"435\" y=\"149\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">M</text><rect x=\"20\" y=\"287\" width=\"14\" height=\"14\" fill=\"#22a05a\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"41\" y=\"299\" font-size=\"14\" fill=\"#111827\">Start</text><rect x=\"110\" y=\"287\" width=\"14\" height=\"14\" fill=\"#d94343\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"131\" y=\"299\" font-size=\"14\" fill=\"#111827\">Mål</text></svg><p>Talen vid vägarna är längder i km. A* söker den kortaste vägen från S till M. Med den perfekta heuristiken är h(n) längden på den kortaste vägen kvar från n till M. Fågelvägen till M är S 20, A 15, B 14, C 15, D 7, E 7 och M 0 km.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Vilket värde får h(B) med den perfekta heuristiken?</p>",
+        "ledtrad": "<p>Räkna längden på båda vägarna från B till M.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 3,
+        "arbetsinsats": 1,
+        "niva": "C",
+        "poang": "0/1/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "numeriskt",
+        "rättSvar": 20,
+        "tolerans": 0,
+        "svarFormat": "numeriskt",
+        "svarEnhet": "km",
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vägarna från B</p><p>B → D → M är 9 + 11 = 20 km och B → E → M är 11 + 10 = 21 km.</p></li><li><p class=\"facit-rubrik\">Den kortaste</p><p>Den perfekta heuristiken ger den kortaste av dem, h(B) = 20.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 km.</p></div>"
+      },
+      {
+        "fraga": "<p>Vilka platser tas ut med den perfekta heuristiken, i ordning fram till och med M?</p>",
+        "ledtrad": "<p>Med den perfekta heuristiken är f(n) längden på hela den kortaste vägen genom n. Vilka platser har lägst f(n)?</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 4,
+        "arbetsinsats": 1,
+        "niva": "A",
+        "poang": "0/0/1",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "kort_text",
+        "rättSvar": "S, B, D, M",
+        "tolerans": null,
+        "svarFormat": "namnordning",
+        "svarEnhet": null,
+        "kgInstruktion": "Skriv bokstäverna i ordning, åtskilda med kommatecken.",
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">f(n) är hela vägens längd</p><p>Med perfekt h(n) är f(n) = g(n) + h(n) längden på den kortaste vägen från S till M genom n.</p></li><li><p class=\"facit-rubrik\">Från S</p><p>f(A) = 9 + 22 = 31, f(B) = 7 + 20 = 27 och f(C) = 11 + 19 = 30. B tas ut.</p></li><li><p class=\"facit-rubrik\">Från B</p><p>f(D) = 16 + 11 = 27 och f(E) = 18 + 10 = 28. D tas ut, och sedan M med f(M) = 27.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> S, B, D, M.</p></div>"
+      },
+      {
+        "fraga": "<p>Hur många platser tas ut med fågelvägen som h(n), om man räknar med S och M?</p>",
+        "ledtrad": "<p>Fågelvägen är mindre än den verkliga vägen kvar. Fler platser får då f(n) under 27.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 3,
+        "arbetsinsats": 1,
+        "niva": "C",
+        "poang": "0/1/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "numeriskt",
+        "rättSvar": 7,
+        "tolerans": 0,
+        "svarFormat": "numeriskt",
+        "svarEnhet": null,
+        "etikett": "c",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från S och B</p><p>f(B) = 7 + 14 = 21 är lägst. Via B får D f(D) = 16 + 7 = 23 och E f(E) = 18 + 7 = 25.</p></li><li><p class=\"facit-rubrik\">D tas ut</p><p>M får f(M) = 27 + 0 = 27.</p></li><li><p class=\"facit-rubrik\">A, E och C före M</p><p>f(A) = 9 + 15 = 24, f(E) = 25 och f(C) = 11 + 15 = 26 är lägre än 27. Alla tre tas ut innan M.</p></li><li><p class=\"facit-rubrik\">Räkna</p><p>S, B, D, A, E, C och M är 7 platser.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7.</p></div>"
+      },
+      {
+        "fraga": "<p>Varför används inte den perfekta heuristiken i en riktig navigator?</p>",
+        "ledtrad": "<p>Vad måste man veta för att kunna räkna ut h(n) med den perfekta heuristiken?</p>",
+        "alternativ": [
+          {
+            "txt": "För att räkna ut den måste man redan känna till den kortaste vägen från varje plats",
+            "ratt": true,
+            "kommentar": "Den perfekta heuristiken kräver att problemet redan är löst. Fågelvägen går däremot snabbt att räkna ut."
+          },
+          {
+            "txt": "Den överskattar ibland",
+            "ratt": false,
+            "kommentar": "Den perfekta heuristiken är exakt rätt och överskattar aldrig."
+          },
+          {
+            "txt": "Den gör att A* tar ut fler platser",
+            "ratt": false,
+            "kommentar": "Den gör tvärtom att A* bara tar ut platserna på den kortaste vägen."
+          },
+          {
+            "txt": "Den ger fel väg",
+            "ratt": false,
+            "kommentar": "Med den perfekta heuristiken hittar A* den kortaste vägen direkt."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 4,
+        "arbetsinsats": 1,
+        "niva": "A",
+        "poang": "0/0/1",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "För att räkna ut den måste man redan känna till den kortaste vägen från varje plats",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "d",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bäst men dyr</p><p>Med den perfekta heuristiken tas bara S, B, D och M ut. Men för att veta att h(B) = 20 måste man redan ha räknat ut den kortaste vägen från B.</p></li><li><p class=\"facit-rubrik\">En bra heuristik</p><p>En bra heuristik ligger nära den verkliga vägen kvar, överskattar aldrig och går snabbt att räkna ut, som fågelvägen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> För att räkna ut den måste man redan känna till den kortaste vägen från varje plats.</p><ul><li><strong>För att räkna ut den måste man redan känna till den kortaste vägen från varje plats:</strong> Den perfekta heuristiken kräver att problemet redan är löst. Fågelvägen går däremot snabbt att räkna ut.</li><li><strong>Den överskattar ibland:</strong> Den perfekta heuristiken är exakt rätt och överskattar aldrig.</li><li><strong>Den gör att A* tar ut fler platser:</strong> Den gör tvärtom att A* bara tar ut platserna på den kortaste vägen.</li><li><strong>Den ger fel väg:</strong> Med den perfekta heuristiken hittar A* den kortaste vägen direkt.</li></ul></div>"
+      }
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "namnordning",
+      "numeriskt",
+      null
+    ],
+    "svarEnhet": [
+      "km",
+      null,
+      null,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ]
+  },
+  {
+    "id": "2.202",
+    "kap": 2,
+    "omr": "astar_varden",
+    "niva": "A",
+    "poang": "1/1/2",
+    "familj": "Heuristiken h",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "traningsniva": 4,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      20,
+      [
+        "Heuristik 1",
+        "Heuristik 3"
+      ],
+      "Heuristik 1",
+      "A* kan föreslå en resa som inte är den snabbaste"
+    ],
+    "tolerans": [
+      0,
+      null,
+      null,
+      null
+    ],
+    "t": "<p>En reseplanerare söker den snabbaste bussresan med A*, och kostnaden är restid i minuter. Bussarna kör som fortast 90 km/h och i genomsnitt 50 km/h.</p><p><strong>Heuristik 1:</strong> fågelvägen till målet delad med 90 km/h.</p><p><strong>Heuristik 2:</strong> fågelvägen till målet delad med 50 km/h.</p><p><strong>Heuristik 3:</strong> h(n) = 0.</p><p>a) Fågelvägen från en hållplats till målet är 30 km. Vilket värde ger heuristik 1?</p><p>b) Vilka heuristiker överskattar aldrig restiden kvar?</p><p>c) Med vilken heuristik hittar A* den snabbaste resan med minst arbete?</p><p>d) Vad kan hända med heuristik 2? Motivera dina svar.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tid = sträcka / fart</p><p>30 km / 90 km/h = 1/3 h.</p></li><li><p class=\"facit-rubrik\">Till minuter</p><p>1/3 · 60 = 20 minuter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 min.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Heuristik 1</p><p>Rakt fram i högsta fart är det snabbaste som går. Den överskattar aldrig.</p></li><li><p class=\"facit-rubrik\">Heuristik 2</p><p>Genomsnittsfarten är lägre än högsta farten. En snabb resa kan ta kortare tid än heuristiken säger.</p></li><li><p class=\"facit-rubrik\">Heuristik 3</p><p>0 minuter är aldrig mer än den verkliga restiden.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> ”Heuristik 1” och ”Heuristik 3”.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två krav</p><p>h(n) får inte överskatta, och den ska ligga så nära den verkliga restiden som möjligt.</p></li><li><p class=\"facit-rubrik\">Heuristik 1 uppfyller båda</p><p>Heuristik 2 kan överskatta, och heuristik 3 ger ingen ledning alls.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Heuristik 1.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Heuristik 2 kan överskatta</p><p>En hållplats nära en snabb motorväg kan få ett för stort h(n).</p></li><li><p class=\"facit-rubrik\">Följden</p><p>Hållplatsen tas ut för sent, och A* kan stoppa vid en långsammare resa.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A* kan föreslå en resa som inte är den snabbaste.</p></div></div></div></div>",
+    "ledtrad": "<p>En tillåten heuristik överskattar aldrig. Bland de tillåtna är den som ligger närmast den verkliga kostnaden bäst.</p>",
+    "spelIntro": "<p>En reseplanerare söker den snabbaste bussresan med A*, och kostnaden är restid i minuter. Bussarna kör som fortast 90 km/h och i genomsnitt 50 km/h.</p><p><strong>Heuristik 1:</strong> fågelvägen till målet delad med 90 km/h.</p><p><strong>Heuristik 2:</strong> fågelvägen till målet delad med 50 km/h.</p><p><strong>Heuristik 3:</strong> h(n) = 0.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Fågelvägen från en hållplats till målet är 30 km. Vilket värde ger heuristik 1?</p>",
+        "ledtrad": "<p>Hur lång tid tar 30 km i 90 km/h? Räkna om timmar till minuter.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "numeriskt",
+        "rättSvar": 20,
+        "tolerans": 0,
+        "svarFormat": "numeriskt",
+        "svarEnhet": "min",
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tid = sträcka / fart</p><p>30 km / 90 km/h = 1/3 h.</p></li><li><p class=\"facit-rubrik\">Till minuter</p><p>1/3 · 60 = 20 minuter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 min.</p></div>"
+      },
+      {
+        "fraga": "<p>Vilka heuristiker överskattar aldrig restiden kvar? Välj alla som stämmer.</p>",
+        "ledtrad": "<p>Kan en verklig resa någonsin gå snabbare än heuristiken säger?</p>",
+        "alternativ": [
+          {
+            "txt": "Heuristik 1",
+            "ratt": true,
+            "kommentar": "Ingen buss kommer fram snabbare än rakt fram i 90 km/h, så restiden kvar är minst så lång."
+          },
+          {
+            "txt": "Heuristik 2",
+            "ratt": false,
+            "kommentar": "En buss som kör fortare än 50 km/h en del av vägen kan komma fram snabbare än heuristik 2 säger. Då överskattar den."
+          },
+          {
+            "txt": "Heuristik 3",
+            "ratt": true,
+            "kommentar": "Restiden kvar är aldrig mindre än 0."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 3,
+        "arbetsinsats": 1,
+        "niva": "C",
+        "poang": "0/1/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": [
+          "Heuristik 1",
+          "Heuristik 3"
+        ],
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Heuristik 1</p><p>Rakt fram i högsta fart är det snabbaste som går. Den överskattar aldrig.</p></li><li><p class=\"facit-rubrik\">Heuristik 2</p><p>Genomsnittsfarten är lägre än högsta farten. En snabb resa kan ta kortare tid än heuristiken säger.</p></li><li><p class=\"facit-rubrik\">Heuristik 3</p><p>0 minuter är aldrig mer än den verkliga restiden.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> ”Heuristik 1” och ”Heuristik 3”.</p><ul><li><strong>Heuristik 1:</strong> Ingen buss kommer fram snabbare än rakt fram i 90 km/h, så restiden kvar är minst så lång.</li><li><strong>Heuristik 2:</strong> En buss som kör fortare än 50 km/h en del av vägen kan komma fram snabbare än heuristik 2 säger. Då överskattar den.</li><li><strong>Heuristik 3:</strong> Restiden kvar är aldrig mindre än 0.</li></ul></div>"
+      },
+      {
+        "fraga": "<p>Vilken heuristik gör att A* hittar den snabbaste resan och samtidigt undersöker färst hållplatser?</p>",
+        "ledtrad": "<p>En bra heuristik överskattar aldrig men ligger så nära den verkliga restiden som möjligt.</p>",
+        "alternativ": [
+          {
+            "txt": "Heuristik 1",
+            "ratt": true,
+            "kommentar": "Den överskattar aldrig och ligger närmare den verkliga restiden än 0. Då slipper A* undersöka hållplatser åt fel håll."
+          },
+          {
+            "txt": "Heuristik 2",
+            "ratt": false,
+            "kommentar": "Den ger större värden men kan överskatta. Då kan A* missa den snabbaste resan."
+          },
+          {
+            "txt": "Heuristik 3",
+            "ratt": false,
+            "kommentar": "Med h(n) = 0 hittar A* den snabbaste resan, men den undersöker många fler hållplatser."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 4,
+        "arbetsinsats": 1,
+        "niva": "A",
+        "poang": "0/0/1",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Heuristik 1",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "c",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två krav</p><p>h(n) får inte överskatta, och den ska ligga så nära den verkliga restiden som möjligt.</p></li><li><p class=\"facit-rubrik\">Heuristik 1 uppfyller båda</p><p>Heuristik 2 kan överskatta, och heuristik 3 ger ingen ledning alls.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Heuristik 1.</p><ul><li><strong>Heuristik 1:</strong> Den överskattar aldrig och ligger närmare den verkliga restiden än 0. Då slipper A* undersöka hållplatser åt fel håll.</li><li><strong>Heuristik 2:</strong> Den ger större värden men kan överskatta. Då kan A* missa den snabbaste resan.</li><li><strong>Heuristik 3:</strong> Med h(n) = 0 hittar A* den snabbaste resan, men den undersöker många fler hållplatser.</li></ul></div>"
+      },
+      {
+        "fraga": "<p>Vad kan hända om reseplaneraren använder heuristik 2?</p>",
+        "ledtrad": "<p>Vad händer med f(n) för en hållplats där h(n) är större än den verkliga restiden kvar?</p>",
+        "alternativ": [
+          {
+            "txt": "A* kan föreslå en resa som inte är den snabbaste",
+            "ratt": true,
+            "kommentar": "När h(n) överskattar kan en hållplats på den snabbaste resan se sämre ut än den är, och A* stoppar innan den har undersökts."
+          },
+          {
+            "txt": "A* hittar ingen resa alls",
+            "ratt": false,
+            "kommentar": "A* hittar fortfarande en resa till målet, men den behöver inte vara den snabbaste."
+          },
+          {
+            "txt": "Ingenting, eftersom heuristiken bara påverkar ordningen",
+            "ratt": false,
+            "kommentar": "Ordningen avgör när A* stoppar. Ett för stort h(n) kan göra att den snabbaste resan aldrig undersöks."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 4,
+        "arbetsinsats": 1,
+        "niva": "A",
+        "poang": "0/0/1",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "A* kan föreslå en resa som inte är den snabbaste",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "d",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Heuristik 2 kan överskatta</p><p>En hållplats nära en snabb motorväg kan få ett för stort h(n).</p></li><li><p class=\"facit-rubrik\">Följden</p><p>Hållplatsen tas ut för sent, och A* kan stoppa vid en långsammare resa.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A* kan föreslå en resa som inte är den snabbaste.</p><ul><li><strong>A* kan föreslå en resa som inte är den snabbaste:</strong> När h(n) överskattar kan en hållplats på den snabbaste resan se sämre ut än den är, och A* stoppar innan den har undersökts.</li><li><strong>A* hittar ingen resa alls:</strong> A* hittar fortfarande en resa till målet, men den behöver inte vara den snabbaste.</li><li><strong>Ingenting, eftersom heuristiken bara påverkar ordningen:</strong> Ordningen avgör när A* stoppar. Ett för stort h(n) kan göra att den snabbaste resan aldrig undersöks.</li></ul></div>"
+      }
+    ],
+    "svarFormat": [
+      "numeriskt",
+      null,
+      null,
+      null
+    ],
+    "svarEnhet": [
+      "min",
+      null,
+      null,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ]
+  },
+  {
+    "id": "2.203",
+    "kap": 2,
+    "omr": "viktade_vagar",
+    "niva": "A",
+    "poang": "3/1/1",
+    "familj": "Billigaste väg i grafer",
+    "formaga": [
+      "procedur",
+      "resonemang"
+    ],
+    "traningsniva": 4,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      [
+        "S, A, M",
+        31
+      ],
+      [
+        "S, A, D, M",
+        33
+      ],
+      [
+        "S, B, E, M",
+        32
+      ],
+      [
+        "S, C, F, M",
+        29
+      ],
+      "Bara A* hittar säkert den kortaste vägen, eftersom den räknar med både vägen hittills och fågelvägen kvar"
+    ],
+    "tolerans": [
+      [
+        null,
+        0
+      ],
+      [
+        null,
+        0
+      ],
+      [
+        null,
+        0
+      ],
+      [
+        null,
+        0
+      ],
+      null
+    ],
+    "t": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 477 361\" role=\"img\" aria-label=\"Vägkarta med S, A, B, C, D, E, F och målet M. Kanter: S–A 10, S–B 10, S–C 8, A–D 11, A–M 21, B–E 10, C–F 11, D–M 12, E–M 12, F–M 10, E–F 9. h: S 20, A 15, B 14, C 15, D 9, E 7, F 9, M 0.\" style=\"width:100%;max-width:477px;height:auto\"><title>Vägkarta med S, A, B, C, D, E, F och målet M. Kanter: S–A 10, S–B 10, S–C 8, A–D 11, A–M 21, B–E 10, C–F 11, D–M 12, E–M 12, F–M 10, E–F 9. h: S 20, A 15, B 14, C 15, D 9, E 7, F 9, M 0.</title><line x1=\"30\" y1=\"161\" x2=\"150\" y2=\"51\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"30\" y1=\"161\" x2=\"155\" y2=\"181\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"30\" y1=\"161\" x2=\"145\" y2=\"271\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"150\" y1=\"51\" x2=\"295\" y2=\"61\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"150\" y1=\"51\" x2=\"445\" y2=\"171\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"155\" y1=\"181\" x2=\"300\" y2=\"181\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"145\" y1=\"271\" x2=\"290\" y2=\"281\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"295\" y1=\"61\" x2=\"445\" y2=\"171\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"300\" y1=\"181\" x2=\"445\" y2=\"171\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"290\" y1=\"281\" x2=\"445\" y2=\"171\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"300\" y1=\"181\" x2=\"290\" y2=\"281\" stroke=\"#64748b\" stroke-width=\"2.5\"/><rect x=\"72\" y=\"93\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"90\" y=\"111\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">10</text><rect x=\"74.5\" y=\"158\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"92.5\" y=\"176\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">10</text><rect x=\"74\" y=\"203\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"87.5\" y=\"221\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">8</text><rect x=\"204.5\" y=\"43\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"222.5\" y=\"61\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">11</text><rect x=\"279.5\" y=\"98\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"297.5\" y=\"116\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">21</text><rect x=\"209.5\" y=\"168\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"227.5\" y=\"186\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">10</text><rect x=\"199.5\" y=\"263\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"217.5\" y=\"281\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">11</text><rect x=\"352\" y=\"103\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"370\" y=\"121\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">12</text><rect x=\"354.5\" y=\"163\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"372.5\" y=\"181\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">12</text><rect x=\"349.5\" y=\"213\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"367.5\" y=\"231\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">10</text><rect x=\"281.5\" y=\"218\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"295\" y=\"236\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">9</text><circle cx=\"30\" cy=\"161\" r=\"20\" fill=\"#22a05a\" stroke=\"#14532d\" stroke-width=\"2\"/><text x=\"30\" y=\"167\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">S</text><text x=\"30\" y=\"132\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 20</text><circle cx=\"150\" cy=\"51\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"150\" y=\"57\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">A</text><text x=\"150\" y=\"22\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 15</text><circle cx=\"155\" cy=\"181\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"155\" y=\"187\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">B</text><text x=\"155\" y=\"219\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 14</text><circle cx=\"145\" cy=\"271\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"145\" y=\"277\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">C</text><text x=\"145\" y=\"309\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 15</text><circle cx=\"295\" cy=\"61\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"295\" y=\"67\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">D</text><text x=\"295\" y=\"32\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 9</text><circle cx=\"300\" cy=\"181\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"300\" y=\"187\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">E</text><text x=\"324\" y=\"157\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 7</text><circle cx=\"290\" cy=\"281\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"290\" y=\"287\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">F</text><text x=\"290\" y=\"319\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 9</text><circle cx=\"445\" cy=\"171\" r=\"20\" fill=\"#d94343\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><text x=\"445\" y=\"177\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">M</text><text x=\"445\" y=\"142\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 0</text><rect x=\"20\" y=\"337\" width=\"14\" height=\"14\" fill=\"#22a05a\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"41\" y=\"349\" font-size=\"14\" fill=\"#111827\">Start</text><rect x=\"110\" y=\"337\" width=\"14\" height=\"14\" fill=\"#d94343\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"131\" y=\"349\" font-size=\"14\" fill=\"#111827\">Mål</text></svg><p>Kartan visar vägar mellan platser. Talen vid vägarna är längder i km, och vid varje plats står fågelvägen till målet M i km. Fyra program söker en väg från S till M: BFS, DFS, girig bäst först och A*. BFS och DFS tar grannarna i bokstavsordning och bryr sig inte om längderna.</p><p>a) Vilken väg hittar BFS, och hur lång är den?</p><p>b) Vilken väg hittar DFS, och hur lång är den?</p><p>c) Vilken väg hittar girig bäst först, och hur lång är den?</p><p>d) Vilken väg hittar A*, och hur lång är den?</p><p>e) Vad visar jämförelsen om när metoderna hittar den kortaste vägen? Motivera.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Färst vägsträckor</p><p>När A tas ut läggs M in i kön med A som föregångare. När M senare tas ut är vägen S → A → M, med bara två vägsträckor.</p></li><li><p class=\"facit-rubrik\">Längden</p><p>S → A → M är 10 + 21 = 31 km.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> S → A → M, 31 km.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Djupet först</p><p>S → A, A:s första granne D och sedan D:s granne M.</p></li><li><p class=\"facit-rubrik\">Längden</p><p>10 + 11 + 12 = 33 km.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> S → A → D → M, 33 km.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från S</p><p>h(B) = 14 är lägst. A och C har h(n) = 15.</p></li><li><p class=\"facit-rubrik\">Från B</p><p>E har h(E) = 7, lägst i kön.</p></li><li><p class=\"facit-rubrik\">Från E</p><p>M har h(M) = 0. Vägen är S → B → E → M, 10 + 10 + 12 = 32 km.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> S → B → E → M, 32 km.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från S</p><p>f(A) = 10 + 15 = 25, f(B) = 10 + 14 = 24 och f(C) = 8 + 15 = 23. C tas ut, och F får f(F) = 19 + 9 = 28.</p></li><li><p class=\"facit-rubrik\">B och A</p><p>B tas ut och E får f(E) = 20 + 7 = 27. A tas ut och M får f(M) = 31 + 0 = 31.</p></li><li><p class=\"facit-rubrik\">E och F</p><p>E ger ingen kortare väg. F tas ut med f(F) = 28, och via F blir g(M) = 29.</p></li><li><p class=\"facit-rubrik\">M tas ut</p><p>f(M) = 29 är lägst. Vägen är S → C → F → M, 8 + 11 + 10 = 29 km.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> S → C → F → M, 29 km.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">e)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Resultaten</p><p>BFS 31 km, DFS 33 km, girig bäst först 32 km och A* 29 km.</p></li><li><p class=\"facit-rubrik\">Vad metoderna tar hänsyn till</p><p>BFS räknar vägsträckor, DFS följer en fast ordning och girig bäst först ser bara h(n). A* räknar f(n) = g(n) + h(n), och med en heuristik som aldrig överskattar hittar den säkert den kortaste vägen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bara A* hittar säkert den kortaste vägen, eftersom den räknar med både vägen hittills och fågelvägen kvar.</p></div></div></div></div>",
+    "ledtrad": "<p>BFS räknar vägsträckor, DFS följer en fast ordning, girig bäst först ser bara h(n) och A* räknar g(n) + h(n).</p>",
+    "spelIntro": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 477 361\" role=\"img\" aria-label=\"Vägkarta med S, A, B, C, D, E, F och målet M. Kanter: S–A 10, S–B 10, S–C 8, A–D 11, A–M 21, B–E 10, C–F 11, D–M 12, E–M 12, F–M 10, E–F 9. h: S 20, A 15, B 14, C 15, D 9, E 7, F 9, M 0.\" style=\"width:100%;max-width:477px;height:auto\"><title>Vägkarta med S, A, B, C, D, E, F och målet M. Kanter: S–A 10, S–B 10, S–C 8, A–D 11, A–M 21, B–E 10, C–F 11, D–M 12, E–M 12, F–M 10, E–F 9. h: S 20, A 15, B 14, C 15, D 9, E 7, F 9, M 0.</title><line x1=\"30\" y1=\"161\" x2=\"150\" y2=\"51\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"30\" y1=\"161\" x2=\"155\" y2=\"181\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"30\" y1=\"161\" x2=\"145\" y2=\"271\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"150\" y1=\"51\" x2=\"295\" y2=\"61\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"150\" y1=\"51\" x2=\"445\" y2=\"171\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"155\" y1=\"181\" x2=\"300\" y2=\"181\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"145\" y1=\"271\" x2=\"290\" y2=\"281\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"295\" y1=\"61\" x2=\"445\" y2=\"171\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"300\" y1=\"181\" x2=\"445\" y2=\"171\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"290\" y1=\"281\" x2=\"445\" y2=\"171\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"300\" y1=\"181\" x2=\"290\" y2=\"281\" stroke=\"#64748b\" stroke-width=\"2.5\"/><rect x=\"72\" y=\"93\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"90\" y=\"111\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">10</text><rect x=\"74.5\" y=\"158\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"92.5\" y=\"176\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">10</text><rect x=\"74\" y=\"203\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"87.5\" y=\"221\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">8</text><rect x=\"204.5\" y=\"43\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"222.5\" y=\"61\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">11</text><rect x=\"279.5\" y=\"98\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"297.5\" y=\"116\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">21</text><rect x=\"209.5\" y=\"168\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"227.5\" y=\"186\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">10</text><rect x=\"199.5\" y=\"263\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"217.5\" y=\"281\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">11</text><rect x=\"352\" y=\"103\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"370\" y=\"121\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">12</text><rect x=\"354.5\" y=\"163\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"372.5\" y=\"181\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">12</text><rect x=\"349.5\" y=\"213\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"367.5\" y=\"231\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">10</text><rect x=\"281.5\" y=\"218\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"295\" y=\"236\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">9</text><circle cx=\"30\" cy=\"161\" r=\"20\" fill=\"#22a05a\" stroke=\"#14532d\" stroke-width=\"2\"/><text x=\"30\" y=\"167\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">S</text><text x=\"30\" y=\"132\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 20</text><circle cx=\"150\" cy=\"51\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"150\" y=\"57\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">A</text><text x=\"150\" y=\"22\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 15</text><circle cx=\"155\" cy=\"181\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"155\" y=\"187\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">B</text><text x=\"155\" y=\"219\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 14</text><circle cx=\"145\" cy=\"271\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"145\" y=\"277\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">C</text><text x=\"145\" y=\"309\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 15</text><circle cx=\"295\" cy=\"61\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"295\" y=\"67\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">D</text><text x=\"295\" y=\"32\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 9</text><circle cx=\"300\" cy=\"181\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"300\" y=\"187\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">E</text><text x=\"324\" y=\"157\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 7</text><circle cx=\"290\" cy=\"281\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"290\" y=\"287\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">F</text><text x=\"290\" y=\"319\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 9</text><circle cx=\"445\" cy=\"171\" r=\"20\" fill=\"#d94343\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><text x=\"445\" y=\"177\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">M</text><text x=\"445\" y=\"142\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">h = 0</text><rect x=\"20\" y=\"337\" width=\"14\" height=\"14\" fill=\"#22a05a\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"41\" y=\"349\" font-size=\"14\" fill=\"#111827\">Start</text><rect x=\"110\" y=\"337\" width=\"14\" height=\"14\" fill=\"#d94343\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"131\" y=\"349\" font-size=\"14\" fill=\"#111827\">Mål</text></svg><p>Kartan visar vägar mellan platser. Talen vid vägarna är längder i km, och vid varje plats står fågelvägen till målet M i km. Fyra program söker en väg från S till M: BFS, DFS, girig bäst först och A*. BFS och DFS tar grannarna i bokstavsordning och bryr sig inte om längderna.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Vilken väg hittar BFS, och hur lång är den?</p>",
+        "ledtrad": "<p>BFS letar efter vägen med färst vägsträckor. Finns det en väg till M med bara två?</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "flera_delar",
+        "rättSvar": [
+          "S, A, M",
+          31
+        ],
+        "tolerans": [
+          null,
+          0
+        ],
+        "svarFormat": [
+          "namnordning",
+          "numeriskt"
+        ],
+        "svarEnhet": [
+          null,
+          "km"
+        ],
+        "svarEtiketter": [
+          "Vägen",
+          "Längd (km)"
+        ],
+        "svarsstruktur": "ordnad",
+        "kgInstruktion": "Skriv vägen med bokstäverna i ordning, åtskilda med kommatecken, från start till mål.",
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Färst vägsträckor</p><p>När A tas ut läggs M in i kön med A som föregångare. När M senare tas ut är vägen S → A → M, med bara två vägsträckor.</p></li><li><p class=\"facit-rubrik\">Längden</p><p>S → A → M är 10 + 21 = 31 km.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> S → A → M, 31 km.</p></div>"
+      },
+      {
+        "fraga": "<p>Vilken väg hittar DFS, och hur lång är den?</p>",
+        "ledtrad": "<p>Följ den första grannen i bokstavsordning från varje plats tills M nås.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "flera_delar",
+        "rättSvar": [
+          "S, A, D, M",
+          33
+        ],
+        "tolerans": [
+          null,
+          0
+        ],
+        "svarFormat": [
+          "namnordning",
+          "numeriskt"
+        ],
+        "svarEnhet": [
+          null,
+          "km"
+        ],
+        "svarEtiketter": [
+          "Vägen",
+          "Längd (km)"
+        ],
+        "svarsstruktur": "ordnad",
+        "kgInstruktion": "Skriv vägen med bokstäverna i ordning, åtskilda med kommatecken, från start till mål.",
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Djupet först</p><p>S → A, A:s första granne D och sedan D:s granne M.</p></li><li><p class=\"facit-rubrik\">Längden</p><p>10 + 11 + 12 = 33 km.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> S → A → D → M, 33 km.</p></div>"
+      },
+      {
+        "fraga": "<p>Vilken väg hittar girig bäst först, och hur lång är den?</p>",
+        "ledtrad": "<p>Ta alltid ut platsen med lägst fågelväg kvar.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "flera_delar",
+        "rättSvar": [
+          "S, B, E, M",
+          32
+        ],
+        "tolerans": [
+          null,
+          0
+        ],
+        "svarFormat": [
+          "namnordning",
+          "numeriskt"
+        ],
+        "svarEnhet": [
+          null,
+          "km"
+        ],
+        "svarEtiketter": [
+          "Vägen",
+          "Längd (km)"
+        ],
+        "svarsstruktur": "ordnad",
+        "kgInstruktion": "Skriv vägen med bokstäverna i ordning, åtskilda med kommatecken, från start till mål.",
+        "etikett": "c",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från S</p><p>h(B) = 14 är lägst. A och C har h(n) = 15.</p></li><li><p class=\"facit-rubrik\">Från B</p><p>E har h(E) = 7, lägst i kön.</p></li><li><p class=\"facit-rubrik\">Från E</p><p>M har h(M) = 0. Vägen är S → B → E → M, 10 + 10 + 12 = 32 km.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> S → B → E → M, 32 km.</p></div>"
+      },
+      {
+        "fraga": "<p>Vilken väg hittar A*, och hur lång är den?</p>",
+        "ledtrad": "<p>Räkna f(n) = g(n) + h(n) och ta alltid ut platsen med lägst f(n).</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 3,
+        "arbetsinsats": 1,
+        "niva": "C",
+        "poang": "0/1/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "flera_delar",
+        "rättSvar": [
+          "S, C, F, M",
+          29
+        ],
+        "tolerans": [
+          null,
+          0
+        ],
+        "svarFormat": [
+          "namnordning",
+          "numeriskt"
+        ],
+        "svarEnhet": [
+          null,
+          "km"
+        ],
+        "svarEtiketter": [
+          "Vägen",
+          "Längd (km)"
+        ],
+        "svarsstruktur": "ordnad",
+        "kgInstruktion": "Skriv vägen med bokstäverna i ordning, åtskilda med kommatecken, från start till mål.",
+        "etikett": "d",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från S</p><p>f(A) = 10 + 15 = 25, f(B) = 10 + 14 = 24 och f(C) = 8 + 15 = 23. C tas ut, och F får f(F) = 19 + 9 = 28.</p></li><li><p class=\"facit-rubrik\">B och A</p><p>B tas ut och E får f(E) = 20 + 7 = 27. A tas ut och M får f(M) = 31 + 0 = 31.</p></li><li><p class=\"facit-rubrik\">E och F</p><p>E ger ingen kortare väg. F tas ut med f(F) = 28, och via F blir g(M) = 29.</p></li><li><p class=\"facit-rubrik\">M tas ut</p><p>f(M) = 29 är lägst. Vägen är S → C → F → M, 8 + 11 + 10 = 29 km.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> S → C → F → M, 29 km.</p></div>"
+      },
+      {
+        "fraga": "<p>Vad visar jämförelsen?</p>",
+        "ledtrad": "<p>Vad tar varje metod hänsyn till när den väljer nästa plats?</p>",
+        "alternativ": [
+          {
+            "txt": "Bara A* hittar säkert den kortaste vägen, eftersom den räknar med både vägen hittills och fågelvägen kvar",
+            "ratt": true,
+            "kommentar": "A* hittar 29 km. De andra hittar 31, 33 och 32 km."
+          },
+          {
+            "txt": "BFS hittar alltid den kortaste vägen",
+            "ratt": false,
+            "kommentar": "BFS hittar vägen med färst vägsträckor, S → A → M, men den är 31 km."
+          },
+          {
+            "txt": "Girig bäst först hittar den kortaste vägen om fågelvägen är rätt uppmätt",
+            "ratt": false,
+            "kommentar": "Girig bäst först tittar bara på h(n). Den valde B, och vägen blev 32 km."
+          },
+          {
+            "txt": "DFS hittar den kortaste vägen om grannarna tas i bokstavsordning",
+            "ratt": false,
+            "kommentar": "Bokstavsordningen gav vägen S → A → D → M på 33 km."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 4,
+        "arbetsinsats": 1,
+        "niva": "A",
+        "poang": "0/0/1",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Bara A* hittar säkert den kortaste vägen, eftersom den räknar med både vägen hittills och fågelvägen kvar",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "e",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Resultaten</p><p>BFS 31 km, DFS 33 km, girig bäst först 32 km och A* 29 km.</p></li><li><p class=\"facit-rubrik\">Vad metoderna tar hänsyn till</p><p>BFS räknar vägsträckor, DFS följer en fast ordning och girig bäst först ser bara h(n). A* räknar f(n) = g(n) + h(n), och med en heuristik som aldrig överskattar hittar den säkert den kortaste vägen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bara A* hittar säkert den kortaste vägen, eftersom den räknar med både vägen hittills och fågelvägen kvar.</p><ul><li><strong>Bara A* hittar säkert den kortaste vägen, eftersom den räknar med både vägen hittills och fågelvägen kvar:</strong> A* hittar 29 km. De andra hittar 31, 33 och 32 km.</li><li><strong>BFS hittar alltid den kortaste vägen:</strong> BFS hittar vägen med färst vägsträckor, S → A → M, men den är 31 km.</li><li><strong>Girig bäst först hittar den kortaste vägen om fågelvägen är rätt uppmätt:</strong> Girig bäst först tittar bara på h(n). Den valde B, och vägen blev 32 km.</li><li><strong>DFS hittar den kortaste vägen om grannarna tas i bokstavsordning:</strong> Bokstavsordningen gav vägen S → A → D → M på 33 km.</li></ul></div>"
+      }
+    ],
+    "svarFormat": [
+      [
+        "namnordning",
+        "numeriskt"
+      ],
+      [
+        "namnordning",
+        "numeriskt"
+      ],
+      [
+        "namnordning",
+        "numeriskt"
+      ],
+      [
+        "namnordning",
+        "numeriskt"
+      ],
+      null
+    ],
+    "svarEnhet": [
+      [
+        null,
+        "km"
+      ],
+      [
+        null,
+        "km"
+      ],
+      [
+        null,
+        "km"
+      ],
+      [
+        null,
+        "km"
+      ],
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e"
+    ]
+  },
+  {
+    "id": "2.204",
+    "kap": 2,
+    "omr": "viktade_vagar",
+    "niva": "A",
+    "poang": "2/1/1",
+    "familj": "Billigaste väg i grafer",
+    "formaga": [
+      "procedur",
+      "resonemang"
+    ],
+    "traningsniva": 4,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      8,
+      15,
+      8,
+      "När alla vägar är lika långa"
+    ],
+    "tolerans": [
+      0,
+      0,
+      0,
+      null
+    ],
+    "t": "<p><strong>Karta 1</strong></p><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 472 256\" role=\"img\" aria-label=\"Karta 1 med S, A, B, C och målet M. Kanter: S–A 4, A–M 4, S–B 4, B–C 4, C–M 4.\" style=\"width:100%;max-width:472px;height:auto\"><title>Karta 1 med S, A, B, C och målet M. Kanter: S–A 4, A–M 4, S–B 4, B–C 4, C–M 4.</title><line x1=\"40\" y1=\"108\" x2=\"240\" y2=\"28\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"240\" y1=\"28\" x2=\"440\" y2=\"108\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"40\" y1=\"108\" x2=\"150\" y2=\"198\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"150\" y1=\"198\" x2=\"330\" y2=\"198\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"330\" y1=\"198\" x2=\"440\" y2=\"108\" stroke=\"#64748b\" stroke-width=\"2.5\"/><rect x=\"126.5\" y=\"55\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"140\" y=\"73\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">4</text><rect x=\"326.5\" y=\"55\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"340\" y=\"73\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">4</text><rect x=\"81.5\" y=\"140\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"95\" y=\"158\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">4</text><rect x=\"226.5\" y=\"185\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"240\" y=\"203\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">4</text><rect x=\"371.5\" y=\"140\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"385\" y=\"158\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">4</text><circle cx=\"40\" cy=\"108\" r=\"20\" fill=\"#22a05a\" stroke=\"#14532d\" stroke-width=\"2\"/><text x=\"40\" y=\"114\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">S</text><circle cx=\"240\" cy=\"28\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"240\" y=\"34\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">A</text><circle cx=\"150\" cy=\"198\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"150\" y=\"204\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">B</text><circle cx=\"330\" cy=\"198\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"330\" y=\"204\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">C</text><circle cx=\"440\" cy=\"108\" r=\"20\" fill=\"#d94343\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><text x=\"440\" y=\"114\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">M</text><rect x=\"20\" y=\"232\" width=\"14\" height=\"14\" fill=\"#22a05a\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"41\" y=\"244\" font-size=\"14\" fill=\"#111827\">Start</text><rect x=\"110\" y=\"232\" width=\"14\" height=\"14\" fill=\"#d94343\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"131\" y=\"244\" font-size=\"14\" fill=\"#111827\">Mål</text></svg><p><strong>Karta 2</strong></p><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 472 256\" role=\"img\" aria-label=\"Karta 2 med S, A, B, C och målet M. Kanter: S–A 3, A–M 12, S–B 2, B–C 3, C–M 3.\" style=\"width:100%;max-width:472px;height:auto\"><title>Karta 2 med S, A, B, C och målet M. Kanter: S–A 3, A–M 12, S–B 2, B–C 3, C–M 3.</title><line x1=\"40\" y1=\"108\" x2=\"240\" y2=\"28\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"240\" y1=\"28\" x2=\"440\" y2=\"108\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"40\" y1=\"108\" x2=\"150\" y2=\"198\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"150\" y1=\"198\" x2=\"330\" y2=\"198\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"330\" y1=\"198\" x2=\"440\" y2=\"108\" stroke=\"#64748b\" stroke-width=\"2.5\"/><rect x=\"126.5\" y=\"55\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"140\" y=\"73\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">3</text><rect x=\"322\" y=\"55\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"340\" y=\"73\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">12</text><rect x=\"81.5\" y=\"140\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"95\" y=\"158\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">2</text><rect x=\"226.5\" y=\"185\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"240\" y=\"203\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">3</text><rect x=\"371.5\" y=\"140\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"385\" y=\"158\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">3</text><circle cx=\"40\" cy=\"108\" r=\"20\" fill=\"#22a05a\" stroke=\"#14532d\" stroke-width=\"2\"/><text x=\"40\" y=\"114\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">S</text><circle cx=\"240\" cy=\"28\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"240\" y=\"34\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">A</text><circle cx=\"150\" cy=\"198\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"150\" y=\"204\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">B</text><circle cx=\"330\" cy=\"198\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"330\" y=\"204\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">C</text><circle cx=\"440\" cy=\"108\" r=\"20\" fill=\"#d94343\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><text x=\"440\" y=\"114\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">M</text><rect x=\"20\" y=\"232\" width=\"14\" height=\"14\" fill=\"#22a05a\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"41\" y=\"244\" font-size=\"14\" fill=\"#111827\">Start</text><rect x=\"110\" y=\"232\" width=\"14\" height=\"14\" fill=\"#d94343\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"131\" y=\"244\" font-size=\"14\" fill=\"#111827\">Mål</text></svg><p>Kartorna har samma vägar. Talen vid vägarna är längder i km. På karta 1 är alla vägar 4 km, och på karta 2 är de olika långa. BFS (grannar i bokstavsordning) söker en väg från S till M på båda kartorna.</p><p>a) Hur lång är vägen som BFS hittar på karta 1?</p><p>b) Hur lång är vägen som BFS hittar på karta 2?</p><p>c) Hur lång är den kortaste vägen från S till M på karta 2?</p><p>d) När hittar BFS säkert den kortaste vägen? Motivera med hjälp av kartorna.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Färst vägsträckor</p><p>S → A → M har 2 vägsträckor och S → B → C → M har 3. BFS hittar S → A → M.</p></li><li><p class=\"facit-rubrik\">Längden</p><p>2 · 4 = 8 km.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 km.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma väg</p><p>BFS bryr sig inte om längderna, så den hittar S → A → M även här.</p></li><li><p class=\"facit-rubrik\">Längden</p><p>3 + 12 = 15 km.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 km.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Via B och C</p><p>S → B → C → M är 2 + 3 + 3 = 8 km.</p></li><li><p class=\"facit-rubrik\">Jämför</p><p>Vägen via A är 15 km. Vägen via B och C har fler vägsträckor men är kortare.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 km.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Karta 1</p><p>Alla vägar är 4 km. Färst vägsträckor betyder då kortast väg.</p></li><li><p class=\"facit-rubrik\">Karta 2</p><p>Vägarna är olika långa. Vägen med färst vägsträckor är 15 km, men den kortaste är 8 km.</p></li><li><p class=\"facit-rubrik\">Slutsats</p><p>BFS hittar säkert den kortaste vägen bara när alla vägsträckor kostar lika mycket.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> När alla vägar är lika långa.</p></div></div></div></div>",
+    "ledtrad": "<p>BFS räknar hur många vägsträckor en väg har, inte hur långa de är.</p>",
+    "spelIntro": "<p><strong>Karta 1</strong></p><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 472 256\" role=\"img\" aria-label=\"Karta 1 med S, A, B, C och målet M. Kanter: S–A 4, A–M 4, S–B 4, B–C 4, C–M 4.\" style=\"width:100%;max-width:472px;height:auto\"><title>Karta 1 med S, A, B, C och målet M. Kanter: S–A 4, A–M 4, S–B 4, B–C 4, C–M 4.</title><line x1=\"40\" y1=\"108\" x2=\"240\" y2=\"28\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"240\" y1=\"28\" x2=\"440\" y2=\"108\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"40\" y1=\"108\" x2=\"150\" y2=\"198\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"150\" y1=\"198\" x2=\"330\" y2=\"198\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"330\" y1=\"198\" x2=\"440\" y2=\"108\" stroke=\"#64748b\" stroke-width=\"2.5\"/><rect x=\"126.5\" y=\"55\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"140\" y=\"73\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">4</text><rect x=\"326.5\" y=\"55\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"340\" y=\"73\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">4</text><rect x=\"81.5\" y=\"140\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"95\" y=\"158\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">4</text><rect x=\"226.5\" y=\"185\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"240\" y=\"203\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">4</text><rect x=\"371.5\" y=\"140\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"385\" y=\"158\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">4</text><circle cx=\"40\" cy=\"108\" r=\"20\" fill=\"#22a05a\" stroke=\"#14532d\" stroke-width=\"2\"/><text x=\"40\" y=\"114\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">S</text><circle cx=\"240\" cy=\"28\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"240\" y=\"34\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">A</text><circle cx=\"150\" cy=\"198\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"150\" y=\"204\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">B</text><circle cx=\"330\" cy=\"198\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"330\" y=\"204\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">C</text><circle cx=\"440\" cy=\"108\" r=\"20\" fill=\"#d94343\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><text x=\"440\" y=\"114\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">M</text><rect x=\"20\" y=\"232\" width=\"14\" height=\"14\" fill=\"#22a05a\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"41\" y=\"244\" font-size=\"14\" fill=\"#111827\">Start</text><rect x=\"110\" y=\"232\" width=\"14\" height=\"14\" fill=\"#d94343\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"131\" y=\"244\" font-size=\"14\" fill=\"#111827\">Mål</text></svg><p><strong>Karta 2</strong></p><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 472 256\" role=\"img\" aria-label=\"Karta 2 med S, A, B, C och målet M. Kanter: S–A 3, A–M 12, S–B 2, B–C 3, C–M 3.\" style=\"width:100%;max-width:472px;height:auto\"><title>Karta 2 med S, A, B, C och målet M. Kanter: S–A 3, A–M 12, S–B 2, B–C 3, C–M 3.</title><line x1=\"40\" y1=\"108\" x2=\"240\" y2=\"28\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"240\" y1=\"28\" x2=\"440\" y2=\"108\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"40\" y1=\"108\" x2=\"150\" y2=\"198\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"150\" y1=\"198\" x2=\"330\" y2=\"198\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"330\" y1=\"198\" x2=\"440\" y2=\"108\" stroke=\"#64748b\" stroke-width=\"2.5\"/><rect x=\"126.5\" y=\"55\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"140\" y=\"73\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">3</text><rect x=\"322\" y=\"55\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"340\" y=\"73\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">12</text><rect x=\"81.5\" y=\"140\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"95\" y=\"158\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">2</text><rect x=\"226.5\" y=\"185\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"240\" y=\"203\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">3</text><rect x=\"371.5\" y=\"140\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"385\" y=\"158\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">3</text><circle cx=\"40\" cy=\"108\" r=\"20\" fill=\"#22a05a\" stroke=\"#14532d\" stroke-width=\"2\"/><text x=\"40\" y=\"114\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">S</text><circle cx=\"240\" cy=\"28\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"240\" y=\"34\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">A</text><circle cx=\"150\" cy=\"198\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"150\" y=\"204\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">B</text><circle cx=\"330\" cy=\"198\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"330\" y=\"204\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">C</text><circle cx=\"440\" cy=\"108\" r=\"20\" fill=\"#d94343\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><text x=\"440\" y=\"114\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">M</text><rect x=\"20\" y=\"232\" width=\"14\" height=\"14\" fill=\"#22a05a\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"41\" y=\"244\" font-size=\"14\" fill=\"#111827\">Start</text><rect x=\"110\" y=\"232\" width=\"14\" height=\"14\" fill=\"#d94343\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"131\" y=\"244\" font-size=\"14\" fill=\"#111827\">Mål</text></svg><p>Kartorna har samma vägar. Talen vid vägarna är längder i km. På karta 1 är alla vägar 4 km, och på karta 2 är de olika långa. BFS (grannar i bokstavsordning) söker en väg från S till M på båda kartorna.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Hur lång är vägen som BFS hittar på karta 1?</p>",
+        "ledtrad": "<p>BFS hittar vägen med färst vägsträckor. Hur många har vägen via A?</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "numeriskt",
+        "rättSvar": 8,
+        "tolerans": 0,
+        "svarFormat": "numeriskt",
+        "svarEnhet": "km",
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Färst vägsträckor</p><p>S → A → M har 2 vägsträckor och S → B → C → M har 3. BFS hittar S → A → M.</p></li><li><p class=\"facit-rubrik\">Längden</p><p>2 · 4 = 8 km.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 km.</p></div>"
+      },
+      {
+        "fraga": "<p>Hur lång är vägen som BFS hittar på karta 2?</p>",
+        "ledtrad": "<p>Ändrar längderna vilken väg BFS hittar?</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "numeriskt",
+        "rättSvar": 15,
+        "tolerans": 0,
+        "svarFormat": "numeriskt",
+        "svarEnhet": "km",
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma väg</p><p>BFS bryr sig inte om längderna, så den hittar S → A → M även här.</p></li><li><p class=\"facit-rubrik\">Längden</p><p>3 + 12 = 15 km.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 km.</p></div>"
+      },
+      {
+        "fraga": "<p>Hur lång är den kortaste vägen från S till M på karta 2?</p>",
+        "ledtrad": "<p>Räkna längden på båda vägarna från S till M.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 3,
+        "arbetsinsats": 1,
+        "niva": "C",
+        "poang": "0/1/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "numeriskt",
+        "rättSvar": 8,
+        "tolerans": 0,
+        "svarFormat": "numeriskt",
+        "svarEnhet": "km",
+        "etikett": "c",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Via B och C</p><p>S → B → C → M är 2 + 3 + 3 = 8 km.</p></li><li><p class=\"facit-rubrik\">Jämför</p><p>Vägen via A är 15 km. Vägen via B och C har fler vägsträckor men är kortare.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 km.</p></div>"
+      },
+      {
+        "fraga": "<p>När hittar BFS säkert den kortaste vägen?</p>",
+        "ledtrad": "<p>Jämför karta 1 och karta 2. Vad skiljer dem åt?</p>",
+        "alternativ": [
+          {
+            "txt": "När alla vägar är lika långa",
+            "ratt": true,
+            "kommentar": "Då är vägen med färst vägsträckor också den kortaste, som på karta 1."
+          },
+          {
+            "txt": "När grannarna tas i bokstavsordning",
+            "ratt": false,
+            "kommentar": "Bokstavsordningen gav vägen S → A → M på båda kartorna, men på karta 2 är den inte kortast."
+          },
+          {
+            "txt": "Alltid",
+            "ratt": false,
+            "kommentar": "På karta 2 hittar BFS en väg på 15 km, fast det finns en på 8 km."
+          },
+          {
+            "txt": "Aldrig",
+            "ratt": false,
+            "kommentar": "På karta 1 hittar BFS den kortaste vägen."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 4,
+        "arbetsinsats": 1,
+        "niva": "A",
+        "poang": "0/0/1",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "När alla vägar är lika långa",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "d",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Karta 1</p><p>Alla vägar är 4 km. Färst vägsträckor betyder då kortast väg.</p></li><li><p class=\"facit-rubrik\">Karta 2</p><p>Vägarna är olika långa. Vägen med färst vägsträckor är 15 km, men den kortaste är 8 km.</p></li><li><p class=\"facit-rubrik\">Slutsats</p><p>BFS hittar säkert den kortaste vägen bara när alla vägsträckor kostar lika mycket.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> När alla vägar är lika långa.</p><ul><li><strong>När alla vägar är lika långa:</strong> Då är vägen med färst vägsträckor också den kortaste, som på karta 1.</li><li><strong>När grannarna tas i bokstavsordning:</strong> Bokstavsordningen gav vägen S → A → M på båda kartorna, men på karta 2 är den inte kortast.</li><li><strong>Alltid:</strong> På karta 2 hittar BFS en väg på 15 km, fast det finns en på 8 km.</li><li><strong>Aldrig:</strong> På karta 1 hittar BFS den kortaste vägen.</li></ul></div>"
+      }
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt",
+      "numeriskt",
+      null
+    ],
+    "svarEnhet": [
+      "km",
+      "km",
+      "km",
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ]
+  },
+  {
+    "id": "2.205",
+    "kap": 2,
+    "omr": "viktade_vagar",
+    "niva": "A",
+    "poang": "2/1/1",
+    "familj": "Billigaste väg i grafer",
+    "formaga": [
+      "procedur",
+      "resonemang"
+    ],
+    "traningsniva": 4,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      [
+        "S, A, B, C, M",
+        36
+      ],
+      [
+        "S, D, E, M",
+        26
+      ],
+      26,
+      "Vilken väg DFS hittar beror på grannordningen, så DFS ger ingen garanti för den kortaste vägen"
+    ],
+    "tolerans": [
+      [
+        null,
+        0
+      ],
+      [
+        null,
+        0
+      ],
+      0,
+      null
+    ],
+    "t": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 502 296\" role=\"img\" aria-label=\"Vägkarta med S, A, B, C, D, E och målet M. Kanter: S–A 10, A–B 9, B–C 9, C–M 8, S–D 9, D–E 9, E–M 8, A–D 12.\" style=\"width:100%;max-width:502px;height:auto\"><title>Vägkarta med S, A, B, C, D, E och målet M. Kanter: S–A 10, A–B 9, B–C 9, C–M 8, S–D 9, D–E 9, E–M 8, A–D 12.</title><line x1=\"40\" y1=\"138\" x2=\"150\" y2=\"38\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"150\" y1=\"38\" x2=\"280\" y2=\"28\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"280\" y1=\"28\" x2=\"400\" y2=\"68\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"400\" y1=\"68\" x2=\"470\" y2=\"158\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"40\" y1=\"138\" x2=\"170\" y2=\"238\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"170\" y1=\"238\" x2=\"330\" y2=\"228\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"330\" y1=\"228\" x2=\"470\" y2=\"158\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"150\" y1=\"38\" x2=\"170\" y2=\"238\" stroke=\"#64748b\" stroke-width=\"2.5\"/><rect x=\"77\" y=\"75\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"95\" y=\"93\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">10</text><rect x=\"201.5\" y=\"20\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"215\" y=\"38\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">9</text><rect x=\"326.5\" y=\"35\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"340\" y=\"53\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">9</text><rect x=\"421.5\" y=\"100\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"435\" y=\"118\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">8</text><rect x=\"91.5\" y=\"175\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"105\" y=\"193\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">9</text><rect x=\"236.5\" y=\"220\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"250\" y=\"238\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">9</text><rect x=\"386.5\" y=\"180\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"400\" y=\"198\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">8</text><rect x=\"142\" y=\"125\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"160\" y=\"143\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">12</text><circle cx=\"40\" cy=\"138\" r=\"20\" fill=\"#22a05a\" stroke=\"#14532d\" stroke-width=\"2\"/><text x=\"40\" y=\"144\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">S</text><circle cx=\"150\" cy=\"38\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"150\" y=\"44\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">A</text><circle cx=\"280\" cy=\"28\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"280\" y=\"34\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">B</text><circle cx=\"400\" cy=\"68\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"400\" y=\"74\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">C</text><circle cx=\"170\" cy=\"238\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"170\" y=\"244\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">D</text><circle cx=\"330\" cy=\"228\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"330\" y=\"234\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">E</text><circle cx=\"470\" cy=\"158\" r=\"20\" fill=\"#d94343\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><text x=\"470\" y=\"164\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">M</text><rect x=\"20\" y=\"272\" width=\"14\" height=\"14\" fill=\"#22a05a\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"41\" y=\"284\" font-size=\"14\" fill=\"#111827\">Start</text><rect x=\"110\" y=\"272\" width=\"14\" height=\"14\" fill=\"#d94343\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"131\" y=\"284\" font-size=\"14\" fill=\"#111827\">Mål</text></svg><p>Kartan visar vägar mellan platser. Talen vid vägarna är längder i km. DFS söker en väg från S till M två gånger: först med grannarna i bokstavsordning (A, B, C …) och sedan i omvänd bokstavsordning (M, E, D …). DFS går aldrig till en plats den redan har besökt.</p><p>a) Vilken väg hittar DFS med bokstavsordning, och hur lång är den?</p><p>b) Vilken väg hittar DFS med omvänd bokstavsordning, och hur lång är den?</p><p>c) Hur lång är den kortaste vägen från S till M?</p><p>d) Vad visar de två körningarna om DFS? Motivera.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Djupet först</p><p>S → A, eftersom A kommer före D. A:s första granne är B, B:s är C och C:s är M.</p></li><li><p class=\"facit-rubrik\">Längden</p><p>10 + 9 + 9 + 8 = 36 km.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> S → A → B → C → M, 36 km.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Djupet först</p><p>S → D, eftersom D kommer före A i omvänd ordning. D:s grannar i omvänd ordning är S, E och A. S är besökt, så DFS går till E och sedan till M.</p></li><li><p class=\"facit-rubrik\">Längden</p><p>9 + 9 + 8 = 26 km.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> S → D → E → M, 26 km.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför vägarna</p><p>S → D → E → M är 26 km, S → A → B → C → M är 36 km och vägar via kanten A–D blir längre än 26 km.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 26 km.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två ordningar, två vägar</p><p>Bokstavsordning gav 36 km och omvänd ordning 26 km.</p></li><li><p class=\"facit-rubrik\">Slutsats</p><p>DFS följer den första grannen så långt det går. Om den vägen blir kort är tur, så DFS ger ingen garanti för den kortaste vägen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vilken väg DFS hittar beror på grannordningen, så DFS ger ingen garanti för den kortaste vägen.</p></div></div></div></div>",
+    "ledtrad": "<p>DFS följer en fast grannordning och bryr sig inte om längderna. Ordningen avgör vilken väg den hittar.</p>",
+    "spelIntro": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 502 296\" role=\"img\" aria-label=\"Vägkarta med S, A, B, C, D, E och målet M. Kanter: S–A 10, A–B 9, B–C 9, C–M 8, S–D 9, D–E 9, E–M 8, A–D 12.\" style=\"width:100%;max-width:502px;height:auto\"><title>Vägkarta med S, A, B, C, D, E och målet M. Kanter: S–A 10, A–B 9, B–C 9, C–M 8, S–D 9, D–E 9, E–M 8, A–D 12.</title><line x1=\"40\" y1=\"138\" x2=\"150\" y2=\"38\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"150\" y1=\"38\" x2=\"280\" y2=\"28\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"280\" y1=\"28\" x2=\"400\" y2=\"68\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"400\" y1=\"68\" x2=\"470\" y2=\"158\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"40\" y1=\"138\" x2=\"170\" y2=\"238\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"170\" y1=\"238\" x2=\"330\" y2=\"228\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"330\" y1=\"228\" x2=\"470\" y2=\"158\" stroke=\"#64748b\" stroke-width=\"2.5\"/><line x1=\"150\" y1=\"38\" x2=\"170\" y2=\"238\" stroke=\"#64748b\" stroke-width=\"2.5\"/><rect x=\"77\" y=\"75\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"95\" y=\"93\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">10</text><rect x=\"201.5\" y=\"20\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"215\" y=\"38\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">9</text><rect x=\"326.5\" y=\"35\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"340\" y=\"53\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">9</text><rect x=\"421.5\" y=\"100\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"435\" y=\"118\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">8</text><rect x=\"91.5\" y=\"175\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"105\" y=\"193\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">9</text><rect x=\"236.5\" y=\"220\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"250\" y=\"238\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">9</text><rect x=\"386.5\" y=\"180\" width=\"27\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"400\" y=\"198\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">8</text><rect x=\"142\" y=\"125\" width=\"36\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"160\" y=\"143\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#111827\">12</text><circle cx=\"40\" cy=\"138\" r=\"20\" fill=\"#22a05a\" stroke=\"#14532d\" stroke-width=\"2\"/><text x=\"40\" y=\"144\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">S</text><circle cx=\"150\" cy=\"38\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"150\" y=\"44\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">A</text><circle cx=\"280\" cy=\"28\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"280\" y=\"34\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">B</text><circle cx=\"400\" cy=\"68\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"400\" y=\"74\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">C</text><circle cx=\"170\" cy=\"238\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"170\" y=\"244\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">D</text><circle cx=\"330\" cy=\"228\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"330\" y=\"234\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">E</text><circle cx=\"470\" cy=\"158\" r=\"20\" fill=\"#d94343\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><text x=\"470\" y=\"164\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">M</text><rect x=\"20\" y=\"272\" width=\"14\" height=\"14\" fill=\"#22a05a\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"41\" y=\"284\" font-size=\"14\" fill=\"#111827\">Start</text><rect x=\"110\" y=\"272\" width=\"14\" height=\"14\" fill=\"#d94343\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"131\" y=\"284\" font-size=\"14\" fill=\"#111827\">Mål</text></svg><p>Kartan visar vägar mellan platser. Talen vid vägarna är längder i km. DFS söker en väg från S till M två gånger: först med grannarna i bokstavsordning (A, B, C …) och sedan i omvänd bokstavsordning (M, E, D …). DFS går aldrig till en plats den redan har besökt.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Vilken väg hittar DFS med bokstavsordning, och hur lång är den?</p>",
+        "ledtrad": "<p>Välj alltid grannen som kommer först i alfabetet.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "flera_delar",
+        "rättSvar": [
+          "S, A, B, C, M",
+          36
+        ],
+        "tolerans": [
+          null,
+          0
+        ],
+        "svarFormat": [
+          "namnordning",
+          "numeriskt"
+        ],
+        "svarEnhet": [
+          null,
+          "km"
+        ],
+        "svarEtiketter": [
+          "Vägen",
+          "Längd (km)"
+        ],
+        "svarsstruktur": "ordnad",
+        "kgInstruktion": "Skriv vägen med bokstäverna i ordning, åtskilda med kommatecken, från start till mål.",
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Djupet först</p><p>S → A, eftersom A kommer före D. A:s första granne är B, B:s är C och C:s är M.</p></li><li><p class=\"facit-rubrik\">Längden</p><p>10 + 9 + 9 + 8 = 36 km.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> S → A → B → C → M, 36 km.</p></div>"
+      },
+      {
+        "fraga": "<p>Vilken väg hittar DFS med omvänd bokstavsordning, och hur lång är den?</p>",
+        "ledtrad": "<p>Välj alltid grannen som kommer sist i alfabetet, och hoppa över platser som redan är besökta.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "flera_delar",
+        "rättSvar": [
+          "S, D, E, M",
+          26
+        ],
+        "tolerans": [
+          null,
+          0
+        ],
+        "svarFormat": [
+          "namnordning",
+          "numeriskt"
+        ],
+        "svarEnhet": [
+          null,
+          "km"
+        ],
+        "svarEtiketter": [
+          "Vägen",
+          "Längd (km)"
+        ],
+        "svarsstruktur": "ordnad",
+        "kgInstruktion": "Skriv vägen med bokstäverna i ordning, åtskilda med kommatecken, från start till mål.",
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Djupet först</p><p>S → D, eftersom D kommer före A i omvänd ordning. D:s grannar i omvänd ordning är S, E och A. S är besökt, så DFS går till E och sedan till M.</p></li><li><p class=\"facit-rubrik\">Längden</p><p>9 + 9 + 8 = 26 km.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> S → D → E → M, 26 km.</p></div>"
+      },
+      {
+        "fraga": "<p>Hur lång är den kortaste vägen från S till M?</p>",
+        "ledtrad": "<p>Räkna längden på vägen över kartans övre del och på vägen över den nedre.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 3,
+        "arbetsinsats": 1,
+        "niva": "C",
+        "poang": "0/1/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "numeriskt",
+        "rättSvar": 26,
+        "tolerans": 0,
+        "svarFormat": "numeriskt",
+        "svarEnhet": "km",
+        "etikett": "c",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför vägarna</p><p>S → D → E → M är 26 km, S → A → B → C → M är 36 km och vägar via kanten A–D blir längre än 26 km.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 26 km.</p></div>"
+      },
+      {
+        "fraga": "<p>Vad visar de två körningarna om DFS?</p>",
+        "ledtrad": "<p>Bryr sig DFS om längderna när den väljer granne? Vad avgör då vilken väg den hittar?</p>",
+        "alternativ": [
+          {
+            "txt": "Vilken väg DFS hittar beror på grannordningen, så DFS ger ingen garanti för den kortaste vägen",
+            "ratt": true,
+            "kommentar": "Samma karta gav 36 km med den ena ordningen och 26 km med den andra."
+          },
+          {
+            "txt": "DFS med omvänd bokstavsordning hittar alltid den kortaste vägen",
+            "ratt": false,
+            "kommentar": "Här hade den omvända ordningen tur. På en annan karta kan det bli tvärtom."
+          },
+          {
+            "txt": "DFS räknar med vägarnas längd",
+            "ratt": false,
+            "kommentar": "DFS tar grannarna i en bestämd ordning och bryr sig inte om längderna."
+          },
+          {
+            "txt": "Båda körningarna hittar den kortaste vägen",
+            "ratt": false,
+            "kommentar": "Med bokstavsordning blir vägen 36 km, längre än 26 km."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 4,
+        "arbetsinsats": 1,
+        "niva": "A",
+        "poang": "0/0/1",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Vilken väg DFS hittar beror på grannordningen, så DFS ger ingen garanti för den kortaste vägen",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "d",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två ordningar, två vägar</p><p>Bokstavsordning gav 36 km och omvänd ordning 26 km.</p></li><li><p class=\"facit-rubrik\">Slutsats</p><p>DFS följer den första grannen så långt det går. Om den vägen blir kort är tur, så DFS ger ingen garanti för den kortaste vägen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vilken väg DFS hittar beror på grannordningen, så DFS ger ingen garanti för den kortaste vägen.</p><ul><li><strong>Vilken väg DFS hittar beror på grannordningen, så DFS ger ingen garanti för den kortaste vägen:</strong> Samma karta gav 36 km med den ena ordningen och 26 km med den andra.</li><li><strong>DFS med omvänd bokstavsordning hittar alltid den kortaste vägen:</strong> Här hade den omvända ordningen tur. På en annan karta kan det bli tvärtom.</li><li><strong>DFS räknar med vägarnas längd:</strong> DFS tar grannarna i en bestämd ordning och bryr sig inte om längderna.</li><li><strong>Båda körningarna hittar den kortaste vägen:</strong> Med bokstavsordning blir vägen 36 km, längre än 26 km.</li></ul></div>"
+      }
+    ],
+    "svarFormat": [
+      [
+        "namnordning",
+        "numeriskt"
+      ],
+      [
+        "namnordning",
+        "numeriskt"
+      ],
+      "numeriskt",
+      null
+    ],
+    "svarEnhet": [
+      [
+        null,
+        "km"
+      ],
+      [
+        null,
+        "km"
+      ],
+      "km",
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ]
+  },
+  {
     "id": "3.01",
     "kap": 2,
     "omr": "minimax",

@@ -3743,7 +3743,7 @@ window.BANKMATO2 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>Punkterna \\(P\\), \\(Q\\) och \\(R\\) ligger på enhetscirkeln vid vinklarna \\(v\\), \\(v+120^\\circ\\) och \\(v+240^\\circ\\).</p><p>Bestäm summan av punkternas \\(x\\)-koordinater, \\(\\cos v+\\cos(v+120^\\circ)+\\cos(v+240^\\circ)\\), när \\(v=10^\\circ\\). Förklara varför svaret inte beror på \\(v\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rita de tre punkterna</p><p>Punkterna ligger \\(120^\\circ\\) från varandra på enhetscirkeln. De är hörn i en liksidig triangel med medelpunkten i origo.</p></li><li><p class=\"facit-rubrik\">Tyngdpunkten är medelvärdet av hörnens koordinater</p><p>För en liksidig triangel inskriven i en cirkel ligger tyngdpunkten i cirkelns medelpunkt, alltså i origo. Medelvärdet av \\(x\\)-koordinaterna är därför 0, och då är också summan 0.</p></li><li><p class=\"facit-rubrik\">Kontroll med \\(v=10^\\circ\\) och miniräknare</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\cos10^\\circ+\\cos130^\\circ+\\cos250^\\circ\\\\&\\approx0{,}985-0{,}643-0{,}342=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Varför svaret inte beror på \\(v\\)</p><p>Vrider man \\(v\\) roterar hela triangeln runt origo. Tyngdpunkten ligger kvar i origo, så summan är alltid 0.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rita de tre punkterna</p><p>Punkterna ligger \\(120^\\circ\\) från varandra på enhetscirkeln. De är hörn i en liksidig triangel med medelpunkten i origo.</p></li><li><p class=\"facit-rubrik\">Tyngdpunkten är medelvärdet av hörnens koordinater</p><p>För en liksidig triangel inskriven i en cirkel ligger tyngdpunkten i cirkelns medelpunkt, alltså i origo. Medelvärdet av \\(x\\)-koordinaterna är därför 0, och då är också summan 0.</p></li><li><p class=\"facit-rubrik\">Kontroll med \\(v=10^\\circ\\) och miniräknare</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\cos10^\\circ+\\cos130^\\circ+\\cos250^\\circ\\\\&\\approx0{,}985-0{,}643-0{,}342=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Varför svaret inte beror på \\(v\\)</p><p>Vrider man \\(v\\) roterar hela triangeln runt origo. Tyngdpunkten ligger kvar i origo, så summan är alltid 0.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Summan är 0 för alla \\(v\\).</p></div>",
     "familj": "Exakta trigonometriska värden i enhetscirkeln",
     "formaga": [
       "resonemang",
@@ -13944,7 +13944,7 @@ window.BANKMATO2 = [
     "miniräknare": true,
     "geogebra": false,
     "t": "<p>Ekvationen \\(\\cos x=a\\) betraktas i \\(0^\\circ\\le x&lt;360^\\circ\\). Hur många lösningar finns när \\(a=1\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cosinus är 1 bara när vinkeln är ett helt antal varv</p><div class=\"facit-matte\">\\[\\cos x=1\\quad\\Rightarrow\\quad x=0^\\circ+n\\cdot360^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Välj lösningarna i \\(0^\\circ\\le x<360^\\circ\\)</p><p>Bara \\(x=0^\\circ\\) ligger i intervallet, eftersom \\(360^\\circ\\) inte ingår.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cosinus är 1 bara när vinkeln är ett helt antal varv</p><div class=\"facit-matte\">\\[\\cos x=1\\quad\\Rightarrow\\quad x=0^\\circ+n\\cdot360^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Välj lösningarna i \\(0^\\circ\\le x<360^\\circ\\)</p><p>Bara \\(x=0^\\circ\\) ligger i intervallet, eftersom \\(360^\\circ\\) inte ingår.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 lösning</p></div>",
     "familj": "Parameterproblem med antal trigonometriska lösningar",
     "formaga": [
       "begrepp"
@@ -14855,7 +14855,7 @@ window.BANKMATO2 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Hur många lösningar har ekvationen \\(\\sin x=0{,}2\\) i intervallet \\(0^\\circ\\le x\\lt360^\\circ\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rita linjen \\(y=0{,}2\\) i enhetscirkeln</p><p>Sinus är \\(y\\)-koordinaten, så lösningarna är punkterna på cirkeln med höjden 0,2.</p></li><li><p class=\"facit-rubrik\">Linjen skär cirkeln två gånger</p><p>En gång i första kvadranten och en gång i andra, eftersom \\(-1\\lt 0{,}2\\lt 1\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rita linjen \\(y=0{,}2\\) i enhetscirkeln</p><p>Sinus är \\(y\\)-koordinaten, så lösningarna är punkterna på cirkeln med höjden 0,2.</p></li><li><p class=\"facit-rubrik\">Linjen skär cirkeln två gånger</p><p>En gång i första kvadranten och en gång i andra, eftersom \\(-1\\lt 0{,}2\\lt 1\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 lösningar</p></div>",
     "familj": "Grundläggande trigonometriska ekvationer",
     "geogebra": false,
     "miniräknare": false,
@@ -44599,7 +44599,7 @@ window.BANKMATO2 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Bestäm lutningen för tangenten till \\(y=x^2\\) i punkten där \\(x=3\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av en potens: \\(D\\,x^n=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[y'=2x\\]</div></li><li><p class=\"facit-rubrik\">Tangentens lutning vid \\(x=3\\) är \\(y'(3)\\)</p><div class=\"facit-matte\">\\[y'(3)=2\\cdot3=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av en potens: \\(D\\,x^n=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[y'=2x\\]</div></li><li><p class=\"facit-rubrik\">Tangentens lutning vid \\(x=3\\) är \\(y'(3)\\)</p><div class=\"facit-matte\">\\[y'(3)=2\\cdot3=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lutningen är 6.</p></div>",
     "familj": "Tangentproblem i tillämpningar",
     "geogebra": false,
     "miniräknare": false,
@@ -60628,7 +60628,7 @@ window.BANKMATO2 = [
     "miniräknare": true,
     "geogebra": true,
     "t": "<p>Effekten från en solcellsanläggning modelleras under sex timmar av \\(P(t)=1\\,200\\sin\\left(\\dfrac{\\pi t}{6}\\right)\\) W<br>för \\(0\\le t\\le6\\).</p><p>Tiden \\(t\\) mäts i timmar från start.</p><p>Bestäm den producerade energin under intervallet.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin är integralen av effekten</p><div class=\"facit-matte\">\\[E=\\int_0^61200\\sin\\left(\\frac{\\pi t}{6}\\right)\\,dt\\]</div></li><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\sin(kx)\\): \\(-\\frac{\\cos(kx)}{k}\\)</p><div class=\"facit-matte\">\\[E=\\left[-\\frac{7\\,200}{\\pi}\\cos\\left(\\frac{\\pi t}{6}\\right)\\right]_0^6\\]</div></li><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[E=\\frac{7\\,200}{\\pi}+\\frac{7\\,200}{\\pi}=\\frac{14\\,400}{\\pi}\\approx4\\,584\\]</div></li><li><p class=\"facit-rubrik\">Skriv om från Wh till kWh</p><p>4 584 Wh är cirka 4,58 kWh.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 4,58 kWh.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin är integralen av effekten</p><div class=\"facit-matte\">\\[E=\\int_0^6 1\\,200\\sin\\left(\\frac{\\pi t}{6}\\right)\\,dt\\]</div></li><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\sin(kx)\\): \\(-\\frac{\\cos(kx)}{k}\\)</p><div class=\"facit-matte\">\\[E=\\left[-\\frac{7\\,200}{\\pi}\\cos\\left(\\frac{\\pi t}{6}\\right)\\right]_0^6\\]</div></li><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[E=\\frac{7\\,200}{\\pi}+\\frac{7\\,200}{\\pi}=\\frac{14\\,400}{\\pi}\\approx4\\,584\\]</div></li><li><p class=\"facit-rubrik\">Skriv om från Wh till kWh</p><p>4 584 Wh är cirka 4,58 kWh.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 4,58 kWh.</p></div>",
     "familj": "Energi som integral av effekt",
     "formaga": [
       "procedur"
@@ -61820,7 +61820,7 @@ window.BANKMATO2 = [
     "miniräknare": true,
     "geogebra": false,
     "t": "<p>En laddare levererar effekten \\(P(t)=1\\,000e^{-0{,}5t}\\) W. Bestäm energin som levereras under de första 4 sekunderna.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin är integralen av effekten</p><div class=\"facit-matte\">\\[E=\\int_0^41000e^{-0{,}5t}\\,dt\\]</div></li><li><p class=\"facit-rubrik\">Primitiv funktion till \\(e^{kx}\\): \\(\\frac{e^{kx}}{k}\\)</p><div class=\"facit-matte\">\\[E=\\left[-2\\,000e^{-0{,}5t}\\right]_0^4\\]</div></li><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[E=-2\\,000e^{-2}+2\\,000\\approx1\\,729\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 1 729 J.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin är integralen av effekten</p><div class=\"facit-matte\">\\[E=\\int_0^4 1\\,000e^{-0{,}5t}\\,dt\\]</div></li><li><p class=\"facit-rubrik\">Primitiv funktion till \\(e^{kx}\\): \\(\\frac{e^{kx}}{k}\\)</p><div class=\"facit-matte\">\\[E=\\left[-2\\,000e^{-0{,}5t}\\right]_0^4\\]</div></li><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[E=-2\\,000e^{-2}+2\\,000\\approx1\\,729\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 1 729 J.</p></div>",
     "familj": "Energi som integral av effekt",
     "formaga": [
       "procedur"
@@ -62703,7 +62703,7 @@ window.BANKMATO2 = [
     "poang": "1/0/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>\\(X\\) är likformigt fördelad på [2,8]. Bestäm \\(P(3≤X≤5)\\).</p>",
+    "t": "<p>En slumpvariabel \\(X\\) är likformigt fördelad på intervallet \\(2\\le X\\le8\\). Bestäm \\(P(3\\le X\\le5)\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Likformig fördelning: tätheten är konstant</p><div class=\"facit-matte\">\\[f(x)=\\frac{1}{8-2}=\\frac16\\]</div></li><li><p class=\"facit-rubrik\">Sannolikheten är arean under täthetsfunktionen: \\(P(a\\le X\\le b)=\\int_a^bf(x)\\,dx\\)</p><div class=\"facit-matte\">\\[P(3\\le X\\le5)=\\frac{5-3}{6}=\\frac13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac13\\approx0{,}33\\)</p></div>",
     "familj": "Sannolikhet och kvantiler från täthetsfunktion",
     "formaga": [
@@ -62905,7 +62905,7 @@ window.BANKMATO2 = [
     "poang": "1/0/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>En täthetsfunktion har total area 1. Om arean till vänster om \\(x=4\\) är 0,72, bestäm \\(P(X>4)\\).</p>",
+    "t": "<p>Arean under en täthetsfunktion är 0,72 till vänster om \\(x=4\\). Bestäm \\(P(X\\gt4)\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hela arean är 1, så resten ligger till höger om 4</p><div class=\"facit-matte\">\\[P(X>4)=1-0{,}72=0{,}28\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,28</p></div>",
     "familj": "Sannolikhet och kvantiler från täthetsfunktion",
     "formaga": [
@@ -62998,7 +62998,7 @@ window.BANKMATO2 = [
     "poang": "1/0/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>För en symmetrisk täthetsfunktion kring 0 gäller \\(P(X&lt;0)=?\\).</p>",
+    "t": "<p>En täthetsfunktion är symmetrisk kring 0. Bestäm \\(P(X\\lt0)\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Symmetrin delar arean i två lika stora delar</p><div class=\"facit-matte\">\\[P(X<0)=\\frac12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,5</p></div>",
     "familj": "Sannolikhet och kvantiler från täthetsfunktion",
     "formaga": [
@@ -63259,8 +63259,8 @@ window.BANKMATO2 = [
     "poang": "1/0/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>En normalfördelning har medelvärdet 50. Vilket värde delar fördelningen i två lika stora sannolikheter?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Normalfördelningen är symmetrisk kring medelvärdet</p><p>Hälften av sannolikheten ligger på var sida om medelvärdet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 50</p></div>",
+    "t": "<p>En normalfördelning har medelvärdet 50. Vilken är medianen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Normalfördelningen är symmetrisk kring medelvärdet</p><p>Hälften av sannolikheten ligger på var sida om medelvärdet. Därför är medianen lika med medelvärdet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 50</p></div>",
     "familj": "Sannolikhet och kvantiler från täthetsfunktion",
     "formaga": [
       "procedur",
@@ -63649,7 +63649,7 @@ window.BANKMATO2 = [
     "poang": "1/0/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>\\(f(x)=kx^2\\) för \\(0\\le x\\le3\\). Bestäm \\(k\\).</p>",
+    "t": "<p>En slumpvariabel har täthetsfunktionen \\(f(x)=kx^2\\) för \\(0\\le x\\le3\\). Bestäm \\(k\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hela arean under täthetsfunktionen är 1: \\(\\int f(x)\\,dx=1\\)</p><div class=\"facit-matte\">\\[\\int_0^3kx^2\\,dx=k\\Big[\\frac{x^3}{3}\\Big]_0^3=9k=1\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(k\\)</p><div class=\"facit-matte\">\\[k=\\frac19\\approx0{,}111\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=\\frac19\\)</p></div>",
     "familj": "Normalisera täthetsfunktion och bestäm parameter",
     "formaga": [
@@ -63830,7 +63830,7 @@ window.BANKMATO2 = [
     "poang": "1/0/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>\\(f(x)=\\dfrac{x}{2}\\) för \\(0\\le x\\le2\\). Bestäm \\(P(X>1)\\).</p>",
+    "t": "<p>En slumpvariabel \\(X\\) har täthetsfunktionen \\(f(x)=\\dfrac{x}{2}\\) för \\(0\\le x\\le2\\). Bestäm \\(P(X\\gt1)\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sannolikheten är arean under täthetsfunktionen: \\(P(a\\le X\\le b)=\\int_a^bf(x)\\,dx\\)</p><div class=\"facit-matte\">\\[P(X>1)=\\int_1^2\\frac x2\\,dx\\]</div></li><li><p class=\"facit-rubrik\">Bestäm en primitiv funktion och sätt in gränserna</p><div class=\"facit-matte\">\\[\\Big[\\frac{x^2}{4}\\Big]_1^2=1-\\frac14=\\frac34\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,75</p></div>",
     "familj": "Sannolikhet och kvantiler från täthetsfunktion",
     "formaga": [
@@ -64509,7 +64509,7 @@ window.BANKMATO2 = [
     "miniräknare": true,
     "geogebra": false,
     "t": "<p>En normalfördelning har \\(\\mu=20\\) och \\(\\sigma=4\\). Bestäm \\(z\\)-värdet för \\(x=26\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(z\\)-värdet: \\(z=\\frac{x-\\mu}{\\sigma}\\)</p><div class=\"facit-matte\">\\[z=\\frac{26-20}{4}=1{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,5</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(z\\)-värdet: \\(z=\\frac{x-\\mu}{\\sigma}\\)</p><div class=\"facit-matte\">\\[z=\\frac{26-20}{4}=1{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(z=1{,}5\\)</p></div>",
     "familj": "Sannolikhet och kvantiler från täthetsfunktion",
     "formaga": [
       "procedur",
@@ -64808,7 +64808,7 @@ window.BANKMATO2 = [
     "poang": "0/1/2",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>\\(f_a(x)=(a+1)x^a\\) på [0,1], \\(a\\gt-1\\). Bestäm \\(a\\) om \\(P\\left(X&lt;\\dfrac{1}{2}\\right)=\\dfrac{1}{4}\\).</p>",
+    "t": "<p>För \\(a\\gt-1\\) är \\(f_a(x)=(a+1)x^a\\) en täthetsfunktion på intervallet \\(0\\le x\\le1\\). Bestäm \\(a\\) om \\(P\\left(X&lt;\\dfrac{1}{2}\\right)=\\dfrac{1}{4}\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sannolikheten är arean under täthetsfunktionen: \\(P(a\\le X\\le b)=\\int_a^bf(x)\\,dx\\)</p><div class=\"facit-matte\">\\[P(X<\\tfrac12)=\\int_0^{1/2}(a+1)x^a\\,dx=\\Big[x^{a+1}\\Big]_0^{1/2}=\\left(\\tfrac12\\right)^{a+1}\\]</div></li><li><p class=\"facit-rubrik\">Sätt sannolikheten lika med \\(\\frac14=\\left(\\frac12\\right)^2\\)</p><div class=\"facit-matte\">\\[a+1=2\\quad\\Rightarrow\\quad a=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=1\\)</p></div>",
     "familj": "Normalisera täthetsfunktion och bestäm parameter",
     "formaga": [
@@ -87359,7 +87359,7 @@ window.BANKMATO2 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Hur många komplexa lösningar har ekvationen \\(z^5=1\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ekvationen \\(z^n=w\\), \\(w\\ne0\\), har exakt \\(n\\) komplexa lösningar</p><div class=\"facit-matte\">\\[n=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ekvationen \\(z^n=w\\), \\(w\\ne0\\), har exakt \\(n\\) komplexa lösningar</p><div class=\"facit-matte\">\\[n=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 lösningar</p></div>",
     "familj": "Komplexa rötter med de Moivres formel",
     "geogebra": false,
     "miniräknare": false,
@@ -87422,7 +87422,7 @@ window.BANKMATO2 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Hur många reella lösningar har ekvationen \\(z^4=16\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös som en andragradsekvation i \\(z^2\\)</p><div class=\"facit-matte\">\\[z^4=16\\quad\\Rightarrow\\quad z^2=4\\ \\text{eller}\\ z^2=-4\\]</div></li><li><p class=\"facit-rubrik\">Lös de två ekvationerna</p><div class=\"facit-matte\">\\[z=\\pm2\\quad\\text{eller}\\quad z=\\pm2i\\]</div></li><li><p class=\"facit-rubrik\">Räkna de reella lösningarna</p><p>Bara \\(2\\) och \\(-2\\) är reella.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös som en andragradsekvation i \\(z^2\\)</p><div class=\"facit-matte\">\\[z^4=16\\quad\\Rightarrow\\quad z^2=4\\ \\text{eller}\\ z^2=-4\\]</div></li><li><p class=\"facit-rubrik\">Lös de två ekvationerna</p><div class=\"facit-matte\">\\[z=\\pm2\\quad\\text{eller}\\quad z=\\pm2i\\]</div></li><li><p class=\"facit-rubrik\">Räkna de reella lösningarna</p><p>Bara \\(2\\) och \\(-2\\) är reella.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 reella lösningar</p></div>",
     "familj": "Komplexa rötter med de Moivres formel",
     "geogebra": false,
     "miniräknare": false,
@@ -92441,7 +92441,7 @@ window.BANKMATO2 = [
     "miniräknare": false,
     "geogebra": false,
     "t": "<p>Ekvationen \\(x^3-8=0\\) har tre komplexa rötter räknat med multiplicitet. Hur många av dem är icke-reella?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(x=2\\) är en rot, så \\(x-2\\) är en faktor</p><div class=\"facit-matte\">\\[x^3-8=(x-2)(x^2+2x+4)\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(x=-\\frac p2\\pm\\sqrt{\\left(\\frac p2\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[x^2+2x+4=0:\\quad x=-1\\pm\\sqrt{1-4}=-1\\pm i\\sqrt3\\]</div></li><li><p class=\"facit-rubrik\">Räkna de icke-reella rötterna</p><p>\\(-1+i\\sqrt3\\) och \\(-1-i\\sqrt3\\) är icke-reella.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(x=2\\) är en rot, så \\(x-2\\) är en faktor</p><div class=\"facit-matte\">\\[x^3-8=(x-2)(x^2+2x+4)\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(x=-\\frac p2\\pm\\sqrt{\\left(\\frac p2\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[x^2+2x+4=0:\\quad x=-1\\pm\\sqrt{1-4}=-1\\pm i\\sqrt3\\]</div></li><li><p class=\"facit-rubrik\">Räkna de icke-reella rötterna</p><p>\\(-1+i\\sqrt3\\) och \\(-1-i\\sqrt3\\) är icke-reella.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 rötter</p></div>",
     "familj": "Polynomekvationer och komplexa rötter",
     "formaga": [
       "begrepp",

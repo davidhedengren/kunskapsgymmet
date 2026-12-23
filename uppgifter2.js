@@ -17612,7 +17612,7 @@ window.BANK2 = [
     "niva": "C",
     "poang": "(1/2/0)",
     "typ": "beräkna toppvärdet av inducerad spänning i en roterande spole, ur text, sökt spänning",
-    "t": "<p>En generator har en spole med 200 varv och arean 40 cm² som roterar 50 varv per sekund i ett magnetfält på 0,25 T. Bestäm toppvärdet. Bestäm effektivvärdet.</p>",
+    "t": "<p>En generator har en spole med 200 varv och arean 40 cm² som roterar 50 varv per sekund i ett magnetfält på 0,25 T. Bestäm spänningens toppvärde och effektivvärde.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelhastigheten: \\(\\omega=2\\pi f\\)</p><div class=\"facit-matte\">\\[\\omega=2\\pi\\cdot50\\approx314\\ \\mathrm{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Toppvärdet för en roterande spole: \\(\\hat u=NBA\\omega\\)</p><div class=\"facit-matte\">\\[\\hat u=200\\cdot0{,}25\\cdot40\\cdot10^{-4}\\cdot314\\approx62{,}8\\ \\mathrm{V}\\]</div></li><li><p class=\"facit-rubrik\">Effektivvärdet: \\(U=\\dfrac{\\hat u}{\\sqrt2}\\)</p><div class=\"facit-matte\">\\[U=\\frac{62{,}8}{\\sqrt2}\\approx44\\ \\mathrm{V}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Toppvärdet är 63 V och effektivvärdet är 44 V.</p></div>",
     "kap": 3,
     "familj": "Generatorn",

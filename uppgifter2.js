@@ -7463,7 +7463,7 @@ window.BANK2 = [
     "niva": "A",
     "typ": "kula lossnar från fjäder",
     "poang": "(1/2/2)",
-    "t": "<p>Två hoplimmade kulor, 1,50 kg och 2,00 kg, hänger stilla i en fjäder med fjäderkonstanten 165 N/m. Limfogen släpper och en kula lossnar. Den kvarvarande kulan svänger harmoniskt.</p><ol type=\"a\"><li>Den lätta kulan lossnar. Bestäm amplituden.</li><li>Bestäm perioden när den lätta kulan har lossnat.</li><li>Den tunga kulan lossnar i stället. Bestäm amplituden.</li></ol>",
+    "t": "<p>Två hoplimmade kulor, 1,50 kg och 2,00 kg, hänger stilla i en fjäder med fjäderkonstanten 165 N/m. Limfogen släpper och en kula lossnar. Kulan som sitter kvar svänger harmoniskt.</p><ol type=\"a\"><li>Den lätta kulan lossnar. Bestäm amplituden.</li><li>Bestäm perioden när den lätta kulan har lossnat.</li><li>Den tunga kulan lossnar i stället. Bestäm amplituden.</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämviktsläget flyttas uppåt: \\(kx=mg\\)</p><p>Den lätta kulans tyngd försvinner. Den tunga kulan är stilla när limfogen släpper, så den startar i det nedre vändläget. Amplituden är sträckan som jämviktsläget flyttas.</p><div class=\"facit-matte\">\\[A=\\frac{1{,}50\\cdot9{,}82}{165}\\approx0{,}0893\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Amplituden är 0,0893 m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Period i en fjäder: \\(T=2\\pi\\sqrt{\\dfrac{m}{k}}\\)</p><p>Den tunga kulan, 2,00 kg, är kvar.</p><div class=\"facit-matte\">\\[T=2\\pi\\sqrt{\\frac{2{,}00}{165}}\\approx0{,}692\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perioden är 0,692 s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämviktsläget flyttas uppåt: \\(kx=mg\\)</p><p>Den tunga kulans tyngd försvinner. Den lätta kulan är stilla när limfogen släpper, så den startar i det nedre vändläget. Amplituden är sträckan som jämviktsläget flyttas.</p><div class=\"facit-matte\">\\[A=\\frac{2{,}00\\cdot9{,}82}{165}\\approx0{,}119\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Amplituden är 0,119 m.</p></div></div></div>",
     "id": "2.483",
     "miniräknare": true,
@@ -7502,12 +7502,12 @@ window.BANK2 = [
       "m"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Två hoplimmade kulor, 1,50 kg och 2,00 kg, hänger stilla i en fjäder med fjäderkonstanten 165 N/m. Limfogen släpper och en kula lossnar. Den kvarvarande kulan svänger harmoniskt.</p>",
+    "spelIntro": "<p>Två hoplimmade kulor, 1,50 kg och 2,00 kg, hänger stilla i en fjäder med fjäderkonstanten 165 N/m. Limfogen släpper och en kula lossnar. Kulan som sitter kvar svänger harmoniskt.</p>",
     "spelDelar": [
       {
         "etikett": "a",
         "fraga": "Den lätta kulan lossnar. Bestäm amplituden.",
-        "t": "<p>Två hoplimmade kulor, 1,50 kg och 2,00 kg, hänger stilla i en fjäder med fjäderkonstanten 165 N/m. Limfogen släpper och en kula lossnar. Den kvarvarande kulan svänger harmoniskt.</p><p>Den lätta kulan lossnar. Bestäm amplituden.</p>",
+        "t": "<p>Två hoplimmade kulor, 1,50 kg och 2,00 kg, hänger stilla i en fjäder med fjäderkonstanten 165 N/m. Limfogen släpper och en kula lossnar. Kulan som sitter kvar svänger harmoniskt.</p><p>Den lätta kulan lossnar. Bestäm amplituden.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämviktsläget flyttas uppåt: \\(kx=mg\\)</p><p>Den lätta kulans tyngd försvinner. Den tunga kulan är stilla när limfogen släpper, så den startar i det nedre vändläget. Amplituden är sträckan som jämviktsläget flyttas.</p><div class=\"facit-matte\">\\[A=\\frac{1{,}50\\cdot9{,}82}{165}\\approx0{,}0893\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Amplituden är 0,0893 m.</p></div>",
         "ledtrad": "<p>Hur mycket mindre blir fjäderkraften i jämvikt när den lätta kulan är borta?</p>",
         "niva": "A",
@@ -7517,7 +7517,7 @@ window.BANK2 = [
       {
         "etikett": "b",
         "fraga": "Bestäm perioden när den lätta kulan har lossnat.",
-        "t": "<p>Två hoplimmade kulor, 1,50 kg och 2,00 kg, hänger stilla i en fjäder med fjäderkonstanten 165 N/m. Limfogen släpper och en kula lossnar. Den kvarvarande kulan svänger harmoniskt.</p><p>Bestäm perioden när den lätta kulan har lossnat.</p>",
+        "t": "<p>Två hoplimmade kulor, 1,50 kg och 2,00 kg, hänger stilla i en fjäder med fjäderkonstanten 165 N/m. Limfogen släpper och en kula lossnar. Kulan som sitter kvar svänger harmoniskt.</p><p>Bestäm perioden när den lätta kulan har lossnat.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Period i en fjäder: \\(T=2\\pi\\sqrt{\\dfrac{m}{k}}\\)</p><p>Den tunga kulan, 2,00 kg, är kvar.</p><div class=\"facit-matte\">\\[T=2\\pi\\sqrt{\\frac{2{,}00}{165}}\\approx0{,}692\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perioden är 0,692 s.</p></div>",
         "ledtrad": "<p>Vilken massa svänger när den lätta kulan har lossnat?</p>",
         "niva": "E",
@@ -7527,7 +7527,7 @@ window.BANK2 = [
       {
         "etikett": "c",
         "fraga": "Den tunga kulan lossnar i stället. Bestäm amplituden.",
-        "t": "<p>Två hoplimmade kulor, 1,50 kg och 2,00 kg, hänger stilla i en fjäder med fjäderkonstanten 165 N/m. Limfogen släpper och en kula lossnar. Den kvarvarande kulan svänger harmoniskt.</p><p>Den tunga kulan lossnar i stället. Bestäm amplituden.</p>",
+        "t": "<p>Två hoplimmade kulor, 1,50 kg och 2,00 kg, hänger stilla i en fjäder med fjäderkonstanten 165 N/m. Limfogen släpper och en kula lossnar. Kulan som sitter kvar svänger harmoniskt.</p><p>Den tunga kulan lossnar i stället. Bestäm amplituden.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämviktsläget flyttas uppåt: \\(kx=mg\\)</p><p>Den tunga kulans tyngd försvinner. Den lätta kulan är stilla när limfogen släpper, så den startar i det nedre vändläget. Amplituden är sträckan som jämviktsläget flyttas.</p><div class=\"facit-matte\">\\[A=\\frac{2{,}00\\cdot9{,}82}{165}\\approx0{,}119\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Amplituden är 0,119 m.</p></div>",
         "ledtrad": "<p>Hur mycket mindre blir fjäderkraften i jämvikt när den tunga kulan är borta?</p>",
         "niva": "A",
@@ -11104,7 +11104,7 @@ window.BANK2 = [
     "niva": "C",
     "typ": "jämföra uppmätt grundton med teoretisk och förklara avvikelsen, ur figur, sökt förklaring",
     "poang": "(1/2/0)",
-    "t": "<p>En öppen metallpipa är 0,650 m lång. Vid ett experiment mäts grundtonen till 270 Hz. Wilma använder standardvärdet 340 m/s och menar att mätningen måste vara fel. Antag i stället att ljudhastigheten ges av \\(v=331+0{,}60T\\), där \\(T\\) är lufttemperaturen i °C. Bestäm vilken temperatur mätningen motsvarar och bedöm om resultatet är fysiskt rimligt för ett vanligt klassrum.</p>",
+    "t": "<p>En öppen metallpipa är 0,650 m lång. Vid ett experiment mäts grundtonen till 270 Hz. Wilma använder standardvärdet 340 m/s och menar att mätningen måste vara fel. Anta i stället att ljudhastigheten ges av \\(v=331+0{,}60T\\), där \\(T\\) är lufttemperaturen i °C. Bestäm vilken temperatur mätningen motsvarar och bedöm om resultatet är fysiskt rimligt för ett vanligt klassrum.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grundton i ett öppet rör: \\(L=\\dfrac{\\lambda}{2}\\)</p><div class=\"facit-matte\">\\[\\lambda=2\\cdot0{,}650=1{,}30\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Ljudets hastighet: \\(v=f\\lambda\\)</p><div class=\"facit-matte\">\\[v=270\\cdot1{,}30=351\\ \\mathrm{m/s}\\]</div></li><li><p class=\"facit-rubrik\">Temperaturen: \\(v=331+0{,}60T\\)</p><div class=\"facit-matte\">\\[T=\\frac{351-331}{0{,}60}\\approx33\\ ^\\circ\\mathrm{C}\\]</div></li><li><p class=\"facit-rubrik\">Rimligheten</p><p>Så varmt är det sällan i ett klassrum. Ett litet fel i längden eller frekvensen ändrar temperaturen med flera grader.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Mätningen motsvarar 33 °C. Det är möjligt men ovanligt varmt för ett klassrum, så ett mätfel är troligare.</p></div>",
     "familj": "Resonansrör och Kundts rör",
     "formaga": [
@@ -11781,7 +11781,7 @@ window.BANK2 = [
     "niva": "C",
     "typ": "beräkna ljudintensitet och effekt ur ljudnivå på känt avstånd, ur figur, sökt intensitet och effekt",
     "poang": "(1/2/0)",
-    "t": "<p>En högtalare mäts till 78 dB på 6,0 m avstånd i fri luft. Antag att ljudet sprids lika mycket åt alla håll. Bestäm ljudintensiteten vid mätpunkten och uppskatta högtalarens ljudeffekt.</p>",
+    "t": "<p>En högtalare mäts till 78 dB på 6,0 m avstånd i fri luft. Anta att ljudet sprids lika mycket åt alla håll. Bestäm ljudintensiteten vid mätpunkten och uppskatta högtalarens ljudeffekt.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Decibeldefinitionen: \\(L=10\\lg\\left(\\dfrac{I}{I_0}\\right)\\)</p><p>lg är tiologaritmen och hörtröskeln \\(I_0=10^{-12}\\) W/m². Dela ljudnivån med 10. Använd sedan att \\(10^{\\lg x}=x\\):</p><div class=\"facit-matte\">\\[\\begin{aligned}\\frac{78}{10}&=\\lg\\left(\\frac{I}{I_0}\\right)\\\\\\frac{I}{I_0}&=10^{7{,}8}\\\\I&=10^{-12}\\cdot10^{7{,}8}\\\\&\\approx6{,}31\\cdot10^{-5}\\ \\mathrm{W/m^2}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Effekt genom en klotyta: \\(P=I\\cdot4\\pi r^2\\)</p><p>Intensiteten är effekt per kvadratmeter. På 6,0 m avstånd sprids ljudeffekten över klotytan \\(4\\pi\\cdot6{,}0^2\\).</p><div class=\"facit-matte\">\\[\\begin{aligned}P&=6{,}31\\cdot10^{-5}\\cdot4\\pi\\cdot6{,}0^2\\\\&\\approx0{,}0285\\ \\mathrm W\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Intensiteten är cirka \\(6{,}3\\cdot10^{-5}\\) W/m² och ljudeffekten cirka 0,029 W.</p></div>",
     "familj": "Ljudintensitet och ljudnivå",
     "formaga": [
@@ -11806,8 +11806,8 @@ window.BANK2 = [
     "niva": "A",
     "typ": "kombinera flera källor, skärm och avståndslag för att beräkna ljudnivå, ur figur, sökt ljudnivå",
     "poang": "(0/1/3)",
-    "t": "<p>Fyra identiska maskiner står nära varandra. En maskin ger 82 dB på 3,0 m avstånd. En arbetsplats ligger 12 m från maskinerna. Mellan maskinerna och arbetsplatsen sätts en skärm som släpper igenom 12 % av ljudintensiteten. Antag att källorna är små, oberoende av varandra och sänder lika mycket åt alla håll. Bestäm ljudnivån på arbetsplatsen när alla fyra maskiner är igång.</p><span class=\"fig bred\"><svg viewBox=\"5.689 7.531 292.271 154.013\" width=\"620\" height=\"327\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Fyra maskiner, en skärm och en arbetsplats 12 m bort.\" xmlns=\"http://www.w3.org/2000/svg\"><title>Fyra maskiner, en skärm och en arbetsplats 12 m bort.</title><g transform=\"translate(-22,-35.98)\"><rect x=\"40\" y=\"74\" width=\"20\" height=\"26\" rx=\"3\" fill=\"#EDEEF1\" stroke=\"#2B2527\" stroke-width=\"1.8\"/><rect x=\"64\" y=\"74\" width=\"20\" height=\"26\" rx=\"3\" fill=\"#EDEEF1\" stroke=\"#2B2527\" stroke-width=\"1.8\"/><rect x=\"40\" y=\"106\" width=\"20\" height=\"26\" rx=\"3\" fill=\"#EDEEF1\" stroke=\"#2B2527\" stroke-width=\"1.8\"/><rect x=\"64\" y=\"106\" width=\"20\" height=\"26\" rx=\"3\" fill=\"#EDEEF1\" stroke=\"#2B2527\" stroke-width=\"1.8\"/><text x=\"62\" y=\"64\" text-anchor=\"middle\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"400\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">4 maskiner</text><rect x=\"192\" y=\"66\" width=\"8\" height=\"76\" rx=\"3\" fill=\"#DCE4EE\" stroke=\"#2B2527\" stroke-width=\"2\"/><text x=\"196\" y=\"56\" text-anchor=\"middle\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"600\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">skärm</text><circle cx=\"284\" cy=\"104\" r=\"5\" fill=\"#B43123\"/><text x=\"284\" y=\"84\" text-anchor=\"middle\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9.5\" font-weight=\"600\" fill=\"#B43123\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">arbetsplats</text><line x1=\"92\" y1=\"104\" x2=\"173.9\" y2=\"104\" stroke=\"#2A5D9E\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"184,104 174.5,108.4 174.5,99.6\" fill=\"#2A5D9E\"/><line x1=\"208\" y1=\"104\" x2=\"263.9\" y2=\"104\" stroke=\"#2A5D9E\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"274,104 264.5,108.4 264.5,99.6\" fill=\"#2A5D9E\"/><line x1=\"62\" y1=\"178\" x2=\"284\" y2=\"178\" stroke=\"#9A959C\" stroke-width=\"1.2\"/><line x1=\"62\" y1=\"173\" x2=\"62\" y2=\"183\" stroke=\"#9A959C\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"284\" y1=\"173\" x2=\"284\" y2=\"183\" stroke=\"#9A959C\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"173\" y=\"192\" text-anchor=\"middle\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"10\" font-weight=\"600\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">12 m</text></g></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ljudnivå till intensitet: \\(L=10\\lg\\left(\\dfrac{I}{I_0}\\right)\\)</p><p>Decibel är en logaritmisk skala. Vi räknar först med ljudintensitet i W/m², som kan adderas. Här är lg tiologaritmen och \\(I_0=10^{-12}\\) W/m² är hörtröskeln. Sambandet kan skrivas \\(I=I_0\\cdot10^{L/10}\\).</p><div class=\"facit-matte\">\\[\\begin{aligned}I_1&=10^{-12}\\cdot10^{82/10}\\\\&\\approx1{,}585\\cdot10^{-4}\\ \\mathrm{W/m^2}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Fyra gånger längre avstånd: \\(I\\propto\\dfrac{1}{r^2}\\)</p><p>Ljudet sprids över en klotyta. När avståndet ökar från 3,0 till 12 m blir intensiteten 16 gånger mindre, eftersom \\(\\left(\\frac{12}{3}\\right)^2=16\\).</p><div class=\"facit-matte\">\\[\\begin{aligned}I_2&=I_1\\left(\\frac{3{,}0}{12}\\right)^2\\\\&\\approx9{,}906\\cdot10^{-6}\\ \\mathrm{W/m^2}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Fyra oberoende maskiner: \\(I_3=4I_2\\)</p><p>Det är intensiteterna som adderas. Vi ska alltså inte multiplicera 82 dB med fyra.</p><div class=\"facit-matte\">\\[I_3\\approx3{,}962\\cdot10^{-5}\\ \\mathrm{W/m^2}\\]</div></li><li><p class=\"facit-rubrik\">Skärmen släpper igenom 12 %: \\(I_4=0{,}12I_3\\)</p><div class=\"facit-matte\">\\[I_4\\approx4{,}755\\cdot10^{-6}\\ \\mathrm{W/m^2}\\]</div></li><li><p class=\"facit-rubrik\">Tillbaka till decibel: \\(L=10\\lg\\left(\\dfrac{I_4}{I_0}\\right)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}L&=10\\lg\\left(\\frac{4{,}755\\cdot10^{-6}}{10^{-12}}\\right)\\\\&\\approx66{,}8\\ \\mathrm{dB}\\end{aligned}\\]</div><p>Mellanresultaten ovan visas avrundade. Behåll fler siffror på räknaren tills slutsvaret beräknas.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ljudnivån på arbetsplatsen är cirka 67 dB (66,8 dB med en decimal).</p></div>",
+    "t": "<p>Fyra identiska maskiner står nära varandra. En maskin ger 82 dB på 3,0 m avstånd. En arbetsplats ligger 12 m från maskinerna. Mellan maskinerna och arbetsplatsen sätts en skärm som släpper igenom 12 % av ljudintensiteten. Anta att källorna är små, oberoende av varandra och sänder lika mycket åt alla håll. Bestäm ljudnivån på arbetsplatsen när alla fyra maskiner är igång.</p><span class=\"fig bred\"><svg viewBox=\"5.689 7.531 292.271 154.013\" width=\"620\" height=\"327\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Fyra maskiner, en skärm och en arbetsplats 12 m bort.\" xmlns=\"http://www.w3.org/2000/svg\"><title>Fyra maskiner, en skärm och en arbetsplats 12 m bort.</title><g transform=\"translate(-22,-35.98)\"><rect x=\"40\" y=\"74\" width=\"20\" height=\"26\" rx=\"3\" fill=\"#EDEEF1\" stroke=\"#2B2527\" stroke-width=\"1.8\"/><rect x=\"64\" y=\"74\" width=\"20\" height=\"26\" rx=\"3\" fill=\"#EDEEF1\" stroke=\"#2B2527\" stroke-width=\"1.8\"/><rect x=\"40\" y=\"106\" width=\"20\" height=\"26\" rx=\"3\" fill=\"#EDEEF1\" stroke=\"#2B2527\" stroke-width=\"1.8\"/><rect x=\"64\" y=\"106\" width=\"20\" height=\"26\" rx=\"3\" fill=\"#EDEEF1\" stroke=\"#2B2527\" stroke-width=\"1.8\"/><text x=\"62\" y=\"64\" text-anchor=\"middle\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"400\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">4 maskiner</text><rect x=\"192\" y=\"66\" width=\"8\" height=\"76\" rx=\"3\" fill=\"#DCE4EE\" stroke=\"#2B2527\" stroke-width=\"2\"/><text x=\"196\" y=\"56\" text-anchor=\"middle\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"600\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">skärm</text><circle cx=\"284\" cy=\"104\" r=\"5\" fill=\"#B43123\"/><text x=\"284\" y=\"84\" text-anchor=\"middle\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9.5\" font-weight=\"600\" fill=\"#B43123\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">arbetsplats</text><line x1=\"92\" y1=\"104\" x2=\"173.9\" y2=\"104\" stroke=\"#2A5D9E\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"184,104 174.5,108.4 174.5,99.6\" fill=\"#2A5D9E\"/><line x1=\"208\" y1=\"104\" x2=\"263.9\" y2=\"104\" stroke=\"#2A5D9E\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"274,104 264.5,108.4 264.5,99.6\" fill=\"#2A5D9E\"/><line x1=\"62\" y1=\"178\" x2=\"284\" y2=\"178\" stroke=\"#9A959C\" stroke-width=\"1.2\"/><line x1=\"62\" y1=\"173\" x2=\"62\" y2=\"183\" stroke=\"#9A959C\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"284\" y1=\"173\" x2=\"284\" y2=\"183\" stroke=\"#9A959C\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"173\" y=\"192\" text-anchor=\"middle\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"10\" font-weight=\"600\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">12 m</text></g></svg></span>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ljudnivå till intensitet: \\(L=10\\lg\\left(\\dfrac{I}{I_0}\\right)\\)</p><p>Decibel är en logaritmisk skala. Vi räknar först med ljudintensitet i W/m², som kan adderas. Här är lg tiologaritmen och \\(I_0=10^{-12}\\) W/m² är hörtröskeln. Sambandet kan skrivas \\(I=I_0\\cdot10^{L/10}\\).</p><div class=\"facit-matte\">\\[\\begin{aligned}I_1&=10^{-12}\\cdot10^{82/10}\\\\&\\approx1{,}585\\cdot10^{-4}\\ \\mathrm{W/m^2}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Fyra gånger längre avstånd: \\(I\\propto\\dfrac{1}{r^2}\\)</p><p>Ljudet sprids över en klotyta. När avståndet ökar från 3,0 till 12 m blir intensiteten en sextondel så stor, eftersom \\(\\left(\\frac{12}{3}\\right)^2=16\\).</p><div class=\"facit-matte\">\\[\\begin{aligned}I_2&=I_1\\left(\\frac{3{,}0}{12}\\right)^2\\\\&\\approx9{,}906\\cdot10^{-6}\\ \\mathrm{W/m^2}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Fyra oberoende maskiner: \\(I_3=4I_2\\)</p><p>Det är intensiteterna som adderas. Vi ska alltså inte multiplicera 82 dB med fyra.</p><div class=\"facit-matte\">\\[I_3\\approx3{,}962\\cdot10^{-5}\\ \\mathrm{W/m^2}\\]</div></li><li><p class=\"facit-rubrik\">Skärmen släpper igenom 12 %: \\(I_4=0{,}12I_3\\)</p><div class=\"facit-matte\">\\[I_4\\approx4{,}755\\cdot10^{-6}\\ \\mathrm{W/m^2}\\]</div></li><li><p class=\"facit-rubrik\">Tillbaka till decibel: \\(L=10\\lg\\left(\\dfrac{I_4}{I_0}\\right)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}L&=10\\lg\\left(\\frac{4{,}755\\cdot10^{-6}}{10^{-12}}\\right)\\\\&\\approx66{,}8\\ \\mathrm{dB}\\end{aligned}\\]</div><p>Mellanresultaten ovan visas avrundade. Behåll fler siffror på räknaren tills slutsvaret beräknas.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ljudnivån på arbetsplatsen är cirka 67 dB (66,8 dB med en decimal).</p></div>",
     "familj": "Ljudintensitet och ljudnivå",
     "formaga": [
       "procedur"
@@ -15743,7 +15743,7 @@ window.BANK2 = [
     "niva": "E",
     "poang": "(2/0/0)",
     "typ": "beräkna spänning och avstånd vid gnistöverslag i luft, ur text, sökt spänning och avstånd",
-    "t": "<p>Torr luft klarar ett elektriskt fält på högst \\(3{,}0\\cdot10^{6}\\) V/m. Blir fältet starkare slår en gnista över. Antag att fältet är homogent, som mellan två parallella metallplattor på avståndet 2,0 mm. Hur stor spänning krävs för att en gnista ska slå över? Hur långt gap kan en spänning på 25 kV slå över?</p>",
+    "t": "<p>Torr luft klarar ett elektriskt fält på högst \\(3{,}0\\cdot10^{6}\\) V/m. Blir fältet starkare slår en gnista över. Anta att fältet är homogent, som mellan två parallella metallplattor på avståndet 2,0 mm. Hur stor spänning krävs för att en gnista ska slå över? Hur långt gap kan en spänning på 25 kV slå över?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Homogent fält mellan plattor: \\(E=\\dfrac{U}{d}\\), lös ut \\(U\\)</p><div class=\"facit-matte\">\\[U=3{,}0\\cdot10^6\\cdot2{,}0\\cdot10^{-3}=6000\\ \\mathrm{V}\\]</div></li><li><p class=\"facit-rubrik\">Lös ut avståndet: \\(d=\\dfrac{U}{E}\\)</p><div class=\"facit-matte\">\\[d=\\frac{25\\cdot10^3}{3{,}0\\cdot10^6}\\approx8{,}3\\cdot10^{-3}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det krävs 6,0 kV för gapet 2,0 mm. Spänningen 25 kV kan slå över 8,3 mm.</p></div>",
     "familj": "Elektrisk kraft och fältstyrka",
     "formaga": [
@@ -17276,7 +17276,7 @@ window.BANK2 = [
     "poang": "(1/2/0)",
     "typ": "jämföra effektförluster i en kraftledning vid två spänningsnivåer, ur text, sökt förlust",
     "t": "<p>Ett kraftverk ska överföra effekten 5,0 MW genom en ledning med den totala resistansen 4,0 Ω. Beräkna effektförlusten i ledningen om överföringen sker vid 20 kV. Beräkna förlusten om spänningen i stället är 400 kV. Förklara varför man transformerar upp spänningen före överföring.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Överföring vid 20 kV: \\(P=UI\\), lös ut \\(I\\)</p><div class=\"facit-matte\">\\[I=\\frac{5{,}0\\cdot10^6}{20\\cdot10^3}=250\\ \\mathrm{A}\\]</div></li><li><p class=\"facit-rubrik\">Förlusten i ledningen: \\(P_{\\text{förlust}}=RI^2\\)</p><div class=\"facit-matte\">\\[P_{\\text{förlust}}=4{,}0\\cdot250^2=2{,}5\\cdot10^5\\ \\mathrm{W}\\]</div></li><li><p class=\"facit-rubrik\">Överföring vid 400 kV</p><div class=\"facit-matte\">\\[I=\\frac{5{,}0\\cdot10^6}{400\\cdot10^3}=12{,}5\\ \\mathrm{A}\\]</div><div class=\"facit-matte\">\\[P_{\\text{förlust}}=4{,}0\\cdot12{,}5^2=625\\ \\mathrm{W}\\]</div></li><li><p class=\"facit-rubrik\">Jämför</p><p>Spänningen är 20 gånger högre. Strömmen blir då 20 gånger mindre och förlusten \\(20^2=400\\) gånger mindre.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Förlusten är 0,25 MW vid 20 kV och 625 W vid 400 kV. Högre spänning ger mindre ström och därför mycket mindre förluster.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Överföring vid 20 kV: \\(P=UI\\), lös ut \\(I\\)</p><div class=\"facit-matte\">\\[I=\\frac{5{,}0\\cdot10^6}{20\\cdot10^3}=250\\ \\mathrm{A}\\]</div></li><li><p class=\"facit-rubrik\">Förlusten i ledningen: \\(P_{\\text{förlust}}=RI^2\\)</p><div class=\"facit-matte\">\\[P_{\\text{förlust}}=4{,}0\\cdot250^2=2{,}5\\cdot10^5\\ \\mathrm{W}\\]</div></li><li><p class=\"facit-rubrik\">Överföring vid 400 kV</p><div class=\"facit-matte\">\\[I=\\frac{5{,}0\\cdot10^6}{400\\cdot10^3}=12{,}5\\ \\mathrm{A}\\]</div><div class=\"facit-matte\">\\[P_{\\text{förlust}}=4{,}0\\cdot12{,}5^2=625\\ \\mathrm{W}\\]</div></li><li><p class=\"facit-rubrik\">Jämför</p><p>Spänningen är 20 gånger så hög. Då delas strömmen med 20 och förlusten med \\(20^2=400\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Förlusten är 0,25 MW vid 20 kV och 625 W vid 400 kV. Högre spänning ger mindre ström och därför mycket mindre förluster.</p></div>",
     "kap": 3,
     "familj": "Transformatorn och kraftöverföring",
     "formaga": [
@@ -18263,7 +18263,38 @@ window.BANK2 = [
     "familjTidigare": [
       "Riktningsfrågor: magnetfält kring rak ledare"
     ],
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Det är motsatt riktning. Med strömmen ut ur pappret går fältet moturs runt ledaren."}, {"txt": "vänster", "ratt": true}, {"txt": "uppåt", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen ut ur pappret går fältet moturs runt ledaren."}, {"txt": "nedåt", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen ut ur pappret går fältet moturs runt ledaren."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}],
+    "alternativ": [
+      {
+        "txt": "höger",
+        "ratt": false,
+        "kommentar": "Det är motsatt riktning. Med strömmen ut ur pappret går fältet moturs runt ledaren."
+      },
+      {
+        "txt": "vänster",
+        "ratt": true,
+        "kommentar": "Fältet går moturs runt ledaren, alltså åt vänster ovanför den."
+      },
+      {
+        "txt": "uppåt",
+        "ratt": false,
+        "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen ut ur pappret går fältet moturs runt ledaren."
+      },
+      {
+        "txt": "nedåt",
+        "ratt": false,
+        "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen ut ur pappret går fältet moturs runt ledaren."
+      },
+      {
+        "txt": "in i pappret",
+        "ratt": false,
+        "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."
+      },
+      {
+        "txt": "ut ur pappret",
+        "ratt": false,
+        "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."
+      }
+    ],
     "traningsniva": 1
   },
   {
@@ -18295,7 +18326,38 @@ window.BANK2 = [
     "familjTidigare": [
       "Riktningsfrågor: magnetfält kring rak ledare"
     ],
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Det är motsatt riktning. Med strömmen in i pappret går fältet medurs runt ledaren."}, {"txt": "vänster", "ratt": true}, {"txt": "uppåt", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen in i pappret går fältet medurs runt ledaren."}, {"txt": "nedåt", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen in i pappret går fältet medurs runt ledaren."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}],
+    "alternativ": [
+      {
+        "txt": "höger",
+        "ratt": false,
+        "kommentar": "Det är motsatt riktning. Med strömmen in i pappret går fältet medurs runt ledaren."
+      },
+      {
+        "txt": "vänster",
+        "ratt": true,
+        "kommentar": "Fältet går medurs runt ledaren, alltså åt vänster under den."
+      },
+      {
+        "txt": "uppåt",
+        "ratt": false,
+        "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen in i pappret går fältet medurs runt ledaren."
+      },
+      {
+        "txt": "nedåt",
+        "ratt": false,
+        "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen in i pappret går fältet medurs runt ledaren."
+      },
+      {
+        "txt": "in i pappret",
+        "ratt": false,
+        "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."
+      },
+      {
+        "txt": "ut ur pappret",
+        "ratt": false,
+        "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."
+      }
+    ],
     "traningsniva": 1
   },
   {
@@ -18326,7 +18388,38 @@ window.BANK2 = [
     "familjTidigare": [
       "Riktningsfrågor: magnetfält kring rak ledare"
     ],
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen ut ur pappret går fältet moturs runt ledaren."}, {"txt": "vänster", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen ut ur pappret går fältet moturs runt ledaren."}, {"txt": "uppåt", "ratt": false, "kommentar": "Det är motsatt riktning. Med strömmen ut ur pappret går fältet moturs runt ledaren."}, {"txt": "nedåt", "ratt": true}, {"txt": "in i pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}],
+    "alternativ": [
+      {
+        "txt": "höger",
+        "ratt": false,
+        "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen ut ur pappret går fältet moturs runt ledaren."
+      },
+      {
+        "txt": "vänster",
+        "ratt": false,
+        "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen ut ur pappret går fältet moturs runt ledaren."
+      },
+      {
+        "txt": "uppåt",
+        "ratt": false,
+        "kommentar": "Det är motsatt riktning. Med strömmen ut ur pappret går fältet moturs runt ledaren."
+      },
+      {
+        "txt": "nedåt",
+        "ratt": true,
+        "kommentar": "Fältet går moturs runt ledaren, alltså nedåt till vänster om den."
+      },
+      {
+        "txt": "in i pappret",
+        "ratt": false,
+        "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."
+      },
+      {
+        "txt": "ut ur pappret",
+        "ratt": false,
+        "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."
+      }
+    ],
     "traningsniva": 1
   },
   {
@@ -18357,7 +18450,38 @@ window.BANK2 = [
     "familjTidigare": [
       "Riktningsfrågor: magnetfält kring rak ledare"
     ],
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen in i pappret går fältet medurs runt ledaren."}, {"txt": "vänster", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen in i pappret går fältet medurs runt ledaren."}, {"txt": "uppåt", "ratt": false, "kommentar": "Det är motsatt riktning. Med strömmen in i pappret går fältet medurs runt ledaren."}, {"txt": "nedåt", "ratt": true}, {"txt": "in i pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}],
+    "alternativ": [
+      {
+        "txt": "höger",
+        "ratt": false,
+        "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen in i pappret går fältet medurs runt ledaren."
+      },
+      {
+        "txt": "vänster",
+        "ratt": false,
+        "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen in i pappret går fältet medurs runt ledaren."
+      },
+      {
+        "txt": "uppåt",
+        "ratt": false,
+        "kommentar": "Det är motsatt riktning. Med strömmen in i pappret går fältet medurs runt ledaren."
+      },
+      {
+        "txt": "nedåt",
+        "ratt": true,
+        "kommentar": "Fältet går medurs runt ledaren, alltså nedåt till höger om den."
+      },
+      {
+        "txt": "in i pappret",
+        "ratt": false,
+        "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."
+      },
+      {
+        "txt": "ut ur pappret",
+        "ratt": false,
+        "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."
+      }
+    ],
     "traningsniva": 1
   },
   {
@@ -18388,7 +18512,38 @@ window.BANK2 = [
     "familjTidigare": [
       "Riktningsfrågor: magnetfält kring rak ledare"
     ],
-    "alternativ": [{"txt": "höger", "ratt": true}, {"txt": "vänster", "ratt": false, "kommentar": "Det är motsatt riktning. Med strömmen ut ur pappret går fältet moturs runt ledaren."}, {"txt": "uppåt", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen ut ur pappret går fältet moturs runt ledaren."}, {"txt": "nedåt", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen ut ur pappret går fältet moturs runt ledaren."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}],
+    "alternativ": [
+      {
+        "txt": "höger",
+        "ratt": true,
+        "kommentar": "Fältet går moturs runt ledaren, alltså åt höger under den."
+      },
+      {
+        "txt": "vänster",
+        "ratt": false,
+        "kommentar": "Det är motsatt riktning. Med strömmen ut ur pappret går fältet moturs runt ledaren."
+      },
+      {
+        "txt": "uppåt",
+        "ratt": false,
+        "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen ut ur pappret går fältet moturs runt ledaren."
+      },
+      {
+        "txt": "nedåt",
+        "ratt": false,
+        "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen ut ur pappret går fältet moturs runt ledaren."
+      },
+      {
+        "txt": "in i pappret",
+        "ratt": false,
+        "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."
+      },
+      {
+        "txt": "ut ur pappret",
+        "ratt": false,
+        "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."
+      }
+    ],
     "traningsniva": 1
   },
   {
@@ -18419,7 +18574,38 @@ window.BANK2 = [
     "familjTidigare": [
       "Riktningsfrågor: magnetfält kring rak ledare"
     ],
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen in i pappret går fältet medurs runt ledaren."}, {"txt": "vänster", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen in i pappret går fältet medurs runt ledaren."}, {"txt": "uppåt", "ratt": true}, {"txt": "nedåt", "ratt": false, "kommentar": "Det är motsatt riktning. Med strömmen in i pappret går fältet medurs runt ledaren."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}],
+    "alternativ": [
+      {
+        "txt": "höger",
+        "ratt": false,
+        "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen in i pappret går fältet medurs runt ledaren."
+      },
+      {
+        "txt": "vänster",
+        "ratt": false,
+        "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen in i pappret går fältet medurs runt ledaren."
+      },
+      {
+        "txt": "uppåt",
+        "ratt": true,
+        "kommentar": "Fältet går medurs runt ledaren, alltså uppåt till vänster om den."
+      },
+      {
+        "txt": "nedåt",
+        "ratt": false,
+        "kommentar": "Det är motsatt riktning. Med strömmen in i pappret går fältet medurs runt ledaren."
+      },
+      {
+        "txt": "in i pappret",
+        "ratt": false,
+        "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."
+      },
+      {
+        "txt": "ut ur pappret",
+        "ratt": false,
+        "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."
+      }
+    ],
     "traningsniva": 1
   },
   {
@@ -18450,7 +18636,38 @@ window.BANK2 = [
     "familjTidigare": [
       "Riktningsfrågor: magnetfält kring rak ledare"
     ],
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen ut ur pappret går fältet moturs runt ledaren."}, {"txt": "vänster", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen ut ur pappret går fältet moturs runt ledaren."}, {"txt": "uppåt", "ratt": true}, {"txt": "nedåt", "ratt": false, "kommentar": "Det är motsatt riktning. Med strömmen ut ur pappret går fältet moturs runt ledaren."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}],
+    "alternativ": [
+      {
+        "txt": "höger",
+        "ratt": false,
+        "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen ut ur pappret går fältet moturs runt ledaren."
+      },
+      {
+        "txt": "vänster",
+        "ratt": false,
+        "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen ut ur pappret går fältet moturs runt ledaren."
+      },
+      {
+        "txt": "uppåt",
+        "ratt": true,
+        "kommentar": "Fältet går moturs runt ledaren, alltså uppåt till höger om den."
+      },
+      {
+        "txt": "nedåt",
+        "ratt": false,
+        "kommentar": "Det är motsatt riktning. Med strömmen ut ur pappret går fältet moturs runt ledaren."
+      },
+      {
+        "txt": "in i pappret",
+        "ratt": false,
+        "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."
+      },
+      {
+        "txt": "ut ur pappret",
+        "ratt": false,
+        "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."
+      }
+    ],
     "traningsniva": 1
   },
   {
@@ -18481,7 +18698,38 @@ window.BANK2 = [
     "familjTidigare": [
       "Riktningsfrågor: magnetfält kring rak ledare"
     ],
-    "alternativ": [{"txt": "höger", "ratt": true}, {"txt": "vänster", "ratt": false, "kommentar": "Det är motsatt riktning. Med strömmen in i pappret går fältet medurs runt ledaren."}, {"txt": "uppåt", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen in i pappret går fältet medurs runt ledaren."}, {"txt": "nedåt", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen in i pappret går fältet medurs runt ledaren."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}],
+    "alternativ": [
+      {
+        "txt": "höger",
+        "ratt": true,
+        "kommentar": "Fältet går medurs runt ledaren, alltså åt höger ovanför den."
+      },
+      {
+        "txt": "vänster",
+        "ratt": false,
+        "kommentar": "Det är motsatt riktning. Med strömmen in i pappret går fältet medurs runt ledaren."
+      },
+      {
+        "txt": "uppåt",
+        "ratt": false,
+        "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen in i pappret går fältet medurs runt ledaren."
+      },
+      {
+        "txt": "nedåt",
+        "ratt": false,
+        "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen in i pappret går fältet medurs runt ledaren."
+      },
+      {
+        "txt": "in i pappret",
+        "ratt": false,
+        "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."
+      },
+      {
+        "txt": "ut ur pappret",
+        "ratt": false,
+        "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."
+      }
+    ],
     "traningsniva": 1
   },
   {
@@ -18515,7 +18763,8 @@ window.BANK2 = [
     "alternativ": [
       {
         "txt": "ut ur pappret",
-        "ratt": true
+        "ratt": true,
+        "kommentar": "Fältet går moturs runt ledaren. Då pekar högertummen mot dig."
       },
       {
         "txt": "in i pappret",
@@ -18581,7 +18830,8 @@ window.BANK2 = [
       },
       {
         "txt": "D",
-        "ratt": true
+        "ratt": true,
+        "kommentar": "Fältet går medurs runt ledaren. D ligger till vänster, där fältet går uppåt."
       }
     ],
     "traningsniva": 1
@@ -18617,7 +18867,8 @@ window.BANK2 = [
     "alternativ": [
       {
         "txt": "nedåt i P och uppåt i Q",
-        "ratt": true
+        "ratt": true,
+        "kommentar": "Fältet går moturs runt ledaren: nedåt på vänster sida och uppåt på höger sida."
       },
       {
         "txt": "uppåt i P och nedåt i Q",
@@ -18668,7 +18919,8 @@ window.BANK2 = [
     "alternativ": [
       {
         "txt": "in i pappret",
-        "ratt": true
+        "ratt": true,
+        "kommentar": "Fältet går medurs runt ledaren. Då pekar högertummen bort från dig."
       },
       {
         "txt": "ut ur pappret",
@@ -18729,7 +18981,8 @@ window.BANK2 = [
       },
       {
         "txt": "C",
-        "ratt": true
+        "ratt": true,
+        "kommentar": "Fältet går moturs runt ledaren. C ligger under den, där fältet går åt höger."
       },
       {
         "txt": "D",
@@ -18771,7 +19024,8 @@ window.BANK2 = [
     "alternativ": [
       {
         "txt": "åt höger i P och åt vänster i Q",
-        "ratt": true
+        "ratt": true,
+        "kommentar": "Fältet går medurs runt ledaren: åt höger ovanför och åt vänster under."
       },
       {
         "txt": "åt vänster i P och åt höger i Q",
@@ -18822,7 +19076,8 @@ window.BANK2 = [
     "alternativ": [
       {
         "txt": "ut ur pappret",
-        "ratt": true
+        "ratt": true,
+        "kommentar": "Nedåt till vänster om ledaren betyder ett moturs fält. Då går strömmen mot dig."
       },
       {
         "txt": "in i pappret",
@@ -18873,7 +19128,8 @@ window.BANK2 = [
     "alternativ": [
       {
         "txt": "Det ändras från höger till vänster.",
-        "ratt": true
+        "ratt": true,
+        "kommentar": "När strömmen vänds byter fältet från medurs till moturs."
       },
       {
         "txt": "Det ändras från vänster till höger.",
@@ -20387,7 +20643,38 @@ window.BANK2 = [
     "familjTidigare": [
       "Riktningsfrågor för spolar och strömslingor"
     ],
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "vänster", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "uppåt", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "nedåt", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Moturs ström ger ett fält ut ur pappret i mitten."}, {"txt": "ut ur pappret", "ratt": true}],
+    "alternativ": [
+      {
+        "txt": "höger",
+        "ratt": false,
+        "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."
+      },
+      {
+        "txt": "vänster",
+        "ratt": false,
+        "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."
+      },
+      {
+        "txt": "uppåt",
+        "ratt": false,
+        "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."
+      },
+      {
+        "txt": "nedåt",
+        "ratt": false,
+        "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."
+      },
+      {
+        "txt": "in i pappret",
+        "ratt": false,
+        "kommentar": "Moturs ström ger ett fält ut ur pappret i mitten."
+      },
+      {
+        "txt": "ut ur pappret",
+        "ratt": true,
+        "kommentar": "Låt höger hands fingrar följa strömmen moturs. Då pekar tummen mot dig."
+      }
+    ],
     "traningsniva": 1
   },
   {
@@ -20419,7 +20706,38 @@ window.BANK2 = [
     "familjTidigare": [
       "Riktningsfrågor för spolar och strömslingor"
     ],
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "vänster", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "uppåt", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "nedåt", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "in i pappret", "ratt": true}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Medurs ström ger ett fält in i pappret i mitten."}],
+    "alternativ": [
+      {
+        "txt": "höger",
+        "ratt": false,
+        "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."
+      },
+      {
+        "txt": "vänster",
+        "ratt": false,
+        "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."
+      },
+      {
+        "txt": "uppåt",
+        "ratt": false,
+        "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."
+      },
+      {
+        "txt": "nedåt",
+        "ratt": false,
+        "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."
+      },
+      {
+        "txt": "in i pappret",
+        "ratt": true,
+        "kommentar": "Låt höger hands fingrar följa strömmen medurs. Då pekar tummen bort från dig."
+      },
+      {
+        "txt": "ut ur pappret",
+        "ratt": false,
+        "kommentar": "Medurs ström ger ett fält in i pappret i mitten."
+      }
+    ],
     "traningsniva": 1
   },
   {
@@ -20451,7 +20769,38 @@ window.BANK2 = [
     "familjTidigare": [
       "Riktningsfrågor för spolar och strömslingor"
     ],
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "vänster", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "uppåt", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "nedåt", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Moturs ström ger ett fält ut ur pappret i mitten."}, {"txt": "ut ur pappret", "ratt": true}],
+    "alternativ": [
+      {
+        "txt": "höger",
+        "ratt": false,
+        "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."
+      },
+      {
+        "txt": "vänster",
+        "ratt": false,
+        "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."
+      },
+      {
+        "txt": "uppåt",
+        "ratt": false,
+        "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."
+      },
+      {
+        "txt": "nedåt",
+        "ratt": false,
+        "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."
+      },
+      {
+        "txt": "in i pappret",
+        "ratt": false,
+        "kommentar": "Moturs ström ger ett fält ut ur pappret i mitten."
+      },
+      {
+        "txt": "ut ur pappret",
+        "ratt": true,
+        "kommentar": "Fingrarna följer strömmen moturs, och tummen visar fältet mot dig."
+      }
+    ],
     "traningsniva": 1
   },
   {
@@ -20483,7 +20832,38 @@ window.BANK2 = [
     "familjTidigare": [
       "Riktningsfrågor för spolar och strömslingor"
     ],
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "vänster", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "uppåt", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "nedåt", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "in i pappret", "ratt": true}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Medurs ström ger ett fält in i pappret i mitten."}],
+    "alternativ": [
+      {
+        "txt": "höger",
+        "ratt": false,
+        "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."
+      },
+      {
+        "txt": "vänster",
+        "ratt": false,
+        "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."
+      },
+      {
+        "txt": "uppåt",
+        "ratt": false,
+        "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."
+      },
+      {
+        "txt": "nedåt",
+        "ratt": false,
+        "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."
+      },
+      {
+        "txt": "in i pappret",
+        "ratt": true,
+        "kommentar": "Fingrarna följer strömmen medurs, och tummen visar fältet bort från dig."
+      },
+      {
+        "txt": "ut ur pappret",
+        "ratt": false,
+        "kommentar": "Medurs ström ger ett fält in i pappret i mitten."
+      }
+    ],
     "traningsniva": 1
   },
   {
@@ -20516,7 +20896,38 @@ window.BANK2 = [
     "familjTidigare": [
       "Riktningsfrågor för spolar och strömslingor"
     ],
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "vänster", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "uppåt", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "nedåt", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Moturs ström ger ett fält ut ur pappret i mitten."}, {"txt": "ut ur pappret", "ratt": true}],
+    "alternativ": [
+      {
+        "txt": "höger",
+        "ratt": false,
+        "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."
+      },
+      {
+        "txt": "vänster",
+        "ratt": false,
+        "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."
+      },
+      {
+        "txt": "uppåt",
+        "ratt": false,
+        "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."
+      },
+      {
+        "txt": "nedåt",
+        "ratt": false,
+        "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."
+      },
+      {
+        "txt": "in i pappret",
+        "ratt": false,
+        "kommentar": "Moturs ström ger ett fält ut ur pappret i mitten."
+      },
+      {
+        "txt": "ut ur pappret",
+        "ratt": true,
+        "kommentar": "Moturs ström ger ett fält mot dig genom spolens mitt."
+      }
+    ],
     "traningsniva": 1
   },
   {
@@ -20548,7 +20959,38 @@ window.BANK2 = [
     "familjTidigare": [
       "Riktningsfrågor för spolar och strömslingor"
     ],
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "vänster", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "uppåt", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "nedåt", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "in i pappret", "ratt": true}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Medurs ström ger ett fält in i pappret i mitten."}],
+    "alternativ": [
+      {
+        "txt": "höger",
+        "ratt": false,
+        "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."
+      },
+      {
+        "txt": "vänster",
+        "ratt": false,
+        "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."
+      },
+      {
+        "txt": "uppåt",
+        "ratt": false,
+        "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."
+      },
+      {
+        "txt": "nedåt",
+        "ratt": false,
+        "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."
+      },
+      {
+        "txt": "in i pappret",
+        "ratt": true,
+        "kommentar": "Medurs ström ger ett fält bort från dig genom öppningen."
+      },
+      {
+        "txt": "ut ur pappret",
+        "ratt": false,
+        "kommentar": "Medurs ström ger ett fält in i pappret i mitten."
+      }
+    ],
     "traningsniva": 1
   },
   {
@@ -20580,7 +21022,38 @@ window.BANK2 = [
     "familjTidigare": [
       "Riktningsfrågor för spolar och strömslingor"
     ],
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "vänster", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "uppåt", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "nedåt", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Moturs ström ger ett fält ut ur pappret i mitten."}, {"txt": "ut ur pappret", "ratt": true}],
+    "alternativ": [
+      {
+        "txt": "höger",
+        "ratt": false,
+        "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."
+      },
+      {
+        "txt": "vänster",
+        "ratt": false,
+        "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."
+      },
+      {
+        "txt": "uppåt",
+        "ratt": false,
+        "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."
+      },
+      {
+        "txt": "nedåt",
+        "ratt": false,
+        "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."
+      },
+      {
+        "txt": "in i pappret",
+        "ratt": false,
+        "kommentar": "Moturs ström ger ett fält ut ur pappret i mitten."
+      },
+      {
+        "txt": "ut ur pappret",
+        "ratt": true,
+        "kommentar": "Moturs ström ger ett fält som kommer ut mot dig i slingans mitt."
+      }
+    ],
     "traningsniva": 1
   },
   {
@@ -20612,7 +21085,38 @@ window.BANK2 = [
     "familjTidigare": [
       "Riktningsfrågor för spolar och strömslingor"
     ],
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "vänster", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "uppåt", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "nedåt", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "in i pappret", "ratt": true}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Medurs ström ger ett fält in i pappret i mitten."}],
+    "alternativ": [
+      {
+        "txt": "höger",
+        "ratt": false,
+        "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."
+      },
+      {
+        "txt": "vänster",
+        "ratt": false,
+        "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."
+      },
+      {
+        "txt": "uppåt",
+        "ratt": false,
+        "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."
+      },
+      {
+        "txt": "nedåt",
+        "ratt": false,
+        "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."
+      },
+      {
+        "txt": "in i pappret",
+        "ratt": true,
+        "kommentar": "Medurs ström ger ett fält som går bort från dig i slingans mitt."
+      },
+      {
+        "txt": "ut ur pappret",
+        "ratt": false,
+        "kommentar": "Medurs ström ger ett fält in i pappret i mitten."
+      }
+    ],
     "traningsniva": 1
   },
   {
@@ -20958,7 +21462,7 @@ window.BANK2 = [
     "niva": "C",
     "typ": "avgöra om en coilända är nordpol eller sydpol",
     "poang": "(1/2/0)",
-    "t": "<p>Du ser rakt mot en strömslinga. Strömmen går moturs sedd från dig.</p><span class=\"fig smal\"><svg viewBox=\"0 0 360 230\" width=\"420\" height=\"268\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Strömslinga sedd framifrån med strömmen moturs\" xmlns=\"http://www.w3.org/2000/svg\"><title>Strömslinga sedd framifrån med strömmen moturs</title><rect x=\"10\" y=\"10\" width=\"340\" height=\"210\" rx=\"14\" fill=\"#fff\" stroke=\"#E5E7EB\"/><circle cx=\"180\" cy=\"115\" r=\"66\" fill=\"none\" stroke=\"#b87333\" stroke-width=\"8\"/><polygon points=\"233.0,155.3 227.6,173.9 214.4,160.7\" fill=\"#b54b42\"/><polygon points=\"139.7,168.0 121.1,162.6 134.3,149.4\" fill=\"#b54b42\"/><polygon points=\"127.0,74.7 132.4,56.1 145.6,69.3\" fill=\"#b54b42\"/><polygon points=\"220.3,62.0 238.9,67.4 225.7,80.6\" fill=\"#b54b42\"/><text x=\"268\" y=\"122\" font-family=\"Arial, sans-serif\" font-size=\"20\" font-weight=\"bold\" fill=\"#b54b42\" text-anchor=\"middle\">I</text><circle cx=\"180\" cy=\"115\" r=\"5\" fill=\"#24262b\"/><text x=\"192\" y=\"107\" font-family=\"Arial, sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#24262b\">P</text></svg></span><p>Antag att strömriktningen i figuren vänds. Vilken magnetisk pol får då sidan som vetter mot dig: <strong>nordpol</strong> eller <strong>sydpol</strong>?</p>",
+    "t": "<p>Du ser rakt mot en strömslinga. Strömmen går moturs sedd från dig.</p><span class=\"fig smal\"><svg viewBox=\"0 0 360 230\" width=\"420\" height=\"268\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Strömslinga sedd framifrån med strömmen moturs\" xmlns=\"http://www.w3.org/2000/svg\"><title>Strömslinga sedd framifrån med strömmen moturs</title><rect x=\"10\" y=\"10\" width=\"340\" height=\"210\" rx=\"14\" fill=\"#fff\" stroke=\"#E5E7EB\"/><circle cx=\"180\" cy=\"115\" r=\"66\" fill=\"none\" stroke=\"#b87333\" stroke-width=\"8\"/><polygon points=\"233.0,155.3 227.6,173.9 214.4,160.7\" fill=\"#b54b42\"/><polygon points=\"139.7,168.0 121.1,162.6 134.3,149.4\" fill=\"#b54b42\"/><polygon points=\"127.0,74.7 132.4,56.1 145.6,69.3\" fill=\"#b54b42\"/><polygon points=\"220.3,62.0 238.9,67.4 225.7,80.6\" fill=\"#b54b42\"/><text x=\"268\" y=\"122\" font-family=\"Arial, sans-serif\" font-size=\"20\" font-weight=\"bold\" fill=\"#b54b42\" text-anchor=\"middle\">I</text><circle cx=\"180\" cy=\"115\" r=\"5\" fill=\"#24262b\"/><text x=\"192\" y=\"107\" font-family=\"Arial, sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#24262b\">P</text></svg></span><p>Anta att strömriktningen i figuren vänds. Vilken magnetisk pol får då sidan som vetter mot dig: <strong>nordpol</strong> eller <strong>sydpol</strong>?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Strömmen vänds</p><p>Den går då medurs sedd från dig.</p></li><li><p class=\"facit-rubrik\">Högerhandsregeln för en slinga</p><p>Fingrarna böjs medurs längs strömmen. Tummen pekar då bort från dig, in i pappret.</p><p>Vid sydpolen går fältlinjerna in i slingan.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sidan mot dig blir en sydpol.</p></div>",
     "familj": "Spolens nordpol och sydpol",
     "familjNyckel": "magnetism__riktningsfragor_for_spolar_och_stromslingor",
@@ -20991,7 +21495,7 @@ window.BANK2 = [
     "niva": "C",
     "typ": "avgöra om en coilända är nordpol eller sydpol",
     "poang": "(1/2/0)",
-    "t": "<p>Du ser rakt mot en strömslinga. Strömmen går medurs sedd från dig.</p><span class=\"fig smal\"><svg viewBox=\"0 0 360 230\" width=\"420\" height=\"268\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Strömslinga sedd framifrån med strömmen medurs\" xmlns=\"http://www.w3.org/2000/svg\"><title>Strömslinga sedd framifrån med strömmen medurs</title><rect x=\"10\" y=\"10\" width=\"340\" height=\"210\" rx=\"14\" fill=\"#fff\" stroke=\"#E5E7EB\"/><circle cx=\"180\" cy=\"115\" r=\"66\" fill=\"none\" stroke=\"#b87333\" stroke-width=\"8\"/><polygon points=\"220.3,168.0 225.7,149.4 238.9,162.6\" fill=\"#b54b42\"/><polygon points=\"127.0,155.3 145.6,160.7 132.4,173.9\" fill=\"#b54b42\"/><polygon points=\"139.7,62.0 134.3,80.6 121.1,67.4\" fill=\"#b54b42\"/><polygon points=\"233.0,74.7 214.4,69.3 227.6,56.1\" fill=\"#b54b42\"/><text x=\"268\" y=\"122\" font-family=\"Arial, sans-serif\" font-size=\"20\" font-weight=\"bold\" fill=\"#b54b42\" text-anchor=\"middle\">I</text><circle cx=\"180\" cy=\"115\" r=\"5\" fill=\"#24262b\"/><text x=\"192\" y=\"107\" font-family=\"Arial, sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#24262b\">P</text></svg></span><p>Antag att strömriktningen i figuren vänds. Vilken magnetisk pol får då sidan som vetter mot dig: <strong>nordpol</strong> eller <strong>sydpol</strong>?</p>",
+    "t": "<p>Du ser rakt mot en strömslinga. Strömmen går medurs sedd från dig.</p><span class=\"fig smal\"><svg viewBox=\"0 0 360 230\" width=\"420\" height=\"268\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Strömslinga sedd framifrån med strömmen medurs\" xmlns=\"http://www.w3.org/2000/svg\"><title>Strömslinga sedd framifrån med strömmen medurs</title><rect x=\"10\" y=\"10\" width=\"340\" height=\"210\" rx=\"14\" fill=\"#fff\" stroke=\"#E5E7EB\"/><circle cx=\"180\" cy=\"115\" r=\"66\" fill=\"none\" stroke=\"#b87333\" stroke-width=\"8\"/><polygon points=\"220.3,168.0 225.7,149.4 238.9,162.6\" fill=\"#b54b42\"/><polygon points=\"127.0,155.3 145.6,160.7 132.4,173.9\" fill=\"#b54b42\"/><polygon points=\"139.7,62.0 134.3,80.6 121.1,67.4\" fill=\"#b54b42\"/><polygon points=\"233.0,74.7 214.4,69.3 227.6,56.1\" fill=\"#b54b42\"/><text x=\"268\" y=\"122\" font-family=\"Arial, sans-serif\" font-size=\"20\" font-weight=\"bold\" fill=\"#b54b42\" text-anchor=\"middle\">I</text><circle cx=\"180\" cy=\"115\" r=\"5\" fill=\"#24262b\"/><text x=\"192\" y=\"107\" font-family=\"Arial, sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#24262b\">P</text></svg></span><p>Anta att strömriktningen i figuren vänds. Vilken magnetisk pol får då sidan som vetter mot dig: <strong>nordpol</strong> eller <strong>sydpol</strong>?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Strömmen vänds</p><p>Den går då moturs sedd från dig.</p></li><li><p class=\"facit-rubrik\">Högerhandsregeln för en slinga</p><p>Fingrarna böjs moturs längs strömmen. Tummen pekar då mot dig, ut ur pappret.</p><p>Vid nordpolen går fältlinjerna ut ur slingan.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sidan mot dig blir en nordpol.</p></div>",
     "familj": "Spolens nordpol och sydpol",
     "familjNyckel": "magnetism__riktningsfragor_for_spolar_och_stromslingor",
@@ -24227,7 +24731,8 @@ window.BANK2 = [
     "alternativ": [
       {
         "txt": "Stjärnan med 9 000 K",
-        "ratt": true
+        "ratt": true,
+        "kommentar": "Högre temperatur ger kortare våglängd enligt Wiens lag."
       },
       {
         "txt": "Stjärnan med 4 500 K",
@@ -24482,7 +24987,8 @@ window.BANK2 = [
     "alternativ": [
       {
         "txt": "En vit dvärg",
-        "ratt": true
+        "ratt": true,
+        "kommentar": "Kvar blir stjärnans lilla heta kärna, där fusionen har upphört."
       },
       {
         "txt": "En neutronstjärna",
@@ -24593,7 +25099,8 @@ window.BANK2 = [
     "alternativ": [
       {
         "txt": "Galaxen rör sig bort från oss",
-        "ratt": true
+        "ratt": true,
+        "kommentar": "Alla linjer har flyttats mot längre våglängder, alltså rödförskjutning."
       },
       {
         "txt": "Galaxen rör sig mot oss",
@@ -24743,7 +25250,8 @@ window.BANK2 = [
     "alternativ": [
       {
         "txt": "Mörk energi",
-        "ratt": true
+        "ratt": true,
+        "kommentar": "Den driver på expansionen, medan materia bromsar den."
       },
       {
         "txt": "Mörk materia",
@@ -25802,7 +26310,7 @@ window.BANK2 = [
     "niva": "C",
     "poang": "(0/3/0)",
     "typ": "bestämma största synavstånd från magnitudskillnad och omvandla AU till parsec, ur text, sökt avstånd",
-    "t": "<p>Solen har apparent magnitud −26,74 på avståndet 1 AU. Antag att den svagaste ljuskälla som kan ses med blotta ögat har apparent magnitud +6,0.</p><p>Hur långt från solen skulle en observatör som mest kunna vara och fortfarande se den med blotta ögat?</p>",
+    "t": "<p>Solen har apparent magnitud −26,74 på avståndet 1 AU. Anta att den svagaste ljuskälla som kan ses med blotta ögat har apparent magnitud +6,0.</p><p>Hur långt från solen skulle en observatör som mest kunna vara och fortfarande se den med blotta ögat?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma stjärna på två avstånd: \\(m_2-m_1=5\\lg\\dfrac{d_2}{d_1}\\)</p><div class=\"facit-matte\">\\[\\lg\\frac{d_2}{d_1}=\\frac{6{,}0-(-26{,}74)}{5}=6{,}548\\]</div><div class=\"facit-matte\">\\[\\frac{d_2}{d_1}=10^{6{,}548}\\approx3{,}532\\cdot10^6\\]</div></li><li><p class=\"facit-rubrik\">Räkna om från AU till meter och parsec</p><div class=\"facit-matte\">\\[d_2=3{,}532\\cdot10^6\\cdot1{,}496\\cdot10^{11}\\approx5{,}284\\cdot10^{17}\\ \\mathrm{m}\\]</div><div class=\"facit-matte\">\\[d_2=\\frac{5{,}284\\cdot10^{17}}{3{,}086\\cdot10^{16}}\\approx17{,}1\\ \\mathrm{pc}\\]</div></li><li><p class=\"facit-rubrik\">Räkna om till ljusår: \\(1~\\text{pc}=3{,}26~\\text{ljusår}\\)</p><div class=\"facit-matte\">\\[d_2=17{,}12\\cdot3{,}26\\approx55{,}8~\\text{ljusår}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Solen syns på avstånd upp till 17,1 pc, vilket är 55,8 ljusår.</p></div>",
     "familj": "Apparent och absolut magnitud",
     "formaga": [
@@ -26992,7 +27500,8 @@ window.BANK2 = [
     "alternativ": [
       {
         "txt": "Canopus, Vega, Altair, Sigma Draconis",
-        "ratt": true
+        "ratt": true,
+        "kommentar": "Flödet beror på radie, temperatur och avstånd, och Canopus stora radie väger tyngst."
       },
       {
         "txt": "Vega, Altair, Canopus, Sigma Draconis",
@@ -29858,7 +30367,8 @@ window.BANK2 = [
         "alternativ": [
           {
             "txt": "Huvudserien – stjärnorna fusionerar väte till helium i kärnan",
-            "ratt": true
+            "ratt": true,
+            "kommentar": "De flesta stjärnor ligger där, eftersom vätefusionen är den längsta delen av livet."
           },
           {
             "txt": "Jättegrenen – stjärnorna har slut på väte",
@@ -33234,7 +33744,8 @@ window.BANK2 = [
       },
       {
         "txt": "Medurs.",
-        "ratt": true
+        "ratt": true,
+        "kommentar": "Flödet ut ur bilden ökar. Strömmen ger ett fält in i bilden, och det kräver medurs ström."
       },
       {
         "txt": "Ingen ström eftersom magnetfältet är konstant.",
@@ -33320,7 +33831,8 @@ window.BANK2 = [
       },
       {
         "txt": "In i bilden under hela förändringen.",
-        "ratt": true
+        "ratt": true,
+        "kommentar": "Flödet ändras hela tiden i riktning ut ur bilden, och strömmens fält motverkar det."
       },
       {
         "txt": "Inget fält, eftersom start- och slutvärdena är lika stora.",
@@ -33360,7 +33872,8 @@ window.BANK2 = [
     "alternativ": [
       {
         "txt": "Här skapar strömmen ett fält ut ur bilden som motverkar minskningen.",
-        "ratt": true
+        "ratt": true,
+        "kommentar": "Lenz lag gäller ändringen. När fältet minskar försöker strömmen hålla kvar det."
       },
       {
         "txt": "Mira har rätt: slingans fält måste vara in i bilden.",
@@ -33426,7 +33939,8 @@ window.BANK2 = [
       },
       {
         "txt": "Medurs – ingen ström – moturs.",
-        "ratt": true
+        "ratt": true,
+        "kommentar": "Flödet ökar först, är sedan konstant och minskar till sist."
       }
     ],
     "familjNyckel": "induktion__riktningsfragor_inducerad_strom_enligt_lenz_lag",
@@ -33466,7 +33980,8 @@ window.BANK2 = [
       },
       {
         "txt": "Låt fältet öka i stället för att minska.",
-        "ratt": true
+        "ratt": true,
+        "kommentar": "Strömmens riktning beror på om flödet ökar eller minskar."
       },
       {
         "txt": "Låt fältet minska dubbelt så snabbt.",
@@ -33774,7 +34289,38 @@ window.BANK2 = [
     "familjTidigare": [
       "Jordens magnetfält och kompass"
     ],
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Fältlinjerna går ut från nordpolen. Till vänster om N pekar fältet därför åt vänster."}, {"txt": "vänster", "ratt": true}, {"txt": "uppåt", "ratt": false, "kommentar": "P ligger på magnetens axel, så fältet pekar längs axeln."}, {"txt": "nedåt", "ratt": false, "kommentar": "P ligger på magnetens axel, så fältet pekar längs axeln."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Fältet ligger i pappersplanet här."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Fältet ligger i pappersplanet här."}],
+    "alternativ": [
+      {
+        "txt": "höger",
+        "ratt": false,
+        "kommentar": "Fältlinjerna går ut från nordpolen. Till vänster om N pekar fältet därför åt vänster."
+      },
+      {
+        "txt": "vänster",
+        "ratt": true,
+        "kommentar": "Fältet går ut från nordpolen, som ligger närmast kompassen."
+      },
+      {
+        "txt": "uppåt",
+        "ratt": false,
+        "kommentar": "P ligger på magnetens axel, så fältet pekar längs axeln."
+      },
+      {
+        "txt": "nedåt",
+        "ratt": false,
+        "kommentar": "P ligger på magnetens axel, så fältet pekar längs axeln."
+      },
+      {
+        "txt": "in i pappret",
+        "ratt": false,
+        "kommentar": "Fältet ligger i pappersplanet här."
+      },
+      {
+        "txt": "ut ur pappret",
+        "ratt": false,
+        "kommentar": "Fältet ligger i pappersplanet här."
+      }
+    ],
     "traningsniva": 1
   },
   {
@@ -33805,7 +34351,38 @@ window.BANK2 = [
     "geogebra": false,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Fältlinjerna går in i sydpolen. Till höger om S pekar fältet därför åt vänster, mot S."}, {"txt": "vänster", "ratt": true}, {"txt": "uppåt", "ratt": false, "kommentar": "P ligger på magnetens axel, så fältet pekar längs axeln."}, {"txt": "nedåt", "ratt": false, "kommentar": "P ligger på magnetens axel, så fältet pekar längs axeln."}, {"txt": "in i bilden", "ratt": false, "kommentar": "Kompassen ligger i bildens plan och pekar längs fältet där."}, {"txt": "ut ur bilden", "ratt": false, "kommentar": "Kompassen ligger i bildens plan och pekar längs fältet där."}]
+    "alternativ": [
+      {
+        "txt": "höger",
+        "ratt": false,
+        "kommentar": "Fältlinjerna går in i sydpolen. Till höger om S pekar fältet därför åt vänster, mot S."
+      },
+      {
+        "txt": "vänster",
+        "ratt": true,
+        "kommentar": "Fältet går in mot sydpolen, som ligger till vänster om kompassen."
+      },
+      {
+        "txt": "uppåt",
+        "ratt": false,
+        "kommentar": "P ligger på magnetens axel, så fältet pekar längs axeln."
+      },
+      {
+        "txt": "nedåt",
+        "ratt": false,
+        "kommentar": "P ligger på magnetens axel, så fältet pekar längs axeln."
+      },
+      {
+        "txt": "in i bilden",
+        "ratt": false,
+        "kommentar": "Kompassen ligger i bildens plan och pekar längs fältet där."
+      },
+      {
+        "txt": "ut ur bilden",
+        "ratt": false,
+        "kommentar": "Kompassen ligger i bildens plan och pekar längs fältet där."
+      }
+    ]
   },
   {
     "id": "3.231",
@@ -33835,7 +34412,38 @@ window.BANK2 = [
     "geogebra": false,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "alternativ": [{"txt": "höger", "ratt": true}, {"txt": "vänster", "ratt": false, "kommentar": "Utanför magneten går fältlinjerna från N till S. Vid magnetens mitt pekar fältet därför från N mot S."}, {"txt": "uppåt", "ratt": false, "kommentar": "Vid magnetens mitt är fältet parallellt med magneten, inte riktat mot den eller bort från den."}, {"txt": "nedåt", "ratt": false, "kommentar": "Vid magnetens mitt är fältet parallellt med magneten, inte riktat mot den eller bort från den."}, {"txt": "in i bilden", "ratt": false, "kommentar": "Kompassen ligger i bildens plan och pekar längs fältet där."}, {"txt": "ut ur bilden", "ratt": false, "kommentar": "Kompassen ligger i bildens plan och pekar längs fältet där."}]
+    "alternativ": [
+      {
+        "txt": "höger",
+        "ratt": true,
+        "kommentar": "Fältet går från nordpolen till vänster mot sydpolen till höger."
+      },
+      {
+        "txt": "vänster",
+        "ratt": false,
+        "kommentar": "Utanför magneten går fältlinjerna från N till S. Vid magnetens mitt pekar fältet därför från N mot S."
+      },
+      {
+        "txt": "uppåt",
+        "ratt": false,
+        "kommentar": "Vid magnetens mitt är fältet parallellt med magneten, inte riktat mot den eller bort från den."
+      },
+      {
+        "txt": "nedåt",
+        "ratt": false,
+        "kommentar": "Vid magnetens mitt är fältet parallellt med magneten, inte riktat mot den eller bort från den."
+      },
+      {
+        "txt": "in i bilden",
+        "ratt": false,
+        "kommentar": "Kompassen ligger i bildens plan och pekar längs fältet där."
+      },
+      {
+        "txt": "ut ur bilden",
+        "ratt": false,
+        "kommentar": "Kompassen ligger i bildens plan och pekar längs fältet där."
+      }
+    ]
   },
   {
     "id": "3.232",
@@ -33865,7 +34473,38 @@ window.BANK2 = [
     "geogebra": false,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "alternativ": [{"txt": "höger", "ratt": true}, {"txt": "vänster", "ratt": false, "kommentar": "Utanför magneten går fältlinjerna från N till S. Vid magnetens mitt pekar fältet därför från N mot S."}, {"txt": "uppåt", "ratt": false, "kommentar": "Vid magnetens mitt är fältet parallellt med magneten, inte riktat mot den eller bort från den."}, {"txt": "nedåt", "ratt": false, "kommentar": "Vid magnetens mitt är fältet parallellt med magneten, inte riktat mot den eller bort från den."}, {"txt": "in i bilden", "ratt": false, "kommentar": "Kompassen ligger i bildens plan och pekar längs fältet där."}, {"txt": "ut ur bilden", "ratt": false, "kommentar": "Kompassen ligger i bildens plan och pekar längs fältet där."}]
+    "alternativ": [
+      {
+        "txt": "höger",
+        "ratt": true,
+        "kommentar": "Även nedanför magneten går fältet från vänster nordpol till höger sydpol."
+      },
+      {
+        "txt": "vänster",
+        "ratt": false,
+        "kommentar": "Utanför magneten går fältlinjerna från N till S. Vid magnetens mitt pekar fältet därför från N mot S."
+      },
+      {
+        "txt": "uppåt",
+        "ratt": false,
+        "kommentar": "Vid magnetens mitt är fältet parallellt med magneten, inte riktat mot den eller bort från den."
+      },
+      {
+        "txt": "nedåt",
+        "ratt": false,
+        "kommentar": "Vid magnetens mitt är fältet parallellt med magneten, inte riktat mot den eller bort från den."
+      },
+      {
+        "txt": "in i bilden",
+        "ratt": false,
+        "kommentar": "Kompassen ligger i bildens plan och pekar längs fältet där."
+      },
+      {
+        "txt": "ut ur bilden",
+        "ratt": false,
+        "kommentar": "Kompassen ligger i bildens plan och pekar längs fältet där."
+      }
+    ]
   },
   {
     "id": "3.233",
@@ -33895,7 +34534,38 @@ window.BANK2 = [
     "geogebra": false,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "alternativ": [{"txt": "höger", "ratt": true}, {"txt": "vänster", "ratt": false, "kommentar": "Fältlinjerna går in i sydpolen, så bortom S pekar fältet mot magneten."}, {"txt": "uppåt", "ratt": false, "kommentar": "P ligger på magnetens axel, så fältet pekar längs axeln."}, {"txt": "nedåt", "ratt": false, "kommentar": "P ligger på magnetens axel, så fältet pekar längs axeln."}, {"txt": "in i bilden", "ratt": false, "kommentar": "Kompassen ligger i bildens plan och pekar längs fältet där."}, {"txt": "ut ur bilden", "ratt": false, "kommentar": "Kompassen ligger i bildens plan och pekar längs fältet där."}]
+    "alternativ": [
+      {
+        "txt": "höger",
+        "ratt": true,
+        "kommentar": "Fältet går in mot sydpolen, som ligger till höger om kompassen."
+      },
+      {
+        "txt": "vänster",
+        "ratt": false,
+        "kommentar": "Fältlinjerna går in i sydpolen, så bortom S pekar fältet mot magneten."
+      },
+      {
+        "txt": "uppåt",
+        "ratt": false,
+        "kommentar": "P ligger på magnetens axel, så fältet pekar längs axeln."
+      },
+      {
+        "txt": "nedåt",
+        "ratt": false,
+        "kommentar": "P ligger på magnetens axel, så fältet pekar längs axeln."
+      },
+      {
+        "txt": "in i bilden",
+        "ratt": false,
+        "kommentar": "Kompassen ligger i bildens plan och pekar längs fältet där."
+      },
+      {
+        "txt": "ut ur bilden",
+        "ratt": false,
+        "kommentar": "Kompassen ligger i bildens plan och pekar längs fältet där."
+      }
+    ]
   },
   {
     "id": "3.234",
@@ -33925,7 +34595,38 @@ window.BANK2 = [
     "geogebra": false,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "alternativ": [{"txt": "höger", "ratt": true}, {"txt": "vänster", "ratt": false, "kommentar": "Fältlinjerna går ut från nordpolen, så bortom N pekar fältet bort från magneten."}, {"txt": "uppåt", "ratt": false, "kommentar": "P ligger på magnetens axel, så fältet pekar längs axeln."}, {"txt": "nedåt", "ratt": false, "kommentar": "P ligger på magnetens axel, så fältet pekar längs axeln."}, {"txt": "in i bilden", "ratt": false, "kommentar": "Kompassen ligger i bildens plan och pekar längs fältet där."}, {"txt": "ut ur bilden", "ratt": false, "kommentar": "Kompassen ligger i bildens plan och pekar längs fältet där."}]
+    "alternativ": [
+      {
+        "txt": "höger",
+        "ratt": true,
+        "kommentar": "Fältet går ut från nordpolen och fortsätter åt höger."
+      },
+      {
+        "txt": "vänster",
+        "ratt": false,
+        "kommentar": "Fältlinjerna går ut från nordpolen, så bortom N pekar fältet bort från magneten."
+      },
+      {
+        "txt": "uppåt",
+        "ratt": false,
+        "kommentar": "P ligger på magnetens axel, så fältet pekar längs axeln."
+      },
+      {
+        "txt": "nedåt",
+        "ratt": false,
+        "kommentar": "P ligger på magnetens axel, så fältet pekar längs axeln."
+      },
+      {
+        "txt": "in i bilden",
+        "ratt": false,
+        "kommentar": "Kompassen ligger i bildens plan och pekar längs fältet där."
+      },
+      {
+        "txt": "ut ur bilden",
+        "ratt": false,
+        "kommentar": "Kompassen ligger i bildens plan och pekar längs fältet där."
+      }
+    ]
   },
   {
     "id": "3.235",
@@ -33955,7 +34656,38 @@ window.BANK2 = [
     "geogebra": false,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Utanför magneten går fältlinjerna från N till S. Vid magnetens mitt pekar fältet därför från N mot S."}, {"txt": "vänster", "ratt": true}, {"txt": "uppåt", "ratt": false, "kommentar": "Vid magnetens mitt är fältet parallellt med magneten, inte riktat mot den eller bort från den."}, {"txt": "nedåt", "ratt": false, "kommentar": "Vid magnetens mitt är fältet parallellt med magneten, inte riktat mot den eller bort från den."}, {"txt": "in i bilden", "ratt": false, "kommentar": "Kompassen ligger i bildens plan och pekar längs fältet där."}, {"txt": "ut ur bilden", "ratt": false, "kommentar": "Kompassen ligger i bildens plan och pekar längs fältet där."}]
+    "alternativ": [
+      {
+        "txt": "höger",
+        "ratt": false,
+        "kommentar": "Utanför magneten går fältlinjerna från N till S. Vid magnetens mitt pekar fältet därför från N mot S."
+      },
+      {
+        "txt": "vänster",
+        "ratt": true,
+        "kommentar": "Fältet går från nordpolen till höger mot sydpolen till vänster."
+      },
+      {
+        "txt": "uppåt",
+        "ratt": false,
+        "kommentar": "Vid magnetens mitt är fältet parallellt med magneten, inte riktat mot den eller bort från den."
+      },
+      {
+        "txt": "nedåt",
+        "ratt": false,
+        "kommentar": "Vid magnetens mitt är fältet parallellt med magneten, inte riktat mot den eller bort från den."
+      },
+      {
+        "txt": "in i bilden",
+        "ratt": false,
+        "kommentar": "Kompassen ligger i bildens plan och pekar längs fältet där."
+      },
+      {
+        "txt": "ut ur bilden",
+        "ratt": false,
+        "kommentar": "Kompassen ligger i bildens plan och pekar längs fältet där."
+      }
+    ]
   },
   {
     "id": "3.236",
@@ -33985,7 +34717,38 @@ window.BANK2 = [
     "geogebra": false,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Utanför magneten går fältlinjerna från N till S. Vid magnetens mitt pekar fältet därför från N mot S."}, {"txt": "vänster", "ratt": true}, {"txt": "uppåt", "ratt": false, "kommentar": "Vid magnetens mitt är fältet parallellt med magneten, inte riktat mot den eller bort från den."}, {"txt": "nedåt", "ratt": false, "kommentar": "Vid magnetens mitt är fältet parallellt med magneten, inte riktat mot den eller bort från den."}, {"txt": "in i bilden", "ratt": false, "kommentar": "Kompassen ligger i bildens plan och pekar längs fältet där."}, {"txt": "ut ur bilden", "ratt": false, "kommentar": "Kompassen ligger i bildens plan och pekar längs fältet där."}]
+    "alternativ": [
+      {
+        "txt": "höger",
+        "ratt": false,
+        "kommentar": "Utanför magneten går fältlinjerna från N till S. Vid magnetens mitt pekar fältet därför från N mot S."
+      },
+      {
+        "txt": "vänster",
+        "ratt": true,
+        "kommentar": "Även nedanför magneten går fältet från höger nordpol till vänster sydpol."
+      },
+      {
+        "txt": "uppåt",
+        "ratt": false,
+        "kommentar": "Vid magnetens mitt är fältet parallellt med magneten, inte riktat mot den eller bort från den."
+      },
+      {
+        "txt": "nedåt",
+        "ratt": false,
+        "kommentar": "Vid magnetens mitt är fältet parallellt med magneten, inte riktat mot den eller bort från den."
+      },
+      {
+        "txt": "in i bilden",
+        "ratt": false,
+        "kommentar": "Kompassen ligger i bildens plan och pekar längs fältet där."
+      },
+      {
+        "txt": "ut ur bilden",
+        "ratt": false,
+        "kommentar": "Kompassen ligger i bildens plan och pekar längs fältet där."
+      }
+    ]
   },
   {
     "id": "3.237",
@@ -34015,7 +34778,38 @@ window.BANK2 = [
     "geogebra": false,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "P ligger på magnetens axel, så fältet pekar längs axeln."}, {"txt": "vänster", "ratt": false, "kommentar": "P ligger på magnetens axel, så fältet pekar längs axeln."}, {"txt": "uppåt", "ratt": true}, {"txt": "nedåt", "ratt": false, "kommentar": "Fältlinjerna går ut från nordpolen, så bortom N pekar fältet bort från magneten."}, {"txt": "in i bilden", "ratt": false, "kommentar": "Kompassen ligger i bildens plan och pekar längs fältet där."}, {"txt": "ut ur bilden", "ratt": false, "kommentar": "Kompassen ligger i bildens plan och pekar längs fältet där."}]
+    "alternativ": [
+      {
+        "txt": "höger",
+        "ratt": false,
+        "kommentar": "P ligger på magnetens axel, så fältet pekar längs axeln."
+      },
+      {
+        "txt": "vänster",
+        "ratt": false,
+        "kommentar": "P ligger på magnetens axel, så fältet pekar längs axeln."
+      },
+      {
+        "txt": "uppåt",
+        "ratt": true,
+        "kommentar": "Fältet går ut från nordpolen och fortsätter uppåt i bilden."
+      },
+      {
+        "txt": "nedåt",
+        "ratt": false,
+        "kommentar": "Fältlinjerna går ut från nordpolen, så bortom N pekar fältet bort från magneten."
+      },
+      {
+        "txt": "in i bilden",
+        "ratt": false,
+        "kommentar": "Kompassen ligger i bildens plan och pekar längs fältet där."
+      },
+      {
+        "txt": "ut ur bilden",
+        "ratt": false,
+        "kommentar": "Kompassen ligger i bildens plan och pekar längs fältet där."
+      }
+    ]
   },
   {
     "id": "3.238",
@@ -34045,7 +34839,38 @@ window.BANK2 = [
     "geogebra": false,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "P ligger på magnetens axel, så fältet pekar längs axeln."}, {"txt": "vänster", "ratt": false, "kommentar": "P ligger på magnetens axel, så fältet pekar längs axeln."}, {"txt": "uppåt", "ratt": true}, {"txt": "nedåt", "ratt": false, "kommentar": "Fältlinjerna går in i sydpolen, så bortom S pekar fältet mot magneten."}, {"txt": "in i bilden", "ratt": false, "kommentar": "Kompassen ligger i bildens plan och pekar längs fältet där."}, {"txt": "ut ur bilden", "ratt": false, "kommentar": "Kompassen ligger i bildens plan och pekar längs fältet där."}]
+    "alternativ": [
+      {
+        "txt": "höger",
+        "ratt": false,
+        "kommentar": "P ligger på magnetens axel, så fältet pekar längs axeln."
+      },
+      {
+        "txt": "vänster",
+        "ratt": false,
+        "kommentar": "P ligger på magnetens axel, så fältet pekar längs axeln."
+      },
+      {
+        "txt": "uppåt",
+        "ratt": true,
+        "kommentar": "Fältet går in mot sydpolen, som ligger ovanför kompassen."
+      },
+      {
+        "txt": "nedåt",
+        "ratt": false,
+        "kommentar": "Fältlinjerna går in i sydpolen, så bortom S pekar fältet mot magneten."
+      },
+      {
+        "txt": "in i bilden",
+        "ratt": false,
+        "kommentar": "Kompassen ligger i bildens plan och pekar längs fältet där."
+      },
+      {
+        "txt": "ut ur bilden",
+        "ratt": false,
+        "kommentar": "Kompassen ligger i bildens plan och pekar längs fältet där."
+      }
+    ]
   },
   {
     "id": "3.239",
@@ -34075,7 +34900,38 @@ window.BANK2 = [
     "geogebra": false,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Vid magnetens mitt är fältet parallellt med magneten, inte riktat mot den eller bort från den."}, {"txt": "vänster", "ratt": false, "kommentar": "Vid magnetens mitt är fältet parallellt med magneten, inte riktat mot den eller bort från den."}, {"txt": "uppåt", "ratt": false, "kommentar": "Utanför magneten går fältlinjerna från N till S. Vid magnetens mitt pekar fältet därför från N mot S."}, {"txt": "nedåt", "ratt": true}, {"txt": "in i bilden", "ratt": false, "kommentar": "Kompassen ligger i bildens plan och pekar längs fältet där."}, {"txt": "ut ur bilden", "ratt": false, "kommentar": "Kompassen ligger i bildens plan och pekar längs fältet där."}]
+    "alternativ": [
+      {
+        "txt": "höger",
+        "ratt": false,
+        "kommentar": "Vid magnetens mitt är fältet parallellt med magneten, inte riktat mot den eller bort från den."
+      },
+      {
+        "txt": "vänster",
+        "ratt": false,
+        "kommentar": "Vid magnetens mitt är fältet parallellt med magneten, inte riktat mot den eller bort från den."
+      },
+      {
+        "txt": "uppåt",
+        "ratt": false,
+        "kommentar": "Utanför magneten går fältlinjerna från N till S. Vid magnetens mitt pekar fältet därför från N mot S."
+      },
+      {
+        "txt": "nedåt",
+        "ratt": true,
+        "kommentar": "Vid sidan av magneten går fältet från nordpolen överst till sydpolen nederst."
+      },
+      {
+        "txt": "in i bilden",
+        "ratt": false,
+        "kommentar": "Kompassen ligger i bildens plan och pekar längs fältet där."
+      },
+      {
+        "txt": "ut ur bilden",
+        "ratt": false,
+        "kommentar": "Kompassen ligger i bildens plan och pekar längs fältet där."
+      }
+    ]
   },
   {
     "id": "3.240",
@@ -34105,7 +34961,38 @@ window.BANK2 = [
     "geogebra": false,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Vid magnetens mitt är fältet parallellt med magneten, inte riktat mot den eller bort från den."}, {"txt": "vänster", "ratt": false, "kommentar": "Vid magnetens mitt är fältet parallellt med magneten, inte riktat mot den eller bort från den."}, {"txt": "uppåt", "ratt": false, "kommentar": "Utanför magneten går fältlinjerna från N till S. Vid magnetens mitt pekar fältet därför från N mot S."}, {"txt": "nedåt", "ratt": true}, {"txt": "in i bilden", "ratt": false, "kommentar": "Kompassen ligger i bildens plan och pekar längs fältet där."}, {"txt": "ut ur bilden", "ratt": false, "kommentar": "Kompassen ligger i bildens plan och pekar längs fältet där."}]
+    "alternativ": [
+      {
+        "txt": "höger",
+        "ratt": false,
+        "kommentar": "Vid magnetens mitt är fältet parallellt med magneten, inte riktat mot den eller bort från den."
+      },
+      {
+        "txt": "vänster",
+        "ratt": false,
+        "kommentar": "Vid magnetens mitt är fältet parallellt med magneten, inte riktat mot den eller bort från den."
+      },
+      {
+        "txt": "uppåt",
+        "ratt": false,
+        "kommentar": "Utanför magneten går fältlinjerna från N till S. Vid magnetens mitt pekar fältet därför från N mot S."
+      },
+      {
+        "txt": "nedåt",
+        "ratt": true,
+        "kommentar": "Fältet går nedåt på båda sidor om magneten, från N till S."
+      },
+      {
+        "txt": "in i bilden",
+        "ratt": false,
+        "kommentar": "Kompassen ligger i bildens plan och pekar längs fältet där."
+      },
+      {
+        "txt": "ut ur bilden",
+        "ratt": false,
+        "kommentar": "Kompassen ligger i bildens plan och pekar längs fältet där."
+      }
+    ]
   },
   {
     "id": "3.308",
@@ -36408,7 +37295,38 @@ window.BANK2 = [
     "familjTidigare": [
       "Riktningsfrågor: kraft på laddad partikel"
     ],
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Kraften är vinkelrät mot rörelseriktningen."}, {"txt": "vänster", "ratt": false, "kommentar": "Kraften är vinkelrät mot rörelseriktningen."}, {"txt": "uppåt", "ratt": false, "kommentar": "Kraften pekar åt motsatt håll. Kontrollera med högerhandsregeln."}, {"txt": "nedåt", "ratt": true}, {"txt": "in i pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet."}],
+    "alternativ": [
+      {
+        "txt": "höger",
+        "ratt": false,
+        "kommentar": "Kraften är vinkelrät mot rörelseriktningen."
+      },
+      {
+        "txt": "vänster",
+        "ratt": false,
+        "kommentar": "Kraften är vinkelrät mot rörelseriktningen."
+      },
+      {
+        "txt": "uppåt",
+        "ratt": false,
+        "kommentar": "Kraften pekar åt motsatt håll. Kontrollera med högerhandsregeln."
+      },
+      {
+        "txt": "nedåt",
+        "ratt": true,
+        "kommentar": "Högerhandens tumme pekar åt höger och fingrarna mot dig. Handflatan vänds nedåt."
+      },
+      {
+        "txt": "in i pappret",
+        "ratt": false,
+        "kommentar": "Kraften är vinkelrät mot magnetfältet."
+      },
+      {
+        "txt": "ut ur pappret",
+        "ratt": false,
+        "kommentar": "Kraften är vinkelrät mot magnetfältet."
+      }
+    ],
     "traningsniva": 1
   },
   {
@@ -36436,7 +37354,38 @@ window.BANK2 = [
     "familjTidigare": [
       "Riktningsfrågor: kraft på laddad partikel"
     ],
-    "alternativ": [{"txt": "höger", "ratt": true}, {"txt": "vänster", "ratt": false, "kommentar": "Kraften pekar åt motsatt håll. Kontrollera med högerhandsregeln."}, {"txt": "uppåt", "ratt": false, "kommentar": "Kraften är vinkelrät mot rörelseriktningen."}, {"txt": "nedåt", "ratt": false, "kommentar": "Kraften är vinkelrät mot rörelseriktningen."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet."}],
+    "alternativ": [
+      {
+        "txt": "höger",
+        "ratt": true,
+        "kommentar": "Högerhandens tumme pekar uppåt och fingrarna mot dig. Handflatan vänds åt höger."
+      },
+      {
+        "txt": "vänster",
+        "ratt": false,
+        "kommentar": "Kraften pekar åt motsatt håll. Kontrollera med högerhandsregeln."
+      },
+      {
+        "txt": "uppåt",
+        "ratt": false,
+        "kommentar": "Kraften är vinkelrät mot rörelseriktningen."
+      },
+      {
+        "txt": "nedåt",
+        "ratt": false,
+        "kommentar": "Kraften är vinkelrät mot rörelseriktningen."
+      },
+      {
+        "txt": "in i pappret",
+        "ratt": false,
+        "kommentar": "Kraften är vinkelrät mot magnetfältet."
+      },
+      {
+        "txt": "ut ur pappret",
+        "ratt": false,
+        "kommentar": "Kraften är vinkelrät mot magnetfältet."
+      }
+    ],
     "traningsniva": 1
   },
   {
@@ -36464,7 +37413,38 @@ window.BANK2 = [
     "familjTidigare": [
       "Riktningsfrågor: kraft på laddad partikel"
     ],
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Kraften är vinkelrät mot rörelseriktningen."}, {"txt": "vänster", "ratt": false, "kommentar": "Kraften är vinkelrät mot rörelseriktningen."}, {"txt": "uppåt", "ratt": false, "kommentar": "Kraften pekar åt motsatt håll. Kontrollera med högerhandsregeln."}, {"txt": "nedåt", "ratt": true}, {"txt": "in i pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet."}],
+    "alternativ": [
+      {
+        "txt": "höger",
+        "ratt": false,
+        "kommentar": "Kraften är vinkelrät mot rörelseriktningen."
+      },
+      {
+        "txt": "vänster",
+        "ratt": false,
+        "kommentar": "Kraften är vinkelrät mot rörelseriktningen."
+      },
+      {
+        "txt": "uppåt",
+        "ratt": false,
+        "kommentar": "Kraften pekar åt motsatt håll. Kontrollera med högerhandsregeln."
+      },
+      {
+        "txt": "nedåt",
+        "ratt": true,
+        "kommentar": "Alfapartikeln är positiv. Med tummen åt vänster och fingrarna inåt vänds handflatan nedåt."
+      },
+      {
+        "txt": "in i pappret",
+        "ratt": false,
+        "kommentar": "Kraften är vinkelrät mot magnetfältet."
+      },
+      {
+        "txt": "ut ur pappret",
+        "ratt": false,
+        "kommentar": "Kraften är vinkelrät mot magnetfältet."
+      }
+    ],
     "traningsniva": 1
   },
   {
@@ -36492,7 +37472,38 @@ window.BANK2 = [
     "familjTidigare": [
       "Riktningsfrågor: kraft på laddad partikel"
     ],
-    "alternativ": [{"txt": "höger", "ratt": true}, {"txt": "vänster", "ratt": false, "kommentar": "Kraften pekar åt motsatt håll. Kontrollera med högerhandsregeln."}, {"txt": "uppåt", "ratt": false, "kommentar": "Kraften är vinkelrät mot rörelseriktningen."}, {"txt": "nedåt", "ratt": false, "kommentar": "Kraften är vinkelrät mot rörelseriktningen."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet."}],
+    "alternativ": [
+      {
+        "txt": "höger",
+        "ratt": true,
+        "kommentar": "Högerhandens tumme pekar nedåt och fingrarna inåt. Handflatan vänds åt höger."
+      },
+      {
+        "txt": "vänster",
+        "ratt": false,
+        "kommentar": "Kraften pekar åt motsatt håll. Kontrollera med högerhandsregeln."
+      },
+      {
+        "txt": "uppåt",
+        "ratt": false,
+        "kommentar": "Kraften är vinkelrät mot rörelseriktningen."
+      },
+      {
+        "txt": "nedåt",
+        "ratt": false,
+        "kommentar": "Kraften är vinkelrät mot rörelseriktningen."
+      },
+      {
+        "txt": "in i pappret",
+        "ratt": false,
+        "kommentar": "Kraften är vinkelrät mot magnetfältet."
+      },
+      {
+        "txt": "ut ur pappret",
+        "ratt": false,
+        "kommentar": "Kraften är vinkelrät mot magnetfältet."
+      }
+    ],
     "traningsniva": 1
   },
   {
@@ -36520,7 +37531,38 @@ window.BANK2 = [
     "familjTidigare": [
       "Riktningsfrågor: kraft på laddad partikel"
     ],
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Kraften är vinkelrät mot rörelseriktningen."}, {"txt": "vänster", "ratt": false, "kommentar": "Kraften är vinkelrät mot rörelseriktningen."}, {"txt": "uppåt", "ratt": true}, {"txt": "nedåt", "ratt": false, "kommentar": "Det är riktningen för en positiv laddning. För en negativ laddning blir kraften motsatt."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet."}],
+    "alternativ": [
+      {
+        "txt": "höger",
+        "ratt": false,
+        "kommentar": "Kraften är vinkelrät mot rörelseriktningen."
+      },
+      {
+        "txt": "vänster",
+        "ratt": false,
+        "kommentar": "Kraften är vinkelrät mot rörelseriktningen."
+      },
+      {
+        "txt": "uppåt",
+        "ratt": true,
+        "kommentar": "En proton skulle få en kraft nedåt. Elektronen är negativ och får motsatt kraft."
+      },
+      {
+        "txt": "nedåt",
+        "ratt": false,
+        "kommentar": "Det är riktningen för en positiv laddning. För en negativ laddning blir kraften motsatt."
+      },
+      {
+        "txt": "in i pappret",
+        "ratt": false,
+        "kommentar": "Kraften är vinkelrät mot magnetfältet."
+      },
+      {
+        "txt": "ut ur pappret",
+        "ratt": false,
+        "kommentar": "Kraften är vinkelrät mot magnetfältet."
+      }
+    ],
     "traningsniva": 2
   },
   {
@@ -36548,7 +37590,38 @@ window.BANK2 = [
     "familjTidigare": [
       "Riktningsfrågor: kraft på laddad partikel"
     ],
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Det är riktningen för en positiv laddning. För en negativ laddning blir kraften motsatt."}, {"txt": "vänster", "ratt": true}, {"txt": "uppåt", "ratt": false, "kommentar": "Kraften är vinkelrät mot rörelseriktningen."}, {"txt": "nedåt", "ratt": false, "kommentar": "Kraften är vinkelrät mot rörelseriktningen."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet."}],
+    "alternativ": [
+      {
+        "txt": "höger",
+        "ratt": false,
+        "kommentar": "Det är riktningen för en positiv laddning. För en negativ laddning blir kraften motsatt."
+      },
+      {
+        "txt": "vänster",
+        "ratt": true,
+        "kommentar": "En positiv jon skulle böjas åt höger. Den negativa böjs åt andra hållet."
+      },
+      {
+        "txt": "uppåt",
+        "ratt": false,
+        "kommentar": "Kraften är vinkelrät mot rörelseriktningen."
+      },
+      {
+        "txt": "nedåt",
+        "ratt": false,
+        "kommentar": "Kraften är vinkelrät mot rörelseriktningen."
+      },
+      {
+        "txt": "in i pappret",
+        "ratt": false,
+        "kommentar": "Kraften är vinkelrät mot magnetfältet."
+      },
+      {
+        "txt": "ut ur pappret",
+        "ratt": false,
+        "kommentar": "Kraften är vinkelrät mot magnetfältet."
+      }
+    ],
     "traningsniva": 2
   },
   {
@@ -36576,7 +37649,38 @@ window.BANK2 = [
     "familjTidigare": [
       "Riktningsfrågor: kraft på laddad partikel"
     ],
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Kraften är vinkelrät mot rörelseriktningen."}, {"txt": "vänster", "ratt": false, "kommentar": "Kraften är vinkelrät mot rörelseriktningen."}, {"txt": "uppåt", "ratt": true}, {"txt": "nedåt", "ratt": false, "kommentar": "Det är riktningen för en positiv laddning. För en negativ laddning blir kraften motsatt."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet."}],
+    "alternativ": [
+      {
+        "txt": "höger",
+        "ratt": false,
+        "kommentar": "Kraften är vinkelrät mot rörelseriktningen."
+      },
+      {
+        "txt": "vänster",
+        "ratt": false,
+        "kommentar": "Kraften är vinkelrät mot rörelseriktningen."
+      },
+      {
+        "txt": "uppåt",
+        "ratt": true,
+        "kommentar": "För en positiv laddning blir kraften nedåt, så för elektronen blir den uppåt."
+      },
+      {
+        "txt": "nedåt",
+        "ratt": false,
+        "kommentar": "Det är riktningen för en positiv laddning. För en negativ laddning blir kraften motsatt."
+      },
+      {
+        "txt": "in i pappret",
+        "ratt": false,
+        "kommentar": "Kraften är vinkelrät mot magnetfältet."
+      },
+      {
+        "txt": "ut ur pappret",
+        "ratt": false,
+        "kommentar": "Kraften är vinkelrät mot magnetfältet."
+      }
+    ],
     "traningsniva": 2
   },
   {
@@ -36604,7 +37708,38 @@ window.BANK2 = [
     "familjTidigare": [
       "Riktningsfrågor: kraft på laddad partikel"
     ],
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Det är riktningen för en positiv laddning. För en negativ laddning blir kraften motsatt."}, {"txt": "vänster", "ratt": true}, {"txt": "uppåt", "ratt": false, "kommentar": "Kraften är vinkelrät mot rörelseriktningen."}, {"txt": "nedåt", "ratt": false, "kommentar": "Kraften är vinkelrät mot rörelseriktningen."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet."}],
+    "alternativ": [
+      {
+        "txt": "höger",
+        "ratt": false,
+        "kommentar": "Det är riktningen för en positiv laddning. För en negativ laddning blir kraften motsatt."
+      },
+      {
+        "txt": "vänster",
+        "ratt": true,
+        "kommentar": "β⁻-partikeln är en elektron. En positiv laddning hade fått en kraft åt höger."
+      },
+      {
+        "txt": "uppåt",
+        "ratt": false,
+        "kommentar": "Kraften är vinkelrät mot rörelseriktningen."
+      },
+      {
+        "txt": "nedåt",
+        "ratt": false,
+        "kommentar": "Kraften är vinkelrät mot rörelseriktningen."
+      },
+      {
+        "txt": "in i pappret",
+        "ratt": false,
+        "kommentar": "Kraften är vinkelrät mot magnetfältet."
+      },
+      {
+        "txt": "ut ur pappret",
+        "ratt": false,
+        "kommentar": "Kraften är vinkelrät mot magnetfältet."
+      }
+    ],
     "traningsniva": 2
   },
   {
@@ -36632,7 +37767,38 @@ window.BANK2 = [
     "familjTidigare": [
       "Riktningsfrågor: kraft på laddad partikel"
     ],
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet."}, {"txt": "vänster", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet."}, {"txt": "uppåt", "ratt": true}, {"txt": "nedåt", "ratt": false, "kommentar": "Kraften pekar åt motsatt håll. Kontrollera med högerhandsregeln."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot rörelseriktningen."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot rörelseriktningen."}],
+    "alternativ": [
+      {
+        "txt": "höger",
+        "ratt": false,
+        "kommentar": "Kraften är vinkelrät mot magnetfältet."
+      },
+      {
+        "txt": "vänster",
+        "ratt": false,
+        "kommentar": "Kraften är vinkelrät mot magnetfältet."
+      },
+      {
+        "txt": "uppåt",
+        "ratt": true,
+        "kommentar": "Tummen pekar mot dig och fingrarna åt höger. Handflatan vänds uppåt."
+      },
+      {
+        "txt": "nedåt",
+        "ratt": false,
+        "kommentar": "Kraften pekar åt motsatt håll. Kontrollera med högerhandsregeln."
+      },
+      {
+        "txt": "in i pappret",
+        "ratt": false,
+        "kommentar": "Kraften är vinkelrät mot rörelseriktningen."
+      },
+      {
+        "txt": "ut ur pappret",
+        "ratt": false,
+        "kommentar": "Kraften är vinkelrät mot rörelseriktningen."
+      }
+    ],
     "traningsniva": 3
   },
   {
@@ -36660,7 +37826,38 @@ window.BANK2 = [
     "familjTidigare": [
       "Riktningsfrågor: kraft på laddad partikel"
     ],
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Det är riktningen för en positiv laddning. För en negativ laddning blir kraften motsatt."}, {"txt": "vänster", "ratt": true}, {"txt": "uppåt", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet."}, {"txt": "nedåt", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot rörelseriktningen."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot rörelseriktningen."}],
+    "alternativ": [
+      {
+        "txt": "höger",
+        "ratt": false,
+        "kommentar": "Det är riktningen för en positiv laddning. För en negativ laddning blir kraften motsatt."
+      },
+      {
+        "txt": "vänster",
+        "ratt": true,
+        "kommentar": "En positiv laddning får en kraft åt höger, så den negativa får en åt vänster."
+      },
+      {
+        "txt": "uppåt",
+        "ratt": false,
+        "kommentar": "Kraften är vinkelrät mot magnetfältet."
+      },
+      {
+        "txt": "nedåt",
+        "ratt": false,
+        "kommentar": "Kraften är vinkelrät mot magnetfältet."
+      },
+      {
+        "txt": "in i pappret",
+        "ratt": false,
+        "kommentar": "Kraften är vinkelrät mot rörelseriktningen."
+      },
+      {
+        "txt": "ut ur pappret",
+        "ratt": false,
+        "kommentar": "Kraften är vinkelrät mot rörelseriktningen."
+      }
+    ],
     "traningsniva": 3
   },
   {
@@ -36688,7 +37885,38 @@ window.BANK2 = [
     "familjTidigare": [
       "Riktningsfrågor: kraft på laddad partikel"
     ],
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Kraften är vinkelrät mot rörelseriktningen."}, {"txt": "vänster", "ratt": false, "kommentar": "Kraften är vinkelrät mot rörelseriktningen."}, {"txt": "uppåt", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet."}, {"txt": "nedåt", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Kraften pekar åt motsatt håll. Kontrollera med högerhandsregeln."}, {"txt": "ut ur pappret", "ratt": true}],
+    "alternativ": [
+      {
+        "txt": "höger",
+        "ratt": false,
+        "kommentar": "Kraften är vinkelrät mot rörelseriktningen."
+      },
+      {
+        "txt": "vänster",
+        "ratt": false,
+        "kommentar": "Kraften är vinkelrät mot rörelseriktningen."
+      },
+      {
+        "txt": "uppåt",
+        "ratt": false,
+        "kommentar": "Kraften är vinkelrät mot magnetfältet."
+      },
+      {
+        "txt": "nedåt",
+        "ratt": false,
+        "kommentar": "Kraften är vinkelrät mot magnetfältet."
+      },
+      {
+        "txt": "in i pappret",
+        "ratt": false,
+        "kommentar": "Kraften pekar åt motsatt håll. Kontrollera med högerhandsregeln."
+      },
+      {
+        "txt": "ut ur pappret",
+        "ratt": true,
+        "kommentar": "Tummen pekar åt höger och fingrarna uppåt. Handflatan vänds mot dig."
+      }
+    ],
     "traningsniva": 3
   },
   {
@@ -36716,7 +37944,38 @@ window.BANK2 = [
     "familjTidigare": [
       "Riktningsfrågor: kraft på laddad partikel"
     ],
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet."}, {"txt": "vänster", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet."}, {"txt": "uppåt", "ratt": false, "kommentar": "Kraften är vinkelrät mot rörelseriktningen."}, {"txt": "nedåt", "ratt": false, "kommentar": "Kraften är vinkelrät mot rörelseriktningen."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Det är riktningen för en positiv laddning. För en negativ laddning blir kraften motsatt."}, {"txt": "ut ur pappret", "ratt": true}],
+    "alternativ": [
+      {
+        "txt": "höger",
+        "ratt": false,
+        "kommentar": "Kraften är vinkelrät mot magnetfältet."
+      },
+      {
+        "txt": "vänster",
+        "ratt": false,
+        "kommentar": "Kraften är vinkelrät mot magnetfältet."
+      },
+      {
+        "txt": "uppåt",
+        "ratt": false,
+        "kommentar": "Kraften är vinkelrät mot rörelseriktningen."
+      },
+      {
+        "txt": "nedåt",
+        "ratt": false,
+        "kommentar": "Kraften är vinkelrät mot rörelseriktningen."
+      },
+      {
+        "txt": "in i pappret",
+        "ratt": false,
+        "kommentar": "Det är riktningen för en positiv laddning. För en negativ laddning blir kraften motsatt."
+      },
+      {
+        "txt": "ut ur pappret",
+        "ratt": true,
+        "kommentar": "En positiv laddning får en kraft in i pappret, så elektronen får en ut ur pappret."
+      }
+    ],
     "traningsniva": 3
   },
   {
@@ -37796,7 +39055,7 @@ window.BANK2 = [
     "niva": "A",
     "typ": "kombinera Wiens lag och Stefan-Boltzmanns lag för att bestämma temperatur och luminositet, ur text, sökt temperatur och luminositet",
     "poang": "(0/2/2)",
-    "t": "<p>En stjärna har radien 2,4 solradier och strålar starkast vid 290 nm. Solens yttemperatur är 5 772 K. Betrakta båda stjärnorna som svartkroppar.</p><div class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"301\" viewBox=\"0 0 420 301\" role=\"img\" aria-label=\"Stjärnans maximum vid 290 nm. Det skuggade området visar synligt ljus, ungefär 400 till 700 nm.\"><title>Stjärnans maximum vid 290 nm. Det skuggade området visar synligt ljus, ungefär 400 till 700 nm.</title><rect x=\"135\" y=\"34\" width=\"69\" height=\"197\" fill=\"#fcf1bf\"/><text x=\"169\" y=\"24\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Synligt ljus</text><line x1=\"43\" y1=\"231\" x2=\"405\" y2=\"231\" stroke=\"#263748\" stroke-width=\"2\"/><line x1=\"43\" y1=\"231\" x2=\"43\" y2=\"33\" stroke=\"#263748\" stroke-width=\"2\"/><text x=\"236\" y=\"287\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Våglängd (nm)</text><g transform=\"translate(22 133) rotate(-90)\"><text x=\"0\" y=\"0\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Intensitet</text></g><line x1=\"43.0\" y1=\"231\" x2=\"43.0\" y2=\"238\" stroke=\"#263748\" stroke-width=\"2\"/><text x=\"43.0\" y=\"258\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">0</text><line x1=\"158.0\" y1=\"231\" x2=\"158.0\" y2=\"238\" stroke=\"#263748\" stroke-width=\"2\"/><text x=\"158.0\" y=\"258\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">500</text><line x1=\"273.0\" y1=\"231\" x2=\"273.0\" y2=\"238\" stroke=\"#263748\" stroke-width=\"2\"/><text x=\"273.0\" y=\"258\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">1000</text><line x1=\"388.0\" y1=\"231\" x2=\"388.0\" y2=\"238\" stroke=\"#263748\" stroke-width=\"2\"/><text x=\"388.0\" y=\"258\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">1500</text><polyline points=\"43.00,231.00000 44.15,231.00000 45.30,231.00000 46.45,231.00000 47.60,231.00000 48.75,231.00000 49.90,231.00000 51.05,231.00000 52.20,231.00000 53.35,231.00000 54.50,230.99995 55.65,230.99955 56.80,230.99743 57.95,230.98909 59.10,230.96335 60.25,230.89770 61.40,230.75406 62.55,230.47641 63.70,229.99170 64.85,229.21402 66.00,228.05139 67.15,226.41385 68.30,224.22142 69.45,221.41083 70.60,217.94024 71.75,213.79172 72.90,208.97158 74.05,203.50889 75.20,197.45269 76.35,190.86833 77.50,183.83346 78.65,176.43392 79.80,168.75992 80.95,160.90267 82.10,152.95145 83.25,144.99134 84.40,137.10144 85.55,129.35362 86.70,121.81178 87.85,114.53140 89.00,107.55952 90.15,100.93491 91.30,94.68841 92.45,88.84351 93.60,83.41686 94.75,78.41902 95.90,73.85504 97.05,69.72522 98.20,66.02571 99.35,62.74913 100.50,59.88519 101.65,57.42118 102.80,55.34248 103.95,53.63298 105.10,52.27546 106.25,51.25195 107.40,50.54398 108.55,50.13290 109.70,50.00000 110.85,50.12677 112.00,50.49500 113.15,51.08691 114.30,51.88526 115.45,52.87342 116.60,54.03539 117.75,55.35589 118.90,56.82037 120.05,58.41501 121.20,60.12672 122.35,61.94319 123.50,63.85281 124.65,65.84470 125.80,67.90868 126.95,70.03525 128.10,72.21555 129.25,74.44137 130.40,76.70506 131.55,78.99958 132.70,81.31841 133.85,83.65556 135.00,86.00549 136.15,88.36315 137.30,90.72391 138.45,93.08354 139.60,95.43818 140.75,97.78435 141.90,100.11886 143.05,102.43885 144.20,104.74176 145.35,107.02526 146.50,109.28730 147.65,111.52603 148.80,113.73984 149.95,115.92729 151.10,118.08714 152.25,120.21830 153.40,122.31985 154.55,124.39099 155.70,126.43107 156.85,128.43955 158.00,130.41599 159.15,132.36006 160.30,134.27152 161.45,136.15021 162.60,137.99604 163.75,139.80900 164.90,141.58913 166.05,143.33654 167.20,145.05136 168.35,146.73380 169.50,148.38409 170.65,150.00251 171.80,151.58936 172.95,153.14496 174.10,154.66969 175.25,156.16392 176.40,157.62804 177.55,159.06247 178.70,160.46765 179.85,161.84401 181.00,163.19200 182.15,164.51209 183.30,165.80473 184.45,167.07041 185.60,168.30959 186.75,169.52275 187.90,170.71037 189.05,171.87292 190.20,173.01089 191.35,174.12474 192.50,175.21496 193.65,176.28201 194.80,177.32635 195.95,178.34846 197.10,179.34877 198.25,180.32776 199.40,181.28587 200.55,182.22352 201.70,183.14117 202.85,184.03924 204.00,184.91815 205.15,185.77832 206.30,186.62016 207.45,187.44406 208.60,188.25042 209.75,189.03963 210.90,189.81207 212.05,190.56812 213.20,191.30813 214.35,192.03247 215.50,192.74149 216.65,193.43554 217.80,194.11495 218.95,194.78005 220.10,195.43117 221.25,196.06862 222.40,196.69272 223.55,197.30376 224.70,197.90204 225.85,198.48786 227.00,199.06150 228.15,199.62323 229.30,200.17332 230.45,200.71205 231.60,201.23967 232.75,201.75642 233.90,202.26257 235.05,202.75835 236.20,203.24399 237.35,203.71973 238.50,204.18580 239.65,204.64240 240.80,205.08976 241.95,205.52808 243.10,205.95758 244.25,206.37844 245.40,206.79087 246.55,207.19505 247.70,207.59117 248.85,207.97941 250.00,208.35996 251.15,208.73297 252.30,209.09862 253.45,209.45708 254.60,209.80850 255.75,210.15304 256.90,210.49086 258.05,210.82210 259.20,211.14691 260.35,211.46543 261.50,211.77780 262.65,212.08416 263.80,212.38464 264.95,212.67937 266.10,212.96847 267.25,213.25206 268.40,213.53027 269.55,213.80322 270.70,214.07102 271.85,214.33377 273.00,214.59160 274.15,214.84460 275.30,215.09288 276.45,215.33654 277.60,215.57568 278.75,215.81039 279.90,216.04078 281.05,216.26693 282.20,216.48894 283.35,216.70688 284.50,216.92086 285.65,217.13094 286.80,217.33722 287.95,217.53976 289.10,217.73866 290.25,217.93399 291.40,218.12581 292.55,218.31421 293.70,218.49926 294.85,218.68102 296.00,218.85956 297.15,219.03495 298.30,219.20725 299.45,219.37653 300.60,219.54285 301.75,219.70626 302.90,219.86683 304.05,220.02462 305.20,220.17968 306.35,220.33206 307.50,220.48183 308.65,220.62902 309.80,220.77370 310.95,220.91592 312.10,221.05572 313.25,221.19314 314.40,221.32825 315.55,221.46108 316.70,221.59168 317.85,221.72009 319.00,221.84636 320.15,221.97052 321.30,222.09262 322.45,222.21270 323.60,222.33080 324.75,222.44696 325.90,222.56120 327.05,222.67358 328.20,222.78413 329.35,222.89287 330.50,222.99985 331.65,223.10510 332.80,223.20865 333.95,223.31054 335.10,223.41079 336.25,223.50943 337.40,223.60651 338.55,223.70203 339.70,223.79605 340.85,223.88857 342.00,223.97964 343.15,224.06928 344.30,224.15751 345.45,224.24435 346.60,224.32985 347.75,224.41401 348.90,224.49687 350.05,224.57845 351.20,224.65877 352.35,224.73786 353.50,224.81573 354.65,224.89241 355.80,224.96792 356.95,225.04228 358.10,225.11552 359.25,225.18765 360.40,225.25868 361.55,225.32865 362.70,225.39757 363.85,225.46546 365.00,225.53234 366.15,225.59822 367.30,225.66313 368.45,225.72707 369.60,225.79007 370.75,225.85214 371.90,225.91330 373.05,225.97357 374.20,226.03295 375.35,226.09147 376.50,226.14914 377.65,226.20598 378.80,226.26199 379.95,226.31720 381.10,226.37161 382.25,226.42525 383.40,226.47812 384.55,226.53023 385.70,226.58160 386.85,226.63225 388.00,226.68218\" stroke=\"#205c9d\" stroke-width=\"3\" fill=\"none\"/><line x1=\"109.7\" y1=\"50\" x2=\"109.7\" y2=\"231\" stroke=\"#263748\" stroke-width=\"1.4\" stroke-dasharray=\"4 4\"/><circle cx=\"109.7\" cy=\"50\" r=\"4\" fill=\"#205c9d\"/><line x1=\"111\" y1=\"49\" x2=\"225\" y2=\"49\" stroke=\"#205c9d\" stroke-width=\"1.5\"/><text x=\"265\" y=\"54\" fill=\"#205c9d\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">290 nm</text></svg></div><ol type=\"a\"><li>Bestäm stjärnans yttemperatur.</li><li>Bestäm stjärnans luminositet uttryckt i solens luminositet.</li><li>En elev säger att stjärnan måste se ljussvag ut eftersom den strålar starkast i det ultravioletta området. Har eleven rätt? Motivera med hjälp av diagrammet.</li></ol>",
+    "t": "<p>En stjärna har radien 2,4 solradier och strålar starkast vid 290 nm. Solens yttemperatur är 5 772 K. Räkna båda stjärnorna som svartkroppar.</p><div class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"301\" viewBox=\"0 0 420 301\" role=\"img\" aria-label=\"Stjärnans maximum vid 290 nm. Det skuggade området visar synligt ljus, ungefär 400 till 700 nm.\"><title>Stjärnans maximum vid 290 nm. Det skuggade området visar synligt ljus, ungefär 400 till 700 nm.</title><rect x=\"135\" y=\"34\" width=\"69\" height=\"197\" fill=\"#fcf1bf\"/><text x=\"169\" y=\"24\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Synligt ljus</text><line x1=\"43\" y1=\"231\" x2=\"405\" y2=\"231\" stroke=\"#263748\" stroke-width=\"2\"/><line x1=\"43\" y1=\"231\" x2=\"43\" y2=\"33\" stroke=\"#263748\" stroke-width=\"2\"/><text x=\"236\" y=\"287\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Våglängd (nm)</text><g transform=\"translate(22 133) rotate(-90)\"><text x=\"0\" y=\"0\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Intensitet</text></g><line x1=\"43.0\" y1=\"231\" x2=\"43.0\" y2=\"238\" stroke=\"#263748\" stroke-width=\"2\"/><text x=\"43.0\" y=\"258\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">0</text><line x1=\"158.0\" y1=\"231\" x2=\"158.0\" y2=\"238\" stroke=\"#263748\" stroke-width=\"2\"/><text x=\"158.0\" y=\"258\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">500</text><line x1=\"273.0\" y1=\"231\" x2=\"273.0\" y2=\"238\" stroke=\"#263748\" stroke-width=\"2\"/><text x=\"273.0\" y=\"258\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">1000</text><line x1=\"388.0\" y1=\"231\" x2=\"388.0\" y2=\"238\" stroke=\"#263748\" stroke-width=\"2\"/><text x=\"388.0\" y=\"258\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">1500</text><polyline points=\"43.00,231.00000 44.15,231.00000 45.30,231.00000 46.45,231.00000 47.60,231.00000 48.75,231.00000 49.90,231.00000 51.05,231.00000 52.20,231.00000 53.35,231.00000 54.50,230.99995 55.65,230.99955 56.80,230.99743 57.95,230.98909 59.10,230.96335 60.25,230.89770 61.40,230.75406 62.55,230.47641 63.70,229.99170 64.85,229.21402 66.00,228.05139 67.15,226.41385 68.30,224.22142 69.45,221.41083 70.60,217.94024 71.75,213.79172 72.90,208.97158 74.05,203.50889 75.20,197.45269 76.35,190.86833 77.50,183.83346 78.65,176.43392 79.80,168.75992 80.95,160.90267 82.10,152.95145 83.25,144.99134 84.40,137.10144 85.55,129.35362 86.70,121.81178 87.85,114.53140 89.00,107.55952 90.15,100.93491 91.30,94.68841 92.45,88.84351 93.60,83.41686 94.75,78.41902 95.90,73.85504 97.05,69.72522 98.20,66.02571 99.35,62.74913 100.50,59.88519 101.65,57.42118 102.80,55.34248 103.95,53.63298 105.10,52.27546 106.25,51.25195 107.40,50.54398 108.55,50.13290 109.70,50.00000 110.85,50.12677 112.00,50.49500 113.15,51.08691 114.30,51.88526 115.45,52.87342 116.60,54.03539 117.75,55.35589 118.90,56.82037 120.05,58.41501 121.20,60.12672 122.35,61.94319 123.50,63.85281 124.65,65.84470 125.80,67.90868 126.95,70.03525 128.10,72.21555 129.25,74.44137 130.40,76.70506 131.55,78.99958 132.70,81.31841 133.85,83.65556 135.00,86.00549 136.15,88.36315 137.30,90.72391 138.45,93.08354 139.60,95.43818 140.75,97.78435 141.90,100.11886 143.05,102.43885 144.20,104.74176 145.35,107.02526 146.50,109.28730 147.65,111.52603 148.80,113.73984 149.95,115.92729 151.10,118.08714 152.25,120.21830 153.40,122.31985 154.55,124.39099 155.70,126.43107 156.85,128.43955 158.00,130.41599 159.15,132.36006 160.30,134.27152 161.45,136.15021 162.60,137.99604 163.75,139.80900 164.90,141.58913 166.05,143.33654 167.20,145.05136 168.35,146.73380 169.50,148.38409 170.65,150.00251 171.80,151.58936 172.95,153.14496 174.10,154.66969 175.25,156.16392 176.40,157.62804 177.55,159.06247 178.70,160.46765 179.85,161.84401 181.00,163.19200 182.15,164.51209 183.30,165.80473 184.45,167.07041 185.60,168.30959 186.75,169.52275 187.90,170.71037 189.05,171.87292 190.20,173.01089 191.35,174.12474 192.50,175.21496 193.65,176.28201 194.80,177.32635 195.95,178.34846 197.10,179.34877 198.25,180.32776 199.40,181.28587 200.55,182.22352 201.70,183.14117 202.85,184.03924 204.00,184.91815 205.15,185.77832 206.30,186.62016 207.45,187.44406 208.60,188.25042 209.75,189.03963 210.90,189.81207 212.05,190.56812 213.20,191.30813 214.35,192.03247 215.50,192.74149 216.65,193.43554 217.80,194.11495 218.95,194.78005 220.10,195.43117 221.25,196.06862 222.40,196.69272 223.55,197.30376 224.70,197.90204 225.85,198.48786 227.00,199.06150 228.15,199.62323 229.30,200.17332 230.45,200.71205 231.60,201.23967 232.75,201.75642 233.90,202.26257 235.05,202.75835 236.20,203.24399 237.35,203.71973 238.50,204.18580 239.65,204.64240 240.80,205.08976 241.95,205.52808 243.10,205.95758 244.25,206.37844 245.40,206.79087 246.55,207.19505 247.70,207.59117 248.85,207.97941 250.00,208.35996 251.15,208.73297 252.30,209.09862 253.45,209.45708 254.60,209.80850 255.75,210.15304 256.90,210.49086 258.05,210.82210 259.20,211.14691 260.35,211.46543 261.50,211.77780 262.65,212.08416 263.80,212.38464 264.95,212.67937 266.10,212.96847 267.25,213.25206 268.40,213.53027 269.55,213.80322 270.70,214.07102 271.85,214.33377 273.00,214.59160 274.15,214.84460 275.30,215.09288 276.45,215.33654 277.60,215.57568 278.75,215.81039 279.90,216.04078 281.05,216.26693 282.20,216.48894 283.35,216.70688 284.50,216.92086 285.65,217.13094 286.80,217.33722 287.95,217.53976 289.10,217.73866 290.25,217.93399 291.40,218.12581 292.55,218.31421 293.70,218.49926 294.85,218.68102 296.00,218.85956 297.15,219.03495 298.30,219.20725 299.45,219.37653 300.60,219.54285 301.75,219.70626 302.90,219.86683 304.05,220.02462 305.20,220.17968 306.35,220.33206 307.50,220.48183 308.65,220.62902 309.80,220.77370 310.95,220.91592 312.10,221.05572 313.25,221.19314 314.40,221.32825 315.55,221.46108 316.70,221.59168 317.85,221.72009 319.00,221.84636 320.15,221.97052 321.30,222.09262 322.45,222.21270 323.60,222.33080 324.75,222.44696 325.90,222.56120 327.05,222.67358 328.20,222.78413 329.35,222.89287 330.50,222.99985 331.65,223.10510 332.80,223.20865 333.95,223.31054 335.10,223.41079 336.25,223.50943 337.40,223.60651 338.55,223.70203 339.70,223.79605 340.85,223.88857 342.00,223.97964 343.15,224.06928 344.30,224.15751 345.45,224.24435 346.60,224.32985 347.75,224.41401 348.90,224.49687 350.05,224.57845 351.20,224.65877 352.35,224.73786 353.50,224.81573 354.65,224.89241 355.80,224.96792 356.95,225.04228 358.10,225.11552 359.25,225.18765 360.40,225.25868 361.55,225.32865 362.70,225.39757 363.85,225.46546 365.00,225.53234 366.15,225.59822 367.30,225.66313 368.45,225.72707 369.60,225.79007 370.75,225.85214 371.90,225.91330 373.05,225.97357 374.20,226.03295 375.35,226.09147 376.50,226.14914 377.65,226.20598 378.80,226.26199 379.95,226.31720 381.10,226.37161 382.25,226.42525 383.40,226.47812 384.55,226.53023 385.70,226.58160 386.85,226.63225 388.00,226.68218\" stroke=\"#205c9d\" stroke-width=\"3\" fill=\"none\"/><line x1=\"109.7\" y1=\"50\" x2=\"109.7\" y2=\"231\" stroke=\"#263748\" stroke-width=\"1.4\" stroke-dasharray=\"4 4\"/><circle cx=\"109.7\" cy=\"50\" r=\"4\" fill=\"#205c9d\"/><line x1=\"111\" y1=\"49\" x2=\"225\" y2=\"49\" stroke=\"#205c9d\" stroke-width=\"1.5\"/><text x=\"265\" y=\"54\" fill=\"#205c9d\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">290 nm</text></svg></div><ol type=\"a\"><li>Bestäm stjärnans yttemperatur.</li><li>Bestäm stjärnans luminositet uttryckt i solens luminositet.</li><li>En elev säger att stjärnan måste se ljussvag ut eftersom den strålar starkast i det ultravioletta området. Har eleven rätt? Motivera med hjälp av diagrammet.</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Wiens förskjutningslag: \\(\\lambda_{\\text{max}}T=2{,}898\\cdot10^{-3}\\), lös ut \\(T\\)</p><div class=\"facit-matte\">\\[T=\\frac{2{,}898\\cdot10^{-3}}{290\\cdot10^{-9}}\\approx9990\\ \\mathrm{K}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stjärnans yttemperatur är 9 990 K.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Luminositeten: \\(L=4\\pi R^2\\sigma T^4\\)</p><p>Dela med solens luminositet. Då försvinner konstanterna.</p><div class=\"facit-matte\">\\[\\frac{L}{L_{\\text{sol}}}=2{,}4^2\\cdot\\left(\\frac{9990}{5772}\\right)^4\\approx52\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stjärnans luminositet är 52 gånger solens.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Synligt ljus</p><p>Kurvan är hög även i det skuggade området. Stjärnan sänder alltså ut mycket synligt ljus trots att toppen ligger i ultraviolett.</p></li><li><p class=\"facit-rubrik\">Avståndet till stjärnan</p><p>Ju längre ljuset färdas, desto större yta sprids det över.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej. Toppens läge räcker inte för att avgöra hur ljusstark stjärnan ser ut från jorden.</p></div></div></div></div>",
     "familj": "Stefan–Boltzmanns lag",
     "formaga": [
@@ -37815,7 +39074,7 @@ window.BANK2 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>En stjärna har radien 2,4 solradier och strålar starkast vid 290 nm. Solens yttemperatur är 5 772 K. Betrakta båda stjärnorna som svartkroppar.</p><div class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"301\" viewBox=\"0 0 420 301\" role=\"img\" aria-label=\"Stjärnans maximum vid 290 nm. Det skuggade området visar synligt ljus, ungefär 400 till 700 nm.\"><title>Stjärnans maximum vid 290 nm. Det skuggade området visar synligt ljus, ungefär 400 till 700 nm.</title><rect x=\"135\" y=\"34\" width=\"69\" height=\"197\" fill=\"#fcf1bf\"/><text x=\"169\" y=\"24\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Synligt ljus</text><line x1=\"43\" y1=\"231\" x2=\"405\" y2=\"231\" stroke=\"#263748\" stroke-width=\"2\"/><line x1=\"43\" y1=\"231\" x2=\"43\" y2=\"33\" stroke=\"#263748\" stroke-width=\"2\"/><text x=\"236\" y=\"287\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Våglängd (nm)</text><g transform=\"translate(22 133) rotate(-90)\"><text x=\"0\" y=\"0\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Intensitet</text></g><line x1=\"43.0\" y1=\"231\" x2=\"43.0\" y2=\"238\" stroke=\"#263748\" stroke-width=\"2\"/><text x=\"43.0\" y=\"258\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">0</text><line x1=\"158.0\" y1=\"231\" x2=\"158.0\" y2=\"238\" stroke=\"#263748\" stroke-width=\"2\"/><text x=\"158.0\" y=\"258\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">500</text><line x1=\"273.0\" y1=\"231\" x2=\"273.0\" y2=\"238\" stroke=\"#263748\" stroke-width=\"2\"/><text x=\"273.0\" y=\"258\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">1000</text><line x1=\"388.0\" y1=\"231\" x2=\"388.0\" y2=\"238\" stroke=\"#263748\" stroke-width=\"2\"/><text x=\"388.0\" y=\"258\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">1500</text><polyline points=\"43.00,231.00000 44.15,231.00000 45.30,231.00000 46.45,231.00000 47.60,231.00000 48.75,231.00000 49.90,231.00000 51.05,231.00000 52.20,231.00000 53.35,231.00000 54.50,230.99995 55.65,230.99955 56.80,230.99743 57.95,230.98909 59.10,230.96335 60.25,230.89770 61.40,230.75406 62.55,230.47641 63.70,229.99170 64.85,229.21402 66.00,228.05139 67.15,226.41385 68.30,224.22142 69.45,221.41083 70.60,217.94024 71.75,213.79172 72.90,208.97158 74.05,203.50889 75.20,197.45269 76.35,190.86833 77.50,183.83346 78.65,176.43392 79.80,168.75992 80.95,160.90267 82.10,152.95145 83.25,144.99134 84.40,137.10144 85.55,129.35362 86.70,121.81178 87.85,114.53140 89.00,107.55952 90.15,100.93491 91.30,94.68841 92.45,88.84351 93.60,83.41686 94.75,78.41902 95.90,73.85504 97.05,69.72522 98.20,66.02571 99.35,62.74913 100.50,59.88519 101.65,57.42118 102.80,55.34248 103.95,53.63298 105.10,52.27546 106.25,51.25195 107.40,50.54398 108.55,50.13290 109.70,50.00000 110.85,50.12677 112.00,50.49500 113.15,51.08691 114.30,51.88526 115.45,52.87342 116.60,54.03539 117.75,55.35589 118.90,56.82037 120.05,58.41501 121.20,60.12672 122.35,61.94319 123.50,63.85281 124.65,65.84470 125.80,67.90868 126.95,70.03525 128.10,72.21555 129.25,74.44137 130.40,76.70506 131.55,78.99958 132.70,81.31841 133.85,83.65556 135.00,86.00549 136.15,88.36315 137.30,90.72391 138.45,93.08354 139.60,95.43818 140.75,97.78435 141.90,100.11886 143.05,102.43885 144.20,104.74176 145.35,107.02526 146.50,109.28730 147.65,111.52603 148.80,113.73984 149.95,115.92729 151.10,118.08714 152.25,120.21830 153.40,122.31985 154.55,124.39099 155.70,126.43107 156.85,128.43955 158.00,130.41599 159.15,132.36006 160.30,134.27152 161.45,136.15021 162.60,137.99604 163.75,139.80900 164.90,141.58913 166.05,143.33654 167.20,145.05136 168.35,146.73380 169.50,148.38409 170.65,150.00251 171.80,151.58936 172.95,153.14496 174.10,154.66969 175.25,156.16392 176.40,157.62804 177.55,159.06247 178.70,160.46765 179.85,161.84401 181.00,163.19200 182.15,164.51209 183.30,165.80473 184.45,167.07041 185.60,168.30959 186.75,169.52275 187.90,170.71037 189.05,171.87292 190.20,173.01089 191.35,174.12474 192.50,175.21496 193.65,176.28201 194.80,177.32635 195.95,178.34846 197.10,179.34877 198.25,180.32776 199.40,181.28587 200.55,182.22352 201.70,183.14117 202.85,184.03924 204.00,184.91815 205.15,185.77832 206.30,186.62016 207.45,187.44406 208.60,188.25042 209.75,189.03963 210.90,189.81207 212.05,190.56812 213.20,191.30813 214.35,192.03247 215.50,192.74149 216.65,193.43554 217.80,194.11495 218.95,194.78005 220.10,195.43117 221.25,196.06862 222.40,196.69272 223.55,197.30376 224.70,197.90204 225.85,198.48786 227.00,199.06150 228.15,199.62323 229.30,200.17332 230.45,200.71205 231.60,201.23967 232.75,201.75642 233.90,202.26257 235.05,202.75835 236.20,203.24399 237.35,203.71973 238.50,204.18580 239.65,204.64240 240.80,205.08976 241.95,205.52808 243.10,205.95758 244.25,206.37844 245.40,206.79087 246.55,207.19505 247.70,207.59117 248.85,207.97941 250.00,208.35996 251.15,208.73297 252.30,209.09862 253.45,209.45708 254.60,209.80850 255.75,210.15304 256.90,210.49086 258.05,210.82210 259.20,211.14691 260.35,211.46543 261.50,211.77780 262.65,212.08416 263.80,212.38464 264.95,212.67937 266.10,212.96847 267.25,213.25206 268.40,213.53027 269.55,213.80322 270.70,214.07102 271.85,214.33377 273.00,214.59160 274.15,214.84460 275.30,215.09288 276.45,215.33654 277.60,215.57568 278.75,215.81039 279.90,216.04078 281.05,216.26693 282.20,216.48894 283.35,216.70688 284.50,216.92086 285.65,217.13094 286.80,217.33722 287.95,217.53976 289.10,217.73866 290.25,217.93399 291.40,218.12581 292.55,218.31421 293.70,218.49926 294.85,218.68102 296.00,218.85956 297.15,219.03495 298.30,219.20725 299.45,219.37653 300.60,219.54285 301.75,219.70626 302.90,219.86683 304.05,220.02462 305.20,220.17968 306.35,220.33206 307.50,220.48183 308.65,220.62902 309.80,220.77370 310.95,220.91592 312.10,221.05572 313.25,221.19314 314.40,221.32825 315.55,221.46108 316.70,221.59168 317.85,221.72009 319.00,221.84636 320.15,221.97052 321.30,222.09262 322.45,222.21270 323.60,222.33080 324.75,222.44696 325.90,222.56120 327.05,222.67358 328.20,222.78413 329.35,222.89287 330.50,222.99985 331.65,223.10510 332.80,223.20865 333.95,223.31054 335.10,223.41079 336.25,223.50943 337.40,223.60651 338.55,223.70203 339.70,223.79605 340.85,223.88857 342.00,223.97964 343.15,224.06928 344.30,224.15751 345.45,224.24435 346.60,224.32985 347.75,224.41401 348.90,224.49687 350.05,224.57845 351.20,224.65877 352.35,224.73786 353.50,224.81573 354.65,224.89241 355.80,224.96792 356.95,225.04228 358.10,225.11552 359.25,225.18765 360.40,225.25868 361.55,225.32865 362.70,225.39757 363.85,225.46546 365.00,225.53234 366.15,225.59822 367.30,225.66313 368.45,225.72707 369.60,225.79007 370.75,225.85214 371.90,225.91330 373.05,225.97357 374.20,226.03295 375.35,226.09147 376.50,226.14914 377.65,226.20598 378.80,226.26199 379.95,226.31720 381.10,226.37161 382.25,226.42525 383.40,226.47812 384.55,226.53023 385.70,226.58160 386.85,226.63225 388.00,226.68218\" stroke=\"#205c9d\" stroke-width=\"3\" fill=\"none\"/><line x1=\"109.7\" y1=\"50\" x2=\"109.7\" y2=\"231\" stroke=\"#263748\" stroke-width=\"1.4\" stroke-dasharray=\"4 4\"/><circle cx=\"109.7\" cy=\"50\" r=\"4\" fill=\"#205c9d\"/><line x1=\"111\" y1=\"49\" x2=\"225\" y2=\"49\" stroke=\"#205c9d\" stroke-width=\"1.5\"/><text x=\"265\" y=\"54\" fill=\"#205c9d\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">290 nm</text></svg></div><div class=\"spel-en-del\"><p>Bestäm stjärnans yttemperatur.</p></div>",
+        "t": "<p>En stjärna har radien 2,4 solradier och strålar starkast vid 290 nm. Solens yttemperatur är 5 772 K. Räkna båda stjärnorna som svartkroppar.</p><div class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"301\" viewBox=\"0 0 420 301\" role=\"img\" aria-label=\"Stjärnans maximum vid 290 nm. Det skuggade området visar synligt ljus, ungefär 400 till 700 nm.\"><title>Stjärnans maximum vid 290 nm. Det skuggade området visar synligt ljus, ungefär 400 till 700 nm.</title><rect x=\"135\" y=\"34\" width=\"69\" height=\"197\" fill=\"#fcf1bf\"/><text x=\"169\" y=\"24\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Synligt ljus</text><line x1=\"43\" y1=\"231\" x2=\"405\" y2=\"231\" stroke=\"#263748\" stroke-width=\"2\"/><line x1=\"43\" y1=\"231\" x2=\"43\" y2=\"33\" stroke=\"#263748\" stroke-width=\"2\"/><text x=\"236\" y=\"287\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Våglängd (nm)</text><g transform=\"translate(22 133) rotate(-90)\"><text x=\"0\" y=\"0\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Intensitet</text></g><line x1=\"43.0\" y1=\"231\" x2=\"43.0\" y2=\"238\" stroke=\"#263748\" stroke-width=\"2\"/><text x=\"43.0\" y=\"258\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">0</text><line x1=\"158.0\" y1=\"231\" x2=\"158.0\" y2=\"238\" stroke=\"#263748\" stroke-width=\"2\"/><text x=\"158.0\" y=\"258\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">500</text><line x1=\"273.0\" y1=\"231\" x2=\"273.0\" y2=\"238\" stroke=\"#263748\" stroke-width=\"2\"/><text x=\"273.0\" y=\"258\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">1000</text><line x1=\"388.0\" y1=\"231\" x2=\"388.0\" y2=\"238\" stroke=\"#263748\" stroke-width=\"2\"/><text x=\"388.0\" y=\"258\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">1500</text><polyline points=\"43.00,231.00000 44.15,231.00000 45.30,231.00000 46.45,231.00000 47.60,231.00000 48.75,231.00000 49.90,231.00000 51.05,231.00000 52.20,231.00000 53.35,231.00000 54.50,230.99995 55.65,230.99955 56.80,230.99743 57.95,230.98909 59.10,230.96335 60.25,230.89770 61.40,230.75406 62.55,230.47641 63.70,229.99170 64.85,229.21402 66.00,228.05139 67.15,226.41385 68.30,224.22142 69.45,221.41083 70.60,217.94024 71.75,213.79172 72.90,208.97158 74.05,203.50889 75.20,197.45269 76.35,190.86833 77.50,183.83346 78.65,176.43392 79.80,168.75992 80.95,160.90267 82.10,152.95145 83.25,144.99134 84.40,137.10144 85.55,129.35362 86.70,121.81178 87.85,114.53140 89.00,107.55952 90.15,100.93491 91.30,94.68841 92.45,88.84351 93.60,83.41686 94.75,78.41902 95.90,73.85504 97.05,69.72522 98.20,66.02571 99.35,62.74913 100.50,59.88519 101.65,57.42118 102.80,55.34248 103.95,53.63298 105.10,52.27546 106.25,51.25195 107.40,50.54398 108.55,50.13290 109.70,50.00000 110.85,50.12677 112.00,50.49500 113.15,51.08691 114.30,51.88526 115.45,52.87342 116.60,54.03539 117.75,55.35589 118.90,56.82037 120.05,58.41501 121.20,60.12672 122.35,61.94319 123.50,63.85281 124.65,65.84470 125.80,67.90868 126.95,70.03525 128.10,72.21555 129.25,74.44137 130.40,76.70506 131.55,78.99958 132.70,81.31841 133.85,83.65556 135.00,86.00549 136.15,88.36315 137.30,90.72391 138.45,93.08354 139.60,95.43818 140.75,97.78435 141.90,100.11886 143.05,102.43885 144.20,104.74176 145.35,107.02526 146.50,109.28730 147.65,111.52603 148.80,113.73984 149.95,115.92729 151.10,118.08714 152.25,120.21830 153.40,122.31985 154.55,124.39099 155.70,126.43107 156.85,128.43955 158.00,130.41599 159.15,132.36006 160.30,134.27152 161.45,136.15021 162.60,137.99604 163.75,139.80900 164.90,141.58913 166.05,143.33654 167.20,145.05136 168.35,146.73380 169.50,148.38409 170.65,150.00251 171.80,151.58936 172.95,153.14496 174.10,154.66969 175.25,156.16392 176.40,157.62804 177.55,159.06247 178.70,160.46765 179.85,161.84401 181.00,163.19200 182.15,164.51209 183.30,165.80473 184.45,167.07041 185.60,168.30959 186.75,169.52275 187.90,170.71037 189.05,171.87292 190.20,173.01089 191.35,174.12474 192.50,175.21496 193.65,176.28201 194.80,177.32635 195.95,178.34846 197.10,179.34877 198.25,180.32776 199.40,181.28587 200.55,182.22352 201.70,183.14117 202.85,184.03924 204.00,184.91815 205.15,185.77832 206.30,186.62016 207.45,187.44406 208.60,188.25042 209.75,189.03963 210.90,189.81207 212.05,190.56812 213.20,191.30813 214.35,192.03247 215.50,192.74149 216.65,193.43554 217.80,194.11495 218.95,194.78005 220.10,195.43117 221.25,196.06862 222.40,196.69272 223.55,197.30376 224.70,197.90204 225.85,198.48786 227.00,199.06150 228.15,199.62323 229.30,200.17332 230.45,200.71205 231.60,201.23967 232.75,201.75642 233.90,202.26257 235.05,202.75835 236.20,203.24399 237.35,203.71973 238.50,204.18580 239.65,204.64240 240.80,205.08976 241.95,205.52808 243.10,205.95758 244.25,206.37844 245.40,206.79087 246.55,207.19505 247.70,207.59117 248.85,207.97941 250.00,208.35996 251.15,208.73297 252.30,209.09862 253.45,209.45708 254.60,209.80850 255.75,210.15304 256.90,210.49086 258.05,210.82210 259.20,211.14691 260.35,211.46543 261.50,211.77780 262.65,212.08416 263.80,212.38464 264.95,212.67937 266.10,212.96847 267.25,213.25206 268.40,213.53027 269.55,213.80322 270.70,214.07102 271.85,214.33377 273.00,214.59160 274.15,214.84460 275.30,215.09288 276.45,215.33654 277.60,215.57568 278.75,215.81039 279.90,216.04078 281.05,216.26693 282.20,216.48894 283.35,216.70688 284.50,216.92086 285.65,217.13094 286.80,217.33722 287.95,217.53976 289.10,217.73866 290.25,217.93399 291.40,218.12581 292.55,218.31421 293.70,218.49926 294.85,218.68102 296.00,218.85956 297.15,219.03495 298.30,219.20725 299.45,219.37653 300.60,219.54285 301.75,219.70626 302.90,219.86683 304.05,220.02462 305.20,220.17968 306.35,220.33206 307.50,220.48183 308.65,220.62902 309.80,220.77370 310.95,220.91592 312.10,221.05572 313.25,221.19314 314.40,221.32825 315.55,221.46108 316.70,221.59168 317.85,221.72009 319.00,221.84636 320.15,221.97052 321.30,222.09262 322.45,222.21270 323.60,222.33080 324.75,222.44696 325.90,222.56120 327.05,222.67358 328.20,222.78413 329.35,222.89287 330.50,222.99985 331.65,223.10510 332.80,223.20865 333.95,223.31054 335.10,223.41079 336.25,223.50943 337.40,223.60651 338.55,223.70203 339.70,223.79605 340.85,223.88857 342.00,223.97964 343.15,224.06928 344.30,224.15751 345.45,224.24435 346.60,224.32985 347.75,224.41401 348.90,224.49687 350.05,224.57845 351.20,224.65877 352.35,224.73786 353.50,224.81573 354.65,224.89241 355.80,224.96792 356.95,225.04228 358.10,225.11552 359.25,225.18765 360.40,225.25868 361.55,225.32865 362.70,225.39757 363.85,225.46546 365.00,225.53234 366.15,225.59822 367.30,225.66313 368.45,225.72707 369.60,225.79007 370.75,225.85214 371.90,225.91330 373.05,225.97357 374.20,226.03295 375.35,226.09147 376.50,226.14914 377.65,226.20598 378.80,226.26199 379.95,226.31720 381.10,226.37161 382.25,226.42525 383.40,226.47812 384.55,226.53023 385.70,226.58160 386.85,226.63225 388.00,226.68218\" stroke=\"#205c9d\" stroke-width=\"3\" fill=\"none\"/><line x1=\"109.7\" y1=\"50\" x2=\"109.7\" y2=\"231\" stroke=\"#263748\" stroke-width=\"1.4\" stroke-dasharray=\"4 4\"/><circle cx=\"109.7\" cy=\"50\" r=\"4\" fill=\"#205c9d\"/><line x1=\"111\" y1=\"49\" x2=\"225\" y2=\"49\" stroke=\"#205c9d\" stroke-width=\"1.5\"/><text x=\"265\" y=\"54\" fill=\"#205c9d\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">290 nm</text></svg></div><div class=\"spel-en-del\"><p>Bestäm stjärnans yttemperatur.</p></div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Wiens förskjutningslag: \\(\\lambda_{\\text{max}}T=2{,}898\\cdot10^{-3}\\), lös ut \\(T\\)</p><div class=\"facit-matte\">\\[T=\\frac{2{,}898\\cdot10^{-3}}{290\\cdot10^{-9}}\\approx9990\\ \\mathrm{K}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stjärnans yttemperatur är 9 990 K.</p></div>",
         "ledtrad": "<p>Hur hör våglängden där strålningen är starkast ihop med temperaturen?</p>",
         "niva": "A",
@@ -37824,7 +39083,7 @@ window.BANK2 = [
       },
       {
         "etikett": "b",
-        "t": "<p>En stjärna har radien 2,4 solradier och strålar starkast vid 290 nm. Solens yttemperatur är 5 772 K. Betrakta båda stjärnorna som svartkroppar.</p><div class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"301\" viewBox=\"0 0 420 301\" role=\"img\" aria-label=\"Stjärnans maximum vid 290 nm. Det skuggade området visar synligt ljus, ungefär 400 till 700 nm.\"><title>Stjärnans maximum vid 290 nm. Det skuggade området visar synligt ljus, ungefär 400 till 700 nm.</title><rect x=\"135\" y=\"34\" width=\"69\" height=\"197\" fill=\"#fcf1bf\"/><text x=\"169\" y=\"24\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Synligt ljus</text><line x1=\"43\" y1=\"231\" x2=\"405\" y2=\"231\" stroke=\"#263748\" stroke-width=\"2\"/><line x1=\"43\" y1=\"231\" x2=\"43\" y2=\"33\" stroke=\"#263748\" stroke-width=\"2\"/><text x=\"236\" y=\"287\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Våglängd (nm)</text><g transform=\"translate(22 133) rotate(-90)\"><text x=\"0\" y=\"0\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Intensitet</text></g><line x1=\"43.0\" y1=\"231\" x2=\"43.0\" y2=\"238\" stroke=\"#263748\" stroke-width=\"2\"/><text x=\"43.0\" y=\"258\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">0</text><line x1=\"158.0\" y1=\"231\" x2=\"158.0\" y2=\"238\" stroke=\"#263748\" stroke-width=\"2\"/><text x=\"158.0\" y=\"258\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">500</text><line x1=\"273.0\" y1=\"231\" x2=\"273.0\" y2=\"238\" stroke=\"#263748\" stroke-width=\"2\"/><text x=\"273.0\" y=\"258\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">1000</text><line x1=\"388.0\" y1=\"231\" x2=\"388.0\" y2=\"238\" stroke=\"#263748\" stroke-width=\"2\"/><text x=\"388.0\" y=\"258\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">1500</text><polyline points=\"43.00,231.00000 44.15,231.00000 45.30,231.00000 46.45,231.00000 47.60,231.00000 48.75,231.00000 49.90,231.00000 51.05,231.00000 52.20,231.00000 53.35,231.00000 54.50,230.99995 55.65,230.99955 56.80,230.99743 57.95,230.98909 59.10,230.96335 60.25,230.89770 61.40,230.75406 62.55,230.47641 63.70,229.99170 64.85,229.21402 66.00,228.05139 67.15,226.41385 68.30,224.22142 69.45,221.41083 70.60,217.94024 71.75,213.79172 72.90,208.97158 74.05,203.50889 75.20,197.45269 76.35,190.86833 77.50,183.83346 78.65,176.43392 79.80,168.75992 80.95,160.90267 82.10,152.95145 83.25,144.99134 84.40,137.10144 85.55,129.35362 86.70,121.81178 87.85,114.53140 89.00,107.55952 90.15,100.93491 91.30,94.68841 92.45,88.84351 93.60,83.41686 94.75,78.41902 95.90,73.85504 97.05,69.72522 98.20,66.02571 99.35,62.74913 100.50,59.88519 101.65,57.42118 102.80,55.34248 103.95,53.63298 105.10,52.27546 106.25,51.25195 107.40,50.54398 108.55,50.13290 109.70,50.00000 110.85,50.12677 112.00,50.49500 113.15,51.08691 114.30,51.88526 115.45,52.87342 116.60,54.03539 117.75,55.35589 118.90,56.82037 120.05,58.41501 121.20,60.12672 122.35,61.94319 123.50,63.85281 124.65,65.84470 125.80,67.90868 126.95,70.03525 128.10,72.21555 129.25,74.44137 130.40,76.70506 131.55,78.99958 132.70,81.31841 133.85,83.65556 135.00,86.00549 136.15,88.36315 137.30,90.72391 138.45,93.08354 139.60,95.43818 140.75,97.78435 141.90,100.11886 143.05,102.43885 144.20,104.74176 145.35,107.02526 146.50,109.28730 147.65,111.52603 148.80,113.73984 149.95,115.92729 151.10,118.08714 152.25,120.21830 153.40,122.31985 154.55,124.39099 155.70,126.43107 156.85,128.43955 158.00,130.41599 159.15,132.36006 160.30,134.27152 161.45,136.15021 162.60,137.99604 163.75,139.80900 164.90,141.58913 166.05,143.33654 167.20,145.05136 168.35,146.73380 169.50,148.38409 170.65,150.00251 171.80,151.58936 172.95,153.14496 174.10,154.66969 175.25,156.16392 176.40,157.62804 177.55,159.06247 178.70,160.46765 179.85,161.84401 181.00,163.19200 182.15,164.51209 183.30,165.80473 184.45,167.07041 185.60,168.30959 186.75,169.52275 187.90,170.71037 189.05,171.87292 190.20,173.01089 191.35,174.12474 192.50,175.21496 193.65,176.28201 194.80,177.32635 195.95,178.34846 197.10,179.34877 198.25,180.32776 199.40,181.28587 200.55,182.22352 201.70,183.14117 202.85,184.03924 204.00,184.91815 205.15,185.77832 206.30,186.62016 207.45,187.44406 208.60,188.25042 209.75,189.03963 210.90,189.81207 212.05,190.56812 213.20,191.30813 214.35,192.03247 215.50,192.74149 216.65,193.43554 217.80,194.11495 218.95,194.78005 220.10,195.43117 221.25,196.06862 222.40,196.69272 223.55,197.30376 224.70,197.90204 225.85,198.48786 227.00,199.06150 228.15,199.62323 229.30,200.17332 230.45,200.71205 231.60,201.23967 232.75,201.75642 233.90,202.26257 235.05,202.75835 236.20,203.24399 237.35,203.71973 238.50,204.18580 239.65,204.64240 240.80,205.08976 241.95,205.52808 243.10,205.95758 244.25,206.37844 245.40,206.79087 246.55,207.19505 247.70,207.59117 248.85,207.97941 250.00,208.35996 251.15,208.73297 252.30,209.09862 253.45,209.45708 254.60,209.80850 255.75,210.15304 256.90,210.49086 258.05,210.82210 259.20,211.14691 260.35,211.46543 261.50,211.77780 262.65,212.08416 263.80,212.38464 264.95,212.67937 266.10,212.96847 267.25,213.25206 268.40,213.53027 269.55,213.80322 270.70,214.07102 271.85,214.33377 273.00,214.59160 274.15,214.84460 275.30,215.09288 276.45,215.33654 277.60,215.57568 278.75,215.81039 279.90,216.04078 281.05,216.26693 282.20,216.48894 283.35,216.70688 284.50,216.92086 285.65,217.13094 286.80,217.33722 287.95,217.53976 289.10,217.73866 290.25,217.93399 291.40,218.12581 292.55,218.31421 293.70,218.49926 294.85,218.68102 296.00,218.85956 297.15,219.03495 298.30,219.20725 299.45,219.37653 300.60,219.54285 301.75,219.70626 302.90,219.86683 304.05,220.02462 305.20,220.17968 306.35,220.33206 307.50,220.48183 308.65,220.62902 309.80,220.77370 310.95,220.91592 312.10,221.05572 313.25,221.19314 314.40,221.32825 315.55,221.46108 316.70,221.59168 317.85,221.72009 319.00,221.84636 320.15,221.97052 321.30,222.09262 322.45,222.21270 323.60,222.33080 324.75,222.44696 325.90,222.56120 327.05,222.67358 328.20,222.78413 329.35,222.89287 330.50,222.99985 331.65,223.10510 332.80,223.20865 333.95,223.31054 335.10,223.41079 336.25,223.50943 337.40,223.60651 338.55,223.70203 339.70,223.79605 340.85,223.88857 342.00,223.97964 343.15,224.06928 344.30,224.15751 345.45,224.24435 346.60,224.32985 347.75,224.41401 348.90,224.49687 350.05,224.57845 351.20,224.65877 352.35,224.73786 353.50,224.81573 354.65,224.89241 355.80,224.96792 356.95,225.04228 358.10,225.11552 359.25,225.18765 360.40,225.25868 361.55,225.32865 362.70,225.39757 363.85,225.46546 365.00,225.53234 366.15,225.59822 367.30,225.66313 368.45,225.72707 369.60,225.79007 370.75,225.85214 371.90,225.91330 373.05,225.97357 374.20,226.03295 375.35,226.09147 376.50,226.14914 377.65,226.20598 378.80,226.26199 379.95,226.31720 381.10,226.37161 382.25,226.42525 383.40,226.47812 384.55,226.53023 385.70,226.58160 386.85,226.63225 388.00,226.68218\" stroke=\"#205c9d\" stroke-width=\"3\" fill=\"none\"/><line x1=\"109.7\" y1=\"50\" x2=\"109.7\" y2=\"231\" stroke=\"#263748\" stroke-width=\"1.4\" stroke-dasharray=\"4 4\"/><circle cx=\"109.7\" cy=\"50\" r=\"4\" fill=\"#205c9d\"/><line x1=\"111\" y1=\"49\" x2=\"225\" y2=\"49\" stroke=\"#205c9d\" stroke-width=\"1.5\"/><text x=\"265\" y=\"54\" fill=\"#205c9d\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">290 nm</text></svg></div><div class=\"spel-en-del\"><p>Bestäm stjärnans luminositet uttryckt i solens luminositet.</p></div>",
+        "t": "<p>En stjärna har radien 2,4 solradier och strålar starkast vid 290 nm. Solens yttemperatur är 5 772 K. Räkna båda stjärnorna som svartkroppar.</p><div class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"301\" viewBox=\"0 0 420 301\" role=\"img\" aria-label=\"Stjärnans maximum vid 290 nm. Det skuggade området visar synligt ljus, ungefär 400 till 700 nm.\"><title>Stjärnans maximum vid 290 nm. Det skuggade området visar synligt ljus, ungefär 400 till 700 nm.</title><rect x=\"135\" y=\"34\" width=\"69\" height=\"197\" fill=\"#fcf1bf\"/><text x=\"169\" y=\"24\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Synligt ljus</text><line x1=\"43\" y1=\"231\" x2=\"405\" y2=\"231\" stroke=\"#263748\" stroke-width=\"2\"/><line x1=\"43\" y1=\"231\" x2=\"43\" y2=\"33\" stroke=\"#263748\" stroke-width=\"2\"/><text x=\"236\" y=\"287\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Våglängd (nm)</text><g transform=\"translate(22 133) rotate(-90)\"><text x=\"0\" y=\"0\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Intensitet</text></g><line x1=\"43.0\" y1=\"231\" x2=\"43.0\" y2=\"238\" stroke=\"#263748\" stroke-width=\"2\"/><text x=\"43.0\" y=\"258\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">0</text><line x1=\"158.0\" y1=\"231\" x2=\"158.0\" y2=\"238\" stroke=\"#263748\" stroke-width=\"2\"/><text x=\"158.0\" y=\"258\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">500</text><line x1=\"273.0\" y1=\"231\" x2=\"273.0\" y2=\"238\" stroke=\"#263748\" stroke-width=\"2\"/><text x=\"273.0\" y=\"258\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">1000</text><line x1=\"388.0\" y1=\"231\" x2=\"388.0\" y2=\"238\" stroke=\"#263748\" stroke-width=\"2\"/><text x=\"388.0\" y=\"258\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">1500</text><polyline points=\"43.00,231.00000 44.15,231.00000 45.30,231.00000 46.45,231.00000 47.60,231.00000 48.75,231.00000 49.90,231.00000 51.05,231.00000 52.20,231.00000 53.35,231.00000 54.50,230.99995 55.65,230.99955 56.80,230.99743 57.95,230.98909 59.10,230.96335 60.25,230.89770 61.40,230.75406 62.55,230.47641 63.70,229.99170 64.85,229.21402 66.00,228.05139 67.15,226.41385 68.30,224.22142 69.45,221.41083 70.60,217.94024 71.75,213.79172 72.90,208.97158 74.05,203.50889 75.20,197.45269 76.35,190.86833 77.50,183.83346 78.65,176.43392 79.80,168.75992 80.95,160.90267 82.10,152.95145 83.25,144.99134 84.40,137.10144 85.55,129.35362 86.70,121.81178 87.85,114.53140 89.00,107.55952 90.15,100.93491 91.30,94.68841 92.45,88.84351 93.60,83.41686 94.75,78.41902 95.90,73.85504 97.05,69.72522 98.20,66.02571 99.35,62.74913 100.50,59.88519 101.65,57.42118 102.80,55.34248 103.95,53.63298 105.10,52.27546 106.25,51.25195 107.40,50.54398 108.55,50.13290 109.70,50.00000 110.85,50.12677 112.00,50.49500 113.15,51.08691 114.30,51.88526 115.45,52.87342 116.60,54.03539 117.75,55.35589 118.90,56.82037 120.05,58.41501 121.20,60.12672 122.35,61.94319 123.50,63.85281 124.65,65.84470 125.80,67.90868 126.95,70.03525 128.10,72.21555 129.25,74.44137 130.40,76.70506 131.55,78.99958 132.70,81.31841 133.85,83.65556 135.00,86.00549 136.15,88.36315 137.30,90.72391 138.45,93.08354 139.60,95.43818 140.75,97.78435 141.90,100.11886 143.05,102.43885 144.20,104.74176 145.35,107.02526 146.50,109.28730 147.65,111.52603 148.80,113.73984 149.95,115.92729 151.10,118.08714 152.25,120.21830 153.40,122.31985 154.55,124.39099 155.70,126.43107 156.85,128.43955 158.00,130.41599 159.15,132.36006 160.30,134.27152 161.45,136.15021 162.60,137.99604 163.75,139.80900 164.90,141.58913 166.05,143.33654 167.20,145.05136 168.35,146.73380 169.50,148.38409 170.65,150.00251 171.80,151.58936 172.95,153.14496 174.10,154.66969 175.25,156.16392 176.40,157.62804 177.55,159.06247 178.70,160.46765 179.85,161.84401 181.00,163.19200 182.15,164.51209 183.30,165.80473 184.45,167.07041 185.60,168.30959 186.75,169.52275 187.90,170.71037 189.05,171.87292 190.20,173.01089 191.35,174.12474 192.50,175.21496 193.65,176.28201 194.80,177.32635 195.95,178.34846 197.10,179.34877 198.25,180.32776 199.40,181.28587 200.55,182.22352 201.70,183.14117 202.85,184.03924 204.00,184.91815 205.15,185.77832 206.30,186.62016 207.45,187.44406 208.60,188.25042 209.75,189.03963 210.90,189.81207 212.05,190.56812 213.20,191.30813 214.35,192.03247 215.50,192.74149 216.65,193.43554 217.80,194.11495 218.95,194.78005 220.10,195.43117 221.25,196.06862 222.40,196.69272 223.55,197.30376 224.70,197.90204 225.85,198.48786 227.00,199.06150 228.15,199.62323 229.30,200.17332 230.45,200.71205 231.60,201.23967 232.75,201.75642 233.90,202.26257 235.05,202.75835 236.20,203.24399 237.35,203.71973 238.50,204.18580 239.65,204.64240 240.80,205.08976 241.95,205.52808 243.10,205.95758 244.25,206.37844 245.40,206.79087 246.55,207.19505 247.70,207.59117 248.85,207.97941 250.00,208.35996 251.15,208.73297 252.30,209.09862 253.45,209.45708 254.60,209.80850 255.75,210.15304 256.90,210.49086 258.05,210.82210 259.20,211.14691 260.35,211.46543 261.50,211.77780 262.65,212.08416 263.80,212.38464 264.95,212.67937 266.10,212.96847 267.25,213.25206 268.40,213.53027 269.55,213.80322 270.70,214.07102 271.85,214.33377 273.00,214.59160 274.15,214.84460 275.30,215.09288 276.45,215.33654 277.60,215.57568 278.75,215.81039 279.90,216.04078 281.05,216.26693 282.20,216.48894 283.35,216.70688 284.50,216.92086 285.65,217.13094 286.80,217.33722 287.95,217.53976 289.10,217.73866 290.25,217.93399 291.40,218.12581 292.55,218.31421 293.70,218.49926 294.85,218.68102 296.00,218.85956 297.15,219.03495 298.30,219.20725 299.45,219.37653 300.60,219.54285 301.75,219.70626 302.90,219.86683 304.05,220.02462 305.20,220.17968 306.35,220.33206 307.50,220.48183 308.65,220.62902 309.80,220.77370 310.95,220.91592 312.10,221.05572 313.25,221.19314 314.40,221.32825 315.55,221.46108 316.70,221.59168 317.85,221.72009 319.00,221.84636 320.15,221.97052 321.30,222.09262 322.45,222.21270 323.60,222.33080 324.75,222.44696 325.90,222.56120 327.05,222.67358 328.20,222.78413 329.35,222.89287 330.50,222.99985 331.65,223.10510 332.80,223.20865 333.95,223.31054 335.10,223.41079 336.25,223.50943 337.40,223.60651 338.55,223.70203 339.70,223.79605 340.85,223.88857 342.00,223.97964 343.15,224.06928 344.30,224.15751 345.45,224.24435 346.60,224.32985 347.75,224.41401 348.90,224.49687 350.05,224.57845 351.20,224.65877 352.35,224.73786 353.50,224.81573 354.65,224.89241 355.80,224.96792 356.95,225.04228 358.10,225.11552 359.25,225.18765 360.40,225.25868 361.55,225.32865 362.70,225.39757 363.85,225.46546 365.00,225.53234 366.15,225.59822 367.30,225.66313 368.45,225.72707 369.60,225.79007 370.75,225.85214 371.90,225.91330 373.05,225.97357 374.20,226.03295 375.35,226.09147 376.50,226.14914 377.65,226.20598 378.80,226.26199 379.95,226.31720 381.10,226.37161 382.25,226.42525 383.40,226.47812 384.55,226.53023 385.70,226.58160 386.85,226.63225 388.00,226.68218\" stroke=\"#205c9d\" stroke-width=\"3\" fill=\"none\"/><line x1=\"109.7\" y1=\"50\" x2=\"109.7\" y2=\"231\" stroke=\"#263748\" stroke-width=\"1.4\" stroke-dasharray=\"4 4\"/><circle cx=\"109.7\" cy=\"50\" r=\"4\" fill=\"#205c9d\"/><line x1=\"111\" y1=\"49\" x2=\"225\" y2=\"49\" stroke=\"#205c9d\" stroke-width=\"1.5\"/><text x=\"265\" y=\"54\" fill=\"#205c9d\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">290 nm</text></svg></div><div class=\"spel-en-del\"><p>Bestäm stjärnans luminositet uttryckt i solens luminositet.</p></div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Wiens förskjutningslag: \\(\\lambda_{\\text{max}}T=2{,}898\\cdot10^{-3}\\), lös ut \\(T\\)</p><div class=\"facit-matte\">\\[T=\\frac{2{,}898\\cdot10^{-3}}{290\\cdot10^{-9}}\\approx9990\\ \\mathrm{K}\\]</div></li><li><p class=\"facit-rubrik\">Luminositeten: \\(L=4\\pi R^2\\sigma T^4\\)</p><p>Dela med solens luminositet. Då försvinner konstanterna.</p><div class=\"facit-matte\">\\[\\frac{L}{L_{\\text{sol}}}=2{,}4^2\\cdot\\left(\\frac{9990}{5772}\\right)^4\\approx52\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stjärnans luminositet är 52 gånger solens.</p></div>",
         "ledtrad": "<p>Hur hög är stjärnans temperatur? Hur beror luminositeten på radien och temperaturen?</p>",
         "niva": "A",
@@ -37833,7 +39092,7 @@ window.BANK2 = [
       },
       {
         "etikett": "c",
-        "t": "<p>En stjärna har radien 2,4 solradier och strålar starkast vid 290 nm. Solens yttemperatur är 5 772 K. Betrakta båda stjärnorna som svartkroppar.</p><div class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"301\" viewBox=\"0 0 420 301\" role=\"img\" aria-label=\"Stjärnans maximum vid 290 nm. Det skuggade området visar synligt ljus, ungefär 400 till 700 nm.\"><title>Stjärnans maximum vid 290 nm. Det skuggade området visar synligt ljus, ungefär 400 till 700 nm.</title><rect x=\"135\" y=\"34\" width=\"69\" height=\"197\" fill=\"#fcf1bf\"/><text x=\"169\" y=\"24\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Synligt ljus</text><line x1=\"43\" y1=\"231\" x2=\"405\" y2=\"231\" stroke=\"#263748\" stroke-width=\"2\"/><line x1=\"43\" y1=\"231\" x2=\"43\" y2=\"33\" stroke=\"#263748\" stroke-width=\"2\"/><text x=\"236\" y=\"287\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Våglängd (nm)</text><g transform=\"translate(22 133) rotate(-90)\"><text x=\"0\" y=\"0\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Intensitet</text></g><line x1=\"43.0\" y1=\"231\" x2=\"43.0\" y2=\"238\" stroke=\"#263748\" stroke-width=\"2\"/><text x=\"43.0\" y=\"258\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">0</text><line x1=\"158.0\" y1=\"231\" x2=\"158.0\" y2=\"238\" stroke=\"#263748\" stroke-width=\"2\"/><text x=\"158.0\" y=\"258\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">500</text><line x1=\"273.0\" y1=\"231\" x2=\"273.0\" y2=\"238\" stroke=\"#263748\" stroke-width=\"2\"/><text x=\"273.0\" y=\"258\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">1000</text><line x1=\"388.0\" y1=\"231\" x2=\"388.0\" y2=\"238\" stroke=\"#263748\" stroke-width=\"2\"/><text x=\"388.0\" y=\"258\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">1500</text><polyline points=\"43.00,231.00000 44.15,231.00000 45.30,231.00000 46.45,231.00000 47.60,231.00000 48.75,231.00000 49.90,231.00000 51.05,231.00000 52.20,231.00000 53.35,231.00000 54.50,230.99995 55.65,230.99955 56.80,230.99743 57.95,230.98909 59.10,230.96335 60.25,230.89770 61.40,230.75406 62.55,230.47641 63.70,229.99170 64.85,229.21402 66.00,228.05139 67.15,226.41385 68.30,224.22142 69.45,221.41083 70.60,217.94024 71.75,213.79172 72.90,208.97158 74.05,203.50889 75.20,197.45269 76.35,190.86833 77.50,183.83346 78.65,176.43392 79.80,168.75992 80.95,160.90267 82.10,152.95145 83.25,144.99134 84.40,137.10144 85.55,129.35362 86.70,121.81178 87.85,114.53140 89.00,107.55952 90.15,100.93491 91.30,94.68841 92.45,88.84351 93.60,83.41686 94.75,78.41902 95.90,73.85504 97.05,69.72522 98.20,66.02571 99.35,62.74913 100.50,59.88519 101.65,57.42118 102.80,55.34248 103.95,53.63298 105.10,52.27546 106.25,51.25195 107.40,50.54398 108.55,50.13290 109.70,50.00000 110.85,50.12677 112.00,50.49500 113.15,51.08691 114.30,51.88526 115.45,52.87342 116.60,54.03539 117.75,55.35589 118.90,56.82037 120.05,58.41501 121.20,60.12672 122.35,61.94319 123.50,63.85281 124.65,65.84470 125.80,67.90868 126.95,70.03525 128.10,72.21555 129.25,74.44137 130.40,76.70506 131.55,78.99958 132.70,81.31841 133.85,83.65556 135.00,86.00549 136.15,88.36315 137.30,90.72391 138.45,93.08354 139.60,95.43818 140.75,97.78435 141.90,100.11886 143.05,102.43885 144.20,104.74176 145.35,107.02526 146.50,109.28730 147.65,111.52603 148.80,113.73984 149.95,115.92729 151.10,118.08714 152.25,120.21830 153.40,122.31985 154.55,124.39099 155.70,126.43107 156.85,128.43955 158.00,130.41599 159.15,132.36006 160.30,134.27152 161.45,136.15021 162.60,137.99604 163.75,139.80900 164.90,141.58913 166.05,143.33654 167.20,145.05136 168.35,146.73380 169.50,148.38409 170.65,150.00251 171.80,151.58936 172.95,153.14496 174.10,154.66969 175.25,156.16392 176.40,157.62804 177.55,159.06247 178.70,160.46765 179.85,161.84401 181.00,163.19200 182.15,164.51209 183.30,165.80473 184.45,167.07041 185.60,168.30959 186.75,169.52275 187.90,170.71037 189.05,171.87292 190.20,173.01089 191.35,174.12474 192.50,175.21496 193.65,176.28201 194.80,177.32635 195.95,178.34846 197.10,179.34877 198.25,180.32776 199.40,181.28587 200.55,182.22352 201.70,183.14117 202.85,184.03924 204.00,184.91815 205.15,185.77832 206.30,186.62016 207.45,187.44406 208.60,188.25042 209.75,189.03963 210.90,189.81207 212.05,190.56812 213.20,191.30813 214.35,192.03247 215.50,192.74149 216.65,193.43554 217.80,194.11495 218.95,194.78005 220.10,195.43117 221.25,196.06862 222.40,196.69272 223.55,197.30376 224.70,197.90204 225.85,198.48786 227.00,199.06150 228.15,199.62323 229.30,200.17332 230.45,200.71205 231.60,201.23967 232.75,201.75642 233.90,202.26257 235.05,202.75835 236.20,203.24399 237.35,203.71973 238.50,204.18580 239.65,204.64240 240.80,205.08976 241.95,205.52808 243.10,205.95758 244.25,206.37844 245.40,206.79087 246.55,207.19505 247.70,207.59117 248.85,207.97941 250.00,208.35996 251.15,208.73297 252.30,209.09862 253.45,209.45708 254.60,209.80850 255.75,210.15304 256.90,210.49086 258.05,210.82210 259.20,211.14691 260.35,211.46543 261.50,211.77780 262.65,212.08416 263.80,212.38464 264.95,212.67937 266.10,212.96847 267.25,213.25206 268.40,213.53027 269.55,213.80322 270.70,214.07102 271.85,214.33377 273.00,214.59160 274.15,214.84460 275.30,215.09288 276.45,215.33654 277.60,215.57568 278.75,215.81039 279.90,216.04078 281.05,216.26693 282.20,216.48894 283.35,216.70688 284.50,216.92086 285.65,217.13094 286.80,217.33722 287.95,217.53976 289.10,217.73866 290.25,217.93399 291.40,218.12581 292.55,218.31421 293.70,218.49926 294.85,218.68102 296.00,218.85956 297.15,219.03495 298.30,219.20725 299.45,219.37653 300.60,219.54285 301.75,219.70626 302.90,219.86683 304.05,220.02462 305.20,220.17968 306.35,220.33206 307.50,220.48183 308.65,220.62902 309.80,220.77370 310.95,220.91592 312.10,221.05572 313.25,221.19314 314.40,221.32825 315.55,221.46108 316.70,221.59168 317.85,221.72009 319.00,221.84636 320.15,221.97052 321.30,222.09262 322.45,222.21270 323.60,222.33080 324.75,222.44696 325.90,222.56120 327.05,222.67358 328.20,222.78413 329.35,222.89287 330.50,222.99985 331.65,223.10510 332.80,223.20865 333.95,223.31054 335.10,223.41079 336.25,223.50943 337.40,223.60651 338.55,223.70203 339.70,223.79605 340.85,223.88857 342.00,223.97964 343.15,224.06928 344.30,224.15751 345.45,224.24435 346.60,224.32985 347.75,224.41401 348.90,224.49687 350.05,224.57845 351.20,224.65877 352.35,224.73786 353.50,224.81573 354.65,224.89241 355.80,224.96792 356.95,225.04228 358.10,225.11552 359.25,225.18765 360.40,225.25868 361.55,225.32865 362.70,225.39757 363.85,225.46546 365.00,225.53234 366.15,225.59822 367.30,225.66313 368.45,225.72707 369.60,225.79007 370.75,225.85214 371.90,225.91330 373.05,225.97357 374.20,226.03295 375.35,226.09147 376.50,226.14914 377.65,226.20598 378.80,226.26199 379.95,226.31720 381.10,226.37161 382.25,226.42525 383.40,226.47812 384.55,226.53023 385.70,226.58160 386.85,226.63225 388.00,226.68218\" stroke=\"#205c9d\" stroke-width=\"3\" fill=\"none\"/><line x1=\"109.7\" y1=\"50\" x2=\"109.7\" y2=\"231\" stroke=\"#263748\" stroke-width=\"1.4\" stroke-dasharray=\"4 4\"/><circle cx=\"109.7\" cy=\"50\" r=\"4\" fill=\"#205c9d\"/><line x1=\"111\" y1=\"49\" x2=\"225\" y2=\"49\" stroke=\"#205c9d\" stroke-width=\"1.5\"/><text x=\"265\" y=\"54\" fill=\"#205c9d\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">290 nm</text></svg></div><div class=\"spel-en-del\"><p>En elev säger att stjärnan måste se ljussvag ut eftersom den strålar starkast i det ultravioletta området. Har eleven rätt? Motivera med hjälp av diagrammet.</p></div>",
+        "t": "<p>En stjärna har radien 2,4 solradier och strålar starkast vid 290 nm. Solens yttemperatur är 5 772 K. Räkna båda stjärnorna som svartkroppar.</p><div class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"301\" viewBox=\"0 0 420 301\" role=\"img\" aria-label=\"Stjärnans maximum vid 290 nm. Det skuggade området visar synligt ljus, ungefär 400 till 700 nm.\"><title>Stjärnans maximum vid 290 nm. Det skuggade området visar synligt ljus, ungefär 400 till 700 nm.</title><rect x=\"135\" y=\"34\" width=\"69\" height=\"197\" fill=\"#fcf1bf\"/><text x=\"169\" y=\"24\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Synligt ljus</text><line x1=\"43\" y1=\"231\" x2=\"405\" y2=\"231\" stroke=\"#263748\" stroke-width=\"2\"/><line x1=\"43\" y1=\"231\" x2=\"43\" y2=\"33\" stroke=\"#263748\" stroke-width=\"2\"/><text x=\"236\" y=\"287\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Våglängd (nm)</text><g transform=\"translate(22 133) rotate(-90)\"><text x=\"0\" y=\"0\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Intensitet</text></g><line x1=\"43.0\" y1=\"231\" x2=\"43.0\" y2=\"238\" stroke=\"#263748\" stroke-width=\"2\"/><text x=\"43.0\" y=\"258\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">0</text><line x1=\"158.0\" y1=\"231\" x2=\"158.0\" y2=\"238\" stroke=\"#263748\" stroke-width=\"2\"/><text x=\"158.0\" y=\"258\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">500</text><line x1=\"273.0\" y1=\"231\" x2=\"273.0\" y2=\"238\" stroke=\"#263748\" stroke-width=\"2\"/><text x=\"273.0\" y=\"258\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">1000</text><line x1=\"388.0\" y1=\"231\" x2=\"388.0\" y2=\"238\" stroke=\"#263748\" stroke-width=\"2\"/><text x=\"388.0\" y=\"258\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">1500</text><polyline points=\"43.00,231.00000 44.15,231.00000 45.30,231.00000 46.45,231.00000 47.60,231.00000 48.75,231.00000 49.90,231.00000 51.05,231.00000 52.20,231.00000 53.35,231.00000 54.50,230.99995 55.65,230.99955 56.80,230.99743 57.95,230.98909 59.10,230.96335 60.25,230.89770 61.40,230.75406 62.55,230.47641 63.70,229.99170 64.85,229.21402 66.00,228.05139 67.15,226.41385 68.30,224.22142 69.45,221.41083 70.60,217.94024 71.75,213.79172 72.90,208.97158 74.05,203.50889 75.20,197.45269 76.35,190.86833 77.50,183.83346 78.65,176.43392 79.80,168.75992 80.95,160.90267 82.10,152.95145 83.25,144.99134 84.40,137.10144 85.55,129.35362 86.70,121.81178 87.85,114.53140 89.00,107.55952 90.15,100.93491 91.30,94.68841 92.45,88.84351 93.60,83.41686 94.75,78.41902 95.90,73.85504 97.05,69.72522 98.20,66.02571 99.35,62.74913 100.50,59.88519 101.65,57.42118 102.80,55.34248 103.95,53.63298 105.10,52.27546 106.25,51.25195 107.40,50.54398 108.55,50.13290 109.70,50.00000 110.85,50.12677 112.00,50.49500 113.15,51.08691 114.30,51.88526 115.45,52.87342 116.60,54.03539 117.75,55.35589 118.90,56.82037 120.05,58.41501 121.20,60.12672 122.35,61.94319 123.50,63.85281 124.65,65.84470 125.80,67.90868 126.95,70.03525 128.10,72.21555 129.25,74.44137 130.40,76.70506 131.55,78.99958 132.70,81.31841 133.85,83.65556 135.00,86.00549 136.15,88.36315 137.30,90.72391 138.45,93.08354 139.60,95.43818 140.75,97.78435 141.90,100.11886 143.05,102.43885 144.20,104.74176 145.35,107.02526 146.50,109.28730 147.65,111.52603 148.80,113.73984 149.95,115.92729 151.10,118.08714 152.25,120.21830 153.40,122.31985 154.55,124.39099 155.70,126.43107 156.85,128.43955 158.00,130.41599 159.15,132.36006 160.30,134.27152 161.45,136.15021 162.60,137.99604 163.75,139.80900 164.90,141.58913 166.05,143.33654 167.20,145.05136 168.35,146.73380 169.50,148.38409 170.65,150.00251 171.80,151.58936 172.95,153.14496 174.10,154.66969 175.25,156.16392 176.40,157.62804 177.55,159.06247 178.70,160.46765 179.85,161.84401 181.00,163.19200 182.15,164.51209 183.30,165.80473 184.45,167.07041 185.60,168.30959 186.75,169.52275 187.90,170.71037 189.05,171.87292 190.20,173.01089 191.35,174.12474 192.50,175.21496 193.65,176.28201 194.80,177.32635 195.95,178.34846 197.10,179.34877 198.25,180.32776 199.40,181.28587 200.55,182.22352 201.70,183.14117 202.85,184.03924 204.00,184.91815 205.15,185.77832 206.30,186.62016 207.45,187.44406 208.60,188.25042 209.75,189.03963 210.90,189.81207 212.05,190.56812 213.20,191.30813 214.35,192.03247 215.50,192.74149 216.65,193.43554 217.80,194.11495 218.95,194.78005 220.10,195.43117 221.25,196.06862 222.40,196.69272 223.55,197.30376 224.70,197.90204 225.85,198.48786 227.00,199.06150 228.15,199.62323 229.30,200.17332 230.45,200.71205 231.60,201.23967 232.75,201.75642 233.90,202.26257 235.05,202.75835 236.20,203.24399 237.35,203.71973 238.50,204.18580 239.65,204.64240 240.80,205.08976 241.95,205.52808 243.10,205.95758 244.25,206.37844 245.40,206.79087 246.55,207.19505 247.70,207.59117 248.85,207.97941 250.00,208.35996 251.15,208.73297 252.30,209.09862 253.45,209.45708 254.60,209.80850 255.75,210.15304 256.90,210.49086 258.05,210.82210 259.20,211.14691 260.35,211.46543 261.50,211.77780 262.65,212.08416 263.80,212.38464 264.95,212.67937 266.10,212.96847 267.25,213.25206 268.40,213.53027 269.55,213.80322 270.70,214.07102 271.85,214.33377 273.00,214.59160 274.15,214.84460 275.30,215.09288 276.45,215.33654 277.60,215.57568 278.75,215.81039 279.90,216.04078 281.05,216.26693 282.20,216.48894 283.35,216.70688 284.50,216.92086 285.65,217.13094 286.80,217.33722 287.95,217.53976 289.10,217.73866 290.25,217.93399 291.40,218.12581 292.55,218.31421 293.70,218.49926 294.85,218.68102 296.00,218.85956 297.15,219.03495 298.30,219.20725 299.45,219.37653 300.60,219.54285 301.75,219.70626 302.90,219.86683 304.05,220.02462 305.20,220.17968 306.35,220.33206 307.50,220.48183 308.65,220.62902 309.80,220.77370 310.95,220.91592 312.10,221.05572 313.25,221.19314 314.40,221.32825 315.55,221.46108 316.70,221.59168 317.85,221.72009 319.00,221.84636 320.15,221.97052 321.30,222.09262 322.45,222.21270 323.60,222.33080 324.75,222.44696 325.90,222.56120 327.05,222.67358 328.20,222.78413 329.35,222.89287 330.50,222.99985 331.65,223.10510 332.80,223.20865 333.95,223.31054 335.10,223.41079 336.25,223.50943 337.40,223.60651 338.55,223.70203 339.70,223.79605 340.85,223.88857 342.00,223.97964 343.15,224.06928 344.30,224.15751 345.45,224.24435 346.60,224.32985 347.75,224.41401 348.90,224.49687 350.05,224.57845 351.20,224.65877 352.35,224.73786 353.50,224.81573 354.65,224.89241 355.80,224.96792 356.95,225.04228 358.10,225.11552 359.25,225.18765 360.40,225.25868 361.55,225.32865 362.70,225.39757 363.85,225.46546 365.00,225.53234 366.15,225.59822 367.30,225.66313 368.45,225.72707 369.60,225.79007 370.75,225.85214 371.90,225.91330 373.05,225.97357 374.20,226.03295 375.35,226.09147 376.50,226.14914 377.65,226.20598 378.80,226.26199 379.95,226.31720 381.10,226.37161 382.25,226.42525 383.40,226.47812 384.55,226.53023 385.70,226.58160 386.85,226.63225 388.00,226.68218\" stroke=\"#205c9d\" stroke-width=\"3\" fill=\"none\"/><line x1=\"109.7\" y1=\"50\" x2=\"109.7\" y2=\"231\" stroke=\"#263748\" stroke-width=\"1.4\" stroke-dasharray=\"4 4\"/><circle cx=\"109.7\" cy=\"50\" r=\"4\" fill=\"#205c9d\"/><line x1=\"111\" y1=\"49\" x2=\"225\" y2=\"49\" stroke=\"#205c9d\" stroke-width=\"1.5\"/><text x=\"265\" y=\"54\" fill=\"#205c9d\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">290 nm</text></svg></div><div class=\"spel-en-del\"><p>En elev säger att stjärnan måste se ljussvag ut eftersom den strålar starkast i det ultravioletta området. Har eleven rätt? Motivera med hjälp av diagrammet.</p></div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Synligt ljus</p><p>Kurvan är hög även i det skuggade området. Stjärnan sänder alltså ut mycket synligt ljus trots att toppen ligger i ultraviolett.</p></li><li><p class=\"facit-rubrik\">Avståndet till stjärnan</p><p>Ju längre ljuset färdas, desto större yta sprids det över.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej. Toppens läge räcker inte för att avgöra hur ljusstark stjärnan ser ut från jorden.</p></div>",
         "ledtrad": "<p>Hur högt ligger kurvan i det synliga området? Vad mer påverkar hur ljusstark en stjärna ser ut från jorden?</p>",
         "niva": "A",
@@ -38232,7 +39491,8 @@ window.BANK2 = [
         "alternativ": [
           {
             "txt": "Ljusets våglängd sträcks ut när universum expanderar",
-            "ratt": true
+            "ratt": true,
+            "kommentar": "Rummet blir större medan ljuset är på väg, och våglängden sträcks lika mycket."
           },
           {
             "txt": "Kvasaren är kall och sänder därför ut rött ljus",
@@ -40361,7 +41621,7 @@ window.BANK2 = [
     "niva": "C",
     "typ": "jordbävningens avstånd",
     "poang": "(0/6/0)",
-    "t": "<p>P-vågor från en jordbävning går snabbare än S-vågor. Antag att vågorna går raka vägen.</p><ol type=\"a\"><li>P-vågen har hastigheten 8 000 m/s och S-vågen 4 500 m/s. S-vågen kommer 2,0 minuter efter P-vågen. Hur långt bort var jordbävningen?</li><li>P-vågen har hastigheten 8,5 km/s och S-vågen 5,5 km/s. S-vågen kommer 1,5 minuter efter P-vågen. Hur långt bort var jordbävningen?</li><li>Vid en underjordisk explosion har P-vågen hastigheten 10,0 km/s och S-vågen 8,0 km/s. De registreras med 2,0 s mellanrum. Hur långt bort var explosionen?</li></ol>",
+    "t": "<p>P-vågor från en jordbävning går snabbare än S-vågor. Anta att vågorna går raka vägen.</p><ol type=\"a\"><li>P-vågen har hastigheten 8 000 m/s och S-vågen 4 500 m/s. S-vågen kommer 2,0 minuter efter P-vågen. Hur långt bort var jordbävningen?</li><li>P-vågen har hastigheten 8,5 km/s och S-vågen 5,5 km/s. S-vågen kommer 1,5 minuter efter P-vågen. Hur långt bort var jordbävningen?</li><li>Vid en underjordisk explosion har P-vågen hastigheten 10,0 km/s och S-vågen 8,0 km/s. De registreras med 2,0 s mellanrum. Hur långt bort var explosionen?</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma sträcka, olika tid: \\(t=\\dfrac{s}{v}\\)</p><p>S-vågen behöver 2,0 min = 120 s mer än P-vågen.</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\frac{s}{4\\,500}-\\frac{s}{8\\,000}=120\\\\&s(\\frac{1}{4\\,500}-\\frac{1}{8\\,000})=120\\\\&s\\cdot9{,}722\\cdot10^{-5}=120\\\\&s\\approx1{,}23\\cdot10^6\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Jordbävningen var 1 200 km bort, alltså 1,2 · 10⁶ m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma sträcka, olika tid: \\(t=\\dfrac{s}{v}\\)</p><p>S-vågen behöver 1,5 min = 90 s mer än P-vågen.</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\frac{s}{5\\,500}-\\frac{s}{8\\,500}=90\\\\&s(\\frac{1}{5\\,500}-\\frac{1}{8\\,500})=90\\\\&s\\cdot6{,}417\\cdot10^{-5}=90\\\\&s\\approx1{,}40\\cdot10^6\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Jordbävningen var 1 400 km bort, alltså 1,4 · 10⁶ m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma sträcka, olika tid: \\(t=\\dfrac{s}{v}\\)</p><p>S-vågen behöver 2,0 s mer än P-vågen.</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\frac{s}{8\\,000}-\\frac{s}{10\\,000}=2{,}0\\\\&s(\\frac{1}{8\\,000}-\\frac{1}{10\\,000})=2{,}0\\\\&s\\cdot2{,}5\\cdot10^{-5}=2{,}0\\\\&s=80\\,000\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Explosionen var 80 km bort, alltså 80 000 m.</p></div></div></div>",
     "id": "2.435",
     "miniräknare": true,
@@ -40400,12 +41660,12 @@ window.BANK2 = [
       "m"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>P-vågor från en jordbävning går snabbare än S-vågor. Antag att vågorna går raka vägen.</p>",
+    "spelIntro": "<p>P-vågor från en jordbävning går snabbare än S-vågor. Anta att vågorna går raka vägen.</p>",
     "spelDelar": [
       {
         "etikett": "a",
         "fraga": "P-vågen har hastigheten 8 000 m/s och S-vågen 4 500 m/s. S-vågen kommer 2,0 minuter efter P-vågen. Hur långt bort var jordbävningen?",
-        "t": "<p>P-vågor från en jordbävning går snabbare än S-vågor. Antag att vågorna går raka vägen.</p><p>P-vågen har hastigheten 8 000 m/s och S-vågen 4 500 m/s. S-vågen kommer 2,0 minuter efter P-vågen. Hur långt bort var jordbävningen?</p>",
+        "t": "<p>P-vågor från en jordbävning går snabbare än S-vågor. Anta att vågorna går raka vägen.</p><p>P-vågen har hastigheten 8 000 m/s och S-vågen 4 500 m/s. S-vågen kommer 2,0 minuter efter P-vågen. Hur långt bort var jordbävningen?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma sträcka, olika tid: \\(t=\\dfrac{s}{v}\\)</p><p>S-vågen behöver 2,0 min = 120 s mer än P-vågen.</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\frac{s}{4\\,500}-\\frac{s}{8\\,000}=120\\\\&s(\\frac{1}{4\\,500}-\\frac{1}{8\\,000})=120\\\\&s\\cdot9{,}722\\cdot10^{-5}=120\\\\&s\\approx1{,}23\\cdot10^6\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Jordbävningen var 1 200 km bort, alltså 1,2 · 10⁶ m.</p></div>",
         "ledtrad": "<p>Hur kan du skriva tiden för varje våg med samma sträcka? Vilken enhet ska tidsskillnaden ha?</p>",
         "niva": "C",
@@ -40415,7 +41675,7 @@ window.BANK2 = [
       {
         "etikett": "b",
         "fraga": "P-vågen har hastigheten 8,5 km/s och S-vågen 5,5 km/s. S-vågen kommer 1,5 minuter efter P-vågen. Hur långt bort var jordbävningen?",
-        "t": "<p>P-vågor från en jordbävning går snabbare än S-vågor. Antag att vågorna går raka vägen.</p><p>P-vågen har hastigheten 8,5 km/s och S-vågen 5,5 km/s. S-vågen kommer 1,5 minuter efter P-vågen. Hur långt bort var jordbävningen?</p>",
+        "t": "<p>P-vågor från en jordbävning går snabbare än S-vågor. Anta att vågorna går raka vägen.</p><p>P-vågen har hastigheten 8,5 km/s och S-vågen 5,5 km/s. S-vågen kommer 1,5 minuter efter P-vågen. Hur långt bort var jordbävningen?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma sträcka, olika tid: \\(t=\\dfrac{s}{v}\\)</p><p>S-vågen behöver 1,5 min = 90 s mer än P-vågen.</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\frac{s}{5\\,500}-\\frac{s}{8\\,500}=90\\\\&s(\\frac{1}{5\\,500}-\\frac{1}{8\\,500})=90\\\\&s\\cdot6{,}417\\cdot10^{-5}=90\\\\&s\\approx1{,}40\\cdot10^6\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Jordbävningen var 1 400 km bort, alltså 1,4 · 10⁶ m.</p></div>",
         "ledtrad": "<p>Hur kan du skriva tiden för varje våg med samma sträcka? Vilka enheter ska farterna och tiden ha?</p>",
         "niva": "C",
@@ -40425,7 +41685,7 @@ window.BANK2 = [
       {
         "etikett": "c",
         "fraga": "Vid en underjordisk explosion har P-vågen hastigheten 10,0 km/s och S-vågen 8,0 km/s. De registreras med 2,0 s mellanrum. Hur långt bort var explosionen?",
-        "t": "<p>P-vågor från en jordbävning går snabbare än S-vågor. Antag att vågorna går raka vägen.</p><p>Vid en underjordisk explosion har P-vågen hastigheten 10,0 km/s och S-vågen 8,0 km/s. De registreras med 2,0 s mellanrum. Hur långt bort var explosionen?</p>",
+        "t": "<p>P-vågor från en jordbävning går snabbare än S-vågor. Anta att vågorna går raka vägen.</p><p>Vid en underjordisk explosion har P-vågen hastigheten 10,0 km/s och S-vågen 8,0 km/s. De registreras med 2,0 s mellanrum. Hur långt bort var explosionen?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma sträcka, olika tid: \\(t=\\dfrac{s}{v}\\)</p><p>S-vågen behöver 2,0 s mer än P-vågen.</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\frac{s}{8\\,000}-\\frac{s}{10\\,000}=2{,}0\\\\&s(\\frac{1}{8\\,000}-\\frac{1}{10\\,000})=2{,}0\\\\&s\\cdot2{,}5\\cdot10^{-5}=2{,}0\\\\&s=80\\,000\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Explosionen var 80 km bort, alltså 80 000 m.</p></div>",
         "ledtrad": "<p>Hur kan du skriva tiden för varje våg med samma sträcka?</p>",
         "niva": "C",
@@ -40444,7 +41704,7 @@ window.BANK2 = [
     "typ": "P- och S-vågor till staden",
     "poang": "(2/0/0)",
     "t": "<p>En jordbävnings epicentrum ligger 45 km från en stad. P-vågorna har hastigheten 5 000 m/s och S-vågorna 3 000 m/s.</p><ol type=\"a\"><li>Efter hur lång tid når P-vågorna staden?</li><li>Hur lång tid efter P-vågorna kommer S-vågorna?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konstant hastighet: \\(t=\\dfrac{s}{v}\\)</p><div class=\"facit-matte\">\\[t=\\frac{45\\,000}{5\\,000}=9{,}0\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> P-vågorna når staden efter 9,0 s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">P-vågornas tid: \\(t=\\dfrac{s}{v}\\)</p><div class=\"facit-matte\">\\[t_\\text{P}=\\frac{45\\,000}{5\\,000}=9{,}0\\ \\mathrm{s}\\]</div></li><li><p class=\"facit-rubrik\">S-vågornas tid</p><div class=\"facit-matte\">\\[t_\\text{S}=\\frac{45\\,000}{3\\,000}=15\\ \\mathrm{s}\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden</p><div class=\"facit-matte\">\\[15-9{,}0=6{,}0\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> S-vågorna kommer 6,0 s efter P-vågorna.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konstant hastighet: \\(t=\\dfrac{s}{v}\\)</p><div class=\"facit-matte\">\\[t=\\frac{45\\,000}{5\\,000}=9{,}0\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> P-vågorna når staden efter 9,0 s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">P-vågornas tid: \\(t=\\dfrac{s}{v}\\)</p><div class=\"facit-matte\">\\[t_\\text{P}=\\frac{45\\,000}{5\\,000}=9{,}0\\ \\mathrm{s}\\]</div></li><li><p class=\"facit-rubrik\">S-vågornas tid</p><div class=\"facit-matte\">\\[t_\\text{S}=\\frac{45\\,000}{3\\,000}=15\\ \\mathrm{s}\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden i tid</p><div class=\"facit-matte\">\\[15-9{,}0=6{,}0\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> S-vågorna kommer 6,0 s efter P-vågorna.</p></div></div></div>",
     "id": "2.436",
     "miniräknare": true,
     "geogebra": false,
@@ -40492,7 +41752,7 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "Hur lång tid efter P-vågorna kommer S-vågorna?",
         "t": "<p>En jordbävnings epicentrum ligger 45 km från en stad. P-vågorna har hastigheten 5 000 m/s och S-vågorna 3 000 m/s.</p>P-vågorna når staden efter 9,0 s.<p>Hur lång tid efter P-vågorna kommer S-vågorna?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">P-vågornas tid: \\(t=\\dfrac{s}{v}\\)</p><div class=\"facit-matte\">\\[t_\\text{P}=\\frac{45\\,000}{5\\,000}=9{,}0\\ \\mathrm{s}\\]</div></li><li><p class=\"facit-rubrik\">S-vågornas tid</p><div class=\"facit-matte\">\\[t_\\text{S}=\\frac{45\\,000}{3\\,000}=15\\ \\mathrm{s}\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden</p><div class=\"facit-matte\">\\[15-9{,}0=6{,}0\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> S-vågorna kommer 6,0 s efter P-vågorna.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">P-vågornas tid: \\(t=\\dfrac{s}{v}\\)</p><div class=\"facit-matte\">\\[t_\\text{P}=\\frac{45\\,000}{5\\,000}=9{,}0\\ \\mathrm{s}\\]</div></li><li><p class=\"facit-rubrik\">S-vågornas tid</p><div class=\"facit-matte\">\\[t_\\text{S}=\\frac{45\\,000}{3\\,000}=15\\ \\mathrm{s}\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden i tid</p><div class=\"facit-matte\">\\[15-9{,}0=6{,}0\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> S-vågorna kommer 6,0 s efter P-vågorna.</p></div>",
         "ledtrad": "<p>Hur lång tid behöver varje sorts våg för sträckan?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
@@ -43374,7 +44634,7 @@ window.BANK2 = [
     "niva": "E",
     "typ": "tubans lägsta ton",
     "poang": "(1/0/0)",
-    "t": "<p>En tubas lägsta ton har frekvensen 130,8 Hz. Antag att tuban fungerar som en öppen pipa. Hur lång är den?</p>",
+    "t": "<p>En tubas lägsta ton har frekvensen 130,8 Hz. Anta att tuban fungerar som en öppen pipa. Hur lång är den?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pipa öppen i båda ändar (och sträng): grundtonen har \\(l=\\frac\\lambda2\\)</p><div class=\"facit-matte\">\\[l=\\frac{v}{2f}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in ljudfarten i luft, cirka 340 m/s</p><div class=\"facit-matte\">\\[l=\\frac{340}{2\\cdot130{,}8}\\approx1{,}30\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,30 m</p></div>",
     "kgInstruktion": "Ljudhastigheten i luft är 340 m/s.",
     "id": "2.381",
@@ -44035,53 +45295,54 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
-  "id": "4.305",
-  "kap": 4,
-  "omr": "straloptik",
-  "niva": "E",
-  "poang": "(2/0/0)",
-  "t": "<p>En ljusstråle går snett från luft in i glas, med en infallsvinkel större än 0°. Vilket påstående är korrekt?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Snells lag: \\(n_1\\sin\\theta_1=n_2\\sin\\theta_2\\)</p><p>Glas har högre brytningsindex än luft. Därför måste sinus för brytningsvinkeln vara mindre än sinus för infallsvinkeln.</p><div class=\"facit-matte\">\\[\\sin\\theta_2=\\frac{n_1}{n_2}\\sin\\theta_1\\]</div></li><li><p class=\"facit-rubrik\">Jämför vinklarna mot normalen</p><p>Brytningsvinkeln är mindre än infallsvinkeln. Strålen bryts alltså mot normalen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Strålen bryts mot normalen.</p></div>",
-  "familj": "Snells brytningslag",
-  "formaga": [
-    "begrepp"
-  ],
-  "familjNyckel": "straloptik__snells_lag_och_brytning",
-  "svarstyp": "alternativ",
-  "rättSvar": null,
-  "tolerans": null,
-  "självrättning": true,
-  "ledtrad": "<p>Varifrån mäts infallsvinkeln och brytningsvinkeln? Går ljuset fortare eller långsammare i glas än i luft?</p>",
-  "familjTidigare": [
-    "Snells lag och brytning"
-  ],
-  "alternativ": [
-    {
-      "txt": "Strålen bryts från normalen.",
-      "ratt": false,
-      "kommentar": "Från luft till glas minskar vinkeln mot normalen, den ökar inte."
-    },
-    {
-      "txt": "Strålen bryts mot normalen.",
-      "ratt": true
-    },
-    {
-      "txt": "Strålen ändrar inte riktning oavsett infallsvinkel.",
-      "ratt": false,
-      "kommentar": "Vid snett infall ändras riktningen när brytningsindex ändras."
-    },
-    {
-      "txt": "Totalreflektion sker alltid.",
-      "ratt": false,
-      "kommentar": "Totalreflektion kan inte ske när ljuset går från luft till glas med högre brytningsindex."
-    }
-  ],
-  "visaAlternativ": true,
-  "miniräknare": true,
-  "geogebra": false,
-  "traningsniva": 1,
-  "arbetsinsats": 1
-},
+    "id": "4.305",
+    "kap": 4,
+    "omr": "straloptik",
+    "niva": "E",
+    "poang": "(2/0/0)",
+    "t": "<p>En ljusstråle går snett från luft in i glas, med en infallsvinkel större än 0°. Vilket påstående är korrekt?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Snells lag: \\(n_1\\sin\\theta_1=n_2\\sin\\theta_2\\)</p><p>Glas har högre brytningsindex än luft. Därför måste sinus för brytningsvinkeln vara mindre än sinus för infallsvinkeln.</p><div class=\"facit-matte\">\\[\\sin\\theta_2=\\frac{n_1}{n_2}\\sin\\theta_1\\]</div></li><li><p class=\"facit-rubrik\">Jämför vinklarna mot normalen</p><p>Brytningsvinkeln är mindre än infallsvinkeln. Strålen bryts alltså mot normalen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Strålen bryts mot normalen.</p></div>",
+    "familj": "Snells brytningslag",
+    "formaga": [
+      "begrepp"
+    ],
+    "familjNyckel": "straloptik__snells_lag_och_brytning",
+    "svarstyp": "alternativ",
+    "rättSvar": null,
+    "tolerans": null,
+    "självrättning": true,
+    "ledtrad": "<p>Varifrån mäts infallsvinkeln och brytningsvinkeln? Går ljuset fortare eller långsammare i glas än i luft?</p>",
+    "familjTidigare": [
+      "Snells lag och brytning"
+    ],
+    "alternativ": [
+      {
+        "txt": "Strålen bryts från normalen.",
+        "ratt": false,
+        "kommentar": "Från luft till glas minskar vinkeln mot normalen, den ökar inte."
+      },
+      {
+        "txt": "Strålen bryts mot normalen.",
+        "ratt": true,
+        "kommentar": "Glaset har högre brytningsindex, så vinkeln mot normalen blir mindre."
+      },
+      {
+        "txt": "Strålen ändrar inte riktning oavsett infallsvinkel.",
+        "ratt": false,
+        "kommentar": "Vid snett infall ändras riktningen när brytningsindex ändras."
+      },
+      {
+        "txt": "Totalreflektion sker alltid.",
+        "ratt": false,
+        "kommentar": "Totalreflektion kan inte ske när ljuset går från luft till glas med högre brytningsindex."
+      }
+    ],
+    "visaAlternativ": true,
+    "miniräknare": true,
+    "geogebra": false,
+    "traningsniva": 1,
+    "arbetsinsats": 1
+  },
   {
     "geogebra": false,
     "id": "4.306",
@@ -44132,7 +45393,28 @@ window.BANK2 = [
     "familjTidigare": [
       "Snells lag och brytning"
     ],
-    "alternativ": [{"txt": "Totalreflektion sker.", "ratt": true}, {"txt": "Strålen går rakt fram.", "ratt": false, "kommentar": "Strålen går bara rakt fram när den träffar ytan vinkelrätt."}, {"txt": "Strålen bryts mot normalen.", "ratt": false, "kommentar": "Vid en vinkel större än gränsvinkeln går ingen stråle ut i luften alls."}, {"txt": "Ljuset stannar i gränsytan.", "ratt": false, "kommentar": "Ljuset stannar inte. Det reflekteras tillbaka in i glaset."}],
+    "alternativ": [
+      {
+        "txt": "Totalreflektion sker.",
+        "ratt": true,
+        "kommentar": "Över gränsvinkeln finns ingen bruten stråle, så allt ljus reflekteras."
+      },
+      {
+        "txt": "Strålen går rakt fram.",
+        "ratt": false,
+        "kommentar": "Strålen går bara rakt fram när den träffar ytan vinkelrätt."
+      },
+      {
+        "txt": "Strålen bryts mot normalen.",
+        "ratt": false,
+        "kommentar": "Vid en vinkel större än gränsvinkeln går ingen stråle ut i luften alls."
+      },
+      {
+        "txt": "Ljuset stannar i gränsytan.",
+        "ratt": false,
+        "kommentar": "Ljuset stannar inte. Det reflekteras tillbaka in i glaset."
+      }
+    ],
     "traningsniva": 1
   },
   {
@@ -44306,7 +45588,8 @@ window.BANK2 = [
       },
       {
         "txt": "\\(n=2\\to1\\)",
-        "ratt": true
+        "ratt": true,
+        "kommentar": "Avståndet mellan nivåerna är 10,2 eV, störst av alternativen."
       },
       {
         "txt": "\\(n=5\\to4\\)",
@@ -44393,7 +45676,28 @@ window.BANK2 = [
     "familjTidigare": [
       "Elektromagnetiska vågor och spektrum"
     ],
-    "alternativ": [{"txt": "mikrovåg – radio – synligt – infrarött – ultraviolett", "ratt": false, "kommentar": "Radiovågor har lägst frekvens, och infrarött ligger före synligt ljus."}, {"txt": "ultraviolett – synligt – infrarött – mikrovåg – radio", "ratt": false, "kommentar": "Ordningen är omvänd, från högst till lägst frekvens."}, {"txt": "radio – infrarött – mikrovåg – synligt – ultraviolett", "ratt": false, "kommentar": "Mikrovågor har lägre frekvens än infrarött."}, {"txt": "radio – mikrovåg – infrarött – synligt – ultraviolett", "ratt": true}],
+    "alternativ": [
+      {
+        "txt": "mikrovåg – radio – synligt – infrarött – ultraviolett",
+        "ratt": false,
+        "kommentar": "Radiovågor har lägst frekvens, och infrarött ligger före synligt ljus."
+      },
+      {
+        "txt": "ultraviolett – synligt – infrarött – mikrovåg – radio",
+        "ratt": false,
+        "kommentar": "Ordningen är omvänd, från högst till lägst frekvens."
+      },
+      {
+        "txt": "radio – infrarött – mikrovåg – synligt – ultraviolett",
+        "ratt": false,
+        "kommentar": "Mikrovågor har lägre frekvens än infrarött."
+      },
+      {
+        "txt": "radio – mikrovåg – infrarött – synligt – ultraviolett",
+        "ratt": true,
+        "kommentar": "Våglängden minskar i den ordningen, så frekvensen ökar."
+      }
+    ],
     "traningsniva": 1
   },
   {
@@ -44435,7 +45739,8 @@ window.BANK2 = [
       },
       {
         "txt": "Alla elektromagnetiska vågor har samma hastighet i vakuum.",
-        "ratt": true
+        "ratt": true,
+        "kommentar": "De skiljer sig bara i frekvens och våglängd."
       }
     ],
     "visaAlternativ": true,
@@ -44681,7 +45986,28 @@ window.BANK2 = [
     "familjTidigare": [
       "Magnetfält i spole"
     ],
-    "alternativ": [{"txt": "Halveras", "ratt": false, "kommentar": "Fler varv ökar fältet, och det tar ut halveringen av strömmen."}, {"txt": "Fördubblas", "ratt": false, "kommentar": "Strömmen halveras samtidigt som antalet varv fördubblas."}, {"txt": "Oförändrat", "ratt": true}, {"txt": "Fyrdubblas", "ratt": false, "kommentar": "Fältet är proportionellt mot antalet varv gånger strömmen: 2 · 0,5 = 1."}],
+    "alternativ": [
+      {
+        "txt": "Halveras",
+        "ratt": false,
+        "kommentar": "Fler varv ökar fältet, och det tar ut halveringen av strömmen."
+      },
+      {
+        "txt": "Fördubblas",
+        "ratt": false,
+        "kommentar": "Strömmen halveras samtidigt som antalet varv fördubblas."
+      },
+      {
+        "txt": "Oförändrat",
+        "ratt": true,
+        "kommentar": "Dubbelt så många varv och halva strömmen ger samma produkt \\(NI\\)."
+      },
+      {
+        "txt": "Fyrdubblas",
+        "ratt": false,
+        "kommentar": "Fältet är proportionellt mot antalet varv gånger strömmen: 2 · 0,5 = 1."
+      }
+    ],
     "traningsniva": 2
   },
   {
@@ -44777,7 +46103,28 @@ window.BANK2 = [
     "familjTidigare": [
       "Infraljud, ultraljud och dopplereffekt"
     ],
-    "alternativ": [{"txt": "Infraljud", "ratt": true}, {"txt": "Hörbart ljud", "ratt": false, "kommentar": "Människan hör ungefär 20–20 000 Hz, så 15 Hz är för lågt."}, {"txt": "Ultraljud", "ratt": false, "kommentar": "Ultraljud har frekvenser över 20 000 Hz."}, {"txt": "Elektromagnetisk strålning", "ratt": false, "kommentar": "Ljud är mekaniska vågor, inte elektromagnetisk strålning."}],
+    "alternativ": [
+      {
+        "txt": "Infraljud",
+        "ratt": true,
+        "kommentar": "15 Hz ligger under hörselns nedre gräns, cirka 20 Hz."
+      },
+      {
+        "txt": "Hörbart ljud",
+        "ratt": false,
+        "kommentar": "Människan hör ungefär 20–20 000 Hz, så 15 Hz är för lågt."
+      },
+      {
+        "txt": "Ultraljud",
+        "ratt": false,
+        "kommentar": "Ultraljud har frekvenser över 20 000 Hz."
+      },
+      {
+        "txt": "Elektromagnetisk strålning",
+        "ratt": false,
+        "kommentar": "Ljud är mekaniska vågor, inte elektromagnetisk strålning."
+      }
+    ],
     "traningsniva": 1
   },
   {
@@ -45006,7 +46353,7 @@ window.BANK2 = [
     "niva": "C",
     "typ": "rockkonsert och gränsvärde",
     "poang": "(1/2/0)",
-    "t": "<p>Vid en rockkonsert är ljudnivån 130 dB på avståndet 2,5 m från scenen. Antag att ljudet sprids lika åt alla håll och inte absorberas.</p><ol type=\"a\"><li>Vilken ljudeffekt har konserten?</li><li>Hur långt från scenen måste man vara för att ljudnivån ska vara under gränsvärdet 94 dB?</li></ol>",
+    "t": "<p>Vid en rockkonsert är ljudnivån 130 dB på avståndet 2,5 m från scenen. Anta att ljudet sprids lika åt alla håll och inte absorberas.</p><ol type=\"a\"><li>Vilken ljudeffekt har konserten?</li><li>Hur långt från scenen måste man vara för att ljudnivån ska vara under gränsvärdet 94 dB?</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Intensiteten 2,5 m från scenen: \\(I=I_0\\cdot10^{L/10}\\)</p><p>\\(I_0=10^{-12}\\) W/m² är hörtröskeln.</p><div class=\"facit-matte\">\\[I=10^{-12}\\cdot10^{130/10}=10\\ \\mathrm{W/m^2}\\]</div></li><li><p class=\"facit-rubrik\">Effekten sprids över ett klot: \\(I=\\dfrac{P}{4\\pi r^2}\\), lös ut \\(P\\)</p><div class=\"facit-matte\">\\[P=10\\cdot4\\pi\\cdot2{,}5^2\\approx785\\ \\mathrm{W}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ljudeffekten är cirka 790 W.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Intensiteten vid gränsvärdet 94 dB</p><div class=\"facit-matte\">\\[I=10^{-12}\\cdot10^{94/10}\\approx2{,}51\\cdot10^{-3}\\ \\mathrm{W/m^2}\\]</div></li><li><p class=\"facit-rubrik\">Lös ut avståndet: \\(r=\\sqrt{\\dfrac{P}{4\\pi I}}\\)</p><div class=\"facit-matte\">\\[r=\\sqrt{\\frac{785}{4\\pi\\cdot2{,}51\\cdot10^{-3}}}\\approx158\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Man måste vara mer än cirka 160 m från scenen.</p></div></div></div>",
     "kgInstruktion": "Hörtröskeln är 10⁻¹² W/m².",
     "id": "2.323",
@@ -45041,13 +46388,13 @@ window.BANK2 = [
       "m"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Vid en rockkonsert är ljudnivån 130 dB på avståndet 2,5 m från scenen. Antag att ljudet sprids lika åt alla håll och inte absorberas.</p>",
+    "spelIntro": "<p>Vid en rockkonsert är ljudnivån 130 dB på avståndet 2,5 m från scenen. Anta att ljudet sprids lika åt alla håll och inte absorberas.</p>",
     "spelDelar": [
       {
         "kgInstruktion": "Hörtröskeln är 10⁻¹² W/m².",
         "etikett": "a",
         "fraga": "Vilken ljudeffekt har konserten?",
-        "t": "<p>Vid en rockkonsert är ljudnivån 130 dB på avståndet 2,5 m från scenen. Antag att ljudet sprids lika åt alla håll och inte absorberas.</p><p>Vilken ljudeffekt har konserten?</p>",
+        "t": "<p>Vid en rockkonsert är ljudnivån 130 dB på avståndet 2,5 m från scenen. Anta att ljudet sprids lika åt alla håll och inte absorberas.</p><p>Vilken ljudeffekt har konserten?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Intensiteten 2,5 m från scenen: \\(I=I_0\\cdot10^{L/10}\\)</p><p>\\(I_0=10^{-12}\\) W/m² är hörtröskeln.</p><div class=\"facit-matte\">\\[I=10^{-12}\\cdot10^{130/10}=10\\ \\mathrm{W/m^2}\\]</div></li><li><p class=\"facit-rubrik\">Effekten sprids över ett klot: \\(I=\\dfrac{P}{4\\pi r^2}\\), lös ut \\(P\\)</p><div class=\"facit-matte\">\\[P=10\\cdot4\\pi\\cdot2{,}5^2\\approx785\\ \\mathrm{W}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ljudeffekten är cirka 790 W.</p></div>",
         "ledtrad": "<p>Vilken intensitet motsvarar 130 dB? Över vilken yta har ljudet spridits på 2,5 m avstånd?</p>",
         "niva": "E",
@@ -45058,7 +46405,7 @@ window.BANK2 = [
         "kgInstruktion": "Hörtröskeln är 10⁻¹² W/m².",
         "etikett": "b",
         "fraga": "Hur långt från scenen måste man vara för att ljudnivån ska vara under gränsvärdet 94 dB?",
-        "t": "<p>Vid en rockkonsert är ljudnivån 130 dB på avståndet 2,5 m från scenen. Antag att ljudet sprids lika åt alla håll och inte absorberas.</p>Ljudeffekten är 785 W.<p>Hur långt från scenen måste man vara för att ljudnivån ska vara under gränsvärdet 94 dB?</p>",
+        "t": "<p>Vid en rockkonsert är ljudnivån 130 dB på avståndet 2,5 m från scenen. Anta att ljudet sprids lika åt alla håll och inte absorberas.</p>Ljudeffekten är 785 W.<p>Hur långt från scenen måste man vara för att ljudnivån ska vara under gränsvärdet 94 dB?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Intensiteten 2,5 m från scenen: \\(I=I_0\\cdot10^{L/10}\\)</p><p>\\(I_0=10^{-12}\\) W/m² är hörtröskeln.</p><div class=\"facit-matte\">\\[I=10^{-12}\\cdot10^{130/10}=10\\ \\mathrm{W/m^2}\\]</div></li><li><p class=\"facit-rubrik\">Effekten sprids över ett klot: \\(I=\\dfrac{P}{4\\pi r^2}\\), lös ut \\(P\\)</p><div class=\"facit-matte\">\\[P=10\\cdot4\\pi\\cdot2{,}5^2\\approx785\\ \\mathrm{W}\\]</div></li><li><p class=\"facit-rubrik\">Intensiteten vid gränsvärdet 94 dB</p><div class=\"facit-matte\">\\[I=10^{-12}\\cdot10^{94/10}\\approx2{,}51\\cdot10^{-3}\\ \\mathrm{W/m^2}\\]</div></li><li><p class=\"facit-rubrik\">Lös ut avståndet: \\(r=\\sqrt{\\dfrac{P}{4\\pi I}}\\)</p><div class=\"facit-matte\">\\[r=\\sqrt{\\frac{785}{4\\pi\\cdot2{,}51\\cdot10^{-3}}}\\approx158\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Man måste vara mer än cirka 160 m från scenen.</p></div>",
         "ledtrad": "<p>Vilken intensitet motsvarar 94 dB? Hur många gånger svagare är det än vid 130 dB?</p>",
         "niva": "C",
@@ -45434,7 +46781,7 @@ window.BANK2 = [
     "niva": "C",
     "typ": "Krakatoa",
     "poang": "(0/2/0)",
-    "t": "<p>När vulkanen Krakatoa exploderade 1883 beräknas ljudnivån ha varit 180 dB på 161 km avstånd. Vilken ljudnivå borde explosionen ha haft på ön Rodriguez, 4 500 km bort? Antag att luften inte absorberar ljud.</p>",
+    "t": "<p>När vulkanen Krakatoa exploderade 1883 beräknas ljudnivån ha varit 180 dB på 161 km avstånd. Vilken ljudnivå borde explosionen ha haft på ön Rodriguez, 4 500 km bort? Anta att luften inte absorberar ljud.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Effekten är densamma på alla avstånd: \\(\\dfrac{I_2}{I_1}=\\left(\\dfrac{r_1}{r_2}\\right)^2\\)</p><div class=\"facit-matte\">\\[\\frac{I_2}{I_1}=\\left(\\frac{161}{4500}\\right)^2\\approx1{,}28\\cdot10^{-3}\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden i ljudnivå: \\(\\Delta L=10\\lg\\dfrac{I_2}{I_1}\\)</p><div class=\"facit-matte\">\\[\\Delta L=10\\lg(1{,}28\\cdot10^{-3})\\approx-28{,}9\\ \\mathrm{dB}\\]</div></li><li><p class=\"facit-rubrik\">Ljudnivån på Rodriguez</p><div class=\"facit-matte\">\\[L=180-28{,}9\\approx151\\ \\mathrm{dB}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ljudnivån borde ha varit cirka 151 dB.</p></div>",
     "id": "2.331",
     "miniräknare": true,
@@ -46260,7 +47607,7 @@ window.BANK2 = [
     "niva": "C",
     "typ": "fem trumpeter",
     "poang": "(1/3/0)",
-    "t": "<p>Fem trumpeter spelar i en stor lokal. På avståndet 1,00 m från en trumpet är ljudnivån 115 dB. Antag att ljudet sprids lika åt alla håll.</p><ol type=\"a\"><li>Hur stor är intensiteten från fem trumpeter på 1,00 m avstånd?</li><li>Hur stor är ljudnivån på första raden, 8,0 m från trumpeterna?</li><li>Hur långt bort ska man vara för att ljudnivån ska vara 30 dB, om ljudet inte absorberas?</li></ol>",
+    "t": "<p>Fem trumpeter spelar i en stor lokal. På avståndet 1,00 m från en trumpet är ljudnivån 115 dB. Anta att ljudet sprids lika åt alla håll.</p><ol type=\"a\"><li>Hur stor är intensiteten från fem trumpeter på 1,00 m avstånd?</li><li>Hur stor är ljudnivån på första raden, 8,0 m från trumpeterna?</li><li>Hur långt bort ska man vara för att ljudnivån ska vara 30 dB, om ljudet inte absorberas?</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Intensiteten från en trumpet: \\(I=I_0\\cdot10^{L/10}\\)</p><p>\\(I_0=10^{-12}\\) W/m² är hörtröskeln.</p><div class=\"facit-matte\">\\[I=10^{-12}\\cdot10^{115/10}\\approx0{,}316\\ \\mathrm{W/m^2}\\]</div></li><li><p class=\"facit-rubrik\">Fem trumpeter ger fem gånger så stor intensitet</p><div class=\"facit-matte\">\\[I=5\\cdot0{,}316=1{,}58\\ \\mathrm{W/m^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Intensiteten är 1,58 W/m².</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Effekten är densamma på alla avstånd: \\(I_1r_1^2=I_2r_2^2\\)</p><div class=\"facit-matte\">\\[I_2=\\frac{1{,}58\\cdot1{,}00^2}{8{,}0^2}\\approx0{,}0247\\ \\mathrm{W/m^2}\\]</div></li><li><p class=\"facit-rubrik\">Ljudnivån: \\(L=10\\lg\\dfrac{I}{I_0}\\)</p><div class=\"facit-matte\">\\[L=10\\lg\\frac{0{,}0247}{10^{-12}}\\approx104\\ \\mathrm{dB}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ljudnivån på första raden är 104 dB.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Intensiteten vid 30 dB</p><div class=\"facit-matte\">\\[I_2=10^{-12}\\cdot10^{30/10}=10^{-9}\\ \\mathrm{W/m^2}\\]</div></li><li><p class=\"facit-rubrik\">Effekten är densamma på alla avstånd: \\(I_1r_1^2=I_2r_2^2\\), lös ut \\(r_2\\)</p><div class=\"facit-matte\">\\[r_2=1{,}00\\cdot\\sqrt{\\frac{1{,}58}{10^{-9}}}\\approx39\\,800\\ \\mathrm{m}\\]</div><p>I verkligheten dämpas ljudet av luft och mark, så det hörs inte så långt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Man ska vara cirka 40 km bort.</p></div></div></div>",
     "kgInstruktion": "Hörtröskeln är 10⁻¹² W/m².",
     "id": "2.349",
@@ -46300,13 +47647,13 @@ window.BANK2 = [
       "km"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Fem trumpeter spelar i en stor lokal. På avståndet 1,00 m från en trumpet är ljudnivån 115 dB. Antag att ljudet sprids lika åt alla håll.</p>",
+    "spelIntro": "<p>Fem trumpeter spelar i en stor lokal. På avståndet 1,00 m från en trumpet är ljudnivån 115 dB. Anta att ljudet sprids lika åt alla håll.</p>",
     "spelDelar": [
       {
         "kgInstruktion": "Hörtröskeln är 10⁻¹² W/m².",
         "etikett": "a",
         "fraga": "Hur stor är intensiteten från fem trumpeter på 1,00 m avstånd?",
-        "t": "<p>Fem trumpeter spelar i en stor lokal. På avståndet 1,00 m från en trumpet är ljudnivån 115 dB. Antag att ljudet sprids lika åt alla håll.</p><p>Hur stor är intensiteten från fem trumpeter på 1,00 m avstånd?</p>",
+        "t": "<p>Fem trumpeter spelar i en stor lokal. På avståndet 1,00 m från en trumpet är ljudnivån 115 dB. Anta att ljudet sprids lika åt alla håll.</p><p>Hur stor är intensiteten från fem trumpeter på 1,00 m avstånd?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Intensiteten från en trumpet: \\(I=I_0\\cdot10^{L/10}\\)</p><p>\\(I_0=10^{-12}\\) W/m² är hörtröskeln.</p><div class=\"facit-matte\">\\[I=10^{-12}\\cdot10^{115/10}\\approx0{,}316\\ \\mathrm{W/m^2}\\]</div></li><li><p class=\"facit-rubrik\">Fem trumpeter ger fem gånger så stor intensitet</p><div class=\"facit-matte\">\\[I=5\\cdot0{,}316=1{,}58\\ \\mathrm{W/m^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Intensiteten är 1,58 W/m².</p></div>",
         "ledtrad": "<p>Vilken intensitet ger en trumpet? Vad kan man addera, intensiteter eller ljudnivåer?</p>",
         "niva": "E",
@@ -46317,7 +47664,7 @@ window.BANK2 = [
         "kgInstruktion": "Hörtröskeln är 10⁻¹² W/m².",
         "etikett": "b",
         "fraga": "Hur stor är ljudnivån på första raden, 8,0 m från trumpeterna?",
-        "t": "<p>Fem trumpeter spelar i en stor lokal. På avståndet 1,00 m från en trumpet är ljudnivån 115 dB. Antag att ljudet sprids lika åt alla håll.</p>Fem trumpeter ger 1,58 W/m² på 1,00 m avstånd.<p>Hur stor är ljudnivån på första raden, 8,0 m från trumpeterna?</p>",
+        "t": "<p>Fem trumpeter spelar i en stor lokal. På avståndet 1,00 m från en trumpet är ljudnivån 115 dB. Anta att ljudet sprids lika åt alla håll.</p>Fem trumpeter ger 1,58 W/m² på 1,00 m avstånd.<p>Hur stor är ljudnivån på första raden, 8,0 m från trumpeterna?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Intensiteten från en trumpet: \\(I=I_0\\cdot10^{L/10}\\)</p><p>\\(I_0=10^{-12}\\) W/m² är hörtröskeln.</p><div class=\"facit-matte\">\\[I=10^{-12}\\cdot10^{115/10}\\approx0{,}316\\ \\mathrm{W/m^2}\\]</div></li><li><p class=\"facit-rubrik\">Fem trumpeter ger fem gånger så stor intensitet</p><div class=\"facit-matte\">\\[I=5\\cdot0{,}316=1{,}58\\ \\mathrm{W/m^2}\\]</div></li><li><p class=\"facit-rubrik\">Effekten är densamma på alla avstånd: \\(I_1r_1^2=I_2r_2^2\\)</p><div class=\"facit-matte\">\\[I_2=\\frac{1{,}58\\cdot1{,}00^2}{8{,}0^2}\\approx0{,}0247\\ \\mathrm{W/m^2}\\]</div></li><li><p class=\"facit-rubrik\">Ljudnivån: \\(L=10\\lg\\dfrac{I}{I_0}\\)</p><div class=\"facit-matte\">\\[L=10\\lg\\frac{0{,}0247}{10^{-12}}\\approx104\\ \\mathrm{dB}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ljudnivån på första raden är 104 dB.</p></div>",
         "ledtrad": "<p>Hur mycket minskar intensiteten från 1,00 m till 8,0 m?</p>",
         "niva": "C",
@@ -46328,7 +47675,7 @@ window.BANK2 = [
         "kgInstruktion": "Hörtröskeln är 10⁻¹² W/m².",
         "etikett": "c",
         "fraga": "Hur långt bort ska man vara för att ljudnivån ska vara 30 dB, om ljudet inte absorberas?",
-        "t": "<p>Fem trumpeter spelar i en stor lokal. På avståndet 1,00 m från en trumpet är ljudnivån 115 dB. Antag att ljudet sprids lika åt alla håll.</p>Fem trumpeter ger 1,58 W/m² på 1,00 m avstånd.<p>Hur långt bort ska man vara för att ljudnivån ska vara 30 dB, om ljudet inte absorberas?</p>",
+        "t": "<p>Fem trumpeter spelar i en stor lokal. På avståndet 1,00 m från en trumpet är ljudnivån 115 dB. Anta att ljudet sprids lika åt alla håll.</p>Fem trumpeter ger 1,58 W/m² på 1,00 m avstånd.<p>Hur långt bort ska man vara för att ljudnivån ska vara 30 dB, om ljudet inte absorberas?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Intensiteten från en trumpet: \\(I=I_0\\cdot10^{L/10}\\)</p><p>\\(I_0=10^{-12}\\) W/m² är hörtröskeln.</p><div class=\"facit-matte\">\\[I=10^{-12}\\cdot10^{115/10}\\approx0{,}316\\ \\mathrm{W/m^2}\\]</div></li><li><p class=\"facit-rubrik\">Fem trumpeter ger fem gånger så stor intensitet</p><div class=\"facit-matte\">\\[I=5\\cdot0{,}316=1{,}58\\ \\mathrm{W/m^2}\\]</div></li><li><p class=\"facit-rubrik\">Intensiteten vid 30 dB</p><div class=\"facit-matte\">\\[I_2=10^{-12}\\cdot10^{30/10}=10^{-9}\\ \\mathrm{W/m^2}\\]</div></li><li><p class=\"facit-rubrik\">Effekten är densamma på alla avstånd: \\(I_1r_1^2=I_2r_2^2\\), lös ut \\(r_2\\)</p><div class=\"facit-matte\">\\[r_2=1{,}00\\cdot\\sqrt{\\frac{1{,}58}{10^{-9}}}\\approx39\\,800\\ \\mathrm{m}\\]</div><p>I verkligheten dämpas ljudet av luft och mark, så det hörs inte så långt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Man ska vara cirka 40 km bort.</p></div>",
         "ledtrad": "<p>Vilken intensitet motsvarar 30 dB? Hur beror intensiteten på avståndet?</p>",
         "niva": "C",
@@ -46346,7 +47693,7 @@ window.BANK2 = [
     "niva": "C",
     "typ": "sång ut genom kyrkans fönster",
     "poang": "(2/2/0)",
-    "t": "<p>I en kyrka är ljudnivån överallt 101 dB. Ljud kommer ut bara genom öppna fönster och dörrar med den totala arean 22,0 m². Antag att ljudet sedan sprids lika åt alla håll.</p><ol type=\"a\"><li>Hur mycket ljudenergi strålar ut på 20,0 minuter?</li><li>Hur stor är ljudnivån 1,00 km bort, om ljudet inte absorberas?</li><li>Hur stor är ljudnivån 1,00 km bort om luften dämpar ljudet med 11 dB/km?</li></ol>",
+    "t": "<p>I en kyrka är ljudnivån överallt 101 dB. Ljud kommer ut bara genom öppna fönster och dörrar med den totala arean 22,0 m². Anta att ljudet sedan sprids lika åt alla håll.</p><ol type=\"a\"><li>Hur mycket ljudenergi strålar ut på 20,0 minuter?</li><li>Hur stor är ljudnivån 1,00 km bort, om ljudet inte absorberas?</li><li>Hur stor är ljudnivån 1,00 km bort om luften dämpar ljudet med 11 dB/km?</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Intensiteten i kyrkan: \\(I=I_0\\cdot10^{L/10}\\)</p><p>\\(I_0=10^{-12}\\) W/m² är hörtröskeln.</p><div class=\"facit-matte\">\\[I=10^{-12}\\cdot10^{101/10}\\approx0{,}0126\\ \\mathrm{W/m^2}\\]</div></li><li><p class=\"facit-rubrik\">Effekten genom öppningarna: \\(P=IA\\)</p><div class=\"facit-matte\">\\[P=0{,}0126\\cdot22{,}0\\approx0{,}277\\ \\mathrm{W}\\]</div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin: \\(E=Pt\\)</p><p>Tiden är 20,0 min = 1 200 s.</p><div class=\"facit-matte\">\\[E=0{,}277\\cdot1200\\approx332\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ljudenergin är cirka 330 J.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Effekten sprids över ett klot: \\(I=\\dfrac{P}{4\\pi r^2}\\)</p><div class=\"facit-matte\">\\[I=\\frac{0{,}277}{4\\pi\\cdot1000^2}\\approx2{,}20\\cdot10^{-8}\\ \\mathrm{W/m^2}\\]</div></li><li><p class=\"facit-rubrik\">Ljudnivån: \\(L=10\\lg\\dfrac{I}{I_0}\\)</p><div class=\"facit-matte\">\\[L=10\\lg\\frac{2{,}20\\cdot10^{-8}}{10^{-12}}\\approx43{,}4\\ \\mathrm{dB}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ljudnivån är 43,4 dB.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Intensiteten 1,00 km bort utan dämpning: \\(I=\\dfrac{P}{4\\pi r^2}\\)</p><div class=\"facit-matte\">\\[I=\\frac{0{,}277}{4\\pi\\cdot1000^2}\\approx2{,}20\\cdot10^{-8}\\ \\mathrm{W/m^2}\\]</div></li><li><p class=\"facit-rubrik\">Ljudnivån utan dämpning: \\(L=10\\lg\\dfrac{I}{I_0}\\)</p><div class=\"facit-matte\">\\[L=10\\lg\\frac{2{,}20\\cdot10^{-8}}{10^{-12}}\\approx43{,}4\\ \\mathrm{dB}\\]</div></li><li><p class=\"facit-rubrik\">Luften dämpar ljudet med 11 dB på 1,00 km</p><div class=\"facit-matte\">\\[43{,}4-11=32{,}4\\ \\mathrm{dB}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ljudnivån är 32,4 dB.</p></div></div></div>",
     "kgInstruktion": "Hörtröskeln är 10⁻¹² W/m².",
     "id": "2.350",
@@ -46386,13 +47733,13 @@ window.BANK2 = [
       "dB"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>I en kyrka är ljudnivån överallt 101 dB. Ljud kommer ut bara genom öppna fönster och dörrar med den totala arean 22,0 m². Antag att ljudet sedan sprids lika åt alla håll.</p>",
+    "spelIntro": "<p>I en kyrka är ljudnivån överallt 101 dB. Ljud kommer ut bara genom öppna fönster och dörrar med den totala arean 22,0 m². Anta att ljudet sedan sprids lika åt alla håll.</p>",
     "spelDelar": [
       {
         "kgInstruktion": "Hörtröskeln är 10⁻¹² W/m².",
         "etikett": "a",
         "fraga": "Hur mycket ljudenergi strålar ut på 20,0 minuter?",
-        "t": "<p>I en kyrka är ljudnivån överallt 101 dB. Ljud kommer ut bara genom öppna fönster och dörrar med den totala arean 22,0 m². Antag att ljudet sedan sprids lika åt alla håll.</p><p>Hur mycket ljudenergi strålar ut på 20,0 minuter?</p>",
+        "t": "<p>I en kyrka är ljudnivån överallt 101 dB. Ljud kommer ut bara genom öppna fönster och dörrar med den totala arean 22,0 m². Anta att ljudet sedan sprids lika åt alla håll.</p><p>Hur mycket ljudenergi strålar ut på 20,0 minuter?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Intensiteten i kyrkan: \\(I=I_0\\cdot10^{L/10}\\)</p><p>\\(I_0=10^{-12}\\) W/m² är hörtröskeln.</p><div class=\"facit-matte\">\\[I=10^{-12}\\cdot10^{101/10}\\approx0{,}0126\\ \\mathrm{W/m^2}\\]</div></li><li><p class=\"facit-rubrik\">Effekten genom öppningarna: \\(P=IA\\)</p><div class=\"facit-matte\">\\[P=0{,}0126\\cdot22{,}0\\approx0{,}277\\ \\mathrm{W}\\]</div></li><li><p class=\"facit-rubrik\">Energin: \\(E=Pt\\)</p><p>Tiden är 20,0 min = 1 200 s.</p><div class=\"facit-matte\">\\[E=0{,}277\\cdot1200\\approx332\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ljudenergin är cirka 330 J.</p></div>",
         "ledtrad": "<p>Vilken intensitet motsvarar 101 dB? Hur stor effekt går ut genom öppningarna?</p>",
         "niva": "C",
@@ -46403,7 +47750,7 @@ window.BANK2 = [
         "kgInstruktion": "Hörtröskeln är 10⁻¹² W/m².",
         "etikett": "b",
         "fraga": "Hur stor är ljudnivån 1,00 km bort, om ljudet inte absorberas?",
-        "t": "<p>I en kyrka är ljudnivån överallt 101 dB. Ljud kommer ut bara genom öppna fönster och dörrar med den totala arean 22,0 m². Antag att ljudet sedan sprids lika åt alla håll.</p>Ljudeffekten ut från kyrkan är 0,277 W.<p>Hur stor är ljudnivån 1,00 km bort, om ljudet inte absorberas?</p>",
+        "t": "<p>I en kyrka är ljudnivån överallt 101 dB. Ljud kommer ut bara genom öppna fönster och dörrar med den totala arean 22,0 m². Anta att ljudet sedan sprids lika åt alla håll.</p>Ljudeffekten ut från kyrkan är 0,277 W.<p>Hur stor är ljudnivån 1,00 km bort, om ljudet inte absorberas?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Intensiteten i kyrkan: \\(I=I_0\\cdot10^{L/10}\\)</p><p>\\(I_0=10^{-12}\\) W/m² är hörtröskeln.</p><div class=\"facit-matte\">\\[I=10^{-12}\\cdot10^{101/10}\\approx0{,}0126\\ \\mathrm{W/m^2}\\]</div></li><li><p class=\"facit-rubrik\">Effekten genom öppningarna: \\(P=IA\\)</p><div class=\"facit-matte\">\\[P=0{,}0126\\cdot22{,}0\\approx0{,}277\\ \\mathrm{W}\\]</div></li><li><p class=\"facit-rubrik\">Effekten sprids över ett klot: \\(I=\\dfrac{P}{4\\pi r^2}\\)</p><div class=\"facit-matte\">\\[I=\\frac{0{,}277}{4\\pi\\cdot1000^2}\\approx2{,}20\\cdot10^{-8}\\ \\mathrm{W/m^2}\\]</div></li><li><p class=\"facit-rubrik\">Ljudnivån: \\(L=10\\lg\\dfrac{I}{I_0}\\)</p><div class=\"facit-matte\">\\[L=10\\lg\\frac{2{,}20\\cdot10^{-8}}{10^{-12}}\\approx43{,}4\\ \\mathrm{dB}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ljudnivån är 43,4 dB.</p></div>",
         "ledtrad": "<p>Hur stor effekt går ut genom öppningarna? Över vilken yta har den spridits 1,00 km bort?</p>",
         "niva": "C",
@@ -46414,7 +47761,7 @@ window.BANK2 = [
         "kgInstruktion": "Hörtröskeln är 10⁻¹² W/m².",
         "etikett": "c",
         "fraga": "Hur stor är ljudnivån 1,00 km bort om luften dämpar ljudet med 11 dB/km?",
-        "t": "<p>I en kyrka är ljudnivån överallt 101 dB. Ljud kommer ut bara genom öppna fönster och dörrar med den totala arean 22,0 m². Antag att ljudet sedan sprids lika åt alla håll.</p>Utan dämpning är ljudnivån 43,4 dB på 1,00 km avstånd.<p>Hur stor är ljudnivån 1,00 km bort om luften dämpar ljudet med 11 dB/km?</p>",
+        "t": "<p>I en kyrka är ljudnivån överallt 101 dB. Ljud kommer ut bara genom öppna fönster och dörrar med den totala arean 22,0 m². Anta att ljudet sedan sprids lika åt alla håll.</p>Utan dämpning är ljudnivån 43,4 dB på 1,00 km avstånd.<p>Hur stor är ljudnivån 1,00 km bort om luften dämpar ljudet med 11 dB/km?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Intensiteten i kyrkan: \\(I=I_0\\cdot10^{L/10}\\)</p><p>\\(I_0=10^{-12}\\) W/m² är hörtröskeln.</p><div class=\"facit-matte\">\\[I=10^{-12}\\cdot10^{101/10}\\approx0{,}0126\\ \\mathrm{W/m^2}\\]</div></li><li><p class=\"facit-rubrik\">Effekten genom öppningarna: \\(P=IA\\)</p><div class=\"facit-matte\">\\[P=0{,}0126\\cdot22{,}0\\approx0{,}277\\ \\mathrm{W}\\]</div></li><li><p class=\"facit-rubrik\">Intensiteten 1,00 km bort utan dämpning: \\(I=\\dfrac{P}{4\\pi r^2}\\)</p><div class=\"facit-matte\">\\[I=\\frac{0{,}277}{4\\pi\\cdot1000^2}\\approx2{,}20\\cdot10^{-8}\\ \\mathrm{W/m^2}\\]</div></li><li><p class=\"facit-rubrik\">Ljudnivån utan dämpning: \\(L=10\\lg\\dfrac{I}{I_0}\\)</p><div class=\"facit-matte\">\\[L=10\\lg\\frac{2{,}20\\cdot10^{-8}}{10^{-12}}\\approx43{,}4\\ \\mathrm{dB}\\]</div></li><li><p class=\"facit-rubrik\">Luften dämpar ljudet med 11 dB på 1,00 km</p><div class=\"facit-matte\">\\[43{,}4-11=32{,}4\\ \\mathrm{dB}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ljudnivån är 32,4 dB.</p></div>",
         "ledtrad": "<p>Vilken ljudnivå skulle det vara utan dämpning? Hur mycket dämpas ljudet på 1,00 km?</p>",
         "niva": "E",
@@ -46517,7 +47864,8 @@ window.BANK2 = [
       },
       {
         "txt": "Avlägsna galaxer blir allt mer isolerade",
-        "ratt": true
+        "ratt": true,
+        "kommentar": "Avstånden växer allt snabbare, så ljuset från dem får allt svårare att nå oss."
       },
       {
         "txt": "Alla galaxer börjar snart falla mot Vintergatan",
@@ -46558,7 +47906,28 @@ window.BANK2 = [
       "Universums framtida utveckling"
     ],
     "traningsniva": 1,
-    "alternativ": [{"txt": "Den minskar", "ratt": true}, {"txt": "Den är exakt konstant", "ratt": false, "kommentar": "Massan är densamma men volymen växer, så tätheten minskar."}, {"txt": "Den ökar", "ratt": false, "kommentar": "Massan är densamma men volymen växer, så tätheten minskar."}, {"txt": "Den blir alltid noll direkt", "ratt": false, "kommentar": "Tätheten minskar gradvis, den blir inte noll direkt."}]
+    "alternativ": [
+      {
+        "txt": "Den minskar",
+        "ratt": true,
+        "kommentar": "Samma massa fördelas på en allt större volym."
+      },
+      {
+        "txt": "Den är exakt konstant",
+        "ratt": false,
+        "kommentar": "Massan är densamma men volymen växer, så tätheten minskar."
+      },
+      {
+        "txt": "Den ökar",
+        "ratt": false,
+        "kommentar": "Massan är densamma men volymen växer, så tätheten minskar."
+      },
+      {
+        "txt": "Den blir alltid noll direkt",
+        "ratt": false,
+        "kommentar": "Tätheten minskar gradvis, den blir inte noll direkt."
+      }
+    ]
   },
   {
     "miniräknare": true,
@@ -46587,7 +47956,28 @@ window.BANK2 = [
       "Universums framtida utveckling"
     ],
     "traningsniva": 1,
-    "alternativ": [{"txt": "Big Crunch", "ratt": false, "kommentar": "Big Crunch är en kollaps."}, {"txt": "Big Freeze", "ratt": true}, {"txt": "Big Bang", "ratt": false, "kommentar": "Big Bang beskriver universums början."}, {"txt": "Solvind", "ratt": false, "kommentar": "Solvind är partiklar som strömmar från solen."}]
+    "alternativ": [
+      {
+        "txt": "Big Crunch",
+        "ratt": false,
+        "kommentar": "Big Crunch är en kollaps."
+      },
+      {
+        "txt": "Big Freeze",
+        "ratt": true,
+        "kommentar": "Namnet betyder ungefär den stora nedfrysningen."
+      },
+      {
+        "txt": "Big Bang",
+        "ratt": false,
+        "kommentar": "Big Bang beskriver universums början."
+      },
+      {
+        "txt": "Solvind",
+        "ratt": false,
+        "kommentar": "Solvind är partiklar som strömmar från solen."
+      }
+    ]
   },
   {
     "miniräknare": true,
@@ -46616,7 +48006,28 @@ window.BANK2 = [
       "Universums framtida utveckling"
     ],
     "traningsniva": 1,
-    "alternativ": [{"txt": "Att alla stjärnor blir blå", "ratt": false, "kommentar": "Stjärnornas färg avgör inte universums framtid."}, {"txt": "Att ljushastigheten minskar", "ratt": false, "kommentar": "Ljusets hastighet är konstant."}, {"txt": "Att expansionen någon gång vänder till kontraktion", "ratt": true}, {"txt": "Att Hubbles konstant blir exakt 70 för alltid", "ratt": false, "kommentar": "Värdet på Hubbles konstant i dag avgör inte om expansionen vänder."}]
+    "alternativ": [
+      {
+        "txt": "Att alla stjärnor blir blå",
+        "ratt": false,
+        "kommentar": "Stjärnornas färg avgör inte universums framtid."
+      },
+      {
+        "txt": "Att ljushastigheten minskar",
+        "ratt": false,
+        "kommentar": "Ljusets hastighet är konstant."
+      },
+      {
+        "txt": "Att expansionen någon gång vänder till kontraktion",
+        "ratt": true,
+        "kommentar": "Bara om avstånden börjar minska kan allt falla ihop igen."
+      },
+      {
+        "txt": "Att Hubbles konstant blir exakt 70 för alltid",
+        "ratt": false,
+        "kommentar": "Värdet på Hubbles konstant i dag avgör inte om expansionen vänder."
+      }
+    ]
   },
   {
     "miniräknare": true,
@@ -46663,7 +48074,8 @@ window.BANK2 = [
       },
       {
         "txt": "Den påverkar hur universum expanderar",
-        "ratt": true
+        "ratt": true,
+        "kommentar": "Mörk energi driver på expansionen, och därför avgör den mycket av framtiden."
       }
     ]
   },
@@ -46694,7 +48106,28 @@ window.BANK2 = [
       "Universums framtida utveckling"
     ],
     "traningsniva": 1,
-    "alternativ": [{"txt": "Det ökar", "ratt": true}, {"txt": "Det minskar alltid", "ratt": false, "kommentar": "Galaxgrupper som inte hålls ihop av gravitationen glider isär när universum expanderar."}, {"txt": "Det blir exakt noll", "ratt": false, "kommentar": "Avståndet ökar när universum expanderar."}, {"txt": "Det påverkas inte av expansionen", "ratt": false, "kommentar": "Galaxgrupper som inte hålls ihop av gravitationen följer med expansionen."}]
+    "alternativ": [
+      {
+        "txt": "Det ökar",
+        "ratt": true,
+        "kommentar": "Utan gravitationell bindning följer grupperna med i expansionen."
+      },
+      {
+        "txt": "Det minskar alltid",
+        "ratt": false,
+        "kommentar": "Galaxgrupper som inte hålls ihop av gravitationen glider isär när universum expanderar."
+      },
+      {
+        "txt": "Det blir exakt noll",
+        "ratt": false,
+        "kommentar": "Avståndet ökar när universum expanderar."
+      },
+      {
+        "txt": "Det påverkas inte av expansionen",
+        "ratt": false,
+        "kommentar": "Galaxgrupper som inte hålls ihop av gravitationen följer med expansionen."
+      }
+    ]
   },
   {
     "miniräknare": true,
@@ -46723,7 +48156,28 @@ window.BANK2 = [
       "Universums framtida utveckling"
     ],
     "traningsniva": 1,
-    "alternativ": [{"txt": "Att universum blir varmare utan gräns", "ratt": false, "kommentar": "Universum blir kallare, inte varmare."}, {"txt": "Att användbara energiskillnader gradvis försvinner", "ratt": true}, {"txt": "Att alla atomer omedelbart sönderfaller", "ratt": false, "kommentar": "Det handlar om en mycket långsam utveckling."}, {"txt": "Att gravitation upphör", "ratt": false, "kommentar": "Gravitationen finns kvar."}]
+    "alternativ": [
+      {
+        "txt": "Att universum blir varmare utan gräns",
+        "ratt": false,
+        "kommentar": "Universum blir kallare, inte varmare."
+      },
+      {
+        "txt": "Att användbara energiskillnader gradvis försvinner",
+        "ratt": true,
+        "kommentar": "När allt har samma temperatur kan ingen energi längre utnyttjas."
+      },
+      {
+        "txt": "Att alla atomer omedelbart sönderfaller",
+        "ratt": false,
+        "kommentar": "Det handlar om en mycket långsam utveckling."
+      },
+      {
+        "txt": "Att gravitation upphör",
+        "ratt": false,
+        "kommentar": "Gravitationen finns kvar."
+      }
+    ]
   },
   {
     "miniräknare": true,
@@ -46752,7 +48206,28 @@ window.BANK2 = [
       "Universums framtida utveckling"
     ],
     "traningsniva": 1,
-    "alternativ": [{"txt": "Universums framtid avgörs enbart av geometrisk krökning", "ratt": false, "kommentar": "Krökningen är inte ensam avgörande. Mörk energi spelar stor roll."}, {"txt": "Endast antalet stjärnor spelar roll", "ratt": false, "kommentar": "Stjärnorna är en liten del av universums innehåll."}, {"txt": "Både materieinnehåll och mörk energis egenskaper spelar roll", "ratt": true}, {"txt": "Framtiden kan bestämmas från en enda galax", "ratt": false, "kommentar": "En enda galax säger för lite om hela universum."}]
+    "alternativ": [
+      {
+        "txt": "Universums framtid avgörs enbart av geometrisk krökning",
+        "ratt": false,
+        "kommentar": "Krökningen är inte ensam avgörande. Mörk energi spelar stor roll."
+      },
+      {
+        "txt": "Endast antalet stjärnor spelar roll",
+        "ratt": false,
+        "kommentar": "Stjärnorna är en liten del av universums innehåll."
+      },
+      {
+        "txt": "Både materieinnehåll och mörk energis egenskaper spelar roll",
+        "ratt": true,
+        "kommentar": "Materia bromsar expansionen och mörk energi driver på den."
+      },
+      {
+        "txt": "Framtiden kan bestämmas från en enda galax",
+        "ratt": false,
+        "kommentar": "En enda galax säger för lite om hela universum."
+      }
+    ]
   },
   {
     "miniräknare": true,
@@ -46778,7 +48253,28 @@ window.BANK2 = [
       "Stjärnors utveckling och HR-diagram"
     ],
     "traningsniva": 1,
-    "alternativ": [{"txt": "Pulsar direkt", "ratt": false, "kommentar": "Pulsarer bildas av mycket tyngre stjärnor."}, {"txt": "Neutronstjärna", "ratt": false, "kommentar": "Neutronstjärnor bildas av mycket tyngre stjärnor."}, {"txt": "Svart hål", "ratt": false, "kommentar": "Svarta hål bildas av de allra tyngsta stjärnorna."}, {"txt": "Vit dvärg", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Pulsar direkt",
+        "ratt": false,
+        "kommentar": "Pulsarer bildas av mycket tyngre stjärnor."
+      },
+      {
+        "txt": "Neutronstjärna",
+        "ratt": false,
+        "kommentar": "Neutronstjärnor bildas av mycket tyngre stjärnor."
+      },
+      {
+        "txt": "Svart hål",
+        "ratt": false,
+        "kommentar": "Svarta hål bildas av de allra tyngsta stjärnorna."
+      },
+      {
+        "txt": "Vit dvärg",
+        "ratt": true,
+        "kommentar": "Solen har för liten massa för en supernova, så den heta kärnan blir kvar."
+      }
+    ]
   },
   {
     "miniräknare": true,
@@ -46804,7 +48300,28 @@ window.BANK2 = [
       "Stjärnors utveckling och HR-diagram"
     ],
     "traningsniva": 1,
-    "alternativ": [{"txt": "Den övergår direkt till en vit dvärg utan kraftig explosion", "ratt": false, "kommentar": "Mycket massiva stjärnor exploderar som supernovor."}, {"txt": "Den blir alltid en planet", "ratt": false, "kommentar": "En stjärna blir aldrig en planet."}, {"txt": "Supernova", "ratt": true}, {"txt": "Den slutar fusionera efter en dag", "ratt": false, "kommentar": "Fusionen pågår i miljoner år, inte en dag."}]
+    "alternativ": [
+      {
+        "txt": "Den övergår direkt till en vit dvärg utan kraftig explosion",
+        "ratt": false,
+        "kommentar": "Mycket massiva stjärnor exploderar som supernovor."
+      },
+      {
+        "txt": "Den blir alltid en planet",
+        "ratt": false,
+        "kommentar": "En stjärna blir aldrig en planet."
+      },
+      {
+        "txt": "Supernova",
+        "ratt": true,
+        "kommentar": "Kärnan kollapsar när bränslet är slut, och de yttre lagren slungas ut."
+      },
+      {
+        "txt": "Den slutar fusionera efter en dag",
+        "ratt": false,
+        "kommentar": "Fusionen pågår i miljoner år, inte en dag."
+      }
+    ]
   },
   {
     "miniräknare": true,
@@ -46833,7 +48350,28 @@ window.BANK2 = [
       "Stjärnors utveckling och HR-diagram"
     ],
     "traningsniva": 1,
-    "alternativ": [{"txt": "Den visas inte", "ratt": false, "kommentar": "Temperaturen visas på den vågräta axeln."}, {"txt": "Åt höger", "ratt": false, "kommentar": "Temperaturen minskar åt höger."}, {"txt": "Nedåt", "ratt": false, "kommentar": "Den lodräta axeln visar luminositeten."}, {"txt": "Åt vänster", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Den visas inte",
+        "ratt": false,
+        "kommentar": "Temperaturen visas på den vågräta axeln."
+      },
+      {
+        "txt": "Åt höger",
+        "ratt": false,
+        "kommentar": "Temperaturen minskar åt höger."
+      },
+      {
+        "txt": "Nedåt",
+        "ratt": false,
+        "kommentar": "Den lodräta axeln visar luminositeten."
+      },
+      {
+        "txt": "Åt vänster",
+        "ratt": true,
+        "kommentar": "Temperaturaxeln är omvänd, med de hetaste stjärnorna längst till vänster."
+      }
+    ]
   },
   {
     "miniräknare": true,
@@ -46862,7 +48400,28 @@ window.BANK2 = [
       "Stjärnors utveckling och HR-diagram"
     ],
     "traningsniva": 1,
-    "alternativ": [{"txt": "Den måste vara stor", "ratt": true}, {"txt": "Den måste vara mindre än jorden", "ratt": false, "kommentar": "En sval och liten stjärna skulle vara ljussvag."}, {"txt": "Radien är alltid noll", "ratt": false, "kommentar": "En stjärna har alltid en radie."}, {"txt": "Luminositet säger inget alls", "ratt": false, "kommentar": "Luminositeten beror på både temperatur och radie."}]
+    "alternativ": [
+      {
+        "txt": "Den måste vara stor",
+        "ratt": true,
+        "kommentar": "En sval yta strålar lite per kvadratmeter, så ytan måste vara mycket stor."
+      },
+      {
+        "txt": "Den måste vara mindre än jorden",
+        "ratt": false,
+        "kommentar": "En sval och liten stjärna skulle vara ljussvag."
+      },
+      {
+        "txt": "Radien är alltid noll",
+        "ratt": false,
+        "kommentar": "En stjärna har alltid en radie."
+      },
+      {
+        "txt": "Luminositet säger inget alls",
+        "ratt": false,
+        "kommentar": "Luminositeten beror på både temperatur och radie."
+      }
+    ]
   },
   {
     "miniräknare": true,
@@ -46891,37 +48450,79 @@ window.BANK2 = [
       "Stjärnors utveckling och HR-diagram"
     ],
     "traningsniva": 1,
-    "alternativ": [{"txt": "Den saknar all massa", "ratt": false, "kommentar": "En vit dvärg har ungefär lika stor massa som solen."}, {"txt": "Den har mycket liten radie", "ratt": true}, {"txt": "Den ligger alltid bakom stoft", "ratt": false, "kommentar": "Vita dvärgar är ljussvaga även utan stoft."}, {"txt": "Den avger bara radiovågor", "ratt": false, "kommentar": "Vita dvärgar sänder ut mycket synligt ljus och ultraviolett ljus."}]
+    "alternativ": [
+      {
+        "txt": "Den saknar all massa",
+        "ratt": false,
+        "kommentar": "En vit dvärg har ungefär lika stor massa som solen."
+      },
+      {
+        "txt": "Den har mycket liten radie",
+        "ratt": true,
+        "kommentar": "En het yta strålar mycket per kvadratmeter, så ytan måste vara mycket liten."
+      },
+      {
+        "txt": "Den ligger alltid bakom stoft",
+        "ratt": false,
+        "kommentar": "Vita dvärgar är ljussvaga även utan stoft."
+      },
+      {
+        "txt": "Den avger bara radiovågor",
+        "ratt": false,
+        "kommentar": "Vita dvärgar sänder ut mycket synligt ljus och ultraviolett ljus."
+      }
+    ]
   },
   {
-  "id": "5.314",
-  "kap": 5,
-  "omr": "farg_ljusstyrka",
-  "niva": "E",
-  "poang": "(2/0/0)",
-  "t": "<p>Var finns solen ungefär i HR-diagrammet?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"470\" height=\"400\" viewBox=\"0 0 470 400\" role=\"img\" aria-label=\"HR-diagram med luminositet mot yttemperatur, där huvudserien, jättar, superjättar och vita dvärgar är markerade. Små prickar visar verkliga stjärnor.\"><title>HR-diagram med luminositet mot yttemperatur, där huvudserien, jättar, superjättar och vita dvärgar är markerade. Små prickar visar verkliga stjärnor.</title><rect x=\"1\" y=\"1\" width=\"468\" height=\"398\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"78\" y=\"48\" width=\"362\" height=\"294\" fill=\"#0f1b2d\"/><line x1=\"115.6\" y1=\"48\" x2=\"115.6\" y2=\"342\" stroke=\"#2b3c55\" stroke-width=\"1\"/><line x1=\"168.5\" y1=\"48\" x2=\"168.5\" y2=\"342\" stroke=\"#2b3c55\" stroke-width=\"1\"/><line x1=\"206.1\" y1=\"48\" x2=\"206.1\" y2=\"342\" stroke=\"#2b3c55\" stroke-width=\"1\"/><line x1=\"259.0\" y1=\"48\" x2=\"259.0\" y2=\"342\" stroke=\"#2b3c55\" stroke-width=\"1\"/><line x1=\"288.1\" y1=\"48\" x2=\"288.1\" y2=\"342\" stroke=\"#2b3c55\" stroke-width=\"1\"/><line x1=\"325.7\" y1=\"48\" x2=\"325.7\" y2=\"342\" stroke=\"#2b3c55\" stroke-width=\"1\"/><line x1=\"349.5\" y1=\"48\" x2=\"349.5\" y2=\"342\" stroke=\"#2b3c55\" stroke-width=\"1\"/><line x1=\"378.6\" y1=\"48\" x2=\"378.6\" y2=\"342\" stroke=\"#2b3c55\" stroke-width=\"1\"/><line x1=\"416.2\" y1=\"48\" x2=\"416.2\" y2=\"342\" stroke=\"#2b3c55\" stroke-width=\"1\"/><line x1=\"78\" y1=\"342.0\" x2=\"440\" y2=\"342.0\" stroke=\"#3a4e6b\" stroke-width=\"1\"/><line x1=\"78\" y1=\"312.6\" x2=\"440\" y2=\"312.6\" stroke=\"#3a4e6b\" stroke-width=\"1\"/><line x1=\"78\" y1=\"283.2\" x2=\"440\" y2=\"283.2\" stroke=\"#3a4e6b\" stroke-width=\"1\"/><line x1=\"78\" y1=\"253.8\" x2=\"440\" y2=\"253.8\" stroke=\"#3a4e6b\" stroke-width=\"1\"/><line x1=\"78\" y1=\"224.4\" x2=\"440\" y2=\"224.4\" stroke=\"#3a4e6b\" stroke-width=\"1\"/><line x1=\"78\" y1=\"195.0\" x2=\"440\" y2=\"195.0\" stroke=\"#3a4e6b\" stroke-width=\"1\"/><line x1=\"78\" y1=\"165.6\" x2=\"440\" y2=\"165.6\" stroke=\"#3a4e6b\" stroke-width=\"1\"/><line x1=\"78\" y1=\"136.2\" x2=\"440\" y2=\"136.2\" stroke=\"#3a4e6b\" stroke-width=\"1\"/><line x1=\"78\" y1=\"106.8\" x2=\"440\" y2=\"106.8\" stroke=\"#3a4e6b\" stroke-width=\"1\"/><line x1=\"78\" y1=\"77.4\" x2=\"440\" y2=\"77.4\" stroke=\"#3a4e6b\" stroke-width=\"1\"/><line x1=\"78\" y1=\"48.0\" x2=\"440\" y2=\"48.0\" stroke=\"#3a4e6b\" stroke-width=\"1\"/><ellipse cx=\"337.1\" cy=\"80.3\" rx=\"75\" ry=\"16\" fill=\"#e9765a\" opacity=\".22\"/><ellipse cx=\"369.2\" cy=\"174.4\" rx=\"50\" ry=\"26\" fill=\"#f4b26b\" opacity=\".25\"/><ellipse cx=\"235.2\" cy=\"315.5\" rx=\"60\" ry=\"18\" fill=\"#c9d9f7\" opacity=\".22\"/><rect x=\"311.2\" y=\"52.8\" width=\"87.2\" height=\"16\" rx=\"3\" fill=\"#fff\"/><text x=\"354.8\" y=\"63.8\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#7a3a22\">superjättar</text><rect x=\"373.6\" y=\"193.4\" width=\"51.2\" height=\"16\" rx=\"3\" fill=\"#fff\"/><text x=\"399.2\" y=\"204.4\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#7a4a12\">jättar</text><rect x=\"188.0\" y=\"308.5\" width=\"94.4\" height=\"16\" rx=\"3\" fill=\"#fff\"/><text x=\"235.2\" y=\"319.5\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#2c3e66\">vita dvärgar</text><polyline points=\"78.0,101.6 115.6,121.6 168.5,140.4 206.1,154.5 259.0,175.7 284.9,191.0 301.9,200.4 313.3,209.8 325.7,220.4 330.1,223.9 344.4,238.0 366.2,255.7 385.3,273.3 407.8,313.3\" fill=\"none\" stroke=\"#9fc4ff\" stroke-width=\"16\" stroke-linecap=\"round\" stroke-linejoin=\"round\" opacity=\".13\"/><rect x=\"222.4\" y=\"238.0\" width=\"87.2\" height=\"16\" rx=\"3\" fill=\"#fff\"/><text x=\"305.6\" y=\"249.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"end\" fill=\"#1f4f8f\">huvudserien</text><circle cx=\"330.8\" cy=\"225.1\" r=\"1.8\" fill=\"#ffefca\" opacity=\".85\"/><circle cx=\"330.3\" cy=\"220.4\" r=\"1.9\" fill=\"#ffefcb\" opacity=\".85\"/><circle cx=\"342.9\" cy=\"235.7\" r=\"1.7\" fill=\"#ffe4ae\" opacity=\".85\"/><circle cx=\"340.9\" cy=\"235.7\" r=\"1.7\" fill=\"#ffe5b2\" opacity=\".85\"/><circle cx=\"347.4\" cy=\"241.6\" r=\"1.6\" fill=\"#ffe0a4\" opacity=\".85\"/><circle cx=\"366.2\" cy=\"256.9\" r=\"1.6\" fill=\"#ffc888\" opacity=\".85\"/><circle cx=\"377.3\" cy=\"266.3\" r=\"1.6\" fill=\"#ffba7a\" opacity=\".85\"/><circle cx=\"359.5\" cy=\"251.0\" r=\"1.6\" fill=\"#ffd091\" opacity=\".85\"/><circle cx=\"341.9\" cy=\"233.3\" r=\"1.7\" fill=\"#ffe5b0\" opacity=\".85\"/><circle cx=\"326.3\" cy=\"222.8\" r=\"1.8\" fill=\"#fff3d4\" opacity=\".85\"/><circle cx=\"341.9\" cy=\"238.0\" r=\"1.6\" fill=\"#ffe5b0\" opacity=\".85\"/><circle cx=\"339.5\" cy=\"231.0\" r=\"1.7\" fill=\"#ffe7b6\" opacity=\".85\"/><circle cx=\"334.7\" cy=\"222.8\" r=\"1.8\" fill=\"#ffebc0\" opacity=\".85\"/><circle cx=\"328.6\" cy=\"208.6\" r=\"2.0\" fill=\"#fff1cf\" opacity=\".85\"/><circle cx=\"330.1\" cy=\"218.0\" r=\"1.9\" fill=\"#fff0cb\" opacity=\".85\"/><circle cx=\"314.6\" cy=\"200.4\" r=\"2.1\" fill=\"#faf4e4\" opacity=\".85\"/><circle cx=\"293.1\" cy=\"194.5\" r=\"2.2\" fill=\"#edf2ff\" opacity=\".85\"/><circle cx=\"278.8\" cy=\"188.6\" r=\"2.3\" fill=\"#e1eaff\" opacity=\".85\"/><circle cx=\"259.8\" cy=\"185.1\" r=\"2.4\" fill=\"#cedfff\" opacity=\".85\"/><circle cx=\"264.3\" cy=\"175.7\" r=\"2.5\" fill=\"#d3e2ff\" opacity=\".85\"/><circle cx=\"255.1\" cy=\"175.7\" r=\"2.5\" fill=\"#ccdeff\" opacity=\".85\"/><circle cx=\"293.1\" cy=\"187.5\" r=\"2.3\" fill=\"#edf2ff\" opacity=\".85\"/><circle cx=\"280.2\" cy=\"191.0\" r=\"2.3\" fill=\"#e2ebff\" opacity=\".85\"/><circle cx=\"269.9\" cy=\"175.7\" r=\"2.5\" fill=\"#d8e5ff\" opacity=\".85\"/><circle cx=\"305.6\" cy=\"182.8\" r=\"2.4\" fill=\"#f5f4f1\" opacity=\".85\"/><circle cx=\"230.3\" cy=\"161.6\" r=\"2.7\" fill=\"#c7daff\" opacity=\".85\"/><circle cx=\"224.7\" cy=\"167.5\" r=\"2.6\" fill=\"#c6d9ff\" opacity=\".85\"/><circle cx=\"206.1\" cy=\"135.7\" r=\"3.1\" fill=\"#c2d6ff\" opacity=\".85\"/><circle cx=\"156.1\" cy=\"135.7\" r=\"3.1\" fill=\"#b2cbff\" opacity=\".85\"/><circle cx=\"137.8\" cy=\"127.5\" r=\"3.2\" fill=\"#abc6ff\" opacity=\".85\"/><circle cx=\"124.6\" cy=\"119.3\" r=\"3.3\" fill=\"#a4c1ff\" opacity=\".85\"/><circle cx=\"129.3\" cy=\"122.8\" r=\"3.2\" fill=\"#a7c3ff\" opacity=\".85\"/><circle cx=\"156.1\" cy=\"120.4\" r=\"3.3\" fill=\"#b2cbff\" opacity=\".85\"/><circle cx=\"139.4\" cy=\"108.7\" r=\"3.5\" fill=\"#abc6ff\" opacity=\".85\"/><circle cx=\"139.4\" cy=\"105.2\" r=\"3.5\" fill=\"#abc6ff\" opacity=\".85\"/><circle cx=\"120.0\" cy=\"106.3\" r=\"3.5\" fill=\"#a2c0ff\" opacity=\".85\"/><circle cx=\"410.7\" cy=\"323.9\" r=\"1.6\" fill=\"#ff925e\" opacity=\".85\"/><circle cx=\"408.2\" cy=\"327.4\" r=\"1.6\" fill=\"#ff9560\" opacity=\".85\"/><circle cx=\"405.7\" cy=\"322.7\" r=\"1.6\" fill=\"#ff9762\" opacity=\".85\"/><circle cx=\"409.8\" cy=\"308.6\" r=\"1.6\" fill=\"#ff935e\" opacity=\".85\"/><circle cx=\"394.2\" cy=\"292.1\" r=\"1.6\" fill=\"#ffa56a\" opacity=\".85\"/><circle cx=\"393.5\" cy=\"296.8\" r=\"1.6\" fill=\"#ffa66b\" opacity=\".85\"/><circle cx=\"388.8\" cy=\"289.8\" r=\"1.6\" fill=\"#ffac6f\" opacity=\".85\"/><circle cx=\"389.2\" cy=\"281.6\" r=\"1.6\" fill=\"#ffab6f\" opacity=\".85\"/><circle cx=\"404.9\" cy=\"306.2\" r=\"1.6\" fill=\"#ff9862\" opacity=\".85\"/><circle cx=\"392.4\" cy=\"291.0\" r=\"1.6\" fill=\"#ffa76c\" opacity=\".85\"/><circle cx=\"381.9\" cy=\"271.0\" r=\"1.6\" fill=\"#ffb475\" opacity=\".85\"/><circle cx=\"399.9\" cy=\"300.4\" r=\"1.6\" fill=\"#ff9e66\" opacity=\".85\"/><circle cx=\"399.9\" cy=\"296.8\" r=\"1.6\" fill=\"#ff9e66\" opacity=\".85\"/><circle cx=\"369.5\" cy=\"165.1\" r=\"2.7\" fill=\"#ffc484\" opacity=\".85\"/><circle cx=\"381.6\" cy=\"161.6\" r=\"2.7\" fill=\"#ffb575\" opacity=\".85\"/><circle cx=\"350.3\" cy=\"162.8\" r=\"2.7\" fill=\"#ffdd9f\" opacity=\".85\"/><circle cx=\"360.7\" cy=\"181.6\" r=\"2.4\" fill=\"#ffcf90\" opacity=\".85\"/><circle cx=\"392.4\" cy=\"162.8\" r=\"2.7\" fill=\"#ffa76c\" opacity=\".85\"/><circle cx=\"385.3\" cy=\"147.5\" r=\"2.9\" fill=\"#ffb072\" opacity=\".85\"/><circle cx=\"358.7\" cy=\"155.7\" r=\"2.8\" fill=\"#ffd192\" opacity=\".85\"/><circle cx=\"377.7\" cy=\"158.1\" r=\"2.8\" fill=\"#ffba79\" opacity=\".85\"/><circle cx=\"363.8\" cy=\"174.5\" r=\"2.5\" fill=\"#ffcb8b\" opacity=\".85\"/><circle cx=\"385.3\" cy=\"149.8\" r=\"2.9\" fill=\"#ffb072\" opacity=\".85\"/><circle cx=\"374.8\" cy=\"148.7\" r=\"2.9\" fill=\"#ffbd7d\" opacity=\".85\"/><circle cx=\"396.1\" cy=\"99.3\" r=\"3.6\" fill=\"#ffa269\" opacity=\".85\"/><circle cx=\"393.5\" cy=\"106.3\" r=\"3.5\" fill=\"#ffa66b\" opacity=\".85\"/><circle cx=\"394.2\" cy=\"79.3\" r=\"3.9\" fill=\"#ffa56a\" opacity=\".85\"/><circle cx=\"234.1\" cy=\"76.9\" r=\"3.9\" fill=\"#c8dbff\" opacity=\".85\"/><circle cx=\"280.2\" cy=\"69.9\" r=\"4.0\" fill=\"#e2ebff\" opacity=\".85\"/><circle cx=\"325.7\" cy=\"126.3\" r=\"3.2\" fill=\"#fff4d6\" opacity=\".85\"/><circle cx=\"298.3\" cy=\"102.8\" r=\"3.5\" fill=\"#f1f4fc\" opacity=\".85\"/><circle cx=\"318.3\" cy=\"115.7\" r=\"3.4\" fill=\"#fcf4e0\" opacity=\".85\"/><circle cx=\"323.5\" cy=\"87.5\" r=\"3.8\" fill=\"#fef4d9\" opacity=\".85\"/><circle cx=\"366.2\" cy=\"119.3\" r=\"3.3\" fill=\"#ffc888\" opacity=\".85\"/><circle cx=\"129.3\" cy=\"93.4\" r=\"3.7\" fill=\"#a7c3ff\" opacity=\".85\"/><circle cx=\"134.2\" cy=\"96.9\" r=\"3.6\" fill=\"#a9c4ff\" opacity=\".85\"/><circle cx=\"139.4\" cy=\"300.4\" r=\"1.6\" fill=\"#abc6ff\" opacity=\".85\"/><circle cx=\"292.4\" cy=\"321.5\" r=\"1.6\" fill=\"#edf2ff\" opacity=\".85\"/><circle cx=\"193.6\" cy=\"298.0\" r=\"1.6\" fill=\"#bed4ff\" opacity=\".85\"/><circle cx=\"321.4\" cy=\"335.6\" r=\"1.6\" fill=\"#fdf4db\" opacity=\".85\"/><circle cx=\"303.7\" cy=\"326.2\" r=\"1.6\" fill=\"#f4f4f4\" opacity=\".85\"/><circle cx=\"280.2\" cy=\"309.8\" r=\"1.6\" fill=\"#e2ebff\" opacity=\".85\"/><rect x=\"78\" y=\"48\" width=\"362\" height=\"294\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><line x1=\"115.6\" y1=\"342\" x2=\"115.6\" y2=\"347\" stroke=\"#172b3a\"/><text font-size=\"13.21\" x=\"115.6\" y=\"361.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">30 000</text><line x1=\"168.5\" y1=\"342\" x2=\"168.5\" y2=\"347\" stroke=\"#172b3a\"/><text font-size=\"13.21\" x=\"168.5\" y=\"361.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">20 000</text><line x1=\"259.0\" y1=\"342\" x2=\"259.0\" y2=\"347\" stroke=\"#172b3a\"/><text font-size=\"13.21\" x=\"259.0\" y=\"361.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">10 000</text><line x1=\"325.7\" y1=\"342\" x2=\"325.7\" y2=\"347\" stroke=\"#172b3a\"/><text font-size=\"13.21\" x=\"325.7\" y=\"361.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">6 000</text><line x1=\"378.6\" y1=\"342\" x2=\"378.6\" y2=\"347\" stroke=\"#172b3a\"/><text font-size=\"13.21\" x=\"378.6\" y=\"361.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">4 000</text><line x1=\"416.2\" y1=\"342\" x2=\"416.2\" y2=\"347\" stroke=\"#172b3a\"/><text font-size=\"13.21\" x=\"416.2\" y=\"361.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">3 000</text><text font-size=\"18.23\" x=\"259.0\" y=\"382.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">yttemperatur (K)</text><text font-size=\"13.21\" x=\"71.0\" y=\"346.0\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">0,0001</text><text font-size=\"13.21\" x=\"71.0\" y=\"287.2\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">0,01</text><text font-size=\"13.21\" x=\"71.0\" y=\"228.4\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">1</text><text font-size=\"13.21\" x=\"71.0\" y=\"169.6\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">100</text><text font-size=\"13.21\" x=\"71.0\" y=\"110.8\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">10 000</text><text font-size=\"13.21\" x=\"71.0\" y=\"52.0\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">1 000 000</text><text font-size=\"18.23\" x=\"18\" y=\"195.0\" font-family=\"Arial,sans-serif\" font-weight=\"bold\" fill=\"#172b3a\" text-anchor=\"middle\" transform=\"rotate(-90 18 195.0)\">luminositet (L☉)</text><rect x=\"78.0\" y=\"28\" width=\"37.6\" height=\"16\" fill=\"#6d8fd6\" stroke=\"#fff\"/><text font-size=\"13.21\" x=\"96.8\" y=\"40.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">O</text><rect x=\"115.6\" y=\"28\" width=\"143.4\" height=\"16\" fill=\"#8fb3ef\" stroke=\"#fff\"/><text font-size=\"13.21\" x=\"187.3\" y=\"40.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">B</text><rect x=\"259.0\" y=\"28\" width=\"37.6\" height=\"16\" fill=\"#c9d9f7\" stroke=\"#fff\"/><text font-size=\"13.21\" x=\"277.8\" y=\"40.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">A</text><rect x=\"296.6\" y=\"28\" width=\"29.1\" height=\"16\" fill=\"#f5f0d9\" stroke=\"#fff\"/><text font-size=\"13.21\" x=\"311.1\" y=\"40.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">F</text><rect x=\"325.7\" y=\"28\" width=\"18.7\" height=\"16\" fill=\"#f7e08a\" stroke=\"#fff\"/><text font-size=\"13.21\" x=\"335.0\" y=\"40.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">G</text><rect x=\"344.4\" y=\"28\" width=\"44.4\" height=\"16\" fill=\"#f4b26b\" stroke=\"#fff\"/><text font-size=\"13.21\" x=\"366.6\" y=\"40.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">K</text><rect x=\"388.8\" y=\"28\" width=\"51.2\" height=\"16\" fill=\"#e9765a\" stroke=\"#fff\"/><text font-size=\"13.21\" x=\"414.4\" y=\"40.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">M</text></svg></span><p class=\"fig-text\"><small>De små prickarna i diagrammet är verkliga stjärnor.</small></p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stjärnor som fusionerar väte i kärnan ligger på huvudserien</p><p>Solen omvandlar fortfarande väte till helium i kärnan.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Solen ligger på huvudserien.</p></div>",
-  "familj": "Läsa HR-diagrammet",
-  "formaga": [
-    "begrepp"
-  ],
-  "familjNyckel": "stjarnornas_utveckling__stjarnors_utveckling_och_hr_diagram",
-  "svarstyp": "alternativ",
-  "rättSvar": null,
-  "tolerans": null,
-  "självrättning": true,
-  "ledtrad": "<p>Vad händer i solens kärna just nu? Var i diagrammet finns sådana stjärnor?</p>",
-  "omrTidigare": [
-    "stjarnornas_utveckling"
-  ],
-  "familjTidigare": [
-    "Stjärnors utveckling och HR-diagram"
-  ],
-  "traningsniva": 1,
-  "miniräknare": true,
-  "geogebra": false,
-  "alternativ": [{"txt": "På huvudserien", "ratt": true}, {"txt": "Bland de kallaste superjättarna", "ratt": false, "kommentar": "Solen är ingen superjätte."}, {"txt": "Bland vita dvärgar", "ratt": false, "kommentar": "Solen är inte en vit dvärg ännu."}, {"txt": "Utanför diagrammet", "ratt": false, "kommentar": "Solen ligger mitt på huvudserien."}]
-},
+    "id": "5.314",
+    "kap": 5,
+    "omr": "farg_ljusstyrka",
+    "niva": "E",
+    "poang": "(2/0/0)",
+    "t": "<p>Var finns solen ungefär i HR-diagrammet?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"470\" height=\"400\" viewBox=\"0 0 470 400\" role=\"img\" aria-label=\"HR-diagram med luminositet mot yttemperatur, där huvudserien, jättar, superjättar och vita dvärgar är markerade. Små prickar visar verkliga stjärnor.\"><title>HR-diagram med luminositet mot yttemperatur, där huvudserien, jättar, superjättar och vita dvärgar är markerade. Små prickar visar verkliga stjärnor.</title><rect x=\"1\" y=\"1\" width=\"468\" height=\"398\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"78\" y=\"48\" width=\"362\" height=\"294\" fill=\"#0f1b2d\"/><line x1=\"115.6\" y1=\"48\" x2=\"115.6\" y2=\"342\" stroke=\"#2b3c55\" stroke-width=\"1\"/><line x1=\"168.5\" y1=\"48\" x2=\"168.5\" y2=\"342\" stroke=\"#2b3c55\" stroke-width=\"1\"/><line x1=\"206.1\" y1=\"48\" x2=\"206.1\" y2=\"342\" stroke=\"#2b3c55\" stroke-width=\"1\"/><line x1=\"259.0\" y1=\"48\" x2=\"259.0\" y2=\"342\" stroke=\"#2b3c55\" stroke-width=\"1\"/><line x1=\"288.1\" y1=\"48\" x2=\"288.1\" y2=\"342\" stroke=\"#2b3c55\" stroke-width=\"1\"/><line x1=\"325.7\" y1=\"48\" x2=\"325.7\" y2=\"342\" stroke=\"#2b3c55\" stroke-width=\"1\"/><line x1=\"349.5\" y1=\"48\" x2=\"349.5\" y2=\"342\" stroke=\"#2b3c55\" stroke-width=\"1\"/><line x1=\"378.6\" y1=\"48\" x2=\"378.6\" y2=\"342\" stroke=\"#2b3c55\" stroke-width=\"1\"/><line x1=\"416.2\" y1=\"48\" x2=\"416.2\" y2=\"342\" stroke=\"#2b3c55\" stroke-width=\"1\"/><line x1=\"78\" y1=\"342.0\" x2=\"440\" y2=\"342.0\" stroke=\"#3a4e6b\" stroke-width=\"1\"/><line x1=\"78\" y1=\"312.6\" x2=\"440\" y2=\"312.6\" stroke=\"#3a4e6b\" stroke-width=\"1\"/><line x1=\"78\" y1=\"283.2\" x2=\"440\" y2=\"283.2\" stroke=\"#3a4e6b\" stroke-width=\"1\"/><line x1=\"78\" y1=\"253.8\" x2=\"440\" y2=\"253.8\" stroke=\"#3a4e6b\" stroke-width=\"1\"/><line x1=\"78\" y1=\"224.4\" x2=\"440\" y2=\"224.4\" stroke=\"#3a4e6b\" stroke-width=\"1\"/><line x1=\"78\" y1=\"195.0\" x2=\"440\" y2=\"195.0\" stroke=\"#3a4e6b\" stroke-width=\"1\"/><line x1=\"78\" y1=\"165.6\" x2=\"440\" y2=\"165.6\" stroke=\"#3a4e6b\" stroke-width=\"1\"/><line x1=\"78\" y1=\"136.2\" x2=\"440\" y2=\"136.2\" stroke=\"#3a4e6b\" stroke-width=\"1\"/><line x1=\"78\" y1=\"106.8\" x2=\"440\" y2=\"106.8\" stroke=\"#3a4e6b\" stroke-width=\"1\"/><line x1=\"78\" y1=\"77.4\" x2=\"440\" y2=\"77.4\" stroke=\"#3a4e6b\" stroke-width=\"1\"/><line x1=\"78\" y1=\"48.0\" x2=\"440\" y2=\"48.0\" stroke=\"#3a4e6b\" stroke-width=\"1\"/><ellipse cx=\"337.1\" cy=\"80.3\" rx=\"75\" ry=\"16\" fill=\"#e9765a\" opacity=\".22\"/><ellipse cx=\"369.2\" cy=\"174.4\" rx=\"50\" ry=\"26\" fill=\"#f4b26b\" opacity=\".25\"/><ellipse cx=\"235.2\" cy=\"315.5\" rx=\"60\" ry=\"18\" fill=\"#c9d9f7\" opacity=\".22\"/><rect x=\"311.2\" y=\"52.8\" width=\"87.2\" height=\"16\" rx=\"3\" fill=\"#fff\"/><text x=\"354.8\" y=\"63.8\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#7a3a22\">superjättar</text><rect x=\"373.6\" y=\"193.4\" width=\"51.2\" height=\"16\" rx=\"3\" fill=\"#fff\"/><text x=\"399.2\" y=\"204.4\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#7a4a12\">jättar</text><rect x=\"188.0\" y=\"308.5\" width=\"94.4\" height=\"16\" rx=\"3\" fill=\"#fff\"/><text x=\"235.2\" y=\"319.5\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#2c3e66\">vita dvärgar</text><polyline points=\"78.0,101.6 115.6,121.6 168.5,140.4 206.1,154.5 259.0,175.7 284.9,191.0 301.9,200.4 313.3,209.8 325.7,220.4 330.1,223.9 344.4,238.0 366.2,255.7 385.3,273.3 407.8,313.3\" fill=\"none\" stroke=\"#9fc4ff\" stroke-width=\"16\" stroke-linecap=\"round\" stroke-linejoin=\"round\" opacity=\".13\"/><rect x=\"222.4\" y=\"238.0\" width=\"87.2\" height=\"16\" rx=\"3\" fill=\"#fff\"/><text x=\"305.6\" y=\"249.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"end\" fill=\"#1f4f8f\">huvudserien</text><circle cx=\"330.8\" cy=\"225.1\" r=\"1.8\" fill=\"#ffefca\" opacity=\".85\"/><circle cx=\"330.3\" cy=\"220.4\" r=\"1.9\" fill=\"#ffefcb\" opacity=\".85\"/><circle cx=\"342.9\" cy=\"235.7\" r=\"1.7\" fill=\"#ffe4ae\" opacity=\".85\"/><circle cx=\"340.9\" cy=\"235.7\" r=\"1.7\" fill=\"#ffe5b2\" opacity=\".85\"/><circle cx=\"347.4\" cy=\"241.6\" r=\"1.6\" fill=\"#ffe0a4\" opacity=\".85\"/><circle cx=\"366.2\" cy=\"256.9\" r=\"1.6\" fill=\"#ffc888\" opacity=\".85\"/><circle cx=\"377.3\" cy=\"266.3\" r=\"1.6\" fill=\"#ffba7a\" opacity=\".85\"/><circle cx=\"359.5\" cy=\"251.0\" r=\"1.6\" fill=\"#ffd091\" opacity=\".85\"/><circle cx=\"341.9\" cy=\"233.3\" r=\"1.7\" fill=\"#ffe5b0\" opacity=\".85\"/><circle cx=\"326.3\" cy=\"222.8\" r=\"1.8\" fill=\"#fff3d4\" opacity=\".85\"/><circle cx=\"341.9\" cy=\"238.0\" r=\"1.6\" fill=\"#ffe5b0\" opacity=\".85\"/><circle cx=\"339.5\" cy=\"231.0\" r=\"1.7\" fill=\"#ffe7b6\" opacity=\".85\"/><circle cx=\"334.7\" cy=\"222.8\" r=\"1.8\" fill=\"#ffebc0\" opacity=\".85\"/><circle cx=\"328.6\" cy=\"208.6\" r=\"2.0\" fill=\"#fff1cf\" opacity=\".85\"/><circle cx=\"330.1\" cy=\"218.0\" r=\"1.9\" fill=\"#fff0cb\" opacity=\".85\"/><circle cx=\"314.6\" cy=\"200.4\" r=\"2.1\" fill=\"#faf4e4\" opacity=\".85\"/><circle cx=\"293.1\" cy=\"194.5\" r=\"2.2\" fill=\"#edf2ff\" opacity=\".85\"/><circle cx=\"278.8\" cy=\"188.6\" r=\"2.3\" fill=\"#e1eaff\" opacity=\".85\"/><circle cx=\"259.8\" cy=\"185.1\" r=\"2.4\" fill=\"#cedfff\" opacity=\".85\"/><circle cx=\"264.3\" cy=\"175.7\" r=\"2.5\" fill=\"#d3e2ff\" opacity=\".85\"/><circle cx=\"255.1\" cy=\"175.7\" r=\"2.5\" fill=\"#ccdeff\" opacity=\".85\"/><circle cx=\"293.1\" cy=\"187.5\" r=\"2.3\" fill=\"#edf2ff\" opacity=\".85\"/><circle cx=\"280.2\" cy=\"191.0\" r=\"2.3\" fill=\"#e2ebff\" opacity=\".85\"/><circle cx=\"269.9\" cy=\"175.7\" r=\"2.5\" fill=\"#d8e5ff\" opacity=\".85\"/><circle cx=\"305.6\" cy=\"182.8\" r=\"2.4\" fill=\"#f5f4f1\" opacity=\".85\"/><circle cx=\"230.3\" cy=\"161.6\" r=\"2.7\" fill=\"#c7daff\" opacity=\".85\"/><circle cx=\"224.7\" cy=\"167.5\" r=\"2.6\" fill=\"#c6d9ff\" opacity=\".85\"/><circle cx=\"206.1\" cy=\"135.7\" r=\"3.1\" fill=\"#c2d6ff\" opacity=\".85\"/><circle cx=\"156.1\" cy=\"135.7\" r=\"3.1\" fill=\"#b2cbff\" opacity=\".85\"/><circle cx=\"137.8\" cy=\"127.5\" r=\"3.2\" fill=\"#abc6ff\" opacity=\".85\"/><circle cx=\"124.6\" cy=\"119.3\" r=\"3.3\" fill=\"#a4c1ff\" opacity=\".85\"/><circle cx=\"129.3\" cy=\"122.8\" r=\"3.2\" fill=\"#a7c3ff\" opacity=\".85\"/><circle cx=\"156.1\" cy=\"120.4\" r=\"3.3\" fill=\"#b2cbff\" opacity=\".85\"/><circle cx=\"139.4\" cy=\"108.7\" r=\"3.5\" fill=\"#abc6ff\" opacity=\".85\"/><circle cx=\"139.4\" cy=\"105.2\" r=\"3.5\" fill=\"#abc6ff\" opacity=\".85\"/><circle cx=\"120.0\" cy=\"106.3\" r=\"3.5\" fill=\"#a2c0ff\" opacity=\".85\"/><circle cx=\"410.7\" cy=\"323.9\" r=\"1.6\" fill=\"#ff925e\" opacity=\".85\"/><circle cx=\"408.2\" cy=\"327.4\" r=\"1.6\" fill=\"#ff9560\" opacity=\".85\"/><circle cx=\"405.7\" cy=\"322.7\" r=\"1.6\" fill=\"#ff9762\" opacity=\".85\"/><circle cx=\"409.8\" cy=\"308.6\" r=\"1.6\" fill=\"#ff935e\" opacity=\".85\"/><circle cx=\"394.2\" cy=\"292.1\" r=\"1.6\" fill=\"#ffa56a\" opacity=\".85\"/><circle cx=\"393.5\" cy=\"296.8\" r=\"1.6\" fill=\"#ffa66b\" opacity=\".85\"/><circle cx=\"388.8\" cy=\"289.8\" r=\"1.6\" fill=\"#ffac6f\" opacity=\".85\"/><circle cx=\"389.2\" cy=\"281.6\" r=\"1.6\" fill=\"#ffab6f\" opacity=\".85\"/><circle cx=\"404.9\" cy=\"306.2\" r=\"1.6\" fill=\"#ff9862\" opacity=\".85\"/><circle cx=\"392.4\" cy=\"291.0\" r=\"1.6\" fill=\"#ffa76c\" opacity=\".85\"/><circle cx=\"381.9\" cy=\"271.0\" r=\"1.6\" fill=\"#ffb475\" opacity=\".85\"/><circle cx=\"399.9\" cy=\"300.4\" r=\"1.6\" fill=\"#ff9e66\" opacity=\".85\"/><circle cx=\"399.9\" cy=\"296.8\" r=\"1.6\" fill=\"#ff9e66\" opacity=\".85\"/><circle cx=\"369.5\" cy=\"165.1\" r=\"2.7\" fill=\"#ffc484\" opacity=\".85\"/><circle cx=\"381.6\" cy=\"161.6\" r=\"2.7\" fill=\"#ffb575\" opacity=\".85\"/><circle cx=\"350.3\" cy=\"162.8\" r=\"2.7\" fill=\"#ffdd9f\" opacity=\".85\"/><circle cx=\"360.7\" cy=\"181.6\" r=\"2.4\" fill=\"#ffcf90\" opacity=\".85\"/><circle cx=\"392.4\" cy=\"162.8\" r=\"2.7\" fill=\"#ffa76c\" opacity=\".85\"/><circle cx=\"385.3\" cy=\"147.5\" r=\"2.9\" fill=\"#ffb072\" opacity=\".85\"/><circle cx=\"358.7\" cy=\"155.7\" r=\"2.8\" fill=\"#ffd192\" opacity=\".85\"/><circle cx=\"377.7\" cy=\"158.1\" r=\"2.8\" fill=\"#ffba79\" opacity=\".85\"/><circle cx=\"363.8\" cy=\"174.5\" r=\"2.5\" fill=\"#ffcb8b\" opacity=\".85\"/><circle cx=\"385.3\" cy=\"149.8\" r=\"2.9\" fill=\"#ffb072\" opacity=\".85\"/><circle cx=\"374.8\" cy=\"148.7\" r=\"2.9\" fill=\"#ffbd7d\" opacity=\".85\"/><circle cx=\"396.1\" cy=\"99.3\" r=\"3.6\" fill=\"#ffa269\" opacity=\".85\"/><circle cx=\"393.5\" cy=\"106.3\" r=\"3.5\" fill=\"#ffa66b\" opacity=\".85\"/><circle cx=\"394.2\" cy=\"79.3\" r=\"3.9\" fill=\"#ffa56a\" opacity=\".85\"/><circle cx=\"234.1\" cy=\"76.9\" r=\"3.9\" fill=\"#c8dbff\" opacity=\".85\"/><circle cx=\"280.2\" cy=\"69.9\" r=\"4.0\" fill=\"#e2ebff\" opacity=\".85\"/><circle cx=\"325.7\" cy=\"126.3\" r=\"3.2\" fill=\"#fff4d6\" opacity=\".85\"/><circle cx=\"298.3\" cy=\"102.8\" r=\"3.5\" fill=\"#f1f4fc\" opacity=\".85\"/><circle cx=\"318.3\" cy=\"115.7\" r=\"3.4\" fill=\"#fcf4e0\" opacity=\".85\"/><circle cx=\"323.5\" cy=\"87.5\" r=\"3.8\" fill=\"#fef4d9\" opacity=\".85\"/><circle cx=\"366.2\" cy=\"119.3\" r=\"3.3\" fill=\"#ffc888\" opacity=\".85\"/><circle cx=\"129.3\" cy=\"93.4\" r=\"3.7\" fill=\"#a7c3ff\" opacity=\".85\"/><circle cx=\"134.2\" cy=\"96.9\" r=\"3.6\" fill=\"#a9c4ff\" opacity=\".85\"/><circle cx=\"139.4\" cy=\"300.4\" r=\"1.6\" fill=\"#abc6ff\" opacity=\".85\"/><circle cx=\"292.4\" cy=\"321.5\" r=\"1.6\" fill=\"#edf2ff\" opacity=\".85\"/><circle cx=\"193.6\" cy=\"298.0\" r=\"1.6\" fill=\"#bed4ff\" opacity=\".85\"/><circle cx=\"321.4\" cy=\"335.6\" r=\"1.6\" fill=\"#fdf4db\" opacity=\".85\"/><circle cx=\"303.7\" cy=\"326.2\" r=\"1.6\" fill=\"#f4f4f4\" opacity=\".85\"/><circle cx=\"280.2\" cy=\"309.8\" r=\"1.6\" fill=\"#e2ebff\" opacity=\".85\"/><rect x=\"78\" y=\"48\" width=\"362\" height=\"294\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><line x1=\"115.6\" y1=\"342\" x2=\"115.6\" y2=\"347\" stroke=\"#172b3a\"/><text font-size=\"13.21\" x=\"115.6\" y=\"361.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">30 000</text><line x1=\"168.5\" y1=\"342\" x2=\"168.5\" y2=\"347\" stroke=\"#172b3a\"/><text font-size=\"13.21\" x=\"168.5\" y=\"361.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">20 000</text><line x1=\"259.0\" y1=\"342\" x2=\"259.0\" y2=\"347\" stroke=\"#172b3a\"/><text font-size=\"13.21\" x=\"259.0\" y=\"361.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">10 000</text><line x1=\"325.7\" y1=\"342\" x2=\"325.7\" y2=\"347\" stroke=\"#172b3a\"/><text font-size=\"13.21\" x=\"325.7\" y=\"361.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">6 000</text><line x1=\"378.6\" y1=\"342\" x2=\"378.6\" y2=\"347\" stroke=\"#172b3a\"/><text font-size=\"13.21\" x=\"378.6\" y=\"361.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">4 000</text><line x1=\"416.2\" y1=\"342\" x2=\"416.2\" y2=\"347\" stroke=\"#172b3a\"/><text font-size=\"13.21\" x=\"416.2\" y=\"361.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">3 000</text><text font-size=\"18.23\" x=\"259.0\" y=\"382.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">yttemperatur (K)</text><text font-size=\"13.21\" x=\"71.0\" y=\"346.0\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">0,0001</text><text font-size=\"13.21\" x=\"71.0\" y=\"287.2\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">0,01</text><text font-size=\"13.21\" x=\"71.0\" y=\"228.4\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">1</text><text font-size=\"13.21\" x=\"71.0\" y=\"169.6\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">100</text><text font-size=\"13.21\" x=\"71.0\" y=\"110.8\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">10 000</text><text font-size=\"13.21\" x=\"71.0\" y=\"52.0\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">1 000 000</text><text font-size=\"18.23\" x=\"18\" y=\"195.0\" font-family=\"Arial,sans-serif\" font-weight=\"bold\" fill=\"#172b3a\" text-anchor=\"middle\" transform=\"rotate(-90 18 195.0)\">luminositet (L☉)</text><rect x=\"78.0\" y=\"28\" width=\"37.6\" height=\"16\" fill=\"#6d8fd6\" stroke=\"#fff\"/><text font-size=\"13.21\" x=\"96.8\" y=\"40.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">O</text><rect x=\"115.6\" y=\"28\" width=\"143.4\" height=\"16\" fill=\"#8fb3ef\" stroke=\"#fff\"/><text font-size=\"13.21\" x=\"187.3\" y=\"40.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">B</text><rect x=\"259.0\" y=\"28\" width=\"37.6\" height=\"16\" fill=\"#c9d9f7\" stroke=\"#fff\"/><text font-size=\"13.21\" x=\"277.8\" y=\"40.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">A</text><rect x=\"296.6\" y=\"28\" width=\"29.1\" height=\"16\" fill=\"#f5f0d9\" stroke=\"#fff\"/><text font-size=\"13.21\" x=\"311.1\" y=\"40.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">F</text><rect x=\"325.7\" y=\"28\" width=\"18.7\" height=\"16\" fill=\"#f7e08a\" stroke=\"#fff\"/><text font-size=\"13.21\" x=\"335.0\" y=\"40.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">G</text><rect x=\"344.4\" y=\"28\" width=\"44.4\" height=\"16\" fill=\"#f4b26b\" stroke=\"#fff\"/><text font-size=\"13.21\" x=\"366.6\" y=\"40.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">K</text><rect x=\"388.8\" y=\"28\" width=\"51.2\" height=\"16\" fill=\"#e9765a\" stroke=\"#fff\"/><text font-size=\"13.21\" x=\"414.4\" y=\"40.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">M</text></svg></span><p class=\"fig-text\"><small>De små prickarna i diagrammet är verkliga stjärnor.</small></p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stjärnor som fusionerar väte i kärnan ligger på huvudserien</p><p>Solen omvandlar fortfarande väte till helium i kärnan.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Solen ligger på huvudserien.</p></div>",
+    "familj": "Läsa HR-diagrammet",
+    "formaga": [
+      "begrepp"
+    ],
+    "familjNyckel": "stjarnornas_utveckling__stjarnors_utveckling_och_hr_diagram",
+    "svarstyp": "alternativ",
+    "rättSvar": null,
+    "tolerans": null,
+    "självrättning": true,
+    "ledtrad": "<p>Vad händer i solens kärna just nu? Var i diagrammet finns sådana stjärnor?</p>",
+    "omrTidigare": [
+      "stjarnornas_utveckling"
+    ],
+    "familjTidigare": [
+      "Stjärnors utveckling och HR-diagram"
+    ],
+    "traningsniva": 1,
+    "miniräknare": true,
+    "geogebra": false,
+    "alternativ": [
+      {
+        "txt": "På huvudserien",
+        "ratt": true,
+        "kommentar": "Solen fusionerar väte till helium, och det gör alla stjärnor på huvudserien."
+      },
+      {
+        "txt": "Bland de kallaste superjättarna",
+        "ratt": false,
+        "kommentar": "Solen är ingen superjätte."
+      },
+      {
+        "txt": "Bland vita dvärgar",
+        "ratt": false,
+        "kommentar": "Solen är inte en vit dvärg ännu."
+      },
+      {
+        "txt": "Utanför diagrammet",
+        "ratt": false,
+        "kommentar": "Solen ligger mitt på huvudserien."
+      }
+    ]
+  },
   {
     "miniräknare": true,
     "geogebra": false,
@@ -47484,7 +49085,7 @@ window.BANK2 = [
     "niva": "E",
     "typ": "spole runt ekvatorn",
     "poang": "(1/0/0)",
-    "t": "<p>I mitten av en platt spole är \\(B=\\dfrac{\\mu_0NI}{2r}\\).</p><p>Antag att man lindar en platt spole med 10 varv runt jordens ekvator (jordradien \\(6{,}37\\cdot10^6\\) m). Hur stor ström krävs för att flödestätheten i jordens mitt ska bli 50 µT?</p>",
+    "t": "<p>I mitten av en platt spole är \\(B=\\dfrac{\\mu_0NI}{2r}\\).</p><p>Anta att man lindar en platt spole med 10 varv runt jordens ekvator (jordradien \\(6{,}37\\cdot10^6\\) m). Hur stor ström krävs för att flödestätheten i jordens mitt ska bli 50 µT?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fältet i mitten av en platt spole: \\(B=\\dfrac{\\mu_0NI}{2r}\\), lös ut \\(I\\)</p><p>Spolens radie är jordradien.</p><div class=\"facit-matte\">\\[I=\\frac{2\\cdot6{,}37\\cdot10^6\\cdot50\\cdot10^{-6}}{4\\pi\\cdot10^{-7}\\cdot10}\\approx5{,}1\\cdot10^7\\ \\mathrm{A}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det krävs strömmen 5,1·10⁷ A.</p></div>",
     "id": "3.386",
     "miniräknare": true,
@@ -48164,7 +49765,28 @@ window.BANK2 = [
       "Stjärnors utveckling och HR-diagram"
     ],
     "traningsniva": 1,
-    "alternativ": [{"txt": "Kall och ljussvag", "ratt": false, "kommentar": "Längst upp betyder ljusstark och till vänster betyder varm."}, {"txt": "Varm och ljussvag", "ratt": false, "kommentar": "Längst upp betyder ljusstark, inte ljussvag."}, {"txt": "Kall och ljusstark", "ratt": false, "kommentar": "Till vänster betyder varm, inte kall."}, {"txt": "Varm och ljusstark", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Kall och ljussvag",
+        "ratt": false,
+        "kommentar": "Längst upp betyder ljusstark och till vänster betyder varm."
+      },
+      {
+        "txt": "Varm och ljussvag",
+        "ratt": false,
+        "kommentar": "Längst upp betyder ljusstark, inte ljussvag."
+      },
+      {
+        "txt": "Kall och ljusstark",
+        "ratt": false,
+        "kommentar": "Till vänster betyder varm, inte kall."
+      },
+      {
+        "txt": "Varm och ljusstark",
+        "ratt": true,
+        "kommentar": "Uppåt ökar luminositeten och åt vänster ökar temperaturen."
+      }
+    ]
   },
   {
     "kap": 5,
@@ -48867,7 +50489,8 @@ window.BANK2 = [
       },
       {
         "txt": "Avlägsna galaxer blir allt mer separerade.",
-        "ratt": true
+        "ratt": true,
+        "kommentar": "När expansionen går allt snabbare växer avstånden mellan galaxer som inte är bundna till varandra."
       },
       {
         "txt": "Universums skala börjar oscillera regelbundet.",
@@ -52942,7 +54565,7 @@ window.BANK2 = [
     "omr": "temperaturstralning",
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>En planets absorberade strålning ökar med 4 %. Antag att planeten strålar som en svart kropp och att dess nya jämviktstemperatur är \\(T_2\\). Bestäm kvoten \\(T_2/T_1\\).</p>",
+    "t": "<p>En planets absorberade strålning ökar med 4 %. Anta att planeten strålar som en svart kropp och att dess nya jämviktstemperatur är \\(T_2\\). Bestäm kvoten \\(T_2/T_1\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stefan–Boltzmanns lag: \\(M=\\sigma T^4\\)</p><p>Vid den nya jämvikten strålar planeten ut 4 % mer.</p><div class=\"facit-matte\">\\[\\left(\\frac{T_2}{T_1}\\right)^4=1{,}04\\]</div></li><li><p class=\"facit-rubrik\">Ta fjärde roten ur båda leden</p><div class=\"facit-matte\">\\[\\frac{T_2}{T_1}=1{,}04^{1/4}\\approx1{,}0099\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kvoten är 1,0099. Temperaturen ökar alltså med cirka 1 %.</p></div>",
     "familj": "Jordens strålningsbalans",
     "formaga": [
@@ -53146,7 +54769,7 @@ window.BANK2 = [
     "niva": "C",
     "typ": "glödtrådens temperatur",
     "poang": "(0/2/0)",
-    "t": "<p>En 60 W glödlampa har en glödtråd med längden 3,0 cm och diametern 0,20 mm. Tråden strålar 60 % av vad en svart kropp skulle göra.  Antag att hela lampans elektriska effekt blir värmestrålning från glödtrådens mantelyta. Bortse från inkommande strålning från omgivningen. Beräkna trådens temperatur.</p>",
+    "t": "<p>En 60 W glödlampa har en glödtråd med längden 3,0 cm och diametern 0,20 mm. Tråden strålar 60 % av vad en svart kropp skulle göra.  Anta att hela lampans elektriska effekt blir värmestrålning från glödtrådens mantelyta. Bortse från inkommande strålning från omgivningen. Beräkna trådens temperatur.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mantelarea: \\(A=\\pi dl\\)</p><p>Diametern är 0,00020 m och längden 0,030 m.</p><div class=\"facit-matte\">\\[A=\\pi\\cdot0{,}00020\\cdot0{,}030\\]</div></li><li><p class=\"facit-rubrik\">Strålningseffekt: \\(P=e\\sigma AT^4\\)</p><p>Enligt frågan är effekten 60 W och emissionstalet 0,60. Inkommande strålning försummas; därför används inte någon okänd omgivningstemperatur.</p><div class=\"facit-matte\">\\[\\begin{aligned}T^4&=\\frac{60}{0{,}60\\sigma A}\\\\T&\\approx3110\\ \\mathrm K\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kelvin till Celsius: \\(t=T-273{,}15\\)</p><div class=\"facit-matte\">\\[t\\approx3110-273{,}15\\approx2837\\ {}^\\circ\\mathrm C\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Glödtrådens temperatur är cirka 2800 °C (cirka 2837 °C före avrundning).</p></div>",
     "id": "4.454",
     "miniräknare": true,
@@ -53198,7 +54821,7 @@ window.BANK2 = [
     "niva": "C",
     "typ": "nickels smältpunkt",
     "poang": "(0/2/0)",
-    "t": "<p>En svärtad nickeltråd med längden 95,5 cm och diametern 0,445 mm värms elektriskt i vakuum. Den börjar smälta när spänningen är 56,5 V och strömmen 12,0 A. Omgivningen har temperaturen 20 °C. Antag att tråden är en svart kropp och att all tillförd elektrisk effekt avges som nettostrålning till omgivningen. Bortse från trådens ändytor. Beräkna smältpunkten i °C.</p>",
+    "t": "<p>En svärtad nickeltråd med längden 95,5 cm och diametern 0,445 mm värms elektriskt i vakuum. Den börjar smälta när spänningen är 56,5 V och strömmen 12,0 A. Omgivningen har temperaturen 20 °C. Anta att tråden är en svart kropp och att all tillförd elektrisk effekt avges som nettostrålning till omgivningen. Bortse från trådens ändytor. Beräkna smältpunkten i °C.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Elektrisk effekt: \\(P=UI\\)</p><div class=\"facit-matte\">\\[P=56{,}5\\cdot12{,}0=678\\ \\mathrm W\\]</div></li><li><p class=\"facit-rubrik\">Trådens mantelarea: \\(A=\\pi dl\\)</p><p>Trådens längd är 0,955 m och diametern 0,000445 m. Ändytorna försummas enligt frågan.</p><div class=\"facit-matte\">\\[\\begin{aligned}A&=\\pi\\cdot0{,}000445\\cdot0{,}955\\\\&\\approx1{,}335\\cdot10^{-3}\\ \\mathrm{m^2}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Nettostrålning: \\(P=\\sigma A(T^4-T_0^4)\\)</p><p>Tråden både strålar ut och tar emot energi. Omgivningens temperatur är given: \\(T_0=20+273{,}15=293{,}15\\) K. För den svarta kroppen är emissionstalet 1. Lös ut trådens temperatur i kelvin:</p><div class=\"facit-matte\">\\[T^4=\\frac{P}{\\sigma A}+T_0^4\\]</div><div class=\"facit-matte\">\\[\\begin{aligned}T^4&=\\frac{678}{5{,}67\\cdot10^{-8}A}\\\\&\\quad+293{,}15^4\\\\T&\\approx1730\\ \\mathrm K\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kelvin till Celsius: \\(t=T-273{,}15\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}t&\\approx1730-273\\\\&=1457\\ {}^\\circ\\mathrm C\\end{aligned}\\]</div><p>Omgivningens strålning höjer här svaret med mindre än en grad.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Smältpunkten blir cirka \\(1457\\ {}^\\circ\\mathrm C\\) enligt modellen.</p></div>",
     "id": "4.456",
     "miniräknare": true,
@@ -53327,7 +54950,7 @@ window.BANK2 = [
     "niva": "C",
     "typ": "glödlampa med lägre effekt",
     "poang": "(0/2/1)",
-    "t": "<p>Glödtråden i en 60,0 W glödlampa har temperaturen 2 700 K vid full effekt. Antag att all effekt strålas ut och att du kan bortse från omgivningens strålning.</p><ol type=\"a\"><li>Vilken temperatur har tråden om lampan bara får 40,0 W?</li><li>Vilken effekt avger lampan när strålningsmaximum ligger vid 2,0 µm?</li></ol>",
+    "t": "<p>Glödtråden i en 60,0 W glödlampa har temperaturen 2 700 K vid full effekt. Anta att all effekt strålas ut och att du kan bortse från omgivningens strålning.</p><ol type=\"a\"><li>Vilken temperatur har tråden om lampan bara får 40,0 W?</li><li>Vilken effekt avger lampan när strålningsmaximum ligger vid 2,0 µm?</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stefan–Boltzmanns lag: \\(P=\\sigma AT^4\\)</p><p>Tråden är densamma, så effekten är proportionell mot \\(T^4\\).</p><div class=\"facit-matte\">\\[\\left(\\frac{T}{2700}\\right)^4=\\frac{40{,}0}{60{,}0}\\]</div><div class=\"facit-matte\">\\[T=2700\\cdot\\left(\\frac{40{,}0}{60{,}0}\\right)^{1/4}\\approx2440\\ \\mathrm{K}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Trådens temperatur är 2 440 K.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Wiens förskjutningslag: \\(\\lambda_{\\text{max}}T=2{,}898\\cdot10^{-3}\\), lös ut \\(T\\)</p><div class=\"facit-matte\">\\[T=\\frac{2{,}898\\cdot10^{-3}}{2{,}0\\cdot10^{-6}}=1449\\ \\mathrm{K}\\]</div></li><li><p class=\"facit-rubrik\">Stefan–Boltzmanns lag: \\(P=\\sigma AT^4\\)</p><p>Tråden är densamma, så effekten är proportionell mot \\(T^4\\).</p><div class=\"facit-matte\">\\[P=60{,}0\\cdot\\left(\\frac{1449}{2700}\\right)^4\\approx5{,}0\\ \\mathrm{W}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lampan avger effekten 5,0 W.</p></div></div></div>",
     "id": "4.461",
     "miniräknare": true,
@@ -53361,12 +54984,12 @@ window.BANK2 = [
       "W"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Glödtråden i en 60,0 W glödlampa har temperaturen 2 700 K vid full effekt. Antag att all effekt strålas ut och att du kan bortse från omgivningens strålning.</p>",
+    "spelIntro": "<p>Glödtråden i en 60,0 W glödlampa har temperaturen 2 700 K vid full effekt. Anta att all effekt strålas ut och att du kan bortse från omgivningens strålning.</p>",
     "spelDelar": [
       {
         "etikett": "a",
         "fraga": "Vilken temperatur har tråden om lampan bara får 40,0 W?",
-        "t": "<p>Glödtråden i en 60,0 W glödlampa har temperaturen 2 700 K vid full effekt. Antag att all effekt strålas ut och att du kan bortse från omgivningens strålning.</p><p>Vilken temperatur har tråden om lampan bara får 40,0 W?</p>",
+        "t": "<p>Glödtråden i en 60,0 W glödlampa har temperaturen 2 700 K vid full effekt. Anta att all effekt strålas ut och att du kan bortse från omgivningens strålning.</p><p>Vilken temperatur har tråden om lampan bara får 40,0 W?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stefan–Boltzmanns lag: \\(P=\\sigma AT^4\\)</p><p>Tråden är densamma, så effekten är proportionell mot \\(T^4\\).</p><div class=\"facit-matte\">\\[\\left(\\frac{T}{2700}\\right)^4=\\frac{40{,}0}{60{,}0}\\]</div><div class=\"facit-matte\">\\[T=2700\\cdot\\left(\\frac{40{,}0}{60{,}0}\\right)^{1/4}\\approx2440\\ \\mathrm{K}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Trådens temperatur är 2 440 K.</p></div>",
         "ledtrad": "<p>Vad är oförändrat hos glödtråden? Hur beror effekten på temperaturen?</p>",
         "niva": "C",
@@ -53376,7 +54999,7 @@ window.BANK2 = [
       {
         "etikett": "b",
         "fraga": "Vilken effekt avger lampan när strålningsmaximum ligger vid 2,0 µm?",
-        "t": "<p>Glödtråden i en 60,0 W glödlampa har temperaturen 2 700 K vid full effekt. Antag att all effekt strålas ut och att du kan bortse från omgivningens strålning.</p><p>Vilken effekt avger lampan när strålningsmaximum ligger vid 2,0 µm?</p>",
+        "t": "<p>Glödtråden i en 60,0 W glödlampa har temperaturen 2 700 K vid full effekt. Anta att all effekt strålas ut och att du kan bortse från omgivningens strålning.</p><p>Vilken effekt avger lampan när strålningsmaximum ligger vid 2,0 µm?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Wiens förskjutningslag: \\(\\lambda_{\\text{max}}T=2{,}898\\cdot10^{-3}\\), lös ut \\(T\\)</p><div class=\"facit-matte\">\\[T=\\frac{2{,}898\\cdot10^{-3}}{2{,}0\\cdot10^{-6}}=1449\\ \\mathrm{K}\\]</div></li><li><p class=\"facit-rubrik\">Stefan–Boltzmanns lag: \\(P=\\sigma AT^4\\)</p><p>Tråden är densamma, så effekten är proportionell mot \\(T^4\\).</p><div class=\"facit-matte\">\\[P=60{,}0\\cdot\\left(\\frac{1449}{2700}\\right)^4\\approx5{,}0\\ \\mathrm{W}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lampan avger effekten 5,0 W.</p></div>",
         "ledtrad": "<p>Hur hög är temperaturen när strålningen är starkast vid 2,0 µm? Hur beror effekten på temperaturen?</p>",
         "niva": "C",
@@ -54586,7 +56209,7 @@ window.BANK2 = [
     "poang": "(3/0/0)",
     "t": "<p>Vakuum har brytningsindex exakt 1.</p><ol type=\"a\"><li>Hur lång tid tar det för ljuset att gå 1,00 m i vakuum?</li><li>Hur lång sträcka hinner ljuset i vatten på samma tid?</li><li>Hur lång sträcka hinner ljuset i diamant (brytningsindex 2,42) på samma tid?</li></ol>",
     "kgInstruktion": "Vattnets brytningsindex är 1,33.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tiden: \\(s=ct\\), lös ut \\(t\\)</p><div class=\"facit-matte\">\\[t=\\frac{1{,}00}{3{,}00\\cdot10^8}\\approx3{,}33\\cdot10^{-9}\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tiden är 3,33 ns.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ljusets fart i vatten: \\(n=\\dfrac{c}{v}\\)</p><p>Farten är 1,33 gånger mindre än i vakuum. Då blir även sträckan 1,33 gånger kortare.</p><div class=\"facit-matte\">\\[s=\\frac{1{,}00}{1{,}33}\\approx0{,}752\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ljuset hinner 0,752 m i vatten.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ljusets fart i diamant: \\(n=\\dfrac{c}{v}\\)</p><p>Farten är 2,42 gånger mindre än i vakuum. Då blir även sträckan 2,42 gånger kortare.</p><div class=\"facit-matte\">\\[s=\\frac{1{,}00}{2{,}42}\\approx0{,}413\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ljuset hinner 0,413 m i diamant.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tiden: \\(s=ct\\), lös ut \\(t\\)</p><div class=\"facit-matte\">\\[t=\\frac{1{,}00}{3{,}00\\cdot10^8}\\approx3{,}33\\cdot10^{-9}\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tiden är 3,33 ns.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ljusets fart i vatten: \\(n=\\dfrac{c}{v}\\)</p><p>Farten är farten i vakuum delad med 1,33. Sträckan ska alltså också delas med 1,33.</p><div class=\"facit-matte\">\\[s=\\frac{1{,}00}{1{,}33}\\approx0{,}752\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ljuset hinner 0,752 m i vatten.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ljusets fart i diamant: \\(n=\\dfrac{c}{v}\\)</p><p>Farten är farten i vakuum delad med 2,42. Sträckan ska alltså också delas med 2,42.</p><div class=\"facit-matte\">\\[s=\\frac{1{,}00}{2{,}42}\\approx0{,}413\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ljuset hinner 0,413 m i diamant.</p></div></div></div>",
     "id": "4.369",
     "miniräknare": true,
     "geogebra": false,
@@ -54625,7 +56248,8 @@ window.BANK2 = [
     ],
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Vakuum har brytningsindex exakt 1.</p>",
-    "spelDelar": [{
+    "spelDelar": [
+      {
         "etikett": "a",
         "fraga": "Hur lång tid tar det för ljuset att gå 1,00 m i vakuum?",
         "t": "<p>Vakuum har brytningsindex exakt 1.</p><p>Hur lång tid tar det för ljuset att gå 1,00 m i vakuum?</p>",
@@ -54640,7 +56264,7 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "Hur lång sträcka hinner ljuset i vatten på samma tid?",
         "t": "<p>Vakuum har brytningsindex exakt 1.</p><p>Ljuset går 1,00 m i vakuum på 3,33 ns.</p><p>Hur lång sträcka hinner ljuset i vatten på samma tid?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ljusets fart i vatten: \\(n=\\dfrac{c}{v}\\)</p><p>Farten är 1,33 gånger mindre än i vakuum. Då blir även sträckan 1,33 gånger kortare.</p><div class=\"facit-matte\">\\[s=\\frac{1{,}00}{1{,}33}\\approx0{,}752\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ljuset hinner 0,752 m i vatten.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ljusets fart i vatten: \\(n=\\dfrac{c}{v}\\)</p><p>Farten är farten i vakuum delad med 1,33. Sträckan ska alltså också delas med 1,33.</p><div class=\"facit-matte\">\\[s=\\frac{1{,}00}{1{,}33}\\approx0{,}752\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ljuset hinner 0,752 m i vatten.</p></div>",
         "ledtrad": "<p>Hur många gånger långsammare går ljuset i vatten än i vakuum?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
@@ -54650,12 +56274,13 @@ window.BANK2 = [
         "etikett": "c",
         "fraga": "Hur lång sträcka hinner ljuset i diamant (brytningsindex 2,42) på samma tid?",
         "t": "<p>Vakuum har brytningsindex exakt 1.</p><p>Ljuset går 1,00 m i vakuum på 3,33 ns.</p><p>Hur lång sträcka hinner ljuset i diamant (brytningsindex 2,42) på samma tid?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ljusets fart i diamant: \\(n=\\dfrac{c}{v}\\)</p><p>Farten är 2,42 gånger mindre än i vakuum. Då blir även sträckan 2,42 gånger kortare.</p><div class=\"facit-matte\">\\[s=\\frac{1{,}00}{2{,}42}\\approx0{,}413\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ljuset hinner 0,413 m i diamant.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ljusets fart i diamant: \\(n=\\dfrac{c}{v}\\)</p><p>Farten är farten i vakuum delad med 2,42. Sträckan ska alltså också delas med 2,42.</p><div class=\"facit-matte\">\\[s=\\frac{1{,}00}{2{,}42}\\approx0{,}413\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ljuset hinner 0,413 m i diamant.</p></div>",
         "ledtrad": "<p>Hur många gånger långsammare går ljuset i diamant än i vakuum?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
-      }],
+      }
+    ],
     "ledtrad": "<p>Vad säger brytningsindexet om hur långt ljuset hinner på en viss tid?</p>",
     "traningsniva": 1,
     "familjNyckel": "straloptik__snells_brytningslag"
@@ -56909,7 +58534,7 @@ window.BANK2 = [
     "typ": "period vid ekvator och pol",
     "poang": "(0/1/0)",
     "t": "<p>Tyngdaccelerationen är 9,78 m/s² vid ekvatorn och 9,83 m/s² vid polerna. Hur mycket längre är perioden för en 2,00 m lång pendel vid ekvatorn?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pendelns period vid ekvatorn: \\(T=2\\pi\\sqrt{\\dfrac{l}{g}}\\)</p><div class=\"facit-matte\">\\[T=2\\pi\\sqrt{\\frac{2{,}00}{9{,}78}}\\approx2{,}841355\\ \\mathrm{s}\\]</div></li><li><p class=\"facit-rubrik\">Pendelns period vid polerna</p><div class=\"facit-matte\">\\[T=2\\pi\\sqrt{\\frac{2{,}00}{9{,}83}}\\approx2{,}834119\\ \\mathrm{s}\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden</p><div class=\"facit-matte\">\\[2{,}841355-2{,}834119=0{,}007236\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perioden är 7,2 ms längre vid ekvatorn.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pendelns period vid ekvatorn: \\(T=2\\pi\\sqrt{\\dfrac{l}{g}}\\)</p><div class=\"facit-matte\">\\[T=2\\pi\\sqrt{\\frac{2{,}00}{9{,}78}}\\approx2{,}841355\\ \\mathrm{s}\\]</div></li><li><p class=\"facit-rubrik\">Pendelns period vid polerna</p><div class=\"facit-matte\">\\[T=2\\pi\\sqrt{\\frac{2{,}00}{9{,}83}}\\approx2{,}834119\\ \\mathrm{s}\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden i period</p><div class=\"facit-matte\">\\[2{,}841355-2{,}834119=0{,}007236\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perioden är 7,2 ms längre vid ekvatorn.</p></div>",
     "id": "2.491",
     "miniräknare": true,
     "geogebra": false,
@@ -57108,7 +58733,7 @@ window.BANK2 = [
     "typ": "sekundpendel i Tokyo och Cambridge",
     "poang": "(0/1/0)",
     "t": "<p>En sekundpendel har perioden 2,00 s. Den är 0,9927 m lång i Tokyo och 0,9942 m lång i Cambridge. Bestäm kvoten \\(\\dfrac{g_{\\text{Tokyo}}}{g_{\\text{Cambridge}}}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Svängningstid för pendel: \\(T=2\\pi\\sqrt{\\frac lg}\\)</p><p>Med samma period ger \\(g=\\frac{4\\pi^2l}{T^2}\\) att \\(g\\) är proportionell mot \\(l\\).</p></li><li><p class=\"facit-rubrik\">Kvoten</p><div class=\"facit-matte\">\\[\\frac{g_{\\text{Tokyo}}}{g_{\\text{Cambridge}}}=\\frac{0{,}9927}{0{,}9942}\\approx0{,}9985\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,9985</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Svängningstid för pendel: \\(T=2\\pi\\sqrt{\\frac lg}\\)</p><p>Med samma period ger \\(g=\\frac{4\\pi^2l}{T^2}\\) att \\(g\\) är proportionell mot \\(l\\).</p></li><li><p class=\"facit-rubrik\">Kvoten mellan tyngdaccelerationerna</p><div class=\"facit-matte\">\\[\\frac{g_{\\text{Tokyo}}}{g_{\\text{Cambridge}}}=\\frac{0{,}9927}{0{,}9942}\\approx0{,}9985\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,9985</p></div>",
     "id": "2.495",
     "miniräknare": true,
     "geogebra": false,
@@ -59037,7 +60662,28 @@ window.BANK2 = [
     "svarstyp": "alternativ",
     "rättSvar": null,
     "tolerans": null,
-    "alternativ": [{"txt": "Uppåt i figuren", "ratt": true}, {"txt": "Nedåt i figuren", "ratt": false, "kommentar": "Strömmen går åt andra hållet. Kontrollera med högerhandsregeln för laddningarna i staven."}, {"txt": "Ingen ström går, eftersom farten är konstant", "ratt": false, "kommentar": "Kretsens area växer hela tiden, så flödet ändras och det induceras en ström."}, {"txt": "Strömmen byter riktning hela tiden", "ratt": false, "kommentar": "Staven rör sig hela tiden åt samma håll, så strömmen byter inte riktning."}]
+    "alternativ": [
+      {
+        "txt": "Uppåt i figuren",
+        "ratt": true,
+        "kommentar": "Flödet in i pappret ökar, så strömmen går moturs. I staven, till höger, är det uppåt."
+      },
+      {
+        "txt": "Nedåt i figuren",
+        "ratt": false,
+        "kommentar": "Strömmen går åt andra hållet. Kontrollera med högerhandsregeln för laddningarna i staven."
+      },
+      {
+        "txt": "Ingen ström går, eftersom farten är konstant",
+        "ratt": false,
+        "kommentar": "Kretsens area växer hela tiden, så flödet ändras och det induceras en ström."
+      },
+      {
+        "txt": "Strömmen byter riktning hela tiden",
+        "ratt": false,
+        "kommentar": "Staven rör sig hela tiden åt samma håll, så strömmen byter inte riktning."
+      }
+    ]
   },
   {
     "id": "3.420",
@@ -59141,7 +60787,28 @@ window.BANK2 = [
     "svarstyp": "alternativ",
     "rättSvar": null,
     "tolerans": null,
-    "alternativ": [{"txt": "Väte fusioneras till helium i stjärnans kärna.", "ratt": true}, {"txt": "Helium fusioneras till kol i stjärnans yttre lager.", "ratt": false, "kommentar": "Under huvudserien fusioneras väte, och det sker i kärnan."}, {"txt": "Stjärnan drar ihop sig och värms av gravitationen hela tiden.", "ratt": false, "kommentar": "Stjärnans tyngd balanseras av fusionen. Den drar inte ihop sig hela tiden."}, {"txt": "Järn fusioneras till tyngre grundämnen.", "ratt": false, "kommentar": "Järnfusion ger ingen energi. Den sker inte på huvudserien."}]
+    "alternativ": [
+      {
+        "txt": "Väte fusioneras till helium i stjärnans kärna.",
+        "ratt": true,
+        "kommentar": "Heliumkärnan har mindre massa än de fyra vätekärnorna, och skillnaden blir energi."
+      },
+      {
+        "txt": "Helium fusioneras till kol i stjärnans yttre lager.",
+        "ratt": false,
+        "kommentar": "Under huvudserien fusioneras väte, och det sker i kärnan."
+      },
+      {
+        "txt": "Stjärnan drar ihop sig och värms av gravitationen hela tiden.",
+        "ratt": false,
+        "kommentar": "Stjärnans tyngd balanseras av fusionen. Den drar inte ihop sig hela tiden."
+      },
+      {
+        "txt": "Järn fusioneras till tyngre grundämnen.",
+        "ratt": false,
+        "kommentar": "Järnfusion ger ingen energi. Den sker inte på huvudserien."
+      }
+    ]
   },
   {
     "id": "5.370",
@@ -59165,7 +60832,28 @@ window.BANK2 = [
     "svarstyp": "alternativ",
     "rättSvar": null,
     "tolerans": null,
-    "alternativ": [{"txt": "A", "ratt": false, "kommentar": "Vita dvärgar är heta men ljussvaga. De ligger nere till vänster i diagrammet."}, {"txt": "B", "ratt": false, "kommentar": "Vita dvärgar är heta men ljussvaga. De ligger nere till vänster i diagrammet."}, {"txt": "C", "ratt": false, "kommentar": "Vita dvärgar är heta men ljussvaga. De ligger nere till vänster i diagrammet."}, {"txt": "D", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "A",
+        "ratt": false,
+        "kommentar": "Vita dvärgar är heta men ljussvaga. De ligger nere till vänster i diagrammet."
+      },
+      {
+        "txt": "B",
+        "ratt": false,
+        "kommentar": "Vita dvärgar är heta men ljussvaga. De ligger nere till vänster i diagrammet."
+      },
+      {
+        "txt": "C",
+        "ratt": false,
+        "kommentar": "Vita dvärgar är heta men ljussvaga. De ligger nere till vänster i diagrammet."
+      },
+      {
+        "txt": "D",
+        "ratt": true,
+        "kommentar": "Vita dvärgar är heta men ljussvaga, så de ligger nere till vänster."
+      }
+    ]
   },
   {
     "id": "5.371",
@@ -59240,7 +60928,28 @@ window.BANK2 = [
     "svarstyp": "alternativ",
     "rättSvar": null,
     "tolerans": null,
-    "alternativ": [{"txt": "En vit dvärg", "ratt": false, "kommentar": "2,0 solmassor är mer än 1,4 solmassor, den största massan en vit dvärg kan ha."}, {"txt": "En neutronstjärna", "ratt": true}, {"txt": "Ett svart hål", "ratt": false, "kommentar": "2,0 solmassor är mindre än 3 solmassor, så det blir inget svart hål."}, {"txt": "En röd jätte", "ratt": false, "kommentar": "En röd jätte är en stjärna, inte en kollapsad kärna."}]
+    "alternativ": [
+      {
+        "txt": "En vit dvärg",
+        "ratt": false,
+        "kommentar": "2,0 solmassor är mer än 1,4 solmassor, den största massan en vit dvärg kan ha."
+      },
+      {
+        "txt": "En neutronstjärna",
+        "ratt": true,
+        "kommentar": "2,0 solmassor är mer än 1,4 men mindre än 3 solmassor."
+      },
+      {
+        "txt": "Ett svart hål",
+        "ratt": false,
+        "kommentar": "2,0 solmassor är mindre än 3 solmassor, så det blir inget svart hål."
+      },
+      {
+        "txt": "En röd jätte",
+        "ratt": false,
+        "kommentar": "En röd jätte är en stjärna, inte en kollapsad kärna."
+      }
+    ]
   },
   {
     "id": "5.374",
@@ -59569,12 +61278,12 @@ window.BANK2 = [
     {
       "txt": "B",
       "ratt": true,
-      "kommentar": "X_C minskar när frekvensen ökar."
+      "kommentar": "\\(X_C\\) minskar när frekvensen ökar."
     },
     {
       "txt": "A",
       "ratt": false,
-      "kommentar": "A är proportionell mot \\(f\\), som X_L för spolen."
+      "kommentar": "A är proportionell mot \\(f\\), som \\(X_L\\) för spolen."
     }
   ]
 },
@@ -59635,12 +61344,12 @@ window.BANK2 = [
     {
       "txt": "Strömmen fördubblas.",
       "ratt": true,
-      "kommentar": "X_C halveras, så \\(I=\\dfrac{U}{X_C}\\) fördubblas."
+      "kommentar": "\\(X_C\\) halveras, så \\(I=\\dfrac{U}{X_C}\\) fördubblas."
     },
     {
       "txt": "Strömmen halveras.",
       "ratt": false,
-      "kommentar": "Det gäller för en spole, där X_L fördubblas."
+      "kommentar": "Det gäller för en spole, där \\(X_L\\) fördubblas."
     },
     {
       "txt": "Strömmen ändras inte.",
@@ -59683,12 +61392,12 @@ window.BANK2 = [
     {
       "txt": "Höga toner (diskant)",
       "ratt": true,
-      "kommentar": "X_C är liten vid höga frekvenser."
+      "kommentar": "\\(X_C\\) är liten vid höga frekvenser."
     },
     {
       "txt": "Låga toner (bas)",
       "ratt": false,
-      "kommentar": "X_C är stor vid låga frekvenser och stoppar dem."
+      "kommentar": "\\(X_C\\) är stor vid låga frekvenser och stoppar dem."
     },
     {
       "txt": "Alla toner lika mycket",
@@ -61644,7 +63353,8 @@ window.BANK2 = [
   "alternativ": [
     {
       "txt": "Astronauten i rymdskeppet",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Lampan är i vila i skeppet, så båda blinkningarna sker på samma plats där."
     },
     {
       "txt": "Observatören på jorden",
@@ -61690,7 +63400,8 @@ window.BANK2 = [
   "alternativ": [
     {
       "txt": "Den växer utan gräns",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Nämnaren \\(\\sqrt{1-v^2/c^2}\\) går mot noll när \\(v\\) går mot \\(c\\)."
     },
     {
       "txt": "Den närmar sig 1",
@@ -61902,7 +63613,8 @@ window.BANK2 = [
   "alternativ": [
     {
       "txt": "Bara längden i rörelseriktningen",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Mått vinkelrätt mot rörelsen ändras inte."
     },
     {
       "txt": "Alla mått lika mycket",
@@ -61948,7 +63660,8 @@ window.BANK2 = [
   "alternativ": [
     {
       "txt": "Astronauten i skeppet",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Egenlängden mäts av den som är i vila i förhållande till skeppet."
     },
     {
       "txt": "Teknikern på stationen",
@@ -62295,7 +64008,8 @@ window.BANK2 = [
   "alternativ": [
     {
       "txt": "Den växer utan gräns, så c kan aldrig nås",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Gammafaktorn växer utan gräns, så det skulle krävas oändligt mycket energi."
     },
     {
       "txt": "Den blir mindre och mindre",
@@ -62367,7 +64081,8 @@ window.BANK2 = [
   "alternativ": [
     {
       "txt": "Massa och energi är ekvivalenta: massa motsvarar energin \\(mc^2\\)",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Energin finns även när föremålet ligger stilla och kallas viloenergi."
     },
     {
       "txt": "Energi kan bara finnas hos föremål som rör sig med farten c",
@@ -62818,7 +64533,8 @@ window.BANK2 = [
   "alternativ": [
     {
       "txt": "\\(B/2\\)",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Flödestätheten är omvänt proportionell mot avståndet."
     },
     {
       "txt": "\\(B/4\\)",
@@ -62864,7 +64580,8 @@ window.BANK2 = [
   "alternativ": [
     {
       "txt": "Moturs",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Tummen pekar mot dig, och då böjer sig fingrarna moturs."
     },
     {
       "txt": "Medurs",
@@ -62967,7 +64684,8 @@ window.BANK2 = [
   "alternativ": [
     {
       "txt": "Koncentriska cirklar runt ledaren",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Fältet är lika starkt på samma avstånd från ledaren och går runt den."
     },
     {
       "txt": "Raka linjer ut från ledaren",
@@ -63013,7 +64731,8 @@ window.BANK2 = [
   "alternativ": [
     {
       "txt": "Medurs",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Tummen pekar bort från dig, och då böjer sig fingrarna medurs."
     },
     {
       "txt": "Moturs",
@@ -63115,7 +64834,8 @@ window.BANK2 = [
   "alternativ": [
     {
       "txt": "Den fördubblas",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Flödestätheten är proportionell mot antalet varv när längd och ström är oförändrade."
     },
     {
       "txt": "Den halveras",
@@ -63161,7 +64881,8 @@ window.BANK2 = [
   "alternativ": [
     {
       "txt": "Fältet blir mycket starkare",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Järnet blir magnetiskt, och dess fält läggs till spolens."
     },
     {
       "txt": "Fältet försvinner",
@@ -63263,7 +64984,8 @@ window.BANK2 = [
   "alternativ": [
     {
       "txt": "Nästan homogent och parallellt med spolens axel",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Fältlinjerna är raka och ligger lika tätt överallt inne i spolen."
     },
     {
       "txt": "Cirklar runt spolens axel",
@@ -63309,7 +65031,8 @@ window.BANK2 = [
   "alternativ": [
     {
       "txt": "Nordpol",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Fältet pekar ut mot dig, och fältlinjerna går ut från en nordpol."
     },
     {
       "txt": "Sydpol",
@@ -63467,7 +65190,8 @@ window.BANK2 = [
   "alternativ": [
     {
       "txt": "Noll",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Vinkeln mellan hastighet och fält är 0°, och \\(\\sin0^\\circ=0\\)."
     },
     {
       "txt": "Största möjliga",
@@ -63513,7 +65237,8 @@ window.BANK2 = [
   "alternativ": [
     {
       "txt": "Farten ändras inte, bara riktningen",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Kraften är vinkelrät mot hastigheten och uträttar inget arbete."
     },
     {
       "txt": "Farten ökar hela tiden",
@@ -63597,7 +65322,8 @@ window.BANK2 = [
     },
     {
       "txt": "åt höger",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Tummen pekar uppåt och fingrarna mot dig, så handflatan vänds åt höger."
     },
     {
       "txt": "åt vänster",
@@ -63755,7 +65481,8 @@ window.BANK2 = [
   "alternativ": [
     {
       "txt": "Nordpol",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Spolen motverkar rörelsen genom att stöta bort magnetens nordpol."
     },
     {
       "txt": "Sydpol",
@@ -63801,7 +65528,8 @@ window.BANK2 = [
   "alternativ": [
     {
       "txt": "Nej, flödet genom spolen ändras inte",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Utan flödesändring induceras ingen spänning, och då går ingen ström."
     },
     {
       "txt": "Ja, eftersom magneten är stark",
@@ -63847,7 +65575,8 @@ window.BANK2 = [
   "alternativ": [
     {
       "txt": "Den blir ungefär dubbelt så stor",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Samma flödesändring sker på halva tiden."
     },
     {
       "txt": "Den blir lika stor",
@@ -64034,7 +65763,8 @@ window.BANK2 = [
   "alternativ": [
     {
       "txt": "Nej, staven skär inga fältlinjer",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Den magnetiska kraften på laddningarna är noll när rörelsen är parallell med fältet."
     },
     {
       "txt": "Ja, största möjliga spänning",
@@ -64133,7 +65863,8 @@ window.BANK2 = [
   "alternativ": [
     {
       "txt": "Elektromagnetisk induktion",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Magnetens rotation ändrar flödet genom spolen, och då induceras en spänning."
     },
     {
       "txt": "Friktion som laddar upp lampan",
@@ -64290,7 +66021,8 @@ window.BANK2 = [
   "alternativ": [
     {
       "txt": "En magnetisk sydpol",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Nålens nordände dras mot en sydpol, eftersom olika poler dras till varandra."
     },
     {
       "txt": "En magnetisk nordpol",
@@ -64336,7 +66068,8 @@ window.BANK2 = [
   "alternativ": [
     {
       "txt": "Nära 0°",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Där är fältet nästan parallellt med markytan."
     },
     {
       "txt": "Nära 90°",
@@ -64382,7 +66115,8 @@ window.BANK2 = [
   "alternativ": [
     {
       "txt": "Magnetfältet styr partiklarna mot polerna",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Partiklarna följer fältlinjerna, som går ned i atmosfären nära polerna."
     },
     {
       "txt": "Det är kallare vid polerna",
@@ -64428,7 +66162,8 @@ window.BANK2 = [
   "alternativ": [
     {
       "txt": "Åt höger, mot magnetens sydpol",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Olika poler dras till varandra, och sydpolen ligger till höger om kompassen."
     },
     {
       "txt": "Åt vänster, bort från magneten",
@@ -65430,7 +67165,8 @@ window.BANK2 = [
     },
     {
       "txt": "Spänningen är oförändrad.",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Spänningen är \\(e=Blv\\). Motståndet påverkar bara strömmen."
     },
     {
       "txt": "Spänningen blir noll.",
@@ -65521,7 +67257,8 @@ window.BANK2 = [
   "alternativ": [
     {
       "txt": "Det finns spänning mellan P och Q, men ingen ström runt kretsen.",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Laddningarna skiljs åt i staven, men den öppna brytaren stoppar strömmen."
     },
     {
       "txt": "Varken spänning eller ström kan uppstå.",
@@ -65583,7 +67320,8 @@ window.BANK2 = [
     },
     {
       "txt": "Nej, eftersom magnetflödet genom slingan inte ändras.",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Fältet, arean och vinkeln är oförändrade, så flödet är konstant."
     }
   ]
 },
@@ -65702,7 +67440,8 @@ window.BANK2 = [
     },
     {
       "txt": "P är fortfarande positiv och spänningen är lika stor.",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Kraften på laddningarna vänds två gånger och får samma riktning som från början."
     },
     {
       "txt": "Spänningen blir noll.",
@@ -65753,7 +67492,8 @@ window.BANK2 = [
     },
     {
       "txt": "Nej, kraften på laddningarna verkar tvärs staven.",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Laddningarna trycks mot stavens sidor, inte mot ändarna P och Q."
     },
     {
       "txt": "Ja, spänningen blir större ju längre staven är.",
@@ -65857,7 +67597,8 @@ window.BANK2 = [
     },
     {
       "txt": "Vid den hela ringen, eftersom en ström kan gå runt den.",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Springan i den andra ringen bryter strömmen, så det blir nästan inget motriktat fält."
     }
   ]
 },
@@ -65969,7 +67710,8 @@ window.BANK2 = [
   "alternativ": [
     {
       "txt": "A",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Stjärnan ligger längst till vänster, vid 20 000 K."
     },
     {
       "txt": "E",
@@ -66015,7 +67757,8 @@ window.BANK2 = [
   "alternativ": [
     {
       "txt": "D",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Stjärnan är het men ljussvag och ligger nere till vänster."
     },
     {
       "txt": "F",
@@ -66061,7 +67804,8 @@ window.BANK2 = [
   "alternativ": [
     {
       "txt": "E",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Stjärnan är både sval och ljusstark, och det kräver en enorm yta."
     },
     {
       "txt": "A",
@@ -66107,7 +67851,8 @@ window.BANK2 = [
   "alternativ": [
     {
       "txt": "D",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Stjärnorna är lika ljusstarka, men D är hetare och behöver mindre yta."
     },
     {
       "txt": "F",
@@ -66153,7 +67898,8 @@ window.BANK2 = [
   "alternativ": [
     {
       "txt": "K",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Stjärnan ligger vid 4 000 K, och där står bokstaven K."
     },
     {
       "txt": "M",
@@ -66199,7 +67945,8 @@ window.BANK2 = [
   "alternativ": [
     {
       "txt": "Rödaktig",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Svala stjärnor strålar mest vid långa våglängder, i rött och infrarött."
     },
     {
       "txt": "Blåvit",
@@ -66245,7 +67992,8 @@ window.BANK2 = [
   "alternativ": [
     {
       "txt": "En röd jätte",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Stjärnan är sval men ligger högt ovanför huvudserien."
     },
     {
       "txt": "En vit dvärg",
@@ -66396,7 +68144,8 @@ window.BANK2 = [
   "alternativ": [
     {
       "txt": "Sirius B",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Den ligger nere till vänster, där stjärnorna är heta men ljussvaga."
     },
     {
       "txt": "Proxima Centauri",
@@ -66468,7 +68217,8 @@ window.BANK2 = [
   "alternativ": [
     {
       "txt": "Betelgeuse",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Den är sval men mycket ljusstark, så ytan måste vara enorm."
     },
     {
       "txt": "Rigel",
@@ -66541,7 +68291,8 @@ window.BANK2 = [
   "alternativ": [
     {
       "txt": "Den har mycket mindre radie än Sirius A",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Varje kvadratmeter strålar mer, men stjärnan lyser ändå svagare. Ytan måste vara liten."
     },
     {
       "txt": "Den ligger mycket längre bort",
@@ -66587,7 +68338,8 @@ window.BANK2 = [
   "alternativ": [
     {
       "txt": "En röd dvärg på huvudserien",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Den ligger längst ned till höger på huvudserien, sval och ljussvag."
     },
     {
       "txt": "En vit dvärg",
@@ -66633,7 +68385,8 @@ window.BANK2 = [
   "alternativ": [
     {
       "txt": "Sirius",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Lägst magnitud betyder ljusast, och −1,46 är lägst i tabellen."
     },
     {
       "txt": "Mizar",
@@ -66759,7 +68512,8 @@ window.BANK2 = [
   "alternativ": [
     {
       "txt": "B",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Båda är lika ljusstarka i verkligheten, men B ser svagare ut."
     },
     {
       "txt": "A",
@@ -66805,7 +68559,8 @@ window.BANK2 = [
   "alternativ": [
     {
       "txt": "Nej, den är för ljussvag",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Ju större magnitud, desto svagare ljus, och +8 är svagare än gränsen +6."
     },
     {
       "txt": "Ja, +8 är större än +6",
@@ -67085,7 +68840,8 @@ window.BANK2 = [
   "alternativ": [
     {
       "txt": "A",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Parallaxen är vinkeln vid stjärnan mellan riktningarna till solen och jorden."
     },
     {
       "txt": "B",
@@ -67126,7 +68882,8 @@ window.BANK2 = [
   "alternativ": [
     {
       "txt": "Y ligger dubbelt så långt bort som X",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Avståndet är \\(d=\\dfrac1p\\), så halva vinkeln ger dubbla avståndet."
     },
     {
       "txt": "Y ligger hälften så långt bort",
@@ -67228,7 +68985,8 @@ window.BANK2 = [
   "alternativ": [
     {
       "txt": "Parallaxen blir för liten för att mätas",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Ju längre bort något ligger, desto mindre är parallaxen."
     },
     {
       "txt": "Galaxer har ingen parallax eftersom de inte är stjärnor",
@@ -67408,7 +69166,8 @@ window.BANK2 = [
   "alternativ": [
     {
       "txt": "Temperaturen sjunker och luminositeten ökar",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Pilen går åt höger mot lägre temperatur och uppåt mot högre luminositet."
     },
     {
       "txt": "Temperaturen stiger och luminositeten ökar",
@@ -67453,7 +69212,8 @@ window.BANK2 = [
   "alternativ": [
     {
       "txt": "Bland de vita dvärgarna",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Då är bara den lilla heta kärnan kvar, het men ljussvag."
     },
     {
       "txt": "Bland superjättarna",
@@ -67498,7 +69258,8 @@ window.BANK2 = [
   "alternativ": [
     {
       "txt": "De heta och ljusstarka uppe till vänster",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "De har mest bränsle men gör av med det mycket snabbare än andra stjärnor."
     },
     {
       "txt": "De svala och ljussvaga nere till höger",
@@ -67732,7 +69493,8 @@ window.BANK2 = [
   "alternativ": [
     {
       "txt": "B",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Lägst absolut magnitud betyder störst luminositet, och −3,5 är lägst."
     },
     {
       "txt": "C",
@@ -68139,7 +69901,8 @@ window.BANK2 = [
   "alternativ": [
     {
       "txt": "Radar, parallax, cepheider, rödförskjutning",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Radar räcker i solsystemet, parallax till stjärnor i Vintergatan och cepheider till närliggande galaxer."
     },
     {
       "txt": "Parallax, radar, rödförskjutning, cepheider",
@@ -69636,7 +71399,8 @@ window.BANK2 = [
     },
     {
       "txt": "De båda reaktanserna är lika stora",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Spolens och kondensatorns spänningar tar då ut varandra."
     },
     {
       "txt": "Strömmen genom kretsen är noll",
@@ -69689,7 +71453,8 @@ window.BANK2 = [
     },
     {
       "txt": "De låga tonerna, eftersom spolens reaktans är liten vid låga frekvenser",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Reaktansen \\(2\\pi fL\\) växer med frekvensen, så höga toner dämpas."
     },
     {
       "txt": "Inga toner, eftersom spolen blockerar all ström",
@@ -69903,7 +71668,8 @@ window.BANK2 = [
     },
     {
       "txt": "Uppåt, mot den positiva plattan",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Elektronen är negativ och dras till den positiva plattan."
     },
     {
       "txt": "Bakåt, mot startpunkten",
@@ -70029,7 +71795,8 @@ window.BANK2 = [
     },
     {
       "txt": "Uppåt, motsatt fältlinjerna",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Elektronen är negativ, så kraften är riktad mot fältet."
     },
     {
       "txt": "Åt höger, parallellt med plattorna",
@@ -70276,13 +72043,14 @@ window.BANK2 = [
       "kommentar": "Våglängden beror på rörelsemängden mv, inte bara på farten."
     },
     {
-      "txt": "Den tyngre har fyra gånger kortare våglängd",
+      "txt": "Den tyngre har en fjärdedel så lång våglängd",
       "ratt": false,
       "kommentar": "Massan står inte i kvadrat."
     },
     {
       "txt": "Den tyngre har halva våglängden",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Våglängden är \\(\\dfrac{h}{mv}\\), så dubbla massan ger halva våglängden."
     }
   ]
 },
@@ -70435,7 +72203,8 @@ window.BANK2 = [
     },
     {
       "txt": "Elektroner har vågegenskaper",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Ringarna är ett interferensmönster, och interferens uppstår bara med vågor."
     },
     {
       "txt": "Elektroner saknar massa",
@@ -70561,7 +72330,8 @@ window.BANK2 = [
     },
     {
       "txt": "En foton med energin 10,2 eV",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Energin är precis skillnaden mellan \\(n=1\\) och \\(n=2\\)."
     },
     {
       "txt": "En foton med energin 11,0 eV",
@@ -70748,7 +72518,8 @@ window.BANK2 = [
     },
     {
       "txt": "Mikrovågor",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Mobilnäten använder frekvenser på ungefär 0,7–3,5 GHz."
     },
     {
       "txt": "Ultraviolett strålning",
@@ -71594,7 +73365,8 @@ window.BANK2 = [
     },
     {
       "txt": "A snett uppåt åt vänster, B åt höger, C nedåt",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "De två fälten i varje figur är lika stora och läggs ihop som vektorer."
     },
     {
       "txt": "A snett nedåt åt vänster, B åt vänster, C uppåt",
@@ -71636,7 +73408,8 @@ window.BANK2 = [
     },
     {
       "txt": "15 mT snett uppåt åt vänster",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Fälten från A och C tar ut varandra, så bara fältet från B blir kvar."
     },
     {
       "txt": "15 mT snett nedåt åt höger",
@@ -71760,7 +73533,8 @@ window.BANK2 = [
     },
     {
       "txt": "Komponent P",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Reaktansen fördubblas när frekvensen fördubblas, precis som \\(2\\pi fL\\)."
     },
     {
       "txt": "Komponent Q",
@@ -71904,7 +73678,7 @@ window.BANK2 = [
   "kap": 3,
   "omr": "vaxelstrom_spole_kondensator",
   "familj": "Reaktans och frekvens i grafer och kretsar",
-  "t": "<p>En seriekrets har resistansen 12 Ω. Vid den aktuella frekvensen är den induktiva reaktansen 21 Ω och den kapacitiva reaktansen 16 Ω. Spänningens effektivvärde är 26 V. Vilket effektivvärde har strömmen?</p>",
+  "t": "<p>En seriekrets har resistansen 12 Ω. Vid kretsens frekvens är den induktiva reaktansen 21 Ω och den kapacitiva reaktansen 16 Ω. Spänningens effektivvärde är 26 V. Vilket effektivvärde har strömmen?</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Impedans i en seriekrets: \\(Z=\\sqrt{R^2+(X_L-X_C)^2}\\)</p><div class=\"facit-matte\">\\[Z=\\sqrt{12^2+(21-16)^2}=13\\ \\Omega\\]</div></li><li><p class=\"facit-rubrik\">Strömmens effektivvärde: \\(I=\\dfrac{U}{Z}\\)</p><div class=\"facit-matte\">\\[I=\\frac{26}{13}=2{,}0\\ \\mathrm A\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Strömmens effektivvärde är 2,0 A.</p></div>",
   "ledtrad": "<p>Hur samverkar spolens och kondensatorns reaktanser? Kan resistansen adderas direkt till dem?</p>",
   "niva": "C",
@@ -72099,7 +73873,8 @@ window.BANK2 = [
   "alternativ": [
     {
       "txt": "1,20 MHz",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Resonansfrekvensen kan ställas in mellan 0,80 och 1,60 MHz."
     },
     {
       "txt": "0,60 MHz",
@@ -72390,7 +74165,7 @@ window.BANK2 = [
     "poang": "1/0/0",
     "typ": "partikelpaketets egenlängd",
     "t": "<p>I en accelerator färdas protoner i korta paket med farten \\(0{,}99c\\). Ett paket är 3,0 mm långt mätt i labbet.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 160\" role=\"img\" aria-label=\"Ett partikelpaket i ett strålrör. Paketet är 3,0 millimeter långt mätt i labbet och rör sig med farten 0,99c.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"158\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"30\" y=\"70\" width=\"360\" height=\"40\" rx=\"20\" fill=\"#f2f4f7\" stroke=\"#9aa9b6\" stroke-width=\"2\"/><ellipse cx=\"200\" cy=\"90\" rx=\"22\" ry=\"9\" fill=\"#c8372d\" fill-opacity=\"0.8\"/><line x1=\"178.0\" y1=\"52.0\" x2=\"222.0\" y2=\"52.0\" stroke=\"#c8372d\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"178.0\" y1=\"46.0\" x2=\"178.0\" y2=\"58.0\" stroke=\"#c8372d\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"222.0\" y1=\"46.0\" x2=\"222.0\" y2=\"58.0\" stroke=\"#c8372d\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"200.0\" y=\"44.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#c8372d\">3,0 mm i labbet</text><line x1=\"240.0\" y1=\"90.0\" x2=\"290.0\" y2=\"90.0\" stroke=\"#c8372d\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><path d=\"M280.8 93.9 L290.0 90.0 L280.8 86.1\" fill=\"none\" stroke=\"#c8372d\" stroke-width=\"2.2\"/><text x=\"265.0\" y=\"130.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">0,99c</text><text x=\"60.0\" y=\"135.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#6b7a88\">strålrör</text></svg></span><p>Hur långt är paketet i sitt eget vilosystem?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(L=3{,}0\\) mm i labbet, \\(v=0{,}99c\\). Sökt: egenlängden \\(L_0\\).</p></li><li><p class=\"facit-rubrik\">Längdkontraktion: \\(L=L_0\\sqrt{1-\\dfrac{v^2}{c^2}}\\), lös ut \\(L_0\\)</p><div class=\"facit-matte\">\\[L_0=\\frac{L}{\\sqrt{1-v^2/c^2}}=\\frac{3{,}0}{\\sqrt{1-0{,}99^2}}\\]</div></li><li><p class=\"facit-rubrik\">Paketets egenlängd</p><div class=\"facit-matte\">\\[L_0=\\frac{3{,}0}{0{,}141}\\approx21\\ \\text{mm}\\]</div><p>Egenlängden är den längsta längden. I labbet ser paketet sju gånger kortare ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Paketet är cirka 21 mm långt i sitt vilosystem.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(L=3{,}0\\) mm i labbet, \\(v=0{,}99c\\). Sökt: egenlängden \\(L_0\\).</p></li><li><p class=\"facit-rubrik\">Längdkontraktion: \\(L=L_0\\sqrt{1-\\dfrac{v^2}{c^2}}\\), lös ut \\(L_0\\)</p><div class=\"facit-matte\">\\[L_0=\\frac{L}{\\sqrt{1-v^2/c^2}}=\\frac{3{,}0}{\\sqrt{1-0{,}99^2}}\\]</div></li><li><p class=\"facit-rubrik\">Paketets egenlängd</p><div class=\"facit-matte\">\\[L_0=\\frac{3{,}0}{0{,}141}\\approx21\\ \\text{mm}\\]</div><p>Egenlängden är den längsta längden. I labbet är paketet bara en sjundedel så långt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Paketet är cirka 21 mm långt i sitt vilosystem.</p></div>",
     "familj": "Längdkontraktion och egenlängd",
     "formaga": [
       "procedur",
@@ -72591,7 +74366,8 @@ window.BANK2 = [
     },
     {
       "txt": "Medelhastigheten minskar i A och ökar i B.",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Ökningarna är 8 och 6 Mpc i modell A men 6 och 8 Mpc i modell B."
     }
   ],
   "visaAlternativ": true
@@ -72746,7 +74522,7 @@ window.BANK2 = [
     "poang": "1/0/0",
     "typ": "relativistisk mot klassisk rörelseenergi",
     "t": "<p>En elektron har farten \\(0{,}90c\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"298\" viewBox=\"0 0 420 298\" role=\"img\" aria-label=\"Klassisk och relativistisk rörelseenergi i enheter av viloenergin. Streckad linje vid 0,90 gånger ljusets fart.\"><title>Klassisk och relativistisk rörelseenergi i enheter av viloenergin. Streckad linje vid 0,90 gånger ljusets fart.</title><text x=\"117\" y=\"23\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Rörelseenergi / E₀</text><text x=\"222\" y=\"282\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">v/c</text><line x1=\"54\" y1=\"232.0\" x2=\"394\" y2=\"232.0\" stroke=\"#cddbe7\" stroke-width=\"1\"/><text x=\"34\" y=\"237.0\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">0</text><line x1=\"54\" y1=\"168.0\" x2=\"394\" y2=\"168.0\" stroke=\"#cddbe7\" stroke-width=\"1\"/><text x=\"34\" y=\"173.0\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">1</text><line x1=\"54\" y1=\"104.0\" x2=\"394\" y2=\"104.0\" stroke=\"#cddbe7\" stroke-width=\"1\"/><text x=\"34\" y=\"109.0\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">2</text><line x1=\"54\" y1=\"40.0\" x2=\"394\" y2=\"40.0\" stroke=\"#cddbe7\" stroke-width=\"1\"/><text x=\"34\" y=\"45.0\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">3</text><line x1=\"54.0\" y1=\"40\" x2=\"54.0\" y2=\"232\" stroke=\"#cddbe7\" stroke-width=\"1\"/><text x=\"54.0\" y=\"255\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">0</text><line x1=\"122.0\" y1=\"40\" x2=\"122.0\" y2=\"232\" stroke=\"#cddbe7\" stroke-width=\"1\"/><text x=\"122.0\" y=\"255\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">0,2</text><line x1=\"190.0\" y1=\"40\" x2=\"190.0\" y2=\"232\" stroke=\"#cddbe7\" stroke-width=\"1\"/><text x=\"190.0\" y=\"255\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">0,4</text><line x1=\"258.0\" y1=\"40\" x2=\"258.0\" y2=\"232\" stroke=\"#cddbe7\" stroke-width=\"1\"/><text x=\"258.0\" y=\"255\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">0,6</text><line x1=\"326.0\" y1=\"40\" x2=\"326.0\" y2=\"232\" stroke=\"#cddbe7\" stroke-width=\"1\"/><text x=\"326.0\" y=\"255\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">0,8</text><line x1=\"394.0\" y1=\"40\" x2=\"394.0\" y2=\"232\" stroke=\"#cddbe7\" stroke-width=\"1\"/><text x=\"394.0\" y=\"255\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">1</text><line x1=\"54\" y1=\"40\" x2=\"54\" y2=\"232\" stroke=\"#263748\" stroke-width=\"2\"/><line x1=\"54\" y1=\"232\" x2=\"394\" y2=\"232\" stroke=\"#263748\" stroke-width=\"2\"/><polyline points=\"54.0,232.0 54.823,232.0 55.646,231.999 56.469,231.998 57.292,231.997 58.115,231.995 58.938,231.993 59.761,231.991 60.584,231.988 61.407,231.985 62.23,231.981 63.053,231.977 63.876,231.973 64.699,231.968 65.522,231.963 66.345,231.958 67.168,231.952 67.991,231.946 68.814,231.939 69.637,231.932 70.46,231.925 71.283,231.917 72.106,231.909 72.929,231.901 73.752,231.892 74.575,231.882 75.398,231.873 76.221,231.863 77.044,231.852 77.867,231.842 78.69,231.831 79.513,231.819 80.336,231.807 81.159,231.795 81.982,231.782 82.805,231.769 83.628,231.756 84.451,231.742 85.274,231.728 86.097,231.713 86.92,231.698 87.743,231.682 88.566,231.667 89.389,231.65 90.212,231.634 91.035,231.617 91.858,231.6 92.681,231.582 93.504,231.564 94.327,231.545 95.15,231.526 95.973,231.507 96.796,231.487 97.619,231.467 98.442,231.446 99.265,231.425 100.089,231.404 100.912,231.382 101.735,231.36 102.558,231.337 103.381,231.314 104.204,231.291 105.027,231.267 105.85,231.243 106.673,231.218 107.496,231.193 108.319,231.167 109.142,231.141 109.965,231.115 110.788,231.088 111.611,231.061 112.434,231.033 113.257,231.005 114.08,230.977 114.903,230.948 115.726,230.919 116.549,230.889 117.372,230.858 118.195,230.828 119.018,230.797 119.841,230.765 120.664,230.733 121.487,230.701 122.31,230.668 123.133,230.635 123.956,230.601 124.779,230.566 125.602,230.532 126.425,230.497 127.248,230.461 128.071,230.425 128.894,230.388 129.717,230.351 130.54,230.314 131.363,230.276 132.186,230.238 133.009,230.199 133.832,230.159 134.655,230.12 135.478,230.079 136.301,230.038 137.124,229.997 137.947,229.955 138.77,229.913 139.593,229.87 140.416,229.827 141.239,229.783 142.062,229.739 142.885,229.694 143.708,229.649 144.531,229.603 145.354,229.557 146.177,229.51 147.0,229.463 147.823,229.415 148.646,229.366 149.469,229.317 150.292,229.268 151.115,229.218 151.938,229.167 152.761,229.116 153.584,229.065 154.407,229.012 155.23,228.96 156.053,228.906 156.876,228.852 157.699,228.798 158.522,228.743 159.345,228.687 160.168,228.631 160.991,228.575 161.814,228.517 162.637,228.459 163.46,228.401 164.283,228.342 165.106,228.282 165.929,228.222 166.752,228.161 167.575,228.1 168.398,228.038 169.221,227.975 170.044,227.911 170.867,227.847 171.69,227.783 172.513,227.718 173.336,227.652 174.159,227.585 174.982,227.518 175.805,227.45 176.628,227.381 177.451,227.312 178.274,227.242 179.097,227.172 179.92,227.101 180.743,227.029 181.566,226.956 182.389,226.883 183.212,226.809 184.035,226.734 184.858,226.658 185.681,226.582 186.504,226.505 187.327,226.428 188.15,226.349 188.973,226.27 189.796,226.19 190.619,226.109 191.442,226.028 192.266,225.946 193.089,225.863 193.912,225.779 194.735,225.694 195.558,225.609 196.381,225.523 197.204,225.436 198.027,225.348 198.85,225.259 199.673,225.17 200.496,225.079 201.319,224.988 202.142,224.896 202.965,224.803 203.788,224.709 204.611,224.614 205.434,224.518 206.257,224.422 207.08,224.324 207.903,224.226 208.726,224.126 209.549,224.026 210.372,223.925 211.195,223.823 212.018,223.719 212.841,223.615 213.664,223.51 214.487,223.404 215.31,223.296 216.133,223.188 216.956,223.079 217.779,222.969 218.602,222.857 219.425,222.745 220.248,222.631 221.071,222.516 221.894,222.401 222.717,222.284 223.54,222.166 224.363,222.046 225.186,221.926 226.009,221.805 226.832,221.682 227.655,221.558 228.478,221.433 229.301,221.306 230.124,221.179 230.947,221.05 231.77,220.92 232.593,220.788 233.416,220.656 234.239,220.522 235.062,220.386 235.885,220.25 236.708,220.111 237.531,219.972 238.354,219.831 239.177,219.689 240.0,219.545 240.823,219.4 241.646,219.253 242.469,219.105 243.292,218.955 244.115,218.804 244.938,218.651 245.761,218.497 246.584,218.341 247.407,218.183 248.23,218.024 249.053,217.863 249.876,217.701 250.699,217.536 251.522,217.37 252.345,217.202 253.168,217.033 253.991,216.861 254.814,216.688 255.637,216.513 256.46,216.336 257.283,216.157 258.106,215.977 258.929,215.794 259.752,215.609 260.575,215.422 261.398,215.233 262.221,215.042 263.044,214.849 263.867,214.654 264.69,214.456 265.513,214.257 266.336,214.055 267.159,213.851 267.982,213.644 268.805,213.435 269.628,213.224 270.451,213.01 271.274,212.794 272.097,212.575 272.92,212.353 273.743,212.129 274.566,211.903 275.389,211.673 276.212,211.441 277.035,211.206 277.858,210.968 278.681,210.728 279.504,210.484 280.327,210.238 281.15,209.988 281.973,209.735 282.796,209.479 283.62,209.22 284.443,208.957 285.266,208.692 286.089,208.422 286.912,208.15 287.735,207.873 288.558,207.593 289.381,207.31 290.204,207.023 291.027,206.731 291.85,206.436 292.673,206.137 293.496,205.834 294.319,205.527 295.142,205.216 295.965,204.9 296.788,204.58 297.611,204.255 298.434,203.926 299.257,203.592 300.08,203.253 300.903,202.909 301.726,202.56 302.549,202.206 303.372,201.847 304.195,201.483 305.018,201.113 305.841,200.737 306.664,200.356 307.487,199.969 308.31,199.576 309.133,199.176 309.956,198.771 310.779,198.358 311.602,197.94 312.425,197.514 313.248,197.081 314.071,196.642 314.894,196.194 315.717,195.74 316.54,195.277 317.363,194.807 318.186,194.329 319.009,193.842 319.832,193.346 320.655,192.842 321.478,192.329 322.301,191.806 323.124,191.274 323.947,190.731 324.77,190.179 325.593,189.616 326.416,189.042 327.239,188.457 328.062,187.86 328.885,187.252 329.708,186.631 330.531,185.998 331.354,185.352 332.177,184.692 333.0,184.018 333.823,183.33 334.646,182.626 335.469,181.908 336.292,181.173 337.115,180.422 337.938,179.653 338.761,178.867 339.584,178.062 340.407,177.238 341.23,176.394 342.053,175.529 342.876,174.643 343.699,173.734 344.522,172.802 345.345,171.845 346.168,170.863 346.991,169.855 347.814,168.819 348.637,167.753 349.46,166.658 350.283,165.53 351.106,164.37 351.929,163.174 352.752,161.942 353.575,160.671 354.398,159.36 355.221,158.007 356.044,156.608 356.867,155.162 357.69,153.666 358.513,152.117 359.336,150.512 360.159,148.847 360.982,147.119 361.805,145.324 362.628,143.457 363.451,141.514 364.274,139.489 365.097,137.377 365.92,135.17 366.743,132.863 367.566,130.447 368.389,127.914 369.212,125.254 370.035,122.456 370.858,119.507 371.681,116.395 372.504,113.103 373.327,109.615 374.15,105.909 374.973,101.962 375.797,97.747 376.62,93.234 377.443,88.384 378.266,83.156 379.089,77.496 379.912,71.344 380.735,64.622 381.558,57.24 382.381,49.081 383.204,40.0\" stroke=\"#b63424\" stroke-width=\"3.2\" fill=\"none\"/><polyline points=\"54.0,232.0 54.85,232.0 55.7,231.999 56.55,231.998 57.4,231.997 58.25,231.995 59.1,231.993 59.95,231.99 60.8,231.987 61.65,231.984 62.5,231.98 63.35,231.976 64.2,231.971 65.05,231.966 65.9,231.961 66.75,231.955 67.6,231.949 68.45,231.942 69.3,231.935 70.15,231.928 71.0,231.92 71.85,231.912 72.7,231.903 73.55,231.894 74.4,231.885 75.25,231.875 76.1,231.865 76.95,231.854 77.8,231.843 78.65,231.832 79.5,231.82 80.35,231.808 81.2,231.795 82.05,231.782 82.9,231.769 83.75,231.755 84.6,231.741 85.45,231.726 86.3,231.711 87.15,231.696 88.0,231.68 88.85,231.664 89.7,231.647 90.55,231.63 91.4,231.613 92.25,231.595 93.1,231.577 93.95,231.558 94.8,231.539 95.65,231.52 96.5,231.5 97.35,231.48 98.2,231.459 99.05,231.438 99.9,231.417 100.75,231.395 101.6,231.373 102.45,231.35 103.3,231.327 104.15,231.304 105.0,231.28 105.85,231.256 106.7,231.231 107.55,231.206 108.4,231.181 109.25,231.155 110.1,231.129 110.95,231.102 111.8,231.075 112.65,231.048 113.5,231.02 114.35,230.992 115.2,230.963 116.05,230.934 116.9,230.905 117.75,230.875 118.6,230.845 119.45,230.814 120.3,230.783 121.15,230.752 122.0,230.72 122.85,230.688 123.7,230.655 124.55,230.622 125.4,230.589 126.25,230.555 127.1,230.521 127.95,230.486 128.8,230.451 129.65,230.416 130.5,230.38 131.35,230.344 132.2,230.307 133.05,230.27 133.9,230.233 134.75,230.195 135.6,230.157 136.45,230.118 137.3,230.079 138.15,230.04 139.0,230.0 139.85,229.96 140.7,229.919 141.55,229.878 142.4,229.837 143.25,229.795 144.1,229.753 144.95,229.71 145.8,229.667 146.65,229.624 147.5,229.58 148.35,229.536 149.2,229.491 150.05,229.446 150.9,229.401 151.75,229.355 152.6,229.309 153.45,229.262 154.3,229.215 155.15,229.168 156.0,229.12 156.85,229.072 157.7,229.023 158.55,228.974 159.4,228.925 160.25,228.875 161.1,228.825 161.95,228.774 162.8,228.723 163.65,228.672 164.5,228.62 165.35,228.568 166.2,228.515 167.05,228.462 167.9,228.409 168.75,228.355 169.6,228.301 170.45,228.246 171.3,228.191 172.15,228.136 173.0,228.08 173.85,228.024 174.7,227.967 175.55,227.91 176.4,227.853 177.25,227.795 178.1,227.737 178.95,227.678 179.8,227.619 180.65,227.56 181.5,227.5 182.35,227.44 183.2,227.379 184.05,227.318 184.9,227.257 185.75,227.195 186.6,227.133 187.45,227.07 188.3,227.007 189.15,226.944 190.0,226.88 190.85,226.816 191.7,226.751 192.55,226.686 193.4,226.621 194.25,226.555 195.1,226.489 195.95,226.422 196.8,226.355 197.65,226.288 198.5,226.22 199.35,226.152 200.2,226.083 201.05,226.014 201.9,225.945 202.75,225.875 203.6,225.805 204.45,225.734 205.3,225.663 206.15,225.592 207.0,225.52 207.85,225.448 208.7,225.375 209.55,225.302 210.4,225.229 211.25,225.155 212.1,225.081 212.95,225.006 213.8,224.931 214.65,224.856 215.5,224.78 216.35,224.704 217.2,224.627 218.05,224.55 218.9,224.473 219.75,224.395 220.6,224.317 221.45,224.238 222.3,224.159 223.15,224.08 224.0,224.0 224.85,223.92 225.7,223.839 226.55,223.758 227.4,223.677 228.25,223.595 229.1,223.513 229.95,223.43 230.8,223.347 231.65,223.264 232.5,223.18 233.35,223.096 234.2,223.011 235.05,222.926 235.9,222.841 236.75,222.755 237.6,222.669 238.45,222.582 239.3,222.495 240.15,222.408 241.0,222.32 241.85,222.232 242.7,222.143 243.55,222.054 244.4,221.965 245.25,221.875 246.1,221.785 246.95,221.694 247.8,221.603 248.65,221.512 249.5,221.42 250.35,221.328 251.2,221.235 252.05,221.142 252.9,221.049 253.75,220.955 254.6,220.861 255.45,220.766 256.3,220.671 257.15,220.576 258.0,220.48 258.85,220.384 259.7,220.287 260.55,220.19 261.4,220.093 262.25,219.995 263.1,219.897 263.95,219.798 264.8,219.699 265.65,219.6 266.5,219.5 267.35,219.4 268.2,219.299 269.05,219.198 269.9,219.097 270.75,218.995 271.6,218.893 272.45,218.79 273.3,218.687 274.15,218.584 275.0,218.48 275.85,218.376 276.7,218.271 277.55,218.166 278.4,218.061 279.25,217.955 280.1,217.849 280.95,217.742 281.8,217.635 282.65,217.528 283.5,217.42 284.35,217.312 285.2,217.203 286.05,217.094 286.9,216.985 287.75,216.875 288.6,216.765 289.45,216.654 290.3,216.543 291.15,216.432 292.0,216.32 292.85,216.208 293.7,216.095 294.55,215.982 295.4,215.869 296.25,215.755 297.1,215.641 297.95,215.526 298.8,215.411 299.65,215.296 300.5,215.18 301.35,215.064 302.2,214.947 303.05,214.83 303.9,214.713 304.75,214.595 305.6,214.477 306.45,214.358 307.3,214.239 308.15,214.12 309.0,214.0 309.85,213.88 310.7,213.759 311.55,213.638 312.4,213.517 313.25,213.395 314.1,213.273 314.95,213.15 315.8,213.027 316.65,212.904 317.5,212.78 318.35,212.656 319.2,212.531 320.05,212.406 320.9,212.281 321.75,212.155 322.6,212.029 323.45,211.902 324.3,211.775 325.15,211.648 326.0,211.52 326.85,211.392 327.7,211.263 328.55,211.134 329.4,211.005 330.25,210.875 331.1,210.745 331.95,210.614 332.8,210.483 333.65,210.352 334.5,210.22 335.35,210.088 336.2,209.955 337.05,209.822 337.9,209.689 338.75,209.555 339.6,209.421 340.45,209.286 341.3,209.151 342.15,209.016 343.0,208.88 343.85,208.744 344.7,208.607 345.55,208.47 346.4,208.333 347.25,208.195 348.1,208.057 348.95,207.918 349.8,207.779 350.65,207.64 351.5,207.5 352.35,207.36 353.2,207.219 354.05,207.078 354.9,206.937 355.75,206.795 356.6,206.653 357.45,206.51 358.3,206.367 359.15,206.224 360.0,206.08 360.85,205.936 361.7,205.791 362.55,205.646 363.4,205.501 364.25,205.355 365.1,205.209 365.95,205.062 366.8,204.915 367.65,204.768 368.5,204.62 369.35,204.472 370.2,204.323 371.05,204.174 371.9,204.025 372.75,203.875 373.6,203.725 374.45,203.574 375.3,203.423 376.15,203.272 377.0,203.12 377.85,202.968 378.7,202.815 379.55,202.662 380.4,202.509 381.25,202.355 382.1,202.201 382.95,202.046 383.8,201.891 384.65,201.736 385.5,201.58 386.35,201.424 387.2,201.267 388.05,201.11 388.9,200.953 389.75,200.795 390.6,200.637 391.45,200.478 392.3,200.319 393.15,200.16 394.0,200.0\" stroke=\"#205c9d\" stroke-width=\"3.2\" fill=\"none\"/><text x=\"246\" y=\"102\" fill=\"#b63424\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Relativistisk</text><text x=\"246\" y=\"191\" fill=\"#205c9d\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Klassisk</text><line x1=\"360.0\" y1=\"40\" x2=\"360.0\" y2=\"232\" stroke=\"#263748\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\"/></svg></span><p>Hur många gånger så stor är den relativistiska rörelseenergin som den klassiska \\(\\dfrac{mv^2}{2}\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(v=0{,}90c\\). Sökt: kvoten mellan \\((\\gamma-1)mc^2\\) och \\(\\dfrac{mv^2}{2}\\). Massan tar ut sig.</p></li><li><p class=\"facit-rubrik\">Relativistisk rörelseenergi: \\(E_k=(\\gamma-1)mc^2\\)</p><div class=\"facit-matte\">\\[\\gamma=\\frac{1}{\\sqrt{1-0{,}90^2}}\\approx2{,}294\\]</div><div class=\"facit-matte\">\\[E_k\\approx1{,}294\\,mc^2\\]</div></li><li><p class=\"facit-rubrik\">Klassisk rörelseenergi: \\(E_k=\\dfrac{mv^2}{2}\\)</p><div class=\"facit-matte\">\\[E_k=\\frac{m\\cdot(0{,}90c)^2}{2}=0{,}405\\,mc^2\\]</div></li><li><p class=\"facit-rubrik\">Kvoten</p><div class=\"facit-matte\">\\[\\frac{1{,}294}{0{,}405}\\approx3{,}2\\]</div><p>Vid så hög fart ger den klassiska formeln alldeles för liten energi.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den relativistiska rörelseenergin är cirka 3,2 gånger så stor som den klassiska.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(v=0{,}90c\\). Sökt: kvoten mellan \\((\\gamma-1)mc^2\\) och \\(\\dfrac{mv^2}{2}\\). Massan tar ut sig.</p></li><li><p class=\"facit-rubrik\">Relativistisk rörelseenergi: \\(E_k=(\\gamma-1)mc^2\\)</p><div class=\"facit-matte\">\\[\\gamma=\\frac{1}{\\sqrt{1-0{,}90^2}}\\approx2{,}294\\]</div><div class=\"facit-matte\">\\[E_k\\approx1{,}294\\,mc^2\\]</div></li><li><p class=\"facit-rubrik\">Klassisk rörelseenergi: \\(E_k=\\dfrac{mv^2}{2}\\)</p><div class=\"facit-matte\">\\[E_k=\\frac{m\\cdot(0{,}90c)^2}{2}=0{,}405\\,mc^2\\]</div></li><li><p class=\"facit-rubrik\">Kvoten mellan rörelseenergierna</p><div class=\"facit-matte\">\\[\\frac{1{,}294}{0{,}405}\\approx3{,}2\\]</div><p>Vid så hög fart ger den klassiska formeln alldeles för liten energi.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den relativistiska rörelseenergin är cirka 3,2 gånger så stor som den klassiska.</p></div>",
     "familj": "Total energi och rörelseenergi",
     "formaga": [
       "procedur",
@@ -75064,7 +76840,7 @@ window.BANK2 = [
     "poang": "1/0/0",
     "typ": "en timme ombord vid 0,10c",
     "t": "<p>Ett rymdskepp färdas med farten \\(0{,}10c\\) relativt jorden. Det går 1,0 timme på klockan ombord. Hur många sekunder längre är samma tidsintervall i jordens system?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(\\Delta t_0=1{,}0\\) h \\(=3600\\) s, \\(v=0{,}10c\\). Sökt: \\(\\Delta t-\\Delta t_0\\).</p></li><li><p class=\"facit-rubrik\">Tidsdilatation: \\(\\Delta t=\\dfrac{\\Delta t_0}{\\sqrt{1-\\dfrac{v^2}{c^2}}}\\)</p><div class=\"facit-matte\">\\[\\Delta t=\\frac{3600\\ \\text{s}}{\\sqrt{1-0{,}10^2}}=\\frac{3600\\ \\text{s}}{0{,}99499}=3618\\ \\text{s}\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden</p><div class=\"facit-matte\">\\[\\Delta t-\\Delta t_0=3618-3600\\approx18\\ \\text{s}\\]</div><p>Även vid en tiondel av ljusfarten är effekten liten, ungefär en halv procent.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det går cirka 18 s längre enligt jorden.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(\\Delta t_0=1{,}0\\) h \\(=3600\\) s, \\(v=0{,}10c\\). Sökt: \\(\\Delta t-\\Delta t_0\\).</p></li><li><p class=\"facit-rubrik\">Tidsdilatation: \\(\\Delta t=\\dfrac{\\Delta t_0}{\\sqrt{1-\\dfrac{v^2}{c^2}}}\\)</p><div class=\"facit-matte\">\\[\\Delta t=\\frac{3600\\ \\text{s}}{\\sqrt{1-0{,}10^2}}=\\frac{3600\\ \\text{s}}{0{,}99499}=3618\\ \\text{s}\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden i tid</p><div class=\"facit-matte\">\\[\\Delta t-\\Delta t_0=3618-3600\\approx18\\ \\text{s}\\]</div><p>Även vid en tiondel av ljusfarten är effekten liten, ungefär en halv procent.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det går cirka 18 s längre enligt jorden.</p></div>",
     "familj": "Gammafaktorn",
     "formaga": [
       "procedur"

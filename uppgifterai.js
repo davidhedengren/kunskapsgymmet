@@ -26791,6 +26791,897 @@ window.BANKAI = [
     ]
   },
   {
+    "id": "1.130",
+    "kap": 2,
+    "omr": "bfs",
+    "niva": "C",
+    "poang": "3/1/0",
+    "familj": "BFS i träd och grafer",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "Gömstället C",
+      7,
+      "F, G",
+      "BFS kontrollerar om en nod är målet först när noden tas ut"
+    ],
+    "tolerans": [
+      null,
+      0,
+      null,
+      null
+    ],
+    "t": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 326\" role=\"img\" aria-label=\"Sökträd med S överst. S har A och B. A har C och D. B har E. C har M. D har F. E har G. Målet är M.\" style=\"width:100%;max-width:260px;height:auto\"><title>Sökträd med S överst. S har A och B. A har C och D. B har E. C har M. D har F. E har G. Målet är M.</title><line x1=\"127\" y1=\"34\" x2=\"75\" y2=\"112\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"127\" y1=\"34\" x2=\"180\" y2=\"112\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"75\" y1=\"112\" x2=\"40\" y2=\"190\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"75\" y1=\"112\" x2=\"110\" y2=\"190\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"180\" y1=\"112\" x2=\"180\" y2=\"190\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"40\" y1=\"190\" x2=\"40\" y2=\"268\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"110\" y1=\"190\" x2=\"110\" y2=\"268\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"180\" y1=\"190\" x2=\"180\" y2=\"268\" stroke=\"#64748b\" stroke-width=\"2\"/><circle cx=\"40\" cy=\"268\" r=\"18\" fill=\"#d94343\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><text x=\"40\" y=\"274\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">M</text><circle cx=\"40\" cy=\"190\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"40\" y=\"196\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">C</text><circle cx=\"110\" cy=\"268\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"110\" y=\"274\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">F</text><circle cx=\"110\" cy=\"190\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"110\" y=\"196\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">D</text><circle cx=\"75\" cy=\"112\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"118\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">A</text><circle cx=\"180\" cy=\"268\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"180\" y=\"274\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">G</text><circle cx=\"180\" cy=\"190\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"180\" y=\"196\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">E</text><circle cx=\"180\" cy=\"112\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"180\" y=\"118\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">B</text><circle cx=\"127\" cy=\"34\" r=\"18\" fill=\"#22a05a\" stroke=\"#14532d\" stroke-width=\"2\"/><text x=\"127\" y=\"40\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">S</text><rect x=\"20\" y=\"300\" width=\"14\" height=\"14\" fill=\"#22a05a\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"41\" y=\"312\" font-size=\"14\" fill=\"#111827\">Start</text><rect x=\"110\" y=\"300\" width=\"14\" height=\"14\" fill=\"#d94343\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"131\" y=\"312\" font-size=\"14\" fill=\"#111827\">Mål</text></svg><p>På en skattjakt leder varje lapp till nya gömställen. Trädet visar gömställena, och skatten ligger i M. Laget söker med BFS. Barnen läggs in från vänster till höger. Ett gömställe läggs i kön när lappen som pekar dit hittas, och det undersöks när det tas ut ur kön.</p><p>a) Vilket gömställe tas ut ur kön i samma steg som M läggs in?</p><p>b) Hur många gömställen tas ut ur kön, räknat med S och M?</p><p>c) Vilka gömställen ligger kvar i kön när M tas ut?</p><p>d) Ella säger att sökningen kan sluta redan när M läggs in i kön. Har hon rätt? Motivera.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">M:s förälder</p><p>M sitter under C i trädet.</p></li><li><p class=\"facit-rubrik\">Barnen läggs in när föräldern tas ut</p><p>När C tas ut läggs C:s barn M in sist i kön.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Gömstället C.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kön steg för steg</p><p>S lägger in A och B. A lägger in C och D. B lägger in E. C lägger in M. Kön är nu D, E, M.</p></li><li><p class=\"facit-rubrik\">M måste vänta på sin tur</p><p>D och E står före M och tas ut först. Sedan tas M ut och sökningen stoppar.</p></li><li><p class=\"facit-rubrik\">Räkna uttagen</p><p>S, A, B, C, D, E och M ger 7 uttag.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">D och E tas ut före M</p><p>D lägger in F och E lägger in G. Båda hamnar efter M i kön.</p></li><li><p class=\"facit-rubrik\">När M tas ut</p><p>Kvar i kön: F och G.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Gömställena F och G.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stegen i sökningen</p><p>Ta ut en nod, kontrollera om den är målet, lägg annars in dess barn i kön. Upprepa tills målet tas ut eller kön är tom.</p></li><li><p class=\"facit-rubrik\">Därför väntar BFS</p><p>M kontrolleras först när den tas ut. Det sker efter D och E.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> BFS kontrollerar om en nod är målet först när noden tas ut.</p></div></div></div></div>",
+    "ledtrad": "<p>Målet läggs in i kön före det tas ut. Sökningen är klar först vid uttaget.</p>",
+    "spelIntro": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 326\" role=\"img\" aria-label=\"Sökträd med S överst. S har A och B. A har C och D. B har E. C har M. D har F. E har G. Målet är M.\" style=\"width:100%;max-width:260px;height:auto\"><title>Sökträd med S överst. S har A och B. A har C och D. B har E. C har M. D har F. E har G. Målet är M.</title><line x1=\"127\" y1=\"34\" x2=\"75\" y2=\"112\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"127\" y1=\"34\" x2=\"180\" y2=\"112\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"75\" y1=\"112\" x2=\"40\" y2=\"190\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"75\" y1=\"112\" x2=\"110\" y2=\"190\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"180\" y1=\"112\" x2=\"180\" y2=\"190\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"40\" y1=\"190\" x2=\"40\" y2=\"268\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"110\" y1=\"190\" x2=\"110\" y2=\"268\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"180\" y1=\"190\" x2=\"180\" y2=\"268\" stroke=\"#64748b\" stroke-width=\"2\"/><circle cx=\"40\" cy=\"268\" r=\"18\" fill=\"#d94343\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><text x=\"40\" y=\"274\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">M</text><circle cx=\"40\" cy=\"190\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"40\" y=\"196\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">C</text><circle cx=\"110\" cy=\"268\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"110\" y=\"274\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">F</text><circle cx=\"110\" cy=\"190\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"110\" y=\"196\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">D</text><circle cx=\"75\" cy=\"112\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"118\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">A</text><circle cx=\"180\" cy=\"268\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"180\" y=\"274\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">G</text><circle cx=\"180\" cy=\"190\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"180\" y=\"196\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">E</text><circle cx=\"180\" cy=\"112\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"180\" y=\"118\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">B</text><circle cx=\"127\" cy=\"34\" r=\"18\" fill=\"#22a05a\" stroke=\"#14532d\" stroke-width=\"2\"/><text x=\"127\" y=\"40\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">S</text><rect x=\"20\" y=\"300\" width=\"14\" height=\"14\" fill=\"#22a05a\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"41\" y=\"312\" font-size=\"14\" fill=\"#111827\">Start</text><rect x=\"110\" y=\"300\" width=\"14\" height=\"14\" fill=\"#d94343\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"131\" y=\"312\" font-size=\"14\" fill=\"#111827\">Mål</text></svg><p>På en skattjakt leder varje lapp till nya gömställen. Trädet visar gömställena, och skatten ligger i M. Laget söker med BFS. Barnen läggs in från vänster till höger. Ett gömställe läggs i kön när lappen som pekar dit hittas, och det undersöks när det tas ut ur kön.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Vilket gömställe tas ut ur kön i samma steg som M läggs in?</p>",
+        "ledtrad": "<p>En nod läggs i kön när dess förälder tas ut.</p>",
+        "alternativ": [
+          {
+            "txt": "Gömstället C",
+            "ratt": true,
+            "kommentar": "M är barn till C. M läggs in när C tas ut och undersöks."
+          },
+          {
+            "txt": "Gömstället M",
+            "ratt": false,
+            "kommentar": "M kan inte tas ut i samma steg som det läggs in. Det hamnar sist i kön."
+          },
+          {
+            "txt": "Gömstället A",
+            "ratt": false,
+            "kommentar": "När A tas ut läggs C och D in. M ligger ett steg längre ned."
+          },
+          {
+            "txt": "Gömstället S",
+            "ratt": false,
+            "kommentar": "S lägger bara in A och B."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Gömstället C",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">M:s förälder</p><p>M sitter under C i trädet.</p></li><li><p class=\"facit-rubrik\">Barnen läggs in när föräldern tas ut</p><p>När C tas ut läggs C:s barn M in sist i kön.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Gömstället C.</p><ul><li><strong>Gömstället C:</strong> M är barn till C. M läggs in när C tas ut och undersöks.</li><li><strong>Gömstället M:</strong> M kan inte tas ut i samma steg som det läggs in. Det hamnar sist i kön.</li><li><strong>Gömstället A:</strong> När A tas ut läggs C och D in. M ligger ett steg längre ned.</li><li><strong>Gömstället S:</strong> S lägger bara in A och B.</li></ul></div>"
+      },
+      {
+        "fraga": "<p>Hur många gömställen tas ut ur kön, räknat med S och M?</p>",
+        "ledtrad": "<p>Skriv kön efter varje uttag och fortsätt tills M tas ut, inte bara tills M läggs in.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "numeriskt",
+        "rättSvar": 7,
+        "tolerans": 0,
+        "svarFormat": "numeriskt",
+        "svarEnhet": null,
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kön steg för steg</p><p>S lägger in A och B. A lägger in C och D. B lägger in E. C lägger in M. Kön är nu D, E, M.</p></li><li><p class=\"facit-rubrik\">M måste vänta på sin tur</p><p>D och E står före M och tas ut först. Sedan tas M ut och sökningen stoppar.</p></li><li><p class=\"facit-rubrik\">Räkna uttagen</p><p>S, A, B, C, D, E och M ger 7 uttag.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7.</p></div>"
+      },
+      {
+        "fraga": "<p>Vilka gömställen ligger kvar i kön när M tas ut?</p>",
+        "ledtrad": "<p>Vilka noder läggs in medan M står och väntar i kön?</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 3,
+        "arbetsinsats": 1,
+        "niva": "C",
+        "poang": "0/1/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "kort_text",
+        "rättSvar": "F, G",
+        "tolerans": null,
+        "svarFormat": "namnmangd",
+        "svarEnhet": null,
+        "kgInstruktion": "Skriv bokstäverna, åtskilda med kommatecken.",
+        "etikett": "c",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">D och E tas ut före M</p><p>D lägger in F och E lägger in G. Båda hamnar efter M i kön.</p></li><li><p class=\"facit-rubrik\">När M tas ut</p><p>Kvar i kön: F och G.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Gömställena F och G.</p></div>"
+      },
+      {
+        "fraga": "<p>Ella säger att sökningen kan sluta redan när M läggs in i kön. Vad gör BFS?</p>",
+        "ledtrad": "<p>Tänk på i vilken ordning stegen görs: ta ut, kontrollera, lägg in barnen.</p>",
+        "alternativ": [
+          {
+            "txt": "BFS kontrollerar om en nod är målet först när noden tas ut",
+            "ratt": true,
+            "kommentar": "Algoritmen tar ut en nod, kontrollerar om den är målet och lägger annars in dess barn. Därför är lösningen hittad först när M tas ut."
+          },
+          {
+            "txt": "BFS slutar när målet läggs in i kön",
+            "ratt": false,
+            "kommentar": "M upptäcks när C tas ut, men BFS kontrollerar målet först vid uttaget."
+          },
+          {
+            "txt": "BFS undersöker alltid hela trädet",
+            "ratt": false,
+            "kommentar": "BFS stoppar när målet tas ut. F och G ligger kvar i kön och undersöks aldrig."
+          },
+          {
+            "txt": "BFS kontrollerar målet när föräldern läggs in",
+            "ratt": false,
+            "kommentar": "C läggs in när A tas ut. Då vet sökningen ingenting om M än."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "BFS kontrollerar om en nod är målet först när noden tas ut",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "d",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stegen i sökningen</p><p>Ta ut en nod, kontrollera om den är målet, lägg annars in dess barn i kön. Upprepa tills målet tas ut eller kön är tom.</p></li><li><p class=\"facit-rubrik\">Därför väntar BFS</p><p>M kontrolleras först när den tas ut. Det sker efter D och E.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> BFS kontrollerar om en nod är målet först när noden tas ut.</p><ul><li><strong>BFS kontrollerar om en nod är målet först när noden tas ut:</strong> Algoritmen tar ut en nod, kontrollerar om den är målet och lägger annars in dess barn. Därför är lösningen hittad först när M tas ut.</li><li><strong>BFS slutar när målet läggs in i kön:</strong> M upptäcks när C tas ut, men BFS kontrollerar målet först vid uttaget.</li><li><strong>BFS undersöker alltid hela trädet:</strong> BFS stoppar när målet tas ut. F och G ligger kvar i kön och undersöks aldrig.</li><li><strong>BFS kontrollerar målet när föräldern läggs in:</strong> C läggs in när A tas ut. Då vet sökningen ingenting om M än.</li></ul></div>"
+      }
+    ],
+    "svarFormat": [
+      null,
+      "numeriskt",
+      "namnmangd",
+      null
+    ],
+    "svarEnhet": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ]
+  },
+  {
+    "id": "1.131",
+    "kap": 2,
+    "omr": "dfs",
+    "niva": "E",
+    "poang": "3/0/0",
+    "familj": "DFS i träd och grafer",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "Utgången Q",
+      "S, B, F, Q",
+      "DFS hittar inte alltid den kortaste vägen"
+    ],
+    "tolerans": [
+      null,
+      null,
+      null
+    ],
+    "t": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 326\" role=\"img\" aria-label=\"Sökträd med S överst. S har P och B. P har C och D. B har E och F. F har G och Q. Målen är P och Q.\" style=\"width:100%;max-width:360px;height:auto\"><title>Sökträd med S överst. S har P och B. P har C och D. B har E och F. F har G och Q. Målen är P och Q.</title><line x1=\"153\" y1=\"34\" x2=\"75\" y2=\"112\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"153\" y1=\"34\" x2=\"232\" y2=\"112\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"75\" y1=\"112\" x2=\"40\" y2=\"190\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"75\" y1=\"112\" x2=\"110\" y2=\"190\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"232\" y1=\"112\" x2=\"180\" y2=\"190\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"232\" y1=\"112\" x2=\"285\" y2=\"190\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"285\" y1=\"190\" x2=\"250\" y2=\"268\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"285\" y1=\"190\" x2=\"320\" y2=\"268\" stroke=\"#64748b\" stroke-width=\"2\"/><circle cx=\"40\" cy=\"190\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"40\" y=\"196\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">C</text><circle cx=\"110\" cy=\"190\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"110\" y=\"196\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">D</text><circle cx=\"75\" cy=\"112\" r=\"18\" fill=\"#d94343\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><text x=\"75\" y=\"118\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">P</text><circle cx=\"180\" cy=\"190\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"180\" y=\"196\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">E</text><circle cx=\"250\" cy=\"268\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"250\" y=\"274\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">G</text><circle cx=\"320\" cy=\"268\" r=\"18\" fill=\"#d94343\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><text x=\"320\" y=\"274\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">Q</text><circle cx=\"285\" cy=\"190\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"285\" y=\"196\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">F</text><circle cx=\"232\" cy=\"112\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"232\" y=\"118\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">B</text><circle cx=\"153\" cy=\"34\" r=\"18\" fill=\"#22a05a\" stroke=\"#14532d\" stroke-width=\"2\"/><text x=\"153\" y=\"40\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">S</text><rect x=\"20\" y=\"300\" width=\"14\" height=\"14\" fill=\"#22a05a\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"41\" y=\"312\" font-size=\"14\" fill=\"#111827\">Start</text><rect x=\"110\" y=\"300\" width=\"14\" height=\"14\" fill=\"#d94343\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"131\" y=\"312\" font-size=\"14\" fill=\"#111827\">Mål</text></svg><p>En figur i ett datorspel letar efter en utgång. Trädet visar rummen, och P och Q är två utgångar. Spelet söker med DFS och en stack. Barnen läggs in från vänster till höger. Sökningen stoppar när en utgång tas ut.</p><p>a) Vilken utgång hittar DFS?</p><p>b) Vilken väg hittar DFS? Skriv rummen från S till utgången.</p><p>c) Jämför vägen som DFS hittar med vägen från S till P. Vad visar jämförelsen om DFS?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">S tas ut</p><p>P och sedan B läggs in. B ligger överst.</p></li><li><p class=\"facit-rubrik\">Höger gren först</p><p>B tas ut och lägger in E och F. F ligger överst, tas ut och lägger in G och Q. Q ligger överst och tas ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Utgången Q.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Följ grenen bakåt</p><p>Q lades in av F, F av B och B av S.</p></li><li><p class=\"facit-rubrik\">Vägen</p><p>S → B → F → Q, tre steg.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> S, B, F, Q.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför vägarna</p><p>S → P har ett steg. S → B → F → Q har tre.</p></li><li><p class=\"facit-rubrik\">Varför DFS missar P</p><p>P ligger under B i stacken. DFS hittar Q innan den backar till P.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> DFS hittar inte alltid den kortaste vägen.</p></div></div></div></div>",
+    "ledtrad": "<p>DFS följer grenen som ligger överst i stacken så långt det går innan den backar.</p>",
+    "spelIntro": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 326\" role=\"img\" aria-label=\"Sökträd med S överst. S har P och B. P har C och D. B har E och F. F har G och Q. Målen är P och Q.\" style=\"width:100%;max-width:360px;height:auto\"><title>Sökträd med S överst. S har P och B. P har C och D. B har E och F. F har G och Q. Målen är P och Q.</title><line x1=\"153\" y1=\"34\" x2=\"75\" y2=\"112\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"153\" y1=\"34\" x2=\"232\" y2=\"112\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"75\" y1=\"112\" x2=\"40\" y2=\"190\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"75\" y1=\"112\" x2=\"110\" y2=\"190\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"232\" y1=\"112\" x2=\"180\" y2=\"190\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"232\" y1=\"112\" x2=\"285\" y2=\"190\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"285\" y1=\"190\" x2=\"250\" y2=\"268\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"285\" y1=\"190\" x2=\"320\" y2=\"268\" stroke=\"#64748b\" stroke-width=\"2\"/><circle cx=\"40\" cy=\"190\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"40\" y=\"196\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">C</text><circle cx=\"110\" cy=\"190\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"110\" y=\"196\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">D</text><circle cx=\"75\" cy=\"112\" r=\"18\" fill=\"#d94343\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><text x=\"75\" y=\"118\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">P</text><circle cx=\"180\" cy=\"190\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"180\" y=\"196\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">E</text><circle cx=\"250\" cy=\"268\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"250\" y=\"274\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">G</text><circle cx=\"320\" cy=\"268\" r=\"18\" fill=\"#d94343\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><text x=\"320\" y=\"274\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">Q</text><circle cx=\"285\" cy=\"190\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"285\" y=\"196\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">F</text><circle cx=\"232\" cy=\"112\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"232\" y=\"118\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">B</text><circle cx=\"153\" cy=\"34\" r=\"18\" fill=\"#22a05a\" stroke=\"#14532d\" stroke-width=\"2\"/><text x=\"153\" y=\"40\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">S</text><rect x=\"20\" y=\"300\" width=\"14\" height=\"14\" fill=\"#22a05a\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"41\" y=\"312\" font-size=\"14\" fill=\"#111827\">Start</text><rect x=\"110\" y=\"300\" width=\"14\" height=\"14\" fill=\"#d94343\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"131\" y=\"312\" font-size=\"14\" fill=\"#111827\">Mål</text></svg><p>En figur i ett datorspel letar efter en utgång. Trädet visar rummen, och P och Q är två utgångar. Spelet söker med DFS och en stack. Barnen läggs in från vänster till höger. Sökningen stoppar när en utgång tas ut.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Vilken utgång hittar DFS?</p>",
+        "ledtrad": "<p>Vilket av S:s barn hamnar överst i stacken?</p>",
+        "alternativ": [
+          {
+            "txt": "Utgången Q",
+            "ratt": true,
+            "kommentar": "B läggs in efter P och ligger överst. DFS följer B:s gren ned till Q."
+          },
+          {
+            "txt": "Utgången P",
+            "ratt": false,
+            "kommentar": "P läggs in före B och hamnar under B i stacken. P tas aldrig ut."
+          },
+          {
+            "txt": "Båda utgångarna",
+            "ratt": false,
+            "kommentar": "Sökningen stoppar vid den första utgången som tas ut."
+          },
+          {
+            "txt": "Ingen av utgångarna",
+            "ratt": false,
+            "kommentar": "Q nås längs den högra grenen."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Utgången Q",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">S tas ut</p><p>P och sedan B läggs in. B ligger överst.</p></li><li><p class=\"facit-rubrik\">Höger gren först</p><p>B tas ut och lägger in E och F. F ligger överst, tas ut och lägger in G och Q. Q ligger överst och tas ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Utgången Q.</p><ul><li><strong>Utgången Q:</strong> B läggs in efter P och ligger överst. DFS följer B:s gren ned till Q.</li><li><strong>Utgången P:</strong> P läggs in före B och hamnar under B i stacken. P tas aldrig ut.</li><li><strong>Båda utgångarna:</strong> Sökningen stoppar vid den första utgången som tas ut.</li><li><strong>Ingen av utgångarna:</strong> Q nås längs den högra grenen.</li></ul></div>"
+      },
+      {
+        "fraga": "<p>Vilken väg hittar DFS? Skriv rummen från S till utgången.</p>",
+        "ledtrad": "<p>Gå bakåt från utgången: vilket rum lade in den i stacken?</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "kort_text",
+        "rättSvar": "S, B, F, Q",
+        "tolerans": null,
+        "svarFormat": "namnordning",
+        "svarEnhet": null,
+        "kgInstruktion": "Skriv bokstäverna i ordning, åtskilda med kommatecken.",
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Följ grenen bakåt</p><p>Q lades in av F, F av B och B av S.</p></li><li><p class=\"facit-rubrik\">Vägen</p><p>S → B → F → Q, tre steg.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> S, B, F, Q.</p></div>"
+      },
+      {
+        "fraga": "<p>Jämför vägen som DFS hittar med vägen från S till P. Vad visar jämförelsen om DFS?</p>",
+        "ledtrad": "<p>Jämför antalet steg till P med antalet steg i vägen som DFS hittar.</p>",
+        "alternativ": [
+          {
+            "txt": "DFS hittar inte alltid den kortaste vägen",
+            "ratt": true,
+            "kommentar": "DFS följer en gren hela vägen ned. Ett mål högre upp i en annan gren kan bli liggande."
+          },
+          {
+            "txt": "DFS hittar alltid den kortaste vägen",
+            "ratt": false,
+            "kommentar": "Här är vägen till P ett steg, men DFS hittar en väg med tre steg."
+          },
+          {
+            "txt": "DFS hittar alltid målet längst till höger",
+            "ratt": false,
+            "kommentar": "DFS tar den gren som ligger överst i stacken. Ett mål längre ned i en högergren hittas bara om grenen nås först."
+          },
+          {
+            "txt": "DFS tar alltid ut färre noder än BFS",
+            "ratt": false,
+            "kommentar": "BFS skulle ta ut S och sedan P, alltså bara två noder."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "DFS hittar inte alltid den kortaste vägen",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "c",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför vägarna</p><p>S → P har ett steg. S → B → F → Q har tre.</p></li><li><p class=\"facit-rubrik\">Varför DFS missar P</p><p>P ligger under B i stacken. DFS hittar Q innan den backar till P.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> DFS hittar inte alltid den kortaste vägen.</p><ul><li><strong>DFS hittar inte alltid den kortaste vägen:</strong> DFS följer en gren hela vägen ned. Ett mål högre upp i en annan gren kan bli liggande.</li><li><strong>DFS hittar alltid den kortaste vägen:</strong> Här är vägen till P ett steg, men DFS hittar en väg med tre steg.</li><li><strong>DFS hittar alltid målet längst till höger:</strong> DFS tar den gren som ligger överst i stacken. Ett mål längre ned i en högergren hittas bara om grenen nås först.</li><li><strong>DFS tar alltid ut färre noder än BFS:</strong> BFS skulle ta ut S och sedan P, alltså bara två noder.</li></ul></div>"
+      }
+    ],
+    "svarFormat": [
+      null,
+      "namnordning",
+      null
+    ],
+    "svarEnhet": [
+      null,
+      null,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "1.132",
+    "kap": 2,
+    "omr": "dfs",
+    "niva": "C",
+    "poang": "2/1/0",
+    "familj": "DFS i träd och grafer",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "Mappen B",
+      "S, B, F, E, A, D, M",
+      2
+    ],
+    "tolerans": [
+      null,
+      null,
+      0
+    ],
+    "t": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 326\" role=\"img\" aria-label=\"Sökträd med S överst. S har A och B. A har C och D. B har E och F. D har M. Målet är M.\" style=\"width:100%;max-width:290px;height:auto\"><title>Sökträd med S överst. S har A och B. A har C och D. B har E och F. D har M. Målet är M.</title><line x1=\"145\" y1=\"34\" x2=\"75\" y2=\"112\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"145\" y1=\"34\" x2=\"215\" y2=\"112\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"75\" y1=\"112\" x2=\"40\" y2=\"190\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"75\" y1=\"112\" x2=\"110\" y2=\"190\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"215\" y1=\"112\" x2=\"180\" y2=\"190\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"215\" y1=\"112\" x2=\"250\" y2=\"190\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"110\" y1=\"190\" x2=\"110\" y2=\"268\" stroke=\"#64748b\" stroke-width=\"2\"/><circle cx=\"40\" cy=\"190\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"40\" y=\"196\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">C</text><circle cx=\"110\" cy=\"268\" r=\"18\" fill=\"#d94343\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><text x=\"110\" y=\"274\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">M</text><circle cx=\"110\" cy=\"190\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"110\" y=\"196\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">D</text><circle cx=\"75\" cy=\"112\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"118\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">A</text><circle cx=\"180\" cy=\"190\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"180\" y=\"196\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">E</text><circle cx=\"250\" cy=\"190\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"250\" y=\"196\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">F</text><circle cx=\"215\" cy=\"112\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"215\" y=\"118\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">B</text><circle cx=\"145\" cy=\"34\" r=\"18\" fill=\"#22a05a\" stroke=\"#14532d\" stroke-width=\"2\"/><text x=\"145\" y=\"40\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">S</text><rect x=\"20\" y=\"300\" width=\"14\" height=\"14\" fill=\"#22a05a\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"41\" y=\"312\" font-size=\"14\" fill=\"#111827\">Start</text><rect x=\"110\" y=\"300\" width=\"14\" height=\"14\" fill=\"#d94343\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"131\" y=\"312\" font-size=\"14\" fill=\"#111827\">Mål</text></svg><p>Trädet visar mapparna på ett USB-minne. Ett program letar efter en bild som ligger i mappen M. Det söker med DFS och en stack. Barnen läggs in från vänster till höger. Sökningen stoppar när M tas ut.</p><p>a) Vilken mapp tas ut direkt efter S?</p><p>b) I vilken ordning tas mapparna ut, fram till och med M?</p><p>c) Hur många färre mappar tas ut om barnen i stället läggs in från höger till vänster?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">S tas ut</p><p>A och sedan B läggs i stacken.</p></li><li><p class=\"facit-rubrik\">Överst ligger B</p><p>Den som läggs in sist tas ut först.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Mappen B.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Höger gren</p><p>B lägger in E och F. F tas ut, sedan E. De har inga undermappar.</p></li><li><p class=\"facit-rubrik\">Tillbaka till A</p><p>A tas ut och lägger in C och D. D ligger överst och lägger in M.</p></li><li><p class=\"facit-rubrik\">M</p><p>M tas ut och sökningen stoppar. C tas aldrig ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> S, B, F, E, A, D, M.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vänster gren först</p><p>Nu ligger det vänstra barnet överst. Uttagen blir S, A, C, D, M.</p></li><li><p class=\"facit-rubrik\">Jämför</p><p>Från vänster till höger: 7 uttag. Från höger till vänster: 5 uttag. Skillnaden är 2.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div></div></div></div>",
+    "ledtrad": "<p>I vilken ordning barnen läggs i stacken avgör vilken gren DFS följer först.</p>",
+    "spelIntro": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 326\" role=\"img\" aria-label=\"Sökträd med S överst. S har A och B. A har C och D. B har E och F. D har M. Målet är M.\" style=\"width:100%;max-width:290px;height:auto\"><title>Sökträd med S överst. S har A och B. A har C och D. B har E och F. D har M. Målet är M.</title><line x1=\"145\" y1=\"34\" x2=\"75\" y2=\"112\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"145\" y1=\"34\" x2=\"215\" y2=\"112\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"75\" y1=\"112\" x2=\"40\" y2=\"190\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"75\" y1=\"112\" x2=\"110\" y2=\"190\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"215\" y1=\"112\" x2=\"180\" y2=\"190\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"215\" y1=\"112\" x2=\"250\" y2=\"190\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"110\" y1=\"190\" x2=\"110\" y2=\"268\" stroke=\"#64748b\" stroke-width=\"2\"/><circle cx=\"40\" cy=\"190\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"40\" y=\"196\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">C</text><circle cx=\"110\" cy=\"268\" r=\"18\" fill=\"#d94343\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><text x=\"110\" y=\"274\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">M</text><circle cx=\"110\" cy=\"190\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"110\" y=\"196\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">D</text><circle cx=\"75\" cy=\"112\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"118\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">A</text><circle cx=\"180\" cy=\"190\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"180\" y=\"196\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">E</text><circle cx=\"250\" cy=\"190\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"250\" y=\"196\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">F</text><circle cx=\"215\" cy=\"112\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"215\" y=\"118\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">B</text><circle cx=\"145\" cy=\"34\" r=\"18\" fill=\"#22a05a\" stroke=\"#14532d\" stroke-width=\"2\"/><text x=\"145\" y=\"40\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">S</text><rect x=\"20\" y=\"300\" width=\"14\" height=\"14\" fill=\"#22a05a\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"41\" y=\"312\" font-size=\"14\" fill=\"#111827\">Start</text><rect x=\"110\" y=\"300\" width=\"14\" height=\"14\" fill=\"#d94343\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"131\" y=\"312\" font-size=\"14\" fill=\"#111827\">Mål</text></svg><p>Trädet visar mapparna på ett USB-minne. Ett program letar efter en bild som ligger i mappen M. Det söker med DFS och en stack. Barnen läggs in från vänster till höger. Sökningen stoppar när M tas ut.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Vilken mapp tas ut direkt efter S?</p>",
+        "ledtrad": "<p>I en stack tas den nod ut som lades in sist.</p>",
+        "alternativ": [
+          {
+            "txt": "Mappen B",
+            "ratt": true,
+            "kommentar": "A läggs in först och B sist. B ligger överst och tas ut först."
+          },
+          {
+            "txt": "Mappen A",
+            "ratt": false,
+            "kommentar": "A läggs in först och hamnar under B."
+          },
+          {
+            "txt": "Mappen C",
+            "ratt": false,
+            "kommentar": "C läggs in först när A tas ut."
+          },
+          {
+            "txt": "Mappen F",
+            "ratt": false,
+            "kommentar": "F är barn till B och läggs in först när B tas ut."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Mappen B",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">S tas ut</p><p>A och sedan B läggs i stacken.</p></li><li><p class=\"facit-rubrik\">Överst ligger B</p><p>Den som läggs in sist tas ut först.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Mappen B.</p><ul><li><strong>Mappen B:</strong> A läggs in först och B sist. B ligger överst och tas ut först.</li><li><strong>Mappen A:</strong> A läggs in först och hamnar under B.</li><li><strong>Mappen C:</strong> C läggs in först när A tas ut.</li><li><strong>Mappen F:</strong> F är barn till B och läggs in först när B tas ut.</li></ul></div>"
+      },
+      {
+        "fraga": "<p>I vilken ordning tas mapparna ut, fram till och med M?</p>",
+        "ledtrad": "<p>Skriv stacken efter varje uttag. Den högra mappen ligger alltid överst.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "kort_text",
+        "rättSvar": "S, B, F, E, A, D, M",
+        "tolerans": null,
+        "svarFormat": "namnordning",
+        "svarEnhet": null,
+        "kgInstruktion": "Skriv bokstäverna i ordning, åtskilda med kommatecken.",
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Höger gren</p><p>B lägger in E och F. F tas ut, sedan E. De har inga undermappar.</p></li><li><p class=\"facit-rubrik\">Tillbaka till A</p><p>A tas ut och lägger in C och D. D ligger överst och lägger in M.</p></li><li><p class=\"facit-rubrik\">M</p><p>M tas ut och sökningen stoppar. C tas aldrig ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> S, B, F, E, A, D, M.</p></div>"
+      },
+      {
+        "fraga": "<p>Hur många färre mappar tas ut om barnen i stället läggs in från höger till vänster?</p>",
+        "ledtrad": "<p>Gör om sökningen med den vänstra mappen överst och räkna uttagen i båda sökningarna.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 3,
+        "arbetsinsats": 1,
+        "niva": "C",
+        "poang": "0/1/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "numeriskt",
+        "rättSvar": 2,
+        "tolerans": 0,
+        "svarFormat": "numeriskt",
+        "svarEnhet": null,
+        "etikett": "c",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vänster gren först</p><p>Nu ligger det vänstra barnet överst. Uttagen blir S, A, C, D, M.</p></li><li><p class=\"facit-rubrik\">Jämför</p><p>Från vänster till höger: 7 uttag. Från höger till vänster: 5 uttag. Skillnaden är 2.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div>"
+      }
+    ],
+    "svarFormat": [
+      null,
+      "namnordning",
+      "numeriskt"
+    ],
+    "svarEnhet": [
+      null,
+      null,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "1.133",
+    "kap": 2,
+    "omr": "dfs",
+    "niva": "C",
+    "poang": "2/1/0",
+    "familj": "DFS i träd och grafer",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "A, B, C, D, E, F, G",
+      "A, C, G, F, B, E, D",
+      "BFS, med 4 sidor"
+    ],
+    "tolerans": [
+      null,
+      null,
+      null
+    ],
+    "t": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 248\" role=\"img\" aria-label=\"Sökträd med A överst. A har B och C. B har D och E. C har F och G.\" style=\"width:100%;max-width:290px;height:auto\"><title>Sökträd med A överst. A har B och C. B har D och E. C har F och G.</title><line x1=\"145\" y1=\"34\" x2=\"75\" y2=\"112\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"145\" y1=\"34\" x2=\"215\" y2=\"112\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"75\" y1=\"112\" x2=\"40\" y2=\"190\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"75\" y1=\"112\" x2=\"110\" y2=\"190\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"215\" y1=\"112\" x2=\"180\" y2=\"190\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"215\" y1=\"112\" x2=\"250\" y2=\"190\" stroke=\"#64748b\" stroke-width=\"2\"/><circle cx=\"40\" cy=\"190\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"40\" y=\"196\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">D</text><circle cx=\"110\" cy=\"190\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"110\" y=\"196\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">E</text><circle cx=\"75\" cy=\"112\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"118\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">B</text><circle cx=\"180\" cy=\"190\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"180\" y=\"196\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">F</text><circle cx=\"250\" cy=\"190\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"250\" y=\"196\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">G</text><circle cx=\"215\" cy=\"112\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"215\" y=\"118\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">C</text><circle cx=\"145\" cy=\"34\" r=\"18\" fill=\"#22a05a\" stroke=\"#14532d\" stroke-width=\"2\"/><text x=\"145\" y=\"40\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">A</text><rect x=\"20\" y=\"222\" width=\"14\" height=\"14\" fill=\"#22a05a\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"41\" y=\"234\" font-size=\"14\" fill=\"#111827\">Start</text></svg><p>En sökmotor följer länkar för att hitta alla sidor på en webbplats. Trädet visar sidorna, och A är startsidan. Hela trädet söks igenom, en gång med BFS och en gång med DFS. Barnen läggs in från vänster till höger.</p><p>a) I vilken ordning tar BFS ut sidorna?</p><p>b) I vilken ordning tar DFS ut sidorna?</p><p>c) Vilken av sökningarna har som mest flest sidor i kön eller stacken samtidigt?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nivå för nivå</p><p>Först A, sedan sidorna på nästa nivå, B och C, och sist D, E, F och G.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A, B, C, D, E, F, G.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A tas ut</p><p>B och sedan C läggs i stacken. C ligger överst.</p></li><li><p class=\"facit-rubrik\">Höger gren</p><p>C lägger in F och G. G tas ut, sedan F.</p></li><li><p class=\"facit-rubrik\">Vänster gren</p><p>B tas ut och lägger in D och E. E tas ut, sedan D.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A, C, G, F, B, E, D.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">BFS</p><p>Kön blir B, C, sedan C, D, E och sist D, E, F, G. Som mest 4.</p></li><li><p class=\"facit-rubrik\">DFS</p><p>Stacken blir B, C, sedan B, F, G. Som mest 3.</p></li><li><p class=\"facit-rubrik\">Slutsats</p><p>BFS måste hålla en hel nivå i kön. I breda träd kräver BFS mer minne.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> BFS, med 4 sidor.</p></div></div></div></div>",
+    "ledtrad": "<p>BFS tar ut sidorna nivå för nivå. DFS följer en gren i taget och börjar med den som ligger överst i stacken.</p>",
+    "spelIntro": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 248\" role=\"img\" aria-label=\"Sökträd med A överst. A har B och C. B har D och E. C har F och G.\" style=\"width:100%;max-width:290px;height:auto\"><title>Sökträd med A överst. A har B och C. B har D och E. C har F och G.</title><line x1=\"145\" y1=\"34\" x2=\"75\" y2=\"112\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"145\" y1=\"34\" x2=\"215\" y2=\"112\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"75\" y1=\"112\" x2=\"40\" y2=\"190\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"75\" y1=\"112\" x2=\"110\" y2=\"190\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"215\" y1=\"112\" x2=\"180\" y2=\"190\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"215\" y1=\"112\" x2=\"250\" y2=\"190\" stroke=\"#64748b\" stroke-width=\"2\"/><circle cx=\"40\" cy=\"190\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"40\" y=\"196\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">D</text><circle cx=\"110\" cy=\"190\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"110\" y=\"196\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">E</text><circle cx=\"75\" cy=\"112\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"118\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">B</text><circle cx=\"180\" cy=\"190\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"180\" y=\"196\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">F</text><circle cx=\"250\" cy=\"190\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"250\" y=\"196\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">G</text><circle cx=\"215\" cy=\"112\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"215\" y=\"118\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">C</text><circle cx=\"145\" cy=\"34\" r=\"18\" fill=\"#22a05a\" stroke=\"#14532d\" stroke-width=\"2\"/><text x=\"145\" y=\"40\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">A</text><rect x=\"20\" y=\"222\" width=\"14\" height=\"14\" fill=\"#22a05a\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"41\" y=\"234\" font-size=\"14\" fill=\"#111827\">Start</text></svg><p>En sökmotor följer länkar för att hitta alla sidor på en webbplats. Trädet visar sidorna, och A är startsidan. Hela trädet söks igenom, en gång med BFS och en gång med DFS. Barnen läggs in från vänster till höger.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>I vilken ordning tar BFS ut sidorna?</p>",
+        "ledtrad": "<p>BFS tar ut en hel nivå innan den går vidare till nästa.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "kort_text",
+        "rättSvar": "A, B, C, D, E, F, G",
+        "tolerans": null,
+        "svarFormat": "namnordning",
+        "svarEnhet": null,
+        "kgInstruktion": "Skriv bokstäverna i ordning, åtskilda med kommatecken.",
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nivå för nivå</p><p>Först A, sedan sidorna på nästa nivå, B och C, och sist D, E, F och G.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A, B, C, D, E, F, G.</p></div>"
+      },
+      {
+        "fraga": "<p>I vilken ordning tar DFS ut sidorna?</p>",
+        "ledtrad": "<p>Lägg barnen i stacken från vänster till höger. Vilken sida ligger överst?</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "kort_text",
+        "rättSvar": "A, C, G, F, B, E, D",
+        "tolerans": null,
+        "svarFormat": "namnordning",
+        "svarEnhet": null,
+        "kgInstruktion": "Skriv bokstäverna i ordning, åtskilda med kommatecken.",
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A tas ut</p><p>B och sedan C läggs i stacken. C ligger överst.</p></li><li><p class=\"facit-rubrik\">Höger gren</p><p>C lägger in F och G. G tas ut, sedan F.</p></li><li><p class=\"facit-rubrik\">Vänster gren</p><p>B tas ut och lägger in D och E. E tas ut, sedan D.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A, C, G, F, B, E, D.</p></div>"
+      },
+      {
+        "fraga": "<p>Vilken av sökningarna har som mest flest sidor i kön eller stacken samtidigt?</p>",
+        "ledtrad": "<p>Skriv kön och stacken efter varje uttag och räkna hur många sidor som väntar.</p>",
+        "alternativ": [
+          {
+            "txt": "BFS, med 4 sidor",
+            "ratt": true,
+            "kommentar": "När C har tagits ut väntar D, E, F och G i kön."
+          },
+          {
+            "txt": "DFS, med 4 sidor",
+            "ratt": false,
+            "kommentar": "Stacken har som mest 3 sidor: B, F och G."
+          },
+          {
+            "txt": "Båda har lika många",
+            "ratt": false,
+            "kommentar": "BFS har som mest 4 sidor i kön, DFS 3 i stacken."
+          },
+          {
+            "txt": "DFS, med 7 sidor",
+            "ratt": false,
+            "kommentar": "Alla sju sidorna ligger aldrig i stacken samtidigt. Sidor som tas ut försvinner ur den."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 3,
+        "arbetsinsats": 1,
+        "niva": "C",
+        "poang": "0/1/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "BFS, med 4 sidor",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "c",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">BFS</p><p>Kön blir B, C, sedan C, D, E och sist D, E, F, G. Som mest 4.</p></li><li><p class=\"facit-rubrik\">DFS</p><p>Stacken blir B, C, sedan B, F, G. Som mest 3.</p></li><li><p class=\"facit-rubrik\">Slutsats</p><p>BFS måste hålla en hel nivå i kön. I breda träd kräver BFS mer minne.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> BFS, med 4 sidor.</p><ul><li><strong>BFS, med 4 sidor:</strong> När C har tagits ut väntar D, E, F och G i kön.</li><li><strong>DFS, med 4 sidor:</strong> Stacken har som mest 3 sidor: B, F och G.</li><li><strong>Båda har lika många:</strong> BFS har som mest 4 sidor i kön, DFS 3 i stacken.</li><li><strong>DFS, med 7 sidor:</strong> Alla sju sidorna ligger aldrig i stacken samtidigt. Sidor som tas ut försvinner ur den.</li></ul></div>"
+      }
+    ],
+    "svarFormat": [
+      "namnordning",
+      "namnordning",
+      null
+    ],
+    "svarEnhet": [
+      null,
+      null,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "1.134",
+    "kap": 2,
+    "omr": "bfs",
+    "niva": "C",
+    "poang": "2/1/0",
+    "familj": "BFS i träd och grafer",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "S, A, B, C, D, E, Q",
+      2,
+      "Nej, BFS tar ut alla lägen med färre drag först"
+    ],
+    "tolerans": [
+      null,
+      0,
+      null
+    ],
+    "t": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 326\" role=\"img\" aria-label=\"Sökträd med S överst. S har A och B. A har C och D. B har E och Q. C har P. Målen är P och Q.\" style=\"width:100%;max-width:290px;height:auto\"><title>Sökträd med S överst. S har A och B. A har C och D. B har E och Q. C har P. Målen är P och Q.</title><line x1=\"145\" y1=\"34\" x2=\"75\" y2=\"112\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"145\" y1=\"34\" x2=\"215\" y2=\"112\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"75\" y1=\"112\" x2=\"40\" y2=\"190\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"75\" y1=\"112\" x2=\"110\" y2=\"190\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"215\" y1=\"112\" x2=\"180\" y2=\"190\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"215\" y1=\"112\" x2=\"250\" y2=\"190\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"40\" y1=\"190\" x2=\"40\" y2=\"268\" stroke=\"#64748b\" stroke-width=\"2\"/><circle cx=\"40\" cy=\"268\" r=\"18\" fill=\"#d94343\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><text x=\"40\" y=\"274\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">P</text><circle cx=\"40\" cy=\"190\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"40\" y=\"196\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">C</text><circle cx=\"110\" cy=\"190\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"110\" y=\"196\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">D</text><circle cx=\"75\" cy=\"112\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"118\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">A</text><circle cx=\"180\" cy=\"190\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"180\" y=\"196\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">E</text><circle cx=\"250\" cy=\"190\" r=\"18\" fill=\"#d94343\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><text x=\"250\" y=\"196\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">Q</text><circle cx=\"215\" cy=\"112\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"215\" y=\"118\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">B</text><circle cx=\"145\" cy=\"34\" r=\"18\" fill=\"#22a05a\" stroke=\"#14532d\" stroke-width=\"2\"/><text x=\"145\" y=\"40\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">S</text><rect x=\"20\" y=\"300\" width=\"14\" height=\"14\" fill=\"#22a05a\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"41\" y=\"312\" font-size=\"14\" fill=\"#111827\">Start</text><rect x=\"110\" y=\"300\" width=\"14\" height=\"14\" fill=\"#d94343\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"131\" y=\"312\" font-size=\"14\" fill=\"#111827\">Mål</text></svg><p>Trädet visar drag i ett pussel. Varje kant är ett drag, och P och Q är två olika lösningar. Pusslet söks med BFS. Barnen läggs in från vänster till höger. Sökningen stoppar när en lösning tas ut.</p><p>a) I vilken ordning tas noderna ut ur kön?</p><p>b) Hur många drag har lösningen som BFS hittar?</p><p>c) Kan det finnas en lösning med färre drag än den som BFS hittar?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett drag</p><p>S lägger in A och B.</p></li><li><p class=\"facit-rubrik\">Två drag</p><p>A lägger in C och D. B lägger in E och Q.</p></li><li><p class=\"facit-rubrik\">Tre drag</p><p>C tas ut och lägger in P sist i kön. D och E tas ut, och sedan Q.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> S, A, B, C, D, E, Q.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Följ lösningen bakåt</p><p>Q lades in av B, och B av S.</p></li><li><p class=\"facit-rubrik\">Räkna dragen</p><p>S → B → Q är 2 drag.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nivåer</p><p>Q ligger på nivå 2 och P på nivå 3.</p></li><li><p class=\"facit-rubrik\">Ordningen i kön</p><p>Q läggs in när B tas ut. P läggs in senare, när C tas ut. Q står därför före P.</p></li><li><p class=\"facit-rubrik\">Slutsats</p><p>När Q tas ut har alla lägen ett och två drag bort redan tagits ut. Ingen lösning med färre drag kan ha missats.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, BFS tar ut alla lägen med färre drag först.</p></div></div></div></div>",
+    "ledtrad": "<p>BFS provar först alla lägen ett drag bort, sedan alla två drag bort och så vidare.</p>",
+    "spelIntro": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 326\" role=\"img\" aria-label=\"Sökträd med S överst. S har A och B. A har C och D. B har E och Q. C har P. Målen är P och Q.\" style=\"width:100%;max-width:290px;height:auto\"><title>Sökträd med S överst. S har A och B. A har C och D. B har E och Q. C har P. Målen är P och Q.</title><line x1=\"145\" y1=\"34\" x2=\"75\" y2=\"112\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"145\" y1=\"34\" x2=\"215\" y2=\"112\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"75\" y1=\"112\" x2=\"40\" y2=\"190\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"75\" y1=\"112\" x2=\"110\" y2=\"190\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"215\" y1=\"112\" x2=\"180\" y2=\"190\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"215\" y1=\"112\" x2=\"250\" y2=\"190\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"40\" y1=\"190\" x2=\"40\" y2=\"268\" stroke=\"#64748b\" stroke-width=\"2\"/><circle cx=\"40\" cy=\"268\" r=\"18\" fill=\"#d94343\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><text x=\"40\" y=\"274\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">P</text><circle cx=\"40\" cy=\"190\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"40\" y=\"196\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">C</text><circle cx=\"110\" cy=\"190\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"110\" y=\"196\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">D</text><circle cx=\"75\" cy=\"112\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"75\" y=\"118\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">A</text><circle cx=\"180\" cy=\"190\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"180\" y=\"196\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">E</text><circle cx=\"250\" cy=\"190\" r=\"18\" fill=\"#d94343\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><text x=\"250\" y=\"196\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">Q</text><circle cx=\"215\" cy=\"112\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"215\" y=\"118\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">B</text><circle cx=\"145\" cy=\"34\" r=\"18\" fill=\"#22a05a\" stroke=\"#14532d\" stroke-width=\"2\"/><text x=\"145\" y=\"40\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">S</text><rect x=\"20\" y=\"300\" width=\"14\" height=\"14\" fill=\"#22a05a\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"41\" y=\"312\" font-size=\"14\" fill=\"#111827\">Start</text><rect x=\"110\" y=\"300\" width=\"14\" height=\"14\" fill=\"#d94343\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"131\" y=\"312\" font-size=\"14\" fill=\"#111827\">Mål</text></svg><p>Trädet visar drag i ett pussel. Varje kant är ett drag, och P och Q är två olika lösningar. Pusslet söks med BFS. Barnen läggs in från vänster till höger. Sökningen stoppar när en lösning tas ut.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>I vilken ordning tas noderna ut ur kön?</p>",
+        "ledtrad": "<p>Ta ut alla noder på en nivå innan du går vidare till nästa.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "kort_text",
+        "rättSvar": "S, A, B, C, D, E, Q",
+        "tolerans": null,
+        "svarFormat": "namnordning",
+        "svarEnhet": null,
+        "kgInstruktion": "Skriv bokstäverna i ordning, åtskilda med kommatecken.",
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett drag</p><p>S lägger in A och B.</p></li><li><p class=\"facit-rubrik\">Två drag</p><p>A lägger in C och D. B lägger in E och Q.</p></li><li><p class=\"facit-rubrik\">Tre drag</p><p>C tas ut och lägger in P sist i kön. D och E tas ut, och sedan Q.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> S, A, B, C, D, E, Q.</p></div>"
+      },
+      {
+        "fraga": "<p>Hur många drag har lösningen som BFS hittar?</p>",
+        "ledtrad": "<p>Hur många kanter ligger mellan S och lösningen som tas ut?</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "numeriskt",
+        "rättSvar": 2,
+        "tolerans": 0,
+        "svarFormat": "numeriskt",
+        "svarEnhet": null,
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Följ lösningen bakåt</p><p>Q lades in av B, och B av S.</p></li><li><p class=\"facit-rubrik\">Räkna dragen</p><p>S → B → Q är 2 drag.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div>"
+      },
+      {
+        "fraga": "<p>Kan det finnas en lösning med färre drag än den som BFS hittar?</p>",
+        "ledtrad": "<p>Hur många drag från S ligger P och Q?</p>",
+        "alternativ": [
+          {
+            "txt": "Nej, BFS tar ut alla lägen med färre drag först",
+            "ratt": true,
+            "kommentar": "Q nås efter två drag och P efter tre. BFS tar ut alla noder med två drag före dem med tre."
+          },
+          {
+            "txt": "Ja, P ligger i den vänstra grenen och borde ha valts",
+            "ratt": false,
+            "kommentar": "A och C tas ut före B:s barn, men det är avståndet till S, inte grenen, som avgör. P ligger tre drag bort."
+          },
+          {
+            "txt": "Ja, BFS stoppar innan den har sett alla lösningar",
+            "ratt": false,
+            "kommentar": "BFS stoppar vid den första lösningen, men alla lägen med färre drag har redan tagits ut då."
+          },
+          {
+            "txt": "Nej, BFS jämför alla lösningar och väljer den bästa",
+            "ratt": false,
+            "kommentar": "BFS jämför ingenting. Den stoppar vid den första lösningen som tas ut, och den har minst antal drag eftersom BFS söker nivå för nivå."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 3,
+        "arbetsinsats": 1,
+        "niva": "C",
+        "poang": "0/1/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Nej, BFS tar ut alla lägen med färre drag först",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "c",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nivåer</p><p>Q ligger på nivå 2 och P på nivå 3.</p></li><li><p class=\"facit-rubrik\">Ordningen i kön</p><p>Q läggs in när B tas ut. P läggs in senare, när C tas ut. Q står därför före P.</p></li><li><p class=\"facit-rubrik\">Slutsats</p><p>När Q tas ut har alla lägen ett och två drag bort redan tagits ut. Ingen lösning med färre drag kan ha missats.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, BFS tar ut alla lägen med färre drag först.</p><ul><li><strong>Nej, BFS tar ut alla lägen med färre drag först:</strong> Q nås efter två drag och P efter tre. BFS tar ut alla noder med två drag före dem med tre.</li><li><strong>Ja, P ligger i den vänstra grenen och borde ha valts:</strong> A och C tas ut före B:s barn, men det är avståndet till S, inte grenen, som avgör. P ligger tre drag bort.</li><li><strong>Ja, BFS stoppar innan den har sett alla lösningar:</strong> BFS stoppar vid den första lösningen, men alla lägen med färre drag har redan tagits ut då.</li><li><strong>Nej, BFS jämför alla lösningar och väljer den bästa:</strong> BFS jämför ingenting. Den stoppar vid den första lösningen som tas ut, och den har minst antal drag eftersom BFS söker nivå för nivå.</li></ul></div>"
+      }
+    ],
+    "svarFormat": [
+      "namnordning",
+      "numeriskt",
+      null
+    ],
+    "svarEnhet": [
+      null,
+      null,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "1.135",
+    "kap": 2,
+    "omr": "dfs",
+    "niva": "E",
+    "poang": "3/0/0",
+    "familj": "DFS i träd och grafer",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "När S tas ut",
+      "S, B, D, C, M",
+      3
+    ],
+    "tolerans": [
+      null,
+      null,
+      0
+    ],
+    "t": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 248\" role=\"img\" aria-label=\"Sökträd med S överst. S har M och B. B har C och D. Målet är M.\" style=\"width:100%;max-width:260px;height:auto\"><title>Sökträd med S överst. S har M och B. B har C och D. Målet är M.</title><line x1=\"92\" y1=\"34\" x2=\"40\" y2=\"112\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"92\" y1=\"34\" x2=\"145\" y2=\"112\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"145\" y1=\"112\" x2=\"110\" y2=\"190\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"145\" y1=\"112\" x2=\"180\" y2=\"190\" stroke=\"#64748b\" stroke-width=\"2\"/><circle cx=\"40\" cy=\"112\" r=\"18\" fill=\"#d94343\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><text x=\"40\" y=\"118\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">M</text><circle cx=\"110\" cy=\"190\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"110\" y=\"196\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">C</text><circle cx=\"180\" cy=\"190\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"180\" y=\"196\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">D</text><circle cx=\"145\" cy=\"112\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"145\" y=\"118\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">B</text><circle cx=\"92\" cy=\"34\" r=\"18\" fill=\"#22a05a\" stroke=\"#14532d\" stroke-width=\"2\"/><text x=\"92\" y=\"40\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">S</text><rect x=\"20\" y=\"222\" width=\"14\" height=\"14\" fill=\"#22a05a\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"41\" y=\"234\" font-size=\"14\" fill=\"#111827\">Start</text><rect x=\"110\" y=\"222\" width=\"14\" height=\"14\" fill=\"#d94343\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"131\" y=\"234\" font-size=\"14\" fill=\"#111827\">Mål</text></svg><p>En hjälte i ett datorspel letar efter en nyckel. Trädet visar rummen, och nyckeln ligger i M. Spelet söker med DFS och en stack. Barnen läggs in från vänster till höger. Ett rum undersöks när det tas ut ur stacken.</p><p>a) När läggs M in i stacken?</p><p>b) I vilken ordning tas rummen ut, fram till och med M?</p><p>c) Hur många rum tas ut efter att M har lagts in men innan M tas ut?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">S:s barn</p><p>S har barnen M och B. Båda läggs in när S tas ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> När S tas ut.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">S tas ut</p><p>M och sedan B läggs in. B ligger överst.</p></li><li><p class=\"facit-rubrik\">B:s gren</p><p>B lägger in C och D. D tas ut, sedan C.</p></li><li><p class=\"facit-rubrik\">Sist M</p><p>Nu ligger bara M kvar. M tas ut och sökningen stoppar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> S, B, D, C, M.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mellan inlägg och uttag</p><p>B, D och C tas ut medan M ligger kvar längst ned.</p></li><li><p class=\"facit-rubrik\">Räkna</p><p>3 rum.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3.</p></div></div></div></div>",
+    "ledtrad": "<p>I en stack får en nod som läggs in tidigt vänta tills allt som läggs ovanpå den har tagits ut.</p>",
+    "spelIntro": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 248\" role=\"img\" aria-label=\"Sökträd med S överst. S har M och B. B har C och D. Målet är M.\" style=\"width:100%;max-width:260px;height:auto\"><title>Sökträd med S överst. S har M och B. B har C och D. Målet är M.</title><line x1=\"92\" y1=\"34\" x2=\"40\" y2=\"112\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"92\" y1=\"34\" x2=\"145\" y2=\"112\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"145\" y1=\"112\" x2=\"110\" y2=\"190\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"145\" y1=\"112\" x2=\"180\" y2=\"190\" stroke=\"#64748b\" stroke-width=\"2\"/><circle cx=\"40\" cy=\"112\" r=\"18\" fill=\"#d94343\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><text x=\"40\" y=\"118\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">M</text><circle cx=\"110\" cy=\"190\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"110\" y=\"196\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">C</text><circle cx=\"180\" cy=\"190\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"180\" y=\"196\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">D</text><circle cx=\"145\" cy=\"112\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"145\" y=\"118\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#111827\">B</text><circle cx=\"92\" cy=\"34\" r=\"18\" fill=\"#22a05a\" stroke=\"#14532d\" stroke-width=\"2\"/><text x=\"92\" y=\"40\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">S</text><rect x=\"20\" y=\"222\" width=\"14\" height=\"14\" fill=\"#22a05a\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"41\" y=\"234\" font-size=\"14\" fill=\"#111827\">Start</text><rect x=\"110\" y=\"222\" width=\"14\" height=\"14\" fill=\"#d94343\" stroke=\"#334155\" stroke-width=\"0.8\"/><text x=\"131\" y=\"234\" font-size=\"14\" fill=\"#111827\">Mål</text></svg><p>En hjälte i ett datorspel letar efter en nyckel. Trädet visar rummen, och nyckeln ligger i M. Spelet söker med DFS och en stack. Barnen läggs in från vänster till höger. Ett rum undersöks när det tas ut ur stacken.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>När läggs M in i stacken?</p>",
+        "ledtrad": "<p>Vilket rum är förälder till M?</p>",
+        "alternativ": [
+          {
+            "txt": "När S tas ut",
+            "ratt": true,
+            "kommentar": "M är barn till S och läggs in när S tas ut."
+          },
+          {
+            "txt": "När B tas ut",
+            "ratt": false,
+            "kommentar": "B lägger in sina egna barn C och D."
+          },
+          {
+            "txt": "När C tas ut",
+            "ratt": false,
+            "kommentar": "C har inga barn och lägger inte in något."
+          },
+          {
+            "txt": "Först när alla andra rum är undersökta",
+            "ratt": false,
+            "kommentar": "M läggs in tidigt. Det är uttaget som dröjer."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "När S tas ut",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">S:s barn</p><p>S har barnen M och B. Båda läggs in när S tas ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> När S tas ut.</p><ul><li><strong>När S tas ut:</strong> M är barn till S och läggs in när S tas ut.</li><li><strong>När B tas ut:</strong> B lägger in sina egna barn C och D.</li><li><strong>När C tas ut:</strong> C har inga barn och lägger inte in något.</li><li><strong>Först när alla andra rum är undersökta:</strong> M läggs in tidigt. Det är uttaget som dröjer.</li></ul></div>"
+      },
+      {
+        "fraga": "<p>I vilken ordning tas rummen ut, fram till och med M?</p>",
+        "ledtrad": "<p>Skriv stacken efter varje uttag. Vilket rum ligger längst ned?</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "kort_text",
+        "rättSvar": "S, B, D, C, M",
+        "tolerans": null,
+        "svarFormat": "namnordning",
+        "svarEnhet": null,
+        "kgInstruktion": "Skriv bokstäverna i ordning, åtskilda med kommatecken.",
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">S tas ut</p><p>M och sedan B läggs in. B ligger överst.</p></li><li><p class=\"facit-rubrik\">B:s gren</p><p>B lägger in C och D. D tas ut, sedan C.</p></li><li><p class=\"facit-rubrik\">Sist M</p><p>Nu ligger bara M kvar. M tas ut och sökningen stoppar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> S, B, D, C, M.</p></div>"
+      },
+      {
+        "fraga": "<p>Hur många rum tas ut efter att M har lagts in men innan M tas ut?</p>",
+        "ledtrad": "<p>Räkna uttagen mellan steget då M läggs in och steget då M tas ut.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "numeriskt",
+        "rättSvar": 3,
+        "tolerans": 0,
+        "svarFormat": "numeriskt",
+        "svarEnhet": null,
+        "etikett": "c",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mellan inlägg och uttag</p><p>B, D och C tas ut medan M ligger kvar längst ned.</p></li><li><p class=\"facit-rubrik\">Räkna</p><p>3 rum.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3.</p></div>"
+      }
+    ],
+    "svarFormat": [
+      null,
+      "namnordning",
+      "numeriskt"
+    ],
+    "svarEnhet": [
+      null,
+      null,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
     "id": "2.01",
     "kap": 2,
     "omr": "astar_varden",
@@ -56335,6 +57226,124 @@ window.BANKAI = [
     "svarEtiketter": [
       "a",
       "b"
+    ]
+  },
+  {
+    "id": "2.218",
+    "kap": 2,
+    "omr": "prioritetsko",
+    "niva": "E",
+    "poang": "3/0/0",
+    "familj": "Uttag ur en prioritetskö",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "A, B, C, D, E",
+      "C, E, D, B, A",
+      "C, D, A, B, E"
+    ],
+    "tolerans": [
+      null,
+      null,
+      null
+    ],
+    "t": "<p>Utskriftsjobben A (2), B (3) och C (1) skickas till en skrivare i den ordningen. Talet inom parentes är jobbets prioritet. Skrivaren skriver ut ett jobb. Sedan kommer D (1) och E (4), och skrivaren skriver ut resten. Samma jobb skickas till tre skrivare som sparar dem på olika sätt.</p><p>a) I vilken ordning skriver en skrivare med en FIFO-kö ut jobben?</p><p>b) I vilken ordning skriver en skrivare med en stack ut jobben?</p><p>c) I vilken ordning skriver en skrivare med en prioritetskö ut jobben, där lägst tal skrivs ut först?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Först in, först ut</p><p>Jobben skrivs ut i den ordning de kom: A, B, C, D, E. Prioriteten spelar ingen roll.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A, B, C, D, E.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första utskriften</p><p>C kom sist av A, B och C och skrivs ut först.</p></li><li><p class=\"facit-rubrik\">D och E läggs överst</p><p>Stacken är A, B, D, E nerifrån och upp. Jobben tas ut uppifrån: E, D, B, A.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> C, E, D, B, A.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första utskriften</p><p>Av A (2), B (3) och C (1) har C lägst tal.</p></li><li><p class=\"facit-rubrik\">D och E kommer</p><p>Kvar är A (2), B (3), D (1) och E (4). De skrivs ut i ordningen D, A, B, E.</p></li><li><p class=\"facit-rubrik\">Lägg märke till D</p><p>D kom efter A och B men går före dem, eftersom D har lägst tal.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> C, D, A, B, E.</p></div></div></div></div>",
+    "ledtrad": "<p>Samma jobb kommer i samma ordning. Det är bara sättet att välja nästa jobb som skiljer.</p>",
+    "spelIntro": "<p>Utskriftsjobben A (2), B (3) och C (1) skickas till en skrivare i den ordningen. Talet inom parentes är jobbets prioritet. Skrivaren skriver ut ett jobb. Sedan kommer D (1) och E (4), och skrivaren skriver ut resten. Samma jobb skickas till tre skrivare som sparar dem på olika sätt.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>I vilken ordning skriver en skrivare med en FIFO-kö ut jobben?</p>",
+        "ledtrad": "<p>I en FIFO-kö går det jobb först som har väntat längst.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "kort_text",
+        "rättSvar": "A, B, C, D, E",
+        "tolerans": null,
+        "svarFormat": "namnordning",
+        "svarEnhet": null,
+        "kgInstruktion": "Skriv bokstäverna i ordning, åtskilda med kommatecken.",
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Först in, först ut</p><p>Jobben skrivs ut i den ordning de kom: A, B, C, D, E. Prioriteten spelar ingen roll.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A, B, C, D, E.</p></div>"
+      },
+      {
+        "fraga": "<p>I vilken ordning skriver en skrivare med en stack ut jobben?</p>",
+        "ledtrad": "<p>I en stack går det jobb först som kom in senast.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "kort_text",
+        "rättSvar": "C, E, D, B, A",
+        "tolerans": null,
+        "svarFormat": "namnordning",
+        "svarEnhet": null,
+        "kgInstruktion": "Skriv bokstäverna i ordning, åtskilda med kommatecken.",
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första utskriften</p><p>C kom sist av A, B och C och skrivs ut först.</p></li><li><p class=\"facit-rubrik\">D och E läggs överst</p><p>Stacken är A, B, D, E nerifrån och upp. Jobben tas ut uppifrån: E, D, B, A.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> C, E, D, B, A.</p></div>"
+      },
+      {
+        "fraga": "<p>I vilken ordning skriver en skrivare med en prioritetskö ut jobben, där lägst tal skrivs ut först?</p>",
+        "ledtrad": "<p>Leta varje gång upp jobbet med lägst tal bland dem som väntar.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "kort_text",
+        "rättSvar": "C, D, A, B, E",
+        "tolerans": null,
+        "svarFormat": "namnordning",
+        "svarEnhet": null,
+        "kgInstruktion": "Skriv bokstäverna i ordning, åtskilda med kommatecken.",
+        "etikett": "c",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första utskriften</p><p>Av A (2), B (3) och C (1) har C lägst tal.</p></li><li><p class=\"facit-rubrik\">D och E kommer</p><p>Kvar är A (2), B (3), D (1) och E (4). De skrivs ut i ordningen D, A, B, E.</p></li><li><p class=\"facit-rubrik\">Lägg märke till D</p><p>D kom efter A och B men går före dem, eftersom D har lägst tal.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> C, D, A, B, E.</p></div>"
+      }
+    ],
+    "svarFormat": [
+      "namnordning",
+      "namnordning",
+      "namnordning"
+    ],
+    "svarEnhet": [
+      null,
+      null,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c"
     ]
   },
   {

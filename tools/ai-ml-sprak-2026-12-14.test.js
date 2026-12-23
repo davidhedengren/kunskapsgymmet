@@ -1,6 +1,6 @@
 // AI-banken, maskininlärning: språkgranskning 2026-12-14 (tools/ai-ml-sprak-2026-12-14.py,
 // agent/AI_ML_SPRAK_2026-12-14.md). Mallfraser, maskinellt sammansatta kNN-kommentarer och
-// AI1-främmande begrepp i 4.96–4.111 ska inte komma tillbaka. Svaren är oförändrade.
+// AI1-främmande begrepp i 4.96–4.161 ska inte komma tillbaka. Svaren är oförändrade.
 const test = require('node:test');
 const a = require('node:assert/strict');
 const fs = require('fs');
@@ -35,9 +35,9 @@ test('inledningar och papperstext', () => {
   a.match(q('4.13').spelDelar[2].rättSvar, /både barn och vuxna, kvinnor och män/);
 });
 
-test('4.96–4.111: AI1-begrepp, kommentarer till alternativen och oförändrade svar', () => {
+test('4.96–4.161: AI1-begrepp, kommentarer till alternativen och oförändrade svar', () => {
   const nya = ml.filter(u => +u.id.split('.')[1] >= 96);
-  a.equal(nya.length, 16);
+  a.equal(nya.length, 66);
   const text = JSON.stringify(nya);
   for (const s of ['esidual', 'validering', 'derivata', 'förlust', 'η', 'gradienten', 'utsignal', 'Svar</strong>'])
     a.ok(!text.includes(s), s);

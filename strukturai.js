@@ -18,6 +18,8 @@ window.OMRAI = {
   },
   "3": {
     "ml_grunder": "Grunder i maskininlärning",
+    "beslutstrad": "Beslutsträd",
+    "logistisk_regression": "Logistisk regression",
     "klassmatris": "Klassificeringsmatris och utvärdering",
     "regression": "Linjär regression och gradientnedstigning",
     "knn_kmeans": "kNN och k-means",

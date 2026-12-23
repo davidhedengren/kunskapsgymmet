@@ -85053,5 +85053,1413 @@ window.BANKAI = [
     "miniräknare": false,
     "självrättning": true,
     "rättSvar": 4
+  },
+  {
+    "id": "4.112",
+    "kap": 3,
+    "omr": "beslutstrad",
+    "familj": "Följ ett beslutsträd",
+    "t": "<p>I ett spel sorterar ett beslutsträd bilder av apor.</p><p>1. Är munnen öppen? Ja → bits. Nej → gå till fråga 2.</p><p>2. Bär apan något? Ja → bits inte. Nej → gå till fråga 3.</p><p>3. Är något öga öppet? Ja → bits. Nej → bits inte.</p><p>Apan har öppen mun och bär en banan. Vad svarar trädet?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första frågan räcker</p><p>Redan vid första frågan är svaret ja. Då stannar du där.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bits.</p><ul><li><strong>Bits:</strong> Trädet ger det svaret efter 1 fråga.</li><li><strong>Bits inte:</strong> Bananen spelar bara roll om munnen är stängd.</li><li><strong>Det går inte att avgöra:</strong> Du har all information fram till och med fråga 1.</li></ul></div>",
+    "ledtrad": "<p>Börja med munnen. Stanna så fort du ser ett svar.</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "begrepp"
+    ],
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "alternativ",
+    "tolerans": null,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": null,
+    "visaAlternativ": true,
+    "alternativ": [
+      {
+        "txt": "Bits",
+        "ratt": true,
+        "kommentar": "Trädet ger det svaret efter 1 fråga."
+      },
+      {
+        "txt": "Bits inte",
+        "ratt": false,
+        "kommentar": "Bananen spelar bara roll om munnen är stängd."
+      },
+      {
+        "txt": "Det går inte att avgöra",
+        "ratt": false,
+        "kommentar": "Du har all information fram till och med fråga 1."
+      }
+    ]
+  },
+  {
+    "id": "4.113",
+    "kap": 3,
+    "omr": "beslutstrad",
+    "familj": "Följ ett beslutsträd",
+    "t": "<p>I ett spel sorterar ett beslutsträd bilder av apor.</p><p>1. Är munnen öppen? Ja → bits. Nej → gå till fråga 2.</p><p>2. Bär apan något? Ja → bits inte. Nej → gå till fråga 3.</p><p>3. Är något öga öppet? Ja → bits. Nej → bits inte.</p><p>Apan har stängd mun, bär en boll och har båda ögonen öppna. Vad svarar trädet?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Följ vägen till fråga 2</p><p>Följ nej vid munnen och ja vid bollen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bits inte.</p><ul><li><strong>Det går inte att avgöra:</strong> Du har all information fram till och med fråga 2.</li><li><strong>Bits:</strong> Trädet ger ett svar innan du kommer till ögonen.</li><li><strong>Bits inte:</strong> Trädet ger det svaret efter 2 frågor.</li></ul></div>",
+    "ledtrad": "<p>Börja med munnen. Stanna så fort du ser ett svar.</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "begrepp"
+    ],
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "alternativ",
+    "tolerans": null,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": null,
+    "visaAlternativ": true,
+    "alternativ": [
+      {
+        "txt": "Det går inte att avgöra",
+        "ratt": false,
+        "kommentar": "Du har all information fram till och med fråga 2."
+      },
+      {
+        "txt": "Bits",
+        "ratt": false,
+        "kommentar": "Trädet ger ett svar innan du kommer till ögonen."
+      },
+      {
+        "txt": "Bits inte",
+        "ratt": true,
+        "kommentar": "Trädet ger det svaret efter 2 frågor."
+      }
+    ]
+  },
+  {
+    "id": "4.114",
+    "kap": 3,
+    "omr": "beslutstrad",
+    "familj": "Följ ett beslutsträd",
+    "t": "<p>I ett spel sorterar ett beslutsträd bilder av apor.</p><p>1. Är munnen öppen? Ja → bits. Nej → gå till fråga 2.</p><p>2. Bär apan något? Ja → bits inte. Nej → gå till fråga 3.</p><p>3. Är något öga öppet? Ja → bits. Nej → bits inte.</p><p>Apan har stängd mun och bär inget. Ett öga är öppet. Vad svarar trädet?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Följ vägen till fråga 3</p><p>Du får nej, nej och sedan ja. Det räcker att ett öga är öppet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bits.</p><ul><li><strong>Bits:</strong> Trädet ger det svaret efter 3 frågor.</li><li><strong>Bits inte:</strong> Båda ögonen behöver inte vara öppna.</li><li><strong>Det går inte att avgöra:</strong> Du har all information fram till och med fråga 3.</li></ul></div>",
+    "ledtrad": "<p>Börja med munnen. Stanna så fort du ser ett svar.</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "begrepp"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "alternativ",
+    "tolerans": null,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": null,
+    "visaAlternativ": true,
+    "alternativ": [
+      {
+        "txt": "Bits",
+        "ratt": true,
+        "kommentar": "Trädet ger det svaret efter 3 frågor."
+      },
+      {
+        "txt": "Bits inte",
+        "ratt": false,
+        "kommentar": "Båda ögonen behöver inte vara öppna."
+      },
+      {
+        "txt": "Det går inte att avgöra",
+        "ratt": false,
+        "kommentar": "Du har all information fram till och med fråga 3."
+      }
+    ]
+  },
+  {
+    "id": "4.115",
+    "kap": 3,
+    "omr": "beslutstrad",
+    "familj": "Följ ett beslutsträd",
+    "t": "<p>I ett spel sorterar ett beslutsträd bilder av apor.</p><p>1. Är munnen öppen? Ja → bits. Nej → gå till fråga 2.</p><p>2. Bär apan något? Ja → bits inte. Nej → gå till fråga 3.</p><p>3. Är något öga öppet? Ja → bits. Nej → bits inte.</p><p>Apan har stängd mun, bär inget och blundar. Vad svarar trädet?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Följ vägen till fråga 3</p><p>Du får nej på alla tre frågorna.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bits inte.</p><ul><li><strong>Det går inte att avgöra:</strong> Du har all information fram till och med fråga 3.</li><li><strong>Bits:</strong> På sista frågan ger bara ett öppet öga ett ja.</li><li><strong>Bits inte:</strong> Trädet ger det svaret efter 3 frågor.</li></ul></div>",
+    "ledtrad": "<p>Börja med munnen. Stanna så fort du ser ett svar.</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "begrepp"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "alternativ",
+    "tolerans": null,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": null,
+    "visaAlternativ": true,
+    "alternativ": [
+      {
+        "txt": "Det går inte att avgöra",
+        "ratt": false,
+        "kommentar": "Du har all information fram till och med fråga 3."
+      },
+      {
+        "txt": "Bits",
+        "ratt": false,
+        "kommentar": "På sista frågan ger bara ett öppet öga ett ja."
+      },
+      {
+        "txt": "Bits inte",
+        "ratt": true,
+        "kommentar": "Trädet ger det svaret efter 3 frågor."
+      }
+    ]
+  },
+  {
+    "id": "4.116",
+    "kap": 3,
+    "omr": "beslutstrad",
+    "familj": "Följ ett beslutsträd",
+    "t": "<p>I ett spel sorterar ett beslutsträd bilder av apor.</p><p>1. Är munnen öppen? Ja → bits. Nej → gå till fråga 2.</p><p>2. Bär apan något? Ja → bits inte. Nej → gå till fråga 3.</p><p>3. Är något öga öppet? Ja → bits. Nej → bits inte.</p><p>En apa har stängd mun och bär en väska. Hur många frågor behöver trädet ställa?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stanna vid väskan</p><p>Svaret är nej på första frågan och ja på andra. Där får du beslutet ”bits inte”.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div>",
+    "ledtrad": "<p>Räkna bara frågorna på apans väg.</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "procedur"
+    ],
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "tolerans": 0,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": 2
+  },
+  {
+    "id": "4.117",
+    "kap": 3,
+    "omr": "beslutstrad",
+    "familj": "Följ ett beslutsträd",
+    "t": "<p>I ett spel sorterar ett beslutsträd bilder av apor.</p><p>1. Är munnen öppen? Ja → bits. Nej → gå till fråga 2.</p><p>2. Bär apan något? Ja → bits inte. Nej → gå till fråga 3.</p><p>3. Är något öga öppet? Ja → bits. Nej → bits inte.</p><p>Hur många olika vägar genom trädet slutar med ”bits”?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två möjliga slut</p><p>Öppen mun ger ”bits” direkt. Stängd mun, tomma händer och minst ett öppet öga ger också ”bits”.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div>",
+    "ledtrad": "<p>Leta efter alla slut med samma svar.</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "procedur"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "tolerans": 0,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": 2
+  },
+  {
+    "id": "4.118",
+    "kap": 3,
+    "omr": "beslutstrad",
+    "familj": "Följ ett beslutsträd",
+    "t": "<p>Ett beslutsträd uppskattar huspriser. Hus under 80 m² får priset 2 miljoner kronor. För hus på minst 80 m² blir priset 4 miljoner med garage och 3 miljoner utan.</p><p>Vilket pris i miljoner kronor får ett hus på 65 m² med garage?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Börja med husets yta</p><p>65 är mindre än 80. Då är priset redan bestämt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div>",
+    "ledtrad": "<p>Titta på ytan först.</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "procedur"
+    ],
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "tolerans": 0,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": 2
+  },
+  {
+    "id": "4.119",
+    "kap": 3,
+    "omr": "beslutstrad",
+    "familj": "Följ ett beslutsträd",
+    "t": "<p>Ett beslutsträd uppskattar huspriser. Hus under 80 m² får priset 2 miljoner kronor. För hus på minst 80 m² blir priset 4 miljoner med garage och 3 miljoner utan.</p><p>Vilket pris i miljoner kronor får ett hus på 80 m² utan garage?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Börja med husets yta</p><p>80 är precis på gränsen. Gå vidare till frågan om garage. Huset saknar garage.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3.</p></div>",
+    "ledtrad": "<p>Titta på ytan först.</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "procedur"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "tolerans": 0,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": 3
+  },
+  {
+    "id": "4.120",
+    "kap": 3,
+    "omr": "beslutstrad",
+    "familj": "Följ ett beslutsträd",
+    "t": "<p>Ett beslutsträd uppskattar huspriser. Hus under 80 m² får priset 2 miljoner kronor. För hus på minst 80 m² blir priset 4 miljoner med garage och 3 miljoner utan.</p><p>Ett hus med garage har en yta på 120 m². Vad blir priset i miljoner kronor?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Börja med husets yta</p><p>120 är mer än 80. Huset har garage, så du följer ja-grenen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4.</p></div>",
+    "ledtrad": "<p>Titta på ytan först.</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "procedur"
+    ],
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "tolerans": 0,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": 4
+  },
+  {
+    "id": "4.121",
+    "kap": 3,
+    "omr": "beslutstrad",
+    "familj": "Följ ett beslutsträd",
+    "t": "<p>Ett beslutsträd uppskattar huspriser. Hus under 80 m² får priset 2 miljoner kronor. För hus på minst 80 m² blir priset 4 miljoner med garage och 3 miljoner utan.</p><p>Tre hus har garage. De är 75, 80 och 95 m². Hur många får priset 4 miljoner kronor?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kontrollera gränsen</p><p>Husen på 80 och 95 m² går vidare. Båda har garage.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div>",
+    "ledtrad": "<p>Vilka hus går vidare till garagefrågan?</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "procedur"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "tolerans": 0,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": 2
+  },
+  {
+    "id": "4.122",
+    "kap": 3,
+    "omr": "beslutstrad",
+    "familj": "Bygg och testa beslutsträd",
+    "t": "<p>Ett beslutsträd börjar med frågan ”Har djuret päls?”. Vad kallas den första noden i trädet?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den första frågan</p><p>Alla djur börjar i samma nod. Därifrån går grenarna åt olika håll.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Roten.</p><ul><li><strong>Ett löv:</strong> Ett löv är ett slut i trädet.</li><li><strong>Roten:</strong> Här börjar alla vägar.</li><li><strong>En gren:</strong> En gren leder från en nod till en annan.</li></ul></div>",
+    "ledtrad": "<p>Tänk på var trädet börjar.</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "begrepp"
+    ],
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "alternativ",
+    "tolerans": null,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": null,
+    "visaAlternativ": true,
+    "alternativ": [
+      {
+        "txt": "Ett löv",
+        "ratt": false,
+        "kommentar": "Ett löv är ett slut i trädet."
+      },
+      {
+        "txt": "Roten",
+        "ratt": true,
+        "kommentar": "Här börjar alla vägar."
+      },
+      {
+        "txt": "En gren",
+        "ratt": false,
+        "kommentar": "En gren leder från en nod till en annan."
+      }
+    ]
+  },
+  {
+    "id": "4.123",
+    "kap": 3,
+    "omr": "beslutstrad",
+    "familj": "Bygg och testa beslutsträd",
+    "t": "<p>Ett beslutsträd frågar om ett paket väger mer än 2 kg. Ja leder direkt till ”stort” och nej till ”litet”. Hur många löv har trädet?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna sluten</p><p>”Stort” och ”litet” är var sitt löv. Frågan är trädets rot.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div>",
+    "ledtrad": "<p>Ett löv är en nod där vägen tar slut.</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "procedur"
+    ],
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "tolerans": 0,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": 2
+  },
+  {
+    "id": "4.124",
+    "kap": 3,
+    "omr": "beslutstrad",
+    "familj": "Bygg och testa beslutsträd",
+    "t": "<p>I ett beslutsträd följs både ja och nej på första frågan av en ny fråga. Varje ny fråga har två svar som leder till var sitt löv. Hur många löv finns det?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna båda sidorna</p><p>Det finns två löv till vänster och två till höger. Det blir 2 + 2 = 4.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4.</p></div>",
+    "ledtrad": "<p>Rita två grenar från varje fråga.</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "procedur"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "tolerans": 0,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": 4
+  },
+  {
+    "id": "4.125",
+    "kap": 3,
+    "omr": "beslutstrad",
+    "familj": "Bygg och testa beslutsträd",
+    "t": "<p>På fyra kort finns en röd cirkel, en blå cirkel, en röd fyrkant och en blå fyrkant. Båda cirklarna ger vinst. Båda fyrkanterna ger ingen vinst. Vilken egenskap räcker för att avgöra om kortet ger vinst?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sortera efter form</p><p>Varje cirkel ger vinst oavsett färg.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Formen.</p><ul><li><strong>Röd färg:</strong> Den röda fyrkanten ger ingen vinst och den röda cirkeln vinst.</li><li><strong>Blå färg:</strong> De blå korten ger olika resultat.</li><li><strong>Formen:</strong> Cirklar ger alltid vinst och fyrkanter aldrig vinst.</li></ul></div>",
+    "ledtrad": "<p>Vad har de två vinnarna gemensamt?</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "begrepp"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "alternativ",
+    "tolerans": null,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": null,
+    "visaAlternativ": true,
+    "alternativ": [
+      {
+        "txt": "Röd färg",
+        "ratt": false,
+        "kommentar": "Den röda fyrkanten ger ingen vinst och den röda cirkeln vinst."
+      },
+      {
+        "txt": "Blå färg",
+        "ratt": false,
+        "kommentar": "De blå korten ger olika resultat."
+      },
+      {
+        "txt": "Formen",
+        "ratt": true,
+        "kommentar": "Cirklar ger alltid vinst och fyrkanter aldrig vinst."
+      }
+    ]
+  },
+  {
+    "id": "4.126",
+    "kap": 3,
+    "omr": "beslutstrad",
+    "familj": "Bygg och testa beslutsträd",
+    "t": "<p>Två spelkort har samma färg och samma form. Det ena ger vinst och det andra är en nit. Kan ett beslutsträd som bara frågar om färg och form ge rätt svar för båda?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma väg genom trädet</p><p>Korten ger samma svar på varje fråga. De hamnar i samma löv trots att facit skiljer sig.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej.</p><ul><li><strong>Nej:</strong> Trädet behöver en egenskap som skiljer korten åt.</li><li><strong>Ja, om färgen kommer först:</strong> Färgen är densamma på båda korten.</li><li><strong>Ja, om formen kommer först:</strong> Båda har samma form och sedan samma färg.</li></ul></div>",
+    "ledtrad": "<p>Följ båda korten genom samma frågor.</p>",
+    "niva": "C",
+    "poang": "0/1/0",
+    "formaga": [
+      "begrepp"
+    ],
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "alternativ",
+    "tolerans": null,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": null,
+    "visaAlternativ": true,
+    "alternativ": [
+      {
+        "txt": "Nej",
+        "ratt": true,
+        "kommentar": "Trädet behöver en egenskap som skiljer korten åt."
+      },
+      {
+        "txt": "Ja, om färgen kommer först",
+        "ratt": false,
+        "kommentar": "Färgen är densamma på båda korten."
+      },
+      {
+        "txt": "Ja, om formen kommer först",
+        "ratt": false,
+        "kommentar": "Båda har samma form och sedan samma färg."
+      }
+    ]
+  },
+  {
+    "id": "4.127",
+    "kap": 3,
+    "omr": "beslutstrad",
+    "familj": "Bygg och testa beslutsträd",
+    "t": "<p>Ett beslutsträd gissar rätt på 11 av 13 nya bilder av apor. Hur många gissningar är fel?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna felen</p><p>13 − 11 = 2.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div>",
+    "ledtrad": "<p>Ta bort alla rätt från det totala antalet.</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "procedur"
+    ],
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "tolerans": 0,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": 2
+  },
+  {
+    "id": "4.128",
+    "kap": 3,
+    "omr": "beslutstrad",
+    "familj": "Bygg och testa beslutsträd",
+    "t": "<p>Ett beslutsträd svarar ”bits” för apa 1, 3 och 4. Enligt facit bits bara apa 1 och 4. Hur många apor har trädet felaktigt märkt med ”bits”?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför listorna</p><p>Apa 1 och 4 finns i båda listorna. Bara apa 3 har fått ”bits” av misstag.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1.</p></div>",
+    "ledtrad": "<p>Vilken apa finns bara i trädets lista?</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "procedur"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "tolerans": 0,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": 1
+  },
+  {
+    "id": "4.129",
+    "kap": 3,
+    "omr": "beslutstrad",
+    "familj": "Bygg och testa beslutsträd",
+    "t": "<p>Sex apor är numrerade från 1 till 6. Trädet svarar ”bits” för apa 2 och 5 och ”bits inte” för resten. Enligt facit bits apa 2, 4 och 5. Hur många av de sex svaren är rätt?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hitta skillnaden</p><p>Bara apa 4 fick fel svar. Då är 6 − 1 = 5 svar rätt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5.</p></div>",
+    "ledtrad": "<p>Kontrollera även svaren ”bits inte”.</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "procedur"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "tolerans": 0,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": 5
+  },
+  {
+    "id": "4.130",
+    "kap": 3,
+    "omr": "beslutstrad",
+    "familj": "Bygg och testa beslutsträd",
+    "t": "<p>I ett löv hamnar sju apor. Fem bits och två bits inte. Lövet måste ge samma svar för alla sju. Hur få fel kan trädet som bäst göra på de sju aporna?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Välj det vanligaste svaret</p><p>”Bits” ger två fel. ”Bits inte” ger fem fel.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div>",
+    "ledtrad": "<p>Prova båda svaren för hela gruppen.</p>",
+    "niva": "C",
+    "poang": "0/1/0",
+    "formaga": [
+      "procedur"
+    ],
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "tolerans": 0,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": 2
+  },
+  {
+    "id": "4.131",
+    "kap": 3,
+    "omr": "beslutstrad",
+    "familj": "Bygg och testa beslutsträd",
+    "t": "<p>Två beslutsträd testas på samma 13 nya bilder. Ett träd har 3 fel. Det andra har 12 rätt. Hur många fler rätt har det andra trädet?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför antalet rätt</p><p>Det första trädet har 13 − 3 = 10 rätt. Skillnaden är 12 − 10 = 2.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div>",
+    "ledtrad": "<p>Räkna först ut hur många rätt det första trädet har.</p>",
+    "niva": "C",
+    "poang": "0/1/0",
+    "formaga": [
+      "procedur"
+    ],
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "tolerans": 0,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": 2
+  },
+  {
+    "id": "4.132",
+    "kap": 3,
+    "omr": "logistisk_regression",
+    "familj": "Från sannolikhet till klass",
+    "t": "<p>En modell uppskattar sannolikheten för att ett mejl är spam till 82 %. Modellen väljer klass 1 om sannolikheten är högre än 50 %. Annars väljer den klass 0.</p><p>Vilken klass väljer modellen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför med gränsen</p><p>82 % är högre än 50 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1.</p></div>",
+    "ledtrad": "<p>Är 82 % större än 50 %?</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "procedur"
+    ],
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "tolerans": 0,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": 1
+  },
+  {
+    "id": "4.133",
+    "kap": 3,
+    "omr": "logistisk_regression",
+    "familj": "Från sannolikhet till klass",
+    "t": "<p>En modell uppskattar sannolikheten för att det blir regn till 24 %. Modellen väljer klass 1 om sannolikheten är högre än 50 %. Annars väljer den klass 0.</p><p>Vilken klass väljer modellen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför med gränsen</p><p>24 % är lägre än 50 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0.</p></div>",
+    "ledtrad": "<p>Är 24 % större än 50 %?</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "procedur"
+    ],
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "tolerans": 0,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": 0
+  },
+  {
+    "id": "4.134",
+    "kap": 3,
+    "omr": "logistisk_regression",
+    "familj": "Från sannolikhet till klass",
+    "t": "<p>En modell uppskattar sannolikheten för att ett lag vinner till 50 %. Modellen väljer klass 1 om sannolikheten är högre än 50 %. Annars väljer den klass 0.</p><p>Vilken klass väljer modellen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför med gränsen</p><p>50 % är exakt på gränsen. För klass 1 måste värdet vara högre.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0.</p></div>",
+    "ledtrad": "<p>Är 50 % större än 50 %?</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "procedur"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "tolerans": 0,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": 0
+  },
+  {
+    "id": "4.135",
+    "kap": 3,
+    "omr": "logistisk_regression",
+    "familj": "Från sannolikhet till klass",
+    "t": "<p>En modell uppskattar sannolikheten för att en buss blir sen till 51 %. Modellen väljer klass 1 om sannolikheten är högre än 50 %. Annars väljer den klass 0.</p><p>Vilken klass väljer modellen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför med gränsen</p><p>51 % är högre än 50 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1.</p></div>",
+    "ledtrad": "<p>Är 51 % större än 50 %?</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "procedur"
+    ],
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "tolerans": 0,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": 1
+  },
+  {
+    "id": "4.136",
+    "kap": 3,
+    "omr": "logistisk_regression",
+    "familj": "Från sannolikhet till klass",
+    "t": "<p>En modell uppskattar sannolikheten för att en bild visar en katt till 49 %. Modellen väljer klass 1 om sannolikheten är högre än 50 %. Annars väljer den klass 0.</p><p>Vilken klass väljer modellen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför med gränsen</p><p>49 % är lägre än 50 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0.</p></div>",
+    "ledtrad": "<p>Är 49 % större än 50 %?</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "procedur"
+    ],
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "tolerans": 0,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": 0
+  },
+  {
+    "id": "4.137",
+    "kap": 3,
+    "omr": "logistisk_regression",
+    "familj": "Från sannolikhet till klass",
+    "t": "<p>Sannolikheten för att ett paket kommer fram i tid är 0,7. Modellen väljer klass 1 om sannolikheten är högre än 0,5. Annars väljer den klass 0.</p><p>Vilken klass väljer modellen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför med gränsen</p><p>0,7 är högre än 0,5.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1.</p></div>",
+    "ledtrad": "<p>Är 0,7 större än 0,5?</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "procedur"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "tolerans": 0,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": 1
+  },
+  {
+    "id": "4.138",
+    "kap": 3,
+    "omr": "logistisk_regression",
+    "familj": "Från sannolikhet till klass",
+    "t": "<p>Sannolikheten för att en kund kommer tillbaka är 0,45. Modellen väljer klass 1 om sannolikheten är högre än 0,5. Annars väljer den klass 0.</p><p>Vilken klass väljer modellen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför med gränsen</p><p>0,45 är lägre än 0,5.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0.</p></div>",
+    "ledtrad": "<p>Är 0,45 större än 0,5?</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "procedur"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "tolerans": 0,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": 0
+  },
+  {
+    "id": "4.139",
+    "kap": 3,
+    "omr": "logistisk_regression",
+    "familj": "Från sannolikhet till klass",
+    "t": "<p>Sannolikheten för att ett frö gror är 0,5. Modellen väljer klass 1 om sannolikheten är högre än 0,5. Annars väljer den klass 0.</p><p>Vilken klass väljer modellen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför med gränsen</p><p>0,5 är exakt på gränsen. För klass 1 måste värdet vara högre.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0.</p></div>",
+    "ledtrad": "<p>Är 0,5 större än 0,5?</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "procedur"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "tolerans": 0,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": 0
+  },
+  {
+    "id": "4.140",
+    "kap": 3,
+    "omr": "logistisk_regression",
+    "familj": "Från sannolikhet till klass",
+    "t": "<p>En modell ger sannolikheten 0,8 för regn. Hur många procent är det?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från decimaltal till procent</p><p>0,8 · 100 = 80. Sannolikheten är 80 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 80 %.</p></div>",
+    "ledtrad": "<p>1 motsvarar 100 %.</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "procedur"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "tolerans": 0,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": 80,
+    "svarEnhet": "%"
+  },
+  {
+    "id": "4.141",
+    "kap": 3,
+    "omr": "logistisk_regression",
+    "familj": "Från sannolikhet till klass",
+    "t": "<p>Ett spamfilter använder logistisk regression. Det markerar mejl om sannolikheten för spam är över 50 %. Fem mejl får värdena 30 %, 50 %, 55 %, 70 % och 90 %. Hur många markeras?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hoppa över exakt 50 %</p><p>55 %, 70 % och 90 % ligger över gränsen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3.</p></div>",
+    "ledtrad": "<p>Räkna bara värden över gränsen.</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "procedur"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "tolerans": 0,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": 3
+  },
+  {
+    "id": "4.142",
+    "kap": 3,
+    "omr": "logistisk_regression",
+    "familj": "Jämför med facit",
+    "t": "<p>Modellen får frågan ”Är mejlet spam?” och svarar ja om sannolikheten är över 50 %, annars nej.</p><p>Sannolikheter för 3 mejl i ordning: 80 %, 20 %, 90 %.</p><p>Facit i samma ordning: ja, nej, ja.</p><p>Hur många svar är rätt?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför ett svar i taget</p><p>Modellen svarar ja, nej, ja. Räkna fallen 1, 2, 3.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3.</p></div>",
+    "ledtrad": "<p>Räkna både rätt ja och rätt nej.</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "procedur"
+    ],
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "tolerans": 0,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": 3
+  },
+  {
+    "id": "4.143",
+    "kap": 3,
+    "omr": "logistisk_regression",
+    "familj": "Jämför med facit",
+    "t": "<p>Modellen får frågan ”Finns det en katt på bilden?” och svarar ja om sannolikheten är över 50 %, annars nej.</p><p>Sannolikheter för 3 bilder i ordning: 10 %, 70 %, 30 %.</p><p>Facit i samma ordning: nej, nej, nej.</p><p>Hur många svar är fel?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför ett svar i taget</p><p>Modellen svarar nej, ja, nej. Räkna fall 2.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1.</p></div>",
+    "ledtrad": "<p>Var skiljer sig modellens svar från facit?</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "procedur"
+    ],
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "tolerans": 0,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": 1
+  },
+  {
+    "id": "4.144",
+    "kap": 3,
+    "omr": "logistisk_regression",
+    "familj": "Jämför med facit",
+    "t": "<p>Modellen får frågan ”Finns det en hund på bilden?” och svarar ja om sannolikheten är över 50 %, annars nej.</p><p>Sannolikheter för 4 bilder i ordning: 50 %, 60 %, 20 %, 80 %.</p><p>Facit i samma ordning: ja, ja, nej, nej.</p><p>Hur många svar är rätt?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför ett svar i taget</p><p>Modellen svarar nej, ja, nej, ja. Räkna fallen 2, 3.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div>",
+    "ledtrad": "<p>Räkna både rätt ja och rätt nej.</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "procedur"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "tolerans": 0,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": 2
+  },
+  {
+    "id": "4.145",
+    "kap": 3,
+    "omr": "logistisk_regression",
+    "familj": "Jämför med facit",
+    "t": "<p>Modellen får frågan ”Är mejlet spam?” och svarar ja om sannolikheten är över 50 %, annars nej.</p><p>Sannolikheter för 4 mejl i ordning: 40 %, 65 %, 75 %, 30 %.</p><p>Facit i samma ordning: ja, ja, ja, ja.</p><p>Hur många spammejl missar modellen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför ett svar i taget</p><p>Modellen svarar nej, ja, ja, nej. Räkna fallen 1, 4.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div>",
+    "ledtrad": "<p>Leta efter nej från modellen och ja i facit.</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "procedur"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "tolerans": 0,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": 2
+  },
+  {
+    "id": "4.146",
+    "kap": 3,
+    "omr": "logistisk_regression",
+    "familj": "Jämför med facit",
+    "t": "<p>Modellen får frågan ”Finns det en cykel på bilden?” och svarar ja om sannolikheten är över 50 %, annars nej.</p><p>Sannolikheter för 4 bilder i ordning: 95 %, 51 %, 50 %, 5 %.</p><p>Facit i samma ordning: nej, nej, ja, nej.</p><p>Hur många gånger svarar modellen ja trots att facit säger nej?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför ett svar i taget</p><p>Modellen svarar ja, ja, nej, nej. Räkna fallen 1, 2.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div>",
+    "ledtrad": "<p>Börja med de fall där modellen svarar ja.</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "procedur"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "tolerans": 0,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": 2
+  },
+  {
+    "id": "4.147",
+    "kap": 3,
+    "omr": "logistisk_regression",
+    "familj": "Jämför med facit",
+    "t": "<p>Modellen får frågan ”Finns det en boll på bilden?” och svarar ja om sannolikheten är över 50 %, annars nej.</p><p>Sannolikheter för 4 bilder i ordning: 70 %, 80 %, 30 %, 55 %.</p><p>Facit i samma ordning: ja, nej, nej, ja.</p><p>Hur många gånger svarar både modellen och facit ja?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför ett svar i taget</p><p>Modellen svarar ja, ja, nej, ja. Räkna fallen 1, 4.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div>",
+    "ledtrad": "<p>Titta först på alla ja i facit.</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "procedur"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "tolerans": 0,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": 2
+  },
+  {
+    "id": "4.148",
+    "kap": 3,
+    "omr": "logistisk_regression",
+    "familj": "Jämför med facit",
+    "t": "<p>Modellen får frågan ”Är mejlet spam?” och svarar ja om sannolikheten är över 50 %, annars nej.</p><p>Sannolikheter för 5 mejl i ordning: 80 %, 40 %, 50 %, 90 %, 25 %.</p><p>Facit i samma ordning: ja, nej, nej, ja, ja.</p><p>Hur stor är träffsäkerheten i procent?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför ett svar i taget</p><p>Modellen svarar ja, nej, nej, ja, nej. Räkna fallen 1, 2, 3, 4. Det ger 4 av 5 rätt, alltså 80 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 80 %.</p></div>",
+    "ledtrad": "<p>Träffsäkerhet heter accuracy på engelska. Dela antalet rätt med antalet svar.</p>",
+    "niva": "C",
+    "poang": "0/1/0",
+    "formaga": [
+      "procedur"
+    ],
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "tolerans": 0,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": 80,
+    "svarEnhet": "%"
+  },
+  {
+    "id": "4.149",
+    "kap": 3,
+    "omr": "logistisk_regression",
+    "familj": "Jämför med facit",
+    "t": "<p>Modellen får frågan ”Finns det en bil på bilden?” och svarar ja om sannolikheten är över 50 %, annars nej.</p><p>Sannolikheter för 5 bilder i ordning: 10 %, 90 %, 70 %, 20 %, 60 %.</p><p>Facit i samma ordning: ja, nej, ja, nej, ja.</p><p>Hur stor är träffsäkerheten i procent?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför ett svar i taget</p><p>Modellen svarar nej, ja, ja, nej, ja. Räkna fallen 3, 4, 5. Det ger 3 av 5 rätt, alltså 60 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60 %.</p></div>",
+    "ledtrad": "<p>Träffsäkerhet heter accuracy på engelska. Dela antalet rätt med antalet svar.</p>",
+    "niva": "C",
+    "poang": "0/1/0",
+    "formaga": [
+      "procedur"
+    ],
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "tolerans": 0,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": 60,
+    "svarEnhet": "%"
+  },
+  {
+    "id": "4.150",
+    "kap": 3,
+    "omr": "logistisk_regression",
+    "familj": "Jämför med facit",
+    "t": "<p>Ett filter markerar mejl om sannolikheten för spam är över 50 %. Fyra mejl får 45 %, 60 %, 70 % och 90 %. Alla fyra är spam. Hur många fler spammejl missar filtret om gränsen höjs till över 70 %?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför de två gränserna</p><p>Först missar filtret bara mejlet med 45 %. Sedan missar det även mejlen med 60 % och 70 %. Det är två fler.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div>",
+    "ledtrad": "<p>Vilka mejl slutar filtret markera?</p>",
+    "niva": "C",
+    "poang": "0/1/0",
+    "formaga": [
+      "procedur"
+    ],
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "tolerans": 0,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": 2
+  },
+  {
+    "id": "4.151",
+    "kap": 3,
+    "omr": "logistisk_regression",
+    "familj": "Jämför med facit",
+    "t": "<p>Tre bilder får sannolikheterna 40 %, 50 % och 80 % för katt. Bara den sista bilden visar en katt. Modellen svarar ja för värden över gränsen. Hur många fler fel får modellen om gränsen sänks från 50 % till 30 %?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kontrollera de nya ja-svaren</p><p>Vid 50 % blir svaren nej, nej, ja. Alla är rätt. Vid 30 % blir det tre ja. De två första är fel.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div>",
+    "ledtrad": "<p>Skriv modellens tre svar för varje gräns.</p>",
+    "niva": "C",
+    "poang": "0/1/0",
+    "formaga": [
+      "procedur"
+    ],
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "tolerans": 0,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": 2
+  },
+  {
+    "id": "4.152",
+    "kap": 3,
+    "omr": "ml_grunder",
+    "familj": "Träning, test och överanpassning",
+    "t": "<p>En kamera ska känna igen cyklar både dag och natt. Alla träningsbilder är tagna i dagsljus. Vilka bilder saknas i träningen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Täck hela dygnet</p><p>Modellen har ännu inte sett hur cyklar ser ut i mörker.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bilder tagna på natten.</p><ul><li><strong>Fler bilder mitt på dagen:</strong> Dagsljus finns redan med.</li><li><strong>Bilder tagna på natten:</strong> De visar cyklar i det ljus som saknas.</li><li><strong>Kopior av alla träningsbilder:</strong> Kopior visar samma ljus igen.</li></ul></div>",
+    "ledtrad": "<p>När ska kameran användas?</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "begrepp"
+    ],
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "alternativ",
+    "tolerans": null,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": null,
+    "visaAlternativ": true,
+    "alternativ": [
+      {
+        "txt": "Fler bilder mitt på dagen",
+        "ratt": false,
+        "kommentar": "Dagsljus finns redan med."
+      },
+      {
+        "txt": "Bilder tagna på natten",
+        "ratt": true,
+        "kommentar": "De visar cyklar i det ljus som saknas."
+      },
+      {
+        "txt": "Kopior av alla träningsbilder",
+        "ratt": false,
+        "kommentar": "Kopior visar samma ljus igen."
+      }
+    ]
+  },
+  {
+    "id": "4.153",
+    "kap": 3,
+    "omr": "ml_grunder",
+    "familj": "Träning, test och överanpassning",
+    "t": "<p>En skola vill veta hur alla elever tar sig till skolan. Bara elever vid cykelstället får svara. Vilken grupp riskerar att få för stor plats i svaren?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett snett urval</p><p>Platsen gör det lättare att få med cyklister än andra elever.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elever som cyklar.</p><ul><li><strong>Elever som cyklar:</strong> De behöver ofta gå till cykelstället.</li><li><strong>Elever som åker buss:</strong> De kan gå från hållplatsen direkt till skolan.</li><li><strong>Elever som får skjuts:</strong> De behöver sällan gå till cykelstället.</li></ul></div>",
+    "ledtrad": "<p>Vilka går oftast till cykelstället?</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "begrepp"
+    ],
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "alternativ",
+    "tolerans": null,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": null,
+    "visaAlternativ": true,
+    "alternativ": [
+      {
+        "txt": "Elever som cyklar",
+        "ratt": true,
+        "kommentar": "De behöver ofta gå till cykelstället."
+      },
+      {
+        "txt": "Elever som åker buss",
+        "ratt": false,
+        "kommentar": "De kan gå från hållplatsen direkt till skolan."
+      },
+      {
+        "txt": "Elever som får skjuts",
+        "ratt": false,
+        "kommentar": "De behöver sällan gå till cykelstället."
+      }
+    ]
+  },
+  {
+    "id": "4.154",
+    "kap": 3,
+    "omr": "ml_grunder",
+    "familj": "Träning, test och överanpassning",
+    "t": "<p>En app ska förstå tal från hela Sverige. Nästan alla röster i träningen kommer från samma stad. Hur testar du bäst om appen förstår olika dialekter?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför dialekterna</p><p>Använd nya röster och jämför hur ofta appen har rätt för varje dialekt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Låt nya personer med olika dialekter läsa samma text.</p><ul><li><strong>Spela upp samma röst flera gånger:</strong> Då hör appen bara en dialekt.</li><li><strong>Ändra volymen på en inspelning:</strong> Volymen ändras men dialekten är densamma.</li><li><strong>Låt nya personer med olika dialekter läsa samma text:</strong> Då kan du jämföra dialekterna med samma ord.</li></ul></div>",
+    "ledtrad": "<p>Vad behöver variera i testet?</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "begrepp"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "alternativ",
+    "tolerans": null,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": null,
+    "visaAlternativ": true,
+    "alternativ": [
+      {
+        "txt": "Spela upp samma röst flera gånger",
+        "ratt": false,
+        "kommentar": "Då hör appen bara en dialekt."
+      },
+      {
+        "txt": "Ändra volymen på en inspelning",
+        "ratt": false,
+        "kommentar": "Volymen ändras men dialekten är densamma."
+      },
+      {
+        "txt": "Låt nya personer med olika dialekter läsa samma text",
+        "ratt": true,
+        "kommentar": "Då kan du jämföra dialekterna med samma ord."
+      }
+    ]
+  },
+  {
+    "id": "4.155",
+    "kap": 3,
+    "omr": "ml_grunder",
+    "familj": "Träning, test och överanpassning",
+    "t": "<p>En bildbank har 100 bilder av katter. På 20 av bilderna står det av misstag ”hund”. Vad bör du göra med de 20 bilderna innan du tränar modellen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kontrollera etiketterna</p><p>En felaktig etikett kopplar bilden till fel djur.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Byt etiketten till ”katt”.</p><ul><li><strong>Byt etiketten till ”katt”:</strong> Då stämmer etiketten med bilden.</li><li><strong>Gör bilderna större:</strong> Etiketten är fortfarande fel.</li><li><strong>Lägg bilderna i testet med etiketten ”hund”:</strong> Då skulle även facit på testet bli fel.</li></ul></div>",
+    "ledtrad": "<p>Vad lär sig modellen av texten till varje bild?</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "begrepp"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "alternativ",
+    "tolerans": null,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": null,
+    "visaAlternativ": true,
+    "alternativ": [
+      {
+        "txt": "Byt etiketten till ”katt”",
+        "ratt": true,
+        "kommentar": "Då stämmer etiketten med bilden."
+      },
+      {
+        "txt": "Gör bilderna större",
+        "ratt": false,
+        "kommentar": "Etiketten är fortfarande fel."
+      },
+      {
+        "txt": "Lägg bilderna i testet med etiketten ”hund”",
+        "ratt": false,
+        "kommentar": "Då skulle även facit på testet bli fel."
+      }
+    ]
+  },
+  {
+    "id": "4.156",
+    "kap": 3,
+    "omr": "ml_grunder",
+    "familj": "Träning, test och överanpassning",
+    "t": "<p>Två modeller ger samma svar på en låneansökan. Den ena visar vilka regler som ledde till svaret. Den andra visar bara svaret. Vilken modell är lättast för den sökande att förstå?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Insyn i beslutet</p><p>När reglerna visas kan den sökande följa hur modellen kom fram till svaret.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den som visar reglerna.</p><ul><li><strong>Den som bara visar svaret:</strong> Då ser man beslutet men saknar förklaringen.</li><li><strong>Den som visar reglerna:</strong> Reglerna gör beslutet lättare att följa.</li><li><strong>Båda är lika lätta att förstå:</strong> Samma svar säger inget om hur beslutet fattades.</li></ul></div>",
+    "ledtrad": "<p>Vilken modell visar vägen fram till beslutet?</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "begrepp"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "alternativ",
+    "tolerans": null,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": null,
+    "visaAlternativ": true,
+    "alternativ": [
+      {
+        "txt": "Den som bara visar svaret",
+        "ratt": false,
+        "kommentar": "Då ser man beslutet men saknar förklaringen."
+      },
+      {
+        "txt": "Den som visar reglerna",
+        "ratt": true,
+        "kommentar": "Reglerna gör beslutet lättare att följa."
+      },
+      {
+        "txt": "Båda är lika lätta att förstå",
+        "ratt": false,
+        "kommentar": "Samma svar säger inget om hur beslutet fattades."
+      }
+    ]
+  },
+  {
+    "id": "4.157",
+    "kap": 3,
+    "omr": "ml_grunder",
+    "familj": "Träning, test och överanpassning",
+    "t": "<p>En modell känner igen 90 av 90 röster från vuxna men bara 2 av 10 röster från barn. Totalt har modellen 92 % rätt. Hur många procent av barnens röster känner den igen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Undersök en grupp i taget</p><p>Bland barnen blir det 2 av 10, alltså 20 %. Den höga totalsiffran döljer hur ofta modellen missar barnens röster.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 %.</p></div>",
+    "ledtrad": "<p>Räkna bara med barnens röster.</p>",
+    "niva": "C",
+    "poang": "0/1/0",
+    "formaga": [
+      "procedur"
+    ],
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "tolerans": 0,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": 20,
+    "svarEnhet": "%"
+  },
+  {
+    "id": "4.158",
+    "kap": 3,
+    "omr": "regression",
+    "familj": "Linjär regression",
+    "t": "<p>En modell uppskattar huspriset i tusen kronor. Den börjar på 500, lägger till 20 för varje kvadratmeter och 100 för varje rum.</p><p>Ett hus är 100 m² och har 4 rum. Vad blir priset i tusen kronor?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägg ihop de tre delarna</p><p>500 + 20 · 100 + 100 · 4 = 500 + 2 000 + 400 = 2 900.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2900.</p></div>",
+    "ledtrad": "<p>Räkna först på ytan och sedan på rummen.</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "procedur"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "tolerans": 0,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": 2900
+  },
+  {
+    "id": "4.159",
+    "kap": 3,
+    "omr": "regression",
+    "familj": "Linjär regression",
+    "t": "<p>En modell uppskattar huspriset i tusen kronor. Den börjar på 500, lägger till 20 för varje kvadratmeter och 100 för varje rum.</p><p>Två hus har samma yta. Det ena har tre rum och det andra fem. Hur mycket högre blir priset för huset med fem rum, i tusen kronor?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två extra rum</p><p>Ytan är densamma. De två extra rummen höjer priset med 2 · 100 = 200 tusen kronor.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 200.</p></div>",
+    "ledtrad": "<p>Vad skiljer husen åt?</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "procedur"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "tolerans": 0,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": 200
+  },
+  {
+    "id": "4.160",
+    "kap": 3,
+    "omr": "regression",
+    "familj": "Linjär regression",
+    "t": "<p>En modell uppskattar huspriset i tusen kronor. Den börjar på 500, lägger till 20 för varje kvadratmeter och 100 för varje rum.</p><p>Ett hus på 80 m² med 3 rum säljs för 2 300 tusen kronor. Vad blir felet i tusen kronor om du tar verkligt pris minus modellens pris?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Börja med modellen</p><p>Modellen ger 500 + 20 · 80 + 100 · 3 = 2 400. Felet blir 2 300 − 2 400 = −100.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> −100.</p></div>",
+    "ledtrad": "<p>Räkna ut modellens pris först. Behåll tecknet på felet.</p>",
+    "niva": "C",
+    "poang": "0/1/0",
+    "formaga": [
+      "procedur"
+    ],
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "tolerans": 0,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": -100
+  },
+  {
+    "id": "4.161",
+    "kap": 3,
+    "omr": "regression",
+    "familj": "Linjär regression",
+    "t": "<p>En modell uppskattar huspriset i tusen kronor. Den börjar på 500, lägger till 20 för varje kvadratmeter och 100 för varje rum.</p><p>Ett hus är 90 m². Modellen ger priset 2 700 tusen kronor. Hur många rum har huset?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hitta den del som beror på rummen</p><p>500 + 20 · 90 = 2 300. Rummen står för 2 700 − 2 300 = 400. Det ger 400 / 100 = 4 rum.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4.</p></div>",
+    "ledtrad": "<p>Hur mycket av priset återstår när du räknat bort 500 och ytan?</p>",
+    "niva": "C",
+    "poang": "0/1/0",
+    "formaga": [
+      "procedur"
+    ],
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "tolerans": 0,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": 4
   }
 ];

@@ -11431,10 +11431,8 @@ const TEXT_ORDKLASSER=[
   [/^potens(?:funktion|modell|modellen|ekvation)?$/,"potens"],
   [/^linjär(?:t|a)?$/,"linjär"],
   [/^andragrad(?:s|sfunktion|smodell|smodellen|sekvation)?$/,"andragrad"],
-  [/^(?:minskat|minskar|minskade|minska|minskning|minskningen|sjunker|sjunkit)$/,"minskar"],
-  [/^(?:ökat|ökar|ökade|öka|ökning|ökningen|stiger|stigit)$/,"ökar"],
-  [/^(?:växande|växer|ökande)$/,"växande"],
-  [/^(?:avtagande|avtar|minskande)$/,"avtagande"],
+  [/^(?:minskat|minskar|minskade|minska|minskning|minskningen|sjunker|sjunkit|avtagande|avtar|minskande)$/,"minskar"],
+  [/^(?:ökat|ökar|ökade|öka|ökning|ökningen|stiger|stigit|växande|växer|ökande)$/,"ökar"],
   [/^(?:positiv|positivt|positiva)$/,"positiv"],
   [/^(?:negativ|negativt|negativa)$/,"negativ"],
   [/^(?:svag|mycket svag|svagt)$/,"svag"],
@@ -11448,14 +11446,28 @@ const TEXT_ORDKLASSER=[
   [/^(?:i fas|fas|är i fas|samma fas)$/,"i fas"],
   [/^(?:motsatt|motsatt riktning|omvänd riktning)$/,"motsatt"],
   [/^(?:rät cirkulär kon|cirkulär kon|rak kon|kon|en kon)$/,"kon"],
+  /* Riktningar i figurer: "ut ur pappret" för "ut ur bildplanet", "motsols" för "moturs". */
+  [/^(?:ut|utåt|mot mig|ut ur(?: (?:bildplanet|bilden|planet|pappret|papperet|skärmen))?)$/,"ut ur"],
+  [/^(?:in|inåt|bort från mig|in i(?: (?:bildplanet|bilden|planet|pappret|papperet|skärmen))?)$/,"in i"],
+  [/^(?:moturs|motsols)$/,"moturs"],
+  [/^(?:medurs|medsols)$/,"medurs"],
+  [/^(?:uppåt|upp)$/,"uppåt"],
+  [/^(?:nedåt|neråt|ned|ner)$/,"nedåt"],
+  [/^(?:n|nord|nordpol|nordpolen|nordände|nordänden)$/,"nordpol"],
+  [/^(?:s|syd|sydpol|sydpolen|sydände|sydänden)$/,"sydpol"],
+  [/^(?:divergent|divergerar)$/,"divergent"],
+  [/^(?:konvergent|konvergerar)$/,"konvergent"],
+  [/^(?:sinus|sin)$/,"sinus"],
+  [/^(?:cosinus|cos)$/,"cosinus"],
+  [/^(?:tangens|tan)$/,"tangens"],
 ];
 function textKarna(x){
   const klass=s=>{ for(const [rx,k] of TEXT_ORDKLASSER) if(rx.test(s)) return k; return null; };
   let s=textNyckel(x).replace(/[−–]/g,"-").replace(/\s*([-=()+*\/^<>])\s*/g,"$1").replace(/^svar\s+/,"");
   const tidig=klass(s); if(tidig) return tidig;
-  s=s.replace(/\s+(?:funktion|funktionen|modell|modellen|korrelation|korrelationen|samband|sambandet|värde|värdet|mätningen|riktning)$/,"");
+  s=s.replace(/\s+(?:funktion|funktionen|modell|modellen|korrelation|korrelationen|samband|sambandet|värde|värdet|mätningen|riktning|talföljd|talföljden)$/,"");
   const mitt=klass(s); if(mitt) return mitt;
-  for(let i=0;i<2;i++) s=s.replace(/^(?:det är|den är|de är|det blir|den blir|det har|den har|det|den|de|en|ett)\s+(?=\S)/,"");
+  for(let i=0;i<2;i++) s=s.replace(/^(?:det är|den är|de är|integralen är|integralen|funktionen är|funktionen|det blir|den blir|det har|den har|det|den|de|en|ett)\s+(?=\S)/,"");
   const sen=klass(s); if(sen) return sen;
   s=s.replace(/^(?:taxi|abonnemang|alternativ|konto|lån|modell|graf|system|lag|bolag|klass|företag)\s+([a-d])$/,"$1");
   s=s.replace(/^([a-z])\(x\)$/,"$1");
@@ -12543,6 +12555,7 @@ function negativtTalparRatt(anv,villkor){
     if(!s.startsWith("(")||!s.endsWith(")"))return false;
     s=s.slice(1,-1);
   }
+  s=s.replace(/\s+och\s+/i,";").replace(/^\s*a\s*=/,"").replace(/([;,]\s*)b\s*=/,"$1");
   const list=s.includes(";")?s.split(";"):s.split(","),difference=rationelltProvTal(villkor?.skillnad);
   if(list.length!==2||!difference)return false;
   const a=rationelltProvTal(list[0]),b=rationelltProvTal(list[1]);

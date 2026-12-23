@@ -13142,7 +13142,7 @@ window.BANKMATF1 = [
     "typ": "bestämma term i geometrisk talföljd",
     "poang": "2/0/0",
     "t": "<p>En geometrisk talföljd har första termen 3 och kvoten 3. Bestäm \\(a_{8}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Geometrisk talföljd: \\(a_n=a_1\\cdot k^{n-1}\\)</p><div class=\"facit-matte\">\\[a_8=3\\cdot3^{8-1}=3\\cdot2\\,187=6\\,561\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 561.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Geometrisk talföljd: \\(a_n=a_1\\cdot k^{n-1}\\)</p><div class=\"facit-matte\">\\[a_8=3\\cdot3^{8-1}=3\\cdot2\\,187=6\\,561\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_{8}=6\\,561\\).</p></div>",
     "id": "2.440",
     "miniräknare": false,
     "geogebra": false,
@@ -14104,7 +14104,7 @@ window.BANKMATF1 = [
     "typ": "geometrisk följd bestäm term",
     "poang": "2/0/0",
     "t": "<p>En geometrisk talföljd har \\(a_1=2\\) och kvoten \\(k=5\\). Bestäm \\(a_6\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Geometrisk talföljd: \\(a_n=a_1\\cdot k^{n-1}\\)</p><div class=\"facit-matte\">\\[a_6=2\\cdot5^{6-1}=2\\cdot3\\,125=6\\,250\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 250.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Geometrisk talföljd: \\(a_n=a_1\\cdot k^{n-1}\\)</p><div class=\"facit-matte\">\\[a_6=2\\cdot5^{6-1}=2\\cdot3\\,125=6\\,250\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_6=6\\,250\\).</p></div>",
     "id": "2.183",
     "miniräknare": false,
     "geogebra": false,
@@ -26082,7 +26082,7 @@ window.BANKMATF1 = [
     "omr": "forandringsmodeller",
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Temperaturen \\(T\\) i °C hos ett föremål följer \\(T'=-0{,}25(T-20)\\) och \\(T(0)=80\\).</p><p>Bestäm temperaturen efter 4 minuter.</p>",
+    "t": "<p>Temperaturen \\(T\\) i °C hos en nygräddad pepparkaka följer \\(T'=-0{,}25(T-20)\\) och \\(T(0)=80\\), där \\(t\\) är tiden i minuter.</p><p>Bestäm temperaturen efter 4 minuter.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons avsvalningslag: skillnaden mot omgivningen avtar exponentiellt</p><p>Omgivningen är 20 °C, så skillnaden i starten är \\(80-20=60\\).</p><div class=\"facit-matte\">\\[T(t)=20+60e^{-0{,}25t}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(t=4\\)</p><div class=\"facit-matte\">\\[T(4)=20+60e^{-1}\\approx42{,}1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 42,1 °C.</p></div>",
     "miniräknare": true,
     "geogebra": false,
@@ -29801,7 +29801,7 @@ window.BANKMATF1 = [
     "niva": "C",
     "typ": "bestämma gränshastighet i modell med linjärt luftmotstånd",
     "poang": "0/2/0",
-    "t": "<p>Ett föremål med massan 80 kg faller genom luften. Farten \\(v\\) nedåt beskrivs av \\(mv'=mg-kv\\), där \\(k=16\\) kg/s och \\(g=9{,}82\\) m/s². Vilken gränshastighet ger modellen?</p>",
+    "t": "<p>En fallskärmshoppare med massan 80 kg har inte öppnat skärmen än. Farten \\(v\\) nedåt beskrivs av \\(mv'=mg-kv\\), där \\(k=16\\) kg/s och \\(g=9{,}82\\) m/s². Vilken gränshastighet ger modellen?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Krafterna är i balans vid gränshastigheten</p><p>När luftmotståndet \\(kv\\) är lika stort som tyngdkraften \\(mg\\) är accelerationen noll. Därför gäller \\(kv=mg\\).</p></li><li><p class=\"facit-rubrik\">Lös ut hastigheten</p><div class=\"facit-matte\">\\[v=\\frac{mg}{k}=\\frac{80\\cdot9{,}82}{16}=49{,}1\\ \\text{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 49,1 m/s nedåt.</p></div>",
     "id": "4.467",
     "miniräknare": true,
@@ -30009,8 +30009,8 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "Newtonsk avsvalning enkel modell",
     "poang": "2/0/0",
-    "t": "<p>Ett föremål med temperaturen 90 °C placeras i ett rum med 20 °C. Avsvalningshastigheten antas vara proportionell mot temperaturskillnaden. Ställ upp en differentialekvation med begynnelsevillkor för temperaturen \\(T(t)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons avsvalningslag: \\(T'\\) är proportionell mot skillnaden mot omgivningen</p><p>Skillnaden mot rummet är \\(T-20\\).</p><p>Föremålet är varmare än rummet, så temperaturen minskar. Derivatan ska därför vara negativ.</p><div class=\"facit-matte\">\\[T'=-k(T-20)\\]</div></li><li><p class=\"facit-rubrik\">Startvärdet</p><div class=\"facit-matte\">\\[T(0)=90\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(T'=-k(T-20)\\) med \\(T(0)=90\\), där \\(k\\gt0\\).</p></div>",
+    "t": "<p>En kastrull soppa med temperaturen 90 °C ställs i ett rum där det är 20 °C. Avsvalningshastigheten antas vara proportionell mot temperaturskillnaden. Ställ upp en differentialekvation med begynnelsevillkor för temperaturen \\(T(t)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons avsvalningslag: \\(T'\\) är proportionell mot skillnaden mot omgivningen</p><p>Skillnaden mot rummet är \\(T-20\\).</p><p>Soppan är varmare än rummet, så temperaturen minskar. Derivatan ska därför vara negativ.</p><div class=\"facit-matte\">\\[T'=-k(T-20)\\]</div></li><li><p class=\"facit-rubrik\">Startvärdet</p><div class=\"facit-matte\">\\[T(0)=90\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(T'=-k(T-20)\\) med \\(T(0)=90\\), där \\(k\\gt0\\).</p></div>",
     "id": "4.86",
     "miniräknare": true,
     "geogebra": false,
@@ -30023,7 +30023,7 @@ window.BANKMATF1 = [
       "begrepp",
       "modellering"
     ],
-    "ledtrad": "<p>Vad är temperaturskillnaden mot rummet? Ska derivatan vara positiv eller negativ när föremålet svalnar?</p>",
+    "ledtrad": "<p>Vad är temperaturskillnaden mot rummet? Ska derivatan vara positiv eller negativ när soppan svalnar?</p>",
     "traningsniva": 2,
     "spel": false,
     "omrTidigare": [
@@ -30474,7 +30474,7 @@ window.BANKMATF1 = [
     "niva": "C",
     "typ": "Newtons avsvalningslag från en mätning",
     "poang": "0/3/0",
-    "t": "<p>Ett föremål håller 70 °C när det placeras i ett rum som håller 20 °C. Efter 5 minuter är temperaturen 50 °C. Modellen är</p><p>\\[T(t)=20+50e^{-kt},\\]</p><p>där \\(t\\) är tiden i minuter.</p><p>Bestäm \\(k\\).</p>",
+    "t": "<p>En mugg varm choklad håller 70 °C när den ställs i ett rum som håller 20 °C. Efter 5 minuter är temperaturen 50 °C. Modellen är</p><p>\\[T(t)=20+50e^{-kt},\\]</p><p>där \\(t\\) är tiden i minuter.</p><p>Bestäm \\(k\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in mätvärdet \\(T(5)=50\\)</p><div class=\"facit-matte\">\\[50=20+50e^{-5k}\\]</div><div class=\"facit-matte\">\\[e^{-5k}=\\frac{30}{50}=0{,}6\\]</div></li><li><p class=\"facit-rubrik\">Logaritmera båda leden</p><div class=\"facit-matte\">\\[k=\\frac{-\\ln0{,}6}{5}\\approx0{,}102\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k\\approx0{,}102\\) per minut.</p></div>",
     "id": "4.166",
     "miniräknare": true,
@@ -30681,8 +30681,8 @@ window.BANKMATF1 = [
     "omr": "forandringsmodeller",
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Ett föremål med temperaturen \\(T(t)\\) kyls i ett rum som håller 20 °C. Enligt Newtons avsvalningslag är förändringshastigheten proportionell mot temperaturskillnaden mot rummet. Vilken differentialekvation beskriver modellen bäst?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons avsvalningslag: \\(T'\\) är proportionell mot skillnaden mot omgivningen</p><p>Skillnaden mot rummet är \\(T-20\\).</p></li><li><p class=\"facit-rubrik\">Derivatan ska vara negativ när föremålet svalnar</p><p>När föremålet är varmare än rummet är \\(T-20\\) positiv. Då behövs ett minustecken för att temperaturen ska minska.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(T'=-k(T-20)\\) med \\(k\\gt0\\).</p></div>",
+    "t": "<p>En bakplåt med temperaturen \\(T(t)\\) kyls i ett rum som håller 20 °C. Enligt Newtons avsvalningslag är förändringshastigheten proportionell mot temperaturskillnaden mot rummet. Vilken differentialekvation beskriver modellen bäst?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons avsvalningslag: \\(T'\\) är proportionell mot skillnaden mot omgivningen</p><p>Skillnaden mot rummet är \\(T-20\\).</p></li><li><p class=\"facit-rubrik\">Derivatan ska vara negativ när bakplåten svalnar</p><p>När bakplåten är varmare än rummet är \\(T-20\\) positiv. Då behövs ett minustecken för att temperaturen ska minska.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(T'=-k(T-20)\\) med \\(k\\gt0\\).</p></div>",
     "familj": "Modellering med differentialekvationer",
     "miniräknare": true,
     "geogebra": false,
@@ -30694,7 +30694,7 @@ window.BANKMATF1 = [
       "modellering",
       "begrepp"
     ],
-    "ledtrad": "<p>Hur stor är temperaturskillnaden mot rummet? Ökar eller minskar temperaturen när föremålet är varmare än rummet?</p>",
+    "ledtrad": "<p>Hur stor är temperaturskillnaden mot rummet? Ökar eller minskar temperaturen när bakplåten är varmare än rummet?</p>",
     "traningsniva": 1,
     "typ": "välja differentialekvation för Newtons avsvalningslag",
     "omrTidigare": [
@@ -30704,7 +30704,7 @@ window.BANKMATF1 = [
       {
         "txt": "\\(T'=k(T-20)\\) med \\(k&gt;0\\)",
         "ratt": false,
-        "kommentar": "Med \\(k\\gt0\\) skulle ett varmt föremål bli ännu varmare."
+        "kommentar": "Med \\(k\\gt0\\) skulle en varm bakplåt bli ännu varmare."
       },
       {
         "txt": "\\(T'=20k\\)",
@@ -30714,7 +30714,7 @@ window.BANKMATF1 = [
       {
         "txt": "\\(T'=-k(T-20)\\) med \\(k&gt;0\\)",
         "ratt": true,
-        "kommentar": "När föremålet är varmare än rummet blir derivatan negativ, så temperaturen sjunker."
+        "kommentar": "När bakplåten är varmare än rummet blir derivatan negativ, så temperaturen sjunker."
       },
       {
         "txt": "\\(T'=T^2\\)",
@@ -51016,8 +51016,8 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "Newtons avsvalningslag – grundmodell",
     "poang": "1/0/0",
-    "t": "<p>Ett föremål står i ett rum med temperaturen 20 °C. Newtons avsvalningslag skrivs \\(T'=-0{,}10(T-20)\\). Hur stor är \\(T'\\) när \\(T=50\\) °C?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in temperaturen i högerledet</p><div class=\"facit-matte\">\\[T'=-0{,}10\\cdot(50-20)=-3\\]</div><p>Derivatan är negativ, så föremålet svalnar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(T'=-3\\).</p></div>",
+    "t": "<p>En nybakad limpa står i ett rum med temperaturen 20 °C. Newtons avsvalningslag skrivs \\(T'=-0{,}10(T-20)\\). Hur stor är \\(T'\\) när \\(T=50\\) °C?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in temperaturen i högerledet</p><div class=\"facit-matte\">\\[T'=-0{,}10\\cdot(50-20)=-3\\]</div><p>Derivatan är negativ, så limpan svalnar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(T'=-3\\).</p></div>",
     "id": "4.500",
     "miniräknare": false,
     "geogebra": false,
@@ -51043,8 +51043,8 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "Newtons avsvalningslag – grundmodell",
     "poang": "1/0/0",
-    "t": "<p>Ett föremål står i ett rum med temperaturen 22 °C och modellen är \\(T'=0{,}20(22-T)\\). Hur stor är \\(T'\\) när \\(T=10\\) °C?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in temperaturen i högerledet</p><div class=\"facit-matte\">\\[T'=0{,}20\\cdot(22-10)=2{,}4\\]</div><p>Derivatan är positiv, så föremålet värms upp.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(T'=2{,}4\\).</p></div>",
+    "t": "<p>Ett glas mjölk står i ett rum med temperaturen 22 °C och modellen är \\(T'=0{,}20(22-T)\\). Hur stor är \\(T'\\) när \\(T=10\\) °C?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in temperaturen i högerledet</p><div class=\"facit-matte\">\\[T'=0{,}20\\cdot(22-10)=2{,}4\\]</div><p>Derivatan är positiv, så mjölken värms upp.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(T'=2{,}4\\).</p></div>",
     "id": "4.501",
     "miniräknare": false,
     "geogebra": false,
@@ -51059,7 +51059,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 1,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Är föremålet varmare eller kallare än rummet? Vad betyder det för derivatan?</p>",
+    "ledtrad": "<p>Är mjölken varmare eller kallare än rummet? Vad betyder det för derivatan?</p>",
     "omrTidigare": [
       "modellering_digitalt"
     ]
@@ -51098,7 +51098,7 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "Newtons avsvalningslag – grundmodell",
     "poang": "1/0/0",
-    "t": "<p>Ett föremål har \\(T(0)=80\\) °C i ett rum med 20 °C och följer \\(T'=-0{,}10(T-20)\\). Vilken konstant \\(C\\) fås i lösningen \\(T=20+Ce^{-0{,}10t}\\)?</p>",
+    "t": "<p>En gryta har \\(T(0)=80\\) °C i ett rum med 20 °C och följer \\(T'=-0{,}10(T-20)\\). Vilken konstant \\(C\\) fås i lösningen \\(T=20+Ce^{-0{,}10t}\\)?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm konstanten med startvärdet</p><div class=\"facit-matte\">\\[80=20+Ce^0\\]</div><div class=\"facit-matte\">\\[C=80-20=60\\]</div><p>Konstanten är temperaturskillnaden mot rummet i starten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(C=60\\).</p></div>",
     "id": "4.503",
     "miniräknare": false,
@@ -51607,7 +51607,7 @@ window.BANKMATF1 = [
     "niva": "C",
     "typ": "bestämma starttid ur två mätningar",
     "poang": "0/4/0",
-    "t": "<p>Ett föremål som är 150 °C ställs ut där det är 35 °C. Klockan 12.15 är föremålet 120 °C och klockan 12.20 är det 90 °C. Anta att Newtons avsvalningslag gäller.</p><ol type=\"a\"><li>Hur många minuter före klockan 12.15 ställdes föremålet ut?</li><li>Hur många minuter efter klockan 12.15 är föremålet 40 °C?</li></ol>",
+    "t": "<p>En ugnsform som är 150 °C ställs ut en het sommardag när det är 35 °C. Klockan 12.15 är formen 120 °C och klockan 12.20 är det 90 °C. Anta att Newtons avsvalningslag gäller.</p><ol type=\"a\"><li>Hur många minuter före klockan 12.15 ställdes formen ut?</li><li>Hur många minuter efter klockan 12.15 är formen 40 °C?</li></ol>",
     "kgInstruktion": "Avrunda till en decimal.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons avsvalningslag: skillnaden mot omgivningen avtar exponentiellt</p><p>Skillnaden är \\(120-35=85\\) klockan 12.15 och \\(90-35=55\\) klockan 12.20.</p><div class=\"facit-matte\">\\[55=85e^{-5k}\\]</div><div class=\"facit-matte\">\\[k=\\frac{\\ln\\frac{85}{55}}{5}\\approx0{,}08706\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden var \\(150-35=115\\) i starten</p><div class=\"facit-matte\">\\[85=115e^{-kt}\\]</div><div class=\"facit-matte\">\\[t=\\frac{\\ln\\frac{115}{85}}{0{,}08706}\\approx3{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 3,5 minuter före klockan 12.15.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons avsvalningslag: skillnaden mot omgivningen avtar exponentiellt</p><p>Skillnaden är \\(120-35=85\\) klockan 12.15 och \\(90-35=55\\) klockan 12.20.</p><div class=\"facit-matte\">\\[55=85e^{-5k}\\]</div><div class=\"facit-matte\">\\[k=\\frac{\\ln\\frac{85}{55}}{5}\\approx0{,}08706\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden ska bli \\(40-35=5\\)</p><div class=\"facit-matte\">\\[5=85e^{-kt}\\]</div><div class=\"facit-matte\">\\[t=\\frac{\\ln\\frac{85}{5}}{0{,}08706}\\approx32{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 32,5 minuter efter klockan 12.15.</p></div></div></div>",
     "id": "4.542",
@@ -51642,26 +51642,26 @@ window.BANKMATF1 = [
       "min"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Ett föremål som är 150 °C ställs ut där det är 35 °C. Klockan 12.15 är föremålet 120 °C och klockan 12.20 är det 90 °C. Anta att Newtons avsvalningslag gäller.</p>",
+    "spelIntro": "<p>En ugnsform som är 150 °C ställs ut en het sommardag när det är 35 °C. Klockan 12.15 är formen 120 °C och klockan 12.20 är det 90 °C. Anta att Newtons avsvalningslag gäller.</p>",
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "Hur många minuter före klockan 12.15 ställdes föremålet ut?",
-        "t": "<p>Ett föremål som är 150 °C ställs ut där det är 35 °C. Klockan 12.15 är föremålet 120 °C och klockan 12.20 är det 90 °C. Anta att Newtons avsvalningslag gäller.</p><p>Hur många minuter före klockan 12.15 ställdes föremålet ut?</p>",
+        "fraga": "Hur många minuter före klockan 12.15 ställdes formen ut?",
+        "t": "<p>En ugnsform som är 150 °C ställs ut en het sommardag när det är 35 °C. Klockan 12.15 är formen 120 °C och klockan 12.20 är det 90 °C. Anta att Newtons avsvalningslag gäller.</p><p>Hur många minuter före klockan 12.15 ställdes formen ut?</p>",
         "kgInstruktion": "Avrunda till en decimal.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons avsvalningslag: skillnaden mot omgivningen avtar exponentiellt</p><p>Skillnaden är \\(120-35=85\\) klockan 12.15 och \\(90-35=55\\) klockan 12.20.</p><div class=\"facit-matte\">\\[55=85e^{-5k}\\]</div><div class=\"facit-matte\">\\[k=\\frac{\\ln\\frac{85}{55}}{5}\\approx0{,}08706\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden var \\(150-35=115\\) i starten</p><div class=\"facit-matte\">\\[85=115e^{-kt}\\]</div><div class=\"facit-matte\">\\[t=\\frac{\\ln\\frac{115}{85}}{0{,}08706}\\approx3{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 3,5 minuter före klockan 12.15.</p></div>",
-        "ledtrad": "<p>Hur stor var temperaturskillnaden mot omgivningen när föremålet ställdes ut?</p>",
+        "ledtrad": "<p>Hur stor var temperaturskillnaden mot omgivningen när formen ställdes ut?</p>",
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 4
       },
       {
         "etikett": "b",
-        "fraga": "Hur många minuter efter klockan 12.15 är föremålet 40 °C?",
-        "t": "<p>Ett föremål som är 150 °C ställs ut där det är 35 °C. Klockan 12.15 är föremålet 120 °C och klockan 12.20 är det 90 °C. Anta att Newtons avsvalningslag gäller.</p><p>Hur många minuter efter klockan 12.15 är föremålet 40 °C?</p>",
+        "fraga": "Hur många minuter efter klockan 12.15 är formen 40 °C?",
+        "t": "<p>En ugnsform som är 150 °C ställs ut en het sommardag när det är 35 °C. Klockan 12.15 är formen 120 °C och klockan 12.20 är det 90 °C. Anta att Newtons avsvalningslag gäller.</p><p>Hur många minuter efter klockan 12.15 är formen 40 °C?</p>",
         "kgInstruktion": "Avrunda till en decimal.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons avsvalningslag: skillnaden mot omgivningen avtar exponentiellt</p><p>Skillnaden är \\(120-35=85\\) klockan 12.15 och \\(90-35=55\\) klockan 12.20.</p><div class=\"facit-matte\">\\[55=85e^{-5k}\\]</div><div class=\"facit-matte\">\\[k=\\frac{\\ln\\frac{85}{55}}{5}\\approx0{,}08706\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden ska bli \\(40-35=5\\)</p><div class=\"facit-matte\">\\[5=85e^{-kt}\\]</div><div class=\"facit-matte\">\\[t=\\frac{\\ln\\frac{85}{5}}{0{,}08706}\\approx32{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 32,5 minuter efter klockan 12.15.</p></div>",
-        "ledtrad": "<p>Hur stor är temperaturskillnaden mot omgivningen när föremålet är 40 °C?</p>",
+        "ledtrad": "<p>Hur stor är temperaturskillnaden mot omgivningen när formen är 40 °C?</p>",
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 4
@@ -51754,7 +51754,7 @@ window.BANKMATF1 = [
     "niva": "A",
     "typ": "okänd starttemperatur ur två förändringar",
     "poang": "0/0/2",
-    "t": "<p>Ett föremål ställs i ett rum som är 20 °C. Efter 4,0 minuter har dess temperatur sjunkit 5,0 °C och efter 8,0 minuter har den sjunkit 7,0 °C jämfört med starten. Anta att Newtons avsvalningslag gäller.</p><p>Vilken temperatur hade föremålet från början?</p>",
+    "t": "<p>En varm metallsked läggs på ett bord i ett rum som är 20 °C. Efter 4,0 minuter har dess temperatur sjunkit 5,0 °C och efter 8,0 minuter har den sjunkit 7,0 °C jämfört med starten. Anta att Newtons avsvalningslag gäller.</p><p>Vilken temperatur hade skeden från början?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skillnaden mot omgivningen ändras med samma faktor under lika långa tider</p><p>Skillnaden mot rummet är \\(D\\) i starten, \\(D-5\\) efter 4,0 minuter och \\(D-7\\) efter 8,0 minuter.</p><div class=\"facit-matte\">\\[\\frac{D-5}{D}=\\frac{D-7}{D-5}\\]</div><div class=\"facit-matte\">\\[(D-5)^2=D(D-7)\\]</div><div class=\"facit-matte\">\\[D^2-10D+25=D^2-7D\\]</div><div class=\"facit-matte\">\\[D=\\frac{25}{3}\\approx8{,}3\\]</div></li><li><p class=\"facit-rubrik\">Lägg till rummets temperatur</p><div class=\"facit-matte\">\\[20+8{,}3=28{,}3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 28,3 °C.</p></div>",
     "id": "4.546",
@@ -54934,7 +54934,7 @@ window.BANKMATF1 = [
   "poang": "1/0/0",
   "typ": "följd att gissa och bevisa",
   "t": "<p>En följd definieras av \\(a_1=2\\) och \\(a_{n+1}=2a_n-1\\). Man kan visa med induktion att \\(a_n=2^{n-1}+1\\). Bestäm \\(a_6\\).</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(n=6\\) i formeln</p><div class=\"facit-matte\">\\[a_6=2^{6-1}+1=32+1=33\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera med rekursionen</p><div class=\"facit-matte\">\\[2,\\ 3,\\ 5,\\ 9,\\ 17,\\ 33\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 33</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(n=6\\) i formeln</p><div class=\"facit-matte\">\\[a_6=2^{6-1}+1=32+1=33\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera med rekursionen</p><div class=\"facit-matte\">\\[2,\\ 3,\\ 5,\\ 9,\\ 17,\\ 33\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_6=33\\)</p></div>",
   "familj": "Delar av induktionsbevis",
   "formaga": [
     "procedur"
@@ -55442,7 +55442,7 @@ window.BANKMATF1 = [
   "niva": "E",
   "poang": "1/0/0",
   "typ": "sträcka ur hastighet",
-  "t": "<p>Ett föremål har hastigheten \\(v(t)=3t^2\\) m/s. Hur långt rör det sig under de två första sekunderna?</p>",
+  "t": "<p>En modellraket har hastigheten \\(v(t)=3t^2\\) m/s. Hur långt rör den sig under de två första sekunderna?</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Välj tidsintervall och integrand</p><p>Under de första två sekunderna går \\(t\\) från 0 till 2. Hastigheten är icke-negativ, så integralen ger tillryggalagd sträcka.</p><div class=\"facit-matte\">\\[s=\\int_0^2 3t^2\\,dt\\]</div></li><li><p class=\"facit-rubrik\">Integrera och sätt in tiderna</p><div class=\"facit-matte\">\\[s=\\left[t^3\\right]_0^2=2^3-0^3=8\\]</div><p>Enheten blir \\(\\mathrm{(m/s)\\cdot s=m}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 m.</p></div>",
   "familj": "Integraler med e, ln, sinus och tabeller",
   "formaga": [
@@ -55813,7 +55813,7 @@ window.BANKMATF1 = [
   "poang": "1/0/0",
   "typ": "fortsätta tabell för exponentiell lösning",
   "t": "<p>Tabellen visar tre värden av en lösning till \\(y'=ky\\).</p><table class=\"data\" style=\"width:100%;max-width:320px;text-align:center\"><thead><tr><th scope=\"col\">\\(x\\)</th><th scope=\"col\">0</th><th scope=\"col\">1</th><th scope=\"col\">2</th></tr></thead><tbody><tr><td>\\(y\\)</td><td>3</td><td>6</td><td>12</td></tr></tbody></table><p>Bestäm \\(y(3)\\).</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lösningen ändras med samma faktor för varje steg</p><p>\\(y=Ce^{kx}\\), så varje ökning av \\(x\\) med 1 multiplicerar \\(y\\) med \\(e^k\\). Här är faktorn \\(\\dfrac{6}{3}=2\\).</p></li><li><p class=\"facit-rubrik\">Multiplicera det sista värdet med 2</p><div class=\"facit-matte\">\\[y(3)=12\\cdot2=24\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 24</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lösningen ändras med samma faktor för varje steg</p><p>\\(y=Ce^{kx}\\), så varje ökning av \\(x\\) med 1 multiplicerar \\(y\\) med \\(e^k\\). Här är faktorn \\(\\dfrac{6}{3}=2\\).</p></li><li><p class=\"facit-rubrik\">Multiplicera det sista värdet med 2</p><div class=\"facit-matte\">\\[y(3)=12\\cdot2=24\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y(3)=24\\)</p></div>",
   "familj": "Tolka y' = ky i grafer och sammanhang",
   "formaga": [
     "begrepp"
@@ -59369,7 +59369,7 @@ window.BANKMATF1 = [
   "självrättning": true,
   "t": "<p>Om två mängder vet du att \\(A\\setminus B=\\{1,4\\}\\), \\(A\\cap B=\\{3\\}\\) och \\(A\\cup B=\\{1,2,3,4,5\\}\\). Bestäm \\(B\\).</p>",
   "ledtrad": "<p>Vilka av unionens element kan du direkt utesluta ur \\(B\\)?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ta bort elementen som bara finns i A</p><p>Ur unionen tar vi bort 1 och 4. De ligger i A men inte i \\(B\\).</p></li><li><p class=\"facit-rubrik\">Kontrollera återstoden</p><p>Talen 2 och 5 finns bara i \\(B\\). Talet 3 finns i båda mängderna och ska också ingå i \\(B\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{2,3,5\\}\\).</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ta bort elementen som bara finns i A</p><p>Ur unionen tar vi bort 1 och 4. De ligger i A men inte i \\(B\\).</p></li><li><p class=\"facit-rubrik\">Kontrollera återstoden</p><p>Talen 2 och 5 finns bara i \\(B\\). Talet 3 finns i båda mängderna och ska också ingå i \\(B\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(B=\\{2,3,5\\}\\).</p></div>",
   "svarstyp": "uttryck",
   "svarFormat": "mängd",
   "rättSvar": "{2,3,5}",

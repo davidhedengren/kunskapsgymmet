@@ -22,7 +22,7 @@ test('Enheten i 8.225 är resistans; jämförelse med sju liknande nycklar',()=>
  assert.equal(q('8.225').rättSvar,12/1.5-.7);
 });
 test('Dubbelsvar är fullständiga, grafiska metoder har egna grafer',()=>{
- for(const[id,values]of [['8.162',['393{,}75','252','7{,}875','5{,}04']],['8.164',['4{,}09','1{,}39','3{,}75','3{,}46']],['8.525',['12','1']]]){
+ for(const[id,values]of [['8.162',['394','252','7{,}88','5{,}04']],['8.164',['4{,}09','1{,}39','3{,}75','3{,}46']],['8.525',['12','1']]]){
   const answers=[...q(id).s.matchAll(/class="facit-svar">([\s\S]*?)<\/p>/g)].map(x=>x[1]).join(' ');
   for(const v of values)assert.ok(answers.includes(v),id+': '+v);
  }

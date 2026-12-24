@@ -15947,7 +15947,7 @@ window.BANK2 = [
     "poang": "(1/2/0)",
     "typ": "kombinera elektrisk effekt med uppvärmning av vatten, ur text, sökt ström, resistans och tid",
     "t": "<p>En vattenkokare är märkt 230 V och 2000 W. Hur stor ström går genom kokaren och vilken resistans har värmeslingan? Av elenergin går 85 % till att värma vattnet. Hur lång tid tar det att värma 1,2 liter från 20 °C till 100 °C?</p>",
-    "kgInstruktion": "Vattnets specifika värmekapacitet är 4180 J/(kg·°C).",
+    "kgInstruktion": "Vattnets specifika värmekapacitet är 4180 J/(kg·K).",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Elektrisk effekt: \\(P=UI\\), lös ut \\(I\\)</p><div class=\"facit-matte\">\\[I=\\frac{2000}{230}\\approx8{,}70\\ \\mathrm{A}\\]</div></li><li><p class=\"facit-rubrik\">Ohms lag: \\(U=RI\\), lös ut \\(R\\)</p><div class=\"facit-matte\">\\[R=\\frac{230}{8{,}70}\\approx26~\\Omega\\]</div></li><li><p class=\"facit-rubrik\">Energin som vattnet behöver: \\(E=cm\\Delta T\\)</p><p>Massan är 1,2 kg och temperaturen ska öka 80 °C.</p><div class=\"facit-matte\">\\[E=4180\\cdot1{,}2\\cdot80\\approx4{,}01\\cdot10^5\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Effekten som går till vattnet</p><div class=\"facit-matte\">\\[0{,}85\\cdot2000=1700\\ \\mathrm{W}\\]</div></li><li><p class=\"facit-rubrik\">Tiden: \\(P=\\dfrac{E}{t}\\), lös ut \\(t\\)</p><div class=\"facit-matte\">\\[t=\\frac{4{,}01\\cdot10^5}{1700}\\approx236\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Strömmen är 8,7 A och resistansen 26 Ω. Uppvärmningen tar 236 s, alltså 3,9 minuter.</p></div>",
     "familj": "Sinusformad växelspänning och effektivvärde",
     "formaga": [
@@ -25169,13 +25169,15 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna om till ljusår: \\(1~\\text{pc}=3{,}26~\\text{ljusår}\\)</p><div class=\"facit-matte\">\\[d=120\\cdot10^6\\cdot3{,}26\\approx3{,}91\\cdot10^8~\\text{ljusår}\\]</div><p>Ljuset går ett ljusår på ett år.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ljuset skulle behöva cirka 391 miljoner år.</p></div>",
         "ledtrad": "<p>Hur många ljusår är avståndet? Hur långt går ljuset på ett år?</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "kgInstruktion": "1 pc är 3,26 ljusår."
       }
     ],
     "familjTidigare": [
       "Hubbles lag och rödförskjutning"
     ],
-    "traningsniva": 2
+    "traningsniva": 2,
+    "kgInstruktion": "1 pc är 3,26 ljusår."
   },
   {
     "miniräknare": true,
@@ -25595,10 +25597,11 @@ window.BANK2 = [
         "etikett": "b",
         "t": "<p>En dvärggalax ligger 62 kpc från jorden.</p><p>Hur långt är det till galaxen i ljusår?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna om till ljusår: \\(1~\\text{pc}=3{,}26~\\text{ljusår}\\)</p><div class=\"facit-matte\">\\[d=62\\,000\\cdot3{,}26\\approx2{,}02\\cdot10^5~\\text{ljusår}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är cirka 202 000 ljusår.</p></div>",
-        "ledtrad": "<p>Hur många ljusår är en parsec?</p>",
+        "ledtrad": "<p>Blir antalet ljusår större eller mindre än antalet parsec?</p>",
         "niva": "E",
         "poang": "1/0/0",
-        "fraga": "Hur långt är det till galaxen i ljusår?"
+        "fraga": "Hur långt är det till galaxen i ljusår?",
+        "kgInstruktion": "1 pc är 3,26 ljusår."
       }
     ],
     "svarFormat": [
@@ -25624,7 +25627,7 @@ window.BANK2 = [
       2
     ],
     "spelIntro": "<p>En dvärggalax ligger 62 kpc från jorden.</p>",
-    "kgInstruktion": "1 pc är 3,086·10¹⁶ m."
+    "kgInstruktion": "1 pc är 3,086·10¹⁶ m eller 3,26 ljusår."
   },
   {
     "miniräknare": true,
@@ -25735,7 +25738,7 @@ window.BANK2 = [
       true
     ],
     "familjNyckelTidigare": "avstandsmatning__parallax",
-    "ledtrad": "<p>Hur många ljusår är en parsec? Hur hör avståndet ihop med parallaxen?</p>",
+    "ledtrad": "<p>Blir antalet parsec större eller mindre än antalet ljusår? Hur hör avståndet ihop med parallaxen?</p>",
     "familjTidigare": [
       "Astronomisk avståndsmätning"
     ],
@@ -25756,7 +25759,8 @@ window.BANK2 = [
     "svarVardesiffror": [
       3,
       3
-    ]
+    ],
+    "kgInstruktion": "1 pc är 3,26 ljusår."
   },
   {
     "miniräknare": true,
@@ -25768,7 +25772,7 @@ window.BANK2 = [
     "poang": "(2/2/0)",
     "typ": "beräkna avstånd med felmarginal från parallax med osäkerhet, ur text, sökt avstånd och osäkerhet",
     "t": "<p>Parallaxen för en närbelägen stjärna mäts till (0,76850 ± 0,00020) bågsekunder.</p><div class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"211\" viewBox=\"0 0 420 211\" role=\"img\" aria-label=\"Skiss med förstorade vinklar. Jorden och stjärnan bildar en rät vinkel vid solen. Parallaxvinkeln p mäts vid stjärnan. Avståndet från solen till stjärnan är d.\"><title>Skiss med förstorade vinklar. Jorden och stjärnan bildar en rät vinkel vid solen. Parallaxvinkeln p mäts vid stjärnan. Avståndet från solen till stjärnan är d.</title><line x1=\"70\" y1=\"43\" x2=\"70\" y2=\"163\" stroke=\"#205c9d\" stroke-width=\"3\"/><line x1=\"70\" y1=\"163\" x2=\"350\" y2=\"163\" stroke=\"#263748\" stroke-width=\"2\"/><line x1=\"70\" y1=\"43\" x2=\"350\" y2=\"163\" stroke=\"#263748\" stroke-width=\"2\"/><line x1=\"70\" y1=\"144\" x2=\"89\" y2=\"144\" stroke=\"#263748\" stroke-width=\"2\"/><line x1=\"89\" y1=\"144\" x2=\"89\" y2=\"163\" stroke=\"#263748\" stroke-width=\"2\"/><path d=\"M274.000 163.000 A76 76 0 0 1 280.145 133.062\" stroke=\"#b63424\" fill=\"none\" stroke-width=\"2.4\"/><text x=\"249\" y=\"149\" fill=\"#b63424\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">p</text><circle cx=\"70\" cy=\"43\" r=\"7\" fill=\"#205c9d\"/><circle cx=\"70\" cy=\"163\" r=\"11\" fill=\"#aa6200\"/><circle cx=\"70\" cy=\"163\" r=\"9\" fill=\"#ffcb51\"/><circle cx=\"350\" cy=\"163\" r=\"7\" fill=\"#263748\"/><circle cx=\"350\" cy=\"163\" r=\"5\" fill=\"#ffdf89\"/><text x=\"70\" y=\"24\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Jorden</text><text x=\"70\" y=\"195\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Solen</text><text x=\"350\" y=\"195\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Stjärna</text><text x=\"36\" y=\"111\" fill=\"#205c9d\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">1 AU</text><text x=\"204\" y=\"186\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">d</text></svg></div><p>Bestäm avståndet i ljusår och dess osäkerhet.</p>",
-    "kgInstruktion": "Svara med avståndet och osäkerheten i ljusår.",
+    "kgInstruktion": "1 pc är 3,2616 ljusår. Svara med avståndet och osäkerheten i ljusår.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndet ur parallaxen: \\(d=\\dfrac{1}{p}\\)</p><div class=\"facit-matte\">\\[d=\\frac{1}{0{,}76850}\\approx1{,}3012\\ \\mathrm{pc}\\]</div></li><li><p class=\"facit-rubrik\">Räkna om till ljusår: \\(1~\\text{pc}=3{,}2616~\\text{ljusår}\\)</p><p>Parallaxen är mätt mycket noggrant. Därför behövs fler siffror än 3,26.</p><div class=\"facit-matte\">\\[d=1{,}3012\\cdot3{,}2616\\approx4{,}244~\\text{ljusår}\\]</div></li><li><p class=\"facit-rubrik\">Avståndet har samma relativa osäkerhet som parallaxen: \\(\\dfrac{\\Delta d}{d}=\\dfrac{\\Delta p}{p}\\)</p><div class=\"facit-matte\">\\[\\Delta d=4{,}244\\cdot\\frac{0{,}00020}{0{,}76850}\\approx0{,}0011~\\text{ljusår}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är (4,244 ± 0,001) ljusår.</p></div>",
     "familj": "Synvinkel, parallax och avståndsenheter",
     "formaga": [
@@ -26347,7 +26351,7 @@ window.BANK2 = [
       3,
       3
     ],
-    "kgInstruktion": "1 pc är 3,086·10¹⁶ m. 1 AU är 1,496·10¹¹ m."
+    "kgInstruktion": "1 pc är 3,086·10¹⁶ m eller 3,26 ljusår. 1 AU är 1,496·10¹¹ m."
   },
 {
   "id": "5.30",
@@ -28511,7 +28515,8 @@ window.BANK2 = [
     ],
     "miniräknare": true,
     "geogebra": false,
-    "traningsniva": 2
+    "traningsniva": 2,
+    "kgInstruktion": "Vattnets specifika värmekapacitet är 4,18 kJ/(kg·K)."
   },
   {
     "id": "6.36",
@@ -39418,7 +39423,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Avståndet är \\(d=1{,}07\\cdot10^3\\ \\mathrm{Mpc}\\). Sökt: ljusets gångtid \\(t\\).</p></li><li><p class=\"facit-rubrik\">Avståndet i ljusår, med \\(1\\ \\mathrm{pc}\\approx3{,}26\\) ljusår</p><p>\\(1{,}07\\cdot10^3\\ \\mathrm{Mpc}\\approx1{,}07\\cdot10^9\\ \\mathrm{pc}\\) och \\(1{,}07\\cdot10^9\\cdot3{,}26\\approx3{,}49\\cdot10^9\\).</p><p>Avståndet är alltså cirka \\(3{,}49\\cdot10^9\\) ljusår.</p></li><li><p class=\"facit-rubrik\">Sträcka = fart · tid: \\(t=\\dfrac{d}{c}\\)</p><p>Ljuset färdas ett ljusår på ett år, så tiden är 3,49 miljarder år.</p><p>Överslaget bortser från att universum har expanderat medan ljuset var på väg.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Överslaget ger cirka 3,5 miljarder år.</p></div></div>",
         "ledtrad": "<p>Hur många ljusår är avståndet? Hur långt hinner ljuset på ett år?</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "kgInstruktion": "1 pc är 3,26 ljusår."
       },
       {
         "etikett": "c",
@@ -39482,7 +39488,8 @@ window.BANK2 = [
       "c"
     ],
     "svarsstruktur": "ordnad",
-    "traningsniva": 3
+    "traningsniva": 3,
+    "kgInstruktion": "1 pc är 3,26 ljusår."
   },
   {
     "miniräknare": true,
@@ -39980,16 +39987,17 @@ window.BANK2 = [
         "fraga": "Bestäm avståndet i ljusår.",
         "t": "<p>Stora Magellanska molnet ligger 50 000 pc från oss.</p><p>Bestäm avståndet i ljusår.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna om till ljusår: \\(1~\\text{pc}=3{,}26~\\text{ljusår}\\)</p><div class=\"facit-matte\">\\[d=50\\,000\\cdot3{,}26=163\\,000~\\text{ljusår}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är 163 000 ljusår.</p></div>",
-        "ledtrad": "<p>Hur många ljusår är en parsec?</p>",
+        "ledtrad": "<p>Blir antalet ljusår större eller mindre än antalet parsec?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
-        "traningsniva": 1
+        "traningsniva": 1,
+        "kgInstruktion": "1 pc är 3,26 ljusår."
       }
     ],
     "ledtrad": "<p>Hur stor är en parsec i de andra enheterna?</p>",
     "traningsniva": 1,
     "familjNyckel": "avstandsmatning__synvinkel_parallax_och_avstandsenheter",
-    "kgInstruktion": "1 pc är 3,086·10¹⁶ m."
+    "kgInstruktion": "1 pc är 3,086·10¹⁶ m eller 3,26 ljusår."
   },
   {
     "kap": 5,
@@ -40105,10 +40113,11 @@ window.BANK2 = [
         "fraga": "Hur många parsec är det?",
         "t": "<p>Stjärnan Epsilon Eridani är 10,5 ljusår bort.</p><p>Hur många parsec är det?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna om till parsec: \\(1~\\text{pc}=3{,}26~\\text{ljusår}\\)</p><div class=\"facit-matte\">\\[d=\\frac{10{,}5}{3{,}26}\\approx3{,}22\\ \\mathrm{pc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är 3,22 pc.</p></div>",
-        "ledtrad": "<p>Hur många ljusår är en parsec?</p>",
+        "ledtrad": "<p>Blir antalet parsec större eller mindre än antalet ljusår?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
-        "traningsniva": 1
+        "traningsniva": 1,
+        "kgInstruktion": "1 pc är 3,26 ljusår."
       },
       {
         "etikett": "b",
@@ -40121,9 +40130,10 @@ window.BANK2 = [
         "traningsniva": 1
       }
     ],
-    "ledtrad": "<p>Hur många ljusår är en parsec? Hur hör avståndet ihop med parallaxen?</p>",
+    "ledtrad": "<p>Blir antalet parsec större eller mindre än antalet ljusår? Hur hör avståndet ihop med parallaxen?</p>",
     "traningsniva": 1,
-    "familjNyckel": "avstandsmatning__synvinkel_parallax_och_avstandsenheter"
+    "familjNyckel": "avstandsmatning__synvinkel_parallax_och_avstandsenheter",
+    "kgInstruktion": "1 pc är 3,26 ljusår."
   },
   {
     "kap": 5,
@@ -40146,10 +40156,11 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Vilken enhet får avståndet när parallaxen är given i bågsekunder? Hur många ljusår är en parsec?</p>",
+    "ledtrad": "<p>Vilken enhet får avståndet när parallaxen är given i bågsekunder? Blir antalet ljusår större eller mindre?</p>",
     "traningsniva": 1,
     "svarEnhet": "ljusår",
-    "familjNyckel": "avstandsmatning__synvinkel_parallax_och_avstandsenheter"
+    "familjNyckel": "avstandsmatning__synvinkel_parallax_och_avstandsenheter",
+    "kgInstruktion": "1 pc är 3,26 ljusår."
   },
   {
     "kap": 5,
@@ -40172,10 +40183,11 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Hur definieras enheten parsec? Hur många ljusår är en parsec?</p>",
+    "ledtrad": "<p>Hur definieras enheten parsec? Blir antalet ljusår större eller mindre än antalet parsec?</p>",
     "traningsniva": 1,
     "svarEnhet": "ljusår",
-    "familjNyckel": "avstandsmatning__synvinkel_parallax_och_avstandsenheter"
+    "familjNyckel": "avstandsmatning__synvinkel_parallax_och_avstandsenheter",
+    "kgInstruktion": "1 pc är 3,26 ljusår."
   },
   {
     "kap": 5,
@@ -40201,7 +40213,8 @@ window.BANK2 = [
     "ledtrad": "<p>Hur många parsec är 10,8 ljusår? Hur hör avståndet i parsec ihop med parallaxen?</p>",
     "traningsniva": 1,
     "svarEnhet": "″",
-    "familjNyckel": "avstandsmatning__synvinkel_parallax_och_avstandsenheter"
+    "familjNyckel": "avstandsmatning__synvinkel_parallax_och_avstandsenheter",
+    "kgInstruktion": "1 pc är 3,26 ljusår."
   },
   {
     "miniräknare": true,
@@ -40483,7 +40496,8 @@ window.BANK2 = [
         "ledtrad": "<p>Hur många parsec är avståndet? Hur hör det ihop med parallaxen?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
-        "traningsniva": 2
+        "traningsniva": 2,
+        "kgInstruktion": "1 pc är 3,26 ljusår."
       },
       {
         "etikett": "b",
@@ -40498,7 +40512,8 @@ window.BANK2 = [
     ],
     "ledtrad": "<p>Hur många parsec bort är stjärnan?</p>",
     "traningsniva": 2,
-    "familjNyckel": "magnituder__apparent_och_absolut_magnitud"
+    "familjNyckel": "magnituder__apparent_och_absolut_magnitud",
+    "kgInstruktion": "1 pc är 3,26 ljusår."
   },
   {
     "kap": 5,
@@ -55879,7 +55894,7 @@ window.BANK2 = [
     "typ": "antennlängd",
     "poang": "(1/0/0)",
     "t": "<p>En trådlös telefon sänder mikrovågor med frekvensen 2,0 GHz. Antennen får högst vara en halv våglängd lång. Hur lång är den högst?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vågekvationen för ljus: \\(c=f\\lambda\\)</p><div class=\"facit-matte\">\\[\\frac\\lambda2=\\frac{3{,}00\\cdot10^8}{2\\cdot2{,}0\\cdot10^9}=0{,}075\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Våglängden är högst 0,075 m.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vågekvationen för ljus: \\(c=f\\lambda\\)</p><div class=\"facit-matte\">\\[\\frac\\lambda2=\\frac{3{,}00\\cdot10^8}{2\\cdot2{,}0\\cdot10^9}=0{,}075\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Antennen är högst 0,075 m lång.</p></div>",
     "id": "4.496",
     "miniräknare": true,
     "geogebra": false,
@@ -61124,7 +61139,7 @@ window.BANK2 = [
     {
       "txt": "Den ändras inte.",
       "ratt": false,
-      "kommentar": "\\(\\lambda\\) beror på rörelsemängden mv."
+      "kommentar": "\\(\\lambda\\) beror på rörelsemängden \\(mv\\)."
     }
   ]
 },
@@ -62169,14 +62184,14 @@ window.BANK2 = [
       "kommentar": "Rörelse längs fältet ger ingen magnetisk kraft på laddningarna."
     },
     {
-      "txt": "Spänningen blir Blv.",
+      "txt": "Spänningen blir \\(Blv\\).",
       "ratt": false,
       "kommentar": "Det gäller när rörelsen är vinkelrät mot fältet."
     },
     {
-      "txt": "Spänningen blir dubbelt så stor som Blv.",
+      "txt": "Spänningen blir dubbelt så stor som \\(Blv\\).",
       "ratt": false,
-      "kommentar": "Spänningen kan som mest bli Blv."
+      "kommentar": "Spänningen kan som mest bli \\(Blv\\)."
     },
     {
       "txt": "Det beror på stavens material.",
@@ -63362,7 +63377,7 @@ window.BANK2 = [
       "kommentar": "\\(\\gamma\\) är nära 1 vid låga farter."
     },
     {
-      "txt": "Den blir 2 när v = c",
+      "txt": "Den blir 2 när \\(v=c\\)",
       "ratt": false,
       "kommentar": "\\(\\gamma\\) är inte definierad för \\(v=c\\) och växer utan gräns."
     },
@@ -65152,7 +65167,7 @@ window.BANK2 = [
       "kommentar": "Kraften är störst när hastigheten är vinkelrät mot fältet."
     },
     {
-      "txt": "qvB",
+      "txt": "\\(qvB\\)",
       "ratt": false,
       "kommentar": "Det gäller bara vinkelrät rörelse."
     },
@@ -68874,14 +68889,15 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Hur många ljusår är en parsec?</p>",
+  "ledtrad": "<p>Blir antalet ljusår större eller mindre än antalet parsec?</p>",
   "familjNyckel": "avstandsmatning__synvinkel_parallax_och_avstandsenheter",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 7.82784,
   "tolerans": 0.0782784,
   "svarVardesiffror": 2,
-  "svarEnhet": "ljusår"
+  "svarEnhet": "ljusår",
+  "kgInstruktion": "1 pc är 3,26 ljusår."
 },
 {
   "id": "5.436",
@@ -70296,7 +70312,8 @@ window.BANK2 = [
   "svarEtiketter": [
     "Avstånd",
     "Fart"
-  ]
+  ],
+  "kgInstruktion": "1 pc är 3,26 ljusår."
 },
 {
   "id": "3.538",
@@ -70995,7 +71012,7 @@ window.BANK2 = [
     "Avstånd",
     "Restid"
   ],
-  "kgInstruktion": "1 pc är 3,086·10¹⁶ m."
+  "kgInstruktion": "1 pc är 3,086·10¹⁶ m eller 3,26 ljusår."
 },
 {
   "id": "5.483",
@@ -71993,7 +72010,7 @@ window.BANK2 = [
     {
       "txt": "Våglängderna är lika långa",
       "ratt": false,
-      "kommentar": "Våglängden beror på rörelsemängden mv, inte bara på farten."
+      "kommentar": "Våglängden beror på rörelsemängden \\(mv\\), inte bara på farten."
     },
     {
       "txt": "Den tyngre har en fjärdedel så lång våglängd",

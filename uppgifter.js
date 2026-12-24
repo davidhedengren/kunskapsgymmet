@@ -50249,7 +50249,7 @@ window.BANK = [
         "fraga": "Bestäm protonens acceleration.",
         "t": "<p>En proton startar från stillastående och påverkas av en konstant resulterande kraft på \\(1{,}2\\cdot10^{-17}\\) N genom en 3,2 km lång accelerator.</p><p>Bestäm protonens acceleration.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons andra lag, lös ut accelerationen: \\(a=\\dfrac{F_{\\text{res}}}{m}\\)</p><div class=\"facit-matte\">\\[a=\\frac{1{,}2\\cdot10^{-17}}{1{,}67\\cdot10^{-27}}\\approx7{,}19\\cdot10^{9}\\ \\mathrm{m/s^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7 200 000 000 m/s².</p></div>",
-        "ledtrad": "<p>Vilken massa har en proton? Hur hör den ihop med kraften och accelerationen?</p>",
+        "ledtrad": "<p>Hur hör massan ihop med kraften och accelerationen?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2,
@@ -50279,7 +50279,7 @@ window.BANK = [
         "arbetsinsats": 1
       }
     ],
-    "ledtrad": "<p>Vilken massa har en proton? Vilken fart får den, och hur hänger den ihop med sträckan?</p>",
+    "ledtrad": "<p>Hur stor acceleration ger kraften? Vilken fart får protonen, och hur hänger den ihop med sträckan?</p>",
     "traningsniva": 3,
     "familjNyckel": "newton2__f_ma",
     "arbetsinsats": 2,
@@ -53934,7 +53934,7 @@ window.BANK = [
       0.005
     ],
     "självrättning": true,
-    "ledtrad": "<p>Hur stor rörelsemängd har 30 kg vid farten 1 m/s? Vilken massa har en proton?</p>",
+    "ledtrad": "<p>Hur stor rörelsemängd har 30 kg vid farten 1 m/s? Vad händer med tiopotenserna när du multiplicerar?</p>",
     "traningsniva": 2,
     "typ": "rörelsemängd och tiopotenser",
     "miniräknare": true,
@@ -53977,7 +53977,7 @@ window.BANK = [
         "t": "<p>En proton har farten 2,0 · 10⁶ m/s.</p><p>Beräkna protonens rörelsemängd.</p>",
         "kgInstruktion": "Skriv rörelsemängden som a · 10⁻²¹ kg·m/s och svara bara med talet a. Protonens massa är 1,673·10⁻²⁷ kg.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rörelsemängd: \\(p=mv\\)</p><div class=\"facit-matte\">\\[p=1{,}673\\cdot10^{-27}\\cdot2{,}0\\cdot10^{6}\\]</div><div class=\"facit-matte\">\\[p=3{,}346\\cdot10^{-21}\\ \\mathrm{kg\\cdot m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,35. Rörelsemängden är alltså 3,35 · 10⁻²¹ kg·m/s.</p></div>",
-        "ledtrad": "<p>Vilken massa har en proton? Vad händer med tiopotenserna när du multiplicerar?</p>",
+        "ledtrad": "<p>Vad händer med tiopotenserna när du multiplicerar?</p>",
         "niva": "E",
         "traningsniva": 2,
         "arbetsinsats": 1,
@@ -54710,7 +54710,7 @@ window.BANK = [
     "typ": "lägesenergi och temperatur",
     "poang": "(1/3/0)",
     "t": "<p>I ett vattenfall faller vatten 93 m. Anta att all lägesenergi blir värme i vattnet.</p><ol type=\"a\"><li>Hur mycket lägesenergi frigörs per kilogram vatten?</li><li>Hur mycket ökar vattnets temperatur?</li><li>Hur hög måste fallhöjden vara för att temperaturen ska öka med 1,0 °C?</li><li>Ge två skäl till att temperaturen i ett verkligt vattenfall kan öka mer eller mindre.</li></ol>",
-    "kgInstruktion": "Vattnets specifika värmekapacitet är 4180 J/(kg·°C).",
+    "kgInstruktion": "Vattnets specifika värmekapacitet är 4180 J/(kg·K).",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägesenergi per kilogram: \\(\\dfrac{E_p}{m}=gh\\)</p><div class=\"facit-matte\">\\[\\frac{E_p}{m}=9{,}82\\cdot93\\approx913\\ \\mathrm{J/kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 913 J/kg.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energiprincipen: \\(mgh=cm\\Delta T\\)</p><p>Massan förkortas bort.</p><div class=\"facit-matte\">\\[\\Delta T=\\frac{gh}{c}=\\frac{9{,}82\\cdot93}{4180}\\approx0{,}218\\ ^\\circ\\mathrm C\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 0,218 °C.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energiprincipen: \\(gh=c\\Delta T\\), lös ut \\(h\\)</p><div class=\"facit-matte\">\\[h=\\frac{c\\Delta T}{g}=\\frac{4180\\cdot1{,}0}{9{,}82}\\approx426\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 426 m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energiprincipen med förluster: \\(mgh=cm\\Delta T+E_{\\text{annat}}\\)</p><p>Energi kan gå till luften och berget, en del vatten avdunstar och tar med sig energi, och vattnet kan fortfarande ha rörelseenergi där temperaturen mäts.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Till exempel värme till omgivningen och avdunstning.</p></div></div></div>",
     "familj": "Lägesenergi och lyftarbete",
     "formaga": [
@@ -101839,7 +101839,7 @@ window.BANK = [
           {
             "txt": "Resistansen blir större när strömmen ökar.",
             "ratt": false,
-            "kommentar": "Då skulle kvoten U/I öka och grafen bli allt brantare. En rät linje har samma lutning överallt."
+            "kommentar": "Då skulle kvoten \\(\\dfrac{U}{I}\\) öka och grafen bli allt brantare. En rät linje har samma lutning överallt."
           },
           {
             "txt": "Resistansen är konstant.",
@@ -103716,7 +103716,7 @@ window.BANK = [
           {
             "txt": "Krafterna är lika stora för den angivna massan.",
             "ratt": true,
-            "kommentar": "Massan beräknades genom att sätta mg lika med den elektriska kraften."
+            "kommentar": "Massan beräknades genom att sätta \\(mg\\) lika med den elektriska kraften."
           },
           {
             "txt": "Den laddade kulan måste ha just den massan.",
@@ -107040,7 +107040,8 @@ window.BANK = [
         "ledtrad": "<p>Vilken massa har två väteatomer och två neutroner tillsammans?</p>",
         "t": "<p>En atom av helium-4 har 2 protoner, 2 neutroner och atommassan 4,002603 u.</p><p>Bestäm massdefekten i u.</p>",
         "arbetsinsats": 1,
-        "miniräknare": true
+        "miniräknare": true,
+        "kgInstruktion": "En väteatom har massan 1,007825 u och en neutron 1,008665 u."
       },
       {
         "etikett": "b",
@@ -107074,7 +107075,8 @@ window.BANK = [
     "svarEnhet": [
       "u",
       "MeV"
-    ]
+    ],
+    "kgInstruktion": "En väteatom har massan 1,007825 u och en neutron 1,008665 u."
   },
   {
     "id": "9.204",
@@ -107549,17 +107551,17 @@ window.BANK = [
       {
         "txt": "¹²₆C och ¹²₇N",
         "ratt": false,
-        "kommentar": "Atomnumren är olika."
+        "kommentar": "Atomnumren är 6 och 7, så det är kol och kväve."
       },
       {
         "txt": "¹⁶₈O och ¹⁴₇N",
         "ratt": false,
-        "kommentar": "Atomnumren är olika."
+        "kommentar": "Atomnumren är 8 och 7, så det är syre och kväve."
       },
       {
         "txt": "²³₁₁Na och ²⁴₁₂Mg",
         "ratt": false,
-        "kommentar": "Atomnumren är olika."
+        "kommentar": "Atomnumren är 11 och 12, så det är natrium och magnesium."
       }
     ],
     "traningsniva": 1,
@@ -108487,10 +108489,11 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 1,
         "poang": "1/0/0",
-        "ledtrad": "<p>Vilken massa har en väteatom? Vilken massa har en neutron?</p>",
+        "ledtrad": "<p>Hur får du en gemensam massa av två? Varför behöver du behålla alla decimaler?</p>",
         "t": "<p>En deuteriumatom, ²₁H, har massan 2,014102 u.</p><p>Hur stor massa har en fri väteatom och en fri neutron tillsammans?</p>",
         "arbetsinsats": 1,
-        "miniräknare": true
+        "miniräknare": true,
+        "kgInstruktion": "En väteatom har massan 1,007825 u och en neutron 1,008665 u."
       },
       {
         "etikett": "b",
@@ -108509,7 +108512,8 @@ window.BANK = [
         "ledtrad": "<p>Hur mycket mindre är atomens massa än delarnas massa tillsammans?</p>",
         "t": "<p>En deuteriumatom, ²₁H, har massan 2,014102 u.</p><p>En fri väteatom och en fri neutron har tillsammans massan 2,016490 u. Bestäm massdefekten i u.</p>",
         "arbetsinsats": 1,
-        "miniräknare": true
+        "miniräknare": true,
+        "kgInstruktion": "En väteatom har massan 1,007825 u och en neutron 1,008665 u."
       },
       {
         "etikett": "c",
@@ -108561,7 +108565,8 @@ window.BANK = [
       "Nuklider, isotoper och bindningsenergi"
     ],
     "spelIntro": "<p>En deuteriumatom, ²₁H, har massan 2,014102 u.</p>",
-    "manuellKomplettering": false
+    "manuellKomplettering": false,
+    "kgInstruktion": "En väteatom har massan 1,007825 u och en neutron 1,008665 u."
   },
   {
     "id": "9.209",
@@ -109479,7 +109484,8 @@ window.BANK = [
         "ledtrad": "<p>Räkna med två väteatomer och två neutroner. Hur många nukleoner är det?</p>",
         "t": "<p>Helium-4 har atommassan 4,002602 u och uran-238 har atommassan 238,050788 u.</p><p>Helium-4 har 2 protoner och 2 neutroner. Bestäm bindningsenergin per nukleon i MeV.</p>",
         "arbetsinsats": 1,
-        "miniräknare": true
+        "miniräknare": true,
+        "kgInstruktion": "En väteatom har massan 1,007825 u och en neutron 1,008665 u."
       },
       {
         "etikett": "b",
@@ -109498,7 +109504,8 @@ window.BANK = [
         "ledtrad": "<p>Uran har atomnumret 92. Hur många neutroner har kärnan?</p>",
         "t": "<p>Helium-4 har atommassan 4,002602 u och uran-238 har atommassan 238,050788 u.</p><p>Uran-238 har 92 protoner och 146 neutroner. Bestäm bindningsenergin per nukleon i MeV.</p>",
         "arbetsinsats": 1,
-        "miniräknare": true
+        "miniräknare": true,
+        "kgInstruktion": "En väteatom har massan 1,007825 u och en neutron 1,008665 u."
       }
     ],
     "svarsstruktur": "ordnad",
@@ -109513,7 +109520,8 @@ window.BANK = [
     "svarEnhet": [
       "MeV",
       "MeV"
-    ]
+    ],
+    "kgInstruktion": "En väteatom har massan 1,007825 u och en neutron 1,008665 u."
   },
   {
     "id": "9.217",
@@ -111297,7 +111305,8 @@ window.BANK = [
     "familjTidigare": [
       "Beta-plus-sönderfall"
     ],
-    "manuellKomplettering": false
+    "manuellKomplettering": false,
+    "kgInstruktion": "En elektron har massan 0,000549 u."
   },
   {
     "id": "9.46",
@@ -112108,7 +112117,7 @@ window.BANK = [
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "Väteatomens massa är 1,007825 u och heliumatomens 4,002603 u. Bestäm massminskningen i u.",
+        "fraga": "Väteatomens massa är 1,007825 u. Bestäm massminskningen i u.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massminskning: \\(\\Delta m=4m_{\\mathrm H}-m_{\\mathrm{He}}\\)</p><div class=\"facit-matte\">\\[4\\cdot1{,}007825=4{,}031300\\ \\mathrm{u}\\]</div><div class=\"facit-matte\">\\[\\Delta m=4{,}031300-4{,}002603=0{,}028697\\ \\mathrm{u}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,028697 u.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 0.028697000000000195,
@@ -112121,7 +112130,7 @@ window.BANK = [
         "traningsniva": 2,
         "poang": "1/0/0",
         "ledtrad": "<p>Vilken massa har fyra väteatomer tillsammans?</p>",
-        "t": "<p>Fyra väteatomer omvandlas till en heliumatom i solens fusionskedja. Heliumatomens massa är 4,002603 u.</p><p>Väteatomens massa är 1,007825 u och heliumatomens 4,002603 u. Bestäm massminskningen i u.</p>",
+        "t": "<p>Fyra väteatomer omvandlas till en heliumatom i solens fusionskedja. Heliumatomens massa är 4,002603 u.</p><p>Väteatomens massa är 1,007825 u. Bestäm massminskningen i u.</p>",
         "arbetsinsats": 1,
         "miniräknare": true
       },
@@ -112176,7 +112185,8 @@ window.BANK = [
       "Kärnreaktioner, massa och energi"
     ],
     "spelIntro": "<p>Fyra väteatomer omvandlas till en heliumatom i solens fusionskedja. Heliumatomens massa är 4,002603 u.</p>",
-    "manuellKomplettering": false
+    "manuellKomplettering": false,
+    "kgInstruktion": "En väteatom har massan 1,007825 u."
   },
   {
     "id": "9.54",
@@ -113221,7 +113231,8 @@ window.BANK = [
         "ledtrad": "<p>Vilken massa har tre väteatomer och fyra neutroner tillsammans?</p>",
         "t": "<p>En atom av litium-7 har 3 protoner, 4 neutroner och atommassan 7,016003 u.</p><p>Bestäm massdefekten i u.</p>",
         "arbetsinsats": 1,
-        "miniräknare": true
+        "miniräknare": true,
+        "kgInstruktion": "En väteatom har massan 1,007825 u och en neutron 1,008665 u."
       },
       {
         "etikett": "c",
@@ -113251,7 +113262,8 @@ window.BANK = [
     "manuellKomplettering": false,
     "familjTidigare": [
       "Nuklider, isotoper och bindningsenergi"
-    ]
+    ],
+    "kgInstruktion": "En väteatom har massan 1,007825 u och en neutron 1,008665 u."
   },
   {
     "id": "9.226",
@@ -113399,7 +113411,8 @@ window.BANK = [
         "ledtrad": "<p>Vilken massa har 26 väteatomer och 30 neutroner tillsammans?</p>",
         "t": "<p>En atom av järn-56 har 26 protoner, 30 neutroner och atommassan 55,934936 u.</p><p>Bestäm massdefekten i u.</p>",
         "arbetsinsats": 1,
-        "miniräknare": true
+        "miniräknare": true,
+        "kgInstruktion": "En väteatom har massan 1,007825 u och en neutron 1,008665 u."
       },
       {
         "etikett": "c",
@@ -113429,7 +113442,8 @@ window.BANK = [
     "manuellKomplettering": false,
     "familjTidigare": [
       "Nuklider, isotoper och bindningsenergi"
-    ]
+    ],
+    "kgInstruktion": "En väteatom har massan 1,007825 u och en neutron 1,008665 u."
   },
   {
     "id": "9.228",
@@ -113892,7 +113906,8 @@ window.BANK = [
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
-    "manuellKomplettering": false
+    "manuellKomplettering": false,
+    "kgInstruktion": "En proton har massan 1,007276 u och en neutron 1,008665 u."
   },
   {
     "id": "9.65",
@@ -114251,7 +114266,8 @@ window.BANK = [
     "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
-    "manuellKomplettering": false
+    "manuellKomplettering": false,
+    "kgInstruktion": "En proton har massan 1,007276 u och en neutron 1,008665 u."
   },
   {
     "id": "9.236",
@@ -114278,7 +114294,8 @@ window.BANK = [
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
-    "manuellKomplettering": false
+    "manuellKomplettering": false,
+    "kgInstruktion": "En proton har massan 1,007276 u och en neutron 1,008665 u."
   },
   {
     "id": "9.67",
@@ -114516,7 +114533,8 @@ window.BANK = [
     "familjTidigare": [
       "Nuklider, isotoper och bindningsenergi"
     ],
-    "manuellKomplettering": false
+    "manuellKomplettering": false,
+    "kgInstruktion": "En väteatom har massan 1,007825 u och en neutron 1,008665 u."
   },
   {
     "id": "9.239",
@@ -114543,7 +114561,8 @@ window.BANK = [
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
-    "manuellKomplettering": false
+    "manuellKomplettering": false,
+    "kgInstruktion": "En proton har massan 1,007276 u och en neutron 1,008665 u."
   },
   {
     "id": "9.240",
@@ -114991,7 +115010,8 @@ window.BANK = [
           "Beta-plus",
           "Elektroninfångning"
         ],
-        "miniräknare": true
+        "miniräknare": true,
+        "kgInstruktion": "En elektron har massan 0,000549 u."
       },
       {
         "etikett": "c",
@@ -115027,7 +115047,8 @@ window.BANK = [
         "ledtrad": "<p>Vilken partikel bildas vid beta-plus-sönderfall? Jämför också antalet elektroner i de neutrala atomerna.</p>",
         "t": "<p>En neutral moderatom har lite större massa än den neutrala dotteratomen. Hur liten måste masskillnaden vara för att elektroninfångning ska kunna frigöra energi medan beta-plus-sönderfall är omöjligt?</p>",
         "kgFristaende": true,
-        "miniräknare": true
+        "miniräknare": true,
+        "kgInstruktion": "En elektron har massan 0,000549 u."
       }
     ],
     "geogebra": false,
@@ -115058,7 +115079,8 @@ window.BANK = [
         "MeV"
       ],
       null
-    ]
+    ],
+    "kgInstruktion": "En elektron har massan 0,000549 u."
   },
   {
     "id": "9.73",
@@ -126122,8 +126144,8 @@ window.BANK = [
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "Hur långt har vikten fallit? Bortse från luftmotståndet.",
-        "t": "<p>En luftmadrass ska bromsa en fallande testvikt. Vikten har farten 36 m/s när den når madrassen och bromsas sedan till stillastående på 4,0 m med konstant acceleration. Bortse från luftmotståndet.</p><p>Hur långt har vikten fallit? Bortse från luftmotståndet.</p>",
+        "fraga": "Hur långt har vikten fallit innan den når madrassen?",
+        "t": "<p>En luftmadrass ska bromsa en fallande testvikt. Vikten har farten 36 m/s när den når madrassen och bromsas sedan till stillastående på 4,0 m med konstant acceleration. Bortse från luftmotståndet.</p><p>Hur långt har vikten fallit innan den når madrassen?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fallet: \\(mgh=\\dfrac{mv^2}{2}\\) ger \\(h=\\dfrac{v^2}{2g}\\)</p><div class=\"facit-matte\">\\[h=\\frac{36^2}{2\\cdot9{,}82}\\approx66{,}0\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 66,0 m.</p></div>",
         "ledtrad": "<p>Från vilken höjd måste vikten falla för att få farten 36 m/s?</p>",
         "niva": "E",
@@ -129408,12 +129430,12 @@ window.BANK = [
       {
         "txt": "Frysningen avger mindre energi",
         "ratt": false,
-        "kommentar": "Samma massa smälter och fryser. Energin är \\(l_sm\\) båda gångerna."
+        "kommentar": "Ingen energi försvinner. När samma massa fryser avges hela \\(l_sm\\)."
       },
       {
         "txt": "Frysningen avger mer energi",
         "ratt": false,
-        "kommentar": "Samma massa smälter och fryser. Energin är \\(l_sm\\) båda gångerna."
+        "kommentar": "Vattnet kan inte avge mer energi än isen tog upp. Energin är \\(l_sm\\) båda gångerna."
       }
     ]
   },
@@ -132858,7 +132880,7 @@ window.BANK = [
     "niva": "E",
     "poang": "(1/0/0)",
     "t": "<p>En kaffebryggare drar 1,10 A vid 230 V. Den ska värma 0,475 kg vatten från 22 °C till 90 °C. Anta att all värme går till vattnet. Hur lång tid tar det?</p>",
-    "kgInstruktion": "Vattnets specifika värmekapacitet är 4 180 J/(kg·°C).",
+    "kgInstruktion": "Vattnets specifika värmekapacitet är 4 180 J/(kg·K).",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Temperaturökningen är 90 − 22 = 68 °C. All värme går till vattnet.</p></li><li><p class=\"facit-rubrik\">Uppvärmning: \\(E=cm\\Delta T\\)</p><div class=\"facit-matte\">\\[E=0{,}475\\cdot4\\,180\\cdot68=135\\,014\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Elektrisk effekt: \\(P=UI\\)</p><div class=\"facit-matte\">\\[P=230\\cdot1{,}10=253\\ \\mathrm W\\]</div></li><li><p class=\"facit-rubrik\">Energi: \\(E=Pt\\)</p><p>Värmaren måste tillföra den beräknade värmeenergin.</p><div class=\"facit-matte\">\\[t=\\frac{135\\,014}{253}\\approx534\\ \\mathrm s\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(534\\ \\mathrm s\\).</p></div>",
     "id": "8.451",
     "miniräknare": true,
@@ -132885,7 +132907,7 @@ window.BANK = [
     "omr": "kopplingar",
     "niva": "E",
     "poang": "(2/0/0)",
-    "t": "<p>Ett batteri laddas med 13,5 mA vid 2,30 V under 4,2 timmar. Vid urladdning ger det 18 mA vid 1,60 V under 2,4 timmar. Batteriet har massan 15 g och specifika värmekapaciteten 975 J/(kg·°C).</p><ol type=\"a\"><li>Hur många procent av laddarens energi fås tillbaka vid urladdningen?</li><li>Anta att den energi som inte fås tillbaka blir värme i batteriet. Hur mycket ökar temperaturen?</li></ol>",
+    "t": "<p>Ett batteri laddas med 13,5 mA vid 2,30 V under 4,2 timmar. Vid urladdning ger det 18 mA vid 1,60 V under 2,4 timmar. Batteriet har massan 15 g och specifika värmekapaciteten 975 J/(kg·K).</p><ol type=\"a\"><li>Hur många procent av laddarens energi fås tillbaka vid urladdningen?</li><li>Anta att den energi som inte fås tillbaka blir värme i batteriet. Hur mycket ökar temperaturen?</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>13,5 mA = 0,0135 A och 18 mA = 0,018 A. Omvandla laddnings- och urladdningstid till sekunder.</p></li><li><p class=\"facit-rubrik\">Elektrisk energi: \\(E=UIt\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}E_{\\mathrm{in}}&=2{,}30\\cdot0{,}0135\\cdot(4{,}2\\cdot3600)\\\\&=469{,}476\\ \\mathrm J\\\\E_{\\mathrm{ut}}&=1{,}60\\cdot0{,}018\\cdot(2{,}4\\cdot3600)\\\\&=248{,}832\\ \\mathrm J\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Verkningsgrad: \\(\\eta=\\dfrac{E_{\\mathrm{nyttig}}}{E_{\\mathrm{in}}}\\)</p><p>Jämför återvunnen energi med tillförd energi.</p><div class=\"facit-matte\">\\[\\eta=\\frac{248{,}832}{469{,}476}\\cdot100\\approx53{,}0\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(53{,}0\\ \\%\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Värme enligt modellen: \\(E=E_{\\mathrm{in}}-E_{\\mathrm{ut}}\\)</p><div class=\"facit-matte\">\\[E=469{,}476-248{,}832=220{,}644\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Givet och sökt</p><p>15 g = 0,015 kg.</p></li><li><p class=\"facit-rubrik\">Uppvärmning: \\(E=cm\\Delta T\\)</p><p>En temperaturökning på 1 K är lika stor som en ökning på 1 °C.</p><div class=\"facit-matte\">\\[\\Delta T=\\frac{220{,}644}{0{,}015\\cdot975}\\approx15{,}1\\ \\mathrm K\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Temperaturen ökar med cirka \\(15\\ ^\\circ\\mathrm C\\).</p></div></div></div>",
     "id": "8.452",
     "miniräknare": true,
@@ -132921,7 +132943,7 @@ window.BANK = [
       "°C"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Ett batteri laddas med 13,5 mA vid 2,30 V under 4,2 timmar. Vid urladdning ger det 18 mA vid 1,60 V under 2,4 timmar. Batteriet har massan 15 g och specifika värmekapaciteten 975 J/(kg·°C).</p>",
+    "spelIntro": "<p>Ett batteri laddas med 13,5 mA vid 2,30 V under 4,2 timmar. Vid urladdning ger det 18 mA vid 1,60 V under 2,4 timmar. Batteriet har massan 15 g och specifika värmekapaciteten 975 J/(kg·K).</p>",
     "spelDelar": [
       {
         "etikett": "a",
@@ -132938,7 +132960,7 @@ window.BANK = [
         "traningsniva": 2,
         "poang": "1/0/0",
         "ledtrad": "<p>Hur mycket energi ger laddaren? Hur mycket ger batteriet tillbaka?</p>",
-        "t": "<p>Ett batteri laddas med 13,5 mA vid 2,30 V under 4,2 timmar. Vid urladdning ger det 18 mA vid 1,60 V under 2,4 timmar. Batteriet har massan 15 g och specifika värmekapaciteten 975 J/(kg·°C).</p><p>Hur många procent av laddarens energi fås tillbaka vid urladdningen?</p>",
+        "t": "<p>Ett batteri laddas med 13,5 mA vid 2,30 V under 4,2 timmar. Vid urladdning ger det 18 mA vid 1,60 V under 2,4 timmar. Batteriet har massan 15 g och specifika värmekapaciteten 975 J/(kg·K).</p><p>Hur många procent av laddarens energi fås tillbaka vid urladdningen?</p>",
         "arbetsinsats": 1
       },
       {
@@ -132956,7 +132978,7 @@ window.BANK = [
         "traningsniva": 2,
         "poang": "1/0/0",
         "ledtrad": "<p>Hur mycket energi krävs för att värma batteriet en grad?</p>",
-        "t": "<p>Ett batteri laddas med 13,5 mA vid 2,30 V under 4,2 timmar. Vid urladdning ger det 18 mA vid 1,60 V under 2,4 timmar. Batteriet har massan 15 g och specifika värmekapaciteten 975 J/(kg·°C).</p><p>Batteriet tar upp värmen 221 J. Hur mycket ökar batteriets temperatur?</p>",
+        "t": "<p>Ett batteri laddas med 13,5 mA vid 2,30 V under 4,2 timmar. Vid urladdning ger det 18 mA vid 1,60 V under 2,4 timmar. Batteriet har massan 15 g och specifika värmekapaciteten 975 J/(kg·K).</p><p>Batteriet tar upp värmen 221 J. Hur mycket ökar batteriets temperatur?</p>",
         "arbetsinsats": 1
       }
     ],
@@ -133029,7 +133051,7 @@ window.BANK = [
     "niva": "E",
     "poang": "(1/0/0)",
     "t": "<p>En elektromagnet drar 21,5 A vid 240 V. Den kyls med vatten som får bli 6,5 °C varmare. Anta att all elenergi värmer vattnet. Hur många kg vatten behövs per minut?</p>",
-    "kgInstruktion": "Vattnets specifika värmekapacitet är 4 180 J/(kg·°C).",
+    "kgInstruktion": "Vattnets specifika värmekapacitet är 4 180 J/(kg·K).",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Elektrisk effekt: \\(P=UI\\)</p><div class=\"facit-matte\">\\[P=240\\cdot21{,}5=5\\,160\\ \\mathrm W\\]</div></li><li><p class=\"facit-rubrik\">Energi: \\(E=Pt\\)</p><p>Under en minut måste vattnet ta upp denna energi.</p><div class=\"facit-matte\">\\[E=5\\,160\\cdot60=309\\,600\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Uppvärmning: \\(E=cm\\Delta T\\)</p><p>Vattnets temperatur får öka med 6,5 °C.</p><div class=\"facit-matte\">\\[m=\\frac{309\\,600}{4\\,180\\cdot6{,}5}\\approx11{,}4\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka \\(11\\ \\mathrm{kg/min}\\).</p></div>",
     "id": "8.455",
     "miniräknare": true,
@@ -133144,7 +133166,7 @@ window.BANK = [
     "niva": "E",
     "poang": "(1/0/0)",
     "t": "<p>En 12 V-värmare värmer 0,120 kg vatten från 20 °C till 90 °C på 8,0 minuter. Vattnet tar upp 85 % av elenergin. Hur stor är strömmen?</p>",
-    "kgInstruktion": "Vattnets specifika värmekapacitet är 4 180 J/(kg·°C).",
+    "kgInstruktion": "Vattnets specifika värmekapacitet är 4 180 J/(kg·K).",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Temperaturökningen är 70 °C och tiden 8,0 min = 480 s.</p></li><li><p class=\"facit-rubrik\">Uppvärmning: \\(E=cm\\Delta T\\)</p><div class=\"facit-matte\">\\[E=0{,}120\\cdot4\\,180\\cdot70=35\\,112\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Verkningsgrad: \\(\\eta=\\dfrac{E_{\\mathrm{nyttig}}}{E_{\\mathrm{in}}}\\)</p><p>Vattnet tar upp 85 % av elenergin. Därför är elenergin större än värmen till vattnet.</p><div class=\"facit-matte\">\\[E_{\\mathrm{el}}=\\frac{35\\,112}{0{,}85}\\approx41\\,308\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Energi: \\(E=Pt\\)</p><div class=\"facit-matte\">\\[P=\\frac{35\\,112}{0{,}85\\cdot480}\\approx86{,}1\\ \\mathrm W\\]</div></li><li><p class=\"facit-rubrik\">Elektrisk effekt: \\(P=UI\\)</p><p>Använd de oavrundade värdena i hela beräkningen.</p><div class=\"facit-matte\">\\[I=\\frac{35\\,112}{0{,}85\\cdot480\\cdot12}\\approx7{,}17\\ \\mathrm A\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7{,}17\\ \\mathrm A\\).</p></div>",
     "id": "8.457",
     "miniräknare": true,
@@ -133172,7 +133194,7 @@ window.BANK = [
     "niva": "E",
     "poang": "(1/0/0)",
     "t": "<p>En värmare har resistansen 100 Ω och ansluts till 230 V. Den ska värma 0,50 kg vatten från 20 °C till 100 °C. Anta att all värme går till vattnet. Hur lång tid tar det?</p>",
-    "kgInstruktion": "Vattnets specifika värmekapacitet är 4 180 J/(kg·°C).",
+    "kgInstruktion": "Vattnets specifika värmekapacitet är 4 180 J/(kg·K).",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Temperaturökningen är 100 − 20 = 80 °C. All värme går till vattnet.</p></li><li><p class=\"facit-rubrik\">Effekt i en resistor: \\(P=\\dfrac{U^2}{R}\\)</p><div class=\"facit-matte\">\\[P=\\frac{230^2}{100}=529\\ \\mathrm W\\]</div></li><li><p class=\"facit-rubrik\">Uppvärmning: \\(E=cm\\Delta T\\)</p><div class=\"facit-matte\">\\[E=0{,}50\\cdot4\\,180\\cdot80=167\\,200\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Energi: \\(E=Pt\\)</p><div class=\"facit-matte\">\\[t=\\frac{167\\,200}{529}\\approx316\\ \\mathrm s\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(316\\ \\mathrm s\\).</p></div>",
     "id": "8.458",
     "miniräknare": true,
@@ -133200,7 +133222,7 @@ window.BANK = [
     "niva": "E",
     "poang": "(1/0/0)",
     "t": "<p>En elvärmare ansluts till 230 V. Den värmer 109 kg vatten med 29 °C på 25 minuter. Anta att all värme går till vattnet. Bestäm värmarens resistans.</p>",
-    "kgInstruktion": "Vattnets specifika värmekapacitet är 4 180 J/(kg·°C).",
+    "kgInstruktion": "Vattnets specifika värmekapacitet är 4 180 J/(kg·K).",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Temperaturökningen är 29 °C och tiden 25 min = 1 500 s.</p></li><li><p class=\"facit-rubrik\">Uppvärmning: \\(E=cm\\Delta T\\)</p><div class=\"facit-matte\">\\[E=109\\cdot4\\,180\\cdot29=13\\,212\\,980\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Energi: \\(E=Pt\\)</p><div class=\"facit-matte\">\\[P=\\frac{13\\,212\\,980}{1\\,500}\\approx8\\,809\\ \\mathrm W\\]</div></li><li><p class=\"facit-rubrik\">Effekt i en resistor: \\(P=\\dfrac{U^2}{R}\\)</p><p>Använd effekten utan avrundning när resistansen beräknas.</p><div class=\"facit-matte\">\\[R=\\frac{230^2\\cdot1\\,500}{13\\,212\\,980}\\approx6{,}01\\ \\Omega\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6{,}01\\ \\Omega\\).</p></div>",
     "id": "8.459",
     "miniräknare": true,
@@ -133227,7 +133249,7 @@ window.BANK = [
     "omr": "kopplingar",
     "niva": "E",
     "poang": "(1/0/0)",
-    "t": "<p>En korv har massan 60 g och ska värmas med 72 °C. Dess specifika värmekapacitet är 2 500 J/(kg·°C). En värmare med resistansen 900 Ω ansluts till 230 V. Anta att all värme går till korven. Hur lång tid tar uppvärmningen?</p>",
+    "t": "<p>En korv har massan 60 g och ska värmas med 72 °C. Dess specifika värmekapacitet är 2 500 J/(kg·K). En värmare med resistansen 900 Ω ansluts till 230 V. Anta att all värme går till korven. Hur lång tid tar uppvärmningen?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>60 g = 0,060 kg. Temperaturökningen är 72 °C.</p></li><li><p class=\"facit-rubrik\">Uppvärmning: \\(E=cm\\Delta T\\)</p><div class=\"facit-matte\">\\[E=0{,}060\\cdot2\\,500\\cdot72=10\\,800\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Effekt i en resistor: \\(P=\\dfrac{U^2}{R}\\)</p><div class=\"facit-matte\">\\[P=\\frac{230^2}{900}\\approx58{,}8\\ \\mathrm W\\]</div></li><li><p class=\"facit-rubrik\">Energi: \\(E=Pt\\)</p><p>All värme går till korven. Behåll full precision för effekten.</p><div class=\"facit-matte\">\\[t=\\frac{10\\,800\\cdot900}{230^2}\\approx184\\ \\mathrm s\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(184\\ \\mathrm s\\).</p></div>",
     "id": "8.460",
     "miniräknare": true,
@@ -133343,7 +133365,7 @@ window.BANK = [
     "niva": "C",
     "poang": "(1/1/0)",
     "t": "<p>En värmare drar 1,5 A vid 230 V. Den ska värma och smälta 0,72 kg is som är −18 °C. Anta att all värme går till isen.</p><ol type=\"a\"><li>Bestäm värmarens resistans.</li><li>Hur lång tid behövs för att få vatten vid 0 °C?</li></ol>",
-    "kgInstruktion": "Isens specifika värmekapacitet är 2 100 J/(kg·°C) och smältvärme 334 kJ/kg.",
+    "kgInstruktion": "Isens specifika värmekapacitet är 2 100 J/(kg·K) och smältvärme 334 kJ/kg.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ohms lag: \\(U=RI\\)</p><div class=\"facit-matte\">\\[R=\\frac{230}{1{,}5}\\approx153\\ \\Omega\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(153\\ \\Omega\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Isen måste först värmas från −18 °C till 0 °C och därefter smältas. Sökt: den totala tiden.</p></li><li><p class=\"facit-rubrik\">Uppvärmning: \\(E=cm\\Delta T\\)</p><div class=\"facit-matte\">\\[E_{\\mathrm{värma}}=0{,}72\\cdot2\\,100\\cdot18=27\\,216\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Smältenergi: \\(E=l_s m\\)</p><div class=\"facit-matte\">\\[E_{\\mathrm{smälta}}=0{,}72\\cdot334\\,000=240\\,480\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Addera energin för de två stegen</p><div class=\"facit-matte\">\\[E=27\\,216+240\\,480=267\\,696\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Elektrisk effekt: \\(P=UI\\)</p><div class=\"facit-matte\">\\[P=230\\cdot1{,}5=345\\ \\mathrm W\\]</div></li><li><p class=\"facit-rubrik\">Energi: \\(E=Pt\\)</p><p>All värme går till isen enligt uppgiften.</p><div class=\"facit-matte\">\\[t=\\frac{267\\,696}{345}\\approx776\\ \\mathrm s\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(776\\ \\mathrm s\\).</p></div></div></div>",
     "id": "8.462",
     "miniräknare": true,
@@ -133417,7 +133439,7 @@ window.BANK = [
         "ledtrad": "<p>Vilka två förändringar måste isen genomgå innan allt är vatten vid 0 °C?</p>",
         "t": "<p>En värmare drar 1,5 A vid 230 V. Den ska värma och smälta 0,72 kg is som är −18 °C. Anta att all värme går till isen.</p><p>Hur lång tid behövs för att få vatten vid 0 °C?</p>",
         "arbetsinsats": 2,
-        "kgInstruktion": "Isens specifika värmekapacitet är 2 100 J/(kg·°C) och smältvärme 334 kJ/kg."
+        "kgInstruktion": "Isens specifika värmekapacitet är 2 100 J/(kg·K) och smältvärme 334 kJ/kg."
       }
     ],
     "ledtrad": "<p>Vilka två steg går isen igenom? Hur mycket energi ger värmaren varje sekund?</p>",
@@ -160663,7 +160685,8 @@ window.BANK = [
         "ledtrad": "<p>Hur mycket minskar massan när två elektronmassor också dras bort?</p>",
         "t": "<p>Fluor-18 beta-plus-sönderfaller till syre-18. De neutrala atommassorna är 18,000938 u och 17,999160 u.</p><p>Bestäm frigjord energi i MeV.</p>",
         "arbetsinsats": 1,
-        "miniräknare": true
+        "miniräknare": true,
+        "kgInstruktion": "En elektron har massan 0,000549 u."
       },
       {
         "etikett": "b",
@@ -160707,7 +160730,8 @@ window.BANK = [
       "a",
       "b"
     ],
-    "manuellKomplettering": true
+    "manuellKomplettering": true,
+    "kgInstruktion": "En elektron har massan 0,000549 u."
   },
   {
     "id": "9.241",
@@ -161055,11 +161079,12 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 2,
         "poang": "1/0/0",
-        "ledtrad": "<p>Vad väger en väteatom, och vad väger en neutron? Hur många är det av varje?</p>",
+        "ledtrad": "<p>Vilka två produkter ska du lägga ihop?</p>",
         "t": "<p>Beryllium-7 har 4 protoner, 3 neutroner och atommassan 7,0169287 u.</p><p>Bestäm den totala massan hos fyra väteatomer och tre neutroner.</p>",
         "arbetsinsats": 1,
         "miniräknare": true,
-        "svarVardesiffror": 5
+        "svarVardesiffror": 5,
+        "kgInstruktion": "En väteatom har massan 1,007825 u och en neutron 1,0086649 u."
       },
       {
         "etikett": "b",
@@ -161110,7 +161135,8 @@ window.BANK = [
       5,
       null,
       null
-    ]
+    ],
+    "kgInstruktion": "En väteatom har massan 1,007825 u och en neutron 1,0086649 u."
   },
   {
     "kap": 9,
@@ -161137,7 +161163,8 @@ window.BANK = [
     "familjNyckel": "nuklider__massdefekt_och_bindningsenergi",
     "arbetsinsats": 1,
     "spel": true,
-    "manuellKomplettering": false
+    "manuellKomplettering": false,
+    "kgInstruktion": "En väteatom har massan 1,007825 u och en neutron 1,0086649 u."
   },
   {
     "kap": 9,
@@ -161199,7 +161226,8 @@ window.BANK = [
         "ledtrad": "<p>Vilken massa har två väteatomer och en neutron tillsammans?</p>",
         "t": "<p>En atom av helium-3 har 2 protoner, 1 neutron och atommassan 3,0160293 u. Bestäm massdefekten i u.</p>",
         "arbetsinsats": 1,
-        "miniräknare": true
+        "miniräknare": true,
+        "kgInstruktion": "En väteatom har massan 1,007825 u och en neutron 1,0086649 u."
       },
       {
         "etikett": "b",
@@ -161218,7 +161246,8 @@ window.BANK = [
         "ledtrad": "<p>Vilken massa har en väteatom och två neutroner tillsammans?</p>",
         "t": "<p>En atom av väte-3 har 1 proton, 2 neutroner och atommassan 3,0160493 u. Bestäm massdefekten i u.</p>",
         "arbetsinsats": 1,
-        "miniräknare": true
+        "miniräknare": true,
+        "kgInstruktion": "En väteatom har massan 1,007825 u och en neutron 1,0086649 u."
       }
     ],
     "ledtrad": "<p>Vilken massa har atomens delar när de är fria? Jämför med atomens massa.</p>",
@@ -161226,7 +161255,8 @@ window.BANK = [
     "familjNyckel": "nuklider__massdefekt_och_bindningsenergi",
     "arbetsinsats": 2,
     "spel": true,
-    "manuellKomplettering": false
+    "manuellKomplettering": false,
+    "kgInstruktion": "En väteatom har massan 1,007825 u och en neutron 1,0086649 u."
   },
   {
     "kap": 9,
@@ -161254,7 +161284,8 @@ window.BANK = [
     "arbetsinsats": 1,
     "spel": true,
     "manuellKomplettering": false,
-    "svarVardesiffror": 6
+    "svarVardesiffror": 6,
+    "kgInstruktion": "En väteatom har massan 1,007825 u och en neutron 1,0086649 u."
   },
   {
     "kap": 9,
@@ -161316,7 +161347,8 @@ window.BANK = [
         "ledtrad": "<p>Vilken massa har åtta väteatomer och åtta neutroner tillsammans?</p>",
         "t": "<p>En syre-16-atom har 8 protoner, 8 neutroner och atommassan 15,9949146 u. Bestäm massdefekten i u.</p>",
         "arbetsinsats": 1,
-        "miniräknare": true
+        "miniräknare": true,
+        "kgInstruktion": "En väteatom har massan 1,007825 u och en neutron 1,0086649 u."
       },
       {
         "etikett": "b",
@@ -161343,7 +161375,8 @@ window.BANK = [
     "familjNyckel": "nuklider__massdefekt_och_bindningsenergi",
     "arbetsinsats": 2,
     "spel": true,
-    "manuellKomplettering": false
+    "manuellKomplettering": false,
+    "kgInstruktion": "En väteatom har massan 1,007825 u och en neutron 1,0086649 u."
   },
   {
     "kap": 9,
@@ -161405,7 +161438,8 @@ window.BANK = [
         "ledtrad": "<p>Vilken massa har tre väteatomer och tre neutroner tillsammans?</p>",
         "t": "<p>Litium-6 har 3 protoner, 3 neutroner och atommassan 6,0151229 u.</p><p>Bestäm bindningsenergin i MeV.</p>",
         "arbetsinsats": 1,
-        "miniräknare": true
+        "miniräknare": true,
+        "kgInstruktion": "En väteatom har massan 1,007825 u och en neutron 1,0086649 u."
       },
       {
         "etikett": "b",
@@ -161432,7 +161466,8 @@ window.BANK = [
     "familjNyckel": "nuklider__massdefekt_och_bindningsenergi",
     "arbetsinsats": 2,
     "spel": true,
-    "manuellKomplettering": false
+    "manuellKomplettering": false,
+    "kgInstruktion": "En väteatom har massan 1,007825 u och en neutron 1,0086649 u."
   },
   {
     "kap": 9,
@@ -161494,7 +161529,8 @@ window.BANK = [
         "ledtrad": "<p>Vilken massa har 82 väteatomer och 124 neutroner tillsammans?</p>",
         "t": "<p>Bly-206 har 82 protoner, 124 neutroner och atommassan 205,9744653 u.</p><p>Bestäm bindningsenergin i MeV.</p>",
         "arbetsinsats": 1,
-        "miniräknare": true
+        "miniräknare": true,
+        "kgInstruktion": "En väteatom har massan 1,007825 u och en neutron 1,0086649 u."
       },
       {
         "etikett": "b",
@@ -161521,7 +161557,8 @@ window.BANK = [
     "familjNyckel": "nuklider__massdefekt_och_bindningsenergi",
     "arbetsinsats": 2,
     "spel": true,
-    "manuellKomplettering": false
+    "manuellKomplettering": false,
+    "kgInstruktion": "En väteatom har massan 1,007825 u och en neutron 1,0086649 u."
   },
   {
     "kap": 9,
@@ -161548,7 +161585,8 @@ window.BANK = [
     "familjNyckel": "nuklider__massdefekt_och_bindningsenergi",
     "arbetsinsats": 1,
     "spel": true,
-    "manuellKomplettering": false
+    "manuellKomplettering": false,
+    "kgInstruktion": "En väteatom har massan 1,007825 u och en neutron 1,0086649 u."
   },
   {
     "kap": 9,
@@ -161577,7 +161615,8 @@ window.BANK = [
     "arbetsinsats": 2,
     "spel": true,
     "manuellKomplettering": false,
-    "svarVardesiffror": 6
+    "svarVardesiffror": 6,
+    "kgInstruktion": "En väteatom har massan 1,007825 u och en neutron 1,0086649 u."
   },
   {
     "kap": 9,
@@ -161640,7 +161679,8 @@ window.BANK = [
         "ledtrad": "<p>Är kväve-13 och en neutron tillsammans lättare eller tyngre än kväve-14?</p>",
         "t": "<p>En kväve-14-atom har massan 14,0030740 u. Kväve-13 har massan 13,0057386 u. Hur mycket energi krävs för att slå loss en neutron ur kväve-14?</p>",
         "arbetsinsats": 2,
-        "miniräknare": true
+        "miniräknare": true,
+        "kgInstruktion": "En neutron har massan 1,0086649 u."
       },
       {
         "etikett": "b",
@@ -161659,7 +161699,8 @@ window.BANK = [
         "ledtrad": "<p>Är kol-13 och en väteatom tillsammans lättare eller tyngre än kväve-14?</p>",
         "t": "<p>En kväve-14-atom har massan 14,0030740 u. Kol-13 har massan 13,0033548 u. Hur mycket energi krävs för att slå loss en proton ur kväve-14?</p>",
         "arbetsinsats": 2,
-        "miniräknare": true
+        "miniräknare": true,
+        "kgInstruktion": "En väteatom har massan 1,007825 u."
       }
     ],
     "ledtrad": "<p>Är delarna tillsammans lättare eller tyngre än kväve-14-atomen?</p>",
@@ -161667,7 +161708,8 @@ window.BANK = [
     "familjNyckel": "nuklider__massdefekt_och_bindningsenergi",
     "arbetsinsats": 2,
     "spel": true,
-    "manuellKomplettering": false
+    "manuellKomplettering": false,
+    "kgInstruktion": "En väteatom har massan 1,007825 u och en neutron 1,0086649 u."
   },
   {
     "kap": 9,
@@ -161729,7 +161771,8 @@ window.BANK = [
         "ledtrad": "<p>Vilken massa har åtta väteatomer och sju neutroner tillsammans?</p>",
         "t": "<p>En atom av syre-15 har 8 protoner, 7 neutroner och atommassan 15,0030656 u. Bestäm bindningsenergin i MeV.</p>",
         "arbetsinsats": 1,
-        "miniräknare": true
+        "miniräknare": true,
+        "kgInstruktion": "En väteatom har massan 1,007825 u och en neutron 1,0086649 u."
       },
       {
         "etikett": "b",
@@ -161748,7 +161791,8 @@ window.BANK = [
         "ledtrad": "<p>Vilken massa har sju väteatomer och åtta neutroner tillsammans?</p>",
         "t": "<p>En atom av kväve-15 har 7 protoner, 8 neutroner och atommassan 15,0001089 u. Bestäm bindningsenergin i MeV.</p>",
         "arbetsinsats": 1,
-        "miniräknare": true
+        "miniräknare": true,
+        "kgInstruktion": "En väteatom har massan 1,007825 u och en neutron 1,0086649 u."
       }
     ],
     "ledtrad": "<p>Vilken massa har atomens delar när de är fria? Jämför med atomens massa.</p>",
@@ -161756,7 +161800,8 @@ window.BANK = [
     "familjNyckel": "nuklider__massdefekt_och_bindningsenergi",
     "arbetsinsats": 2,
     "spel": true,
-    "manuellKomplettering": false
+    "manuellKomplettering": false,
+    "kgInstruktion": "En väteatom har massan 1,007825 u och en neutron 1,0086649 u."
   },
   {
     "kap": 9,
@@ -162006,7 +162051,8 @@ window.BANK = [
     "familjNyckel": "fission__fission_och_energiutvinning",
     "arbetsinsats": 2,
     "spel": true,
-    "manuellKomplettering": false
+    "manuellKomplettering": false,
+    "kgInstruktion": "En neutron har massan 1,008665 u."
   },
   {
     "kap": 9,
@@ -162087,14 +162133,16 @@ window.BANK = [
           "Neutroner",
           "Energi"
         ],
-        "miniräknare": true
+        "miniräknare": true,
+        "kgInstruktion": "En neutron har massan 1,008665 u."
       }
     ],
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
       "a"
     ],
-    "manuellKomplettering": false
+    "manuellKomplettering": false,
+    "kgInstruktion": "En neutron har massan 1,008665 u."
   },
   {
     "kap": 9,
@@ -164060,7 +164108,8 @@ window.BANK = [
     "familjNyckel": "aktivitet__aktivitet_och_antal_karnor",
     "arbetsinsats": 2,
     "spel": true,
-    "manuellKomplettering": false
+    "manuellKomplettering": false,
+    "kgInstruktion": "1 Ci är 3,7·10¹⁰ Bq."
   },
   {
     "kap": 9,
@@ -164144,7 +164193,8 @@ window.BANK = [
     "familjNyckel": "aktivitet__aktivitet_och_antal_karnor",
     "arbetsinsats": 2,
     "spel": true,
-    "manuellKomplettering": false
+    "manuellKomplettering": false,
+    "kgInstruktion": "1 Ci är 3,7·10¹⁰ Bq."
   },
   {
     "kap": 9,
@@ -174789,7 +174839,8 @@ window.BANK = [
         "niva": "C",
         "poang": "(0/1/0)",
         "traningsniva": 4,
-        "arbetsinsats": 3
+        "arbetsinsats": 3,
+        "kgInstruktion": "Vattnets densitet är 1 000 kg/m³."
       },
       {
         "etikett": "b",
@@ -174800,7 +174851,8 @@ window.BANK = [
         "niva": "C",
         "poang": "(0/1/0)",
         "traningsniva": 4,
-        "arbetsinsats": 3
+        "arbetsinsats": 3,
+        "kgInstruktion": "Vattnets densitet är 1 000 kg/m³."
       },
       {
         "etikett": "c",
@@ -174811,7 +174863,8 @@ window.BANK = [
         "niva": "C",
         "poang": "(0/1/0)",
         "traningsniva": 4,
-        "arbetsinsats": 3
+        "arbetsinsats": 3,
+        "kgInstruktion": "Vattnets densitet är 1 000 kg/m³."
       }
     ],
     "ledtrad": "<p>Hur stort är det absoluta trycket på djupet? Glöm inte luften ovanför vattnet.</p>",
@@ -174823,7 +174876,8 @@ window.BANK = [
       3,
       3,
       3
-    ]
+    ],
+    "kgInstruktion": "Vattnets densitet är 1 000 kg/m³."
   },
   {
     "kap": 6,
@@ -174881,7 +174935,8 @@ window.BANK = [
         "niva": "C",
         "poang": "(0/1/0)",
         "traningsniva": 4,
-        "arbetsinsats": 3
+        "arbetsinsats": 3,
+        "kgInstruktion": "Vattnets densitet är 1 000 kg/m³."
       },
       {
         "etikett": "b",
@@ -174892,7 +174947,8 @@ window.BANK = [
         "niva": "C",
         "poang": "(0/1/0)",
         "traningsniva": 4,
-        "arbetsinsats": 3
+        "arbetsinsats": 3,
+        "kgInstruktion": "Vattnets densitet är 1 000 kg/m³."
       },
       {
         "etikett": "c",
@@ -174903,7 +174959,8 @@ window.BANK = [
         "niva": "C",
         "poang": "(0/1/0)",
         "traningsniva": 4,
-        "arbetsinsats": 3
+        "arbetsinsats": 3,
+        "kgInstruktion": "Vattnets densitet är 1 000 kg/m³."
       }
     ],
     "ledtrad": "<p>Både trycket och temperaturen ändras. Hur stort är trycket på djupet?</p>",
@@ -174920,7 +174977,8 @@ window.BANK = [
       3,
       3,
       3
-    ]
+    ],
+    "kgInstruktion": "Vattnets densitet är 1 000 kg/m³."
   },
   {
     "kap": 6,
@@ -188259,7 +188317,7 @@ window.BANK = [
     "niva": "E",
     "poang": "(2/0/0)",
     "t": "<p>I solens inre finns fria protoner. Protonerna behandlas som partiklar i en ideal gas. Temperaturen är 2,0·10⁷ K.</p><ol type=\"a\"><li>Bestäm en protons genomsnittliga rörelseenergi.</li><li>Vilken fart motsvarar denna rörelseenergi?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Genomsnittlig rörelseenergi: \\(E_k=\\frac{3}{2}kT\\)</p><div class=\"facit-matte\">\\[E_k=1{,}5\\cdot1{,}3806\\cdot10^{-23}\\cdot2{,}0\\cdot10^7\\approx4{,}1\\cdot10^{-16}\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4{,}1\\cdot10^{-16}\\) J.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rörelseenergi: \\(E_k=\\frac{mv^2}{2}\\), lös ut \\(v=\\sqrt{\\frac{2E_k}{m}}\\)</p><div class=\"facit-matte\">\\[v=\\sqrt{\\frac{2\\cdot4{,}1\\cdot10^{-16}}{1{,}6735\\cdot10^{-27}}}\\approx7{,}0\\cdot10^5\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7{,}0\\cdot10^{5}\\) m/s.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Genomsnittlig rörelseenergi: \\(E_k=\\frac{3}{2}kT\\)</p><div class=\"facit-matte\">\\[E_k=1{,}5\\cdot1{,}3806\\cdot10^{-23}\\cdot2{,}0\\cdot10^7\\approx4{,}1\\cdot10^{-16}\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4{,}1\\cdot10^{-16}\\) J.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rörelseenergi: \\(E_k=\\frac{mv^2}{2}\\), lös ut \\(v=\\sqrt{\\frac{2E_k}{m}}\\)</p><div class=\"facit-matte\">\\[v=\\sqrt{\\frac{2\\cdot4{,}1\\cdot10^{-16}}{1{,}673\\cdot10^{-27}}}\\approx7{,}0\\cdot10^5\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7{,}0\\cdot10^{5}\\) m/s.</p></div></div></div>",
     "id": "9.415",
     "miniräknare": true,
     "geogebra": false,
@@ -188319,7 +188377,7 @@ window.BANK = [
       {
         "etikett": "b",
         "fraga": "En proton har rörelseenergin 4,1·10⁻¹⁶ J. Vilken fart har den?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rörelseenergi: \\(E_k=\\frac{mv^2}{2}\\), lös ut \\(v=\\sqrt{\\frac{2E_k}{m}}\\)</p><div class=\"facit-matte\">\\[v=\\sqrt{\\frac{2\\cdot4{,}1\\cdot10^{-16}}{1{,}6735\\cdot10^{-27}}}\\approx7{,}0\\cdot10^5\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7{,}0\\cdot10^{5}\\) m/s.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rörelseenergi: \\(E_k=\\frac{mv^2}{2}\\), lös ut \\(v=\\sqrt{\\frac{2E_k}{m}}\\)</p><div class=\"facit-matte\">\\[v=\\sqrt{\\frac{2\\cdot4{,}1\\cdot10^{-16}}{1{,}673\\cdot10^{-27}}}\\approx7{,}0\\cdot10^5\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7{,}0\\cdot10^{5}\\) m/s.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 699993.5976488126,
         "självrättning": true,
@@ -188330,11 +188388,12 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 2,
         "poang": "1/0/0",
-        "ledtrad": "<p>Hur beror rörelseenergin på farten? Vilken massa har en proton?</p>",
+        "ledtrad": "<p>Hur beror rörelseenergin på farten? Vad ska du lösa ut?</p>",
         "t": "<p>I solens inre finns fria protoner. Protonerna behandlas som partiklar i en ideal gas. Temperaturen är 2,0·10⁷ K.</p><p>En proton har rörelseenergin 4,1·10⁻¹⁶ J. Vilken fart har den?</p>",
         "arbetsinsats": 1,
         "miniräknare": true,
-        "svarVardesiffror": 2
+        "svarVardesiffror": 2,
+        "kgInstruktion": "Protonens massa är 1,673·10⁻²⁷ kg."
       }
     ],
     "ledtrad": "<p>Vilket samband kopplar temperaturen till den genomsnittliga rörelseenergin?</p>",
@@ -188346,7 +188405,8 @@ window.BANK = [
     "svarVardesiffror": [
       2,
       2
-    ]
+    ],
+    "kgInstruktion": "Protonens massa är 1,673·10⁻²⁷ kg."
   },
   {
     "kap": 9,
@@ -202761,7 +202821,7 @@ window.BANK = [
         "kommentar": "Hastigheten går från −6 m/s till 0. Storleken, farten, minskar."
       },
       {
-        "txt": "Vagnen står stilla vid t = 0.",
+        "txt": "Vagnen står stilla vid \\(t=0\\).",
         "ratt": false,
         "kommentar": "Vid \\(t=0\\) är hastigheten −6 m/s. Vagnen rör sig då åt vänster."
       }
@@ -206845,7 +206905,7 @@ window.BANK = [
     {
       "txt": "B får tre gånger så stor acceleration.",
       "ratt": false,
-      "kommentar": "Tyngdkraften är tre gånger större, men även massan är tre gånger större. Kraft per kilogram blir samma."
+      "kommentar": "Tyngdkraften är tre gånger så stor, men det är massan också. Kraften per kilogram blir lika stor."
     },
     {
       "txt": "Ingen av bollarna accelererar.",
@@ -206855,7 +206915,7 @@ window.BANK = [
     {
       "txt": "De får lika stor acceleration.",
       "ratt": true,
-      "kommentar": "Kraften och massan ökar i samma proportion, så F/m blir lika."
+      "kommentar": "Kraften och massan ökar i samma proportion, så kvoten \\(\\dfrac{F}{m}\\) blir lika stor."
     },
     {
       "txt": "A får tre gånger så stor acceleration.",
@@ -208300,7 +208360,7 @@ window.BANK = [
       "kommentar": "Sträckan är arean under en v-t-graf."
     },
     {
-      "txt": "Hastigheten vid t = 0",
+      "txt": "Hastigheten vid \\(t=0\\)",
       "ratt": false,
       "kommentar": "Arean visar hur mycket hastigheten ändras, inte startvärdet."
     },
@@ -209005,7 +209065,7 @@ window.BANK = [
     {
       "txt": "Tyngdkraften blir mindre",
       "ratt": false,
-      "kommentar": "Tyngdkraften mg ändras inte i hissen."
+      "kommentar": "Tyngdkraften \\(mg\\) ändras inte i hissen."
     }
   ]
 },
@@ -210563,7 +210623,7 @@ window.BANK = [
     {
       "txt": "Mycket mindre, eftersom månen har mindre massa",
       "ratt": false,
-      "kommentar": "Kraft och motkraft är alltid lika stora."
+      "kommentar": "Månens mindre massa gör att den får större acceleration, men kraften är lika stor på båda."
     },
     {
       "txt": "Mycket större",
@@ -211268,7 +211328,7 @@ window.BANK = [
     {
       "txt": "En fjärdedel så stor",
       "ratt": true,
-      "kommentar": "(2r)² = 4r², så kraften delas med 4."
+      "kommentar": "Avståndet i kvadrat blir \\((2r)^2=4r^2\\), så kraften delas med 4."
     },
     {
       "txt": "Dubbelt så stor",
@@ -224262,7 +224322,8 @@ window.BANK = [
   "tolerans": 0.005,
   "svarFormat": "numeriskt",
   "svarEnhet": "MeV",
-  "svarVardesiffror": 2
+  "svarVardesiffror": 2,
+  "kgInstruktion": "En elektron har massan 0,000549 u."
 },
 {
   "id": "9.558",
@@ -225170,7 +225231,8 @@ window.BANK = [
   "rättSvar": 5.606432357142905,
   "tolerans": 0.005,
   "svarFormat": "energi_per_nukleon",
-  "svarEnhet": "MeV"
+  "svarEnhet": "MeV",
+  "kgInstruktion": "En väteatom har massan 1,007825 u och en neutron 1,008665 u."
 },
 {
   "id": "9.571",
@@ -225198,7 +225260,8 @@ window.BANK = [
   "tolerans": 0.5,
   "svarFormat": "numeriskt",
   "svarEnhet": "MeV",
-  "svarVardesiffror": 3
+  "svarVardesiffror": 3,
+  "kgInstruktion": "En väteatom har massan 1,007825 u och en neutron 1,008665 u."
 },
 {
   "id": "9.572",
@@ -225227,7 +225290,8 @@ window.BANK = [
   "tolerans": 0.0005,
   "svarFormat": "numeriskt",
   "svarEnhet": "u",
-  "svarVardesiffror": 5
+  "svarVardesiffror": 5,
+  "kgInstruktion": "En väteatom har massan 1,007825 u och en neutron 1,008665 u."
 },
 {
   "id": "9.573",
@@ -225283,7 +225347,8 @@ window.BANK = [
   "tolerans": 0.05,
   "svarFormat": "numeriskt",
   "svarEnhet": "MeV",
-  "svarVardesiffror": 2
+  "svarVardesiffror": 2,
+  "kgInstruktion": "En neutron har massan 1,008665 u."
 },
 {
   "id": "9.575",
@@ -232596,7 +232661,8 @@ window.BANK = [
       "ratt": true,
       "kommentar": "Beta-plus kräver en skillnad på minst 0,0011 u, och 0,00080 u är för lite."
     }
-  ]
+  ],
+  "kgInstruktion": "En elektron har massan 0,000549 u."
 },
 {
   "id": "9.585",
@@ -233114,7 +233180,8 @@ window.BANK = [
     "rättSvar": 0.9603765000000443,
     "tolerans": 0.00960377,
     "svarVardesiffror": 2,
-    "svarEnhet": "MeV"
+    "svarEnhet": "MeV",
+    "kgInstruktion": "En elektron har massan 0,000549 u."
   },
   {
     "id": "9.733",
@@ -273817,7 +273884,7 @@ window.BANK = [
       {
         "txt": "Resistansen minskar",
         "ratt": false,
-        "kommentar": "Strömmen ökar långsammare än spänningen. Då blir kvoten U/I större, inte mindre."
+        "kommentar": "Strömmen ökar långsammare än spänningen. Då blir kvoten \\(\\dfrac{U}{I}\\) större, inte mindre."
       },
       {
         "txt": "Resistansen är densamma",
@@ -273827,12 +273894,12 @@ window.BANK = [
       {
         "txt": "Det går inte att avgöra från grafen",
         "ratt": false,
-        "kommentar": "Resistansen kan räknas ut som U/I i varje punkt på grafen."
+        "kommentar": "Resistansen kan räknas ut som \\(\\dfrac{U}{I}\\) i varje punkt på grafen."
       },
       {
         "txt": "Resistansen ökar",
         "ratt": true,
-        "kommentar": "Kvoten U/I är 12 Ω vid 3 V och 24 Ω vid 12 V."
+        "kommentar": "Kvoten \\(\\dfrac{U}{I}\\) är 12 Ω vid 3 V och 24 Ω vid 12 V."
       }
     ],
     "visaAlternativ": true,

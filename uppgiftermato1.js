@@ -109414,7 +109414,7 @@ window.BANKMATO1 = [
     {
       "txt": "\\((x+2)(x+3)\\)",
       "ratt": false,
-      "kommentar": "Produkten ger +5x, inte \\(-5x\\)."
+      "kommentar": "Produkten ger \\(+5x\\), inte \\(-5x\\)."
     },
     {
       "txt": "\\((x-1)(x-6)\\)",

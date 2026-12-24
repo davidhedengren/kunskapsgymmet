@@ -4502,12 +4502,12 @@ window.BANKMA1 = [
       {
         "txt": "Det ligger under båda, eller är lika med båda.",
         "ratt": false,
-        "kommentar": "Pröva \\(\\frac{1}{2}\\) och \\(\\frac{1}{3}\\): \\(\\frac{1+1}{2+3}=\\frac{2}{5}\\), som ligger mellan dem."
+        "kommentar": "Pröva \\(\\frac{1}{2}\\) och \\(\\frac{1}{3}\\): \\(\\frac{1+1}{2+3}=\\frac{2}{5}\\), som är större än \\(\\frac{1}{3}\\)."
       },
       {
         "txt": "Det ligger över båda, eller är lika med båda.",
         "ratt": false,
-        "kommentar": "Pröva \\(\\frac{1}{2}\\) och \\(\\frac{1}{3}\\): \\(\\frac{1+1}{2+3}=\\frac{2}{5}\\), som ligger mellan dem."
+        "kommentar": "Pröva \\(\\frac{1}{2}\\) och \\(\\frac{1}{3}\\): \\(\\frac{1+1}{2+3}=\\frac{2}{5}\\), som är mindre än \\(\\frac{1}{2}\\)."
       },
       {
         "txt": "Det ligger mellan båda, eller är lika med båda.",
@@ -14371,17 +14371,17 @@ window.BANKMA1 = [
       {
         "txt": "\\(10^6\\) gånger för stor.",
         "ratt": false,
-        "kommentar": "m = 10⁻³ och M = 10⁶. Prefixen skiljer sig åt med faktorn 10⁹, så värdet blir 10⁹ gånger för stort."
+        "kommentar": "Riktningen stämmer, men inte antalet steg. Från \\(10^{-3}\\) till \\(10^{6}\\) är det nio steg, inte sex."
       },
       {
         "txt": "\\(10^3\\) gånger för stor.",
         "ratt": false,
-        "kommentar": "m = 10⁻³ och M = 10⁶. Prefixen skiljer sig åt med faktorn 10⁹, så värdet blir 10⁹ gånger för stort."
+        "kommentar": "Riktningen stämmer, men inte antalet steg. Från \\(10^{-3}\\) till \\(10^{6}\\) är det nio steg, inte tre."
       },
       {
         "txt": "\\(10^9\\) gånger för liten.",
         "ratt": false,
-        "kommentar": "Värdet blir för stort, inte för litet. m = 10⁻³ och M = 10⁶. Prefixen skiljer sig åt med faktorn 10⁹, så värdet blir 10⁹ gånger för stort."
+        "kommentar": "Antalet steg stämmer, men inte riktningen. 1 MW är större än 1 mW, så värdet blir för stort."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -16689,7 +16689,7 @@ window.BANKMA1 = [
       {
         "txt": "En meter är 10 dm, så kuben rymmer 10 + 10 + 10 liter.",
         "ratt": false,
-        "kommentar": "Volymen beräknas med multiplikation, inte addition."
+        "kommentar": "Det blir bara 30 liter. Längd, bredd och höjd ska multipliceras."
       },
       {
         "txt": "En meter är 10 dm, så kuben rymmer 10 · 10 · 10 liter.",
@@ -16704,7 +16704,7 @@ window.BANKMA1 = [
       {
         "txt": "En meter är 100 cm, så kuben rymmer 100 + 100 liter.",
         "ratt": false,
-        "kommentar": "Volymen beräknas med multiplikation, inte addition."
+        "kommentar": "Volymen beräknas med multiplikation, och 1 cm³ är inte 1 liter."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -20446,17 +20446,17 @@ window.BANKMA1 = [
       {
         "txt": "\\(3{,}2\\cdot10^8\\)",
         "ratt": false,
-        "kommentar": "Talfaktorn går från 320 till 3,2, alltså 100 gånger mindre. Då ska exponenten öka med 2, från 5 till 7."
+        "kommentar": "Talet blir 10 gånger för stort. Talfaktorn blev 100 gånger mindre, så exponenten ska öka med 2, inte med 3."
       },
       {
         "txt": "\\(3{,}2\\cdot10^3\\)",
         "ratt": false,
-        "kommentar": "Exponenten ändras åt fel håll. Talfaktorn går från 320 till 3,2, alltså 100 gånger mindre. Då ska exponenten öka med 2, från 5 till 7."
+        "kommentar": "Talet blir 10 000 gånger för litet. Talfaktorn blev 100 gånger mindre, så exponenten ska öka, inte minska."
       },
       {
         "txt": "\\(3{,}2\\cdot10^6\\)",
         "ratt": false,
-        "kommentar": "Talfaktorn går från 320 till 3,2, alltså 100 gånger mindre. Då ska exponenten öka med 2, från 5 till 7."
+        "kommentar": "Talet blir 10 gånger för litet. Talfaktorn blev 100 gånger mindre, så exponenten ska öka med 2, inte med 1."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -20549,7 +20549,7 @@ window.BANKMA1 = [
       {
         "txt": "\\(7{,}6\\cdot10^{-5}\\)",
         "ratt": false,
-        "kommentar": "Exponenten ändras åt fel håll. Talfaktorn går från 76 till 7,6, alltså 10 gånger mindre. Då ska exponenten öka med 1, från −3 till −2."
+        "kommentar": "Talet blir 1 000 gånger för litet. Talfaktorn blev 10 gånger mindre, så exponenten ska öka, inte minska."
       },
       {
         "txt": "\\(7{,}6\\cdot10^{-2}\\)",
@@ -20559,12 +20559,12 @@ window.BANKMA1 = [
       {
         "txt": "\\(7{,}6\\cdot10^{-4}\\)",
         "ratt": false,
-        "kommentar": "Exponenten ändras åt fel håll. Talfaktorn går från 76 till 7,6, alltså 10 gånger mindre. Då ska exponenten öka med 1, från −3 till −2."
+        "kommentar": "Talet blir 100 gånger för litet. Talfaktorn blev 10 gånger mindre, så exponenten ska öka, inte minska."
       },
       {
         "txt": "\\(7{,}6\\cdot10^{-1}\\)",
         "ratt": false,
-        "kommentar": "Talfaktorn går från 76 till 7,6, alltså 10 gånger mindre. Då ska exponenten öka med 1, från −3 till −2."
+        "kommentar": "Talet blir 10 gånger för stort. Talfaktorn blev 10 gånger mindre, så exponenten ska öka med 1, inte med 2."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -20603,12 +20603,12 @@ window.BANKMA1 = [
       {
         "txt": "\\(8\\cdot10^3\\)",
         "ratt": false,
-        "kommentar": "Talfaktorn går från 0,08 till 8, alltså 100 gånger större. Då ska exponenten minska med 2, från 4 till 2."
+        "kommentar": "Talet blir 10 gånger för stort. Talfaktorn blev 100 gånger större, så exponenten ska minska med 2, inte med 1."
       },
       {
         "txt": "\\(8\\cdot10^6\\)",
         "ratt": false,
-        "kommentar": "Exponenten ändras åt fel håll. Talfaktorn går från 0,08 till 8, alltså 100 gånger större. Då ska exponenten minska med 2, från 4 till 2."
+        "kommentar": "Talet blir 10 000 gånger för stort. Talfaktorn blev 100 gånger större, så exponenten ska minska, inte öka."
       },
       {
         "txt": "\\(8\\cdot10^2\\)",
@@ -20618,7 +20618,7 @@ window.BANKMA1 = [
       {
         "txt": "\\(8\\cdot10^1\\)",
         "ratt": false,
-        "kommentar": "Talfaktorn går från 0,08 till 8, alltså 100 gånger större. Då ska exponenten minska med 2, från 4 till 2."
+        "kommentar": "Talet blir 10 gånger för litet. Talfaktorn blev 100 gånger större, så exponenten ska minska med 2, inte med 3."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -20657,17 +20657,17 @@ window.BANKMA1 = [
       {
         "txt": "\\(1{,}25\\cdot10^4\\)",
         "ratt": false,
-        "kommentar": "Talfaktorn går från 1 250 till 1,25, alltså 1 000 gånger mindre. Då ska exponenten öka med 3, från 2 till 5."
+        "kommentar": "Talet blir 10 gånger för litet. Talfaktorn blev 1 000 gånger mindre, så exponenten ska öka med 3, inte med 2."
       },
       {
         "txt": "\\(1{,}25\\cdot10^6\\)",
         "ratt": false,
-        "kommentar": "Talfaktorn går från 1 250 till 1,25, alltså 1 000 gånger mindre. Då ska exponenten öka med 3, från 2 till 5."
+        "kommentar": "Talet blir 10 gånger för stort. Talfaktorn blev 1 000 gånger mindre, så exponenten ska öka med 3, inte med 4."
       },
       {
         "txt": "\\(1{,}25\\cdot10^3\\)",
         "ratt": false,
-        "kommentar": "Talfaktorn går från 1 250 till 1,25, alltså 1 000 gånger mindre. Då ska exponenten öka med 3, från 2 till 5."
+        "kommentar": "Talet blir 100 gånger för litet. Talfaktorn blev 1 000 gånger mindre, så exponenten ska öka med 3, inte med 1."
       },
       {
         "txt": "\\(1{,}25\\cdot10^5\\)",
@@ -20711,7 +20711,7 @@ window.BANKMA1 = [
       {
         "txt": "\\(3{,}1\\cdot10^4\\)",
         "ratt": false,
-        "kommentar": "Talfaktorn går från 0,0031 till 3,1, alltså 1 000 gånger större. Då ska exponenten minska med 3, från 8 till 5."
+        "kommentar": "Talet blir 10 gånger för litet. Talfaktorn blev 1 000 gånger större, så exponenten ska minska med 3, inte med 4."
       },
       {
         "txt": "\\(3{,}1\\cdot10^5\\)",
@@ -20721,12 +20721,12 @@ window.BANKMA1 = [
       {
         "txt": "\\(3{,}1\\cdot10^6\\)",
         "ratt": false,
-        "kommentar": "Talfaktorn går från 0,0031 till 3,1, alltså 1 000 gånger större. Då ska exponenten minska med 3, från 8 till 5."
+        "kommentar": "Talet blir 10 gånger för stort. Talfaktorn blev 1 000 gånger större, så exponenten ska minska med 3, inte med 2."
       },
       {
         "txt": "\\(3{,}1\\cdot10^{11}\\)",
         "ratt": false,
-        "kommentar": "Exponenten ändras åt fel håll. Talfaktorn går från 0,0031 till 3,1, alltså 1 000 gånger större. Då ska exponenten minska med 3, från 8 till 5."
+        "kommentar": "Talet blir 1 000 000 gånger för stort. Talfaktorn blev 1 000 gånger större, så exponenten ska minska, inte öka."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -20765,12 +20765,12 @@ window.BANKMA1 = [
       {
         "txt": "\\(9{,}5\\cdot10^{-9}\\)",
         "ratt": false,
-        "kommentar": "Exponenten ändras åt fel håll. Talfaktorn går från 95 till 9,5, alltså 10 gånger mindre. Då ska exponenten öka med 1, från −7 till −6."
+        "kommentar": "Talet blir 1 000 gånger för litet. Talfaktorn blev 10 gånger mindre, så exponenten ska öka, inte minska."
       },
       {
         "txt": "\\(9{,}5\\cdot10^{-8}\\)",
         "ratt": false,
-        "kommentar": "Exponenten ändras åt fel håll. Talfaktorn går från 95 till 9,5, alltså 10 gånger mindre. Då ska exponenten öka med 1, från −7 till −6."
+        "kommentar": "Talet blir 100 gånger för litet. Talfaktorn blev 10 gånger mindre, så exponenten ska öka, inte minska."
       },
       {
         "txt": "\\(9{,}5\\cdot10^{-6}\\)",
@@ -20780,7 +20780,7 @@ window.BANKMA1 = [
       {
         "txt": "\\(9{,}5\\cdot10^{-5}\\)",
         "ratt": false,
-        "kommentar": "Talfaktorn går från 95 till 9,5, alltså 10 gånger mindre. Då ska exponenten öka med 1, från −7 till −6."
+        "kommentar": "Talet blir 10 gånger för stort. Talfaktorn blev 10 gånger mindre, så exponenten ska öka med 1, inte med 2."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -20878,17 +20878,17 @@ window.BANKMA1 = [
       {
         "txt": "\\(6{,}4\\cdot10^{-1}\\)",
         "ratt": false,
-        "kommentar": "Talfaktorn går från 640 till 6,4, alltså 100 gånger mindre. Då ska exponenten öka med 2, från −4 till −2."
+        "kommentar": "Talet blir 10 gånger för stort. Talfaktorn blev 100 gånger mindre, så exponenten ska öka med 2, inte med 3."
       },
       {
         "txt": "\\(6{,}4\\cdot10^{-6}\\)",
         "ratt": false,
-        "kommentar": "Exponenten ändras åt fel håll. Talfaktorn går från 640 till 6,4, alltså 100 gånger mindre. Då ska exponenten öka med 2, från −4 till −2."
+        "kommentar": "Talet blir 10 000 gånger för litet. Talfaktorn blev 100 gånger mindre, så exponenten ska öka, inte minska."
       },
       {
         "txt": "\\(6{,}4\\cdot10^{-3}\\)",
         "ratt": false,
-        "kommentar": "Talfaktorn går från 640 till 6,4, alltså 100 gånger mindre. Då ska exponenten öka med 2, från −4 till −2."
+        "kommentar": "Talet blir 10 gånger för litet. Talfaktorn blev 100 gånger mindre, så exponenten ska öka med 2, inte med 1."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -20927,17 +20927,17 @@ window.BANKMA1 = [
       {
         "txt": "\\(2{,}5\\cdot10^6\\)",
         "ratt": false,
-        "kommentar": "Talfaktorn går från 0,025 till 2,5, alltså 100 gånger större. Då ska exponenten minska med 2, från 9 till 7."
+        "kommentar": "Talet blir 10 gånger för litet. Talfaktorn blev 100 gånger större, så exponenten ska minska med 2, inte med 3."
       },
       {
         "txt": "\\(2{,}5\\cdot10^{11}\\)",
         "ratt": false,
-        "kommentar": "Exponenten ändras åt fel håll. Talfaktorn går från 0,025 till 2,5, alltså 100 gånger större. Då ska exponenten minska med 2, från 9 till 7."
+        "kommentar": "Talet blir 10 000 gånger för stort. Talfaktorn blev 100 gånger större, så exponenten ska minska, inte öka."
       },
       {
         "txt": "\\(2{,}5\\cdot10^8\\)",
         "ratt": false,
-        "kommentar": "Talfaktorn går från 0,025 till 2,5, alltså 100 gånger större. Då ska exponenten minska med 2, från 9 till 7."
+        "kommentar": "Talet blir 10 gånger för stort. Talfaktorn blev 100 gånger större, så exponenten ska minska med 2, inte med 1."
       },
       {
         "txt": "\\(2{,}5\\cdot10^7\\)",
@@ -21323,7 +21323,7 @@ window.BANKMA1 = [
       {
         "txt": "\\(10^{6}\\) gånger för stor.",
         "ratt": false,
-        "kommentar": "µ = 10⁻⁶ och m = 10⁻³. Prefixen skiljer sig åt med faktorn 10³, så värdet blir 10³ gånger för stort."
+        "kommentar": "Riktningen stämmer, men inte antalet steg. Från \\(10^{-6}\\) till \\(10^{-3}\\) är det tre steg, inte sex."
       },
       {
         "txt": "\\(10^{3}\\) gånger för stor.",
@@ -21333,12 +21333,12 @@ window.BANKMA1 = [
       {
         "txt": "\\(10^{3}\\) gånger för liten.",
         "ratt": false,
-        "kommentar": "Värdet blir för stort, inte för litet. µ = 10⁻⁶ och m = 10⁻³. Prefixen skiljer sig åt med faktorn 10³, så värdet blir 10³ gånger för stort."
+        "kommentar": "Antalet steg stämmer, men inte riktningen. 1 ml är större än 1 µl, så värdet blir för stort."
       },
       {
         "txt": "\\(10^{6}\\) gånger för liten.",
         "ratt": false,
-        "kommentar": "µ = 10⁻⁶ och m = 10⁻³. Prefixen skiljer sig åt med faktorn 10³, så värdet blir 10³ gånger för stort."
+        "kommentar": "Både riktningen och antalet steg är fel. 1 ml är större än 1 µl. Från \\(10^{-6}\\) till \\(10^{-3}\\) är det tre steg."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -21384,17 +21384,17 @@ window.BANKMA1 = [
       {
         "txt": "\\(10^{6}\\) gånger för stor.",
         "ratt": false,
-        "kommentar": "Värdet blir för litet, inte för stort. k = 10³ och m = 10⁻³. Prefixen skiljer sig åt med faktorn 10⁶, så värdet blir 10⁶ gånger för litet."
+        "kommentar": "Antalet steg stämmer, men inte riktningen. 1 mg är mindre än 1 kg, så värdet blir för litet."
       },
       {
         "txt": "\\(10^{3}\\) gånger för liten.",
         "ratt": false,
-        "kommentar": "k = 10³ och m = 10⁻³. Prefixen skiljer sig åt med faktorn 10⁶, så värdet blir 10⁶ gånger för litet."
+        "kommentar": "Riktningen stämmer, men inte antalet steg. Från \\(10^{3}\\) till \\(10^{-3}\\) är det sex steg, inte tre."
       },
       {
         "txt": "\\(10^{3}\\) gånger för stor.",
         "ratt": false,
-        "kommentar": "k = 10³ och m = 10⁻³. Prefixen skiljer sig åt med faktorn 10⁶, så värdet blir 10⁶ gånger för litet."
+        "kommentar": "Både riktningen och antalet steg är fel. 1 mg är mindre än 1 kg. Från \\(10^{3}\\) till \\(10^{-3}\\) är det sex steg."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -21435,12 +21435,12 @@ window.BANKMA1 = [
       {
         "txt": "\\(10^{3}\\) gånger för stor.",
         "ratt": false,
-        "kommentar": "n = 10⁻⁹ och m = 10⁻³. Prefixen skiljer sig åt med faktorn 10⁶, så värdet blir 10⁶ gånger för stort."
+        "kommentar": "Riktningen stämmer, men inte antalet steg. Från \\(10^{-9}\\) till \\(10^{-3}\\) är det sex steg, inte tre."
       },
       {
         "txt": "\\(10^{3}\\) gånger för liten.",
         "ratt": false,
-        "kommentar": "n = 10⁻⁹ och m = 10⁻³. Prefixen skiljer sig åt med faktorn 10⁶, så värdet blir 10⁶ gånger för stort."
+        "kommentar": "Både riktningen och antalet steg är fel. 1 mm är större än 1 nm. Från \\(10^{-9}\\) till \\(10^{-3}\\) är det sex steg."
       },
       {
         "txt": "\\(10^{6}\\) gånger för stor.",
@@ -21450,7 +21450,7 @@ window.BANKMA1 = [
       {
         "txt": "\\(10^{6}\\) gånger för liten.",
         "ratt": false,
-        "kommentar": "Värdet blir för stort, inte för litet. n = 10⁻⁹ och m = 10⁻³. Prefixen skiljer sig åt med faktorn 10⁶, så värdet blir 10⁶ gånger för stort."
+        "kommentar": "Antalet steg stämmer, men inte riktningen. 1 mm är större än 1 nm, så värdet blir för stort."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -21491,17 +21491,17 @@ window.BANKMA1 = [
       {
         "txt": "\\(10^{3}\\) gånger för stor.",
         "ratt": false,
-        "kommentar": "Värdet blir för litet, inte för stort. M = 10⁶ och k = 10³. Prefixen skiljer sig åt med faktorn 10³, så värdet blir 10³ gånger för litet."
+        "kommentar": "Antalet steg stämmer, men inte riktningen. 1 kB är mindre än 1 MB, så värdet blir för litet."
       },
       {
         "txt": "\\(10^{6}\\) gånger för stor.",
         "ratt": false,
-        "kommentar": "M = 10⁶ och k = 10³. Prefixen skiljer sig åt med faktorn 10³, så värdet blir 10³ gånger för litet."
+        "kommentar": "Både riktningen och antalet steg är fel. 1 kB är mindre än 1 MB. Från \\(10^{6}\\) till \\(10^{3}\\) är det tre steg."
       },
       {
         "txt": "\\(10^{6}\\) gånger för liten.",
         "ratt": false,
-        "kommentar": "M = 10⁶ och k = 10³. Prefixen skiljer sig åt med faktorn 10³, så värdet blir 10³ gånger för litet."
+        "kommentar": "Riktningen stämmer, men inte antalet steg. Från \\(10^{6}\\) till \\(10^{3}\\) är det tre steg, inte sex."
       },
       {
         "txt": "\\(10^{3}\\) gånger för liten.",
@@ -21547,12 +21547,12 @@ window.BANKMA1 = [
       {
         "txt": "\\(10^{3}\\) gånger för liten.",
         "ratt": false,
-        "kommentar": "Värdet blir för stort, inte för litet. m = 10⁻³. Prefixen skiljer sig åt med faktorn 10³, så värdet blir 10³ gånger för stort."
+        "kommentar": "Antalet steg stämmer, men inte riktningen. 1 s är större än 1 ms, så värdet blir för stort."
       },
       {
         "txt": "\\(10^{6}\\) gånger för stor.",
         "ratt": false,
-        "kommentar": "m = 10⁻³. Prefixen skiljer sig åt med faktorn 10³, så värdet blir 10³ gånger för stort."
+        "kommentar": "Riktningen stämmer, men inte antalet steg. Från \\(10^{-3}\\) till \\(10^{0}\\) är det tre steg, inte sex."
       },
       {
         "txt": "\\(10^{3}\\) gånger för stor.",
@@ -21562,7 +21562,7 @@ window.BANKMA1 = [
       {
         "txt": "\\(10^{6}\\) gånger för liten.",
         "ratt": false,
-        "kommentar": "m = 10⁻³. Prefixen skiljer sig åt med faktorn 10³, så värdet blir 10³ gånger för stort."
+        "kommentar": "Både riktningen och antalet steg är fel. 1 s är större än 1 ms. Från \\(10^{-3}\\) till \\(10^{0}\\) är det tre steg."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -21608,17 +21608,17 @@ window.BANKMA1 = [
       {
         "txt": "\\(10^{3}\\) gånger för stor.",
         "ratt": false,
-        "kommentar": "µ = 10⁻⁶. Prefixen skiljer sig åt med faktorn 10⁶, så värdet blir 10⁶ gånger för stort."
+        "kommentar": "Riktningen stämmer, men inte antalet steg. Från \\(10^{-6}\\) till \\(10^{0}\\) är det sex steg, inte tre."
       },
       {
         "txt": "\\(10^{3}\\) gånger för liten.",
         "ratt": false,
-        "kommentar": "µ = 10⁻⁶. Prefixen skiljer sig åt med faktorn 10⁶, så värdet blir 10⁶ gånger för stort."
+        "kommentar": "Både riktningen och antalet steg är fel. 1 g är större än 1 µg. Från \\(10^{-6}\\) till \\(10^{0}\\) är det sex steg."
       },
       {
         "txt": "\\(10^{6}\\) gånger för liten.",
         "ratt": false,
-        "kommentar": "Värdet blir för stort, inte för litet. µ = 10⁻⁶. Prefixen skiljer sig åt med faktorn 10⁶, så värdet blir 10⁶ gånger för stort."
+        "kommentar": "Antalet steg stämmer, men inte riktningen. 1 g är större än 1 µg, så värdet blir för stort."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -21659,7 +21659,7 @@ window.BANKMA1 = [
       {
         "txt": "\\(10^{3}\\) gånger för stor.",
         "ratt": false,
-        "kommentar": "Värdet blir för litet, inte för stort. m = 10⁻³ och µ = 10⁻⁶. Prefixen skiljer sig åt med faktorn 10³, så värdet blir 10³ gånger för litet."
+        "kommentar": "Antalet steg stämmer, men inte riktningen. 1 µA är mindre än 1 mA, så värdet blir för litet."
       },
       {
         "txt": "\\(10^{3}\\) gånger för liten.",
@@ -21669,12 +21669,12 @@ window.BANKMA1 = [
       {
         "txt": "\\(10^{6}\\) gånger för stor.",
         "ratt": false,
-        "kommentar": "m = 10⁻³ och µ = 10⁻⁶. Prefixen skiljer sig åt med faktorn 10³, så värdet blir 10³ gånger för litet."
+        "kommentar": "Både riktningen och antalet steg är fel. 1 µA är mindre än 1 mA. Från \\(10^{-3}\\) till \\(10^{-6}\\) är det tre steg."
       },
       {
         "txt": "\\(10^{6}\\) gånger för liten.",
         "ratt": false,
-        "kommentar": "m = 10⁻³ och µ = 10⁻⁶. Prefixen skiljer sig åt med faktorn 10³, så värdet blir 10³ gånger för litet."
+        "kommentar": "Riktningen stämmer, men inte antalet steg. Från \\(10^{-3}\\) till \\(10^{-6}\\) är det tre steg, inte sex."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -21720,17 +21720,17 @@ window.BANKMA1 = [
       {
         "txt": "\\(10^{6}\\) gånger för stor.",
         "ratt": false,
-        "kommentar": "Värdet blir för litet, inte för stort. G = 10⁹ och k = 10³. Prefixen skiljer sig åt med faktorn 10⁶, så värdet blir 10⁶ gånger för litet."
+        "kommentar": "Antalet steg stämmer, men inte riktningen. 1 kW är mindre än 1 GW, så värdet blir för litet."
       },
       {
         "txt": "\\(10^{3}\\) gånger för liten.",
         "ratt": false,
-        "kommentar": "G = 10⁹ och k = 10³. Prefixen skiljer sig åt med faktorn 10⁶, så värdet blir 10⁶ gånger för litet."
+        "kommentar": "Riktningen stämmer, men inte antalet steg. Från \\(10^{9}\\) till \\(10^{3}\\) är det sex steg, inte tre."
       },
       {
         "txt": "\\(10^{3}\\) gånger för stor.",
         "ratt": false,
-        "kommentar": "G = 10⁹ och k = 10³. Prefixen skiljer sig åt med faktorn 10⁶, så värdet blir 10⁶ gånger för litet."
+        "kommentar": "Både riktningen och antalet steg är fel. 1 kW är mindre än 1 GW. Från \\(10^{9}\\) till \\(10^{3}\\) är det sex steg."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -21771,7 +21771,7 @@ window.BANKMA1 = [
       {
         "txt": "\\(10^{3}\\) gånger för stor.",
         "ratt": false,
-        "kommentar": "Värdet blir för litet, inte för stort. m = 10⁻³ och µ = 10⁻⁶. Prefixen skiljer sig åt med faktorn 10³, så värdet blir 10³ gånger för litet."
+        "kommentar": "Antalet steg stämmer, men inte riktningen. 1 µm är mindre än 1 mm, så värdet blir för litet."
       },
       {
         "txt": "\\(10^{3}\\) gånger för liten.",
@@ -21781,12 +21781,12 @@ window.BANKMA1 = [
       {
         "txt": "\\(10^{6}\\) gånger för stor.",
         "ratt": false,
-        "kommentar": "m = 10⁻³ och µ = 10⁻⁶. Prefixen skiljer sig åt med faktorn 10³, så värdet blir 10³ gånger för litet."
+        "kommentar": "Både riktningen och antalet steg är fel. 1 µm är mindre än 1 mm. Från \\(10^{-3}\\) till \\(10^{-6}\\) är det tre steg."
       },
       {
         "txt": "\\(10^{6}\\) gånger för liten.",
         "ratt": false,
-        "kommentar": "m = 10⁻³ och µ = 10⁻⁶. Prefixen skiljer sig åt med faktorn 10³, så värdet blir 10³ gånger för litet."
+        "kommentar": "Riktningen stämmer, men inte antalet steg. Från \\(10^{-3}\\) till \\(10^{-6}\\) är det tre steg, inte sex."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -21827,12 +21827,12 @@ window.BANKMA1 = [
       {
         "txt": "\\(10^{3}\\) gånger för stor.",
         "ratt": false,
-        "kommentar": "n = 10⁻⁹ och m = 10⁻³. Prefixen skiljer sig åt med faktorn 10⁶, så värdet blir 10⁶ gånger för stort."
+        "kommentar": "Riktningen stämmer, men inte antalet steg. Från \\(10^{-9}\\) till \\(10^{-3}\\) är det sex steg, inte tre."
       },
       {
         "txt": "\\(10^{3}\\) gånger för liten.",
         "ratt": false,
-        "kommentar": "n = 10⁻⁹ och m = 10⁻³. Prefixen skiljer sig åt med faktorn 10⁶, så värdet blir 10⁶ gånger för stort."
+        "kommentar": "Både riktningen och antalet steg är fel. 1 mg är större än 1 ng. Från \\(10^{-9}\\) till \\(10^{-3}\\) är det sex steg."
       },
       {
         "txt": "\\(10^{6}\\) gånger för stor.",
@@ -21842,7 +21842,7 @@ window.BANKMA1 = [
       {
         "txt": "\\(10^{6}\\) gånger för liten.",
         "ratt": false,
-        "kommentar": "Värdet blir för stort, inte för litet. n = 10⁻⁹ och m = 10⁻³. Prefixen skiljer sig åt med faktorn 10⁶, så värdet blir 10⁶ gånger för stort."
+        "kommentar": "Antalet steg stämmer, men inte riktningen. 1 mg är större än 1 ng, så värdet blir för stort."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -81127,7 +81127,7 @@ window.BANKMA1 = [
       {
         "txt": "Samma",
         "ratt": false,
-        "kommentar": "A ger 2 036 − 50 = 1 986 kr, men B ger 2 032 kr."
+        "kommentar": "Räntan ger 4 kr mer på konto A, men avgiften är 50 kr. Saldona blir 1 986 kr och 2 032 kr."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -102832,7 +102832,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Beräkna båda uttrycken.</p><p><strong>a)</strong> \\(\\sqrt{16+9}\\)</p><p><strong>b)</strong> \\(\\sqrt{16}+\\sqrt{9}\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna ut summan under rottecknet först</p><div class=\"facit-matte\">\\[\\sqrt{16+9}=\\sqrt{25}=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\sqrt{16+9}=5\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ta roten ur varje tal och addera</p><div class=\"facit-matte\">\\[\\sqrt{16}+\\sqrt{9}=4+3=7\\]</div></li><li><p class=\"facit-rubrik\">Jämför med \\(a\\)</p><p>Svaren är olika. Roten ur en summa får inte delas upp: \\(\\sqrt{a+b}\\ne\\sqrt a+\\sqrt b\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\sqrt{16}+\\sqrt{9}=7\\)</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna ut summan under rottecknet först</p><div class=\"facit-matte\">\\[\\sqrt{16+9}=\\sqrt{25}=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\sqrt{16+9}=5\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ta roten ur varje tal och addera</p><div class=\"facit-matte\">\\[\\sqrt{16}+\\sqrt{9}=4+3=7\\]</div></li><li><p class=\"facit-rubrik\">Rottecknet kan inte delas upp över en summa</p><p>Roten ur 25 är 5, inte 7: \\(\\sqrt{a+b}\\ne\\sqrt a+\\sqrt b\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\sqrt{16}+\\sqrt{9}=7\\)</p></div></div></div></div>",
     "familj": "Kvadratrötter",
     "formaga": [
       "procedur",
@@ -103696,12 +103696,12 @@ window.BANKMA1 = [
       {
         "txt": "Ja, sannolikheten ändras efter första kastet.",
         "ratt": false,
-        "kommentar": "Mynten har inget minne. Sannolikheten är densamma i varje kast."
+        "kommentar": "Myntet har inget minne. Sannolikheten är densamma i varje kast."
       },
       {
         "txt": "Ja, men bara om första kastet blev krona.",
         "ratt": false,
-        "kommentar": "Mynten har inget minne. Sannolikheten är densamma i varje kast."
+        "kommentar": "En krona i första kastet gör varken krona eller klave troligare i nästa kast."
       },
       {
         "txt": "Nej, sannolikheten är fortfarande \\(\\dfrac{1}{2}\\).",
@@ -109163,7 +109163,7 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Sannolikheten att ett paket <strong>inte</strong> blir försenat är 0,92.</p><p>a) Bestäm sannolikheten att paketet blir försenat.<br>b) Svara på a i procent.</p>",
+    "t": "<p>Sannolikheten att ett paket <strong>inte</strong> blir försenat är 0,92.</p><p>a) Bestäm sannolikheten att paketet blir försenat.<br>b) Ange sannolikheten i procent.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Försenat och inte försenat är varandras komplement</p><div class=\"facit-matte\">\\[P(\\text{försenat})=1-0{,}92=0{,}08\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sannolikheten är 0,08.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Försenat och inte försenat är varandras komplement</p><div class=\"facit-matte\">\\[P(\\text{försenat})=1-0{,}92=0{,}08\\]</div></li><li><p class=\"facit-rubrik\">Skriv som procent: 1 = 100 %</p><div class=\"facit-matte\">\\[0{,}08=8\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sannolikheten är \\(8\\,\\%\\).</p></div></div></div></div>",
     "familj": "Komplementhändelse",
     "geogebra": false,
@@ -113224,7 +113224,7 @@ window.BANKMA1 = [
       {
         "txt": "System A",
         "ratt": false,
-        "kommentar": "A: \\(\\frac{6}{1\\,200}=0{,}5\\,\\%\\). B: \\(\\frac{8}{2\\,000}=0{,}4\\,\\%\\)."
+        "kommentar": "A har färre fel men också färre användningar: \\(\\frac{6}{1\\,200}=0{,}5\\,\\%\\) mot 0,4 % för B."
       },
       {
         "txt": "System B",
@@ -113697,7 +113697,7 @@ window.BANKMA1 = [
       {
         "txt": "Lotteri A",
         "ratt": false,
-        "kommentar": "A ger \\(\\frac{3}{8}=37{,}5\\,\\%\\), B ger \\(\\frac{4}{10}=40\\,\\%\\)."
+        "kommentar": "\\(\\frac{3}{8}=37{,}5\\,\\%\\) är mindre än \\(\\frac{4}{10}=40\\,\\%\\)."
       },
       {
         "txt": "Lotteri B",
@@ -113707,7 +113707,7 @@ window.BANKMA1 = [
       {
         "txt": "Samma i båda",
         "ratt": false,
-        "kommentar": "A ger \\(\\frac{3}{8}=37{,}5\\,\\%\\), B ger \\(\\frac{4}{10}=40\\,\\%\\)."
+        "kommentar": "Chanserna är nära varandra, men 40 % är mer än 37,5 %."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -115072,12 +115072,12 @@ window.BANKMA1 = [
       {
         "txt": "System A",
         "ratt": false,
-        "kommentar": "A: 0,008 · 1 500 = 12 fel. B: 0,015 · 800 = 12 fel."
+        "kommentar": "A används oftare men har lägre felrisk: 0,008 · 1 500 = 12 fel, lika många som för B."
       },
       {
         "txt": "System B",
         "ratt": false,
-        "kommentar": "A: 0,008 · 1 500 = 12 fel. B: 0,015 · 800 = 12 fel."
+        "kommentar": "B har högre felrisk men används mer sällan: 0,015 · 800 = 12 fel, lika många som för A."
       },
       {
         "txt": "Samma förväntade antal",
@@ -119136,7 +119136,7 @@ window.BANKMA1 = [
       {
         "txt": "Perfekt negativ korrelation",
         "ratt": false,
-        "kommentar": "Båda variablerna ökar tillsammans. Det är en positiv korrelation, inte en negativ."
+        "kommentar": "Konditionen ökar med träningen, så korrelationen är positiv. ”Tenderar” visar också att den inte är perfekt."
       },
       {
         "txt": "Negativ korrelation",
@@ -119177,7 +119177,7 @@ window.BANKMA1 = [
       {
         "txt": "Perfekt positiv korrelation",
         "ratt": false,
-        "kommentar": "Tiden minskar när hastigheten ökar. Det är en negativ korrelation."
+        "kommentar": "Vid positiv korrelation ökar båda variablerna tillsammans. Här minskar tiden när hastigheten ökar."
       },
       {
         "txt": "Positiv korrelation",
@@ -126608,7 +126608,7 @@ window.BANKMA1 = [
       {
         "txt": "Ingen",
         "ratt": false,
-        "kommentar": "Vid \\(x=0\\) är vänsterledet störst (100 &gt; 50), vid \\(x=5\\) är högerledet störst (161 &lt; 175) och vid \\(x=20\\) är vänsterledet störst igen (673 &gt; 550). Graferna skär alltså varandra två gånger."
+        "kommentar": "Vänsterledet är störst vid \\(x=0\\) (100 &gt; 50) men minst vid \\(x=5\\) (161 &lt; 175). Däremellan skär graferna varandra."
       },
       {
         "txt": "Två",
@@ -126618,12 +126618,12 @@ window.BANKMA1 = [
       {
         "txt": "En",
         "ratt": false,
-        "kommentar": "Vid \\(x=0\\) är vänsterledet störst (100 &gt; 50), vid \\(x=5\\) är högerledet störst (161 &lt; 175) och vid \\(x=20\\) är vänsterledet störst igen (673 &gt; 550). Graferna skär alltså varandra två gånger."
+        "kommentar": "Det finns en skärning till. Vid \\(x=5\\) är vänsterledet minst (161 &lt; 175), men vid \\(x=20\\) är det störst igen (673 &gt; 550)."
       },
       {
         "txt": "Tre",
         "ratt": false,
-        "kommentar": "Vid \\(x=0\\) är vänsterledet störst (100 &gt; 50), vid \\(x=5\\) är högerledet störst (161 &lt; 175) och vid \\(x=20\\) är vänsterledet störst igen (673 &gt; 550). Graferna skär alltså varandra två gånger."
+        "kommentar": "Graferna skär varandra en gång mellan 0 och 5 och en gång mellan 5 och 20. Sedan växer vänsterledet snabbast."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -129847,12 +129847,12 @@ window.BANKMA1 = [
       {
         "txt": "Värdet ökar med 90 % per steg.",
         "ratt": false,
-        "kommentar": "Faktorn 0,9 är mindre än 1, så värdet minskar."
+        "kommentar": "En ökning med 90 % har faktorn 1,9."
       },
       {
         "txt": "Värdet ökar med 10 % per steg.",
         "ratt": false,
-        "kommentar": "Faktorn 0,9 är mindre än 1, så värdet minskar."
+        "kommentar": "En ökning med 10 % har faktorn 1,1."
       },
       {
         "txt": "Värdet minskar med 90 % per steg.",
@@ -140779,7 +140779,7 @@ window.BANKMA1 = [
       {
         "txt": "Bordet, eftersom 2 cm är mindre än 10 cm.",
         "ratt": false,
-        "kommentar": "Felet ska jämföras med mätvärdet: \\(\\frac{2}{80}=2{,}5\\,\\%\\) och \\(\\frac{10}{400}=2{,}5\\,\\%\\)."
+        "kommentar": "2 cm är ett mindre fel, men bordet är också mindre: \\(\\frac{2}{80}=2{,}5\\,\\%\\), lika mycket som för rummet."
       },
       {
         "txt": "Rummet, eftersom 400 cm är mer än 80 cm.",
@@ -146474,7 +146474,7 @@ window.BANKMA1 = [
       {
         "txt": "Till närmaste heltal, alltså 8 eller 9 beroende på avrundningsregeln",
         "ratt": false,
-        "kommentar": "Om man avrundar till 9 överskrids maxlasten."
+        "kommentar": "Avrundningsregeln ger 8 här, men för 8,6 skulle den ge 9. Då överskrids maxlasten."
       },
       {
         "txt": "Det spelar ingen roll",
@@ -153081,12 +153081,12 @@ window.BANKMA1 = [
       {
         "txt": "Lag B",
         "ratt": false,
-        "kommentar": "A vann \\(\\frac{17}{25}=68\\,\\%\\) och B vann \\(\\frac{20}{30}\\approx67\\,\\%\\)."
+        "kommentar": "B vann fler matcher men spelade också fler: \\(\\frac{20}{30}\\approx67\\,\\%\\) mot 68 % för A."
       },
       {
         "txt": "Andelarna är lika stora",
         "ratt": false,
-        "kommentar": "A vann \\(\\frac{17}{25}=68\\,\\%\\) och B vann \\(\\frac{20}{30}\\approx67\\,\\%\\)."
+        "kommentar": "Andelarna är nära varandra, men 68 % är mer än 66,7 %."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -155099,12 +155099,12 @@ window.BANKMA1 = [
       {
         "txt": "i klassrådet",
         "ratt": false,
-        "kommentar": "Elevrådet: \\(\\frac{7}{12}\\approx58\\,\\%\\). Klassrådet: \\(\\frac{10}{18}\\approx56\\,\\%\\)."
+        "kommentar": "Klassrådet har fler flickor men också fler ledamöter: \\(\\frac{10}{18}\\approx56\\,\\%\\) mot 58 % i elevrådet."
       },
       {
         "txt": "Andelarna är lika stora",
         "ratt": false,
-        "kommentar": "Elevrådet: \\(\\frac{7}{12}\\approx58\\,\\%\\). Klassrådet: \\(\\frac{10}{18}\\approx56\\,\\%\\)."
+        "kommentar": "Båda andelarna är lite över hälften, men 58 % är mer än 56 %."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -180159,12 +180159,12 @@ window.BANKMA1 = [
       {
         "txt": "\\((-4,\\,6)\\)",
         "ratt": false,
-        "kommentar": "Bara ena komponenten har bytt tecken."
+        "kommentar": "Bara \\(x\\)-komponenten har bytt tecken. Vektorn pekar åt vänster i stället för åt höger."
       },
       {
         "txt": "\\((4,\\,-6)\\)",
         "ratt": false,
-        "kommentar": "Bara ena komponenten har bytt tecken."
+        "kommentar": "Bara \\(y\\)-komponenten har bytt tecken. Vektorn pekar nedåt i stället för uppåt."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -181033,22 +181033,22 @@ window.BANKMA1 = [
       {
         "txt": "Triangeln är likbent",
         "ratt": true,
-        "kommentar": "AC = BC = 5."
+        "kommentar": "\\(AC=BC=5\\)."
       },
       {
         "txt": "Triangeln är liksidig",
         "ratt": false,
-        "kommentar": "AB = 6, inte 5."
+        "kommentar": "\\(AB=6\\), inte 5."
       },
       {
         "txt": "Triangeln är rätvinklig",
         "ratt": false,
-        "kommentar": "5² + 5² ≠ 6²."
+        "kommentar": "\\(5^2+5^2\\ne6^2\\)."
       },
       {
         "txt": "Alla sidor är olika långa",
         "ratt": false,
-        "kommentar": "AC och BC är lika långa."
+        "kommentar": "\\(AC\\) och \\(BC\\) är lika långa."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -212147,7 +212147,7 @@ window.BANKMA1 = [
       {
         "txt": "\\(y=-3x+2\\)",
         "ratt": false,
-        "kommentar": "För \\(x=0\\) ger den här formeln \\(y=2\\). Rätt värde är −3."
+        "kommentar": "Den linjen lutar nedåt och skär \\(y\\)-axeln vid 2. Grafen lutar uppåt och skär vid −3."
       },
       {
         "txt": "\\(y=x+2\\)",

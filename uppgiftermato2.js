@@ -89,7 +89,8 @@ window.BANKMATO2 = [
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
-        "arbetsinsats": 1
+        "arbetsinsats": 1,
+        "ledtrad": "<p>Vilken rätvinklig triangel har vinkeln \\(30^\\circ\\)? Hur lång är den motstående kateten jämfört med hypotenusan?</p>"
       },
       {
         "etikett": "b",
@@ -116,7 +117,8 @@ window.BANKMATO2 = [
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
-        "arbetsinsats": 1
+        "arbetsinsats": 1,
+        "ledtrad": "<p>Var på enhetscirkeln ligger punkten för \\(270^\\circ\\)? Vilken av koordinaterna är sinus?</p>"
       }
     ],
     "familjNyckel": "enhetscirkeln_trianglar__exakta_trigonometriska_varden_i_enhetscirkeln",
@@ -218,7 +220,8 @@ window.BANKMATO2 = [
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
-        "arbetsinsats": 1
+        "arbetsinsats": 1,
+        "ledtrad": "<p>Vilken rätvinklig triangel har vinkeln \\(60^\\circ\\)? Hur lång är den närliggande kateten jämfört med hypotenusan?</p>"
       },
       {
         "etikett": "b",
@@ -343,7 +346,8 @@ window.BANKMATO2 = [
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
-        "arbetsinsats": 1
+        "arbetsinsats": 1,
+        "ledtrad": "<p>Var på enhetscirkeln ligger punkten för \\(270^\\circ\\)? Vilken av koordinaterna är cosinus?</p>"
       }
     ],
     "familjNyckel": "enhetscirkeln_trianglar__exakta_trigonometriska_varden_i_enhetscirkeln",
@@ -1058,7 +1062,8 @@ window.BANKMATO2 = [
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
-        "arbetsinsats": 1
+        "arbetsinsats": 1,
+        "ledtrad": "<p>Hur långa är kateterna jämfört med varandra i en rätvinklig triangel med vinkeln \\(45^\\circ\\)?</p>"
       },
       {
         "etikett": "b",
@@ -1812,7 +1817,8 @@ window.BANKMATO2 = [
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
-        "arbetsinsats": 1
+        "arbetsinsats": 1,
+        "ledtrad": "<p>Vilken rätvinklig triangel har vinkeln \\(60^\\circ\\)? Vilken katet ligger mitt emot den?</p>"
       },
       {
         "etikett": "b",
@@ -2836,7 +2842,8 @@ window.BANKMATO2 = [
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
-        "arbetsinsats": 1
+        "arbetsinsats": 1,
+        "ledtrad": "<p>På vilken axel ligger punkten för \\(270^\\circ\\)? Vilken av koordinaterna är cosinus?</p>"
       }
     ],
     "familjNyckel": "enhetscirkeln_trianglar__exakta_trigonometriska_varden_i_enhetscirkeln",
@@ -5014,7 +5021,8 @@ window.BANKMATO2 = [
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
-        "arbetsinsats": 1
+        "arbetsinsats": 1,
+        "kgInstruktion": "Skriv rötter med sqrt, till exempel sqrt(5) för √5."
       },
       {
         "etikett": "b",
@@ -5023,7 +5031,8 @@ window.BANKMATO2 = [
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
-        "arbetsinsats": 1
+        "arbetsinsats": 1,
+        "kgInstruktion": "Skriv rötter med sqrt, till exempel sqrt(5) för √5."
       },
       {
         "etikett": "c",
@@ -5032,7 +5041,8 @@ window.BANKMATO2 = [
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
-        "arbetsinsats": 1
+        "arbetsinsats": 1,
+        "kgInstruktion": "Skriv rötter med sqrt, till exempel sqrt(5) för √5."
       },
       {
         "etikett": "d",
@@ -5041,17 +5051,19 @@ window.BANKMATO2 = [
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
-        "arbetsinsats": 1
+        "arbetsinsats": 1,
+        "kgInstruktion": "Skriv rötter med sqrt, till exempel sqrt(5) för √5."
       }
     ],
     "familjNyckel": "additionsformler__anvanda_additionsformler_for_sinus_och_cosinus",
     "ledtrad": "<p>Vilken additionsformel hör till uttrycket? Vilket tecken får den andra termen?</p>",
-    "spelIntro": "<p>Utveckla.</p><p><small>I svarsrutan kan du skriva \\(\\sqrt{3}\\) som <strong>sqrt(3)</strong>. Skriv trigonometriska funktioner som <strong>sin(x)</strong> och <strong>cos(x)</strong>.</small></p>",
+    "spelIntro": "<p>Utveckla.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
     "omrTidigare": [
       "trig_formler"
-    ]
+    ],
+    "kgInstruktion": "Skriv rötter med sqrt, till exempel sqrt(5) för √5."
   },
   {
     "id": "1.49",
@@ -9007,7 +9019,8 @@ window.BANKMATO2 = [
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
-        "arbetsinsats": 1
+        "arbetsinsats": 1,
+        "ledtrad": "<p>Var på enhetscirkeln är \\(y\\)-koordinaten \\(-1\\)? Hur många sådana punkter finns det?</p>"
       }
     ],
     "familjNyckel": "trig_grundekvationer__grundlaggande_trigonometriska_ekvationer",
@@ -9826,7 +9839,8 @@ window.BANKMATO2 = [
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
-        "arbetsinsats": 1
+        "arbetsinsats": 1,
+        "ledtrad": "<p>Var på enhetscirkeln är \\(x\\)-koordinaten 0? Hur många sådana punkter finns det på ett varv?</p>"
       }
     ],
     "svarFormat": [
@@ -17216,7 +17230,8 @@ window.BANKMATO2 = [
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
-        "arbetsinsats": 1
+        "arbetsinsats": 1,
+        "ledtrad": "<p>Vilka är de största och minsta värdena för sinus? Vad gör talen 6 och \\(-2\\) med dem?</p>"
       },
       {
         "etikett": "b",
@@ -17246,7 +17261,8 @@ window.BANKMATO2 = [
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
-        "arbetsinsats": 1
+        "arbetsinsats": 1,
+        "ledtrad": "<p>Hur högt når kurvan? Vilken linje svänger den kring när inget tal läggs till?</p>"
       },
       {
         "etikett": "d",
@@ -18369,7 +18385,8 @@ window.BANKMATO2 = [
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
-        "arbetsinsats": 1
+        "arbetsinsats": 1,
+        "ledtrad": "<p>För vilka vinklar är cosinus noll? Hur långt är det mellan två sådana vinklar?</p>"
       },
       {
         "etikett": "b",
@@ -18836,7 +18853,8 @@ window.BANKMATO2 = [
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
-        "arbetsinsats": 1
+        "arbetsinsats": 1,
+        "ledtrad": "<p>Kan en amplitud vara negativ? Blir svängningen längre eller kortare när \\(x\\) delas med 2?</p>"
       },
       {
         "etikett": "d",
@@ -29165,8 +29183,8 @@ window.BANKMATO2 = [
     "poang": "3/0/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>Derivera.</p><p>a) \\(f(x)=\\sin^3x\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(g(x)=xe^{3x}\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(h(x)=\\ln(x^2+4)\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: \\(\\left(u^n\\right)'=nu^{n-1}\\cdot u'\\)</p><div class=\"facit-matte\">\\[f(x)=(\\sin x)^3\\]</div><div class=\"facit-matte\">\\[f'(x)=3(\\sin x)^2\\cdot\\cos x=3\\sin^2x\\cos x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=3\\sin^2x\\cos x\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktregeln: \\((uv)'=u'v+uv'\\)</p><div class=\"facit-matte\">\\[g'(x)=1\\cdot e^{3x}+x\\cdot3e^{3x}\\]</div><div class=\"facit-matte\">\\[g'(x)=e^{3x}(1+3x)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(g'(x)=e^{3x}(1+3x)\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: \\(\\left(\\ln u\\right)'=\\frac{u'}{u}\\)</p><div class=\"facit-matte\">\\[h'(x)=\\frac{2x}{x^2+4}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(h'(x)=\\frac{2x}{x^2+4}\\).</p></div></div></div>",
+    "t": "<p>Derivera.</p><p>a) \\(f(x)=\\sin^3x\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(g(x)=xe^{3x}\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(h(x)=\\ln(3x^2+1)\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: \\(\\left(u^n\\right)'=nu^{n-1}\\cdot u'\\)</p><div class=\"facit-matte\">\\[f(x)=(\\sin x)^3\\]</div><div class=\"facit-matte\">\\[f'(x)=3(\\sin x)^2\\cdot\\cos x=3\\sin^2x\\cos x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=3\\sin^2x\\cos x\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktregeln: \\((uv)'=u'v+uv'\\)</p><div class=\"facit-matte\">\\[g'(x)=1\\cdot e^{3x}+x\\cdot3e^{3x}\\]</div><div class=\"facit-matte\">\\[g'(x)=e^{3x}(1+3x)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(g'(x)=e^{3x}(1+3x)\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: \\(\\left(\\ln u\\right)'=\\frac{u'}{u}\\)</p><div class=\"facit-matte\">\\[h'(x)=\\frac{6x}{3x^2+1}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(h'(x)=\\frac{6x}{3x^2+1}\\).</p></div></div></div>",
     "familj": "Derivering med produktregeln",
     "formaga": [
       "procedur"
@@ -29175,7 +29193,7 @@ window.BANKMATO2 = [
     "rättSvar": [
       "3*sin(x)^2*cos(x)",
       "e^{3x}(1+3x)",
-      "\\frac{2x}{x^2+4}"
+      "\\frac{6x}{3x^2+1}"
     ],
     "tolerans": [
       null,
@@ -29208,7 +29226,8 @@ window.BANKMATO2 = [
         "poang": "1/0/0",
         "traningsniva": 2,
         "arbetsinsats": 1,
-        "ledtrad": "<p>Hur kan \\(\\sin^3x\\) skrivas med en parentes? Vad är då den inre funktionen?</p>"
+        "ledtrad": "<p>Hur kan \\(\\sin^3x\\) skrivas med en parentes? Vad är då den inre funktionen?</p>",
+        "kgInstruktion": "Skriv potenser med ^ och multiplikation med *."
       },
       {
         "etikett": "b",
@@ -29218,27 +29237,30 @@ window.BANKMATO2 = [
         "poang": "1/0/0",
         "traningsniva": 2,
         "arbetsinsats": 1,
-        "ledtrad": "<p>Vilka är de två faktorerna? Vad är den inre derivatan till \\(e^{3x}\\)?</p>"
+        "ledtrad": "<p>Vilka är de två faktorerna? Vad är den inre derivatan till \\(e^{3x}\\)?</p>",
+        "kgInstruktion": "Skriv potenser med ^ och multiplikation med *."
       },
       {
         "etikett": "c",
-        "fraga": "<p>\\(h(x)=\\ln(x^2+4)\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: \\(\\left(\\ln u\\right)'=\\frac{u'}{u}\\)</p><div class=\"facit-matte\">\\[h'(x)=\\frac{2x}{x^2+4}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(h'(x)=\\frac{2x}{x^2+4}\\).</p></div>",
+        "fraga": "<p>\\(h(x)=\\ln(3x^2+1)\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: \\(\\left(\\ln u\\right)'=\\frac{u'}{u}\\)</p><div class=\"facit-matte\">\\[h'(x)=\\frac{6x}{3x^2+1}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(h'(x)=\\frac{6x}{3x^2+1}\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
         "arbetsinsats": 1,
-        "ledtrad": "<p>Vad är den inre funktionen? Var hamnar dess derivata?</p>"
+        "ledtrad": "<p>Vad är den inre funktionen? Var hamnar dess derivata?</p>",
+        "kgInstruktion": "Skriv potenser med ^ och multiplikation med *."
       }
     ],
     "familjNyckel": "produktregeln__derivering_med_produktregeln",
     "ledtrad": "<p>Vilka av funktionerna är sammansatta och vilken är en produkt? Skriv \\(\\sin^3x\\) som \\((\\sin x)^3\\).</p>",
-    "spelIntro": "<p>Derivera.</p><p><small>I svarsrutan kan du använda vanlig tangentbordsnotation, till exempel <strong>sin(x)</strong>, <strong>cos(x)</strong>, <strong>^</strong> för potens och <strong>*</strong> för multiplikation.</small></p>",
+    "spelIntro": "<p>Derivera.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
       "deriveringsregler"
-    ]
+    ],
+    "kgInstruktion": "Skriv potenser med ^ och multiplikation med *."
   },
   {
     "id": "2.50",
@@ -30929,7 +30951,8 @@ window.BANKMATO2 = [
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
-        "arbetsinsats": 1
+        "arbetsinsats": 1,
+        "ledtrad": "<p>Vad är täljaren och nämnaren? Vad är derivatan av var och en?</p>"
       },
       {
         "etikett": "c",
@@ -30938,7 +30961,8 @@ window.BANKMATO2 = [
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
-        "arbetsinsats": 1
+        "arbetsinsats": 1,
+        "ledtrad": "<p>Vad är täljaren och nämnaren? Vilken gemensam faktor får termerna efter deriveringen?</p>"
       },
       {
         "etikett": "d",
@@ -46698,7 +46722,7 @@ window.BANKMATO2 = [
     ],
     "familjNyckel": "kurvor_asymptoter__asymptoter_for_rationella_funktioner",
     "ledtrad": "<p>För vilka \\(x\\) blir nämnaren 0? Vad går funktionen mot när \\(|x|\\) blir stort?</p>",
-    "spelIntro": "<p>Bestäm funktionens lodräta och vågräta asymptoter. Skriv den vågräta asymptotens \\(y\\)-värde i svarsrutan.</p>",
+    "spelIntro": "<p>Bestäm funktionens lodräta och vågräta asymptoter.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
     "omrTidigare": [
@@ -72412,7 +72436,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "konjugat_raknesatt__division_av_komplexa_tal",
-    "ledtrad": "<p>Vad ska varje bråk förlängas med? Vad blir \\(i^2\\) när du multiplicerar ihop täljaren?</p>",
+    "ledtrad": "<p>Vad ska ett bråk med en komplex nämnare förlängas med? Vad blir \\(i^2\\) när du multiplicerar ihop täljaren?</p>",
     "spelIntro": "<p>Beräkna och skriv svaret på formen \\(a+bi\\).</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -77963,7 +77987,8 @@ window.BANKMATO2 = [
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
-        "arbetsinsats": 1
+        "arbetsinsats": 1,
+        "ledtrad": "<p>Hur stor är imaginärdelen när talet är reellt?</p>"
       }
     ],
     "familjNyckel": "mult_div_polar__avbildningar_rotation_och_skalning_med_komplexa_tal",
@@ -80368,7 +80393,8 @@ window.BANKMATO2 = [
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
-        "arbetsinsats": 1
+        "arbetsinsats": 1,
+        "ledtrad": "<p>På vilken axel ligger talet? Vilka värden har cosinus och sinus där?</p>"
       },
       {
         "etikett": "d",

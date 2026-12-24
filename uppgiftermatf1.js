@@ -28215,7 +28215,7 @@ window.BANKMATF1 = [
     "omr": "homogena_forsta",
     "niva": "C",
     "poang": "0/3/0",
-    "t": "<p>En bakteriekultur växer enligt \\(y'=ky\\) och fördubblas på 20 minuter.</p><p>Bestäm \\(k\\) (per minut, fyra decimaler) och hur lång tid det tar för kulturen att bli 1 000 gånger så stor (minuter, en decimal).</p>",
+    "t": "<p>En bakteriekultur växer enligt \\(y'=ky\\) och fördubblas på 20 minuter.</p><p>Bestäm \\(k\\) och hur lång tid det tar för kulturen att bli 1 000 gånger så stor.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd en fördubbling på 20 minuter</p><div class=\"facit-matte\">\\[y=y_0e^{kt}\\]</div><div class=\"facit-matte\">\\[2y_0=y_0e^{20k}\\]</div><div class=\"facit-matte\">\\[20k=\\ln2\\quad\\Rightarrow\\quad k=\\frac{\\ln2}{20}\\]</div><div class=\"facit-matte\">\\[k\\approx0{,}0347\\text{ min}^{-1}\\]</div></li><li><p class=\"facit-rubrik\">Lös för tillväxtfaktorn 1 000</p><div class=\"facit-matte\">\\[e^{kt}=1\\,000\\]</div><div class=\"facit-matte\">\\[t=\\frac{\\ln1\\,000}{\\ln2/20}\\]</div><div class=\"facit-matte\">\\[\\approx199{,}32\\text{ min}\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera med antalet fördubblingar</p><p>Tio fördubblingar ger faktorn 2¹⁰=1 024 på 200 minuter. Svaret ska därför ligga strax under 200 minuter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k\\approx0{,}0347\\) per minut och tiden är cirka 199,3 minuter.</p></div>",
     "familj": "Lösa y' = ky och begynnelsevärdesproblem",
     "formaga": [
@@ -28243,7 +28243,8 @@ window.BANKMATF1 = [
     "svarEnhet": [
       "min⁻¹",
       "min"
-    ]
+    ],
+    "kgInstruktion": "Avrunda \\(k\\) till fyra decimaler och tiden till en decimal."
   },
   {
     "kap": 4,

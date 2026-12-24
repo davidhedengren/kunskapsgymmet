@@ -31479,7 +31479,7 @@ window.BANK2 = [
     "niva": "E",
     "typ": "sena som fjäder",
     "poang": "(3/0/0)",
-    "t": "<p>En sena kan ses som en fjäder. En vikt med massan 250 g förlänger en sena 1,23 cm.</p><ol type=\"a\"><li>Beräkna senans fjäderkonstant.</li><li>En sena tål högst 138 N. Hur långt förlängs den innan den går av?</li><li>Hur mycket energi är då lagrad i senan?</li></ol>",
+    "t": "<p>En sena kan ses som en fjäder. En vikt med massan 250 g förlänger senan 1,23 cm.</p><ol type=\"a\"><li>Beräkna senans fjäderkonstant.</li><li>Senan tål högst 138 N. Hur långt förlängs den innan den går av?</li><li>Hur mycket energi är då lagrad i senan?</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vikten hänger stilla: \\(kx=mg\\)</p><p>Förlängningen är 1,23 cm = 0,0123 m.</p><div class=\"facit-matte\">\\[k=\\frac{0{,}250\\cdot9{,}82}{0{,}0123}\\approx199{,}6\\ \\mathrm{N/m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Senans fjäderkonstant är 200 N/m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hookes lag: \\(F=kx\\), lös ut \\(x\\)</p><div class=\"facit-matte\">\\[x=\\frac{138}{199{,}6}\\approx0{,}691\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Senan förlängs 0,691 m innan den går av.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förlängningen vid 138 N: \\(x=\\dfrac{F}{k}\\)</p><div class=\"facit-matte\">\\[x=\\frac{138}{199{,}6}\\approx0{,}691\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Energin i en fjäder: \\(E=\\dfrac{kx^2}{2}\\)</p><div class=\"facit-matte\">\\[E=\\frac{199{,}6\\cdot0{,}691^2}{2}\\approx47{,}7\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Energin är 47,7 J.</p></div></div></div>",
     "id": "2.449",
     "miniräknare": true,
@@ -31518,12 +31518,12 @@ window.BANK2 = [
       "J"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>En sena kan ses som en fjäder. En vikt med massan 250 g förlänger en sena 1,23 cm.</p>",
+    "spelIntro": "<p>En sena kan ses som en fjäder. En vikt med massan 250 g förlänger senan 1,23 cm.</p>",
     "spelDelar": [
       {
         "etikett": "a",
         "fraga": "Beräkna senans fjäderkonstant.",
-        "t": "<p>En sena kan ses som en fjäder. En vikt med massan 250 g förlänger en sena 1,23 cm.</p><p>Beräkna senans fjäderkonstant.</p>",
+        "t": "<p>En sena kan ses som en fjäder. En vikt med massan 250 g förlänger senan 1,23 cm.</p><p>Beräkna senans fjäderkonstant.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vikten hänger stilla: \\(kx=mg\\)</p><p>Förlängningen är 1,23 cm = 0,0123 m.</p><div class=\"facit-matte\">\\[k=\\frac{0{,}250\\cdot9{,}82}{0{,}0123}\\approx199{,}6\\ \\mathrm{N/m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Senans fjäderkonstant är 200 N/m.</p></div>",
         "ledtrad": "<p>Vikten hänger stilla. Vad vet du då om de två krafterna på den?</p>",
         "niva": "E",
@@ -31532,8 +31532,8 @@ window.BANK2 = [
       },
       {
         "etikett": "b",
-        "fraga": "En sena tål högst 138 N. Hur långt förlängs den innan den går av?",
-        "t": "<p>En sena kan ses som en fjäder. En vikt med massan 250 g förlänger en sena 1,23 cm.</p><p>Senans fjäderkonstant är 199,6 N/m.</p><p>En sena tål högst 138 N. Hur långt förlängs den innan den går av?</p>",
+        "fraga": "Senan tål högst 138 N. Hur långt förlängs den innan den går av?",
+        "t": "<p>En sena kan ses som en fjäder. En vikt med massan 250 g förlänger senan 1,23 cm.</p><p>Senans fjäderkonstant är 199,6 N/m.</p><p>Senan tål högst 138 N. Hur långt förlängs den innan den går av?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hookes lag: \\(F=kx\\), lös ut \\(x\\)</p><div class=\"facit-matte\">\\[x=\\frac{138}{199{,}6}\\approx0{,}691\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Senan förlängs 0,691 m innan den går av.</p></div>",
         "ledtrad": "<p>Hur hör kraften och förlängningen ihop för en fjäder?</p>",
         "niva": "E",
@@ -31543,7 +31543,7 @@ window.BANK2 = [
       {
         "etikett": "c",
         "fraga": "Senan tål högst 138 N. Hur mycket energi är lagrad i den precis innan den går av?",
-        "t": "<p>En sena kan ses som en fjäder. En vikt med massan 250 g förlänger en sena 1,23 cm.</p><p>Senans fjäderkonstant är 199,6 N/m.</p><p>Senan tål högst 138 N. Hur mycket energi är lagrad i den precis innan den går av?</p>",
+        "t": "<p>En sena kan ses som en fjäder. En vikt med massan 250 g förlänger senan 1,23 cm.</p><p>Senans fjäderkonstant är 199,6 N/m.</p><p>Senan tål högst 138 N. Hur mycket energi är lagrad i den precis innan den går av?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förlängningen vid 138 N: \\(x=\\dfrac{F}{k}\\)</p><div class=\"facit-matte\">\\[x=\\frac{138}{199{,}6}\\approx0{,}691\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Energin i en fjäder: \\(E=\\dfrac{kx^2}{2}\\)</p><div class=\"facit-matte\">\\[E=\\frac{199{,}6\\cdot0{,}691^2}{2}\\approx47{,}7\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Energin är 47,7 J.</p></div>",
         "ledtrad": "<p>Hur mycket är senan förlängd precis innan den går av? Vilket samband ger energin?</p>",
         "niva": "E",
@@ -42960,7 +42960,7 @@ window.BANK2 = [
     "niva": "C",
     "typ": "vikter som spänner snöre",
     "poang": "(1/2/0)",
-    "t": "<p>Ett snöre med \\(\\mu=5{,}6\\cdot10^{-3}\\) kg/m spänns av en vikt som hänger över en trissa.</p><ol type=\"a\"><li>Med vikten \\(m_1\\) är våghastigheten 20 m/s. Bestäm \\(m_1\\).</li><li>En vikt \\(m_2\\) till hängs på, och då blir våghastigheten 45 m/s. Bestäm \\(m_2\\).</li></ol>",
+    "t": "<p>Ett snöre med \\(\\mu=5{,}6\\cdot10^{-3}\\) kg/m spänns av en vikt som hänger över en trissa.</p><ol type=\"a\"><li>Med vikten \\(m_1\\) är våghastigheten 20 m/s. Bestäm \\(m_1\\).</li><li>Ännu en vikt \\(m_2\\) hängs på, och då blir våghastigheten 45 m/s. Bestäm \\(m_2\\).</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Våghastigheten: \\(v=\\sqrt{\\dfrac{F_s}{\\mu}}\\), lös ut \\(F_s\\)</p><div class=\"facit-matte\">\\[F_s=\\mu v^2=5{,}6\\cdot10^{-3}\\cdot20^2=2{,}24\\ \\mathrm{N}\\]</div></li><li><p class=\"facit-rubrik\">Spännkraften är lika stor som viktens tyngd: \\(F_s=m_1g\\)</p><div class=\"facit-matte\">\\[m_1=\\frac{2{,}24}{9{,}82}\\approx0{,}23\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Massan \\(m_1\\) är cirka 0,23 kg.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Spännkraften i de två fallen: \\(F_s=\\mu v^2\\)</p><div class=\"facit-matte\">\\[5{,}6\\cdot10^{-3}\\cdot20^2=2{,}24\\ \\mathrm{N}\\]</div><div class=\"facit-matte\">\\[5{,}6\\cdot10^{-3}\\cdot45^2=11{,}34\\ \\mathrm{N}\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden är tyngden av den extra vikten: \\(\\Delta F_s=m_2g\\)</p><div class=\"facit-matte\">\\[m_2=\\frac{11{,}34-2{,}24}{9{,}82}\\approx0{,}93\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Massan \\(m_2\\) är cirka 0,93 kg.</p></div></div></div>",
     "id": "2.410",
     "miniräknare": true,
@@ -43008,8 +43008,8 @@ window.BANK2 = [
       },
       {
         "etikett": "b",
-        "fraga": "En vikt \\(m_2\\) till hängs på, och då blir våghastigheten 45 m/s. Bestäm \\(m_2\\).",
-        "t": "<p>Ett snöre med \\(\\mu=5{,}6\\cdot10^{-3}\\) kg/m spänns av en vikt som hänger över en trissa.</p><p>\\(m_1\\approx0{,}23\\) kg ger våghastigheten 20 m/s.</p><p>En vikt \\(m_2\\) till hängs på, och då blir våghastigheten 45 m/s. Bestäm \\(m_2\\).</p>",
+        "fraga": "Ännu en vikt \\(m_2\\) hängs på, och då blir våghastigheten 45 m/s. Bestäm \\(m_2\\).",
+        "t": "<p>Ett snöre med \\(\\mu=5{,}6\\cdot10^{-3}\\) kg/m spänns av en vikt som hänger över en trissa.</p><p>\\(m_1\\approx0{,}23\\) kg ger våghastigheten 20 m/s.</p><p>Ännu en vikt \\(m_2\\) hängs på, och då blir våghastigheten 45 m/s. Bestäm \\(m_2\\).</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Spännkraften i de två fallen: \\(F_s=\\mu v^2\\)</p><div class=\"facit-matte\">\\[5{,}6\\cdot10^{-3}\\cdot20^2=2{,}24\\ \\mathrm{N}\\]</div><div class=\"facit-matte\">\\[5{,}6\\cdot10^{-3}\\cdot45^2=11{,}34\\ \\mathrm{N}\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden är tyngden av den extra vikten: \\(\\Delta F_s=m_2g\\)</p><div class=\"facit-matte\">\\[m_2=\\frac{11{,}34-2{,}24}{9{,}82}\\approx0{,}93\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Massan \\(m_2\\) är cirka 0,93 kg.</p></div>",
         "ledtrad": "<p>Vilken total massa ger hastigheten 45 m/s? Hur stor var massan från början?</p>",
         "niva": "C",
@@ -60154,7 +60154,7 @@ window.BANK2 = [
       {
         "etikett": "b",
         "fraga": "Hur många fotoner är det?",
-        "t": "<p>En pulsad laser med våglängden 652 nm används för att fästa näthinnan. En puls varar 20,0 ms och har medeleffekten 0,600 W.</p><p>En puls innehåller 12,0 mJ.</p><p>Hur många fotoner är det?</p>",
+        "t": "<p>En pulsad laser med våglängden 652 nm används för att fästa näthinnan. En puls varar 20,0 ms och har medeleffekten 0,600 W.</p><p>Varje puls innehåller 12,0 mJ.</p><p>Hur många fotoner är det?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\dfrac{hc}{\\lambda}\\)</p><div class=\"facit-matte\">\\[E=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{652\\cdot10^{-9}}\\approx3{,}047\\cdot10^{-19}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Antalet fotoner i en puls med energin 0,0120 J</p><div class=\"facit-matte\">\\[\\frac{0{,}0120}{3{,}047\\cdot10^{-19}}\\approx3{,}94\\cdot10^{16}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En puls innehåller 3,94·10¹⁶ fotoner.</p></div>",
         "ledtrad": "<p>Hur stor energi har en foton? Hur många sådana ryms i pulsens energi?</p>",
         "niva": "E",

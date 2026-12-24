@@ -17809,12 +17809,12 @@ window.BANKMATF1 = [
       },
       {
         "etikett": "b",
-        "t": "<p>Ett konto innehåller från början 10 000 kr. I slutet av varje år läggs först 3 % ränta till och därefter sätts 2 000 kr in. Låt \\(a_n\\) vara saldot efter \\(n\\) år.</p><p>Ett konto följer rekursionen \\(a_0=10\\,000\\), \\(a_{n+1}=1{,}03a_n+2\\,000\\). Bestäm \\(a_3\\).</p>",
+        "t": "<p>Ett konto innehåller från början 10 000 kr. I slutet av varje år läggs först 3 % ränta till och därefter sätts 2 000 kr in. Låt \\(a_n\\) vara saldot efter \\(n\\) år.</p><p>Saldot följer rekursionen \\(a_0=10\\,000\\), \\(a_{n+1}=1{,}03a_n+2\\,000\\). Bestäm \\(a_3\\).</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den rekursiva formeln ger nästa term ur den föregående</p><div class=\"facit-matte\">\\[a_1=1{,}03\\cdot10\\,000+2\\,000=12\\,300\\]</div><div class=\"facit-matte\">\\[a_2=1{,}03\\cdot12\\,300+2\\,000=14\\,669\\]</div><div class=\"facit-matte\">\\[a_3=1{,}03\\cdot14\\,669+2\\,000=17\\,109{,}07\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_3=17\\,109{,}07\\) kr.</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
-        "fraga": "Ett konto följer rekursionen \\(a_0=10\\,000\\), \\(a_{n+1}=1{,}03a_n+2\\,000\\). Bestäm \\(a_3\\).",
+        "fraga": "Saldot följer rekursionen \\(a_0=10\\,000\\), \\(a_{n+1}=1{,}03a_n+2\\,000\\). Bestäm \\(a_3\\).",
         "ledtrad": "<p>Vad blir \\(a_1\\)? Hur kommer du vidare till \\(a_2\\) och \\(a_3\\)?</p>"
       }
     ],

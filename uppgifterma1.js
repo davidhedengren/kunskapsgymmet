@@ -10133,7 +10133,7 @@ window.BANKMA1 = [
     "miniräknare": false,
     "t": "<p>Skriv \\(3{,}5\\cdot10^{-3}\\) i vanlig decimalform.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(3{,}5\\cdot10^{-3}\\) betyder 3,5 delat med 1 000</p><p>\\(10^{-3}\\) är en tusendel:</p><div class=\"facit-matte\">\\[10^{-3}=\\frac{1}{1\\,000}\\]</div></li><li><p class=\"facit-rubrik\">Dividera med 1 000: decimaltecknet i 3,5 flyttas 3 steg åt vänster</p><div class=\"facit-matte\">\\[\\frac{3{,}5}{1\\,000}=0{,}0035\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,0035</p></div>",
-    "ledtrad": "<p>Vad är 3,5 delat med 1 000?</p>",
+    "ledtrad": "<p>Vilket tal står \\(10^{-3}\\) för? Blir svaret större eller mindre än 3,5?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Grundpotensform och decimalform",
@@ -13947,7 +13947,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>Vilket tal är minst?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv lika många decimaler: \\(1{,}08=1{,}080\\)</p><p>En nolla sist i decimaldelen ändrar inte värdet.</p><div class=\"facit-matte\">\\[\\begin{aligned}1{,}080&\\quad 1{,}018\\\\1{,}080&\\quad 1{,}008\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Jämför hundradelarna</p><p>Alla tal har samma ental och tiondel. 1,008 har noll hundradelar, medan de andra har en eller åtta.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}008\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv lika många decimaler: \\(1{,}08=1{,}080\\)</p><p>En nolla sist i decimaldelen ändrar inte värdet.</p><div class=\"facit-matte\">\\[\\begin{aligned}1{,}080&\\quad 1{,}018\\\\1{,}081&\\quad 1{,}008\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Jämför hundradelarna</p><p>Alla tal har samma ental och tiondel. 1,008 har noll hundradelar, medan de andra har en eller åtta.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}008\\).</p></div>",
     "familj": "Jämföra decimaltal och tallinjen",
     "geogebra": false,
     "miniräknare": false,
@@ -13977,9 +13977,9 @@ window.BANKMA1 = [
         "kommentar": "1,018 har en hundradel och 1,008 har noll."
       },
       {
-        "txt": "1,080",
+        "txt": "1,081",
         "ratt": false,
-        "kommentar": "1,080 har åtta hundradelar och 1,008 har noll."
+        "kommentar": "1,081 har åtta hundradelar och 1,008 har noll."
       },
       {
         "txt": "1,008",
@@ -78385,7 +78385,7 @@ window.BANKMA1 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera det första priset med den totala faktorn</p><div class=\"facit-matte\">\\[1{,}45\\cdot1{,}0304\\approx1{,}49\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 1,49 kr/kWh</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Vad är 1,45 gånger \\(1{,}0304\\)?</p>",
+        "ledtrad": "<p>Vilket pris ska ändras med den totala faktorn? Blir det nya priset högre eller lägre?</p>",
         "traningsniva": 3,
         "arbetsinsats": 2
       }
@@ -88526,7 +88526,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "1/2/0",
     "t": "<p>En vägskylt som visar 7 % betyder att höjdskillnaden är 7 m för varje 100 m i horisontell riktning.</p><p>a) En väg lutar 5 %. Hur många grader motsvarar det?<br>b) En mycket brant skidbacke lutar 47 grader. Hur många procents lutning motsvarar det?<br>c) En ramp lutar 12 %. Hur många grader är det?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">5 % betyder 5 m upp på 100 m horisontellt: \\(\\tan v=0{,}05\\)</p><div class=\"facit-matte\">\\[v=\\tan^{-1}0{,}05\\approx2{,}9^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 2,9°</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lutningen i procent är tangens för vinkeln: \\(\\tan47^\\circ\\approx1{,}072\\)</p><p>Backen stiger 1,072 m för varje meter horisontellt, alltså 107 m på 100 m.</p><div class=\"facit-matte\">\\[1{,}072=107\\ \\%\\]</div></li><li><p class=\"facit-rubrik\">Mer än 100 %</p><p>100 % lutning är 45°. En backe som är brantare än 45° lutar mer än 100 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 107 %</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">12 % betyder 12 m upp på 100 m horisontellt: \\(\\tan v=0{,}12\\)</p><div class=\"facit-matte\">\\[v=\\tan^{-1}0{,}12\\approx6{,}8^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 6,8°</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">5 % betyder 5 m upp på 100 m horisontellt: \\(\\tan v=0{,}05\\)</p><div class=\"facit-matte\">\\[v=\\tan^{-1}0{,}05\\approx2{,}9^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 2,9°</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lutningen i procent är tangens för vinkeln: \\(\\tan47^\\circ\\approx1{,}072\\)</p><p>Backen stiger 1,072 m för varje meter horisontellt, alltså 107 m på 100 m.</p><div class=\"facit-matte\">\\[1{,}072\\approx107\\ \\%\\]</div></li><li><p class=\"facit-rubrik\">Mer än 100 %</p><p>100 % lutning är 45°. En backe som är brantare än 45° lutar mer än 100 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 107 %</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">12 % betyder 12 m upp på 100 m horisontellt: \\(\\tan v=0{,}12\\)</p><div class=\"facit-matte\">\\[v=\\tan^{-1}0{,}12\\approx6{,}8^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 6,8°</p></div></div></div></div>",
     "familj": "Vinkel ur sidor och figurer",
     "geogebra": false,
     "miniräknare": true,
@@ -88565,7 +88565,7 @@ window.BANKMA1 = [
       {
         "etikett": "b",
         "t": "<p>En vägskylt som visar 7 % betyder att höjdskillnaden är 7 m för varje 100 m i horisontell riktning.</p><div class=\"spel-en-del\">En mycket brant skidbacke lutar 47 grader. Hur många procents lutning motsvarar det?</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lutningen i procent är tangens för vinkeln: \\(\\tan47^\\circ\\approx1{,}072\\)</p><p>Backen stiger 1,072 m för varje meter horisontellt, alltså 107 m på 100 m.</p><div class=\"facit-matte\">\\[1{,}072=107\\ \\%\\]</div></li><li><p class=\"facit-rubrik\">Mer än 100 %</p><p>100 % lutning är 45°. En backe som är brantare än 45° lutar mer än 100 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 107 %</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lutningen i procent är tangens för vinkeln: \\(\\tan47^\\circ\\approx1{,}072\\)</p><p>Backen stiger 1,072 m för varje meter horisontellt, alltså 107 m på 100 m.</p><div class=\"facit-matte\">\\[1{,}072\\approx107\\ \\%\\]</div></li><li><p class=\"facit-rubrik\">Mer än 100 %</p><p>100 % lutning är 45°. En backe som är brantare än 45° lutar mer än 100 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 107 %</p></div>",
         "ledtrad": "<p>Hur hänger lutningen i procent ihop med tangens för vinkeln?</p>",
         "niva": "C",
         "poang": "0/1/0"
@@ -94532,7 +94532,7 @@ window.BANKMA1 = [
       "procedur",
       "begrepp"
     ],
-    "ledtrad": "<p>Vad är \\((-18)^2+24^2\\)?</p>",
+    "ledtrad": "<p>Hur långt åt vänster och hur långt uppåt pekar vektorn? Vilken sida är den i en rätvinklig triangel?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -100396,7 +100396,7 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Vad är \\((-3)^2+7^2\\)?</p>",
+    "ledtrad": "<p>Vilka två sträckor är kateter i triangeln, och vilken sida är båtens väg?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -104326,7 +104326,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>En maskin tillverkar en godkänd detalj med sannolikheten 0,97, oberoende av tidigare detaljer. Maskinen tillverkar fem detaljer. Hur stor är sannolikheten att minst en detalj blir underkänd?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Motsatsen: alla fem detaljer blir godkända</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(\\text{alla godkända})\\\\&=0{,}97^5\\approx0{,}8587\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Minst en underkänd: \\(P=1-P(\\text{alla godkända})\\)</p><div class=\"facit-matte\">\\[1-0{,}97^5\\approx0{,}1413=14{,}1\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\approx0{,}1413\\), alltså cirka \\(14{,}1\\,\\%\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Motsatsen: alla fem detaljer blir godkända</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(\\text{alla godkända})\\\\&=0{,}97^5\\approx0{,}8587\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Minst en underkänd: \\(P=1-P(\\text{alla godkända})\\)</p><div class=\"facit-matte\">\\[1-0{,}97^5\\approx0{,}1413\\approx14{,}1\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\approx0{,}1413\\), alltså cirka \\(14{,}1\\,\\%\\)</p></div>",
     "familj": "Sannolikheten för minst en händelse",
     "geogebra": false,
     "miniräknare": true,
@@ -104430,7 +104430,7 @@ window.BANKMA1 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Missar och hittar är varandras komplement</p><div class=\"facit-matte\">\\[P(\\text{missar})=1-0{,}94=0{,}06\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sannolikheten är 0,06.</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Vad är 1 minus 0,94?</p>",
+        "ledtrad": "<p>Kontrollen hittar felet eller missar det. Vad blir de två sannolikheterna tillsammans?</p>",
         "traningsniva": 1,
         "arbetsinsats": 1,
         "fraga": "Bestäm sannolikheten att kontrollen missar felet."
@@ -110288,7 +110288,7 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Vad är 0,95 gånger 0,95?</p>",
+    "ledtrad": "<p>Hur stor del av gångerna startar den på första försöket? Hur stor del av dem startar den även på det andra?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -114497,7 +114497,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Sannolikheten för träff är 5 % i vart och ett av fem oberoende försök. Alva uppskattar sannolikheten för minst en träff till \\(5\\cdot5\\%=25\\%\\). Vilken bedömning är bäst?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ingen träff: fem missar</p><div class=\"facit-matte\">\\[P(\\text{fem missar})=0{,}95^5\\approx0{,}7738\\]</div></li><li><p class=\"facit-rubrik\">Minst en: \\(P(\\text{minst en})=1-P(\\text{ingen})\\)</p><div class=\"facit-matte\">\\[1-0{,}7738\\approx0{,}2262=22{,}6\\,\\%\\]</div></li><li><p class=\"facit-rubrik\">Varför blir 25 % för mycket?</p><p>Summan 5 · 5 % räknar utfall med två eller flera träffar flera gånger.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den exakta sannolikheten är cirka 22,6 %, eftersom summan 25 % dubbelräknar utfall där flera träffar inträffar.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ingen träff: fem missar</p><div class=\"facit-matte\">\\[P(\\text{fem missar})=0{,}95^5\\approx0{,}7738\\]</div></li><li><p class=\"facit-rubrik\">Minst en: \\(P(\\text{minst en})=1-P(\\text{ingen})\\)</p><div class=\"facit-matte\">\\[1-0{,}7738\\approx0{,}2262\\approx22{,}6\\,\\%\\]</div></li><li><p class=\"facit-rubrik\">Varför blir 25 % för mycket?</p><p>Summan 5 · 5 % räknar utfall med två eller flera träffar flera gånger.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den exakta sannolikheten är cirka 22,6 %, eftersom summan 25 % dubbelräknar utfall där flera träffar inträffar.</p></div>",
     "familj": "Sannolikheten för minst en händelse",
     "geogebra": false,
     "miniräknare": true,
@@ -116438,7 +116438,7 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "sannolikhet",
-    "ledtrad": "<p>Hur stor är sannolikheten att inte få en sexa? Sexan kan komma i båda kasten.</p>",
+    "ledtrad": "<p>Hur stor är sannolikheten att inte få en sexa? I vilka av kasten kan sexan komma?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -116570,7 +116570,7 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "sannolikhet",
-    "ledtrad": "<p>Vad är 0,2 gånger 0,1?</p>",
+    "ledtrad": "<p>Hur stor del av dagarna regnar det? Hur stor del av de dagarna blir bussen sen?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -119076,7 +119076,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/1/3",
     "t": "<p>En sjukdom finns hos 1 % av befolkningen. Ett test upptäcker 95 % av dem som är sjuka. Men testet visar också positivt för 5 % av dem som är friska.</p><p>En slumpvis vald person testar positivt. Hur stor är sannolikheten att personen verkligen är sjuk?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tänk dig 10 000 personer</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\text{sjuka: }0{,}01\\cdot10\\,000=100\\\\&\\text{friska: }10\\,000-100=9\\,900\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sjuka som testar positivt</p><div class=\"facit-matte\">\\[0{,}95\\cdot100=95\\]</div></li><li><p class=\"facit-rubrik\">Friska som ändå testar positivt</p><div class=\"facit-matte\">\\[0{,}05\\cdot9\\,900=495\\]</div></li><li><p class=\"facit-rubrik\">Andelen sjuka bland de positiva: \\(\\dfrac{\\text{sjuka positiva}}{\\text{alla positiva}}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\frac{95}{95+495}=\\frac{95}{590}\\\\&\\approx0{,}161=16\\,\\%\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Varför andelen blir så liten</p><p>Sjukdomen är ovanlig. Några procent falskt positiva bland alla friska blir därför många fler än de sjuka som testar positivt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sannolikheten är cirka 16 %.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tänk dig 10 000 personer</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\text{sjuka: }0{,}01\\cdot10\\,000=100\\\\&\\text{friska: }10\\,000-100=9\\,900\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sjuka som testar positivt</p><div class=\"facit-matte\">\\[0{,}95\\cdot100=95\\]</div></li><li><p class=\"facit-rubrik\">Friska som ändå testar positivt</p><div class=\"facit-matte\">\\[0{,}05\\cdot9\\,900=495\\]</div></li><li><p class=\"facit-rubrik\">Andelen sjuka bland de positiva: \\(\\dfrac{\\text{sjuka positiva}}{\\text{alla positiva}}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\frac{95}{95+495}=\\frac{95}{590}\\\\&\\approx0{,}161\\approx16\\,\\%\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Varför andelen blir så liten</p><p>Sjukdomen är ovanlig. Några procent falskt positiva bland alla friska blir därför många fler än de sjuka som testar positivt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sannolikheten är cirka 16 %.</p></div>",
     "familj": "Bedöma risk och säkerhet",
     "formaga": [
       "problemlösning",
@@ -131296,9 +131296,9 @@ window.BANKMA1 = [
         "kommentar": "\\(\\frac{2x}6+\\frac x6=\\frac{3x}6\\)."
       },
       {
-        "txt": "\\(\\frac{2x}{18}\\)",
+        "txt": "\\(\\frac{x^2}{18}\\)",
         "ratt": false,
-        "kommentar": "\\(\\dfrac{2x}{18}=\\dfrac{x}{9}\\). Skriv om till sjättedelar: \\(\\dfrac{2x}{6}+\\dfrac{x}{6}=\\dfrac{3x}{6}\\)."
+        "kommentar": "Det är produkten av bråken. Här ska de adderas."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -138847,8 +138847,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "3/0/0",
-    "t": "<p>Ett äldreboende har 24 boende. Bemanningen följer normen 1 personal per 6 boende dagtid, 1 per 8 boende kvällstid och 1 per 12 boende nattetid.</p><p>a) Hur många personal behövs dagtid?<br>b) Hur många behövs kvällstid respektive nattetid?<br>c) Dygnet delas i tre pass om 8 timmar. Hur många personaltimmar går åt per dygn?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(\\text{Antal personal}=\\dfrac{\\text{antal boende}}{\\text{boende per personal}}\\)</p><div class=\"facit-matte\">\\[\\frac{24}{6}=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 personal.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma beräkning för kväll och natt</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\text{Kväll: }\\frac{24}{8}=3\\\\&\\text{Natt: }\\frac{24}{12}=2\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 personal på kvällen och 2 på natten.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Personal under dygnets tre pass</p><div class=\"facit-matte\">\\[4+3+2=9\\]</div></li><li><p class=\"facit-rubrik\">Personaltimmar = antal personal · passets längd</p><div class=\"facit-matte\">\\[9\\cdot8=72\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 72 personaltimmar per dygn.</p></div></div></div></div>",
+    "t": "<p>Ett äldreboende har 24 boende. Bemanningen följer normen 1 anställd per 6 boende dagtid, 1 per 8 boende kvällstid och 1 per 12 boende nattetid.</p><p>a) Hur många anställda behövs dagtid?<br>b) Hur många behövs kvällstid respektive nattetid?<br>c) Dygnet delas i tre pass om 8 timmar. Hur många arbetstimmar går åt per dygn?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(\\text{Antal anställda}=\\dfrac{\\text{antal boende}}{\\text{boende per anställd}}\\)</p><div class=\"facit-matte\">\\[\\frac{24}{6}=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 anställda.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma beräkning för kväll och natt</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\text{Kväll: }\\frac{24}{8}=3\\\\&\\text{Natt: }\\frac{24}{12}=2\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 anställda på kvällen och 2 på natten.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Anställda under dygnets tre pass</p><div class=\"facit-matte\">\\[4+3+2=9\\]</div></li><li><p class=\"facit-rubrik\">Arbetstimmar = antal anställda · passets längd</p><div class=\"facit-matte\">\\[9\\cdot8=72\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 72 arbetstimmar per dygn.</p></div></div></div></div>",
     "familj": "Proportionalitet i praktiska problem",
     "geogebra": false,
     "miniräknare": true,
@@ -138883,8 +138883,8 @@ window.BANKMA1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>Ett äldreboende har 24 boende. Bemanningen följer normen 1 personal per 6 boende dagtid, 1 per 8 boende kvällstid och 1 per 12 boende nattetid.</p><p>Hur många personal behövs dagtid?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(\\text{Antal personal}=\\dfrac{\\text{antal boende}}{\\text{boende per personal}}\\)</p><div class=\"facit-matte\">\\[\\frac{24}{6}=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 personal.</p></div>",
+        "t": "<p>Ett äldreboende har 24 boende. Bemanningen följer normen 1 anställd per 6 boende dagtid, 1 per 8 boende kvällstid och 1 per 12 boende nattetid.</p><p>Hur många anställda behövs dagtid?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(\\text{Antal anställda}=\\dfrac{\\text{antal boende}}{\\text{boende per anställd}}\\)</p><div class=\"facit-matte\">\\[\\frac{24}{6}=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 anställda.</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "ledtrad": "<p>Hur många grupper om 6 boende finns det bland 24 boende?</p>",
@@ -138893,8 +138893,8 @@ window.BANKMA1 = [
       },
       {
         "etikett": "b",
-        "t": "<p>Ett äldreboende har 24 boende. Bemanningen följer normen 1 personal per 6 boende dagtid, 1 per 8 boende kvällstid och 1 per 12 boende nattetid.</p><p>Hur många behövs kvällstid respektive nattetid?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma beräkning för kväll och natt</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\text{Kväll: }\\frac{24}{8}=3\\\\&\\text{Natt: }\\frac{24}{12}=2\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 personal på kvällen och 2 på natten.</p></div>",
+        "t": "<p>Ett äldreboende har 24 boende. Bemanningen följer normen 1 anställd per 6 boende dagtid, 1 per 8 boende kvällstid och 1 per 12 boende nattetid.</p><p>Hur många behövs kvällstid respektive nattetid?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma beräkning för kväll och natt</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\text{Kväll: }\\frac{24}{8}=3\\\\&\\text{Natt: }\\frac{24}{12}=2\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 anställda på kvällen och 2 på natten.</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "ledtrad": "<p>Hur många grupper om 8 är 24 boende? Hur många grupper om 12 är det?</p>",
@@ -138908,8 +138908,8 @@ window.BANKMA1 = [
       },
       {
         "etikett": "c",
-        "t": "<p>Ett äldreboende har 24 boende. Bemanningen följer normen 1 personal per 6 boende dagtid, 1 per 8 boende kvällstid och 1 per 12 boende nattetid.</p><p>Dygnet delas i tre pass om 8 timmar. Hur många personaltimmar går åt per dygn?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Personal under dygnets tre pass</p><div class=\"facit-matte\">\\[4+3+2=9\\]</div></li><li><p class=\"facit-rubrik\">Personaltimmar = antal personal · passets längd</p><div class=\"facit-matte\">\\[9\\cdot8=72\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 72 personaltimmar per dygn.</p></div>",
+        "t": "<p>Ett äldreboende har 24 boende. Bemanningen följer normen 1 anställd per 6 boende dagtid, 1 per 8 boende kvällstid och 1 per 12 boende nattetid.</p><p>Dygnet delas i tre pass om 8 timmar. Hur många arbetstimmar går åt per dygn?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Anställda under dygnets tre pass</p><div class=\"facit-matte\">\\[4+3+2=9\\]</div></li><li><p class=\"facit-rubrik\">Arbetstimmar = antal anställda · passets längd</p><div class=\"facit-matte\">\\[9\\cdot8=72\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 72 arbetstimmar per dygn.</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "ledtrad": "<p>Hur många personer arbetar i de tre passen tillsammans? Hur många timmar arbetar var och en?</p>",
@@ -140352,7 +140352,7 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En yrkesarbetare använder 19,6 m kabel per bostad i 31 bostäder. Vilken beräkning ger ett lämpligt snabbt överslag av den totala kabellängden?</p>",
+    "t": "<p>En elektriker använder 19,6 m kabel per bostad i 31 bostäder. Vilken beräkning ger ett lämpligt snabbt överslag av den totala kabellängden?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">19,6 är nära 20 och 31 är nära 30</p><div class=\"facit-matte\">\\[20\\cdot30=600\\text{ m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 · 30 ≈ 600 m.</p></div>",
     "familj": "Överslag i yrkeslivet",
     "geogebra": false,
@@ -165101,9 +165101,9 @@ window.BANKMA1 = [
       "kommentar": "−(−1) blir +1, inte −1."
     },
     {
-      "txt": "\\(9-2x-1\\)",
+      "txt": "\\(8+2x\\)",
       "ratt": false,
-      "kommentar": "Tecknet framför 1 ska bytas."
+      "kommentar": "Det är \\(2x\\) som ska få minustecken och \\(-1\\) som ska få plustecken."
     },
     {
       "txt": "\\(10+2x\\)",
@@ -166393,9 +166393,9 @@ window.BANKMA1 = [
       "kommentar": "Det är att subtrahera 2."
     },
     {
-      "txt": "\\(\\dfrac{x}{0{,}5}\\)",
+      "txt": "\\(\\dfrac{2}{x}\\)",
       "ratt": false,
-      "kommentar": "Att dela med 0,5 ger dubbla \\(x\\)."
+      "kommentar": "Täljaren och nämnaren har bytt plats."
     }
   ]
 },
@@ -180332,7 +180332,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Vad är \\(4^2+(-7)^2\\)?</p>",
+    "ledtrad": "<p>Vektorn är hypotenusa i en rätvinklig triangel. Hur långa är kateterna?</p>",
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 8.06225774829855,
@@ -195391,7 +195391,7 @@ window.BANKMA1 = [
         "etikett": "a",
         "t": "<p>Skriv \\(3\\cdot 10^{4}\\) i decimalform.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gånger \\(10^{4}\\): flytta decimaltecknet 4 steg åt höger</p><div class=\"facit-matte\">\\[3\\cdot 10^{4}=30\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(30\\,000\\)</p></div>",
-        "ledtrad": "<p>Vad är 3 gånger 10 000?</p>",
+        "ledtrad": "<p>Vilket tal är \\(10^4\\)?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1
@@ -195400,7 +195400,7 @@ window.BANKMA1 = [
         "etikett": "b",
         "t": "<p>Skriv \\(5{,}2\\cdot 10^{3}\\) i decimalform.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gånger \\(10^{3}\\): flytta decimaltecknet 3 steg åt höger</p><div class=\"facit-matte\">\\[5{,}2\\cdot 10^{3}=5\\,200\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5\\,200\\)</p></div>",
-        "ledtrad": "<p>Vad är 5,2 gånger 1 000?</p>",
+        "ledtrad": "<p>Hur många steg flyttas decimaltecknet när exponenten är 3?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
@@ -195409,7 +195409,7 @@ window.BANKMA1 = [
         "etikett": "c",
         "t": "<p>Skriv \\(7\\cdot 10^{-2}\\) i decimalform.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gånger \\(10^{-2}\\): flytta decimaltecknet 2 steg åt vänster</p><div class=\"facit-matte\">\\[7\\cdot 10^{-2}=0{,}07\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}07\\)</p></div>",
-        "ledtrad": "<p>Vad är 7 delat med 100?</p>",
+        "ledtrad": "<p>Vad betyder minustecknet i exponenten? Blir svaret större eller mindre än 7?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
@@ -195418,7 +195418,7 @@ window.BANKMA1 = [
         "etikett": "d",
         "t": "<p>Skriv \\(4{,}05\\cdot 10^{-3}\\) i decimalform.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gånger \\(10^{-3}\\): flytta decimaltecknet 3 steg åt vänster</p><div class=\"facit-matte\">\\[4{,}05\\cdot 10^{-3}=0{,}00405\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}00405\\)</p></div>",
-        "ledtrad": "<p>Vad är 4,05 delat med 1 000?</p>",
+        "ledtrad": "<p>Åt vilket håll flyttas decimaltecknet när exponenten är negativ? Hur många steg?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 3
@@ -195466,7 +195466,7 @@ window.BANKMA1 = [
         "etikett": "a",
         "t": "<p>Skriv \\(6{,}1\\cdot 10^{5}\\) i decimalform.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gånger \\(10^{5}\\): flytta decimaltecknet 5 steg åt höger</p><div class=\"facit-matte\">\\[6{,}1\\cdot 10^{5}=610\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(610\\,000\\)</p></div>",
-        "ledtrad": "<p>Vad är 6,1 gånger 100 000?</p>",
+        "ledtrad": "<p>Hur många steg flyttas decimaltecknet när exponenten är 5?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
@@ -195475,7 +195475,7 @@ window.BANKMA1 = [
         "etikett": "b",
         "t": "<p>Skriv \\(8\\cdot 10^{-4}\\) i decimalform.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gånger \\(10^{-4}\\): flytta decimaltecknet 4 steg åt vänster</p><div class=\"facit-matte\">\\[8\\cdot 10^{-4}=0{,}0008\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}0008\\)</p></div>",
-        "ledtrad": "<p>Vad är 8 delat med 10 000?</p>",
+        "ledtrad": "<p>Vilket bråk är \\(10^{-4}\\)? Blir svaret större eller mindre än 8?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 3
@@ -205065,7 +205065,7 @@ window.BANKMA1 = [
         "etikett": "a",
         "t": "<p>Trycket i en vattenledning kan approximeras med formeln \\(p=10h\\), där \\(p\\) är trycket i kPa och \\(h\\) är vattenpelarens höjd i meter.</p><p>Vilket tryck ger en vattenpelare på 25 m?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(h=25\\)</p><div class=\"facit-matte\">\\[p=10\\cdot 25=250\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 250 kPa</p></div>",
-        "ledtrad": "<p>Vad är 10 gånger 25?</p>",
+        "ledtrad": "<p>Vilken bokstav i formeln står för 25 m?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,

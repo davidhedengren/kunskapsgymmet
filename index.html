@@ -5419,6 +5419,24 @@ function renderMath(root=app){
     });
     if(formelVakt) root.querySelectorAll(".katex-display").forEach(el=>formelVakt.observe(el));
   }catch(err){ console.warn("KaTeX:",err); }
+  hallIhopTalen(root);
+}
+
+/* Ett tal bryts aldrig från sin enhet eller mitt i en siffergrupp när raden tar slut: "1 010 mbar" (2026-12-24).
+   Bankerna skriver vanliga mellanslag. Bara det som visas ändras, inte uppgiftens text. */
+const ENHET_EFTER_TAL=/(\d) (?=(?:%|‰|°[CF]?|[kMGm]?(?:Wh|eV|Pa|Hz|bar|Bq|Gy|Sv|Nm|Ns|[NJWVACTF])|[kM]?Ω|[kmµμn]?g|[kcdmµμnp]?m[²³]?|[mµμn]?s|[cdmµμ]?l|K|u|h|min|ton|liter|kr|öre|tkr|Mkr|kWh|ljusår|pc|AU|rad|mol|km\/h)(?![\p{L}\d]))/gu;
+function hallIhopTal(text,cell){
+  const t=text.replace(/(^|[^\d,.])(\d{1,3}(?: \d{3})+)(?!\d)/g,(_,fore,tal)=>fore+tal.replace(/ /g,"\u00a0"));
+  // I en tabellcell får enheten hamna på nästa rad, annars kan tabellen bli bredare än mobilen.
+  return cell ? t : t.replace(ENHET_EFTER_TAL,"$1\u00a0");
+}
+function hallIhopTalen(root){
+  const gang=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);
+  for(let n=gang.nextNode();n;n=gang.nextNode()){
+    if(!/\d /.test(n.data)||n.parentElement?.closest("svg,.katex,script,style,textarea,pre,code")) continue;
+    const ny=hallIhopTal(n.data,!!n.parentElement?.closest("td,th"));
+    if(ny!==n.data) n.data=ny;
+  }
 }
 
 /* En formel på egen rad som är bredare än sin ruta bryts före likhetstecken och pilar, så att eleven slipper rulla

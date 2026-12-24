@@ -12178,8 +12178,8 @@ window.BANKMATO2 = [
     "poang": "0/2/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>En signal modelleras av \\(S(t)=\\tan(2t+45^\\circ)\\). Bestäm de två första tidpunkterna \\(t\\ge0\\) då signalvärdet är 1.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Signalen är 1: \\(\\tan(2t+45^\\circ)=1\\)</p><p>Grundlösning \\(45^\\circ\\), tangens har perioden \\(180^\\circ\\).</p></li><li><p class=\"facit-rubrik\">Alla lösningar</p><div class=\"facit-matte\">\\[2t+45^\\circ=45^\\circ+180^\\circ n\\ \\Rightarrow\\ t=90^\\circ n\\]</div></li><li><p class=\"facit-rubrik\">De två första med \\(t\\ge0\\)</p><div class=\"facit-matte\">\\[t=0^\\circ,\\quad t=90^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(t=0^\\circ\\) och \\(t=90^\\circ\\)</p></div>",
+    "t": "<p>Vinkeln \\(t\\) mäts i grader i ekvationen \\(\\tan(2t+45^\\circ)=1\\). Bestäm de två minsta lösningarna som uppfyller \\(t\\ge0\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tangens är 1 för vinkeln \\(45^\\circ\\)</p><p>Grundlösning \\(45^\\circ\\), tangens har perioden \\(180^\\circ\\).</p></li><li><p class=\"facit-rubrik\">Alla lösningar</p><div class=\"facit-matte\">\\[2t+45^\\circ=45^\\circ+180^\\circ n\\ \\Rightarrow\\ t=90^\\circ n\\]</div></li><li><p class=\"facit-rubrik\">De två minsta med \\(t\\ge0\\)</p><div class=\"facit-matte\">\\[t=0^\\circ,\\quad t=90^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(t=0^\\circ\\) och \\(t=90^\\circ\\)</p></div>",
     "familj": "Trigonometriska ekvationer med multipel vinkel och fas",
     "formaga": [
       "procedur",
@@ -16938,7 +16938,7 @@ window.BANKMATO2 = [
     "miniräknare": true,
     "geogebra": true,
     "t": "<p>Bestäm \\(R\\) och \\(v\\) så att uttrycket kan skrivas \\(R\\sin(x+v)\\), där \\(R&gt;0\\). Vinklarna \\(x\\) och \\(v\\) mäts i grader och \\(-90^\\circ&lt;v&lt;90^\\circ\\).</p><p>a) \\(\\sin x+\\cos x\\)</p><p>b) \\(\\sqrt3\\sin x+\\cos x\\)</p><p>c) \\(\\sin x-\\sqrt3\\cos x\\)</p><p>d) \\(3\\sin x+4\\cos x\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför koefficienter: \\(R\\sin(x+v)=R\\cos v\\,\\sin x+R\\sin v\\,\\cos x\\)</p><div class=\"facit-matte\">\\[R\\cos v=1,\\qquad R\\sin v=1\\]</div></li><li><p class=\"facit-rubrik\">Kvadrera och addera, trigonometriska ettan: \\(R=\\sqrt{a^2+b^2}\\)</p><div class=\"facit-matte\">\\[R=\\sqrt{1^2+1^2}=\\sqrt2\\]</div></li><li><p class=\"facit-rubrik\">Dela ekvationerna: \\(\\tan v=\\dfrac{R\\sin v}{R\\cos v}\\)</p><div class=\"facit-matte\">\\[\\tan v=\\frac11=1\\ \\Rightarrow\\ v=45{,}0^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Rätt kvadrant för \\(v\\)</p><p>\\(R\\cos v\\) och \\(R\\sin v\\) är båda positiva, så \\(v\\) ligger i första kvadranten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(R=\\sqrt{2}\\), \\(v\\approx45{,}0^\\circ\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför koefficienter: \\(R\\sin(x+v)=R\\cos v\\,\\sin x+R\\sin v\\,\\cos x\\)</p><div class=\"facit-matte\">\\[R\\cos v=\\sqrt3,\\qquad R\\sin v=1\\]</div></li><li><p class=\"facit-rubrik\">Kvadrera och addera, trigonometriska ettan: \\(R=\\sqrt{a^2+b^2}\\)</p><div class=\"facit-matte\">\\[R=\\sqrt{(\\sqrt3)^2+1^2}=2\\]</div></li><li><p class=\"facit-rubrik\">Dela ekvationerna: \\(\\tan v=\\dfrac{R\\sin v}{R\\cos v}\\)</p><div class=\"facit-matte\">\\[\\tan v=\\frac{1}{\\sqrt3}\\ \\Rightarrow\\ v=30{,}0^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Rätt kvadrant för \\(v\\)</p><p>Båda är positiva, så \\(v\\) ligger i första kvadranten. \\(\\tan30^\\circ=\\tfrac{1}{\\sqrt3}\\) är ett standardvärde.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(R=2\\), \\(v\\approx30{,}0^\\circ\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför koefficienter: \\(R\\sin(x+v)=R\\cos v\\,\\sin x+R\\sin v\\,\\cos x\\)</p><div class=\"facit-matte\">\\[R\\cos v=1,\\qquad R\\sin v=-\\sqrt3\\]</div></li><li><p class=\"facit-rubrik\">Kvadrera och addera, trigonometriska ettan: \\(R=\\sqrt{a^2+b^2}\\)</p><div class=\"facit-matte\">\\[R=\\sqrt{1^2+(-\\sqrt3)^2}=2\\]</div></li><li><p class=\"facit-rubrik\">Dela ekvationerna: \\(\\tan v=\\dfrac{R\\sin v}{R\\cos v}\\)</p><div class=\"facit-matte\">\\[\\tan v=\\frac{-\\sqrt3}{1}=-\\sqrt3\\ \\Rightarrow\\ v=-60{,}0^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Rätt kvadrant för \\(v\\)</p><p>\\(R\\sin v\\) är negativ och \\(R\\cos v\\) positiv, så \\(v\\) ligger i fjärde kvadranten, alltså mellan \\(-90^\\circ\\) och \\(0^\\circ\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(R=2\\), \\(v\\approx-60{,}0^\\circ\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför koefficienter: \\(R\\sin(x+v)=R\\cos v\\,\\sin x+R\\sin v\\,\\cos x\\)</p><div class=\"facit-matte\">\\[R\\cos v=3,\\qquad R\\sin v=4\\]</div></li><li><p class=\"facit-rubrik\">Kvadrera och addera, trigonometriska ettan: \\(R=\\sqrt{a^2+b^2}\\)</p><div class=\"facit-matte\">\\[R=\\sqrt{3^2+4^2}=5\\]</div></li><li><p class=\"facit-rubrik\">Dela ekvationerna: \\(\\tan v=\\dfrac{R\\sin v}{R\\cos v}\\)</p><div class=\"facit-matte\">\\[\\tan v=\\frac43\\ \\Rightarrow\\ v\\approx53{,}1^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Rätt kvadrant för \\(v\\)</p><p>Båda är positiva, så \\(v\\) ligger i första kvadranten. \\(\\tan^{-1}\\tfrac43\\) räknas med räknare eller GeoGebra.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(R=5\\), \\(v\\approx53{,}1^\\circ\\)</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför koefficienter: \\(R\\sin(x+v)=R\\cos v\\,\\sin x+R\\sin v\\,\\cos x\\)</p><div class=\"facit-matte\">\\[R\\cos v=1,\\qquad R\\sin v=1\\]</div></li><li><p class=\"facit-rubrik\">Kvadrera och addera, trigonometriska ettan: \\(R=\\sqrt{a^2+b^2}\\)</p><div class=\"facit-matte\">\\[R=\\sqrt{1^2+1^2}=\\sqrt2\\]</div></li><li><p class=\"facit-rubrik\">Dela ekvationerna: \\(\\tan v=\\dfrac{R\\sin v}{R\\cos v}\\)</p><div class=\"facit-matte\">\\[\\tan v=\\frac11=1\\ \\Rightarrow\\ v=45^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Rätt kvadrant för \\(v\\)</p><p>\\(R\\cos v\\) och \\(R\\sin v\\) är båda positiva, så \\(v\\) ligger i första kvadranten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(R=\\sqrt{2}\\), \\(v=45^\\circ\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför koefficienter: \\(R\\sin(x+v)=R\\cos v\\,\\sin x+R\\sin v\\,\\cos x\\)</p><div class=\"facit-matte\">\\[R\\cos v=\\sqrt3,\\qquad R\\sin v=1\\]</div></li><li><p class=\"facit-rubrik\">Kvadrera och addera, trigonometriska ettan: \\(R=\\sqrt{a^2+b^2}\\)</p><div class=\"facit-matte\">\\[R=\\sqrt{(\\sqrt3)^2+1^2}=2\\]</div></li><li><p class=\"facit-rubrik\">Dela ekvationerna: \\(\\tan v=\\dfrac{R\\sin v}{R\\cos v}\\)</p><div class=\"facit-matte\">\\[\\tan v=\\frac{1}{\\sqrt3}\\ \\Rightarrow\\ v=30^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Rätt kvadrant för \\(v\\)</p><p>Båda är positiva, så \\(v\\) ligger i första kvadranten. \\(\\tan30^\\circ=\\tfrac{1}{\\sqrt3}\\) är ett standardvärde.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(R=2\\), \\(v=30^\\circ\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför koefficienter: \\(R\\sin(x+v)=R\\cos v\\,\\sin x+R\\sin v\\,\\cos x\\)</p><div class=\"facit-matte\">\\[R\\cos v=1,\\qquad R\\sin v=-\\sqrt3\\]</div></li><li><p class=\"facit-rubrik\">Kvadrera och addera, trigonometriska ettan: \\(R=\\sqrt{a^2+b^2}\\)</p><div class=\"facit-matte\">\\[R=\\sqrt{1^2+(-\\sqrt3)^2}=2\\]</div></li><li><p class=\"facit-rubrik\">Dela ekvationerna: \\(\\tan v=\\dfrac{R\\sin v}{R\\cos v}\\)</p><div class=\"facit-matte\">\\[\\tan v=\\frac{-\\sqrt3}{1}=-\\sqrt3\\ \\Rightarrow\\ v=-60^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Rätt kvadrant för \\(v\\)</p><p>\\(R\\sin v\\) är negativ och \\(R\\cos v\\) positiv, så \\(v\\) ligger i fjärde kvadranten, alltså mellan \\(-90^\\circ\\) och \\(0^\\circ\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(R=2\\), \\(v=-60^\\circ\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför koefficienter: \\(R\\sin(x+v)=R\\cos v\\,\\sin x+R\\sin v\\,\\cos x\\)</p><div class=\"facit-matte\">\\[R\\cos v=3,\\qquad R\\sin v=4\\]</div></li><li><p class=\"facit-rubrik\">Kvadrera och addera, trigonometriska ettan: \\(R=\\sqrt{a^2+b^2}\\)</p><div class=\"facit-matte\">\\[R=\\sqrt{3^2+4^2}=5\\]</div></li><li><p class=\"facit-rubrik\">Dela ekvationerna: \\(\\tan v=\\dfrac{R\\sin v}{R\\cos v}\\)</p><div class=\"facit-matte\">\\[\\tan v=\\frac43\\ \\Rightarrow\\ v\\approx53{,}1^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Rätt kvadrant för \\(v\\)</p><p>Båda är positiva, så \\(v\\) ligger i första kvadranten. \\(\\tan^{-1}\\tfrac43\\) räknas med räknare eller GeoGebra.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(R=5\\), \\(v\\approx53{,}1^\\circ\\)</p></div></div></div></div>",
     "familj": "Skriva om kombinationer av sinus och cosinus",
     "formaga": [
       "procedur",
@@ -16948,18 +16948,18 @@ window.BANKMATO2 = [
     "rättSvar": [
       [
         "\\sqrt{2}",
-        45.0
+        45
       ],
       [
-        2.0,
-        30.000000000000004
+        2,
+        30
       ],
       [
-        2.0,
-        -59.99999999999999
+        2,
+        -60
       ],
       [
-        5.0,
+        5,
         53.13010235415598
       ]
     ],
@@ -17017,7 +17017,7 @@ window.BANKMATO2 = [
       {
         "etikett": "a",
         "fraga": "<p>Uttrycket är \\(\\sin x+\\cos x\\). Bestäm \\(R\\) och \\(v\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför koefficienter: \\(R\\sin(x+v)=R\\cos v\\,\\sin x+R\\sin v\\,\\cos x\\)</p><div class=\"facit-matte\">\\[R\\cos v=1,\\qquad R\\sin v=1\\]</div></li><li><p class=\"facit-rubrik\">Kvadrera och addera, trigonometriska ettan: \\(R=\\sqrt{a^2+b^2}\\)</p><div class=\"facit-matte\">\\[R=\\sqrt{1^2+1^2}=\\sqrt2\\]</div></li><li><p class=\"facit-rubrik\">Dela ekvationerna: \\(\\tan v=\\dfrac{R\\sin v}{R\\cos v}\\)</p><div class=\"facit-matte\">\\[\\tan v=\\frac11=1\\ \\Rightarrow\\ v=45{,}0^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Rätt kvadrant för \\(v\\)</p><p>\\(R\\cos v\\) och \\(R\\sin v\\) är båda positiva, så \\(v\\) ligger i första kvadranten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(R=\\sqrt{2}\\), \\(v\\approx45{,}0^\\circ\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför koefficienter: \\(R\\sin(x+v)=R\\cos v\\,\\sin x+R\\sin v\\,\\cos x\\)</p><div class=\"facit-matte\">\\[R\\cos v=1,\\qquad R\\sin v=1\\]</div></li><li><p class=\"facit-rubrik\">Kvadrera och addera, trigonometriska ettan: \\(R=\\sqrt{a^2+b^2}\\)</p><div class=\"facit-matte\">\\[R=\\sqrt{1^2+1^2}=\\sqrt2\\]</div></li><li><p class=\"facit-rubrik\">Dela ekvationerna: \\(\\tan v=\\dfrac{R\\sin v}{R\\cos v}\\)</p><div class=\"facit-matte\">\\[\\tan v=\\frac11=1\\ \\Rightarrow\\ v=45^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Rätt kvadrant för \\(v\\)</p><p>\\(R\\cos v\\) och \\(R\\sin v\\) är båda positiva, så \\(v\\) ligger i första kvadranten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(R=\\sqrt{2}\\), \\(v=45^\\circ\\)</p></div>",
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 3,
@@ -17027,12 +17027,12 @@ window.BANKMATO2 = [
           "v"
         ],
         "svarsstruktur": "ordnad",
-        "kgInstruktion": "Svara exakt för \\(R\\). Avrunda \\(v\\) till en decimal."
+        "kgInstruktion": "Svara exakt."
       },
       {
         "etikett": "b",
         "fraga": "<p>Uttrycket är \\(\\sqrt3\\sin x+\\cos x\\). Bestäm \\(R\\) och \\(v\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför koefficienter: \\(R\\sin(x+v)=R\\cos v\\,\\sin x+R\\sin v\\,\\cos x\\)</p><div class=\"facit-matte\">\\[R\\cos v=\\sqrt3,\\qquad R\\sin v=1\\]</div></li><li><p class=\"facit-rubrik\">Kvadrera och addera, trigonometriska ettan: \\(R=\\sqrt{a^2+b^2}\\)</p><div class=\"facit-matte\">\\[R=\\sqrt{(\\sqrt3)^2+1^2}=2\\]</div></li><li><p class=\"facit-rubrik\">Dela ekvationerna: \\(\\tan v=\\dfrac{R\\sin v}{R\\cos v}\\)</p><div class=\"facit-matte\">\\[\\tan v=\\frac{1}{\\sqrt3}\\ \\Rightarrow\\ v=30{,}0^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Rätt kvadrant för \\(v\\)</p><p>Båda är positiva, så \\(v\\) ligger i första kvadranten. \\(\\tan30^\\circ=\\tfrac{1}{\\sqrt3}\\) är ett standardvärde.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(R=2\\), \\(v\\approx30{,}0^\\circ\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför koefficienter: \\(R\\sin(x+v)=R\\cos v\\,\\sin x+R\\sin v\\,\\cos x\\)</p><div class=\"facit-matte\">\\[R\\cos v=\\sqrt3,\\qquad R\\sin v=1\\]</div></li><li><p class=\"facit-rubrik\">Kvadrera och addera, trigonometriska ettan: \\(R=\\sqrt{a^2+b^2}\\)</p><div class=\"facit-matte\">\\[R=\\sqrt{(\\sqrt3)^2+1^2}=2\\]</div></li><li><p class=\"facit-rubrik\">Dela ekvationerna: \\(\\tan v=\\dfrac{R\\sin v}{R\\cos v}\\)</p><div class=\"facit-matte\">\\[\\tan v=\\frac{1}{\\sqrt3}\\ \\Rightarrow\\ v=30^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Rätt kvadrant för \\(v\\)</p><p>Båda är positiva, så \\(v\\) ligger i första kvadranten. \\(\\tan30^\\circ=\\tfrac{1}{\\sqrt3}\\) är ett standardvärde.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(R=2\\), \\(v=30^\\circ\\)</p></div>",
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 3,
@@ -17042,12 +17042,12 @@ window.BANKMATO2 = [
           "v"
         ],
         "svarsstruktur": "ordnad",
-        "kgInstruktion": "Svara exakt för \\(R\\). Avrunda \\(v\\) till en decimal."
+        "kgInstruktion": "Svara exakt."
       },
       {
         "etikett": "c",
         "fraga": "<p>Uttrycket är \\(\\sin x-\\sqrt3\\cos x\\). Bestäm \\(R\\) och \\(v\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför koefficienter: \\(R\\sin(x+v)=R\\cos v\\,\\sin x+R\\sin v\\,\\cos x\\)</p><div class=\"facit-matte\">\\[R\\cos v=1,\\qquad R\\sin v=-\\sqrt3\\]</div></li><li><p class=\"facit-rubrik\">Kvadrera och addera, trigonometriska ettan: \\(R=\\sqrt{a^2+b^2}\\)</p><div class=\"facit-matte\">\\[R=\\sqrt{1^2+(-\\sqrt3)^2}=2\\]</div></li><li><p class=\"facit-rubrik\">Dela ekvationerna: \\(\\tan v=\\dfrac{R\\sin v}{R\\cos v}\\)</p><div class=\"facit-matte\">\\[\\tan v=\\frac{-\\sqrt3}{1}=-\\sqrt3\\ \\Rightarrow\\ v=-60{,}0^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Rätt kvadrant för \\(v\\)</p><p>\\(R\\sin v\\) är negativ och \\(R\\cos v\\) positiv, så \\(v\\) ligger i fjärde kvadranten, alltså mellan \\(-90^\\circ\\) och \\(0^\\circ\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(R=2\\), \\(v\\approx-60{,}0^\\circ\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför koefficienter: \\(R\\sin(x+v)=R\\cos v\\,\\sin x+R\\sin v\\,\\cos x\\)</p><div class=\"facit-matte\">\\[R\\cos v=1,\\qquad R\\sin v=-\\sqrt3\\]</div></li><li><p class=\"facit-rubrik\">Kvadrera och addera, trigonometriska ettan: \\(R=\\sqrt{a^2+b^2}\\)</p><div class=\"facit-matte\">\\[R=\\sqrt{1^2+(-\\sqrt3)^2}=2\\]</div></li><li><p class=\"facit-rubrik\">Dela ekvationerna: \\(\\tan v=\\dfrac{R\\sin v}{R\\cos v}\\)</p><div class=\"facit-matte\">\\[\\tan v=\\frac{-\\sqrt3}{1}=-\\sqrt3\\ \\Rightarrow\\ v=-60^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Rätt kvadrant för \\(v\\)</p><p>\\(R\\sin v\\) är negativ och \\(R\\cos v\\) positiv, så \\(v\\) ligger i fjärde kvadranten, alltså mellan \\(-90^\\circ\\) och \\(0^\\circ\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(R=2\\), \\(v=-60^\\circ\\)</p></div>",
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 3,
@@ -17057,7 +17057,7 @@ window.BANKMATO2 = [
           "v"
         ],
         "svarsstruktur": "ordnad",
-        "kgInstruktion": "Svara exakt för \\(R\\). Avrunda \\(v\\) till en decimal."
+        "kgInstruktion": "Svara exakt."
       },
       {
         "etikett": "d",
@@ -25138,7 +25138,7 @@ window.BANKMATO2 = [
     "poang": "1/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>En periodisk storhet modelleras av \\(f(t)=12+4\\sin\\left(\\dfrac{2\\pi t}{24}\\right)\\).</p><p>Bestäm modellens största värde.</p>",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(t)=12+4\\sin\\left(\\dfrac{2\\pi t}{24}\\right)\\).</p><p>Bestäm funktionens största värde.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största värdet är medellinjen plus amplituden</p><div class=\"facit-matte\">\\[12+4=16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det största värdet är 16.</p></div>",
     "familj": "Tolka och bestämma trigonometriska modeller",
     "formaga": [
@@ -25241,7 +25241,7 @@ window.BANKMATO2 = [
     "poang": "1/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>En periodisk storhet modelleras av \\(f(t)=3{,}2+1{,}1\\sin\\left(\\dfrac{2\\pi t}{8}\\right)\\).</p><p>Bestäm modellens minsta värde.</p>",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(t)=3{,}2+1{,}1\\sin\\left(\\dfrac{2\\pi t}{8}\\right)\\).</p><p>Bestäm funktionens minsta värde.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minsta värdet är medellinjen minus amplituden</p><div class=\"facit-matte\">\\[3{,}2-1{,}1=2{,}1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Minsta värdet är 2,1.</p></div>",
     "familj": "Tolka och bestämma trigonometriska modeller",
     "formaga": [
@@ -25305,7 +25305,7 @@ window.BANKMATO2 = [
     "poang": "1/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>En periodisk storhet modelleras av \\(f(t)=65+15\\sin\\left(\\dfrac{2\\pi t}{10}\\right)\\).</p><p>Bestäm modellens period.</p>",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(t)=65+15\\sin\\left(\\dfrac{2\\pi t}{10}\\right)\\).</p><p>Bestäm funktionens period.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Modellen \\(f(t)=D+A\\sin(Bt)\\): medellinje \\(D\\), amplitud \\(A\\) och period \\(T=\\frac{2\\pi}{B}\\)</p><div class=\"facit-matte\">\\[B=\\frac{2\\pi}{10}\\quad\\Rightarrow\\quad T=\\frac{2\\pi}{B}=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perioden är 10.</p></div>",
     "familj": "Tolka och bestämma trigonometriska modeller",
     "formaga": [
@@ -25439,8 +25439,8 @@ window.BANKMATO2 = [
     "poang": "1/0/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>En periodisk storhet modelleras av \\(f(t)=120+30\\sin\\left(\\dfrac{2\\pi t}{6}\\right)\\).</p><p>Bestäm den första tidpunkten \\(t&gt;0\\) då modellen når sitt största värde.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sinus är störst när vinkeln är \\(\\frac{\\pi}{2}\\)</p><div class=\"facit-matte\">\\[\\frac{2\\pi t}{6}=\\frac{\\pi}{2}\\]</div><div class=\"facit-matte\">\\[t=\\frac64=1{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(t=1{,}5\\).</p></div>",
+    "t": "<p>I en bassäng med vågmaskin är vattendjupet vid kanten \\(f(t)=120+30\\sin\\left(\\dfrac{2\\pi t}{6}\\right)\\) cm efter \\(t\\) sekunder.</p><p>Efter hur lång tid är vattnet som djupast första gången?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sinus är störst när vinkeln är \\(\\frac{\\pi}{2}\\)</p><div class=\"facit-matte\">\\[\\frac{2\\pi t}{6}=\\frac{\\pi}{2}\\]</div><div class=\"facit-matte\">\\[t=\\frac64=1{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter 1,5 s.</p></div>",
     "familj": "Tidpunkter och intervall i trigonometriska modeller",
     "formaga": [
       "procedur",
@@ -25457,7 +25457,8 @@ window.BANKMATO2 = [
     "arbetsinsats": 1,
     "omrTidigare": [
       "trig_modeller"
-    ]
+    ],
+    "svarEnhet": "s"
   },
   {
     "id": "1.76",
@@ -25470,7 +25471,7 @@ window.BANKMATO2 = [
     "poang": "0/1/2",
     "miniräknare": true,
     "geogebra": true,
-    "t": "<p>En sensors höjd över ett golv varierar periodiskt. Grafen visar hur höjden varierar.</p>\n<span class=\"fig\"><svg preserveAspectRatio=\"xMidYMid meet\" width=\"520\" height=\"300\" viewBox=\"0 0 520 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Periodisk cosinuskurva med maximum 11 vid t 2, minimum 3 vid t 8 och nästa maximum vid t 14, samt streckad linje y lika med 9\">\n<rect x=\"1\" y=\"1\" width=\"518\" height=\"298\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/>\n<g stroke=\"#E3E7EB\" stroke-width=\"1\"><line x1=\"60\" y1=\"40\" x2=\"60\" y2=\"250\"/><line x1=\"110\" y1=\"40\" x2=\"110\" y2=\"250\"/><line x1=\"160\" y1=\"40\" x2=\"160\" y2=\"250\"/><line x1=\"210\" y1=\"40\" x2=\"210\" y2=\"250\"/><line x1=\"260\" y1=\"40\" x2=\"260\" y2=\"250\"/><line x1=\"310\" y1=\"40\" x2=\"310\" y2=\"250\"/><line x1=\"360\" y1=\"40\" x2=\"360\" y2=\"250\"/><line x1=\"410\" y1=\"40\" x2=\"410\" y2=\"250\"/><line x1=\"460\" y1=\"40\" x2=\"460\" y2=\"250\"/><line x1=\"55\" y1=\"197\" x2=\"465\" y2=\"197\"/><line x1=\"55\" y1=\"165\" x2=\"465\" y2=\"165\"/><line x1=\"55\" y1=\"133\" x2=\"465\" y2=\"133\"/><line x1=\"55\" y1=\"101\" x2=\"465\" y2=\"101\"/><line x1=\"55\" y1=\"69\" x2=\"465\" y2=\"69\"/></g>\n<line x1=\"55\" y1=\"245\" x2=\"475\" y2=\"245\" stroke=\"#2B2527\" stroke-width=\"1.7\"/><path d=\"M475 245 l-9 -5 v10 z\" fill=\"#2B2527\"/>\n<line x1=\"60\" y1=\"258\" x2=\"60\" y2=\"30\" stroke=\"#2B2527\" stroke-width=\"1.7\"/><path d=\"M60 30 l-5 9 h10 z\" fill=\"#2B2527\"/>\n<line x1=\"60\" y1=\"101\" x2=\"460\" y2=\"101\" stroke=\"#8A8F96\" stroke-width=\"1.4\" stroke-dasharray=\"6 5\"/>\n<polyline points=\"60.0,101.0 62.5,98.1 65.0,95.4 67.5,92.7 70.0,90.2 72.5,87.7 75.0,85.4 77.5,83.3 80.0,81.2 82.5,79.3 85.0,77.6 87.5,76.0 90.0,74.5 92.5,73.3 95.0,72.1 97.5,71.2 100.0,70.4 102.5,69.8 105.0,69.4 107.5,69.1 110.0,69.0 112.5,69.1 115.0,69.4 117.5,69.8 120.0,70.4 122.5,71.2 125.0,72.1 127.5,73.3 130.0,74.5 132.5,76.0 135.0,77.6 137.5,79.3 140.0,81.2 142.5,83.3 145.0,85.4 147.5,87.7 150.0,90.2 152.5,92.7 155.0,95.4 157.5,98.1 160.0,101.0 162.5,103.9 165.0,107.0 167.5,110.1 170.0,113.2 172.5,116.4 175.0,119.7 177.5,123.0 180.0,126.3 182.5,129.7 185.0,133.0 187.5,136.3 190.0,139.7 192.5,143.0 195.0,146.3 197.5,149.6 200.0,152.8 202.5,155.9 205.0,159.0 207.5,162.1 210.0,165.0 212.5,167.9 215.0,170.6 217.5,173.3 220.0,175.8 222.5,178.3 225.0,180.6 227.5,182.7 230.0,184.8 232.5,186.7 235.0,188.4 237.5,190.0 240.0,191.5 242.5,192.7 245.0,193.9 247.5,194.8 250.0,195.6 252.5,196.2 255.0,196.6 257.5,196.9 260.0,197.0 262.5,196.9 265.0,196.6 267.5,196.2 270.0,195.6 272.5,194.8 275.0,193.9 277.5,192.7 280.0,191.5 282.5,190.0 285.0,188.4 287.5,186.7 290.0,184.8 292.5,182.7 295.0,180.6 297.5,178.3 300.0,175.8 302.5,173.3 305.0,170.6 307.5,167.9 310.0,165.0 312.5,162.1 315.0,159.0 317.5,155.9 320.0,152.8 322.5,149.6 325.0,146.3 327.5,143.0 330.0,139.7 332.5,136.3 335.0,133.0 337.5,129.7 340.0,126.3 342.5,123.0 345.0,119.7 347.5,116.4 350.0,113.2 352.5,110.1 355.0,107.0 357.5,103.9 360.0,101.0 362.5,98.1 365.0,95.4 367.5,92.7 370.0,90.2 372.5,87.7 375.0,85.4 377.5,83.3 380.0,81.2 382.5,79.3 385.0,77.6 387.5,76.0 390.0,74.5 392.5,73.3 395.0,72.1 397.5,71.2 400.0,70.4 402.5,69.8 405.0,69.4 407.5,69.1 410.0,69.0 412.5,69.1 415.0,69.4 417.5,69.8 420.0,70.4 422.5,71.2 425.0,72.1 427.5,73.3 430.0,74.5 432.5,76.0 435.0,77.6 437.5,79.3 440.0,81.2 442.5,83.3 445.0,85.4 447.5,87.7 450.0,90.2 452.5,92.7 455.0,95.4 457.5,98.1 460.0,101.0\" fill=\"none\" stroke=\"#B43123\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<g fill=\"#B43123\"><circle cx=\"110\" cy=\"69\" r=\"4\"/><circle cx=\"260\" cy=\"197\" r=\"4\"/><circle cx=\"410\" cy=\"69\" r=\"4\"/></g>\n<text x=\"480\" y=\"249\" font-family=\"sans-serif\" font-size=\"17.06\" fill=\"#2B2527\">t (h)</text><text x=\"68\" y=\"32\" font-family=\"sans-serif\" font-size=\"17.06\" fill=\"#2B2527\">h</text>\n<text x=\"110\" y=\"272\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"17.06\" fill=\"#50494B\">2</text><text x=\"260\" y=\"272\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"17.06\" fill=\"#50494B\">8</text><text x=\"410\" y=\"272\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"17.06\" fill=\"#50494B\">14</text>\n<text x=\"43\" y=\"201\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"17.06\" fill=\"#50494B\">3</text><text x=\"43\" y=\"105\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"17.06\" fill=\"#50494B\">9</text><text x=\"43\" y=\"73\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"17.06\" fill=\"#50494B\">11</text>\n</svg></span>\n<p>a) Bestäm en modell på formen \\(h(t)=A\\cos(k(t-t_0))+B\\) som stämmer med grafen.<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Hur lång tid under en period är sensorn minst 9 höjdenheter över golvet?<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) Ange de två tidsintervall under \\(2\\le t\\le14\\) där villkoret \\(h(t)\\ge9\\) gäller.</p>",
+    "t": "<p>Vattendjupet i en hamn varierar med tidvattnet. Grafen visar djupet \\(h(t)\\) meter efter \\(t\\) timmar.</p>\n<span class=\"fig\"><svg preserveAspectRatio=\"xMidYMid meet\" width=\"520\" height=\"300\" viewBox=\"0 0 520 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Periodisk cosinuskurva med maximum 11 vid t 2, minimum 3 vid t 8 och nästa maximum vid t 14, samt streckad linje y lika med 9\">\n<rect x=\"1\" y=\"1\" width=\"518\" height=\"298\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/>\n<g stroke=\"#E3E7EB\" stroke-width=\"1\"><line x1=\"60\" y1=\"40\" x2=\"60\" y2=\"250\"/><line x1=\"110\" y1=\"40\" x2=\"110\" y2=\"250\"/><line x1=\"160\" y1=\"40\" x2=\"160\" y2=\"250\"/><line x1=\"210\" y1=\"40\" x2=\"210\" y2=\"250\"/><line x1=\"260\" y1=\"40\" x2=\"260\" y2=\"250\"/><line x1=\"310\" y1=\"40\" x2=\"310\" y2=\"250\"/><line x1=\"360\" y1=\"40\" x2=\"360\" y2=\"250\"/><line x1=\"410\" y1=\"40\" x2=\"410\" y2=\"250\"/><line x1=\"460\" y1=\"40\" x2=\"460\" y2=\"250\"/><line x1=\"55\" y1=\"197\" x2=\"465\" y2=\"197\"/><line x1=\"55\" y1=\"165\" x2=\"465\" y2=\"165\"/><line x1=\"55\" y1=\"133\" x2=\"465\" y2=\"133\"/><line x1=\"55\" y1=\"101\" x2=\"465\" y2=\"101\"/><line x1=\"55\" y1=\"69\" x2=\"465\" y2=\"69\"/></g>\n<line x1=\"55\" y1=\"245\" x2=\"475\" y2=\"245\" stroke=\"#2B2527\" stroke-width=\"1.7\"/><path d=\"M475 245 l-9 -5 v10 z\" fill=\"#2B2527\"/>\n<line x1=\"60\" y1=\"258\" x2=\"60\" y2=\"30\" stroke=\"#2B2527\" stroke-width=\"1.7\"/><path d=\"M60 30 l-5 9 h10 z\" fill=\"#2B2527\"/>\n<line x1=\"60\" y1=\"101\" x2=\"460\" y2=\"101\" stroke=\"#8A8F96\" stroke-width=\"1.4\" stroke-dasharray=\"6 5\"/>\n<polyline points=\"60.0,101.0 62.5,98.1 65.0,95.4 67.5,92.7 70.0,90.2 72.5,87.7 75.0,85.4 77.5,83.3 80.0,81.2 82.5,79.3 85.0,77.6 87.5,76.0 90.0,74.5 92.5,73.3 95.0,72.1 97.5,71.2 100.0,70.4 102.5,69.8 105.0,69.4 107.5,69.1 110.0,69.0 112.5,69.1 115.0,69.4 117.5,69.8 120.0,70.4 122.5,71.2 125.0,72.1 127.5,73.3 130.0,74.5 132.5,76.0 135.0,77.6 137.5,79.3 140.0,81.2 142.5,83.3 145.0,85.4 147.5,87.7 150.0,90.2 152.5,92.7 155.0,95.4 157.5,98.1 160.0,101.0 162.5,103.9 165.0,107.0 167.5,110.1 170.0,113.2 172.5,116.4 175.0,119.7 177.5,123.0 180.0,126.3 182.5,129.7 185.0,133.0 187.5,136.3 190.0,139.7 192.5,143.0 195.0,146.3 197.5,149.6 200.0,152.8 202.5,155.9 205.0,159.0 207.5,162.1 210.0,165.0 212.5,167.9 215.0,170.6 217.5,173.3 220.0,175.8 222.5,178.3 225.0,180.6 227.5,182.7 230.0,184.8 232.5,186.7 235.0,188.4 237.5,190.0 240.0,191.5 242.5,192.7 245.0,193.9 247.5,194.8 250.0,195.6 252.5,196.2 255.0,196.6 257.5,196.9 260.0,197.0 262.5,196.9 265.0,196.6 267.5,196.2 270.0,195.6 272.5,194.8 275.0,193.9 277.5,192.7 280.0,191.5 282.5,190.0 285.0,188.4 287.5,186.7 290.0,184.8 292.5,182.7 295.0,180.6 297.5,178.3 300.0,175.8 302.5,173.3 305.0,170.6 307.5,167.9 310.0,165.0 312.5,162.1 315.0,159.0 317.5,155.9 320.0,152.8 322.5,149.6 325.0,146.3 327.5,143.0 330.0,139.7 332.5,136.3 335.0,133.0 337.5,129.7 340.0,126.3 342.5,123.0 345.0,119.7 347.5,116.4 350.0,113.2 352.5,110.1 355.0,107.0 357.5,103.9 360.0,101.0 362.5,98.1 365.0,95.4 367.5,92.7 370.0,90.2 372.5,87.7 375.0,85.4 377.5,83.3 380.0,81.2 382.5,79.3 385.0,77.6 387.5,76.0 390.0,74.5 392.5,73.3 395.0,72.1 397.5,71.2 400.0,70.4 402.5,69.8 405.0,69.4 407.5,69.1 410.0,69.0 412.5,69.1 415.0,69.4 417.5,69.8 420.0,70.4 422.5,71.2 425.0,72.1 427.5,73.3 430.0,74.5 432.5,76.0 435.0,77.6 437.5,79.3 440.0,81.2 442.5,83.3 445.0,85.4 447.5,87.7 450.0,90.2 452.5,92.7 455.0,95.4 457.5,98.1 460.0,101.0\" fill=\"none\" stroke=\"#B43123\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<g fill=\"#B43123\"><circle cx=\"110\" cy=\"69\" r=\"4\"/><circle cx=\"260\" cy=\"197\" r=\"4\"/><circle cx=\"410\" cy=\"69\" r=\"4\"/></g>\n<text x=\"480\" y=\"249\" font-family=\"sans-serif\" font-size=\"17.06\" fill=\"#2B2527\">t (h)</text><text x=\"68\" y=\"32\" font-family=\"sans-serif\" font-size=\"17.06\" fill=\"#2B2527\">h</text>\n<text x=\"110\" y=\"272\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"17.06\" fill=\"#50494B\">2</text><text x=\"260\" y=\"272\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"17.06\" fill=\"#50494B\">8</text><text x=\"410\" y=\"272\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"17.06\" fill=\"#50494B\">14</text>\n<text x=\"43\" y=\"201\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"17.06\" fill=\"#50494B\">3</text><text x=\"43\" y=\"105\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"17.06\" fill=\"#50494B\">9</text><text x=\"43\" y=\"73\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"17.06\" fill=\"#50494B\">11</text>\n</svg></span>\n<p>a) Bestäm en modell på formen \\(h(t)=A\\cos(k(t-t_0))+B\\) som stämmer med grafen.<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Hur lång tid under en period är vattnet minst 9 m djupt?<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) Ange de två tidsintervall under \\(2\\le t\\le14\\) där villkoret \\(h(t)\\ge9\\) gäller.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av i grafen</p><p>Största värdet är 11 och minsta värdet är 3. Maximipunkterna ligger vid \\(t=2\\) och \\(t=14\\), så perioden är 12.</p></li><li><p class=\"facit-rubrik\">Medellinjen är medelvärdet av max och min, amplituden är halva skillnaden</p><div class=\"facit-matte\">\\[B=\\frac{11+3}{2}=7\\]</div><div class=\"facit-matte\">\\[A=\\frac{11-3}{2}=4\\]</div></li><li><p class=\"facit-rubrik\">Bestäm \\(k\\) ur perioden: \\(k=\\frac{2\\pi}{T}\\)</p><div class=\"facit-matte\">\\[k=\\frac{2\\pi}{12}=\\frac{\\pi}{6}\\]</div></li><li><p class=\"facit-rubrik\">Cosinus är störst när vinkeln är 0</p><p>Ett maximum ligger vid \\(t=2\\), så \\(t_0=2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(h(t)=4\\cos\\left(\\frac\\pi6(t-2)\\right)+7\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt upp olikheten \\(h(t)\\ge9\\) och lös ut cosinus</p><div class=\"facit-matte\">\\[4\\cos\\left(\\frac{\\pi}{6}(t-2)\\right)+7\\ge9\\]</div><div class=\"facit-matte\">\\[\\cos\\left(\\frac{\\pi}{6}(t-2)\\right)\\ge\\frac12\\]</div></li><li><p class=\"facit-rubrik\">Cosinus är minst \\(\\frac12\\) mellan \\(-\\frac{\\pi}{3}\\) och \\(\\frac{\\pi}{3}\\)</p><div class=\"facit-matte\">\\[-\\frac{\\pi}{3}\\le\\frac{\\pi}{6}(t-2)\\le\\frac{\\pi}{3}\\]</div><div class=\"facit-matte\">\\[-2\\le t-2\\le2\\]</div><div class=\"facit-matte\">\\[0\\le t\\le4\\]</div><p>Intervallet är 4 h långt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 h.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Villkoret gäller 2 h före och 2 h efter varje maximum</p><p>Runt \\(t=2\\) gäller det för \\(0\\le t\\le4\\), och runt \\(t=14\\) för \\(12\\le t\\le16\\).</p></li><li><p class=\"facit-rubrik\">Ta med den del som ligger i \\(2\\le t\\le14\\)</p><div class=\"facit-matte\">\\[2\\le t\\le4\\quad\\text{och}\\quad12\\le t\\le14\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2\\le t\\le4\\) och \\(12\\le t\\le14\\).</p></div></div></div>",
     "familj": "Tolka och bestämma trigonometriska modeller",
     "formaga": [
@@ -25495,9 +25496,9 @@ window.BANKMATO2 = [
       false
     ],
     "familjNyckel": "trig_problemlosning_2__tolka_och_bestamma_trigonometriska_modeller",
-    "ledtrad": "<p>Hur högt når sensorn som mest och som minst? Vad ska cosinus vara när höjden är 9?</p>",
+    "ledtrad": "<p>Hur djupt är vattnet som mest och som minst? Vad ska cosinus vara när djupet är 9 m?</p>",
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>En sensors höjd över ett golv varierar periodiskt. Grafen visar hur höjden varierar.</p><span class=\"fig\"><svg preserveAspectRatio=\"xMidYMid meet\" width=\"520\" height=\"300\" viewBox=\"0 0 520 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Periodisk cosinuskurva med maximum 11 vid t 2, minimum 3 vid t 8 och nästa maximum vid t 14, samt streckad linje y lika med 9\">\n<rect x=\"1\" y=\"1\" width=\"518\" height=\"298\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/>\n<g stroke=\"#E3E7EB\" stroke-width=\"1\"><line x1=\"60\" y1=\"40\" x2=\"60\" y2=\"250\"/><line x1=\"110\" y1=\"40\" x2=\"110\" y2=\"250\"/><line x1=\"160\" y1=\"40\" x2=\"160\" y2=\"250\"/><line x1=\"210\" y1=\"40\" x2=\"210\" y2=\"250\"/><line x1=\"260\" y1=\"40\" x2=\"260\" y2=\"250\"/><line x1=\"310\" y1=\"40\" x2=\"310\" y2=\"250\"/><line x1=\"360\" y1=\"40\" x2=\"360\" y2=\"250\"/><line x1=\"410\" y1=\"40\" x2=\"410\" y2=\"250\"/><line x1=\"460\" y1=\"40\" x2=\"460\" y2=\"250\"/><line x1=\"55\" y1=\"197\" x2=\"465\" y2=\"197\"/><line x1=\"55\" y1=\"165\" x2=\"465\" y2=\"165\"/><line x1=\"55\" y1=\"133\" x2=\"465\" y2=\"133\"/><line x1=\"55\" y1=\"101\" x2=\"465\" y2=\"101\"/><line x1=\"55\" y1=\"69\" x2=\"465\" y2=\"69\"/></g>\n<line x1=\"55\" y1=\"245\" x2=\"475\" y2=\"245\" stroke=\"#2B2527\" stroke-width=\"1.7\"/><path d=\"M475 245 l-9 -5 v10 z\" fill=\"#2B2527\"/>\n<line x1=\"60\" y1=\"258\" x2=\"60\" y2=\"30\" stroke=\"#2B2527\" stroke-width=\"1.7\"/><path d=\"M60 30 l-5 9 h10 z\" fill=\"#2B2527\"/>\n<line x1=\"60\" y1=\"101\" x2=\"460\" y2=\"101\" stroke=\"#8A8F96\" stroke-width=\"1.4\" stroke-dasharray=\"6 5\"/>\n<polyline points=\"60.0,101.0 62.5,98.1 65.0,95.4 67.5,92.7 70.0,90.2 72.5,87.7 75.0,85.4 77.5,83.3 80.0,81.2 82.5,79.3 85.0,77.6 87.5,76.0 90.0,74.5 92.5,73.3 95.0,72.1 97.5,71.2 100.0,70.4 102.5,69.8 105.0,69.4 107.5,69.1 110.0,69.0 112.5,69.1 115.0,69.4 117.5,69.8 120.0,70.4 122.5,71.2 125.0,72.1 127.5,73.3 130.0,74.5 132.5,76.0 135.0,77.6 137.5,79.3 140.0,81.2 142.5,83.3 145.0,85.4 147.5,87.7 150.0,90.2 152.5,92.7 155.0,95.4 157.5,98.1 160.0,101.0 162.5,103.9 165.0,107.0 167.5,110.1 170.0,113.2 172.5,116.4 175.0,119.7 177.5,123.0 180.0,126.3 182.5,129.7 185.0,133.0 187.5,136.3 190.0,139.7 192.5,143.0 195.0,146.3 197.5,149.6 200.0,152.8 202.5,155.9 205.0,159.0 207.5,162.1 210.0,165.0 212.5,167.9 215.0,170.6 217.5,173.3 220.0,175.8 222.5,178.3 225.0,180.6 227.5,182.7 230.0,184.8 232.5,186.7 235.0,188.4 237.5,190.0 240.0,191.5 242.5,192.7 245.0,193.9 247.5,194.8 250.0,195.6 252.5,196.2 255.0,196.6 257.5,196.9 260.0,197.0 262.5,196.9 265.0,196.6 267.5,196.2 270.0,195.6 272.5,194.8 275.0,193.9 277.5,192.7 280.0,191.5 282.5,190.0 285.0,188.4 287.5,186.7 290.0,184.8 292.5,182.7 295.0,180.6 297.5,178.3 300.0,175.8 302.5,173.3 305.0,170.6 307.5,167.9 310.0,165.0 312.5,162.1 315.0,159.0 317.5,155.9 320.0,152.8 322.5,149.6 325.0,146.3 327.5,143.0 330.0,139.7 332.5,136.3 335.0,133.0 337.5,129.7 340.0,126.3 342.5,123.0 345.0,119.7 347.5,116.4 350.0,113.2 352.5,110.1 355.0,107.0 357.5,103.9 360.0,101.0 362.5,98.1 365.0,95.4 367.5,92.7 370.0,90.2 372.5,87.7 375.0,85.4 377.5,83.3 380.0,81.2 382.5,79.3 385.0,77.6 387.5,76.0 390.0,74.5 392.5,73.3 395.0,72.1 397.5,71.2 400.0,70.4 402.5,69.8 405.0,69.4 407.5,69.1 410.0,69.0 412.5,69.1 415.0,69.4 417.5,69.8 420.0,70.4 422.5,71.2 425.0,72.1 427.5,73.3 430.0,74.5 432.5,76.0 435.0,77.6 437.5,79.3 440.0,81.2 442.5,83.3 445.0,85.4 447.5,87.7 450.0,90.2 452.5,92.7 455.0,95.4 457.5,98.1 460.0,101.0\" fill=\"none\" stroke=\"#B43123\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<g fill=\"#B43123\"><circle cx=\"110\" cy=\"69\" r=\"4\"/><circle cx=\"260\" cy=\"197\" r=\"4\"/><circle cx=\"410\" cy=\"69\" r=\"4\"/></g>\n<text x=\"480\" y=\"249\" font-family=\"sans-serif\" font-size=\"17.06\" fill=\"#2B2527\">t (h)</text><text x=\"68\" y=\"32\" font-family=\"sans-serif\" font-size=\"17.06\" fill=\"#2B2527\">h</text>\n<text x=\"110\" y=\"272\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"17.06\" fill=\"#50494B\">2</text><text x=\"260\" y=\"272\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"17.06\" fill=\"#50494B\">8</text><text x=\"410\" y=\"272\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"17.06\" fill=\"#50494B\">14</text>\n<text x=\"43\" y=\"201\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"17.06\" fill=\"#50494B\">3</text><text x=\"43\" y=\"105\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"17.06\" fill=\"#50494B\">9</text><text x=\"43\" y=\"73\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"17.06\" fill=\"#50494B\">11</text>\n</svg></span>",
+    "spelIntro": "<p>Vattendjupet i en hamn varierar med tidvattnet. Grafen visar djupet \\(h(t)\\) meter efter \\(t\\) timmar.</p><span class=\"fig\"><svg preserveAspectRatio=\"xMidYMid meet\" width=\"520\" height=\"300\" viewBox=\"0 0 520 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Periodisk cosinuskurva med maximum 11 vid t 2, minimum 3 vid t 8 och nästa maximum vid t 14, samt streckad linje y lika med 9\">\n<rect x=\"1\" y=\"1\" width=\"518\" height=\"298\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/>\n<g stroke=\"#E3E7EB\" stroke-width=\"1\"><line x1=\"60\" y1=\"40\" x2=\"60\" y2=\"250\"/><line x1=\"110\" y1=\"40\" x2=\"110\" y2=\"250\"/><line x1=\"160\" y1=\"40\" x2=\"160\" y2=\"250\"/><line x1=\"210\" y1=\"40\" x2=\"210\" y2=\"250\"/><line x1=\"260\" y1=\"40\" x2=\"260\" y2=\"250\"/><line x1=\"310\" y1=\"40\" x2=\"310\" y2=\"250\"/><line x1=\"360\" y1=\"40\" x2=\"360\" y2=\"250\"/><line x1=\"410\" y1=\"40\" x2=\"410\" y2=\"250\"/><line x1=\"460\" y1=\"40\" x2=\"460\" y2=\"250\"/><line x1=\"55\" y1=\"197\" x2=\"465\" y2=\"197\"/><line x1=\"55\" y1=\"165\" x2=\"465\" y2=\"165\"/><line x1=\"55\" y1=\"133\" x2=\"465\" y2=\"133\"/><line x1=\"55\" y1=\"101\" x2=\"465\" y2=\"101\"/><line x1=\"55\" y1=\"69\" x2=\"465\" y2=\"69\"/></g>\n<line x1=\"55\" y1=\"245\" x2=\"475\" y2=\"245\" stroke=\"#2B2527\" stroke-width=\"1.7\"/><path d=\"M475 245 l-9 -5 v10 z\" fill=\"#2B2527\"/>\n<line x1=\"60\" y1=\"258\" x2=\"60\" y2=\"30\" stroke=\"#2B2527\" stroke-width=\"1.7\"/><path d=\"M60 30 l-5 9 h10 z\" fill=\"#2B2527\"/>\n<line x1=\"60\" y1=\"101\" x2=\"460\" y2=\"101\" stroke=\"#8A8F96\" stroke-width=\"1.4\" stroke-dasharray=\"6 5\"/>\n<polyline points=\"60.0,101.0 62.5,98.1 65.0,95.4 67.5,92.7 70.0,90.2 72.5,87.7 75.0,85.4 77.5,83.3 80.0,81.2 82.5,79.3 85.0,77.6 87.5,76.0 90.0,74.5 92.5,73.3 95.0,72.1 97.5,71.2 100.0,70.4 102.5,69.8 105.0,69.4 107.5,69.1 110.0,69.0 112.5,69.1 115.0,69.4 117.5,69.8 120.0,70.4 122.5,71.2 125.0,72.1 127.5,73.3 130.0,74.5 132.5,76.0 135.0,77.6 137.5,79.3 140.0,81.2 142.5,83.3 145.0,85.4 147.5,87.7 150.0,90.2 152.5,92.7 155.0,95.4 157.5,98.1 160.0,101.0 162.5,103.9 165.0,107.0 167.5,110.1 170.0,113.2 172.5,116.4 175.0,119.7 177.5,123.0 180.0,126.3 182.5,129.7 185.0,133.0 187.5,136.3 190.0,139.7 192.5,143.0 195.0,146.3 197.5,149.6 200.0,152.8 202.5,155.9 205.0,159.0 207.5,162.1 210.0,165.0 212.5,167.9 215.0,170.6 217.5,173.3 220.0,175.8 222.5,178.3 225.0,180.6 227.5,182.7 230.0,184.8 232.5,186.7 235.0,188.4 237.5,190.0 240.0,191.5 242.5,192.7 245.0,193.9 247.5,194.8 250.0,195.6 252.5,196.2 255.0,196.6 257.5,196.9 260.0,197.0 262.5,196.9 265.0,196.6 267.5,196.2 270.0,195.6 272.5,194.8 275.0,193.9 277.5,192.7 280.0,191.5 282.5,190.0 285.0,188.4 287.5,186.7 290.0,184.8 292.5,182.7 295.0,180.6 297.5,178.3 300.0,175.8 302.5,173.3 305.0,170.6 307.5,167.9 310.0,165.0 312.5,162.1 315.0,159.0 317.5,155.9 320.0,152.8 322.5,149.6 325.0,146.3 327.5,143.0 330.0,139.7 332.5,136.3 335.0,133.0 337.5,129.7 340.0,126.3 342.5,123.0 345.0,119.7 347.5,116.4 350.0,113.2 352.5,110.1 355.0,107.0 357.5,103.9 360.0,101.0 362.5,98.1 365.0,95.4 367.5,92.7 370.0,90.2 372.5,87.7 375.0,85.4 377.5,83.3 380.0,81.2 382.5,79.3 385.0,77.6 387.5,76.0 390.0,74.5 392.5,73.3 395.0,72.1 397.5,71.2 400.0,70.4 402.5,69.8 405.0,69.4 407.5,69.1 410.0,69.0 412.5,69.1 415.0,69.4 417.5,69.8 420.0,70.4 422.5,71.2 425.0,72.1 427.5,73.3 430.0,74.5 432.5,76.0 435.0,77.6 437.5,79.3 440.0,81.2 442.5,83.3 445.0,85.4 447.5,87.7 450.0,90.2 452.5,92.7 455.0,95.4 457.5,98.1 460.0,101.0\" fill=\"none\" stroke=\"#B43123\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<g fill=\"#B43123\"><circle cx=\"110\" cy=\"69\" r=\"4\"/><circle cx=\"260\" cy=\"197\" r=\"4\"/><circle cx=\"410\" cy=\"69\" r=\"4\"/></g>\n<text x=\"480\" y=\"249\" font-family=\"sans-serif\" font-size=\"17.06\" fill=\"#2B2527\">t (h)</text><text x=\"68\" y=\"32\" font-family=\"sans-serif\" font-size=\"17.06\" fill=\"#2B2527\">h</text>\n<text x=\"110\" y=\"272\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"17.06\" fill=\"#50494B\">2</text><text x=\"260\" y=\"272\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"17.06\" fill=\"#50494B\">8</text><text x=\"410\" y=\"272\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"17.06\" fill=\"#50494B\">14</text>\n<text x=\"43\" y=\"201\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"17.06\" fill=\"#50494B\">3</text><text x=\"43\" y=\"105\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"17.06\" fill=\"#50494B\">9</text><text x=\"43\" y=\"73\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"17.06\" fill=\"#50494B\">11</text>\n</svg></span>",
     "spelDelar": [
       {
         "etikett": "a",
@@ -25507,17 +25508,17 @@ window.BANKMATO2 = [
         "poang": "0/1/0",
         "traningsniva": 3,
         "arbetsinsats": 1,
-        "ledtrad": "<p>Hur högt når sensorn som mest och som minst? När är den högst?</p>"
+        "ledtrad": "<p>Hur djupt är vattnet som mest och som minst? När är det djupast?</p>"
       },
       {
         "etikett": "b",
-        "fraga": "<p>Använd modellen \\(h(t)=4\\cos\\left(\\frac\\pi6(t-2)\\right)+7\\). Hur lång tid under en period är sensorn minst 9 höjdenheter över golvet?</p>",
+        "fraga": "<p>Använd modellen \\(h(t)=4\\cos\\left(\\frac\\pi6(t-2)\\right)+7\\). Hur lång tid under en period är vattnet minst 9 m djupt?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt upp olikheten \\(h(t)\\ge9\\) och lös ut cosinus</p><div class=\"facit-matte\">\\[4\\cos\\left(\\frac{\\pi}{6}(t-2)\\right)+7\\ge9\\]</div><div class=\"facit-matte\">\\[\\cos\\left(\\frac{\\pi}{6}(t-2)\\right)\\ge\\frac12\\]</div></li><li><p class=\"facit-rubrik\">Cosinus är minst \\(\\frac12\\) mellan \\(-\\frac{\\pi}{3}\\) och \\(\\frac{\\pi}{3}\\)</p><div class=\"facit-matte\">\\[-\\frac{\\pi}{3}\\le\\frac{\\pi}{6}(t-2)\\le\\frac{\\pi}{3}\\]</div><div class=\"facit-matte\">\\[-2\\le t-2\\le2\\]</div><div class=\"facit-matte\">\\[0\\le t\\le4\\]</div><p>Intervallet är 4 h långt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 h.</p></div>",
         "niva": "A",
         "poang": "0/0/1",
         "traningsniva": 4,
         "arbetsinsats": 1,
-        "ledtrad": "<p>Vad ska cosinus vara när höjden är 9? Hur långt är det från toppen till de tiderna?</p>"
+        "ledtrad": "<p>Vad ska cosinus vara när djupet är 9 m? Hur långt är det från toppen till de tiderna?</p>"
       },
       {
         "etikett": "c",
@@ -25527,7 +25528,7 @@ window.BANKMATO2 = [
         "poang": "0/0/1",
         "traningsniva": 4,
         "arbetsinsats": 1,
-        "ledtrad": "<p>Vad ska cosinus vara när höjden är 9? Vid vilka tider är sensorn som högst?</p>"
+        "ledtrad": "<p>Vad ska cosinus vara när djupet är 9 m? Vid vilka tider är vattnet djupast?</p>"
       }
     ],
     "svarFormat": [
@@ -25558,7 +25559,7 @@ window.BANKMATO2 = [
     "poang": "2/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>En periodisk storhet modelleras av \\(f(t)=25+5\\sin\\left(\\dfrac{2\\pi t}{14}\\right)\\).</p><p>a) Bestäm medellinjen.<br>b) Bestäm amplituden.</p>",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(t)=25+5\\sin\\left(\\dfrac{2\\pi t}{14}\\right)\\).</p><p>a) Bestäm medellinjen.<br>b) Bestäm amplituden.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Modellen \\(f(t)=D+A\\sin(Bt)\\): medellinje \\(D\\), amplitud \\(A\\) och period \\(T=\\frac{2\\pi}{B}\\)</p><p>Konstanttermen är medellinjen.</p><div class=\"facit-matte\">\\[D=25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Modellen \\(f(t)=D+A\\sin(Bt)\\): medellinje \\(D\\), amplitud \\(A\\) och period \\(T=\\frac{2\\pi}{B}\\)</p><p>Amplituden är koefficienten framför sinus.</p><div class=\"facit-matte\">\\[A=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Amplituden är 5.</p></div></div></div>",
     "familj": "Tolka och bestämma trigonometriska modeller",
     "formaga": [
@@ -25587,7 +25588,7 @@ window.BANKMATO2 = [
       "b"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>En periodisk storhet modelleras av \\(f(t)=25+5\\sin\\left(\\dfrac{2\\pi t}{14}\\right)\\).</p>",
+    "spelIntro": "<p>För funktionen \\(f\\) gäller att \\(f(t)=25+5\\sin\\left(\\dfrac{2\\pi t}{14}\\right)\\).</p>",
     "familjNyckel": "trig_problemlosning_2__tolka_och_bestamma_trigonometriska_modeller",
     "ledtrad": "<p>Vilket värde svänger grafen kring? Hur långt därifrån når den som mest?</p>",
     "spelDelar": [
@@ -25662,7 +25663,7 @@ window.BANKMATO2 = [
     "poang": "2/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>En periodisk storhet modelleras av \\(f(t)=8+2\\sin\\left(\\dfrac{2\\pi t}{5}\\right)\\).</p><p>a) Bestäm modellens minsta värde.<br>b) Bestäm modellens största värde.</p>",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(t)=8+2\\sin\\left(\\dfrac{2\\pi t}{5}\\right)\\).</p><p>a) Bestäm funktionens minsta värde.<br>b) Bestäm funktionens största värde.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sinus varierar mellan \\(-1\\) och \\(1\\)</p><div class=\"facit-matte\">\\[f_{\\min}=8-2\\cdot1=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det minsta värdet är 6.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sinus varierar mellan \\(-1\\) och \\(1\\)</p><div class=\"facit-matte\">\\[f_{\\max}=8+2\\cdot1=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det största värdet är 10.</p></div></div></div>",
     "familj": "Tolka och bestämma trigonometriska modeller",
     "formaga": [
@@ -25691,13 +25692,13 @@ window.BANKMATO2 = [
       "b"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>En periodisk storhet modelleras av \\(f(t)=8+2\\sin\\left(\\dfrac{2\\pi t}{5}\\right)\\).</p>",
+    "spelIntro": "<p>För funktionen \\(f\\) gäller att \\(f(t)=8+2\\sin\\left(\\dfrac{2\\pi t}{5}\\right)\\).</p>",
     "familjNyckel": "trig_problemlosning_2__tolka_och_bestamma_trigonometriska_modeller",
     "ledtrad": "<p>Mellan vilka värden varierar sinus? Vad blir \\(f(t)\\) för vart och ett av dem?</p>",
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "<p>Bestäm minsta värdet.</p>",
+        "fraga": "<p>Bestäm funktionens minsta värde.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sinus varierar mellan \\(-1\\) och \\(1\\)</p><div class=\"facit-matte\">\\[f_{\\min}=8-2\\cdot1=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det minsta värdet är 6.</p></div>",
         "niva": "E",
         "poang": "1/0/0",
@@ -25707,7 +25708,7 @@ window.BANKMATO2 = [
       },
       {
         "etikett": "b",
-        "fraga": "<p>Bestäm största värdet.</p>",
+        "fraga": "<p>Bestäm funktionens största värde.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sinus varierar mellan \\(-1\\) och \\(1\\)</p><div class=\"facit-matte\">\\[f_{\\max}=8+2\\cdot1=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det största värdet är 10.</p></div>",
         "niva": "E",
         "poang": "1/0/0",
@@ -26397,7 +26398,7 @@ window.BANKMATO2 = [
     "poang": "2/1/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>En periodisk signal har största värdet 90, minsta värdet 10 och perioden 12 tidsenheter. Vid \\(t=0\\) är signalen i sitt minimum.</p><p>Bestäm \\(D\\), \\(A\\) och \\(B\\) i modellen</p><p>\\[f(t)=D-A\\cos(Bt),\\qquad A&gt;0,\\ B&gt;0\\]</p>",
+    "t": "<p>En gondol i ett pariserhjul är som högst 90 m och som lägst 10 m över marken. Ett varv tar 12 minuter. Efter \\(t\\) minuter är höjden \\(f(t)\\) meter, och när \\(t=0\\) är gondolen längst ner.</p><p>Bestäm \\(D\\), \\(A\\) och \\(B\\) i modellen</p><p>\\[f(t)=D-A\\cos(Bt),\\qquad A&gt;0,\\ B&gt;0\\]</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Medellinjen ligger mitt emellan största och minsta värdet</p><div class=\"facit-matte\">\\[D=\\frac{90+10}{2}=50\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(D=50\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Amplituden är halva skillnaden mellan största och minsta värdet</p><div class=\"facit-matte\">\\[A=\\frac{90-10}{2}=40\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(A=40\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Perioden: \\(T=\\frac{2\\pi}{B}\\)</p><div class=\"facit-matte\">\\[B=\\frac{2\\pi}{T}=\\frac{2\\pi}{12}=\\frac{\\pi}{6}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(B=\\frac{\\pi}{6}\\)</p></div></div></div>",
     "familj": "Tolka och bestämma trigonometriska modeller",
     "formaga": [
@@ -26432,7 +26433,7 @@ window.BANKMATO2 = [
       "c"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>En periodisk signal har största värdet 90, minsta värdet 10 och perioden 12 tidsenheter. Vid \\(t=0\\) är signalen i sitt minimum.</p><p>Modellen är \\(f(t)=D-A\\cos(Bt)\\), där \\(A&gt;0\\) och \\(B&gt;0\\).</p>",
+    "spelIntro": "<p>En gondol i ett pariserhjul är som högst 90 m och som lägst 10 m över marken. Ett varv tar 12 minuter. Efter \\(t\\) minuter är höjden \\(f(t)\\) meter, och när \\(t=0\\) är gondolen längst ner.</p><p>Modellen är \\(f(t)=D-A\\cos(Bt)\\), där \\(A&gt;0\\) och \\(B&gt;0\\).</p>",
     "familjNyckel": "trig_problemlosning_2__tolka_och_bestamma_trigonometriska_modeller",
     "ledtrad": "<p>Vilket värde ligger mitt emellan det största och det minsta? Hur många svängningar ryms på \\(2\\pi\\)?</p>",
     "spelDelar": [
@@ -26484,7 +26485,7 @@ window.BANKMATO2 = [
     "poang": "3/0/0",
     "miniräknare": true,
     "geogebra": true,
-    "t": "<p>En periodisk storhet beskrivs av \\(f(t)=7+3\\sin\\left(\\frac{\\pi}{4}(t-2)\\right)\\).</p><p>a) Bestäm funktionens medellinje.<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Bestäm funktionens amplitud.<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) Bestäm funktionens period.</p>",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(t)=7+3\\sin\\left(\\frac{\\pi}{4}(t-2)\\right)\\).</p><p>a) Bestäm funktionens medellinje.<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Bestäm funktionens amplitud.<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) Bestäm funktionens period.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför med \\(f(t)=D+A\\sin(k(t-c))\\): medellinjen är \\(y=D\\)</p><div class=\"facit-matte\">\\[D=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Medellinjen är \\(y=7\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Amplituden är faktorn framför sinus</p><div class=\"facit-matte\">\\[A=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Amplituden är 3.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Perioden för \\(\\sin(kt)\\) och \\(\\cos(kt)\\) är \\(\\frac{2\\pi}{k}\\)</p><div class=\"facit-matte\">\\[T=\\frac{2\\pi}{\\pi/4}=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perioden är 8.</p></div></div></div>",
     "familj": "Tolka och bestämma trigonometriska modeller",
     "formaga": [
@@ -26553,7 +26554,7 @@ window.BANKMATO2 = [
     ],
     "familjNyckel": "trig_problemlosning_2__tolka_och_bestamma_trigonometriska_modeller",
     "ledtrad": "<p>Vilket tal svänger funktionen kring, och hur långt når den därifrån? Hur stort är \\(t\\) när vinkeln har ökat med \\(2\\pi\\)?</p>",
-    "spelIntro": "<p>En periodisk storhet beskrivs av \\(f(t)=7+3\\sin\\left(\\frac{\\pi}{4}(t-2)\\right)\\).</p>",
+    "spelIntro": "<p>För funktionen \\(f\\) gäller att \\(f(t)=7+3\\sin\\left(\\frac{\\pi}{4}(t-2)\\right)\\).</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -26602,7 +26603,7 @@ window.BANKMATO2 = [
     "poang": "0/3/0",
     "miniräknare": true,
     "geogebra": true,
-    "t": "<p>En sinusformad modell har största värdet 18 och minsta värdet 6. Perioden är 10 tidsenheter. Vid \\(t=2\\) passerar grafen sin medellinje i stigande riktning.</p><p>Bestäm en möjlig modell på formen</p><p>\\[f(t)=m+A\\sin(k(t-c))\\]</p>",
+    "t": "<p>En sinusformad funktion har största värdet 18 och minsta värdet 6. Perioden är 10. Vid \\(t=2\\) passerar grafen sin medellinje i stigande riktning.</p><p>Bestäm en möjlig funktion på formen</p><p>\\[f(t)=m+A\\sin(k(t-c))\\]</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Medellinjen är medelvärdet av max och min, amplituden är halva skillnaden</p><div class=\"facit-matte\">\\[m=\\frac{18+6}{2}=12\\]</div><div class=\"facit-matte\">\\[A=\\frac{18-6}{2}=6\\]</div></li><li><p class=\"facit-rubrik\">Bestäm \\(k\\) ur perioden: \\(k=\\frac{2\\pi}{T}\\)</p><div class=\"facit-matte\">\\[k=\\frac{2\\pi}{10}=\\frac{\\pi}{5}\\]</div></li><li><p class=\"facit-rubrik\">Medellinjen passeras uppåt när vinkeln i sinus är 0</p><p>Det sker vid \\(t=2\\), så \\(c=2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Till exempel \\(f(t)=12+6\\sin\\left(\\frac{\\pi}{5}(t-2)\\right)\\).</p></div>",
     "familj": "Tolka och bestämma trigonometriska modeller",
     "formaga": [
@@ -26868,7 +26869,7 @@ window.BANKMATO2 = [
     "poang": "1/0/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>Storheten modelleras av \\(h(t)=18+12\\cdot \\sin\\left(\\dfrac{\\pi\\cdot t}{10}-\\dfrac{\\pi}{2}\\right)\\).</p><p>Bestäm värdet när \\(t=0\\).</p>",
+    "t": "<p>För funktionen \\(h\\) gäller att \\(h(t)=18+12\\sin\\left(\\dfrac{\\pi t}{10}-\\dfrac{\\pi}{2}\\right)\\).</p><p>Bestäm \\(h(0)\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(t=0\\)</p><div class=\"facit-matte\">\\[h(0)=18+12\\sin\\left(-\\frac{\\pi}{2}\\right)\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(\\sin\\left(-\\frac{\\pi}{2}\\right)=-1\\)</p><div class=\"facit-matte\">\\[h(0)=18-12=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(h(0)=6\\).</p></div>",
     "familj": "Tidpunkter och intervall i trigonometriska modeller",
     "formaga": [
@@ -27236,7 +27237,7 @@ window.BANKMATO2 = [
     "poang": "0/2/0",
     "miniräknare": true,
     "geogebra": true,
-    "t": "<p>En modell har formen \\(f(t)=a+b\\cos\\left(\\dfrac{\\pi t}{6}\\right)\\). Man vet att \\(f(0)=11\\) och \\(f(6)=3\\). Bestäm \\(a\\) och \\(b\\).</p>",
+    "t": "<p>För funktionen \\(f(t)=a+b\\cos\\left(\\dfrac{\\pi t}{6}\\right)\\) gäller att \\(f(0)=11\\) och \\(f(6)=3\\). Bestäm \\(a\\) och \\(b\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(t=0\\) och använd \\(\\cos0=1\\)</p><div class=\"facit-matte\">\\[a+b=11\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(t=6\\) och använd \\(\\cos\\pi=-1\\)</p><div class=\"facit-matte\">\\[a-b=3\\]</div></li><li><p class=\"facit-rubrik\">Addera ekvationerna</p><div class=\"facit-matte\">\\[2a=14\\quad\\Leftrightarrow\\quad a=7\\]</div><div class=\"facit-matte\">\\[b=11-7=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=7\\) och \\(b=4\\).</p></div>",
     "familj": "Tolka och bestämma trigonometriska modeller",
     "formaga": [
@@ -41136,8 +41137,8 @@ window.BANKMATO2 = [
     "poang": "1/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Den klockformade funktionen \\(f(x)=e^{-x^2}\\) används i en modell. Bestäm förändringshastigheten vid \\(x=1\\) exakt.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: \\(\\left(e^u\\right)'=e^u\\cdot u'\\)</p><div class=\"facit-matte\">\\[f'(x)=e^{-x^2}\\cdot(-2x)=-2xe^{-x^2}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=1\\)</p><div class=\"facit-matte\">\\[f'(1)=-2\\cdot1\\cdot e^{-1}=-\\frac2e\\]</div><p>Derivatan är negativ, så funktionen avtar vid \\(x=1\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(1)=-\\frac2e\\).</p></div>",
+    "t": "<p>Grafen till \\(f(x)=e^{-x^2}\\) är klockformad. Bestäm exakt lutningen i punkten där \\(x=1\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: \\(\\left(e^u\\right)'=e^u\\cdot u'\\)</p><div class=\"facit-matte\">\\[f'(x)=e^{-x^2}\\cdot(-2x)=-2xe^{-x^2}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=1\\)</p><div class=\"facit-matte\">\\[f'(1)=-2\\cdot1\\cdot e^{-1}=-\\frac2e\\]</div><p>Derivatan är negativ, så funktionen avtar vid \\(x=1\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lutningen är \\(f'(1)=-\\frac2e\\).</p></div>",
     "familj": "Kedjeregeln för trigonometriska och exponentiella funktioner",
     "formaga": [
       "procedur",
@@ -43631,7 +43632,7 @@ window.BANKMATO2 = [
     "poang": "0/1/2",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>En punkt \\(P=(x,\\,y)\\) rör sig på kurvan \\(x^2+y^2=25\\) i första kvadranten. När \\(x=3\\) ökar \\(x\\) med 0,5 enheter/s. Bestäm dy/dt.</p>",
+    "t": "<p>En punkt \\(P=(x,\\,y)\\) rör sig på kurvan \\(x^2+y^2=25\\) i första kvadranten. När \\(x=3\\) ökar \\(x\\) med 0,5 enheter/s. Bestäm \\(\\dfrac{dy}{dt}\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm \\(y\\) när \\(x=3\\)</p><div class=\"facit-matte\">\\[3^2+y^2=25\\]</div><div class=\"facit-matte\">\\[y^2=16\\]</div><p>I första kvadranten är \\(y\\) positivt, så \\(y=4\\).</p></li><li><p class=\"facit-rubrik\">Derivera båda leden med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[2x\\cdot\\frac{dx}{dt}+2y\\cdot\\frac{dy}{dt}=0\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=3\\), \\(y=4\\) och \\(\\frac{dx}{dt}=0{,}5\\)</p><div class=\"facit-matte\">\\[2\\cdot3\\cdot0{,}5+2\\cdot4\\cdot\\frac{dy}{dt}=0\\]</div><div class=\"facit-matte\">\\[\\frac{dy}{dt}=-\\frac38=-0{,}375\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{dy}{dt}=-0{,}375\\) enheter/s.</p></div>",
     "familj": "Samband mellan förändringshastigheter",
     "formaga": [
@@ -60500,8 +60501,8 @@ window.BANKMATO2 = [
     "poang": "3/0/0",
     "miniräknare": true,
     "geogebra": true,
-    "t": "<p>En mängds förändringshastighet ges av \\(r(t)=t^2-4t+3\\) enheter per timme under \\(0\\le t\\le5\\).</p><p>a) Bestäm den totala förändringen under intervallet.<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Bestäm de tider då mängden tillfälligt varken ökar eller minskar.<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) Om mängden från början är 20 enheter, bestäm mängden efter 5 timmar.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den totala förändringen är integralen av förändringshastigheten</p><div class=\"facit-matte\">\\[\\int_0^5\\left(t^2-4t+3\\right)\\,dt=\\left[\\frac{t^3}{3}-2t^2+3t\\right]_0^5\\]</div></li><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\frac{125}{3}-50+15-0=\\frac{20}{3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Mängden ökar med \\(\\frac{20}{3}\\) enheter.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mängden är tillfälligt oförändrad när \\(r(t)=0\\)</p><div class=\"facit-matte\">\\[t^2-4t+3=(t-1)(t-3)=0\\]</div><div class=\"facit-matte\">\\[t=1\\quad\\text{eller}\\quad t=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(t=1\\) och \\(t=3\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Startvärdet plus integralen av \\(r(t)\\)</p><div class=\"facit-matte\">\\[20+\\int_0^5\\left(t^2-4t+3\\right)\\,dt=20+\\frac{20}{3}=\\frac{80}{3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{80}{3}\\) enheter.</p></div></div></div>",
+    "t": "<p>Vatten rinner både in i och ut ur en behållare. Mängden vatten ändras med hastigheten \\(r(t)=t^2-4t+3\\) liter per timme för \\(0\\le t\\le5\\).</p><p>a) Bestäm den totala förändringen under intervallet.<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Bestäm de tider då mängden tillfälligt varken ökar eller minskar.<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) Från början innehåller behållaren 20 liter. Hur mycket innehåller den efter 5 timmar?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den totala förändringen är integralen av förändringshastigheten</p><div class=\"facit-matte\">\\[\\int_0^5\\left(t^2-4t+3\\right)\\,dt=\\left[\\frac{t^3}{3}-2t^2+3t\\right]_0^5\\]</div></li><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\frac{125}{3}-50+15-0=\\frac{20}{3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Mängden ökar med \\(\\frac{20}{3}\\) liter.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mängden är tillfälligt oförändrad när \\(r(t)=0\\)</p><div class=\"facit-matte\">\\[t^2-4t+3=(t-1)(t-3)=0\\]</div><div class=\"facit-matte\">\\[t=1\\quad\\text{eller}\\quad t=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(t=1\\) och \\(t=3\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Startvärdet plus integralen av \\(r(t)\\)</p><div class=\"facit-matte\">\\[20+\\int_0^5\\left(t^2-4t+3\\right)\\,dt=20+\\frac{20}{3}=\\frac{80}{3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Behållaren innehåller \\(\\frac{80}{3}\\) liter.</p></div></div></div>",
     "familj": "Sträcka som integral av hastighet",
     "formaga": [
       "procedur"
@@ -60547,7 +60548,7 @@ window.BANKMATO2 = [
       {
         "etikett": "a",
         "fraga": "<p>Bestäm den totala förändringen under intervallet.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den totala förändringen är integralen av förändringshastigheten</p><div class=\"facit-matte\">\\[\\int_0^5\\left(t^2-4t+3\\right)\\,dt=\\left[\\frac{t^3}{3}-2t^2+3t\\right]_0^5\\]</div></li><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\frac{125}{3}-50+15-0=\\frac{20}{3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Mängden ökar med \\(\\frac{20}{3}\\) enheter.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den totala förändringen är integralen av förändringshastigheten</p><div class=\"facit-matte\">\\[\\int_0^5\\left(t^2-4t+3\\right)\\,dt=\\left[\\frac{t^3}{3}-2t^2+3t\\right]_0^5\\]</div></li><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\frac{125}{3}-50+15-0=\\frac{20}{3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Mängden ökar med \\(\\frac{20}{3}\\) liter.</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
@@ -60566,8 +60567,8 @@ window.BANKMATO2 = [
       },
       {
         "etikett": "c",
-        "fraga": "<p>Den totala förändringen under \\(0\\le t\\le5\\) är \\(\\dfrac{20}{3}\\) enheter. Om mängden från början är 20 enheter, bestäm mängden efter 5 timmar.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Startvärdet plus integralen av \\(r(t)\\)</p><div class=\"facit-matte\">\\[20+\\int_0^5\\left(t^2-4t+3\\right)\\,dt=20+\\frac{20}{3}=\\frac{80}{3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{80}{3}\\) enheter.</p></div>",
+        "fraga": "<p>Den totala förändringen under \\(0\\le t\\le5\\) är \\(\\dfrac{20}{3}\\) liter. Från början innehåller behållaren 20 liter. Hur mycket innehåller den efter 5 timmar?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Startvärdet plus integralen av \\(r(t)\\)</p><div class=\"facit-matte\">\\[20+\\int_0^5\\left(t^2-4t+3\\right)\\,dt=20+\\frac{20}{3}=\\frac{80}{3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Behållaren innehåller \\(\\frac{80}{3}\\) liter.</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
@@ -60577,11 +60578,16 @@ window.BANKMATO2 = [
     ],
     "familjNyckel": "integraler_storheter__stracka_som_integral_av_hastighet",
     "ledtrad": "<p>Vad betyder arean under en kurva som visar förändringshastigheten? Vad är hastigheten när mängden står stilla?</p>",
-    "spelIntro": "<p>En mängds förändringshastighet ges av \\(r(t)=t^2-4t+3\\) enheter per timme under \\(0\\le t\\le5\\).</p>",
+    "spelIntro": "<p>Vatten rinner både in i och ut ur en behållare. Mängden vatten ändras med hastigheten \\(r(t)=t^2-4t+3\\) liter per timme för \\(0\\le t\\le5\\).</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
       "integral_tillampningar"
+    ],
+    "svarEnhet": [
+      "liter",
+      null,
+      "liter"
     ]
   },
   {
@@ -66353,8 +66359,8 @@ window.BANKMATO2 = [
       },
       {
         "etikett": "b",
-        "fraga": "Anta i stället att livslängden är normalfördelad med \\(\\sigma=1{,}5\\) år. Hur stor är sannolikheten att batteriet håller högst 3 år?",
-        "t": "<p>Livslängden \\(t\\) år hos ett bilbatteri har medelvärdet 4,5 år. Jämför två modeller.</p><p>Anta i stället att livslängden är normalfördelad med \\(\\sigma=1{,}5\\) år. Hur stor är sannolikheten att batteriet håller högst 3 år?</p>",
+        "fraga": "Anta att livslängden är normalfördelad med \\(\\sigma=1{,}5\\) år. Hur stor är sannolikheten att batteriet håller högst 3 år?",
+        "t": "<p>Livslängden \\(t\\) år hos ett bilbatteri har medelvärdet 4,5 år. Jämför två modeller.</p><p>Anta att livslängden är normalfördelad med \\(\\sigma=1{,}5\\) år. Hur stor är sannolikheten att batteriet håller högst 3 år?</p>",
         "kgInstruktion": "Avrunda till två decimaler.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Uttryck gränsen i standardavvikelser</p><div class=\"facit-matte\">\\[3=4{,}5-1{,}5=\\mu-\\sigma\\]</div></li><li><p class=\"facit-rubrik\">Halva arean ligger till vänster om medelvärdet</p><p>Mellan \\(\\mu-\\sigma\\) och \\(\\mu\\) ligger 34,1 %.</p><div class=\"facit-matte\">\\[P(t\\le3)=0{,}5-0{,}341\\approx0{,}16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sannolikheten är cirka 0,16.</p></div>",
         "ledtrad": "<p>Hur många standardavvikelser under medelvärdet är 3 år?</p>",
@@ -108947,7 +108953,7 @@ window.BANKMATO2 = [
   "miniräknare": false,
   "geogebra": false,
   "självrättning": true,
-  "t": "<p>En vridknapp har stopp vid \\(-135^\\circ\\) och \\(+135^\\circ\\). Den står på \\(+110^\\circ\\) och ska vridas till \\(-95^\\circ\\). Vilken vridning i radianer för knappen dit utan att passera ett stopp? Vridning moturs räknas som positiv.</p>",
+  "t": "<p>En vridknapp har stopp vid \\(-135^\\circ\\) och \\(+135^\\circ\\). Den står på \\(+110^\\circ\\) och ska vridas till \\(-95^\\circ\\). Vridning moturs räknas som positiv. Vilken vridning i radianer för knappen dit utan att passera ett stopp?</p>",
   "ledtrad": "<p>Var sitter stoppen? Åt vilket håll kan knappen vridas utan att passera något av dem?</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Välj en möjlig väg</p><p>Knappen måste vridas medurs från +110° genom noll till −95°. Vägen moturs runt den andra sidan blockeras av stoppet vid +135°.</p></li><li><p class=\"facit-rubrik\">Räkna om vridningen</p><p>Ändringen är \\(-95^\\circ-110^\\circ=-205^\\circ\\). I radianer är det \\(-\\dfrac{205\\pi}{180}=-\\dfrac{41\\pi}{36}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-\\dfrac{41\\pi}{36}\\) rad.</p></div>",
   "svarstyp": "alternativ",
@@ -117993,8 +117999,8 @@ window.BANKMATO2 = [
     "niva": "E",
     "poang": "1/0/0",
     "typ": "sin x = −0,5 på enhetscirkeln",
-    "t": "<p>Efter en substitution återstår ekvationen \\(\\sin x=-0{,}5\\). Figuren visar enhetscirkeln och linjen \\(y=-0{,}5\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 250\" role=\"img\" aria-label=\"Enhetscirkeln med en vågrät streckad linje y = −0,5. Linjen skär cirkeln i punkten P i tredje kvadranten och i punkten Q i fjärde kvadranten.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"248\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"90.0\" y1=\"125.0\" x2=\"330.0\" y2=\"125.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"210.0\" y1=\"237.0\" x2=\"210.0\" y2=\"13.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><circle cx=\"210\" cy=\"125\" r=\"92\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.2\"/><text x=\"332.0\" y=\"119.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">x</text><text x=\"218.0\" y=\"21.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">y</text><text x=\"306.0\" y=\"141.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#172b3a\">1</text><text x=\"204.0\" y=\"29.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">1</text><line x1=\"15.0\" y1=\"171.0\" x2=\"405.0\" y2=\"171.0\" stroke=\"#c8372d\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-dasharray=\"7 5\"/><text x=\"15.0\" y=\"164.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#c8372d\" font-weight=\"bold\">y = −0,5</text><circle cx=\"130.3\" cy=\"171.0\" r=\"5\" fill=\"#172b3a\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"120.3\" y=\"163.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\" font-weight=\"bold\">P</text><circle cx=\"289.7\" cy=\"171.0\" r=\"5\" fill=\"#172b3a\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"299.7\" y=\"163.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">Q</text></svg></span><p>Vilka vinklar \\(x\\), där \\(0^\\circ\\le x&lt;360^\\circ\\), svarar punkterna P och Q mot?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Referensvinkeln: \\(\\sin30^\\circ=0{,}5\\)</p><p>P och Q ligger \\(30^\\circ\\) under \\(x\\)-axeln, eftersom sinus är negativ där.</p></li><li><p class=\"facit-rubrik\">P i tredje kvadranten</p><div class=\"facit-matte\">\\[x=180^\\circ+30^\\circ=210^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Q i fjärde kvadranten</p><div class=\"facit-matte\">\\[x=360^\\circ-30^\\circ=330^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> P svarar mot \\(210^\\circ\\) och Q mot \\(330^\\circ\\).</p></div>",
+    "t": "<p>Efter en substitution återstår ekvationen \\(\\sin x=-0{,}5\\). Figuren visar enhetscirkeln och linjen \\(y=-0{,}5\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 250\" role=\"img\" aria-label=\"Enhetscirkeln med en vågrät streckad linje y = −0,5. Linjen skär cirkeln i punkten P i tredje kvadranten och i punkten Q i fjärde kvadranten.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"248\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"90.0\" y1=\"125.0\" x2=\"330.0\" y2=\"125.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"210.0\" y1=\"237.0\" x2=\"210.0\" y2=\"13.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><circle cx=\"210\" cy=\"125\" r=\"92\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.2\"/><text x=\"332.0\" y=\"119.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">x</text><text x=\"218.0\" y=\"21.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">y</text><text x=\"306.0\" y=\"141.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#172b3a\">1</text><text x=\"204.0\" y=\"29.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">1</text><line x1=\"15.0\" y1=\"171.0\" x2=\"405.0\" y2=\"171.0\" stroke=\"#c8372d\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-dasharray=\"7 5\"/><text x=\"15.0\" y=\"164.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#c8372d\" font-weight=\"bold\">y = −0,5</text><circle cx=\"130.3\" cy=\"171.0\" r=\"5\" fill=\"#172b3a\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"120.3\" y=\"163.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\" font-weight=\"bold\">P</text><circle cx=\"289.7\" cy=\"171.0\" r=\"5\" fill=\"#172b3a\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"299.7\" y=\"163.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">Q</text></svg></span><p>Vilka vinklar \\(x\\), där \\(0^\\circ\\le x&lt;360^\\circ\\), motsvarar punkterna P och Q?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Referensvinkeln: \\(\\sin30^\\circ=0{,}5\\)</p><p>P och Q ligger \\(30^\\circ\\) under \\(x\\)-axeln, eftersom sinus är negativ där.</p></li><li><p class=\"facit-rubrik\">P i tredje kvadranten</p><div class=\"facit-matte\">\\[x=180^\\circ+30^\\circ=210^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Q i fjärde kvadranten</p><div class=\"facit-matte\">\\[x=360^\\circ-30^\\circ=330^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> P motsvarar \\(210^\\circ\\) och Q motsvarar \\(330^\\circ\\).</p></div>",
     "familj": "Trigonometriska ekvationer med andragradssubstitution",
     "formaga": [
       "begrepp"

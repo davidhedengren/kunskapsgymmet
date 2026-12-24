@@ -4038,7 +4038,7 @@ window.BANK2 = [
     "niva": "E",
     "typ": "landning på månen",
     "poang": "(2/0/0)",
-    "t": "<p>När en månlandare är 5,00 m över månytan stängs motorn av. Då sjunker den med 0,80 m/s. Vilken fart har den när den når ytan? Månens tyngdacceleration är 1,6 m/s².</p><p>Bortse från luftmotståndet.</p>",
+    "t": "<p>När en månlandare är 5,00 m över månytan stängs motorn av. Då sjunker den med 0,80 m/s. Månens tyngdacceleration är 1,6 m/s². Vilken fart har den när den når ytan?</p><p>Bortse från luftmotståndet.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Nedåt räknas som positiv riktning. Sökt: farten \\(v\\) vid ytan.</p><div class=\"facit-matte\">\\[v_0=0{,}80\\ \\mathrm{m/s},\\quad a=1{,}6\\ \\mathrm{m/s^2},\\quad s=5{,}00\\ \\mathrm m\\]</div></li><li><p class=\"facit-rubrik\">Tidlösa formeln: \\(v^2=v_0^2+2as\\)</p><div class=\"facit-matte\">\\[v=\\sqrt{0{,}80^2+2\\cdot1{,}6\\cdot5{,}00}=\\sqrt{16{,}64}\\approx4{,}1\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Farten är 4,1 m/s.</p></div>",
     "id": "1.118",
     "miniräknare": true,
@@ -7031,8 +7031,8 @@ window.BANK2 = [
       },
       {
         "etikett": "b",
-        "fraga": "I stället fastnar en insekt med massan 0,10 g i nätet. Vilken frekvens får nätet?",
-        "t": "<p>En spindel med massan 0,30 g sitter i ett nät som väger nästan ingenting. Nätet svänger med frekvensen 15 Hz.</p><p>I stället fastnar en insekt med massan 0,10 g i nätet. Vilken frekvens får nätet?</p>",
+        "fraga": "Spindeln lämnar nätet, och en insekt med massan 0,10 g fastnar i det. Vilken frekvens får nätet?",
+        "t": "<p>En spindel med massan 0,30 g sitter i ett nät som väger nästan ingenting. Nätet svänger med frekvensen 15 Hz.</p><p>Spindeln lämnar nätet, och en insekt med massan 0,10 g fastnar i det. Vilken frekvens får nätet?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Frekvensen är proportionell mot \\(\\dfrac{1}{\\sqrt{m}}\\)</p><p>Nätet är detsamma. Insektens massa är en tredjedel av spindelns.</p><div class=\"facit-matte\">\\[f=15\\cdot\\sqrt{\\frac{0{,}30}{0{,}10}}\\approx26\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nätet får frekvensen 26 Hz.</p></div>",
         "ledtrad": "<p>Hur ändras frekvensen när massan blir en tredjedel så stor?</p>",
         "niva": "C",
@@ -7526,8 +7526,8 @@ window.BANK2 = [
       },
       {
         "etikett": "c",
-        "fraga": "Den tunga kulan lossnar i stället. Bestäm amplituden.",
-        "t": "<p>Två hoplimmade kulor, 1,50 kg och 2,00 kg, hänger stilla i en fjäder med fjäderkonstanten 165 N/m. Limfogen släpper och en kula lossnar. Kulan som sitter kvar svänger harmoniskt.</p><p>Den tunga kulan lossnar i stället. Bestäm amplituden.</p>",
+        "fraga": "Den tunga kulan lossnar. Bestäm amplituden.",
+        "t": "<p>Två hoplimmade kulor, 1,50 kg och 2,00 kg, hänger stilla i en fjäder med fjäderkonstanten 165 N/m. Limfogen släpper och en kula lossnar. Kulan som sitter kvar svänger harmoniskt.</p><p>Den tunga kulan lossnar. Bestäm amplituden.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämviktsläget flyttas uppåt: \\(kx=mg\\)</p><p>Den tunga kulans tyngd försvinner. Den lätta kulan är stilla när limfogen släpper, så den startar i det nedre vändläget. Amplituden är sträckan som jämviktsläget flyttas.</p><div class=\"facit-matte\">\\[A=\\frac{2{,}00\\cdot9{,}82}{165}\\approx0{,}119\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Amplituden är 0,119 m.</p></div>",
         "ledtrad": "<p>Hur mycket mindre blir fjäderkraften i jämvikt när den tunga kulan är borta?</p>",
         "niva": "A",
@@ -8025,7 +8025,7 @@ window.BANK2 = [
     "typ": "svängning med fasförskjutning",
     "poang": "(1/3/2)",
     "t": "<p>En vikt svänger enligt \\(y=0{,}052\\sin(3{,}20t-1{,}90)\\), med \\(y\\) i meter och \\(t\\) i sekunder. Räkna i radianer. Mätningen startar vid \\(t=0\\).</p><ol type=\"a\"><li>Var är vikten när mätningen startar?</li><li>Vilken hastighet har vikten när mätningen startar?</li><li>När når vikten jämviktsläget första gången?</li><li>När når vikten övre vändläget första gången?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(t=0\\)</p><div class=\"facit-matte\">\\[y(0)=0{,}052\\sin(-1{,}90)\\approx-0{,}049\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elongationen är −0,049 m. Vikten är alltså under jämviktsläget.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hastigheten är lägets derivata: \\(v(t)=y'(t)\\)</p><div class=\"facit-matte\">\\[v(t)=0{,}052\\cdot3{,}20\\cos(3{,}20t-1{,}90)\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(t=0\\)</p><div class=\"facit-matte\">\\[v(0)=0{,}052\\cdot3{,}20\\cos(-1{,}90)\\approx-0{,}054\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Hastigheten är −0,054 m/s. Vikten är alltså på väg nedåt.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I jämviktsläget är \\(y=0\\)</p><p>Vinkeln \\(3{,}20t-1{,}90\\) är \\(-1{,}90\\) från början och växer. Den når först nollstället 0.</p><div class=\"facit-matte\">\\[\\begin{aligned}&3{,}20t-1{,}90=0\\\\&t=\\frac{1{,}90}{3{,}20}\\approx0{,}59\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vikten når jämviktsläget efter 0,59 s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I det övre vändläget är sinus 1</p><p>Vinkeln \\(3{,}20t-1{,}90\\) är \\(-1{,}90\\) från början och växer. Den når först \\(\\dfrac{\\pi}{2}\\).</p><div class=\"facit-matte\">\\[\\begin{aligned}&3{,}20t-1{,}90=\\frac{\\pi}{2}\\\\&t=\\frac{1{,}90+1{,}571}{3{,}20}\\approx1{,}08\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vikten når det övre vändläget efter 1,1 s.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(t=0\\)</p><div class=\"facit-matte\">\\[y(0)=0{,}052\\sin(-1{,}90)\\approx-0{,}049\\ \\mathrm{m}=-4{,}9\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elongationen är −4,9 cm. Vikten är alltså under jämviktsläget.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hastigheten är lägets derivata: \\(v(t)=y'(t)\\)</p><div class=\"facit-matte\">\\[v(t)=0{,}052\\cdot3{,}20\\cos(3{,}20t-1{,}90)\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(t=0\\)</p><div class=\"facit-matte\">\\[v(0)=0{,}052\\cdot3{,}20\\cos(-1{,}90)\\approx-0{,}054\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Hastigheten är −0,054 m/s. Vikten är alltså på väg nedåt.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I jämviktsläget är \\(y=0\\)</p><p>Vinkeln \\(3{,}20t-1{,}90\\) är \\(-1{,}90\\) från början och växer. Den når först nollstället 0.</p><div class=\"facit-matte\">\\[\\begin{aligned}&3{,}20t-1{,}90=0\\\\&t=\\frac{1{,}90}{3{,}20}\\approx0{,}59\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vikten når jämviktsläget efter 0,59 s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I det övre vändläget är sinus 1</p><p>Vinkeln \\(3{,}20t-1{,}90\\) är \\(-1{,}90\\) från början och växer. Den når först \\(\\dfrac{\\pi}{2}\\).</p><div class=\"facit-matte\">\\[\\begin{aligned}&3{,}20t-1{,}90=\\frac{\\pi}{2}\\\\&t=\\frac{1{,}90+1{,}571}{3{,}20}\\approx1{,}08\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vikten når det övre vändläget efter 1,1 s.</p></div></div></div>",
     "kgInstruktion": "Ett negativt värde betyder under jämviktsläget.",
     "id": "2.510",
     "miniräknare": true,
@@ -8033,13 +8033,13 @@ window.BANK2 = [
     "familj": "Fjäderoscillatorn",
     "svarstyp": "flera_delar",
     "rättSvar": [
-      -0.0492076,
+      -4.92076,
       -0.0537954,
       0.59375,
       1.08462
     ],
     "tolerans": [
-      0.000738114,
+      0.0738114,
       0.000806931,
       0.00890625,
       0.051
@@ -8063,7 +8063,7 @@ window.BANK2 = [
       "d"
     ],
     "svarEnhet": [
-      "m",
+      "cm",
       "m/s",
       "s",
       "s"
@@ -8076,7 +8076,7 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "Var är vikten när mätningen startar?",
         "t": "<p>En vikt svänger enligt \\(y=0{,}052\\sin(3{,}20t-1{,}90)\\), med \\(y\\) i meter och \\(t\\) i sekunder. Räkna i radianer. Mätningen startar vid \\(t=0\\).</p><p>Var är vikten när mätningen startar?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(t=0\\)</p><div class=\"facit-matte\">\\[y(0)=0{,}052\\sin(-1{,}90)\\approx-0{,}049\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elongationen är −0,049 m. Vikten är alltså under jämviktsläget.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(t=0\\)</p><div class=\"facit-matte\">\\[y(0)=0{,}052\\sin(-1{,}90)\\approx-0{,}049\\ \\mathrm{m}=-4{,}9\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elongationen är −4,9 cm. Vikten är alltså under jämviktsläget.</p></div>",
         "ledtrad": "<p>Vilken tid gäller när mätningen startar?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
@@ -9000,15 +9000,15 @@ window.BANK2 = [
     "niva": "C",
     "typ": "bananer i fjädervåg",
     "poang": "(0/1/0)",
-    "t": "<p>En bananklase hänger i en fjädervåg med fjäderkonstanten 16 N/m och svänger med amplituden 20,0 cm och största farten 40 cm/s. Hur mycket väger bananerna?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största farten: \\(v_\\text{max}=A\\omega\\), lös ut \\(\\omega\\)</p><div class=\"facit-matte\">\\[\\omega=\\frac{40}{20{,}0}=2{,}0\\ \\mathrm{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Vinkelfrekvens i en fjäder: \\(\\omega=\\sqrt{\\dfrac{k}{m}}\\), lös ut \\(m\\)</p><div class=\"facit-matte\">\\[m=\\frac{k}{\\omega^2}=\\frac{16}{2{,}0^2}=4{,}0\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bananerna väger 4,0 kg.</p></div>",
+    "t": "<p>En bananklase hänger i en fjädervåg med fjäderkonstanten 250 N/m och svänger med amplituden 4,0 cm och största farten 40 cm/s. Hur mycket väger bananerna?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största farten: \\(v_\\text{max}=A\\omega\\), lös ut \\(\\omega\\)</p><div class=\"facit-matte\">\\[\\omega=\\frac{40}{4{,}0}=10\\ \\mathrm{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Vinkelfrekvens i en fjäder: \\(\\omega=\\sqrt{\\dfrac{k}{m}}\\), lös ut \\(m\\)</p><div class=\"facit-matte\">\\[m=\\frac{k}{\\omega^2}=\\frac{250}{10^2}=2{,}5\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bananerna väger 2,5 kg.</p></div>",
     "id": "2.526",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Fjäderoscillatorn",
     "svarstyp": "numeriskt",
-    "rättSvar": 4,
-    "tolerans": 0.06,
+    "rättSvar": 2.5,
+    "tolerans": 0.04,
     "självrättning": true,
     "formaga": [
       "procedur",
@@ -9422,18 +9422,18 @@ window.BANK2 = [
     "typ": "amplitud ur ögonblicksbild",
     "poang": "(0/2/0)",
     "t": "<p>En vikt med massan 20 g svänger i en fjäder med frekvensen 2,0 Hz. I ett ögonblick är \\(y=5{,}0\\) cm och \\(v=-30\\) cm/s.</p><ol type=\"a\"><li>Beräkna amplituden.</li><li>Beräkna den totala energin.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fjäderkonstanten: \\(k=m(2\\pi f)^2\\)</p><p>Massan är 20 g = 0,020 kg.</p><div class=\"facit-matte\">\\[k=0{,}020\\cdot(2\\pi\\cdot2{,}0)^2\\approx3{,}158\\ \\mathrm{N/m}\\]</div></li><li><p class=\"facit-rubrik\">Den totala energin: \\(E=\\dfrac{ky^2}{2}+\\dfrac{mv^2}{2}\\)</p><div class=\"facit-matte\">\\[E=\\frac{3{,}158\\cdot0{,}050^2}{2}+\\frac{0{,}020\\cdot0{,}30^2}{2}\\approx0{,}004848\\ \\mathrm{J}\\]</div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I vändläget är hela energin fjäderenergi: \\(E=\\dfrac{kA^2}{2}\\)</p><div class=\"facit-matte\">\\[A=\\sqrt{\\frac{2E}{k}}\\]</div><div class=\"facit-matte\">\\[A=\\sqrt{\\frac{2\\cdot0{,}00485}{3{,}158}}\\approx0{,}055\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Amplituden är cirka 0,055 m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><p class=\"facit-svar\"><strong>Svar:</strong> Den totala energin är cirka 0,0048 J.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fjäderkonstanten: \\(k=m(2\\pi f)^2\\)</p><p>Massan är 20 g = 0,020 kg.</p><div class=\"facit-matte\">\\[k=0{,}020\\cdot(2\\pi\\cdot2{,}0)^2\\approx3{,}158\\ \\mathrm{N/m}\\]</div></li><li><p class=\"facit-rubrik\">Den totala energin: \\(E=\\dfrac{ky^2}{2}+\\dfrac{mv^2}{2}\\)</p><div class=\"facit-matte\">\\[E=\\frac{3{,}158\\cdot0{,}050^2}{2}+\\frac{0{,}020\\cdot0{,}30^2}{2}\\approx0{,}004848\\ \\mathrm{J}\\]</div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I vändläget är hela energin fjäderenergi: \\(E=\\dfrac{kA^2}{2}\\)</p><div class=\"facit-matte\">\\[A=\\sqrt{\\frac{2E}{k}}\\]</div><div class=\"facit-matte\">\\[A=\\sqrt{\\frac{2\\cdot0{,}00485}{3{,}158}}\\approx0{,}055\\ \\mathrm{m}=5{,}5\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Amplituden är cirka 5,5 cm.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><p class=\"facit-svar\"><strong>Svar:</strong> Den totala energin är cirka 0,0048 J.</p></div></div></div>",
     "id": "2.535",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Fjäderoscillatorn",
     "svarstyp": "flera_delar",
     "rättSvar": [
-      0.05540696398457644,
+      5.54069639846,
       0.004847841760435744
     ],
     "tolerans": [
-      0.000831,
+      0.0831,
       7.27e-05
     ],
     "självrättning": true,
@@ -9451,7 +9451,7 @@ window.BANK2 = [
       "b"
     ],
     "svarEnhet": [
-      "m",
+      "cm",
       "J"
     ],
     "spelDelning": "deluppgifter",
@@ -9461,7 +9461,7 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "Beräkna amplituden.",
         "t": "<p>En vikt med massan 20 g svänger i en fjäder med frekvensen 2,0 Hz. I ett ögonblick är \\(y=5{,}0\\) cm och \\(v=-30\\) cm/s.</p><p>Beräkna amplituden.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fjäderkonstanten: \\(k=m(2\\pi f)^2\\)</p><p>Massan är 20 g = 0,020 kg.</p><div class=\"facit-matte\">\\[k=0{,}020\\cdot(2\\pi\\cdot2{,}0)^2\\approx3{,}158\\ \\mathrm{N/m}\\]</div></li><li><p class=\"facit-rubrik\">Den totala energin: \\(E=\\dfrac{ky^2}{2}+\\dfrac{mv^2}{2}\\)</p><div class=\"facit-matte\">\\[E=\\frac{3{,}158\\cdot0{,}050^2}{2}+\\frac{0{,}020\\cdot0{,}30^2}{2}\\approx0{,}004848\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">I vändläget är hela energin fjäderenergi: \\(E=\\dfrac{kA^2}{2}\\)</p><div class=\"facit-matte\">\\[A=\\sqrt{\\frac{2E}{k}}\\]</div><div class=\"facit-matte\">\\[A=\\sqrt{\\frac{2\\cdot0{,}00485}{3{,}158}}\\approx0{,}055\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Amplituden är cirka 0,055 m.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fjäderkonstanten: \\(k=m(2\\pi f)^2\\)</p><p>Massan är 20 g = 0,020 kg.</p><div class=\"facit-matte\">\\[k=0{,}020\\cdot(2\\pi\\cdot2{,}0)^2\\approx3{,}158\\ \\mathrm{N/m}\\]</div></li><li><p class=\"facit-rubrik\">Den totala energin: \\(E=\\dfrac{ky^2}{2}+\\dfrac{mv^2}{2}\\)</p><div class=\"facit-matte\">\\[E=\\frac{3{,}158\\cdot0{,}050^2}{2}+\\frac{0{,}020\\cdot0{,}30^2}{2}\\approx0{,}004848\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">I vändläget är hela energin fjäderenergi: \\(E=\\dfrac{kA^2}{2}\\)</p><div class=\"facit-matte\">\\[A=\\sqrt{\\frac{2E}{k}}\\]</div><div class=\"facit-matte\">\\[A=\\sqrt{\\frac{2\\cdot0{,}00485}{3{,}158}}\\approx0{,}055\\ \\mathrm{m}=5{,}5\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Amplituden är cirka 5,5 cm.</p></div>",
         "ledtrad": "<p>Vilka två sorters energi har vikten i ögonblicket? Vilken har den i vändläget?</p>",
         "niva": "C",
         "poang": "(0/1/0)",
@@ -12403,7 +12403,7 @@ window.BANK2 = [
     "typ": "bestämma våglängd och frekvens ur ändrad vägskillnad mellan maxima, ur figur, sökt våglängd och frekvens",
     "poang": "(1/2/0)",
     "t": "<p>Två högtalare sänder ljud i fas. När en mikrofon flyttas längs en viss linje från A till B ökar vägskillnaden mellan högtalarna och mikrofonen med 18 cm. På sträckan går signalen från ett maximum i A via ett mellanliggande maximum till ett maximum i B. Bestäm ljudets våglängd och frekvens.</p><span class=\"fig smal\"><svg viewBox=\"0 0 291.6 172\" width=\"380\" height=\"224\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Mikrofon som flyttas från A till B via ett mellanliggande maximum.\" xmlns=\"http://www.w3.org/2000/svg\"><title>Mikrofon som flyttas från A till B via ett mellanliggande maximum.</title><g transform=\"translate(-19.4,-14)\"><g transform=\"translate(46,44) scale(0.85,0.85)\"><rect x=\"-13\" y=\"-13\" width=\"11\" height=\"26\" rx=\"2.6\" fill=\"#EDEEF1\" stroke=\"#2B2527\" stroke-width=\"2\"/><path d=\"M -2 -9 L 9 -17 L 9 17 L -2 9 Z\" fill=\"#EDEEF1\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M 11 -4.8 A 6 6 0 0 1 11 4.8\" fill=\"none\" stroke=\"#2A5D9E\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M 11 -8.8 A 11 11 0 0 1 11 8.8\" fill=\"none\" stroke=\"#2A5D9E\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M 11 -12.8 A 16 16 0 0 1 11 12.8\" fill=\"none\" stroke=\"#2A5D9E\" stroke-width=\"1.6\" stroke-linecap=\"round\"/></g><g transform=\"translate(46,156) scale(0.85,0.85)\"><rect x=\"-13\" y=\"-13\" width=\"11\" height=\"26\" rx=\"2.6\" fill=\"#EDEEF1\" stroke=\"#2B2527\" stroke-width=\"2\"/><path d=\"M -2 -9 L 9 -17 L 9 17 L -2 9 Z\" fill=\"#EDEEF1\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M 11 -4.8 A 6 6 0 0 1 11 4.8\" fill=\"none\" stroke=\"#2A5D9E\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M 11 -8.8 A 11 11 0 0 1 11 8.8\" fill=\"none\" stroke=\"#2A5D9E\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M 11 -12.8 A 16 16 0 0 1 11 12.8\" fill=\"none\" stroke=\"#2A5D9E\" stroke-width=\"1.6\" stroke-linecap=\"round\"/></g><line x1=\"70\" y1=\"100\" x2=\"296\" y2=\"100\" stroke=\"#2B2527\" stroke-width=\"1.6\"/><circle cx=\"84\" cy=\"100\" r=\"4.6\" fill=\"#2B2527\"/><text x=\"84\" y=\"88\" text-anchor=\"middle\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"600\" fill=\"#2A5D9E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">max</text><text x=\"84\" y=\"120\" text-anchor=\"middle\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"11.5\" font-weight=\"700\" fill=\"#2B2527\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">A</text><circle cx=\"183\" cy=\"100\" r=\"3.6\" fill=\"#2B2527\"/><text x=\"183\" y=\"88\" text-anchor=\"middle\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"600\" fill=\"#2A5D9E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">max</text><circle cx=\"282\" cy=\"100\" r=\"4.6\" fill=\"#2B2527\"/><text x=\"282\" y=\"88\" text-anchor=\"middle\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"600\" fill=\"#2A5D9E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">max</text><text x=\"282\" y=\"120\" text-anchor=\"middle\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"11.5\" font-weight=\"700\" fill=\"#2B2527\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">B</text></g></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från ett maximum till nästa ökar vägskillnaden med en våglängd</p><p>Från A till B är det två sådana steg.</p><div class=\"facit-matte\">\\[\\lambda=\\frac{0{,}18}{2}=0{,}090\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Ljudets hastighet: \\(v=f\\lambda\\), lös ut \\(f\\)</p><div class=\"facit-matte\">\\[f=\\frac{340}{0{,}090}\\approx3\\,800\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Våglängden är 0,090 m och frekvensen 3 800 Hz.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från ett maximum till nästa ökar vägskillnaden med en våglängd</p><p>Från A till B är det två sådana steg.</p><div class=\"facit-matte\">\\[\\lambda=\\frac{0{,}18}{2}=0{,}090\\ \\mathrm{m}=9{,}0\\ \\mathrm{cm}\\]</div></li><li><p class=\"facit-rubrik\">Ljudets hastighet: \\(v=f\\lambda\\), lös ut \\(f\\)</p><div class=\"facit-matte\">\\[f=\\frac{340}{0{,}090}\\approx3\\,800\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Våglängden är 9,0 cm och frekvensen 3 800 Hz.</p></div>",
     "familj": "Bestämma våglängd och frekvens",
     "formaga": [
       "begrepp",
@@ -12412,11 +12412,11 @@ window.BANK2 = [
     "familjNyckel": "interferens__interferens_fran_flera_kallor",
     "svarstyp": "flera_delar",
     "rättSvar": [
-      0.09,
+      9.0,
       3777.777777777778
     ],
     "tolerans": [
-      0.001,
+      0.1,
       38
     ],
     "självrättning": true,
@@ -12430,7 +12430,7 @@ window.BANK2 = [
       "numeriskt"
     ],
     "svarEnhet": [
-      "m",
+      "cm",
       "Hz"
     ],
     "svarsstruktur": "ordnad",
@@ -13629,7 +13629,7 @@ window.BANK2 = [
       },
       {
         "etikett": "b",
-        "t": "<p>Ett system för aktiv bullerdämpning skapar ett motljud med samma frekvens och amplitud som fläktljudet, men i motfas. Det betyder att när fläktljudet skickar ut en vågtopp skickar högtalaren samtidigt ut en vågdal, och tvärtom. Ljudets våglängd är 0,60 m.</p><span class=\"fig bred\"><svg aria-label=\"Principbild av aktiv bullerdämpning med huvudljud, motljud och en lyssnare.\" height=\"142\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" viewBox=\"4.400 66.000 431.200 98.686\" width=\"620\" xmlns=\"http://www.w3.org/2000/svg\"><title>Principbild av aktiv bullerdämpning med huvudljud, motljud och en lyssnare.</title><rect fill=\"#EDEEF1\" height=\"9\" width=\"396\" x=\"22\" y=\"150\"></rect><g transform=\"translate(75 98)\"><circle cx=\"0\" cy=\"0\" fill=\"#EDEEF1\" r=\"22\" stroke=\"#2B2527\" stroke-width=\"2\"></circle><path d=\"M-8,-8 Q0,-18 8,-8 M-8,8 Q0,18 8,8\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"2\"></path><text font-family=\"IBM Plex Mono\" font-size=\"12.86\" text-anchor=\"middle\" x=\"0\" y=\"39\">fläkt</text></g><g transform=\"translate(185 98)\"><rect fill=\"#EDEEF1\" height=\"50\" rx=\"3\" stroke=\"#2B2527\" stroke-width=\"2\" width=\"26\" x=\"-18\" y=\"-25\"></rect><polygon fill=\"#fff\" points=\"8,-13 27,-23 27,23 8,13\" stroke=\"#2B2527\" stroke-width=\"2\"></polygon><path d=\"M33,-14 Q47,0 33,14\" fill=\"none\" stroke=\"#2A5D9E\" stroke-width=\"1.8\"></path><path d=\"M39,-21 Q60,0 39,21\" fill=\"none\" stroke=\"#2A5D9E\" stroke-width=\"1.4\"></path><text fill=\"#2B2527\" font-family=\"IBM Plex Mono\" font-size=\"14.15\" font-weight=\"600\" text-anchor=\"middle\" x=\"0\" y=\"42\">motljud</text></g><g transform=\"translate(360 98)\"><path d=\"M2,-17 C-15,-17 -17,1 -8,8 C-2,13 -6,19 2,19 C10,19 11,10 8,5 C5,1 12,-3 8,-9 C6,-13 1,-12 -1,-8\" fill=\"#fff\" stroke=\"#2B2527\" stroke-linecap=\"round\" stroke-width=\"2\"></path><path d=\"M-1,-7 C5,-8 7,-2 3,2 C0,5 0,9 3,11\" fill=\"none\" stroke=\"#9A959C\" stroke-linecap=\"round\" stroke-width=\"1.5\"></path><text fill=\"#2B2527\" font-family=\"IBM Plex Mono\" font-size=\"14.15\" font-weight=\"600\" text-anchor=\"middle\" x=\"0\" y=\"38\">öra</text></g><path d=\"M100 90 Q135 65 160 90 T220 90 T280 90 T335 90\" fill=\"none\" stroke=\"#B43123\" stroke-width=\"2.3\"></path><path d=\"M212 108 Q245 133 275 108 T335 108\" fill=\"none\" stroke=\"#2A5D9E\" stroke-width=\"2.3\"></path></svg></span><div class=\"spel-en-del\"><p>Vad händer om motljudets väg i stället blir 0,30 m längre?</p></div>",
+        "t": "<p>Ett system för aktiv bullerdämpning skapar ett motljud med samma frekvens och amplitud som fläktljudet, men i motfas. Det betyder att när fläktljudet skickar ut en vågtopp skickar högtalaren samtidigt ut en vågdal, och tvärtom. Ljudets våglängd är 0,60 m.</p><span class=\"fig bred\"><svg aria-label=\"Principbild av aktiv bullerdämpning med huvudljud, motljud och en lyssnare.\" height=\"142\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" viewBox=\"4.400 66.000 431.200 98.686\" width=\"620\" xmlns=\"http://www.w3.org/2000/svg\"><title>Principbild av aktiv bullerdämpning med huvudljud, motljud och en lyssnare.</title><rect fill=\"#EDEEF1\" height=\"9\" width=\"396\" x=\"22\" y=\"150\"></rect><g transform=\"translate(75 98)\"><circle cx=\"0\" cy=\"0\" fill=\"#EDEEF1\" r=\"22\" stroke=\"#2B2527\" stroke-width=\"2\"></circle><path d=\"M-8,-8 Q0,-18 8,-8 M-8,8 Q0,18 8,8\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"2\"></path><text font-family=\"IBM Plex Mono\" font-size=\"12.86\" text-anchor=\"middle\" x=\"0\" y=\"39\">fläkt</text></g><g transform=\"translate(185 98)\"><rect fill=\"#EDEEF1\" height=\"50\" rx=\"3\" stroke=\"#2B2527\" stroke-width=\"2\" width=\"26\" x=\"-18\" y=\"-25\"></rect><polygon fill=\"#fff\" points=\"8,-13 27,-23 27,23 8,13\" stroke=\"#2B2527\" stroke-width=\"2\"></polygon><path d=\"M33,-14 Q47,0 33,14\" fill=\"none\" stroke=\"#2A5D9E\" stroke-width=\"1.8\"></path><path d=\"M39,-21 Q60,0 39,21\" fill=\"none\" stroke=\"#2A5D9E\" stroke-width=\"1.4\"></path><text fill=\"#2B2527\" font-family=\"IBM Plex Mono\" font-size=\"14.15\" font-weight=\"600\" text-anchor=\"middle\" x=\"0\" y=\"42\">motljud</text></g><g transform=\"translate(360 98)\"><path d=\"M2,-17 C-15,-17 -17,1 -8,8 C-2,13 -6,19 2,19 C10,19 11,10 8,5 C5,1 12,-3 8,-9 C6,-13 1,-12 -1,-8\" fill=\"#fff\" stroke=\"#2B2527\" stroke-linecap=\"round\" stroke-width=\"2\"></path><path d=\"M-1,-7 C5,-8 7,-2 3,2 C0,5 0,9 3,11\" fill=\"none\" stroke=\"#9A959C\" stroke-linecap=\"round\" stroke-width=\"1.5\"></path><text fill=\"#2B2527\" font-family=\"IBM Plex Mono\" font-size=\"14.15\" font-weight=\"600\" text-anchor=\"middle\" x=\"0\" y=\"38\">öra</text></g><path d=\"M100 90 Q135 65 160 90 T220 90 T280 90 T335 90\" fill=\"none\" stroke=\"#B43123\" stroke-width=\"2.3\"></path><path d=\"M212 108 Q245 133 275 108 T335 108\" fill=\"none\" stroke=\"#2A5D9E\" stroke-width=\"2.3\"></path></svg></span><div class=\"spel-en-del\"><p>Vad händer i en punkt där motljudets väg är 0,30 m längre än fläktljudets?</p></div>",
         "kgInstruktion": "Svara med maximum eller minimum.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför vägskillnaden med våglängden</p><div class=\"facit-matte\">\\[\\frac{\\Delta s}{\\lambda}=\\frac{0{,}30}{0{,}60}=0{,}5\\]</div><p>Motljudet kommer en halv våglängd senare. Då möts två vågtoppar, och ljuden förstärker varandra.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Punkten ligger i ett maximum.</p></div>",
         "ledtrad": "<p>Hur stor del av en våglängd är 0,30 m? Vad möter en vågtopp från fläkten då?</p>",
@@ -20354,7 +20354,7 @@ window.BANK2 = [
     "niva": "E",
     "typ": "kraft per meter vid olika vinklar",
     "poang": "(3/0/0)",
-    "t": "<p>En rak ledare med strömmen 6,40 A ligger i ett magnetfält med flödestätheten 0,90 T. Beräkna kraften per meter ledare.</p><ol type=\"a\"><li>Ledaren är vinkelrät mot fältet.</li><li>Ledaren bildar vinkeln 35,0° med fältet.</li><li>Ledaren är parallell med fältet.</li></ol>",
+    "t": "<p>En rak ledare med strömmen 6,40 A ligger i ett magnetfält med flödestätheten 0,90 T.</p><p>Beräkna kraften per meter ledare.</p><ol type=\"a\"><li>Ledaren är vinkelrät mot fältet.</li><li>Ledaren bildar vinkeln 35,0° med fältet.</li><li>Ledaren är parallell med fältet.</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kraften per meter ledare: \\(\\dfrac{F}{l}=BI\\sin\\alpha\\)</p><p>Vinkeln är 90°, och \\(\\sin90^\\circ=1\\).</p><div class=\"facit-matte\">\\[\\frac{F}{l}=0{,}90\\cdot6{,}40\\approx5{,}8\\ \\mathrm{N/m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kraften är 5,8 N per meter ledare.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kraften per meter ledare: \\(\\dfrac{F}{l}=BI\\sin\\alpha\\)</p><div class=\"facit-matte\">\\[\\frac{F}{l}=0{,}90\\cdot6{,}40\\cdot\\sin35{,}0^\\circ\\approx3{,}3\\ \\mathrm{N/m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kraften är 3,3 N per meter ledare.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kraften per meter ledare: \\(\\dfrac{F}{l}=BI\\sin\\alpha\\)</p><p>Vinkeln är 0°, och \\(\\sin0^\\circ=0\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kraften är 0 N per meter ledare.</p></div></div></div>",
     "id": "3.358",
     "miniräknare": true,
@@ -20393,12 +20393,12 @@ window.BANK2 = [
       "N/m"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>En rak ledare med strömmen 6,40 A ligger i ett magnetfält med flödestätheten 0,90 T. Beräkna kraften per meter ledare.</p>",
+    "spelIntro": "<p>En rak ledare med strömmen 6,40 A ligger i ett magnetfält med flödestätheten 0,90 T.</p>",
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "Ledaren är vinkelrät mot fältet.",
-        "t": "<p>En rak ledare med strömmen 6,40 A ligger i ett magnetfält med flödestätheten 0,90 T. Beräkna kraften per meter ledare.</p><p>Ledaren är vinkelrät mot fältet.</p>",
+        "fraga": "Ledaren är vinkelrät mot fältet. Beräkna kraften per meter ledare.",
+        "t": "<p>En rak ledare med strömmen 6,40 A ligger i ett magnetfält med flödestätheten 0,90 T.</p><p>Ledaren är vinkelrät mot fältet. Beräkna kraften per meter ledare.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kraften per meter ledare: \\(\\dfrac{F}{l}=BI\\sin\\alpha\\)</p><p>Vinkeln är 90°, och \\(\\sin90^\\circ=1\\).</p><div class=\"facit-matte\">\\[\\frac{F}{l}=0{,}90\\cdot6{,}40\\approx5{,}8\\ \\mathrm{N/m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kraften är 5,8 N per meter ledare.</p></div>",
         "ledtrad": "<p>Vilken vinkel bildar ledaren med fältet?</p>",
         "niva": "E",
@@ -20407,8 +20407,8 @@ window.BANK2 = [
       },
       {
         "etikett": "b",
-        "fraga": "Ledaren bildar vinkeln 35,0° med fältet.",
-        "t": "<p>En rak ledare med strömmen 6,40 A ligger i ett magnetfält med flödestätheten 0,90 T. Beräkna kraften per meter ledare.</p><p>Ledaren bildar vinkeln 35,0° med fältet.</p>",
+        "fraga": "Ledaren bildar vinkeln 35,0° med fältet. Beräkna kraften per meter ledare.",
+        "t": "<p>En rak ledare med strömmen 6,40 A ligger i ett magnetfält med flödestätheten 0,90 T.</p><p>Ledaren bildar vinkeln 35,0° med fältet. Beräkna kraften per meter ledare.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kraften per meter ledare: \\(\\dfrac{F}{l}=BI\\sin\\alpha\\)</p><div class=\"facit-matte\">\\[\\frac{F}{l}=0{,}90\\cdot6{,}40\\cdot\\sin35{,}0^\\circ\\approx3{,}3\\ \\mathrm{N/m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kraften är 3,3 N per meter ledare.</p></div>",
         "ledtrad": "<p>Hur beror kraften på vinkeln mellan ledaren och fältet?</p>",
         "niva": "E",
@@ -20417,8 +20417,8 @@ window.BANK2 = [
       },
       {
         "etikett": "c",
-        "fraga": "Ledaren är parallell med fältet.",
-        "t": "<p>En rak ledare med strömmen 6,40 A ligger i ett magnetfält med flödestätheten 0,90 T. Beräkna kraften per meter ledare.</p><p>Ledaren är parallell med fältet.</p>",
+        "fraga": "Ledaren är parallell med fältet. Beräkna kraften per meter ledare.",
+        "t": "<p>En rak ledare med strömmen 6,40 A ligger i ett magnetfält med flödestätheten 0,90 T.</p><p>Ledaren är parallell med fältet. Beräkna kraften per meter ledare.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kraften per meter ledare: \\(\\dfrac{F}{l}=BI\\sin\\alpha\\)</p><p>Vinkeln är 0°, och \\(\\sin0^\\circ=0\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kraften är 0 N per meter ledare.</p></div>",
         "ledtrad": "<p>Vad blir sinus för vinkeln när ledaren är parallell med fältet?</p>",
         "niva": "E",
@@ -24058,7 +24058,7 @@ window.BANK2 = [
     "typ": "avlänkning mellan plattor",
     "poang": "(3/1/0)",
     "t": "<p>En elektron med farten \\(3{,}00\\cdot10^6\\) m/s kommer in vinkelrätt mot ett homogent elektriskt fält mellan två plattor. Fältstyrkan är 114 N/C och plattorna är 5,0 cm långa.</p><p>Bortse från tyngdkraften.</p><ol type=\"a\"><li>Hur lång tid är elektronen i fältet?</li><li>Vilken acceleration får elektronen vinkelrätt mot plattorna?</li><li>Hur långt har elektronen avlänkats när den lämnar fältet?</li><li>Hur stor vinkel bildar hastigheten med ursprungsriktningen efter fältet?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Längs plattorna är hastigheten konstant: \\(t=\\dfrac{s}{v}\\)</p><div class=\"facit-matte\">\\[t=\\frac{0{,}050}{3{,}00\\cdot10^6}\\approx1{,}7\\cdot10^{-8}\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elektronen är i fältet i 1,7·10⁻⁸ s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kraftekvationen med den elektriska kraften: \\(eE=ma\\), lös ut \\(a\\)</p><div class=\"facit-matte\">\\[a=\\frac{1{,}602\\cdot10^{-19}\\cdot114}{9{,}109\\cdot10^{-31}}\\approx2{,}00\\cdot10^{13}\\ \\mathrm{m/s^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Accelerationen är 2,0·10¹³ m/s².</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Längs plattorna är hastigheten konstant: \\(t=\\dfrac{s}{v}\\)</p><div class=\"facit-matte\">\\[t=\\frac{0{,}050}{3{,}00\\cdot10^6}\\approx1{,}667\\cdot10^{-8}\\ \\mathrm{s}\\]</div></li><li><p class=\"facit-rubrik\">Kraftekvationen med den elektriska kraften: \\(eE=ma\\), lös ut \\(a\\)</p><div class=\"facit-matte\">\\[a=\\frac{1{,}602\\cdot10^{-19}\\cdot114}{9{,}109\\cdot10^{-31}}\\approx2{,}005\\cdot10^{13}\\ \\mathrm{m/s^2}\\]</div></li><li><p class=\"facit-rubrik\">Avlänkningen: \\(y=\\dfrac{at^2}{2}\\)</p><div class=\"facit-matte\">\\[y=\\frac{2{,}005\\cdot10^{13}\\cdot(1{,}667\\cdot10^{-8})^2}{2}\\approx2{,}8\\cdot10^{-3}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elektronen har avlänkats 0,0028 m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Längs plattorna är hastigheten konstant: \\(t=\\dfrac{s}{v}\\)</p><div class=\"facit-matte\">\\[t=\\frac{0{,}050}{3{,}00\\cdot10^6}\\approx1{,}667\\cdot10^{-8}\\ \\mathrm{s}\\]</div></li><li><p class=\"facit-rubrik\">Kraftekvationen med den elektriska kraften: \\(eE=ma\\), lös ut \\(a\\)</p><div class=\"facit-matte\">\\[a=\\frac{1{,}602\\cdot10^{-19}\\cdot114}{9{,}109\\cdot10^{-31}}\\approx2{,}005\\cdot10^{13}\\ \\mathrm{m/s^2}\\]</div></li><li><p class=\"facit-rubrik\">Hastigheten vinkelrätt mot plattorna: \\(v_y=at\\)</p><div class=\"facit-matte\">\\[v_y=2{,}005\\cdot10^{13}\\cdot1{,}667\\cdot10^{-8}\\approx3{,}34\\cdot10^5\\ \\mathrm{m/s}\\]</div></li><li><p class=\"facit-rubrik\">Vinkeln: \\(\\tan\\alpha=\\dfrac{v_y}{v_x}\\)</p><div class=\"facit-matte\">\\[\\tan\\alpha=\\frac{3{,}34\\cdot10^5}{3{,}00\\cdot10^6}\\approx0{,}111\\]</div><div class=\"facit-matte\">\\[\\alpha\\approx6{,}4^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vinkeln är 6,4°.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Längs plattorna är hastigheten konstant: \\(t=\\dfrac{s}{v}\\)</p><div class=\"facit-matte\">\\[t=\\frac{0{,}050}{3{,}00\\cdot10^6}\\approx1{,}7\\cdot10^{-8}\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elektronen är i fältet i 1,7·10⁻⁸ s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kraftekvationen med den elektriska kraften: \\(eE=ma\\), lös ut \\(a\\)</p><div class=\"facit-matte\">\\[a=\\frac{1{,}602\\cdot10^{-19}\\cdot114}{9{,}109\\cdot10^{-31}}\\approx2{,}00\\cdot10^{13}\\ \\mathrm{m/s^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Accelerationen är 2,0·10¹³ m/s².</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Längs plattorna är hastigheten konstant: \\(t=\\dfrac{s}{v}\\)</p><div class=\"facit-matte\">\\[t=\\frac{0{,}050}{3{,}00\\cdot10^6}\\approx1{,}667\\cdot10^{-8}\\ \\mathrm{s}\\]</div></li><li><p class=\"facit-rubrik\">Kraftekvationen med den elektriska kraften: \\(eE=ma\\), lös ut \\(a\\)</p><div class=\"facit-matte\">\\[a=\\frac{1{,}602\\cdot10^{-19}\\cdot114}{9{,}109\\cdot10^{-31}}\\approx2{,}005\\cdot10^{13}\\ \\mathrm{m/s^2}\\]</div></li><li><p class=\"facit-rubrik\">Avlänkningen: \\(y=\\dfrac{at^2}{2}\\)</p><div class=\"facit-matte\">\\[y=\\frac{2{,}005\\cdot10^{13}\\cdot(1{,}667\\cdot10^{-8})^2}{2}\\approx2{,}8\\cdot10^{-3}\\ \\mathrm{m}=2{,}8\\ \\mathrm{mm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elektronen har avlänkats 2,8 mm.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Längs plattorna är hastigheten konstant: \\(t=\\dfrac{s}{v}\\)</p><div class=\"facit-matte\">\\[t=\\frac{0{,}050}{3{,}00\\cdot10^6}\\approx1{,}667\\cdot10^{-8}\\ \\mathrm{s}\\]</div></li><li><p class=\"facit-rubrik\">Kraftekvationen med den elektriska kraften: \\(eE=ma\\), lös ut \\(a\\)</p><div class=\"facit-matte\">\\[a=\\frac{1{,}602\\cdot10^{-19}\\cdot114}{9{,}109\\cdot10^{-31}}\\approx2{,}005\\cdot10^{13}\\ \\mathrm{m/s^2}\\]</div></li><li><p class=\"facit-rubrik\">Hastigheten vinkelrätt mot plattorna: \\(v_y=at\\)</p><div class=\"facit-matte\">\\[v_y=2{,}005\\cdot10^{13}\\cdot1{,}667\\cdot10^{-8}\\approx3{,}34\\cdot10^5\\ \\mathrm{m/s}\\]</div></li><li><p class=\"facit-rubrik\">Vinkeln: \\(\\tan\\alpha=\\dfrac{v_y}{v_x}\\)</p><div class=\"facit-matte\">\\[\\tan\\alpha=\\frac{3{,}34\\cdot10^5}{3{,}00\\cdot10^6}\\approx0{,}111\\]</div><div class=\"facit-matte\">\\[\\alpha\\approx6{,}4^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vinkeln är 6,4°.</p></div></div></div>",
     "id": "3.336",
     "miniräknare": true,
     "geogebra": false,
@@ -24067,13 +24067,13 @@ window.BANK2 = [
     "rättSvar": [
       1.6666666666666667e-08,
       20049182127566.145,
-      0.0027846086288286316,
+      2.78460862883,
       6.355655522663501
     ],
     "tolerans": [
       5.1e-10,
       510000000000.0,
-      5.1e-05,
+      0.051,
       0.0953
     ],
     "självrättning": true,
@@ -24097,7 +24097,7 @@ window.BANK2 = [
     "svarEnhet": [
       "s",
       "m/s²",
-      "m",
+      "mm",
       "°"
     ],
     "spelDelning": "deluppgifter",
@@ -24127,7 +24127,7 @@ window.BANK2 = [
         "etikett": "c",
         "fraga": "Hur långt har elektronen avlänkats när den lämnar fältet?",
         "t": "<p>En elektron med farten \\(3{,}00\\cdot10^6\\) m/s kommer in vinkelrätt mot ett homogent elektriskt fält mellan två plattor. Fältstyrkan är 114 N/C och plattorna är 5,0 cm långa.</p><p>Bortse från tyngdkraften.</p><p>Hur långt har elektronen avlänkats när den lämnar fältet?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Längs plattorna är hastigheten konstant: \\(t=\\dfrac{s}{v}\\)</p><div class=\"facit-matte\">\\[t=\\frac{0{,}050}{3{,}00\\cdot10^6}\\approx1{,}667\\cdot10^{-8}\\ \\mathrm{s}\\]</div></li><li><p class=\"facit-rubrik\">Kraftekvationen med den elektriska kraften: \\(eE=ma\\), lös ut \\(a\\)</p><div class=\"facit-matte\">\\[a=\\frac{1{,}602\\cdot10^{-19}\\cdot114}{9{,}109\\cdot10^{-31}}\\approx2{,}005\\cdot10^{13}\\ \\mathrm{m/s^2}\\]</div></li><li><p class=\"facit-rubrik\">Avlänkningen: \\(y=\\dfrac{at^2}{2}\\)</p><div class=\"facit-matte\">\\[y=\\frac{2{,}005\\cdot10^{13}\\cdot(1{,}667\\cdot10^{-8})^2}{2}\\approx2{,}8\\cdot10^{-3}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elektronen har avlänkats 0,0028 m.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Längs plattorna är hastigheten konstant: \\(t=\\dfrac{s}{v}\\)</p><div class=\"facit-matte\">\\[t=\\frac{0{,}050}{3{,}00\\cdot10^6}\\approx1{,}667\\cdot10^{-8}\\ \\mathrm{s}\\]</div></li><li><p class=\"facit-rubrik\">Kraftekvationen med den elektriska kraften: \\(eE=ma\\), lös ut \\(a\\)</p><div class=\"facit-matte\">\\[a=\\frac{1{,}602\\cdot10^{-19}\\cdot114}{9{,}109\\cdot10^{-31}}\\approx2{,}005\\cdot10^{13}\\ \\mathrm{m/s^2}\\]</div></li><li><p class=\"facit-rubrik\">Avlänkningen: \\(y=\\dfrac{at^2}{2}\\)</p><div class=\"facit-matte\">\\[y=\\frac{2{,}005\\cdot10^{13}\\cdot(1{,}667\\cdot10^{-8})^2}{2}\\approx2{,}8\\cdot10^{-3}\\ \\mathrm{m}=2{,}8\\ \\mathrm{mm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elektronen har avlänkats 2,8 mm.</p></div>",
         "ledtrad": "<p>Hur länge är elektronen i fältet, och vilken acceleration har den?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
@@ -24222,18 +24222,18 @@ window.BANK2 = [
     "typ": "fältstyrka ur spänning",
     "poang": "(1/2/0)",
     "t": "<p>Två plattor 2,0 cm från varandra har spänningen 90 V. En elektron kommer in vinkelrätt mot fältet, mitt mellan plattorna, med farten \\(1{,}0\\cdot10^7\\) m/s. Plattorna är 5,0 cm långa.</p><p>Bortse från elektronens tyngdkraft.</p><ol type=\"a\"><li>Hur mycket har elektronen avlänkats när den lämnar fältet?</li><li>Bestäm vinkeln mellan hastigheten och ursprungsriktningen efter fältet.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Längs plattorna är hastigheten konstant: \\(t=\\dfrac{s}{v}\\)</p><div class=\"facit-matte\">\\[t=\\frac{0{,}050}{1{,}0\\cdot10^7}=5{,}0\\cdot10^{-9}\\ \\mathrm{s}\\]</div></li><li><p class=\"facit-rubrik\">Homogent fält mellan plattor: \\(E=\\dfrac{U}{d}\\)</p><div class=\"facit-matte\">\\[E=\\frac{90}{0{,}020}=4500\\ \\mathrm{V/m}\\]</div></li><li><p class=\"facit-rubrik\">Kraftekvationen med den elektriska kraften: \\(eE=ma\\), lös ut \\(a\\)</p><div class=\"facit-matte\">\\[a=\\frac{1{,}602\\cdot10^{-19}\\cdot4500}{9{,}109\\cdot10^{-31}}\\approx7{,}91\\cdot10^{14}\\ \\mathrm{m/s^2}\\]</div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avlänkningen: \\(y=\\dfrac{at^2}{2}\\)</p><div class=\"facit-matte\">\\[y=\\frac{7{,}91\\cdot10^{14}\\cdot(5{,}0\\cdot10^{-9})^2}{2}\\approx9{,}9\\cdot10^{-3}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elektronen har avlänkats 0,0099 m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hastigheten vinkelrätt mot plattorna: \\(v_y=at\\)</p><div class=\"facit-matte\">\\[v_y=7{,}91\\cdot10^{14}\\cdot5{,}0\\cdot10^{-9}\\approx3{,}96\\cdot10^6\\ \\mathrm{m/s}\\]</div></li><li><p class=\"facit-rubrik\">Vinkeln: \\(\\tan\\alpha=\\dfrac{v_y}{v_x}\\)</p><div class=\"facit-matte\">\\[\\tan\\alpha=\\frac{3{,}96\\cdot10^6}{1{,}0\\cdot10^7}=0{,}396\\]</div><div class=\"facit-matte\">\\[\\alpha\\approx22^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vinkeln är 22°.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Längs plattorna är hastigheten konstant: \\(t=\\dfrac{s}{v}\\)</p><div class=\"facit-matte\">\\[t=\\frac{0{,}050}{1{,}0\\cdot10^7}=5{,}0\\cdot10^{-9}\\ \\mathrm{s}\\]</div></li><li><p class=\"facit-rubrik\">Homogent fält mellan plattor: \\(E=\\dfrac{U}{d}\\)</p><div class=\"facit-matte\">\\[E=\\frac{90}{0{,}020}=4500\\ \\mathrm{V/m}\\]</div></li><li><p class=\"facit-rubrik\">Kraftekvationen med den elektriska kraften: \\(eE=ma\\), lös ut \\(a\\)</p><div class=\"facit-matte\">\\[a=\\frac{1{,}602\\cdot10^{-19}\\cdot4500}{9{,}109\\cdot10^{-31}}\\approx7{,}91\\cdot10^{14}\\ \\mathrm{m/s^2}\\]</div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avlänkningen: \\(y=\\dfrac{at^2}{2}\\)</p><div class=\"facit-matte\">\\[y=\\frac{7{,}91\\cdot10^{14}\\cdot(5{,}0\\cdot10^{-9})^2}{2}\\approx9{,}9\\cdot10^{-3}\\ \\mathrm{m}=9{,}9\\ \\mathrm{mm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elektronen har avlänkats 9,9 mm.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hastigheten vinkelrätt mot plattorna: \\(v_y=at\\)</p><div class=\"facit-matte\">\\[v_y=7{,}91\\cdot10^{14}\\cdot5{,}0\\cdot10^{-9}\\approx3{,}96\\cdot10^6\\ \\mathrm{m/s}\\]</div></li><li><p class=\"facit-rubrik\">Vinkeln: \\(\\tan\\alpha=\\dfrac{v_y}{v_x}\\)</p><div class=\"facit-matte\">\\[\\tan\\alpha=\\frac{3{,}96\\cdot10^6}{1{,}0\\cdot10^7}=0{,}396\\]</div><div class=\"facit-matte\">\\[\\alpha\\approx22^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vinkeln är 22°.</p></div></div></div>",
     "id": "3.338",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Laddningar som accelereras och böjs av i elektriska fält",
     "svarstyp": "flera_delar",
     "rättSvar": [
-      0.009892688549785927,
+      9.89268854979,
       21.589079167944597
     ],
     "tolerans": [
-      0.000148,
+      0.148,
       0.51
     ],
     "självrättning": true,
@@ -24251,7 +24251,7 @@ window.BANK2 = [
       "b"
     ],
     "svarEnhet": [
-      "m",
+      "mm",
       "°"
     ],
     "spelDelning": "deluppgifter",
@@ -24261,7 +24261,7 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "Hur mycket har elektronen avlänkats när den lämnar fältet?",
         "t": "<p>Två plattor 2,0 cm från varandra har spänningen 90 V. En elektron kommer in vinkelrätt mot fältet, mitt mellan plattorna, med farten \\(1{,}0\\cdot10^7\\) m/s. Plattorna är 5,0 cm långa.</p><p>Bortse från elektronens tyngdkraft.</p><p>Hur mycket har elektronen avlänkats när den lämnar fältet?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Längs plattorna är hastigheten konstant: \\(t=\\dfrac{s}{v}\\)</p><div class=\"facit-matte\">\\[t=\\frac{0{,}050}{1{,}0\\cdot10^7}=5{,}0\\cdot10^{-9}\\ \\mathrm{s}\\]</div></li><li><p class=\"facit-rubrik\">Homogent fält mellan plattor: \\(E=\\dfrac{U}{d}\\)</p><div class=\"facit-matte\">\\[E=\\frac{90}{0{,}020}=4500\\ \\mathrm{V/m}\\]</div></li><li><p class=\"facit-rubrik\">Kraftekvationen med den elektriska kraften: \\(eE=ma\\), lös ut \\(a\\)</p><div class=\"facit-matte\">\\[a=\\frac{1{,}602\\cdot10^{-19}\\cdot4500}{9{,}109\\cdot10^{-31}}\\approx7{,}91\\cdot10^{14}\\ \\mathrm{m/s^2}\\]</div></li><li><p class=\"facit-rubrik\">Avlänkningen: \\(y=\\dfrac{at^2}{2}\\)</p><div class=\"facit-matte\">\\[y=\\frac{7{,}91\\cdot10^{14}\\cdot(5{,}0\\cdot10^{-9})^2}{2}\\approx9{,}9\\cdot10^{-3}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elektronen har avlänkats 0,0099 m.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Längs plattorna är hastigheten konstant: \\(t=\\dfrac{s}{v}\\)</p><div class=\"facit-matte\">\\[t=\\frac{0{,}050}{1{,}0\\cdot10^7}=5{,}0\\cdot10^{-9}\\ \\mathrm{s}\\]</div></li><li><p class=\"facit-rubrik\">Homogent fält mellan plattor: \\(E=\\dfrac{U}{d}\\)</p><div class=\"facit-matte\">\\[E=\\frac{90}{0{,}020}=4500\\ \\mathrm{V/m}\\]</div></li><li><p class=\"facit-rubrik\">Kraftekvationen med den elektriska kraften: \\(eE=ma\\), lös ut \\(a\\)</p><div class=\"facit-matte\">\\[a=\\frac{1{,}602\\cdot10^{-19}\\cdot4500}{9{,}109\\cdot10^{-31}}\\approx7{,}91\\cdot10^{14}\\ \\mathrm{m/s^2}\\]</div></li><li><p class=\"facit-rubrik\">Avlänkningen: \\(y=\\dfrac{at^2}{2}\\)</p><div class=\"facit-matte\">\\[y=\\frac{7{,}91\\cdot10^{14}\\cdot(5{,}0\\cdot10^{-9})^2}{2}\\approx9{,}9\\cdot10^{-3}\\ \\mathrm{m}=9{,}9\\ \\mathrm{mm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elektronen har avlänkats 9,9 mm.</p></div>",
         "ledtrad": "<p>Hur stor är fältstyrkan mellan plattorna? Vilken acceleration får elektronen?</p>",
         "niva": "C",
         "poang": "(1/1/0)",
@@ -24289,18 +24289,18 @@ window.BANK2 = [
     "typ": "proton mellan plattor",
     "poang": "(1/2/0)",
     "t": "<p>En proton skjuts in vinkelrätt mot fältet, mitt mellan två plattor med farten \\(1{,}5\\cdot10^7\\) m/s. Plattorna är 12,0 cm långa och fältstyrkan är \\(4{,}0\\cdot10^5\\) N/C.</p><p>Bortse från protonens tyngdkraft.</p><ol type=\"a\"><li>Hur mycket har protonen avlänkats när den lämnar fältet?</li><li>Hur stor blir avlänkningsvinkeln?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Längs plattorna är hastigheten konstant: \\(t=\\dfrac{s}{v}\\)</p><div class=\"facit-matte\">\\[t=\\frac{0{,}120}{1{,}5\\cdot10^7}=8{,}0\\cdot10^{-9}\\ \\mathrm{s}\\]</div></li><li><p class=\"facit-rubrik\">Kraftekvationen med den elektriska kraften: \\(eE=ma\\), lös ut \\(a\\)</p><div class=\"facit-matte\">\\[a=\\frac{1{,}602\\cdot10^{-19}\\cdot4{,}0\\cdot10^5}{1{,}673\\cdot10^{-27}}\\approx3{,}83\\cdot10^{13}\\ \\mathrm{m/s^2}\\]</div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avlänkningen: \\(y=\\dfrac{at^2}{2}\\)</p><div class=\"facit-matte\">\\[y=\\frac{3{,}83\\cdot10^{13}\\cdot(8{,}0\\cdot10^{-9})^2}{2}\\approx1{,}2\\cdot10^{-3}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Protonen har avlänkats 0,0012 m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hastigheten vinkelrätt mot plattorna: \\(v_y=at\\)</p><div class=\"facit-matte\">\\[v_y=3{,}83\\cdot10^{13}\\cdot8{,}0\\cdot10^{-9}\\approx3{,}06\\cdot10^5\\ \\mathrm{m/s}\\]</div></li><li><p class=\"facit-rubrik\">Vinkeln: \\(\\tan\\alpha=\\dfrac{v_y}{v_x}\\)</p><div class=\"facit-matte\">\\[\\tan\\alpha=\\frac{3{,}06\\cdot10^5}{1{,}5\\cdot10^7}=0{,}0204\\]</div><div class=\"facit-matte\">\\[\\alpha\\approx1{,}2^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avlänkningsvinkeln är 1,2°.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Längs plattorna är hastigheten konstant: \\(t=\\dfrac{s}{v}\\)</p><div class=\"facit-matte\">\\[t=\\frac{0{,}120}{1{,}5\\cdot10^7}=8{,}0\\cdot10^{-9}\\ \\mathrm{s}\\]</div></li><li><p class=\"facit-rubrik\">Kraftekvationen med den elektriska kraften: \\(eE=ma\\), lös ut \\(a\\)</p><div class=\"facit-matte\">\\[a=\\frac{1{,}602\\cdot10^{-19}\\cdot4{,}0\\cdot10^5}{1{,}673\\cdot10^{-27}}\\approx3{,}83\\cdot10^{13}\\ \\mathrm{m/s^2}\\]</div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avlänkningen: \\(y=\\dfrac{at^2}{2}\\)</p><div class=\"facit-matte\">\\[y=\\frac{3{,}83\\cdot10^{13}\\cdot(8{,}0\\cdot10^{-9})^2}{2}\\approx1{,}2\\cdot10^{-3}\\ \\mathrm{m}=1{,}2\\ \\mathrm{mm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Protonen har avlänkats 1,2 mm.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hastigheten vinkelrätt mot plattorna: \\(v_y=at\\)</p><div class=\"facit-matte\">\\[v_y=3{,}83\\cdot10^{13}\\cdot8{,}0\\cdot10^{-9}\\approx3{,}06\\cdot10^5\\ \\mathrm{m/s}\\]</div></li><li><p class=\"facit-rubrik\">Vinkeln: \\(\\tan\\alpha=\\dfrac{v_y}{v_x}\\)</p><div class=\"facit-matte\">\\[\\tan\\alpha=\\frac{3{,}06\\cdot10^5}{1{,}5\\cdot10^7}=0{,}0204\\]</div><div class=\"facit-matte\">\\[\\alpha\\approx1{,}2^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avlänkningsvinkeln är 1,2°.</p></div></div></div>",
     "id": "3.339",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Laddningar som accelereras och böjs av i elektriska fält",
     "svarstyp": "flera_delar",
     "rättSvar": [
-      0.0012256784219964135,
+      1.225678422,
       1.170273909198109
     ],
     "tolerans": [
-      5.1e-05,
+      0.051,
       0.051
     ],
     "självrättning": true,
@@ -24318,7 +24318,7 @@ window.BANK2 = [
       "b"
     ],
     "svarEnhet": [
-      "m",
+      "mm",
       "°"
     ],
     "spelDelning": "deluppgifter",
@@ -24328,7 +24328,7 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "Hur mycket har protonen avlänkats när den lämnar fältet?",
         "t": "<p>En proton skjuts in vinkelrätt mot fältet, mitt mellan två plattor med farten \\(1{,}5\\cdot10^7\\) m/s. Plattorna är 12,0 cm långa och fältstyrkan är \\(4{,}0\\cdot10^5\\) N/C.</p><p>Bortse från protonens tyngdkraft.</p><p>Hur mycket har protonen avlänkats när den lämnar fältet?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Längs plattorna är hastigheten konstant: \\(t=\\dfrac{s}{v}\\)</p><div class=\"facit-matte\">\\[t=\\frac{0{,}120}{1{,}5\\cdot10^7}=8{,}0\\cdot10^{-9}\\ \\mathrm{s}\\]</div></li><li><p class=\"facit-rubrik\">Kraftekvationen med den elektriska kraften: \\(eE=ma\\), lös ut \\(a\\)</p><div class=\"facit-matte\">\\[a=\\frac{1{,}602\\cdot10^{-19}\\cdot4{,}0\\cdot10^5}{1{,}673\\cdot10^{-27}}\\approx3{,}83\\cdot10^{13}\\ \\mathrm{m/s^2}\\]</div></li><li><p class=\"facit-rubrik\">Avlänkningen: \\(y=\\dfrac{at^2}{2}\\)</p><div class=\"facit-matte\">\\[y=\\frac{3{,}83\\cdot10^{13}\\cdot(8{,}0\\cdot10^{-9})^2}{2}\\approx1{,}2\\cdot10^{-3}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Protonen har avlänkats 0,0012 m.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Längs plattorna är hastigheten konstant: \\(t=\\dfrac{s}{v}\\)</p><div class=\"facit-matte\">\\[t=\\frac{0{,}120}{1{,}5\\cdot10^7}=8{,}0\\cdot10^{-9}\\ \\mathrm{s}\\]</div></li><li><p class=\"facit-rubrik\">Kraftekvationen med den elektriska kraften: \\(eE=ma\\), lös ut \\(a\\)</p><div class=\"facit-matte\">\\[a=\\frac{1{,}602\\cdot10^{-19}\\cdot4{,}0\\cdot10^5}{1{,}673\\cdot10^{-27}}\\approx3{,}83\\cdot10^{13}\\ \\mathrm{m/s^2}\\]</div></li><li><p class=\"facit-rubrik\">Avlänkningen: \\(y=\\dfrac{at^2}{2}\\)</p><div class=\"facit-matte\">\\[y=\\frac{3{,}83\\cdot10^{13}\\cdot(8{,}0\\cdot10^{-9})^2}{2}\\approx1{,}2\\cdot10^{-3}\\ \\mathrm{m}=1{,}2\\ \\mathrm{mm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Protonen har avlänkats 1,2 mm.</p></div>",
         "ledtrad": "<p>Hur länge är protonen i fältet? Vilken acceleration får den?</p>",
         "niva": "C",
         "poang": "(1/1/0)",
@@ -24382,14 +24382,14 @@ window.BANK2 = [
     "typ": "avlänkning i tv-rör",
     "poang": "(2/0/0)",
     "t": "<p>I ett tv-rör passerar elektroner med farten \\(2{,}7\\cdot10^6\\) m/s vinkelrätt mot fältet mellan två 3,0 cm långa plattor där fältstyrkan är 1,0 kV/m. Hur långt åt sidan har elektronerna förflyttats när de lämnar plattorna?</p><p>Bortse från elektronernas tyngdkraft.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Längs plattorna är hastigheten konstant: \\(t=\\dfrac{s}{v}\\)</p><div class=\"facit-matte\">\\[t=\\frac{0{,}030}{2{,}7\\cdot10^6}\\approx1{,}11\\cdot10^{-8}\\ \\mathrm{s}\\]</div></li><li><p class=\"facit-rubrik\">Kraftekvationen med den elektriska kraften: \\(eE=ma\\), lös ut \\(a\\)</p><div class=\"facit-matte\">\\[a=\\frac{1{,}602\\cdot10^{-19}\\cdot1000}{9{,}109\\cdot10^{-31}}\\approx1{,}76\\cdot10^{14}\\ \\mathrm{m/s^2}\\]</div></li><li><p class=\"facit-rubrik\">Avlänkningen: \\(y=\\dfrac{at^2}{2}\\)</p><div class=\"facit-matte\">\\[y=\\frac{1{,}76\\cdot10^{14}\\cdot(1{,}11\\cdot10^{-8})^2}{2}\\approx0{,}011\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elektronerna har förflyttats 0,011 m åt sidan.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Längs plattorna är hastigheten konstant: \\(t=\\dfrac{s}{v}\\)</p><div class=\"facit-matte\">\\[t=\\frac{0{,}030}{2{,}7\\cdot10^6}\\approx1{,}11\\cdot10^{-8}\\ \\mathrm{s}\\]</div></li><li><p class=\"facit-rubrik\">Kraftekvationen med den elektriska kraften: \\(eE=ma\\), lös ut \\(a\\)</p><div class=\"facit-matte\">\\[a=\\frac{1{,}602\\cdot10^{-19}\\cdot1000}{9{,}109\\cdot10^{-31}}\\approx1{,}76\\cdot10^{14}\\ \\mathrm{m/s^2}\\]</div></li><li><p class=\"facit-rubrik\">Avlänkningen: \\(y=\\dfrac{at^2}{2}\\)</p><div class=\"facit-matte\">\\[y=\\frac{1{,}76\\cdot10^{14}\\cdot(1{,}11\\cdot10^{-8})^2}{2}\\approx0{,}011\\ \\mathrm{m}=1{,}1\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elektronerna har förflyttats 1,1 cm åt sidan.</p></div>",
     "id": "3.341",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Laddningar som accelereras och böjs av i elektriska fält",
     "svarstyp": "numeriskt",
-    "rättSvar": 0.010856173991534624,
-    "tolerans": 0.00051,
+    "rättSvar": 1.08561739915,
+    "tolerans": 0.051,
     "självrättning": true,
     "formaga": [
       "procedur",
@@ -24398,7 +24398,7 @@ window.BANK2 = [
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Hur länge är elektronerna mellan plattorna? Vilken acceleration får de?</p>",
     "traningsniva": 3,
-    "svarEnhet": "m",
+    "svarEnhet": "cm",
     "familjNyckel": "kast_elfalt__laddningar_som_accelereras_och_bojs_av_i_elektriska_falt"
   },
   {
@@ -24459,7 +24459,7 @@ window.BANK2 = [
     "typ": "elektron träffar platta",
     "poang": "(1/2/0)",
     "t": "<p>En elektron skjuts in med 2,0 Mm/s mitt mellan två plattor som är 3,00 cm från varandra. Fältstyrkan är 5,5 kV/m och elektronen träffar den övre plattan.</p><p>Bortse från tyngdkraften.</p><ol type=\"a\"><li>Hur stor är elektronens acceleration?</li><li>Hur lång tid tar det innan den träffar plattan?</li><li>Hur långt har den hunnit längs plattorna då?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kraftekvationen med den elektriska kraften: \\(eE=ma\\), lös ut \\(a\\)</p><div class=\"facit-matte\">\\[a=\\frac{1{,}602\\cdot10^{-19}\\cdot5500}{9{,}109\\cdot10^{-31}}\\approx9{,}67\\cdot10^{14}\\ \\mathrm{m/s^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Accelerationen är 9,7·10¹⁴ m/s².</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avlänkningen är halva plattavståndet: \\(y=\\dfrac{at^2}{2}\\), lös ut \\(t\\)</p><div class=\"facit-matte\">\\[t=\\sqrt{\\frac{2\\cdot0{,}0150}{9{,}67\\cdot10^{14}}}\\approx5{,}6\\cdot10^{-9}\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det tar 5,6·10⁻⁹ s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avlänkningen är halva plattavståndet: \\(y=\\dfrac{at^2}{2}\\), lös ut \\(t\\)</p><div class=\"facit-matte\">\\[t=\\sqrt{\\frac{2\\cdot0{,}0150}{9{,}67\\cdot10^{14}}}\\approx5{,}57\\cdot10^{-9}\\ \\mathrm{s}\\]</div></li><li><p class=\"facit-rubrik\">Längs plattorna är hastigheten konstant: \\(s=vt\\)</p><div class=\"facit-matte\">\\[s=2{,}0\\cdot10^6\\cdot5{,}57\\cdot10^{-9}\\approx0{,}011\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elektronen har hunnit 0,011 m.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kraftekvationen med den elektriska kraften: \\(eE=ma\\), lös ut \\(a\\)</p><div class=\"facit-matte\">\\[a=\\frac{1{,}602\\cdot10^{-19}\\cdot5500}{9{,}109\\cdot10^{-31}}\\approx9{,}67\\cdot10^{14}\\ \\mathrm{m/s^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Accelerationen är 9,7·10¹⁴ m/s².</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avlänkningen är halva plattavståndet: \\(y=\\dfrac{at^2}{2}\\), lös ut \\(t\\)</p><div class=\"facit-matte\">\\[t=\\sqrt{\\frac{2\\cdot0{,}0150}{9{,}67\\cdot10^{14}}}\\approx5{,}6\\cdot10^{-9}\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det tar 5,6·10⁻⁹ s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avlänkningen är halva plattavståndet: \\(y=\\dfrac{at^2}{2}\\), lös ut \\(t\\)</p><div class=\"facit-matte\">\\[t=\\sqrt{\\frac{2\\cdot0{,}0150}{9{,}67\\cdot10^{14}}}\\approx5{,}57\\cdot10^{-9}\\ \\mathrm{s}\\]</div></li><li><p class=\"facit-rubrik\">Längs plattorna är hastigheten konstant: \\(s=vt\\)</p><div class=\"facit-matte\">\\[s=2{,}0\\cdot10^6\\cdot5{,}57\\cdot10^{-9}\\approx0{,}011\\ \\mathrm{m}=1{,}1\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elektronen har hunnit 1,1 cm.</p></div></div></div>",
     "id": "3.344",
     "miniräknare": true,
     "geogebra": false,
@@ -24468,12 +24468,12 @@ window.BANK2 = [
     "rättSvar": [
       967285102645735.0,
       5.56907898937712e-09,
-      0.01113815797875424
+      1.11381579788
     ],
     "tolerans": [
       14500000000000.0,
       8.35e-11,
-      0.000167
+      0.0167
     ],
     "självrättning": true,
     "formaga": [
@@ -24494,7 +24494,7 @@ window.BANK2 = [
     "svarEnhet": [
       "m/s²",
       "s",
-      "m"
+      "cm"
     ],
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>En elektron skjuts in med 2,0 Mm/s mitt mellan två plattor som är 3,00 cm från varandra. Fältstyrkan är 5,5 kV/m och elektronen träffar den övre plattan.</p><p>Bortse från tyngdkraften.</p>",
@@ -24521,9 +24521,9 @@ window.BANK2 = [
       },
       {
         "etikett": "c",
-        "fraga": "Hur långt har den hunnit längs plattorna då?",
-        "t": "<p>En elektron skjuts in med 2,0 Mm/s mitt mellan två plattor som är 3,00 cm från varandra. Fältstyrkan är 5,5 kV/m och elektronen träffar den övre plattan.</p><p>Bortse från tyngdkraften.</p><p>Hur långt har den hunnit längs plattorna då?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kraftekvationen med den elektriska kraften: \\(eE=ma\\), lös ut \\(a\\)</p><div class=\"facit-matte\">\\[a=\\frac{1{,}602\\cdot10^{-19}\\cdot5500}{9{,}109\\cdot10^{-31}}\\approx9{,}67\\cdot10^{14}\\ \\mathrm{m/s^2}\\]</div></li><li><p class=\"facit-rubrik\">Avlänkningen är halva plattavståndet: \\(y=\\dfrac{at^2}{2}\\), lös ut \\(t\\)</p><div class=\"facit-matte\">\\[t=\\sqrt{\\frac{2\\cdot0{,}0150}{9{,}67\\cdot10^{14}}}\\approx5{,}57\\cdot10^{-9}\\ \\mathrm{s}\\]</div></li><li><p class=\"facit-rubrik\">Längs plattorna är hastigheten konstant: \\(s=vt\\)</p><div class=\"facit-matte\">\\[s=2{,}0\\cdot10^6\\cdot5{,}57\\cdot10^{-9}\\approx0{,}011\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elektronen har hunnit 0,011 m.</p></div>",
+        "fraga": "Hur långt har den hunnit längs plattorna när den träffar den övre plattan?",
+        "t": "<p>En elektron skjuts in med 2,0 Mm/s mitt mellan två plattor som är 3,00 cm från varandra. Fältstyrkan är 5,5 kV/m och elektronen träffar den övre plattan.</p><p>Bortse från tyngdkraften.</p><p>Hur långt har den hunnit längs plattorna när den träffar den övre plattan?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kraftekvationen med den elektriska kraften: \\(eE=ma\\), lös ut \\(a\\)</p><div class=\"facit-matte\">\\[a=\\frac{1{,}602\\cdot10^{-19}\\cdot5500}{9{,}109\\cdot10^{-31}}\\approx9{,}67\\cdot10^{14}\\ \\mathrm{m/s^2}\\]</div></li><li><p class=\"facit-rubrik\">Avlänkningen är halva plattavståndet: \\(y=\\dfrac{at^2}{2}\\), lös ut \\(t\\)</p><div class=\"facit-matte\">\\[t=\\sqrt{\\frac{2\\cdot0{,}0150}{9{,}67\\cdot10^{14}}}\\approx5{,}57\\cdot10^{-9}\\ \\mathrm{s}\\]</div></li><li><p class=\"facit-rubrik\">Längs plattorna är hastigheten konstant: \\(s=vt\\)</p><div class=\"facit-matte\">\\[s=2{,}0\\cdot10^6\\cdot5{,}57\\cdot10^{-9}\\approx0{,}011\\ \\mathrm{m}=1{,}1\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elektronen har hunnit 1,1 cm.</p></div>",
         "ledtrad": "<p>Ändras farten längs plattorna?</p>",
         "niva": "C",
         "poang": "(0/1/0)",
@@ -30767,7 +30767,7 @@ window.BANK2 = [
       },
       {
         "etikett": "b",
-        "t": "<p>Två fjädrar har fjäderkonstanterna 150 N/m och 250 N/m.</p><div class=\"spel-en-del\"><p>Bestäm den totala fjäderkonstanten om de i stället kopplas i serie.</p></div>",
+        "t": "<p>Två fjädrar har fjäderkonstanterna 150 N/m och 250 N/m.</p><div class=\"spel-en-del\"><p>Bestäm den totala fjäderkonstanten om de kopplas i serie.</p></div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Seriekoppling: \\(\\dfrac{1}{k}=\\dfrac{1}{k_1}+\\dfrac{1}{k_2}\\)</p><p>Kraften är lika stor i fjädrarna och förlängningarna läggs ihop.</p><div class=\"facit-matte\">\\[\\frac{1}{k}=\\frac{1}{150}+\\frac{1}{250}=\\frac{8}{750}\\]</div><div class=\"facit-matte\">\\[k=\\frac{750}{8}\\approx94\\ \\mathrm{N/m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den totala fjäderkonstanten är cirka 94 N/m.</p></div>",
         "ledtrad": "<p>Hur stor kraft verkar i varje fjäder? Vad händer med förlängningarna?</p>",
         "niva": "E",
@@ -31167,7 +31167,7 @@ window.BANK2 = [
     "typ": "fjädrar i serie och parallellt",
     "poang": "(1/3/0)",
     "t": "<p>En vikt med massan 0,100 kg förlänger en fjäder 5,00 cm.</p><ol type=\"a\"><li>Beräkna fjäderkonstanten.</li><li>Två likadana fjädrar seriekopplas och vikten hängs i dem. Hur stor blir den totala förlängningen?</li><li>Hur stor är den totala fjäderkonstanten för de seriekopplade fjädrarna?</li><li>Fjädrarna kopplas i stället parallellt. Hur stor blir förlängningen?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vikten hänger stilla: \\(kx=mg\\)</p><p>Förlängningen är 5,00 cm = 0,0500 m.</p><div class=\"facit-matte\">\\[k=\\frac{0{,}100\\cdot9{,}82}{0{,}0500}\\approx19{,}6\\ \\mathrm{N/m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fjäderkonstanten är 19,6 N/m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Seriekopplade fjädrar har samma kraft</p><p>Varje fjäder bär hela tyngden och förlängs därför 5,00 cm.</p><div class=\"facit-matte\">\\[2\\cdot5{,}00=10{,}0\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den totala förlängningen är 0,100 m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den totala förlängningen i serie</p><p>Varje fjäder bär hela tyngden och förlängs 5,00 cm. Den totala förlängningen är 10,0 cm = 0,100 m.</p></li><li><p class=\"facit-rubrik\">Total fjäderkonstant: \\(k=\\dfrac{mg}{x}\\)</p><div class=\"facit-matte\">\\[k=\\frac{0{,}100\\cdot9{,}82}{0{,}100}=9{,}82\\ \\mathrm{N/m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den totala fjäderkonstanten är 9,82 N/m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parallella fjädrar delar på kraften</p><p>Varje fjäder bär halva tyngden och förlängs därför hälften så mycket som när den bär hela.</p><div class=\"facit-matte\">\\[\\frac{5{,}00}{2}=2{,}50\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Förlängningen är 0,0250 m.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vikten hänger stilla: \\(kx=mg\\)</p><p>Förlängningen är 5,00 cm = 0,0500 m.</p><div class=\"facit-matte\">\\[k=\\frac{0{,}100\\cdot9{,}82}{0{,}0500}\\approx19{,}6\\ \\mathrm{N/m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fjäderkonstanten är 19,6 N/m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Seriekopplade fjädrar har samma kraft</p><p>Varje fjäder bär hela tyngden och förlängs därför 5,00 cm.</p><div class=\"facit-matte\">\\[2\\cdot5{,}00=10{,}0\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den totala förlängningen är 10,0 cm.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den totala förlängningen i serie</p><p>Varje fjäder bär hela tyngden och förlängs 5,00 cm. Den totala förlängningen är 10,0 cm = 0,100 m.</p></li><li><p class=\"facit-rubrik\">Total fjäderkonstant: \\(k=\\dfrac{mg}{x}\\)</p><div class=\"facit-matte\">\\[k=\\frac{0{,}100\\cdot9{,}82}{0{,}100}=9{,}82\\ \\mathrm{N/m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den totala fjäderkonstanten är 9,82 N/m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parallella fjädrar delar på kraften</p><p>Varje fjäder bär halva tyngden och förlängs därför hälften så mycket som när den bär hela.</p><div class=\"facit-matte\">\\[\\frac{5{,}00}{2}=2{,}50\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Förlängningen är 2,50 cm.</p></div></div></div>",
     "id": "2.443",
     "miniräknare": true,
     "geogebra": false,
@@ -31175,15 +31175,15 @@ window.BANK2 = [
     "svarstyp": "flera_delar",
     "rättSvar": [
       19.64,
-      0.1,
+      10.0,
       9.82,
-      0.025
+      2.5
     ],
     "tolerans": [
       0.295,
-      0.0015,
+      0.15,
       0.147,
-      0.000375
+      0.0375
     ],
     "självrättning": true,
     "formaga": [
@@ -31205,9 +31205,9 @@ window.BANK2 = [
     ],
     "svarEnhet": [
       "N/m",
-      "m",
+      "cm",
       "N/m",
-      "m"
+      "cm"
     ],
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>En vikt med massan 0,100 kg förlänger en fjäder 5,00 cm.</p>",
@@ -31226,7 +31226,7 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "Två likadana fjädrar seriekopplas och vikten hängs i dem. Hur stor blir den totala förlängningen?",
         "t": "<p>En vikt med massan 0,100 kg förlänger en fjäder 5,00 cm.</p><p>Två likadana fjädrar seriekopplas och vikten hängs i dem. Hur stor blir den totala förlängningen?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Seriekopplade fjädrar har samma kraft</p><p>Varje fjäder bär hela tyngden och förlängs därför 5,00 cm.</p><div class=\"facit-matte\">\\[2\\cdot5{,}00=10{,}0\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den totala förlängningen är 0,100 m.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Seriekopplade fjädrar har samma kraft</p><p>Varje fjäder bär hela tyngden och förlängs därför 5,00 cm.</p><div class=\"facit-matte\">\\[2\\cdot5{,}00=10{,}0\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den totala förlängningen är 10,0 cm.</p></div>",
         "ledtrad": "<p>Hur stor kraft verkar i varje fjäder när de sitter i serie?</p>",
         "niva": "C",
         "poang": "(0/1/0)",
@@ -31244,9 +31244,9 @@ window.BANK2 = [
       },
       {
         "etikett": "d",
-        "fraga": "Fjädrarna kopplas i stället parallellt. Hur stor blir förlängningen?",
-        "t": "<p>En vikt med massan 0,100 kg förlänger en fjäder 5,00 cm.</p><p>Fjädrarna kopplas i stället parallellt. Hur stor blir förlängningen?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parallella fjädrar delar på kraften</p><p>Varje fjäder bär halva tyngden och förlängs därför hälften så mycket som när den bär hela.</p><div class=\"facit-matte\">\\[\\frac{5{,}00}{2}=2{,}50\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Förlängningen är 0,0250 m.</p></div>",
+        "fraga": "Två likadana fjädrar kopplas parallellt och vikten hängs i dem. Hur stor blir förlängningen?",
+        "t": "<p>En vikt med massan 0,100 kg förlänger en fjäder 5,00 cm.</p><p>Två likadana fjädrar kopplas parallellt och vikten hängs i dem. Hur stor blir förlängningen?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parallella fjädrar delar på kraften</p><p>Varje fjäder bär halva tyngden och förlängs därför hälften så mycket som när den bär hela.</p><div class=\"facit-matte\">\\[\\frac{5{,}00}{2}=2{,}50\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Förlängningen är 2,50 cm.</p></div>",
         "ledtrad": "<p>Hur stor del av tyngden bär varje fjäder när de sitter parallellt?</p>",
         "niva": "C",
         "poang": "(0/1/0)",
@@ -31317,7 +31317,7 @@ window.BANK2 = [
     "typ": "bilens fjädring",
     "poang": "(2/0/0)",
     "t": "<p>En familj med den totala massan 200 kg sätter sig i en bil, och fjädringen trycks ihop 3,0 cm. Se fjädringen som en enda fjäder.</p><ol type=\"a\"><li>Beräkna fjäderkonstanten.</li><li>Hur mycket mer trycks fjädringen ihop om de även lastar 100 kg bagage?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bilen är i vila: \\(kx=mg\\)</p><p>Hoptryckningen är 3,0 cm = 0,030 m.</p><div class=\"facit-matte\">\\[k=\\frac{200\\cdot9{,}82}{0{,}030}\\approx65\\,500\\ \\mathrm{N/m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fjäderkonstanten är cirka 65 000 N/m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hoptryckningen är proportionell mot massan</p><p>Bagaget har halva familjens massa och ger halva hoptryckningen.</p><div class=\"facit-matte\">\\[\\frac{3{,}0}{2}=1{,}5\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fjädringen trycks ihop 0,015 m till.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bilen är i vila: \\(kx=mg\\)</p><p>Hoptryckningen är 3,0 cm = 0,030 m.</p><div class=\"facit-matte\">\\[k=\\frac{200\\cdot9{,}82}{0{,}030}\\approx65\\,500\\ \\mathrm{N/m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fjäderkonstanten är cirka 65 000 N/m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hoptryckningen är proportionell mot massan</p><p>Bagaget har halva familjens massa och ger halva hoptryckningen.</p><div class=\"facit-matte\">\\[\\frac{3{,}0}{2}=1{,}5\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fjädringen trycks ihop 1,5 cm till.</p></div></div></div>",
     "id": "2.446",
     "miniräknare": true,
     "geogebra": false,
@@ -31325,11 +31325,11 @@ window.BANK2 = [
     "svarstyp": "flera_delar",
     "rättSvar": [
       65466.66666666667,
-      0.015
+      1.5
     ],
     "tolerans": [
       982.0,
-      0.00051
+      0.051
     ],
     "självrättning": true,
     "formaga": [
@@ -31346,7 +31346,7 @@ window.BANK2 = [
     ],
     "svarEnhet": [
       "N/m",
-      "m"
+      "cm"
     ],
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>En familj med den totala massan 200 kg sätter sig i en bil, och fjädringen trycks ihop 3,0 cm. Se fjädringen som en enda fjäder.</p>",
@@ -31365,7 +31365,7 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "Hur mycket mer trycks fjädringen ihop om de även lastar 100 kg bagage?",
         "t": "<p>En familj med den totala massan 200 kg sätter sig i en bil, och fjädringen trycks ihop 3,0 cm. Se fjädringen som en enda fjäder.</p><p>Hur mycket mer trycks fjädringen ihop om de även lastar 100 kg bagage?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hoptryckningen är proportionell mot massan</p><p>Bagaget har halva familjens massa och ger halva hoptryckningen.</p><div class=\"facit-matte\">\\[\\frac{3{,}0}{2}=1{,}5\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fjädringen trycks ihop 0,015 m till.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hoptryckningen är proportionell mot massan</p><p>Bagaget har halva familjens massa och ger halva hoptryckningen.</p><div class=\"facit-matte\">\\[\\frac{3{,}0}{2}=1{,}5\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fjädringen trycks ihop 1,5 cm till.</p></div>",
         "ledtrad": "<p>Hur stor är bagagets massa jämfört med familjens?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
@@ -31537,8 +31537,8 @@ window.BANK2 = [
       },
       {
         "etikett": "c",
-        "fraga": "Hur mycket energi är då lagrad i senan?",
-        "t": "<p>En sena kan ses som en fjäder. En vikt med massan 250 g förlänger en sena 1,23 cm.</p>Senans fjäderkonstant är 200 N/m.<p>Hur mycket energi är då lagrad i senan?</p>",
+        "fraga": "Senan tål högst 138 N. Hur mycket energi är lagrad i den precis innan den går av?",
+        "t": "<p>En sena kan ses som en fjäder. En vikt med massan 250 g förlänger en sena 1,23 cm.</p>Senans fjäderkonstant är 200 N/m.<p>Senan tål högst 138 N. Hur mycket energi är lagrad i den precis innan den går av?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vikten hänger stilla: \\(kx=mg\\)</p><p>Förlängningen är 1,23 cm = 0,0123 m.</p><div class=\"facit-matte\">\\[k=\\frac{0{,}250\\cdot9{,}82}{0{,}0123}\\approx199{,}6\\ \\mathrm{N/m}\\]</div></li><li><p class=\"facit-rubrik\">Förlängningen vid 138 N: \\(x=\\dfrac{F}{k}\\)</p><div class=\"facit-matte\">\\[x=\\frac{138}{199{,}6}\\approx0{,}691\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Energin i en fjäder: \\(E=\\dfrac{kx^2}{2}\\)</p><div class=\"facit-matte\">\\[E=\\frac{199{,}6\\cdot0{,}691^2}{2}\\approx47{,}7\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Energin är 47,7 J.</p></div>",
         "ledtrad": "<p>Hur mycket är senan förlängd precis innan den går av? Vilket samband ger energin?</p>",
         "niva": "E",
@@ -35159,14 +35159,14 @@ window.BANK2 = [
     "typ": "gnista mellan plattor",
     "poang": "(0/2/0)",
     "t": "<p>Spänningen mellan två plattor är 4,5 kV. Avståndet är 2,0 mm. Gränsen för urladdning är 3,0 MV/m. Hur mycket ska avståndet minska för att fältstyrkan ska nå gränsen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Spänningen är 4 500 V. Vi söker hur mycket avståndet måste minska från 2,0 mm.</p></li><li><p class=\"facit-rubrik\">Fältstyrkan mellan plattorna: \\(E=\\dfrac{U}{d}\\)</p><p>Vid samma spänning blir fältet starkare när plattorna kommer närmare varandra. Räkna först ut avståndet vid gränsen.</p><div class=\"facit-matte\">\\[d=\\frac UE=\\frac{4\\,500\\,\\mathrm V}{3{,}0\\cdot10^6\\,\\mathrm{V/m}}\\]</div><div class=\"facit-matte\">\\[d=0{,}0015\\,\\mathrm m=1{,}5\\,\\mathrm{mm}\\]</div></li><li><p class=\"facit-rubrik\">Minskningen av avståndet</p><div class=\"facit-matte\">\\[\\Delta d=(2{,}0-1{,}5)\\,\\mathrm{mm}\\]</div><div class=\"facit-matte\">\\[\\Delta d=0{,}50\\,\\mathrm{mm}=0{,}00050\\,\\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet måste minskas med 0,00050 m.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Spänningen är 4 500 V. Vi söker hur mycket avståndet måste minska från 2,0 mm.</p></li><li><p class=\"facit-rubrik\">Fältstyrkan mellan plattorna: \\(E=\\dfrac{U}{d}\\)</p><p>Vid samma spänning blir fältet starkare när plattorna kommer närmare varandra. Räkna först ut avståndet vid gränsen.</p><div class=\"facit-matte\">\\[d=\\frac UE=\\frac{4\\,500\\,\\mathrm V}{3{,}0\\cdot10^6\\,\\mathrm{V/m}}\\]</div><div class=\"facit-matte\">\\[d=0{,}0015\\,\\mathrm m=1{,}5\\,\\mathrm{mm}\\]</div></li><li><p class=\"facit-rubrik\">Minskningen av avståndet</p><div class=\"facit-matte\">\\[\\Delta d=(2{,}0-1{,}5)\\,\\mathrm{mm}\\]</div><div class=\"facit-matte\">\\[\\Delta d=0{,}50\\,\\mathrm{mm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet måste minskas med 0,50 mm.</p></div>",
     "id": "3.350",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Elektrisk kraft och fältstyrka",
     "svarstyp": "numeriskt",
-    "rättSvar": 0.0005,
-    "tolerans": 7.5e-06,
+    "rättSvar": 0.5,
+    "tolerans": 0.0075,
     "självrättning": true,
     "formaga": [
       "procedur",
@@ -35175,7 +35175,7 @@ window.BANK2 = [
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Vilket avstånd ger precis fältstyrkan 3,0 MV/m?</p>",
     "traningsniva": 3,
-    "svarEnhet": "m",
+    "svarEnhet": "mm",
     "familjNyckel": "elektriska_falt__elektrisk_kraft_och_faltstyrka"
   },
   {
@@ -35211,14 +35211,14 @@ window.BANK2 = [
     "typ": "sammanslagna oljedroppar",
     "poang": "(0/2/0)",
     "t": "<p>Två oljedroppar finns i ett fält med styrkan 4,5 kV/m mellan två plattor. Den ena påverkas av kraften 1,6 µN mot den positiva plattan och den andra av 2,4 µN mot den negativa. Dropparna slås ihop. Hur stor kraft verkar på den nya droppen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Laddningarnas tecken</p><p>Den första droppen dras mot den positiva plattan och är negativ. Den andra är positiv.</p></li><li><p class=\"facit-rubrik\">Kraften är proportionell mot laddningen: \\(F=qE\\)</p><p>Laddningen bevaras när dropparna slås ihop. Laddningarna tar delvis ut varandra, och det gör krafterna också.</p><div class=\"facit-matte\">\\[F=2{,}4-1{,}6=0{,}8\\,\\mu\\mathrm N\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kraften är 8,0·10⁻⁷ N, riktad mot den negativa plattan.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Laddningarnas tecken</p><p>Den första droppen dras mot den positiva plattan och är negativ. Den andra är positiv.</p></li><li><p class=\"facit-rubrik\">Kraften är proportionell mot laddningen: \\(F=qE\\)</p><p>Laddningen bevaras när dropparna slås ihop. Laddningarna tar delvis ut varandra, och det gör krafterna också.</p><div class=\"facit-matte\">\\[F=2{,}4-1{,}6=0{,}80\\,\\mu\\mathrm N\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kraften är 0,80 µN, riktad mot den negativa plattan.</p></div>",
     "id": "3.352",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Elektrisk kraft och fältstyrka",
     "svarstyp": "numeriskt",
-    "rättSvar": 8e-07,
-    "tolerans": 1.2e-08,
+    "rättSvar": 0.8,
+    "tolerans": 0.012,
     "självrättning": true,
     "formaga": [
       "begrepp",
@@ -35227,7 +35227,7 @@ window.BANK2 = [
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Vilka tecken har dropparnas laddningar? Vad händer med laddningen när de slås ihop?</p>",
     "traningsniva": 3,
-    "svarEnhet": "N",
+    "svarEnhet": "µN",
     "familjNyckel": "elektriska_falt__elektrisk_kraft_och_faltstyrka"
   },
   {
@@ -40177,13 +40177,13 @@ window.BANK2 = [
     "typ": "Barnards stjärna",
     "poang": "(1/0/0)",
     "t": "<p>Barnards stjärna har parallaxen 0,54831″. Hur långt bort är den i ljusår?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avstånd ur parallax: \\(r=\\frac1p\\) (\\(r\\) i pc, \\(p\\) i bågsekunder)</p><div class=\"facit-matte\">\\[r=\\frac{1}{0{,}54831}\\approx1{,}8238\\ \\mathrm{pc}\\]</div></li><li><p class=\"facit-rubrik\">Omvandling: \\(1\\ \\mathrm{pc}=3{,}26\\) ljusår</p><div class=\"facit-matte\">\\[1{,}8238\\cdot3{,}264\\approx5{,}953\\ \\text{ljusår}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är 5,953 ljusår.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avstånd ur parallax: \\(d=\\dfrac{1}{p}\\) (\\(d\\) i pc, \\(p\\) i bågsekunder)</p><div class=\"facit-matte\">\\[d=\\frac{1}{0{,}54831}\\approx1{,}8238\\ \\mathrm{pc}\\]</div></li><li><p class=\"facit-rubrik\">Omvandling: \\(1\\ \\mathrm{pc}=3{,}26\\) ljusår</p><div class=\"facit-matte\">\\[1{,}8238\\cdot3{,}26\\approx5{,}946\\ \\text{ljusår}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är 5,946 ljusår.</p></div>",
     "id": "5.346",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Synvinkel, parallax och avståndsenheter",
     "svarstyp": "numeriskt",
-    "rättSvar": 5.952836898834601,
+    "rättSvar": 5.945541755576225,
     "tolerans": 0.0893,
     "självrättning": true,
     "formaga": [
@@ -40203,13 +40203,13 @@ window.BANK2 = [
     "typ": "55 Cancri",
     "poang": "(1/0/0)",
     "t": "<p>Stjärnan 55 Cancri har parallaxen 0,07943″. Hur långt bort är den i ljusår?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avstånd ur parallax: \\(r=\\frac1p\\) (\\(r\\) i pc, \\(p\\) i bågsekunder)</p><div class=\"facit-matte\">\\[r=\\frac{1}{0{,}07943}\\approx12{,}59\\ \\mathrm{pc}\\]</div></li><li><p class=\"facit-rubrik\">Omvandling: \\(1\\ \\mathrm{pc}=3{,}26\\) ljusår</p><div class=\"facit-matte\">\\[12{,}59\\cdot3{,}264\\approx41{,}09\\ \\text{ljusår}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är 41,09 ljusår.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avstånd ur parallax: \\(d=\\dfrac{1}{p}\\) (\\(d\\) i pc, \\(p\\) i bågsekunder)</p><div class=\"facit-matte\">\\[d=\\frac{1}{0{,}07943}\\approx12{,}59\\ \\mathrm{pc}\\]</div></li><li><p class=\"facit-rubrik\">Omvandling: \\(1\\ \\mathrm{pc}=3{,}26\\) ljusår</p><div class=\"facit-matte\">\\[12{,}59\\cdot3{,}26\\approx41{,}04\\ \\text{ljusår}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är 41,04 ljusår.</p></div>",
     "id": "5.347",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Synvinkel, parallax och avståndsenheter",
     "svarstyp": "numeriskt",
-    "rättSvar": 41.092786100969406,
+    "rättSvar": 41.04242729447312,
     "tolerans": 0.616,
     "självrättning": true,
     "formaga": [
@@ -40229,7 +40229,7 @@ window.BANK2 = [
     "typ": "parallax från avstånd i ljusår",
     "poang": "(1/0/0)",
     "t": "<p>En stjärna ligger 10,8 ljusår från jorden. Hur stor är dess parallax?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Omvandling: \\(1\\ \\mathrm{pc}=3{,}26\\) ljusår</p><div class=\"facit-matte\">\\[r=\\frac{10{,}8}{3{,}26}\\approx3{,}31\\ \\mathrm{pc}\\]</div></li><li><p class=\"facit-rubrik\">Avstånd ur parallax: \\(r=\\frac1p\\) (\\(r\\) i pc, \\(p\\) i bågsekunder)</p><div class=\"facit-matte\">\\[p=\\frac1r=\\frac{1}{3{,}31}\\approx0{,}302''\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Parallaxen är 0,302″.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Omvandling: \\(1\\ \\mathrm{pc}=3{,}26\\) ljusår</p><div class=\"facit-matte\">\\[d=\\frac{10{,}8}{3{,}26}\\approx3{,}31\\ \\mathrm{pc}\\]</div></li><li><p class=\"facit-rubrik\">Avstånd ur parallax: \\(d=\\dfrac{1}{p}\\) (\\(d\\) i pc, \\(p\\) i bågsekunder)</p><div class=\"facit-matte\">\\[p=\\frac{1}{d}=\\frac{1}{3{,}31}\\approx0{,}302''\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Parallaxen är 0,302″.</p></div>",
     "id": "5.348",
     "miniräknare": true,
     "geogebra": false,
@@ -40644,7 +40644,7 @@ window.BANK2 = [
     "typ": "Alfa Centauris absoluta magnitud",
     "poang": "(1/0/0)",
     "t": "<p>Alfa Centauri har parallaxen 0,760″ och den apparenta magnituden −0,27. Vilken absolut magnitud har den?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avstånd ur parallax: \\(r=\\frac1p\\) (\\(r\\) i pc, \\(p\\) i bågsekunder)</p><div class=\"facit-matte\">\\[r=\\frac{1}{0{,}760}\\approx1{,}316\\ \\mathrm{pc}\\]</div></li><li><p class=\"facit-rubrik\">Avståndsformeln: \\(M=m+5-5\\lg r\\) (\\(r\\) i pc)</p><div class=\"facit-matte\">\\[M=-0{,}27+5-5\\lg1{,}316\\approx4{,}13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den absoluta magnituden är 4,13.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avstånd ur parallax: \\(d=\\dfrac{1}{p}\\) (\\(d\\) i pc, \\(p\\) i bågsekunder)</p><div class=\"facit-matte\">\\[d=\\frac{1}{0{,}760}\\approx1{,}316\\ \\mathrm{pc}\\]</div></li><li><p class=\"facit-rubrik\">Avståndsformeln: \\(M=m+5-5\\lg d\\) (\\(d\\) i pc)</p><div class=\"facit-matte\">\\[M=-0{,}27+5-5\\lg1{,}316\\approx4{,}13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den absoluta magnituden är 4,13.</p></div>",
     "id": "5.354",
     "miniräknare": true,
     "geogebra": false,
@@ -44788,7 +44788,7 @@ window.BANK2 = [
     "typ": "piccolaflöjt",
     "poang": "(2/0/0)",
     "t": "<p>En piccolaflöjt kan ses som en öppen pipa.</p><ol type=\"a\"><li>Flöjten är 32,0 cm lång. Vilken är den lägsta ton som förstärks?</li><li>Genom hål i flöjten kan den effektiva längden kortas. Vilken effektiv längd ger tonen 4 000 Hz?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grundton i en öppen pipa: \\(L=\\dfrac{\\lambda}{2}\\)</p><div class=\"facit-matte\">\\[\\lambda=2\\cdot0{,}320=0{,}640\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Ljudets hastighet: \\(v=f\\lambda\\), lös ut \\(f\\)</p><div class=\"facit-matte\">\\[f=\\frac{340}{0{,}640}\\approx531\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den lägsta tonen har frekvensen 531 Hz.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vågens hastighet: \\(v=f\\lambda\\), lös ut \\(\\lambda\\)</p><div class=\"facit-matte\">\\[\\lambda=\\frac{340}{4\\,000}=0{,}0850\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Grundton i en öppen pipa: \\(L=\\dfrac{\\lambda}{2}\\)</p><div class=\"facit-matte\">\\[L=\\frac{0{,}0850}{2}=0{,}0425\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den effektiva längden ska vara 0,0425 m.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grundton i en öppen pipa: \\(L=\\dfrac{\\lambda}{2}\\)</p><div class=\"facit-matte\">\\[\\lambda=2\\cdot0{,}320=0{,}640\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Ljudets hastighet: \\(v=f\\lambda\\), lös ut \\(f\\)</p><div class=\"facit-matte\">\\[f=\\frac{340}{0{,}640}\\approx531\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den lägsta tonen har frekvensen 531 Hz.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vågens hastighet: \\(v=f\\lambda\\), lös ut \\(\\lambda\\)</p><div class=\"facit-matte\">\\[\\lambda=\\frac{340}{4\\,000}=0{,}0850\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Grundton i en öppen pipa: \\(L=\\dfrac{\\lambda}{2}\\)</p><div class=\"facit-matte\">\\[L=\\frac{0{,}0850}{2}=0{,}0425\\ \\mathrm{m}=4{,}25\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den effektiva längden ska vara 4,25 cm.</p></div></div></div>",
     "kgInstruktion": "Ljudets fart i luft är 340 m/s.",
     "id": "2.385",
     "miniräknare": true,
@@ -44797,11 +44797,11 @@ window.BANK2 = [
     "svarstyp": "flera_delar",
     "rättSvar": [
       531.25,
-      0.0425
+      4.25
     ],
     "tolerans": [
       7.97,
-      0.000638
+      0.0638
     ],
     "självrättning": true,
     "formaga": [
@@ -44818,7 +44818,7 @@ window.BANK2 = [
     ],
     "svarEnhet": [
       "Hz",
-      "m"
+      "cm"
     ],
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>En piccolaflöjt kan ses som en öppen pipa.</p>",
@@ -44839,7 +44839,7 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "Genom hål i flöjten kan den effektiva längden kortas. Vilken effektiv längd ger tonen 4 000 Hz?",
         "t": "<p>En piccolaflöjt kan ses som en öppen pipa.</p><p>Genom hål i flöjten kan den effektiva längden kortas. Vilken effektiv längd ger tonen 4 000 Hz?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vågens hastighet: \\(v=f\\lambda\\), lös ut \\(\\lambda\\)</p><div class=\"facit-matte\">\\[\\lambda=\\frac{340}{4\\,000}=0{,}0850\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Grundton i en öppen pipa: \\(L=\\dfrac{\\lambda}{2}\\)</p><div class=\"facit-matte\">\\[L=\\frac{0{,}0850}{2}=0{,}0425\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den effektiva längden ska vara 0,0425 m.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vågens hastighet: \\(v=f\\lambda\\), lös ut \\(\\lambda\\)</p><div class=\"facit-matte\">\\[\\lambda=\\frac{340}{4\\,000}=0{,}0850\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Grundton i en öppen pipa: \\(L=\\dfrac{\\lambda}{2}\\)</p><div class=\"facit-matte\">\\[L=\\frac{0{,}0850}{2}=0{,}0425\\ \\mathrm{m}=4{,}25\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den effektiva längden ska vara 4,25 cm.</p></div>",
         "ledtrad": "<p>Vilken våglängd har tonen 4 000 Hz? Hur stor del av den ryms i pipan?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
@@ -46771,7 +46771,7 @@ window.BANK2 = [
     "niva": "C",
     "typ": "Krakatoa",
     "poang": "(0/2/0)",
-    "t": "<p>När vulkanen Krakatoa exploderade 1883 beräknas ljudnivån ha varit 180 dB på 161 km avstånd. Vilken ljudnivå borde explosionen ha haft på ön Rodriguez, 4 500 km bort? Anta att luften inte absorberar ljud.</p>",
+    "t": "<p>När vulkanen Krakatoa exploderade 1883 beräknas ljudnivån ha varit 180 dB på 161 km avstånd. Anta att luften inte absorberar ljud. Vilken ljudnivå borde explosionen ha haft på ön Rodriguez, 4 500 km bort?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Effekten är densamma på alla avstånd: \\(\\dfrac{I_2}{I_1}=\\left(\\dfrac{r_1}{r_2}\\right)^2\\)</p><div class=\"facit-matte\">\\[\\frac{I_2}{I_1}=\\left(\\frac{161}{4\\,500}\\right)^2\\approx1{,}28\\cdot10^{-3}\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden i ljudnivå: \\(\\Delta L=10\\lg\\dfrac{I_2}{I_1}\\)</p><div class=\"facit-matte\">\\[\\Delta L=10\\lg(1{,}28\\cdot10^{-3})\\approx-28{,}9\\ \\mathrm{dB}\\]</div></li><li><p class=\"facit-rubrik\">Ljudnivån på Rodriguez</p><div class=\"facit-matte\">\\[L=180-28{,}9\\approx151\\ \\mathrm{dB}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ljudnivån borde ha varit cirka 151 dB.</p></div>",
     "id": "2.331",
     "miniräknare": true,
@@ -46870,8 +46870,8 @@ window.BANK2 = [
       },
       {
         "etikett": "b",
-        "fraga": "Om fönstren i stället halverar intensiteten, hur många dB sjunker ljudnivån?",
-        "t": "<p>Kalle sätter in fönster som dämpar trafikljudet.</p><p>Om fönstren i stället halverar intensiteten, hur många dB sjunker ljudnivån?</p>",
+        "fraga": "Fönstren halverar intensiteten. Hur många dB sjunker ljudnivån?",
+        "t": "<p>Kalle sätter in fönster som dämpar trafikljudet.</p><p>Fönstren halverar intensiteten. Hur många dB sjunker ljudnivån?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skillnaden i ljudnivå: \\(\\Delta L=10\\lg\\dfrac{I_1}{I_2}\\)</p><p>Intensiteten före är dubbelt så stor som intensiteten efter.</p><div class=\"facit-matte\">\\[\\Delta L=10\\lg2\\approx3{,}0\\ \\mathrm{dB}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ljudnivån sjunker med 3,0 dB.</p></div>",
         "ledtrad": "<p>Vilket samband finns mellan skillnaden i ljudnivå och kvoten mellan intensiteterna?</p>",
         "niva": "E",
@@ -49102,23 +49102,23 @@ window.BANK2 = [
     "typ": "elektromagnet: permeabilitet och lindning",
     "poang": "(2/2/0)",
     "t": "<p>Jasmine lindar en koppartråd 30 varv runt en 75 mm lång järnspik. Tråden har diametern 1,0 mm. Varven ligger tätt i ett enda lager, så spolen blir 30 mm lång. Strömmen är 2,8 A. Med spiken i spolen mäter hon flödestätheten 28 mT.</p><ol type=\"a\"><li>Hur stor flödestäthet bör hon mäta mitt i spolen om spiken tas bort?</li><li>Hur stor relativ permeabilitet har spiken?</li><li>Hon drar isär de 30 varven så att de täcker hela spiken. Hur stor blir flödestätheten nu?</li><li>Hon lindar i stället tråden tätt i ett lager längs hela spiken. Strömmen är fortfarande 2,8 A. Hur stor blir flödestätheten?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fältet i en lång spole: \\(B=\\dfrac{\\mu_0NI}{l}\\)</p><div class=\"facit-matte\">\\[B=\\frac{4\\pi\\cdot10^{-7}\\cdot30\\cdot2{,}8}{0{,}030}\\approx3{,}5\\cdot10^{-3}\\ \\mathrm{T}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Flödestätheten är 3,5·10⁻³ T.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fältet utan spik: \\(B=\\dfrac{\\mu_0NI}{l}\\)</p><div class=\"facit-matte\">\\[B=\\frac{4\\pi\\cdot10^{-7}\\cdot30\\cdot2{,}8}{0{,}030}\\approx3{,}52\\cdot10^{-3}\\ \\mathrm{T}\\]</div></li><li><p class=\"facit-rubrik\">Den relativa permeabiliteten anger hur många gånger starkare fältet blir</p><div class=\"facit-matte\">\\[\\mu_r=\\frac{28\\cdot10^{-3}}{3{,}52\\cdot10^{-3}}\\approx8{,}0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Spikens relativa permeabilitet är 8,0.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fältet är omvänt proportionellt mot spolens längd: \\(B=\\mu_r\\cdot\\dfrac{\\mu_0NI}{l}\\)</p><p>Antalet varv, strömmen och spiken är desamma. Längden ökar från 30 mm till 75 mm.</p><div class=\"facit-matte\">\\[B=28\\cdot\\frac{30}{75}\\approx11\\ \\mathrm{mT}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Flödestätheten blir 0,011 T.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antalet varv per meter är detsamma som från början</p><p>Tråden är 1,0 mm tjock, så 75 varv får plats på 75 mm. I början låg 30 varv på 30 mm.</p></li><li><p class=\"facit-rubrik\">Fältet i en lång spole med järnkärna: \\(B=\\mu_r\\cdot\\dfrac{\\mu_0NI}{l}\\)</p><p>Kvoten \\(\\dfrac{N}{l}\\), strömmen och spiken är desamma. Fältet är då lika starkt som i den första mätningen med spik, 28 mT.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Flödestätheten blir 0,028 T.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fältet i en lång spole: \\(B=\\dfrac{\\mu_0NI}{l}\\)</p><div class=\"facit-matte\">\\[B=\\frac{4\\pi\\cdot10^{-7}\\cdot30\\cdot2{,}8}{0{,}030}\\approx3{,}5\\cdot10^{-3}\\ \\mathrm{T}=3{,}5\\ \\mathrm{mT}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Flödestätheten är 3,5 mT.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fältet utan spik: \\(B=\\dfrac{\\mu_0NI}{l}\\)</p><div class=\"facit-matte\">\\[B=\\frac{4\\pi\\cdot10^{-7}\\cdot30\\cdot2{,}8}{0{,}030}\\approx3{,}52\\cdot10^{-3}\\ \\mathrm{T}\\]</div></li><li><p class=\"facit-rubrik\">Den relativa permeabiliteten anger hur många gånger starkare fältet blir</p><div class=\"facit-matte\">\\[\\mu_r=\\frac{28\\cdot10^{-3}}{3{,}52\\cdot10^{-3}}\\approx8{,}0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Spikens relativa permeabilitet är 8,0.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fältet är omvänt proportionellt mot spolens längd: \\(B=\\mu_r\\cdot\\dfrac{\\mu_0NI}{l}\\)</p><p>Antalet varv, strömmen och spiken är desamma. Längden ökar från 30 mm till 75 mm.</p><div class=\"facit-matte\">\\[B=28\\cdot\\frac{30}{75}\\approx11\\ \\mathrm{mT}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Flödestätheten blir 11 mT.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antalet varv per meter är detsamma som från början</p><p>Tråden är 1,0 mm tjock, så 75 varv får plats på 75 mm. I början låg 30 varv på 30 mm.</p></li><li><p class=\"facit-rubrik\">Fältet i en lång spole med järnkärna: \\(B=\\mu_r\\cdot\\dfrac{\\mu_0NI}{l}\\)</p><p>Kvoten \\(\\dfrac{N}{l}\\), strömmen och spiken är desamma. Fältet är då lika starkt som i den första mätningen med spik, 28 mT.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Flödestätheten blir 28 mT.</p></div></div></div>",
     "id": "3.387",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Magnetfält i en spole",
     "svarstyp": "flera_delar",
     "rättSvar": [
-      0.003518583772020568,
+      3.518583772020568,
       7.957747154594768,
-      0.011259468070465819,
-      0.028148670176164545
+      11.25946807046582,
+      28.148670176164543
     ],
     "tolerans": [
-      5.28e-05,
+      0.0528,
       0.119,
-      0.00051,
-      0.00051
+      0.51,
+      0.51
     ],
     "självrättning": true,
     "formaga": [
@@ -49139,10 +49139,10 @@ window.BANK2 = [
       "d"
     ],
     "svarEnhet": [
-      "T",
+      "mT",
       null,
-      "T",
-      "T"
+      "mT",
+      "mT"
     ],
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Jasmine lindar en koppartråd 30 varv runt en 75 mm lång järnspik. Tråden har diametern 1,0 mm. Varven ligger tätt i ett enda lager, så spolen blir 30 mm lång. Strömmen är 2,8 A. Med spiken i spolen mäter hon flödestätheten 28 mT.</p>",
@@ -49151,7 +49151,7 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "Hur stor flödestäthet bör hon mäta mitt i spolen om spiken tas bort?",
         "t": "<p>Jasmine lindar en koppartråd 30 varv runt en 75 mm lång järnspik. Tråden har diametern 1,0 mm. Varven ligger tätt i ett enda lager, så spolen blir 30 mm lång. Strömmen är 2,8 A. Med spiken i spolen mäter hon flödestätheten 28 mT.</p><p>Hur stor flödestäthet bör hon mäta mitt i spolen om spiken tas bort?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fältet i en lång spole: \\(B=\\dfrac{\\mu_0NI}{l}\\)</p><div class=\"facit-matte\">\\[B=\\frac{4\\pi\\cdot10^{-7}\\cdot30\\cdot2{,}8}{0{,}030}\\approx3{,}5\\cdot10^{-3}\\ \\mathrm{T}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Flödestätheten är 3,5·10⁻³ T.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fältet i en lång spole: \\(B=\\dfrac{\\mu_0NI}{l}\\)</p><div class=\"facit-matte\">\\[B=\\frac{4\\pi\\cdot10^{-7}\\cdot30\\cdot2{,}8}{0{,}030}\\approx3{,}5\\cdot10^{-3}\\ \\mathrm{T}=3{,}5\\ \\mathrm{mT}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Flödestätheten är 3,5 mT.</p></div>",
         "ledtrad": "<p>Vilka storheter bestämmer fältet i en lång spole utan järnkärna?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
@@ -49171,7 +49171,7 @@ window.BANK2 = [
         "etikett": "c",
         "fraga": "Hon drar isär de 30 varven så att de täcker hela spiken. Hur stor blir flödestätheten nu?",
         "t": "<p>Jasmine lindar en koppartråd 30 varv runt en 75 mm lång järnspik. Tråden har diametern 1,0 mm. Varven ligger tätt i ett enda lager, så spolen blir 30 mm lång. Strömmen är 2,8 A. Med spiken i spolen mäter hon flödestätheten 28 mT.</p><p>Hon drar isär de 30 varven så att de täcker hela spiken. Hur stor blir flödestätheten nu?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fältet är omvänt proportionellt mot spolens längd: \\(B=\\mu_r\\cdot\\dfrac{\\mu_0NI}{l}\\)</p><p>Antalet varv, strömmen och spiken är desamma. Längden ökar från 30 mm till 75 mm.</p><div class=\"facit-matte\">\\[B=28\\cdot\\frac{30}{75}\\approx11\\ \\mathrm{mT}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Flödestätheten blir 0,011 T.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fältet är omvänt proportionellt mot spolens längd: \\(B=\\mu_r\\cdot\\dfrac{\\mu_0NI}{l}\\)</p><p>Antalet varv, strömmen och spiken är desamma. Längden ökar från 30 mm till 75 mm.</p><div class=\"facit-matte\">\\[B=28\\cdot\\frac{30}{75}\\approx11\\ \\mathrm{mT}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Flödestätheten blir 11 mT.</p></div>",
         "ledtrad": "<p>Hur ändras fältet när samma antal varv fördelas på en längre sträcka?</p>",
         "niva": "C",
         "poang": "(0/1/0)",
@@ -49181,7 +49181,7 @@ window.BANK2 = [
         "etikett": "d",
         "fraga": "Hon lindar i stället tråden tätt i ett lager längs hela spiken. Strömmen är fortfarande 2,8 A. Hur stor blir flödestätheten?",
         "t": "<p>Jasmine lindar en koppartråd 30 varv runt en 75 mm lång järnspik. Tråden har diametern 1,0 mm. Varven ligger tätt i ett enda lager, så spolen blir 30 mm lång. Strömmen är 2,8 A. Med spiken i spolen mäter hon flödestätheten 28 mT.</p><p>Hon lindar i stället tråden tätt i ett lager längs hela spiken. Strömmen är fortfarande 2,8 A. Hur stor blir flödestätheten?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antalet varv per meter är detsamma som från början</p><p>Tråden är 1,0 mm tjock, så 75 varv får plats på 75 mm. I början låg 30 varv på 30 mm.</p></li><li><p class=\"facit-rubrik\">Fältet i en lång spole med järnkärna: \\(B=\\mu_r\\cdot\\dfrac{\\mu_0NI}{l}\\)</p><p>Kvoten \\(\\dfrac{N}{l}\\), strömmen och spiken är desamma. Fältet är då lika starkt som i den första mätningen med spik, 28 mT.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Flödestätheten blir 0,028 T.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antalet varv per meter är detsamma som från början</p><p>Tråden är 1,0 mm tjock, så 75 varv får plats på 75 mm. I början låg 30 varv på 30 mm.</p></li><li><p class=\"facit-rubrik\">Fältet i en lång spole med järnkärna: \\(B=\\mu_r\\cdot\\dfrac{\\mu_0NI}{l}\\)</p><p>Kvoten \\(\\dfrac{N}{l}\\), strömmen och spiken är desamma. Fältet är då lika starkt som i den första mätningen med spik, 28 mT.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Flödestätheten blir 28 mT.</p></div>",
         "ledtrad": "<p>Hur många varv får plats längs hela spiken? Hur många varv per meter blir det jämfört med från början?</p>",
         "niva": "C",
         "poang": "(0/1/0)",
@@ -49447,7 +49447,7 @@ window.BANK2 = [
     "typ": "två koncentriska slingor",
     "poang": "(0/2/0)",
     "t": "<p>I mitten av en platt spole är \\(B=\\dfrac{\\mu_0NI}{2r}\\).</p><p>Två cirkulära slingor med ett varv var ligger i samma plan med samma mittpunkt. Den yttre (radie 12,0 cm) har strömmen 5,00 A medurs och den inre har strömmen 3,00 A moturs.</p><ol type=\"a\"><li>Den inre slingan har radien 9,0 cm. Hur stor är den totala flödestätheten i mitten?</li><li>Vilken radie ska den inre slingan ha för att den totala flödestätheten i mitten ska bli noll?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fältet i mitten av varje slinga: \\(B=\\dfrac{\\mu_0NI}{2r}\\)</p><div class=\"facit-matte\">\\[B_1=\\frac{4\\pi\\cdot10^{-7}\\cdot5{,}00}{2\\cdot0{,}120}\\approx26{,}18\\cdot10^{-6}\\ \\mathrm{T}\\]</div><div class=\"facit-matte\">\\[B_2=\\frac{4\\pi\\cdot10^{-7}\\cdot3{,}00}{2\\cdot0{,}090}\\approx20{,}94\\cdot10^{-6}\\ \\mathrm{T}\\]</div></li><li><p class=\"facit-rubrik\">Strömmarna går åt olika håll, så fälten är motsatt riktade</p><div class=\"facit-matte\">\\[B=26{,}18\\cdot10^{-6}-20{,}94\\cdot10^{-6}\\approx5{,}2\\cdot10^{-6}\\ \\mathrm{T}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den totala flödestätheten är 5,2·10⁻⁶ T.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fälten ska vara lika stora: \\(\\dfrac{\\mu_0I_1}{2r_1}=\\dfrac{\\mu_0I_2}{2r_2}\\), lös ut \\(r_2\\)</p><div class=\"facit-matte\">\\[r_2=r_1\\cdot\\frac{I_2}{I_1}\\]</div><div class=\"facit-matte\">\\[r_2=0{,}120\\cdot\\frac{3{,}00}{5{,}00}=0{,}0720\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den inre slingans radie ska vara 0,0720 m.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fältet i mitten av varje slinga: \\(B=\\dfrac{\\mu_0NI}{2r}\\)</p><div class=\"facit-matte\">\\[B_1=\\frac{4\\pi\\cdot10^{-7}\\cdot5{,}00}{2\\cdot0{,}120}\\approx26{,}18\\cdot10^{-6}\\ \\mathrm{T}\\]</div><div class=\"facit-matte\">\\[B_2=\\frac{4\\pi\\cdot10^{-7}\\cdot3{,}00}{2\\cdot0{,}090}\\approx20{,}94\\cdot10^{-6}\\ \\mathrm{T}\\]</div></li><li><p class=\"facit-rubrik\">Strömmarna går åt olika håll, så fälten är motsatt riktade</p><div class=\"facit-matte\">\\[B=26{,}18\\cdot10^{-6}-20{,}94\\cdot10^{-6}\\approx5{,}2\\cdot10^{-6}\\ \\mathrm{T}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den totala flödestätheten är 5,2·10⁻⁶ T.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fälten ska vara lika stora: \\(\\dfrac{\\mu_0I_1}{2r_1}=\\dfrac{\\mu_0I_2}{2r_2}\\), lös ut \\(r_2\\)</p><div class=\"facit-matte\">\\[r_2=r_1\\cdot\\frac{I_2}{I_1}\\]</div><div class=\"facit-matte\">\\[r_2=0{,}120\\cdot\\frac{3{,}00}{5{,}00}=0{,}0720\\ \\mathrm{m}=7{,}20\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den inre slingans radie ska vara 7,20 cm.</p></div></div></div>",
     "id": "3.396",
     "miniräknare": true,
     "geogebra": false,
@@ -49455,11 +49455,11 @@ window.BANK2 = [
     "svarstyp": "flera_delar",
     "rättSvar": [
       5.23598775598299e-06,
-      0.072
+      7.2
     ],
     "tolerans": [
       7.85e-08,
-      0.00108
+      0.108
     ],
     "självrättning": true,
     "formaga": [
@@ -49477,7 +49477,7 @@ window.BANK2 = [
     ],
     "svarEnhet": [
       "T",
-      "m"
+      "cm"
     ],
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>I mitten av en platt spole är \\(B=\\dfrac{\\mu_0NI}{2r}\\).</p><p>Två cirkulära slingor med ett varv var ligger i samma plan med samma mittpunkt. Den yttre (radie 12,0 cm) har strömmen 5,00 A medurs och den inre har strömmen 3,00 A moturs.</p>",
@@ -49496,7 +49496,7 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "Vilken radie ska den inre slingan ha för att den totala flödestätheten i mitten ska bli noll?",
         "t": "<p>I mitten av en platt spole är \\(B=\\dfrac{\\mu_0NI}{2r}\\).</p><p>Två cirkulära slingor med ett varv var ligger i samma plan med samma mittpunkt. Den yttre (radie 12,0 cm) har strömmen 5,00 A medurs och den inre har strömmen 3,00 A moturs.</p><p>Vilken radie ska den inre slingan ha för att den totala flödestätheten i mitten ska bli noll?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fälten ska vara lika stora: \\(\\dfrac{\\mu_0I_1}{2r_1}=\\dfrac{\\mu_0I_2}{2r_2}\\), lös ut \\(r_2\\)</p><div class=\"facit-matte\">\\[r_2=r_1\\cdot\\frac{I_2}{I_1}\\]</div><div class=\"facit-matte\">\\[r_2=0{,}120\\cdot\\frac{3{,}00}{5{,}00}=0{,}0720\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den inre slingans radie ska vara 0,0720 m.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fälten ska vara lika stora: \\(\\dfrac{\\mu_0I_1}{2r_1}=\\dfrac{\\mu_0I_2}{2r_2}\\), lös ut \\(r_2\\)</p><div class=\"facit-matte\">\\[r_2=r_1\\cdot\\frac{I_2}{I_1}\\]</div><div class=\"facit-matte\">\\[r_2=0{,}120\\cdot\\frac{3{,}00}{5{,}00}=0{,}0720\\ \\mathrm{m}=7{,}20\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den inre slingans radie ska vara 7,20 cm.</p></div>",
         "ledtrad": "<p>Vad måste gälla för slingornas fält om de ska ta ut varandra?</p>",
         "niva": "C",
         "poang": "(0/1/0)",
@@ -50661,14 +50661,14 @@ window.BANK2 = [
     "typ": "våglängd ur två andra övergångar",
     "poang": "(0/1/1)",
     "t": "<p>När en atom går från nivå 6 till nivå 3 sänder den ut ljus med våglängden 520 nm. När den går från nivå 7 till nivå 3 är våglängden 410 nm. Vilken våglängd har ljuset vid övergången från nivå 7 till nivå 6?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energierna läggs ihop</p><p>Hoppet från nivå 7 till nivå 3 kan delas upp i 7 till 6 och 6 till 3.</p><div class=\"facit-matte\">\\[E_{7\\to3}=E_{7\\to6}+E_{6\\to3}\\]</div></li><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\dfrac{hc}{\\lambda}\\)</p><p>Energin är proportionell mot \\(\\dfrac{1}{\\lambda}\\).</p><div class=\"facit-matte\">\\[\\frac{1}{\\lambda}=\\frac{1}{410\\cdot10^{-9}}-\\frac{1}{520\\cdot10^{-9}}\\approx5{,}159\\cdot10^5\\]</div><div class=\"facit-matte\">\\[\\lambda=\\frac{1}{5{,}159\\cdot10^5}\\approx1{,}94\\cdot10^{-6}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Våglängden är 1,94·10⁻⁶ m.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energierna läggs ihop</p><p>Hoppet från nivå 7 till nivå 3 kan delas upp i 7 till 6 och 6 till 3.</p><div class=\"facit-matte\">\\[E_{7\\to3}=E_{7\\to6}+E_{6\\to3}\\]</div></li><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\dfrac{hc}{\\lambda}\\)</p><p>Energin är proportionell mot \\(\\dfrac{1}{\\lambda}\\).</p><div class=\"facit-matte\">\\[\\frac{1}{\\lambda}=\\frac{1}{410\\cdot10^{-9}}-\\frac{1}{520\\cdot10^{-9}}\\approx5{,}159\\cdot10^5\\]</div><div class=\"facit-matte\">\\[\\lambda=\\frac{1}{5{,}159\\cdot10^5}\\approx1{,}94\\cdot10^{-6}\\ \\mathrm{m}=1\\,940\\ \\mathrm{nm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Våglängden är 1 940 nm.</p></div>",
     "id": "4.366",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Spektrallinjer och fotoner",
     "svarstyp": "numeriskt",
-    "rättSvar": 1.9381818181818184e-06,
-    "tolerans": 2.91e-08,
+    "rättSvar": 1938.1818181818185,
+    "tolerans": 29.1,
     "självrättning": true,
     "formaga": [
       "problemlösning",
@@ -50677,7 +50677,7 @@ window.BANK2 = [
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Hur hör energierna för de tre övergångarna ihop?</p>",
     "traningsniva": 4,
-    "svarEnhet": "m",
+    "svarEnhet": "nm",
     "familjNyckel": "atomstruktur__spektrallinjer_och_fotoner"
   },
   {
@@ -55688,14 +55688,14 @@ window.BANK2 = [
     "typ": "svartkroppar med olika emittans",
     "poang": "(0/2/0)",
     "t": "<p>En svartkropp strålar starkast vid 28 µm. En annan svartkropp strålar ut 16 gånger så stor effekt per kvadratmeter. Vid vilken våglängd strålar den andra kroppen starkast?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stefan–Boltzmanns lag: \\(M=\\sigma T^4\\)</p><p>Eftersom \\(2^4=16\\) har den andra kroppen dubbelt så hög temperatur.</p></li><li><p class=\"facit-rubrik\">Wiens förskjutningslag: \\(\\lambda_{\\text{max}}T=2{,}898\\cdot10^{-3}\\)</p><p>Dubbelt så hög temperatur ger halva våglängden.</p><div class=\"facit-matte\">\\[\\lambda_{\\text{max}}=\\frac{28}{2}=14\\,\\mu\\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den andra kroppen har sitt maximum vid 1,4·10⁻⁵ m.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stefan–Boltzmanns lag: \\(M=\\sigma T^4\\)</p><p>Eftersom \\(2^4=16\\) har den andra kroppen dubbelt så hög temperatur.</p></li><li><p class=\"facit-rubrik\">Wiens förskjutningslag: \\(\\lambda_{\\text{max}}T=2{,}898\\cdot10^{-3}\\)</p><p>Dubbelt så hög temperatur ger halva våglängden.</p><div class=\"facit-matte\">\\[\\lambda_{\\text{max}}=\\frac{28}{2}=14\\,\\mu\\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den andra kroppen har sitt maximum vid 14 µm.</p></div>",
     "id": "4.477",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Wiens förskjutningslag",
     "svarstyp": "numeriskt",
-    "rättSvar": 1.4e-05,
-    "tolerans": 5.1e-07,
+    "rättSvar": 14,
+    "tolerans": 0.51,
     "självrättning": true,
     "formaga": [
       "problemlösning",
@@ -55704,7 +55704,7 @@ window.BANK2 = [
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Hur många gånger högre temperatur ger 16 gånger större emittans?</p>",
     "traningsniva": 3,
-    "svarEnhet": "m",
+    "svarEnhet": "µm",
     "familjNyckel": "temperaturstralning__wiens_forskjutningslag"
   },
   {
@@ -56538,7 +56538,7 @@ window.BANK2 = [
     "niva": "C",
     "typ": "brytningsindex ur tidsskillnad i fiber",
     "poang": "(0/2/0)",
-    "t": "<p>Två signaler skickas samtidigt mellan två städer som ligger 400,0 km från varandra. Den ena går genom luft och kommer fram 0,77 ms före den andra, som går genom en optisk fiber. Vilket brytningsindex har fibern? Räkna med att signalerna går lika långt.</p>",
+    "t": "<p>Två signaler skickas samtidigt mellan två städer som ligger 400,0 km från varandra. Den ena går genom luft och kommer fram 0,77 ms före den andra, som går genom en optisk fiber. Båda signalerna går lika långt. Vilket brytningsindex har fibern?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tiden genom luften: \\(s=ct\\), lös ut \\(t\\)</p><div class=\"facit-matte\">\\[t_{\\text{luft}}=\\frac{400{,}0\\cdot10^3}{3{,}00\\cdot10^8}\\approx1{,}333\\cdot10^{-3}\\ \\mathrm{s}\\]</div></li><li><p class=\"facit-rubrik\">Tiden genom fibern är 0,77 ms längre</p><div class=\"facit-matte\">\\[t_{\\text{fiber}}=1{,}333\\cdot10^{-3}+0{,}77\\cdot10^{-3}=2{,}103\\cdot10^{-3}\\ \\mathrm{s}\\]</div></li><li><p class=\"facit-rubrik\">Sträckan är densamma, så brytningsindex är kvoten mellan tiderna: \\(n=\\dfrac{c}{v}\\)</p><div class=\"facit-matte\">\\[n=\\frac{2{,}103\\cdot10^{-3}}{1{,}333\\cdot10^{-3}}\\approx1{,}58\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fibern har brytningsindex 1,6.</p></div>",
     "id": "4.376",
     "miniräknare": true,
@@ -59354,20 +59354,20 @@ window.BANK2 = [
     "typ": "molybden",
     "poang": "(2/2/0)",
     "t": "<p>Molybden har utträdesarbetet 4,20 eV.</p><ol type=\"a\"><li>Beräkna gränsfrekvensen.</li><li>Beräkna gränsvåglängden.</li><li>En fotocell med molybdenkatod belyses med ljus med våglängden 180 nm. Vilken motspänning gör strömmen noll?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vid gränsfrekvensen räcker fotonens energi precis till utträdesarbetet: \\(W=hf\\), lös ut \\(f\\)</p><div class=\"facit-matte\">\\[f=\\frac{4{,}20\\cdot1{,}602\\cdot10^{-19}}{6{,}626\\cdot10^{-34}}\\approx1{,}02\\cdot10^{15}\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Gränsfrekvensen är 1,02·10¹⁵ Hz.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vid gränsvåglängden räcker fotonens energi precis till utträdesarbetet: \\(W=\\dfrac{hc}{\\lambda}\\), lös ut \\(\\lambda\\)</p><div class=\"facit-matte\">\\[\\lambda=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{4{,}20\\cdot1{,}602\\cdot10^{-19}}\\approx2{,}95\\cdot10^{-7}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Gränsvåglängden är 2,95·10⁻⁷ m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\dfrac{hc}{\\lambda}\\)</p><div class=\"facit-matte\">\\[E=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{180\\cdot10^{-9}}\\approx1{,}1036\\cdot10^{-18}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Räkna om till elektronvolt: \\(1~\\text{eV}=1{,}602\\cdot10^{-19}~\\text{J}\\)</p><div class=\"facit-matte\">\\[E=\\frac{1{,}1036\\cdot10^{-18}}{1{,}602\\cdot10^{-19}}\\approx6{,}89\\ \\mathrm{eV}\\]</div></li><li><p class=\"facit-rubrik\">Fotonens energi blir utträdesarbete och rörelseenergi: \\(hf=W+E_k\\), lös ut \\(E_k\\)</p><div class=\"facit-matte\">\\[E_k=6{,}89-4{,}20=2{,}69\\ \\mathrm{eV}\\]</div></li><li><p class=\"facit-rubrik\">Motspänningen ger den största rörelseenergin: \\(E_k=eU\\)</p><p>Elektroner med energin 2,69 eV stoppas av 2,69 V.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Motspänningen är 2,69 V.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vid gränsfrekvensen räcker fotonens energi precis till utträdesarbetet: \\(W=hf\\), lös ut \\(f\\)</p><div class=\"facit-matte\">\\[f=\\frac{4{,}20\\cdot1{,}602\\cdot10^{-19}}{6{,}626\\cdot10^{-34}}\\approx1{,}02\\cdot10^{15}\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Gränsfrekvensen är 1,02·10¹⁵ Hz.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vid gränsvåglängden räcker fotonens energi precis till utträdesarbetet: \\(W=\\dfrac{hc}{\\lambda}\\), lös ut \\(\\lambda\\)</p><div class=\"facit-matte\">\\[\\lambda=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{4{,}20\\cdot1{,}602\\cdot10^{-19}}\\approx2{,}95\\cdot10^{-7}\\ \\mathrm{m}=295\\ \\mathrm{nm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Gränsvåglängden är 295 nm.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\dfrac{hc}{\\lambda}\\)</p><div class=\"facit-matte\">\\[E=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{180\\cdot10^{-9}}\\approx1{,}1036\\cdot10^{-18}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Räkna om till elektronvolt: \\(1~\\text{eV}=1{,}602\\cdot10^{-19}~\\text{J}\\)</p><div class=\"facit-matte\">\\[E=\\frac{1{,}1036\\cdot10^{-18}}{1{,}602\\cdot10^{-19}}\\approx6{,}89\\ \\mathrm{eV}\\]</div></li><li><p class=\"facit-rubrik\">Fotonens energi blir utträdesarbete och rörelseenergi: \\(hf=W+E_k\\), lös ut \\(E_k\\)</p><div class=\"facit-matte\">\\[E_k=6{,}89-4{,}20=2{,}69\\ \\mathrm{eV}\\]</div></li><li><p class=\"facit-rubrik\">Motspänningen ger den största rörelseenergin: \\(E_k=eU\\)</p><p>Elektroner med energin 2,69 eV stoppas av 2,69 V.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Motspänningen är 2,69 V.</p></div></div></div>",
     "id": "4.359",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Fotoelektrisk effekt",
     "svarstyp": "flera_delar",
     "rättSvar": [
-      1015454271053426.0,
-      2.9523732239462573e-07,
+      1015454271053426,
+      295.2373223946257,
       2.688870855874601
     ],
     "tolerans": [
-      15200000000000.0,
-      4.43e-09,
+      15200000000000,
+      4.43,
       0.0403
     ],
     "självrättning": true,
@@ -59388,7 +59388,7 @@ window.BANK2 = [
     ],
     "svarEnhet": [
       "Hz",
-      "m",
+      "nm",
       "V"
     ],
     "spelDelning": "deluppgifter",
@@ -59408,7 +59408,7 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "Beräkna gränsvåglängden.",
         "t": "<p>Molybden har utträdesarbetet 4,20 eV.</p><p>Beräkna gränsvåglängden.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vid gränsvåglängden räcker fotonens energi precis till utträdesarbetet: \\(W=\\dfrac{hc}{\\lambda}\\), lös ut \\(\\lambda\\)</p><div class=\"facit-matte\">\\[\\lambda=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{4{,}20\\cdot1{,}602\\cdot10^{-19}}\\approx2{,}95\\cdot10^{-7}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Gränsvåglängden är 2,95·10⁻⁷ m.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vid gränsvåglängden räcker fotonens energi precis till utträdesarbetet: \\(W=\\dfrac{hc}{\\lambda}\\), lös ut \\(\\lambda\\)</p><div class=\"facit-matte\">\\[\\lambda=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{4{,}20\\cdot1{,}602\\cdot10^{-19}}\\approx2{,}95\\cdot10^{-7}\\ \\mathrm{m}=295\\ \\mathrm{nm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Gränsvåglängden är 295 nm.</p></div>",
         "ledtrad": "<p>Hur stor energi har en foton som precis kan slå loss en elektron? Vilken våglängd har den?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
@@ -68761,7 +68761,7 @@ window.BANK2 = [
   "typ": "avstånd ur parallax",
   "poang": "(1/0/0)",
   "t": "<p>En stjärna har parallaxen \\(p=0{,}50\\)″.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"211\" viewBox=\"0 0 420 211\" role=\"img\" aria-label=\"Skiss med förstorade vinklar. Jorden och stjärnan bildar en rät vinkel vid solen. Parallaxvinkeln p mäts vid stjärnan. Avståndet från solen till stjärnan är d.\"><title>Skiss med förstorade vinklar. Jorden och stjärnan bildar en rät vinkel vid solen. Parallaxvinkeln p mäts vid stjärnan. Avståndet från solen till stjärnan är d.</title><line x1=\"70\" y1=\"43\" x2=\"70\" y2=\"163\" stroke=\"#205c9d\" stroke-width=\"3\"/><line x1=\"70\" y1=\"163\" x2=\"350\" y2=\"163\" stroke=\"#263748\" stroke-width=\"2\"/><line x1=\"70\" y1=\"43\" x2=\"350\" y2=\"163\" stroke=\"#263748\" stroke-width=\"2\"/><line x1=\"70\" y1=\"144\" x2=\"89\" y2=\"144\" stroke=\"#263748\" stroke-width=\"2\"/><line x1=\"89\" y1=\"144\" x2=\"89\" y2=\"163\" stroke=\"#263748\" stroke-width=\"2\"/><path d=\"M274.000 163.000 A76 76 0 0 1 280.145 133.062\" stroke=\"#b63424\" fill=\"none\" stroke-width=\"2.4\"/><text x=\"249\" y=\"149\" fill=\"#b63424\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">p</text><circle cx=\"70\" cy=\"43\" r=\"7\" fill=\"#205c9d\"/><circle cx=\"70\" cy=\"163\" r=\"11\" fill=\"#aa6200\"/><circle cx=\"70\" cy=\"163\" r=\"9\" fill=\"#ffcb51\"/><circle cx=\"350\" cy=\"163\" r=\"7\" fill=\"#263748\"/><circle cx=\"350\" cy=\"163\" r=\"5\" fill=\"#ffdf89\"/><text x=\"70\" y=\"24\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Jorden</text><text x=\"70\" y=\"195\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Solen</text><text x=\"350\" y=\"195\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Stjärna</text><text x=\"36\" y=\"111\" fill=\"#205c9d\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">1 AU</text><text x=\"204\" y=\"186\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">d</text></svg></span><p>Hur långt bort är stjärnan?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avstånd ur parallax: \\(r=\\frac1p\\) (\\(r\\) i pc, \\(p\\) i bågsekunder)</p><div class=\"facit-matte\">\\[r=\\frac{1}{0{,}50}=2{,}0\\ \\mathrm{pc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är 2,0 pc.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avstånd ur parallax: \\(d=\\dfrac{1}{p}\\) (\\(d\\) i pc, \\(p\\) i bågsekunder)</p><div class=\"facit-matte\">\\[d=\\frac{1}{0{,}50}=2{,}0\\ \\mathrm{pc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är 2,0 pc.</p></div>",
   "familj": "Synvinkel, parallax och avståndsenheter",
   "formaga": [
     "procedur"
@@ -68789,7 +68789,7 @@ window.BANK2 = [
   "typ": "parallax ur avstånd",
   "poang": "(1/0/0)",
   "t": "<p>En stjärna ligger 20 pc bort. Hur stor är dess parallax?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avstånd ur parallax: \\(r=\\frac1p\\) (\\(r\\) i pc, \\(p\\) i bågsekunder)</p><div class=\"facit-matte\">\\[p=\\frac{1}{20}=0{,}050''\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Parallaxen är 0,050″.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avstånd ur parallax: \\(d=\\dfrac{1}{p}\\) (\\(d\\) i pc, \\(p\\) i bågsekunder)</p><div class=\"facit-matte\">\\[p=\\frac{1}{20}=0{,}050''\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Parallaxen är 0,050″.</p></div>",
   "familj": "Synvinkel, parallax och avståndsenheter",
   "formaga": [
     "procedur"
@@ -69089,7 +69089,7 @@ window.BANK2 = [
   "typ": "Gaia mäter i millibågsekunder",
   "poang": "(1/0/0)",
   "t": "<p>Rymdteleskopet Gaia mäter en stjärnas parallax till 2,5 millibågsekunder (mas), alltså 0,0025″. Hur långt bort är stjärnan?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avstånd ur parallax: \\(r=\\frac1p\\) (\\(r\\) i pc, \\(p\\) i bågsekunder)</p><div class=\"facit-matte\">\\[r=\\frac{1}{0{,}0025}=400\\ \\mathrm{pc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är 400 pc.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avstånd ur parallax: \\(d=\\dfrac{1}{p}\\) (\\(d\\) i pc, \\(p\\) i bågsekunder)</p><div class=\"facit-matte\">\\[d=\\frac{1}{0{,}0025}=400\\ \\mathrm{pc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är 400 pc.</p></div>",
   "familj": "Synvinkel, parallax och avståndsenheter",
   "formaga": [
     "procedur"
@@ -73958,7 +73958,7 @@ window.BANK2 = [
   "miniräknare": true,
   "geogebra": false,
   "självrättning": true,
-  "t": "<p>I två försök har neutronerna de Broglie-våglängderna 0,12 nm och 0,18 nm. Hur många gånger så stor är rörelseenergin i det första försöket som i det andra? Räkna med icke-relativistiska farter.</p>",
+  "t": "<p>I två försök har neutronerna de Broglie-våglängderna 0,12 nm och 0,18 nm. Räkna med icke-relativistiska farter. Hur många gånger så stor är rörelseenergin i det första försöket som i det andra?</p>",
   "ledtrad": "<p>Hur beror energin på rörelsemängden när massan är densamma?</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">de Broglie-våglängden: \\(\\lambda=\\dfrac hp\\)</p><p>Rörelsemängden är omvänt proportionell mot våglängden.</p><div class=\"facit-matte\">\\[\\frac{p_1}{p_2}=\\frac{\\lambda_2}{\\lambda_1}=\\frac{0{,}18}{0{,}12}=1{,}5\\]</div></li><li><p class=\"facit-rubrik\">Rörelseenergin uttryckt i rörelsemängden: \\(E_k=\\dfrac{p^2}{2m}\\)</p><p>Neutronerna har samma massa i båda försöken.</p><div class=\"facit-matte\">\\[\\frac{E_1}{E_2}=1{,}5^2=2{,}25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Rörelseenergin är cirka 2,3 gånger så stor i det första försöket.</p></div>",
   "svarstyp": "numeriskt",
@@ -73983,7 +73983,7 @@ window.BANK2 = [
   "miniräknare": true,
   "geogebra": false,
   "självrättning": true,
-  "t": "<p>Ett instrument registrerar en partikelstråle endast om partiklarnas de Broglie-våglängd är minst 0,20 nm. Vid farten 600 m/s har partiklarna våglängden 0,15 nm. Hur mycket måste farten minst sänkas för att samma sorts partiklar ska kunna registreras? Räkna med icke-relativistiska farter.</p>",
+  "t": "<p>Ett instrument registrerar en partikelstråle endast om partiklarnas de Broglie-våglängd är minst 0,20 nm. Vid farten 600 m/s har partiklarna våglängden 0,15 nm. Räkna med icke-relativistiska farter. Hur mycket måste farten minst sänkas för att samma sorts partiklar ska kunna registreras?</p>",
   "ledtrad": "<p>Vad händer med våglängden när farten minskar? Vilken fart ger precis gränsvärdet 0,20 nm?</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">de Broglie-våglängden: \\(\\lambda=\\dfrac{h}{mv}\\)</p><p>Partiklarnas massa är densamma, så produkten \\(\\lambda v\\) är konstant.</p><div class=\"facit-matte\">\\[v=\\frac{600\\cdot0{,}15}{0{,}20}=450\\ \\mathrm{m/s}\\]</div><p>En lägre fart ger en längre våglängd. Farten får alltså vara högst 450 m/s.</p></li><li><p class=\"facit-rubrik\">Hur mycket farten måste sänkas</p><div class=\"facit-matte\">\\[600-450=150\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Farten måste sänkas med minst 150 m/s.</p></div>",
   "svarstyp": "numeriskt",
@@ -74009,7 +74009,7 @@ window.BANK2 = [
   "miniräknare": true,
   "geogebra": false,
   "självrättning": true,
-  "t": "<p>I ett försök med elektrondiffraktion är radien hos en viss ring på skärmen proportionell mot elektronernas de Broglie-våglängd. Elektronerna accelereras från vila. Först är ringens radie 18 mm. Vilken av ändringarna skulle minska radien till 9 mm om försöksuppställningen i övrigt är oförändrad? Räkna med icke-relativistiska farter.</p>",
+  "t": "<p>I ett försök med elektrondiffraktion är radien hos en viss ring på skärmen proportionell mot elektronernas de Broglie-våglängd. Elektronerna accelereras från vila. Först är ringens radie 18 mm. Räkna med icke-relativistiska farter. Vilken av ändringarna skulle minska radien till 9 mm om försöksuppställningen i övrigt är oförändrad?</p>",
   "ledtrad": "<p>Hur mycket ska våglängden ändras? Hur ändras då rörelsemängden, och hur hör den ihop med spänningen?</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ringens radie är proportionell mot våglängden</p><p>Radien ska halveras, från 18 mm till 9 mm. Då måste också våglängden halveras.</p></li><li><p class=\"facit-rubrik\">de Broglie-våglängden: \\(\\lambda=\\dfrac hp\\)</p><p>Halva våglängden kräver dubbelt så stor rörelsemängd.</p></li><li><p class=\"facit-rubrik\">Accelerationsspänningen ger rörelseenergin: \\(eU=\\dfrac{p^2}{2m}\\)</p><p>När rörelsemängden fördubblas blir rörelseenergin fyra gånger så stor. Det kräver fyra gånger så hög spänning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Accelerationsspänningen ska fyrdubblas.</p></div>",
   "svarstyp": "alternativ",

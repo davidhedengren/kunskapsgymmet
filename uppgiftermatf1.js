@@ -26157,7 +26157,7 @@ window.BANKMATF1 = [
         "niva": "C",
         "traningsniva": 3,
         "poang": "0/1/0",
-        "ledtrad": "<p>Hur många gånger fler bakterier finns det efter 8,0 h? Vilken ekvation ger det för \\(k\\)?</p>"
+        "ledtrad": "<p>Hur många gånger så många bakterier finns det efter 8,0 h? Vilken ekvation ger det för \\(k\\)?</p>"
       },
       {
         "etikett": "b",
@@ -28404,7 +28404,7 @@ window.BANKMATF1 = [
         "t": "<p>Antalet lodjur \\(N\\) i ett område antas växa så att \\(N^{\\prime}=kN\\), där \\(t\\) är tiden i år. Vid en första inventering fanns 14 lodjur.</p><p>Vid en ny inventering efter 7,0 år fanns 122 lodjur. Vilket värde på \\(k\\) motsvarar det?</p>",
         "kgInstruktion": "Avrunda till två decimaler.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd båda inventeringarna</p><div class=\"facit-matte\">\\[N=14e^{kt}\\]</div><div class=\"facit-matte\">\\[122=14e^{7k}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta startantalet och logaritmera</p><div class=\"facit-matte\">\\[e^{7k}=\\frac{122}{14}\\]</div><div class=\"facit-matte\">\\[7k=\\ln\\left(\\frac{122}{14}\\right)\\]</div><div class=\"facit-matte\">\\[k=\\frac{\\ln(122/14)}7\\approx0{,}30928\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k\\approx0{,}31\\) per år.</p></div>",
-        "ledtrad": "<p>Hur många gånger fler lodjur finns efter sju år? Hur löser du ut en exponent?</p>",
+        "ledtrad": "<p>Hur många gånger så många lodjur finns det efter sju år? Hur löser du ut en exponent?</p>",
         "niva": "E",
         "poang": "1/1/0",
         "traningsniva": 2

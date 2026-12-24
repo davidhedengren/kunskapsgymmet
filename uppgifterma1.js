@@ -25128,7 +25128,7 @@ window.BANKMA1 = [
       "begrepp",
       "procedur"
     ],
-    "ledtrad": "<p>Hur många gånger större är \\(y\\) än \\(x\\)?</p>",
+    "ledtrad": "<p>Hur många gånger så stort är \\(y\\) som \\(x\\)?</p>",
     "svarFormat": "numeriskt",
     "traningsniva": 2,
     "arbetsinsats": 2,
@@ -25719,7 +25719,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>I ett recept är förhållandet mjöl : socker = 4:1. Hur mycket mjöl behövs till 150 g socker?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förhållandet \\(a:b\\): helheten består av \\(a+b\\) lika stora delar</p><div class=\"facit-matte\">\\[\\text{socker: 1 del}=150\\ \\mathrm g\\ \\Rightarrow\\ \\text{mjöl: }4\\cdot150=600\\ \\mathrm g\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 600 g</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sockret är 1 del</p><div class=\"facit-matte\">\\[\\text{1 del}=150\\ \\mathrm g\\]</div></li><li><p class=\"facit-rubrik\">Mjölet är 4 delar</p><div class=\"facit-matte\">\\[4\\cdot150=600\\ \\mathrm g\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 600 g</p></div>",
     "familj": "Tolka och skala förhållanden",
     "geogebra": false,
     "miniräknare": false,
@@ -26050,7 +26050,7 @@ window.BANKMA1 = [
       "begrepp",
       "procedur"
     ],
-    "ledtrad": "<p>Vad gäller alltid för grafen till ett proportionellt samband? Hur många gånger större är \\(y\\) än \\(x\\) i punkten?</p>",
+    "ledtrad": "<p>Vad gäller alltid för grafen till ett proportionellt samband? Hur många gånger så stort är \\(y\\) som \\(x\\) i punkten?</p>",
     "spel": true,
     "traningsniva": 2,
     "arbetsinsats": 2,
@@ -26103,7 +26103,7 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>I vilken av tabellerna är \\(y\\) lika många gånger större än \\(x\\) i varje kolumn?</p>",
+    "ledtrad": "<p>I vilken av tabellerna är \\(y\\) lika många gånger så stort som \\(x\\) i varje kolumn?</p>",
     "spel": true,
     "traningsniva": 2,
     "arbetsinsats": 2,
@@ -26180,7 +26180,7 @@ window.BANKMA1 = [
       "begrepp",
       "procedur"
     ],
-    "ledtrad": "<p>Hur många gånger större är \\(y\\) än \\(x\\) i den markerade punkten?</p>",
+    "ledtrad": "<p>Hur många gånger så stort är \\(y\\) som \\(x\\) i den markerade punkten?</p>",
     "spel": true,
     "traningsniva": 2,
     "arbetsinsats": 2,
@@ -29188,7 +29188,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Låt \\(A(B)=\\frac{B+2}{B}\\), där \\(B\\neq0\\). Undersök om \\(A\\) ökar, minskar eller är oförändrat när \\(B\\) ersätts av 2B. Behandla både positiva och negativa \\(B\\) och motivera generellt.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela upp bråket i två termer</p><div class=\"facit-matte\">\\[A(B)=\\frac{B+2}{B}=1+\\frac2B\\]</div></li><li><p class=\"facit-rubrik\">Ersätt \\(B\\) med 2B</p><div class=\"facit-matte\">\\[A(2B)=1+\\frac2{2B}=1+\\frac1B\\]</div></li><li><p class=\"facit-rubrik\">Undersök skillnaden mellan nytt och gammalt värde</p><div class=\"facit-matte\">\\[A(2B)-A(B)=\\frac1B-\\frac2B=-\\frac1B\\]</div></li><li><p class=\"facit-rubrik\">Tecknet på \\(-\\frac1B\\) beror på \\(B\\)</p><p>För \\(B\\gt0\\) är \\(-\\frac1B\\lt0\\), så \\(A\\) minskar. För \\(B\\lt0\\) är \\(-\\frac1B\\gt0\\), så \\(A\\) ökar. Skillnaden är aldrig noll, så \\(A\\) är aldrig oförändrat.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(A\\) minskar när \\(B\\gt0\\) och ökar när \\(B\\lt0\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela upp bråket i två termer</p><div class=\"facit-matte\">\\[A(B)=\\frac{B+2}{B}=1+\\frac2B\\]</div></li><li><p class=\"facit-rubrik\">Ersätt \\(B\\) med \\(2B\\)</p><div class=\"facit-matte\">\\[A(2B)=1+\\frac2{2B}=1+\\frac1B\\]</div></li><li><p class=\"facit-rubrik\">Undersök skillnaden mellan nytt och gammalt värde</p><div class=\"facit-matte\">\\[A(2B)-A(B)=\\frac1B-\\frac2B=-\\frac1B\\]</div></li><li><p class=\"facit-rubrik\">Tecknet på \\(-\\frac1B\\) beror på \\(B\\)</p><p>För \\(B\\gt0\\) är \\(-\\frac1B\\lt0\\), så \\(A\\) minskar. För \\(B\\lt0\\) är \\(-\\frac1B\\gt0\\), så \\(A\\) ökar. Skillnaden är aldrig noll, så \\(A\\) är aldrig oförändrat.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(A\\) minskar när \\(B\\gt0\\) och ökar när \\(B\\lt0\\).</p></div>",
     "ledtrad": "<p>Vilket tecken har skillnaden mellan det nya och det gamla värdet?</p>",
     "niva": "A",
     "poang": "0/0/3",
@@ -30531,7 +30531,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Två fordon startar samtidigt och kör samma sträcka på 24 km med konstant fart. Det ena kör dubbelt så fort som det andra och kommer fram 10 minuter tidigare. Bestäm båda farterna i km/h, den lägre först. Du kan använda \\(s=vt\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beskriv farterna och restiderna</p><p>Låt den lägre farten vara \\(v\\) km/h. Den högre är då 2v km/h. Sträcka dividerad med fart ger tiderna i timmar:</p><div class=\"facit-matte\">\\[t_\\mathrm{långsam}=\\frac{24}{v}\\]</div><div class=\"facit-matte\">\\[t_\\mathrm{snabb}=\\frac{24}{2v}=\\frac{12}{v}\\]</div></li><li><p class=\"facit-rubrik\">Skriv tidsskillnaden i samma enhet</p><div class=\"facit-matte\">\\[10\\,\\mathrm{min}=\\frac{10}{60}\\,\\mathrm{h}=\\frac16\\,\\mathrm{h}\\]</div><div class=\"facit-matte\">\\[\\frac{24}{v}-\\frac{12}{v}=\\frac16\\]</div></li><li><p class=\"facit-rubrik\">Förenkla vänsterledet och lös ut \\(v\\)</p><div class=\"facit-matte\">\\[\\frac{12}{v}=\\frac16\\quad\\Rightarrow\\quad72=v\\]</div><p>Farterna är därför 72 km/h och \\(2\\cdot72=144\\) km/h.</p></li><li><p class=\"facit-rubrik\">Kontrollera restiderna</p><div class=\"facit-matte\">\\[\\frac{24}{72}\\,\\mathrm{h}=20\\,\\mathrm{min}\\]</div><div class=\"facit-matte\">\\[\\frac{24}{144}\\,\\mathrm{h}=10\\,\\mathrm{min}\\]</div><p>Skillnaden är 10 minuter, som i frågan.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 72 km/h och 144 km/h.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beskriv farterna och restiderna</p><p>Låt den lägre farten vara \\(v\\) km/h. Den högre är då \\(2v\\) km/h. Sträcka dividerad med fart ger tiderna i timmar:</p><div class=\"facit-matte\">\\[t_\\mathrm{långsam}=\\frac{24}{v}\\]</div><div class=\"facit-matte\">\\[t_\\mathrm{snabb}=\\frac{24}{2v}=\\frac{12}{v}\\]</div></li><li><p class=\"facit-rubrik\">Skriv tidsskillnaden i samma enhet</p><div class=\"facit-matte\">\\[10\\,\\mathrm{min}=\\frac{10}{60}\\,\\mathrm{h}=\\frac16\\,\\mathrm{h}\\]</div><div class=\"facit-matte\">\\[\\frac{24}{v}-\\frac{12}{v}=\\frac16\\]</div></li><li><p class=\"facit-rubrik\">Förenkla vänsterledet och lös ut \\(v\\)</p><div class=\"facit-matte\">\\[\\frac{12}{v}=\\frac16\\quad\\Rightarrow\\quad72=v\\]</div><p>Farterna är därför 72 km/h och \\(2\\cdot72=144\\) km/h.</p></li><li><p class=\"facit-rubrik\">Kontrollera restiderna</p><div class=\"facit-matte\">\\[\\frac{24}{72}\\,\\mathrm{h}=20\\,\\mathrm{min}\\]</div><div class=\"facit-matte\">\\[\\frac{24}{144}\\,\\mathrm{h}=10\\,\\mathrm{min}\\]</div><p>Skillnaden är 10 minuter, som i frågan.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 72 km/h och 144 km/h.</p></div>",
     "ledtrad": "<p>Hur uttrycker du restiden med sträckan och farten?</p>",
     "niva": "C",
     "poang": "0/2/0",
@@ -34620,7 +34620,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Tre på varandra följande heltal är \\(n-1\\), \\(n\\) och \\(n+1\\).</p><p>a) Visa att summan av deras kvadrater kan skrivas \\(3n^2+2\\).<br>b) Använd resultatet för att visa att summan aldrig är delbar med 3.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utveckla kvadraterna</p><div class=\"facit-matte\">\\[(n-1)^2=n^2-2n+1\\]</div><div class=\"facit-matte\">\\[(n+1)^2=n^2+2n+1\\]</div><p>Lägg ihop alla tre kvadrater. Termerna \\(-2n\\) och +2n tar ut varandra:</p><div class=\"facit-matte\">\\[(n-1)^2+n^2+(n+1)^2\\]</div><div class=\"facit-matte\">\\[=3n^2+2\\]</div></li><li><p class=\"facit-rubrik\">Undersök delbarheten</p><p>Eftersom \\(n\\) är ett heltal är även \\(n^2\\) ett heltal. Talet \\(3n^2\\) är därför delbart med 3. När 2 läggs till får vi resten 2 vid division med 3.</p></li><li><p class=\"facit-rubrik\">Kontrollera att slutsatsen gäller alla heltal</p><p>Ingen del av argumentet kräver \\(n\\gt0\\). Även negativa heltal och \\(n=0\\) ger ett heltal \\(n^2\\) och därmed samma rest 2.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) \\(3n^2+2\\). b) Summan är aldrig delbar med 3 eftersom resten alltid är 2.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utveckla kvadraterna</p><div class=\"facit-matte\">\\[(n-1)^2=n^2-2n+1\\]</div><div class=\"facit-matte\">\\[(n+1)^2=n^2+2n+1\\]</div><p>Lägg ihop alla tre kvadrater. Termerna \\(-2n\\) och \\(+2n\\) tar ut varandra:</p><div class=\"facit-matte\">\\[(n-1)^2+n^2+(n+1)^2\\]</div><div class=\"facit-matte\">\\[=3n^2+2\\]</div></li><li><p class=\"facit-rubrik\">Undersök delbarheten</p><p>Eftersom \\(n\\) är ett heltal är även \\(n^2\\) ett heltal. Talet \\(3n^2\\) är därför delbart med 3. När 2 läggs till får vi resten 2 vid division med 3.</p></li><li><p class=\"facit-rubrik\">Kontrollera att slutsatsen gäller alla heltal</p><p>Ingen del av argumentet kräver \\(n\\gt0\\). Även negativa heltal och \\(n=0\\) ger ett heltal \\(n^2\\) och därmed samma rest 2.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) \\(3n^2+2\\). b) Summan är aldrig delbar med 3 eftersom resten alltid är 2.</p></div>",
     "ledtrad": "<p>Vad händer med termerna som innehåller \\(n\\) i första graden när de två kvadraterna utvecklas?</p>",
     "niva": "C",
     "poang": "0/3/0",
@@ -64736,7 +64736,7 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Hur många gånger större blir \\(y\\) när \\(x\\) multipliceras med 1,5?</p>",
+    "ledtrad": "<p>Hur många gånger så stort blir \\(y\\) när \\(x\\) multipliceras med 1,5?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -66140,7 +66140,7 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Hur många gånger fler celler är det efter fyra timmar? Hur många gånger har samma faktor då använts?</p>",
+    "ledtrad": "<p>Hur många gånger så många celler är det efter fyra timmar? Hur många gånger har samma faktor då använts?</p>",
     "svarFormat": "numeriskt",
     "traningsniva": 3,
     "arbetsinsats": 2,
@@ -66203,7 +66203,7 @@ window.BANKMA1 = [
       "begrepp",
       "procedur"
     ],
-    "ledtrad": "<p>Hur många gånger större är 105 än 70? Vad blir det talet i kvadrat?</p>",
+    "ledtrad": "<p>Hur många gånger så stort är 105 som 70? Vad blir det talet i kvadrat?</p>",
     "svarFormat": "procent",
     "traningsniva": 3,
     "arbetsinsats": 2,
@@ -92464,7 +92464,7 @@ window.BANKMA1 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm längderna</p><div class=\"facit-matte\">\\[\\begin{aligned}&|\\vec u|=\\sqrt{6^2+8^2}=10\\\\&|\\vec v|=\\sqrt{9^2+12^2}=15\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kvoten mellan längderna är samma tal som \\(k\\)</p><div class=\"facit-matte\">\\[\\frac{|\\vec v|}{|\\vec u|}=\\frac{15}{10}=1{,}5\\]</div><p>När en vektor multipliceras med ett positivt tal \\(k\\) blir den \\(k\\) gånger så lång.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{|\\vec v|}{|\\vec u|}=k=1{,}5\\)</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Hur lång är \\(\\vec u\\)? Hur lång är \\(\\vec v\\)? Hur många gånger längre är den ena?</p>",
+        "ledtrad": "<p>Hur lång är \\(\\vec u\\)? Hur lång är \\(\\vec v\\)? Hur många gånger så lång är den ena som den andra?</p>",
         "traningsniva": 3,
         "arbetsinsats": 2
       },
@@ -92474,7 +92474,7 @@ window.BANKMA1 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorn som ger längden 25: \\(\\frac{25}{|\\vec u|}\\)</p><div class=\"facit-matte\">\\[\\frac{25}{10}=2{,}5\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera \\(\\vec u\\) med 2,5</p><div class=\"facit-matte\">\\[2{,}5\\cdot(6,\\ 8)=(15,\\ 20)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[\\sqrt{15^2+20^2}=\\sqrt{625}=25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vektorn är \\((15,\\ 20)\\).</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Hur många gånger längre än \\(\\vec u\\) ska vektorn vara?</p>",
+        "ledtrad": "<p>Hur många gånger så lång som \\(\\vec u\\) ska vektorn vara?</p>",
         "traningsniva": 3,
         "arbetsinsats": 2
       }
@@ -126475,7 +126475,7 @@ window.BANKMA1 = [
       "intervall",
       "intervall"
     ],
-    "ledtrad": "<p>Hur stort är beloppet \\(L\\) efter 8 år? Hur många gånger större än startvärdet är det?</p>",
+    "ledtrad": "<p>Hur stort är beloppet \\(L\\) efter 8 år? Hur många gånger så stort som startvärdet är det?</p>",
     "traningsniva": 5,
     "arbetsinsats": 3,
     "spel": false,
@@ -127254,7 +127254,7 @@ window.BANKMA1 = [
       "modellering",
       "procedur"
     ],
-    "ledtrad": "<p><strong>a)</strong> Hur många gånger större är 605 än 500? Det är faktorn för två steg.</p><p><strong>b)</strong> Vilket tal gånger sig självt är \\(\\frac{605}{500}\\)? Hur många gånger ska det användas till \\(t=5\\)?</p>",
+    "ledtrad": "<p><strong>a)</strong> Hur många gånger så stort är 605 som 500? Det är faktorn för två steg.</p><p><strong>b)</strong> Vilket tal gånger sig självt är \\(\\frac{605}{500}\\)? Hur många gånger ska det användas till \\(t=5\\)?</p>",
     "traningsniva": 4,
     "arbetsinsats": 2,
     "spel": true,
@@ -127275,7 +127275,7 @@ window.BANKMA1 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktorn över två steg</p><div class=\"facit-matte\">\\[\\dfrac{605}{500}=1{,}21\\]</div></li><li><p class=\"facit-rubrik\">Två steg med faktorn \\(a\\)</p><div class=\"facit-matte\">\\[a^2=1{,}21\\]</div><div class=\"facit-matte\">\\[a=\\sqrt{1{,}21}=1{,}1\\]</div></li><li><p class=\"facit-rubrik\">Startvärdet 500</p><div class=\"facit-matte\">\\[P(t)=500\\cdot1{,}1^t\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(P(t)=500\\cdot1{,}1^t\\)</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Hur många gånger större är 605 än 500? Det är faktorn för två steg.</p>",
+        "ledtrad": "<p>Hur många gånger så stort är 605 som 500? Det är faktorn för två steg.</p>",
         "traningsniva": 4,
         "arbetsinsats": 2
       },
@@ -131535,7 +131535,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>En bil kör till en stuga med medelhastigheten 90 km/h och samma väg hem med 60 km/h.</p><p>Vilken är medelhastigheten för hela resan?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kalla sträckan \\(d\\) km och räkna ut tiderna</p><p>Tiden dit är \\(\\frac d{90}\\) h och tiden hem \\(\\frac d{60}\\) h.</p></li><li><p class=\"facit-rubrik\">Medelhastighet: total sträcka delad med total tid</p><div class=\"facit-matte\">\\[v=\\frac{2d}{\\frac d{90}+\\frac d{60}}\\]</div></li><li><p class=\"facit-rubrik\">Förläng nämnarens bråk till 180-delar</p><div class=\"facit-matte\">\\[\\frac d{90}+\\frac d{60}=\\frac{2d}{180}+\\frac{3d}{180}\\]</div><div class=\"facit-matte\">\\[=\\frac{5d}{180}=\\frac d{36}\\]</div></li><li><p class=\"facit-rubrik\">Dela 2d med nämnaren</p><div class=\"facit-matte\">\\[v=2d\\cdot\\frac{36}d=72\\]</div></li><li><p class=\"facit-rubrik\">Pröva med 180 km</p><p>Dit tar 2 h och hem 3 h: 360 km på 5 h är 72 km/h. Svaret är inte 75 km/h, eftersom bilen kör längre tid med den lägre hastigheten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 72 km/h</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kalla sträckan \\(d\\) km och räkna ut tiderna</p><p>Tiden dit är \\(\\frac d{90}\\) h och tiden hem \\(\\frac d{60}\\) h.</p></li><li><p class=\"facit-rubrik\">Medelhastighet: total sträcka delad med total tid</p><div class=\"facit-matte\">\\[v=\\frac{2d}{\\frac d{90}+\\frac d{60}}\\]</div></li><li><p class=\"facit-rubrik\">Förläng nämnarens bråk till 180-delar</p><div class=\"facit-matte\">\\[\\frac d{90}+\\frac d{60}=\\frac{2d}{180}+\\frac{3d}{180}\\]</div><div class=\"facit-matte\">\\[=\\frac{5d}{180}=\\frac d{36}\\]</div></li><li><p class=\"facit-rubrik\">Dela \\(2d\\) med nämnaren</p><div class=\"facit-matte\">\\[v=2d\\cdot\\frac{36}d=72\\]</div></li><li><p class=\"facit-rubrik\">Pröva med 180 km</p><p>Dit tar 2 h och hem 3 h: 360 km på 5 h är 72 km/h. Svaret är inte 75 km/h, eftersom bilen kör längre tid med den lägre hastigheten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 72 km/h</p></div>",
     "familj": "Ekvationer med nämnare",
     "formaga": [
       "problemlösning",
@@ -131933,7 +131933,7 @@ window.BANKMA1 = [
         "etikett": "b",
         "t": "<p>I ett storkök går det åt 1,8 kg fisk till 12 portioner.</p><p>Hur mycket fisk behövs till 30 portioner?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mängd per portion</p><div class=\"facit-matte\">\\[\\frac{1{,}8}{12}=0{,}15\\text{ kg}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med antalet portioner</p><div class=\"facit-matte\">\\[30\\cdot0{,}15=4{,}5\\text{ kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,5 kg.</p></div>",
-        "ledtrad": "<p>Hur många gånger fler portioner är 30 än 12?</p>",
+        "ledtrad": "<p>Hur många gånger så många portioner är 30 som 12?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
@@ -136451,7 +136451,7 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Hur många gånger större är den stora skyltens area? Vilket tal gånger sig självt ger det?</p>",
+    "ledtrad": "<p>Hur många gånger så stor är den stora skyltens area? Vilket tal gånger sig självt ger det?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
@@ -138814,7 +138814,7 @@ window.BANKMA1 = [
         "etikett": "b",
         "t": "<p>Ett recept i ett storkök kräver 900 g potatis till 6 portioner. Mängderna är proportionella.</p><div class=\"spel-en-del\">Hur mycket behövs till 15 portioner?</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gram per portion</p><div class=\"facit-matte\">\\[\\frac{900}{6}=150\\text{ g}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med 15 portioner</p><div class=\"facit-matte\">\\[15\\cdot150=2\\,250\\text{ g}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 250 g.</p></div>",
-        "ledtrad": "<p>Hur många gånger fler portioner är 15 än 6?</p>",
+        "ledtrad": "<p>Hur många gånger så många portioner är 15 som 6?</p>",
         "niva": "E",
         "poang": "1/0/0"
       },
@@ -143017,7 +143017,7 @@ window.BANKMA1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "cm",
-    "ledtrad": "<p>Hur många gånger längre är 10 cm än 4 cm? Samma tal gäller för alla sidor.</p>",
+    "ledtrad": "<p>Hur många gånger så lång är sidan 10 cm som sidan 4 cm? Samma tal gäller för alla sidor.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -148308,7 +148308,7 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Hur många gånger större är 13,5 än 3?</p>",
+    "ledtrad": "<p>Hur många gånger så stort är 13,5 som 3?</p>",
     "spel": true,
     "traningsniva": 3,
     "arbetsinsats": 2,
@@ -152135,7 +152135,7 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Hur mycket grädde går det åt per person? Eller: hur många gånger fler är 6 personer än 4?</p>",
+    "ledtrad": "<p>Hur mycket grädde går det åt per person? Eller: hur många gånger så många är 6 personer som 4?</p>",
     "svarFormat": "bråk",
     "svarEnhet": "dl",
     "traningsniva": 2,
@@ -153241,7 +153241,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Saft ska blandas med vatten i förhållandet 1:4. Hur många dl vatten ska blandas med 2 dl saft?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förhållandet \\(a:b\\): helheten består av \\(a+b\\) lika stora delar</p><div class=\"facit-matte\">\\[\\text{vatten}=4\\cdot2=8\\ \\mathrm{dl}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 dl</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Saften är 1 del</p><div class=\"facit-matte\">\\[\\text{1 del}=2\\ \\mathrm{dl}\\]</div></li><li><p class=\"facit-rubrik\">Vattnet är 4 delar</p><div class=\"facit-matte\">\\[4\\cdot2=8\\ \\mathrm{dl}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 dl</p></div>",
     "familj": "Tolka och skala förhållanden",
     "geogebra": false,
     "miniräknare": false,
@@ -153404,7 +153404,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En tv-bild har formatet 16:9, alltså bredd : höjd. Bilden är 1,2 m bred. Hur hög är den?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förhållandet \\(a:b\\): helheten består av \\(a+b\\) lika stora delar</p><div class=\"facit-matte\">\\[\\text{höjd}=\\frac{9}{16}\\cdot1{,}2=0{,}675\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,675 m</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bredden är 16 delar</p><div class=\"facit-matte\">\\[\\text{1 del}=\\frac{1{,}2}{16}=0{,}075\\ \\mathrm m\\]</div></li><li><p class=\"facit-rubrik\">Höjden är 9 delar</p><div class=\"facit-matte\">\\[9\\cdot0{,}075=0{,}675\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,675 m</p></div>",
     "familj": "Tolka och skala förhållanden",
     "geogebra": false,
     "miniräknare": true,
@@ -153415,7 +153415,7 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Hur många gånger större än 16 är bredden i det här fallet?</p>",
+    "ledtrad": "<p>Bredden motsvarar 16 lika stora delar. Hur många av delarna är höjden?</p>",
     "svarFormat": "decimalform",
     "svarEnhet": "m",
     "traningsniva": 3,
@@ -153844,7 +153844,7 @@ window.BANKMA1 = [
       "procedur",
       "problemlösning"
     ],
-    "ledtrad": "<p>Hur många gånger större är \\(y\\) än \\(x\\) i den första kolumnen?</p>",
+    "ledtrad": "<p>Hur många gånger så stort är \\(y\\) som \\(x\\) i den första kolumnen?</p>",
     "svarFormat": "decimalform",
     "traningsniva": 2,
     "arbetsinsats": 2,
@@ -154003,7 +154003,7 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Hur många gånger större är 1,35 m än 18 cm?</p>",
+    "ledtrad": "<p>Hur många gånger så stort är djupet 1,35 m som 18 cm?</p>",
     "svarFormat": "decimalform",
     "svarEnhet": "h",
     "traningsniva": 2,
@@ -155258,7 +155258,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Till pizzadeg blandas mjöl och vatten i förhållandet 5:3 (räknat i gram). Hur många gram vatten behövs till 500 g mjöl?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förhållandet \\(a:b\\): helheten består av \\(a+b\\) lika stora delar</p><div class=\"facit-matte\">\\[\\text{en del}=\\frac{500}{5}=100\\ \\mathrm g\\ \\Rightarrow\\ \\text{vatten}=3\\cdot100=300\\ \\mathrm g\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 300 g</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mjölet är 5 delar</p><div class=\"facit-matte\">\\[\\text{1 del}=\\frac{500}{5}=100\\ \\mathrm g\\]</div></li><li><p class=\"facit-rubrik\">Vattnet är 3 delar</p><div class=\"facit-matte\">\\[3\\cdot100=300\\ \\mathrm g\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 300 g</p></div>",
     "familj": "Tolka och skala förhållanden",
     "geogebra": false,
     "miniräknare": false,
@@ -155708,7 +155708,7 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Hur många gånger längre är 42 km än 15 km?</p>",
+    "ledtrad": "<p>Hur många gånger så lång är sträckan 42 km som 15 km?</p>",
     "svarFormat": "heltal",
     "svarEnhet": "min",
     "traningsniva": 3,
@@ -169115,7 +169115,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Är det radien eller diametern du känner till? Ungefär hur många gånger längre än diametern är omkretsen?</p>",
+    "ledtrad": "<p>Är det radien eller diametern du känner till? Ungefär hur många gånger så lång som diametern är omkretsen?</p>",
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 81.68140899333463,
@@ -170171,7 +170171,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Hur många gånger större är den stora triangeln?</p>",
+    "ledtrad": "<p>Hur många gånger så långa är sidorna i den stora triangeln?</p>",
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 10,
@@ -172703,7 +172703,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>I vilken av tabellerna är \\(y\\) alltid lika många gånger större än \\(x\\)?</p>",
+    "ledtrad": "<p>I vilken av tabellerna är \\(y\\) alltid lika många gånger så stort som \\(x\\)?</p>",
     "svarstyp": "alternativ",
     "rättSvar": null,
     "tolerans": null,
@@ -176408,7 +176408,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Saft ska blandas med vatten i förhållandet 1:5. Du har 3 dl saft.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"264\" height=\"112\" viewBox=\"0 0 264 112\" role=\"img\" aria-label=\"Stapelmodell med en ruta saft och fem rutor vatten.\"><title>Stapelmodell med en ruta saft och fem rutor vatten.</title><rect x=\"1\" y=\"1\" width=\"262\" height=\"110\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"30\" y=\"40\" width=\"34\" height=\"34\" fill=\"#eed4de\" stroke=\"#b03a6b\" stroke-width=\"1.8\"/><text x=\"47.0\" y=\"96.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#b03a6b\" font-weight=\"bold\">saft</text><rect x=\"64\" y=\"40\" width=\"34\" height=\"34\" fill=\"#d1e6f3\" stroke=\"#2f8fca\" stroke-width=\"1.8\"/><rect x=\"98\" y=\"40\" width=\"34\" height=\"34\" fill=\"#d1e6f3\" stroke=\"#2f8fca\" stroke-width=\"1.8\"/><rect x=\"132\" y=\"40\" width=\"34\" height=\"34\" fill=\"#d1e6f3\" stroke=\"#2f8fca\" stroke-width=\"1.8\"/><rect x=\"166\" y=\"40\" width=\"34\" height=\"34\" fill=\"#d1e6f3\" stroke=\"#2f8fca\" stroke-width=\"1.8\"/><rect x=\"200\" y=\"40\" width=\"34\" height=\"34\" fill=\"#d1e6f3\" stroke=\"#2f8fca\" stroke-width=\"1.8\"/><text x=\"149.0\" y=\"96.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#2f8fca\" font-weight=\"bold\">vatten</text></svg></span><p>Hur många dl vatten ska du använda?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förhållandet \\(a:b\\): helheten består av \\(a+b\\) lika stora delar</p><div class=\"facit-matte\">\\[\\text{vatten}=5\\cdot3=15\\ \\mathrm{dl}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 dl</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Saften är 1 del</p><div class=\"facit-matte\">\\[\\text{1 del}=3\\ \\mathrm{dl}\\]</div></li><li><p class=\"facit-rubrik\">Vattnet är 5 delar</p><div class=\"facit-matte\">\\[5\\cdot3=15\\ \\mathrm{dl}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 dl</p></div>",
     "familj": "Blanda i ett givet förhållande",
     "formaga": [
       "procedur"
@@ -182237,7 +182237,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "t": "<p>Ett liggande foto är 18 cm brett och 12 cm högt. Det ska förstoras, utan att beskäras eller vridas, så att det får plats i en ram vars öppning är 44 cm bred och 31 cm hög. Fotot görs så stort som möjligt. Hur många centimeter blir det tomt ovanför och under fotot tillsammans?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Om fotot fyller hela bredden 44 cm</p><div class=\"facit-matte\">\\[h=44\\cdot\\frac{12}{18}\\approx29{,}33\\,\\text{cm}\\]</div><p>Höjden ryms inom 31 cm, så det är bredden som begränsar förstoringen.</p></li><li><p class=\"facit-rubrik\">Tomrum ovanför och under tillsammans</p><div class=\"facit-matte\">\\[31-29{,}33\\approx1{,}7\\,\\text{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,7 cm</p></div>",
-    "ledtrad": "<p>Hur många gånger större får bredden bli? Hur många gånger större får höjden bli?</p>",
+    "ledtrad": "<p>Hur många gånger så stor får bredden bli? Hur många gånger så stor får höjden bli?</p>",
     "rättSvar": 1.6666666666666679,
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
@@ -208807,7 +208807,7 @@ window.BANKMA1 = [
   "familj": "Proportionella samband",
   "t": "<p>En luftmätare visar ett värde som är direkt proportionellt mot den verkliga halten. Vid den verkliga halten 40 visar mätaren 50. Båda värdena anges i samma enhet. Vilken är den verkliga halten när mätaren visar 75?</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Så många gånger större är det nya mätvärdet</p><div class=\"facit-matte\">\\[\\frac{75}{50}=1{,}5\\]</div></li><li><p class=\"facit-rubrik\">Den verkliga halten ökar lika många gånger</p><div class=\"facit-matte\">\\[40\\cdot1{,}5=60\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60</p></div>",
-  "ledtrad": "<p>Hur många gånger större är mätarens värde än den verkliga halten?</p>",
+  "ledtrad": "<p>Hur många gånger så stort är mätarens värde som den verkliga halten?</p>",
   "niva": "E",
   "poang": "1/0/0",
   "formaga": [

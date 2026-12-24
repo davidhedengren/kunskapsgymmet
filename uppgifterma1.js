@@ -6565,7 +6565,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Antalet varor i ett lager ändras med \\(-18\\) första dagen, \\(+27\\) andra dagen och \\(-14\\) tredje dagen.</p><p>Hur stor är den totala förändringen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv förändringarna med tecken</p><p>Minskning är negativ och ökning positiv: −18, +27 och −14.</p></li><li><p class=\"facit-rubrik\">Lägg ihop förändringarna</p><div class=\"facit-matte\">\\[-18+27-14=9-14=-5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> −5 enheter, alltså en minskning med 5 enheter.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv förändringarna med tecken</p><p>Minskning är negativ och ökning positiv: −18, +27 och −14.</p></li><li><p class=\"facit-rubrik\">Lägg ihop förändringarna</p><div class=\"facit-matte\">\\[-18+27-14=9-14=-5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> −5 varor, alltså en minskning med 5 varor.</p></div>",
     "familj": "Negativa tal i vardagen",
     "geogebra": false,
     "miniräknare": false,
@@ -37154,9 +37154,9 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": true,
-    "t": "<p>Två abonnemang kostar A: 79 kr + 2,50 kr per använd enhet och B: 139 kr + 1 kr per enhet. Antalet enheter är ett icke-negativt heltal. För vilket antal enheter är alternativen lika dyra? Vilket är billigast för alla andra antal? Motivera.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Priserna för \\(x\\) enheter</p><div class=\"facit-matte\">\\[A=79+2{,}50x\\]</div><div class=\"facit-matte\">\\[B=139+x\\]</div></li><li><p class=\"facit-rubrik\">Lika dyra: sätt priserna lika</p><div class=\"facit-matte\">\\[79+2{,}50x=139+x\\]</div><div class=\"facit-matte\">\\[1{,}50x=60\\]</div><div class=\"facit-matte\">\\[x=40\\]</div></li><li><p class=\"facit-rubrik\">Undersök tecknet på skillnaden</p><div class=\"facit-matte\">\\[A-B=1{,}50x-60\\]</div><p>Skillnaden är negativ när \\(x\\lt40\\), alltså är A billigast då. Den är positiv när \\(x\\gt40\\), och då är B billigast.</p></li><li><p class=\"facit-rubrik\">Tolka för heltal \\(x\\ge0\\)</p><p>Vid 40 enheter kostar båda \\(139+40=179\\) kr. För 0–39 enheter är A billigast, och från 41 enheter är B billigast.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lika dyra vid 40 enheter. A är billigast för 0–39 enheter och B för 41 enheter eller fler.</p></div>",
-    "ledtrad": "<p>Vid vilket antal enheter är priserna lika? Vilket av dem ökar snabbast efter det?</p>",
+    "t": "<p>Två laddabonnemang för elbil kostar A: 79 kr + 2,50 kr per kWh och B: 139 kr + 1 kr per kWh. Räkna med hela kWh. För vilket antal kWh är alternativen lika dyra? Vilket är billigast för alla andra antal? Motivera.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Priserna för \\(x\\) kWh</p><div class=\"facit-matte\">\\[A=79+2{,}50x\\]</div><div class=\"facit-matte\">\\[B=139+x\\]</div></li><li><p class=\"facit-rubrik\">Lika dyra: sätt priserna lika</p><div class=\"facit-matte\">\\[79+2{,}50x=139+x\\]</div><div class=\"facit-matte\">\\[1{,}50x=60\\]</div><div class=\"facit-matte\">\\[x=40\\]</div></li><li><p class=\"facit-rubrik\">Undersök tecknet på skillnaden</p><div class=\"facit-matte\">\\[A-B=1{,}50x-60\\]</div><p>Skillnaden är negativ när \\(x\\lt40\\), alltså är A billigast då. Den är positiv när \\(x\\gt40\\), och då är B billigast.</p></li><li><p class=\"facit-rubrik\">Tolka för heltal \\(x\\ge0\\)</p><p>Vid 40 kWh kostar båda \\(139+40=179\\) kr. För 0–39 kWh är A billigast, och från 41 kWh är B billigast.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lika dyra vid 40 kWh. A är billigast för 0–39 kWh och B för 41 kWh eller mer.</p></div>",
+    "ledtrad": "<p>Vid vilket antal kWh är priserna lika? Vilket av dem ökar snabbast efter det?</p>",
     "niva": "C",
     "poang": "0/2/0",
     "arbetsinsats": 2,
@@ -56190,8 +56190,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Modell A ökar med 120 enheter per år. Modell B ökar med 6 % per år. Förklara kort vilken modell som är linjär och vilken som är exponentiell.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A ökar med lika många enheter varje år</p><p>+120 varje år är en konstant skillnad, så A är linjär.</p></li><li><p class=\"facit-rubrik\">B ökar med lika många procent varje år</p><p>+6 % betyder att värdet multipliceras med 1,06 varje år, så B är exponentiell.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A är linjär och B är exponentiell.</p></div>",
+    "t": "<p>Två modeller beskriver antalet medlemmar i en förening. Enligt modell A ökar antalet med 120 medlemmar per år. Enligt modell B ökar det med 6 % per år. Förklara kort vilken modell som är linjär och vilken som är exponentiell.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A ökar med lika många medlemmar varje år</p><p>+120 varje år är en konstant skillnad, så A är linjär.</p></li><li><p class=\"facit-rubrik\">B ökar med lika många procent varje år</p><p>+6 % betyder att värdet multipliceras med 1,06 varje år, så B är exponentiell.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A är linjär och B är exponentiell.</p></div>",
     "familj": "Jämföra linjär och exponentiell tillväxt",
     "geogebra": false,
     "miniräknare": true,
@@ -64393,8 +64393,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Ett värde är 200 från början och ökar med 10 % per år. Bestäm värdet efter 3 år.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Startvärdet 200 multipliceras med 1,10 en gång per år</p><div class=\"facit-matte\">\\[200\\cdot1{,}10^3\\]</div></li><li><p class=\"facit-rubrik\">Räkna potensen först</p><div class=\"facit-matte\">\\[1{,}10^3=1{,}331\\]</div><div class=\"facit-matte\">\\[200\\cdot1{,}331=266{,}2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 266,2</p></div>",
+    "t": "<p>Ett samlarkort är värt 200 kr. Värdet ökar med 10 % per år. Vad är kortet värt efter 3 år?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Startvärdet 200 multipliceras med 1,10 en gång per år</p><div class=\"facit-matte\">\\[200\\cdot1{,}10^3\\]</div></li><li><p class=\"facit-rubrik\">Räkna potensen först</p><div class=\"facit-matte\">\\[1{,}10^3=1{,}331\\]</div><div class=\"facit-matte\">\\[200\\cdot1{,}331=266{,}2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kortet är värt cirka 266 kr.</p></div>",
     "familj": "Bestämma och använda exponentialfunktioner",
     "geogebra": false,
     "miniräknare": true,
@@ -64413,7 +64413,8 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Bestämma och använda exponentialfunktion"
     ],
-    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+    "ändrad": "kvalitetslyft fas 5 2026-12-16",
+    "svarEnhet": "kr"
   },
   {
     "id": "2.406",
@@ -66006,8 +66007,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Ett värde ökar först med 30 % och minskar sedan med 30 %.</p><p>Bestäm den totala förändringsfaktorn och den totala procentuella förändringen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ökning med 30 % ger faktorn 1,30, minskning med 30 % faktorn 0,70</p><div class=\"facit-matte\">\\[1+0{,}30=1{,}30\\]</div><div class=\"facit-matte\">\\[1-0{,}30=0{,}70\\]</div></li><li><p class=\"facit-rubrik\">Förändringar efter varandra multipliceras</p><div class=\"facit-matte\">\\[1{,}30\\cdot0{,}70=0{,}91\\]</div></li><li><p class=\"facit-rubrik\">Jämför den totala faktorn med 1</p><div class=\"facit-matte\">\\[1-0{,}91=0{,}09\\]</div><p>Värdet har minskat med 9 %.</p></li><li><p class=\"facit-rubrik\">Varför tar de inte ut varandra?</p><p>Minskningen räknas på det högre värdet. Med 100 kr från början: 100 kr blir 130 kr, och 30 % av 130 kr är 39 kr, så det blir 91 kr kvar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Faktorn är 0,91, alltså en minskning med 9 %.</p></div>",
+    "t": "<p>Priset på en cykel höjs först med 30 % och sänks sedan med 30 %.</p><p>Bestäm den totala förändringsfaktorn och den totala procentuella förändringen.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ökning med 30 % ger faktorn 1,30, minskning med 30 % faktorn 0,70</p><div class=\"facit-matte\">\\[1+0{,}30=1{,}30\\]</div><div class=\"facit-matte\">\\[1-0{,}30=0{,}70\\]</div></li><li><p class=\"facit-rubrik\">Förändringar efter varandra multipliceras</p><div class=\"facit-matte\">\\[1{,}30\\cdot0{,}70=0{,}91\\]</div></li><li><p class=\"facit-rubrik\">Jämför den totala faktorn med 1</p><div class=\"facit-matte\">\\[1-0{,}91=0{,}09\\]</div><p>Priset har minskat med 9 %.</p></li><li><p class=\"facit-rubrik\">Varför tar de inte ut varandra?</p><p>Minskningen räknas på det högre priset. Med 100 kr från början: 100 kr blir 130 kr, och 30 % av 130 kr är 39 kr, så det blir 91 kr kvar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Faktorn är 0,91, alltså en minskning med 9 %.</p></div>",
     "familj": "Förändringsfaktorn i exponentialfunktioner",
     "geogebra": false,
     "miniräknare": true,
@@ -69190,8 +69191,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Ett värde ökar med 50 kr varje månad. Vilken typ av modell passar bäst?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lika stor ökning varje månad ger en linjär modell</p><p>Värdet ökar med 50 kr varje månad.</p></li><li><p class=\"facit-rubrik\">Inte exponentiell och inte en potensfunktion</p><p>En exponentiell modell ökar med samma procent, och en modell med \\(x^2\\) ökar olika mycket varje gång.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Linjär</p></div>",
+    "t": "<p>Saldot på ett konto ökar med 50 kr varje månad. Vilken typ av modell passar bäst?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lika stor ökning varje månad ger en linjär modell</p><p>Saldot ökar med 50 kr varje månad.</p></li><li><p class=\"facit-rubrik\">Inte exponentiell och inte en potensfunktion</p><p>En exponentiell modell ökar med samma procent, och en modell med \\(x^2\\) ökar olika mycket varje gång.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Linjär</p></div>",
     "familj": "Känna igen linjära, exponentiella och potensmodeller",
     "geogebra": false,
     "miniräknare": true,
@@ -69203,7 +69204,7 @@ window.BANKMA1 = [
       "begrepp",
       "modellering"
     ],
-    "ledtrad": "<p>Ökar värdet med lika många kronor eller med lika många procent varje månad?</p>",
+    "ledtrad": "<p>Ökar saldot med lika många kronor eller med lika många procent varje månad?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -69214,7 +69215,7 @@ window.BANKMA1 = [
       {
         "txt": "Exponentiell",
         "ratt": false,
-        "kommentar": "Exponentiell ökning är samma procent varje gång. Här ökar värdet med samma antal kronor."
+        "kommentar": "Exponentiell ökning är samma procent varje gång. Här ökar saldot med samma antal kronor."
       },
       {
         "txt": "Linjär",
@@ -69688,8 +69689,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Leila använder modellen \\(y=200+15x\\) för hur ett skogsbestånd växer. Vad betyder talet 15?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Talet framför \\(x\\) är ökningen per år</p><p>När \\(x\\) ökar med 1 ökar \\(y\\) med 15. 200 är beståndet från början.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Beståndet växer med 15 enheter per år.</p></div>",
+    "t": "<p>Leila använder modellen \\(y=200+15x\\) för antalet träd i en skog efter \\(x\\) år. Vad betyder talet 15?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Talet framför \\(x\\) är ökningen per år</p><p>När \\(x\\) ökar med 1 ökar \\(y\\) med 15. 200 är antalet träd från början.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Antalet träd ökar med 15 per år.</p></div>",
     "familj": "Jämföra linjär och exponentiell tillväxt",
     "geogebra": false,
     "miniräknare": true,
@@ -69710,22 +69711,22 @@ window.BANKMA1 = [
     ],
     "alternativ": [
       {
-        "txt": "Beståndet växer med 15 % per år",
+        "txt": "Antalet träd ökar med 15 % per år",
         "ratt": false,
         "kommentar": "En ökning med 15 % hade skrivits med faktorn 1,15. Här läggs 15 till för varje år."
       },
       {
-        "txt": "Beståndet är 15 år gammalt",
+        "txt": "Skogen är 15 år gammal",
         "ratt": false,
         "kommentar": "\\(x\\) är antalet år. Talet 15 är ökningen per år."
       },
       {
-        "txt": "Beståndet är 15 enheter från början",
+        "txt": "Det finns 15 träd från början",
         "ratt": false,
         "kommentar": "Startvärdet är 200, alltså värdet när \\(x=0\\)."
       },
       {
-        "txt": "Beståndet växer med 15 enheter per år",
+        "txt": "Antalet träd ökar med 15 per år",
         "ratt": true,
         "kommentar": "Talet framför \\(x\\) är ökningen för varje år."
       }
@@ -72516,7 +72517,7 @@ window.BANKMA1 = [
     ],
     "niva": "A",
     "poang": "0/1/3",
-    "t": "<p>Ett värde ökar först med \\(p\\) %, ökar sedan med samma \\(p\\) % en gång till och minskar därefter med \\(p\\) %.</p><p>Efter de tre förändringarna är värdet totalt 15,2 % större än från början.</p><p>Bestäm alla möjliga \\(p\\) mellan 0 % och 100 %. Förklara varför det finns mer än en lösning.</p>",
+    "t": "<p>En akties värde ökar först med \\(p\\) %, ökar sedan med samma \\(p\\) % en gång till och minskar därefter med \\(p\\) %.</p><p>Efter de tre förändringarna är värdet totalt 15,2 % större än från början.</p><p>Bestäm alla möjliga \\(p\\) mellan 0 % och 100 %. Förklara varför det finns mer än en lösning.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv \\(p\\) % som decimaltalet \\(r=\\frac{p}{100}\\)</p><p>Två ökningar och en minskning ger den totala faktorn \\((1+r)^2(1-r)\\).</p></li><li><p class=\"facit-rubrik\">Den totala faktorn är 1,152</p><div class=\"facit-matte\">\\[(1+r)^2(1-r)=1{,}152\\]</div></li><li><p class=\"facit-rubrik\">Lös ekvationen grafiskt med ett digitalt verktyg</p><p>Rita \\(y=(1+x)^2(1-x)\\) och \\(y=1{,}152\\). För \\(0\\le x\\le1\\) skär graferna varandra där \\(x=0{,}2\\) och \\(x\\approx0{,}458\\).</p></li><li><p class=\"facit-rubrik\">Tolka och kontrollera</p><p>\\(p=20\\) eller \\(p\\approx45{,}8\\). Kontroll: \\(1{,}2^2\\cdot0{,}8=1{,}152\\).</p></li><li><p class=\"facit-rubrik\">Varför det finns två lösningar</p><p>Den totala faktorn växer först med \\(p\\) och avtar sedan (den är störst, cirka 1,185, när \\(p\\approx33\\)). Den vågräta linjen \\(y=1{,}152\\) skär därför grafen två gånger.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p=20\\) eller \\(p\\approx45{,}8\\)</p></div>",
     "familj": "Problemlösning med förändringar i flera steg",
     "geogebra": true,
@@ -76789,7 +76790,7 @@ window.BANKMA1 = [
     ],
     "niva": "A",
     "poang": "0/1/3",
-    "t": "<p>Ett värde ökar i två steg. Första ökningen är \\(p\\) % och den andra \\(q\\) %.</p><p>Det är känt att \\(p+q=30\\) procentenheter och att den totala ökningen efter båda stegen är 32 %.</p><p>Bestäm de två procentsatserna.</p>",
+    "t": "<p>Priset på en konsertbiljett ökar i två steg. Första ökningen är \\(p\\) % och den andra \\(q\\) %.</p><p>Det är känt att \\(p+q=30\\) procentenheter och att den totala ökningen efter båda stegen är 32 %.</p><p>Bestäm de två procentsatserna.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procentsatserna som decimaltal \\(r\\) och \\(s\\)</p><p>\\(r+s=0{,}30\\), så \\(s=0{,}30-r\\). Den totala faktorn är 1,32:</p><div class=\"facit-matte\">\\[\\begin{aligned}&(1+r)(1+s)=1{,}32\\\\&(1+r)(1{,}3-r)=1{,}32\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Rita \\(y=(1+r)(1{,}3-r)\\) och linjen \\(y=1{,}32\\)</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 270\" width=\"380\" height=\"270\" role=\"img\" aria-label=\"Grafen till y = (1 + r)(1,3 − r) för r mellan 0 och 0,3, en flack nedåtvänd parabel, och den vågräta linjen y = 1,32. De skär varandra där r = 0,1 och r = 0,2.\" style=\"max-width:100%;height:auto\"><title>Grafen till y = (1 + r)(1,3 − r) för r mellan 0 och 0,3, en flack nedåtvänd parabel, och den vågräta linjen y = 1,32. De skär varandra där r = 0,1 och r = 0,2.</title><rect width=\"380\" height=\"270\" fill=\"#fff\"/><line x1=\"144.6\" y1=\"230.0\" x2=\"144.6\" y2=\"18.0\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"235.2\" y1=\"230.0\" x2=\"235.2\" y2=\"18.0\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"325.8\" y1=\"230.0\" x2=\"325.8\" y2=\"18.0\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"54.0\" y1=\"201.7\" x2=\"362.0\" y2=\"201.7\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"54.0\" y1=\"131.1\" x2=\"362.0\" y2=\"131.1\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"54.0\" y1=\"60.4\" x2=\"362.0\" y2=\"60.4\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"54.0\" y1=\"230.0\" x2=\"363.0\" y2=\"230.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"372.0,230.0 363.0,234.1 363.0,225.9\" fill=\"#203746\"/><line x1=\"54.0\" y1=\"230.0\" x2=\"54.0\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"54.0,8.0 58.0,17.0 50.0,17.0\" fill=\"#203746\"/><line x1=\"144.6\" y1=\"226.0\" x2=\"144.6\" y2=\"234.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"144.6\" y=\"248.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">0,1</text><line x1=\"235.2\" y1=\"226.0\" x2=\"235.2\" y2=\"234.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"235.2\" y=\"248.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">0,2</text><line x1=\"325.8\" y1=\"226.0\" x2=\"325.8\" y2=\"234.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"325.8\" y=\"248.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">0,3</text><line x1=\"50.0\" y1=\"201.7\" x2=\"58.0\" y2=\"201.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"46.0\" y=\"206.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1,3</text><line x1=\"50.0\" y1=\"131.1\" x2=\"58.0\" y2=\"131.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"46.0\" y=\"135.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1,31</text><line x1=\"50.0\" y1=\"60.4\" x2=\"58.0\" y2=\"60.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"46.0\" y=\"64.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1,32</text><text x=\"370.0\" y=\"221.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">r</text><text x=\"63.0\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><line x1=\"54.0\" y1=\"60.4\" x2=\"362.0\" y2=\"60.4\" stroke=\"#b13b19\" stroke-width=\"1.8\" stroke-dasharray=\"7 5\"/><polyline points=\"54.0,201.7 55.1,199.1 56.3,196.5 57.4,193.9 58.5,191.3 59.7,188.8 60.8,186.2 61.9,183.7 63.1,181.2 64.2,178.8 65.3,176.3 66.5,173.9 67.6,171.5 68.7,169.1 69.9,166.8 71.0,164.5 72.1,162.2 73.2,159.9 74.4,157.6 75.5,155.4 76.6,153.2 77.8,151.0 78.9,148.8 80.0,146.6 81.2,144.5 82.3,142.4 83.4,140.3 84.6,138.2 85.7,136.2 86.8,134.2 88.0,132.2 89.1,130.2 90.2,128.2 91.4,126.3 92.5,124.4 93.6,122.5 94.8,120.6 95.9,118.8 97.0,117.0 98.2,115.2 99.3,113.4 100.4,111.6 101.6,109.9 102.7,108.2 103.8,106.5 105.0,104.8 106.1,103.2 107.2,101.6 108.4,100.0 109.5,98.4 110.6,96.8 111.8,95.3 112.9,93.8 114.0,92.3 115.1,90.8 116.3,89.4 117.4,88.0 118.5,86.6 119.7,85.2 120.8,83.8 121.9,82.5 123.1,81.2 124.2,79.9 125.3,78.6 126.5,77.4 127.6,76.1 128.7,74.9 129.9,73.7 131.0,72.6 132.1,71.5 133.3,70.3 134.4,69.2 135.5,68.2 136.7,67.1 137.8,66.1 138.9,65.1 140.1,64.1 141.2,63.1 142.3,62.2 143.5,61.3 144.6,60.4 145.7,59.5 146.9,58.7 148.0,57.8 149.1,57.0 150.2,56.3 151.4,55.5 152.5,54.8 153.6,54.0 154.8,53.3 155.9,52.7 157.0,52.0 158.2,51.4 159.3,50.8 160.4,50.2 161.6,49.6 162.7,49.1 163.8,48.6 165.0,48.1 166.1,47.6 167.2,47.1 168.4,46.7 169.5,46.3 170.6,45.9 171.8,45.6 172.9,45.2 174.0,44.9 175.2,44.6 176.3,44.3 177.4,44.1 178.6,43.8 179.7,43.6 180.8,43.4 182.0,43.3 183.1,43.1 184.2,43.0 185.4,42.9 186.5,42.8 187.6,42.8 188.7,42.7 189.9,42.7 191.0,42.7 192.1,42.8 193.3,42.8 194.4,42.9 195.5,43.0 196.7,43.1 197.8,43.3 198.9,43.4 200.1,43.6 201.2,43.8 202.3,44.1 203.5,44.3 204.6,44.6 205.7,44.9 206.9,45.2 208.0,45.6 209.1,45.9 210.3,46.3 211.4,46.7 212.5,47.1 213.7,47.6 214.8,48.1 215.9,48.6 217.1,49.1 218.2,49.6 219.3,50.2 220.5,50.8 221.6,51.4 222.7,52.0 223.9,52.7 225.0,53.3 226.1,54.0 227.2,54.8 228.4,55.5 229.5,56.3 230.6,57.0 231.8,57.8 232.9,58.7 234.0,59.5 235.2,60.4 236.3,61.3 237.4,62.2 238.6,63.1 239.7,64.1 240.8,65.1 242.0,66.1 243.1,67.1 244.2,68.2 245.4,69.2 246.5,70.3 247.6,71.5 248.8,72.6 249.9,73.7 251.0,74.9 252.2,76.1 253.3,77.4 254.4,78.6 255.6,79.9 256.7,81.2 257.8,82.5 259.0,83.8 260.1,85.2 261.2,86.6 262.4,88.0 263.5,89.4 264.6,90.8 265.8,92.3 266.9,93.8 268.0,95.3 269.1,96.8 270.3,98.4 271.4,100.0 272.5,101.6 273.7,103.2 274.8,104.8 275.9,106.5 277.1,108.2 278.2,109.9 279.3,111.6 280.5,113.4 281.6,115.2 282.7,117.0 283.9,118.8 285.0,120.6 286.1,122.5 287.3,124.4 288.4,126.3 289.5,128.2 290.7,130.2 291.8,132.2 292.9,134.2 294.1,136.2 295.2,138.2 296.3,140.3 297.5,142.4 298.6,144.5 299.7,146.6 300.9,148.8 302.0,151.0 303.1,153.2 304.2,155.4 305.4,157.6 306.5,159.9 307.6,162.2 308.8,164.5 309.9,166.8 311.0,169.1 312.2,171.5 313.3,173.9 314.4,176.3 315.6,178.8 316.7,181.2 317.8,183.7 319.0,186.2 320.1,188.8 321.2,191.3 322.4,193.9 323.5,196.5 324.6,199.1 325.8,201.7\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"144.6\" cy=\"60.4\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"138.6\" y=\"82.4\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">(0,1; 1,32)</text><circle cx=\"235.2\" cy=\"60.4\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"241.2\" y=\"82.4\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">(0,2; 1,32)</text><text x=\"357.5\" y=\"42.7\" fill=\"#b13b19\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">y = 1,32</text></svg></span><p>Graferna skär varandra där \\(r=0{,}1\\) och \\(r=0{,}2\\).</p></li><li><p class=\"facit-rubrik\">Alternativ: pq-formeln</p><p>Multiplicera ut och flytta över: \\(1{,}3+0{,}3r-r^2=1{,}32\\) ger normalformen</p><div class=\"facit-matte\">\\[\\begin{aligned}&r^2-0{,}3r+0{,}02=0\\\\&r=0{,}15\\pm\\sqrt{0{,}15^2-0{,}02}\\\\&r=0{,}15\\pm0{,}05\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Tolka och kontrollera</p><p>Är \\(r=0{,}1\\) blir \\(s=0{,}2\\), och tvärtom. Kontroll: \\(1{,}10\\cdot1{,}20=1{,}32\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ökningarna är 10 % och 20 %, i valfri ordning.</p></div>",
     "familj": "Problemlösning med förändringar i flera steg",
     "geogebra": false,
@@ -113072,8 +113073,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En händelse har risk 12 % och 250 personer utsätts för samma risk. Det förväntade antalet händelser är 30. Vad betyder detta bäst?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förväntat antal: \\(\\text{risk}\\cdot\\text{antal}\\)</p><div class=\"facit-matte\">\\[0{,}12\\cdot250=30\\]</div></li><li><p class=\"facit-rubrik\">Ett förväntat antal är ett genomsnitt</p><p>I en viss grupp på 250 personer kan det bli 25 eller 36 händelser. Tittar man på många lika stora grupper hamnar medelvärdet nära 30.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Över många lika stora grupper väntas genomsnittet ligga nära 30, men en enskild grupp kan få fler eller färre.</p></div>",
+    "t": "<p>Risken för en viss biverkning är 12 %. Medicinen ges till 250 personer, och det förväntade antalet med biverkningen är 30. Vad betyder detta bäst?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förväntat antal: \\(\\text{risk}\\cdot\\text{antal}\\)</p><div class=\"facit-matte\">\\[0{,}12\\cdot250=30\\]</div></li><li><p class=\"facit-rubrik\">Ett förväntat antal är ett genomsnitt</p><p>I en viss grupp på 250 personer kan 25 eller 36 få biverkningen. Tittar man på många lika stora grupper hamnar medelvärdet nära 30.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Över många lika stora grupper väntas genomsnittet ligga nära 30, men en enskild grupp kan få fler eller färre.</p></div>",
     "familj": "Bedöma risk och säkerhet",
     "geogebra": false,
     "miniräknare": true,
@@ -113084,7 +113085,7 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Inträffar det exakt 30 händelser varje gång? Vad händer om försöket görs om många gånger?</p>",
+    "ledtrad": "<p>Får exakt 30 personer biverkningen varje gång? Vad händer om försöket görs om många gånger?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -113093,24 +113094,24 @@ window.BANKMA1 = [
     ],
     "alternativ": [
       {
-        "txt": "Exakt 30 händelser måste inträffa bland de 250 personerna.",
+        "txt": "Exakt 30 av de 250 personerna måste få biverkningen.",
         "ratt": false,
         "kommentar": "30 är ett förväntat värde. Det verkliga antalet kan bli fler eller färre."
       },
       {
-        "txt": "Varje person får 30 händelser med sannolikheten 12 %.",
+        "txt": "Varje person får biverkningen 30 gånger med sannolikheten 12 %.",
         "ratt": false,
-        "kommentar": "Det är hela gruppen som väntas få ungefär 30 händelser, inte varje person."
+        "kommentar": "Det är hela gruppen som väntas få ungefär 30 fall, inte varje person."
       },
       {
-        "txt": "Minst 30 händelser kommer att inträffa eftersom risken är 12 %.",
+        "txt": "Minst 30 personer kommer att få biverkningen eftersom risken är 12 %.",
         "ratt": false,
         "kommentar": "Det kan också bli färre än 30."
       },
       {
-        "txt": "I genomsnitt väntas cirka 30 händelser i lika stora grupper.",
+        "txt": "I genomsnitt väntas cirka 30 fall i lika stora grupper.",
         "ratt": true,
-        "kommentar": "En enskild grupp kan få fler eller färre händelser."
+        "kommentar": "En enskild grupp kan få fler eller färre fall."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -125848,7 +125849,7 @@ window.BANKMA1 = [
     ],
     "niva": "A",
     "poang": "0/1/2",
-    "t": "<p>En algmängd mäts under fyra veckor och resultaten är ungefär 100, 110, 120 och 130 enheter. Två elever föreslår</p><p>\\(L(t)=100+10t\\)<br>\\(E(t)=100\\cdot1{,}095^t\\),</p><p>där \\(t\\) är antalet veckor efter den första mätningen.</p><p>a) Jämför modellerna vid \\(t=30\\).<br>b) Bestäm den första hela veckan då exponentialmodellen ger minst dubbelt så stort värde som den linjära modellen.<br>c) Bedöm påståendet: ”Den modell som passar de första fyra mätningarna bäst måste också vara bäst vid vecka 30.”</p>",
+    "t": "<p>Mängden alger i ett akvarium mäts under fyra veckor och är ungefär 100, 110, 120 och 130 g. Två elever föreslår</p><p>\\(L(t)=100+10t\\)<br>\\(E(t)=100\\cdot1{,}095^t\\),</p><p>där \\(t\\) är antalet veckor efter den första mätningen.</p><p>a) Jämför modellerna vid \\(t=30\\).<br>b) Bestäm den första hela veckan då exponentialmodellen ger minst dubbelt så stort värde som den linjära modellen.<br>c) Bedöm påståendet: ”Den modell som passar de första fyra mätningarna bäst måste också vara bäst vid vecka 30.”</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(t=30\\)</p><div class=\"facit-matte\">\\[L(30)=100+10\\cdot30=400\\]</div><div class=\"facit-matte\">\\[E(30)=100\\cdot1{,}095^{30}\\approx1\\,522\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(L(30)=400\\) och \\(E(30)\\approx1\\,522\\), nästan fyra gånger så mycket.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför \\(E(t)\\) med \\(2\\cdot L(t)\\) vecka för vecka</p><div class=\"facit-matte\">\\[E(19)\\approx561\\]</div><div class=\"facit-matte\">\\[2\\cdot L(19)=580\\]</div><div class=\"facit-matte\">\\[E(20)\\approx614\\]</div><div class=\"facit-matte\">\\[2\\cdot L(20)=600\\]</div></li><li><p class=\"facit-rubrik\">Vecka 19 räcker inte, vecka 20 räcker</p><div class=\"facit-matte\">\\[614\\ge600\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vecka 20</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båda modellerna stämmer bra med de fyra mätningarna</p><p>Mätningarna gäller bara de fyra första veckorna. Att en modell passar där säger inte vilken som stämmer vid vecka 30, långt utanför mätvärdena.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Påståendet stämmer inte. Fler mätningar under längre tid behövs för att avgöra vilken modell som gäller vid vecka 30.</p></div></div></div></div>",
     "familj": "Modellers egenskaper och begränsningar",
     "geogebra": false,
@@ -126947,8 +126948,8 @@ window.BANKMA1 = [
     ],
     "niva": "A",
     "poang": "0/1/2",
-    "t": "<p>En maskins produktion under de fyra första dagarna är ungefär</p><table class='data'><tr><th>dag</th><th>0</th><th>1</th><th>2</th><th>3</th></tr><tr><th>antal</th><td>200</td><td>216</td><td>233</td><td>252</td></tr></table><p>Ida väljer en linjär modell genom första och sista punkten. Amir väljer \\(E(t)=200\\cdot1{,}08^t\\), där \\(t\\) är dagens nummer i tabellen.</p><p>a) Bestäm den linjära modellen.<br>b) Jämför prognoserna för dag 10.<br>c) Vilken är den första hela dagen då modellerna skiljer sig med minst 100 enheter?<br>d) Vilken mer information behövs innan man väljer modell för prognoser långt fram i tiden?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lutningen: \\(k=\\dfrac{y_2-y_1}{x_2-x_1}\\)</p><div class=\"facit-matte\">\\[k=\\dfrac{252-200}{3-0}=\\dfrac{52}{3}\\approx17{,}3\\]</div></li><li><p class=\"facit-rubrik\">Startvärdet är 200</p><div class=\"facit-matte\">\\[L(t)=200+\\dfrac{52}{3}t\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(L(t)=200+\\dfrac{52}{3}t\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(t=10\\)</p><div class=\"facit-matte\">\\[L(10)=200+\\dfrac{520}{3}\\approx373{,}3\\]</div><div class=\"facit-matte\">\\[E(10)=200\\cdot1{,}08^{10}\\approx431{,}8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ida: cirka 373 enheter, Amir: cirka 432 enheter</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pröva dagar</p><div class=\"facit-matte\">\\[E(12)\\approx503{,}6\\]</div><div class=\"facit-matte\">\\[L(12)=408\\]</div><p>Skillnaden är cirka 95,6.</p><div class=\"facit-matte\">\\[E(13)\\approx543{,}9\\]</div><div class=\"facit-matte\">\\[L(13)\\approx425{,}3\\]</div><p>Skillnaden är cirka 118,6.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Dag 13</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fler mätningar och kunskap om maskinen</p><p>Man behöver mätningar under längre tid och veta mer om maskinen, till exempel hur mycket den som mest kan producera och om det finns brist på material.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fler mätningar under längre tid och kunskap om vad som begränsar produktionen.</p></div></div></div></div>",
+    "t": "<p>En maskins produktion av kullager under de fyra första dagarna är ungefär</p><table class='data'><tr><th>dag</th><th>0</th><th>1</th><th>2</th><th>3</th></tr><tr><th>antal</th><td>200</td><td>216</td><td>233</td><td>252</td></tr></table><p>Ida väljer en linjär modell genom första och sista punkten. Amir väljer \\(E(t)=200\\cdot1{,}08^t\\), där \\(t\\) är dagens nummer i tabellen.</p><p>a) Bestäm den linjära modellen.<br>b) Jämför prognoserna för dag 10.<br>c) Vilken är den första hela dagen då modellerna skiljer sig med minst 100 kullager?<br>d) Vilken mer information behövs innan man väljer modell för prognoser långt fram i tiden?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lutningen: \\(k=\\dfrac{y_2-y_1}{x_2-x_1}\\)</p><div class=\"facit-matte\">\\[k=\\dfrac{252-200}{3-0}=\\dfrac{52}{3}\\approx17{,}3\\]</div></li><li><p class=\"facit-rubrik\">Startvärdet är 200</p><div class=\"facit-matte\">\\[L(t)=200+\\dfrac{52}{3}t\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(L(t)=200+\\dfrac{52}{3}t\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(t=10\\)</p><div class=\"facit-matte\">\\[L(10)=200+\\dfrac{520}{3}\\approx373{,}3\\]</div><div class=\"facit-matte\">\\[E(10)=200\\cdot1{,}08^{10}\\approx431{,}8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ida: cirka 373 kullager, Amir: cirka 432 kullager</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pröva dagar</p><div class=\"facit-matte\">\\[E(12)\\approx503{,}6\\]</div><div class=\"facit-matte\">\\[L(12)=408\\]</div><p>Skillnaden är cirka 95,6.</p><div class=\"facit-matte\">\\[E(13)\\approx543{,}9\\]</div><div class=\"facit-matte\">\\[L(13)\\approx425{,}3\\]</div><p>Skillnaden är cirka 118,6.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Dag 13</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fler mätningar och kunskap om maskinen</p><p>Man behöver mätningar under längre tid och veta mer om maskinen, till exempel hur mycket den som mest kan producera och om det finns brist på material.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fler mätningar under längre tid och kunskap om vad som begränsar produktionen.</p></div></div></div></div>",
     "familj": "Använda och formulera modeller",
     "geogebra": false,
     "miniräknare": true,
@@ -137146,8 +137147,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En tabell anger att 4 enheter kräver 12 skruvar och 7 enheter kräver 21 skruvar. Hur många skruvar går det åt per enhet enligt tabellen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skruvar per enhet i första raden</p><div class=\"facit-matte\">\\[\\frac{12}{4}=3\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med andra raden</p><div class=\"facit-matte\">\\[\\frac{21}{7}=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 skruvar per enhet</p></div>",
+    "t": "<p>Enligt en monteringsanvisning kräver 4 hyllor 12 skruvar och 7 hyllor 21 skruvar. Hur många skruvar går det åt per hylla?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela antalet skruvar med antalet hyllor</p><div class=\"facit-matte\">\\[\\frac{12}{4}=3\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med de 7 hyllorna</p><div class=\"facit-matte\">\\[\\frac{21}{7}=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 skruvar per hylla</p></div>",
     "familj": "Tabeller och kalkylblad",
     "geogebra": false,
     "miniräknare": false,
@@ -137158,7 +137159,7 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Vad är 12 delat med 4? Stämmer det för de 7 enheterna också?</p>",
+    "ledtrad": "<p>Vad är 12 delat med 4? Stämmer det för de 7 hyllorna också?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -210563,11 +210564,11 @@ window.BANKMA1 = [
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>Värdetabellen hör till en rät linje. Skriv en formel som beskriver funktionen.</p><table class=\"data\"><tbody><tr><th scope=\"row\">\\(x\\)</th><td>2</td><td>5</td><td>8</td><td>11</td></tr><tr><th scope=\"row\">\\(y\\)</th><td>13</td><td>22</td><td>31</td><td>40</td></tr></tbody></table>",
+    "t": "<p>Värdetabellen hör till en rät linje. Skriv en formel som beskriver funktionen.</p><table class=\"data\"><tbody><tr><th scope=\"row\">\\(x\\)</th><td>1</td><td>4</td><td>7</td><td>10</td></tr><tr><th scope=\"row\">\\(y\\)</th><td>20</td><td>14</td><td>8</td><td>2</td></tr></tbody></table>",
     "ledtrad": "<p>Hur mycket ändras \\(y\\) för varje steg i \\(x\\)? Räkna sedan bakåt till \\(x=0\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(y\\) ökar med 9 för varje 3 steg i \\(x\\)</p><div class=\"facit-matte\">\\[k=\\dfrac93=3\\]</div></li><li><p class=\"facit-rubrik\">Gå två steg åt vänster från \\(x=2\\) till \\(x=0\\)</p><div class=\"facit-matte\">\\[m=13-2\\cdot3=7\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med \\(x=8\\)</p><div class=\"facit-matte\">\\[3\\cdot8+7=31\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=3x+7\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(y\\) minskar med 6 för varje 3 steg i \\(x\\)</p><div class=\"facit-matte\">\\[k=\\dfrac{-6}{3}=-2\\]</div></li><li><p class=\"facit-rubrik\">Gå ett steg åt vänster från \\(x=1\\) till \\(x=0\\)</p><div class=\"facit-matte\">\\[m=20+2=22\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med \\(x=7\\)</p><div class=\"facit-matte\">\\[-2\\cdot7+22=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=-2x+22\\)</p></div>",
     "svarstyp": "uttryck",
-    "rättSvar": "3*x+7",
+    "rättSvar": "-2*x+22",
     "tolerans": null,
     "svarFormat": "uttryck",
     "ändrad": "kvalitetslyft fas 5 2026-12-16"

@@ -59694,7 +59694,7 @@ window.BANKMA1 = [
       ]
     ],
     "svarsstruktur": "ordnad",
-    "ledtrad": "<p><strong>a)</strong> Var har grafen höjden 3? Det kan finnas mer än ett ställe.</p><p><strong>b)</strong> Från a) vet du var grafen har höjden 3. Vad måste då \\(x+1\\) vara?</p>",
+    "ledtrad": "<p><strong>a)</strong> Var har grafen höjden 3? Det kan finnas mer än ett ställe.</p><p><strong>b)</strong> På vilka två ställen har grafen höjden 3? Vad måste då \\(x+1\\) vara?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
@@ -59716,7 +59716,7 @@ window.BANKMA1 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grafen har höjden 3 vid \\(-2\\) och 2</p><p>Det som står i parentesen, \\(x+1\\), måste vara ett av dessa tal.</p></li><li><p class=\"facit-rubrik\">Lös \\(x+1=-2\\) och \\(x+1=2\\)</p><div class=\"facit-matte\">\\[x=-3\\ \\text{eller}\\ x=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-3\\) eller \\(x=1\\)</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Från a) vet du var grafen har höjden 3. Vad måste då \\(x+1\\) vara?</p>",
+        "ledtrad": "<p>På vilka två ställen har grafen höjden 3? Vad måste då \\(x+1\\) vara?</p>",
         "traningsniva": 3,
         "arbetsinsats": 2
       }
@@ -72741,7 +72741,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Priset på villor i en kommun steg med totalt 50 % på fem år. Anta att priset steg med lika många procent varje år. Hur stor var den genomsnittliga årliga ökningen i procent?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En ökning med 50 % ger den totala faktorn 1,50</p><div class=\"facit-matte\">\\[1+0{,}50=1{,}50\\]</div></li><li><p class=\"facit-rubrik\">Fem lika stora årsfaktorer: \\(q^5=1{,}50\\)</p><div class=\"facit-matte\">\\[q=\\sqrt[5]{1{,}50}\\approx1{,}0845\\]</div></li><li><p class=\"facit-rubrik\">Från faktor till procent</p><div class=\"facit-matte\">\\[1{,}0845-1=0{,}0845\\approx8{,}4\\ \\%\\]</div><p>Det är mindre än \\(\\frac{50}{5}=10\\) %, eftersom varje ökning räknas på ett högre pris.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 8,4 % per år</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En ökning med 50 % ger den totala faktorn 1,50</p><div class=\"facit-matte\">\\[1+0{,}50=1{,}50\\]</div></li><li><p class=\"facit-rubrik\">Fem lika stora årsfaktorer: \\(q^5=1{,}50\\)</p><div class=\"facit-matte\">\\[q=\\sqrt[5]{1{,}50}\\approx1{,}08447\\]</div></li><li><p class=\"facit-rubrik\">Från faktor till procent</p><div class=\"facit-matte\">\\[1{,}08447-1=0{,}08447\\approx8{,}4\\ \\%\\]</div><p>Det är mindre än \\(\\frac{50}{5}=10\\) %, eftersom varje ökning räknas på ett högre pris.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 8,4 % per år</p></div>",
     "familj": "Genomsnittlig förändring i problem",
     "geogebra": false,
     "miniräknare": true,
@@ -124120,7 +124120,7 @@ window.BANKMA1 = [
         "kommentar": "96 och 100 går att rita på samma axel. Problemet är var axeln börjar."
       },
       {
-        "txt": "Den avklippta \\(y\\)-axeln gör att skillnaden ser större ut än den är.",
+        "txt": "Skillnaden ser större ut än den är, eftersom \\(y\\)-axeln är avklippt.",
         "ratt": true,
         "kommentar": "Skillnaden är bara 4 enheter."
       },
@@ -137027,7 +137027,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett golv är ungefär 3,8 m × 2,1 m. En kalkylator visar arean 79,8 m². Vilket resonemang avslöjar snabbast att svaret är orimligt?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">3,8 är nära 4 och 2,1 är nära 2</p><div class=\"facit-matte\">\\[4\\cdot2=8\\text{ m}^2\\]</div></li><li><p class=\"facit-rubrik\">Jämför med kalkylatorns svar</p><p>79,8 m² är ungefär tio gånger för stort.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 · 2 ≈ 8 m², så 79,8 m² är ungefär tio gånger för stort.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">3,8 är nära 4 och 2,1 är nära 2</p><div class=\"facit-matte\">\\[4\\cdot2=8\\text{ m}^2\\]</div></li><li><p class=\"facit-rubrik\">Jämför med kalkylatorns svar</p><p>79,8 m² är ungefär tio gånger för stort.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 · 2 = 8 m², så 79,8 m² är ungefär tio gånger för stort.</p></div>",
     "familj": "Rimlighet och avrundade mått",
     "geogebra": false,
     "miniräknare": false,
@@ -137047,17 +137047,17 @@ window.BANKMA1 = [
     ],
     "alternativ": [
       {
-        "txt": "4 · 20 ≈ 80 m², så 79,8 m² är rimligt.",
+        "txt": "4 · 20 = 80 m², så 79,8 m² är rimligt.",
         "ratt": false,
         "kommentar": "2,1 är ungefär 2, inte 20."
       },
       {
-        "txt": "4 + 2 ≈ 6 m², så 79,8 m² är ungefär tretton gånger för stort.",
+        "txt": "4 + 2 = 6 m², så 79,8 m² är ungefär tretton gånger för stort.",
         "ratt": false,
         "kommentar": "Arean är längd gånger bredd, inte längd plus bredd."
       },
       {
-        "txt": "4 · 2 ≈ 8 m², så 79,8 m² är ungefär tio gånger för stort.",
+        "txt": "4 · 2 = 8 m², så 79,8 m² är ungefär tio gånger för stort.",
         "ratt": true,
         "kommentar": "Decimaltecknet har troligen hamnat fel."
       },
@@ -140353,7 +140353,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En elektriker använder 19,6 m kabel per bostad i 31 bostäder. Vilken beräkning ger ett lämpligt snabbt överslag av den totala kabellängden?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">19,6 är nära 20 och 31 är nära 30</p><div class=\"facit-matte\">\\[20\\cdot30=600\\text{ m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 · 30 ≈ 600 m.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">19,6 är nära 20 och 31 är nära 30</p><div class=\"facit-matte\">\\[20\\cdot30=600\\text{ m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 · 30 = 600 m.</p></div>",
     "familj": "Överslag i yrkeslivet",
     "geogebra": false,
     "miniräknare": false,
@@ -140374,22 +140374,22 @@ window.BANKMA1 = [
     ],
     "alternativ": [
       {
-        "txt": "200 · 30 ≈ 6 000 m",
+        "txt": "200 · 30 = 6 000 m",
         "ratt": false,
         "kommentar": "19,6 är ungefär 20, inte 200."
       },
       {
-        "txt": "2 · 30 ≈ 60 m",
+        "txt": "2 · 30 = 60 m",
         "ratt": false,
         "kommentar": "19,6 är ungefär 20, inte 2."
       },
       {
-        "txt": "20 · 300 ≈ 6 000 m",
+        "txt": "20 · 300 = 6 000 m",
         "ratt": false,
         "kommentar": "31 är ungefär 30, inte 300."
       },
       {
-        "txt": "20 · 30 ≈ 600 m",
+        "txt": "20 · 30 = 600 m",
         "ratt": true,
         "kommentar": "Båda talen ändras bara lite, och räkningen går lätt i huvudet."
       }
@@ -140554,7 +140554,7 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En yta är 7,9 m lång och 5,1 m bred. Selma avrundar till 8 m och 5 m och skriver sedan 8 + 5 ≈ 13 m². Vad är felet?</p>",
+    "t": "<p>En yta är 7,9 m lång och 5,1 m bred. Selma avrundar till 8 m och 5 m och skriver sedan 8 + 5 = 13 m². Vad är felet?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rektangelns area = längd · bredd</p><p>Selma adderade längderna. Det ger halva omkretsen, inte arean.</p></li><li><p class=\"facit-rubrik\">Överslag med de avrundade måtten</p><div class=\"facit-matte\">\\[8\\cdot5=40\\text{ m}^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean ska beräknas med längd · bredd, så överslaget blir cirka 40 m².</p></div>",
     "familj": "Rimlighet och avrundade mått",
     "geogebra": false,
@@ -140640,7 +140640,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En maskin producerar 149 delar per timme i 8,1 timmar. En kollega uppskattar produktionen till ungefär 12 000 delar. Vilken bedömning är bäst?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">149 är nära 150 och 8,1 är nära 8</p><div class=\"facit-matte\">\\[150\\cdot8=1\\,200\\]</div></li><li><p class=\"facit-rubrik\">Jämför med kollegans uppskattning</p><p>12 000 är ungefär tio gånger för mycket.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Orimligt, eftersom 150 · 8 ≈ 1 200, alltså ungefär en tiondel så mycket.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">149 är nära 150 och 8,1 är nära 8</p><div class=\"facit-matte\">\\[150\\cdot8=1\\,200\\]</div></li><li><p class=\"facit-rubrik\">Jämför med kollegans uppskattning</p><p>12 000 är ungefär tio gånger för mycket.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Orimligt, eftersom 150 · 8 = 1 200.</p></div>",
     "familj": "Rimlighet och avrundade mått",
     "geogebra": false,
     "miniräknare": false,
@@ -140652,7 +140652,7 @@ window.BANKMA1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Vad är 150 delar i timmen under 8 timmar? Hur många gånger större är kollegans svar?</p>",
+    "ledtrad": "<p>Vad är 150 delar i timmen under 8 timmar? Hur många gånger så stort är kollegans svar?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -140676,9 +140676,9 @@ window.BANKMA1 = [
         "kommentar": "Även om båda talen avrundas uppåt blir det bara 150 · 9 = 1 350."
       },
       {
-        "txt": "Orimligt, eftersom 150 · 8 ≈ 1 200, alltså ungefär en tiondel så mycket.",
+        "txt": "Orimligt, eftersom 150 · 8 = 1 200.",
         "ratt": true,
-        "kommentar": "Kollegans svar är tio gånger större än överslaget."
+        "kommentar": "Kollegans svar är tio gånger så stort som överslaget."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -160193,7 +160193,7 @@ window.BANKMA1 = [
           "kommentar": "Att volymen ökar räcker inte. Den måste öka lika mycket varje sekund och vara 0 liter vid start."
         },
         {
-          "txt": "Ja. Volymen är 0 vid start och ökar med 0,15 liter varje sekund.",
+          "txt": "Ja, eftersom volymen börjar på 0 och ökar jämnt.",
           "ratt": true,
           "kommentar": "Volymen är 0,15 liter gånger antalet sekunder, i alla kolumner."
         },
@@ -160281,7 +160281,7 @@ window.BANKMA1 = [
           "kommentar": "Att volymen ökar räcker inte. Den måste öka lika mycket varje sekund och vara 0 liter vid start."
         },
         {
-          "txt": "Ja. Volymen är 0 vid start och ökar med 0,12 liter varje sekund.",
+          "txt": "Ja, eftersom volymen börjar på 0 och ökar jämnt.",
           "ratt": true,
           "kommentar": "Volymen är 0,12 liter gånger antalet sekunder, i alla kolumner."
         },
@@ -160364,7 +160364,7 @@ window.BANKMA1 = [
       "arbetsinsats": 1,
       "alternativ": [
         {
-          "txt": "Nej. Vid tiden 0 finns redan vatten i tanken.",
+          "txt": "Nej, eftersom det redan finns vatten i tanken vid tiden 0.",
           "ratt": true,
           "kommentar": "Vid tiden 0 finns redan 6 liter i tanken. Volymen kan därför inte skrivas som ett tal gånger tiden. Därför är volymen inte proportionell mot tiden."
         },
@@ -167848,7 +167848,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "t": "<p>Risken att en leverans från en webbutik blir försenad är 5 %. Du gör fyra beställningar, oberoende av varandra. Hur stor är sannolikheten att minst en blir försenad?</p>",
     "kgInstruktion": "Svara i procent.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Motsatsen: alla fyra leveranser kommer i tid</p><div class=\"facit-matte\">\\[P(\\text{alla i tid})=0{,}95^4\\approx0{,}8145\\]</div></li><li><p class=\"facit-rubrik\">Minst en sen: \\(P=1-P(\\text{alla i tid})\\)</p><div class=\"facit-matte\">\\[1-0{,}8145=0{,}1855\\approx18{,}5\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka \\(18{,}5\\,\\%\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Motsatsen: alla fyra leveranser kommer i tid</p><div class=\"facit-matte\">\\[P(\\text{alla i tid})=0{,}95^4\\approx0{,}81451\\]</div></li><li><p class=\"facit-rubrik\">Minst en sen: \\(P=1-P(\\text{alla i tid})\\)</p><div class=\"facit-matte\">\\[1-0{,}81451=0{,}18549\\approx18{,}5\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka \\(18{,}5\\,\\%\\)</p></div>",
     "ledtrad": "<p>Vad är sannolikheten att en leverans kommer i tid? Vad är motsatsen till att minst en blir sen?</p>",
     "rättSvar": 18.549375,
     "svarFormat": "procent",
@@ -179383,7 +179383,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En beräkning visar att 23,6 kartonger ryms på en pall utan att maxlasten överskrids. Hur många kartonger får man lasta?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avrunda nedåt när en gräns inte får passeras</p><p>Med 24 kartonger överskrids maxlasten, och man kan inte lasta en del av en kartong.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 23</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avrunda nedåt när en gräns inte får passeras</p><p>Med 24 kartonger överskrids maxlasten, och man kan inte lasta en del av en kartong.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 23 kartonger</p></div>",
     "familj": "Säkerhetsmarginal i procent",
     "formaga": [
       "begrepp"
@@ -183299,7 +183299,7 @@ window.BANKMA1 = [
         "kommentar": "Klasserna har inte mätt på samma sätt, så skillnaden kan komma från metoden."
       },
       {
-        "txt": "Skillnaden kan bero på mätmetoden. Båda klasserna måste mäta på samma sätt innan man kan jämföra.",
+        "txt": "Man kan inte jämföra klasserna, eftersom de har mätt på olika sätt.",
         "ratt": true,
         "kommentar": "Ett slag för mycket under 15 sekunder blir fyra slag för mycket per minut. Därför kan metoden ensam ge en skillnad på flera slag per minut."
       },

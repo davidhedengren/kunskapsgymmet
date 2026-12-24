@@ -55878,7 +55878,7 @@ window.BANKMATO1 = [
     "niva": "A",
     "poang": "0/0/2",
     "t": "<p>Albins vikt under de första åtta levnadsåren modelleras av</p><p>\\[V(t)=0{,}10t^3-1{,}23t^2+6{,}51t+3{,}72,\\qquad 0\\le t\\le8\\]</p><span class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"390\" height=\"264\" viewBox=\"0 -2 390 264\" style=\"max-width:100%;height:auto\" role=\"img\" aria-label=\"Koordinatsystem med t (år) från 0 till 8 och ökningstakten (kg/år) från 0 till 7. Grafen är en kurva genom (0; 6,5), (1; 4,3), (2; 2,8), (3; 1,8), (4; 1,5), (5; 1,7), (6; 2,5), (7; 4) och (8; 6).\"><rect x=\"1\" y=\"1\" width=\"388\" height=\"260\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><line x1=\"48.0\" y1=\"18\" x2=\"48.0\" y2=\"207\" stroke=\"#F0EFF2\"/><line x1=\"88.5\" y1=\"18\" x2=\"88.5\" y2=\"207\" stroke=\"#F0EFF2\"/><text font-size=\"12.8\" x=\"88.5\" y=\"231\" text-anchor=\"middle\" fill=\"#6B6670\">1</text><line x1=\"129.0\" y1=\"18\" x2=\"129.0\" y2=\"207\" stroke=\"#F0EFF2\"/><text font-size=\"12.8\" x=\"129.0\" y=\"231\" text-anchor=\"middle\" fill=\"#6B6670\">2</text><line x1=\"169.5\" y1=\"18\" x2=\"169.5\" y2=\"207\" stroke=\"#F0EFF2\"/><text font-size=\"12.8\" x=\"169.5\" y=\"231\" text-anchor=\"middle\" fill=\"#6B6670\">3</text><line x1=\"210.0\" y1=\"18\" x2=\"210.0\" y2=\"207\" stroke=\"#F0EFF2\"/><text font-size=\"12.8\" x=\"210.0\" y=\"231\" text-anchor=\"middle\" fill=\"#6B6670\">4</text><line x1=\"250.5\" y1=\"18\" x2=\"250.5\" y2=\"207\" stroke=\"#F0EFF2\"/><text font-size=\"12.8\" x=\"250.5\" y=\"231\" text-anchor=\"middle\" fill=\"#6B6670\">5</text><line x1=\"291.0\" y1=\"18\" x2=\"291.0\" y2=\"207\" stroke=\"#F0EFF2\"/><text font-size=\"12.8\" x=\"291.0\" y=\"231\" text-anchor=\"middle\" fill=\"#6B6670\">6</text><line x1=\"331.5\" y1=\"18\" x2=\"331.5\" y2=\"207\" stroke=\"#F0EFF2\"/><text font-size=\"12.8\" x=\"331.5\" y=\"231\" text-anchor=\"middle\" fill=\"#6B6670\">7</text><line x1=\"372.0\" y1=\"18\" x2=\"372.0\" y2=\"207\" stroke=\"#F0EFF2\"/><text font-size=\"12.8\" x=\"372.0\" y=\"231\" text-anchor=\"middle\" fill=\"#6B6670\">8</text><line x1=\"48\" y1=\"207.0\" x2=\"372\" y2=\"207.0\" stroke=\"#F0EFF2\"/><line x1=\"48\" y1=\"180.0\" x2=\"372\" y2=\"180.0\" stroke=\"#F0EFF2\"/><text font-size=\"12.8\" x=\"40\" y=\"183.0\" text-anchor=\"end\" fill=\"#6B6670\">1</text><line x1=\"48\" y1=\"153.0\" x2=\"372\" y2=\"153.0\" stroke=\"#F0EFF2\"/><text font-size=\"12.8\" x=\"40\" y=\"156.0\" text-anchor=\"end\" fill=\"#6B6670\">2</text><line x1=\"48\" y1=\"126.0\" x2=\"372\" y2=\"126.0\" stroke=\"#F0EFF2\"/><text font-size=\"12.8\" x=\"40\" y=\"129.0\" text-anchor=\"end\" fill=\"#6B6670\">3</text><line x1=\"48\" y1=\"99.0\" x2=\"372\" y2=\"99.0\" stroke=\"#F0EFF2\"/><text font-size=\"12.8\" x=\"40\" y=\"102.0\" text-anchor=\"end\" fill=\"#6B6670\">4</text><line x1=\"48\" y1=\"72.0\" x2=\"372\" y2=\"72.0\" stroke=\"#F0EFF2\"/><text font-size=\"12.8\" x=\"40\" y=\"75.0\" text-anchor=\"end\" fill=\"#6B6670\">5</text><line x1=\"48\" y1=\"45.0\" x2=\"372\" y2=\"45.0\" stroke=\"#F0EFF2\"/><text font-size=\"12.8\" x=\"40\" y=\"48.0\" text-anchor=\"end\" fill=\"#6B6670\">6</text><line x1=\"48\" y1=\"18.0\" x2=\"372\" y2=\"18.0\" stroke=\"#F0EFF2\"/><text font-size=\"12.8\" x=\"40\" y=\"21.0\" text-anchor=\"end\" fill=\"#6B6670\">7</text><line x1=\"48.0\" y1=\"18\" x2=\"48.0\" y2=\"207\" stroke=\"#2B2527\" stroke-width=\"1.4\"/><line x1=\"48\" y1=\"207.0\" x2=\"372\" y2=\"207.0\" stroke=\"#2B2527\" stroke-width=\"1.4\"/><path d=\"M 48.0 31.2 L 49.4 33.4 L 50.7 35.6 L 52.0 37.8 L 53.4 39.9 L 54.8 42.1 L 56.1 44.2 L 57.5 46.3 L 58.8 48.4 L 60.1 50.4 L 61.5 52.5 L 62.9 54.5 L 64.2 56.5 L 65.5 58.5 L 66.9 60.5 L 68.2 62.4 L 69.6 64.3 L 71.0 66.3 L 72.3 68.2 L 73.7 70.0 L 75.0 71.9 L 76.3 73.8 L 77.7 75.6 L 79.0 77.4 L 80.4 79.2 L 81.8 81.0 L 83.1 82.7 L 84.5 84.4 L 85.8 86.2 L 87.2 87.9 L 88.5 89.6 L 89.8 91.2 L 91.2 92.9 L 92.6 94.5 L 93.9 96.1 L 95.2 97.7 L 96.6 99.3 L 98.0 100.8 L 99.3 102.4 L 100.7 103.9 L 102.0 105.4 L 103.3 106.9 L 104.7 108.3 L 106.0 109.8 L 107.4 111.2 L 108.8 112.6 L 110.1 114.0 L 111.5 115.4 L 112.8 116.8 L 114.2 118.1 L 115.5 119.4 L 116.8 120.7 L 118.2 122.0 L 119.5 123.3 L 120.9 124.5 L 122.2 125.8 L 123.6 127.0 L 125.0 128.2 L 126.3 129.4 L 127.6 130.5 L 129.0 131.7 L 130.3 132.8 L 131.7 133.9 L 133.1 135.0 L 134.4 136.1 L 135.8 137.1 L 137.1 138.2 L 138.4 139.2 L 139.8 140.2 L 141.1 141.1 L 142.5 142.1 L 143.8 143.1 L 145.2 144.0 L 146.6 144.9 L 147.9 145.8 L 149.2 146.7 L 150.6 147.5 L 151.9 148.3 L 153.3 149.2 L 154.7 150.0 L 156.0 150.8 L 157.4 151.5 L 158.7 152.3 L 160.1 153.0 L 161.4 153.7 L 162.8 154.4 L 164.1 155.1 L 165.4 155.7 L 166.8 156.4 L 168.2 157.0 L 169.5 157.6 L 170.8 158.2 L 172.2 158.7 L 173.6 159.3 L 174.9 159.8 L 176.2 160.3 L 177.6 160.8 L 178.9 161.3 L 180.3 161.8 L 181.7 162.2 L 183.0 162.6 L 184.3 163.0 L 185.7 163.4 L 187.0 163.8 L 188.4 164.1 L 189.8 164.5 L 191.1 164.8 L 192.5 165.1 L 193.8 165.4 L 195.2 165.6 L 196.5 165.9 L 197.8 166.1 L 199.2 166.3 L 200.6 166.5 L 201.9 166.7 L 203.2 166.8 L 204.6 167.0 L 205.9 167.1 L 207.3 167.2 L 208.7 167.2 L 210.0 167.3 L 211.3 167.4 L 212.7 167.4 L 214.0 167.4 L 215.4 167.4 L 216.8 167.4 L 218.1 167.3 L 219.4 167.2 L 220.8 167.2 L 222.2 167.1 L 223.5 166.9 L 224.8 166.8 L 226.2 166.7 L 227.6 166.5 L 228.9 166.3 L 230.2 166.1 L 231.6 165.9 L 232.9 165.6 L 234.3 165.4 L 235.7 165.1 L 237.0 164.8 L 238.3 164.5 L 239.7 164.1 L 241.1 163.8 L 242.4 163.4 L 243.8 163.0 L 245.1 162.6 L 246.5 162.2 L 247.8 161.8 L 249.2 161.3 L 250.5 160.8 L 251.8 160.3 L 253.2 159.8 L 254.5 159.3 L 255.9 158.7 L 257.2 158.2 L 258.6 157.6 L 259.9 157.0 L 261.3 156.4 L 262.6 155.7 L 264.0 155.1 L 265.4 154.4 L 266.7 153.7 L 268.1 153.0 L 269.4 152.3 L 270.8 151.5 L 272.1 150.8 L 273.4 150.0 L 274.8 149.2 L 276.1 148.3 L 277.5 147.5 L 278.9 146.7 L 280.2 145.8 L 281.6 144.9 L 282.9 144.0 L 284.2 143.1 L 285.6 142.1 L 287.0 141.1 L 288.3 140.2 L 289.6 139.2 L 291.0 138.2 L 292.4 137.1 L 293.7 136.1 L 295.0 135.0 L 296.4 133.9 L 297.8 132.8 L 299.1 131.7 L 300.4 130.5 L 301.8 129.4 L 303.1 128.2 L 304.5 127.0 L 305.8 125.8 L 307.2 124.5 L 308.6 123.3 L 309.9 122.0 L 311.2 120.7 L 312.6 119.4 L 313.9 118.1 L 315.3 116.8 L 316.7 115.4 L 318.0 114.0 L 319.4 112.6 L 320.7 111.2 L 322.1 109.8 L 323.4 108.3 L 324.8 106.9 L 326.1 105.4 L 327.4 103.9 L 328.8 102.4 L 330.1 100.8 L 331.5 99.3 L 332.9 97.7 L 334.2 96.1 L 335.6 94.5 L 336.9 92.9 L 338.2 91.2 L 339.6 89.5 L 340.9 87.9 L 342.3 86.2 L 343.6 84.4 L 345.0 82.7 L 346.3 81.0 L 347.7 79.2 L 349.1 77.4 L 350.4 75.6 L 351.8 73.8 L 353.1 71.9 L 354.4 70.0 L 355.8 68.2 L 357.2 66.3 L 358.5 64.3 L 359.9 62.4 L 361.2 60.5 L 362.6 58.5 L 363.9 56.5 L 365.2 54.5 L 366.6 52.5 L 367.9 50.4 L 369.3 48.4 L 370.6 46.3 L 372.0 44.2\" fill=\"none\" stroke=\"#C74440\" stroke-width=\"2.6\"/><text x=\"210\" y=\"252\" text-anchor=\"middle\" font-size=\"14\" fill=\"#2B2527\">t (år)</text><text font-size=\"14.08\" x=\"56.0\" y=\"13\" fill=\"#2B2527\">ökningstakt (kg/år)</text></svg></span><p>Viktökningen per år varierar under perioden. Vilken är den minsta och vilken är den största ökningen per år?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ökningstakten är \\(V'(t)\\)</p><div class=\"facit-matte\">\\[V'(t)=0{,}30t^2-2{,}46t+6{,}51\\]</div></li><li><p class=\"facit-rubrik\">Minsta ökningstakt där \\(V''(t)=0\\)</p><div class=\"facit-matte\">\\[V''(t)=0{,}60t-2{,}46=0\\quad\\Rightarrow\\quad t=4{,}1\\]</div><div class=\"facit-matte\">\\[V'(4{,}1)\\approx1{,}467\\]</div></li><li><p class=\"facit-rubrik\">Jämför med ändpunkterna</p><div class=\"facit-matte\">\\[V'(0)=6{,}51,\\qquad V'(8)=6{,}03\\]</div></li><li><p class=\"facit-rubrik\">Värdemängden för \\(V'\\)</p><div class=\"facit-matte\">\\[1{,}467\\le V'(t)\\le6{,}51\\ \\text{kg/år}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Mellan cirka 1,467 och 6,51 kg/år</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ökningstakten är \\(V'(t)\\)</p><div class=\"facit-matte\">\\[V'(t)=0{,}30t^2-2{,}46t+6{,}51\\]</div></li><li><p class=\"facit-rubrik\">Minsta ökningstakt där \\(V''(t)=0\\)</p><div class=\"facit-matte\">\\[V''(t)=0{,}60t-2{,}46=0\\quad\\Rightarrow\\quad t=4{,}1\\]</div><div class=\"facit-matte\">\\[V'(4{,}1)\\approx1{,}467\\]</div></li><li><p class=\"facit-rubrik\">Jämför med ändpunkterna</p><div class=\"facit-matte\">\\[V'(0)=6{,}51,\\qquad V'(8)=6{,}03\\]</div></li><li><p class=\"facit-rubrik\">Värdemängden för \\(V'\\)</p><div class=\"facit-matte\">\\[1{,}467\\le V'(t)\\le6{,}51\\ \\text{kg/år}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den minsta ökningen är cirka 1,467 kg/år och den största är 6,51 kg/år.</p></div>",
     "familj": "Extremvärden och värdemängd",
     "geogebra": false,
     "miniräknare": true,
@@ -98062,17 +98062,17 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "3/0/0",
-    "t": "<p>Antalet registrerade fynd i ett projekt beskrivs under de första tio veckorna av \\(F(t)=450e^{0{,}12t}\\), där \\(t\\) mäts i veckor.</p><p>a) Skriv modellen på formen \\(F(t)=450a^t\\). Bestäm \\(a\\).</p><p>b) Med hur många procent ökar antalet fynd per vecka enligt modellen?</p><p>c) Med vilken hastighet ökar antalet fynd efter fyra veckor?</p>",
+    "t": "<p>Antalet registrerade fynd i ett projekt beskrivs under de första tio veckorna av \\(F(t)=450e^{0{,}11t}\\), där \\(t\\) mäts i veckor.</p><p>a) Skriv modellen på formen \\(F(t)=450a^t\\). Bestäm \\(a\\).</p><p>b) Med hur många procent ökar antalet fynd per vecka enligt modellen?</p><p>c) Med vilken hastighet ökar antalet fynd efter fyra veckor?</p>",
     "kgInstruktion": "a) Avrunda till fyra decimaler. b) och c) Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Potenslagen: \\(e^{0{,}12t}=(e^{0{,}12})^t\\)</p><div class=\"facit-matte\">\\[a=e^{0{,}12}\\approx1{,}1275\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a\\approx1{,}1275\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktorn 1,1275 per vecka</p><div class=\"facit-matte\">\\[1{,}1275-1=0{,}1275\\approx12{,}7\\ \\%\\]</div><p>Talet 0,12 i exponenten är alltså inte exakt 12 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12,7 %</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(Ce^{kt}\\) är \\(kCe^{kt}\\)</p><div class=\"facit-matte\">\\[F'(t)=450\\cdot0{,}12e^{0{,}12t}=54e^{0{,}12t}\\]</div></li><li><p class=\"facit-rubrik\">Efter fyra veckor</p><div class=\"facit-matte\">\\[F'(4)=54e^{0{,}48}\\approx87{,}3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 87,3 fynd/vecka</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Potenslagen: \\(e^{0{,}11t}=(e^{0{,}11})^t\\)</p><div class=\"facit-matte\">\\[a=e^{0{,}11}\\approx1{,}1163\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a\\approx1{,}1163\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktorn 1,1163 per vecka</p><div class=\"facit-matte\">\\[1{,}1163-1=0{,}1163\\approx11{,}6\\ \\%\\]</div><p>Talet 0,11 i exponenten är alltså inte exakt 11 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 11,6 %</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(Ce^{kt}\\) är \\(kCe^{kt}\\)</p><div class=\"facit-matte\">\\[F'(t)=450\\cdot0{,}11e^{0{,}11t}=49{,}5e^{0{,}11t}\\]</div></li><li><p class=\"facit-rubrik\">Efter fyra veckor</p><div class=\"facit-matte\">\\[F'(4)=49{,}5e^{0{,}44}\\approx76{,}9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 76,9 fynd/vecka</p></div></div></div></div>",
     "familj": "Exponentialmodeller med e och ln",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "flera_delar",
     "rättSvar": [
-      1.1275,
-      12.7,
-      87.3
+      1.1163,
+      11.6,
+      76.9
     ],
     "tolerans": [
       5e-05,
@@ -98102,9 +98102,9 @@ window.BANKMATO1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>Antalet registrerade fynd i ett projekt beskrivs under de första tio veckorna av \\(F(t)=450e^{0{,}12t}\\), där \\(t\\) mäts i veckor.</p><p>Skriv modellen på formen \\(F(t)=450a^t\\). Bestäm \\(a\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Potenslagen: \\(e^{0{,}12t}=(e^{0{,}12})^t\\)</p><div class=\"facit-matte\">\\[a=e^{0{,}12}\\approx1{,}1275\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a\\approx1{,}1275\\)</p></div>",
-        "ledtrad": "<p>Hur kan du skriva \\(e^{0{,}12t}\\) som en potens upphöjd till \\(t\\)?</p>",
+        "t": "<p>Antalet registrerade fynd i ett projekt beskrivs under de första tio veckorna av \\(F(t)=450e^{0{,}11t}\\), där \\(t\\) mäts i veckor.</p><p>Skriv modellen på formen \\(F(t)=450a^t\\). Bestäm \\(a\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Potenslagen: \\(e^{0{,}11t}=(e^{0{,}11})^t\\)</p><div class=\"facit-matte\">\\[a=e^{0{,}11}\\approx1{,}1163\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a\\approx1{,}1163\\)</p></div>",
+        "ledtrad": "<p>Hur kan du skriva \\(e^{0{,}11t}\\) som en potens upphöjd till \\(t\\)?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
@@ -98113,9 +98113,9 @@ window.BANKMATO1 = [
       },
       {
         "etikett": "b",
-        "t": "<p>Antalet registrerade fynd i ett projekt beskrivs under de första tio veckorna av \\(F(t)=450e^{0{,}12t}\\), där \\(t\\) mäts i veckor.</p><p>Med hur många procent ökar antalet fynd per vecka enligt modellen?</p>",
+        "t": "<p>Antalet registrerade fynd i ett projekt beskrivs under de första tio veckorna av \\(F(t)=450e^{0{,}11t}\\), där \\(t\\) mäts i veckor.</p><p>Med hur många procent ökar antalet fynd per vecka enligt modellen?</p>",
         "kgInstruktion": "Avrunda till en decimal.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktorn 1,1275 per vecka</p><div class=\"facit-matte\">\\[1{,}1275-1=0{,}1275\\approx12{,}7\\ \\%\\]</div><p>Talet 0,12 i exponenten är alltså inte exakt 12 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12,7 %</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktorn 1,1163 per vecka</p><div class=\"facit-matte\">\\[1{,}1163-1=0{,}1163\\approx11{,}6\\ \\%\\]</div><p>Talet 0,11 i exponenten är alltså inte exakt 11 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 11,6 %</p></div>",
         "ledtrad": "<p>Vilken förändringsfaktor har en vecka? Hur mycket större än 1 är den?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -98124,9 +98124,9 @@ window.BANKMATO1 = [
       },
       {
         "etikett": "c",
-        "t": "<p>Antalet registrerade fynd i ett projekt beskrivs under de första tio veckorna av \\(F(t)=450e^{0{,}12t}\\), där \\(t\\) mäts i veckor.</p><p>Med vilken hastighet ökar antalet fynd efter fyra veckor?</p>",
+        "t": "<p>Antalet registrerade fynd i ett projekt beskrivs under de första tio veckorna av \\(F(t)=450e^{0{,}11t}\\), där \\(t\\) mäts i veckor.</p><p>Med vilken hastighet ökar antalet fynd efter fyra veckor?</p>",
         "kgInstruktion": "Avrunda till en decimal.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(Ce^{kt}\\) är \\(kCe^{kt}\\)</p><div class=\"facit-matte\">\\[F'(t)=450\\cdot0{,}12e^{0{,}12t}=54e^{0{,}12t}\\]</div></li><li><p class=\"facit-rubrik\">Efter fyra veckor</p><div class=\"facit-matte\">\\[F'(4)=54e^{0{,}48}\\approx87{,}3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 87,3 fynd/vecka</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(Ce^{kt}\\) är \\(kCe^{kt}\\)</p><div class=\"facit-matte\">\\[F'(t)=450\\cdot0{,}11e^{0{,}11t}=49{,}5e^{0{,}11t}\\]</div></li><li><p class=\"facit-rubrik\">Efter fyra veckor</p><div class=\"facit-matte\">\\[F'(4)=49{,}5e^{0{,}44}\\approx76{,}9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 76,9 fynd/vecka</p></div>",
         "ledtrad": "<p>Vad blir derivatan av \\(F(t)\\)? Vad är den när \\(t=4\\)?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -98134,7 +98134,7 @@ window.BANKMATO1 = [
         "arbetsinsats": 1
       }
     ],
-    "ledtrad": "<p>Hur kan du skriva \\(e^{0{,}12t}\\) som en potens upphöjd till \\(t\\)? Vad säger basen om ökningen per vecka?</p>",
+    "ledtrad": "<p>Hur kan du skriva \\(e^{0{,}11t}\\) som en potens upphöjd till \\(t\\)? Vad säger basen om ökningen per vecka?</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
     "spel": true,
@@ -101107,7 +101107,7 @@ window.BANKMATO1 = [
   "tolerans": null,
   "alternativ": [
     {
-      "txt": "Nej, lutningen är −1 till vänster och 1 till höger om 0.",
+      "txt": "Nej, eftersom lutningen är −1 till vänster och 1 till höger om 0.",
       "ratt": true,
       "kommentar": "I origo möts två linjer med olika lutning. Där finns ingen gemensam tangent."
     },
@@ -101310,17 +101310,17 @@ window.BANKMATO1 = [
       "kommentar": "Ju närmare origo punkterna ligger, desto brantare blir linjen från origo till punkten. Lutningen växer utan gräns."
     },
     {
-      "txt": "Ja, \\(f^{\\prime}(0)=0\\) eftersom grafen går genom origo.",
+      "txt": "Ja, \\(f^{\\prime}(0)=0\\). Grafen går genom origo.",
       "ratt": false,
       "kommentar": "Att grafen går genom origo betyder att \\(f(0)=0\\). En derivata lika med 0 skulle kräva en horisontell tangent."
     },
     {
-      "txt": "Ja, eftersom grafen saknar hörn och hopp.",
+      "txt": "Ja. Grafen saknar hörn och hopp.",
       "ratt": false,
       "kommentar": "Även en sammanhängande kurva utan hörn kan ha en vertikal tangent."
     },
     {
-      "txt": "Nej, eftersom \\(f\\) inte är definierad för negativa \\(x\\).",
+      "txt": "Nej. \\(f\\) är inte definierad för negativa \\(x\\).",
       "ratt": false,
       "kommentar": "Även negativa tal har en kubikrot. Exempelvis är \\(\\sqrt[3]{-8}=-2\\)."
     }
@@ -107885,7 +107885,7 @@ window.BANKMATO1 = [
       "kommentar": "Talfaktorn i derivatan bestämmer inte konstanttermen i \\(F\\)."
     },
     {
-      "txt": "Nej, alla funktioner \\(F(x)=x^2+C\\) uppfyller båda villkoren.",
+      "txt": "Nej, eftersom alla funktioner \\(F(x)=x^2+C\\) uppfyller båda villkoren.",
       "ratt": true,
       "kommentar": "Konstanten \\(C\\) försvinner ur skillnaden \\(F(2)-F(0)\\)."
     }
@@ -111140,7 +111140,7 @@ window.BANKMATO1 = [
     "självrättning": true,
     "t": "<p>Behållare A innehåller \\(\\dfrac{3x}{4}\\) liter och behållare B innehåller \\(\\dfrac{x}{2}\\) liter, där \\(x\\gt0\\). Hur många gånger så mycket vätska finns i A som i B?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 180\" role=\"img\" aria-label=\"Volym i behållare A och B, visad med proportionella staplar\" style=\"width:100%;max-width:500px\"><title>Volym i behållare A och B, visad med proportionella staplar</title><rect width=\"500\" height=\"180\" fill=\"#fff\" rx=\"10\"/><rect x=\"90\" y=\"45\" width=\"240\" height=\"38\" fill=\"#2b789f\"/><rect x=\"90\" y=\"105\" width=\"160\" height=\"38\" fill=\"#d78a38\"/><text x=\"55\" y=\"71\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">A</text><text x=\"55\" y=\"131\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">B</text><text x=\"405\" y=\"71\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">3x/4 liter</text><text x=\"335\" y=\"131\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">x/2 liter</text></svg></span>",
     "kgInstruktion": "Svara exakt.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela A:s volym med B:s</p><div class=\"facit-matte\">\\[\\frac{3x}{4}\\div\\frac{x}{2}=\\frac{3x}{4}\\cdot\\frac2x\\]</div></li><li><p class=\"facit-rubrik\">\\(x\\) förkortas, 2 och 4 förkortas</p><div class=\"facit-matte\">\\[\\frac{6x}{4x}=\\frac32=1{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,5</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela A:s volym med B:s</p><div class=\"facit-matte\">\\[\\frac{3x}{4}\\div\\frac{x}{2}=\\frac{3x}{4}\\cdot\\frac2x\\]</div></li><li><p class=\"facit-rubrik\">\\(x\\) förkortas, 2 och 4 förkortas</p><div class=\"facit-matte\">\\[\\frac{6x}{4x}=\\frac32=1{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,5 gånger så mycket</p></div>",
     "ledtrad": "<p>Hur många gånger får B:s volym plats i A:s? Vad händer med \\(x\\) när du delar?</p>",
     "rättSvar": 1.5,
     "svarFormat": "numeriskt",
@@ -111301,7 +111301,7 @@ window.BANKMATO1 = [
         "kommentar": "Ett hörn betyder att lutningen ändras. Grafen hänger ändå ihop, så funktionen är kontinuerlig."
       },
       {
-        "txt": "Ja, nivån ändras utan hopp.",
+        "txt": "Ja, eftersom nivån ändras utan hopp.",
         "ratt": true,
         "kommentar": "Grafen har ett hörn vid \\(t=2\\) men inget hopp."
       },
@@ -111523,7 +111523,7 @@ window.BANKMATO1 = [
     "spel": true,
     "självrättning": true,
     "t": "<p>Under fem timmar ändras temperaturen utomhus kontinuerligt. I tabellen visas temperaturen vid tre tidpunkter. Hur många gånger måste temperaturen minst ha varit 0 °C under de fem timmarna?</p><table class=\"data\" style=\"width:100%;max-width:440px;border-collapse:collapse;text-align:center\"><thead><tr><th scope=\"col\" style=\"padding:8px;border:1px solid #8796a5\">Tid (h)</th><th scope=\"col\" style=\"padding:8px;border:1px solid #8796a5\">Temperatur (°C)</th></tr></thead><tbody><tr><td style=\"padding:8px;border:1px solid #8796a5\">0</td><td style=\"padding:8px;border:1px solid #8796a5\">−4</td></tr><tr><td style=\"padding:8px;border:1px solid #8796a5\">2</td><td style=\"padding:8px;border:1px solid #8796a5\">8</td></tr><tr><td style=\"padding:8px;border:1px solid #8796a5\">5</td><td style=\"padding:8px;border:1px solid #8796a5\">−2</td></tr></tbody></table>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mellan 0 och 2 h byter temperaturen tecken</p><p>Från \\(-4\\) °C till 8 °C. En kontinuerlig temperatur måste passera 0 °C minst en gång.</p></li><li><p class=\"facit-rubrik\">Mellan 2 och 5 h byter den tecken igen</p><p>Från 8 °C till \\(-2\\) °C, alltså ännu en passage av 0 °C.</p></li><li><p class=\"facit-rubrik\">Intervallen överlappar inte</p><p>Det ger minst två olika tidpunkter. Fler är möjliga, men två är garanterade.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mellan 0 och 2 h byter temperaturen tecken</p><p>Från \\(-4\\) °C till 8 °C. En kontinuerlig temperatur måste passera 0 °C minst en gång.</p></li><li><p class=\"facit-rubrik\">Mellan 2 och 5 h byter den tecken igen</p><p>Från 8 °C till \\(-2\\) °C, alltså ännu en passage av 0 °C.</p></li><li><p class=\"facit-rubrik\">Intervallen överlappar inte</p><p>Det ger minst två olika tidpunkter. Fler är möjliga, men två är garanterade.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Minst 2 gånger</p></div>",
     "ledtrad": "<p>I vilka tidsintervall byter temperaturen tecken? Vad måste den då ha varit någon gång?</p>",
     "rättSvar": 2,
     "svarstyp": "numeriskt",
@@ -113839,7 +113839,7 @@ window.BANKMATO1 = [
         "kommentar": "Olika höjd hindrar inte parallella tangenter. Det är lutningarna som måste jämföras."
       },
       {
-        "txt": "Nej, \\(f^{\\prime}(x)-g^{\\prime}(x)\\) är alltid positiv.",
+        "txt": "Nej, eftersom \\(f^{\\prime}(x)-g^{\\prime}(x)\\) alltid är positiv.",
         "ratt": true,
         "kommentar": "Skillnaden \\(\\dfrac{5}{x^2}\\) är positiv, så lutningarna kan aldrig bli lika."
       }
@@ -114500,7 +114500,7 @@ window.BANKMATO1 = [
         "kommentar": "Funktionen \\(f\\) är inte heller definierad vid noll. Derivatan ska stämma där \\(f\\) är definierad."
       },
       {
-        "txt": "Båda, på vart och ett av intervallen \\(x\\lt0\\) och \\(x\\gt0\\).",
+        "txt": "Båda, eftersom konstanten får vara olika på de två intervallen.",
         "ratt": true,
         "kommentar": "De extra termerna är konstanta på varje intervall och försvinner vid derivering."
       }
@@ -114969,7 +114969,7 @@ window.BANKMATO1 = [
         "kommentar": "En symmetrisk förändringskvot räcker inte när vänster och höger lutning skiljer sig."
       },
       {
-        "txt": "\\(f^{\\prime}(2)\\) finns inte. Vänster och höger lutning skiljer sig.",
+        "txt": "\\(f^{\\prime}(2)\\) finns inte, eftersom vänster och höger lutning skiljer sig.",
         "ratt": true,
         "kommentar": "Vänsterlutningen är −1 och högerlutningen +1. Derivatan vid hörnet finns inte."
       },
@@ -115552,7 +115552,7 @@ window.BANKMATO1 = [
         "kommentar": "Fyra punkter kan bestämma en funktion inom vissa givna modeller, men här är ingen sådan modell bestämd."
       },
       {
-        "txt": "Nej, andra funktioner kan ge samma tabellvärden.",
+        "txt": "Nej, eftersom andra funktioner kan ge samma tabellvärden.",
         "ratt": true,
         "kommentar": "En extra term som är noll vid tabellens fyra \\(x\\)-värden kan ändra funktionen vid andra \\(x\\)-värden."
       },
@@ -117308,7 +117308,7 @@ window.BANKMATO1 = [
         "kommentar": "<p>2 är derivatans värde vid 0, inte \\(f\\):s största värde.</p>"
       },
       {
-        "txt": "Maximum nås vid \\(x=2\\), men dess höjd är okänd.",
+        "txt": "Maximum nås vid \\(x=2\\), eftersom \\(f^{\\prime}\\) byter från plus till minus där.",
         "ratt": true,
         "kommentar": "<p>Teckenbytet hos derivatan bestämmer läget. Ett givet funktionsvärde behövs för höjden.</p>"
       },
@@ -133148,17 +133148,17 @@ window.BANKMATO1 = [
         "kommentar": "Den öppna punkten ligger vid \\((1,2)\\) och den fyllda vid \\((1,3)\\). Hoppet gör att derivatan saknas."
       },
       {
-        "txt": "Ja, eftersom lutningen är 2 på båda sidor.",
+        "txt": "Ja, lutningen är 2 på båda sidor.",
         "ratt": false,
         "kommentar": "Lika lutning visar att linjerna är parallella. Undersök också om de möts vid \\(x=1\\)."
       },
       {
-        "txt": "Ja, eftersom \\(f(1)=3\\) är definierat.",
+        "txt": "Ja, \\(f(1)=3\\) är definierat.",
         "ratt": false,
         "kommentar": "Den fyllda punkten visar värdet vid \\(x=1\\). För kontinuitet måste grafen även närma sig den höjden från vänster."
       },
       {
-        "txt": "Nej, eftersom en rät linje aldrig är deriverbar.",
+        "txt": "Nej, en rät linje är aldrig deriverbar.",
         "ratt": false,
         "kommentar": "På varje rät del är derivatan 2. Det är i övergången mellan delarna som problemet uppstår."
       }
@@ -141237,12 +141237,12 @@ window.BANKMATO1 = [
     "miniräknare": false,
     "geogebra": false,
     "svarstyp": "alternativ",
-    "rättSvar": "Nej, rutschkanan har en knyck vid \\(x=4\\).",
+    "rättSvar": "Rutschkanan har en knyck där \\(x=4\\).",
     "tolerans": null,
     "svarFormat": "text",
     "alternativ": [
       {
-        "txt": "Nej, rutschkanan har en knyck vid \\(x=4\\).",
+        "txt": "Rutschkanan har en knyck där \\(x=4\\).",
         "ratt": true,
         "kommentar": "Delarna möts på höjden 1 m. I skarven ändras lutningen från −0,5 till −1, så rutschkanan blir plötsligt brantare."
       },
@@ -166399,12 +166399,12 @@ window.BANKMATO1 = [
     "svarFormat": "text",
     "alternativ": [
       {
-        "txt": "Ja, eftersom portot finns för alla vikter.",
+        "txt": "Ja, portot finns för alla vikter.",
         "ratt": false,
         "kommentar": "Att funktionen har ett värde för varje vikt räcker inte. Grafen får inte hoppa."
       },
       {
-        "txt": "Ja, eftersom 44 kr är dubbelt så mycket som 22 kr.",
+        "txt": "Ja, 44 kr är dubbelt så mycket som 22 kr.",
         "ratt": false,
         "kommentar": "Kvoten mellan priserna spelar ingen roll. Det avgörande är att priset ändras i ett språng."
       },
@@ -166414,7 +166414,7 @@ window.BANKMATO1 = [
         "kommentar": "Precis över gränsen är priset 44 kr, så grafen får ett hopp."
       },
       {
-        "txt": "Nej, eftersom portot inte finns för 50 g.",
+        "txt": "Nej, portot finns inte för 50 g.",
         "ratt": false,
         "kommentar": "Ett brev på exakt 50 g kostar 22 kr, så portot finns där."
       }
@@ -173170,7 +173170,7 @@ window.BANKMATO1 = [
     "miniräknare": false,
     "geogebra": false,
     "svarstyp": "alternativ",
-    "rättSvar": "Mitt emot varandra, speglade i origo",
+    "rättSvar": "Mitt emot varandra",
     "tolerans": null,
     "svarFormat": "text",
     "alternativ": [
@@ -173190,7 +173190,7 @@ window.BANKMATO1 = [
         "kommentar": "Samma punkt får man efter ett helt varv, \\(360^\\circ\\)."
       },
       {
-        "txt": "Mitt emot varandra, speglade i origo",
+        "txt": "Mitt emot varandra",
         "ratt": true,
         "kommentar": "\\(180^\\circ\\) är ett halvt varv, och båda koordinaterna byter tecken."
       }
@@ -176292,7 +176292,7 @@ window.BANKMATO1 = [
     "miniräknare": false,
     "geogebra": false,
     "svarstyp": "alternativ",
-    "rättSvar": "Den växer obegränsat, så \\(f^{\\prime}(1)\\) finns inte",
+    "rättSvar": "Den växer obegränsat",
     "tolerans": null,
     "svarFormat": "text",
     "alternativ": [
@@ -176307,7 +176307,7 @@ window.BANKMATO1 = [
         "kommentar": "Täljaren går mot 1, inte mot 0, när \\(h\\) går mot 0."
       },
       {
-        "txt": "Den växer obegränsat, så \\(f^{\\prime}(1)\\) finns inte",
+        "txt": "Den växer obegränsat",
         "ratt": true,
         "kommentar": "Kvoten blir \\(\\frac{1}{h}+2\\). När ett positivt \\(h\\) kommer allt närmare 0 blir den första termen hur stor som helst."
       },
@@ -193551,7 +193551,7 @@ window.BANKMATO1 = [
     "miniräknare": false,
     "geogebra": false,
     "svarstyp": "alternativ",
-    "rättSvar": "Föremålet rör sig åt motsatt håll, med farten 2 m/s",
+    "rättSvar": "Föremålet rör sig åt motsatt håll",
     "tolerans": null,
     "svarFormat": "text",
     "alternativ": [
@@ -193571,7 +193571,7 @@ window.BANKMATO1 = [
         "kommentar": "Då vore derivatan 0."
       },
       {
-        "txt": "Föremålet rör sig åt motsatt håll, med farten 2 m/s",
+        "txt": "Föremålet rör sig åt motsatt håll",
         "ratt": true,
         "kommentar": "Tecknet visar riktningen, och talet 2 är farten."
       }

@@ -16144,7 +16144,7 @@ window.BANK2 = [
     "poang": "(1/2/0)",
     "typ": "addera magnetfält från två ledare med motriktade strömmar, ur figur, sökt fältstyrka",
     "t": "<p>Två långa parallella ledare ligger 12 cm från varandra. Båda leder 8,0 A, men strömmarna går åt motsatt håll. Hur stort är magnetfältet mitt emellan ledarna? Förklara varför de två bidragen adderas i stället för att ta ut varandra.</p><span class=\"fig bred\"><svg viewBox=\"8.744 8.379 259.216 142.337\" width=\"620\" height=\"340\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Två parallella ledare med strömmar åt motsatt håll.\" xmlns=\"http://www.w3.org/2000/svg\"><title>Två parallella ledare med strömmar åt motsatt håll.</title><g transform=\"translate(-11.5,-23.59)\"><line x1=\"56\" y1=\"54\" x2=\"268\" y2=\"54\" stroke=\"#2B2527\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"56\" y1=\"146\" x2=\"268\" y2=\"146\" stroke=\"#2B2527\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"86\" y1=\"54\" x2=\"131.9\" y2=\"54\" stroke=\"#B43123\" stroke-width=\"2.3\" stroke-linecap=\"round\"/><polygon points=\"142,54 132.5,58.4 132.5,49.6\" fill=\"#B43123\"/><text x=\"150\" y=\"44\" text-anchor=\"start\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9.5\" font-weight=\"600\" fill=\"#B43123\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">I = 8,0 A</text><line x1=\"238\" y1=\"146\" x2=\"192.1\" y2=\"146\" stroke=\"#B43123\" stroke-width=\"2.3\" stroke-linecap=\"round\"/><polygon points=\"182,146 191.5,141.6 191.5,150.4\" fill=\"#B43123\"/><text x=\"174\" y=\"168\" text-anchor=\"end\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9.5\" font-weight=\"600\" fill=\"#B43123\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">I = 8,0 A</text><circle cx=\"162\" cy=\"100\" r=\"4.6\" fill=\"#2B2527\"/><line x1=\"62\" y1=\"54\" x2=\"62\" y2=\"146\" stroke=\"#9A959C\" stroke-width=\"1.2\"/><line x1=\"57\" y1=\"54\" x2=\"67\" y2=\"54\" stroke=\"#9A959C\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"57\" y1=\"146\" x2=\"67\" y2=\"146\" stroke=\"#9A959C\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"53\" y=\"104\" text-anchor=\"end\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9.5\" font-weight=\"600\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">12 cm</text></g></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fältet kring en lång rak ledare: \\(B=\\dfrac{\\mu_0I}{2\\pi r}\\)</p><p>Mittpunkten ligger 6,0 cm från båda ledarna.</p><div class=\"facit-matte\">\\[B_1=\\frac{4\\pi\\cdot10^{-7}\\cdot8{,}0}{2\\pi\\cdot0{,}060}\\approx2{,}67\\cdot10^{-5}\\ \\mathrm{T}\\]</div></li><li><p class=\"facit-rubrik\">Högerhandsregeln ger fältens riktning</p><p>Strömmarna går åt motsatta håll, och punkten ligger på var sin sida om ledarna. Därför pekar båda fälten åt samma håll mellan ledarna, och de adderas.</p><div class=\"facit-matte\">\\[B=2\\cdot2{,}67\\cdot10^{-5}\\approx5{,}3\\cdot10^{-5}\\ \\mathrm{T}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Magnetfältet mitt emellan ledarna är 5,3·10⁻⁵ T. Bidragen adderas eftersom de har samma riktning.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fältet kring en lång rak ledare: \\(B=\\dfrac{\\mu_0I}{2\\pi r}\\)</p><p>Mittpunkten ligger 6,0 cm från båda ledarna.</p><div class=\"facit-matte\">\\[B_1=\\frac{4\\pi\\cdot10^{-7}\\cdot8{,}0}{2\\pi\\cdot0{,}060}\\approx2{,}67\\cdot10^{-5}\\ \\mathrm{T}\\]</div></li><li><p class=\"facit-rubrik\">Högerhandsregeln ger fältens riktning</p><p>Strömmarna går åt motsatta håll, och ledarna ligger på var sin sida om punkten. Därför pekar båda fälten åt samma håll mellan ledarna, och de adderas.</p><div class=\"facit-matte\">\\[B=2\\cdot2{,}67\\cdot10^{-5}\\approx5{,}3\\cdot10^{-5}\\ \\mathrm{T}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Magnetfältet mitt emellan ledarna är 5,3·10⁻⁵ T. Bidragen adderas eftersom de har samma riktning.</p></div>",
     "familj": "Magnetfält kring raka ledare",
     "formaga": [
       "procedur",
@@ -40774,7 +40774,7 @@ window.BANK2 = [
         241.49999999999997,
         905.625
       ],
-      "Den vita, heta stjärnan"
+      "Den vita stjärnan"
     ],
     "tolerans": [
       [
@@ -40832,14 +40832,14 @@ window.BANK2 = [
         "niva": "A",
         "poang": "0/0/1",
         "svarstyp": "alternativ",
-        "rättSvar": "Den vita, heta stjärnan",
+        "rättSvar": "Den vita stjärnan",
         "självrättning": true,
         "svarFormat": null,
         "svarEnhet": null,
         "tolerans": null,
         "alternativ": [
           {
-            "txt": "Den vita, heta stjärnan",
+            "txt": "Den vita stjärnan",
             "ratt": true,
             "kommentar": "Den strålar mest vid korta våglängder."
           },
@@ -56625,16 +56625,16 @@ window.BANK2 = [
     "niva": "C",
     "typ": "ljushastighet ur brytningsvinklar",
     "poang": "(1/1/0)",
-    "t": "<p>En ljusstråle går från vatten till en okänd vätska. Infallsvinkeln är 37,0° och brytningsvinkeln 25,0°. Beräkna ljusets hastighet i vätskan.</p>",
+    "t": "<p>En ljusstråle går från vatten till en okänd vätska. Infallsvinkeln är 37,0° och brytningsvinkeln 33,0°. Beräkna ljusets hastighet i vätskan.</p>",
     "kgInstruktion": "Vattnets brytningsindex är 1,33.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Brytningslagen: \\(n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\), lös ut \\(n_2\\)</p><div class=\"facit-matte\">\\[n_2=\\frac{1{,}33\\cdot\\sin37{,}0^\\circ}{\\sin25{,}0^\\circ}\\approx1{,}894\\]</div></li><li><p class=\"facit-rubrik\">Brytningsindex: \\(n=\\dfrac{c}{v}\\), lös ut \\(v\\)</p><div class=\"facit-matte\">\\[v=\\frac{3{,}00\\cdot10^8}{1{,}894}\\approx1{,}58\\cdot10^8\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ljusets hastighet i vätskan är 1,58·10⁸ m/s.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Brytningslagen: \\(n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\), lös ut \\(n_2\\)</p><div class=\"facit-matte\">\\[n_2=\\frac{1{,}33\\cdot\\sin37{,}0^\\circ}{\\sin33{,}0^\\circ}\\approx1{,}470\\]</div></li><li><p class=\"facit-rubrik\">Brytningsindex: \\(n=\\dfrac{c}{v}\\), lös ut \\(v\\)</p><div class=\"facit-matte\">\\[v=\\frac{3{,}00\\cdot10^8}{1{,}470}\\approx2{,}04\\cdot10^8\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ljusets hastighet i vätskan är 2,04·10⁸ m/s.</p></div>",
     "id": "4.379",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Snells brytningslag",
     "svarstyp": "numeriskt",
-    "rättSvar": 158399880.01798972,
-    "tolerans": 2380000.0,
+    "rättSvar": 204134003.68492842,
+    "tolerans": 3060000.0,
     "självrättning": true,
     "formaga": [
       "procedur",
@@ -57293,14 +57293,14 @@ window.BANK2 = [
     "niva": "A",
     "typ": "mynt i fyllt glas",
     "poang": "(0/1/1)",
-    "t": "<p>Du tittar över kanten på ett tomt cylindriskt glas så att du precis ser bortre kanten av bottnen. Glaset är 16,0 cm högt och 8,0 cm i diameter. En kompis fyller glaset med en genomskinlig vätska utan att du flyttar ögonen. När glaset är fullt ser du precis ett mynt mitt på bottnen. Beräkna vätskans brytningsindex.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Strålens riktning i luften: \\(\\tan\\alpha_1=\\dfrac{8{,}0}{16{,}0}\\)</p><p>Siktlinjen går från glasets kant till bottnens bortre kant, 8,0 cm i sidled.</p><div class=\"facit-matte\">\\[\\tan\\alpha_1=\\frac{8{,}0}{16{,}0}=0{,}50\\]</div><div class=\"facit-matte\">\\[\\alpha_1\\approx26{,}57^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Strålens riktning i vätskan: \\(\\tan\\alpha_2=\\dfrac{4{,}0}{16{,}0}\\)</p><p>Myntet ligger mitt på bottnen, 4,0 cm i sidled från kanten.</p><div class=\"facit-matte\">\\[\\tan\\alpha_2=\\frac{4{,}0}{16{,}0}=0{,}25\\]</div><div class=\"facit-matte\">\\[\\alpha_2\\approx14{,}04^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Brytningslagen: \\(n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\), lös ut \\(n_2\\)</p><div class=\"facit-matte\">\\[n_2=\\frac{1{,}00\\cdot\\sin26{,}57^\\circ}{\\sin14{,}04^\\circ}\\approx1{,}84\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vätskans brytningsindex är 1,8.</p></div>",
+    "t": "<p>Du tittar över kanten på ett tomt cylindriskt glas så att du precis ser bortre kanten av bottnen. Glaset är 8,0 cm högt och 10,0 cm i diameter. En kompis fyller glaset med en genomskinlig vätska utan att du flyttar ögonen. När glaset är fullt ser du precis ett mynt mitt på bottnen. Beräkna vätskans brytningsindex.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Strålens riktning i luften: \\(\\tan\\alpha_1=\\dfrac{10{,}0}{8{,}0}\\)</p><p>Siktlinjen går från glasets kant till bottnens bortre kant, 10,0 cm i sidled.</p><div class=\"facit-matte\">\\[\\tan\\alpha_1=\\frac{10{,}0}{8{,}0}=1{,}25\\]</div><div class=\"facit-matte\">\\[\\alpha_1\\approx51{,}34^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Strålens riktning i vätskan: \\(\\tan\\alpha_2=\\dfrac{5{,}0}{8{,}0}\\)</p><p>Myntet ligger mitt på bottnen, 5,0 cm i sidled från kanten.</p><div class=\"facit-matte\">\\[\\tan\\alpha_2=\\frac{5{,}0}{8{,}0}=0{,}625\\]</div><div class=\"facit-matte\">\\[\\alpha_2\\approx32{,}01^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Brytningslagen: \\(n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\), lös ut \\(n_2\\)</p><div class=\"facit-matte\">\\[n_2=\\frac{1{,}00\\cdot\\sin51{,}34^\\circ}{\\sin32{,}01^\\circ}\\approx1{,}47\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vätskans brytningsindex är 1,5.</p></div>",
     "id": "4.393",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Snells brytningslag",
     "svarstyp": "numeriskt",
-    "rättSvar": 1.8439088914585775,
+    "rättSvar": 1.4733403229794104,
     "tolerans": 0.051,
     "självrättning": true,
     "formaga": [
@@ -61795,7 +61795,7 @@ window.BANK2 = [
   "tolerans": null,
   "alternativ": [
     {
-      "txt": "Banan måste ligga nästan i vår siktlinje (vi ser den från kanten).",
+      "txt": "Banan måste ligga nästan i vår siktlinje.",
       "ratt": true,
       "kommentar": "Annars passerar planeten aldrig framför stjärnskivan sett från jorden."
     },
@@ -63960,7 +63960,7 @@ window.BANK2 = [
   "tolerans": null,
   "alternativ": [
     {
-      "txt": "Den växer utan gräns, så c kan aldrig nås",
+      "txt": "Den växer utan gräns",
       "ratt": true,
       "kommentar": "Gammafaktorn växer utan gräns, så det skulle krävas oändligt mycket energi."
     },
@@ -65189,7 +65189,7 @@ window.BANK2 = [
   "tolerans": null,
   "alternativ": [
     {
-      "txt": "Farten ändras inte, bara riktningen",
+      "txt": "Farten ändras inte",
       "ratt": true,
       "kommentar": "Kraften är vinkelrät mot hastigheten och uträttar inget arbete."
     },
@@ -71991,7 +71991,7 @@ window.BANK2 = [
       "kommentar": "Massan står i nämnaren."
     },
     {
-      "txt": "Våglängderna är lika, eftersom farten är densamma",
+      "txt": "Våglängderna är lika långa",
       "ratt": false,
       "kommentar": "Våglängden beror på rörelsemängden mv, inte bara på farten."
     },
@@ -76690,7 +76690,7 @@ window.BANK2 = [
     "poang": "1/0/0",
     "typ": "en resa till närmaste stjärnan",
     "t": "<p>Ett rymdskepp reser från jorden till en stjärna som ligger 4,2 ljusår bort enligt jorden. Farten är \\(0{,}90c\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 175\" role=\"img\" aria-label=\"Ett rymdskepp på väg från jorden till en stjärna 4,2 ljusår bort med farten 0,90c.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"173\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><circle cx=\"50\" cy=\"80\" r=\"18\" fill=\"#cfe3f6\" stroke=\"#2f6fca\" stroke-width=\"2\"/><text x=\"50.0\" y=\"120.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">jorden</text><circle cx=\"370\" cy=\"80\" r=\"12\" fill=\"#ffe08a\" stroke=\"#c99a00\" stroke-width=\"2\"/><text x=\"370.0\" y=\"120.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">stjärnan</text><line x1=\"68.0\" y1=\"150.0\" x2=\"358.0\" y2=\"150.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"68.0\" y1=\"144.0\" x2=\"68.0\" y2=\"156.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"358.0\" y1=\"144.0\" x2=\"358.0\" y2=\"156.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"213.0\" y=\"142.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\">4,2 ljusår</text><path d=\"M120 68 L184 68 L200 80.0 L184 92 L120 92 Z\" fill=\"#dbe9f7\" stroke=\"#c8372d\" stroke-width=\"2.2\"/><line x1=\"206.0\" y1=\"80.0\" x2=\"250.0\" y2=\"80.0\" stroke=\"#c8372d\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><path d=\"M240.8 83.9 L250.0 80.0 L240.8 76.1\" fill=\"none\" stroke=\"#c8372d\" stroke-width=\"2.2\"/><text x=\"228.0\" y=\"66.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">0,90c</text></svg></span><ol type=\"a\"><li>Hur lång tid tar resan enligt jordens klockor?</li><li>Hur lång tid går på klockan ombord?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Avstånd \\(4{,}2\\) ljusår enligt jorden, \\(v=0{,}90c\\). Sökt: tiden enligt jorden och ombord.</p></li><li><p class=\"facit-rubrik\">Tid på jorden: \\(t=\\dfrac{s}{v}\\)</p><p>Ljuset går ett ljusår på ett år, så med farten \\(0{,}90c\\) tar varje ljusår \\(\\frac1{0{,}90}\\) år.</p><div class=\"facit-matte\">\\[\\Delta t=\\frac{4{,}2\\ \\text{ljusår}}{0{,}90c}=4{,}67\\ \\text{år}\\approx4{,}7\\ \\text{år}\\]</div></li><li><p class=\"facit-rubrik\">Tidsdilatation: \\(\\Delta t=\\dfrac{\\Delta t_0}{\\sqrt{1-\\dfrac{v^2}{c^2}}}\\), lös ut \\(\\Delta t_0\\)</p><p>Besättningen är med vid både avfärd och ankomst och mäter egentiden.</p><div class=\"facit-matte\">\\[\\Delta t_0=\\Delta t\\sqrt{1-0{,}90^2}\\]</div><div class=\"facit-matte\">\\[=4{,}67\\ \\text{år}\\cdot0{,}436\\approx2{,}0\\ \\text{år}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) Cirka 4,7 år enligt jorden. b) Cirka 2,0 år enligt besättningen.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Avstånd \\(4{,}2\\) ljusår enligt jorden, \\(v=0{,}90c\\). Sökt: tiden enligt jorden och ombord.</p></li><li><p class=\"facit-rubrik\">Tid på jorden: \\(t=\\dfrac{s}{v}\\)</p><p>Ljuset går ett ljusår på ett år, så med farten \\(0{,}90c\\) tar varje ljusår \\(\\frac1{0{,}90}\\) år.</p><div class=\"facit-matte\">\\[\\Delta t=\\frac{4{,}2\\ \\text{ljusår}}{0{,}90c}\\approx4{,}67\\ \\text{år}\\]</div></li><li><p class=\"facit-rubrik\">Tidsdilatation: \\(\\Delta t=\\dfrac{\\Delta t_0}{\\sqrt{1-\\dfrac{v^2}{c^2}}}\\), lös ut \\(\\Delta t_0\\)</p><p>Besättningen är med vid både avfärd och ankomst och mäter egentiden.</p><div class=\"facit-matte\">\\[\\Delta t_0=\\Delta t\\sqrt{1-0{,}90^2}\\]</div><div class=\"facit-matte\">\\[=4{,}67\\ \\text{år}\\cdot0{,}436\\approx2{,}0\\ \\text{år}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) Cirka 4,7 år enligt jorden. b) Cirka 2,0 år enligt besättningen.</p></div>",
     "familj": "Tolka tidsdilatation i grafer och situationer",
     "formaga": [
       "procedur",
@@ -77356,17 +77356,17 @@ window.BANK2 = [
         "kommentar": "Laddningarna är lika stora, så fältet gör lika stort arbete på båda. Elektronen har mycket mindre massa och får därför större fart."
       },
       {
-        "txt": "Protonen får störst rörelseenergi eftersom den har störst massa.",
+        "txt": "Protonen får störst rörelseenergi, men elektronen får störst fart.",
         "ratt": false,
         "kommentar": "Rörelseenergin beror på laddningen och spänningen, \\(E_k=QU\\), inte på massan."
       },
       {
-        "txt": "De får lika stor fart eftersom laddningarna är lika stora.",
+        "txt": "De får lika stor fart, men protonen får störst rörelseenergi.",
         "ratt": false,
         "kommentar": "Lika stor laddning ger lika stor rörelseenergi. Med olika massor blir farterna olika."
       },
       {
-        "txt": "Elektronen får störst rörelseenergi eftersom den är lättast.",
+        "txt": "Elektronen får både störst rörelseenergi och störst fart.",
         "ratt": false,
         "kommentar": "Massan påverkar farten men inte rörelseenergin, som är \\(eU\\) för båda."
       }

@@ -17264,7 +17264,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Omvandla 2,7 g/cm³ till kg/m³.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv gram i kilogram och kubikcentimeter i kubikmeter</p><div class=\"facit-matte\">\\[1\\,\\mathrm{g}=0{,}001\\,\\mathrm{kg},\\]</div><div class=\"facit-matte\">\\[1\\,\\mathrm{cm}^3=0{,}000001\\,\\mathrm{m}^3\\]</div><div class=\"facit-matte\">\\[1\\,\\mathrm{g/cm}^3=\\frac{0{,}001\\,\\mathrm{kg}}{0{,}000001\\,\\mathrm{m}^3}\\]</div><div class=\"facit-matte\">\\[1\\,\\mathrm{g/cm}^3=1\\,000\\,\\mathrm{kg/m}^3\\]</div></li><li><p class=\"facit-rubrik\">En g/cm³ är 1 000 kg/m³, så multiplicera 2,7 med 1 000</p><div class=\"facit-matte\">\\[2{,}7\\,\\mathrm{g/cm}^3=2{,}7\\cdot1\\,000\\,\\mathrm{kg/m}^3\\]</div><div class=\"facit-matte\">\\[2{,}7\\,\\mathrm{g/cm}^3=2\\,700\\,\\mathrm{kg/m}^3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2\\,700\\,\\mathrm{kg/m}^3\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv gram i kilogram och kubikcentimeter i kubikmeter</p><div class=\"facit-matte\">\\[1\\,\\mathrm{g}=0{,}001\\,\\mathrm{kg},\\]</div><div class=\"facit-matte\">\\[1\\,\\mathrm{cm}^3=0{,}000001\\,\\mathrm{m}^3\\]</div><div class=\"facit-matte\">\\[1\\,\\mathrm{g/cm}^3=\\frac{0{,}001\\,\\mathrm{kg}}{0{,}000001\\,\\mathrm{m}^3}\\]</div><div class=\"facit-matte\">\\[1\\,\\mathrm{g/cm}^3=1\\,000\\,\\mathrm{kg/m}^3\\]</div></li><li><p class=\"facit-rubrik\">1 g/cm³ är 1 000 kg/m³, så multiplicera 2,7 med 1 000</p><div class=\"facit-matte\">\\[2{,}7\\,\\mathrm{g/cm}^3=2{,}7\\cdot1\\,000\\,\\mathrm{kg/m}^3\\]</div><div class=\"facit-matte\">\\[2{,}7\\,\\mathrm{g/cm}^3=2\\,700\\,\\mathrm{kg/m}^3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2\\,700\\,\\mathrm{kg/m}^3\\).</p></div>",
     "ledtrad": "<p>Hur många kilogram är 2,7 g? Hur många kubikcentimeter är en kubikmeter?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -17332,7 +17332,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Omvandla 7 850 kg/m³ till g/cm³.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 1 g/cm³ i kg/m³: 1 g = 0,001 kg och 1 cm³ = 0,000001 m³</p><div class=\"facit-matte\">\\[1\\,\\mathrm{g/cm}^3=\\frac{0{,}001\\,\\mathrm{kg}}{0{,}000001\\,\\mathrm{m}^3}\\]</div><div class=\"facit-matte\">\\[1\\,\\mathrm{g/cm}^3=1\\,000\\,\\mathrm{kg/m}^3\\]</div></li><li><p class=\"facit-rubrik\">En g/cm³ är 1 000 gånger större, så dividera 7 850 med 1 000</p><div class=\"facit-matte\">\\[\\frac{7\\,850}{1\\,000}\\,\\mathrm{g/cm}^3=7{,}85\\,\\mathrm{g/cm}^3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7{,}85\\,\\mathrm{g/cm}^3\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 1 g/cm³ i kg/m³: 1 g = 0,001 kg och 1 cm³ = 0,000001 m³</p><div class=\"facit-matte\">\\[1\\,\\mathrm{g/cm}^3=\\frac{0{,}001\\,\\mathrm{kg}}{0{,}000001\\,\\mathrm{m}^3}\\]</div><div class=\"facit-matte\">\\[1\\,\\mathrm{g/cm}^3=1\\,000\\,\\mathrm{kg/m}^3\\]</div></li><li><p class=\"facit-rubrik\">1 g/cm³ är 1 000 kg/m³, så dividera 7 850 med 1 000</p><div class=\"facit-matte\">\\[\\frac{7\\,850}{1\\,000}\\,\\mathrm{g/cm}^3=7{,}85\\,\\mathrm{g/cm}^3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7{,}85\\,\\mathrm{g/cm}^3\\).</p></div>",
     "ledtrad": "<p>Hur många kg/m³ är 1 g/cm³?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -72289,7 +72289,7 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Skriv \\(3^{x+2}\\) som en konstant gånger \\(3^x\\). Vad återstår när den gemensamma positiva faktorn förkortas bort?</p>",
+    "ledtrad": "<p>Hur skrivs \\(3^{x+2}\\) som ett tal gånger \\(3^x\\)? Kan \\(3^x\\) bli noll?</p>",
     "traningsniva": 4,
     "arbetsinsats": 1,
     "spel": true,

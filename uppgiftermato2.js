@@ -92780,7 +92780,7 @@ window.BANKMATO2 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Vilka två tal har summan 5 och produkten 6? Vad kan sedan förkortas?</p>",
+    "ledtrad": "<p>Vad ska \\(x\\) multipliceras med för att ge \\(x^2\\)? Vad är sedan kvar att dividera?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,

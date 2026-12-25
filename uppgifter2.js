@@ -20875,9 +20875,9 @@ window.BANK2 = [
     "niva": "E",
     "typ": "avgöra magnetfältets riktning i spole eller strömslinga",
     "poang": "(2/0/0)",
-    "t": "<p>I ett laborationskit syns en spole framifrån. Strömmen går moturs.</p><span class=\"fig smal\"><svg viewBox=\"0 0 360 230\" width=\"420\" height=\"268\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Spole sedd framifrån med strömmen moturs\" xmlns=\"http://www.w3.org/2000/svg\"><title>Spole sedd framifrån med strömmen moturs</title><rect x=\"10\" y=\"10\" width=\"340\" height=\"210\" rx=\"14\" fill=\"#fff\" stroke=\"#E5E7EB\"/><circle cx=\"187\" cy=\"109\" r=\"66\" fill=\"none\" stroke=\"#e7c6a5\" stroke-width=\"7\"/><circle cx=\"194\" cy=\"103\" r=\"66\" fill=\"none\" stroke=\"#f1dcc8\" stroke-width=\"7\"/><circle cx=\"180\" cy=\"115\" r=\"66\" fill=\"none\" stroke=\"#b87333\" stroke-width=\"8\"/><polygon points=\"233.0,155.3 227.6,173.9 214.4,160.7\" fill=\"#b54b42\"/><polygon points=\"139.7,168.0 121.1,162.6 134.3,149.4\" fill=\"#b54b42\"/><polygon points=\"127.0,74.7 132.4,56.1 145.6,69.3\" fill=\"#b54b42\"/><polygon points=\"220.3,62.0 238.9,67.4 225.7,80.6\" fill=\"#b54b42\"/><text x=\"268\" y=\"122\" font-family=\"Arial, sans-serif\" font-size=\"20\" font-weight=\"bold\" fill=\"#b54b42\" text-anchor=\"middle\">I</text><circle cx=\"180\" cy=\"115\" r=\"5\" fill=\"#24262b\"/><text x=\"192\" y=\"107\" font-family=\"Arial, sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#24262b\">P</text></svg></span><p>Åt vilket håll pekar magnetfältet i centrum?</p>",
+    "t": "<p>En strömslinga ligger på ett bord. Figuren visar slingan ovanifrån.</p><span class=\"fig smal\"><svg viewBox=\"0 0 360 230\" width=\"420\" height=\"268\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Strömslinga sedd ovanifrån med strömmen moturs\" xmlns=\"http://www.w3.org/2000/svg\"><title>Strömslinga sedd ovanifrån med strömmen moturs</title><rect x=\"10\" y=\"10\" width=\"340\" height=\"210\" rx=\"14\" fill=\"#fff\" stroke=\"#E5E7EB\"/><circle cx=\"180\" cy=\"115\" r=\"66\" fill=\"none\" stroke=\"#b87333\" stroke-width=\"8\"/><polygon points=\"233.0,155.3 227.6,173.9 214.4,160.7\" fill=\"#b54b42\"/><polygon points=\"139.7,168.0 121.1,162.6 134.3,149.4\" fill=\"#b54b42\"/><polygon points=\"127.0,74.7 132.4,56.1 145.6,69.3\" fill=\"#b54b42\"/><polygon points=\"220.3,62.0 238.9,67.4 225.7,80.6\" fill=\"#b54b42\"/><text x=\"268\" y=\"122\" font-family=\"Arial, sans-serif\" font-size=\"20\" font-weight=\"bold\" fill=\"#b54b42\" text-anchor=\"middle\">I</text><circle cx=\"180\" cy=\"115\" r=\"5\" fill=\"#24262b\"/><text x=\"192\" y=\"107\" font-family=\"Arial, sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#24262b\">P</text></svg></span><p>Vilken riktning har magnetfältet i punkten P?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Högerhandsregeln för en spole</p><p>Fingrarna böjs moturs längs strömmen. Tummen pekar då mot dig, ut ur pappret.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Magnetfältet pekar ut ur pappret.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Högerhandsregeln för en slinga</p><p>Sett ovanifrån böjs fingrarna moturs längs strömmen. Tummen pekar då rakt upp från bordet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Magnetfältet pekar rakt uppåt.</p></div>",
     "familj": "Fältets och strömmens riktning i spolar",
     "familjNyckel": "magnetism__riktningsfragor_for_spolar_och_stromslingor",
     "formaga": [
@@ -20889,7 +20889,7 @@ window.BANK2 = [
     "tolerans": null,
     "självrättning": true,
     "familjNyckelTidigare": "magnetism__riktningsfragor_magnetfalt_i_spole",
-    "ledtrad": "<p>Låt höger hands fingrar följa strömmen. Åt vilket håll pekar tummen?</p>",
+    "ledtrad": "<p>Lägg höger hand på bordet så att fingrarna följer strömmen. Åt vilket håll pekar tummen?</p>",
     "omrTidigare": [
       "magnetism"
     ],
@@ -20898,34 +20898,24 @@ window.BANK2 = [
     ],
     "alternativ": [
       {
-        "txt": "höger",
-        "ratt": false,
-        "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."
-      },
-      {
-        "txt": "vänster",
-        "ratt": false,
-        "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."
-      },
-      {
-        "txt": "uppåt",
-        "ratt": false,
-        "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."
-      },
-      {
-        "txt": "nedåt",
-        "ratt": false,
-        "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."
-      },
-      {
-        "txt": "in i pappret",
-        "ratt": false,
-        "kommentar": "Moturs ström ger ett fält ut ur pappret i mitten."
-      },
-      {
-        "txt": "ut ur pappret",
+        "txt": "rakt uppåt",
         "ratt": true,
-        "kommentar": "Moturs ström ger ett fält mot dig genom spolens mitt."
+        "kommentar": "Fingrarna följer strömmen moturs, och tummen pekar upp från bordet."
+      },
+      {
+        "txt": "rakt nedåt",
+        "ratt": false,
+        "kommentar": "Så blir det om strömmen går medurs sedd ovanifrån."
+      },
+      {
+        "txt": "moturs",
+        "ratt": false,
+        "kommentar": "Så går strömmen. I mitten är fältet vinkelrätt mot slingans plan."
+      },
+      {
+        "txt": "medurs",
+        "ratt": false,
+        "kommentar": "Strömmen går moturs, och fältet i mitten är vinkelrätt mot slingans plan."
       }
     ],
     "traningsniva": 1
@@ -20939,8 +20929,8 @@ window.BANK2 = [
     "niva": "C",
     "typ": "avgöra magnetfältets riktning i spole eller strömslinga",
     "poang": "(1/2/0)",
-    "t": "<p>En spole ses från den öppna änden. Strömmen går medurs.</p><span class=\"fig smal\"><svg viewBox=\"0 0 360 230\" width=\"420\" height=\"268\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Spole sedd framifrån med strömmen medurs\" xmlns=\"http://www.w3.org/2000/svg\"><title>Spole sedd framifrån med strömmen medurs</title><rect x=\"10\" y=\"10\" width=\"340\" height=\"210\" rx=\"14\" fill=\"#fff\" stroke=\"#E5E7EB\"/><circle cx=\"187\" cy=\"109\" r=\"66\" fill=\"none\" stroke=\"#e7c6a5\" stroke-width=\"7\"/><circle cx=\"194\" cy=\"103\" r=\"66\" fill=\"none\" stroke=\"#f1dcc8\" stroke-width=\"7\"/><circle cx=\"180\" cy=\"115\" r=\"66\" fill=\"none\" stroke=\"#b87333\" stroke-width=\"8\"/><polygon points=\"220.3,168.0 225.7,149.4 238.9,162.6\" fill=\"#b54b42\"/><polygon points=\"127.0,155.3 145.6,160.7 132.4,173.9\" fill=\"#b54b42\"/><polygon points=\"139.7,62.0 134.3,80.6 121.1,67.4\" fill=\"#b54b42\"/><polygon points=\"233.0,74.7 214.4,69.3 227.6,56.1\" fill=\"#b54b42\"/><text x=\"268\" y=\"122\" font-family=\"Arial, sans-serif\" font-size=\"20\" font-weight=\"bold\" fill=\"#b54b42\" text-anchor=\"middle\">I</text><circle cx=\"180\" cy=\"115\" r=\"5\" fill=\"#24262b\"/><text x=\"192\" y=\"107\" font-family=\"Arial, sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#24262b\">P</text></svg></span><p>I vilken riktning går magnetfältet genom öppningen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Högerhandsregeln för en spole</p><p>Fingrarna böjs medurs längs strömmen. Tummen pekar då bort från dig, in i pappret.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Magnetfältet pekar in i pappret.</p></div>",
+    "t": "<p>En spole ses framifrån. Elin säger att magnetfältet i P går medurs, precis som strömmen. Det stämmer inte.</p><span class=\"fig smal\"><svg viewBox=\"0 0 360 230\" width=\"420\" height=\"268\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Spole sedd framifrån med strömmen medurs\" xmlns=\"http://www.w3.org/2000/svg\"><title>Spole sedd framifrån med strömmen medurs</title><rect x=\"10\" y=\"10\" width=\"340\" height=\"210\" rx=\"14\" fill=\"#fff\" stroke=\"#E5E7EB\"/><circle cx=\"187\" cy=\"109\" r=\"66\" fill=\"none\" stroke=\"#e7c6a5\" stroke-width=\"7\"/><circle cx=\"194\" cy=\"103\" r=\"66\" fill=\"none\" stroke=\"#f1dcc8\" stroke-width=\"7\"/><circle cx=\"180\" cy=\"115\" r=\"66\" fill=\"none\" stroke=\"#b87333\" stroke-width=\"8\"/><polygon points=\"220.3,168.0 225.7,149.4 238.9,162.6\" fill=\"#b54b42\"/><polygon points=\"127.0,155.3 145.6,160.7 132.4,173.9\" fill=\"#b54b42\"/><polygon points=\"139.7,62.0 134.3,80.6 121.1,67.4\" fill=\"#b54b42\"/><polygon points=\"233.0,74.7 214.4,69.3 227.6,56.1\" fill=\"#b54b42\"/><text x=\"268\" y=\"122\" font-family=\"Arial, sans-serif\" font-size=\"20\" font-weight=\"bold\" fill=\"#b54b42\" text-anchor=\"middle\">I</text><circle cx=\"180\" cy=\"115\" r=\"5\" fill=\"#24262b\"/><text x=\"192\" y=\"107\" font-family=\"Arial, sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#24262b\">P</text></svg></span><p>Vilken riktning har magnetfältet i P?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Högerhandsregeln för en spole</p><p>Fingrarna böjs medurs längs strömmen. Tummen pekar då bort från dig, in i pappret.</p></li><li><p class=\"facit-rubrik\">Strömmen går runt, men fältet går rakt genom spolen</p><p>Fältets riktning är tummens riktning, inte fingrarnas.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Magnetfältet pekar in i pappret.</p></div>",
     "familj": "Fältets och strömmens riktning i spolar",
     "familjNyckel": "magnetism__riktningsfragor_for_spolar_och_stromslingor",
     "formaga": [
@@ -20952,7 +20942,7 @@ window.BANK2 = [
     "tolerans": null,
     "självrättning": true,
     "familjNyckelTidigare": "magnetism__riktningsfragor_magnetfalt_i_spole",
-    "ledtrad": "<p>Låt höger hands fingrar följa strömmen. Åt vilket håll pekar tummen?</p>",
+    "ledtrad": "<p>Vad visar fingrarna i högerhandsregeln, och vad visar tummen?</p>",
     "omrTidigare": [
       "magnetism"
     ],
@@ -21002,8 +20992,8 @@ window.BANK2 = [
     "niva": "C",
     "typ": "avgöra magnetfältets riktning i spole eller strömslinga",
     "poang": "(1/2/0)",
-    "t": "<p>En rund slinga ses rakt framifrån med moturs ström.</p><span class=\"fig smal\"><svg viewBox=\"0 0 360 230\" width=\"420\" height=\"268\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Strömslinga sedd framifrån med strömmen moturs\" xmlns=\"http://www.w3.org/2000/svg\"><title>Strömslinga sedd framifrån med strömmen moturs</title><rect x=\"10\" y=\"10\" width=\"340\" height=\"210\" rx=\"14\" fill=\"#fff\" stroke=\"#E5E7EB\"/><circle cx=\"180\" cy=\"115\" r=\"66\" fill=\"none\" stroke=\"#b87333\" stroke-width=\"8\"/><polygon points=\"233.0,155.3 227.6,173.9 214.4,160.7\" fill=\"#b54b42\"/><polygon points=\"139.7,168.0 121.1,162.6 134.3,149.4\" fill=\"#b54b42\"/><polygon points=\"127.0,74.7 132.4,56.1 145.6,69.3\" fill=\"#b54b42\"/><polygon points=\"220.3,62.0 238.9,67.4 225.7,80.6\" fill=\"#b54b42\"/><text x=\"268\" y=\"122\" font-family=\"Arial, sans-serif\" font-size=\"20\" font-weight=\"bold\" fill=\"#b54b42\" text-anchor=\"middle\">I</text><circle cx=\"180\" cy=\"115\" r=\"5\" fill=\"#24262b\"/><text x=\"192\" y=\"107\" font-family=\"Arial, sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#24262b\">P</text></svg></span><p>Hur är magnetfältet riktat i P?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Högerhandsregeln för en spole</p><p>Fingrarna böjs moturs längs strömmen. Tummen pekar då mot dig, ut ur pappret.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Magnetfältet pekar ut ur pappret.</p></div>",
+    "t": "<p>Figuren visar en strömslinga framifrån. Magnetfältet i P pekar ut ur pappret.</p><span class=\"fig smal\"><svg viewBox=\"0 0 360 230\" width=\"420\" height=\"268\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Strömslinga sedd framifrån med strömmen moturs\" xmlns=\"http://www.w3.org/2000/svg\"><title>Strömslinga sedd framifrån med strömmen moturs</title><rect x=\"10\" y=\"10\" width=\"340\" height=\"210\" rx=\"14\" fill=\"#fff\" stroke=\"#E5E7EB\"/><circle cx=\"180\" cy=\"115\" r=\"66\" fill=\"none\" stroke=\"#b87333\" stroke-width=\"8\"/><polygon points=\"233.0,155.3 227.6,173.9 214.4,160.7\" fill=\"#b54b42\"/><polygon points=\"139.7,168.0 121.1,162.6 134.3,149.4\" fill=\"#b54b42\"/><polygon points=\"127.0,74.7 132.4,56.1 145.6,69.3\" fill=\"#b54b42\"/><polygon points=\"220.3,62.0 238.9,67.4 225.7,80.6\" fill=\"#b54b42\"/><text x=\"268\" y=\"122\" font-family=\"Arial, sans-serif\" font-size=\"20\" font-weight=\"bold\" fill=\"#b54b42\" text-anchor=\"middle\">I</text><circle cx=\"180\" cy=\"115\" r=\"5\" fill=\"#24262b\"/><text x=\"192\" y=\"107\" font-family=\"Arial, sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#24262b\">P</text></svg></span><p>Vilken ändring gör att fältet i stället pekar in i pappret?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Högerhandsregeln för en slinga</p><p>Fält in i pappret betyder att tummen pekar bort från dig. Då böjs fingrarna medurs.</p></li><li><p class=\"facit-rubrik\">Strömmen går moturs från början</p><p>Strömmen måste alltså byta riktning. Strömmens storlek, antalet varv och radien ändrar bara fältets styrka.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Strömmens riktning ska vändas.</p></div>",
     "familj": "Fältets och strömmens riktning i spolar",
     "familjNyckel": "magnetism__riktningsfragor_for_spolar_och_stromslingor",
     "formaga": [
@@ -21015,7 +21005,7 @@ window.BANK2 = [
     "tolerans": null,
     "självrättning": true,
     "familjNyckelTidigare": "magnetism__riktningsfragor_magnetfalt_i_stromslinga",
-    "ledtrad": "<p>Låt höger hands fingrar följa strömmen. Åt vilket håll pekar tummen?</p>",
+    "ledtrad": "<p>Vad bestämmer fältets riktning? Vad bestämmer bara hur starkt det är?</p>",
     "omrTidigare": [
       "magnetism"
     ],
@@ -21024,34 +21014,24 @@ window.BANK2 = [
     ],
     "alternativ": [
       {
-        "txt": "höger",
-        "ratt": false,
-        "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."
-      },
-      {
-        "txt": "vänster",
-        "ratt": false,
-        "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."
-      },
-      {
-        "txt": "uppåt",
-        "ratt": false,
-        "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."
-      },
-      {
-        "txt": "nedåt",
-        "ratt": false,
-        "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."
-      },
-      {
-        "txt": "in i pappret",
-        "ratt": false,
-        "kommentar": "Moturs ström ger ett fält ut ur pappret i mitten."
-      },
-      {
-        "txt": "ut ur pappret",
+        "txt": "Strömmen vänds.",
         "ratt": true,
-        "kommentar": "Moturs ström ger ett fält som kommer ut mot dig i slingans mitt."
+        "kommentar": "Medurs ström ger ett fält in i pappret i slingans mitt."
+      },
+      {
+        "txt": "Strömmen ökas.",
+        "ratt": false,
+        "kommentar": "Fältet blir starkare men behåller sin riktning."
+      },
+      {
+        "txt": "Slingan görs mindre.",
+        "ratt": false,
+        "kommentar": "Mindre radie ger ett starkare fält med samma riktning."
+      },
+      {
+        "txt": "Slingan får fler varv.",
+        "ratt": false,
+        "kommentar": "Varje varv bidrar med ett fält åt samma håll, så riktningen ändras inte."
       }
     ],
     "traningsniva": 1
@@ -21065,8 +21045,8 @@ window.BANK2 = [
     "niva": "C",
     "typ": "avgöra magnetfältets riktning i spole eller strömslinga",
     "poang": "(1/2/0)",
-    "t": "<p>En enkel strömslinga har medurs ström sedd framifrån.</p><span class=\"fig smal\"><svg viewBox=\"0 0 360 230\" width=\"420\" height=\"268\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Strömslinga sedd framifrån med strömmen medurs\" xmlns=\"http://www.w3.org/2000/svg\"><title>Strömslinga sedd framifrån med strömmen medurs</title><rect x=\"10\" y=\"10\" width=\"340\" height=\"210\" rx=\"14\" fill=\"#fff\" stroke=\"#E5E7EB\"/><circle cx=\"180\" cy=\"115\" r=\"66\" fill=\"none\" stroke=\"#b87333\" stroke-width=\"8\"/><polygon points=\"220.3,168.0 225.7,149.4 238.9,162.6\" fill=\"#b54b42\"/><polygon points=\"127.0,155.3 145.6,160.7 132.4,173.9\" fill=\"#b54b42\"/><polygon points=\"139.7,62.0 134.3,80.6 121.1,67.4\" fill=\"#b54b42\"/><polygon points=\"233.0,74.7 214.4,69.3 227.6,56.1\" fill=\"#b54b42\"/><text x=\"268\" y=\"122\" font-family=\"Arial, sans-serif\" font-size=\"20\" font-weight=\"bold\" fill=\"#b54b42\" text-anchor=\"middle\">I</text><circle cx=\"180\" cy=\"115\" r=\"5\" fill=\"#24262b\"/><text x=\"192\" y=\"107\" font-family=\"Arial, sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#24262b\">P</text></svg></span><p>Bestäm magnetfältets riktning i mitten.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Högerhandsregeln för en spole</p><p>Fingrarna böjs medurs längs strömmen. Tummen pekar då bort från dig, in i pappret.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Magnetfältet pekar in i pappret.</p></div>",
+    "t": "<p>Figuren visar en strömslinga framifrån. Du går runt och ser samma slinga bakifrån.</p><span class=\"fig smal\"><svg viewBox=\"0 0 360 230\" width=\"420\" height=\"268\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Strömslinga sedd framifrån med strömmen medurs\" xmlns=\"http://www.w3.org/2000/svg\"><title>Strömslinga sedd framifrån med strömmen medurs</title><rect x=\"10\" y=\"10\" width=\"340\" height=\"210\" rx=\"14\" fill=\"#fff\" stroke=\"#E5E7EB\"/><circle cx=\"180\" cy=\"115\" r=\"66\" fill=\"none\" stroke=\"#b87333\" stroke-width=\"8\"/><polygon points=\"220.3,168.0 225.7,149.4 238.9,162.6\" fill=\"#b54b42\"/><polygon points=\"127.0,155.3 145.6,160.7 132.4,173.9\" fill=\"#b54b42\"/><polygon points=\"139.7,62.0 134.3,80.6 121.1,67.4\" fill=\"#b54b42\"/><polygon points=\"233.0,74.7 214.4,69.3 227.6,56.1\" fill=\"#b54b42\"/><text x=\"268\" y=\"122\" font-family=\"Arial, sans-serif\" font-size=\"20\" font-weight=\"bold\" fill=\"#b54b42\" text-anchor=\"middle\">I</text><circle cx=\"180\" cy=\"115\" r=\"5\" fill=\"#24262b\"/><text x=\"192\" y=\"107\" font-family=\"Arial, sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#24262b\">P</text></svg></span><p>Hur går strömmen, och hur går magnetfältet i P, sett från baksidan?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Framifrån: högerhandsregeln för en slinga</p><p>Fingrarna böjs medurs längs strömmen. Tummen pekar då bort från dig, in i pappret.</p></li><li><p class=\"facit-rubrik\">Bakifrån ser du slingan från andra hållet</p><p>Strömmen går då moturs. Fältet går från framsidan till baksidan, alltså mot dig.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Strömmen går moturs och magnetfältet pekar mot dig.</p></div>",
     "familj": "Fältets och strömmens riktning i spolar",
     "familjNyckel": "magnetism__riktningsfragor_for_spolar_och_stromslingor",
     "formaga": [
@@ -21078,7 +21058,7 @@ window.BANK2 = [
     "tolerans": null,
     "självrättning": true,
     "familjNyckelTidigare": "magnetism__riktningsfragor_magnetfalt_i_stromslinga",
-    "ledtrad": "<p>Låt höger hands fingrar följa strömmen. Åt vilket håll pekar tummen?</p>",
+    "ledtrad": "<p>Åt vilket håll går fältet genom slingan? På vilken sida av slingan står du nu?</p>",
     "omrTidigare": [
       "magnetism"
     ],
@@ -21087,34 +21067,24 @@ window.BANK2 = [
     ],
     "alternativ": [
       {
-        "txt": "höger",
-        "ratt": false,
-        "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."
-      },
-      {
-        "txt": "vänster",
-        "ratt": false,
-        "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."
-      },
-      {
-        "txt": "uppåt",
-        "ratt": false,
-        "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."
-      },
-      {
-        "txt": "nedåt",
-        "ratt": false,
-        "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."
-      },
-      {
-        "txt": "in i pappret",
+        "txt": "Strömmen går moturs, fältet mot dig.",
         "ratt": true,
-        "kommentar": "Medurs ström ger ett fält som går bort från dig i slingans mitt."
+        "kommentar": "Moturs ström hör ihop med ett fält mot den som tittar, från vilken sida man än ser slingan."
       },
       {
-        "txt": "ut ur pappret",
+        "txt": "Strömmen går moturs, fältet från dig.",
         "ratt": false,
-        "kommentar": "Medurs ström ger ett fält in i pappret i mitten."
+        "kommentar": "Moturs ström ger ett fält mot den som tittar."
+      },
+      {
+        "txt": "Strömmen går medurs, fältet mot dig.",
+        "ratt": false,
+        "kommentar": "Strömmen går medurs bara sedd framifrån."
+      },
+      {
+        "txt": "Strömmen går medurs, fältet från dig.",
+        "ratt": false,
+        "kommentar": "Så ser det ut framifrån."
       }
     ],
     "traningsniva": 1
@@ -21196,8 +21166,8 @@ window.BANK2 = [
     "niva": "E",
     "typ": "avgöra om en coilända är nordpol eller sydpol",
     "poang": "(2/0/0)",
-    "t": "<p>Du ser rakt in i öppningen på en spole. Strömmen går moturs sedd från dig.</p><span class=\"fig smal\"><svg viewBox=\"0 0 360 230\" width=\"420\" height=\"268\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Spole sedd framifrån med strömmen moturs\" xmlns=\"http://www.w3.org/2000/svg\"><title>Spole sedd framifrån med strömmen moturs</title><rect x=\"10\" y=\"10\" width=\"340\" height=\"210\" rx=\"14\" fill=\"#fff\" stroke=\"#E5E7EB\"/><circle cx=\"187\" cy=\"109\" r=\"66\" fill=\"none\" stroke=\"#e7c6a5\" stroke-width=\"7\"/><circle cx=\"194\" cy=\"103\" r=\"66\" fill=\"none\" stroke=\"#f1dcc8\" stroke-width=\"7\"/><circle cx=\"180\" cy=\"115\" r=\"66\" fill=\"none\" stroke=\"#b87333\" stroke-width=\"8\"/><polygon points=\"233.0,155.3 227.6,173.9 214.4,160.7\" fill=\"#b54b42\"/><polygon points=\"139.7,168.0 121.1,162.6 134.3,149.4\" fill=\"#b54b42\"/><polygon points=\"127.0,74.7 132.4,56.1 145.6,69.3\" fill=\"#b54b42\"/><polygon points=\"220.3,62.0 238.9,67.4 225.7,80.6\" fill=\"#b54b42\"/><text x=\"268\" y=\"122\" font-family=\"Arial, sans-serif\" font-size=\"20\" font-weight=\"bold\" fill=\"#b54b42\" text-anchor=\"middle\">I</text><circle cx=\"180\" cy=\"115\" r=\"5\" fill=\"#24262b\"/><text x=\"192\" y=\"107\" font-family=\"Arial, sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#24262b\">P</text></svg></span><p>I vilken riktning går magnetfältet i punkten P: <strong>ut ur bildplanet</strong> eller <strong>in i bildplanet</strong>?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Högerhandsregeln för en spole</p><p>Fingrarna böjs moturs längs strömmen. Tummen pekar då mot dig, ut ur bildplanet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Magnetfältet går ut ur bildplanet.</p></div>",
+    "t": "<p>Strömmen i spolen i figuren ökas till det dubbla men behåller sin riktning.</p><span class=\"fig smal\"><svg viewBox=\"0 0 360 230\" width=\"420\" height=\"268\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Spole sedd framifrån med strömmen moturs\" xmlns=\"http://www.w3.org/2000/svg\"><title>Spole sedd framifrån med strömmen moturs</title><rect x=\"10\" y=\"10\" width=\"340\" height=\"210\" rx=\"14\" fill=\"#fff\" stroke=\"#E5E7EB\"/><circle cx=\"187\" cy=\"109\" r=\"66\" fill=\"none\" stroke=\"#e7c6a5\" stroke-width=\"7\"/><circle cx=\"194\" cy=\"103\" r=\"66\" fill=\"none\" stroke=\"#f1dcc8\" stroke-width=\"7\"/><circle cx=\"180\" cy=\"115\" r=\"66\" fill=\"none\" stroke=\"#b87333\" stroke-width=\"8\"/><polygon points=\"233.0,155.3 227.6,173.9 214.4,160.7\" fill=\"#b54b42\"/><polygon points=\"139.7,168.0 121.1,162.6 134.3,149.4\" fill=\"#b54b42\"/><polygon points=\"127.0,74.7 132.4,56.1 145.6,69.3\" fill=\"#b54b42\"/><polygon points=\"220.3,62.0 238.9,67.4 225.7,80.6\" fill=\"#b54b42\"/><text x=\"268\" y=\"122\" font-family=\"Arial, sans-serif\" font-size=\"20\" font-weight=\"bold\" fill=\"#b54b42\" text-anchor=\"middle\">I</text><circle cx=\"180\" cy=\"115\" r=\"5\" fill=\"#24262b\"/><text x=\"192\" y=\"107\" font-family=\"Arial, sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#24262b\">P</text></svg></span><p>Går magnetfältet i punkten P efter ändringen ut ur eller in i bildplanet?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Högerhandsregeln för en spole</p><p>Fingrarna böjs moturs längs strömmen. Tummen pekar då mot dig, ut ur bildplanet.</p></li><li><p class=\"facit-rubrik\">Strömmen har samma riktning som förut</p><p>Fältet blir dubbelt så starkt, men riktningen ändras inte.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Magnetfältet går ut ur bildplanet.</p></div>",
     "familj": "Spolens nordpol och sydpol",
     "familjNyckel": "magnetism__riktningsfragor_for_spolar_och_stromslingor",
     "formaga": [
@@ -21211,7 +21181,7 @@ window.BANK2 = [
     "svarFormat": "kort_text",
     "svarEnhet": null,
     "familjNyckelTidigare": "magnetism__riktningsfragor_pol_i_spole_eller_stromslinga",
-    "ledtrad": "<p>Låt höger hands fingrar följa strömmen. Åt vilket håll pekar tummen?</p>",
+    "ledtrad": "<p>Vad händer med fältets riktning när strömmen ökar? Åt vilket håll pekar höger tumme när fingrarna följer strömmen?</p>",
     "omrTidigare": [
       "magnetism"
     ],
@@ -21229,8 +21199,8 @@ window.BANK2 = [
     "niva": "E",
     "typ": "avgöra om en coilända är nordpol eller sydpol",
     "poang": "(2/0/0)",
-    "t": "<p>Du ser rakt in i öppningen på en spole. Strömmen går medurs sedd från dig.</p><span class=\"fig smal\"><svg viewBox=\"0 0 360 230\" width=\"420\" height=\"268\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Spole sedd framifrån med strömmen medurs\" xmlns=\"http://www.w3.org/2000/svg\"><title>Spole sedd framifrån med strömmen medurs</title><rect x=\"10\" y=\"10\" width=\"340\" height=\"210\" rx=\"14\" fill=\"#fff\" stroke=\"#E5E7EB\"/><circle cx=\"187\" cy=\"109\" r=\"66\" fill=\"none\" stroke=\"#e7c6a5\" stroke-width=\"7\"/><circle cx=\"194\" cy=\"103\" r=\"66\" fill=\"none\" stroke=\"#f1dcc8\" stroke-width=\"7\"/><circle cx=\"180\" cy=\"115\" r=\"66\" fill=\"none\" stroke=\"#b87333\" stroke-width=\"8\"/><polygon points=\"220.3,168.0 225.7,149.4 238.9,162.6\" fill=\"#b54b42\"/><polygon points=\"127.0,155.3 145.6,160.7 132.4,173.9\" fill=\"#b54b42\"/><polygon points=\"139.7,62.0 134.3,80.6 121.1,67.4\" fill=\"#b54b42\"/><polygon points=\"233.0,74.7 214.4,69.3 227.6,56.1\" fill=\"#b54b42\"/><text x=\"268\" y=\"122\" font-family=\"Arial, sans-serif\" font-size=\"20\" font-weight=\"bold\" fill=\"#b54b42\" text-anchor=\"middle\">I</text><circle cx=\"180\" cy=\"115\" r=\"5\" fill=\"#24262b\"/><text x=\"192\" y=\"107\" font-family=\"Arial, sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#24262b\">P</text></svg></span><p>I vilken riktning går magnetfältet i punkten P: <strong>ut ur bildplanet</strong> eller <strong>in i bildplanet</strong>?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Högerhandsregeln för en spole</p><p>Fingrarna böjs medurs längs strömmen. Tummen pekar då bort från dig, in i bildplanet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Magnetfältet går in i bildplanet.</p></div>",
+    "t": "<p>En järnkärna skjuts in i spolen i figuren. Strömmen är oförändrad.</p><span class=\"fig smal\"><svg viewBox=\"0 0 360 230\" width=\"420\" height=\"268\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Spole sedd framifrån med strömmen medurs\" xmlns=\"http://www.w3.org/2000/svg\"><title>Spole sedd framifrån med strömmen medurs</title><rect x=\"10\" y=\"10\" width=\"340\" height=\"210\" rx=\"14\" fill=\"#fff\" stroke=\"#E5E7EB\"/><circle cx=\"187\" cy=\"109\" r=\"66\" fill=\"none\" stroke=\"#e7c6a5\" stroke-width=\"7\"/><circle cx=\"194\" cy=\"103\" r=\"66\" fill=\"none\" stroke=\"#f1dcc8\" stroke-width=\"7\"/><circle cx=\"180\" cy=\"115\" r=\"66\" fill=\"none\" stroke=\"#b87333\" stroke-width=\"8\"/><polygon points=\"220.3,168.0 225.7,149.4 238.9,162.6\" fill=\"#b54b42\"/><polygon points=\"127.0,155.3 145.6,160.7 132.4,173.9\" fill=\"#b54b42\"/><polygon points=\"139.7,62.0 134.3,80.6 121.1,67.4\" fill=\"#b54b42\"/><polygon points=\"233.0,74.7 214.4,69.3 227.6,56.1\" fill=\"#b54b42\"/><text x=\"268\" y=\"122\" font-family=\"Arial, sans-serif\" font-size=\"20\" font-weight=\"bold\" fill=\"#b54b42\" text-anchor=\"middle\">I</text><circle cx=\"180\" cy=\"115\" r=\"5\" fill=\"#24262b\"/><text x=\"192\" y=\"107\" font-family=\"Arial, sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#24262b\">P</text></svg></span><p>Går magnetfältet i punkten P, inne i järnkärnan, ut ur eller in i bildplanet?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Högerhandsregeln för en spole</p><p>Fingrarna böjs medurs längs strömmen. Tummen pekar då bort från dig, in i bildplanet.</p></li><li><p class=\"facit-rubrik\">Järnet magnetiseras längs spolens fält</p><p>Fältet blir mycket starkare men behåller sin riktning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Magnetfältet går in i bildplanet.</p></div>",
     "familj": "Spolens nordpol och sydpol",
     "familjNyckel": "magnetism__riktningsfragor_for_spolar_och_stromslingor",
     "formaga": [
@@ -21244,7 +21214,7 @@ window.BANK2 = [
     "svarFormat": "kort_text",
     "svarEnhet": null,
     "familjNyckelTidigare": "magnetism__riktningsfragor_pol_i_spole_eller_stromslinga",
-    "ledtrad": "<p>Låt höger hands fingrar följa strömmen. Åt vilket håll pekar tummen?</p>",
+    "ledtrad": "<p>Åt vilket håll går spolens eget fält? Förstärker järnet det fältet eller vänder det?</p>",
     "omrTidigare": [
       "magnetism"
     ],
@@ -21262,9 +21232,9 @@ window.BANK2 = [
     "niva": "E",
     "typ": "avgöra om en coilända är nordpol eller sydpol",
     "poang": "(2/0/0)",
-    "t": "<p>Vi ser en elektromagnet framifrån. Strömmen går moturs sedd från dig.</p><span class=\"fig smal\"><svg viewBox=\"0 0 360 230\" width=\"420\" height=\"268\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Spole sedd framifrån med strömmen moturs\" xmlns=\"http://www.w3.org/2000/svg\"><title>Spole sedd framifrån med strömmen moturs</title><rect x=\"10\" y=\"10\" width=\"340\" height=\"210\" rx=\"14\" fill=\"#fff\" stroke=\"#E5E7EB\"/><circle cx=\"187\" cy=\"109\" r=\"66\" fill=\"none\" stroke=\"#e7c6a5\" stroke-width=\"7\"/><circle cx=\"194\" cy=\"103\" r=\"66\" fill=\"none\" stroke=\"#f1dcc8\" stroke-width=\"7\"/><circle cx=\"180\" cy=\"115\" r=\"66\" fill=\"none\" stroke=\"#b87333\" stroke-width=\"8\"/><polygon points=\"233.0,155.3 227.6,173.9 214.4,160.7\" fill=\"#b54b42\"/><polygon points=\"139.7,168.0 121.1,162.6 134.3,149.4\" fill=\"#b54b42\"/><polygon points=\"127.0,74.7 132.4,56.1 145.6,69.3\" fill=\"#b54b42\"/><polygon points=\"220.3,62.0 238.9,67.4 225.7,80.6\" fill=\"#b54b42\"/><text x=\"268\" y=\"122\" font-family=\"Arial, sans-serif\" font-size=\"20\" font-weight=\"bold\" fill=\"#b54b42\" text-anchor=\"middle\">I</text><circle cx=\"180\" cy=\"115\" r=\"5\" fill=\"#24262b\"/><text x=\"192\" y=\"107\" font-family=\"Arial, sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#24262b\">P</text></svg></span><p>Är den synliga änden en nordpol eller en sydpol?</p>",
+    "t": "<p>Du ser den ena änden av en elektromagnet. Fältlinjerna kommer ut ur den änden, mot dig.</p><p>Är änden en nordpol eller en sydpol?</p>",
     "kgInstruktion": "Svara med ett ord: nordpol eller sydpol.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Högerhandsregeln för en spole</p><p>Fingrarna böjs moturs längs strömmen. Tummen pekar då mot dig, ut ur pappret.</p><p>Vid nordpolen går fältlinjerna ut ur spolen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den synliga änden är en nordpol.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fältlinjer går ut ur nordpolen och in i sydpolen</p><p>Här går de ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Änden är en nordpol.</p></div>",
     "familj": "Spolens nordpol och sydpol",
     "familjNyckel": "magnetism__riktningsfragor_for_spolar_och_stromslingor",
     "formaga": [
@@ -21278,7 +21248,7 @@ window.BANK2 = [
     "svarFormat": "kort_text",
     "svarEnhet": null,
     "familjNyckelTidigare": "magnetism__riktningsfragor_pol_i_spole_eller_stromslinga",
-    "ledtrad": "<p>Låt höger hands fingrar följa strömmen. Åt vilket håll pekar tummen? Vid vilken pol lämnar fältlinjerna spolen?</p>",
+    "ledtrad": "<p>Vid vilken pol lämnar fältlinjerna en magnet?</p>",
     "omrTidigare": [
       "magnetism"
     ],
@@ -21296,9 +21266,9 @@ window.BANK2 = [
     "niva": "E",
     "typ": "avgöra om en coilända är nordpol eller sydpol",
     "poang": "(2/0/0)",
-    "t": "<p>Vi ser en elektromagnet framifrån. Strömmen går medurs sedd från dig.</p><span class=\"fig smal\"><svg viewBox=\"0 0 360 230\" width=\"420\" height=\"268\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Spole sedd framifrån med strömmen medurs\" xmlns=\"http://www.w3.org/2000/svg\"><title>Spole sedd framifrån med strömmen medurs</title><rect x=\"10\" y=\"10\" width=\"340\" height=\"210\" rx=\"14\" fill=\"#fff\" stroke=\"#E5E7EB\"/><circle cx=\"187\" cy=\"109\" r=\"66\" fill=\"none\" stroke=\"#e7c6a5\" stroke-width=\"7\"/><circle cx=\"194\" cy=\"103\" r=\"66\" fill=\"none\" stroke=\"#f1dcc8\" stroke-width=\"7\"/><circle cx=\"180\" cy=\"115\" r=\"66\" fill=\"none\" stroke=\"#b87333\" stroke-width=\"8\"/><polygon points=\"220.3,168.0 225.7,149.4 238.9,162.6\" fill=\"#b54b42\"/><polygon points=\"127.0,155.3 145.6,160.7 132.4,173.9\" fill=\"#b54b42\"/><polygon points=\"139.7,62.0 134.3,80.6 121.1,67.4\" fill=\"#b54b42\"/><polygon points=\"233.0,74.7 214.4,69.3 227.6,56.1\" fill=\"#b54b42\"/><text x=\"268\" y=\"122\" font-family=\"Arial, sans-serif\" font-size=\"20\" font-weight=\"bold\" fill=\"#b54b42\" text-anchor=\"middle\">I</text><circle cx=\"180\" cy=\"115\" r=\"5\" fill=\"#24262b\"/><text x=\"192\" y=\"107\" font-family=\"Arial, sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#24262b\">P</text></svg></span><p>Är den synliga änden en nordpol eller en sydpol?</p>",
+    "t": "<p>Nordpolen på en stavmagnet förs mot den ena änden av en elektromagnet. Magneterna dras till varandra.</p><p>Är elektromagnetens ände en nordpol eller en sydpol?</p>",
     "kgInstruktion": "Svara med ett ord: nordpol eller sydpol.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Högerhandsregeln för en spole</p><p>Fingrarna böjs medurs längs strömmen. Tummen pekar då bort från dig, in i pappret.</p><p>Vid sydpolen går fältlinjerna in i spolen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den synliga änden är en sydpol.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Olika poler dras till varandra</p><p>Stavmagnetens nordpol dras alltså mot en sydpol.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Änden är en sydpol.</p></div>",
     "familj": "Spolens nordpol och sydpol",
     "familjNyckel": "magnetism__riktningsfragor_for_spolar_och_stromslingor",
     "formaga": [
@@ -21312,7 +21282,7 @@ window.BANK2 = [
     "svarFormat": "kort_text",
     "svarEnhet": null,
     "familjNyckelTidigare": "magnetism__riktningsfragor_pol_i_spole_eller_stromslinga",
-    "ledtrad": "<p>Låt höger hands fingrar följa strömmen. Åt vilket håll pekar tummen? Vid vilken pol lämnar fältlinjerna spolen?</p>",
+    "ledtrad": "<p>Vad händer när två lika poler förs mot varandra? Vad händer med två olika?</p>",
     "omrTidigare": [
       "magnetism"
     ],
@@ -21363,8 +21333,8 @@ window.BANK2 = [
     "niva": "E",
     "typ": "avgöra om en coilända är nordpol eller sydpol",
     "poang": "(2/0/0)",
-    "t": "<p>Vi ser en elektromagnet framifrån. Strömmen går medurs sedd från dig.</p><span class=\"fig smal\"><svg viewBox=\"0 0 360 230\" width=\"420\" height=\"268\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Spole sedd framifrån med strömmen medurs\" xmlns=\"http://www.w3.org/2000/svg\"><title>Spole sedd framifrån med strömmen medurs</title><rect x=\"10\" y=\"10\" width=\"340\" height=\"210\" rx=\"14\" fill=\"#fff\" stroke=\"#E5E7EB\"/><circle cx=\"187\" cy=\"109\" r=\"66\" fill=\"none\" stroke=\"#e7c6a5\" stroke-width=\"7\"/><circle cx=\"194\" cy=\"103\" r=\"66\" fill=\"none\" stroke=\"#f1dcc8\" stroke-width=\"7\"/><circle cx=\"180\" cy=\"115\" r=\"66\" fill=\"none\" stroke=\"#b87333\" stroke-width=\"8\"/><polygon points=\"220.3,168.0 225.7,149.4 238.9,162.6\" fill=\"#b54b42\"/><polygon points=\"127.0,155.3 145.6,160.7 132.4,173.9\" fill=\"#b54b42\"/><polygon points=\"139.7,62.0 134.3,80.6 121.1,67.4\" fill=\"#b54b42\"/><polygon points=\"233.0,74.7 214.4,69.3 227.6,56.1\" fill=\"#b54b42\"/><text x=\"268\" y=\"122\" font-family=\"Arial, sans-serif\" font-size=\"20\" font-weight=\"bold\" fill=\"#b54b42\" text-anchor=\"middle\">I</text><circle cx=\"180\" cy=\"115\" r=\"5\" fill=\"#24262b\"/><text x=\"192\" y=\"107\" font-family=\"Arial, sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#24262b\">P</text></svg></span><p>Går magnetfältets linjer <strong>ut ur</strong> eller <strong>in i</strong> den synliga änden av elektromagneten?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Högerhandsregeln för en spole</p><p>Fingrarna böjs medurs längs strömmen. Tummen pekar då bort från dig, in i pappret.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fältlinjerna går in i den synliga änden.</p></div>",
+    "t": "<p>En elektromagnet har en nordpol och en sydpol, precis som en stavmagnet. Du ser den ände som är sydpol.</p><p>Går fältlinjerna ut ur eller in i den änden?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fältlinjer går ut ur nordpolen och in i sydpolen</p><p>Utanför magneten går de från nordpolen till sydpolen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fältlinjerna går in i sydpolen.</p></div>",
     "familj": "Spolens nordpol och sydpol",
     "familjNyckel": "magnetism__riktningsfragor_for_spolar_och_stromslingor",
     "formaga": [
@@ -21378,7 +21348,7 @@ window.BANK2 = [
     "svarFormat": "kort_text",
     "svarEnhet": null,
     "familjNyckelTidigare": "magnetism__riktningsfragor_pol_i_spole_eller_stromslinga",
-    "ledtrad": "<p>Låt höger hands fingrar följa strömmen. Åt vilket håll pekar tummen?</p>",
+    "ledtrad": "<p>Åt vilket håll går fältlinjerna utanför en stavmagnet, från vilken pol till vilken?</p>",
     "omrTidigare": [
       "magnetism"
     ],
@@ -21396,8 +21366,8 @@ window.BANK2 = [
     "niva": "C",
     "typ": "avgöra om en coilända är nordpol eller sydpol",
     "poang": "(1/2/0)",
-    "t": "<p>Du ser rakt mot en strömslinga. Strömmen går moturs sedd från dig.</p><span class=\"fig smal\"><svg viewBox=\"0 0 360 230\" width=\"420\" height=\"268\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Spole sedd framifrån med strömmen moturs\" xmlns=\"http://www.w3.org/2000/svg\"><title>Spole sedd framifrån med strömmen moturs</title><rect x=\"10\" y=\"10\" width=\"340\" height=\"210\" rx=\"14\" fill=\"#fff\" stroke=\"#E5E7EB\"/><circle cx=\"187\" cy=\"109\" r=\"66\" fill=\"none\" stroke=\"#e7c6a5\" stroke-width=\"7\"/><circle cx=\"194\" cy=\"103\" r=\"66\" fill=\"none\" stroke=\"#f1dcc8\" stroke-width=\"7\"/><circle cx=\"180\" cy=\"115\" r=\"66\" fill=\"none\" stroke=\"#b87333\" stroke-width=\"8\"/><polygon points=\"233.0,155.3 227.6,173.9 214.4,160.7\" fill=\"#b54b42\"/><polygon points=\"139.7,168.0 121.1,162.6 134.3,149.4\" fill=\"#b54b42\"/><polygon points=\"127.0,74.7 132.4,56.1 145.6,69.3\" fill=\"#b54b42\"/><polygon points=\"220.3,62.0 238.9,67.4 225.7,80.6\" fill=\"#b54b42\"/><text x=\"268\" y=\"122\" font-family=\"Arial, sans-serif\" font-size=\"20\" font-weight=\"bold\" fill=\"#b54b42\" text-anchor=\"middle\">I</text><circle cx=\"180\" cy=\"115\" r=\"5\" fill=\"#24262b\"/><text x=\"192\" y=\"107\" font-family=\"Arial, sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#24262b\">P</text></svg></span><p>Är den synliga änden en nordpol eller en sydpol?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Högerhandsregeln för en spole</p><p>Fingrarna böjs moturs längs strömmen. Tummen pekar då mot dig, ut ur pappret.</p><p>Vid nordpolen går fältlinjerna ut ur spolen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den synliga änden är en nordpol.</p></div>",
+    "t": "<p>Figuren visar en spole framifrån. En kompassnål hålls framför den synliga änden.</p><span class=\"fig smal\"><svg viewBox=\"0 0 360 230\" width=\"420\" height=\"268\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Spole sedd framifrån med strömmen medurs\" xmlns=\"http://www.w3.org/2000/svg\"><title>Spole sedd framifrån med strömmen medurs</title><rect x=\"10\" y=\"10\" width=\"340\" height=\"210\" rx=\"14\" fill=\"#fff\" stroke=\"#E5E7EB\"/><circle cx=\"187\" cy=\"109\" r=\"66\" fill=\"none\" stroke=\"#e7c6a5\" stroke-width=\"7\"/><circle cx=\"194\" cy=\"103\" r=\"66\" fill=\"none\" stroke=\"#f1dcc8\" stroke-width=\"7\"/><circle cx=\"180\" cy=\"115\" r=\"66\" fill=\"none\" stroke=\"#b87333\" stroke-width=\"8\"/><polygon points=\"220.3,168.0 225.7,149.4 238.9,162.6\" fill=\"#b54b42\"/><polygon points=\"127.0,155.3 145.6,160.7 132.4,173.9\" fill=\"#b54b42\"/><polygon points=\"139.7,62.0 134.3,80.6 121.1,67.4\" fill=\"#b54b42\"/><polygon points=\"233.0,74.7 214.4,69.3 227.6,56.1\" fill=\"#b54b42\"/><text x=\"268\" y=\"122\" font-family=\"Arial, sans-serif\" font-size=\"20\" font-weight=\"bold\" fill=\"#b54b42\" text-anchor=\"middle\">I</text></svg></span><p>Vilken pol på nålen dras mot spolen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Högerhandsregeln för en spole</p><p>Fingrarna böjs medurs längs strömmen. Tummen pekar då bort från dig, in i pappret.</p><p>Fältlinjerna går in i den synliga änden, som alltså är en sydpol.</p></li><li><p class=\"facit-rubrik\">Olika poler dras till varandra</p><p>Spolens sydpol drar till sig nålens nordpol.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nålens nordpol dras mot spolen.</p></div>",
     "familj": "Spolens nordpol och sydpol",
     "familjNyckel": "magnetism__riktningsfragor_for_spolar_och_stromslingor",
     "formaga": [
@@ -21411,14 +21381,15 @@ window.BANK2 = [
     "svarFormat": "kort_text",
     "svarEnhet": null,
     "familjNyckelTidigare": "magnetism__riktningsfragor_pol_i_spole_eller_stromslinga",
-    "ledtrad": "<p>Låt höger hands fingrar följa strömmen. Åt vilket håll pekar tummen? Vid vilken pol lämnar fältlinjerna spolen?</p>",
+    "ledtrad": "<p>Vilken pol är den synliga änden? Vilka poler dras till varandra?</p>",
     "omrTidigare": [
       "magnetism"
     ],
     "familjTidigare": [
       "Riktningsfrågor för spolar och strömslingor"
     ],
-    "traningsniva": 1
+    "traningsniva": 1,
+    "kgInstruktion": "Svara med ett ord: nordpol eller sydpol."
   },
   {
     "miniräknare": true,
@@ -21429,8 +21400,8 @@ window.BANK2 = [
     "niva": "C",
     "typ": "avgöra om en coilända är nordpol eller sydpol",
     "poang": "(1/2/0)",
-    "t": "<p>Du ser rakt mot en strömslinga. Strömmen går medurs sedd från dig.</p><span class=\"fig smal\"><svg viewBox=\"0 0 360 230\" width=\"420\" height=\"268\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Spole sedd framifrån med strömmen medurs\" xmlns=\"http://www.w3.org/2000/svg\"><title>Spole sedd framifrån med strömmen medurs</title><rect x=\"10\" y=\"10\" width=\"340\" height=\"210\" rx=\"14\" fill=\"#fff\" stroke=\"#E5E7EB\"/><circle cx=\"187\" cy=\"109\" r=\"66\" fill=\"none\" stroke=\"#e7c6a5\" stroke-width=\"7\"/><circle cx=\"194\" cy=\"103\" r=\"66\" fill=\"none\" stroke=\"#f1dcc8\" stroke-width=\"7\"/><circle cx=\"180\" cy=\"115\" r=\"66\" fill=\"none\" stroke=\"#b87333\" stroke-width=\"8\"/><polygon points=\"220.3,168.0 225.7,149.4 238.9,162.6\" fill=\"#b54b42\"/><polygon points=\"127.0,155.3 145.6,160.7 132.4,173.9\" fill=\"#b54b42\"/><polygon points=\"139.7,62.0 134.3,80.6 121.1,67.4\" fill=\"#b54b42\"/><polygon points=\"233.0,74.7 214.4,69.3 227.6,56.1\" fill=\"#b54b42\"/><text x=\"268\" y=\"122\" font-family=\"Arial, sans-serif\" font-size=\"20\" font-weight=\"bold\" fill=\"#b54b42\" text-anchor=\"middle\">I</text><circle cx=\"180\" cy=\"115\" r=\"5\" fill=\"#24262b\"/><text x=\"192\" y=\"107\" font-family=\"Arial, sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#24262b\">P</text></svg></span><p>Är den synliga änden en nordpol eller en sydpol?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Högerhandsregeln för en spole</p><p>Fingrarna böjs medurs längs strömmen. Tummen pekar då bort från dig, in i pappret.</p><p>Vid sydpolen går fältlinjerna in i spolen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den synliga änden är en sydpol.</p></div>",
+    "t": "<p>Figuren visar en spole framifrån. En kompassnål hålls framför den synliga änden.</p><span class=\"fig smal\"><svg viewBox=\"0 0 360 230\" width=\"420\" height=\"268\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Spole sedd framifrån med strömmen moturs\" xmlns=\"http://www.w3.org/2000/svg\"><title>Spole sedd framifrån med strömmen moturs</title><rect x=\"10\" y=\"10\" width=\"340\" height=\"210\" rx=\"14\" fill=\"#fff\" stroke=\"#E5E7EB\"/><circle cx=\"187\" cy=\"109\" r=\"66\" fill=\"none\" stroke=\"#e7c6a5\" stroke-width=\"7\"/><circle cx=\"194\" cy=\"103\" r=\"66\" fill=\"none\" stroke=\"#f1dcc8\" stroke-width=\"7\"/><circle cx=\"180\" cy=\"115\" r=\"66\" fill=\"none\" stroke=\"#b87333\" stroke-width=\"8\"/><polygon points=\"233.0,155.3 227.6,173.9 214.4,160.7\" fill=\"#b54b42\"/><polygon points=\"139.7,168.0 121.1,162.6 134.3,149.4\" fill=\"#b54b42\"/><polygon points=\"127.0,74.7 132.4,56.1 145.6,69.3\" fill=\"#b54b42\"/><polygon points=\"220.3,62.0 238.9,67.4 225.7,80.6\" fill=\"#b54b42\"/><text x=\"268\" y=\"122\" font-family=\"Arial, sans-serif\" font-size=\"20\" font-weight=\"bold\" fill=\"#b54b42\" text-anchor=\"middle\">I</text></svg></span><p>Vilken pol på nålen vänder sig mot spolen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Högerhandsregeln för en spole</p><p>Fingrarna böjs moturs längs strömmen. Tummen pekar då mot dig, ut ur pappret.</p><p>Fältlinjerna går ut ur den synliga änden, som alltså är en nordpol.</p></li><li><p class=\"facit-rubrik\">Olika poler dras till varandra</p><p>Spolens nordpol drar till sig nålens sydpol.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nålens sydpol vänder sig mot spolen.</p></div>",
     "familj": "Spolens nordpol och sydpol",
     "familjNyckel": "magnetism__riktningsfragor_for_spolar_och_stromslingor",
     "formaga": [
@@ -21444,14 +21415,15 @@ window.BANK2 = [
     "svarFormat": "kort_text",
     "svarEnhet": null,
     "familjNyckelTidigare": "magnetism__riktningsfragor_pol_i_spole_eller_stromslinga",
-    "ledtrad": "<p>Låt höger hands fingrar följa strömmen. Åt vilket håll pekar tummen? Vid vilken pol lämnar fältlinjerna spolen?</p>",
+    "ledtrad": "<p>Vilken pol är den synliga änden? Vilka poler dras till varandra?</p>",
     "omrTidigare": [
       "magnetism"
     ],
     "familjTidigare": [
       "Riktningsfrågor för spolar och strömslingor"
     ],
-    "traningsniva": 1
+    "traningsniva": 1,
+    "kgInstruktion": "Svara med ett ord: nordpol eller sydpol."
   },
   {
     "miniräknare": true,
@@ -21596,9 +21568,9 @@ window.BANK2 = [
     "niva": "C",
     "typ": "avgöra strömriktning från given polriktning",
     "poang": "(1/2/0)",
-    "t": "<p>Du ser rakt mot en strömslinga. Den synliga änden ska vara en nordpol.</p><span class=\"fig smal\"><svg viewBox=\"0 0 360 230\" width=\"420\" height=\"268\" preserveAspectRatio=\"xMidYMid meet\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"En strömslinga sedd rakt framifrån. Den synliga sidan är märkt N, och punkten P är i slingans mitt.\"><title>En strömslinga sedd rakt framifrån. Den synliga sidan är märkt N, och punkten P är i slingans mitt.</title><rect x=\"10\" y=\"10\" width=\"340\" height=\"210\" rx=\"14\" fill=\"#fff\" stroke=\"#E5E7EB\"/><circle cx=\"180\" cy=\"118\" r=\"58\" fill=\"none\" stroke=\"#7C3AED\" stroke-width=\"4\"/><circle cx=\"180\" cy=\"118\" r=\"5\" fill=\"#2B2527\"/><text x=\"194\" y=\"108\" font-family=\"IBM Plex Sans, Arial, sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#2B2527\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\">P</text><rect x=\"154\" y=\"30\" width=\"52\" height=\"36\" rx=\"10\" fill=\"#DC2626\"/><text x=\"180\" y=\"54\" text-anchor=\"middle\" font-family=\"IBM Plex Sans, Arial, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#fff\">N</text></svg></span><p>Vilken riktning måste strömmen ha sedd framifrån?</p>",
+    "t": "<p>En ledarslinga hänger framför nordpolen på en stavmagnet. När strömmen i slingan slås på stöts slingan bort från magneten. Figuren visar slingan från sidan.</p><span class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"188\" viewBox=\"0 0 420 188\" role=\"img\" aria-label=\"Stavmagnet med N närmast en slinga som ses från sidan. Kraften F på slingan pekar bort från magneten.\"><title>Stavmagnet med N närmast en slinga som ses från sidan. Kraften F på slingan pekar bort från magneten.</title><rect x=\"60\" y=\"74\" width=\"60\" height=\"40\" fill=\"#2b67a2\"/><text x=\"90\" y=\"101\" font-family=\"Arial,sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"white\">S</text><rect x=\"120\" y=\"74\" width=\"60\" height=\"40\" fill=\"#b74738\"/><text x=\"150\" y=\"101\" font-family=\"Arial,sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"white\">N</text><rect x=\"60\" y=\"74\" width=\"120\" height=\"40\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><ellipse cx=\"290\" cy=\"94\" rx=\"18\" ry=\"66\" fill=\"none\" stroke=\"#8c4517\" stroke-width=\"5\"/><path d=\"M312 94L362 94\" stroke=\"#7C3AED\" stroke-width=\"3\" fill=\"none\"/><path d=\"M372 94L361 88L361 100Z\" fill=\"#7C3AED\"/><text x=\"342\" y=\"82\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" font-style=\"italic\" fill=\"#243447\">F</text></svg></span><p>Åt vilket håll går strömmen i slingan, sedd från magneten?</p>",
     "kgInstruktion": "Svara medurs eller moturs.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vid nordpolen går fältlinjerna ut ur slingan</p><p>Där ska fältet alltså peka mot dig.</p></li><li><p class=\"facit-rubrik\">Högerhandsregeln för en slinga</p><p>Tummen pekar ut mot dig längs fältet. Fingrarna böjs då moturs.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Strömmen måste gå moturs.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lika poler stöter bort varandra</p><p>Slingans sida mot magneten är alltså en nordpol. Där går fältlinjerna ut ur slingan, mot magneten.</p></li><li><p class=\"facit-rubrik\">Högerhandsregeln för en slinga</p><p>Tummen pekar mot magneten längs fältet. Sett från magneten böjs fingrarna då moturs.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Strömmen går moturs sedd från magneten.</p></div>",
     "familj": "Fältets och strömmens riktning i spolar",
     "familjNyckel": "magnetism__riktningsfragor_for_spolar_och_stromslingor",
     "formaga": [
@@ -21612,7 +21584,7 @@ window.BANK2 = [
     "svarFormat": "kort_text",
     "svarEnhet": null,
     "familjNyckelTidigare": "magnetism__riktningsfragor_stromriktning_for_given_pol_i_spole",
-    "ledtrad": "<p>Åt vilket håll ska fältet peka vid den synliga änden? Hur böjs då höger hands fingrar?</p>",
+    "ledtrad": "<p>Vilken pol är slingans sida mot magneten? Åt vilket håll går fältlinjerna där?</p>",
     "omrTidigare": [
       "magnetism"
     ],
@@ -21630,9 +21602,9 @@ window.BANK2 = [
     "niva": "C",
     "typ": "avgöra strömriktning från given polriktning",
     "poang": "(1/2/0)",
-    "t": "<p>Du ser rakt mot en strömslinga. Den synliga änden ska vara en sydpol.</p><span class=\"fig smal\"><svg viewBox=\"0 0 360 230\" width=\"420\" height=\"268\" preserveAspectRatio=\"xMidYMid meet\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"En strömslinga sedd rakt framifrån. Den synliga sidan är märkt S, och punkten P är i slingans mitt.\"><title>En strömslinga sedd rakt framifrån. Den synliga sidan är märkt S, och punkten P är i slingans mitt.</title><rect x=\"10\" y=\"10\" width=\"340\" height=\"210\" rx=\"14\" fill=\"#fff\" stroke=\"#E5E7EB\"/><circle cx=\"180\" cy=\"118\" r=\"58\" fill=\"none\" stroke=\"#7C3AED\" stroke-width=\"4\"/><circle cx=\"180\" cy=\"118\" r=\"5\" fill=\"#2B2527\"/><text x=\"194\" y=\"108\" font-family=\"IBM Plex Sans, Arial, sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#2B2527\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\">P</text><rect x=\"154\" y=\"30\" width=\"52\" height=\"36\" rx=\"10\" fill=\"#2563EB\"/><text x=\"180\" y=\"54\" text-anchor=\"middle\" font-family=\"IBM Plex Sans, Arial, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#fff\">S</text></svg></span><p>Vilken riktning måste strömmen ha sedd framifrån?</p>",
+    "t": "<p>En ledarslinga hänger framför nordpolen på en stavmagnet. När strömmen i slingan slås på dras slingan mot magneten. Figuren visar slingan från sidan.</p><span class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"188\" viewBox=\"0 0 420 188\" role=\"img\" aria-label=\"Stavmagnet med N närmast en slinga som ses från sidan. Kraften F på slingan pekar mot magneten.\"><title>Stavmagnet med N närmast en slinga som ses från sidan. Kraften F på slingan pekar mot magneten.</title><rect x=\"60\" y=\"74\" width=\"60\" height=\"40\" fill=\"#2b67a2\"/><text x=\"90\" y=\"101\" font-family=\"Arial,sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"white\">S</text><rect x=\"120\" y=\"74\" width=\"60\" height=\"40\" fill=\"#b74738\"/><text x=\"150\" y=\"101\" font-family=\"Arial,sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"white\">N</text><rect x=\"60\" y=\"74\" width=\"120\" height=\"40\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><ellipse cx=\"290\" cy=\"94\" rx=\"18\" ry=\"66\" fill=\"none\" stroke=\"#8c4517\" stroke-width=\"5\"/><path d=\"M268 94L218 94\" stroke=\"#7C3AED\" stroke-width=\"3\" fill=\"none\"/><path d=\"M208 94L219 88L219 100Z\" fill=\"#7C3AED\"/><text x=\"238\" y=\"82\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" font-style=\"italic\" fill=\"#243447\">F</text></svg></span><p>Åt vilket håll går strömmen i slingan, sedd från magneten?</p>",
     "kgInstruktion": "Svara medurs eller moturs.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vid sydpolen går fältlinjerna in i slingan</p><p>Där ska fältet alltså peka bort från dig.</p></li><li><p class=\"facit-rubrik\">Högerhandsregeln för en slinga</p><p>Tummen pekar bort från dig, in i pappret, längs fältet. Fingrarna böjs då medurs.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Strömmen måste gå medurs.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Olika poler dras till varandra</p><p>Slingans sida mot magneten är alltså en sydpol. Där går fältlinjerna in i slingan, bort från magneten.</p></li><li><p class=\"facit-rubrik\">Högerhandsregeln för en slinga</p><p>Tummen pekar bort från magneten längs fältet. Sett från magneten böjs fingrarna då medurs.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Strömmen går medurs sedd från magneten.</p></div>",
     "familj": "Fältets och strömmens riktning i spolar",
     "familjNyckel": "magnetism__riktningsfragor_for_spolar_och_stromslingor",
     "formaga": [
@@ -21646,7 +21618,7 @@ window.BANK2 = [
     "svarFormat": "kort_text",
     "svarEnhet": null,
     "familjNyckelTidigare": "magnetism__riktningsfragor_stromriktning_for_given_pol_i_spole",
-    "ledtrad": "<p>Åt vilket håll ska fältet peka vid den synliga änden? Hur böjs då höger hands fingrar?</p>",
+    "ledtrad": "<p>Vilken pol är slingans sida mot magneten? Åt vilket håll går fältlinjerna där?</p>",
     "omrTidigare": [
       "magnetism"
     ],
@@ -21730,9 +21702,9 @@ window.BANK2 = [
     "niva": "C",
     "typ": "avgöra strömriktning från given polriktning",
     "poang": "(1/2/0)",
-    "t": "<p>I centrum av en cirkulär strömslinga är magnetfältet riktat <strong>ut ur pappret</strong>.</p><p>Vilken riktning har strömmen i slingan sedd framifrån?</p>",
+    "t": "<p>En strömslinga ligger på ett bord. Magnetfältet i slingans mitt ska peka rakt uppåt.</p><p>Vilken riktning ska strömmen ha, sedd ovanifrån?</p>",
     "kgInstruktion": "Svara medurs eller moturs.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Högerhandsregeln för en slinga</p><p>Tummen pekar ut mot dig längs fältet. Fingrarna böjs då moturs.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Strömmen går moturs.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Högerhandsregeln för en slinga</p><p>Tummen pekar rakt uppåt längs fältet. Sett ovanifrån böjs fingrarna då moturs.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Strömmen ska gå moturs.</p></div>",
     "familj": "Fältets och strömmens riktning i spolar",
     "familjNyckel": "magnetism__riktningsfragor_for_spolar_och_stromslingor",
     "formaga": [
@@ -21746,7 +21718,7 @@ window.BANK2 = [
     "svarFormat": "kort_text",
     "svarEnhet": null,
     "familjNyckelTidigare": "magnetism__riktningsfragor_stromriktning_for_given_pol_i_spole",
-    "ledtrad": "<p>Rikta höger tumme längs fältet. Åt vilket håll böjs fingrarna?</p>",
+    "ledtrad": "<p>Rikta höger tumme uppåt. Åt vilket håll böjs fingrarna när du ser dem ovanifrån?</p>",
     "omrTidigare": [
       "magnetism"
     ],
@@ -21764,9 +21736,9 @@ window.BANK2 = [
     "niva": "C",
     "typ": "avgöra strömriktning från given polriktning",
     "poang": "(1/2/0)",
-    "t": "<p>I centrum av en cirkulär strömslinga är magnetfältet riktat <strong>in i pappret</strong>.</p><p>Vilken riktning har strömmen i slingan sedd framifrån?</p>",
+    "t": "<p>I Sverige pekar jordens magnetfält snett nedåt. En strömslinga på golvet ska ge ett fält som förstärker den nedåtriktade delen.</p><p>Vilken riktning ska strömmen i slingan ha, sedd ovanifrån?</p>",
     "kgInstruktion": "Svara medurs eller moturs.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Högerhandsregeln för en slinga</p><p>Tummen pekar bort från dig, in i pappret, längs fältet. Fingrarna böjs då medurs.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Strömmen går medurs.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Slingans fält ska peka rakt nedåt i mitten</p><p>Då läggs det till den nedåtriktade delen av jordens fält.</p></li><li><p class=\"facit-rubrik\">Högerhandsregeln för en slinga</p><p>Tummen pekar nedåt, bort från den som ser slingan ovanifrån. Fingrarna böjs då medurs.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Strömmen ska gå medurs.</p></div>",
     "familj": "Fältets och strömmens riktning i spolar",
     "familjNyckel": "magnetism__riktningsfragor_for_spolar_och_stromslingor",
     "formaga": [
@@ -21780,7 +21752,7 @@ window.BANK2 = [
     "svarFormat": "kort_text",
     "svarEnhet": null,
     "familjNyckelTidigare": "magnetism__riktningsfragor_stromriktning_for_given_pol_i_spole",
-    "ledtrad": "<p>Rikta höger tumme längs fältet. Åt vilket håll böjs fingrarna?</p>",
+    "ledtrad": "<p>Åt vilket håll ska slingans eget fält peka? Åt vilket håll böjs höger hands fingrar när tummen pekar dit?</p>",
     "omrTidigare": [
       "magnetism"
     ],
@@ -33696,8 +33668,8 @@ window.BANK2 = [
     "niva": "E",
     "typ": "avgöra inducerad strömriktning i ledarslinga",
     "poang": "(2/0/0)",
-    "t": "<p>En sluten ledarslinga ligger stilla i ett magnetfält som är riktat in i pappret och minskar i styrka.</p><span class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"188\" viewBox=\"0 0 420 188\" role=\"img\" aria-label=\"En sluten ledarslinga ligger stilla i ett magnetfält som är riktat in i pappret och minskar i styrka.\"><title>En sluten ledarslinga ligger stilla i ett magnetfält som är riktat in i pappret och minskar i styrka.</title><circle cx=\"210\" cy=\"94\" r=\"80\" fill=\"none\" stroke=\"#8c4517\" stroke-width=\"5\"/><circle cx=\"210\" cy=\"94\" r=\"11\" fill=\"none\" stroke=\"#205c9d\" stroke-width=\"2\"/><line x1=\"205\" y1=\"89\" x2=\"215\" y2=\"99\" stroke=\"#205c9d\" stroke-width=\"2\"/><line x1=\"205\" y1=\"99\" x2=\"215\" y2=\"89\" stroke=\"#205c9d\" stroke-width=\"2\"/><circle cx=\"170\" cy=\"94\" r=\"11\" fill=\"none\" stroke=\"#205c9d\" stroke-width=\"2\"/><line x1=\"165\" y1=\"89\" x2=\"175\" y2=\"99\" stroke=\"#205c9d\" stroke-width=\"2\"/><line x1=\"165\" y1=\"99\" x2=\"175\" y2=\"89\" stroke=\"#205c9d\" stroke-width=\"2\"/><circle cx=\"250\" cy=\"94\" r=\"11\" fill=\"none\" stroke=\"#205c9d\" stroke-width=\"2\"/><line x1=\"245\" y1=\"89\" x2=\"255\" y2=\"99\" stroke=\"#205c9d\" stroke-width=\"2\"/><line x1=\"245\" y1=\"99\" x2=\"255\" y2=\"89\" stroke=\"#205c9d\" stroke-width=\"2\"/><circle cx=\"210\" cy=\"54\" r=\"11\" fill=\"none\" stroke=\"#205c9d\" stroke-width=\"2\"/><line x1=\"205\" y1=\"49\" x2=\"215\" y2=\"59\" stroke=\"#205c9d\" stroke-width=\"2\"/><line x1=\"205\" y1=\"59\" x2=\"215\" y2=\"49\" stroke=\"#205c9d\" stroke-width=\"2\"/><circle cx=\"210\" cy=\"134\" r=\"11\" fill=\"none\" stroke=\"#205c9d\" stroke-width=\"2\"/><line x1=\"205\" y1=\"129\" x2=\"215\" y2=\"139\" stroke=\"#205c9d\" stroke-width=\"2\"/><line x1=\"205\" y1=\"139\" x2=\"215\" y2=\"129\" stroke=\"#205c9d\" stroke-width=\"2\"/></svg></span><p>Går den inducerade strömmen medurs eller moturs?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flödet in i pappret minskar</p></li><li><p class=\"facit-rubrik\">Lenz lag: strömmen motverkar flödesändringen</p><p>Strömmen skapar ett fält in i pappret.</p></li><li><p class=\"facit-rubrik\">Högerhandsregeln</p><p>Tummen pekar in i pappret längs slingans eget fält. Fingrarna böjer sig då medurs.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den inducerade strömmen går medurs.</p></div>",
+    "t": "<p>En stavmagnet dras bort från en sluten ledarslinga. Magnetens nordpol är vänd mot slingan. Figuren visar slingan från sidan.</p><span class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"188\" viewBox=\"0 0 420 188\" role=\"img\" aria-label=\"Stavmagnet med N närmast en slinga som ses från sidan. Magneten rör sig bort från slingan.\"><title>Stavmagnet med N närmast en slinga som ses från sidan. Magneten rör sig bort från slingan.</title><rect x=\"60\" y=\"74\" width=\"60\" height=\"40\" fill=\"#2b67a2\"/><text x=\"90\" y=\"101\" font-family=\"Arial,sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"white\">S</text><rect x=\"120\" y=\"74\" width=\"60\" height=\"40\" fill=\"#b74738\"/><text x=\"150\" y=\"101\" font-family=\"Arial,sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"white\">N</text><rect x=\"60\" y=\"74\" width=\"120\" height=\"40\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><ellipse cx=\"290\" cy=\"94\" rx=\"18\" ry=\"66\" fill=\"none\" stroke=\"#8c4517\" stroke-width=\"5\"/><path d=\"M150 52L105 52\" stroke=\"#7C3AED\" stroke-width=\"3\" fill=\"none\"/><path d=\"M95 52L106 46L106 58Z\" fill=\"#7C3AED\"/><text x=\"122\" y=\"40\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" font-style=\"italic\" fill=\"#243447\">v</text></svg></span><p>Åt vilket håll går den inducerade strömmen, sedd från magneten?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flödet genom slingan minskar när magneten avlägsnar sig</p></li><li><p class=\"facit-rubrik\">Lenz lag: strömmen motverkar flödesändringen</p><p>Slingan drar i magneten för att hålla kvar den. Sidan mot magneten blir därför en sydpol, där fältet går in i slingan, bort från magneten.</p></li><li><p class=\"facit-rubrik\">Högerhandsregeln</p><p>Tummen pekar bort från magneten. Sett från magneten böjer sig fingrarna då medurs.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den inducerade strömmen går medurs sedd från magneten.</p></div>",
     "familj": "Riktningen på inducerad ström",
     "familjNyckel": "induktion__riktningsfragor_inducerad_strom_enligt_lenz_lag",
     "formaga": [
@@ -33710,7 +33682,7 @@ window.BANK2 = [
     "självrättning": true,
     "svarFormat": "kort_text",
     "svarEnhet": null,
-    "ledtrad": "<p>Ökar eller minskar flödet genom slingan? Åt vilket håll måste slingans eget fält då peka?</p>",
+    "ledtrad": "<p>Vill slingan stöta bort magneten eller hålla kvar den? Vilken pol får då sidan närmast magneten?</p>",
     "familjTidigare": [
       "Riktningsfrågor: inducerad ström enligt Lenz lag"
     ],
@@ -34012,9 +33984,9 @@ window.BANK2 = [
     "niva": "C",
     "typ": "avgöra inducerad strömriktning i ledarslinga",
     "poang": "(1/2/0)",
-    "t": "<p>En sluten ledarslinga ligger stilla i ett magnetfält som är riktat in i pappret och ökar i styrka.</p><span class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"188\" viewBox=\"0 0 420 188\" role=\"img\" aria-label=\"En sluten ledarslinga ligger stilla i ett magnetfält som är riktat in i pappret och ökar i styrka.\"><title>En sluten ledarslinga ligger stilla i ett magnetfält som är riktat in i pappret och ökar i styrka.</title><circle cx=\"210\" cy=\"94\" r=\"80\" fill=\"none\" stroke=\"#8c4517\" stroke-width=\"5\"/><circle cx=\"210\" cy=\"94\" r=\"11\" fill=\"none\" stroke=\"#205c9d\" stroke-width=\"2\"/><line x1=\"205\" y1=\"89\" x2=\"215\" y2=\"99\" stroke=\"#205c9d\" stroke-width=\"2\"/><line x1=\"205\" y1=\"99\" x2=\"215\" y2=\"89\" stroke=\"#205c9d\" stroke-width=\"2\"/><circle cx=\"170\" cy=\"94\" r=\"11\" fill=\"none\" stroke=\"#205c9d\" stroke-width=\"2\"/><line x1=\"165\" y1=\"89\" x2=\"175\" y2=\"99\" stroke=\"#205c9d\" stroke-width=\"2\"/><line x1=\"165\" y1=\"99\" x2=\"175\" y2=\"89\" stroke=\"#205c9d\" stroke-width=\"2\"/><circle cx=\"250\" cy=\"94\" r=\"11\" fill=\"none\" stroke=\"#205c9d\" stroke-width=\"2\"/><line x1=\"245\" y1=\"89\" x2=\"255\" y2=\"99\" stroke=\"#205c9d\" stroke-width=\"2\"/><line x1=\"245\" y1=\"99\" x2=\"255\" y2=\"89\" stroke=\"#205c9d\" stroke-width=\"2\"/><circle cx=\"210\" cy=\"54\" r=\"11\" fill=\"none\" stroke=\"#205c9d\" stroke-width=\"2\"/><line x1=\"205\" y1=\"49\" x2=\"215\" y2=\"59\" stroke=\"#205c9d\" stroke-width=\"2\"/><line x1=\"205\" y1=\"59\" x2=\"215\" y2=\"49\" stroke=\"#205c9d\" stroke-width=\"2\"/><circle cx=\"210\" cy=\"134\" r=\"11\" fill=\"none\" stroke=\"#205c9d\" stroke-width=\"2\"/><line x1=\"205\" y1=\"129\" x2=\"215\" y2=\"139\" stroke=\"#205c9d\" stroke-width=\"2\"/><line x1=\"205\" y1=\"139\" x2=\"215\" y2=\"129\" stroke=\"#205c9d\" stroke-width=\"2\"/></svg></span><p>Vilken riktning får den inducerade strömmen sedd framifrån?</p>",
+    "t": "<p>En ledarslinga dras in i ett område med ett homogent magnetfält som är riktat in i pappret.</p><span class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"188\" viewBox=\"0 0 420 188\" role=\"img\" aria-label=\"Rektangulär slinga som är delvis inne i ett område med magnetfält in i pappret. Slingan rör sig åt höger, in i området.\"><title>Rektangulär slinga som är delvis inne i ett område med magnetfält in i pappret. Slingan rör sig åt höger, in i området.</title><rect x=\"170\" y=\"14\" width=\"230\" height=\"160\" fill=\"#f5f8fc\" stroke=\"#205c9d\" stroke-width=\"1.5\" stroke-dasharray=\"6 5\"/><path d=\"M189 28L201 40M189 40L201 28\" stroke=\"#205c9d\" stroke-width=\"2.5\"/><path d=\"M189 68L201 80M189 80L201 68\" stroke=\"#205c9d\" stroke-width=\"2.5\"/><path d=\"M189 108L201 120M189 120L201 108\" stroke=\"#205c9d\" stroke-width=\"2.5\"/><path d=\"M189 148L201 160M189 160L201 148\" stroke=\"#205c9d\" stroke-width=\"2.5\"/><path d=\"M234 28L246 40M234 40L246 28\" stroke=\"#205c9d\" stroke-width=\"2.5\"/><path d=\"M234 68L246 80M234 80L246 68\" stroke=\"#205c9d\" stroke-width=\"2.5\"/><path d=\"M234 108L246 120M234 120L246 108\" stroke=\"#205c9d\" stroke-width=\"2.5\"/><path d=\"M234 148L246 160M234 160L246 148\" stroke=\"#205c9d\" stroke-width=\"2.5\"/><path d=\"M279 28L291 40M279 40L291 28\" stroke=\"#205c9d\" stroke-width=\"2.5\"/><path d=\"M279 68L291 80M279 80L291 68\" stroke=\"#205c9d\" stroke-width=\"2.5\"/><path d=\"M279 108L291 120M279 120L291 108\" stroke=\"#205c9d\" stroke-width=\"2.5\"/><path d=\"M279 148L291 160M279 160L291 148\" stroke=\"#205c9d\" stroke-width=\"2.5\"/><path d=\"M324 28L336 40M324 40L336 28\" stroke=\"#205c9d\" stroke-width=\"2.5\"/><path d=\"M324 68L336 80M324 80L336 68\" stroke=\"#205c9d\" stroke-width=\"2.5\"/><path d=\"M324 108L336 120M324 120L336 108\" stroke=\"#205c9d\" stroke-width=\"2.5\"/><path d=\"M324 148L336 160M324 160L336 148\" stroke=\"#205c9d\" stroke-width=\"2.5\"/><path d=\"M369 28L381 40M369 40L381 28\" stroke=\"#205c9d\" stroke-width=\"2.5\"/><path d=\"M369 68L381 80M369 80L381 68\" stroke=\"#205c9d\" stroke-width=\"2.5\"/><path d=\"M369 108L381 120M369 120L381 108\" stroke=\"#205c9d\" stroke-width=\"2.5\"/><path d=\"M369 148L381 160M369 160L381 148\" stroke=\"#205c9d\" stroke-width=\"2.5\"/><rect x=\"112\" y=\"54\" width=\"106\" height=\"80\" fill=\"none\" stroke=\"#8c4517\" stroke-width=\"5\"/><path d=\"M50 94L94 94\" stroke=\"#7C3AED\" stroke-width=\"3\" fill=\"none\"/><path d=\"M104 94L93 88L93 100Z\" fill=\"#7C3AED\"/><text x=\"74\" y=\"82\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" font-style=\"italic\" fill=\"#243447\">v</text></svg></span><p>Åt vilket håll går strömmen i slingan medan den är på väg in?</p>",
     "kgInstruktion": "Svara medurs eller moturs.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flödet in i pappret ökar</p></li><li><p class=\"facit-rubrik\">Lenz lag: strömmen motverkar flödesändringen</p><p>Strömmen skapar ett fält ut ur pappret.</p></li><li><p class=\"facit-rubrik\">Högerhandsregeln</p><p>Tummen pekar ut ur pappret längs slingans eget fält. Fingrarna böjer sig då moturs.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den inducerade strömmen går moturs.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flödet in i pappret ökar</p><p>En allt större del av slingan ligger i fältet.</p></li><li><p class=\"facit-rubrik\">Lenz lag: strömmen motverkar flödesändringen</p><p>Strömmen skapar ett fält ut ur pappret.</p></li><li><p class=\"facit-rubrik\">Högerhandsregeln</p><p>Tummen pekar ut ur pappret längs slingans eget fält. Fingrarna böjer sig då moturs.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den inducerade strömmen går moturs.</p></div>",
     "familj": "Riktningen på inducerad ström",
     "familjNyckel": "induktion__riktningsfragor_inducerad_strom_enligt_lenz_lag",
     "formaga": [
@@ -34027,7 +33999,7 @@ window.BANK2 = [
     "självrättning": true,
     "svarFormat": "kort_text",
     "svarEnhet": null,
-    "ledtrad": "<p>Ökar eller minskar flödet genom slingan? Åt vilket håll måste slingans eget fält då peka?</p>",
+    "ledtrad": "<p>Hur ändras flödet genom slingan när den dras in? Vilket fält motverkar den ändringen?</p>",
     "familjTidigare": [
       "Riktningsfrågor: inducerad ström enligt Lenz lag"
     ],
@@ -34042,9 +34014,9 @@ window.BANK2 = [
     "niva": "C",
     "typ": "avgöra inducerad strömriktning i ledarslinga",
     "poang": "(1/2/0)",
-    "t": "<p>En sluten ledarslinga ligger stilla i ett magnetfält som är riktat in i pappret och minskar i styrka.</p><span class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"188\" viewBox=\"0 0 420 188\" role=\"img\" aria-label=\"En sluten ledarslinga ligger stilla i ett magnetfält som är riktat in i pappret och minskar i styrka.\"><title>En sluten ledarslinga ligger stilla i ett magnetfält som är riktat in i pappret och minskar i styrka.</title><circle cx=\"210\" cy=\"94\" r=\"80\" fill=\"none\" stroke=\"#8c4517\" stroke-width=\"5\"/><circle cx=\"210\" cy=\"94\" r=\"11\" fill=\"none\" stroke=\"#205c9d\" stroke-width=\"2\"/><line x1=\"205\" y1=\"89\" x2=\"215\" y2=\"99\" stroke=\"#205c9d\" stroke-width=\"2\"/><line x1=\"205\" y1=\"99\" x2=\"215\" y2=\"89\" stroke=\"#205c9d\" stroke-width=\"2\"/><circle cx=\"170\" cy=\"94\" r=\"11\" fill=\"none\" stroke=\"#205c9d\" stroke-width=\"2\"/><line x1=\"165\" y1=\"89\" x2=\"175\" y2=\"99\" stroke=\"#205c9d\" stroke-width=\"2\"/><line x1=\"165\" y1=\"99\" x2=\"175\" y2=\"89\" stroke=\"#205c9d\" stroke-width=\"2\"/><circle cx=\"250\" cy=\"94\" r=\"11\" fill=\"none\" stroke=\"#205c9d\" stroke-width=\"2\"/><line x1=\"245\" y1=\"89\" x2=\"255\" y2=\"99\" stroke=\"#205c9d\" stroke-width=\"2\"/><line x1=\"245\" y1=\"99\" x2=\"255\" y2=\"89\" stroke=\"#205c9d\" stroke-width=\"2\"/><circle cx=\"210\" cy=\"54\" r=\"11\" fill=\"none\" stroke=\"#205c9d\" stroke-width=\"2\"/><line x1=\"205\" y1=\"49\" x2=\"215\" y2=\"59\" stroke=\"#205c9d\" stroke-width=\"2\"/><line x1=\"205\" y1=\"59\" x2=\"215\" y2=\"49\" stroke=\"#205c9d\" stroke-width=\"2\"/><circle cx=\"210\" cy=\"134\" r=\"11\" fill=\"none\" stroke=\"#205c9d\" stroke-width=\"2\"/><line x1=\"205\" y1=\"129\" x2=\"215\" y2=\"139\" stroke=\"#205c9d\" stroke-width=\"2\"/><line x1=\"205\" y1=\"139\" x2=\"215\" y2=\"129\" stroke=\"#205c9d\" stroke-width=\"2\"/></svg></span><p>Hur måste den inducerade strömmen gå för att motverka förändringen?</p>",
+    "t": "<p>En slinga av böjlig metalltråd ligger i ett konstant magnetfält som är riktat in i pappret. Slingan trycks ihop så att dess area minskar.</p><span class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"188\" viewBox=\"0 0 420 188\" role=\"img\" aria-label=\"Cirkelformad slinga i ett magnetfält som är riktat in i pappret. Fyra pilar visar att slingan trycks ihop.\"><title>Cirkelformad slinga i ett magnetfält som är riktat in i pappret. Fyra pilar visar att slingan trycks ihop.</title><circle cx=\"210\" cy=\"94\" r=\"58\" fill=\"none\" stroke=\"#8c4517\" stroke-width=\"5\"/><path d=\"M204 88L216 100M204 100L216 88\" stroke=\"#205c9d\" stroke-width=\"2.5\"/><path d=\"M174 88L186 100M174 100L186 88\" stroke=\"#205c9d\" stroke-width=\"2.5\"/><path d=\"M234 88L246 100M234 100L246 88\" stroke=\"#205c9d\" stroke-width=\"2.5\"/><path d=\"M204 58L216 70M204 70L216 58\" stroke=\"#205c9d\" stroke-width=\"2.5\"/><path d=\"M204 118L216 130M204 130L216 118\" stroke=\"#205c9d\" stroke-width=\"2.5\"/><path d=\"M210 8L210 22\" stroke=\"#7C3AED\" stroke-width=\"3\" fill=\"none\"/><path d=\"M210 32L204 21L216 21Z\" fill=\"#7C3AED\"/><path d=\"M210 180L210 166\" stroke=\"#7C3AED\" stroke-width=\"3\" fill=\"none\"/><path d=\"M210 156L204 167L216 167Z\" fill=\"#7C3AED\"/><path d=\"M124 94L138 94\" stroke=\"#7C3AED\" stroke-width=\"3\" fill=\"none\"/><path d=\"M148 94L137 88L137 100Z\" fill=\"#7C3AED\"/><path d=\"M296 94L282 94\" stroke=\"#7C3AED\" stroke-width=\"3\" fill=\"none\"/><path d=\"M272 94L283 88L283 100Z\" fill=\"#7C3AED\"/></svg></span><p>Åt vilket håll går strömmen medan arean minskar?</p>",
     "kgInstruktion": "Svara medurs eller moturs.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flödet in i pappret minskar</p></li><li><p class=\"facit-rubrik\">Lenz lag: strömmen motverkar flödesändringen</p><p>Strömmen skapar ett fält in i pappret.</p></li><li><p class=\"facit-rubrik\">Högerhandsregeln</p><p>Tummen pekar in i pappret längs slingans eget fält. Fingrarna böjer sig då medurs.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den inducerade strömmen går medurs.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mindre area ger mindre flöde: \\(\\Phi=BA\\)</p><p>Flödet in i pappret minskar, trots att fältet är konstant.</p></li><li><p class=\"facit-rubrik\">Lenz lag: strömmen motverkar flödesändringen</p><p>Strömmen skapar ett fält in i pappret.</p></li><li><p class=\"facit-rubrik\">Högerhandsregeln</p><p>Tummen pekar in i pappret längs slingans eget fält. Fingrarna böjer sig då medurs.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den inducerade strömmen går medurs.</p></div>",
     "familj": "Riktningen på inducerad ström",
     "familjNyckel": "induktion__riktningsfragor_inducerad_strom_enligt_lenz_lag",
     "formaga": [
@@ -34057,7 +34029,7 @@ window.BANK2 = [
     "självrättning": true,
     "svarFormat": "kort_text",
     "svarEnhet": null,
-    "ledtrad": "<p>Ökar eller minskar flödet genom slingan? Åt vilket håll måste slingans eget fält då peka?</p>",
+    "ledtrad": "<p>Vad händer med flödet genom slingan när arean minskar? Vilket fält motverkar den ändringen?</p>",
     "familjTidigare": [
       "Riktningsfrågor: inducerad ström enligt Lenz lag"
     ],
@@ -34072,8 +34044,8 @@ window.BANK2 = [
     "niva": "C",
     "typ": "avgöra inducerad strömriktning i ledarslinga",
     "poang": "(1/2/0)",
-    "t": "<p>En sluten ledarslinga ligger stilla i ett magnetfält som är riktat ut ur pappret och ökar i styrka.</p><span class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"188\" viewBox=\"0 0 420 188\" role=\"img\" aria-label=\"En sluten ledarslinga ligger stilla i ett magnetfält som är riktat ut ur pappret och ökar i styrka.\"><title>En sluten ledarslinga ligger stilla i ett magnetfält som är riktat ut ur pappret och ökar i styrka.</title><circle cx=\"210\" cy=\"94\" r=\"80\" fill=\"none\" stroke=\"#8c4517\" stroke-width=\"5\"/><circle cx=\"210\" cy=\"94\" r=\"11\" fill=\"none\" stroke=\"#205c9d\" stroke-width=\"2\"/><circle cx=\"210\" cy=\"94\" r=\"4\" fill=\"#205c9d\"/><circle cx=\"170\" cy=\"94\" r=\"11\" fill=\"none\" stroke=\"#205c9d\" stroke-width=\"2\"/><circle cx=\"170\" cy=\"94\" r=\"4\" fill=\"#205c9d\"/><circle cx=\"250\" cy=\"94\" r=\"11\" fill=\"none\" stroke=\"#205c9d\" stroke-width=\"2\"/><circle cx=\"250\" cy=\"94\" r=\"4\" fill=\"#205c9d\"/><circle cx=\"210\" cy=\"54\" r=\"11\" fill=\"none\" stroke=\"#205c9d\" stroke-width=\"2\"/><circle cx=\"210\" cy=\"54\" r=\"4\" fill=\"#205c9d\"/><circle cx=\"210\" cy=\"134\" r=\"11\" fill=\"none\" stroke=\"#205c9d\" stroke-width=\"2\"/><circle cx=\"210\" cy=\"134\" r=\"4\" fill=\"#205c9d\"/></svg></span><p>Går den inducerade strömmen medurs eller moturs?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flödet ut ur pappret ökar</p></li><li><p class=\"facit-rubrik\">Lenz lag: strömmen motverkar flödesändringen</p><p>Strömmen skapar ett fält in i pappret.</p></li><li><p class=\"facit-rubrik\">Högerhandsregeln</p><p>Tummen pekar in i pappret längs slingans eget fält. Fingrarna böjer sig då medurs.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den inducerade strömmen går medurs.</p></div>",
+    "t": "<p>En stavmagnet förs mot en sluten ledarslinga. Magnetens sydpol är vänd mot slingan. Figuren visar slingan från sidan.</p><span class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"188\" viewBox=\"0 0 420 188\" role=\"img\" aria-label=\"Stavmagnet med S närmast en slinga som ses från sidan. Magneten rör sig mot slingan.\"><title>Stavmagnet med S närmast en slinga som ses från sidan. Magneten rör sig mot slingan.</title><rect x=\"60\" y=\"74\" width=\"60\" height=\"40\" fill=\"#b74738\"/><text x=\"90\" y=\"101\" font-family=\"Arial,sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"white\">N</text><rect x=\"120\" y=\"74\" width=\"60\" height=\"40\" fill=\"#2b67a2\"/><text x=\"150\" y=\"101\" font-family=\"Arial,sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"white\">S</text><rect x=\"60\" y=\"74\" width=\"120\" height=\"40\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><ellipse cx=\"290\" cy=\"94\" rx=\"18\" ry=\"66\" fill=\"none\" stroke=\"#8c4517\" stroke-width=\"5\"/><path d=\"M95 52L140 52\" stroke=\"#7C3AED\" stroke-width=\"3\" fill=\"none\"/><path d=\"M150 52L139 46L139 58Z\" fill=\"#7C3AED\"/><text x=\"122\" y=\"40\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" font-style=\"italic\" fill=\"#243447\">v</text></svg></span><p>Åt vilket håll går den inducerade strömmen, sedd från magneten?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flödet genom slingan ökar när magneten närmar sig</p></li><li><p class=\"facit-rubrik\">Lenz lag: strömmen motverkar flödesändringen</p><p>Slingan stöter bort magneten. Sidan mot magneten blir därför en sydpol, där fältet går in i slingan, bort från magneten.</p></li><li><p class=\"facit-rubrik\">Högerhandsregeln</p><p>Tummen pekar bort från magneten. Sett från magneten böjer sig fingrarna då medurs.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den inducerade strömmen går medurs sedd från magneten.</p></div>",
     "familj": "Riktningen på inducerad ström",
     "familjNyckel": "induktion__riktningsfragor_inducerad_strom_enligt_lenz_lag",
     "formaga": [
@@ -34086,7 +34058,7 @@ window.BANK2 = [
     "självrättning": true,
     "svarFormat": "kort_text",
     "svarEnhet": null,
-    "ledtrad": "<p>Ökar eller minskar flödet genom slingan? Åt vilket håll måste slingans eget fält då peka?</p>",
+    "ledtrad": "<p>Vill slingan stöta bort magneten eller hålla kvar den? Vilken pol får då sidan närmast magneten?</p>",
     "familjTidigare": [
       "Riktningsfrågor: inducerad ström enligt Lenz lag"
     ],
@@ -34101,9 +34073,9 @@ window.BANK2 = [
     "niva": "C",
     "typ": "avgöra inducerad strömriktning i ledarslinga",
     "poang": "(1/2/0)",
-    "t": "<p>En sluten ledarslinga ligger stilla i ett magnetfält som är riktat ut ur pappret och minskar i styrka.</p><span class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"188\" viewBox=\"0 0 420 188\" role=\"img\" aria-label=\"En sluten ledarslinga ligger stilla i ett magnetfält som är riktat ut ur pappret och minskar i styrka.\"><title>En sluten ledarslinga ligger stilla i ett magnetfält som är riktat ut ur pappret och minskar i styrka.</title><circle cx=\"210\" cy=\"94\" r=\"80\" fill=\"none\" stroke=\"#8c4517\" stroke-width=\"5\"/><circle cx=\"210\" cy=\"94\" r=\"11\" fill=\"none\" stroke=\"#205c9d\" stroke-width=\"2\"/><circle cx=\"210\" cy=\"94\" r=\"4\" fill=\"#205c9d\"/><circle cx=\"170\" cy=\"94\" r=\"11\" fill=\"none\" stroke=\"#205c9d\" stroke-width=\"2\"/><circle cx=\"170\" cy=\"94\" r=\"4\" fill=\"#205c9d\"/><circle cx=\"250\" cy=\"94\" r=\"11\" fill=\"none\" stroke=\"#205c9d\" stroke-width=\"2\"/><circle cx=\"250\" cy=\"94\" r=\"4\" fill=\"#205c9d\"/><circle cx=\"210\" cy=\"54\" r=\"11\" fill=\"none\" stroke=\"#205c9d\" stroke-width=\"2\"/><circle cx=\"210\" cy=\"54\" r=\"4\" fill=\"#205c9d\"/><circle cx=\"210\" cy=\"134\" r=\"11\" fill=\"none\" stroke=\"#205c9d\" stroke-width=\"2\"/><circle cx=\"210\" cy=\"134\" r=\"4\" fill=\"#205c9d\"/></svg></span><p>Vilken riktning får den inducerade strömmen sedd framifrån?</p>",
+    "t": "<p>En ledarslinga dras ut ur ett område med ett homogent magnetfält som är riktat ut ur pappret.</p><span class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"188\" viewBox=\"0 0 420 188\" role=\"img\" aria-label=\"Rektangulär slinga som är delvis inne i ett område med magnetfält ut ur pappret. Slingan rör sig åt vänster, ut ur området.\"><title>Rektangulär slinga som är delvis inne i ett område med magnetfält ut ur pappret. Slingan rör sig åt vänster, ut ur området.</title><rect x=\"170\" y=\"14\" width=\"230\" height=\"160\" fill=\"#f5f8fc\" stroke=\"#205c9d\" stroke-width=\"1.5\" stroke-dasharray=\"6 5\"/><circle cx=\"195\" cy=\"34\" r=\"8\" fill=\"none\" stroke=\"#205c9d\" stroke-width=\"2\"/><circle cx=\"195\" cy=\"34\" r=\"3\" fill=\"#205c9d\"/><circle cx=\"195\" cy=\"74\" r=\"8\" fill=\"none\" stroke=\"#205c9d\" stroke-width=\"2\"/><circle cx=\"195\" cy=\"74\" r=\"3\" fill=\"#205c9d\"/><circle cx=\"195\" cy=\"114\" r=\"8\" fill=\"none\" stroke=\"#205c9d\" stroke-width=\"2\"/><circle cx=\"195\" cy=\"114\" r=\"3\" fill=\"#205c9d\"/><circle cx=\"195\" cy=\"154\" r=\"8\" fill=\"none\" stroke=\"#205c9d\" stroke-width=\"2\"/><circle cx=\"195\" cy=\"154\" r=\"3\" fill=\"#205c9d\"/><circle cx=\"240\" cy=\"34\" r=\"8\" fill=\"none\" stroke=\"#205c9d\" stroke-width=\"2\"/><circle cx=\"240\" cy=\"34\" r=\"3\" fill=\"#205c9d\"/><circle cx=\"240\" cy=\"74\" r=\"8\" fill=\"none\" stroke=\"#205c9d\" stroke-width=\"2\"/><circle cx=\"240\" cy=\"74\" r=\"3\" fill=\"#205c9d\"/><circle cx=\"240\" cy=\"114\" r=\"8\" fill=\"none\" stroke=\"#205c9d\" stroke-width=\"2\"/><circle cx=\"240\" cy=\"114\" r=\"3\" fill=\"#205c9d\"/><circle cx=\"240\" cy=\"154\" r=\"8\" fill=\"none\" stroke=\"#205c9d\" stroke-width=\"2\"/><circle cx=\"240\" cy=\"154\" r=\"3\" fill=\"#205c9d\"/><circle cx=\"285\" cy=\"34\" r=\"8\" fill=\"none\" stroke=\"#205c9d\" stroke-width=\"2\"/><circle cx=\"285\" cy=\"34\" r=\"3\" fill=\"#205c9d\"/><circle cx=\"285\" cy=\"74\" r=\"8\" fill=\"none\" stroke=\"#205c9d\" stroke-width=\"2\"/><circle cx=\"285\" cy=\"74\" r=\"3\" fill=\"#205c9d\"/><circle cx=\"285\" cy=\"114\" r=\"8\" fill=\"none\" stroke=\"#205c9d\" stroke-width=\"2\"/><circle cx=\"285\" cy=\"114\" r=\"3\" fill=\"#205c9d\"/><circle cx=\"285\" cy=\"154\" r=\"8\" fill=\"none\" stroke=\"#205c9d\" stroke-width=\"2\"/><circle cx=\"285\" cy=\"154\" r=\"3\" fill=\"#205c9d\"/><circle cx=\"330\" cy=\"34\" r=\"8\" fill=\"none\" stroke=\"#205c9d\" stroke-width=\"2\"/><circle cx=\"330\" cy=\"34\" r=\"3\" fill=\"#205c9d\"/><circle cx=\"330\" cy=\"74\" r=\"8\" fill=\"none\" stroke=\"#205c9d\" stroke-width=\"2\"/><circle cx=\"330\" cy=\"74\" r=\"3\" fill=\"#205c9d\"/><circle cx=\"330\" cy=\"114\" r=\"8\" fill=\"none\" stroke=\"#205c9d\" stroke-width=\"2\"/><circle cx=\"330\" cy=\"114\" r=\"3\" fill=\"#205c9d\"/><circle cx=\"330\" cy=\"154\" r=\"8\" fill=\"none\" stroke=\"#205c9d\" stroke-width=\"2\"/><circle cx=\"330\" cy=\"154\" r=\"3\" fill=\"#205c9d\"/><circle cx=\"375\" cy=\"34\" r=\"8\" fill=\"none\" stroke=\"#205c9d\" stroke-width=\"2\"/><circle cx=\"375\" cy=\"34\" r=\"3\" fill=\"#205c9d\"/><circle cx=\"375\" cy=\"74\" r=\"8\" fill=\"none\" stroke=\"#205c9d\" stroke-width=\"2\"/><circle cx=\"375\" cy=\"74\" r=\"3\" fill=\"#205c9d\"/><circle cx=\"375\" cy=\"114\" r=\"8\" fill=\"none\" stroke=\"#205c9d\" stroke-width=\"2\"/><circle cx=\"375\" cy=\"114\" r=\"3\" fill=\"#205c9d\"/><circle cx=\"375\" cy=\"154\" r=\"8\" fill=\"none\" stroke=\"#205c9d\" stroke-width=\"2\"/><circle cx=\"375\" cy=\"154\" r=\"3\" fill=\"#205c9d\"/><rect x=\"112\" y=\"54\" width=\"106\" height=\"80\" fill=\"none\" stroke=\"#8c4517\" stroke-width=\"5\"/><path d=\"M104 94L60 94\" stroke=\"#7C3AED\" stroke-width=\"3\" fill=\"none\"/><path d=\"M50 94L61 88L61 100Z\" fill=\"#7C3AED\"/><text x=\"78\" y=\"82\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" font-style=\"italic\" fill=\"#243447\">v</text></svg></span><p>Åt vilket håll går strömmen i slingan medan den är på väg ut?</p>",
     "kgInstruktion": "Svara medurs eller moturs.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flödet ut ur pappret minskar</p></li><li><p class=\"facit-rubrik\">Lenz lag: strömmen motverkar flödesändringen</p><p>Strömmen skapar ett fält ut ur pappret.</p></li><li><p class=\"facit-rubrik\">Högerhandsregeln</p><p>Tummen pekar ut ur pappret längs slingans eget fält. Fingrarna böjer sig då moturs.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den inducerade strömmen går moturs.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flödet ut ur pappret minskar</p><p>En allt mindre del av slingan ligger i fältet.</p></li><li><p class=\"facit-rubrik\">Lenz lag: strömmen motverkar flödesändringen</p><p>Strömmen skapar ett fält ut ur pappret.</p></li><li><p class=\"facit-rubrik\">Högerhandsregeln</p><p>Tummen pekar ut ur pappret längs slingans eget fält. Fingrarna böjer sig då moturs.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den inducerade strömmen går moturs.</p></div>",
     "familj": "Riktningen på inducerad ström",
     "familjNyckel": "induktion__riktningsfragor_inducerad_strom_enligt_lenz_lag",
     "formaga": [
@@ -34116,7 +34088,7 @@ window.BANK2 = [
     "självrättning": true,
     "svarFormat": "kort_text",
     "svarEnhet": null,
-    "ledtrad": "<p>Ökar eller minskar flödet genom slingan? Åt vilket håll måste slingans eget fält då peka?</p>",
+    "ledtrad": "<p>Hur ändras flödet genom slingan när den dras ut? Vilket fält motverkar den ändringen?</p>",
     "familjTidigare": [
       "Riktningsfrågor: inducerad ström enligt Lenz lag"
     ],
@@ -34131,9 +34103,9 @@ window.BANK2 = [
     "niva": "C",
     "typ": "avgöra inducerad strömriktning i ledarslinga",
     "poang": "(1/2/0)",
-    "t": "<p>En sluten ledarslinga ligger stilla i ett magnetfält som är riktat in i pappret och ökar i styrka.</p><span class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"188\" viewBox=\"0 0 420 188\" role=\"img\" aria-label=\"En sluten ledarslinga ligger stilla i ett magnetfält som är riktat in i pappret och ökar i styrka.\"><title>En sluten ledarslinga ligger stilla i ett magnetfält som är riktat in i pappret och ökar i styrka.</title><circle cx=\"210\" cy=\"94\" r=\"80\" fill=\"none\" stroke=\"#8c4517\" stroke-width=\"5\"/><circle cx=\"210\" cy=\"94\" r=\"11\" fill=\"none\" stroke=\"#205c9d\" stroke-width=\"2\"/><line x1=\"205\" y1=\"89\" x2=\"215\" y2=\"99\" stroke=\"#205c9d\" stroke-width=\"2\"/><line x1=\"205\" y1=\"99\" x2=\"215\" y2=\"89\" stroke=\"#205c9d\" stroke-width=\"2\"/><circle cx=\"170\" cy=\"94\" r=\"11\" fill=\"none\" stroke=\"#205c9d\" stroke-width=\"2\"/><line x1=\"165\" y1=\"89\" x2=\"175\" y2=\"99\" stroke=\"#205c9d\" stroke-width=\"2\"/><line x1=\"165\" y1=\"99\" x2=\"175\" y2=\"89\" stroke=\"#205c9d\" stroke-width=\"2\"/><circle cx=\"250\" cy=\"94\" r=\"11\" fill=\"none\" stroke=\"#205c9d\" stroke-width=\"2\"/><line x1=\"245\" y1=\"89\" x2=\"255\" y2=\"99\" stroke=\"#205c9d\" stroke-width=\"2\"/><line x1=\"245\" y1=\"99\" x2=\"255\" y2=\"89\" stroke=\"#205c9d\" stroke-width=\"2\"/><circle cx=\"210\" cy=\"54\" r=\"11\" fill=\"none\" stroke=\"#205c9d\" stroke-width=\"2\"/><line x1=\"205\" y1=\"49\" x2=\"215\" y2=\"59\" stroke=\"#205c9d\" stroke-width=\"2\"/><line x1=\"205\" y1=\"59\" x2=\"215\" y2=\"49\" stroke=\"#205c9d\" stroke-width=\"2\"/><circle cx=\"210\" cy=\"134\" r=\"11\" fill=\"none\" stroke=\"#205c9d\" stroke-width=\"2\"/><line x1=\"205\" y1=\"129\" x2=\"215\" y2=\"139\" stroke=\"#205c9d\" stroke-width=\"2\"/><line x1=\"205\" y1=\"139\" x2=\"215\" y2=\"129\" stroke=\"#205c9d\" stroke-width=\"2\"/></svg></span><p>Hur måste den inducerade strömmen gå för att motverka förändringen?</p>",
+    "t": "<p>En stavmagnet förs mot en sluten ledarslinga. Magnetens nordpol är vänd mot slingan. Figuren visar slingan från sidan.</p><span class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"188\" viewBox=\"0 0 420 188\" role=\"img\" aria-label=\"Stavmagnet med N närmast en slinga som ses från sidan. Magneten rör sig mot slingan.\"><title>Stavmagnet med N närmast en slinga som ses från sidan. Magneten rör sig mot slingan.</title><rect x=\"60\" y=\"74\" width=\"60\" height=\"40\" fill=\"#2b67a2\"/><text x=\"90\" y=\"101\" font-family=\"Arial,sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"white\">S</text><rect x=\"120\" y=\"74\" width=\"60\" height=\"40\" fill=\"#b74738\"/><text x=\"150\" y=\"101\" font-family=\"Arial,sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"white\">N</text><rect x=\"60\" y=\"74\" width=\"120\" height=\"40\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><ellipse cx=\"290\" cy=\"94\" rx=\"18\" ry=\"66\" fill=\"none\" stroke=\"#8c4517\" stroke-width=\"5\"/><path d=\"M95 52L140 52\" stroke=\"#7C3AED\" stroke-width=\"3\" fill=\"none\"/><path d=\"M150 52L139 46L139 58Z\" fill=\"#7C3AED\"/><text x=\"122\" y=\"40\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" font-style=\"italic\" fill=\"#243447\">v</text></svg></span><p>Åt vilket håll går den inducerade strömmen, sedd från magneten?</p>",
     "kgInstruktion": "Svara medurs eller moturs.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flödet in i pappret ökar</p></li><li><p class=\"facit-rubrik\">Lenz lag: strömmen motverkar flödesändringen</p><p>Strömmen skapar ett fält ut ur pappret.</p></li><li><p class=\"facit-rubrik\">Högerhandsregeln</p><p>Tummen pekar ut ur pappret längs slingans eget fält. Fingrarna böjer sig då moturs.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den inducerade strömmen går moturs.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flödet genom slingan ökar när magneten närmar sig</p></li><li><p class=\"facit-rubrik\">Lenz lag: strömmen motverkar flödesändringen</p><p>Slingan stöter bort magneten. Sidan mot magneten blir därför en nordpol, där fältet går ut ur slingan, mot magneten.</p></li><li><p class=\"facit-rubrik\">Högerhandsregeln</p><p>Tummen pekar mot magneten. Sett från magneten böjer sig fingrarna då moturs.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den inducerade strömmen går moturs sedd från magneten.</p></div>",
     "familj": "Riktningen på inducerad ström",
     "familjNyckel": "induktion__riktningsfragor_inducerad_strom_enligt_lenz_lag",
     "formaga": [
@@ -34146,7 +34118,7 @@ window.BANK2 = [
     "självrättning": true,
     "svarFormat": "kort_text",
     "svarEnhet": null,
-    "ledtrad": "<p>Ökar eller minskar flödet genom slingan? Åt vilket håll måste slingans eget fält då peka?</p>",
+    "ledtrad": "<p>Vill slingan stöta bort magneten eller hålla kvar den? Vilken pol får då sidan närmast magneten?</p>",
     "familjTidigare": [
       "Riktningsfrågor: inducerad ström enligt Lenz lag"
     ],
@@ -34334,7 +34306,7 @@ window.BANK2 = [
     "niva": "E",
     "typ": "avgöra kompassens riktning nära stångmagnet",
     "poang": "(2/0/0)",
-    "t": "<p>Figuren visar en stavmagnet och en kompass i P ovanifrån. Magneten har N till vänster och S till höger. Kompassen ligger till höger om S.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 95 480 120\" role=\"img\" aria-label=\"Stavmagnet och kompass i P, sedda ovanifrån. Kompassen visas utan nål.\" style=\"width:100%;max-width:480px\"><rect width=\"480\" height=\"345\" fill=\"white\"/><rect x=\"160\" y=\"135\" width=\"80\" height=\"40\" rx=\"0\" fill=\"#b74738\" stroke=\"none\" stroke-width=\"2\"/><rect x=\"240\" y=\"135\" width=\"80\" height=\"40\" rx=\"0\" fill=\"#2b67a2\" stroke=\"none\" stroke-width=\"2\"/><rect x=\"160\" y=\"135\" width=\"160\" height=\"40\" rx=\"0\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"200\" y=\"163\" font-family=\"Arial,sans-serif\" font-size=\"22\" text-anchor=\"middle\" fill=\"white\">N</text><text x=\"280\" y=\"163\" font-family=\"Arial,sans-serif\" font-size=\"22\" text-anchor=\"middle\" fill=\"white\">S</text><circle cx=\"375\" cy=\"155\" r=\"23\" fill=\"#f5f8fc\" stroke=\"#243447\" stroke-width=\"2\"/><circle cx=\"375\" cy=\"155\" r=\"2\" fill=\"#243447\" stroke=\"#243447\" stroke-width=\"2\"/><path d=\"M375.0 140.96L375 137\" fill=\"none\" stroke=\"#243447\" stroke-width=\"1.5\"/><path d=\"M375.0 169.04L375 173\" fill=\"none\" stroke=\"#243447\" stroke-width=\"1.5\"/><path d=\"M360.96 155.0L357 155\" fill=\"none\" stroke=\"#243447\" stroke-width=\"1.5\"/><path d=\"M389.04 155.0L393 155\" fill=\"none\" stroke=\"#243447\" stroke-width=\"1.5\"/><text x=\"407\" y=\"161\" font-family=\"Arial,sans-serif\" font-size=\"19\" text-anchor=\"start\" fill=\"#243447\">P</text></svg></span><p>Åt vilket håll i bilden pekar kompassnålens nordände? Bortse från jordens magnetfält.</p>",
+    "t": "<p>En stavmagnet och en kompass ligger på ett bord. Figuren visar dem ovanifrån.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 95 480 120\" role=\"img\" aria-label=\"Stavmagnet med N till vänster och S till höger. Till höger om magneten ligger en kompass i P, ritad utan nål.\" style=\"width:100%;max-width:480px\"><rect width=\"480\" height=\"345\" fill=\"white\"/><rect x=\"160\" y=\"135\" width=\"80\" height=\"40\" rx=\"0\" fill=\"#b74738\" stroke=\"none\" stroke-width=\"2\"/><rect x=\"240\" y=\"135\" width=\"80\" height=\"40\" rx=\"0\" fill=\"#2b67a2\" stroke=\"none\" stroke-width=\"2\"/><rect x=\"160\" y=\"135\" width=\"160\" height=\"40\" rx=\"0\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"200\" y=\"163\" font-family=\"Arial,sans-serif\" font-size=\"22\" text-anchor=\"middle\" fill=\"white\">N</text><text x=\"280\" y=\"163\" font-family=\"Arial,sans-serif\" font-size=\"22\" text-anchor=\"middle\" fill=\"white\">S</text><circle cx=\"375\" cy=\"155\" r=\"23\" fill=\"#f5f8fc\" stroke=\"#243447\" stroke-width=\"2\"/><circle cx=\"375\" cy=\"155\" r=\"2\" fill=\"#243447\" stroke=\"#243447\" stroke-width=\"2\"/><path d=\"M375.0 140.96L375 137\" fill=\"none\" stroke=\"#243447\" stroke-width=\"1.5\"/><path d=\"M375.0 169.04L375 173\" fill=\"none\" stroke=\"#243447\" stroke-width=\"1.5\"/><path d=\"M360.96 155.0L357 155\" fill=\"none\" stroke=\"#243447\" stroke-width=\"1.5\"/><path d=\"M389.04 155.0L393 155\" fill=\"none\" stroke=\"#243447\" stroke-width=\"1.5\"/><text x=\"407\" y=\"161\" font-family=\"Arial,sans-serif\" font-size=\"19\" text-anchor=\"start\" fill=\"#243447\">P</text></svg></span><p>Åt vilket håll pekar kompassnålens nordände? Bortse från jordens magnetfält.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fältet utanför en stavmagnet går från N till S</p><p>Till höger om sydpolen går fältet in mot magneten.</p></li><li><p class=\"facit-rubrik\">Nordänden pekar i fältets riktning</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kompassnålens nordände pekar åt vänster.</p></div>",
     "familj": "Magneter och kompass",
     "familjNyckel": "jordens_magnetfalt__jordens_magnetfalt_och_kompass",
@@ -34395,7 +34367,7 @@ window.BANK2 = [
     "niva": "E",
     "typ": "avgöra kompassens riktning nära stångmagnet",
     "poang": "(2/0/0)",
-    "t": "<p>Figuren visar en stavmagnet och en kompass i P ovanifrån. Magneten har N till vänster och S till höger. Kompassen ligger mitt ovanför magneten i bilden.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 10 480 190\" role=\"img\" aria-label=\"Stavmagnet och kompass i P, sedda ovanifrån. Kompassen visas utan nål.\" style=\"width:100%;max-width:480px\"><rect width=\"480\" height=\"345\" fill=\"white\"/><rect x=\"160\" y=\"135\" width=\"80\" height=\"40\" rx=\"0\" fill=\"#b74738\" stroke=\"none\" stroke-width=\"2\"/><rect x=\"240\" y=\"135\" width=\"80\" height=\"40\" rx=\"0\" fill=\"#2b67a2\" stroke=\"none\" stroke-width=\"2\"/><rect x=\"160\" y=\"135\" width=\"160\" height=\"40\" rx=\"0\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"200\" y=\"163\" font-family=\"Arial,sans-serif\" font-size=\"22\" text-anchor=\"middle\" fill=\"white\">N</text><text x=\"280\" y=\"163\" font-family=\"Arial,sans-serif\" font-size=\"22\" text-anchor=\"middle\" fill=\"white\">S</text><circle cx=\"240\" cy=\"55\" r=\"23\" fill=\"#f5f8fc\" stroke=\"#243447\" stroke-width=\"2\"/><circle cx=\"240\" cy=\"55\" r=\"2\" fill=\"#243447\" stroke=\"#243447\" stroke-width=\"2\"/><path d=\"M240.0 40.96L240 37\" fill=\"none\" stroke=\"#243447\" stroke-width=\"1.5\"/><path d=\"M240.0 69.04L240 73\" fill=\"none\" stroke=\"#243447\" stroke-width=\"1.5\"/><path d=\"M225.96 55.0L222 55\" fill=\"none\" stroke=\"#243447\" stroke-width=\"1.5\"/><path d=\"M254.04 55.0L258 55\" fill=\"none\" stroke=\"#243447\" stroke-width=\"1.5\"/><text x=\"272\" y=\"61\" font-family=\"Arial,sans-serif\" font-size=\"19\" text-anchor=\"start\" fill=\"#243447\">P</text></svg></span><p>Åt vilket håll i bilden pekar kompassnålens nordände? Bortse från jordens magnetfält.</p>",
+    "t": "<p>En kompass ställs intill en stavmagnet, i punkten P. Figuren visar magneten ovanifrån.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 10 480 190\" role=\"img\" aria-label=\"Stavmagnet med N till vänster och S till höger. Mitt ovanför magneten i bilden ligger en kompass i P, ritad utan nål.\" style=\"width:100%;max-width:480px\"><rect width=\"480\" height=\"345\" fill=\"white\"/><rect x=\"160\" y=\"135\" width=\"80\" height=\"40\" rx=\"0\" fill=\"#b74738\" stroke=\"none\" stroke-width=\"2\"/><rect x=\"240\" y=\"135\" width=\"80\" height=\"40\" rx=\"0\" fill=\"#2b67a2\" stroke=\"none\" stroke-width=\"2\"/><rect x=\"160\" y=\"135\" width=\"160\" height=\"40\" rx=\"0\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"200\" y=\"163\" font-family=\"Arial,sans-serif\" font-size=\"22\" text-anchor=\"middle\" fill=\"white\">N</text><text x=\"280\" y=\"163\" font-family=\"Arial,sans-serif\" font-size=\"22\" text-anchor=\"middle\" fill=\"white\">S</text><circle cx=\"240\" cy=\"55\" r=\"23\" fill=\"#f5f8fc\" stroke=\"#243447\" stroke-width=\"2\"/><circle cx=\"240\" cy=\"55\" r=\"2\" fill=\"#243447\" stroke=\"#243447\" stroke-width=\"2\"/><path d=\"M240.0 40.96L240 37\" fill=\"none\" stroke=\"#243447\" stroke-width=\"1.5\"/><path d=\"M240.0 69.04L240 73\" fill=\"none\" stroke=\"#243447\" stroke-width=\"1.5\"/><path d=\"M225.96 55.0L222 55\" fill=\"none\" stroke=\"#243447\" stroke-width=\"1.5\"/><path d=\"M254.04 55.0L258 55\" fill=\"none\" stroke=\"#243447\" stroke-width=\"1.5\"/><text x=\"272\" y=\"61\" font-family=\"Arial,sans-serif\" font-size=\"19\" text-anchor=\"start\" fill=\"#243447\">P</text></svg></span><p>Hur riktar nålens nordände in sig i bilden? Bortse från jordens magnetfält.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fältet utanför en stavmagnet går från N till S</p><p>Mitt ovanför magneten går fältet från den vänstra nordpolen mot den högra sydpolen.</p></li><li><p class=\"facit-rubrik\">Nordänden pekar i fältets riktning</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kompassnålens nordände pekar åt höger.</p></div>",
     "familj": "Magneter och kompass",
     "familjNyckel": "jordens_magnetfalt__jordens_magnetfalt_och_kompass",
@@ -34502,8 +34474,8 @@ window.BANK2 = [
     "niva": "E",
     "typ": "avgöra kompassens riktning nära stångmagnet",
     "poang": "(2/0/0)",
-    "t": "<p>Figuren visar en stavmagnet och en kompass i P ovanifrån. Magneten har S till vänster och N till höger. Kompassen ligger till vänster om S.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 95 480 120\" role=\"img\" aria-label=\"Stavmagnet och kompass i P, sedda ovanifrån. Kompassen visas utan nål.\" style=\"width:100%;max-width:480px\"><rect width=\"480\" height=\"345\" fill=\"white\"/><rect x=\"160\" y=\"135\" width=\"80\" height=\"40\" rx=\"0\" fill=\"#2b67a2\" stroke=\"none\" stroke-width=\"2\"/><rect x=\"240\" y=\"135\" width=\"80\" height=\"40\" rx=\"0\" fill=\"#b74738\" stroke=\"none\" stroke-width=\"2\"/><rect x=\"160\" y=\"135\" width=\"160\" height=\"40\" rx=\"0\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"200\" y=\"163\" font-family=\"Arial,sans-serif\" font-size=\"22\" text-anchor=\"middle\" fill=\"white\">S</text><text x=\"280\" y=\"163\" font-family=\"Arial,sans-serif\" font-size=\"22\" text-anchor=\"middle\" fill=\"white\">N</text><circle cx=\"105\" cy=\"155\" r=\"23\" fill=\"#f5f8fc\" stroke=\"#243447\" stroke-width=\"2\"/><circle cx=\"105\" cy=\"155\" r=\"2\" fill=\"#243447\" stroke=\"#243447\" stroke-width=\"2\"/><path d=\"M105.0 140.96L105 137\" fill=\"none\" stroke=\"#243447\" stroke-width=\"1.5\"/><path d=\"M105.0 169.04L105 173\" fill=\"none\" stroke=\"#243447\" stroke-width=\"1.5\"/><path d=\"M90.96 155.0L87 155\" fill=\"none\" stroke=\"#243447\" stroke-width=\"1.5\"/><path d=\"M119.04 155.0L123 155\" fill=\"none\" stroke=\"#243447\" stroke-width=\"1.5\"/><text x=\"137\" y=\"161\" font-family=\"Arial,sans-serif\" font-size=\"19\" text-anchor=\"start\" fill=\"#243447\">P</text></svg></span><p>Åt vilket håll i bilden pekar kompassnålens nordände? Bortse från jordens magnetfält.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fältet utanför en stavmagnet går från N till S</p><p>Till vänster om sydpolen går fältet in mot magneten.</p></li><li><p class=\"facit-rubrik\">Nordänden pekar i fältets riktning</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kompassnålens nordände pekar åt höger.</p></div>",
+    "t": "<p>Figuren visar en stavmagnet och en kompass i P ovanifrån. Alva säger att kompassnålens nordände pekar bort från magneten, åt vänster.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 95 480 120\" role=\"img\" aria-label=\"Stavmagnet med S till vänster och N till höger. Till vänster om magneten ligger en kompass i P, ritad utan nål.\" style=\"width:100%;max-width:480px\"><rect width=\"480\" height=\"345\" fill=\"white\"/><rect x=\"160\" y=\"135\" width=\"80\" height=\"40\" fill=\"#2b67a2\"/><rect x=\"240\" y=\"135\" width=\"80\" height=\"40\" fill=\"#b74738\"/><rect x=\"160\" y=\"135\" width=\"160\" height=\"40\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"200\" y=\"163\" font-family=\"Arial,sans-serif\" font-size=\"22\" text-anchor=\"middle\" fill=\"white\">S</text><text x=\"280\" y=\"163\" font-family=\"Arial,sans-serif\" font-size=\"22\" text-anchor=\"middle\" fill=\"white\">N</text><circle cx=\"90\" cy=\"155\" r=\"23\" fill=\"#f5f8fc\" stroke=\"#243447\" stroke-width=\"2\"/><circle cx=\"90\" cy=\"155\" r=\"3\" fill=\"#243447\"/><path d=\"M90 141L90 137\" fill=\"none\" stroke=\"#243447\" stroke-width=\"1.5\"/><path d=\"M90 169L90 173\" fill=\"none\" stroke=\"#243447\" stroke-width=\"1.5\"/><path d=\"M76 155L72 155\" fill=\"none\" stroke=\"#243447\" stroke-width=\"1.5\"/><path d=\"M104 155L108 155\" fill=\"none\" stroke=\"#243447\" stroke-width=\"1.5\"/><text x=\"122\" y=\"161\" font-family=\"Arial,sans-serif\" font-size=\"19\" text-anchor=\"start\" fill=\"#243447\">P</text></svg></span><p>Har Alva rätt? Bortse från jordens magnetfält.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fältet utanför en stavmagnet går från N till S</p><p>Kompassen ligger bredvid S. Där går fältet in mot magneten.</p></li><li><p class=\"facit-rubrik\">Nordänden pekar i fältets riktning</p><p>Alvas svar hade stämt om N hade legat närmast kompassen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, nordänden pekar åt höger, mot magneten.</p></div>",
     "familj": "Magneter och kompass",
     "familjNyckel": "jordens_magnetfalt__jordens_magnetfalt_och_kompass",
     "formaga": [
@@ -34515,7 +34487,7 @@ window.BANK2 = [
     "tolerans": null,
     "självrättning": true,
     "familjNyckelTidigare": "jordens_magnetfalt__riktningsfragor_kompass_vid_stangmagnet",
-    "ledtrad": "<p>Hur går fältet utanför en stavmagnet? Åt vilket håll går det i punkten P?</p>",
+    "ledtrad": "<p>Vilken pol ligger närmast kompassen? Går fältet ut från den polen eller in mot den?</p>",
     "familjTidigare": [
       "Jordens magnetfält och kompass"
     ],
@@ -34525,34 +34497,24 @@ window.BANK2 = [
     "arbetsinsats": 1,
     "alternativ": [
       {
-        "txt": "höger",
+        "txt": "Ja, den pekar åt vänster",
+        "ratt": false,
+        "kommentar": "Fältet går bort från magneten vid N, men kompassen ligger vid S."
+      },
+      {
+        "txt": "Nej, den pekar åt höger",
         "ratt": true,
         "kommentar": "Fältet går in mot sydpolen, som ligger till höger om kompassen."
       },
       {
-        "txt": "vänster",
-        "ratt": false,
-        "kommentar": "Fältlinjerna går in i sydpolen, så bortom S pekar fältet mot magneten."
-      },
-      {
-        "txt": "uppåt",
+        "txt": "Nej, den pekar uppåt",
         "ratt": false,
         "kommentar": "P ligger på magnetens axel, så fältet pekar längs axeln."
       },
       {
-        "txt": "nedåt",
+        "txt": "Nej, den pekar nedåt",
         "ratt": false,
-        "kommentar": "P ligger på magnetens axel, så fältet pekar längs axeln."
-      },
-      {
-        "txt": "in i bilden",
-        "ratt": false,
-        "kommentar": "Kompassen ligger i bildens plan och pekar längs fältet där."
-      },
-      {
-        "txt": "ut ur bilden",
-        "ratt": false,
-        "kommentar": "Kompassen ligger i bildens plan och pekar längs fältet där."
+        "kommentar": "I P går fältet längs magnetens axel, inte vinkelrätt mot den."
       }
     ]
   },
@@ -34563,8 +34525,8 @@ window.BANK2 = [
     "niva": "E",
     "typ": "avgöra kompassens riktning nära stångmagnet",
     "poang": "(2/0/0)",
-    "t": "<p>Figuren visar en stavmagnet och en kompass i P ovanifrån. Magneten har S till vänster och N till höger. Kompassen ligger till höger om N.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 95 480 120\" role=\"img\" aria-label=\"Stavmagnet och kompass i P, sedda ovanifrån. Kompassen visas utan nål.\" style=\"width:100%;max-width:480px\"><rect width=\"480\" height=\"345\" fill=\"white\"/><rect x=\"160\" y=\"135\" width=\"80\" height=\"40\" rx=\"0\" fill=\"#2b67a2\" stroke=\"none\" stroke-width=\"2\"/><rect x=\"240\" y=\"135\" width=\"80\" height=\"40\" rx=\"0\" fill=\"#b74738\" stroke=\"none\" stroke-width=\"2\"/><rect x=\"160\" y=\"135\" width=\"160\" height=\"40\" rx=\"0\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"200\" y=\"163\" font-family=\"Arial,sans-serif\" font-size=\"22\" text-anchor=\"middle\" fill=\"white\">S</text><text x=\"280\" y=\"163\" font-family=\"Arial,sans-serif\" font-size=\"22\" text-anchor=\"middle\" fill=\"white\">N</text><circle cx=\"375\" cy=\"155\" r=\"23\" fill=\"#f5f8fc\" stroke=\"#243447\" stroke-width=\"2\"/><circle cx=\"375\" cy=\"155\" r=\"2\" fill=\"#243447\" stroke=\"#243447\" stroke-width=\"2\"/><path d=\"M375.0 140.96L375 137\" fill=\"none\" stroke=\"#243447\" stroke-width=\"1.5\"/><path d=\"M375.0 169.04L375 173\" fill=\"none\" stroke=\"#243447\" stroke-width=\"1.5\"/><path d=\"M360.96 155.0L357 155\" fill=\"none\" stroke=\"#243447\" stroke-width=\"1.5\"/><path d=\"M389.04 155.0L393 155\" fill=\"none\" stroke=\"#243447\" stroke-width=\"1.5\"/><text x=\"407\" y=\"161\" font-family=\"Arial,sans-serif\" font-size=\"19\" text-anchor=\"start\" fill=\"#243447\">P</text></svg></span><p>Åt vilket håll i bilden pekar kompassnålens nordände? Bortse från jordens magnetfält.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fältet utanför en stavmagnet går från N till S</p><p>Till höger om nordpolen går fältet ut från magneten.</p></li><li><p class=\"facit-rubrik\">Nordänden pekar i fältets riktning</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kompassnålens nordände pekar åt höger.</p></div>",
+    "t": "<p>Figuren visar en stavmagnet och en kompass i P ovanifrån. Nålens röda ände är nordänden. Magneten vänds sedan så att N och S byter plats.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 95 480 120\" role=\"img\" aria-label=\"Stavmagnet med S till vänster och N till höger. Till höger om magneten ligger en kompass i P. Nålens röda ände pekar åt höger.\" style=\"width:100%;max-width:480px\"><rect width=\"480\" height=\"345\" fill=\"white\"/><rect x=\"160\" y=\"135\" width=\"80\" height=\"40\" fill=\"#2b67a2\"/><rect x=\"240\" y=\"135\" width=\"80\" height=\"40\" fill=\"#b74738\"/><rect x=\"160\" y=\"135\" width=\"160\" height=\"40\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"200\" y=\"163\" font-family=\"Arial,sans-serif\" font-size=\"22\" text-anchor=\"middle\" fill=\"white\">S</text><text x=\"280\" y=\"163\" font-family=\"Arial,sans-serif\" font-size=\"22\" text-anchor=\"middle\" fill=\"white\">N</text><circle cx=\"375\" cy=\"155\" r=\"23\" fill=\"#f5f8fc\" stroke=\"#243447\" stroke-width=\"2\"/><path d=\"M375 150L360 155L375 160Z\" fill=\"#ffffff\" stroke=\"#243447\" stroke-width=\"1.5\"/><path d=\"M375 150L390 155L375 160Z\" fill=\"#b74738\" stroke=\"#243447\" stroke-width=\"1.5\"/><text x=\"407\" y=\"161\" font-family=\"Arial,sans-serif\" font-size=\"19\" text-anchor=\"start\" fill=\"#243447\">P</text></svg></span><p>Åt vilket håll pekar nordänden när magneten har vänts? Bortse från jordens magnetfält.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Efter vändningen ligger S närmast kompassen</p><p>Fältet utanför en stavmagnet går från N till S. Vid S går det in mot magneten.</p></li><li><p class=\"facit-rubrik\">Nordänden pekar i fältets riktning</p><p>Magneten ligger till vänster om P, så nålen vänder ett halvt varv.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nordänden pekar åt vänster.</p></div>",
     "familj": "Magneter och kompass",
     "familjNyckel": "jordens_magnetfalt__jordens_magnetfalt_och_kompass",
     "formaga": [
@@ -34576,7 +34538,7 @@ window.BANK2 = [
     "tolerans": null,
     "självrättning": true,
     "familjNyckelTidigare": "jordens_magnetfalt__riktningsfragor_kompass_vid_stangmagnet",
-    "ledtrad": "<p>Hur går fältet utanför en stavmagnet? Åt vilket håll går det i punkten P?</p>",
+    "ledtrad": "<p>Vilken pol ligger närmast kompassen när magneten har vänts? Hur går fältet vid den polen?</p>",
     "familjTidigare": [
       "Jordens magnetfält och kompass"
     ],
@@ -34587,33 +34549,23 @@ window.BANK2 = [
     "alternativ": [
       {
         "txt": "höger",
-        "ratt": true,
-        "kommentar": "Fältet går ut från nordpolen och fortsätter åt höger."
+        "ratt": false,
+        "kommentar": "Så pekar nålen före vändningen, när N ligger närmast kompassen."
       },
       {
         "txt": "vänster",
-        "ratt": false,
-        "kommentar": "Fältlinjerna går ut från nordpolen, så bortom N pekar fältet bort från magneten."
+        "ratt": true,
+        "kommentar": "S ligger nu närmast kompassen, och fältet går in mot S."
       },
       {
         "txt": "uppåt",
         "ratt": false,
-        "kommentar": "P ligger på magnetens axel, så fältet pekar längs axeln."
+        "kommentar": "P ligger på magnetens axel även efter vändningen, så fältet pekar längs axeln."
       },
       {
         "txt": "nedåt",
         "ratt": false,
-        "kommentar": "P ligger på magnetens axel, så fältet pekar längs axeln."
-      },
-      {
-        "txt": "in i bilden",
-        "ratt": false,
-        "kommentar": "Kompassen ligger i bildens plan och pekar längs fältet där."
-      },
-      {
-        "txt": "ut ur bilden",
-        "ratt": false,
-        "kommentar": "Kompassen ligger i bildens plan och pekar längs fältet där."
+        "kommentar": "Fältet i P är parallellt med magneten, både före och efter vändningen."
       }
     ]
   },
@@ -34624,8 +34576,8 @@ window.BANK2 = [
     "niva": "E",
     "typ": "avgöra kompassens riktning nära stångmagnet",
     "poang": "(2/0/0)",
-    "t": "<p>Figuren visar en stavmagnet och en kompass i P ovanifrån. Magneten har S till vänster och N till höger. Kompassen ligger mitt ovanför magneten i bilden.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 10 480 190\" role=\"img\" aria-label=\"Stavmagnet och kompass i P, sedda ovanifrån. Kompassen visas utan nål.\" style=\"width:100%;max-width:480px\"><rect width=\"480\" height=\"345\" fill=\"white\"/><rect x=\"160\" y=\"135\" width=\"80\" height=\"40\" rx=\"0\" fill=\"#2b67a2\" stroke=\"none\" stroke-width=\"2\"/><rect x=\"240\" y=\"135\" width=\"80\" height=\"40\" rx=\"0\" fill=\"#b74738\" stroke=\"none\" stroke-width=\"2\"/><rect x=\"160\" y=\"135\" width=\"160\" height=\"40\" rx=\"0\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"200\" y=\"163\" font-family=\"Arial,sans-serif\" font-size=\"22\" text-anchor=\"middle\" fill=\"white\">S</text><text x=\"280\" y=\"163\" font-family=\"Arial,sans-serif\" font-size=\"22\" text-anchor=\"middle\" fill=\"white\">N</text><circle cx=\"240\" cy=\"55\" r=\"23\" fill=\"#f5f8fc\" stroke=\"#243447\" stroke-width=\"2\"/><circle cx=\"240\" cy=\"55\" r=\"2\" fill=\"#243447\" stroke=\"#243447\" stroke-width=\"2\"/><path d=\"M240.0 40.96L240 37\" fill=\"none\" stroke=\"#243447\" stroke-width=\"1.5\"/><path d=\"M240.0 69.04L240 73\" fill=\"none\" stroke=\"#243447\" stroke-width=\"1.5\"/><path d=\"M225.96 55.0L222 55\" fill=\"none\" stroke=\"#243447\" stroke-width=\"1.5\"/><path d=\"M254.04 55.0L258 55\" fill=\"none\" stroke=\"#243447\" stroke-width=\"1.5\"/><text x=\"272\" y=\"61\" font-family=\"Arial,sans-serif\" font-size=\"19\" text-anchor=\"start\" fill=\"#243447\">P</text></svg></span><p>Åt vilket håll i bilden pekar kompassnålens nordände? Bortse från jordens magnetfält.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fältet utanför en stavmagnet går från N till S</p><p>Mitt ovanför magneten går fältet från den högra nordpolen mot den vänstra sydpolen.</p></li><li><p class=\"facit-rubrik\">Nordänden pekar i fältets riktning</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kompassnålens nordände pekar åt vänster.</p></div>",
+    "t": "<p>En kompass ligger först i P och flyttas sedan till Q. Figuren visar stavmagneten ovanifrån.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 45 480 220\" role=\"img\" aria-label=\"Stavmagnet med S till vänster och N till höger. Punkten P ligger mitt ovanför magneten i bilden och Q mitt nedanför.\" style=\"width:100%;max-width:480px\"><rect width=\"480\" height=\"345\" fill=\"white\"/><rect x=\"160\" y=\"135\" width=\"80\" height=\"40\" fill=\"#2b67a2\"/><rect x=\"240\" y=\"135\" width=\"80\" height=\"40\" fill=\"#b74738\"/><rect x=\"160\" y=\"135\" width=\"160\" height=\"40\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"200\" y=\"163\" font-family=\"Arial,sans-serif\" font-size=\"22\" text-anchor=\"middle\" fill=\"white\">S</text><text x=\"280\" y=\"163\" font-family=\"Arial,sans-serif\" font-size=\"22\" text-anchor=\"middle\" fill=\"white\">N</text><circle cx=\"240\" cy=\"85\" r=\"23\" fill=\"#f5f8fc\" stroke=\"#243447\" stroke-width=\"2\"/><circle cx=\"240\" cy=\"85\" r=\"3\" fill=\"#243447\"/><path d=\"M240 71L240 67\" fill=\"none\" stroke=\"#243447\" stroke-width=\"1.5\"/><path d=\"M240 99L240 103\" fill=\"none\" stroke=\"#243447\" stroke-width=\"1.5\"/><path d=\"M226 85L222 85\" fill=\"none\" stroke=\"#243447\" stroke-width=\"1.5\"/><path d=\"M254 85L258 85\" fill=\"none\" stroke=\"#243447\" stroke-width=\"1.5\"/><text x=\"272\" y=\"91\" font-family=\"Arial,sans-serif\" font-size=\"19\" text-anchor=\"start\" fill=\"#243447\">P</text><circle cx=\"240\" cy=\"225\" r=\"23\" fill=\"#f5f8fc\" stroke=\"#243447\" stroke-width=\"2\"/><circle cx=\"240\" cy=\"225\" r=\"3\" fill=\"#243447\"/><path d=\"M240 211L240 207\" fill=\"none\" stroke=\"#243447\" stroke-width=\"1.5\"/><path d=\"M240 239L240 243\" fill=\"none\" stroke=\"#243447\" stroke-width=\"1.5\"/><path d=\"M226 225L222 225\" fill=\"none\" stroke=\"#243447\" stroke-width=\"1.5\"/><path d=\"M254 225L258 225\" fill=\"none\" stroke=\"#243447\" stroke-width=\"1.5\"/><text x=\"272\" y=\"231\" font-family=\"Arial,sans-serif\" font-size=\"19\" text-anchor=\"start\" fill=\"#243447\">Q</text></svg></span><p>Åt vilket håll i bilden pekar nålens nordände i de två punkterna? Bortse från jordens magnetfält.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fältet utanför en stavmagnet går från N till S</p><p>N ligger till höger och S till vänster. Fältet går därför åt vänster på båda sidor om magneten.</p></li><li><p class=\"facit-rubrik\">Nordänden pekar i fältets riktning</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nordänden pekar åt vänster både i P och i Q.</p></div>",
     "familj": "Magneter och kompass",
     "familjNyckel": "jordens_magnetfalt__jordens_magnetfalt_och_kompass",
     "formaga": [
@@ -34637,7 +34589,7 @@ window.BANK2 = [
     "tolerans": null,
     "självrättning": true,
     "familjNyckelTidigare": "jordens_magnetfalt__riktningsfragor_kompass_vid_stangmagnet",
-    "ledtrad": "<p>Hur går fältet utanför en stavmagnet? Åt vilket håll går det i punkten P?</p>",
+    "ledtrad": "<p>Från vilken pol till vilken går fältet utanför magneten? Är det någon skillnad mellan de två sidorna?</p>",
     "familjTidigare": [
       "Jordens magnetfält och kompass"
     ],
@@ -34647,34 +34599,24 @@ window.BANK2 = [
     "arbetsinsats": 1,
     "alternativ": [
       {
-        "txt": "höger",
-        "ratt": false,
-        "kommentar": "Utanför magneten går fältlinjerna från N till S. Vid magnetens mitt pekar fältet därför från N mot S."
-      },
-      {
-        "txt": "vänster",
+        "txt": "vänster i P och vänster i Q",
         "ratt": true,
-        "kommentar": "Fältet går från nordpolen till höger mot sydpolen till vänster."
+        "kommentar": "Fältet går från N till S på båda sidor om magneten."
       },
       {
-        "txt": "uppåt",
+        "txt": "höger i P och höger i Q",
         "ratt": false,
-        "kommentar": "Vid magnetens mitt är fältet parallellt med magneten, inte riktat mot den eller bort från den."
+        "kommentar": "Åt höger går fältet inne i magneten. Utanför går det från N till S."
       },
       {
-        "txt": "nedåt",
+        "txt": "vänster i P och höger i Q",
         "ratt": false,
-        "kommentar": "Vid magnetens mitt är fältet parallellt med magneten, inte riktat mot den eller bort från den."
+        "kommentar": "I Q går fältet också från N till höger mot S till vänster."
       },
       {
-        "txt": "in i bilden",
+        "txt": "höger i P och vänster i Q",
         "ratt": false,
-        "kommentar": "Kompassen ligger i bildens plan och pekar längs fältet där."
-      },
-      {
-        "txt": "ut ur bilden",
-        "ratt": false,
-        "kommentar": "Kompassen ligger i bildens plan och pekar längs fältet där."
+        "kommentar": "I P går fältet från N till höger mot S till vänster."
       }
     ]
   },
@@ -34731,7 +34673,7 @@ window.BANK2 = [
     "niva": "C",
     "typ": "avgöra kompassens riktning nära stångmagnet",
     "poang": "(1/2/0)",
-    "t": "<p>Figuren visar en stavmagnet och en kompass i P ovanifrån. Magnetens N är överst och S nederst i bilden. Kompassen ligger ovanför N.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 245\" role=\"img\" aria-label=\"Stavmagnet och kompass i P, sedda ovanifrån. Kompassen visas utan nål.\" style=\"width:100%;max-width:480px\"><rect width=\"480\" height=\"345\" fill=\"white\"/><rect x=\"220\" y=\"95\" width=\"40\" height=\"65\" rx=\"0\" fill=\"#b74738\" stroke=\"none\" stroke-width=\"2\"/><rect x=\"220\" y=\"160\" width=\"40\" height=\"65\" rx=\"0\" fill=\"#2b67a2\" stroke=\"none\" stroke-width=\"2\"/><rect x=\"220\" y=\"95\" width=\"40\" height=\"130\" rx=\"0\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"240\" y=\"135\" font-family=\"Arial,sans-serif\" font-size=\"22\" text-anchor=\"middle\" fill=\"white\">N</text><text x=\"240\" y=\"201\" font-family=\"Arial,sans-serif\" font-size=\"22\" text-anchor=\"middle\" fill=\"white\">S</text><circle cx=\"240\" cy=\"40\" r=\"23\" fill=\"#f5f8fc\" stroke=\"#243447\" stroke-width=\"2\"/><circle cx=\"240\" cy=\"40\" r=\"2\" fill=\"#243447\" stroke=\"#243447\" stroke-width=\"2\"/><path d=\"M240.0 25.96L240 22\" fill=\"none\" stroke=\"#243447\" stroke-width=\"1.5\"/><path d=\"M240.0 54.04L240 58\" fill=\"none\" stroke=\"#243447\" stroke-width=\"1.5\"/><path d=\"M225.96 40.0L222 40\" fill=\"none\" stroke=\"#243447\" stroke-width=\"1.5\"/><path d=\"M254.04 40.0L258 40\" fill=\"none\" stroke=\"#243447\" stroke-width=\"1.5\"/><text x=\"272\" y=\"46\" font-family=\"Arial,sans-serif\" font-size=\"19\" text-anchor=\"start\" fill=\"#243447\">P</text></svg></span><p>Åt vilket håll i bilden pekar kompassnålens nordände? Bortse från jordens magnetfält.</p>",
+    "t": "<p>Figuren visar en stavmagnet på ett bord, sedd ovanifrån. I punkten P ligger en kompass.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 245\" role=\"img\" aria-label=\"Stavmagnet med N överst och S nederst. Ovanför N ligger en kompass i P, ritad utan nål.\" style=\"width:100%;max-width:480px\"><rect width=\"480\" height=\"345\" fill=\"white\"/><rect x=\"220\" y=\"95\" width=\"40\" height=\"65\" rx=\"0\" fill=\"#b74738\" stroke=\"none\" stroke-width=\"2\"/><rect x=\"220\" y=\"160\" width=\"40\" height=\"65\" rx=\"0\" fill=\"#2b67a2\" stroke=\"none\" stroke-width=\"2\"/><rect x=\"220\" y=\"95\" width=\"40\" height=\"130\" rx=\"0\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"240\" y=\"135\" font-family=\"Arial,sans-serif\" font-size=\"22\" text-anchor=\"middle\" fill=\"white\">N</text><text x=\"240\" y=\"201\" font-family=\"Arial,sans-serif\" font-size=\"22\" text-anchor=\"middle\" fill=\"white\">S</text><circle cx=\"240\" cy=\"40\" r=\"23\" fill=\"#f5f8fc\" stroke=\"#243447\" stroke-width=\"2\"/><circle cx=\"240\" cy=\"40\" r=\"2\" fill=\"#243447\" stroke=\"#243447\" stroke-width=\"2\"/><path d=\"M240.0 25.96L240 22\" fill=\"none\" stroke=\"#243447\" stroke-width=\"1.5\"/><path d=\"M240.0 54.04L240 58\" fill=\"none\" stroke=\"#243447\" stroke-width=\"1.5\"/><path d=\"M225.96 40.0L222 40\" fill=\"none\" stroke=\"#243447\" stroke-width=\"1.5\"/><path d=\"M254.04 40.0L258 40\" fill=\"none\" stroke=\"#243447\" stroke-width=\"1.5\"/><text x=\"272\" y=\"46\" font-family=\"Arial,sans-serif\" font-size=\"19\" text-anchor=\"start\" fill=\"#243447\">P</text></svg></span><p>Vilken riktning får nålens nordände i bilden? Bortse från jordens magnetfält.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fältet utanför en stavmagnet går från N till S</p><p>Ovanför nordpolen i bilden går fältet ut från magneten.</p></li><li><p class=\"facit-rubrik\">Nordänden pekar i fältets riktning</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kompassnålens nordände pekar uppåt.</p></div>",
     "familj": "Magneter och kompass",
     "familjNyckel": "jordens_magnetfalt__jordens_magnetfalt_och_kompass",
@@ -34838,8 +34780,8 @@ window.BANK2 = [
     "niva": "C",
     "typ": "avgöra kompassens riktning nära stångmagnet",
     "poang": "(1/2/0)",
-    "t": "<p>Figuren visar en stavmagnet och en kompass i P ovanifrån. Magnetens N är överst och S nederst i bilden. Kompassen ligger till vänster om magnetens mitt.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 65 480 190\" role=\"img\" aria-label=\"Stavmagnet och kompass i P, sedda ovanifrån. Kompassen visas utan nål.\" style=\"width:100%;max-width:480px\"><rect width=\"480\" height=\"345\" fill=\"white\"/><rect x=\"220\" y=\"95\" width=\"40\" height=\"65\" rx=\"0\" fill=\"#b74738\" stroke=\"none\" stroke-width=\"2\"/><rect x=\"220\" y=\"160\" width=\"40\" height=\"65\" rx=\"0\" fill=\"#2b67a2\" stroke=\"none\" stroke-width=\"2\"/><rect x=\"220\" y=\"95\" width=\"40\" height=\"130\" rx=\"0\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"240\" y=\"135\" font-family=\"Arial,sans-serif\" font-size=\"22\" text-anchor=\"middle\" fill=\"white\">N</text><text x=\"240\" y=\"201\" font-family=\"Arial,sans-serif\" font-size=\"22\" text-anchor=\"middle\" fill=\"white\">S</text><circle cx=\"115\" cy=\"160\" r=\"23\" fill=\"#f5f8fc\" stroke=\"#243447\" stroke-width=\"2\"/><circle cx=\"115\" cy=\"160\" r=\"2\" fill=\"#243447\" stroke=\"#243447\" stroke-width=\"2\"/><path d=\"M115.0 145.96L115 142\" fill=\"none\" stroke=\"#243447\" stroke-width=\"1.5\"/><path d=\"M115.0 174.04L115 178\" fill=\"none\" stroke=\"#243447\" stroke-width=\"1.5\"/><path d=\"M100.96 160.0L97 160\" fill=\"none\" stroke=\"#243447\" stroke-width=\"1.5\"/><path d=\"M129.04 160.0L133 160\" fill=\"none\" stroke=\"#243447\" stroke-width=\"1.5\"/><text x=\"147\" y=\"166\" font-family=\"Arial,sans-serif\" font-size=\"19\" text-anchor=\"start\" fill=\"#243447\">P</text></svg></span><p>Åt vilket håll i bilden pekar kompassnålens nordände? Bortse från jordens magnetfält.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fältet utanför en stavmagnet går från N till S</p><p>Till vänster om magnetens mitt går fältet från nordpolen överst mot sydpolen nederst.</p></li><li><p class=\"facit-rubrik\">Nordänden pekar i fältets riktning</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kompassnålens nordände pekar nedåt.</p></div>",
+    "t": "<p>En kompass flyttas runt en stavmagnet, till punkterna A, B, C och D. Figuren visar magneten ovanifrån.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 15 480 290\" role=\"img\" aria-label=\"Stavmagnet med N överst och S nederst. A ligger ovanför N, B till höger om magnetens mitt, C nedanför S och D till vänster om magnetens mitt.\" style=\"width:100%;max-width:480px\"><rect width=\"480\" height=\"345\" fill=\"white\"/><rect x=\"220\" y=\"95\" width=\"40\" height=\"65\" fill=\"#b74738\"/><rect x=\"220\" y=\"160\" width=\"40\" height=\"65\" fill=\"#2b67a2\"/><rect x=\"220\" y=\"95\" width=\"40\" height=\"130\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"240\" y=\"135\" font-family=\"Arial,sans-serif\" font-size=\"22\" text-anchor=\"middle\" fill=\"white\">N</text><text x=\"240\" y=\"201\" font-family=\"Arial,sans-serif\" font-size=\"22\" text-anchor=\"middle\" fill=\"white\">S</text><circle cx=\"240\" cy=\"50\" r=\"23\" fill=\"#f5f8fc\" stroke=\"#243447\" stroke-width=\"2\"/><circle cx=\"240\" cy=\"50\" r=\"3\" fill=\"#243447\"/><path d=\"M240 36L240 32\" fill=\"none\" stroke=\"#243447\" stroke-width=\"1.5\"/><path d=\"M240 64L240 68\" fill=\"none\" stroke=\"#243447\" stroke-width=\"1.5\"/><path d=\"M226 50L222 50\" fill=\"none\" stroke=\"#243447\" stroke-width=\"1.5\"/><path d=\"M254 50L258 50\" fill=\"none\" stroke=\"#243447\" stroke-width=\"1.5\"/><text x=\"272\" y=\"56\" font-family=\"Arial,sans-serif\" font-size=\"19\" text-anchor=\"start\" fill=\"#243447\">A</text><circle cx=\"365\" cy=\"160\" r=\"23\" fill=\"#f5f8fc\" stroke=\"#243447\" stroke-width=\"2\"/><circle cx=\"365\" cy=\"160\" r=\"3\" fill=\"#243447\"/><path d=\"M365 146L365 142\" fill=\"none\" stroke=\"#243447\" stroke-width=\"1.5\"/><path d=\"M365 174L365 178\" fill=\"none\" stroke=\"#243447\" stroke-width=\"1.5\"/><path d=\"M351 160L347 160\" fill=\"none\" stroke=\"#243447\" stroke-width=\"1.5\"/><path d=\"M379 160L383 160\" fill=\"none\" stroke=\"#243447\" stroke-width=\"1.5\"/><text x=\"397\" y=\"166\" font-family=\"Arial,sans-serif\" font-size=\"19\" text-anchor=\"start\" fill=\"#243447\">B</text><circle cx=\"240\" cy=\"270\" r=\"23\" fill=\"#f5f8fc\" stroke=\"#243447\" stroke-width=\"2\"/><circle cx=\"240\" cy=\"270\" r=\"3\" fill=\"#243447\"/><path d=\"M240 256L240 252\" fill=\"none\" stroke=\"#243447\" stroke-width=\"1.5\"/><path d=\"M240 284L240 288\" fill=\"none\" stroke=\"#243447\" stroke-width=\"1.5\"/><path d=\"M226 270L222 270\" fill=\"none\" stroke=\"#243447\" stroke-width=\"1.5\"/><path d=\"M254 270L258 270\" fill=\"none\" stroke=\"#243447\" stroke-width=\"1.5\"/><text x=\"272\" y=\"276\" font-family=\"Arial,sans-serif\" font-size=\"19\" text-anchor=\"start\" fill=\"#243447\">C</text><circle cx=\"100\" cy=\"160\" r=\"23\" fill=\"#f5f8fc\" stroke=\"#243447\" stroke-width=\"2\"/><circle cx=\"100\" cy=\"160\" r=\"3\" fill=\"#243447\"/><path d=\"M100 146L100 142\" fill=\"none\" stroke=\"#243447\" stroke-width=\"1.5\"/><path d=\"M100 174L100 178\" fill=\"none\" stroke=\"#243447\" stroke-width=\"1.5\"/><path d=\"M86 160L82 160\" fill=\"none\" stroke=\"#243447\" stroke-width=\"1.5\"/><path d=\"M114 160L118 160\" fill=\"none\" stroke=\"#243447\" stroke-width=\"1.5\"/><text x=\"132\" y=\"166\" font-family=\"Arial,sans-serif\" font-size=\"19\" text-anchor=\"start\" fill=\"#243447\">D</text></svg></span><p>I vilka av punkterna pekar nålens nordände uppåt i bilden? Bortse från jordens magnetfält.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vid polerna går fältet ut från N och in mot S</p><p>I A går fältet uppåt, bort från N. I C går det också uppåt, in mot S.</p></li><li><p class=\"facit-rubrik\">Vid magnetens sidor går fältet från N till S</p><p>I B och D går fältet därför nedåt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nordänden pekar uppåt i A och C.</p></div>",
     "familj": "Magneter och kompass",
     "familjNyckel": "jordens_magnetfalt__jordens_magnetfalt_och_kompass",
     "formaga": [
@@ -34851,7 +34793,7 @@ window.BANK2 = [
     "tolerans": null,
     "självrättning": true,
     "familjNyckelTidigare": "jordens_magnetfalt__riktningsfragor_kompass_vid_stangmagnet",
-    "ledtrad": "<p>Hur går fältet utanför en stavmagnet? Åt vilket håll går det i punkten P?</p>",
+    "ledtrad": "<p>Hur går fältet vid N och vid S? Hur går det vid sidan av magneten?</p>",
     "familjTidigare": [
       "Jordens magnetfält och kompass"
     ],
@@ -34861,34 +34803,24 @@ window.BANK2 = [
     "arbetsinsats": 1,
     "alternativ": [
       {
-        "txt": "höger",
-        "ratt": false,
-        "kommentar": "Vid magnetens mitt är fältet parallellt med magneten, inte riktat mot den eller bort från den."
-      },
-      {
-        "txt": "vänster",
-        "ratt": false,
-        "kommentar": "Vid magnetens mitt är fältet parallellt med magneten, inte riktat mot den eller bort från den."
-      },
-      {
-        "txt": "uppåt",
-        "ratt": false,
-        "kommentar": "Utanför magneten går fältlinjerna från N till S. Vid magnetens mitt pekar fältet därför från N mot S."
-      },
-      {
-        "txt": "nedåt",
+        "txt": "A och C",
         "ratt": true,
-        "kommentar": "Vid sidan av magneten går fältet från nordpolen överst till sydpolen nederst."
+        "kommentar": "Fältet går uppåt från N i A och uppåt mot S i C."
       },
       {
-        "txt": "in i bilden",
+        "txt": "B och D",
         "ratt": false,
-        "kommentar": "Kompassen ligger i bildens plan och pekar längs fältet där."
+        "kommentar": "Vid sidan av magneten går fältet från N till S, alltså nedåt."
       },
       {
-        "txt": "ut ur bilden",
+        "txt": "bara A",
         "ratt": false,
-        "kommentar": "Kompassen ligger i bildens plan och pekar längs fältet där."
+        "kommentar": "Fältet går in mot S, så även i C går det uppåt."
+      },
+      {
+        "txt": "A, B och D",
+        "ratt": false,
+        "kommentar": "Bara i A av de här punkterna går fältet uppåt. I B och D går det från N till S."
       }
     ]
   },
@@ -34899,7 +34831,7 @@ window.BANK2 = [
     "niva": "C",
     "typ": "avgöra kompassens riktning nära stångmagnet",
     "poang": "(1/2/0)",
-    "t": "<p>Figuren visar en stavmagnet och en kompass i P ovanifrån. Magnetens N är överst och S nederst i bilden. Kompassen ligger till höger om magnetens mitt.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 65 480 190\" role=\"img\" aria-label=\"Stavmagnet och kompass i P, sedda ovanifrån. Kompassen visas utan nål.\" style=\"width:100%;max-width:480px\"><rect width=\"480\" height=\"345\" fill=\"white\"/><rect x=\"220\" y=\"95\" width=\"40\" height=\"65\" rx=\"0\" fill=\"#b74738\" stroke=\"none\" stroke-width=\"2\"/><rect x=\"220\" y=\"160\" width=\"40\" height=\"65\" rx=\"0\" fill=\"#2b67a2\" stroke=\"none\" stroke-width=\"2\"/><rect x=\"220\" y=\"95\" width=\"40\" height=\"130\" rx=\"0\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"240\" y=\"135\" font-family=\"Arial,sans-serif\" font-size=\"22\" text-anchor=\"middle\" fill=\"white\">N</text><text x=\"240\" y=\"201\" font-family=\"Arial,sans-serif\" font-size=\"22\" text-anchor=\"middle\" fill=\"white\">S</text><circle cx=\"365\" cy=\"160\" r=\"23\" fill=\"#f5f8fc\" stroke=\"#243447\" stroke-width=\"2\"/><circle cx=\"365\" cy=\"160\" r=\"2\" fill=\"#243447\" stroke=\"#243447\" stroke-width=\"2\"/><path d=\"M365.0 145.96L365 142\" fill=\"none\" stroke=\"#243447\" stroke-width=\"1.5\"/><path d=\"M365.0 174.04L365 178\" fill=\"none\" stroke=\"#243447\" stroke-width=\"1.5\"/><path d=\"M350.96 160.0L347 160\" fill=\"none\" stroke=\"#243447\" stroke-width=\"1.5\"/><path d=\"M379.04 160.0L383 160\" fill=\"none\" stroke=\"#243447\" stroke-width=\"1.5\"/><text x=\"397\" y=\"166\" font-family=\"Arial,sans-serif\" font-size=\"19\" text-anchor=\"start\" fill=\"#243447\">P</text></svg></span><p>Åt vilket håll i bilden pekar kompassnålens nordände? Bortse från jordens magnetfält.</p>",
+    "t": "<p>Axel har lagt en kompass bredvid en stavmagnet, i punkten P. Figuren visar dem ovanifrån.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 65 480 190\" role=\"img\" aria-label=\"Stavmagnet med N överst och S nederst. Till höger om magnetens mitt ligger en kompass i P, ritad utan nål.\" style=\"width:100%;max-width:480px\"><rect width=\"480\" height=\"345\" fill=\"white\"/><rect x=\"220\" y=\"95\" width=\"40\" height=\"65\" rx=\"0\" fill=\"#b74738\" stroke=\"none\" stroke-width=\"2\"/><rect x=\"220\" y=\"160\" width=\"40\" height=\"65\" rx=\"0\" fill=\"#2b67a2\" stroke=\"none\" stroke-width=\"2\"/><rect x=\"220\" y=\"95\" width=\"40\" height=\"130\" rx=\"0\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"240\" y=\"135\" font-family=\"Arial,sans-serif\" font-size=\"22\" text-anchor=\"middle\" fill=\"white\">N</text><text x=\"240\" y=\"201\" font-family=\"Arial,sans-serif\" font-size=\"22\" text-anchor=\"middle\" fill=\"white\">S</text><circle cx=\"365\" cy=\"160\" r=\"23\" fill=\"#f5f8fc\" stroke=\"#243447\" stroke-width=\"2\"/><circle cx=\"365\" cy=\"160\" r=\"2\" fill=\"#243447\" stroke=\"#243447\" stroke-width=\"2\"/><path d=\"M365.0 145.96L365 142\" fill=\"none\" stroke=\"#243447\" stroke-width=\"1.5\"/><path d=\"M365.0 174.04L365 178\" fill=\"none\" stroke=\"#243447\" stroke-width=\"1.5\"/><path d=\"M350.96 160.0L347 160\" fill=\"none\" stroke=\"#243447\" stroke-width=\"1.5\"/><path d=\"M379.04 160.0L383 160\" fill=\"none\" stroke=\"#243447\" stroke-width=\"1.5\"/><text x=\"397\" y=\"166\" font-family=\"Arial,sans-serif\" font-size=\"19\" text-anchor=\"start\" fill=\"#243447\">P</text></svg></span><p>Åt vilket håll i bilden pekar nordänden på Axels kompass? Bortse från jordens magnetfält.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fältet utanför en stavmagnet går från N till S</p><p>Till höger om magnetens mitt går fältet från nordpolen överst mot sydpolen nederst.</p></li><li><p class=\"facit-rubrik\">Nordänden pekar i fältets riktning</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kompassnålens nordände pekar nedåt.</p></div>",
     "familj": "Magneter och kompass",
     "familjNyckel": "jordens_magnetfalt__jordens_magnetfalt_och_kompass",
@@ -41013,8 +40945,8 @@ window.BANK2 = [
     "niva": "E",
     "typ": "addera samtidiga vågutslag",
     "poang": "(2/0/0)",
-    "t": "<p>Två pulser möts i ett rep. I en viss punkt skulle de var för sig ge utslagen −2,5 cm och −4,0 cm.</p><p>Vilket blir det momentana utslaget när pulserna överlappar?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Superpositionsprincipen: utslagen läggs ihop</p><div class=\"facit-matte\">\\[y=-2{,}5+(-4{,}0)=-6{,}5\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Utslaget är −6,5 cm.</p></div>",
+    "t": "<p>En boj ligger på en sjö där två vågor möts. Vid en viss tidpunkt skulle vågorna var för sig ge bojen utslagen −2,5 cm och −4,0 cm.</p><p>Vilket utslag har bojen då?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Superpositionsprincipen: utslagen läggs ihop</p><div class=\"facit-matte\">\\[y=-2{,}5+(-4{,}0)=-6{,}5\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bojens utslag är −6,5 cm.</p></div>",
     "familj": "Superposition av pulser",
     "familjNyckel": "vagrorelser__superposition_och_staende_vagor",
     "formaga": [
@@ -41028,7 +40960,7 @@ window.BANK2 = [
     "svarFormat": "numeriskt",
     "svarEnhet": "cm",
     "familjNyckelTidigare": "vagrorelser__superposition",
-    "ledtrad": "<p>Vad händer med utslagen när två pulser överlappar? Vad betyder minustecknet?</p>",
+    "ledtrad": "<p>Vad händer med utslagen när två vågor överlappar? Vad betyder minustecknet?</p>",
     "familjTidigare": [
       "Superposition och stående vågor"
     ],
@@ -41043,8 +40975,8 @@ window.BANK2 = [
     "niva": "E",
     "typ": "addera samtidiga vågutslag",
     "poang": "(2/0/0)",
-    "t": "<p>Två pulser möts i ett rep. I en viss punkt skulle de var för sig ge utslagen 5 cm och 2,5 cm.</p><p>Vilket blir det momentana utslaget när pulserna överlappar?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Superpositionsprincipen: utslagen läggs ihop</p><div class=\"facit-matte\">\\[y=5+2{,}5=7{,}5\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Utslaget är 7,5 cm.</p></div>",
+    "t": "<p>Två vågtoppar möts vid en brygga. Den ena når 5,0 cm och den andra 2,5 cm över det lugna vattnets yta.</p><p>Hur högt når vattnet när topparna ligger på samma plats?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Superpositionsprincipen: utslagen läggs ihop</p><div class=\"facit-matte\">\\[y=5{,}0+2{,}5=7{,}5\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vattnet når 7,5 cm över den lugna ytan.</p></div>",
     "familj": "Superposition av pulser",
     "familjNyckel": "vagrorelser__superposition_och_staende_vagor",
     "formaga": [
@@ -41058,7 +40990,7 @@ window.BANK2 = [
     "svarFormat": "numeriskt",
     "svarEnhet": "cm",
     "familjNyckelTidigare": "vagrorelser__superposition",
-    "ledtrad": "<p>Vad händer med utslagen när två pulser överlappar?</p>",
+    "ledtrad": "<p>Vad händer med utslagen när två vågor överlappar?</p>",
     "familjTidigare": [
       "Superposition och stående vågor"
     ],

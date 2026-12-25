@@ -17096,7 +17096,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>En tom tank rymmer 0,85 m³. Den fylls från två kranar samtidigt. Den ena kranen ger 12 liter/min och den andra 500 ml/s. Hur många minuter tar det att fylla tanken?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv tankens volym i liter</p><div class=\"facit-matte\">\\[0{,}85\\,\\mathrm{m}^3=850\\,\\text{liter}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop flöden i samma enhet</p><div class=\"facit-matte\">\\[500\\,\\mathrm{ml/s}=0{,}5\\,\\mathrm{l/s}=30\\,\\mathrm{l/min}\\]</div><div class=\"facit-matte\">\\[12+30=42\\,\\mathrm{l/min}\\]</div></li><li><p class=\"facit-rubrik\">Dividera volymen med det totala flödet</p><div class=\"facit-matte\">\\[t=\\frac{850}{42}\\,\\mathrm{min}\\approx20{,}238\\,\\mathrm{min}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det tar \\(20{,}2\\,\\mathrm{min}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv tankens volym i liter</p><div class=\"facit-matte\">\\[0{,}85\\,\\mathrm{m}^3=850\\,\\text{liter}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop flöden i samma enhet</p><div class=\"facit-matte\">\\[500\\,\\mathrm{ml/s}=0{,}5\\,\\mathrm{liter/s}=30\\,\\mathrm{liter/min}\\]</div><div class=\"facit-matte\">\\[12+30=42\\,\\mathrm{liter/min}\\]</div></li><li><p class=\"facit-rubrik\">Dividera volymen med det totala flödet</p><div class=\"facit-matte\">\\[t=\\frac{850}{42}\\,\\mathrm{min}\\approx20{,}238\\,\\mathrm{min}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det tar \\(20{,}2\\,\\mathrm{min}\\).</p></div>",
     "ledtrad": "<p>Hur många liter per minut är 500 ml/s? Hur många liter är 0,85 m³?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -17163,7 +17163,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>En pump fyller 12 500 ml på 25 s. En annan pump fyller 0,018 m³ på en minut. Hur många liter mer per minut ger den snabbare pumpen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm den första pumpens flöde</p><div class=\"facit-matte\">\\[12\\,500\\,\\mathrm{ml}=12{,}5\\,\\text{liter}\\]</div><div class=\"facit-matte\">\\[\\frac{12{,}5\\,\\text{liter}}{25\\,\\mathrm{s}}=0{,}5\\,\\mathrm{l/s}=30\\,\\mathrm{l/min}\\]</div></li><li><p class=\"facit-rubrik\">Bestäm den andra pumpens flöde</p><div class=\"facit-matte\">\\[0{,}018\\,\\mathrm{m}^3=18\\,\\text{liter}\\]</div><p>Den volymen pumpas på en minut, så flödet är 18 liter/min.</p></li><li><p class=\"facit-rubrik\">Jämför flödena</p><div class=\"facit-matte\">\\[30-18=12\\,\\mathrm{l/min}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den första pumpen ger \\(12\\,\\mathrm{l/min}\\) mer.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm den första pumpens flöde</p><div class=\"facit-matte\">\\[12\\,500\\,\\mathrm{ml}=12{,}5\\,\\text{liter}\\]</div><div class=\"facit-matte\">\\[\\frac{12{,}5\\,\\text{liter}}{25\\,\\mathrm{s}}=0{,}5\\,\\mathrm{liter/s}=30\\,\\mathrm{liter/min}\\]</div></li><li><p class=\"facit-rubrik\">Bestäm den andra pumpens flöde</p><div class=\"facit-matte\">\\[0{,}018\\,\\mathrm{m}^3=18\\,\\text{liter}\\]</div><p>Den volymen pumpas på en minut, så flödet är 18 liter/min.</p></li><li><p class=\"facit-rubrik\">Jämför flödena</p><div class=\"facit-matte\">\\[30-18=12\\,\\mathrm{liter/min}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den första pumpen ger \\(12\\,\\mathrm{liter/min}\\) mer.</p></div>",
     "ledtrad": "<p>Hur många liter ger den första pumpen på 60 s? Hur många liter ger den andra?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -43917,7 +43917,8 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Linjära ekvationer"
     ],
-    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+    "ändrad": "kvalitetslyft fas 5 2026-12-16",
+    "svarEnhet": "månader"
   },
   {
     "id": "1.1006",
@@ -50223,7 +50224,7 @@ window.BANKMA1 = [
     "spelIntro": "<p>En tank innehåller 600 liter vatten. De första 4 minuterna rinner lika mycket vatten ut varje minut. Sedan rinner det ut hälften så mycket per minut. Efter 10 minuter finns 320 liter kvar.</p>",
     "ändrad": "kvalitetslyft fas 5 2026-12-16",
     "svarEnhet": [
-      null,
+      "liter/min",
       null,
       [
         "liter",
@@ -113826,7 +113827,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Ett lyckohjul har 5 lika stora fält. Ett fält är gult och de andra fyra är blå.</p><div class=\"fig smal\"><svg viewBox=\"0 0 160 156\" width=\"160\" height=\"156\" role=\"img\" aria-label=\"Lyckohjul med fem lika stora fält: ett gult och fyra blå.\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M80,84 L80.0,22.0 A62,62 0 0 1 139.0,64.8 Z\" fill=\"#f6c945\" stroke=\"#ffffff\" stroke-width=\"2\"/><text x=\"102.6\" y=\"57.9\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" fill=\"#1b1b1b\">gul</text><path d=\"M80,84 L139.0,64.8 A62,62 0 0 1 116.4,134.2 Z\" fill=\"#5b8def\" stroke=\"#ffffff\" stroke-width=\"2\"/><text x=\"116.6\" y=\"100.9\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" fill=\"#1b1b1b\">blå</text><path d=\"M80,84 L116.4,134.2 A62,62 0 0 1 43.6,134.2 Z\" fill=\"#5b8def\" stroke=\"#ffffff\" stroke-width=\"2\"/><text x=\"80.0\" y=\"127.4\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" fill=\"#1b1b1b\">blå</text><path d=\"M80,84 L43.6,134.2 A62,62 0 0 1 21.0,64.8 Z\" fill=\"#5b8def\" stroke=\"#ffffff\" stroke-width=\"2\"/><text x=\"43.4\" y=\"100.9\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" fill=\"#1b1b1b\">blå</text><path d=\"M80,84 L21.0,64.8 A62,62 0 0 1 80.0,22.0 Z\" fill=\"#5b8def\" stroke=\"#ffffff\" stroke-width=\"2\"/><text x=\"57.4\" y=\"57.9\" text-anchor=\"middle\" font-size=\"13\" font-family=\"sans-serif\" fill=\"#1b1b1b\">blå</text><circle cx=\"80\" cy=\"84\" r=\"5\" fill=\"#333333\"/><path d=\"M72,8 L88,8 L80,24 Z\" fill=\"#333333\"/></svg></div><p>Du gör ett nytt hjul. Det har samma fem fält och dessutom några nya gula fält. Alla fält på det nya hjulet är lika stora.</p><p>Hur många gula fält måste du lägga till för att sannolikheten att få gult ska bli \\(\\dfrac{1}{2}\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sannolikhet: \\(P(\\text{gult})=\\dfrac{\\text{antal gula fält}}{\\text{antal fält}}\\)</p><p>Lägg till \\(x\\) gula fält. Då finns \\(1+x\\) gula fält av totalt \\(5+x\\) fält:</p><div class=\"facit-matte\">\\[P(\\text{gult})=\\frac{1+x}{5+x}\\]</div></li><li><p class=\"facit-rubrik\">Sätt sannolikheten lika med \\(\\dfrac{1}{2}\\)</p><div class=\"facit-matte\">\\[\\frac{1+x}{5+x}=\\frac{1}{2}\\]</div><p>Multiplicera båda leden med \\(2(5+x)\\):</p><div class=\"facit-matte\">\\[2(1+x)=5+x\\]\\[2+2x=5+x\\]\\[x=3\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: hälften gula betyder lika många gula som blå</p><p>De fyra blå fälten finns kvar. Med 3 nya gula fält blir det 4 gula av 8 fält:</p><div class=\"facit-matte\">\\[\\frac{4}{8}=\\frac{1}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 gula fält.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sannolikhet: \\(P(\\text{gult})=\\dfrac{\\text{antal gula fält}}{\\text{antal fält}}\\)</p><p>Lägg till \\(x\\) gula fält. Då finns \\(1+x\\) gula fält av totalt \\(5+x\\) fält:</p><div class=\"facit-matte\">\\[P(\\text{gult})=\\frac{1+x}{5+x}\\]</div></li><li><p class=\"facit-rubrik\">Sätt sannolikheten lika med \\(\\dfrac{1}{2}\\)</p><div class=\"facit-matte\">\\[\\frac{1+x}{5+x}=\\frac{1}{2}\\]</div><p>Multiplicera båda leden med \\(2(5+x)\\):</p><div class=\"facit-matte\">\\[2(1+x)=5+x\\]</div><div class=\"facit-matte\">\\[2+2x=5+x\\]</div><div class=\"facit-matte\">\\[x=3\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: hälften gula betyder lika många gula som blå</p><p>De fyra blå fälten finns kvar. Med 3 nya gula fält blir det 4 gula av 8 fält:</p><div class=\"facit-matte\">\\[\\frac{4}{8}=\\frac{1}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 gula fält.</p></div>",
     "familj": "Klassisk sannolikhet",
     "geogebra": false,
     "miniräknare": true,
@@ -130645,7 +130646,8 @@ window.BANKMA1 = [
     "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
-    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+    "ändrad": "kvalitetslyft fas 5 2026-12-16",
+    "svarEnhet": "veckor"
   },
   {
     "id": "1.1083",

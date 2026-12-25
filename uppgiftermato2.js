@@ -25295,6 +25295,10 @@ window.BANKMATO2 = [
     "arbetsinsats": 2,
     "omrTidigare": [
       "trig_modeller"
+    ],
+    "svarEnhet": [
+      null,
+      "s"
     ]
   },
   {
@@ -25698,7 +25702,6 @@ window.BANKMATO2 = [
     "miniräknare": true,
     "geogebra": true,
     "t": "<p>En havsboj rör sig vertikalt enligt modellen \\(h(t)=1{,}8+0{,}65\\sin(0{,}9t-0{,}4)\\), där \\(h\\) mäts i meter och \\(t\\) i sekunder.</p><p>Under hur stor del av en period är bojens höjd minst 2,20 m?</p>",
-    "kgInstruktion": "Svara i procent.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt upp olikheten \\(h(t)\\ge2{,}20\\) och lös ut sinus</p><div class=\"facit-matte\">\\[1{,}8+0{,}65\\sin(0{,}9t-0{,}4)\\ge2{,}20\\]</div><div class=\"facit-matte\">\\[\\sin(0{,}9t-0{,}4)\\ge\\frac{0{,}40}{0{,}65}=\\frac{8}{13}\\]</div></li><li><p class=\"facit-rubrik\">Bestäm vinklarna i ett varv</p><div class=\"facit-matte\">\\[v_1=\\arcsin\\frac{8}{13}\\approx0{,}663\\]</div><div class=\"facit-matte\">\\[v_2=\\pi-v_1\\approx2{,}479\\]</div><p>Olikheten gäller mellan \\(v_1\\) och \\(v_2\\).</p></li><li><p class=\"facit-rubrik\">Jämför med ett helt varv, \\(2\\pi\\)</p><div class=\"facit-matte\">\\[\\frac{v_2-v_1}{2\\pi}\\approx\\frac{1{,}816}{2\\pi}\\approx0{,}289\\]</div><p>Andelen är mindre än 50 %. Det är rimligt, eftersom 2,20 m ligger över medellinjen 1,8 m.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 28,9 % av perioden.</p></div>",
     "familj": "Tidpunkter och intervall i trigonometriska modeller",
     "formaga": [
@@ -25717,7 +25720,8 @@ window.BANKMATO2 = [
     "arbetsinsats": 3,
     "omrTidigare": [
       "trig_modeller"
-    ]
+    ],
+    "svarEnhet": "%"
   },
   {
     "id": "1.485",
@@ -27273,7 +27277,6 @@ window.BANKMATO2 = [
     "miniräknare": true,
     "geogebra": false,
     "t": "<p>Trycket i en ledning är \\(p(t)\\) kPa efter \\(t\\) sekunder, där</p><p>\\[p(t)=80+20\\sin\\left(\\frac{2\\pi t}{5}\\right)\\]</p><p>Hur stor del av en period är trycket större än 80 kPa?</p>",
-    "kgInstruktion": "Svara i procent.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Trycket är större än 80 kPa när sinus är positiv</p><div class=\"facit-matte\">\\[80+20\\sin\\left(\\frac{2\\pi t}{5}\\right)\\gt80\\quad\\Leftrightarrow\\quad\\sin\\left(\\frac{2\\pi t}{5}\\right)\\gt0\\]</div><p>Sinus är positiv under halva varje period.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 50 %.</p></div>",
     "familj": "Tidpunkter och intervall i trigonometriska modeller",
     "formaga": [
@@ -27291,7 +27294,8 @@ window.BANKMATO2 = [
     "arbetsinsats": 1,
     "omrTidigare": [
       "trig_modeller"
-    ]
+    ],
+    "svarEnhet": "%"
   },
   {
     "id": "1.283",
@@ -64340,7 +64344,8 @@ window.BANKMATO2 = [
     "arbetsinsats": 1,
     "omrTidigare": [
       "sannolikhetsintegraler"
-    ]
+    ],
+    "svarEnhet": "%"
   },
   {
     "id": "3.132",
@@ -65999,7 +66004,12 @@ window.BANKMATO2 = [
       "2c"
     ],
     "familjNyckel": "sannolikhetsfordelning__sannolikhet_och_kvantiler_fran_tathetsfunktion",
-    "arbetsinsats": 2
+    "arbetsinsats": 2,
+    "svarEnhet": [
+      null,
+      null,
+      "dygn"
+    ]
   },
   {
     "kap": 4,
@@ -112880,7 +112890,7 @@ window.BANKMATO2 = [
     "poang": "1/0/0",
     "typ": "minsta talmängd för −4, med figur",
     "t": "<p>Figuren visar hur talmängderna ligger inuti varandra.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 232\" role=\"img\" aria-label=\"Fem rektanglar inuti varandra. Ytterst C, komplexa tal, med exemplen i och 2 + 3i. Inuti den R, reella tal, med exemplen roten ur 2 och pi. Inuti den Q, rationella tal, med exemplen en halv och 0,75. Inuti den Z, heltal, med exemplen −1 och −7. Innerst N, naturliga tal, med exemplen 0, 1, 2, 3.\" style=\"width:100%;max-width:340px\"><rect x=\"1\" y=\"1\" width=\"338\" height=\"230\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"12\" y=\"12\" width=\"316\" height=\"208\" rx=\"12\" fill=\"#f6f8fb\" stroke=\"#2f6fca\" stroke-width=\"1.5\"/><text x=\"22.0\" y=\"31.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">C</text><text x=\"38.0\" y=\"31.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">komplexa tal</text><text x=\"318.0\" y=\"31.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#c8372d\">i,  2 + 3i</text><rect x=\"28\" y=\"40\" width=\"284\" height=\"170\" rx=\"12\" fill=\"#eef4fc\" stroke=\"#2f6fca\" stroke-width=\"1.5\"/><text x=\"38.0\" y=\"59.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">R</text><text x=\"54.0\" y=\"59.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">reella tal</text><text x=\"302.0\" y=\"59.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#c8372d\">√2,  π</text><rect x=\"44\" y=\"68\" width=\"252\" height=\"132\" rx=\"12\" fill=\"#e3edf9\" stroke=\"#2f6fca\" stroke-width=\"1.5\"/><text x=\"54.0\" y=\"87.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">Q</text><text x=\"70.0\" y=\"87.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">rationella tal</text><text x=\"286.0\" y=\"87.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#c8372d\">½,  0,75</text><rect x=\"60\" y=\"96\" width=\"220\" height=\"94\" rx=\"12\" fill=\"#d6e5f6\" stroke=\"#2f6fca\" stroke-width=\"1.5\"/><text x=\"70.0\" y=\"115.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">Z</text><text x=\"86.0\" y=\"115.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">heltal</text><text x=\"270.0\" y=\"115.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#c8372d\">−1,  −7</text><rect x=\"76\" y=\"124\" width=\"188\" height=\"56\" rx=\"12\" fill=\"#c7dbf2\" stroke=\"#2f6fca\" stroke-width=\"1.5\"/><text x=\"86.0\" y=\"143.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">N</text><text x=\"102.0\" y=\"143.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">naturliga tal</text><text x=\"170.0\" y=\"168.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#c8372d\">0,  1,  2,  3, …</text></svg></span><p>Vilken är den minsta talmängden som talet \\(-4\\) tillhör?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Talmängderna ligger i varandra: N ⊂ Z ⊂ Q ⊂ R ⊂ C</p><p>Varje mängd innehåller alla tal i mängderna innanför.</p></li><li><p class=\"facit-rubrik\">Börja innerst och gå utåt</p><p>\\(-4\\) är negativt och hör därför inte till de naturliga talen \\(0, 1, 2, \\ldots\\)</p><p>\\(-4\\) är ett heltal, så det hör till Z och därmed också till Q, R och C.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Heltalen, Z.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Talmängderna ligger i varandra: N ⊂ Z ⊂ Q ⊂ R ⊂ C</p><p>Varje mängd innehåller alla tal i mängderna innanför.</p></li><li><p class=\"facit-rubrik\">Börja innerst och gå utåt</p><p>\\(-4\\) är negativt och hör därför inte till de naturliga talen \\(0, 1, 2, \\ldots\\).</p><p>\\(-4\\) är ett heltal, så det hör till Z och därmed också till Q, R och C.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Heltalen, Z.</p></div>",
     "familj": "Talmängder, realdel och imaginärdel",
     "formaga": [
       "begrepp"
@@ -118548,7 +118558,7 @@ window.BANKMATO2 = [
     "poang": "1/0/0",
     "typ": "bensin per timme",
     "t": "<p>Emir kör bil i 90 km/h. Bilen drar 0,06 liter bensin per kilometer.</p><p>Hur snabbt minskar mängden bensin i tanken?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringshastigheterna</p><p>Bensinen per sträcka är \\(\\dfrac{dV}{ds}=0{,}06\\) l/km och sträckan per tid är \\(\\dfrac{ds}{dt}=90\\) km/h.</p></li><li><p class=\"facit-rubrik\">Kedjeregeln för förändringshastigheter: \\(\\dfrac{dy}{dt}=\\dfrac{dy}{dx}\\cdot\\dfrac{dx}{dt}\\)</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=0{,}06\\ \\text{l/km}\\cdot90\\ \\text{km/h}=5{,}4\\ \\text{l/h}\\]</div></li><li><p class=\"facit-rubrik\">Tolkning</p><p>Kilometrarna tar ut varandra. Tanken töms med 5,4 liter i timmen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bensinen minskar med 5,4 liter per timme.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringshastigheterna</p><p>Bensinen per sträcka är \\(\\dfrac{dV}{ds}=0{,}06\\) l/km och sträckan per tid är \\(\\dfrac{ds}{dt}=90\\) km/h.</p></li><li><p class=\"facit-rubrik\">Kedjeregeln för förändringshastigheter: \\(\\dfrac{dy}{dt}=\\dfrac{dy}{dx}\\cdot\\dfrac{dx}{dt}\\)</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=0{,}06\\ \\text{liter/km}\\cdot90\\ \\text{km/h}=5{,}4\\ \\text{liter/h}\\]</div></li><li><p class=\"facit-rubrik\">Tolkning</p><p>Kilometrarna tar ut varandra. Tanken töms med 5,4 liter i timmen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bensinen minskar med 5,4 liter per timme.</p></div>",
     "familj": "Samband mellan förändringshastigheter",
     "formaga": [
       "modellering",

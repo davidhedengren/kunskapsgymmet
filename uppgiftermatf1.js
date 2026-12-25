@@ -15322,7 +15322,7 @@ window.BANKMATF1 = [
     ],
     "svarEnhet": [
       "kr",
-      null
+      "månader"
     ],
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Ingrid betalar tillbaka ett lån med månadsbetalningar som bildar en aritmetisk talföljd: 350 kr första månaden, 340 kr andra månaden, 330 kr tredje månaden och så vidare.</p>",
@@ -15477,7 +15477,7 @@ window.BANKMATF1 = [
     ],
     "svarEnhet": [
       "kr",
-      null
+      "månader"
     ],
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Eskil har lånat 26 000 kr av en kompis. Första månaden betalar han tillbaka 1 500 kr, andra månaden \\((1\\,500-x)\\) kr, tredje månaden \\((1\\,500-2x)\\) kr och så vidare. Under det första året (12 månader) betalar han totalt 15 360 kr.</p>",
@@ -15656,7 +15656,11 @@ window.BANKMATF1 = [
       }
     ],
     "ledtrad": "<p>Vilken sorts talföljd bildar antalet nya kunder per vecka?</p>",
-    "traningsniva": 4
+    "traningsniva": 4,
+    "svarEnhet": [
+      null,
+      "veckor"
+    ]
   },
   {
     "kap": 2,
@@ -20182,7 +20186,7 @@ window.BANKMATF1 = [
     "typ": "partiell integration två gånger",
     "poang": "0/2/1",
     "t": "<p>Bestäm alla primitiva funktioner till \\(x^2e^{-2x}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gör den första partiella integrationen</p><p>Välj \\(u=x^2\\) och \\(dv=e^{-2x}\\,dx\\). Då är \\(du=2x\\,dx\\) och \\(v=-\\dfrac12e^{-2x}\\). Formeln \\(\\displaystyle \\int u\\,dv=uv-\\int v\\,du\\) ger</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\int x^2e^{-2x}\\,dx\\\\&=-\\frac12x^2e^{-2x}+\\int xe^{-2x}\\,dx\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Integrera den återstående produkten</p><p>Välj nu \\(u=x\\), \\(du=dx\\), \\(dv=e^{-2x}\\,dx\\) och \\(v=-\\dfrac12e^{-2x}\\):</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\int xe^{-2x}\\,dx\\\\&=-\\frac12xe^{-2x}+\\frac12\\int e^{-2x}\\,dx\\end{aligned}\\]</div><div class=\"facit-matte\">\\[=-\\frac12xe^{-2x}-\\frac14e^{-2x}+C\\]</div></li><li><p class=\"facit-rubrik\">Sätt ihop resultaten</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\int x^2e^{-2x}\\,dx\\\\&=-e^{-2x}\\left(\\frac{x^2}{2}+\\frac{x}{2}+\\frac14\\right)+C\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera genom derivering</p><p>Med produktregeln försvinner de extra termerna:</p><div class=\"facit-matte\"><p>Sätt \\(P(x)=\\dfrac{x^2}{2}+\\dfrac{x}{2}+\\dfrac{1}{4}\\). Produktregeln ger</p>\\[\\begin{aligned}&(-e^{-2x}P(x))'\\\\&=e^{-2x}(2P(x)-P'(x))\\end{aligned}\\]\\[2P(x)-P'(x)\\]\\[=x^2+x+\\frac12-\\left(x+\\frac12\\right)=x^2\\]<p>Derivatan är alltså \\(x^2e^{-2x}\\).</p></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-e^{-2x}\\left(\\dfrac{x^2}{2}+\\dfrac{x}{2}+\\dfrac14\\right)+C\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gör den första partiella integrationen</p><p>Välj \\(u=x^2\\) och \\(dv=e^{-2x}\\,dx\\). Då är \\(du=2x\\,dx\\) och \\(v=-\\dfrac12e^{-2x}\\). Formeln \\(\\displaystyle \\int u\\,dv=uv-\\int v\\,du\\) ger</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\int x^2e^{-2x}\\,dx\\\\&=-\\frac12x^2e^{-2x}+\\int xe^{-2x}\\,dx\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Integrera den återstående produkten</p><p>Välj nu \\(u=x\\), \\(du=dx\\), \\(dv=e^{-2x}\\,dx\\) och \\(v=-\\dfrac12e^{-2x}\\):</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\int xe^{-2x}\\,dx\\\\&=-\\frac12xe^{-2x}+\\frac12\\int e^{-2x}\\,dx\\end{aligned}\\]</div><div class=\"facit-matte\">\\[=-\\frac12xe^{-2x}-\\frac14e^{-2x}+C\\]</div></li><li><p class=\"facit-rubrik\">Sätt ihop resultaten</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\int x^2e^{-2x}\\,dx\\\\&=-e^{-2x}\\left(\\frac{x^2}{2}+\\frac{x}{2}+\\frac14\\right)+C\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera genom derivering</p><p>Sätt \\(P(x)=\\dfrac{x^2}{2}+\\dfrac{x}{2}+\\dfrac{1}{4}\\). Med produktregeln försvinner de extra termerna:</p><div class=\"facit-matte\">\\[\\begin{aligned}&(-e^{-2x}P(x))'\\\\&=e^{-2x}(2P(x)-P'(x))\\end{aligned}\\]</div><div class=\"facit-matte\">\\[2P(x)-P'(x)=x^2+x+\\frac12-\\left(x+\\frac12\\right)=x^2\\]</div><p>Derivatan är alltså \\(x^2e^{-2x}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-e^{-2x}\\left(\\dfrac{x^2}{2}+\\dfrac{x}{2}+\\dfrac14\\right)+C\\).</p></div>",
     "id": "3.01",
     "miniräknare": true,
     "geogebra": false,
@@ -20206,7 +20210,7 @@ window.BANKMATF1 = [
     "typ": "partiell integration av x e^x",
     "poang": "2/0/0",
     "t": "<p>Bestäm alla primitiva funktioner till \\(xe^x\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Välj faktorer för partiell integration</p><p>Välj \\(u=x\\), så att derivering förenklar faktorn, och \\(dv=e^x\\,dx\\), som är lätt att integrera:</p><div class=\"facit-matte\">\\[du=dx,\\qquad v=e^x\\]</div></li><li><p class=\"facit-rubrik\">Använd integrationsformeln</p><div class=\"facit-matte\">\\[\\int xe^x\\,dx=xe^x-\\int e^x\\,dx\\]\\[=xe^x-e^x+C\\]</div></li><li><p class=\"facit-rubrik\">Faktorisera och kontrollera</p><div class=\"facit-matte\">\\[xe^x-e^x=e^x(x-1)\\]</div><div class=\"facit-matte\">\\[\\begin{aligned}&\\left(e^x(x-1)\\right)'\\\\&=e^x(x-1)+e^x=xe^x\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(e^x(x-1)+C\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Välj faktorer för partiell integration</p><p>Välj \\(u=x\\), så att derivering förenklar faktorn, och \\(dv=e^x\\,dx\\), som är lätt att integrera:</p><div class=\"facit-matte\">\\[du=dx,\\qquad v=e^x\\]</div></li><li><p class=\"facit-rubrik\">Använd integrationsformeln</p><div class=\"facit-matte\">\\[\\int xe^x\\,dx=xe^x-\\int e^x\\,dx\\]</div><div class=\"facit-matte\">\\[=xe^x-e^x+C\\]</div></li><li><p class=\"facit-rubrik\">Faktorisera och kontrollera</p><div class=\"facit-matte\">\\[xe^x-e^x=e^x(x-1)\\]</div><div class=\"facit-matte\">\\[\\begin{aligned}&\\left(e^x(x-1)\\right)'\\\\&=e^x(x-1)+e^x=xe^x\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(e^x(x-1)+C\\).</p></div>",
     "id": "3.02",
     "miniräknare": true,
     "geogebra": false,
@@ -50482,7 +50486,12 @@ window.BANKMATF1 = [
       }
     ],
     "ledtrad": "<p>Vid vilket antal är tillväxten störst? Vilken lösning har den logistiska ekvationen?</p>",
-    "traningsniva": 3
+    "traningsniva": 3,
+    "svarEnhet": [
+      "fiskar/vecka",
+      "veckor",
+      null
+    ]
   },
   {
     "kap": 4,
@@ -50572,7 +50581,11 @@ window.BANKMATF1 = [
       }
     ],
     "ledtrad": "<p>Vilken lösning har den logistiska ekvationen? Vad säger värdet efter 5 dygn?</p>",
-    "traningsniva": 4
+    "traningsniva": 4,
+    "svarEnhet": [
+      null,
+      "dygn"
+    ]
   },
   {
     "kap": 4,
@@ -50964,7 +50977,13 @@ window.BANKMATF1 = [
       }
     ],
     "ledtrad": "<p>Vilket värde har \\(t\\) från början? Vad händer med exponentialtermen när \\(t\\) växer?</p>",
-    "traningsniva": 3
+    "traningsniva": 3,
+    "svarEnhet": [
+      null,
+      null,
+      "dygn",
+      null
+    ]
   },
   {
     "kap": 4,
@@ -51042,7 +51061,12 @@ window.BANKMATF1 = [
       }
     ],
     "ledtrad": "<p>Vilka värden på \\(k\\) och \\(M\\) kan avläsas i lösningen?</p>",
-    "traningsniva": 3
+    "traningsniva": 3,
+    "svarEnhet": [
+      null,
+      "smittade/dygn",
+      "dygn"
+    ]
   },
   {
     "kap": 4,

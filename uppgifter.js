@@ -979,7 +979,7 @@ window.BANK = [
     "omr": "enheter",
     "niva": "C",
     "poang": "(1/2/0)",
-    "t": "<p>En rektangulär mobilskärm har 2 778 × 1 284 kvadratiska pixlar som ligger kant i kant. Diagonalen är 6,1 tum.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 260\" width=\"420\" height=\"260\" role=\"img\" aria-label=\"En mobilskärm med 2778 × 1284 kvadratiska bildpunkter och diagonalen 6,1 tum. Ett förstorat utsnitt visar bildpunkterna.\" style=\"max-width:100%;height:auto\"><title>En mobilskärm med 2778 × 1284 kvadratiska bildpunkter och diagonalen 6,1 tum. Ett förstorat utsnitt visar bildpunkterna.</title><rect width=\"420\" height=\"260\" fill=\"#fff\"/><rect x=\"60.0\" y=\"20.0\" width=\"120.0\" height=\"230.0\" rx=\"16\" fill=\"#2b2f36\" stroke=\"#203746\" stroke-width=\"2\"/><rect x=\"68.0\" y=\"32.0\" width=\"104.0\" height=\"206.0\" rx=\"6\" fill=\"#9cc3e4\" stroke=\"none\" stroke-width=\"0\"/><line x1=\"68.0\" y1=\"238.0\" x2=\"172.0\" y2=\"32.0\" stroke=\"#ffffff\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"/><text x=\"142.0\" y=\"200.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14.93\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6,1 tum</text><text x=\"120.0\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13.78\" text-anchor=\"middle\" font-weight=\"bold\">1284 bildpunkter</text><text x=\"44\" y=\"135\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13.78\" font-weight=\"bold\" text-anchor=\"middle\" transform=\"rotate(-90 44 135)\">2778 bildpunkter</text><rect x=\"150.0\" y=\"100.0\" width=\"14.0\" height=\"14.0\" rx=\"0\" fill=\"none\" stroke=\"#b25c17\" stroke-width=\"2\"/><line x1=\"164.0\" y1=\"100.0\" x2=\"260.0\" y2=\"60.0\" stroke=\"#b25c17\" stroke-width=\"1.4\"/><line x1=\"164.0\" y1=\"114.0\" x2=\"260.0\" y2=\"200.0\" stroke=\"#b25c17\" stroke-width=\"1.4\"/><rect x=\"260.0\" y=\"60.0\" width=\"28.0\" height=\"28.0\" rx=\"0\" fill=\"#e57373\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><rect x=\"288.0\" y=\"60.0\" width=\"28.0\" height=\"28.0\" rx=\"0\" fill=\"#81c784\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><rect x=\"316.0\" y=\"60.0\" width=\"28.0\" height=\"28.0\" rx=\"0\" fill=\"#64b5f6\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><rect x=\"344.0\" y=\"60.0\" width=\"28.0\" height=\"28.0\" rx=\"0\" fill=\"#e57373\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><rect x=\"372.0\" y=\"60.0\" width=\"28.0\" height=\"28.0\" rx=\"0\" fill=\"#81c784\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><rect x=\"260.0\" y=\"88.0\" width=\"28.0\" height=\"28.0\" rx=\"0\" fill=\"#81c784\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><rect x=\"288.0\" y=\"88.0\" width=\"28.0\" height=\"28.0\" rx=\"0\" fill=\"#64b5f6\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><rect x=\"316.0\" y=\"88.0\" width=\"28.0\" height=\"28.0\" rx=\"0\" fill=\"#e57373\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><rect x=\"344.0\" y=\"88.0\" width=\"28.0\" height=\"28.0\" rx=\"0\" fill=\"#81c784\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><rect x=\"372.0\" y=\"88.0\" width=\"28.0\" height=\"28.0\" rx=\"0\" fill=\"#64b5f6\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><rect x=\"260.0\" y=\"116.0\" width=\"28.0\" height=\"28.0\" rx=\"0\" fill=\"#64b5f6\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><rect x=\"288.0\" y=\"116.0\" width=\"28.0\" height=\"28.0\" rx=\"0\" fill=\"#e57373\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><rect x=\"316.0\" y=\"116.0\" width=\"28.0\" height=\"28.0\" rx=\"0\" fill=\"#81c784\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><rect x=\"344.0\" y=\"116.0\" width=\"28.0\" height=\"28.0\" rx=\"0\" fill=\"#64b5f6\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><rect x=\"372.0\" y=\"116.0\" width=\"28.0\" height=\"28.0\" rx=\"0\" fill=\"#e57373\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><rect x=\"260.0\" y=\"144.0\" width=\"28.0\" height=\"28.0\" rx=\"0\" fill=\"#e57373\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><rect x=\"288.0\" y=\"144.0\" width=\"28.0\" height=\"28.0\" rx=\"0\" fill=\"#81c784\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><rect x=\"316.0\" y=\"144.0\" width=\"28.0\" height=\"28.0\" rx=\"0\" fill=\"#64b5f6\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><rect x=\"344.0\" y=\"144.0\" width=\"28.0\" height=\"28.0\" rx=\"0\" fill=\"#e57373\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><rect x=\"372.0\" y=\"144.0\" width=\"28.0\" height=\"28.0\" rx=\"0\" fill=\"#81c784\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><rect x=\"260.0\" y=\"172.0\" width=\"28.0\" height=\"28.0\" rx=\"0\" fill=\"#81c784\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><rect x=\"288.0\" y=\"172.0\" width=\"28.0\" height=\"28.0\" rx=\"0\" fill=\"#64b5f6\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><rect x=\"316.0\" y=\"172.0\" width=\"28.0\" height=\"28.0\" rx=\"0\" fill=\"#e57373\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><rect x=\"344.0\" y=\"172.0\" width=\"28.0\" height=\"28.0\" rx=\"0\" fill=\"#81c784\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><rect x=\"372.0\" y=\"172.0\" width=\"28.0\" height=\"28.0\" rx=\"0\" fill=\"#64b5f6\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><text x=\"330.0\" y=\"222.0\" fill=\"#526777\" font-family=\"Arial,sans-serif\" font-size=\"13.78\" text-anchor=\"middle\" font-weight=\"bold\">förstorat: bildpunkter</text><text x=\"330.0\" y=\"238.0\" fill=\"#526777\" font-family=\"Arial,sans-serif\" font-size=\"13.78\" text-anchor=\"middle\">kant i kant</text></svg></span><ol type=\"a\"><li>Bestäm antalet pixlar per millimeter längs skärmens sidor.</li><li>Bestäm en pixels sidlängd i mikrometer.</li></ol>",
+    "t": "<p>En mobilskärm har 2 778 × 1 284 kvadratiska bildpunkter som ligger kant i kant. Diagonalen är 6,1 tum.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 260\" width=\"420\" height=\"260\" role=\"img\" aria-label=\"En mobilskärm med 2778 × 1284 kvadratiska bildpunkter och diagonalen 6,1 tum. Ett förstorat utsnitt visar bildpunkterna.\" style=\"max-width:100%;height:auto\"><title>En mobilskärm med 2778 × 1284 kvadratiska bildpunkter och diagonalen 6,1 tum. Ett förstorat utsnitt visar bildpunkterna.</title><rect width=\"420\" height=\"260\" fill=\"#fff\"/><rect x=\"60.0\" y=\"20.0\" width=\"120.0\" height=\"230.0\" rx=\"16\" fill=\"#2b2f36\" stroke=\"#203746\" stroke-width=\"2\"/><rect x=\"68.0\" y=\"32.0\" width=\"104.0\" height=\"206.0\" rx=\"6\" fill=\"#9cc3e4\" stroke=\"none\" stroke-width=\"0\"/><line x1=\"68.0\" y1=\"238.0\" x2=\"172.0\" y2=\"32.0\" stroke=\"#ffffff\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"/><text x=\"142.0\" y=\"200.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14.93\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6,1 tum</text><text x=\"120.0\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13.78\" text-anchor=\"middle\" font-weight=\"bold\">1284 bildpunkter</text><text x=\"44\" y=\"135\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13.78\" font-weight=\"bold\" text-anchor=\"middle\" transform=\"rotate(-90 44 135)\">2778 bildpunkter</text><rect x=\"150.0\" y=\"100.0\" width=\"14.0\" height=\"14.0\" rx=\"0\" fill=\"none\" stroke=\"#b25c17\" stroke-width=\"2\"/><line x1=\"164.0\" y1=\"100.0\" x2=\"260.0\" y2=\"60.0\" stroke=\"#b25c17\" stroke-width=\"1.4\"/><line x1=\"164.0\" y1=\"114.0\" x2=\"260.0\" y2=\"200.0\" stroke=\"#b25c17\" stroke-width=\"1.4\"/><rect x=\"260.0\" y=\"60.0\" width=\"28.0\" height=\"28.0\" rx=\"0\" fill=\"#e57373\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><rect x=\"288.0\" y=\"60.0\" width=\"28.0\" height=\"28.0\" rx=\"0\" fill=\"#81c784\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><rect x=\"316.0\" y=\"60.0\" width=\"28.0\" height=\"28.0\" rx=\"0\" fill=\"#64b5f6\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><rect x=\"344.0\" y=\"60.0\" width=\"28.0\" height=\"28.0\" rx=\"0\" fill=\"#e57373\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><rect x=\"372.0\" y=\"60.0\" width=\"28.0\" height=\"28.0\" rx=\"0\" fill=\"#81c784\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><rect x=\"260.0\" y=\"88.0\" width=\"28.0\" height=\"28.0\" rx=\"0\" fill=\"#81c784\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><rect x=\"288.0\" y=\"88.0\" width=\"28.0\" height=\"28.0\" rx=\"0\" fill=\"#64b5f6\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><rect x=\"316.0\" y=\"88.0\" width=\"28.0\" height=\"28.0\" rx=\"0\" fill=\"#e57373\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><rect x=\"344.0\" y=\"88.0\" width=\"28.0\" height=\"28.0\" rx=\"0\" fill=\"#81c784\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><rect x=\"372.0\" y=\"88.0\" width=\"28.0\" height=\"28.0\" rx=\"0\" fill=\"#64b5f6\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><rect x=\"260.0\" y=\"116.0\" width=\"28.0\" height=\"28.0\" rx=\"0\" fill=\"#64b5f6\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><rect x=\"288.0\" y=\"116.0\" width=\"28.0\" height=\"28.0\" rx=\"0\" fill=\"#e57373\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><rect x=\"316.0\" y=\"116.0\" width=\"28.0\" height=\"28.0\" rx=\"0\" fill=\"#81c784\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><rect x=\"344.0\" y=\"116.0\" width=\"28.0\" height=\"28.0\" rx=\"0\" fill=\"#64b5f6\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><rect x=\"372.0\" y=\"116.0\" width=\"28.0\" height=\"28.0\" rx=\"0\" fill=\"#e57373\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><rect x=\"260.0\" y=\"144.0\" width=\"28.0\" height=\"28.0\" rx=\"0\" fill=\"#e57373\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><rect x=\"288.0\" y=\"144.0\" width=\"28.0\" height=\"28.0\" rx=\"0\" fill=\"#81c784\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><rect x=\"316.0\" y=\"144.0\" width=\"28.0\" height=\"28.0\" rx=\"0\" fill=\"#64b5f6\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><rect x=\"344.0\" y=\"144.0\" width=\"28.0\" height=\"28.0\" rx=\"0\" fill=\"#e57373\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><rect x=\"372.0\" y=\"144.0\" width=\"28.0\" height=\"28.0\" rx=\"0\" fill=\"#81c784\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><rect x=\"260.0\" y=\"172.0\" width=\"28.0\" height=\"28.0\" rx=\"0\" fill=\"#81c784\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><rect x=\"288.0\" y=\"172.0\" width=\"28.0\" height=\"28.0\" rx=\"0\" fill=\"#64b5f6\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><rect x=\"316.0\" y=\"172.0\" width=\"28.0\" height=\"28.0\" rx=\"0\" fill=\"#e57373\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><rect x=\"344.0\" y=\"172.0\" width=\"28.0\" height=\"28.0\" rx=\"0\" fill=\"#81c784\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><rect x=\"372.0\" y=\"172.0\" width=\"28.0\" height=\"28.0\" rx=\"0\" fill=\"#64b5f6\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><text x=\"330.0\" y=\"222.0\" fill=\"#526777\" font-family=\"Arial,sans-serif\" font-size=\"13.78\" text-anchor=\"middle\" font-weight=\"bold\">förstorat: bildpunkter</text><text x=\"330.0\" y=\"238.0\" fill=\"#526777\" font-family=\"Arial,sans-serif\" font-size=\"13.78\" text-anchor=\"middle\">kant i kant</text></svg></span><ol type=\"a\"><li>Bestäm antalet bildpunkter per millimeter längs skärmens sidor.</li><li>Bestäm en bildpunkts bredd i mikrometer.</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Diagonalens längd: \\(d=6{,}1\\cdot25{,}4\\ \\mathrm{mm}\\)</p><div class=\"facit-matte\">\\[d=154{,}94\\ \\mathrm{mm}\\]</div></li><li><p class=\"facit-rubrik\">Pythagoras sats: \\(N_d=\\sqrt{N_x^2+N_y^2}\\)</p><p>Bildpunkterna är kvadratiska. Skärmens diagonal uttryckt i bildpunktsbredder fås därför med Pythagoras sats.</p><div class=\"facit-matte\">\\[N_d=\\sqrt{2\\,778^2+1\\,284^2}\\approx3\\,060{,}4\\]</div></li><li><p class=\"facit-rubrik\">Bildpunkter per längd: \\(p=\\dfrac{N_d}{d}\\)</p><div class=\"facit-matte\">\\[p=\\frac{\\sqrt{2\\,778^2+1\\,284^2}}{154{,}94}\\approx19{,}8\\ \\mathrm{mm^{-1}}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 19,8 bildpunkter per mm.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bildpunktsbredd: \\(b=\\dfrac{d}{N_d}\\)</p><p>Använd de ursprungliga värdena från a), så att avrundningen inte påverkar nästa svar.</p><div class=\"facit-matte\">\\[b=\\frac{154{,}94}{\\sqrt{2\\,778^2+1\\,284^2}}\\ \\mathrm{mm}\\]</div></li><li><p class=\"facit-rubrik\">Millimeter till mikrometer: \\(1\\ \\mathrm{mm}=1\\,000\\ \\mu\\mathrm m\\)</p><div class=\"facit-matte\">\\[b\\approx0{,}05063\\ \\mathrm{mm}\\approx50{,}6\\ \\mu\\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 50,6 µm.</p></div></div></div>",
     "familj": "Enhetsomvandling",
     "formaga": [
@@ -998,7 +998,7 @@ window.BANK = [
     ],
     "självrättning": true,
     "familjNyckelTidigare": "enheter__prefix_tiopotenser_och_storleksordning",
-    "ledtrad": "<p>Hur kan du bestämma diagonalen i antal pixlar från antalet pixlar längs sidorna?</p>",
+    "ledtrad": "<p>Hur kan du bestämma diagonalen i antal bildpunkter från antalet längs sidorna?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
@@ -1017,7 +1017,7 @@ window.BANK = [
         "etikett": "a",
         "t": "<p>En skärm har 2 778 × 1 284 kvadratiska bildpunkter och diagonalen 6,1 tum. 1 tum = 25,4 mm. Hur många bildpunkter per mm har skärmen?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 260\" width=\"420\" height=\"260\" role=\"img\" aria-label=\"En mobilskärm med 2778 × 1284 kvadratiska bildpunkter och diagonalen 6,1 tum. Ett förstorat utsnitt visar bildpunkterna.\" style=\"max-width:100%;height:auto\"><title>En mobilskärm med 2778 × 1284 kvadratiska bildpunkter och diagonalen 6,1 tum. Ett förstorat utsnitt visar bildpunkterna.</title><rect width=\"420\" height=\"260\" fill=\"#fff\"/><rect x=\"60.0\" y=\"20.0\" width=\"120.0\" height=\"230.0\" rx=\"16\" fill=\"#2b2f36\" stroke=\"#203746\" stroke-width=\"2\"/><rect x=\"68.0\" y=\"32.0\" width=\"104.0\" height=\"206.0\" rx=\"6\" fill=\"#9cc3e4\" stroke=\"none\" stroke-width=\"0\"/><line x1=\"68.0\" y1=\"238.0\" x2=\"172.0\" y2=\"32.0\" stroke=\"#ffffff\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"/><text x=\"142.0\" y=\"200.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14.93\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6,1 tum</text><text x=\"120.0\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13.78\" text-anchor=\"middle\" font-weight=\"bold\">1284 bildpunkter</text><text x=\"44\" y=\"135\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13.78\" font-weight=\"bold\" text-anchor=\"middle\" transform=\"rotate(-90 44 135)\">2778 bildpunkter</text><rect x=\"150.0\" y=\"100.0\" width=\"14.0\" height=\"14.0\" rx=\"0\" fill=\"none\" stroke=\"#b25c17\" stroke-width=\"2\"/><line x1=\"164.0\" y1=\"100.0\" x2=\"260.0\" y2=\"60.0\" stroke=\"#b25c17\" stroke-width=\"1.4\"/><line x1=\"164.0\" y1=\"114.0\" x2=\"260.0\" y2=\"200.0\" stroke=\"#b25c17\" stroke-width=\"1.4\"/><rect x=\"260.0\" y=\"60.0\" width=\"28.0\" height=\"28.0\" rx=\"0\" fill=\"#e57373\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><rect x=\"288.0\" y=\"60.0\" width=\"28.0\" height=\"28.0\" rx=\"0\" fill=\"#81c784\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><rect x=\"316.0\" y=\"60.0\" width=\"28.0\" height=\"28.0\" rx=\"0\" fill=\"#64b5f6\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><rect x=\"344.0\" y=\"60.0\" width=\"28.0\" height=\"28.0\" rx=\"0\" fill=\"#e57373\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><rect x=\"372.0\" y=\"60.0\" width=\"28.0\" height=\"28.0\" rx=\"0\" fill=\"#81c784\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><rect x=\"260.0\" y=\"88.0\" width=\"28.0\" height=\"28.0\" rx=\"0\" fill=\"#81c784\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><rect x=\"288.0\" y=\"88.0\" width=\"28.0\" height=\"28.0\" rx=\"0\" fill=\"#64b5f6\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><rect x=\"316.0\" y=\"88.0\" width=\"28.0\" height=\"28.0\" rx=\"0\" fill=\"#e57373\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><rect x=\"344.0\" y=\"88.0\" width=\"28.0\" height=\"28.0\" rx=\"0\" fill=\"#81c784\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><rect x=\"372.0\" y=\"88.0\" width=\"28.0\" height=\"28.0\" rx=\"0\" fill=\"#64b5f6\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><rect x=\"260.0\" y=\"116.0\" width=\"28.0\" height=\"28.0\" rx=\"0\" fill=\"#64b5f6\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><rect x=\"288.0\" y=\"116.0\" width=\"28.0\" height=\"28.0\" rx=\"0\" fill=\"#e57373\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><rect x=\"316.0\" y=\"116.0\" width=\"28.0\" height=\"28.0\" rx=\"0\" fill=\"#81c784\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><rect x=\"344.0\" y=\"116.0\" width=\"28.0\" height=\"28.0\" rx=\"0\" fill=\"#64b5f6\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><rect x=\"372.0\" y=\"116.0\" width=\"28.0\" height=\"28.0\" rx=\"0\" fill=\"#e57373\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><rect x=\"260.0\" y=\"144.0\" width=\"28.0\" height=\"28.0\" rx=\"0\" fill=\"#e57373\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><rect x=\"288.0\" y=\"144.0\" width=\"28.0\" height=\"28.0\" rx=\"0\" fill=\"#81c784\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><rect x=\"316.0\" y=\"144.0\" width=\"28.0\" height=\"28.0\" rx=\"0\" fill=\"#64b5f6\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><rect x=\"344.0\" y=\"144.0\" width=\"28.0\" height=\"28.0\" rx=\"0\" fill=\"#e57373\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><rect x=\"372.0\" y=\"144.0\" width=\"28.0\" height=\"28.0\" rx=\"0\" fill=\"#81c784\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><rect x=\"260.0\" y=\"172.0\" width=\"28.0\" height=\"28.0\" rx=\"0\" fill=\"#81c784\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><rect x=\"288.0\" y=\"172.0\" width=\"28.0\" height=\"28.0\" rx=\"0\" fill=\"#64b5f6\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><rect x=\"316.0\" y=\"172.0\" width=\"28.0\" height=\"28.0\" rx=\"0\" fill=\"#e57373\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><rect x=\"344.0\" y=\"172.0\" width=\"28.0\" height=\"28.0\" rx=\"0\" fill=\"#81c784\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><rect x=\"372.0\" y=\"172.0\" width=\"28.0\" height=\"28.0\" rx=\"0\" fill=\"#64b5f6\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><text x=\"330.0\" y=\"222.0\" fill=\"#526777\" font-family=\"Arial,sans-serif\" font-size=\"13.78\" text-anchor=\"middle\" font-weight=\"bold\">förstorat: bildpunkter</text><text x=\"330.0\" y=\"238.0\" fill=\"#526777\" font-family=\"Arial,sans-serif\" font-size=\"13.78\" text-anchor=\"middle\">kant i kant</text></svg></span>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Diagonalens längd: \\(d=6{,}1\\cdot25{,}4\\ \\mathrm{mm}\\)</p><div class=\"facit-matte\">\\[d=154{,}94\\ \\mathrm{mm}\\]</div></li><li><p class=\"facit-rubrik\">Pythagoras sats: \\(N_d=\\sqrt{N_x^2+N_y^2}\\)</p><p>Bildpunkterna är kvadratiska. Skärmens diagonal uttryckt i bildpunktsbredder fås därför med Pythagoras sats.</p><div class=\"facit-matte\">\\[N_d=\\sqrt{2\\,778^2+1\\,284^2}\\approx3\\,060{,}4\\]</div></li><li><p class=\"facit-rubrik\">Bildpunkter per längd: \\(p=\\dfrac{N_d}{d}\\)</p><div class=\"facit-matte\">\\[p=\\frac{\\sqrt{2\\,778^2+1\\,284^2}}{154{,}94}\\approx19{,}8\\ \\mathrm{mm^{-1}}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 19,8 bildpunkter per mm.</p></div>",
-        "ledtrad": "<p>Hur kan du bestämma diagonalen i antal pixlar från antalet pixlar längs sidorna?</p>",
+        "ledtrad": "<p>Hur kan du bestämma diagonalen i antal bildpunkter från antalet längs sidorna?</p>",
         "niva": "C",
         "poang": "(1/1/0)",
         "traningsniva": 3,
@@ -4798,7 +4798,7 @@ window.BANK = [
     "niva": "C",
     "typ": "dimensionera mätning så slumpfel blir mindre än systematiskt fel",
     "poang": "(0/2/0)",
-    "t": "<p>Pendelns period är 1,50 s. Start och stopp ger tillsammans tidsosäkerheten ±0,30 s för hela tidtagningen. Hur många hela svängningar måste man minst ta tid på i samma mätning för att den relativa tidsosäkerheten från start och stopp ska bli mindre än 0,5 %?</p>",
+    "t": "<p>En pendel har perioden 1,50 s. Start och stopp ger tillsammans tidsosäkerheten ±0,30 s för hela tidtagningen. Hur många hela svängningar måste man minst ta tid på i samma mätning för att den relativa tidsosäkerheten från start och stopp ska bli mindre än 0,5 %?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Totaltid för N svängningar: \\(t=NT\\)</p><div class=\"facit-matte\">\\[t=1{,}50N\\ \\mathrm s\\]</div></li><li><p class=\"facit-rubrik\">Krav på relativ osäkerhet: \\(\\dfrac{\\Delta t}{t}\\lt 0{,}005\\)</p><div class=\"facit-matte\">\\[\\frac{0{,}30}{1{,}50N}\\lt 0{,}005\\]</div><div class=\"facit-matte\">\\[0{,}30\\lt 0{,}0075N\\ \\Rightarrow\\ N\\gt 40\\]</div></li><li><p class=\"facit-rubrik\">Välj första heltalet som uppfyller kravet</p><p>40 perioder ger exakt 0,5 %, men osäkerheten ska vara mindre än 0,5 %. Nästa heltal är 41.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Minst 41 svängningar.</p></div>",
     "familj": "Mätmetod, spridning och fel",
     "formaga": [
@@ -37043,7 +37043,7 @@ window.BANK = [
     "niva": "E",
     "typ": "tyngdfaktor på andra himlakroppar",
     "poang": "(4/0/0)",
-    "t": "<p>Himlakroppen har massan \\(M\\) och radien \\(R\\). Bortse från rotationen.</p><ol type=\"a\"><li>Bestäm tyngdaccelerationen vid ytan på månen: \\(M=7{,}35\\cdot10^{22}\\) kg, \\(R=1\\,737\\) km.</li><li>Bestäm tyngdaccelerationen vid ytan på Mars: \\(M=6{,}42\\cdot10^{23}\\) kg, \\(R=3\\,390\\) km.</li><li>Bestäm tyngdaccelerationen vid ytan på Venus: \\(M=4{,}87\\cdot10^{24}\\) kg, \\(R=6\\,052\\) km.</li><li>Bestäm tyngdaccelerationen vid ytan på Jupiter: \\(M=1{,}90\\cdot10^{27}\\) kg, \\(R=69\\,900\\) km.</li></ol>",
+    "t": "<p>En himlakropp har massan \\(M\\) och radien \\(R\\). Bortse från rotationen.</p><ol type=\"a\"><li>Bestäm tyngdaccelerationen vid ytan på månen: \\(M=7{,}35\\cdot10^{22}\\) kg, \\(R=1\\,737\\) km.</li><li>Bestäm tyngdaccelerationen vid ytan på Mars: \\(M=6{,}42\\cdot10^{23}\\) kg, \\(R=3\\,390\\) km.</li><li>Bestäm tyngdaccelerationen vid ytan på Venus: \\(M=4{,}87\\cdot10^{24}\\) kg, \\(R=6\\,052\\) km.</li><li>Bestäm tyngdaccelerationen vid ytan på Jupiter: \\(M=1{,}90\\cdot10^{27}\\) kg, \\(R=69\\,900\\) km.</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tyngdacceleration vid ytan: \\(g=\\dfrac{GM}{R^2}\\) med \\(R=1{,}737\\cdot10^6\\ \\mathrm m\\)</p><div class=\"facit-matte\">\\[g=\\frac{6{,}67\\cdot10^{-11}\\cdot7{,}35\\cdot10^{22}}{(1{,}737\\cdot10^6)^2}\\approx1{,}62\\ \\mathrm{N/kg}\\]</div></li><p>Med \\(G=6{,}674\\cdot10^{-11}\\) blir det 1,63 N/kg. Båda svaren godkänns.</p></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,62 N/kg.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tyngdacceleration vid ytan: \\(g=\\dfrac{GM}{R^2}\\) med \\(R=3{,}390\\cdot10^6\\ \\mathrm m\\)</p><div class=\"facit-matte\">\\[g=\\frac{6{,}67\\cdot10^{-11}\\cdot6{,}42\\cdot10^{23}}{(3{,}390\\cdot10^6)^2}\\approx3{,}73\\ \\mathrm{N/kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,73 N/kg.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tyngdacceleration vid ytan: \\(g=\\dfrac{GM}{R^2}\\) med \\(R=6{,}052\\cdot10^6\\ \\mathrm m\\)</p><div class=\"facit-matte\">\\[g=\\frac{6{,}67\\cdot10^{-11}\\cdot4{,}87\\cdot10^{24}}{(6{,}052\\cdot10^6)^2}\\approx8{,}87\\ \\mathrm{N/kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8,87 N/kg.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tyngdacceleration vid ytan: \\(g=\\dfrac{GM}{R^2}\\) med \\(R=6{,}99\\cdot10^7\\ \\mathrm m\\)</p><div class=\"facit-matte\">\\[g=\\frac{6{,}67\\cdot10^{-11}\\cdot1{,}90\\cdot10^{27}}{(6{,}99\\cdot10^7)^2}\\approx25{,}94\\ \\mathrm{N/kg}\\]</div></li><p>Med \\(G=6{,}674\\cdot10^{-11}\\) blir det 25,95 N/kg. Båda svaren godkänns.</p></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25,94 N/kg.</p></div></div></div>",
     "id": "4.742",
     "miniräknare": true,
@@ -37086,12 +37086,12 @@ window.BANK = [
       "N/kg"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Himlakroppen har massan \\(M\\) och radien \\(R\\). Bortse från rotationen.</p>",
+    "spelIntro": "<p>En himlakropp har massan \\(M\\) och radien \\(R\\). Bortse från rotationen.</p>",
     "spelDelar": [
       {
         "etikett": "a",
         "fraga": "Bestäm tyngdaccelerationen vid ytan på månen: \\(M=7{,}35\\cdot10^{22}\\) kg, \\(R=1\\,737\\) km.",
-        "t": "<p>Himlakroppen har massan \\(M\\) och radien \\(R\\). Bortse från rotationen.</p><p>Bestäm tyngdaccelerationen vid ytan på månen: \\(M=7{,}35\\cdot10^{22}\\) kg, \\(R=1\\,737\\) km.</p>",
+        "t": "<p>En himlakropp har massan \\(M\\) och radien \\(R\\). Bortse från rotationen.</p><p>Bestäm tyngdaccelerationen vid ytan på månen: \\(M=7{,}35\\cdot10^{22}\\) kg, \\(R=1\\,737\\) km.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tyngdacceleration vid ytan: \\(g=\\dfrac{GM}{R^2}\\) med \\(R=1{,}737\\cdot10^6\\ \\mathrm m\\)</p><div class=\"facit-matte\">\\[g=\\frac{6{,}67\\cdot10^{-11}\\cdot7{,}35\\cdot10^{22}}{(1{,}737\\cdot10^6)^2}\\approx1{,}62\\ \\mathrm{N/kg}\\]</div></li><p>Med \\(G=6{,}674\\cdot10^{-11}\\) blir det 1,63 N/kg. Båda svaren godkänns.</p></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,62 N/kg.</p></div>",
         "ledtrad": "<p>Hur många meter är 1 737 km? Vad blir det i kvadrat?</p>",
         "niva": "E",
@@ -37102,7 +37102,7 @@ window.BANK = [
       {
         "etikett": "b",
         "fraga": "Bestäm tyngdaccelerationen vid ytan på Mars: \\(M=6{,}42\\cdot10^{23}\\) kg, \\(R=3\\,390\\) km.",
-        "t": "<p>Himlakroppen har massan \\(M\\) och radien \\(R\\). Bortse från rotationen.</p><p>Bestäm tyngdaccelerationen vid ytan på Mars: \\(M=6{,}42\\cdot10^{23}\\) kg, \\(R=3\\,390\\) km.</p>",
+        "t": "<p>En himlakropp har massan \\(M\\) och radien \\(R\\). Bortse från rotationen.</p><p>Bestäm tyngdaccelerationen vid ytan på Mars: \\(M=6{,}42\\cdot10^{23}\\) kg, \\(R=3\\,390\\) km.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tyngdacceleration vid ytan: \\(g=\\dfrac{GM}{R^2}\\) med \\(R=3{,}390\\cdot10^6\\ \\mathrm m\\)</p><div class=\"facit-matte\">\\[g=\\frac{6{,}67\\cdot10^{-11}\\cdot6{,}42\\cdot10^{23}}{(3{,}390\\cdot10^6)^2}\\approx3{,}73\\ \\mathrm{N/kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,73 N/kg.</p></div>",
         "ledtrad": "<p>Hur många meter är 3 390 km? Hur stor kraft får varje kilogram där?</p>",
         "niva": "E",
@@ -37113,7 +37113,7 @@ window.BANK = [
       {
         "etikett": "c",
         "fraga": "Bestäm tyngdaccelerationen vid ytan på Venus: \\(M=4{,}87\\cdot10^{24}\\) kg, \\(R=6\\,052\\) km.",
-        "t": "<p>Himlakroppen har massan \\(M\\) och radien \\(R\\). Bortse från rotationen.</p><p>Bestäm tyngdaccelerationen vid ytan på Venus: \\(M=4{,}87\\cdot10^{24}\\) kg, \\(R=6\\,052\\) km.</p>",
+        "t": "<p>En himlakropp har massan \\(M\\) och radien \\(R\\). Bortse från rotationen.</p><p>Bestäm tyngdaccelerationen vid ytan på Venus: \\(M=4{,}87\\cdot10^{24}\\) kg, \\(R=6\\,052\\) km.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tyngdacceleration vid ytan: \\(g=\\dfrac{GM}{R^2}\\) med \\(R=6{,}052\\cdot10^6\\ \\mathrm m\\)</p><div class=\"facit-matte\">\\[g=\\frac{6{,}67\\cdot10^{-11}\\cdot4{,}87\\cdot10^{24}}{(6{,}052\\cdot10^6)^2}\\approx8{,}87\\ \\mathrm{N/kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8,87 N/kg.</p></div>",
         "ledtrad": "<p>Vad är Venus radie i meter? Bör svaret likna jordens värde?</p>",
         "niva": "E",
@@ -37124,7 +37124,7 @@ window.BANK = [
       {
         "etikett": "d",
         "fraga": "Bestäm tyngdaccelerationen vid ytan på Jupiter: \\(M=1{,}90\\cdot10^{27}\\) kg, \\(R=69\\,900\\) km.",
-        "t": "<p>Himlakroppen har massan \\(M\\) och radien \\(R\\). Bortse från rotationen.</p><p>Bestäm tyngdaccelerationen vid ytan på Jupiter: \\(M=1{,}90\\cdot10^{27}\\) kg, \\(R=69\\,900\\) km.</p>",
+        "t": "<p>En himlakropp har massan \\(M\\) och radien \\(R\\). Bortse från rotationen.</p><p>Bestäm tyngdaccelerationen vid ytan på Jupiter: \\(M=1{,}90\\cdot10^{27}\\) kg, \\(R=69\\,900\\) km.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tyngdacceleration vid ytan: \\(g=\\dfrac{GM}{R^2}\\) med \\(R=6{,}99\\cdot10^7\\ \\mathrm m\\)</p><div class=\"facit-matte\">\\[g=\\frac{6{,}67\\cdot10^{-11}\\cdot1{,}90\\cdot10^{27}}{(6{,}99\\cdot10^7)^2}\\approx25{,}94\\ \\mathrm{N/kg}\\]</div></li><p>Med \\(G=6{,}674\\cdot10^{-11}\\) blir det 25,95 N/kg. Båda svaren godkänns.</p></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25,94 N/kg.</p></div>",
         "ledtrad": "<p>Vad är Jupiters radie i meter? Bör svaret bli större än jordens värde?</p>",
         "niva": "E",
@@ -68466,7 +68466,7 @@ window.BANK = [
     "id": "6.303",
     "kap": 6,
     "omr": "vatsketryck",
-    "t": "<p>Trycket är 101 kPa vid vätskans yta och 125 kPa vid botten.</p><p>Hur mycket ökar trycket från ytan till botten?</p>",
+    "t": "<p>I en tank med vätska är trycket 101 kPa vid ytan och 125 kPa vid botten.</p><p>Hur mycket ökar trycket från ytan till botten?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Absoluttryck: \\(p=p_0+\\Delta p\\), lös ut \\(\\Delta p\\)</p><div class=\"facit-matte\">\\[\\Delta p=p-p_0=125-101=24\\ \\mathrm{kPa}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(24\\,\\mathrm{kPa}\\).</p></div>",
     "niva": "E",
     "traningsniva": 1,
@@ -73228,7 +73228,7 @@ window.BANK = [
     "omr": "tryck",
     "niva": "C",
     "poang": "(1/3/0)",
-    "t": "<p>Föraren trycker på bromspedalen med 200 N. Pedalen fyrdubblar kraften på huvudkolven. Huvudkolvens area är 2,0 cm² och en bromskolvs area är 12 cm². Bortse först från förluster i systemet.</p><svg width=\"660\" height=\"300\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 660 300\" role=\"img\" aria-label=\"Förenklad hydraulisk broms med pedal, huvudkolv och bromskolv\"><defs><marker id=\"brake-arrow\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" fill=\"context-stroke\"/></marker></defs><rect width=\"660\" height=\"300\" rx=\"18\" fill=\"#F7F9FC\"/><g font-family=\"Arial, sans-serif\" font-size=\"15\" fill=\"#25313C\" stroke-linejoin=\"round\"><line x1=\"82\" y1=\"54\" x2=\"126\" y2=\"171\" stroke=\"#56616D\" stroke-width=\"12\" stroke-linecap=\"round\"/><circle cx=\"113\" cy=\"137\" r=\"7\" fill=\"#25313C\"/><line x1=\"44\" y1=\"74\" x2=\"73\" y2=\"115\" stroke=\"#C65D36\" stroke-width=\"4\" marker-end=\"url(#brake-arrow)\"/><text x=\"32.5\" y=\"58.3\">200 N</text><text x=\"37\" y=\"210\">pedal</text><text x=\"77\" y=\"230\">kraft × 4</text><rect x=\"145\" y=\"118\" width=\"115\" height=\"56\" rx=\"8\" fill=\"#E7EBEF\" stroke=\"#354552\" stroke-width=\"3\"/><rect x=\"151\" y=\"124\" width=\"24\" height=\"44\" fill=\"#B7C0C8\" stroke=\"#354552\" stroke-width=\"2\"/><rect x=\"175\" y=\"124\" width=\"78\" height=\"44\" fill=\"#CBE7F5\"/><line x1=\"126\" y1=\"171\" x2=\"151\" y2=\"151\" stroke=\"#56616D\" stroke-width=\"5\"/><text x=\"203\" y=\"102\" text-anchor=\"middle\">huvudkolv 2,0 cm²</text><path d=\"M253 146H430\" stroke=\"#2878A8\" stroke-width=\"18\" fill=\"none\"/><rect x=\"430\" y=\"104\" width=\"126\" height=\"84\" rx=\"10\" fill=\"#E7EBEF\" stroke=\"#354552\" stroke-width=\"3\"/><rect x=\"438\" y=\"112\" width=\"78\" height=\"68\" fill=\"#CBE7F5\"/><rect x=\"516\" y=\"112\" width=\"31\" height=\"68\" fill=\"#B7C0C8\" stroke=\"#354552\" stroke-width=\"2\"/><line x1=\"548\" y1=\"146\" x2=\"607\" y2=\"146\" stroke=\"#2E7D5B\" stroke-width=\"4\" marker-end=\"url(#brake-arrow)\"/><text x=\"493\" y=\"88\" text-anchor=\"middle\">bromskolv 12 cm²</text><text x=\"590\" y=\"129\" text-anchor=\"middle\">F?</text><circle cx=\"591\" cy=\"146\" r=\"42\" fill=\"none\" stroke=\"#56616D\" stroke-width=\"8\"/><text x=\"330\" y=\"210\" text-anchor=\"middle\" fill=\"#256A8A\">bromsvätska</text></g></svg><ol type=\"a\"><li>Bestäm kraften på huvudkolven.</li><li>Bestäm tryckökningen i bromsvätskan i MPa.</li><li>Bestäm kraften från en bromskolv.</li><li>Varför kan luft i bromssystemet göra att pedalen måste tryckas längre för samma bromsverkan?</li></ol>",
+    "t": "<p>En bilförare trycker på bromspedalen med 200 N. Pedalen fyrdubblar kraften på huvudkolven. Huvudkolvens area är 2,0 cm² och en bromskolvs area är 12 cm². Bortse först från förluster i systemet.</p><svg width=\"660\" height=\"300\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 660 300\" role=\"img\" aria-label=\"Förenklad hydraulisk broms med pedal, huvudkolv och bromskolv\"><defs><marker id=\"brake-arrow\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" fill=\"context-stroke\"/></marker></defs><rect width=\"660\" height=\"300\" rx=\"18\" fill=\"#F7F9FC\"/><g font-family=\"Arial, sans-serif\" font-size=\"15\" fill=\"#25313C\" stroke-linejoin=\"round\"><line x1=\"82\" y1=\"54\" x2=\"126\" y2=\"171\" stroke=\"#56616D\" stroke-width=\"12\" stroke-linecap=\"round\"/><circle cx=\"113\" cy=\"137\" r=\"7\" fill=\"#25313C\"/><line x1=\"44\" y1=\"74\" x2=\"73\" y2=\"115\" stroke=\"#C65D36\" stroke-width=\"4\" marker-end=\"url(#brake-arrow)\"/><text x=\"32.5\" y=\"58.3\">200 N</text><text x=\"37\" y=\"210\">pedal</text><text x=\"77\" y=\"230\">kraft × 4</text><rect x=\"145\" y=\"118\" width=\"115\" height=\"56\" rx=\"8\" fill=\"#E7EBEF\" stroke=\"#354552\" stroke-width=\"3\"/><rect x=\"151\" y=\"124\" width=\"24\" height=\"44\" fill=\"#B7C0C8\" stroke=\"#354552\" stroke-width=\"2\"/><rect x=\"175\" y=\"124\" width=\"78\" height=\"44\" fill=\"#CBE7F5\"/><line x1=\"126\" y1=\"171\" x2=\"151\" y2=\"151\" stroke=\"#56616D\" stroke-width=\"5\"/><text x=\"203\" y=\"102\" text-anchor=\"middle\">huvudkolv 2,0 cm²</text><path d=\"M253 146H430\" stroke=\"#2878A8\" stroke-width=\"18\" fill=\"none\"/><rect x=\"430\" y=\"104\" width=\"126\" height=\"84\" rx=\"10\" fill=\"#E7EBEF\" stroke=\"#354552\" stroke-width=\"3\"/><rect x=\"438\" y=\"112\" width=\"78\" height=\"68\" fill=\"#CBE7F5\"/><rect x=\"516\" y=\"112\" width=\"31\" height=\"68\" fill=\"#B7C0C8\" stroke=\"#354552\" stroke-width=\"2\"/><line x1=\"548\" y1=\"146\" x2=\"607\" y2=\"146\" stroke=\"#2E7D5B\" stroke-width=\"4\" marker-end=\"url(#brake-arrow)\"/><text x=\"493\" y=\"88\" text-anchor=\"middle\">bromskolv 12 cm²</text><text x=\"590\" y=\"129\" text-anchor=\"middle\">F?</text><circle cx=\"591\" cy=\"146\" r=\"42\" fill=\"none\" stroke=\"#56616D\" stroke-width=\"8\"/><text x=\"330\" y=\"210\" text-anchor=\"middle\" fill=\"#256A8A\">bromsvätska</text></g></svg><ol type=\"a\"><li>Bestäm kraften på huvudkolven.</li><li>Bestäm tryckökningen i bromsvätskan i MPa.</li><li>Bestäm kraften från en bromskolv.</li><li>Varför kan luft i bromssystemet göra att pedalen måste tryckas längre för samma bromsverkan?</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pedalen gör kraften fyra gånger så stor</p><div class=\"facit-matte\">\\[F=4\\cdot200=800\\ \\mathrm{N}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 800 N.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tryck: \\(p=\\dfrac{F}{A}\\)</p><p>Kraften på huvudkolven är 800 N. Arean är 2,0 cm² = 0,00020 m².</p><div class=\"facit-matte\">\\[\\Delta p=\\frac{800}{0{,}00020}=4\\,000\\,000\\ \\mathrm{Pa}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,0 MPa.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kraften från en tryckökning: \\(F=\\Delta p\\cdot A\\)</p><p>Tryckökningen 4,0 MPa är lika stor i hela vätskan. Bromskolvens area är 12 cm² = 0,0012 m².</p><div class=\"facit-matte\">\\[F=4\\,000\\,000\\cdot0{,}0012=4\\,800\\ \\mathrm{N}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 800 N.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Luft kan tryckas ihop</p><p>Bromsvätska kan nästan inte tryckas ihop, men det kan en luftbubbla. En del av pedalens rörelse går då åt till att trycka ihop luften. Därför måste pedalen tryckas längre.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Luft kan tryckas ihop. En del av pedalens rörelse går då åt till att trycka ihop luften.</p></div></div></div>",
     "familj": "Hydraulik",
     "formaga": [
@@ -82853,7 +82853,7 @@ window.BANK = [
     "niva": "E",
     "typ": "ems från polspänning och inre spänningsfall",
     "poang": "(1/0/0)",
-    "t": "<p>Polspänningen är \\(1{,}2\\ \\mathrm V\\) och det inre spänningsfallet är \\(0{,}3\\ \\mathrm V\\). Bestäm batteriets ems.</p>",
+    "t": "<p>Ett batteri har polspänningen \\(1{,}2\\ \\mathrm V\\) och det inre spänningsfallet \\(0{,}3\\ \\mathrm V\\). Bestäm batteriets ems.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ems: \\(\\mathcal E=U+U_r\\)</p><p>När batteriet levererar ström är ems summan av polspänningen och det inre spänningsfallet.</p><div class=\"facit-matte\">\\[\\mathcal E=1{,}2+0{,}3=1{,}5\\ \\mathrm V\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}5\\ \\mathrm V\\).</p></div>",
     "familj": "Ems, polspänning och inre resistans",
     "formaga": [
@@ -104377,7 +104377,7 @@ window.BANK = [
     "omr": "aktivitet",
     "niva": "E",
     "poang": "(3/0/0)",
-    "t": "<p>Aktiviteten mäts vid olika tider.</p><table><tr><th>\\(t\\) (min)</th><th>\\(A\\) (Bq)</th></tr><tr><td>0</td><td>800</td></tr><tr><td>10</td><td>566</td></tr><tr><td>20</td><td>400</td></tr><tr><td>30</td><td>283</td></tr><tr><td>40</td><td>200</td></tr></table><ol type=\"a\"><li>Bestäm halveringstiden i minuter ur tabellen.</li><li>Bestäm sönderfallskonstanten i s⁻¹.</li><li>Beräkna aktiviteten efter 60 minuter.</li></ol>",
+    "t": "<p>Aktiviteten hos ett prov mäts vid olika tider.</p><table><tr><th>\\(t\\) (min)</th><th>\\(A\\) (Bq)</th></tr><tr><td>0</td><td>800</td></tr><tr><td>10</td><td>566</td></tr><tr><td>20</td><td>400</td></tr><tr><td>30</td><td>283</td></tr><tr><td>40</td><td>200</td></tr></table><ol type=\"a\"><li>Bestäm halveringstiden i minuter ur tabellen.</li><li>Bestäm sönderfallskonstanten i s⁻¹.</li><li>Beräkna aktiviteten efter 60 minuter.</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Halveringstiden är tiden det tar för aktiviteten att halveras</p><p>Aktiviteten minskar från 800 Bq till 400 Bq på 20 minuter. Från 400 Bq till 200 Bq tar det också 20 minuter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 minuter.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Halveringstiden i sekunder</p><div class=\"facit-matte\">\\[T_{1/2}=20\\cdot60=1\\,200\\ \\mathrm{s}\\]</div></li><li><p class=\"facit-rubrik\">Sönderfallskonstanten: \\(\\lambda=\\dfrac{\\ln 2}{T_{1/2}}\\)</p><div class=\"facit-matte\">\\[\\lambda=\\frac{\\ln 2}{1\\,200}\\approx5{,}78\\cdot10^{-4}\\ \\mathrm{s^{-1}}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5{,}78\\cdot10^{-4}\\) s⁻¹.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal halveringstider: \\(n=\\dfrac{t}{T_{1/2}}\\)</p><div class=\"facit-matte\">\\[n=\\frac{60}{20}=3\\]</div></li><li><p class=\"facit-rubrik\">Tre halveringar: \\(A=\\dfrac{A_0}{2^3}\\)</p><div class=\"facit-matte\">\\[A=\\frac{800}{2^3}=100\\ \\mathrm{Bq}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 100 Bq.</p></div></div></div>",
     "familj": "Halveringstid ur diagram och mätdata",
     "formaga": [
@@ -104411,7 +104411,7 @@ window.BANK = [
     "familjTidigare": [
       "Radioaktivt sönderfall, aktivitet och halveringstid"
     ],
-    "spelIntro": "<p>Aktiviteten mäts vid olika tider.</p><table><tr><th>\\(t\\) (min)</th><th>\\(A\\) (Bq)</th></tr><tr><td>0</td><td>800</td></tr><tr><td>10</td><td>566</td></tr><tr><td>20</td><td>400</td></tr><tr><td>30</td><td>283</td></tr><tr><td>40</td><td>200</td></tr></table>",
+    "spelIntro": "<p>Aktiviteten hos ett prov mäts vid olika tider.</p><table><tr><th>\\(t\\) (min)</th><th>\\(A\\) (Bq)</th></tr><tr><td>0</td><td>800</td></tr><tr><td>10</td><td>566</td></tr><tr><td>20</td><td>400</td></tr><tr><td>30</td><td>283</td></tr><tr><td>40</td><td>200</td></tr></table>",
     "spelDelning": "deluppgifter",
     "spelDelar": [
       {
@@ -104429,7 +104429,7 @@ window.BANK = [
         "traningsniva": 1,
         "poang": "1/0/0",
         "ledtrad": "<p>Vid vilken tid är aktiviteten hälften av 800 Bq?</p>",
-        "t": "<p>Aktiviteten mäts vid olika tider.</p><table><tr><th>\\(t\\) (min)</th><th>\\(A\\) (Bq)</th></tr><tr><td>0</td><td>800</td></tr><tr><td>10</td><td>566</td></tr><tr><td>20</td><td>400</td></tr><tr><td>30</td><td>283</td></tr><tr><td>40</td><td>200</td></tr></table><p>Bestäm halveringstiden i minuter ur tabellen.</p>",
+        "t": "<p>Aktiviteten hos ett prov mäts vid olika tider.</p><table><tr><th>\\(t\\) (min)</th><th>\\(A\\) (Bq)</th></tr><tr><td>0</td><td>800</td></tr><tr><td>10</td><td>566</td></tr><tr><td>20</td><td>400</td></tr><tr><td>30</td><td>283</td></tr><tr><td>40</td><td>200</td></tr></table><p>Bestäm halveringstiden i minuter ur tabellen.</p>",
         "arbetsinsats": 1,
         "miniräknare": true
       },
@@ -104448,7 +104448,7 @@ window.BANK = [
         "traningsniva": 2,
         "poang": "1/0/0",
         "ledtrad": "<p>Vilken halveringstid visar tabellen? Hur många sekunder är den?</p>",
-        "t": "<p>Aktiviteten mäts vid olika tider.</p><table><tr><th>\\(t\\) (min)</th><th>\\(A\\) (Bq)</th></tr><tr><td>0</td><td>800</td></tr><tr><td>10</td><td>566</td></tr><tr><td>20</td><td>400</td></tr><tr><td>30</td><td>283</td></tr><tr><td>40</td><td>200</td></tr></table><p>Bestäm sönderfallskonstanten i s⁻¹.</p>",
+        "t": "<p>Aktiviteten hos ett prov mäts vid olika tider.</p><table><tr><th>\\(t\\) (min)</th><th>\\(A\\) (Bq)</th></tr><tr><td>0</td><td>800</td></tr><tr><td>10</td><td>566</td></tr><tr><td>20</td><td>400</td></tr><tr><td>30</td><td>283</td></tr><tr><td>40</td><td>200</td></tr></table><p>Bestäm sönderfallskonstanten i s⁻¹.</p>",
         "arbetsinsats": 1,
         "miniräknare": true
       },
@@ -104467,7 +104467,7 @@ window.BANK = [
         "traningsniva": 1,
         "poang": "1/0/0",
         "ledtrad": "<p>Hur många halveringstider är 60 minuter?</p>",
-        "t": "<p>Aktiviteten mäts vid olika tider.</p><table><tr><th>\\(t\\) (min)</th><th>\\(A\\) (Bq)</th></tr><tr><td>0</td><td>800</td></tr><tr><td>10</td><td>566</td></tr><tr><td>20</td><td>400</td></tr><tr><td>30</td><td>283</td></tr><tr><td>40</td><td>200</td></tr></table><p>Beräkna aktiviteten efter 60 minuter.</p>",
+        "t": "<p>Aktiviteten hos ett prov mäts vid olika tider.</p><table><tr><th>\\(t\\) (min)</th><th>\\(A\\) (Bq)</th></tr><tr><td>0</td><td>800</td></tr><tr><td>10</td><td>566</td></tr><tr><td>20</td><td>400</td></tr><tr><td>30</td><td>283</td></tr><tr><td>40</td><td>200</td></tr></table><p>Beräkna aktiviteten efter 60 minuter.</p>",
         "arbetsinsats": 1,
         "miniräknare": true
       }
@@ -104645,7 +104645,7 @@ window.BANK = [
     "omr": "aktivitet",
     "niva": "E",
     "poang": "(1/0/0)",
-    "t": "<p>Aktiviteten är 150 Bq efter två halveringstider. Vilken var aktiviteten från början?</p>",
+    "t": "<p>Aktiviteten hos ett prov är 150 Bq efter två halveringstider. Vilken var aktiviteten från början?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två halveringstider halverar aktiviteten två gånger</p><div class=\"facit-matte\">\\[A=\\frac{A_0}{2^2}\\]</div></li><li><p class=\"facit-rubrik\">Lös ut startaktiviteten</p><div class=\"facit-matte\">\\[A_0=150\\cdot2^2=600\\ \\mathrm{Bq}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 600 Bq</p></div>",
     "familj": "Halveringstid i hela steg",
     "formaga": [
@@ -104675,7 +104675,7 @@ window.BANK = [
     "omr": "aktivitet",
     "niva": "E",
     "poang": "(1/0/0)",
-    "t": "<p>Aktiviteten minskar från 800 Bq till 100 Bq. Hur många halveringstider har gått?</p>",
+    "t": "<p>Aktiviteten hos ett prov minskar från 800 Bq till 100 Bq. Hur många halveringstider har gått?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Följ halveringarna: \\(A=\\dfrac{A_0}{2^n}\\)</p><div class=\"facit-matte\">\\[800\\to400\\to200\\to100\\ \\mathrm{Bq}\\]</div><p>Aktiviteten har halverats tre gånger.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 halveringstider.</p></div>",
     "familj": "Halveringstid i hela steg",
     "formaga": [
@@ -108214,7 +108214,7 @@ window.BANK = [
     "omr": "aktivitet",
     "niva": "E",
     "poang": "(1/0/0)",
-    "t": "<p>Halveringstiden är 10 minuter. Hur lång tid tar det för aktiviteten att minska till en åttondel?</p>",
+    "t": "<p>Ett radioaktivt ämne har halveringstiden 10 minuter. Hur lång tid tar det för aktiviteten att minska till en åttondel?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal halveringar: \\(\\dfrac{1}{8}=\\dfrac{1}{2^3}\\)</p><div class=\"facit-matte\">\\[1\\to\\frac{1}{2}\\to\\frac{1}{4}\\to\\frac{1}{8}\\]</div><p>Aktiviteten har halverats tre gånger.</p></li><li><p class=\"facit-rubrik\">Tiden: \\(t=nT_{1/2}\\)</p><div class=\"facit-matte\">\\[t=3\\cdot10=30\\ \\mathrm{min}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 30 minuter.</p></div>",
     "familj": "Halveringstid i hela steg",
     "formaga": [
@@ -110076,7 +110076,7 @@ window.BANK = [
     "omr": "aktivitet",
     "niva": "E",
     "poang": "(4/0/0)",
-    "t": "<p>Startaktiviteten är 640 Bq och halveringstiden är 15 minuter.</p><ol type=\"a\"><li>Bestäm tiden, andelen kvar och aktiviteten efter 1 halveringstid.</li><li>Bestäm tiden, andelen kvar och aktiviteten efter 2 halveringstider.</li><li>Bestäm tiden, andelen kvar och aktiviteten efter 3 halveringstider.</li><li>Bestäm tiden, andelen kvar och aktiviteten efter 4 halveringstider.</li></ol>",
+    "t": "<p>Ett prov har startaktiviteten 640 Bq och halveringstiden 15 minuter.</p><ol type=\"a\"><li>Bestäm tiden, andelen kvar och aktiviteten efter 1 halveringstid.</li><li>Bestäm tiden, andelen kvar och aktiviteten efter 2 halveringstider.</li><li>Bestäm tiden, andelen kvar och aktiviteten efter 3 halveringstider.</li><li>Bestäm tiden, andelen kvar och aktiviteten efter 4 halveringstider.</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En halveringstid: \\(A=\\dfrac{A_0}{2}\\)</p><p>Det har gått 15 minuter och hälften av kärnorna, 50 %, är kvar.</p><div class=\"facit-matte\">\\[A=\\frac{640}{2}=320\\ \\mathrm{Bq}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 minuter, 50 % och 320 Bq.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tiden: \\(t=nT_{1/2}\\)</p><div class=\"facit-matte\">\\[t=2\\cdot15=30\\ \\mathrm{min}\\]</div></li><li><p class=\"facit-rubrik\">Två halveringar: \\(A=\\dfrac{A_0}{2^2}\\)</p><p>Andelen kvar är \\(\\dfrac{1}{4}\\), alltså 25 %.</p><div class=\"facit-matte\">\\[A=\\frac{640}{2^2}=160\\ \\mathrm{Bq}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 30 minuter, 25 % och 160 Bq.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tiden: \\(t=nT_{1/2}\\)</p><div class=\"facit-matte\">\\[t=3\\cdot15=45\\ \\mathrm{min}\\]</div></li><li><p class=\"facit-rubrik\">Tre halveringar: \\(A=\\dfrac{A_0}{2^3}\\)</p><p>Andelen kvar är \\(\\dfrac{1}{8}\\), alltså 12,5 %.</p><div class=\"facit-matte\">\\[A=\\frac{640}{2^3}=80\\ \\mathrm{Bq}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 45 minuter, 12,5 % och 80 Bq.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tiden: \\(t=nT_{1/2}\\)</p><div class=\"facit-matte\">\\[t=4\\cdot15=60\\ \\mathrm{min}\\]</div></li><li><p class=\"facit-rubrik\">Fyra halveringar: \\(A=\\dfrac{A_0}{2^4}\\)</p><p>Andelen kvar är \\(\\dfrac{1}{16}\\), alltså 6,25 %.</p><div class=\"facit-matte\">\\[A=\\frac{640}{2^4}=40\\ \\mathrm{Bq}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60 minuter, 6,25 % och 40 Bq.</p></div></div></div>",
     "familj": "Halveringstid i hela steg",
     "formaga": [
@@ -110145,7 +110145,7 @@ window.BANK = [
     "familjTidigare": [
       "Radioaktivt sönderfall, aktivitet och halveringstid"
     ],
-    "spelIntro": "<p>Startaktiviteten är 640 Bq och halveringstiden är 15 minuter.</p>",
+    "spelIntro": "<p>Ett prov har startaktiviteten 640 Bq och halveringstiden 15 minuter.</p>",
     "spelDelning": "deluppgifter",
     "spelDelar": [
       {
@@ -110175,7 +110175,7 @@ window.BANK = [
         "traningsniva": 1,
         "poang": "1/0/0",
         "ledtrad": "<p>Vad händer med andelen och aktiviteten efter en halveringstid?</p>",
-        "t": "<p>Startaktiviteten är 640 Bq och halveringstiden är 15 minuter.</p><p>Bestäm tiden, andelen kvar och aktiviteten efter 1 halveringstid.</p>",
+        "t": "<p>Ett prov har startaktiviteten 640 Bq och halveringstiden 15 minuter.</p><p>Bestäm tiden, andelen kvar och aktiviteten efter 1 halveringstid.</p>",
         "arbetsinsats": 1,
         "svarsstruktur": "ordnad",
         "svarEtiketter": [
@@ -110212,7 +110212,7 @@ window.BANK = [
         "traningsniva": 1,
         "poang": "1/0/0",
         "ledtrad": "<p>Vad är hälften av hälften? Hur många minuter har gått?</p>",
-        "t": "<p>Startaktiviteten är 640 Bq och halveringstiden är 15 minuter.</p><p>Bestäm tiden, andelen kvar och aktiviteten efter 2 halveringstider.</p>",
+        "t": "<p>Ett prov har startaktiviteten 640 Bq och halveringstiden 15 minuter.</p><p>Bestäm tiden, andelen kvar och aktiviteten efter 2 halveringstider.</p>",
         "arbetsinsats": 1,
         "svarsstruktur": "ordnad",
         "svarEtiketter": [
@@ -110249,7 +110249,7 @@ window.BANK = [
         "traningsniva": 1,
         "poang": "1/0/0",
         "ledtrad": "Vad händer med aktiviteten under varje halveringstid? Hur många minuter är tre halveringstider?",
-        "t": "<p>Startaktiviteten är 640 Bq och halveringstiden är 15 minuter.</p><p>Bestäm tiden, andelen kvar och aktiviteten efter 3 halveringstider.</p>",
+        "t": "<p>Ett prov har startaktiviteten 640 Bq och halveringstiden 15 minuter.</p><p>Bestäm tiden, andelen kvar och aktiviteten efter 3 halveringstider.</p>",
         "arbetsinsats": 1,
         "svarsstruktur": "ordnad",
         "svarEtiketter": [
@@ -110286,7 +110286,7 @@ window.BANK = [
         "traningsniva": 1,
         "poang": "1/0/0",
         "ledtrad": "<p>Vad blir andelen när du halverar en gång till efter tre? Hur många minuter är fyra perioder?</p>",
-        "t": "<p>Startaktiviteten är 640 Bq och halveringstiden är 15 minuter.</p><p>Bestäm tiden, andelen kvar och aktiviteten efter 4 halveringstider.</p>",
+        "t": "<p>Ett prov har startaktiviteten 640 Bq och halveringstiden 15 minuter.</p><p>Bestäm tiden, andelen kvar och aktiviteten efter 4 halveringstider.</p>",
         "arbetsinsats": 1,
         "svarsstruktur": "ordnad",
         "svarEtiketter": [
@@ -112748,7 +112748,7 @@ window.BANK = [
     "omr": "aktivitet",
     "niva": "C",
     "poang": "(0/1/0)",
-    "t": "<p>Halveringstiden är 12 timmar. Hur lång tid tar det innan aktiviteten är 10 % av startvärdet?</p>",
+    "t": "<p>Ett spårämne har halveringstiden 12 timmar. Hur lång tid tar det innan aktiviteten är 10 % av startvärdet?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sönderfallslagen: \\(\\dfrac{A}{A_0}=2^{-t/T_{1/2}}\\)</p><div class=\"facit-matte\">\\[0{,}10=2^{-t/12}\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(t\\) med logaritmer</p><div class=\"facit-matte\">\\[\\ln 0{,}10=-\\frac{t}{12}\\cdot\\ln 2\\]</div><div class=\"facit-matte\">\\[t=-12\\cdot\\frac{\\ln 0{,}10}{\\ln 2}\\approx39{,}9\\ \\mathrm{h}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 39,9 timmar.</p></div>",
     "familj": "Sönderfallslagen och datering",
     "formaga": [
@@ -115877,7 +115877,7 @@ window.BANK = [
     "omr": "aktivitet",
     "niva": "E",
     "poang": "(1/0/0)",
-    "t": "<p>Halveringstiden är 6,0 timmar. Hur många procent av startaktiviteten återstår efter 27 timmar?</p>",
+    "t": "<p>Ett radioaktivt preparat har halveringstiden 6,0 timmar. Hur många procent av startaktiviteten återstår efter 27 timmar?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sönderfallslagen: \\(A=A_0\\cdot\\left(\\dfrac12\\right)^{t/T_{1/2}}\\)</p><div class=\"facit-matte\">\\[\\frac{A}{A_0}=\\left(\\frac12\\right)^{27/6{,}0}=2^{-4{,}5}\\approx0{,}0442\\]</div></li><li><p class=\"facit-rubrik\">Omvandla till procent</p><div class=\"facit-matte\">\\[0{,}0442=4{,}42\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,42 %</p></div>",
     "familj": "Sönderfallslagen och datering",
     "formaga": [
@@ -116025,7 +116025,7 @@ window.BANK = [
     "omr": "aktivitet",
     "niva": "E",
     "poang": "(1/0/0)",
-    "t": "<p>Halveringstiden är 10 timmar. Bestäm sönderfallskonstanten i s⁻¹.</p>",
+    "t": "<p>En nuklid har halveringstiden 10 timmar. Bestäm sönderfallskonstanten i s⁻¹.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Halveringstiden i sekunder</p><div class=\"facit-matte\">\\[T_{1/2}=10\\cdot3\\,600=36\\,000\\ \\mathrm{s}\\]</div></li><li><p class=\"facit-rubrik\">Sönderfallskonstanten: \\(\\lambda=\\dfrac{\\ln 2}{T_{1/2}}\\)</p><div class=\"facit-matte\">\\[\\lambda=\\frac{\\ln 2}{36\\,000}\\approx1{,}93\\cdot10^{-5}\\ \\mathrm{s^{-1}}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}93\\cdot10^{-5}\\) s⁻¹.</p></div>",
     "familj": "Aktivitet och antal kärnor",
     "formaga": [
@@ -116055,7 +116055,7 @@ window.BANK = [
     "omr": "aktivitet",
     "niva": "E",
     "poang": "(3/0/0)",
-    "t": "<p>Aktiviteten minskar från 800 Bq till 200 Bq på 15 timmar.</p><ol type=\"a\"><li>Hur många halveringstider har gått?</li><li>Bestäm halveringstiden i timmar.</li><li>Vilken aktivitet väntas efter ytterligare 15 timmar?</li></ol>",
+    "t": "<p>Aktiviteten hos ett prov minskar från 800 Bq till 200 Bq på 15 timmar.</p><ol type=\"a\"><li>Hur många halveringstider har gått?</li><li>Bestäm halveringstiden i timmar.</li><li>Vilken aktivitet väntas efter ytterligare 15 timmar?</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Följ halveringarna: \\(A=\\dfrac{A_0}{2^n}\\)</p><div class=\"facit-matte\">\\[800\\to400\\to200\\ \\mathrm{Bq}\\]</div><p>Aktiviteten har halverats två gånger.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 halveringstider.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Följ halveringarna: \\(A=\\dfrac{A_0}{2^n}\\)</p><div class=\"facit-matte\">\\[800\\to400\\to200\\ \\mathrm{Bq}\\]</div><p>Aktiviteten har halverats två gånger.</p></li><li><p class=\"facit-rubrik\">Tiden för en halvering: \\(T_{1/2}=\\dfrac{t}{n}\\)</p><div class=\"facit-matte\">\\[T_{1/2}=\\frac{15}{2}=7{,}5\\ \\mathrm{h}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7,5 timmar.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lika lång tid ger lika många halveringar</p><p>På 15 timmar minskar aktiviteten till en fjärdedel, från 800 Bq till 200 Bq. Under de följande 15 timmarna minskar den till en fjärdedel igen.</p><div class=\"facit-matte\">\\[A=\\frac{200}{4}=50\\ \\mathrm{Bq}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 50 Bq.</p></div></div></div>",
     "familj": "Halveringstid i hela steg",
     "formaga": [
@@ -116097,7 +116097,7 @@ window.BANK = [
     "familjNyckelTidigare": "aktivitet__radioaktivt_sonderfall_och_halveringstid",
     "ledtrad": "<p>Hur många gånger måste 800 halveras för att bli 200? Hur många timmar tar varje gång?</p>",
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Aktiviteten minskar från 800 Bq till 200 Bq på 15 timmar.</p>",
+    "spelIntro": "<p>Aktiviteten hos ett prov minskar från 800 Bq till 200 Bq på 15 timmar.</p>",
     "spelDelar": [
       {
         "etikett": "a",
@@ -116114,7 +116114,7 @@ window.BANK = [
         "traningsniva": 1,
         "poang": "1/0/0",
         "ledtrad": "<p>Halvera 800 Bq tills du når 200 Bq. Hur många gånger halverade du?</p>",
-        "t": "<p>Aktiviteten minskar från 800 Bq till 200 Bq på 15 timmar.</p><p>Hur många halveringstider har gått?</p>",
+        "t": "<p>Aktiviteten hos ett prov minskar från 800 Bq till 200 Bq på 15 timmar.</p><p>Hur många halveringstider har gått?</p>",
         "arbetsinsats": 1,
         "miniräknare": true
       },
@@ -116133,7 +116133,7 @@ window.BANK = [
         "traningsniva": 1,
         "poang": "1/0/0",
         "ledtrad": "<p>Hur många halveringar sker på 15 timmar?</p>",
-        "t": "<p>Aktiviteten minskar från 800 Bq till 200 Bq på 15 timmar.</p><p>Bestäm halveringstiden i timmar.</p>",
+        "t": "<p>Aktiviteten hos ett prov minskar från 800 Bq till 200 Bq på 15 timmar.</p><p>Bestäm halveringstiden i timmar.</p>",
         "arbetsinsats": 1,
         "miniräknare": true
       },
@@ -116152,7 +116152,7 @@ window.BANK = [
         "traningsniva": 1,
         "poang": "1/0/0",
         "ledtrad": "<p>Vad händer med aktiviteten under de första 15 timmarna? Samma sak händer en gång till.</p>",
-        "t": "<p>Aktiviteten minskar från 800 Bq till 200 Bq på 15 timmar.</p><p>Halveringstiden är 7,5 timmar. Hur stor är aktiviteten efter ytterligare 15 timmar?</p>",
+        "t": "<p>Aktiviteten hos ett prov minskar från 800 Bq till 200 Bq på 15 timmar.</p><p>Halveringstiden är 7,5 timmar. Hur stor är aktiviteten efter ytterligare 15 timmar?</p>",
         "arbetsinsats": 1,
         "miniräknare": true
       }
@@ -116861,7 +116861,7 @@ window.BANK = [
     "omr": "aktivitet",
     "niva": "E",
     "poang": "(3/0/0)",
-    "t": "<p>Aktiviteten minskar från 800 Bq till 50 Bq. Halveringstiden är 20 minuter.</p><ol type=\"a\"><li>Med vilken faktor har aktiviteten minskat?</li><li>Hur många halveringstider har gått?</li><li>Hur lång tid har gått?</li></ol>",
+    "t": "<p>Aktiviteten hos ett prov minskar från 800 Bq till 50 Bq. Halveringstiden är 20 minuter.</p><ol type=\"a\"><li>Med vilken faktor har aktiviteten minskat?</li><li>Hur många halveringstider har gått?</li><li>Hur lång tid har gått?</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorn: \\(\\dfrac{A_0}{A}\\)</p><div class=\"facit-matte\">\\[\\frac{800}{50}=16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Med faktorn 16.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Följ halveringarna: \\(A=\\dfrac{A_0}{2^n}\\)</p><div class=\"facit-matte\">\\[800\\to400\\to200\\to100\\to50\\ \\mathrm{Bq}\\]</div><p>Aktiviteten har halverats fyra gånger.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 halveringstider.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tiden: \\(t=nT_{1/2}\\)</p><p>Aktiviteten halveras fyra gånger: 800 → 400 → 200 → 100 → 50 Bq.</p><div class=\"facit-matte\">\\[t=4\\cdot20=80\\ \\mathrm{min}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 80 minuter.</p></div></div></div>",
     "familj": "Halveringstid i hela steg",
     "formaga": [
@@ -116903,7 +116903,7 @@ window.BANK = [
     "familjNyckelTidigare": "aktivitet__radioaktivt_sonderfall_och_halveringstid",
     "ledtrad": "<p>Hur många gånger går 50 i 800? Hur många fördubblingar är det?</p>",
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Aktiviteten minskar från 800 Bq till 50 Bq. Halveringstiden är 20 minuter.</p>",
+    "spelIntro": "<p>Aktiviteten hos ett prov minskar från 800 Bq till 50 Bq. Halveringstiden är 20 minuter.</p>",
     "spelDelar": [
       {
         "etikett": "a",
@@ -116920,7 +116920,7 @@ window.BANK = [
         "traningsniva": 1,
         "poang": "1/0/0",
         "ledtrad": "<p>Hur många gånger större var aktiviteten från början?</p>",
-        "t": "<p>Aktiviteten minskar från 800 Bq till 50 Bq. Halveringstiden är 20 minuter.</p><p>Med vilken faktor har den minskat?</p>",
+        "t": "<p>Aktiviteten hos ett prov minskar från 800 Bq till 50 Bq. Halveringstiden är 20 minuter.</p><p>Med vilken faktor har den minskat?</p>",
         "arbetsinsats": 1,
         "miniräknare": true
       },
@@ -116939,7 +116939,7 @@ window.BANK = [
         "traningsniva": 1,
         "poang": "1/0/0",
         "ledtrad": "<p>Halvera 800 Bq tills du når 50 Bq. Hur många gånger halverade du?</p>",
-        "t": "<p>Aktiviteten minskar från 800 Bq till 50 Bq. Halveringstiden är 20 minuter.</p><p>Hur många halveringstider har gått?</p>",
+        "t": "<p>Aktiviteten hos ett prov minskar från 800 Bq till 50 Bq. Halveringstiden är 20 minuter.</p><p>Hur många halveringstider har gått?</p>",
         "arbetsinsats": 1,
         "miniräknare": true
       },
@@ -116958,7 +116958,7 @@ window.BANK = [
         "traningsniva": 2,
         "poang": "1/0/0",
         "ledtrad": "<p>Hur många halveringar behövs? Hur lång tid tar varje halvering?</p>",
-        "t": "<p>Aktiviteten minskar från 800 Bq till 50 Bq. Halveringstiden är 20 minuter.</p><p>Hur lång tid har gått?</p>",
+        "t": "<p>Aktiviteten hos ett prov minskar från 800 Bq till 50 Bq. Halveringstiden är 20 minuter.</p><p>Hur lång tid har gått?</p>",
         "arbetsinsats": 1,
         "miniräknare": true
       }
@@ -117856,7 +117856,7 @@ window.BANK = [
     "omr": "stralning_materia",
     "niva": "E",
     "poang": "(1/0/0)",
-    "t": "<p>Strålningen ger 640 µSv per timme utan blyskärm. Varje 1,2 cm bly halverar strålningen. Hur tjockt blyskikt behövs för att sänka dosen per timme till 20 µSv?</p>",
+    "t": "<p>En strålkälla ger 640 µSv per timme utan blyskärm. Varje 1,2 cm bly halverar strålningen. Hur tjockt blyskikt behövs för att sänka dosen per timme till 20 µSv?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal halveringar: \\(\\left(\\dfrac{1}{2}\\right)^n=\\dfrac{20}{640}\\)</p><p>Dosen per timme ska minska till en trettioandradel.</p><div class=\"facit-matte\">\\[\\frac{20}{640}=\\left(\\frac{1}{2}\\right)^5\\]</div></li><li><p class=\"facit-rubrik\">Tjockleken: \\(d=n\\cdot d_{1/2}\\)</p><div class=\"facit-matte\">\\[d=5\\cdot1{,}2=6{,}0\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6,0 cm.</p></div>",
     "familj": "Skärmning och halveringstjocklek",
     "formaga": [
@@ -124510,7 +124510,7 @@ window.BANK = [
     "niva": "C",
     "typ": "pråm som bromsas",
     "poang": "(0/3/0)",
-    "t": "<p>Pråmen har massan 1500 ton och glider med farten 3,0 m/s. Bogserbåten drar bakåt i pråmen med en konstant kraft på 12 kN. Bortse från vattnets motstånd.</p><ol type=\"a\"><li>Vilken fart har pråmen efter 10 s?</li><li>Hur lång tid tar det att stoppa pråmen?</li><li>I ett nytt försök ska pråmen stoppas från 3,0 m/s på 1,0 minut. Hur stor medelkraft bakåt behövs?</li></ol>",
+    "t": "<p>En pråm bromsas av en bogserbåt. Pråmen har massan 1500 ton och glider med farten 3,0 m/s. Bogserbåten drar bakåt i pråmen med en konstant kraft på 12 kN. Bortse från vattnets motstånd.</p><ol type=\"a\"><li>Vilken fart har pråmen efter 10 s?</li><li>Hur lång tid tar det att stoppa pråmen?</li><li>I ett nytt försök ska pråmen stoppas från 3,0 m/s på 1,0 minut. Hur stor medelkraft bakåt behövs?</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Impulslagen: \\(F\\Delta t=m\\Delta v\\), lös ut \\(\\Delta v\\)</p><p>Räkna pråmens riktning som positiv. Massan är 1500 ton = 1 500 000 kg och kraften är −12 kN = −12 000 N.</p><div class=\"facit-matte\">\\[\\Delta v=\\frac{-12\\,000\\cdot10}{1\\,500\\,000}=-0{,}08\\ \\mathrm{m/s}\\]</div></li><li><p class=\"facit-rubrik\">Den nya farten: \\(v=v_0+\\Delta v\\)</p><div class=\"facit-matte\">\\[v=3{,}0-0{,}08=2{,}92\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,92 m/s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Impulslagen: \\(F\\Delta t=mv-mv_0\\) med \\(v=0\\)</p><p>Massan är 1500 ton = 1 500 000 kg och kraften är −12 kN = −12 000 N.</p><div class=\"facit-matte\">\\[-12\\,000\\cdot\\Delta t=-1\\,500\\,000\\cdot3{,}0\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(\\Delta t\\)</p><div class=\"facit-matte\">\\[\\Delta t=\\frac{4\\,500\\,000}{12\\,000}=375\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 375 s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Impulslagen: \\(F\\Delta t=mv-mv_0\\) med \\(v=0\\)</p><p>Massan är 1500 ton = 1 500 000 kg och tiden är 1,0 minut = 60 s.</p><div class=\"facit-matte\">\\[F\\cdot60=-1\\,500\\,000\\cdot3{,}0\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(F\\)</p><div class=\"facit-matte\">\\[60F=-4\\,500\\,000\\]</div><div class=\"facit-matte\">\\[F=\\frac{-4\\,500\\,000}{60}=-75\\,000\\ \\mathrm{N}\\]</div><p>Minustecknet betyder att kraften är riktad bakåt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 75 000 N bakåt.</p></div></div></div>",
     "id": "5.371",
     "miniräknare": true,
@@ -124955,7 +124955,7 @@ window.BANK = [
     "niva": "E",
     "typ": "boll som studsar mot vägg",
     "poang": "(2/0/0)",
-    "t": "<p>Bollen har massan 0,35 kg. Den rullar mot väggen med farten 5,0 m/s och studsar rakt tillbaka med farten 3,1 m/s. Studsen varar i 55 ms.</p><ol type=\"a\"><li>Hur mycket ändras bollens rörelsemängd?</li><li>Hur stor är medelkraften från väggen på bollen?</li></ol>",
+    "t": "<p>En boll studsar mot en vägg. Bollen har massan 0,35 kg. Den rullar mot väggen med farten 5,0 m/s och studsar rakt tillbaka med farten 3,1 m/s. Studsen varar i 55 ms.</p><ol type=\"a\"><li>Hur mycket ändras bollens rörelsemängd?</li><li>Hur stor är medelkraften från väggen på bollen?</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ändring i rörelsemängd: \\(\\Delta p=mv-mv_0\\), positiv riktning mot väggen</p><p>Hastigheten är 5,0 m/s före studsen och −3,1 m/s efter.</p><div class=\"facit-matte\">\\[\\Delta p=0{,}35\\cdot(-3{,}1)-0{,}35\\cdot5{,}0\\approx-2{,}84\\ \\mathrm{kg\\cdot m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> −2,84 kg·m/s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Impulslagen: \\(F\\Delta t=\\Delta p\\), lös ut \\(F\\)</p><p>Studsen varar i 55 ms = 0,055 s. Ändringen i rörelsemängd är −2,84 kg·m/s.</p><div class=\"facit-matte\">\\[F=\\frac{\\Delta p}{\\Delta t}=\\frac{-2{,}84}{0{,}055}\\approx-51{,}6\\ \\mathrm{N}\\]</div><p>Minustecknet betyder att kraften är riktad bort från väggen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> −51,6 N.</p></div></div></div>",
     "id": "5.381",
     "miniräknare": true,
@@ -125141,7 +125141,7 @@ window.BANK = [
     "niva": "E",
     "typ": "baseboll slås tillbaka",
     "poang": "(2/0/0)",
-    "t": "<p>Bollen har massan 145 g. Den kommer med farten 45,0 m/s och slås rakt tillbaka med farten 55,0 m/s. Slagträet är i kontakt med bollen i 2,0 ms.</p><ol type=\"a\"><li>Hur stor impuls får bollen?</li><li>Hur stor är medelkraften på bollen?</li></ol>",
+    "t": "<p>En baseboll slås tillbaka med ett slagträ. Bollen har massan 145 g. Den kommer med farten 45,0 m/s och slås rakt tillbaka med farten 55,0 m/s. Slagträet är i kontakt med bollen i 2,0 ms.</p><ol type=\"a\"><li>Hur stor impuls får bollen?</li><li>Hur stor är medelkraften på bollen?</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Impulslagen: \\(I=mv-mv_0\\)</p><p>Räkna bollens nya riktning som positiv. Då är hastigheten −45,0 m/s före slaget och 55,0 m/s efter. Massan är 145 g = 0,145 kg.</p><div class=\"facit-matte\">\\[I=0{,}145\\cdot55{,}0-0{,}145\\cdot(-45{,}0)=14{,}5\\ \\mathrm{Ns}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 14,5 Ns.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Impuls: \\(I=F\\Delta t\\), lös ut \\(F\\)</p><p>Impulsen är 14,5 Ns. Tiden är 2,0 ms = 0,0020 s.</p><div class=\"facit-matte\">\\[F=\\frac{I}{\\Delta t}=\\frac{14{,}5}{0{,}0020}=7\\,250\\ \\mathrm{N}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7 250 N.</p></div></div></div>",
     "id": "5.384",
     "miniräknare": true,
@@ -130760,7 +130760,7 @@ window.BANK = [
     "poang": "(0/3/0)",
     "t": "<p>Följande blandningar görs i ett kärl. Bortse från eventuella värmeförluster till omgivningen.</p><ol type=\"a\"><li>Man leder in 50 g vattenånga vid 100 °C i 5,0 liter vatten vid 11 °C. Vilken blir sluttemperaturen?</li><li>Is med massan 0,50 kg och temperaturen 0 °C smälts med vattenånga vid 100 °C. Allt får sluttemperaturen 0 °C. Hur mycket vattenånga behövs?</li><li>Is vid 0 °C och vattenånga vid 100 °C blandas. Sluttemperaturen blir 50 °C. Hur många gånger så stor är isens massa som ångans massa?</li></ol>",
     "kgInstruktion": "Vattnets specifika värmekapacitet är 4,18 kJ/(kg·K). Isens smältvärme är 334 kJ/kg. Vattnets ångbildningsvärme är 2260 kJ/kg.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massa ur vattenvolym: \\(m_v=\\rho V\\)</p><p>Med överslagsvärdet 1,0 kg/liter är vattenmassan 5,0 kg. Med tabellvärdet 0,997 kg/liter är den i stället 4,985 kg.</p></li><li><p class=\"facit-rubrik\">Energibalans: \\(E_{\\text{av}}=E_{\\text{up}}\\)</p><p>Ångan kondenserar, och vattnet som bildas svalnar från 100 °C till sluttemperaturen \\(T\\). Det kalla vattnet värms från 11 °C till \\(T\\). Energierna räknas i kJ.</p><div class=\"facit-matte\">\\[\\begin{gathered}E_{\\text{kond}}=0{,}050\\cdot2260=113\\\\E_{\\text{kyl}}=0{,}050\\cdot4{,}18\\cdot(100-T)=20{,}9-0{,}209T\\\\E_{\\text{av}}=113+20{,}9-0{,}209T=133{,}9-0{,}209T\\\\E_{\\text{up}}=4{,}18m_v(T-11)\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Lös temperaturbalansen med vald vattenmassa</p><p>Med 5,0 kg vatten blir balansen:</p><div class=\"facit-matte\">\\[\\begin{gathered}E_{\\text{up}}=20{,}9T-229{,}9\\\\(20{,}9+0{,}209)T\\\\=133{,}9+229{,}9\\\\T=\\frac{363{,}8}{21{,}109}\\approx17{,}234\\ {}^\\circ\\mathrm C\\end{gathered}\\]</div><p>Med 4,985 kg vatten blir samma ekvation:</p><div class=\"facit-matte\">\\[\\begin{gathered}E_{\\text{up}}=20{,}8373(T-11)\\\\21{,}0463T=363{,}1103\\\\T\\approx17{,}253\\ {}^\\circ\\mathrm C\\end{gathered}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sluttemperaturen blir cirka 17,2 °C med 1,0 kg/liter eller 17,3 °C med 0,997 kg/liter. Skillnaden beror på tabellvärdet.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Isens smältenergi: \\(E=l_s m_i\\)</p><div class=\"facit-matte\">\\[E=0{,}50\\cdot334=167\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Ångan avger både kondensations- och avsvalningsenergi: \\(E=m_a(l_a+c\\Delta T)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}167&=m_a(2260+418)\\\\&=2678m_a\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Lös ut ångmassan</p><div class=\"facit-matte\">\\[m_a=\\frac{167}{2678}\\approx0{,}06236\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det behövs cirka 0,062 kg vattenånga.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Isen smälter och värms: \\(E_i=m_i(l_s+c\\Delta T)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}E_i&=m_i(334+4{,}18\\cdot50)\\\\&=543m_i\\ \\mathrm{kJ}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Ångan kondenserar och svalnar: \\(E_a=m_a(l_a+c\\Delta T)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}E_a&=m_a(2260+4{,}18\\cdot50)\\\\&=2469m_a\\ \\mathrm{kJ}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Energibalansen ger masskvoten: \\(E_i=E_a\\)</p><div class=\"facit-matte\">\\[\\frac{m_i}{m_a}=\\frac{2469}{543}\\approx4{,}55\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Isens massa ska vara cirka 4,55 gånger ångans massa.</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massa ur vattenvolym: \\(m_v=\\rho V\\)</p><p>Med överslagsvärdet 1,0 kg/liter är vattenmassan 5,0 kg. Med tabellvärdet 0,997 kg/liter är den i stället 4,985 kg.</p></li><li><p class=\"facit-rubrik\">Energibalans: \\(E_{\\text{av}}=E_{\\text{up}}\\)</p><p>Ångan kondenserar, och vattnet som bildas svalnar från 100 °C till sluttemperaturen \\(T\\). Det kalla vattnet värms från 11 °C till \\(T\\). Energierna räknas i kJ.</p><div class=\"facit-matte\">\\[\\begin{gathered}E_{\\text{kond}}=0{,}050\\cdot2260=113\\\\E_{\\text{kyl}}=0{,}050\\cdot4{,}18\\cdot(100-T)=20{,}9-0{,}209T\\\\E_{\\text{av}}=113+20{,}9-0{,}209T=133{,}9-0{,}209T\\\\E_{\\text{up}}=4{,}18m_v(T-11)\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Lös temperaturbalansen med vald vattenmassa</p><p>Med 5,0 kg vatten blir balansen:</p><div class=\"facit-matte\">\\[\\begin{gathered}E_{\\text{up}}=20{,}9T-229{,}9\\\\(20{,}9+0{,}209)T\\\\=133{,}9+229{,}9\\\\T=\\frac{363{,}8}{21{,}109}\\approx17{,}234\\ {}^\\circ\\mathrm C\\end{gathered}\\]</div><p>Med 4,985 kg vatten blir samma ekvation:</p><div class=\"facit-matte\">\\[\\begin{gathered}E_{\\text{up}}=20{,}8373(T-11)\\\\21{,}0463T=363{,}1103\\\\T\\approx17{,}253\\ {}^\\circ\\mathrm C\\end{gathered}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sluttemperaturen blir cirka 17,2 °C med 1,0 kg/liter eller 17,3 °C med 0,997 kg/liter. Skillnaden beror på tabellvärdet.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Isens smältenergi: \\(E=l_s m_i\\)</p><div class=\"facit-matte\">\\[E=0{,}50\\cdot334=167\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Ångan avger både kondensations- och avsvalningsenergi: \\(E=m_a(l_a+c\\Delta T)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}167&=m_a(2260+418)\\\\&=2678m_a\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Lös ut ångmassan</p><div class=\"facit-matte\">\\[m_a=\\frac{167}{2678}\\approx0{,}06236\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det behövs cirka 0,062 kg vattenånga.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Isen smälter och värms: \\(E_i=m_i(l_s+c\\Delta T)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}E_i&=m_i(334+4{,}18\\cdot50)\\\\&=543m_i\\ \\mathrm{kJ}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Ångan kondenserar och svalnar: \\(E_a=m_a(l_a+c\\Delta T)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}E_a&=m_a(2260+4{,}18\\cdot50)\\\\&=2469m_a\\ \\mathrm{kJ}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Energibalansen ger masskvoten: \\(E_i=E_a\\)</p><div class=\"facit-matte\">\\[\\frac{m_i}{m_a}=\\frac{2469}{543}\\approx4{,}55\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Isens massa är cirka 4,55 gånger så stor som ångans massa.</p></div></div></div></div>",
     "id": "7.221",
     "miniräknare": true,
     "geogebra": false,
@@ -130828,7 +130828,7 @@ window.BANK = [
         "etikett": "c",
         "fraga": "Is vid 0 °C och vattenånga vid 100 °C blandas. Sluttemperaturen blir 50 °C. Hur många gånger så stor är isens massa som ångans massa?",
         "t": "<p>Bortse från eventuella värmeförluster till omgivningen.</p><p>Is vid 0 °C och vattenånga vid 100 °C blandas. Sluttemperaturen blir 50 °C. Hur många gånger så stor är isens massa som ångans massa?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Isen smälter och värms: \\(E_i=m_i(l_s+c\\Delta T)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}E_i&=m_i(334+4{,}18\\cdot50)\\\\&=543m_i\\ \\mathrm{kJ}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Ångan kondenserar och svalnar: \\(E_a=m_a(l_a+c\\Delta T)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}E_a&=m_a(2260+4{,}18\\cdot50)\\\\&=2469m_a\\ \\mathrm{kJ}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Energibalansen ger masskvoten: \\(E_i=E_a\\)</p><div class=\"facit-matte\">\\[\\frac{m_i}{m_a}=\\frac{2469}{543}\\approx4{,}55\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Isens massa ska vara cirka 4,55 gånger ångans massa.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Isen smälter och värms: \\(E_i=m_i(l_s+c\\Delta T)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}E_i&=m_i(334+4{,}18\\cdot50)\\\\&=543m_i\\ \\mathrm{kJ}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Ångan kondenserar och svalnar: \\(E_a=m_a(l_a+c\\Delta T)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}E_a&=m_a(2260+4{,}18\\cdot50)\\\\&=2469m_a\\ \\mathrm{kJ}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Energibalansen ger masskvoten: \\(E_i=E_a\\)</p><div class=\"facit-matte\">\\[\\frac{m_i}{m_a}=\\frac{2469}{543}\\approx4{,}55\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Isens massa är cirka 4,55 gånger så stor som ångans massa.</p></div>",
         "ledtrad": "<p>Vad behöver ett kilogram is för att bli 50 °C? Vad avger ett kilogram ånga ned till 50 °C?</p>",
         "niva": "C",
         "poang": "(0/1/0)",
@@ -163059,7 +163059,7 @@ window.BANK = [
     "omr": "aktivitet",
     "niva": "E",
     "poang": "(1/0/0)",
-    "t": "<p>Halveringstiden är 8 minuter. Hur lång tid tar två halveringstider?</p>",
+    "t": "<p>En nuklid har halveringstiden 8 minuter. Hur lång tid tar två halveringstider?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje halveringstid är lika lång</p><div class=\"facit-matte\">\\[t=2\\cdot8=16\\ \\mathrm{min}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 16 min</p></div>",
     "familj": "Halveringstid i hela steg",
     "familjNyckel": "aktivitet__radioaktivt_sonderfall_aktivitet_och_halveringstid",
@@ -163089,7 +163089,7 @@ window.BANK = [
     "omr": "aktivitet",
     "niva": "E",
     "poang": "(1/0/0)",
-    "t": "<p>Aktiviteten är från början \\(1\\,000\\,\\mathrm{Bq}\\). Vad är aktiviteten efter tre halveringstider?</p>",
+    "t": "<p>Aktiviteten hos ett prov är från början \\(1\\,000\\,\\mathrm{Bq}\\). Vad är aktiviteten efter tre halveringstider?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sönderfallslagen: \\(A=A_0\\cdot\\left(\\dfrac12\\right)^{t/T_{1/2}}\\)</p><div class=\"facit-matte\">\\[A=1\\,000\\cdot\\left(\\frac12\\right)^3=\\frac{1\\,000}{8}=125\\ \\mathrm{Bq}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 125 Bq</p></div>",
     "familj": "Halveringstid i hela steg",
     "familjNyckel": "aktivitet__radioaktivt_sonderfall_aktivitet_och_halveringstid",
@@ -167699,7 +167699,7 @@ window.BANK = [
     "id": "6.348",
     "kap": 6,
     "omr": "gaslagen",
-    "t": "<p>Gasmängden är 0,250 mol. Antalet molekyler kan skrivas \\(N=a\\cdot10^{23}\\).</p><p>Bestäm talet \\(a\\).</p>",
+    "t": "<p>En behållare innehåller 0,250 mol gas. Antalet molekyler kan skrivas \\(N=a\\cdot10^{23}\\).</p><p>Bestäm talet \\(a\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal molekyler: \\(N=nN_A\\)</p><div class=\"facit-matte\">\\[N=0{,}250\\cdot6{,}02\\cdot10^{23}=1{,}505\\cdot10^{23}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=1{,}505\\).</p></div>",
     "niva": "E",
     "traningsniva": 1,
@@ -191059,7 +191059,7 @@ window.BANK = [
     "niva": "E",
     "typ": "bromsarbete ur rörelseenergi",
     "poang": "(2/0/0)",
-    "t": "<p>Fordonet bromsar till stillastående. Hur mycket rörelseenergi tar bromsarna från fordonet?</p><ol type=\"a\"><li>En cyklist och cykeln har tillsammans massan 92 kg och har farten 9,0 m/s.</li><li>En bil med massan 1,6 ton har farten 25 m/s.</li></ol>",
+    "t": "<p>Hur mycket rörelseenergi tar bromsarna när fordonet bromsar till stillastående?</p><ol type=\"a\"><li>En cyklist och cykeln har tillsammans massan 92 kg och har farten 9,0 m/s.</li><li>En bil med massan 1,6 ton har farten 25 m/s.</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energiprincipen: bromsarbetet tar hela \\(E_k=\\dfrac{mv_0^2}{2}\\)</p><p>Cykeln stannar, så all rörelseenergi tas av bromskrafterna.</p><div class=\"facit-matte\">\\[E=\\frac{92\\cdot9{,}0^2}{2}\\approx3{,}73\\cdot10^3\\ \\mathrm J\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}73\\cdot10^{3}\\) J.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energiprincipen: bromsarbetet tar hela \\(E_k=\\dfrac{mv_0^2}{2}\\)</p><p>1,6 ton = 1600 kg. Bilen stannar, så all rörelseenergi tas av bromskrafterna.</p><div class=\"facit-matte\">\\[E=\\frac{1600\\cdot25^2}{2}=5{,}0\\cdot10^5\\ \\mathrm J\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5{,}0\\cdot10^{5}\\) J.</p></div></div></div>",
     "id": "5.524",
     "miniräknare": true,
@@ -205672,7 +205672,7 @@ window.BANK = [
   "niva": "E",
   "typ": "bakgrund i kamerans mätning",
   "poang": "(1/0/0)",
-  "t": "<p>Kameran registrerar 180 pulser på 30 s med spårämnet på plats. Utan spårämnet registreras i genomsnitt 60 pulser på samma tid. Hur många av de 180 pulserna uppskattas komma från spårämnet?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 285\" role=\"img\" aria-label=\"Antal pulser under 30 s: Med spårämne 180, Utan spårämne 60\" style=\"width:100%;max-width:480px\"><rect width=\"480\" height=\"285\" fill=\"white\"/><text x=\"65\" y=\"24\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"start\" fill=\"#243447\">Antal pulser under 30 s</text><path d=\"M65 230.0L450 230.0\" fill=\"none\" stroke=\"#d6dfe8\" stroke-width=\"1\"/><text x=\"55\" y=\"235.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"end\" fill=\"#243447\">0</text><path d=\"M65 183.75L450 183.75\" fill=\"none\" stroke=\"#d6dfe8\" stroke-width=\"1\"/><text x=\"55\" y=\"188.75\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"end\" fill=\"#243447\">50</text><path d=\"M65 137.5L450 137.5\" fill=\"none\" stroke=\"#d6dfe8\" stroke-width=\"1\"/><text x=\"55\" y=\"142.5\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"end\" fill=\"#243447\">100</text><path d=\"M65 91.25L450 91.25\" fill=\"none\" stroke=\"#d6dfe8\" stroke-width=\"1\"/><text x=\"55\" y=\"96.25\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"end\" fill=\"#243447\">150</text><path d=\"M65 45.0L450 45.0\" fill=\"none\" stroke=\"#d6dfe8\" stroke-width=\"1\"/><text x=\"55\" y=\"50.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"end\" fill=\"#243447\">200</text><path d=\"M65 45L65 230\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><path d=\"M65 230L450 230\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><rect x=\"119.25\" y=\"63.5\" width=\"84\" height=\"166.5\" rx=\"0\" fill=\"#2b67a2\" stroke=\"#2b67a2\" stroke-width=\"2\"/><text x=\"161.25\" y=\"53.5\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#243447\">180</text><text x=\"161.25\" y=\"260\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#243447\">Med spårämne</text><rect x=\"311.75\" y=\"174.5\" width=\"84\" height=\"55.5\" rx=\"0\" fill=\"#2b67a2\" stroke=\"#2b67a2\" stroke-width=\"2\"/><text x=\"353.75\" y=\"164.5\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#243447\">60</text><text x=\"353.75\" y=\"260\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#243447\">Utan spårämne</text></svg></span>",
+  "t": "<p>En gammakamera registrerar 180 pulser på 30 s med spårämnet på plats. Utan spårämnet registreras i genomsnitt 60 pulser på samma tid. Hur många av de 180 pulserna uppskattas komma från spårämnet?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 285\" role=\"img\" aria-label=\"Antal pulser under 30 s: Med spårämne 180, Utan spårämne 60\" style=\"width:100%;max-width:480px\"><rect width=\"480\" height=\"285\" fill=\"white\"/><text x=\"65\" y=\"24\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"start\" fill=\"#243447\">Antal pulser under 30 s</text><path d=\"M65 230.0L450 230.0\" fill=\"none\" stroke=\"#d6dfe8\" stroke-width=\"1\"/><text x=\"55\" y=\"235.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"end\" fill=\"#243447\">0</text><path d=\"M65 183.75L450 183.75\" fill=\"none\" stroke=\"#d6dfe8\" stroke-width=\"1\"/><text x=\"55\" y=\"188.75\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"end\" fill=\"#243447\">50</text><path d=\"M65 137.5L450 137.5\" fill=\"none\" stroke=\"#d6dfe8\" stroke-width=\"1\"/><text x=\"55\" y=\"142.5\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"end\" fill=\"#243447\">100</text><path d=\"M65 91.25L450 91.25\" fill=\"none\" stroke=\"#d6dfe8\" stroke-width=\"1\"/><text x=\"55\" y=\"96.25\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"end\" fill=\"#243447\">150</text><path d=\"M65 45.0L450 45.0\" fill=\"none\" stroke=\"#d6dfe8\" stroke-width=\"1\"/><text x=\"55\" y=\"50.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"end\" fill=\"#243447\">200</text><path d=\"M65 45L65 230\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><path d=\"M65 230L450 230\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><rect x=\"119.25\" y=\"63.5\" width=\"84\" height=\"166.5\" rx=\"0\" fill=\"#2b67a2\" stroke=\"#2b67a2\" stroke-width=\"2\"/><text x=\"161.25\" y=\"53.5\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#243447\">180</text><text x=\"161.25\" y=\"260\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#243447\">Med spårämne</text><rect x=\"311.75\" y=\"174.5\" width=\"84\" height=\"55.5\" rx=\"0\" fill=\"#2b67a2\" stroke=\"#2b67a2\" stroke-width=\"2\"/><text x=\"353.75\" y=\"164.5\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#243447\">60</text><text x=\"353.75\" y=\"260\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#243447\">Utan spårämne</text></svg></span>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dra bort bakgrunden: \\(N=N_{\\text{total}}-N_{\\text{bakgrund}}\\)</p><p>Båda mätningarna pågick lika länge.</p><div class=\"facit-matte\">\\[N=180-60=120\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 120 pulser.</p></div>",
   "familj": "Strålning i medicin",
   "formaga": [
@@ -213579,8 +213579,8 @@ window.BANK = [
     "niva": "C",
     "typ": "två olika fjädrar efter varandra",
     "poang": "(0/1/0)",
-    "t": "<p>En fjäder med fjäderkonstanten 60 N/m och en med 40 N/m hängs efter varandra. Vilken fjäderkonstant har de tillsammans?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma kraft \\(F\\) i båda fjädrarna</p><div class=\"facit-matte\">\\[x=\\frac{F}{60}+\\frac{F}{40}\\]</div></li><li><p class=\"facit-rubrik\">Fjäderkonstanten för båda: \\(k=\\dfrac{F}{x}\\)</p><div class=\"facit-matte\">\\[k=\\frac{1}{\\frac{1}{60}+\\frac{1}{40}}=24\\ \\mathrm{N/m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 24 N/m.</p></div>",
+    "t": "<p>En fjäder med fjäderkonstanten 60 N/m och en med 30 N/m hängs efter varandra. Vilken fjäderkonstant har de tillsammans?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma kraft \\(F\\) i båda fjädrarna</p><div class=\"facit-matte\">\\[x=\\frac{F}{60}+\\frac{F}{30}\\]</div></li><li><p class=\"facit-rubrik\">Fjäderkonstanten för båda: \\(k=\\dfrac{F}{x}\\)</p><div class=\"facit-matte\">\\[k=\\frac{1}{\\frac{1}{60}+\\frac{1}{30}}=20\\ \\mathrm{N/m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 N/m.</p></div>",
     "familj": "Fjädrar i serie och parallellt",
     "familjNyckel": "fjadrar__fjadrar_i_serie_och_parallellt",
     "formaga": [
@@ -213596,8 +213596,8 @@ window.BANK = [
     "självrättning": true,
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
-    "rättSvar": 24,
-    "tolerans": 0.24,
+    "rättSvar": 20,
+    "tolerans": 0.2,
     "svarVardesiffror": 2,
     "svarEnhet": "N/m"
   },
@@ -214866,7 +214866,7 @@ window.BANK = [
     "niva": "E",
     "typ": "absoluttryck på fyra meters djup",
     "poang": "(1/0/0)",
-    "t": "<p>Lufttrycket vid vattenytan är 101 kPa. Hur stort är det absoluta trycket 4,0 m under ytan?</p>",
+    "t": "<p>Vid ytan av en sjö är lufttrycket 101 kPa. Hur stort är det absoluta trycket 4,0 m under ytan?</p>",
     "kgInstruktion": "Vattnets densitet är 1000 kg/m³.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Absoluttryck: \\(p=p_0+\\rho gh\\)</p><div class=\"facit-matte\">\\[p=101\\,000+1000\\cdot9{,}82\\cdot4{,}0=140\\,280\\ \\mathrm{Pa}\\approx140\\ \\mathrm{kPa}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 140 kPa.</p></div>",
     "familj": "Absoluttryck, övertryck och lufttryck",
@@ -223985,7 +223985,7 @@ window.BANK = [
   "niva": "C",
   "typ": "två skärmar efter varandra",
   "poang": "(0/1/0)",
-  "t": "<p>Strålningen passerar först 3,6 cm bly och sedan 13,5 cm betong. Halveringstjockleken är 1,2 cm i bly och 4,5 cm i betong. Hur många procent av strålningen passerar båda?</p>",
+  "t": "<p>Gammastrålning passerar först 3,6 cm bly och sedan 13,5 cm betong. Halveringstjockleken är 1,2 cm i bly och 4,5 cm i betong. Hur många procent av strålningen passerar båda?</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal halveringar i blyet: \\(n=\\dfrac{d}{d_{1/2}}\\)</p><div class=\"facit-matte\">\\[\\frac{3{,}6}{1{,}2}=3\\]</div></li><li><p class=\"facit-rubrik\">Antal halveringar i betongen</p><div class=\"facit-matte\">\\[\\frac{13{,}5}{4{,}5}=3\\]</div></li><li><p class=\"facit-rubrik\">Andelen som passerar båda: \\(\\left(\\dfrac{1}{2}\\right)^{3+3}\\)</p><div class=\"facit-matte\">\\[\\left(\\frac{1}{2}\\right)^6\\approx0{,}0156\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,6 %.</p></div>",
   "familj": "Skärmning och halveringstjocklek",
   "formaga": [

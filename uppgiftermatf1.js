@@ -37292,14 +37292,14 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "grundläggande kongruensräkning",
     "poang": "1/0/0",
-    "t": "<p>För heltalet \\(a\\) gäller att \\(a\\equiv2\\pmod 7\\). Vilken rest får \\(a+3\\) vid division med 7?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkneregler för kongruens: räkna med resterna i stället för talen</p><div class=\"facit-matte\">\\[a+3\\equiv2+3=5\\pmod{7}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Resten är 5.</p></div>",
+    "t": "<p>För heltalet \\(a\\) gäller att \\(a\\equiv5\\pmod 8\\). Vilken rest får \\(a+6\\) vid division med 8?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkneregler för kongruens: räkna med resterna i stället för talen</p><div class=\"facit-matte\">\\[a+6\\equiv5+6=11\\equiv3\\pmod{8}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Resten är 3.</p></div>",
     "id": "2.529",
     "miniräknare": false,
     "geogebra": false,
     "familj": "Räkna med modularitet och kongruenser",
     "svarstyp": "numeriskt",
-    "rättSvar": 5,
+    "rättSvar": 3,
     "tolerans": 0,
     "självrättning": true,
     "formaga": [
@@ -37308,7 +37308,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 1,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Vilket tal kan du räkna med i stället för \\(a\\)? Är summan mindre än 7?</p>"
+    "ledtrad": "<p>Vilket tal kan du räkna med i stället för \\(a\\)? Är summan mindre än 8?</p>"
   },
   {
     "kap": 2,

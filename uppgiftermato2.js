@@ -22043,7 +22043,7 @@ window.BANKMATO2 = [
       },
       {
         "etikett": "b",
-        "fraga": "<p>Bestäm sektorvinkeln i grader.</p>",
+        "fraga": "<p>Bestäm medelpunktsvinkeln i grader.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från radianer till grader: multiplicera med \\(\\dfrac{180^\\circ}{\\pi}\\)</p><div class=\"facit-matte\">\\[\\frac{\\pi}{2}\\cdot\\frac{180^\\circ}{\\pi}=90^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(90^\\circ\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
@@ -30027,7 +30027,7 @@ window.BANKMATO2 = [
     "poang": "2/0/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>Saga deriverar \\(f(x)=x^3e^x\\) och skriver</p><p>\\[f'(x)=3x^2e^x\\]</p><p>a) Bestäm korrekt derivata.<br>b) Förklara kort vilket fel Saga har gjort.</p>",
+    "t": "<p>Saga deriverar \\(f(x)=x^3e^x\\) och skriver</p><p>\\[f'(x)=3x^2e^x\\]</p><p>a) Bestäm den korrekta derivatan.<br>b) Förklara kort vilket fel Saga har gjort.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktregeln: \\((uv)'=u'v+uv'\\)</p><div class=\"facit-matte\">\\[u=x^3\\qquad u'=3x^2\\]</div><div class=\"facit-matte\">\\[v=e^x\\qquad v'=e^x\\]</div><div class=\"facit-matte\">\\[f'(x)=3x^2e^x+x^3e^x=e^x(x^3+3x^2)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=e^x(x^3+3x^2)\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför Sagas svar med produktregeln</p><div class=\"facit-matte\">\\[f'(x)=u'v+uv'=3x^2e^x+x^3e^x\\]</div><p>Saga har termen \\(u'v=3x^2e^x\\), men inte termen \\(uv'=x^3e^x\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Saga har bara deriverat den första faktorn. Termen \\(x^3e^x\\), alltså \\(uv'\\), saknas.</p></div></div></div>",
     "familj": "Derivering med produktregeln",
     "formaga": [
@@ -34357,7 +34357,7 @@ window.BANKMATO2 = [
     "poang": "2/0/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>Leo deriverar \\(h(x)=\\sqrt{1+x^2}\\) och skriver</p><p>\\[h'(x)=\\frac1{2\\sqrt{1+x^2}}\\]</p><p>a) Bestäm korrekt derivata.<br>b) Förklara vilket steg Leo har missat.</p>",
+    "t": "<p>Leo deriverar \\(h(x)=\\sqrt{1+x^2}\\) och skriver</p><p>\\[h'(x)=\\frac1{2\\sqrt{1+x^2}}\\]</p><p>a) Bestäm den korrekta derivatan.<br>b) Förklara vilket steg Leo har missat.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: \\(\\left(\\sqrt u\\right)'=\\dfrac{u'}{2\\sqrt u}\\)</p><div class=\"facit-matte\">\\[h'(x)=\\frac{2x}{2\\sqrt{1+x^2}}=\\frac{x}{\\sqrt{1+x^2}}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(h'(x)=\\dfrac{x}{\\sqrt{1+x^2}}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför med kedjeregeln</p><p>Leo har deriverat rotuttrycket, men inte multiplicerat med derivatan av \\(1+x^2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Leo har missat att multiplicera med inre derivatan, som är \\(2x\\).</p></div></div></div>",
     "familj": "Derivering med kedjeregeln",
     "formaga": [
@@ -34397,7 +34397,7 @@ window.BANKMATO2 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "<p>Bestäm korrekt derivata av \\(h(x)=\\sqrt{1+x^2}\\).</p>",
+        "fraga": "<p>Bestäm den korrekta derivatan av \\(h(x)=\\sqrt{1+x^2}\\).</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: \\(\\left(\\sqrt u\\right)'=\\dfrac{u'}{2\\sqrt u}\\)</p><div class=\"facit-matte\">\\[h'(x)=\\frac{2x}{2\\sqrt{1+x^2}}=\\frac{x}{\\sqrt{1+x^2}}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(h'(x)=\\dfrac{x}{\\sqrt{1+x^2}}\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
@@ -65303,13 +65303,13 @@ window.BANKMATO2 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En slumpvariabel har täthetsfunktionen \\(f(x)=2x\\) för \\(0\\le x\\le1\\). Bestäm \\(P(X\\le0{,}5)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sannolikheten är arean under täthetsfunktionen: \\(\\displaystyle P(a\\le X\\le b)=\\int_a^bf(x)\\,dx\\)</p><div class=\"facit-matte\">\\[P(X\\le0{,}5)=\\int_0^{0{,}5}2x\\,dx\\]</div></li><li><p class=\"facit-rubrik\">Bestäm en primitiv funktion och sätt in gränserna</p><div class=\"facit-matte\">\\[\\Big[x^2\\Big]_0^{0{,}5}=0{,}25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(P(X\\le0{,}5)=0{,}25\\)</p></div>",
+    "t": "<p>En slumpvariabel har täthetsfunktionen \\(f(x)=2x\\) för \\(0\\le x\\le1\\). Bestäm \\(P(X\\le0{,}3)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sannolikheten är arean under täthetsfunktionen: \\(\\displaystyle P(a\\le X\\le b)=\\int_a^bf(x)\\,dx\\)</p><div class=\"facit-matte\">\\[P(X\\le0{,}3)=\\int_0^{0{,}3}2x\\,dx\\]</div></li><li><p class=\"facit-rubrik\">Bestäm en primitiv funktion och sätt in gränserna</p><div class=\"facit-matte\">\\[\\Big[x^2\\Big]_0^{0{,}3}=0{,}09\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(P(X\\le0{,}3)=0{,}09\\)</p></div>",
     "familj": "Sannolikhet och kvantiler från täthetsfunktion",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "numeriskt",
-    "rättSvar": 0.25,
+    "rättSvar": 0.09,
     "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
@@ -65317,7 +65317,7 @@ window.BANKMATO2 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Hur hög är triangeln vid \\(x=0{,}5\\)? Vad är dess area?</p>",
+    "ledtrad": "<p>Hur hög är triangeln vid \\(x=0{,}3\\)? Vad är dess area?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,

@@ -3136,14 +3136,14 @@ svg .figursvar{visibility:hidden}
 .gg-formel-lista{display:grid;grid-template-columns:repeat(auto-fit,minmax(165px,1fr));gap:7px;padding:0 10px 10px}
 .gg-formel{min-width:0;padding:8px 9px;border-radius:10px;background:var(--surface);border:1px solid var(--hair)}
 .gg-formel b{display:block;margin-bottom:3px;color:var(--ink3);font-size:9px;font-weight:700;letter-spacing:.07em;text-transform:uppercase}
-.gg-formel span{font-size:13px;color:var(--ink)}
+.gg-formel>span{font-size:13px;color:var(--ink)}
 .gg-formel .katex{font-size:.98em}
 .formel-kort{width:min(660px,100%)}
 .formel-intro{margin:8px 0 16px;color:var(--ink2);font-family:var(--read);font-size:13.5px;line-height:1.55}
 .formel-kort .gg-formel-lista{padding:0;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:9px}
 .formel-kort .gg-formel{padding:11px 12px;background:var(--surface2)}
 .formel-kort .gg-formel b{margin-bottom:5px}
-.formel-kort .gg-formel span{font-size:14px}
+.formel-kort .gg-formel>span{font-size:15px}
 
 .typ-nav{display:flex;align-items:center;gap:8px;margin-top:20px;flex-wrap:wrap}
 .typ-nav .spacer{flex:1}
@@ -5581,22 +5581,22 @@ const KUNSKAP_IKON='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" s
    nära genomgången så att eleven slipper leta mellan flera vyer. */
 const FYSIK_FORMELSAMLING={
   fy1:{
-    "2":[["Densitet","\\(\\rho=\\frac{m}{V}\\)"]],
-    "3":[["Medelhastighet","\\(v_m=\\frac{\\Delta s}{\\Delta t}\\)"],["Acceleration","\\(a=\\frac{\\Delta v}{\\Delta t}\\)"],["Konstant acceleration","\\(v=v_0+at\\)"],["Sträcka","\\(s=v_0t+\\frac{at^2}{2}\\)"],["Utan tid","\\(v^2=v_0^2+2as\\)"]],
+    "2":[["Densitet","\\(\\rho=\\dfrac{m}{V}\\)"]],
+    "3":[["Medelhastighet","\\(v_m=\\dfrac{\\Delta s}{\\Delta t}\\)"],["Acceleration","\\(a=\\dfrac{\\Delta v}{\\Delta t}\\)"],["Konstant acceleration","\\(v=v_0+at\\)"],["Sträcka","\\(s=v_0t+\\dfrac{at^2}{2}\\)"],["Utan tid","\\(v^2=v_0^2+2as\\)"]],
     "4":[["Newtons andra lag","\\(F_R=ma\\)"],["Tyngdkraft","\\(F_g=mg\\)"],["Friktion","\\(F_f=\\mu F_N\\)"],["Fjäderkraft","\\(F=kx\\)"],["Kraftmoment","\\(M=Fl\\)"]],
-    "5":[["Arbete","\\(W=Fs\\)"],["Arbete och energi","\\(W=\\Delta E\\)"],["Rörelseenergi","\\(E_k=\\frac{mv^2}{2}\\)"],["Lägesenergi","\\(E_p=mgh\\)"],["Effekt","\\(P=\\frac{W}{t}\\)"],["Verkningsgrad","\\(\\eta=\\frac{E_{nyttig}}{E_{tillförd}}\\)"],["Rörelsemängd","\\(p=mv\\)"],["Impuls","\\(F\\Delta t=\\Delta p\\)"]],
-    "6":[["Tryck","\\(p=\\frac{F}{A}\\)"],["Vätsketryck","\\(p=\\rho gh\\)"],["Normalt lufttryck","\\(p_0=101{,}3\\ \\mathrm{kPa}\\)"],["Totalt tryck","\\(p_{tot}=p_0+\\rho gh\\)"],["Boyles lag","\\(p_1V_1=p_2V_2\\)"],["Allmänna gaslagen","\\(\\frac{pV}{T}=\\text{konstant}\\)"],["Lyftkraft","\\(F_L=\\rho gV\\)"]],
+    "5":[["Arbete","\\(W=Fs\\)"],["Arbete och energi","\\(W=\\Delta E\\)"],["Rörelseenergi","\\(E_k=\\dfrac{mv^2}{2}\\)"],["Lägesenergi","\\(E_p=mgh\\)"],["Effekt","\\(P=\\dfrac{W}{t}\\)"],["Verkningsgrad","\\(\\eta=\\dfrac{E_{nyttig}}{E_{tillförd}}\\)"],["Rörelsemängd","\\(p=mv\\)"],["Impuls","\\(F\\Delta t=\\Delta p\\)"]],
+    "6":[["Tryck","\\(p=\\dfrac{F}{A}\\)"],["Vätsketryck","\\(p=\\rho gh\\)"],["Normalt lufttryck","\\(p_0=101{,}3\\ \\mathrm{kPa}\\)"],["Totalt tryck","\\(p_{tot}=p_0+\\rho gh\\)"],["Boyles lag","\\(p_1V_1=p_2V_2\\)"],["Allmänna gaslagen","\\(\\dfrac{pV}{T}=\\text{konstant}\\)"],["Lyftkraft","\\(F_L=\\rho gV\\)"]],
     "7":[["Temperaturändring","\\(\\Delta T=T_2-T_1\\)"],["Uppvärmning","\\(Q=mc\\Delta T\\)"],["Smältvärme","\\(Q=ml_s\\)"],["Ångbildningsvärme","\\(Q=ml_å\\)"]],
-    "8":[["Laddning","\\(Q=Ne\\)"],["Coulombs lag","\\(F=k\\frac{Q_1Q_2}{r^2}\\)"],["Ström","\\(I=\\frac{Q}{t}\\)"],["Spänning","\\(U=\\frac{E}{Q}\\)"],["Ohms lag","\\(U=RI\\)"],["Seriekoppling","\\(R=R_1+R_2+\\cdots\\)"],["Parallellkoppling","\\(\\frac1R=\\frac1{R_1}+\\frac1{R_2}+\\cdots\\)"],["Elektrisk effekt","\\(P=UI=RI^2=\\frac{U^2}{R}\\)"],["Homogent fält","\\(E=\\frac{U}{d},\\quad F=QE\\)"]],
-    "9":[["Alfasönderfall","\\({}^{A}_{Z}X\\rightarrow{}^{A-4}_{Z-2}Y+{}^{4}_{2}\\mathrm{He}\\)"],["Beta-minus","\\({}^{A}_{Z}X\\rightarrow{}^{A}_{Z+1}Y+{}^{0}_{-1}e+\\bar\\nu_e\\)"],["Beta-plus","\\({}^{A}_{Z}X\\rightarrow{}^{A}_{Z-1}Y+{}^{0}_{+1}e+\\nu_e\\)"],["Massdefekt","\\(\\Delta m=m_{\\text{före}}-m_{\\text{efter}}\\)"],["Halveringstid","\\(A=A_0\\left(\\frac12\\right)^{t/T_{1/2}}\\)"],["Absorberad dos","\\(D=\\frac{E}{m}\\)"],["Ekvivalent dos","\\(H=w_R D\\)"],["Mass–energi","\\(E=\\Delta mc^2\\)"],["Elektromagnetisk våg","\\(c=f\\lambda\\)"],["Fotonenergi","\\(E=hf\\)"]]
+    "8":[["Laddning","\\(Q=Ne\\)"],["Coulombs lag","\\(F=k\\dfrac{Q_1Q_2}{r^2}\\)"],["Ström","\\(I=\\dfrac{Q}{t}\\)"],["Spänning","\\(U=\\dfrac{E}{Q}\\)"],["Ohms lag","\\(U=RI\\)"],["Seriekoppling","\\(R=R_1+R_2+\\cdots\\)"],["Parallellkoppling","\\(\\dfrac1R=\\dfrac1{R_1}+\\dfrac1{R_2}+\\cdots\\)"],["Elektrisk effekt","\\(P=UI=RI^2=\\dfrac{U^2}{R}\\)"],["Homogent fält","\\(E=\\dfrac{U}{d},\\quad F=QE\\)"]],
+    "9":[["Alfasönderfall","\\({}^{A}_{Z}X\\rightarrow{}^{A-4}_{Z-2}Y+{}^{4}_{2}\\mathrm{He}\\)"],["Beta-minus","\\({}^{A}_{Z}X\\rightarrow{}^{A}_{Z+1}Y+{}^{0}_{-1}e+\\bar\\nu_e\\)"],["Beta-plus","\\({}^{A}_{Z}X\\rightarrow{}^{A}_{Z-1}Y+{}^{0}_{+1}e+\\nu_e\\)"],["Massdefekt","\\(\\Delta m=m_{\\text{före}}-m_{\\text{efter}}\\)"],["Halveringstid","\\(A=A_0\\left(\\dfrac12\\right)^{t/T_{1/2}}\\)"],["Absorberad dos","\\(D=\\dfrac{E}{m}\\)"],["Ekvivalent dos","\\(H=w_R D\\)"],["Mass–energi","\\(E=\\Delta mc^2\\)"],["Elektromagnetisk våg","\\(c=f\\lambda\\)"],["Fotonenergi","\\(E=hf\\)"]]
   },
   fy2:{
-    "1":[["Centripetalacceleration","\\(a_c=\\frac{v^2}{r}=\\omega^2r\\)"],["Centripetalkraft","\\(F_c=\\frac{mv^2}{r}\\)"],["Fart i cirkel","\\(v=\\frac{2\\pi r}{T}\\)"],["Hastighetskomponenter","\\(v_{0x}=v_0\\cos\\alpha,\\quad v_{0y}=v_0\\sin\\alpha\\)"],["Kaströrelse vågrätt","\\(x=v_{0x}t\\)"],["Kaströrelse lodrätt","\\(y=v_{0y}t-\\frac{gt^2}{2}\\)"]],
-    "2":[["Hookes lag","\\(F=-kx\\)"],["Fjäderenergi","\\(E=\\frac{kx^2}{2}\\)"],["Frekvens och period","\\(f=\\frac1T\\)"],["Fjäderpendel","\\(T=2\\pi\\sqrt{\\frac{m}{k}}\\)"],["Matematisk pendel","\\(T=2\\pi\\sqrt{\\frac{l}{g}}\\)"],["Vågfart","\\(v=f\\lambda\\)"],["Sträng, öppen eller stängd pipa","\\(f_n=\\frac{nv}{2L}\\)"],["Halvöppen pipa","\\(f_n=\\frac{(2n-1)v}{4L}\\)"],["Ljudnivå","\\(L=10\\log\\frac{I}{I_0}\\)"]],
-    "3":[["Elektrisk kraft","\\(F=qE\\)"],["Homogent fält","\\(E=\\frac{U}{d}\\)"],["Kapacitans","\\(C=\\frac{Q}{U}\\)"],["Kondensatorenergi","\\(W=\\frac{CU^2}{2}\\)"],["Rak ledare","\\(B=\\frac{\\mu_0I}{2\\pi r}\\)"],["Spole","\\(B=\\mu_0\\frac{NI}{l}\\)"],["Kraft på ledare","\\(F=BIl\\)"],["Kraft på laddning","\\(F=qvB\\)"],["Magnetiskt flöde","\\(\\Phi=BA\\cos\\alpha\\)"],["Induktion","\\(U_e=-N\\frac{\\Delta\\Phi}{\\Delta t}\\)"],["Effektivvärde","\\(U_{eff}=\\frac{U_{max}}{\\sqrt2}\\)"],["Transformator","\\(\\frac{U_s}{U_p}=\\frac{N_s}{N_p}\\)"]],
-    "4":[["Vågsambandet","\\(c=f\\lambda\\)"],["Gitter","\\(d\\sin\\theta=n\\lambda\\)"],["Wiens lag","\\(\\lambda_{max}T=b\\)"],["Stefan–Boltzmann","\\(P=\\sigma AT^4\\)"],["Snells lag","\\(n_1\\sin\\alpha=n_2\\sin\\beta\\)"],["Fotonenergi","\\(E=hf=\\frac{hc}{\\lambda}\\)"],["Bana i magnetfält","\\(r=\\frac{mv}{qB}\\)"],["Fotoelektrisk effekt","\\(hf=W+E_{k,max}\\)"],["Stoppspänning","\\(eU_s=E_{k,max}\\)"]],
-    "5":[["Parallax","\\(r=\\frac1p,\\quad r\\text{ i pc och }p\\text{ i bågsekunder}\\)"],["Strålningsflöde","\\(I=\\frac{L}{4\\pi r^2}\\)"],["Hubbles lag","\\(v=H_0d\\)"]],
-    "6":[["Gammafaktor","\\(\\gamma=\\frac{1}{\\sqrt{1-(v/c)^2}}\\)"],["Tidsdilatation","\\(t=t_0\\gamma\\)"],["Längdkontraktion","\\(l=\\frac{l_0}{\\gamma}\\)"],["Viloenergi","\\(E_0=mc^2\\)"],["Total energi","\\(E=\\gamma mc^2\\)"],["Rörelseenergi","\\(E_k=(\\gamma-1)mc^2\\)"]]
+    "1":[["Centripetalacceleration","\\(a_c=\\dfrac{v^2}{r}=\\omega^2r\\)"],["Centripetalkraft","\\(F_c=\\dfrac{mv^2}{r}\\)"],["Fart i cirkel","\\(v=\\dfrac{2\\pi r}{T}\\)"],["Hastighetskomponenter","\\(v_{0x}=v_0\\cos\\alpha,\\quad v_{0y}=v_0\\sin\\alpha\\)"],["Kaströrelse vågrätt","\\(x=v_{0x}t\\)"],["Kaströrelse lodrätt","\\(y=v_{0y}t-\\dfrac{gt^2}{2}\\)"]],
+    "2":[["Hookes lag","\\(F=-kx\\)"],["Fjäderenergi","\\(E=\\dfrac{kx^2}{2}\\)"],["Frekvens och period","\\(f=\\dfrac1T\\)"],["Fjäderpendel","\\(T=2\\pi\\sqrt{\\dfrac{m}{k}}\\)"],["Matematisk pendel","\\(T=2\\pi\\sqrt{\\dfrac{l}{g}}\\)"],["Vågfart","\\(v=f\\lambda\\)"],["Sträng, öppen eller stängd pipa","\\(f_n=\\dfrac{nv}{2L}\\)"],["Halvöppen pipa","\\(f_n=\\dfrac{(2n-1)v}{4L}\\)"],["Ljudnivå","\\(L=10\\log\\dfrac{I}{I_0}\\)"]],
+    "3":[["Elektrisk kraft","\\(F=qE\\)"],["Homogent fält","\\(E=\\dfrac{U}{d}\\)"],["Kapacitans","\\(C=\\dfrac{Q}{U}\\)"],["Kondensatorenergi","\\(W=\\dfrac{CU^2}{2}\\)"],["Rak ledare","\\(B=\\dfrac{\\mu_0I}{2\\pi r}\\)"],["Spole","\\(B=\\mu_0\\dfrac{NI}{l}\\)"],["Kraft på ledare","\\(F=BIl\\)"],["Kraft på laddning","\\(F=qvB\\)"],["Magnetiskt flöde","\\(\\Phi=BA\\cos\\alpha\\)"],["Induktion","\\(U_e=-N\\dfrac{\\Delta\\Phi}{\\Delta t}\\)"],["Effektivvärde","\\(U_{eff}=\\dfrac{U_{max}}{\\sqrt2}\\)"],["Transformator","\\(\\dfrac{U_s}{U_p}=\\dfrac{N_s}{N_p}\\)"]],
+    "4":[["Vågsambandet","\\(c=f\\lambda\\)"],["Gitter","\\(d\\sin\\theta=n\\lambda\\)"],["Wiens lag","\\(\\lambda_{max}T=b\\)"],["Stefan–Boltzmann","\\(P=\\sigma AT^4\\)"],["Snells lag","\\(n_1\\sin\\alpha=n_2\\sin\\beta\\)"],["Fotonenergi","\\(E=hf=\\dfrac{hc}{\\lambda}\\)"],["Bana i magnetfält","\\(r=\\dfrac{mv}{qB}\\)"],["Fotoelektrisk effekt","\\(hf=W+E_{k,max}\\)"],["Stoppspänning","\\(eU_s=E_{k,max}\\)"]],
+    "5":[["Parallax","\\(r=\\dfrac1p,\\quad r\\text{ i pc och }p\\text{ i bågsekunder}\\)"],["Strålningsflöde","\\(I=\\dfrac{L}{4\\pi r^2}\\)"],["Hubbles lag","\\(v=H_0d\\)"]],
+    "6":[["Gammafaktor","\\(\\gamma=\\dfrac{1}{\\sqrt{1-(v/c)^2}}\\)"],["Tidsdilatation","\\(t=t_0\\gamma\\)"],["Längdkontraktion","\\(l=\\dfrac{l_0}{\\gamma}\\)"],["Viloenergi","\\(E_0=mc^2\\)"],["Total energi","\\(E=\\gamma mc^2\\)"],["Rörelseenergi","\\(E_k=(\\gamma-1)mc^2\\)"]]
   }
 };
 const FORMEL_IKON='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.5 4H9.8L7.2 12l2.6 8h7.7"/><path d="M7.2 12H4"/><path d="M13 8h6M13 16h6"/></svg>';

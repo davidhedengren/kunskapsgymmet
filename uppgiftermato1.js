@@ -15672,7 +15672,7 @@ window.BANKMATO1 = [
       "procedur"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Vad är \\(f(0)\\) och \\(f'(0)\\)? Hur får du tangentens ekvation av dem?</p>",
+    "ledtrad": "<p>Kalla funktionen \\(f(x)\\). Vad är \\(f(0)\\) och \\(f'(0)\\)? Hur får du tangentens ekvation av dem?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -19969,7 +19969,7 @@ window.BANKMATO1 = [
     "niva": "C",
     "poang": "0/3/0",
     "t": "<p>För funktionen \\(f\\) gäller att</p><p>\\[f^{\\prime}(x)=3x^2-12x+9\\]</p><p>Bestäm extrempunkternas \\(x\\)-koordinater och använd andraderivatan för att avgöra vilken som är maximum respektive minimum.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Möjliga extrempunkter: \\(f'(x)=0\\)</p><div class=\"facit-matte\">\\[3x^2-12x+9=0\\quad\\Leftrightarrow\\quad x^2-4x+3=0\\]</div><div class=\"facit-matte\">\\[x=2\\pm\\sqrt{4-3}=2\\pm1\\]</div></li><li><p class=\"facit-rubrik\">Derivera en gång till</p><div class=\"facit-matte\">\\[f''(x)=6x-12\\]</div></li><li><p class=\"facit-rubrik\">Max om \\(f''(x)\\lt0\\), min om \\(f''(x)\\gt0\\)</p><div class=\"facit-matte\">\\[f''(1)=6-12=-6\\lt0\\]</div><div class=\"facit-matte\">\\[f''(3)=18-12=6\\gt0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Maximipunkt vid \\(x=1\\) och minimipunkt vid \\(x=3\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Möjliga extrempunkter: \\(f'(x)=0\\)</p><div class=\"facit-matte\">\\[3x^2-12x+9=0\\quad\\Leftrightarrow\\quad x^2-4x+3=0\\]</div><div class=\"facit-matte\">\\[x=2\\pm\\sqrt{4-3}=2\\pm1\\]</div></li><li><p class=\"facit-rubrik\">Derivera en gång till</p><div class=\"facit-matte\">\\[f''(x)=6x-12\\]</div></li><li><p class=\"facit-rubrik\">Maximipunkt om \\(f''(x)\\lt0\\), minimipunkt om \\(f''(x)\\gt0\\)</p><div class=\"facit-matte\">\\[f''(1)=6-12=-6\\lt0\\]</div><div class=\"facit-matte\">\\[f''(3)=18-12=6\\gt0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Maximipunkt vid \\(x=1\\) och minimipunkt vid \\(x=3\\).</p></div>",
     "familj": "Andraderivatan och funktionens graf",
     "geogebra": false,
     "miniräknare": false,
@@ -23964,7 +23964,7 @@ window.BANKMATO1 = [
     "niva": "C",
     "poang": "1/2/0",
     "t": "<p>Figuren visar grafen till ett polynom \\(g\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"300\" viewBox=\"0 0 400 300\" style=\"max-width:100%;height:auto\" role=\"img\" aria-label=\"Grafen till g har en topp nära x = 0 och en dal vid x = 3, där den når x-axeln. Den skär x-axeln vid x = −2.\"><rect x=\"48\" y=\"18\" width=\"334\" height=\"244\" fill=\"#fff\" stroke=\"#E4E3E6\" /><line x1=\"48.00\" y1=\"18\" x2=\"48.00\" y2=\"262\" stroke=\"#E9E8EB\" /><line x1=\"85.11\" y1=\"18\" x2=\"85.11\" y2=\"262\" stroke=\"#E9E8EB\" /><line x1=\"122.22\" y1=\"18\" x2=\"122.22\" y2=\"262\" stroke=\"#E9E8EB\" /><line x1=\"159.33\" y1=\"18\" x2=\"159.33\" y2=\"262\" stroke=\"#E9E8EB\" /><line x1=\"196.44\" y1=\"18\" x2=\"196.44\" y2=\"262\" stroke=\"#E9E8EB\" /><line x1=\"233.56\" y1=\"18\" x2=\"233.56\" y2=\"262\" stroke=\"#E9E8EB\" /><line x1=\"270.67\" y1=\"18\" x2=\"270.67\" y2=\"262\" stroke=\"#E9E8EB\" /><line x1=\"307.78\" y1=\"18\" x2=\"307.78\" y2=\"262\" stroke=\"#E9E8EB\" /><line x1=\"344.89\" y1=\"18\" x2=\"344.89\" y2=\"262\" stroke=\"#E9E8EB\" /><line x1=\"382.00\" y1=\"18\" x2=\"382.00\" y2=\"262\" stroke=\"#E9E8EB\" /><line x1=\"48\" y1=\"262.00\" x2=\"382\" y2=\"262.00\" stroke=\"#E9E8EB\" /><line x1=\"48\" y1=\"227.14\" x2=\"382\" y2=\"227.14\" stroke=\"#E9E8EB\" /><line x1=\"48\" y1=\"192.29\" x2=\"382\" y2=\"192.29\" stroke=\"#E9E8EB\" /><line x1=\"48\" y1=\"157.43\" x2=\"382\" y2=\"157.43\" stroke=\"#E9E8EB\" /><line x1=\"48\" y1=\"122.57\" x2=\"382\" y2=\"122.57\" stroke=\"#E9E8EB\" /><line x1=\"48\" y1=\"87.71\" x2=\"382\" y2=\"87.71\" stroke=\"#E9E8EB\" /><line x1=\"48\" y1=\"52.86\" x2=\"382\" y2=\"52.86\" stroke=\"#E9E8EB\" /><line x1=\"48\" y1=\"18.00\" x2=\"382\" y2=\"18.00\" stroke=\"#E9E8EB\" /><line x1=\"48\" y1=\"192.29\" x2=\"388\" y2=\"192.29\" stroke=\"#2B2527\" stroke-width=\"1.7\" /><line x1=\"159.33\" y1=\"262\" x2=\"159.33\" y2=\"13\" stroke=\"#2B2527\" stroke-width=\"1.7\" /><text x=\"48.00\" y=\"208.29\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"13.13\" fill=\"#5C575E\">−3</text><text x=\"88.4\" y=\"214.9\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"13.13\" fill=\"#5C575E\">−2</text><text x=\"122.22\" y=\"208.29\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"13.13\" fill=\"#5C575E\">−1</text><text x=\"196.44\" y=\"208.29\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"13.13\" fill=\"#5C575E\">1</text><text x=\"233.56\" y=\"208.29\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"13.13\" fill=\"#5C575E\">2</text><text x=\"270.67\" y=\"208.29\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"13.13\" fill=\"#5C575E\">3</text><text x=\"307.78\" y=\"208.29\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"13.13\" fill=\"#5C575E\">4</text><text x=\"344.89\" y=\"208.29\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"13.13\" fill=\"#5C575E\">5</text><text x=\"382.00\" y=\"208.29\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"13.13\" fill=\"#5C575E\">6</text><text x=\"152.33\" y=\"265.00\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"13.13\" fill=\"#5C575E\">−2</text><text x=\"152.33\" y=\"230.14\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"13.13\" fill=\"#5C575E\">−1</text><text x=\"152.33\" y=\"160.43\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"13.13\" fill=\"#5C575E\">1</text><text x=\"152.33\" y=\"125.57\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"13.13\" fill=\"#5C575E\">2</text><text x=\"152.33\" y=\"90.71\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"13.13\" fill=\"#5C575E\">3</text><text x=\"152.33\" y=\"55.86\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"13.13\" fill=\"#5C575E\">4</text><text x=\"152.33\" y=\"21.00\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"13.13\" fill=\"#5C575E\">5</text><text x=\"390\" y=\"186.29\" font-family=\"IBM Plex Mono,monospace\" font-size=\"13.13\" fill=\"#5C575E\">x</text><text x=\"166.33\" y=\"13\" font-family=\"IBM Plex Mono,monospace\" font-size=\"13.13\" fill=\"#5C575E\">y</text><path d=\"M48.00,292.67 L48.93,289.35 L49.86,286.07 L50.78,282.84 L51.71,279.65 L52.64,276.50 L53.57,273.40 L54.49,270.35 L55.42,267.33 L56.35,264.36 L57.28,261.43 L58.21,258.55 L59.13,255.71 L60.06,252.91 L60.99,250.15 L61.92,247.43 L62.84,244.76 L63.77,242.12 L64.70,239.53 L65.63,236.98 L66.56,234.46 L67.48,231.99 L68.41,229.56 L69.34,227.17 L70.27,224.81 L71.19,222.50 L72.12,220.22 L73.05,217.98 L73.98,215.79 L74.91,213.62 L75.83,211.50 L76.76,209.41 L77.69,207.37 L78.62,205.35 L79.54,203.38 L80.47,201.44 L81.40,199.54 L82.33,197.67 L83.26,195.84 L84.18,194.05 L85.11,192.29 L86.04,190.56 L86.97,188.87 L87.89,187.21 L88.82,185.59 L89.75,184.00 L90.68,182.45 L91.61,180.92 L92.53,179.44 L93.46,177.98 L94.39,176.56 L95.32,175.17 L96.24,173.81 L97.17,172.48 L98.10,171.18 L99.03,169.92 L99.96,168.68 L100.88,167.48 L101.81,166.31 L102.74,165.16 L103.67,164.05 L104.59,162.97 L105.52,161.91 L106.45,160.89 L107.38,159.89 L108.31,158.93 L109.23,157.99 L110.16,157.08 L111.09,156.19 L112.02,155.34 L112.94,154.51 L113.87,153.71 L114.80,152.93 L115.73,152.19 L116.66,151.46 L117.58,150.77 L118.51,150.10 L119.44,149.45 L120.37,148.83 L121.29,148.24 L122.22,147.67 L123.15,147.12 L124.08,146.60 L125.01,146.10 L125.93,145.63 L126.86,145.18 L127.79,144.75 L128.72,144.35 L129.64,143.97 L130.57,143.61 L131.50,143.27 L132.43,142.95 L133.36,142.66 L134.28,142.38 L135.21,142.13 L136.14,141.90 L137.07,141.69 L137.99,141.50 L138.92,141.33 L139.85,141.18 L140.78,141.05 L141.71,140.93 L142.63,140.84 L143.56,140.76 L144.49,140.71 L145.42,140.67 L146.34,140.65 L147.27,140.65 L148.20,140.66 L149.13,140.69 L150.06,140.74 L150.98,140.81 L151.91,140.89 L152.84,140.98 L153.77,141.10 L154.69,141.23 L155.62,141.37 L156.55,141.53 L157.48,141.70 L158.41,141.89 L159.33,142.09 L160.26,142.31 L161.19,142.54 L162.12,142.78 L163.04,143.04 L163.97,143.31 L164.90,143.59 L165.83,143.88 L166.76,144.19 L167.68,144.51 L168.61,144.84 L169.54,145.18 L170.47,145.53 L171.39,145.89 L172.32,146.27 L173.25,146.65 L174.18,147.04 L175.11,147.45 L176.03,147.86 L176.96,148.28 L177.89,148.71 L178.82,149.15 L179.74,149.60 L180.67,150.06 L181.60,150.52 L182.53,151.00 L183.46,151.48 L184.38,151.96 L185.31,152.46 L186.24,152.96 L187.17,153.46 L188.09,153.98 L189.02,154.49 L189.95,155.02 L190.88,155.55 L191.81,156.08 L192.73,156.62 L193.66,157.17 L194.59,157.71 L195.52,158.27 L196.44,158.82 L197.37,159.38 L198.30,159.94 L199.23,160.51 L200.16,161.08 L201.08,161.65 L202.01,162.22 L202.94,162.80 L203.87,163.37 L204.79,163.95 L205.72,164.53 L206.65,165.11 L207.58,165.69 L208.51,166.27 L209.43,166.85 L210.36,167.43 L211.29,168.01 L212.22,168.59 L213.14,169.17 L214.07,169.75 L215.00,170.33 L215.93,170.90 L216.86,171.47 L217.78,172.04 L218.71,172.61 L219.64,173.17 L220.57,173.74 L221.49,174.29 L222.42,174.85 L223.35,175.40 L224.28,175.95 L225.21,176.49 L226.13,177.03 L227.06,177.56 L227.99,178.09 L228.92,178.61 L229.84,179.13 L230.77,179.64 L231.70,180.14 L232.63,180.64 L233.56,181.13 L234.48,181.62 L235.41,182.09 L236.34,182.56 L237.27,183.02 L238.19,183.48 L239.12,183.92 L240.05,184.36 L240.98,184.79 L241.91,185.21 L242.83,185.62 L243.76,186.02 L244.69,186.41 L245.62,186.79 L246.54,187.16 L247.47,187.52 L248.40,187.87 L249.33,188.21 L250.26,188.53 L251.18,188.85 L252.11,189.15 L253.04,189.44 L253.97,189.72 L254.89,189.98 L255.82,190.23 L256.75,190.47 L257.68,190.70 L258.61,190.91 L259.53,191.11 L260.46,191.29 L261.39,191.46 L262.32,191.61 L263.24,191.75 L264.17,191.87 L265.10,191.98 L266.03,192.07 L266.96,192.15 L267.88,192.21 L268.81,192.25 L269.74,192.28 L270.67,192.29 L271.59,192.28 L272.52,192.25 L273.45,192.21 L274.38,192.14 L275.31,192.06 L276.23,191.96 L277.16,191.84 L278.09,191.71 L279.02,191.55 L279.94,191.37 L280.87,191.17 L281.80,190.96 L282.73,190.72 L283.66,190.46 L284.58,190.18 L285.51,189.88 L286.44,189.55 L287.37,189.21 L288.29,188.84 L289.22,188.45 L290.15,188.04 L291.08,187.60 L292.01,187.15 L292.93,186.66 L293.86,186.16 L294.79,185.63 L295.72,185.08 L296.64,184.50 L297.57,183.89 L298.50,183.27 L299.43,182.61 L300.36,181.93 L301.28,181.23 L302.21,180.50 L303.14,179.74 L304.07,178.96 L304.99,178.15 L305.92,177.31 L306.85,176.45 L307.78,175.55 L308.71,174.63 L309.63,173.69 L310.56,172.71 L311.49,171.70 L312.42,170.67 L313.34,169.61 L314.27,168.51 L315.20,167.39 L316.13,166.24 L317.06,165.05 L317.98,163.84 L318.91,162.60 L319.84,161.32 L320.77,160.01 L321.69,158.68 L322.62,157.31 L323.55,155.90 L324.48,154.47 L325.41,153.00 L326.33,151.50 L327.26,149.97 L328.19,148.40 L329.12,146.80 L330.04,145.17 L330.97,143.50 L331.90,141.80 L332.83,140.06 L333.76,138.29 L334.68,136.48 L335.61,134.64 L336.54,132.76 L337.47,130.85 L338.39,128.90 L339.32,126.91 L340.25,124.89 L341.18,122.83 L342.11,120.73 L343.03,118.59 L343.96,116.42 L344.89,114.21 L345.82,111.96 L346.74,109.67 L347.67,107.34 L348.60,104.97 L349.53,102.57 L350.46,100.12 L351.38,97.64 L352.31,95.11 L353.24,92.54 L354.17,89.94 L355.09,87.29 L356.02,84.60 L356.95,81.87 L357.88,79.10 L358.81,76.28 L359.73,73.43 L360.66,70.53 L361.59,67.58 L362.52,64.60 L363.44,61.57 L364.37,58.50 L365.30,55.38 L366.23,52.22 L367.16,49.02 L368.08,45.77 L369.01,42.48 L369.94,39.14 L370.87,35.75 L371.79,32.33 L372.72,28.85 L373.65,25.33 L374.58,21.76 L375.51,18.14 L376.43,14.48 L377.36,10.77 L378.29,7.02 L379.22,3.21 L380.14,-0.64 L381.07,-4.54 L382.00,-8.49\" fill=\"none\" stroke=\"#B43123\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><text x=\"302.5\" y=\"129.5\" font-family=\"IBM Plex Mono,monospace\" font-size=\"13.78\" font-weight=\"600\" fill=\"#B43123\">g(x)</text></svg></span><p>a) Hur många nollställen har \\(g^{\\prime}\\)?<br>b) Hur många nollställen har \\(g^{\\prime\\prime}\\) minst?<br>c) Vilket är det lägsta möjliga gradtalet för \\(g\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(g'(x)=0\\) där tangenten är horisontell</p><p>Grafen har en maximipunkt och en minimipunkt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(g'\\) har två nollställen.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(g''(x)\\) byter tecken mellan max och min</p><p>Kring maximipunkten böjer grafen nedåt, så \\(g''(x)\\lt0\\). Kring minimipunkten böjer den uppåt, så \\(g''(x)\\gt0\\). Någonstans däremellan är andraderivatan noll.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(g''\\) har minst ett nollställe.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan har graden 1 lägre än funktionen</p><p>Derivatan har två nollställen, så den har minst grad 2. Då har \\(g\\) minst grad 3.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det lägsta möjliga gradtalet är 3.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(g'(x)=0\\) där tangenten är horisontell</p><p>Grafen har en maximipunkt och en minimipunkt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(g'\\) har två nollställen.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(g''(x)\\) byter tecken mellan maximipunkten och minimipunkten</p><p>Kring maximipunkten böjer grafen nedåt, så \\(g''(x)\\lt0\\). Kring minimipunkten böjer den uppåt, så \\(g''(x)\\gt0\\). Någonstans däremellan är andraderivatan noll.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(g''\\) har minst ett nollställe.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan har graden 1 lägre än funktionen</p><p>Derivatan har två nollställen, så den har minst grad 2. Då har \\(g\\) minst grad 3.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det lägsta möjliga gradtalet är 3.</p></div></div></div>",
     "familj": "Andraderivatan och funktionens graf",
     "geogebra": false,
     "miniräknare": true,
@@ -27652,7 +27652,7 @@ window.BANKMATO1 = [
     "niva": "C",
     "poang": "0/3/0",
     "t": "<p>För en funktion gäller</p><p>\\[f^{\\prime}(x)=x^2-1\\qquad\\text{och}\\qquad f(0)=4\\]</p><p>Bestäm koordinaterna för funktionens extrempunkter.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(f\\) är en primitiv funktion till \\(f'\\)</p><div class=\"facit-matte\">\\[f(x)=\\frac{x^3}{3}-x+C\\]</div></li><li><p class=\"facit-rubrik\">Bestäm \\(C\\) med \\(f(0)=4\\)</p><div class=\"facit-matte\">\\[C=4\\]</div></li><li><p class=\"facit-rubrik\">Möjliga extrempunkter: \\(f'(x)=0\\)</p><div class=\"facit-matte\">\\[x^2-1=0\\quad\\Leftrightarrow\\quad x=\\pm1\\]</div></li><li><p class=\"facit-rubrik\">Max om \\(f''(x)\\lt0\\), min om \\(f''(x)\\gt0\\)</p><div class=\"facit-matte\">\\[f''(x)=2x\\]</div><div class=\"facit-matte\">\\[f''(-1)=-2\\lt0\\]</div><div class=\"facit-matte\">\\[f''(1)=2\\gt0\\]</div></li><li><p class=\"facit-rubrik\">Beräkna \\(y\\)-koordinaterna med \\(f(x)\\)</p><div class=\"facit-matte\">\\[f(-1)=-\\frac13+1+4=\\frac{14}{3}\\]</div><div class=\"facit-matte\">\\[f(1)=\\frac13-1+4=\\frac{10}{3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Maximipunkten är \\(\\left(-1, \\dfrac{14}{3}\\right)\\) och minimipunkten är \\(\\left(1, \\dfrac{10}{3}\\right)\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(f\\) är en primitiv funktion till \\(f'\\)</p><div class=\"facit-matte\">\\[f(x)=\\frac{x^3}{3}-x+C\\]</div></li><li><p class=\"facit-rubrik\">Bestäm \\(C\\) med \\(f(0)=4\\)</p><div class=\"facit-matte\">\\[C=4\\]</div></li><li><p class=\"facit-rubrik\">Möjliga extrempunkter: \\(f'(x)=0\\)</p><div class=\"facit-matte\">\\[x^2-1=0\\quad\\Leftrightarrow\\quad x=\\pm1\\]</div></li><li><p class=\"facit-rubrik\">Maximipunkt om \\(f''(x)\\lt0\\), minimipunkt om \\(f''(x)\\gt0\\)</p><div class=\"facit-matte\">\\[f''(x)=2x\\]</div><div class=\"facit-matte\">\\[f''(-1)=-2\\lt0\\]</div><div class=\"facit-matte\">\\[f''(1)=2\\gt0\\]</div></li><li><p class=\"facit-rubrik\">Beräkna \\(y\\)-koordinaterna med \\(f(x)\\)</p><div class=\"facit-matte\">\\[f(-1)=-\\frac13+1+4=\\frac{14}{3}\\]</div><div class=\"facit-matte\">\\[f(1)=\\frac13-1+4=\\frac{10}{3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Maximipunkten är \\(\\left(-1, \\dfrac{14}{3}\\right)\\) och minimipunkten är \\(\\left(1, \\dfrac{10}{3}\\right)\\).</p></div>",
     "familj": "Återskapa funktion från derivata",
     "geogebra": false,
     "miniräknare": true,
@@ -31346,7 +31346,7 @@ window.BANKMATO1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Vilken funktion har derivatan \\(2x+1\\)? Vad är \\(F(4)\\) och \\(F(1)\\)?</p>",
+    "ledtrad": "<p>Vilken funktion \\(F\\) har derivatan \\(2x+1\\)? Vad är \\(F(4)\\) och \\(F(1)\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -31591,7 +31591,7 @@ window.BANKMATO1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Vilken funktion har derivatan \\(x^3-2x\\)? Vad är \\(F(2)\\) och \\(F(0)\\)?</p>",
+    "ledtrad": "<p>Vilken funktion \\(F\\) har derivatan \\(x^3-2x\\)? Vad är \\(F(2)\\) och \\(F(0)\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -32517,7 +32517,7 @@ window.BANKMATO1 = [
     "niva": "C",
     "poang": "2/1/0",
     "t": "<p>Bestäm alla extrempunkter för \\(f(x)=x^{3} - 6 x^{2} + 9 x\\) och använd andraderivatan för att avgöra deras karaktär.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Möjliga extrempunkter: \\(f'(x)=0\\)</p><div class=\"facit-matte\">\\[f'(x)=3x^2-12x+9\\]</div><div class=\"facit-matte\">\\[x^2-4x+3=0\\quad\\Rightarrow\\quad x=2\\pm\\sqrt{4-3}=2\\pm1\\]</div></li><li><p class=\"facit-rubrik\">Max om \\(f''(x)\\lt0\\), min om \\(f''(x)\\gt0\\)</p><div class=\"facit-matte\">\\[f''(x)=6x-12\\]</div><div class=\"facit-matte\">\\[f''(1)=6-12=-6\\lt0\\]</div><div class=\"facit-matte\">\\[f''(3)=18-12=6\\gt0\\]</div></li><li><p class=\"facit-rubrik\">Beräkna \\(y\\)-koordinaterna med \\(f(x)\\)</p><div class=\"facit-matte\">\\[f(1)=1-6+9=4\\]</div><div class=\"facit-matte\">\\[f(3)=27-54+27=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Maximipunkt \\((1,\\,4)\\) och minimipunkt \\((3,\\,0)\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Möjliga extrempunkter: \\(f'(x)=0\\)</p><div class=\"facit-matte\">\\[f'(x)=3x^2-12x+9\\]</div><div class=\"facit-matte\">\\[x^2-4x+3=0\\quad\\Rightarrow\\quad x=2\\pm\\sqrt{4-3}=2\\pm1\\]</div></li><li><p class=\"facit-rubrik\">Maximipunkt om \\(f''(x)\\lt0\\), minimipunkt om \\(f''(x)\\gt0\\)</p><div class=\"facit-matte\">\\[f''(x)=6x-12\\]</div><div class=\"facit-matte\">\\[f''(1)=6-12=-6\\lt0\\]</div><div class=\"facit-matte\">\\[f''(3)=18-12=6\\gt0\\]</div></li><li><p class=\"facit-rubrik\">Beräkna \\(y\\)-koordinaterna med \\(f(x)\\)</p><div class=\"facit-matte\">\\[f(1)=1-6+9=4\\]</div><div class=\"facit-matte\">\\[f(3)=27-54+27=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Maximipunkt \\((1,\\,4)\\) och minimipunkt \\((3,\\,0)\\).</p></div>",
     "familj": "Andraderivatan och funktionens graf",
     "geogebra": false,
     "miniräknare": false,
@@ -32725,7 +32725,7 @@ window.BANKMATO1 = [
     "niva": "C",
     "poang": "2/1/0",
     "t": "<p>Bestäm alla extrempunkter för \\(f(x)=x^{4} - 8 x^{2}\\) och använd andraderivatan för att avgöra deras karaktär.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Möjliga extrempunkter: \\(f'(x)=0\\)</p><div class=\"facit-matte\">\\[f'(x)=4x^3-16x=4x(x^2-4)\\]</div><p>Derivatan är noll för \\(x=0\\) och \\(x=\\pm2\\).</p></li><li><p class=\"facit-rubrik\">Max om \\(f''(x)\\lt0\\), min om \\(f''(x)\\gt0\\)</p><div class=\"facit-matte\">\\[f''(x)=12x^2-16\\]</div><div class=\"facit-matte\">\\[f''(0)=-16\\lt0\\]</div><div class=\"facit-matte\">\\[f''(\\pm2)=48-16=32\\gt0\\]</div></li><li><p class=\"facit-rubrik\">Beräkna \\(y\\)-koordinaterna med \\(f(x)\\)</p><div class=\"facit-matte\">\\[f(0)=0\\]</div><div class=\"facit-matte\">\\[f(\\pm2)=16-32=-16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Minimipunkter \\((-2,\\,-16)\\) och \\((2,\\,-16)\\) och maximipunkt \\((0,\\,0)\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Möjliga extrempunkter: \\(f'(x)=0\\)</p><div class=\"facit-matte\">\\[f'(x)=4x^3-16x=4x(x^2-4)\\]</div><p>Derivatan är noll för \\(x=0\\) och \\(x=\\pm2\\).</p></li><li><p class=\"facit-rubrik\">Maximipunkt om \\(f''(x)\\lt0\\), minimipunkt om \\(f''(x)\\gt0\\)</p><div class=\"facit-matte\">\\[f''(x)=12x^2-16\\]</div><div class=\"facit-matte\">\\[f''(0)=-16\\lt0\\]</div><div class=\"facit-matte\">\\[f''(\\pm2)=48-16=32\\gt0\\]</div></li><li><p class=\"facit-rubrik\">Beräkna \\(y\\)-koordinaterna med \\(f(x)\\)</p><div class=\"facit-matte\">\\[f(0)=0\\]</div><div class=\"facit-matte\">\\[f(\\pm2)=16-32=-16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Minimipunkter \\((-2,\\,-16)\\) och \\((2,\\,-16)\\) och maximipunkt \\((0,\\,0)\\).</p></div>",
     "familj": "Andraderivatan och funktionens graf",
     "geogebra": false,
     "miniräknare": false,
@@ -33539,7 +33539,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En cyklists hastighet ges under 5 sekunder av \\(v(t)=6+3t\\) m/s. Hur långt färdas cyklisten under tidsintervallet?</p>",
+    "t": "<p>En motorcykels hastighet ges under 5 sekunder av \\(v(t)=6+3t\\) m/s. Hur långt kör motorcykeln under tidsintervallet?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sträcka = integralen av hastigheten</p><div class=\"facit-matte\">\\[s=\\int_0^5(6+3t)\\,dt\\]</div></li><li><p class=\"facit-rubrik\">Primitiv funktion och gränserna</p><div class=\"facit-matte\">\\[\\left[6t+\\frac{3t^2}{2}\\right]_0^5=30+37{,}5=67{,}5\\ \\text{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 67,5 m</p></div>",
     "familj": "Sträcka och förflyttning från hastighet",
     "geogebra": false,
@@ -34303,7 +34303,7 @@ window.BANKMATO1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>För funktionen \\(f\\) gäller att</p><p>\\[f(x)=x^3-6x^2+9x+1\\]</p><p>Bestäm alla extrempunkter och deras karaktär.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Möjliga extrempunkter: \\(f'(x)=0\\)</p><div class=\"facit-matte\">\\[f'(x)=3x^2-12x+9\\]</div><div class=\"facit-matte\">\\[x^2-4x+3=0\\quad\\Rightarrow\\quad x=2\\pm\\sqrt{4-3}=2\\pm1\\]</div></li><li><p class=\"facit-rubrik\">Max om \\(f''(x)\\lt0\\), min om \\(f''(x)\\gt0\\)</p><div class=\"facit-matte\">\\[f''(x)=6x-12\\]</div><div class=\"facit-matte\">\\[f''(1)=6-12=-6\\lt0\\]</div><div class=\"facit-matte\">\\[f''(3)=18-12=6\\gt0\\]</div></li><li><p class=\"facit-rubrik\">Beräkna \\(y\\)-koordinaterna med \\(f(x)\\)</p><div class=\"facit-matte\">\\[f(1)=1-6+9+1=5\\]</div><div class=\"facit-matte\">\\[f(3)=27-54+27+1=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Maximipunkt \\((1,\\,5)\\) och minimipunkt \\((3,\\,1)\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Möjliga extrempunkter: \\(f'(x)=0\\)</p><div class=\"facit-matte\">\\[f'(x)=3x^2-12x+9\\]</div><div class=\"facit-matte\">\\[x^2-4x+3=0\\quad\\Rightarrow\\quad x=2\\pm\\sqrt{4-3}=2\\pm1\\]</div></li><li><p class=\"facit-rubrik\">Maximipunkt om \\(f''(x)\\lt0\\), minimipunkt om \\(f''(x)\\gt0\\)</p><div class=\"facit-matte\">\\[f''(x)=6x-12\\]</div><div class=\"facit-matte\">\\[f''(1)=6-12=-6\\lt0\\]</div><div class=\"facit-matte\">\\[f''(3)=18-12=6\\gt0\\]</div></li><li><p class=\"facit-rubrik\">Beräkna \\(y\\)-koordinaterna med \\(f(x)\\)</p><div class=\"facit-matte\">\\[f(1)=1-6+9+1=5\\]</div><div class=\"facit-matte\">\\[f(3)=27-54+27+1=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Maximipunkt \\((1,\\,5)\\) och minimipunkt \\((3,\\,1)\\).</p></div>",
     "familj": "Andraderivatan och funktionens graf",
     "geogebra": false,
     "miniräknare": false,
@@ -34382,7 +34382,7 @@ window.BANKMATO1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Vilken funktion har derivatan \\(2x-1\\)? Vad blir \\(F(-1)\\)?</p>",
+    "ledtrad": "<p>Vilken funktion \\(F\\) har derivatan \\(2x-1\\)? Vad blir \\(F(-1)\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -34490,7 +34490,7 @@ window.BANKMATO1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Ett bageris vinst per dag modelleras av</p><p>\\[V(x)=-2x^2+48x-100,\\]</p><p>där \\(x\\) är antalet tiotal bakade tårtor och \\(V\\) mäts i hundratal kronor.</p><p>Vilket värde på \\(x\\) ger störst vinst? Hur stor är vinsten då?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös \\(V'(x)=0\\)</p><div class=\"facit-matte\">\\[V'(x)=-4x+48\\]</div><div class=\"facit-matte\">\\[-4x+48=0\\quad\\Leftrightarrow\\quad x=12\\]</div></li><li><p class=\"facit-rubrik\">Max om \\(V''(x)\\lt0\\)</p><div class=\"facit-matte\">\\[V''(x)=-4\\lt0\\]</div></li><li><p class=\"facit-rubrik\">Beräkna den största vinsten</p><div class=\"facit-matte\">\\[V(12)=-2\\cdot12^2+48\\cdot12-100=188\\]</div></li><li><p class=\"facit-rubrik\">Tolka enheterna</p><p>\\(x=12\\) betyder 12 tiotal, alltså 120 tårtor. \\(V=188\\) betyder 188 hundratal, alltså 18 800 kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=12\\), alltså 120 tårtor per dag. Den största vinsten är 18 800 kr.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös \\(V'(x)=0\\)</p><div class=\"facit-matte\">\\[V'(x)=-4x+48\\]</div><div class=\"facit-matte\">\\[-4x+48=0\\quad\\Leftrightarrow\\quad x=12\\]</div></li><li><p class=\"facit-rubrik\">Maximipunkt om \\(V''(x)\\lt0\\)</p><div class=\"facit-matte\">\\[V''(x)=-4\\lt0\\]</div></li><li><p class=\"facit-rubrik\">Beräkna den största vinsten</p><div class=\"facit-matte\">\\[V(12)=-2\\cdot12^2+48\\cdot12-100=188\\]</div></li><li><p class=\"facit-rubrik\">Tolka enheterna</p><p>\\(x=12\\) betyder 12 tiotal, alltså 120 tårtor. \\(V=188\\) betyder 188 hundratal, alltså 18 800 kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=12\\), alltså 120 tårtor per dag. Den största vinsten är 18 800 kr.</p></div>",
     "familj": "Ekonomisk optimering",
     "geogebra": false,
     "miniräknare": true,
@@ -34603,7 +34603,7 @@ window.BANKMATO1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Vilken funktion har derivatan \\(x+1\\)? Vad är \\(F(2)\\) och \\(F(0)\\)?</p>",
+    "ledtrad": "<p>Vilken funktion \\(F\\) har derivatan \\(x+1\\)? Vad är \\(F(2)\\) och \\(F(0)\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -35043,7 +35043,7 @@ window.BANKMATO1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Vilken funktion har derivatan \\(2x+3\\)? Vad blir \\(F(-2)\\)?</p>",
+    "ledtrad": "<p>Vilken funktion \\(F\\) har derivatan \\(2x+3\\)? Vad blir \\(F(-2)\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -35319,7 +35319,7 @@ window.BANKMATO1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Bestäm det största värdet av \\(f(x)=-x^2+6x+1\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös \\(f'(x)=0\\)</p><div class=\"facit-matte\">\\[f'(x)=-2x+6\\]</div><div class=\"facit-matte\">\\[-2x+6=0\\quad\\Leftrightarrow\\quad x=3\\]</div></li><li><p class=\"facit-rubrik\">Max om \\(f''(x)\\lt0\\)</p><div class=\"facit-matte\">\\[f''(x)=-2\\lt0\\]</div></li><li><p class=\"facit-rubrik\">Beräkna funktionsvärdet</p><div class=\"facit-matte\">\\[f(3)=-9+18+1=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det största värdet är 10, för \\(x=3\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös \\(f'(x)=0\\)</p><div class=\"facit-matte\">\\[f'(x)=-2x+6\\]</div><div class=\"facit-matte\">\\[-2x+6=0\\quad\\Leftrightarrow\\quad x=3\\]</div></li><li><p class=\"facit-rubrik\">Maximipunkt om \\(f''(x)\\lt0\\)</p><div class=\"facit-matte\">\\[f''(x)=-2\\lt0\\]</div></li><li><p class=\"facit-rubrik\">Beräkna funktionsvärdet</p><div class=\"facit-matte\">\\[f(3)=-9+18+1=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det största värdet är 10, för \\(x=3\\).</p></div>",
     "familj": "Största och minsta värde på ett intervall",
     "geogebra": false,
     "miniräknare": false,
@@ -35399,7 +35399,7 @@ window.BANKMATO1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Vilken funktion har derivatan \\(4x+1\\)? Vad är \\(F(3)\\) och \\(F(1)\\)?</p>",
+    "ledtrad": "<p>Vilken funktion \\(F\\) har derivatan \\(4x+1\\)? Vad är \\(F(3)\\) och \\(F(1)\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -35453,7 +35453,7 @@ window.BANKMATO1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Bestäm det minsta värdet av \\(f(x)=2x^2-8x+3\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös \\(f'(x)=0\\)</p><div class=\"facit-matte\">\\[f'(x)=4x-8\\]</div><div class=\"facit-matte\">\\[4x-8=0\\quad\\Leftrightarrow\\quad x=2\\]</div></li><li><p class=\"facit-rubrik\">Min om \\(f''(x)\\gt0\\)</p><div class=\"facit-matte\">\\[f''(x)=4\\gt0\\]</div></li><li><p class=\"facit-rubrik\">Beräkna funktionsvärdet</p><div class=\"facit-matte\">\\[f(2)=8-16+3=-5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det minsta värdet är \\(-5\\), för \\(x=2\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös \\(f'(x)=0\\)</p><div class=\"facit-matte\">\\[f'(x)=4x-8\\]</div><div class=\"facit-matte\">\\[4x-8=0\\quad\\Leftrightarrow\\quad x=2\\]</div></li><li><p class=\"facit-rubrik\">Minimipunkt om \\(f''(x)\\gt0\\)</p><div class=\"facit-matte\">\\[f''(x)=4\\gt0\\]</div></li><li><p class=\"facit-rubrik\">Beräkna funktionsvärdet</p><div class=\"facit-matte\">\\[f(2)=8-16+3=-5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det minsta värdet är \\(-5\\), för \\(x=2\\).</p></div>",
     "familj": "Största och minsta värde på ett intervall",
     "geogebra": false,
     "miniräknare": false,
@@ -36321,7 +36321,7 @@ window.BANKMATO1 = [
       "modellering",
       "resonemang"
     ],
-    "ledtrad": "<p>Hur skriver du \\(h\\) med hjälp av \\(r\\) och \\(V_0\\)? Vad säger \\(A'(r)=0\\) om \\(V_0\\)?</p>",
+    "ledtrad": "<p>Hur skriver du \\(h\\) med hjälp av \\(r\\) och \\(V_0\\)? Vad blir \\(V_0\\) när areans derivata är 0?</p>",
     "traningsniva": 5,
     "arbetsinsats": 3,
     "spel": false,
@@ -36578,7 +36578,7 @@ window.BANKMATO1 = [
     "niva": "C",
     "poang": "1/2/0",
     "t": "<p>Produkten av två positiva tal är 64. Bestäm talen så att summan blir så liten som möjligt.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv summan som en funktion av \\(x\\)</p><p>Kalla talen \\(x\\) och \\(\\dfrac{64}{x}\\), där \\(x\\gt0\\).</p><div class=\"facit-matte\">\\[S(x)=x+\\frac{64}{x}\\]</div></li><li><p class=\"facit-rubrik\">Lös \\(S'(x)=0\\)</p><div class=\"facit-matte\">\\[S'(x)=1-\\frac{64}{x^2}\\]</div><div class=\"facit-matte\">\\[x^2=64\\quad\\Rightarrow\\quad x=8\\]</div><p>Den negativa lösningen passar inte, eftersom talen är positiva.</p></li><li><p class=\"facit-rubrik\">Min om \\(S''(x)\\gt0\\)</p><div class=\"facit-matte\">\\[S''(x)=\\frac{128}{x^3}\\gt0\\ \\text{ för }\\ x\\gt0\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det andra talet</p><div class=\"facit-matte\">\\[\\frac{64}{8}=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Talen är 8 och 8.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv summan som en funktion av \\(x\\)</p><p>Kalla talen \\(x\\) och \\(\\dfrac{64}{x}\\), där \\(x\\gt0\\).</p><div class=\"facit-matte\">\\[S(x)=x+\\frac{64}{x}\\]</div></li><li><p class=\"facit-rubrik\">Lös \\(S'(x)=0\\)</p><div class=\"facit-matte\">\\[S'(x)=1-\\frac{64}{x^2}\\]</div><div class=\"facit-matte\">\\[x^2=64\\quad\\Rightarrow\\quad x=8\\]</div><p>Den negativa lösningen passar inte, eftersom talen är positiva.</p></li><li><p class=\"facit-rubrik\">Minimipunkt om \\(S''(x)\\gt0\\)</p><div class=\"facit-matte\">\\[S''(x)=\\frac{128}{x^3}\\gt0\\ \\text{ för }\\ x\\gt0\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det andra talet</p><div class=\"facit-matte\">\\[\\frac{64}{8}=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Talen är 8 och 8.</p></div>",
     "familj": "Optimering i givna modeller",
     "geogebra": false,
     "miniräknare": true,
@@ -36714,7 +36714,7 @@ window.BANKMATO1 = [
     "niva": "C",
     "poang": "1/2/0",
     "t": "<p>Ett snickeri modellerar vinsten i kronor med \\(V(x)=-3x^2+180x-1200\\), där \\(x\\) är antalet tillverkade fågelholkar.</p><p>Hur många fågelholkar ska tillverkas för att vinsten ska bli så stor som möjligt? Kan modellen gälla för alla \\(x\\)? Motivera.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös \\(V'(x)=0\\)</p><div class=\"facit-matte\">\\[V'(x)=-6x+180\\]</div><div class=\"facit-matte\">\\[-6x+180=0\\quad\\Leftrightarrow\\quad x=30\\]</div></li><li><p class=\"facit-rubrik\">Max om \\(V''(x)\\lt0\\)</p><div class=\"facit-matte\">\\[V''(x)=-6\\lt0\\]</div></li><li><p class=\"facit-rubrik\">För vilka \\(x\\) är modellen rimlig?</p><p>Antalet fågelholkar kan inte vara negativt. När \\(x\\) är mycket stort ger modellen en enorm förlust, till exempel \\(V(1000)=-2\\,821\\,200\\) kr. Modellen gäller därför bara i ett begränsat intervall.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 30 fågelholkar. Modellen gäller bara för rimliga antal, inte för negativa eller mycket stora \\(x\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös \\(V'(x)=0\\)</p><div class=\"facit-matte\">\\[V'(x)=-6x+180\\]</div><div class=\"facit-matte\">\\[-6x+180=0\\quad\\Leftrightarrow\\quad x=30\\]</div></li><li><p class=\"facit-rubrik\">Maximipunkt om \\(V''(x)\\lt0\\)</p><div class=\"facit-matte\">\\[V''(x)=-6\\lt0\\]</div></li><li><p class=\"facit-rubrik\">För vilka \\(x\\) är modellen rimlig?</p><p>Antalet fågelholkar kan inte vara negativt. När \\(x\\) är mycket stort ger modellen en enorm förlust, till exempel \\(V(1000)=-2\\,821\\,200\\) kr. Modellen gäller därför bara i ett begränsat intervall.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 30 fågelholkar. Modellen gäller bara för rimliga antal, inte för negativa eller mycket stora \\(x\\).</p></div>",
     "familj": "Ekonomisk optimering",
     "geogebra": false,
     "miniräknare": false,
@@ -36850,7 +36850,7 @@ window.BANKMATO1 = [
     "niva": "C",
     "poang": "1/2/0",
     "t": "<p>En bolls höjd modelleras av \\(h(t)=-5t^2+18t+1{,}5\\), där \\(h\\) mäts i meter och \\(t\\) i sekunder. Bestäm maximal höjd och när den nås.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös \\(h'(t)=0\\)</p><div class=\"facit-matte\">\\[h'(t)=-10t+18\\]</div><div class=\"facit-matte\">\\[-10t+18=0\\quad\\Leftrightarrow\\quad t=1{,}8\\]</div></li><li><p class=\"facit-rubrik\">Max om \\(h''(t)\\lt0\\)</p><div class=\"facit-matte\">\\[h''(t)=-10\\lt0\\]</div></li><li><p class=\"facit-rubrik\">Beräkna den största höjden</p><div class=\"facit-matte\">\\[h(1{,}8)=-5\\cdot1{,}8^2+18\\cdot1{,}8+1{,}5=17{,}7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den maximala höjden är 17,7 m. Den nås efter 1,8 s.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös \\(h'(t)=0\\)</p><div class=\"facit-matte\">\\[h'(t)=-10t+18\\]</div><div class=\"facit-matte\">\\[-10t+18=0\\quad\\Leftrightarrow\\quad t=1{,}8\\]</div></li><li><p class=\"facit-rubrik\">Maximipunkt om \\(h''(t)\\lt0\\)</p><div class=\"facit-matte\">\\[h''(t)=-10\\lt0\\]</div></li><li><p class=\"facit-rubrik\">Beräkna den största höjden</p><div class=\"facit-matte\">\\[h(1{,}8)=-5\\cdot1{,}8^2+18\\cdot1{,}8+1{,}5=17{,}7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den maximala höjden är 17,7 m. Den nås efter 1,8 s.</p></div>",
     "familj": "Optimering i givna modeller",
     "geogebra": false,
     "miniräknare": false,
@@ -38716,7 +38716,7 @@ window.BANKMATO1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>För funktionen \\(f\\) och konstanten \\(a&gt;0\\) gäller att</p><p>\\[f^{\\prime}(x)=(x-a)(x-3a)\\quad\\text{och}\\quad f(0)=0\\]</p><p>Bestäm \\(f(x)\\), klassificera extrempunkterna och visa att skillnaden mellan det lokala maximi- och minimivärdet är \\(\\dfrac{4a^3}{3}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utveckla derivatan</p><div class=\"facit-matte\">\\[f'(x)=x^2-3ax-ax+3a^2=x^2-4ax+3a^2\\]</div></li><li><p class=\"facit-rubrik\">\\(f\\) är en primitiv funktion till \\(f'\\)</p><div class=\"facit-matte\">\\[f(x)=\\frac{x^3}{3}-2ax^2+3a^2x+C\\]</div><p>\\(f(0)=0\\) ger \\(C=0\\).</p></li><li><p class=\"facit-rubrik\">Max om \\(f''(x)\\lt0\\), min om \\(f''(x)\\gt0\\)</p><p>Derivatan är noll för \\(x=a\\) och \\(x=3a\\).</p><div class=\"facit-matte\">\\[f''(x)=2x-4a\\]</div><div class=\"facit-matte\">\\[f''(a)=-2a\\lt0\\]</div><div class=\"facit-matte\">\\[f''(3a)=2a\\gt0\\]</div></li><li><p class=\"facit-rubrik\">Beräkna maximi- och minimivärdet</p><div class=\"facit-matte\">\\[f(a)=\\frac{a^3}{3}-2a^3+3a^3=\\frac{4a^3}{3}\\]</div><div class=\"facit-matte\">\\[f(3a)=9a^3-18a^3+9a^3=0\\]</div></li><li><p class=\"facit-rubrik\">Beräkna skillnaden</p><div class=\"facit-matte\">\\[\\frac{4a^3}{3}-0=\\frac{4a^3}{3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)=\\dfrac{x^3}{3}-2ax^2+3a^2x\\). Maximipunkt för \\(x=a\\) och minimipunkt för \\(x=3a\\). Skillnaden mellan värdena är \\(\\dfrac{4a^3}{3}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utveckla derivatan</p><div class=\"facit-matte\">\\[f'(x)=x^2-3ax-ax+3a^2=x^2-4ax+3a^2\\]</div></li><li><p class=\"facit-rubrik\">\\(f\\) är en primitiv funktion till \\(f'\\)</p><div class=\"facit-matte\">\\[f(x)=\\frac{x^3}{3}-2ax^2+3a^2x+C\\]</div><p>\\(f(0)=0\\) ger \\(C=0\\).</p></li><li><p class=\"facit-rubrik\">Maximipunkt om \\(f''(x)\\lt0\\), minimipunkt om \\(f''(x)\\gt0\\)</p><p>Derivatan är noll för \\(x=a\\) och \\(x=3a\\).</p><div class=\"facit-matte\">\\[f''(x)=2x-4a\\]</div><div class=\"facit-matte\">\\[f''(a)=-2a\\lt0\\]</div><div class=\"facit-matte\">\\[f''(3a)=2a\\gt0\\]</div></li><li><p class=\"facit-rubrik\">Beräkna maximi- och minimivärdet</p><div class=\"facit-matte\">\\[f(a)=\\frac{a^3}{3}-2a^3+3a^3=\\frac{4a^3}{3}\\]</div><div class=\"facit-matte\">\\[f(3a)=9a^3-18a^3+9a^3=0\\]</div></li><li><p class=\"facit-rubrik\">Beräkna skillnaden</p><div class=\"facit-matte\">\\[\\frac{4a^3}{3}-0=\\frac{4a^3}{3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)=\\dfrac{x^3}{3}-2ax^2+3a^2x\\). Maximipunkt för \\(x=a\\) och minimipunkt för \\(x=3a\\). Skillnaden mellan värdena är \\(\\dfrac{4a^3}{3}\\).</p></div>",
     "familj": "Återskapa funktion från derivata",
     "geogebra": false,
     "miniräknare": true,
@@ -38921,8 +38921,8 @@ window.BANKMATO1 = [
     ],
     "niva": "C",
     "poang": "0/3/0",
-    "t": "<p>En sluten låda har kvadratisk botten med sidan \\(x\\) cm och volymen 250 cm³.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"240\" viewBox=\"0 0 400 240\" style=\"max-width:100%;height:auto\" role=\"img\" aria-label=\"Sluten låda med kvadratisk botten\"><rect x=\"1\" y=\"1\" width=\"398\" height=\"238\" rx=\"8\" fill=\"#fff\" stroke=\"#E4E3E6\" /><polygon points=\"90,78 255,78 310,42 145,42\" fill=\"#EEF3F8\" stroke=\"#2B2527\" stroke-width=\"2\" /><polygon points=\"90,78 255,78 255,190 90,190\" fill=\"#F6F8FB\" stroke=\"#2B2527\" stroke-width=\"2\" /><polygon points=\"255,78 310,42 310,154 255,190\" fill=\"#E2EAF3\" stroke=\"#2B2527\" stroke-width=\"2\" /><text x=\"172\" y=\"214\" text-anchor=\"middle\" font-size=\"12\" fill=\"#2A5D9E\">x</text><text x=\"292\" y=\"185\" text-anchor=\"middle\" font-size=\"12\" fill=\"#2A5D9E\">x</text><text x=\"68\" y=\"137\" text-anchor=\"middle\" font-size=\"12\" fill=\"#2A5D9E\">h</text></svg></span><p>Bottenmaterialet kostar 1,20 kr/cm² medan lock och sidytor kostar 0,30 kr/cm². Bestäm den minsta möjliga materialkostnaden.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Volymen ger höjden</p><div class=\"facit-matte\">\\[x^2h=250\\quad\\Rightarrow\\quad h=\\frac{250}{x^2}\\]</div></li><li><p class=\"facit-rubrik\">Kostnad: botten, lock och fyra sidor</p><div class=\"facit-matte\">\\[K(x)=1{,}20x^2+0{,}30x^2+4\\cdot0{,}30\\cdot x\\cdot\\frac{250}{x^2}\\]</div><div class=\"facit-matte\">\\[=1{,}50x^2+\\frac{300}{x}\\]</div></li><li><p class=\"facit-rubrik\">Lös \\(K'(x)=0\\)</p><div class=\"facit-matte\">\\[K'(x)=3x-\\frac{300}{x^2}=0\\quad\\Rightarrow\\quad x^3=100\\]</div><div class=\"facit-matte\">\\[\\Rightarrow x\\approx4{,}64\\]</div></li><li><p class=\"facit-rubrik\">Minsta kostnaden vid \\(x\\approx4{,}64\\)</p><div class=\"facit-matte\">\\[K(4{,}64)\\approx1{,}5\\cdot21{,}54+\\frac{300}{4{,}64}\\approx97\\ \\text{kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 97 kr.</p></div>",
+    "t": "<p>En sluten låda har kvadratisk botten med sidan \\(x\\) cm och volymen 250 cm³.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"240\" viewBox=\"0 0 400 240\" style=\"max-width:100%;height:auto\" role=\"img\" aria-label=\"Sluten låda med kvadratisk botten\"><rect x=\"1\" y=\"1\" width=\"398\" height=\"238\" rx=\"8\" fill=\"#fff\" stroke=\"#E4E3E6\" /><polygon points=\"90,78 255,78 310,42 145,42\" fill=\"#EEF3F8\" stroke=\"#2B2527\" stroke-width=\"2\" /><polygon points=\"90,78 255,78 255,190 90,190\" fill=\"#F6F8FB\" stroke=\"#2B2527\" stroke-width=\"2\" /><polygon points=\"255,78 310,42 310,154 255,190\" fill=\"#E2EAF3\" stroke=\"#2B2527\" stroke-width=\"2\" /><text x=\"172\" y=\"214\" text-anchor=\"middle\" font-size=\"12\" fill=\"#2A5D9E\">x</text><text x=\"292\" y=\"185\" text-anchor=\"middle\" font-size=\"12\" fill=\"#2A5D9E\">x</text><text x=\"68\" y=\"137\" text-anchor=\"middle\" font-size=\"12\" fill=\"#2A5D9E\">h</text></svg></span><p>Bottenmaterialet kostar 1,20 öre/cm² medan lock och sidytor kostar 0,30 öre/cm². Bestäm den minsta möjliga materialkostnaden.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Volymen ger höjden</p><div class=\"facit-matte\">\\[x^2h=250\\quad\\Rightarrow\\quad h=\\frac{250}{x^2}\\]</div></li><li><p class=\"facit-rubrik\">Kostnad: botten, lock och fyra sidor</p><div class=\"facit-matte\">\\[K(x)=1{,}20x^2+0{,}30x^2+4\\cdot0{,}30\\cdot x\\cdot\\frac{250}{x^2}\\]</div><div class=\"facit-matte\">\\[=1{,}50x^2+\\frac{300}{x}\\]</div></li><li><p class=\"facit-rubrik\">Lös \\(K'(x)=0\\)</p><div class=\"facit-matte\">\\[K'(x)=3x-\\frac{300}{x^2}=0\\quad\\Rightarrow\\quad x^3=100\\]</div><div class=\"facit-matte\">\\[\\Rightarrow x\\approx4{,}64\\]</div></li><li><p class=\"facit-rubrik\">Minsta kostnaden vid \\(x\\approx4{,}64\\)</p><div class=\"facit-matte\">\\[K(4{,}64)\\approx1{,}5\\cdot21{,}54+\\frac{300}{4{,}64}\\approx97\\ \\text{öre}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 97 öre.</p></div>",
     "familj": "Lådor, burkar och volymer",
     "geogebra": false,
     "miniräknare": true,
@@ -38946,7 +38946,7 @@ window.BANKMATO1 = [
     "familjTidigare": [
       "Geometrisk optimering med derivata"
     ],
-    "svarEnhet": "kr"
+    "svarEnhet": "öre"
   },
   {
     "id": "3.227",
@@ -39635,7 +39635,7 @@ window.BANKMATO1 = [
     "niva": "A",
     "poang": "0/0/3",
     "t": "<p>Två positiva tal har summan 10. Bestäm talen så att produkten av det mindre talet, det större talet och deras differens blir så stor som möjligt.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv produkten som en funktion av \\(x\\)</p><p>Det mindre talet är \\(x\\) och det större \\(10-x\\), där \\(0\\lt x\\lt5\\). Differensen är \\(10-2x\\).</p><div class=\"facit-matte\">\\[P(x)=x(10-x)(10-2x)=2x^3-30x^2+100x\\]</div></li><li><p class=\"facit-rubrik\">Lös \\(P'(x)=0\\)</p><div class=\"facit-matte\">\\[P'(x)=6x^2-60x+100\\]</div><div class=\"facit-matte\">\\[x^2-10x+\\frac{50}{3}=0\\quad\\Rightarrow\\quad x=5\\pm\\sqrt{25-\\frac{50}{3}}=5\\pm\\frac{5}{\\sqrt3}\\]</div><p>Bara \\(x=5-\\dfrac{5}{\\sqrt3}\\approx2{,}11\\) ligger i intervallet.</p></li><li><p class=\"facit-rubrik\">Max om \\(P''(x)\\lt0\\)</p><div class=\"facit-matte\">\\[P''(x)=12x-60\\]</div><div class=\"facit-matte\">\\[P''(2{,}11)\\approx-34{,}7\\lt0\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det större talet</p><div class=\"facit-matte\">\\[10-x=5+\\frac{5}{\\sqrt3}\\approx7{,}89\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Talen är \\(5-\\dfrac{5}{\\sqrt3}\\approx2{,}11\\) och \\(5+\\dfrac{5}{\\sqrt3}\\approx7{,}89\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv produkten som en funktion av \\(x\\)</p><p>Det mindre talet är \\(x\\) och det större \\(10-x\\), där \\(0\\lt x\\lt5\\). Differensen är \\(10-2x\\).</p><div class=\"facit-matte\">\\[P(x)=x(10-x)(10-2x)=2x^3-30x^2+100x\\]</div></li><li><p class=\"facit-rubrik\">Lös \\(P'(x)=0\\)</p><div class=\"facit-matte\">\\[P'(x)=6x^2-60x+100\\]</div><div class=\"facit-matte\">\\[x^2-10x+\\frac{50}{3}=0\\quad\\Rightarrow\\quad x=5\\pm\\sqrt{25-\\frac{50}{3}}=5\\pm\\frac{5}{\\sqrt3}\\]</div><p>Bara \\(x=5-\\dfrac{5}{\\sqrt3}\\approx2{,}11\\) ligger i intervallet.</p></li><li><p class=\"facit-rubrik\">Maximipunkt om \\(P''(x)\\lt0\\)</p><div class=\"facit-matte\">\\[P''(x)=12x-60\\]</div><div class=\"facit-matte\">\\[P''(2{,}11)\\approx-34{,}7\\lt0\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det större talet</p><div class=\"facit-matte\">\\[10-x=5+\\frac{5}{\\sqrt3}\\approx7{,}89\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Talen är \\(5-\\dfrac{5}{\\sqrt3}\\approx2{,}11\\) och \\(5+\\dfrac{5}{\\sqrt3}\\approx7{,}89\\).</p></div>",
     "familj": "Optimering i givna modeller",
     "geogebra": false,
     "miniräknare": true,
@@ -40047,7 +40047,7 @@ window.BANKMATO1 = [
     "niva": "C",
     "poang": "1/2/0",
     "t": "<p>Figuren visar grafen till \\(f(x)=x^4-2x^2\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"270\" viewBox=\"0 0 400 270\" style=\"max-width:100%;height:auto\" role=\"img\" aria-label=\"Fjärdegradsfunktion med tre punkter där derivatan är noll\"><rect x=\"1\" y=\"1\" width=\"398\" height=\"268\" rx=\"8\" fill=\"#fff\" stroke=\"#E4E3E6\" /><line x1=\"46.0\" y1=\"18\" x2=\"46.0\" y2=\"236\" stroke=\"#EEEDEF\" /><text font-size=\"13.13\" x=\"46.0\" y=\"252\" text-anchor=\"middle\" fill=\"#6B6670\">−2</text><line x1=\"130.0\" y1=\"18\" x2=\"130.0\" y2=\"236\" stroke=\"#EEEDEF\" /><text font-size=\"13.13\" x=\"130.0\" y=\"252\" text-anchor=\"middle\" fill=\"#6B6670\">−1</text><line x1=\"214.0\" y1=\"18\" x2=\"214.0\" y2=\"236\" stroke=\"#EEEDEF\" /><line x1=\"298.0\" y1=\"18\" x2=\"298.0\" y2=\"236\" stroke=\"#EEEDEF\" /><text font-size=\"13.13\" x=\"298.0\" y=\"252\" text-anchor=\"middle\" fill=\"#6B6670\">1</text><line x1=\"382.0\" y1=\"18\" x2=\"382.0\" y2=\"236\" stroke=\"#EEEDEF\" /><text font-size=\"13.13\" x=\"382.0\" y=\"252\" text-anchor=\"middle\" fill=\"#6B6670\">2</text><line x1=\"46\" y1=\"236.0\" x2=\"382\" y2=\"236.0\" stroke=\"#EEEDEF\" /><text font-size=\"13.13\" x=\"39\" y=\"239.0\" text-anchor=\"end\" fill=\"#6B6670\">−2</text><line x1=\"46\" y1=\"214.2\" x2=\"382\" y2=\"214.2\" stroke=\"#EEEDEF\" /><text font-size=\"13.13\" x=\"39\" y=\"217.2\" text-anchor=\"end\" fill=\"#6B6670\">−1</text><line x1=\"46\" y1=\"192.4\" x2=\"382\" y2=\"192.4\" stroke=\"#EEEDEF\" /><line x1=\"46\" y1=\"170.6\" x2=\"382\" y2=\"170.6\" stroke=\"#EEEDEF\" /><text font-size=\"13.13\" x=\"39\" y=\"173.6\" text-anchor=\"end\" fill=\"#6B6670\">1</text><line x1=\"46\" y1=\"148.8\" x2=\"382\" y2=\"148.8\" stroke=\"#EEEDEF\" /><text font-size=\"13.13\" x=\"39\" y=\"151.8\" text-anchor=\"end\" fill=\"#6B6670\">2</text><line x1=\"46\" y1=\"127.0\" x2=\"382\" y2=\"127.0\" stroke=\"#EEEDEF\" /><text font-size=\"13.13\" x=\"39\" y=\"130.0\" text-anchor=\"end\" fill=\"#6B6670\">3</text><line x1=\"46\" y1=\"105.2\" x2=\"382\" y2=\"105.2\" stroke=\"#EEEDEF\" /><text font-size=\"13.13\" x=\"39\" y=\"108.2\" text-anchor=\"end\" fill=\"#6B6670\">4</text><line x1=\"46\" y1=\"83.4\" x2=\"382\" y2=\"83.4\" stroke=\"#EEEDEF\" /><text font-size=\"13.13\" x=\"39\" y=\"86.4\" text-anchor=\"end\" fill=\"#6B6670\">5</text><line x1=\"46\" y1=\"61.6\" x2=\"382\" y2=\"61.6\" stroke=\"#EEEDEF\" /><text font-size=\"13.13\" x=\"39\" y=\"64.6\" text-anchor=\"end\" fill=\"#6B6670\">6</text><line x1=\"46\" y1=\"39.8\" x2=\"382\" y2=\"39.8\" stroke=\"#EEEDEF\" /><text font-size=\"13.13\" x=\"39\" y=\"42.8\" text-anchor=\"end\" fill=\"#6B6670\">7</text><line x1=\"46\" y1=\"18.0\" x2=\"382\" y2=\"18.0\" stroke=\"#EEEDEF\" /><text font-size=\"13.13\" x=\"39\" y=\"21.0\" text-anchor=\"end\" fill=\"#6B6670\">8</text><line x1=\"214.0\" y1=\"18\" x2=\"214.0\" y2=\"236\" stroke=\"#2B2527\" stroke-width=\"1.5\" /><line x1=\"46\" y1=\"192.4\" x2=\"382\" y2=\"192.4\" stroke=\"#2B2527\" stroke-width=\"1.5\" /><path d=\"M46.0,18.0 L46.9,23.8 L47.9,29.4 L48.8,34.9 L49.7,40.3 L50.7,45.6 L51.6,50.8 L52.5,55.9 L53.5,60.8 L54.4,65.7 L55.3,70.4 L56.3,75.1 L57.2,79.6 L58.1,84.1 L59.1,88.4 L60.0,92.7 L60.9,96.8 L61.9,100.9 L62.8,104.8 L63.7,108.7 L64.7,112.4 L65.6,116.1 L66.5,119.7 L67.5,123.2 L68.4,126.6 L69.3,129.9 L70.3,133.2 L71.2,136.3 L72.1,139.4 L73.1,142.4 L74.0,145.3 L74.9,148.1 L75.9,150.9 L76.8,153.6 L77.7,156.2 L78.7,158.7 L79.6,161.1 L80.5,163.5 L81.5,165.8 L82.4,168.1 L83.3,170.3 L84.3,172.4 L85.2,174.4 L86.1,176.4 L87.1,178.3 L88.0,180.1 L88.9,181.9 L89.9,183.6 L90.8,185.3 L91.7,186.9 L92.7,188.5 L93.6,190.0 L94.5,191.4 L95.5,192.8 L96.4,194.1 L97.3,195.4 L98.3,196.6 L99.2,197.8 L100.1,198.9 L101.1,200.0 L102.0,201.0 L102.9,202.0 L103.9,202.9 L104.8,203.8 L105.7,204.7 L106.7,205.5 L107.6,206.2 L108.5,207.0 L109.5,207.6 L110.4,208.3 L111.3,208.9 L112.3,209.4 L113.2,210.0 L114.1,210.5 L115.1,210.9 L116.0,211.4 L116.9,211.7 L117.9,212.1 L118.8,212.4 L119.7,212.7 L120.7,213.0 L121.6,213.2 L122.5,213.4 L123.5,213.6 L124.4,213.8 L125.3,213.9 L126.3,214.0 L127.2,214.1 L128.1,214.2 L129.1,214.2 L130.0,214.2 L130.9,214.2 L131.9,214.2 L132.8,214.1 L133.7,214.0 L134.7,213.9 L135.6,213.8 L136.5,213.7 L137.5,213.6 L138.4,213.4 L139.3,213.2 L140.3,213.1 L141.2,212.8 L142.1,212.6 L143.1,212.4 L144.0,212.2 L144.9,211.9 L145.9,211.6 L146.8,211.4 L147.7,211.1 L148.7,210.8 L149.6,210.5 L150.5,210.2 L151.5,209.9 L152.4,209.5 L153.3,209.2 L154.3,208.9 L155.2,208.5 L156.1,208.2 L157.1,207.8 L158.0,207.5 L158.9,207.1 L159.9,206.7 L160.8,206.4 L161.7,206.0 L162.7,205.6 L163.6,205.3 L164.5,204.9 L165.5,204.5 L166.4,204.2 L167.3,203.8 L168.3,203.4 L169.2,203.0 L170.1,202.7 L171.1,202.3 L172.0,201.9 L172.9,201.6 L173.9,201.2 L174.8,200.9 L175.7,200.5 L176.7,200.2 L177.6,199.8 L178.5,199.5 L179.5,199.1 L180.4,198.8 L181.3,198.5 L182.3,198.2 L183.2,197.9 L184.1,197.6 L185.1,197.3 L186.0,197.0 L186.9,196.7 L187.9,196.4 L188.8,196.1 L189.7,195.9 L190.7,195.6 L191.6,195.4 L192.5,195.2 L193.5,194.9 L194.4,194.7 L195.3,194.5 L196.3,194.3 L197.2,194.1 L198.1,193.9 L199.1,193.8 L200.0,193.6 L200.9,193.4 L201.9,193.3 L202.8,193.2 L203.7,193.0 L204.7,192.9 L205.6,192.8 L206.5,192.7 L207.5,192.7 L208.4,192.6 L209.3,192.5 L210.3,192.5 L211.2,192.4 L212.1,192.4 L213.1,192.4 L214.0,192.4 L214.9,192.4 L215.9,192.4 L216.8,192.4 L217.7,192.5 L218.7,192.5 L219.6,192.6 L220.5,192.7 L221.5,192.7 L222.4,192.8 L223.3,192.9 L224.3,193.0 L225.2,193.2 L226.1,193.3 L227.1,193.4 L228.0,193.6 L228.9,193.8 L229.9,193.9 L230.8,194.1 L231.7,194.3 L232.7,194.5 L233.6,194.7 L234.5,194.9 L235.5,195.2 L236.4,195.4 L237.3,195.6 L238.3,195.9 L239.2,196.1 L240.1,196.4 L241.1,196.7 L242.0,197.0 L242.9,197.3 L243.9,197.6 L244.8,197.9 L245.7,198.2 L246.7,198.5 L247.6,198.8 L248.5,199.1 L249.5,199.5 L250.4,199.8 L251.3,200.2 L252.3,200.5 L253.2,200.9 L254.1,201.2 L255.1,201.6 L256.0,201.9 L256.9,202.3 L257.9,202.7 L258.8,203.0 L259.7,203.4 L260.7,203.8 L261.6,204.2 L262.5,204.5 L263.5,204.9 L264.4,205.3 L265.3,205.6 L266.3,206.0 L267.2,206.4 L268.1,206.7 L269.1,207.1 L270.0,207.5 L270.9,207.8 L271.9,208.2 L272.8,208.5 L273.7,208.9 L274.7,209.2 L275.6,209.5 L276.5,209.9 L277.5,210.2 L278.4,210.5 L279.3,210.8 L280.3,211.1 L281.2,211.4 L282.1,211.6 L283.1,211.9 L284.0,212.2 L284.9,212.4 L285.9,212.6 L286.8,212.8 L287.7,213.1 L288.7,213.2 L289.6,213.4 L290.5,213.6 L291.5,213.7 L292.4,213.8 L293.3,213.9 L294.3,214.0 L295.2,214.1 L296.1,214.2 L297.1,214.2 L298.0,214.2 L298.9,214.2 L299.9,214.2 L300.8,214.1 L301.7,214.0 L302.7,213.9 L303.6,213.8 L304.5,213.6 L305.5,213.4 L306.4,213.2 L307.3,213.0 L308.3,212.7 L309.2,212.4 L310.1,212.1 L311.1,211.7 L312.0,211.4 L312.9,210.9 L313.9,210.5 L314.8,210.0 L315.7,209.4 L316.7,208.9 L317.6,208.3 L318.5,207.6 L319.5,207.0 L320.4,206.2 L321.3,205.5 L322.3,204.7 L323.2,203.8 L324.1,202.9 L325.1,202.0 L326.0,201.0 L326.9,200.0 L327.9,198.9 L328.8,197.8 L329.7,196.6 L330.7,195.4 L331.6,194.1 L332.5,192.8 L333.5,191.4 L334.4,190.0 L335.3,188.5 L336.3,186.9 L337.2,185.3 L338.1,183.6 L339.1,181.9 L340.0,180.1 L340.9,178.3 L341.9,176.4 L342.8,174.4 L343.7,172.4 L344.7,170.3 L345.6,168.1 L346.5,165.8 L347.5,163.5 L348.4,161.1 L349.3,158.7 L350.3,156.2 L351.2,153.6 L352.1,150.9 L353.1,148.1 L354.0,145.3 L354.9,142.4 L355.9,139.4 L356.8,136.3 L357.7,133.2 L358.7,129.9 L359.6,126.6 L360.5,123.2 L361.5,119.7 L362.4,116.1 L363.3,112.4 L364.3,108.7 L365.2,104.8 L366.1,100.9 L367.1,96.8 L368.0,92.7 L368.9,88.4 L369.9,84.1 L370.8,79.6 L371.7,75.1 L372.7,70.4 L373.6,65.7 L374.5,60.8 L375.5,55.9 L376.4,50.8 L377.3,45.6 L378.3,40.3 L379.2,34.9 L380.1,29.4 L381.1,23.8 L382.0,18.0\" fill=\"none\" stroke=\"#B43123\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><text x=\"380\" y=\"185.4\" text-anchor=\"end\" font-size=\"12.72\">x</text><text x=\"222.0\" y=\"30\" font-size=\"12.72\">y</text></svg></span><p>Bestäm grafens maximi- och minimipunkter.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Möjliga extrempunkter: \\(f'(x)=0\\)</p><div class=\"facit-matte\">\\[f'(x)=4x^3-4x=4x(x^2-1)\\]</div><p>Derivatan är noll för \\(x=0\\) och \\(x=\\pm1\\).</p></li><li><p class=\"facit-rubrik\">Max om \\(f''(x)\\lt0\\), min om \\(f''(x)\\gt0\\)</p><div class=\"facit-matte\">\\[f''(x)=12x^2-4\\]</div><div class=\"facit-matte\">\\[f''(0)=-4\\lt0\\]</div><div class=\"facit-matte\">\\[f''(\\pm1)=12-4=8\\gt0\\]</div></li><li><p class=\"facit-rubrik\">Beräkna \\(y\\)-koordinaterna med \\(f(x)\\)</p><div class=\"facit-matte\">\\[f(0)=0\\]</div><div class=\"facit-matte\">\\[f(\\pm1)=1-2=-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Maximipunkt \\((0,\\,0)\\) och minimipunkter \\((-1,\\,-1)\\) och \\((1,\\,-1)\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Möjliga extrempunkter: \\(f'(x)=0\\)</p><div class=\"facit-matte\">\\[f'(x)=4x^3-4x=4x(x^2-1)\\]</div><p>Derivatan är noll för \\(x=0\\) och \\(x=\\pm1\\).</p></li><li><p class=\"facit-rubrik\">Maximipunkt om \\(f''(x)\\lt0\\), minimipunkt om \\(f''(x)\\gt0\\)</p><div class=\"facit-matte\">\\[f''(x)=12x^2-4\\]</div><div class=\"facit-matte\">\\[f''(0)=-4\\lt0\\]</div><div class=\"facit-matte\">\\[f''(\\pm1)=12-4=8\\gt0\\]</div></li><li><p class=\"facit-rubrik\">Beräkna \\(y\\)-koordinaterna med \\(f(x)\\)</p><div class=\"facit-matte\">\\[f(0)=0\\]</div><div class=\"facit-matte\">\\[f(\\pm1)=1-2=-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Maximipunkt \\((0,\\,0)\\) och minimipunkter \\((-1,\\,-1)\\) och \\((1,\\,-1)\\).</p></div>",
     "familj": "Andraderivatan och funktionens graf",
     "geogebra": false,
     "miniräknare": false,
@@ -42178,7 +42178,7 @@ window.BANKMATO1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Vilken funktion har derivatan \\(2x+1\\)? Vad är \\(F(4)\\) och \\(F(0)\\)?</p>",
+    "ledtrad": "<p>Vilken funktion \\(F\\) har derivatan \\(2x+1\\)? Vad är \\(F(4)\\) och \\(F(0)\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -42237,7 +42237,7 @@ window.BANKMATO1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Vilken funktion har varje term som derivata? Vad är \\(F(2)\\) och \\(F(0)\\)?</p>",
+    "ledtrad": "<p>Vilken funktion \\(F\\) har derivatan \\(3x^2-2x+1\\)? Vad är \\(F(2)\\) och \\(F(0)\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -42268,7 +42268,7 @@ window.BANKMATO1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Vilken funktion har derivatan \\(4x-5\\)? Vad blir \\(F(-1)\\), och vilket tecken får det när du subtraherar?</p>",
+    "ledtrad": "<p>Vilken funktion \\(F\\) har derivatan \\(4x-5\\)? Vad blir \\(F(-1)\\), och vilket tecken får det när du subtraherar?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -42717,8 +42717,8 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Två löpare startar samtidigt. Den första har hastigheten \\(v_1(t)=2t+4\\) m/s och den andra \\(v_2(t)=t+7\\) m/s.</p><p>Hur långt har var och en av löparna sprungit efter 6 s?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sträckan för den första löparen</p><div class=\"facit-matte\">\\[s_1=\\int_0^6(2t+4)\\,dt=\\left[t^2+4t\\right]_0^6=60\\ \\text{m}\\]</div></li><li><p class=\"facit-rubrik\">Sträckan för den andra löparen</p><div class=\"facit-matte\">\\[s_2=\\int_0^6(t+7)\\,dt=\\left[\\frac{t^2}{2}+7t\\right]_0^6=18+42=60\\ \\text{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Båda har sprungit 60 m.</p></div>",
+    "t": "<p>Två cyklister startar samtidigt. Den första har hastigheten \\(v_1(t)=2t+4\\) m/s och den andra \\(v_2(t)=t+7\\) m/s.</p><p>Hur långt har var och en av cyklisterna kört efter 6 s?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sträckan för den första cyklisten</p><div class=\"facit-matte\">\\[s_1=\\int_0^6(2t+4)\\,dt=\\left[t^2+4t\\right]_0^6=60\\ \\text{m}\\]</div></li><li><p class=\"facit-rubrik\">Sträckan för den andra cyklisten</p><div class=\"facit-matte\">\\[s_2=\\int_0^6(t+7)\\,dt=\\left[\\frac{t^2}{2}+7t\\right]_0^6=18+42=60\\ \\text{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Båda har kört 60 m.</p></div>",
     "familj": "Sträcka och förflyttning från hastighet",
     "geogebra": false,
     "miniräknare": true,
@@ -42742,8 +42742,8 @@ window.BANKMATO1 = [
     "spel": true,
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
-      "löpare 1",
-      "löpare 2"
+      "cyklist 1",
+      "cyklist 2"
     ],
     "omrTidigare": [
       "integraltillampningar"
@@ -46563,7 +46563,7 @@ window.BANKMATO1 = [
     "niva": "A",
     "poang": "0/0/2",
     "t": "<p>Undersök familjen \\(F_C(x)=\\dfrac{x^3}{3}-x+C\\). För vilka värden på \\(C\\) har grafen tre nollställen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös \\(F_C'(x)=0\\)</p><div class=\"facit-matte\">\\[x^2-1=0\\quad\\Leftrightarrow\\quad x=\\pm1\\]</div><div class=\"facit-matte\">\\[\\begin{array}{c|ccccc}x &  & -1 &  & 1 & \\\\ \\hline F'_C(x) & + & 0 & - & 0 & +\\\\ F_C(x) & \\nearrow & \\text{max} & \\searrow & \\text{min} & \\nearrow\\end{array}\\]</div></li><li><p class=\"facit-rubrik\">Beräkna \\(y\\)-koordinaterna</p><div class=\"facit-matte\">\\[F_C(-1)=-\\frac13+1+C=C+\\frac23\\]</div><div class=\"facit-matte\">\\[F_C(1)=\\frac13-1+C=C-\\frac23\\]</div></li><li><p class=\"facit-rubrik\">Tre nollställen: max ovanför och min under \\(x\\)-axeln</p><div class=\"facit-matte\">\\[C+\\frac23\\gt0\\quad\\Leftrightarrow\\quad C\\gt-\\frac23\\]</div><div class=\"facit-matte\">\\[C-\\frac23\\lt0\\quad\\Leftrightarrow\\quad C\\lt\\frac23\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-\\dfrac23\\lt C\\lt\\dfrac23\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös \\(F_C'(x)=0\\)</p><div class=\"facit-matte\">\\[x^2-1=0\\quad\\Leftrightarrow\\quad x=\\pm1\\]</div><div class=\"facit-matte\">\\[\\begin{array}{c|ccccc}x &  & -1 &  & 1 & \\\\ \\hline F'_C(x) & + & 0 & - & 0 & +\\\\ F_C(x) & \\nearrow & \\text{max} & \\searrow & \\text{min} & \\nearrow\\end{array}\\]</div></li><li><p class=\"facit-rubrik\">Beräkna \\(y\\)-koordinaterna</p><div class=\"facit-matte\">\\[F_C(-1)=-\\frac13+1+C=C+\\frac23\\]</div><div class=\"facit-matte\">\\[F_C(1)=\\frac13-1+C=C-\\frac23\\]</div></li><li><p class=\"facit-rubrik\">Tre nollställen: maximipunkten ovanför och minimipunkten under \\(x\\)-axeln</p><div class=\"facit-matte\">\\[C+\\frac23\\gt0\\quad\\Leftrightarrow\\quad C\\gt-\\frac23\\]</div><div class=\"facit-matte\">\\[C-\\frac23\\lt0\\quad\\Leftrightarrow\\quad C\\lt\\frac23\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-\\dfrac23\\lt C\\lt\\dfrac23\\).</p></div>",
     "familj": "Bestämma primitiva funktioner",
     "geogebra": false,
     "miniräknare": true,
@@ -47284,7 +47284,7 @@ window.BANKMATO1 = [
     "niva": "A",
     "poang": "0/0/3",
     "t": "<p>Summan av två positiva tal är 12. Bestäm talen så att produkten av talen och deras positiva differens blir så stor som möjligt.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv produkten som en funktion av \\(x\\)</p><p>Det större talet är \\(x\\) och det mindre \\(12-x\\), där \\(6\\lt x\\lt12\\). Differensen är \\(2x-12\\).</p><div class=\"facit-matte\">\\[T(x)=x(12-x)(2x-12)=-2x^3+36x^2-144x\\]</div></li><li><p class=\"facit-rubrik\">Lös \\(T'(x)=0\\)</p><div class=\"facit-matte\">\\[T'(x)=-6x^2+72x-144\\]</div><div class=\"facit-matte\">\\[x^2-12x+24=0\\quad\\Rightarrow\\quad x=6\\pm\\sqrt{36-24}=6\\pm2\\sqrt3\\]</div><p>Bara \\(x=6+2\\sqrt3\\approx9{,}46\\) ligger i intervallet.</p></li><li><p class=\"facit-rubrik\">Max om \\(T''(x)\\lt0\\)</p><div class=\"facit-matte\">\\[T''(x)=-12x+72\\]</div><div class=\"facit-matte\">\\[T''(9{,}46)\\approx-41{,}5\\lt0\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det mindre talet</p><div class=\"facit-matte\">\\[12-x=6-2\\sqrt3\\approx2{,}54\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Talen är \\(6+2\\sqrt3\\approx9{,}46\\) och \\(6-2\\sqrt3\\approx2{,}54\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv produkten som en funktion av \\(x\\)</p><p>Det större talet är \\(x\\) och det mindre \\(12-x\\), där \\(6\\lt x\\lt12\\). Differensen är \\(2x-12\\).</p><div class=\"facit-matte\">\\[T(x)=x(12-x)(2x-12)=-2x^3+36x^2-144x\\]</div></li><li><p class=\"facit-rubrik\">Lös \\(T'(x)=0\\)</p><div class=\"facit-matte\">\\[T'(x)=-6x^2+72x-144\\]</div><div class=\"facit-matte\">\\[x^2-12x+24=0\\quad\\Rightarrow\\quad x=6\\pm\\sqrt{36-24}=6\\pm2\\sqrt3\\]</div><p>Bara \\(x=6+2\\sqrt3\\approx9{,}46\\) ligger i intervallet.</p></li><li><p class=\"facit-rubrik\">Maximipunkt om \\(T''(x)\\lt0\\)</p><div class=\"facit-matte\">\\[T''(x)=-12x+72\\]</div><div class=\"facit-matte\">\\[T''(9{,}46)\\approx-41{,}5\\lt0\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det mindre talet</p><div class=\"facit-matte\">\\[12-x=6-2\\sqrt3\\approx2{,}54\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Talen är \\(6+2\\sqrt3\\approx9{,}46\\) och \\(6-2\\sqrt3\\approx2{,}54\\).</p></div>",
     "familj": "Optimering i givna modeller",
     "geogebra": false,
     "miniräknare": true,
@@ -51850,7 +51850,7 @@ window.BANKMATO1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>En biljett kostar 240 kr och då väntas 500 besökare. För varje prissänkning med 10 kr ökar antalet besökare med 25. Bestäm biljettpriset som ger störst intäkt.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv intäkten som en funktion av antalet prissänkningar \\(x\\)</p><p>Priset är \\(240-10x\\) kr och antalet besökare \\(500+25x\\).</p><div class=\"facit-matte\">\\[I(x)=(240-10x)(500+25x)=-250x^2+1000x+120\\,000\\]</div></li><li><p class=\"facit-rubrik\">Lös \\(I'(x)=0\\)</p><div class=\"facit-matte\">\\[I'(x)=-500x+1000\\]</div><div class=\"facit-matte\">\\[-500x+1000=0\\quad\\Leftrightarrow\\quad x=2\\]</div></li><li><p class=\"facit-rubrik\">Max om \\(I''(x)\\lt0\\)</p><div class=\"facit-matte\">\\[I''(x)=-500\\lt0\\]</div></li><li><p class=\"facit-rubrik\">Beräkna priset</p><div class=\"facit-matte\">\\[240-10\\cdot2=220\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Biljettpriset ska vara 220 kr.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv intäkten som en funktion av antalet prissänkningar \\(x\\)</p><p>Priset är \\(240-10x\\) kr och antalet besökare \\(500+25x\\).</p><div class=\"facit-matte\">\\[I(x)=(240-10x)(500+25x)=-250x^2+1000x+120\\,000\\]</div></li><li><p class=\"facit-rubrik\">Lös \\(I'(x)=0\\)</p><div class=\"facit-matte\">\\[I'(x)=-500x+1000\\]</div><div class=\"facit-matte\">\\[-500x+1000=0\\quad\\Leftrightarrow\\quad x=2\\]</div></li><li><p class=\"facit-rubrik\">Maximipunkt om \\(I''(x)\\lt0\\)</p><div class=\"facit-matte\">\\[I''(x)=-500\\lt0\\]</div></li><li><p class=\"facit-rubrik\">Beräkna priset</p><div class=\"facit-matte\">\\[240-10\\cdot2=220\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Biljettpriset ska vara 220 kr.</p></div>",
     "familj": "Ekonomisk optimering",
     "geogebra": false,
     "miniräknare": true,
@@ -52005,7 +52005,7 @@ window.BANKMATO1 = [
     "niva": "A",
     "poang": "0/0/2",
     "t": "<p>En punkt på parabeln \\(y=x^2+2\\) ska ligga så nära punkten \\((0,6)\\) som möjligt. Bestäm punkten.</p><span class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 276\" role=\"img\" aria-label=\"Parabeln y = x² + 2 och punkten (0, 6).\" style=\"width:100%;max-width:380px;height:auto\"><rect x=\"1\" y=\"1\" width=\"378\" height=\"274\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><line x1=\"48.0\" y1=\"34\" x2=\"48.0\" y2=\"250\" stroke=\"#E4E3E6\"/><text x=\"48.0\" y=\"267\" text-anchor=\"middle\" font-size=\"12\" fill=\"#6B6670\">−3</text><line x1=\"98.3\" y1=\"34\" x2=\"98.3\" y2=\"250\" stroke=\"#E4E3E6\"/><text x=\"98.3\" y=\"267\" text-anchor=\"middle\" font-size=\"12\" fill=\"#6B6670\">−2</text><line x1=\"148.7\" y1=\"34\" x2=\"148.7\" y2=\"250\" stroke=\"#E4E3E6\"/><text x=\"148.7\" y=\"267\" text-anchor=\"middle\" font-size=\"12\" fill=\"#6B6670\">−1</text><line x1=\"199.0\" y1=\"34\" x2=\"199.0\" y2=\"250\" stroke=\"#E4E3E6\"/><text x=\"199.0\" y=\"267\" text-anchor=\"middle\" font-size=\"12\" fill=\"#6B6670\">0</text><line x1=\"249.3\" y1=\"34\" x2=\"249.3\" y2=\"250\" stroke=\"#E4E3E6\"/><text x=\"249.3\" y=\"267\" text-anchor=\"middle\" font-size=\"12\" fill=\"#6B6670\">1</text><line x1=\"299.7\" y1=\"34\" x2=\"299.7\" y2=\"250\" stroke=\"#E4E3E6\"/><text x=\"299.7\" y=\"267\" text-anchor=\"middle\" font-size=\"12\" fill=\"#6B6670\">2</text><line x1=\"350.0\" y1=\"34\" x2=\"350.0\" y2=\"250\" stroke=\"#E4E3E6\"/><text x=\"350.0\" y=\"267\" text-anchor=\"middle\" font-size=\"12\" fill=\"#6B6670\">3</text><line x1=\"48\" y1=\"250.0\" x2=\"350\" y2=\"250.0\" stroke=\"#E4E3E6\"/><text x=\"41\" y=\"254.0\" text-anchor=\"end\" font-size=\"12\" fill=\"#6B6670\">0</text><line x1=\"48\" y1=\"206.8\" x2=\"350\" y2=\"206.8\" stroke=\"#E4E3E6\"/><text x=\"41\" y=\"210.8\" text-anchor=\"end\" font-size=\"12\" fill=\"#6B6670\">2</text><line x1=\"48\" y1=\"163.6\" x2=\"350\" y2=\"163.6\" stroke=\"#E4E3E6\"/><text x=\"41\" y=\"167.6\" text-anchor=\"end\" font-size=\"12\" fill=\"#6B6670\">4</text><line x1=\"48\" y1=\"120.4\" x2=\"350\" y2=\"120.4\" stroke=\"#E4E3E6\"/><text x=\"41\" y=\"124.4\" text-anchor=\"end\" font-size=\"12\" fill=\"#6B6670\">6</text><line x1=\"48\" y1=\"77.2\" x2=\"350\" y2=\"77.2\" stroke=\"#E4E3E6\"/><text x=\"41\" y=\"81.2\" text-anchor=\"end\" font-size=\"12\" fill=\"#6B6670\">8</text><line x1=\"48\" y1=\"34.0\" x2=\"350\" y2=\"34.0\" stroke=\"#E4E3E6\"/><text x=\"41\" y=\"38.0\" text-anchor=\"end\" font-size=\"12\" fill=\"#6B6670\">10</text><line x1=\"48\" y1=\"250.0\" x2=\"350\" y2=\"250.0\" stroke=\"#2B2527\" stroke-width=\"1.5\"/><line x1=\"199.0\" y1=\"34\" x2=\"199.0\" y2=\"250\" stroke=\"#2B2527\" stroke-width=\"1.5\"/><text x=\"360\" y=\"254.0\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" fill=\"#2B2527\">x</text><text x=\"199.0\" y=\"22\" text-anchor=\"middle\" font-size=\"13\" font-style=\"italic\" fill=\"#2B2527\">y</text><path d=\"M 58.1 37.5 60.4 43.1 62.8 48.6 65.1 54.0 67.5 59.3 69.8 64.5 72.2 69.6 74.5 74.7 76.9 79.6 79.2 84.4 81.6 89.2 83.9 93.9 86.3 98.4 88.6 102.9 91.0 107.3 93.3 111.5 95.6 115.7 98.0 119.8 100.3 123.8 102.7 127.7 105.0 131.5 107.4 135.3 109.7 138.9 112.1 142.4 114.4 145.8 116.8 149.2 119.1 152.4 121.5 155.6 123.8 158.6 126.2 161.6 128.5 164.5 130.9 167.2 133.2 169.9 135.6 172.5 137.9 175.0 140.3 177.4 142.6 179.7 145.0 181.9 147.3 184.0 149.7 186.1 152.0 188.0 154.4 189.8 156.7 191.6 159.1 193.2 161.4 194.8 163.8 196.2 166.1 197.6 168.5 198.9 170.8 200.0 173.2 201.1 175.5 202.1 177.9 203.0 180.2 203.8 182.6 204.5 184.9 205.1 187.3 205.6 189.6 206.0 192.0 206.4 194.3 206.6 196.7 206.8 199.0 206.8 201.3 206.8 203.7 206.6 206.0 206.4 208.4 206.0 210.7 205.6 213.1 205.1 215.4 204.5 217.8 203.8 220.1 203.0 222.5 202.1 224.8 201.1 227.2 200.0 229.5 198.9 231.9 197.6 234.2 196.2 236.6 194.8 238.9 193.2 241.3 191.6 243.6 189.8 246.0 188.0 248.3 186.1 250.7 184.0 253.0 181.9 255.4 179.7 257.7 177.4 260.1 175.0 262.4 172.5 264.8 169.9 267.1 167.2 269.5 164.5 271.8 161.6 274.2 158.6 276.5 155.6 278.9 152.4 281.2 149.2 283.6 145.8 285.9 142.4 288.3 138.9 290.6 135.3 293.0 131.5 295.3 127.7 297.7 123.8 300.0 119.8 302.4 115.7 304.7 111.5 307.0 107.3 309.4 102.9 311.7 98.4 314.1 93.9 316.4 89.2 318.8 84.4 321.1 79.6 323.5 74.7 325.8 69.6 328.2 64.5 330.5 59.3 332.9 54.0 335.2 48.6 337.6 43.1 339.9 37.5\" fill=\"none\" stroke=\"#2D70B3\" stroke-width=\"2.5\"/><text x=\"264.4\" y=\"72.9\" text-anchor=\"middle\" font-size=\"13\" fill=\"#2D70B3\">y = x² + 2</text><circle cx=\"199.0\" cy=\"120.4\" r=\"4\" fill=\"#C74440\"/><text x=\"209.0\" y=\"124.4\" text-anchor=\"start\" font-size=\"13\" fill=\"#C74440\">(0, 6)</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndet i kvadrat med avståndsformeln</p><p>En punkt på parabeln är \\((x, x^2+2)\\).</p><div class=\"facit-matte\">\\[D(x)=(x-0)^2+(x^2+2-6)^2=x^2+(x^2-4)^2=x^4-7x^2+16\\]</div></li><li><p class=\"facit-rubrik\">Lös \\(D'(x)=0\\)</p><div class=\"facit-matte\">\\[D'(x)=4x^3-14x=2x(2x^2-7)\\]</div><div class=\"facit-matte\">\\[x=0\\ \\text{ eller }\\ x=\\pm\\sqrt{3{,}5}\\approx\\pm1{,}87\\]</div></li><li><p class=\"facit-rubrik\">Max om \\(D''(x)\\lt0\\), min om \\(D''(x)\\gt0\\)</p><div class=\"facit-matte\">\\[D''(x)=12x^2-14\\]</div><div class=\"facit-matte\">\\[D''(0)=-14\\lt0\\]</div><div class=\"facit-matte\">\\[D''(\\pm\\sqrt{3{,}5})=42-14=28\\gt0\\]</div></li><li><p class=\"facit-rubrik\">Beräkna \\(y\\)-koordinaten</p><div class=\"facit-matte\">\\[y=3{,}5+2=5{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det finns två sådana punkter, \\((-\\sqrt{3{,}5};\\ 5{,}5)\\) och \\((\\sqrt{3{,}5};\\ 5{,}5)\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndet i kvadrat med avståndsformeln</p><p>En punkt på parabeln är \\((x, x^2+2)\\).</p><div class=\"facit-matte\">\\[D(x)=(x-0)^2+(x^2+2-6)^2=x^2+(x^2-4)^2=x^4-7x^2+16\\]</div></li><li><p class=\"facit-rubrik\">Lös \\(D'(x)=0\\)</p><div class=\"facit-matte\">\\[D'(x)=4x^3-14x=2x(2x^2-7)\\]</div><div class=\"facit-matte\">\\[x=0\\ \\text{ eller }\\ x=\\pm\\sqrt{3{,}5}\\approx\\pm1{,}87\\]</div></li><li><p class=\"facit-rubrik\">Maximipunkt om \\(D''(x)\\lt0\\), minimipunkt om \\(D''(x)\\gt0\\)</p><div class=\"facit-matte\">\\[D''(x)=12x^2-14\\]</div><div class=\"facit-matte\">\\[D''(0)=-14\\lt0\\]</div><div class=\"facit-matte\">\\[D''(\\pm\\sqrt{3{,}5})=42-14=28\\gt0\\]</div></li><li><p class=\"facit-rubrik\">Beräkna \\(y\\)-koordinaten</p><div class=\"facit-matte\">\\[y=3{,}5+2=5{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det finns två sådana punkter, \\((-\\sqrt{3{,}5};\\ 5{,}5)\\) och \\((\\sqrt{3{,}5};\\ 5{,}5)\\).</p></div>",
     "familj": "Optimering i givna modeller",
     "geogebra": false,
     "miniräknare": true,
@@ -53504,7 +53504,7 @@ window.BANKMATO1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Vilken funktion har derivatan \\(2x+3\\)? Vad är \\(F(4)\\) och \\(F(0)\\)?</p>",
+    "ledtrad": "<p>Vilken funktion \\(F\\) har derivatan \\(2x+3\\)? Vad är \\(F(4)\\) och \\(F(0)\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -53535,7 +53535,7 @@ window.BANKMATO1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Vilken funktion har derivatan \\(x^2+1\\)? Vad är \\(F(3)\\) och \\(F(0)\\)?</p>",
+    "ledtrad": "<p>Vilken funktion \\(F\\) har derivatan \\(x^2+1\\)? Vad är \\(F(3)\\) och \\(F(0)\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -53566,7 +53566,7 @@ window.BANKMATO1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Vilken funktion har derivatan \\(3x^2-4x\\)? Vad är \\(F(2)\\) och \\(F(1)\\)?</p>",
+    "ledtrad": "<p>Vilken funktion \\(F\\) har derivatan \\(3x^2-4x\\)? Vad är \\(F(2)\\) och \\(F(1)\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -55146,7 +55146,7 @@ window.BANKMATO1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Vilken funktion har derivatan \\(2x+1\\)? Vad är \\(F(3)\\) och \\(F(1)\\)?</p>",
+    "ledtrad": "<p>Vilken funktion \\(F\\) har derivatan \\(2x+1\\)? Vad är \\(F(3)\\) och \\(F(1)\\)?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -55180,7 +55180,7 @@ window.BANKMATO1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Vilken funktion har derivatan \\(3x^2-2x\\)? Vad är \\(F(2)\\) och \\(F(0)\\)?</p>",
+    "ledtrad": "<p>Vilken funktion \\(F\\) har derivatan \\(3x^2-2x\\)? Vad är \\(F(2)\\) och \\(F(0)\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -55966,7 +55966,7 @@ window.BANKMATO1 = [
     "niva": "A",
     "poang": "0/0/3",
     "t": "<p>Summan av två positiva tal är 8. Bestäm talen så att produkten av talens differens och talens produkt blir så stor som möjligt.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv produkten som en funktion av \\(x\\)</p><p>Det större talet är \\(x\\) och det mindre \\(8-x\\), där \\(4\\lt x\\lt8\\). Differensen är \\(2x-8\\).</p><div class=\"facit-matte\">\\[P(x)=(2x-8)\\cdot x(8-x)=-2x^3+24x^2-64x\\]</div></li><li><p class=\"facit-rubrik\">Lös \\(P'(x)=0\\)</p><div class=\"facit-matte\">\\[P'(x)=-6x^2+48x-64\\]</div><div class=\"facit-matte\">\\[x^2-8x+\\frac{32}{3}=0\\quad\\Rightarrow\\quad x=4\\pm\\sqrt{16-\\frac{32}{3}}=4\\pm\\frac{4}{\\sqrt3}\\]</div><p>Bara \\(x=4+\\dfrac{4}{\\sqrt3}\\approx6{,}31\\) ligger i intervallet.</p></li><li><p class=\"facit-rubrik\">Max om \\(P''(x)\\lt0\\)</p><div class=\"facit-matte\">\\[P''(x)=-12x+48\\]</div><div class=\"facit-matte\">\\[P''(6{,}31)\\approx-27{,}7\\lt0\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det mindre talet</p><div class=\"facit-matte\">\\[8-x=4-\\frac{4}{\\sqrt3}\\approx1{,}69\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Talen är \\(4+\\dfrac{4}{\\sqrt3}\\approx6{,}31\\) och \\(4-\\dfrac{4}{\\sqrt3}\\approx1{,}69\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv produkten som en funktion av \\(x\\)</p><p>Det större talet är \\(x\\) och det mindre \\(8-x\\), där \\(4\\lt x\\lt8\\). Differensen är \\(2x-8\\).</p><div class=\"facit-matte\">\\[P(x)=(2x-8)\\cdot x(8-x)=-2x^3+24x^2-64x\\]</div></li><li><p class=\"facit-rubrik\">Lös \\(P'(x)=0\\)</p><div class=\"facit-matte\">\\[P'(x)=-6x^2+48x-64\\]</div><div class=\"facit-matte\">\\[x^2-8x+\\frac{32}{3}=0\\quad\\Rightarrow\\quad x=4\\pm\\sqrt{16-\\frac{32}{3}}=4\\pm\\frac{4}{\\sqrt3}\\]</div><p>Bara \\(x=4+\\dfrac{4}{\\sqrt3}\\approx6{,}31\\) ligger i intervallet.</p></li><li><p class=\"facit-rubrik\">Maximipunkt om \\(P''(x)\\lt0\\)</p><div class=\"facit-matte\">\\[P''(x)=-12x+48\\]</div><div class=\"facit-matte\">\\[P''(6{,}31)\\approx-27{,}7\\lt0\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det mindre talet</p><div class=\"facit-matte\">\\[8-x=4-\\frac{4}{\\sqrt3}\\approx1{,}69\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Talen är \\(4+\\dfrac{4}{\\sqrt3}\\approx6{,}31\\) och \\(4-\\dfrac{4}{\\sqrt3}\\approx1{,}69\\).</p></div>",
     "familj": "Optimering i givna modeller",
     "geogebra": false,
     "miniräknare": true,
@@ -68697,7 +68697,7 @@ window.BANKMATO1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Vilken funktion har derivatan \\(2x+3\\)? Vad blir \\(F(-1)\\)?</p>",
+    "ledtrad": "<p>Vilken funktion \\(F\\) har derivatan \\(2x+3\\)? Vad blir \\(F(-1)\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -70653,7 +70653,7 @@ window.BANKMATO1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Vilken funktion har derivatan \\(6x^2-4x\\)? Vad är \\(F(2)\\) och \\(F(1)\\)?</p>",
+    "ledtrad": "<p>Vilken funktion \\(F\\) har derivatan \\(6x^2-4x\\)? Vad är \\(F(2)\\) och \\(F(1)\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -70688,7 +70688,7 @@ window.BANKMATO1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Vilken funktion har derivatan \\(3x^2+2x-1\\)? Vad är \\(F(2)\\) och \\(F(0)\\)?</p>",
+    "ledtrad": "<p>Vilken funktion \\(F\\) har derivatan \\(3x^2+2x-1\\)? Vad är \\(F(2)\\) och \\(F(0)\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -81789,7 +81789,7 @@ window.BANKMATO1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Vilken funktion har derivatan \\(2x+4\\)? Vad är \\(F(5)\\) och \\(F(0)\\)?</p>",
+    "ledtrad": "<p>Vilken funktion \\(F\\) har derivatan \\(2x+4\\)? Vad är \\(F(5)\\) och \\(F(0)\\)?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -85660,7 +85660,7 @@ window.BANKMATO1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Vilken funktion har derivatan \\(2x+3\\)? Vad är \\(F(3)\\) och \\(F(0)\\)?</p>",
+    "ledtrad": "<p>Vilken funktion \\(F\\) har derivatan \\(2x+3\\)? Vad är \\(F(3)\\) och \\(F(0)\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -86347,7 +86347,7 @@ window.BANKMATO1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Vilken funktion har derivatan \\(4x+5\\)? Vad är \\(F(4)\\) och \\(F(0)\\)?</p>",
+    "ledtrad": "<p>Vilken funktion \\(F\\) har derivatan \\(4x+5\\)? Vad är \\(F(4)\\) och \\(F(0)\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -88622,7 +88622,7 @@ window.BANKMATO1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Vilken funktion har derivatan \\(6x+3\\)? Vad är \\(F(4)\\) och \\(F(0)\\)?</p>",
+    "ledtrad": "<p>Vilken funktion \\(F\\) har derivatan \\(6x+3\\)? Vad är \\(F(4)\\) och \\(F(0)\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -92272,7 +92272,7 @@ window.BANKMATO1 = [
       "procedur",
       "modellering"
     ],
-    "ledtrad": "<p>Hur lång är sidan längs stranden om de andra två är \\(x\\)? Vad är arean när \\(A'(x)=0\\)?</p>",
+    "ledtrad": "<p>Hur lång är sidan längs stranden om de andra två är \\(x\\)? Vad är arean när dess derivata är 0?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
@@ -96520,7 +96520,7 @@ window.BANKMATO1 = [
     "niva": "A",
     "poang": "0/1/3",
     "t": "<p>Funktionen \\(f(x)=x^3-3x\\) betraktas på intervallet \\(-2\\le x\\le a\\), där \\(a&gt;-1\\).</p><p>Bestäm det största värde på \\(a\\) som gör att funktionens största värde på intervallet är 2.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lokalt max och min</p><div class=\"facit-matte\">\\[f'(x)=3x^2-3=0\\]</div><div class=\"facit-matte\">\\[\\Rightarrow x=\\pm1,\\qquad f(-1)=2,\\quad f(1)=-2\\]</div></li><li><p class=\"facit-rubrik\">När \\(a\\gt-1\\) ingår \\(x=-1\\)</p><p>Största värdet är alltså minst 2. Det blir större först om \\(f(a)\\gt2\\).</p></li><li><p class=\"facit-rubrik\">När är \\(f(x)=2\\)? Faktorisera med nollstället \\(-1\\)</p><div class=\"facit-matte\">\\[x^3-3x-2=(x+1)^2(x-2)=0\\]</div><p>För \\(x\\le2\\) är \\(f(x)\\le2\\), och för \\(x\\gt2\\) är \\(f(x)\\gt2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=2\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lokal maximipunkt och minimipunkt</p><div class=\"facit-matte\">\\[f'(x)=3x^2-3=0\\]</div><div class=\"facit-matte\">\\[\\Rightarrow x=\\pm1,\\qquad f(-1)=2,\\quad f(1)=-2\\]</div></li><li><p class=\"facit-rubrik\">När \\(a\\gt-1\\) ingår \\(x=-1\\)</p><p>Största värdet är alltså minst 2. Det blir större först om \\(f(a)\\gt2\\).</p></li><li><p class=\"facit-rubrik\">När är \\(f(x)=2\\)? Faktorisera med nollstället \\(-1\\)</p><div class=\"facit-matte\">\\[x^3-3x-2=(x+1)^2(x-2)=0\\]</div><p>För \\(x\\le2\\) är \\(f(x)\\le2\\), och för \\(x\\gt2\\) är \\(f(x)\\gt2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=2\\)</p></div>",
     "familj": "Största och minsta värde på ett intervall",
     "formaga": [
       "problemlösning",
@@ -146423,7 +146423,7 @@ window.BANKMATO1 = [
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
-    "ledtrad": "<p>Räkna ut \\(f(-1)\\) och \\(f(3)\\). Vad händer när \\(y\\)-värdena är lika?</p>",
+    "ledtrad": "<p>Räkna ut \\(y\\) när \\(x=-1\\) och när \\(x=3\\). Vad händer när \\(y\\)-värdena är lika?</p>",
     "tillagd": "ma3 tangent_sekant 2026-12-07"
   },
   {
@@ -146731,7 +146731,7 @@ window.BANKMATO1 = [
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
-    "ledtrad": "<p>Vad blir \\(f(1+h)-f(1)\\) när du utvecklar det? Vad händer när du delar med \\(h\\)?</p>",
+    "ledtrad": "<p>Vad är \\(y\\) när \\(x=1+h\\)? Hur mycket har \\(y\\) ändrats från \\(x=1\\)? Vad händer när du delar med \\(h\\)?</p>",
     "tillagd": "ma3 tangent_sekant 2026-12-07"
   },
   {
@@ -189111,7 +189111,7 @@ window.BANKMATO1 = [
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
-    "ledtrad": "<p>Vad är \\(f(2)\\) och \\(f(4)\\)? Hur stor är ändringen i \\(x\\)?</p>",
+    "ledtrad": "<p>Vad är \\(y\\) när \\(x=2\\) och när \\(x=4\\)? Hur stor är ändringen i \\(x\\)?</p>",
     "tillagd": "ma3 tangent_sekant 2 2026-12-10"
   },
   {
@@ -189140,7 +189140,7 @@ window.BANKMATO1 = [
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
-    "ledtrad": "<p>Skriv \\(f(3)\\) och \\(f(1)\\) med \\(a\\) kvar. Vad blir sekantens lutning uttryckt i \\(a\\)?</p>",
+    "ledtrad": "<p>Skriv \\(y\\) för \\(x=3\\) och för \\(x=1\\) med \\(a\\) kvar. Vad blir sekantens lutning uttryckt i \\(a\\)?</p>",
     "tillagd": "ma3 tangent_sekant 2 2026-12-10"
   },
   {
@@ -197814,7 +197814,7 @@ window.BANKMATO1 = [
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
-    "ledtrad": "<p>Vad är \\(f(3)\\) och \\(f(6)\\)? Hur stor är ändringen i \\(x\\)?</p>",
+    "ledtrad": "<p>Vad är \\(y\\) när \\(x=3\\) och när \\(x=6\\)? Hur stor är ändringen i \\(x\\)?</p>",
     "tillagd": "ma3 tangent_sekant 3 2026-12-15"
   },
   {
@@ -197952,7 +197952,7 @@ window.BANKMATO1 = [
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
-    "ledtrad": "<p>Räkna ut \\(f(1)\\) och \\(f(2)\\). Minskar eller ökar funktionen?</p>",
+    "ledtrad": "<p>Räkna ut \\(y\\) när \\(x=1\\) och när \\(x=2\\). Minskar eller ökar funktionen?</p>",
     "tillagd": "ma3 tangent_sekant 3 2026-12-15"
   },
   {
@@ -198072,7 +198072,7 @@ window.BANKMATO1 = [
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
-    "ledtrad": "<p>Vad blir \\(f(6)\\)? Tänk på att 6² är större än 20.</p>",
+    "ledtrad": "<p>Vad blir \\(y\\) när \\(x=6\\)? Tänk på att 6² är större än 20.</p>",
     "tillagd": "ma3 tangent_sekant 3 2026-12-15"
   },
   {
@@ -198114,7 +198114,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Under ett lopp mäts en sprinters position med laser. I tabellen visas hur långt hon har sprungit vid några tidpunkter.</p><table class=\"data\" style=\"width:100%;max-width:380px\"><thead><tr><th scope=\"col\" style=\"text-align:center\">Tid (s)</th><th scope=\"col\" style=\"text-align:center\">2,9</th><th scope=\"col\" style=\"text-align:center\">3,0</th><th scope=\"col\" style=\"text-align:center\">3,1</th></tr></thead><tbody><tr><td style=\"text-align:center;white-space:nowrap\">Sträcka (m)</td><td style=\"text-align:center;white-space:nowrap\">16,965</td><td style=\"text-align:center;white-space:nowrap\">18,000</td><td style=\"text-align:center;white-space:nowrap\">19,065</td></tr></tbody></table><p>Uppskatta hennes hastighet när \\(t=3\\) med hjälp av sekanten mellan \\(t=2{,}9\\) och \\(t=3{,}1\\).</p>",
+    "t": "<p>Under ett lopp mäts en sprinters position med laser. I tabellen visas hur långt sprintern har sprungit vid några tidpunkter.</p><table class=\"data\" style=\"width:100%;max-width:380px\"><thead><tr><th scope=\"col\" style=\"text-align:center\">Tid (s)</th><th scope=\"col\" style=\"text-align:center\">2,9</th><th scope=\"col\" style=\"text-align:center\">3,0</th><th scope=\"col\" style=\"text-align:center\">3,1</th></tr></thead><tbody><tr><td style=\"text-align:center;white-space:nowrap\">Sträcka (m)</td><td style=\"text-align:center;white-space:nowrap\">16,965</td><td style=\"text-align:center;white-space:nowrap\">18,000</td><td style=\"text-align:center;white-space:nowrap\">19,065</td></tr></tbody></table><p>Uppskatta sprinterns hastighet när \\(t=3\\) med hjälp av sekanten mellan \\(t=2{,}9\\) och \\(t=3{,}1\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Medelförändring: \\(\\dfrac{\\Delta y}{\\Delta x}\\) i ett litet intervall runt \\(t=3\\)</p><div class=\"facit-matte\">\\[\\frac{19{,}065-16{,}965}{3{,}1-2{,}9}=\\frac{2{,}1}{0{,}2}=10{,}5\\]</div></li><li><p class=\"facit-rubrik\">Tolkning</p><p>Intervallet är så kort att medelhastigheten ligger nära hastigheten i ögonblicket \\(t=3\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Hastigheten är cirka 10,5 m/s.</p></div>",
     "familj": "Läsa av sekanter och tangenter i grafer",
     "formaga": [

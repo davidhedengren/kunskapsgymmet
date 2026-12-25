@@ -18767,16 +18767,16 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "rekursiva modeller med ränta och tillskott",
     "poang": "2/1/0",
-    "t": "<p>Beräkna med den rekursiva formeln.</p><ol type=\"a\"><li>Mårten har ett lån på 3 000 kr med 15 % ränta per månad. Varje månad betalar han 200 kr. Skulden efter \\(n\\) månader är \\(B_n=1{,}15B_{n-1}-200\\), \\(B_0=3\\,000\\). Bestäm \\(B_3\\).</li><li>En damm har 2 000 öringar. Varje månad ökar beståndet med 3,0 %, och dessutom planteras 20 nya. \\(p_n=1{,}03p_{n-1}+20\\), \\(p_0=2\\,000\\). Hur många öringar finns efter 4 månader?</li></ol>",
+    "t": "<p>Beräkna med den rekursiva formeln.</p><ol type=\"a\"><li>Mårten har ett lån på 3 000 kr med 1,5 % ränta per månad. Varje månad betalar han 200 kr. Skulden efter \\(n\\) månader är \\(B_n=1{,}015B_{n-1}-200\\), \\(B_0=3\\,000\\). Bestäm \\(B_3\\).</li><li>En damm har 2 000 öringar. Varje månad ökar beståndet med 3,0 %, och dessutom planteras 20 nya. \\(p_n=1{,}03p_{n-1}+20\\), \\(p_0=2\\,000\\). Hur många öringar finns efter 4 månader?</li></ol>",
     "kgInstruktion": "a) Avrunda till hela kronor. b) Avrunda till heltal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den rekursiva formeln ger nästa term ur den föregående</p><div class=\"facit-matte\">\\[B_1=1{,}15\\cdot3\\,000-200=3\\,250\\]</div><div class=\"facit-matte\">\\[B_2=1{,}15\\cdot3\\,250-200=3\\,537{,}50\\]</div><div class=\"facit-matte\">\\[B_3=1{,}15\\cdot3\\,537{,}50-200\\approx3\\,868\\]</div><p>Skulden växer eftersom räntan är större än betalningen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 3 868 kr.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den rekursiva formeln ger nästa term ur den föregående</p><div class=\"facit-matte\">\\[p_1=1{,}03\\cdot2\\,000+20=2\\,080\\]</div><div class=\"facit-matte\">\\[p_2=1{,}03\\cdot2\\,080+20=2\\,162{,}4\\]</div><div class=\"facit-matte\">\\[p_3=1{,}03\\cdot2\\,162{,}4+20\\approx2\\,247{,}3\\]</div><div class=\"facit-matte\">\\[p_4=1{,}03\\cdot2\\,247{,}3+20\\approx2\\,335\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 2 335 öringar.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den rekursiva formeln ger nästa term ur den föregående</p><div class=\"facit-matte\">\\[B_1=1{,}015\\cdot3\\,000-200=2\\,845\\]</div><div class=\"facit-matte\">\\[B_2=1{,}015\\cdot2\\,845-200\\approx2\\,687{,}68\\]</div><div class=\"facit-matte\">\\[B_3=1{,}015\\cdot2\\,687{,}68-200\\approx2\\,528\\]</div><p>Skulden minskar eftersom betalningen är större än räntan.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 2 528 kr.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den rekursiva formeln ger nästa term ur den föregående</p><div class=\"facit-matte\">\\[p_1=1{,}03\\cdot2\\,000+20=2\\,080\\]</div><div class=\"facit-matte\">\\[p_2=1{,}03\\cdot2\\,080+20=2\\,162{,}4\\]</div><div class=\"facit-matte\">\\[p_3=1{,}03\\cdot2\\,162{,}4+20\\approx2\\,247{,}3\\]</div><div class=\"facit-matte\">\\[p_4=1{,}03\\cdot2\\,247{,}3+20\\approx2\\,335\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 2 335 öringar.</p></div></div></div>",
     "id": "2.700",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Rekursiva talföljder och modeller",
     "svarstyp": "flera_delar",
     "rättSvar": [
-      3868,
+      2528,
       2335
     ],
     "tolerans": [
@@ -18802,12 +18802,13 @@ window.BANKMATF1 = [
     ],
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Beräkna med den rekursiva formeln.</p>",
-    "spelDelar": [{
+    "spelDelar": [
+      {
         "etikett": "a",
-        "fraga": "Mårten har ett lån på 3 000 kr med 15 % ränta per månad. Varje månad betalar han 200 kr. Skulden efter \\(n\\) månader är \\(B_n=1{,}15B_{n-1}-200\\), \\(B_0=3\\,000\\). Bestäm \\(B_3\\).",
-        "t": "<p>Beräkna med den rekursiva formeln.</p><p>Mårten har ett lån på 3 000 kr med 15 % ränta per månad. Varje månad betalar han 200 kr. Skulden efter \\(n\\) månader är \\(B_n=1{,}15B_{n-1}-200\\), \\(B_0=3\\,000\\). Bestäm \\(B_3\\).</p>",
+        "fraga": "Mårten har ett lån på 3 000 kr med 1,5 % ränta per månad. Varje månad betalar han 200 kr. Skulden efter \\(n\\) månader är \\(B_n=1{,}015B_{n-1}-200\\), \\(B_0=3\\,000\\). Bestäm \\(B_3\\).",
+        "t": "<p>Beräkna med den rekursiva formeln.</p><p>Mårten har ett lån på 3 000 kr med 1,5 % ränta per månad. Varje månad betalar han 200 kr. Skulden efter \\(n\\) månader är \\(B_n=1{,}015B_{n-1}-200\\), \\(B_0=3\\,000\\). Bestäm \\(B_3\\).</p>",
         "kgInstruktion": "Avrunda till hela kronor.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den rekursiva formeln ger nästa term ur den föregående</p><div class=\"facit-matte\">\\[B_1=1{,}15\\cdot3\\,000-200=3\\,250\\]</div><div class=\"facit-matte\">\\[B_2=1{,}15\\cdot3\\,250-200=3\\,537{,}50\\]</div><div class=\"facit-matte\">\\[B_3=1{,}15\\cdot3\\,537{,}50-200\\approx3\\,868\\]</div><p>Skulden växer eftersom räntan är större än betalningen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 3 868 kr.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den rekursiva formeln ger nästa term ur den föregående</p><div class=\"facit-matte\">\\[B_1=1{,}015\\cdot3\\,000-200=2\\,845\\]</div><div class=\"facit-matte\">\\[B_2=1{,}015\\cdot2\\,845-200\\approx2\\,687{,}68\\]</div><div class=\"facit-matte\">\\[B_3=1{,}015\\cdot2\\,687{,}68-200\\approx2\\,528\\]</div><p>Skulden minskar eftersom betalningen är större än räntan.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 2 528 kr.</p></div>",
         "ledtrad": "<p>Vad är skulden efter en månad? Vad använder du för att räkna ut nästa?</p>",
         "niva": "E",
         "poang": "1/1/0",
@@ -18823,7 +18824,8 @@ window.BANKMATF1 = [
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
-      }],
+      }
+    ],
     "ledtrad": "<p>Vad får du när du sätter in startvärdet i formeln?</p>",
     "traningsniva": 2
   },
@@ -24426,7 +24428,7 @@ window.BANKMATF1 = [
     "typ": "verifiera given lösning",
     "poang": "2/0/0",
     "t": "<p>Visa att \\(y=4e^{-2x}\\) är en lösning till \\(y'+2y=0\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera den föreslagna lösningen</p><div class=\"facit-matte\">\\[y^{\\prime}=4(-2)e^{-2x}=-8e^{-2x}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in i differentialekvationens vänsterled</p><div class=\"facit-matte\">\\[y^{\\prime}+2y=-8e^{-2x}+2\\cdot4e^{-2x}\\]</div><div class=\"facit-matte\">\\[=-8e^{-2x}+8e^{-2x}=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja. Vänsterledet blir 0 för alla \\(x\\), så \\(y=4e^{-2x}\\) löser ekvationen.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera den föreslagna lösningen</p><div class=\"facit-matte\">\\[y^{\\prime}=4(-2)e^{-2x}=-8e^{-2x}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in i differentialekvationens vänsterled</p><div class=\"facit-matte\">\\[y^{\\prime}+2y=-8e^{-2x}+2\\cdot4e^{-2x}\\]</div><div class=\"facit-matte\">\\[=-8e^{-2x}+8e^{-2x}=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vänsterledet blir 0 för alla \\(x\\), så \\(y=4e^{-2x}\\) löser ekvationen.</p></div>",
     "id": "4.14",
     "miniräknare": true,
     "geogebra": false,
@@ -24481,7 +24483,7 @@ window.BANKMATF1 = [
     "typ": "verifiera lösning till inhomogen differentialekvation",
     "poang": "2/0/0",
     "t": "<p>Visa att \\(y=2e^x+3\\) är en lösning till</p><p>\\[y''-y=-3\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna båda derivatorna</p><div class=\"facit-matte\">\\[y^{\\prime}=2e^x,\\qquad y^{\\prime\\prime}=2e^x\\]</div><p>Den konstanta termen 3 försvinner vid derivering.</p></li><li><p class=\"facit-rubrik\">Subtrahera hela funktionen</p><div class=\"facit-matte\">\\[y^{\\prime\\prime}-y=2e^x-(2e^x+3)\\]</div><div class=\"facit-matte\">\\[=2e^x-2e^x-3=-3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja. Vänsterledet blir −3 för alla \\(x\\), precis som ekvationen kräver.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna båda derivatorna</p><div class=\"facit-matte\">\\[y^{\\prime}=2e^x,\\qquad y^{\\prime\\prime}=2e^x\\]</div><p>Den konstanta termen 3 försvinner vid derivering.</p></li><li><p class=\"facit-rubrik\">Subtrahera hela funktionen</p><div class=\"facit-matte\">\\[y^{\\prime\\prime}-y=2e^x-(2e^x+3)\\]</div><div class=\"facit-matte\">\\[=2e^x-2e^x-3=-3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vänsterledet blir −3 för alla \\(x\\), precis som ekvationen kräver.</p></div>",
     "id": "4.36",
     "miniräknare": true,
     "geogebra": false,
@@ -24620,7 +24622,7 @@ window.BANKMATF1 = [
     "typ": "verifiera konstant plus exponential",
     "poang": "2/0/0",
     "t": "<p>Visa att \\(y=4+2e^{-3x}\\) löser \\(y'+3y=12\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna derivatan</p><div class=\"facit-matte\">\\[y^{\\prime}=2(-3)e^{-3x}=-6e^{-3x}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in hela \\(y\\)-uttrycket</p><div class=\"facit-matte\">\\[y^{\\prime}+3y\\]</div><div class=\"facit-matte\">\\[=-6e^{-3x}+3(4+2e^{-3x})\\]</div><div class=\"facit-matte\">\\[=-6e^{-3x}+12+6e^{-3x}=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja. Vänsterledet är 12 för alla \\(x\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna derivatan</p><div class=\"facit-matte\">\\[y^{\\prime}=2(-3)e^{-3x}=-6e^{-3x}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in hela \\(y\\)-uttrycket</p><div class=\"facit-matte\">\\[y^{\\prime}+3y\\]</div><div class=\"facit-matte\">\\[=-6e^{-3x}+3(4+2e^{-3x})\\]</div><div class=\"facit-matte\">\\[=-6e^{-3x}+12+6e^{-3x}=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vänsterledet är 12 för alla \\(x\\), precis som ekvationen kräver.</p></div>",
     "id": "4.89",
     "miniräknare": true,
     "geogebra": false,

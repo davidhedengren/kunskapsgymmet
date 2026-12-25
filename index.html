@@ -5420,6 +5420,13 @@ function renderMath(root=app){
     if(formelVakt) root.querySelectorAll(".katex-display").forEach(el=>formelVakt.observe(el));
   }catch(err){ console.warn("KaTeX:",err); }
   hallIhopTalen(root);
+  taBortFigurtips(root);
+}
+
+/* En figurs <title> visas som en liten ruta när man pekar på figuren, och där stod ibland värdet som skulle läsas av
+   (2026-12-25). Skärmläsare får samma text från aria-label, så rutan tas bort. */
+function taBortFigurtips(root){
+  root.querySelectorAll?.("svg[role='img'][aria-label]:not([aria-label=''])>title").forEach(t=>t.remove());
 }
 
 /* Ett tal bryts aldrig från sin enhet eller mitt i en siffergrupp när raden tar slut: "1 010 mbar" (2026-12-24).

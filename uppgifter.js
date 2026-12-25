@@ -148,7 +148,7 @@ window.BANK = [
     "typ": "undersöka hur massan ändras när ett föremål skalas upp med bibehållet material, ur text, sökt densitet och massa",
     "poang": "(2/0/0)",
     "t": "<p>En metallkub med sidan 2,0 cm har massan 84 g. En annan kub av samma metall har sidan 4,0 cm.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"520\" height=\"290\" viewBox=\"0 0 520 290\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Två kuber av samma metall. Den lilla har sidan 2,0 cm och massan 84 g. Den stora har sidan 4,0 cm.\"><title>Två kuber av samma metall. Den lilla har sidan 2,0 cm och massan 84 g. Den stora har sidan 4,0 cm.</title><g><polygon points=\"70,125 125,125 153,101 98,101\" fill=\"#e5eff6\" stroke=\"#293747\" stroke-width=\"2\" stroke-linejoin=\"round\"/><rect x=\"70\" y=\"125\" width=\"55\" height=\"55\" rx=\"0\" fill=\"#f9fbfd\" stroke=\"#293747\" stroke-width=\"2\"/><polygon points=\"125,125 153,101 153,156 125,180\" fill=\"#cbdde9\" stroke=\"#293747\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"70\" y1=\"203\" x2=\"125\" y2=\"203\" stroke=\"#788a99\" stroke-width=\"1.8\"/><line x1=\"70\" y1=\"208\" x2=\"70\" y2=\"198\" stroke=\"#788a99\" stroke-width=\"1.8\"/><line x1=\"125\" y1=\"208\" x2=\"125\" y2=\"198\" stroke=\"#788a99\" stroke-width=\"1.8\"/><text x=\"97.5\" y=\"225\" text-anchor=\"middle\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17.06\" fill=\"#293747\">2,0 cm</text><text x=\"107.5\" y=\"79\" text-anchor=\"middle\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17.06\" fill=\"#293747\">m = 84 g</text></g><g><polygon points=\"295,70 405,70 433,46 323,46\" fill=\"#e5eff6\" stroke=\"#293747\" stroke-width=\"2\" stroke-linejoin=\"round\"/><rect x=\"295\" y=\"70\" width=\"110\" height=\"110\" rx=\"0\" fill=\"#f9fbfd\" stroke=\"#293747\" stroke-width=\"2\"/><polygon points=\"405,70 433,46 433,156 405,180\" fill=\"#cbdde9\" stroke=\"#293747\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"295\" y1=\"203\" x2=\"405\" y2=\"203\" stroke=\"#788a99\" stroke-width=\"1.8\"/><line x1=\"295\" y1=\"208\" x2=\"295\" y2=\"198\" stroke=\"#788a99\" stroke-width=\"1.8\"/><line x1=\"405\" y1=\"208\" x2=\"405\" y2=\"198\" stroke=\"#788a99\" stroke-width=\"1.8\"/><text x=\"350\" y=\"225\" text-anchor=\"middle\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17.06\" fill=\"#293747\">4,0 cm</text><text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17.06\" fill=\"#293747\">samma metall</text></g></svg></span><ol type=\"a\"><li>Bestäm metallens densitet i g/cm³.</li><li>Bestäm den större kubens massa i g.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kubens volym: \\(V=a^3\\)</p><p>Den lilla kubens sida är 2,0 cm och massan 84 g. Vi söker densiteten.</p><div class=\"facit-matte\">\\[V=2{,}0^3=8{,}0\\ \\mathrm{cm^3}\\]</div></li><li><p class=\"facit-rubrik\">Densitet: \\(\\rho=\\dfrac{m}{V}\\)</p><p>Beräkningsvärdet är 10,5. Med två värdesiffror skrivs det 11.</p><div class=\"facit-matte\">\\[\\rho=\\frac{84}{8{,}0}=10{,}5\\ \\mathrm{g/cm^3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(11\\ \\mathrm{g/cm^3}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Volymförhållande för kuber: \\(\\dfrac{V_2}{V_1}=\\left(\\dfrac{a_2}{a_1}\\right)^3\\)</p><p>Kuberna består av samma metall, så massan ökar med samma faktor som volymen.</p><div class=\"facit-matte\">\\[\\frac{V_2}{V_1}=\\left(\\frac{4{,}0}{2{,}0}\\right)^3=8\\]</div></li><li><p class=\"facit-rubrik\">Samma densitet: \\(m_2=\\dfrac{m_1V_2}{V_1}\\)</p><div class=\"facit-matte\">\\[m_2=84\\cdot8=672\\ \\mathrm g\\approx6{,}7\\cdot10^2\\ \\mathrm g\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6{,}7\\cdot10^2\\ \\mathrm g\\).</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kubens volym: \\(V=a^3\\)</p><div class=\"facit-matte\">\\[V=2{,}0^3=8{,}0\\ \\mathrm{cm^3}\\]</div></li><li><p class=\"facit-rubrik\">Densitet: \\(\\rho=\\dfrac{m}{V}\\)</p><p>Beräkningsvärdet är 10,5. Med två värdesiffror skrivs det 11.</p><div class=\"facit-matte\">\\[\\rho=\\frac{84}{8{,}0}=10{,}5\\ \\mathrm{g/cm^3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(11\\ \\mathrm{g/cm^3}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Volymförhållande för kuber: \\(\\dfrac{V_2}{V_1}=\\left(\\dfrac{a_2}{a_1}\\right)^3\\)</p><p>Kuberna består av samma metall, så massan ökar med samma faktor som volymen.</p><div class=\"facit-matte\">\\[\\frac{V_2}{V_1}=\\left(\\frac{4{,}0}{2{,}0}\\right)^3=8\\]</div></li><li><p class=\"facit-rubrik\">Samma densitet: \\(m_2=\\dfrac{m_1V_2}{V_1}\\)</p><div class=\"facit-matte\">\\[m_2=84\\cdot8=672\\ \\mathrm g\\approx6{,}7\\cdot10^2\\ \\mathrm g\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6{,}7\\cdot10^2\\ \\mathrm g\\).</p></div></div></div>",
     "familj": "Densitet med geometri",
     "formaga": [
       "procedur"
@@ -191,7 +191,7 @@ window.BANK = [
         "etikett": "a",
         "fraga": "Bestäm metallens densitet i g/cm³.",
         "t": "<p>En metallkub med sidan 2,0 cm har massan 84 g. En annan kub av samma metall har sidan 4,0 cm.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"520\" height=\"290\" viewBox=\"0 0 520 290\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Två kuber av samma metall. Den lilla har sidan 2,0 cm och massan 84 g. Den stora har sidan 4,0 cm.\"><title>Två kuber av samma metall. Den lilla har sidan 2,0 cm och massan 84 g. Den stora har sidan 4,0 cm.</title><g><polygon points=\"70,125 125,125 153,101 98,101\" fill=\"#e5eff6\" stroke=\"#293747\" stroke-width=\"2\" stroke-linejoin=\"round\"/><rect x=\"70\" y=\"125\" width=\"55\" height=\"55\" rx=\"0\" fill=\"#f9fbfd\" stroke=\"#293747\" stroke-width=\"2\"/><polygon points=\"125,125 153,101 153,156 125,180\" fill=\"#cbdde9\" stroke=\"#293747\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"70\" y1=\"203\" x2=\"125\" y2=\"203\" stroke=\"#788a99\" stroke-width=\"1.8\"/><line x1=\"70\" y1=\"208\" x2=\"70\" y2=\"198\" stroke=\"#788a99\" stroke-width=\"1.8\"/><line x1=\"125\" y1=\"208\" x2=\"125\" y2=\"198\" stroke=\"#788a99\" stroke-width=\"1.8\"/><text x=\"97.5\" y=\"225\" text-anchor=\"middle\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17.06\" fill=\"#293747\">2,0 cm</text><text x=\"107.5\" y=\"79\" text-anchor=\"middle\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17.06\" fill=\"#293747\">m = 84 g</text></g><g><polygon points=\"295,70 405,70 433,46 323,46\" fill=\"#e5eff6\" stroke=\"#293747\" stroke-width=\"2\" stroke-linejoin=\"round\"/><rect x=\"295\" y=\"70\" width=\"110\" height=\"110\" rx=\"0\" fill=\"#f9fbfd\" stroke=\"#293747\" stroke-width=\"2\"/><polygon points=\"405,70 433,46 433,156 405,180\" fill=\"#cbdde9\" stroke=\"#293747\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"295\" y1=\"203\" x2=\"405\" y2=\"203\" stroke=\"#788a99\" stroke-width=\"1.8\"/><line x1=\"295\" y1=\"208\" x2=\"295\" y2=\"198\" stroke=\"#788a99\" stroke-width=\"1.8\"/><line x1=\"405\" y1=\"208\" x2=\"405\" y2=\"198\" stroke=\"#788a99\" stroke-width=\"1.8\"/><text x=\"350\" y=\"225\" text-anchor=\"middle\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17.06\" fill=\"#293747\">4,0 cm</text><text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17.06\" fill=\"#293747\">samma metall</text></g></svg></span><p>Bestäm metallens densitet i g/cm³.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kubens volym: \\(V=a^3\\)</p><p>Den lilla kubens sida är 2,0 cm och massan 84 g. Vi söker densiteten.</p><div class=\"facit-matte\">\\[V=2{,}0^3=8{,}0\\ \\mathrm{cm^3}\\]</div></li><li><p class=\"facit-rubrik\">Densitet: \\(\\rho=\\dfrac{m}{V}\\)</p><p>Beräkningsvärdet är 10,5. Med två värdesiffror skrivs det 11.</p><div class=\"facit-matte\">\\[\\rho=\\frac{84}{8{,}0}=10{,}5\\ \\mathrm{g/cm^3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(11\\ \\mathrm{g/cm^3}\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kubens volym: \\(V=a^3\\)</p><div class=\"facit-matte\">\\[V=2{,}0^3=8{,}0\\ \\mathrm{cm^3}\\]</div></li><li><p class=\"facit-rubrik\">Densitet: \\(\\rho=\\dfrac{m}{V}\\)</p><p>Beräkningsvärdet är 10,5. Med två värdesiffror skrivs det 11.</p><div class=\"facit-matte\">\\[\\rho=\\frac{84}{8{,}0}=10{,}5\\ \\mathrm{g/cm^3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(11\\ \\mathrm{g/cm^3}\\).</p></div>",
         "ledtrad": "<p>Hur stor volym har den mindre kuben? Vad ska massan delas med?</p>",
         "niva": "E",
         "traningsniva": 2,
@@ -888,7 +888,7 @@ window.BANK = [
     "niva": "C",
     "poang": "(1/2/0)",
     "t": "<p>I en modell av solsystemet är solens diameter 22 cm. I verkligheten är solens diameter 1,392 · 10⁹ m, avståndet mellan solens och jordens centrum 1,496 · 10¹¹ m och jordens diameter 1,276 · 10⁷ m. Alla längder skalas lika.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 190\" width=\"460\" height=\"190\" role=\"img\" aria-label=\"En modell av solsystemet. Solen är en boll med diametern 22 cm. Jordens storlek och avståndet till jorden i modellen är okända.\" style=\"max-width:100%;height:auto\"><title>En modell av solsystemet. Solen är en boll med diametern 22 cm. Jordens storlek och avståndet till jorden i modellen är okända.</title><rect width=\"460\" height=\"190\" fill=\"#fff\"/><rect x=\"0.0\" y=\"0.0\" width=\"460.0\" height=\"190.0\" rx=\"0\" fill=\"#1d2733\" stroke=\"none\" stroke-width=\"0\"/><circle cx=\"200.0\" cy=\"30.0\" r=\"1.6\" fill=\"#ffffff\" stroke=\"#ffffff\" stroke-width=\"0\"/><circle cx=\"260.0\" cy=\"150.0\" r=\"1.6\" fill=\"#ffffff\" stroke=\"#ffffff\" stroke-width=\"0\"/><circle cx=\"320.0\" cy=\"50.0\" r=\"1.6\" fill=\"#ffffff\" stroke=\"#ffffff\" stroke-width=\"0\"/><circle cx=\"380.0\" cy=\"160.0\" r=\"1.6\" fill=\"#ffffff\" stroke=\"#ffffff\" stroke-width=\"0\"/><circle cx=\"150.0\" cy=\"170.0\" r=\"1.6\" fill=\"#ffffff\" stroke=\"#ffffff\" stroke-width=\"0\"/><circle cx=\"430.0\" cy=\"30.0\" r=\"1.6\" fill=\"#ffffff\" stroke=\"#ffffff\" stroke-width=\"0\"/><circle cx=\"90.0\" cy=\"95.0\" r=\"55.0\" fill=\"#f9c74f\" stroke=\"#e09f1f\" stroke-width=\"2\"/><line x1=\"35.0\" y1=\"95.0\" x2=\"145.0\" y2=\"95.0\" stroke=\"#7a4f00\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><text x=\"90.0\" y=\"89.0\" fill=\"#5a3a00\" font-family=\"Arial,sans-serif\" font-size=\"16.26\" text-anchor=\"middle\" font-weight=\"bold\">22 cm</text><text x=\"90.0\" y=\"176.0\" fill=\"#ffffff\" font-family=\"Arial,sans-serif\" font-size=\"16.26\" text-anchor=\"middle\" font-weight=\"bold\">solen</text><circle cx=\"400.0\" cy=\"95.0\" r=\"4.0\" fill=\"#5b9bd5\" stroke=\"#cfe6f5\" stroke-width=\"1\"/><text x=\"400.0\" y=\"120.0\" fill=\"#ffffff\" font-family=\"Arial,sans-serif\" font-size=\"15.09\" text-anchor=\"middle\" font-weight=\"bold\">jorden</text><text x=\"400.0\" y=\"140.0\" fill=\"#cfe6f5\" font-family=\"Arial,sans-serif\" font-size=\"13.93\" text-anchor=\"middle\">diameter ?</text><line x1=\"90.0\" y1=\"30.0\" x2=\"400.0\" y2=\"30.0\" stroke=\"#cfe6f5\" stroke-width=\"1.5\"/><line x1=\"90.0\" y1=\"24.0\" x2=\"90.0\" y2=\"36.0\" stroke=\"#cfe6f5\" stroke-width=\"1.5\"/><line x1=\"400.0\" y1=\"24.0\" x2=\"400.0\" y2=\"36.0\" stroke=\"#cfe6f5\" stroke-width=\"1.5\"/><text x=\"245.0\" y=\"22.0\" fill=\"#cfe6f5\" font-family=\"Arial,sans-serif\" font-size=\"15.09\" text-anchor=\"middle\" font-weight=\"bold\">avstånd ?</text></svg></span><ol type=\"a\"><li>Skalan skrivs \\(1:n\\). Bestäm \\(n\\).</li><li>Bestäm avståndet mellan solens och jordens centrum i modellen, i meter.</li><li>Bestäm jordens diameter i modellen, i millimeter.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Solens modelldiameter är 22 cm = 0,22 m och verkliga diameter är \\(1{,}392\\cdot10^9\\) m. Vi söker skalan \\(1:n\\).</p></li><li><p class=\"facit-rubrik\">Skalans nämnare: \\(n=\\dfrac{D_{\\text{verklig}}}{D_{\\text{modell}}}\\)</p><div class=\"facit-matte\">\\[n=\\frac{1{,}392\\cdot10^9}{0{,}22}\\approx6{,}33\\cdot10^9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Skalan är cirka \\(1:(6{,}33\\cdot10^9)\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Längdskala: \\(k=\\dfrac{D_{\\text{modell}}}{D_{\\text{verklig}}}\\)</p><p>Alla längder minskas med samma faktor, även avståndet till jorden.</p><div class=\"facit-matte\">\\[k=\\frac{0{,}22}{1{,}392\\cdot10^9}\\]</div></li><li><p class=\"facit-rubrik\">Avstånd i modellen: \\(r_{\\text{modell}}=kr_{\\text{verklig}}\\)</p><div class=\"facit-matte\">\\[r_{\\text{modell}}=\\frac{0{,}22\\cdot1{,}496\\cdot10^{11}}{1{,}392\\cdot10^9}\\ \\mathrm m\\]</div><div class=\"facit-matte\">\\[r_{\\text{modell}}\\approx23{,}6\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är cirka 23,6 m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Längdskala: \\(k=\\dfrac{D_{\\text{sol,modell}}}{D_{\\text{sol}}}\\)</p><p>Använd solens diametrar för att få samma skala som i hela modellen.</p><div class=\"facit-matte\">\\[k=\\frac{0{,}22}{1{,}392\\cdot10^9}\\]</div></li><li><p class=\"facit-rubrik\">Jordens modelldiameter: \\(d_{\\text{modell}}=kd_{\\text{jord}}\\)</p><div class=\"facit-matte\">\\[d_{\\text{modell}}=\\frac{0{,}22\\cdot1{,}276\\cdot10^7}{1{,}392\\cdot10^9}\\ \\mathrm m\\]</div><div class=\"facit-matte\">\\[d_{\\text{modell}}\\approx0{,}00202\\ \\mathrm m=2{,}02\\ \\mathrm{mm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Jordens diameter i modellen är cirka 2,02 mm.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Modellens diameter är 22 cm = 0,22 m och solens verkliga diameter är \\(1{,}392\\cdot10^9\\) m. Sökt: skalan \\(1:n\\).</p></li><li><p class=\"facit-rubrik\">Skalans nämnare: \\(n=\\dfrac{D_{\\text{verklig}}}{D_{\\text{modell}}}\\)</p><div class=\"facit-matte\">\\[n=\\frac{1{,}392\\cdot10^9}{0{,}22}\\approx6{,}33\\cdot10^9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Skalan är cirka \\(1:(6{,}33\\cdot10^9)\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Längdskala: \\(k=\\dfrac{D_{\\text{modell}}}{D_{\\text{verklig}}}\\)</p><p>Alla längder minskas med samma faktor, även avståndet till jorden.</p><div class=\"facit-matte\">\\[k=\\frac{0{,}22}{1{,}392\\cdot10^9}\\]</div></li><li><p class=\"facit-rubrik\">Avstånd i modellen: \\(r_{\\text{modell}}=kr_{\\text{verklig}}\\)</p><div class=\"facit-matte\">\\[r_{\\text{modell}}=\\frac{0{,}22\\cdot1{,}496\\cdot10^{11}}{1{,}392\\cdot10^9}\\ \\mathrm m\\]</div><div class=\"facit-matte\">\\[r_{\\text{modell}}\\approx23{,}6\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är cirka 23,6 m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Längdskala: \\(k=\\dfrac{D_{\\text{sol,modell}}}{D_{\\text{sol}}}\\)</p><p>Använd solens diametrar för att få samma skala som i hela modellen.</p><div class=\"facit-matte\">\\[k=\\frac{0{,}22}{1{,}392\\cdot10^9}\\]</div></li><li><p class=\"facit-rubrik\">Jordens modelldiameter: \\(d_{\\text{modell}}=kd_{\\text{jord}}\\)</p><div class=\"facit-matte\">\\[d_{\\text{modell}}=\\frac{0{,}22\\cdot1{,}276\\cdot10^7}{1{,}392\\cdot10^9}\\ \\mathrm m\\]</div><div class=\"facit-matte\">\\[d_{\\text{modell}}\\approx0{,}00202\\ \\mathrm m=2{,}02\\ \\mathrm{mm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Jordens diameter i modellen är cirka 2,02 mm.</p></div></div></div>",
     "familj": "Rimlighet och enhetskontroll",
     "formaga": [
       "procedur",
@@ -924,7 +924,7 @@ window.BANK = [
       {
         "etikett": "a",
         "t": "<p>Solens diameter är 22 cm i en modell och 1,392·10⁹ m i verkligheten. Skalan är \\(1:n\\). Bestäm \\(n\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Solens modelldiameter är 22 cm = 0,22 m och verkliga diameter är \\(1{,}392\\cdot10^9\\) m. Vi söker skalan \\(1:n\\).</p></li><li><p class=\"facit-rubrik\">Skalans nämnare: \\(n=\\dfrac{D_{\\text{verklig}}}{D_{\\text{modell}}}\\)</p><div class=\"facit-matte\">\\[n=\\frac{1{,}392\\cdot10^9}{0{,}22}\\approx6{,}33\\cdot10^9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Skalan är cirka \\(1:(6{,}33\\cdot10^9)\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Modellens diameter är 22 cm = 0,22 m och solens verkliga diameter är \\(1{,}392\\cdot10^9\\) m. Sökt: skalan \\(1:n\\).</p></li><li><p class=\"facit-rubrik\">Skalans nämnare: \\(n=\\dfrac{D_{\\text{verklig}}}{D_{\\text{modell}}}\\)</p><div class=\"facit-matte\">\\[n=\\frac{1{,}392\\cdot10^9}{0{,}22}\\approx6{,}33\\cdot10^9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Skalan är cirka \\(1:(6{,}33\\cdot10^9)\\).</p></div>",
         "ledtrad": "<p>Hur många gånger större är solen i verkligheten än i modellen, i samma enhet?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
@@ -3408,7 +3408,7 @@ window.BANK = [
     "niva": "E",
     "poang": "(2/0/0)",
     "t": "<p>Ett A4-ark är 210 mm × 297 mm. En fotbollsplan är 105 m × 68 m.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 230\" width=\"460\" height=\"230\" role=\"img\" aria-label=\"En fotbollsplan som är 105 m lång och 68 m bred, och ett A4-ark som är 210 mm × 297 mm, förstorat.\" style=\"max-width:100%;height:auto\"><title>En fotbollsplan som är 105 m lång och 68 m bred, och ett A4-ark som är 210 mm × 297 mm, förstorat.</title><rect width=\"460\" height=\"230\" fill=\"#fff\"/><rect x=\"30.0\" y=\"40.0\" width=\"300.0\" height=\"170.0\" rx=\"0\" fill=\"#5aa05a\" stroke=\"#203746\" stroke-width=\"2\"/><rect x=\"80.0\" y=\"40.0\" width=\"25.0\" height=\"170.0\" rx=\"0\" fill=\"#63aa63\" stroke=\"none\" stroke-width=\"0\"/><rect x=\"130.0\" y=\"40.0\" width=\"25.0\" height=\"170.0\" rx=\"0\" fill=\"#63aa63\" stroke=\"none\" stroke-width=\"0\"/><rect x=\"180.0\" y=\"40.0\" width=\"25.0\" height=\"170.0\" rx=\"0\" fill=\"#63aa63\" stroke=\"none\" stroke-width=\"0\"/><rect x=\"230.0\" y=\"40.0\" width=\"25.0\" height=\"170.0\" rx=\"0\" fill=\"#63aa63\" stroke=\"none\" stroke-width=\"0\"/><rect x=\"280.0\" y=\"40.0\" width=\"25.0\" height=\"170.0\" rx=\"0\" fill=\"#63aa63\" stroke=\"none\" stroke-width=\"0\"/><rect x=\"30.0\" y=\"40.0\" width=\"300.0\" height=\"170.0\" rx=\"0\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2\"/><line x1=\"180.0\" y1=\"40.0\" x2=\"180.0\" y2=\"210.0\" stroke=\"#ffffff\" stroke-width=\"2\"/><circle cx=\"180\" cy=\"125\" r=\"26\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2\"/><rect x=\"30.0\" y=\"90.0\" width=\"40.0\" height=\"70.0\" rx=\"0\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2\"/><rect x=\"290.0\" y=\"90.0\" width=\"40.0\" height=\"70.0\" rx=\"0\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2\"/><line x1=\"30.0\" y1=\"26.0\" x2=\"330.0\" y2=\"26.0\" stroke=\"#526777\" stroke-width=\"1.5\"/><line x1=\"30.0\" y1=\"20.0\" x2=\"30.0\" y2=\"32.0\" stroke=\"#526777\" stroke-width=\"1.5\"/><line x1=\"330.0\" y1=\"20.0\" x2=\"330.0\" y2=\"32.0\" stroke=\"#526777\" stroke-width=\"1.5\"/><text font-size=\"15.8\" x=\"180.0\" y=\"18.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">105 m</text><line x1=\"346.0\" y1=\"40.0\" x2=\"346.0\" y2=\"210.0\" stroke=\"#526777\" stroke-width=\"1.5\"/><line x1=\"340.0\" y1=\"40.0\" x2=\"352.0\" y2=\"40.0\" stroke=\"#526777\" stroke-width=\"1.5\"/><line x1=\"340.0\" y1=\"210.0\" x2=\"352.0\" y2=\"210.0\" stroke=\"#526777\" stroke-width=\"1.5\"/><text font-size=\"15.8\" x=\"355.0\" y=\"130.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" text-anchor=\"start\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">68 m</text><rect x=\"396.0\" y=\"70.0\" width=\"42.0\" height=\"59.0\" rx=\"0\" fill=\"#ffffff\" stroke=\"#203746\" stroke-width=\"1.6\"/><line x1=\"402.0\" y1=\"80.0\" x2=\"432.0\" y2=\"80.0\" stroke=\"#c9d3da\" stroke-width=\"1\"/><line x1=\"402.0\" y1=\"88.0\" x2=\"432.0\" y2=\"88.0\" stroke=\"#c9d3da\" stroke-width=\"1\"/><line x1=\"402.0\" y1=\"96.0\" x2=\"432.0\" y2=\"96.0\" stroke=\"#c9d3da\" stroke-width=\"1\"/><line x1=\"402.0\" y1=\"104.0\" x2=\"432.0\" y2=\"104.0\" stroke=\"#c9d3da\" stroke-width=\"1\"/><line x1=\"402.0\" y1=\"112.0\" x2=\"432.0\" y2=\"112.0\" stroke=\"#c9d3da\" stroke-width=\"1\"/><line x1=\"402.0\" y1=\"120.0\" x2=\"432.0\" y2=\"120.0\" stroke=\"#c9d3da\" stroke-width=\"1\"/><text font-size=\"13.55\" x=\"417.0\" y=\"148.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" font-weight=\"bold\">A4-ark</text><text x=\"417.0\" y=\"164.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13.4\" text-anchor=\"middle\">210 mm ×</text><text x=\"417.0\" y=\"178.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13.4\" text-anchor=\"middle\">297 mm</text><text font-size=\"12.58\" x=\"417.0\" y=\"196.0\" fill=\"#526777\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\">(förstorat)</text></svg></span><ol type=\"a\"><li>Bestäm arkets area i m² utan avrundning.</li><li>Hur många ark motsvarar planens area? Avrunda till närmaste tusental.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>A4-arket har längden 297 mm = 0,297 m och bredden 210 mm = 0,210 m. Vi söker arean.</p></li><li><p class=\"facit-rubrik\">Rektangelns area: \\(A=lb\\)</p><div class=\"facit-matte\">\\[A=0{,}297\\cdot0{,}210\\ \\mathrm{m^2}=0{,}06237\\ \\mathrm{m^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,06237 m².</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotbollsplanens area: \\(A=lb\\)</p><div class=\"facit-matte\">\\[A_{\\text{plan}}=105\\cdot68\\ \\mathrm{m^2}=7140\\ \\mathrm{m^2}\\]</div></li><li><p class=\"facit-rubrik\">Antal ark som areakvot: \\(N=\\dfrac{A_{\\text{plan}}}{A_{\\text{ark}}}\\)</p><p>Arket har arean 0,06237 m². Vi jämför totala areor. Hur arken behöver klippas eller placeras ingår inte.</p><div class=\"facit-matte\">\\[N=\\frac{7140}{0{,}06237}\\approx114\\,478\\]</div><p>Avrundat till närmaste tusental blir det 114 000.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 114 000 ark.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>A4-arket har längden 297 mm = 0,297 m och bredden 210 mm = 0,210 m. Sökt: arean.</p></li><li><p class=\"facit-rubrik\">Rektangelns area: \\(A=lb\\)</p><div class=\"facit-matte\">\\[A=0{,}297\\cdot0{,}210\\ \\mathrm{m^2}=0{,}06237\\ \\mathrm{m^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,06237 m².</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotbollsplanens area: \\(A=lb\\)</p><div class=\"facit-matte\">\\[A_{\\text{plan}}=105\\cdot68\\ \\mathrm{m^2}=7140\\ \\mathrm{m^2}\\]</div></li><li><p class=\"facit-rubrik\">Antal ark som areakvot: \\(N=\\dfrac{A_{\\text{plan}}}{A_{\\text{ark}}}\\)</p><p>Arket har arean 0,06237 m². Vi jämför totala areor. Hur arken behöver klippas eller placeras ingår inte.</p><div class=\"facit-matte\">\\[N=\\frac{7140}{0{,}06237}\\approx114\\,478\\]</div><p>Avrundat till närmaste tusental blir det 114 000.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 114 000 ark.</p></div></div></div>",
     "familj": "Area- och volymenheter",
     "formaga": [
       "procedur",
@@ -3443,7 +3443,7 @@ window.BANK = [
       {
         "etikett": "a",
         "t": "<p>Ett A4-ark är 210 mm × 297 mm. En fotbollsplan är 105 m × 68 m.</p><p>Bestäm arean i m² utan avrundning.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>A4-arket har längden 297 mm = 0,297 m och bredden 210 mm = 0,210 m. Vi söker arean.</p></li><li><p class=\"facit-rubrik\">Rektangelns area: \\(A=lb\\)</p><div class=\"facit-matte\">\\[A=0{,}297\\cdot0{,}210\\ \\mathrm{m^2}=0{,}06237\\ \\mathrm{m^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,06237 m².</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>A4-arket har längden 297 mm = 0,297 m och bredden 210 mm = 0,210 m. Sökt: arean.</p></li><li><p class=\"facit-rubrik\">Rektangelns area: \\(A=lb\\)</p><div class=\"facit-matte\">\\[A=0{,}297\\cdot0{,}210\\ \\mathrm{m^2}=0{,}06237\\ \\mathrm{m^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,06237 m².</p></div>",
         "ledtrad": "<p>Hur många meter är 210 mm? Hur många är 297 mm?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
@@ -3595,7 +3595,7 @@ window.BANK = [
     "typ": "omvandla kubens volym till SI-enhet",
     "poang": "(1/0/0)",
     "t": "<p>En kub har sidan \\(2{,}5\\ \\mathrm{cm}\\). Bestäm kubens volym i \\(\\mathrm{m^3}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Kubsidan är 2,5 cm = 0,025 m. Vi söker volymen i m³.</p></li><li><p class=\"facit-rubrik\">Kubens volym: \\(V=a^3\\)</p><div class=\"facit-matte\">\\[V=(0{,}025\\ \\mathrm m)^3=1{,}5625\\cdot10^{-5}\\ \\mathrm{m^3}\\]</div><p>Avrunda till tre värdesiffror först i svaret.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}56\\cdot10^{-5}\\) m³.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Kubsidan är 2,5 cm = 0,025 m. Sökt: volymen i m³.</p></li><li><p class=\"facit-rubrik\">Kubens volym: \\(V=a^3\\)</p><div class=\"facit-matte\">\\[V=(0{,}025\\ \\mathrm m)^3=1{,}5625\\cdot10^{-5}\\ \\mathrm{m^3}\\]</div><p>Avrunda till tre värdesiffror först i svaret.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}56\\cdot10^{-5}\\) m³.</p></div>",
     "familj": "Area- och volymenheter",
     "formaga": [
       "procedur"
@@ -3837,7 +3837,7 @@ window.BANK = [
     "poang": "(1/1/0)",
     "t": "<p>En liter mjölk har massan 1,03 kg.</p><ol type=\"a\"><li>Bestäm densiteten i g/cm³.</li><li>Maja säger: ”Mjölken har högre densitet än vatten och bildar därför alltid ett bestående skikt under vattnet.” Bedöm påståendet.</li></ol>",
     "kgInstruktion": "Vattnets densitet är 1,00 g/cm³.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>1,03 kg = 1030 g och 1 liter = 1000 cm³. Vi söker mjölkens densitet.</p></li><li><p class=\"facit-rubrik\">Densitet: \\(\\rho=\\dfrac{m}{V}\\)</p><div class=\"facit-matte\">\\[\\rho=\\frac{1030}{1000}=1{,}03\\ \\mathrm{g/cm^3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}03\\ \\mathrm{g/cm^3}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Densitet och blandbarhet är olika egenskaper</p><p>Mjölken har högre densitet än vatten och kan sjunka först. Men mjölk blandas med vatten. Högre densitet innebär därför inte att ett bestående skikt alltid bildas.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Påståendet är fel: mjölk och vatten kan blandas.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>1,03 kg = 1030 g och 1 liter = 1000 cm³. Sökt: mjölkens densitet.</p></li><li><p class=\"facit-rubrik\">Densitet: \\(\\rho=\\dfrac{m}{V}\\)</p><div class=\"facit-matte\">\\[\\rho=\\frac{1030}{1000}=1{,}03\\ \\mathrm{g/cm^3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}03\\ \\mathrm{g/cm^3}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Densitet och blandbarhet är olika egenskaper</p><p>Mjölken har högre densitet än vatten och kan sjunka först. Men mjölk blandas med vatten. Högre densitet innebär därför inte att ett bestående skikt alltid bildas.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Påståendet är fel: mjölk och vatten kan blandas.</p></div></div></div>",
     "familj": "Densitet, flytförmåga och modeller",
     "formaga": [
       "resonemang"
@@ -4858,7 +4858,7 @@ window.BANK = [
     "typ": "sammansatt sfär med två material",
     "poang": "(0/2/0)",
     "t": "<p>En sfärisk kula har ytterradien \\(3\\,\\mathrm{cm}\\). Den består av en aluminiumkärna med radien \\(2\\,\\mathrm{cm}\\) och ett skal av stål. Bestäm kulans massa.</p><span class=\"fig\"><svg width=\"360\" height=\"240\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" role=\"img\" aria-label=\"Genomskärning av kulan. Aluminiumkärnans radie är 2 cm och hela kulans radie är 3 cm.\"><circle cx=\"125\" cy=\"117\" r=\"90\" fill=\"#e2e8f0\" stroke=\"#334155\" stroke-width=\"2\"/><circle cx=\"125\" cy=\"117\" r=\"60\" fill=\"#bfdbfe\" stroke=\"#1d4ed8\" stroke-width=\"2\"/><circle cx=\"125\" cy=\"117\" r=\"3\" fill=\"#0f172a\"/><path d=\"M125 117h60M125 117v90\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\"/><g font-family=\"Arial,sans-serif\" font-size=\"15\" fill=\"#0f172a\"><text x=\"139\" y=\"108\">2 cm</text><text x=\"134\" y=\"155\">3 cm</text><text x=\"232\" y=\"78\">Aluminium</text><text x=\"232\" y=\"158\">Stål</text><text x=\"65\" y=\"232\">Genomskärning</text></g><path d=\"M170 87l49-16h8M195 156h32\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.5\"/></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Kärnans radie är 2 cm och ytterradien 3 cm. Aluminiumets densitet är 2,70 g/cm³ och stålets 7,80 g/cm³. Vi söker hela massan.</p></li><li><p class=\"facit-rubrik\">Klotets volym: \\(V=\\dfrac{4\\pi r^3}{3}\\)</p><div class=\"facit-matte\">\\[V_{\\mathrm{Al}}=\\frac{4\\pi\\cdot2^3}{3}\\approx33{,}51\\ \\mathrm{cm^3}\\]</div></li><li><p class=\"facit-rubrik\">Skalvolym: \\(V_s=\\dfrac{4\\pi(R^3-r^3)}{3}\\)</p><div class=\"facit-matte\">\\[V_s=\\frac{4\\pi(3^3-2^3)}{3}\\approx79{,}59\\ \\mathrm{cm^3}\\]</div></li><li><p class=\"facit-rubrik\">Total massa: \\(m=\\rho_{\\mathrm{Al}}V_{\\mathrm{Al}}+\\rho_sV_s\\)</p><p>Behåll de oavrundade volymerna i beräkningen.</p><div class=\"facit-matte\">\\[m=\\frac{4\\pi}{3}\\left(2{,}70\\cdot8+7{,}80\\cdot19\\right)\\approx711{,}3\\ \\mathrm g\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(711{,}3\\ \\mathrm g\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Kärnans radie är 2 cm och ytterradien 3 cm. Aluminiumets densitet är 2,70 g/cm³ och stålets 7,80 g/cm³. Sökt: hela massan.</p></li><li><p class=\"facit-rubrik\">Klotets volym: \\(V=\\dfrac{4\\pi r^3}{3}\\)</p><div class=\"facit-matte\">\\[V_{\\mathrm{Al}}=\\frac{4\\pi\\cdot2^3}{3}\\approx33{,}51\\ \\mathrm{cm^3}\\]</div></li><li><p class=\"facit-rubrik\">Skalvolym: \\(V_s=\\dfrac{4\\pi(R^3-r^3)}{3}\\)</p><div class=\"facit-matte\">\\[V_s=\\frac{4\\pi(3^3-2^3)}{3}\\approx79{,}59\\ \\mathrm{cm^3}\\]</div></li><li><p class=\"facit-rubrik\">Total massa: \\(m=\\rho_{\\mathrm{Al}}V_{\\mathrm{Al}}+\\rho_sV_s\\)</p><p>Behåll de oavrundade volymerna i beräkningen.</p><div class=\"facit-matte\">\\[m=\\frac{4\\pi}{3}\\left(2{,}70\\cdot8+7{,}80\\cdot19\\right)\\approx711{,}3\\ \\mathrm g\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(711{,}3\\ \\mathrm g\\).</p></div>",
     "familj": "Sammansatta och ihåliga föremål",
     "formaga": [
       "problemlösning"
@@ -6048,7 +6048,7 @@ window.BANK = [
     "typ": "beräkna cirkelarea med enhetsomvandling",
     "poang": "(1/0/0)",
     "t": "<p>En rund öppning har radien \\(12{,}0\\ \\mathrm{mm}\\). Bestäm öppningens area i \\(\\mathrm{m^2}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Radien är 12 mm = 0,012 m. Vi söker cirkelns area i m².</p></li><li><p class=\"facit-rubrik\">Cirkelns area: \\(A=\\pi r^2\\)</p><div class=\"facit-matte\">\\[A=\\pi(0{,}012\\ \\mathrm m)^2\\approx0{,}0004524\\ \\mathrm{m^2}\\]</div><p>Avrunda till tre värdesiffror.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4{,}52\\cdot10^{-4}\\) m².</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Radien är 12 mm = 0,012 m. Sökt: cirkelns area i m².</p></li><li><p class=\"facit-rubrik\">Cirkelns area: \\(A=\\pi r^2\\)</p><div class=\"facit-matte\">\\[A=\\pi(0{,}012\\ \\mathrm m)^2\\approx0{,}0004524\\ \\mathrm{m^2}\\]</div><p>Avrunda till tre värdesiffror.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4{,}52\\cdot10^{-4}\\) m².</p></div>",
     "familj": "Area- och volymenheter",
     "formaga": [
       "procedur"
@@ -6105,7 +6105,7 @@ window.BANK = [
     "typ": "omvandla energitäthet mellan liter och kubikmeter",
     "poang": "(1/0/0)",
     "t": "<p>Ett batteri kan lagra \\(0{,}45\\ \\mathrm{MJ}\\) per liter. Ange energitätheten i \\(\\mathrm{J/m^3}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energitäthet: \\(u=\\dfrac{E}{V}\\)</p><p>0,45 MJ = 0,45·10⁶ J lagras i en liter = 10⁻³ m³. Vi söker energin per hel kubikmeter.</p><div class=\"facit-matte\">\\[\\begin{aligned}u&=\\frac{0{,}45\\cdot10^6\\ \\mathrm J}{10^{-3}\\ \\mathrm{m^3}}\\\\&=4{,}5\\cdot10^8\\ \\mathrm{J/m^3}\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4{,}5\\cdot10^8\\) J/m³.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energitäthet: \\(u=\\dfrac{E}{V}\\)</p><p>0,45 MJ = 0,45·10⁶ J lagras i en liter = 10⁻³ m³.</p><div class=\"facit-matte\">\\[\\begin{aligned}u&=\\frac{0{,}45\\cdot10^6\\ \\mathrm J}{10^{-3}\\ \\mathrm{m^3}}\\\\&=4{,}5\\cdot10^8\\ \\mathrm{J/m^3}\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4{,}5\\cdot10^8\\) J/m³.</p></div>",
     "familj": "Enhetsomvandling",
     "formaga": [
       "procedur"
@@ -8028,7 +8028,7 @@ window.BANK = [
     "poang": "(0/1/2)",
     "t": "<p>Clara ska blanda vatten och etanol så att blandningen får volymen 80 cm³ och massan 68 g. Anta att vätskornas volymer kan adderas.</p>\n<ol type=\"a\"><li>Hur många cm³ vatten och hur många cm³ etanol ska hon ta?</li>\n<li>När man blandar vatten och etanol blir volymen i verkligheten lite mindre än summan av vätskornas volymer. Vad betyder det för Claras blandning?</li></ol>",
     "kgInstruktion": "Vatten har densiteten 1,00 g/cm³ och etanol 0,79 g/cm³.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Låt \\(V_v\\) och \\(V_e\\) vara volymerna vatten och etanol i cm³. Vi söker dem när totalvolymen är 80 cm³ och massan 68 g.</p></li><li><p class=\"facit-rubrik\">Volym och massa: \\(V_v+V_e=80\\)</p><p>Totalmassan är summan av varje vätskas densitet gånger dess volym.</p><div class=\"facit-matte\">\\[\\begin{aligned}V_e&=80-V_v\\\\68&=1{,}00V_v+0{,}79(80-V_v)\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Lös ut vattenvolymen</p><div class=\"facit-matte\">\\[\\begin{aligned}68&=0{,}21V_v+63{,}2\\\\V_v&=\\frac{4{,}8}{0{,}21}\\approx22{,}86\\ \\mathrm{cm^3}\\\\V_e&=80-\\frac{4{,}8}{0{,}21}\\approx57{,}14\\ \\mathrm{cm^3}\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Enligt modellen cirka 23 cm³ vatten och 57 cm³ etanol.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Volymerna adderas inte exakt i verkligheten</p><p>När vatten och etanol blandas blir blandningens volym något mindre än summan av de ursprungliga volymerna. Massorna kan adderas, men volymmodellen ger därför inte ett exakt recept.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vätskevolymerna från a) ger i verkligheten något mindre än 80 cm³ blandning.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Låt \\(V_v\\) och \\(V_e\\) vara volymerna vatten och etanol i cm³. Totalvolymen är 80 cm³ och massan 68 g. Sökt: \\(V_v\\) och \\(V_e\\).</p></li><li><p class=\"facit-rubrik\">Volym och massa: \\(V_v+V_e=80\\)</p><p>Totalmassan är summan av varje vätskas densitet gånger dess volym.</p><div class=\"facit-matte\">\\[\\begin{aligned}V_e&=80-V_v\\\\68&=1{,}00V_v+0{,}79(80-V_v)\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Lös ut vattenvolymen</p><div class=\"facit-matte\">\\[\\begin{aligned}68&=0{,}21V_v+63{,}2\\\\V_v&=\\frac{4{,}8}{0{,}21}\\approx22{,}86\\ \\mathrm{cm^3}\\\\V_e&=80-\\frac{4{,}8}{0{,}21}\\approx57{,}14\\ \\mathrm{cm^3}\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Enligt modellen cirka 23 cm³ vatten och 57 cm³ etanol.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Volymerna adderas inte exakt i verkligheten</p><p>När vatten och etanol blandas blir blandningens volym något mindre än summan av de ursprungliga volymerna. Massorna kan adderas, men volymmodellen ger därför inte ett exakt recept.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vätskevolymerna från a) ger i verkligheten något mindre än 80 cm³ blandning.</p></div></div></div>",
     "familj": "Sammansatta och ihåliga föremål",
     "formaga": [
       "modellering"
@@ -8597,7 +8597,7 @@ window.BANK = [
     "poang": "(0/2/0)",
     "t": "<p>En kula har ytterradien 3,20 cm och massan 843,1 g. Den består av en sfärisk aluminiumkärna och ett stålskal. Bestäm kärnans radie.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 240\" width=\"430\" height=\"240\" role=\"img\" aria-label=\"Genomskärning av en kula med en aluminiumkärna och ett stålskal. Ytterradien är 3,20 cm och kärnans radie är okänd.\" style=\"max-width:100%;height:auto\"><title>Genomskärning av en kula med en aluminiumkärna och ett stålskal. Ytterradien är 3,20 cm och kärnans radie är okänd.</title><rect width=\"430\" height=\"240\" fill=\"#fff\"/><circle cx=\"130.0\" cy=\"120.0\" r=\"96.0\" fill=\"#9aa8b4\" stroke=\"#203746\" stroke-width=\"2\"/><circle cx=\"130.0\" cy=\"120.0\" r=\"62.0\" fill=\"#d5dce2\" stroke=\"#203746\" stroke-width=\"2\"/><line x1=\"130.0\" y1=\"120.0\" x2=\"226.0\" y2=\"120.0\" stroke=\"#203746\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><circle cx=\"130.0\" cy=\"120.0\" r=\"3.5\" fill=\"#203746\" stroke=\"#203746\" stroke-width=\"1\"/><text x=\"232.0\" y=\"125.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3,20 cm</text><line x1=\"130.0\" y1=\"120.0\" x2=\"68.0\" y2=\"120.0\" stroke=\"#203746\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><text x=\"99.0\" y=\"112.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">r = ?</text><line x1=\"300.0\" y1=\"50.0\" x2=\"190.8\" y2=\"50.8\" stroke=\"#526777\" stroke-width=\"2\"/><polygon points=\"182.8,50.9 190.8,47.2 190.8,54.4\" fill=\"#526777\"/><text x=\"304.0\" y=\"48.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\">stål</text><text x=\"304.0\" y=\"66.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\">7,80 g/cm³</text><line x1=\"300.0\" y1=\"196.0\" x2=\"156.3\" y2=\"153.3\" stroke=\"#526777\" stroke-width=\"2\"/><polygon points=\"148.6,151.0 157.3,149.8 155.2,156.7\" fill=\"#526777\"/><text x=\"304.0\" y=\"200.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\">aluminium</text><text x=\"304.0\" y=\"218.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\">2,70 g/cm³</text></svg></span>",
     "kgInstruktion": "Aluminium har densiteten 2,70 g/cm³ och stål 7,80 g/cm³.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Ytterradien är 3,20 cm och massan 843,1 g. Aluminium har densiteten 2,70 g/cm³ och stål 7,80 g/cm³. Vi söker kärnans radie.</p></li><li><p class=\"facit-rubrik\">Jämför med en massiv stålkula: \\(m_s=\\dfrac{\\rho_s4\\pi R^3}{3}\\)</p><div class=\"facit-matte\">\\[m_s=7{,}80\\cdot\\frac{4\\pi\\cdot3{,}20^3}{3}\\approx1070{,}6\\ \\mathrm g\\]</div></li><li><p class=\"facit-rubrik\">Massminskning: \\(m_s-m=(\\rho_s-\\rho_a)V_a\\)</p><p>Varje cm³ stål som ersätts av aluminium minskar massan med 5,10 g.</p><div class=\"facit-matte\">\\[\\begin{aligned}V_a&=\\frac{7{,}80\\cdot4\\pi\\cdot3{,}20^3/3-843{,}1}{7{,}80-2{,}70}\\\\&\\approx44{,}61\\ \\mathrm{cm^3}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Klotets volym: \\(V=\\dfrac{4\\pi r^3}{3}\\)</p><p>Använd den oavrundade kärnvolymen. Radien är mindre än ytterradien, som den ska vara.</p><div class=\"facit-matte\">\\[r=\\sqrt[3]{\\frac{3V_a}{4\\pi}}\\approx2{,}20\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}20\\ \\mathrm{cm}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Ytterradien är 3,20 cm och massan 843,1 g. Aluminium har densiteten 2,70 g/cm³ och stål 7,80 g/cm³. Sökt: kärnans radie.</p></li><li><p class=\"facit-rubrik\">Jämför med en massiv stålkula: \\(m_s=\\dfrac{\\rho_s4\\pi R^3}{3}\\)</p><div class=\"facit-matte\">\\[m_s=7{,}80\\cdot\\frac{4\\pi\\cdot3{,}20^3}{3}\\approx1070{,}6\\ \\mathrm g\\]</div></li><li><p class=\"facit-rubrik\">Massminskning: \\(m_s-m=(\\rho_s-\\rho_a)V_a\\)</p><p>Varje cm³ stål som ersätts av aluminium minskar massan med 5,10 g.</p><div class=\"facit-matte\">\\[\\begin{aligned}V_a&=\\frac{7{,}80\\cdot4\\pi\\cdot3{,}20^3/3-843{,}1}{7{,}80-2{,}70}\\\\&\\approx44{,}61\\ \\mathrm{cm^3}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Klotets volym: \\(V=\\dfrac{4\\pi r^3}{3}\\)</p><p>Använd den oavrundade kärnvolymen. Radien är mindre än ytterradien, som den ska vara.</p><div class=\"facit-matte\">\\[r=\\sqrt[3]{\\frac{3V_a}{4\\pi}}\\approx2{,}20\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}20\\ \\mathrm{cm}\\).</p></div>",
     "familj": "Densitet, flytförmåga och modeller",
     "formaga": [
       "problemlösning"
@@ -8655,7 +8655,7 @@ window.BANK = [
     "typ": "Havsvatten har densiteten 1,03 g/cm³. Vilken volym har 206 g av havsvattnet? Svara i cm³.",
     "poang": "(1/0/0)",
     "t": "<p>Hur stor volym har 206 g havsvatten?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Volym: \\(V=\\dfrac{m}{\\rho}\\)</p><p>Vi söker volymen, så vi delar massan med densiteten.</p><div class=\"facit-matte\">\\[\\begin{aligned}V&=\\frac{206\\ \\mathrm g}{1{,}03\\ \\mathrm{g/cm^3}}\\\\&=200\\ \\mathrm{cm^3}\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(200\\ \\mathrm{cm^3}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Volym: \\(V=\\dfrac{m}{\\rho}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}V&=\\frac{206\\ \\mathrm g}{1{,}03\\ \\mathrm{g/cm^3}}\\\\&=200\\ \\mathrm{cm^3}\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(200\\ \\mathrm{cm^3}\\).</p></div>",
     "familj": "Massa, volym och densitet",
     "familjNyckel": "densitet__densitetsberakning",
     "formaga": [
@@ -8959,7 +8959,7 @@ window.BANK = [
     "typ": "bestämma densitet ur massa och cylinderns volym",
     "poang": "(1/0/0)",
     "t": "<p>En massiv metallcylinder har diametern 3,0 cm, höjden 8,0 cm och massan 507 g. Bestäm materialets densitet i g/cm³.</p><span class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"520\" height=\"290\" viewBox=\"0 0 520 290\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Cylinder med diameter och höjd\"><title>Cylinder med diameter och höjd</title><path d=\"M135 65 L135 190 A65 19 0 0 0 265 190 L265 65\" fill=\"#e5eff6\" stroke=\"#293747\" stroke-width=\"2\"/><ellipse cx=\"200\" cy=\"65\" rx=\"65\" ry=\"19\" fill=\"#cbdde9\" stroke=\"#293747\" stroke-width=\"2\"/><path d=\"M135 190 A65 19 0 0 1 265 190\" fill=\"none\" stroke=\"#788a99\" stroke-dasharray=\"4 4\"/><line x1=\"135\" y1=\"237\" x2=\"265\" y2=\"237\" stroke=\"#788a99\" stroke-width=\"1.8\"/><line x1=\"135\" y1=\"242\" x2=\"135\" y2=\"232\" stroke=\"#788a99\" stroke-width=\"1.8\"/><line x1=\"265\" y1=\"242\" x2=\"265\" y2=\"232\" stroke=\"#788a99\" stroke-width=\"1.8\"/><text x=\"200\" y=\"260\" text-anchor=\"middle\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"15\" fill=\"#293747\">d = 3,0 cm</text><line x1=\"300\" y1=\"65\" x2=\"300\" y2=\"190\" stroke=\"#788a99\" stroke-width=\"1.8\"/><line x1=\"295\" y1=\"65\" x2=\"305\" y2=\"65\" stroke=\"#788a99\" stroke-width=\"1.8\"/><line x1=\"295\" y1=\"190\" x2=\"305\" y2=\"190\" stroke=\"#788a99\" stroke-width=\"1.8\"/><text x=\"0\" y=\"0\" text-anchor=\"middle\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"15\" fill=\"#293747\"></text><text x=\"315\" y=\"134\" text-anchor=\"start\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" fill=\"#293747\">8,0 cm</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Radien: \\(r=\\dfrac{d}{2}\\)</p><p>Massan är 507 g och höjden 8,0 cm. Vi söker densiteten.</p><div class=\"facit-matte\">\\[r=\\frac{3{,}0}{2}=1{,}5\\ \\mathrm{cm}\\]</div></li><li><p class=\"facit-rubrik\">Cylinderns volym: \\(V=\\pi r^2h\\)</p><div class=\"facit-matte\">\\[V=\\pi\\cdot1{,}5^2\\cdot8{,}0=18\\pi\\ \\mathrm{cm^3}\\]</div></li><li><p class=\"facit-rubrik\">Densitet: \\(\\rho=\\dfrac{m}{V}\\)</p><div class=\"facit-matte\">\\[\\rho=\\frac{507}{18\\pi}\\approx8{,}97\\ \\mathrm{g/cm^3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8{,}97\\ \\mathrm{g/cm^3}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Radien: \\(r=\\dfrac{d}{2}\\)</p><div class=\"facit-matte\">\\[r=\\frac{3{,}0}{2}=1{,}5\\ \\mathrm{cm}\\]</div></li><li><p class=\"facit-rubrik\">Cylinderns volym: \\(V=\\pi r^2h\\)</p><div class=\"facit-matte\">\\[V=\\pi\\cdot1{,}5^2\\cdot8{,}0=18\\pi\\ \\mathrm{cm^3}\\]</div></li><li><p class=\"facit-rubrik\">Densitet: \\(\\rho=\\dfrac{m}{V}\\)</p><div class=\"facit-matte\">\\[\\rho=\\frac{507}{18\\pi}\\approx8{,}97\\ \\mathrm{g/cm^3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8{,}97\\ \\mathrm{g/cm^3}\\).</p></div>",
     "familj": "Densitet med geometri",
     "familjNyckel": "densitet__densitet_med_geometri_och_volymberakning",
     "formaga": [
@@ -9119,7 +9119,7 @@ window.BANK = [
     "typ": "bestämma cylinderns längd ur massa, densitet och diameter",
     "poang": "(2/0/0)",
     "t": "<p>Ett massivt titanstift har diametern 1,0 cm och massan 21,3 g. Bestäm stiftets längd.</p><span class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"520\" height=\"290\" viewBox=\"0 0 520 290\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Cylinder med diameter och höjd\"><title>Cylinder med diameter och höjd</title><path d=\"M135 65 L135 190 A65 19 0 0 0 265 190 L265 65\" fill=\"#e5eff6\" stroke=\"#293747\" stroke-width=\"2\"/><ellipse cx=\"200\" cy=\"65\" rx=\"65\" ry=\"19\" fill=\"#cbdde9\" stroke=\"#293747\" stroke-width=\"2\"/><path d=\"M135 190 A65 19 0 0 1 265 190\" fill=\"none\" stroke=\"#788a99\" stroke-dasharray=\"4 4\"/><line x1=\"135\" y1=\"237\" x2=\"265\" y2=\"237\" stroke=\"#788a99\" stroke-width=\"1.8\"/><line x1=\"135\" y1=\"242\" x2=\"135\" y2=\"232\" stroke=\"#788a99\" stroke-width=\"1.8\"/><line x1=\"265\" y1=\"242\" x2=\"265\" y2=\"232\" stroke=\"#788a99\" stroke-width=\"1.8\"/><text x=\"200\" y=\"260\" text-anchor=\"middle\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"15\" fill=\"#293747\">d = 1,0 cm</text><line x1=\"300\" y1=\"65\" x2=\"300\" y2=\"190\" stroke=\"#788a99\" stroke-width=\"1.8\"/><line x1=\"295\" y1=\"65\" x2=\"305\" y2=\"65\" stroke=\"#788a99\" stroke-width=\"1.8\"/><line x1=\"295\" y1=\"190\" x2=\"305\" y2=\"190\" stroke=\"#788a99\" stroke-width=\"1.8\"/><text x=\"0\" y=\"0\" text-anchor=\"middle\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"15\" fill=\"#293747\"></text><text x=\"315\" y=\"134\" text-anchor=\"start\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" fill=\"#293747\">L = ?</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Radien: \\(r=\\dfrac{d}{2}\\)</p><p>Massan är 21,3 g och densiteten 4,51 g/cm³. Vi söker stiftets längd.</p><div class=\"facit-matte\">\\[r=\\frac{1{,}0}{2}=0{,}50\\ \\mathrm{cm}\\]</div></li><li><p class=\"facit-rubrik\">Volym: \\(V=\\dfrac{m}{\\rho}\\)</p><div class=\"facit-matte\">\\[V=\\frac{21{,}3}{4{,}51}\\approx4{,}723\\ \\mathrm{cm^3}\\]</div></li><li><p class=\"facit-rubrik\">Cylinderns volym: \\(V=\\pi r^2h\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}L&=\\frac{V}{\\pi r^2}\\\\&=\\frac{21{,}3/4{,}51}{\\pi\\cdot0{,}50^2}\\approx6{,}01\\ \\mathrm{cm}\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6{,}01\\ \\mathrm{cm}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Radien: \\(r=\\dfrac{d}{2}\\)</p><div class=\"facit-matte\">\\[r=\\frac{1{,}0}{2}=0{,}50\\ \\mathrm{cm}\\]</div></li><li><p class=\"facit-rubrik\">Volym: \\(V=\\dfrac{m}{\\rho}\\)</p><div class=\"facit-matte\">\\[V=\\frac{21{,}3}{4{,}51}\\approx4{,}723\\ \\mathrm{cm^3}\\]</div></li><li><p class=\"facit-rubrik\">Cylinderns volym: \\(V=\\pi r^2h\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}L&=\\frac{V}{\\pi r^2}\\\\&=\\frac{21{,}3/4{,}51}{\\pi\\cdot0{,}50^2}\\approx6{,}01\\ \\mathrm{cm}\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6{,}01\\ \\mathrm{cm}\\).</p></div>",
     "familj": "Densitet med geometri",
     "familjNyckel": "densitet__densitet_med_geometri_och_volymberakning",
     "formaga": [
@@ -9216,7 +9216,7 @@ window.BANK = [
     "typ": "bestämma densitet i SI-enheter ur stavens massa och geometri",
     "poang": "(1/0/0)",
     "t": "<p>En massiv cylindrisk metallstav är 1,5 m lång, har diametern 8,0 mm och massan 0,592 kg. Bestäm stavens densitet.</p><span class=\"fig smal\"><svg width=\"390\" height=\"235\" viewBox=\"0 0 390 235\" preserveAspectRatio=\"xMidYMid meet\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Rund stav med längden 1,5 m och diametern 8,0 mm.\"><rect x=\"18\" y=\"18\" width=\"354\" height=\"199\" rx=\"16\" fill=\"#fff\" stroke=\"#E5E7EB\"/><rect x=\"86\" y=\"102\" width=\"190\" height=\"30\" rx=\"15\" fill=\"#EAF2FA\" stroke=\"#2B2527\" stroke-width=\"2\"/><line x1=\"86\" y1=\"157\" x2=\"276\" y2=\"157\" stroke=\"#94A3B8\" stroke-width=\"1.6\"/><line x1=\"86\" y1=\"152\" x2=\"86\" y2=\"162\" stroke=\"#94A3B8\" stroke-width=\"1.6\"/><line x1=\"276\" y1=\"152\" x2=\"276\" y2=\"162\" stroke=\"#94A3B8\" stroke-width=\"1.6\"/><text x=\"181.0\" y=\"150\" text-anchor=\"middle\" font-family=\"IBM Plex Mono, monospace\" font-size=\"15\" font-weight=\"500\" fill=\"#2B2527\">1,5 m</text><line x1=\"299\" y1=\"102\" x2=\"299\" y2=\"132\" stroke=\"#94A3B8\" stroke-width=\"1.6\"/><line x1=\"294\" y1=\"102\" x2=\"304\" y2=\"102\" stroke=\"#94A3B8\" stroke-width=\"1.6\"/><line x1=\"294\" y1=\"132\" x2=\"304\" y2=\"132\" stroke=\"#94A3B8\" stroke-width=\"1.6\"/><text x=\"309\" y=\"122.0\" text-anchor=\"start\" font-family=\"IBM Plex Mono, monospace\" font-size=\"15\" font-weight=\"500\" fill=\"#2B2527\">8,0 mm</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Radien: \\(r=\\dfrac{d}{2}\\)</p><p>Massan är 0,592 kg och längden 1,5 m. Vi söker densiteten.</p><div class=\"facit-matte\">\\[r=\\frac{8{,}0}{2}=4{,}0\\ \\mathrm{mm}=0{,}0040\\ \\mathrm m\\]</div></li><li><p class=\"facit-rubrik\">Cylinderns volym: \\(V=\\pi r^2h\\)</p><div class=\"facit-matte\">\\[V=\\pi\\cdot0{,}0040^2\\cdot1{,}5\\ \\mathrm{m^3}\\]</div></li><li><p class=\"facit-rubrik\">Densitet: \\(\\rho=\\dfrac{m}{V}\\)</p><div class=\"facit-matte\">\\[\\rho=\\frac{0{,}592}{\\pi\\cdot0{,}0040^2\\cdot1{,}5}\\approx7852\\ \\mathrm{kg/m^3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7{,}85\\cdot10^3\\ \\mathrm{kg/m^3}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Radien: \\(r=\\dfrac{d}{2}\\)</p><div class=\"facit-matte\">\\[r=\\frac{8{,}0}{2}=4{,}0\\ \\mathrm{mm}=0{,}0040\\ \\mathrm m\\]</div></li><li><p class=\"facit-rubrik\">Cylinderns volym: \\(V=\\pi r^2h\\)</p><div class=\"facit-matte\">\\[V=\\pi\\cdot0{,}0040^2\\cdot1{,}5\\ \\mathrm{m^3}\\]</div></li><li><p class=\"facit-rubrik\">Densitet: \\(\\rho=\\dfrac{m}{V}\\)</p><div class=\"facit-matte\">\\[\\rho=\\frac{0{,}592}{\\pi\\cdot0{,}0040^2\\cdot1{,}5}\\approx7852\\ \\mathrm{kg/m^3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7{,}85\\cdot10^3\\ \\mathrm{kg/m^3}\\).</p></div>",
     "familj": "Densitet med geometri",
     "familjNyckel": "densitet__densitet_med_geometri_och_volymberakning",
     "formaga": [
@@ -9341,7 +9341,7 @@ window.BANK = [
     "typ": "bestämma massa ur volym i liter och densitet",
     "poang": "(2/0/0)",
     "t": "<p>En dunk innehåller 0,75 liter glycerol. Bestäm glycerolens massa.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Enhetsbyte: \\(1\\ \\mathrm l=1000\\ \\mathrm{cm^3}\\)</p><p>Densiteten är 1,26 g/cm³. Vi söker massan och använder därför volym i cm³.</p><div class=\"facit-matte\">\\[0{,}75\\ \\mathrm l=750\\ \\mathrm{cm^3}\\]</div></li><li><p class=\"facit-rubrik\">Massa: \\(m=\\rho V\\)</p><div class=\"facit-matte\">\\[m=1{,}26\\cdot750=945\\ \\mathrm g=0{,}945\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}945\\ \\mathrm{kg}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Enhetsbyte: \\(1\\ \\mathrm l=1000\\ \\mathrm{cm^3}\\)</p><p>Densiteten är i g/cm³, så volymen räknas i cm³.</p><div class=\"facit-matte\">\\[0{,}75\\ \\mathrm l=750\\ \\mathrm{cm^3}\\]</div></li><li><p class=\"facit-rubrik\">Massa: \\(m=\\rho V\\)</p><div class=\"facit-matte\">\\[m=1{,}26\\cdot750=945\\ \\mathrm g=0{,}945\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}945\\ \\mathrm{kg}\\).</p></div>",
     "familj": "Massa, volym och densitet",
     "familjNyckel": "densitet__massa_volym_och_densitet",
     "formaga": [
@@ -9370,7 +9370,7 @@ window.BANK = [
     "typ": "bestämma densitet i kg/m³ ur kubens sida och massa",
     "poang": "(2/0/0)",
     "t": "<p>En metallkub har sidan 4,0 cm och massan 573 g. Bestäm materialets densitet.</p><span class=\"fig smal\"><svg width=\"390\" height=\"235\" viewBox=\"0 0 390 235\" preserveAspectRatio=\"xMidYMid meet\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Kub med sidan 4,0 cm.\"><rect x=\"18\" y=\"18\" width=\"354\" height=\"199\" rx=\"16\" fill=\"#fff\" stroke=\"#E5E7EB\"/><polygon points=\"116,82 214,82 256,54 158,54\" fill=\"#DCEAF6\" stroke=\"#2B2527\" stroke-width=\"2\"/><polygon points=\"116,82 116,154 214,154 214,82\" fill=\"#fff\" stroke=\"#2B2527\" stroke-width=\"2\"/><polygon points=\"214,82 256,54 256,126 214,154\" fill=\"#C7DCEF\" stroke=\"#2B2527\" stroke-width=\"2\"/><line x1=\"116\" y1=\"176\" x2=\"214\" y2=\"176\" stroke=\"#94A3B8\" stroke-width=\"1.6\"/><line x1=\"116\" y1=\"171\" x2=\"116\" y2=\"181\" stroke=\"#94A3B8\" stroke-width=\"1.6\"/><line x1=\"214\" y1=\"171\" x2=\"214\" y2=\"181\" stroke=\"#94A3B8\" stroke-width=\"1.6\"/><text x=\"165.0\" y=\"169\" text-anchor=\"middle\" font-family=\"IBM Plex Mono, monospace\" font-size=\"15\" font-weight=\"500\" fill=\"#2B2527\">4,0 cm</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kubens volym: \\(V=a^3\\)</p><p>Massan är 573 g. Vi söker materialets densitet.</p><div class=\"facit-matte\">\\[V=4{,}0^3=64\\ \\mathrm{cm^3}\\]</div></li><li><p class=\"facit-rubrik\">Densitet: \\(\\rho=\\dfrac{m}{V}\\)</p><div class=\"facit-matte\">\\[\\rho=\\frac{573}{64}=8{,}953125\\ \\mathrm{g/cm^3}\\]</div></li><li><p class=\"facit-rubrik\">Densitetsenheter: \\(1\\ \\mathrm{g/cm^3}=1000\\ \\mathrm{kg/m^3}\\)</p><div class=\"facit-matte\">\\[\\rho=8953{,}125\\ \\mathrm{kg/m^3}\\approx8950\\ \\mathrm{kg/m^3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8950\\ \\mathrm{kg/m^3}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kubens volym: \\(V=a^3\\)</p><div class=\"facit-matte\">\\[V=4{,}0^3=64\\ \\mathrm{cm^3}\\]</div></li><li><p class=\"facit-rubrik\">Densitet: \\(\\rho=\\dfrac{m}{V}\\)</p><div class=\"facit-matte\">\\[\\rho=\\frac{573}{64}\\approx8{,}953\\ \\mathrm{g/cm^3}\\]</div></li><li><p class=\"facit-rubrik\">Densitetsenheter: \\(1\\ \\mathrm{g/cm^3}=1000\\ \\mathrm{kg/m^3}\\)</p><div class=\"facit-matte\">\\[\\rho=8{,}953\\cdot1000\\approx8950\\ \\mathrm{kg/m^3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8950\\ \\mathrm{kg/m^3}\\).</p></div>",
     "familj": "Densitet med geometri",
     "familjNyckel": "densitet__densitet_med_geometri_och_volymberakning",
     "formaga": [
@@ -9436,7 +9436,7 @@ window.BANK = [
     "poang": "(2/0/0)",
     "t": "<p>En massiv mässingscylinder har diametern 2,0 cm och massan 169,2 g. Bestäm cylinderns höjd.</p><span class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"520\" height=\"290\" viewBox=\"0 0 520 290\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Cylinder med diameter och höjd\"><title>Cylinder med diameter och höjd</title><path d=\"M135 65 L135 190 A65 19 0 0 0 265 190 L265 65\" fill=\"#e5eff6\" stroke=\"#293747\" stroke-width=\"2\"/><ellipse cx=\"200\" cy=\"65\" rx=\"65\" ry=\"19\" fill=\"#cbdde9\" stroke=\"#293747\" stroke-width=\"2\"/><path d=\"M135 190 A65 19 0 0 1 265 190\" fill=\"none\" stroke=\"#788a99\" stroke-dasharray=\"4 4\"/><line x1=\"135\" y1=\"237\" x2=\"265\" y2=\"237\" stroke=\"#788a99\" stroke-width=\"1.8\"/><line x1=\"135\" y1=\"242\" x2=\"135\" y2=\"232\" stroke=\"#788a99\" stroke-width=\"1.8\"/><line x1=\"265\" y1=\"242\" x2=\"265\" y2=\"232\" stroke=\"#788a99\" stroke-width=\"1.8\"/><text x=\"200\" y=\"260\" text-anchor=\"middle\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"15\" fill=\"#293747\">d = 2,0 cm</text><line x1=\"300\" y1=\"65\" x2=\"300\" y2=\"190\" stroke=\"#788a99\" stroke-width=\"1.8\"/><line x1=\"295\" y1=\"65\" x2=\"305\" y2=\"65\" stroke=\"#788a99\" stroke-width=\"1.8\"/><line x1=\"295\" y1=\"190\" x2=\"305\" y2=\"190\" stroke=\"#788a99\" stroke-width=\"1.8\"/><text x=\"0\" y=\"0\" text-anchor=\"middle\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"15\" fill=\"#293747\"></text><text x=\"315\" y=\"134\" text-anchor=\"start\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" fill=\"#293747\">h = ?</text></svg></span>",
     "kgInstruktion": "Mässingens densitet är 8,46 g/cm³.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Radien: \\(r=\\dfrac{d}{2}\\)</p><p>Massan är 169,2 g och densiteten 8,46 g/cm³. Vi söker höjden.</p><div class=\"facit-matte\">\\[r=\\frac{2{,}0}{2}=1{,}0\\ \\mathrm{cm}\\]</div></li><li><p class=\"facit-rubrik\">Volym: \\(V=\\dfrac{m}{\\rho}\\)</p><div class=\"facit-matte\">\\[V=\\frac{169{,}2}{8{,}46}=20{,}0\\ \\mathrm{cm^3}\\]</div></li><li><p class=\"facit-rubrik\">Cylinderns volym: \\(V=\\pi r^2h\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}h&=\\frac{V}{\\pi r^2}\\\\&=\\frac{20{,}0}{\\pi\\cdot1{,}0^2}\\approx6{,}37\\ \\mathrm{cm}\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6{,}37\\ \\mathrm{cm}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Radien: \\(r=\\dfrac{d}{2}\\)</p><div class=\"facit-matte\">\\[r=\\frac{2{,}0}{2}=1{,}0\\ \\mathrm{cm}\\]</div></li><li><p class=\"facit-rubrik\">Volym: \\(V=\\dfrac{m}{\\rho}\\)</p><div class=\"facit-matte\">\\[V=\\frac{169{,}2}{8{,}46}=20{,}0\\ \\mathrm{cm^3}\\]</div></li><li><p class=\"facit-rubrik\">Cylinderns volym: \\(V=\\pi r^2h\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}h&=\\frac{V}{\\pi r^2}\\\\&=\\frac{20{,}0}{\\pi\\cdot1{,}0^2}\\approx6{,}37\\ \\mathrm{cm}\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6{,}37\\ \\mathrm{cm}\\).</p></div>",
     "familj": "Densitet med geometri",
     "familjNyckel": "densitet__densitet_med_geometri_och_volymberakning",
     "formaga": [
@@ -9501,7 +9501,7 @@ window.BANK = [
     "poang": "(2/0/0)",
     "t": "<p>Två massiva kuber har sidan 6,0 cm. Den ena är av trä med densiteten 0,60 g/cm³ och den andra av aluminium. Hur mycket större massa har aluminiumkuben än träkuben?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"520\" height=\"290\" viewBox=\"0 0 520 290\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Två lika stora kuber med sidan 6,0 cm, en av trä och en av aluminium.\"><title>Två lika stora kuber med sidan 6,0 cm, en av trä och en av aluminium.</title><g><polygon points=\"70,125 155,125 183,101 98,101\" fill=\"#e5eff6\" stroke=\"#293747\" stroke-width=\"2\" stroke-linejoin=\"round\"/><rect x=\"70\" y=\"125\" width=\"85\" height=\"85\" rx=\"0\" fill=\"#f9fbfd\" stroke=\"#293747\" stroke-width=\"2\"/><polygon points=\"155,125 183,101 183,186 155,210\" fill=\"#cbdde9\" stroke=\"#293747\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"70\" y1=\"233\" x2=\"155\" y2=\"233\" stroke=\"#788a99\" stroke-width=\"1.8\"/><line x1=\"70\" y1=\"238\" x2=\"70\" y2=\"228\" stroke=\"#788a99\" stroke-width=\"1.8\"/><line x1=\"155\" y1=\"238\" x2=\"155\" y2=\"228\" stroke=\"#788a99\" stroke-width=\"1.8\"/><text x=\"112.5\" y=\"255\" text-anchor=\"middle\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17.06\" fill=\"#293747\">6,0 cm</text><text x=\"122.5\" y=\"79\" text-anchor=\"middle\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17.06\" fill=\"#293747\">trä</text></g><g><polygon points=\"295,125 380,125 408,101 323,101\" fill=\"#e5eff6\" stroke=\"#293747\" stroke-width=\"2\" stroke-linejoin=\"round\"/><rect x=\"295\" y=\"125\" width=\"85\" height=\"85\" rx=\"0\" fill=\"#f9fbfd\" stroke=\"#293747\" stroke-width=\"2\"/><polygon points=\"380,125 408,101 408,186 380,210\" fill=\"#cbdde9\" stroke=\"#293747\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"295\" y1=\"233\" x2=\"380\" y2=\"233\" stroke=\"#788a99\" stroke-width=\"1.8\"/><line x1=\"295\" y1=\"238\" x2=\"295\" y2=\"228\" stroke=\"#788a99\" stroke-width=\"1.8\"/><line x1=\"380\" y1=\"238\" x2=\"380\" y2=\"228\" stroke=\"#788a99\" stroke-width=\"1.8\"/><text x=\"337.5\" y=\"255\" text-anchor=\"middle\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17.06\" fill=\"#293747\">6,0 cm</text><text x=\"347.5\" y=\"79\" text-anchor=\"middle\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17.06\" fill=\"#293747\">aluminium</text></g></svg></span>",
     "kgInstruktion": "Aluminiumets densitet är 2,70 g/cm³.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kubens volym: \\(V=a^3\\)</p><p>Båda kuberna har samma volym. Vi söker hur mycket större aluminiumets massa är.</p><div class=\"facit-matte\">\\[V=6{,}0^3=216\\ \\mathrm{cm^3}\\]</div></li><li><p class=\"facit-rubrik\">Massa: \\(m=\\rho V\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}m_{\\mathrm{Al}}&=2{,}70\\cdot216=583{,}2\\ \\mathrm g\\\\m_{\\mathrm{trä}}&=0{,}60\\cdot216=129{,}6\\ \\mathrm g\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Masskillnad: \\(\\Delta m=m_{\\mathrm{Al}}-m_{\\mathrm{trä}}\\)</p><div class=\"facit-matte\">\\[\\Delta m=583{,}2-129{,}6=453{,}6\\ \\mathrm g\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(453{,}6\\ \\mathrm g\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kubens volym: \\(V=a^3\\)</p><p>Båda kuberna har samma volym.</p><div class=\"facit-matte\">\\[V=6{,}0^3=216\\ \\mathrm{cm^3}\\]</div></li><li><p class=\"facit-rubrik\">Massa: \\(m=\\rho V\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}m_{\\mathrm{Al}}&=2{,}70\\cdot216=583{,}2\\ \\mathrm g\\\\m_{\\mathrm{trä}}&=0{,}60\\cdot216=129{,}6\\ \\mathrm g\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Masskillnad: \\(\\Delta m=m_{\\mathrm{Al}}-m_{\\mathrm{trä}}\\)</p><div class=\"facit-matte\">\\[\\Delta m=583{,}2-129{,}6=453{,}6\\ \\mathrm g\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(453{,}6\\ \\mathrm g\\).</p></div>",
     "familj": "Massa, volym och densitet",
     "familjNyckel": "densitet__massa_volym_och_densitet",
     "formaga": [
@@ -9530,7 +9530,7 @@ window.BANK = [
     "typ": "bestämma hur många lika stora korkbitar som kan tillverkas ur given massa",
     "poang": "(2/0/0)",
     "t": "<p>Du har 120 g kork med densiteten 0,24 g/cm³. Varje korkbit ska ha volymen 25 cm³. Hur många hela korkbitar kan du tillverka om inget material går till spillo?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Volym: \\(V=\\dfrac{m}{\\rho}\\)</p><p>Massan är 120 g och densiteten 0,24 g/cm³. Vi söker antalet hela bitar med volymen 25 cm³.</p><div class=\"facit-matte\">\\[V_{\\mathrm{tot}}=\\frac{120}{0{,}24}=500\\ \\mathrm{cm^3}\\]</div></li><li><p class=\"facit-rubrik\">Antal bitar: \\(N=\\dfrac{V_{\\mathrm{tot}}}{V_{\\mathrm{bit}}}\\)</p><p>Kvoten är redan ett heltal, så inget material blir över.</p><div class=\"facit-matte\">\\[N=\\frac{500}{25}=20\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(20\\text{ bitar}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Volym: \\(V=\\dfrac{m}{\\rho}\\)</p><div class=\"facit-matte\">\\[V_{\\mathrm{tot}}=\\frac{120}{0{,}24}=500\\ \\mathrm{cm^3}\\]</div></li><li><p class=\"facit-rubrik\">Antal bitar: \\(N=\\dfrac{V_{\\mathrm{tot}}}{V_{\\mathrm{bit}}}\\)</p><p>Kvoten är redan ett heltal, så inget material blir över.</p><div class=\"facit-matte\">\\[N=\\frac{500}{25}=20\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(20\\text{ bitar}\\).</p></div>",
     "familj": "Massa, volym och densitet",
     "familjNyckel": "densitet__massa_volym_och_densitet",
     "formaga": [
@@ -9591,7 +9591,7 @@ window.BANK = [
     "poang": "(0/2/0)",
     "t": "<p>Ett aluminiumrör har ytterdiametern 4,0 cm, innerdiametern 2,0 cm och höjden 10 cm. Bestäm rörets massa.</p><span class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"520\" height=\"290\" viewBox=\"0 0 520 290\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Rör med innerdiameter, ytterdiameter och höjd\"><title>Rör med innerdiameter, ytterdiameter och höjd</title><path d=\"M135 65 L135 190 A65 19 0 0 0 265 190 L265 65\" fill=\"#e5eff6\" stroke=\"#293747\" stroke-width=\"2\"/><ellipse cx=\"200\" cy=\"65\" rx=\"65\" ry=\"19\" fill=\"#cbdde9\" stroke=\"#293747\" stroke-width=\"2\"/><ellipse cx=\"200\" cy=\"65\" rx=\"32.5\" ry=\"9.5\" fill=\"white\" stroke=\"#293747\" stroke-width=\"1.5\"/><line x1=\"215\" y1=\"56\" x2=\"272\" y2=\"25\" stroke=\"#788a99\" stroke-width=\"1.8\"/><text x=\"290\" y=\"21\" text-anchor=\"middle\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17.06\" fill=\"#293747\">inre d = 2,0 cm</text><path d=\"M135 190 A65 19 0 0 1 265 190\" fill=\"none\" stroke=\"#788a99\" stroke-dasharray=\"4 4\"/><line x1=\"135\" y1=\"237\" x2=\"265\" y2=\"237\" stroke=\"#788a99\" stroke-width=\"1.8\"/><line x1=\"135\" y1=\"242\" x2=\"135\" y2=\"232\" stroke=\"#788a99\" stroke-width=\"1.8\"/><line x1=\"265\" y1=\"242\" x2=\"265\" y2=\"232\" stroke=\"#788a99\" stroke-width=\"1.8\"/><text x=\"200\" y=\"260\" text-anchor=\"middle\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17.06\" fill=\"#293747\">yttre d = 4,0 cm</text><line x1=\"300\" y1=\"65\" x2=\"300\" y2=\"190\" stroke=\"#788a99\" stroke-width=\"1.8\"/><line x1=\"295\" y1=\"65\" x2=\"305\" y2=\"65\" stroke=\"#788a99\" stroke-width=\"1.8\"/><line x1=\"295\" y1=\"190\" x2=\"305\" y2=\"190\" stroke=\"#788a99\" stroke-width=\"1.8\"/><text x=\"0\" y=\"0\" text-anchor=\"middle\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17.06\" fill=\"#293747\"></text><text x=\"315\" y=\"134\" text-anchor=\"start\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"18.2\" fill=\"#293747\">10 cm</text></svg></span>",
     "kgInstruktion": "Aluminiumets densitet är 2,70 g/cm³. Avrunda till hela gram.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Radier: \\(r=\\dfrac{d}{2}\\)</p><p>Höjden är 10 cm och aluminiumets densitet 2,70 g/cm³. Vi söker rörets massa.</p><div class=\"facit-matte\">\\[\\begin{aligned}R&=\\frac{4{,}0}{2}=2{,}0\\ \\mathrm{cm}\\\\r&=\\frac{2{,}0}{2}=1{,}0\\ \\mathrm{cm}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Rörets materialvolym: \\(V=\\pi(R^2-r^2)h\\)</p><p>Hålet innehåller inget aluminium och ska dras bort.</p><div class=\"facit-matte\">\\[V=\\pi(2{,}0^2-1{,}0^2)\\cdot10=30\\pi\\ \\mathrm{cm^3}\\]</div></li><li><p class=\"facit-rubrik\">Massa: \\(m=\\rho V\\)</p><div class=\"facit-matte\">\\[m=2{,}70\\cdot30\\pi\\approx254{,}47\\ \\mathrm g\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(254\\ \\mathrm g\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Radier: \\(r=\\dfrac{d}{2}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}R&=\\frac{4{,}0}{2}=2{,}0\\ \\mathrm{cm}\\\\r&=\\frac{2{,}0}{2}=1{,}0\\ \\mathrm{cm}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Rörets materialvolym: \\(V=\\pi(R^2-r^2)h\\)</p><p>Hålet innehåller inget aluminium och ska dras bort.</p><div class=\"facit-matte\">\\[V=\\pi(2{,}0^2-1{,}0^2)\\cdot10=30\\pi\\ \\mathrm{cm^3}\\]</div></li><li><p class=\"facit-rubrik\">Massa: \\(m=\\rho V\\)</p><div class=\"facit-matte\">\\[m=2{,}70\\cdot30\\pi\\approx254{,}47\\ \\mathrm g\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(254\\ \\mathrm g\\).</p></div>",
     "familj": "Sammansatta och ihåliga föremål",
     "familjNyckel": "densitet__sammansatt_densitet_och_ihaliga_foremal",
     "formaga": [
@@ -35111,7 +35111,7 @@ window.BANK = [
     "typ": "gravitationsfält mellan två kroppar",
     "poang": "(0/2/0)",
     "t": "<p>Två planeter har massorna \\(M_1=5{,}0\\cdot10^{24}\\) kg och \\(M_2=1{,}6\\cdot10^{24}\\) kg. Centrumavståndet är 85 000 km och båda radierna är mindre än 10 000 km. Bortse från andra himlakroppar. Bestäm avståndet från planet 1:s centrum till punkten mellan planeterna där deras gravitationsfält tar ut varandra.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 170\" width=\"460\" height=\"170\" role=\"img\" aria-label=\"Två planeter med massorna 5,0·10²⁴ kg och 1,6·10²⁴ kg och centrumavståndet 85 000 km. Punkten där gravitationsfälten tar ut varandra ligger mellan dem.\" style=\"max-width:100%;height:auto\"><title>Två planeter med massorna 5,0·10²⁴ kg och 1,6·10²⁴ kg och centrumavståndet 85 000 km. Punkten där gravitationsfälten tar ut varandra ligger mellan dem.</title><rect width=\"460\" height=\"170\" fill=\"#fff\"/><rect x=\"0.0\" y=\"0.0\" width=\"460.0\" height=\"170.0\" rx=\"0\" fill=\"#1d2733\" stroke=\"none\" stroke-width=\"0\"/><circle cx=\"70.0\" cy=\"80.0\" r=\"40.0\" fill=\"#5b9bd5\" stroke=\"#cfe6f5\" stroke-width=\"2\"/><circle cx=\"400.0\" cy=\"80.0\" r=\"24.0\" fill=\"#e07a5f\" stroke=\"#f8d3c8\" stroke-width=\"2\"/><text x=\"70.0\" y=\"85.0\" fill=\"#fff\" font-family=\"Arial,sans-serif\" font-size=\"17.42\" text-anchor=\"middle\" font-weight=\"bold\">M₁</text><text x=\"400.0\" y=\"85.0\" fill=\"#fff\" font-family=\"Arial,sans-serif\" font-size=\"16.26\" text-anchor=\"middle\" font-weight=\"bold\">M₂</text><circle cx=\"241.6\" cy=\"80.0\" r=\"5\" fill=\"#f9c74f\" stroke=\"#fff\" stroke-width=\"1.4\"/><text x=\"241.6\" y=\"66.0\" fill=\"#f9c74f\" font-family=\"Arial,sans-serif\" font-size=\"16.26\" text-anchor=\"middle\" font-weight=\"bold\">P</text><line x1=\"70.0\" y1=\"130.0\" x2=\"400.0\" y2=\"130.0\" stroke=\"#cfe6f5\" stroke-width=\"1.5\"/><line x1=\"70.0\" y1=\"124.0\" x2=\"70.0\" y2=\"136.0\" stroke=\"#cfe6f5\" stroke-width=\"1.5\"/><line x1=\"400.0\" y1=\"124.0\" x2=\"400.0\" y2=\"136.0\" stroke=\"#cfe6f5\" stroke-width=\"1.5\"/><text x=\"235.0\" y=\"152.0\" fill=\"#ffffff\" font-family=\"Arial,sans-serif\" font-size=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\">85 000 km</text><line x1=\"70.0\" y1=\"108.0\" x2=\"241.6\" y2=\"108.0\" stroke=\"#f9c74f\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/><text x=\"155.8\" y=\"102.0\" fill=\"#f9c74f\" font-family=\"Arial,sans-serif\" font-size=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\">x = ?</text><text x=\"70.0\" y=\"30.0\" fill=\"#cfe6f5\" font-family=\"Arial,sans-serif\" font-size=\"13.93\" text-anchor=\"middle\" font-weight=\"bold\">5,0·10²⁴ kg</text><text x=\"400.0\" y=\"42.0\" fill=\"#f8d3c8\" font-family=\"Arial,sans-serif\" font-size=\"13.93\" text-anchor=\"middle\" font-weight=\"bold\">1,6·10²⁴ kg</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fälten tar ut varandra: \\(\\dfrac{GM_1}{x^2}=\\dfrac{GM_2}{(d-x)^2}\\)</p><p>Mellan planeterna pekar fälten åt motsatta håll.</p></li><li><p class=\"facit-rubrik\">Ta positiva kvadratrötter och lös ut \\(x\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\frac{d-x}{x}=\\sqrt{\\frac{M_2}{M_1}}\\\\&\\Rightarrow\\  x=\\frac{d}{1+\\sqrt{M_2/M_1}}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(d=85\\,000\\ \\mathrm{km}\\)</p><div class=\"facit-matte\">\\[x=\\frac{85\\,000}{1+\\sqrt{1{,}6/5{,}0}}\\approx54\\,289{,}32\\ \\mathrm{km}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 54 300 km.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fälten tar ut varandra: \\(\\dfrac{GM_1}{x^2}=\\dfrac{GM_2}{(d-x)^2}\\)</p><p>Mellan planeterna pekar fälten åt motsatta håll.</p></li><li><p class=\"facit-rubrik\">Ta positiva kvadratrötter och lös ut \\(x\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\frac{d-x}{x}=\\sqrt{\\frac{M_2}{M_1}}\\\\&\\Rightarrow\\  x=\\frac{d}{1+\\sqrt{M_2/M_1}}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(d=85\\,000\\ \\mathrm{km}\\)</p><div class=\"facit-matte\">\\[x=\\frac{85\\,000}{1+\\sqrt{1{,}6/5{,}0}}\\approx54\\,300\\ \\mathrm{km}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 54 300 km.</p></div>",
     "familj": "Gravitationslagen",
     "formaga": [
       "modellering",
@@ -65209,15 +65209,15 @@ window.BANK = [
     "typ": "vätsketryck från djup",
     "poang": "(1/0/0)",
     "t": "<p>Vattnet i en bassäng står stilla.</p><p>Bestäm tryckökningen från ytan till 1,5 m djup.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vätsketryck: \\(\\Delta p=\\rho gh\\)</p><div class=\"facit-matte\">\\[\\Delta p=1000\\cdot9{,}82\\cdot1{,}5=14\\,730\\ \\mathrm{Pa}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 14 730 Pa, alltså cirka 14,7 kPa.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vätsketryck: \\(\\Delta p=\\rho gh\\)</p><div class=\"facit-matte\">\\[\\Delta p=1000\\cdot9{,}82\\cdot1{,}5=14\\,730\\ \\mathrm{Pa}\\approx14{,}7\\ \\mathrm{kPa}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 14,7 kPa.</p></div>",
     "familj": "Vätsketryck p = ρgh",
     "formaga": [
       "procedur"
     ],
     "familjNyckel": "vatsketryck__vatsketryck_fran_djup",
     "svarstyp": "numeriskt",
-    "rättSvar": 14730,
-    "tolerans": 0,
+    "rättSvar": 14.73,
+    "tolerans": 0.0,
     "självrättning": true,
     "miniräknare": true,
     "geogebra": false,
@@ -65225,7 +65225,7 @@ window.BANK = [
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
-    "svarEnhet": "Pa",
+    "svarEnhet": "kPa",
     "svarFormat": "numeriskt",
     "familjTidigare": [
       "Vätsketryck från djup"
@@ -65735,15 +65735,15 @@ window.BANK = [
     "poang": "(1/0/0)",
     "t": "<p>Vatten står stilla.</p><p>Bestäm tryckökningen från ytan till 2,0 m djup.</p>",
     "kgInstruktion": "Vattnets densitet är 1000 kg/m³.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vätsketryck: \\(\\Delta p=\\rho gh\\)</p><div class=\"facit-matte\">\\[\\Delta p=1000\\cdot9{,}82\\cdot2{,}0=19\\,640\\ \\mathrm{Pa}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 19 640 Pa, alltså cirka 19,6 kPa.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vätsketryck: \\(\\Delta p=\\rho gh\\)</p><div class=\"facit-matte\">\\[\\Delta p=1000\\cdot9{,}82\\cdot2{,}0=19\\,640\\ \\mathrm{Pa}\\approx19{,}6\\ \\mathrm{kPa}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 19,6 kPa.</p></div>",
     "familj": "Vätsketryck p = ρgh",
     "formaga": [
       "procedur"
     ],
     "familjNyckel": "vatsketryck__vatsketryck_fran_djup",
     "svarstyp": "numeriskt",
-    "rättSvar": 19640,
-    "tolerans": 0,
+    "rättSvar": 19.64,
+    "tolerans": 0.0,
     "självrättning": true,
     "miniräknare": true,
     "geogebra": false,
@@ -65751,7 +65751,7 @@ window.BANK = [
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
-    "svarEnhet": "Pa",
+    "svarEnhet": "kPa",
     "svarFormat": "numeriskt",
     "familjTidigare": [
       "Vätsketryck från djup"
@@ -65763,7 +65763,7 @@ window.BANK = [
     "kap": 6,
     "omr": "vatsketryck",
     "t": "<p>En stillastående olja har densiteten 800 kg/m³.</p><p>Bestäm tryckökningen från ytan till 1,0 m djup.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vätsketryck: \\(\\Delta p=\\rho gh\\)</p><div class=\"facit-matte\">\\[\\Delta p=800\\cdot9{,}82\\cdot1{,}0=7\\,856\\ \\mathrm{Pa}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7 856 Pa, alltså cirka 7,9 kPa.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vätsketryck: \\(\\Delta p=\\rho gh\\)</p><div class=\"facit-matte\">\\[\\Delta p=800\\cdot9{,}82\\cdot1{,}0=7\\,856\\ \\mathrm{Pa}\\approx7{,}9\\ \\mathrm{kPa}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7,9 kPa.</p></div>",
     "niva": "E",
     "traningsniva": 1,
     "familj": "Vätsketryck p = ρgh",
@@ -65778,10 +65778,10 @@ window.BANK = [
     ],
     "spel": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 7856,
-    "tolerans": 0,
+    "rättSvar": 7.856,
+    "tolerans": 0.0,
     "självrättning": true,
-    "svarEnhet": "Pa",
+    "svarEnhet": "kPa",
     "svarFormat": "numeriskt",
     "poang": "(1/0/0)",
     "familjTidigare": [
@@ -65795,7 +65795,7 @@ window.BANK = [
     "omr": "vatsketryck",
     "t": "<p>Hur mycket ökar trycket från vattenytan till 0,50 m djup i en sjö?</p>",
     "kgInstruktion": "Vattnets densitet är 1 000 kg/m³.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vätsketryck: \\(\\Delta p=\\rho gh\\)</p><div class=\"facit-matte\">\\[\\Delta p=1\\,000\\cdot9{,}82\\cdot0{,}50=4\\,910\\ \\mathrm{Pa}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 910 Pa, alltså cirka 4,9 kPa.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vätsketryck: \\(\\Delta p=\\rho gh\\)</p><div class=\"facit-matte\">\\[\\Delta p=1\\,000\\cdot9{,}82\\cdot0{,}50=4\\,910\\ \\mathrm{Pa}\\approx4{,}9\\ \\mathrm{kPa}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,9 kPa.</p></div>",
     "niva": "E",
     "traningsniva": 1,
     "familj": "Vätsketryck p = ρgh",
@@ -65810,10 +65810,10 @@ window.BANK = [
     ],
     "spel": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 4910,
-    "tolerans": 0,
+    "rättSvar": 4.91,
+    "tolerans": 0.0,
     "självrättning": true,
-    "svarEnhet": "Pa",
+    "svarEnhet": "kPa",
     "svarFormat": "numeriskt",
     "poang": "(1/0/0)",
     "familjTidigare": [
@@ -65826,7 +65826,7 @@ window.BANK = [
     "kap": 6,
     "omr": "vatsketryck",
     "t": "<p>En vätska har densiteten 1 200 kg/m³.</p><p>Hur mycket ökar trycket från ytan till 0,25 m djup?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vätsketryck: \\(\\Delta p=\\rho gh\\)</p><div class=\"facit-matte\">\\[\\Delta p=1\\,200\\cdot9{,}82\\cdot0{,}25=2\\,946\\ \\mathrm{Pa}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 946 Pa, alltså cirka 2,9 kPa.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vätsketryck: \\(\\Delta p=\\rho gh\\)</p><div class=\"facit-matte\">\\[\\Delta p=1\\,200\\cdot9{,}82\\cdot0{,}25=2\\,946\\ \\mathrm{Pa}\\approx2{,}9\\ \\mathrm{kPa}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,9 kPa.</p></div>",
     "niva": "E",
     "traningsniva": 1,
     "familj": "Vätsketryck p = ρgh",
@@ -65841,10 +65841,10 @@ window.BANK = [
     ],
     "spel": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 2946,
-    "tolerans": 0,
+    "rättSvar": 2.946,
+    "tolerans": 0.0,
     "självrättning": true,
-    "svarEnhet": "Pa",
+    "svarEnhet": "kPa",
     "svarFormat": "numeriskt",
     "poang": "(1/0/0)",
     "familjTidigare": [
@@ -67014,7 +67014,7 @@ window.BANK = [
     "typ": "tryck kraft och area",
     "poang": "(1/0/0)",
     "t": "<p>Trycket på en platta är 20 kPa. Plattans area är 0,035 m². Hur stor är kraften vinkelrätt mot plattan?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Trycket är 20 kPa = 20 000 Pa. Vi söker kraften på ytan som är 0,035 m².</p></li><li><p class=\"facit-rubrik\">Kraft på ytan: \\(p=\\dfrac{F}{A}\\)</p><p>Trycket anger kraften per kvadratmeter. Multiplicera därför trycket med arean.</p><div class=\"facit-matte\">\\[F=pA=20\\,000\\,\\mathrm{Pa}\\cdot 0{,}035\\,\\mathrm{m^2}\\]</div><div class=\"facit-matte\">\\[F=700\\,\\mathrm N\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 700 N.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Trycket är 20 kPa = 20 000 Pa. Sökt: kraften på ytan som är 0,035 m².</p></li><li><p class=\"facit-rubrik\">Kraft på ytan: \\(p=\\dfrac{F}{A}\\)</p><p>Trycket anger kraften per kvadratmeter. Multiplicera därför trycket med arean.</p><div class=\"facit-matte\">\\[F=pA=20\\,000\\,\\mathrm{Pa}\\cdot 0{,}035\\,\\mathrm{m^2}\\]</div><div class=\"facit-matte\">\\[F=700\\,\\mathrm N\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 700 N.</p></div>",
     "familj": "Tryck p = F/A",
     "formaga": [
       "procedur"
@@ -68498,7 +68498,7 @@ window.BANK = [
     "kap": 6,
     "omr": "vatsketryck",
     "t": "<p>Två punkter i en olja med densiteten 800 kg/m³ ligger på djupen 0,50 m och 2,0 m.</p><p>Hur mycket högre är trycket i den djupare punkten?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vätsketryck för höjdskillnaden: \\(\\Delta p=\\rho g\\Delta h\\)</p><div class=\"facit-matte\">\\[\\Delta h=2{,}0-0{,}50=1{,}5\\ \\mathrm{m}\\]</div><div class=\"facit-matte\">\\[\\Delta p=800\\cdot9{,}82\\cdot1{,}5=11\\,784\\ \\mathrm{Pa}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 11 784 Pa, alltså cirka 11,8 kPa.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vätsketryck för höjdskillnaden: \\(\\Delta p=\\rho g\\Delta h\\)</p><div class=\"facit-matte\">\\[\\Delta h=2{,}0-0{,}50=1{,}5\\ \\mathrm{m}\\]</div><div class=\"facit-matte\">\\[\\Delta p=800\\cdot9{,}82\\cdot1{,}5=11\\,784\\ \\mathrm{Pa}\\approx11{,}8\\ \\mathrm{kPa}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 11,8 kPa.</p></div>",
     "niva": "E",
     "traningsniva": 2,
     "familj": "Vätsketryck p = ρgh",
@@ -68513,10 +68513,10 @@ window.BANK = [
     ],
     "spel": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 11784,
-    "tolerans": 0,
+    "rättSvar": 11.784,
+    "tolerans": 0.0,
     "självrättning": true,
-    "svarEnhet": "Pa",
+    "svarEnhet": "kPa",
     "svarFormat": "numeriskt",
     "poang": "(2/0/0)",
     "familjTidigare": [
@@ -74147,7 +74147,7 @@ window.BANK = [
     "poang": "(1/0/0)",
     "t": "<p>En järnkula med volymen 3,0 cm³ hålls helt under vattenytan.</p><p>Hur stor är lyftkraften på kulan?</p>",
     "kgInstruktion": "Vattnets densitet är 998 kg/m³.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Arkimedes princip: \\(F_L=\\rho Vg\\)</p><p>Volymen är 3,0 cm³ = \\(3{,}0\\cdot10^{-6}\\) m³.</p><div class=\"facit-matte\">\\[F_L=998\\cdot3{,}0\\cdot10^{-6}\\cdot9{,}82\\approx0{,}0294\\ \\mathrm{N}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 29,4 mN, alltså 0,0294 N.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Arkimedes princip: \\(F_L=\\rho Vg\\)</p><p>Volymen är 3,0 cm³ = \\(3{,}0\\cdot10^{-6}\\) m³.</p><div class=\"facit-matte\">\\[F_L=998\\cdot3{,}0\\cdot10^{-6}\\cdot9{,}82\\approx0{,}0294\\ \\mathrm{N}=29{,}4\\ \\mathrm{mN}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 29,4 mN.</p></div>",
     "familj": "Lyftkraft och undanträngd volym",
     "formaga": [
       "procedur"
@@ -75842,7 +75842,7 @@ window.BANK = [
     "niva": "C",
     "poang": "(1/2/0)",
     "t": "<p>En vertikal dammlucka är 2,0 m bred. Vatten når 1,5 m upp längs luckan. Lufttrycket är lika på utsidan och ovanför vattenytan. Övertrycket växer linjärt från noll vid ytan.</p><ol type=\"a\"><li>Bestäm övertrycket vid luckans botten.</li><li>Bestäm medeltryckskillnaden över den våta delen av luckan.</li><li>Hur stor är den resulterande kraften på luckan?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vätsketryck: \\(\\Delta p=\\rho gh\\)</p><div class=\"facit-matte\">\\[\\Delta p=998\\cdot9{,}82\\cdot1{,}5\\approx14\\,700\\ \\mathrm{Pa}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 14,7 kPa.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Medeltryckskillnaden: \\(\\Delta p_\\text{medel}=\\dfrac{\\Delta p}{2}\\)</p><p>Vid botten är övertrycket 998 · 9,82 · 1,5 ≈ 14 700 Pa. Det ökar linjärt från noll.</p><div class=\"facit-matte\">\\[\\Delta p_\\text{medel}=\\frac{14\\,700}{2}=7350\\ \\mathrm{Pa}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7,35 kPa.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kraften från en tryckskillnad: \\(F=\\Delta p_\\text{medel}\\cdot A\\)</p><p>Medeltryckskillnaden är hälften av 14 700 Pa, alltså 7350 Pa.</p><div class=\"facit-matte\">\\[A=2{,}0\\cdot1{,}5=3{,}0\\ \\mathrm{m^2}\\]</div><div class=\"facit-matte\">\\[F=7350\\cdot3{,}0=22\\,050\\ \\mathrm{N}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 22 050 N, alltså cirka 22 kN.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vätsketryck: \\(\\Delta p=\\rho gh\\)</p><div class=\"facit-matte\">\\[\\Delta p=998\\cdot9{,}82\\cdot1{,}5\\approx14\\,700\\ \\mathrm{Pa}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 14,7 kPa.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Medeltryckskillnaden: \\(\\Delta p_\\text{medel}=\\dfrac{\\Delta p}{2}\\)</p><p>Vid botten är övertrycket 998 · 9,82 · 1,5 ≈ 14 700 Pa. Det ökar linjärt från noll.</p><div class=\"facit-matte\">\\[\\Delta p_\\text{medel}=\\frac{14\\,700}{2}=7350\\ \\mathrm{Pa}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7,35 kPa.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kraften från en tryckskillnad: \\(F=\\Delta p_\\text{medel}\\cdot A\\)</p><p>Medeltryckskillnaden är hälften av 14 700 Pa, alltså 7350 Pa.</p><div class=\"facit-matte\">\\[A=2{,}0\\cdot1{,}5=3{,}0\\ \\mathrm{m^2}\\]</div><div class=\"facit-matte\">\\[F=7350\\cdot3{,}0=22\\,050\\ \\mathrm{N}\\approx22\\ \\mathrm{kN}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 22 kN.</p></div></div></div>",
     "familj": "Vätsketryck p = ρgh",
     "formaga": [
       "modellering",
@@ -75853,12 +75853,12 @@ window.BANK = [
     "rättSvar": [
       14.70054,
       7.35027,
-      22050.81
+      22.05081
     ],
     "tolerans": [
       0.005,
       0.005,
-      0.5
+      0.0005
     ],
     "självrättning": true,
     "ledtrad": "<p>Övertrycket är noll vid ytan och störst vid botten. Vilket medelvärde har det?</p>",
@@ -75871,7 +75871,7 @@ window.BANK = [
     "svarEnhet": [
       "kPa",
       "kPa",
-      "N"
+      "kN"
     ],
     "svarFormat": [
       "numeriskt",
@@ -75922,7 +75922,7 @@ window.BANK = [
         "etikett": "c",
         "fraga": "Hur stor är den resulterande kraften på luckan?",
         "t": "<p>En vertikal dammlucka är 2,0 m bred. Vatten når 1,5 m upp längs luckan. Lufttrycket är lika på utsidan och ovanför vattenytan. Övertrycket växer linjärt från noll vid ytan.</p><p>Hur stor är den resulterande kraften på luckan?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kraften från en tryckskillnad: \\(F=\\Delta p_\\text{medel}\\cdot A\\)</p><p>Medeltryckskillnaden är hälften av 14 700 Pa, alltså 7350 Pa.</p><div class=\"facit-matte\">\\[A=2{,}0\\cdot1{,}5=3{,}0\\ \\mathrm{m^2}\\]</div><div class=\"facit-matte\">\\[F=7350\\cdot3{,}0=22\\,050\\ \\mathrm{N}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 22 050 N, alltså cirka 22 kN.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kraften från en tryckskillnad: \\(F=\\Delta p_\\text{medel}\\cdot A\\)</p><p>Medeltryckskillnaden är hälften av 14 700 Pa, alltså 7350 Pa.</p><div class=\"facit-matte\">\\[A=2{,}0\\cdot1{,}5=3{,}0\\ \\mathrm{m^2}\\]</div><div class=\"facit-matte\">\\[F=7350\\cdot3{,}0=22\\,050\\ \\mathrm{N}\\approx22\\ \\mathrm{kN}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 22 kN.</p></div>",
         "ledtrad": "<p>Vad är trycket vid ytan och vid luckans nederkant? Vad är medelvärdet, och hur stor yta är våt?</p>",
         "niva": "C",
         "traningsniva": 3,
@@ -75951,7 +75951,7 @@ window.BANK = [
     "omr": "vatsketryck",
     "t": "<p>En punkt ligger 80 cm under ytan i vatten.</p><p>Bestäm tryckökningen från ytan.</p>",
     "kgInstruktion": "Vattnets densitet är 1 000 kg/m³.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vätsketryck: \\(\\Delta p=\\rho gh\\)</p><p>Djupet är 80 cm = 0,80 m.</p><div class=\"facit-matte\">\\[\\Delta p=1\\,000\\cdot9{,}82\\cdot0{,}80=7\\,856\\ \\mathrm{Pa}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7 856 Pa, alltså cirka 7,9 kPa.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vätsketryck: \\(\\Delta p=\\rho gh\\)</p><p>Djupet är 80 cm = 0,80 m.</p><div class=\"facit-matte\">\\[\\Delta p=1\\,000\\cdot9{,}82\\cdot0{,}80=7\\,856\\ \\mathrm{Pa}\\approx7{,}9\\ \\mathrm{kPa}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7,9 kPa.</p></div>",
     "niva": "E",
     "traningsniva": 2,
     "familj": "Vätsketryck p = ρgh",
@@ -75966,10 +75966,10 @@ window.BANK = [
     ],
     "spel": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 7856,
-    "tolerans": 0,
+    "rättSvar": 7.856,
+    "tolerans": 0.0,
     "självrättning": true,
-    "svarEnhet": "Pa",
+    "svarEnhet": "kPa",
     "svarFormat": "numeriskt",
     "poang": "(2/0/0)",
     "familjTidigare": [
@@ -78164,7 +78164,7 @@ window.BANK = [
     "poang": "(0/1/0)",
     "t": "<p>En dryck med massan 0,250 kg och temperaturen 25 °C ska kylas till 5 °C med is vid 0 °C. All is smälter och vattnet får också temperaturen 5 °C. Dryckens specifika värmekapacitet är 4,18 kJ/(kg·K).</p><p>Hur mycket is behövs? Bortse från värmeförluster.</p>",
     "kgInstruktion": "Isens smältvärme är 334 kJ/kg.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Drycken avger: \\(E=cm\\Delta T\\)</p><p>Temperaturen sjunker med 25 − 5 = 20 K.</p><div class=\"facit-matte\">\\[E=4{,}18\\cdot0{,}250\\cdot20=20{,}9\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Isen tar upp: \\(E=l_s m+cm\\Delta T\\)</p><p>Isen smälter, och smältvattnet värms från 0 °C till 5 °C.</p><div class=\"facit-matte\">\\[E=334m+4{,}18\\cdot m\\cdot5=354{,}9m\\]</div></li><li><p class=\"facit-rubrik\">Värmebalans: \\(E_\\text{avgiven}=E_\\text{upptagen}\\), lös ut \\(m\\)</p><div class=\"facit-matte\">\\[m=\\frac{20{,}9}{354{,}9}\\approx0{,}0589\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,059 kg, alltså 59 g.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Drycken avger: \\(E=cm\\Delta T\\)</p><p>Temperaturen sjunker med 25 − 5 = 20 K.</p><div class=\"facit-matte\">\\[E=4{,}18\\cdot0{,}250\\cdot20=20{,}9\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Isen tar upp: \\(E=l_s m+cm\\Delta T\\)</p><p>Isen smälter, och smältvattnet värms från 0 °C till 5 °C.</p><div class=\"facit-matte\">\\[E=334m+4{,}18\\cdot m\\cdot5=354{,}9m\\]</div></li><li><p class=\"facit-rubrik\">Värmebalans: \\(E_\\text{avgiven}=E_\\text{upptagen}\\), lös ut \\(m\\)</p><div class=\"facit-matte\">\\[m=\\frac{20{,}9}{354{,}9}\\approx0{,}0589\\ \\mathrm{kg}\\approx59\\ \\mathrm{g}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 59 g.</p></div>",
     "familj": "Energikedjor och värmebalans med fasövergång",
     "familjNyckel": "fasandring__varmebalans_med_is",
     "formaga": [
@@ -78903,7 +78903,7 @@ window.BANK = [
     "poang": "(1/0/0)",
     "t": "<p>I en vattenkokare värms 0,80 kg vatten från 20 °C till 80 °C på 180 s.</p><p>Vilken medeleffekt överförs till vattnet?</p>",
     "kgInstruktion": "Vattnets specifika värmekapacitet är 4 180 J/(kg·K).",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energi vid temperaturändring: \\(E=cm\\Delta T\\)</p><p>Temperaturen ökar med 80 − 20 = 60 K.</p><div class=\"facit-matte\">\\[E=4\\,180\\cdot0{,}80\\cdot60=200\\,640\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Effekt: \\(P=\\dfrac{E}{t}\\)</p><div class=\"facit-matte\">\\[P=\\frac{200\\,640}{180}\\approx1\\,115\\ \\mathrm{W}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 115 W, alltså cirka 1,1 kW.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energi vid temperaturändring: \\(E=cm\\Delta T\\)</p><p>Temperaturen ökar med 80 − 20 = 60 K.</p><div class=\"facit-matte\">\\[E=4\\,180\\cdot0{,}80\\cdot60=200\\,640\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Effekt: \\(P=\\dfrac{E}{t}\\)</p><div class=\"facit-matte\">\\[P=\\frac{200\\,640}{180}\\approx1\\,115\\ \\mathrm{W}\\approx1{,}1\\ \\mathrm{kW}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,1 kW.</p></div>",
     "familj": "Effekt och verkningsgrad vid uppvärmning",
     "familjNyckel": "varme__effekt_vid_uppvarmning",
     "formaga": [
@@ -78916,11 +78916,11 @@ window.BANK = [
     "geogebra": false,
     "typ": "effekt vid uppvärmning",
     "svarstyp": "numeriskt",
-    "rättSvar": 1114.6666666666667,
-    "tolerans": 0.5,
+    "rättSvar": 1.11466666666667,
+    "tolerans": 0.0005,
     "självrättning": true,
     "svarFormat": "numeriskt",
-    "svarEnhet": "W",
+    "svarEnhet": "kW",
     "familjTidigare": [
       "Effekt vid uppvärmning"
     ],
@@ -85879,7 +85879,7 @@ window.BANK = [
     "niva": "E",
     "poang": "(2/0/0)",
     "t": "<ol type=\"a\"><li>En resistor har resistansen 400 Ω och ansluts till 1,5 V. Hur stor blir strömmen?</li><li>En komponent ska ha strömmen 0,50 A vid spänningen 230 V. Vilken resistans behöver den ha?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ohms lag: \\(I=\\dfrac{U}{R}\\)</p><div class=\"facit-matte\">\\[I=\\frac{1{,}5}{400}=0{,}00375\\ \\mathrm{A}\\]</div><p>0,00375 A = 3,75 mA.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,00375 A, alltså 3,75 mA.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ohms lag: \\(R=\\dfrac{U}{I}\\)</p><div class=\"facit-matte\">\\[R=\\frac{230}{0{,}50}=460\\ \\mathrm{Ω}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(460\\) Ω.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ohms lag: \\(I=\\dfrac{U}{R}\\)</p><div class=\"facit-matte\">\\[I=\\frac{1{,}5}{400}=0{,}00375\\ \\mathrm{A}=3{,}75\\ \\mathrm{mA}\\]</div><p>0,00375 A = 3,75 mA.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,75 mA.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ohms lag: \\(R=\\dfrac{U}{I}\\)</p><div class=\"facit-matte\">\\[R=\\frac{230}{0{,}50}=460\\ \\mathrm{Ω}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(460\\) Ω.</p></div></div></div>",
     "familj": "Ohms lag",
     "formaga": [
       "procedur"
@@ -85887,11 +85887,11 @@ window.BANK = [
     "familjNyckel": "kretsar__ohms_lag",
     "svarstyp": "flera_delar",
     "rättSvar": [
-      0.00375,
+      3.75,
       460
     ],
     "tolerans": [
-      9.375e-05,
+      0.09375,
       11.5
     ],
     "självrättning": [
@@ -85903,7 +85903,7 @@ window.BANK = [
       "numeriskt"
     ],
     "svarEnhet": [
-      "A",
+      "mA",
       "Ω"
     ],
     "svarsstruktur": "ordnad",
@@ -85918,13 +85918,13 @@ window.BANK = [
       {
         "etikett": "a",
         "fraga": "En resistor har resistansen 400 Ω och ansluts till 1,5 V. Hur stor blir strömmen?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ohms lag: \\(I=\\dfrac{U}{R}\\)</p><div class=\"facit-matte\">\\[I=\\frac{1{,}5}{400}=0{,}00375\\ \\mathrm{A}\\]</div><p>0,00375 A = 3,75 mA.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,00375 A, alltså 3,75 mA.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ohms lag: \\(I=\\dfrac{U}{R}\\)</p><div class=\"facit-matte\">\\[I=\\frac{1{,}5}{400}=0{,}00375\\ \\mathrm{A}=3{,}75\\ \\mathrm{mA}\\]</div><p>0,00375 A = 3,75 mA.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,75 mA.</p></div>",
         "svarstyp": "numeriskt",
-        "rättSvar": 0.00375,
+        "rättSvar": 3.75,
         "självrättning": true,
         "svarFormat": "numeriskt",
-        "svarEnhet": "A",
-        "tolerans": 9.375e-05,
+        "svarEnhet": "mA",
+        "tolerans": 0.09375,
         "manuellKomplettering": false,
         "niva": "E",
         "traningsniva": 1,
@@ -89059,7 +89059,7 @@ window.BANK = [
     "poang": "(2/0/0)",
     "t": "<p>En rund koppartråd är 2,5 m lång och har radien 0,50 mm.</p><ol type=\"a\"><li>Bestäm trådens resistans.</li><li>Vilken spänning behövs för att strömmen ska bli 0,15 A?</li></ol>",
     "kgInstruktion": "Kopparns resistivitet är 1,7·10⁻⁸ Ωm.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cirkelns area: \\(A=\\pi r^2\\)</p><p>Radien är 0,50 mm = \\(5{,}0\\cdot10^{-4}\\) m.</p><div class=\"facit-matte\">\\[A=\\pi\\cdot(5{,}0\\cdot10^{-4})^2\\approx7{,}85\\cdot10^{-7}\\ \\mathrm{m^2}\\]</div></li><li><p class=\"facit-rubrik\">Resistans och resistivitet: \\(R=\\dfrac{\\rho l}{A}\\)</p><div class=\"facit-matte\">\\[R=\\frac{1{,}7\\cdot10^{-8}\\cdot2{,}5}{7{,}85\\cdot10^{-7}}\\approx0{,}0541\\ \\mathrm{Ω}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}0541\\) Ω.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ohms lag: \\(U=RI\\)</p><p>Trådens resistans är 0,0541 Ω.</p><div class=\"facit-matte\">\\[U=0{,}0541\\cdot0{,}15\\approx0{,}0081\\ \\mathrm{V}\\]</div><p>0,0081 V = 8,1 mV.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,0081 V, alltså 8,1 mV.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cirkelns area: \\(A=\\pi r^2\\)</p><p>Radien är 0,50 mm = \\(5{,}0\\cdot10^{-4}\\) m.</p><div class=\"facit-matte\">\\[A=\\pi\\cdot(5{,}0\\cdot10^{-4})^2\\approx7{,}85\\cdot10^{-7}\\ \\mathrm{m^2}\\]</div></li><li><p class=\"facit-rubrik\">Resistans och resistivitet: \\(R=\\dfrac{\\rho l}{A}\\)</p><div class=\"facit-matte\">\\[R=\\frac{1{,}7\\cdot10^{-8}\\cdot2{,}5}{7{,}85\\cdot10^{-7}}\\approx0{,}0541\\ \\mathrm{Ω}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}0541\\) Ω.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ohms lag: \\(U=RI\\)</p><p>Trådens resistans är 0,0541 Ω.</p><div class=\"facit-matte\">\\[U=0{,}0541\\cdot0{,}15\\approx0{,}0081\\ \\mathrm{V}=8{,}1\\ \\mathrm{mV}\\]</div><p>0,0081 V = 8,1 mV.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8,1 mV.</p></div></div></div>",
     "familj": "Resistivitet och ledarresistans",
     "formaga": [
       "procedur"
@@ -89068,11 +89068,11 @@ window.BANK = [
     "svarstyp": "flera_delar",
     "rättSvar": [
       0.05411268065124442,
-      0.008116902097686663
+      8.11690209768666
     ],
     "tolerans": [
       0.0013528170162811107,
-      0.00020287500000000004
+      0.202875
     ],
     "självrättning": [
       true,
@@ -89084,7 +89084,7 @@ window.BANK = [
     ],
     "svarEnhet": [
       "Ω",
-      "V"
+      "mV"
     ],
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
@@ -89116,13 +89116,13 @@ window.BANK = [
       {
         "etikett": "b",
         "fraga": "Tråden har resistansen 0,0541 Ω. Vilken spänning behövs för att strömmen ska bli 0,15 A?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ohms lag: \\(U=RI\\)</p><p>Trådens resistans är 0,0541 Ω.</p><div class=\"facit-matte\">\\[U=0{,}0541\\cdot0{,}15\\approx0{,}0081\\ \\mathrm{V}\\]</div><p>0,0081 V = 8,1 mV.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,0081 V, alltså 8,1 mV.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ohms lag: \\(U=RI\\)</p><p>Trådens resistans är 0,0541 Ω.</p><div class=\"facit-matte\">\\[U=0{,}0541\\cdot0{,}15\\approx0{,}0081\\ \\mathrm{V}=8{,}1\\ \\mathrm{mV}\\]</div><p>0,0081 V = 8,1 mV.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8,1 mV.</p></div>",
         "svarstyp": "numeriskt",
-        "rättSvar": 0.008115,
+        "rättSvar": 8.115,
         "självrättning": true,
         "svarFormat": "numeriskt",
-        "svarEnhet": "V",
-        "tolerans": 0.00020287500000000004,
+        "svarEnhet": "mV",
+        "tolerans": 0.202875,
         "manuellKomplettering": false,
         "niva": "E",
         "traningsniva": 1,
@@ -97807,7 +97807,7 @@ window.BANK = [
     "niva": "E",
     "poang": "(1/0/0)",
     "t": "<p>Två resistorer på 47 Ω och 68 Ω seriekopplas till ett batteri på 6,0 V.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"555\" height=\"285\" viewBox=\"0 0 555 285\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Kopplingsschema med givna komponentvärden\"><title>Kopplingsschema med givna komponentvärden</title><line x1=\"65\" y1=\"70\" x2=\"65\" y2=\"131\" stroke=\"#293747\" stroke-width=\"1.8\"/><line x1=\"65\" y1=\"154\" x2=\"65\" y2=\"225\" stroke=\"#293747\" stroke-width=\"1.8\"/><line x1=\"50\" y1=\"132\" x2=\"80\" y2=\"132\" stroke=\"#293747\" stroke-width=\"1.8\"/><line x1=\"56\" y1=\"153\" x2=\"74\" y2=\"153\" stroke=\"#293747\" stroke-width=\"1.8\"/><text x=\"39\" y=\"138\" text-anchor=\"middle\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"18.21\" fill=\"#293747\">+</text><text x=\"39\" y=\"163\" text-anchor=\"middle\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"18.21\" fill=\"#293747\">−</text><text x=\"48\" y=\"111\" text-anchor=\"end\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"18.21\" fill=\"#293747\">6,0 V</text><line x1=\"65\" y1=\"225\" x2=\"445\" y2=\"225\" stroke=\"#293747\" stroke-width=\"1.8\"/><line x1=\"65\" y1=\"70\" x2=\"125\" y2=\"70\" stroke=\"#293747\" stroke-width=\"1.8\"/><line x1=\"125\" y1=\"70\" x2=\"150\" y2=\"70\" stroke=\"#293747\" stroke-width=\"1.8\"/><line x1=\"150\" y1=\"70\" x2=\"158\" y2=\"70\" stroke=\"#293747\" stroke-width=\"1.8\"/><rect x=\"158\" y=\"60\" width=\"60\" height=\"20\" rx=\"0\" fill=\"white\" stroke=\"#293747\" stroke-width=\"2\"/><line x1=\"218\" y1=\"70\" x2=\"227\" y2=\"70\" stroke=\"#293747\" stroke-width=\"1.8\"/><text x=\"188\" y=\"46\" text-anchor=\"middle\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" fill=\"#293747\">47 Ω</text><line x1=\"227\" y1=\"70\" x2=\"315\" y2=\"70\" stroke=\"#293747\" stroke-width=\"1.8\"/><line x1=\"315\" y1=\"70\" x2=\"323\" y2=\"70\" stroke=\"#293747\" stroke-width=\"1.8\"/><rect x=\"323\" y=\"60\" width=\"60\" height=\"20\" rx=\"0\" fill=\"white\" stroke=\"#293747\" stroke-width=\"2\"/><line x1=\"383\" y1=\"70\" x2=\"392\" y2=\"70\" stroke=\"#293747\" stroke-width=\"1.8\"/><text x=\"353\" y=\"46\" text-anchor=\"middle\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" fill=\"#293747\">68 Ω</text><line x1=\"392\" y1=\"70\" x2=\"445\" y2=\"70\" stroke=\"#293747\" stroke-width=\"1.8\"/><line x1=\"445\" y1=\"70\" x2=\"445\" y2=\"225\" stroke=\"#293747\" stroke-width=\"1.8\"/></svg></span>\n<ol type=\"a\"><li>Vilken ersättningsresistans får kopplingen?</li><li>Hur stor ström går genom kretsen?</li>\n<li>Går det olika stor ström genom de två resistorerna?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Seriekoppling: \\(R=R_1+R_2\\)</p><div class=\"facit-matte\">\\[R=47+68=115\\ \\mathrm{Ω}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 115 Ω.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ohms lag: \\(I=\\dfrac{U}{R}\\)</p><p>Ersättningsresistansen är 115 Ω.</p><div class=\"facit-matte\">\\[I=\\frac{6{,}0}{115}\\approx0{,}052\\ \\mathrm{A}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,052 A, alltså 52 mA.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I en seriekrets går samma ström \\(I\\) genom alla delar</p><p>Strömmen har bara en väg att gå. Därför är den lika stor genom båda resistorerna.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, strömmen är lika stor genom båda.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Seriekoppling: \\(R=R_1+R_2\\)</p><div class=\"facit-matte\">\\[R=47+68=115\\ \\mathrm{Ω}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 115 Ω.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ohms lag: \\(I=\\dfrac{U}{R}\\)</p><p>Ersättningsresistansen är 115 Ω.</p><div class=\"facit-matte\">\\[I=\\frac{6{,}0}{115}\\approx0{,}052\\ \\mathrm{A}=52\\ \\mathrm{mA}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 52 mA.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I en seriekrets går samma ström \\(I\\) genom alla delar</p><p>Strömmen har bara en väg att gå. Därför är den lika stor genom båda resistorerna.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, strömmen är lika stor genom båda.</p></div></div></div>",
     "familj": "Ersättningsresistans och ström i serie",
     "formaga": [
       "procedur"
@@ -97816,12 +97816,12 @@ window.BANK = [
     "svarstyp": "flera_delar",
     "rättSvar": [
       115,
-      0.05217391304347826,
+      52.1739130434783,
       "Nej, samma ström går genom båda."
     ],
     "tolerans": [
       0.5,
-      0.001,
+      1.0,
       null
     ],
     "självrättning": [
@@ -97836,7 +97836,7 @@ window.BANK = [
     ],
     "svarEnhet": [
       "Ω",
-      "A",
+      "mA",
       null
     ],
     "svarsstruktur": "ordnad",
@@ -97861,7 +97861,7 @@ window.BANK = [
       {
         "etikett": "b",
         "fraga": "Hur stor ström går genom kretsen?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ohms lag: \\(I=\\dfrac{U}{R}\\)</p><p>Ersättningsresistansen är 115 Ω.</p><div class=\"facit-matte\">\\[I=\\frac{6{,}0}{115}\\approx0{,}052\\ \\mathrm{A}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,052 A, alltså 52 mA.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ohms lag: \\(I=\\dfrac{U}{R}\\)</p><p>Ersättningsresistansen är 115 Ω.</p><div class=\"facit-matte\">\\[I=\\frac{6{,}0}{115}\\approx0{,}052\\ \\mathrm{A}=52\\ \\mathrm{mA}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 52 mA.</p></div>",
         "ledtrad": "<p>Vilken spänning ligger över hela kopplingen, och hur stor är dess resistans?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
@@ -99321,7 +99321,7 @@ window.BANK = [
     "niva": "E",
     "poang": "(1/0/0)",
     "t": "<p>Två resistorer, 220 Ω och 330 Ω, seriekopplas till ett batteri på 9,0 V.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"555\" height=\"285\" viewBox=\"0 0 555 285\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Kopplingsschema med givna komponentvärden\"><title>Kopplingsschema med givna komponentvärden</title><line x1=\"65\" y1=\"70\" x2=\"65\" y2=\"131\" stroke=\"#293747\" stroke-width=\"1.8\"/><line x1=\"65\" y1=\"154\" x2=\"65\" y2=\"225\" stroke=\"#293747\" stroke-width=\"1.8\"/><line x1=\"50\" y1=\"132\" x2=\"80\" y2=\"132\" stroke=\"#293747\" stroke-width=\"1.8\"/><line x1=\"56\" y1=\"153\" x2=\"74\" y2=\"153\" stroke=\"#293747\" stroke-width=\"1.8\"/><text x=\"39\" y=\"138\" text-anchor=\"middle\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"18.21\" fill=\"#293747\">+</text><text x=\"39\" y=\"163\" text-anchor=\"middle\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"18.21\" fill=\"#293747\">−</text><text x=\"48\" y=\"111\" text-anchor=\"end\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"18.21\" fill=\"#293747\">9,0 V</text><line x1=\"65\" y1=\"225\" x2=\"445\" y2=\"225\" stroke=\"#293747\" stroke-width=\"1.8\"/><line x1=\"65\" y1=\"70\" x2=\"125\" y2=\"70\" stroke=\"#293747\" stroke-width=\"1.8\"/><line x1=\"125\" y1=\"70\" x2=\"150\" y2=\"70\" stroke=\"#293747\" stroke-width=\"1.8\"/><line x1=\"150\" y1=\"70\" x2=\"158\" y2=\"70\" stroke=\"#293747\" stroke-width=\"1.8\"/><rect x=\"158\" y=\"60\" width=\"60\" height=\"20\" rx=\"0\" fill=\"white\" stroke=\"#293747\" stroke-width=\"2\"/><line x1=\"218\" y1=\"70\" x2=\"227\" y2=\"70\" stroke=\"#293747\" stroke-width=\"1.8\"/><text x=\"188\" y=\"46\" text-anchor=\"middle\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" fill=\"#293747\">220 Ω</text><line x1=\"227\" y1=\"70\" x2=\"315\" y2=\"70\" stroke=\"#293747\" stroke-width=\"1.8\"/><line x1=\"315\" y1=\"70\" x2=\"323\" y2=\"70\" stroke=\"#293747\" stroke-width=\"1.8\"/><rect x=\"323\" y=\"60\" width=\"60\" height=\"20\" rx=\"0\" fill=\"white\" stroke=\"#293747\" stroke-width=\"2\"/><line x1=\"383\" y1=\"70\" x2=\"392\" y2=\"70\" stroke=\"#293747\" stroke-width=\"1.8\"/><text x=\"353\" y=\"46\" text-anchor=\"middle\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" fill=\"#293747\">330 Ω</text><line x1=\"392\" y1=\"70\" x2=\"445\" y2=\"70\" stroke=\"#293747\" stroke-width=\"1.8\"/><line x1=\"445\" y1=\"70\" x2=\"445\" y2=\"225\" stroke=\"#293747\" stroke-width=\"1.8\"/></svg></span>\n<ol type=\"a\"><li>Bestäm ersättningsresistansen.</li><li>Hur stor ström går genom kretsen?</li>\n<li>Vilken spänning ligger över varje resistor?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Seriekoppling: \\(R=R_1+R_2\\)</p><div class=\"facit-matte\">\\[R=220+330=550\\ \\mathrm{Ω}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(550\\ \\Omega\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ohms lag: \\(I=\\dfrac{U}{R}\\)</p><p>Ersättningsresistansen är 550 Ω.</p><div class=\"facit-matte\">\\[I=\\frac{9{,}0}{550}\\approx0{,}01636\\ \\mathrm{A}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,0164 A, alltså 16,4 mA.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ohms lag: \\(U=RI\\) för varje resistor</p><p>Samma ström, 0,01636 A, går genom båda resistorerna.</p><div class=\"facit-matte\">\\[U_1=220\\cdot0{,}01636\\approx3{,}6\\ \\mathrm{V}\\]</div><div class=\"facit-matte\">\\[U_2=330\\cdot0{,}01636\\approx5{,}4\\ \\mathrm{V}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,6 V över resistorn på 220 Ω och 5,4 V över resistorn på 330 Ω.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Seriekoppling: \\(R=R_1+R_2\\)</p><div class=\"facit-matte\">\\[R=220+330=550\\ \\mathrm{Ω}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(550\\ \\Omega\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ohms lag: \\(I=\\dfrac{U}{R}\\)</p><p>Ersättningsresistansen är 550 Ω.</p><div class=\"facit-matte\">\\[I=\\frac{9{,}0}{550}\\approx0{,}01636\\ \\mathrm{A}\\approx16{,}4\\ \\mathrm{mA}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 16,4 mA.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ohms lag: \\(U=RI\\) för varje resistor</p><p>Samma ström, 0,01636 A, går genom båda resistorerna.</p><div class=\"facit-matte\">\\[U_1=220\\cdot0{,}01636\\approx3{,}6\\ \\mathrm{V}\\]</div><div class=\"facit-matte\">\\[U_2=330\\cdot0{,}01636\\approx5{,}4\\ \\mathrm{V}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,6 V över resistorn på 220 Ω och 5,4 V över resistorn på 330 Ω.</p></div></div></div>",
     "familj": "Ersättningsresistans och ström i serie",
     "formaga": [
       "procedur"
@@ -99330,7 +99330,7 @@ window.BANK = [
     "svarstyp": "flera_delar",
     "rättSvar": [
       550,
-      0.016363636363636365,
+      16.3636363636364,
       [
         3.6,
         5.4
@@ -99338,7 +99338,7 @@ window.BANK = [
     ],
     "tolerans": [
       0.5,
-      0.001,
+      1.0,
       0.05
     ],
     "självrättning": [
@@ -99353,7 +99353,7 @@ window.BANK = [
     ],
     "svarEnhet": [
       "Ω",
-      "A",
+      "mA",
       "V"
     ],
     "svarsstruktur": "ordnad",
@@ -99378,7 +99378,7 @@ window.BANK = [
       {
         "etikett": "b",
         "fraga": "Hur stor ström går genom kretsen?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ohms lag: \\(I=\\dfrac{U}{R}\\)</p><p>Ersättningsresistansen är 550 Ω.</p><div class=\"facit-matte\">\\[I=\\frac{9{,}0}{550}\\approx0{,}01636\\ \\mathrm{A}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,0164 A, alltså 16,4 mA.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ohms lag: \\(I=\\dfrac{U}{R}\\)</p><p>Ersättningsresistansen är 550 Ω.</p><div class=\"facit-matte\">\\[I=\\frac{9{,}0}{550}\\approx0{,}01636\\ \\mathrm{A}\\approx16{,}4\\ \\mathrm{mA}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 16,4 mA.</p></div>",
         "ledtrad": "<p>Hela spänningen 9,0 V ligger över båda resistorerna tillsammans. Vilken resistans ska du räkna med?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
@@ -118513,21 +118513,21 @@ window.BANK = [
     "niva": "E",
     "poang": "(1/0/0)",
     "t": "<p>Utan skyddsskärm är dosen per timme 70 µSv. Skärmen släpper igenom 40 % av strålningen. Hur länge tar det att få dosen 12,6 µSv bakom skärmen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dosen per timme bakom skärmen</p><p>Andelen 40 % är 0,40 i decimalform.</p><div class=\"facit-matte\">\\[\\dot H=0{,}40\\cdot70=28\\ \\mathrm{μSv/h}\\]</div></li><li><p class=\"facit-rubrik\">Dos: \\(H=\\dot H\\cdot t\\), lös ut \\(t\\)</p><div class=\"facit-matte\">\\[t=\\frac{12{,}6}{28}=0{,}45\\ \\mathrm{h}\\]</div><p>Det är 0,45 · 60 = 27 minuter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,45 timmar, alltså 27 minuter.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dosen per timme bakom skärmen</p><p>Andelen 40 % är 0,40 i decimalform.</p><div class=\"facit-matte\">\\[\\dot H=0{,}40\\cdot70=28\\ \\mathrm{μSv/h}\\]</div></li><li><p class=\"facit-rubrik\">Dos: \\(H=\\dot H\\cdot t\\), lös ut \\(t\\)</p><div class=\"facit-matte\">\\[t=\\frac{12{,}6}{28}=0{,}45\\ \\mathrm{h}=27\\ \\mathrm{min}\\]</div><p>Det är 0,45 · 60 = 27 minuter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 27 minuter.</p></div>",
     "familj": "Dosrat, avstånd och strålskydd",
     "formaga": [
       "procedur"
     ],
     "familjNyckel": "stralning__absorberad_och_ekvivalent_dos",
     "svarstyp": "numeriskt",
-    "rättSvar": 0.45,
-    "tolerans": 0.011250000000000001,
+    "rättSvar": 27.0,
+    "tolerans": 0.675,
     "självrättning": true,
     "miniräknare": true,
     "geogebra": false,
     "ledtrad": "<p>Hur stor är dosen per timme bakom skärmen?</p>",
     "svarFormat": "numeriskt",
-    "svarEnhet": "h",
+    "svarEnhet": "min",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -120556,7 +120556,7 @@ window.BANK = [
     "kap": 5,
     "omr": "effekt",
     "t": "<p>En maskin uträttar arbetet 18 kJ på 30 s. Hur stor är medeleffekten?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Maskinen uträttar arbetet 18 kJ = 18 000 J på 30 s. Vi söker medeleffekten.</p></li><li><p class=\"facit-rubrik\">Medeleffekt: \\(P=\\dfrac{W}{t}\\)</p><p>Dela arbetet med tiden för att få antalet joule per sekund. En joule per sekund är en watt.</p><div class=\"facit-matte\">\\[P=\\frac{18\\,000\\,\\mathrm J}{30\\,\\mathrm s}=600\\,\\mathrm W\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 600 W.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Maskinen uträttar arbetet 18 kJ = 18 000 J på 30 s. Sökt: medeleffekten.</p></li><li><p class=\"facit-rubrik\">Medeleffekt: \\(P=\\dfrac{W}{t}\\)</p><p>Dela arbetet med tiden för att få antalet joule per sekund. En joule per sekund är en watt.</p><div class=\"facit-matte\">\\[P=\\frac{18\\,000\\,\\mathrm J}{30\\,\\mathrm s}=600\\,\\mathrm W\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 600 W.</p></div>",
     "niva": "E",
     "traningsniva": 2,
     "familj": "Effekt P = W/t",
@@ -120618,7 +120618,7 @@ window.BANK = [
     "kap": 5,
     "omr": "effekt",
     "t": "<p>En maskin har den konstanta effekten 400 W. Hur lång tid tar det att utföra 12 kJ arbete?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Arbetet är 12 kJ = 12 000 J. Vi söker tiden vid effekten 400 W.</p></li><li><p class=\"facit-rubrik\">Tid för arbetet: \\(P=\\dfrac{W}{t}\\)</p><p>Maskinen uträttar 400 J arbete varje sekund. Dela arbetet med effekten för att få tiden.</p><div class=\"facit-matte\">\\[t=\\frac WP=\\frac{12\\,000\\,\\mathrm J}{400\\,\\mathrm W}=30\\,\\mathrm s\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 30 s.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Arbetet är 12 kJ = 12 000 J. Sökt: tiden vid effekten 400 W.</p></li><li><p class=\"facit-rubrik\">Tid för arbetet: \\(P=\\dfrac{W}{t}\\)</p><p>Maskinen uträttar 400 J arbete varje sekund. Dela arbetet med effekten för att få tiden.</p><div class=\"facit-matte\">\\[t=\\frac WP=\\frac{12\\,000\\,\\mathrm J}{400\\,\\mathrm W}=30\\,\\mathrm s\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 30 s.</p></div>",
     "niva": "E",
     "traningsniva": 2,
     "familj": "Effekt P = W/t",
@@ -121503,14 +121503,14 @@ window.BANK = [
     "poang": "(0/1/0)",
     "t": "<p>Ett kopparrör är 10,0 m långt. Innerdiametern är 3,00 cm och ytterdiametern 5,00 cm.</p><div class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"500\" height=\"280\" viewBox=\"0 0 500 280\" role=\"img\" aria-label=\"Kopparrörets cirkulära tvärsnitt med ytterdiametern 5,00 cm och innerdiametern 3,00 cm\"><rect width=\"500\" height=\"280\" fill=\"#fff\"/><circle cx=\"250\" cy=\"120\" r=\"90\" fill=\"#f2d8be\" stroke=\"#8e5f39\" stroke-width=\"2\"/><circle cx=\"250\" cy=\"120\" r=\"54\" fill=\"#fff\" stroke=\"#8e5f39\" stroke-width=\"2\"/><path d=\"M160 120 V24 M340 120 V24 M160 24 H340 M196 120 H304\" fill=\"none\" stroke=\"#305777\" stroke-width=\"2\"/><text x=\"250\" y=\"18\" text-anchor=\"middle\" font-size=\"18\" fill=\"#243747\">5,00 cm</text><text x=\"250\" y=\"148\" text-anchor=\"middle\" font-size=\"18\" fill=\"#243747\">3,00 cm</text><text x=\"250\" y=\"258\" text-anchor=\"middle\" font-size=\"17\" fill=\"#243747\">Tvärsnitt: koppar i den färgade ringen</text></svg></div><p>Bestäm resistansen längs röret.</p>",
     "kgInstruktion": "Kopparns resistivitet är 1,7·10⁻⁸ Ωm.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tvärsnittsarean: \\(A=\\pi r_\\text{ytter}^2-\\pi r_\\text{inner}^2\\)</p><p>Strömmen går bara genom kopparn, inte genom hålet. Radierna är 0,0250 m och 0,0150 m.</p><div class=\"facit-matte\">\\[A=\\pi\\cdot0{,}0250^2-\\pi\\cdot0{,}0150^2\\approx1{,}257\\cdot10^{-3}\\ \\mathrm{m^2}\\]</div></li><li><p class=\"facit-rubrik\">Resistans och resistivitet: \\(R=\\dfrac{\\rho l}{A}\\)</p><div class=\"facit-matte\">\\[R=\\frac{1{,}7\\cdot10^{-8}\\cdot10{,}0}{1{,}257\\cdot10^{-3}}\\approx1{,}35\\cdot10^{-4}\\ \\mathrm{Ω}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,000135 Ω, alltså 0,135 mΩ.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tvärsnittsarean: \\(A=\\pi r_\\text{ytter}^2-\\pi r_\\text{inner}^2\\)</p><p>Strömmen går bara genom kopparn, inte genom hålet. Radierna är 0,0250 m och 0,0150 m.</p><div class=\"facit-matte\">\\[A=\\pi\\cdot0{,}0250^2-\\pi\\cdot0{,}0150^2\\approx1{,}257\\cdot10^{-3}\\ \\mathrm{m^2}\\]</div></li><li><p class=\"facit-rubrik\">Resistans och resistivitet: \\(R=\\dfrac{\\rho l}{A}\\)</p><div class=\"facit-matte\">\\[R=\\frac{1{,}7\\cdot10^{-8}\\cdot10{,}0}{1{,}257\\cdot10^{-3}}\\approx1{,}35\\cdot10^{-4}\\ \\mathrm{Ω}=0{,}135\\ \\mathrm{mΩ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,135 mΩ.</p></div>",
     "id": "8.422",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Resistivitet och ledarresistans",
     "svarstyp": "numeriskt",
-    "rättSvar": 0.000135281701628111,
-    "tolerans": 5.1e-06,
+    "rättSvar": 0.135281701628111,
+    "tolerans": 0.0051,
     "självrättning": true,
     "formaga": [
       "problemlösning",
@@ -121519,7 +121519,7 @@ window.BANK = [
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Hur stor area har den stora cirkeln? Hur mycket försvinner i hålet?</p>",
     "traningsniva": 3,
-    "svarEnhet": "Ω",
+    "svarEnhet": "mΩ",
     "familjNyckel": "kretsar__resistivitet_och_ledarresistans",
     "arbetsinsats": 2,
     "spel": true,
@@ -121703,14 +121703,14 @@ window.BANK = [
     "poang": "(1/0/0)",
     "t": "<p>En koppartråd är 20 cm lång och har diametern 1,0 mm. Strömmen är 3,0 A.</p><p>Hur stor är spänningen över tråden?</p>",
     "kgInstruktion": "Kopparns resistivitet är 1,7·10⁻⁸ Ωm.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cirkelns area: \\(A=\\pi r^2\\)</p><p>Radien är halva diametern, 0,50 mm = \\(5{,}0\\cdot10^{-4}\\) m.</p><div class=\"facit-matte\">\\[A=\\pi\\cdot(5{,}0\\cdot10^{-4})^2\\approx7{,}85\\cdot10^{-7}\\ \\mathrm{m^2}\\]</div></li><li><p class=\"facit-rubrik\">Resistans och resistivitet: \\(R=\\dfrac{\\rho l}{A}\\)</p><div class=\"facit-matte\">\\[R=\\frac{1{,}7\\cdot10^{-8}\\cdot0{,}20}{7{,}85\\cdot10^{-7}}\\approx0{,}00433\\ \\mathrm{Ω}\\]</div></li><li><p class=\"facit-rubrik\">Ohms lag: \\(U=RI\\)</p><div class=\"facit-matte\">\\[U=0{,}00433\\cdot3{,}0\\approx0{,}013\\ \\mathrm{V}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,013 V, alltså 13 mV.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cirkelns area: \\(A=\\pi r^2\\)</p><p>Radien är halva diametern, 0,50 mm = \\(5{,}0\\cdot10^{-4}\\) m.</p><div class=\"facit-matte\">\\[A=\\pi\\cdot(5{,}0\\cdot10^{-4})^2\\approx7{,}85\\cdot10^{-7}\\ \\mathrm{m^2}\\]</div></li><li><p class=\"facit-rubrik\">Resistans och resistivitet: \\(R=\\dfrac{\\rho l}{A}\\)</p><div class=\"facit-matte\">\\[R=\\frac{1{,}7\\cdot10^{-8}\\cdot0{,}20}{7{,}85\\cdot10^{-7}}\\approx0{,}00433\\ \\mathrm{Ω}\\]</div></li><li><p class=\"facit-rubrik\">Ohms lag: \\(U=RI\\)</p><div class=\"facit-matte\">\\[U=0{,}00433\\cdot3{,}0\\approx0{,}013\\ \\mathrm{V}=13\\ \\mathrm{mV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 13 mV.</p></div>",
     "id": "8.427",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Resistivitet och ledarresistans",
     "svarstyp": "numeriskt",
-    "rättSvar": 0.012987043356298661,
-    "tolerans": 0.00032467608390746657,
+    "rättSvar": 12.9870433562987,
+    "tolerans": 0.324676083907467,
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -121718,7 +121718,7 @@ window.BANK = [
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Hur stor är trådens area? Vilken resistans har tråden, och vilken spänning driver då 3,0 A?</p>",
     "traningsniva": 2,
-    "svarEnhet": "V",
+    "svarEnhet": "mV",
     "familjNyckel": "kretsar__resistivitet_och_ledarresistans",
     "arbetsinsats": 1,
     "spel": true,
@@ -121843,14 +121843,14 @@ window.BANK = [
     "poang": "(1/0/0)",
     "t": "<p>En fågel sitter med fötterna 2,0 cm isär på en aluminiumledning med diametern 2,0 cm. Strömmen i ledningen är 150 A.</p><p>Hur stor är spänningen mellan fågelns fötter?</p>",
     "kgInstruktion": "Aluminiumets resistivitet är 2,7·10⁻⁸ Ωm.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cirkelns area: \\(A=\\pi r^2\\)</p><p>Ledningens radie är 1,0 cm = 0,010 m.</p><div class=\"facit-matte\">\\[A=\\pi\\cdot0{,}010^2\\approx3{,}14\\cdot10^{-4}\\ \\mathrm{m^2}\\]</div></li><li><p class=\"facit-rubrik\">Resistans och resistivitet: \\(R=\\dfrac{\\rho l}{A}\\)</p><p>Räkna på biten mellan fötterna. Den är 2,0 cm = 0,020 m lång.</p><div class=\"facit-matte\">\\[R=\\frac{2{,}7\\cdot10^{-8}\\cdot0{,}020}{3{,}14\\cdot10^{-4}}\\approx1{,}72\\cdot10^{-6}\\ \\mathrm{Ω}\\]</div></li><li><p class=\"facit-rubrik\">Ohms lag: \\(U=RI\\)</p><div class=\"facit-matte\">\\[U=1{,}72\\cdot10^{-6}\\cdot150\\approx2{,}58\\cdot10^{-4}\\ \\mathrm{V}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,58 · 10⁻⁴ V, alltså 0,258 mV.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cirkelns area: \\(A=\\pi r^2\\)</p><p>Ledningens radie är 1,0 cm = 0,010 m.</p><div class=\"facit-matte\">\\[A=\\pi\\cdot0{,}010^2\\approx3{,}14\\cdot10^{-4}\\ \\mathrm{m^2}\\]</div></li><li><p class=\"facit-rubrik\">Resistans och resistivitet: \\(R=\\dfrac{\\rho l}{A}\\)</p><p>Räkna på biten mellan fötterna. Den är 2,0 cm = 0,020 m lång.</p><div class=\"facit-matte\">\\[R=\\frac{2{,}7\\cdot10^{-8}\\cdot0{,}020}{3{,}14\\cdot10^{-4}}\\approx1{,}72\\cdot10^{-6}\\ \\mathrm{Ω}\\]</div></li><li><p class=\"facit-rubrik\">Ohms lag: \\(U=RI\\)</p><div class=\"facit-matte\">\\[U=1{,}72\\cdot10^{-6}\\cdot150\\approx2{,}58\\cdot10^{-4}\\ \\mathrm{V}=0{,}258\\ \\mathrm{mV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,258 mV.</p></div>",
     "id": "8.432",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Resistivitet och ledarresistans",
     "svarstyp": "numeriskt",
-    "rättSvar": 0.00025783100780887044,
-    "tolerans": 6.445775195221762e-06,
+    "rättSvar": 0.25783100780887,
+    "tolerans": 0.00644577519522176,
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -121858,7 +121858,7 @@ window.BANK = [
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Hur stor resistans har ledningsbiten mellan fötterna?</p>",
     "traningsniva": 2,
-    "svarEnhet": "V",
+    "svarEnhet": "mV",
     "familjNyckel": "kretsar__resistivitet_och_ledarresistans",
     "arbetsinsats": 2,
     "spel": true,
@@ -122020,7 +122020,7 @@ window.BANK = [
     "poang": "(1/1/0)",
     "t": "<p>En kabel består av 5,0 m koppar följt av 5,0 m aluminium. Båda delarna har diametern 1,4 mm. Spänningen över hela kabeln är 95 mV.</p><ol type=\"a\"><li>Bestäm kabelns resistans.</li><li>Hur stor spänning ligger över aluminiumdelen?</li></ol>",
     "kgInstruktion": "Resistiviteten är 1,7·10⁻⁸ Ωm för koppar och 2,7·10⁻⁸ Ωm för aluminium.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cirkelns area: \\(A=\\pi r^2\\)</p><p>Radien är halva diametern, 0,70 mm = \\(7{,}0\\cdot10^{-4}\\) m.</p><div class=\"facit-matte\">\\[A=\\pi\\cdot(7{,}0\\cdot10^{-4})^2\\approx1{,}54\\cdot10^{-6}\\ \\mathrm{m^2}\\]</div></li><li><p class=\"facit-rubrik\">Resistans och resistivitet: \\(R=\\dfrac{\\rho l}{A}\\)</p><p>Koppardelen:</p><div class=\"facit-matte\">\\[R=\\frac{1{,}7\\cdot10^{-8}\\cdot5{,}0}{1{,}54\\cdot10^{-6}}\\approx0{,}0552\\ \\mathrm{Ω}\\]</div><p>Aluminiumdelen:</p><div class=\"facit-matte\">\\[R=\\frac{2{,}7\\cdot10^{-8}\\cdot5{,}0}{1{,}54\\cdot10^{-6}}\\approx0{,}0877\\ \\mathrm{Ω}\\]</div></li><li><p class=\"facit-rubrik\">Seriekoppling: \\(R=R_1+R_2\\)</p><div class=\"facit-matte\">\\[R=0{,}0552+0{,}0877\\approx0{,}143\\ \\mathrm{Ω}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}143\\) Ω.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ohms lag: \\(I=\\dfrac{U}{R}\\) för hela kabeln</p><p>Koppardelen har resistansen 0,0552 Ω och aluminiumdelen 0,0877 Ω. Spänningen är 95 mV = 0,095 V.</p><div class=\"facit-matte\">\\[I=\\frac{0{,}095}{0{,}0552+0{,}0877}\\approx0{,}665\\ \\mathrm{A}\\]</div></li><li><p class=\"facit-rubrik\">Ohms lag: \\(U=RI\\) för aluminiumdelen</p><p>Strömmen är lika stor i hela kabeln.</p><div class=\"facit-matte\">\\[U=0{,}0877\\cdot0{,}665\\approx0{,}0583\\ \\mathrm{V}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,0583 V, alltså 58,3 mV.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cirkelns area: \\(A=\\pi r^2\\)</p><p>Radien är halva diametern, 0,70 mm = \\(7{,}0\\cdot10^{-4}\\) m.</p><div class=\"facit-matte\">\\[A=\\pi\\cdot(7{,}0\\cdot10^{-4})^2\\approx1{,}54\\cdot10^{-6}\\ \\mathrm{m^2}\\]</div></li><li><p class=\"facit-rubrik\">Resistans och resistivitet: \\(R=\\dfrac{\\rho l}{A}\\)</p><p>Koppardelen:</p><div class=\"facit-matte\">\\[R=\\frac{1{,}7\\cdot10^{-8}\\cdot5{,}0}{1{,}54\\cdot10^{-6}}\\approx0{,}0552\\ \\mathrm{Ω}\\]</div><p>Aluminiumdelen:</p><div class=\"facit-matte\">\\[R=\\frac{2{,}7\\cdot10^{-8}\\cdot5{,}0}{1{,}54\\cdot10^{-6}}\\approx0{,}0877\\ \\mathrm{Ω}\\]</div></li><li><p class=\"facit-rubrik\">Seriekoppling: \\(R=R_1+R_2\\)</p><div class=\"facit-matte\">\\[R=0{,}0552+0{,}0877\\approx0{,}143\\ \\mathrm{Ω}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}143\\) Ω.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ohms lag: \\(I=\\dfrac{U}{R}\\) för hela kabeln</p><p>Koppardelen har resistansen 0,0552 Ω och aluminiumdelen 0,0877 Ω. Spänningen är 95 mV = 0,095 V.</p><div class=\"facit-matte\">\\[I=\\frac{0{,}095}{0{,}0552+0{,}0877}\\approx0{,}665\\ \\mathrm{A}\\]</div></li><li><p class=\"facit-rubrik\">Ohms lag: \\(U=RI\\) för aluminiumdelen</p><p>Strömmen är lika stor i hela kabeln.</p><div class=\"facit-matte\">\\[U=0{,}0877\\cdot0{,}665\\approx0{,}0583\\ \\mathrm{V}=58{,}3\\ \\mathrm{mV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 58,3 mV.</p></div></div></div>",
     "id": "8.436",
     "miniräknare": true,
     "geogebra": false,
@@ -122028,11 +122028,11 @@ window.BANK = [
     "svarstyp": "flera_delar",
     "rättSvar": [
       0.14291464277639582,
-      0.058295454545454546
+      58.2954545454545
     ],
     "tolerans": [
       0.0035728660694098954,
-      0.0014575752274317705
+      1.45757522743177
     ],
     "självrättning": [
       true,
@@ -122053,7 +122053,7 @@ window.BANK = [
     ],
     "svarEnhet": [
       "Ω",
-      "V"
+      "mV"
     ],
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>En kabel består av 5,0 m koppar följt av 5,0 m aluminium. Båda delarna har diametern 1,4 mm. Spänningen över hela kabeln är 95 mV.</p>",
@@ -122080,13 +122080,13 @@ window.BANK = [
       {
         "etikett": "b",
         "fraga": "Koppardelen har resistansen 0,0552 Ω och aluminiumdelen 0,0877 Ω. Hur stor är spänningen över aluminiumdelen?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ohms lag: \\(I=\\dfrac{U}{R}\\) för hela kabeln</p><p>Koppardelen har resistansen 0,0552 Ω och aluminiumdelen 0,0877 Ω. Spänningen är 95 mV = 0,095 V.</p><div class=\"facit-matte\">\\[I=\\frac{0{,}095}{0{,}0552+0{,}0877}\\approx0{,}665\\ \\mathrm{A}\\]</div></li><li><p class=\"facit-rubrik\">Ohms lag: \\(U=RI\\) för aluminiumdelen</p><p>Strömmen är lika stor i hela kabeln.</p><div class=\"facit-matte\">\\[U=0{,}0877\\cdot0{,}665\\approx0{,}0583\\ \\mathrm{V}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,0583 V, alltså 58,3 mV.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ohms lag: \\(I=\\dfrac{U}{R}\\) för hela kabeln</p><p>Koppardelen har resistansen 0,0552 Ω och aluminiumdelen 0,0877 Ω. Spänningen är 95 mV = 0,095 V.</p><div class=\"facit-matte\">\\[I=\\frac{0{,}095}{0{,}0552+0{,}0877}\\approx0{,}665\\ \\mathrm{A}\\]</div></li><li><p class=\"facit-rubrik\">Ohms lag: \\(U=RI\\) för aluminiumdelen</p><p>Strömmen är lika stor i hela kabeln.</p><div class=\"facit-matte\">\\[U=0{,}0877\\cdot0{,}665\\approx0{,}0583\\ \\mathrm{V}=58{,}3\\ \\mathrm{mV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 58,3 mV.</p></div>",
         "svarstyp": "numeriskt",
-        "rättSvar": 0.05830300909727082,
+        "rättSvar": 58.3030090972708,
         "självrättning": true,
         "svarFormat": "numeriskt",
-        "svarEnhet": "V",
-        "tolerans": 0.0014575752274317705,
+        "svarEnhet": "mV",
+        "tolerans": 1.45757522743177,
         "manuellKomplettering": false,
         "niva": "E",
         "traningsniva": 2,
@@ -122329,14 +122329,14 @@ window.BANK = [
     "niva": "E",
     "poang": "(1/0/0)",
     "t": "<p>En ledning har resistansen 0,25 µΩ per meter och strömmen 4,1 kA. En fågel sitter med fötterna 4,0 cm isär.</p><p>Hur stor är spänningen mellan fötterna?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Resistansen mellan fötterna</p><p>Avståndet är 4,0 cm = 0,040 m. Varje meter har resistansen 0,25 µΩ.</p><div class=\"facit-matte\">\\[R=0{,}25\\cdot10^{-6}\\cdot0{,}040=1{,}0\\cdot10^{-8}\\ \\mathrm{Ω}\\]</div></li><li><p class=\"facit-rubrik\">Ohms lag: \\(U=RI\\)</p><p>Strömmen är 4,1 kA = 4100 A.</p><div class=\"facit-matte\">\\[U=1{,}0\\cdot10^{-8}\\cdot4100=4{,}1\\cdot10^{-5}\\ \\mathrm{V}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,1 · 10⁻⁵ V, alltså 41 µV.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Resistansen mellan fötterna</p><p>Avståndet är 4,0 cm = 0,040 m. Varje meter har resistansen 0,25 µΩ.</p><div class=\"facit-matte\">\\[R=0{,}25\\cdot10^{-6}\\cdot0{,}040=1{,}0\\cdot10^{-8}\\ \\mathrm{Ω}\\]</div></li><li><p class=\"facit-rubrik\">Ohms lag: \\(U=RI\\)</p><p>Strömmen är 4,1 kA = 4100 A.</p><div class=\"facit-matte\">\\[U=1{,}0\\cdot10^{-8}\\cdot4100=4{,}1\\cdot10^{-5}\\ \\mathrm{V}=41\\ \\mathrm{\\mu V}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 41 µV.</p></div>",
     "id": "8.472",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Ohms lag",
     "svarstyp": "numeriskt",
-    "rättSvar": 4.1e-05,
-    "tolerans": 1.0250000000000001e-06,
+    "rättSvar": 41.0,
+    "tolerans": 1.025,
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -122344,7 +122344,7 @@ window.BANK = [
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Hur stor resistans har 4,0 cm av ledningen? Hur många ampere är 4,1 kA?</p>",
     "traningsniva": 2,
-    "svarEnhet": "V",
+    "svarEnhet": "µV",
     "familjNyckel": "kretsar__ohms_lag",
     "arbetsinsats": 1,
     "spel": true,
@@ -124602,14 +124602,14 @@ window.BANK = [
     "typ": "flygplan som landar",
     "poang": "(1/0/0)",
     "t": "<p>Ett flygplan med massan 480 ton landar och bromsas från 29,5 m/s till 24,3 m/s på 12,0 s. Hur stor är den genomsnittliga bromskraften?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Impulslagen: \\(F\\Delta t=mv-mv_0\\)</p><p>Räkna flygplanets riktning som positiv. Massan är 480 ton = 480 000 kg.</p><div class=\"facit-matte\">\\[F\\Delta t=480\\,000\\cdot(24{,}3-29{,}5)=-2\\,496\\,000\\ \\mathrm{Ns}\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(F\\)</p><div class=\"facit-matte\">\\[F=\\frac{-2\\,496\\,000}{12{,}0}=-208\\,000\\ \\mathrm{N}\\]</div><p>Minustecknet betyder att kraften bromsar planet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 208 000 N mot rörelsen.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Impulslagen: \\(F\\Delta t=mv-mv_0\\)</p><p>Räkna flygplanets riktning som positiv. Massan är 480 ton = 480 000 kg.</p><div class=\"facit-matte\">\\[F\\Delta t=480\\,000\\cdot(24{,}3-29{,}5)=-2\\,496\\,000\\ \\mathrm{Ns}\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(F\\)</p><div class=\"facit-matte\">\\[F=\\frac{-2\\,496\\,000}{12{,}0}=-208\\,000\\ \\mathrm{N}=-208\\ \\mathrm{kN}\\]</div><p>Minustecknet betyder att kraften bromsar planet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 208 kN mot rörelsen.</p></div>",
     "id": "5.372",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Impuls och medelkraft",
     "svarstyp": "numeriskt",
-    "rättSvar": 207999.99999999997,
-    "tolerans": 500,
+    "rättSvar": 208.0,
+    "tolerans": 0.5,
     "självrättning": true,
     "formaga": [
       "procedur",
@@ -124618,7 +124618,7 @@ window.BANK = [
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Hur mycket ändras planets rörelsemängd? Ändringen sker på 12,0 s.</p>",
     "traningsniva": 2,
-    "svarEnhet": "N",
+    "svarEnhet": "kN",
     "familjNyckel": "rorelsemangd__impuls_och_medelkraft",
     "arbetsinsats": 2,
     "spel": true,
@@ -125584,18 +125584,18 @@ window.BANK = [
     "typ": "bromsa ett tåg",
     "poang": "(2/0/0)",
     "t": "<p>Ett tåg stoppas av en konstant bromskraft på 0,20 MN på 50 s. Tåget har samma massa och samma fart från början i alla försök.</p><ol type=\"a\"><li>Hur stor bromskraft behövs för att stoppa tåget på 25 s?</li><li>Hur lång tid tar stoppet om bromskraften är 0,10 MN?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Impulslagen: \\(F\\Delta t=\\Delta p\\)</p><p>Tåget förlorar lika stor rörelsemängd i alla försök. Därför är impulsen \\(F\\Delta t\\) lika stor varje gång.</p><div class=\"facit-matte\">\\[F\\cdot25=0{,}20\\cdot50\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(F\\)</p><div class=\"facit-matte\">\\[F=\\frac{0{,}20\\cdot50}{25}=0{,}40\\ \\mathrm{MN}\\]</div><p>Halva tiden kräver dubbelt så stor kraft. 0,40 MN = 400 000 N.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 400 000 N, alltså 0,40 MN.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Impulslagen: \\(F\\Delta t=\\Delta p\\)</p><p>Tåget förlorar lika stor rörelsemängd i alla försök. Därför är impulsen \\(F\\Delta t\\) lika stor varje gång.</p><div class=\"facit-matte\">\\[0{,}10\\cdot\\Delta t=0{,}20\\cdot50\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(\\Delta t\\)</p><div class=\"facit-matte\">\\[\\Delta t=\\frac{0{,}20\\cdot50}{0{,}10}=100\\ \\mathrm{s}\\]</div><p>Halva kraften ger dubbelt så lång tid.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 100 s.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Impulslagen: \\(F\\Delta t=\\Delta p\\)</p><p>Tåget förlorar lika stor rörelsemängd i alla försök. Därför är impulsen \\(F\\Delta t\\) lika stor varje gång.</p><div class=\"facit-matte\">\\[F\\cdot25=0{,}20\\cdot50\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(F\\)</p><div class=\"facit-matte\">\\[F=\\frac{0{,}20\\cdot50}{25}=0{,}40\\ \\mathrm{MN}\\]</div><p>Halva tiden kräver dubbelt så stor kraft. 0,40 MN = 400 000 N.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,40 MN.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Impulslagen: \\(F\\Delta t=\\Delta p\\)</p><p>Tåget förlorar lika stor rörelsemängd i alla försök. Därför är impulsen \\(F\\Delta t\\) lika stor varje gång.</p><div class=\"facit-matte\">\\[0{,}10\\cdot\\Delta t=0{,}20\\cdot50\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(\\Delta t\\)</p><div class=\"facit-matte\">\\[\\Delta t=\\frac{0{,}20\\cdot50}{0{,}10}=100\\ \\mathrm{s}\\]</div><p>Halva kraften ger dubbelt så lång tid.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 100 s.</p></div></div></div>",
     "id": "5.392",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Impuls och medelkraft",
     "svarstyp": "flera_delar",
     "rättSvar": [
-      400000,
+      0.4,
       100
     ],
     "tolerans": [
-      500,
+      0.0005,
       0.5
     ],
     "självrättning": true,
@@ -125613,7 +125613,7 @@ window.BANK = [
       "b"
     ],
     "svarEnhet": [
-      "N",
+      "MN",
       "s"
     ],
     "spelDelning": "deluppgifter",
@@ -125623,7 +125623,7 @@ window.BANK = [
         "etikett": "a",
         "fraga": "Hur stor bromskraft behövs för att stoppa tåget på 25 s?",
         "t": "<p>Ett tåg stoppas av en konstant bromskraft på 0,20 MN på 50 s. Tåget har samma massa och samma fart från början i alla försök.</p><p>Hur stor bromskraft behövs för att stoppa tåget på 25 s?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Impulslagen: \\(F\\Delta t=\\Delta p\\)</p><p>Tåget förlorar lika stor rörelsemängd i alla försök. Därför är impulsen \\(F\\Delta t\\) lika stor varje gång.</p><div class=\"facit-matte\">\\[F\\cdot25=0{,}20\\cdot50\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(F\\)</p><div class=\"facit-matte\">\\[F=\\frac{0{,}20\\cdot50}{25}=0{,}40\\ \\mathrm{MN}\\]</div><p>Halva tiden kräver dubbelt så stor kraft. 0,40 MN = 400 000 N.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 400 000 N, alltså 0,40 MN.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Impulslagen: \\(F\\Delta t=\\Delta p\\)</p><p>Tåget förlorar lika stor rörelsemängd i alla försök. Därför är impulsen \\(F\\Delta t\\) lika stor varje gång.</p><div class=\"facit-matte\">\\[F\\cdot25=0{,}20\\cdot50\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(F\\)</p><div class=\"facit-matte\">\\[F=\\frac{0{,}20\\cdot50}{25}=0{,}40\\ \\mathrm{MN}\\]</div><p>Halva tiden kräver dubbelt så stor kraft. 0,40 MN = 400 000 N.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,40 MN.</p></div>",
         "ledtrad": "<p>Impulsen \\(F\\Delta t\\) är lika stor varje gång. Vad händer med kraften när tiden halveras?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
@@ -125659,14 +125659,14 @@ window.BANK = [
     "typ": "tennisboll slås tillbaka",
     "poang": "(0/1/0)",
     "t": "<p>En tennisboll med massan 60 g kommer med farten 20 m/s och slås rakt tillbaka med farten 50 m/s. Medelkraften från racketen på bollen är 840 N. Hur länge är racketen i kontakt med bollen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Impulslagen: \\(I=mv-mv_0\\)</p><p>Räkna bollens nya riktning som positiv. Då är hastigheten −20 m/s före slaget och 50 m/s efter. Massan är 60 g = 0,060 kg.</p><div class=\"facit-matte\">\\[I=0{,}060\\cdot50-0{,}060\\cdot(-20)=4{,}2\\ \\mathrm{Ns}\\]</div></li><li><p class=\"facit-rubrik\">Impuls: \\(I=F\\Delta t\\), lös ut \\(\\Delta t\\)</p><div class=\"facit-matte\">\\[\\Delta t=\\frac{I}{F}=\\frac{4{,}2}{840}=0{,}0050\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,0050 s, alltså 5,0 ms.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Impulslagen: \\(I=mv-mv_0\\)</p><p>Räkna bollens nya riktning som positiv. Då är hastigheten −20 m/s före slaget och 50 m/s efter. Massan är 60 g = 0,060 kg.</p><div class=\"facit-matte\">\\[I=0{,}060\\cdot50-0{,}060\\cdot(-20)=4{,}2\\ \\mathrm{Ns}\\]</div></li><li><p class=\"facit-rubrik\">Impuls: \\(I=F\\Delta t\\), lös ut \\(\\Delta t\\)</p><div class=\"facit-matte\">\\[\\Delta t=\\frac{I}{F}=\\frac{4{,}2}{840}=0{,}0050\\ \\mathrm{s}=5{,}0\\ \\mathrm{ms}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,0 ms.</p></div>",
     "id": "5.393",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Impuls och medelkraft",
     "svarstyp": "numeriskt",
-    "rättSvar": 0.005,
-    "tolerans": 5e-06,
+    "rättSvar": 5.0,
+    "tolerans": 0.005,
     "självrättning": true,
     "formaga": [
       "procedur",
@@ -125675,7 +125675,7 @@ window.BANK = [
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Hur mycket ändras hastigheten när bollen vänder? Hur stor impuls ger 840 N varje sekund?</p>",
     "traningsniva": 3,
-    "svarEnhet": "s",
+    "svarEnhet": "ms",
     "familjNyckel": "rorelsemangd__impuls_och_medelkraft",
     "arbetsinsats": 2,
     "spel": true,
@@ -125717,7 +125717,7 @@ window.BANK = [
     "typ": "ägg som faller",
     "poang": "(1/2/0)",
     "t": "<p>En testboll med massan 50 g släpps och faller 1,0 m ner mot golvet. När bollen träffar golvet bromsas den upp med konstant acceleration och står still efter 10 ms. Bollen studsar inte. Bortse från luftmotståndet.</p><ol type=\"a\"><li>Vilken fart har bollen precis innan den träffar golvet?</li><li>Hur stor är golvets medelkraft på bollen? Ta hänsyn till tyngdkraften.</li><li>Hur långt rör sig bollens tyngdpunkt nedåt under inbromsningen?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energiprincipen: \\(mgh=\\dfrac{mv^2}{2}\\) ger \\(v=\\sqrt{2gh}\\)</p><div class=\"facit-matte\">\\[v=\\sqrt{2\\cdot9{,}82\\cdot1{,}0}\\approx4{,}43\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,43 m/s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Farten före inbromsningen: \\(v=\\sqrt{2gh}\\)</p><div class=\"facit-matte\">\\[v=\\sqrt{2\\cdot9{,}82\\cdot1{,}0}\\approx4{,}432\\ \\mathrm{m/s}\\]</div></li><li><p class=\"facit-rubrik\">Impulslagen med tyngdkraften: \\((F-mg)\\Delta t=mv-mv_0\\), positiv riktning uppåt</p><p>Hastigheten ändras från −4,432 m/s till 0 på 10 ms = 0,010 s. Massan är 50 g = 0,050 kg.</p><div class=\"facit-matte\">\\[F-mg=\\frac{0-0{,}050\\cdot(-4{,}432)}{0{,}010}=22{,}16\\ \\mathrm{N}\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(F\\)</p><div class=\"facit-matte\">\\[F=22{,}16+0{,}050\\cdot9{,}82\\approx22{,}6\\ \\mathrm{N}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 22,6 N uppåt.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Farten före inbromsningen: \\(v=\\sqrt{2gh}\\)</p><div class=\"facit-matte\">\\[v=\\sqrt{2\\cdot9{,}82\\cdot1{,}0}\\approx4{,}432\\ \\mathrm{m/s}\\]</div></li><li><p class=\"facit-rubrik\">Sträcka med medelhastighet: \\(s=\\dfrac{v_0+v}{2}\\cdot t\\)</p><p>Farten minskar från 4,432 m/s till 0 på 10 ms = 0,010 s.</p><div class=\"facit-matte\">\\[s=\\frac{4{,}432+0}{2}\\cdot0{,}010\\approx0{,}0222\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,0222 m, alltså 2,22 cm.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energiprincipen: \\(mgh=\\dfrac{mv^2}{2}\\) ger \\(v=\\sqrt{2gh}\\)</p><div class=\"facit-matte\">\\[v=\\sqrt{2\\cdot9{,}82\\cdot1{,}0}\\approx4{,}43\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,43 m/s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Farten före inbromsningen: \\(v=\\sqrt{2gh}\\)</p><div class=\"facit-matte\">\\[v=\\sqrt{2\\cdot9{,}82\\cdot1{,}0}\\approx4{,}432\\ \\mathrm{m/s}\\]</div></li><li><p class=\"facit-rubrik\">Impulslagen med tyngdkraften: \\((F-mg)\\Delta t=mv-mv_0\\), positiv riktning uppåt</p><p>Hastigheten ändras från −4,432 m/s till 0 på 10 ms = 0,010 s. Massan är 50 g = 0,050 kg.</p><div class=\"facit-matte\">\\[F-mg=\\frac{0-0{,}050\\cdot(-4{,}432)}{0{,}010}=22{,}16\\ \\mathrm{N}\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(F\\)</p><div class=\"facit-matte\">\\[F=22{,}16+0{,}050\\cdot9{,}82\\approx22{,}6\\ \\mathrm{N}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 22,6 N uppåt.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Farten före inbromsningen: \\(v=\\sqrt{2gh}\\)</p><div class=\"facit-matte\">\\[v=\\sqrt{2\\cdot9{,}82\\cdot1{,}0}\\approx4{,}432\\ \\mathrm{m/s}\\]</div></li><li><p class=\"facit-rubrik\">Sträcka med medelhastighet: \\(s=\\dfrac{v_0+v}{2}\\cdot t\\)</p><p>Farten minskar från 4,432 m/s till 0 på 10 ms = 0,010 s.</p><div class=\"facit-matte\">\\[s=\\frac{4{,}432+0}{2}\\cdot0{,}010\\approx0{,}0222\\ \\mathrm{m}=2{,}22\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,22 cm.</p></div></div></div>",
     "id": "5.395",
     "miniräknare": true,
     "geogebra": false,
@@ -125726,12 +125726,12 @@ window.BANK = [
     "rättSvar": [
       4.431703961232068,
       22.64951980616034,
-      0.02215851980616034
+      2.21585198061603
     ],
     "tolerans": [
       0.005,
       0.05,
-      5e-05
+      0.005
     ],
     "självrättning": true,
     "formaga": [
@@ -125752,7 +125752,7 @@ window.BANK = [
     "svarEnhet": [
       "m/s",
       "N",
-      "m"
+      "cm"
     ],
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>En testboll med massan 50 g släpps och faller 1,0 m ner mot golvet. När bollen träffar golvet bromsas den upp med konstant acceleration och står still efter 10 ms. Bollen studsar inte. Bortse från luftmotståndet.</p>",
@@ -125783,7 +125783,7 @@ window.BANK = [
         "etikett": "c",
         "fraga": "Hur långt rör sig bollens tyngdpunkt nedåt under inbromsningen?",
         "t": "<p>En testboll med massan 50 g släpps och faller 1,0 m ner mot golvet. När bollen träffar golvet bromsas den upp med konstant acceleration och står still efter 10 ms. Bollen studsar inte. Bortse från luftmotståndet.</p><p>Hur långt rör sig bollens tyngdpunkt nedåt under inbromsningen?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Farten före inbromsningen: \\(v=\\sqrt{2gh}\\)</p><div class=\"facit-matte\">\\[v=\\sqrt{2\\cdot9{,}82\\cdot1{,}0}\\approx4{,}432\\ \\mathrm{m/s}\\]</div></li><li><p class=\"facit-rubrik\">Sträcka med medelhastighet: \\(s=\\dfrac{v_0+v}{2}\\cdot t\\)</p><p>Farten minskar från 4,432 m/s till 0 på 10 ms = 0,010 s.</p><div class=\"facit-matte\">\\[s=\\frac{4{,}432+0}{2}\\cdot0{,}010\\approx0{,}0222\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,0222 m, alltså 2,22 cm.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Farten före inbromsningen: \\(v=\\sqrt{2gh}\\)</p><div class=\"facit-matte\">\\[v=\\sqrt{2\\cdot9{,}82\\cdot1{,}0}\\approx4{,}432\\ \\mathrm{m/s}\\]</div></li><li><p class=\"facit-rubrik\">Sträcka med medelhastighet: \\(s=\\dfrac{v_0+v}{2}\\cdot t\\)</p><p>Farten minskar från 4,432 m/s till 0 på 10 ms = 0,010 s.</p><div class=\"facit-matte\">\\[s=\\frac{4{,}432+0}{2}\\cdot0{,}010\\approx0{,}0222\\ \\mathrm{m}=2{,}22\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,22 cm.</p></div>",
         "ledtrad": "<p>Vilken medelfart har bollen under de 10 ms som den bromsas?</p>",
         "niva": "C",
         "poang": "(0/1/0)",
@@ -126327,7 +126327,7 @@ window.BANK = [
     "poang": "(1/0/0)",
     "t": "<p>En vattenkokare ska värma 2,2 kg vatten 70 K på 390 s. Av vattenkokarens eleffekt går 75 % till vattnet.</p><p>Vilken eleffekt behövs?</p>",
     "kgInstruktion": "Vattnets specifika värmekapacitet är 4 180 J/(kg·K).",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energi vid temperaturändring: \\(E=cm\\Delta T\\)</p><div class=\"facit-matte\">\\[E=4\\,180\\cdot2{,}2\\cdot70=643\\,720\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Effekten till vattnet: \\(P=\\dfrac{E}{t}\\)</p><div class=\"facit-matte\">\\[P_\\text{nyttig}=\\frac{643\\,720}{390}\\approx1\\,651\\ \\mathrm{W}\\]</div></li><li><p class=\"facit-rubrik\">Verkningsgrad: \\(\\eta=\\dfrac{P_\\text{nyttig}}{P_\\text{tillförd}}\\), lös ut \\(P_\\text{tillförd}\\)</p><div class=\"facit-matte\">\\[P_\\text{tillförd}=\\frac{1\\,651}{0{,}75}\\approx2\\,200\\ \\mathrm{W}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 200 W, alltså 2,2 kW.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energi vid temperaturändring: \\(E=cm\\Delta T\\)</p><div class=\"facit-matte\">\\[E=4\\,180\\cdot2{,}2\\cdot70=643\\,720\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Effekten till vattnet: \\(P=\\dfrac{E}{t}\\)</p><div class=\"facit-matte\">\\[P_\\text{nyttig}=\\frac{643\\,720}{390}\\approx1\\,651\\ \\mathrm{W}\\]</div></li><li><p class=\"facit-rubrik\">Verkningsgrad: \\(\\eta=\\dfrac{P_\\text{nyttig}}{P_\\text{tillförd}}\\), lös ut \\(P_\\text{tillförd}\\)</p><div class=\"facit-matte\">\\[P_\\text{tillförd}=\\frac{1\\,651}{0{,}75}\\approx2\\,200\\ \\mathrm{W}=2{,}2\\ \\mathrm{kW}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,2 kW.</p></div>",
     "familj": "Effekt och verkningsgrad vid uppvärmning",
     "familjNyckel": "varme__verkningsgrad_vid_uppvarmning",
     "formaga": [
@@ -126340,11 +126340,11 @@ window.BANK = [
     "geogebra": false,
     "typ": "uppvärmning med effekt och verkningsgrad",
     "svarstyp": "numeriskt",
-    "rättSvar": 2200.7521367521367,
-    "tolerans": 0.5,
+    "rättSvar": 2.20075213675214,
+    "tolerans": 0.0005,
     "självrättning": true,
     "svarFormat": "numeriskt",
-    "svarEnhet": "W",
+    "svarEnhet": "kW",
     "familjTidigare": [
       "Verkningsgrad vid uppvärmning"
     ],
@@ -126641,15 +126641,15 @@ window.BANK = [
     "niva": "E",
     "poang": "(1/0/0)",
     "t": "<p>En värmare överför effekten 500 W till vatten i 20 s.</p><p>Hur mycket energi tar vattnet upp?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tillförd energi: \\(E=Pt\\)</p><div class=\"facit-matte\">\\[E=500\\cdot20=10\\,000\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 000 J, alltså 10 kJ.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tillförd energi: \\(E=Pt\\)</p><div class=\"facit-matte\">\\[E=500\\cdot20=10\\,000\\ \\mathrm{J}=10\\ \\mathrm{kJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 kJ.</p></div>",
     "familj": "Effekt och verkningsgrad vid uppvärmning",
     "formaga": [
       "procedur"
     ],
     "familjNyckel": "varme__effekt_och_energi_vid_uppvarmning",
     "svarstyp": "numeriskt",
-    "rättSvar": 10000,
-    "tolerans": 0,
+    "rättSvar": 10.0,
+    "tolerans": 0.0,
     "självrättning": true,
     "miniräknare": true,
     "geogebra": false,
@@ -126657,7 +126657,7 @@ window.BANK = [
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
-    "svarEnhet": "J",
+    "svarEnhet": "kJ",
     "svarFormat": "numeriskt",
     "familjTidigare": [
       "Effekt och energi vid uppvärmning"
@@ -126869,21 +126869,21 @@ window.BANK = [
     "poang": "(3/0/0)",
     "t": "<ol type=\"a\"><li>En liten varmvattenberedare värmer 34,0 kg vatten från 15 °C till 95 °C. Hur mycket energi tar vattnet upp?</li><li>En hink med 3,0 kg vatten tar upp 8,2 kJ. Hur mycket ökar temperaturen?</li><li>I en stor gryta värms 18,0 liter vatten från 15 °C till 95 °C. Hur mycket energi tar vattnet upp?</li></ol>",
     "kgInstruktion": "Vattnets specifika värmekapacitet är 4 180 J/(kg·K).",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energi vid temperaturändring: \\(E=cm\\Delta T\\)</p><p>Temperaturen ökar med 95 − 15 = 80 K.</p><div class=\"facit-matte\">\\[E=4\\,180\\cdot34{,}0\\cdot80\\approx11\\,400\\,000\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,14 · 10⁷ J, alltså 11,4 MJ.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energi vid temperaturändring: \\(E=cm\\Delta T\\), lös ut \\(\\Delta T\\)</p><p>Energin är 8,2 kJ = 8 200 J.</p><div class=\"facit-matte\">\\[\\Delta T=\\frac{E}{cm}=\\frac{8\\,200}{4\\,180\\cdot3{,}0}\\approx0{,}65\\ \\mathrm{K}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,65 K.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energi vid temperaturändring: \\(E=cm\\Delta T\\)</p><p>18,0 liter vatten har massan 18,0 kg. Temperaturen ökar med 95 − 15 = 80 K.</p><div class=\"facit-matte\">\\[E=4\\,180\\cdot18{,}0\\cdot80\\approx6\\,020\\,000\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6,02 · 10⁶ J, alltså 6,02 MJ.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energi vid temperaturändring: \\(E=cm\\Delta T\\)</p><p>Temperaturen ökar med 95 − 15 = 80 K.</p><div class=\"facit-matte\">\\[E=4\\,180\\cdot34{,}0\\cdot80\\approx11\\,400\\,000\\ \\mathrm{J}=11{,}4\\ \\mathrm{MJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 11,4 MJ.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energi vid temperaturändring: \\(E=cm\\Delta T\\), lös ut \\(\\Delta T\\)</p><p>Energin är 8,2 kJ = 8 200 J.</p><div class=\"facit-matte\">\\[\\Delta T=\\frac{E}{cm}=\\frac{8\\,200}{4\\,180\\cdot3{,}0}\\approx0{,}65\\ \\mathrm{K}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,65 K.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energi vid temperaturändring: \\(E=cm\\Delta T\\)</p><p>18,0 liter vatten har massan 18,0 kg. Temperaturen ökar med 95 − 15 = 80 K.</p><div class=\"facit-matte\">\\[E=4\\,180\\cdot18{,}0\\cdot80\\approx6\\,020\\,000\\ \\mathrm{J}=6{,}02\\ \\mathrm{MJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6,02 MJ.</p></div></div></div>",
     "id": "7.137",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Specifik värmekapacitet",
     "svarstyp": "flera_delar",
     "rättSvar": [
-      11369600,
+      11.3696,
       0.6539074960127592,
-      6019200
+      6.0192
     ],
     "tolerans": [
-      50000,
+      0.05,
       0.005,
-      5000
+      0.005
     ],
     "självrättning": true,
     "formaga": [
@@ -126901,9 +126901,9 @@ window.BANK = [
       "c"
     ],
     "svarEnhet": [
-      "J",
+      "MJ",
       "K",
-      "J"
+      "MJ"
     ],
     "spelDelning": "deluppgifter",
     "spelIntro": "",
@@ -126912,7 +126912,7 @@ window.BANK = [
         "etikett": "a",
         "fraga": "En liten varmvattenberedare värmer 34,0 kg vatten från 15 °C till 95 °C. Hur mycket energi tar vattnet upp?",
         "t": "<p>En liten varmvattenberedare värmer 34,0 kg vatten från 15 °C till 95 °C. Hur mycket energi tar vattnet upp?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energi vid temperaturändring: \\(E=cm\\Delta T\\)</p><p>Temperaturen ökar med 95 − 15 = 80 K.</p><div class=\"facit-matte\">\\[E=4\\,180\\cdot34{,}0\\cdot80\\approx11\\,400\\,000\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,14 · 10⁷ J, alltså 11,4 MJ.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energi vid temperaturändring: \\(E=cm\\Delta T\\)</p><p>Temperaturen ökar med 95 − 15 = 80 K.</p><div class=\"facit-matte\">\\[E=4\\,180\\cdot34{,}0\\cdot80\\approx11\\,400\\,000\\ \\mathrm{J}=11{,}4\\ \\mathrm{MJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 11,4 MJ.</p></div>",
         "ledtrad": "<p>Hur stor är temperaturändringen, och vilken specifik värmekapacitet har vatten?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
@@ -126936,7 +126936,7 @@ window.BANK = [
         "etikett": "c",
         "fraga": "I en stor gryta värms 18,0 liter vatten från 15 °C till 95 °C. Hur mycket energi tar vattnet upp?",
         "t": "<p>I en stor gryta värms 18,0 liter vatten från 15 °C till 95 °C. Hur mycket energi tar vattnet upp?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energi vid temperaturändring: \\(E=cm\\Delta T\\)</p><p>18,0 liter vatten har massan 18,0 kg. Temperaturen ökar med 95 − 15 = 80 K.</p><div class=\"facit-matte\">\\[E=4\\,180\\cdot18{,}0\\cdot80\\approx6\\,020\\,000\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6,02 · 10⁶ J, alltså 6,02 MJ.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energi vid temperaturändring: \\(E=cm\\Delta T\\)</p><p>18,0 liter vatten har massan 18,0 kg. Temperaturen ökar med 95 − 15 = 80 K.</p><div class=\"facit-matte\">\\[E=4\\,180\\cdot18{,}0\\cdot80\\approx6\\,020\\,000\\ \\mathrm{J}=6{,}02\\ \\mathrm{MJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6,02 MJ.</p></div>",
         "ledtrad": "<p>Hur stor massa har 18,0 liter vatten?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
@@ -127127,19 +127127,19 @@ window.BANK = [
     "poang": "(3/0/0)",
     "t": "<ol type=\"a\"><li>I en frys kyls 200 g is från 0 °C till −30 °C. Hur mycket energi avger isen?</li><li>Man värmer 20 g flytande kvicksilver från 20 °C till 357 °C utan att det förångas. Den specifika värmekapaciteten är 140 J/(kg·K). Hur mycket energi tar kvicksilvret upp?</li><li>Zink tar upp 5,2 kJ och värms 45 K. Hur stor massa har zinken?</li></ol>",
     "kgInstruktion": "Isens specifika värmekapacitet är 2 200 J/(kg·K). Zinkens specifika värmekapacitet är 390 J/(kg·K).",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energi vid temperaturändring: \\(E=cm\\Delta T\\)</p><p>Temperaturen sjunker med 30 K och massan är 0,200 kg.</p><div class=\"facit-matte\">\\[E=2\\,200\\cdot0{,}200\\cdot30=13\\,200\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 13 200 J, alltså 13,2 kJ.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energi vid temperaturändring: \\(E=cm\\Delta T\\)</p><p>Temperaturen ökar med 357 − 20 = 337 K och massan är 0,020 kg.</p><div class=\"facit-matte\">\\[E=140\\cdot0{,}020\\cdot337\\approx944\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 944 J.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energi vid temperaturändring: \\(E=cm\\Delta T\\), lös ut \\(m\\)</p><p>Energin är 5,2 kJ = 5 200 J.</p><div class=\"facit-matte\">\\[m=\\frac{E}{c\\Delta T}=\\frac{5\\,200}{390\\cdot45}\\approx0{,}30\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,30 kg.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energi vid temperaturändring: \\(E=cm\\Delta T\\)</p><p>Temperaturen sjunker med 30 K och massan är 0,200 kg.</p><div class=\"facit-matte\">\\[E=2\\,200\\cdot0{,}200\\cdot30=13\\,200\\ \\mathrm{J}=13{,}2\\ \\mathrm{kJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 13,2 kJ.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energi vid temperaturändring: \\(E=cm\\Delta T\\)</p><p>Temperaturen ökar med 357 − 20 = 337 K och massan är 0,020 kg.</p><div class=\"facit-matte\">\\[E=140\\cdot0{,}020\\cdot337\\approx944\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 944 J.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energi vid temperaturändring: \\(E=cm\\Delta T\\), lös ut \\(m\\)</p><p>Energin är 5,2 kJ = 5 200 J.</p><div class=\"facit-matte\">\\[m=\\frac{E}{c\\Delta T}=\\frac{5\\,200}{390\\cdot45}\\approx0{,}30\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,30 kg.</p></div></div></div>",
     "id": "7.140",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Specifik värmekapacitet",
     "svarstyp": "flera_delar",
     "rättSvar": [
-      13200,
+      13.2,
       943.6000000000001,
       0.2962962962962963
     ],
     "tolerans": [
-      0,
+      0.0,
       0.5,
       0.005
     ],
@@ -127159,7 +127159,7 @@ window.BANK = [
       "c"
     ],
     "svarEnhet": [
-      "J",
+      "kJ",
       "J",
       "kg"
     ],
@@ -127170,7 +127170,7 @@ window.BANK = [
         "etikett": "a",
         "fraga": "Hur mycket energi avger isen?",
         "t": "<p>I en frys kyls 200 g is från 0 °C till −30 °C.</p><p>Hur mycket energi avger isen?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energi vid temperaturändring: \\(E=cm\\Delta T\\)</p><p>Temperaturen sjunker med 30 K och massan är 0,200 kg.</p><div class=\"facit-matte\">\\[E=2\\,200\\cdot0{,}200\\cdot30=13\\,200\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 13 200 J, alltså 13,2 kJ.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energi vid temperaturändring: \\(E=cm\\Delta T\\)</p><p>Temperaturen sjunker med 30 K och massan är 0,200 kg.</p><div class=\"facit-matte\">\\[E=2\\,200\\cdot0{,}200\\cdot30=13\\,200\\ \\mathrm{J}=13{,}2\\ \\mathrm{kJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 13,2 kJ.</p></div>",
         "ledtrad": "<p>Hur mycket sjunker temperaturen? Skriv massan i kilogram.</p>",
         "niva": "E",
         "poang": "(1/0/0)",
@@ -127251,14 +127251,14 @@ window.BANK = [
     "poang": "(1/0/0)",
     "t": "<p>Ett badkar innehåller 0,20 m³ vatten som svalnar från 35 °C till 22 °C på 35 minuter.</p><p>Vilken medeleffekt avger vattnet?</p>",
     "kgInstruktion": "Vattnets specifika värmekapacitet är 4 180 J/(kg·K). Vattnets densitet är 1 000 kg/m³.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Densitet: \\(m=\\rho V\\)</p><div class=\"facit-matte\">\\[m=1\\,000\\cdot0{,}20=200\\ \\mathrm{kg}\\]</div></li><li><p class=\"facit-rubrik\">Energi vid temperaturändring: \\(E=cm\\Delta T\\)</p><p>Temperaturen sjunker med 35 − 22 = 13 K.</p><div class=\"facit-matte\">\\[E=4\\,180\\cdot200\\cdot13=10\\,868\\,000\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Effekt: \\(P=\\dfrac{E}{t}\\)</p><p>Tiden är 35 · 60 = 2 100 s.</p><div class=\"facit-matte\">\\[P=\\frac{10\\,868\\,000}{2\\,100}\\approx5\\,180\\ \\mathrm{W}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,18 kW, alltså 5 180 W.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Densitet: \\(m=\\rho V\\)</p><div class=\"facit-matte\">\\[m=1\\,000\\cdot0{,}20=200\\ \\mathrm{kg}\\]</div></li><li><p class=\"facit-rubrik\">Energi vid temperaturändring: \\(E=cm\\Delta T\\)</p><p>Temperaturen sjunker med 35 − 22 = 13 K.</p><div class=\"facit-matte\">\\[E=4\\,180\\cdot200\\cdot13=10\\,868\\,000\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Effekt: \\(P=\\dfrac{E}{t}\\)</p><p>Tiden är 35 · 60 = 2 100 s.</p><div class=\"facit-matte\">\\[P=\\frac{10\\,868\\,000}{2\\,100}\\approx5\\,180\\ \\mathrm{W}=5{,}18\\ \\mathrm{kW}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,18 kW.</p></div>",
     "id": "7.142",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Effekt och verkningsgrad vid uppvärmning",
     "svarstyp": "numeriskt",
-    "rättSvar": 5175.238095238095,
-    "tolerans": 0.5,
+    "rättSvar": 5.1752380952381,
+    "tolerans": 0.0005,
     "självrättning": true,
     "formaga": [
       "procedur",
@@ -127267,7 +127267,7 @@ window.BANK = [
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Hur många kilogram är 0,20 m³ vatten? Hur många sekunder är 35 minuter?</p>",
     "traningsniva": 3,
-    "svarEnhet": "W",
+    "svarEnhet": "kW",
     "familjNyckel": "varme__effekt_och_verkningsgrad_vid_uppvarmning",
     "arbetsinsats": 2,
     "spel": true,
@@ -127311,7 +127311,7 @@ window.BANK = [
     "poang": "(2/0/0)",
     "t": "<p>Kvicksilver med massan 20 g tar upp 100 J. Dess specifika värmekapacitet är 140 J/(kg·K).</p><ol type=\"a\"><li>Hur mycket ökar temperaturen?</li><li>Hur mycket energi tar 20 g vatten upp för att få samma temperaturökning som kvicksilvret?</li></ol>",
     "kgInstruktion": "Vattnets specifika värmekapacitet är 4180 J/(kg·K).",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Värmeenergi: \\(E=cm\\Delta T\\)</p><p>Massan är 20 g = 0,020 kg. Lös ut temperaturökningen.</p><div class=\"facit-matte\">\\[\\Delta T=\\frac{100}{0{,}020\\cdot140}\\approx35{,}714\\ \\mathrm K\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Temperaturen ökar med cirka 36 K (36 °C).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma massa och temperaturökning: \\(E=cm\\Delta T\\)</p><p>Förhållandet mellan energierna blir därför förhållandet mellan de specifika värmekapaciteterna. Då behöver vi inte räkna ut temperaturökningen.</p><div class=\"facit-matte\">\\[\\frac{E_v}{E_{\\text{Hg}}}=\\frac{c_v}{c_{\\text{Hg}}}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[E_v=100\\cdot\\frac{4180}{140}\\approx2985{,}7\\ \\mathrm J\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vattnet tar upp cirka \\(3{,}0\\cdot10^3\\) J, alltså 3,0 kJ.</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Värmeenergi: \\(E=cm\\Delta T\\)</p><p>Massan är 20 g = 0,020 kg. Lös ut temperaturökningen.</p><div class=\"facit-matte\">\\[\\Delta T=\\frac{100}{0{,}020\\cdot140}\\approx35{,}714\\ \\mathrm K\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Temperaturen ökar med cirka 36 K (36 °C).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma massa och temperaturökning: \\(E=cm\\Delta T\\)</p><p>Förhållandet mellan energierna blir därför förhållandet mellan de specifika värmekapaciteterna. Då behöver vi inte räkna ut temperaturökningen.</p><div class=\"facit-matte\">\\[\\frac{E_v}{E_{\\text{Hg}}}=\\frac{c_v}{c_{\\text{Hg}}}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[E_v=100\\cdot\\frac{4180}{140}\\approx2985{,}7\\ \\mathrm J\\approx3{,}0\\ \\mathrm{kJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vattnet tar upp cirka 3,0 kJ.</p></div></div></div></div>",
     "id": "7.144",
     "miniräknare": true,
     "geogebra": false,
@@ -127319,11 +127319,11 @@ window.BANK = [
     "svarstyp": "flera_delar",
     "rättSvar": [
       35.71428571428571,
-      2985.7142857142853
+      2.98571428571429
     ],
     "tolerans": [
       0.05,
-      0.5
+      0.0005
     ],
     "självrättning": true,
     "formaga": [
@@ -127341,7 +127341,7 @@ window.BANK = [
     ],
     "svarEnhet": [
       "K",
-      "J"
+      "kJ"
     ],
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Kvicksilver med massan 20 g tar upp 100 J. Dess specifika värmekapacitet är 140 J/(kg·K).</p>",
@@ -127361,7 +127361,7 @@ window.BANK = [
         "etikett": "b",
         "fraga": "Hur mycket energi tar 20 g vatten upp för att få samma temperaturökning som kvicksilvret?",
         "t": "<p>Kvicksilver med massan 20 g tar upp 100 J. Dess specifika värmekapacitet är 140 J/(kg·K).</p><p>Hur mycket energi tar 20 g vatten upp för att få samma temperaturökning som kvicksilvret?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma massa och temperaturökning: \\(E=cm\\Delta T\\)</p><p>Förhållandet mellan energierna blir därför förhållandet mellan de specifika värmekapaciteterna. Då behöver vi inte räkna ut temperaturökningen.</p><div class=\"facit-matte\">\\[\\frac{E_v}{E_{\\text{Hg}}}=\\frac{c_v}{c_{\\text{Hg}}}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[E_v=100\\cdot\\frac{4180}{140}\\approx2985{,}7\\ \\mathrm J\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vattnet tar upp cirka \\(3{,}0\\cdot10^3\\) J, alltså 3,0 kJ.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma massa och temperaturökning: \\(E=cm\\Delta T\\)</p><p>Förhållandet mellan energierna blir därför förhållandet mellan de specifika värmekapaciteterna. Då behöver vi inte räkna ut temperaturökningen.</p><div class=\"facit-matte\">\\[\\frac{E_v}{E_{\\text{Hg}}}=\\frac{c_v}{c_{\\text{Hg}}}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[E_v=100\\cdot\\frac{4180}{140}\\approx2985{,}7\\ \\mathrm J\\approx3{,}0\\ \\mathrm{kJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vattnet tar upp cirka 3,0 kJ.</p></div>",
         "ledtrad": "<p>Massorna och temperaturökningarna är lika. Hur förhåller sig då energierna till de specifika värmekapaciteterna?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
@@ -127453,14 +127453,14 @@ window.BANK = [
     "poang": "(0/1/0)",
     "t": "<p>En järnkastrull har massan 0,350 kg och innehåller 6,5 kg vatten. Båda ska värmas från 8 °C till 100 °C. Kol avger 30 MJ per kg när det brinner. Anta att all energi från kolet värmer kastrullen och vattnet.</p><p>Hur stor massa kol behövs?</p>",
     "kgInstruktion": "Specifik värmekapacitet: järn 450 och vatten 4180 J/(kg·K).",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energi vid temperaturändring: \\(E=cm\\Delta T\\)</p><p>Temperaturen ökar med 100 − 8 = 92 K.</p><p>Kastrullen:</p><div class=\"facit-matte\">\\[E_1=450\\cdot0{,}350\\cdot92=14\\,490\\ \\mathrm{J}\\]</div><p>Vattnet:</p><div class=\"facit-matte\">\\[E_2=4180\\cdot6{,}5\\cdot92=2\\,499\\,640\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Total energi</p><div class=\"facit-matte\">\\[E=14\\,490+2\\,499\\,640=2\\,514\\,130\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Kolets massa: energin delad med energin per kilogram</p><div class=\"facit-matte\">\\[m=\\frac{2\\,514\\,130}{30\\,000\\,000}\\approx0{,}084\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,084 kg, alltså 84 g.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energi vid temperaturändring: \\(E=cm\\Delta T\\)</p><p>Temperaturen ökar med 100 − 8 = 92 K.</p><p>Kastrullen:</p><div class=\"facit-matte\">\\[E_1=450\\cdot0{,}350\\cdot92=14\\,490\\ \\mathrm{J}\\]</div><p>Vattnet:</p><div class=\"facit-matte\">\\[E_2=4180\\cdot6{,}5\\cdot92=2\\,499\\,640\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Total energi</p><div class=\"facit-matte\">\\[E=14\\,490+2\\,499\\,640=2\\,514\\,130\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Kolets massa: energin delad med energin per kilogram</p><div class=\"facit-matte\">\\[m=\\frac{2\\,514\\,130}{30\\,000\\,000}\\approx0{,}084\\ \\mathrm{kg}=84\\ \\mathrm{g}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 84 g.</p></div>",
     "id": "7.147",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Effekt och verkningsgrad vid uppvärmning",
     "svarstyp": "numeriskt",
-    "rättSvar": 0.08380433333333333,
-    "tolerans": 0.0005,
+    "rättSvar": 83.8043333333333,
+    "tolerans": 0.5,
     "självrättning": true,
     "formaga": [
       "procedur",
@@ -127469,7 +127469,7 @@ window.BANK = [
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Både kastrullen och vattnet ska värmas. Hur mycket energi behövs tillsammans?</p>",
     "traningsniva": 3,
-    "svarEnhet": "kg",
+    "svarEnhet": "g",
     "familjNyckel": "varme__effekt_och_verkningsgrad_vid_uppvarmning",
     "arbetsinsats": 2,
     "spel": true,
@@ -127483,18 +127483,18 @@ window.BANK = [
     "poang": "(2/0/0)",
     "t": "<p>En kastrull av 0,50 kg aluminium innehåller 0,25 kg vatten. Båda värms från 20 °C till 80 °C.</p><ol type=\"a\"><li>Hur mycket energi tar kastrullen och vattnet upp tillsammans?</li><li>Hur många procent av energin går till vattnet?</li></ol>",
     "kgInstruktion": "Specifik värmekapacitet: aluminium 900 och vatten 4180 J/(kg·K).",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energi vid temperaturändring: \\(E=cm\\Delta T\\)</p><p>Temperaturen ökar med 80 − 20 = 60 K.</p><p>Kastrullen:</p><div class=\"facit-matte\">\\[E_1=900\\cdot0{,}50\\cdot60=27\\,000\\ \\mathrm{J}\\]</div><p>Vattnet:</p><div class=\"facit-matte\">\\[E_2=4180\\cdot0{,}25\\cdot60=62\\,700\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Total energi</p><div class=\"facit-matte\">\\[E=27\\,000+62\\,700=89\\,700\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 89 700 J, alltså 89,7 kJ.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vattnets andel: \\(\\dfrac{E_\\text{vatten}}{E}\\)</p><p>Vattnet tar upp 62 700 J av totalt 89 700 J.</p><div class=\"facit-matte\">\\[\\frac{62\\,700}{89\\,700}\\approx0{,}699\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 69,9 %.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energi vid temperaturändring: \\(E=cm\\Delta T\\)</p><p>Temperaturen ökar med 80 − 20 = 60 K.</p><p>Kastrullen:</p><div class=\"facit-matte\">\\[E_1=900\\cdot0{,}50\\cdot60=27\\,000\\ \\mathrm{J}\\]</div><p>Vattnet:</p><div class=\"facit-matte\">\\[E_2=4180\\cdot0{,}25\\cdot60=62\\,700\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Total energi</p><div class=\"facit-matte\">\\[E=27\\,000+62\\,700=89\\,700\\ \\mathrm{J}=89{,}7\\ \\mathrm{kJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 89,7 kJ.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vattnets andel: \\(\\dfrac{E_\\text{vatten}}{E}\\)</p><p>Vattnet tar upp 62 700 J av totalt 89 700 J.</p><div class=\"facit-matte\">\\[\\frac{62\\,700}{89\\,700}\\approx0{,}699\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 69,9 %.</p></div></div></div>",
     "id": "7.148",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Specifik värmekapacitet",
     "svarstyp": "flera_delar",
     "rättSvar": [
-      89700,
+      89.7,
       69.89966555183946
     ],
     "tolerans": [
-      0,
+      0.0,
       0.5
     ],
     "självrättning": true,
@@ -127511,7 +127511,7 @@ window.BANK = [
       "b"
     ],
     "svarEnhet": [
-      "J",
+      "kJ",
       "%"
     ],
     "spelDelning": "deluppgifter",
@@ -127521,7 +127521,7 @@ window.BANK = [
         "etikett": "a",
         "fraga": "Hur mycket energi tar kastrullen och vattnet upp tillsammans?",
         "t": "<p>En kastrull av 0,50 kg aluminium innehåller 0,25 kg vatten. Båda värms från 20 °C till 80 °C.</p><p>Hur mycket energi tar kastrullen och vattnet upp tillsammans?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energi vid temperaturändring: \\(E=cm\\Delta T\\)</p><p>Temperaturen ökar med 80 − 20 = 60 K.</p><p>Kastrullen:</p><div class=\"facit-matte\">\\[E_1=900\\cdot0{,}50\\cdot60=27\\,000\\ \\mathrm{J}\\]</div><p>Vattnet:</p><div class=\"facit-matte\">\\[E_2=4180\\cdot0{,}25\\cdot60=62\\,700\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Total energi</p><div class=\"facit-matte\">\\[E=27\\,000+62\\,700=89\\,700\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 89 700 J, alltså 89,7 kJ.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energi vid temperaturändring: \\(E=cm\\Delta T\\)</p><p>Temperaturen ökar med 80 − 20 = 60 K.</p><p>Kastrullen:</p><div class=\"facit-matte\">\\[E_1=900\\cdot0{,}50\\cdot60=27\\,000\\ \\mathrm{J}\\]</div><p>Vattnet:</p><div class=\"facit-matte\">\\[E_2=4180\\cdot0{,}25\\cdot60=62\\,700\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Total energi</p><div class=\"facit-matte\">\\[E=27\\,000+62\\,700=89\\,700\\ \\mathrm{J}=89{,}7\\ \\mathrm{kJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 89,7 kJ.</p></div>",
         "ledtrad": "<p>Vilka två föremål värms, och hur många grader värms de?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
@@ -127588,18 +127588,18 @@ window.BANK = [
     "poang": "(2/0/0)",
     "t": "<p>En varmvattenberedare värmer 245 liter vatten från 10 °C till 45 °C. Värmaren överför effekten 9,5 kW till vattnet.</p><ol type=\"a\"><li>Hur mycket energi tar vattnet upp?</li><li>Hur lång tid tar uppvärmningen?</li></ol>",
     "kgInstruktion": "Vattnets specifika värmekapacitet är 4 180 J/(kg·K).",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energi vid temperaturändring: \\(E=cm\\Delta T\\)</p><p>Massan är 245 kg. Temperaturen ökar med 45 − 10 = 35 K.</p><div class=\"facit-matte\">\\[E=4\\,180\\cdot245\\cdot35\\approx35\\,800\\,000\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,58 · 10⁷ J, alltså 35,8 MJ.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Effekt: \\(P=\\dfrac{E}{t}\\), lös ut \\(t\\)</p><p>Energin är 35 840 000 J och effekten 9 500 W.</p><div class=\"facit-matte\">\\[t=\\frac{35\\,840\\,000}{9\\,500}\\approx3\\,773\\ \\mathrm{s}\\]</div><div class=\"facit-matte\">\\[\\frac{3\\,773}{60}\\approx62{,}9\\ \\mathrm{min}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 62,9 min.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energi vid temperaturändring: \\(E=cm\\Delta T\\)</p><p>Massan är 245 kg. Temperaturen ökar med 45 − 10 = 35 K.</p><div class=\"facit-matte\">\\[E=4\\,180\\cdot245\\cdot35\\approx35\\,800\\,000\\ \\mathrm{J}=35{,}8\\ \\mathrm{MJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 35,8 MJ.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Effekt: \\(P=\\dfrac{E}{t}\\), lös ut \\(t\\)</p><p>Energin är 35 840 000 J och effekten 9 500 W.</p><div class=\"facit-matte\">\\[t=\\frac{35\\,840\\,000}{9\\,500}\\approx3\\,773\\ \\mathrm{s}\\]</div><div class=\"facit-matte\">\\[\\frac{3\\,773}{60}\\approx62{,}9\\ \\mathrm{min}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 62,9 min.</p></div></div></div>",
     "id": "7.150",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Effekt och verkningsgrad vid uppvärmning",
     "svarstyp": "flera_delar",
     "rättSvar": [
-      35843500,
+      35.8435,
       62.88333333333333
     ],
     "tolerans": [
-      50000,
+      0.05,
       0.05
     ],
     "självrättning": true,
@@ -127616,7 +127616,7 @@ window.BANK = [
       "b"
     ],
     "svarEnhet": [
-      "J",
+      "MJ",
       "min"
     ],
     "spelDelning": "deluppgifter",
@@ -127626,7 +127626,7 @@ window.BANK = [
         "etikett": "a",
         "fraga": "Hur mycket energi tar vattnet upp?",
         "t": "<p>En varmvattenberedare värmer 245 liter vatten från 10 °C till 45 °C. Värmaren överför effekten 9,5 kW till vattnet.</p><p>Hur mycket energi tar vattnet upp?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energi vid temperaturändring: \\(E=cm\\Delta T\\)</p><p>Massan är 245 kg. Temperaturen ökar med 45 − 10 = 35 K.</p><div class=\"facit-matte\">\\[E=4\\,180\\cdot245\\cdot35\\approx35\\,800\\,000\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,58 · 10⁷ J, alltså 35,8 MJ.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energi vid temperaturändring: \\(E=cm\\Delta T\\)</p><p>Massan är 245 kg. Temperaturen ökar med 45 − 10 = 35 K.</p><div class=\"facit-matte\">\\[E=4\\,180\\cdot245\\cdot35\\approx35\\,800\\,000\\ \\mathrm{J}=35{,}8\\ \\mathrm{MJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 35,8 MJ.</p></div>",
         "ledtrad": "<p>Hur stor massa har 245 liter vatten?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
@@ -127878,14 +127878,14 @@ window.BANK = [
     "poang": "(1/0/0)",
     "t": "<p>En vattenkokare av 0,400 kg aluminium innehåller 2,00 kg vatten. Båda värms från 15 °C till 100 °C.</p><p>Hur mycket energi tar vattenkokaren och vattnet upp tillsammans?</p>",
     "kgInstruktion": "Specifik värmekapacitet: aluminium 900 och vatten 4180 J/(kg·K).",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energi vid temperaturändring: \\(E=cm\\Delta T\\)</p><p>Temperaturen ökar med 100 − 15 = 85 K.</p><p>Vattenkokaren:</p><div class=\"facit-matte\">\\[E_1=900\\cdot0{,}400\\cdot85=30\\,600\\ \\mathrm{J}\\]</div><p>Vattnet:</p><div class=\"facit-matte\">\\[E_2=4180\\cdot2{,}00\\cdot85=710\\,600\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Total energi</p><div class=\"facit-matte\">\\[E=30\\,600+710\\,600=741\\,200\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 741 kJ, alltså 741 000 J.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energi vid temperaturändring: \\(E=cm\\Delta T\\)</p><p>Temperaturen ökar med 100 − 15 = 85 K.</p><p>Vattenkokaren:</p><div class=\"facit-matte\">\\[E_1=900\\cdot0{,}400\\cdot85=30\\,600\\ \\mathrm{J}\\]</div><p>Vattnet:</p><div class=\"facit-matte\">\\[E_2=4180\\cdot2{,}00\\cdot85=710\\,600\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Total energi</p><div class=\"facit-matte\">\\[E=30\\,600+710\\,600=741\\,200\\ \\mathrm{J}\\approx741\\ \\mathrm{kJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 741 kJ.</p></div>",
     "id": "7.158",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Effekt och verkningsgrad vid uppvärmning",
     "svarstyp": "numeriskt",
-    "rättSvar": 741200,
-    "tolerans": 0,
+    "rättSvar": 741.2,
+    "tolerans": 0.0,
     "självrättning": true,
     "formaga": [
       "procedur",
@@ -127894,7 +127894,7 @@ window.BANK = [
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Hur många grader värms både kokaren och vattnet? Vilka värmekapaciteter har de?</p>",
     "traningsniva": 2,
-    "svarEnhet": "J",
+    "svarEnhet": "kJ",
     "familjNyckel": "varme__effekt_och_verkningsgrad_vid_uppvarmning",
     "arbetsinsats": 2,
     "spel": true,
@@ -128370,14 +128370,14 @@ window.BANK = [
     "poang": "(0/1/0)",
     "t": "<p>En kopparbit vid 300 °C läggs i 0,100 kg vatten vid 20,0 °C. Sluttemperaturen blir 25,5 °C.</p><p>Ingen värme går förlorad till omgivningen. Hur stor massa måste kopparbiten ha?</p>",
     "kgInstruktion": "Kopparns specifika värmekapacitet är 385 J/(kg·K). Vattnets specifika värmekapacitet är 4180 J/(kg·K).",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vattnet tar upp: \\(E=cm\\Delta T\\)</p><p>Temperaturen ökar med 25,5 − 20,0 = 5,5 K.</p><div class=\"facit-matte\">\\[E=4180\\cdot0{,}100\\cdot5{,}5=2299\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Kopparn avger lika mycket: lös ut \\(m\\)</p><p>Kopparns temperatur sjunker med 300 − 25,5 = 274,5 K.</p><div class=\"facit-matte\">\\[m=\\frac{E}{c\\Delta T}=\\frac{2299}{385\\cdot274{,}5}\\approx0{,}0218\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,022 kg, alltså 22 g.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vattnet tar upp: \\(E=cm\\Delta T\\)</p><p>Temperaturen ökar med 25,5 − 20,0 = 5,5 K.</p><div class=\"facit-matte\">\\[E=4180\\cdot0{,}100\\cdot5{,}5=2299\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Kopparn avger lika mycket: lös ut \\(m\\)</p><p>Kopparns temperatur sjunker med 300 − 25,5 = 274,5 K.</p><div class=\"facit-matte\">\\[m=\\frac{E}{c\\Delta T}=\\frac{2299}{385\\cdot274{,}5}\\approx0{,}0218\\ \\mathrm{kg}\\approx22\\ \\mathrm{g}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 22 g.</p></div>",
     "id": "7.168",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Värmebalans och termisk jämvikt",
     "svarstyp": "numeriskt",
-    "rättSvar": 0.021753838147280772,
-    "tolerans": 0.0005,
+    "rättSvar": 21.7538381472808,
+    "tolerans": 0.5,
     "självrättning": true,
     "formaga": [
       "procedur",
@@ -128386,7 +128386,7 @@ window.BANK = [
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Hur många grader svalnar kopparn? Hur mycket energi måste den lämna till vattnet?</p>",
     "traningsniva": 3,
-    "svarEnhet": "kg",
+    "svarEnhet": "g",
     "familjNyckel": "varme__varmebalans_och_termisk_jamvikt",
     "arbetsinsats": 2,
     "spel": true,
@@ -128792,14 +128792,14 @@ window.BANK = [
     "poang": "(0/1/0)",
     "t": "<p>Man ska värma 0,30 liter etanol från 20 °C till 32 °C genom att hälla i vatten vid 55 °C.</p><p>Hur stor massa måste vattnet ha? Bortse från eventuella värmeförluster till omgivningen.</p>",
     "kgInstruktion": "Etanolens densitet är 0,79 kg/liter och dess specifika värmekapacitet 2400 J/(kg·K). Vattnets specifika värmekapacitet är 4180 J/(kg·K).",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Etanolens massa: \\(m=\\rho V\\)</p><div class=\"facit-matte\">\\[m=0{,}79\\cdot0{,}30=0{,}237\\ \\mathrm{kg}\\]</div></li><li><p class=\"facit-rubrik\">Etanolen tar upp: \\(E=cm\\Delta T\\)</p><p>Temperaturen ökar med 32 − 20 = 12 K.</p><div class=\"facit-matte\">\\[E=2400\\cdot0{,}237\\cdot12\\approx6826\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Vattnet avger lika mycket: lös ut \\(m\\)</p><p>Vattnets temperatur sjunker med 55 − 32 = 23 K.</p><div class=\"facit-matte\">\\[m=\\frac{E}{c\\Delta T}=\\frac{6826}{4180\\cdot23}\\approx0{,}071\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,071 kg, alltså 71 g.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Etanolens massa: \\(m=\\rho V\\)</p><div class=\"facit-matte\">\\[m=0{,}79\\cdot0{,}30=0{,}237\\ \\mathrm{kg}\\]</div></li><li><p class=\"facit-rubrik\">Etanolen tar upp: \\(E=cm\\Delta T\\)</p><p>Temperaturen ökar med 32 − 20 = 12 K.</p><div class=\"facit-matte\">\\[E=2400\\cdot0{,}237\\cdot12\\approx6826\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Vattnet avger lika mycket: lös ut \\(m\\)</p><p>Vattnets temperatur sjunker med 55 − 32 = 23 K.</p><div class=\"facit-matte\">\\[m=\\frac{E}{c\\Delta T}=\\frac{6826}{4180\\cdot23}\\approx0{,}071\\ \\mathrm{kg}=71\\ \\mathrm{g}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 71 g.</p></div>",
     "id": "7.178",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Värmebalans och termisk jämvikt",
     "svarstyp": "numeriskt",
-    "rättSvar": 0.07099646349074266,
-    "tolerans": 0.0005,
+    "rättSvar": 70.9964634907427,
+    "tolerans": 0.5,
     "självrättning": true,
     "formaga": [
       "procedur",
@@ -128808,7 +128808,7 @@ window.BANK = [
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Hur mycket energi behöver etanolen?</p>",
     "traningsniva": 3,
-    "svarEnhet": "kg",
+    "svarEnhet": "g",
     "familjNyckel": "varme__varmebalans_och_termisk_jamvikt",
     "arbetsinsats": 2,
     "spel": true,
@@ -129447,19 +129447,19 @@ window.BANK = [
     "poang": "(2/0/0)",
     "t": "<ol type=\"a\"><li>Ett aluminiumgöt med massan 1,2 kg har nått smältpunkten och ska smälta. Hur mycket energi behövs?</li><li>Etanolånga med massan 25 g kondenserar till vätska med samma temperatur. Hur mycket energi avges?</li></ol>",
     "kgInstruktion": "Aluminiumets smältvärme är 397 kJ/kg. Etanolens ångbildningsvärme är 840 kJ/kg.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Smältning: \\(E=l_s m\\)</p><div class=\"facit-matte\">\\[E=397\\cdot1{,}2\\approx476\\ \\mathrm{kJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 476 kJ, alltså 476 000 J.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kondensation avger energi: \\(E=l_{\\text{å}} m\\)</p><p>Massan är 25 g = 0,025 kg.</p><div class=\"facit-matte\">\\[E=840\\cdot0{,}025=21\\ \\mathrm{kJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 21 kJ, alltså 21 000 J.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Smältning: \\(E=l_s m\\)</p><div class=\"facit-matte\">\\[E=397\\cdot1{,}2\\approx476\\ \\mathrm{kJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 476 kJ.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kondensation avger energi: \\(E=l_{\\text{å}} m\\)</p><p>Massan är 25 g = 0,025 kg.</p><div class=\"facit-matte\">\\[E=840\\cdot0{,}025=21\\ \\mathrm{kJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 21 kJ.</p></div></div></div>",
     "id": "7.190",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Latent värme",
     "svarstyp": "flera_delar",
     "rättSvar": [
-      476400,
-      21000
+      476.4,
+      21.0
     ],
     "tolerans": [
-      500,
-      50
+      0.5,
+      0.05
     ],
     "självrättning": true,
     "formaga": [
@@ -129475,8 +129475,8 @@ window.BANK = [
       "b"
     ],
     "svarEnhet": [
-      "J",
-      "J"
+      "kJ",
+      "kJ"
     ],
     "spelDelning": "deluppgifter",
     "spelIntro": "",
@@ -129485,7 +129485,7 @@ window.BANK = [
         "etikett": "a",
         "fraga": "Ett aluminiumgöt med massan 1,2 kg har nått smältpunkten och ska smälta. Hur mycket energi behövs?",
         "t": "<p>Ett aluminiumgöt med massan 1,2 kg har nått smältpunkten och ska smälta. Hur mycket energi behövs?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Smältning: \\(E=l_s m\\)</p><div class=\"facit-matte\">\\[E=397\\cdot1{,}2\\approx476\\ \\mathrm{kJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 476 kJ, alltså 476 000 J.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Smältning: \\(E=l_s m\\)</p><div class=\"facit-matte\">\\[E=397\\cdot1{,}2\\approx476\\ \\mathrm{kJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 476 kJ.</p></div>",
         "ledtrad": "<p>Aluminiumet är redan vid smältpunkten. Vad ska energin göra?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
@@ -129497,7 +129497,7 @@ window.BANK = [
         "etikett": "b",
         "fraga": "Etanolånga med massan 25 g kondenserar till vätska med samma temperatur. Hur mycket energi avges?",
         "t": "<p>Etanolånga med massan 25 g kondenserar till vätska med samma temperatur. Hur mycket energi avges?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kondensation avger energi: \\(E=l_{\\text{å}} m\\)</p><p>Massan är 25 g = 0,025 kg.</p><div class=\"facit-matte\">\\[E=840\\cdot0{,}025=21\\ \\mathrm{kJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 21 kJ, alltså 21 000 J.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kondensation avger energi: \\(E=l_{\\text{å}} m\\)</p><p>Massan är 25 g = 0,025 kg.</p><div class=\"facit-matte\">\\[E=840\\cdot0{,}025=21\\ \\mathrm{kJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 21 kJ.</p></div>",
         "ledtrad": "<p>Avges eller tas energi upp när ånga blir vätska?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
@@ -129524,21 +129524,21 @@ window.BANK = [
     "poang": "(3/0/0)",
     "t": "<ol type=\"a\"><li>En järnbit med massan 55 g värms från 25 °C till 1 538 °C och smälter. Hur mycket energi behövs?</li><li>En isbit med massan 18 g och temperaturen −18 °C ska värmas till 0 °C och smälta. Hur mycket energi behövs?</li><li>Vatten vid 21 °C tillförs 0,10 MJ. Det värms till 100 °C och förångas helt. Hur mycket vatten kan omvandlas till ånga?</li></ol>",
     "kgInstruktion": "Järnets specifika värmekapacitet är 0,45 kJ/(kg·K) och smältvärmet är 276 kJ/kg. Isens specifika värmekapacitet är 2,2 kJ/(kg·K). Isens smältvärme är 334 kJ/kg. Vattnets specifika värmekapacitet är 4,18 kJ/(kg·K). Vattnets ångbildningsvärme är 2 260 kJ/kg.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Värm järnet: \\(E=cm\\Delta T\\)</p><p>Massan är 0,055 kg. Temperaturen ökar med 1 538 − 25 = 1 513 K.</p><div class=\"facit-matte\">\\[E_1=0{,}45\\cdot0{,}055\\cdot1\\,513\\approx37{,}4\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Smältning: \\(E=l_s m\\)</p><div class=\"facit-matte\">\\[E_2=276\\cdot0{,}055\\approx15{,}2\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop energierna</p><div class=\"facit-matte\">\\[E=37{,}4+15{,}2=52{,}6\\ \\mathrm{kJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 52,6 kJ, alltså 52 600 J.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Värm isen: \\(E=cm\\Delta T\\)</p><p>Massan är 0,018 kg.</p><div class=\"facit-matte\">\\[E_1=2{,}2\\cdot0{,}018\\cdot18\\approx0{,}71\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Smältning: \\(E=l_s m\\)</p><div class=\"facit-matte\">\\[E_2=334\\cdot0{,}018\\approx6{,}01\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop energierna</p><div class=\"facit-matte\">\\[E=0{,}71+6{,}01=6{,}72\\ \\mathrm{kJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6,72 kJ, alltså 6 720 J.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energi för ett kilogram: \\(c\\Delta T+l_{\\text{å}}\\)</p><p>Temperaturen ökar med 100 − 21 = 79 K.</p><div class=\"facit-matte\">\\[4{,}18\\cdot79+2\\,260\\approx2\\,590\\ \\mathrm{kJ/kg}\\]</div></li><li><p class=\"facit-rubrik\">Vattnets massa: energin delad med energin per kilogram</p><p>Energin är 0,10 MJ = 100 kJ.</p><div class=\"facit-matte\">\\[m=\\frac{100}{2\\,590}\\approx0{,}0386\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,0386 kg, alltså 38,6 g.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Värm järnet: \\(E=cm\\Delta T\\)</p><p>Massan är 0,055 kg. Temperaturen ökar med 1 538 − 25 = 1 513 K.</p><div class=\"facit-matte\">\\[E_1=0{,}45\\cdot0{,}055\\cdot1\\,513\\approx37{,}4\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Smältning: \\(E=l_s m\\)</p><div class=\"facit-matte\">\\[E_2=276\\cdot0{,}055\\approx15{,}2\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop energierna</p><div class=\"facit-matte\">\\[E=37{,}4+15{,}2=52{,}6\\ \\mathrm{kJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 52,6 kJ.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Värm isen: \\(E=cm\\Delta T\\)</p><p>Massan är 0,018 kg.</p><div class=\"facit-matte\">\\[E_1=2{,}2\\cdot0{,}018\\cdot18\\approx0{,}71\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Smältning: \\(E=l_s m\\)</p><div class=\"facit-matte\">\\[E_2=334\\cdot0{,}018\\approx6{,}01\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop energierna</p><div class=\"facit-matte\">\\[E=0{,}71+6{,}01=6{,}72\\ \\mathrm{kJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6,72 kJ.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energi för ett kilogram: \\(c\\Delta T+l_{\\text{å}}\\)</p><p>Temperaturen ökar med 100 − 21 = 79 K.</p><div class=\"facit-matte\">\\[4{,}18\\cdot79+2\\,260\\approx2\\,590\\ \\mathrm{kJ/kg}\\]</div></li><li><p class=\"facit-rubrik\">Vattnets massa: energin delad med energin per kilogram</p><p>Energin är 0,10 MJ = 100 kJ.</p><div class=\"facit-matte\">\\[m=\\frac{100}{2\\,590}\\approx0{,}0386\\ \\mathrm{kg}=38{,}6\\ \\mathrm{g}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 38,6 g.</p></div></div></div>",
     "id": "7.191",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Latent värme",
     "svarstyp": "flera_delar",
     "rättSvar": [
-      52626.75,
-      6724.799999999999,
-      0.038606759271413243
+      52.62675,
+      6.7248,
+      38.6067592714132
     ],
     "tolerans": [
-      50,
-      5,
-      5e-05
+      0.05,
+      0.005,
+      0.05
     ],
     "självrättning": true,
     "formaga": [
@@ -129556,9 +129556,9 @@ window.BANK = [
       "c"
     ],
     "svarEnhet": [
-      "J",
-      "J",
-      "kg"
+      "kJ",
+      "kJ",
+      "g"
     ],
     "spelDelning": "deluppgifter",
     "spelIntro": "",
@@ -129567,7 +129567,7 @@ window.BANK = [
         "etikett": "a",
         "fraga": "Hur mycket energi behövs? ",
         "t": "<p>En järnbit med massan 55 g värms från 25 °C till 1 538 °C och smälter.</p><p>Hur mycket energi behövs?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Värm järnet: \\(E=cm\\Delta T\\)</p><p>Massan är 0,055 kg. Temperaturen ökar med 1 538 − 25 = 1 513 K.</p><div class=\"facit-matte\">\\[E_1=0{,}45\\cdot0{,}055\\cdot1\\,513\\approx37{,}4\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Smältning: \\(E=l_s m\\)</p><div class=\"facit-matte\">\\[E_2=276\\cdot0{,}055\\approx15{,}2\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop energierna</p><div class=\"facit-matte\">\\[E=37{,}4+15{,}2=52{,}6\\ \\mathrm{kJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 52,6 kJ, alltså 52 600 J.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Värm järnet: \\(E=cm\\Delta T\\)</p><p>Massan är 0,055 kg. Temperaturen ökar med 1 538 − 25 = 1 513 K.</p><div class=\"facit-matte\">\\[E_1=0{,}45\\cdot0{,}055\\cdot1\\,513\\approx37{,}4\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Smältning: \\(E=l_s m\\)</p><div class=\"facit-matte\">\\[E_2=276\\cdot0{,}055\\approx15{,}2\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop energierna</p><div class=\"facit-matte\">\\[E=37{,}4+15{,}2=52{,}6\\ \\mathrm{kJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 52,6 kJ.</p></div>",
         "ledtrad": "<p>Hur mycket ska järnet värmas innan det börjar smälta?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
@@ -129579,7 +129579,7 @@ window.BANK = [
         "etikett": "b",
         "fraga": "Hur mycket energi behövs? ",
         "t": "<p>En isbit med massan 18 g och temperaturen −18 °C ska värmas till 0 °C och smälta.</p><p>Hur mycket energi behövs?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Värm isen: \\(E=cm\\Delta T\\)</p><p>Massan är 0,018 kg.</p><div class=\"facit-matte\">\\[E_1=2{,}2\\cdot0{,}018\\cdot18\\approx0{,}71\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Smältning: \\(E=l_s m\\)</p><div class=\"facit-matte\">\\[E_2=334\\cdot0{,}018\\approx6{,}01\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop energierna</p><div class=\"facit-matte\">\\[E=0{,}71+6{,}01=6{,}72\\ \\mathrm{kJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6,72 kJ, alltså 6 720 J.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Värm isen: \\(E=cm\\Delta T\\)</p><p>Massan är 0,018 kg.</p><div class=\"facit-matte\">\\[E_1=2{,}2\\cdot0{,}018\\cdot18\\approx0{,}71\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Smältning: \\(E=l_s m\\)</p><div class=\"facit-matte\">\\[E_2=334\\cdot0{,}018\\approx6{,}01\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop energierna</p><div class=\"facit-matte\">\\[E=0{,}71+6{,}01=6{,}72\\ \\mathrm{kJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6,72 kJ.</p></div>",
         "ledtrad": "<p>Vilken temperatur måste isen ha innan den kan smälta?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
@@ -129591,7 +129591,7 @@ window.BANK = [
         "etikett": "c",
         "fraga": "Hur mycket vatten kan omvandlas till ånga? ",
         "t": "<p>Vatten vid 21 °C tillförs 0,10 MJ. Det värms till 100 °C och förångas helt.</p><p>Hur mycket vatten kan omvandlas till ånga?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energi för ett kilogram: \\(c\\Delta T+l_{\\text{å}}\\)</p><p>Temperaturen ökar med 100 − 21 = 79 K.</p><div class=\"facit-matte\">\\[4{,}18\\cdot79+2\\,260\\approx2\\,590\\ \\mathrm{kJ/kg}\\]</div></li><li><p class=\"facit-rubrik\">Vattnets massa: energin delad med energin per kilogram</p><p>Energin är 0,10 MJ = 100 kJ.</p><div class=\"facit-matte\">\\[m=\\frac{100}{2\\,590}\\approx0{,}0386\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,0386 kg, alltså 38,6 g.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energi för ett kilogram: \\(c\\Delta T+l_{\\text{å}}\\)</p><p>Temperaturen ökar med 100 − 21 = 79 K.</p><div class=\"facit-matte\">\\[4{,}18\\cdot79+2\\,260\\approx2\\,590\\ \\mathrm{kJ/kg}\\]</div></li><li><p class=\"facit-rubrik\">Vattnets massa: energin delad med energin per kilogram</p><p>Energin är 0,10 MJ = 100 kJ.</p><div class=\"facit-matte\">\\[m=\\frac{100}{2\\,590}\\approx0{,}0386\\ \\mathrm{kg}=38{,}6\\ \\mathrm{g}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 38,6 g.</p></div>",
         "ledtrad": "<p>Hur mycket energi behövs för ett kilogram vatten?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
@@ -129619,14 +129619,14 @@ window.BANK = [
     "poang": "(1/0/0)",
     "t": "<p>Man vill omvandla 40,0 g is vid −10 °C till vattenånga vid 110 °C.</p><p>Hur mycket energi behövs totalt?</p>",
     "kgInstruktion": "Isens specifika värmekapacitet är 2,2 kJ/(kg·K). Vattnets specifika värmekapacitet är 4,18 kJ/(kg·K). Ångans specifika värmekapacitet är 2,08 kJ/(kg·K). Isens smältvärme är 334 kJ/kg. Vattnets ångbildningsvärme är 2260 kJ/kg.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Värm isen till 0 °C: \\(E=cm\\Delta T\\)</p><p>Massan är 0,0400 kg.</p><div class=\"facit-matte\">\\[E_1=2{,}2\\cdot0{,}0400\\cdot10=0{,}88\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Smältning: \\(E=l_s m\\)</p><div class=\"facit-matte\">\\[E_2=334\\cdot0{,}0400=13{,}36\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Värm vattnet till 100 °C: \\(E=cm\\Delta T\\)</p><div class=\"facit-matte\">\\[E_3=4{,}18\\cdot0{,}0400\\cdot100=16{,}72\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Förångning: \\(E=l_{\\text{å}} m\\)</p><div class=\"facit-matte\">\\[E_4=2260\\cdot0{,}0400=90{,}4\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Värm ångan till 110 °C: \\(E=cm\\Delta T\\)</p><div class=\"facit-matte\">\\[E_5=2{,}08\\cdot0{,}0400\\cdot10\\approx0{,}83\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop energierna</p><div class=\"facit-matte\">\\[E=0{,}88+13{,}36+16{,}72+90{,}4+0{,}83\\approx122\\ \\mathrm{kJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 122 kJ, alltså 122 000 J.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Värm isen till 0 °C: \\(E=cm\\Delta T\\)</p><p>Massan är 0,0400 kg.</p><div class=\"facit-matte\">\\[E_1=2{,}2\\cdot0{,}0400\\cdot10=0{,}88\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Smältning: \\(E=l_s m\\)</p><div class=\"facit-matte\">\\[E_2=334\\cdot0{,}0400=13{,}36\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Värm vattnet till 100 °C: \\(E=cm\\Delta T\\)</p><div class=\"facit-matte\">\\[E_3=4{,}18\\cdot0{,}0400\\cdot100=16{,}72\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Förångning: \\(E=l_{\\text{å}} m\\)</p><div class=\"facit-matte\">\\[E_4=2260\\cdot0{,}0400=90{,}4\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Värm ångan till 110 °C: \\(E=cm\\Delta T\\)</p><div class=\"facit-matte\">\\[E_5=2{,}08\\cdot0{,}0400\\cdot10\\approx0{,}83\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop energierna</p><div class=\"facit-matte\">\\[E=0{,}88+13{,}36+16{,}72+90{,}4+0{,}83\\approx122\\ \\mathrm{kJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 122 kJ.</p></div>",
     "id": "7.192",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Latent värme",
     "svarstyp": "numeriskt",
-    "rättSvar": 122192,
-    "tolerans": 500,
+    "rättSvar": 122.192,
+    "tolerans": 0.5,
     "självrättning": true,
     "formaga": [
       "procedur",
@@ -129635,7 +129635,7 @@ window.BANK = [
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Isen går igenom fem steg innan ångan är 110 °C. Vilka?</p>",
     "traningsniva": 3,
-    "svarEnhet": "J",
+    "svarEnhet": "kJ",
     "familjNyckel": "fasandring__latent_varme",
     "arbetsinsats": 2,
     "spel": true,
@@ -129891,7 +129891,7 @@ window.BANK = [
     "poang": "(1/1/0)",
     "t": "<p>I en mikrovågsugn värms 250 g vatten från 20 °C till 100 °C på 1 min 45 s. Vattnet tar upp energi med samma effekt under uppvärmningen och kokningen.</p><ol type=\"a\"><li>Vilken effekt överförs till vattnet?</li><li>Hur mycket vatten har förångats 2,0 minuter efter start?</li></ol>",
     "kgInstruktion": "Vattnets specifika värmekapacitet är 4,18 kJ/(kg·K). Vattnets ångbildningsvärme är 2260 kJ/kg.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energi vid temperaturändring: \\(E=cm\\Delta T\\)</p><p>Massan är 0,250 kg och temperaturen ökar med 80 K.</p><div class=\"facit-matte\">\\[E=4180\\cdot0{,}250\\cdot80=83\\,600\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Effekt: \\(P=\\dfrac{E}{t}\\)</p><p>Tiden är 60 + 45 = 105 s.</p><div class=\"facit-matte\">\\[P=\\frac{83\\,600}{105}\\approx796\\ \\mathrm{W}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 796 W.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tiden som vattnet kokar</p><p>Vattnet börjar koka efter 105 s.</p><div class=\"facit-matte\">\\[120-105=15\\ \\mathrm{s}\\]</div></li><li><p class=\"facit-rubrik\">Tillförd energi: \\(E=Pt\\)</p><p>Effekten är \\(\\dfrac{4180\\cdot0{,}250\\cdot80}{105}\\approx796\\) W.</p><div class=\"facit-matte\">\\[E=796\\cdot15=11\\,940\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Förångning: \\(E=l_{\\text{å}} m\\), lös ut \\(m\\)</p><div class=\"facit-matte\">\\[m=\\frac{11\\,940}{2\\,260\\,000}\\approx0{,}0053\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,0053 kg, alltså 5,3 g.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energi vid temperaturändring: \\(E=cm\\Delta T\\)</p><p>Massan är 0,250 kg och temperaturen ökar med 80 K.</p><div class=\"facit-matte\">\\[E=4180\\cdot0{,}250\\cdot80=83\\,600\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Effekt: \\(P=\\dfrac{E}{t}\\)</p><p>Tiden är 60 + 45 = 105 s.</p><div class=\"facit-matte\">\\[P=\\frac{83\\,600}{105}\\approx796\\ \\mathrm{W}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 796 W.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tiden som vattnet kokar</p><p>Vattnet börjar koka efter 105 s.</p><div class=\"facit-matte\">\\[120-105=15\\ \\mathrm{s}\\]</div></li><li><p class=\"facit-rubrik\">Tillförd energi: \\(E=Pt\\)</p><p>Effekten är \\(\\dfrac{4180\\cdot0{,}250\\cdot80}{105}\\approx796\\) W.</p><div class=\"facit-matte\">\\[E=796\\cdot15=11\\,940\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Förångning: \\(E=l_{\\text{å}} m\\), lös ut \\(m\\)</p><div class=\"facit-matte\">\\[m=\\frac{11\\,940}{2\\,260\\,000}\\approx0{,}0053\\ \\mathrm{kg}=5{,}3\\ \\mathrm{g}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,3 g.</p></div></div></div>",
     "id": "7.198",
     "miniräknare": true,
     "geogebra": false,
@@ -129899,11 +129899,11 @@ window.BANK = [
     "svarstyp": "flera_delar",
     "rättSvar": [
       796.1904761904761,
-      0.00528445006321112
+      5.28445006321112
     ],
     "tolerans": [
       0.5,
-      5e-05
+      0.05
     ],
     "självrättning": true,
     "formaga": [
@@ -129921,7 +129921,7 @@ window.BANK = [
     ],
     "svarEnhet": [
       "W",
-      "kg"
+      "g"
     ],
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>I en mikrovågsugn värms 250 g vatten från 20 °C till 100 °C på 1 min 45 s. Vattnet tar upp energi med samma effekt under uppvärmningen och kokningen.</p>",
@@ -129942,7 +129942,7 @@ window.BANK = [
         "etikett": "b",
         "fraga": "En kopp med 250 g vatten vid 20 °C värms i en mikrovågsugn. Det tar 1 min 45 s att nå 100 °C. Hur mycket vatten har förångats 2,0 minuter efter start?",
         "t": "<p>En kopp med 250 g vatten vid 20 °C värms i en mikrovågsugn. Det tar 1 min 45 s att nå 100 °C. Hur mycket vatten har förångats 2,0 minuter efter start?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tiden som vattnet kokar</p><p>Vattnet börjar koka efter 105 s.</p><div class=\"facit-matte\">\\[120-105=15\\ \\mathrm{s}\\]</div></li><li><p class=\"facit-rubrik\">Tillförd energi: \\(E=Pt\\)</p><p>Effekten är \\(\\dfrac{4180\\cdot0{,}250\\cdot80}{105}\\approx796\\) W.</p><div class=\"facit-matte\">\\[E=796\\cdot15=11\\,940\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Förångning: \\(E=l_{\\text{å}} m\\), lös ut \\(m\\)</p><div class=\"facit-matte\">\\[m=\\frac{11\\,940}{2\\,260\\,000}\\approx0{,}0053\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,0053 kg, alltså 5,3 g.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tiden som vattnet kokar</p><p>Vattnet börjar koka efter 105 s.</p><div class=\"facit-matte\">\\[120-105=15\\ \\mathrm{s}\\]</div></li><li><p class=\"facit-rubrik\">Tillförd energi: \\(E=Pt\\)</p><p>Effekten är \\(\\dfrac{4180\\cdot0{,}250\\cdot80}{105}\\approx796\\) W.</p><div class=\"facit-matte\">\\[E=796\\cdot15=11\\,940\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Förångning: \\(E=l_{\\text{å}} m\\), lös ut \\(m\\)</p><div class=\"facit-matte\">\\[m=\\frac{11\\,940}{2\\,260\\,000}\\approx0{,}0053\\ \\mathrm{kg}=5{,}3\\ \\mathrm{g}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,3 g.</p></div>",
         "ledtrad": "<p>Hur länge kokar vattnet? Effekten är densamma som under uppvärmningen.</p>",
         "niva": "C",
         "poang": "(0/1/0)",
@@ -129969,14 +129969,14 @@ window.BANK = [
     "poang": "(1/0/0)",
     "t": "<p>En isklump med massan 5,0 kg och temperaturen 0 °C ska smälta. Vattnet värms sedan till 30 °C.</p><p>Hur mycket energi behövs totalt?</p>",
     "kgInstruktion": "Isens smältvärme är 334 kJ/kg. Vattnets specifika värmekapacitet är 4,18 kJ/(kg·K).",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Smältning: \\(E=l_s m\\)</p><div class=\"facit-matte\">\\[E_1=334\\cdot5{,}0=1670\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Värm smältvattnet: \\(E=cm\\Delta T\\)</p><div class=\"facit-matte\">\\[E_2=4{,}18\\cdot5{,}0\\cdot30=627\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop energierna</p><div class=\"facit-matte\">\\[E=1670+627=2297\\ \\mathrm{kJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,30 MJ, alltså 2 300 000 J.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Smältning: \\(E=l_s m\\)</p><div class=\"facit-matte\">\\[E_1=334\\cdot5{,}0=1670\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Värm smältvattnet: \\(E=cm\\Delta T\\)</p><div class=\"facit-matte\">\\[E_2=4{,}18\\cdot5{,}0\\cdot30=627\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop energierna</p><div class=\"facit-matte\">\\[E=1670+627=2297\\ \\mathrm{kJ}\\approx2{,}30\\ \\mathrm{MJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,30 MJ.</p></div>",
     "id": "7.199",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Latent värme",
     "svarstyp": "numeriskt",
-    "rättSvar": 2297000,
-    "tolerans": 5000,
+    "rättSvar": 2.297,
+    "tolerans": 0.005,
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -129984,7 +129984,7 @@ window.BANK = [
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Isen ska först smälta. Vad händer sedan med smältvattnet?</p>",
     "traningsniva": 2,
-    "svarEnhet": "J",
+    "svarEnhet": "MJ",
     "familjNyckel": "fasandring__latent_varme",
     "arbetsinsats": 2,
     "spel": true,
@@ -130028,14 +130028,14 @@ window.BANK = [
     "poang": "(0/1/0)",
     "t": "<p>En skridskoåkare med massan 64 kg glider med farten 7,5 m/s och stannar. Hälften av rörelseenergin smälter is vid 0 °C.</p><p>Hur mycket is smälter?</p>",
     "kgInstruktion": "Isens smältvärme är 334 kJ/kg.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rörelseenergi: \\(E_k=\\dfrac{mv^2}{2}\\)</p><div class=\"facit-matte\">\\[E_k=\\frac{64\\cdot7{,}5^2}{2}=1800\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Energin till isen: hälften av rörelseenergin</p><div class=\"facit-matte\">\\[E=\\frac{1800}{2}=900\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Smältning: \\(E=l_s m\\), lös ut \\(m\\)</p><div class=\"facit-matte\">\\[m=\\frac{900}{334\\,000}\\approx0{,}00269\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,00269 kg, alltså 2,69 g.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rörelseenergi: \\(E_k=\\dfrac{mv^2}{2}\\)</p><div class=\"facit-matte\">\\[E_k=\\frac{64\\cdot7{,}5^2}{2}=1800\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Energin till isen: hälften av rörelseenergin</p><div class=\"facit-matte\">\\[E=\\frac{1800}{2}=900\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Smältning: \\(E=l_s m\\), lös ut \\(m\\)</p><div class=\"facit-matte\">\\[m=\\frac{900}{334\\,000}\\approx0{,}00269\\ \\mathrm{kg}=2{,}69\\ \\mathrm{g}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,69 g.</p></div>",
     "id": "7.201",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Energikedjor och värmebalans med fasövergång",
     "svarstyp": "numeriskt",
-    "rättSvar": 0.002694610778443114,
-    "tolerans": 5e-06,
+    "rättSvar": 2.69461077844311,
+    "tolerans": 0.005,
     "självrättning": true,
     "formaga": [
       "modellering"
@@ -130043,7 +130043,7 @@ window.BANK = [
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Hur stor rörelseenergi har åkaren från början?</p>",
     "traningsniva": 3,
-    "svarEnhet": "kg",
+    "svarEnhet": "g",
     "familjNyckel": "fasandring__energikedjor_och_varmebalans_med_fasovergang",
     "arbetsinsats": 2,
     "spel": true,
@@ -130147,14 +130147,14 @@ window.BANK = [
     "poang": "(0/1/0)",
     "t": "<p>En kula med massan 55 g träffar ett isblock vid 0 °C med farten 250 m/s och fastnar. All rörelseenergi går till att smälta is.</p><p>Hur mycket is smälter?</p>",
     "kgInstruktion": "Isens smältvärme är 334 kJ/kg.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rörelseenergi: \\(E_k=\\dfrac{mv^2}{2}\\)</p><p>Massan är 0,055 kg.</p><div class=\"facit-matte\">\\[E_k=\\frac{0{,}055\\cdot250^2}{2}\\approx1719\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Smältning: \\(E=l_s m\\), lös ut \\(m\\)</p><div class=\"facit-matte\">\\[m=\\frac{1719}{334\\,000}\\approx0{,}00515\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,00515 kg, alltså 5,15 g.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rörelseenergi: \\(E_k=\\dfrac{mv^2}{2}\\)</p><p>Massan är 0,055 kg.</p><div class=\"facit-matte\">\\[E_k=\\frac{0{,}055\\cdot250^2}{2}\\approx1719\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Smältning: \\(E=l_s m\\), lös ut \\(m\\)</p><div class=\"facit-matte\">\\[m=\\frac{1719}{334\\,000}\\approx0{,}00515\\ \\mathrm{kg}=5{,}15\\ \\mathrm{g}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,15 g.</p></div>",
     "id": "7.205",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Energikedjor och värmebalans med fasövergång",
     "svarstyp": "numeriskt",
-    "rättSvar": 0.005145958083832335,
-    "tolerans": 5e-06,
+    "rättSvar": 5.14595808383234,
+    "tolerans": 0.005,
     "självrättning": true,
     "formaga": [
       "modellering"
@@ -130162,7 +130162,7 @@ window.BANK = [
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Vad blir kulans rörelseenergi till?</p>",
     "traningsniva": 3,
-    "svarEnhet": "kg",
+    "svarEnhet": "g",
     "familjNyckel": "fasandring__energikedjor_och_varmebalans_med_fasovergang",
     "arbetsinsats": 2,
     "spel": true,
@@ -130206,14 +130206,14 @@ window.BANK = [
     "poang": "(0/1/0)",
     "t": "<p>En isbit vid 0 °C släpps från en höjd. All lägesenergi går till att smälta isbiten vid nedslaget.</p><p>Från vilken höjd behöver den släppas för att smälta helt?</p>",
     "kgInstruktion": "Isens smältvärme är 334 kJ/kg.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägesenergin smälter isen: \\(mgh=l_s m\\)</p></li><li><p class=\"facit-rubrik\">Lös ut \\(h\\)</p><p>Massan förkortas bort. Smältvärmet är 334 000 J/kg.</p><div class=\"facit-matte\">\\[h=\\frac{l_s}{g}=\\frac{334\\,000}{9{,}82}\\approx34\\,000\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 34 000 m, alltså 34 km.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägesenergin smälter isen: \\(mgh=l_s m\\)</p></li><li><p class=\"facit-rubrik\">Lös ut \\(h\\)</p><p>Massan förkortas bort. Smältvärmet är 334 000 J/kg.</p><div class=\"facit-matte\">\\[h=\\frac{l_s}{g}=\\frac{334\\,000}{9{,}82}\\approx34\\,000\\ \\mathrm{m}=34\\ \\mathrm{km}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 34 km.</p></div>",
     "id": "7.207",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Energikedjor och värmebalans med fasövergång",
     "svarstyp": "numeriskt",
-    "rättSvar": 34012.219959266804,
-    "tolerans": 50,
+    "rättSvar": 34.0122199592668,
+    "tolerans": 0.05,
     "självrättning": true,
     "formaga": [
       "modellering"
@@ -130221,15 +130221,15 @@ window.BANK = [
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Vad blir isbitens lägesenergi till?</p>",
     "traningsniva": 3,
-    "svarEnhet": "m",
+    "svarEnhet": "km",
     "familjNyckel": "fasandring__energikedjor_och_varmebalans_med_fasovergang",
     "arbetsinsats": 2,
     "spel": true,
     "svarVardesiffror": 3,
     "svarTabell": {
       "0": [
-        34046.890927624874,
-        34081.63265306122
+        34.0468909276249,
+        34.0816326530612
       ]
     }
   },
@@ -130241,14 +130241,14 @@ window.BANK = [
     "poang": "(0/1/0)",
     "t": "<p>Vatten vid 0 °C börjar koka efter 2,0 minuter på en spisplatta. Vattnet tar upp energi med samma effekt under uppvärmningen och kokningen.</p><p>Hur lång tid tar det därefter att koka bort allt vatten?</p>",
     "kgInstruktion": "Vattnets specifika värmekapacitet är 4,18 kJ/(kg·K). Vattnets ångbildningsvärme är 2 260 kJ/kg.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energi för att värma ett kilogram: \\(c\\Delta T\\)</p><div class=\"facit-matte\">\\[4{,}18\\cdot100=418\\ \\mathrm{kJ/kg}\\]</div></li><li><p class=\"facit-rubrik\">Energi för att förånga ett kilogram: \\(l_{\\text{å}}\\)</p><p>Ångbildningsvärmet är 2 260 kJ/kg.</p></li><li><p class=\"facit-rubrik\">Samma effekt: tiden är proportionell mot energin</p><p>Uppvärmningen tog 120 s.</p><div class=\"facit-matte\">\\[t=120\\cdot\\frac{2\\,260}{418}\\approx649\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 649 s, alltså cirka 11 minuter.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energi för att värma ett kilogram: \\(c\\Delta T\\)</p><div class=\"facit-matte\">\\[4{,}18\\cdot100=418\\ \\mathrm{kJ/kg}\\]</div></li><li><p class=\"facit-rubrik\">Energi för att förånga ett kilogram: \\(l_{\\text{å}}\\)</p><p>Ångbildningsvärmet är 2 260 kJ/kg.</p></li><li><p class=\"facit-rubrik\">Samma effekt: tiden är proportionell mot energin</p><p>Uppvärmningen tog 120 s.</p><div class=\"facit-matte\">\\[t=120\\cdot\\frac{2\\,260}{418}\\approx649\\ \\mathrm{s}\\approx10{,}8\\ \\mathrm{min}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10,8 minuter.</p></div>",
     "id": "7.208",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Energikedjor och värmebalans med fasövergång",
     "svarstyp": "numeriskt",
-    "rättSvar": 648.8038277511962,
-    "tolerans": 0.5,
+    "rättSvar": 10.8133971291866,
+    "tolerans": 0.00833333333333333,
     "självrättning": true,
     "formaga": [
       "problemlösning"
@@ -130256,7 +130256,7 @@ window.BANK = [
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Effekten är densamma hela tiden. Vilken del kräver mest energi per kilogram?</p>",
     "traningsniva": 3,
-    "svarEnhet": "s",
+    "svarEnhet": "min",
     "familjNyckel": "fasandring__energikedjor_och_varmebalans_med_fasovergang",
     "arbetsinsats": 2,
     "spel": true,
@@ -130468,14 +130468,14 @@ window.BANK = [
     "poang": "(0/1/0)",
     "t": "<p>Ett isblock med massan 3,0 kg vid 0 °C dras 15 m över ett horisontellt underlag. Friktionstalet är 0,55. All friktionsvärme går till att smälta is.</p><p>Hur mycket is smälter?</p>",
     "kgInstruktion": "Isens smältvärme är 334 kJ/kg.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Friktionskraft: \\(F=\\mu mg\\)</p><div class=\"facit-matte\">\\[F=0{,}55\\cdot3{,}0\\cdot9{,}82\\approx16{,}2\\ \\mathrm{N}\\]</div></li><li><p class=\"facit-rubrik\">Arbete: \\(W=Fs\\)</p><div class=\"facit-matte\">\\[W=16{,}2\\cdot15=243\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Smältning: \\(E=l_s m\\), lös ut \\(m\\)</p><div class=\"facit-matte\">\\[m=\\frac{243}{334\\,000}\\approx0{,}000728\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,000728 kg, alltså 0,728 g.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Friktionskraft: \\(F=\\mu mg\\)</p><div class=\"facit-matte\">\\[F=0{,}55\\cdot3{,}0\\cdot9{,}82\\approx16{,}2\\ \\mathrm{N}\\]</div></li><li><p class=\"facit-rubrik\">Arbete: \\(W=Fs\\)</p><div class=\"facit-matte\">\\[W=16{,}2\\cdot15=243\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Smältning: \\(E=l_s m\\), lös ut \\(m\\)</p><div class=\"facit-matte\">\\[m=\\frac{243}{334\\,000}\\approx0{,}000728\\ \\mathrm{kg}=0{,}728\\ \\mathrm{g}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,728 g.</p></div>",
     "id": "7.214",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Energikedjor och värmebalans med fasövergång",
     "svarstyp": "numeriskt",
-    "rättSvar": 0.000727679640718563,
-    "tolerans": 5e-07,
+    "rättSvar": 0.727679640718563,
+    "tolerans": 0.0005,
     "självrättning": true,
     "formaga": [
       "modellering"
@@ -130483,15 +130483,15 @@ window.BANK = [
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Hur stort arbete utförs mot friktionen?</p>",
     "traningsniva": 3,
-    "svarEnhet": "kg",
+    "svarEnhet": "g",
     "familjNyckel": "fasandring__energikedjor_och_varmebalans_med_fasovergang",
     "arbetsinsats": 2,
     "spel": true,
     "svarVardesiffror": 3,
     "svarTabell": {
       "0": [
-        0.0007261976047904192,
-        0.0007269386227544911
+        0.726197604790419,
+        0.726938622754491
       ]
     }
   },
@@ -130503,14 +130503,14 @@ window.BANK = [
     "poang": "(0/1/0)",
     "t": "<p>Sjöis vid 0 °C tar upp solenergi med effekten 300 W per kvadratmeter i 6,0 timmar.</p><p>Hur tjockt islager smälter?</p>",
     "kgInstruktion": "Isens densitet är 917 kg/m³. Isens smältvärme är 334 kJ/kg.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tillförd energi på 1 m²: \\(E=Pt\\)</p><p>Tiden är 6,0 · 3600 = 21 600 s.</p><div class=\"facit-matte\">\\[E=300\\cdot21\\,600=6\\,480\\,000\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Smältning: \\(E=l_s m\\), lös ut \\(m\\)</p><div class=\"facit-matte\">\\[m=\\frac{6\\,480\\,000}{334\\,000}\\approx19{,}4\\ \\mathrm{kg}\\]</div></li><li><p class=\"facit-rubrik\">Densitet: \\(m=\\rho Ah\\), lös ut \\(h\\)</p><p>Arean är 1 m².</p><div class=\"facit-matte\">\\[h=\\frac{19{,}4}{917\\cdot1}\\approx0{,}021\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,021 m, alltså 2,1 cm.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tillförd energi på 1 m²: \\(E=Pt\\)</p><p>Tiden är 6,0 · 3600 = 21 600 s.</p><div class=\"facit-matte\">\\[E=300\\cdot21\\,600=6\\,480\\,000\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Smältning: \\(E=l_s m\\), lös ut \\(m\\)</p><div class=\"facit-matte\">\\[m=\\frac{6\\,480\\,000}{334\\,000}\\approx19{,}4\\ \\mathrm{kg}\\]</div></li><li><p class=\"facit-rubrik\">Densitet: \\(m=\\rho Ah\\), lös ut \\(h\\)</p><p>Arean är 1 m².</p><div class=\"facit-matte\">\\[h=\\frac{19{,}4}{917\\cdot1}\\approx0{,}021\\ \\mathrm{m}=2{,}1\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,1 cm.</p></div>",
     "id": "7.215",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Energikedjor och värmebalans med fasövergång",
     "svarstyp": "numeriskt",
-    "rättSvar": 0.02115724929639086,
-    "tolerans": 0.0005,
+    "rättSvar": 2.11572492963909,
+    "tolerans": 0.05,
     "självrättning": true,
     "formaga": [
       "modellering",
@@ -130519,7 +130519,7 @@ window.BANK = [
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Räkna på en kvadratmeter is. Hur mycket energi tar den upp?</p>",
     "traningsniva": 3,
-    "svarEnhet": "m",
+    "svarEnhet": "cm",
     "familjNyckel": "fasandring__energikedjor_och_varmebalans_med_fasovergang",
     "arbetsinsats": 2,
     "spel": true,
@@ -130533,14 +130533,14 @@ window.BANK = [
     "poang": "(1/0/0)",
     "t": "<p>Man lägger 400 g aluminiumkulor vid 30 °C i ett stort isblock vid 0 °C. All energi som kulorna avger smälter is.</p><p>Hur mycket is smälter?</p>",
     "kgInstruktion": "Aluminiumets specifika värmekapacitet är 0,90 kJ/(kg·K). Isens smältvärme är 334 kJ/kg.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kulorna svalnar till 0 °C: \\(E=cm\\Delta T\\)</p><p>Massan är 0,400 kg.</p><div class=\"facit-matte\">\\[E=0{,}90\\cdot0{,}400\\cdot30=10{,}8\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Smältning: \\(E=l_s m\\), lös ut \\(m\\)</p><div class=\"facit-matte\">\\[m=\\frac{10{,}8}{334}\\approx0{,}032\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,032 kg, alltså 32 g.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kulorna svalnar till 0 °C: \\(E=cm\\Delta T\\)</p><p>Massan är 0,400 kg.</p><div class=\"facit-matte\">\\[E=0{,}90\\cdot0{,}400\\cdot30=10{,}8\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Smältning: \\(E=l_s m\\), lös ut \\(m\\)</p><div class=\"facit-matte\">\\[m=\\frac{10{,}8}{334}\\approx0{,}032\\ \\mathrm{kg}=32\\ \\mathrm{g}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 32 g.</p></div>",
     "id": "7.216",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Energikedjor och värmebalans med fasövergång",
     "svarstyp": "numeriskt",
-    "rättSvar": 0.032335329341317366,
-    "tolerans": 0.0005,
+    "rättSvar": 32.3353293413174,
+    "tolerans": 0.5,
     "självrättning": true,
     "formaga": [
       "procedur",
@@ -130549,7 +130549,7 @@ window.BANK = [
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Hur mycket energi avger kulorna när de svalnar?</p>",
     "traningsniva": 3,
-    "svarEnhet": "kg",
+    "svarEnhet": "g",
     "familjNyckel": "fasandring__energikedjor_och_varmebalans_med_fasovergang",
     "arbetsinsats": 2,
     "spel": true,
@@ -130598,7 +130598,7 @@ window.BANK = [
     "poang": "(0/3/0)",
     "t": "<p>Följande blandningar görs i ett kärl. Bortse från eventuella värmeförluster till omgivningen.</p><ol type=\"a\"><li>Man lägger 100 g is vid 0 °C i 664 g vatten vid 20 °C. Vilken blir sluttemperaturen?</li><li>En isbit med massan 40 g och temperaturen 0 °C ska precis smälta i vatten vid 10 °C. Hur mycket vatten behövs?</li><li>Man blandar 200 g vatten vid 20 °C med 100 g is vid 0 °C. Hur mycket is smälter?</li></ol>",
     "kgInstruktion": "Vattnets specifika värmekapacitet är 4,18 kJ/(kg·K). Isens smältvärme är 334 kJ/kg.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vattnet kan avge: \\(E=cm\\Delta T\\)</p><div class=\"facit-matte\">\\[E_1=4{,}18\\cdot0{,}664\\cdot20\\approx55{,}5\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Isen behöver: \\(E=l_s m\\)</p><div class=\"facit-matte\">\\[E_2=334\\cdot0{,}100=33{,}4\\ \\mathrm{kJ}\\]</div><p>All is smälter, eftersom vattnet kan avge mer energi än så.</p></li><li><p class=\"facit-rubrik\">Resten värmer allt vatten</p><div class=\"facit-matte\">\\[E_3=55{,}5-33{,}4=22{,}1\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Energi vid temperaturändring: \\(E=cm\\Delta T\\), lös ut \\(\\Delta T\\)</p><p>Vattnet har nu massan 0,764 kg och värms från 0 °C.</p><div class=\"facit-matte\">\\[\\Delta T=\\frac{22{,}1}{4{,}18\\cdot0{,}764}\\approx6{,}9\\ \\mathrm{K}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6,9 °C.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Isen behöver: \\(E=l_s m\\)</p><div class=\"facit-matte\">\\[E=334\\cdot0{,}040=13{,}36\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Vattnet avger lika mycket: \\(E=cm\\Delta T\\), lös ut \\(m\\)</p><p>Vattnet svalnar från 10 °C till 0 °C.</p><div class=\"facit-matte\">\\[m=\\frac{E}{c\\Delta T}=\\frac{13{,}36}{4{,}18\\cdot10}\\approx0{,}320\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,320 kg.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vattnet kan avge: \\(E=cm\\Delta T\\)</p><div class=\"facit-matte\">\\[E=4{,}18\\cdot0{,}200\\cdot20=16{,}72\\ \\mathrm{kJ}\\]</div><p>All is kräver 334 · 0,100 = 33,4 kJ, så bara en del smälter.</p></li><li><p class=\"facit-rubrik\">Smältning: \\(E=l_s m\\), lös ut \\(m\\)</p><div class=\"facit-matte\">\\[m=\\frac{16{,}72}{334}\\approx0{,}050\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,050 kg, alltså 50 g.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vattnet kan avge: \\(E=cm\\Delta T\\)</p><div class=\"facit-matte\">\\[E_1=4{,}18\\cdot0{,}664\\cdot20\\approx55{,}5\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Isen behöver: \\(E=l_s m\\)</p><div class=\"facit-matte\">\\[E_2=334\\cdot0{,}100=33{,}4\\ \\mathrm{kJ}\\]</div><p>All is smälter, eftersom vattnet kan avge mer energi än så.</p></li><li><p class=\"facit-rubrik\">Resten värmer allt vatten</p><div class=\"facit-matte\">\\[E_3=55{,}5-33{,}4=22{,}1\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Energi vid temperaturändring: \\(E=cm\\Delta T\\), lös ut \\(\\Delta T\\)</p><p>Vattnet har nu massan 0,764 kg och värms från 0 °C.</p><div class=\"facit-matte\">\\[\\Delta T=\\frac{22{,}1}{4{,}18\\cdot0{,}764}\\approx6{,}9\\ \\mathrm{K}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6,9 °C.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Isen behöver: \\(E=l_s m\\)</p><div class=\"facit-matte\">\\[E=334\\cdot0{,}040=13{,}36\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Vattnet avger lika mycket: \\(E=cm\\Delta T\\), lös ut \\(m\\)</p><p>Vattnet svalnar från 10 °C till 0 °C.</p><div class=\"facit-matte\">\\[m=\\frac{E}{c\\Delta T}=\\frac{13{,}36}{4{,}18\\cdot10}\\approx0{,}320\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,320 kg.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vattnet kan avge: \\(E=cm\\Delta T\\)</p><div class=\"facit-matte\">\\[E=4{,}18\\cdot0{,}200\\cdot20=16{,}72\\ \\mathrm{kJ}\\]</div><p>All is kräver 334 · 0,100 = 33,4 kJ, så bara en del smälter.</p></li><li><p class=\"facit-rubrik\">Smältning: \\(E=l_s m\\), lös ut \\(m\\)</p><div class=\"facit-matte\">\\[m=\\frac{16{,}72}{334}\\approx0{,}050\\ \\mathrm{kg}=50\\ \\mathrm{g}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 50 g.</p></div></div></div>",
     "id": "7.218",
     "miniräknare": true,
     "geogebra": false,
@@ -130607,12 +130607,12 @@ window.BANK = [
     "rättSvar": [
       6.923520128259725,
       0.3196172248803828,
-      0.05005988023952095
+      50.059880239521
     ],
     "tolerans": [
       0.05,
       0.0005,
-      0.0005
+      0.5
     ],
     "självrättning": true,
     "formaga": [
@@ -130633,7 +130633,7 @@ window.BANK = [
     "svarEnhet": [
       "°C",
       "kg",
-      "kg"
+      "g"
     ],
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Bortse från eventuella värmeförluster till omgivningen.</p>",
@@ -130666,7 +130666,7 @@ window.BANK = [
         "etikett": "c",
         "fraga": "Man blandar 200 g vatten vid 20 °C med 100 g is vid 0 °C. Hur mycket is smälter?",
         "t": "<p>Bortse från eventuella värmeförluster till omgivningen.</p><p>Man blandar 200 g vatten vid 20 °C med 100 g is vid 0 °C. Hur mycket is smälter?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vattnet kan avge: \\(E=cm\\Delta T\\)</p><div class=\"facit-matte\">\\[E=4{,}18\\cdot0{,}200\\cdot20=16{,}72\\ \\mathrm{kJ}\\]</div><p>All is kräver 334 · 0,100 = 33,4 kJ, så bara en del smälter.</p></li><li><p class=\"facit-rubrik\">Smältning: \\(E=l_s m\\), lös ut \\(m\\)</p><div class=\"facit-matte\">\\[m=\\frac{16{,}72}{334}\\approx0{,}050\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,050 kg, alltså 50 g.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vattnet kan avge: \\(E=cm\\Delta T\\)</p><div class=\"facit-matte\">\\[E=4{,}18\\cdot0{,}200\\cdot20=16{,}72\\ \\mathrm{kJ}\\]</div><p>All is kräver 334 · 0,100 = 33,4 kJ, så bara en del smälter.</p></li><li><p class=\"facit-rubrik\">Smältning: \\(E=l_s m\\), lös ut \\(m\\)</p><div class=\"facit-matte\">\\[m=\\frac{16{,}72}{334}\\approx0{,}050\\ \\mathrm{kg}=50\\ \\mathrm{g}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 50 g.</p></div>",
         "ledtrad": "<p>Hur mycket energi lämnar vattnet när det kyls till 0 °C? Hur mycket is räcker det till?</p>",
         "niva": "C",
         "poang": "(0/1/0)",
@@ -130694,14 +130694,14 @@ window.BANK = [
     "poang": "(0/1/0)",
     "t": "<p>En kopparstav med massan 250 g vid −130 °C läggs i en stor blandning av is och vatten vid 0 °C.</p><p>Hur mycket vatten fryser till is? Bortse från eventuella värmeförluster till omgivningen.</p>",
     "kgInstruktion": "Kopparns specifika värmekapacitet är 0,385 kJ/(kg·K). Isens smältvärme är 334 kJ/kg.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kopparn tar upp: \\(E=cm\\Delta T\\)</p><p>Staven värms 130 K till 0 °C och har massan 0,250 kg.</p><div class=\"facit-matte\">\\[E=0{,}385\\cdot0{,}250\\cdot130\\approx12{,}5\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Vatten avger energin när det fryser: \\(E=l_s m\\), lös ut \\(m\\)</p><div class=\"facit-matte\">\\[m=\\frac{12{,}5}{334}\\approx0{,}037\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,037 kg, alltså 37 g.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kopparn tar upp: \\(E=cm\\Delta T\\)</p><p>Staven värms 130 K till 0 °C och har massan 0,250 kg.</p><div class=\"facit-matte\">\\[E=0{,}385\\cdot0{,}250\\cdot130\\approx12{,}5\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Vatten avger energin när det fryser: \\(E=l_s m\\), lös ut \\(m\\)</p><div class=\"facit-matte\">\\[m=\\frac{12{,}5}{334}\\approx0{,}037\\ \\mathrm{kg}=37\\ \\mathrm{g}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 37 g.</p></div>",
     "id": "7.219",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Energikedjor och värmebalans med fasövergång",
     "svarstyp": "numeriskt",
-    "rättSvar": 0.037462574850299406,
-    "tolerans": 0.0005,
+    "rättSvar": 37.4625748502994,
+    "tolerans": 0.5,
     "självrättning": true,
     "formaga": [
       "procedur",
@@ -130710,7 +130710,7 @@ window.BANK = [
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Staven tar upp energi från vattnet. Vad händer då med vatten som redan är 0 °C?</p>",
     "traningsniva": 3,
-    "svarEnhet": "kg",
+    "svarEnhet": "g",
     "familjNyckel": "fasandring__energikedjor_och_varmebalans_med_fasovergang",
     "arbetsinsats": 2,
     "spel": true,
@@ -130970,7 +130970,7 @@ window.BANK = [
     "poang": "(0/2/0)",
     "t": "<p>En guldsmed kyler 56 g flytande silver vid smältpunkten 962 °C med vatten vid 10 °C. Bortse från eventuella värmeförluster till omgivningen.</p><ol type=\"a\"><li>Silvret läggs i vatten och svalnar till 20 °C. Vattnet får också temperaturen 20 °C. Hur mycket vatten behövs?</li><li>I ett annat försök kyls silvret till 100 °C genom att vatten vid 10 °C värms och förångas vid 100 °C. Hur mycket vatten behöver förångas?</li></ol>",
     "kgInstruktion": "Silvrets specifika värmekapacitet är 0,235 kJ/(kg·K) och smältvärmet är 105 kJ/kg. Vattnets specifika värmekapacitet är 4,18 kJ/(kg·K). Vattnets ångbildningsvärme är 2260 kJ/kg.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Silvret stelnar: \\(E=l_s m\\)</p><p>Massan är 0,056 kg.</p><div class=\"facit-matte\">\\[E_1=105\\cdot0{,}056=5{,}88\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Silvret svalnar till 20 °C: \\(E=cm\\Delta T\\)</p><p>Temperaturen sjunker med 962 − 20 = 942 K.</p><div class=\"facit-matte\">\\[E_2=0{,}235\\cdot0{,}056\\cdot942\\approx12{,}40\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Vattnet tar upp all energi: \\(E=cm\\Delta T\\), lös ut \\(m\\)</p><p>Vattnet värms 20 − 10 = 10 K.</p><div class=\"facit-matte\">\\[m=\\frac{5{,}88+12{,}40}{4{,}18\\cdot10}\\approx0{,}437\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,437 kg.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Silvret stelnar: \\(E=l_s m\\)</p><p>Massan är 0,056 kg.</p><div class=\"facit-matte\">\\[E_1=105\\cdot0{,}056=5{,}88\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Silvret svalnar till 100 °C: \\(E=cm\\Delta T\\)</p><p>Temperaturen sjunker med 962 − 100 = 862 K.</p><div class=\"facit-matte\">\\[E_2=0{,}235\\cdot0{,}056\\cdot862\\approx11{,}34\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Energi för ett kilogram vatten: \\(c\\Delta T+l_{\\text{å}}\\)</p><div class=\"facit-matte\">\\[4{,}18\\cdot90+2260\\approx2636\\ \\mathrm{kJ/kg}\\]</div></li><li><p class=\"facit-rubrik\">Vattnets massa: energin delad med energin per kilogram</p><div class=\"facit-matte\">\\[m=\\frac{5{,}88+11{,}34}{2636}\\approx0{,}0065\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,0065 kg, alltså 6,5 g.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Silvret stelnar: \\(E=l_s m\\)</p><p>Massan är 0,056 kg.</p><div class=\"facit-matte\">\\[E_1=105\\cdot0{,}056=5{,}88\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Silvret svalnar till 20 °C: \\(E=cm\\Delta T\\)</p><p>Temperaturen sjunker med 962 − 20 = 942 K.</p><div class=\"facit-matte\">\\[E_2=0{,}235\\cdot0{,}056\\cdot942\\approx12{,}40\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Vattnet tar upp all energi: \\(E=cm\\Delta T\\), lös ut \\(m\\)</p><p>Vattnet värms 20 − 10 = 10 K.</p><div class=\"facit-matte\">\\[m=\\frac{5{,}88+12{,}40}{4{,}18\\cdot10}\\approx0{,}437\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,437 kg.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Silvret stelnar: \\(E=l_s m\\)</p><p>Massan är 0,056 kg.</p><div class=\"facit-matte\">\\[E_1=105\\cdot0{,}056=5{,}88\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Silvret svalnar till 100 °C: \\(E=cm\\Delta T\\)</p><p>Temperaturen sjunker med 962 − 100 = 862 K.</p><div class=\"facit-matte\">\\[E_2=0{,}235\\cdot0{,}056\\cdot862\\approx11{,}34\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Energi för ett kilogram vatten: \\(c\\Delta T+l_{\\text{å}}\\)</p><div class=\"facit-matte\">\\[4{,}18\\cdot90+2260\\approx2636\\ \\mathrm{kJ/kg}\\]</div></li><li><p class=\"facit-rubrik\">Vattnets massa: energin delad med energin per kilogram</p><div class=\"facit-matte\">\\[m=\\frac{5{,}88+11{,}34}{2636}\\approx0{,}0065\\ \\mathrm{kg}=6{,}5\\ \\mathrm{g}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6,5 g.</p></div></div></div>",
     "id": "7.224",
     "miniräknare": true,
     "geogebra": false,
@@ -130978,11 +130978,11 @@ window.BANK = [
     "svarstyp": "flera_delar",
     "rättSvar": [
       0.43724210526315793,
-      0.006533616569304302
+      6.5336165693043
     ],
     "tolerans": [
       0.0005,
-      5e-05
+      0.05
     ],
     "självrättning": true,
     "formaga": [
@@ -131000,7 +131000,7 @@ window.BANK = [
     ],
     "svarEnhet": [
       "kg",
-      "kg"
+      "g"
     ],
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>En guldsmed kyler 56 g flytande silver vid smältpunkten 962 °C med vatten vid 10 °C. Bortse från eventuella värmeförluster till omgivningen.</p>",
@@ -131021,7 +131021,7 @@ window.BANK = [
         "etikett": "b",
         "fraga": "Silvret kyls till 100 °C genom att vatten vid 10 °C värms och förångas vid 100 °C. Hur mycket vatten behöver förångas?",
         "t": "<p>En guldsmed kyler 56 g flytande silver vid smältpunkten 962 °C med vatten vid 10 °C. Bortse från eventuella värmeförluster till omgivningen.</p><p>Silvret kyls till 100 °C genom att vatten vid 10 °C värms och förångas vid 100 °C. Hur mycket vatten behöver förångas?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Silvret stelnar: \\(E=l_s m\\)</p><p>Massan är 0,056 kg.</p><div class=\"facit-matte\">\\[E_1=105\\cdot0{,}056=5{,}88\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Silvret svalnar till 100 °C: \\(E=cm\\Delta T\\)</p><p>Temperaturen sjunker med 962 − 100 = 862 K.</p><div class=\"facit-matte\">\\[E_2=0{,}235\\cdot0{,}056\\cdot862\\approx11{,}34\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Energi för ett kilogram vatten: \\(c\\Delta T+l_{\\text{å}}\\)</p><div class=\"facit-matte\">\\[4{,}18\\cdot90+2260\\approx2636\\ \\mathrm{kJ/kg}\\]</div></li><li><p class=\"facit-rubrik\">Vattnets massa: energin delad med energin per kilogram</p><div class=\"facit-matte\">\\[m=\\frac{5{,}88+11{,}34}{2636}\\approx0{,}0065\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,0065 kg, alltså 6,5 g.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Silvret stelnar: \\(E=l_s m\\)</p><p>Massan är 0,056 kg.</p><div class=\"facit-matte\">\\[E_1=105\\cdot0{,}056=5{,}88\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Silvret svalnar till 100 °C: \\(E=cm\\Delta T\\)</p><p>Temperaturen sjunker med 962 − 100 = 862 K.</p><div class=\"facit-matte\">\\[E_2=0{,}235\\cdot0{,}056\\cdot862\\approx11{,}34\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Energi för ett kilogram vatten: \\(c\\Delta T+l_{\\text{å}}\\)</p><div class=\"facit-matte\">\\[4{,}18\\cdot90+2260\\approx2636\\ \\mathrm{kJ/kg}\\]</div></li><li><p class=\"facit-rubrik\">Vattnets massa: energin delad med energin per kilogram</p><div class=\"facit-matte\">\\[m=\\frac{5{,}88+11{,}34}{2636}\\approx0{,}0065\\ \\mathrm{kg}=6{,}5\\ \\mathrm{g}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6,5 g.</p></div>",
         "ledtrad": "<p>Hur mycket energi tar ett kilogram vatten upp när det värms och förångas?</p>",
         "niva": "C",
         "poang": "(0/1/0)",
@@ -133278,7 +133278,7 @@ window.BANK = [
     "poang": "(2/0/0)",
     "t": "<p>En 3,5 m lång kabel har två runda kopparledare med diametern 1,628 mm vardera. Strömmen är 18 A.</p><ol type=\"a\"><li>Vilken effekt blir värme i kabeln?</li><li>Vad kostar denna energi under 360 timmar om elpriset är 2,0 kr/kWh?</li></ol>",
     "kgInstruktion": "Kopparns resistivitet är 1,7·10⁻⁸ Ωm.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Strömmen går genom både fram- och återledare:</p><div class=\"facit-matte\">\\[L=2\\cdot3{,}5=7{,}0\\ \\mathrm{m}\\]</div><p>Radien är \\(\\dfrac{1{,}628}{2}=0{,}814\\) mm = 0,000814 m.</p></li><li><p class=\"facit-rubrik\">Cirkelns area: \\(A=\\pi r^2\\)</p><div class=\"facit-matte\">\\[A=\\pi\\cdot0{,}000814^2\\approx2{,}08\\cdot10^{-6}\\ \\mathrm{m^2}\\]</div></li><li><p class=\"facit-rubrik\">Ledningsresistans: \\(R=\\dfrac{\\rho L}{A}\\)</p><div class=\"facit-matte\">\\[R=\\frac{1{,}7\\cdot10^{-8}\\cdot7{,}0}{\\pi\\cdot0{,}000814^2}\\approx0{,}05717\\ \\Omega\\]</div></li><li><p class=\"facit-rubrik\">Effekt i en resistor: \\(P=I^2R\\)</p><p>Använd den oavrundade resistansen.</p><div class=\"facit-matte\">\\[P=18^2\\cdot\\frac{1{,}7\\cdot10^{-8}\\cdot7{,}0}{\\pi\\cdot0{,}000814^2}\\approx18{,}522\\ \\mathrm W\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(18{,}5\\ \\mathrm W\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energi: \\(E=Pt\\)</p><p>Använd effekten från a) med full precision och omvandla W till kW.</p><div class=\"facit-matte\">\\[E\\approx0{,}01852223\\cdot360\\approx6{,}668\\ \\mathrm{kWh}\\]</div></li><li><p class=\"facit-rubrik\">Elkostnad: \\(K=E\\cdot\\text{pris per kWh}\\)</p><div class=\"facit-matte\">\\[K\\approx6{,}668003\\cdot2{,}0\\approx13{,}34\\ \\mathrm{kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(13{,}34\\ \\mathrm{kr}\\).</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Strömmen går genom både fram- och återledare:</p><div class=\"facit-matte\">\\[L=2\\cdot3{,}5=7{,}0\\ \\mathrm{m}\\]</div><p>Radien är \\(\\dfrac{1{,}628}{2}=0{,}814\\) mm = 0,000814 m.</p></li><li><p class=\"facit-rubrik\">Cirkelns area: \\(A=\\pi r^2\\)</p><div class=\"facit-matte\">\\[A=\\pi\\cdot0{,}000814^2\\approx2{,}08\\cdot10^{-6}\\ \\mathrm{m^2}\\]</div></li><li><p class=\"facit-rubrik\">Ledningsresistans: \\(R=\\dfrac{\\rho L}{A}\\)</p><div class=\"facit-matte\">\\[R=\\frac{1{,}7\\cdot10^{-8}\\cdot7{,}0}{\\pi\\cdot0{,}000814^2}\\approx0{,}05717\\ \\Omega\\]</div></li><li><p class=\"facit-rubrik\">Effekt i en resistor: \\(P=I^2R\\)</p><p>Använd den oavrundade resistansen.</p><div class=\"facit-matte\">\\[P=18^2\\cdot\\frac{1{,}7\\cdot10^{-8}\\cdot7{,}0}{\\pi\\cdot0{,}000814^2}\\approx18{,}522\\ \\mathrm W\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(18{,}5\\ \\mathrm W\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energi: \\(E=Pt\\)</p><p>Använd effekten från a) med full precision och omvandla W till kW.</p><div class=\"facit-matte\">\\[E\\approx0{,}018522\\cdot360\\approx6{,}668\\ \\mathrm{kWh}\\]</div></li><li><p class=\"facit-rubrik\">Elkostnad: \\(K=E\\cdot\\text{pris per kWh}\\)</p><div class=\"facit-matte\">\\[K\\approx6{,}668\\cdot2{,}0\\approx13{,}34\\ \\mathrm{kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(13{,}34\\ \\mathrm{kr}\\).</p></div></div></div>",
     "id": "8.461",
     "miniräknare": true,
     "geogebra": false,
@@ -135741,7 +135741,7 @@ window.BANK = [
     "poang": "(2/0/0)",
     "t": "<p>En tennisboll kommer med 30 m/s mot en racket och lämnar den med 30 m/s i rakt motsatt riktning. Kontakttiden är 4,7 ms.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 170\" width=\"440\" height=\"170\" role=\"img\" aria-label=\"En tennisboll kommer med 30 m/s mot en racket och lämnar den med 30 m/s rakt tillbaka. Kontakttiden är 4,7 ms.\" style=\"max-width:100%;height:auto\"><title>En tennisboll kommer med 30 m/s mot en racket och lämnar den med 30 m/s rakt tillbaka. Kontakttiden är 4,7 ms.</title><rect width=\"440\" height=\"170\" fill=\"#fff\"/><ellipse cx=\"330.0\" cy=\"85.0\" rx=\"34.0\" ry=\"52.0\" fill=\"#f7fafc\" stroke=\"#203746\" stroke-width=\"3\"/><line x1=\"330.0\" y1=\"137.0\" x2=\"330.0\" y2=\"166.0\" stroke=\"#5d3a1a\" stroke-width=\"7\"/><line x1=\"303.0\" y1=\"40.0\" x2=\"303.0\" y2=\"130.0\" stroke=\"#c9d3da\" stroke-width=\"1\"/><line x1=\"300.0\" y1=\"46.0\" x2=\"360.0\" y2=\"46.0\" stroke=\"#c9d3da\" stroke-width=\"1\"/><line x1=\"312.0\" y1=\"40.0\" x2=\"312.0\" y2=\"130.0\" stroke=\"#c9d3da\" stroke-width=\"1\"/><line x1=\"300.0\" y1=\"59.0\" x2=\"360.0\" y2=\"59.0\" stroke=\"#c9d3da\" stroke-width=\"1\"/><line x1=\"321.0\" y1=\"40.0\" x2=\"321.0\" y2=\"130.0\" stroke=\"#c9d3da\" stroke-width=\"1\"/><line x1=\"300.0\" y1=\"72.0\" x2=\"360.0\" y2=\"72.0\" stroke=\"#c9d3da\" stroke-width=\"1\"/><line x1=\"330.0\" y1=\"40.0\" x2=\"330.0\" y2=\"130.0\" stroke=\"#c9d3da\" stroke-width=\"1\"/><line x1=\"300.0\" y1=\"85.0\" x2=\"360.0\" y2=\"85.0\" stroke=\"#c9d3da\" stroke-width=\"1\"/><line x1=\"339.0\" y1=\"40.0\" x2=\"339.0\" y2=\"130.0\" stroke=\"#c9d3da\" stroke-width=\"1\"/><line x1=\"300.0\" y1=\"98.0\" x2=\"360.0\" y2=\"98.0\" stroke=\"#c9d3da\" stroke-width=\"1\"/><line x1=\"348.0\" y1=\"40.0\" x2=\"348.0\" y2=\"130.0\" stroke=\"#c9d3da\" stroke-width=\"1\"/><line x1=\"300.0\" y1=\"111.0\" x2=\"360.0\" y2=\"111.0\" stroke=\"#c9d3da\" stroke-width=\"1\"/><line x1=\"357.0\" y1=\"40.0\" x2=\"357.0\" y2=\"130.0\" stroke=\"#c9d3da\" stroke-width=\"1\"/><line x1=\"300.0\" y1=\"124.0\" x2=\"360.0\" y2=\"124.0\" stroke=\"#c9d3da\" stroke-width=\"1\"/><circle cx=\"270.0\" cy=\"85.0\" r=\"12.0\" fill=\"#d4e157\" stroke=\"#203746\" stroke-width=\"2\"/><line x1=\"90.0\" y1=\"66.0\" x2=\"229.0\" y2=\"66.0\" stroke=\"#0b6fa4\" stroke-width=\"3\"/><polygon points=\"240.0,66.0 229.0,71.0 229.0,61.0\" fill=\"#0b6fa4\"/><text x=\"165.0\" y=\"56.0\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\">in: 30 m/s</text><line x1=\"240.0\" y1=\"106.0\" x2=\"101.0\" y2=\"106.0\" stroke=\"#b25c17\" stroke-width=\"3\"/><polygon points=\"90.0,106.0 101.0,101.0 101.0,111.0\" fill=\"#b25c17\"/><text x=\"165.0\" y=\"128.0\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\">ut: 30 m/s</text><text x=\"165.0\" y=\"156.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\">kontakttid 4,7 ms</text></svg></span><p>Bestäm medelaccelerationen.</p>",
     "kgInstruktion": "Riktningen bort från racketen räknas som positiv riktning.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet med tecken (bort från racketen positiv)</p><div class=\"facit-matte\">\\[\\begin{aligned}&v_0=-30\\ \\mathrm{m/s}\\\\&v=+30\\ \\mathrm{m/s}\\\\&\\Delta t=4{,}7\\ \\mathrm{ms}=0{,}0047\\ \\mathrm s\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Medelacceleration: \\(a_m=\\dfrac{\\Delta v}{\\Delta t}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}a_m&=\\frac{30-(-30)}{0{,}0047}\\\\&=\\frac{60}{0{,}0047}\\\\&\\approx+12\\,765{,}96\\ \\mathrm{m/s^2}\\end{aligned}\\]</div><p>Trots samma fart före och efter är hastighetsändringen 60 m/s, eftersom riktningen byts.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka \\(1{,}3\\cdot10^4\\) m/s².</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet med tecken (bort från racketen positiv)</p><div class=\"facit-matte\">\\[\\begin{aligned}&v_0=-30\\ \\mathrm{m/s}\\\\&v=+30\\ \\mathrm{m/s}\\\\&\\Delta t=4{,}7\\ \\mathrm{ms}=0{,}0047\\ \\mathrm s\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Medelacceleration: \\(a_m=\\dfrac{\\Delta v}{\\Delta t}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}a_m&=\\frac{30-(-30)}{0{,}0047}\\\\&=\\frac{60}{0{,}0047}\\\\&\\approx1{,}3\\cdot10^4\\ \\mathrm{m/s^2}\\end{aligned}\\]</div><p>Trots samma fart före och efter är hastighetsändringen 60 m/s, eftersom riktningen byts.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka \\(1{,}3\\cdot10^4\\) m/s².</p></div>",
     "familj": "Medelacceleration",
     "formaga": [
       "procedur"
@@ -149556,7 +149556,7 @@ window.BANK = [
     "typ": "tillämpa densitet i en fysikalisk beräkning",
     "poang": "(2/0/0)",
     "t": "<p>Hur stor volym har 56 g koppar?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Volym: \\(V=\\dfrac{m}{\\rho}\\)</p><p>Vi söker volymen av kopparn.</p><div class=\"facit-matte\">\\[\\begin{aligned}V&=\\frac{56\\ \\mathrm g}{8{,}96\\ \\mathrm{g/cm^3}}\\\\&=6{,}25\\ \\mathrm{cm^3}\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6{,}25\\ \\mathrm{cm^3}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Volym: \\(V=\\dfrac{m}{\\rho}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}V&=\\frac{56\\ \\mathrm g}{8{,}96\\ \\mathrm{g/cm^3}}\\\\&=6{,}25\\ \\mathrm{cm^3}\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6{,}25\\ \\mathrm{cm^3}\\).</p></div>",
     "familj": "Massa, volym och densitet",
     "formaga": [
       "procedur"
@@ -149667,7 +149667,7 @@ window.BANK = [
     "typ": "tillämpa densitet i en fysikalisk beräkning",
     "poang": "(2/0/0)",
     "t": "<p>En byggkloss tillverkas av 38,5 liter lättbetong med densiteten 275 kg/m³. Bestäm klossens massa.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Enhetsbyte: \\(1\\ \\mathrm l=10^{-3}\\ \\mathrm{m^3}\\)</p><p>Densiteten är 275 kg/m³. Vi söker byggklossens massa.</p><div class=\"facit-matte\">\\[38{,}5\\ \\mathrm l=0{,}0385\\ \\mathrm{m^3}\\]</div></li><li><p class=\"facit-rubrik\">Massa: \\(m=\\rho V\\)</p><div class=\"facit-matte\">\\[m=275\\cdot0{,}0385=10{,}5875\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(10{,}6\\ \\mathrm{kg}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Enhetsbyte: \\(1\\ \\mathrm l=10^{-3}\\ \\mathrm{m^3}\\)</p><div class=\"facit-matte\">\\[38{,}5\\ \\mathrm l=0{,}0385\\ \\mathrm{m^3}\\]</div></li><li><p class=\"facit-rubrik\">Massa: \\(m=\\rho V\\)</p><div class=\"facit-matte\">\\[m=275\\cdot0{,}0385=10{,}5875\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(10{,}6\\ \\mathrm{kg}\\).</p></div>",
     "familj": "Massa, volym och densitet",
     "formaga": [
       "procedur"
@@ -149723,7 +149723,7 @@ window.BANK = [
     "typ": "tillämpa fysikaliska samband i flera steg",
     "poang": "(2/0/0)",
     "t": "<p>Glykolen i en dunk har volymen 5,00 liter och massan 5600 g.</p><ol type=\"a\"><li>Bestäm densiteten i g/cm³.</li><li>Ange glykolens densitet i kg/m³.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Enhetsbyte: \\(1\\ \\mathrm l=1000\\ \\mathrm{cm^3}\\)</p><p>Glykolens massa är 5600 g. Vi söker densiteten.</p><div class=\"facit-matte\">\\[5{,}00\\ \\mathrm l=5000\\ \\mathrm{cm^3}\\]</div></li><li><p class=\"facit-rubrik\">Densitet: \\(\\rho=\\dfrac{m}{V}\\)</p><div class=\"facit-matte\">\\[\\rho=\\frac{5600}{5000}=1{,}12\\ \\mathrm{g/cm^3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}12\\ \\mathrm{g/cm^3}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Enhetsbyte: \\(1\\ \\mathrm l=1000\\ \\mathrm{cm^3}\\)</p><p>Glykolens massa är 5600 g. Vi söker densiteten.</p><div class=\"facit-matte\">\\[5{,}00\\ \\mathrm l=5000\\ \\mathrm{cm^3}\\]</div></li><li><p class=\"facit-rubrik\">Densitet: \\(\\rho=\\dfrac{m}{V}\\)</p><div class=\"facit-matte\">\\[\\rho=\\frac{5600}{5000}=1{,}12\\ \\mathrm{g/cm^3}\\]</div></li><li><p class=\"facit-rubrik\">Densitetsenheter: \\(1\\ \\mathrm{g/cm^3}=1000\\ \\mathrm{kg/m^3}\\)</p><div class=\"facit-matte\">\\[1{,}12\\ \\mathrm{g/cm^3}=1120\\ \\mathrm{kg/m^3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1120\\ \\mathrm{kg/m^3}\\).</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Enhetsbyte: \\(1\\ \\mathrm l=1000\\ \\mathrm{cm^3}\\)</p><div class=\"facit-matte\">\\[5{,}00\\ \\mathrm l=5000\\ \\mathrm{cm^3}\\]</div></li><li><p class=\"facit-rubrik\">Densitet: \\(\\rho=\\dfrac{m}{V}\\)</p><div class=\"facit-matte\">\\[\\rho=\\frac{5600}{5000}=1{,}12\\ \\mathrm{g/cm^3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}12\\ \\mathrm{g/cm^3}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Enhetsbyte: \\(1\\ \\mathrm l=1000\\ \\mathrm{cm^3}\\)</p><div class=\"facit-matte\">\\[5{,}00\\ \\mathrm l=5000\\ \\mathrm{cm^3}\\]</div></li><li><p class=\"facit-rubrik\">Densitet: \\(\\rho=\\dfrac{m}{V}\\)</p><div class=\"facit-matte\">\\[\\rho=\\frac{5600}{5000}=1{,}12\\ \\mathrm{g/cm^3}\\]</div></li><li><p class=\"facit-rubrik\">Densitetsenheter: \\(1\\ \\mathrm{g/cm^3}=1000\\ \\mathrm{kg/m^3}\\)</p><div class=\"facit-matte\">\\[1{,}12\\ \\mathrm{g/cm^3}=1120\\ \\mathrm{kg/m^3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1120\\ \\mathrm{kg/m^3}\\).</p></div></div></div>",
     "familj": "Massa, volym och densitet",
     "formaga": [
       "procedur"
@@ -149765,7 +149765,7 @@ window.BANK = [
         "etikett": "a",
         "fraga": "Bestäm densiteten i g/cm³.",
         "t": "<p>Glykolen i en dunk har volymen 5,00 liter och massan 5600 g.</p><p>Bestäm densiteten i g/cm³.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Enhetsbyte: \\(1\\ \\mathrm l=1000\\ \\mathrm{cm^3}\\)</p><p>Glykolens massa är 5600 g. Vi söker densiteten.</p><div class=\"facit-matte\">\\[5{,}00\\ \\mathrm l=5000\\ \\mathrm{cm^3}\\]</div></li><li><p class=\"facit-rubrik\">Densitet: \\(\\rho=\\dfrac{m}{V}\\)</p><div class=\"facit-matte\">\\[\\rho=\\frac{5600}{5000}=1{,}12\\ \\mathrm{g/cm^3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}12\\ \\mathrm{g/cm^3}\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Enhetsbyte: \\(1\\ \\mathrm l=1000\\ \\mathrm{cm^3}\\)</p><div class=\"facit-matte\">\\[5{,}00\\ \\mathrm l=5000\\ \\mathrm{cm^3}\\]</div></li><li><p class=\"facit-rubrik\">Densitet: \\(\\rho=\\dfrac{m}{V}\\)</p><div class=\"facit-matte\">\\[\\rho=\\frac{5600}{5000}=1{,}12\\ \\mathrm{g/cm^3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}12\\ \\mathrm{g/cm^3}\\).</p></div>",
         "ledtrad": "<p>Hur många kubikcentimeter är fem liter?</p>",
         "niva": "E",
         "traningsniva": 2,
@@ -149776,7 +149776,7 @@ window.BANK = [
         "etikett": "b",
         "fraga": "Ange glykolens densitet i kg/m³.",
         "t": "<p>Glykolen i en dunk har volymen 5,00 liter och massan 5600 g.</p><p>Ange glykolens densitet i kg/m³.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Enhetsbyte: \\(1\\ \\mathrm l=1000\\ \\mathrm{cm^3}\\)</p><p>Glykolens massa är 5600 g. Vi söker densiteten.</p><div class=\"facit-matte\">\\[5{,}00\\ \\mathrm l=5000\\ \\mathrm{cm^3}\\]</div></li><li><p class=\"facit-rubrik\">Densitet: \\(\\rho=\\dfrac{m}{V}\\)</p><div class=\"facit-matte\">\\[\\rho=\\frac{5600}{5000}=1{,}12\\ \\mathrm{g/cm^3}\\]</div></li><li><p class=\"facit-rubrik\">Densitetsenheter: \\(1\\ \\mathrm{g/cm^3}=1000\\ \\mathrm{kg/m^3}\\)</p><div class=\"facit-matte\">\\[1{,}12\\ \\mathrm{g/cm^3}=1120\\ \\mathrm{kg/m^3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1120\\ \\mathrm{kg/m^3}\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Enhetsbyte: \\(1\\ \\mathrm l=1000\\ \\mathrm{cm^3}\\)</p><div class=\"facit-matte\">\\[5{,}00\\ \\mathrm l=5000\\ \\mathrm{cm^3}\\]</div></li><li><p class=\"facit-rubrik\">Densitet: \\(\\rho=\\dfrac{m}{V}\\)</p><div class=\"facit-matte\">\\[\\rho=\\frac{5600}{5000}=1{,}12\\ \\mathrm{g/cm^3}\\]</div></li><li><p class=\"facit-rubrik\">Densitetsenheter: \\(1\\ \\mathrm{g/cm^3}=1000\\ \\mathrm{kg/m^3}\\)</p><div class=\"facit-matte\">\\[1{,}12\\ \\mathrm{g/cm^3}=1120\\ \\mathrm{kg/m^3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1120\\ \\mathrm{kg/m^3}\\).</p></div>",
         "ledtrad": "<p>Vad väger 1 cm³ glykol? Hur många kubikcentimeter får plats i en kubikmeter?</p>",
         "niva": "E",
         "traningsniva": 2,
@@ -149873,7 +149873,7 @@ window.BANK = [
     "poang": "(2/0/0)",
     "t": "<p>En cylinderformad järnstång är 85,8 cm lång och har diametern 2,85 cm. Bestäm stångens massa.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 150\" width=\"440\" height=\"150\" role=\"img\" aria-label=\"En cylinderformad järnstång som är 85,8 cm lång och har diametern 2,85 cm.\" style=\"max-width:100%;height:auto\"><title>En cylinderformad järnstång som är 85,8 cm lång och har diametern 2,85 cm.</title><rect width=\"440\" height=\"150\" fill=\"#fff\"/><path d=\"M120,52 L410,52 A7,18 0 0 1 410,88 L120,88 Z\" fill=\"#8c969e\" stroke=\"#203746\" stroke-width=\"2\" stroke-linejoin=\"round\"/><ellipse cx=\"120.0\" cy=\"70.0\" rx=\"7.0\" ry=\"18.0\" fill=\"#b3bcc3\" stroke=\"#203746\" stroke-width=\"2\"/><line x1=\"130.0\" y1=\"58.0\" x2=\"404.0\" y2=\"58.0\" stroke=\"#c9d0d5\" stroke-width=\"2\"/><line x1=\"120.0\" y1=\"114.0\" x2=\"410.0\" y2=\"114.0\" stroke=\"#526777\" stroke-width=\"1.5\"/><line x1=\"120.0\" y1=\"108.0\" x2=\"120.0\" y2=\"120.0\" stroke=\"#526777\" stroke-width=\"1.5\"/><line x1=\"410.0\" y1=\"108.0\" x2=\"410.0\" y2=\"120.0\" stroke=\"#526777\" stroke-width=\"1.5\"/><text x=\"265.0\" y=\"133.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">85,8 cm</text><line x1=\"94.0\" y1=\"52.0\" x2=\"94.0\" y2=\"88.0\" stroke=\"#526777\" stroke-width=\"1.5\"/><line x1=\"88.0\" y1=\"52.0\" x2=\"100.0\" y2=\"52.0\" stroke=\"#526777\" stroke-width=\"1.5\"/><line x1=\"88.0\" y1=\"88.0\" x2=\"100.0\" y2=\"88.0\" stroke=\"#526777\" stroke-width=\"1.5\"/><text x=\"85.0\" y=\"75.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2,85 cm</text></svg></span>",
     "kgInstruktion": "Järnets densitet är 7,87 g/cm³.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Radien: \\(r=\\dfrac{d}{2}\\)</p><p>Längden är 85,8 cm och densiteten 7,87 g/cm³. Vi söker massan i kg.</p><div class=\"facit-matte\">\\[r=\\frac{2{,}85}{2}=1{,}425\\ \\mathrm{cm}\\]</div></li><li><p class=\"facit-rubrik\">Cylinderns volym: \\(V=\\pi r^2h\\)</p><div class=\"facit-matte\">\\[V=\\pi\\cdot1{,}425^2\\cdot85{,}8\\approx547{,}4\\ \\mathrm{cm^3}\\]</div></li><li><p class=\"facit-rubrik\">Massa: \\(m=\\rho V\\)</p><div class=\"facit-matte\">\\[m=7{,}87\\pi\\cdot1{,}425^2\\cdot85{,}8\\approx4308\\ \\mathrm g\\]</div></li><li><p class=\"facit-rubrik\">Enhetsbyte: \\(1000\\ \\mathrm g=1\\ \\mathrm{kg}\\)</p><div class=\"facit-matte\">\\[m\\approx4{,}31\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4{,}31\\ \\mathrm{kg}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Radien: \\(r=\\dfrac{d}{2}\\)</p><div class=\"facit-matte\">\\[r=\\frac{2{,}85}{2}=1{,}425\\ \\mathrm{cm}\\]</div></li><li><p class=\"facit-rubrik\">Cylinderns volym: \\(V=\\pi r^2h\\)</p><div class=\"facit-matte\">\\[V=\\pi\\cdot1{,}425^2\\cdot85{,}8\\approx547{,}4\\ \\mathrm{cm^3}\\]</div></li><li><p class=\"facit-rubrik\">Massa: \\(m=\\rho V\\)</p><div class=\"facit-matte\">\\[m=7{,}87\\pi\\cdot1{,}425^2\\cdot85{,}8\\approx4308\\ \\mathrm g\\]</div></li><li><p class=\"facit-rubrik\">Enhetsbyte: \\(1000\\ \\mathrm g=1\\ \\mathrm{kg}\\)</p><div class=\"facit-matte\">\\[m\\approx4{,}31\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4{,}31\\ \\mathrm{kg}\\).</p></div>",
     "familj": "Densitet med geometri",
     "formaga": [
       "procedur"
@@ -150318,7 +150318,7 @@ window.BANK = [
     "typ": "tillämpa densitet i en fysikalisk beräkning",
     "poang": "(2/0/0)",
     "t": "<p>I en tank finns 3,60 m³ av en okänd vätska. Ett stickprov visar att 1,4 liter har massan 2,0 kg. Bestäm massan av all vätska i tanken.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Volymenhet: \\(1\\ \\mathrm l=10^{-3}\\ \\mathrm{m^3}\\)</p><p>Provet har massan 2,0 kg. Vi söker massan av 3,60 m³ av samma vätska.</p><div class=\"facit-matte\">\\[1{,}4\\ \\mathrm l=0{,}0014\\ \\mathrm{m^3}\\]</div></li><li><p class=\"facit-rubrik\">Densitet: \\(\\rho=\\dfrac{m}{V}\\)</p><div class=\"facit-matte\">\\[\\rho=\\frac{2{,}0}{0{,}0014}\\approx1429\\ \\mathrm{kg/m^3}\\]</div></li><li><p class=\"facit-rubrik\">Massa: \\(m=\\rho V\\)</p><p>Använd oavrundad densitet.</p><div class=\"facit-matte\">\\[m=\\frac{2{,}0}{0{,}0014}\\cdot3{,}60\\approx5143\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5{,}14\\cdot10^3\\ \\mathrm{kg}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Volymenhet: \\(1\\ \\mathrm l=10^{-3}\\ \\mathrm{m^3}\\)</p><div class=\"facit-matte\">\\[1{,}4\\ \\mathrm l=0{,}0014\\ \\mathrm{m^3}\\]</div></li><li><p class=\"facit-rubrik\">Densitet: \\(\\rho=\\dfrac{m}{V}\\)</p><div class=\"facit-matte\">\\[\\rho=\\frac{2{,}0}{0{,}0014}\\approx1429\\ \\mathrm{kg/m^3}\\]</div></li><li><p class=\"facit-rubrik\">Massa: \\(m=\\rho V\\)</p><p>Använd oavrundad densitet.</p><div class=\"facit-matte\">\\[m=\\frac{2{,}0}{0{,}0014}\\cdot3{,}60\\approx5143\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5{,}14\\cdot10^3\\ \\mathrm{kg}\\).</p></div>",
     "familj": "Massa, volym och densitet",
     "formaga": [
       "procedur"
@@ -150376,7 +150376,7 @@ window.BANK = [
     "poang": "(2/0/0)",
     "t": "<p>Hur stor massa bly krävs för att ha samma volym som 3,4 kg koppar? </p>",
     "kgInstruktion": "Densiteter: koppar 8,96 g/cm³ och bly 11,3 g/cm³.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Kopparmassan är 3,4 kg = 3400 g. Vi söker blymassan för samma volym.</p></li><li><p class=\"facit-rubrik\">Volym: \\(V=\\dfrac{m}{\\rho}\\)</p><div class=\"facit-matte\">\\[V=\\frac{3400}{8{,}96}\\ \\mathrm{cm^3}\\]</div></li><li><p class=\"facit-rubrik\">Massa: \\(m=\\rho V\\)</p><div class=\"facit-matte\">\\[m_{\\mathrm{Pb}}=11{,}3\\cdot\\frac{3400}{8{,}96}\\approx4288\\ \\mathrm g\\]</div></li><li><p class=\"facit-rubrik\">Massenhet: \\(1000\\ \\mathrm g=1\\ \\mathrm{kg}\\)</p><div class=\"facit-matte\">\\[m_{\\mathrm{Pb}}\\approx4{,}288\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4{,}29\\ \\mathrm{kg}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Kopparmassan är 3,4 kg = 3400 g. Sökt: blymassan för samma volym.</p></li><li><p class=\"facit-rubrik\">Volym: \\(V=\\dfrac{m}{\\rho}\\)</p><div class=\"facit-matte\">\\[V=\\frac{3400}{8{,}96}\\ \\mathrm{cm^3}\\]</div></li><li><p class=\"facit-rubrik\">Massa: \\(m=\\rho V\\)</p><div class=\"facit-matte\">\\[m_{\\mathrm{Pb}}=11{,}3\\cdot\\frac{3400}{8{,}96}\\approx4288\\ \\mathrm g\\]</div></li><li><p class=\"facit-rubrik\">Massenhet: \\(1000\\ \\mathrm g=1\\ \\mathrm{kg}\\)</p><div class=\"facit-matte\">\\[m_{\\mathrm{Pb}}\\approx4{,}288\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4{,}29\\ \\mathrm{kg}\\).</p></div>",
     "familj": "Massa, volym och densitet",
     "formaga": [
       "procedur"
@@ -150436,7 +150436,7 @@ window.BANK = [
     "poang": "(0/2/0)",
     "t": "<p>En ihålig kopparcylinder är 1,50 m lång. Ytterdiametern är 3,50 cm och innerdiametern 2,50 cm. Bestäm cylinderns massa.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 190\" width=\"460\" height=\"190\" role=\"img\" aria-label=\"Ett kopparrör sett från änden och från sidan. Ytterdiametern är 3,50 cm, innerdiametern 2,50 cm och längden 1,50 m.\" style=\"max-width:100%;height:auto\"><title>Ett kopparrör sett från änden och från sidan. Ytterdiametern är 3,50 cm, innerdiametern 2,50 cm och längden 1,50 m.</title><rect width=\"460\" height=\"190\" fill=\"#fff\"/><circle cx=\"90.0\" cy=\"92.0\" r=\"56.0\" fill=\"#c8773a\" stroke=\"#203746\" stroke-width=\"2\"/><circle cx=\"90.0\" cy=\"92.0\" r=\"40.0\" fill=\"#ffffff\" stroke=\"#203746\" stroke-width=\"2\"/><line x1=\"34.0\" y1=\"22.0\" x2=\"146.0\" y2=\"22.0\" stroke=\"#526777\" stroke-width=\"1.5\"/><line x1=\"34.0\" y1=\"16.0\" x2=\"34.0\" y2=\"28.0\" stroke=\"#526777\" stroke-width=\"1.5\"/><line x1=\"146.0\" y1=\"16.0\" x2=\"146.0\" y2=\"28.0\" stroke=\"#526777\" stroke-width=\"1.5\"/><text x=\"90.0\" y=\"14.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3,50 cm</text><line x1=\"50.0\" y1=\"98.0\" x2=\"130.0\" y2=\"98.0\" stroke=\"#526777\" stroke-width=\"1.5\"/><line x1=\"50.0\" y1=\"92.0\" x2=\"50.0\" y2=\"104.0\" stroke=\"#526777\" stroke-width=\"1.5\"/><line x1=\"130.0\" y1=\"92.0\" x2=\"130.0\" y2=\"104.0\" stroke=\"#526777\" stroke-width=\"1.5\"/><text x=\"90.0\" y=\"117.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2,50 cm</text><text x=\"90.0\" y=\"182.0\" fill=\"#526777\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\">änden</text><path d=\"M200,70 L430,70 A8,22 0 0 1 430,114 L200,114 Z\" fill=\"#c8773a\" stroke=\"#203746\" stroke-width=\"2\" stroke-linejoin=\"round\"/><ellipse cx=\"200.0\" cy=\"92.0\" rx=\"8.0\" ry=\"22.0\" fill=\"#d99460\" stroke=\"#203746\" stroke-width=\"2\"/><ellipse cx=\"200.0\" cy=\"92.0\" rx=\"5.6\" ry=\"15.4\" fill=\"#ffffff\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"200.0\" y1=\"138.0\" x2=\"430.0\" y2=\"138.0\" stroke=\"#526777\" stroke-width=\"1.5\"/><line x1=\"200.0\" y1=\"132.0\" x2=\"200.0\" y2=\"144.0\" stroke=\"#526777\" stroke-width=\"1.5\"/><line x1=\"430.0\" y1=\"132.0\" x2=\"430.0\" y2=\"144.0\" stroke=\"#526777\" stroke-width=\"1.5\"/><text x=\"315.0\" y=\"157.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1,50 m</text><text x=\"315.0\" y=\"182.0\" fill=\"#526777\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\">sidan</text></svg></span>",
     "kgInstruktion": "Kopparns densitet är 8,96 g/cm³.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Radier: \\(r=\\dfrac{d}{2}\\)</p><p>Vi söker massan av kopparn, så hålets volym ska inte räknas med.</p><div class=\"facit-matte\">\\[\\begin{aligned}R&=\\frac{3{,}50}{2}=1{,}75\\ \\mathrm{cm}\\\\r&=\\frac{2{,}50}{2}=1{,}25\\ \\mathrm{cm}\\\\L&=1{,}50\\ \\mathrm m=150\\ \\mathrm{cm}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Materialvolym: \\(V=\\pi(R^2-r^2)L\\)</p><div class=\"facit-matte\">\\[V=\\pi(1{,}75^2-1{,}25^2)\\cdot150=225\\pi\\ \\mathrm{cm^3}\\]</div></li><li><p class=\"facit-rubrik\">Massa: \\(m=\\rho V\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}m&=8{,}96\\cdot225\\pi\\approx6333\\ \\mathrm g\\\\&=6{,}333\\ \\mathrm{kg}\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6{,}33\\ \\mathrm{kg}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Radier: \\(r=\\dfrac{d}{2}\\)</p><p>Hålets volym ska inte räknas med.</p><div class=\"facit-matte\">\\[\\begin{aligned}R&=\\frac{3{,}50}{2}=1{,}75\\ \\mathrm{cm}\\\\r&=\\frac{2{,}50}{2}=1{,}25\\ \\mathrm{cm}\\\\L&=1{,}50\\ \\mathrm m=150\\ \\mathrm{cm}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Materialvolym: \\(V=\\pi(R^2-r^2)L\\)</p><div class=\"facit-matte\">\\[V=\\pi(1{,}75^2-1{,}25^2)\\cdot150=225\\pi\\ \\mathrm{cm^3}\\]</div></li><li><p class=\"facit-rubrik\">Massa: \\(m=\\rho V\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}m&=8{,}96\\cdot225\\pi\\approx6333\\ \\mathrm g\\\\&=6{,}333\\ \\mathrm{kg}\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6{,}33\\ \\mathrm{kg}\\).</p></div>",
     "familj": "Sammansatta och ihåliga föremål",
     "formaga": [
       "problemlösning"
@@ -150577,7 +150577,7 @@ window.BANK = [
     "poang": "(0/3/0)",
     "t": "<p>Ett slutet oljefat är invändigt 85 cm högt och 57 cm i diameter. Fatet är gjort av 2,0 mm tjock stålplåt. Det fylls med 200 liter råolja med densiteten 920 kg/m³. Anta att fatet är en cylinder med plana lock och lika tjock plåt överallt.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 300\" width=\"340\" height=\"300\" role=\"img\" aria-label=\"Ett slutet oljefat. Invändigt är det 85 cm högt och 57 cm i diameter. Plåten är 2,0 mm tjock.\" style=\"max-width:100%;height:auto\"><title>Ett slutet oljefat. Invändigt är det 85 cm högt och 57 cm i diameter. Plåten är 2,0 mm tjock.</title><rect width=\"340\" height=\"300\" fill=\"#fff\"/><path d=\"M70,40 L70,220 A70,18 0 0 0 210,220 L210,40 Z\" fill=\"#2f6fa3\" stroke=\"#203746\" stroke-width=\"2\" stroke-linejoin=\"round\"/><ellipse cx=\"140.0\" cy=\"40.0\" rx=\"70.0\" ry=\"18.0\" fill=\"#4a87b8\" stroke=\"#203746\" stroke-width=\"2\"/><path d=\"M70,100 A70,18 0 0 0 210,100\" fill=\"none\" stroke=\"#bcd3e6\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M70,160 A70,18 0 0 0 210,160\" fill=\"none\" stroke=\"#bcd3e6\" stroke-width=\"3\" stroke-linejoin=\"round\"/><ellipse cx=\"170.0\" cy=\"40.0\" rx=\"9.0\" ry=\"4.0\" fill=\"#1d4a6e\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"232.0\" y1=\"40.0\" x2=\"232.0\" y2=\"220.0\" stroke=\"#526777\" stroke-width=\"1.5\"/><line x1=\"226.0\" y1=\"40.0\" x2=\"238.0\" y2=\"40.0\" stroke=\"#526777\" stroke-width=\"1.5\"/><line x1=\"226.0\" y1=\"220.0\" x2=\"238.0\" y2=\"220.0\" stroke=\"#526777\" stroke-width=\"1.5\"/><text x=\"241.0\" y=\"135.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">85 cm</text><line x1=\"70.0\" y1=\"260.0\" x2=\"210.0\" y2=\"260.0\" stroke=\"#526777\" stroke-width=\"1.5\"/><line x1=\"70.0\" y1=\"254.0\" x2=\"70.0\" y2=\"266.0\" stroke=\"#526777\" stroke-width=\"1.5\"/><line x1=\"210.0\" y1=\"254.0\" x2=\"210.0\" y2=\"266.0\" stroke=\"#526777\" stroke-width=\"1.5\"/><text x=\"140.0\" y=\"279.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">57 cm</text><line x1=\"290.0\" y1=\"74.0\" x2=\"219.9\" y2=\"83.0\" stroke=\"#526777\" stroke-width=\"2\"/><polygon points=\"212.0,84.0 219.5,79.4 220.4,86.6\" fill=\"#526777\"/><text x=\"294.0\" y=\"70.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" font-weight=\"bold\">plåt</text><text x=\"294.0\" y=\"86.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\">2,0 mm</text></svg></span><ol type=\"a\"><li>Bestäm råoljans massa.</li><li>Uppskatta det tomma fatets massa.</li></ol>",
     "kgInstruktion": "Stålets densitet är 7800 kg/m³.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Volymenhet: \\(1000\\ \\mathrm l=1\\ \\mathrm{m^3}\\)</p><div class=\"facit-matte\">\\[200\\ \\mathrm l=0{,}200\\ \\mathrm{m^3}\\]</div></li><li><p class=\"facit-rubrik\">Massa: \\(m=\\rho V\\)</p><div class=\"facit-matte\">\\[m=920\\cdot0{,}200=184\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(184\\ \\mathrm{kg}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Innerradien är 0,285 m, innerhöjden 0,85 m och tjockleken 0,0020 m. Vi söker stålmassan.</p></li><li><p class=\"facit-rubrik\">Yttermått: \\(R=r+t\\), \\(H=h+2t\\)</p><p>Både botten och locket ökar höjden.</p><div class=\"facit-matte\">\\[\\begin{aligned}R&=0{,}285+0{,}002=0{,}287\\ \\mathrm m\\\\H&=0{,}85+2\\cdot0{,}002=0{,}854\\ \\mathrm m\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Stålvolym: \\(V=\\pi R^2H-\\pi r^2h\\)</p><p>Volymen fås i m³. Använd hela värdet när massan beräknas.</p><div class=\"facit-matte\">\\[V=\\pi(0{,}287^2\\cdot0{,}854-0{,}285^2\\cdot0{,}85)\\]</div></li><li><p class=\"facit-rubrik\">Massa: \\(m=\\rho V\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}m&=7800\\pi\\cdot\\\\&\\quad(0{,}287^2\\cdot0{,}854-0{,}285^2\\cdot0{,}85)\\\\&\\approx31{,}9\\ \\mathrm{kg}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Alternativ tunn plåt: \\(V\\approx(2\\pi rh+2\\pi r^2)t\\)</p><p>Denna uppskattning använder den inre mantelytan och två plana lock.</p><div class=\"facit-matte\">\\[\\begin{aligned}m&\\approx7800\\cdot0{,}002\\cdot\\\\&\\quad(2\\pi\\cdot0{,}285\\cdot0{,}85+2\\pi\\cdot0{,}285^2)\\\\&\\approx31{,}7\\ \\mathrm{kg}\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 32 kg. De två tillåtna geometriska modellerna ger cirka 31,9 respektive 31,7 kg.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Volymenhet: \\(1000\\ \\mathrm l=1\\ \\mathrm{m^3}\\)</p><div class=\"facit-matte\">\\[200\\ \\mathrm l=0{,}200\\ \\mathrm{m^3}\\]</div></li><li><p class=\"facit-rubrik\">Massa: \\(m=\\rho V\\)</p><div class=\"facit-matte\">\\[m=920\\cdot0{,}200=184\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(184\\ \\mathrm{kg}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Innerradien är 0,285 m, innerhöjden 0,85 m och tjockleken 0,0020 m. Sökt: stålmassan.</p></li><li><p class=\"facit-rubrik\">Yttermått: \\(R=r+t\\), \\(H=h+2t\\)</p><p>Både botten och locket ökar höjden.</p><div class=\"facit-matte\">\\[\\begin{aligned}R&=0{,}285+0{,}002=0{,}287\\ \\mathrm m\\\\H&=0{,}85+2\\cdot0{,}002=0{,}854\\ \\mathrm m\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Stålvolym: \\(V=\\pi R^2H-\\pi r^2h\\)</p><p>Volymen fås i m³. Använd hela värdet när massan beräknas.</p><div class=\"facit-matte\">\\[V=\\pi(0{,}287^2\\cdot0{,}854-0{,}285^2\\cdot0{,}85)\\]</div></li><li><p class=\"facit-rubrik\">Massa: \\(m=\\rho V\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}m&=7800\\pi\\cdot\\\\&\\quad(0{,}287^2\\cdot0{,}854-0{,}285^2\\cdot0{,}85)\\\\&\\approx31{,}9\\ \\mathrm{kg}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Alternativ tunn plåt: \\(V\\approx(2\\pi rh+2\\pi r^2)t\\)</p><p>Denna uppskattning använder den inre mantelytan och två plana lock.</p><div class=\"facit-matte\">\\[\\begin{aligned}m&\\approx7800\\cdot0{,}002\\cdot\\\\&\\quad(2\\pi\\cdot0{,}285\\cdot0{,}85+2\\pi\\cdot0{,}285^2)\\\\&\\approx31{,}7\\ \\mathrm{kg}\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 32 kg. De två tillåtna geometriska modellerna ger cirka 31,9 respektive 31,7 kg.</p></div></div></div>",
     "familj": "Sammansatta och ihåliga föremål",
     "formaga": [
       "modellering"
@@ -150639,7 +150639,7 @@ window.BANK = [
     "poang": "(2/0/0)",
     "t": "<p>Anta att guld kostar 340 000 kr/kg. Hur lång sida får en kub av rent guld som kostar 1,0 miljon kronor? </p>",
     "kgInstruktion": "Guldets densitet är 19,3 g/cm³.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massa från priset: \\(m=\\dfrac{\\text{kostnad}}{\\text{kilopris}}\\)</p><p>Vi söker kubens sida. Densiteten är i g/cm³, så massan behöver räknas i gram.</p><div class=\"facit-matte\">\\[m=\\frac{1\\,000\\,000}{340\\,000}\\approx2{,}941\\ \\mathrm{kg}\\]</div></li><li><p class=\"facit-rubrik\">Volym: \\(V=\\dfrac{m}{\\rho}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}V&=\\frac{(1\\,000\\,000/340\\,000)\\cdot1000}{19{,}3}\\\\&\\approx152{,}4\\ \\mathrm{cm^3}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kubens volym: \\(V=a^3\\)</p><p>Behåll hela volymvärdet i kubikroten.</p><div class=\"facit-matte\">\\[a=\\sqrt[3]{V}\\approx5{,}3414\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5{,}34\\ \\mathrm{cm}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massa från priset: \\(m=\\dfrac{\\text{kostnad}}{\\text{kilopris}}\\)</p><p>Densiteten är i g/cm³, så massan räknas i gram.</p><div class=\"facit-matte\">\\[m=\\frac{1\\,000\\,000}{340\\,000}\\approx2{,}941\\ \\mathrm{kg}\\]</div></li><li><p class=\"facit-rubrik\">Volym: \\(V=\\dfrac{m}{\\rho}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}V&=\\frac{(1\\,000\\,000/340\\,000)\\cdot1000}{19{,}3}\\\\&\\approx152{,}4\\ \\mathrm{cm^3}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kubens volym: \\(V=a^3\\)</p><p>Behåll hela volymvärdet i kubikroten.</p><div class=\"facit-matte\">\\[a=\\sqrt[3]{V}\\approx5{,}3414\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5{,}34\\ \\mathrm{cm}\\).</p></div>",
     "familj": "Densitet med geometri",
     "formaga": [
       "procedur"
@@ -150701,7 +150701,7 @@ window.BANK = [
     "poang": "(2/0/0)",
     "t": "<p>En rulle koppartråd har diametern 2,0 mm och massan 76,0 g. Bestäm trådens längd.</p>",
     "kgInstruktion": "Kopparns densitet är 8,96 g/cm³.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Radien: \\(r=\\dfrac{d}{2}\\)</p><p>Massan är 76,0 g och kopparns densitet 8,96 g/cm³. Vi söker trådens längd.</p><div class=\"facit-matte\">\\[r=\\frac{2{,}0}{2}=1{,}0\\ \\mathrm{mm}=0{,}10\\ \\mathrm{cm}\\]</div></li><li><p class=\"facit-rubrik\">Volym: \\(V=\\dfrac{m}{\\rho}\\)</p><div class=\"facit-matte\">\\[V=\\frac{76{,}0}{8{,}96}\\ \\mathrm{cm^3}\\]</div></li><li><p class=\"facit-rubrik\">Cylinderns volym: \\(V=\\pi r^2h\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}L&=\\frac{V}{\\pi r^2}\\\\&=\\frac{76{,}0/8{,}96}{\\pi\\cdot0{,}10^2}\\approx270{,}0\\ \\mathrm{cm}\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}7\\ \\mathrm m\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Radien: \\(r=\\dfrac{d}{2}\\)</p><div class=\"facit-matte\">\\[r=\\frac{2{,}0}{2}=1{,}0\\ \\mathrm{mm}=0{,}10\\ \\mathrm{cm}\\]</div></li><li><p class=\"facit-rubrik\">Volym: \\(V=\\dfrac{m}{\\rho}\\)</p><div class=\"facit-matte\">\\[V=\\frac{76{,}0}{8{,}96}\\ \\mathrm{cm^3}\\]</div></li><li><p class=\"facit-rubrik\">Cylinderns volym: \\(V=\\pi r^2h\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}L&=\\frac{V}{\\pi r^2}\\\\&=\\frac{76{,}0/8{,}96}{\\pi\\cdot0{,}10^2}\\approx270{,}0\\ \\mathrm{cm}\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}7\\ \\mathrm m\\).</p></div>",
     "familj": "Densitet med geometri",
     "formaga": [
       "procedur"
@@ -150732,7 +150732,7 @@ window.BANK = [
     "typ": "tillämpa densitet i en fysikalisk beräkning",
     "poang": "(2/0/0)",
     "t": "<p>En 250 m lång metalltråd har massan 230 g och densiteten 7,1 g/cm³. Bestäm trådens diameter.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Trådens längd är 250 m = 25 000 cm, massan 230 g och densiteten 7,1 g/cm³. Vi söker diametern.</p></li><li><p class=\"facit-rubrik\">Volym: \\(V=\\dfrac{m}{\\rho}\\)</p><div class=\"facit-matte\">\\[V=\\frac{230}{7{,}1}\\ \\mathrm{cm^3}\\]</div></li><li><p class=\"facit-rubrik\">Tvärsnittsarea: \\(A=\\dfrac{V}{L}\\)</p><div class=\"facit-matte\">\\[A=\\frac{230/7{,}1}{25\\,000}\\ \\mathrm{cm^2}\\]</div></li><li><p class=\"facit-rubrik\">Diametern ur cirkelns area: \\(d=2\\sqrt{\\dfrac{A}{\\pi}}\\)</p><div class=\"facit-matte\">\\[d=2\\sqrt{\\frac{230/7{,}1}{25\\,000\\pi}}\\approx0{,}040618\\ \\mathrm{cm}\\]</div></li><li><p class=\"facit-rubrik\">Enhetsbyte: \\(1\\ \\mathrm{cm}=10\\ \\mathrm{mm}\\)</p><div class=\"facit-matte\">\\[d\\approx0{,}40618\\ \\mathrm{mm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}406\\ \\mathrm{mm}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Trådens längd är 250 m = 25 000 cm, massan 230 g och densiteten 7,1 g/cm³. Sökt: diametern.</p></li><li><p class=\"facit-rubrik\">Volym: \\(V=\\dfrac{m}{\\rho}\\)</p><div class=\"facit-matte\">\\[V=\\frac{230}{7{,}1}\\ \\mathrm{cm^3}\\]</div></li><li><p class=\"facit-rubrik\">Tvärsnittsarea: \\(A=\\dfrac{V}{L}\\)</p><div class=\"facit-matte\">\\[A=\\frac{230/7{,}1}{25\\,000}\\ \\mathrm{cm^2}\\]</div></li><li><p class=\"facit-rubrik\">Diametern ur cirkelns area: \\(d=2\\sqrt{\\dfrac{A}{\\pi}}\\)</p><div class=\"facit-matte\">\\[d=2\\sqrt{\\frac{230/7{,}1}{25\\,000\\pi}}\\approx0{,}040618\\ \\mathrm{cm}\\]</div></li><li><p class=\"facit-rubrik\">Enhetsbyte: \\(1\\ \\mathrm{cm}=10\\ \\mathrm{mm}\\)</p><div class=\"facit-matte\">\\[d\\approx0{,}40618\\ \\mathrm{mm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}406\\ \\mathrm{mm}\\).</p></div>",
     "familj": "Densitet med geometri",
     "formaga": [
       "procedur"
@@ -150917,7 +150917,7 @@ window.BANK = [
     "typ": "tillämpa fysikaliska samband i en problemsituation",
     "poang": "(2/0/0)",
     "t": "<p>Ett cylindriskt mätglas har inre diametern 3,0 cm. Man häller i 40 ml vatten. Hur högt når vätskeytan?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 250\" width=\"300\" height=\"250\" role=\"img\" aria-label=\"Ett cylindriskt mätglas med den inre diametern 3,0 cm. 40 ml vatten hälls i. Vattenytans höjd är okänd.\" style=\"max-width:100%;height:auto\"><title>Ett cylindriskt mätglas med den inre diametern 3,0 cm. 40 ml vatten hälls i. Vattenytans höjd är okänd.</title><rect width=\"300\" height=\"250\" fill=\"#fff\"/><path d=\"M86,40 L86,210 A44,10 0 0 0 174,210 L174,40 Z\" fill=\"#f7fafc\" stroke=\"#203746\" stroke-width=\"2\" stroke-linejoin=\"round\"/><ellipse cx=\"130.0\" cy=\"40.0\" rx=\"44.0\" ry=\"10.0\" fill=\"#f7fafc\" stroke=\"#203746\" stroke-width=\"2\"/><path d=\"M88,120 L88,210 A44,10 0 0 0 172,210 L172,120 Z\" fill=\"#cfe6f5\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><ellipse cx=\"130.0\" cy=\"120.0\" rx=\"42.0\" ry=\"9.0\" fill=\"#b6d9ef\" stroke=\"#0b6fa4\" stroke-width=\"1.6\"/><ellipse cx=\"130.0\" cy=\"40.0\" rx=\"44.0\" ry=\"10.0\" fill=\"none\" stroke=\"#203746\" stroke-width=\"2\"/><line x1=\"86.0\" y1=\"22.0\" x2=\"174.0\" y2=\"22.0\" stroke=\"#526777\" stroke-width=\"1.5\"/><line x1=\"86.0\" y1=\"16.0\" x2=\"86.0\" y2=\"28.0\" stroke=\"#526777\" stroke-width=\"1.5\"/><line x1=\"174.0\" y1=\"16.0\" x2=\"174.0\" y2=\"28.0\" stroke=\"#526777\" stroke-width=\"1.5\"/><text x=\"130.0\" y=\"14.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3,0 cm</text><line x1=\"196.0\" y1=\"120.0\" x2=\"196.0\" y2=\"210.0\" stroke=\"#526777\" stroke-width=\"1.5\"/><line x1=\"190.0\" y1=\"120.0\" x2=\"202.0\" y2=\"120.0\" stroke=\"#526777\" stroke-width=\"1.5\"/><line x1=\"190.0\" y1=\"210.0\" x2=\"202.0\" y2=\"210.0\" stroke=\"#526777\" stroke-width=\"1.5\"/><text x=\"205.0\" y=\"170.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">h = ?</text><text x=\"130.0\" y=\"176.0\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">40 ml</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Radien: \\(r=\\dfrac{d}{2}\\)</p><p>40 ml motsvarar 40 cm³. Vi söker höjden.</p><div class=\"facit-matte\">\\[r=\\frac{3{,}0}{2}=1{,}5\\ \\mathrm{cm}\\]</div></li><li><p class=\"facit-rubrik\">Cylinderns volym: \\(V=\\pi r^2h\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}h&=\\frac{V}{\\pi r^2}\\\\&=\\frac{40}{\\pi\\cdot1{,}5^2}\\approx5{,}659\\ \\mathrm{cm}\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5{,}66\\ \\mathrm{cm}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Radien: \\(r=\\dfrac{d}{2}\\)</p><p>40 ml motsvarar 40 cm³.</p><div class=\"facit-matte\">\\[r=\\frac{3{,}0}{2}=1{,}5\\ \\mathrm{cm}\\]</div></li><li><p class=\"facit-rubrik\">Cylinderns volym: \\(V=\\pi r^2h\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}h&=\\frac{V}{\\pi r^2}\\\\&=\\frac{40}{\\pi\\cdot1{,}5^2}\\approx5{,}659\\ \\mathrm{cm}\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5{,}66\\ \\mathrm{cm}\\).</p></div>",
     "familj": "Densitet med geometri",
     "formaga": [
       "procedur"
@@ -151038,7 +151038,7 @@ window.BANK = [
     "poang": "(0/2/0)",
     "t": "<p>En bägare har massan 150 g tom. I den hälls först 200 ml vatten och därefter en okänd volym ren etanol. Totalmassan är 512 g. Hur mycket etanol hälldes i?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 250\" width=\"440\" height=\"250\" role=\"img\" aria-label=\"En bägare med massan 150 g tom står på en våg. I den hälls 200 ml vatten och en okänd volym etanol. Vågen visar 512 g.\" style=\"max-width:100%;height:auto\"><title>En bägare med massan 150 g tom står på en våg. I den hälls 200 ml vatten och en okänd volym etanol. Vågen visar 512 g.</title><rect width=\"440\" height=\"250\" fill=\"#fff\"/><path d=\"M170,92 L178,198 L262,198 L270,92\" fill=\"#f7fafc\" stroke=\"#203746\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M175,130 L179,196 L261,196 L265,130 Z\" fill=\"#d7ebf6\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><line x1=\"175.0\" y1=\"130.0\" x2=\"265.0\" y2=\"130.0\" stroke=\"#0b6fa4\" stroke-width=\"2\"/><rect x=\"158.0\" y=\"200.0\" width=\"124.0\" height=\"10.0\" rx=\"3\" fill=\"#c9d3da\" stroke=\"#203746\" stroke-width=\"1.6\"/><rect x=\"164.0\" y=\"210.0\" width=\"112.0\" height=\"34.0\" rx=\"4\" fill=\"#e9eef2\" stroke=\"#203746\" stroke-width=\"1.6\"/><rect x=\"184.0\" y=\"216.0\" width=\"72.0\" height=\"22.0\" rx=\"3\" fill=\"#1f2d36\" stroke=\"#203746\" stroke-width=\"1\"/><text x=\"220.0\" y=\"232.0\" fill=\"#9ff0b4\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\">512 g</text><text x=\"220.0\" y=\"84.0\" fill=\"#526777\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\">bägare 150 g tom</text><path d=\"M40,60 L40,120 L100,120 L100,60 Z\" fill=\"#cfe6f5\" stroke=\"#203746\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"70.0\" y=\"140.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\">vatten</text><text x=\"70.0\" y=\"156.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\">200 ml</text><line x1=\"104.0\" y1=\"70.0\" x2=\"160.1\" y2=\"99.8\" stroke=\"#0b6fa4\" stroke-width=\"2.4\"/><polygon points=\"168.0,104.0 158.2,103.4 162.0,96.2\" fill=\"#0b6fa4\"/><path d=\"M360,50 L360,120 L400,120 L400,50 L392,50 L392,36 L368,36 L368,50 Z\" fill=\"#fff3d6\" stroke=\"#203746\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"380.0\" y=\"140.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\">etanol</text><text x=\"380.0\" y=\"156.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\">? ml</text><line x1=\"356.0\" y1=\"70.0\" x2=\"280.3\" y2=\"100.6\" stroke=\"#b25c17\" stroke-width=\"2.4\"/><polygon points=\"272.0,104.0 278.8,96.9 281.9,104.4\" fill=\"#b25c17\"/></svg></span>",
     "kgInstruktion": "Densiteter: vatten 1,00 g/cm³ och etanol 0,789 g/cm³. Avrunda till hela milliliter.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massa: \\(m=\\rho V\\)</p><p>Vattnets volym är 200 ml = 200 cm³.</p><div class=\"facit-matte\">\\[m_v=1{,}00\\cdot200=200\\ \\mathrm g\\]</div></li><li><p class=\"facit-rubrik\">Etanolmassa: \\(m_e=m_{\\mathrm{tot}}-m_{\\mathrm{bägare}}-m_v\\)</p><div class=\"facit-matte\">\\[m_e=512-150-200=162\\ \\mathrm g\\]</div></li><li><p class=\"facit-rubrik\">Volym: \\(V=\\dfrac{m}{\\rho}\\)</p><p>Vi söker etanolens volym före blandningen. 1 cm³ är 1 ml. Avrunda till hela milliliter.</p><div class=\"facit-matte\">\\[V_e=\\frac{162}{0{,}789}\\approx205{,}3\\ \\mathrm{cm^3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(205\\ \\mathrm{ml}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massa: \\(m=\\rho V\\)</p><p>Vattnets volym är 200 ml = 200 cm³.</p><div class=\"facit-matte\">\\[m_v=1{,}00\\cdot200=200\\ \\mathrm g\\]</div></li><li><p class=\"facit-rubrik\">Etanolmassa: \\(m_e=m_{\\mathrm{tot}}-m_{\\mathrm{bägare}}-m_v\\)</p><div class=\"facit-matte\">\\[m_e=512-150-200=162\\ \\mathrm g\\]</div></li><li><p class=\"facit-rubrik\">Volym: \\(V=\\dfrac{m}{\\rho}\\)</p><p>1 cm³ är 1 ml.</p><div class=\"facit-matte\">\\[V_e=\\frac{162}{0{,}789}\\approx205{,}3\\ \\mathrm{cm^3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(205\\ \\mathrm{ml}\\).</p></div>",
     "familj": "Sammansatta och ihåliga föremål",
     "formaga": [
       "modellering"
@@ -151100,7 +151100,7 @@ window.BANK = [
     "typ": "tillämpa densitet i en fysikalisk beräkning",
     "poang": "(0/2/0)",
     "t": "<p>I en bägare blandas 30 cm³ etanol med 50 cm³ glycerol. Anta att vätskornas volymer kan adderas. Bestäm blandningens densitet.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massa: \\(m=\\rho V\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}m_e&=0{,}789\\cdot30=23{,}67\\ \\mathrm g\\\\m_g&=1{,}26\\cdot50=63{,}00\\ \\mathrm g\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Blandningens densitet: \\(\\rho=\\dfrac{m_{\\mathrm{tot}}}{V_{\\mathrm{tot}}}\\)</p><p>Blandningens volym är summan av vätskornas volymer.</p><div class=\"facit-matte\">\\[\\rho=\\frac{23{,}67+63{,}00}{30+50}=1{,}083375\\ \\mathrm{g/cm^3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}083\\ \\mathrm{g/cm^3}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massa: \\(m=\\rho V\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}m_e&=0{,}789\\cdot30=23{,}67\\ \\mathrm g\\\\m_g&=1{,}26\\cdot50=63{,}00\\ \\mathrm g\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Blandningens densitet: \\(\\rho=\\dfrac{m_{\\mathrm{tot}}}{V_{\\mathrm{tot}}}\\)</p><p>Blandningens volym är summan av vätskornas volymer.</p><div class=\"facit-matte\">\\[\\rho=\\frac{23{,}67+63{,}00}{30+50}\\approx1{,}083\\ \\mathrm{g/cm^3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}083\\ \\mathrm{g/cm^3}\\).</p></div>",
     "familj": "Sammansatta och ihåliga föremål",
     "formaga": [
       "modellering"
@@ -151165,7 +151165,7 @@ window.BANK = [
     "poang": "(0/0/2)",
     "t": "<p>Ett mässingsstycke har volymen 100 cm³ och massan 820 g. Mässingen består av koppar och zink.</p><p>Hur många procent av mässingens massa är zink?</p>",
     "kgInstruktion": "Koppar har densiteten 8,96 g/cm³ och zink 7,13 g/cm³.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Låt \\(x\\) vara zinkens massa i gram. Då är kopparns massa \\(820-x\\) gram. Vi söker zinkens andel av hela massan.</p></li><li><p class=\"facit-rubrik\">Volymerna adderas: \\(V=\\dfrac{m}{\\rho}\\)</p><div class=\"facit-matte\">\\[\\frac{x}{7{,}13}+\\frac{820-x}{8{,}96}=100\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera bort båda nämnarna</p><div class=\"facit-matte\">\\[8{,}96x+7{,}13(820-x)=100\\cdot7{,}13\\cdot8{,}96\\]</div></li><li><p class=\"facit-rubrik\">Samla termerna med zinkmassan</p><div class=\"facit-matte\">\\[\\begin{aligned}1{,}83x+5846{,}6&=6388{,}48\\\\x&=\\frac{541{,}88}{1{,}83}\\approx296{,}1\\ \\mathrm g\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Massprocent: \\(\\dfrac{100x}{m_{\\mathrm{tot}}}\\)</p><div class=\"facit-matte\">\\[\\frac{541{,}88/1{,}83}{820}\\cdot100\\,\\%\\approx36{,}11\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(36{,}1\\,\\%\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Låt \\(x\\) vara zinkens massa i gram. Då är kopparns massa \\(820-x\\) gram. Sökt: zinkens andel av hela massan.</p></li><li><p class=\"facit-rubrik\">Volymerna adderas: \\(V=\\dfrac{m}{\\rho}\\)</p><div class=\"facit-matte\">\\[\\frac{x}{7{,}13}+\\frac{820-x}{8{,}96}=100\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera bort båda nämnarna</p><div class=\"facit-matte\">\\[8{,}96x+7{,}13(820-x)=100\\cdot7{,}13\\cdot8{,}96\\]</div></li><li><p class=\"facit-rubrik\">Samla termerna med zinkmassan</p><div class=\"facit-matte\">\\[\\begin{aligned}1{,}83x+5846{,}6&=6388{,}48\\\\x&=\\frac{541{,}88}{1{,}83}\\approx296{,}1\\ \\mathrm g\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Massprocent: \\(\\dfrac{100x}{m_{\\mathrm{tot}}}\\)</p><div class=\"facit-matte\">\\[\\frac{541{,}88/1{,}83}{820}\\cdot100\\,\\%\\approx36{,}11\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(36{,}1\\,\\%\\).</p></div>",
     "familj": "Sammansatta och ihåliga föremål",
     "formaga": [
       "problemlösning"
@@ -151228,7 +151228,7 @@ window.BANK = [
     "typ": "tillämpa fysikaliska samband i en problemsituation",
     "poang": "(0/0/2)",
     "t": "<p>Man blandar 200 ml glycerol med metanol så att blandningen får densiteten 1,00 g/cm³. Anta att vätskornas volymer kan adderas.</p><p>Hur mycket metanol behövs?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Låt \\(x\\) vara metanolvolymen i ml, samma talvärde som i cm³. Vi söker \\(x\\) för att få densiteten 1,00 g/cm³.</p></li><li><p class=\"facit-rubrik\">Blandningens densitet: \\(\\rho=\\dfrac{m_{\\mathrm{tot}}}{V_{\\mathrm{tot}}}\\)</p><div class=\"facit-matte\">\\[1{,}00=\\frac{1{,}26\\cdot200+0{,}792x}{200+x}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med totalvolymen och samla \\(x\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}200+x&=252+0{,}792x\\\\0{,}208x&=52\\\\x&=\\frac{52}{0{,}208}=250\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera blandningens massa och volym</p><div class=\"facit-matte\">\\[\\begin{aligned}\\frac{252+0{,}792\\cdot250}{200+250}&=\\frac{450}{450}\\\\&=1{,}00\\ \\mathrm{g/cm^3}\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(250\\ \\mathrm{ml}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Låt \\(x\\) vara metanolvolymen i ml, samma talvärde som i cm³. Densiteten ska bli 1,00 g/cm³.</p></li><li><p class=\"facit-rubrik\">Blandningens densitet: \\(\\rho=\\dfrac{m_{\\mathrm{tot}}}{V_{\\mathrm{tot}}}\\)</p><div class=\"facit-matte\">\\[1{,}00=\\frac{1{,}26\\cdot200+0{,}792x}{200+x}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med totalvolymen och samla \\(x\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}200+x&=252+0{,}792x\\\\0{,}208x&=52\\\\x&=\\frac{52}{0{,}208}=250\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera blandningens massa och volym</p><div class=\"facit-matte\">\\[\\begin{aligned}\\frac{252+0{,}792\\cdot250}{200+250}&=\\frac{450}{450}\\\\&=1{,}00\\ \\mathrm{g/cm^3}\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(250\\ \\mathrm{ml}\\).</p></div>",
     "familj": "Sammansatta och ihåliga föremål",
     "formaga": [
       "problemlösning"
@@ -151631,7 +151631,7 @@ window.BANK = [
     "poang": "(0/1/3)",
     "t": "<p>En ihålig stålkula har ytterradien 10,0 cm. Kulan svävar i vatten, det vill säga den varken sjunker eller stiger.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 250\" width=\"380\" height=\"250\" role=\"img\" aria-label=\"En ihålig stålkula med ytterradien 10,0 cm svävar helt under ytan i vatten. Innerradien är okänd.\" style=\"max-width:100%;height:auto\"><title>En ihålig stålkula med ytterradien 10,0 cm svävar helt under ytan i vatten. Innerradien är okänd.</title><rect width=\"380\" height=\"250\" fill=\"#fff\"/><rect x=\"30.0\" y=\"20.0\" width=\"320.0\" height=\"220.0\" rx=\"6\" fill=\"#f7fafc\" stroke=\"#203746\" stroke-width=\"2\"/><rect x=\"32\" y=\"44\" width=\"316\" height=\"194\" rx=\"4\" fill=\"#cfe6f5\"/><line x1=\"32.0\" y1=\"44.0\" x2=\"348.0\" y2=\"44.0\" stroke=\"#0b6fa4\" stroke-width=\"2\"/><circle cx=\"190.0\" cy=\"140.0\" r=\"70.0\" fill=\"#9aa8b4\" stroke=\"#203746\" stroke-width=\"2\"/><circle cx=\"190.0\" cy=\"140.0\" r=\"60.0\" fill=\"#ffffff\" stroke=\"#203746\" stroke-width=\"1.6\"/><line x1=\"190.0\" y1=\"140.0\" x2=\"260.0\" y2=\"140.0\" stroke=\"#203746\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><circle cx=\"190.0\" cy=\"140.0\" r=\"3.5\" fill=\"#203746\" stroke=\"#203746\" stroke-width=\"1\"/><text x=\"266.0\" y=\"145.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">10,0 cm</text><line x1=\"190.0\" y1=\"140.0\" x2=\"130.0\" y2=\"140.0\" stroke=\"#203746\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><text x=\"160.0\" y=\"132.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">r = ?</text><text x=\"190.0\" y=\"174.0\" fill=\"#526777\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\">luft</text><text x=\"60.0\" y=\"226.0\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" font-weight=\"bold\">vatten</text></svg></span><p>Hur stor är kulans innerradie? Bortse från luften i kulan.</p>",
     "kgInstruktion": "Stål har densiteten 7 850 kg/m³ och vatten 1 000 kg/m³.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Ytterradien \\(R\\) är 10,0 cm. Vi söker innerradien \\(r\\). När kulan svävar helt nedsänkt är dess medeldensitet lika med vattnets. Luftens massa i hålet försummas.</p></li><li><p class=\"facit-rubrik\">Kulan svävar i vattnet: \\(\\rho_sV_s=\\rho_vV_y\\)</p><p>Kulan tränger undan vatten med hela yttervolymen. Bara skalvolymen innehåller stål.</p><div class=\"facit-matte\">\\[7\\,850\\cdot\\frac{4\\pi}{3}(R^3-r^3)=1\\,000\\cdot\\frac{4\\pi}{3}R^3\\]</div></li><li><p class=\"facit-rubrik\">Förkorta och lös ut innerradiens kub</p><div class=\"facit-matte\">\\[\\begin{aligned}7\\,850(R^3-r^3)&=1\\,000R^3\\\\r^3&=R^3\\left(1-\\frac{1\\,000}{7\\,850}\\right)\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Ta kubikroten och sätt in ytterradien</p><p>Densiteterna används som ett förhållande, så radien kan sättas in i cm.</p><div class=\"facit-matte\">\\[r=10{,}0\\sqrt[3]{1-\\frac{1\\,000}{7\\,850}}\\approx9{,}556\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(9{,}6\\ \\mathrm{cm}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Ytterradien \\(R\\) är 10,0 cm och innerradien är \\(r\\). När kulan svävar helt nedsänkt är dess medeldensitet lika med vattnets. Luftens massa i hålet försummas.</p></li><li><p class=\"facit-rubrik\">Kulan svävar i vattnet: \\(\\rho_sV_s=\\rho_vV_y\\)</p><p>Kulan tränger undan vatten med hela yttervolymen. Bara skalvolymen innehåller stål.</p><div class=\"facit-matte\">\\[7\\,850\\cdot\\frac{4\\pi}{3}(R^3-r^3)=1\\,000\\cdot\\frac{4\\pi}{3}R^3\\]</div></li><li><p class=\"facit-rubrik\">Förkorta och lös ut innerradiens kub</p><div class=\"facit-matte\">\\[\\begin{aligned}7\\,850(R^3-r^3)&=1\\,000R^3\\\\r^3&=R^3\\left(1-\\frac{1\\,000}{7\\,850}\\right)\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Ta kubikroten och sätt in ytterradien</p><p>Densiteterna används som ett förhållande, så radien kan sättas in i cm.</p><div class=\"facit-matte\">\\[r=10{,}0\\sqrt[3]{1-\\frac{1\\,000}{7\\,850}}\\approx9{,}556\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(9{,}6\\ \\mathrm{cm}\\).</p></div>",
     "familj": "Sammansatta och ihåliga föremål",
     "formaga": [
       "problemlösning",
@@ -168546,14 +168546,14 @@ window.BANK = [
     "typ": "fonografens nål",
     "poang": "(1/0/0)",
     "t": "<p>En nål i en skivspelare trycker med 20 mN mot skivan. Anta att kontaktytan är en cirkel med radien 0,10 mm. Bestäm trycket mot skivan.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cirkelns area: \\(A=\\pi r^2\\)</p><p>Radien är 0,10 mm = 0,00010 m.</p><div class=\"facit-matte\">\\[A=\\pi\\cdot0{,}00010^2\\approx3{,}14\\cdot10^{-8}\\ \\mathrm{m^2}\\]</div></li><li><p class=\"facit-rubrik\">Tryck: \\(p=\\dfrac{F}{A}\\)</p><p>Kraften är 20 mN = 0,020 N.</p><div class=\"facit-matte\">\\[p=\\frac{0{,}020}{3{,}14\\cdot10^{-8}}\\approx637\\,000\\ \\mathrm{Pa}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 637 000 Pa.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cirkelns area: \\(A=\\pi r^2\\)</p><p>Radien är 0,10 mm = 0,00010 m.</p><div class=\"facit-matte\">\\[A=\\pi\\cdot0{,}00010^2\\approx3{,}14\\cdot10^{-8}\\ \\mathrm{m^2}\\]</div></li><li><p class=\"facit-rubrik\">Tryck: \\(p=\\dfrac{F}{A}\\)</p><p>Kraften är 20 mN = 0,020 N.</p><div class=\"facit-matte\">\\[p=\\frac{0{,}020}{3{,}14\\cdot10^{-8}}\\approx637\\,000\\ \\mathrm{Pa}=637\\ \\mathrm{kPa}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 637 kPa.</p></div>",
     "id": "6.427",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Tryck p = F/A",
     "svarstyp": "numeriskt",
-    "rättSvar": 636619.7723675814,
-    "tolerans": 500,
+    "rättSvar": 636.619772367581,
+    "tolerans": 0.5,
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -168561,7 +168561,7 @@ window.BANK = [
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Hur stor är kontaktytan? Skriv radien i meter och kraften i newton.</p>",
     "traningsniva": 2,
-    "svarEnhet": "Pa",
+    "svarEnhet": "kPa",
     "familjNyckel": "tryck__tryck_p_f_a",
     "arbetsinsats": 2,
     "spel": true,
@@ -168750,14 +168750,14 @@ window.BANK = [
     "typ": "storm lyfter tak",
     "poang": "(1/0/0)",
     "t": "<p>Ett horisontellt tak har måtten 9,1 m × 7,6 m. Lufttrycket inomhus är 101,3 kPa och utomhus 98,60 kPa. Hur stor kraft uppåt ger skillnaden mellan lufttrycken på takets båda sidor?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kraften från en tryckskillnad: \\(F=\\Delta p\\cdot A\\)</p><p>Tryckskillnaden är 101,3 − 98,60 = 2,70 kPa = 2700 Pa. Takets area är 9,1 · 7,6 = 69,16 m².</p><div class=\"facit-matte\">\\[F=2700\\cdot69{,}16\\approx187\\,000\\ \\mathrm{N}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 187 000 N.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kraften från en tryckskillnad: \\(F=\\Delta p\\cdot A\\)</p><p>Tryckskillnaden är 101,3 − 98,60 = 2,70 kPa = 2700 Pa. Takets area är 9,1 · 7,6 = 69,16 m².</p><div class=\"facit-matte\">\\[F=2700\\cdot69{,}16\\approx187\\,000\\ \\mathrm{N}=187\\ \\mathrm{kN}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 187 kN.</p></div>",
     "id": "6.432",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Övertryck och sugkoppar",
     "svarstyp": "numeriskt",
-    "rättSvar": 186732,
-    "tolerans": 500,
+    "rättSvar": 186.732,
+    "tolerans": 0.5,
     "självrättning": true,
     "formaga": [
       "procedur",
@@ -168766,7 +168766,7 @@ window.BANK = [
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Hur stor är skillnaden mellan trycken på takets två sidor?</p>",
     "traningsniva": 2,
-    "svarEnhet": "N",
+    "svarEnhet": "kN",
     "familjNyckel": "tryck__overtryck_och_sugkoppar",
     "arbetsinsats": 2,
     "spel": true,
@@ -169371,7 +169371,7 @@ window.BANK = [
     "typ": "tryck i havet",
     "poang": "(2/1/0)",
     "t": "<p>Densitet: havsvatten 1 025 kg/m³.</p><p>Lufttrycket är 101,3 kPa.</p><ol type=\"a\"><li>Bestäm det totala trycket på 55,0 m djup.</li><li>Bestäm tryckökningen från ytan på 3,2 km djup.</li><li>En tryckmätare klarar ett totalt tryck på högst 1 000 gånger lufttrycket. Bestäm största djupet.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vätsketryck: \\(\\Delta p=\\rho gh\\)</p><div class=\"facit-matte\">\\[\\Delta p=1\\,025\\cdot9{,}82\\cdot55{,}0\\approx553\\,600\\ \\mathrm{Pa}\\]</div></li><li><p class=\"facit-rubrik\">Absoluttryck: \\(p=p_0+\\Delta p\\)</p><div class=\"facit-matte\">\\[p=101{,}3+553{,}6\\approx655\\ \\mathrm{kPa}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 655 kPa.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vätsketryck: \\(\\Delta p=\\rho gh\\)</p><p>Djupet är 3,2 km = 3 200 m.</p><div class=\"facit-matte\">\\[\\Delta p=1\\,025\\cdot9{,}82\\cdot3\\,200\\approx3{,}22\\cdot10^{7}\\ \\mathrm{Pa}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,22 · 10⁷ Pa, alltså 32,2 MPa.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vattnets bidrag: \\(\\Delta p=1\\,000p_0-p_0=999p_0\\)</p><div class=\"facit-matte\">\\[\\Delta p=999\\cdot101\\,300\\approx1{,}012\\cdot10^{8}\\ \\mathrm{Pa}\\]</div></li><li><p class=\"facit-rubrik\">Vätsketryck: \\(\\Delta p=\\rho gh\\), lös ut \\(h\\)</p><div class=\"facit-matte\">\\[h=\\frac{1{,}012\\cdot10^{8}}{1\\,025\\cdot9{,}82}\\approx10\\,100\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 100 m, alltså cirka 10 km.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vätsketryck: \\(\\Delta p=\\rho gh\\)</p><div class=\"facit-matte\">\\[\\Delta p=1\\,025\\cdot9{,}82\\cdot55{,}0\\approx553\\,600\\ \\mathrm{Pa}\\]</div></li><li><p class=\"facit-rubrik\">Absoluttryck: \\(p=p_0+\\Delta p\\)</p><div class=\"facit-matte\">\\[p=101{,}3+553{,}6\\approx655\\ \\mathrm{kPa}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 655 kPa.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vätsketryck: \\(\\Delta p=\\rho gh\\)</p><p>Djupet är 3,2 km = 3 200 m.</p><div class=\"facit-matte\">\\[\\Delta p=1\\,025\\cdot9{,}82\\cdot3\\,200\\approx3{,}22\\cdot10^{7}\\ \\mathrm{Pa}=32{,}2\\ \\mathrm{MPa}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 32,2 MPa.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vattnets bidrag: \\(\\Delta p=1\\,000p_0-p_0=999p_0\\)</p><div class=\"facit-matte\">\\[\\Delta p=999\\cdot101\\,300\\approx1{,}012\\cdot10^{8}\\ \\mathrm{Pa}\\]</div></li><li><p class=\"facit-rubrik\">Vätsketryck: \\(\\Delta p=\\rho gh\\), lös ut \\(h\\)</p><div class=\"facit-matte\">\\[h=\\frac{1{,}012\\cdot10^{8}}{1\\,025\\cdot9{,}82}\\approx10\\,100\\ \\mathrm{m}=10{,}1\\ \\mathrm{km}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10,1 km.</p></div></div></div>",
     "id": "6.437",
     "miniräknare": true,
     "geogebra": false,
@@ -169379,13 +169379,13 @@ window.BANK = [
     "svarstyp": "flera_delar",
     "rättSvar": [
       654.9025,
-      32209600,
-      10054.0161939298
+      32.2096,
+      10.0540161939298
     ],
     "tolerans": [
       0.5,
-      50000,
-      50
+      0.05,
+      0.05
     ],
     "självrättning": true,
     "formaga": [
@@ -169405,8 +169405,8 @@ window.BANK = [
     ],
     "svarEnhet": [
       "kPa",
-      "Pa",
-      "m"
+      "MPa",
+      "km"
     ],
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Lufttrycket är 101,3 kPa.</p>",
@@ -169427,7 +169427,7 @@ window.BANK = [
         "etikett": "b",
         "fraga": "Bestäm tryckökningen från ytan på 3,2 km djup.",
         "t": "<p>Lufttrycket är 101,3 kPa.</p><p>Bestäm tryckökningen från ytan på 3,2 km djup.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vätsketryck: \\(\\Delta p=\\rho gh\\)</p><p>Djupet är 3,2 km = 3 200 m.</p><div class=\"facit-matte\">\\[\\Delta p=1\\,025\\cdot9{,}82\\cdot3\\,200\\approx3{,}22\\cdot10^{7}\\ \\mathrm{Pa}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,22 · 10⁷ Pa, alltså 32,2 MPa.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vätsketryck: \\(\\Delta p=\\rho gh\\)</p><p>Djupet är 3,2 km = 3 200 m.</p><div class=\"facit-matte\">\\[\\Delta p=1\\,025\\cdot9{,}82\\cdot3\\,200\\approx3{,}22\\cdot10^{7}\\ \\mathrm{Pa}=32{,}2\\ \\mathrm{MPa}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 32,2 MPa.</p></div>",
         "ledtrad": "<p>Hur många meter är 3,2 km? Hur mycket ökar trycket per meter?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
@@ -169439,7 +169439,7 @@ window.BANK = [
         "etikett": "c",
         "fraga": "En tryckmätare klarar ett totalt tryck på högst 1 000 gånger lufttrycket. Bestäm största djupet.",
         "t": "<p>Lufttrycket är 101,3 kPa.</p><p>En tryckmätare klarar ett totalt tryck på högst 1 000 gånger lufttrycket. Bestäm största djupet.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vattnets bidrag: \\(\\Delta p=1\\,000p_0-p_0=999p_0\\)</p><div class=\"facit-matte\">\\[\\Delta p=999\\cdot101\\,300\\approx1{,}012\\cdot10^{8}\\ \\mathrm{Pa}\\]</div></li><li><p class=\"facit-rubrik\">Vätsketryck: \\(\\Delta p=\\rho gh\\), lös ut \\(h\\)</p><div class=\"facit-matte\">\\[h=\\frac{1{,}012\\cdot10^{8}}{1\\,025\\cdot9{,}82}\\approx10\\,100\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 100 m, alltså cirka 10 km.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vattnets bidrag: \\(\\Delta p=1\\,000p_0-p_0=999p_0\\)</p><div class=\"facit-matte\">\\[\\Delta p=999\\cdot101\\,300\\approx1{,}012\\cdot10^{8}\\ \\mathrm{Pa}\\]</div></li><li><p class=\"facit-rubrik\">Vätsketryck: \\(\\Delta p=\\rho gh\\), lös ut \\(h\\)</p><div class=\"facit-matte\">\\[h=\\frac{1{,}012\\cdot10^{8}}{1\\,025\\cdot9{,}82}\\approx10\\,100\\ \\mathrm{m}=10{,}1\\ \\mathrm{km}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10,1 km.</p></div>",
         "ledtrad": "<p>Luften bidrar med ett lufttryck. Hur många lufttryck får vattnet bidra med?</p>",
         "niva": "C",
         "poang": "(0/1/0)",
@@ -169496,18 +169496,18 @@ window.BANK = [
     "typ": "hav på Mars",
     "poang": "(1/1/0)",
     "t": "<p>Ett hav på Mars kan ha varit 0,50 km djupt.</p><ol type=\"a\"><li>Hur mycket större var trycket vid botten än vid ytan?</li><li>På vilket djup på jorden ger vatten med samma densitet lika stor tryckökning?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vätsketryck: \\(\\Delta p=\\rho gh\\)</p><p>Djupet är 0,50 km = 500 m. På Mars är \\(g=3{,}71\\) m/s².</p><div class=\"facit-matte\">\\[\\Delta p=998\\cdot3{,}71\\cdot500\\approx1{,}85\\cdot10^{6}\\ \\mathrm{Pa}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,85 · 10⁶ Pa, alltså 1,85 MPa.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lika stor tryckökning: \\(\\rho g_\\text{jorden}h=\\rho g_\\text{Mars}h_\\text{Mars}\\)</p><p>Densiteten är densamma och kan förkortas bort.</p><div class=\"facit-matte\">\\[9{,}82h=3{,}71\\cdot500\\]</div><div class=\"facit-matte\">\\[h=\\frac{3{,}71\\cdot500}{9{,}82}\\approx189\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(189\\,\\mathrm{m}\\).</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vätsketryck: \\(\\Delta p=\\rho gh\\)</p><p>Djupet är 0,50 km = 500 m. På Mars är \\(g=3{,}71\\) m/s².</p><div class=\"facit-matte\">\\[\\Delta p=998\\cdot3{,}71\\cdot500\\approx1{,}85\\cdot10^{6}\\ \\mathrm{Pa}=1{,}85\\ \\mathrm{MPa}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,85 MPa.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lika stor tryckökning: \\(\\rho g_\\text{jorden}h=\\rho g_\\text{Mars}h_\\text{Mars}\\)</p><p>Densiteten är densamma och kan förkortas bort.</p><div class=\"facit-matte\">\\[9{,}82h=3{,}71\\cdot500\\]</div><div class=\"facit-matte\">\\[h=\\frac{3{,}71\\cdot500}{9{,}82}\\approx189\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(189\\,\\mathrm{m}\\).</p></div></div></div>",
     "id": "6.439",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Vätsketryck p = ρgh",
     "svarstyp": "flera_delar",
     "rättSvar": [
-      1851290,
+      1.85129,
       188.900203665988
     ],
     "tolerans": [
-      50000,
+      0.05,
       0.5
     ],
     "självrättning": true,
@@ -169524,7 +169524,7 @@ window.BANK = [
       "b"
     ],
     "svarEnhet": [
-      "Pa",
+      "MPa",
       "m"
     ],
     "spelDelning": "deluppgifter",
@@ -169534,7 +169534,7 @@ window.BANK = [
         "etikett": "a",
         "fraga": "Hur mycket större var trycket vid botten än vid ytan?",
         "t": "<p>Ett hav på Mars kan ha varit 0,50 km djupt.</p><p>Hur mycket större var trycket vid botten än vid ytan?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vätsketryck: \\(\\Delta p=\\rho gh\\)</p><p>Djupet är 0,50 km = 500 m. På Mars är \\(g=3{,}71\\) m/s².</p><div class=\"facit-matte\">\\[\\Delta p=998\\cdot3{,}71\\cdot500\\approx1{,}85\\cdot10^{6}\\ \\mathrm{Pa}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,85 · 10⁶ Pa, alltså 1,85 MPa.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vätsketryck: \\(\\Delta p=\\rho gh\\)</p><p>Djupet är 0,50 km = 500 m. På Mars är \\(g=3{,}71\\) m/s².</p><div class=\"facit-matte\">\\[\\Delta p=998\\cdot3{,}71\\cdot500\\approx1{,}85\\cdot10^{6}\\ \\mathrm{Pa}=1{,}85\\ \\mathrm{MPa}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,85 MPa.</p></div>",
         "ledtrad": "<p>Hur många meter är 0,50 km? Vilken tyngdacceleration gäller på Mars?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
@@ -169651,14 +169651,14 @@ window.BANK = [
     "poang": "(0/1/0)",
     "t": "<p>Ett cylindriskt mätglas med innerdiametern 2,00 cm innehåller 100 ml vatten. Bestäm tryckökningen från ytan vid botten.</p>",
     "kgInstruktion": "Densitet: vatten 1 000 kg/m³.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cylinderns volym: \\(V=\\pi r^2h\\), lös ut \\(h\\)</p><p>Radien är 1,00 cm = 0,0100 m. Volymen är 100 ml = 0,000100 m³.</p><div class=\"facit-matte\">\\[h=\\frac{V}{\\pi r^2}=\\frac{0{,}000100}{\\pi\\cdot0{,}0100^2}\\approx0{,}3183\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Vätsketryck: \\(\\Delta p=\\rho gh\\)</p><div class=\"facit-matte\">\\[\\Delta p=1\\,000\\cdot9{,}82\\cdot0{,}3183\\approx3\\,130\\ \\mathrm{Pa}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 130 Pa, alltså 3,13 kPa.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cylinderns volym: \\(V=\\pi r^2h\\), lös ut \\(h\\)</p><p>Radien är 1,00 cm = 0,0100 m. Volymen är 100 ml = 0,000100 m³.</p><div class=\"facit-matte\">\\[h=\\frac{V}{\\pi r^2}=\\frac{0{,}000100}{\\pi\\cdot0{,}0100^2}\\approx0{,}3183\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Vätsketryck: \\(\\Delta p=\\rho gh\\)</p><div class=\"facit-matte\">\\[\\Delta p=1\\,000\\cdot9{,}82\\cdot0{,}3183\\approx3\\,130\\ \\mathrm{Pa}=3{,}13\\ \\mathrm{kPa}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,13 kPa.</p></div>",
     "id": "6.441",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Vätsketryck p = ρgh",
     "svarstyp": "numeriskt",
-    "rättSvar": 3125.80308232482,
-    "tolerans": 5,
+    "rättSvar": 3.12580308232482,
+    "tolerans": 0.005,
     "självrättning": true,
     "formaga": [
       "procedur",
@@ -169667,7 +169667,7 @@ window.BANK = [
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Hur högt når 100 ml vatten i mätglaset?</p>",
     "traningsniva": 3,
-    "svarEnhet": "Pa",
+    "svarEnhet": "kPa",
     "familjNyckel": "vatsketryck__vatsketryck_p_gh",
     "arbetsinsats": 2,
     "spel": true,
@@ -170191,7 +170191,7 @@ window.BANK = [
     "typ": "trumhinnan",
     "poang": "(1/1/0)",
     "t": "<ol type=\"a\"><li>En trumhinna har diametern 8,2 mm. Kraften på den får vara högst 1,5 N. Trycket innanför trumhinnan hålls lika med lufttrycket vid havsytan. På vilket djup blir kraften 1,5 N?</li><li>Luftens tryck minskar med 28 kPa när man går uppåt. Anta att luftens densitet är 0,80 kg/m³ överallt. Vilken höjdskillnad motsvarar tryckminskningen?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cirkelns area: \\(A=\\pi r^2\\)</p><p>Radien är 4,1 mm = 0,0041 m.</p><div class=\"facit-matte\">\\[A=\\pi\\cdot0{,}0041^2\\approx5{,}28\\cdot10^{-5}\\ \\mathrm{m^2}\\]</div></li><li><p class=\"facit-rubrik\">Tryck: \\(\\Delta p=\\dfrac{F}{A}\\)</p><div class=\"facit-matte\">\\[\\Delta p=\\frac{1{,}5}{5{,}28\\cdot10^{-5}}\\approx28\\,400\\ \\mathrm{Pa}\\]</div></li><li><p class=\"facit-rubrik\">Vätsketryck: \\(\\Delta p=\\rho gh\\), lös ut \\(h\\)</p><div class=\"facit-matte\">\\[h=\\frac{28\\,400}{1\\,030\\cdot9{,}82}\\approx2{,}81\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}81\\,\\mathrm{m}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tryckskillnad i luft: \\(\\Delta p=\\rho gh\\), lös ut \\(h\\)</p><p>Tryckminskningen är 28 kPa = 28 000 Pa.</p><div class=\"facit-matte\">\\[h=\\frac{28\\,000}{0{,}80\\cdot9{,}82}\\approx3\\,560\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 560 m, alltså cirka 3,6 km.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cirkelns area: \\(A=\\pi r^2\\)</p><p>Radien är 4,1 mm = 0,0041 m.</p><div class=\"facit-matte\">\\[A=\\pi\\cdot0{,}0041^2\\approx5{,}28\\cdot10^{-5}\\ \\mathrm{m^2}\\]</div></li><li><p class=\"facit-rubrik\">Tryck: \\(\\Delta p=\\dfrac{F}{A}\\)</p><div class=\"facit-matte\">\\[\\Delta p=\\frac{1{,}5}{5{,}28\\cdot10^{-5}}\\approx28\\,400\\ \\mathrm{Pa}\\]</div></li><li><p class=\"facit-rubrik\">Vätsketryck: \\(\\Delta p=\\rho gh\\), lös ut \\(h\\)</p><div class=\"facit-matte\">\\[h=\\frac{28\\,400}{1\\,030\\cdot9{,}82}\\approx2{,}81\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}81\\,\\mathrm{m}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tryckskillnad i luft: \\(\\Delta p=\\rho gh\\), lös ut \\(h\\)</p><p>Tryckminskningen är 28 kPa = 28 000 Pa.</p><div class=\"facit-matte\">\\[h=\\frac{28\\,000}{0{,}80\\cdot9{,}82}\\approx3\\,560\\ \\mathrm{m}\\approx3{,}6\\ \\mathrm{km}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,6 km.</p></div></div></div>",
     "id": "6.455",
     "miniräknare": true,
     "geogebra": false,
@@ -170199,11 +170199,11 @@ window.BANK = [
     "svarstyp": "flera_delar",
     "rättSvar": [
       2.80818011945794,
-      3564.15478615071
+      3.56415478615071
     ],
     "tolerans": [
       0.005,
-      5
+      0.005
     ],
     "självrättning": true,
     "formaga": [
@@ -170221,7 +170221,7 @@ window.BANK = [
     ],
     "svarEnhet": [
       "m",
-      "m"
+      "km"
     ],
     "spelDelning": "deluppgifter",
     "spelIntro": "",
@@ -170242,7 +170242,7 @@ window.BANK = [
         "etikett": "b",
         "fraga": "Vilken höjdskillnad motsvarar tryckminskningen?",
         "t": "<p>Luftens tryck minskar med 28 kPa när man går uppåt. Anta att luftens densitet är 0,80 kg/m³ överallt.</p><p>Vilken höjdskillnad motsvarar tryckminskningen?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tryckskillnad i luft: \\(\\Delta p=\\rho gh\\), lös ut \\(h\\)</p><p>Tryckminskningen är 28 kPa = 28 000 Pa.</p><div class=\"facit-matte\">\\[h=\\frac{28\\,000}{0{,}80\\cdot9{,}82}\\approx3\\,560\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 560 m, alltså cirka 3,6 km.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tryckskillnad i luft: \\(\\Delta p=\\rho gh\\), lös ut \\(h\\)</p><p>Tryckminskningen är 28 kPa = 28 000 Pa.</p><div class=\"facit-matte\">\\[h=\\frac{28\\,000}{0{,}80\\cdot9{,}82}\\approx3\\,560\\ \\mathrm{m}\\approx3{,}6\\ \\mathrm{km}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,6 km.</p></div>",
         "ledtrad": "<p>Hur mycket minskar trycket för varje meter luft? Hur många meter behövs?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
@@ -170298,7 +170298,7 @@ window.BANK = [
     "typ": "träbit i ett glas vatten",
     "poang": "(1/2/0)",
     "t": "<p>Ett glas med raka, vertikala sidor har bottenarean 40 cm² och innehåller vatten till höjden 20 cm. En träbit med massan 100 g läggs i och flyter. Inget vatten rinner över.</p><ol type=\"a\"><li>Hur mycket större är trycket vid botten än vid ytan innan träbiten läggs i?</li><li>Hur mycket ökar trycket vid botten när träbiten läggs i?</li><li>Hur mycket stiger vattenytan?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vätsketryck: \\(\\Delta p=\\rho gh\\)</p><p>Vattnet står 20 cm = 0,20 m högt.</p><div class=\"facit-matte\">\\[\\Delta p=1000\\cdot9{,}82\\cdot0{,}20=1964\\ \\mathrm{Pa}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,96 kPa.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tyngdkraft: \\(F_g=mg\\)</p><p>Bottnen bär nu också träbiten med massan 0,100 kg.</p><div class=\"facit-matte\">\\[F_g=0{,}100\\cdot9{,}82=0{,}982\\ \\mathrm{N}\\]</div></li><li><p class=\"facit-rubrik\">Tryck: \\(\\Delta p=\\dfrac{F}{A}\\)</p><p>Arean är 40 cm² = 0,0040 m².</p><div class=\"facit-matte\">\\[\\Delta p=\\frac{0{,}982}{0{,}0040}\\approx246\\ \\mathrm{Pa}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(246\\,\\mathrm{Pa}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Undanträngd volym: \\(V=\\dfrac{m}{\\rho}\\)</p><p>Träbiten flyter och tränger undan vatten med samma massa som den själv, 0,100 kg.</p><div class=\"facit-matte\">\\[V=\\frac{0{,}100}{1000}=1{,}00\\cdot10^{-4}\\ \\mathrm{m^3}\\]</div></li><li><p class=\"facit-rubrik\">Höjdökningen: \\(\\Delta h=\\dfrac{V}{A}\\)</p><div class=\"facit-matte\">\\[\\Delta h=\\frac{1{,}00\\cdot10^{-4}}{0{,}0040}=0{,}025\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,025 m, alltså 2,5 cm.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vätsketryck: \\(\\Delta p=\\rho gh\\)</p><p>Vattnet står 20 cm = 0,20 m högt.</p><div class=\"facit-matte\">\\[\\Delta p=1000\\cdot9{,}82\\cdot0{,}20=1964\\ \\mathrm{Pa}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,96 kPa.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tyngdkraft: \\(F_g=mg\\)</p><p>Bottnen bär nu också träbiten med massan 0,100 kg.</p><div class=\"facit-matte\">\\[F_g=0{,}100\\cdot9{,}82=0{,}982\\ \\mathrm{N}\\]</div></li><li><p class=\"facit-rubrik\">Tryck: \\(\\Delta p=\\dfrac{F}{A}\\)</p><p>Arean är 40 cm² = 0,0040 m².</p><div class=\"facit-matte\">\\[\\Delta p=\\frac{0{,}982}{0{,}0040}\\approx246\\ \\mathrm{Pa}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(246\\,\\mathrm{Pa}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Undanträngd volym: \\(V=\\dfrac{m}{\\rho}\\)</p><p>Träbiten flyter och tränger undan vatten med samma massa som den själv, 0,100 kg.</p><div class=\"facit-matte\">\\[V=\\frac{0{,}100}{1000}=1{,}00\\cdot10^{-4}\\ \\mathrm{m^3}\\]</div></li><li><p class=\"facit-rubrik\">Höjdökningen: \\(\\Delta h=\\dfrac{V}{A}\\)</p><div class=\"facit-matte\">\\[\\Delta h=\\frac{1{,}00\\cdot10^{-4}}{0{,}0040}=0{,}025\\ \\mathrm{m}=2{,}5\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,5 cm.</p></div></div></div>",
     "id": "6.457",
     "miniräknare": true,
     "geogebra": false,
@@ -170307,12 +170307,12 @@ window.BANK = [
     "rättSvar": [
       1.964,
       245.50000000000003,
-      0.025
+      2.5
     ],
     "tolerans": [
       0.005,
       0.5,
-      5e-05
+      0.005
     ],
     "självrättning": true,
     "formaga": [
@@ -170333,7 +170333,7 @@ window.BANK = [
     "svarEnhet": [
       "kPa",
       "Pa",
-      "m"
+      "cm"
     ],
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Ett glas med raka, vertikala sidor har bottenarean 40 cm² och innehåller vatten till höjden 20 cm. En träbit med massan 100 g läggs i och flyter. Inget vatten rinner över.</p>",
@@ -170365,7 +170365,7 @@ window.BANK = [
         "etikett": "c",
         "fraga": "Hur mycket stiger vattenytan?",
         "t": "<p>Ett glas med raka, vertikala sidor har bottenarean 40 cm². En träbit med massan 100 g läggs i och flyter. Inget vatten rinner över.</p><p>Hur mycket stiger vattenytan?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Undanträngd volym: \\(V=\\dfrac{m}{\\rho}\\)</p><p>Träbiten flyter och tränger undan vatten med samma massa som den själv, 0,100 kg.</p><div class=\"facit-matte\">\\[V=\\frac{0{,}100}{1000}=1{,}00\\cdot10^{-4}\\ \\mathrm{m^3}\\]</div></li><li><p class=\"facit-rubrik\">Höjdökningen: \\(\\Delta h=\\dfrac{V}{A}\\)</p><div class=\"facit-matte\">\\[\\Delta h=\\frac{1{,}00\\cdot10^{-4}}{0{,}0040}=0{,}025\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,025 m, alltså 2,5 cm.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Undanträngd volym: \\(V=\\dfrac{m}{\\rho}\\)</p><p>Träbiten flyter och tränger undan vatten med samma massa som den själv, 0,100 kg.</p><div class=\"facit-matte\">\\[V=\\frac{0{,}100}{1000}=1{,}00\\cdot10^{-4}\\ \\mathrm{m^3}\\]</div></li><li><p class=\"facit-rubrik\">Höjdökningen: \\(\\Delta h=\\dfrac{V}{A}\\)</p><div class=\"facit-matte\">\\[\\Delta h=\\frac{1{,}00\\cdot10^{-4}}{0{,}0040}=0{,}025\\ \\mathrm{m}=2{,}5\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,5 cm.</p></div>",
         "ledtrad": "<p>Hur stor volym vatten väger 100 g? Hur högt når den på bottenytan?</p>",
         "niva": "C",
         "poang": "(0/1/0)",
@@ -170393,7 +170393,7 @@ window.BANK = [
     "typ": "skiktade vätskor",
     "poang": "(1/2/0)",
     "t": "<ol type=\"a\"><li>En tunna innehåller 42,0 cm vatten och ovanpå det 18,0 cm olja. Oljans densitet är 850 kg/m³. Hur stort är övertrycket vid botten, alltså trycket utöver lufttrycket?</li><li>Ett mätglas innehåller 4,0 cm vatten och ovanpå det 7,0 cm matolja. Matoljans densitet är 910 kg/m³. Hur stort är övertrycket vid botten, alltså trycket utöver lufttrycket?</li><li>En behållare med vertikala väggar innehåller vätska som ger övertrycket 1,02 kPa vid botten. Sirap med densiteten 1300 kg/m³ hälls i och lägger sig under vätskan. Ingen vätska rinner över. Hur tjockt behöver sirapslagret vara för att övertrycket vid botten ska fördubblas?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vätsketryck i varje lager: \\(\\Delta p=\\rho gh\\)</p><p>Vatten:</p><div class=\"facit-matte\">\\[\\Delta p_v=1000\\cdot9{,}82\\cdot0{,}420\\approx4124\\ \\mathrm{Pa}\\]</div><p>Olja:</p><div class=\"facit-matte\">\\[\\Delta p_o=850\\cdot9{,}82\\cdot0{,}180\\approx1502\\ \\mathrm{Pa}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop lagren: \\(\\Delta p=\\Delta p_v+\\Delta p_o\\)</p><div class=\"facit-matte\">\\[\\Delta p=4124+1502=5626\\ \\mathrm{Pa}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,63 kPa.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vätsketryck i varje lager: \\(\\Delta p=\\rho gh\\)</p><p>Vatten:</p><div class=\"facit-matte\">\\[\\Delta p_v=1000\\cdot9{,}82\\cdot0{,}040\\approx393\\ \\mathrm{Pa}\\]</div><p>Olja:</p><div class=\"facit-matte\">\\[\\Delta p_o=910\\cdot9{,}82\\cdot0{,}070\\approx626\\ \\mathrm{Pa}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop lagren: \\(\\Delta p=\\Delta p_v+\\Delta p_o\\)</p><div class=\"facit-matte\">\\[\\Delta p=393+626=1019\\ \\mathrm{Pa}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,02 kPa.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vätsketryck i sirapen: \\(\\Delta p=\\rho gh\\), lös ut \\(h\\)</p><p>Den gamla vätskan ger lika stort tryck som förut. Sirapen ska alltså ge lika mycket till, 1,02 kPa = 1020 Pa.</p><div class=\"facit-matte\">\\[h=\\frac{1020}{1300\\cdot9{,}82}\\approx0{,}0799\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,0799 m, alltså cirka 8,0 cm.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vätsketryck i varje lager: \\(\\Delta p=\\rho gh\\)</p><p>Vatten:</p><div class=\"facit-matte\">\\[\\Delta p_v=1000\\cdot9{,}82\\cdot0{,}420\\approx4124\\ \\mathrm{Pa}\\]</div><p>Olja:</p><div class=\"facit-matte\">\\[\\Delta p_o=850\\cdot9{,}82\\cdot0{,}180\\approx1502\\ \\mathrm{Pa}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop lagren: \\(\\Delta p=\\Delta p_v+\\Delta p_o\\)</p><div class=\"facit-matte\">\\[\\Delta p=4124+1502=5626\\ \\mathrm{Pa}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,63 kPa.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vätsketryck i varje lager: \\(\\Delta p=\\rho gh\\)</p><p>Vatten:</p><div class=\"facit-matte\">\\[\\Delta p_v=1000\\cdot9{,}82\\cdot0{,}040\\approx393\\ \\mathrm{Pa}\\]</div><p>Olja:</p><div class=\"facit-matte\">\\[\\Delta p_o=910\\cdot9{,}82\\cdot0{,}070\\approx626\\ \\mathrm{Pa}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop lagren: \\(\\Delta p=\\Delta p_v+\\Delta p_o\\)</p><div class=\"facit-matte\">\\[\\Delta p=393+626=1019\\ \\mathrm{Pa}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,02 kPa.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vätsketryck i sirapen: \\(\\Delta p=\\rho gh\\), lös ut \\(h\\)</p><p>Den gamla vätskan ger lika stort tryck som förut. Sirapen ska alltså ge lika mycket till, 1,02 kPa = 1020 Pa.</p><div class=\"facit-matte\">\\[h=\\frac{1020}{1300\\cdot9{,}82}\\approx0{,}0799\\ \\mathrm{m}=7{,}99\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7,99 cm.</p></div></div></div>",
     "id": "6.458",
     "miniräknare": true,
     "geogebra": false,
@@ -170402,12 +170402,12 @@ window.BANK = [
     "rättSvar": [
       5.62686,
       1.018334,
-      0.0798997336675544
+      7.98997336675544
     ],
     "tolerans": [
       0.005,
       0.005,
-      5e-05
+      0.005
     ],
     "självrättning": true,
     "formaga": [
@@ -170428,7 +170428,7 @@ window.BANK = [
     "svarEnhet": [
       "kPa",
       "kPa",
-      "m"
+      "cm"
     ],
     "spelDelning": "deluppgifter",
     "spelIntro": "",
@@ -170461,7 +170461,7 @@ window.BANK = [
         "etikett": "c",
         "fraga": "Hur tjockt behöver sirapslagret vara för att övertrycket vid botten ska fördubblas?",
         "t": "<p>En behållare med vertikala väggar innehåller vätska som ger övertrycket 1,02 kPa vid botten. Sirap med densiteten 1300 kg/m³ hälls i och lägger sig under vätskan. Ingen vätska rinner över.</p><p>Hur tjockt behöver sirapslagret vara för att övertrycket vid botten ska fördubblas?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vätsketryck i sirapen: \\(\\Delta p=\\rho gh\\), lös ut \\(h\\)</p><p>Den gamla vätskan ger lika stort tryck som förut. Sirapen ska alltså ge lika mycket till, 1,02 kPa = 1020 Pa.</p><div class=\"facit-matte\">\\[h=\\frac{1020}{1300\\cdot9{,}82}\\approx0{,}0799\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,0799 m, alltså cirka 8,0 cm.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vätsketryck i sirapen: \\(\\Delta p=\\rho gh\\), lös ut \\(h\\)</p><p>Den gamla vätskan ger lika stort tryck som förut. Sirapen ska alltså ge lika mycket till, 1,02 kPa = 1020 Pa.</p><div class=\"facit-matte\">\\[h=\\frac{1020}{1300\\cdot9{,}82}\\approx0{,}0799\\ \\mathrm{m}=7{,}99\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7,99 cm.</p></div>",
         "ledtrad": "<p>Hur stort är trycket utan sirap? Hur tjock sirap ger lika mycket?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
@@ -170518,14 +170518,14 @@ window.BANK = [
     "poang": "(0/1/0)",
     "t": "<p>Ett U-rör innehåller vatten. I rörets högra del hälls olja med densiteten 780 kg/m³ tills oljepelaren är 5,0 cm hög. Hur stor blir höjdskillnaden mellan vätskeytorna?</p>",
     "kgInstruktion": "Densitet: vatten 1 000 kg/m³.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lika tryck på gränsytans nivå: \\(\\rho_oh_o=\\rho_vh_v\\)</p><p>Lufttrycket är lika på båda sidor och \\(g\\) förkortas bort.</p><div class=\"facit-matte\">\\[780\\cdot5{,}0=1\\,000h_v\\]</div><div class=\"facit-matte\">\\[h_v=\\frac{780\\cdot5{,}0}{1\\,000}=3{,}9\\ \\mathrm{cm}\\]</div></li><li><p class=\"facit-rubrik\">Höjdskillnaden: \\(\\Delta h=h_o-h_v\\)</p><div class=\"facit-matte\">\\[\\Delta h=5{,}0-3{,}9=1{,}1\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,011 m, alltså 1,1 cm.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lika tryck på gränsytans nivå: \\(\\rho_oh_o=\\rho_vh_v\\)</p><p>Lufttrycket är lika på båda sidor och \\(g\\) förkortas bort.</p><div class=\"facit-matte\">\\[780\\cdot5{,}0=1\\,000h_v\\]</div><div class=\"facit-matte\">\\[h_v=\\frac{780\\cdot5{,}0}{1\\,000}=3{,}9\\ \\mathrm{cm}\\]</div></li><li><p class=\"facit-rubrik\">Höjdskillnaden: \\(\\Delta h=h_o-h_v\\)</p><div class=\"facit-matte\">\\[\\Delta h=5{,}0-3{,}9=1{,}1\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,1 cm.</p></div>",
     "id": "6.460",
     "miniräknare": true,
     "geogebra": false,
     "familj": "U-rör och manometrar",
     "svarstyp": "numeriskt",
-    "rättSvar": 0.011,
-    "tolerans": 5e-05,
+    "rättSvar": 1.1,
+    "tolerans": 0.005,
     "självrättning": true,
     "formaga": [
       "procedur",
@@ -170534,7 +170534,7 @@ window.BANK = [
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Hur högt står vattnet över gränsytans nivå?</p>",
     "traningsniva": 3,
-    "svarEnhet": "m",
+    "svarEnhet": "cm",
     "familjNyckel": "vatsketryck__u_ror_och_manometrar",
     "arbetsinsats": 2,
     "spel": true,
@@ -170547,14 +170547,14 @@ window.BANK = [
     "typ": "atmosfärens höjd med konstant densitet",
     "poang": "(0/1/0)",
     "t": "<p>Anta att luften överallt har densiteten 0,645 kg/m³. Trycket är 101,3 kPa vid havsytan och noll vid atmosfärens översta gräns.</p><p>Hur hög är atmosfären?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tryckskillnad i luft: \\(\\Delta p=\\rho gh\\), lös ut \\(h\\)</p><p>Trycket ökar från noll till 101,3 kPa = 101 300 Pa.</p><div class=\"facit-matte\">\\[h=\\frac{\\Delta p}{\\rho g}=\\frac{101\\,300}{0{,}645\\cdot9{,}82}\\approx16\\,000\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 16 000 m, alltså 16 km.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tryckskillnad i luft: \\(\\Delta p=\\rho gh\\), lös ut \\(h\\)</p><p>Trycket ökar från noll till 101,3 kPa = 101 300 Pa.</p><div class=\"facit-matte\">\\[h=\\frac{\\Delta p}{\\rho g}=\\frac{101\\,300}{0{,}645\\cdot9{,}82}\\approx16\\,000\\ \\mathrm{m}=16\\ \\mathrm{km}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 16 km.</p></div>",
     "id": "6.461",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Absoluttryck, övertryck och lufttryck",
     "svarstyp": "numeriskt",
-    "rättSvar": 15993.3058621071,
-    "tolerans": 50,
+    "rättSvar": 15.9933058621071,
+    "tolerans": 0.05,
     "självrättning": true,
     "formaga": [
       "modellering"
@@ -170562,7 +170562,7 @@ window.BANK = [
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Hur mycket ökar trycket för varje meter luft? Hur många meter ger 101,3 kPa?</p>",
     "traningsniva": 3,
-    "svarEnhet": "m",
+    "svarEnhet": "km",
     "familjNyckel": "vatsketryck__absoluttryck_overtryck_och_lufttryck",
     "arbetsinsats": 2,
     "spel": true,
@@ -170576,14 +170576,14 @@ window.BANK = [
     "poang": "(0/1/0)",
     "t": "<p>I ett U-rör med kvicksilver fylls vänstra sidan med vatten till höjden 15,0 cm. Hur stor är höjdskillnaden mellan vattenytan till vänster och kvicksilverytan till höger?</p>",
     "kgInstruktion": "Densitet: vatten 1 000 kg/m³, kvicksilver 13 600 kg/m³.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lika tryck på gränsytans nivå: \\(\\rho_\\text{Hg}h_\\text{Hg}=\\rho_vh_v\\)</p><p>Lufttrycket är lika på båda sidor och \\(g\\) förkortas bort.</p><div class=\"facit-matte\">\\[13\\,600h_\\text{Hg}=1\\,000\\cdot15{,}0\\]</div><div class=\"facit-matte\">\\[h_\\text{Hg}=\\frac{1\\,000\\cdot15{,}0}{13\\,600}\\approx1{,}10\\ \\mathrm{cm}\\]</div></li><li><p class=\"facit-rubrik\">Höjdskillnaden: \\(\\Delta h=h_v-h_\\text{Hg}\\)</p><div class=\"facit-matte\">\\[\\Delta h=15{,}0-1{,}10=13{,}9\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,139 m, alltså 13,9 cm.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lika tryck på gränsytans nivå: \\(\\rho_\\text{Hg}h_\\text{Hg}=\\rho_vh_v\\)</p><p>Lufttrycket är lika på båda sidor och \\(g\\) förkortas bort.</p><div class=\"facit-matte\">\\[13\\,600h_\\text{Hg}=1\\,000\\cdot15{,}0\\]</div><div class=\"facit-matte\">\\[h_\\text{Hg}=\\frac{1\\,000\\cdot15{,}0}{13\\,600}\\approx1{,}10\\ \\mathrm{cm}\\]</div></li><li><p class=\"facit-rubrik\">Höjdskillnaden: \\(\\Delta h=h_v-h_\\text{Hg}\\)</p><div class=\"facit-matte\">\\[\\Delta h=15{,}0-1{,}10=13{,}9\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 13,9 cm.</p></div>",
     "id": "6.462",
     "miniräknare": true,
     "geogebra": false,
     "familj": "U-rör och manometrar",
     "svarstyp": "numeriskt",
-    "rättSvar": 0.138970588235294,
-    "tolerans": 0.0005,
+    "rättSvar": 13.8970588235294,
+    "tolerans": 0.05,
     "självrättning": true,
     "formaga": [
       "procedur",
@@ -170592,7 +170592,7 @@ window.BANK = [
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Hur högt står kvicksilvret i högra sidan över gränsytans nivå?</p>",
     "traningsniva": 3,
-    "svarEnhet": "m",
+    "svarEnhet": "cm",
     "familjNyckel": "vatsketryck__u_ror_och_manometrar",
     "arbetsinsats": 2,
     "spel": true,
@@ -170605,19 +170605,19 @@ window.BANK = [
     "typ": "U-rör med olika tvärsnitt",
     "poang": "(1/1/0)",
     "t": "<p>Ett U-rör med kvicksilver har vänster tvärsnitt 10 cm² och höger 5,00 cm². I högra sidan hälls 100 g vatten.</p><ol type=\"a\"><li>Hur hög är vattenpelaren?</li><li>Hur mycket stiger kvicksilverytan i vänstra sidan?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vattnets volym: \\(V=\\dfrac{m}{\\rho}\\)</p><p>Vattnets densitet är 1,00 g/cm³.</p><div class=\"facit-matte\">\\[V=\\frac{100}{1{,}00}=100\\ \\mathrm{cm^3}\\]</div></li><li><p class=\"facit-rubrik\">Pelarens höjd: \\(h=\\dfrac{V}{A}\\)</p><div class=\"facit-matte\">\\[h=\\frac{100}{5{,}00}=20{,}0\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,200 m, alltså 20,0 cm.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nivåskillnaden i kvicksilvret: \\(\\rho_\\text{Hg}\\Delta h=\\rho_vh_v\\)</p><p>Vattenpelaren är \\(\\dfrac{100}{5{,}00}=20{,}0\\) cm hög.</p><div class=\"facit-matte\">\\[\\Delta h=\\frac{1\\,000\\cdot20{,}0}{13\\,600}\\approx1{,}471\\ \\mathrm{cm}\\]</div></li><li><p class=\"facit-rubrik\">Samma volym kvicksilver flyttas: \\(A_1h_1=A_2h_2\\)</p><p>Vänster yta stiger sträckan \\(y\\) och höger yta sjunker sträckan \\(x\\).</p><div class=\"facit-matte\">\\[10y=5{,}00x\\]</div><div class=\"facit-matte\">\\[x=2y\\]</div></li><li><p class=\"facit-rubrik\">Nivåskillnaden: \\(\\Delta h=x+y\\)</p><div class=\"facit-matte\">\\[3y=1{,}471\\]</div><div class=\"facit-matte\">\\[y=\\frac{1{,}471}{3}\\approx0{,}490\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,00490 m, alltså 4,90 mm.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vattnets volym: \\(V=\\dfrac{m}{\\rho}\\)</p><p>Vattnets densitet är 1,00 g/cm³.</p><div class=\"facit-matte\">\\[V=\\frac{100}{1{,}00}=100\\ \\mathrm{cm^3}\\]</div></li><li><p class=\"facit-rubrik\">Pelarens höjd: \\(h=\\dfrac{V}{A}\\)</p><div class=\"facit-matte\">\\[h=\\frac{100}{5{,}00}=20{,}0\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20,0 cm.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nivåskillnaden i kvicksilvret: \\(\\rho_\\text{Hg}\\Delta h=\\rho_vh_v\\)</p><p>Vattenpelaren är \\(\\dfrac{100}{5{,}00}=20{,}0\\) cm hög.</p><div class=\"facit-matte\">\\[\\Delta h=\\frac{1\\,000\\cdot20{,}0}{13\\,600}\\approx1{,}471\\ \\mathrm{cm}\\]</div></li><li><p class=\"facit-rubrik\">Samma volym kvicksilver flyttas: \\(A_1h_1=A_2h_2\\)</p><p>Vänster yta stiger sträckan \\(y\\) och höger yta sjunker sträckan \\(x\\).</p><div class=\"facit-matte\">\\[10y=5{,}00x\\]</div><div class=\"facit-matte\">\\[x=2y\\]</div></li><li><p class=\"facit-rubrik\">Nivåskillnaden: \\(\\Delta h=x+y\\)</p><div class=\"facit-matte\">\\[3y=1{,}471\\]</div><div class=\"facit-matte\">\\[y=\\frac{1{,}471}{3}\\approx0{,}490\\ \\mathrm{cm}=4{,}90\\ \\mathrm{mm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,90 mm.</p></div></div></div>",
     "id": "6.463",
     "miniräknare": true,
     "geogebra": false,
     "familj": "U-rör och manometrar",
     "svarstyp": "flera_delar",
     "rättSvar": [
-      0.2,
-      0.00490196078431373
+      20.0,
+      4.90196078431373
     ],
     "tolerans": [
-      0.0005,
-      5e-06
+      0.05,
+      0.005
     ],
     "självrättning": true,
     "formaga": [
@@ -170633,8 +170633,8 @@ window.BANK = [
       "b"
     ],
     "svarEnhet": [
-      "m",
-      "m"
+      "cm",
+      "mm"
     ],
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Ett U-rör med kvicksilver har vänster tvärsnitt 10 cm² och höger 5,00 cm². I högra sidan hälls 100 g vatten.</p>",
@@ -170643,7 +170643,7 @@ window.BANK = [
         "etikett": "a",
         "fraga": "Hur hög är vattenpelaren?",
         "t": "<p>Ett U-rör med kvicksilver har vänster tvärsnitt 10 cm² och höger 5,00 cm². I högra sidan hälls 100 g vatten.</p><p>Hur hög är vattenpelaren?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vattnets volym: \\(V=\\dfrac{m}{\\rho}\\)</p><p>Vattnets densitet är 1,00 g/cm³.</p><div class=\"facit-matte\">\\[V=\\frac{100}{1{,}00}=100\\ \\mathrm{cm^3}\\]</div></li><li><p class=\"facit-rubrik\">Pelarens höjd: \\(h=\\dfrac{V}{A}\\)</p><div class=\"facit-matte\">\\[h=\\frac{100}{5{,}00}=20{,}0\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,200 m, alltså 20,0 cm.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vattnets volym: \\(V=\\dfrac{m}{\\rho}\\)</p><p>Vattnets densitet är 1,00 g/cm³.</p><div class=\"facit-matte\">\\[V=\\frac{100}{1{,}00}=100\\ \\mathrm{cm^3}\\]</div></li><li><p class=\"facit-rubrik\">Pelarens höjd: \\(h=\\dfrac{V}{A}\\)</p><div class=\"facit-matte\">\\[h=\\frac{100}{5{,}00}=20{,}0\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20,0 cm.</p></div>",
         "ledtrad": "<p>Hur stor volym har 100 g vatten? Dela med rörets area.</p>",
         "niva": "E",
         "poang": "(1/0/0)",
@@ -170655,7 +170655,7 @@ window.BANK = [
         "etikett": "b",
         "fraga": "Hur mycket stiger kvicksilverytan i vänstra sidan?",
         "t": "<p>Ett U-rör med kvicksilver har vänster tvärsnitt 10 cm² och höger 5,00 cm². I högra sidan hälls 100 g vatten.</p><p>Hur mycket stiger kvicksilverytan i vänstra sidan?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nivåskillnaden i kvicksilvret: \\(\\rho_\\text{Hg}\\Delta h=\\rho_vh_v\\)</p><p>Vattenpelaren är \\(\\dfrac{100}{5{,}00}=20{,}0\\) cm hög.</p><div class=\"facit-matte\">\\[\\Delta h=\\frac{1\\,000\\cdot20{,}0}{13\\,600}\\approx1{,}471\\ \\mathrm{cm}\\]</div></li><li><p class=\"facit-rubrik\">Samma volym kvicksilver flyttas: \\(A_1h_1=A_2h_2\\)</p><p>Vänster yta stiger sträckan \\(y\\) och höger yta sjunker sträckan \\(x\\).</p><div class=\"facit-matte\">\\[10y=5{,}00x\\]</div><div class=\"facit-matte\">\\[x=2y\\]</div></li><li><p class=\"facit-rubrik\">Nivåskillnaden: \\(\\Delta h=x+y\\)</p><div class=\"facit-matte\">\\[3y=1{,}471\\]</div><div class=\"facit-matte\">\\[y=\\frac{1{,}471}{3}\\approx0{,}490\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,00490 m, alltså 4,90 mm.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nivåskillnaden i kvicksilvret: \\(\\rho_\\text{Hg}\\Delta h=\\rho_vh_v\\)</p><p>Vattenpelaren är \\(\\dfrac{100}{5{,}00}=20{,}0\\) cm hög.</p><div class=\"facit-matte\">\\[\\Delta h=\\frac{1\\,000\\cdot20{,}0}{13\\,600}\\approx1{,}471\\ \\mathrm{cm}\\]</div></li><li><p class=\"facit-rubrik\">Samma volym kvicksilver flyttas: \\(A_1h_1=A_2h_2\\)</p><p>Vänster yta stiger sträckan \\(y\\) och höger yta sjunker sträckan \\(x\\).</p><div class=\"facit-matte\">\\[10y=5{,}00x\\]</div><div class=\"facit-matte\">\\[x=2y\\]</div></li><li><p class=\"facit-rubrik\">Nivåskillnaden: \\(\\Delta h=x+y\\)</p><div class=\"facit-matte\">\\[3y=1{,}471\\]</div><div class=\"facit-matte\">\\[y=\\frac{1{,}471}{3}\\approx0{,}490\\ \\mathrm{cm}=4{,}90\\ \\mathrm{mm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,90 mm.</p></div>",
         "ledtrad": "<p>Hur mycket sjunker höger sida när vänster stiger 1 mm? Hur stor ska höjdskillnaden bli?</p>",
         "niva": "C",
         "poang": "(0/1/0)",
@@ -171705,21 +171705,21 @@ window.BANK = [
     "poang": "(0/4/0)",
     "t": "<p>Fyra föremål flyter stilla i vatten.</p><ol type=\"a\"><li>En träkub med sidan 10,0 cm och densiteten 700 kg/m³ flyter i sötvatten. Hur mycket av kubens höjd ligger under ytan?</li><li>Samma träkub flyter i saltvatten. Hur mycket av höjden ligger under ytan?</li><li>En båt med raka, vertikala sidor har arean 20 m × 10 m vid vattenytan. Den lastas med 300 ton kol. Hur mycket längre ned sjunker båten?</li><li>En cylinderformad kloss är 6,0 cm hög. Den står vertikalt och flyter med 4,0 cm under ytan. Vilken densitet har klossen?</li></ol>",
     "kgInstruktion": "Vattnets densitet är 1000 kg/m³. Saltvattnets densitet är 1030 kg/m³.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andel under ytan: \\(\\dfrac{h_\\text{under}}{h}=\\dfrac{\\rho}{\\rho_\\text{vatten}}\\)</p><p>Sidorna är lodräta, så andelen av höjden är lika stor som andelen av volymen.</p><div class=\"facit-matte\">\\[\\frac{700}{1000}=0{,}70\\]</div><div class=\"facit-matte\">\\[h_\\text{under}=0{,}70\\cdot0{,}100=0{,}070\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,070 m, alltså 7,0 cm.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andel under ytan: \\(\\dfrac{h_\\text{under}}{h}=\\dfrac{\\rho}{\\rho_\\text{vatten}}\\)</p><div class=\"facit-matte\">\\[\\frac{700}{1030}\\approx0{,}680\\]</div><div class=\"facit-matte\">\\[h_\\text{under}=0{,}680\\cdot0{,}100=0{,}0680\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,0680 m, alltså 6,80 cm.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Extra undanträngt vatten har samma massa som lasten</p><p>300 ton är 300 000 kg.</p><div class=\"facit-matte\">\\[\\Delta V=\\frac{m}{\\rho}=\\frac{300\\,000}{1000}=300\\ \\mathrm{m^3}\\]</div></li><li><p class=\"facit-rubrik\">Extra volym: \\(\\Delta V=A\\cdot\\Delta h\\), lös ut \\(\\Delta h\\)</p><div class=\"facit-matte\">\\[\\Delta h=\\frac{300}{20\\cdot10}=1{,}5\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,5 m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flyter stilla: \\(\\dfrac{\\rho}{\\rho_\\text{vatten}}=\\dfrac{h_\\text{under}}{h}\\)</p><div class=\"facit-matte\">\\[\\rho=1000\\cdot\\frac{4{,}0}{6{,}0}\\approx667\\ \\mathrm{kg/m^3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(667\\,\\mathrm{kg/m^3}\\).</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andel under ytan: \\(\\dfrac{h_\\text{under}}{h}=\\dfrac{\\rho}{\\rho_\\text{vatten}}\\)</p><p>Sidorna är lodräta, så andelen av höjden är lika stor som andelen av volymen.</p><div class=\"facit-matte\">\\[\\frac{700}{1000}=0{,}70\\]</div><div class=\"facit-matte\">\\[h_\\text{under}=0{,}70\\cdot0{,}100=0{,}070\\ \\mathrm{m}=7{,}0\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7,0 cm.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andel under ytan: \\(\\dfrac{h_\\text{under}}{h}=\\dfrac{\\rho}{\\rho_\\text{vatten}}\\)</p><div class=\"facit-matte\">\\[\\frac{700}{1030}\\approx0{,}680\\]</div><div class=\"facit-matte\">\\[h_\\text{under}=0{,}680\\cdot0{,}100=0{,}0680\\ \\mathrm{m}=6{,}80\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6,80 cm.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Extra undanträngt vatten har samma massa som lasten</p><p>300 ton är 300 000 kg.</p><div class=\"facit-matte\">\\[\\Delta V=\\frac{m}{\\rho}=\\frac{300\\,000}{1000}=300\\ \\mathrm{m^3}\\]</div></li><li><p class=\"facit-rubrik\">Extra volym: \\(\\Delta V=A\\cdot\\Delta h\\), lös ut \\(\\Delta h\\)</p><div class=\"facit-matte\">\\[\\Delta h=\\frac{300}{20\\cdot10}=1{,}5\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,5 m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flyter stilla: \\(\\dfrac{\\rho}{\\rho_\\text{vatten}}=\\dfrac{h_\\text{under}}{h}\\)</p><div class=\"facit-matte\">\\[\\rho=1000\\cdot\\frac{4{,}0}{6{,}0}\\approx667\\ \\mathrm{kg/m^3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(667\\,\\mathrm{kg/m^3}\\).</p></div></div></div>",
     "id": "6.480",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Flytande kroppar",
     "svarstyp": "flera_delar",
     "rättSvar": [
-      0.07,
-      0.0679611650485437,
+      7.0,
+      6.79611650485437,
       1.5,
       666.666666666667
     ],
     "tolerans": [
-      5e-05,
-      5e-05,
+      0.005,
+      0.005,
       0.005,
       0.5
     ],
@@ -171742,8 +171742,8 @@ window.BANK = [
       "d"
     ],
     "svarEnhet": [
-      "m",
-      "m",
+      "cm",
+      "cm",
       "m",
       "kg/m³"
     ],
@@ -171754,7 +171754,7 @@ window.BANK = [
         "etikett": "a",
         "fraga": "En träkub med sidan 10,0 cm och densiteten 700 kg/m³ flyter i sötvatten. Hur mycket av kubens höjd ligger under ytan?",
         "t": "<p>Fyra föremål flyter stilla i vatten.</p><p>En träkub med sidan 10,0 cm och densiteten 700 kg/m³ flyter i sötvatten. Hur mycket av kubens höjd ligger under ytan?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andel under ytan: \\(\\dfrac{h_\\text{under}}{h}=\\dfrac{\\rho}{\\rho_\\text{vatten}}\\)</p><p>Sidorna är lodräta, så andelen av höjden är lika stor som andelen av volymen.</p><div class=\"facit-matte\">\\[\\frac{700}{1000}=0{,}70\\]</div><div class=\"facit-matte\">\\[h_\\text{under}=0{,}70\\cdot0{,}100=0{,}070\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,070 m, alltså 7,0 cm.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andel under ytan: \\(\\dfrac{h_\\text{under}}{h}=\\dfrac{\\rho}{\\rho_\\text{vatten}}\\)</p><p>Sidorna är lodräta, så andelen av höjden är lika stor som andelen av volymen.</p><div class=\"facit-matte\">\\[\\frac{700}{1000}=0{,}70\\]</div><div class=\"facit-matte\">\\[h_\\text{under}=0{,}70\\cdot0{,}100=0{,}070\\ \\mathrm{m}=7{,}0\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7,0 cm.</p></div>",
         "ledtrad": "<p>Hur stor är kubens densitet jämfört med vattnets?</p>",
         "niva": "C",
         "poang": "(0/1/0)",
@@ -171766,7 +171766,7 @@ window.BANK = [
         "etikett": "b",
         "fraga": "En träkub med sidan 10,0 cm och densiteten 700 kg/m³ flyter i saltvatten. Hur mycket av kubens höjd ligger under ytan?",
         "t": "<p>Fyra föremål flyter stilla i vatten.</p><p>En träkub med sidan 10,0 cm och densiteten 700 kg/m³ flyter i saltvatten. Hur mycket av kubens höjd ligger under ytan?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andel under ytan: \\(\\dfrac{h_\\text{under}}{h}=\\dfrac{\\rho}{\\rho_\\text{vatten}}\\)</p><div class=\"facit-matte\">\\[\\frac{700}{1030}\\approx0{,}680\\]</div><div class=\"facit-matte\">\\[h_\\text{under}=0{,}680\\cdot0{,}100=0{,}0680\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,0680 m, alltså 6,80 cm.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andel under ytan: \\(\\dfrac{h_\\text{under}}{h}=\\dfrac{\\rho}{\\rho_\\text{vatten}}\\)</p><div class=\"facit-matte\">\\[\\frac{700}{1030}\\approx0{,}680\\]</div><div class=\"facit-matte\">\\[h_\\text{under}=0{,}680\\cdot0{,}100=0{,}0680\\ \\mathrm{m}=6{,}80\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6,80 cm.</p></div>",
         "ledtrad": "<p>Hur stor är kubens densitet jämfört med saltvattnets?</p>",
         "niva": "C",
         "poang": "(0/1/0)",
@@ -172440,14 +172440,14 @@ window.BANK = [
     "poang": "(0/1/0)",
     "t": "<p>En kloss är 12,0 cm lång, 10,0 cm bred och 10,0 cm hög. Den hänger stilla i en fjäder med fjäderkonstanten 450 N/m. Klossen sänks helt under vatten.</p><p>Hur mycket minskar fjäderns förlängning?</p>",
     "kgInstruktion": "Vattnets densitet är 1000 kg/m³.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Klossens volym: \\(V=l\\cdot b\\cdot h\\)</p><div class=\"facit-matte\">\\[V=0{,}120\\cdot0{,}100\\cdot0{,}100=0{,}00120\\ \\mathrm{m^3}\\]</div></li><li><p class=\"facit-rubrik\">Arkimedes princip: \\(F_L=\\rho Vg\\)</p><div class=\"facit-matte\">\\[F_L=1000\\cdot0{,}00120\\cdot9{,}82\\approx11{,}78\\ \\mathrm{N}\\]</div></li><li><p class=\"facit-rubrik\">Hookes lag: \\(\\Delta F=k\\cdot\\Delta l\\), lös ut \\(\\Delta l\\)</p><p>Fjäderkraften minskar med lika mycket som lyftkraften.</p><div class=\"facit-matte\">\\[\\Delta l=\\frac{11{,}78}{450}\\approx0{,}0262\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,0262 m, alltså 2,62 cm.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Klossens volym: \\(V=l\\cdot b\\cdot h\\)</p><div class=\"facit-matte\">\\[V=0{,}120\\cdot0{,}100\\cdot0{,}100=0{,}00120\\ \\mathrm{m^3}\\]</div></li><li><p class=\"facit-rubrik\">Arkimedes princip: \\(F_L=\\rho Vg\\)</p><div class=\"facit-matte\">\\[F_L=1000\\cdot0{,}00120\\cdot9{,}82\\approx11{,}78\\ \\mathrm{N}\\]</div></li><li><p class=\"facit-rubrik\">Hookes lag: \\(\\Delta F=k\\cdot\\Delta l\\), lös ut \\(\\Delta l\\)</p><p>Fjäderkraften minskar med lika mycket som lyftkraften.</p><div class=\"facit-matte\">\\[\\Delta l=\\frac{11{,}78}{450}\\approx0{,}0262\\ \\mathrm{m}=2{,}62\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,62 cm.</p></div>",
     "id": "6.492",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Lyftkraft och kraftjämvikt",
     "svarstyp": "numeriskt",
-    "rättSvar": 0.0261866666666667,
-    "tolerans": 5e-05,
+    "rättSvar": 2.61866666666667,
+    "tolerans": 0.005,
     "självrättning": true,
     "formaga": [
       "procedur",
@@ -172456,7 +172456,7 @@ window.BANK = [
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Vattnet bär en del av klossens tyngd. Hur mycket mindre blir då kraften från fjädern?</p>",
     "traningsniva": 3,
-    "svarEnhet": "m",
+    "svarEnhet": "cm",
     "familjNyckel": "arkimedes__lyftkraft_och_kraftjamvikt",
     "arbetsinsats": 2,
     "spel": true,
@@ -172499,14 +172499,14 @@ window.BANK = [
     "typ": "träkloss i fjäder under vatten",
     "poang": "(0/1/0)",
     "t": "<p>En träkloss med massan 5,0 kg och densiteten 650 kg/m³ hålls stilla helt under vatten av en fjäder fäst i kärlets botten. Fjäderkonstanten är 160 N/m.</p><p>Hur stor är fjäderns förlängning?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Klossens volym: \\(V=\\dfrac{m}{\\rho}\\)</p><div class=\"facit-matte\">\\[V=\\frac{5{,}0}{650}\\approx0{,}00769\\ \\mathrm{m^3}\\]</div></li><li><p class=\"facit-rubrik\">Arkimedes princip: \\(F_L=\\rho Vg\\)</p><div class=\"facit-matte\">\\[F_L=1000\\cdot0{,}00769\\cdot9{,}82\\approx75{,}5\\ \\mathrm{N}\\]</div></li><li><p class=\"facit-rubrik\">Tyngdkraft: \\(F_g=mg\\)</p><div class=\"facit-matte\">\\[F_g=5{,}0\\cdot9{,}82=49{,}1\\ \\mathrm{N}\\]</div></li><li><p class=\"facit-rubrik\">Kraftjämvikt: \\(F_L=F_g+F\\)</p><div class=\"facit-matte\">\\[F=75{,}5-49{,}1=26{,}4\\ \\mathrm{N}\\]</div></li><li><p class=\"facit-rubrik\">Hookes lag: \\(F=k\\cdot\\Delta l\\), lös ut \\(\\Delta l\\)</p><div class=\"facit-matte\">\\[\\Delta l=\\frac{26{,}4}{160}=0{,}165\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,165 m, alltså 16,5 cm.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Klossens volym: \\(V=\\dfrac{m}{\\rho}\\)</p><div class=\"facit-matte\">\\[V=\\frac{5{,}0}{650}\\approx0{,}00769\\ \\mathrm{m^3}\\]</div></li><li><p class=\"facit-rubrik\">Arkimedes princip: \\(F_L=\\rho Vg\\)</p><div class=\"facit-matte\">\\[F_L=1000\\cdot0{,}00769\\cdot9{,}82\\approx75{,}5\\ \\mathrm{N}\\]</div></li><li><p class=\"facit-rubrik\">Tyngdkraft: \\(F_g=mg\\)</p><div class=\"facit-matte\">\\[F_g=5{,}0\\cdot9{,}82=49{,}1\\ \\mathrm{N}\\]</div></li><li><p class=\"facit-rubrik\">Kraftjämvikt: \\(F_L=F_g+F\\)</p><div class=\"facit-matte\">\\[F=75{,}5-49{,}1=26{,}4\\ \\mathrm{N}\\]</div></li><li><p class=\"facit-rubrik\">Hookes lag: \\(F=k\\cdot\\Delta l\\), lös ut \\(\\Delta l\\)</p><div class=\"facit-matte\">\\[\\Delta l=\\frac{26{,}4}{160}=0{,}165\\ \\mathrm{m}=16{,}5\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 16,5 cm.</p></div>",
     "id": "6.494",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Lyftkraft och kraftjämvikt",
     "svarstyp": "numeriskt",
-    "rättSvar": 0.165240384615385,
-    "tolerans": 0.0005,
+    "rättSvar": 16.5240384615385,
+    "tolerans": 0.05,
     "självrättning": true,
     "formaga": [
       "procedur",
@@ -172515,7 +172515,7 @@ window.BANK = [
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Fjädern håller nere klossen. Hur mycket större är lyftkraften än tyngdkraften?</p>",
     "traningsniva": 4,
-    "svarEnhet": "m",
+    "svarEnhet": "cm",
     "familjNyckel": "arkimedes__lyftkraft_och_kraftjamvikt",
     "arbetsinsats": 3,
     "spel": true,
@@ -172530,14 +172530,14 @@ window.BANK = [
     "poang": "(0/0/1)",
     "t": "<p>En cylinder har radien 0,150 m, höjden 0,120 m och massan 7,00 kg. Den flyter i vatten med axeln vertikal. Man häller olja med densiteten 725 kg/m³ ovanpå vattnet tills cylindern är helt täckt. Hur lång del av cylinderns höjd ligger i oljeskiktet?</p>",
     "kgInstruktion": "Densitet: vatten 1 000 kg/m³.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flyter stilla: undanträngd vätska har samma massa som cylindern</p><p>Höjden i oljan är \\(h\\) och höjden i vattnet \\(0{,}120-h\\).</p><div class=\"facit-matte\">\\[725Ah+1\\,000A(0{,}120-h)=7{,}00\\]</div></li><li><p class=\"facit-rubrik\">Cirkelns area: \\(A=\\pi r^2\\)</p><div class=\"facit-matte\">\\[A=\\pi\\cdot0{,}150^2\\approx0{,}07069\\ \\mathrm{m^2}\\]</div></li><li><p class=\"facit-rubrik\">Dela med arean</p><div class=\"facit-matte\">\\[725h+1\\,000(0{,}120-h)=\\frac{7{,}00}{0{,}07069}\\approx99{,}02\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(h\\)</p><div class=\"facit-matte\">\\[120-275h=99{,}02\\]</div><div class=\"facit-matte\">\\[h=\\frac{120-99{,}02}{275}\\approx0{,}0763\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,0763 m, alltså 7,63 cm.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flyter stilla: undanträngd vätska har samma massa som cylindern</p><p>Höjden i oljan är \\(h\\) och höjden i vattnet \\(0{,}120-h\\).</p><div class=\"facit-matte\">\\[725Ah+1\\,000A(0{,}120-h)=7{,}00\\]</div></li><li><p class=\"facit-rubrik\">Cirkelns area: \\(A=\\pi r^2\\)</p><div class=\"facit-matte\">\\[A=\\pi\\cdot0{,}150^2\\approx0{,}07069\\ \\mathrm{m^2}\\]</div></li><li><p class=\"facit-rubrik\">Dela med arean</p><div class=\"facit-matte\">\\[725h+1\\,000(0{,}120-h)=\\frac{7{,}00}{0{,}07069}\\approx99{,}02\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(h\\)</p><div class=\"facit-matte\">\\[120-275h=99{,}02\\]</div><div class=\"facit-matte\">\\[h=\\frac{120-99{,}02}{275}\\approx0{,}0763\\ \\mathrm{m}=7{,}63\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7,63 cm.</p></div>",
     "id": "6.495",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Flytande kroppar",
     "svarstyp": "numeriskt",
-    "rättSvar": 0.0762554822971257,
-    "tolerans": 5e-05,
+    "rättSvar": 7.62554822971257,
+    "tolerans": 0.005,
     "självrättning": true,
     "formaga": [
       "problemlösning"
@@ -172545,7 +172545,7 @@ window.BANK = [
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Både oljan och vattnet ger lyftkraft. Kalla höjden i oljan h. Hur stor är då höjden i vattnet?</p>",
     "traningsniva": 5,
-    "svarEnhet": "m",
+    "svarEnhet": "cm",
     "familjNyckel": "arkimedes__flytande_kroppar",
     "arbetsinsats": 3,
     "spel": true,
@@ -172558,7 +172558,7 @@ window.BANK = [
     "typ": "densiteter ur dynamometer",
     "poang": "(0/3/0)",
     "t": "<p>Tre föremål undersöks med en kraftmätare. De hänger stilla och är helt under vätskeytan vid mätningarna.</p><ol type=\"a\"><li>Ett föremål ger avläsningen 300 N i luft och 200 N i alkohol med densiteten 700 kg/m³. Bestäm föremålets densitet.</li><li>En kloss ger avläsningarna 300 N i luft, 265 N i vatten och 275 N i olja. Bestäm oljans densitet.</li><li>En kula ger avläsningen 15,2 N i etanol och 13,7 N i vatten. Bestäm kulans volym.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lyftkraften är skillnaden: \\(F_L=F_\\text{luft}-F_\\text{alkohol}\\)</p><div class=\"facit-matte\">\\[F_L=300-200=100\\ \\mathrm{N}\\]</div></li><li><p class=\"facit-rubrik\">Tyngd delat med lyftkraft: \\(\\dfrac{F_g}{F_L}=\\dfrac{\\rho Vg}{\\rho_\\text{alkohol}Vg}=\\dfrac{\\rho}{\\rho_\\text{alkohol}}\\)</p><div class=\"facit-matte\">\\[\\rho=700\\cdot\\frac{300}{100}=2\\,100\\ \\mathrm{kg/m^3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 100 kg/m³.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lyftkraften i varje vätska: \\(F_L=F_\\text{luft}-F_\\text{vätska}\\)</p><p>Vatten:</p><div class=\"facit-matte\">\\[300-265=35\\ \\mathrm{N}\\]</div><p>Olja:</p><div class=\"facit-matte\">\\[300-275=25\\ \\mathrm{N}\\]</div></li><li><p class=\"facit-rubrik\">Samma volym: \\(\\dfrac{\\rho_\\text{olja}}{\\rho_\\text{vatten}}=\\dfrac{F_\\text{olja}}{F_\\text{vatten}}\\)</p><div class=\"facit-matte\">\\[\\rho_\\text{olja}=1\\,000\\cdot\\frac{25}{35}\\approx714\\ \\mathrm{kg/m^3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(714\\,\\mathrm{kg/m^3}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skillnaden i lyftkraft</p><p>Kraftmätaren visar mindre i vatten, eftersom lyftkraften är större där.</p><div class=\"facit-matte\">\\[15{,}2-13{,}7=1{,}5\\ \\mathrm{N}\\]</div></li><li><p class=\"facit-rubrik\">Arkimedes princip: \\((\\rho_\\text{vatten}-\\rho_\\text{etanol})Vg=1{,}5\\)</p><div class=\"facit-matte\">\\[V=\\frac{1{,}5}{(1\\,000-790)\\cdot9{,}82}\\approx7{,}27\\cdot10^{-4}\\ \\mathrm{m^3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7,27 · 10⁻⁴ m³, alltså 0,727 liter.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lyftkraften är skillnaden: \\(F_L=F_\\text{luft}-F_\\text{alkohol}\\)</p><div class=\"facit-matte\">\\[F_L=300-200=100\\ \\mathrm{N}\\]</div></li><li><p class=\"facit-rubrik\">Tyngd delat med lyftkraft: \\(\\dfrac{F_g}{F_L}=\\dfrac{\\rho Vg}{\\rho_\\text{alkohol}Vg}=\\dfrac{\\rho}{\\rho_\\text{alkohol}}\\)</p><div class=\"facit-matte\">\\[\\rho=700\\cdot\\frac{300}{100}=2\\,100\\ \\mathrm{kg/m^3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 100 kg/m³.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lyftkraften i varje vätska: \\(F_L=F_\\text{luft}-F_\\text{vätska}\\)</p><p>Vatten:</p><div class=\"facit-matte\">\\[300-265=35\\ \\mathrm{N}\\]</div><p>Olja:</p><div class=\"facit-matte\">\\[300-275=25\\ \\mathrm{N}\\]</div></li><li><p class=\"facit-rubrik\">Samma volym: \\(\\dfrac{\\rho_\\text{olja}}{\\rho_\\text{vatten}}=\\dfrac{F_\\text{olja}}{F_\\text{vatten}}\\)</p><div class=\"facit-matte\">\\[\\rho_\\text{olja}=1\\,000\\cdot\\frac{25}{35}\\approx714\\ \\mathrm{kg/m^3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(714\\,\\mathrm{kg/m^3}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skillnaden i lyftkraft</p><p>Kraftmätaren visar mindre i vatten, eftersom lyftkraften är större där.</p><div class=\"facit-matte\">\\[15{,}2-13{,}7=1{,}5\\ \\mathrm{N}\\]</div></li><li><p class=\"facit-rubrik\">Arkimedes princip: \\((\\rho_\\text{vatten}-\\rho_\\text{etanol})Vg=1{,}5\\)</p><div class=\"facit-matte\">\\[V=\\frac{1{,}5}{(1\\,000-790)\\cdot9{,}82}\\approx7{,}27\\cdot10^{-4}\\ \\mathrm{m^3}=0{,}727\\ \\text{liter}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,727 liter.</p></div></div></div>",
     "id": "6.496",
     "miniräknare": true,
     "geogebra": false,
@@ -172567,12 +172567,12 @@ window.BANK = [
     "rättSvar": [
       2100,
       714.285714285714,
-      0.00072737852778586
+      0.72737852778586
     ],
     "tolerans": [
       5,
       0.5,
-      5e-07
+      0.0005
     ],
     "självrättning": true,
     "formaga": [
@@ -172593,7 +172593,7 @@ window.BANK = [
     "svarEnhet": [
       "kg/m³",
       "kg/m³",
-      "m³"
+      "liter"
     ],
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Tre föremål undersöks med en kraftmätare. De hänger stilla och är helt under vätskeytan vid mätningarna.</p>",
@@ -172625,7 +172625,7 @@ window.BANK = [
         "etikett": "c",
         "fraga": "För en kula visar mätaren 15,2 N i etanol och 13,7 N i vatten. Hur stor volym har kulan?",
         "t": "<p>Tre föremål undersöks med en kraftmätare. De hänger stilla och är helt under vätskeytan vid mätningarna.</p><p>För en kula visar mätaren 15,2 N i etanol och 13,7 N i vatten. Hur stor volym har kulan?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skillnaden i lyftkraft</p><p>Kraftmätaren visar mindre i vatten, eftersom lyftkraften är större där.</p><div class=\"facit-matte\">\\[15{,}2-13{,}7=1{,}5\\ \\mathrm{N}\\]</div></li><li><p class=\"facit-rubrik\">Arkimedes princip: \\((\\rho_\\text{vatten}-\\rho_\\text{etanol})Vg=1{,}5\\)</p><div class=\"facit-matte\">\\[V=\\frac{1{,}5}{(1\\,000-790)\\cdot9{,}82}\\approx7{,}27\\cdot10^{-4}\\ \\mathrm{m^3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7,27 · 10⁻⁴ m³, alltså 0,727 liter.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skillnaden i lyftkraft</p><p>Kraftmätaren visar mindre i vatten, eftersom lyftkraften är större där.</p><div class=\"facit-matte\">\\[15{,}2-13{,}7=1{,}5\\ \\mathrm{N}\\]</div></li><li><p class=\"facit-rubrik\">Arkimedes princip: \\((\\rho_\\text{vatten}-\\rho_\\text{etanol})Vg=1{,}5\\)</p><div class=\"facit-matte\">\\[V=\\frac{1{,}5}{(1\\,000-790)\\cdot9{,}82}\\approx7{,}27\\cdot10^{-4}\\ \\mathrm{m^3}=0{,}727\\ \\text{liter}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,727 liter.</p></div>",
         "ledtrad": "<p>Hur mycket större är lyftkraften i vatten än i etanol?</p>",
         "niva": "C",
         "poang": "(0/1/0)",
@@ -172739,14 +172739,14 @@ window.BANK = [
     "poang": "(0/1/0)",
     "t": "<p>En kubisk låda utan lock har sidan 0,30 m och tunna väggar. Den flyter med en tredjedel av höjden under ytan. Den fylls med vatten. Hur högt står vattnet i lådan när kanten når vattenytan?</p>",
     "kgInstruktion": "Densitet: vatten 1 000 kg/m³.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lådans massa: \\(m=\\rho V_\\text{under}\\)</p><p>Lådan flyter med 0,10 m under ytan.</p><div class=\"facit-matte\">\\[m=1\\,000\\cdot0{,}30^2\\cdot0{,}10=9{,}0\\ \\mathrm{kg}\\]</div></li><li><p class=\"facit-rubrik\">Undanträngt vatten när kanten når ytan: \\(m=\\rho V\\)</p><div class=\"facit-matte\">\\[m_\\text{vatten}=1\\,000\\cdot0{,}30^3=27\\ \\mathrm{kg}\\]</div></li><li><p class=\"facit-rubrik\">Vattnet i lådan: \\(m=\\rho Ah\\), lös ut \\(h\\)</p><p>Vattnet i lådan har massan 27 − 9,0 = 18 kg.</p><div class=\"facit-matte\">\\[h=\\frac{18}{1\\,000\\cdot0{,}30^2}=0{,}20\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,20 m, alltså 20 cm.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lådans massa: \\(m=\\rho V_\\text{under}\\)</p><p>Lådan flyter med 0,10 m under ytan.</p><div class=\"facit-matte\">\\[m=1\\,000\\cdot0{,}30^2\\cdot0{,}10=9{,}0\\ \\mathrm{kg}\\]</div></li><li><p class=\"facit-rubrik\">Undanträngt vatten när kanten når ytan: \\(m=\\rho V\\)</p><div class=\"facit-matte\">\\[m_\\text{vatten}=1\\,000\\cdot0{,}30^3=27\\ \\mathrm{kg}\\]</div></li><li><p class=\"facit-rubrik\">Vattnet i lådan: \\(m=\\rho Ah\\), lös ut \\(h\\)</p><p>Vattnet i lådan har massan 27 − 9,0 = 18 kg.</p><div class=\"facit-matte\">\\[h=\\frac{18}{1\\,000\\cdot0{,}30^2}=0{,}20\\ \\mathrm{m}=20\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 cm.</p></div>",
     "id": "6.500",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Ballonger och lastförmåga",
     "svarstyp": "numeriskt",
-    "rättSvar": 0.2,
-    "tolerans": 0.0005,
+    "rättSvar": 20.0,
+    "tolerans": 0.05,
     "självrättning": true,
     "formaga": [
       "problemlösning"
@@ -172754,7 +172754,7 @@ window.BANK = [
     "svarFormat": "numeriskt",
     "ledtrad": "<p>En tredjedel av lådan är under ytan. Vad säger det om lådans massa?</p>",
     "traningsniva": 4,
-    "svarEnhet": "m",
+    "svarEnhet": "cm",
     "familjNyckel": "arkimedes__ballonger_och_lastformaga",
     "arbetsinsats": 3,
     "spel": true,
@@ -172827,14 +172827,14 @@ window.BANK = [
     "poang": "(0/0/1)",
     "t": "<p>Ett lager olja med densiteten 930 kg/m³ ligger ovanpå vatten. En träkloss med raka, vertikala sidor är 4,0 cm hög och har densiteten 960 kg/m³. Den flyter med en del i oljan och en del i vattnet, helt täckt av olja. Hur långt ner i vattnet når klossen?</p>",
     "kgInstruktion": "Densitet: vatten 1 000 kg/m³.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flyter stilla: undanträngd vätska har samma massa som klossen</p><p>Höjden i vattnet är \\(h\\) och höjden i oljan \\(0{,}040-h\\). Arean \\(A\\) finns i alla termer och förkortas bort.</p><div class=\"facit-matte\">\\[1\\,000h+930(0{,}040-h)=960\\cdot0{,}040\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(h\\)</p><div class=\"facit-matte\">\\[70h+37{,}2=38{,}4\\]</div><div class=\"facit-matte\">\\[h=\\frac{38{,}4-37{,}2}{70}\\approx0{,}0171\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,0171 m, alltså 1,71 cm.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flyter stilla: undanträngd vätska har samma massa som klossen</p><p>Höjden i vattnet är \\(h\\) och höjden i oljan \\(0{,}040-h\\). Arean \\(A\\) finns i alla termer och förkortas bort.</p><div class=\"facit-matte\">\\[1\\,000h+930(0{,}040-h)=960\\cdot0{,}040\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(h\\)</p><div class=\"facit-matte\">\\[70h+37{,}2=38{,}4\\]</div><div class=\"facit-matte\">\\[h=\\frac{38{,}4-37{,}2}{70}\\approx0{,}0171\\ \\mathrm{m}=1{,}71\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,71 cm.</p></div>",
     "id": "6.503",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Flytande kroppar",
     "svarstyp": "numeriskt",
-    "rättSvar": 0.0171428571428571,
-    "tolerans": 5e-05,
+    "rättSvar": 1.71428571428571,
+    "tolerans": 0.005,
     "självrättning": true,
     "formaga": [
       "problemlösning"
@@ -172842,7 +172842,7 @@ window.BANK = [
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Både oljan och vattnet ger lyftkraft. Kalla höjden i vattnet \\(h\\). Hur stor är då höjden i oljan?</p>",
     "traningsniva": 5,
-    "svarEnhet": "m",
+    "svarEnhet": "cm",
     "familjNyckel": "arkimedes__flytande_kroppar",
     "arbetsinsats": 3,
     "spel": true,
@@ -172856,14 +172856,14 @@ window.BANK = [
     "poang": "(0/0/1)",
     "t": "<p>En stängd, ihålig järnboll med ytterradien 60,0 cm flyter precis helt under ytan. Bestäm innerradien. Bortse från luftens massa.</p>",
     "kgInstruktion": "Densitet: vatten 1 000 kg/m³, järn 7 870 kg/m³.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Svävar stilla: \\(\\rho_\\text{järn}V_\\text{järn}=\\rho_\\text{vatten}V\\)</p><div class=\"facit-matte\">\\[\\frac{V_\\text{järn}}{V}=\\frac{1\\,000}{7\\,870}\\approx0{,}127\\]</div></li><li><p class=\"facit-rubrik\">Hålrummets andel av volymen</p><div class=\"facit-matte\">\\[1-0{,}127=0{,}873\\]</div></li><li><p class=\"facit-rubrik\">Klotets volym: \\(V=\\dfrac{4\\pi r^3}{3}\\)</p><p>Volymen är proportionell mot radien i kubik.</p><div class=\"facit-matte\">\\[r_i^3=0{,}873\\cdot0{,}600^3\\]</div><div class=\"facit-matte\">\\[r_i=0{,}600\\cdot\\sqrt[3]{0{,}873}\\approx0{,}573\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,573 m, alltså 57,3 cm.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Svävar stilla: \\(\\rho_\\text{järn}V_\\text{järn}=\\rho_\\text{vatten}V\\)</p><div class=\"facit-matte\">\\[\\frac{V_\\text{järn}}{V}=\\frac{1\\,000}{7\\,870}\\approx0{,}127\\]</div></li><li><p class=\"facit-rubrik\">Hålrummets andel av volymen</p><div class=\"facit-matte\">\\[1-0{,}127=0{,}873\\]</div></li><li><p class=\"facit-rubrik\">Klotets volym: \\(V=\\dfrac{4\\pi r^3}{3}\\)</p><p>Volymen är proportionell mot radien i kubik.</p><div class=\"facit-matte\">\\[r_i^3=0{,}873\\cdot0{,}600^3\\]</div><div class=\"facit-matte\">\\[r_i=0{,}600\\cdot\\sqrt[3]{0{,}873}\\approx0{,}573\\ \\mathrm{m}=57{,}3\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 57,3 cm.</p></div>",
     "id": "6.504",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Flytande kroppar",
     "svarstyp": "numeriskt",
-    "rättSvar": 0.573427590589487,
-    "tolerans": 0.0005,
+    "rättSvar": 57.3427590589487,
+    "tolerans": 0.05,
     "självrättning": true,
     "formaga": [
       "problemlösning"
@@ -172871,7 +172871,7 @@ window.BANK = [
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Vad väger vattnet som bollen tränger undan? Vilken volym har lika mycket järn?</p>",
     "traningsniva": 5,
-    "svarEnhet": "m",
+    "svarEnhet": "cm",
     "familjNyckel": "arkimedes__flytande_kroppar",
     "arbetsinsats": 3,
     "spel": true,
@@ -185978,14 +185978,14 @@ window.BANK = [
     "typ": "tid från laddning och ström",
     "poang": "(1/0/0)",
     "t": "<p>En laddare levererar strömmen 2,5 A. Batteriet behöver laddningen 900 C för att bli fulladdat.</p><p>Hur lång tid tar laddningen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ström: \\(I=\\dfrac{Q}{t}\\), lös ut \\(t\\)</p><div class=\"facit-matte\">\\[t=\\frac{Q}{I}=\\frac{900}{2{,}5}=360\\ \\mathrm{s}\\]</div><p>360 s är 6 minuter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 360 s, alltså 6 minuter.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ström: \\(I=\\dfrac{Q}{t}\\), lös ut \\(t\\)</p><div class=\"facit-matte\">\\[t=\\frac{Q}{I}=\\frac{900}{2{,}5}=360\\ \\mathrm{s}=6\\ \\mathrm{min}\\]</div><p>360 s är 6 minuter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 minuter.</p></div>",
     "familj": "Ström och laddning i kretsar",
     "formaga": [
       "procedur"
     ],
     "svarstyp": "numeriskt",
-    "rättSvar": 360,
-    "tolerans": 0,
+    "rättSvar": 6.0,
+    "tolerans": 0.0,
     "självrättning": true,
     "ledtrad": "<p>Vilken storhet söks? Lös ut den ur sambandet mellan ström, laddning och tid.</p>",
     "traningsniva": 1,
@@ -185994,7 +185994,7 @@ window.BANK = [
     "miniräknare": true,
     "geogebra": false,
     "svarFormat": "numeriskt",
-    "svarEnhet": "s"
+    "svarEnhet": "min"
   },
   {
     "id": "8.380",
@@ -186432,7 +186432,7 @@ window.BANK = [
     "typ": "laddning i batterier",
     "poang": "(3/0/0)",
     "t": "<ol type=\"a\"><li>Ett bilbatteri är märkt 90 Ah. Hur stor laddning kan det leverera?</li><li>Bilens lampor glöms på och batteriet är tomt efter 24 h. Hur stor ström drog lamporna?</li><li>Ett mobilbatteri är märkt 2 100 mAh och räcker 2 dygn i viloläge. Hur stor ström drar telefonen då?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Laddning: \\(Q=It\\)</p><p>90 Ah är strömmen 90 A under en timme, och en timme är 3 600 s.</p><div class=\"facit-matte\">\\[Q=90\\cdot3\\,600=324\\,000\\ \\mathrm{C}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,24 · 10⁵ C.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ström: \\(I=\\dfrac{Q}{t}\\)</p><p>Laddningen är i amperetimmar och tiden i timmar, så strömmen blir i ampere.</p><div class=\"facit-matte\">\\[I=\\frac{90}{24}=3{,}75\\ \\mathrm{A}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,75 A.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ström: \\(I=\\dfrac{Q}{t}\\)</p><p>Laddningen är 2 100 mAh = 2,1 Ah och tiden 2 dygn = 48 h.</p><div class=\"facit-matte\">\\[I=\\frac{2{,}1}{48}\\approx0{,}044\\ \\mathrm{A}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,044 A, alltså 44 mA.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Laddning: \\(Q=It\\)</p><p>90 Ah är strömmen 90 A under en timme, och en timme är 3 600 s.</p><div class=\"facit-matte\">\\[Q=90\\cdot3\\,600=324\\,000\\ \\mathrm{C}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,24 · 10⁵ C.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ström: \\(I=\\dfrac{Q}{t}\\)</p><p>Laddningen är i amperetimmar och tiden i timmar, så strömmen blir i ampere.</p><div class=\"facit-matte\">\\[I=\\frac{90}{24}=3{,}75\\ \\mathrm{A}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,75 A.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ström: \\(I=\\dfrac{Q}{t}\\)</p><p>Laddningen är 2 100 mAh = 2,1 Ah och tiden 2 dygn = 48 h.</p><div class=\"facit-matte\">\\[I=\\frac{2{,}1}{48}\\approx0{,}044\\ \\mathrm{A}=44\\ \\mathrm{mA}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 44 mA.</p></div></div></div>",
     "id": "8.465",
     "miniräknare": true,
     "geogebra": false,
@@ -186441,12 +186441,12 @@ window.BANK = [
     "rättSvar": [
       324000,
       3.75,
-      0.043750000000000004
+      43.75
     ],
     "tolerans": [
       5100,
       0.0562,
-      0.000656
+      0.656
     ],
     "självrättning": true,
     "formaga": [
@@ -186466,7 +186466,7 @@ window.BANK = [
     "svarEnhet": [
       "C",
       "A",
-      "A"
+      "mA"
     ],
     "spelDelning": "deluppgifter",
     "spelIntro": "",
@@ -186497,7 +186497,7 @@ window.BANK = [
         "etikett": "c",
         "fraga": "Ett mobilbatteri är märkt 2 100 mAh och räcker 2 dygn i viloläge. Hur stor ström drar telefonen då?",
         "t": "<p>Ett mobilbatteri är märkt 2 100 mAh och räcker 2 dygn i viloläge. Hur stor ström drar telefonen då?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ström: \\(I=\\dfrac{Q}{t}\\)</p><p>Laddningen är 2 100 mAh = 2,1 Ah och tiden 2 dygn = 48 h.</p><div class=\"facit-matte\">\\[I=\\frac{2{,}1}{48}\\approx0{,}044\\ \\mathrm{A}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,044 A, alltså 44 mA.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ström: \\(I=\\dfrac{Q}{t}\\)</p><p>Laddningen är 2 100 mAh = 2,1 Ah och tiden 2 dygn = 48 h.</p><div class=\"facit-matte\">\\[I=\\frac{2{,}1}{48}\\approx0{,}044\\ \\mathrm{A}=44\\ \\mathrm{mA}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 44 mA.</p></div>",
         "ledtrad": "<p>Hur många timmar är 2 dygn? Hur många milliamperetimmar delas på dem?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
@@ -186518,14 +186518,14 @@ window.BANK = [
     "typ": "blixturladdning",
     "poang": "(1/0/0)",
     "t": "<p>Vid ett blixtnedslag passerar laddningen 2,5 C under 0,20 ms.</p><p>Beräkna medelströmmen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ström: \\(I=\\dfrac{Q}{t}\\)</p><p>Tiden är 0,20 ms = 0,00020 s.</p><div class=\"facit-matte\">\\[I=\\frac{2{,}5}{0{,}00020}=12\\,500\\ \\mathrm{A}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 500 A, alltså 12,5 kA.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ström: \\(I=\\dfrac{Q}{t}\\)</p><p>Tiden är 0,20 ms = 0,00020 s.</p><div class=\"facit-matte\">\\[I=\\frac{2{,}5}{0{,}00020}=12\\,500\\ \\mathrm{A}=12{,}5\\ \\mathrm{kA}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12,5 kA.</p></div>",
     "id": "8.466",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Ström och laddning i kretsar",
     "svarstyp": "numeriskt",
-    "rättSvar": 12500,
-    "tolerans": 510,
+    "rättSvar": 12.5,
+    "tolerans": 0.51,
     "självrättning": true,
     "formaga": [
       "procedur",
@@ -186534,7 +186534,7 @@ window.BANK = [
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Skriv tiden i sekunder. Hur stor laddning passerar per sekund?</p>",
     "traningsniva": 2,
-    "svarEnhet": "A",
+    "svarEnhet": "kA",
     "familjNyckel": "strom__strom_och_laddning_i_kretsar",
     "arbetsinsats": 1,
     "spel": true
@@ -186574,14 +186574,14 @@ window.BANK = [
     "typ": "joner åt båda hållen",
     "poang": "(0/1/1)",
     "t": "<p>I en jonlösning vandrar varje sekund \\(5{,}0\\cdot10^{15}\\) joner med laddningen +2e åt höger och \\(6{,}0\\cdot10^{15}\\) joner med laddningen \\(-e\\) åt vänster. Hur stor är strömmen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Laddning och antal elementarladdningar: \\(Q=ne\\)</p><p>De positiva jonerna har laddningen \\(2e\\). Varje sekund passerar:</p><div class=\"facit-matte\">\\[Q_1=5{,}0\\cdot10^{15}\\cdot2\\cdot1{,}602\\cdot10^{-19}=1{,}602\\cdot10^{-3}\\ \\mathrm{C}\\]</div><p>De negativa jonerna har laddningen \\(-e\\). Laddningens storlek varje sekund är:</p><div class=\"facit-matte\">\\[Q_2=6{,}0\\cdot10^{15}\\cdot1{,}602\\cdot10^{-19}\\approx0{,}961\\cdot10^{-3}\\ \\mathrm{C}\\]</div></li><li><p class=\"facit-rubrik\">Ström: \\(I=\\dfrac{Q}{t}\\)</p><p>Negativ laddning åt vänster ger ström åt höger. Båda jonslagen ger alltså ström åt höger, och bidragen läggs ihop.</p><div class=\"facit-matte\">\\[I=\\frac{1{,}602\\cdot10^{-3}+0{,}961\\cdot10^{-3}}{1}\\approx0{,}0026\\ \\mathrm{A}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,0026 A åt höger, alltså 2,6 mA.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Laddning och antal elementarladdningar: \\(Q=ne\\)</p><p>De positiva jonerna har laddningen \\(2e\\). Varje sekund passerar:</p><div class=\"facit-matte\">\\[Q_1=5{,}0\\cdot10^{15}\\cdot2\\cdot1{,}602\\cdot10^{-19}=1{,}602\\cdot10^{-3}\\ \\mathrm{C}\\]</div><p>De negativa jonerna har laddningen \\(-e\\). Laddningens storlek varje sekund är:</p><div class=\"facit-matte\">\\[Q_2=6{,}0\\cdot10^{15}\\cdot1{,}602\\cdot10^{-19}\\approx0{,}961\\cdot10^{-3}\\ \\mathrm{C}\\]</div></li><li><p class=\"facit-rubrik\">Ström: \\(I=\\dfrac{Q}{t}\\)</p><p>Negativ laddning åt vänster ger ström åt höger. Båda jonslagen ger alltså ström åt höger, och bidragen läggs ihop.</p><div class=\"facit-matte\">\\[I=\\frac{1{,}602\\cdot10^{-3}+0{,}961\\cdot10^{-3}}{1}\\approx0{,}0026\\ \\mathrm{A}=2{,}6\\ \\mathrm{mA}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,6 mA åt höger.</p></div>",
     "id": "8.468",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Ström och laddning i kretsar",
     "svarstyp": "numeriskt",
-    "rättSvar": 0.0025632,
-    "tolerans": 5.1e-05,
+    "rättSvar": 2.5632,
+    "tolerans": 0.051,
     "självrättning": true,
     "formaga": [
       "begrepp",
@@ -186590,7 +186590,7 @@ window.BANK = [
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Vilken riktning har strömmen från de negativa jonerna?</p>",
     "traningsniva": 3,
-    "svarEnhet": "A",
+    "svarEnhet": "mA",
     "familjNyckel": "strom__strom_och_laddning_i_kretsar",
     "arbetsinsats": 2,
     "spel": true
@@ -186602,14 +186602,14 @@ window.BANK = [
     "typ": "ström i lysrör",
     "poang": "(0/1/1)",
     "t": "<p>Varje sekund passerar \\(3{,}8\\cdot10^{16}\\) elektroner genom ett tvärsnitt av ett lysrör. Samtidigt passerar \\(1{,}2\\cdot10^{16}\\) positiva joner åt motsatt håll. Varje jon har laddningen +e. Hur stor är strömmen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Laddning och antal elementarladdningar: \\(Q=ne\\)</p><p>Elektronernas laddning varje sekund:</p><div class=\"facit-matte\">\\[Q_1=3{,}8\\cdot10^{16}\\cdot1{,}602\\cdot10^{-19}\\approx6{,}09\\cdot10^{-3}\\ \\mathrm{C}\\]</div><p>Jonernas laddning varje sekund:</p><div class=\"facit-matte\">\\[Q_2=1{,}2\\cdot10^{16}\\cdot1{,}602\\cdot10^{-19}\\approx1{,}92\\cdot10^{-3}\\ \\mathrm{C}\\]</div></li><li><p class=\"facit-rubrik\">Ström: \\(I=\\dfrac{Q}{t}\\)</p><p>Laddningarna har olika tecken och rör sig åt olika håll. Därför ger de ström åt samma håll, och bidragen läggs ihop.</p><div class=\"facit-matte\">\\[I=\\frac{6{,}09\\cdot10^{-3}+1{,}92\\cdot10^{-3}}{1}\\approx0{,}0080\\ \\mathrm{A}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,0080 A, alltså 8,0 mA.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Laddning och antal elementarladdningar: \\(Q=ne\\)</p><p>Elektronernas laddning varje sekund:</p><div class=\"facit-matte\">\\[Q_1=3{,}8\\cdot10^{16}\\cdot1{,}602\\cdot10^{-19}\\approx6{,}09\\cdot10^{-3}\\ \\mathrm{C}\\]</div><p>Jonernas laddning varje sekund:</p><div class=\"facit-matte\">\\[Q_2=1{,}2\\cdot10^{16}\\cdot1{,}602\\cdot10^{-19}\\approx1{,}92\\cdot10^{-3}\\ \\mathrm{C}\\]</div></li><li><p class=\"facit-rubrik\">Ström: \\(I=\\dfrac{Q}{t}\\)</p><p>Laddningarna har olika tecken och rör sig åt olika håll. Därför ger de ström åt samma håll, och bidragen läggs ihop.</p><div class=\"facit-matte\">\\[I=\\frac{6{,}09\\cdot10^{-3}+1{,}92\\cdot10^{-3}}{1}\\approx0{,}0080\\ \\mathrm{A}=8{,}0\\ \\mathrm{mA}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8,0 mA.</p></div>",
     "id": "8.469",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Ström och laddning i kretsar",
     "svarstyp": "numeriskt",
-    "rättSvar": 0.00801,
-    "tolerans": 0.00012,
+    "rättSvar": 8.01,
+    "tolerans": 0.12,
     "självrättning": true,
     "formaga": [
       "begrepp",
@@ -186618,7 +186618,7 @@ window.BANK = [
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Motverkar jonernas rörelse elektronernas ström, eller bidrar den till strömmen?</p>",
     "traningsniva": 3,
-    "svarEnhet": "A",
+    "svarEnhet": "mA",
     "familjNyckel": "strom__strom_och_laddning_i_kretsar",
     "arbetsinsats": 2,
     "spel": true
@@ -192889,7 +192889,7 @@ window.BANK = [
     "typ": "pucken studsar",
     "poang": "(0/2/0)",
     "t": "<p>Puck A har massan 0,25 kg och glider åt höger mot puck B, som har massan 0,35 kg och ligger stilla. Efter krocken glider A åt vänster med farten 0,12 m/s och B åt höger med farten 0,65 m/s.</p><ol type=\"a\"><li>Vilken fart hade puck A före krocken?</li><li>Puck A hade farten 0,79 m/s före krocken. Hur mycket rörelseenergi omvandlas till andra energiformer?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rörelsemängden bevaras: \\(m_1v_1+m_2v_2=m_1u_1+m_2u_2\\), positiv riktning åt höger</p><p>Efter krocken har A hastigheten −0,12 m/s.</p><div class=\"facit-matte\">\\[0{,}25v_1=0{,}25\\cdot(-0{,}12)+0{,}35\\cdot0{,}65\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(v_1\\)</p><div class=\"facit-matte\">\\[0{,}25v_1=0{,}1975\\]</div><div class=\"facit-matte\">\\[v_1=\\frac{0{,}1975}{0{,}25}=0{,}79\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,79 m/s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rörelseenergi: \\(E_k=\\dfrac{mv^2}{2}\\)</p><p>Före krocken:</p><div class=\"facit-matte\">\\[E_k=\\frac{0{,}25\\cdot0{,}79^2}{2}\\approx0{,}078013\\ \\mathrm{J}\\]</div><p>Efter krocken:</p><div class=\"facit-matte\">\\[E_k=\\frac{0{,}25\\cdot0{,}12^2}{2}+\\frac{0{,}35\\cdot0{,}65^2}{2}\\approx0{,}075738\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden omvandlas</p><div class=\"facit-matte\">\\[0{,}078013-0{,}075738\\approx0{,}00228\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,00228 J.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rörelsemängden bevaras: \\(m_1v_1+m_2v_2=m_1u_1+m_2u_2\\), positiv riktning åt höger</p><p>Efter krocken har A hastigheten −0,12 m/s.</p><div class=\"facit-matte\">\\[0{,}25v_1=0{,}25\\cdot(-0{,}12)+0{,}35\\cdot0{,}65\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(v_1\\)</p><div class=\"facit-matte\">\\[0{,}25v_1=0{,}1975\\]</div><div class=\"facit-matte\">\\[v_1=\\frac{0{,}1975}{0{,}25}=0{,}79\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,79 m/s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rörelseenergi: \\(E_k=\\dfrac{mv^2}{2}\\)</p><p>Före krocken:</p><div class=\"facit-matte\">\\[E_k=\\frac{0{,}25\\cdot0{,}79^2}{2}\\approx0{,}078013\\ \\mathrm{J}\\]</div><p>Efter krocken:</p><div class=\"facit-matte\">\\[E_k=\\frac{0{,}25\\cdot0{,}12^2}{2}+\\frac{0{,}35\\cdot0{,}65^2}{2}\\approx0{,}075738\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden omvandlas</p><div class=\"facit-matte\">\\[0{,}078013-0{,}075738\\approx0{,}00228\\ \\mathrm{J}=2{,}28\\ \\mathrm{mJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,28 mJ.</p></div></div></div>",
     "id": "5.418",
     "miniräknare": true,
     "geogebra": false,
@@ -192897,11 +192897,11 @@ window.BANK = [
     "svarstyp": "flera_delar",
     "rättSvar": [
       0.7899999999999999,
-      0.002275000000000013
+      2.27500000000001
     ],
     "tolerans": [
       0.0005,
-      5e-06
+      0.005
     ],
     "självrättning": true,
     "formaga": [
@@ -192919,7 +192919,7 @@ window.BANK = [
     ],
     "svarEnhet": [
       "m/s",
-      "J"
+      "mJ"
     ],
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Puck A har massan 0,25 kg och glider åt höger mot puck B, som har massan 0,35 kg och ligger stilla. Efter krocken glider A åt vänster med farten 0,12 m/s och B åt höger med farten 0,65 m/s.</p>",
@@ -192939,7 +192939,7 @@ window.BANK = [
         "etikett": "b",
         "fraga": "Puck A hade farten 0,79 m/s före krocken. Hur mycket rörelseenergi omvandlas till andra energiformer?",
         "t": "<p>Puck A har massan 0,25 kg och glider åt höger mot puck B, som har massan 0,35 kg och ligger stilla. Efter krocken glider A åt vänster med farten 0,12 m/s och B åt höger med farten 0,65 m/s.</p><p>Puck A hade farten 0,79 m/s före krocken. Hur mycket rörelseenergi omvandlas till andra energiformer?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rörelseenergi: \\(E_k=\\dfrac{mv^2}{2}\\)</p><p>Före krocken:</p><div class=\"facit-matte\">\\[E_k=\\frac{0{,}25\\cdot0{,}79^2}{2}\\approx0{,}078013\\ \\mathrm{J}\\]</div><p>Efter krocken:</p><div class=\"facit-matte\">\\[E_k=\\frac{0{,}25\\cdot0{,}12^2}{2}+\\frac{0{,}35\\cdot0{,}65^2}{2}\\approx0{,}075738\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden omvandlas</p><div class=\"facit-matte\">\\[0{,}078013-0{,}075738\\approx0{,}00228\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,00228 J.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rörelseenergi: \\(E_k=\\dfrac{mv^2}{2}\\)</p><p>Före krocken:</p><div class=\"facit-matte\">\\[E_k=\\frac{0{,}25\\cdot0{,}79^2}{2}\\approx0{,}078013\\ \\mathrm{J}\\]</div><p>Efter krocken:</p><div class=\"facit-matte\">\\[E_k=\\frac{0{,}25\\cdot0{,}12^2}{2}+\\frac{0{,}35\\cdot0{,}65^2}{2}\\approx0{,}075738\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden omvandlas</p><div class=\"facit-matte\">\\[0{,}078013-0{,}075738\\approx0{,}00228\\ \\mathrm{J}=2{,}28\\ \\mathrm{mJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,28 mJ.</p></div>",
         "ledtrad": "<p>Hur mycket rörelseenergi har A före? Hur mycket har A och B tillsammans efter?</p>",
         "niva": "C",
         "poang": "(0/1/0)",
@@ -193619,7 +193619,7 @@ window.BANK = [
     "typ": "hammare slår i spik",
     "poang": "(3/0/0)",
     "t": "<p>En hammare med massan 0,40 kg träffar en spik med massan 50 g med farten 4,5 m/s. Hammaren och spiken rör sig sedan tillsammans in i en planka, som bromsar dem med en konstant kraft på 120 N tills de stannar.</p><ol type=\"a\"><li>Vilken fart har spiken direkt efter att hammaren träffat den?</li><li>Farten direkt efter träffen är 4,0 m/s. Hur lång tid tar inbromsningen?</li><li>Farten direkt efter träffen är 4,0 m/s och inbromsningen tar 15 ms. Hur långt slås spiken in?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rörelsemängden bevaras: \\(m_1v_1+m_2v_2=(m_1+m_2)u\\)</p><p>Spikens massa är 50 g = 0,050 kg.</p><div class=\"facit-matte\">\\[0{,}40\\cdot4{,}5=(0{,}40+0{,}050)u\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(u\\)</p><div class=\"facit-matte\">\\[1{,}8=0{,}45u\\]</div><div class=\"facit-matte\">\\[u=\\frac{1{,}8}{0{,}45}=4{,}0\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,0 m/s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Impulslagen: \\(F\\Delta t=\\Delta p\\)</p><p>Hammaren och spiken har tillsammans massan 0,40 + 0,050 = 0,45 kg och stannar.</p><div class=\"facit-matte\">\\[120\\cdot\\Delta t=0{,}45\\cdot4{,}0\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(\\Delta t\\)</p><div class=\"facit-matte\">\\[\\Delta t=\\frac{1{,}8}{120}=0{,}015\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,015 s, alltså 15 ms.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sträcka med medelhastighet: \\(s=\\dfrac{v_0+v}{2}\\cdot t\\)</p><p>Farten minskar från 4,0 m/s till 0 på 15 ms = 0,015 s.</p><div class=\"facit-matte\">\\[s=\\frac{4{,}0+0}{2}\\cdot0{,}015=0{,}030\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,030 m, alltså 3,0 cm.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rörelsemängden bevaras: \\(m_1v_1+m_2v_2=(m_1+m_2)u\\)</p><p>Spikens massa är 50 g = 0,050 kg.</p><div class=\"facit-matte\">\\[0{,}40\\cdot4{,}5=(0{,}40+0{,}050)u\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(u\\)</p><div class=\"facit-matte\">\\[1{,}8=0{,}45u\\]</div><div class=\"facit-matte\">\\[u=\\frac{1{,}8}{0{,}45}=4{,}0\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,0 m/s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Impulslagen: \\(F\\Delta t=\\Delta p\\)</p><p>Hammaren och spiken har tillsammans massan 0,40 + 0,050 = 0,45 kg och stannar.</p><div class=\"facit-matte\">\\[120\\cdot\\Delta t=0{,}45\\cdot4{,}0\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(\\Delta t\\)</p><div class=\"facit-matte\">\\[\\Delta t=\\frac{1{,}8}{120}=0{,}015\\ \\mathrm{s}=15\\ \\mathrm{ms}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 ms.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sträcka med medelhastighet: \\(s=\\dfrac{v_0+v}{2}\\cdot t\\)</p><p>Farten minskar från 4,0 m/s till 0 på 15 ms = 0,015 s.</p><div class=\"facit-matte\">\\[s=\\frac{4{,}0+0}{2}\\cdot0{,}015=0{,}030\\ \\mathrm{m}=3{,}0\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,0 cm.</p></div></div></div>",
     "id": "5.433",
     "miniräknare": true,
     "geogebra": false,
@@ -193627,13 +193627,13 @@ window.BANK = [
     "svarstyp": "flera_delar",
     "rättSvar": [
       4,
-      0.015000000000000001,
-      0.03
+      15.0,
+      3.0
     ],
     "tolerans": [
       0.005,
-      5e-05,
-      5e-05
+      0.05,
+      0.005
     ],
     "självrättning": true,
     "formaga": [
@@ -193653,8 +193653,8 @@ window.BANK = [
     ],
     "svarEnhet": [
       "m/s",
-      "s",
-      "m"
+      "ms",
+      "cm"
     ],
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>En hammare med massan 0,40 kg träffar en spik med massan 50 g med farten 4,5 m/s. Hammaren och spiken rör sig sedan tillsammans in i en planka, som bromsar dem med en konstant kraft på 120 N tills de stannar.</p>",
@@ -193674,7 +193674,7 @@ window.BANK = [
         "etikett": "b",
         "fraga": "Den totala massan är 0,45 kg och farten direkt efter träffen är 4,0 m/s. Hur lång tid tar det innan hammaren och spiken stannar?",
         "t": "<p>En hammare med massan 0,40 kg träffar en spik med massan 50 g med farten 4,5 m/s. Hammaren och spiken rör sig sedan tillsammans in i en planka, som bromsar dem med en konstant kraft på 120 N tills de stannar.</p><p>Den totala massan är 0,45 kg och farten direkt efter träffen är 4,0 m/s. Hur lång tid tar det innan hammaren och spiken stannar?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Impulslagen: \\(F\\Delta t=\\Delta p\\)</p><p>Hammaren och spiken har tillsammans massan 0,40 + 0,050 = 0,45 kg och stannar.</p><div class=\"facit-matte\">\\[120\\cdot\\Delta t=0{,}45\\cdot4{,}0\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(\\Delta t\\)</p><div class=\"facit-matte\">\\[\\Delta t=\\frac{1{,}8}{120}=0{,}015\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,015 s, alltså 15 ms.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Impulslagen: \\(F\\Delta t=\\Delta p\\)</p><p>Hammaren och spiken har tillsammans massan 0,40 + 0,050 = 0,45 kg och stannar.</p><div class=\"facit-matte\">\\[120\\cdot\\Delta t=0{,}45\\cdot4{,}0\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(\\Delta t\\)</p><div class=\"facit-matte\">\\[\\Delta t=\\frac{1{,}8}{120}=0{,}015\\ \\mathrm{s}=15\\ \\mathrm{ms}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 ms.</p></div>",
         "ledtrad": "<p>Hur stor rörelsemängd ska bort? Hur mycket tar 120 N varje sekund?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
@@ -193685,7 +193685,7 @@ window.BANK = [
         "etikett": "c",
         "fraga": "Farten direkt efter träffen är 4,0 m/s och inbromsningen tar 15 ms. Hur långt slås spiken in?",
         "t": "<p>En hammare med massan 0,40 kg träffar en spik med massan 50 g med farten 4,5 m/s. Hammaren och spiken rör sig sedan tillsammans in i en planka, som bromsar dem med en konstant kraft på 120 N tills de stannar.</p><p>Farten direkt efter träffen är 4,0 m/s och inbromsningen tar 15 ms. Hur långt slås spiken in?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sträcka med medelhastighet: \\(s=\\dfrac{v_0+v}{2}\\cdot t\\)</p><p>Farten minskar från 4,0 m/s till 0 på 15 ms = 0,015 s.</p><div class=\"facit-matte\">\\[s=\\frac{4{,}0+0}{2}\\cdot0{,}015=0{,}030\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,030 m, alltså 3,0 cm.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sträcka med medelhastighet: \\(s=\\dfrac{v_0+v}{2}\\cdot t\\)</p><p>Farten minskar från 4,0 m/s till 0 på 15 ms = 0,015 s.</p><div class=\"facit-matte\">\\[s=\\frac{4{,}0+0}{2}\\cdot0{,}015=0{,}030\\ \\mathrm{m}=3{,}0\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,0 cm.</p></div>",
         "ledtrad": "<p>Farten minskar jämnt till noll. Vilken medelhastighet har spiken?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
@@ -194198,14 +194198,14 @@ window.BANK = [
     "typ": "kulans massa",
     "poang": "(0/1/0)",
     "t": "<p>En gevärskula går rakt igenom en träkloss som har massan 2,0 kg och ligger stilla. Kulans fart minskar från 240 m/s till 150 m/s, och klossen får farten 1,50 m/s. Hur stor massa har kulan?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rörelsemängden bevaras: \\(m_1v_1+m_2v_2=m_1u_1+m_2u_2\\)</p><p>Kalla kulans massa \\(m\\).</p><div class=\"facit-matte\">\\[m\\cdot240=m\\cdot150+2{,}0\\cdot1{,}50\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(m\\)</p><div class=\"facit-matte\">\\[90m=3{,}0\\]</div><div class=\"facit-matte\">\\[m=\\frac{3{,}0}{90}\\approx0{,}0333\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,0333 kg, alltså 33,3 g.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rörelsemängden bevaras: \\(m_1v_1+m_2v_2=m_1u_1+m_2u_2\\)</p><p>Kalla kulans massa \\(m\\).</p><div class=\"facit-matte\">\\[m\\cdot240=m\\cdot150+2{,}0\\cdot1{,}50\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(m\\)</p><div class=\"facit-matte\">\\[90m=3{,}0\\]</div><div class=\"facit-matte\">\\[m=\\frac{3{,}0}{90}\\approx0{,}0333\\ \\mathrm{kg}=33{,}3\\ \\mathrm{g}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 33,3 g.</p></div>",
     "id": "5.444",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Elastisk stöt och energikontroll",
     "svarstyp": "numeriskt",
-    "rättSvar": 0.03333333333333333,
-    "tolerans": 5e-05,
+    "rättSvar": 33.3333333333333,
+    "tolerans": 0.05,
     "självrättning": true,
     "formaga": [
       "procedur",
@@ -194214,7 +194214,7 @@ window.BANK = [
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Hur stor rörelsemängd får klossen? Vilken massa förlorar lika mycket på 90 m/s?</p>",
     "traningsniva": 3,
-    "svarEnhet": "kg",
+    "svarEnhet": "g",
     "familjNyckel": "kollisioner__elastisk_stot_och_energikontroll",
     "arbetsinsats": 2,
     "spel": true,
@@ -194870,18 +194870,18 @@ window.BANK = [
     "typ": "gevärskula i ballistisk pendel",
     "poang": "(0/2/0)",
     "t": "<p>En gevärskula med massan 12,0 g flyger horisontellt med farten 380 m/s. Den fastnar i en träkloss med massan 6,00 kg, som hänger stilla i ett rep.</p><ol type=\"a\"><li>Hur mycket högre hamnar klossens tyngdpunkt när klossen svänger upp?</li><li>Hur stor rörelseenergi har klossen med kulan direkt efter träffen?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rörelsemängden bevaras i träffen: \\(m_1v_1=(m_1+m_2)u\\)</p><p>Kulans massa är 12,0 g = 0,0120 kg.</p><div class=\"facit-matte\">\\[0{,}0120\\cdot380=(0{,}0120+6{,}00)u\\]</div><div class=\"facit-matte\">\\[4{,}56=6{,}012u\\]</div><div class=\"facit-matte\">\\[u=\\frac{4{,}56}{6{,}012}\\approx0{,}7585\\ \\mathrm{m/s}\\]</div></li><li><p class=\"facit-rubrik\">Energiprincipen: \\(\\dfrac{mv^2}{2}=mgh\\) ger \\(h=\\dfrac{v^2}{2g}\\)</p><p>Efter stöten blir rörelseenergin lägesenergi. Massan förkortas bort.</p><div class=\"facit-matte\">\\[h=\\frac{0{,}7585^2}{2\\cdot9{,}82}\\approx0{,}0293\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,0293 m, alltså 2,93 cm.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rörelsemängden bevaras i träffen: \\(m_1v_1=(m_1+m_2)u\\)</p><p>Kulans massa är 12,0 g = 0,0120 kg.</p><div class=\"facit-matte\">\\[0{,}0120\\cdot380=(0{,}0120+6{,}00)u\\]</div><div class=\"facit-matte\">\\[4{,}56=6{,}012u\\]</div><div class=\"facit-matte\">\\[u=\\frac{4{,}56}{6{,}012}\\approx0{,}7585\\ \\mathrm{m/s}\\]</div></li><li><p class=\"facit-rubrik\">Rörelseenergi: \\(E_k=\\dfrac{mv^2}{2}\\)</p><div class=\"facit-matte\">\\[E_k=\\frac{6{,}012\\cdot0{,}7585^2}{2}\\approx1{,}73\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,73 J.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rörelsemängden bevaras i träffen: \\(m_1v_1=(m_1+m_2)u\\)</p><p>Kulans massa är 12,0 g = 0,0120 kg.</p><div class=\"facit-matte\">\\[0{,}0120\\cdot380=(0{,}0120+6{,}00)u\\]</div><div class=\"facit-matte\">\\[4{,}56=6{,}012u\\]</div><div class=\"facit-matte\">\\[u=\\frac{4{,}56}{6{,}012}\\approx0{,}7585\\ \\mathrm{m/s}\\]</div></li><li><p class=\"facit-rubrik\">Energiprincipen: \\(\\dfrac{mv^2}{2}=mgh\\) ger \\(h=\\dfrac{v^2}{2g}\\)</p><p>Efter stöten blir rörelseenergin lägesenergi. Massan förkortas bort.</p><div class=\"facit-matte\">\\[h=\\frac{0{,}7585^2}{2\\cdot9{,}82}\\approx0{,}0293\\ \\mathrm{m}=2{,}93\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,93 cm.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rörelsemängden bevaras i träffen: \\(m_1v_1=(m_1+m_2)u\\)</p><p>Kulans massa är 12,0 g = 0,0120 kg.</p><div class=\"facit-matte\">\\[0{,}0120\\cdot380=(0{,}0120+6{,}00)u\\]</div><div class=\"facit-matte\">\\[4{,}56=6{,}012u\\]</div><div class=\"facit-matte\">\\[u=\\frac{4{,}56}{6{,}012}\\approx0{,}7585\\ \\mathrm{m/s}\\]</div></li><li><p class=\"facit-rubrik\">Rörelseenergi: \\(E_k=\\dfrac{mv^2}{2}\\)</p><div class=\"facit-matte\">\\[E_k=\\frac{6{,}012\\cdot0{,}7585^2}{2}\\approx1{,}73\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,73 J.</p></div></div></div>",
     "id": "5.461",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Stötar där kropparna fastnar",
     "svarstyp": "flera_delar",
     "rättSvar": [
-      0.029292083134567087,
+      2.92920831345671,
       1.72934131736527
     ],
     "tolerans": [
-      5e-05,
+      0.005,
       0.005
     ],
     "självrättning": true,
@@ -194899,7 +194899,7 @@ window.BANK = [
       "b"
     ],
     "svarEnhet": [
-      "m",
+      "cm",
       "J"
     ],
     "spelDelning": "deluppgifter",
@@ -194909,7 +194909,7 @@ window.BANK = [
         "etikett": "a",
         "fraga": "Hur mycket högre hamnar klossens tyngdpunkt när klossen svänger upp?",
         "t": "<p>En gevärskula med massan 12,0 g flyger horisontellt med farten 380 m/s. Den fastnar i en träkloss med massan 6,00 kg, som hänger stilla i ett rep.</p><p>Hur mycket högre hamnar klossens tyngdpunkt när klossen svänger upp?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rörelsemängden bevaras i träffen: \\(m_1v_1=(m_1+m_2)u\\)</p><p>Kulans massa är 12,0 g = 0,0120 kg.</p><div class=\"facit-matte\">\\[0{,}0120\\cdot380=(0{,}0120+6{,}00)u\\]</div><div class=\"facit-matte\">\\[4{,}56=6{,}012u\\]</div><div class=\"facit-matte\">\\[u=\\frac{4{,}56}{6{,}012}\\approx0{,}7585\\ \\mathrm{m/s}\\]</div></li><li><p class=\"facit-rubrik\">Energiprincipen: \\(\\dfrac{mv^2}{2}=mgh\\) ger \\(h=\\dfrac{v^2}{2g}\\)</p><p>Efter stöten blir rörelseenergin lägesenergi. Massan förkortas bort.</p><div class=\"facit-matte\">\\[h=\\frac{0{,}7585^2}{2\\cdot9{,}82}\\approx0{,}0293\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,0293 m, alltså 2,93 cm.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rörelsemängden bevaras i träffen: \\(m_1v_1=(m_1+m_2)u\\)</p><p>Kulans massa är 12,0 g = 0,0120 kg.</p><div class=\"facit-matte\">\\[0{,}0120\\cdot380=(0{,}0120+6{,}00)u\\]</div><div class=\"facit-matte\">\\[4{,}56=6{,}012u\\]</div><div class=\"facit-matte\">\\[u=\\frac{4{,}56}{6{,}012}\\approx0{,}7585\\ \\mathrm{m/s}\\]</div></li><li><p class=\"facit-rubrik\">Energiprincipen: \\(\\dfrac{mv^2}{2}=mgh\\) ger \\(h=\\dfrac{v^2}{2g}\\)</p><p>Efter stöten blir rörelseenergin lägesenergi. Massan förkortas bort.</p><div class=\"facit-matte\">\\[h=\\frac{0{,}7585^2}{2\\cdot9{,}82}\\approx0{,}0293\\ \\mathrm{m}=2{,}93\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,93 cm.</p></div>",
         "ledtrad": "<p>Hur stor rörelsemängd har kulan? Vilken fart och höjd ger den klossen?</p>",
         "niva": "C",
         "poang": "(0/1/0)",
@@ -195814,7 +195814,7 @@ window.BANK = [
     "typ": "laddad kula under hängande kula",
     "poang": "(0/2/0)",
     "t": "<div class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 350\" width=\"460\" height=\"350\" role=\"img\" aria-label=\"En positiv kula hänger i en tråd, med en negativ kula rakt under\"><path d=\"M140 30 H300 M220 30 V110\" stroke=\"#566f85\" stroke-width=\"2\" fill=\"none\"/><text x=\"270\" y=\"70\" font-size=\"19\">tråd</text><circle cx=\"220\" cy=\"135\" r=\"23\" fill=\"#fce8e8\" stroke=\"#bf2835\" stroke-width=\"2\"/><text x=\"220\" y=\"144\" text-anchor=\"middle\" font-size=\"28\" fill=\"#bf2835\">+</text><text x=\"164\" y=\"144\" text-anchor=\"end\" font-size=\"19\">hängande kula</text><circle cx=\"220\" cy=\"265\" r=\"23\" fill=\"#e0edf9\" stroke=\"#2563a5\" stroke-width=\"2\"/><text x=\"220\" y=\"274\" text-anchor=\"middle\" font-size=\"28\" fill=\"#2563a5\">−</text><path d=\"M327 135 H341 M327 265 H341 M334 135 V265\" stroke=\"#566f85\" fill=\"none\"/><text x=\"357\" y=\"205\" font-size=\"19\">avstånd</text></svg></div><ol type=\"a\"><li>En kula med massan 7,50 g och laddningen +32,0 nC hänger stilla i en tråd. En kula med −58,0 nC hålls rakt under den, med 2,00 cm mellan kulornas mittpunkter. Hur stor är spännkraften i tråden?</li><li>En annan kula med massan 4,50 g och laddningen +45,0 nC hänger stilla i en tråd som tål 0,15 N. En kula med −78,0 nC hålls under den. Hur litet får avståndet mellan kulornas mittpunkter vara utan att tråden går av?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kraftjämvikt: \\(F_s=F_g+F_e\\)</p><p>Kulan hänger stilla. Tyngdkraften och den elektriska kraften drar den nedåt. Spännkraften i tråden är lika stor som de två krafterna tillsammans.</p></li><li><p class=\"facit-rubrik\">Tyngdkraft: \\(F_g=mg\\)</p><div class=\"facit-matte\">\\[F_g=0{,}00750\\cdot9{,}82\\approx0{,}0737\\ \\mathrm{N}\\]</div></li><li><p class=\"facit-rubrik\">Coulombs lag: \\(F_e=k\\dfrac{|q_1q_2|}{r^2}\\)</p><p>Avståndet är 2,00 cm = 0,0200 m.</p><div class=\"facit-matte\">\\[F_e=8{,}99\\cdot10^{9}\\cdot\\frac{32{,}0\\cdot10^{-9}\\cdot58{,}0\\cdot10^{-9}}{0{,}0200^2}\\approx0{,}0417\\ \\mathrm{N}\\]</div></li><li><p class=\"facit-rubrik\">Spännkraften</p><div class=\"facit-matte\">\\[F_s=0{,}0737+0{,}0417\\approx0{,}115\\ \\mathrm{N}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,115 N.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kraftjämvikt: \\(F_s=F_g+F_e\\), lös ut \\(F_e\\)</p><p>Spännkraften får vara högst 0,15 N.</p><div class=\"facit-matte\">\\[F_g=0{,}00450\\cdot9{,}82\\approx0{,}0442\\ \\mathrm{N}\\]</div><div class=\"facit-matte\">\\[F_e=0{,}15-0{,}0442\\approx0{,}106\\ \\mathrm{N}\\]</div></li><li><p class=\"facit-rubrik\">Coulombs lag: \\(F_e=k\\dfrac{|q_1q_2|}{r^2}\\), lös ut \\(r\\)</p><div class=\"facit-matte\">\\[r=\\sqrt{\\frac{k|q_1q_2|}{F_e}}\\]</div><div class=\"facit-matte\">\\[r=\\sqrt{\\frac{8{,}99\\cdot10^{9}\\cdot45{,}0\\cdot10^{-9}\\cdot78{,}0\\cdot10^{-9}}{0{,}106}}\\approx0{,}017\\ \\mathrm{m}\\]</div><p>Ett mindre avstånd ger en större elektrisk kraft, och då går tråden av.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,017 m, alltså 1,7 cm.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kraftjämvikt: \\(F_s=F_g+F_e\\)</p><p>Kulan hänger stilla. Tyngdkraften och den elektriska kraften drar den nedåt. Spännkraften i tråden är lika stor som de två krafterna tillsammans.</p></li><li><p class=\"facit-rubrik\">Tyngdkraft: \\(F_g=mg\\)</p><div class=\"facit-matte\">\\[F_g=0{,}00750\\cdot9{,}82\\approx0{,}0737\\ \\mathrm{N}\\]</div></li><li><p class=\"facit-rubrik\">Coulombs lag: \\(F_e=k\\dfrac{|q_1q_2|}{r^2}\\)</p><p>Avståndet är 2,00 cm = 0,0200 m.</p><div class=\"facit-matte\">\\[F_e=8{,}99\\cdot10^{9}\\cdot\\frac{32{,}0\\cdot10^{-9}\\cdot58{,}0\\cdot10^{-9}}{0{,}0200^2}\\approx0{,}0417\\ \\mathrm{N}\\]</div></li><li><p class=\"facit-rubrik\">Spännkraften</p><div class=\"facit-matte\">\\[F_s=0{,}0737+0{,}0417\\approx0{,}115\\ \\mathrm{N}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,115 N.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kraftjämvikt: \\(F_s=F_g+F_e\\), lös ut \\(F_e\\)</p><p>Spännkraften får vara högst 0,15 N.</p><div class=\"facit-matte\">\\[F_g=0{,}00450\\cdot9{,}82\\approx0{,}0442\\ \\mathrm{N}\\]</div><div class=\"facit-matte\">\\[F_e=0{,}15-0{,}0442\\approx0{,}106\\ \\mathrm{N}\\]</div></li><li><p class=\"facit-rubrik\">Coulombs lag: \\(F_e=k\\dfrac{|q_1q_2|}{r^2}\\), lös ut \\(r\\)</p><div class=\"facit-matte\">\\[r=\\sqrt{\\frac{k|q_1q_2|}{F_e}}\\]</div><div class=\"facit-matte\">\\[r=\\sqrt{\\frac{8{,}99\\cdot10^{9}\\cdot45{,}0\\cdot10^{-9}\\cdot78{,}0\\cdot10^{-9}}{0{,}106}}\\approx0{,}017\\ \\mathrm{m}=1{,}7\\ \\mathrm{cm}\\]</div><p>Ett mindre avstånd ger en större elektrisk kraft, och då går tråden av.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,7 cm.</p></div></div></div>",
     "id": "8.482",
     "miniräknare": true,
     "geogebra": false,
@@ -195822,11 +195822,11 @@ window.BANK = [
     "svarstyp": "flera_delar",
     "rättSvar": [
       0.11536359999999998,
-      0.01726911362022496
+      1.7269113620225
     ],
     "tolerans": [
       0.0028840899999999997,
-      0.00043172784050562405
+      0.0431727840505624
     ],
     "självrättning": [
       true,
@@ -195846,7 +195846,7 @@ window.BANK = [
     ],
     "svarEnhet": [
       "N",
-      "m"
+      "cm"
     ],
     "spelDelning": "deluppgifter",
     "spelIntro": "<div class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 350\" width=\"460\" height=\"350\" role=\"img\" aria-label=\"En positiv kula hänger i en tråd, med en negativ kula rakt under\"><path d=\"M140 30 H300 M220 30 V110\" stroke=\"#566f85\" stroke-width=\"2\" fill=\"none\"/><text x=\"270\" y=\"70\" font-size=\"19\">tråd</text><circle cx=\"220\" cy=\"135\" r=\"23\" fill=\"#fce8e8\" stroke=\"#bf2835\" stroke-width=\"2\"/><text x=\"220\" y=\"144\" text-anchor=\"middle\" font-size=\"28\" fill=\"#bf2835\">+</text><text x=\"164\" y=\"144\" text-anchor=\"end\" font-size=\"19\">hängande kula</text><circle cx=\"220\" cy=\"265\" r=\"23\" fill=\"#e0edf9\" stroke=\"#2563a5\" stroke-width=\"2\"/><text x=\"220\" y=\"274\" text-anchor=\"middle\" font-size=\"28\" fill=\"#2563a5\">−</text><path d=\"M327 135 H341 M327 265 H341 M334 135 V265\" stroke=\"#566f85\" fill=\"none\"/><text x=\"357\" y=\"205\" font-size=\"19\">avstånd</text></svg></div>",
@@ -195872,13 +195872,13 @@ window.BANK = [
       {
         "etikett": "b",
         "fraga": "Hur litet får avståndet mellan kulornas mittpunkter vara utan att tråden går av?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kraftjämvikt: \\(F_s=F_g+F_e\\), lös ut \\(F_e\\)</p><p>Spännkraften får vara högst 0,15 N.</p><div class=\"facit-matte\">\\[F_g=0{,}00450\\cdot9{,}82\\approx0{,}0442\\ \\mathrm{N}\\]</div><div class=\"facit-matte\">\\[F_e=0{,}15-0{,}0442\\approx0{,}106\\ \\mathrm{N}\\]</div></li><li><p class=\"facit-rubrik\">Coulombs lag: \\(F_e=k\\dfrac{|q_1q_2|}{r^2}\\), lös ut \\(r\\)</p><div class=\"facit-matte\">\\[r=\\sqrt{\\frac{k|q_1q_2|}{F_e}}\\]</div><div class=\"facit-matte\">\\[r=\\sqrt{\\frac{8{,}99\\cdot10^{9}\\cdot45{,}0\\cdot10^{-9}\\cdot78{,}0\\cdot10^{-9}}{0{,}106}}\\approx0{,}017\\ \\mathrm{m}\\]</div><p>Ett mindre avstånd ger en större elektrisk kraft, och då går tråden av.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,017 m, alltså 1,7 cm.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kraftjämvikt: \\(F_s=F_g+F_e\\), lös ut \\(F_e\\)</p><p>Spännkraften får vara högst 0,15 N.</p><div class=\"facit-matte\">\\[F_g=0{,}00450\\cdot9{,}82\\approx0{,}0442\\ \\mathrm{N}\\]</div><div class=\"facit-matte\">\\[F_e=0{,}15-0{,}0442\\approx0{,}106\\ \\mathrm{N}\\]</div></li><li><p class=\"facit-rubrik\">Coulombs lag: \\(F_e=k\\dfrac{|q_1q_2|}{r^2}\\), lös ut \\(r\\)</p><div class=\"facit-matte\">\\[r=\\sqrt{\\frac{k|q_1q_2|}{F_e}}\\]</div><div class=\"facit-matte\">\\[r=\\sqrt{\\frac{8{,}99\\cdot10^{9}\\cdot45{,}0\\cdot10^{-9}\\cdot78{,}0\\cdot10^{-9}}{0{,}106}}\\approx0{,}017\\ \\mathrm{m}=1{,}7\\ \\mathrm{cm}\\]</div><p>Ett mindre avstånd ger en större elektrisk kraft, och då går tråden av.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,7 cm.</p></div>",
         "svarstyp": "numeriskt",
-        "rättSvar": 0.01726911362022496,
+        "rättSvar": 1.7269113620225,
         "självrättning": true,
         "svarFormat": "numeriskt",
-        "svarEnhet": "m",
-        "tolerans": 0.00043172784050562405,
+        "svarEnhet": "cm",
+        "tolerans": 0.0431727840505624,
         "manuellKomplettering": false,
         "niva": "C",
         "traningsniva": 4,
@@ -196020,18 +196020,18 @@ window.BANK = [
     "typ": "elektrisk kraft och acceleration",
     "poang": "(2/0/0)",
     "t": "<p>Två metallkulor med massan 1,0 kg vardera ligger 1,0 m från varandra på ett friktionsfritt horisontellt bord. Båda har laddningen +1,0 µC.</p><ol type=\"a\"><li>Hur stor är den elektriska kraften på varje kula?</li><li>Hur stor acceleration får varje kula just när de släpps?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Coulombs lag: \\(F=k\\dfrac{|q_1q_2|}{r^2}\\)</p><p>Båda laddningarna är \\(1{,}0\\cdot10^{-6}\\) C.</p><div class=\"facit-matte\">\\[F=8{,}99\\cdot10^{9}\\cdot\\frac{(1{,}0\\cdot10^{-6})^2}{1{,}0^2}\\approx0{,}0090\\ \\mathrm{N}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,0090 N.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons andra lag: \\(a=\\dfrac{F}{m}\\)</p><p>Kraften är 0,0090 N.</p><div class=\"facit-matte\">\\[a=\\frac{0{,}0090}{1{,}0}=0{,}0090\\ \\mathrm{m/s^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,0090 m/s².</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Coulombs lag: \\(F=k\\dfrac{|q_1q_2|}{r^2}\\)</p><p>Båda laddningarna är \\(1{,}0\\cdot10^{-6}\\) C.</p><div class=\"facit-matte\">\\[F=8{,}99\\cdot10^{9}\\cdot\\frac{(1{,}0\\cdot10^{-6})^2}{1{,}0^2}\\approx0{,}0090\\ \\mathrm{N}=9{,}0\\ \\mathrm{mN}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9,0 mN.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons andra lag: \\(a=\\dfrac{F}{m}\\)</p><p>Kraften är 0,0090 N.</p><div class=\"facit-matte\">\\[a=\\frac{0{,}0090}{1{,}0}=0{,}0090\\ \\mathrm{m/s^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,0090 m/s².</p></div></div></div>",
     "id": "8.485",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Coulombs lag",
     "svarstyp": "flera_delar",
     "rättSvar": [
-      0.00899,
+      8.99,
       0.00899
     ],
     "tolerans": [
-      0.00022475000000000001,
+      0.22475,
       0.000225
     ],
     "självrättning": [
@@ -196052,7 +196052,7 @@ window.BANK = [
       "b"
     ],
     "svarEnhet": [
-      "N",
+      "mN",
       "m/s²"
     ],
     "spelDelning": "deluppgifter",
@@ -196061,13 +196061,13 @@ window.BANK = [
       {
         "etikett": "a",
         "fraga": "Hur stor är den elektriska kraften på varje kula?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Coulombs lag: \\(F=k\\dfrac{|q_1q_2|}{r^2}\\)</p><p>Båda laddningarna är \\(1{,}0\\cdot10^{-6}\\) C.</p><div class=\"facit-matte\">\\[F=8{,}99\\cdot10^{9}\\cdot\\frac{(1{,}0\\cdot10^{-6})^2}{1{,}0^2}\\approx0{,}0090\\ \\mathrm{N}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,0090 N.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Coulombs lag: \\(F=k\\dfrac{|q_1q_2|}{r^2}\\)</p><p>Båda laddningarna är \\(1{,}0\\cdot10^{-6}\\) C.</p><div class=\"facit-matte\">\\[F=8{,}99\\cdot10^{9}\\cdot\\frac{(1{,}0\\cdot10^{-6})^2}{1{,}0^2}\\approx0{,}0090\\ \\mathrm{N}=9{,}0\\ \\mathrm{mN}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9,0 mN.</p></div>",
         "svarstyp": "numeriskt",
-        "rättSvar": 0.00899,
+        "rättSvar": 8.99,
         "självrättning": true,
         "svarFormat": "numeriskt",
-        "svarEnhet": "N",
-        "tolerans": 0.00022475000000000001,
+        "svarEnhet": "mN",
+        "tolerans": 0.22475,
         "manuellKomplettering": false,
         "niva": "E",
         "traningsniva": 2,
@@ -196343,14 +196343,14 @@ window.BANK = [
     "typ": "kraft mellan laddningar på y-axeln",
     "poang": "(1/0/0)",
     "t": "<p>Två små kulor har laddningarna +10 nC och −20 nC. Avståndet mellan dem är 2,0 cm.</p><div class=\"fig smal\"><svg viewBox=\"0 0 500 180\" width=\"500\" height=\"180\" role=\"img\" aria-label=\"Två laddningar och deras placering\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"100\" cy=\"86\" r=\"22\" fill=\"#fce8e8\" stroke=\"#bf2835\" stroke-width=\"2\"/><text x=\"100\" y=\"94\" text-anchor=\"middle\" font-size=\"26\" fill=\"#bf2835\">+</text><text x=\"100\" y=\"142\" text-anchor=\"middle\" font-size=\"20\" fill=\"#243747\">+10 nC</text><circle cx=\"400\" cy=\"86\" r=\"22\" fill=\"#e0edf9\" stroke=\"#2563a5\" stroke-width=\"2\"/><text x=\"400\" y=\"94\" text-anchor=\"middle\" font-size=\"26\" fill=\"#2563a5\">−</text><text x=\"400\" y=\"142\" text-anchor=\"middle\" font-size=\"20\" fill=\"#243747\">−20 nC</text><path d=\"M100 34 V48 M400 34 V48 M100 41 H400\" fill=\"none\" stroke=\"#566f85\" stroke-width=\"1.5\"/><text x=\"250\" y=\"26\" text-anchor=\"middle\" font-size=\"20\" fill=\"#243747\">2,0 cm</text></svg></div><p>Hur stor är den elektriska kraften på varje kula?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Coulombs lag: \\(F=k\\dfrac{|q_1q_2|}{r^2}\\)</p><p>Laddningarnas storlek är \\(10\\cdot10^{-9}\\) C och \\(20\\cdot10^{-9}\\) C. Avståndet är 2,0 cm = 0,020 m.</p><div class=\"facit-matte\">\\[F=8{,}99\\cdot10^{9}\\cdot\\frac{10\\cdot10^{-9}\\cdot20\\cdot10^{-9}}{0{,}020^2}\\approx0{,}0045\\ \\mathrm{N}\\]</div></li><li><p class=\"facit-rubrik\">Newtons tredje lag: krafterna är lika stora och motsatt riktade</p><p>Laddningarna har olika tecken, så kulorna dras mot varandra.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,0045 N på varje kula.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Coulombs lag: \\(F=k\\dfrac{|q_1q_2|}{r^2}\\)</p><p>Laddningarnas storlek är \\(10\\cdot10^{-9}\\) C och \\(20\\cdot10^{-9}\\) C. Avståndet är 2,0 cm = 0,020 m.</p><div class=\"facit-matte\">\\[F=8{,}99\\cdot10^{9}\\cdot\\frac{10\\cdot10^{-9}\\cdot20\\cdot10^{-9}}{0{,}020^2}\\approx0{,}0045\\ \\mathrm{N}=4{,}5\\ \\mathrm{mN}\\]</div></li><li><p class=\"facit-rubrik\">Newtons tredje lag: krafterna är lika stora och motsatt riktade</p><p>Laddningarna har olika tecken, så kulorna dras mot varandra.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,5 mN på varje kula.</p></div>",
     "id": "8.490",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Coulombs lag",
     "svarstyp": "numeriskt",
-    "rättSvar": 0.004495,
-    "tolerans": 0.00011237500000000001,
+    "rättSvar": 4.495,
+    "tolerans": 0.112375,
     "självrättning": true,
     "formaga": [
       "procedur",
@@ -196359,7 +196359,7 @@ window.BANK = [
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Skriv laddningarnas storlek i C och avståndet i m. Vilken lag ger kraften?</p>",
     "traningsniva": 2,
-    "svarEnhet": "N",
+    "svarEnhet": "mN",
     "familjNyckel": "coulomb__coulombs_lag",
     "arbetsinsats": 1,
     "spel": true,
@@ -197753,7 +197753,7 @@ window.BANK = [
     "typ": "energi i en hoptryckt fjäder",
     "poang": "(1/0/0)",
     "t": "<p>I ett flipperspel trycks en fjäder ihop 5,0 cm. Fjäderkonstanten är 800 N/m. Hur mycket energi lagras i fjädern?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Fjäderkonstanten är 800 N/m. Vi söker energin när fjädern trycks ihop 5,0 cm = 0,050 m.</p></li><li><p class=\"facit-rubrik\">Fjäderenergi: \\(E=\\dfrac{kx^2}{2}\\)</p><p>Fjäderkraften ökar från noll till sitt största värde. Medelkraften är därför hälften av slutkraften.</p><div class=\"facit-matte\">\\[E=\\frac{800\\,\\mathrm{N/m}\\cdot(0{,}050\\,\\mathrm m)^2}{2}=1{,}0\\,\\mathrm J\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,0 J.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Fjäderkonstanten är 800 N/m. Fjädern trycks ihop 5,0 cm = 0,050 m. Sökt: energin i fjädern.</p></li><li><p class=\"facit-rubrik\">Fjäderenergi: \\(E=\\dfrac{kx^2}{2}\\)</p><p>Fjäderkraften ökar från noll till sitt största värde. Medelkraften är därför hälften av slutkraften.</p><div class=\"facit-matte\">\\[E=\\frac{800\\,\\mathrm{N/m}\\cdot(0{,}050\\,\\mathrm m)^2}{2}=1{,}0\\,\\mathrm J\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,0 J.</p></div>",
     "familj": "Arbete ur kraftdiagram",
     "familjNyckel": "arbete__arbete_ur_kraftdiagram",
     "formaga": [
@@ -197922,7 +197922,7 @@ window.BANK = [
     "typ": "bromsarbete för en bil",
     "poang": "(0/1/0)",
     "t": "<p>En bil med massan 1 200 kg bromsar från 20 m/s till stillastående. Hur stort arbete uträttar bromsarna?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bromsarbetet tar bort rörelseenergin: \\(W=\\dfrac{mv^2}{2}\\)</p><div class=\"facit-matte\">\\[W=\\frac{1\\,200\\cdot20^2}{2}=2{,}4\\cdot10^{5}\\ \\mathrm J\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 240 000 J.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bromsarbetet tar bort rörelseenergin: \\(W=\\dfrac{mv^2}{2}\\)</p><div class=\"facit-matte\">\\[W=\\frac{1\\,200\\cdot20^2}{2}=2{,}4\\cdot10^{5}\\ \\mathrm J=240\\ \\mathrm{kJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 240 kJ.</p></div>",
     "familj": "Arbete W = F·s",
     "familjNyckel": "arbete__arbete_w_fs",
     "formaga": [
@@ -197938,10 +197938,10 @@ window.BANK = [
     "självrättning": true,
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
-    "rättSvar": 240000,
-    "tolerans": 2400.0,
+    "rättSvar": 240.0,
+    "tolerans": 2.4,
     "svarVardesiffror": 2,
-    "svarEnhet": "J"
+    "svarEnhet": "kJ"
   },
   {
     "id": "5.796",
@@ -198168,7 +198168,7 @@ window.BANK = [
     "poang": "(1/0/0)",
     "typ": "kraft från tryck och kontaktyta",
     "t": "<p>En press ger ett tryck på 10 kPa på en yta som är 0,03 m². Hur stor kraft ger pressen?</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"230\" viewBox=\"0 0 400 230\" role=\"img\" aria-label=\"Kraften på underlaget är riktad nedåt från kontaktytan. F = ?, kontaktyta 0,03 m².\" style=\"max-width:100%;height:auto\"><rect width=\"400\" height=\"230\" fill=\"#fff\"/><rect x=\"108\" y=\"43\" width=\"184\" height=\"62\" rx=\"3\" fill=\"#e0edf7\" stroke=\"#25394c\" stroke-width=\"2\"/><path d=\"M29 105H371\" fill=\"none\" stroke=\"#25394c\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g data-force-origin=\"200,105\" data-force-vector=\"0,72\"><line x1=\"200\" y1=\"105\" x2=\"200\" y2=\"166.8\" stroke=\"#165e9b\" stroke-width=\"3\"/><polygon points=\"200,177 195.104,166.8 204.896,166.8\" fill=\"#165e9b\"/><circle cx=\"200\" cy=\"105\" r=\"3\" fill=\"#165e9b\"/></g><text x=\"216\" y=\"155\" text-anchor=\"start\" font-family=\"Arial,sans-serif\" font-size=\"16\" fill=\"#165e9b\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">F = ?</text><text x=\"200\" y=\"83\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"16\" fill=\"#25394c\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">Kontaktyta 0,03 m²</text><text x=\"200\" y=\"212\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"16\" fill=\"#25394c\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">Tryck 10 kPa</text></svg></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Trycket är 10 kPa = 10 000 Pa. Vi söker kraften på ytan som är 0,03 m².</p></li><li><p class=\"facit-rubrik\">Kraft på ytan: \\(p=\\dfrac{F}{A}\\)</p><p>Trycket anger kraften per kvadratmeter. Multiplicera därför trycket med arean.</p><div class=\"facit-matte\">\\[F=pA=10\\,000\\,\\mathrm{Pa}\\cdot 0{,}03\\,\\mathrm{m^2}\\]</div><div class=\"facit-matte\">\\[F=300\\,\\mathrm N\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 300 N.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Trycket är 10 kPa = 10 000 Pa. Sökt: kraften på ytan som är 0,03 m².</p></li><li><p class=\"facit-rubrik\">Kraft på ytan: \\(p=\\dfrac{F}{A}\\)</p><p>Trycket anger kraften per kvadratmeter. Multiplicera därför trycket med arean.</p><div class=\"facit-matte\">\\[F=pA=10\\,000\\,\\mathrm{Pa}\\cdot 0{,}03\\,\\mathrm{m^2}\\]</div><div class=\"facit-matte\">\\[F=300\\,\\mathrm N\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 300 N.</p></div>",
     "ledtrad": "<p>Skriv trycket i pascal. Hur räknar du ut kraften när du vet trycket och arean?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
@@ -198251,7 +198251,7 @@ window.BANK = [
     "typ": "elefant på fyra fötter",
     "poang": "(1/0/0)",
     "t": "<p>En elefant väger 5 400 kg och står på alla fyra fötterna. Varje fot täcker 0,10 m² av marken. Hur stort är trycket mot marken?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tryck: \\(p=\\dfrac{F}{A}\\)</p><div class=\"facit-matte\">\\[p=\\frac{5\\,400\\cdot9{,}82}{4\\cdot0{,}10}\\approx133\\,000\\ \\mathrm{Pa}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 133 000 Pa, alltså cirka 133 kPa.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tryck: \\(p=\\dfrac{F}{A}\\)</p><div class=\"facit-matte\">\\[p=\\frac{5\\,400\\cdot9{,}82}{4\\cdot0{,}10}\\approx133\\,000\\ \\mathrm{Pa}=133\\ \\mathrm{kPa}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 133 kPa.</p></div>",
     "familj": "Tryck p = F/A",
     "familjNyckel": "tryck__tryck_kraft_och_area",
     "formaga": [
@@ -198266,10 +198266,10 @@ window.BANK = [
     "självrättning": true,
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
-    "rättSvar": 132570.0,
-    "tolerans": 1325.7,
+    "rättSvar": 132.57,
+    "tolerans": 1.3257,
     "svarVardesiffror": 2,
-    "svarEnhet": "Pa"
+    "svarEnhet": "kPa"
   },
   {
     "id": "6.741",
@@ -198335,7 +198335,7 @@ window.BANK = [
     "typ": "skridskor på isen",
     "poang": "(1/0/0)",
     "t": "<p>En skridskoåkare med massan 45 kg står på båda skridskorna. Skärens kontaktyta mot isen är totalt 8,0 cm². Hur stort tryck ger hon mot isen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tryck: \\(p=\\dfrac{F}{A}\\)</p><div class=\"facit-matte\">\\[p=\\frac{45\\cdot9{,}82}{0{,}00080}\\approx552\\,000\\ \\mathrm{Pa}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 552 000 Pa.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tryck: \\(p=\\dfrac{F}{A}\\)</p><div class=\"facit-matte\">\\[p=\\frac{45\\cdot9{,}82}{0{,}00080}\\approx552\\,000\\ \\mathrm{Pa}=552\\ \\mathrm{kPa}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 552 kPa.</p></div>",
     "familj": "Tryck p = F/A",
     "familjNyckel": "tryck__tryck_kraft_och_area",
     "formaga": [
@@ -198350,10 +198350,10 @@ window.BANK = [
     "självrättning": true,
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
-    "rättSvar": 552375.0,
-    "tolerans": 5523.75,
+    "rättSvar": 552.375,
+    "tolerans": 5.52375,
     "svarVardesiffror": 2,
-    "svarEnhet": "Pa"
+    "svarEnhet": "kPa"
   },
   {
     "id": "6.744",
@@ -201309,7 +201309,7 @@ window.BANK = [
   "typ": "enheter i vardagen",
   "poang": "(1/0/0)",
   "t": "<p>En rektangulär solpanel är 120 cm lång och 80 cm bred. Hur stor är panelens area i kvadratmeter?</p><span class=\"fig\"><svg style=\"width:100%;max-width:400px\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 220\" role=\"img\" aria-label=\"Rektangulär solpanel, 120 gånger 80 centimeter\"><rect width=\"400\" height=\"220\" fill=\"white\"/><g stroke=\"#172033\" stroke-width=\"2\" fill=\"none\"><rect x=\"90\" y=\"45\" width=\"210\" height=\"140\" fill=\"#d9edf7\"/><text x=\"195\" y=\"27\" fill=\"#172033\" stroke=\"none\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\">120 cm</text><text x=\"350\" y=\"120\" fill=\"#172033\" stroke=\"none\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\">80 cm</text></g></svg></span>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Panelens längd är 120 cm = 1,20 m och bredden 80 cm = 0,80 m. Vi söker arean i m².</p></li><li><p class=\"facit-rubrik\">Rektangelns area: \\(A=lb\\)</p><div class=\"facit-matte\">\\[A=1{,}20\\cdot0{,}80\\ \\mathrm{m^2}=0{,}96\\ \\mathrm{m^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,96 m².</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Panelens längd är 120 cm = 1,20 m och bredden 80 cm = 0,80 m. Sökt: arean i m².</p></li><li><p class=\"facit-rubrik\">Rektangelns area: \\(A=lb\\)</p><div class=\"facit-matte\">\\[A=1{,}20\\cdot0{,}80\\ \\mathrm{m^2}=0{,}96\\ \\mathrm{m^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,96 m².</p></div>",
   "miniräknare": true,
   "geogebra": false,
   "familj": "Area- och volymenheter",
@@ -201363,7 +201363,7 @@ window.BANK = [
   "typ": "enheter i vardagen",
   "poang": "(1/0/0)",
   "t": "<p>En sensor gör mätningar direkt efter varandra, utan pauser. Varje mätning tar 150 ms. Hur många hela mätningar hinner sensorn göra på 2 minuter?</p><span class=\"fig\"><svg style=\"width:100%;max-width:400px\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 220\" role=\"img\" aria-label=\"Tre på varandra följande mätningar tar 150 millisekunder vardera\"><rect width=\"400\" height=\"220\" fill=\"white\"/><g stroke=\"#172033\" stroke-width=\"2\" fill=\"none\"><path d=\"M40 130H360M40 110V150M140 110V150M240 110V150M340 110V150\"/><text x=\"90\" y=\"95\" fill=\"#172033\" stroke=\"none\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\">150 ms</text><text x=\"190\" y=\"95\" fill=\"#172033\" stroke=\"none\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\">150 ms</text><text x=\"290\" y=\"95\" fill=\"#172033\" stroke=\"none\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\">150 ms</text><text x=\"200\" y=\"190\" fill=\"#172033\" stroke=\"none\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\">Mätningarna fortsätter i 2 minuter</text></g></svg></span>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Vi söker antalet avslutade mätningar. Räkna båda tiderna i sekunder.</p><div class=\"facit-matte\">\\[t_{\\text{tot}}=2\\cdot60=120\\ \\mathrm s\\]</div><div class=\"facit-matte\">\\[t_{\\text{mätning}}=150\\cdot10^{-3}=0{,}150\\ \\mathrm s\\]</div></li><li><p class=\"facit-rubrik\">Antal mätningar: \\(N=\\dfrac{t_{\\text{tot}}}{t_{\\text{mätning}}}\\)</p><div class=\"facit-matte\">\\[N=\\frac{120}{0{,}150}=800\\]</div><p>Kvoten är ett heltal. Alla dessa mätningar hinner därför avslutas.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 800 mätningar.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Räkna båda tiderna i sekunder. Sökt: antalet avslutade mätningar.</p><div class=\"facit-matte\">\\[t_{\\text{tot}}=2\\cdot60=120\\ \\mathrm s\\]</div><div class=\"facit-matte\">\\[t_{\\text{mätning}}=150\\cdot10^{-3}=0{,}150\\ \\mathrm s\\]</div></li><li><p class=\"facit-rubrik\">Antal mätningar: \\(N=\\dfrac{t_{\\text{tot}}}{t_{\\text{mätning}}}\\)</p><div class=\"facit-matte\">\\[N=\\frac{120}{0{,}150}=800\\]</div><p>Kvoten är ett heltal. Alla dessa mätningar hinner därför avslutas.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 800 mätningar.</p></div>",
   "miniräknare": true,
   "geogebra": false,
   "familj": "Enhetsomvandling",
@@ -201390,7 +201390,7 @@ window.BANK = [
   "typ": "enheter i vardagen",
   "poang": "(0/1/0)",
   "t": "<p>Det faller 12 mm regn på ett plant tak med arean 35 m². Allt vatten samlas i en tank. Hur många liter vatten hamnar i tanken?</p><span class=\"fig\"><svg style=\"width:100%;max-width:400px\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 220\" role=\"img\" aria-label=\"Regn över ett plant tak med arean 35 kvadratmeter\"><rect width=\"400\" height=\"220\" fill=\"white\"/><g stroke=\"#172033\" stroke-width=\"2\" fill=\"none\"><rect x=\"70\" y=\"100\" width=\"260\" height=\"60\" fill=\"#d9edf7\"/><path d=\"M90 35v40m45-40v40m45-40v40m45-40v40m45-40v40m45-40v40\"/><text x=\"200\" y=\"135\" fill=\"#172033\" stroke=\"none\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\">Tak: 35 m²</text><text x=\"200\" y=\"200\" fill=\"#172033\" stroke=\"none\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\">Regnmängd: 12 mm</text></g></svg></span>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Regnets höjd är 12 mm = 0,012 m. Takets area är 35 m². Vi söker vattenvolymen i liter.</p></li><li><p class=\"facit-rubrik\">Volym av ett lager: \\(V=Ah\\)</p><p>Tänk vattnet som ett tunt rätblock över hela taket.</p><div class=\"facit-matte\">\\[V=35\\cdot0{,}012\\ \\mathrm{m^3}=0{,}42\\ \\mathrm{m^3}\\]</div></li><li><p class=\"facit-rubrik\">Kubikmeter till liter: \\(1\\ \\mathrm{m^3}=1000\\ \\mathrm l\\)</p><div class=\"facit-matte\">\\[V=0{,}42\\cdot1000\\ \\mathrm l=420\\ \\mathrm l\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 420 liter.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Regnets höjd är 12 mm = 0,012 m. Takets area är 35 m². Sökt: vattenvolymen i liter.</p></li><li><p class=\"facit-rubrik\">Volym av ett lager: \\(V=Ah\\)</p><p>Tänk vattnet som ett tunt rätblock över hela taket.</p><div class=\"facit-matte\">\\[V=35\\cdot0{,}012\\ \\mathrm{m^3}=0{,}42\\ \\mathrm{m^3}\\]</div></li><li><p class=\"facit-rubrik\">Kubikmeter till liter: \\(1\\ \\mathrm{m^3}=1000\\ \\mathrm l\\)</p><div class=\"facit-matte\">\\[V=0{,}42\\cdot1000\\ \\mathrm l=420\\ \\mathrm l\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 420 liter.</p></div>",
   "miniräknare": true,
   "geogebra": false,
   "familj": "Area- och volymenheter",
@@ -214733,7 +214733,7 @@ window.BANK = [
     "poang": "(1/0/0)",
     "t": "<p>En pool är 2,5 m djup. Hur stort tryck ger vattnet vid botten? Räkna inte med lufttrycket.</p>",
     "kgInstruktion": "Vattnets densitet är 1000 kg/m³.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vätsketryck: \\(p=\\rho gh\\)</p><div class=\"facit-matte\">\\[p=1000\\cdot9{,}82\\cdot2{,}5=24\\,550\\ \\mathrm{Pa}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 24 550 Pa, alltså cirka 25 kPa.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vätsketryck: \\(p=\\rho gh\\)</p><div class=\"facit-matte\">\\[p=1000\\cdot9{,}82\\cdot2{,}5=24\\,550\\ \\mathrm{Pa}\\approx25\\ \\mathrm{kPa}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25 kPa.</p></div>",
     "familj": "Vätsketryck p = ρgh",
     "familjNyckel": "vatsketryck__vatsketryck_p_gh",
     "formaga": [
@@ -214748,10 +214748,10 @@ window.BANK = [
     "självrättning": true,
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
-    "rättSvar": 24550,
-    "tolerans": 245.5,
+    "rättSvar": 24.55,
+    "tolerans": 0.2455,
     "svarVardesiffror": 2,
-    "svarEnhet": "Pa"
+    "svarEnhet": "kPa"
   },
   {
     "id": "6.701",
@@ -214762,7 +214762,7 @@ window.BANK = [
     "poang": "(1/0/0)",
     "t": "<p>En dykare är på 18 m djup i en sjö. Hur mycket större är trycket där än vid ytan?</p>",
     "kgInstruktion": "Vattnets densitet är 1000 kg/m³.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vätsketryck: \\(p=\\rho gh\\)</p><div class=\"facit-matte\">\\[p=1000\\cdot9{,}82\\cdot18\\approx177\\,000\\ \\mathrm{Pa}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 177 000 Pa, alltså 177 kPa.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vätsketryck: \\(p=\\rho gh\\)</p><div class=\"facit-matte\">\\[p=1000\\cdot9{,}82\\cdot18\\approx177\\,000\\ \\mathrm{Pa}=177\\ \\mathrm{kPa}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 177 kPa.</p></div>",
     "familj": "Vätsketryck p = ρgh",
     "familjNyckel": "vatsketryck__vatsketryck_p_gh",
     "formaga": [
@@ -214777,10 +214777,10 @@ window.BANK = [
     "självrättning": true,
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
-    "rättSvar": 176760,
-    "tolerans": 1767.6,
+    "rättSvar": 176.76,
+    "tolerans": 1.7676,
     "svarVardesiffror": 2,
-    "svarEnhet": "Pa"
+    "svarEnhet": "kPa"
   },
   {
     "id": "6.702",
@@ -214868,7 +214868,7 @@ window.BANK = [
     "poang": "(1/0/0)",
     "t": "<p>Lufttrycket vid vattenytan är 101 kPa. Hur stort är det absoluta trycket 4,0 m under ytan?</p>",
     "kgInstruktion": "Vattnets densitet är 1000 kg/m³.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Absoluttryck: \\(p=p_0+\\rho gh\\)</p><div class=\"facit-matte\">\\[p=101\\,000+1000\\cdot9{,}82\\cdot4{,}0=140\\,280\\ \\mathrm{Pa}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 140 280 Pa, alltså cirka 140 kPa.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Absoluttryck: \\(p=p_0+\\rho gh\\)</p><div class=\"facit-matte\">\\[p=101\\,000+1000\\cdot9{,}82\\cdot4{,}0=140\\,280\\ \\mathrm{Pa}\\approx140\\ \\mathrm{kPa}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 140 kPa.</p></div>",
     "familj": "Absoluttryck, övertryck och lufttryck",
     "familjNyckel": "vatsketryck__absoluttryck_overtryck_och_lufttryck",
     "formaga": [
@@ -214883,10 +214883,10 @@ window.BANK = [
     "självrättning": true,
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
-    "rättSvar": 140280,
-    "tolerans": 1402.8,
+    "rättSvar": 140.28,
+    "tolerans": 1.4028,
     "svarVardesiffror": 3,
-    "svarEnhet": "Pa"
+    "svarEnhet": "kPa"
   },
   {
     "id": "6.705",
@@ -214896,7 +214896,7 @@ window.BANK = [
     "typ": "tryck i en oljetank",
     "poang": "(1/0/0)",
     "t": "<p>En tank innehåller olja med densiteten 850 kg/m³. Oljan står 3,0 m högt. Hur stort tryck ger oljan vid botten?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vätsketryck: \\(p=\\rho gh\\)</p><div class=\"facit-matte\">\\[p=850\\cdot9{,}82\\cdot3{,}0\\approx25\\,000\\ \\mathrm{Pa}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25 000 Pa, alltså 25 kPa.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vätsketryck: \\(p=\\rho gh\\)</p><div class=\"facit-matte\">\\[p=850\\cdot9{,}82\\cdot3{,}0\\approx25\\,000\\ \\mathrm{Pa}=25\\ \\mathrm{kPa}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25 kPa.</p></div>",
     "familj": "Vätsketryck p = ρgh",
     "familjNyckel": "vatsketryck__vatsketryck_p_gh",
     "formaga": [
@@ -214911,10 +214911,10 @@ window.BANK = [
     "självrättning": true,
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
-    "rättSvar": 25041,
-    "tolerans": 250.41,
+    "rättSvar": 25.041,
+    "tolerans": 0.25041,
     "svarVardesiffror": 2,
-    "svarEnhet": "Pa"
+    "svarEnhet": "kPa"
   },
   {
     "id": "6.706",
@@ -214954,7 +214954,7 @@ window.BANK = [
     "poang": "(1/0/0)",
     "t": "<p>Vattenytan i ett vattentorn ligger 30 m högre än en kran i ett hus. Hur stort är övertrycket vid kranen när den är stängd?</p>",
     "kgInstruktion": "Vattnets densitet är 1000 kg/m³.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vätsketryck: \\(p=\\rho gh\\)</p><div class=\"facit-matte\">\\[p=1000\\cdot9{,}82\\cdot30=294\\,600\\ \\mathrm{Pa}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 294 600 Pa, alltså cirka 295 kPa.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vätsketryck: \\(p=\\rho gh\\)</p><div class=\"facit-matte\">\\[p=1000\\cdot9{,}82\\cdot30=294\\,600\\ \\mathrm{Pa}\\approx295\\ \\mathrm{kPa}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 295 kPa.</p></div>",
     "familj": "Vätsketryck p = ρgh",
     "familjNyckel": "vatsketryck__vatsketryck_p_gh",
     "formaga": [
@@ -214969,10 +214969,10 @@ window.BANK = [
     "självrättning": true,
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
-    "rättSvar": 294600,
-    "tolerans": 2946.0,
+    "rättSvar": 294.6,
+    "tolerans": 2.946,
     "svarVardesiffror": 2,
-    "svarEnhet": "Pa"
+    "svarEnhet": "kPa"
   },
   {
     "id": "6.708",
@@ -215013,7 +215013,7 @@ window.BANK = [
     "poang": "(1/0/0)",
     "t": "<p>En ubåt är på 120 m djup i havet. Luften inne i ubåten har samma tryck som vid havsytan. Hur stor är tryckskillnaden över ett fönster?</p>",
     "kgInstruktion": "Havsvattnets densitet är 1025 kg/m³.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vätsketryck: \\(p=\\rho gh\\) med havsvatten</p><div class=\"facit-matte\">\\[p=1025\\cdot9{,}82\\cdot120\\approx1\\,210\\,000\\ \\mathrm{Pa}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 210 000 Pa, alltså cirka 1,2 MPa.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vätsketryck: \\(p=\\rho gh\\) med havsvatten</p><div class=\"facit-matte\">\\[p=1025\\cdot9{,}82\\cdot120\\approx1\\,210\\,000\\ \\mathrm{Pa}\\approx1{,}2\\ \\mathrm{MPa}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,2 MPa.</p></div>",
     "familj": "Vätsketryck p = ρgh",
     "familjNyckel": "vatsketryck__vatsketryck_p_gh",
     "formaga": [
@@ -215028,10 +215028,10 @@ window.BANK = [
     "självrättning": true,
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
-    "rättSvar": 1207860,
-    "tolerans": 12078.6,
+    "rättSvar": 1.20786,
+    "tolerans": 0.0120786,
     "svarVardesiffror": 2,
-    "svarEnhet": "Pa"
+    "svarEnhet": "MPa"
   },
   {
     "id": "6.710",
@@ -215158,7 +215158,7 @@ window.BANK = [
     "poang": "(0/1/0)",
     "t": "<p>En rektangulär dammlucka är 3,0 m bred. Vattnet står 4,0 m djupt mot luckan. Medeltrycket på luckan är hälften av trycket vid botten. Hur stor kraft ger vattnet på luckan?</p>",
     "kgInstruktion": "Vattnets densitet är 1000 kg/m³.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Medeltrycket</p><div class=\"facit-matte\">\\[\\bar p=\\frac{1000\\cdot9{,}82\\cdot4{,}0}{2}=19\\,640\\ \\mathrm{Pa}\\]</div></li><li><p class=\"facit-rubrik\">Tryck: \\(p=\\dfrac{F}{A}\\), lös ut \\(F\\)</p><div class=\"facit-matte\">\\[F=19\\,640\\cdot3{,}0\\cdot4{,}0\\approx236\\,000\\ \\mathrm N\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 236 000 N.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Medeltrycket</p><div class=\"facit-matte\">\\[\\bar p=\\frac{1000\\cdot9{,}82\\cdot4{,}0}{2}=19\\,640\\ \\mathrm{Pa}\\]</div></li><li><p class=\"facit-rubrik\">Tryck: \\(p=\\dfrac{F}{A}\\), lös ut \\(F\\)</p><div class=\"facit-matte\">\\[F=19\\,640\\cdot3{,}0\\cdot4{,}0\\approx236\\,000\\ \\mathrm N=236\\ \\mathrm{kN}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 236 kN.</p></div>",
     "familj": "Vätsketryck p = ρgh",
     "familjNyckel": "vatsketryck__vatsketryck_p_gh",
     "formaga": [
@@ -215174,10 +215174,10 @@ window.BANK = [
     "självrättning": true,
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
-    "rättSvar": 235680,
-    "tolerans": 2356.8,
+    "rättSvar": 235.68,
+    "tolerans": 2.3568,
     "svarVardesiffror": 2,
-    "svarEnhet": "N"
+    "svarEnhet": "kN"
   },
   {
     "id": "6.715",
@@ -225050,7 +225050,7 @@ window.BANK = [
     "typ": "fusionsreaktorns massminskning per dygn",
     "poang": "(1/0/0)",
     "t": "<p>En fusionsreaktor ger värmeeffekten 2,0 GW under ett dygn. Hur mycket minskar bränslets massa under dygnet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{gathered}P=2{,}0\\ \\mathrm{GW}=2{,}0\\cdot10^{9}\\ \\mathrm W\\\\t=24\\ \\mathrm h=24\\cdot3600\\ \\mathrm s\\\\\\text{Sökt: massminskningen }m\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Energi: \\(E=Pt\\)</p><div class=\"facit-matte\">\\[E=2{,}0\\cdot10^{9}\\cdot24\\cdot3600\\ \\mathrm J\\approx1{,}73\\cdot10^{14}\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Massa och energi: \\(E=mc^2\\), lös ut \\(m\\)</p><div class=\"facit-matte\">\\[m=\\frac{E}{c^2}=\\frac{1{,}73\\cdot10^{14}}{(3{,}00\\cdot10^{8})^2}\\ \\mathrm{kg}\\approx1{,}9\\cdot10^{-3}\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,9·10⁻³ kg, alltså cirka 2 gram.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{gathered}P=2{,}0\\ \\mathrm{GW}=2{,}0\\cdot10^{9}\\ \\mathrm W\\\\t=24\\ \\mathrm h=24\\cdot3600\\ \\mathrm s\\\\\\text{Sökt: massminskningen }m\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Energi: \\(E=Pt\\)</p><div class=\"facit-matte\">\\[E=2{,}0\\cdot10^{9}\\cdot24\\cdot3600\\ \\mathrm J\\approx1{,}73\\cdot10^{14}\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Massa och energi: \\(E=mc^2\\), lös ut \\(m\\)</p><div class=\"facit-matte\">\\[m=\\frac{E}{c^2}=\\frac{1{,}73\\cdot10^{14}}{(3{,}00\\cdot10^{8})^2}\\ \\mathrm{kg}\\approx1{,}9\\cdot10^{-3}\\ \\mathrm{kg}=1{,}9\\ \\mathrm{g}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,9 g.</p></div>",
     "familj": "Fusion och energi",
     "familjNyckel": "fusion__fusion_och_energi",
     "formaga": [
@@ -225066,10 +225066,10 @@ window.BANK = [
     "självrättning": true,
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
-    "rättSvar": 0.00192,
-    "tolerans": 1.92e-05,
+    "rättSvar": 1.92,
+    "tolerans": 0.0192,
     "svarVardesiffror": 2,
-    "svarEnhet": "kg"
+    "svarEnhet": "g"
   },
   {
     "id": "9.751",
@@ -225079,7 +225079,7 @@ window.BANK = [
     "typ": "tritium som går åt i ett kraftverk",
     "poang": "(0/1/0)",
     "t": "<p>Ett fusionskraftverk ska ge värmeeffekten 500 MW med D–T-reaktioner. Varje reaktion frigör 17,6 MeV och förbrukar en tritiumkärna med massan 3,016049 u. Hur stor massa tritium går åt under ett dygn?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{gathered}P=500\\ \\mathrm{MW}=500\\cdot10^{6}\\ \\mathrm W,\\quad t=24\\cdot3600\\ \\mathrm s\\\\E_{\\text{reaktion}}=17{,}6\\ \\mathrm{MeV},\\quad m_{\\text{tritium}}=3{,}016049\\ \\mathrm u\\\\\\text{Sökt: massan tritium }m\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Elektronvolt: \\(1\\ \\mathrm{eV}=1{,}602\\cdot10^{-19}\\ \\mathrm J\\)</p><div class=\"facit-matte\">\\[E_{\\text{reaktion}}=17{,}6\\cdot10^{6}\\cdot1{,}602\\cdot10^{-19}\\ \\mathrm J\\approx2{,}82\\cdot10^{-12}\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Antal reaktioner på ett dygn: \\(N=\\dfrac{Pt}{E_{\\text{reaktion}}}\\)</p><div class=\"facit-matte\">\\[N=\\frac{500\\cdot10^{6}\\cdot24\\cdot3600}{2{,}82\\cdot10^{-12}}\\approx1{,}53\\cdot10^{25}\\]</div></li><li><p class=\"facit-rubrik\">Massa: \\(m=N\\cdot m_{\\text{tritium}}\\)</p><div class=\"facit-matte\">\\[\\begin{gathered}m=1{,}53\\cdot10^{25}\\cdot3{,}016049\\cdot1{,}6605\\cdot10^{-27}\\ \\mathrm{kg}\\\\\\approx0{,}077\\ \\mathrm{kg}\\end{gathered}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,077 kg, alltså cirka 77 g.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{gathered}P=500\\ \\mathrm{MW}=500\\cdot10^{6}\\ \\mathrm W,\\quad t=24\\cdot3600\\ \\mathrm s\\\\E_{\\text{reaktion}}=17{,}6\\ \\mathrm{MeV},\\quad m_{\\text{tritium}}=3{,}016049\\ \\mathrm u\\\\\\text{Sökt: massan tritium }m\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Elektronvolt: \\(1\\ \\mathrm{eV}=1{,}602\\cdot10^{-19}\\ \\mathrm J\\)</p><div class=\"facit-matte\">\\[E_{\\text{reaktion}}=17{,}6\\cdot10^{6}\\cdot1{,}602\\cdot10^{-19}\\ \\mathrm J\\approx2{,}82\\cdot10^{-12}\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Antal reaktioner på ett dygn: \\(N=\\dfrac{Pt}{E_{\\text{reaktion}}}\\)</p><div class=\"facit-matte\">\\[N=\\frac{500\\cdot10^{6}\\cdot24\\cdot3600}{2{,}82\\cdot10^{-12}}\\approx1{,}53\\cdot10^{25}\\]</div></li><li><p class=\"facit-rubrik\">Massa: \\(m=N\\cdot m_{\\text{tritium}}\\)</p><div class=\"facit-matte\">\\[\\begin{gathered}m=1{,}53\\cdot10^{25}\\cdot3{,}016049\\cdot1{,}6605\\cdot10^{-27}\\ \\mathrm{kg}\\\\\\approx0{,}077\\ \\mathrm{kg}=77\\ \\mathrm{g}\\end{gathered}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 77 g.</p></div>",
     "familj": "Fusion och energi",
     "familjNyckel": "fusion__fusion_och_energi",
     "formaga": [
@@ -225095,10 +225095,10 @@ window.BANK = [
     "självrättning": true,
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
-    "rättSvar": 0.07673364705566905,
-    "tolerans": 0.000767336,
+    "rättSvar": 76.7336470556691,
+    "tolerans": 0.767336,
     "svarVardesiffror": 2,
-    "svarEnhet": "kg"
+    "svarEnhet": "g"
   },
   {
     "id": "9.752",
@@ -227781,7 +227781,7 @@ window.BANK = [
     "typ": "kraften mellan lok och vagn",
     "poang": "(0/1/0)",
     "t": "<p>Ett lok drar två godsvagnar som har massan 25 ton vardera. Tåget accelererar med 0,40 m/s². Bortse från motståndskrafter.</p><p>Med hur stor kraft drar den första vagnen i loket?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons andra lag: \\(F_{\\text{res}}=ma\\) för båda vagnarna tillsammans</p><div class=\"facit-matte\">\\[F=50\\,000\\cdot0{,}40=20\\,000\\ \\mathrm N\\]</div></li><li><p class=\"facit-rubrik\">Newtons tredje lag: \\(\\vec F_{A\\text{ på }B}=-\\vec F_{B\\text{ på }A}\\)</p><p>Loket drar vagnarna framåt med 20 kN, så den första vagnen drar loket bakåt med 20 kN.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 000 N, alltså 20 kN.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons andra lag: \\(F_{\\text{res}}=ma\\) för båda vagnarna tillsammans</p><div class=\"facit-matte\">\\[F=50\\,000\\cdot0{,}40=20\\,000\\ \\mathrm N=20\\ \\mathrm{kN}\\]</div></li><li><p class=\"facit-rubrik\">Newtons tredje lag: \\(\\vec F_{A\\text{ på }B}=-\\vec F_{B\\text{ på }A}\\)</p><p>Loket drar vagnarna framåt med 20 kN, så den första vagnen drar loket bakåt med 20 kN.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 kN.</p></div>",
     "familj": "Tredje lagen och rörelse",
     "familjNyckel": "newton3__tredje_lagen_och_rorelse",
     "formaga": [
@@ -227797,10 +227797,10 @@ window.BANK = [
     "självrättning": true,
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
-    "rättSvar": 20000,
-    "tolerans": 200.0,
+    "rättSvar": 20.0,
+    "tolerans": 0.2,
     "svarVardesiffror": 2,
-    "svarEnhet": "N"
+    "svarEnhet": "kN"
   },
   {
     "id": "4.1040",
@@ -229968,7 +229968,7 @@ window.BANK = [
     "typ": "solcell av kisel",
     "poang": "(1/0/0)",
     "t": "<p>En foton måste ha minst energin 1,1 eV för att en solcell av kisel ska ge ström. Vilken är den längsta våglängd ljuset kan ha för att solcellen ska fungera?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{gathered}E_{\\min}=1{,}1\\ \\mathrm{eV}\\\\\\text{Sökt: längsta våglängden }\\lambda_{\\max}\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Elektronvolt: \\(1\\ \\mathrm{eV}=1{,}602\\cdot10^{-19}\\ \\mathrm J\\)</p><div class=\"facit-matte\">\\[E=1{,}1\\cdot1{,}602\\cdot10^{-19}\\ \\mathrm J\\approx1{,}762\\cdot10^{-19}\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=hf=\\dfrac{hc}{\\lambda}\\), lös ut \\(\\lambda\\)</p><p>Längre våglängd ger mindre energi, så den längsta våglängden hör till den minsta energin.</p><div class=\"facit-matte\">\\[\\lambda=\\frac{hc}{E}=\\frac{6{,}63\\cdot10^{-34}\\cdot3{,}00\\cdot10^{8}}{1{,}762\\cdot10^{-19}}\\ \\mathrm m\\approx1{,}1\\cdot10^{-6}\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,1·10⁻⁶ m, alltså cirka 1100 nm (infraröd strålning).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{gathered}E_{\\min}=1{,}1\\ \\mathrm{eV}\\\\\\text{Sökt: längsta våglängden }\\lambda_{\\max}\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Elektronvolt: \\(1\\ \\mathrm{eV}=1{,}602\\cdot10^{-19}\\ \\mathrm J\\)</p><div class=\"facit-matte\">\\[E=1{,}1\\cdot1{,}602\\cdot10^{-19}\\ \\mathrm J\\approx1{,}762\\cdot10^{-19}\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=hf=\\dfrac{hc}{\\lambda}\\), lös ut \\(\\lambda\\)</p><p>Längre våglängd ger mindre energi, så den längsta våglängden hör till den minsta energin.</p><div class=\"facit-matte\">\\[\\lambda=\\frac{hc}{E}=\\frac{6{,}63\\cdot10^{-34}\\cdot3{,}00\\cdot10^{8}}{1{,}762\\cdot10^{-19}}\\ \\mathrm m\\approx1{,}1\\cdot10^{-6}\\ \\mathrm m=1\\,100\\ \\mathrm{nm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 100 nm (infraröd strålning).</p></div>",
     "familj": "Fotonenergi",
     "formaga": [
       "procedur",
@@ -229983,10 +229983,10 @@ window.BANK = [
     "självrättning": true,
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
-    "rättSvar": 1.1287027579162409e-06,
-    "tolerans": 1.1287e-08,
+    "rättSvar": 1128.70275791624,
+    "tolerans": 11.287,
     "svarVardesiffror": 2,
-    "svarEnhet": "m"
+    "svarEnhet": "nm"
   },
   {
     "id": "9.711",
@@ -230023,7 +230023,7 @@ window.BANK = [
     "typ": "UV-lampans strålningseffekt",
     "poang": "(1/0/0)",
     "t": "<p>En UV-lampa sänder ut 3,0·10¹⁶ fotoner per sekund. Varje foton har energin 4,9 eV. Hur stor strålningseffekt sänder lampan ut?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{gathered}N=3{,}0\\cdot10^{16}\\ \\text{fotoner per sekund}\\\\E_{\\text{foton}}=4{,}9\\ \\mathrm{eV}\\\\\\text{Sökt: effekten }P\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Elektronvolt: \\(1\\ \\mathrm{eV}=1{,}602\\cdot10^{-19}\\ \\mathrm J\\)</p><div class=\"facit-matte\">\\[E_{\\text{foton}}=4{,}9\\cdot1{,}602\\cdot10^{-19}\\ \\mathrm J\\approx7{,}85\\cdot10^{-19}\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Effekt: \\(P=\\dfrac{E}{t}\\), energin som sänds ut på en sekund</p><div class=\"facit-matte\">\\[P=3{,}0\\cdot10^{16}\\cdot7{,}85\\cdot10^{-19}\\ \\mathrm W\\approx0{,}024\\ \\mathrm W\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,024 W, alltså 24 mW.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{gathered}N=3{,}0\\cdot10^{16}\\ \\text{fotoner per sekund}\\\\E_{\\text{foton}}=4{,}9\\ \\mathrm{eV}\\\\\\text{Sökt: effekten }P\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Elektronvolt: \\(1\\ \\mathrm{eV}=1{,}602\\cdot10^{-19}\\ \\mathrm J\\)</p><div class=\"facit-matte\">\\[E_{\\text{foton}}=4{,}9\\cdot1{,}602\\cdot10^{-19}\\ \\mathrm J\\approx7{,}85\\cdot10^{-19}\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Effekt: \\(P=\\dfrac{E}{t}\\), energin som sänds ut på en sekund</p><div class=\"facit-matte\">\\[P=3{,}0\\cdot10^{16}\\cdot7{,}85\\cdot10^{-19}\\ \\mathrm W\\approx0{,}024\\ \\mathrm W=24\\ \\mathrm{mW}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 24 mW.</p></div>",
     "familj": "Fotonenergi",
     "formaga": [
       "procedur",
@@ -230038,10 +230038,10 @@ window.BANK = [
     "självrättning": true,
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
-    "rättSvar": 0.023549399999999998,
-    "tolerans": 0.000235494,
+    "rättSvar": 23.5494,
+    "tolerans": 0.235494,
     "svarVardesiffror": 2,
-    "svarEnhet": "W"
+    "svarEnhet": "mW"
   },
   {
     "id": "9.713",
@@ -230078,7 +230078,7 @@ window.BANK = [
     "typ": "våglängd ur antalet fotoner",
     "poang": "(0/1/0)",
     "t": "<p>En laser har effekten 1,0 mW och sänder ut 3,0·10¹⁵ fotoner per sekund. Vilken våglängd har ljuset?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{gathered}P=1{,}0\\ \\mathrm{mW}=1{,}0\\cdot10^{-3}\\ \\mathrm W\\\\N=3{,}0\\cdot10^{15}\\ \\text{fotoner per sekund}\\\\\\text{Sökt: våglängden }\\lambda\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Energi per foton: \\(E_{\\text{foton}}=\\dfrac{P}{N}\\)</p><div class=\"facit-matte\">\\[E_{\\text{foton}}=\\frac{1{,}0\\cdot10^{-3}}{3{,}0\\cdot10^{15}}\\ \\mathrm J\\approx3{,}33\\cdot10^{-19}\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=hf=\\dfrac{hc}{\\lambda}\\), lös ut \\(\\lambda\\)</p><div class=\"facit-matte\">\\[\\lambda=\\frac{hc}{E}=\\frac{6{,}63\\cdot10^{-34}\\cdot3{,}00\\cdot10^{8}}{3{,}33\\cdot10^{-19}}\\ \\mathrm m\\approx6{,}0\\cdot10^{-7}\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6,0·10⁻⁷ m, alltså 600 nm (orange ljus).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{gathered}P=1{,}0\\ \\mathrm{mW}=1{,}0\\cdot10^{-3}\\ \\mathrm W\\\\N=3{,}0\\cdot10^{15}\\ \\text{fotoner per sekund}\\\\\\text{Sökt: våglängden }\\lambda\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Energi per foton: \\(E_{\\text{foton}}=\\dfrac{P}{N}\\)</p><div class=\"facit-matte\">\\[E_{\\text{foton}}=\\frac{1{,}0\\cdot10^{-3}}{3{,}0\\cdot10^{15}}\\ \\mathrm J\\approx3{,}33\\cdot10^{-19}\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=hf=\\dfrac{hc}{\\lambda}\\), lös ut \\(\\lambda\\)</p><div class=\"facit-matte\">\\[\\lambda=\\frac{hc}{E}=\\frac{6{,}63\\cdot10^{-34}\\cdot3{,}00\\cdot10^{8}}{3{,}33\\cdot10^{-19}}\\ \\mathrm m\\approx6{,}0\\cdot10^{-7}\\ \\mathrm m=600\\ \\mathrm{nm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 600 nm (orange ljus).</p></div>",
     "familj": "Fotonenergi",
     "formaga": [
       "procedur",
@@ -230093,10 +230093,10 @@ window.BANK = [
     "självrättning": true,
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
-    "rättSvar": 5.967e-07,
-    "tolerans": 5.967e-09,
+    "rättSvar": 596.7,
+    "tolerans": 5.967,
     "svarVardesiffror": 2,
-    "svarEnhet": "m"
+    "svarEnhet": "nm"
   },
   {
     "id": "9.715",
@@ -230188,7 +230188,7 @@ window.BANK = [
   "typ": "hur långt ljuset går på en nanosekund",
   "poang": "(0/1/0)",
   "t": "<p>Hur många centimeter hinner ljuset färdas i vakuum på en nanosekund?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Tiden är \\(1\\ \\mathrm{ns}=10^{-9}\\) s. Ljusfarten i vakuum är cirka \\(3{,}00\\cdot10^8\\) m/s. Vi söker sträckan i centimeter.</p></li><li><p class=\"facit-rubrik\">Konstant fart: \\(s=ct\\)</p><div class=\"facit-matte\">\\[s=3{,}00\\cdot10^8\\cdot10^{-9}\\ \\mathrm m=0{,}30\\ \\mathrm m\\]</div></li><li><p class=\"facit-rubrik\">Meter till centimeter: \\(1\\ \\mathrm m=100\\ \\mathrm{cm}\\)</p><div class=\"facit-matte\">\\[s=0{,}30\\cdot100\\ \\mathrm{cm}=30\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 30 cm.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Tiden är \\(1\\ \\mathrm{ns}=10^{-9}\\) s. Ljusfarten i vakuum är cirka \\(3{,}00\\cdot10^8\\) m/s. Sökt: sträckan i centimeter.</p></li><li><p class=\"facit-rubrik\">Konstant fart: \\(s=ct\\)</p><div class=\"facit-matte\">\\[s=3{,}00\\cdot10^8\\cdot10^{-9}\\ \\mathrm m=0{,}30\\ \\mathrm m\\]</div></li><li><p class=\"facit-rubrik\">Meter till centimeter: \\(1\\ \\mathrm m=100\\ \\mathrm{cm}\\)</p><div class=\"facit-matte\">\\[s=0{,}30\\cdot100\\ \\mathrm{cm}=30\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 30 cm.</p></div>",
   "familj": "Prefix och tiopotenser",
   "familjNyckel": "enheter__prefix_tiopotenser_och_storleksordning",
   "formaga": [
@@ -230217,7 +230217,7 @@ window.BANK = [
   "poang": "(0/1/0)",
   "t": "<p>En kub av guld har massan 1,0 kg. Bestäm kubens volym i cm³ och kantlängd i cm.</p>",
   "kgInstruktion": "Guldets densitet är 19,3 g/cm³.",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Massan är 1,0 kg = 1000 g och densiteten 19,3 g/cm³. Vi söker volymen och sedan kubens kantlängd.</p></li><li><p class=\"facit-rubrik\">Densitet: \\(\\rho=\\dfrac{m}{V}\\Rightarrow V=\\dfrac{m}{\\rho}\\)</p><div class=\"facit-matte\">\\[V=\\frac{1000\\ \\mathrm g}{19{,}3\\ \\mathrm{g/cm^3}}\\approx51{,}8\\ \\mathrm{cm^3}\\]</div></li><li><p class=\"facit-rubrik\">Kubens volym: \\(V=a^3\\Rightarrow a=\\sqrt[3]{V}\\)</p><p>Behåll det oavrundade volymvärdet i räknaren.</p><div class=\"facit-matte\">\\[a=\\sqrt[3]{\\frac{1000}{19{,}3}}\\ \\mathrm{cm}\\approx3{,}73\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Volymen är 51,8 cm³ och kantlängden 3,73 cm.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Massan är 1,0 kg = 1000 g och densiteten 19,3 g/cm³. Sökt: volymen och kubens kantlängd.</p></li><li><p class=\"facit-rubrik\">Densitet: \\(\\rho=\\dfrac{m}{V}\\Rightarrow V=\\dfrac{m}{\\rho}\\)</p><div class=\"facit-matte\">\\[V=\\frac{1000\\ \\mathrm g}{19{,}3\\ \\mathrm{g/cm^3}}\\approx51{,}8\\ \\mathrm{cm^3}\\]</div></li><li><p class=\"facit-rubrik\">Kubens volym: \\(V=a^3\\Rightarrow a=\\sqrt[3]{V}\\)</p><p>Behåll det oavrundade volymvärdet i räknaren.</p><div class=\"facit-matte\">\\[a=\\sqrt[3]{\\frac{1000}{19{,}3}}\\ \\mathrm{cm}\\approx3{,}73\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Volymen är 51,8 cm³ och kantlängden 3,73 cm.</p></div>",
   "familj": "Area- och volymenheter",
   "familjNyckel": "enheter__area_och_volymenheter",
   "formaga": [
@@ -230265,7 +230265,7 @@ window.BANK = [
   "typ": "energi från en laddare i kJ och kWh",
   "poang": "(0/1/0)",
   "t": "<p>En mobilladdare ger effekten 18 W i 2 h 30 min. Hur mycket energi ger den i kJ och i kWh?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Effekten är 18 W. Tiden 2 h 30 min är 2,5 h eller 9000 s. Vi söker samma energi i kJ och kWh.</p></li><li><p class=\"facit-rubrik\">Energi: \\(E=Pt\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}E&=18\\ \\mathrm W\\cdot9000\\ \\mathrm s\\\\&=162\\,000\\ \\mathrm J\\\\&=162\\ \\mathrm{kJ}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kilowattimmar från \\(E=Pt\\)</p><p>18 W = 0,018 kW. Med timmar som tidsenhet blir resultatet kWh.</p><div class=\"facit-matte\">\\[E=0{,}018\\ \\mathrm{kW}\\cdot2{,}5\\ \\mathrm h=0{,}045\\ \\mathrm{kWh}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 162 kJ, vilket är samma energi som 0,045 kWh.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Effekten är 18 W. Tiden 2 h 30 min är 2,5 h eller 9000 s. Sökt: energin i kJ och kWh.</p></li><li><p class=\"facit-rubrik\">Energi: \\(E=Pt\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}E&=18\\ \\mathrm W\\cdot9000\\ \\mathrm s\\\\&=162\\,000\\ \\mathrm J\\\\&=162\\ \\mathrm{kJ}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kilowattimmar från \\(E=Pt\\)</p><p>18 W = 0,018 kW. Med timmar som tidsenhet blir resultatet kWh.</p><div class=\"facit-matte\">\\[E=0{,}018\\ \\mathrm{kW}\\cdot2{,}5\\ \\mathrm h=0{,}045\\ \\mathrm{kWh}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 162 kJ, vilket är samma energi som 0,045 kWh.</p></div>",
   "familj": "Enhetsomvandling",
   "familjNyckel": "enheter__enhetsomvandling",
   "formaga": [
@@ -230342,7 +230342,7 @@ window.BANK = [
   "typ": "löparens fart ur tempot",
   "poang": "(0/1/0)",
   "t": "<p>En löpare håller tempot 4 min 30 s per kilometer. Vilken fart har löparen?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Löparen färdas 1 km = 1000 m på 4 min 30 s = 270 s. Vi söker farten.</p></li><li><p class=\"facit-rubrik\">Fart: \\(v=\\dfrac{s}{t}\\)</p><p>Tempo anger tid per sträcka. Fart anger i stället sträcka per tid.</p><div class=\"facit-matte\">\\[v=\\frac{1000\\ \\mathrm m}{270\\ \\mathrm s}\\approx3{,}70\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 3,70 m/s.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Löparen färdas 1 km = 1000 m på 4 min 30 s = 270 s. Sökt: farten.</p></li><li><p class=\"facit-rubrik\">Fart: \\(v=\\dfrac{s}{t}\\)</p><p>Tempo anger tid per sträcka. Fart anger i stället sträcka per tid.</p><div class=\"facit-matte\">\\[v=\\frac{1000\\ \\mathrm m}{270\\ \\mathrm s}\\approx3{,}70\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 3,70 m/s.</p></div>",
   "familj": "Enhetsomvandling",
   "familjNyckel": "enheter__enhetsomvandling",
   "formaga": [
@@ -232210,7 +232210,7 @@ window.BANK = [
   "typ": "två lampor i ett vägguttag",
   "poang": "(0/1/0)",
   "t": "<p>En lampa på 40 W och en lampa på 60 W, båda märkta för 230 V, är parallellkopplade i ett vägguttag med spänningen 230 V.</p><ol type=\"a\"><li>Hur stor är den totala strömmen?</li><li>Hur stor resistans har lampan på 40 W?</li></ol>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Effekt: \\(P=UI\\), lös ut \\(I\\)</p><p>Båda lamporna har spänningen 230 V och utvecklar 40 W och 60 W. Tillsammans blir det 100 W.</p><div class=\"facit-matte\">\\[I=\\frac{100}{230}\\approx0{,}43\\ \\mathrm{A}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,43 A.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Effekt i en resistans: \\(P=\\dfrac{U^2}{R}\\), lös ut \\(R\\)</p><div class=\"facit-matte\">\\[R=\\frac{U^2}{P}=\\frac{230^2}{40}\\approx1\\,320\\ \\mathrm{Ω}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 320 Ω, alltså 1,32 kΩ.</p></div></div></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Effekt: \\(P=UI\\), lös ut \\(I\\)</p><p>Båda lamporna har spänningen 230 V och utvecklar 40 W och 60 W. Tillsammans blir det 100 W.</p><div class=\"facit-matte\">\\[I=\\frac{100}{230}\\approx0{,}43\\ \\mathrm{A}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,43 A.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Effekt i en resistans: \\(P=\\dfrac{U^2}{R}\\), lös ut \\(R\\)</p><div class=\"facit-matte\">\\[R=\\frac{U^2}{P}=\\frac{230^2}{40}\\approx1\\,320\\ \\mathrm{Ω}=1{,}32\\ \\mathrm{kΩ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,32 kΩ.</p></div></div></div>",
   "familj": "Strömfördelning i parallellkoppling",
   "familjNyckel": "kopplingar__parallellkoppling",
   "formaga": [
@@ -232230,11 +232230,11 @@ window.BANK = [
   "svarstyp": "flera_delar",
   "rättSvar": [
     0.434782608696,
-    1322.5
+    1.3225
   ],
   "tolerans": [
     0.005,
-    50
+    0.05
   ],
   "svarFormat": [
     "numeriskt",
@@ -232242,7 +232242,7 @@ window.BANK = [
   ],
   "svarEnhet": [
     "A",
-    "Ω"
+    "kΩ"
   ],
   "svarsstruktur": "ordnad",
   "svarEtiketter": [
@@ -237275,7 +237275,7 @@ window.BANK = [
     "typ": "energi från en vattenkokare",
     "poang": "(1/0/0)",
     "t": "<p>En vattenkokare med effekten 2 000 W är påslagen i 3,0 minuter. Hur mycket energi omvandlar den?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Effekt: \\(P=\\dfrac{W}{t}\\), lös ut \\(W\\)</p><div class=\"facit-matte\">\\[W=2\\,000\\cdot180=360\\,000\\ \\mathrm J\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 360 000 J.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Effekt: \\(P=\\dfrac{W}{t}\\), lös ut \\(W\\)</p><div class=\"facit-matte\">\\[W=2\\,000\\cdot180=360\\,000\\ \\mathrm J=360\\ \\mathrm{kJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 360 kJ.</p></div>",
     "familj": "Blandat – energi och rörelsemängd",
     "familjNyckel": "blandat_energi__energi_och_rorelsemangd",
     "formaga": [
@@ -237290,10 +237290,10 @@ window.BANK = [
     "självrättning": true,
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
-    "rättSvar": 360000,
-    "tolerans": 3600.0,
+    "rättSvar": 360.0,
+    "tolerans": 3.6,
     "svarVardesiffror": 2,
-    "svarEnhet": "J"
+    "svarEnhet": "kJ"
   },
   {
     "id": "5.747",
@@ -243564,7 +243564,7 @@ window.BANK = [
     "typ": "hissens fart ur motoreffekten",
     "poang": "(1/0/0)",
     "t": "<p>En hiss väger 500 kg. Motorns högsta effekt är 12 kW. Hur snabbt kan hissen som mest åka uppåt med jämn fart? Bortse från förluster.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Motorns högsta effekt är 12 kW = 12 000 W. Vi söker hissens högsta konstanta fart uppåt.</p></li><li><p class=\"facit-rubrik\">Lyftkraft vid konstant fart: \\(F=mg\\)</p><p>Hissen accelererar inte. Lyftkraften balanserar därför tyngdkraften.</p><div class=\"facit-matte\">\\[F=500\\,\\mathrm{kg}\\cdot9{,}82\\,\\mathrm{N/kg}=4\\,910\\,\\mathrm N\\]</div></li><li><p class=\"facit-rubrik\">Effekt vid lyft: \\(P=Fv\\)</p><p>Utan förluster går hela effekten till lyftet.</p><div class=\"facit-matte\">\\[v=\\frac PF=\\frac{12\\,000\\,\\mathrm W}{4\\,910\\,\\mathrm N}\\approx2{,}44\\,\\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,44 m/s.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Motorns högsta effekt är 12 kW = 12 000 W. Sökt: hissens högsta konstanta fart uppåt.</p></li><li><p class=\"facit-rubrik\">Lyftkraft vid konstant fart: \\(F=mg\\)</p><p>Hissen accelererar inte. Lyftkraften balanserar därför tyngdkraften.</p><div class=\"facit-matte\">\\[F=500\\,\\mathrm{kg}\\cdot9{,}82\\,\\mathrm{N/kg}=4\\,910\\,\\mathrm N\\]</div></li><li><p class=\"facit-rubrik\">Effekt vid lyft: \\(P=Fv\\)</p><p>Utan förluster går hela effekten till lyftet.</p><div class=\"facit-matte\">\\[v=\\frac PF=\\frac{12\\,000\\,\\mathrm W}{4\\,910\\,\\mathrm N}\\approx2{,}44\\,\\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,44 m/s.</p></div>",
     "familj": "Effekt och fart (P = F·v)",
     "familjNyckel": "effekt__effekt_och_fart_p_fv",
     "formaga": [
@@ -243593,7 +243593,7 @@ window.BANK = [
     "poang": "(0/1/0)",
     "t": "<p>I ett vattenkraftverk faller 120 m³ vatten per sekund 40 m ned genom turbinerna. Verkningsgraden är 90 %. Hur stor elektrisk effekt ger kraftverket?</p>",
     "kgInstruktion": "Vattnets densitet är 1 000 kg/m³.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massan som faller varje sekund</p><div class=\"facit-matte\">\\[m=120\\cdot1\\,000=1{,}2\\cdot10^5\\ \\mathrm{kg}\\]</div></li><li><p class=\"facit-rubrik\">Lägesenergi: \\(E_p=mgh\\) per sekund</p><div class=\"facit-matte\">\\[P_{\\text{tillförd}}=1{,}2\\cdot10^5\\cdot9{,}82\\cdot40\\approx4{,}71\\cdot10^{7}\\ \\mathrm W\\]</div></li><li><p class=\"facit-rubrik\">Verkningsgrad: \\(\\eta=\\dfrac{P_{\\text{nyttig}}}{P_{\\text{tillförd}}}\\)</p><div class=\"facit-matte\">\\[P=0{,}90\\cdot4{,}71\\cdot10^{7}\\approx4{,}24\\cdot10^{7}\\ \\mathrm W\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4{,}24\\cdot10^{7}\\) W, alltså 42 MW.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massan som faller varje sekund</p><div class=\"facit-matte\">\\[m=120\\cdot1\\,000=1{,}2\\cdot10^5\\ \\mathrm{kg}\\]</div></li><li><p class=\"facit-rubrik\">Lägesenergi: \\(E_p=mgh\\) per sekund</p><div class=\"facit-matte\">\\[P_{\\text{tillförd}}=1{,}2\\cdot10^5\\cdot9{,}82\\cdot40\\approx4{,}71\\cdot10^{7}\\ \\mathrm W\\]</div></li><li><p class=\"facit-rubrik\">Verkningsgrad: \\(\\eta=\\dfrac{P_{\\text{nyttig}}}{P_{\\text{tillförd}}}\\)</p><div class=\"facit-matte\">\\[P=0{,}90\\cdot4{,}71\\cdot10^{7}\\approx4{,}24\\cdot10^{7}\\ \\mathrm W\\approx42\\ \\mathrm{MW}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 42 MW.</p></div>",
     "familj": "Verkningsgrad",
     "familjNyckel": "effekt__verkningsgrad",
     "formaga": [
@@ -243609,10 +243609,10 @@ window.BANK = [
     "självrättning": true,
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
-    "rättSvar": 42422400,
-    "tolerans": 424224.0,
+    "rättSvar": 42.4224,
+    "tolerans": 0.424224,
     "svarVardesiffror": 2,
-    "svarEnhet": "W"
+    "svarEnhet": "MW"
   },
   {
     "id": "5.774",
@@ -243622,7 +243622,7 @@ window.BANK = [
     "typ": "bil uppför en backe",
     "poang": "(0/1/0)",
     "t": "<p>En bil med massan 1 300 kg kör uppför en backe med jämn fart, 20 m/s. Backen lutar 5,0° och motståndskrafterna är totalt 500 N. Hur stor effekt utvecklar motorn?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Drivkraften: \\(F=mg\\sin\\alpha+F_m\\)</p><div class=\"facit-matte\">\\[F=1\\,300\\cdot9{,}82\\cdot\\sin5{,}0^\\circ+500\\approx1\\,613\\ \\mathrm N\\]</div></li><li><p class=\"facit-rubrik\">Effekt vid konstant fart: \\(P=Fv\\)</p><div class=\"facit-matte\">\\[P=1\\,613\\cdot20\\approx3{,}23\\cdot10^{4}\\ \\mathrm W\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 32 300 W, alltså 32 kW.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Drivkraften: \\(F=mg\\sin\\alpha+F_m\\)</p><div class=\"facit-matte\">\\[F=1\\,300\\cdot9{,}82\\cdot\\sin5{,}0^\\circ+500\\approx1\\,613\\ \\mathrm N\\]</div></li><li><p class=\"facit-rubrik\">Effekt vid konstant fart: \\(P=Fv\\)</p><div class=\"facit-matte\">\\[P=1\\,613\\cdot20\\approx3{,}23\\cdot10^{4}\\ \\mathrm W\\approx32\\ \\mathrm{kW}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 32 kW.</p></div>",
     "familj": "Effekt och fart (P = F·v)",
     "familjNyckel": "effekt__effekt_och_fart_p_fv",
     "formaga": [
@@ -243638,10 +243638,10 @@ window.BANK = [
     "självrättning": true,
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
-    "rättSvar": 32252.6042383,
-    "tolerans": 322.526,
+    "rättSvar": 32.2526042383,
+    "tolerans": 0.322526,
     "svarVardesiffror": 2,
-    "svarEnhet": "W"
+    "svarEnhet": "kW"
   },
   {
     "id": "5.775",
@@ -244756,7 +244756,7 @@ window.BANK = [
     "typ": "golfslag",
     "poang": "(1/0/0)",
     "t": "<p>En golfboll med massan 46 g ligger stilla. Efter ett slag som varar 0,50 ms har den farten 70 m/s. Hur stor är medelkraften från klubban?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Vi söker klubbans medelkraft på bollen. Dela med 1 000 för att omvandla gram till kilogram och millisekunder till sekunder. 46 g blir 0,046 kg och 0,50 ms blir 0,00050 s.</p></li><li><p class=\"facit-rubrik\">Impulslagen: \\(F\\Delta t=m\\Delta v\\)</p><p>Bollen ligger stilla före slaget. Hastigheten ökar alltså med 70 m/s i slagriktningen.</p><div class=\"facit-matte\">\\[F=\\frac{m\\Delta v}{\\Delta t}\\]</div><div class=\"facit-matte\">\\[F=\\frac{0{,}046\\,\\mathrm{kg}\\cdot70\\,\\mathrm{m/s}}{0{,}00050\\,\\mathrm{s}}\\]</div><div class=\"facit-matte\">\\[F=6\\,440\\,\\mathrm{N}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6,44·10³ N.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Dela med 1 000 för att omvandla gram till kilogram och millisekunder till sekunder. 46 g blir 0,046 kg och 0,50 ms blir 0,00050 s. Sökt: klubbans medelkraft på bollen.</p></li><li><p class=\"facit-rubrik\">Impulslagen: \\(F\\Delta t=m\\Delta v\\)</p><p>Bollen ligger stilla före slaget. Hastigheten ökar alltså med 70 m/s i slagriktningen.</p><div class=\"facit-matte\">\\[F=\\frac{m\\Delta v}{\\Delta t}\\]</div><div class=\"facit-matte\">\\[F=\\frac{0{,}046\\,\\mathrm{kg}\\cdot70\\,\\mathrm{m/s}}{0{,}00050\\,\\mathrm{s}}\\]</div><div class=\"facit-matte\">\\[F=6\\,440\\,\\mathrm{N}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6,44·10³ N.</p></div>",
     "familj": "Impuls och medelkraft",
     "familjNyckel": "rorelsemangd__impuls_och_medelkraft",
     "formaga": [
@@ -244814,7 +244814,7 @@ window.BANK = [
     "typ": "tåg som saktar in",
     "poang": "(1/0/0)",
     "t": "<p>Ett tåg med massan 400 ton saktar in från 25 m/s till 15 m/s på 50 s. Hur stor är den bromsande medelkraften?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Tågets massa är 400 ton = 400 000 kg. Vi söker den bromsande medelkraften under 50 s.</p></li><li><p class=\"facit-rubrik\">Hastighetsändringen: \\(\\Delta v=v-v_0\\)</p><p>Vi räknar framåt som positiv riktning. Tåget rör sig fortfarande framåt, men långsammare.</p><div class=\"facit-matte\">\\[\\Delta v=(15-25)\\,\\mathrm{m/s}=-10\\,\\mathrm{m/s}\\]</div></li><li><p class=\"facit-rubrik\">Medelkraften: \\(F=\\dfrac{m\\Delta v}{\\Delta t}\\)</p><div class=\"facit-matte\">\\[F=\\frac{400\\,000\\,\\mathrm{kg}\\cdot(-10\\,\\mathrm{m/s})}{50\\,\\mathrm{s}}\\]</div><div class=\"facit-matte\">\\[F=-80\\,000\\,\\mathrm N\\]</div><p>Minustecknet visar att kraften är riktad bakåt. Frågan gäller kraftens storlek.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8,0·10⁴ N.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Tågets massa är 400 ton = 400 000 kg. Sökt: den bromsande medelkraften under 50 s.</p></li><li><p class=\"facit-rubrik\">Hastighetsändringen: \\(\\Delta v=v-v_0\\)</p><p>Vi räknar framåt som positiv riktning. Tåget rör sig fortfarande framåt, men långsammare.</p><div class=\"facit-matte\">\\[\\Delta v=(15-25)\\,\\mathrm{m/s}=-10\\,\\mathrm{m/s}\\]</div></li><li><p class=\"facit-rubrik\">Medelkraften: \\(F=\\dfrac{m\\Delta v}{\\Delta t}\\)</p><div class=\"facit-matte\">\\[F=\\frac{400\\,000\\,\\mathrm{kg}\\cdot(-10\\,\\mathrm{m/s})}{50\\,\\mathrm{s}}\\]</div><div class=\"facit-matte\">\\[F=-80\\,000\\,\\mathrm N\\]</div><p>Minustecknet visar att kraften är riktad bakåt. Frågan gäller kraftens storlek.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8,0·10⁴ N.</p></div>",
     "familj": "Impuls och medelkraft",
     "familjNyckel": "rorelsemangd__impuls_och_medelkraft",
     "formaga": [
@@ -244927,7 +244927,7 @@ window.BANK = [
     "typ": "ägg som landar på en kudde",
     "poang": "(0/1/0)",
     "t": "<p>Ett ägg med massan 60 g släpps från höjden 1,0 m och landar på en kudde. Kudden bromsar ägget på 0,10 s. Hur stor är medelkraften från kudden?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Äggets massa är 60 g = 0,060 kg. Vi söker medelkraften från kudden under inbromsningen. Vi räknar uppåt som positiv riktning.</p></li><li><p class=\"facit-rubrik\">Farten före kontakten: \\(v=\\sqrt{2gh}\\)</p><div class=\"facit-matte\">\\[v=\\sqrt{2\\cdot9{,}82\\,\\mathrm{m/s^2}\\cdot1{,}0\\,\\mathrm m}\\]</div><div class=\"facit-matte\">\\[v\\approx 4{,}43\\,\\mathrm{m/s}\\]</div><p>Behåll det oavrundade värdet på räknaren.</p></li><li><p class=\"facit-rubrik\">Impulslagen: \\((F-mg)\\Delta t=m\\Delta v\\)</p><p>Precis före kontakten är hastigheten \\(-v\\). Den ändras till noll, så</p><div class=\"facit-matte\">\\[\\Delta v=0-(-v)=v\\]</div><p>Kraften från kudden verkar uppåt och tyngdkraften nedåt. Skillnaden mellan dem bromsar fallet.</p><div class=\"facit-matte\">\\[F=mg+\\frac{mv}{\\Delta t}\\]</div><div class=\"facit-matte\">\\[F=0{,}060\\left(9{,}82+\\frac{\\sqrt{2\\cdot9{,}82\\cdot1{,}0}}{0{,}10}\\right)\\ \\mathrm N\\]</div><div class=\"facit-matte\">\\[F\\approx 3{,}248\\,\\mathrm N\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 3,25 N uppåt.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Äggets massa är 60 g = 0,060 kg. Vi räknar uppåt som positiv riktning. Sökt: medelkraften från kudden under inbromsningen.</p></li><li><p class=\"facit-rubrik\">Farten före kontakten: \\(v=\\sqrt{2gh}\\)</p><div class=\"facit-matte\">\\[v=\\sqrt{2\\cdot9{,}82\\,\\mathrm{m/s^2}\\cdot1{,}0\\,\\mathrm m}\\]</div><div class=\"facit-matte\">\\[v\\approx 4{,}43\\,\\mathrm{m/s}\\]</div><p>Behåll det oavrundade värdet på räknaren.</p></li><li><p class=\"facit-rubrik\">Impulslagen: \\((F-mg)\\Delta t=m\\Delta v\\)</p><p>Precis före kontakten är hastigheten \\(-v\\). Den ändras till noll, så</p><div class=\"facit-matte\">\\[\\Delta v=0-(-v)=v\\]</div><p>Kraften från kudden verkar uppåt och tyngdkraften nedåt. Skillnaden mellan dem bromsar fallet.</p><div class=\"facit-matte\">\\[F=mg+\\frac{mv}{\\Delta t}\\]</div><div class=\"facit-matte\">\\[F=0{,}060\\left(9{,}82+\\frac{\\sqrt{2\\cdot9{,}82\\cdot1{,}0}}{0{,}10}\\right)\\ \\mathrm N\\]</div><div class=\"facit-matte\">\\[F\\approx 3{,}248\\,\\mathrm N\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 3,25 N uppåt.</p></div>",
     "familj": "Impuls och medelkraft",
     "familjNyckel": "rorelsemangd__impuls_och_medelkraft",
     "formaga": [
@@ -254799,7 +254799,7 @@ window.BANK = [
     "niva": "E",
     "poang": "(1/0/0)",
     "t": "<p>En kran lyfter en stålbalk med massan 250 kg i en vajer. Balken accelererar uppåt med 0,80 m/s².</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 205\" width=\"250\" role=\"img\" aria-label=\"En kran lyfter en balk på 250 kg. Balken accelererar uppåt.\" style=\"max-width:100%;height:auto\"><title>En kran lyfter en balk på 250 kg. Balken accelererar uppåt.</title><defs><filter id=\"k996s\" x=\"-30%\" y=\"-30%\" width=\"160%\" height=\"170%\"><feDropShadow dx=\"1.5\" dy=\"2.5\" stdDeviation=\"1.8\" flood-color=\"#1f2d3a\" flood-opacity=\"0.28\"/></filter><linearGradient id=\"k996tra\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#e2bf92\"/><stop offset=\"1\" stop-color=\"#b98653\"/></linearGradient><radialGradient id=\"k996met\" cx=\"0.38\" cy=\"0.35\" r=\"0.75\"><stop offset=\"0\" stop-color=\"#ffffff\"/><stop offset=\"0.55\" stop-color=\"#cfd6de\"/><stop offset=\"1\" stop-color=\"#8b97a4\"/></radialGradient><pattern id=\"k996str\" width=\"8\" height=\"8\" patternUnits=\"userSpaceOnUse\" patternTransform=\"rotate(45)\"><line x1=\"0\" y1=\"0\" x2=\"0\" y2=\"8\" stroke=\"#8a96a3\" stroke-width=\"1.4\"/></pattern><pattern id=\"k996fr\" width=\"6\" height=\"6\" patternUnits=\"userSpaceOnUse\"><rect width=\"6\" height=\"6\" fill=\"#6b4a2a\" opacity=\"0.18\"/><path d=\"M0 6 L3 1 L6 6\" fill=\"none\" stroke=\"#5a3b1e\" stroke-width=\"1.1\"/></pattern><linearGradient id=\"k996g4\" x1=\"0\" y1=\"0\" x2=\"0.35\" y2=\"1\"><stop offset=\"0\" stop-color=\"#fbe3e1\"/><stop offset=\"1\" stop-color=\"#eba9a2\"/></linearGradient></defs><rect width=\"250\" height=\"205\" fill=\"#fff\"/><rect x=\"20\" y=\"10\" width=\"200\" height=\"14\" rx=\"3\" fill=\"#e2b04a\" stroke=\"#9a7220\" stroke-width=\"1.2\"/><rect x=\"104\" y=\"24\" width=\"32\" height=\"14\" rx=\"2\" fill=\"#6b7682\"/><line x1=\"120\" y1=\"38\" x2=\"120\" y2=\"120\" stroke=\"#3d4752\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"120\" y1=\"136\" x2=\"96\" y2=\"160\" stroke=\"#3d4752\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"120\" y1=\"136\" x2=\"144\" y2=\"160\" stroke=\"#3d4752\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><rect x=\"60\" y=\"160\" width=\"120\" height=\"26\" rx=\"3\" fill=\"url(#k996g4)\" stroke=\"#a8443a\" stroke-width=\"1.6\" filter=\"url(#k996s)\"/><path d=\"M120 120 q-8 0 -8 8 q0 8 8 8\" fill=\"none\" stroke=\"#3d4752\" stroke-width=\"3\"/><text x=\"120\" y=\"178\" fill=\"#1f2d3a\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\">250 kg</text><line x1=\"206\" y1=\"196\" x2=\"206\" y2=\"147\" stroke=\"#0b6fa4\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"206,136 211.5,147 200.5,147\" fill=\"#0b6fa4\"/><text x=\"214\" y=\"172\" fill=\"#0b6fa4\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"16\" text-anchor=\"start\" font-weight=\"bold\" font-style=\"italic\">a</text></svg></span><p>Hur stor är kraften i vajern?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Frilägg balken</p><p>Vajern drar uppåt med kraften \\(F_s\\) och tyngdkraften \\(mg\\) drar nedåt. Positiv riktning uppåt.</p></li><li><p class=\"facit-rubrik\">Newtons andra lag för balken: \\(F_{\\text{res}}=ma\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&F_s-mg=ma\\\\&F_s=m(g+a)=250\\cdot(9{,}82+0{,}80)\\\\&F_s\\approx2\\,655\\ \\mathrm N\\approx2{,}7\\ \\mathrm{kN}\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,7·10³ N, alltså 2,7 kN.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Frilägg balken</p><p>Vajern drar uppåt med kraften \\(F_s\\) och tyngdkraften \\(mg\\) drar nedåt. Positiv riktning uppåt.</p></li><li><p class=\"facit-rubrik\">Newtons andra lag för balken: \\(F_{\\text{res}}=ma\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&F_s-mg=ma\\\\&F_s=m(g+a)=250\\cdot(9{,}82+0{,}80)\\\\&F_s\\approx2\\,655\\ \\mathrm N\\approx2{,}7\\ \\mathrm{kN}\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,7 kN.</p></div>",
     "familj": "Kopplade klossar med snören och trissor",
     "familjNyckel": "newton2__kopplade_klossar_med_snoren_och_trissor",
     "formaga": [
@@ -254814,10 +254814,10 @@ window.BANK = [
     "spel": true,
     "självrättning": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 2655.0000000000005,
+    "rättSvar": 2.655,
     "svarFormat": "numeriskt",
-    "tolerans": 50.0,
-    "svarEnhet": "N",
+    "tolerans": 0.05,
+    "svarEnhet": "kN",
     "svarVardesiffror": 2
   },
   {
@@ -272972,7 +272972,7 @@ window.BANK = [
     "poang": "1/0/0",
     "typ": "plattavståndet ur en mättabell",
     "t": "<p>Alva mäter fältstyrkan mellan två parallella plattor vid tre olika spänningar. Plattorna sitter kvar på samma avstånd hela tiden.</p><table class=\"data\"><thead><tr><th>Spänning (V)</th><th>Fältstyrka (V/m)</th></tr></thead><tbody><tr><td>60</td><td>1500</td></tr><tr><td>120</td><td>3000</td></tr><tr><td>180</td><td>4500</td></tr></tbody></table><p>Hur stort är avståndet mellan plattorna?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Till exempel \\(U=60\\) V och \\(E=1500\\) V/m. Sökt: avståndet \\(d\\).</p></li><li><p class=\"facit-rubrik\">Homogent fält mellan plattor: \\(E=\\dfrac{U}{d}\\) ger \\(d=\\dfrac{U}{E}\\)</p><p>Välj en rad i tabellen. Alla rader ger samma avstånd.</p><div class=\"facit-matte\">\\[d=\\dfrac{60\\ \\text{V}}{1500\\ \\text{V/m}}=0{,}040\\ \\text{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet mellan plattorna är 0,040 m, alltså 4,0 cm.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Till exempel \\(U=60\\) V och \\(E=1500\\) V/m. Sökt: avståndet \\(d\\).</p></li><li><p class=\"facit-rubrik\">Homogent fält mellan plattor: \\(E=\\dfrac{U}{d}\\) ger \\(d=\\dfrac{U}{E}\\)</p><p>Välj en rad i tabellen. Alla rader ger samma avstånd.</p><div class=\"facit-matte\">\\[d=\\dfrac{60\\ \\text{V}}{1500\\ \\text{V/m}}=0{,}040\\ \\text{m}=4{,}0\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet mellan plattorna är 4,0 cm.</p></div>",
     "familj": "Homogent fält mellan plattor (E = U/d)",
     "formaga": [
       "procedur"
@@ -272983,9 +272983,9 @@ window.BANK = [
     "självrättning": true,
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
-    "rättSvar": 0.04,
-    "tolerans": 1e-06,
-    "svarEnhet": "m",
+    "rättSvar": 4.0,
+    "tolerans": 0.0001,
+    "svarEnhet": "cm",
     "svarVardesiffror": 2,
     "traningsniva": 1,
     "arbetsinsats": 1,
@@ -276118,7 +276118,7 @@ window.BANK = [
     "poang": "1/0/0",
     "typ": "mixern",
     "t": "<p>Kalle gör en smoothie och kör mixern i 30 s. Mixern har effekten 500 W.</p><p>Hur mycket elektrisk energi använder mixern?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{aligned}&P=500\\ \\text{W}\\\\&t=30\\ \\text{s}\\end{aligned}\\]</div><p>Sökt: energin \\(E\\).</p></li><li><p class=\"facit-rubrik\">Energi: \\(E=P\\cdot t\\)</p><p>Effekten är energi per sekund. På 30 s blir det 30 gånger så mycket som på 1 s.</p><div class=\"facit-matte\">\\[E=500\\ \\text{W}\\cdot30\\ \\text{s}=15\\,000\\ \\text{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Mixern använder 15 000 J, alltså 15 kJ.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{aligned}&P=500\\ \\text{W}\\\\&t=30\\ \\text{s}\\end{aligned}\\]</div><p>Sökt: energin \\(E\\).</p></li><li><p class=\"facit-rubrik\">Energi: \\(E=P\\cdot t\\)</p><p>Effekten är energi per sekund. På 30 s blir det 30 gånger så mycket som på 1 s.</p><div class=\"facit-matte\">\\[E=500\\ \\text{W}\\cdot30\\ \\text{s}=15\\,000\\ \\text{J}=15\\ \\mathrm{kJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Mixern använder 15 kJ.</p></div>",
     "familj": "Energi i kWh och vardagen",
     "formaga": [
       "procedur"
@@ -276129,9 +276129,9 @@ window.BANK = [
     "självrättning": true,
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
-    "rättSvar": 15000,
-    "tolerans": 1e-09,
-    "svarEnhet": "J",
+    "rättSvar": 15.0,
+    "tolerans": 1e-12,
+    "svarEnhet": "kJ",
     "svarVardesiffror": 2,
     "traningsniva": 1,
     "arbetsinsats": 1,

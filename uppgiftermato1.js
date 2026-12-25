@@ -1888,7 +1888,7 @@ window.BANKMATO1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Lös olikheten</p><p>\\[|x+1|\\le4\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv \\(x+1\\) som \\(x-(-1)\\)</p><p>\\(|x+1|\\) är avståndet mellan \\(x\\) och \\(-1\\). Det ska vara högst 4.</p></li><li><p class=\"facit-rubrik\">Dubbelolikhet: högst 4 steg åt båda hållen</p><div class=\"facit-matte\">\\[-4\\le x+1\\le 4\\]</div></li><li><p class=\"facit-rubrik\">Dra bort 1 i alla tre leden</p><div class=\"facit-matte\">\\[-5\\le x\\le 3\\]</div><p>Med \"\\(\\le\\)\" ingår gränspunkterna.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-5\\le x\\le 3\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv \\(x+1\\) som \\(x-(-1)\\)</p><p>\\(|x+1|\\) är avståndet mellan \\(x\\) och \\(-1\\). Det ska vara högst 4.</p></li><li><p class=\"facit-rubrik\">Dubbelolikhet: högst 4 steg åt båda hållen</p><div class=\"facit-matte\">\\[-4\\le x+1\\le 4\\]</div></li><li><p class=\"facit-rubrik\">Dra bort 1 i alla tre leden</p><div class=\"facit-matte\">\\[-5\\le x\\le 3\\]</div><p>Tecknet \\(\\le\\) betyder att gränspunkterna ingår.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-5\\le x\\le 3\\)</p></div>",
     "familj": "Olikheter med absolutbelopp",
     "geogebra": false,
     "miniräknare": false,
@@ -13370,7 +13370,7 @@ window.BANKMATO1 = [
     "familjTidigare": [
       "Skriva exponentialfunktioner med basen e"
     ],
-    "kgInstruktion": "Ange k i c) med fyra decimaler.",
+    "kgInstruktion": "Ange \\(k\\) i c) med fyra decimaler.",
     "svarEnhet": [
       null,
       "%",
@@ -14320,7 +14320,7 @@ window.BANKMATO1 = [
     "spelDelning": "deluppgifter",
     "spelDelar": [
       {
-        "kgInstruktion": "Svara med f, a och h.",
+        "kgInstruktion": "Svara med \\(f\\), \\(a\\) och \\(h\\).",
         "etikett": "a",
         "t": "<p>Derivatan \\(f^{\\prime}(a)\\) kan approximeras med en framåtriktad differenskvot \\(f^{\\prime}(a)\\approx\\dfrac{\\boxed{\\phantom{f(a)}}}{h}\\).</p><div class=\"spel-en-del\">Vilket uttryck ska stå i rutan i täljaren?</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Täljaren är ändringen i \\(y\\) mellan \\(x=a\\) och \\(x=a+h\\)</p><p>Nämnaren \\(h\\) är ändringen i \\(x\\), så täljaren ska vara ändringen i funktionsvärde.</p><div class=\"facit-matte\">\\[\\frac{f(a+h)-f(a)}{h}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(a+h)-f(a)\\)</p></div>",
@@ -17439,7 +17439,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En bil har kört \\(s(t)=3t^2+2t\\) meter efter \\(t\\) sekunder. Bestäm bilens medelhastighet mellan \\(t=1\\) och \\(t=3\\).</p>",
+    "t": "<p>En sportbil har kört \\(s(t)=3t^2+2t\\) meter efter \\(t\\) sekunder. Bestäm bilens medelhastighet mellan \\(t=1\\) och \\(t=3\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ändringskvoten: \\(\\dfrac{\\Delta y}{\\Delta x}=\\dfrac{f(b)-f(a)}{b-a}\\)</p><div class=\"facit-matte\">\\[\\frac{s(3)-s(1)}{3-1}\\]</div></li><li><p class=\"facit-rubrik\">Beräkna funktionsvärdena</p><div class=\"facit-matte\">\\[s(3)=27+6=33,\\qquad s(1)=3+2=5\\]</div></li><li><p class=\"facit-rubrik\">Sätt in i ändringskvoten</p><div class=\"facit-matte\">\\[\\frac{33-5}{2}=14\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Medelhastigheten är 14 m/s.</p></div>",
     "familj": "Förändringskvot och sekantens lutning",
     "geogebra": false,
@@ -23145,7 +23145,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Numerisk uppskattning av derivata"
-    ]
+    ],
+    "svarEnhet": "m/s²"
   },
   {
     "id": "2.247",
@@ -27926,7 +27927,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>En bils sträcka från start beskrivs av \\(s(t)=3t^2\\) meter. Bestäm bilens medelhastighet mellan \\(t=2\\) s och \\(t=4\\) s.</p>",
+    "t": "<p>En sportbils sträcka från start beskrivs av \\(s(t)=3t^2\\) meter. Bestäm bilens medelhastighet mellan \\(t=2\\) s och \\(t=4\\) s.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Medelhastighet = sträckans ändring delat med tiden</p><div class=\"facit-matte\">\\[\\frac{s(4)-s(2)}{4-2}\\]</div></li><li><p class=\"facit-rubrik\">Räkna ut sträckorna</p><div class=\"facit-matte\">\\[s(2)=3\\cdot4=12\\ \\text{m},\\qquad s(4)=3\\cdot16=48\\ \\text{m}\\]</div></li><li><p class=\"facit-rubrik\">Sträckan 36 m på 2 s</p><div class=\"facit-matte\">\\[\\frac{48-12}{2}=18\\ \\text{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Medelhastigheten är 18 m/s.</p></div>",
     "familj": "Genomsnittlig förändringshastighet i sammanhang",
     "geogebra": false,
@@ -37633,8 +37634,8 @@ window.BANKMATO1 = [
     ],
     "niva": "C",
     "poang": "0/3/0",
-    "t": "<p>En bils hastighet är \\(v(t)=3t^2-12t+9\\) m/s under \\(0\\le t\\le5\\). Bestäm både förflyttningen och den totala sträckan.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förflyttningen: \\(\\displaystyle \\int_0^5v(t)\\,dt\\)</p><div class=\"facit-matte\">\\[\\int_0^5(3t^2-12t+9)\\,dt=\\left[t^3-6t^2+9t\\right]_0^5=125-150+45=20\\]</div></li><li><p class=\"facit-rubrik\">Hastighetens nollställen: \\(v(t)=0\\)</p><div class=\"facit-matte\">\\[t^2-4t+3=0\\quad\\Rightarrow\\quad t=2\\pm\\sqrt{4-3}=2\\pm1\\]</div><p>Bilen byter riktning vid \\(t=1\\) och \\(t=3\\).</p></li><li><p class=\"facit-rubrik\">Beräkna varje delsträcka med \\(F(t)=t^3-6t^2+9t\\)</p><div class=\"facit-matte\">\\[F(1)-F(0)=4-0=4\\]</div><div class=\"facit-matte\">\\[F(3)-F(1)=0-4=-4\\]</div><div class=\"facit-matte\">\\[F(5)-F(3)=20-0=20\\]</div></li><li><p class=\"facit-rubrik\">Den totala sträckan: räkna alla delar positivt</p><div class=\"facit-matte\">\\[4+4+20=28\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Förflyttningen är 20 m och den totala sträckan är 28 m.</p></div>",
+    "t": "<p>En partikels hastighet är \\(v(t)=3t^2-12t+9\\) m/s under \\(0\\le t\\le5\\). Bestäm både förflyttningen och den totala sträckan.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förflyttningen: \\(\\displaystyle \\int_0^5v(t)\\,dt\\)</p><div class=\"facit-matte\">\\[\\int_0^5(3t^2-12t+9)\\,dt=\\left[t^3-6t^2+9t\\right]_0^5=125-150+45=20\\]</div></li><li><p class=\"facit-rubrik\">Hastighetens nollställen: \\(v(t)=0\\)</p><div class=\"facit-matte\">\\[t^2-4t+3=0\\quad\\Rightarrow\\quad t=2\\pm\\sqrt{4-3}=2\\pm1\\]</div><p>Partikeln byter riktning vid \\(t=1\\) och \\(t=3\\).</p></li><li><p class=\"facit-rubrik\">Beräkna varje delsträcka med \\(F(t)=t^3-6t^2+9t\\)</p><div class=\"facit-matte\">\\[F(1)-F(0)=4-0=4\\]</div><div class=\"facit-matte\">\\[F(3)-F(1)=0-4=-4\\]</div><div class=\"facit-matte\">\\[F(5)-F(3)=20-0=20\\]</div></li><li><p class=\"facit-rubrik\">Den totala sträckan: räkna alla delar positivt</p><div class=\"facit-matte\">\\[4+4+20=28\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Förflyttningen är 20 m och den totala sträckan är 28 m.</p></div>",
     "familj": "Sträcka och förflyttning från hastighet",
     "geogebra": false,
     "miniräknare": true,
@@ -47964,7 +47965,7 @@ window.BANKMATO1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Beräkna</p><p>\\[I_1=\\int_0^2\\sqrt{1+x^2}\\,dx,\\qquad I_2=\\int_0^2\\left(1+\\frac{x}{2}\\right)\\,dx\\]</p><p>a) Bestäm \\(I_1\\).<br>b) Bestäm \\(I_2\\).<br>c) Hur mycket större är den större integralen?</p>",
-    "kgInstruktion": "Avrunda till tre decimaler.",
+    "kgInstruktion": "a) och c) Avrunda till tre decimaler.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(I_1\\) numeriskt</p><div class=\"facit-matte\">\\[I_1=\\int_0^2\\sqrt{1+x^2}\\,dx\\approx2{,}958\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(I_1\\approx2{,}958\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna \\(I_2\\) med primitiv funktion</p><p>Integranden är en rät linje, så det går bra för hand.</p><div class=\"facit-matte\">\\[I_2=\\left[x+\\frac{x^2}{4}\\right]_0^2=2+1=3{,}000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(I_2=3\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skillnaden mellan integralerna</p><div class=\"facit-matte\">\\[3{,}000-2{,}958=0{,}042\\]</div><p>\\(I_2\\) är störst.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(I_2\\) är cirka \\(0{,}042\\) större.</p></div></div></div>",
     "familj": "Integraler med digitalt verktyg",
     "geogebra": true,
@@ -51622,7 +51623,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Hastigheten för en hiss modelleras under sex sekunder av \\(v(t)=-t^2+6t\\) m/s för \\(0\\le t\\le6\\).</p><p>Vid vilken tidpunkt är hissens acceleration 0?</p>",
+    "t": "<p>Hastigheten för en vagn i en berg- och dalbana modelleras under sex sekunder av \\(v(t)=-t^2+6t\\) m/s för \\(0\\le t\\le6\\).</p><p>Vid vilken tidpunkt är vagnens acceleration 0?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Accelerationen är hastighetens derivata</p><div class=\"facit-matte\">\\[a(t)=v'(t)=-2t+6\\]</div></li><li><p class=\"facit-rubrik\">Sätt accelerationen lika med 0</p><div class=\"facit-matte\">\\[-2t+6=0\\quad\\Rightarrow\\quad t=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 s</p></div>",
     "familj": "Rörelse och hastighet",
     "geogebra": false,
@@ -61778,6 +61779,11 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Bestämma koordinater och vinklar i enhetscirkeln"
+    ],
+    "svarEtiketter": [
+      "a) v",
+      "b) sin v",
+      "b) cos v"
     ]
   },
   {
@@ -65943,6 +65949,11 @@ window.BANKMATO1 = [
       null,
       null,
       "kr"
+    ],
+    "svarEtiketter": [
+      "a) Bord",
+      "a) Stolar",
+      "b) Vinst"
     ]
   },
   {
@@ -77259,7 +77270,7 @@ window.BANKMATO1 = [
       false,
       true
     ],
-    "kgInstruktion": "Fyll i a och b för skarven vid x = 1. Jämför sedan ditt bevis med facit."
+    "kgInstruktion": "Fyll i \\(a\\) och \\(b\\) för skarven vid \\(x=1\\). Jämför sedan ditt bevis med facit."
   },
   {
     "id": "3.1149",
@@ -79418,7 +79429,7 @@ window.BANKMATO1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>Antalet havsörnar i ett land växer så att tillväxthastigheten hela tiden är 4 % av antalet per år. Från början finns 500 örnar.</p><p><strong>a)</strong> Hur snabbt växer antalet när det finns 2 000 örnar?</p><p><strong>b)</strong> Efter hur många år finns det 2 000 örnar?</p>",
-    "kgInstruktion": "Avrunda till en decimal.",
+    "kgInstruktion": "b) Avrunda till en decimal.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Villkoret som ekvation</p><div class=\"facit-matte\">\\[P'(t)=0{,}04\\,P(t)\\]</div><p>Det uppfylls av \\(P(t)=500e^{0{,}04t}\\), eftersom \\(P(0)=500\\).</p></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(P=2\\,000\\) direkt i villkoret</p><div class=\"facit-matte\">\\[P'=0{,}04\\cdot2\\,000=80\\ \\text{individer per år}\\]</div><p>Tidpunkten behövs inte.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 80 individer per år.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös \\(500e^{0{,}04t}=2\\,000\\) med naturliga logaritmen</p><div class=\"facit-matte\">\\[e^{0{,}04t}=4\\quad\\Rightarrow\\quad t=\\frac{\\ln4}{0{,}04}\\approx34{,}7\\ \\text{år}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 34,7 år.</p></div></div></div>",
     "familj": "Derivata i exponentialmodeller",
     "formaga": [
@@ -85463,7 +85474,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En bob är \\(s(t)=3t^2+t+2\\) meter från startlinjen efter \\(t\\) sekunder. Bestäm bobens hastighet vid \\(t=3\\) s.</p>",
+    "t": "<p>En dragster är \\(s(t)=3t^2+t+2\\) meter från startlinjen efter \\(t\\) sekunder. Bestäm dragsterns hastighet vid \\(t=3\\) s.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hastigheten är lägets derivata: \\(v(t)=s'(t)\\)</p><div class=\"facit-matte\">\\[v(t)=6t+1\\]</div></li><li><p class=\"facit-rubrik\">Efter 3 sekunder</p><div class=\"facit-matte\">\\[v(3)=19\\ \\text{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Hastigheten är 19 m/s.</p></div>",
     "familj": "Derivata som förändringshastighet",
     "geogebra": false,
@@ -85475,7 +85486,7 @@ window.BANKMATO1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Hur får du bobens hastighet av läget? Vad blir den när \\(t=3\\)?</p>",
+    "ledtrad": "<p>Hur får du dragsterns hastighet av läget? Vad blir den när \\(t=3\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -99008,7 +99019,7 @@ window.BANKMATO1 = [
     "niva": "C",
     "poang": "0/5/0",
     "t": "<p>Medlemsantalen i två föreningar beskrivs under en tioårsperiod av \\(A(t)=1200e^{0{,}03t}\\) och \\(B(t)=800e^{0{,}09t}\\), där \\(t\\) mäts i år från samma startdatum.</p><p>a) När har föreningarna lika många medlemmar?</p><p>b) Beräkna båda föreningarnas tillväxthastigheter vid den tidpunkten.</p><p>c) Visa utan att avrunda att B:s tillväxthastighet är exakt tre gånger A:s när medlemsantalen är lika.</p>",
-    "kgInstruktion": "a) Avrunda till två decimaler. b) Skriv först A och sedan B. Avrunda till en decimal.",
+    "kgInstruktion": "a) Avrunda till två decimaler. b) Skriv först \\(A\\) och sedan \\(B\\). Avrunda till en decimal.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt medlemsantalen lika</p><div class=\"facit-matte\">\\[1200e^{0{,}03t}=800e^{0{,}09t}\\quad\\Rightarrow\\quad e^{0{,}06t}=1{,}5\\]</div></li><li><p class=\"facit-rubrik\">Logaritmera</p><div class=\"facit-matte\">\\[t=\\frac{\\ln1{,}5}{0{,}06}\\approx6{,}76\\ \\text{år}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6,76 år.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatorna: \\(A'=0{,}03A\\), \\(B'=0{,}09B\\)</p><p>Medlemsantalen är lika när \\(e^{0{,}06t}=1{,}5\\), alltså när</p><div class=\"facit-matte\">\\[t=\\frac{\\ln1{,}5}{0{,}06}\\approx6{,}76\\ \\text{år}\\]</div></li><li><p class=\"facit-rubrik\">Då har båda cirka 1470 medlemmar</p><div class=\"facit-matte\">\\[A'\\approx44{,}1,\\qquad B'\\approx132{,}3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A: 44,1 och B: 132,3 medlemmar/år.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvoten av derivatorna</p><div class=\"facit-matte\">\\[\\frac{B'}{A'}=\\frac{0{,}09B}{0{,}03A}\\]</div></li><li><p class=\"facit-rubrik\">När \\(A=B\\) tar medlemsantalen ut varandra</p><div class=\"facit-matte\">\\[\\frac{B'}{A'}=\\frac{0{,}09}{0{,}03}=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kvoten är exakt 3.</p></div></div></div></div>",
     "familj": "Exponentialmodeller med e och ln",
     "geogebra": false,
@@ -99070,7 +99081,7 @@ window.BANKMATO1 = [
       {
         "etikett": "b",
         "t": "<p>Medlemsantalen i två föreningar beskrivs under en tioårsperiod av \\(A(t)=1200e^{0{,}03t}\\) och \\(B(t)=800e^{0{,}09t}\\), där \\(t\\) mäts i år från samma startdatum.</p><p>Beräkna båda föreningarnas tillväxthastigheter vid tidpunkten då deras medlemsantal är lika.</p>",
-        "kgInstruktion": "Skriv först A och sedan B. Avrunda till en decimal.",
+        "kgInstruktion": "Skriv först \\(A\\) och sedan \\(B\\). Avrunda till en decimal.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatorna: \\(A'=0{,}03A\\), \\(B'=0{,}09B\\)</p><p>Medlemsantalen är lika när \\(e^{0{,}06t}=1{,}5\\), alltså när</p><div class=\"facit-matte\">\\[t=\\frac{\\ln1{,}5}{0{,}06}\\approx6{,}76\\ \\text{år}\\]</div></li><li><p class=\"facit-rubrik\">Då har båda cirka 1470 medlemmar</p><div class=\"facit-matte\">\\[A'\\approx44{,}1,\\qquad B'\\approx132{,}3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A: 44,1 och B: 132,3 medlemmar/år.</p></div>",
         "ledtrad": "<p>Vad blir derivatorna av \\(A(t)\\) och \\(B(t)\\)? Vilken tid ska du sätta in?</p>",
         "niva": "C",
@@ -116807,7 +116818,6 @@ window.BANKMATO1 = [
     "spel": true,
     "självrättning": true,
     "t": "<p>En triangel har sidorna \\(x\\) cm, \\((x+1)\\) cm och \\((x+2)\\) cm. Den största vinkeln är \\(120^\\circ\\).</p><p>Bestäm \\(x\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 390\" style=\"width:100%;max-width:520px\" role=\"img\" aria-label=\"Triangel med tre siduttryck.\"><title>Triangel med tre siduttryck.</title><rect width=\"520\" height=\"390\" fill=\"white\" rx=\"10\"/><polygon data-geometry=\"triangle\" data-angles=\"120.00000000000001,21.78678929826181,38.21321070173818\" data-lengths=\"2.4999999999999996,3.5,1.5\" points=\"168.461538,285.000000 430.000000,285.000000 90.000000,149.100629\" fill=\"#edf6fb\" stroke=\"#096c9a\" stroke-width=\"2.5\"/><text x=\"155.962\" y=\"306.651\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">A</text><text x=\"454.550\" y=\"289.725\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">B</text><text x=\"71.102\" y=\"132.734\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">C</text><text x=\"270.862\" y=\"189.876\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">x + 2</text><text x=\"104.116\" y=\"231.550\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">x</text><text x=\"299.231\" y=\"318.000\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">x + 1</text><path data-angle-arc=\"120.000000000\" data-center=\"168.461538,285.000000\" d=\"M190.461538 285.000000 A22 22 0 0 0 157.461538 265.947441\" fill=\"none\" stroke=\"#087f8c\" stroke-width=\"2\"/><text x=\"190.962\" y=\"246.029\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#087f8c\">120°</text></svg></span>",
-    "kgInstruktion": "Avrunda till två decimaler.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den största vinkeln ligger mot den längsta sidan</p><p>Den är \\(x+2\\). Cosinussatsen ger</p><div class=\"facit-matte\">\\[\\begin{gathered}(x+2)^2=x^2+(x+1)^2\\\\{}-2x(x+1)\\cos120^\\circ\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Samla termerna efter insättning i cosinussatsen</p><p>Med \\(\\cos120^\\circ=-\\dfrac{1}{2}\\) förenklas ekvationen till</p><div class=\"facit-matte\">\\[2x^2-x-3=0\\]</div></li><li><p class=\"facit-rubrik\">Förkasta den negativa roten och kontrollera triangeln</p><div class=\"facit-matte\">\\[(2x-3)(x+1)=0\\]</div><p>Roten \\(x=-1\\) kan inte vara en längd. Med \\(x=1{,}5\\) blir sidorna 1,5; 2,5 och 3,5 cm, vilket är en möjlig triangel.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=1{,}5\\).</p></div>",
     "ledtrad": "<p>Vilken sida ligger mitt emot den största vinkeln? Vilken ekvation får du för \\(x\\)?</p>",
     "rättSvar": 1.5,
@@ -117381,7 +117391,7 @@ window.BANKMATO1 = [
     "spel": true,
     "självrättning": true,
     "t": "<p>Figuren visar grafen till \\(f'\\), och det gäller att \\(f(2)=4\\). Bestäm ekvationen för tangenten till kurvan \\(y=f(x)\\) i punkten där \\(x=2\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 325\" style=\"width:100%;max-width:500px\" role=\"img\" aria-label=\"Koordinatsystem med x från 0 till 4 och y från 0 till 4. Grafen består av raka delar mellan punkterna (0; 1), (2; 3) och (4; 2).\"><title>Koordinatsystem med x från 0 till 4 och y från 0 till 4. Grafen består av raka delar mellan punkterna (0; 1), (2; 3) och (4; 2).</title><rect width=\"500\" height=\"325\" fill=\"white\" rx=\"10\"/><path d=\"M65.0 50V250\" stroke=\"#dbe3eb\"/><text x=\"65.00\" y=\"276.00\" text-anchor=\"middle\" font-size=\"17\" font-family=\"Arial,sans-serif\" fill=\"#183348\">0</text><path d=\"M156.25 50V250\" stroke=\"#dbe3eb\"/><text x=\"156.25\" y=\"276.00\" text-anchor=\"middle\" font-size=\"17\" font-family=\"Arial,sans-serif\" fill=\"#183348\">1</text><path d=\"M247.5 50V250\" stroke=\"#dbe3eb\"/><text x=\"247.50\" y=\"276.00\" text-anchor=\"middle\" font-size=\"17\" font-family=\"Arial,sans-serif\" fill=\"#183348\">2</text><path d=\"M338.75 50V250\" stroke=\"#dbe3eb\"/><text x=\"338.75\" y=\"276.00\" text-anchor=\"middle\" font-size=\"17\" font-family=\"Arial,sans-serif\" fill=\"#183348\">3</text><path d=\"M430.0 50V250\" stroke=\"#dbe3eb\"/><text x=\"430.00\" y=\"276.00\" text-anchor=\"middle\" font-size=\"17\" font-family=\"Arial,sans-serif\" fill=\"#183348\">4</text><path d=\"M65 250.0H430\" stroke=\"#dbe3eb\"/><text x=\"53.00\" y=\"256.00\" text-anchor=\"end\" font-size=\"17\" font-family=\"Arial,sans-serif\" fill=\"#183348\">0</text><path d=\"M65 200.0H430\" stroke=\"#dbe3eb\"/><text x=\"53.00\" y=\"206.00\" text-anchor=\"end\" font-size=\"17\" font-family=\"Arial,sans-serif\" fill=\"#183348\">1</text><path d=\"M65 150.0H430\" stroke=\"#dbe3eb\"/><text x=\"53.00\" y=\"156.00\" text-anchor=\"end\" font-size=\"17\" font-family=\"Arial,sans-serif\" fill=\"#183348\">2</text><path d=\"M65 100.0H430\" stroke=\"#dbe3eb\"/><text x=\"53.00\" y=\"106.00\" text-anchor=\"end\" font-size=\"17\" font-family=\"Arial,sans-serif\" fill=\"#183348\">3</text><path d=\"M65 50.0H430\" stroke=\"#dbe3eb\"/><text x=\"53.00\" y=\"56.00\" text-anchor=\"end\" font-size=\"17\" font-family=\"Arial,sans-serif\" fill=\"#183348\">4</text><path d=\"M65.0 48V252\" stroke=\"#526777\" stroke-width=\"1.7\"/><path d=\"M63 250.0H435\" stroke=\"#526777\" stroke-width=\"1.7\"/><text x=\"250.00\" y=\"307.00\" text-anchor=\"middle\" font-size=\"18\" font-family=\"Arial,sans-serif\" fill=\"#183348\">x</text><text x=\"65.00\" y=\"29.00\" text-anchor=\"start\" font-size=\"18\" font-family=\"Arial,sans-serif\" fill=\"#183348\">f′(x)</text><defs><clipPath id=\"clip-dg1244\"><rect x=\"63\" y=\"48\" width=\"370\" height=\"205\"/></clipPath></defs><g clip-path=\"url(#clip-dg1244)\"><polyline points=\"65.00,200.00 247.50,100.00 430.00,150.00\" fill=\"none\" stroke=\"#096c9a\" stroke-width=\"3.2\" stroke-linejoin=\"round\"/></g></svg></span>",
-    "kgInstruktion": "Svara på formen y = kx + m.",
+    "kgInstruktion": "Svara på formen \\(y=kx+m\\).",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatagrafen ger lutningen 3</p><p>Ur derivatagrafen läses \\(f'(2)=3\\). Det är tangentens lutning, inte tangentpunktens \\(y\\)-koordinat.</p></li><li><p class=\"facit-rubrik\">Tangenten går genom punkten \\((2,\\,4)\\)</p><p>Enpunktsformeln ger</p><div class=\"facit-matte\">\\[y-4=3(x-2)\\]</div></li><li><p class=\"facit-rubrik\">Utveckla \\(3(x-2)\\) och lägg till 4</p><p>Det ger \\(y=3x-2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=3x-2\\).</p></div>",
     "ledtrad": "<p>Vilken uppgift ger punktens höjd och vilken ger lutningen?</p>",
     "rättSvar": "3*x-2",
@@ -133303,7 +133313,7 @@ window.BANKMATO1 = [
     "niva": "E",
     "poang": "1/0/0",
     "typ": "farten för en bil som startar",
-    "t": "<p>En bil startar från stillastående. Efter \\(t\\) sekunder har den kört \\(s(t)=4t^2\\) meter.</p><p>Bestäm bilens fart efter 3 sekunder med hjälp av derivatans definition.</p>",
+    "t": "<p>En tävlingsbil startar från stillastående. Efter \\(t\\) sekunder har den kört \\(s(t)=4t^2\\) meter.</p><p>Bestäm bilens fart efter 3 sekunder med hjälp av derivatans definition.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Farten är derivatan av sträckan: \\(s'(3)=\\displaystyle\\lim_{h\\to0}\\dfrac{s(3+h)-s(3)}{h}\\)</p><div class=\"facit-matte\">\\[s(3+h)=4(3+h)^2=4(9+6h+h^2)\\]</div><div class=\"facit-matte\">\\[s(3+h)=36+24h+4h^2\\]</div><div class=\"facit-matte\">\\[s(3)=4\\cdot9=36\\]</div></li><li><p class=\"facit-rubrik\">Förenkla differenskvoten</p><div class=\"facit-matte\">\\[\\frac{36+24h+4h^2-36}{h}=\\frac{24h+4h^2}{h}\\]</div><div class=\"facit-matte\">\\[=24+4h\\]</div></li><li><p class=\"facit-rubrik\">Låt \\(h\\to0\\)</p><div class=\"facit-matte\">\\[s'(3)=24\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bilens fart är 24 m/s efter 3 sekunder.</p></div>",
     "familj": "Derivatans definition",
     "formaga": [
@@ -141197,7 +141207,7 @@ window.BANKMATO1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>\\[f(x)=\\begin{cases}0{,}5x^2 &amp; x\\le2\\\\2x+c &amp; x\\gt2\\end{cases}\\]</p><p>Bestäm \\(c\\) så att \\(f\\) blir kontinuerlig vid \\(x=2\\). Är \\(f\\) då också deriverbar där? Motivera.</p>",
-    "kgInstruktion": "Fyll i c. Jämför sedan din motivering med facit.",
+    "kgInstruktion": "Fyll i \\(c\\). Jämför sedan din motivering med facit.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma höjd vid \\(x=2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&0{,}5\\cdot2^2=2\\cdot2+c\\\\&2=4+c\\\\&c=-2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Jämför lutningarna vid \\(x=2\\)</p><p>Derivatan av \\(0{,}5x^2\\) är \\(x\\). Kurvans lutning är därför 2 i mötespunkten. Linjen har också lutningen 2.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(c=-2\\). Ja, \\(f\\) är då deriverbar vid \\(x=2\\).</p></div>",
     "familj": "Deriverbarhet",
     "formaga": [
@@ -141409,7 +141419,7 @@ window.BANKMATO1 = [
     "niva": "C",
     "poang": "1/1/0",
     "t": "<p>På en kulbana mäts höjden \\(h(x)\\) och det horisontella avståndet \\(x\\) i decimeter.</p><p>\\[h(x)=\\begin{cases}0{,}1x^2 &amp; 0\\le x\\le5\\\\x+d &amp; x\\gt5\\end{cases}\\]</p><p>Bestäm \\(d\\) så att banan hänger ihop. Har banan då en knyck vid \\(x=5\\)? Motivera.</p>",
-    "kgInstruktion": "Fyll i d. Jämför sedan din motivering med facit.",
+    "kgInstruktion": "Fyll i \\(d\\). Jämför sedan din motivering med facit.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma höjd vid \\(x=5\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&0{,}1\\cdot5^2=5+d\\\\&2{,}5=5+d\\\\&d=-2{,}5\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kurvans lutning är \\(0{,}2x\\)</p><div class=\"facit-matte\">\\[0{,}2\\cdot5=1\\]</div><p>Den raka delen har också lutningen 1. Linjen är tangent till kurvan i skarven.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(d=-2{,}5\\). Nej, banan går ihop utan knyck.</p></div>",
     "familj": "Deriverbarhet i grafer, tabeller och tillämpningar",
     "formaga": [
@@ -165419,7 +165429,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En vagn rullar nedför en backe. Efter \\(t\\) sekunder är vagnens hastighet \\(v(t)=4t+1\\) m/s.</p><p>Bestäm vagnens acceleration.</p>",
+    "t": "<p>En vagn i en berg- och dalbana rullar nedför en backe. Efter \\(t\\) sekunder är vagnens hastighet \\(v(t)=4t+1\\) m/s.</p><p>Bestäm vagnens acceleration.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Accelerationen är derivatan av hastigheten: \\(a(t)=v^{\\prime}(t)\\)</p><div class=\"facit-matte\">\\[v^{\\prime}(t)=4\\]</div></li><li><p class=\"facit-rubrik\">Accelerationen är densamma hela tiden</p><p>Derivatan beror inte på \\(t\\), så accelerationen är 4 m/s² under hela färden.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Accelerationen är 4 m/s².</p></div>",
     "familj": "Rörelse och hastighet",
     "formaga": [
@@ -182401,7 +182411,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>En cyklist rullar nedför en backe. Efter \\(t\\) sekunder har hon rullat \\(s(t)=2t^2+t\\) meter.</p><p>Bestäm cyklistens fart efter 2 sekunder med hjälp av derivatans definition.</p>",
+    "t": "<p>En skidåkare åker nedför en brant backe. Efter \\(t\\) sekunder har skidåkaren åkt \\(s(t)=2t^2+t\\) meter.</p><p>Bestäm skidåkarens fart efter 2 sekunder med hjälp av derivatans definition.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Farten är derivatan: \\(s'(2)=\\lim\\limits_{h\\to0}\\dfrac{s(2+h)-s(2)}{h}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&s(2+h)=2(4+4h+h^2)+2+h=10+9h+2h^2\\\\&s(2)=8+2=10\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med \\(h\\) och låt \\(h\\to0\\)</p><div class=\"facit-matte\">\\[s'(2)=\\lim_{h\\to0}(9+2h)=9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Farten är 9 m/s.</p></div>",
     "familj": "Derivatans definition",
     "formaga": [
@@ -182419,7 +182429,7 @@ window.BANKMATO1 = [
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
-    "ledtrad": "<p>Hur långt rullar cyklisten från \\(t=2\\) till \\(t=2+h\\)? Vad blir medelfarten när \\(h\\) går mot 0?</p>",
+    "ledtrad": "<p>Hur långt åker skidåkaren från \\(t=2\\) till \\(t=2+h\\)? Vad blir medelfarten när \\(h\\) går mot 0?</p>",
     "tillagd": "ma3 derivatans_definition 2026-12-09"
   },
   {
@@ -189193,8 +189203,8 @@ window.BANKMATO1 = [
     ],
     "niva": "C",
     "poang": "0/1/0",
-    "t": "<p>Ett tåg lämnar en station. Efter \\(t\\) sekunder har det kört \\(s(t)=1{,}4t^2\\) meter.</p><p>Bestäm tågets hastighet när \\(t=5\\) genom att låta tidsintervallet från \\(t=5\\) till \\(t=5+h\\) bli allt kortare.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Medelförändring: \\(\\dfrac{\\Delta y}{\\Delta x}\\) från \\(t=5\\) till \\(t=5+h\\)</p><div class=\"facit-matte\">\\[\\frac{s(5+h)-s(5)}{h}=\\frac{1{,}4(25+10h+h^2)-35}{h}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta kvoten med \\(h\\)</p><div class=\"facit-matte\">\\[\\frac{35+14h+1{,}4h^2-35}{h}=\\frac{14h+1{,}4h^2}{h}=14+1{,}4h\\]</div></li><li><p class=\"facit-rubrik\">Tangentens lutning är ett gränsvärde: \\(k=\\lim\\limits_{h\\to0}\\dfrac{f(a+h)-f(a)}{h}\\) (här hastigheten)</p><div class=\"facit-matte\">\\[\\lim_{h\\to0}(14+1{,}4h)=14\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tågets hastighet är 14 m/s när \\(t=5\\).</p></div>",
+    "t": "<p>En motorcykel lämnar en korsning. Efter \\(t\\) sekunder har den kört \\(s(t)=1{,}4t^2\\) meter.</p><p>Bestäm motorcykelns hastighet när \\(t=5\\) genom att låta tidsintervallet från \\(t=5\\) till \\(t=5+h\\) bli allt kortare.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Medelförändring: \\(\\dfrac{\\Delta y}{\\Delta x}\\) från \\(t=5\\) till \\(t=5+h\\)</p><div class=\"facit-matte\">\\[\\frac{s(5+h)-s(5)}{h}=\\frac{1{,}4(25+10h+h^2)-35}{h}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta kvoten med \\(h\\)</p><div class=\"facit-matte\">\\[\\frac{35+14h+1{,}4h^2-35}{h}=\\frac{14h+1{,}4h^2}{h}=14+1{,}4h\\]</div></li><li><p class=\"facit-rubrik\">Tangentens lutning är ett gränsvärde: \\(k=\\lim\\limits_{h\\to0}\\dfrac{f(a+h)-f(a)}{h}\\) (här hastigheten)</p><div class=\"facit-matte\">\\[\\lim_{h\\to0}(14+1{,}4h)=14\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Motorcykelns hastighet är 14 m/s när \\(t=5\\).</p></div>",
     "familj": "Sekant, tangent och gränsvärde",
     "formaga": [
       "procedur"
@@ -192095,7 +192105,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Ett tåg startar från en station. Efter \\(t\\) sekunder har det kört \\(s(t)=0{,}8t^2\\) meter. Bestäm tågets medelhastighet mellan \\(t=5\\) s och \\(t=10\\) s.</p>",
+    "t": "<p>En buss startar från en hållplats. Efter \\(t\\) sekunder har den kört \\(s(t)=0{,}8t^2\\) meter. Bestäm bussens medelhastighet mellan \\(t=5\\) s och \\(t=10\\) s.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Medelhastighet: \\(\\dfrac{\\Delta s}{\\Delta t}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&s(10)=0{,}8\\cdot100=80\\\\&s(5)=0{,}8\\cdot25=20\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena i medelhastigheten</p><div class=\"facit-matte\">\\[\\frac{80-20}{10-5}=\\frac{60}{5}=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Medelhastigheten är 12 m/s.</p></div>",
     "familj": "Genomsnittlig förändringshastighet i sammanhang",
     "formaga": [
@@ -192113,7 +192123,7 @@ window.BANKMATO1 = [
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
-    "ledtrad": "<p>Hur långt har tåget kört vid \\(t=5\\) och vid \\(t=10\\)?</p>",
+    "ledtrad": "<p>Hur långt har bussen kört vid \\(t=5\\) och vid \\(t=10\\)?</p>",
     "tillagd": "ma3 andringskvoter 2 2026-12-10"
   },
   {

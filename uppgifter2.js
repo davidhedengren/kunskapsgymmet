@@ -36946,8 +36946,8 @@ window.BANK2 = [
     "niva": "C",
     "typ": "pariserhjul",
     "poang": "(1/2/0)",
-    "t": "<p>Kalle, 80 kg, åker i ett pariserhjul med radien 10 m och den konstanta farten 6,1 m/s.</p><ol type=\"a\"><li>Beräkna perioden.</li><li>Beräkna normalkraften från stolen i hjulets högsta punkt.</li><li>Beräkna normalkraften från stolen i hjulets lägsta punkt.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tiden för ett varv: \\(T=\\dfrac{2\\pi r}{v}\\)</p><div class=\"facit-matte\">\\[T=\\frac{2\\pi\\cdot10}{6{,}1}\\approx10{,}3\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perioden är cirka 10 s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons andra lag mot mitten: \\(mg-F_N=\\dfrac{mv^2}{r}\\)</p><p>Högst upp ligger hjulets mitt under Kalle.</p><div class=\"facit-matte\">\\[F_N=mg-\\frac{mv^2}{r}\\]</div><div class=\"facit-matte\">\\[F_N=80\\cdot9{,}82-\\frac{80\\cdot6{,}1^2}{10}\\approx488\\ \\mathrm{N}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Normalkraften är cirka 490 N.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons andra lag mot mitten: \\(F_N-mg=\\dfrac{mv^2}{r}\\)</p><p>Längst ned ligger hjulets mitt ovanför Kalle.</p><div class=\"facit-matte\">\\[F_N=mg+\\frac{mv^2}{r}\\]</div><div class=\"facit-matte\">\\[F_N=80\\cdot9{,}82+\\frac{80\\cdot6{,}1^2}{10}\\approx1\\,083\\ \\mathrm{N}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Normalkraften är cirka 1,1 kN.</p></div></div></div>",
+    "t": "<p>Kalle, 80 kg, sitter upprätt i en karusell som går runt i en lodrät cirkel med radien 10 m. Farten är konstant, 6,1 m/s.</p><ol type=\"a\"><li>Beräkna perioden.</li><li>Beräkna normalkraften från stolen i den högsta punkten.</li><li>Beräkna normalkraften från stolen i den lägsta punkten.</li></ol>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tiden för ett varv: \\(T=\\dfrac{2\\pi r}{v}\\)</p><div class=\"facit-matte\">\\[T=\\frac{2\\pi\\cdot10}{6{,}1}\\approx10{,}3\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perioden är cirka 10 s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons andra lag mot mitten: \\(mg-F_N=\\dfrac{mv^2}{r}\\)</p><p>Högst upp ligger cirkelns mitt under Kalle.</p><div class=\"facit-matte\">\\[F_N=mg-\\frac{mv^2}{r}\\]</div><div class=\"facit-matte\">\\[F_N=80\\cdot9{,}82-\\frac{80\\cdot6{,}1^2}{10}\\approx488\\ \\mathrm{N}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Normalkraften är cirka 490 N.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons andra lag mot mitten: \\(F_N-mg=\\dfrac{mv^2}{r}\\)</p><p>Längst ned ligger cirkelns mitt ovanför Kalle.</p><div class=\"facit-matte\">\\[F_N=mg+\\frac{mv^2}{r}\\]</div><div class=\"facit-matte\">\\[F_N=80\\cdot9{,}82+\\frac{80\\cdot6{,}1^2}{10}\\approx1\\,083\\ \\mathrm{N}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Normalkraften är cirka 1,1 kN.</p></div></div></div>",
     "id": "1.110",
     "miniräknare": true,
     "geogebra": false,
@@ -36985,12 +36985,12 @@ window.BANK2 = [
       "kN"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Kalle, 80 kg, åker i ett pariserhjul med radien 10 m och den konstanta farten 6,1 m/s.</p>",
+    "spelIntro": "<p>Kalle, 80 kg, sitter upprätt i en karusell som går runt i en lodrät cirkel med radien 10 m. Farten är konstant, 6,1 m/s.</p>",
     "spelDelar": [
       {
         "etikett": "a",
         "fraga": "Beräkna perioden.",
-        "t": "<p>Kalle, 80 kg, åker i ett pariserhjul med radien 10 m och den konstanta farten 6,1 m/s.</p><p>Beräkna perioden.</p>",
+        "t": "<p>Kalle, 80 kg, sitter upprätt i en karusell som går runt i en lodrät cirkel med radien 10 m. Farten är konstant, 6,1 m/s.</p><p>Beräkna perioden.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tiden för ett varv: \\(T=\\dfrac{2\\pi r}{v}\\)</p><div class=\"facit-matte\">\\[T=\\frac{2\\pi\\cdot10}{6{,}1}\\approx10{,}3\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perioden är cirka 10 s.</p></div>",
         "ledtrad": "<p>Hur lång sträcka åker Kalle på ett varv?</p>",
         "niva": "E",
@@ -36999,26 +36999,26 @@ window.BANK2 = [
       },
       {
         "etikett": "b",
-        "fraga": "Beräkna normalkraften från stolen i hjulets högsta punkt.",
-        "t": "<p>Kalle, 80 kg, åker i ett pariserhjul med radien 10 m och den konstanta farten 6,1 m/s.</p><p>Beräkna normalkraften från stolen i hjulets högsta punkt.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons andra lag mot mitten: \\(mg-F_N=\\dfrac{mv^2}{r}\\)</p><p>Högst upp ligger hjulets mitt under Kalle.</p><div class=\"facit-matte\">\\[F_N=mg-\\frac{mv^2}{r}\\]</div><div class=\"facit-matte\">\\[F_N=80\\cdot9{,}82-\\frac{80\\cdot6{,}1^2}{10}\\approx488\\ \\mathrm{N}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Normalkraften är cirka 490 N.</p></div>",
-        "ledtrad": "<p>Åt vilket håll ligger hjulets mitt när Kalle är högst upp?</p>",
+        "fraga": "Beräkna normalkraften från stolen i den högsta punkten.",
+        "t": "<p>Kalle, 80 kg, sitter upprätt i en karusell som går runt i en lodrät cirkel med radien 10 m. Farten är konstant, 6,1 m/s.</p><p>Beräkna normalkraften från stolen i den högsta punkten.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons andra lag mot mitten: \\(mg-F_N=\\dfrac{mv^2}{r}\\)</p><p>Högst upp ligger cirkelns mitt under Kalle.</p><div class=\"facit-matte\">\\[F_N=mg-\\frac{mv^2}{r}\\]</div><div class=\"facit-matte\">\\[F_N=80\\cdot9{,}82-\\frac{80\\cdot6{,}1^2}{10}\\approx488\\ \\mathrm{N}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Normalkraften är cirka 490 N.</p></div>",
+        "ledtrad": "<p>Åt vilket håll ligger cirkelns mitt när Kalle är högst upp?</p>",
         "niva": "C",
         "poang": "(0/1/0)",
         "traningsniva": 3
       },
       {
         "etikett": "c",
-        "fraga": "Beräkna normalkraften från stolen i hjulets lägsta punkt.",
-        "t": "<p>Kalle, 80 kg, åker i ett pariserhjul med radien 10 m och den konstanta farten 6,1 m/s.</p><p>Beräkna normalkraften från stolen i hjulets lägsta punkt.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons andra lag mot mitten: \\(F_N-mg=\\dfrac{mv^2}{r}\\)</p><p>Längst ned ligger hjulets mitt ovanför Kalle.</p><div class=\"facit-matte\">\\[F_N=mg+\\frac{mv^2}{r}\\]</div><div class=\"facit-matte\">\\[F_N=80\\cdot9{,}82+\\frac{80\\cdot6{,}1^2}{10}\\approx1\\,083\\ \\mathrm{N}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Normalkraften är cirka 1,1 kN.</p></div>",
-        "ledtrad": "<p>Åt vilket håll ligger hjulets mitt när Kalle är längst ned?</p>",
+        "fraga": "Beräkna normalkraften från stolen i den lägsta punkten.",
+        "t": "<p>Kalle, 80 kg, sitter upprätt i en karusell som går runt i en lodrät cirkel med radien 10 m. Farten är konstant, 6,1 m/s.</p><p>Beräkna normalkraften från stolen i den lägsta punkten.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons andra lag mot mitten: \\(F_N-mg=\\dfrac{mv^2}{r}\\)</p><p>Längst ned ligger cirkelns mitt ovanför Kalle.</p><div class=\"facit-matte\">\\[F_N=mg+\\frac{mv^2}{r}\\]</div><div class=\"facit-matte\">\\[F_N=80\\cdot9{,}82+\\frac{80\\cdot6{,}1^2}{10}\\approx1\\,083\\ \\mathrm{N}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Normalkraften är cirka 1,1 kN.</p></div>",
+        "ledtrad": "<p>Åt vilket håll ligger cirkelns mitt när Kalle är längst ned?</p>",
         "niva": "C",
         "poang": "(0/1/0)",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Hur lång sträcka åker Kalle på ett varv? Åt vilket håll ligger hjulets mitt i den högsta och den lägsta punkten?</p>",
+    "ledtrad": "<p>Hur lång sträcka åker Kalle på ett varv? Åt vilket håll ligger cirkelns mitt i den högsta och den lägsta punkten?</p>",
     "traningsniva": 3,
     "familjNyckel": "cirkel__kron_dalar_loopar_och_doserade_kurvor"
   },

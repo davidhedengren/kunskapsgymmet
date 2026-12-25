@@ -55244,7 +55244,7 @@ window.BANKMATF1 = [
   "poang": "1/0/0",
   "typ": "saknad siffra med niondelsregeln",
   "t": "<p>Ett tal är delbart med 9 om och endast om dess siffersumma är delbar med 9. Talet \\(47\\square2\\) är delbart med 9. Vilken siffra står i rutan?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Undersök siffersumman</p><p>Kalla siffran \\(x\\).</p><div class=\"facit-matte\">\\[4+7+x+2=13+x\\]</div><p>Den närmaste multipeln av 9 är 18.</p><div class=\"facit-matte\">\\[13+x=18\\]</div><div class=\"facit-matte\">\\[x=5\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera</p><div class=\"facit-matte\">\\[4752=528\\cdot9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Siffran är 5.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Undersök siffersumman</p><p>Kalla siffran \\(x\\).</p><div class=\"facit-matte\">\\[4+7+x+2=13+x\\]</div><p>Siffran \\(x\\) är mellan 0 och 9, så summan är mellan 13 och 22. Där är 18 den enda multipeln av 9.</p><div class=\"facit-matte\">\\[13+x=18\\]</div><div class=\"facit-matte\">\\[x=5\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera</p><div class=\"facit-matte\">\\[4752=528\\cdot9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Siffran är 5.</p></div>",
   "familj": "Motexempel, omvändningar och felsökning i bevis",
   "formaga": [
     "procedur",
@@ -59988,7 +59988,7 @@ window.BANKMATF1 = [
     "niva": "E",
     "poang": "1/0/0",
     "typ": "felet i en elevs Eulersteg",
-    "t": "<p>För differentialekvationen \\(y'=x+y\\) gäller \\(y(1)=3\\). Sara tar ett Eulersteg med \\(h=0{,}2\\) och skriver</p><p>\\[y(1{,}2)\\approx3+0{,}2\\cdot(1{,}2+3)=3{,}84\\]</p><p>Vad ska det rätta värdet vara?</p>",
+    "t": "<p>För differentialekvationen \\(y'=x+y\\) gäller \\(y(1)=3\\). Sara tar ett Eulersteg med \\(h=0{,}2\\) och skriver</p><p>\\[y(1{,}2)\\approx3+0{,}2\\cdot(1{,}2+3)=3{,}84\\]</p><p>Vilket värde ger ett rätt räknat Eulersteg?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Eulers metod: \\(y_{n+1}=y_n+h\\cdot y'(x_n,y_n)\\)</p><p>Lutningen ska tas i startpunkten \\((1,\\ 3)\\), inte vid \\(x=1{,}2\\).</p><div class=\"facit-matte\">\\[y'(1)=1+3=4\\]</div></li><li><p class=\"facit-rubrik\">Rätt steg</p><div class=\"facit-matte\">\\[y(1{,}2)\\approx3+0{,}2\\cdot4=3{,}8\\]</div></li><li><p class=\"facit-rubrik\">Saras fel</p><p>Hon har använt \\(x=1{,}2\\) i lutningen, alltså slutet av steget.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det rätta värdet är 3,8.</p></div>",
     "familj": "Eulers metod",
     "formaga": [

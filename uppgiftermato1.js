@@ -151099,7 +151099,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>En gondol i ett annat pariserhjul är \\(h(v)=25-20\\cos v\\) meter över marken, där \\(v\\) är hur många grader hjulet har vridit sig sedan gondolen var längst ner.</p><p>För vilka vinklar \\(0^\\circ\\le v\\lt360^\\circ\\) är gondolen 40 m över marken?</p>",
+    "t": "<p>En gondol i ett pariserhjul är \\(h(v)=25-20\\cos v\\) meter över marken, där \\(v\\) är hur många grader hjulet har vridit sig sedan gondolen var längst ner.</p><p>För vilka vinklar \\(0^\\circ\\le v\\lt360^\\circ\\) är gondolen 40 m över marken?</p>",
     "kgInstruktion": "Svara med en decimal.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ställ upp ekvationen \\(25-20\\cos v=40\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&-20\\cos v=15\\\\&\\cos v=-0{,}75\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Räknaren: \\(v=\\cos^{-1}(-0{,}75)\\)</p><div class=\"facit-matte\">\\[v\\approx138{,}6^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Enhetscirkeln: \\(\\cos v\\) är \\(x\\)-koordinaten, och \\(\\cos(360^\\circ-v)=\\cos v\\)</p><div class=\"facit-matte\">\\[v\\approx360^\\circ-138{,}6^\\circ=221{,}4^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(v\\approx138{,}6^\\circ\\) och \\(v\\approx221{,}4^\\circ\\)</p></div>",
     "familj": "Trigonometriska ekvationer i sammanhang",

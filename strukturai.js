@@ -1,11 +1,17 @@
 window.KAPNAMNAI = {
+  "1": "AI:s historia och data",
   "2": "Agenter, miljöer och sökalgoritmer",
   "3": "Maskininlärning"
 };
 window.OMRAI = {
+  "1": {
+    "historia": "AI:s historia",
+    "ai_data": "AI och data"
+  },
   "2": {
     "agenter_miljoer": "Agenter och miljöer",
     "sokproblem": "Sökproblem och val av algoritm",
+    "grafer_trad": "Grafer och träd",
     "ko_stack": "Köer och stackar",
     "bfs": "Bredden först (BFS)",
     "dfs": "Djupet först (DFS)",

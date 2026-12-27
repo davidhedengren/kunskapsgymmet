@@ -1,5 +1,1200 @@
 window.BANKAI = [
   {
+    "id": "0.68",
+    "kap": 1,
+    "omr": "historia",
+    "familj": "Idéer och genombrott",
+    "t": "<p>En person chattar med en människa och en dator utan att se dem. Vad ska personen försöka avgöra i Turingtestet?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två dolda deltagare</p><p>Personen försöker känna igen människan genom att läsa svaren.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vem som är människa.</p><ul><li><strong>Vem som är människa:</strong> Testet gäller om en dator kan uppfattas som mänsklig i ett samtal.</li><li><strong>Vem som skriver snabbast:</strong> Tiden per svar avgör inte testet.</li><li><strong>Vem som kan flest språk:</strong> Båda kan använda samma språk.</li></ul></div>",
+    "ledtrad": "<p>Vad får personen veta genom samtalet?</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "begrepp"
+    ],
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "alternativ",
+    "tolerans": null,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": null,
+    "visaAlternativ": true,
+    "alternativ": [
+      {
+        "txt": "Vem som är människa",
+        "ratt": true,
+        "kommentar": "Testet gäller om en dator kan uppfattas som mänsklig i ett samtal."
+      },
+      {
+        "txt": "Vem som skriver snabbast",
+        "ratt": false,
+        "kommentar": "Tiden per svar avgör inte testet."
+      },
+      {
+        "txt": "Vem som kan flest språk",
+        "ratt": false,
+        "kommentar": "Båda kan använda samma språk."
+      }
+    ]
+  },
+  {
+    "id": "0.69",
+    "kap": 1,
+    "omr": "historia",
+    "familj": "Idéer och genombrott",
+    "t": "<p>Vad hände vid mötet i Dartmouth 1956?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett forskningsfält tar form</p><p>Forskare samlades för att undersöka hur maskiner skulle kunna visa intelligens.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> AI tog form som forskningsfält.</p><ul><li><strong>ChatGPT lanserades:</strong> ChatGPT kom 2022.</li><li><strong>AI tog form som forskningsfält:</strong> Mötet i Dartmouth brukar räknas som starten för AI som eget ämne.</li><li><strong>Deep Blue vann mot Kasparov:</strong> Schackmatchen spelades 1997.</li></ul></div>",
+    "ledtrad": "<p>Tänk på när forskare började samla arbetet under ett gemensamt namn.</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "begrepp"
+    ],
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "alternativ",
+    "tolerans": null,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": null,
+    "visaAlternativ": true,
+    "alternativ": [
+      {
+        "txt": "ChatGPT lanserades",
+        "ratt": false,
+        "kommentar": "ChatGPT kom 2022."
+      },
+      {
+        "txt": "AI tog form som forskningsfält",
+        "ratt": true,
+        "kommentar": "Mötet i Dartmouth brukar räknas som starten för AI som eget ämne."
+      },
+      {
+        "txt": "Deep Blue vann mot Kasparov",
+        "ratt": false,
+        "kommentar": "Schackmatchen spelades 1997."
+      }
+    ]
+  },
+  {
+    "id": "0.70",
+    "kap": 1,
+    "omr": "historia",
+    "familj": "Idéer och genombrott",
+    "t": "<p>En läkare skriver regler som kopplar symtom till möjliga diagnoser. Ett program följer reglerna. Vad är det ett exempel på?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kunskap från en expert</p><p>Läkarens kunskap finns i regler som programmet följer.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ett expertsystem.</p><ul><li><strong>Ett system som lär sig genom självspel:</strong> Här finns varken spel eller motståndare.</li><li><strong>Ett program som hittar grupper i data:</strong> Läkaren har redan angett reglerna.</li><li><strong>Ett expertsystem:</strong> En regel kan till exempel börja med ”om patienten har feber”.</li></ul></div>",
+    "ledtrad": "<p>Vem har bestämt reglerna?</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "begrepp"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "alternativ",
+    "tolerans": null,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": null,
+    "visaAlternativ": true,
+    "alternativ": [
+      {
+        "txt": "Ett system som lär sig genom självspel",
+        "ratt": false,
+        "kommentar": "Här finns varken spel eller motståndare."
+      },
+      {
+        "txt": "Ett program som hittar grupper i data",
+        "ratt": false,
+        "kommentar": "Läkaren har redan angett reglerna."
+      },
+      {
+        "txt": "Ett expertsystem",
+        "ratt": true,
+        "kommentar": "En regel kan till exempel börja med ”om patienten har feber”."
+      }
+    ]
+  },
+  {
+    "id": "0.71",
+    "kap": 1,
+    "omr": "historia",
+    "familj": "Idéer och genombrott",
+    "t": "<p>Vad kunde en tidig perceptron lära sig av märkta exempel?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lärande från exempel</p><p>Genom att ändra vikter kunde den lära sig en enkel gräns mellan två grupper.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Att skilja två klasser åt.</p><ul><li><strong>Att föra fria samtal:</strong> En enkel perceptron väljer en klass.</li><li><strong>Att översätta hela romaner:</strong> Den modellen tränades för enklare beslut.</li><li><strong>Att skilja två klasser åt:</strong> En bild kan till exempel hamna i klassen ”streck” eller ”inget streck”.</li></ul></div>",
+    "ledtrad": "<p>Tänk på bilder märkta med ja eller nej.</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "begrepp"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "alternativ",
+    "tolerans": null,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": null,
+    "visaAlternativ": true,
+    "alternativ": [
+      {
+        "txt": "Att föra fria samtal",
+        "ratt": false,
+        "kommentar": "En enkel perceptron väljer en klass."
+      },
+      {
+        "txt": "Att översätta hela romaner",
+        "ratt": false,
+        "kommentar": "Den modellen tränades för enklare beslut."
+      },
+      {
+        "txt": "Att skilja två klasser åt",
+        "ratt": true,
+        "kommentar": "En bild kan till exempel hamna i klassen ”streck” eller ”inget streck”."
+      }
+    ]
+  },
+  {
+    "id": "0.72",
+    "kap": 1,
+    "omr": "historia",
+    "familj": "Idéer och genombrott",
+    "t": "<p>Vad menar man med en AI-vinter?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">När förväntningarna brister</p><p>När framstegen uteblev drog finansiärer ned på stödet och intresset minskade.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En period med minskat stöd för AI.</p><ul><li><strong>En period med minskat stöd för AI:</strong> Flera sådana perioder har förekommit i AI:s historia.</li><li><strong>En period då AI får mer pengar:</strong> Mer pengar betyder att stödet ökar.</li><li><strong>Ett försök att kyla datorer:</strong> Uttrycket beskriver intresset för forskning.</li></ul></div>",
+    "ledtrad": "<p>Vad kan hända med stödet när resultaten dröjer?</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "begrepp"
+    ],
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "alternativ",
+    "tolerans": null,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": null,
+    "visaAlternativ": true,
+    "alternativ": [
+      {
+        "txt": "En period med minskat stöd för AI",
+        "ratt": true,
+        "kommentar": "Flera sådana perioder har förekommit i AI:s historia."
+      },
+      {
+        "txt": "En period då AI får mer pengar",
+        "ratt": false,
+        "kommentar": "Mer pengar betyder att stödet ökar."
+      },
+      {
+        "txt": "Ett försök att kyla datorer",
+        "ratt": false,
+        "kommentar": "Uttrycket beskriver intresset för forskning."
+      }
+    ]
+  },
+  {
+    "id": "0.73",
+    "kap": 1,
+    "omr": "historia",
+    "familj": "Idéer och genombrott",
+    "t": "<p>Vilket spel vann Deep Blue mot Garri Kasparov 1997?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Matchen mot Kasparov</p><p>Kasparov var världsmästare i schack när han mötte Deep Blue.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Schack.</p><ul><li><strong>Jeopardy:</strong> Watson tävlade i Jeopardy.</li><li><strong>Schack:</strong> Deep Blue jämförde många möjliga drag på schackbrädet.</li><li><strong>Go:</strong> AlphaGo spelade Go.</li></ul></div>",
+    "ledtrad": "<p>På brädet finns bland annat torn och löpare.</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "begrepp"
+    ],
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "alternativ",
+    "tolerans": null,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": null,
+    "visaAlternativ": true,
+    "alternativ": [
+      {
+        "txt": "Jeopardy",
+        "ratt": false,
+        "kommentar": "Watson tävlade i Jeopardy."
+      },
+      {
+        "txt": "Schack",
+        "ratt": true,
+        "kommentar": "Deep Blue jämförde många möjliga drag på schackbrädet."
+      },
+      {
+        "txt": "Go",
+        "ratt": false,
+        "kommentar": "AlphaGo spelade Go."
+      }
+    ]
+  },
+  {
+    "id": "0.74",
+    "kap": 1,
+    "omr": "historia",
+    "familj": "Idéer och genombrott",
+    "t": "<p>Watson vann Jeopardy 2011. Vad behövde datorn göra?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Frågesport</p><p>Watson behövde tolka ledtrådar i språk och hitta passande svar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tolka ledtrådar och svara.</p><ul><li><strong>Sortera fotografier:</strong> Jeopardy är en frågesport.</li><li><strong>Tolka ledtrådar och svara:</strong> Ledtråden kan innehålla ord som har flera betydelser.</li><li><strong>Välja schackdrag:</strong> Det var Deep Blues uppgift.</li></ul></div>",
+    "ledtrad": "<p>Vad får en deltagare i Jeopardy höra?</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "begrepp"
+    ],
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "alternativ",
+    "tolerans": null,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": null,
+    "visaAlternativ": true,
+    "alternativ": [
+      {
+        "txt": "Sortera fotografier",
+        "ratt": false,
+        "kommentar": "Jeopardy är en frågesport."
+      },
+      {
+        "txt": "Tolka ledtrådar och svara",
+        "ratt": true,
+        "kommentar": "Ledtråden kan innehålla ord som har flera betydelser."
+      },
+      {
+        "txt": "Välja schackdrag",
+        "ratt": false,
+        "kommentar": "Det var Deep Blues uppgift."
+      }
+    ]
+  },
+  {
+    "id": "0.75",
+    "kap": 1,
+    "omr": "historia",
+    "familj": "Idéer och genombrott",
+    "t": "<p>Vad var AlexNet särskilt bra på i tävlingen ImageNet 2012?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bilder med etiketter</p><p>Nätverket lärde sig att känna igen vad bilder föreställde.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Klassificera bilder.</p><ul><li><strong>Spela Go:</strong> Det gjorde AlphaGo.</li><li><strong>Skriva chattmeddelanden:</strong> AlexNet fick bilder som indata.</li><li><strong>Klassificera bilder:</strong> Ett foto av en hund kunde till exempel få en etikett för rätt hundras.</li></ul></div>",
+    "ledtrad": "<p>Vilken sorts data finns i ImageNet?</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "begrepp"
+    ],
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "alternativ",
+    "tolerans": null,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": null,
+    "visaAlternativ": true,
+    "alternativ": [
+      {
+        "txt": "Spela Go",
+        "ratt": false,
+        "kommentar": "Det gjorde AlphaGo."
+      },
+      {
+        "txt": "Skriva chattmeddelanden",
+        "ratt": false,
+        "kommentar": "AlexNet fick bilder som indata."
+      },
+      {
+        "txt": "Klassificera bilder",
+        "ratt": true,
+        "kommentar": "Ett foto av en hund kunde till exempel få en etikett för rätt hundras."
+      }
+    ]
+  },
+  {
+    "id": "0.76",
+    "kap": 1,
+    "omr": "historia",
+    "familj": "Händelser på tidslinjen",
+    "t": "<p>Vilken händelse kommer först på AI-tidslinjen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Börja på 1950-talet</p><p>Turing beskrev sitt test 1950. Dartmouthmötet hölls 1956 och Deep Blue vann 1997.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Turing föreslår sitt test.</p><ul><li><strong>Turing föreslår sitt test:</strong> År 1950 ligger längst till vänster av de tre årtalen.</li><li><strong>Forskarna möts i Dartmouth:</strong> Mötet kom sex år efter Turings artikel.</li><li><strong>Deep Blue vinner mot Kasparov:</strong> Matchen spelades på 1990-talet.</li></ul></div>",
+    "ledtrad": "<p>En av händelserna inträffade före mötet i Dartmouth.</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "begrepp"
+    ],
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "alternativ",
+    "tolerans": null,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": null,
+    "visaAlternativ": true,
+    "alternativ": [
+      {
+        "txt": "Turing föreslår sitt test",
+        "ratt": true,
+        "kommentar": "År 1950 ligger längst till vänster av de tre årtalen."
+      },
+      {
+        "txt": "Forskarna möts i Dartmouth",
+        "ratt": false,
+        "kommentar": "Mötet kom sex år efter Turings artikel."
+      },
+      {
+        "txt": "Deep Blue vinner mot Kasparov",
+        "ratt": false,
+        "kommentar": "Matchen spelades på 1990-talet."
+      }
+    ]
+  },
+  {
+    "id": "0.77",
+    "kap": 1,
+    "omr": "historia",
+    "familj": "Händelser på tidslinjen",
+    "t": "<p>På tidslinjen ligger Deep Blues seger 1997 till vänster och AlexNets seger 2012 till höger. Vilket kort passar mellan dem?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mellan två årtal</p><p>Watson vann 2011, året före AlexNet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Watson vinner Jeopardy.</p><ul><li><strong>Watson vinner Jeopardy:</strong> På tidslinjen hamnar 2011 mellan 1997 och 2012.</li><li><strong>AlphaGo besegrar Lee Sedol:</strong> Matchen spelades 2016.</li><li><strong>Turing föreslår sitt test:</strong> Testet beskrevs 1950.</li></ul></div>",
+    "ledtrad": "<p>Leta efter en händelse under 2000-talets första tolv år.</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "begrepp"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "alternativ",
+    "tolerans": null,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": null,
+    "visaAlternativ": true,
+    "alternativ": [
+      {
+        "txt": "Watson vinner Jeopardy",
+        "ratt": true,
+        "kommentar": "På tidslinjen hamnar 2011 mellan 1997 och 2012."
+      },
+      {
+        "txt": "AlphaGo besegrar Lee Sedol",
+        "ratt": false,
+        "kommentar": "Matchen spelades 2016."
+      },
+      {
+        "txt": "Turing föreslår sitt test",
+        "ratt": false,
+        "kommentar": "Testet beskrevs 1950."
+      }
+    ]
+  },
+  {
+    "id": "0.78",
+    "kap": 1,
+    "omr": "historia",
+    "familj": "Händelser på tidslinjen",
+    "t": "<p>Vilken händelse inträffade efter AlexNets seger 2012 men före lanseringen av ChatGPT 2022?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Efter bildigenkänningens genombrott</p><p>AlphaGo slog Lee Sedol i Go 2016.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> AlphaGo besegrar Lee Sedol.</p><ul><li><strong>Watson vinner Jeopardy:</strong> Watson vann 2011.</li><li><strong>AlphaGo besegrar Lee Sedol:</strong> Matchen hör hemma fyra år efter AlexNets seger.</li><li><strong>Dartmouthmötet hålls:</strong> Mötet hölls redan 1956.</li></ul></div>",
+    "ledtrad": "<p>Tänk på matchen mot Lee Sedol.</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "begrepp"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "alternativ",
+    "tolerans": null,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": null,
+    "visaAlternativ": true,
+    "alternativ": [
+      {
+        "txt": "Watson vinner Jeopardy",
+        "ratt": false,
+        "kommentar": "Watson vann 2011."
+      },
+      {
+        "txt": "AlphaGo besegrar Lee Sedol",
+        "ratt": true,
+        "kommentar": "Matchen hör hemma fyra år efter AlexNets seger."
+      },
+      {
+        "txt": "Dartmouthmötet hålls",
+        "ratt": false,
+        "kommentar": "Mötet hölls redan 1956."
+      }
+    ]
+  },
+  {
+    "id": "0.79",
+    "kap": 1,
+    "omr": "historia",
+    "familj": "Händelser på tidslinjen",
+    "t": "<p>Tre kort ska läggas i tidsordning. Vilket hamnar sist?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den senaste händelsen</p><p>ChatGPT lanserades 2022, efter båda spelmatcherna.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> ChatGPT lanseras.</p><ul><li><strong>Deep Blue vinner mot Kasparov:</strong> Matchen spelades 1997.</li><li><strong>AlphaGo vinner mot Lee Sedol:</strong> Matchen spelades 2016.</li><li><strong>ChatGPT lanseras:</strong> År 2022 ligger längst till höger.</li></ul></div>",
+    "ledtrad": "<p>Vilken tjänst kunde allmänheten börja chatta med 2022?</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "begrepp"
+    ],
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "alternativ",
+    "tolerans": null,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": null,
+    "visaAlternativ": true,
+    "alternativ": [
+      {
+        "txt": "Deep Blue vinner mot Kasparov",
+        "ratt": false,
+        "kommentar": "Matchen spelades 1997."
+      },
+      {
+        "txt": "AlphaGo vinner mot Lee Sedol",
+        "ratt": false,
+        "kommentar": "Matchen spelades 2016."
+      },
+      {
+        "txt": "ChatGPT lanseras",
+        "ratt": true,
+        "kommentar": "År 2022 ligger längst till höger."
+      }
+    ]
+  },
+  {
+    "id": "0.80",
+    "kap": 1,
+    "omr": "historia",
+    "familj": "Händelser på tidslinjen",
+    "t": "<p>Watson vann Jeopardy 2011. AlexNet vann bildtävlingen 2012. Hur många år skiljer årtalen åt?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två genombrott i följd</p><p>2012 − 2011 = 1. Watson vann året före AlexNet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1.</p></div>",
+    "ledtrad": "<p>Jämför de två årtalen.</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "procedur"
+    ],
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "tolerans": 0,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": 1
+  },
+  {
+    "id": "0.81",
+    "kap": 1,
+    "omr": "historia",
+    "familj": "Händelser på tidslinjen",
+    "t": "<p>Deep Blue vann i schack 1997 och AlphaGo vann mot Lee Sedol i Go 2016. Hur många år skiljer årtalen åt?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från schack till Go</p><p>Från 1997 till 2000 är det 3 år. Sedan är det 16 år till 2016. Det blir 19 år.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 19.</p></div>",
+    "ledtrad": "<p>Räkna först fram till år 2000.</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "procedur"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "tolerans": 0,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": 19
+  },
+  {
+    "id": "0.82",
+    "kap": 1,
+    "omr": "historia",
+    "familj": "Händelser på tidslinjen",
+    "t": "<p>Du har lagt fyra kort från äldst till nyast. Ordningen är Deep Blue, AlexNet, Watson, AlphaGo. Vilka två kort behöver byta plats?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Granska grannarna</p><p>Rätt ordning är Deep Blue 1997, Watson 2011, AlexNet 2012 och AlphaGo 2016.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> AlexNet och Watson.</p><ul><li><strong>Watson och AlphaGo:</strong> AlphaGo ska stå sist.</li><li><strong>AlexNet och Watson:</strong> När de byter plats kommer 2011 före 2012.</li><li><strong>Deep Blue och AlexNet:</strong> Deep Blue ska stå först.</li></ul></div>",
+    "ledtrad": "<p>Jämför året för frågesporten med året för bildtävlingen.</p>",
+    "niva": "C",
+    "poang": "0/1/0",
+    "formaga": [
+      "begrepp"
+    ],
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "alternativ",
+    "tolerans": null,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": null,
+    "visaAlternativ": true,
+    "alternativ": [
+      {
+        "txt": "Watson och AlphaGo",
+        "ratt": false,
+        "kommentar": "AlphaGo ska stå sist."
+      },
+      {
+        "txt": "AlexNet och Watson",
+        "ratt": true,
+        "kommentar": "När de byter plats kommer 2011 före 2012."
+      },
+      {
+        "txt": "Deep Blue och AlexNet",
+        "ratt": false,
+        "kommentar": "Deep Blue ska stå först."
+      }
+    ]
+  },
+  {
+    "id": "0.83",
+    "kap": 1,
+    "omr": "ai_data",
+    "familj": "Digitala spår och exempel",
+    "t": "<p>Vilket digitalt spår kan en musiktjänst spara när du lyssnar på en låt?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vad kan appen registrera?</p><p>När du trycker på paus kan tjänsten spara tidpunkten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> När du pausar låten.</p><ul><li><strong>Varför du tänker på en vän:</strong> Tjänsten får ingen förklaring till dina tankar.</li><li><strong>När du pausar låten:</strong> En tryckning på paus är en händelse i appen.</li><li><strong>Vilken rad du gillar mest utan att visa det:</strong> En tanke registreras inte av uppspelningen.</li></ul></div>",
+    "ledtrad": "<p>Vilken handling sker i appen?</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "begrepp"
+    ],
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "alternativ",
+    "tolerans": null,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": null,
+    "visaAlternativ": true,
+    "alternativ": [
+      {
+        "txt": "Varför du tänker på en vän",
+        "ratt": false,
+        "kommentar": "Tjänsten får ingen förklaring till dina tankar."
+      },
+      {
+        "txt": "När du pausar låten",
+        "ratt": true,
+        "kommentar": "En tryckning på paus är en händelse i appen."
+      },
+      {
+        "txt": "Vilken rad du gillar mest utan att visa det",
+        "ratt": false,
+        "kommentar": "En tanke registreras inte av uppspelningen."
+      }
+    ]
+  },
+  {
+    "id": "0.84",
+    "kap": 1,
+    "omr": "ai_data",
+    "familj": "Digitala spår och exempel",
+    "t": "<p>En karta sparar mobilens position varje minut. Vad kan man läsa ut ur positionerna?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Platser över tid</p><p>Punkterna visar var mobilen befann sig vid olika tidpunkter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär vilken väg mobilen tog.</p><ul><li><strong>Varför resan gjordes:</strong> En plats avslöjar inte syftet med resan.</li><li><strong>Vad ägaren sa under resan:</strong> Positionerna innehåller inget ljud.</li><li><strong>Ungefär vilken väg mobilen tog:</strong> Platserna mellan två mätningar kan vara osäkra.</li></ul></div>",
+    "ledtrad": "<p>Vilken information innehåller en position?</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "begrepp"
+    ],
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "alternativ",
+    "tolerans": null,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": null,
+    "visaAlternativ": true,
+    "alternativ": [
+      {
+        "txt": "Varför resan gjordes",
+        "ratt": false,
+        "kommentar": "En plats avslöjar inte syftet med resan."
+      },
+      {
+        "txt": "Vad ägaren sa under resan",
+        "ratt": false,
+        "kommentar": "Positionerna innehåller inget ljud."
+      },
+      {
+        "txt": "Ungefär vilken väg mobilen tog",
+        "ratt": true,
+        "kommentar": "Platserna mellan två mätningar kan vara osäkra."
+      }
+    ]
+  },
+  {
+    "id": "0.85",
+    "kap": 1,
+    "omr": "ai_data",
+    "familj": "Digitala spår och exempel",
+    "t": "<p>En filmapp registrerar att du har sett klart en film. Vad vet appen säkert från den uppgiften?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skilj observation från gissning</p><p>Loggen visar att uppspelningen nådde slutet. Vad du tyckte är en tolkning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Filmen spelades till slutet.</p><ul><li><strong>Filmen spelades till slutet:</strong> Du kan ha lämnat rummet medan filmen fortsatte.</li><li><strong>Du gillade filmen:</strong> Man kan se klart en film man ogillar.</li><li><strong>Du vill se uppföljaren:</strong> Det kräver mer information.</li></ul></div>",
+    "ledtrad": "<p>Vad står faktiskt i loggen?</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "begrepp"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "alternativ",
+    "tolerans": null,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": null,
+    "visaAlternativ": true,
+    "alternativ": [
+      {
+        "txt": "Filmen spelades till slutet",
+        "ratt": true,
+        "kommentar": "Du kan ha lämnat rummet medan filmen fortsatte."
+      },
+      {
+        "txt": "Du gillade filmen",
+        "ratt": false,
+        "kommentar": "Man kan se klart en film man ogillar."
+      },
+      {
+        "txt": "Du vill se uppföljaren",
+        "ratt": false,
+        "kommentar": "Det kräver mer information."
+      }
+    ]
+  },
+  {
+    "id": "0.86",
+    "kap": 1,
+    "omr": "ai_data",
+    "familj": "Digitala spår och exempel",
+    "t": "<p>En elev tränar en modell på foton av hundar och katter. Vad är etiketten till ett foto?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Svaret som hör till bilden</p><p>Etiketten talar om vilket djur bilden visar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ordet hund eller katt.</p><ul><li><strong>Ordet hund eller katt:</strong> På ett foto av en katt blir rätt etikett ”katt”.</li><li><strong>Filens storlek:</strong> Storleken anger hur mycket plats filen tar.</li><li><strong>Kamerans pris:</strong> Priset säger inget om djuret.</li></ul></div>",
+    "ledtrad": "<p>Vad ska modellen lära sig att säga om fotot?</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "begrepp"
+    ],
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "alternativ",
+    "tolerans": null,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": null,
+    "visaAlternativ": true,
+    "alternativ": [
+      {
+        "txt": "Ordet hund eller katt",
+        "ratt": true,
+        "kommentar": "På ett foto av en katt blir rätt etikett ”katt”."
+      },
+      {
+        "txt": "Filens storlek",
+        "ratt": false,
+        "kommentar": "Storleken anger hur mycket plats filen tar."
+      },
+      {
+        "txt": "Kamerans pris",
+        "ratt": false,
+        "kommentar": "Priset säger inget om djuret."
+      }
+    ]
+  },
+  {
+    "id": "0.87",
+    "kap": 1,
+    "omr": "ai_data",
+    "familj": "Digitala spår och exempel",
+    "t": "<p>Ett skräppostfilter tränas på gamla mejl. Vilka mejl passar bäst för att testa hur filtret fungerar på nya meddelanden?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett separat test</p><p>Med nya mejl och känt facit kan du kontrollera hur ofta filtret gissar rätt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nya mejl med känt facit.</p><ul><li><strong>Bara mejl som filtret redan klarat:</strong> Då saknas alla fall där filtret gjorde fel.</li><li><strong>Nya mejl med känt facit:</strong> Då prövas filtret på andra exempel än dem som användes för träningen.</li><li><strong>Kopior av träningsmejlen:</strong> Filtret har redan sett innehållet.</li></ul></div>",
+    "ledtrad": "<p>Vilka mejl har filtret aldrig sett?</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "begrepp"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "alternativ",
+    "tolerans": null,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": null,
+    "visaAlternativ": true,
+    "alternativ": [
+      {
+        "txt": "Bara mejl som filtret redan klarat",
+        "ratt": false,
+        "kommentar": "Då saknas alla fall där filtret gjorde fel."
+      },
+      {
+        "txt": "Nya mejl med känt facit",
+        "ratt": true,
+        "kommentar": "Då prövas filtret på andra exempel än dem som användes för träningen."
+      },
+      {
+        "txt": "Kopior av träningsmejlen",
+        "ratt": false,
+        "kommentar": "Filtret har redan sett innehållet."
+      }
+    ]
+  },
+  {
+    "id": "0.88",
+    "kap": 1,
+    "omr": "ai_data",
+    "familj": "Digitala spår och exempel",
+    "t": "<p>I en liten språkmodell följs ”god” av ”morgon” sex gånger, ”natt” tre gånger och ”jul” en gång. Modellen väljer det vanligaste nästa ordet. Vilket blir det?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför antalen</p><p>Sex är fler än tre och en. Därför väljer modellen morgon.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> morgon.</p><ul><li><strong>natt:</strong> Natt förekommer tre gånger.</li><li><strong>jul:</strong> Jul förekommer en gång.</li><li><strong>morgon:</strong> Ordet står efter ”god” i sex av tio fall.</li></ul></div>",
+    "ledtrad": "<p>Vilket ord har flest träffar?</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "begrepp"
+    ],
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "alternativ",
+    "tolerans": null,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": null,
+    "visaAlternativ": true,
+    "alternativ": [
+      {
+        "txt": "natt",
+        "ratt": false,
+        "kommentar": "Natt förekommer tre gånger."
+      },
+      {
+        "txt": "jul",
+        "ratt": false,
+        "kommentar": "Jul förekommer en gång."
+      },
+      {
+        "txt": "morgon",
+        "ratt": true,
+        "kommentar": "Ordet står efter ”god” i sex av tio fall."
+      }
+    ]
+  },
+  {
+    "id": "0.89",
+    "kap": 1,
+    "omr": "ai_data",
+    "familj": "Digitala spår och exempel",
+    "t": "<p>I en text står det ”jag cyklar” 4 gånger, ”jag går” 5 gånger och ”jag springer” 1 gång. Det är alla meningar som börjar med ”jag”. I hur många procent av dem kommer ”går” direkt efter ”jag”?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nästa ord</p><p>Det är 4 + 5 + 1 = 10 meningar. I 5 av 10 kommer ”går” direkt efter ”jag”. Det är 50 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 50 %.</p></div>",
+    "ledtrad": "<p>Räkna först hur många meningar det finns totalt.</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "procedur"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "tolerans": 0,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": 50,
+    "svarEnhet": "%"
+  },
+  {
+    "id": "0.90",
+    "kap": 1,
+    "omr": "ai_data",
+    "familj": "Digitala spår och exempel",
+    "t": "<p>En språkmodell tränas bara på recept. Den ska sedan föreslå nästa ord i en fotbollsartikel. Vad skulle göra träningsmaterialet mer användbart?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Matcha texten med uppgiften</p><p>Fotbollsartiklar innehåller ord och uttryck som modellen ska kunna föreslå.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lägg till fotbollsartiklar.</p><ul><li><strong>Lägg till fotbollsartiklar:</strong> Modellen får då fler exempel från samma ämne som artikeln.</li><li><strong>Kopiera varje recept tio gånger:</strong> Kopior ger samma uttryck igen.</li><li><strong>Sortera recepten efter längd:</strong> Innehållet handlar fortfarande om mat.</li></ul></div>",
+    "ledtrad": "<p>Var ser man ofta ord som hörna och straffspark?</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "begrepp"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "alternativ",
+    "tolerans": null,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": null,
+    "visaAlternativ": true,
+    "alternativ": [
+      {
+        "txt": "Lägg till fotbollsartiklar",
+        "ratt": true,
+        "kommentar": "Modellen får då fler exempel från samma ämne som artikeln."
+      },
+      {
+        "txt": "Kopiera varje recept tio gånger",
+        "ratt": false,
+        "kommentar": "Kopior ger samma uttryck igen."
+      },
+      {
+        "txt": "Sortera recepten efter längd",
+        "ratt": false,
+        "kommentar": "Innehållet handlar fortfarande om mat."
+      }
+    ]
+  },
+  {
+    "id": "0.91",
+    "kap": 1,
+    "omr": "ai_data",
+    "familj": "Bias och rättvisa",
+    "t": "<p>Ett företag har tidigare nästan bara anställt män. En modell lär sig att efterlikna de gamla besluten. Vilken risk finns?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mönster i äldre beslut</p><p>Om tidigare beslut var sneda kan modellen föra samma skevhet vidare. Det kallas bias.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Modellen kan missgynna kvinnor.</p><ul><li><strong>Modellen kan bara bedöma män:</strong> Den kan ge svar för andra sökande även om svaren är osäkra.</li><li><strong>Modellen kan missgynna kvinnor:</strong> Tidigare anställningar visar vilka som fick jobb, vilket kan skilja sig från vilka som var mest lämpade.</li><li><strong>Alla får automatiskt samma chans:</strong> Modellen lär sig av tidigare beslut, även orättvisa sådana.</li></ul></div>",
+    "ledtrad": "<p>Vilka beslut får modellen se flest exempel på?</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "begrepp"
+    ],
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "alternativ",
+    "tolerans": null,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": null,
+    "visaAlternativ": true,
+    "alternativ": [
+      {
+        "txt": "Modellen kan bara bedöma män",
+        "ratt": false,
+        "kommentar": "Den kan ge svar för andra sökande även om svaren är osäkra."
+      },
+      {
+        "txt": "Modellen kan missgynna kvinnor",
+        "ratt": true,
+        "kommentar": "Tidigare anställningar visar vilka som fick jobb, vilket kan skilja sig från vilka som var mest lämpade."
+      },
+      {
+        "txt": "Alla får automatiskt samma chans",
+        "ratt": false,
+        "kommentar": "Modellen lär sig av tidigare beslut, även orättvisa sådana."
+      }
+    ]
+  },
+  {
+    "id": "0.92",
+    "kap": 1,
+    "omr": "ai_data",
+    "familj": "Bias och rättvisa",
+    "t": "<p>I Bias-labbet vill du testa om kön påverkar en rekommendation. Vad ska skilja de två ansökningarna åt i testet?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ändra en sak i taget</p><p>När meriterna är identiska kan ett ändrat svar kopplas till den enda uppgift som ändrades.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bara kön.</p><ul><li><strong>Bara utbildning:</strong> Då testar du utbildningens betydelse.</li><li><strong>Bara kön:</strong> Det här sättet att jämföra två ansökningar kallas tvillingtest.</li><li><strong>Både kön och erfarenhet:</strong> Då kan skillnaden också bero på erfarenhet.</li></ul></div>",
+    "ledtrad": "<p>Vilka uppgifter måste vara lika för att jämförelsen ska bli rättvis?</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "begrepp"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "alternativ",
+    "tolerans": null,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": null,
+    "visaAlternativ": true,
+    "alternativ": [
+      {
+        "txt": "Bara utbildning",
+        "ratt": false,
+        "kommentar": "Då testar du utbildningens betydelse."
+      },
+      {
+        "txt": "Bara kön",
+        "ratt": true,
+        "kommentar": "Det här sättet att jämföra två ansökningar kallas tvillingtest."
+      },
+      {
+        "txt": "Både kön och erfarenhet",
+        "ratt": false,
+        "kommentar": "Då kan skillnaden också bero på erfarenhet."
+      }
+    ]
+  },
+  {
+    "id": "0.93",
+    "kap": 1,
+    "omr": "ai_data",
+    "familj": "Bias och rättvisa",
+    "t": "<p>En modell ger två olika svar på samma ansökan när bara könet ändras. Vad visar testet?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför samma meriter</p><p>I det här fallet påverkar uppgiften om kön modellens beslut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kön påverkade svaret i detta fall.</p><ul><li><strong>Utbildningen avgjorde skillnaden:</strong> Utbildningen var densamma.</li><li><strong>Alla beslut är fel:</strong> Ett test kan inte avgöra hur alla andra ansökningar bedöms.</li><li><strong>Kön påverkade svaret i detta fall:</strong> Nästa steg kan vara att upprepa testet med andra meriter.</li></ul></div>",
+    "ledtrad": "<p>Vilken uppgift ändrades mellan försöken?</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "begrepp"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "alternativ",
+    "tolerans": null,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": null,
+    "visaAlternativ": true,
+    "alternativ": [
+      {
+        "txt": "Utbildningen avgjorde skillnaden",
+        "ratt": false,
+        "kommentar": "Utbildningen var densamma."
+      },
+      {
+        "txt": "Alla beslut är fel",
+        "ratt": false,
+        "kommentar": "Ett test kan inte avgöra hur alla andra ansökningar bedöms."
+      },
+      {
+        "txt": "Kön påverkade svaret i detta fall",
+        "ratt": true,
+        "kommentar": "Nästa steg kan vara att upprepa testet med andra meriter."
+      }
+    ]
+  },
+  {
+    "id": "0.94",
+    "kap": 1,
+    "omr": "ai_data",
+    "familj": "Bias och rättvisa",
+    "t": "<p>Ett företag tar bort kön ur ansökningarna. Modellen ger ändå lägre poäng för uppehåll i arbetslivet. Sådana uppehåll är vanligare i en av grupperna. Vad kan hända?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En indirekt effekt</p><p>En regel om uppehåll kan slå olika hårt mot grupperna även när kön inte anges.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Gruppen med fler uppehåll kan missgynnas.</p><ul><li><strong>Gruppen med fler uppehåll kan missgynnas:</strong> Jämför gärna två likvärdiga ansökningar med och utan uppehåll.</li><li><strong>Båda grupperna får alltid samma resultat:</strong> Grupperna har olika många uppehåll.</li><li><strong>Modellen kan inte längre ge poäng:</strong> Den kan fortfarande använda uppgifter om arbetslivet.</li></ul></div>",
+    "ledtrad": "<p>Vem får oftast poängavdrag?</p>",
+    "niva": "C",
+    "poang": "0/1/0",
+    "formaga": [
+      "begrepp"
+    ],
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "alternativ",
+    "tolerans": null,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": null,
+    "visaAlternativ": true,
+    "alternativ": [
+      {
+        "txt": "Gruppen med fler uppehåll kan missgynnas",
+        "ratt": true,
+        "kommentar": "Jämför gärna två likvärdiga ansökningar med och utan uppehåll."
+      },
+      {
+        "txt": "Båda grupperna får alltid samma resultat",
+        "ratt": false,
+        "kommentar": "Grupperna har olika många uppehåll."
+      },
+      {
+        "txt": "Modellen kan inte längre ge poäng",
+        "ratt": false,
+        "kommentar": "Den kan fortfarande använda uppgifter om arbetslivet."
+      }
+    ]
+  },
+  {
+    "id": "0.95",
+    "kap": 1,
+    "omr": "ai_data",
+    "familj": "Bias och rättvisa",
+    "t": "<p>Ett rekryteringsverktyg rekommenderar 8 av 10 sökande i en grupp. Hur många procent rekommenderas?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från antal till andel</p><p>8 av 10 är 80 av 100, alltså 80 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 80 %.</p></div>",
+    "ledtrad": "<p>En av tio motsvarar tio procent.</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "procedur"
+    ],
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "tolerans": 0,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": 80,
+    "svarEnhet": "%"
+  },
+  {
+    "id": "0.96",
+    "kap": 1,
+    "omr": "ai_data",
+    "familj": "Bias och rättvisa",
+    "t": "<p>I grupp 1 går 6 av 10 vidare till intervju. I grupp 2 går 4 av 10 vidare. Hur många procentenheter högre är andelen i grupp 1?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför andelarna</p><p>Andelarna är 60 % och 40 %. Skillnaden är 60 − 40 = 20 procentenheter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20.</p></div>",
+    "ledtrad": "<p>Skriv båda andelarna i procent först.</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "procedur"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "tolerans": 0,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": 20
+  },
+  {
+    "id": "0.97",
+    "kap": 1,
+    "omr": "ai_data",
+    "familj": "Bias och rättvisa",
+    "t": "<p>Av 20 sökande i grupp 1 går 8 vidare. Av 10 sökande i grupp 2 går 5 vidare. Vilken grupp har högst andel som går vidare?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grupperna är olika stora</p><p>8 av 20 är 40 %. I grupp 2 går 5 av 10 vidare, alltså 50 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Grupp 2.</p><ul><li><strong>Grupp 1:</strong> Fler personer gick vidare där, men gruppen var dubbelt så stor.</li><li><strong>Andelarna är lika:</strong> 4 av 10 är mindre än 5 av 10.</li><li><strong>Grupp 2:</strong> Fem av tio är en större andel än fyra av tio.</li></ul></div>",
+    "ledtrad": "<p>Jämför hur många av tio som går vidare i varje grupp.</p>",
+    "niva": "C",
+    "poang": "0/1/0",
+    "formaga": [
+      "begrepp"
+    ],
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "alternativ",
+    "tolerans": null,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": null,
+    "visaAlternativ": true,
+    "alternativ": [
+      {
+        "txt": "Grupp 1",
+        "ratt": false,
+        "kommentar": "Fler personer gick vidare där, men gruppen var dubbelt så stor."
+      },
+      {
+        "txt": "Andelarna är lika",
+        "ratt": false,
+        "kommentar": "4 av 10 är mindre än 5 av 10."
+      },
+      {
+        "txt": "Grupp 2",
+        "ratt": true,
+        "kommentar": "Fem av tio är en större andel än fyra av tio."
+      }
+    ]
+  },
+  {
+    "id": "0.113",
+    "kap": 1,
+    "omr": "historia",
+    "familj": "Händelser på tidslinjen",
+    "t": "<p>Du har tre kort på tidslinjen. De visar Turings test 1950, Dartmouthmötet 1956 och Deep Blues seger 1997. Hur många av korten ska ligga till vänster om år 1960 om de äldsta ligger först?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Före 1960</p><p>Både 1950 och 1956 kommer före 1960. År 1997 ligger till höger.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div>",
+    "ledtrad": "<p>Jämför varje årtal med 1960.</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "procedur"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "tolerans": 0,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": 2
+  },
+  {
+    "id": "0.114",
+    "kap": 1,
+    "omr": "ai_data",
+    "familj": "Bias och rättvisa",
+    "t": "<p>I ett test skickar du in 10 par ansökningar. Inom varje par skiljer sig bara namnet. I 7 par får båda samma besked. I hur många par får de olika besked?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför beskeden</p><p>10 − 7 = 3 par får olika besked. Undersök de tre paren närmare för att förstå skillnaden.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3.</p></div>",
+    "ledtrad": "<p>Räkna par, inte enskilda ansökningar.</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "procedur"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "tolerans": 0,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": 3
+  },
+  {
     "id": "0.01",
     "kap": 2,
     "omr": "agenter_miljoer",
@@ -8453,6 +9648,424 @@ window.BANKAI = [
       "b",
       "c"
     ]
+  },
+  {
+    "id": "0.98",
+    "kap": 2,
+    "omr": "grafer_trad",
+    "familj": "Noder, kanter och vikter",
+    "t": "<p>Hur många noder finns i grafen?</p><svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Graf. A–B, B–C, C–D, D–E, E–F, F–A\" viewBox=\"0 0 300 174\" style=\"display:block;width:300px;max-width:100%;height:auto;margin:8px auto;background:#fff\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\"><line x1=\"30\" y1=\"87\" x2=\"109\" y2=\"26\" stroke=\"#405570\" stroke-width=\"2\"/><line x1=\"109\" y1=\"26\" x2=\"191\" y2=\"26\" stroke=\"#405570\" stroke-width=\"2\"/><line x1=\"191\" y1=\"26\" x2=\"270\" y2=\"87\" stroke=\"#405570\" stroke-width=\"2\"/><line x1=\"270\" y1=\"87\" x2=\"191\" y2=\"148\" stroke=\"#405570\" stroke-width=\"2\"/><line x1=\"191\" y1=\"148\" x2=\"109\" y2=\"148\" stroke=\"#405570\" stroke-width=\"2\"/><line x1=\"109\" y1=\"148\" x2=\"30\" y2=\"87\" stroke=\"#405570\" stroke-width=\"2\"/><circle cx=\"30\" cy=\"87\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"30\" y=\"92\" fill=\"#123046\">A</text><circle cx=\"109\" cy=\"26\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"109\" y=\"31\" fill=\"#123046\">B</text><circle cx=\"191\" cy=\"26\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"191\" y=\"31\" fill=\"#123046\">C</text><circle cx=\"270\" cy=\"87\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"270\" y=\"92\" fill=\"#123046\">D</text><circle cx=\"191\" cy=\"148\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"191\" y=\"153\" fill=\"#123046\">E</text><circle cx=\"109\" cy=\"148\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"109\" y=\"153\" fill=\"#123046\">F</text></svg>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna cirklarna</p><p>Noderna heter A, B, C, D, E och F.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6.</p></div>",
+    "ledtrad": "<p>Varje cirkel är en nod.</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "procedur"
+    ],
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "tolerans": 0,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": 6
+  },
+  {
+    "id": "0.99",
+    "kap": 2,
+    "omr": "grafer_trad",
+    "familj": "Noder, kanter och vikter",
+    "t": "<p>Hur många kanter har grafen?</p><svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Graf. A–B, B–C, C–D, D–E, E–F, F–A, B–E\" viewBox=\"0 0 300 174\" style=\"display:block;width:300px;max-width:100%;height:auto;margin:8px auto;background:#fff\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\"><line x1=\"30\" y1=\"87\" x2=\"109\" y2=\"26\" stroke=\"#405570\" stroke-width=\"2\"/><line x1=\"109\" y1=\"26\" x2=\"191\" y2=\"26\" stroke=\"#405570\" stroke-width=\"2\"/><line x1=\"191\" y1=\"26\" x2=\"270\" y2=\"87\" stroke=\"#405570\" stroke-width=\"2\"/><line x1=\"270\" y1=\"87\" x2=\"191\" y2=\"148\" stroke=\"#405570\" stroke-width=\"2\"/><line x1=\"191\" y1=\"148\" x2=\"109\" y2=\"148\" stroke=\"#405570\" stroke-width=\"2\"/><line x1=\"109\" y1=\"148\" x2=\"30\" y2=\"87\" stroke=\"#405570\" stroke-width=\"2\"/><line x1=\"109\" y1=\"26\" x2=\"191\" y2=\"148\" stroke=\"#405570\" stroke-width=\"2\"/><circle cx=\"30\" cy=\"87\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"30\" y=\"92\" fill=\"#123046\">A</text><circle cx=\"109\" cy=\"26\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"109\" y=\"31\" fill=\"#123046\">B</text><circle cx=\"191\" cy=\"26\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"191\" y=\"31\" fill=\"#123046\">C</text><circle cx=\"270\" cy=\"87\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"270\" y=\"92\" fill=\"#123046\">D</text><circle cx=\"191\" cy=\"148\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"191\" y=\"153\" fill=\"#123046\">E</text><circle cx=\"109\" cy=\"148\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"109\" y=\"153\" fill=\"#123046\">F</text></svg>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Glöm inte mitten</p><p>Sex kanter går runt grafen och en går mellan B och E. Det blir sju.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7.</p></div>",
+    "ledtrad": "<p>Räkna strecken runt kanten först.</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "procedur"
+    ],
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "tolerans": 0,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": 7
+  },
+  {
+    "id": "0.100",
+    "kap": 2,
+    "omr": "grafer_trad",
+    "familj": "Noder, kanter och vikter",
+    "t": "<p>Hur många grannar har G?</p><svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Graf. A–B, B–C, C–D, D–E, E–F, F–A, B–G, C–G, E–G, F–G\" viewBox=\"0 0 300 174\" style=\"display:block;width:300px;max-width:100%;height:auto;margin:8px auto;background:#fff\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\"><line x1=\"30\" y1=\"87\" x2=\"109\" y2=\"26\" stroke=\"#405570\" stroke-width=\"2\"/><line x1=\"109\" y1=\"26\" x2=\"191\" y2=\"26\" stroke=\"#405570\" stroke-width=\"2\"/><line x1=\"191\" y1=\"26\" x2=\"270\" y2=\"87\" stroke=\"#405570\" stroke-width=\"2\"/><line x1=\"270\" y1=\"87\" x2=\"191\" y2=\"148\" stroke=\"#405570\" stroke-width=\"2\"/><line x1=\"191\" y1=\"148\" x2=\"109\" y2=\"148\" stroke=\"#405570\" stroke-width=\"2\"/><line x1=\"109\" y1=\"148\" x2=\"30\" y2=\"87\" stroke=\"#405570\" stroke-width=\"2\"/><line x1=\"109\" y1=\"26\" x2=\"150\" y2=\"87\" stroke=\"#405570\" stroke-width=\"2\"/><line x1=\"191\" y1=\"26\" x2=\"150\" y2=\"87\" stroke=\"#405570\" stroke-width=\"2\"/><line x1=\"191\" y1=\"148\" x2=\"150\" y2=\"87\" stroke=\"#405570\" stroke-width=\"2\"/><line x1=\"109\" y1=\"148\" x2=\"150\" y2=\"87\" stroke=\"#405570\" stroke-width=\"2\"/><circle cx=\"30\" cy=\"87\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"30\" y=\"92\" fill=\"#123046\">A</text><circle cx=\"109\" cy=\"26\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"109\" y=\"31\" fill=\"#123046\">B</text><circle cx=\"191\" cy=\"26\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"191\" y=\"31\" fill=\"#123046\">C</text><circle cx=\"270\" cy=\"87\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"270\" y=\"92\" fill=\"#123046\">D</text><circle cx=\"191\" cy=\"148\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"191\" y=\"153\" fill=\"#123046\">E</text><circle cx=\"109\" cy=\"148\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"109\" y=\"153\" fill=\"#123046\">F</text><circle cx=\"150\" cy=\"87\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"150\" y=\"92\" fill=\"#123046\">G</text></svg>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Direkt från G</p><p>G har en kant till var och en av B, C, E och F.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4.</p></div>",
+    "ledtrad": "<p>Följ varje kant från G ett steg.</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "procedur"
+    ],
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "tolerans": 0,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": 4
+  },
+  {
+    "id": "0.101",
+    "kap": 2,
+    "omr": "grafer_trad",
+    "familj": "Noder, kanter och vikter",
+    "t": "<p>Hur många kanter behöver du som minst följa från A till D?</p><svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Graf. A–B, B–C, C–D, D–E, E–F, F–A, A–G, D–G\" viewBox=\"0 0 300 174\" style=\"display:block;width:300px;max-width:100%;height:auto;margin:8px auto;background:#fff\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\"><line x1=\"30\" y1=\"87\" x2=\"109\" y2=\"26\" stroke=\"#405570\" stroke-width=\"2\"/><line x1=\"109\" y1=\"26\" x2=\"191\" y2=\"26\" stroke=\"#405570\" stroke-width=\"2\"/><line x1=\"191\" y1=\"26\" x2=\"270\" y2=\"87\" stroke=\"#405570\" stroke-width=\"2\"/><line x1=\"270\" y1=\"87\" x2=\"191\" y2=\"148\" stroke=\"#405570\" stroke-width=\"2\"/><line x1=\"191\" y1=\"148\" x2=\"109\" y2=\"148\" stroke=\"#405570\" stroke-width=\"2\"/><line x1=\"109\" y1=\"148\" x2=\"30\" y2=\"87\" stroke=\"#405570\" stroke-width=\"2\"/><line x1=\"30\" y1=\"87\" x2=\"150\" y2=\"87\" stroke=\"#405570\" stroke-width=\"2\"/><line x1=\"270\" y1=\"87\" x2=\"150\" y2=\"87\" stroke=\"#405570\" stroke-width=\"2\"/><circle cx=\"30\" cy=\"87\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"30\" y=\"92\" fill=\"#123046\">A</text><circle cx=\"109\" cy=\"26\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"109\" y=\"31\" fill=\"#123046\">B</text><circle cx=\"191\" cy=\"26\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"191\" y=\"31\" fill=\"#123046\">C</text><circle cx=\"270\" cy=\"87\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"270\" y=\"92\" fill=\"#123046\">D</text><circle cx=\"191\" cy=\"148\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"191\" y=\"153\" fill=\"#123046\">E</text><circle cx=\"109\" cy=\"148\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"109\" y=\"153\" fill=\"#123046\">F</text><circle cx=\"150\" cy=\"87\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"150\" y=\"92\" fill=\"#123046\">G</text></svg>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Via G</p><p>A–G–D har två kanter. Det finns ingen direkt kant från A till D.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div>",
+    "ledtrad": "<p>Prova vägen genom mitten.</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "procedur"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "tolerans": 0,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": 2
+  },
+  {
+    "id": "0.102",
+    "kap": 2,
+    "omr": "grafer_trad",
+    "familj": "Noder, kanter och vikter",
+    "t": "<p>Vilken vikt har kanten mellan F och A?</p><svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Graf. A–B med vikt 3, B–C med vikt 2, C–D med vikt 6, D–E med vikt 1, E–F med vikt 4, F–A med vikt 8\" viewBox=\"0 0 300 174\" style=\"display:block;width:300px;max-width:100%;height:auto;margin:8px auto;background:#fff\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\"><line x1=\"30\" y1=\"87\" x2=\"109\" y2=\"26\" stroke=\"#405570\" stroke-width=\"2\"/><rect x=\"59.5\" y=\"45.5\" width=\"20\" height=\"22\" fill=\"white\"/><text x=\"69.5\" y=\"61.5\" fill=\"#733411\">3</text><line x1=\"109\" y1=\"26\" x2=\"191\" y2=\"26\" stroke=\"#405570\" stroke-width=\"2\"/><rect x=\"140.0\" y=\"15.0\" width=\"20\" height=\"22\" fill=\"white\"/><text x=\"150.0\" y=\"31.0\" fill=\"#733411\">2</text><line x1=\"191\" y1=\"26\" x2=\"270\" y2=\"87\" stroke=\"#405570\" stroke-width=\"2\"/><rect x=\"220.5\" y=\"45.5\" width=\"20\" height=\"22\" fill=\"white\"/><text x=\"230.5\" y=\"61.5\" fill=\"#733411\">6</text><line x1=\"270\" y1=\"87\" x2=\"191\" y2=\"148\" stroke=\"#405570\" stroke-width=\"2\"/><rect x=\"220.5\" y=\"106.5\" width=\"20\" height=\"22\" fill=\"white\"/><text x=\"230.5\" y=\"122.5\" fill=\"#733411\">1</text><line x1=\"191\" y1=\"148\" x2=\"109\" y2=\"148\" stroke=\"#405570\" stroke-width=\"2\"/><rect x=\"140.0\" y=\"137.0\" width=\"20\" height=\"22\" fill=\"white\"/><text x=\"150.0\" y=\"153.0\" fill=\"#733411\">4</text><line x1=\"109\" y1=\"148\" x2=\"30\" y2=\"87\" stroke=\"#405570\" stroke-width=\"2\"/><rect x=\"59.5\" y=\"106.5\" width=\"20\" height=\"22\" fill=\"white\"/><text x=\"69.5\" y=\"122.5\" fill=\"#733411\">8</text><circle cx=\"30\" cy=\"87\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"30\" y=\"92\" fill=\"#123046\">A</text><circle cx=\"109\" cy=\"26\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"109\" y=\"31\" fill=\"#123046\">B</text><circle cx=\"191\" cy=\"26\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"191\" y=\"31\" fill=\"#123046\">C</text><circle cx=\"270\" cy=\"87\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"270\" y=\"92\" fill=\"#123046\">D</text><circle cx=\"191\" cy=\"148\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"191\" y=\"153\" fill=\"#123046\">E</text><circle cx=\"109\" cy=\"148\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"109\" y=\"153\" fill=\"#123046\">F</text></svg>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av kanten</p><p>På kanten mellan F och A står det 8.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8.</p></div>",
+    "ledtrad": "<p>Leta efter talet på strecket som går direkt mellan noderna.</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "procedur"
+    ],
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "tolerans": 0,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": 8
+  },
+  {
+    "id": "0.103",
+    "kap": 2,
+    "omr": "grafer_trad",
+    "familj": "Noder, kanter och vikter",
+    "t": "<p>Varje vikt visar restiden i minuter. Hur många minuter tar vägen A–B–C–D?</p><svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Graf. A–B med vikt 2, B–C med vikt 4, C–D med vikt 3, D–E med vikt 5, E–F med vikt 2, F–A med vikt 3\" viewBox=\"0 0 300 174\" style=\"display:block;width:300px;max-width:100%;height:auto;margin:8px auto;background:#fff\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\"><line x1=\"30\" y1=\"87\" x2=\"109\" y2=\"26\" stroke=\"#405570\" stroke-width=\"2\"/><rect x=\"59.5\" y=\"45.5\" width=\"20\" height=\"22\" fill=\"white\"/><text x=\"69.5\" y=\"61.5\" fill=\"#733411\">2</text><line x1=\"109\" y1=\"26\" x2=\"191\" y2=\"26\" stroke=\"#405570\" stroke-width=\"2\"/><rect x=\"140.0\" y=\"15.0\" width=\"20\" height=\"22\" fill=\"white\"/><text x=\"150.0\" y=\"31.0\" fill=\"#733411\">4</text><line x1=\"191\" y1=\"26\" x2=\"270\" y2=\"87\" stroke=\"#405570\" stroke-width=\"2\"/><rect x=\"220.5\" y=\"45.5\" width=\"20\" height=\"22\" fill=\"white\"/><text x=\"230.5\" y=\"61.5\" fill=\"#733411\">3</text><line x1=\"270\" y1=\"87\" x2=\"191\" y2=\"148\" stroke=\"#405570\" stroke-width=\"2\"/><rect x=\"220.5\" y=\"106.5\" width=\"20\" height=\"22\" fill=\"white\"/><text x=\"230.5\" y=\"122.5\" fill=\"#733411\">5</text><line x1=\"191\" y1=\"148\" x2=\"109\" y2=\"148\" stroke=\"#405570\" stroke-width=\"2\"/><rect x=\"140.0\" y=\"137.0\" width=\"20\" height=\"22\" fill=\"white\"/><text x=\"150.0\" y=\"153.0\" fill=\"#733411\">2</text><line x1=\"109\" y1=\"148\" x2=\"30\" y2=\"87\" stroke=\"#405570\" stroke-width=\"2\"/><rect x=\"59.5\" y=\"106.5\" width=\"20\" height=\"22\" fill=\"white\"/><text x=\"69.5\" y=\"122.5\" fill=\"#733411\">3</text><circle cx=\"30\" cy=\"87\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"30\" y=\"92\" fill=\"#123046\">A</text><circle cx=\"109\" cy=\"26\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"109\" y=\"31\" fill=\"#123046\">B</text><circle cx=\"191\" cy=\"26\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"191\" y=\"31\" fill=\"#123046\">C</text><circle cx=\"270\" cy=\"87\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"270\" y=\"92\" fill=\"#123046\">D</text><circle cx=\"191\" cy=\"148\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"191\" y=\"153\" fill=\"#123046\">E</text><circle cx=\"109\" cy=\"148\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"109\" y=\"153\" fill=\"#123046\">F</text></svg>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tre delsträckor</p><p>A–B tar 2 minuter, B–C tar 4 och C–D tar 3. Totalt blir det 2 + 4 + 3 = 9 minuter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9.</p></div>",
+    "ledtrad": "<p>Lägg ihop tiderna längs den angivna vägen.</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "procedur"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "tolerans": 0,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": 9
+  },
+  {
+    "id": "0.104",
+    "kap": 2,
+    "omr": "grafer_trad",
+    "familj": "Noder, kanter och vikter",
+    "t": "<p>Vikterna visar kostnaden i kronor. Hur många kronor sparar du om du går från A till D via F och E i stället för via B och C?</p><svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Graf. A–B med vikt 6, B–C med vikt 4, C–D med vikt 2, D–E med vikt 3, E–F med vikt 1, F–A med vikt 2\" viewBox=\"0 0 300 174\" style=\"display:block;width:300px;max-width:100%;height:auto;margin:8px auto;background:#fff\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\"><line x1=\"30\" y1=\"87\" x2=\"109\" y2=\"26\" stroke=\"#405570\" stroke-width=\"2\"/><rect x=\"59.5\" y=\"45.5\" width=\"20\" height=\"22\" fill=\"white\"/><text x=\"69.5\" y=\"61.5\" fill=\"#733411\">6</text><line x1=\"109\" y1=\"26\" x2=\"191\" y2=\"26\" stroke=\"#405570\" stroke-width=\"2\"/><rect x=\"140.0\" y=\"15.0\" width=\"20\" height=\"22\" fill=\"white\"/><text x=\"150.0\" y=\"31.0\" fill=\"#733411\">4</text><line x1=\"191\" y1=\"26\" x2=\"270\" y2=\"87\" stroke=\"#405570\" stroke-width=\"2\"/><rect x=\"220.5\" y=\"45.5\" width=\"20\" height=\"22\" fill=\"white\"/><text x=\"230.5\" y=\"61.5\" fill=\"#733411\">2</text><line x1=\"270\" y1=\"87\" x2=\"191\" y2=\"148\" stroke=\"#405570\" stroke-width=\"2\"/><rect x=\"220.5\" y=\"106.5\" width=\"20\" height=\"22\" fill=\"white\"/><text x=\"230.5\" y=\"122.5\" fill=\"#733411\">3</text><line x1=\"191\" y1=\"148\" x2=\"109\" y2=\"148\" stroke=\"#405570\" stroke-width=\"2\"/><rect x=\"140.0\" y=\"137.0\" width=\"20\" height=\"22\" fill=\"white\"/><text x=\"150.0\" y=\"153.0\" fill=\"#733411\">1</text><line x1=\"109\" y1=\"148\" x2=\"30\" y2=\"87\" stroke=\"#405570\" stroke-width=\"2\"/><rect x=\"59.5\" y=\"106.5\" width=\"20\" height=\"22\" fill=\"white\"/><text x=\"69.5\" y=\"122.5\" fill=\"#733411\">2</text><circle cx=\"30\" cy=\"87\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"30\" y=\"92\" fill=\"#123046\">A</text><circle cx=\"109\" cy=\"26\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"109\" y=\"31\" fill=\"#123046\">B</text><circle cx=\"191\" cy=\"26\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"191\" y=\"31\" fill=\"#123046\">C</text><circle cx=\"270\" cy=\"87\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"270\" y=\"92\" fill=\"#123046\">D</text><circle cx=\"191\" cy=\"148\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"191\" y=\"153\" fill=\"#123046\">E</text><circle cx=\"109\" cy=\"148\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"109\" y=\"153\" fill=\"#123046\">F</text></svg>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför vägarna</p><p>Via B och C kostar det 6 + 4 + 2 = 12 kronor. Via F och E kostar det 2 + 1 + 3 = 6 kronor. Du sparar 6 kronor.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6.</p></div>",
+    "ledtrad": "<p>Räkna ut vad varje väg kostar.</p>",
+    "niva": "C",
+    "poang": "0/1/0",
+    "formaga": [
+      "procedur"
+    ],
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "tolerans": 0,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": 6
+  },
+  {
+    "id": "0.105",
+    "kap": 2,
+    "omr": "grafer_trad",
+    "familj": "Noder, kanter och vikter",
+    "t": "<p>Noden G tas bort tillsammans med sina kanter. Hur många kanter finns kvar?</p><svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Graf. A–B, B–C, C–D, D–E, E–F, F–A, A–G, B–G\" viewBox=\"0 0 300 174\" style=\"display:block;width:300px;max-width:100%;height:auto;margin:8px auto;background:#fff\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\"><line x1=\"30\" y1=\"87\" x2=\"109\" y2=\"26\" stroke=\"#405570\" stroke-width=\"2\"/><line x1=\"109\" y1=\"26\" x2=\"191\" y2=\"26\" stroke=\"#405570\" stroke-width=\"2\"/><line x1=\"191\" y1=\"26\" x2=\"270\" y2=\"87\" stroke=\"#405570\" stroke-width=\"2\"/><line x1=\"270\" y1=\"87\" x2=\"191\" y2=\"148\" stroke=\"#405570\" stroke-width=\"2\"/><line x1=\"191\" y1=\"148\" x2=\"109\" y2=\"148\" stroke=\"#405570\" stroke-width=\"2\"/><line x1=\"109\" y1=\"148\" x2=\"30\" y2=\"87\" stroke=\"#405570\" stroke-width=\"2\"/><line x1=\"30\" y1=\"87\" x2=\"150\" y2=\"87\" stroke=\"#405570\" stroke-width=\"2\"/><line x1=\"109\" y1=\"26\" x2=\"150\" y2=\"87\" stroke=\"#405570\" stroke-width=\"2\"/><circle cx=\"30\" cy=\"87\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"30\" y=\"92\" fill=\"#123046\">A</text><circle cx=\"109\" cy=\"26\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"109\" y=\"31\" fill=\"#123046\">B</text><circle cx=\"191\" cy=\"26\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"191\" y=\"31\" fill=\"#123046\">C</text><circle cx=\"270\" cy=\"87\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"270\" y=\"92\" fill=\"#123046\">D</text><circle cx=\"191\" cy=\"148\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"191\" y=\"153\" fill=\"#123046\">E</text><circle cx=\"109\" cy=\"148\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"109\" y=\"153\" fill=\"#123046\">F</text><circle cx=\"150\" cy=\"87\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"150\" y=\"92\" fill=\"#123046\">G</text></svg>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Följ ytterkanten</p><p>A–B–C–D–E–F–A är kvar. Det är sex kanter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6.</p></div>",
+    "ledtrad": "<p>Bortse från alla streck som slutar i G.</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "procedur"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "tolerans": 0,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": 6
+  },
+  {
+    "id": "0.106",
+    "kap": 2,
+    "omr": "grafer_trad",
+    "familj": "Rot, barn och löv",
+    "t": "<p>Vilken nod är roten i trädet?</p><svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Träd med roten A. A–B, A–C, B–D, B–E\" viewBox=\"0 0 300 174\" style=\"display:block;width:300px;max-width:100%;height:auto;margin:8px auto;background:#fff\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\"><line x1=\"150\" y1=\"22\" x2=\"80\" y2=\"84\" stroke=\"#405570\" stroke-width=\"2\"/><line x1=\"150\" y1=\"22\" x2=\"220\" y2=\"84\" stroke=\"#405570\" stroke-width=\"2\"/><line x1=\"80\" y1=\"84\" x2=\"35\" y2=\"147\" stroke=\"#405570\" stroke-width=\"2\"/><line x1=\"80\" y1=\"84\" x2=\"115\" y2=\"147\" stroke=\"#405570\" stroke-width=\"2\"/><circle cx=\"150\" cy=\"22\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"150\" y=\"27\" fill=\"#123046\">A</text><circle cx=\"80\" cy=\"84\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"80\" y=\"89\" fill=\"#123046\">B</text><circle cx=\"220\" cy=\"84\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"220\" y=\"89\" fill=\"#123046\">C</text><circle cx=\"35\" cy=\"147\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"35\" y=\"152\" fill=\"#123046\">D</text><circle cx=\"115\" cy=\"147\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"115\" y=\"152\" fill=\"#123046\">E</text></svg>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Trädets början</p><p>A är den enda nod som saknar förälder.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nod A.</p><ul><li><strong>Nod B:</strong> B är ett barn till A.</li><li><strong>Nod D:</strong> D är ett löv under B.</li><li><strong>Nod A:</strong> Från roten går grenarna till B och C.</li></ul></div>",
+    "ledtrad": "<p>Börja högst upp i figuren.</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "begrepp"
+    ],
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "alternativ",
+    "tolerans": null,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": null,
+    "visaAlternativ": true,
+    "alternativ": [
+      {
+        "txt": "Nod B",
+        "ratt": false,
+        "kommentar": "B är ett barn till A."
+      },
+      {
+        "txt": "Nod D",
+        "ratt": false,
+        "kommentar": "D är ett löv under B."
+      },
+      {
+        "txt": "Nod A",
+        "ratt": true,
+        "kommentar": "Från roten går grenarna till B och C."
+      }
+    ]
+  },
+  {
+    "id": "0.107",
+    "kap": 2,
+    "omr": "grafer_trad",
+    "familj": "Rot, barn och löv",
+    "t": "<p>Hur många barn har nod B?</p><svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Träd med roten A. A–B, A–C, B–D, B–E, C–F, C–G\" viewBox=\"0 0 300 174\" style=\"display:block;width:300px;max-width:100%;height:auto;margin:8px auto;background:#fff\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\"><line x1=\"150\" y1=\"22\" x2=\"80\" y2=\"84\" stroke=\"#405570\" stroke-width=\"2\"/><line x1=\"150\" y1=\"22\" x2=\"220\" y2=\"84\" stroke=\"#405570\" stroke-width=\"2\"/><line x1=\"80\" y1=\"84\" x2=\"35\" y2=\"147\" stroke=\"#405570\" stroke-width=\"2\"/><line x1=\"80\" y1=\"84\" x2=\"115\" y2=\"147\" stroke=\"#405570\" stroke-width=\"2\"/><line x1=\"220\" y1=\"84\" x2=\"185\" y2=\"147\" stroke=\"#405570\" stroke-width=\"2\"/><line x1=\"220\" y1=\"84\" x2=\"265\" y2=\"147\" stroke=\"#405570\" stroke-width=\"2\"/><circle cx=\"150\" cy=\"22\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"150\" y=\"27\" fill=\"#123046\">A</text><circle cx=\"80\" cy=\"84\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"80\" y=\"89\" fill=\"#123046\">B</text><circle cx=\"220\" cy=\"84\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"220\" y=\"89\" fill=\"#123046\">C</text><circle cx=\"35\" cy=\"147\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"35\" y=\"152\" fill=\"#123046\">D</text><circle cx=\"115\" cy=\"147\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"115\" y=\"152\" fill=\"#123046\">E</text><circle cx=\"185\" cy=\"147\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"185\" y=\"152\" fill=\"#123046\">F</text><circle cx=\"265\" cy=\"147\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"265\" y=\"152\" fill=\"#123046\">G</text></svg>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Under B</p><p>B har barnen D och E. A ligger ovanför B och är dess förälder.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div>",
+    "ledtrad": "<p>Följ grenarna ett steg nedåt från B.</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "procedur"
+    ],
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "tolerans": 0,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": 2
+  },
+  {
+    "id": "0.108",
+    "kap": 2,
+    "omr": "grafer_trad",
+    "familj": "Rot, barn och löv",
+    "t": "<p>Vilken nod är förälder till F?</p><svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Träd med roten A. A–B, A–C, C–F, C–G\" viewBox=\"0 0 300 174\" style=\"display:block;width:300px;max-width:100%;height:auto;margin:8px auto;background:#fff\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\"><line x1=\"150\" y1=\"22\" x2=\"80\" y2=\"84\" stroke=\"#405570\" stroke-width=\"2\"/><line x1=\"150\" y1=\"22\" x2=\"220\" y2=\"84\" stroke=\"#405570\" stroke-width=\"2\"/><line x1=\"220\" y1=\"84\" x2=\"185\" y2=\"147\" stroke=\"#405570\" stroke-width=\"2\"/><line x1=\"220\" y1=\"84\" x2=\"265\" y2=\"147\" stroke=\"#405570\" stroke-width=\"2\"/><circle cx=\"150\" cy=\"22\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"150\" y=\"27\" fill=\"#123046\">A</text><circle cx=\"80\" cy=\"84\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"80\" y=\"89\" fill=\"#123046\">B</text><circle cx=\"220\" cy=\"84\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"220\" y=\"89\" fill=\"#123046\">C</text><circle cx=\"185\" cy=\"147\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"185\" y=\"152\" fill=\"#123046\">F</text><circle cx=\"265\" cy=\"147\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"265\" y=\"152\" fill=\"#123046\">G</text></svg>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett steg uppåt</p><p>F sitter direkt under C.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nod C.</p><ul><li><strong>Nod C:</strong> C har två barn, F och G.</li><li><strong>Nod A:</strong> Mellan A och F finns C.</li><li><strong>Nod G:</strong> G och F har samma förälder.</li></ul></div>",
+    "ledtrad": "<p>Följ grenen från F upp till nästa nod.</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "begrepp"
+    ],
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "alternativ",
+    "tolerans": null,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": null,
+    "visaAlternativ": true,
+    "alternativ": [
+      {
+        "txt": "Nod C",
+        "ratt": true,
+        "kommentar": "C har två barn, F och G."
+      },
+      {
+        "txt": "Nod A",
+        "ratt": false,
+        "kommentar": "Mellan A och F finns C."
+      },
+      {
+        "txt": "Nod G",
+        "ratt": false,
+        "kommentar": "G och F har samma förälder."
+      }
+    ]
+  },
+  {
+    "id": "0.109",
+    "kap": 2,
+    "omr": "grafer_trad",
+    "familj": "Rot, barn och löv",
+    "t": "<p>Hur många löv har trädet?</p><svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Träd med roten A. A–B, A–C, B–D, B–E, C–G\" viewBox=\"0 0 300 174\" style=\"display:block;width:300px;max-width:100%;height:auto;margin:8px auto;background:#fff\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\"><line x1=\"150\" y1=\"22\" x2=\"80\" y2=\"84\" stroke=\"#405570\" stroke-width=\"2\"/><line x1=\"150\" y1=\"22\" x2=\"220\" y2=\"84\" stroke=\"#405570\" stroke-width=\"2\"/><line x1=\"80\" y1=\"84\" x2=\"35\" y2=\"147\" stroke=\"#405570\" stroke-width=\"2\"/><line x1=\"80\" y1=\"84\" x2=\"115\" y2=\"147\" stroke=\"#405570\" stroke-width=\"2\"/><line x1=\"220\" y1=\"84\" x2=\"265\" y2=\"147\" stroke=\"#405570\" stroke-width=\"2\"/><circle cx=\"150\" cy=\"22\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"150\" y=\"27\" fill=\"#123046\">A</text><circle cx=\"80\" cy=\"84\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"80\" y=\"89\" fill=\"#123046\">B</text><circle cx=\"220\" cy=\"84\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"220\" y=\"89\" fill=\"#123046\">C</text><circle cx=\"35\" cy=\"147\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"35\" y=\"152\" fill=\"#123046\">D</text><circle cx=\"115\" cy=\"147\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"115\" y=\"152\" fill=\"#123046\">E</text><circle cx=\"265\" cy=\"147\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"265\" y=\"152\" fill=\"#123046\">G</text></svg>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grenarnas slut</p><p>D, E och G har inga barn. Det finns alltså tre löv.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3.</p></div>",
+    "ledtrad": "<p>Leta efter noder utan barn.</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "procedur"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "tolerans": 0,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": 3
+  },
+  {
+    "id": "0.110",
+    "kap": 2,
+    "omr": "grafer_trad",
+    "familj": "Rot, barn och löv",
+    "t": "<p>Hur många noder har minst ett barn?</p><svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Träd med roten A. A–B, A–C, B–D, C–F, C–G\" viewBox=\"0 0 300 174\" style=\"display:block;width:300px;max-width:100%;height:auto;margin:8px auto;background:#fff\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\"><line x1=\"150\" y1=\"22\" x2=\"80\" y2=\"84\" stroke=\"#405570\" stroke-width=\"2\"/><line x1=\"150\" y1=\"22\" x2=\"220\" y2=\"84\" stroke=\"#405570\" stroke-width=\"2\"/><line x1=\"80\" y1=\"84\" x2=\"35\" y2=\"147\" stroke=\"#405570\" stroke-width=\"2\"/><line x1=\"220\" y1=\"84\" x2=\"185\" y2=\"147\" stroke=\"#405570\" stroke-width=\"2\"/><line x1=\"220\" y1=\"84\" x2=\"265\" y2=\"147\" stroke=\"#405570\" stroke-width=\"2\"/><circle cx=\"150\" cy=\"22\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"150\" y=\"27\" fill=\"#123046\">A</text><circle cx=\"80\" cy=\"84\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"80\" y=\"89\" fill=\"#123046\">B</text><circle cx=\"220\" cy=\"84\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"220\" y=\"89\" fill=\"#123046\">C</text><circle cx=\"35\" cy=\"147\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"35\" y=\"152\" fill=\"#123046\">D</text><circle cx=\"185\" cy=\"147\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"185\" y=\"152\" fill=\"#123046\">F</text><circle cx=\"265\" cy=\"147\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"265\" y=\"152\" fill=\"#123046\">G</text></svg>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Noder där trädet fortsätter</p><p>A har två barn, B har ett och C har två. Det är tre noder med barn.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3.</p></div>",
+    "ledtrad": "<p>Räkna även roten om den har barn.</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "procedur"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "tolerans": 0,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": 3
+  },
+  {
+    "id": "0.111",
+    "kap": 2,
+    "omr": "grafer_trad",
+    "familj": "Rot, barn och löv",
+    "t": "<p>Hur många kanter går du längs på vägen från D till G i trädet?</p><svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Träd med roten A. A–B, A–C, B–D, B–E, C–F, C–G\" viewBox=\"0 0 300 174\" style=\"display:block;width:300px;max-width:100%;height:auto;margin:8px auto;background:#fff\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\"><line x1=\"150\" y1=\"22\" x2=\"80\" y2=\"84\" stroke=\"#405570\" stroke-width=\"2\"/><line x1=\"150\" y1=\"22\" x2=\"220\" y2=\"84\" stroke=\"#405570\" stroke-width=\"2\"/><line x1=\"80\" y1=\"84\" x2=\"35\" y2=\"147\" stroke=\"#405570\" stroke-width=\"2\"/><line x1=\"80\" y1=\"84\" x2=\"115\" y2=\"147\" stroke=\"#405570\" stroke-width=\"2\"/><line x1=\"220\" y1=\"84\" x2=\"185\" y2=\"147\" stroke=\"#405570\" stroke-width=\"2\"/><line x1=\"220\" y1=\"84\" x2=\"265\" y2=\"147\" stroke=\"#405570\" stroke-width=\"2\"/><circle cx=\"150\" cy=\"22\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"150\" y=\"27\" fill=\"#123046\">A</text><circle cx=\"80\" cy=\"84\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"80\" y=\"89\" fill=\"#123046\">B</text><circle cx=\"220\" cy=\"84\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"220\" y=\"89\" fill=\"#123046\">C</text><circle cx=\"35\" cy=\"147\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"35\" y=\"152\" fill=\"#123046\">D</text><circle cx=\"115\" cy=\"147\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"115\" y=\"152\" fill=\"#123046\">E</text><circle cx=\"185\" cy=\"147\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"185\" y=\"152\" fill=\"#123046\">F</text><circle cx=\"265\" cy=\"147\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"265\" y=\"152\" fill=\"#123046\">G</text></svg>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Via roten</p><p>Vägen D–B–A–C–G går längs fyra kanter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4.</p></div>",
+    "ledtrad": "<p>Följ vägen upp till den gemensamma föräldern för B och C och sedan nedåt.</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "procedur"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "tolerans": 0,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": 4
+  },
+  {
+    "id": "0.112",
+    "kap": 2,
+    "omr": "grafer_trad",
+    "familj": "Rot, barn och löv",
+    "t": "<p>Två nya barn läggs till under F. Hur många löv har trädet då?</p><svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Träd med roten A. A–B, A–C, B–D, B–E, C–F\" viewBox=\"0 0 300 174\" style=\"display:block;width:300px;max-width:100%;height:auto;margin:8px auto;background:#fff\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\"><line x1=\"150\" y1=\"22\" x2=\"80\" y2=\"84\" stroke=\"#405570\" stroke-width=\"2\"/><line x1=\"150\" y1=\"22\" x2=\"220\" y2=\"84\" stroke=\"#405570\" stroke-width=\"2\"/><line x1=\"80\" y1=\"84\" x2=\"35\" y2=\"147\" stroke=\"#405570\" stroke-width=\"2\"/><line x1=\"80\" y1=\"84\" x2=\"115\" y2=\"147\" stroke=\"#405570\" stroke-width=\"2\"/><line x1=\"220\" y1=\"84\" x2=\"185\" y2=\"147\" stroke=\"#405570\" stroke-width=\"2\"/><circle cx=\"150\" cy=\"22\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"150\" y=\"27\" fill=\"#123046\">A</text><circle cx=\"80\" cy=\"84\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"80\" y=\"89\" fill=\"#123046\">B</text><circle cx=\"220\" cy=\"84\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"220\" y=\"89\" fill=\"#123046\">C</text><circle cx=\"35\" cy=\"147\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"35\" y=\"152\" fill=\"#123046\">D</text><circle cx=\"115\" cy=\"147\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"115\" y=\"152\" fill=\"#123046\">E</text><circle cx=\"185\" cy=\"147\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"185\" y=\"152\" fill=\"#123046\">F</text></svg>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna om löven</p><p>Först är D, E och F löv. F får två barn och slutar vara löv. Nu finns 3 − 1 + 2 = 4 löv.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4.</p></div>",
+    "ledtrad": "<p>Är F fortfarande ett löv när det får barn?</p>",
+    "niva": "C",
+    "poang": "0/1/0",
+    "formaga": [
+      "procedur"
+    ],
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "tolerans": 0,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": 4
+  },
+  {
+    "id": "0.115",
+    "kap": 2,
+    "omr": "grafer_trad",
+    "familj": "Rot, barn och löv",
+    "t": "<p>Roten räknas som nivå 1. Hur många nivåer har trädet?</p><svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Träd med roten A. A–B, A–C, B–E, C–F\" viewBox=\"0 0 300 174\" style=\"display:block;width:300px;max-width:100%;height:auto;margin:8px auto;background:#fff\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\"><line x1=\"150\" y1=\"22\" x2=\"80\" y2=\"84\" stroke=\"#405570\" stroke-width=\"2\"/><line x1=\"150\" y1=\"22\" x2=\"220\" y2=\"84\" stroke=\"#405570\" stroke-width=\"2\"/><line x1=\"80\" y1=\"84\" x2=\"115\" y2=\"147\" stroke=\"#405570\" stroke-width=\"2\"/><line x1=\"220\" y1=\"84\" x2=\"185\" y2=\"147\" stroke=\"#405570\" stroke-width=\"2\"/><circle cx=\"150\" cy=\"22\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"150\" y=\"27\" fill=\"#123046\">A</text><circle cx=\"80\" cy=\"84\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"80\" y=\"89\" fill=\"#123046\">B</text><circle cx=\"220\" cy=\"84\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"220\" y=\"89\" fill=\"#123046\">C</text><circle cx=\"115\" cy=\"147\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"115\" y=\"152\" fill=\"#123046\">E</text><circle cx=\"185\" cy=\"147\" r=\"16\" fill=\"#e1f3fa\" stroke=\"#1b526c\" stroke-width=\"2\"/><text x=\"185\" y=\"152\" fill=\"#123046\">F</text></svg>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En nivå i taget</p><p>A ligger på nivå 1. B och C ligger på nivå 2. E och F ligger på nivå 3.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3.</p></div>",
+    "ledtrad": "<p>Räkna raderna uppifrån och ned.</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "procedur"
+    ],
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "tolerans": 0,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": 3
   },
   {
     "id": "1.01",
@@ -95198,5 +96811,563 @@ window.BANKAI = [
     "miniräknare": false,
     "självrättning": true,
     "rättSvar": 4
+  },
+  {
+    "id": "4.162",
+    "kap": 3,
+    "omr": "ml_grunder",
+    "familj": "Typer av inlärning",
+    "t": "<p>En app ska avgöra om en bild visar en cykel eller en bil. Vilken uppgift har modellen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två möjliga svar</p><p>Modellen väljer en av två kända klasser.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Klassificering.</p><ul><li><strong>Klassificering:</strong> Svaret blir ett namn på en klass, till exempel cykel.</li><li><strong>Regression:</strong> Då uppskattar modellen ett tal, till exempel bilens pris.</li><li><strong>Klustring:</strong> Då hittar modellen själv grupper utan färdiga klasser.</li></ul></div>",
+    "ledtrad": "<p>Ska modellen välja ett namn eller uppskatta ett tal?</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "begrepp"
+    ],
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "alternativ",
+    "tolerans": null,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": null,
+    "visaAlternativ": true,
+    "alternativ": [
+      {
+        "txt": "Klassificering",
+        "ratt": true,
+        "kommentar": "Svaret blir ett namn på en klass, till exempel cykel."
+      },
+      {
+        "txt": "Regression",
+        "ratt": false,
+        "kommentar": "Då uppskattar modellen ett tal, till exempel bilens pris."
+      },
+      {
+        "txt": "Klustring",
+        "ratt": false,
+        "kommentar": "Då hittar modellen själv grupper utan färdiga klasser."
+      }
+    ]
+  },
+  {
+    "id": "4.163",
+    "kap": 3,
+    "omr": "ml_grunder",
+    "familj": "Typer av inlärning",
+    "t": "<p>En modell uppskattar hur många minuter en bussresa tar. Tiden kan anges med decimaler. Vad kallas en sådan uppgift?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En tid i minuter</p><p>Restiden är ett tal som modellen uppskattar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Regression.</p><ul><li><strong>Klustring:</strong> Här efterfrågas en tid för en resa.</li><li><strong>Regression:</strong> En möjlig uppskattning är 12,5 minuter.</li><li><strong>Klassificering:</strong> Ett exempel på en klass vore ”försenad”.</li></ul></div>",
+    "ledtrad": "<p>Vilken sorts svar ska modellen ge?</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "begrepp"
+    ],
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "alternativ",
+    "tolerans": null,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": null,
+    "visaAlternativ": true,
+    "alternativ": [
+      {
+        "txt": "Klustring",
+        "ratt": false,
+        "kommentar": "Här efterfrågas en tid för en resa."
+      },
+      {
+        "txt": "Regression",
+        "ratt": true,
+        "kommentar": "En möjlig uppskattning är 12,5 minuter."
+      },
+      {
+        "txt": "Klassificering",
+        "ratt": false,
+        "kommentar": "Ett exempel på en klass vore ”försenad”."
+      }
+    ]
+  },
+  {
+    "id": "4.164",
+    "kap": 3,
+    "omr": "ml_grunder",
+    "familj": "Typer av inlärning",
+    "t": "<p>Ett musikprogram delar in låtar efter hur lika de låter. Det finns inga färdiga musikgenrer i materialet. Vad gör programmet?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grupper utan facit</p><p>Programmet hittar grupper av liknande låtar på egen hand.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Klustring.</p><ul><li><strong>Klassificering:</strong> Då skulle programmet välja bland kända genrer.</li><li><strong>Regression:</strong> Programmet ska inte uppskatta ett tal.</li><li><strong>Klustring:</strong> Varje grupp är ett kluster.</li></ul></div>",
+    "ledtrad": "<p>Vem bestämmer vilka låtar som hör ihop?</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "begrepp"
+    ],
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "alternativ",
+    "tolerans": null,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": null,
+    "visaAlternativ": true,
+    "alternativ": [
+      {
+        "txt": "Klassificering",
+        "ratt": false,
+        "kommentar": "Då skulle programmet välja bland kända genrer."
+      },
+      {
+        "txt": "Regression",
+        "ratt": false,
+        "kommentar": "Programmet ska inte uppskatta ett tal."
+      },
+      {
+        "txt": "Klustring",
+        "ratt": true,
+        "kommentar": "Varje grupp är ett kluster."
+      }
+    ]
+  },
+  {
+    "id": "4.165",
+    "kap": 3,
+    "omr": "knn_kmeans",
+    "familj": "Klassificera med kNN",
+    "t": "<p>De tre närmaste grannarna till en punkt har klasserna blå, röd och blå. Vilken klass väljer kNN med k = 3?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Låt grannarna rösta</p><p>Blå får två röster och röd en.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Blå.</p><ul><li><strong>Röd:</strong> Bara en av de tre grannarna är röd.</li><li><strong>Det blir lika:</strong> Två röster är fler än en.</li><li><strong>Blå:</strong> En enda granne av en annan färg räcker inte för att ändra majoriteten.</li></ul></div>",
+    "ledtrad": "<p>Varje granne har en röst.</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "begrepp"
+    ],
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "alternativ",
+    "tolerans": null,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": null,
+    "visaAlternativ": true,
+    "alternativ": [
+      {
+        "txt": "Röd",
+        "ratt": false,
+        "kommentar": "Bara en av de tre grannarna är röd."
+      },
+      {
+        "txt": "Det blir lika",
+        "ratt": false,
+        "kommentar": "Två röster är fler än en."
+      },
+      {
+        "txt": "Blå",
+        "ratt": true,
+        "kommentar": "En enda granne av en annan färg räcker inte för att ändra majoriteten."
+      }
+    ]
+  },
+  {
+    "id": "4.166",
+    "kap": 3,
+    "omr": "knn_kmeans",
+    "familj": "Klassificera med kNN",
+    "t": "<p>Från närmast till längst bort är grannarna röd, blå, blå, röd och röd. kNN väljer den vanligaste färgen bland de k närmaste. Hur många av värdena k = 1, k = 3 och k = 5 ger röd?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">När k ändras</p><p>För k = 1 vinner röd. För k = 3 vinner blå med 2 mot 1. För k = 5 vinner röd med 3 mot 2. Röd vinner två gånger.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div>",
+    "ledtrad": "<p>Räkna rösterna tre gånger. Börja med bara den närmaste grannen.</p>",
+    "niva": "C",
+    "poang": "0/1/0",
+    "formaga": [
+      "procedur"
+    ],
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "tolerans": 0,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": 2
+  },
+  {
+    "id": "4.167",
+    "kap": 3,
+    "omr": "regression",
+    "familj": "Linjär regression",
+    "t": "<p>En modell för cykelhyra ger priset 30 + 10 · x kronor för x timmar. Vad kostar 3 timmar enligt modellen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tre timmars hyra</p><p>30 + 10 · 3 = 60 kronor.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60.</p></div>",
+    "ledtrad": "<p>Byt ut x mot 3.</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "procedur"
+    ],
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "tolerans": 0,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": 60
+  },
+  {
+    "id": "4.168",
+    "kap": 3,
+    "omr": "regression",
+    "familj": "Linjär regression",
+    "t": "<p>En modell uppskattar restiden till 5 + 2 · x minuter, där x är antalet hållplatser. Hur många minuter ökar tiden per extra hållplats?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En hållplats till</p><p>När x ökar med 1 ökar tiden med 2 minuter. De 5 minuterna är samma för alla resor.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div>",
+    "ledtrad": "<p>Vilket tal multipliceras med antalet hållplatser?</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "procedur"
+    ],
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "tolerans": 0,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": 2
+  },
+  {
+    "id": "4.169",
+    "kap": 3,
+    "omr": "regression",
+    "familj": "Linjär regression",
+    "t": "<p>I en modell är temperaturen i en kopp te 90 − 3 · x grader efter x minuter. Hur många grader visar modellen efter 5 minuter?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från starttemperaturen</p><p>Temperaturen sjunker med 3 · 5 = 15 grader. Det ger 90 − 15 = 75 grader.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 75.</p></div>",
+    "ledtrad": "<p>Räkna ut hur mycket temperaturen sjunker på fem minuter.</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "procedur"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "tolerans": 0,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": 75
+  },
+  {
+    "id": "4.170",
+    "kap": 3,
+    "omr": "regression",
+    "familj": "Linjär regression",
+    "t": "<p>En prognos säger att ett kafé ska sälja 85 bullar. Kaféet säljer 92. Hur stort blir felet om du tar verkligt antal minus prognosen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Verkligt antal först</p><p>Felet blir 92 − 85 = 7. Prognosen var för låg.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7.</p></div>",
+    "ledtrad": "<p>Börja med antalet som såldes.</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "procedur"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "tolerans": 0,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": 7
+  },
+  {
+    "id": "4.171",
+    "kap": 3,
+    "omr": "regression",
+    "familj": "Linjär regression",
+    "t": "<p>En modell uppskattar priset på en bukett till 25 + 5 · x kronor för x blommor. En bukett med 8 blommor säljs för 60 kronor. Vad blir felet i kronor om du tar verkligt pris minus modellens pris?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför med försäljningspriset</p><p>Modellen ger 25 + 5 · 8 = 65 kronor. Felet blir 60 − 65 = −5 kronor.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> −5.</p></div>",
+    "ledtrad": "<p>Räkna först ut priset för åtta blommor enligt modellen.</p>",
+    "niva": "C",
+    "poang": "0/1/0",
+    "formaga": [
+      "procedur"
+    ],
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "tolerans": 0,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": -5
+  },
+  {
+    "id": "4.172",
+    "kap": 3,
+    "omr": "knn_kmeans",
+    "familj": "Klustring med k-means",
+    "t": "<p>I k-means väljer du k = 3 för en samling med 24 punkter. Hur många mittpunkter ska du placera ut från början?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vad k anger</p><p>k är antalet grupper. Tre grupper behöver tre mittpunkter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3.</p></div>",
+    "ledtrad": "<p>Varje grupp har en mittpunkt.</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "procedur"
+    ],
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "tolerans": 0,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": 3
+  },
+  {
+    "id": "4.173",
+    "kap": 3,
+    "omr": "knn_kmeans",
+    "familj": "Klustring med k-means",
+    "t": "<p>På en tallinje finns två mittpunkter, en vid 2 och en vid 9. Vilken av dem ligger närmast punkten 7?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför avstånden</p><p>Från 7 till 2 är det 5 steg. Från 7 till 9 är det 2 steg. Mittpunkten vid 9 ligger närmast.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9.</p></div>",
+    "ledtrad": "<p>Räkna avståndet till varje mittpunkt.</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "procedur"
+    ],
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "tolerans": 0,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": 9
+  },
+  {
+    "id": "4.174",
+    "kap": 3,
+    "omr": "knn_kmeans",
+    "familj": "Klustring med k-means",
+    "t": "<p>En grupp i k-means består av punkterna 2, 4 och 9 på en tallinje. Var hamnar gruppens nya mittpunkt?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flytta mittpunkten</p><p>(2 + 4 + 9) / 3 = 15 / 3 = 5.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5.</p></div>",
+    "ledtrad": "<p>Beräkna medelvärdet av de tre talen.</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "procedur"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "tolerans": 0,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": 5
+  },
+  {
+    "id": "4.175",
+    "kap": 3,
+    "omr": "knn_kmeans",
+    "familj": "Klustring med k-means",
+    "t": "<p>I k-means ligger mittpunkterna vid 0 och 10 på en tallinje. Punkterna 1, 3, 4, 6 och 9 ska gå till närmaste mittpunkt. Hur många går till 0?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Halvvägs mellan 0 och 10</p><p>Gränsen går vid 5. Punkterna 1, 3 och 4 ligger närmare 0.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3.</p></div>",
+    "ledtrad": "<p>Var går gränsen mellan mittpunkterna?</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "procedur"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "tolerans": 0,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": 3
+  },
+  {
+    "id": "4.176",
+    "kap": 3,
+    "omr": "knn_kmeans",
+    "familj": "Klustring med k-means",
+    "t": "<p>Mittpunkterna i k-means ligger först vid 0 och 10. Sedan flyttar de till 4 och 10. Hur många av punkterna 2, 6 och 9 byter grupp när de väljer närmaste mittpunkt igen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gränsen flyttas</p><p>Gränsen går först vid 5 och sedan vid 7. Bara punkten 6 byter sida.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1.</p></div>",
+    "ledtrad": "<p>Jämför gränsen mellan grupperna före och efter flytten.</p>",
+    "niva": "C",
+    "poang": "0/1/0",
+    "formaga": [
+      "procedur"
+    ],
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "tolerans": 0,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": 1
+  },
+  {
+    "id": "4.177",
+    "kap": 3,
+    "omr": "ml_grunder",
+    "familj": "Typer av inlärning",
+    "t": "<p>En agent lär sig NIM genom att spela mot sig själv. Den får belöning när den vinner och straff när den förlorar. Vilken typ av inlärning är det?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Återkoppling från spelet</p><p>Resultatet av spelet ger en belöning eller ett straff som påverkar framtida drag.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Förstärkningsinlärning.</p><ul><li><strong>Klustring:</strong> Agenten lär sig välja drag, inte gruppera spel.</li><li><strong>Förstärkningsinlärning:</strong> Agenten får prova nya drag och se vilka som leder till vinst.</li><li><strong>Övervakad inlärning:</strong> Det finns inget facit med rätt drag i varje läge.</li></ul></div>",
+    "ledtrad": "<p>Hur får agenten veta om dragen var bra?</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "begrepp"
+    ],
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "alternativ",
+    "tolerans": null,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": null,
+    "visaAlternativ": true,
+    "alternativ": [
+      {
+        "txt": "Klustring",
+        "ratt": false,
+        "kommentar": "Agenten lär sig välja drag, inte gruppera spel."
+      },
+      {
+        "txt": "Förstärkningsinlärning",
+        "ratt": true,
+        "kommentar": "Agenten får prova nya drag och se vilka som leder till vinst."
+      },
+      {
+        "txt": "Övervakad inlärning",
+        "ratt": false,
+        "kommentar": "Det finns inget facit med rätt drag i varje läge."
+      }
+    ]
+  },
+  {
+    "id": "4.178",
+    "kap": 3,
+    "omr": "ml_grunder",
+    "familj": "Typer av inlärning",
+    "t": "<p>I NIM tar varje spelare 1–3 pinnar per drag. Den som tar sista pinnen förlorar. Agenten har 4 pinnar kvar framför sig. Hur många ska den ta för att motståndaren ska tvingas ta sista pinnen direkt?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lämna en pinne</p><p>Agenten tar 4 − 1 = 3 pinnar. Motståndaren måste då ta den sista.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3.</p></div>",
+    "ledtrad": "<p>Hur många pinnar måste ligga kvar efter draget?</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "procedur"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "tolerans": 0,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": 3
+  },
+  {
+    "id": "4.179",
+    "kap": 3,
+    "omr": "ml_grunder",
+    "familj": "Typer av inlärning",
+    "t": "<p>En agent i ett rutnät får 5 poäng för ett mynt och betalar 1 poäng per steg. Den tar 3 steg och plockar upp ett mynt på vägen. Hur många poäng får den sammanlagt?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla steg</p><p>Myntet ger 5 poäng och stegen kostar 3 poäng. Kvar blir 5 − 3 = 2 poäng.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div>",
+    "ledtrad": "<p>Lägg ihop belöningen och kostnaden för stegen.</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "procedur"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "tolerans": 0,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": 2
+  },
+  {
+    "id": "4.180",
+    "kap": 3,
+    "omr": "ml_grunder",
+    "familj": "Typer av inlärning",
+    "t": "<p>I Q-learning har en agent lärt sig ett värde för varje möjligt drag i en ruta. Upp ger 3, höger ger 7 och ned ger 5. Vilket drag väljer agenten om den tar det högsta värdet?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Välj efter värdet</p><p>7 är högst och hör till draget åt höger.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Höger.</p><ul><li><strong>Höger:</strong> Draget med högst värde är det som agenten just nu tror mest på.</li><li><strong>Upp:</strong> 3 är det lägsta värdet.</li><li><strong>Ned:</strong> 5 är lägre än 7.</li></ul></div>",
+    "ledtrad": "<p>Jämför de tre talen.</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "begrepp"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "geogebra": false,
+    "spel": true,
+    "svarstyp": "alternativ",
+    "tolerans": null,
+    "miniräknare": false,
+    "självrättning": true,
+    "rättSvar": null,
+    "visaAlternativ": true,
+    "alternativ": [
+      {
+        "txt": "Höger",
+        "ratt": true,
+        "kommentar": "Draget med högst värde är det som agenten just nu tror mest på."
+      },
+      {
+        "txt": "Upp",
+        "ratt": false,
+        "kommentar": "3 är det lägsta värdet."
+      },
+      {
+        "txt": "Ned",
+        "ratt": false,
+        "kommentar": "5 är lägre än 7."
+      }
+    ]
   }
 ];

@@ -29,6 +29,10 @@ window.OMRAI = {
     "klassmatris": "Klassificeringsmatris och utvärdering",
     "regression": "Linjär regression och gradientnedstigning",
     "knn_kmeans": "kNN och k-means",
-    "neurala": "Fördjupning: neurala nätverk"
+    "neurala": "Fördjupning: neurala nätverk",
+    "granser": "Beslutsgränser",
+    "q_learning": "Q-learning",
+    "bild_nat": "Fördjupning: bilder och neuroner",
+    "ord_modell": "Fördjupning: språkmodeller och Naïve Bayes"
   }
 };

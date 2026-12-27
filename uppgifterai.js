@@ -1195,6 +1195,984 @@ window.BANKAI = [
     "rättSvar": 3
   },
   {
+    "id": "0.116",
+    "kap": 1,
+    "omr": "ai_data",
+    "niva": "A",
+    "poang": "1/1/1",
+    "familj": "Digitala spår och exempel",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "62 % på nya bilder",
+      "Modellen kan ha lärt sig detaljer som bara finns i träningsbilderna",
+      "Jämför samma nya skyltar i dagsljus och i mörker"
+    ],
+    "tolerans": [
+      null,
+      null,
+      null
+    ],
+    "t": "<p>En modell känner igen trafikskyltar. Den har 98 % rätt på bilderna den tränat på och 62 % rätt på nya bilder.</p><p>a) Vilka bilder är viktigast om du vill veta hur modellen klarar en ny väg? Motivera.</p><p>b) Förklara hur skillnaden kan ha uppstått. Använd båda resultaten.</p><p>c) En del nya bilder är tagna i mörker. Hur skulle du ta reda på om mörkret spelar roll? Vad skulle du göra om det gör det?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bedömningsstöd för E</p><p>Godta ett val av nya bilder med en enkel förklaring.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> De nya bilderna visar hur modellen klarar skyltar som den inte har övat på.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bedömningsstöd för C</p><p>Eleven kopplar båda resultaten till en rimlig orsak. Godta även skillnader mellan bildsamlingarna.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Modellen kan ha lärt sig bakgrunder i träningsbilderna. Det kan ge 98 % rätt där men bara 62 % när samma slags skyltar står på andra platser.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bedömningsstöd för A</p><p>Eleven skiljer en möjlig orsak från en säker slutsats, beskriver en rättvis jämförelse och kopplar en åtgärd till utfallet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Testa samma nya skyltar i dagsljus och mörker från samma vinkel. Om modellen främst missar i mörker kan vi träna med fler mörka bilder och kontrollera förbättringen på andra skyltar. Skillnaden i ursprungstestet räcker inte för att avgöra orsaken.</p></div></div></div></div>",
+    "ledtrad": "<p>Vilka bilder har modellen aldrig fått öva på?</p>",
+    "spelIntro": "<p>En modell känner igen trafikskyltar. Den har 98 % rätt på bilderna den tränat på och 62 % rätt på nya bilder.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Vilket resultat säger mest om hur modellen klarar nya bilder?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tolka situationen</p><p>De nya bilderna visar hur modellen klarar skyltar som den inte har övat på.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 62 % på nya bilder.</p></div>",
+        "ledtrad": "<p>Vilka bilder har modellen aldrig fått öva på?</p>",
+        "alternativ": [
+          {
+            "txt": "62 % på nya bilder",
+            "ratt": true,
+            "kommentar": "Det är ett test på material utanför träningen."
+          },
+          {
+            "txt": "98 % på träningsbilderna",
+            "ratt": false,
+            "kommentar": "Modellen har redan sett dessa bilder."
+          },
+          {
+            "txt": "Medelvärdet av resultaten",
+            "ratt": false,
+            "kommentar": "Då blandas nya och redan kända bilder."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": false,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "62 % på nya bilder",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "a"
+      },
+      {
+        "fraga": "<p>Hur skulle överanpassning kunna ge den här skillnaden?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förklara sambandet</p><p>Modellen kan ha lärt sig bakgrunder i träningsbilderna. Det kan ge 98 % rätt där men bara 62 % när samma slags skyltar står på andra platser.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Modellen kan ha lärt sig detaljer som bara finns i träningsbilderna.</p></div>",
+        "ledtrad": "<p>Tänk på detaljer i bakgrunden som kan råka höra ihop med en viss skylt.</p>",
+        "alternativ": [
+          {
+            "txt": "Modellen har fått exakt 36 skyltar fel",
+            "ratt": false,
+            "kommentar": "Skillnaden är 36 procentenheter. Antalet bilder är okänt."
+          },
+          {
+            "txt": "Modellen känner igen alla slags skyltar lika bra",
+            "ratt": false,
+            "kommentar": "Totalsiffrorna visar inget om enskilda sorters skyltar."
+          },
+          {
+            "txt": "Modellen kan ha lärt sig detaljer som bara finns i träningsbilderna",
+            "ratt": true,
+            "kommentar": "Sådana detaljer hjälper inte på en ny väg."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 3,
+        "arbetsinsats": 2,
+        "niva": "C",
+        "poang": "0/1/0",
+        "miniräknare": false,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Modellen kan ha lärt sig detaljer som bara finns i träningsbilderna",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "b"
+      },
+      {
+        "fraga": "<p>Hur kan du bäst undersöka om ljuset påverkar resultatet?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Väg olika följder</p><p>Testa samma nya skyltar i dagsljus och mörker från samma vinkel. Om modellen främst missar i mörker kan vi träna med fler mörka bilder och kontrollera förbättringen på andra skyltar. Skillnaden i ursprungstestet räcker inte för att avgöra orsaken.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Jämför samma nya skyltar i dagsljus och i mörker.</p></div>",
+        "ledtrad": "<p>Vad bör vara lika i bilderna när du ändrar ljuset?</p>",
+        "alternativ": [
+          {
+            "txt": "Träna på alla testbilder och testa på dem igen",
+            "ratt": false,
+            "kommentar": "Då finns inget oberoende test kvar."
+          },
+          {
+            "txt": "Jämför samma nya skyltar i dagsljus och i mörker",
+            "ratt": true,
+            "kommentar": "Då kan skillnaden lättare kopplas till ljuset."
+          },
+          {
+            "txt": "Jämför kända skyltar på dagen med nya skyltar på natten",
+            "ratt": false,
+            "kommentar": "Då ändras både ljuset och vilka bilder som är bekanta."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 4,
+        "arbetsinsats": 2,
+        "niva": "A",
+        "poang": "0/0/1",
+        "miniräknare": false,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Jämför samma nya skyltar i dagsljus och i mörker",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "c"
+      }
+    ],
+    "svarFormat": [
+      null,
+      null,
+      null
+    ],
+    "svarEnhet": [
+      null,
+      null,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "0.117",
+    "kap": 1,
+    "omr": "ai_data",
+    "niva": "A",
+    "poang": "1/1/1",
+    "familj": "Digitala spår och exempel",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "Vilka låtar som spelades",
+      "Appen kan föreslå mer av den musik som spelades när hon sov",
+      "Tydligare önskemål men färre exempel om Mira sällan markerar"
+    ],
+    "tolerans": [
+      null,
+      null,
+      null
+    ],
+    "t": "<p>En musikapp räknar en låt som omtyckt när den spelas till slutet. Mira somnar med appen på. Under natten spelar appen 30 låtar.</p><p>a) Vad kan appen veta om de 30 låtarna?</p><p>b) Hur kan natten påverka vilka låtar Mira får höra nästa dag?</p><p>c) Jämför att låta Mira markera favoriter med att räkna alla uppspelningar. Vilket sätt skulle du välja och varför?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bedömningsstöd för E</p><p>Eleven skiljer en registrerad händelse från en åsikt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Appen kan se vilka låtar som spelades klart. Den vet inte om Mira tyckte om dem.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bedömningsstöd för C</p><p>Eleven förklarar hur en feltolkning kan påverka kommande förslag.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Appen tolkar nattens låtar som favoriter. Om den föreslår liknande musik kan Mira få fler låtar som hon själv aldrig skulle ha valt.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bedömningsstöd för A</p><p>Eleven väger kvalitet mot mängd och motiverar ett val utifrån hur Mira använder appen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Markeringar säger mer om vad Mira gillar men kan bli få. Jag skulle låta dem väga mest och använda uppspelningar som svagare stöd när hon sällan markerar något.</p></div></div></div></div>",
+    "ledtrad": "<p>Skilj på vad mobilen gör och vad Mira känner.</p>",
+    "spelIntro": "<p>En musikapp räknar en låt som omtyckt när den spelas till slutet. Mira somnar med appen på. Under natten spelar appen 30 låtar.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Vad visar appens logg säkert?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tolka situationen</p><p>Appen kan se vilka låtar som spelades klart. Den vet inte om Mira tyckte om dem.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vilka låtar som spelades.</p></div>",
+        "ledtrad": "<p>Skilj på vad mobilen gör och vad Mira känner.</p>",
+        "alternativ": [
+          {
+            "txt": "Vilka låtar Mira gillade",
+            "ratt": false,
+            "kommentar": "En uppspelning behöver inte betyda att hon gillade låten."
+          },
+          {
+            "txt": "När Mira somnade",
+            "ratt": false,
+            "kommentar": "Loggen visar inte när hon slutade lyssna."
+          },
+          {
+            "txt": "Vilka låtar som spelades",
+            "ratt": true,
+            "kommentar": "Appen kan registrera uppspelningar."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": false,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Vilka låtar som spelades",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "a"
+      },
+      {
+        "fraga": "<p>Varför kan nästa lista passa Mira sämre?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förklara sambandet</p><p>Appen tolkar nattens låtar som favoriter. Om den föreslår liknande musik kan Mira få fler låtar som hon själv aldrig skulle ha valt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Appen kan föreslå mer av den musik som spelades när hon sov.</p></div>",
+        "ledtrad": "<p>Vad händer med förslagen när appen tolkar uppspelningar som gillanden?</p>",
+        "alternativ": [
+          {
+            "txt": "Nattens låtar räknas bort automatiskt",
+            "ratt": false,
+            "kommentar": "Enligt regeln räknar appen alla låtar som spelas klart."
+          },
+          {
+            "txt": "Appen kan föreslå mer av den musik som spelades när hon sov",
+            "ratt": true,
+            "kommentar": "Uppspelningarna kan skapa en missvisande bild av hennes smak."
+          },
+          {
+            "txt": "Appen vet att Mira ogillade nattens musik",
+            "ratt": false,
+            "kommentar": "Att sova säger inget om vad hon tycker."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 3,
+        "arbetsinsats": 2,
+        "niva": "C",
+        "poang": "0/1/0",
+        "miniräknare": false,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Appen kan föreslå mer av den musik som spelades när hon sov",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "b"
+      },
+      {
+        "fraga": "<p>Vilken avvägning gör appen om den bara använder låtar som Mira själv markerar?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Väg olika följder</p><p>Markeringar säger mer om vad Mira gillar men kan bli få. Jag skulle låta dem väga mest och använda uppspelningar som svagare stöd när hon sällan markerar något.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tydligare önskemål men färre exempel om Mira sällan markerar.</p></div>",
+        "ledtrad": "<p>Hur mycket får appen veta om Mira sällan trycker på gilla?</p>",
+        "alternativ": [
+          {
+            "txt": "Tydligare önskemål men färre exempel om Mira sällan markerar",
+            "ratt": true,
+            "kommentar": "En aktiv markering ger information men kräver att Mira gör något."
+          },
+          {
+            "txt": "Fler exempel eftersom alla nattens låtar räknas",
+            "ratt": false,
+            "kommentar": "Bara markerade låtar räknas i det här förslaget."
+          },
+          {
+            "txt": "Samma underlag eftersom varje spelad låt är en favorit",
+            "ratt": false,
+            "kommentar": "Det går att spela en låt utan att markera den."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 4,
+        "arbetsinsats": 2,
+        "niva": "A",
+        "poang": "0/0/1",
+        "miniräknare": false,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Tydligare önskemål men färre exempel om Mira sällan markerar",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "c"
+      }
+    ],
+    "svarFormat": [
+      null,
+      null,
+      null
+    ],
+    "svarEnhet": [
+      null,
+      null,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "0.118",
+    "kap": 1,
+    "omr": "ai_data",
+    "niva": "A",
+    "poang": "1/1/1",
+    "familj": "Digitala spår och exempel",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "Eleven kan få ett snabbt svar",
+      "Kontrollera dagens beslut om öppettider",
+      "Visa aktuella tider direkt och låt personalen reda ut motstridiga uppgifter"
+    ],
+    "tolerans": [
+      null,
+      null,
+      null
+    ],
+    "t": "<p>En skola provar en chattbot för frågor om öppettider. Den svarar direkt men använder ibland förra terminens tider. Expeditionen kan kontrollera dagens ändringar.</p><p>a) Vilken fördel har chattboten för en elev som frågar sent på kvällen?</p><p>b) Varför kan en person på expeditionen ge ett bättre svar när skolan stänger tidigare än vanligt?</p><p>c) Hur skulle du fördela frågorna mellan boten och personalen? Förklara både nyttan och en risk som finns kvar.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bedömningsstöd för E</p><p>Eleven ger en relevant fördel.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Eleven kan få svar direkt även när expeditionen är stängd.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bedömningsstöd för C</p><p>Eleven kopplar skillnaden i tillgång till information till en konkret följd.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Personalen kan kontrollera dagens ändring. Om boten följer ett gammalt schema kan eleven annars komma till en stängd skola.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bedömningsstöd för A</p><p>Eleven motiverar en arbetsfördelning och visar en kvarstående begränsning med ett exempel.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Boten kan visa dagens publicerade tider och länka till källan. Vid motstridiga besked får personalen kontrollera tiden. Det går snabbare för vanliga frågor men ett sent beslut kan saknas även i det publicerade schemat.</p></div></div></div></div>",
+    "ledtrad": "<p>Tänk på hur länge eleven behöver vänta.</p>",
+    "spelIntro": "<p>En skola provar en chattbot för frågor om öppettider. Den svarar direkt men använder ibland förra terminens tider. Expeditionen kan kontrollera dagens ändringar.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Vad är en fördel med chattboten i det här fallet?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tolka situationen</p><p>Eleven kan få svar direkt även när expeditionen är stängd.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Eleven kan få ett snabbt svar.</p></div>",
+        "ledtrad": "<p>Tänk på hur länge eleven behöver vänta.</p>",
+        "alternativ": [
+          {
+            "txt": "Eleven kan själv ändra skolans tider",
+            "ratt": false,
+            "kommentar": "Att ställa frågor ger ingen sådan behörighet."
+          },
+          {
+            "txt": "Eleven kan få ett snabbt svar",
+            "ratt": true,
+            "kommentar": "Svaret kräver inte att någon på skolan är i tjänst."
+          },
+          {
+            "txt": "Eleven får säkert dagens tider",
+            "ratt": false,
+            "kommentar": "Botens uppgifter kan vara gamla."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": false,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Eleven kan få ett snabbt svar",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "a"
+      },
+      {
+        "fraga": "<p>Vad kan personalen göra som minskar risken för ett felaktigt svar?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förklara sambandet</p><p>Personalen kan kontrollera dagens ändring. Om boten följer ett gammalt schema kan eleven annars komma till en stängd skola.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kontrollera dagens beslut om öppettider.</p></div>",
+        "ledtrad": "<p>Vilken källa visar en ändring som gjordes i morse?</p>",
+        "alternativ": [
+          {
+            "txt": "Kontrollera dagens beslut om öppettider",
+            "ratt": true,
+            "kommentar": "Ett nytt beslut kan ersätta det gamla schemat."
+          },
+          {
+            "txt": "Be boten upprepa sitt svar",
+            "ratt": false,
+            "kommentar": "Den kan upprepa samma gamla uppgift."
+          },
+          {
+            "txt": "Välja det mest detaljerade svaret",
+            "ratt": false,
+            "kommentar": "Även ett detaljerat svar kan bygga på fel schema."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 3,
+        "arbetsinsats": 2,
+        "niva": "C",
+        "poang": "0/1/0",
+        "miniräknare": false,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Kontrollera dagens beslut om öppettider",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "b"
+      },
+      {
+        "fraga": "<p>Vilket upplägg ger snabba besked och fångar upp osäkra tider?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Väg olika följder</p><p>Boten kan visa dagens publicerade tider och länka till källan. Vid motstridiga besked får personalen kontrollera tiden. Det går snabbare för vanliga frågor men ett sent beslut kan saknas även i det publicerade schemat.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Visa aktuella tider direkt och låt personalen reda ut motstridiga uppgifter.</p></div>",
+        "ledtrad": "<p>Vad ska hända om det saknas ett aktuellt schema?</p>",
+        "alternativ": [
+          {
+            "txt": "Låt boten välja den vanligaste tiden vid varje ändring",
+            "ratt": false,
+            "kommentar": "Den vanligaste tiden kan vara fel just i dag."
+          },
+          {
+            "txt": "Vänta på manuell kontroll av varje fråga innan eleven får svar",
+            "ratt": false,
+            "kommentar": "Det minskar vinsten med omedelbara rutinsvar."
+          },
+          {
+            "txt": "Visa aktuella tider direkt och låt personalen reda ut motstridiga uppgifter",
+            "ratt": true,
+            "kommentar": "Rutinsvar går snabbt och undantag kan kontrolleras."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 4,
+        "arbetsinsats": 2,
+        "niva": "A",
+        "poang": "0/0/1",
+        "miniräknare": false,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Visa aktuella tider direkt och låt personalen reda ut motstridiga uppgifter",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "c"
+      }
+    ],
+    "svarFormat": [
+      null,
+      null,
+      null
+    ],
+    "svarEnhet": [
+      null,
+      null,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "0.119",
+    "kap": 1,
+    "omr": "ai_data",
+    "niva": "A",
+    "poang": "1/1/1",
+    "familj": "Bias och rättvisa",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "Uppehållet under föräldraledigheten",
+      "När uppehåll är vanligare i den ena gruppen",
+      "Jämför samma ansökningar med och utan avdrag"
+    ],
+    "tolerans": [
+      null,
+      null,
+      null
+    ],
+    "t": "<p>En bank använder en modell för att bedöma lån. Modellen ger lägre poäng för uppehåll i arbetslivet. Alex har varit föräldraledig och har nu fast lön.</p><p>a) Vad i Alex ansökan kan sänka poängen?</p><p>b) Förklara hur samma regel kan slå olika mot två grupper med lika god möjlighet att betala tillbaka.</p><p>c) Jämför att ta bort regeln med att låta en person granska avdragen. Vad skulle du välja och hur skulle du följa upp beslutet?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bedömningsstöd för E</p><p>Eleven identifierar ett avbrott som modellen kan reagera på.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Föräldraledigheten kan räknas som ett uppehåll i arbetslivet.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bedömningsstöd för C</p><p>Eleven beskriver en skillnad mellan grupperna och förklarar hur den kan påverka besluten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Om ena gruppen oftare är föräldraledig får fler i den gruppen poängavdrag trots samma betalningsförmåga.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bedömningsstöd för A</p><p>Eleven väger två åtgärder mot varandra, motiverar ett val och föreslår en uppföljning som kan visa en nackdel.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Att ta bort regeln går snabbt. En person kan väga in skälen till avbrott men kan bedöma lika fall olika. Jag skulle prova utan avdrag och jämföra både vilka som beviljas lån och hur återbetalningen fungerar över tid.</p></div></div></div></div>",
+    "ledtrad": "<p>Vilken period kan se ut som ett avbrott i arbetet?</p>",
+    "spelIntro": "<p>En bank använder en modell för att bedöma lån. Modellen ger lägre poäng för uppehåll i arbetslivet. Alex har varit föräldraledig och har nu fast lön.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Vilken uppgift kan enligt regeln sänka Alex poäng?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tolka situationen</p><p>Föräldraledigheten kan räknas som ett uppehåll i arbetslivet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Uppehållet under föräldraledigheten.</p></div>",
+        "ledtrad": "<p>Vilken period kan se ut som ett avbrott i arbetet?</p>",
+        "alternativ": [
+          {
+            "txt": "Uppehållet under föräldraledigheten",
+            "ratt": true,
+            "kommentar": "Det är ett avbrott som regeln kan fånga upp."
+          },
+          {
+            "txt": "Att Alex nu får fast lön",
+            "ratt": false,
+            "kommentar": "Regeln gäller avbrott, inte löneformen."
+          },
+          {
+            "txt": "Hur stort lånet är",
+            "ratt": false,
+            "kommentar": "Det finns ingen uppgift om hur beloppet påverkar poängen."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": false,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Uppehållet under föräldraledigheten",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "a"
+      },
+      {
+        "fraga": "<p>När riskerar regeln att missgynna en grupp trots att den gäller alla?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förklara sambandet</p><p>Om ena gruppen oftare är föräldraledig får fler i den gruppen poängavdrag trots samma betalningsförmåga.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> När uppehåll är vanligare i den ena gruppen.</p></div>",
+        "ledtrad": "<p>Jämför hur ofta grupperna har uppehåll.</p>",
+        "alternativ": [
+          {
+            "txt": "När ingen i någon grupp har haft uppehåll",
+            "ratt": false,
+            "kommentar": "Då får ingen avdrag enligt regeln."
+          },
+          {
+            "txt": "När alla får exakt samma avdrag",
+            "ratt": false,
+            "kommentar": "Då ger själva avdraget ingen skillnad mellan gruppernas poäng."
+          },
+          {
+            "txt": "När uppehåll är vanligare i den ena gruppen",
+            "ratt": true,
+            "kommentar": "Fler i den gruppen riskerar poängavdrag."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 3,
+        "arbetsinsats": 2,
+        "niva": "C",
+        "poang": "0/1/0",
+        "miniräknare": false,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "När uppehåll är vanligare i den ena gruppen",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "b"
+      },
+      {
+        "fraga": "<p>Vilket test visar bäst vad just avdraget gör med besluten?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Väg olika följder</p><p>Att ta bort regeln går snabbt. En person kan väga in skälen till avbrott men kan bedöma lika fall olika. Jag skulle prova utan avdrag och jämföra både vilka som beviljas lån och hur återbetalningen fungerar över tid.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Jämför samma ansökningar med och utan avdrag.</p></div>",
+        "ledtrad": "<p>Hur kan banken hålla alla andra uppgifter oförändrade?</p>",
+        "alternativ": [
+          {
+            "txt": "Räkna bara hur många som ansöker",
+            "ratt": false,
+            "kommentar": "Det visar inte vilka beslut som ändras."
+          },
+          {
+            "txt": "Jämför samma ansökningar med och utan avdrag",
+            "ratt": true,
+            "kommentar": "Då kan skillnaden i besluten kopplas till regeln."
+          },
+          {
+            "txt": "Jämför olika banker med olika kunder och regler",
+            "ratt": false,
+            "kommentar": "Flera saker ändras på en gång."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 4,
+        "arbetsinsats": 2,
+        "niva": "A",
+        "poang": "0/0/1",
+        "miniräknare": false,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Jämför samma ansökningar med och utan avdrag",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "c"
+      }
+    ],
+    "svarFormat": [
+      null,
+      null,
+      null
+    ],
+    "svarEnhet": [
+      null,
+      null,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "0.120",
+    "kap": 1,
+    "omr": "ai_data",
+    "niva": "A",
+    "poang": "1/1/1",
+    "familj": "Bias och rättvisa",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "10 meningar",
+      "Vuxnas resultat döljer att bara hälften av barnens meningar blir rätt",
+      "Använd samma nya barnröster i båda versionerna och jämför felen per grupp"
+    ],
+    "tolerans": [
+      null,
+      null,
+      null
+    ],
+    "t": "<p>Ett talverktyg skriver rätt på 90 av 100 meningar. Alla 80 meningar från vuxna blir rätt. Övriga 20 kommer från barn.</p><p>a) Hur många av barnens meningar blir rätt? Visa hur du räknar.</p><p>b) Varför kan 90 % rätt ge en missvisande bild för en grundskola?</p><p>c) Hur kan skolan jämföra en ny version med den gamla innan den används i klassrummet? Beskriv även en begränsning med ditt test.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bedömningsstöd för E</p><p>Eleven visar hur antalet rätt för barnen kan tas fram.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 90 − 80 = 10 av barnens meningar blir rätt.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bedömningsstöd för C</p><p>Eleven kopplar barnens andel rätt till hur testgruppen är sammansatt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bara 10 av 20 meningar från barn blir rätt, alltså 50 %. Många vuxna med alla rätt drar upp snittet. I en klass med barn kan resultatet därför bli betydligt sämre.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bedömningsstöd för A</p><p>Eleven föreslår ett jämförbart test med relevanta röster och diskuterar en begränsning i vad resultatet visar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Låt båda versionerna skriva av samma nya inspelningar med barn i olika åldrar. Jämför felen per åldersgrupp. Ett tyst rum kan ge för bra resultat, så jag skulle även prova i klassrum med bakgrundsljud.</p></div></div></div></div>",
+    "ledtrad": "<p>Ta bort de vuxnas rätta meningar från alla rätta meningar.</p>",
+    "spelIntro": "<p>Ett talverktyg skriver rätt på 90 av 100 meningar. Alla 80 meningar från vuxna blir rätt. Övriga 20 kommer från barn.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Hur många av barnens meningar skriver verktyget rätt?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tolka situationen</p><p>90 − 80 = 10 av barnens meningar blir rätt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 meningar.</p></div>",
+        "ledtrad": "<p>Ta bort de vuxnas rätta meningar från alla rätta meningar.</p>",
+        "alternativ": [
+          {
+            "txt": "20 meningar",
+            "ratt": false,
+            "kommentar": "Det är alla meningar från barnen."
+          },
+          {
+            "txt": "90 meningar",
+            "ratt": false,
+            "kommentar": "Det är antalet rätt för båda grupperna tillsammans."
+          },
+          {
+            "txt": "10 meningar",
+            "ratt": true,
+            "kommentar": "Av 90 rätt kommer 80 från vuxna."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": false,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "10 meningar",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "a"
+      },
+      {
+        "fraga": "<p>Vad missar skolan om den bara tittar på 90 % rätt?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förklara sambandet</p><p>Bara 10 av 20 meningar från barn blir rätt, alltså 50 %. Många vuxna med alla rätt drar upp snittet. I en klass med barn kan resultatet därför bli betydligt sämre.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vuxnas resultat döljer att bara hälften av barnens meningar blir rätt.</p></div>",
+        "ledtrad": "<p>Jämför resultatet för barnen med resultatet för hela gruppen.</p>",
+        "alternativ": [
+          {
+            "txt": "Alla barn får exakt samma resultat",
+            "ratt": false,
+            "kommentar": "Testet visar antal meningar och inte enskilda barns resultat."
+          },
+          {
+            "txt": "Vuxnas resultat döljer att bara hälften av barnens meningar blir rätt",
+            "ratt": true,
+            "kommentar": "Vuxna står för fyra av fem meningar i testet."
+          },
+          {
+            "txt": "Barnen står för 90 procent av meningarna",
+            "ratt": false,
+            "kommentar": "Barnen står för 20 av 100 meningar."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 3,
+        "arbetsinsats": 2,
+        "niva": "C",
+        "poang": "0/1/0",
+        "miniräknare": false,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Vuxnas resultat döljer att bara hälften av barnens meningar blir rätt",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "b"
+      },
+      {
+        "fraga": "<p>Vilken jämförelse ger bäst underlag för att välja version för skolan?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Väg olika följder</p><p>Låt båda versionerna skriva av samma nya inspelningar med barn i olika åldrar. Jämför felen per åldersgrupp. Ett tyst rum kan ge för bra resultat, så jag skulle även prova i klassrum med bakgrundsljud.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Använd samma nya barnröster i båda versionerna och jämför felen per grupp.</p></div>",
+        "ledtrad": "<p>Hur kan du undvika att den ena versionen får lättare meningar?</p>",
+        "alternativ": [
+          {
+            "txt": "Använd samma nya barnröster i båda versionerna och jämför felen per grupp",
+            "ratt": true,
+            "kommentar": "Då prövas versionerna på samma material från rätt målgrupp."
+          },
+          {
+            "txt": "Testa den nya versionen bara på vuxna",
+            "ratt": false,
+            "kommentar": "Skolan behöver veta hur verktyget fungerar för barn."
+          },
+          {
+            "txt": "Ge den nya versionen kortare meningar",
+            "ratt": false,
+            "kommentar": "En skillnad kan då bero på meningarnas längd."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 4,
+        "arbetsinsats": 2,
+        "niva": "A",
+        "poang": "0/0/1",
+        "miniräknare": false,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Använd samma nya barnröster i båda versionerna och jämför felen per grupp",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "c"
+      }
+    ],
+    "svarFormat": [
+      null,
+      null,
+      null
+    ],
+    "svarEnhet": [
+      null,
+      null,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "0.121",
+    "kap": 1,
+    "omr": "ai_data",
+    "niva": "A",
+    "poang": "1/1/1",
+    "familj": "Bias och rättvisa",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "Kortare väntetid",
+      "Systemet upptäcker dem mer sällan och begär då inte grönt åt dem",
+      "Jämför kamerans antal med en persons räkning på plats under samma tid"
+    ],
+    "tolerans": [
+      null,
+      null,
+      null
+    ],
+    "t": "<p>En kommun låter en kamera upptäcka cyklister så att de får grönt ljus. I mörker missar den oftare cyklister med mörka kläder. Kameran kan spara film eller bara räkna cyklister.</p><p>a) Vad kan en cyklist vinna på systemet?</p><p>b) Hur kan mörkret göra att systemet fördelar väntetiden orättvist?</p><p>c) Kommunen vill undersöka missarna. Jämför att spara film med att bara spara antal. Hur kan kommunen upptäcka fel och samtidigt skydda cyklisternas privatliv?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bedömningsstöd för E</p><p>Eleven beskriver en konkret nytta i korsningen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cyklisten kan få grönt tidigare och vänta kortare tid.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bedömningsstöd för C</p><p>Eleven förklarar sambandet mellan missade upptäckter och olika konsekvenser för cyklisterna.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Om kameran missar en cyklist får signalen ingen begäran om grönt från den personen. Det kan ge längre väntetid för dem som syns sämre.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bedömningsstöd för A</p><p>Eleven väger nyttan av att kunna granska fel mot integritetsrisken och föreslår en metod som även synliggör missade cyklister.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Film kan visa vad som gick fel men också vem som passerade. Enbart kamerans antal döljer missarna. Jag skulle låta en person räkna på plats under utvalda kvällar och jämföra med kamerans antal för samma tider utan att spara film.</p></div></div></div></div>",
+    "ledtrad": "<p>Tänk på vad trafikljuset gör när kameran ser cykeln.</p>",
+    "spelIntro": "<p>En kommun låter en kamera upptäcka cyklister så att de får grönt ljus. I mörker missar den oftare cyklister med mörka kläder. Kameran kan spara film eller bara räkna cyklister.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Vilken nytta kan en fungerande kamera ge cyklisten?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tolka situationen</p><p>Cyklisten kan få grönt tidigare och vänta kortare tid.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kortare väntetid.</p></div>",
+        "ledtrad": "<p>Tänk på vad trafikljuset gör när kameran ser cykeln.</p>",
+        "alternativ": [
+          {
+            "txt": "Färre fel på cykelns bromsar",
+            "ratt": false,
+            "kommentar": "Kameran påverkar inte cykelns bromsar."
+          },
+          {
+            "txt": "Kortare väntetid",
+            "ratt": true,
+            "kommentar": "En upptäckt cyklist kan få grönt tidigare."
+          },
+          {
+            "txt": "Bättre belysning på cykelbanan",
+            "ratt": false,
+            "kommentar": "Systemet styr trafikljus och inte belysning."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": false,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Kortare väntetid",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "a"
+      },
+      {
+        "fraga": "<p>Varför kan cyklister i mörka kläder få vänta längre på kvällen?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förklara sambandet</p><p>Om kameran missar en cyklist får signalen ingen begäran om grönt från den personen. Det kan ge längre väntetid för dem som syns sämre.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Systemet upptäcker dem mer sällan och begär då inte grönt åt dem.</p></div>",
+        "ledtrad": "<p>Vad händer med signalen när systemet missar en cyklist?</p>",
+        "alternativ": [
+          {
+            "txt": "Systemet upptäcker dem mer sällan och begär då inte grönt åt dem",
+            "ratt": true,
+            "kommentar": "En missad upptäckt kan leda till längre väntan."
+          },
+          {
+            "txt": "Kameran vet att de vill vänta längre",
+            "ratt": false,
+            "kommentar": "Klädfärgen säger inget om vad cyklisten vill."
+          },
+          {
+            "txt": "Mörka kläder gör att alla trafikljus stängs av",
+            "ratt": false,
+            "kommentar": "Det finns ingen sådan regel i systemet."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 3,
+        "arbetsinsats": 2,
+        "niva": "C",
+        "poang": "0/1/0",
+        "miniräknare": false,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Systemet upptäcker dem mer sällan och begär då inte grönt åt dem",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "b"
+      },
+      {
+        "fraga": "<p>Hur kan kommunen upptäcka missar utan att lagra film av alla förbipasserande?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Väg olika följder</p><p>Film kan visa vad som gick fel men också vem som passerade. Enbart kamerans antal döljer missarna. Jag skulle låta en person räkna på plats under utvalda kvällar och jämföra med kamerans antal för samma tider utan att spara film.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Jämför kamerans antal med en persons räkning på plats under samma tid.</p></div>",
+        "ledtrad": "<p>Kan en räknare visa hur många cyklister den själv har missat?</p>",
+        "alternativ": [
+          {
+            "txt": "Kontrollera bara kamerans egen lista över upptäckta cyklister",
+            "ratt": false,
+            "kommentar": "De missade cyklisterna finns inte i listan."
+          },
+          {
+            "txt": "Spara alla filmer utan tidsgräns för att kunna titta senare",
+            "ratt": false,
+            "kommentar": "Det samlar in mer information än jämförelsen kräver."
+          },
+          {
+            "txt": "Jämför kamerans antal med en persons räkning på plats under samma tid",
+            "ratt": true,
+            "kommentar": "En oberoende räkning kan visa avvikelser utan sparade bilder."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 4,
+        "arbetsinsats": 2,
+        "niva": "A",
+        "poang": "0/0/1",
+        "miniräknare": false,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Jämför kamerans antal med en persons räkning på plats under samma tid",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "c"
+      }
+    ],
+    "svarFormat": [
+      null,
+      null,
+      null
+    ],
+    "svarEnhet": [
+      null,
+      null,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
     "id": "0.01",
     "kap": 2,
     "omr": "agenter_miljoer",

@@ -1,5 +1,7 @@
 # Instruktioner för alla AI-agenter
 
+För **AI-banken (ARTI1000X)**, läs [arbetsgången för AI](../Uppgiftslabbet/agent/AI_ARBETSGANG.md) och följ dess progressionslogg innan du fortsätter. [Arbetsgången på GitHub](https://github.com/davidhedengren/Uppgiftslabbet/blob/main/agent/AI_ARBETSGANG.md) finns även utan lokal masterkopia.
+
 Läs `CLAUDE.md`. Uppgiftslabbet är master för de gemensamma bankerna.
 
 Före ändringar i uppgifter eller självrättning ska du läsa:
